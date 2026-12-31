@@ -1271,7 +1271,19 @@ Yeah.
 You know, because I was since I was right there in the center of it all, and she was so far away, she didn't have that feeling. But we lived fairly close to the airport, and I thought, you know, my mind was just saying, "Go somewhere safe."
 
 [00:56:19] Art Bell:  
-Many people made out of here. Many people made decisions like that. Believe me.
+Many people made-
+
+[00:56:20] Leland Gregory:  
+Get out of here.
+
+[00:56:21] Art Bell:  
+Many people made decisions like that.
+
+[00:56:22] Leland Gregory:  
+Yeah.
+
+[00:56:22] Art Bell:  
+Believe me.
 
 [00:56:23] Leland Gregory:  
 Yeah. So it was very, very frightening. I called Joey Reynolds' people later that day, and I said, "you know, of course you don't want me to come on the show, right?" And they said, "oh no, come on in." So I, this weirdest part was I walked down Broadway. From I went ahead from 65th to 14th. I walked down Broadway, completely deserted. All the buildings were closed. All the shops were closed. Very quiet. They had secured the whole street. The only traffic were ambulances and fire departments and police. No one was on the street. It was that was so creepy because you know Broadway is never closed.
@@ -4593,10 +4605,16 @@ Take care. It is. And as my guest the other night said, and as I've been telling
 Hello, Art. Art, I've got two words that will make a lot of the cloning opponents think twice, and a second two words that could even make Ashcroft think twice. And the first two words, well, they're self-explanatory because I'm talking about creativity and spirituality unparalleled. And the first two words are George Harrison, and that wouldn't convince Ashcroft, but I've got something for him too. And those two words are national security.
 
 [02:27:54] Art Bell:  
-Yeah, well, even the words George Harrison don't convince me. I don't know. Listen, I'm thinking really hard about this. I think this cloning issue is so serious, and I know that it would make sense to be able to bring somebody like George back, to have another George Harrison or another John Lennon or another. Oh, there are so many great minds and talents that we could imagine calling back to Earth through cloning. But no, I feel it's wrong. I think cloning is wrong. I see where it can go. I see where it will inevitably go. I don't know that my feelings are going to stop it. Probably nothing is going to stop it, but we are going to make a terrible, terrible mistake if we proceed. It's never stopped us before, has it? We built the bomb. We used the bomb. We have stockpiles of the bomb. We've not blown ourselves yet off the face of the earth, but it's still possible. And they went ahead. And cloning might be in that category. If cloning gets out of control, no matter how well to bring back the George Harrisons and maybe the Kennedys and all the rest of it? Not worth it. Not worth it, and not right. And there's just something wrong with it. And maybe that's my age showing, but I don't think so. Art, my words. West of the Rockies, you're on the air.
+Yeah, well, even the words George Harrison don't convince me. I don't know. Listen, I'm thinking really hard about this. I think this cloning issue is so serious, and I know that it would make sense to be able to bring somebody like George back, to have another George Harrison or another John Lennon or another. Oh, there are so many great minds and talents that we could imagine calling back to Earth through cloning. But no, I feel it's wrong. I think cloning is wrong. I see where it can go. I see where it will inevitably go. I don't know that my feelings are going to stop it. Probably nothing is going to stop it, but we are going to make a terrible, terrible mistake if we proceed. It's never stopped us before, has it? We built the bomb. We used the bomb. We have stockpiles of the bomb. We've not blown ourselves yet off the face of the earth, but it's still possible. And they went ahead. And cloning might be in that category. If cloning gets out of control, no matter how well to bring back the George Harrisons and maybe the Kennedys and all the rest of it? Not worth it. Not worth it, and not right. And there's just something wrong with it. And maybe that's my age showing, but I don't think so. Mark my words. West of the Rockies, you're on the air.
 
 [02:29:35] Caller 16 (Lady of Knik):  
-Well, hello, Art. Long time. Howdy. Lady of Knik.
+Well, hello, Art. Long time.
+
+[02:29:37] Art Bell:  
+Howdy.
+
+[02:29:38] Caller 16 (Lady of Knik):  
+Oh, the Lady of Knik.
 
 [02:29:39] Art Bell:  
 Yes. Oh, yes. It has been a long time.
@@ -4617,10 +4635,16 @@ Well, he said.
 Yeah, but listening to those women laughing in the background, I know that if I was a rape victim and I heard men in the back on 911 laughing like that. I'd be even more devastated. And when I was in the Air Force in Alexandria Station, there a brother airman was hitchhiking to base, and he got raped, and it traumatized him so bad that you know it destroyed his life.
 
 [02:30:18] Art Bell:  
-Well, it may have been a very serious thing. I again, I say, and I you know I said when I heard it too.
+Well, it may have been a very serious thing. I again, I say, and I you know I said when I heard it too. Sometimes-
 
-[02:30:25] Caller 16 (Lady of Knik):  
-Sometimes I think we're at the time of where it's written about that there was so much wickedness in the world that men couldn't think of like the cloning issue.
+[02:30:26] Caller 16 (Lady of Knik):  
+Well, I think we're at the time of where it's written about that there was so much wickedness in the world that-
+
+[02:30:31] Art Bell:  
+Yeah.
+
+[02:30:32] Caller 16 (Lady of Knik):  
+That men couldn't think of like the cloning issue.
 
 [02:30:34] Art Bell:  
 Right.

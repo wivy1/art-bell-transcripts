@@ -2476,16 +2476,40 @@ Yes. Yes. Yes. So I, since I remember, I've been able to remember things since I
 How was this in any way different than any other baby?
 
 [02:10:19] Caller 33:  
-Well, apparently, other people I've been talking to, many people, and apparently they're not able to remember all the way, and including thoughts of a baby, of an infant, of trying to understand what mother is communicating or saying. So that's kind of apparently it's quite unusual. Also, whenever
+Well, apparently, other people I've been talking to, many people, and apparently they're not able to remember all the way, and including thoughts of a baby, of an infant, of trying to understand what mother is communicating or saying. So that's kind of apparently it's quite unusual. Also, whenever-
 
 [02:10:44] Art Bell:  
-You remember laying there having your diaper changed,
+You remember laying there having your diaper changed?
 
 [02:10:48] Caller 33:  
-Yes, yes, and the feeling of the dirty diaper,
+Yes.
 
-[02:10:51] Art Bell:  
-Yeah, okay. You remember drinking from a bottle?
+[02:10:48] Art Bell:  
+You do?
+
+[02:10:48] Caller 33:  
+Yes.
+
+[02:10:49] Art Bell:  
+You do?
+
+[02:10:49] Caller 33:  
+And the feeling of the dirty diaper.
+
+[02:10:52] Art Bell:  
+Really?
+
+[02:10:52] Caller 33:  
+Yeah.
+
+[02:10:53] Art Bell:  
+Okay.
+
+[02:10:53] Caller 33:  
+And-
+
+[02:10:53] Art Bell:  
+You remember drinking from a bottle?
 
 [02:10:56] Caller 33:  
 Yeah, actually, I remember that my mom breastfed me.

@@ -284,10 +284,10 @@ Yes.
 Like the old Oak Ridge.
 
 [00:29:54] Art Bell:  
-You're saying you could manufacture in-
+You're saying you could manufacture U-
 
 [00:29:56] Richard C. Hoagland:  
-A garage, in a basement, in a chem lab, anywhere on Earth, with trivial expenditure of resources, money, equipment. That's why the DoD and the DOE are suddenly interested in cold fusion.
+In a garage, in a basement, in a chem lab, anywhere on Earth, with trivial expenditure of resources, money, equipment. That's why the DoD and the DOE are suddenly interested in cold fusion.
 
 [00:30:10] Art Bell:  
 All right.
@@ -1067,16 +1067,16 @@ Yep.
 And there is this picture, this stunning scene that had been done by this set designer who was a genius, whose name I forget, of all these electrical meters. And you know what the old-fashioned ammeters look like?
 
 [01:32:07] Art Bell:  
-Times 10, times 10, times 10.
+Times 10, times 10, times 10, times 10.
 
 [01:32:08] Richard C. Hoagland:  
 Yeah, exactly. And he's-
 
 [01:32:09] Art Bell:  
-To infinity virtually. In other words,
+To infinity virtually. In other words, as-
 
 [01:32:10] Richard C. Hoagland:  
-As the power of infinity, that is the amount of energy, Art, in hyperdimensional space, in hyperspace, available to do all of the awful things you just described. There is no limit to it.
+10 times 10 to the power of infinity, that is the amount of energy, Art, in hyperdimensional space, in hyperspace, available to do all of the awful things you just described. There is no limit to it.
 
 [01:32:26] Art Bell:  
 All right, and I guess here's where David comes back in. Are you saying, David, that we're now seeing on all planetary bodies that we're able to observe sufficiently an increased energy level output? I think I've got that right. You're certainly saying yes. The answer is yes. Where do you think this is headed?

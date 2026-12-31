@@ -191,12 +191,10 @@ There you go.
 Okay. I was just wondering. I've Talked to A Lot of friends about it, and no one seems to really hear about it. But how can I explain? Like, if nobody-I mean, I know it. I'm trying to figure out if I should believe it or Whatever.
 
 [00:30:11] Art Bell:  
-Oh, you can you can believe it, sir. This is while it's a story that the networks haven't picked up on yet. All the major network mainstays, KNBC, KBC, CBS in LA, all across the southwestern U.S. is reporting on it,
+Oh, you can you can believe it, sir. This is while it's a story that the networks haven't picked up on yet. All the major network mainstays, KNBC, KBC, CBS in LA, all across the southwestern U.S. is reporting on it. So it's real.
 
-[00:30:28] Caller 3:  
-So it's real. Okay.
-
-Okay. Well, that's really all I wanted to know. Thanks.
+[00:30:30] Caller 3:  
+Okay. Okay. Well, that's really all I wanted to know. Thanks.
 
 [00:30:32] Art Bell:  
 All right. Thank you. What it is? Different question. I've got a videotape that purports to have a real picture of a chupacabra. Video. We'll see. I'll be watching it in the morning. If there really is, if it really is there, you know, I will get a still and get it to you. Wildcard line, you're on the air. Hello.
@@ -1270,13 +1268,13 @@ Well, I know. I know they know it right now.
 Yeah, but you know, so what?
 
 [01:20:46] Caller 20 (Mike):  
-Well,
+Well, all I'm saying is, people, people-
 
 [01:20:47] Art Bell:  
-So what? Do you? Are you honestly so damn paranoid that you think because somebody would call and express their First Amendment right to support the Freemen if that's what they feel, that the FBI is going to have a car in front of their house? No way. No,
+So what? Do you hon- Are you honestly so damn paranoid that you think because somebody would call and express their First Amendment right to support the Freemen if that's what they feel, that the FBI is going to have a car in front of their house? No way.
 
 [01:21:01] Caller 20 (Mike):  
-No, no. What I'm saying is, people up there want to keep a low profile. That's why they're there.
+No, no, no. What I'm saying is, people up there want to keep a low profile. That's why they're there. They don't-
 
 [01:21:04] Art Bell:  
 Now you're trying to explain what otherwise is inexplicable, except with one answer, and that is the people in Montana, for the most part, are scared to death of these guys and don't support them at all.
@@ -1510,7 +1508,7 @@ The account was not empty. In fact, it was opened by Panama Paul Hatfield, the j
 Sir, but if-
 
 [01:30:21] Caller 22:  
-At Northwest Bank, who then turned it over to the Treasury Department, it no longer then was a certified banker's check, but became a lien draft. You see, this is the same thing the Federal Reserve is doing, is pulling money out of the air on the full faith and credit of the United States.
+At Norwest Bank, who then turned it over to the Treasury Department, it no longer then was a certified banker's check, but became a lien draft. You see, this is the same thing the Federal Reserve is doing, is pulling money out of the air on the full faith and credit of the United States.
 
 [01:30:36] Art Bell:  
 Yeah, I know that argument, sir. I- Look, people argue that argument all the time. Fine.
@@ -2152,7 +2150,7 @@ Yes, it was. You know, it's
 Christopher Walken is the most perfect guy for that part. I mean, he was so. He gives me the creeps.
 
 [02:00:49] Caller 33 (Louis):  
-Yes, he does. But see, that's a sign of a good actor when they when you don't like him or they give you
+Yes, he does. But see, that's a sign of a good actor when you don't like him or if they give you the creeps.
 
 [02:00:54] Art Bell:  
 Or when he's a natural for the part. No, you're absolutely right. Oh man, he was incredible. You looked at him and you thought, it's just the way he conducted himself. It was perfect. There could not have been a more perfect person for that part. Gave me the heebie-jeebies. First-time caller line, you're on the air. Hi.
@@ -2290,13 +2288,31 @@ Yes, I agree with you.
 Second of all, I know you like to cut people off when there's an argument you can't seem to. I don't know, do whatever with, but-
 
 [02:05:09] Art Bell:  
-No, no, no, no. That's not true. If an argument gets so ridiculous, like the guy, for example, who called up most recent example and tried to suggest the Second Amendment means you can use guns illegally. I mean, it's so ludicrous it's not worth spending airtime on.
+No, no, no, no. That's not true. If an argument gets so ridiculous, like the guy, for example, who called up most recent example and tried to suggest the Second Amendment means you can use guns illegally. I mean, it's so ludicrous it's not-
+
+[02:05:22] Caller 35 (Gary):  
+Well-
+
+[02:05:22] Art Bell:  
+Worth spending airtime on.
 
 [02:05:23] Caller 35 (Gary):  
-No, because using guns unlawfully-I'll say not illegally, but unlawfully-whatever is well, there is a difference. Is also against common law.
+No, because using guns unlawfully-I'll say not illegally, but unlawfully-
+
+[02:05:29] Art Bell:  
+Whatever.
+
+[02:05:29] Caller 35 (Gary):  
+Is- well, there is a difference- is also against common law.
 
 [02:05:34] Art Bell:  
-Well, it's not. But it's damn sure not protected under the Second Amendment. That's the right to bear, not use.
+Well, it's not pr-
+
+[02:05:34] Caller 35 (Gary):  
+But-
+
+[02:05:35] Art Bell:  
+It's damn sure not protected under the Second Amendment. That's the right to bear, not use.
 
 [02:05:39] Caller 35 (Gary):  
 Right, right. But the right to right to keep, which is to own, and to bear, which is to have with you. But we'll not get into that argument. I wanted to make another point, if I could. I'm not going to argue the common law with you, although I am up to a debate with even a lawyer or a congressman or anybody else that wants to, if you want to, but I don't understand one thing. You're an intelligent person. I consider you an intelligent person after listening to you these last several years. I don't understand how you can ridicule people about using common law when it's apparent that you yourself have not studied the subject. I don't understand that, but
@@ -2869,7 +2885,7 @@ Well, I once took a puff, but I didn't inhale.
 Well, first of all, I would also like to say I am a true believer in your theory of personal experiences. And speaking from my personal experiences, there's been.
 
 [02:32:39] Art Bell:  
-Well, what? Let's try this. What medicinal use for marijuana have you tried?
+Well, what? Let's try this. What medicinal use for marijuana have you tried? I mean-
 
 [02:32:46] Caller 41 (Jeff):  
 Oh, anything from the common cold to the flu to.
@@ -2878,7 +2894,19 @@ Oh, anything from the common cold to the flu to.
 Oh come on.
 
 [02:32:53] Caller 41 (Jeff):  
-This is what I'm talking personally. When I'm talking about legalization, the flu. I'm talking about AIDS and cancer patients and this and that.
+This is what I'm talking personally.
+
+[02:32:56] Art Bell:  
+Common cold?
+
+[02:32:56] Caller 41 (Jeff):  
+When I'm talking about legalization,
+
+[02:32:58] Art Bell:  
+The flu?
+
+[02:32:58] Caller 41 (Jeff):  
+I'm talking about AIDS and cancer patients and this and that.
 
 [02:33:03] Art Bell:  
 AIDS, cancer, corns-you name it. Marijuana is good for anything, huh?
@@ -3148,10 +3176,10 @@ Ah, good morning.
 Good morning.
 
 [02:47:12] Caller 46 (Mike):  
-Yeah, this is Mike from Glendale, California, on seven ninety. K
+Yeah, this is Mike from Glendale, California, on seven ninety.
 
 [02:47:15] Art Bell:  
-A B C.
+K A B C.
 
 [02:47:17] Caller 46 (Mike):  
 Yeah, I would if I were to talk to the Freemen, I'd say. say Freemen, it's time to pack it in. You've captured some media attention. You've made your point. Now come out. You're looking at 5 to 10 years, possibly. At least you get a big trial, book deal, some credibility, a forum for your politics. If you stay in there, you're accomplishing nothing. You're just a group of nobodies with nothing going for them. Who wants to crash bird to cover your tracks?
@@ -3208,7 +3236,7 @@ Yeah, pull a Chernobyl burial on it.
 That's oh well, that that's kind of like the old Alfred Hitchcock things where they would brick people in alive.
 
 [02:49:35] Caller 47 (Chris):  
-No, a of the Amintella Tadello or whatever it is, like old horror story.
+No, a cask of the Amintella Tadello or whatever it is, like old horror story.
 
 [02:49:40] Art Bell:  
 Pretty cruel, actually. It's great to see them.
@@ -3409,7 +3437,7 @@ The other thing is the chupacabra. I was wondering about this. You know, you kno
 Yes.
 
 [02:58:22] Caller 49 (Dave):  
-Virginia Weaver. Okay. Now, what if these things they're like walking syringes? Okay. Basically, if they got a mouth, they've also got to have a digestive system. So they must be having like some kind of a bladder to hold all this blood they're sucking up,
+Sigourney Weaver. Okay. Now, what if these things they're like walking syringes? Okay. Basically, if they got a mouth, they've also got to have a digestive system. So they must be having like some kind of a bladder to hold all this blood they're sucking up,
 
 [02:58:37] Art Bell:  
 Yeah.
@@ -3555,7 +3583,7 @@ You think so?
 [03:05:35] Caller 51 (James):  
 Yep.
 
-[03:05:35] Art Bell:  
+[03:05:44] Art Bell:  
 How's that?
 
 [03:05:45] Caller 51 (James):  
@@ -3565,7 +3593,7 @@ Very, very good. Thanks, Art.
 All right. You're welcome. See you later. Wildcard line, you're on the air.
 
 [03:05:50] Caller 52:  
-Yeah, Art, coming from Anchorage.
+Yeah, Art, calling from Anchorage.
 
 [03:05:52] Art Bell:  
 Yes, sir.

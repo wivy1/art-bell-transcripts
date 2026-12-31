@@ -1144,10 +1144,22 @@ Exactly.
 All right. And so, so you said why, and what did they say?
 
 [01:24:47] Caller 14 (Craig):  
-They just said because of the pills and to counteract the possibility or build up your resistance to chemical nerve agents. Yeah, they said there's a possibility of lingering side effects.
+They just said because of the pills and to counteract the possibility or build up your resistance to chemical nerve agents.
+
+[01:24:56] Art Bell:  
+Yeah?
+
+[01:24:56] Caller 14 (Craig):  
+They said there's a possibility of lingering side effects.
 
 [01:25:01] Art Bell:  
-Lingering side effects that should cause you never to give blood again. I would have a lot of questions about that. I a lot of Gulf War vets were told the same thing.
+Lingering side effects
+
+[01:25:03] Caller 14 (Craig):  
+Yep.
+
+[01:25:03] Art Bell:  
+that should cause you never to give blood again. I would have a lot of questions about that. I a lot of Gulf War vets were told the same thing.
 
 [01:25:11] Caller 14 (Craig):  
 Yeah, that's the question I've had, and like I said, over five years, I've requested my medical records numerous times, and I haven't been able to get them.
@@ -1749,7 +1761,7 @@ Wait a minute. How would you curb population?
 It would be by dictatorship. You would have you you would have no children if you were lesser intelligence, or you would have one or two. It has to come eventually, anyway.
 
 [01:48:08] Art Bell:  
-Oh, children! If you are of lesser, so there would have to be an IQ test, right?
+No children if you are of lesser- So there would have to be an IQ test, right?
 
 [01:48:13] Caller 32:  
 Yes,
@@ -2836,7 +2848,13 @@ Kona didn't get it too bad. We got a few gusts of maybe 30 or 40, but nothing re
 Boy, I'll tell you, the weather is getting strange.
 
 [02:28:28] Caller 62:  
-Yeah. Hey, Art. I love your show. I discovered it about three months ago, around the Courtney Brown.
+Yeah. Hey, Art. I love your show. I discovered it about three months ago
+
+[02:28:34] Art Bell:  
+Mm-hmm.
+
+[02:28:34] Caller 62:  
+around the Courtney Brown.
 
 [02:28:35] Art Bell:  
 Oh yeah,

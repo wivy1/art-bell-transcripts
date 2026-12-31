@@ -896,7 +896,13 @@ So there are levels of hell.
 Yeah, there are various levels, and I believe that the upper level of hell could that it's possible that a spirit could actually remain on the surface, and there is evidence of hauntings even in scripture.
 
 [01:14:09] Art Bell:  
-Wow. So wait a minute now. So you are suggesting that a ghost would be a hellish creature, perhaps, but trapped in hell. All right, at one of the higher levels of hell, not at one of the lower levels of heaven.
+Wow. So wait a minute now. So you are suggesting that a ghost would be a hellish creature, perhaps?
+
+[01:14:19] John Milor:  
+Not hellish, but trapped in-
+
+[01:14:20] Art Bell:  
+Trapped in hell. All right, at one of the higher levels of hell, not at one of the lower levels of heaven.
 
 [01:14:26] John Milor:  
 Yes.

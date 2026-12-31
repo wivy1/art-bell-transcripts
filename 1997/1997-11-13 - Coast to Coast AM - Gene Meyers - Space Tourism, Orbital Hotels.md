@@ -20,7 +20,13 @@ Yes, it is. It is, and the fact that it sounds like such a futuristic, you know,
 Well, let me tell you what we've got now. We've got Mir up there, which is or appears to be an experiment in the limits of mortal terror for human beings, and it is a little bitty place where guys have to just sort of squidgy around to barely even move. So it seems like, and that's very expensive, causing the Russian government to go broke. Then you look at our own space station effort as part of the consortium. The U.S. I think originally estimated it would invest about $8 billion to get the space station up. That number has escalated now to I understand in excess of $80 billion and is on the way up from there. And that's just to get a space station that'll handle I don't know 7, 10 astronauts whatever at a time. You're talking about 300. You've got a lot of explaining to do. How could we possibly get that many people to space?
 
 [00:08:52] Gene Meyers:  
-Well, the idea actually was first generated back in the early '70s when Rockwell International and NASA and a couple of the other aerospace companies started designing the space shuttle, and it centers on the space shuttle's external tank. That's the big orange cylinder that you see attached to its belly when it sits on the launch pad. Right. That cylinder is about as big as a 747 fuselage, and I'm sure even if some of the audience hasn't flown in one, they've certainly seen them on TV commercials and watched the president walking down out of Air Force One, which was a 747. So you get a good sense of the size of this thing. It's hollow, and it's actually carried all the way up into space. Now it's full of liquid hydrogen and liquid oxygen fuel, two odorless liquefied gases that fuel the shuttle's engines all the way up to orbit. The two little rocket boosters under the wings drop off two minutes after launch, and they parachute back, and they're fished out of the ocean and cleaned up and reused. But the shuttle and the external tank stay attached to each other until they climb about 98 or 99% of the way to orbit. Then the external tank is when it's nearly empty, it's released, and the shuttle actually makes a little dip in its orbit to force it back down into the atmosphere. And about an hour after launch, the external tank comes back into the atmosphere off the coast of Hawaii, actually between Hawaii and California, and it has no parachutes, it has no retro rockets, it has no guidance of its own.
+Well, the idea actually was first generated back in the early '70s when Rockwell International and NASA and a couple of the other aerospace companies started designing the space shuttle, and it centers on the space shuttle's external tank. That's the big orange cylinder that you see attached to its belly when it sits on the launch pad.
+
+[00:09:13] Art Bell:  
+Right.
+
+[00:09:14] Gene Meyers:  
+That cylinder is about as big as a 747 fuselage, and I'm sure even if some of the audience hasn't flown in one, they've certainly seen them on TV commercials and watched the president walking down out of Air Force One, which was a 747. So you get a good sense of the size of this thing. It's hollow, and it's actually carried all the way up into space. Now it's full of liquid hydrogen and liquid oxygen fuel, two odorless liquefied gases that fuel the shuttle's engines all the way up to orbit. The two little rocket boosters under the wings drop off two minutes after launch, and they parachute back, and they're fished out of the ocean and cleaned up and reused. But the shuttle and the external tank stay attached to each other until they climb about 98 or 99% of the way to orbit. Then the external tank is when it's nearly empty, it's released, and the shuttle actually makes a little dip in its orbit to force it back down into the atmosphere. And about an hour after launch, the external tank comes back into the atmosphere off the coast of Hawaii, actually between Hawaii and California, and it has no parachutes, it has no retro rockets, it has no guidance of its own.
 
 [00:10:31] Art Bell:  
 It's crap junk.
@@ -62,7 +68,13 @@ And then they could go up these spokes to the central portion.
 Gene, may I ask a question? Why haven't they done that anyway? In other words, with regard to Mir was early, but our planned space station, whatever might come in the future, I always wondered about that. I mean, you could produce artificial gravity in the way you just suggested. Why haven't they done that?
 
 [00:13:10] Gene Meyers:  
-Well, as far as we can tell, and you know, the guys at NASA that made this decision are not real proud of it. But in the '70s, when it was first proposed, NASA's budget was being cut pretty badly. That was at the end of the Nixon and the and through the Ford and the Carter administration, and they really didn't have enough money to finish designing the space shuttle the way they wanted to, that's one reason it's so expensive and complicated to operate. They didn't put enough development money into the front end of it, right? So they've got this big operation money. So when the engineers were pitching it to NASA said, "Well, geez, you know, we don't have enough for the engines now, and you would have to design, really not design, but add smaller versions of the shuttle engines onto the tanks to keep them in orbit." But the engineers had worked all that out how you could do it with pretty cheap components. You wouldn't have to develop any new engines or new guidance system or anything. You just have to attach a couple of pieces to this thing so it'd move around. So they ran out of money. Then in the early '80s, when the shuttles began flying, NASA realized they had to justify the shuttles now because you know it was a very expensive project. It was sold as a space truck, but it didn't haul anything anywhere. So they realized they needed a space station, and they also had to justify the interior cargo space of the shuttle, which was bigger than was really necessary to haul most of the satellites up. So they started designing this small Freedom station that was made up of a bunch of small cylinders that would fit inside the cargo bay, which has about a 12-foot diameter. So part of it was to justify the use of the shuttle. The reason they picked this very peculiar, very small Freedom original Freedom space station but the other thing was that NASA, you know, they're engineers. They're not salespeople. They don't understand marketing. They did apparently in the late '70s go to a couple of big private companies and say, would you and ask them if they'd be interested in leasing portions of one of these big ring stations. And the company said, well, what would we get out of it? And the NASA engineers started talking about the kind of thing David Adair talked about the materials, the new alloys you could produce in space, the dramatic pharmaceuticals that could come out of this, and how it could beat the alloys, the metals in particular, could be something that no other nation on earth could duplicate because you could only make these things under partial or zero gravity conditions. But the companies in the late '70s and even the early '80s didn't believe that there would ever be overseas competition. They didn't think that the Europeans and the Japanese and all of that would actually you know be able to take over the American auto industry and some of these others. So they got shot down on that front, and then when they went to the scientists and researchers, the scientist says, "Oh, geez, that thing is way too big for what we need. The thing it's we only need a small, almost something like a small yacht for the little experiments we want to do. A big ring station like that is, you know, it'd be like the Queen Mary for us." So they convinced NASA that they only needed something small, not something as big and dramatic as this. And also remember, at that time, they hadn't tested the shuttles very well. They flew four or five flights by 1984. Right. So the tourism industry would you know they wanted to know the costs. They wanted to know how you would get the people up and back. And there actually were designs back then for a passenger compartment that would fit in the cargo bay. That could carry 84 passengers at one time.
+Well, as far as we can tell, and you know, the guys at NASA that made this decision are not real proud of it. But in the '70s, when it was first proposed, NASA's budget was being cut pretty badly. That was at the end of the Nixon and the and through the Ford and the Carter administration, and they really didn't have enough money to finish designing the space shuttle the way they wanted to, that's one reason it's so expensive and complicated to operate. They didn't put enough development money into the front end of it, right? So they've got this big operation money. So when the engineers were pitching it to NASA said, "Well, geez, you know, we don't have enough for the engines now, and you would have to design, really not design, but add smaller versions of the shuttle engines onto the tanks to keep them in orbit." But the engineers had worked all that out how you could do it with pretty cheap components. You wouldn't have to develop any new engines or new guidance system or anything. You just have to attach a couple of pieces to this thing so it'd move around. So they ran out of money. Then in the early '80s, when the shuttles began flying, NASA realized they had to justify the shuttles now because you know it was a very expensive project. It was sold as a space truck, but it didn't haul anything anywhere. So they realized they needed a space station, and they also had to justify the interior cargo space of the shuttle, which was bigger than was really necessary to haul most of the satellites up. So they started designing this small Freedom station that was made up of a bunch of small cylinders that would fit inside the cargo bay, which has about a 12-foot diameter. So part of it was to justify the use of the shuttle. The reason they picked this very peculiar, very small Freedom original Freedom space station but the other thing was that NASA, you know, they're engineers. They're not salespeople. They don't understand marketing. They did apparently in the late '70s go to a couple of big private companies and say, would you and ask them if they'd be interested in leasing portions of one of these big ring stations. And the company said, well, what would we get out of it? And the NASA engineers started talking about the kind of thing David Adair talked about the materials, the new alloys you could produce in space, the dramatic pharmaceuticals that could come out of this, and how it could beat the alloys, the metals in particular, could be something that no other nation on earth could duplicate because you could only make these things under partial or zero gravity conditions. But the companies in the late '70s and even the early '80s didn't believe that there would ever be overseas competition. They didn't think that the Europeans and the Japanese and all of that would actually you know be able to take over the American auto industry and some of these others. So they got shot down on that front, and then when they went to the scientists and researchers, the scientist says, "Oh, geez, that thing is way too big for what we need. The thing it's we only need a small, almost something like a small yacht for the little experiments we want to do. A big ring station like that is, you know, it'd be like the Queen Mary for us." So they convinced NASA that they only needed something small, not something as big and dramatic as this. And also remember, at that time, they hadn't tested the shuttles very well. They flew four or five flights by 1984.
+
+[00:16:38] Art Bell:  
+Right.
+
+[00:16:38] Gene Meyers:  
+So the tourism industry would you know they wanted to know the costs. They wanted to know how you would get the people up and back. And there actually were designs back then for a passenger compartment that would fit in the cargo bay. That could carry 84 passengers at one time.
 
 [00:16:56] Art Bell:  
 Really.
@@ -125,7 +137,13 @@ I think, geez, how long is it going to be before I can buy one of those things?
 Well, yeah, you've got it. Here it is, and it's. I've had to keep my mouth shut because you know before we sell something we take a look at everything that's on the market, and there's a big difference between company A, B, C, D, E, and F, and we wanted to find the best, so it took a long time. Anyway, getting back to tourism in space, what you are proposing is that the external tank, that big orange sucker, that is carries the shuttle into orbit, not in fact be sent back to Earth to burn up and crash into the waters between Hawaii and the U.S., but instead, be kept in space, and it's big. It's about size space wise of a 747. And you are proposing somewhere about 12, I guess, be in effect welded together, not really, but joined together. And then you would have this giant circle with spokes, kind of like the 2001 movie portrayed. That would spin, providing on the outside of the ring about half gravity or so, or depending on how fast you were spinning. And then, of course, in the middle, there would be zero g. And you're proposing that we do all. What do you suppose, Gene, that it would cost? Actually cost to construct that aspect of it, to construct the tourist location itself.
 
 [00:29:25] Gene Meyers:  
-Well, now just for comparison here, you've mentioned this International Space Station, and NASA has been designing and redesigning for the last 15 years. Right, that thing is going to end up costing roughly $100 billion. We've already spent $40 billion on redesign since the program started. It's going to cost about 100 billion to build, launch, and supply over a 10-year lifetime. The first of these big external tank ring stations, or the International Station, by the way, as you mentioned, will hold about eight people. These ring stations, these external tank ring stations, which we call space islands, would cost the first one would cost roughly $10 billion. See. The second one would be about 6 billion, and then from that point on, they'd be about 4 billion each.
+Well, now just for comparison here, you've mentioned this International Space Station, and NASA has been designing and redesigning and redesigning for the last 15 years.
+
+[00:29:35] Art Bell:  
+Right.
+
+[00:29:36] Gene Meyers:  
+That thing is going to end up costing roughly $100 billion. We've already spent $40 billion on redesign since the program started. It's going to cost about 100 billion to build, launch, and supply over a 10-year lifetime. The first of these big external tank ring stations, or the International Station, by the way, as you mentioned, will hold about eight people. These ring stations, these external tank ring stations, which we call space islands, would cost the first one would cost roughly $10 billion. See. The second one would be about 6 billion, and then from that point on, they'd be about 4 billion each.
 
 [00:30:20] Art Bell:  
 You mean you're talking now about completed islands?
@@ -326,7 +344,13 @@ Well, I kind of saw this as being an exclusively American project from beginning
 Sure,
 
 [00:48:16] Gene Meyers:  
-They would need electricians and plumbers, and you know the same sort of entertainers, right? The whole nine yards medical personnel.
+They would need electricians and plumbers, and you know the same sort of-
+
+[00:48:21] Art Bell:  
+Entertain- entertainers?
+
+[00:48:22] Gene Meyers:  
+Entertainers, right. The whole nine yards, medical personnel.
 
 [00:48:26] Art Bell:  
 Now here's a very serious problem. You said that the cabins would be in zero g, or at least some of the cabins would be in the zero g portion of the station, right?
@@ -668,7 +692,19 @@ Oh, it'd be enormous. We lost about 500,000 jobs in aerospace jobs in California
 Sure.
 
 [01:14:08] Gene Meyers:  
-So the shipyards could actually build the external tanks. There's nothing magical about it. It's a pretty straightforward construction thing, and they could add these little these aft cargo carriers, you know, that I was talking about the little sort of a trunk that goes in the end. Right. They could build those whole structures actually for quite a bit less than Martin Marietta is charging. They're selling their tanks now for about 40 million each. The shipyards could build them for half that price with all the electronics, you know, and all that built into it. And then of course they would be in a very good position to design the life support system for the whole station because they have to worry about you know plumbing and electrical things on the cruise ships and the in the you know the submarines and that that they do.
+So the shipyards could actually build the external tanks. There's nothing magical about it. It's a pretty straightforward construction thing, and they could add these little these aft cargo carriers, you know, that I was talking about?
+
+[01:14:22] Art Bell:  
+Yes.
+
+[01:14:22] Gene Meyers:  
+The little sort of a trunk that goes in the end.
+
+[01:14:24] Art Bell:  
+Right.
+
+[01:14:25] Gene Meyers:  
+They could build those whole structures actually for quite a bit less than Martin Marietta is charging. They're selling their tanks now for about 40 million each. The shipyards could build them for half that price with all the electronics, you know, and all that built into it. And then of course they would be in a very good position to design the life support system for the whole station because they have to worry about you know plumbing and electrical things on the cruise ships and the in the you know the submarines and that that they do.
 
 [01:14:57] Art Bell:  
 Gene, you're on the air right now. Everywhere NASA is. 
@@ -1637,10 +1673,22 @@ So you're saying all of this could be vastly improved in a second generation, wh
 Right. The Russians had some. They actually built a space shuttle called Buran. They only had one of them, and they launched it unmanned because they didn't have the life support systems finished inside. But they had some very good ideas about assembling these things horizontally, which would you know make a lot of sense for the passengers. They'd lay down the boosters and the external tank, and then sort of lower the shuttle on it with the same sort of cranes that move cargo off ships, and then simply you know tilt the thing up on the launch pad and away it goes. So it's you know it wouldn't be something they could do in a couple of minutes or a couple of hours, but it would certainly cut the preparation time down by several weeks.
 
 [02:35:21] Caller 5 (Dave):  
-Now, do you kind of along the same lines? Martin Marietta is building a new, I believe, it's X-33. Right. How is that? Is it the VentureStar that's going to turn into the X-33? Is a prototype.
+Now, do you kind of along the same lines? Martin Marietta is building a new, I believe, it's X-33.
+
+[02:35:28] Gene Meyers:  
+Right.
+
+[02:35:30] Caller 5 (Dave):  
+How is that? Is it the VentureStar that's going to turn into? The X-33's a prototype.
 
 [02:35:34] Gene Meyers:  
-Right. I believe it's a prototype for a what they hope will be a space plane. Even Vice President Gore has said that that thing is supposed to be commercially ready to carry tourists into space by 2005. But none of those guys, Clinton or Gore or even Gingrich, talk about where the tourists are going to go. The space plane that that X-33 that you're talking about will only hold about version will hold somewhere between 25 and 50 passengers, but it's going to be pretty expensive to operate because it will not have a an external tank that could be sold in orbit. The thing is going to take off, you know, like a regular plane in an air.
+Right.
+
+[02:35:35] Caller 5 (Dave):  
+I believe it-
+
+[02:35:35] Gene Meyers:  
+It's a prototype for what they hope will be a space plane. Even Vice President Gore has said that that thing is supposed to be commercially ready to carry tourists into space by 2005. But none of those guys, Clinton or Gore or even Gingrich, talk about where the tourists are going to go. The space plane that that X-33 that you're talking about will only hold about version will hold somewhere between 25 and 50 passengers, but it's going to be pretty expensive to operate because it will not have a an external tank that could be sold in orbit. The thing is going to take off, you know, like a regular plane in an air.
 
 [02:36:14] Art Bell:  
 Everybody, bear in mind that this external tank could be sold once it reaches orbit instead of thrown back into the ocean, reentering and burning up and destroying itself and going into the ocean. It could be sold for enough money to actually more than pay for the launch, more than pay for the launch. Bear that in mind. Wildcard line, you're on the air with Gene Meyers.
@@ -1655,10 +1703,22 @@ Hi.
 First of all, I got a conceptual idea that maybe I'd get Gene's take on it for the space station. In your opinion, Gene, why would it or wouldn't it be possible to design an inflatable space station specifically designed to absorb energy of, let's say, micro meteors and docking mishaps, not unlike the bulletproof vest that, for the most part, would essentially eliminate the weight load of earthbound takeoffs and delivery into orbital placency. And then I got another question.
 
 [02:37:07] Gene Meyers:  
-Well, there's been a number of studies done on inflatable stations. I think one problem that they're one one area that they're concerned with is the radiation protection you could get in any kind of an you know through any kind of an inflatable wall. It wouldn't have the mass that a heavy external tank would have as far as. Well, if you didn't give it the mass, it wouldn't have it. Right, right, but you know that wouldn't be enough to slow down some of the you know the solar radiation that that is there in orbit.
+Well, there's been a number of studies done on inflatable stations. I think one problem that they're one one area that they're concerned with is the radiation protection you could get in any kind of an you know through any kind of an inflatable wall. It wouldn't have the mass that a heavy external tank would have as far as-
+
+[02:37:27] Caller 6:  
+Well, if you didn't give it the mass, it wouldn't have it.
+
+[02:37:30] Gene Meyers:  
+Right, right, but you know that wouldn't be enough to slow down some of the you know the solar radiation that that is there in orbit.
 
 [02:37:37] Art Bell:  
-Yeah, that's a very important point. You've got to be protected.
+Yeah, that's a very important point.
+
+[02:37:39] Caller 6:  
+Okay.
+
+[02:37:39] Art Bell:  
+You've got to be protected.
 
 [02:37:40] Caller 6:  
 How under your conceptual space station would you create an emergency design protocol aside from the thrusters to avoid collision scenarios?
@@ -1769,10 +1829,10 @@ Jump on board.
 Oh, I couldn't agree more. Anything else, ma'am?
 
 [02:52:44] Caller 7 (Melody):  
-Yeah, no. I was just curious as to whether he had thought about going to these companies. You spoke of Bill Gates.
+Yeah, no. I was just curious as to whether he had thought about going to these companies. You spoke of Bill Gates. I was wondering if-
 
 [02:52:52] Gene Meyers:  
-I was wondering if it's very tough for a guy like me, a fairly you know small fish, to get very far up in the Microsoft organization. I've also approached Nike. You know, I think they're up in your neck of the woods there about this. But the first thing they look for is how much public interest is there. You know, who knows about this already? There, they want to. You know, they want the ship to set sail, and then they want to get on board, which I understand. You know, it's they've got a they must get a thousand proposals a week for you know flashy ideas that people say will make them a million bucks.
+It's very tough for a guy like me, a fairly you know small fish, to get very far up in the Microsoft organization. I've also approached Nike. You know, I think they're up in your neck of the woods there about this. But the first thing they look for is how much public interest is there. You know, who knows about this already? There, they want to. You know, they want the ship to set sail, and then they want to get on board, which I understand. You know, it's they've got a they must get a thousand proposals a week for you know flashy ideas that people say will make them a million bucks.
 
 [02:53:25] Art Bell:  
 And well, I sat here scratching my head about the best way to do this, and then you thought of calling the booking companies, the tourist travel agents, and so forth. Then I thought of calling directly to the cruise lines, but they're already thinking about it. I think the best way to go about this is to get a ton of publicity, and that'll push it. That'll push it like nothing else could.
@@ -1826,7 +1886,13 @@ Yeah, Art, this is a really exciting idea.
 It sure is.
 
 [02:55:40] Caller 9 (Vince):  
-And I really think it's going to work. The lady earlier, lady there, she had mentioned the stock offering. I think that it's really an idea whose time has come. In you know, considering how Netscape has done and some of these other IPOs, new stock offerings, right? I think it's really an idea. You know, market. I think the market could sell it. I think you know the public would buy into this. You know, the first space company operating in space.
+And I really think it's going to work. The lady earlier, lady there, she had mentioned the stock offering. I think that it's really an idea whose time has come. In you know, considering how Netscape has done and some of these other IPOs, new stock offerings.
+
+[02:55:56] Gene Meyers:  
+Right.
+
+[02:55:57] Caller 9 (Vince):  
+I think it's really an idea. You know, market. I think the market could sell it. I think you know the public would buy into this. You know, the first space company operating in space.
 
 [02:56:07] Gene Meyers:  
 Yeah, I don't know my way around you know financial mechanisms like this too much. I've had a couple of people explain to me what real estate investment trusts are. These REITs that that actually there's a couple of big ones based right up there in Chicago. These are groups of investors that put their money together to buy commercial buildings, and then the building will be leased out either as a hotel or as a manufacturing thing or an office complex. But that that mechanism it's got some real tax advantages to it, and they think that a space station could actually be financed using these REIT using this type of approach, which is a little simpler than you know the stock market offerings. So there's some mechanisms out there. If there's any of our listeners that you know that sort of move through those circles, I'd be more than happy to you know talk to them and look at any suggestions they might have on how this you know financing might be arranged.

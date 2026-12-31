@@ -2573,16 +2573,22 @@ It's the boy. There is no tactful way to say this. It is the drowning of a littl
 There it is. I'm not going to play that one again. I, you know, the hearing the voices was very difficult. There was hum in that recording, yeah, which is too bad. Clearly, though, the water that was easy to hear.
 
 [02:41:01] Jimmy Chunga:  
-You know, when we first found that, we listened to it as a group, and there wasn't a dry eye in the room.
+You know, when we first found that, we listened to it as a group, and not one- there wasn't a dry eye in the room.
 
 [02:41:10] Brendan Cook:  
 Yeah,
 
 [02:41:10] Jimmy Chunga:  
-As we heard that. In fact, there was a debate between you know Brendan, Barbara, and myself, as to whether or not that was ever going to see the light of day, we almost just erased it and said, you know what, that's too much, that's way too much.
+As we heard that. In fact, there was a debate between-
 
-[02:41:25] Art Bell:  
-Yeah, Barbara, who is not in favor of this angle of the whole thing, I would have imagined probably would not have wanted to play that.
+[02:41:13] Art Bell:  
+That's horrible.
+
+[02:41:14] Jimmy Chunga:  
+You know, Brendan, Barbara, and myself, as to whether or not that was ever going to see the light of day, we almost just erased it and said, you know what, that's too much, that's way too much.
+
+[02:41:24] Art Bell:  
+Yeah. Yeah, Barbara, who is not in favor of this angle of the whole thing, I would have imagined probably would not have wanted to play that.
 
 [02:41:35] Brendan Cook:  
 She didn't. No, she didn't at all. And

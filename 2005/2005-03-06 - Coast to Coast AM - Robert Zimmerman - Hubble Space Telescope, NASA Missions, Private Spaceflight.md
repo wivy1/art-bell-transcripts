@@ -185,10 +185,10 @@ He did say- Oh yeah, he did say that he thought it was politically motivated, an
 Well, I think they are politically motivated, and frankly, Art, I believe you are because you claim the subjectivity that you have disagreements with Bush, but your supposed disagreement is to be more Bush than
 
 [00:17:45] Art Bell:  
-I did not-
+I did not vo-
 
 [00:17:46] Caller 5:  
-More war monger.
+More warmonger.
 
 [00:17:47] Art Bell:  
 I did not vote for President Bush, and I'll tell you why. Because President Bush is going to put nuclear waste here in Nevada, whereas the other candidate had promised that he would not let it happen. Most politics, sir, is local, and if you lived in Nevada, you might well have felt exactly the way I did.

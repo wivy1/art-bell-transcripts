@@ -1122,7 +1122,13 @@ No, no, no, no, I don't
 You know, encourage suicide. So
 
 [01:46:38] Art Bell:  
-No, of course not. I just, in other words, you're saying those people cross in much
+No, of course not. I just-
+
+[01:46:39] Jeffrey Wands:  
+Yeah.
+
+[01:46:40] Art Bell:  
+In other words, you're saying those people cross in much-
 
 [01:46:43] Jeffrey Wands:  
 They get across, absolutely. You know, they get across. They get settled. They understand cognitively in a way what they've done, why they've done it.

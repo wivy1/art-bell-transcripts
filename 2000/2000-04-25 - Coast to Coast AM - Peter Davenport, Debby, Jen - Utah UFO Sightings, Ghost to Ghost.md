@@ -806,16 +806,28 @@ Right away.
 So, we from the all-artist building wish you and all your 15 million listeners good luck.
 
 [00:34:43] Art Bell:  
-I liked it. Thank you very much, and I really particularly appreciate the story about the artist who painted-
+I like- Thank you very much, and I really-
+
+[00:34:45] Caller 2:  
+Yes.
+
+[00:34:45] Art Bell:  
+Particularly appreciate the story about the artist who painted-
 
 [00:34:48] Caller 2:  
 I don't need to be unfriendly.
 
 [00:34:50] Art Bell:  
-Who painted the ghost. And apparently, the ghost did like the painting.
+Who painted the ghost.
+
+[00:34:53] Caller 2:  
+Yes.
+
+[00:34:53] Art Bell:  
+And apparently, the ghost did like the painting, but-
 
 [00:34:55] Caller 2:  
-But yes, yes.
+Yes, yes.
 
 [00:34:57] Art Bell:  
 Again,
@@ -1295,7 +1307,7 @@ Because it's an oval clock.
 Oh, I see.
 
 [01:03:19] Caller 6 (Joanne):  
-You see what I'm saying? So I look for every logical.
+You see what I'm saying? So I look for every logical explanation.
 
 [01:03:22] Art Bell:  
 Yeah, but you would have heard that six ways from Sunday.
@@ -2261,7 +2273,7 @@ That's very true.
 Oh, brother.
 
 [01:53:32] Caller 13 (Stephen):  
-I don't. I don't think that these were dead people, though. I think it was, you know, angelic or angelic and demonic beings, whether going against each other, you know, the angelic beings trying to protect us. I haven't fogged that.
+I don't. I don't think that these were dead people, though. I think it was, you know, angelic or angelic and demonic beings, whether going against each other, you know, the angelic beings trying to protect us. I haven't the foggiest idea.
 
 [01:53:46] Art Bell:  
 Maybe some kind of war going on in there.
@@ -2408,7 +2420,7 @@ Yes, sir.
 How's life been?
 
 [02:07:29] Caller 15:  
-Oh, well, it's been all right. Like I said, it's art. I'd like to thank you for many, many, many years of outstanding radio programs.
+Oh, well, it's been all right. Like I said, it's- Art, I'd like to thank you for many, many, many years of outstanding radio programs.
 
 [02:07:41] Art Bell:  
 Okay, well, thank you very much, sir.
@@ -2654,7 +2666,7 @@ You're welcome, sir.
 And good night to you. Oh my. Hey, Art. Since this is your last Ghost to Ghost on Coast to Coast, I thought I'd relate an interesting event that occurred several years ago. My friend's cousin lived in an old house in Trenton, New Jersey, that had been moved from Bordentown, New Jersey. It was previously used by Napoleon and his brother on visits to the area. Now, this story is not about Napoleon or his brother, but rather concerns the occupants of that house at around the same time. See, my friend's cousin had decided to remodel the house and appropriate the attic as a bedroom for their daughter. As her husband began the remodel, a series of peculiar incidents also began. This is sure sounding familiar. They included bedroom drawers being emptied and contents strewn about, cold spots in the home, and her husband being pushed down the attic steps. As we are particularly sensitive to ghostly activities, she called us to please come over and see if we could determine what or who could be causing these frightening actions. Arriving at her home, we proceeded to the attic where I saw a young girl about fourteen or fifteen curled up in a corner. She seemed very distraught. During our dialogue, I asked her what was upsetting her, and she replied, "I've lost my ring. It's very special to me. And what is going to happen to me?" she said. "He's giving my room to someone else." I assured her there was a better place for her, and before she was led to the light, I asked her name. "Sarah Cunningham," she replied. I related what Sarah had told me to my friend's cousin, who immediately turned a ghastly white and quickly left the room to retrieve something from her kitchen. "I found this morning," she said. "I don't know where it came from or who it belongs to," and handed me a beautiful amethyst ring. About size five that she found in the kitchen faucets. I examined the ring and inside found the initials S C. Note the house was also part of the tunnels that Napoleon had constructed to aid his escape in the event it was needed. An interesting article on the house ran in either the Trenton Times or the Trentonian at the time the house was moved from Bordentown to its present location. I have a photocopy of the article, but it's very poor and not scannable. Cheerio, Barb in Pennsylvania. Thanks, Barb. First-time caller line, you're on the air. Hi.
 
 [02:22:34] Caller 18 (Travis):  
-Hey, Art. This is Travis in Cortil.
+Hey, Art. This is Travis in Quartz Hill.
 
 [02:22:36] Art Bell:  
 Hi, Travis.
@@ -3080,13 +3092,19 @@ Yes.
 He died in one of the rooms. Two weeks later, this one girl moved in. Also a native, young native girl who's having lots of problems and stuff, and she moved right to the room less than two weeks after he died. And she spent the next three months sleeping downstairs in the lobby.
 
 [02:51:33] Art Bell:  
-I don't blame her a bit.
+I don't blame her a bit. She's my kind of-
 
 [02:51:34] Caller 22 (Trevor):  
-She's my. No, she had no idea. That's the thing, Art.
+She- No, she had no idea. That's the thing, Art. No one told her.
 
 [02:51:37] Art Bell:  
-No one told her. I gotta run. We're out. All right. Thank you very much. And I'll be watching. Oh yeah!
+Listen, I gotta run. We're out of-
+
+[02:51:39] Caller 22 (Trevor):  
+All right.
+
+[02:51:39] Art Bell:  
+Thank you very much. And I'll be watching.
 
 [02:52:22] Art Bell:  
 Oh, I tell you, this computer, it's really doing weird stuff tonight, and I'm not surprised. I'm really not surprised at all. When we talk of the things that we have talked of this night, strange things happen. It's like an invitation. Every time, never fails. First-time caller line, you're on the air. Hi.

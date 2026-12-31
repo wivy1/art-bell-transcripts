@@ -83,7 +83,7 @@ Yeah, you know what you're doing is dangerous. I mean, if what you're saying is 
 Well, I don't care about that. You know, I've been I've run the gauntlet on this stuff, and I've had plenty of threats aimed my way. But what I don't like is an ex-public official who I provided a pro bono, unpaid briefing for. In other words, this was not something we were doing under contract, and we have done this with many officials. And I don't appreciate it coming back where a letter is written to me, and then it's leaked by someone else working with this man, Mr. Woolsey, to a news service. And of course, I would never have approached this. One of the things that they accuse me of in this letter is bad manners. Well, you know, anyone who has ever worked with me knows that that is the last thing.
 
 [00:13:20] Art Bell:  
-Give me bad manners.
+Excuse me, bad manners?
 
 [00:13:21] Steven M. Greer:  
 Yes, it uses the word. Let me use the word that the my conduct in writing this introduction to my book contravenes accuracy and simple manners.
@@ -384,8 +384,8 @@ Certainly have, and my sense of it is as follows: that what we see right now is 
 [00:50:32] Art Bell:  
 Well, we're actually already in the middle of a crash. I mean, we're down 10% now.
 
-[00:50:36] Charles Ostman:  
-At the front edge of one, and lots of arguments ensue about the shape of the curve.
+[00:50:35] Charles Ostman:  
+Well, I think, at the front edge of one, and lots of arguments ensue about the shape of the curve and the steepness and all that.
 
 [00:50:41] Art Bell:  
 Well, a lot of the economists think, look, it's 10% already. It might be 15, worst case 20, and then it's going to come back.
@@ -1627,7 +1627,13 @@ Yeah, I understand this, and she has a particular way of being. But nonetheless,
 Correct.
 
 [02:28:23] Charles Ostman:  
-All these things, including water table changes, changes in soil. I mentioned earlier the huge sort of agribusiness conglomerate that terraform an entire area of land that completely changes the ecology, et cetera. Okay, fine. So all these things added together create this unusual circumstance. Never happened before in history that we know about. So of course, a lot of new microbes are going to suddenly pop up. But that was then. What we have now is the ability to take that a lot further. If one were to choose to synthetically sort of just invent the microbe to suit the purpose in question, so the answer to this question goes as follows: It is my belief that if we were to prepare for the potential of a biological attack, and this is why I go back 20 years ago.
+All these things, including water table changes, changes in soil. I mentioned earlier the huge sort of agribusiness conglomerates that terraform an entire area of land that-
+
+[02:28:34] Art Bell:  
+That's right.
+
+[02:28:34] Charles Ostman:  
+Completely changes the ecology, et cetera. Okay, fine. So all these things added together create this unusual circumstance. Never happened before in history that we know about. So of course, a lot of new microbes are going to suddenly pop up. But that was then. What we have now is the ability to take that a lot further. If one were to choose to synthetically sort of just invent the microbe to suit the purpose in question, so the answer to this question goes as follows: It is my belief that if we were to prepare for the potential of a biological attack, and this is why I go back 20 years ago.
 
 [02:29:08] Art Bell:  
 Yes.

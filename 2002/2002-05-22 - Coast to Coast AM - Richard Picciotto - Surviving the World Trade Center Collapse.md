@@ -1328,10 +1328,16 @@ So actually though,
 Our pace saved it, saved me, saved us.
 
 [01:42:30] Art Bell:  
-Yeah, because if you'd have been just a little quicker,
+Yeah, because if you'd have been just a little quicker, you'd been dead.
 
 [01:42:34] Richard Picciotto:  
-You'd been dead. You'd been dead for sure. Yeah, we would have been in the lobby or outside, and when the building came down and a little slower, you know, I was on
+We would have-
+
+[01:42:35] Art Bell:  
+You'd been dead for sure.
+
+[01:42:35] Richard Picciotto:  
+Yeah, we would have- Yeah, we would have been in the lobby or outside, and when the building came down and a little slower, you know, I was on
 
 [01:42:44] Art Bell:  
 Either way.

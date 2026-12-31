@@ -131,7 +131,7 @@ I also feel that some things have emerged on our side that are extremely disturb
 They knew. In other words, they were passing on intentionally disinformation.
 
 [00:10:19] Whitley Strieber:  
-Well, yeah, that they were passing on information that was being generated essentially within the KGB, which is why the United States did not understand that the Soviet Union was falling until and that's the reason that's so disturbing. Is this? It means to me. I mean, I know a fair amount about the intelligence community. James Angleton was struggling for years to try to find a mole within the CIA. He felt that the CIA had been turned. [unclear: James painted it for babies.] 
+Well, yeah, that they were passing on information that was being generated essentially within the KGB, which is why the United States did not understand that the Soviet Union was falling until it actually happened. And that's the reason that's so disturbing, is this: it means to me- I mean, I know a fair amount about the intelligence community. James Angleton was struggling for years to try to find a mole within the CIA. He felt that the CIA had been turned. [unclear: James painted it for babies.] 
 
 My problem is this: the people who were there are still mostly a lot of them are still there now. If they are knowingly passing information that was that that that was handed to them by the KGB to the administration, not telling the administration that this stuff tainted. Not telling the National Security Agency and the Defense Department that it's no good. Why aren't they KGB agents? Who do they serve?
 

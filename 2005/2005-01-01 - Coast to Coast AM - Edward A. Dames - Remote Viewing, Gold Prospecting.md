@@ -637,7 +637,13 @@ We started out. My team started out in Flagstaff, Arizona. For those of your lis
 Like a psychic GPS?
 
 [00:48:24] Edward A. Dames:  
-Oh, it works better than that. Yeah, better than that. Yeah, we can program the locations after we derive them, which takes about 72 hours average. Program the location right into our handheld GPS and go after it. So we chose, well, we wanted to do a photo op in front of your gate with a nice stash of loot in the back of a car, what we chose was a stagecoach robbery for our first mission, 1879 stagecoach robbery up in the Flagstaff area. 22 gold bars, about $200,000 in gold coins, and that's 1879.
+Oh, it works better than that. Yeah, but-
+
+[00:48:27] Art Bell:  
+Better than that.
+
+[00:48:28] Edward A. Dames:  
+Yeah, we can program the locations after we derive them, which takes about 72 hours average. Program the location right into our handheld GPS and go after it. So we chose, well, we wanted to do a photo op in front of your gate with a nice stash of loot in the back of a car, what we chose was a stagecoach robbery for our first mission, 1879 stagecoach robbery up in the Flagstaff area. 22 gold bars, about $200,000 in gold coins, and that's 1879.
 
 [00:49:03] Art Bell:  
 A definite substantial stash.

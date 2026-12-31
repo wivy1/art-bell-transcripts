@@ -1526,10 +1526,16 @@ We all know. We've all held as children. We've held magnets in our hands.
 Sure.
 
 [01:09:40] David Anderson:  
-And we know that if you put two poles together, sometimes they'll push away. Sometimes they will attract each other. Now, if you hold them very close in your hands, it works fine. Well, what happens if you stand on one side of the room and you put the magnet on the other side and you rotate it around? It will have no effect on the magnet on the other side. What happens if you take one magnet and put it in Los Angeles and one in New York? Obviously, it's not going to have any effect. Now, if you could build magnets that were, you know, extremely powerful, is it possible? Yes, it's possible within the laws of physics, but it's very impractical. Then you take the same time. So that's magnetism. Well, what about electricity or electric fields? When the first radio came, it was a simple spark that would transmit energy only a few feet. Could you do the same thing and use just an electric field to send a signal from Los Angeles to New York, the answer is yes, but it would take a massive amount of energy. But what we know today,
+And we know that if you put two poles together, sometimes they'll push away. Sometimes they will attract each other. Now, if you hold them very close in your hands, it works fine. Well, what happens if you stand on one side of the room and you put the magnet on the other side and you rotate it around? It will have no effect on the magnet on the other side. What happens if you take one magnet and put it in Los Angeles and one in New York? Obviously, it's not going to have any effect. Now, if you could build magnets that were, you know, extremely powerful, is it possible? Yes, it's possible within the laws of physics, but it's very impractical. Then you take the same time. So that's magnetism.
+
+[01:10:19] Art Bell:  
+Yes.
+
+[01:10:19] David Anderson:  
+Well, what about electricity or electric fields? When the first radio came, it was a simple spark that would transmit energy only a few feet. Could you do the same thing and use just an electric field to send a signal from Los Angeles to New York, the answer is yes, but it would take a massive amount of energy. But what we know today, there's a coupling-
 
 [01:10:36] Art Bell:  
-You mean an electric field? You mean, for example, the old spark generator?
+You mean an electric field? You mean, for example, the old spark generators?
 
 [01:10:40] David Anderson:  
 Exactly.
@@ -1937,7 +1943,7 @@ Excellent.
 All right. Later.
 
 [01:40:50] David Anderson:  
-It was nice speaking with you.
+Richard, it was nice speaking with you.
 
 [01:40:51] Art Bell:  
 All right. Well, so some of that does kind of sound like some of what you have done, although using a different plan.

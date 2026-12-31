@@ -984,7 +984,13 @@ The Information Awareness Office.
 Admiral Poindexter.
 
 [01:23:39] Art Bell:  
-Yeah, of all people. I mean, why did they pick Admiral Poindexter? I mean, you know, several felony counts with Iran-Contra, and he's going to head this thing up now. Which PR genius thought that up?
+Yeah, of all people. I mean,
+
+[01:23:41] Howard Rheingold:  
+Yeah.
+
+[01:23:41] Art Bell:  
+Why did they pick Admiral Poindexter? I mean, you know, several felony counts with Iran-Contra, and he's going to head this thing up now. Which PR genius thought that up?
 
 [01:23:52] Howard Rheingold:  
 Well, I think that they don't really need PR. People are willing to trade their privacy for security.

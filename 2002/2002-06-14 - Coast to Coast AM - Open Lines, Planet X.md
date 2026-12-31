@@ -569,7 +569,13 @@ I have listened to you for a number of years and remember, you know, his convers
 I know. Do you remember when he said there was deep corruption and evil within the Catholic Church?
 
 [00:52:45] Caller 9 (Cheryl):  
-Exactly, and that was my point, Art. I have always wondered if Father Malachi really died of natural causes, and I hope that that was the case and that there was nothing, you know, nothing sinister in regard to that. But I agree with you. The third secret that was released is a joke.
+Exactly.
+
+[00:52:46] Art Bell:  
+Remember that?
+
+[00:52:47] Caller 9 (Cheryl):  
+And that was my point, Art. I have always wondered if Father Malachi really died of natural causes, and I hope that that was the case and that there was nothing, you know, nothing sinister in regard to that. But I agree with you. The third secret that was released is a joke.
 
 [00:53:04] Art Bell:  
 Yeah.
@@ -1673,13 +1679,19 @@ Yeah, it's nice to hear something that's not really out there anywhere else.
 You probably want to hear Rush do a show on what are you going to do at the end of the world, but
 
 [01:30:50] Caller 21:  
-Yeah.
+Yeah, exactly.
 
 [01:30:51] Art Bell:  
 Anyway, the question is, what would you do?
 
 [01:30:53] Caller 21:  
-Well, for me myself, financially, I you know don't have a lot of money, so I just stock up on what foods and I could. And I live in Lakewood, Colorado, so we're pretty close to the mountains. You're close. And I just head up there and hope hope everything would work out okay.
+Well, for me myself, financially, I you know don't have a lot of money, so I just stock up on what foods and I could. And I live in Lakewood, Colorado, so we're pretty close to the mountains.
+
+[01:31:07] Art Bell:  
+You're close to- close to the fire.
+
+[01:31:07] Caller 21:  
+And I'd just head up there and hope hope everything would work out okay.
 
 [01:31:12] Art Bell:  
 Maybe you could find a real good burned out area in that fire that's going on right now.
@@ -2487,10 +2499,10 @@ So yeah, so I mean, really, what I'm getting this morning is that mass death, if
 Yes.
 
 [02:03:38] Art Bell:  
-You know, you would think that 1 out of 10 people somehow would band together and try to do something good, but no, they'd all have guns. They'd be shooting at each other, and and
+You know, you would think that 1 out of 10 people somehow would band together and try to do something good, but no, they'd all have guns. They'd be shooting at each other, and-
 
 [02:03:49] Caller 28 (Natalie):  
-In the last days is when you're supposed to be proving your worth as having the soul that God supposedly gave us. How how better else to prove that you have what it takes to go to heaven than to help your neighbor, help you know your friend, your family.
+And in the last days is when you're supposed to be proving your worth as having the soul that God supposedly gave us. How how better else to prove that you have what it takes to go to heaven than to help your neighbor, help you know your friend, your family.
 
 [02:04:06] Art Bell:  
 Oh, that's true. If you believe in heaven, right?
@@ -3102,7 +3114,7 @@ Could be, but there's another thing about birds. You know, occasionally when the
 Yes, but that doesn't destroy you. We can clean that up. What about cars too? They speed along on the freeway, and most of the time we miss each other. But when we don't, I don't believe there are any accidents. That we are like a magnet drawn to each other because of our thoughts and minds on other things that are stressing us out, and then we pull to something and collide.
 
 [02:29:54] Art Bell:  
-Yeah, I, I, okay, I think of it about somewhat that way. In other words, I've got a pool table in my living room, actually, it's a real cool pool table. It's the old kind where you got to put a quarter in, and the balls roll down. Really a nice piece, and Ramona and I like pool. And if you take, you know, some balls and you put them on the table, then you know, if you can imagine the cue ball blasting in, and missing some and hitting others and scattering a few to the wind, then it's probably kind of like that. That's probably a pretty good analogy. It's kind of like sending that cue ball in, you know, scattering the table. First-time caller line, you're on the air.
+Yeah, I, I, okay, I think of it about somewhat that way. In other words, I've got a pool table in my living room, actually, it's a real cool pool table. It's the old kind where you got to put a quarter in, and the balls roll down. Really a nice piece, and Ramona and I like to shoot pool. And if you take, you know, some balls and you put them on the table, then you know, if you can imagine the cue ball blasting in, and missing some and hitting others and scattering a few to the wind, then it's probably kind of like that. That's probably a pretty good analogy. It's kind of like sending that cue ball in, you know, scattering the table. First-time caller line, you're on the air.
 
 [02:30:42] Caller 36:  
 All right.

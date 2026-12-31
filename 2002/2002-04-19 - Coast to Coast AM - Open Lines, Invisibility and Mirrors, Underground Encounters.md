@@ -584,7 +584,19 @@ But just in case it wouldn't work for me, I don't think I'd try it passing a cop
 Well, I don't do it intentionally, but when I see them now, if I don't see them first, they get me.
 
 [00:45:45] Art Bell:  
-In other words, you've got to be concentrating on the thought of not being seen in order for it to work, right?
+In other words, you've got to be concentrating on the thought of not
+
+[00:45:50] Caller 7 (Mary):  
+Yeah.
+
+[00:45:50] Art Bell:  
+Being seen
+
+[00:45:51] Caller 7 (Mary):  
+Right.
+
+[00:45:51] Art Bell:  
+In order for it to work, right?
 
 [00:45:53] Caller 7 (Mary):  
 Correct.
@@ -1474,7 +1486,13 @@ And we kept talking. I didn't pay too much attention to what the picture was tur
 Yes,
 
 [01:36:19] Caller 19:  
-And everyone was going, "Oh my God! I can't believe this! I can't believe this!" And they kept saying my name, so I turned around and I said, "What's going on?" And Sorolta, who was a friend of mine, who was the hostess of the party, and I was standing talking to her brother, said, "You're not in the picture. You disappeared." I said, "Come on!" And I thought they were joking.
+And everyone was going, "Oh my God! I can't believe this! I can't believe this!" And
+
+[01:36:24] Art Bell:  
+What?
+
+[01:36:24] Caller 19:  
+They kept saying my name, so I turned around and I said, "What's going on?" And Sorolta, who was a friend of mine, who was the hostess of the party, and I was standing talking to her brother, said, "You're not in the picture. You disappeared." I said, "Come on!" And I thought they were joking.
 
 [01:36:43] Art Bell:  
 Yes.
@@ -4238,7 +4256,13 @@ I don't think I would be afraid of that. I mean, I wasn't afraid of it at the ti
 Why do women do that?
 
 [03:50:12] Caller 38:  
-I don't know why we do that, but I did, and it's grown back dark. So the woman in the dream was dark headed, and I didn't have any connection to that. But you know, so not until just a couple of months ago did I go, "Wow, that-that was me."
+I don't know why we do that, but I did, and it's grown back dark. So the woman in the dream was dark headed, and
+
+[03:50:19] Art Bell:  
+Holy mackerel.
+
+[03:50:19] Caller 38:  
+I didn't have any connection to that. But you know, so not until just a couple of months ago did I go, "Wow, that-that was me."
 
 [03:50:28] Art Bell:  
 So you-you actually went from a a true blonde,

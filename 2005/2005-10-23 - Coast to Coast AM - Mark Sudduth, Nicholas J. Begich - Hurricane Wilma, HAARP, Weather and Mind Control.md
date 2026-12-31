@@ -665,10 +665,28 @@ So there's nobody to tell the DARPA guy not to pull the third switch.
 Right, right, right. And you know, when you think about it, some of the references in the literature, the military's own literature, refers to this as sort of the plasma lab in the sky because of what they can do with it. And you know, some of us, you know, kind of look at that a little differently because of how important this is. I mean, for some of the weapons application, the idea of sending energy up and using the magnetic field lines of the planet itself as sort of wave guides is one of the applications for missile defense systems. And so, you know, that's a that changes its very character, and you know there's things going on within the Earth that are already being noted. I mean, pole shift as an example is a reflection of magnetic field line changes. Here we are dumping more energy into a disturbed system.
 
 [01:12:51] Art Bell:  
-A very good point. Could something like this be the trigger for a pole shift?
+A very good point. Could something like this be the trigger for a-
+
+[01:12:56] Nicholas J. Begich:  
+Sure.
+
+[01:12:56] Art Bell:  
+Pole shift?
 
 [01:12:57] Nicholas J. Begich:  
-Sure. Why not? You know, here's the thing: the straw on the camel's back, and that's what so many people are looking at to already stress systems. You know, and when you talk about the energy of hurricanes as an example, that's a tremendous amount of energy involved in the generation of hurricanes. But the mechanism has to do with ocean temperature heating and the relationships between ocean temperature and the way weather fronts form and currents move, but when you start to look at factors on the planet right now contributing to the effects of global warming or effects on these systems, you know, there's claims have been made going back to an article in the Wall Street Journal in 1997. It was November 13th. They were talking about blowing out the smog coming into Asia from the Indonesian fires with a artificially created cyclone. The Russians off.
+Sure. Why not?
+
+[01:12:58] Art Bell:  
+Oh.
+
+[01:12:59] Nicholas J. Begich:  
+You know, here's the thing-
+
+[01:12:59] Art Bell:  
+Great.
+
+[01:13:00] Nicholas J. Begich:  
+The straw on the camel's back, and that's what so many people are looking at to already stress systems. You know, and when you talk about the energy of hurricanes as an example, that's a tremendous amount of energy involved in the generation of hurricanes. But the mechanism has to do with ocean temperature heating and the relationships between ocean temperature and the way weather fronts form and currents move, but when you start to look at factors on the planet right now contributing to the effects of global warming or effects on these systems, you know, there's claims have been made going back to an article in the Wall Street Journal in 1997. It was November 13th. They were talking about blowing out the smog coming into Asia from the Indonesian fires with a artificially created cyclone. The Russians off.
 
 [01:13:50] Art Bell:  
 That's right.
@@ -1620,7 +1638,16 @@ Illinois, and so he's suggesting that there's more to HAARP than just Alaska.
 Yeah, I would agree. And you do. Rosalie Bertell reported on a Canadian system of arrays. Rosalie was a physicist, is a physicist, and was the lead physician. She's also an MD in Bhopal for the World Health Organization after that disaster. Very prominent person. She testified with us in the European Parliament on these types of weapon systems. The European system, the EISCAT system, exists and is acknowledged.
 
 [02:40:33] Art Bell:  
-All right, caller. So the answer to the question is yes. There could be associated systems, and that maybe that was one of them. You never know.
+All right, caller. So the answer to the question is yes. There could be associated-
+
+[02:40:38] Nicholas J. Begich:  
+Yeah.
+
+[02:40:38] Art Bell:  
+Systems, and that maybe that was one of them. You never know.
+
+[02:40:41] Nicholas J. Begich:  
+Could be.
 
 [02:40:41] Caller 7 (Steve):  
 Right. What about the launching of they're blowing holes in the atmosphere to launch magnetically induced catapult spaceships through the ionosphere so that their fuel can be used to go onto Mars?

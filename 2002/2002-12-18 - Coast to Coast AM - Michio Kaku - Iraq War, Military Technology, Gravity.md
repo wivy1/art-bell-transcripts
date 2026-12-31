@@ -523,7 +523,13 @@ No.
 She was on the news that we run here at the top of the hour, saying you know how. Well, you know I wouldn't hesitate for a second to get my children smallpox vaccinations. And so when the First Lady says something like that, that probably means something.
 
 [00:58:29] Michio Kaku:  
-Yes, I think we're paying the price in some sense for the excesses of the Cold War. The only place where Saddam Hussein might have gotten some smallpox is from a renegade doctor in the Soviet Union, and I think that's one of the prices we now pay for all the scientific doublebreed that was cooked up during the Cold War between the Soviet Union and the United States. With the Soviet Union breaking apart, a lot of that technology is slowly leaking out, and I think that let's hope that we can contain some of these renegade scientists and materials from leaking out of the Soviet Union anymore.
+Yes, I think we're paying the price in some sense for the excesses of the Cold War. The only place where Saddam Hussein might have gotten some smallpox is from a renegade doctor in the Soviet Union, and I think that's one of the prices we now pay for all the scientific devilry that was cooked up during the Cold War between the Soviet Union and the United States.
+
+[00:58:50] Art Bell:  
+Yeah.
+
+[00:58:51] Michio Kaku:  
+With the Soviet Union breaking apart, a lot of that technology is slowly leaking out, and I think that let's hope that we can contain some of these renegade scientists and materials from leaking out of the Soviet Union anymore.
 
 [00:59:06] Art Bell:  
 Do you know anything at all about if we were attacked with smallpox, Professor? Do you have any idea how bad it could be?
@@ -853,7 +859,13 @@ But I think you know we have to look at the next war afterwards, okay? And unles
 Well, they lie. I mean, everybody, but everybody lies about it, of course. You know, proliferation and research and development-they all lie.
 
 [01:23:07] Michio Kaku:  
-Like I said, Iran is next. Are we willing to take on Iran? Okay? They're beginning to develop these weapons, and what I'm saying is, if these UN proclamations meant something, for God's sake, okay. If the international body politic, nations upon nations, were to say yes, let's believe in these resolutions and make them have teeth, rather than being these teethless resolutions, then perhaps we wouldn't try to curry the favor of the United Nations when we need it.
+Like I said, Iran is next. Are we willing to take on Iran? Okay? They're beginning to develop these weapons, and what I'm saying is, if these UN proclamations meant something, for God's sake, okay. If the international body politic, nations upon nations, were to say yes, let's believe in these resolutions and make them have teeth, rather than being these teethless resolutions.
+
+[01:23:31] Art Bell:  
+Yeah.
+
+[01:23:32] Michio Kaku:  
+Then perhaps we wouldn't try to curry the favor of the United Nations when we need it.
 
 [01:23:37] Art Bell:  
 But that means the UN has to have teeth, and the members of the UN are Chamberlains. They don't have teeth.

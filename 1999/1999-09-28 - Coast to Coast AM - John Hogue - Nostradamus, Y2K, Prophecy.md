@@ -1789,7 +1789,13 @@ Yeah, you become the politics of numbers.
 That's it.
 
 [02:26:18] John Hogue:  
-Indeed, and that happened to Christianity. People used to think, back when the world's mainstream religion was Mithraic Persian religion in Rome, they had all kinds of outlandish ideas about what the Christians were doing in the catacombs, eating babies, things like that. The same kind of stuff that you see. I mean, that's one of the other fields that hopefully in the next decade I'll be writing a few books about new religious movements. This has been something I've been studying since 1980, and this is one of the main reasons why I've been traveling around the world is encountering directly, experiencing directly, the so-called cults. And because of the possibility that one of these cults or some of these cults may be the new religious mainstream ideas for the next 1,000 years.
+Indeed, and that happened to Christianity. People used to think, back when the world's mainstream religion was Mithraic Persian religion in Rome, they had all kinds of outlandish ideas about what the Christians were doing in the catacombs, eating babies,
+
+[02:26:35] Art Bell:  
+Oh, yeah.
+
+[02:26:36] John Hogue:  
+Things like that. The same kind of stuff that you see. I mean, that's one of the other fields that hopefully in the next decade I'll be writing a few books about new religious movements. This has been something I've been studying since 1980, and this is one of the main reasons why I've been traveling around the world is encountering directly, experiencing directly, the so-called cults. And because of the possibility that one of these cults or some of these cults may be the new religious mainstream ideas for the next 1,000 years.
 
 [02:27:06] Art Bell:  
 Maybe, absolutely, maybe, undeniable. Well, now prepare yourself. Here he comes. This man claims to be the actual Antichrist.

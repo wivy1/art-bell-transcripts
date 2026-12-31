@@ -1923,34 +1923,31 @@ All right, and so are we, and we will continue after this break. Captain Crunch,
 [01:21:39] Art Bell:  
 Here's a modern modern day tribute to the computer world. I love this thing. Listen to this.
 
-[01:21:49] Unknown Speaker 3:  
+[01:21:49] Unknown Speaker 3 (recording):  
 From the producers of Airport 1975 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[01:21:58] Unknown Speaker 4:  
+[01:21:58] Unknown Speaker 4 (recording):  
 Product support, how may I help you?
 
-[01:22:02] Unknown Speaker 5:  
+[01:22:02] Unknown Speaker 5 (recording):  
 Please, I can't save my document. I need your help.
 
-[01:22:04] Unknown Speaker 4:  
-Damn, I'll have to duck you down. You see the save icon? You have to click it once!
+[01:22:04] Unknown Speaker 4 (recording):  
+Damn, I'll have to talk you down. You see the save icon? You have to click it once!
 
-[01:22:12] Unknown Speaker 5:  
+[01:22:12] Unknown Speaker 5 (recording):  
 I can't! I'm scared!
 
-[01:22:14] Unknown Speaker 4:  
+[01:22:14] Unknown Speaker 4 (recording):  
 Damn it, woman! You've got to try!
 
-[01:22:16] Unknown Speaker 5:  
-Okay. Okay. I'll click it twice. I mean once. I mean no.
+[01:22:16] Unknown Speaker 5 (recording):  
+Okay. Okay. I'll click it twice. I mean once. I mean, oh! No! We're rebooting. We're gonna crash.
 
-[01:22:20] Unknown Speaker 5:  
-No. We're rebooting. We're gonna crash.
-
-[01:22:26] Unknown Speaker 4:  
+[01:22:26] Unknown Speaker 4 (recording):  
 So complicated.
 
-[01:22:28] Unknown Speaker 3:  
+[01:22:28] Unknown Speaker 3 (recording):  
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95.
 
 [01:22:39] Art Bell:  

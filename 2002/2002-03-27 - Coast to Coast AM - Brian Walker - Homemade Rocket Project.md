@@ -641,13 +641,19 @@ But when you really get up there to where you're going to put something way up t
 Sure. And well, yes, you know what? I'll tell you what. I look at this project, and I haven't got to that crossroad yet of having to deal with it. There's so much involved in this project right now that
 
 [00:59:49] Art Bell:  
-I do think that's true, though. I have a number of
+I do think that's true, though. I have a number of model-
 
 [00:59:52] Brian Walker:  
-I wouldn't doubt that
+I wouldn't doubt that for-
 
 [00:59:53] Art Bell:  
-From model rocketry magazines, you know, and they talk about. In fact, they won't even sell rockets to people who have not been licensed at a certain class or something or another, you know, it's kind of interesting. I looked into it because I wanted a rocket. I want a rocket for my front. I was going to put a rocket on my front lawn. I thought that it would send an interesting message to the community and my neighbors.
+Model rocketry magazines,
+
+[00:59:55] Brian Walker:  
+Mm.
+
+[00:59:56] Art Bell:  
+You know, and they talk about. In fact, they won't even sell rockets to people who have not been licensed at a certain class or something or another, you know, it's kind of interesting. I looked into it because I wanted a rocket. I want a rocket for my front. I was going to put a rocket on my front lawn. I thought that it would send an interesting message to the community and my neighbors.
 
 [01:00:18] Brian Walker:  
 Sure.
@@ -1694,10 +1700,10 @@ Actually, that was pretty cool. Did you hear that tape that I played?
 Oh, of the hole in the ground?
 
 [01:57:08] Art Bell:  
-Oh no, no, no, no, no! I had a tape.
+Oh no, no, no, no, no! I had a tape of-
 
 [01:57:12] Brian Walker:  
-Oh, the pilot
+Oh, the pilot.
 
 [01:57:13] Art Bell:  
 Of the lounge chair guy.

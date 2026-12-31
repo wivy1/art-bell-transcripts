@@ -2727,10 +2727,16 @@ Yes, not not doing a lot of elective flying. You know, for fun kind of flying.
 And then it dawned on me because I work at hotel in the Smoky Mountain area. It's a big tourist area, and most of our business is people who drive. So we didn't get hurt as much as other areas like your area did after shortly after September 11th.
 
 [02:27:52] Art Bell:  
-Oh man, Las Vegas for a long time was really dormant. It was weird.
+Oh man, Las Vegas-
 
-[02:27:58] Caller 23 (Brandy):  
-And we didn't have as much an effect because you don't most people that come here don't go on a plane. Well, this season started like a bloody sledgehammer, and it's like everybody's here and they're here way early. And we were trying to figure out why. And one of my coworkers speculated that perhaps they're trying to get their summer vacation in before anybody starts lobbing nukes at anybody else.
+[02:27:54] Caller 23 (Brandy):  
+Yeah.
+
+[02:27:55] Art Bell:  
+For a long time was really dormant. It was weird.
+
+[02:27:57] Caller 23 (Brandy):  
+Right. And we didn't have as much an effect because you don't- most people that come here don't go on a plane. Well, this season started like a bloody sledgehammer, and it's like everybody's here and they're here way early. And we were trying to figure out why. And one of my coworkers speculated that perhaps they're trying to get their summer vacation in before anybody starts lobbing nukes at anybody else.
 
 [02:28:21] Art Bell:  
 Well.

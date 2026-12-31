@@ -1327,7 +1327,13 @@ Away from your body.
 Yes, yes.
 
 [01:26:12] Caller 2 (Gary):  
-Yeah, and so I did it. And I wasn't very successful, but I ended up right, right by the doorknob. It was like I was trying to go out the front door, but I was hovering right out, right, right above the doorknob. And then another time, I got freaked out. I got out of my body and I went down to the ground. And so I was looking up, and I could see my hand out the edge of my bed, and it freaked me out. I just popped back in my body. But
+Yeah, and so I did it. And
+
+[01:26:15] Art Bell:  
+It worked.
+
+[01:26:15] Caller 2 (Gary):  
+I wasn't very successful, but I ended up right, right by the doorknob. It was like I was trying to go out the front door, but I was hovering right out, right, right above the doorknob. And then another time, I got freaked out. I got out of my body and I went down to the ground. And so I was looking up, and I could see my hand out the edge of my bed, and it freaked me out. I just popped back in my body. But
 
 [01:26:42] Art Bell:  
 Right, see, anything that freaks you out, I guess, brings you back, according to Preston.

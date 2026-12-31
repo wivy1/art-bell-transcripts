@@ -91,7 +91,7 @@ I'm afraid there's too much damage done on remote viewing. It will take years be
 Well, it's hard to even declare it. Thank you, Fritz. A respectable field. It doesn't mean for one second that I'm going to stop looking into it. I'm not. You see, once you've had an experience, as I have had, once you have really, really seen something close up, it will change you. Now, look, I didn't see something until I was almost 50, and I'm 51, but I saw it, folks, close up, real as a heart attack, and so I know there's something there. I don't know what it is, but I know there is something to all this. It's not all baloney. If some of it is, then that is to be expected because we're dealing with something you - well, as I say in Dreamland, that you can't quite fit into a neat little box. Not all the proof is there, and there's going to be a lot of sifting that you've got to do. But make no mistake about it, there is something out there. I saw it. You may, you may have seen one. You may not ever see one. I don't know, but there is something there. West of the Rockies, you're on the air.
 
 [00:15:40] Caller 4:  
-Hey, Ernie, how's it going?
+Hey, Art, how's it going?
 
 [00:15:42] Art Bell:  
 It's going.
@@ -2987,11 +2987,20 @@ I mean, as if I thought it was somebody else.
 [01:50:20] Art Bell:  
 I'm the only one here.
 
+[01:50:20] Caller 40:  
+But everybody asks that, so I thought I'd ask you.
+
 [01:50:22] Art Bell:  
 Everybody does. Yes.
 
 [01:50:24] Caller 40:  
-Art, I wanted to ask you a question with a little bit offbeat. Okay. But how do you and how did you break into radio? And somebody like myself, how would I break into radio? And how could I be the next Art Bell and talk about things like tail flop? I mean, Bob.
+Art, I wanted to ask you a question with a little bit offbeat.
+
+[01:50:27] Art Bell:  
+Okay.
+
+[01:50:29] Caller 40:  
+But how do you and how did you break into radio? And somebody like myself, how would I break into radio? And how could I be the next Art Bell and talk about things like Hale-Flop? I mean, Bopp.
 
 [01:50:43] Art Bell:  
 Well, I had to kill a guy.
@@ -3225,10 +3234,10 @@ Exploding tornado propulsion unit, and if anyone's interested, I'd hope they fax
 The question is, how do you get the explosive device directly in the path of the tornado?
 
 [01:59:56] Caller 42 (T):  
-Well, it's not an explosive device, Art. It's the tornado itself is compressed into a super tight vacuum until it until the vacuum itself explodes. Kind of like when you throw a rock at a picture tube, it implodes and it explodes. Okay, what
+Well, it's not an explosive device, Art. It's the tornado itself is compressed into a super tight vacuum until it until the vacuum itself explodes. Kind of like when you throw a rock at a picture tube, it implodes and it explodes.
 
-[02:00:15] Art Bell:  
-What is it that you throw at the tornado to cause it?
+[02:00:14] Art Bell:  
+Okay, what is it that you throw at the tornado to cause that?
 
 [02:00:18] Caller 42 (T):  
 Well, first you have to create a wind dynamic eddy and a vacuum inside a hollow containment field from a jet engine or whatever propulsion unit you're using. You probably have to use a modified jet engine for that.
@@ -3519,10 +3528,19 @@ And that fellow that was talking about the speed of light and stuff.
 Yes.
 
 [02:12:26] Caller 49 (Ron):  
-Well, you know Einstein's theory that energy is, find energy is, the equation is E equals mc squared, which is 186,300 miles a second times 186,300 miles an hour, and anytime a mass is traveling at the speed of light, it becomes infinite.
+Well, you know Einstein's theory that energy is, find energy is, the equation is E equals mc squared, which is 186,300 miles a second times 186,300 miles an hour, and anytime a mass is traveling at the speed of light, it-
+
+[02:13:04] Art Bell:  
+It becomes infinite.
 
 [02:13:05] Caller 49 (Ron):  
-Right, and that way, that there's no way that they can measure it, so there's nothing can travel faster than the speed of light.
+Right.
+
+[02:13:06] Art Bell:  
+Mm-hmm.
+
+[02:13:07] Caller 49 (Ron):  
+And that way, that there's no way that they can measure it, so there's nothing can travel faster than the speed of light.
 
 [02:13:15] Art Bell:  
 Unless, unless you happen to be near the event horizon of a black hole. Now you might want to go look into that.
@@ -3932,6 +3950,9 @@ Remarkable.
 [02:30:51] Caller 54:  
 And I think I had the impression that the old man was waiting for his son to return from the war, but he never came home.
 
+[02:31:01] Art Bell:  
+Hmm.
+
 [02:31:02] Caller 54:  
 And only on two occasions did I see someone who was in army uniform in the house.
 
@@ -4065,10 +4086,7 @@ What'd you think?
 Well, why don't you explain to the audience you're referring to what's going to go crashing in?
 
 [02:37:04] Caller 56 (Mark):  
-Right. Right. Well, I had watched a video on like the Panic Project, you know, being the alien invasion, so forth. It's kind of like a hoax, and so forth.
-
-[02:37:20] Caller 56 (Mark):  
-And that there was also a special payload on Galileo satellite.
+Right. Right. Well, I had watched a video on like the Panic Project, you know, being the alien invasion, so forth. It's kind of like a hoax, and so forth. And that there was also a special payload on Galileo satellite.
 
 [02:37:26] Art Bell:  
 Yes.

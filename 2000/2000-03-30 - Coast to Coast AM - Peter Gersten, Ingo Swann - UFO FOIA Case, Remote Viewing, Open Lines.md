@@ -136,8 +136,8 @@ Of course, the reports of the existence were in your possession? That's what the
 [00:09:48] Peter Gersten:  
 No, in the defendant's possession, in the Department of Defense,
 
-[00:09:52] Art Bell:  
-In the DOD's. In other words, you didn't give them the documents.
+[00:09:51] Art Bell:  
+Oh, in the DOD's. In other words, you didn't give them the documents.
 
 [00:09:55] Peter Gersten:  
 No, no, no. In other words, information about the object simply because I establish that there is such an object out there does not establish that the Department of Defense has information about it.
@@ -1133,7 +1133,7 @@ Well, I left SRI about five times.
 Five five times
 
 [01:21:31] Ingo Swann:  
-Over this issue, and I said, you know, I'd really rather go back to New York and write a novel and try to earn some money or something. I mean, you know, and there, you know, I'm an artist. I'd just as well take this time and paint.
+Over this issue, and I says, you know, I'd really rather go back to New York and write a novel and try to earn some money or something. I mean, you know, and there, you know, I'm an artist. I'd just as well take this time and paint.
 
 [01:21:46] Art Bell:  
 Well, I once got fired by a boss six times. So there you are. Ideas of your own, in other words, avenues of research that you wanted to pursue that they were not interested in. I would take it to mean that.

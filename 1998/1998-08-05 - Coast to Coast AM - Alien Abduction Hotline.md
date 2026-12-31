@@ -928,7 +928,7 @@ I yeah, I swear to God, my Lord in heaven, I saw this thing in my room.
 See, this is really, really, really beginning to get to me. And I open a line for abductees and/or abductors, and it's not just one line. The whole, as they would say, switchboard is alive with people who have been abducted. Millions of people. Well, why? What do you suppose they're doing?
 
 [01:10:07] Caller 7:  
-Well, I've read some of the literature, and I've heard that the MJ-12 made an agreement with the grays to abduct humans for tests in exchange for tech
+Well, I've read some of the literature, and I've heard that the MJ-12 made an agreement with the grays to abduct humans for tests in exchange for tech- for-
 
 [01:10:21] Art Bell:  
 Technological assistance, no doubt with weapons systems or something.
@@ -936,8 +936,8 @@ Technological assistance, no doubt with weapons systems or something.
 [01:10:25] Caller 7:  
 Yeah, and the really odd thing is that I've read,
 
-[01:10:28] Art Bell:  
-I've heard the story.
+[01:10:27] Art Bell:  
+Yeah, I know. I've heard the story.
 
 [01:10:30] Caller 7:  
 Yeah, I mean we can't beat the grays even if we tried. I mean, and I've heard that there are other types of aliens. Like there's the reptiles, the-

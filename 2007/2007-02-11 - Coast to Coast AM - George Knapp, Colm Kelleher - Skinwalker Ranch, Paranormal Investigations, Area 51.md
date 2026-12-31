@@ -248,7 +248,7 @@ Kathy, I'll talk about it. I have no problem talking about it. You said that wha
 But yeah, well, I think at certain times we do. You know, there's something is fishy about this whole situation about this war and how we got into it.
 
 [00:30:44] Art Bell:  
-A lot fishy.
+Hell, there's a lot fishy.
 
 [00:30:45] Caller 8 (Kathy):  
 We might have got into it.

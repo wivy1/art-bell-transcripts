@@ -73,7 +73,7 @@ And my question is, with what you've told me about her experience thus far, it t
 Ah yes. What we did was the first incident. She relived a needle being placed up her nose and a little beady-like object being taken out of it, and we wondered how that got there. And when the hypnotist tried to find out, she became so upset that he felt he didn't want to put it through that, and so it was just sort of left for a while. And then we went back with a phase two investigation with another hypnotist, and he let her go through it. And it happened when she was a 13-year-old. And probing deeper, we found out that it went even further back to you know an earlier age. So we documented all of that in the Andrea's and the phase phase. Andrea's in the phase two, and we get up to 1973, and again, she became so traumatized that we decided not to go any further. And later on, again, we picked it up and tried again, and was interesting how that happened. But it's a long story. But we picked up at 1973 and Watchers II, and progressed through several abduction experiences that she had.
 
 [00:11:49] Art Bell:  
-Ray, you use the term parapsychal a lot. I know what paranormal is. Parapsychal. Would that mean visit of the fourth type, in which there were was actual physical contact, or you were taken aboard a ship, or what does it mean?
+Ray, you use the term paraphysical a lot. I know what paranormal is. Paraphysical. Would that mean visit of the fourth type, in which there were was actual physical contact, or you were taken aboard a ship, or what does it mean?
 
 [00:12:08] Raymond E. Fowler:  
 Well, basically, many of the UFO reports that we've been getting over the years involve some very strange, what you might call, paranormal phenomena or abilities associated with them. And many researchers don't know what to do with this stuff. They're hardcore nuts and bolt hypotheses researchers that feel that UFOs are hardware from another solar system, and so a lot of this information just gets tossed out as frivolous or something that has nothing to do with the subject. And I decided that it was time to look at this and publish something on it. Paraphysical basically means something that can behave as if it had mass and weight on one end of the spectrum, but on the other end of the spectrum doesn't seem to have either. For example, you have UFOs that can take right angle turns with no curve radius. You have UFOs that appear visually on radar at point A, and then suddenly sort of disappear and reappear at point B with no flight path between the somewhere, then come back from somewhere from another dimension or whatever. 
@@ -546,10 +546,16 @@ That's right. I think that has been happening by the number of new people that y
 Do people tend to come to you with their stories?
 
 [01:03:16] Betty Andreasson Luca:  
-Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing their encounters and experiences which they cannot talk to their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they have Written to us and told us about them. At least it kept their off their chest. And
+Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing their encounters and experiences which they cannot talk to their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they have Written to us and told us about them. At least it kept their off their chest.
 
 [01:03:48] Bob Luca:  
-Many of these people are highly credible. They can be doctors, psychiatrists, military. I've spoken personally to people from every branch of the military: Air Force, Marines, Army, that have had experiences and so forth. And they can't really put their name to a statement because, for obvious reasons, there goes pension, jail, whatever.
+And many of these people are highly credible. They can be doctors, psychiatrists-
+
+[01:03:54] Art Bell:  
+Sure.
+
+[01:03:54] Bob Luca:  
+Military. I've spoken personally to people from every branch of the military: Air Force, Marines, Army, that have had experiences and so forth. And they can't really put their name to a statement because, for obvious reasons, there goes pension, jail, whatever.
 
 [01:04:08] Art Bell:  
 Sure. Oh no, it ruins reputations. And if you've got a position, if you're a pilot, for example, you dare not report a UFO.

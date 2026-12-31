@@ -840,7 +840,7 @@ And and by the way, and still, if you're somehow alive in year 2050, we can then
 I'll be collecting before 2050. No problem. Okay. I'm happy with 2012.
 
 [00:50:10] Bruce Goldberg:  
-It's a debt.
+It's a bet.
 
 [00:50:11] Art Bell:  
 Good. Good. And if I die, just try and collect.
@@ -1230,10 +1230,10 @@ Hi, I'm from Washington. My name is Maria.
 Hi, Maria.
 
 [01:04:57] Bruce Goldberg:  
-Hi
+Hi, Maria.
 
 [01:04:57] Caller 4 (Maria):  
-There. I had a very bad accident in December. Moving from New Jersey to Washington, and I lost both my parents in the accident.
+I had a very bad accident in December. Moving from New Jersey to Washington, and I lost both my parents in the accident.
 
 [01:05:04] Bruce Goldberg:  
 Ah, sorry.

@@ -1360,7 +1360,19 @@ It's pretty amazing. Anyway, yeah, good show tonight. But I'm just glad you're b
 A more important and pressing question is: Are we doomed next month?
 
 [01:00:52] Caller 10 (Sean):  
-Ah, boy. You know, I'd kind of like to think that we're not, but you know, like one of your callers said before, there is something in the air. Something's coming. You know, there you are. I'm not too sure what, when, you know, but something's in the midst.
+Ah, boy. You know, I'd kind of like to think that we're not, but you know, like one of your callers said before, there is something in the air. Something's coming. You know,
+
+[01:01:04] Art Bell:  
+There you are.
+
+[01:01:04] Caller 10 (Sean):  
+I'm not too sure what,
+
+[01:01:06] Art Bell:  
+Mm-hmm.
+
+[01:01:06] Caller 10 (Sean):  
+When, you know, but something's in the midst.
 
 [01:01:11] Art Bell:  
 I agree.

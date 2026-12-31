@@ -92,10 +92,10 @@ So they would take me to juvenile hall, and then give me so many days in some ju
 And that's a long time for a 19-year-old in San Quentin. That's a bad place. I mean, you've got to be one of the worst, don't you, to be going to San Quentin?
 
 [00:12:53] Merle Haggard:  
-Well, that's what I thought. And the reason they sent me there was because I'd ran away so many times from the other places, and they didn't feel like they could hold me. I guess because it wasn't that my type of crime was my worst crime was a burglary. I tried. I went to jail for seven years to learn how to be a good criminal. And you know, I rubbed elbows and put me in jail for truancy. I rubbed elbows with people who were going to rob people, and I learned things, bad things, from them. They taught you how to do.
+Well, that's what I thought. And the reason they sent me there was because I'd ran away so many times from the other places, and they didn't feel like they could hold me. I guess because it wasn't that my type of crime was my worst crime was a burglary. I tried. I went to jail for seven years to learn how to be a good criminal. And you know, I rubbed elbows- They put me in jail for truancy, and I rubbed elbows with people who were going to rob people, and I learned things, bad things, from them.
 
-[00:13:25] Art Bell:  
-Of course, then you're learning, of course, from somebody who obviously didn't succeed.
+[00:13:23] Art Bell:  
+They taught you how to do- Of course, then you're learning, of course, from somebody who obviously didn't succeed.
 
 [00:13:30] Merle Haggard:  
 That's right. I was in there beside people who were actual real criminals, and here was this young boy, under 16 years old, in Los Angeles County Jail, listening to these guys talk about how to pass bad checks, how to hotwire cars, and how to break into safes and things of that nature. And I've always been a kind of a guy that I needed a lot of money. I have I've never been able to hold on to money, and I was fortunate that when I came out of prison, you know, jumping ahead with the story, I had a lot of God-given talent with the music, and I came out and-
@@ -779,7 +779,7 @@ That's right.
 And I believe that they have through sonar somewhere or another proven that there is a chamber there, and as to what or not they what they found there, I haven't heard yet. Are you up on that story?
 
 [01:13:44] Art Bell:  
-I'll tell you where I am with that story. I'm going to Egypt, October 4th. I'll be at the pyramids, and I had a scheduled interview with a fellow named Zahi Hawass, who is the antiquities director. In other words, he's the guy in charge, Al Batki's of you know the whole affair there, all the pyramids and the Sphinx and all the rest of it. And he called me. He's a very unusual fella. He called me the other day and said, "Art, I'll tell you what. Let's put this interview off. You come to Giza. I'm going to personally take you into all of the new digs." And he admits there are new digs. You can see for yourself, and then interview me, and it's going to be a very dramatic program.
+I'll tell you where I am with that story. I'm going to Egypt, October 4th. I'll be at the pyramids, and I had a scheduled interview with a fellow named Zahi Hawass, who is the antiquities director. In other words, he's the guy in charge up at Giza of, you know, the whole affair there, all the pyramids and the Sphinx and all the rest of it. And he called me. He's a very unusual fella. He called me the other day and said, "Art, I'll tell you what. Let's put this interview off. You come to Giza. I'm going to personally take you into all of the new digs." And he admits there are new digs. You can see for yourself, and then interview me, and it's going to be a very dramatic program.
 
 [01:14:35] Merle Haggard:  
 Oh boy, that's got spine tingling.
@@ -2462,19 +2462,31 @@ And he's, he's, he's one of the most interesting people in America.
 Well, but I think he'd be real approachable, very easy to talk to as celebrities go.
 
 [03:03:39] Merle Haggard:  
-I've seen him talk to. I've seen him sign autographs for three or four hours at a time, and talk to everybody about whatever they wanted to talk about, and he knows a lot about a lot of things. He shoots park golf and plays real good poker, and he rides horses.
+I've seen him talk to. I've seen him sign autographs for three or four hours at a time, and talk to everybody about whatever they wanted to talk about, and he knows a lot about a lot of things. He shoots par golf and-
 
-[03:03:56] Caller 12 (Becky):  
-That can't be all bad.
+[03:03:51] Caller 12 (Becky):  
+Mm-hmm.
+
+[03:03:52] Merle Haggard:  
+And plays real good poker.
+
+[03:03:54] Caller 12 (Becky):  
+And he rides horses. That can't be all bad.
 
 [03:03:56] Merle Haggard:  
-No, he's pretty much all American, Becky.
+No, he's pretty much all-American fella.
 
 [03:04:00] Art Bell:  
 Well, I've got a Willie question. Then, thank you, ma'am. Let me follow up very quickly. We're almost out of time, but Willie, I asked Willie. Somebody faxed and said that Willie Nelson smoked pot on the roof of the White House. Willie sort of answered that and said that if you were going to do that, that might be the place where you do it.
 
 [03:04:28] Merle Haggard:  
-I heard got that same story and I hope he did. I'm sure he did. I'll tell you what. I've got one White House story. We played for President Nixon and Pat Nixon's birthday, and they had guards at the bottom of the first floor going to the second floor where Lincoln's bedroom was. And Ron Ziegler was the press secretary at the time.
+I heard that same story. I hope he did.
+
+[03:04:33] Art Bell:  
+I'm sure he did.
+
+[03:04:34] Merle Haggard:  
+I'll tell you what. I got one White House story. We played for President Nixon and Pat Nixon's birthday, and they had guards at the bottom of the first floor going to the second floor where Lincoln's bedroom was. And Ron Ziegler was the press secretary at the time.
 
 [03:04:54] Art Bell:  
 I remember that.

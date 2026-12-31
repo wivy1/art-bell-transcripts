@@ -784,7 +784,13 @@ Back now to David Oates. David, let's do just a few more on NASA that you consid
 Okay, we're still talking about the face on Mars. There's a two reversals in this section. One I didn't play last time, and I'll just lead into it. And he's just talking about the face on Mars.
 
 [01:08:24] Ray Villard (recording):  
-Feature that looks like a face, I believe, is about a mile across. Okay. And it's way below Hubble's resolution. The resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
+Feature that looks like a face, I believe, is about a mile across.
+
+[01:08:28] Art Bell (recording):  
+Okay.
+
+[01:08:28] Ray Villard (recording):  
+And it's way below Hubble's resolution. The resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:08:39] David John Oates:  
 And this is one of those reversals that I don't know what it means. It's like you know what's locked up with their starship. This one says, "We're riding a shielded vessel."

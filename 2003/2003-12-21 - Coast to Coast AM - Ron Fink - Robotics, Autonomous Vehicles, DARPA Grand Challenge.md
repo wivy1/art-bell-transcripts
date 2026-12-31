@@ -368,7 +368,7 @@ Would be very good idea. He was very affable, and
 Affable,
 
 [00:13:54] Caller 1 (Thomas):  
-Open about it.
+Very open about it.
 
 [00:13:55] Art Bell:  
 Do you have any way of getting me the name or number?
@@ -590,7 +590,7 @@ Not really, except the assistant directors wander around saying, "Okay, people, 
 Yeah, television and the movies, they are hard work. There's no question about it.
 
 [00:28:18] Caller 3 (Eric):  
-Millions here, though.
+Spent millions here, though.
 
 [00:28:19] Art Bell:  
 Oh, I'm sure.
@@ -2673,10 +2673,10 @@ About actually running a scan in relation to something else that they're doing, 
 Oh, you're involved in quite a few
 
 [01:54:45] Ron Fink:  
-If that
+If that happens-
 
 [01:54:46] Art Bell:  
-Great gray things, aren't you?
+Gray, gray things, aren't you?
 
 [01:54:47] Ron Fink:  
 Well, I don't think this is gray. It's just that when you're in negotiations with somebody,
@@ -3093,7 +3093,7 @@ I do believe it's possible.
 It is a little scary in some respects, certainly. Well, I respect it.
 
 [02:15:57] Ron Fink:  
-I respect the power of sentience, and look, it's put us at the top of the food chain on our planet, at least. And frankly, that's not a post I want to.
+I respect the power of sentience, and look, it's put us at the top of the food chain on our planet, at least. And frankly, that's not a post I want to give up.
 
 [02:16:13] Art Bell:  
 All right, how just though for fun of it, how would you get past the Forbin Project syndrome? Do you know what I'm talking about?

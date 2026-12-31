@@ -250,13 +250,25 @@ What's her address?
 No, no, no, no, we don't need addresses. Remember, targets are provided by mere random numbers. I would just say here, Ramona, take this number and hurt this person, will you?
 
 [00:30:01] Caller 2:  
-And another thing, we got for an idea for a test Is maybe come up with 10 or 15 subjects and label them with numbers,
+And another thing we got for an idea for a test-
+
+[00:30:05] Art Bell:  
+Yeah, yes.
+
+[00:30:07] Caller 2:  
+Is maybe come up with 10 or 15 subjects and label them with numbers.
 
 [00:30:13] Art Bell:  
-And
+And?
 
 [00:30:13] Caller 2:  
-One night say, okay callers, this is the number I want you to concentrate on and see what you know and kind of do your own remote viewing like you did with the objects.
+And one night say, "Okay, callers, this is the number I want you to concentrate on," and-
+
+[00:30:19] Art Bell:  
+I see.
+
+[00:30:19] Caller 2:  
+See what you know and kind of do your own remote viewing like you did with the objects.
 
 [00:30:23] Art Bell:  
 All right, well that's not that's more like ESP, sir. I was corrected very carefully by a lot of people in the audience. That's more like ESP, frankly. Well, I can see this is going to be an interesting morning. Again, we've got the Nebraska crop circle up on the web page. There is a butte. It looks like a butte from what I can tell in Chehalis, Washington. Gosh, I hope I'm pronouncing that correctly. West of the Rockies, you're on the air. Hello.
@@ -1047,10 +1059,16 @@ Because of drugs.
 Well, you know that's well and good, but you know your argument, like what about Art's bag of heroin? Who'd buy Art's bag of heroin from Juan Valdes's back forty when I could get it from my local pharmacist? Who'd buy it?
 
 [00:57:58] Art Bell:  
-Well, that's not my argument. I think that it would lessen crime to some degree for a while, but those who have been making their living by selling Anybody's bag of heroin would turn not flipping burgers, which would probably be their only marketable talent, but to some other form of crime. So I think the crime argument doesn't stand up. And I think, and if you can argue against this, go right ahead. But I think why can't argue against why not why
+Well, that's not my argument. I think that it would lessen crime to some degree for a while, but those who have been making their living by selling Anybody's bag of heroin would turn not flipping burgers, which would probably be their only marketable talent, but to some other form of crime. So I think the crime argument doesn't stand up. And I think, and if you can argue against this, go right ahead. But I think-
 
-[00:58:34] Caller 12:  
-Not up the competition?
+[00:58:31] Caller 12:  
+Oh, I can argue against-
+
+[00:58:33] Art Bell:  
+Not-
+
+[00:58:33] Caller 12:  
+Why not- Why not up the competition?
 
 [00:58:35] Art Bell:  
 You didn't let-

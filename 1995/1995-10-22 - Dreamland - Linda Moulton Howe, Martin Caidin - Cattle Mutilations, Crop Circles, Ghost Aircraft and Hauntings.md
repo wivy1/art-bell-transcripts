@@ -1081,7 +1081,7 @@ We were now 1,000 feet in diameter on the radar.
 I see.
 
 [01:38:57] Martin Caidin:  
-So the
+So the two jets-
 
 [01:38:58] Art Bell:  
 So you were the really you were the exact opposite of a stealth.

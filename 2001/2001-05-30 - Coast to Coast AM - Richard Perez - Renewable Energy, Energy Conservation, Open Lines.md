@@ -485,10 +485,10 @@ Yes. Hello. Sir, turn your radio off, please.
 Okay. Hang on a second.
 
 [00:32:37] Art Bell:  
-Yes, I will. Everybody, have your radios close by, so when I surprise you and come on the line, you can.
+Yes, I will. Everybody, have your radios close by, so when I surprise you and come on the line, you can turn-
 
 [00:32:42] Caller 7:  
-There we go.
+There we go. It's off.
 
 [00:32:43] Art Bell:  
 There you go. Good. Proceed, sir.

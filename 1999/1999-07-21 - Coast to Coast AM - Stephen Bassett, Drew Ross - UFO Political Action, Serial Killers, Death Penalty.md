@@ -1520,7 +1520,7 @@ Big beating.
 Of heat from it, and all of the - it has become a bit of the target for people that oppose psychiatry and oppose psychopharmacology. My feeling about it is it's an antidepressant. It has some things that are not so wonderful about it. It has a lot of things that are beneficial about it. There is a something that's in the psychiatric literature that a small percentage of people will apparently have something of a substantial personality change on Prozac and similar medications. And in general, if that happens, you want to take them off of it. However, again, I think that the majority of those cases are people that are looking for some kind of a defense.
 
 [02:41:04] Art Bell:  
-You mean a negative change? I mean, obviously-
+You mean a negative change? I mean, obviously, the-
 
 [02:41:06] Drew Ross:  
 A negative change, right.
@@ -1529,7 +1529,7 @@ A negative change, right.
 Right.
 
 [02:41:08] Drew Ross:  
-A negative change.
+A negative change, because I-
 
 [02:41:08] Art Bell:  
 Because what you want with Prozac is you're trying to achieve a change.

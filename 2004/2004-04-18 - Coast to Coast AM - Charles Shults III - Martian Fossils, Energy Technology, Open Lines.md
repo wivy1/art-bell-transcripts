@@ -632,7 +632,7 @@ Right.
 But so this would be an ongoing investment, something that you would have to maintain. But the payoffs would be immense.
 
 [00:59:34] Art Bell:  
-Indeed. But on the other side of the coin, if it were adrift, it would be a killing machine, wouldn't it?
+Indeed. But on the other side of the coin, if it were to drift, it would be a killing machine, wouldn't it?
 
 [00:59:40] Charles Shults III:  
 Well, there's ways around that. For instance, are you familiar with the pilot beam concept?

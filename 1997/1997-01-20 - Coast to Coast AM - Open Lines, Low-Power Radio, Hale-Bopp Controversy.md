@@ -4031,7 +4031,7 @@ Okay. He's on a- he has a syndicated show, and it's been quite interesting the l
 Well, I guess we're going to find out.
 
 [03:09:46] Caller 53 (Tim):  
-But I have it. I have my VCR set to record the next two or three programs that will be airing in Denver. So if there's any interesting information, I'll try to get it out. He's kind of like the Art Bell-style evangelist.
+But I have it. I have my VCR set to record the next two or three programs that will be airing in Denver. So if there's any interesting information, I'll try to get it out. He's kind of like the Art Bell of televangelists.
 
 [03:10:01] Art Bell:  
 Well, you'll have to keep us informed because I can't get him here.
@@ -4517,13 +4517,13 @@ Okay. One of my good friends was emeritus professor of the Department of Meteoro
 Okay.
 
 [03:25:09] Caller 62 (Will):  
-He was the father of the NASA air weather satellite surveillance program. Now deceased, Professor Verner Suomi, and he had some ideas on the causes of our weather anomalies. But as you know, I've looked all over in Europe, etc., how weather has caused tribes to move about, and you are right on the money. A lot of other people. We may be approaching another, but it's going to be slow, slow process. Another mini ice age, weather changes, tremendous changes occurring. We'll have warm periods, colder periods, and lastly, and very importantly, one of the tribes that may have been forced to move when it got colder, about 1,700 before the time of Christ, possibly, was a tribe called the Sidoni, the Setukaiset, of which there are only 600 left on the Russian side of Estonia, or 300 on that side, 300 on the Estonia-
+He was the father of the NASA air weather satellite surveillance program. Now deceased, Professor Verner Suomi, and he had some ideas on the causes of our weather anomalies. But as you know, I've looked all over in Europe, etc., how weather has caused tribes to move about, and you are right on the money. A lot of other people. We may be approaching another, but it's going to be slow, slow process. Another mini ice age, weather changes, tremendous changes occurring. We'll have warm periods, colder periods, and lastly, and very importantly, one of the tribes that may have been forced to move when it got colder, about 1,700 before the time of Christ, possibly, was a tribe called the Sidoni, the Setukaiset, of which there are only 600 left on the Russian side of Estonia, or 300 on that side, 300 on the Estonian side.
 
 [03:26:28] Art Bell:  
-Listen, I'm running out of time here.
+All right, listen, my friend, I'm running out of time here.
 
 [03:26:30] Caller 62 (Will):  
-Okay, they brought the alphabet, Dogronieries. They may be the Phoenicians. In fact, may even have been down in Egypt.
+Okay, they brought the alphabet, Dogronieries. They may be the Phoenicians. In fact, may even have been down in Egypt. The Hyksos-
 
 [03:26:38] Art Bell:  
 All right, look, I gotta go. I gotta go. I gotta go. Thank you very much. You'll have to continue the tribe story later. First-time caller line, you're on the air. Hello.

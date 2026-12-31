@@ -484,10 +484,10 @@ Hardly a substitute, yeah.
 How do you like living in Worcester? I mean, like right now. How cold is it outside?
 
 [00:35:00] Caller 5 (James):  
-Well, when you're showing it yesterday, it was five below. And
+Well, when your show ended yesterday, it was five below.
 
 [00:35:04] Art Bell:  
-The wind chill?
+And the wind chill?
 
 [00:35:05] Caller 5 (James):  
 Oh gosh, 30 or so more, I think.

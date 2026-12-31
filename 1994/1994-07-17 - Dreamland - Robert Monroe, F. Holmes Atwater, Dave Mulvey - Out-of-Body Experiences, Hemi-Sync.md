@@ -215,7 +215,10 @@ Oh, that's remarkable, Mr. Monroe. Hold on just a moment. We'll be right back to
 Very good.
 
 [00:21:19] Art Bell:  
-All right, great, Mr. Monroe, Robert Monroe of the Monroe Institute. Back in a moment as we talk about states of consciousness that perhaps can be achieved by you, perhaps by everybody if only they knew how to do it. Talk about inexpensive travel. This is Dreamland. We'll continue with your calls or and begin your calls shortly.
+All right, great, Mr. Monroe, Robert Monroe of the Monroe Institute. Back in a moment as we talk about states of consciousness that perhaps can be achieved by you, perhaps by everybody if only they knew how to do it. Talk about inexpensive travel. This is Dreamland.
+
+[00:21:47] Art Bell:  
+We'll continue with your calls or- and begin your calls shortly.
 
 My guest is Robert Monroe of the Monroe Institute, and he's been describing a very early experience or series of experiences he had with journeys out of the body. This is really, I guess, the genesis of the Monroe Institute, internationally famed for what it does. And Mr. Monroe, are you there?
 

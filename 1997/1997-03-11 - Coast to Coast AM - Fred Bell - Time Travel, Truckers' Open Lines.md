@@ -158,19 +158,19 @@ Right, right, and Kirlian photography, depending on When the body is made up of 
 All right. Do you have access to the internet, doctor?
 
 [00:12:18] Fred Bell:  
-Yeah, we do. We even have paradynes even on the internet. We're on the dot com paradyne.
+Yeah, we do. We even have Pyradynes even on the internet. We're on the dot com Pyradyne.
 
 [00:12:25] Art Bell:  
 I'm sorry. W W W dot.
 
 [00:12:28] Fred Bell:  
-Hang on a second. Last.
+Yeah, hang on a second. I'll ask my-
 
 [00:12:31] Art Bell:  
-Very. Paradyne
+Very imp-
 
 [00:12:32] Fred Bell:  
-Dot com is our is our is our.
+Pyradyne dot com is our, is our, is our-
 
 [00:12:35] Art Bell:  
 That's P Y R
@@ -382,10 +382,13 @@ Right.
 How is time travel possible? Is there an actual physical mechanism that allows it, or how is it done?
 
 [00:22:20] Fred Bell:  
-Well, I did some experimenting with it, and my original idea or train of thought came from physics, which is this so-called the Wilson cloud chamber, which is the way we particle physicists look at particles to see if they are what you know. We're looking for new particles with very short half-lives, which is like a time experiment. And so I was able to do some experimentation wherein you could accelerate the frequency of the human body, the electrons and protons in the human body, and actually begin to move forward in time. It was a physical effect.
+Well, I did some experimenting with it, and my original idea or train of thought came from physics, which is this so-called the Wilson cloud chamber, which is the way we particle physicists look at particles to see if they are what you know. We're looking for new particles with very short half-lives, which is like a time experiment. And so I was able to do some experimentation wherein you could accelerate the frequency of the human body, the electrons and protons in the human body, and actually begin to move forward in time. It was a physical
 
 [00:22:56] Art Bell:  
 Forward-
+
+[00:22:56] Fred Bell:  
+Effect.
 
 [00:22:57] Art Bell:  
 Forward in time.
@@ -475,10 +478,10 @@ Oh, okay. First of all, let me give you a visual journey, real quick.
 All right.
 
 [00:26:35] Fred Bell:  
-First of all, we have octahedral shape, like a pyramid, right side up pyramid, and we have an upside down pyramid. All
+First of all, we have octahedral shape, like a pyramid, right side up pyramid, and we have an upside down pyramid. Okay.
 
 [00:26:43] Art Bell:  
-Right.
+All right.
 
 [00:26:44] Fred Bell:  
 And these are about 10 or 12 feet at the base. Okay. Inside this pyramid structure, and this is a made out of a non-conductive material. Inside this large pyramid structure, is like a large tunnel going from the point of the top to the point of the bottom, and this large tunnel is about 2 feet in diameter. Okay.
@@ -586,10 +589,10 @@ Okay.
 That we got them loosened up now.
 
 [00:31:51] Art Bell:  
-What have we got in the middle of this? Okay, yeah,
+What have we got in the middle of this?
 
 [00:31:53] Fred Bell:  
-That's the next thing. Now, the inside, there's two things inside the middle. Now, first of all, we have this long tube going down through the middle.
+Okay, yeah, that's the next thing. Now, the inside, there's two things inside the middle. Now, first of all, we have this long tube going down through the middle.
 
 [00:32:03] Art Bell:  
 Okay.
@@ -760,7 +763,16 @@ Well, it sounds a lot like your experiment, even though fairly sophisticated, wa
 Oh, hey, I agree 100%. And this is back in the '80s when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia Experiment originally started?
 
 [00:39:43] Art Bell:  
-Well, that's the next thing we're going to talk about. I presume. I was going to reflect onto this.
+Well, that's the next thing we're going to talk about.
+
+[00:39:45] Fred Bell:  
+Okay.
+
+[00:39:46] Art Bell:  
+I presume-
+
+[00:39:46] Fred Bell:  
+'Cause I was going to reflect onto this.
 
 [00:39:48] Art Bell:  
 Okay, I presume that it was an effort of the military. I mean, obviously we're at war, and German submarines are sinking our ships, and we were not real happy about that. So we wanted a way to virtually be invisible. I think it began as a radar invisibility project.
@@ -3493,10 +3505,16 @@ Yes, sir.
 But there's a bunch of us get together on a pretty good coverage repeater in middle of the night. Oh, about a half a dozen of us, sometimes more or less, and we listen to you. And during the breaks, we talk to each other on two meters about what's going on. So I really enjoy your show.
 
 [02:37:15] Art Bell:  
-Well, what I'm trying to do is to talk to the broadcasters in a sense and let them hear from you guys because I know we've got more truckers listening than these so-called truckers networks. Yeah,
+Well, what I'm trying to do is to talk to the broadcasters in a sense and let them hear from you guys because I know we've got more truckers listening than these so-called truckers networks.
 
-[02:37:27] Caller 34 (Nick):  
-They're kind of stale. You know, I'm Charlie Douglas, Road Gang and stuff like that, I've been on the road off and on for about 20 years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in Eastern Tennessee. But I really enjoy your show. And like I said, there's a bunch of us out here, and you know, you're the topic of conversation during the break.
+[02:37:25] Caller 34 (Nick):  
+Yeah.
+
+[02:37:25] Art Bell:  
+And we-
+
+[02:37:26] Caller 34 (Nick):  
+They're kind of stale. You know, Charlie Douglas's Road Gang and stuff like that, I've been on the road off and on for about 20 years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in Eastern Tennessee. But I really enjoy your show. And like I said, there's a bunch of us out here, and you know, you're the topic of conversation during the break.
 
 [02:37:57] Art Bell:  
 I thank you, my friend. Thank you very much for the call. Wildcard line, you're on the air. Hi.
@@ -3844,7 +3862,7 @@ Okay. I've got a, I've got something here from Mother Shipton that my grandfathe
 Huh.
 
 [02:50:58] Caller 43 (Clay):  
-And I read the last two paragraphs of
+Can I read you the last two paragraphs of this?
 
 [02:51:00] Art Bell:  
 Ah, yes.
@@ -4018,16 +4036,10 @@ Absolutely awesome.
 I was expecting, you know, trying to look for a star, you know, I mean, and then when I saw it, it's like yeah, it's noticeable.
 
 [02:59:11] Art Bell:  
-Oh, it's noticeable, all right. Just like Hale-Bopp, sir, get out and see that Hale-Bopp is not only noticeable; it will bowl you over. First-time caller line, you're on the air.
+Oh, it's noticeable, all right. Just like Hale-Bopp, sir, get out and see that Hale-Bopp is not only noticeable; it will bowl you over. First-time caller line, you're on the air. Hi.
 
 [02:59:21] Caller 50 (Gary):  
-Hi.
-
-[02:59:22] Art Bell:  
-Hi,
-
-[02:59:22] Caller 50 (Gary):  
-Art.
+Hi, Art.
 
 [02:59:23] Art Bell:  
 Hello.

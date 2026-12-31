@@ -1007,7 +1007,7 @@ I know what you're going to. Okay, I have a quick question. Well, Art, you used 
 Yes.
 
 [01:33:41] Caller 5 (Michael):  
-And do you feel, also, Ralph, do you feel that there's? I feel like that this maybe what Art calls the quickening. To me, is these dark influences that have been moving into. I don't want to sound crazy, but like our dimensional plane or our existence because of these secret societies that have been trying to bring forth Lucifer and things like that. Do you feel? I feel like there's a lot of really strange and bad things happening.
+And do you feel, also, Ralph, do you feel that there's? I feel like that this maybe what Art calls the quickening. To me, is these dark influences that have been moving into. I don't want to sound crazy, but like our dimensional plane or our existence because of these secret societies that have been trying to bring forth Lucifer and things like that. Do you feel? I feel like there's a lot of really strange and bad things happening in the world lately.
 
 [01:34:14] Art Bell:  
 I think that you, caller, you've said it very well in a way. Look, the quickening was just my general observation that things in the world are happening at a faster and faster rate. Now you can extend that to mean that the influence of evil is apparent more and more and more, and I don't think there can be any argument that that is true. It is so absolutely true. You would agree with that, Ralph, right?
@@ -1718,10 +1718,16 @@ You cannot take somebody else's soul and give it away. No, you cannot. It's it b
 Right, but would they be obligated to actually give offerings from another human? Is what I'm asking. I had an experience where I was dating someone and they started to, you know, remove triangular pieces of my off my back and stuff like that.
 
 [02:18:33] Art Bell:  
-Yeah, yeah,
+Ay yi yi!
 
 [02:18:34] Caller 17:  
-Yeah. You know, I quit dating him. I thought it was a little odd, right?
+You know, I quit dating him. I thought it was-
+
+[02:18:35] Art Bell:  
+Good.
+
+[02:18:35] Caller 17:  
+A little odd, right?
 
 [02:18:37] Art Bell:  
 Good.
@@ -1730,10 +1736,10 @@ Good.
 Yeah. Well, taking what do you mean, triangular pieces off your back, your skin?
 
 [02:18:42] Caller 17:  
-Yeah, like pieces of my skin, pieces of my hair. He at one point he made me like a little gift bag with some buttons.
+Yeah, like pieces of my skin, pieces of my hair. He at one point he made me like a little gift bag with some buttons, stones-
 
 [02:18:49] Art Bell:  
-Oh, yeah, yeah. Very bad example of a paranormal date. Yikes!
+Ay yi yi! Very bad example of a paranormal date. Yikes!
 
 [02:18:53] Ralph Sarchie:  
 Oh geez, I would. That would be considered. I would. Well, you know what? They use these objects because they feel they use it in the spells because it contains your essence. It contains your energy, so-

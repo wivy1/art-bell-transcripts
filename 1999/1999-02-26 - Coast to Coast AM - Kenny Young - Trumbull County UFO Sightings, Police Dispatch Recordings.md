@@ -1727,10 +1727,16 @@ And I listened to you all night. And I usually on a break, go up to an all-night
 No, every yeah, every thank you very much. Every program like this takes some dramatic license, and what you see visually, in terms of a presentation, as NBC put together, may or may not reflect accurately what was described. Kenny, do you have any comments on that?
 
 [01:17:29] Kenny Young:  
-Well, you know that's basically true. I think that when I saw the piece, that was my first impression because it was back in '96 when I interviewed the officer that he that detail that he gave about what he saw did not include a structure, and they showed on the Confirmation piece the little looks like a spaceship from outer space with a little fiddly spinning wheel on it or something like that.
+Well, you know that's basically true. I think that when I saw the piece, that was my first impression because it was back in '96 when I interviewed the officer that he that detail that he gave about what he saw did not include a structure, and they showed on the Confirmation piece the little looks like a spaceship from outer space with
+
+[01:17:51] Art Bell:  
+That's right.
+
+[01:17:52] Kenny Young:  
+A little bitty spinning wheel on it or something like that.
 
 [01:17:54] Art Bell:  
-Yep, yep, exactly right.
+Yep, yep, yep, exactly right.
 
 [01:17:55] Kenny Young:  
 And well, yeah, you're right that you know they do have a

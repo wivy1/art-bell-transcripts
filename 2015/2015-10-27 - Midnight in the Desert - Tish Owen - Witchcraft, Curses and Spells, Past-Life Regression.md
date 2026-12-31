@@ -309,7 +309,13 @@ Cool. And it works?
 It works like a charm.
 
 [00:27:40] Art Bell:  
-Really. All right, let's switch topics a little bit. Right? Is it possible or not to put a curse on a person or an organization?
+Really. All right, let's switch topics a little bit.
+
+[00:27:46] Tish Owen:  
+Right.
+
+[00:27:46] Art Bell:  
+Is it possible or not to put a curse on a person or an organization?
 
 [00:27:55] Tish Owen:  
 It is. It takes an awful lot of work, concerted effort, the willingness to put aside your moral compass, and take whatever karma comes from you or comes to you.
@@ -339,7 +345,13 @@ These are all distinct things.
 I think they're distinct things. In my estimation, they are.
 
 [00:28:39] Art Bell:  
-Okay, then please draw. Draw for me. Okay, draw for me the distinction between them, please.
+Okay, then please draw. Draw for-
+
+[00:28:40] Tish Owen:  
+Somebody may call us and tell us that I'm wrong, but-
+
+[00:28:42] Art Bell:  
+Okay, draw for me the distinction between them, please.
 
 [00:28:44] Tish Owen:  
 All right. So spells are for all kinds of things. They're for jobs and houses and cars and monies and that your dog won't die and that your next door neighbor will stop. I don't know, cutting his branches and throwing them in your yard, whatever.
@@ -1209,13 +1221,19 @@ You know, actually took somebody back by mistake. Just simply went too far, and 
 I bet it did because they were flipping out.
 
 [01:08:46] Art Bell:  
-Yep.
+Yep. Yeah.
 
 [01:08:47] Tish Owen:  
 And oh my gosh, how do we get them back?
 
 [01:08:48] Art Bell:  
-But then they moved from that into investigation of the phenomena. Right. You couldn't take somebody, could you, into this is really a wild question - a future life?
+But then they moved from that into investigation of the phenomena.
+
+[01:08:54] Tish Owen:  
+Right.
+
+[01:08:54] Art Bell:  
+You couldn't take somebody, could you, into this is really a wild question - a future life?
 
 [01:09:01] Tish Owen:  
 I have never done it. I understand that people do do it. I have not ever done it, and I'm not sure how to do it. So there's your honest answer. I don't know.
@@ -1538,10 +1556,10 @@ Yes.
 Okay, that was my thought, and also I had a question. My buddy Garrett wants to know if you can tell us a protection spell in detail.
 
 [01:24:57] Tish Owen:  
-Do I, do we have time for that yet?
+Do I, do we have time for that? Yeah, I- okay, so-
 
 [01:24:59] Art Bell:  
-Yeah, okay. Yeah, sure. It's radio.
+Yeah, sure. It's radio. Sure, we've got plenty.
 
 [01:25:01] Tish Owen:  
 Okay, it's radio. We do whatever we want to. Okay, so first of all, maybe we should explain the Indigo Children, which theoretically there's a lot of people that are coming in that are incarnating because we really need them to be enlightened and to help us to go forward as a species and not blow ourselves up. So, and I think I got that right. Correct me if I'm wrong. Protection spell. So I would tell you to do this. I would tell you to go and get. You might have to look for this, but a black bag, a little black bag, a little satin black bag, hemlock, which is hard to find, but it's very effective. Clove, some salt, a piece of jet stone. Zip it up, tie it up. Don't ever open it. Put it over your door.
@@ -1775,7 +1793,13 @@ Yeah.
 Yeah. The Green Egg was originally the, I guess, the brainchild of Oberon Zell. Now he's called Oberon. He was Tim Zell originally, and he created this magazine, which was the first pagan publication ever.
 
 [01:33:07] Art Bell:  
-All right, listen. Do you want to hold on? We've got a break, short break coming up. You want to hold on? Actually, from what I'm reading, you apparently like her. Let me just note here from Amber: Hey, once again, we love this show. Please have her back as our resident witch. Hands down, my favorite so far in MITD. Somebody who doesn't like the fact that she talked about hemlock, but hey, you were warned about this show. Somebody else saying really enjoying this gal. She keeps it real. I nominate her to be the house witch. That's a very high nomination. We could call her the Bell Witch. Somebody else says Teresa says, "Great, perfect actually for Halloween," and so there you go, getting better and better.
+All right, listen.
+
+[01:33:08] Caller 4 (Joy):  
+And, uh-
+
+[01:33:08] Art Bell:  
+Do you want to hold on? We've got a break, short break coming up. You want to hold on? Actually, from what I'm reading, you apparently like her. Let me just note here from Amber: Hey, once again, we love this show. Please have her back as our resident witch. Hands down, my favorite so far in MITD. Somebody who doesn't like the fact that she talked about hemlock, but hey, you were warned about this show. Somebody else saying really enjoying this gal. She keeps it real. I nominate her to be the house witch. That's a very high nomination. We could call her the Bell Witch. Somebody else says Teresa says, "Great, perfect actually for Halloween," and so there you go, getting better and better.
 
 [01:33:55] Art Bell:  
 So, Tish, you're back on, and caller, you're back on too. Welcome.
@@ -2105,7 +2129,19 @@ I guess that's what they're having in the first place, and that's why they come 
 Right, but that's why you give all the prehypnotics and posthypnotics coming in and out, and a lot of times, if there was a reason or that somebody you know made you die for whatever reason, then I think it is beneficial to see why that happened and what to do next or how to resolve it. But it's because you were a guy with a sword and you were fighting for the king, and you got, you know, blown up by a, you know, treasure. What is it? Anyway, somebody dropped a rock on your head. Then I don't know that it's beneficial, but it might give you an idea of why you're afraid of rocks falling out of the sky.
 
 [01:49:44] Art Bell:  
-Sure, mine. I'm afraid of rocks falling out of the sky all the time, thousands of miles an hour.
+Sure might. I'm afraid of-
+
+[01:49:46] Tish Owen:  
+Yeah.
+
+[01:49:46] Art Bell:  
+Rocks falling out of the sky at-
+
+[01:49:48] Tish Owen:  
+I- all the time.
+
+[01:49:49] Art Bell:  
+Thousands of miles an hour.
 
 [01:49:50] Art Bell:  
 Josh, welcome to the program on Skype. You're on the air.
@@ -2469,7 +2505,7 @@ That was we did that. That's we did the same thing for the Atlantic City Tourism
 Okay, so you weren't hexing Hewlett-Packard or something?
 
 [02:05:02] Tish Owen:  
-No, you know
+No, you know, I figured-
 
 [02:05:03] Art Bell:  
 Because they did have a problem, and
@@ -2535,7 +2571,13 @@ Okay, thank you, caller. I have the ability to misuse it, Tish.
 Well then, you know, Art, you and I are just gonna have a long talk about that.
 
 [02:07:35] Art Bell:  
-Okay, to the phones we go, and hello, you're on the air, and noisy. Yeah, there is your voice. Hi,
+Okay, to the phones we go, and hello, you're on the air, and noisy.
+
+[02:07:44] Caller 11:  
+Hello?
+
+[02:07:45] Art Bell:  
+Yeah, there is your voice. Hi.
 
 [02:07:47] Caller 11:  
 Hi. Am I on the phone on the line?
@@ -2556,10 +2598,10 @@ Without a doubt. And the thing I'm saying is, you know, they actually use the sa
 Okay, I'm sorry, but we're short on time, so you're going to have to get to the point here.
 
 [02:09:40] Caller 11:  
-Well, the point I'm making is it's very prevalent, and I'm a victim or a survivor of that, but at the same time, all of your listeners, when she was calling about protection, that's 91st Psalm. So when you are, I know. So you're,
+Well, the point I'm making is it's very prevalent, and I'm a victim or a survivor of that, but at the same time, all of your listeners, when she was calling about protection, that's 91st Psalm. So when you are, I know.
 
 [02:09:55] Art Bell:  
-Excuse me, you're a victim of what?
+So you're- excuse me, you're a victim of what?
 
 [02:09:58] Caller 11:  
 Of people constantly using witchcraft, and it's very, very, very prevalent.

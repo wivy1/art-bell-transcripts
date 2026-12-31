@@ -455,7 +455,7 @@ Well, that's weird.
 Arrived where they were going, and realized they had some missing time. The video they took some photographs of the cloud also, which they remembered doing. The video was taken during missing time.
 
 [00:54:39] Art Bell:  
-During missing time, as
+During missing time, as in-
 
 [00:54:41] Whitley Strieber:  
 During missing time, and incredibly, at the very end of the video. One of the three women, one of the four women who were there, utters something in what sounds like an unknown language. It's hard to hear, and we're still trying to pull out all of the extraneous noises without losing with words that are not understandable. It's very hard because if you like remove the static and so forth, you remove pieces of the words also, and that makes it even more difficult to understand.
@@ -857,7 +857,13 @@ All right.
 Her and her mother, and myself, and my mother.
 
 [01:19:11] Art Bell:  
-All right. So we've got a lot of eyewitness testimony. Right. All right. So tell us what happened.
+All right. So we've got a lot of eyewitness testimony.
+
+[01:19:13] Marla Hendricks:  
+Yeah, right.
+
+[01:19:14] Art Bell:  
+All right. So tell us what happened.
 
 [01:19:15] Marla Hendricks:  
 Four of us. Oh, we had been up in Cody, Wyoming, to a our daughter's volleyball tournament, and we were getting ready to leave town, and this was in the middle of the afternoon, a little after two o'clock, and I called home to let my husband know that we were leaving, and we stopped at the gas station and gassed up and bought some pop and headed down the highway. And I mean, it was just a beautiful day, you know, blue sky, sunshine, and we were probably about 20 miles out of Cody. And Jamie leaned over and looked up in the sky, and she said, "Oh, look at that beautiful rainbow cloud." And I was like, "Rainbow cloud?" You know, Mom and I kind of looked at each other, and because we've always hunted and fished and you know watched the sky a lot with all the clouds and hadn't seen a rainbow cloud, so I couldn't see it driving. So I pulled over to the side of the road, and it was just beautiful. And so I knew that I had two pictures left on my camera, and so I said, you know, do you think a picture turns out if I, you know, took it? And so I opened my door and started to get out and walk to the back of the van. And Jamie said, you know, I've always thought that a rainbow cloud meant that a UFO was hiding behind it. And I kind of just snickered, you know, thinking, yeah, right, Jamie. And I lifted my back window up at the van to shade my camera lens from the sun. And she said, wait, wait, just a minute. She said, it'll start to dissipate and we'll get to see the UFO in the middle. And so I waited a minute. It wasn't even a minute. I mean, it was seconds. And sure enough, this big fluffy cloud started dissipating, and right in the center of it appeared this disc-shaped UFO. And we were just all in amazement. And I took one picture, took my camera down, brought it back up. I had a 35 millimeter, took another picture, and we were just all amazed, you know, that it did what she said that it would do.
@@ -896,16 +902,31 @@ That's about how fast she drives.
 Yeah. Well, you know, about 70 or so. And so when we got there, Jamie called her husband in Glenrock, and was surprised when they were talking to find out that it was 4:45. It had taken two and a half hours to drive 84 miles. And between the four of us, I mean, we all, you know, maybe 10 minutes. We stopped and looked at this cloud, took the, you know, snapshot, and then the gas time because we have the record of my phone bill calling my husband at 2:05, and then the record of her phone bill, and like I say, 84 miles, and it took two and a half hours
 
 [01:24:06] Art Bell:  
-At 70 miles an hour with that one 10-minute stop. Right. Impossible. So there's roughly calculated how much missing time.
+At 70 miles an hour with that one 10-minute stop.
+
+[01:24:09] Marla Hendricks:  
+Right.
+
+[01:24:09] Art Bell:  
+Impossible. So there's roughly calculated how much missing time?
 
 [01:24:14] Jamie Eagers:  
-An hour and 15 minutes.
+About an hour and 15 minutes.
 
 [01:24:15] Art Bell:  
 An hour and 15 minutes.
 
+[01:24:16] Marla Hendricks:  
+Over an hour. Right.
+
 [01:24:18] Jamie Eagers:  
-But the interesting thing was, yeah, that's not the kicker. This is the kicker. Just this other the other day, last weekend, her daughter has graduated, but mine was in the state volleyball tournament again in Cody, and so we went up there. And after the game, the girls ended up losing the exact same game at the exact same time as they did 2 years before. After that game, I stopped and bought a medicine cabinet, which they had to take off the wall. They couldn't find the knobs. We just wasted so much time. Then we had to go downtown and clean the paint off of a window that we painted all up for the girls. Then we went to the motel and got the girls all packed up. Then we went to TCBY and couldn't decide what we wanted to have for ice cream. We must have wasted 45 minutes in there. And then we got on the road. And we and I usually drive slower than Marla drives, and I was driving. And we got to Thermopolis, and we had wasted much, much more time in Cody than we had the two years before. And when I pulled into Thermopolis, it was three fifteen.
+But the interesting thing was, is that-
+
+[01:24:19] Marla Hendricks:  
+Yeah, that's not the kicker. This is the kicker.
+
+[01:24:21] Jamie Eagers:  
+Just this other the other day, last weekend, her daughter has graduated, but mine was in the state volleyball tournament again in Cody, and so we went up there. And after the game, the girls ended up losing the exact same game at the exact same time as they did 2 years before. After that game, I stopped and bought a medicine cabinet, which they had to take off the wall. They couldn't find the knobs. We just wasted so much time. Then we had to go downtown and clean the paint off of a window that we painted all up for the girls. Then we went to the motel and got the girls all packed up. Then we went to TCBY and couldn't decide what we wanted to have for ice cream. We must have wasted 45 minutes in there. And then we got on the road. And we and I usually drive slower than Marla drives, and I was driving. And we got to Thermopolis, and we had wasted much, much more time in Cody than we had the two years before. And when I pulled into Thermopolis, it was three fifteen.
 
 [01:25:15] Art Bell:  
 Here we go again.
@@ -1094,10 +1115,10 @@ We weren't even near the video camera.
 Unpacked the car in order to get to the video camera at that time.
 
 [01:35:12] Marla Hendricks:  
-That's. I mean, because we've just racked our brain trying to figure out how we got it on video. Okay,
+That's. I mean, because we've just racked our brain trying to figure out how we got it on video.
 
 [01:35:17] Art Bell:  
-Full one and one hour and ten minutes of flat missing time. All right, Whitley, play the very last part of this tape, and everybody's going to boost the volume up a little bit.
+Okay, full one and one hour and ten minutes of flat missing time. All right, Whitley, play the very last part of this tape, and everybody's going to boost the volume up a little bit.
 
 [01:35:26] Whitley Strieber:  
 Yeah, I boosted the volume a little bit.
@@ -1151,10 +1172,10 @@ All right.
 Trying this one more time.
 
 [01:36:53] Art Bell:  
-All right, I heard a voice that time, but it was not decipherable to me. Marla, you've heard this and you have the original tape, right? Any idea what was at the very end of that? It wasn't very audible, obviously. Here, right?
+All right, I heard a voice that time, but it was not decipherable to me. Marla, you've heard this and you have the original tape, right? Any idea what was at the very end of that? It wasn't very audible, obviously, here.
 
 [01:37:08] Marla Hendricks:  
-And to me, from the tape that I have, it sounds like my mom's in there, right there at the end of that, the far end. Yeah, the far end, the far end.
+Right, and to me, from the tape that I have, it sounds like my mom's in there, right there at the end of that, the far end. Yeah, the far end, the far end.
 
 [01:37:19] Art Bell:  
 The far end. Okay, what I heard earlier today, indeed, didn't sound like English to me.
@@ -1352,13 +1373,25 @@ Well, the next thing that happened was we moved down to San Antonio, and at this
 It didn't turn on on demand.
 
 [02:00:07] Whitley Strieber:  
-No. Finally, I got frankly I just got I got very creepy about it and I'm still him. And a few weeks ago, I attempted to have a surgery done here in San Antonio.
+No. Finally, I got frankly I just got I got very creepy about it and I'm still him. And a few weeks ago, I attempted to have a surgery done here in San Antonio, and I-
 
 [02:00:19] Art Bell:  
-He went to a doctor and he- go ahead and tell him.
+You went to a doctor and he-
+
+[02:00:21] Whitley Strieber:  
+Yes.
+
+[02:00:22] Art Bell:  
+He- go ahead and tell him.
 
 [02:00:24] Whitley Strieber:  
-Well, he knew who I was and he probably knew. He's a great doctor, great guy, a really, really good guy. He probably knew what he was taking out, but we didn't talk about it directly. Okay. It was just a foreign object as far as the diagnosis went. That it became irritated when I lay on it at night and woke me up when I was sleeping. He this. He X-rayed it. It did not show up on X-ray, which is not unusual at all in this type of thing. He, but he palpated it and identified its position.
+Well, he knew who I was and he probably knew. He's a great doctor, great guy, a really, really good guy. He probably knew what he was taking out, but we didn't talk about it directly.
+
+[02:00:35] Art Bell:  
+Okay.
+
+[02:00:35] Whitley Strieber:  
+'Cause it was just a foreign object as far as the diagnosis went. That it became irritated when I lay on it at night and woke me up when I was sleeping. He this. He X-rayed it. It did not show up on X-ray, which is not unusual at all in this type of thing. He, but he palpated it and identified its position.
 
 [02:00:57] Art Bell:  
 Right.
@@ -1775,7 +1808,13 @@ That's it. It didn't belong there. I took it out. No more pain. Goodbye.
 Uh huh. Remarkable. Absolutely remarkable. And you have done in your career a good half dozen of these now.
 
 [02:48:15] Dr. Roger Leir:  
-Well, we've done seven cases so far. Now I want to go back to your original question about Derrel. Derrel and I have become formed a partnership, and we want to pursue this investigation. And because of our relationship, we realized some time ago that you can't do this kind of stuff without funds. You know, we basically we were supporting this out of our pockets, and I'm not a rich feller, and neither is he. So, we formed an organization which is nonprofit, called the Fund for Interactive Research in Space Technology, or the acronym is FIRST. And FIRST went ahead and tried to raise some funds from various sources and get some backdoor stuff done. And I'm sure you, almost anybody, will realize that backdoor stuff just doesn't cut it. Right? You can't get the interest of the scientific community, and people owe you favors, and they do you favors, and they're well meaning and nice, but you're never going to get an article in a scientific journal.
+Well, we've done seven cases so far. Now I want to go back to your original question about Derrel. Derrel and I have become formed a partnership, and we want to pursue this investigation. And because of our relationship, we realized some time ago that you can't do this kind of stuff without funds. You know, we basically we were supporting this out of our pockets, and I'm not a rich feller, and neither is he. So, we formed an organization which is nonprofit, called the Fund for Interactive Research in Space Technology, or the acronym is FIRST. And FIRST went ahead and tried to raise some funds from various sources and get some backdoor stuff done. And I'm sure you, almost anybody, will realize that backdoor stuff just doesn't cut it.
+
+[02:49:16] Art Bell:  
+Right.
+
+[02:49:16] Dr. Roger Leir:  
+You can't get the interest of the scientific community, and people owe you favors, and they do you favors, and they're well meaning and nice, but you're never going to get an article in a scientific journal.
 
 [02:49:27] Art Bell:  
 When you discuss this with your colleagues, what sort of general reaction do you get, Doctor?
@@ -1829,7 +1868,7 @@ Or they can call me at 805-495-2613.
 Give that number again, please.
 
 [02:53:12] Dr. Roger Leir:  
-Eight zero five four five two six one three.
+Eight zero five four nine five two six one three.
 
 [02:53:17] Art Bell:  
 Well, this has been absolutely remarkable, Doctor. Thank you for being with us this morning, and I'm going to have you back on if we can do that.
@@ -2102,7 +2141,13 @@ Sure.
 He testified in front of Congress a closed thing for Steven Greer and CSETI, and he said the young representatives, congressmen, senators, when they heard this, their mouths and senators acted as though they were hearing something they already knew about.
 
 [03:23:00] Whitley Strieber:  
-Well, I think that the three senators, Byrd and Senator Moynihan, in my opinion,
+Well, I think that the three senators, Byrd and Senator Moynihan,
+
+[03:23:04] Art Bell:  
+Mm-hmm.
+
+[03:23:05] Whitley Strieber:  
+In my opinion,
 
 [03:23:05] Art Bell:  
 I wouldn't doubt that for a second. East of the Rockies, you're on the air with Whitley Strieber. Good morning.

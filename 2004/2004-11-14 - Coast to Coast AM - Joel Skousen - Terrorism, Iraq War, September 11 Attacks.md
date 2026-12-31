@@ -232,10 +232,10 @@ I have this to say. I made an attempt to write to the Western states. In other w
 Yes.
 
 [00:19:52] Caller 6 (Tom):  
-And I had made a proposal that they put pipelines to the Pacific Ocean, pull in ocean water and have desalination plants inland. Last year, I wrote that.
+And I had made a proposal that they put pipelines to the Pacific Ocean, pull in ocean water and have desalinization plants inland. Last year, I wrote that.
 
-[00:20:09] Art Bell:  
-Well-
+[00:20:07] Art Bell:  
+Mm-hmm. Well-
 
 [00:20:10] Caller 6 (Tom):  
 Another way-
@@ -1465,7 +1465,13 @@ That's correct.
 Why would we send from the Iraqis' point of view? Why would they send their most dangerous weapons to their enemy?
 
 [02:00:08] Caller 14 (Jim):  
-Well, they weren't enemies at that point because, as Joel was pointing out, one of the biggest tricksters that you run into in that part of the world is the enemy of my enemy is my friend. So, in essence, Saddam was sending the stuff out of the country. If the United Nations people had actually been informed of this when the Department of Defense saw it and got that information through their system, sent it up to the highest people. Matter of fact, one of the people that's listed on this document as having received it was then Secretary of Defense Dick Cheney.
+Well, they weren't enemies at that point because, as Joel was pointing out, one of the biggest strictures that you run into in that part of the world is the enemy of my enemy is my friend.
+
+[02:00:15] Art Bell:  
+Hmm.
+
+[02:00:16] Caller 14 (Jim):  
+So, in essence, Saddam was sending the stuff out of the country. If the United Nations people had actually been informed of this when the Department of Defense saw it and got that information through their system, sent it up to the highest people. Matter of fact, one of the people that's listed on this document as having received it was then Secretary of Defense Dick Cheney.
 
 [02:00:41] Art Bell:  
 All right.

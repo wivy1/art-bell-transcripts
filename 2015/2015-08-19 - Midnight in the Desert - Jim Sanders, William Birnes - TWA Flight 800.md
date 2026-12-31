@@ -875,10 +875,10 @@ And what the government did was they used Jim's wife, Liz, as the bargaining chi
 Right.
 
 [01:07:30] William Birnes:  
-Yeah, they said we're going to arrest her. We're going to detain her unless you give up the source. So it was like they were holding her hostage. But it was TWA. Now this took place over a period of months. So Jim is writing the first. So the way we're doing this is Jim is writing the chapters, the raw chapters on the road because he can't go home. The FBI is there, so he's the fugitive, the enemy of the state on the run. Liz is also an enemy of the state on the run, both in different directions. While TWA is protecting Liz when FBI shows up at an airport where one of her flights is departing. Instead of letting her off at the gate, they let her off at another hangar at another part of the airport. She deploys, goes on her way, and she doesn't get off the plane. And so that's the stuff that's going on.
+Yeah, they said we're going to arrest her. We're going to detain her unless you give up the source. So it was like they were holding her hostage. But it was TWA. Now this took place over a period of months. So Jim is writing the first. So the way we're doing this is Jim is writing the chapters, the raw chapters on the road because he can't go home. The FBI is there, so he's the fugitive, the enemy of the state on the run. Liz is also an enemy of the state on the run, both in different directions. While TWA is protecting Liz when FBI shows up at an airport where one of her flights is departing. Instead of letting her off at the gate, they let her off at another hangar at another part of the airport. She deplanes, goes on her way, and she doesn't get off the plane. And so that's the kind of stuff that's going on.
 
-[01:08:21] Jim Sanders:  
-Yeah.
+[01:08:19] Jim Sanders:  
+Yeah, the FBI was there at the airport trying to seize her. Yeah.
 
 [01:08:22] Art Bell:  
 Okay. Well, now that we have done this, now that we've blown this guy high, as it were, what do you think will happen?
@@ -1352,19 +1352,25 @@ Hello, Art. Good to hear your voice again.
 Good to hear a human. Go right ahead.
 
 [01:33:12] Caller 8:  
-Here I am, not far.
+Here I am, not far-
 
 [01:33:16] Art Bell:  
-Okay. From
+Okay.
 
 [01:33:17] Caller 8:  
-Edwards Air Force Base and the China Lake Naval Weapons Center. I have a question about the veracity of the video, the pitch, pitchulation, and the digital breakup. When you have a an original source of video, it looks a certain way. What we have seen on your site, there's an added element.
+From Edwards Air Force Base-
+
+[01:33:18] Art Bell:  
+Right.
+
+[01:33:18] Caller 8:  
+And the China Lake Naval Weapons Center. I have a question about the veracity of the video, the pitch, pitchulation, and the digital breakup. When you have a an original source of video, it looks a certain way. What we have seen on your site, there's an added element.
 
 [01:33:39] Art Bell:  
 Like what?
 
 [01:33:41] Caller 8:  
-Another video source, another video single, an original video can break up in only so many ways, and what is appearing is something from another source, not from that original video. And you will see little faces and things that have nothing to do with it.
+Another video, another video source, another video single, an original video can break up in only so many ways, and what is appearing is something from another source, not from that original video. And you will see little faces and things that have nothing to do with it.
 
 [01:34:03] William Birnes:  
 Okay, well, no, what happened was this was a section to answer how this video came to be. This was part of a 15-minute video where the first long period is literally photographing the moon. I mean, that's what this guy standing on the on a rooftop is filming. This beautiful summer evening, beautiful moon. He films a sunset. He films the moon, and he's traversing the sky with his camera back and forth. Then, at the very end of the video, that's when he sees the contrail. What the video, what a video lab did was it cut off the first part of that because you're not going to spend 15 minutes downloading a video. And

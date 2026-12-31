@@ -1387,8 +1387,14 @@ Are you your same old self?
 [02:09:11] Caller 6 (Ann):  
 Yes. But like Jim Morrison said, this is the strangest life I've ever seen.
 
-[02:09:17] Art Bell:  
-I never know. Yes, indeed.
+[02:09:18] Art Bell:  
+Mm-hmm, hmm.
+
+[02:09:19] Caller 6 (Ann):  
+I'd ever know.
+
+[02:09:20] Art Bell:  
+Yes, indeed.
 
 [02:09:21] Caller 6 (Ann):  
 But I do enjoy your show, and I just had to tell you about this because I was the ghost.

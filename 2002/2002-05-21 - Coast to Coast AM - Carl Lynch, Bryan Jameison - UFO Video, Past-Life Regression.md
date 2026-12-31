@@ -65,7 +65,13 @@ Yeah. Okay. Good. Anyway, so you know, in the beginning of the video, it's not r
 Right.
 
 [00:22:59] Art Bell:  
-I mean, you've got audio. I should tell everybody there is audio with it. You know, so you can hear it as it's happening. And Carl did exactly what I always do, and that is, I go out and for the first couple minutes when I shoot, I realize later I have my lens cap on, and that's why everything is so black.
+I mean, you've got audio. I should tell everybody there is audio with it. You know, so you can hear it as it's happening, and-
+
+[00:23:04] Carl Lynch:  
+I love that.
+
+[00:23:05] Art Bell:  
+Carl did exactly what I always do, and that is, I go out and for the first couple minutes when I shoot, I realize later I have my lens cap on, and that's why everything is so black.
 
 [00:23:17] Carl Lynch:  
 Right.
@@ -1061,16 +1067,34 @@ Yeah, you've got to have hell for control, right?
 Yeah, you scare though. You scare them into church.
 
 [01:09:02] Art Bell:  
-But there might be good reason to be scared, even if there isn't a hell. Because if there's a kind of karma that you're speaking about, that you know that might be hell. In other words, if you're really rich and nasty and bad person and blah blah blah, and you die and you reincarnate in Bangladesh, you know, in the worst possible circumstance possible, then essentially your soul went to hell
+But there might be good reason to be scared, even if there isn't a hell. Because if there's a kind of karma that you're speaking about, that you know that might be hell. In other words, if you're really rich and nasty and bad person and blah blah blah, and you die and you reincarnate in Bangladesh-
+
+[01:09:23] Bryan Jameison:  
+Right.
+
+[01:09:23] Art Bell:  
+You know, in the worst possible circumstance possible-
+
+[01:09:26] Bryan Jameison:  
+Right.
+
+[01:09:27] Art Bell:  
+Then essentially your soul went to hell.
 
 [01:09:31] Bryan Jameison:  
 For all intents and purposes.
 
 [01:09:33] Art Bell:  
-So hell as a metaphor may be real within the context of karma.
+So hell as a metaphor may be real within the context of karma, hey?
 
 [01:09:39] Bryan Jameison:  
-Hey, sure. But I haven't, you know, I haven't seen the fiery pit that's never come up. Nobody has ever indicated at all they've ever experienced anything like that in between incarnations. Well, those who have gone there and are never coming back, of course, I would never have the opportunity to regress them anyway, because they're not here to regress.
+Sure.
+
+[01:09:40] Art Bell:  
+I see.
+
+[01:09:40] Bryan Jameison:  
+But I haven't, you know, I haven't seen the fiery pit that's never come up. Nobody has ever indicated at all they've ever experienced anything like that in between incarnations. Well, those who have gone there and are never coming back, of course, I would never have the opportunity to regress them anyway, because they're not here to regress.
 
 [01:09:59] Art Bell:  
 Yeah, but you probably have regressed many people who are extremely unhappy and displeased with their present lives.
@@ -2159,7 +2183,19 @@ Well, yeah, but, you know.
 That's more common. That experience is much more common than you might think.
 
 [02:05:23] Art Bell:  
-Well, you know, there you are. There's a case of you know I'm Elijah. I was Elijah. I'm a walk-in, and there's some kind of line, and I'm not saying that that caller was mentally ill, but there are a lot of Caesars, and there are a lot of you know. Yeah, those are Caesars. And so how do you know where that line is, Bryan? How do you know?
+Well, you know, there you are. There's a case of you know I'm Elijah. I was Elijah. I'm a walk-in, and there's some kind of line, and I'm not saying that that caller was mentally ill, but-
+
+[02:05:42] Bryan Jameison:  
+Right.
+
+[02:05:43] Art Bell:  
+There are a lot of Caesars, and there are a lot of, you know-
+
+[02:05:47] Bryan Jameison:  
+There are those who claim-
+
+[02:05:48] Art Bell:  
+And so how do you know where that line is, Bryan? How do you know?
 
 [02:05:54] Bryan Jameison:  
 I'm as skeptical as anybody. And you know, if somebody came in here and said he was Jesus Christ, I mean, I'd be asking him a lot of questions. I'm very cynical when it comes to people claiming these celebrity lives. So because you know I'm in a gray area anyway. I'm right out on the edge.
@@ -2285,7 +2321,13 @@ Correct.
 So I don't accept the idea that they're all happening at once.
 
 [02:13:31] Caller 7:  
-Okay, well, just an idea. Just asked you.
+Okay, well-
+
+[02:13:32] Bryan Jameison:  
+Yeah.
+
+[02:13:32] Caller 7:  
+Just an idea. Just asked you.
 
 [02:13:34] Bryan Jameison:  
 No, it's a valid concern and a worthwhile point to look at, but I don't find it.

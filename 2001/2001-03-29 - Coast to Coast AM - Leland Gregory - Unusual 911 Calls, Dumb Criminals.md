@@ -3239,10 +3239,10 @@ Bye.
 My favorite line on that one is, "Sir, have you been drinking?" Yes, I have.
 
 [01:36:31] Art Bell:  
-Yes, I have. Well, as he was honest,
+Yes, I have. Well, at least he was honest. Some-
 
 [01:36:33] Leland Gregory:  
-Well, and it explains the whole thing. It's what I like about it.
+Well, and it explains the whole thing. It's what I like about that one.
 
 [01:36:37] Art Bell:  
 I wonder if there was truth at the bottom of this. In other words, did he have a hooker there, and someone stole his naked lady?

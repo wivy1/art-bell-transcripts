@@ -1918,19 +1918,19 @@ Well, that's what my mother was worried about, so she called the doctor, and the
 You what?
 
 [01:39:59] Caller 16:  
-I would dig. I take a kind of a pointy stick, and I would start digging a hole
+I would dig. I take a kind of a pointy stick, and I would start digging a-
 
 [01:40:03] Art Bell:  
-In your knee.
+Hole in your knee?
 
 [01:40:03] Caller 16:  
-Yeah, in my knee, and then I see some white stuff in there, and
+Yeah, in my knee, and then I see some white stuff in there, and that-
 
 [01:40:07] Art Bell:  
-That, that's probably your bone.
+That's probably your bone.
 
 [01:40:07] Caller 16:  
-Yeah, it was bone or cartilage or something. It was kind of neat. That that you know, I just had a weird life, just completely eyeball weird.
+Yeah, it was bone or cartilage or something. It was kind of neat. That that you know, I just had a weird life, just completely oddball weird.
 
 [01:40:17] Art Bell:  
 You're right. You are weird. Now, how old are you now?
@@ -4108,10 +4108,10 @@ Bye-bye. That's very nice. And I suspect that we have a lot of listeners in a si
 Hey, hold on. Let me get this here radio.
 
 [03:02:07] Art Bell:  
-Okay,
+Okay, get that there radio.
 
 [03:02:08] Caller 33 (Rockabilly Reverend):  
-get that there radio. All right, this is Rockabilly Reverend out here in Northern California.
+All right. Hey, this is Rockabilly Reverend out here in Northern California.
 
 [03:02:12] Art Bell:  
 Yes, sir.

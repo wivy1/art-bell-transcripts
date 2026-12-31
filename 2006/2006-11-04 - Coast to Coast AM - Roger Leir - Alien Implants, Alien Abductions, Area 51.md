@@ -251,13 +251,19 @@ Okay.
 And it was really easy. I don't see how what people are talking about possible fraud because they print. They have a little print like a receipt that prints out to the side that shows your votes.
 
 [00:29:08] Art Bell:  
-Yes, I'm aware of that. You get a paper. Yeah,
+Yes, I'm aware of that. You get a paper receipt.
 
 [00:29:11] Caller 5 (Jeff):  
-Prints off to the side. Yeah, it prints off to the side, so you can
+Yeah, prints off to the side. Yeah, it prints off to the side, so you can check-
 
 [00:29:14] Art Bell:  
-Well, look. People are distrustful of anything that is computerized. It's just that simple.
+Well, look. People are distrustful of anything that is computerized.
+
+[00:29:18] Caller 5 (Jeff):  
+Yeah.
+
+[00:29:19] Art Bell:  
+It's just that simple.
 
 [00:29:21] Caller 5 (Jeff):  
 Yeah. Are you voting- I take it you're voting absentee?

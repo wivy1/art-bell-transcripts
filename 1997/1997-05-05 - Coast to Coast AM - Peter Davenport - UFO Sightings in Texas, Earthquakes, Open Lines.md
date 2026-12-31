@@ -4557,7 +4557,7 @@ Right, and I wish they would find, you know, wish they would think these things 
 You wish. I live next to the area where the high-level dump is going to be.
 
 [03:16:43] Caller 66 (Mary):  
-Yeah. Well, I'm in Martinsville. My name is Mary, by the way.
+Yeah. Well, I'm in Washington State. My name is Mary, by the way.
 
 [03:16:48] Art Bell:  
 Yes, Mary.

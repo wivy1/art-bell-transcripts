@@ -397,6 +397,12 @@ Yes.
 And the thing about all the hoopla about can we afford to go to Mars and the Moon?
 
 [00:27:14] Art Bell:  
+Uh-huh.
+
+[00:27:15] Caller 7 (Steve):  
+Um...
+
+[00:27:17] Art Bell:  
 Maybe, maybe we find the weapons of mass destruction. We can blow ourselves to the moon.
 
 [00:27:21] Caller 7 (Steve):  
@@ -1297,7 +1303,13 @@ Do you realize that you sound a whole lot like a witch?
 Well, that
 
 [01:20:43] Art Bell:  
-I'm serious. I mean, they believe that certainly in this power. They may word it a different way, but they believe in the in karma and in, for example, if there are negative projections made, that it has returned some number of times to you, that kind of thing.
+I'm serious. I mean, they believe that certainly in this power. They may word it a different way,
+
+[01:20:49] Garland Landrith:  
+Right.
+
+[01:20:49] Art Bell:  
+But they believe in the in karma and in, for example, if there are negative projections made, that it has returned some number of times to you, that kind of thing.
 
 [01:20:58] Garland Landrith:  
 Yeah, I think there's some truth to that. Yes, I mean I wouldn't put myself in that category.
@@ -1512,7 +1524,13 @@ And those weak brain waves we talked about earlier, and so when they were doing 
 Like quantum entanglement?
 
 [01:33:59] Garland Landrith:  
-Exactly, quantum entanglement. Things far away. Well, that's you got that one right. You must have heard about that one. The quantum entanglement is where. Well, maybe I better not go back to that one until I finish up the one.
+Exactly, quantum entanglement.
+
+[01:34:02] Art Bell:  
+Yeah.
+
+[01:34:03] Garland Landrith:  
+Things far away. Well, that's you got that one right. You must have heard about that one. The quantum entanglement is where. Well, maybe I better not go back to that one until I finish up the one.
 
 [01:34:14] Art Bell:  
 Sure, go ahead.
@@ -1572,7 +1590,7 @@ The people at the journal editors, and also the you know was peer reviewed becau
 Certainly,
 
 [01:37:13] Garland Landrith:  
-They said it was the best designed EEG study that ever seen. They couldn't throw it out because we had decepted. I did the research part of it, and I was just one cog in four five you know four or five other people that were working with me, and I didn't know what data I was looking at. I didn't know whether the person was. I was looking at a person that was in where he was in that particular study. So because we have to do it that way in order to make sure that there's no experimenter bias, especially with something like this, because everybody's going to try to tear it apart.
+They said it was the best designed EEG study they'd ever seen. They couldn't throw it out because we had decepted. I did the research part of it, and I was just one cog in four five you know four or five other people that were working with me, and I didn't know what data I was looking at. I didn't know whether the person was. I was looking at a person that was in where he was in that particular study. So because we have to do it that way in order to make sure that there's no experimenter bias, especially with something like this, because everybody's going to try to tear it apart.
 
 [01:37:46] Art Bell:  
 And yet, you see, this could be the answer for so much that science can't explain and tends to laugh at people who claim psychic abilities and foreknowledge and all kinds of things that people do experience and science, you know, just laughs away at. Well, this may explain a lot of that.
@@ -1956,7 +1974,13 @@ But I mean, with all of this under our belt, and you've documented quite a bit h
 Well, here we go back to the collective consciousness, and I think this is where you're coming in because people were not finding it acceptable. Look at all the studies done on prayer research, and they've been criticizing that. Only in the last two or three years have they really, really started to accept it.
 
 [01:56:58] Art Bell:  
-Started to turn around and recognize the validity of it. I mean, how can you ignore the kind of numbers that they produced?
+Started to turn around and recognize the validity of it.
+
+[01:57:01] Garland Landrith:  
+Exactly.
+
+[01:57:01] Art Bell:  
+I mean, how can you ignore the kind of numbers that they produced?
 
 [01:57:05] Garland Landrith:  
 And that's just it. Well, they were criticizing the study.

@@ -1031,10 +1031,16 @@ Precisely,
 They're just you know in a tiny little embryo, and they need to help the embryo grow as fast as possible. So they are reproducing like crazy, much more than adult cells in our bodies would. So when our cells get to be adult and in their you know middle age, they tend to divide much more slowly. Some of them don't divide at all.
 
 [02:15:52] Art Bell:  
-And we die eventually. In other words,
+And we die eventually. In other words-
 
 [02:15:54] Jeanne Cavelos:  
-We die eventually. Right? There's a limit to how many times a cell can divide. It just gets old and it stops doing that. Cancer cells, on the other hand, divide like crazy. As we discussed on Dreamland, there is a scientist who is working to make cancer cells behave. Her name is Dr. Dvorit Samid, and her technique is rather than trying to get rid of the cancer, you know, cutting it out, and of course, a lot of times you can't get it all, and it comes back- is to alter the cancer cells so that they behave rather like regular cells. This is a little bit like what's going on in an episode of the X-Files called Leonard Betts, where there's a guy whose every cell in his body is cancerous, yet he doesn't look like a giant tumor. He looks like a human being. His cancer cells are behaving, and what this scientist does is she finds that not only does genetic damage create cancerous cells, but sometimes the cells may be okay genetically, but they have chemicals sitting on top of the genes suppressing them, preventing them from acting normally, and that creates cancerous activity. She has found that treatment with certain drugs clears away those chemicals from the genes, so they can then operate normally again. And so this cancerous activity will slow down. You'll see a tumor shrinking up and beginning to behave to not go out of control within the body. And so you learn to live with the cancer.
+And we die eventually.
+
+[02:15:55] Art Bell:  
+Yeah.
+
+[02:15:56] Jeanne Cavelos:  
+Right. There's a limit to how many times a cell can divide. It just gets old and it stops doing that. Cancer cells, on the other hand, divide like crazy. As we discussed on Dreamland, there is a scientist who is working to make cancer cells behave. Her name is Dr. Dvorit Samid, and her technique is rather than trying to get rid of the cancer, you know, cutting it out, and of course, a lot of times you can't get it all, and it comes back- is to alter the cancer cells so that they behave rather like regular cells. This is a little bit like what's going on in an episode of the X-Files called Leonard Betts, where there's a guy whose every cell in his body is cancerous, yet he doesn't look like a giant tumor. He looks like a human being. His cancer cells are behaving, and what this scientist does is she finds that not only does genetic damage create cancerous cells, but sometimes the cells may be okay genetically, but they have chemicals sitting on top of the genes suppressing them, preventing them from acting normally, and that creates cancerous activity. She has found that treatment with certain drugs clears away those chemicals from the genes, so they can then operate normally again. And so this cancerous activity will slow down. You'll see a tumor shrinking up and beginning to behave to not go out of control within the body. And so you learn to live with the cancer.
 
 [02:17:48] Art Bell:  
 Well, how far is it from achieving that, if that's achievable, to learning how to control the growth of all of our cells so that instead of slowly degenerating, we simply maintain our status quo? We don't really get older.

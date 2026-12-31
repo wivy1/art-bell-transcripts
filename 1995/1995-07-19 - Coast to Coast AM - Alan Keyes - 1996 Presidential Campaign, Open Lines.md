@@ -1497,10 +1497,16 @@ The problem in the workplace is that what happens is that when you have certain 
 Well, that certainly is a racist thing for you to say, Charlie.
 
 [01:51:46] Caller 8 (Charles):  
-I know that white people. I happen to be white. Mike Runcel says stuff like that, and I certainly, if he were trying to decide, if he had to decide between a black person getting a contract and white person, he's going to pick a white person.
+I know that white people. I happen to be white. My uncle says stuff like that, and I certainly, if he were trying to decide, if he had to decide between a black person getting a contract and white person, he's going to pick a white person.
 
 [01:51:57] Caller 9 (DJ):  
-Well, that's his prerogative. He's the one hiring that person for his business, isn't he?
+Well, that's his prerogative, isn't it?
+
+[01:51:58] Caller 8 (Charles):  
+And there's plenty of people, supervisors that are like that.
+
+[01:51:59] Caller 9 (DJ):  
+He's the one hiring that person for his business, isn't he?
 
 [01:52:03] Caller 8 (Charles):  
 Not if he's- not if it's a federal contract.

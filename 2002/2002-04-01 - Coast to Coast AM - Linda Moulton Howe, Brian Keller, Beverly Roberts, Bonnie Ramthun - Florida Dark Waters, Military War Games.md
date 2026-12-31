@@ -1928,7 +1928,7 @@ Yeah, the axis of evil.
 The axis that was it, the axis of evil. That means that we know something and we're beginning to shape public opinion for what's going to happen.
 
 [02:04:14] Bonnie Ramthun:  
-Oh, I think so. Again, my favorite word of the week: thermonuclear bomb. They're not dropping that on Afghanistan just for fun. They're taking it out, and a good thing too. To me, really, Art, the thing that scares me most in the world is contemplating something like that loose in the world and raging biological attack is really scary, and in order to stop someone like Saddam from using that, because he will, if he gets a chance, he will use it.
+Oh, I think so. Again, my favorite word of the week: thermobaric bomb. They're not dropping that on Afghanistan just for fun. They're taking it out, and a good thing too. To me, really, Art, the thing that scares me most in the world is contemplating something like that loose in the world and raging biological attack is really scary, and in order to stop someone like Saddam from using that, because he will, if he gets a chance, he will use it.
 
 [02:04:42] Art Bell:  
 No doubt about that, right?

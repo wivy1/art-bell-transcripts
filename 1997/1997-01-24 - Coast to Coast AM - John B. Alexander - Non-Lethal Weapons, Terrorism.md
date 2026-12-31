@@ -659,7 +659,7 @@ One of the things that was done with a laser out of Kirtland Air Force Base was 
 Yeah.
 
 [01:14:27] John B. Alexander:  
-Same thing was used in Somalia again. This was at the time when we were ending the exfiltration. A story that's told by Lutana Island, who had the system there. They had a green laser, and they were shining it, and they spotted a mortar crew a couple of kilometers away, and they were setting up inside a building, and they put the laser spot through there, and they had four people come over to the window with their hands up, trying to surrender to it.
+Same thing was used in Somalia again. This was at the time when we were ending the exfiltration. A story that's told by Lieutenant Ireland, who had the system there. They had a green laser, and they were shining it, and they spotted a mortar crew a couple of kilometers away, and they were setting up inside a building, and they put the laser spot through there, and they had four people come over to the window with their hands up, trying to surrender to it.
 
 [01:15:00] Art Bell:  
 Well, it's a very, very effective attention-getting thing to do. That's right. If you see a red dot on your chest, has deep meaning. And so you're saying that even in a crowd, where you might have shields being used, which is much the case in the kind of warfare we seem to be conducting, you can single out the person you really want and say, "Stop that."

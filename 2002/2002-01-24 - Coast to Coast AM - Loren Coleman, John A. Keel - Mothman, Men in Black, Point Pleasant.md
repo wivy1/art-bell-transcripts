@@ -416,7 +416,7 @@ No, I understand what you're saying. So, generally, most of the people who talk 
 Yes. Has Mothman ever been known to physically assault humans in any way?
 
 [00:45:28] Loren Coleman:  
-Mothman itself, no. But people have, through the linkage, of course, between Mothman and the collapse of the Silver Bridge at the end of the 13th month, and that's a whole different story. But physically, Mothman never touched any of these witnesses. Never, you know, scraped against them, never did any of that. I-
+Mothman itself, no. But people have, through the linkage, of course, between Mothman and the collapse of the Silver Bridge at the end of the 13th month, and that's a whole different story. But physically, Mothman never touched any of these witnesses. Never, you know, scraped against them, never did any of that. I, in-
 
 [00:45:47] Art Bell:  
 Did any of these witnesses ever die of heart attacks?
@@ -425,7 +425,13 @@ Did any of these witnesses ever die of heart attacks?
 Not as far as I know.
 
 [00:45:53] Art Bell:  
-Of course, then I guess they wouldn't be witnesses. Right. They'd just be dead.
+Of course, then I guess they wouldn't be witnesses.
+
+[00:45:55] Loren Coleman:  
+Right.
+
+[00:45:55] Art Bell:  
+They'd just be dead.
 
 [00:45:56] Loren Coleman:  
 In 1977, in Illinois, of course, you have the classic case of in Lawndale, Illinois, of young man Marlon Lowe, who was picked up by one of these things and carried for 10 feet. But in Illinois, of course, they're called Thunderbirds, so it's just a special name of Mothman that's kept Mothman kind of in a different place.

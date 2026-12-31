@@ -158,16 +158,22 @@ Yeah, I did it. I said I did it. I did it. I believe it. My brother-in-law was g
 Well, listen. Congratulations, Mark.
 
 [00:26:30] Caller 1 (Mark):  
-Thank you. I enjoy your show, Art. That's truly a listen.
+Thank you. I enjoy your show, Art.
 
-[00:26:34] Art Bell:  
-There will never be a 200 millionth visitor.
+[00:26:32] Art Bell:  
+That's truly a- Listen, there will never be a 200 millionth visitor.
 
 [00:26:38] Caller 1 (Mark):  
 I believe that.
 
 [00:26:38] Art Bell:  
-Yeah. So so congratulations to you.
+Yeah. So-
+
+[00:26:39] Caller 1 (Mark):  
+I really do.
+
+[00:26:39] Art Bell:  
+So congratulations to you.
 
 [00:26:41] Caller 1 (Mark):  
 I'm a graphic designer, so I did this JPEG for you. I'll send it off to Keith right now.
@@ -425,13 +431,13 @@ Yes, Al.
 And I hit 4,706 over 100 million. So what do I get?
 
 [00:37:30] Art Bell:  
-Ah, well, not a damn thing, Al. I'm just kidding.
+Ah, well, not a damn thing, Al.
 
 [00:37:35] Caller 4 (Al):  
-The main reason, first of all, congratulations to the person who won.
+I'm just kidding. The main reason, first of all, congratulations to the person who won.
 
 [00:37:38] Art Bell:  
-Yeah, that's
+Yeah, that's pretty cool.
 
 [00:37:39] Caller 4 (Al):  
 At least he's in the same state as me. So
@@ -548,7 +554,13 @@ Yes, I'm a cop in the Air Force.
 Uh huh. Were you going to follow that career when you get out?
 
 [00:41:47] Caller 5 (Chris):  
-I don't know. I got a tantalizing job offer with a telecommunications company, and I think I might pursue that. The pay is a little better. That and getting shot isn't an option there.
+I don't know. I got a tantalizing job offer with a telecommunications company, and I think I might pursue that. The pay is a little better.
+
+[00:41:56] Art Bell:  
+Uh-huh.
+
+[00:41:57] Caller 5 (Chris):  
+That and getting shot isn't an option there.
 
 [00:41:59] Art Bell:  
 Getting probably won't get shot that way. Yeah, I can hear the radio going in the background, which I just covered up. Well, listen, it's great to have you on board. I too was, I was Air Force, and the time. How happy are you in the military right now?

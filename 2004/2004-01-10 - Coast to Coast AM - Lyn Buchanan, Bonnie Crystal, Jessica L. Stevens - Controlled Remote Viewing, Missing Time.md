@@ -1154,7 +1154,13 @@ That's life. Yeah, you know, I've wound up some places that I didn't expect befo
 Right?
 
 [01:15:38] Lyn Buchanan:  
-And because there was imminent danger. But as far as still not hiding in that hole the whole time. He wasn't there.
+And because there was imminent danger. But as far as-
+
+[01:15:45] Art Bell:  
+Still not, not-
+
+[01:15:45] Lyn Buchanan:  
+You know, hiding in that hole the whole time, he wasn't there. No.
 
 [01:15:48] Art Bell:  
 Yeah, not living the life though of one who would rule the world.

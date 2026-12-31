@@ -636,7 +636,13 @@ Now, I think, Art- autistics, Art. Can you imagine them as star pilots, especial
 I can.
 
 [01:36:02] William Louis McDonald:  
-They would be the perfect people, and I don't know if you remembered Larry Niven's story. There was two of them that he wrote about a guy who was cybernetically interfaced to a spacecraft, and he went to Venus, and he went to Mercury. He was becalmed in hell, and- or he was in one very cold environment and one very hot environment, and he was interfaced directly with the spacecraft. Now, what I'm suggesting is that Larry Niven actually got it right that someday some astronauts who are destined to be helmsmen will be interfaced with their spacecraft permanently, and that the navigators will be remote viewers, Art, especially if you're jumping to hyperspace or dropping to subspace or folding space, because computers are not going to be able to crunch the kind of numbers, and sensors are not going to be able to observe gravity wells the same way in hyperspace that they do in normal four-dimensional spacetime. So I'm suggesting that the only way for these people to get where they want, when they want, and in the correct dimension, is going to be if the navigators are remote viewing the course and the course corrections, and the pilots are then you know initiating the space fold.
+They would be the perfect people, and I don't know if you remembered Larry Niven's story. There was two of them that he wrote about a guy who was cybernetically interfaced to a spacecraft, and he went to Venus, and he went to Mercury. He was becalmed in hell, and- or he was in one very cold environment and one very hot environment, and he was interfaced directly with the spacecraft. Now, what I'm suggesting is that Larry Niven actually got it right that someday some astronauts who are destined to be helmsmen will be interfaced with their spacecraft permanently, and that the navigators will be remote viewers, Art.
+
+[01:36:42] Art Bell:  
+Mm. Really?
+
+[01:36:44] William Louis McDonald:  
+Especially if you're jumping to hyperspace or dropping to subspace or folding space, because computers are not going to be able to crunch the kind of numbers, and sensors are not going to be able to observe gravity wells the same way in hyperspace that they do in normal four-dimensional spacetime. So I'm suggesting that the only way for these people to get where they want, when they want, and in the correct dimension, is going to be if the navigators are remote viewing the course and the course corrections, and the pilots are then you know initiating the space fold.
 
 [01:37:20] Art Bell:  
 Well, I'll tell you what, Bill. Before I turn over my navigation of something doing that speed to a remote viewer, I'd have to have a lot more confidence in the a percentage of reliability of remote viewers.
@@ -1024,10 +1030,10 @@ Well, that's because a lot of people don't want to apply resources, and a lot of
 Yeah, you mentioned that, and I can easily understand what you're talking about and the hell that you must be going through, Bill. Hold tight, we're at the bottom of the hour. What a night this has been. I don't know if you came in in the middle of this. You might be struggling with it, but If you've been here the whole time, I don't see how you cannot understand the gravity of the situation. I'm Art Bell. Howdy, everybody. Bill McDonald is my guest, and for my money, he's made way too much sense tonight. As I said, going into the break, if you joined us midway or three quarters of the way through the program, you probably are wondering what it's all about. It's about autism, with a possible connection to those who are visiting us from the future. The numbers, the autistic children, number of them, the numbers is mind-boggling. 1996, 1 in 10,000 births. The year 2000, 1 in 5,000 births had doubled. The year 2006, 1 in 166 births. So, what did it do then, and where is it going? That's a change in all of humanity. Bill McDonald will be back for your calls in a moment.
 
 [02:21:37] Art Bell:  
-Bill McDonald has a book called Oasis Earth Hypothesis, and I would think you can probably pick it up at Amazon or your favorite bookstore. Generally available.
+Bill McDonald has a book called Oasis Earth Hypothesis, and I would think you can probably pick it up at Amazon or your favorite bookstore. Generally available, Bill?
 
 [02:21:47] William Louis McDonald:  
-I'm sorry, it's not yet published.
+Oh, I'm sorry, it's not yet published.
 
 [02:21:49] Art Bell:  
 Not yet published.

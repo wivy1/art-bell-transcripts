@@ -324,7 +324,13 @@ Very unusual.
 That was mom.
 
 [00:36:00] Caller 6 (Jim):  
-I walked in. I poured a cup of coffee, and I realized that it was his mother that came to me in my bedroom and told me, and I was to give him a message that everything was all right. Well, I went on in, and a few minutes later, he came out, and I said, "Is that a picture of your mother there on the table there in the living room?" He says, "Yeah." I said, "Was your mother kind of petite, kind of small?" He says, "Yeah, she was only about four foot six." Well, I thought, well, okay, I got to tell him this. This is just, I just couldn't keep it in, so I said, "Your mother came to me last night, and she wanted me to let you know that everything was all right." Well, he said thank you, and we sat there for just a moment. And I said, "Yeah." I said she had this long house coat on with the rickrack around the collar and the sleeves, and these large buttons, and it had roses all over it. And he looked at me, and he says, "That was her favorite house coat." He says, "Jim, come with me," and we walked into the bedroom, and he threw open the sliding glass door, and he reached in and kind of shuffled around a little bit, and he pulled out this little house coat with the rickrack along the collar and along the sleeves, and the big buttons and the roses all over it.
+I walked in. I poured a cup of coffee, and I realized that it was his mother that came to me in my bedroom and told me, and I was to give him a message that everything was all right. Well-
+
+[00:36:13] Art Bell:  
+Did you?
+
+[00:36:14] Caller 6 (Jim):  
+I went on in, and a few minutes later, he came out, and I said, "Is that a picture of your mother there on the table there in the living room?" He says, "Yeah." I said, "Was your mother kind of petite, kind of small?" He says, "Yeah, she was only about four foot six." Well, I thought, well, okay, I got to tell him this. This is just, I just couldn't keep it in, so I said, "Your mother came to me last night, and she wanted me to let you know that everything was all right." Well, he said thank you, and we sat there for just a moment. And I said, "Yeah." I said she had this long house coat on with the rickrack around the collar and the sleeves, and these large buttons, and it had roses all over it. And he looked at me, and he says, "That was her favorite house coat." He says, "Jim, come with me," and we walked into the bedroom, and he threw open the sliding glass door, and he reached in and kind of shuffled around a little bit, and he pulled out this little house coat with the rickrack along the collar and along the sleeves, and the big buttons and the roses all over it.
 
 [00:37:35] Art Bell:  
 Well, I guess he should have been the one to sleep in that room, not you. But there you go, you got the message. I guess it can work that way.

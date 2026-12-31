@@ -1121,10 +1121,10 @@ All right. Well, listen. Thank you very much for the question, and for calling. 
 Yeah.
 
 [01:16:09] Art Bell:  
-Okay. I swear to you, what I'm about to tell you is the truth. Okay. I used to operate very high power on the 75-meter band, which is 3.5 to roughly 3.9 megahertz.
+Okay. I swear to you, what I'm about to tell you is the truth. Okay. I used to operate very high power on the 75-meter band, which is 3.5 to roughly 3.9 megahertz. Yes?
 
 [01:16:28] Seth Shostak:  
-Yes.
+Mm-hmm.
 
 [01:16:28] Art Bell:  
 Okay. On single sideband, I would love to have you explain this. There were several times, Seth, that I heard my own signal come back to me three or even almost four seconds later. I swear to you, this is true. They're called LDEs, long delayed echoes. It's not an echo when it comes that long. Nobody knows how it's done or how it could be done, because after all, radio travels at slightly less than the speed of light, right?

@@ -753,7 +753,13 @@ That is carrying this intention. I mean, I'm aware of the literature about peopl
 Or even know the name of their donors.
 
 [01:41:56] Stephan A. Schwartz:  
-Yes, I mean, there's a lot of stuff. I think that the water may, in fact, be the linkage point. I don't know that. I mean, I can't say that from any experimental evidence. That's a wonderful question. By the way, you've gotten great questions tonight. Hawaii, the guy from Hawaii about changing the ocean-that really was a very interesting. And this one.
+Yes, I mean, there's a lot of stuff. I think that the water may, in fact, be the linkage point. I don't know that. I mean, I can't say that from any experimental evidence. That's a wonderful question. By the way, you've gotten great questions tonight.
+
+[01:42:14] Art Bell:  
+I am indeed.
+
+[01:42:14] Stephan A. Schwartz:  
+The Hawaii- the guy from Hawaii about changing the ocean-that really was a very interesting. And this one is too.
 
 [01:42:20] Art Bell:  
 Oh, by the way, while we're on the subject of the ocean, pretty much if you take a look, the North Pole is melting. Oh, literally, literally, the North Pole is melting. It's changing the salinity of the water near it, and you know, if water is such a big factor as we think it is, I'm sorry, if water is as big a factor as we think it is, then surely ice at the north, entire part of the world changing into water, is going to be significant.

@@ -788,10 +788,10 @@ Yep, yep. It seems clear.
 Yeah, and the decoding will happen if the leadership chooses. Only if they decide, okay, power or the reigning power, the reigning power structure is preventing the proper decoding. The machine slash device interacts with DNA, and is in essence a calibration mechanism. And he's already picking up concepts of NASA being involved.
 
 [01:09:30] Art Bell:  
-What does that mean? A calibration
+What does that mean? A calibration mechanism?
 
 [01:09:32] Courtney Brown:  
-Mechanism. Well, it's actually, you know, I'm straying from the session now and extrapolating.
+Well, it's actually, you know, I'm straying from the session now and extrapolating.
 
 [01:09:39] Art Bell:  
 I know I may be asking you to interpret things that you cannot interpret.

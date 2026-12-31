@@ -2119,8 +2119,8 @@ Yeah,
 [02:26:35] Richard C. Hoagland:  
 We couldn't beam up as much as a fly. In other words, our entire launch capacity, the ability of this nation to get anything into space for a couple years,
 
-[02:26:44] Art Bell:  
-Yeah, was shut down,
+[02:26:43] Art Bell:  
+Was all shut down. Yeah, was shut down.
 
 [02:26:45] Richard C. Hoagland:  
 Was totally shut down. And if there was sabotage, and if this was a conspiracy, I would focus my attention on that effect and what the other guys on the other side of the world were doing while we were stuck on the ground.

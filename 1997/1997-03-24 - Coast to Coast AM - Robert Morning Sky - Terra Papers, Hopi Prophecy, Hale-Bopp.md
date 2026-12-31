@@ -635,7 +635,13 @@ Robert, I can't imagine God having
 That's correct.
 
 [01:26:48] Art Bell:  
-a sexual love exactly in that sense, but perhaps in the compassionate, nurturing aspect of femininity, one might imagine what you're
+A sexual, uh-
+
+[01:26:50] Robert Morning Sky:  
+Exactly.
+
+[01:26:50] Art Bell:  
+In that sense, but perhaps in the compassionate, nurturing aspect of femininity, one might imagine what you're
 
 [01:27:00] Robert Morning Sky:  
 Exactly, and see, I mean, this is the marvel of Art Bell. You're exactly correct because these religions that that predate the present day religions don't specifically assign what we would call a physical sex to the divinity, but more of, and again, I use the word essence very carefully. The female essence is creative. If we look even to something like the Big Bang, that the theory that says that the entire universe is born from one tiny little point that exploded and it and everything issues forth.
@@ -644,10 +650,22 @@ Exactly, and see, I mean, this is the marvel of Art Bell. You're exactly correct
 Right.
 
 [01:27:40] Robert Morning Sky:  
-That, if one looks at it, is female in its essence. In other words, the bringing forth of a complete life is female in its essence. It is not a sexual act. It is a the void is essentially behaving in a female way. The birth. The birth exactly.
+That, if one looks at it, is female in its essence. In other words, the bringing forth of a complete life is female in its essence. It is not a sexual act. It is a the void is essentially behaving in a female way.
+
+[01:28:00] Art Bell:  
+The birth.
+
+[01:28:01] Robert Morning Sky:  
+The birth, exactly.
 
 [01:28:02] Art Bell:  
-All right. Listen, we're wandering away a little though from the question, and the question was quite specific, and that is
+All right.
+
+[01:28:02] Robert Morning Sky:  
+That-
+
+[01:28:03] Art Bell:  
+Listen, we're wandering away a little though from the question, and the question was quite specific, and that is
 
 [01:28:08] Robert Morning Sky:  
 Okay.
@@ -1340,10 +1358,10 @@ Yes, sir.
 My, um, my question is about the crop circles. Now I may be wrong, but I mean, I it's obvious that they're made by someone or something intelligent trying to communicate. If I was trying to communicate with another planet, I would try to give them something basic to start with interpreting, and then maybe first the warning, and then after that the message about what to do. Do you think that that possibly could be why the first crop circles were so basic, and then now they've become more detailed?
 
 [02:15:39] Art Bell:  
-I'd say that's pretty good answer. Oh,
+I'd say that's pretty good answer.
 
 [02:15:41] Robert Morning Sky:  
-Absolutely.
+Oh, absolutely.
 
 [02:15:42] Art Bell:  
 Yeah.
@@ -1519,7 +1537,13 @@ Because I built it myself.
 Send one along. We'll take a look. Okay. All right. We look forward to it. West of the Rockies, you're on the air with Robert Morning Sky. Good morning.
 
 [02:26:53] Caller 17:  
-Hello, Ike. Hi. I'm calling from Fairbanks, Alaska.
+Hello, Art.
+
+[02:26:54] Art Bell:  
+Hi.
+
+[02:26:55] Caller 17:  
+I'm calling from Fairbanks, Alaska.
 
 [02:26:57] Art Bell:  
 Wow, way up there.
@@ -2644,7 +2668,7 @@ Yeah.
 You know, so I assume that it constructed what burgers or whatever it wanted. Maybe, maybe like tossing virgins into volcanoes. Anyway, east of the Rockies, you're on the air. Hi.
 
 [03:11:41] Caller 34 (Mike):  
-Hi, Art, Mike, and Blair, Nebraska.
+Hi, Art. Mike in Blair, Nebraska.
 
 [03:11:43] Art Bell:  
 Hello, Mike.
@@ -2854,13 +2878,13 @@ Good morning, Art. This is Ed in San Diego.
 Well, you're going to get the honors, Ed, because we're about done with this program.
 
 [03:17:00] Caller 38 (Ed):  
-I understand that. Well, this is an honor.
+I understand that. Boy, this is an honor.
 
 [03:17:02] Art Bell:  
-Okay, it's all your.
+Okay, it's all yours.
 
 [03:17:03] Caller 38 (Ed):  
-From the coast of San Diego to around the world.
+From the beautiful coast of San Diego to around the world.
 
 [03:17:06] Art Bell:  
 Wait, wait a minute. Include your radio station from.

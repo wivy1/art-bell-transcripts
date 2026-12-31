@@ -182,16 +182,22 @@ Yes, sir.
 A person was watching public television, they were giving a documentary on Ebola. They stated that as of two hours ago, as of this afternoon, a province in Zaire of 6 million people has now been quarantined because it is spreading so rapidly. This was on public television, Minneapolis, Minnesota, two hours ago.
 
 [00:22:47] Art Bell:  
-6 million people.
+6 million people?
 
 [00:22:48] Lindsey Williams:  
-6 million people have now been quarantined, according to public television.
+6 million people-
+
+[00:22:50] Art Bell:  
+Now I-
+
+[00:22:50] Lindsey Williams:  
+Have now been quarantined, according to public television.
 
 [00:22:53] Art Bell:  
-And
+Um-
 
 [00:22:53] Lindsey Williams:  
-This just happened.
+And this just happened.
 
 [00:22:55] Art Bell:  
 Oh my!
@@ -890,8 +896,8 @@ I'm sure.
 [01:37:07] Lindsey Williams:  
 So why shouldn't we take this as what's happening right now? After all, they do not want people to panic.
 
-[01:37:12] Art Bell:  
-All right, to redrench this ground, and then we're going to the phones, Lindsey. I think they do lie, and I think they should lie. I've thought a lot about this, and I just can't see what positive effect it would have for them to tell the American- Let's say that it was airborne. Let's say that it's not at all in control, or that there are no good prospects for controlling it, and they can draw the lines in the sand they want over there. It's going to keep on trucking.
+[01:37:11] Art Bell:  
+Yeah, okay. All right, to retrench this ground, and then we're going to the phones, Lindsey. I think they do lie, and I think they should lie. I've thought a lot about this, and I just can't see what positive effect it would have for them to tell the American- Let's say that it was airborne. Let's say that it's not at all in control, or that there are no good prospects for controlling it, and they can draw the lines in the sand they want over there. It's going to keep on trucking.
 
 What value would there be to tell the American people that? Put them into a steep panic, and with God knows what results. In other words, it's not going to help anybody find a cure, and I'm sure they're working hard on that or a better way to stop it. If anything, panic would probably spread it faster.
 
@@ -1311,10 +1317,10 @@ Yes.
 Well, they had monkeys in different rooms, many different rooms. The monkeys were isolated from each other. There was no bodily fluid, a connection between them.
 
 [02:11:46] Lindsey Williams:  
-But
+But they contracted-
 
 [02:11:46] Art Bell:  
-They contracted. And yet, Lindsey, room after room after room started coming down with Ebola. Now, the only way that it could have transferred was through the air system in that building. Now that's the kind of airborne that's really scary, but and and that had to be true in Reston, according to what I've read and according to what I've seen, that it transferred from room to room. Lindsey, comment.
+And yet, Lindsey, room after room after room started coming down with Ebola. Now, the only way that it could have transferred was through the air system in that building. Now that's the kind of airborne that's really scary, but and and that had to be true in Reston, according to what I've read and according to what I've seen, that it transferred from room to room. Lindsey, comment.
 
 [02:12:16] Lindsey Williams:  
 And after the whole thing was said and done, they fumigated that building, and I understand that until today, nobody has been willing to rent it.
@@ -1421,7 +1427,13 @@ Lindsey, what do you know about that?
 [02:23:26] Lindsey Williams:  
 I understand it's only a matter of hours, Art, and a person would have symptoms that are cold, flu-like, and then, of course, they developed into more and more drastic symptoms.
 
-The subject tonight has come up a number of times about airborne. I'd like to quote from Redbook. You wouldn't expect this in a periodical such as this, but it was a July 1994 edition. Since we get into the general scope of all of these different mutations, he's talking about AIDS, and the title of it was "A New AIDS Mystery." Let me just read one or two statements here. No one wants to discuss them, but 688 people in the United States, some of them children, claim to have contracted AIDS without knowing how. No sex, no needles,
+The subject tonight has come up a number of times about airborne.
+
+[02:23:40] Art Bell:  
+Mm.
+
+[02:23:41] Lindsey Williams:  
+I'd like to quote from Redbook. You wouldn't expect this in a periodical such as this, but it was a July 1994 edition. Since we get into the general scope of all of these different mutations, he's talking about AIDS, and the title of it was "A New AIDS Mystery." Let me just read one or two statements here. No one wants to discuss them, but 688 people in the United States, some of them children, claim to have contracted AIDS without knowing how. No sex, no needles,
 
 [02:24:09] Art Bell:  
 So...

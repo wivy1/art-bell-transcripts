@@ -119,25 +119,28 @@ It doesn't get new oxygen, so a fire in space is incredibly less catastrophic an
 Very interesting.
 
 [00:12:24] Richard C. Hoagland:  
-So I really doubt that there was a fire in the sense that you and I would, or the audience would think of it. What happened was there was a local thermal overheating. There may have been momentary combustion which put itself out, but because a spacecraft is such a limited environment, any know fire or any combustion produces nasty byproducts that you don't want to breathe,
+So I really doubt that there was a fire in the sense that you and I would, or the audience would think of it. What happened was there was a local thermal overheating. There may have been momentary combustion which put itself out, but because a spacecraft is such a limited environment, any, you know, fire or any combustion produces nasty byproducts that you don't want to breathe,
 
 [00:12:50] Art Bell:  
 Which is where they had a problem with wearing those masks, yeah, I understand two guys.
 
 [00:12:54] Richard C. Hoagland:  
-And it could have easily been contained because it basically just snuffed itself out within a few seconds.
+And it could have easily been contained because it basically would have snuffed itself out within a few seconds.
 
-[00:12:59] Richard C. Hoagland:  
+[00:12:59] Art Bell:  
+Mm-hmm. But with-
+
+[00:13:00] Richard C. Hoagland:  
 But the damage to the equipment is the profound problem.
 
 [00:13:04] Art Bell:  
 And with that, with scrubber problems,
 
 [00:13:06] Richard C. Hoagland:  
-Went out to get a spare.
+Because you can't run out to get a spare.
 
 [00:13:07] Art Bell:  
-Yeah, with scrubber problems, I would assume that it takes a while to get the nasty byproducts out of what air you've got.
+Yeah, and with scrubber problems, I would assume that it takes a while to get the nasty byproducts out of what air you've got.
 
 [00:13:13] Richard C. Hoagland:  
 Well, what you have is electricity, which runs fans. The fans move the air mechanically past other scrubbers, you know, like charcoal filters. And but yes, in a closed environment of a spaceship of a space station, which is what Mir is, a fire produces nasty byproducts. I mean, what is the primary cause of fatality in airplane crashes where people survive the shock of the crash? Toxic smoke, asphyxiation. Yeah, it's the inhalation of incredible numbers of toxic byproducts produced by flame on plastics and rayons and all that. Now, even though spacecraft have been redesigned since the fire on Apollo 1, so that it's primarily-and this goes for the Soviet program as well as our program-you have fire-resistant or fire-retardant or fire-impervious materials like beta cloth, which is fiberglass. You still have a certain amount of material, which if it gets hot, it will outgas. It will release products that you don't want to breathe, and that can probably make you very ill, or at worst, could kill you in a confined space. And so that would be the primary immediate danger. The longer term danger is that if this secondary system-remember, the primary system was the electrolysis system-that was out, they were on the secondary system, that had a problem and that's out. So they're down to a limited number of those canisters, and obviously they're looking at them warily because if one overheated, maybe the others could overheat.
@@ -289,8 +292,11 @@ Wait, wait, which came first, Richard?
 [00:25:00] Richard C. Hoagland:  
 Well, the life came second because it was the ultraviolet. Again, these are the models, the astrophysical models. In the beginning, it was supposedly the ultraviolet from the sun on the primeval soup of the Earth's atmosphere minus free oxygen that created the complex organic molecules that eventually become DNA that eventually are self-replicating that eventually produce life forms that then produce excess oxygen that screens out the ultraviolet that allows evolution to progress up the evolutionary chain. Eventually, us.
 
+[00:25:38] Art Bell:  
+Okay.
+
 [00:25:38] Richard C. Hoagland:  
-Okay. That's the theory. Now, there are a lot of interesting things we could say about the theory, but tonight's not the night to do that. The point is that without life producing oxygen, green plants, primarily in the oceans, little tiny one-celled photosynthetic plankton and other organisms, we would not be alive here because the ultraviolet from the sun, unscreened by ozone, is deadly. And these various observations around the planet are indicating that even a small percentage decrease in the amount of ozone protection that we normally enjoy due to this industrial production of a material that gobbles up ozone when it gets up 40 miles is very deleterious. Now, in fact, I don't think that the majority of the weirdness being reported is due to the ozone depletion. I think that that, in fact, is limited to certain regions, primarily where the hole and where the decrease is the largest, and that because the biologists don't know any other mechanism, they're basically reaching that in fact there are more interesting or equally interesting relationships that are currently unknown to science that might be usefully discussed at some other time. That come from among other things the hyperdimensional model.
+That's the theory. Now, there are a lot of interesting things we could say about the theory, but tonight's not the night to do that. The point is that without life producing oxygen, green plants, primarily in the oceans, little tiny one-celled photosynthetic plankton and other organisms, we would not be alive here because the ultraviolet from the sun, unscreened by ozone, is deadly. And these various observations around the planet are indicating that even a small percentage decrease in the amount of ozone protection that we normally enjoy due to this industrial production of a material that gobbles up ozone when it gets up 40 miles is very deleterious. Now, in fact, I don't think that the majority of the weirdness being reported is due to the ozone depletion. I think that that, in fact, is limited to certain regions, primarily where the hole and where the decrease is the largest, and that because the biologists don't know any other mechanism, they're basically reaching that in fact there are more interesting or equally interesting relationships that are currently unknown to science that might be usefully discussed at some other time. That come from among other things the hyperdimensional model.
 
 [00:27:04] Art Bell:  
 All right, I sent you also a little article entitled "The Rising Seas: Trends in Climate Research."
@@ -937,7 +943,10 @@ I see.
 [01:08:07] Richard C. Hoagland:  
 Okay.
 
-[01:08:08] Richard C. Hoagland:  
+[01:08:09] Art Bell:  
+Um.
+
+[01:08:10] Richard C. Hoagland:  
 Well, I don't know what to say. I mean, so we've got astronauts reporting. Was that a flash? The light flashed by me. There it is again. I thought I must be seeing things. I mean, there's no way to know what they were looking at. We don't have video.
 
 [01:08:20] Art Bell:  
@@ -1123,11 +1132,14 @@ Because what you're doing is you're basically making everybody smarter by orders
 [01:17:40] Art Bell:  
 Okay, well I'm glad that we got a chance to address that. Now back to Hale-Bopp and Mr. Cooper, I guess.
 
+[01:17:46] Richard C. Hoagland:  
+Okay. Mr. Cooper.
+
 [01:17:47] Art Bell:  
-Okay, Mr. Cooper.
+Yeah.
 
 [01:17:48] Richard C. Hoagland:  
-Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning: why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same-
+Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning: why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same-
 
 [01:18:37] Art Bell:  
 Yep.
@@ -1522,6 +1534,9 @@ Right.
 [01:44:14] Richard C. Hoagland:  
 We could jaunt out to the Oort cloud. Let's presume there is an Oort cloud for the time being. We could find a nice iceberg, maybe 25, 30 miles across.
 
+[01:44:26] Art Bell:  
+Mm-hmm.
+
 [01:44:26] Richard C. Hoagland:  
 We could then nestle up against it with our, you know, ultra electrogravitic spacecraft.
 
@@ -1824,6 +1839,9 @@ Oh yes.
 
 [01:59:01] Richard C. Hoagland:  
 Well, that's implicit in this quote message, and again, it's just a model. So with that in the back of my mind, I'm looking at this prediction for the perihelion passage, the closest approach around the sun by the comet, by Hale and Bopp themselves in their book, which they published about a year ago, right?
+
+[01:59:21] Art Bell:  
+Mm-hmm.
 
 [01:59:22] Richard C. Hoagland:  
 And they said at that time, based on the computer models and the observations, which were necessarily tentative, all right, that perihelion, the closest flyby of the sun of the comet at right angles to the Earth's orbit, 90 degrees, would occur at about three thirty Greenwich time on the 1st of April.
@@ -2213,10 +2231,19 @@ Which we will get to. It's not something I can do in one evening. All right, but
 Yes, sir,
 
 [02:19:18] Richard C. Hoagland:  
-At 3:13, ah, in the morning, Greenwich time. All right, is when closest approach to the sun of Hale-Bopp is supposed to occur. Right. At that precise instant, to the second, actually it's 3:13 and change.
+At 3:13, ah, in the morning, Greenwich time. All right, is when closest approach to the sun of Hale-Bopp is supposed to occur. Right?
 
-[02:19:38] Richard C. Hoagland:  
-All right. Okay. I can tell NASA when the comet will reach closest approach, and it'll be interesting to compare with the observations afterwards to see what happens. Because at that precise instant, within seconds of arc, which is a tiny, tiny, tiny, tiny, tiny angle, Orion. Remember Orion.
+[02:19:29] Art Bell:  
+Right.
+
+[02:19:30] Richard C. Hoagland:  
+At that precise instant, to the second, actually it's 3:13 and change. All right?
+
+[02:19:38] Art Bell:  
+Okay.
+
+[02:19:39] Richard C. Hoagland:  
+I can tell NASA when the comet will reach closest approach, and it'll be interesting to compare with the observations afterwards to see what happens. Because at that precise instant, within seconds of arc, which is a tiny, tiny, tiny, tiny, tiny angle, Orion. Remember Orion.
 
 [02:19:59] Art Bell:  
 Of course.
@@ -2792,10 +2819,7 @@ And for that reason, I persisted. I got very intrigued.
 Well, due north of Giza would be Helsinki.
 
 [03:01:11] Richard C. Hoagland:  
-That's right.
-
-[03:01:12] Richard C. Hoagland:  
-That's right. Anyway, to make a long story short, we put in $3,000 or $4,000, and the folks involved in the project kind of all disappeared. And except for some video, nothing ever came of it. That's 10 years ago. Because of events that have happened in the last couple three weeks, I have now gone back and I have reviewed all those tapes, which are the tapes of an etymologist reciting a family history from Finland, which was made public for the first time in 1984. And in a future program, we will get into the details of this saga. But what I discovered literally this afternoon is that in the 10 years since I became involved and began looking at this as possibly a link to the data on Mars, in terms of a terrestrial connection, in terms of a repository of something before a proposed catastrophe,
+Yeah, that's right. That's right. Anyway, to make a long story short, we put in $3,000 or $4,000, and the folks involved in the project kind of all disappeared. And except for some video, nothing ever came of it. That's 10 years ago. Because of events that have happened in the last couple three weeks, I have now gone back and I have reviewed all those tapes, which are the tapes of an etymologist reciting a family history from Finland, which was made public for the first time in 1984. And in a future program, we will get into the details of this saga. But what I discovered literally this afternoon is that in the 10 years since I became involved and began looking at this as possibly a link to the data on Mars, in terms of a terrestrial connection, in terms of a repository of something before a proposed catastrophe,
 
 [03:02:16] Art Bell:  
 Which Arthur C. Clarke now says he doesn't believe, by the way.
@@ -3227,10 +3251,16 @@ If you want to fax me anything, our fax number is 201-271-1703. Well, I don't kn
 Only one person can talk at a time, sir.
 
 [03:18:57] Caller 2:  
-I just... my question was that planet that blew up or is that disintegrated? Potentially blew up.
+Yeah, I just... my question was that planet that blew up or is that disintegrated?
 
-[03:19:05] Richard C. Hoagland:  
-Well, this is a model. It's not a fact yet.
+[03:19:04] Richard C. Hoagland:  
+Potentially blew up.
+
+[03:19:05] Caller 2:  
+Well, it-
+
+[03:19:06] Richard C. Hoagland:  
+This is a model. It's not a fact yet.
 
 [03:19:08] Caller 2:  
 It's supposed to be Omega. Am I right?

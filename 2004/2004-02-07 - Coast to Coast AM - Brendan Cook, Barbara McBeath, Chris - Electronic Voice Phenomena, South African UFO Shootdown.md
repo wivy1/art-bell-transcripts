@@ -698,7 +698,7 @@ And I just want to sound like I'm dumb. Just don't get that kind of thing where 
 Ah, no, I'm with you all the way. And actually, your reaction to it up until the point where you saw the bodies makes sense. Did this being stay apparently unconscious through the remainder of the trip?
 
 [00:37:42] Chris:  
-It did. I don't think it survived it. Not because he broke his fingers, but he then, when we flew to Washington, we landed unceremoniously. We landed very early in the morning. It was a very long flight. One person came dressed on as a colonel on board the Hercules and started, instead of being very aggres, and sort of aggravating the crew and stuff, giving them orders and stuff like that. And then an American colonel and I walked up to him and said, "I'm the Brigadier General. If you don't start giving me respect, I'm going to take this damn thing and dump it in the ocean." And next thing, I have guns pointing at me.
+It did. I don't think it survived it, the knock, because he broke his fingers, but he then, when we flew to Washington, we landed unceremoniously. We landed very early in the morning. It was a very long flight. One person came dressed on as a colonel on board the Hercules and started, instead of being very aggres, and sort of aggravating the crew and stuff, giving them orders and stuff like that. And then an American colonel and I walked up to him and said, "I'm the Brigadier General. If you don't start giving me respect, I'm going to take this damn thing and dump it in the ocean." And next thing, I have guns pointing at me.
 
 [00:38:29] Art Bell:  
 You did.

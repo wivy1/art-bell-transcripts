@@ -1580,7 +1580,19 @@ Perhaps rhetorical.
 Yes,
 
 [02:19:39] Caller 2:  
-Concerning the Vatican's treaty with Benito Mussolini in 1929 that was negotiated with representatives of the Vatican.
+Concerning the Vatican's treaty with Benito Mussolini,
+
+[02:19:44] Malachi Martin:  
+Yeah.
+
+[02:19:44] Caller 2:  
+In 1929,
+
+[02:19:46] Malachi Martin:  
+Yes.
+
+[02:19:46] Caller 2:  
+That was negotiated with representatives of the Vatican.
 
 [02:19:50] Malachi Martin:  
 That's right.
@@ -2309,7 +2321,7 @@ It's two one seven two hundred seventeen East sixty sixth Street, New York, New 
 Did you get that, caller?
 
 [02:51:42] Caller 8 (Jason):  
-Yes, I did. Thank you very much, sir.
+Yes, I did. Thank you very much, Art.
 
 [02:51:43] Art Bell:  
 All right, thank you. Take care. Any advice for young men who would be headed to the seminary?

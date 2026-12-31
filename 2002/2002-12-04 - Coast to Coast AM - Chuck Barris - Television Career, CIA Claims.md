@@ -575,19 +575,19 @@ Which is my first. I had to get a friend impersonate. I got an actor who imperso
 So what did you do? You got a guy in a suit who looked kind of a little bit more-
 
 [00:28:45] Chuck Barris:  
-Yeah, I had a guy in a trench coat, yeah, and a hat, and that's what he did.
+Yeah, I had a guy in a trench coat, yeah, and a hat, and that's what he did. And it worked.
 
 [00:28:51] Art Bell:  
-And so he'd like come on the set before the show, and he'd say, yeah,
+And so he'd like come on the set before the show, and he'd say-
 
 [00:28:53] Chuck Barris:  
-He would walk into the.
+Yeah. He would walk into the dressing-
 
 [00:28:54] Art Bell:  
-I'm Mr. Brown from the Federal Communications Commission, and here's the way it is, guys, Charles.
+I'm Mr. Brown from the Federal Communications Commission, and here's the way it is, guys, gals.
 
-[00:28:59] Chuck Barris:  
-$10,000 fine and ten years in prison for saying anything you know off color on a government airways.
+[00:28:56] Chuck Barris:  
+Yeah. That's right. $10,000 fine and ten years in prison for saying anything you know off color on a government airways.
 
 [00:29:10] Art Bell:  
 And that worked?
@@ -1061,10 +1061,10 @@ And they and here these kids work for me. I had a real young company, and they w
 And when you sent dates, you always sent a chaperone.
 
 [00:57:00] Chuck Barris:  
-We always sent chaperone, and then on many occasions,
+We always sent a chaperone, and then on many occasions, it was-
 
 [00:57:03] Art Bell:  
-That there must be a lot of stories with that alone.
+That- there must be a lot of stories with that alone.
 
 [00:57:06] Chuck Barris:  
 Oh, there was there were a couple of books the kids wrote. I mean, yeah, there were plenty of stories about that alone. But I was I'd catch a trip now and then. You know, I go chaperone a trip to Pamplona and watch the bulls run. You know, or go off to here or go off to there.
@@ -1567,11 +1567,23 @@ And then you.
 [01:24:40] Chuck Barris:  
 But the point is that you know.
 
-[01:24:43] Art Bell:  
-Did you Gong him?
+[01:24:42] Art Bell:  
+But what'd you do? Did you gong him?
 
 [01:24:44] Chuck Barris:  
-He was gonged, and that's why he claimed that I ruined him. So who would have known? This nice little guy standing there pressing his face against glass. This guy had a dangerous mind. They're all over the place, unfortunately.
+He was gonged.
+
+[01:24:45] Art Bell:  
+Yeah, he was gonged.
+
+[01:24:45] Chuck Barris:  
+And that's why he claimed that I was-
+
+[01:24:47] Art Bell:  
+Ruined him.
+
+[01:24:48] Chuck Barris:  
+So who would have known? This nice little guy standing there pressing his face against glass. This guy had a dangerous mind. They're all over the place, unfortunately.
 
 [01:24:58] Art Bell:  
 You do get a lot of threats.
@@ -1919,10 +1931,22 @@ Yeah, that isn't that a change? Well, that's what I mean. Things change.
 You know, actually, I mentioned the movie. It was Quiz Show, not what I call it. Was Quiz Show was the name of the movie?
 
 [01:43:05] Chuck Barris:  
-Yeah, Quiz Show. Yeah, that's right.
+Yes, Quiz Show. Yeah.
+
+[01:43:06] Art Bell:  
+And-
+
+[01:43:06] Chuck Barris:  
+That's right. I-
 
 [01:43:07] Art Bell:  
-And so you think that was pretty accurate? You think, boy, that must have been one horrible time at the network. Do you remember once it hit what it was like then?
+And so you think that was pretty accurate? You think-
+
+[01:43:09] Chuck Barris:  
+I do.
+
+[01:43:09] Art Bell:  
+Boy, that must have been one horrible time at the network. Do you remember once it hit what it was like then?
 
 [01:43:14] Chuck Barris:  
 Oh yeah. Well, it was more or less like that picture depicted it. It was completely pandemonium around the networks. I mean, they were just crazed with what to do and what not to do and how to cover their backs and you know various programs were expendable because they weren't billing that much, others they wanted to keep and they didn't know how to go about keeping it. It was bedlam, and you know people had their careers ruined and took some of them came back, but it took them years to get back.
@@ -1979,7 +2003,7 @@ Survivor and Millionaire, and all those shows. They're basically European ideas,
 Really?
 
 [01:47:45] Chuck Barris:  
-Yeah, but you know, it's the violence. You know, I'm not approved. That I think anybody would probably agree to that. But the violent direction that some shows are going is to me amazing. You know, just out of mind-boggling.
+Yeah, but you know, it's the violence. You know, I'm not a prude. That I think anybody would probably agree to that. But the violent direction that some shows are going is to me amazing. You know, just out of mind-boggling.
 
 [01:48:02] Art Bell:  
 Well, there's one called Fear Factor. Have you seen that?
@@ -2282,7 +2306,7 @@ My girlfriend and I laughed so hard last time. Art asked Chuck, "Well, I think w
 Oh yes, yes, yes.
 
 [02:05:03] Caller 7:  
-Do we hear that one more time, just for old times' sake?
+Could we hear that one more time, just for old times' sake?
 
 [02:05:07] Art Bell:  
 Not on this show, you.
@@ -2297,7 +2321,7 @@ No.
 Well, just ask a little bit of it, or
 
 [02:05:12] Art Bell:  
-All right, all right, all right, all right, all right. Right. You know, I think probably most people by now know what it is. It was actually revealed on national television here. I don't know. Last several months, somebody did it. Do you recall who that was, Chuck?
+All right, all right, all right. All right, all right, all right. You know, I think probably most people by now know what it is. It was actually revealed on national television here. I don't know. Last several months, somebody did it. Do you recall who that was, Chuck?
 
 [02:05:29] Chuck Barris:  
 I don't even know what you are talking about.
@@ -2552,13 +2576,19 @@ What was the question again?
 Well, I said post 9/11.
 
 [02:17:15] Chuck Barris:  
-Yeah, I filed.
+Yeah, I follow.
 
 [02:17:16] Art Bell:  
-Is assassination a justified?
+Is assassination a justified action?
 
 [02:17:22] Chuck Barris:  
-Absolutely. Absolutely. The president, I believe today or yesterday, declared that the CIA is allowed to kill al Qaeda. The there was a an executive order two nine three three three or something like that Reagan instituted that said there should be there will be no more assassinations of foreign whatever. And but this has been apparently rescinded by the president. I do believe there's a it's a necessity. It's got to be. It's tit for tat. I mean, you can't fight a war without this kind of war without this kind of stuff.
+Absolutely.
+
+[02:17:23] Art Bell:  
+Yeah.
+
+[02:17:23] Chuck Barris:  
+Absolutely. The president, I believe today or yesterday, declared that the CIA is allowed to kill al Qaeda. The there was a an executive order two nine three three three or something like that Reagan instituted that said there should be there will be no more assassinations of foreign whatever. And but this has been apparently rescinded by the president. I do believe there's a it's a necessity. It's got to be. It's tit for tat. I mean, you can't fight a war without this kind of war without this kind of stuff.
 
 [02:18:09] Art Bell:  
 Well, it would appear as though we have an enemy who really doesn't want a lot from us. Despite the fact that they're probably picking up on the Palestinian question, they really that's not really the central core. They just want us dead, pretty much. And

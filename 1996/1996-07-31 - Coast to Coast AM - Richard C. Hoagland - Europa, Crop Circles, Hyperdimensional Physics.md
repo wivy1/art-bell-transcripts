@@ -157,10 +157,10 @@ All right. The way to do it is just go to `www.artbell.com` and don't miss that 
 Do you have any best guesses? Weather anomaly, magnetic anomaly. As you know, Levengood, Dr. Levengood, has done testing and has found molecular changes.
 
 [00:08:35] Richard C. Hoagland:  
-Well, the actual materials people like Levengood unequivocally have demonstrated that the difference between a crop and a circle which is in geometrically advantaged, if I can use that term, and one that has not, is that there is a physical change in the plant. There are burst nodes indicating that some kind of side effect, some kind of energy release in the plant, has literally cooked the organism. That's
+Well, the actual materials people like Levengood unequivocally have demonstrated that the difference between a crop and a circle which is in geometrically advantaged, if I can use that term, and one that has not, is that there is a physical change in the plant. There are burst nodes indicating that some kind of side effect, some kind of energy release in the plant, has literally cooked the organism.
 
 [00:09:09] Art Bell:  
-Correct.
+That's correct. Cooked.
 
 [00:09:10] Richard C. Hoagland:  
 And it's like putting it in a microwave. And there are people who think that this is being done by the government, which I think is a bunch of balderdash. Anytime the government would be as creative as this, you would definitely see it in other areas, and you don't.

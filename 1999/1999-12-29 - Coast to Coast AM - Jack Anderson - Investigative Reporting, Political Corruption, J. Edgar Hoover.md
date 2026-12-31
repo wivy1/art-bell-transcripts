@@ -21,7 +21,7 @@ Hello there, Art.
 Oh, it's Fritz. How are you doing, Fritz?
 
 [00:27:32] Caller 1 (Fritz):  
-It sounds like the aliens are landing. Anyhow, in December, you know, every time you hear the Star of Bethlehem, there's a discussion going on. Articles are written, of course, mainstream science always try to explain it away. They're looking way out in the cosmos, and yet the answer is right in the backyard. But screaming and kicking, we're gonna get him in. But you heard the scenario that a thousand times. They said, "Why don't they land on the White House lawn?" Right? Right.
+It sounds like the aliens are landing. Anyhow, in December, you know, every time you hear the Star of Bethlehem, there's a discussion going on. Articles are written, of course, mainstream science always try to explain it away. They're looking way out in the cosmos, and yet the answer is right in the backyard. But screaming and kicking, we're gonna get him in. But you heard the scenario that a thousand times. They said, "Why don't they land on the White House lawn?" Right? Right. Or why don't-
 
 [00:28:02] Art Bell:  
 Yeah, I've been giving that some thought, Fritz. But go ahead.
@@ -195,7 +195,19 @@ Well, this has been very noticeable up and down the I-95 corridor in most of the
 Excuse me, you delivered a load of what?
 
 [00:34:51] Caller 3 (Kurt):  
-Power test equipment that they use to test the big pole.
+Power test equipment that they use to test the-
+
+[00:34:54] Art Bell:  
+Oh yes.
+
+[00:34:55] Caller 3 (Kurt):  
+The big-
+
+[00:34:56] Art Bell:  
+Yes.
+
+[00:34:57] Caller 3 (Kurt):  
+Pole.
 
 [00:34:58] Art Bell:  
 Gotcha.
@@ -2238,10 +2250,10 @@ Wow. Jack, we're coming up in the final hour here. I have one more hour of progr
 Oh, I'm having a good time.
 
 [02:41:26] Art Bell:  
-All right, then let's have some more good time because
+All right, then let's have some more good time because I want to-
 
 [02:41:29] Jack Anderson:  
-I don't want to.
+If you don't mind, I don't want to-
 
 [02:41:31] Art Bell:  
 No, no, no.
@@ -2250,10 +2262,16 @@ No, no, no.
 Take over if you got nothing.
 
 [02:41:34] Art Bell:  
-You stay right where you are. Okay, stay right there.
+No. You stay right where you are.
+
+[02:41:35] Jack Anderson:  
+Okay.
+
+[02:41:36] Art Bell:  
+Stay right there.
 
 [02:41:36] Jack Anderson:  
-With me.
+I'll stay with you.
 
 [02:41:37] Art Bell:  
 All right, good. Really good. We'll be right back.
@@ -2454,7 +2472,7 @@ Hi, SETI has picked up some a couple of messages that sounded like they were int
 That's right.
 
 [03:06:45] Jack Anderson:  
-They couldn't settle.
+They couldn't settle it.
 
 [03:06:46] Art Bell:  
 That's right. I've interviewed the head of SETI several times, and they've had a few things that they're unable to explain. But as you point out, they've always gone away too quickly.
@@ -2484,7 +2502,19 @@ Very, very. Certain allegations regarding mind control, the use of LSD to influe
 I don't have. I'm sorry to say, I don't have any information to dispute it either. But I don't know.
 
 [03:07:54] Art Bell:  
-One of the things that did shock me-I used to not be a believer in these conspiracy theories that people have cherished so long-but you know, when Hazel O'Leary, the Energy Secretary, walked in front of the country and said that we had fed plutonium to children and pregnant women and stuff like that, I lost something. It's like I couldn't believe it. I just-I couldn't believe it. When I grew up, Jack, and I'm younger than you are by 20 years at least, and when the FBI would come out and they'd have a press conference, you know, about the latest person they've caught or whatever. I mean, you could take that to the bank; it was like solid gold. Now, in modern America, when the FBI comes out and has press conference, people almost automatically just believe them.
+One of the things that did shock me-I used to not be a believer in these conspiracy theories that people have cherished so long-but you know, when Hazel O'Leary, the Energy Secretary, walked in front of the country and said that we had fed plutonium to children and pregnant women and stuff like that, I lost something. It's like I couldn't believe it. I just-I couldn't believe it. When I grew up, Jack, and I'm younger than you are by 20 years at least, and when the FBI would come out and they'd have a press conference, you know, about the latest person they've caught or whatever. I mean, you could take that to the bank; it was like solid gold.
+
+[03:08:35] Jack Anderson:  
+Yeah.
+
+[03:08:36] Art Bell:  
+Now, in modern America, when the FBI comes out and has press conference, people almost-
+
+[03:08:40] Jack Anderson:  
+Yeah.
+
+[03:08:40] Art Bell:  
+Automatically disbelieve them.
 
 [03:08:41] Jack Anderson:  
 Yeah, Uncle Sam's word. When I first came to Washington, Uncle Sam's word was good as his gold. Today, he is not believed, and for good reason, because he tells lies.
@@ -2598,7 +2628,7 @@ Well, I sense that, and so I was kind of curious whether this New York thing mig
 Let me hesitate. Let me hasten to say, Art, that none of this was confirmed directly with Bill or Hillary, and it all comes secondhand. And you got to be careful with stories that come second.
 
 [03:17:19] Art Bell:  
-It does, however, sound somewhat human and logical.
+Of course. It does, however, sound somewhat human and logical.
 
 [03:17:22] Jack Anderson:  
 Yeah.

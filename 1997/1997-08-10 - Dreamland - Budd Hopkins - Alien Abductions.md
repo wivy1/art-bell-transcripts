@@ -611,7 +611,13 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 Once again, here I am, pretty weird, competing with yourself. I just went in and watched myself on TOPX for a moment, running on TBS right now. If you have missed that, it's going to reair at 11:50 Pacific time, or 2:50 in the morning, I guess Eastern. It's a program called TOPX on WTBS or TBS, the Super Station. All right. Before we move on, and I've got a very interesting fact here. My guest is Budd Hopkins, and we want to finish up with Witnessed, which is a remarkable story. Why didn't NOVA do that one, Budd?
 
 [01:03:50] Budd Hopkins:  
-Well, it's funny. I had in the back of my mind the idea of the possibility that they may not be on the level, and I did not want to risk something. The book was not out, and until the book was actually out and people could actually read it for themselves and make up their own minds, I didn't want to entrust it into the tender hands of NOVA. I also wanted to do, as I said, a fresh case that would be totally new to me too.
+Well, it's funny. I had in the back of my mind the idea of the possibility that they may not be on the level, and I did not want to risk something. The book was not out, and until the book was actually out and people could actually read it for themselves and make up their own minds, I didn't want to-
+
+[01:04:12] Art Bell:  
+Give it all away.
+
+[01:04:12] Budd Hopkins:  
+Entrust it into the tender hands of NOVA. I also wanted to do, as I said, a fresh case that would be totally new to me too.
 
 [01:04:20] Art Bell:  
 It's just as well because they probably wouldn't have televised it anyway.

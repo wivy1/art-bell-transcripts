@@ -1044,7 +1044,7 @@ Yes, it's a training target. The crucifixion is a training target, and there was
 He was here.
 
 [01:44:46] Edward A. Dames:  
-Yes, Calvary is a training target that we have. It's a it's an advanced training target. I sometimes give it as the student's first solo. That's where they their skills are up to are enough on day seven or eight of training, where they have to work alone, and I leave the room. So they work against unknowns as well as not.
+Yes, Calvary is a training target that we have. It's a it's an advanced training target. I sometimes give it as the student's first solo. That's where they their skills are up to are enough on day seven or eight of training, where they have to work alone, and I leave the room. So they work against unknowns as well as knowns.
 
 [01:45:07] Art Bell:  
 All right. If you can look to the left to when he was here, do you look to the right to his return?

@@ -978,7 +978,13 @@ Oh, no, you're right. Richard Hoagland has had much, much the very same thing to
 [01:10:08] J.W. McGinnis:  
 Let me- Well, that's only one side of the coin. But the other side of the coin deals with energy. You see, the moon itself is actually, you know, if we were going to have free energy tomorrow, we could have it easy enough. We've been to the moon before. We can return there again. The job isn't that big. But what we need to do is to harvest this helium-3 that is constantly being embedded into the soil of the planet.
 
-What we need to do is to first of all situate a couple of ovens there that can cook out that helium-3. Once it's cooked out and in a gaseous form, if it's put onto a vehicle, just a vehicle the size of the space shuttle, as an example, if we just brought that back, that cargo bay full of helium-3, this would give us all we would need for safe fusionable energy for one year for this whole country. Because using this helium-3 is a big sidestep that we don't have to take if we have to rely on the technology that we have here, earthbound.
+What we need to do is to first of all situate a couple of ovens there that can cook out that helium-3. Once it's cooked out and in a gaseous form, if it's put onto a vehicle, just a vehicle the size of the space shuttle, as an example, if we just brought that back, that cargo bay full of helium-3, this would give us all we would need for safe fusionable energy for one year for this whole country.
+
+[01:10:55] Art Bell:  
+Wow.
+
+[01:10:55] J.W. McGinnis:  
+Because using this helium-3 is a big sidestep that we don't have to take if we have to rely on the technology that we have here, earthbound.
 
 [01:11:04] Art Bell:  
 All right, we've got a lot of people wanting to get in. I've got to pay attention to them. On the wild card line, you're on the air with J.W. McGinnis. Hi.

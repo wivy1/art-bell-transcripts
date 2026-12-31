@@ -2605,7 +2605,13 @@ Yes.
 Hi. I don't have a whole lot of time.
 
 [01:54:23] Art Bell (recording, aired 1997-09-11):  
-Well, look. Let's begin by finding out whether you're using this line properly or not.
+Well, look. Let's begin-
+
+[01:54:24] Caller 21 (recording, aired 1997-09-11):  
+Yeah.
+
+[01:54:25] Art Bell (recording, aired 1997-09-11):  
+By finding out whether you're using this line properly or not.
 
 [01:54:29] Caller 21 (recording, aired 1997-09-11):  
 Area 51.
@@ -2614,7 +2620,13 @@ Area 51.
 Yeah, that's right. Were you an employee or are you now?
 
 [01:54:32] Caller 21 (recording, aired 1997-09-11):  
-I'm a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're-they're-they're going to-they'll triangulate on this position really, really soon.
+I'm a former employee.
+
+[01:54:34] Art Bell (recording, aired 1997-09-11):  
+Former employee.
+
+[01:54:35] Caller 21 (recording, aired 1997-09-11):  
+I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Oh man, I don't know where to start. They're-they're-they're going to-they'll triangulate on this position really, really soon.
 
 [01:54:55] Art Bell (recording, aired 1997-09-11):  
 So you can't spend a lot of time on the phone. So give us something quick.

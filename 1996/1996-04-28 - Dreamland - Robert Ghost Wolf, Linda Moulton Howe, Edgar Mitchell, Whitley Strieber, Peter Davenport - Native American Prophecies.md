@@ -1145,13 +1145,19 @@ Sometime in the next two years.
 Two years. Everything's close in now, isn't it?
 
 [01:36:26] Robert Ghost Wolf:  
-Well, the Hopi, we're doing a lot of work with the Hopi Sinom, the Hopi elders, right now. It's a real bad situation. There, they're getting all of their rights with their land and their sacred sites desecrated, and they're trying to fight the government, and it's kind of hard because nobody wants to hear their side of the story, and there's big business involved. Anyone who wishes to contact us on that, I'll give you more details. It's not enough here, but when when the Hopi prophecy, when when the spider webs cross their land, which has got to do with the telephone lines and the sewer lines, all these webs, all these dark roads that go across their land, and now they're getting ready to go through Holtville, which is where the Hopi Sinom basically walked away from Old Oraibi in 1906 and said, "Listen, we have our own sovereign place here. We're going to do traditional work, and we're going to keep our ways. We're not going to give up our ways." And when when they knew that when this came, it would be the final days, and they're literally cutting through their sacred sites now with bulldozers. And when the final come, and when the blue coccina appears, we have five years.
+Well, the Hopi, we're doing a lot of work with the Hopi Sinom, the Hopi elders, right now. It's a real bad situation. There, they're getting all of their rights with their land and their sacred sites desecrated, and they're trying to fight the government, and it's kind of hard because nobody wants to hear their side of the story, and there's big business involved. Anyone who wishes to contact us on that, I'll give you more details. It's not enough here, but when when the Hopi prophecy, when when the spider webs cross their land, which has got to do with the telephone lines and the sewer lines, all these webs, all these dark roads that go across their land, and now they're getting ready to go through Holtville, which is where the Hopi Sinom basically walked away from Old Oraibi in 1906 and said, "Listen, we have our own sovereign place here. We're going to do traditional work, and we're going to keep our ways. We're not going to give up our ways." And when when they knew that when this came, it would be the final days, and they're literally cutting through their sacred sites now with bulldozers.
+
+[01:37:28] Art Bell:  
+Mm.
+
+[01:37:28] Robert Ghost Wolf:  
+And when the final days come, and when the Blue Kachina appears, we have five years.
 
 [01:37:33] Art Bell:  
 Five years.
 
 [01:37:34] Robert Ghost Wolf:  
-Five years, and that.
+Five years, and that was 1995.
 
 [01:37:36] Art Bell:  
 So the clock. The clock is ticking already.

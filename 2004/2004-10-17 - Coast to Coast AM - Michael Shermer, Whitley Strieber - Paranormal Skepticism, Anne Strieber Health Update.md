@@ -50,7 +50,13 @@ Yeah, I never heard anything else about that.
 Well, me either. I don't know how that turned out. I don't know how that turned out, but interesting. I'll see if I can find out.
 
 [00:17:27] Caller 1 (Jerry):  
-Okay, that's all I have to say. All right. Nice night.
+Okay, that's all I have to say.
+
+[00:17:29] Art Bell:  
+All right.
+
+[00:17:29] Caller 1 (Jerry):  
+You have a nice night.
 
 [00:17:30] Art Bell:  
 Yeah, you too. One of those through time things, right? Yeah, I remember that. First-time caller line, you're on the air. Hello.
@@ -143,7 +149,7 @@ Well,
 They fixed it in Japan.
 
 [00:20:51] Art Bell:  
-You know, they threw it out. Remember this too. Remember this, sir. There's a lot of countries that tried it and then threw it out the door. So maybe we'll be one of those countries.
+You know, they threw it out. Remember this too. Remember this, sir. There's a lot of countries that tried it and then threw it out the door. So maybe we'll be one of those countries. Whether it's-
 
 [00:21:01] Caller 3:  
 I'll get my shovel ready.
@@ -1495,7 +1501,37 @@ Doctor Shermer is a skeptic. Now, Doctor Shermer, there have been let's talk abo
 Wow! Right. Well, on the heels of the story of your friend, and you know, gosh.
 
 [01:35:36] Art Bell:  
-That's all right. You go right ahead. I mean, these are scientific studies, and moreover, Doctor, on this, let me finish. Let me hold it. Let me finish. On this program, I did a series of experiments. I'm going to add to the equation here a little bit, and in these experiments, young and foolish years ago, I did oh I don't know eight or nine or ten regarding several regarding people's health, and then a few that produced rain in areas that had absolute drought and no forecast for rain. We did some amazing things, not in the name of God. We just did mass concentrations, and so I guess what I'm saying is, you know, either leave God's name in this or not, if you wish. But I'm concluding, and many others are scientifically, that there is a mass consciousness effect, and that it's real, and there's quite a bit of science behind it. Princeton is doing some very good things with that. Duke University is doing some things. I mean, there's some serious people doing things with this. So can you, as a skeptic, say, "Oh, baloney"?
+That's all right. You go right ahead. I mean, these are scientific studies, and moreover, Doctor, on-
+
+[01:35:42] Michael Shermer:  
+Well, no. That's the problem, is that-
+
+[01:35:42] Art Bell:  
+On this, let me finish. Let me- hold it. Hold it.
+
+[01:35:45] Michael Shermer:  
+Yes.
+
+[01:35:45] Art Bell:  
+Let me finish.
+
+[01:35:46] Michael Shermer:  
+Yep.
+
+[01:35:47] Art Bell:  
+On this program,
+
+[01:35:47] Michael Shermer:  
+Mm-hmm.
+
+[01:35:48] Art Bell:  
+I did a series of experiments. I'm going to add to the equation here a little bit, and in these experiments, young and foolish years ago, I did oh I don't know eight or nine or ten regarding several regarding people's health, and then a few that produced rain in areas that had absolute drought and no forecast for rain. We did some amazing things, not in the name of God. We just did mass concentrations, and so I guess what I'm saying is, you know, either leave God's name in this or not, if you wish. But I'm concluding, and many others are scientifically, that there is a mass consciousness effect, and that it's real, and there's quite a bit of science behind it. Princeton is doing some very good things with that. Duke University is doing some things. I mean, there's some serious people doing things with this.
+
+[01:36:46] Michael Shermer:  
+Mm-hmm.
+
+[01:36:47] Art Bell:  
+So can you, as a skeptic, say, "Oh, baloney"?
 
 [01:36:52] Michael Shermer:  
 Yeah. Well, there's also been some really good critiques of the methodologies that I just summarized in an article for Scientific American that'll be out next month.
@@ -2143,10 +2179,7 @@ I'm as big a skeptic as you are, and I agree with 99% of everything you said. An
 But where are you going with this? Are you wanting to ask him how can you ignore something so universally seen, photographed, and witnessed? Is that the question?
 
 [02:15:15] Caller 13:  
-Yeah, exactly.
-
-[02:15:16] Michael Shermer:  
-I mean,
+Yeah, exactly. I mean-
 
 [02:15:16] Art Bell:  
 Okay, all right. Hold on. Hold on. Let him answer the question.
@@ -2251,10 +2284,34 @@ That was a question.
 Of course, you could ask that about God. Who created God? What came before God?
 
 [02:19:58] Art Bell:  
-Yeah, but you don't believe in God. And theologians explain to something. Hold on, no, this isn't fair. I mean, you're shifting it out of the realm of, after all, materially this.
+Yeah, but you don't believe in God. So-
+
+[02:19:59] Michael Shermer:  
+And theologians explain-
+
+[02:20:00] Art Bell:  
+Shift it back to something-
+
+[02:20:00] Michael Shermer:  
+Yeah, but I'm going- I'm-
+
+[02:20:01] Art Bell:  
+Hold on, no, this isn't fair. I mean, you're shifting it out of the realm of- after all, materially, this did happen.
 
 [02:20:07] Michael Shermer:  
-Okay, all right, fine, fair enough. We have some explanations of where what might have triggered the Big Bang. One explanation is a collapsed star, a collapsed black hole in another universe. That could have been the trigger. There might be multiple universes. I know you know about this because you've had guests on your show talking about this.
+Okay, all right, fine, fair enough.
+
+[02:20:08] Art Bell:  
+It did happen.
+
+[02:20:08] Michael Shermer:  
+We have some explanations of where- what might have triggered the Big Bang.
+
+[02:20:13] Art Bell:  
+Oh.
+
+[02:20:13] Michael Shermer:  
+One explanation is a collapsed star, a collapsed black hole in another universe. That could have been the trigger. There might be multiple universes. I know you know about this because you've had guests on your show talking about this.
 
 [02:20:26] Art Bell:  
 I do.
@@ -2641,16 +2698,22 @@ I know, and what I actually and he witnessed it as well, when it started happeni
 No, let's leave. Stay with that one for a moment. Did you ever get a picture of yourself smoking?
 
 [02:38:38] Caller 18 (Tony):  
-No, because it was a one-time event. It never happened again. And like I said, it was drug-free.
+No, because it was a one-time event.
+
+[02:38:40] Art Bell:  
+All right.
+
+[02:38:40] Caller 18 (Tony):  
+It never happened again. And like I said, it was drug-free.
 
 [02:38:45] Art Bell:  
-Then I know what Dr. Shermer is going to say. But go ahead, Dr. Shermer, say it. Say it. I mean, your psychic powers tell you.
+Then I know what Dr. Shermer is going to say. But go ahead, Dr. Shermer, say it. Say it. I mean, go ahead.
 
-[02:38:52] Michael Shermer:  
-Well, I don't know because I wasn't there. I mean, it's a one-time event. Those things are hard to explain. I guess what you're describing is something like spontaneous human combustion.
+[02:38:51] Michael Shermer:  
+Your psychic powers tell you. Well, I don't know because I wasn't there. I mean, it's a one-time event. Those things are hard to explain. I guess what you're describing is something like spontaneous human combustion.
 
 [02:39:03] Art Bell:  
-Tasted like it.
+Sounded like it.
 
 [02:39:03] Michael Shermer:  
 Usually, you know, there's some something, some explanation. The person's a smoker, and they fell asleep in bed smoking.
@@ -2659,7 +2722,13 @@ Usually, you know, there's some something, some explanation. The person's a smok
 Yeah.
 
 [02:39:10] Michael Shermer:  
-Something like that. All right. So that's a possibility. Maybe your part, the part, the guy she was with was a smoker. I, you know, I don't know.
+Something like that.
+
+[02:39:11] Art Bell:  
+All right.
+
+[02:39:12] Michael Shermer:  
+So that's a possibility. Maybe your part, the part, the guy she was with was a smoker. I, you know, I don't know.
 
 [02:39:19] Art Bell:  
 Maybe he set her on fire. All right. Wildcard line. You're on the air with Dr. Michael Shermer. Hello.

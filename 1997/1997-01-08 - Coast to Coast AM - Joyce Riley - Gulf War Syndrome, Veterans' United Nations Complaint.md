@@ -1182,7 +1182,7 @@ Oh yeah.
 What kind of results have been reported back to you?
 
 [01:52:50] Caller 15 (Dale):  
-I can't give you a definitive answer. One lady's got an abscess and a malum poisoning, and another gentleman was feeling poorly. And he used this. You can also make your silver colloid with this,
+I can't give you a definitive answer. One lady's got an abscess and amalgam poisoning, and another gentleman was feeling poorly. And he used this. You can also make your silver colloid with this,
 
 [01:53:02] Art Bell:  
 Right?

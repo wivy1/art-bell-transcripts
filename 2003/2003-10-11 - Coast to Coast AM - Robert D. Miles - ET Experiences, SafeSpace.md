@@ -1695,13 +1695,16 @@ Well, like the safe space one, which is a large vessel that is part of my missio
 Oh, my.
 
 [01:54:35] Robert D. Miles:  
-Which would hold.
+Which would hold-
 
-[01:54:37] Art Bell:  
-You're supposed to build a craft.
+[01:54:36] Art Bell:  
+So, you're supposed to build a craft?
 
 [01:54:38] Robert D. Miles:  
 Absolutely.
+
+[01:54:39] Art Bell:  
+And wh-
 
 [01:54:39] Robert D. Miles:  
 And it's on the front of the cover of the book.
@@ -2262,16 +2265,16 @@ Yes, Sean.
 Art, with your permission, I'd like to just pick your guest brain for a second.
 
 [02:33:15] Art Bell:  
-Robert,
+All right.
 
 [02:33:16] Caller 7 (Sean):  
-Hi.
+Robert, hi.
 
 [02:33:16] Robert D. Miles:  
 Hi, how are you doing?
 
 [02:33:19] Caller 7 (Sean):  
-I'm good. I, you know, I'm going to have to first and foremost congratulate you. I liked a little bit about Earth being the harbor for all the universal criminals, kind of like Australia was to Great Britain. I like that touch.
+I'm good. I, you know, I'm going to have to first and foremost congratulate you. I like the little bit about Earth being the harbor for all the universal criminals, kind of like Australia was to Great Britain. I like that touch.
 
 [02:33:35] Art Bell:  
 That's right.

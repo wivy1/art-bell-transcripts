@@ -956,19 +956,91 @@ In this case, he did, and he stuck the tape in some personal materials, and he p
 All right, let's give it a try.
 
 [01:21:07] Jesse Marcel Sr. (recording):  
-Finally got back home. How you got to Roswell? Rough. Oh man, tired. I'm happy to be back home. I guarantee you. Yeah. It's a, it's quite an ordeal. Yeah, but this is three days of it. And besides, the second day I spent all day looking for that ranch where we found that stuff. Huh. We finally located. It was too late to take pictures, so we had to drive all the way back into Roswell. And the next morning we took off and went out there and they got their pictures. But the only thing we ran into high winds.
+Well, finally got back home.
+
+[01:21:09] Jesse Marcel Jr. (recording):  
+Well, how was your trip to Roswell, New Mexico?
+
+[01:21:12] Jesse Marcel Sr. (recording):  
+Rough. Oh man, tiring.
+
+[01:21:15] Jesse Marcel Jr. (recording):  
+I'll bet so.
+
+[01:21:16] Jesse Marcel Sr. (recording):  
+I'm happy to be back home. I guarantee you.
+
+[01:21:18] Jesse Marcel Jr. (recording):  
+Yeah.
+
+[01:21:19] Jesse Marcel Sr. (recording):  
+It's a, it's quite an ordeal. Yeah, but this is three days of it. And besides, the second day I spent all day looking for that ranch where we found that stuff.
+
+[01:21:29] Jesse Marcel Jr. (recording):  
+Uh-huh.
+
+[01:21:30] Jesse Marcel Sr. (recording):  
+We finally located. It was too late to take pictures, so we had to drive all the way back into Roswell.
+
+[01:21:35] Jesse Marcel Jr. (recording):  
+Uh-huh.
+
+[01:21:36] Jesse Marcel Sr. (recording):  
+And the next morning we took off and went out there and they got their pictures. But the only thing we ran into high winds.
 
 [01:21:41] Jesse Marcel Jr. (recording):  
 Yeah, that's what Mother was saying.
 
 [01:21:44] Jesse Marcel Sr. (recording):  
-We did find the place. They got the pictures. Of course, they couldn't take any sound there because too much wind for the microphones. Uh huh. So now gonna have to come back next week over here, and they'll have to dub the sound there. Yeah, electricity that easy. So the things went okay. So tired though. I tell you, I got fed up with it. Get rest. But I tell you what, I did. I got a chance to visit thirteen hundred West Seventh.
+We did find the place. They got the pictures. Of course, they couldn't take any sound there because, uh-
+
+[01:21:48] Jesse Marcel Jr. (recording):  
+Uh-huh.
+
+[01:21:49] Jesse Marcel Sr. (recording):  
+Too much wind for the microphones.
+
+[01:21:50] Jesse Marcel Jr. (recording):  
+Uh-huh.
+
+[01:21:51] Jesse Marcel Sr. (recording):  
+So now they're gonna have to come back next week over here, and they'll have to dub the sound there.
+
+[01:21:56] Jesse Marcel Jr. (recording):  
+Yeah, well, they can do that easy enough.
+
+[01:21:59] Jesse Marcel Sr. (recording):  
+So the things went okay.
+
+[01:22:01] Jesse Marcel Jr. (recording):  
+Well-
+
+[01:22:02] Jesse Marcel Sr. (recording):  
+So tired though. I'll tell you, I got fed up with this.
+
+[01:22:05] Jesse Marcel Jr. (recording):  
+Get some rest.
+
+[01:22:06] Jesse Marcel Sr. (recording):  
+But I tell you what I did. I got a chance to visit thirteen hundred West Seventh.
 
 [01:22:10] Jesse Marcel Jr. (recording):  
 Oh, you did.
 
 [01:22:11] Jesse Marcel Sr. (recording):  
-Not only externally but internally. I met the people who lived. I was going to say. I even got my pictures made out there. Offer. They even took pictures of the floor.
+Not only externally but internally. I met the people who lived there.
+
+[01:22:15] Jesse Marcel Jr. (recording):  
+Oh, for goodness' sake.
+
+[01:22:16] Jesse Marcel Sr. (recording):  
+I even got my pictures made out there.
+
+[01:22:18] Jesse Marcel Jr. (recording):  
+Oh, for-
+
+[01:22:18] Jesse Marcel Sr. (recording):  
+They even took pictures of the floor.
 
 [01:22:22] John Kirby:  
 Well, you get the feel, Art. He's back there for the first time. Went back to his old house, and it's surprising that after all the years, he did not say anything about it to Jesse Jr. Until that particular call about 25 years later.

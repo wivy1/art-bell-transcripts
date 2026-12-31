@@ -2292,7 +2292,13 @@ And you're going to make it. It's going to be prediction number 100.
 Sounds good. After enduring two more box office flops. Tom Cruise is going to denounce the Church of Scientology and become a born again Christian.
 
 [01:53:23] Art Bell:  
-Oh my! Tom Cruise denies Scientology. He denounces, and he does it because he has box office flops.
+Oh my! Tom Cruise denies Scientology?
+
+[01:53:29] Caller 45 (Joey):  
+He denounces.
+
+[01:53:30] Art Bell:  
+And he does it because he has box office flops?
 
 [01:53:34] Caller 45 (Joey):  
 Box office flops.

@@ -1399,7 +1399,7 @@ Oh yes, you do. If you slipped into Area 51, you definitely meet the criteria.
 Well, I hiked in there for 100 miles. I was in there over a week. Was so far into Area 51 I could actually see out the other side. In fact, contemplated doing so south to north. And I will say this: it was the mind-bogglingest thing I ever did in my entire life.
 
 [00:50:53] Art Bell:  
-Why? Look. Why, first of all, did you decide, as an archaeologist, what was of interest at Area 51?
+Why? Why? Look, look. Why, first of all, did you decide, as an archaeologist, what was of interest at Area 51?
 
 [00:51:01] Caller 9:  
 I was following the Death Valley Forty-Niners, a wagon train that got lost back in 1849.
@@ -1498,10 +1498,10 @@ It's something they're testing, either directly underground, or I was feeling vi
 Did you see any, particularly at night? Did you see any lights rising above the desert floor?
 
 [00:55:56] Caller 9:  
-No, I saw nothing hovering. I didn't see anything that I would justifyly say that I could explain as unexplainable.
+No, I saw nothing hovering. I didn't see anything that I would justifyly say that I could explain as unexplainable, I suppose.
 
 [00:56:06] Art Bell:  
-Let me tell you a very interesting story and see if this resonates, good word, with you. I have a very good friend who lives on the other side of the valley, much closer to Area 51.
+Yeah, let me tell you a very interesting story and see if this resonates, good word, with you. I have a very good friend who lives on the other side of the valley, much closer to Area 51.
 
 [00:56:19] Caller 9:  
 In fact, near Rachel?

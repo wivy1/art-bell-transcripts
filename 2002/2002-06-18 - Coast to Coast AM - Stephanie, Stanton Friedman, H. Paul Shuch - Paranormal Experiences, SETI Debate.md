@@ -383,7 +383,13 @@ You too, Art.
 Quiet night, I hope.
 
 [00:16:14] Stephanie:  
-Oh, you're ready to go to sleep. That's why I listen to you. I'm up all night.
+Oh.
+
+[00:16:14] Art Bell:  
+All right.
+
+[00:16:14] Stephanie:  
+Yeah, getting ready to go to sleep. That's why I listen to you. I'm up all night.
 
 You know.
 

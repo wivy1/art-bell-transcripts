@@ -287,7 +287,13 @@ You think that? Do you believe that to be possible?
 Art, at this point, knowing what I know and having lived my life, I'm willing to think most anything's possible.
 
 [00:34:14] Art Bell:  
-All right. Let us go back to the beginning. We're coming up in July on the 50th anniversary of Roswell. Right. Do you think Roswell is the best documented incident we've got?
+All right. Let us go back to the beginning. We're coming up in July on the 50th anniversary of Roswell.
+
+[00:34:22] Jim Marrs:  
+Right.
+
+[00:34:23] Art Bell:  
+Do you think Roswell is the best documented incident we've got?
 
 [00:34:27] Jim Marrs:  
 Well, it may not be the best documented. I covered the pretty extensively in my book Alien Agenda. I cover the Bentwaters case over in England, which was pretty well documented. I mean, here's official reports, tape recordings, et cetera. But I will say this about Roswell. I think Roswell is the most popular focus right now for the whole thing, and I think with very good reason. I was kind of amazed to since Alien Agenda is kind of a broad overview of the whole thing, and I was looking at it from that standpoint. I'm not going to tell you anything you probably already are aware of, but have you considered placing Roswell in the context of the times? In other words, prior to July 1947, the official U.S. government position towards UFOs was pretty open. They said there's something up there; it's real; it's flying around. We're not sure what it is. We think it may be secret Soviet weapons, you know. But if it's not, it is possible that it's a craft from another world, and then in July 1947, all of a sudden we have the incident at Roswell, and within two months, in September of 1947, President Truman creates our modern national security state.
@@ -656,10 +662,16 @@ Right.
 And so they're doing work on that right now, and Richard's going to be on the air with it. But if you're writing another book, which I suppose you're going to have to, it'll be a full chapter, believe me. This is the kind of thing.
 
 [01:07:19] Jim Marrs:  
-But let me express. This may be a good point to express my concern. Here's my concern. Right now, the government is just acting like it's not happening.
+But let me express. This may be a good point to express my concern. Here's my concern. Right now, the government is just acting like it's not happening, you know.
 
-[01:07:28] Art Bell:  
-Well, hold on a moment, Jim. Okay. It's a good hook point. Your concern is where we will come to when we come back. It's the bottom of the hour. Relax, Jim Marrs is my guest. His book is Alien Agenda. I'm Art Bell.
+[01:07:30] Art Bell:  
+Hold on a moment, Jim.
+
+[01:07:31] Jim Marrs:  
+Okay.
+
+[01:07:31] Art Bell:  
+It's a good hook point. Your concern is where we will come to when we come back. It's the bottom of the hour. Relax, Jim Marrs is my guest. His book is Alien Agenda. I'm Art Bell.
 
 [01:09:30] Art Bell:  
 Good morning, everybody. I'm Art Bell. My guest is Jim Marrs. He's author of a brand new book, a comprehensive look at all that we believe is out there, called Alien Agenda. He'll be right back.
@@ -725,9 +737,21 @@ Right.
 Therefore, they turn to professional help. They go on the talk shows. They go public. They say what has happened to me, and that's what we know about abductions. And that's the kind of people that Dr. Mack and Budd Hopkins and others are dealing with. What I discovered in researching my book Alien Agenda is that there's a whole lot of folks out there who say, "Well, I've had an experience like that," but I thought it was kind of neat, and I agreed to go along. In fact, I've agreed to work with them, and I wasn't traumatized. And as a result, they don't seek professional help. They don't seek the public ridicule by going public with their story. And if my reading on all that's correct, then this abduction or contact type situation is much more widespread than even we believed, you know, at first.
 
 [01:18:26] Art Bell:  
-Well, you got to figure this way: a lot of people fearing ridicule would not come forward. Right. Probably the majority of right would not come forward.
+Well, you got to figure this way: a lot of people fearing ridicule would not come forward.
+
+[01:18:32] Jim Marrs:  
+Right.
+
+[01:18:33] Art Bell:  
+Probably the majority of them
 
 [01:18:35] Jim Marrs:  
+Right.
+
+[01:18:35] Art Bell:  
+Would not come forward.
+
+[01:18:36] Jim Marrs:  
 Right.
 
 [01:18:36] Art Bell:  
@@ -1025,9 +1049,15 @@ Haven't seen it. Did you see coverage on local Phoenix television of the objects
 No, I didn't. There was very little, and even the talk among people and friends are well. It was the Air Force. It was all kinds of excuses. There was nothing ever validating.
 
 [01:42:30] Art Bell:  
-I believe flares was the first explanation. Right. Military flares.
+I believe flares was the first explanation.
 
 [01:42:34] Caller 2 (Pat):  
+Right.
+
+[01:42:34] Art Bell:  
+Military flares.
+
+[01:42:35] Caller 2 (Pat):  
 Right. My reason for calling was well, the going to the Roswell incident and a sense of is it not possible, even probable, that our government had the encounter, they had the people, alien, had the information that we are not ready to know what they're doing, and I hate to give our government any credit, but possible that they have kept it secret for that reason, and I've had a lot of anger over them not publicizing, not telling us the truth, but yet they know they cannot tell, and that's the secrecy, and why it's gone to the extreme that it has.
 
 [01:43:14] Jim Marrs:  
@@ -1504,11 +1534,23 @@ Yes, sir.
 [02:18:17] Caller 9 (Lynn):  
 How are you this evening?
 
-[02:18:18] Art Bell:  
-I'm fine. This morning. This morning.
+[02:18:19] Art Bell:  
+I'm fine.
 
-[02:18:21] Caller 9 (Lynn):  
-Good morning, Mr. Marrs. Yeah. I was wondering, are you the Texe Marrs that I have heard about?
+[02:18:20] Caller 9 (Lynn):  
+Or this morning.
+
+[02:18:21] Art Bell:  
+This morning.
+
+[02:18:22] Caller 9 (Lynn):  
+Good morning, Mr. Marrs?
+
+[02:18:24] Jim Marrs:  
+Yes.
+
+[02:18:24] Caller 9 (Lynn):  
+I was wondering, are you the Texe Marrs that I have heard about?
 
 [02:18:28] Art Bell:  
 No, he is not Texe Marrs.
@@ -1925,13 +1967,13 @@ I remember even five bells, and I remember once ten.
 Yeah.
 
 [02:41:56] Art Bell:  
-East of the Rockies, you're on the air with Jim Marrs.
+East of the Rockies, you're on the air with Jim Marrs. Hi.
 
-[02:41:58] Caller 13:  
+[02:42:00] Caller 13:  
 Hi.
 
-[02:41:59] Art Bell:  
-Hi. Hello. Where are you?
+[02:42:01] Art Bell:  
+Hello. Where are you?
 
 [02:42:02] Caller 13:  
 I'm in Kansas City.
@@ -2613,7 +2655,13 @@ I am not.
 It's you change the original Hebrew and Greek letters into numbers, and you find all kinds of numerical patterns that correspond with whatever the topic is. Like.
 
 [03:18:44] Art Bell:  
-Well, that's exactly what my guest was saying Monday night. Yes. Indeed. And I thought his explanation was exquisite and profound.
+Well, that's exactly what my guest was saying Monday night.
+
+[03:18:47] Caller 20 (Kathy):  
+It is?
+
+[03:18:48] Art Bell:  
+Yes, indeed. And I thought his explanation was exquisite and profound.
 
 [03:18:53] Caller 20 (Kathy):  
 It was profound,

@@ -196,10 +196,10 @@ Well, for me, I'm a scientist, and it's extremely exciting. So the whole thing, 
 What sort of computer are you going to be interfaced with?
 
 [00:16:39] Kevin Warwick:  
-Oh, this will be just a standard PC, a 486-type thing.
+Oh, this will be just a standard PC, a 486-type thing. So I think-
 
 [00:16:43] Art Bell:  
-Four, you're going to interface with a 486?
+Four eight- You're going to interface with a 486?
 
 [00:16:46] Kevin Warwick:  
 Nothing too technical, yeah.

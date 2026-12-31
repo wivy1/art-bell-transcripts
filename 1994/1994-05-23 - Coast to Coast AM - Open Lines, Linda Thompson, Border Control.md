@@ -2696,7 +2696,7 @@ I felt very free for the short time that I was there, compared to up here. I was
 Do you speak Spanish?
 
 [01:59:07] Caller 35 (Dave):  
-A little bit.
+Un poco. Just a little bit.
 
 [01:59:09] Art Bell:  
 Well, maybe, maybe it was that you didn't understand enough to listen to their news because Mexico is going through political unrest.
@@ -3641,7 +3641,7 @@ So the gun manufacturers are not, as far as what the guy told me at the gun stor
 Well, the gun manufacturers have never had it better. They're selling out right now.
 
 [02:29:18] Caller 45 (Mike):  
-Oh, I agree. But so what if I've bought five SKSs already. Had two. I've got my Glock. I've got a few other handguns. If I can't get ammunition, or if I can't get magazines or spare parts, what good are they?
+Oh, I agree. But so what if I've got- I bought five SKSs. Already had two. I've got my Glock. I've got a few other handguns. If I can't get ammunition, or if I can't get magazines or spare parts, what good are they?
 
 [02:29:32] Art Bell:  
 Well, that's right. All right.

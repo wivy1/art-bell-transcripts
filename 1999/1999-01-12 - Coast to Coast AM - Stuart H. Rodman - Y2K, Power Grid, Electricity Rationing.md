@@ -1541,7 +1541,7 @@ Yes,
 Despite these efforts, the next step would be to, with or without warning. They do say that every effort would be made to provide advance warning. In fact, if we had the time, I'd like to tell you about a very infamous experience.
 
 [01:16:19] Art Bell:  
-Nevertheless, we do have the time now, right now. But you were going to say, with or without warning, they would shut an area off.
+Nevertheless, we do have the time. Not right now, but you were going to say, with or without warning, they would shut an area off.
 
 [01:16:25] Stuart H. Rodman:  
 They would shut it off. It would be turned off.

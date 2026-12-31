@@ -44,10 +44,10 @@ Bottom of the article says NASA spokesman Doug Isbell said the Europa proposals 
 Exactly. Obviously, what we need to find out is how this decision was arrived at. Whether somebody didn't have their Wheaties this morning, you know, they got up on the wrong side of the bed.
 
 [00:13:48] Art Bell:  
-Maybe they throw darts, you know, with planets and and
+Maybe they throw darts, you know, with planets and moons and-
 
 [00:13:51] Richard C. Hoagland:  
-Moons. One of the things you ought to do is next week you should pick up the phone and call John Delaney, who is the oceanographer at the University of Washington, who invited me to go down in the bathosphere or the Alvin,
+One of the things you ought to do is next week you should pick up the phone and call John Delaney, who is the oceanographer at the University of Washington, who invited me to go down in the bathosphere or the Alvin,
 
 [00:14:02] Art Bell:  
 Right,
@@ -203,10 +203,10 @@ I hear you, but I'm saying, could that be why they won't go to Europa?
 Then why did we spend billions of dollars getting to the point of taking these pictures and having that press conference?
 
 [00:23:08] Art Bell:  
-Well, maybe they had to find out. Somebody
+Well, maybe they had to find out.
 
 [00:23:09] Richard C. Hoagland:  
-Could have thought ahead.
+Don't you think somebody could have thought ahead?
 
 [00:23:10] Art Bell:  
 Maybe they had to find out how interesting it really was before they made the decision that they can't go there because it's too interesting,
@@ -443,25 +443,34 @@ Okay.
 And I don't have that number handy, but it's easy to get. It's 202 area code, 555-1212. That gets you information. Ask for ABC News, and when you get a voice there, say you want a fax line for Nightline. You want to express an opinion on a major story they just did, and those nice folks will give you a fax number. And then you send those cards and letters in. And when Ted gets back, he won't be able to get into his office.
 
 [00:44:37] Art Bell:  
-Right. Well, I think that he's going to natural. He better be naturally interested as a journalist
+Right. Well, I think that he's going to natural. He better be naturally interested as a journalist anyway, after doing the show he did.
 
 [00:44:43] Richard C. Hoagland:  
-Anyway. After doing the show, he did. The first thing he's going to hit him with when he walks in the door is this, and he felt that that in fact he would be naturally interested. Now, let me tell you what I did in the last week. I actually did one of those rare things. I autographed a copy of my original paper, to Ted Koppel, and in doing so, I wrote on it, Ted, thanks for the memories. So he knows that this is an important piece of inquiry. He had Wes Hunterson claiming they were all excited and going there, loaded for bear.
+Well, my friend said- The first thing he's going to hit him with when he walks in the door is this, and he felt that that in fact he would be naturally interested. Now, let me tell you what I did in the last week. I actually did one of those rare things. I autographed a copy of my original paper, to Ted Koppel, and in doing so, I wrote on it, Ted, thanks for the memories. So he knows that this is an important piece of inquiry. He had Wes Hunterson claiming they were all excited and going there, loaded for bear.
 
 [00:45:17] Art Bell:  
 Right.
 
 [00:45:18] Richard C. Hoagland:  
-When he comes back, because I'm sure he hasn't even heard about it in Hong Kong, since we can't find any stories anywhere in this country. My folks at ABC did a search tonight on the wires. Nothing. Nothing.
+When he comes back, because I'm sure he hasn't even heard about it in Hong Kong, since we can't find any stories anywhere in this country. My folks at ABC did a search tonight on the wires. Nothing.
+
+[00:45:29] Art Bell:  
+Nothing.
+
+[00:45:30] Richard C. Hoagland:  
+Nothing.
 
 [00:45:31] Art Bell:  
-Nothing. Now the story that we've got. Let's. He's from the Orlando Sentinel.
+Now the story that we've got, let's-
+
+[00:45:33] Richard C. Hoagland:  
+Is from the Orlando Sentinel.
 
 [00:45:34] Art Bell:  
-Orlando Sentinel. The Orlando
+Orlando Sentinel.
 
-[00:45:36] Richard C. Hoagland:  
-Sentinel is a paper which is about 40 miles in Orlando, Florida, 40 miles west of Cape Canaveral. They have a small syndicate circuit of science stories written by this one science journalist whose name escapes me begins with an S, I think. And the this story appeared in the Orlando Sentinel itself. It appeared in a paper in New Orleans. It appeared in a paper in Tacoma, Washington. In other words, a few papers around the country, probably a few hundred, carry this column. It's like the syndicated Reuters service or the AP.
+[00:45:35] Richard C. Hoagland:  
+The Orlando Sentinel is a paper which is about 40 miles in Orlando, Florida, 40 miles west of Cape Canaveral. They have a small syndicate circuit of science stories written by this one science journalist whose name escapes me begins with an S, I think. And the this story appeared in the Orlando Sentinel itself. It appeared in a paper in New Orleans. It appeared in a paper in Tacoma, Washington. In other words, a few papers around the country, probably a few hundred, carry this column. It's like the syndicated Reuters service or the AP.
 
 [00:46:13] Art Bell:  
 Gotcha.
@@ -491,7 +500,7 @@ That's right, in Atlanta or anywhere in the country, call the Georgia telephone 
 CNN is listening, Richard. So I'm sure they are. They always listen. So
 
 [00:46:53] Richard C. Hoagland:  
-Just send faxes to John Holliman, chair of CNN. And when he gets back, which will be when the water gets down another few feet, probably Monday or Tuesday, I will have a talk with him. I will have a talk with Mr. Koppel. If they have gotten an appropriate response from enough Americans, they will know because of their nose for news. See, a hard part of this is when you have NASA people sitting on your show, and they sit there with absolute sincere voices and faces, and claim they really want to know. You tend to believe them.
+Just send faxes to John Holliman, care of CNN. And when he gets back, which will be when the water gets down another few feet, probably Monday or Tuesday, I will have a talk with him. I will have a talk with Mr. Koppel. If they have gotten an appropriate response from enough Americans, they will know because of their nose for news. See, a hard part of this is when you have NASA people sitting on your show, and they sit there with absolute sincere voices and faces, and claim they really want to know. You tend to believe them.
 
 [00:47:23] Art Bell:  
 Sure.
@@ -1190,7 +1199,6 @@ Okay. Well, then you see these then are things intended to be seen, not by those
 [02:12:44] Robert Ghost Wolf:  
 They're signals people above the ground. It's no different than the ancient maps that basically were found by some scientists that came from Persia that showed a clear description of the landmasses in North and South America that they found that were over 700 years old. I'm going to be safe there in an estimate. Where, why would they be done that way, and how could they be done with such accuracy unless they were designed from the air?
 
-[02:13:18] Robert Ghost Wolf:  
 What we are dealing with is again indisputable evidence that is becoming more and more numerous as the globe becomes smaller. That we're not alone, and we haven't been alone. And I would venture to say that in the next few years, that's going to be common knowledge. It's not going to be strange, woo-woo knowledge any longer.
 
 [02:13:48] Art Bell:  
@@ -1627,11 +1635,11 @@ No, not really. I did a whole show on it, sir, and I think clearly that it is go
 [03:15:27] Caller 3 (Mark):  
 Okay, Mr. Ghost Wolf.
 
-[03:15:29] Art Bell:  
+[03:15:29] Robert Ghost Wolf:  
 Yes.
 
 [03:15:30] Caller 3 (Mark):  
-Great show. Without divulging names and locations, I grew up a few miles from the in the heartland, a few miles from the artifact site you are researching, and I believe it's highly credible. I believe the cave, the cave or the mound was discovered in 1982, and the finder has written a book. And I know the gentleman, and I don't think there's any way he can possibly reproduce these artifacts or travel overseas to get them. And that's the Bible Belt region in that area, and it was pretty much shot down. It's sort of a laughable thing out that way, but a few people that can think think there's something to it, and there was over like 2,000 artifacts taken from this cave.
+Great show. Without divulging names and locations, I grew up a few miles from the heart- in the heartland, a few miles from the artifact site you are researching, and I believe it's highly credible. I believe the cave, the cave or the mound was discovered in 1982, and the finder has written a book. And I know the gentleman, and I don't think there's any way he can possibly reproduce these artifacts or travel overseas to get them. And that's the Bible Belt region in that area, and it was pretty much shot down. It's sort of a laughable thing out that way, but a few people that can think think there's something to it, and there was over like 2,000 artifacts taken from this cave.
 
 [03:16:21] Art Bell:  
 Well, I think it is interesting, Robert, that we're hearing about these artifacts that are coming from all different parts of the world that seem to show about the same thing. Now, that begins to say something to those who can think a notch or two ahead. I mean, it really does begin to say that at one time there was a global connection. Even the pyramids say that. You had a global society. A global society that, for some reason, went away, and we now find only the artifacts of it. Those are the connections I'm beginning to make. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
@@ -1784,22 +1792,25 @@ All right, sir. Thank you.
 All right.
 
 [03:33:54] Art Bell:  
-Take care. Okay. On our wild card line, you're on the air with Robert Ghost Wolf.
+Take care. Okay. On our wild card line, you're on the air with Robert Ghost Wolf. Hi.
 
-[03:34:00] Caller 7:  
-Hi, Robert.
+[03:34:01] Caller 7:  
+Robert?
 
-[03:34:02] Art Bell:  
-Hi. Where are you, sir?
+[03:34:02] Robert Ghost Wolf:  
+Hi.
+
+[03:34:03] Art Bell:  
+Where are you, sir?
 
 [03:34:04] Caller 7:  
 Not bad. Just want to ask you a question about a park out in Arizona. I don't know if you know about this one or not. It's been hit far back as Lewis and Clark. It's called Bouncing Rock Park.
 
-[03:34:13] Robert Ghost Wolf:  
-I haven't heard of it.
+[03:34:14] Robert Ghost Wolf:  
+Mm-hmm. I have heard of it.
 
 [03:34:15] Caller 7:  
-Been there, or have you heard about it?
+Have you ever been there, or have you heard about it?
 
 [03:34:17] Robert Ghost Wolf:  
 I've heard about it.

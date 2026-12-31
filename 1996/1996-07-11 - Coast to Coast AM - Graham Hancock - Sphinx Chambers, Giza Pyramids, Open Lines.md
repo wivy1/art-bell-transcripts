@@ -1905,13 +1905,19 @@ Avidly collect.
 Okay. Hey, another comment. A while back, and I don't know if it ever passed, but there was a serious proposition in Missouri, in the legislature. They wanted to pass a law to make it illegal for politicians to lie during their campaign ads within 60 days of the election. It was okay to lie any other time.
 
 [02:38:01] Art Bell:  
-Yeah. But
+Yeah.
 
-[02:38:03] Caller 26 (Greg):  
-not 60 days before the election.
+[02:38:02] Caller 26 (Greg):  
+Just- But not 60 days before the election.
 
 [02:38:06] Art Bell:  
-That's like outlawing politics. Come on, you can't.
+That's like outlawing politics.
+
+[02:38:07] Caller 26 (Greg):  
+Right.
+
+[02:38:07] Art Bell:  
+Come on, you can't do that.
 
 [02:38:09] Caller 26 (Greg):  
 Well, thanks, Art.

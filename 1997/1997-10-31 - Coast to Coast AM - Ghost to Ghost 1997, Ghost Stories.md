@@ -1986,61 +1986,61 @@ To reach Art Bell in the Kingdom of Nye, from east of the Rockies. Dial 1-800-82
 [03:02:08] Art Bell:  
 The following is from the Electronic Telegraph. It is UK United Kingdom news, and I'm going to read this to you. Says, patients near death see visions of hell. By Robert Matthews, science correspondent. Terrifying accounts of gravely ill people who claim to have been dragged to the very gates of hell by demons are now to be studied scientifically for the first time by a British psychologist. The existence of so-called near-death experiences, or NDEs, in which dying people report having mystical sensations before being resuscitated, is now widely accepted by doctors and scientists. Their cause is unknown, but they typically involve the feeling of deep peace, followed by a sensation of floating up through a tunnel toward a bright light and into a beautiful kingdom. But it is now becoming clear that for some people, NDEs are very far from blissful. Instead, a feeling of floating upwards, they report being pulled down toward a pit inhabited by demons. So there you go, folks. I've been waiting for this one. And typically, when you talk to somebody who has had an NDE, nearly always they will tell you, "Oh, there's no bad experiences." And you will ask NDE researchers, "Well, have you ever heard of anybody going anyplace not so pleasant?" And sometimes they will. I mean, very occasionally they say, "Well, I've heard some rumors or a couple of reports of that kind of thing," but basically, no. And I always felt that that was more or less baloney. And this story confirms that fact. There are many apparently now. Obviously, people don't talk about that. I mean, if you had an NDE and you went down instead of up, you might do a lot of internalizing about it. You might change your lifestyle. You might do a lot of things, but one thing you probably wouldn't do is tell the story publicly. Well, get an M.D. Only I went to hell. No, you wouldn't talk about it. And I always thought there would be a bunch of those because there are a bunch of not so nice people around, but they just don't tell the stories. Here's proof that I was right. Anyway, back to Ghost to Ghost AM in a moment. Boy, this study-I have got to talk to this guy. West of the Rockies, you are on the air. Good morning.
 
-[03:07:53] Caller 21 (Carrie):  
-Hi, Art. This is Carrie, Colorado Springs.
+[03:07:53] Caller 21 (Terry):  
+Hi, Art. This is Terry in Colorado Springs.
 
 [03:07:56] Art Bell:  
 How you doing?
 
-[03:07:57] Caller 21 (Carrie):  
+[03:07:57] Caller 21 (Terry):  
 Good. I have a ghost story. It's not a scary story, but it's a ghost story.
 
 [03:08:01] Art Bell:  
 All right.
 
-[03:08:02] Caller 21 (Carrie):  
+[03:08:02] Caller 21 (Terry):  
 My mother died in March of '96, and my first the birthday afterwards of mine. You know, I was real sad that you know she wasn't going to be around, and she always made a point of calling her kids on their birthday, even if she had to track them down at work, she always called.
 
 [03:08:20] Art Bell:  
 Right.
 
-[03:08:21] Caller 21 (Carrie):  
+[03:08:21] Caller 21 (Terry):  
 And so the night before my birthday, I was kind of sad, and I was like, "Come on, mom, just something, show me that you're still around." And the next day, I, you know, went about my day, and you know, wasn't thinking a whole lot about it. And I went to a bookstore, and I was looking through the used books, and there was a book there that I had been wanting for quite a while for like $5, and I'm like, "Oh, how neat!" And went to another section and found another book that I wanted, very cheap, and bought them. And off I went to my sister's house, and I'm thumbing through this book, and something flies out of it, you know, like a paper or something.
 
 [03:09:03] Art Bell:  
 Right.
 
-[03:09:03] Caller 21 (Carrie):  
+[03:09:03] Caller 21 (Terry):  
 And I reach down and I pick it up off the floor and I turn it over and it's a photograph, an old photograph, black and white, of this little girl about five, and this man sitting there with a guitar on his lap.
 
 [03:09:19] Art Bell:  
 Right.
 
-[03:09:20] Caller 21 (Carrie):  
+[03:09:20] Caller 21 (Terry):  
 Just like my mother's relatives, you know. And I turned it over and on the back it said, "Mary and Willie, October 1955." And October 1955 was the month and year of my birth. And I just thought it was her way of telling me that yeah, I am still around and here's the truth.
 
 [03:09:47] Art Bell:  
 Oh, that's incredible!
 
-[03:09:48] Caller 21 (Carrie):  
-Yeah, and also the names was Mary, which is pretty close to Carrie.
+[03:09:48] Caller 21 (Terry):  
+Yeah, and also the names was Mary, which is pretty close to Terry.
 
 [03:09:53] Art Bell:  
 Uh huh.
 
-[03:09:54] Caller 21 (Carrie):  
+[03:09:54] Caller 21 (Terry):  
 And Willie, and my grand, my mother's father's name was William.
 
 [03:09:59] Art Bell:  
 Now, had that actually been a picture of either you or your mother at a young age, that'd be fall over on the floor.
 
-[03:10:09] Caller 21 (Carrie):  
+[03:10:09] Caller 21 (Terry):  
 Yeah, I probably wouldn't be. I probably wouldn't be able to tell you about it.
 
 [03:10:12] Art Bell:  
 I'd be dead. I appreciate the story. Thank you.
 
-[03:10:16] Caller 21 (Carrie):  
+[03:10:16] Caller 21 (Terry):  
 You bet. Thank you.
 
 [03:10:16] Art Bell:  

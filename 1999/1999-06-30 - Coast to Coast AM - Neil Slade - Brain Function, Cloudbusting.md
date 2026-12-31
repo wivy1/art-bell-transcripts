@@ -1303,7 +1303,7 @@ I'm fine, sir.
 Real good, man. I'll tell you, it's been. Oh, I've been listening for years, and it's more than a pleasure just hear you guys out there talking about that one-hour orgasm. I've been around here for a long time. I'm older than both of you guys, and I've yet to achieve that much. Maybe about 25 or 30 seconds, but for a whole hour, I'd like to know more about that.
 
 [01:11:01] Neil Slade:  
-Well, you know, here's what people can do tonight. They can get started. Okay, clicking the amygdala forward and getting your frontal lobes. I mean, this
+Well, you know, here's what people can do tonight. They can get started. Okay, now clicking the amygdala forward and getting your frontal lobes. I mean, this is something that they-
 
 [01:11:09] Art Bell:  
 After the show, please, because nobody can hear the show and have that for an hour at the same time. They're going to lose a whole hour of time.
@@ -1891,7 +1891,7 @@ Okay.
 I mean, can I? Would it be possible for me to explore more into this area by practicing what you're speaking of?
 
 [01:36:13] Neil Slade:  
-Yeah, and you know, we're really focused on physical sexual pleasure. But what happens as you start to open up the circuits to your frontal lobe, this pleasurable sensation begins to occur at times other than purely physical stuff. And it's you start to experience these waves of pleasure during activities that you would not normally associate with,
+Yeah, and you know, we're really focused on physical sexual pleasure. But what happens as you start to open up the circuits to your frontal lobe, this pleasurable sensation begins to occur at times other than purely physical stuff. And it's you start to experience these waves of pleasure during activities that you would not normally associate with, you know-
 
 [01:36:48] Art Bell:  
 Couldn't that be somewhat problematic? I mean, you're in the middle of an important business meeting, for example, and

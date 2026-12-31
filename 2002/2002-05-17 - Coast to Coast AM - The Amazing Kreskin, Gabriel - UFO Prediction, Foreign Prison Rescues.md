@@ -1814,9 +1814,15 @@ Really?
 Yeah, you'd be surprised. A lot of times it's half now, half upon completion, with all proper armament and equipment paid for in advance, a lot of times you always get something upfront. I mean, that's it's part of the- I don't want to say bartering system, but it's part of.
 
 [01:35:28] Art Bell:  
-So you push it how far? You push it to expenses, equipment, and some percentage upfront. It's at least half?
+So you push it how far? You push it to expenses, equipment, and some percentage upfront.
 
-[01:35:36] Gabriel:  
+[01:35:34] Gabriel:  
+It's at least half.
+
+[01:35:35] Art Bell:  
+At least half upfront?
+
+[01:35:35] Gabriel:  
 At least half of the profit that would be taken in by the individuals completing the op.
 
 [01:35:43] Art Bell:  

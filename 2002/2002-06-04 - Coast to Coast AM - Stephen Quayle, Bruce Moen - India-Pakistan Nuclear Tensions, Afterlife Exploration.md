@@ -131,10 +131,13 @@ All of the, all of the Scandinavian countries do, but why don't we? Russia and C
 What about the old saying that if a major war occurred, let's say the worst happened, we and the Russians were to back India, China backs Pakistan, we get- mix it up with them a little bit, and so a lot of people have said, "Well, I would rather not survive a major nuclear war, and the survivors would be the sorry ones." What about that attitude? There's a lot of that out there, you know.
 
 [00:12:25] Stephen Quayle:  
-Well, sure, that attitude though, you know, generally the people that say that won't end up at Ground Zero, and I think it's kind of an escape. It's easier to make that statement than to prepare. I think if the people would think about- when I say preparing, look, the bottom line is, is that we've talked about this on your show before. People have got to know this, that, that under the current- not only this administration but previous administrations, no effort or expense was made on civil defense, civilian defense. We even see that in the hurricanes when you know FEMA and the government agencies try and get in there and help, they're basically too late and it takes them too long to get what's needed. It won't do people any good to have potassium iodide, you know, stuck in different cities around the country if there's a terrorist attack in this country and all transportation comes to a halt. You know, the point that I'm trying to make is this: is that again, and I agree with you. You've almost got to be almost a little bit sarcastic, cynical, and kind of gloss it over because we're talking about some pretty dramatic things, and the dramatic things that can take place over there can affect us here. And the question is, will any of the Muslim terrorists in Pakistan, in conjunction with the Muslim terrorists, and I'm only saying because they've made the statement, Al Qaeda are terrorists. They are making the statement that we're going to get it. Did you see that article two days ago that Al Qaeda said, "Get ready, we're going to get it"?
+Well, sure, that attitude though, you know, generally the people that say that won't end up at Ground Zero, and I think it's kind of an escape. It's easier to make that statement than to prepare. I think if the people would think about- when I say preparing, look, the bottom line is, is that we've talked about this on your show before. People have got to know this, that, that under the current- not only this administration but previous administrations, no effort or expense was made on civil defense, civilian defense. We even see that in the hurricanes when you know FEMA and the government agencies try and get in there and help, they're basically too late and it takes them too long to get what's needed. It won't do people any good to have potassium iodide, you know, stuck in different cities around the country if there's a terrorist attack in this country and all transportation comes to a halt. You know, the point that I'm trying to make is this: is that again, and I agree with you. You've almost got to be almost a little bit sarcastic, cynical, and kind of gloss it over because we're talking about some pretty dramatic things, and the dramatic things that can take place over there can affect us here. And the question is, will any of the Muslim terrorists in Pakistan, in conjunction with the Muslim terrorists, and I'm only saying because they've made the statement, Al Qaeda are terrorists. They are making the statement that we're going to get it. Did you see that article two days ago that-
 
 [00:13:43] Art Bell:  
 Yes.
+
+[00:13:43] Stephen Quayle:  
+Al Qaeda said, "Get ready, we're going to get it"?
 
 [00:13:44] Art Bell:  
 Oh yes.
@@ -382,8 +385,14 @@ I don't care. They they did it because they want us dead, and so I want them dea
 [00:36:29] Bruce Moen:  
 Yes.
 
-[00:36:33] Art Bell:  
-But but it ain't easy. Yeah, it ain't easy. I can't think of any better way to put it. It ain't easy, and I certainly couldn't practice it with regard to what those people did. I just gave you a very extreme example. I know, and I really put you in a corner there. But that-that is, I mean, ultimately, when you say unconditional, you provoke that kind of a question, right?
+[00:36:30] Art Bell:  
+But, uh- uh, but-
+
+[00:36:34] Bruce Moen:  
+It ain't easy.
+
+[00:36:36] Art Bell:  
+Um, yeah, it ain't easy. I can't think of any better way to put it. It ain't easy, and I certainly couldn't practice it with regard to what those people did. I just gave you a very extreme example. I know, and I really put you in a corner there. But that-that is, I mean, ultimately, when you say unconditional, you provoke that kind of a question, right?
 
 [00:36:59] Bruce Moen:  
 Yes, you do. Yes, you do.
@@ -527,10 +536,7 @@ Oh,
 And provide the assistance that person might need to move out of being stuck to a better place.
 
 [00:42:05] Art Bell:  
-Let's define stuck.
-
-[00:42:08] Art Bell:  
-Is it possible? First of all, is it possible to communicate with people on truly on the other side? People who are not stuck. People who are on the other side already.
+Let's define stuck. Is it possible? First of all, is it possible to communicate with people on truly on the other side? People who are not stuck. People who are on the other side already.
 
 [00:42:17] Bruce Moen:  
 In my experience, yes.
@@ -1157,13 +1163,10 @@ And since he'd been a minister, he was given a church, and he explained that thi
 Especially in heaven.
 
 [01:23:23] Bruce Moen:  
-Oh, especially in heaven, no, especially in this heaven, because the rules said that if you weren't married, you had to live in separate homes, and if you lived in the same home, you had to get married. He said, I went to these people, this couple's house, many times to counsel them, to try to get them to change their ways, because I knew if I didn't, I was going to have to perform the casting out ritual. If they continued to break the rules and wouldn't abide by the rules, I was going to have to, as I had taught as a minister, cast them into outer darkness.
-
-[01:23:55] Art Bell:  
-Wow!
+Oh, especially in heaven, no, especially in this heaven, because the rules said that if you weren't married, you had to live in separate homes, and if you lived in the same home, you had to get married. He said, I went to these people, this couple's house, many times to counsel them, to try to get them to change their ways, because I knew if I didn't, I was going to have to perform the casting out ritual. If they continued to break the rules and wouldn't abide by the rules, I was going to have to, as I had taught as a minister, cast them into outer darkness. Um, and he said-
 
 [01:23:57] Art Bell:  
-So you can be thrown out of heaven, then.
+Wow! So you can be thrown out of heaven, then?
 
 [01:24:00] Bruce Moen:  
 That heaven you can.
@@ -1568,10 +1571,10 @@ Okay, then your latest would be Voyages into the Afterlife.
 Ah, that's the third one.
 
 [01:50:58] Art Bell:  
-That's. Oh, I'm getting all. See, I've got them listed here, and I looked at the last and then the first, figuring. Okay,
+That's. Oh, I'm getting all. See, I've got them listed here, and I looked at the last and then the first, figuring-
 
 [01:51:04] Bruce Moen:  
-The the second book is called Voyage Beyond Doubt. I started a monster with this word voyage. The second book is called Voyage Beyond Doubt, and talks about my experiences that eventually led to proving to myself that the afterlife exists. The third book, Voyages into the Afterlife, is a book that describes exploration of this Focus Twenty Seven place. We haven't talked a lot about yet.
+Okay. The second book is called Voyage Beyond Doubt. I started a monster with this word voyage. The second book is called Voyage Beyond Doubt, and talks about my experiences that eventually led to proving to myself that the afterlife exists. The third book, Voyages into the Afterlife, is a book that describes exploration of this Focus Twenty Seven place. We haven't talked a lot about yet.
 
 [01:51:31] Art Bell:  
 All right.
@@ -1765,8 +1768,11 @@ Right. Right. Right.
 [02:03:27] Caller 1 (Jenny):  
 So I sat with him, and I was very worried about talking to him about my beliefs. Oh, for instance, about the possibility of reincarnation and so forth, and that he didn't have to really be here in such isolation. That, and he seemed to take it okay, and he listened. And then I didn't know what else to do, Art. So I just said goodbye and hoped that I would be seeing him again. And when I came out of this relaxed state, this contact with my grandfather, it hit me like a brick wall that I had been presented with my first retrieval experience.
 
+[02:04:05] Art Bell:  
+So-
+
 [02:04:05] Caller 1 (Jenny):  
-So I went back.
+I went back.
 
 [02:04:06] Art Bell:  
 You went back?

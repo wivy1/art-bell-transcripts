@@ -691,7 +691,13 @@ And I came around to the station that he was going to, which was Gordy Shell Sta
 Was the car still there?
 
 [01:00:07] Caller 12 (Paul):  
-The car was there. Okay. So then, the next day, I actually daylight checked to see where was the guy.
+The car was there.
+
+[01:00:08] Art Bell:  
+Okay.
+
+[01:00:11] Caller 12 (Paul):  
+So then, the next day, I actually daylight checked to see where was the guy.
 
 [01:00:19] Art Bell:  
 Sure.
@@ -778,7 +784,7 @@ We buried my dad yesterday. He was 85 years old. Ex-fireman had a heart attack, 
 Well, you know, I was going to say that he probably knew it anyway. I'm sorry for your loss.
 
 [01:04:07] Caller 13:  
-Yeah. Well, thanks, Lord, and I'm glad I got through to be able to say that. Maybe he somehow heard me.
+Yeah. Well, thanks, Art, and I'm glad I got through to be able to say that. Maybe he somehow heard me.
 
 [01:04:11] Art Bell:  
 You know what? There's a really good chance of that, actually. Thank you. I'm increasingly believing that. The story about the columnist back in the Midwest is very interesting. He is actually chronicling his own death. Something that I guess I could see happening. You know, somebody who's dying has a very fatal disease, but it's going to take a while. And they begin to chronicle what's going on, and what has begun to happen to him is that he's seeing people he doesn't know. And I'm not talking about in the waking hours. He is actually beginning to see visions of people that he doesn't know. Now the hospice people are saying this is not at all unusual that people in the last stages of life do that. They begin seeing people they don't know, as if they are truly there, physically in every way you can imagine. West of the Rockies, you're on the air. Hello.
@@ -994,7 +1000,13 @@ Good morning, Art.
 Good morning.
 
 [01:18:13] Caller 18:  
-This is a little bit different. It has to do with UFOs, I guess. Okay. It is missing. Well, it's not really missing time. My mother passed away in 1998. My cousin and I were coming back from, excuse me, from Visalia.
+This is a little bit different. It has to do with UFOs, I guess.
+
+[01:18:17] Art Bell:  
+Okay.
+
+[01:18:17] Caller 18:  
+It is missing ti- well, it's not really missing time. My mother passed away in 1998. My cousin and I were coming back from, excuse me, from Visalia.
 
 [01:18:27] Art Bell:  
 Yes.
@@ -1540,7 +1552,13 @@ Art.
 Yes.
 
 [01:42:46] Caller 27 (Dan):  
-This is Dan. Hello. Evans on the air.
+This is Dan.
+
+[01:42:48] Art Bell:  
+Hello.
+
+[01:42:48] Caller 27 (Dan):  
+In Evansville, Indiana.
 
 [01:42:49] Art Bell:  
 Yes, sir.
@@ -1969,7 +1987,19 @@ Because if our society were to change,
 Yeah,
 
 [02:03:27] Art Bell:  
-And believe me, deliveries and goods and items and things you need for living would be at they would be at an all-time premium, and the people who would bring those, have a good day. Okay. Take care. Don't wish for disaster, but that would be the very first. They would rise to heroic levels, indeed. Truck drivers are generally pretty cool people, you know. I've got an RV, and we get the RV on the road from time to time, and you get to talk to truckers on CB, and they are the nicest people. And a lot of them, of course, have heard me because they're just out driving late at night, and that's what I like-late night driving, nothing like it.
+And believe me, deliveries and goods and items and things you need for living would be at they would be at an all-time premium, and the people who would bring those-
+
+[02:03:37] Caller 32 (Mike):  
+Yeah.
+
+[02:03:38] Art Bell:  
+Hmm. Have a good day.
+
+[02:03:41] Caller 32 (Mike):  
+Okay.
+
+[02:03:42] Art Bell:  
+Take care. Don't wish for disaster, but that would be the very first. They would rise to heroic levels, indeed. Truck drivers are generally pretty cool people, you know. I've got an RV, and we get the RV on the road from time to time, and you get to talk to truckers on CB, and they are the nicest people. And a lot of them, of course, have heard me because they're just out driving late at night, and that's what I like-late night driving, nothing like it.
 
 [02:04:10] Art Bell:  
 East of the Rockies, you're on the air. Hi. Hello.
@@ -2014,16 +2044,28 @@ Oh, I bet.
 I play more games of ping pong than I do actual work.
 
 [02:05:13] Art Bell:  
-Maybe that's what happened to Enron. I mean,
+Maybe that's what happened to Enron. I mean-
 
 [02:05:16] Caller 33 (Dennis):  
-No, it was extremely busy before.
+No,
+
+[02:05:16] Art Bell:  
+Everybody was playing ping pong.
+
+[02:05:17] Caller 33 (Dennis):  
+It was extremely busy before-
 
 [02:05:18] Art Bell:  
 It was, huh?
 
-[02:05:19] Caller 33 (Dennis):  
-The fan. Okay. But the main reason I was calling is, I want to get your opinion on what I've been working on. Is the grand unification for alien theory? I guess. I've been trying to figure out some of the things that don't make sense around what's been happening.
+[02:05:18] Caller 33 (Dennis):  
+It all hit the fan.
+
+[02:05:20] Art Bell:  
+Okay.
+
+[02:05:21] Caller 33 (Dennis):  
+But the main reason I was calling is, I want to get your opinion on what I've been working on. Is the grand unification for alien theory? I guess. I've been trying to figure out some of the things that don't make sense around what's been happening.
 
 [02:05:32] Art Bell:  
 Okay.
@@ -2938,13 +2980,19 @@ Well, you mean utterly volunteer, like they don't get any pay at all?
 If well, what we could have.
 
 [02:47:42] Art Bell:  
-And also, how would you pay for the guns that the army carries?
+And also-
+
+[02:47:42] Caller 45:  
+Are you familiar with Ayn Rand?
+
+[02:47:43] Art Bell:  
+How would you pay for the guns that the army carries?
 
 [02:47:46] Caller 45:  
 Are you familiar with Ayn Rand?
 
 [02:47:48] Art Bell:  
-I yes. I'm. Answer my questions are more relevant.
+I- yes. I'm- answer- my questions are more relevant.
 
 [02:47:52] Caller 45:  
 Yes.
@@ -3070,7 +3118,13 @@ Well, I believe it is true, sir. What we call a ghost or whatever they are on th
 Yeah, well, that's what they affirmed. They thought that cat was watching. That should have could see that ghost, if that's what it was.
 
 [02:53:22] Art Bell:  
-There you are. Yes, it's true. Thank you very much. West of the Rockies, you're on the air. Hello.
+There you are.
+
+[02:53:23] Caller 47:  
+Yeah.
+
+[02:53:23] Art Bell:  
+Yes, it's true. Thank you very much. West of the Rockies, you're on the air. Hello.
 
 [02:53:29] Caller 48 (Marla):  
 Hi.

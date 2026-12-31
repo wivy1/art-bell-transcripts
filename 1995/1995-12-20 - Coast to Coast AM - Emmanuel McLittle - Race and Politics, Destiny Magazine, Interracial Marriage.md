@@ -1192,10 +1192,16 @@ And so that for what I presume to be the same reason that you publish Destiny Ma
 Which is in every state of the union.
 
 [01:19:51] Art Bell:  
-Well, that's fine. That's fine. Look, this is your bio. You sent it to me. Yes. You're the one who spent a lot of time talking about Detroit and the time you spent in Detroit and how you got out of there and why you went out of there, and we talked about the first hour. Been gone
+Well, that's fine. That's fine. Look, this is your bio. You sent it to me.
+
+[01:19:57] Emmanuel McLittle:  
+Yes.
+
+[01:19:57] Art Bell:  
+You're the one who spent a lot of time talking about Detroit and the time you spent in Detroit and how you got out of there and why you went out of there, and we talked about the first hour.
 
 [01:20:07] Emmanuel McLittle:  
-From there for 25 years. I wouldn't know how to get around in it now.
+Been gone from there for 25 years. I wouldn't know how to get around in it now.
 
 [01:20:12] Art Bell:  
 No?
@@ -3055,7 +3061,13 @@ Emmanuel, let let let him finish.
 I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to involve yourself in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we are all connected in some way in life. And
 
 [02:53:03] Emmanuel McLittle:  
-One of the biggies, one of the biggies, sir, pardon me. One of the biggies is facing the pain.
+One of the biggies, one of the biggies, sir.
+
+[02:53:06] Caller 22:  
+Pardon me?
+
+[02:53:07] Emmanuel McLittle:  
+One of the biggies is facing the pain.
 
 [02:53:10] Caller 22:  
 Yes, absolutely.

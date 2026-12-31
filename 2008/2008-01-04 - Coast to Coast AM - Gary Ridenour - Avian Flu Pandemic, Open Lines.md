@@ -446,7 +446,7 @@ Yeah, 1240 here in Lincoln, Nebraska.
 Oh, okay.
 
 [00:33:24] Caller 12 (Dale):  
-Hey, about Ron Paul. You know, I'm not a Ron Paul supporter, but I listen to what he has to say, and I think the man has the message that the American public needs to hear. But you know, with this thing with Fox, it just kind of brings forth something I remember seeing on the net a long, long time ago, and he said that Russia has had a Spraveda, U.S. shadow government has Fox News.
+Hey, about Ron Paul. You know, I'm not a Ron Paul supporter, but I listen to what he has to say, and I think the man has the message that the American public needs to hear. But you know, with this thing with Fox, it just kind of brings forth something I remember seeing on the net a long, long time ago, and he said that Russia has-had its Pravda, and the U.S. shadow government has Fox News.
 
 [00:33:50] Art Bell:  
 Look, Fox News is leaning toward the conservative side. CNN's leading toward the liberal side. That's all cool, but you know, in terms of locking somebody out of a debate, that's not cool at all. That's not fair. It's not balanced, and it's going to bite them in the butt.

@@ -197,10 +197,16 @@ Not wonderful about that part, Art, but that there is truly something happening.
 Yeah, I agree with you. Somebody either knows that that this will activate what a lot of people believe to be some kind of machine, and something will begin to happen, or maybe it's not so wonderful, Dan. Maybe with the state of the world right now, that capstone is supposed to be replaced, and if it isn't, sentence trails off.
 
 [00:10:14] Dannion Brinkley:  
-I think that's why we're having this radio show tonight, isn't it? You know, and that is cool. You know, maybe it's cool. I saw this stuff and I went, "Zay, that's okay, Zay. We're going to help you find the person who stole this
+I think that's why we're having this radio show tonight, isn't it? You know, and that is cool. You know, maybe it's cool. I saw this stuff and I went, "Zay, that's okay, Zay. We're going to help you find the person who stole this stuff."
 
 [00:10:30] Art Bell:  
-Oh, you're kidding. We don't return. Now, now, now. Bear in mind, folks. We're talking about photographs of an archaeological dig that Robert is about to tell us about. Robert Ghost Wolf. These are very, very high res, good photographs of things that. Central America. There's no way in hell or North America that I can see these things could have come up out of our ground. So, Robert, what the hell have you found? How much are you willing to tell us? Other than, I mean, you've got these incredible photographs, including the one Dan's talking about that I want to ask you about. Yeah, and so here they are. What have you found? How'd you find it?
+Oh, you're kidding.
+
+[00:10:31] Dannion Brinkley:  
+And we're going to return-
+
+[00:10:32] Art Bell:  
+Now, now, now. Bear in mind, folks. We're talking about photographs of an archaeological dig that Robert is about to tell us about. Robert Ghost Wolf. These are very, very high res, good photographs of things that. Central America. There's no way in hell or North America that I can see these things could have come up out of our ground. So, Robert, what the hell have you found? How much are you willing to tell us? Other than, I mean, you've got these incredible photographs, including the one Dan's talking about that I want to ask you about. Yeah, and so here they are. What have you found? How'd you find it?
 
 [00:11:11] Robert Ghost Wolf:  
 Well, the story goes back a long time. Now, it's been something that I've been passionately involved in for years.
@@ -407,10 +413,10 @@ And if I can prove, then it had to be before 1492. And if it's right, you know, 
 These are impossible. Even some of the ones, even some of the other photographs. That I'm only a layman, but some of the other photographs, number 21. I'm looking at, for example, no way. The you know some people might say, all right, well this is Native American. Obviously, it's not.
 
 [00:20:04] Dannion Brinkley:  
-Etruscan. I mean, I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But what's really fun is I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
+Etruscan. I mean, I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But what's really fun is I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you, Art Bell, and this is the report on it.
 
-[00:20:49] Art Bell:  
-All right, Bill, this is the report on it. When may I ask, Robert? When you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig, finding these artifacts? When?
+[00:20:52] Art Bell:  
+When may I ask, Robert, when you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig, finding these artifacts? When?
 
 [00:21:02] Robert Ghost Wolf:  
 The late spring.
@@ -752,7 +758,19 @@ Obviously.
 And that capstone is a machine, and I know this. And why the capstone was supposed to put on at this particular point is because of the solar storms. It would take that electromagnetic energy, diffuse it back into the world, and let it create a pure energy. So as the shift comes, it would be easier or more balanced and harmony in control the solar storms. That's what it was about. Somebody knows that.
 
 [00:35:01] Art Bell:  
-That could easily be true. I don't discount that thought at all. And the sun has an effect on our weather, which has an effect on the shifts that occur. It all works together. Now, let me turn to Robert for a second. Robert, what are your? You have a late publication, don't you? Two, two. What are they?
+That could easily be true. I don't discount that thought at all. And the sun has an effect on our weather, which has an effect on the shifts that occur. It all works together. Now, let me turn to Robert for a second. Robert.
+
+[00:35:18] Robert Ghost Wolf:  
+Yes.
+
+[00:35:18] Art Bell:  
+What are your- You have a late publication, don't you?
+
+[00:35:21] Robert Ghost Wolf:  
+Two.
+
+[00:35:22] Art Bell:  
+Two. What are they?
 
 [00:35:23] Robert Ghost Wolf:  
 One of them is called "Through the Eye of the Shaman."
@@ -2023,16 +2041,13 @@ All right, Robert, hold it right there. We'll be right back. Robert Ghost Wolf, 
 It's going great. Did you see picture 18?
 
 [01:52:28] Art Bell:  
-Let's see, picture 18. People are hitting the websites like crazy. You know, I'm telling you, this is going to shake up the world.
+Let's see, picture 18. People are hitting the websites like crazy. You know, I'm telling you, this is going to shake up the world. That's going to take me a minute-
 
-[01:52:40] Art Bell:  
-That's going to take maybe needs shaking.
+[01:52:41] Robert Ghost Wolf:  
+Well, maybe it needs a shaking.
 
-[01:52:42] Robert Ghost Wolf:  
-Yeah, maybe it needs shaking.
-
-[01:52:43] Art Bell:  
-It's going to take me a minute to find eighteen.
+[01:52:42] Art Bell:  
+Yeah, maybe it needs shaking. It's going to take me a minute to find eighteen.
 
 [01:52:48] Robert Ghost Wolf:  
 I mean nineteen.
@@ -2092,7 +2107,16 @@ Perhaps. From my understanding, I think it's well over 1,000 years old.
 Okay. Well, thank you very much. All right, sir. Thank you, and take care. Wildcard line, you're on the air.
 
 [01:54:41] Caller 11 (William):  
-Yes. Hello, Art. Hello, Robert. Hello. This is William from Portland, listening on KEX.
+Yes. Hello, Art. Hello, Robert.
+
+[01:54:43] Art Bell:  
+Hi.
+
+[01:54:43] Robert Ghost Wolf:  
+Hello.
+
+[01:54:44] Caller 11 (William):  
+This is William from Portland, listening on KEX.
 
 [01:54:46] Art Bell:  
 Yes, sir.

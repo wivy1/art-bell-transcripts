@@ -264,10 +264,16 @@ Grow peyote, the little hallucinogenic plant.
 Oh yes, you mean? Do you mean peyote?
 
 [00:35:29] Caller 3 (Roland):  
-Yes, peyote.
+Yes.
 
 [00:35:30] Art Bell:  
-Yes, yes, indeed. You think they may have been had a little peyote with their beer?
+Peyote, yes. Yes, indeed.
+
+[00:35:32] Caller 3 (Roland):  
+Yes.
+
+[00:35:32] Art Bell:  
+You think they may have been- had a little peyote with their beer, and-
 
 [00:35:35] Caller 3 (Roland):  
 Well, I don't know. Sounds pretty strange to me. But in regard to the business about Great Britain and that country,
@@ -285,7 +291,13 @@ Europe, actually, yes,
 Yes. I think what might happen as far as United States policy is that, regardless of whether it's Republicans or Democrats in office, I think we will continue to pursue an aggressive oil policy and create more situations.
 
 [00:36:09] Art Bell:  
-We would have to pursue an aggressive oil policy, no matter what the hell happened anywhere in the world. Exactly, it wouldn't matter. However, there would certainly potentially be a fight. For example, a freezing Great Britain in Europe would have to have certainly at the beginning of this before they realized perhaps their land was not habitable any longer. There would be a long period of time where they would need a great deal of heating fuel and fuel just to stay alive.
+We would have to pursue an aggressive oil policy, no matter what the hell happened anywhere in the world. It would-
+
+[00:36:15] Caller 3 (Roland):  
+Exactly.
+
+[00:36:16] Art Bell:  
+It wouldn't matter. However, there would certainly potentially be a fight. For example, a freezing Great Britain in Europe would have to have certainly at the beginning of this before they realized perhaps their land was not habitable any longer. There would be a long period of time where they would need a great deal of heating fuel and fuel just to stay alive.
 
 [00:36:40] Caller 3 (Roland):  
 You bet they would, and I can see that you know our policy is being aggressive in Iran and the Eastern Caspian and a number of other places. But

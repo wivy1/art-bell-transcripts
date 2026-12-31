@@ -1558,7 +1558,13 @@ And man, you know, you really had to. You looked up to these people, the bomber 
 Sure.
 
 [01:51:10] Caller 13 (Scott):  
-I mean, they travel around in packs everywhere they go. You know, they're wearing the gascots and everything. Is it true that she was offered an Article 15?
+I mean, they travel around in packs everywhere they go. You know, they're wearing little ascots and everything.
+
+[01:51:14] Art Bell:  
+Yep.
+
+[01:51:16] Caller 13 (Scott):  
+Is it true that she was offered an Article 15?
 
 [01:51:19] Art Bell:  
 I'm not. I'm not aware. I'm not aware of that.
