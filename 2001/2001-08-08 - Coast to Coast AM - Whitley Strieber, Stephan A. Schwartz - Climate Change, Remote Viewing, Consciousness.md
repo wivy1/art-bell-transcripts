@@ -757,7 +757,19 @@ Yeah, it takes both. Well, sure, but the raw IQ is more the follow-up than it is
 Yes, IQ gives you high IQ. Clearly, gives you certain advantages. But if you look at people, if you look at the number of people over the world, let me put it this way: there are about 250,000 people of genius IQ that are born on the planet every day, and there are at any given time. Right now, there's probably about 8 million of them, people who are geniuses. I mean, we're talking big time geniuses. And yet, if you think about the course of human history, I mean, if I ask you to name all the geniuses you could name, you know, you'd say, well, Leonardo da Vinci, Albert Einstein. You know, you'd have a list of about 25 or 30 people, but you'd be amazed. Most people run out before they get to 50. And so, if you can only name 50 geniuses, and there's 7 or 8 million of these people with genius IQs out there on any given you know any given Sunday, why aren't there more people that you can name who have been these made these huge creative breakthroughs, and the answer is that it takes something more than high IQ to make these big breakthroughs that move the course of history.
 
 [01:11:25] Art Bell:  
-Hear, hear. All right, then let me take another leap. I'm good at that, and you can stop me all you want. Okay. If there is, as we are discussing, this collective, then why might it not be possible to inject an idea, to inject a powerful concept into the collective, kind of as you might see, as you might seed a lake with fish, you know, stock a lake or whatever, to put some sort of powerful idea, either positive or negative, into the collective?
+Hear, hear. All right, then let me take another leap. I'm good at that, and you can stop me all you want.
+
+[01:11:31] Stephan A. Schwartz:  
+Okay.
+
+[01:11:31] Art Bell:  
+If there is, as we are discussing, this collective,
+
+[01:11:35] Stephan A. Schwartz:  
+Right.
+
+[01:11:35] Art Bell:  
+Then why might it not be possible to inject an idea, to inject a powerful concept into the collective, kind of as you might see, as you might seed a lake with fish, you know, stock a lake or whatever, to put some sort of powerful idea, either positive or negative, into the collective?
 
 [01:11:59] Stephan A. Schwartz:  
 I think it happens. I mean, I can give you a half a dozen examples. Mickey Mouse.
@@ -922,7 +934,13 @@ Think about that.
 Yes, indeed. Actually, wind power is cheaper than other power. About 3¢ per kilowatt hour, which is really inexpensive. But that is not, of course, the road we are taking right now. No. No. We seem absolutely intent on getting the last bit of oil out of the ground before turning our attention to anything else.
 
 [01:24:46] Stephan A. Schwartz:  
-Yeah. So we, the thing about we know that oil is going to run out. I mean, nobody argues about that. I mean, Prudhoe Bay is about gone, for instance. I mean, all of that that we went through for Prudhoe Bay, that's gone. I mean, I've forgotten how much is left, but it's very little. The ANWR that they want to open up now that's 30 years. I mean, thirty years. There's nothing. That's less than the you know a child born today won't even be in middle age yet, and that oil will be gone. We need to acknowledge. I think that somebody's got to control energy. I don't care if the oil people control energy. What I want them to do, it's like a smoker. I mean, I hope you're not a smoker. I don't know, but is I want them to. I want to. I like them. I don't want them to die. I don't want them to kill me either. I don't mind the fact that they want to control energy. I just want them to find an energy that doesn't pollute, because the long-range implications of that kind of pollution are expensive, deadly, cause horrible things to happen, and it's not fair to have a small group of people support their addiction and their short-term needs on the long-term to the long-term detriment of everybody else.
+Yeah. So we, the thing about we know that oil is going to run out. I mean, nobody argues about that. I mean, Prudhoe Bay is about gone, for instance. I mean, all of that that we went through for Prudhoe Bay, that's gone. I mean, I've forgotten how much is left, but it's very little. The ANWR that they want to open up now that's 30 years. I mean, thirty years. There's nothing. That's less than the you know a child born today won't even be in middle age yet,
+
+[01:25:12] Art Bell:  
+Yeah.
+
+[01:25:12] Stephan A. Schwartz:  
+And that oil will be gone. We need to acknowledge. I think that somebody's got to control energy. I don't care if the oil people control energy. What I want them to do, it's like a smoker. I mean, I hope you're not a smoker. I don't know, but is I want them to. I want to. I like them. I don't want them to die. I don't want them to kill me either. I don't mind the fact that they want to control energy. I just want them to find an energy that doesn't pollute, because the long-range implications of that kind of pollution are expensive, deadly, cause horrible things to happen, and it's not fair to have a small group of people support their addiction and their short-term needs on the long-term to the long-term detriment of everybody else.
 
 [01:26:00] Art Bell:  
 Stephan, I'm a smoker.
@@ -1534,7 +1552,13 @@ Okay, so you remember the world before there were computers?
 Yes, I did.
 
 [02:23:50] Stephan A. Schwartz:  
-I mean, if you were 20 years old, then you that probably wouldn't be true, right? But you remember what it was like when people didn't have computers. Well, I mean, the head of IBM computer at one point is on record as saying he couldn't imagine more than 15, why there would have to be more than 15 computers, and yet look at how that revolution took place. And yes, there are disruptions that occurred as a result of it, but it took place over time, and it's still taking place. And the same thing is going to be true of energy. We don't need to be afraid of this.
+I mean, if you were 20 years old, then you that probably wouldn't be true.
+
+[02:23:54] Caller 2 (John):  
+Yep.
+
+[02:23:54] Stephan A. Schwartz:  
+Right? But you remember what it was like when people didn't have computers. Well, I mean, the head of IBM computer at one point is on record as saying he couldn't imagine more than 15, why there would have to be more than 15 computers, and yet look at how that revolution took place. And yes, there are disruptions that occurred as a result of it, but it took place over time, and it's still taking place. And the same thing is going to be true of energy. We don't need to be afraid of this.
 
 [02:24:20] Caller 2 (John):  
 No, we shouldn't. I agree wholeheartedly. And you know, I spend a couple hundred dollars a week on fuel, and it would be nice to have that in my pockets.

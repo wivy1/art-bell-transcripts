@@ -1145,7 +1145,7 @@ Mm-hmm.
 I guess, and a lot of others will take the same tack. They probably won't go and do it, but if I start getting a lot of emails saying, "Oh my God, it worked," then maybe we're really on to something, Gordon. So it's worth a shot. Yeah, feedback. Heather in Spokane, Washington. You're on with Gordon.
 
 [02:03:52] Caller 12 (Heather):  
-Hi, Art. I have a specific question. When I do move my bed because the deviation of true magnetic north is that where because you know there's north and then your compass has a it deviates about oh 15 to 18 degrees. Is are we to be pointing the bed toward the magnetic north or true north?
+Hi, Art. I have a specific question. When I do move my bed because the delineation of true magnetic north is that where because you know there's north and then your compass has a it delineates about oh 15 to 18 degrees. Is are we to be pointing the bed toward the magnetic north or true north?
 
 [02:04:19] Gordon-Michael Scallion:  
 The you're to point it at 15 degrees. So if you were to take your compass, place your compass in your bedroom, and then you rotate your compass until the needle points to north, and that will be magnetic north, of course. So once you have that aligned in your room, and you know exactly where magnetic north is, then 15 degrees from that to the right of it is where you want your bed to point and your head to point.

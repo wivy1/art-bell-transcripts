@@ -551,7 +551,7 @@ Right up to the main gate. I was an explosive ordnance disposal technician at th
 What's it like at the gate?
 
 [00:36:29] Caller 7 (Orrin):  
-Well, let's put it this way: all I wanted to do was go to the little BX, which was 75 yards inside the main gate, to get some laundry soap to do laundry, and they would not even let me pass the gate.
+Well, let's put it this way: all I wanted to do was go to the little BX, which was 75 yards inside the main gate, to get some laundry soap to do laundry, and they would not even let me pass the gate. Because my-
 
 [00:36:42] Art Bell:  
 I'm sure.
@@ -2258,7 +2258,7 @@ How you doing, Doctor?
 Just fine, thank you.
 
 [02:50:25] Caller 16:  
-Cell memories. Very interesting. That's the part that grabs me. Are you suggesting, or does this mean I'll be able to? By the way, I'm calling from Las Vegas.
+Cell memory. It's very interesting. That's the part that grabs me. Are you suggesting, or does this mean I'll be able to? By the way, I'm calling from Las Vegas.
 
 [02:50:33] Art Bell:  
 Las Vegas, all right.
@@ -2477,37 +2477,52 @@ J H.
 J H.
 
 [03:06:11] John E. Haaland:  
-Lowercase at `pearinc.com`. J all lowercase. J
+Lowercase at `pearinc.com`.
 
-[03:06:16] Art Bell:  
-H
+[03:06:14] Art Bell:  
+J H.
 
-[03:06:16] John E. Haaland:  
-At `pearinc.com`. Yeah, all P E A R I N C. Dot com. All lowercase.
+[03:06:14] John E. Haaland:  
+All lowercase.
+
+[03:06:15] Art Bell:  
+J H at `pearinc.com`.
+
+[03:06:18] John E. Haaland:  
+Yeah, all P E A R I N C. Dot com. All lowercase.
 
 [03:06:25] Art Bell:  
 I'm sorry, J H at P E A R N C.
 
 [03:06:31] John E. Haaland:  
-Inc. PEAR Inc.
+I N C. PEAR Inc.
 
 [03:06:32] Art Bell:  
-Oh, oh, I see. I'm sorry. Like pair incorporated,
+Oh, oh, I see. I'm sorry. Inc.
 
 [03:06:34] John E. Haaland:  
-All lowercase, kind of tight together.
+Like PEAR Incorporated,
+
+[03:06:35] Art Bell:  
+I've got you. I've got you.
+
+[03:06:35] John E. Haaland:  
+but all lowercase, kind of tight together.
 
 [03:06:36] Art Bell:  
-Okay, then it would be J H at pair P E A R Inc. Inc. All lowercase dot com.
+Okay, then it would be J H at PEAR, P E A R, Inc., I N C, all lowercase.
+
+[03:06:44] John E. Haaland:  
+Right.
+
+[03:06:44] Art Bell:  
+Dot com.
 
 [03:06:45] John E. Haaland:  
 Yeah, and All one word. Not there's no space between PEAR and Inc.
 
 [03:06:48] Art Bell:  
-I've got you.
-
-[03:06:51] Art Bell:  
-There are many people out there without computers. Is there a way they can reach you?
+I've got you. There are many people out there without computers. Is there a way they can reach you?
 
 [03:06:57] John E. Haaland:  
 Yes, we've got our fax line.

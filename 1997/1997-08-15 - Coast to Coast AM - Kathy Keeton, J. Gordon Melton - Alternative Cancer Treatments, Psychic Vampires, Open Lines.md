@@ -806,10 +806,10 @@ Ether and a million other things that people are talking about.
 Well, as soon as I get what I want with hydrazine, I'll concentrate on the rest. But in the meantime, I want the one that costs 3 bucks a week. Out there. That has got a 65% cure rate, and has been the subject of 76 tests already. All of them successful.
 
 [00:33:34] Art Bell:  
-A 65% cure
+A 65% cure rate?
 
 [00:33:37] Kathy Keeton:  
-Rate against all kinds of cancer.
+Yes. Against all kinds of cancer.
 
 [00:33:40] Art Bell:  
 That's absolutely astounding.
@@ -1043,7 +1043,7 @@ Hi, Mark.
 The oxygen therapy.
 
 [00:39:29] Kathy Keeton:  
-Oxygen therapy, you mean?
+Ozone therapy, you mean?
 
 [00:39:30] Caller 9 (Mark):  
 Kathy, this is. I'm a little bit nervous. Let me tell you something about this. Hydrogen peroxide, medical miracle, by William Campbell Douglass, M.D. I've been drinking food-grade hydrogen peroxide, 35%. It is rocket fuel too.
@@ -3439,15 +3439,21 @@ Just don't know. But I will ask the next vampire I get.
 All right. Thank you, Mister Bell.
 
 [02:35:15] Art Bell:  
-Thank you, and safe vampirism to you if that is the road you decide to travel. East of the Rockies. You're on the air.
+Thank you, and safe vampirism to you if that is the road you decide to travel. East of the Rockies. You're on the air. Hi.
 
 [02:35:24] Caller 29:  
-Hi. Yes. Calling from New Orleans.
+Art?
+
+[02:35:24] Art Bell:  
+Yes.
+
+[02:35:25] Caller 29:  
+Calling from New Orleans.
 
 [02:35:26] Art Bell:  
-Ah.
+Ah. New Orleans.
 
-[02:35:27] Caller 29:  
+[02:35:28] Caller 29:  
 Quite often the hunters are also the hunted.
 
 [02:35:31] Art Bell:  
@@ -4603,10 +4609,10 @@ Well, how could I possibly run into so many tonight?
 Again, like I said earlier, most of them are delusional wannabes.
 
 [03:07:41] Art Bell:  
-Delusional wannabes
+Delusional wannabes.
 
 [03:07:42] Caller 37:  
-Went and bought the fangs. Went and did everything they could to look and sound and be a vampire. Most people.
+Most of them went and bought the fangs. Went and did everything they could to look and sound and be a vampire. Most people.
 
 [03:07:52] Art Bell:  
 All right, tell me something then, and everybody else that separates you from the wannabes that you've heard.

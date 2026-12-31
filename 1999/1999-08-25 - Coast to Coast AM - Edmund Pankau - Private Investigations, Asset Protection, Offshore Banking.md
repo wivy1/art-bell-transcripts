@@ -2443,13 +2443,13 @@ Correct.
 But Ed, I tell you, Gary North said actually, the guarantee is to the bank, not to the customer.
 
 [02:34:18] Edmund Pankau:  
-Correct.
+That's correct.
 
 [02:34:19] Art Bell:  
-That is correct?
+That is correct? So-
 
 [02:34:22] Edmund Pankau:  
-So, you know, there back in the 1980s when we had our last S&L and banking crisis, and I did many of those investigations. There were a lot of people that had their money tied up, or people that had more than $100,000 in banks, and they lost it.
+And, you know, there back in the 1980s when we had our last S&L and banking crisis, and I did many of those investigations. There were a lot of people that had their money tied up, or people that had more than $100,000 in banks, and they lost it.
 
 [02:34:39] Art Bell:  
 They lost it. And if there was a really serious problem, there is no guarantee directly down to the consumer. It's to the bank.

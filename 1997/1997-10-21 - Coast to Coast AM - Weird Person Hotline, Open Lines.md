@@ -1870,7 +1870,7 @@ People always ask me that, but not really. I was double jointed when I was a chi
 Well, not a lot of people are double jointed.
 
 [01:38:24] Caller 16:  
-But I could do weird things like wrap my legs and arms and into like a pretzel, and I would walk around on my knees, and then I would like stick my stomach out to like about almost a foot, and then suck it in and scare my mom to death.
+But I could do weird things like wrap my legs and arms and into like a pretzel, and I would walk around on my knees, and then I would like stick my stomach out to like about almost a foot, and then suck it in and scare my ma to death.
 
 [01:38:40] Art Bell:  
 Really?
@@ -1879,7 +1879,7 @@ Really?
 Yes, just terribly weird. I would swallow stones.
 
 [01:38:44] Art Bell:  
-Swallow you? You ate rocks?
+Swallow- you ate rocks?
 
 [01:38:46] Caller 16:  
 Yeah.
@@ -2122,13 +2122,19 @@ Well, a lot of them give me a double take.
 Well, you know what? You know, if you were to do that to me, I might regard that as a threat. In other words, like you're asking me, you know, how does it feel to be alive on the planet? In a way to suggest how would it feel not to be alive?
 
 [01:47:51] Caller 17:  
-Yeah. Well, some of them would rather they would say, "Well, I'd rather talk that to a psychiatrist than saying it out to you." Some of them give me a double take, as I said. Some of them want to talk about the actual miracle of life here, and then we'll get into talking about life and the different nuances. And I'll
+Yeah. Well, some of them would rather they would say, "Well, I'd rather talk that to a psychiatrist than saying it out to you." Some of them give me a double take, as I said. Some of them want to talk about the actual miracle of life here, and then we'll get into talking about life and the different nuances. And I'll share-
 
 [01:48:12] Art Bell:  
 Well, it definitely has its ups and downs. I mean, there's a lot of ways of looking at it. Life sometimes is wonderful, and sometimes it's a total bummer.
 
 [01:48:22] Caller 17:  
-Yeah, I like to share my personal philosophies, so I'll even put out ideas that you know, passing people by in the street is a totally unnatural thing. I mean, we all tolerate it, but I like to share that idea with people and see what they think about it. Now, I'll go do this in malls, in parks, in bookstores,
+Yeah, I like to share my personal philosophies, so I'll even put out ideas that you know, passing people by in the street
+
+[01:48:31] Art Bell:  
+Mm.
+
+[01:48:31] Caller 17:  
+is a totally unnatural thing. I mean, we all tolerate it, but I like to share that idea with people and see what they think about it. Now, I'll go do this in malls, in parks, in bookstores,
 
 [01:48:45] Art Bell:  
 Really,
@@ -2389,7 +2395,13 @@ Okay, it's me from Alabama.
 Okay. I'd like to talk about something about me being weird. Plus, I'd like to end it with talking about these scientists inventing the or having these clones on these torsos.
 
 [01:56:05] Art Bell:  
-Oh yes, well, two separate subjects, or maybe not. How are you weird?
+Oh yes, well-
+
+[01:56:06] Caller 19:  
+Oh-
+
+[01:56:06] Art Bell:  
+Two separate subjects, or maybe not. How are you weird?
 
 [01:56:09] Caller 19:  
 Okay, I walk around with money in my shoes. I've got four type shoes, and the rest of my shoes are sandals and high heels.
@@ -3169,7 +3181,7 @@ All right, Art.
 That's cool. Thank you very much. Sure, of course, I would interview somebody like that, or a pair of somebody's like that. But I fear for their safety, particularly in view of the fact that there has been no follow-up. First-time caller line, no, actually weird line. You're on the air. Hello.
 
 [02:19:39] Caller 24:  
-Well, hello, Art. Let me turn off the radio.
+Oh, hello, Art. Let me turn off the radio.
 
 [02:19:40] Art Bell:  
 Yes, oh yes, please.
@@ -3178,7 +3190,7 @@ Yes, oh yes, please.
 Thank you.
 
 [02:19:42] Art Bell:  
-Do that.
+Do that. Mm-hmm.
 
 [02:19:42] Caller 24:  
 Been enjoying it, and I'm so glad you're back. I missed you a lot.

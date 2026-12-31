@@ -1253,7 +1253,13 @@ All right. What about it, Michael? Monsters from the id?
 [01:44:10] Michael Lindemann:  
 Well, I didn't interpret him as saying only monsters from the id. I think that's one possibility. Basically, if we look at all the data, I think there are three broad possibilities.
 
-First of all, we have an absolutely extraordinary degree of human delusion, delusion in people who test normal, who test intelligent, who test non-pathological. Yes, that's one possibility.
+First of all, we have an absolutely extraordinary degree of human delusion, delusion in people who test normal, who test intelligent, who test non-pathological.
+
+[01:44:28] Art Bell:  
+Yes.
+
+[01:44:28] Michael Lindemann:  
+That's one possibility.
 
 Possibility number two: some governmental or quasi-governmental entity is in possession of an extraordinary array of absolutely bizarre technologies, and they're using them with a vengeance all over the place with no visible agenda. But that's the second possibility.
 

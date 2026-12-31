@@ -1556,10 +1556,16 @@ Not at all. In 1998, I had a book. I don't think it's out in the U.S. unfortunat
 Maybe so, professor. But let's look at this. We've got what a five or six billion human beings on the planet now.
 
 [01:49:16] Kevin Warwick:  
-Yeah. Yeah.
+Yep. Yep.
 
 [01:49:17] Art Bell:  
-Isn't it entirely possible? I mean, we are human, so we're not likely to say, except the very lowest of us or the highest of us, depending on how you look at this, that there need to be less humans and something has to be done,
+Isn't it entirely possible? I mean, we are human, so
+
+[01:49:22] Kevin Warwick:  
+Yep.
+
+[01:49:22] Art Bell:  
+We're not likely to say, except the very lowest of us or the highest of us, depending on how you look at this, that there need to be less humans and something has to be done,
 
 [01:49:30] Kevin Warwick:  
 Yeah,
@@ -2414,7 +2420,7 @@ Yeah, it's scheduled August in the UK, so hopefully the US then or just after or
 Well, don't push. Don't let your publisher push you too far to do too much.
 
 [02:41:52] Kevin Warwick:  
-No,
+No, they-
 
 [02:41:52] Art Bell:  
 They can do that. You know, come on, let's get this 9-volt battery on there.

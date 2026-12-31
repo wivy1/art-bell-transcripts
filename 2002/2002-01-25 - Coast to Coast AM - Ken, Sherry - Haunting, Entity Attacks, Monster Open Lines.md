@@ -701,7 +701,7 @@ So, what do you know about that house?
 That's the thing. We've been having a little problem trying to find. Yeah, I need to get a hold of historical society to get the original back stuff of what's going on.
 
 [00:37:57] Art Bell:  
-Right.
+All right.
 
 [00:37:57] Ken:  
 But I did find out that there was a family that lived in the house 20 years earlier. That in the middle of the night left and never came back. Left everything behind: food, clothes, toys, everything, furniture.
@@ -1771,16 +1771,16 @@ I'm not really sure, but from you know, becoming
 Something's going to come full circle for you.
 
 [01:32:08] Caller 3:  
-Full,
+Full?
 
 [01:32:09] Art Bell:  
-Full circle.
+Full circle. Mm-hmm.
 
 [01:32:10] Caller 3:  
 Yeah.
 
 [01:32:12] Art Bell:  
-I appreciate the story, sir. Thank you. I don't know what to tell you. That's one you can put down to a young child's imagination. Trouble is, he's had these dreams as he's grown up. Sounds precognitive to me. Don't mean to worry you, sir. West of the Rockies, you're on the air. Hello.
+I appreciate the story, sir. Thank you. Yeah, I don't know what to tell you. That's one you can put down to a young child's imagination. Trouble is, he's had these dreams as he's grown up. Sounds precognitive to me. Don't mean to worry you, sir. West of the Rockies, you're on the air. Hello.
 
 [01:32:34] Caller 4 (Dan):  
 Hi.
@@ -2098,16 +2098,16 @@ Yeah.
 Believe me, a witch would know. Well, that's an amazing story. You're not employed there any longer.
 
 [01:42:56] Caller 6 (Cat):  
-No, I'm not employed employed there any longer. Gotten long in the tooth and retired myself.
+No, I'm not employed there any longer. Gotten long in the tooth and retired myself.
 
 [01:43:04] Art Bell:  
 I see, but that's one to remember, huh?
 
 [01:43:08] Caller 6 (Cat):  
-It's one that I put in a basket that I have labeled. I haven't got the wildest idea what it's all about.
+It's one that I put in the basket that I have labeled "I haven't got the wildest idea what it's all about."
 
 [01:43:15] Art Bell:  
-Do you often tell people about this?
+Mm-hmm. Do you often tell people about this?
 
 [01:43:18] Caller 6 (Cat):  
 No.

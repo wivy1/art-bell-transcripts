@@ -43,7 +43,13 @@ Okay. So, what in the world got you into chasing ghosts?
 Well, you know, Art, that goes back almost 30 years ago to the day, August 7, 1985. One of my brothers was killed in a tragic automobile accident in Chicago, where I grew up. And very much in the beginning, my interest in the paranormal pulled me into this world. Was a spiritual journey. I was looking for an answer. I was looking for reassurance, the existence of a spirit world. You know, we were of course surrounded. My family was surrounded by friends and family that reassured us, you know, just continue to go to church and pray and know that you will be reunited with Billy someday. And that wasn't enough for me. I wanted an experience. I wanted something that would demonstrate to me the existence of a spirit world and afterlife, and would reassure me that I might be reunited not only with Billy but my other loved ones at some point. So, when I got into this 30 years ago, it was very much a spiritual journey.
 
 [00:10:08] Art Bell:  
-Hey, Patrick, I'm in it for the same exact reasons. You know, I'm yeah. I'm 70 years old, right? Well, I guess you didn't know that. I am. I'm 70. So, you know, I can hear the footsteps, and I want to know if there is something else or if you know it's just wink out time. I can't think of any bigger question for all of mankind. Can you?
+Hey, Patrick, I'm in it for the same exact reasons. You know, I'm sev-
+
+[00:10:14] Patrick Burns:  
+Yeah.
+
+[00:10:14] Art Bell:  
+I'm 70 years old, right? Well, I guess you didn't know that. I am. I'm 70. So, you know, I can hear the footsteps, and I want to know if there is something else or if you know it's just wink out time. I can't think of any bigger question for all of mankind. Can you?
 
 [00:10:35] Patrick Burns:  
 I can't. It's the and it is indeed the oldest question, you know, of mankind. What happens after we pass on? So that was my initial brush with it was a spiritual journey. And as I tell people today, I said, you know, my goal, my gears have shifted a little bit, and now I've demonstrated to myself, I think, the existence of a spirit world. I've convinced myself, and now I try to convince others. I try to document this activity using scientific methods, or as scientific as we can be, because as I'm sure you know, we run into a problem here based on a the foundation, the cornerstone of science is the scientific method. And according to mainstream science, if you're going to present something scientifically for review, you'd better be able to repeat your results under controlled observations. And there's paranormal activity doesn't perform on command. It doesn't repeat under the stringent and strict demands and guidelines that science demands. So we're kind of left in limbo here. It's a catch-22.
@@ -1194,7 +1200,13 @@ It's really funny, as you know, one person will hear one thing, and then some so
 That's right.
 
 [01:20:13] Patrick Burns:  
-And I was actually in a room of skeptics on a panel at DragonCon convention in Atlanta several years ago, and people were going back and forth. I was full of a room of skeptics, and nobody could agree upon what my EVPs were saying. I hear this, I hear that, I hear that. Okay, and I said, aha! But you all agree that it sounds like a human voice, and everybody sort of looked around the room at one another and had to nod.
+And I was actually in a room of skeptics on a panel at DragonCon convention in Atlanta several years ago, and people were going back and forth. I was full of a room of skeptics, and nobody could agree upon what my EVPs were saying. I hear this, I hear that, I hear that. Okay, and I said, aha! But you all agree that it sounds like a human voice.
+
+[01:20:34] Art Bell:  
+Mm-hmm.
+
+[01:20:34] Patrick Burns:  
+And everybody sort of looked around the room at one another and had to nod.
 
 [01:20:38] Art Bell:  
 That's right.
@@ -1635,13 +1647,19 @@ It's clipped off. I had to, increase the volume on it a little bit, and raising 
 Yeah.
 
 [01:42:47] Patrick Burns:  
-So it's mixed in amongst the you know all the background noise. When I heard it at its original amplitude before I applied amplification to it, it sounded more like camera very can very quickly though camera like that camera. But I agree with you. I think this is "Go away, Chuck."
+So it's mixed in amongst the you know all the background noise. When I heard it at its original amplitude before I applied amplification to it, it sounded more like camera very can very quickly though camera like that camera. But I agree with you. I think it says "Go away, Chuck."
 
 [01:43:08] Art Bell:  
 Yeah, I don't even think that's a close call. We'll see what the audience thinks.
 
 [01:43:12] Patrick Burns:  
-Yeah, we'll see what they think. Like I said, I this is the thing you know about EVP is sometimes people will point out something and say I hear this and you go back and listen and you totally hear something completely different.
+Yeah. Yeah, we'll see what they think.
+
+[01:43:14] Art Bell:  
+All right.
+
+[01:43:14] Patrick Burns:  
+Like I said, I- this is the thing you know about EVP is sometimes people will point out something and say I hear this and you go back and listen and you totally hear something completely different.
 
 [01:43:24] Art Bell:  
 Okay.

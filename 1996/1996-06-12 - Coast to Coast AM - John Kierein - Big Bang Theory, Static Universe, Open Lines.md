@@ -535,10 +535,10 @@ I think that might be right, John.
 It's possible. Maybe they were picking up some, using that to capture some of these energetic electrons that are getting heavier and heavier as they are, and tapping some of that energy that stored in them. That would be a fun thing to think about if you want to talk about speculation.
 
 [01:01:29] Art Bell:  
-Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies, you're on the air with John Kierein.
+Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies, you're on the air with John Kierein. Hi.
 
 [01:01:36] Caller 5 (Kurt):  
-Hi. Yeah. Hi. This is Kurt calling from Edina, Minnesota.
+Yeah. Hi. This is Kurt calling from Edina, Minnesota.
 
 [01:01:39] Art Bell:  
 Yes, Kurt.
@@ -1409,7 +1409,7 @@ Hello, Art.
 Turn your radio off, please.
 
 [02:06:42] Caller 22 (Bill):  
-Off.
+It's off.
 
 [02:06:42] Art Bell:  
 Thank you.
@@ -2468,7 +2468,19 @@ I don't know if that would help you out because you know, do you remember that?
 I remember such experiments and experiments with the manufacture of crystals and other things. Yes.
 
 [02:48:21] Caller 35 (Ron):  
-Yeah, they said that they were going to pour these two ingredients together, and it was going to be as like hard as steel, but like aluminum. And I was wondering if that would help you out. Any you know, far back
+Yeah, they said that they were going to pour these two ingredients together.
+
+[02:48:25] Art Bell:  
+Mm-hmm.
+
+[02:48:25] Caller 35 (Ron):  
+And it was going to be as, like, hard as steel, but like aluminum.
+
+[02:48:34] Art Bell:  
+Mm-hmm.
+
+[02:48:34] Caller 35 (Ron):  
+And I was wondering if that would help you out any, you know, far back-
 
 [02:48:38] Art Bell:  
 Doesn't help me out. I don't. I don't know whether this material is that or what this is. We have a full scientific report on the materials, and I would suggest you take a look.
@@ -2477,10 +2489,10 @@ Doesn't help me out. I don't. I don't know whether this material is that or what
 Yeah.
 
 [02:48:49] Art Bell:  
-Okay. Yeah,
+Okay?
 
 [02:48:49] Caller 35 (Ron):  
-I just thought I'd call you and let you know, just because I heard you saying that you know maybe some help or someone you know from somebody.
+Yeah, I just thought I'd call you and let you know, just because I heard you saying that you know maybe some help or someone you know from somebody.
 
 [02:48:56] Art Bell:  
 All right, sir. Thank you. Well, what we want is interpretation. We have results. What we need now is interpretation. With all of the people that we have talked to, for example, we have not found anybody that can account for the purity of the spike, with regard to the aluminum parts, the hardness of the aluminum parts, the mixture of the bismuth magnesium. Nobody knows of anything like that that has been concocted, and so we need some help with the interpretation of the results. In other words, what have we got on our hands? What would be the use of this? There are some very intriguing possibilities with regard to bismuth. Very, very intriguing. So it's all up there on the web page, which is `www.artbell.com`. Write it down if you can't get through now. Keep a tryin'. `www.artbell.com`. The pure science, the real work is up there to be examined. East of the Rockies, you're on the air.

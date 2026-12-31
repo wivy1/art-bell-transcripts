@@ -947,8 +947,8 @@ They can call 1-800-524-8477, and they'll have- If they mention Art Bell, they c
 [01:02:24] Art Bell:  
 You're kidding! Boy, they cook that one up fast. 1-800-524-8477. If you mention my name, a recent survivor of a near-air disaster, then you get $5 off, huh?
 
-[01:02:40] Diana Fairechild:  
-Or they can go into their local bookstore, Borders and Barnes and Noble, and
+[01:02:41] Diana Fairechild:  
+Mm-hmm. Or they can go into their local bookstore, Borders and Barnes and Noble, and
 
 [01:02:47] Art Bell:  
 Pay full price.

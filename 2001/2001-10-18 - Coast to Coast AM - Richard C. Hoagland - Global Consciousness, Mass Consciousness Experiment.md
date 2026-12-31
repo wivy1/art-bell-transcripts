@@ -1779,7 +1779,13 @@ Oh, of course.
 And NASA and the Congress absolutely did their level best to destroy, to cut off at the knees, this whole idea. I was involved in a very weird way because the night that he made this announcement, I was literally standing on the floor of Yosemite Valley in Northern California. Never been there. I'd taken a friend, you know, for a vacation. CNN tracked me down in the middle of nowhere and wanted me to appear on Crossfire, opposite, you know, the counterpoint of view, to explain why the president wanted to go to Mars and what there was there to go for.
 
 [02:35:58] Art Bell:  
-Well, Richard, if they can track down their correspondents at nameless places in Afghanistan, they don't have any trouble finding Richard Hoagland.
+Well, Richard, if they can track down their correspondents at nameless places in Afghanistan-
+
+[02:36:03] Richard C. Hoagland:  
+In Afghanistan, they can find me in-
+
+[02:36:04] Art Bell:  
+They don't have any trouble finding Richard Hoagland.
 
 [02:36:06] Richard C. Hoagland:  
 Exactly, but here's an interesting thing. There are fifty zillion aerospace pundits in Washington. All right, there are all kinds of people who were on NASA payroll, former Air Force, NASA, whatever aerospace industry. Why did CNN want me to come on to represent the president's reason for wanting to go to Mars?
@@ -2052,7 +2058,7 @@ My point is this.
 Well, that was my point only in defense of what they did. Understand?
 
 [02:44:46] Richard C. Hoagland:  
-Art, fully understand. Look, what I'm saying is, if there has been a sea state change, if it is no longer business as usual, if the president and this administration, which were handpicked. Remember, you couldn't have a better team surrounding the president than the team that's there to prosecute what's going on now. Think, think about it. Think about the key players: Rumsfeld, Cheney, Powell. Think of the incredible precedents of having that team in place to handle this catastrophe and what has to happen next.
+Art, fully understand. Look, what I'm saying is, if there has been a sea state change, if it is no longer business as usual, if the president and this administration, which were handpicked. Remember, you couldn't have a better team surrounding the president than the team that's there to prosecute what's going on now. Think, think about it. Think about the key players: Rumsfeld, Cheney, Powell. Think of the incredible prescience of having that team in place to handle this catastrophe and what has to happen next.
 
 [02:45:22] Art Bell:  
 I know.

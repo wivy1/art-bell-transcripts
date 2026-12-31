@@ -296,7 +296,7 @@ About 10 miles.
 I think we were about 10 miles away. We hadn't even come near the security gate. That's way up in the you know in the ridge there.
 
 [00:36:41] Art Bell:  
-So I guess what I'm getting at is, were you in an area where you could legally be?
+So I guess what I'm getting at is, were you in an area where you could legally be, or-
 
 [00:36:45] John Lear:  
 Oh yeah, absolutely.

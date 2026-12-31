@@ -1512,7 +1512,13 @@ Thank you.
 Thanks a lot for everything. I was just wondering, are you guys going to go see the new movie Matrix? The premise of the movie is a combined nanotechnology, biological hallucination that everyone has more control over their illusion. Should be interesting, but my question is for Terence. Terence, through all your interdimensional traveling, do you have any concept of what the afterlife for you would be?
 
 [02:37:47] Terence McKenna:  
-No, we've discussed this here in the last 24 hours, and I was shown to be inadequate. I have noticed in virtual reality that sometimes the landscape builds out ahead of you if you have good processors, and you can actually watch the landscape springing into existence. I can sort of imagine the end of life is like that process in reverse. You know, just more and more is subtracted, and my ketamine experiences have convinced me that a consciousness without a body is an entertainable idea. Consciousness without a body is simply like the volume of your mind turned up until it's all there is. And then I can imagine just unfolding into thought without a spatial locus. But does that go on forever? That's a little hard to feature. Of course, nothing that we know of goes on forever. So to imagine that when you find out what lies beyond death, you found out what eternity is, maybe.
+No, we've discussed this here in the last 24 hours, and I was shown to be inadequate. I have noticed in virtual reality that sometimes the landscape builds out ahead of you if you have good processors, and you can actually watch the landscape springing into existence.
+
+[02:38:09] Caller 13 (Eric):  
+Yeah.
+
+[02:38:09] Terence McKenna:  
+I can sort of imagine the end of life is like that process in reverse. You know, just more and more is subtracted, and my ketamine experiences have convinced me that a consciousness without a body is an entertainable idea. Consciousness without a body is simply like the volume of your mind turned up until it's all there is. And then I can imagine just unfolding into thought without a spatial locus. But does that go on forever? That's a little hard to feature. Of course, nothing that we know of goes on forever. So to imagine that when you find out what lies beyond death, you found out what eternity is, maybe.
 
 [02:39:01] Caller 13 (Eric):  
 Maybe that's why we come back. Maybe that's why we maybe reincarnate. Do you believe in reincarnation?

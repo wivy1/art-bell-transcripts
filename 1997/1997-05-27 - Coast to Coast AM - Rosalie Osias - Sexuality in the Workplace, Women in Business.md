@@ -1591,13 +1591,19 @@ Well, it has for me and my colleagues. I just-
 You're very lucky then.
 
 [01:58:41] Caller 12 (Catherine):  
-No.
+No, I-
 
-[01:58:41] Art Bell:  
+[01:58:41] Rosalie Osias:  
 What kind of business, by the way, are you in?
 
 [01:58:43] Caller 12 (Catherine):  
-Advertising and public relations. And I mean, you know, more power to you if you want to advertise yourself that way. But I'm telling you, you would be laughed out of this particular community. It wouldn't work here. So that's what I'm trying to figure out. Is this like-
+Advertising and public relations.
+
+[01:58:45] Art Bell:  
+Oof.
+
+[01:58:46] Caller 12 (Catherine):  
+And I mean, you know, more power to you if you want to advertise yourself that way. But I'm telling you, you would be laughed out of this particular community. It wouldn't work here. So that's what I'm trying to figure out. Is this like-
 
 [01:58:57] Art Bell:  
 Oh, advertising though is the very heart of the good old boy world, isn't it, Rosalie?
@@ -2014,7 +2020,7 @@ That's just not true.
 Okay.
 
 [02:16:28] Art Bell:  
-All right.
+All right. Well-
 
 [02:16:28] Caller 13 (Cindy):  
 This isn't true. You can go get small business loans.
@@ -2023,10 +2029,16 @@ This isn't true. You can go get small business loans.
 Can you?
 
 [02:16:32] Caller 13 (Cindy):  
-You can get loans for more minorities. Women are minorities. Get a minority loan.
+You can get loans for-
 
-[02:16:38] Rosalie Osias:  
-Look what you just said. Women are minorities.
+[02:16:34] Rosalie Osias:  
+Small business loans?
+
+[02:16:34] Caller 13 (Cindy):  
+Minorities. Women are minorities. Get a minority loan.
+
+[02:16:37] Rosalie Osias:  
+See? Look what you just said. Women are minorities.
 
 [02:16:41] Caller 13 (Cindy):  
 Yes, they are.
@@ -2749,7 +2761,13 @@ Thank you.
 You know what you want. You've gone. You've gotten it. However, it seems a little unfair to women who don't have that sexuality for you to go out and flaunt it, and-
 
 [02:50:19] Art Bell:  
-Well, no, look, sir, we are out of time, and nobody ever said life is fair. That's true. Life is not fair. It's just what it is, you know. It's like getting a hand of cards dealt to you. Well, Rosalie, you have gone all the way.
+Well, no, look, sir, we are out of time, and nobody ever said life is fair. Life-
+
+[02:50:24] Rosalie Osias:  
+That's true.
+
+[02:50:25] Art Bell:  
+Life is not fair. It's just what it is, you know. It's like getting a hand of cards dealt to you. Well, Rosalie, you have gone all the way.
 
 [02:50:35] Rosalie Osias:  
 Yes.

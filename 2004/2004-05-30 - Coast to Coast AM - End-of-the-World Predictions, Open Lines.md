@@ -2473,7 +2473,19 @@ Well, when you happen to have direct communications with the Lord, you know a fe
 So you're telling me, God, your God has told you this personally? Is that right? You and Edna?
 
 [01:53:39] Caller 31 (J.C. Webster III):  
-Your God, my God, the God of the universe. Yes, He has excited in me. I'm God's general in the war against pornography, which is what I want to touch upon tonight.
+Your God, my God, the God of the universe. Yes.
+
+[01:53:44] Art Bell:  
+Communicates-
+
+[01:53:44] Caller 31 (J.C. Webster III):  
+He has confided in me. I'm God's general-
+
+[01:53:46] Art Bell:  
+Communic-
+
+[01:53:47] Caller 31 (J.C. Webster III):  
+In the war against pornography, which is what I want to touch upon tonight.
 
 [01:53:50] Art Bell:  
 The man, by the way, it calls himself J.C. You didn't even give your name.
