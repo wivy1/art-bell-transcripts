@@ -104,7 +104,7 @@ The only thing I can add is to identify that voice is not being your own subcons
 Well, he basically said, you know it when you hear it.
 
 [00:26:16] Caller 2 (Dan):  
-Yeah, and I've heard it.
+Yeah, and I've heard it. And it saved-
 
 [00:26:17] Art Bell:  
 You can't argue with that. I mean, you can't argue with any of it. It's what
@@ -589,7 +589,7 @@ Right. Take care. Yes, the world is definitely going crazy. It's full of all kin
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:06] Art Bell:  
-Running in the night, with the night, playing in the shadows-that's what we do here. Coming up in a moment, Nick Cook. Listen to this now. He's an award-winning defense and aerospace journalist who, for the past 15 years, has been aviation editor at Sirius and aerospace consultant of the world-renowned trade publication Jane's Defence Weekly. That's heavy-duty stuff. Nick is a regular contributor to the Financial Times, has written for numerous newspapers in the United Kingdom, which, by the way, is where he is for this interview, all the way to England. His analysis was sought by UK, US and other world news media during the ’91 Gulf War and the ’99 Kosovo conflict. In his 18-year career, he has visited the world's leading defense establishments, has gained access to numerous top secret military facilities and bases in the US and former Soviet Union. In addition, his two-hour documentary for the Discovery Channel, Billion Dollar Secret, detailed for the first time the secret inner workings of America's classified weapons establishment. In a moment, Nick Cook. By the way, Nick Cook's book is The Hunt for Zero Point. We better find it pretty soon, or we're going to be in deep stuff. You know, it says in here, Nick, and welcome to the program. By the way, from Great Britain.
+Running in the night, with the night, playing in the shadows-that's what we do here. Coming up in a moment, Nick Cook. Listen to this now. He's an award-winning defense and aerospace journalist who, for the past 15 years, has been aviation editor - that's serious - and aerospace consultant of the world-renowned trade publication Jane's Defence Weekly. That's heavy-duty stuff. Nick is a regular contributor to the Financial Times, has written for numerous newspapers in the United Kingdom, which, by the way, is where he is for this interview, all the way to England. His analysis was sought by UK, US and other world news media during the ’91 Gulf War and the ’99 Kosovo conflict. In his 18-year career, he has visited the world's leading defense establishments, has gained access to numerous top secret military facilities and bases in the US and former Soviet Union. In addition, his two-hour documentary for the Discovery Channel, Billion Dollar Secret, detailed for the first time the secret inner workings of America's classified weapons establishment. In a moment, Nick Cook. By the way, Nick Cook's book is The Hunt for Zero Point. We better find it pretty soon, or we're going to be in deep stuff. You know, it says in here, Nick, and welcome to the program. By the way, from Great Britain.
 
 [00:46:45] Nick Cook:  
 Thanks, Art. Good morning. How are you?
@@ -767,9 +767,6 @@ Well, there are of course all kinds of predictions, scientific predictions on ho
 [01:04:00] Art Bell:  
 Okay, hold that thought. We'll come right back to this when we get back. We're at the bottom of the hour. Nick Cook is my guest from Jane's Defence Weekly. This is a very, very well-respected journal in the UK, actually worldwide. And we've got him for the remainder of the program tonight. It's going to be a very interesting program. So, as the old saying goes, try not to touch that dial. This is Coast to Coast AM in the nighttime.
 
-[01:05:10] Unknown Speaker 1:  
-Too hard to hide, you've got to tend that love and take
-
 [01:05:56] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
@@ -780,7 +777,7 @@ Hey, you know that's the way it happens in science. They're looking for one thin
 Well, of course, I mean there are various predictions about how much fossil fuel energy we have left. You know, I've read estimates that you know we're going to start running out of oil in 50 years, but maybe that might extend out to 250 years. I think the essential point is, is that we are now becoming much more aware of the need to dispense with the fossil fuel economy, certainly from an environmental standpoint. And what is interesting is that, to my mind, there have been various people who step forward saying that they have developed zero-point energy devices. I've been speaking to a number of them over the past few years, and I am satisfied that there are people who are extracting energy from the vacuum. Now, these the levels of energy at the moment that people are getting out using these pieces of technology are small to negligible, but the fact is they are managing to extract energy from the zero-point field, and in time I have no doubt that increasingly usable amounts of energy will be extracted by these pieces of technology and put to use. I mean, one can imagine we haven't really spoken about what zero-point energy is yet, and perhaps we ought to do that.
 
 [01:09:22] Art Bell:  
-And it's related to gravity. And we won one second. There's one other thing I want to ask you about. There was a scientist. I read the story last night in Great Britain. There's big row about it and big headlines. He was speaking up about this past summer in France, and you know the trouble they had with the weather in Europe, and he was making a statement, perhaps critical of the Bush administration, perhaps critical of the world, and talking about environmental disaster at a level that exceeds the danger presented currently by terrorism. This environmental disaster that he thinks was man's hand, and I guess the government at Downing told him to shut his mouth.
+And it's related to gravity. And we will in one second. There's one other thing I want to ask you about. There was a scientist. I read the story last night in Great Britain. There's big row about it and big headlines. He was speaking up about this past summer in France, and you know the trouble they had with the weather in Europe, and he was making a statement, perhaps critical of the Bush administration, perhaps critical of the world, and talking about environmental disaster at a level that exceeds the danger presented currently by terrorism. This environmental disaster that he thinks was man's hand, and I guess the government at Downing told him to shut his mouth.
 
 [01:10:11] Nick Cook:  
 Yeah, this was an interesting story. It surfaced a few weeks ago. In essence, the government, the British government's chief scientific adviser, had stepped up and said exactly that: that in his view, the threat from fossil fuels to the environment was at least as bad, if not exceeded, the threat of global terrorism. Now, of course, that was a message that the government here did not want to see reflected, particularly by one who was aligned to the government in such a way. I mean, you know, the chief scientific advisor is the guy who gives the government and the prime minister serious scientific advice, and for him to be saying this, this was you know something that undermined the strength of the British-American special relationship. So yeah, he was effectively gagged.
@@ -807,7 +804,13 @@ Absolutely, and we are getting glimpses of that potential already. In my experie
 Give me some examples. What have you seen?
 
 [01:15:15] Nick Cook:  
-Well, there is an individual who doesn't want to step out of the limelight quite yet, but who is in America and who has developed a device which, to my satisfaction, is producing small but usable amounts of energy from.
+Well, there is an individual who doesn't want to step out of the limelight quite yet,
+
+[01:15:21] Art Bell:  
+Hmm.
+
+[01:15:21] Nick Cook:  
+But who is in America and who has developed a device which, to my satisfaction, is producing small but usable amounts of energy from the vacuum.
 
 [01:15:31] Art Bell:  
 Tell me everything you know about the device. I mean, did you how did you get to see it? Did you get a demonstration? Did you get to examine the device? Tell me what you know.
@@ -1394,10 +1397,10 @@ Maybe you'd like to comment on it. People hear a jet over them, a jet noise or s
 Well, although I cannot, you know, searching in my kind of experience of things that people have told me about in the military and outside the military, but about what's happening inside the classified environment, I cannot find a ready explanation for what people are hearing and not seeing there. But it is known, and I have interviewed a number of people on the edges of the black world in the military, who readily admit that the latest thrust of their experimentation and development in stealth terms is to having mastered the electromagnetic spectrum to a large degree. In other words, getting aircraft to be invisible on radar screens and having mastered to a degree the heat spectrum, getting aircraft to be invisible on infrared screens, what you and thermal screens, what you want to be doing next is making an aircraft invisible in the visible spectrum. In other words, making them almost impossible to see to the human eye. And we do know that certain experiments have been going on in that direction, using electrochromatic panels, for example, on an aircraft that can mimic the background of the plane. So if you look up at the sky, you would see an air - well, you would not see the aircraft hopefully, but because it would be covered with these photochromatic panels,
 
 [02:42:26] Art Bell:  
-Which would be mimicking the background
+Which would be mimicking the background.
 
-[02:42:28] Nick Cook:  
-Sky.
+[02:42:26] Nick Cook:  
+Which would mimic the background sky.
 
 [02:42:28] Art Bell:  
 Exactly. So you essentially would see nothing. That would be the final key to real invisibility. Gee, you've got radar invisibility. They've learned all about that. So why not make it fully invisible? Then you have a craft attacking you that you can only hear. And I've heard they're working on that part of it too.
@@ -1514,7 +1517,7 @@ Will do. Love to.
 Take care, Nick.
 
 [02:50:54] Nick Cook:  
-You too.
+You too. Cheers.
 
 [02:50:54] Art Bell:  
-There, there. Cheers, indeed. That's Nick all the way in London, Nick Cook, and what a guy! Imagine that. How'd you like to be a reporter in his position? You know, ushered into some of the really cool rooms at Boeing, but always seeing that next locked door and wondering yourself, "Wonder what's behind that one." Well, what we're up to. Listen, it's been a wonderful weekend. I'll see you back next weekend with whatever it is we come up with. In the meantime, here's Crystal Gayle. The right words always to take us out of here from the high desert. Good night.
+There, there. Oh, cheers, indeed. That's Nick all the way in London, Nick Cook, and what a guy! Imagine that. How'd you like to be a reporter in his position? You know, ushered into some of the really cool rooms at Boeing, but always seeing that next locked door and wondering yourself, "Wonder what's behind that one." Well, what we're up to. Listen, it's been a wonderful weekend. I'll see you back next weekend with whatever it is we come up with. In the meantime, here's Crystal Gayle. The right words always to take us out of here from the high desert. Good night.
