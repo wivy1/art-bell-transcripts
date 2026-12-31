@@ -978,7 +978,7 @@ The splotches are remnants of the time when the universe was extremely small, an
 So this verifies that the energy that would be expected of a Big Bang, or the remnant energy of a Big Bang, and the details associated with it all are there, saying yes, there was a Big Bang.
 
 [01:15:10] Charles Seife:  
-Yes, to great, great accuracy. It's stunning, actually. To I mean, I have a mathematical background, and when I look at a graph of what is predicted by these Big Bang models, I look at the data, and the match is beautiful. It is really a very nice, clear indication that they're onto something. Even if they're wrong on some level, maybe there wasn't a Big Bang, but whatever happened has to look very much like a Big Bang.
+Yes, to great, great accuracy. It's stunning, actually, to - I mean, I have a mathematical background, and when I look at a graph of what is predicted by these Big Bang models, I look at the data, and the match is beautiful. It is really a very nice, clear indication that they're onto something. Even if they're wrong on some level, maybe there wasn't a Big Bang, but whatever happened has to look very much like a Big Bang.
 
 [01:15:40] Art Bell:  
 Let me try and see if I'm grasping this. Prior to the Big Bang, there was nothing but dark energy.
