@@ -613,10 +613,28 @@ Very naughty.
 Naughty men and women. And then I know people who are not naughty at all, but lapse in one thing, and they do undergo possession.
 
 [01:12:43] Art Bell:  
-Knowing the nature of humans, if somebody has made in effect a pact with the devil, yes, yes, is it not more likely that those cases of possession would more frequently than not be the rich, the powerful, those who have attained great material success or wealth?
+Knowing the nature of humans,
+
+[01:12:46] Malachi Martin:  
+Yes.
+
+[01:12:46] Art Bell:  
+If somebody has made in effect a pact with the devil,
+
+[01:12:49] Malachi Martin:  
+Yes, yes.
+
+[01:12:51] Art Bell:  
+Is it not more likely that those cases of possession would more frequently than not be the rich, the powerful, those who have attained great material success or wealth?
 
 [01:13:04] Malachi Martin:  
-You would think so, Art, but de facto, no, no. Poor people, people with very little social resonance, people occupying very obscure positions in the social ladder. Everybody is susceptible to some ambition, something they want, either for revenge or for self-satisfaction or for self-advancement. Yes, and everybody is liable.
+You would think so, Art, but de facto, no, no. Poor people, people with very little social resonance, people occupying very obscure positions in the social ladder. Everybody is susceptible to some ambition, something they want, either for revenge or for self-satisfaction or for self-advancement.
+
+[01:13:28] Art Bell:  
+Yes.
+
+[01:13:28] Malachi Martin:  
+And everybody is liable.
 
 [01:13:30] Art Bell:  
 So, the pact could be something as simple as the wanting or the wishing of a mate or the attention of somebody of the opposite sex, or it...
@@ -1222,10 +1240,10 @@ It was accurate.
 Yes, and I didn't follow it up. I had it's really taken me close to a year too to to be comfortable with actually saying that.
 
 [02:12:32] Malachi Martin:  
-I know, Eva. I would be wary if I were you of any freelancer in this whole matter.
+I know, Eva. I would be chary if I were you of any freelancer in this whole matter.
 
 [02:12:39] Caller 1 (Eva):  
-No, I'm not.
+No, I'm too important to me.
 
 [02:12:40] Malachi Martin:  
 It's terribly serious. You see, there's no doubt about it. A demon can have information about one without any reference to God at all, without any reference to our safety.
@@ -1783,7 +1801,13 @@ It basically imagined a second great war between heaven and hell.
 Ah.
 
 [02:43:12] Art Bell:  
-Is such a thing possible? Some second great war between heaven and hell, or is it simply yes?
+Is such a thing possible? Some second great war between heaven and hell, or is it simply-
+
+[02:43:19] Malachi Martin:  
+Yes.
+
+[02:43:20] Art Bell:  
+Yes?
 
 [02:43:21] Malachi Martin:  
 Yes, there is going to be one final clash, one final clash, and we're on our way to it, but we're not there yet. We're on our way to it.
@@ -2310,7 +2334,10 @@ Yes.
 [03:21:32] Malachi Martin:  
 Many, many who take the vow of celibacy are really eunuchs. Somebody has put a chastity belt on them and thrown away the key, and they're looking for the key, and sometimes they find it to be to be rude and lewd about it, but genuine celibacy makes you so specialized that people can confide in you,
 
-[03:21:52] Malachi Martin:  
+[03:21:53] Art Bell:  
+Yes.
+
+[03:21:53] Malachi Martin:  
 And they know you belong to them and them alone, and they know you're not going home at night to your wife, and there's nothing wrong with that, but you're not sharing anything with anybody. Your heart, your heart belongs to Christ as a celibate. If you're truly a celibate, but celibacy is a very it's a gift, by the way, and it's a rare thing. The practice of celibacy. There are a lot of celibates who take that vow, but the practice of celibacy does make a man very special because he is uniquely devoted. And by the way, I don't know if you've found this out, but the biggest psychiatrists I know, the biggest surgeons, they're practically celibate.
 
 [03:22:31] Art Bell:  
@@ -2677,7 +2704,13 @@ Merit a greater place in heaven. I can merit a greater closeness to God, and I k
 So then, to avoid it by taking your own life is to exclude yourself from His company.
 
 [03:42:38] Malachi Martin:  
-That's right. That's right. Now, I do not exclude at all, Art. I must tell you this much: I do not exclude that, for instance, if I proceed to take cyanide or something, you know, some suicidal act. I do not exclude that before I die, God can touch my heart and make me repent of it, even though I can't, I can't undo what I've done.
+That's right.
+
+[03:42:39] Art Bell:  
+Uh-huh.
+
+[03:42:39] Malachi Martin:  
+That's right. Now, I do not exclude at all, Art. I must tell you this much: I do not exclude that, for instance, if I proceed to take cyanide or something, you know, some suicidal act. I do not exclude that before I die, God can touch my heart and make me repent of it, even though I can't, I can't undo what I've done.
 
 [03:43:02] Art Bell:  
 In other words, redemption always possible even at the last second?
@@ -3045,10 +3078,13 @@ Yes, I'm calling from Honolulu, Hawaii.
 [03:58:07] Art Bell:  
 Yes, sir.
 
+[03:58:08] Malachi Martin:  
+Yes, sir.
+
 [03:58:08] Caller 11 (Father Seraphim):  
 My name is Father Seraphim. I'm a member of the Russian Orthodox Church, and-
 
-[03:58:12] Art Bell:  
+[03:58:12] Malachi Martin:  
 Yes, sir.
 
 [03:58:14] Caller 11 (Father Seraphim):  
@@ -3091,7 +3127,13 @@ Father Seraphim. Father Seraphim, I wish I had better news for you in this matte
 Uh-huh.
 
 [03:59:18] Malachi Martin:  
-Both Bartholomew and Alexy of Moscow, but talking about Bartholomew as the head of the Constantinople Church, have both stressed that at the present moment there is no, there's nothing in sight, there's no union in sight, for the simple reason that basic questions are so outstanding that unless there was a miracle overnight, we have no solution to the problem of jurisdiction. There is great goodwill. There is no doubt about that. And I expect, Father Seraphim, that within a few years we will have general permission to communicate each other.
+Both Bartholomew and Alexy of Moscow, but talking about Bartholomew as the head of the Constantinople
+
+[03:59:23] Caller 11 (Father Seraphim):  
+Yeah.
+
+[03:59:24] Malachi Martin:  
+Church, have both stressed that at the present moment there is no, there's nothing in sight, there's no union in sight, for the simple reason that basic questions are so outstanding that unless there was a miracle overnight, we have no solution to the problem of jurisdiction. There is great goodwill. There is no doubt about that. And I expect, Father Seraphim, that within a few years we will have general permission to communicate each other.
 
 [03:59:58] Caller 11 (Father Seraphim):  
 Uh-huh.

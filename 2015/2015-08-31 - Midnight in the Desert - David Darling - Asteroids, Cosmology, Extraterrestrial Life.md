@@ -127,10 +127,16 @@ Five years out. Five years out.
 Yeah. Let's assume that we, for some strange reason, we'd missed it, and it was five years out. It would be, in fact, and if we're talking about something that's several miles across, it would, in fact, be extremely difficult to do anything about it. You know, probably the only thing you could do would be to try to break it up, but that could cause more problems than the original event itself, because all of those pieces of shrapnel, as it were, would still be on a collision course with the Earth. So you'd just be hit by many moderate-sized pieces rather than one big piece, which would probably cause as much damage anyway and be unpredictable. And there would be no certainty that you could actually blow up something that big with, say, nuclear weapons. It may not actually break the thing up.
 
 [00:20:15] Art Bell:  
-Of course, you'd call Bruce Willis right away. You get on to Bruce and hope that he could pull something out of the bag, you know, and he probably could, you know.
+Of course, you'd call Bruce Willis right away.
 
-[00:20:26] David Darling:  
-But in all seriousness, apart from blowing up the thing, which is an unlikely scenario, the only other way you can stop an asteroid is to deflect it. You basically put a rocket engine on the side of it and you nudge it out of the way.
+[00:20:19] David Darling:  
+You get on to Bruce
+
+[00:20:20] Art Bell:  
+Yes.
+
+[00:20:21] David Darling:  
+And hope that he could pull something out of the bag, you know, and he probably could, you know. But in all seriousness, apart from blowing up the thing, which is an unlikely scenario, the only other way you can stop an asteroid is to deflect it. You basically put a rocket engine on the side of it and you nudge it out of the way.
 
 [00:20:41] Art Bell:  
 Okay, well that's exactly where I was going to go. We would immediately have to contact the Russians because we don't really have the hardware anymore. And if they could get a rocket to it, of course that's a very long manned mission. But if they, assuming they could get a rocket to it while it was still far enough out. I guess it could be nudged.
@@ -169,10 +175,16 @@ Could we, while it's still way out there, compute pretty much exactly where it w
 As you got closer. If you know, when you suddenly see something, when you suddenly make a discovery, say of a comet or an asteroid, you have, you don't know its orbit precisely. You have a rough idea of where it's traveling. It's only over a period of time, as you gather data, that you can compute its orbit, and it's only after quite a long period of time that you can give an exact prediction. It would have to be pretty close before you knew that it was actually going to hit. Again, it's down to this size thing, you know, very, very small object hitting another very, very small object, and it has to get very close before you can say it's going to actually land in the Atlantic or it's actually going to hit the Earth at all, and by that time it would be way, way too late to do anything in terms of stopping it or destroying it. And then it would be just a question of preparing the population for you know this major event that was going to happen.
 
 [00:25:45] Art Bell:  
-The end, actually. Six mile.
+The end, actually. Six mile-
 
 [00:25:48] David Darling:  
-Yeah, it's like that old science fiction film, you know, When Worlds Collide. With that kind of situation, yeah.
+Yeah, it's like that old science fiction film, you know, When Worlds Collide. It'd be
+
+[00:25:52] Art Bell:  
+Yes.
+
+[00:25:52] David Darling:  
+That kind of situation, yeah.
 
 [00:25:54] Art Bell:  
 Okay, all right. I have a challenging question for you when we get back about exactly this scenario. Think of it sailing out there in silent space, tumbling a little bit, very dark rock against a very dark background of space.
@@ -700,8 +712,14 @@ I missed it. Fast what?
 [01:27:49] Caller 5 (Timothy):  
 Fast radio bursts. Radio signals heard from space. The last one was May 2014.
 
-[01:27:58] Art Bell:  
-Okay. I wasn't aware of this.
+[01:28:00] Art Bell:  
+I-
+
+[01:28:00] David Darling:  
+Okay.
+
+[01:28:01] Art Bell:  
+I wasn't aware of this.
 
 [01:28:02] David Darling:  
 I'm not. Yeah, I guess fast radio bursts. I'm not so familiar with that. Is this some sort of astrophysical or something like gamma ray bursts? Or do you know anything more about it? Because I'm not-
@@ -734,7 +752,13 @@ Okay. All right. Thank you. `artbell@artbell.com`. I don't, you know, reject thi
 Well, if it's a short radio burst across, you know, a fairly broad range of wavelengths, then it's probably and it's not coming from the Earth. It's not an artificial signal. It's probably an astrophysical source, probably extragalactic. The only thing you'd have to be interested in really is if it was a very narrow band signal. That's what you'd be looking for. And if he's kind of saying, "Well, might it be artificial in terms of you know some civilization sending out a signal?" That would tend to be a narrowband signal, and that would speak of it being artificial. But if it's across a range of wavelengths, then it's probably a natural, you know, astrophysical type of thing.
 
 [01:30:10] Art Bell:  
-Probably, but if it's in the short wave range of frequencies, frankly, it's so congested and such a mess that you probably wouldn't know it even if you heard it. Certainly wouldn't know the origin.
+Probably, but if it's in the short wave range of frequencies, frankly, it's so congested and such a mess that you probably wouldn't know it even if you heard it. Certainly wouldn't know
+
+[01:30:19] David Darling:  
+Yeah.
+
+[01:30:20] Art Bell:  
+The origin.
 
 [01:30:21] Art Bell:  
 Deming, New Mexico. I think you're on the air with Doctor Darling. Hi.
@@ -824,7 +848,7 @@ In things.
 All right.
 
 [01:39:04] David Darling:  
-So yeah, I speak my mind.
+So yeah, I speak my mind, and that's-
 
 [01:39:07] Art Bell:  
 Good for you.
@@ -959,10 +983,7 @@ Doctor, I'm sorry I have to do this, but we have to break. So, hold tight, and w
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:46:28] Art Bell:  
-You can't help but laugh at the way he does that. Good stuff. My guest is Dr. David Darling, all the way from Dundee, Scotland, and what an appearance it has been. I wonder if perhaps, as we discuss other dimensions, and we discuss this song, can't put them together, and it may well be that you get reincarnated to another dimension.
-
-[01:46:52] Art Bell:  
-Doctor, welcome back.
+You can't help but laugh at the way he does that. Good stuff. My guest is Dr. David Darling, all the way from Dundee, Scotland, and what an appearance it has been. I wonder if perhaps, as we discuss other dimensions, and we discuss this song, can't put them together, and it may well be that you get reincarnated to another dimension. Doctor, welcome back.
 
 [01:46:55] David Darling:  
 Good to be back.

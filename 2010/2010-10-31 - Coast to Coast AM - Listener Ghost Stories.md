@@ -44,10 +44,10 @@ Yeah, yeah. So, long story short is, you know, one night I'm sleeping on the cou
 Yeah, it's like come on, eyes work properly.
 
 [00:13:54] Caller 1 (John):  
-Yeah, exactly. And so the ghost like sensed my presence there, and it actually was sticking his head through their bedroom door. And so that's what the reason why I was having a hard time making out the details. And so when he turned around, he saw me, and it was this like bearded man with like a really funny hat, and he was yelling at me, but like there was no sound, and you know I just.
+Yeah, exactly. And so the ghost like sensed my presence there, and it actually was sticking his head through their bedroom door. And so that's what the reason why I was having a hard time making out the details. And so when he turned around, he saw me, and it was this like bearded man with like a really funny hat, and he was yelling at me, but like there was no sound, and you know I just like-
 
 [00:14:23] Art Bell:  
-You're saying that his head was actually sort of halfway through the solid door?
+You're saying, you're saying that his head was actually sort of halfway through the solid door?
 
 [00:14:30] Caller 1 (John):  
 Yeah, and I realized this afterwards. You know, like that's what he was doing because I'll explain that to you in a second. So anyway, I was, you know, I got to the point where you know I'm laying. I pulled the blankets over my head, and I'm just laying there. I can't. I'm like, I can't stay here. So I ran into my girlfriend's bedroom, even though I knew I can get shot going in there. And I spent like.
@@ -241,7 +241,7 @@ Yep. And so my story is: in 2007, I was six, and I had to stay home from school,
 Right.
 
 [00:29:25] Caller 4 (Lily):  
-And so I was on her bed, and there's this hall between her office and her bedroom, and I was, and then at the end of the hall, there's this bathroom, and I see this man. He was kind of transparent, and I'm like, "What the heck? Who's in the house?" So I'm like, I just come up with the reason, and I saw these really, really old-looking buckle shoes. I'm like, "Hey, that man's probably dead, and he's a ghost" because I'm not sure why, but I just thought about it. So,
+And so I was on her bed, and there's this hall between her office and her bedroom, and I was, and then at the end of the hall, there's this bathroom, and I see this man. He was kind of transparent, and I'm like, "What the heck? Who's in the house?" So I'm like, I just come up with the reason, and I saw these really, really old-looking buckle shoes. I'm like, "Hey, that man's probably dead, and he's a ghost" because I'm not sure why, but I just thought about it. So I-
 
 [00:30:01] Art Bell:  
 Well, if he's kind of transparent, that's a big hint right there.
@@ -616,7 +616,7 @@ Yeah, the really good scary stuff. And every night that they had those candles l
 Yeah.
 
 [01:11:49] Caller 13 (Robert):  
-So I climbed up on the roof. No tree branch. Everything's fine. As I'm coming down, the bang happens again. What the heck is going on here? My wife heard it. She thought I was messing around. I thought she was messing around, me making all that noise, and so I'm outside, taking, you know, smoking a cigarette. I know, very bad, but I see across the street into the woods. There's some kind of large, shadowy man, you know, human-sized mass, but it's looking about a good 8 or 9 feet tall, and it's moving around back and forth. It's like, you know, it's so black that all the night's drawn into it, so to speak. And I'm like, all right, honey, you got to come out here and see this. I go to get her, come back, it's gone. This happens two or three times. Finally, she comes out there with me. We're both talking. We see it. It's not walking around in the woods this time. It's running. At this point, though, it's running across the street, and the shadow. It's as soon as it hit light, the shadowy form of it just kind of evaporated, but almost you know invisible. But you can still hear the footsteps from it-a slapping very hard. In fact, by the time it hit our driveway, I can feel the vibrations on our front porch. We both run into the house as I'm slamming the door behind me. I'm just sitting here, you know, calling out of Scripture, you know, in the name of Jesus Christ. I bind the evil spirit and all this, and it stopped. And I'm like, okay. So I'm just walking around the entire you know property, doing that whole thing, trying to you know claim it and all that stuff, trying to cast out spirits. And fortunately, that stuff never really ever happened again. But that was the most terrifying thing I've ever seen because you could hear grunting from it, and it-
+So I climbed up on the roof. No tree branch. Everything's fine. As I'm coming down, the bang happens again. What the heck is going on here? My wife heard it. She thought I was messing around. I thought she was messing around, me making all that noise, and so I'm outside, taking, you know, smoking a cigarette. I know, very bad, but I see across the street into the woods. There's some kind of large, shadowy man, you know, human-sized mass, but it's looking about a good 8 or 9 feet tall, and it's moving around back and forth. It's like, you know, it's so black that all the night's drawn into it, so to speak. And I'm like, all right, honey, you got to come out here and see this. I go to get her, come back, it's gone. This happens two or three times. Finally, she comes out there with me. We're both talking. We see it. It's not walking around in the woods this time. It's running. At this point, though, it's running across the street, and the shadow. It's as soon as it hit light, the shadowy form of it just kind of evaporated, but almost you know invisible. But you can still hear the footsteps from it-a slapping very hard. In fact, by the time it hit our driveway, I can feel the vibrations on our front porch. We both run into the house as I'm slamming the door behind me. I'm just sitting here, you know, calling out of Scripture, you know, in the name of Jesus Christ. I bind the evil spirit and all this, and it stopped. And I'm like, okay. So I'm just walking around the entire you know property, doing that whole thing, trying to you know claim it and all that stuff, trying to cast out spirits. And fortunately, that stuff never really ever happened again. But that was the most terrifying thing I've ever seen because you could hear grunting from it, and it did not-
 
 [01:13:26] Art Bell:  
 Yes, well, you know, people call things to be, and apparently your neighbors called this thing. I don't want to say to life, to earth, I suppose. Ah, neighbors, people who dabble in that kind of thing frequently live to regret it. You just never know what's going to walk through that door, do you?
@@ -836,7 +836,13 @@ I'm just stunned. And I'm looking at her, and I'm noticing her hair. And I go, "
 Wow!
 
 [01:36:08] Caller 19 (Catherine):  
-And I'm and she. I mean, she's been with us. My mother and I are very close, and we've seen her in the house. And she actually was here about a week ago visiting. And she would come. We would have groups. I'm a psychic in Dallas, and she. We - she loved one of the people that visited us all the time, and we always knew when she was in the room. And my husband has even he was always asking me about the lady with the really bright blue eyes with the little floral housecoat on. Well, he was describing Aunt Helen,
+And I'm-
+
+[01:36:09] Art Bell:  
+Oh, wow.
+
+[01:36:10] Caller 19 (Catherine):  
+And she- I mean, she's been with us. My mother and I are very close, and we've seen her in the house. And she actually was here about a week ago visiting. And she would come. We would have groups. I'm a psychic in Dallas, and she. We - she loved one of the people that visited us all the time, and we always knew when she was in the room. And my husband has even he was always asking me about the lady with the really bright blue eyes with the little floral housecoat on. Well, he was describing Aunt Helen,
 
 [01:36:42] Art Bell:  
 And none of this scares you?
@@ -990,8 +996,8 @@ I'd be trying to size up how much of a threat he was,
 [01:47:56] Caller 22:  
 Right? And this was a very quick type thing. This was I glanced at him, and he glanced at me, and in that one glance, knew me. If that makes any sense?
 
-[01:48:04] Art Bell:  
-No, it does.
+[01:48:03] Art Bell:  
+Mm-hmm. No, it does.
 
 [01:48:05] Caller 22:  
 And he took one maybe. He looked tall, man. He looked maybe six foot five, maybe seven. He's a tall guy. And he took one step towards the sliding glass window that I was behind, like one striding big person step. And I, as he got closer, I kind of noticed that the edges of them were hazy, almost like something out of a Predator movie or something, just hazy, you know. And as he took the step towards the sliding glass window, I recall distinctly what I said. I said, "Jesus H. Christ jumped up and played the fiddle!" And upon me reciting that little phrase that just popped up out of nowhere, he kind of stepped backwards and started blending in again, like he had always been there, and just went back to where he was.
@@ -1065,10 +1071,10 @@ All right.
 We'll get back to you in the bathtub. This is Ghost to Ghost AM. Ghost to Ghost AM, actually. Good morning or afternoon or evening, whatever it is, wherever you are. Ghost stories and nothing but this night. And we've got somebody waiting in a bathtub in Chattanooga. We'll get to him right after the break.
 
 [01:57:19] Art Bell:  
-Back to the bathtub in Chattanooga.
+Back to the bathtub in Chattanooga. Hi.
 
 [01:57:23] Caller 25 (Dusty):  
-Hi. Hey, Art. So, anyways, like I was saying, I was, you know, I was in the bathtub, you know, one night. It was just a regular night, and it was just me and my mom at home. Well, anyways, I was just relaxing in the bathtub, and I happened to look up, and in the doorway was standing this entity. Now, the only way I know how to describe it is as what you or George Noory have talked about on the show as being a shadow person. And so I was here. I am just a little kid, you know, sitting in the bathtub. And there's this thing in between. You know, it's got me boxed in to the bathroom. You know, and I'm terrified.
+Hey, Art. So, anyways, like I was saying, I was, you know, I was in the bathtub, you know, one night. It was just a regular night, and it was just me and my mom at home. Well, anyways, I was just relaxing in the bathtub, and I happened to look up, and in the doorway was standing this entity. Now, the only way I know how to describe it is as what you or George Noory have talked about on the show as being a shadow person. And so I was here. I am just a little kid, you know, sitting in the bathtub. And there's this thing in between. You know, it's got me boxed in to the bathroom. You know, and I'm terrified.
 
 [01:58:08] Art Bell:  
 And you're also naked in the bathtub.

@@ -1057,7 +1057,19 @@ when someone dies in their sleep, and maybe they do an autopsy and they had a he
 I'm never going to be able to unhear this. And you know, I'm serious. I mean, I always thought you are protected in some manner, and that's why you wake up before you hit the ground. But you're telling me no, you can hit the ground, and then like you have a heart attack, and you die, and you can't come back and tell anybody about it because you're dead.
 
 [01:43:56] Michael Sebastian:  
-And they're really they will separate these experiences real quickly. And when we, I think we've all had that falling dream at one time or another, where we're all fall off a cliff. I have many times. And what happens is, as we're falling, we're really falling in consciousness. We're coming from maybe an astral consciousness or another consciousness in another dimension. We're falling back into the physical state. That's why just before we hit the ground, we wake up because we're really falling back into the body as a state of consciousness. That's different from, and many people have had that. That's different from actually maybe being on the astral plane and having an astral criminal shove us off a cliff in which we die on the astral plane. And when we do, the silver cord that connects us to the physical is cut or severed, and we die in our sleep. And you know, they say, "Oh, he died peacefully in his sleep." Well, that's not really the case.
+And they're really, they're- we'll separate these experiences real quickly. And when we, I think we've all had that falling dream at one time or another, where we're all fall off a cliff. I have
+
+[01:44:07] Art Bell:  
+Mm.
+
+[01:44:07] Michael Sebastian:  
+many times.
+
+[01:44:07] Art Bell:  
+Mm.
+
+[01:44:08] Michael Sebastian:  
+And what happens is, as we're falling, we're really falling in consciousness. We're coming from maybe an astral consciousness or another consciousness in another dimension. We're falling back into the physical state. That's why just before we hit the ground, we wake up because we're really falling back into the body as a state of consciousness. That's different from, and many people have had that. That's different from actually maybe being on the astral plane and having an astral criminal shove us off a cliff in which we die on the astral plane. And when we do, the silver cord that connects us to the physical is cut or severed, and we die in our sleep. And you know, they say, "Oh, he died peacefully in his sleep." Well, that's not really the case.
 
 [01:44:58] Art Bell:  
 Oh, you see, now that's another thing. Doctor Albert Taylor told me couldn't happen. The silver cord cannot break. You're safe, Art. Don't worry. You could go from here to the moon. Silver cord would stretch out, wouldn't break, pull you right back. You'd be safe, no problem. And you guys are saying no way.

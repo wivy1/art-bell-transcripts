@@ -2630,7 +2630,7 @@ Okay, I would go along with that. Well, I say this because this is the group of 
 I've got a question for you. Your books are million sellers, so when you come on a program like mine and you offer, you know, to send people autographed books-
 
 [03:23:36] Dannion Brinkley:  
-I only have done that because it's Art Bell's show.
+I only ever done that because it's Art Bell's show.
 
 [03:23:38] Art Bell:  
 Yeah, but you really, really, really stick your neck out because I know I autographed, oh, I don't know, several thousand books, and it killed me. So if you got over 5,000 requests last time, you must have been signing books for a long, long time, Dannion.
@@ -3023,7 +3023,7 @@ Okay. Now your predictions within the next two to three years expansion. Does th
 Oh yes, I deal with alternative and compatible. I deal with energy medicines. It's how I was. It's how I've lived for now 21 years.
 
 [03:48:07] Caller 19:  
-Okay. The Hillary Clinton gentleman called Art Bell and said that he saw her with a white dress on in China. Do you think she has access to the chambers in the pyramid in China?
+Okay. The- Hillary Clinton, a gentleman called Art Bell and said that he saw her with a white dress on in China. Do you think she has access to the chambers in the pyramid in China?
 
 [03:48:17] Dannion Brinkley:  
 No.
@@ -3035,7 +3035,13 @@ What about Doctor Elbotch? Do you think, by chance, he has the actual Hall of Re
 I don't believe that because I can't find anything that documents it. But I believe that people on many dimensions, not necessarily the physical dimension, are already accessing those records.
 
 [03:48:43] Caller 19:  
-Okay. My prediction is cyberspace is the light of the truth, and we are looking for the truth. And the politicians and the government is going to be totally upset, especially when the stock market crashes. And it's going every cyberspace. They're going to try and do something to that, but it's not going to work. And when they change the justice system, the non nonviolent drug offenders, they will be released.
+Okay. My prediction is cyberspace is the light of the truth, and we are looking for the truth. And the politicians and the government is going to be totally upset, especially when the stock market crashes.
+
+[03:48:53] Dannion Brinkley:  
+Right.
+
+[03:48:53] Caller 19:  
+And it's going every- cyberspace, they're going to try and do something to that, but it's not going to work. And when they change the justice system, the non nonviolent drug offenders, they will be released.
 
 [03:49:06] Art Bell:  
 All right. Well, we'll hold it there. Interesting comment you made about cyberspace. Do you have any thoughts on that, Dannion? It is a strange.

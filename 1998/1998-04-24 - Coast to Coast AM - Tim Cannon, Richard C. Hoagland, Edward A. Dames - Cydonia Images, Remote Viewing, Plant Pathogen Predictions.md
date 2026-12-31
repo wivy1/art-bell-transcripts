@@ -413,7 +413,13 @@ I'm back, and the majority of our company's time will be in support of that proj
 All right. Look, we've got to back up. Usual, I know it's tough, but tell people a little bit about the military project, how PSI TECH came to be, and what remote viewing is. All one-on-one, short version.
 
 [00:38:25] Edward A. Dames:  
-Okay. About 1982, there was a breakthrough discovery in a laboratory on the U.S. West Coast. That breakthrough discovery was a means by which anyone using innate faculties and the powers that we're born with could use certain rigorous protocols that became top secret to be able to discern how the unconscious mind accurately transmits information to conscious awareness. This act was called remote viewing, and a team of military individuals. Now we were not psychics. We were officers right off the streets. A prototype team employed this breakthrough technique to discern how far we could push this technique to use to gather information against very intractable strategic intelligence targets. When we began to use, utilize this in to investigate the tool, we found that our work, the results of our work, surpassed even the best the work of the best natural psychics who had ever lived. Wow! So that was indeed a breakthrough. Prior breakthrough, the military was using a team of psychics. These were gifted individuals in an attempt to gain some additional information against very intractable intelligence problems. That was a hit and miss type of a project. It was to a certain degree workable, but nothing like what we have today in terms of technical remote viewing and psychic. All right. I stepped down from a very celestial level of intelligence at the Office of Secretary of Defense, where I was a targeting officer. I chose what intelligence targets this nation would go up against. What kind of missiles foreign countries had?
+Okay. About 1982, there was a breakthrough discovery in a laboratory on the U.S. West Coast. That breakthrough discovery was a means by which anyone using innate faculties and the powers that we're born with could use certain rigorous protocols that became top secret to be able to discern how the unconscious mind accurately transmits information to conscious awareness. This act was called remote viewing, and a team of military individuals. Now we were not psychics. We were officers right off the streets. A prototype team employed this breakthrough technique to discern how far we could push this technique to use to gather information against very intractable strategic intelligence targets. When we began to use, utilize this in to investigate the tool, we found that our work, the results of our work, surpassed even the best the work of the best natural psychics who had ever lived.
+
+[00:39:41] Art Bell:  
+Wow!
+
+[00:39:42] Edward A. Dames:  
+So that was indeed a breakthrough. Prior to that breakthrough, the military was using a team of psychics. These were gifted individuals in an attempt to gain some additional information against very intractable intelligence problems. That was a hit and miss type of a project. It was to a certain degree workable, but nothing like what we have today in terms of technical remote viewing and psychic. All right. I stepped down from a very celestial level of intelligence at the Office of Secretary of Defense, where I was a targeting officer. I chose what intelligence targets this nation would go up against. What kind of missiles foreign countries had?
 
 [00:40:27] Art Bell:  
 Ed, did you actually make the choices yourself, or did that come fr- I would think a lot of that would have come from on high.
@@ -530,7 +536,7 @@ Do you still feel that it has the potential to virtually, ultimately, kill all l
 No, I don't think it's going to kill everything on Earth. We don't know what the target. We don't know what the if it's how broad spectrum this thing is, and so we're not sure if it's going to go after say nitrogen fixing plants or what? But we do know we're dealing with a fungus, and we do know that it is a fungal blight. So now we, well, we can do one of two things.
 
 [00:52:38] Art Bell:  
-All right, how soon will we see the effects?
+All right, how soon will we see the effects? Do you-
 
 [00:52:40] Edward A. Dames:  
 Very quickly.
@@ -538,8 +544,14 @@ Very quickly.
 [00:52:42] Art Bell:  
 Very soon now.
 
+[00:52:43] Edward A. Dames:  
+Very soon, and Af-
+
+[00:52:43] Art Bell:  
+All ri-
+
 [00:52:44] Edward A. Dames:  
-Very soon, and Africa first, and then in the Caribbean and Latin America, because the trade winds will, because it's so high in the atmosphere.
+And Africa first, and then in the Caribbean and Latin America, because the trade winds will, because it's so high in the atmosphere.
 
 [00:52:52] Art Bell:  
 As you have always said, Ed. Hold on, we're at the bottom of the hour. We will be right back. This is Coast to Coast AM.
@@ -629,10 +641,16 @@ So, in other words, you think? Are you saying this could be the precursor event 
 No, no, I am not. I am not sure what the precursor event will be, except that we know it will be at least an X-class flare. At least meaning it could be a very large X-class flare. That's all that we know, is there will be a precursor. It will be big, and we think a lot bigger than the one on the 23rd, which is a normal X-class flare. The kill shot, what we're calling a series of kill shots that we think is going to occur as early as '99. I want to talk about that. I want to make sure that your listeners understand that at PSI TECH we say our statement is that we predicate that kill shot upon the use of a nuclear weapon in on the Korean Peninsula.
 
 [01:03:00] Art Bell:  
-Well, that was going to be the next place I was going to be going because I've got news about Korea. I've got a lot of news about.
+Well, that was going to be the next place I was going to be going because I've got news about Korea. I've got a lot of news about Korea.
 
 [01:03:06] Edward A. Dames:  
-But let me explain why. All right. The same degree of rigor was employed to determine the next use of a nuclear weapon, how and where, as was applied to this solar flare, the very large kill shot solar flare. So what I'm saying is this: in terms of credibility, if we do not if we do not observe, unfortunately, we do not observe the use of a nuclear weapon, the next use of nuclear weapon on the Korean Peninsula, then what I would not give credibility to PSI TECH's prediction about a kill shot solar flare as early as '99. Is that understood?
+But let me explain why.
+
+[01:03:07] Art Bell:  
+All right.
+
+[01:03:08] Edward A. Dames:  
+The same degree of rigor was employed to determine the next use of a nuclear weapon, how and where, as was applied to this solar flare, the very large kill shot solar flare. So what I'm saying is this: in terms of credibility, if we do not if we do not observe, unfortunately, we do not observe the use of a nuclear weapon, the next use of nuclear weapon on the Korean Peninsula, then what I would not give credibility to PSI TECH's prediction about a kill shot solar flare as early as '99. Is that understood?
 
 [01:03:56] Art Bell:  
 It is, but I'm curious why you predicate one on the other?
@@ -1091,13 +1109,19 @@ Now, near this particular facility, and underground, in a chamber connected to t
 Yes.
 
 [01:43:25] Edward A. Dames:  
-Are spheres about, oh, I'd say of less than a foot in diameter. In those spheres are something like, well, for lack of a better word, homunculi, little fetuses, little fetuses. You see why I mean about going out on a limb.
+Are spheres about, oh, I'd say of less than a foot in diameter. In those spheres are something like, well, for lack of a better word, homunculi, little fetuses.
+
+[01:43:44] Art Bell:  
+Little fetuses?
+
+[01:43:45] Edward A. Dames:  
+Now you see what I mean about going out on a limb?
 
 [01:43:47] Art Bell:  
-I do, but I'm fast.
+I do, but I'm fas- Little fetuses?
 
-[01:43:48] Edward A. Dames:  
-Little fetuses. Yeah, homunculi, little templates of humanoids, not fetuses per se, but the template of a humanoid. In other words, sort of like a cookie cutter humanoid seed, let's say, embryonic form.
+[01:43:49] Edward A. Dames:  
+Yeah, homunculi, little templates of humanoids, not fetuses per se, but the template of a humanoid. In other words, sort of like a cookie cutter humanoid seed, let's say, embryonic form.
 
 [01:44:07] Art Bell:  
 Wow!

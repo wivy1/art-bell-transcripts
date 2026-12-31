@@ -749,7 +749,13 @@ Something like so, three or four sections of track were damaged,
 Bent like pretzels.
 
 [01:07:17] Jeremy Meador:  
-And it doesn't say what happened. It said it has the same exact word. It says the people were taken off the train by an official. It doesn't say who. It just is an official. They were taken off the train and brought back to Ely. Well, it doesn't say where they were brought back to, and either they weren't brought back to the train station, and it doesn't say what happened to the train because in the arrival part of the log, it doesn't say where it arrived; it just says when it left. So,
+And it doesn't say what happened. It said it has the same exact word. It says the people were taken off the train by an official. It doesn't say who. It just is an official.
+
+[01:07:28] Art Bell:  
+Mm-hmm.
+
+[01:07:28] Jeremy Meador:  
+They were taken off the train and brought back to Ely. Well, it doesn't say where they were brought back to, and either they weren't brought back to the train station, and it doesn't say what happened to the train because in the arrival part of the log, it doesn't say where it arrived; it just says when it left. So,
 
 [01:07:43] Art Bell:  
 I wonder if they were taken back to Ely and put in some sort of auditorium-type atmosphere and instructed that they had just seen nothing.
@@ -1832,7 +1838,13 @@ All right. Now, when I was young, maybe about like eight years old, I had a litt
 Strange things like what?
 
 [02:30:56] Caller 10 (Brandy):  
-I like well, she used to say I used to sleepwalk, but when I was a child, I used to like get up. Things had me pulling me out my bed, had me walk around touching four corners of my bed. I couldn't stop. Things to like open my doors. I'm walking through my house in the middle of the night. Like a force had me going down the steps all the way through the living room to the dining room, down into the dark. You know, the basement. I'm seeing white things flying around me and all this stuff. In the back of the basement, it's like a red light. We never had a red light in the back of the basement. It was always a green light, and it was a furnace be back there, and the furnace would like breathe, and it was like a force that had me coming to this. It's like I snap out of it, and I run, start running up the steps, and it's like something was like be grabbing me and pull me back down the steps, and somehow some way I used to run upstairs and make it back into my room. And I used to always tell my moms this stuff, and my mother would never believe me, but she knew something was going on with me, and she ain't like the fact I used to tell my like my aunts and my uncles and them and they used to joke at me and laugh me that I was crazy and stuff. So one day we had an incident where when my little cousin and his mother came over our house, and me and my cousin in the hallway playing with this orange basketball, and he passed the ball to me. The ball bounced off me, went down the first flight of steps, then went down the other flight of steps. Now we argue about who's gonna go down there to get the ball, and I knew that strange things was going on in the house. So we both went down the first flight of steps. We turned around, and there's like this guy. I call him Mister Hyde, like the Doctor Jekyll, Mister Hyde?
+I like well, she used to say I used to sleepwalk, but when I was a child, I used to like get up. Things had me pulling me out my bed, had me walk around touching four corners of my bed. I couldn't stop. Things to like open my doors. I'm walking through my house in the middle of the night. Like a force had me going down the steps all the way through the living room to the dining room, down into the dark. You know, the basement. I'm seeing white things flying around me and all this stuff. In the back of the basement, it's like a red light. We never had a red light in the back of the basement. It was always a green light, and it was a furnace be back there, and the furnace would like breathe, and it was like a force that had me coming to this. It's like I snap out of it, and I run, start running up the steps, and it's like something was like be grabbing me and pull me back down the steps, and somehow some way I used to run upstairs and make it back into my room. And I used to always tell my moms this stuff, and my mother would never believe me, but she knew something was going on with me, and she ain't like the fact I used to tell my like my aunts and my uncles and them and they used to joke at me and laugh me that I was crazy and stuff. So one day we had an incident where when my little cousin and his mother came over our house, and me and my cousin in the hallway playing with this orange basketball, and he passed the ball to me. The ball bounced off me, went down the first flight of steps, then went down the other flight of steps. Now we argue about who's gonna go down there to get the ball, and I knew that strange things was going on in the house. So we both -
+
+[02:32:36] Art Bell:  
+Mm.
+
+[02:32:36] Caller 10 (Brandy):  
+Went down the first flight of steps. We turned around, and there's like this guy. I call him Mister Hyde, like the Doctor Jekyll, Mister Hyde?
 
 [02:32:45] Art Bell:  
 Yes.

@@ -1875,7 +1875,13 @@ The medium didn't know where the sitter was in the country
 Or who.
 
 [01:49:54] Gary E. Schwartz:  
-There were multiple sitters. Yes, it's all controlled, just like all the other studies.
+There were multiple sitters. Yes, it's all controlled, just like-
+
+[01:49:56] Art Bell:  
+Okay.
+
+[01:49:57] Gary E. Schwartz:  
+All the other studies.
 
 [01:49:58] Art Bell:  
 All right.
@@ -2603,7 +2609,13 @@ Right.
 And they have been seeing things they absolutely cannot account for. I've heard some remarkable, just absolutely remarkable stories about things seen with this equipment. Now that that simply extends our vision into the infrared, and it doesn't begin to go into the other spectrums.
 
 [02:40:34] Gary E. Schwartz:  
-Exactly. So once we become aware that most of the light that exists in the universe we cannot see with our naked eyes, we immediately begin to recognize all of this possibility, and that's what I'm trying to do it to convey is that there's a very good reason to say that these quote ghost phenomena are real. The problem is that we get so scared by them. I mean, put yourself in the shoes of a dead person. You want to reveal yourself, but whenever you do, you frighten the people you're trying to communicate with.
+Exactly. So once we become aware that most of the light that exists in the universe we cannot see with our naked eyes-
+
+[02:40:43] Art Bell:  
+Uh-huh.
+
+[02:40:44] Gary E. Schwartz:  
+We immediately begin to recognize all of this possibility, and that's what I'm trying to do, to convey is that there's a very good reason to say that these quote ghost phenomena are real. The problem is that we get so scared by them. I mean, put yourself in the shoes of a dead person. You want to reveal yourself, but whenever you do, you frighten the people you're trying to communicate with.
 
 [02:41:05] Art Bell:  
 That's right.

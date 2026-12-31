@@ -70,7 +70,7 @@ Well, from a shamanic tradition, yes, that there would be what they would call t
 Yes, indeed. That's exactly what I was after. Thank you. Shapeshifters. Is it possible that it could be that kind of creature?
 
 [00:08:36] Linda Moulton Howe:  
-Well, you know, we are in such unexplored, unknown territory. I suppose anything is possible. But I personally am intrigued by the idea that there is some connection between these creatures that have been linked in several states, even including South Dakota. Big moving lights and these strange, big hairy creatures on the ground, also associated with mutilations. It's possible that they may have a technological link to what we refer to as the disc craft, or someone else has postulated the possibility that we could be dealing, even in some of these cases, with very sophisticated holograms that somehow have been engineered to do work on this planet, and that in actuality are not strictly biological and have this escape mechanism of going back into some kind of an electronic form if threatened in some way. All that sounds like science fiction and highly speculative, but the rancher went far enough to call the Cascade County Sheriff's Office and report that he had shot with his thirty-eight six rifle right at this huge creature in front of him, and that it disappeared in a flash of light.
+Well, you know, we are in such unexplored, unknown territory. I suppose anything is possible. But I personally am intrigued by the idea that there is some connection between these creatures that have been linked in several states, even including South Dakota. Big moving lights and these strange, big hairy creatures on the ground, also associated with mutilations. It's possible that they may have a technological link to what we refer to as the disc craft, or someone else has postulated the possibility that we could be dealing, even in some of these cases, with very sophisticated holograms that somehow have been engineered to do work on this planet, and that in actuality are not strictly biological and have this escape mechanism of going back into some kind of an electronic form if threatened in some way. All that sounds like science fiction and highly speculative, but the rancher went far enough to call the Cascade County Sheriff's Office and report that he had shot with his thirty-aught-six rifle right at this huge creature in front of him, and that it disappeared in a flash of light.
 
 [00:09:52] Art Bell:  
 I don't suppose you still have that sound, do you?
@@ -342,7 +342,7 @@ So those are clear, and this is what's got the scientists so intrigued because n
 Well, so people come to you in wheelchairs. People come to you with various ailments, and what do you do? How do you handle it?
 
 [00:30:10] JoAnn Parks:  
-I let Max do his own work. Max is act. I tell people.
+I let Max do his own work. Max is act- I tell people that Max is-
 
 [00:30:15] Art Bell:  
 You charge? Do you charge people for this?
@@ -409,7 +409,13 @@ From KRAM, St. Louis.
 St. Louis, all right.
 
 [00:33:10] JoAnn Parks:  
-Okay. When I was working with the healer, all types of people come from all over the world. We worked with cancer people. He worked with my own child. They gave her three months to live. She had osteogenic sarcoma and she was 12 years old and had her left leg amputated to the hip. And it was very only fifteen hundred children live in the United States. The healer worked with her. She touched the skull. They did keep her going and the tumors completely remissions from her lungs and she lived for over three more years, very well. However, the healer, when he got sick and he could no longer do his healing work, she became sick again and passed away when she was just 16 years old. We they healed all kind of things there, but I never know what's going to be healed. It's just people. It's like it's almost like the healing comes from within the person. The power of the skull is just the healing is within the person who holds the belief system.
+Okay. When I was working with the healer, all types of people come from all over the world. We worked with cancer people. He worked with my own child. They gave her three months to live. She had osteogenic sarcoma and she was 12 years old and had her left leg amputated to the hip. And it was very only fifteen hundred children live in the United States. The healer worked with her. She touched the skull.
+
+[00:33:33] Art Bell:  
+Hmm.
+
+[00:33:33] JoAnn Parks:  
+They did keep her going and the tumors completely remissions from her lungs and she lived for over three more years, very well. However, the healer, when he got sick and he could no longer do his healing work, she became sick again and passed away when she was just 16 years old. We they healed all kind of things there, but I never know what's going to be healed. It's just people. It's like it's almost like the healing comes from within the person. The power of the skull is just the healing is within the person who holds the belief system.
 
 [00:34:05] Star Johnsen-Moser:  
 May I say something as because I do spiritual healing with Max?
@@ -519,11 +525,14 @@ Oh, exactly.
 [00:38:43] Art Bell:  
 All right, you two, hold it right there. Max the Crystal Skull is our subject. If you want to get in, we'll give you the numbers in a moment. JoAnn and Star, are you both there?
 
+[00:38:53] Star Johnsen-Moser:  
+Yes.
+
 [00:38:53] JoAnn Parks:  
-Yes, absolutely.
+Absolutely.
 
 [00:38:53] Art Bell:  
-All right. Question by fax from Honolulu, Hawaii. Are all skulls made of clear quartz, or are skulls made of? I think it says fluorite or amethyst or other crystals.
+All right. Question by fax from Honolulu, Hawaii. Art, are all skulls made of clear quartz, or are skulls made of? I think it says fluorite or amethyst or other crystals.
 
 [00:39:07] JoAnn Parks:  
 I know of the ones that are made from the clear quartz, like Max, and then they have the- there's an amethyst skull in a private collection in San Jose, California. One in San Jose, California. I mean, one in San Jose, Mexico. These are in private collections. They're small, and they're made of rose quartz. I think that Max also goes to the Native American Indian ceremonies, and one of the indigenous elders there said they had one. It's black quartz, a black skull, and these people, the Native Americans, also talk about the skulls in time. He goes to the sweat lodge, the medicine wheel, the sacred pipes, and indigenous elders from all over the world have talked about the skulls.
@@ -712,10 +721,10 @@ But see, that's taking away from the argument that there is a real and separate 
 There still might be. There certainly could be. But that, see, this is what we call differences of opinion.
 
 [00:48:38] Art Bell:  
-Well, that's true. On the west of the Rockies, line on the air with JoAnn and Star. Hello there. No, you're not on the first-time caller line. You're on the air.
+Well, that's true. On the west of the Rockies, line on the air with JoAnn and Star. Hello there. No, you're not. On the first-time caller line, you're on the air.
 
 [00:48:51] Caller 5 (Jim):  
-Oh,
+Hello?
 
 [00:48:51] Art Bell:  
 Hello.
@@ -1117,7 +1126,7 @@ My name is Marshall. I'm from Princeton, Minnesota, about 50 miles north of the 
 Yes, sir.
 
 [01:01:51] Caller 12 (Marshall):  
-I'll say my compliments to you for another call because you got a guest. I want to know if Max has any visions for the future about our future life and stuff like that.
+I'll save my compliments to you for another call because you got a guest. I want to know if Max has any visions for the future about our future life and stuff like that.
 
 [01:02:01] Art Bell:  
 Okay, we kind of covered that, sir. I appreciate your call. According to Star, Star only nothing but the good, right?

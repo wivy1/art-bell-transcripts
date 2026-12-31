@@ -731,7 +731,13 @@ And as a consequence, we went about doing it in a way that built a huge standing
 I do.
 
 [00:54:44] Jerry Pournelle:  
-And that hidden agenda has eaten the dream ever since, because the shuttle was designed to employ 26,000 development scientists rather than to just go to space and come back. And it does that. It, I mean, if you think of the shuttle as the full employment act for a bunch of civil servants,
+And that hidden agenda has eaten the dream ever since, because the shuttle was designed to employ 26,000 development scientists rather than to just go to space and come back.
+
+[00:54:58] Art Bell:  
+Mm-hmm. Uh-
+
+[00:54:59] Jerry Pournelle:  
+And it does that. It, I mean, if you think of the shuttle as the full employment act for a bunch of civil servants,
 
 [00:55:08] Art Bell:  
 What do you see ahead for us? Are we going to pull away from that political?
@@ -2997,6 +3003,9 @@ The state epidemiologist explains that there is some question as to the validity
 
 [02:37:10] Art Bell:  
 Hmm.
+
+[02:37:11] Caller 39 (Jimmy):  
+Uh-
 
 [02:37:11] Art Bell:  
 So you-

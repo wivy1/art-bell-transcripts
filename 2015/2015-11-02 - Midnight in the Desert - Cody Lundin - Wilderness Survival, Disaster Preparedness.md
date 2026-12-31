@@ -548,7 +548,13 @@ Sure, we can talk about that later too about being in the military.
 And usually, the girl was in at least the Girl Scouts. You know.
 
 [00:45:28] Cody Lundin:  
-Mm-hmm. So, most of the people on TV on these shows have no experience in survival skills, and I've dealt with several of them in more ways than one, including those on Naked and Afraid. Okay.
+Mm-hmm. So, most of the people on TV on these shows have no experience in survival skills.
+
+[00:45:36] Art Bell:  
+Okay.
+
+[00:45:36] Cody Lundin:  
+And I've dealt with several of them in more ways than one, including those on Naked and Afraid. Okay.
 
 [00:45:44] Art Bell:  
 Really?
@@ -680,13 +686,19 @@ And that's what I told her.
 So you think she talked to the producer, and the producer said, "Ah, you didn't want to do that, or what?"
 
 [00:54:45] Cody Lundin:  
-I have no idea. I told her that she should know the bioregion she's going to, because jungle survival is different from desert survival, which is different from cold weather survival, etc.
+I have no idea. I told her that she should know the bioregion she's going to, because jungle survival is different from desert survival, which is different from cold weather survival,
+
+[00:54:53] Art Bell:  
+Oh yes.
+
+[00:54:53] Cody Lundin:  
+Etc.
 
 [00:54:54] Art Bell:  
 Yes, yes.
 
 [00:54:54] Cody Lundin:  
-And she said, "Oh yeah, that makes sense, Cody." And yes, hell yes, it makes sense. But that's not what they're after about making sense. Why have competent people when you can get incompetent people that cause more drama? Because that's good for ratings. This isn't about education. This is about exploitation. And I've got a problem with that because it deals with people's lives. Imagine if we had a bunch of shows about doctors, and that was the big craze-shows about doctors, except they weren't really doctors on the TV show, and they were teaching your family how to do surgery. You walk in the garage and see your son cutting open your, you know, your daughter or whatever. You know, do you think the AMA would have a problem with that? Probably.
+And she said, "Oh yeah, yeah, that makes sense, Cody." And yes, hell yes, it makes sense. But that's not what they're after about making sense. Why have competent people when you can get incompetent people that cause more drama? Because that's good for ratings. This isn't about education. This is about exploitation. And I've got a problem with that because it deals with people's lives. Imagine if we had a bunch of shows about doctors, and that was the big craze-shows about doctors, except they weren't really doctors on the TV show, and they were teaching your family how to do surgery. You walk in the garage and see your son cutting open your, you know, your daughter or whatever. You know, do you think the AMA would have a problem with that? Probably.
 
 [00:55:36] Art Bell:  
 God, listen. You mentioned exploitation, right?
@@ -1373,16 +1385,28 @@ Yeah, sure. It's an urban area, the Bronx.
 Okay.
 
 [01:42:03] Art Bell:  
-What's the most important thing to be carrying?
+What's the most important
+
+[01:42:04] Cody Lundin:  
+So-
+
+[01:42:04] Art Bell:  
+Thing to be carrying in the-
 
 [01:42:05] Cody Lundin:  
 It might be a forty-five caliber pistol.
 
 [01:42:08] Art Bell:  
-Yeah, it might.
+Yeah, it might be.
 
 [01:42:08] Cody Lundin:  
-You know, it depends on what the scenario is. And that's a scary situation. It is because a lot of cities are. I mean, let's talk about poop. Who doesn't like to talk about poop? You know, the average adult puts out about a half a pound of fecal matter a day.
+You know, it depends on what the scenario is. And that's a scary situation.
+
+[01:42:13] Art Bell:  
+It is.
+
+[01:42:14] Cody Lundin:  
+You know, because a lot of cities are- I mean, let's talk about poop. Who doesn't like to talk about poop? You know, the average adult puts out about a half a pound of fecal matter a day.
 
 [01:42:23] Art Bell:  
 Right.
@@ -1679,7 +1703,13 @@ Sure.
 So, if you take these little size bites of the elephant, because you asked a massive question, and people realize, okay, well, Cody says a bug out kit could just be really good backpacking gear. We have a sleeping bag to keep us warm if it's cold. A ground pad to prevent conduction. We have some food to eat. We might have a little stove to cook it on, if it requires that. We have some water and a way to disinfect it. We have a flashlight to get down those 50 flights of stairs, stuff like that. And when people take this big, massive elephant and carve it down into that manageable slice, then they just get more of. Okay, we got a flashlight. Let's get a bunch of batteries. We've got camping food. Let's get a little bit more of that. Let's start storing some water in gallon jugs or a 55-gallon drum, if we can do that in our apartment. Let's get a bunch of Ziploc bags and plastic bags. We can always put them in the toilet bowl with no water and poop in them. You know, and I love newspaper. It is a fire hazard, obviously, but shredded newspaper is good for diapers or sanitary napkins, or wiping your butt, or disposing of a dead body. I mean, shredded newspaper. You know, if you poop in the bowl with a plastic bag, you can add different stuff to that and contain that fecal matter for the meantime. There's all these little things, but it's daunting. And you ask a great question because it's daunting, you know, because there's a lot of stuff that needs to happen. The biggest stuff that should happen is cooperation. And ideally, every apartment building will have some game plan. Unfortunately, that probably doesn't happen because the guy that wants to make a game plan or the girl is thought to be a wacko.
 
 [01:59:15] Art Bell:  
-That's right. That's right. I'll tell you a little story, Cody. I own a condo in the Philippines in Manila.
+That's right.
+
+[01:59:15] Cody Lundin:  
+Right?
+
+[01:59:16] Art Bell:  
+That's right. I'll tell you a little story, Cody. I own a condo in the Philippines in Manila.
 
 [01:59:27] Cody Lundin:  
 Wow!
@@ -2008,7 +2038,13 @@ Who will eventually kill each- yeah, kill each other off or try to take your stu
 Oh yeah.
 
 [02:20:37] Cody Lundin:  
-stuff like that. That's just human nature. And but whether you stay or whether you go, I mean, where are you going? You know, people always think I'm going to head to the hills. There's a lot of I mean, a lot of dead people in the hills, Art, you know? It's like try to shelter in place if you can. Have a plan B. Try to have a plan C. You know, and again, there's so many variables in this situation. It can be so scary and confusing, and everyone's trying to sell you this crap on their website that have no experience in survival skills. Stick to basic physiology first, and realize that everyone's going to be really scared. So that's where the psychology comes in, and the physics of heat loss and gain regarding hypo- and hyperthermia are key. And that's again, we go back to my homestead, or the right clothing, and the right environment, or the sleeping bag you brought with you, etc. Because a grid down situation in the winter time in Minnesota is much different than a grid down situation in June in Phoenix. So you know, it's these catastrophes like in France where they had the grid down in August when most people were on vacation because that's how they do things there. Thousands of people died in their apartments, Art, of hyperthermia and dehydration.
+stuff like that. That's just human nature. And but whether you stay or whether you go, I mean, where are you going? You know, people always think I'm going to head to the hills. There's a lot of I mean, a lot of dead people in the hills, Art, you know? It's like try to shelter in place if you can. Have a plan B. Try to have a plan C. You know, and again, there's so many variables in this situation. It can be so scary and confusing, and everyone's trying to sell you this crap on their website that have no experience in survival skills. Stick to basic physiology first.
+
+[02:21:09] Art Bell:  
+Right.
+
+[02:21:10] Cody Lundin:  
+And realize that everyone's going to be really scared. So that's where the psychology comes in, and the physics of heat loss and gain regarding hypo- and hyperthermia are key. And that's again, we go back to my homestead, or the right clothing, and the right environment, or the sleeping bag you brought with you, etc. Because a grid down situation in the winter time in Minnesota is much different than a grid down situation in June in Phoenix. So you know, it's these catastrophes like in France where they had the grid down in August when most people were on vacation because that's how they do things there. Thousands of people died in their apartments, Art, of hyperthermia and dehydration.
 
 [02:21:48] Art Bell:  
 Oh, I believe it.
@@ -2020,7 +2056,16 @@ We're not talking outdoor survival skills here. I'm talking about keeping your l
 All right, we are so out of time. Michelle, I know, is in Japan. Hi, Michelle. Do you have a quick question? I hope.
 
 [02:22:40] Caller 4 (Michelle):  
-I do. I mostly food and water are not really a problem for me here. If there's ever a big earthquake, and neither is tsunamis. But about staying warm, how do you stay warm? A quick, simple tip for how you stay warm in an apartment building, especially with me because I have the tatami mat floors, which could catch fire easily.
+I do. I mostly food and water are not really a problem for me here. If there's ever a big earthquake, and neither is tsunamis. But about staying warm, how do you stay warm in- A quick, simple tip for how you stay warm in an apartment building.
+
+[02:22:54] Art Bell:  
+Okay.
+
+[02:22:54] Cody Lundin:  
+Clothing.
+
+[02:22:54] Caller 4 (Michelle):  
+Especially with me because I have the tatami mat floors, which could catch fire easily.
 
 [02:22:58] Art Bell:  
 Okay.

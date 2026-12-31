@@ -326,7 +326,7 @@ My best guess is they haven't evaluated the situation yet, and they're reserving
 Now, see, this is interesting because if we can flash back to some reality, back in '98, when finally, after enormous efforts from this audience, from the Bell audience, thousands of faxes, tens of thousands, were dumped on Dan Goldin's floor to get the face on Mars in Cydonia re-imaged by Mars Surveyor.
 
 [00:14:31] Art Bell:  
-Right, and we got the chat box.
+Right, and we got the cat box.
 
 [00:14:32] Richard C. Hoagland:  
 After the images came out. NASA very carefully said politically to the press it would have no official comment.
@@ -352,8 +352,11 @@ No man, but people like [unclear: Edwin Albee] and you know many others, Mike Ca
 [00:15:48] Art Bell:  
 It is bizarre.
 
+[00:15:50] David Giammarco:  
+Oh, absolutely!
+
 [00:15:50] Richard C. Hoagland:  
-Oh, absolutely! Unless boys and girls, we've been right all along. This is really something on Mars, and NASA has now got egg all over its face because somebody has pulled a real switcheroo. And Disney, which used to be in their camp, absolutely 100%, 24 karat gold, has suddenly turned on NASA.
+Unless, boys and girls, we've been right all along. This is really something on Mars, and NASA has now got egg all over its face because somebody has pulled a real switcheroo. And Disney, which used to be in their camp, absolutely 100%, 24 karat gold, has suddenly turned on NASA.
 
 [00:16:09] Art Bell:  
 All right, on that note, gentlemen, hold on. Break here at the bottom of the hour. Oh, such intrigue! Well, that puts people in the theater, doesn't it? And I know I'll be there. Mission to Mars coming up, released tomorrow, everywhere.
@@ -547,7 +550,7 @@ Really?
 Yeah, but he did confirm that he was there on set with Brian, his brother.
 
 [00:26:37] Richard C. Hoagland:  
-Now, this of course makes it even more interesting because we have speculated that somehow in the relationship between De Palma and his brother and Enterprise, Brian De Palma got a lot of background information on what we have really figured out about Cydonia, which then somehow will wind its way into this film. And one of the reasons I urge you to go is we're going to have a great game next week with how many Enterprise Mission research points can you find buried in various aspects of this interesting, you know, feature film? We now know we've got eyewitness testimony that Bruce was on the set not once but several times. Now I can reveal tonight that this is a major piece of information because from the conversations I had with Bruce, there was a lot of, shall we say, distance between the two brothers. Initially, when I met Bruce, obviously you know the name was familiar, and I was thinking in terms of a film someday, maybe made by Brian De Palma. You know, history is incredibly ironic sometimes, and Bruce quickly disabused me of this idea, saying very flatly, he said, "My brother and I do not understand. I'll come to terms on almost anything. We do not see eye to eye. We barely even speak. But sometime between that conversation, which was years ago, and the time that Bruce died, quite suddenly, he somehow made up with his brother and was invited to be an integral part of this film. And so when I see, in terms of this trailer, some of the most remarkable things that Enterprise has done quietly and not put out there in public, I am very intrigued to know what else is in the film that people would not recognize unless they were intimately familiar with the work of the Enterprise mission.
+Now, this of course makes it even more interesting because we have speculated that somehow in the relationship between De Palma and his brother and Enterprise, Brian De Palma got a lot of background information on what we have really figured out about Cydonia, which then somehow will wind its way into this film. And one of the reasons I urge you to go is we're going to have a great game next week with how many Enterprise Mission research points can you find buried in various aspects of this interesting, you know, feature film? We now know we've got eyewitness testimony that Bruce was on the set not once but several times. Now I can reveal tonight that this is a major piece of information because from the conversations I had with Bruce, there was a lot of, shall we say, distance between the two brothers. Initially, when I met Bruce, obviously you know the name was familiar, and I was thinking in terms of a film someday, maybe made by Brian De Palma. You know, history is incredibly ironic sometimes, and Bruce quickly disabused me of this idea, saying very flatly, he said, "My brother and I do not understand or come to terms on almost anything. We do not see eye to eye. We barely even speak." But sometime between that conversation, which was years ago, and the time that Bruce died, quite suddenly, he somehow made up with his brother and was invited to be an integral part of this film. And so when I see, in terms of this trailer, some of the most remarkable things that Enterprise has done quietly and not put out there in public, I am very intrigued to know what else is in the film that people would not recognize unless they were intimately familiar with the work of the Enterprise mission.
 
 [00:28:19] David Giammarco:  
 Well, nineteen point five sure pops up a lot.
@@ -583,10 +586,10 @@ Okay. Well, the folks at the Other Side, who really are creative geniuses, a who
 Yeah, and you better listen to the trailer we've got up on your website right now, too, David. Richard had a really serious brush with the Grim Reaper. He had a heart attack. I guess you know about that, right?
 
 [00:30:52] David Giammarco:  
-Yeah, yeah. I told you about that.
+Yes, yeah.
 
 [00:30:52] Art Bell:  
-You know, if he had bit the dust back then, at the end of this movie, would it have said, “Richard”?
+I told you about that. You know, if he had bit the dust back then, at the end of this movie, would it have said, “Richard”?
 
 [00:31:03] David Giammarco:  
 Well, since NASA was behind this film, I don't know. We'd have to defer to Richard on that one.

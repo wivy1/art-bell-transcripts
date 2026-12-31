@@ -837,7 +837,7 @@ Hi. Did you say Sandra?
 I did.
 
 [00:34:49] Caller 17 (Sandra):  
-Hi. All right. I just want to say hi to the BellGab listeners.
+Hi, Art. I just want to say hi to the BellGab listeners.
 
 [00:34:54] Art Bell:  
 Okay.
@@ -1275,7 +1275,13 @@ Yes.
 For-
 
 [00:48:44] Art Bell:  
-To judge, to judge people's, you know, stories.
+To judge-
+
+[00:48:44] Caller 21 (Sharon):  
+For your show-
+
+[00:48:45] Art Bell:  
+To judge people's, you know, stories.
 
 [00:48:49] Caller 21 (Sharon):  
 Oh, well, what I'll do is because I have two ears and one mouth, maybe I'll listen.
@@ -1857,10 +1863,16 @@ Is it the truth or is it absolute trash?
 Okay, Art, just let me preface. Okay, rewind, fast forward 25 years. I'm in France, going to the Moulin Rouge. Same thing happens. Two gorgeous tall ladies walked up.
 
 [01:06:20] Art Bell:  
-No, no, no, no, no. No, don't, no, no, no. You can't tell two stories. No, Is it?
+No, no, no, no, no. No, don't, no, no, no. You can't tell two stories.
 
-[01:06:26] Caller 28 (Manila Thrilla):  
-I said no. So it's true, Art.
+[01:06:23] Caller 28 (Manila Thrilla):  
+I said no.
+
+[01:06:23] Art Bell:  
+No, uh-uh, uh-uh. Is it?
+
+[01:06:25] Caller 28 (Manila Thrilla):  
+So, I said no. So it's true, Art.
 
 [01:06:27] Art Bell:  
 It's true.
@@ -2001,7 +2013,13 @@ All right, that is four jurors saying absolute truth. So what is it, caller? Tru
 Glad you took my call. Good talking to you again. I'm a fellow Trumpian.
 
 [01:10:00] Art Bell:  
-Wait a minute! Wait! Wait! Wait! Wait! Wait! Wait! Wait! Is it truth the story? Is it truth or trash?
+Wait a minute! Wait! Wait!
+
+[01:10:01] Caller 21 (Sharon):  
+True? Wait!
+
+[01:10:01] Art Bell:  
+Wait! Wait! Wait! Wait! Wait! Is it truth the story? Is it truth or trash?
 
 [01:10:05] Caller 29 (Ralph):  
 Yes, it's true.
@@ -3618,16 +3636,25 @@ I'm going to say true as well, just because that the guy I heard the interview a
 It does, Terry.
 
 [02:01:25] Caller 23 (Lewis):  
-It does. Kind of weird. Okay.
+It does. Kind of weird.
 
-[02:01:28] Caller 40 (Terry):  
-I think this is a masterfully constructed lie.
+[02:01:27] Caller 40 (Terry):  
+Okay, I think this is a masterfully constructed lie.
 
 [02:01:33] Art Bell:  
 Okay.
 
+[02:01:34] Caller 21 (Sharon):  
+What?
+
 [02:01:35] Caller 40 (Terry):  
-He's crafted it so well, and he's got you to buy in on it, kind of on a personal level. Yeah, you're right. You might know, and everything. I'm going to say, I'm going to say trash.
+He's crafted it so well, and he's got you to buy in on it, kind of on a personal level.
+
+[02:01:40] Art Bell:  
+Yeah, you're right.
+
+[02:01:41] Caller 40 (Terry):  
+You might know, and everything. I'm going to say, I'm going to say trash.
 
 [02:01:44] Art Bell:  
 Okay. All right. You've said it. Ed?
@@ -3773,7 +3800,7 @@ Whatever.
 I knew it. I knew it. I knew it.
 
 [02:08:47] Caller 47 (Amy):  
-It was voted like one of the worst movies of all time.
+It was voted like one of the worst movies of all time. But I love it.
 
 [02:08:48] Art Bell:  
 I told the man when there was no cell service, I knew it. All right. Thank you, Amy. And this is one where you can make up what you want to make up, it's just fine. Let's go to Mark. Hello, Mark. Hello, Mark. Going once, Mark. Going twice, gone. Looks like it's going to be Richard. Hello, Richard.

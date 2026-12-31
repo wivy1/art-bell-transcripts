@@ -1751,10 +1751,10 @@ Sell-
 A lot of us have just radios.
 
 [01:45:34] Art Bell:  
-Do you mean-
+You mean-
 
 [01:45:34] Caller 21 (Igor):  
-You know, I don't have television.
+You know, I don't even have a television.
 
 [01:45:35] Art Bell:  
 Do you mean selling stuff that costs 20 bucks or less?

@@ -52,11 +52,20 @@ Well, we just went through a period of about a week, Whitley, of very fast parti
 [00:04:39] Whitley Strieber:  
 Maybe it built up a static charge in there.
 
+[00:04:41] Art Bell:  
+Yeah.
+
 [00:04:42] Whitley Strieber:  
 That's certainly a possibility.
 
 [00:04:43] Art Bell:  
-Well, you just gave me more information already than I had about Telstar, so that's interesting. Anyway, in the world of UFOs.
+Well, you just gave me more information already than I had about Telstar, so that's interesting.
+
+[00:04:48] Whitley Strieber:  
+Yeah.
+
+[00:04:49] Art Bell:  
+Anyway, in the world of UFOs.
 
 [00:04:50] Whitley Strieber:  
 Well, in the world of UFOs, a very interesting thing happened last October. In my journal on my website, I asked the question: Would 2003 be the year of the alien? And it has turned out to be quite a year. The reason I asked the question was simple. Back in the '60s, Jacques Vallée, the great UFO researcher, discovered what he called the Mars effect, and that is that UFOs increase in intensity activity intensity when Mars is closest to the Earth.
@@ -363,7 +372,7 @@ If the world of the spirit is real, and personally, I'd be very amazed if it was
 Now it's just ordinary. You and I can do it. We're doing it now. But and it's the same with this technology. If the soul exists, can penetrate that level of reality, and maybe in their case that's happened. Maybe they've done that. Maybe they are the barrier between the worlds. The unknown country is no longer unknown to them.
 
 [00:33:42] Art Bell:  
-Maybe that's all right. I don't know. I, I-
+Maybe that's all right. I don't know. I just know
 
 [00:33:45] Whitley Strieber:  
 I don't know about it.
@@ -993,7 +1002,7 @@ Yeah. Oh, yeah.
 Okay, there to visit, like a familiar, and it's like a spy.
 
 [01:17:27] Art Bell:  
-God knows, there's-
+God knows there's re- there's plenty of that.
 
 [01:17:28] Evelyn Paglini:  
 Like remote viewing?
@@ -1228,6 +1237,9 @@ Gotcha.
 
 [01:30:53] Evelyn Paglini:  
 Once you have dressed the candle, and there's a particular way of doing it. All right, you would hold the candle in the center, and after you have put the essential oils on your power hand-that means if you're left-handed or right-handed-you would put the essential oils in the first three fingers of your power hand. You would pick up the image candle, holding it in the center. I'll tell you about the center later. You're going to slide your hand from the center to the top of the head, from the center to the bottom of the feet. Then you're going to consecrate the image candle, first in your first and last name, and then in his first and last name.
+
+[01:31:32] Art Bell:  
+Uh-huh.
 
 [01:31:33] Evelyn Paglini:  
 Now there are specific words. Those words would be, are you ready, Art?
@@ -1627,6 +1639,9 @@ With all the different things that people were seeing, he actually went through 
 [01:53:32] Evelyn Paglini:  
 Can I do something first?
 
+[01:53:33] Art Bell:  
+Of course.
+
 [01:53:34] Evelyn Paglini:  
 We did not finish the love ritual.
 
@@ -1949,10 +1964,7 @@ Are those the words of somebody who made a mistake?
 No, not somebody who made a mistake. Somebody who practices.
 
 [02:05:50] Art Bell:  
-I understand.
-
-[02:05:51] Caller 3 (Amber):  
-Well, I.
+I understand. Well, I-
 
 [02:05:53] Caller 3 (Amber):  
 You know, we all make some mistakes, but I've always been very cautious all my life, even when I was not a practicing,
@@ -2224,10 +2236,22 @@ Yeah.
 Okay.
 
 [02:21:20] Caller 5 (Tammy):  
-Very quick. If I'm at my where I work at, it is a very active place spiritually, and but there's a lot of negativity in there too.
+Very quick. If I'm at my where I work at, it is a very active place spiritually.
+
+[02:21:26] Evelyn Paglini:  
+Mm-hmm.
+
+[02:21:26] Caller 5 (Tammy):  
+And, but there's a lot of negativity in there too.
 
 [02:21:29] Evelyn Paglini:  
-A lot. Rosemary oil, yarrow grass brew, old oles, sprinkle them around. Protection on. Put it around your cubicle, around your domain. If you have problems on a problematic area, use High John the Conqueror to solve problems, but if it's just to remove negativity, I would use Rose Geranium, Rosemary, Verb, Frankincense. Any one of those will put up a shield of protection and will remove negativity and only bring in balance and that which is of the spirit of good.
+Mm-hmm.
+
+[02:21:29] Caller 5 (Tammy):  
+A lot.
+
+[02:21:30] Evelyn Paglini:  
+Rosemary oil, five finger grass, rue, boldo leaves, sprinkle them around. Protection on. Put it around your cubicle, around your domain. If you have problems on a problematic area, use High John the Conqueror to solve problems, but if it's just to remove negativity, I would use Rose Geranium, Rosemary, Verb, Frankincense. Any one of those will put up a shield of protection and will remove negativity and only bring in balance and that which is of the spirit of good.
 
 [02:22:03] Caller 5 (Tammy):  
 Okay, and from where I work, is that where something could have, like, atta- you know, leeched on me?
@@ -2403,8 +2427,8 @@ Yikes!
 [02:27:30] Evelyn Paglini:  
 In other words, there have been people who have tried to remove themselves from a group or a cult or a society.
 
-[02:27:37] Caller 7:  
-Yes,
+[02:27:37] Art Bell:  
+Yes.
 
 [02:27:37] Evelyn Paglini:  
 And have started to give out information about that society and its agenda, and they have been killed mysteriously by some animal that escaped from a carnival or a zoo.
@@ -2733,13 +2757,16 @@ I have certainly consulted on many others, but this one was tremendous only beca
 Oh no, ma'am. I mean, how many children have you removed before?
 
 [02:45:05] Evelyn Paglini:  
-Oh,
+Oh, from other places like that?
 
 [02:45:06] Caller 11 (Spike Mike):  
-From other places like that.
+Yes, ma'am.
+
+[02:45:07] Art Bell:  
+Yes.
 
 [02:45:07] Evelyn Paglini:  
-Yes, several.
+Several.
 
 [02:45:09] Art Bell:  
 Wow.

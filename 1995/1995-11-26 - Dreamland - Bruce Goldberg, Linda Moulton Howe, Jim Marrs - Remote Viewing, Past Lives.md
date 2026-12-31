@@ -1096,7 +1096,19 @@ You're just watching it. If you turn your head away and don't watch the experime
 Yeah, but there's a delay. We must delineate between the physical sciences and the kind of science you are talking about.
 
 [01:13:38] Bruce Goldberg:  
-This is a physical science. Quantum physics is a proven hard science. Yes, just as electronics, it just as physics and just as a medicine.
+This is a physical science. Quantum physics -
+
+[01:13:39] Art Bell:  
+Well -
+
+[01:13:39] Bruce Goldberg:  
+Is a proven hard science.
+
+[01:13:41] Art Bell:  
+Yes, oh, yes.
+
+[01:13:41] Bruce Goldberg:  
+Just as electronics, just as physics and just as medicine, just as -
 
 [01:13:44] Art Bell:  
 Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
@@ -1683,7 +1695,7 @@ Every one of them chose to die, every single one of them. You choose the moment 
 Incredible thing to say.
 
 [01:51:32] Bruce Goldberg:  
-Well, it's also true, though. It's based upon not only my research but also my colleagues in the field will tell you that too. Is because, comically, the rules of karma is that see, the rules of karma says that you really do have complete control over your destiny, and that's the only incentive to be a quality citizen and to empower yourself, because if you had no control, then nobody would give a flying hoot, and everybody would just go killing each other and just making all kinds of breaking all kinds of laws, because they wouldn't have to pay for them. If you choose them and have to actually take amends to everything that you do, that's the ultimate. Cosmic justice is the ultimate law of the universe, and the ultimate, the only way we can actually keep our society and our civilization intact.
+Well, it's also true, though. It's based upon not only my research but also my colleagues in the field will tell you that too. Is because, comically, the rules of karma is that see, the rules of karma says that you really do have complete control over your destiny, and that's the only incentive to be a quality citizen and to empower yourself, because if you had no control, then nobody would give a flying hoot, and everybody would just go killing each other and just making all kinds of breaking all kinds of laws, because they wouldn't have to pay for them. If you choose them and have to actually take amends to everything that you do, that's the ultimate. Karmic justice is the ultimate law of the universe, and the ultimate, the only way we can actually keep our society and our civilization intact.
 
 [01:52:08] Art Bell:  
 All right, fascinating, doctor. We're out of time. I'm sorry, it has been wonderful. You know, we'll have you back again, and we sure have ended it at a fascinating point, doctor. Thank you.

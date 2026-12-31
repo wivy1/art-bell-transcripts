@@ -5,13 +5,19 @@
 **Topic:** Portland Book Signing  
 
 [00:00:00] Art Bell:  
-For all of you on the West Coast who just joined us this hour, as you know, there was a book signing in Portland at the convention center this last Saturday, and I flew up to Portland. I had no idea, no idea what to expect, and I surely was blown away by what happened. At any rate, one of my life helpmates was a big help up in Portland, and I'm sure I've forgotten people to thank and all the rest of it. But I wanted to bring my wife Ramona on here for a second. She was there throughout the entire ordeal, and so you're on the air.
+For all of you on the West Coast who just joined us this hour, as you know, there was a book signing in Portland at the convention center this last Saturday, and I flew up to Portland. I had no idea, no idea what to expect, and I surely was blown away by what happened. At any rate, one of my life helpmates was a big help up in Portland, and I'm sure I've forgotten people to thank and all the rest of it. But I wanted to bring my wife Ramona on here for a second. She was there throughout the entire ordeal, and so you're on the air, hon.
 
 [00:00:38] Ramona Bell:  
 All the way through it.
 
 [00:00:39] Art Bell:  
 All the way through it.
+
+[00:00:39] Ramona Bell:  
+All the way through it.
+
+[00:00:40] Art Bell:  
+Yep.
 
 [00:00:40] Ramona Bell:  
 Absolutely, from 4 o'clock in the morning when I got up to get us packed and ready to go, we were on the move. And believe it or not, ladies and gentlemen, this poor man did not sleep for more than 24 hours. It had-I think it was 28 altogether-by the time he did finally go to bed. And it-it was-it was an experience. More than anything else, we had no idea that it would be like this. At first, when we got to the airport, the report was there were 50 people in front of the convention center, and we figured, oh well, this will be very very easy, and we can work our way through it.
@@ -46,8 +52,8 @@ Maybe we can handle that.
 [00:02:07] Ramona Bell:  
 Maybe we can handle that. We start off the book signing, and I'm sitting with Art for about an hour at the table, and here comes our publisher Warner. Warner sits down next to me and whispers in my ear, "Outside, the line goes down the sidewalk and around the corner." And I said, "Well, I have to see this." We were taking pictures of the crowd as well, and I wanted to go outside and take some pictures of the people who were waiting in line. I figured we could handle it if that's all there were were people who just went around the corner. And unfortunately, as I was walking out of the convention center and watching this line snake back and forth and back and forth, it reminded me of the days in 1975 when I waited in line to get tickets to see a Who concert at the California at a California Jam, and the line went on forever. And to be honest with you, I wouldn't wait in line to see us for six hours.
 
-[00:03:07] Art Bell:  
-And that is how long people waited.
+[00:03:06] Art Bell:  
+Yeah, I wouldn't- And that is how long people waited.
 
 [00:03:09] Ramona Bell:  
 Really.
@@ -58,7 +64,13 @@ Six hours, a lot of people.
 [00:03:10] Ramona Bell:  
 Really.
 
-I went outside, took pictures of the crowd out there, and waved a little bit, and walked back in the doors. And as I was coming back down the stairs, I started to encounter people who recognized who I was, and it's kind of hard to believe because I look a little bit different than I did in the picture in the book, but people still recognize me. So I started autographing books, and I noticed that more people were starting to crowd around me to get their books autographed. So security kindly came up and asked everybody to be patient and wait. They would get inside to get their autographs in there and escorted me back in next to Art, and when we when I got back, all of a sudden I started noticing things accumulating on the table, little pile of mints. Picture Barbra Streisand was there before I left the table, but then all of a sudden we started acquiring little things. People brought in little pins for Art to wear, beautiful, beautiful little pins, little kitty pins made out of glass. A lady and her son brought in a genuine handmade sculpted Oregon raindrop,
+I went outside, took pictures of the crowd out there, and waved a little bit, and walked back in the doors. And as I was coming back down the stairs, I started to encounter people who recognized who I was, and it's kind of hard to believe because I look a little bit different than I did in the picture in the book, but people still recognize me. So I started autographing books, and I noticed that more people were starting to crowd around me to get their books autographed. So security kindly came up and asked everybody to be patient and wait. They would get inside to get their autographs in there and escorted me back in next to Art, and when we when I got back, all of a sudden I started noticing things accumulating on the table, little pile of mints. Picture Barbra Streisand was there before I left the table, but then all of a sudden we started acquiring little things. People brought in little pins for Art to wear.
+
+[00:04:07] Art Bell:  
+Beautiful ones.
+
+[00:04:08] Ramona Bell:  
+Beautiful little pins, and little kitty pins made out of glass. A lady and her son brought in a genuine handmade sculpted Oregon raindrop,
 
 [00:04:17] Art Bell:  
 Gigantic.

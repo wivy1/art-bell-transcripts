@@ -322,11 +322,11 @@ We have been through a lot of hell, absolutely. One thing that I'd like to talk 
 [00:53:25] Art Bell:  
 Yeah, I haven't mentioned that to the audience yet, but yes, indeed, Jonathan. Since the last broadcast, right?
 
-[00:53:31] Jonathan Reed:  
-Yeah,
+[00:53:33] Jonathan Reed:  
+Yes.
 
 [00:53:33] Art Bell:  
-Robert.
+Robert? And-
 
 [00:53:34] Robert Raith:  
 This was shortly after we had left San Diego.
@@ -2218,7 +2218,7 @@ Or a door,
 Or a door.
 
 [02:38:46] Robert Raith:  
-And we don't know if these symbols are words.
+And we don't know if these symbols, Art, are words.
 
 [02:38:50] Jonathan Reed:  
 Well, we do know one thing: that when that symbol, which is a literally a button, this thing is a controller of sorts,

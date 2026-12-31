@@ -1370,7 +1370,13 @@ You're on the new coastline.
 On the new coastline.
 
 [01:47:55] Art Bell:  
-Yeah, you are. You are. If you look at the map, you're on the new coastline. So you're on the new high high high-priced property.
+Yeah, you are.
+
+[01:47:56] Lori Toye:  
+On the new coastline.
+
+[01:47:57] Art Bell:  
+You are. If you look at the map, you're on the new coastline. So you're on the new high high high-priced property.
 
 [01:48:03] Caller 7:  
 We're going to have beachfront property after all.
@@ -1805,7 +1811,7 @@ That's P-A-Y-S-O-N, Payson.
 Yes. 85547, and again that's post office box 2511, Payson, Arizona 85547.
 
 [02:18:29] Art Bell:  
-Okay, well, you know, as always, it has been such a pleasure having you on.
+Okay, well, you know, as always, it has been such a pleasure having you on, Lori. I've-
 
 [02:18:35] Lori Toye:  
 Oh, and thank you for having me on again. I so appreciate it.

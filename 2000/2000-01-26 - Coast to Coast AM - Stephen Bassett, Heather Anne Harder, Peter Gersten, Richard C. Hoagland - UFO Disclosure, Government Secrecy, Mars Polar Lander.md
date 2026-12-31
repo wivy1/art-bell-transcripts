@@ -494,10 +494,7 @@ Well, here we are, gentlemen, and it's Disclosure 2000. It was Disclosure 99. Th
 Well, there's much to talk about. Just to bring your audience back up to speed again, disclosure is formal acknowledgement of the government of the extraterrestrial presence. I had predicted it would happen about a year before the primaries. It didn't, and I believe the reason was the president, who needed to be involved and could have significantly affected the willingness of any certain committee chairs to act, was taken out of the game by scandal and an impeachment, and then the political aspirations of his wife. These were major, unprecedented events that affected everything going on in this town, and they were unforeseen. However, we're still in the game, and a lot is going to happen this year. I'd like to throw the ball, if I may, right to Peter, who I think has got some things going on right now and is considering a pretty interesting strategy. Can you talk about that?
 
 [00:57:00] Peter Gersten:  
-It depends what the strategy is.
-
-[00:57:02] Peter Gersten:  
-But first of all, I want to thank you, Stephen, for the award you just bestowed on the CAUS website. The extra award that's great, and people can see that award by going to the CAUS website. And there's a link to Steve's website. And I want to commend you, Stephen, also on the get out the questions that you sent me a fax of, which are the UFO ET related questions with follow-ups for the national candidates. I think that's an excellent strategy. I think that each of the websites devoted to the UFO phenomena should have those questions on their websites, and the people should download those questions and take them to the town meetings, to the debates, to the caucuses, wherever they go.
+It depends what the strategy is. But first of all, I want to thank you, Stephen, for the award you just bestowed on the CAUS website. The extra award that's great, and people can see that award by going to the CAUS website. And there's a link to Steve's website. And I want to commend you, Stephen, also on the get out the questions that you sent me a fax of, which are the UFO ET related questions with follow-ups for the national candidates. I think that's an excellent strategy. I think that each of the websites devoted to the UFO phenomena should have those questions on their websites, and the people should download those questions and take them to the town meetings, to the debates, to the caucuses, wherever they go.
 
 [00:57:44] Art Bell:  
 Okay, they're on what website now?
@@ -914,10 +911,13 @@ The fact of the matter is that there is a trend, and the press are going to say,
 It's even entertaining, and they'll like that.
 
 [01:34:22] Richard C. Hoagland:  
-Of course.
+Of course. And I am sure there are very innovative people who are listening tonight who have their own experiences, who had their own experiences in the military where they were told to shut up, or who are airline pilots and were told you don't want to report that, et cetera, et cetera, et cetera. Let me turn the subject here a little bit differently. I want to ask Steve a question. When you define disclosure, Stephen,
 
-[01:34:24] Richard C. Hoagland:  
-And I am sure there are very innovative people who are listening tonight who have their own experiences, who had their own experiences in the military where they were told to shut up, or who are airline pilots and were told you don't want to report that, et cetera, et cetera, et cetera. Let me turn the subject here a little bit differently. I want to ask Stephen a question. When you define disclosure, Stephen, you define it very carefully that the government officially admits the UFO presence in our midst right now.
+[01:34:46] Stephen Bassett:  
+Mm-hmm.
+
+[01:34:46] Richard C. Hoagland:  
+You defined it very carefully that the government officially admits the UFO presence in our midst right now.
 
 [01:34:53] Stephen Bassett:  
 Right.
@@ -2056,7 +2056,10 @@ Cold weather survival, cold winter. It's for you know pilots get it. I guess air
 Yeah, but wait, wait, wait! The shuttle cannot get to those latitudes. There's never a shuttle mission that will ever come down in those latitudes.
 
 [02:34:21] Art Bell:  
-You know what? He's right about that. You know-
+You know what? He's right about that.
+
+[02:34:22] Caller 2 (Missing Learjet Tim):  
+You know, that's-
 
 [02:34:22] Richard C. Hoagland:  
 Why are they testing in those latitudes? What do they expect to be doing?
@@ -2095,7 +2098,7 @@ Oh yeah, that's true too. But this is a real thing. But a question that basicall
 Yeah, but remember we're not talking about the official big agency. We're talking tiny rogue elements within it that are twisting and manipulating and pulling strings. And the guy right next to these people doesn't even know they're playing on another team.
 
 [02:35:26] Caller 2 (Missing Learjet Tim):  
-Well, how about Dan Goldin? Wouldn't he know? I mean, he's the guy.
+Well, how about Dan Goldin? Wouldn't he know? I mean, he's the head guy.
 
 [02:35:29] Richard C. Hoagland:  
 Why?
@@ -2104,10 +2107,10 @@ Why?
 He'd have to be in on it.
 
 [02:35:31] Richard C. Hoagland:  
-How would he know? Yeah.
+How would he know?
 
-[02:35:32] Richard C. Hoagland:  
-Hey, Art.
+[02:35:32] Caller 2 (Missing Learjet Tim):  
+Yeah. Hey, Art.
 
 [02:35:33] Art Bell:  
 Yes.

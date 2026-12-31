@@ -301,6 +301,9 @@ It happened
 [00:14:11] Stephanie:  
 Two years ago.
 
+[00:14:13] Art Bell:  
+Uh...
+
 [00:14:14] Stephanie:  
 So I don't know, you know, it's a lot-a bunch of different things here.
 
@@ -331,11 +334,14 @@ You know, to see if there's something in this house, because there's a lot of st
 [00:15:02] Art Bell:  
 How frequent is all this going on? How frequently?
 
-[00:15:05] Art Bell:  
+[00:15:05] Stephanie:  
+Um.
+
+[00:15:06] Art Bell:  
 An investigator would ask.
 
 [00:15:07] Stephanie:  
-It's a lot in the summer months, you know. My daughter, I had gotten her two Teletubbies. Was it last summer from a yard sale?
+It's, it's period- it's, it's, it's a lot in the summer months, you know. My daughter, I had gotten her two Teletubbies. Was it last summer from a yard sale?
 
 [00:15:16] Art Bell:  
 Yes.
@@ -2589,7 +2595,7 @@ Well, the fact is-
 He doesn't need much sleep.
 
 [02:39:21] H. Paul Shuch:  
-He didn't stop at one, and I can't imagine a divine creator stopping at one.
+We didn't stop at one, and, and I can't imagine a divine creator stopping at one.
 
 [02:39:29] Stanton Friedman:  
 Good analogy. I think there's life all over the place, and I think some of it's coming here, and it's time we recognize that as part of our view of the universe. It's not they're out there and here we are, and never the twain shall meet, sort of Kipling revised, but

@@ -556,7 +556,7 @@ We have not looked at anything that we have not looked at the situation beyond t
 How far off is it?
 
 [00:59:22] Edward A. Dames:  
-Oh, it looks like it's within the next several years. We're coming up real close. One of the things that Syntek is doing now is establishing milestones along a timeline, so that when one event occurs, people will know that what the next one is and the time between them, so that they can prepare. Prepare meaning take your babies off the cow's milk, start digging under the ground because the heavy winds are coming, move from one area to another because you'll have no fresh water. Those kind of things.
+Oh, it looks like it's within the next several years. We're coming up real close. One of the things that PSI TECH is doing now is establishing milestones along a timeline, so that when one event occurs, people will know that what the next one is and the time between them, so that they can prepare. Prepare meaning take your babies off the cow's milk, start digging under the ground because the heavy winds are coming, move from one area to another because you'll have no fresh water. Those kind of things.
 
 [00:59:51] Art Bell:  
 Uh-huh. I guess you can look right to the future and left to the past. Is it possible? The past, of course, is known. It's a known quantity. So I would think that as you look into the past with your trainees, with your residents, you can calibrate what you do to the left, can't you?

@@ -189,10 +189,7 @@ I noticed down here at the bottom, Bob wrote, "Hi guys, meaning Ramona and mysel
 Call the Wild Card Lines, area 702-727-1295.
 
 [00:29:11] Art Bell:  
-No, no, no, no, no, no. No.
-
-[00:29:13] Art Bell:  
-Charlie.
+No, no, no, no, no, no. No. Charlie.
 
 [00:29:14] Caller 3 (Charlie):  
 Not supposed to do that.
@@ -492,16 +489,16 @@ Gemini.
 So that means you get along with everybody.
 
 [00:35:56] Art Bell:  
-I don't know about that. Well,
+I don't know about that.
 
 [00:35:58] Caller 6 (Gale):  
-Anyway, thank you, Art,
+Well, anyway, thank you, Art,
 
 [00:35:59] Art Bell:  
 Well, thank you.
 
 [00:36:00] Caller 6 (Gale):  
-This is Gale from Denver. We love you.
+For everything. This is Gale from Denver. We love you.
 
 [00:36:03] Art Bell:  
 Thank you, Gale.
@@ -1166,7 +1163,7 @@ Well, I don't want dreams like symbolic dreams and stuff. I want real, real visi
 You mean prophetic dreams?
 
 [00:54:53] Caller 13:  
-Yeah, dreams with the meeting. I don't want to sit and decipher. You know that I see the color red all the time or something like that. You know.
+Yeah, dreams with meaning. I don't want to sit and decipher, you know, that I see the color red all the time or something like that. You know.
 
 [00:55:02] Art Bell:  
 I mean, what if what if that's all a person's got?
@@ -1966,10 +1963,7 @@ Well, I should have asked him exactly how he nails down the timeline, but he see
 He certainly did. It's very scary. I hope that half the scary things that you discuss on your show don't come true. It's been nice talking to you, Art.
 
 [01:24:45] Art Bell:  
-Thank you, my friend.
-
-[01:24:46] Art Bell:  
-And by the way, if you want a copy of the Major Dames's interview, which everybody is wanting, or the one previous to it, the previous night, you can get copies of shows that I do, interview programs. Maybe tomorrow night's Graham Hancock interview. We'll be back.
+Thank you, my friend. And by the way, if you want a copy of the Major Dames interview, which everybody is wanting, or the one previous to it, the previous night, you can get copies of shows that I do, interview programs. Maybe tomorrow night's Graham Hancock interview. We'll be back.
 
 [01:26:37] Art Bell:  
 Good morning everybody. I'm Art Bell, and we're roaring through the night. I just spent the better part of that newscast, the better part of it, concentrating on my remote viewing target. We're providing you with a remote viewing target. We're trying another remote viewing experiment. Still hyped up because of Major Dames's appearance here, and so I've got an item that I brought into the room that nobody could guess in a million years, unless you really can see it. And what I suggest is you draw it or send me email. Fax it to me. My fax number is area code 702-727-8499. Draw what you think you see. 702-727-8499. If anybody hits this, then there is no doubt about it. Remote viewing is real. Or send me email at the artbell at aol dot com. Artbell at aol dot com. And as much as I'm able during the show, I'm glancing over and really boring in and concentrating on this object. So email or fax if you can. Otherwise, the news of the day: ValuJet flies no more. The FAA shut them down at midnight. I guess that was Eastern time. And there's something about this that really bothers me. All of a sudden, ValuJet is not airworthy after they have checked after the fact of the crash. I remember the day after the crash, FAA said ValuJet has met all safety qualifications; they are safe to fly.
@@ -3653,8 +3647,14 @@ I'm fine.
 [02:23:34] Caller 83 (Sandman):  
 Hey, a few weeks ago I sent a little book off to you called Pandora's Clock.
 
-[02:23:39] Art Bell:  
-Oh, I've got it. I've got it. I'm reading it. No, I am reading it.
+[02:23:40] Art Bell:  
+Oh, I've got it.
+
+[02:23:42] Caller 83 (Sandman):  
+Read it yet?
+
+[02:23:42] Art Bell:  
+I've got it. I'm reading it. No, I am reading it.
 
 [02:23:43] Caller 83 (Sandman):  
 Do you like it thus far?

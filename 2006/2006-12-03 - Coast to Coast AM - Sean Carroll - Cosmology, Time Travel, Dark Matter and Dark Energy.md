@@ -90,10 +90,10 @@ Okay. Well, when I had the flu, I realized that I went from two packs of cigaret
 Congratulations.
 
 [00:30:19] Caller 2 (Russ):  
-Yeah. Now I realized that.
+Yeah. Now I realized that when I-
 
 [00:30:21] Art Bell:  
-That didn't. I had the flu too, buddy. When I came over here, you can't take an international plane flight like this without coming. And I had a bad case of the flu, and then several colds. And I still crave cigarettes, so I'm sorry it didn't work for me. I'm glad it worked for you.
+That didn't- I had the flu too, buddy. When I came over here, you can't take an international plane flight like this without coming. And I had a bad case of the flu, and then several colds. And I still crave cigarettes, so I'm sorry it didn't work for me. I'm glad it worked for you.
 
 [00:30:36] Caller 2 (Russ):  
 Well, did you have the flu though? I mean, I know you said you were sick.
@@ -981,6 +981,12 @@ You don't think dark energy could be mixed up with another universe, do you? And
 
 [01:54:17] Sean Carroll:  
 Well, we can reasonably measure it. We can't detect it except through its gravitational effect. But its gravitational effect is quite detectable, and we've measured how much there is.
+
+[01:54:26] Art Bell:  
+Oh yes.
+
+[01:54:27] Sean Carroll:  
+So-
 
 [01:54:27] Art Bell:  
 Yes, yes, but we really can't detect dark energy as such. It's kind of like we're detecting the fact that something's there, but we can't detect that something directly. We're just detecting the effect of it.

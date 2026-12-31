@@ -35,10 +35,10 @@ Well, it depends where you're positioned, I suppose. I mean, there are people th
 Well, Professor, your academic credentials in a big crisis for you were challenged by Harvard, and I talked to- I said a few minutes ago on the telephone, just before we got on the air, that I had spoken to your lawyer, and he said, "What lawyer?" And I said, "Well, the man who helped you or represented you when you were in that crisis, and his name is..."
 
 [00:07:28] John Mack:  
-Danny Sheehan, you're talking about...
+Oh, Danny Sheehan, you're talking about. Yeah.
 
 [00:07:29] Art Bell:  
-Yeah, Danny Sheehan, right.
+And Danny Sheehan, right.
 
 [00:07:30] John Mack:  
 Yeah. No, I mean, when I was thinking about like now, you know, lawyer. This was a few years back that he and I worked together on that, on my case, as they say.
@@ -122,7 +122,7 @@ Well, if I were to tell you that, and I just did at the beginning of the program
 It's like, you know, it's like a bleed-through of the barriers that have been set up in this culture. Because if you were to speak to a Native American medicine man about this, they'd say, "Well, what's the big deal?" I mean, we see these entities all the time. It's as if the rind, the- you know, like an orange has a thick skin around it. We have a kind of rind around us that has- so that this leaking through is alarming people. And I- but it's good. It's a breakdown of this. You know, I think it has to do in one way with the radical separation of church and state, because religion has been so associated with tyranny, intellectual tyranny and dominance and control over the many centuries that what is good about religion, the depth of understanding it can provide, the spiritual connection with a higher being or with a higher intelligence, that's all kind of been cut away. I mean, we give lip service to a belief in God, but I mean the real experience of the divine, that has been lost. So I think this- these aliens, whoever they are, one of the things that they seem to do is they break down, for the people that encounter them, this barrier between ourselves and the rest of the cosmos. So I think that's what's happening to these people that are emailing you.
 
 [00:19:31] Art Bell:  
-Do you have any idea why it's happening? As you point out, the indigenous peoples aren't surprised at all. Yes, I've spoken with them, but why would the barrier be breaking down to people who are, oh, I don't know, busy in the office every day, leading everyday lives, not Native Americans but modern Americans? Hold that one. We're at the bottom of the hour, Doctor. My guest is Professor John Mack, Harvard's John Mack, and we're talking about something I think incredibly important right now, and that is why whatever it is that's going on right now is going on. Why exponentially are we seeing more things suddenly? I don't know that there's an answer to that at all. At least not one we haven't understand yet. But it is happening. I'm Art Bell.
+Do you have any idea why it's happening? As you point out, the indigenous peoples aren't surprised at all. Yes, I've spoken with them, but why would the barrier be breaking down to people who are, oh, I don't know, busy in the office every day, leading everyday lives, not Native Americans but modern Americans? Hold that one. We're at the bottom of the hour, Doctor. My guest is Professor John Mack, Harvard's John Mack, and we're talking about something I think incredibly important right now, and that is why whatever it is that's going on right now is going on. Why exponentially are we seeing more things suddenly? I don't know that there's an answer to that at all. At least not one we have and understand yet. But it is happening. I'm Art Bell.
 
 [00:20:59] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -244,17 +244,17 @@ What would you bring to such an event?
 [00:42:37] John Mack:  
 What would who bring?
 
-[00:42:37] Art Bell:  
+[00:42:38] Art Bell:  
 You.
 
-[00:42:37] John Mack:  
+[00:42:39] John Mack:  
 Me personally?
 
-[00:42:38] Art Bell:  
+[00:42:39] Art Bell:  
 If you were asked to either testify personally as an expert or to bring witnesses, would you be able to do that?
 
 [00:42:47] John Mack:  
-Yeah, no. As I would take not just the arguments or the case, so to speak, as I tend to make it in my books or in talking here, but I would try to select certain individuals that have had the encounters and have them present their experiences and why they took it so seriously and how it affected their lives, and so that the fact that we're dealing with plausible, by and large, healthy, normal people from all parts of the society that this would get across, and so I would be the person, one of the people that would support the truth of the encounter, the facts of the encounters that are going on.
+Yeah, in other words, I would take not just the arguments or the case, so to speak, as I tend to make it in my books or in talking here, but I would try to select certain individuals that have had the encounters and have them present their experiences and why they took it so seriously and how it affected their lives, and so that the fact that we're dealing with plausible, by and large, healthy, normal people from all parts of the society that this would get across, and so I would be the person, one of the people that would support the truth of the encounter, the facts of the encounters that are going on.
 
 [00:43:31] Art Bell:  
 Just curious, and I suppose you'd be biased, but how would you imagine the result of such a confrontation? And it would be aired either on radio or television or somewhere we don't know yet. How would you imagine it would end up?
@@ -530,10 +530,10 @@ Oh, hi, my name is Leanne, and I'm from Kent, Washington.
 Yes.
 
 [01:09:56] Caller 1 (Leanne):  
-And I could easily be in one of your books, and I'm reading the second one, the Passport to the Cosmos, and find it very interesting. My question is, I've had interdimensional experiences most of my life, but it wasn't until your Abduction book that I realized what was wrong with me.
+And I could easily be in one of your books, and I'm reading the second one, the Passport to the Cosmos, and find it very interesting. My question is, I've had interdimensional experiences most of my life, but it wasn't until your Abduction book that I realized what was wrong with me. And-
 
 [01:10:14] John Mack:  
-It's not wrong with you.
+It's not wrong with you, okay?
 
 [01:10:16] Caller 1 (Leanne):  
 I'm saying it quite quote, you know. However, I've done a lot of work on myself. I still find it very difficult to get rid of the body trauma. I was pretty- it was pretty traumatic for me. And I still sometimes, in certain medical procedures and sexually, will start having flashbacks. So, do you have any suggestions on how to- Even though consciously I know what's going on, my body still goes through the moments, and I kind of freak out a little bit.
@@ -551,7 +551,19 @@ Feelings in their bodies. They sometimes will say, "Every cell in my body is vib
 I've seen a massage therapist for years. She's not- I mean, she knows about the phenomenon. It doesn't seem- does this ever go away? Is this something I'll have to just live with the rest of my life? Or-
 
 [01:11:59] John Mack:  
-I think that, yes. I mean, we often with the people we work with in- yes, it can go away. Yeah, that- the people, a lot of the people we work with, find a very great relief in their bodies with relaxation sessions that allow their body, the body, just to react and to express their emotion with the voice or let their body shake and let the energy pass through and move on. I mean, I- but you have to find somebody that can do that combination of relaxation and really what I call "hold the energy". In other words, really be present to the person as these very intense feelings come through emotionally and physically, and I don't know, where do you live?
+I think that, yes. I mean, we often with the people we work with in- yes, it can be relieved.
+
+[01:12:06] Caller 1 (Leanne):  
+It can go away. Okay.
+
+[01:12:07] John Mack:  
+Yeah.
+
+[01:12:08] Caller 1 (Leanne):  
+Okay.
+
+[01:12:08] John Mack:  
+That- the people, a lot of the people we work with, find a very great relief in their bodies with relaxation sessions that allow their body, the body, just to react and to express their emotion with the voice or let their body shake and let the energy pass through and move on. I mean, I- but you have to find somebody that can do that combination of relaxation and really what I call "hold the energy". In other words, really be present to the person as these very intense feelings come through emotionally and physically, and I don't know, where do you live?
 
 [01:12:50] Caller 1 (Leanne):  
 I live in Kent, Washington.

@@ -23,10 +23,7 @@ Yeah.
 Best all best talk show award, and I believe that it was the first time that that award was ever given to an outside show or a syndicated program. So we're pretty proud of it.
 
 [00:03:31] Linda Moulton Howe:  
-Well, it's great, and you know, last week on Dreamland, as we keep trying to stay at the edge of stories that are breaking on several fronts, ranging from
-
-[00:03:46] Linda Moulton Howe:  
-And the paranormal, too-the whole huge complex UFO phenomena, which now is featuring the possibility that we're actually being introduced to other life forms through autopsies that the government has hidden.
+Well, it's great, and you know, last week on Dreamland, as we keep trying to stay at the edge of stories that are breaking on several fronts, ranging from issues of near-death experiences and the paranormal to the whole huge complex UFO phenomena, which now is featuring the possibility that we're actually being introduced to other life forms through autopsies that the government has hidden.
 
 [00:04:00] Art Bell:  
 Before, and I know you're going to head away from this topic quickly because you've got something else. But before we leave the subject of the autopsy, we were talking, and I think we ought to share this with the audience. I've had various faxes saying, "Well, you know, this didn't look right" or "That didn't look right." But Linda, so far, and I have a big information base, and so do you. Not one person has shot a big hole into the alien autopsy film as seen thus far. Not one big hole.
@@ -95,10 +92,10 @@ And that was what month?
 That was in '94 of the summer, I guess.
 
 [00:10:33] Linda Moulton Howe (recording):  
-Okay, so not maybe a month or two after the sighting
+Okay, so not maybe a month or two after the sighting in the-
 
 [00:10:37] Unknown Speaker 1 (recording):  
-In. Oh, probably two, three months after.
+Oh, probably two, three months after, maybe.
 
 [00:10:39] Linda Moulton Howe (recording):  
 Okay.
@@ -509,7 +506,7 @@ But it's not going to happen. I mean, that ignores all of human history, includi
 Oh, absolutely, absolutely, it does. Although there are some things that are out in the open. When Drexler and the people that first talked about nanotechnology chatted about it, they presumed that we would manipulate natural atoms. Well, engineers at AT&T have developed artificial atoms. Just recently, just recently, major mathematical, major breakthroughs have been made in certain types of mathematical puzzles using DNA computers. You simply assign certain numbers to strands of DNA and run it through a DNA synthesizer and sequencer, and come out with the answer.
 
 [00:38:23] Art Bell:  
-Todd, that's frightening.
+God, that's frightening. It's-
 
 [00:38:24] Elton Elliott:  
 And you can do it a lot faster than you can say through a normal computer. At the same time, Intel has just sold to Sandia National Laboratories the first computer capable of making teraflop operations, which is a trillion calculations per second.
@@ -680,7 +677,13 @@ Okay. But I would say I would say right now that that change is a very unsettlin
 All right, east of the Rockies. We don't have a lot of time. If you have a quick question, where are you calling from, please?
 
 [00:49:29] Caller 5:  
-Minneapolis, Minnesota, and I like not to use it because it could be a cure for AIDS if they didn't use the technology.
+Minneapolis, Minnesota.
+
+[00:49:31] Art Bell:  
+Yeah.
+
+[00:49:31] Caller 5:  
+And I'd like to know if it isn't abused, could be a cure for AIDS if they didn't abuse the technology?
 
 [00:49:36] Art Bell:  
 All right, thank you. AIDS, you mentioned AIDS. We talked about AIDS. Absolutely, there is a pretty direct, immediate application for nanotechnology with regard to AIDS.
@@ -1151,7 +1154,7 @@ And active shields would be ways of small molecular machines that would simply k
 Isn't this off into God's country?
 
 [01:16:33] Elton Elliott:  
-Well, I thought about that when Mr. Osborn you know when when he said he didn't want to touch theology.
+Well, I thought about that when Mr. Ostman, you know, when he said he didn't want to touch theology.
 
 [01:16:41] Art Bell:  
 Yeah, I mean it is after all creation.
@@ -1217,10 +1220,10 @@ Of course.
 Well, the fact of the matter is that
 
 [01:23:02] Art Bell:  
-I mean they've got to be able to manage us, right?
+I mean they've got to be able to manage us, right? And-
 
 [01:23:05] Elton Elliott:  
-That's right. That's right. And they may be they may be able to manage something like that, but they can't manage nanotechnology. It cannot. It simply can't be stopped. Happening all around the world.
+That's right. That's right. And they may be they may be able to manage something like that, but they can't manage nanotechnology. It cannot. It simply can't be stopped. It's happening all around the world.
 
 [01:23:17] Art Bell:  
 I sorrowfully agree with you. In a way, it's the genie's out. It's not going to be put back in the bottle. The trouble is, I've got this awful feeling they're far ahead of the private sector. I mean, I'm sure they've got labs working. Anything this powerful, anything this powerful, Elton, they're working on it hard. You know it.
@@ -1424,10 +1427,10 @@ This, I'll tell you something. I, I, in some ways, maybe both. In some ways, may
 Gee, maybe we'll be looking back at these as the good old days, back when we had social problems and every now and then somebody got killed by a gang or something or another.
 
 [01:36:59] Elton Elliott:  
-Well, I don't know if that would be considered good,
+Well, I don't know if that would be considered good, but-
 
 [01:37:01] Art Bell:  
-But well, but compared to what could be in terms of the massive destructive power of nanotechnology if used incorrectly. First-time caller line, you're on the air with Elton Elliott. Hello.
+Well, but compared to what could be in terms of the massive destructive power of nanotechnology if used incorrectly. First-time caller line, you're on the air with Elton Elliott. Hello.
 
 [01:37:13] Caller 14 (Jerry):  
 Hi, Art. This is Jerry in Alturas, California. Listening program.
@@ -1435,8 +1438,8 @@ Hi, Art. This is Jerry in Alturas, California. Listening program.
 [01:37:17] Art Bell:  
 Hi, Jerry.
 
-[01:37:19] Caller 14 (Jerry):  
-One of the things I was wondering, listening to this nanotechnology, is very interesting to me. I get to thinking about all of the new viruses that are showing up, like Ebola,
+[01:37:18] Caller 14 (Jerry):  
+And one of the things I was wondering, listening to this nanotechnology, is very interesting to me. I get to thinking about all of the new viruses that are showing up, like Ebola,
 
 [01:37:29] Art Bell:  
 Yes,

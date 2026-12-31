@@ -1084,7 +1084,7 @@ Well, see, that doesn't sound like a nicer place.
 [01:18:16] Brendan Cook:  
 Well, it's definitely our perception that when we die, we will go to a nicer place. We'll go to heaven.
 
-[01:18:23] Barbara McBeath:  
+[01:18:23] Art Bell:  
 Yeah.
 
 [01:18:24] Brendan Cook:  
@@ -1601,7 +1601,13 @@ We've been together.
 You stayed dedicated to this project for five long years, huh?
 
 [01:48:16] Barbara McBeath:  
-We were doing this before, but not together. When we hooked up.
+We were doing this before, but not together.
+
+[01:48:22] Art Bell:  
+And wha-
+
+[01:48:22] Barbara McBeath:  
+When we hooked up-
 
 [01:48:23] Art Bell:  
 Yeah, I was about to ask how. I mean, how'd you hook up?
@@ -1822,14 +1828,11 @@ No, I don't. I know that someone had right before this was recorded. Someone had
 [02:00:05] Art Bell:  
 That's not a happy person.
 
-[02:00:07] Brendan Cook:  
-No.
-
 [02:00:07] Barbara McBeath:  
 No.
 
-[02:00:08] Brendan Cook:  
-And also, we should mention that this building was also at one point used as a veterans' mental hospital.
+[02:00:07] Brendan Cook:  
+No. And also, we should mention that this building was also at one point used as a veterans' mental hospital.
 
 [02:00:14] Art Bell:  
 Oh, really?
@@ -1877,10 +1880,10 @@ All right, this one was recorded in a private residence in Laramie, Wyoming, and
 Oh, oh. Where do you recall where you were when you got this?
 
 [02:03:10] Brendan Cook:  
-We were actually in the kitchen area of the home.
+We were actually in the kitchen area of the home. It actually-
 
-[02:03:13] Barbara McBeath:  
-It actually. I had just walked in from the outside.
+[02:03:14] Barbara McBeath:  
+I had just walked in from the outside.
 
 [02:03:16] Art Bell:  
 Any reason to believe there'd been a murder there or?
@@ -2534,7 +2537,7 @@ Hi, Art.
 Hello.
 
 [02:34:45] Caller 9:  
-I was growing up in Northeast Ohio. My principal's name was Art Bell. A few years ago, my buddy told me to listen to you, and I thought you were him for a while, but he didn't have no tea in.
+I was growing up in Northeast Ohio. My principal's name was Art Bell. A few years ago, my buddy told me to listen to you, and I thought you were him for a while, but he didn't have no T in front of his name.
 
 [02:34:54] Art Bell:  
 Go to my office now. In my office, young man. In my office, and sit.

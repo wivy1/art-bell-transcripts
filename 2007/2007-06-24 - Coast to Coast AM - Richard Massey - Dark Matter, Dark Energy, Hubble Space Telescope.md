@@ -446,7 +446,7 @@ Okay, then how should we think of dark matter? Should we think of it as kind of,
 Yeah. How did you know? Actually, outside the window,
 
 [00:47:59] Art Bell:  
-I do. I'm just guessing.
+I di- I'm just guessing.
 
 [00:48:01] Richard Massey:  
 Yeah, good safe guess, but you're dead right. So, in between these voids, there is that there are clumps of dark matter, and it really does make up a sort of a blobby, filamentary distribution. In fact, there are sort of long, very long, thin poles of dark matter rods, where all the dark matter is concentrated in big long lines, and this makes up this sort of crisscrossing, interconnected web of where the dark matter lies.
@@ -845,10 +845,13 @@ That's energy. Yeah. The problem is it's only really apparent on very, very larg
 Got it. All right, Professor. Hold on. We're at the top of the hour. Take a break. We'll be right back from the high desert in the great American Southwest. I'm Art Bell. Well, I've been thinking about that. What if we are all alone? We're all alone. Well, how does that make you feel? Special? Sad? I think that if we're the only ones, I would feel both. I would certainly feel special on the one hand, and awfully sad on the other hand. But as I said in the movie Contact, good Lord, what a great waste of space it would be. Back with Professor Richard Massey in a moment. Whenever we have a guest on the air, we have a certain set of questions, you know, that are sort of suggested by the guest to be asked, and I rarely follow, but I do occasionally ask them. This one's interesting, number thirteen. It would be lots of extrasolar planets are being discovered at the moment. Could the dark matter be planets? And that's so interesting. I'll ask it. Could the dark matter, instead of being planets, could it be dark matter that we're seeing? Is that what you're saying, Professor?
 
 [01:20:31] Richard Massey:  
-Well, that was a question. It's not. It seems the dark matter isn't made of planets. There was one hypothesis that the dark matter wasn't anything strange and exotic at all, but it was basically large lumps of rock, which you might call planets, wandering around the solar system. Wandering, well, wandering around the galaxy. And these would be faint, so you wouldn't necessarily see them at first glance. But eventually, the idea was that you'd be able to find them. Well, we tried that. This is a good thing about science. You come up with a hypothesis, you go out and try and test it, and it seems that there aren't enough. There just aren't enough big lumps of rock whizzing around. The dark matter. There is six times more dark matter than there is ordinary matter, so there'd have to be a lot of these things. And there just it seems there aren't enough of them. So no, dark matter isn't made up of cold lumps of rock.
+Well, that was a question. It's not. It seems the dark matter isn't made of planets. There was one hypothesis that the dark matter wasn't anything strange and exotic at all, but it was basically large lumps of rock, which you might call planets, wandering around the solar system. Wandering, well, wandering around the galaxy. And these would be faint, so you wouldn't necessarily see them at first glance. But eventually, the idea was that you'd be able to find them. Well, we tried that. This is a good thing about science. You come up with a hypothesis, you go out and try and test it, and it seems that there aren't enough. There just aren't enough big lumps of rock whizzing around. The dark matter. There is six times more dark matter than there is ordinary matter, so there'd have to be a lot of these things. And there just it seems there aren't enough of them. So no, dark matter isn't made up of cold lumps of rock. And-
 
 [01:21:23] Art Bell:  
-Okay, well, it really is something different.
+Okay, well-
+
+[01:21:23] Richard Massey:  
+It really is something different.
 
 [01:21:24] Art Bell:  
 These extrasolar planets, it is my understanding, are being discovered by not by seeing them exactly or straight on, but rather by the little wobble effect as they pass in front of a star associated with that system. Yes.
@@ -1079,13 +1082,19 @@ And I'm playing devil's advocate a little bit here, but I am curious. Other than
 Right. Well, so things like extrasolar planets, and there's all sorts of things. One of the things that I'm most interested in is the sort of large-scale picture about how what's happening to the universe as a whole and where it's going. And one great thing that Hubble has been able to do has been to look at very distant supernovae, exploding stars that are very, very far away from us. And again, we need the Hubble because they're a very long way away from us, and also just because we need to know the exact colour that they are. It turns out in this case, and that's also distorted by the atmosphere a bit.
 
 [01:44:44] Art Bell:  
-Okay, let me ask you a little bit about.
+Okay, let me ask you a little bit about novas-
 
 [01:44:46] Richard Massey:  
 Well, that is the way to find out what dark energy is.
 
 [01:44:48] Art Bell:  
-Yes, let me ask you a little bit about novas, if I might.
+Yes, let me ask you a little bit about-
+
+[01:44:49] Richard Massey:  
+Dark matter and dark energy.
+
+[01:44:50] Art Bell:  
+About novas, if I might.
 
 [01:44:52] Richard Massey:  
 Oh, okay.
@@ -1360,7 +1369,7 @@ Bob in Pennsylvania, you're on with Professor Massey. Hello.
 [02:08:39] Caller 10 (Bob):  
 Yeah, it's an honor, Art, to be on your show. I have one question, Professor. Do you believe in multiple universes?
 
-[02:08:47] Richard Massey:  
+[02:08:47] Art Bell:  
 Uh-huh.
 
 [02:08:48] Richard Massey:  
@@ -1427,7 +1436,13 @@ And as they get more massive, they of course attract more things to them, and th
 Well, that would be an important cutoff point, wouldn't it? In other words, if you created a black hole of sufficient size that it began feeding, you'd be in deep trouble, wouldn't you?
 
 [02:14:11] Richard Massey:  
-You would, yes. But these, these, I mean, if you're worried back about the particle accelerator, then the energies that we are going to reach in this particle accelerator are still below those that those the energies of those particles that are slamming into the Earth's atmosphere all the time. So it really is not a worry that we're going to create anything big enough to start running away. You would need.
+You would, yes. But these, these, I mean, if you're worried back about the particle accelerator, then the energies that we are going to reach in this particle accelerator are still below those that those the energies of those particles that are slamming into the Earth's atmosphere all the time. So it really is not a worry that we're going to create anything big enough to start running away.
+
+[02:14:33] Art Bell:  
+Mm-hmm.
+
+[02:14:34] Richard Massey:  
+You would need a vast, vast-
 
 [02:14:34] Caller 11 (Ratman):  
 May I ask? May I ask about a tie-in? Would a black hole eat dark matter?

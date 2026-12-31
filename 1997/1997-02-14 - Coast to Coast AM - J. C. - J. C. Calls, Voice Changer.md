@@ -14,10 +14,10 @@ No, it was not me, and you know it wasn't me because you set that up in order to
 I did not.
 
 [00:00:09] J. C.:  
-That Hale-Bopp comet. I did,
+That the Hale-Bopp comet is gonna be-
 
 [00:00:11] Art Bell:  
-I did not. Now wait just one second. He sounded like a slower you all the way.
+I did- I did not. Now wait just one second. He sounded like a slower you all the way.
 
 [00:00:17] J. C.:  
 It was something that it's the devil's doppelganger or something that he has set up to discredit me because what he was saying about the fact that he is predicting that the Hale-Bopp comet is going to be bringing forth some kind of destroyer is wrong because the wrath of the Lord is not coming down from a comet or a asteroid. It is coming down when the sky will open up and in part and that glorious hand of the Lord will come down and smite those who sin and offend against Him. And it's not going to be a comet.
@@ -137,10 +137,10 @@ What?
 I want to know why you think that I'm the devil's toe jam, the devil's mouthpiece? Why you think that I would forward the ideas of the evil one below?
 
 [00:03:56] J. C.:  
-Well, first of all, you have desecrated the holy ground of talk radio, right-wing talk radio. When I began to see that the movement of talk radio was here to cleanse and clarify America with the greats such as Rush Limbaugh and Pat Robertson, you came along-
+Well, first of all, you have desecrated the holy ground of talk radio, right-wing talk radio. When I began to see that the movement of talk radio was here to cleanse and clarify America with the greats such as Rush Limbaugh and Pat Robertson, you came along and you-
 
-[00:04:11] Art Bell:  
-And you talk radio.
+[00:04:10] Art Bell:  
+I have desecrated talk radio?
 
 [00:04:11] J. C.:  
 No, let me talk. You bring forward all these new age ideas and you subvert Christianity by when you say, "Well, I believe in the Lord and I think this and I think that." Then you bring out all these people who do remote traveling and remote doing and conjuring and demon worship, and because you bring in the new age, which is like the Trojan horse of Satan that the New Age will come and he will bring you all these great things of crystals and beauty. And what he does is he's slipping it past you, and you're provoking people to go into trances and to astrally travel and to attempt psychic phenomena, which is expressly forbidden by the Lord. And by the Lord through me into the new revelation, as he spoke to me and told me that you are bringing about the evil, foul desecration of America's nighttime people because there are people who what you do is you get them and they're late at night and they leave their radios on after listening to maybe G. Gordon Liddy or Rush Limbaugh, and then you come along and creep into their subconscious and plant all kinds of evil ideas about fornication and fornication.
@@ -221,7 +221,13 @@ Sir, I cannot apply the same standard to non-Christians as to other Christians.
 What's that supposed to mean, non-Christians to other Christians? Either you're Christian or you're not. If you're a non-Christian,
 
 [00:06:30] Caller 1 (Cynthia):  
-You're trying to tell me, sir, you're trying to apply standards to Art that he may not choose to adhere to.
+Right, but you're trying to tell me-
+
+[00:06:31] J. C.:  
+You're gonna go to hell!
+
+[00:06:32] Caller 1 (Cynthia):  
+Sir, you're trying to apply standards to Art that he may not choose to adhere to.
 
 [00:06:36] J. C.:  
 Doesn't matter.
@@ -596,18 +602,22 @@ Rainbow Church of Eden. Well, hallelujah! You know what? I think I'm just gonna 
 [00:14:36] Caller 4 (Bishop Adam):  
 Please, please. We would enjoy your discussion.
 
-Don't get ugly. We are dedicated to the true Christian way, as spoken in the Essene Christian way, *The Essene Gospel of Peace*, translated as one of the Dead Sea Scrolls.
+Don't get ugly. We are dedicated to the true Christian way, as spoken in the Essene Christian way, *The Essene Gospel of Peace*, translated as one of the Dead Sea Scrolls. Tell us about what the real Jesus was like.
 
-[00:14:52] J. C.:  
-Tell us about what the Dead Sea Scrolls are.
+[00:14:54] J. C.:  
+Oh, the Dead Sea Scrolls are the worst hoax in the world.
 
-The worst hoax in the world. The real Jesus is not by the evil, evil, mind you.
+[00:14:57] Caller 4 (Bishop Adam):  
+The real Jesus is not as you portray him.
+
+[00:14:57] J. C.:  
+Those were written by the evil, evil, mind you,
 
 [00:15:01] Caller 4 (Bishop Adam):  
 Please have respect.
 
 [00:15:02] J. C.:  
-Over in the Middle East, who are attempting to destroy Christianity?
+Who are over in the Mideast, who are attempting to destroy Christianity.
 
 [00:15:04] Caller 4 (Bishop Adam):  
 Please have respect for a bishop and let me speak. Well, and we are dedicated to the restoration of innocence in Eden, as it was in the beginning.
@@ -616,12 +626,22 @@ Please have respect for a bishop and let me speak. Well, and we are dedicated to
 Well, see, that all goes back to the fault of Eve. If she hadn't done the thing with the apple, then we wouldn't be here right now.
 
 [00:15:22] Caller 4 (Bishop Adam):  
-No, no, no, no. That's sexism. We do not allow sexism.
+No, no, no, no.
+
+[00:15:23] J. C.:  
+But the fact that women are weak-willed and can't resist sin and dragging a man down.
+
+[00:15:24] Caller 4 (Bishop Adam):  
+That is sexism. We do not allow sexism.
 
 [00:15:27] J. C.:  
 Sounds like you've been drugged down too.
 
-And you want to return to Eden so you can partake of the apple some more?
+[00:15:28] Caller 4 (Bishop Adam):  
+And-
+
+[00:15:29] J. C.:  
+You want to return to Eden so you can partake of the apple some more?
 
 [00:15:33] Caller 4 (Bishop Adam):  
 I do.
@@ -635,19 +655,16 @@ Oh, I see.
 God's way is purity, a childlike innocence, and purity, and he did not mean for man to wear clothing.
 
 [00:15:48] Art Bell:  
-Do you hear that, J. C.?
-
-[00:15:49] Caller 4 (Bishop Adam):  
-People shouldn't wear clothing.
+Do you hear that, J. C.? People shouldn't wear clothing.
 
 [00:15:52] J. C.:  
-Well, because the how can you say that that body is beautiful?
+Well-
 
-[00:15:56] Caller 4 (Bishop Adam):  
-Remember with you
+[00:15:52] Caller 4 (Bishop Adam):  
+Well, because the- How can you say that that body is beautiful?
 
-[00:15:56] J. C.:  
-On that.
+[00:15:55] J. C.:  
+I beg to differ with you on that.
 
 [00:15:58] Caller 4 (Bishop Adam):  
 Tell me this: is the human body beautiful, or is it bad?

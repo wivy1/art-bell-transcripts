@@ -112,16 +112,34 @@ Now the Kevlar did discolor. There is a kind of an orangish, darkish area on one
 Mm-hmm.
 
 [00:17:53] Richard C. Hoagland:  
-But the amperage was nothing. That's why he could play with it and hold light bulbs in his hands and have it play around his hair and his fingers and all that. If you put any amperage - amperage is simply electrons, numbers of electrons, together with voltage, which is pressure. You put those two together, and you have potentially a deadly combination. And in essence, what I think happened is that a little bomb went off in that payload bay at the top of that tower, an electromagnetic bomb, because you basically had a direct short. It leaped across from the tether to the shuttle, and in space with no air, you know, just the F layer of the atmosphere, which is very thin up there. It had to have been hundreds of thousands of volts to jump that, you know, couple three four four feet. At which point, all hell literally broke loose in that shuttle. That was why they sounded so.
+But the amperage was nothing. That's why he could play with it and hold light bulbs in his hands and have it play around his hair and his fingers and all that. If you put any amperage - amperage is simply electrons, numbers of electrons, together with voltage, which is pressure. You put those two together, and you have potentially a deadly combination. And in essence, what I think happened is that a little bomb went off in that payload bay at the top of that tower, an electromagnetic bomb, because you basically had a direct short. It leaped across from the tether to the shuttle, and in space with no air, you know, just the F layer of the atmosphere, which is very thin up there. It had to have been hundreds of thousands of volts to jump that, you know, couple three four four feet. At which point, all hell literally broke loose in that shuttle.
 
-[00:18:45] Art Bell:  
-They sounded so panicked, including the crashing of the computer, no doubt that they just figured out has crashed.
+[00:18:44] Art Bell:  
+Inclu-
+
+[00:18:44] Richard C. Hoagland:  
+That's why they sounded so panicked.
+
+[00:18:46] Art Bell:  
+Including the crashing of the computer, no doubt that they just figured out has crashed.
 
 [00:18:51] Richard C. Hoagland:  
-Well, I think what we can reasonably extrapolate, even from known physics, is that if you have a huge electric arc discharge, relatively close to very sensitive solid-state electronic devices, you wind up with a lot of computers going ah. Yeah, sure.
+Well, I think what we can reasonably extrapolate, even from known physics, is that if you have a huge electric arc discharge, relatively close to very sensitive solid-state electronic devices, you wind up with a lot of computers going ah.
 
-[00:19:07] Art Bell:  
-Anybody who walks across the room, touches their computer at the wrong time, knows about that. All right, listen, Richard, we're at the bottom of the hour. When we come back, we'll turn to Dr. Nick Begich for a moment and get his take on HAARP, what HAARP is, and how HAARP might be connected, or could be connected, or whether it is connected, and I've got a feeling they agree on that, to what's going on in space right now.
+[00:19:10] Art Bell:  
+Yeah, sure. Anybody who walks across the room, touches their computer
+
+[00:19:13] Richard C. Hoagland:  
+Exactly.
+
+[00:19:13] Art Bell:  
+At the wrong time, knows about that.
+
+[00:19:14] Richard C. Hoagland:  
+Exactly.
+
+[00:19:15] Art Bell:  
+All right, listen, Richard, we're at the bottom of the hour. When we come back, we'll turn to Dr. Nick Begich for a moment and get his take on HAARP, what HAARP is, and how HAARP might be connected, or could be connected, or whether it is connected, and I've got a feeling they agree on that, to what's going on in space right now.
 
 [00:19:41] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -172,16 +190,16 @@ Yeah, very interesting in terms of laying out the electrical potential in the lo
 Yep. This is produced by the Technical Information Division of the Naval Research Laboratory in Washington, D.C.
 
 [00:24:05] Nicholas J. Begich:  
-Right. That's exactly right. And this document really starts to tie... If you look at it carefully, you can see in fact on page 11 of this document, it shows sort of the area that might be affected by this. It's much larger than I originally thought possible at this power level, but it certainly crosses the path of this orbiting tether. And so I don't disagree with anything that you said, Richard. I think it does hook it together. And looking at you know the scientific mix, the fact that I believe you sent to me just a little while ago.
+Right. That's exactly right. And this document really starts to tie... If you look at it carefully, you can see in fact on page 11 of this document, it shows sort of the area that might be affected by this. It's much larger than I originally thought possible at this power level, but it certainly crosses the path of this orbiting tether. And so I don't disagree with anything that you said, Richard. I think it does hook it together. And looking at you know the scientific mix, the fax that I believe you sent to me just a little while ago.
 
 [00:24:44] Art Bell:  
-Well, I related. I did that.
+Well, I relayed it. I did that.
 
 [00:24:46] Nicholas J. Begich:  
-Okay. The P. Bernhardt, that's underlined. The other man that's on the USA team on that organized committee is a man in Inan who works from in Stanford, I believe. But he is also tied to the HAARP project, and in fact, he was the person that discovered that by when DLS frequencies strike the coupling. When DLS frequencies strike the coupling point between magnetosphere and ionosphere, it creates that amplification effect of up to 1,000 times and causes an electron particle rain over the area. Well, and this was done with standard DLS transmitters. Nothing with power potentials of a HAARP type transmitter. So I mean, if you look at you know that particular individual's, the discovery of that, along with another scientist, made really well during that Arctic work and his tie to this project, they very well know what potentials you know are available and what they're looking at in this newer HAARP document that we've received is this idea that the amount of power potential are huge. I mean, just huge. The way it's described on page 5 of that document is the auroral electrodynamics circuit carries toward the Earth 0.1 to 1 million megawatts of power, Equivalent to a hundred to a thousand large power plants. Yeah.
+Okay. The P. Bernhardt, that's underlined. The other man that's on the USA team on that organized committee is a man named Inan who works from in Stanford, I believe. But he is also tied to the HAARP project, and in fact, he was the person that discovered that by when DLS frequencies strike the coupling. When DLS frequencies strike the coupling point between magnetosphere and ionosphere, it creates that amplification effect of up to 1,000 times and causes an electron particle rain over the area. Well, and this was done with standard DLS transmitters. Nothing with power potentials of a HAARP type transmitter. So I mean, if you look at you know that particular individual's, the discovery of that, along with another scientist, made really well during that Arctic work and his tie to this project, they very well know what potentials you know are available and what they're looking at in this newer HAARP document that we've received is this idea that the amount of power potential are huge. I mean, just huge. The way it's described on page 5 of that document is the auroral electrodynamics circuit carries toward the Earth 0.1 to 1 million megawatts of power, Equivalent to a hundred to a thousand large power plants.
 
-[00:26:20] Richard C. Hoagland:  
-Of course, the question is, where is that power coming from? And in our model, that is hyperdimensionally generated power because of the Faraday homopolar generator effect. This, of course, raises the specter of who has known what. And does the seven guys up there who you know experienced this rather interesting event last Sunday night? Were they clued in, or were they not clued in?
+[00:26:19] Richard C. Hoagland:  
+Yeah, of course, the question is, where is that power coming from? And in our model, that is hyperdimensionally generated power because of the Faraday homopolar generator effect. This, of course, raises the specter of who has known what. And does the seven guys up there who you know experienced this rather interesting event last Sunday night? Were they clued in, or were they not clued in?
 
 [00:26:40] Art Bell:  
 Ah, I think it is your belief, Richard, that one or two, or who knows how many astronauts may be well aware of what's going on in part of the experiment, and the others out in the cold.
@@ -436,22 +454,22 @@ Well, at least you're motivated.
 Well, yeah, it took him to do it.
 
 [00:58:27] Art Bell:  
-I was afraid that you had moved from total non-caring to a total vote without any reason at all. I appreciate the call. I'm glad you're motivated now to vote. That's good. Oh, my, oh, my, oh, my, oh, my. Let's try once more here on my so-called international line. You're on the air. Hello. Hello.
+I was afraid that you had moved from total non-caring to a total vote without any reason at all. I appreciate the call. I'm glad you're motivated now to vote. That's good. Oh, my, oh, my, oh, my, oh, my. Let's try once more here on my so-called international line. You're on the air. Hello.
 
-[00:58:55] Caller 9:  
-Is Honolulu far enough away for you, international?
+[00:58:56] Caller 9:  
+Hello. Is Honolulu far enough away for you for international?
 
-[00:58:56] Art Bell:  
+[00:59:00] Art Bell:  
 Where?
 
-[00:58:56] Caller 9:  
+[00:59:01] Caller 9:  
 Honolulu.
 
-[00:58:56] Art Bell:  
+[00:59:02] Art Bell:  
 No.
 
-[00:58:56] Caller 9:  
-Because there's articles about watching the night sky at about six o'clock off Magic Island to see the satellites. And yeah, Dr. Begich will be here tomorrow morning speaking from Marathon to press for 9 a.m. to 12:30 a.m.
+[00:59:03] Caller 9:  
+Because there's articles about watching the night sky at about six o'clock off Magic Island to see the satellites. And, you know, Dr. Begich will be here tomorrow morning speaking from 9 a.m. to 12:30 a.m.
 
 [00:59:18] Art Bell:  
 All right, listen, I appreciate that, but we're holding this open for international calls, and I tried to get hold of Dr. Begich, but he was asleep in Honolulu, and I guess he's going to be back home in Alaska and speaking.
@@ -466,10 +484,10 @@ All right. Now, my understanding of the way HAARP works is that there's a very, 
 Yes, but that's how Bernard Eastlund got the original patent of showing that huge difference in capability. And it's the way they fire the antenna array, the way they sequence that firing, to carve its focus the beam, as opposed to letting it dissipate with distance.
 
 [01:01:08] Art Bell:  
-Which means they could hit a very small spot, like like for example, a dangling. Oh yeah,
+Which means they could hit a very small spot, like, for example, a dangling twelve-
 
 [01:01:15] Richard C. Hoagland:  
-It's easier to target the this ELF antenna that's orbiting here. Now let me read you something interesting on page 7. You know, this is going to become the greatest hit of HAARP. Right. This is page 7. It starts out. HAARP unique features current plan. Remember, this was '95. We should tell people that this document that we're reading from Nick. If you turn to the front, the copy I have says Department of Defense Information Paper Service slash Agency, Department of the Air Force Appropriation Account RDT&E AF, which is Air Force, Budget Activity Number Three, Advanced Development, Subject High Frequency Active Auroral Research Program. That's what HAARP stands for. One question slash request: Staff assisted for the Senate Appropriations Committee Subcommittee on Defense requested a brief program overview and status update on the HAARP program. Two responses. HAARP is a research program developing a facility to study fundamental physical principles of the Earth's upper atmosphere. Key potential technology applications are in the areas of detection of subterranean tunnels/slash structures and communications. I'll get back to that in a minute. Located at the former Over the Horizon Backscatter site at Gakona, Alaska, the facility will consist of a high-frequency HF phased array transmitter. This will be complemented by numerous scientific diagnostic instruments, both active and passive, to observe the artificial effects created by the interaction of the high power HF beam on the ionosphere. At present, a developmental prototype has been constructed, consisting of a 48 antenna array with a maximum re-radiated power of 360 kilowatts. Now, as a parenthetical note, all the numbers in this document are hyperdimensional. 48, 360, etc., etc., which raises an interesting question as to hidden agendas. Fabrication of this equipment was completed in November 1994, and testing is in progress. Remember, this was a report as of 29 November 95 on my document here.
+Oh yeah, it'd be easy to target this ELF antenna that's orbiting here. Now let me read you something interesting on page 7. You know, this is going to become the greatest hit of HAARP. Right. This is page 7. It starts out. HAARP unique features current plan. Remember, this was '95. We should tell people that this document that we're reading from Nick. If you turn to the front, the copy I have says Department of Defense Information Paper Service slash Agency, Department of the Air Force Appropriation Account RDT&E AF, which is Air Force, Budget Activity Number Three, Advanced Development, Subject High Frequency Active Auroral Research Program. That's what HAARP stands for. One question slash request: Staff assisted for the Senate Appropriations Committee Subcommittee on Defense requested a brief program overview and status update on the HAARP program. Two responses. HAARP is a research program developing a facility to study fundamental physical principles of the Earth's upper atmosphere. Key potential technology applications are in the areas of detection of subterranean tunnels/slash structures and communications. I'll get back to that in a minute. Located at the former Over the Horizon Backscatter site at Gakona, Alaska, the facility will consist of a high-frequency HF phased array transmitter. This will be complemented by numerous scientific diagnostic instruments, both active and passive, to observe the artificial effects created by the interaction of the high power HF beam on the ionosphere. At present, a developmental prototype has been constructed, consisting of a 48 antenna array with a maximum re-radiated power of 360 kilowatts. Now, as a parenthetical note, all the numbers in this document are hyperdimensional. 48, 360, etc., etc., which raises an interesting question as to hidden agendas. Fabrication of this equipment was completed in November 1994, and testing is in progress. Remember, this was a report as of 29 November 95 on my document here.
 
 [01:03:41] Art Bell:  
 All right, do the two of you agree on what HAARP is?
@@ -487,10 +505,10 @@ Several pieces of scientific diagnostic equipment are already in place to monito
 Right. That's been in the actually was in the application for the construction of the facility right from the very beginning.
 
 [01:04:33] Richard C. Hoagland:  
-But as I understand it, the EPA and the FCC and the watchdogs, supposedly looking at this in terms of local interference and all that, have been assuring the local residents in Alaska that there are personnel on site and nothing is being done without human supervision, et cetera, et cetera. Right? They have a watchman on site.
+But as I understand it, the EPA and the FCC and the watchdogs, supposedly looking at this in terms of local interference and all that, have been assuring the local residents in Alaska that there are personnel on site and nothing is being done without human supervision, et cetera, et cetera.
 
-[01:04:53] Nicholas J. Begich:  
-Totally ignorant of the scientific application, and that's the extent of it. Now they have put people on site from the University of Alaska, you know, to watch computer screens and so forth. But you know, what they're watching, whether they're running experiments or just gatekeepers, is a difficult call.
+[01:04:50] Nicholas J. Begich:  
+Right. They have a watchman on site, totally ignorant of the scientific application, and that's the extent of it. Now they have put people on site from the University of Alaska, you know, to watch computer screens and so forth. But you know, what they're watching, whether they're running experiments or just gatekeepers, is a difficult call.
 
 [01:05:13] Richard C. Hoagland:  
 This document, which now the document I'm reading from is a memorandum. There was a request from the Senate Defense Subcommittee by someone on staff or some senator for his name. This is City of Maryland. The committee was composed of the following members, and then it lists the committee chairman and the membership. And what I find stunningly interesting, along with Paul Bernhardt and Dennis Papadopoulos and Herbert Carlson and William Gordon, is the name Roald Sagdeev. All right, do you recognize Roald Sagdeev?
@@ -586,10 +604,43 @@ I totally agree with that, but that's a forlorn hope. HAARP is not to make money
 I don't believe so.
 
 [01:18:18] Richard C. Hoagland:  
-All right. Graham is a former reporter for the London Economist and the London Times. He is a hell of a writer and a hell of a nice guy, and extremely interested in the truth as I am. And we have met. He spent the last weekend here when the NBC show on the mysterious origins of man was airing. NBC brought him over to do some promo, so we had an occasion to spend the entire weekend together, going over a lot of data, both in terms of our work on the Moon and Mars, and in terms of his interest in former ancient civilizations, which time and events have erased from current human memory. And one of the things that is really converging here is that it's becoming more and more probable that we are not the first. That our and Nick, we are heir to a legacy of preceding previous cycles of high technological civilization on the planet, for whatever reason, has disappeared, leaving only traces, both physical traces and legendary, historical, textual, or artifact traces. Right. In that model, if there is a precipitant catastrophe which overwhelms the human species on a periodic or quasi-periodic basis, in terms of Graham's research and my own, you know, independent and many, many, many others, all right, it looks as if maybe there is an effort to save some people when these times approach where whatever happens is going to happen. More earthquakes, more volcanoes, yeah, leading toward some great catastrophic occurrence.
+All right. Graham is a former reporter for the London Economist and the London Times. He is a hell of a writer and a hell of a nice guy, and extremely interested in the truth as I am. And we have met. He spent the last weekend here when the NBC show on the mysterious origins of man was airing. NBC brought him over to do some promo, so we had an occasion to spend the entire weekend together, going over a lot of data, both in terms of our work on the Moon and Mars, and in terms of his interest in former ancient civilizations, which time and events have erased from current human memory. And one of the things that is really converging here is that it's becoming more and more probable that we are not the first. That our and Nick, we are heir to a legacy of preceding previous cycles of high technological civilization on the planet, for whatever reason, has disappeared, leaving only traces, both physical traces and legendary, historical, textual, or artifact traces. Right. In that model, if there is a precipitant catastrophe which overwhelms the human species on a periodic or quasi-periodic basis, in terms of Graham's research and my own, you know, independent and many, many, many others, all right, it looks as if maybe there is an effort to save some people when these times approach where whatever happens is going to happen.
+
+[01:19:58] Art Bell:  
+More-
+
+[01:19:58] Richard C. Hoagland:  
+Are you with me?
+
+[01:19:59] Art Bell:  
+More earthquakes, more volcanoes.
+
+[01:20:01] Richard C. Hoagland:  
+Yeah. But-
+
+[01:20:01] Art Bell:  
+Uh-
+
+[01:20:02] Richard C. Hoagland:  
+Yeah.
+
+[01:20:02] Art Bell:  
+Leading toward some great catastrophic
+
+[01:20:04] Richard C. Hoagland:  
+Right.
+
+[01:20:04] Art Bell:  
+Occurrence. Yeah.
 
 [01:20:05] Richard C. Hoagland:  
-So one of the models has been that when the previous civilizations realized their number was up, a group, an elite, tried to preserve themselves through availing themselves of various options, up to and including digging big holes in the ground and hiding and hoping it would go away, or hoping they could come out after it had gone away. Now, what's interesting is that in the American Southwest, not far from you, in fact surrounding you, Mark, right?
+So one of the models has been that when the previous civilizations realized their number was up, a group, an elite, tried to preserve themselves through availing themselves of various options, up to and including digging big holes in the ground and hiding and hoping it would go away, or hoping they could come out after it had gone away. Now, what's interesting is that in the American Southwest, not far from you, in fact surrounding you, Art.
+
+[01:20:37] Art Bell:  
+Yes.
+
+[01:20:38] Richard C. Hoagland:  
+Right?
 
 [01:20:38] Art Bell:  
 Yes.
@@ -721,13 +772,13 @@ Well, the reason I ask you both this question is because the way it relates to e
 That's right. I think it is so much bigger, and it is so connected to the other parts of the research that we've been doing and discussing on your program.
 
 [01:34:28] Art Bell:  
-Well, you're just a little farther out on the tether, Richard. Thanks.
+Well, you're just a little farther out on the tether, Richard.
 
-[01:34:32] Richard C. Hoagland:  
-You had to get that in, didn't you?
+[01:34:31] Richard C. Hoagland:  
+Thanks. You had to get that in, didn't you?
 
 [01:34:34] Art Bell:  
-I'm Sorry.
+Yeah, I'm sorry.
 
 [01:34:35] Richard C. Hoagland:  
 Well, let me give you another data point. Remember, this project tries to go by science, no matter what our critics say. All right. And the way you gauge whether you're dealing with science is if there are specific, testable predictions.

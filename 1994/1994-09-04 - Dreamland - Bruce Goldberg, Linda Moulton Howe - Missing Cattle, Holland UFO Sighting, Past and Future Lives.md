@@ -59,7 +59,7 @@ You are going out there, aren't you?
 Yes. And next Sunday I'll be reporting from New Mexico, and I will be talking with several of the veterinarians and the ranchers and others that have been working with us on these cases that I have been giving updates on now since May 14th, when we had two steers found at either end of a lake, about two miles apart, and Dr. John Altshuler in Denver flew down to meet a veterinarian, Tim Johnson from Taos, and they did tissue excisions and necropsies of those animals right in the field. I have videotape of it, and in both of those steers, they under the microscope, the tissue had been cut with something hot enough to cook the hemoglobin.
 
 [00:06:29] Art Bell:  
-Why?
+Boy.
 
 [00:06:30] Linda Moulton Howe:  
 So it is. It is continuing to be a an intense flurry of mutilations in northern New Mexico, and there's been a host of moving light, unidentified light sightings in southern Colorado. So who knows what I'm going to run into?
@@ -78,6 +78,9 @@ All right. Direct from the PD up there, I guess.
 [00:07:44] Holly Graves (recording):  
 Have you heard anything about these lights that are flickering up here in the, what is it, the east, east-southeast area? The string of Christmas lights is way up in the sky. And we wondered if you had heard anything about it.
 
+[00:08:03] Unknown Speaker 1 (recording):  
+Not a thing.
+
 [00:08:05] Holly Graves (recording):  
 Wow, you might ought to have somebody take a look. It's different. I've never seen anything like it.
 
@@ -85,10 +88,13 @@ Wow, you might ought to have somebody take a look. It's different. I've never se
 I don't know. It's strange, um, but it's right out east-southeast. It's way up, and it's just a circle of a lot of different lights flickering, and it's different than any airplane.
 
 [00:08:26] Unknown Speaker 1 (recording):  
-Okay.
+Okay, you're-
+
+[00:08:29] Linda Moulton Howe:  
+Now,
 
 [00:08:30] Art Bell:  
-Yeah. Now, wow.
+Wow.
 
 [00:08:31] Linda Moulton Howe:  
 I'm going to play for you.
@@ -100,19 +106,19 @@ That was obviously, Linda, as the sighting was going on. That was pretty excitin
 Well, yes, and it goes on. This tape has many of the eyewitnesses, and now I'm going to play an excerpt from a conversation between the Holland City, Michigan police dispatcher and the radar operator who is seeing three and four objects on his radar screen between 6,000 and 12,000 feet elevation, moving in a triangular formation, estimated to be 25 miles from end to end, and moving at enormous speed.
 
 [00:09:09] Art Bell:  
-Wow. All right, go ahead. Once again with our new audio system. I think it's coming. Coming up in. Yeah,
+Wow. All right, go ahead. Once again with our new audio system. I think it's coming. Coming up any-
 
 [00:09:22] Jack Bushong (recording):  
-I've never seen. Now I'm getting multiple returns.
+Yeah, I've never seen- Now I'm getting multiple returns.
 
-[00:09:29] Unknown Speaker 2 (recording):  
-One of the people that called that I had happened to talk to said it looked like a bunch of cylinder-shaped objects.
+[00:09:26] Unknown Speaker 2 (recording):  
+One of the people that called that I had happened to talk to said it looked like a bunch of cylindrical objects.
 
-[00:09:34] Jack Bushong (recording):  
-Well, oh my God, what is this?
+[00:09:32] Jack Bushong (recording):  
+Well, oh my God, what is that?
 
-[00:09:35] Unknown Speaker 2 (recording):  
-They were going together and coming apart.
+[00:09:34] Unknown Speaker 2 (recording):  
+They were going together and coming apart, he said.
 
 [00:09:36] Jack Bushong (recording):  
 Yeah, well, there's three, and they're lengthwise. Now I'm getting three of them.
@@ -907,7 +913,7 @@ So then is the plane kind of like jail where you're allowed to make one phone ca
 Well, it's not quite. You have more than one phone call, and I wouldn't like to consider it jail, which is a confinement. It's sort of like a place, and it's not a purgatory either.
 
 [01:24:43] Art Bell:  
-I'm being I'm being a little-
+I'm being a little flippant.
 
 [01:24:44] Bruce Goldberg:  
 I know, but your listeners out there, unfortunately, they've been brainwashed to think of it as in forms of that, and that's what I'm trying to clear up. It's really a very open place where whatever you're dying from, if you're suffering from a disease, illness, pain, you are totally free from. It's a very ethereal, beautiful, like a library in the sky, if you will.
@@ -985,7 +991,7 @@ This was a very deep, very significant one. This was one where you were actually
 Eyes opened up. They had a scalpel over me, ready to cut open my chest and do open, open-heart, you know, massage.
 
 [01:28:51] Bruce Goldberg:  
-What happened during that that time that you were out? Now,
+What happened during that time that you were out now?
 
 [01:28:54] Caller 4:  
 Very much like what you speak of, I my experience was of a feeling of a cylinder of a color of a green blue. Into I went. I don't know. I was there in an experience of multiples of the same kind of cylinders, with an obvious significant soul partner next to me, but not every one had that.
@@ -1160,8 +1166,8 @@ I'm calling from Salt Lake. My name's Barbara.
 [01:37:39] Art Bell:  
 Salt Lake, okay.
 
-[01:37:41] Caller 7 (Barbara):  
-Huh. I wanted to ask the doctor an interesting question. Is it Kirlian photography?
+[01:37:40] Caller 7 (Barbara):  
+Uh-huh. I wanted to ask the doctor an interesting question. Is it Kirlian photography?
 
 [01:37:46] Bruce Goldberg:  
 Yeah, Kirlian photography developed by a Russian physicist in Kirlian in the early '40s.
@@ -1226,7 +1232,7 @@ And he said that it stood there at the foot of his, staring at him for about two
 Yeah,
 
 [01:39:51] Caller 8 (Robert):  
-And my older brother, you know, my one brother, told everybody.
+And my older brother, you know, when my one brother told everybody-
 
 [01:39:54] Art Bell:  
 All right, we're going to have to hold it there. We're getting some weird kind of echo with demons.

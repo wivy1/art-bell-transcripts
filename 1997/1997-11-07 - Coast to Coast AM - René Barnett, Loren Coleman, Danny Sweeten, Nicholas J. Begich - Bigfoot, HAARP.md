@@ -332,7 +332,7 @@ And then at the very highest desired level, according to one of the technical me
 That's absolutely an unimaginable amount of power-100 billion watts.
 
 [00:44:28] Nicholas J. Begich:  
-You know, we had a physicist actually look at that and compare it to a Hiroshima-type bomb in terms of if HAARP is operating for a certain amount of time, you know, what does that equate to? And I believe that if I recall correctly, it was about an hour of operating time with HAARP would generate that kind of energy release at its you know at its upper power levels in the space.
+You know, we had a physicist actually look at that and compare it to a Hiroshima-type bomb in terms of if HAARP is operating for a certain amount of time, you know, what does that equate to? And I believe that if I recall correctly, it was about an hour of operating time with HAARP would generate that kind of energy release at its you know at its upper power levels in this phase.
 
 [00:44:50] Art Bell:  
 All focused very tightly on the ionosphere. That's just astounding. Now, I just recently came back from Egypt. Got a chance to lay in the sarcophagus in the Great Pyramid, and there have been a number of experiments, Doctor, of recent days, acoustic experiments done by scientists, which show that the resonant frequency in the pyramids, in the chamber itself, is approximately 7.8 hertz, which also coincidentally, interestingly, happens to be the resonant frequency of the Earth itself, roughly 7.8 hertz, something like that. Now, the HAARP Project will use some higher frequencies, but I have heard rumors that they may transmit down in this extreme low range. Is that true?
@@ -476,7 +476,7 @@ So I mean here we are again. But Tom got the book from him. He read it. He passe
 Tell me something, doctor. If I were being affected by this high energy, biologically affected, what would I feel? Would I just lazy? Would I feel confused?
 
 [00:59:16] Nicholas J. Begich:  
-It depends on how they use it. Certainly, you know those things can be created. There was, in fact, it shows up in some literature. They tested a similar system, a small system, however, much smaller, at a protest in England that created a dizziness, and it also created bowel movements for the protesters. It was a bad situation. I mean, obviously, but it was.
+It depends on how they use it. Certainly, you know those things can be created. There was, in fact, it shows up in some literature. They tested a similar system, a small system, however, much smaller, at a protest in England that created a dizziness, and it also created bowel movements for the protesters. It was a bad situation. I mean, obviously, but it was effective.
 
 [00:59:42] Art Bell:  
 That'll definitely slow up a protest.
@@ -702,7 +702,13 @@ Yeah, Nick. One of the comments that I make is, you know, we see that the weathe
 You know, that often comes up, and I won't necessarily disagree with you. I think if we could do that, if we could in fact do that efficiently without creating a detriment to someone else on the planet, that would be fine. The problem is, it's a very complex system. I mean, the University of Alaska Fairbanks Geophysical Institute, right where you are, recently in the last few years discovered sprites and these flashes in the upper atmosphere, upper in fact, lower ionosphere, that were never noted before, that somehow play into this complex system that we call Earth. And the problem is, when you start playing God with this system on the scale that's planned here, we may trip ourselves up. And all I say is, if we can get these, let's do it cautiously. Let's be careful. Let's make sure we're doing it in a very sound and safe way with broader perspective.
 
 [01:25:57] Art Bell:  
-Let me add something to this. Let's get very specific, caller. Let's say you mentioned stopping hurricanes. Okay, and dissipates energy on a massive scale, doesn't it?
+Let me add something to this. Let's get very specific, caller. Let's say you mentioned stopping hurricanes?
+
+[01:26:04] Caller 1:  
+Mm-hmm.
+
+[01:26:05] Art Bell:  
+Okay. And dissipates energy on a massive, massive scale, doesn't it?
 
 [01:26:11] Caller 1:  
 Yeah.
@@ -834,7 +840,7 @@ And the other point is that energy, as you said, is dissipating very rapidly. I 
 All right, a lot of people waiting to talk to you. First-time caller line. You're on the air with Dr. Nick Begich in Alaska. Hello.
 
 [01:39:27] Caller 3:  
-Yes, hello, Art. I would also like to say I would say hi to all the ham radio operators out there worldwide. Hopefully on full scale.
+Yes, hello, Art. I would also like to say I would say hi to all the ham radio operators out there worldwide. Hopefully I'm full scale.
 
 [01:39:34] Art Bell:  
 All right.
@@ -915,7 +921,10 @@ In other words, if what you're saying is all cockeyed and wrong and scare tactic
 I think it does. And you know, I'm not a physicist. You know, I have an MD in traditional medicine. You know, I'm a different kind of a specialist, if you will. But basically, what we did when we put our book together was go to the experts, many independent people, physicists, atmospheric physicists, electrical engineers, and others to look at each portion to make sure that what we were saying was correct. And you know, they've been unwilling to meet that challenge. I mean, the one time they did in the legislature here, we went in thinking, okay, we're going to have a couple of hearings. The first one, we're going to see what their points are, where their main points of contention are. Second one, we're going to bring in another corps of specialists to refute those points if we can't do it in the present meeting. And we went through that, and they only raised two basic points.
 
 [01:48:43] Art Bell:  
-All right, we'll get to those right after the break. But I want to extend that public invitation right now. So if you want to debate, folks, call me up. I'm open to it. I know Dr. Begich is properly the ionosphere. Here once again is Dr. Nick Begich, Doctor.
+All right, we'll get to those right after the break. But I want to extend that public invitation right now. So if you want to debate, folks, call me up. I'm open to it. I know Dr. Begich is.
+
+[01:49:02] Art Bell:  
+Properly, the ionosphere. Here once again is Dr. Nick Begich, Doctor.
 
 [01:49:07] Nicholas J. Begich:  
 Hello, how are you?

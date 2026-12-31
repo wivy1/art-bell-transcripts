@@ -899,7 +899,13 @@ Radio Free America.
 Yes.
 
 [01:18:59] Caller 8:  
-Mr. Duke. Oh boy, I tell you what.
+Mr. Duke.
+
+[01:19:00] Charles Duke:  
+Yes.
+
+[01:19:00] Caller 8:  
+Oh boy, I tell you what.
 
 [01:19:02] Charles Duke:  
 Just Charlie.
@@ -1756,7 +1762,13 @@ Then, what will be the benefit? Like I said, to us, to the average person, how w
 You will have the decisions very local to you, and generally, your representative and your senator. You can just pick up the phone and call them. Most of their numbers are listed locally, and they a lot of them live at home. You will feel much more a part of the process than you do now.
 
 [02:03:53] Caller 21:  
-Well, I always call. I think people feel ostracized. I've never really felt like a constituent, just a voter.
+Well, I've always called-
+
+[02:03:53] Charles Duke:  
+I think people feel ostracized.
+
+[02:03:55] Caller 21:  
+I've never really felt like a constituent, just a voter.
 
 [02:04:00] Charles Duke:  
 Right.

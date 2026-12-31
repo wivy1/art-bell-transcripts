@@ -938,7 +938,7 @@ It's not near the scale as the other things that occur under the seventh seal.
 Under the seventh seal.
 
 [01:05:29] Edward A. Dames:  
-We'll talk about.
+Mm-hmm. Which we'll talk about.
 
 [01:05:30] Art Bell:  
 Okay, and we'll talk about the sun too. Something you frequently talked about. Remember the kill shot? Well, the sun. Last seven days, five flares and solar storms. I'm Art Bell.
@@ -1495,6 +1495,9 @@ I still am.
 [01:51:03] Caller 3:  
 Does it ever scare you? I mean, are you scared? Are you scared of the technology itself?
 
+[01:51:08] Art Bell:  
+Yeah, that's- No.
+
 [01:51:09] Edward A. Dames:  
 No, no, no. It's wonderful. Depressed though, it can be depressing. For instance, this, you know, Maddie Clifton. That was- that ruined my day. Although I am not close to her, I did not know her. I, you know, I can walk away from this and not have it affect me greatly. But for at least one day, it did affect me greatly. And how can it not? And just the knowledge that you would have to relate this information to the child's parents.
 
@@ -1745,13 +1748,7 @@ I'm sorry.
 An artificial cylinder that was attached and detached.
 
 [02:06:14] Edward A. Dames:  
-And detached.
-
-[02:06:14] Art Bell:  
-Uh huh.
-
-[02:06:15] Edward A. Dames:  
-From them. Now we- that was the thing that we did not want to talk about. That I, in fact, if I thought about what you've said about you know, when we- I mentioned to you before as a businessman, this is the kiss of death because this is about as bizarre a thing as one would imagine.
+And detached. Uh huh. From them. Now we- that was the thing that we did not want to talk about. That I, in fact, if I thought about what you've said about you know, when we- I mentioned to you before as a businessman, this is the kiss of death because this is about as bizarre a thing as one would imagine.
 
 [02:06:34] Art Bell:  
 Sure. Sure.
@@ -2042,10 +2039,10 @@ I'm a dream psychic of sorts, but I'd love to try that.
 One orders the first remote viewing tape.
 
 [02:22:06] Caller 12 (Bob):  
-Where's that? Where is that?
+Where's that?
 
 [02:22:08] Art Bell:  
-Okay, good question, good opportunity, Ed.
+Where is that? Okay, good question, good opportunity, Ed.
 
 [02:22:12] Edward A. Dames:  
 This is what my- this is how my employees and I make our living. We teach this, and we sell the tapes that we produced. The tapes can be ordered through our website, or you can call a couple of numbers to get them. If you'd like more information about the tapes, and you're internet capable, It's good to go to our website because the complete background is there.
@@ -2195,7 +2192,7 @@ A defective vaccine.
 Well, now the Antichrist could use that to cause everyone to take it, but I want to say that Christians will be protected. We will be maybe fed and led, maybe like Moses and the Israelites were during the Exodus. So everyone should look up. Thank you.
 
 [02:28:42] Art Bell:  
-Thank you, ma'am. Take care. Wildcard line, you're on the air with Major Ed Dames.
+Thank you, ma'am. Take care. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [02:28:50] Caller 15 (Ray):  
 West of the Rockies?

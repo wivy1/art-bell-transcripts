@@ -487,7 +487,13 @@ And then they - after that, they went a little farther up in the clearing, and h
 Wow.
 
 [00:54:27] Richard Boylan:  
-And his guess, what was going on? And his brother said, "You're being initiated." His brother had had previous ET contact. They were then surrounded by some several beings of 4 feet tall or slightly less size, who were dressed in hooded black robes with the put over their heads so that their faces were in the shadows. They put their hands on his body, and he immediately was lifted up to the tops of the trees and kind of rotated around up in the air, and a kind of a giddy ride, if you will.
+And his- he asked what was going on. And his brother said, "You're being initiated." His brother had had previous ET contact. They were then surrounded by some several beings of 4 feet tall or slightly less size, who were dressed in hooded black robes with hoods-
+
+[00:54:45] Art Bell:  
+Oh, my.
+
+[00:54:46] Richard Boylan:  
+Over their heads so that their faces were in the shadows. They put their hands on his body, and he immediately was lifted up to the tops of the trees and kind of rotated around up in the air, and a kind of a giddy ride, if you will.
 
 This was a very straight-laced kind of guy. It's almost like the ETs were telling him, loosen up and kind of go with it.
 
@@ -785,10 +791,10 @@ Hi.
 Hi. Where are you, sir?
 
 [01:13:54] Caller 5 (Henry):  
-I'm in Phoenix.
+I'm in Phoenix. This is Henry.
 
 [01:13:55] Art Bell:  
-Phoenix. Henry. Hello, Henry.
+Phoenix. Hello, Henry.
 
 [01:13:57] Caller 5 (Henry):  
 In Phoenix. I wanted to ask our guest here: Is he convinced that they have considerable power to influence and to even deceive if they wish, and put over whatever information they want to on a telepathic or whatever manner to humanoids?
@@ -815,10 +821,10 @@ In fact, that's part of what bedevils our military is that they have no defense 
 Well, then, how, how could the military service then not regard them as a severe national security threat?
 
 [01:16:36] Richard Boylan:  
-They do indeed exactly that. That is quite clear that the National Security Agency successfully resisted a Freedom of Information lawsuit to divulge documents that they held about ETs and UFOs, and they said that if we were to release these documents, this would constitute extremely serious damage to the national security of the United States. Another- that's, that's code language for, we- this steps above top secret.
+They do indeed exactly that. That is quite clear that the National Security Agency successfully resisted a Freedom of Information lawsuit to divulge documents that they held about ETs and UFOs, and they said that if we were to release these documents, this would constitute extremely serious damage to the national security of the United States. Another- that's, that's code language for, we- this stuff's above top secret.
 
 [01:17:09] Art Bell:  
-Well, when they closed Project Blue Book, I believe the statement was, these, whatever they are, pose no threat to national security.
+Mm. Well, when they closed Project Blue Book, I believe the statement was, these, whatever they are, pose no threat to national security.
 
 [01:17:18] Richard Boylan:  
 Well, they pose no threat to the well-being of the United States in the sense that these are not hostile invaders. When we talk about national security, I was using it in the sense of the military and intelligence establishment, which is used to being in charge of- of, in the running of the affairs of the United States and of the world, being bested by a higher culture and technology that can run circles around them.
@@ -1050,7 +1056,13 @@ I'm calling from Edmonton, Alberta.
 Ah, Canada. Good.
 
 [01:45:32] Caller 11:  
-Okay. I get you on com. I have a shortwave and has a strong AM reception.
+Yeah.
+
+[01:45:32] Art Bell:  
+Okay.
+
+[01:45:32] Caller 11:  
+I get you on KOMO. I have a shortwave and has a strong AM reception.
 
 [01:45:35] Art Bell:  
 Yes, sir.
@@ -1072,7 +1084,6 @@ All right, Canadian-oriented questions, Doctor.
 [01:46:22] Richard Boylan:  
 Yeah. Well, as far as sharing, yes, the U.S. and Canada are strong partners. I would think the U.S.-U.K. is almost as tight a bond, but clearly the sharing of UFO information has gone already beyond that, with the U.S.S.R., now Russia, and France and Italy and other NATO partners, and that will continue and escalate as things break out in the open. There's already a worldwide network among the industrialized nations of a joint policy among the intelligence communities, et cetera of shared UFO information and enforcement of adequate cover-up.
 
-[01:47:11] Richard Boylan:  
 In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not just make it an American event. And I think we will see a demand by all the countries of the world that a worldwide representative group engage the ETs in dialogue.
 
 [01:47:45] Art Bell:  
@@ -1115,7 +1126,7 @@ Yes, it's coming to my office, and I can fulfill those orders.
 Okay, it's area code 916-455-0120. Do you ever autograph books for people?
 
 [01:49:12] Richard Boylan:  
-Want you know, I can certainly do that. That's not a, not an extra.
+If people want, you know, I can certainly do that. That's not a, not an extra.
 
 [01:49:16] Art Bell:  
 All right, first-time caller line. You're on the air with Doctor Richard Boylan. Hi.

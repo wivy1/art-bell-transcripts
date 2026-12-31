@@ -235,10 +235,22 @@ Okay, we have a lot to talk about. I want to take a couple of calls. We've got a
 Thank you, Art. Ken, I'd like to just before I ask my question, I'd like to kind of correct Kenneth. Art, I believe you're absolutely right that the nuclear, you know, a nuclear device carries a very distinct signature. This and this signature has, you know, not too much to do with the uranium in it, so much as the radioactive isotope mix and the refinement required. So we know reactor to reactor exactly where those bombs are coming from. They know just they know whether ours have come from Savannah River or from out here in the West or where they've come from.
 
 [00:34:11] Art Bell:  
-Yeah, I thought that was true. Now, now we might not have a sample, of course, of what they're producing in North Korea.
+Yeah, I thought that was true. Now, now we might not have a sample, of course, of what-
+
+[00:34:15] Caller 1:  
+Exac-
+
+[00:34:16] Art Bell:  
+They're producing in North Korea.
 
 [00:34:17] Caller 1:  
-Exactly. Okay, my question for Kenneth, and Kenneth's doing a great job. I did work with nuclear weapons and was in the service during the missile crisis that you mentioned earlier, Art, and ICBMs. If Kim had ICBMs, then he'd really be a danger. But right now, he's bottled in already. He's inside a starving country, and he is going to be an expert in Sun Tzu's Art of War, which most of our military people are not. Although, thank goodness, they're now teaching it at the War Academy. Sun Tzu says that he who says he's going to war will not go to war, while he who says he is not going to war is in fact going to war. I think it's more likely that we'll underestimate what Kim is going to do than he's going to underestimate us. What do you think, Kenneth?
+Exactly. Okay, my-
+
+[00:34:18] Kenneth Sewell:  
+You know, there's-
+
+[00:34:19] Caller 1:  
+My question for Kenneth, and Kenneth's doing a great job. I did work with nuclear weapons and was in the service during the missile crisis that you mentioned earlier, Art, and ICBMs. If Kim had ICBMs, then he'd really be a danger. But right now, he's bottled in already. He's inside a starving country, and he is going to be an expert in Sun Tzu's Art of War, which most of our military people are not. Although, thank goodness, they're now teaching it at the War Academy. Sun Tzu says that he who says he's going to war will not go to war, while he who says he is not going to war is in fact going to war. I think it's more likely that we'll underestimate what Kim is going to do than he's going to underestimate us. What do you think, Kenneth?
 
 [00:35:11] Kenneth Sewell:  
 Well, you know, one of the things that we look at the world, what the United States says isn't believed 100%. And although we can come out and say, "Gee, this was a North Korean bomb," and they say, "No, it wasn't." Now we're into this. We're into this. Well, will they believe us, or will they? Will they not? The thing about him is, it's the whether we underestimate him, or he underestimates us, or whatever. Before several days ago, we didn't have to really worry about this. Now we have to worry about these people, and are they going to make the mistake? Are they going to push? You know, are we going to push them too far? Are they going to push? You know, us too far.
@@ -517,7 +529,13 @@ Well, I guess if I were to say yes, I'm aware of, but I can't tell you about it 
 Yeah, go ahead, divert my question.
 
 [01:17:55] Doug Beason:  
-Question is that if a low-altitude nuclear burst were to occur, that could upset the plasma in the Van Allen belt, which is a charged particle belt that encircles the Earth. And if that that plasma is upset by a low-altitude nuclear burst, then it could actually hurt communication satellites because it affects what we call the plasma transmission frequency. That is, you know how when spacecraft are coming into the Earth, when the shuttle comes into the Earth, we lose contact, radio contact with it.
+Question-
+
+[01:17:56] Art Bell:  
+Yeah.
+
+[01:17:56] Doug Beason:  
+Is that if a low-altitude nuclear burst were to occur, that could upset the plasma in the Van Allen belt, which is a charged particle belt that encircles the Earth. And if that that plasma is upset by a low-altitude nuclear burst, then it could actually hurt communication satellites because it affects what we call the plasma transmission frequency. That is, you know how when spacecraft are coming into the Earth, when the shuttle comes into the Earth, we lose contact, radio contact with it.
 
 [01:18:40] Art Bell:  
 That's right.
@@ -566,13 +584,13 @@ Indeed, not. What else would you look for? You say obviously, if it was above gr
 Boy, that's of course it's possible if you were to go deep enough. But that involves just a huge technological challenge because you really do have to burrow really very deep into the ground. Even our own nuclear tests that occurred in Nevada, the Nevada Test Site, you had evidence of nuclear tests because of collapsing craters. That is what happens: is that when a nuclear detonation occurs underground, the rock around the device actually vaporizes, and there's a void, a huge void that is created. And because of the pressure of all the dirt and material, ground material above it, that collapses down, and what you have is a recession crater that forms. And that recession crater, you have debris from that. Sometimes you have leakage, you have radiation, you have gases, and so unless it's buried very, very deeply underground, you're always going to have some kind of evidence. And because this seismic report that you were reporting about said that it had it was virtually a surface burst, I bet that it wasn't that buried deep enough to completely mask all the other type of evidence that we might be able to collect.
 
 [01:26:41] Art Bell:  
-Okay. Well, then, without
+Mm-hmm. Okay. Well, then, without, again, revealing-
 
 [01:26:44] Doug Beason:  
-So is that fair enough? Without saying too much, right?
+So is that saying enough without saying too much?
 
 [01:26:47] Art Bell:  
-Right. Without revealing directly any knowledge you might have about this specific event, would it be your guess, Doctor, that your bosses already know if this really was a nuclear test or not?
+Right, right. Without revealing directly any knowledge you might have about this specific event, would it be your guess, Doctor, that your bosses already know if this really was a nuclear test or not?
 
 [01:27:04] Doug Beason:  
 There are the way things like this typically work, or that you want to be able to make the best assessments from the available data, and those assessments again are all collected, and the analysts give their best judgments, and then you get a judgment from the what we call the community, which is used and presented to various decision makers. Some people have criticized that judgment in the past. For example, the intelligence community, the way that they judged the existence of weapons of mass destruction back with Iraq, there was a lot of criticism now even about the methodology that the way that that data was presented that is was it tainted by people having they were prejudging the data and so I just don't want to speculate on what the what will come out of this process not at this point.
@@ -708,7 +726,19 @@ Yes, I can imagine. Are you able to tell us anything about how close Iran might 
 I guess I'd feel very uncomfortable talking right now on the radio about that.
 
 [01:48:33] Art Bell:  
-I understand. And boy, I okay. Let's do this.
+I understand.
+
+[01:48:38] Doug Beason:  
+And boy, I-
+
+[01:48:39] Art Bell:  
+Okay. Let's-
+
+[01:48:39] Doug Beason:  
+Yeah, I realize-
+
+[01:48:40] Art Bell:  
+Let's do this.
 
 [01:48:41] Doug Beason:  
 I realize I got a call about an hour before the show from my colleague. I'm in Washington D.C. right now, and I got a colleague call from some of my colleagues back in Los Alamos that were telling me about the activities going on. And I was thinking to myself, "Oh, great! Here I am trying to talk about directed energy. I can just imagine how this is going to be subsumed."

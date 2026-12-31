@@ -895,6 +895,9 @@ Hi, Art. Hi, Mr.- Dr. Begich. How are you?
 [02:13:29] Nicholas J. Begich:  
 Very good, thank you.
 
+[02:13:30] Art Bell:  
+Wh-
+
 [02:13:30] Caller 6 (Tony):  
 I have a three-part question for-
 
@@ -902,7 +905,7 @@ I have a three-part question for-
 All right, sir, where are you?
 
 [02:13:33] Caller 6 (Tony):  
-I'm in. This is Tony, and I am in Las Vegas. I can't listen to you off the air though, because KXNT is transmitters now.
+I'm in- This is Tony, and I am in Las Vegas. I can't listen to you off the air though, because KXNT is- transmitter's down.
 
 [02:13:41] Art Bell:  
 I know. By the way, I ought to tell everybody they had a fire in their transmitter. They're hoping to be up by noontime later today, but they had some damage and they're trying to get it repaired.
@@ -1259,13 +1262,13 @@ Amazing. We did 5 hours. It went by in a hurry.
 Whoosh, just like that. There are so many questions and so many angles to this that you could probably do 25 hours on it. At any rate, it has been a pleasure, pleasure having you here, and I wish you luck in the continuing fight and be safe.
 
 [02:46:55] Nicholas J. Begich:  
-Thank you very much for all of your support,
+Thank you very much for all of your support.
 
 [02:46:57] Art Bell:  
 Doctor Begich. Good night.
 
 [02:46:58] Nicholas J. Begich:  
-Good night.
+Good night. Bye bye.
 
 [02:46:59] Art Bell:  
-Bye bye. That's Doctor Nick Begich in Alaska, and the subject was HAARP. H A A R P. Well, folks, that's it for tonight. Don't forget, tomorrow night we begin the process of prediction for 1997. We've got last year's predictions from the Bell family vault, and we will begin constructing a list for next year. Well, that's actually tonight. Good night, all.
+That's- Bye bye. That's Doctor Nick Begich in Alaska, and the subject was HAARP. H A A R P. Well, folks, that's it for tonight. Don't forget, tomorrow night we begin the process of prediction for 1997. We've got last year's predictions from the Bell family vault, and we will begin constructing a list for next year. Well, that's actually tonight. Good night, all.

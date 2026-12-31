@@ -188,7 +188,13 @@ I've had quite a few, and in fact, I have a DMT tattoo on my left arm because of
 That profound. Okay, can you actually explain that experience?
 
 [00:11:01] Joe Rogan:  
-It's very difficult to explain because it's one the idea of DMT when you hear about it from someone who's never experienced it, or rather when you try to explain it to someone who's never experienced it, it sounds like you're seeing some things that aren't there. Oh, you're into hallucinating. You're into escape from reality. When you get into the reality of what the drug is, it's a human neurotransmitter that exists in your own body. Your lungs make it. Your liver makes it. Your brain makes it. The pineal gland creates it. And it's the most intense psychedelic drug known to man. And what's even more bizarre, and I'm sure you know this, but maybe some people listening don't, it's in thousands of different plants. It's all over the world. It's in almost every ecosystem ever observed. And they don't know why. They're really it's a very bizarre and mysterious psychedelic drug that is also a massive part of the world that we live in.
+It's very difficult to explain because it's one the idea of DMT when you hear about it from someone who's never experienced it, or rather when you try to explain it to someone who's never experienced it, it sounds like you're seeing some things that aren't there. Oh, you're into hallucinating. You're into escape from reality. When you get into the reality of what the drug is, it's a human neurotransmitter that exists in your own body. Your lungs make it. Your liver makes it. Your brain makes it.
+
+[00:11:30] Art Bell:  
+Right.
+
+[00:11:30] Joe Rogan:  
+The pineal gland creates it. And it's the most intense psychedelic drug known to man. And what's even more bizarre, and I'm sure you know this, but maybe some people listening don't, it's in thousands of different plants. It's all over the world. It's in almost every ecosystem ever observed. And they don't know why. They're really it's a very bizarre and mysterious psychedelic drug that is also a massive part of the world that we live in.
 
 And when you take it, you experience something that knows everything, or at least appears to, they communicate with you in some sort of strange language. There's a lot of repeated themes. There's telepathic communication. There's some sort of way of expressing to you truth in some undeniable form, but with love and beauty and impossible geometric patterns that are just fractal and floating through the air all around you. It's it feels like what it feels like is you in the presence of a higher power. It feels like what I would imagine it would be to make contact with some sort of a divine entity.
 
@@ -586,7 +592,7 @@ Yeah.
 Something bad's gonna happen.
 
 [00:38:53] Joe Rogan:  
-Well, it's certainly dangerous. I don't know how much they monitor them. I mean, it's hard when it's naked and afraid doesn't mean naked, afraid, and alone. So I don't know how many people are there watching them while this goes on, and what kind of a you know medical crew they have standing by. You know, I'm not sure.
+Well, it's certainly dangerous. I don't know how much they monitor them. I mean, it's hard when it's naked and afraid doesn't mean naked, afraid, and alone. So I don't know how many people are there watching them while this goes on, and what kind of a you know medical crew they have standing by. You know, I'm not sure. So-
 
 [00:39:07] Art Bell:  
 Well, they do. They've got a producer, and then they've got a little medical crew. But yeah, dangerous.
@@ -1022,10 +1028,16 @@ Yeah, I remember that. I remember that.
 Many, a series of interviews actually, and he claimed that he turned over to private industry, piece by piece by piece, technology gleaned from crashed UFOs, crashed the Roswell crash, frankly, and that a lot of what we have today is thanks to that. Now, I've had a lot of criticism lately of Colonel Corso, people not believing his story. Where do you come down?
 
 [01:16:55] David B. Sereda:  
-Well, see, you know, we live in an age where you can counter everything. You can say like when Boyd Bushman's story leaked prematurely over the internet about his photos of the alien. You know, it's you really got to go deep. I go really deep in my investigations. I mean, I studied the transistor, semiconductors, electronics. I make my own super inductive coils.
+Well, see, you know, we live in an age where you can counter everything. You can say like when Boyd Bushman's story leaked prematurely over the internet about his photos of the alien. You know, it's you really got to go deep. I go really deep in my investigations. I mean, I studied the transistor, semiconductors,
+
+[01:17:17] Art Bell:  
+Right. Okay.
+
+[01:17:17] David B. Sereda:  
+Electronics. I make my own super inductive coils, you know, Tesla coils myself.
 
 [01:17:22] Art Bell:  
-Okay, you're again. You're wandering away from the question, which is about Colonel Corso.
+Okay, you're- Again, you're wandering away from the question, which is about Colonel Corso.
 
 [01:17:26] David B. Sereda:  
 Yeah, and that's my point. Do I believe his story? I read the book, and I tend to believe him absolutely because I've seen the evidence firsthand at a level that I've never even revealed yet. I mean, I'm looking at photographs of an alien from Roswell given to me by Boyd Bushman, where the flash on the camera seems to have triggered a photoelectric response that sent out a wave that was captured in the photography, and this is not a digital camera that was used. This was a film camera, and the wave coming out of the brain on this thing, this thing is electronic. I mean, this thing is.
@@ -1142,7 +1154,13 @@ So that's where it gets really interesting when you get into the subject of indu
 Yes.
 
 [01:22:50] David B. Sereda:  
-And the frequency of Earth is where we dream. Seven, you know, 7.83 hertz is fundamental, but it actually there is a whole range of frequencies because we have a sphere. When you have a sphere, your wavelength at your equator is like 7.5 hertz, a little under 7.5. And then by the time you are in Norway, you know, you've got really high higher frequencies up there. But what's amazing about the frequency of Earth and the fact that DNA will read it is phenomenal because what that means, Art, is what I did.
+And the frequency of Earth is where we dream. Seven, you know, 7.83 hertz is fundamental, but it actually there is a whole range of frequencies because we have a sphere. When you have a sphere, your wavelength at your equator is like 7.5 hertz, a little under 7.5. And then by the time you are in Norway, you know, you've got really high higher frequencies up there.
+
+[01:23:12] Art Bell:  
+Right.
+
+[01:23:13] David B. Sereda:  
+But what's amazing about the frequency of Earth and the fact that DNA will read it is phenomenal because what that means, Art, is what I did.
 
 This is an experiment I just did recently. I take the wavelength of Pluto because we were, you know, we were going to Pluto with New Horizons, and I did this right in tandem when the New Horizons was going by Pluto. I'm lying in my bed, my daughter's asleep next to me and my wife, and I'm pulsing my body with one of my transmitters with the frequency of Pluto. And suddenly, I go out of body. I'm at Pluto, and I'm behind Pluto, looking towards the sun. And Pluto has a huge atmosphere and all these beautiful colors. And then five seconds later, I'm back in my body. I'm like, that was perfectly clear. I was out in space, looking at Pluto, and NASA doesn't believe it could have an atmosphere. How could it have an atmosphere? It's an icy planet. Well, three days later, when New Horizons went beyond Pluto, looking back at the sun, they were shocked. It had an atmosphere, 1,500 miles deep, just as I had saw it, remote viewing it with the frequency of Pluto.
 
@@ -1228,13 +1246,19 @@ See what NASA did there, Art, is they you normally wouldn't hear the wavelength,
 That is really interesting, actually.
 
 [01:30:27] David B. Sereda:  
-Yes, it's tremendously interesting, and the fact that we dream at the frequency of our own planet means do Pleiadians dream at the frequency of their planet and their sun, and do all beings who live over the universe
+Yes, it's tremendously interesting, and the fact that we dream at the frequency of our own planet means do Pleiadians dream at the frequency of their planet and their sun, and do all beings who live over the universe dream?
 
 [01:30:41] Art Bell:  
 That would be logical, certainly.
 
 [01:30:43] David B. Sereda:  
-It would make sense. In other words, we're all products of. We don't dream in delta. We dream in theta. The frequency of Earth and there's a huge bandwidth there. It's not one frequency like a lot of people think. 7.83. There's bandwidth. You know, Jupiter and Saturn are deep delta planets. Mars is alpha. Alpha beta. Mercury is like just under 20 hertz, where we allegedly start hearing. Although I can hear much lower frequencies than that.
+It would make sense, because why do we dream in theta?
+
+[01:30:44] Art Bell:  
+In other words, we're all products of- Yeah.
+
+[01:30:47] David B. Sereda:  
+We don't dream in delta. We dream in theta. The frequency of Earth and there's a huge bandwidth there. It's not one frequency like a lot of people think. 7.83. There's bandwidth. You know, Jupiter and Saturn are deep delta planets. Mars is alpha. Alpha beta. Mercury is like just under 20 hertz, where we allegedly start hearing. Although I can hear much lower frequencies than that.
 
 And when I take NASA's radius, so here's how you do the frequency at the equator. You just take NASA's radius, which is exact on the nine planets, and you go times two to get the diameter of the planet. Times pi to get the distance around the planet. Now you take the speed of light divided by that, and that's the resonant frequency of the standing wave at the equator, but because it scales, the you know the distance around the Earth gets smaller as you get near the poles. You get this huge range of blending, pulsing frequencies. So that's what I did for Pleiades. I did it for Sirius A and B. Yeah,
 
@@ -1727,7 +1751,7 @@ Yes, actually, it's Christy from Oregon. I just wanted to go ahead and ask you g
 You want that one, David? David?
 
 [02:07:13] David B. Sereda:  
-Hello, can you hear me?
+Hello, can you hear me? Yeah.
 
 [02:07:13] Art Bell:  
 Yes, I hear you.

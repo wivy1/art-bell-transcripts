@@ -127,12 +127,21 @@ Oh, jeez.
 So you see what the AOL-Time Warner deal is all about. The architecture of the 21st century is not in place yet. It's obvious Microsoft does not dominate stage three. Okay. When Bill Gates wrote that book, The Road Ahead, which was a bestseller, yes, the book was wrong. He had to repudiate large portions of the book, and he came out with a second edition because the first edition neglected to talk about stage three, where Microsoft is basically largely invisible. That's why Microsoft has been fighting for its life, and that's why AOL made this big deal with Time Warner because AOL does not have access to cable boxes, and that's going to be the future of internet access: DSL and cable boxes.
 
 [00:15:07] Art Bell:  
-Well, here's a few things that I don't understand. When we all get DSL or better, and there's that kind of bandwidth spread around, right? What happens to television? What happens to radio? What happens to? I mean, we could just go on and on and on and on. But my industry will begin without television and radio. It doesn't need to go through the air anymore. Not not the way it did anyway. Any more? Is yet?
+Well, here's a few things that I don't understand. When we all get DSL or better, and there's that kind of bandwidth spread around, right? What happens to television? What happens to radio? What happens to? I mean, we could just go on and on and on and on. But my industry, we'll begin with that, television and radio. It doesn't need to go through the air anymore. Not not the way it did anyway.
 
-[00:15:34] Michio Kaku:  
-It can go through the internet, and well, people will be able to access any form of media through their watch, through their glasses, through the wall screen in their house, and they'll be able to pick and choose what they want. And of course, on one hand, it means a democratic proliferation of channels. Instead of 500 channels, we'll have 5 billion channels. Every human will have a channel. You'll be able to bore millions of people with your baby pictures on the internet, and everyone will have their own channel in the future. But it also means, of course, you'll have big companies like AOL Time Warner,
+[00:15:32] Michio Kaku:  
+Mm-hmm.
 
-[00:16:08] Michio Kaku:  
+[00:15:32] Art Bell:  
+Anymore. Is the en-
+
+[00:15:33] Michio Kaku:  
+Well, it can go through the internet, and well, people will be able to access any form of media through their watch, through their glasses, through the wall screen in their house, and they'll be able to pick and choose what they want. And of course, on one hand, it means a democratic proliferation of channels. Instead of 500 channels, we'll have 5 billion channels. Every human will have a channel. You'll be able to bore millions of people with your baby pictures on the internet, and everyone will have their own channel in the future. But it also means, of course, you'll have big companies like AOL Time Warner,
+
+[00:16:08] Art Bell:  
+Yeah.
+
+[00:16:09] Michio Kaku:  
 And they will have shows that are produced with high quality production values. And most people will watch the few shows produced by the big conglomerates. But everyone will have their own channel on the internet. 5 billion channels in the future,
 
 [00:16:23] Art Bell:  
@@ -252,13 +261,16 @@ How did it get so out of control?
 What happened was it was strictly a military project until around 1989. At that point, the Soviet Union broke up, and then we realized that we were not going to be fighting a nuclear war, and we created this tremendous, beautiful highway. And so, what we did was we gave it away. We just let it go into the public domain. So it was after the breakup of the Soviet Union that everybody jumped on to this fantastic highway that we had paved with, you know, Pentagon dollars. That's how it happened.
 
 [00:20:45] Art Bell:  
-And now, today, the Pentagon is worried most about what cyber terrorism.
+And now, today, the Pentagon is worried most about what? Cyber terrorism.
 
-[00:20:52] Michio Kaku:  
+[00:20:50] Michio Kaku:  
+Cyber war.
+
+[00:20:51] Art Bell:  
 That's right, a cyber war.
 
-[00:20:53] Michio Kaku:  
-Yeah, in fact, I got an email from the War College last year. They read my book Visions, and they were they wanted to invite me to the War College to talk about cyber war and what cyber war will look like in the 21st century.
+[00:20:52] Michio Kaku:  
+That's right. Yeah, in fact, I got an email from the War College last year. They read my book Visions, and they were they wanted to invite me to the War College to talk about cyber war and what cyber war will look like in the 21st century.
 
 [00:21:06] Art Bell:  
 Could a cyberwar, in its own way, be as serious as a nuclear war? I mean, what can you imagine?
@@ -549,10 +561,13 @@ Yeah.
 At that point, some scientists have claimed that we should merge with them. Again, this is now at least 100 years in the future. Instead of competing with robots, we should merge with them.
 
 [00:38:58] Art Bell:  
-Merge.
+Merge with them.
 
 [00:38:59] Michio Kaku:  
-Which means enhance. enhance the human capabilities so that we become cyborgs of some sort.
+Which means enhance. Enhance the human capabilities so that we become cyborgs of some sort.
+
+[00:39:04] Art Bell:  
+Hmm.
 
 [00:39:04] Michio Kaku:  
 Now we're not going to look like the Borg on Star Trek. We don't have to. We don't have to look ugly. Okay, but it may give us enhanced capabilities, and we may be able to solve the aging problem. 
@@ -789,10 +804,16 @@ Yeah, it's not very far. No, the Milky Way galaxy is 100,000 light years across.
 Yes,
 
 [00:52:45] Michio Kaku:  
-This would be just like one little pea, just one little. No,
+This would be just like one little pea, just one little-
 
 [00:52:48] Art Bell:  
-What you described as planets being tossed hither and yon, and the Earth doing this and that, basically, it would if it got close enough, it would simply extinguish all life, wouldn't it?
+Now, what you described as planets being tossed hither and yon,
+
+[00:52:52] Michio Kaku:  
+Mm-hmm.
+
+[00:52:52] Art Bell:  
+And the Earth doing this and that, basically, it would if it got close enough, it would simply extinguish all life, wouldn't it?
 
 [00:53:01] Michio Kaku:  
 That's right. The Earth would be incompatible with life because of the fact that it would put stresses on the crust of the Earth. The oceans would some of the water would literally fly into the air.
@@ -1524,13 +1545,28 @@ Good morning, Art Bell. This is my first time talking to both of you folks.
 Glad to have you. Where are you?
 
 [01:42:24] Caller 3 (Gino):  
-Ah, Bronx, New York. This is speaking to jeans. This is Gino in the Bronx, New York.
+Ah, Bronx, New York. This- speaking of genes, this is Gino in the Bronx, New York.
 
 [01:42:28] Art Bell:  
 All right.
 
+[01:42:28] Michio Kaku:  
+Mm-hmm.
+
 [01:42:29] Caller 3 (Gino):  
-I listen to you here in New York, Michio. I enjoy your show for many years. I'm glad you're on a more international level now. I have a question, you know, Michio. Every, first of all, Art, your music is really exceptional. I really enjoy it, and you have a wonderful speaking voice.
+I listen to you here in New York, Michio. I enjoy your show for many years.
+
+[01:42:32] Michio Kaku:  
+Mm-hmm.
+
+[01:42:33] Caller 3 (Gino):  
+I'm glad you're on a more international level now.
+
+[01:42:36] Michio Kaku:  
+Mm-hmm.
+
+[01:42:37] Caller 3 (Gino):  
+I have a question, you know, Michio. Every- First of all, Art, your music is really exceptional. I really enjoy it, and you have a wonderful speaking voice.
 
 [01:42:45] Art Bell:  
 Thank you.
@@ -1697,7 +1733,11 @@ Sure.
 [01:54:13] Michio Kaku:  
 So I think it's going to become very close, and that's the way humanity has historically dealt with crises.
 
-It's true. We never move unless we have to, and it's going to become very close. It's going to be a race against time. In fact, I think over the next several decades, the next two decades, I think are going to be extremely important because the groundwork will be set. And the question is, will we cross the point of no return? That is the big question mark. If we cross the point of no return, then perhaps nothing we do can reverse some of these effects.
+[01:54:19] Art Bell:  
+It's true.
+
+[01:54:19] Michio Kaku:  
+We never move unless we have to, and it's going to become very close. It's going to be a race against time. In fact, I think over the next several decades, the next two decades, I think are going to be extremely important because the groundwork will be set. And the question is, will we cross the point of no return? That is the big question mark. If we cross the point of no return, then perhaps nothing we do can reverse some of these effects.
 
 [01:54:42] Art Bell:  
 Doctor, is there a way that anybody wanting to communicate with you can email you or ask you a question or provide input?
@@ -1782,13 +1822,13 @@ That's remarkable. That's incredible. Well, I guess children do see things that 
 [01:58:28] Michio Kaku:  
 Yeah, it's a shame. You know, All of us scientists, when we were 10, 11, 12 years old, we had that sense of wonder.
 
-[01:58:35] Caller 4 (Rob):  
+[01:58:35] Art Bell:  
 Right.
 
 [01:58:36] Michio Kaku:  
 We had that epiphany, looking at the universe and realizing that the Earth was nothing but a small pebble in the sky, and we had that existential shock when we saw all the stars in the heavens and we began to understand our place in the universe. But then, when we begin to learn the nomenclature, the mathematics, the shop talk, the jargon,
 
-[01:58:56] Caller 4 (Rob):  
+[01:58:56] Art Bell:  
 Yes,
 
 [01:58:56] Michio Kaku:  
@@ -1796,7 +1836,7 @@ It's more convenient to talk that way. It's much easier for me to talk in equati
 
 But now, you know, now that the Cold War is over, we scientists have to sing for our supper, because Congress has been cutting our budget,
 
-[01:59:46] Caller 4 (Rob):  
+[01:59:46] Art Bell:  
 True,
 
 [01:59:46] Michio Kaku:  

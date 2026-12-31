@@ -754,8 +754,8 @@ Right.
 [00:39:33] Caller 10:  
 And we didn't make it because my truck broke down, and we had to break down up at Red Rock. This is about 8:40 tonight. Here we are. Didn't make it, and we saw something up at Red Rock. It was an amber, and it blew out four different times.
 
-[00:39:49] Art Bell:  
-I saw that too. Those were four flares, and I saw them go up myself. Those were flares.
+[00:39:48] Art Bell:  
+Oh, hon, I saw that too. Those were four flares, and I saw them go up myself. Those were flares.
 
 [00:39:54] Caller 10:  
 Okay. Well, I didn't know that.
@@ -1010,16 +1010,22 @@ In a car?
 It was-
 
 [00:52:05] Art Bell:  
-How does that work, Bob? How does a jet engine in a car work? I mean, there's this famous myth of the guy who plowed himself into a mountain with jets. I mean, how does a jet
+How does that work, Bob? How does a jet engine in a car work? I mean, there's this famous myth of the guy who plowed himself into a mountain with jets. I mean, how does a jet-
 
 [00:52:16] Bob Lazar:  
-That was a JATO rocket?
+That was a JATO rocket.
 
 [00:52:17] Art Bell:  
-That JATO rocket. That's right.
+That JATO rocket. That-
 
 [00:52:18] Bob Lazar:  
-Yeah, yeah, it's a famous urban legend.
+Right.
+
+[00:52:18] Art Bell:  
+Yeah.
+
+[00:52:19] Bob Lazar:  
+Yeah, it's a famous urban legend.
 
 [00:52:20] Art Bell:  
 It is, but in real life, how in God's name do you?
@@ -2075,10 +2081,16 @@ Which means?
 Well, it could mean all kinds of things. It was just it's just another thing that is bizarre that you really can't. I mean, how in the world would you do that?
 
 [01:41:23] Art Bell:  
-Now wait a minute. Now we know, don't we? Physicists know that gravity bends and affects.
+Now wait a minute. Now we know, don't we? Physicists know that gravity bends and affects-
 
 [01:41:31] Bob Lazar:  
-Oh, absolutely. But without using gravity, how could you do that?
+Oh, absolutely. I'm saying-
+
+[01:41:32] Art Bell:  
+Light.
+
+[01:41:32] Bob Lazar:  
+But without using gravity, how could you do that?
 
 [01:41:35] Art Bell:  
 You couldn't.
@@ -2933,10 +2945,10 @@ If you, if they came back to you, and they said, you know, with all the water th
 I would certainly love to do that, but in view of what's gone on, I can't possibly trust them. You know, it's a completely remote, isolated area, and once you're there, they could really do anything. Just say, "Hey, you're not going home."
 
 [02:29:21] Art Bell:  
-And you wouldn't go home. You'd just be not even a lump in the desert, but far below it. So
+And you wouldn't go home. You'd just be not even a lump in the desert, but far below it somewhere.
 
 [02:29:25] Bob Lazar:  
-Who knows? I mean, maybe that's all fantasy. But you know, I just I cannot trust him. And I would absolutely love to get back into the technology. I mean, it was the greatest scientific experience I've ever had. You know, working with it, and I'd love to see what else they've done, and you know, love to lend a hand and become part of the project again. But I can't.
+Yeah. Who knows? I mean, maybe that's all fantasy. But you know, I just I cannot trust him. And I would absolutely love to get back into the technology. I mean, it was the greatest scientific experience I've ever had. You know, working with it, and I'd love to see what else they've done, and you know, love to lend a hand and become part of the project again. But I can't.
 
 [02:29:52] Art Bell:  
 Yeah, I'd say the chances of them coming to you like that are

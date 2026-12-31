@@ -2321,16 +2321,13 @@ My name is Emry. I'm calling from Columbus, Ohio.
 Right.
 
 [02:02:00] Caller 17 (Emry):  
-And see, I've since I was eight, I've been in touch with my spiritual guide. But recently, in the past year, I've not had no feelings or nothing from this spiritual guide. And I just wondered, Evelyn was saying that you can lose your spiritual guide, or they can move on.
-
-[02:02:17] Caller 17 (Emry):  
-Is that correct?
+And see, I've since I was eight, I've been in touch with my spiritual guide. But recently, in the past year, I've not had no feelings or nothing from this spiritual guide. And I just wondered, Evelyn was saying that you can lose your spiritual guide, or they can move on. Is, is that correct?
 
 [02:02:18] Evelyn Paglini:  
 That is correct. But you can always get another one, and I just gave the technique out for you to be able to get it.
 
-[02:02:25] Art Bell:  
-All right, I'd kind of like to understand what the caller said too. How how is it that? I mean, you would think a spiritual guide would be attached to you for your life or something.
+[02:02:24] Art Bell:  
+Well, all right, I'd kind of like to understand what the caller said too. How how is it that? I mean, you would think a spiritual guide would be attached to you for your life or something.
 
 [02:02:36] Evelyn Paglini:  
 Not always. Sometimes a spirit guide was only there for a time being to assist you in a particular situation or problem. Sometimes they are there until you have gained maturity or have gone through a particular cycle or phase, and then another spirit guide will take its place.

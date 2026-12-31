@@ -17,7 +17,13 @@ All right. Well, I'm sitting here speaking to you normally in forward speech rig
 Right.
 
 [00:01:19] Art Bell:  
-You would be able to take this forward speech of mine and reverse it, and every so often you would find a clear phrase that made sense and was congruent was with what was being said forward, or belieded as a lie. Right. But you would find that in reverse speech, it is not the thousand hundred monkey thing.
+You would be able to take this forward speech of mine and reverse it, and every so often you would find a clear phrase that made sense and was congruent was with what was being said forward, or belied it as a lie.
+
+[00:01:39] David John Oates:  
+Right.
+
+[00:01:39] Art Bell:  
+But you would find that in reverse speech, it is not the thousand hundred monkey thing.
 
 [00:01:45] David John Oates:  
 Right.
@@ -149,7 +155,7 @@ That's clear.
 We faked it. I mean, what do you say? I mean, there's just no way you can explain that. Actually, I've probably got another one on here too on this system. This is- he's talking about some of the technological research they've done.
 
 [00:09:43] Colonel John Haynes (recording):  
-I'm sorry, I just don't have any information for that. All I know is what the Air Force did, and that if you overlay much of their claims and you look at the Air Force scientific research, you can see it's obvious that what we're talking about arose with.
+I'm sorry, I just don't have any information for that. All I know is what the Air Force did, and that if you overlay much of their claims and you look at the Air Force scientific research, you can see it's obvious that what we're talking about at Rosw-
 
 [00:09:56] David John Oates:  
 And when he talks about the Air Force's scientific research backwards, he says, "Share a secret with NASA." And so this is where reverse speech begins to shine because you get names of places and people and towns and events. Share a secret with NASA. Share a secret with NASA. And what's more, share a secret with NASA.
@@ -188,12 +194,24 @@ Ain't it wonderful? It's, I you know I used to think it would be fun being a pio
 Oh, the fire tape! Yes, when the fire occurred at your home. By all means, play that.
 
 [00:12:11] David John Oates:  
-Yeah, this well, very simply, I have a tape recorder going practically all the time, taping conversations. I was in session with a client, and you'll hear me talking to my client, you know, about therapeutic stuff. And I'm in the background, and then suddenly my secretary bursts into the room and says, "David, the house is on fire." Yes.
+Yeah, this well, very simply, I have a tape recorder going practically all the time, taping conversations. I was in session with a client, and you'll hear me talking to my client, you know, about therapeutic stuff. And I'm in the background, and then suddenly my secretary bursts into the room and says, "David, the house is on fire."
 
-[00:12:32] David John Oates (recording):  
+[00:12:33] Secretary (recording):  
+David!
+
+[00:12:34] David John Oates (recording):  
+Yes?
+
+[00:12:35] Secretary (recording):  
+The house is on fire!
+
+[00:12:36] David John Oates (recording):  
 What?
 
-[00:12:33] David John Oates:  
+[00:12:37] Secretary (recording):  
+The house is on fire!
+
+[00:12:40] David John Oates:  
 You can hear the emotions in her voice there.
 
 [00:12:41] Art Bell:  
@@ -356,7 +374,13 @@ Yeah. It's actually the forward dialogue that's probably more significant than t
 Right now, we know two things about this investigation. One, these are probably the most serious allegations yet leveled against the president. There's no question that, as Cokie said, if they're true, they're not only politically damaging, but it could lead to impeachment proceedings.
 
 [00:20:16] David John Oates:  
-And backwards, he says, "Grave fate." Grave fate. Grave fate. Grave fate. Just two words. That was pretty quick. Yeah.
+And backwards, he says, "Grave fate." Grave fate. Grave fate. Grave fate. Just two words.
+
+[00:20:23] Art Bell:  
+That was pretty quick.
+
+[00:20:24] David John Oates:  
+Yeah.
 
 [00:20:24] Art Bell:  
 And you are really right. The forward portion is as or more significant than the reverse, and it just seems to sort of confirm what he's saying.
@@ -620,15 +644,36 @@ That is really really worries me. Now this next reversal, I'm going to play you.
 You know, it made a lot of people mad when I got elected president, and the better the country does, seems like the madder some of them get.
 
 [00:32:21] David John Oates:  
-Okay, first half is obvious. Second half is slightly metaphoric. There's actually three reversals here. Here's the first one: deserve to kill. I got a ram, and ram is an aggressive move or a stud-like attitude. You know, here we go. I've got it. And then he says straight afterwards, "Don't mess around to kill." And then there's a little then. I've there's about two seconds of gibberish that I have cut out of the reversals. So don't mess around to kill. You tried to grab the neck. All right, I'm.
+Okay, first half is obvious. Second half is slightly metaphoric. There's actually three reversals here. Here's the first one: deserve to kill. I got a ram, and ram is an aggressive move or a stud-like attitude. You know, here we go. I've got it. And then he says straight afterwards, "Don't mess around to kill." And then there's a little then. I've there's about two seconds of gibberish that I have cut out of the reversals. So don't mess around to kill. You tried to grab the neck.
 
-[00:33:08] Art Bell:  
+[00:33:07] Art Bell:  
+All right, I'm-
+
+[00:33:08] David John Oates:  
+Sorry.
+
+[00:33:09] Art Bell:  
 I'm not as clear on the word kill in the course of that.
 
 [00:33:12] David John Oates:  
-Okay, it's a very fast reversal. Let's run at the slower speed, and you know I'm quite happy to let that one go. Quite frankly. Sure. Sure.
+Okay, it's a very fast reversal. Let's run at the slower speed, and you know I'm quite happy to let-
 
-[00:33:21] Art Bell:  
+[00:33:19] Art Bell:  
+Sure.
+
+[00:33:19] David John Oates:  
+To let that one go.
+
+[00:33:20] Art Bell:  
+Sure.
+
+[00:33:20] David John Oates:  
+Quite frankly.
+
+[00:33:20] Art Bell:  
+Sure.
+
+[00:33:24] Art Bell:  
 No, I can't say I make the word kill.
 
 [00:33:25] David John Oates:  
@@ -646,13 +691,19 @@ Well, this whole thing should worry us. All right, David, hold tight.
 We'll get talking about the White House crisis now, moving into really the third day. The big news: Monica Lewinsky is not going to be deposed by Paula Jones' attorneys today, nor is she going to be deposed in the foreseeable future. It has been put off by a judge indefinitely. She was due to take Fifth Amendment anyway, and I think what's going on, clearly going on, is that Ken Starr, is trying to dangle in front of her the prospect of immunity. Partial immunity, and she wants full immunity. The only way this whole thing is going to move forward is if she accepts, or he offers full immunity, and she accepts and decides then to sing. The contents of that song then will determine whether or not this president remains in office. If the contents of that song, if the tune is the president had an affair of some sort of sexual type with Monica Lewinsky, oral or otherwise, and there is some indication the president feels that oral sex may not be in the same category somehow as a normally consummated intercourse. But if that's all that the song contains, then the president remains in office. If the tune includes the fact that the president asked her to keep quiet, or the president asked her to lie, then this will, of course, be the end of the Clinton presidency, because he will have committed a crime which is indeed impeachable. It's an impeachable offense. So the contents of that song, when it is sung, are what will hang or hold free and continue in office this president. With us at the moment, David John Oates, who does reverse speech. And David, welcome back to the program. Could we go back to the Mike McCurry business?
 
 [00:36:13] David John Oates:  
-Right.
+Right, yeah.
 
 [00:36:14] Art Bell:  
-Yeah. The first one you did tonight.
+The first one you did tonight.
 
 [00:36:15] David John Oates:  
-I've got that one queued up right now. Very good. Just a small step at forwards.
+I've got that one queued up right now.
+
+[00:36:17] Art Bell:  
+Very good.
+
+[00:36:18] David John Oates:  
+Just a small snippet forwards.
 
 [00:36:20] Mike McCurry (recording):  
 I'm not going to parse the statement. You all got the statement I made earlier, and it speaks for itself.
@@ -718,9 +769,15 @@ Right. It's the thing I don't like about it is it's harsh and coarse. And the sa
 It's very difficult, you know. One of the things that that people learn is you can charge people with all kinds of things. It's almost impossible to prove your innocence.
 
 [00:39:33] David John Oates:  
-And backwards he says, make her swallow you trash and easy roll. And it's a bit fast. Clinton's reversals were actually quite fast in this interview. Make her swallow this trash and easy clear.
+And backwards he says, make her swallow you trash and easy roll. And it's a bit fast. Clinton's reversals were actually quite fast in this interview. Make her swallow this trash and easy roll.
 
-[00:39:45] Art Bell:  
+[00:39:48] Art Bell:  
+It is nevertheless clear.
+
+[00:39:49] David John Oates:  
+Sorry?
+
+[00:39:50] Art Bell:  
 It's nevertheless clear.
 
 [00:39:50] David John Oates:  
@@ -841,13 +898,13 @@ And yes, Mick, I lost it.
 Wait a minute. I didn't hear the forward to that.
 
 [00:43:42] David John Oates:  
-Oh, that was the whole section I played first.
+Oh, that was the whole section I played first. There was-
 
 [00:43:46] Art Bell:  
 Oh, okay.
 
 [00:43:46] David John Oates:  
-Three. Would you let me play the whole forward section?
+Three. Do you want me to play the whole forward section again?
 
 [00:43:48] Art Bell:  
 Well, can you play that section which results in this reversal?

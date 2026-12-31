@@ -18,7 +18,7 @@ And in- along those lines, I reported last Sunday that a woman who had a very cl
 Well, after that report last week, I received a phone call from a family in Denver, Colorado. Their house is very near the edge of Stapleton Airport. And one year ago, on Friday, January 24, 1994, the mother and her two teenage children, who had already seen helicopters that were large and black and sometimes hovering or going over their house, they had become aware of this sound and they were used to running out to see what it was. Well, on this morning, Friday, January 24, 1994, the mother and the two teenagers saw two large black helicopters disappear right while they were standing in their front yard, and now I'm going to let you hear the eyewitness accounts of the mother and her son.
 
 [00:02:25] Art Bell:  
-All right, here it comes from Linda Moulton Howe in Philadelphia, Pennsylvania. Here comes the roof.
+All right, here it comes from Linda Howe in Philadelphia, Pennsylvania. Here comes the re-
 
 [00:02:31] Unknown Speaker 1 (recording):  
 The morning that this happened, we had been seeing them every Friday morning, and it had probably happened two weeks, two weeks in a row that we had seen them, and we were- we homeschool our children, and we were sitting down doing school and we heard helicopters. So it was- the sky was clear blue, but there was snow on the ground.
@@ -75,15 +75,9 @@ We were watching it. It was going up. At the- it- I couldn't see it. At the same
 Okay. So you- but were your eyes on it the whole time?
 
 [00:04:25] Unknown Speaker 1 (recording):  
-Yes. I- the kids and I, we were standing out there,
+Yes. I- the kids and I, we were standing out there, and I said, you know, I could have blinked.
 
-[00:04:30] Linda Moulton Howe (recording):  
-And-
-
-[00:04:30] Unknown Speaker 1 (recording):  
-I said, you know, I could have blinked.
-
-[00:04:33] Linda Moulton Howe (recording):  
+[00:04:37] Linda Moulton Howe (recording):  
 And, and the, the kids simultaneously saw the same thing happen.
 
 [00:04:41] Unknown Speaker 1 (recording):  
@@ -194,13 +188,19 @@ Yes. Do you want to give out your fax number?
 Yeah, my fax number is area code 215-491-9840. And I think I should add, if there's anybody listening who has any information, true information about the possible veracity or other of this 1947 Roswell film, and you want to talk with me confidentially, please get in touch with me. Also-
 
 [00:08:52] Art Bell:  
-As always, a fascinating report, Linda. Thank you.
+As always, a fascinating report, Linda.
 
-[00:08:55] Linda Moulton Howe:  
+[00:08:54] Linda Moulton Howe:  
+Tha-
+
+[00:08:54] Art Bell:  
 Thank you.
 
+[00:08:55] Linda Moulton Howe:  
+Thank you, Art.
+
 [00:08:55] Art Bell:  
-We'll talk to you next week. That's Linda Moulton Howe from Philadelphia, and that was a remarkable report. That was really a remarkable report, and we're going to follow this up with Mr. Davenport, who's coming on next, Peter Davenport, and he is in charge of, I guess, the National UFO Reporting Center, located in Seattle, Washington. So we will ask him about the report we just heard. Ask him if he's seen or heard anything like it. In just a moment, you're listening to Dreamland.
+And we'll talk to you next week. That's Linda Howe from Philadelphia, and that was a remarkable report. That was really a remarkable report, and we're going to follow this up with Mr. Davenport, who's coming on next, Peter Davenport, and he is in charge of, I guess, the National UFO Reporting Center, located in Seattle, Washington. So we will ask him about the report we just heard. Ask him if he's seen or heard anything like it. In just a moment, you're listening to Dreamland.
 
 [00:09:29] Art Bell:  
 Many of you, health, the National UFO Reporting Center, located in Seattle, Washington, was founded in 1974 by Mr. Robert Gribble. He served as director until July of '94. That's 20 years. The center's primary function over the last two decades has been to receive, record, and to the greatest degree possible, corroborate and document sighting reports from individuals who have been witness to unusual, possibly UFO-related events.
@@ -923,7 +923,7 @@ That is an excellent question. I wish I had the answers, definitive answers to t
 
 One of the difficult things we face in this matter is that apparently the state and local officials have been prevailed upon by the federal agents or employees or whoever they are, who have apparently brought pressure to bear against these people. At least that's my understanding from this distance in Seattle, and I'm getting very, very good information from some very capable investigators down there, both UFO investigators and others, but we don't have any hard evidence other than an eight-page fax, and that's one of the things, by the way, that I am willing to provide to our listeners.
 
-If they send a self-addressed stamped envelope with enough postage for about four or five ounces of material, and a list of the things that they might like to have, some of the sighting reports, and I am just touching on a few of the reports. I have 14 pages.
+If they send a self-addressed stamped envelope with enough postage for about four or five ounces of material, and a list of the things that they might like to have, some of the sighting reports, and I am just touching on a few of the reports. I have 14 pages of sighting reports.
 
 [01:03:34] Art Bell:  
 Boy, I'm telling you, Peter, you're going to have to be careful here. You're talking to a lot of people, and you may get more than you wish for. So-
@@ -1039,7 +1039,7 @@ I took a stunning call in mid-October, I believe it was, from Farmington, Maine.
 I had a similar report from Cottonwood, California. It's about 160 miles up I-5, north of Sacramento in California. Again, we've taken a lot of calls from there. A young fellow called to report that he had a number of very, very strange objects performing very strange aerobatics in the night sky, and he reported that U.S. military aircraft came into the area, but they were A-4 Skyhawks. That is an- almost an antique jet airplane today, and he had a very good look at them. He seemed to know aircraft very well. I used to serve as a flight instructor, so I know aircraft to some degree, and he described the A-4 Skyhawk perfectly. Why in heaven's name our government or military would be using an A-4 Skyhawk to pursue craft like these? That- I agree with your statement, Tom. They must have astonishing flight capabilities. Why the military would be using those aircraft, I can't imagine. But yeah, we've had a number of reports of military pursuing these things.
 
 [01:09:18] Art Bell:  
-All right, East of the Rockies, you're on the air with Peter Davenport.
+All right, East of the Rockies, you're on the air with Peter Davenport. Hi.
 
 [01:09:22] Caller 7:  
 Yeah, I'd like to talk to him.
@@ -1054,7 +1054,7 @@ Wichita, Kansas.
 Didn't you just call a little while ago?
 
 [01:09:28] Caller 7:  
-Well, you hung up.
+Well, you hung up on me.
 
 [01:09:28] Art Bell:  
 I did, and it's one call per show is the rule.
@@ -1158,13 +1158,25 @@ Myself and three other vehicles were paralleled by a dark, unlit flying object t
 Our caller asked about Albuquerque. That was two days ago.
 
 [01:15:38] Art Bell:  
-And that was again a phosphorescent green trail, he said.
+And that was again a phosphorescent green trail,
+
+[01:15:43] Peter Davenport:  
+Yeah.
+
+[01:15:43] Art Bell:  
+He said.
 
 [01:15:44] Peter Davenport:  
-All right, go ahead, Art.
+And-
 
-[01:15:45] Art Bell:  
-All right, fascinating. We're so short on time here, and there are so many people. West of the Rockies, you're on with Peter Davenport. Where are you calling from, please?
+[01:15:44] Art Bell:  
+All right.
+
+[01:15:45] Peter Davenport:  
+Go ahead, Art.
+
+[01:15:46] Art Bell:  
+All right, fascinating. I want to- We're so short on time here, and there are so many people. West of the Rockies, you're on with Peter Davenport. Where are you calling from, please?
 
 [01:15:53] Caller 15:  
 Honolulu.
@@ -1277,13 +1289,13 @@ Well, as an ordinary citizen, I find all of this to be a little scary. And I was
 Well, thank you.
 
 [01:19:29] Caller 16 (Justin):  
-I wish I could do what you were doing.
+I wish I could do what you were doing. But, um-
 
-[01:19:31] Peter Davenport:  
-But it's hard work, Justin.
+[01:19:32] Peter Davenport:  
+It's hard work, Justin.
 
-[01:19:34] Caller 16 (Justin):  
-It is scary because, you know, the average person hasn't seen any of this.
+[01:19:33] Caller 16 (Justin):  
+Really- It is scary because, you know, the average person hasn't seen any of this.
 
 [01:19:38] Peter Davenport:  
 Yes, yes. Let me tell you a story. Since you're calling from Wisconsin, I'm pulling a file here for the 3rd of February, Friday, Friday morning, the 3rd of February at six o' five, 6:06 a.m. I took a call from Maribel, Wisconsin. It's near Denmark, up in the northeast corner of Wisconsin. A woman called to describe an hour sighting they had over your wonderful state, and I have been to Wisconsin. It is beautiful. They were treated to an hour's display during the last 30 minutes of the display, of bullet-shaped ships that had the most incredible flight characteristics she had ever seen, and this woman had never seen a UFO. The objects, they alleged, were being pursued by U.S. military jet fighter, jet fighter aircraft, over the horizon.

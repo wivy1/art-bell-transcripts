@@ -179,7 +179,10 @@ So it's a slightly mutilated piece for science.
 Yes, exactly.
 
 [00:10:44] Art Bell:  
-Yeah. Okay. Exactly.
+All right. Yeah, okay.
+
+[00:10:45] Bob White:  
+Exactly.
 
 [00:10:45] Art Bell:  
 Looking at it, my understanding is it's been tested to be. The word was aluminum in the story, or largely aluminum. But I, you know, just before we get to discussing that aspect of it, I'm looking at this, and it looks like this thing has been subjected to a lot of heat.
@@ -932,7 +935,19 @@ Good old swamp gas. Yes. What?
 All these brilliant scientists. Now I have a seventh grade education, and all these brilliant scientists say, "Well, possibly what you saw was a flying, was a falling star." I have a seventh grade education, and I know there's no such thing as a falling star.
 
 [00:34:22] Art Bell:  
-Well, why don't they? They don't fall and then hover and then join other falling stars. But they're meteorites while hovering. They just don't do that.
+Well-
+
+[00:34:23] Bob White:  
+Why don't they?
+
+[00:34:24] Art Bell:  
+They don't fall and then hover and then join other falling stars-
+
+[00:34:28] Bob White:  
+Well, they're meteorites.
+
+[00:34:29] Art Bell:  
+While hovering. They just don't do that.
 
 [00:34:31] Bob White:  
 No, they don't, and they're not stars anyway. They're meteorites.
@@ -1607,7 +1622,7 @@ And you can find helium-3 down there, but the best source we know of in the gal 
 The moon.
 
 [01:14:36] David B. Sereda:  
-Moon does so. Maybe that's what I mean.
+Moon dust. So maybe that's what- I mean, I-
 
 [01:14:39] Art Bell:  
 I had always heard, David, that the moon rocks were unremarkable, that they were virtually undistinguishable from rocks on Earth.
@@ -2066,13 +2081,13 @@ Well, it may be because of rap.
 Maybe
 
 [01:59:54] Art Bell:  
-You see, we're sending rap up.
+You see, we're sending rap up to them now.
 
 [01:59:56] David B. Sereda:  
 We're sending rap,
 
 [01:59:57] Art Bell:  
-And if anything, produce a negative result for humanity. It's rap.
+And if anything'll produce a negative result for humanity, it's rap.
 
 [02:00:02] David B. Sereda:  
 Well, when we expose plants to rap music, apparently they shrivel up and die. So who knows what rap is doing in space?
@@ -2393,10 +2408,16 @@ Oh,
 And that I- well, I say three. I have one that I have made, and I have two that were given to me with the specs for the craft. And I actually have the one I have on tape actually has the craft with bodies.
 
 [02:22:43] Art Bell:  
-Oh, Sergeant, we really need to talk. We really need to talk. So, `artbell@mindspring.com` or `artbell@aol.com`. That's my name. You'll not forget that at either one of those two addresses, and we'll take it from there. All right. Okay.
+Oh, Sergeant, we really need to talk. We really need to talk. So, `artbell@mindspring.com` or `artbell@aol.com`. That's my name.
 
-[02:23:00] Caller 1 (John Doe):  
-I appreciate it.
+[02:22:55] Caller 1 (John Doe):  
+Okay.
+
+[02:22:55] Art Bell:  
+You'll not forget that at either one of those two addresses, and we'll take it from there. All right?
+
+[02:23:01] Caller 1 (John Doe):  
+Okay. I appreciate it.
 
 [02:23:01] Art Bell:  
 Thank you, Sergeant. Take care. You never know, David.
@@ -2453,13 +2474,13 @@ Yeah. Oh, yeah.
 And in another d- and again, a nuclear bomb tears into the fabric of the different dimensions, so it's not just affecting our dimension. But the curiosity is why July. Sorry, July 7th, 1947, and we tested July 5th through the 17th. The date is not clear, 1945, and you get two UFO crashes on either side of the explosion. I mean, it's really peculiar.
 
 [02:26:29] Art Bell:  
-Well, I don't disagree with you. So, in answer to the question, you obviously do believe we have them, and they're under some kind of guard, being held somewhere. And what reverse engineer?
+Well, I don't disagree with you. So, in answer to the question, you obviously do believe we have them, and they're under some kind of guard, being held somewhere. And what, reverse engineered? I mean-
 
 [02:26:42] David B. Sereda:  
 I believe Robert Lazar.
 
 [02:26:45] Art Bell:  
-I was about halfway
+I was about to ask about that.
 
 [02:26:45] David B. Sereda:  
 Going back to element 115 and the experiments done at Berkeley, which are very recent, just in the last couple of years, they have finally produced element 115, and it's the formula, the way they did it. I read it; it's almost identical to Lazar's theory. In fact, how could he have been so accurate with a formula that is decades old at this point? And decades later, they duplicate and produce element 115 with almost the exact formula that he gave out.
@@ -2495,10 +2516,16 @@ Yes.
 And before that, I had a, I had a camera in the crop circle, and I took a picture, and I didn't realize later, and I looked at the picture later, it was completely black, and I see a little alien face in it. It looked like a hologram, and the size of you know, it definitely an alien face. I showed it to everybody, and they go, "Whoa, that's an alien face."
 
 [02:28:35] Art Bell:  
-And you got it? You took a photograph and crop circle.
+And you got it? You took a photograph in a crop circle?
 
 [02:28:38] Caller 2 (Mel):  
-Yes, I did. There have been four crop circles right in my area, and you can really definitely, and it's like a hologram. You can only see it when the sun hits it.
+Yes, I did.
+
+[02:28:39] Art Bell:  
+Mm-hmm.
+
+[02:28:40] Caller 2 (Mel):  
+There have been four crop circles right in my area, and you can really definitely, and it's like a hologram. You can only see it when the sun hits it.
 
 [02:28:50] Art Bell:  
 All right. Well, David, let me ask you: crop circles, animal mutilations, the stories we've had of cattle being taken up in beams, all the rest of it-these inexplicable things, particularly crop circles and the mutilations. Do you are you convinced they're connected to alien presence?
@@ -2663,19 +2690,37 @@ Wow, I heard about the one in Washington.
 Okay, now I've asked three or actually seven different people here, and nobody has seen said. I'm just blown. I'm blown.
 
 [02:40:10] David B. Sereda:  
-Nobody has seen a meteoric impact. There's no hole. There's no crater.
+Nobody has seen a-
+
+[02:40:11] Caller 3 (Tammy):  
+Nobody-
+
+[02:40:11] David B. Sereda:  
+Meteoric impact. There's no hole. There's no crater. There's no-
 
 [02:40:14] Art Bell:  
-Well, it's not that so much.
+Well, it's not that so much. Nobody else-
 
 [02:40:15] Caller 3 (Tammy):  
-Nobody else. There's been no media on it. Nobody. You don't even hear people talking it because it happened. It was huge.
+There's no- there's been no media on it.
+
+[02:40:17] Art Bell:  
+Yeah.
+
+[02:40:17] Caller 3 (Tammy):  
+Nobody-
+
+[02:40:18] Art Bell:  
+No-
+
+[02:40:18] Caller 3 (Tammy):  
+You don't even hear people talking it 'cause it happened. It was huge.
 
 [02:40:21] Art Bell:  
-Many should. No way.
+Many should have-
 
 [02:40:22] Caller 3 (Tammy):  
-No.
+No way. No.
 
 [02:40:23] Art Bell:  
 Many should have seen it, right?
@@ -2825,16 +2870,22 @@ Do you remember his name?
 There's more than one. Believe me, there's more than one. So, actually, there's perhaps three people who have come forth forward with pretty serious time travel stories. They're gone.
 
 [02:47:41] David B. Sereda:  
-They're gone. Maybe now, maybe they moved in time, and that's where they are. I mean, some people think.
+They're gone. Maybe now, maybe they moved in time, and that's where they are. I mean, some people think they were-
 
 [02:47:47] Art Bell:  
 Doctor David Anderson.
 
 [02:47:48] David B. Sereda:  
-David Anderson.
+David Anderson. That's who it is.
 
 [02:47:49] Art Bell:  
-Remember him? Remarkable, remarkable stories about time travel.
+Remember him? Remarkable,
+
+[02:47:51] David B. Sereda:  
+Yeah.
+
+[02:47:52] Art Bell:  
+Remarkable stories about time travel.
 
 [02:47:54] David B. Sereda:  
 And he's gone. No one knows where he is.

@@ -993,10 +993,28 @@ Yeah, like putting them on a machine.
 Oh, oh, oh! You mean life support? What do you think about that?
 
 [01:09:08] James Van Praagh:  
-I don't go for life support. I believe there's natural time to come in, go out. I do believe that the person will pass over when they want to pass over, no matter what they're hooked onto. But I don't think we should extend life if it's not meant to be. Of course, I'm speaking to someone who believes in life after death, and I'm speaking to someone who doesn't, so I'm a little biased.
+I don't go for life support. I believe there's natural time to come in, go out. I do believe that the person will pass over when they want to pass over, no matter what they're hooked onto. But I don't think we should extend life if it's not meant to be.
+
+[01:09:20] Art Bell:  
+Mm.
+
+[01:09:21] James Van Praagh:  
+Of course, you're speaking to someone who believes in life after death. You're not speaking to someone who doesn't, so I'm a little biased.
 
 [01:09:26] Art Bell:  
-All right. Please ask James. Assuming that a soul is reincarnated, is there any particular time in which this occurs? For example, upon death, is a soul immediately reincarnated, or is there a sort of waiting state? If there is a waiting state, what do you believe determines which soul gets reincarnated to the new life?
+All right. Please ask James. Assuming that a soul is reincarnated,
+
+[01:09:30] James Van Praagh:  
+Right.
+
+[01:09:30] Art Bell:  
+is there any particular time in which this occurs? For example, upon death,
+
+[01:09:34] James Van Praagh:  
+Right.
+
+[01:09:35] Art Bell:  
+is a soul immediately reincarnated, or is there a sort of waiting state? If there is a waiting state, what do you believe determines which soul gets reincarnated to the new life?
 
 [01:09:46] James Van Praagh:  
 Good question. Very good question. I do believe in reincarnation. What happens is the average time for a soul to reincarnate is 200 to 300 Earth years. That does not mean that that soul cannot come back earlier than that. But you have to remember also that they prepare for the next incarnation. And as I said, things have to be in its natural progression. For instance, they also, when I said prepare, let's say they want to be a doctor in the next life. For some reason, they have to go through being a medical doctor. They might prepare and study this in between incarnations to do that. And many times, people will wait for other beings, their soul mates, to come back into the light. And we usually come back in group souls, families, and friends to rework the karma from the other lifetime, you know.
@@ -1605,7 +1623,13 @@ And what's your dad?
 Michael.
 
 [01:33:14] James Van Praagh:  
-Okay. Now I got to tell you, I don't. I get your dad much closer to you right now than your mom, which is very interesting. And isn't there someone else with the name Michael? Another person with that name?
+Okay. Now I got to tell you, I don't- I get your dad much closer to you right now than your mom,
+
+[01:33:18] Caller 3 (Pat):  
+Uh-huh.
+
+[01:33:19] James Van Praagh:  
+which is very interesting. And isn't there someone else with the name Michael? Another person with that name?
 
 [01:33:24] Caller 3 (Pat):  
 Yeah, I have a brother, but he's not deceased.
@@ -3981,7 +4005,7 @@ Oh no, it is. It absolutely is. I agree.
 And all right, enjoy the show. Thank you for taking the call.
 
 [02:42:55] Art Bell:  
-You bet. Take care. I've had a lot of talks with them, and they come at me like a pit bull, and that's fine. And I just I sort of slow them down. I say, look, it's my way. I allow people to say what they want. Well, how can you do that? Well, why don't you do this? Why don't you go after them? Well, because that's not the way I do things. And so, yeah, I provide them with a lot of material, and that's good. And it's good that they would write that sort of thing. But again, if they're going to really live up to their name, Skeptical Inquirer, then they have to be skeptical about the debunking side of things as well. In other words, evenly look at things skeptically. That's what I would say to them. I am going to do something on Dreamland Sunday that I have been doggedly pursuing, sometimes without a lot of luck. I am convinced that communication with animals is possible, and I've had some guests that did not quite perform to expectation in this area, but I'm not giving up because I think it's an incredibly important subject, and I think that I've got the right guest this weekend. Her name is Gale D'Isosi, or something close to that. D-E-S-C-I-O-S-E. I'm not sure. I'm probably slaughtering her last name, but Gail will be here Sunday. She's very articulate, and she's going to be here on the subject of animal communication. So I will. It's like. It's kind of like getting hurt, I guess. You know, when you're riding a horse, they say get right back up and ride again. And I am doggedly going to pursue this subject until I get the guest that I'm pleased with, and that may well be this coming Sunday, this Sunday on Dreamland. It is an important subject to me. East of the Rockies, you're on the air. Hi.
+You bet. Take care. I've had a lot of talks with them, and they come at me like a pit bull, and that's fine. And I just I sort of slow them down. I say, look, it's my way. I allow people to say what they want. Well, how can you do that? Well, why don't you do this? Why don't you go after them? Well, because that's not the way I do things. And so, yeah, I provide them with a lot of material, and that's good. And it's good that they would write that sort of thing. But again, if they're going to really live up to their name, Skeptical Inquirer, then they have to be skeptical about the debunking side of things as well. In other words, evenly look at things skeptically. That's what I would say to them. I am going to do something on Dreamland Sunday that I have been doggedly pursuing, sometimes without a lot of luck. I am convinced that communication with animals is possible, and I've had some guests that did not quite perform to expectation in this area, but I'm not giving up because I think it's an incredibly important subject, and I think that I've got the right guest this weekend. Her name is Gail DeSciose, or something close to that. D-E-S-C-I-O-S-E. I'm not sure. I'm probably slaughtering her last name, but Gail will be here Sunday. She's very articulate, and she's going to be here on the subject of animal communication. So I will. It's like. It's kind of like getting hurt, I guess. You know, when you're riding a horse, they say get right back up and ride again. And I am doggedly going to pursue this subject until I get the guest that I'm pleased with, and that may well be this coming Sunday, this Sunday on Dreamland. It is an important subject to me. East of the Rockies, you're on the air. Hi.
 
 [02:44:56] Caller 19:  
 Hello, Art.

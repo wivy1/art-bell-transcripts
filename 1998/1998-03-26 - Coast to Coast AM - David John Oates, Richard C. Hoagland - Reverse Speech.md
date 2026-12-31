@@ -1256,7 +1256,7 @@ And she's talking about talking to Linda Tripp.
 Yeah, very clear, very clear.
 
 [01:10:43] David John Oates:  
-And you know, I just think things didn't go the way they wanted it to go. She's a woman clearly afraid. I think she's telling a true story. And you can go to my website and see the rest of the.
+And you know, I just think things didn't go the way they wanted it to go. She's a woman clearly afraid. I think she's telling a true story. And you can go to my website and see the rest of the transcripts.
 
 [01:10:57] Art Bell:  
 Oh, that's right. Now we should tell everybody you have a very extensive website. If you will go to my website, folks, right now and just scroll on down to David John Oates' name and click on that, you will go to his website, and there you can listen to audio clips that he has prepared. You probably by now have hundreds or thousands of them up there.
@@ -1786,7 +1786,7 @@ All right. I understand. All right, Richard, break time.
 Okay. Okay.
 
 [01:31:10] Art Bell:  
-Everybody, everybody, stand by. The clock will not allow us to go on. I'm Art Bell from the High Desert. This is Coast to Coast AM. And now I'm bringing these two gentlemen back, and I want to read one quick fax which I agree with completely, and it is as follows. And this really goes Richard to you and to David with respect to metaphoric analysis. It's Darrell in Los Angeles who says, with all due respect, I would advise David Oates, whose work I generally and greatly admire, that when it comes to interpretations presented to the millions who are listening, stick with the concrete, and avoid the results of analysis that focus on the abstract. I would keep the latter in the classroom and the lab for now. And I think that's really good advice. But you,
+Everybody, everybody, stand by. The clock will not allow us to go on. I'm Art Bell from the High Desert. This is Coast to Coast AM. And now I'm bringing these two gentlemen back, and I want to read one quick fax which I agree with completely, and it is as follows. And this really goes Richard to you and to David with respect to metaphoric analysis. It's Darrell in Los Angeles who says, with all due respect, I would advise David Oates, whose work I generally and greatly admire, that when it comes to interpretations presented to the millions who are listening, stick with the concrete, and avoid the results of analysis that focus on the abstract. I would keep the latter in the classroom and the lab for now. And I think that's really good advice. But you proceed.
 
 [01:32:27] Richard C. Hoagland:  
 Well, with all due respect, I totally disagree. We are surrounded, Art, by metaphor. Life is built on metaphor. Great art, great poetry. You are extolling the virtues of Jim Cameron's, you know, epic Titanic. It is multiple levels. Great art always has multiple levels of metaphor and symbolic meaning.
@@ -2715,17 +2715,29 @@ Navy will seal the river at night.
 [02:06:31] David John Oates:  
 And there's one more. He says a message sailor or a message sealer. I couldn't determine which one it was sent by hand. Now see, this is like the offer gunman. Are we in it? There's some something going on that he's involved in that he's not telling. I believe.
 
-[02:06:48] Art Bell:  
-Okay,
+[02:06:49] Art Bell:  
+Mm-hmm.
 
 [02:06:49] David John Oates:  
-Here we go.
+Okay, here we go. A message sailor or a message sealer, send it by hand.
 
-[02:06:50] Ed Dames (reversed recording):  
-A message sailor or a message dealer. Send it by hand. Or message dealer. Send it by hand. Or message dealer. Send it by hand. Or message dealer. Send it by hand.
+[02:06:54] Ed Dames (reversed recording):  
+Or message dealer. Send it by hand.
 
-[02:07:01] David John Oates:  
-Okay. Yep. Very clear. Very clear. Those covert operations going on are clearly military type reversals, which we've never seen on your program before. And I point out the spiritual type reversals on the Mars missions. I point out the sexual type reversals on the Clinton stuff. You remember the satanic reverse reversals on Harlot.
+[02:06:56] Art Bell:  
+Mm!
+
+[02:06:57] Ed Dames (reversed recording):  
+Or message dealer. Send it by hand. Or message dealer. Send it by hand.
+
+[02:07:02] David John Oates:  
+Okay?
+
+[02:07:02] Art Bell:  
+Yep. Very clear. Very clear.
+
+[02:07:04] David John Oates:  
+Some of those covert operations going on are clearly military type reversals, which we've never seen on your program before. And I point out the spiritual type reversals on the Mars missions. I point out the sexual type reversals on the Clinton stuff. You remember the satanic reverse reversals on Harlot.
 
 [02:07:22] Art Bell:  
 Yes.

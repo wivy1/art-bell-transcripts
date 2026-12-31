@@ -122,13 +122,13 @@ And did anybody know of anything that occurred in-
 No, sheriff's department didn't know either.
 
 [00:06:52] Ted Randall (recording):  
-No, and I've not been able to get an answer that there was a gentleman from Tri County Electric out to the station today that said they're replacing all the wires, all the feed to City Park. And he couldn't tell me why they were doing that. And I asked him why it went out this morning at 4:30. And once again, he didn't know anything about it. We made the decision that we're moving all the computers and everything to Cedar Vine Manor, and we're gonna because we just we can't continue this. This morning we lost a couple of network cards, and we were down for a long period of time. Well, don't you know what that what it caused you there at the with your cameras and whatnot?
+No, and I've not been able to get an answer that there was a gentleman from Tri County Electric out to the station today that said they're replacing all the wires, all the feed to City Park. And he couldn't tell me why they were doing that. And I asked him why it went out this morning at 4:30. And once again, he didn't know anything about it. We made the decision that we're moving all the computers and everything to Cedar Vine Manor, and we're gonna because we just we can't continue this. This morning we lost a couple of network cards, and we were down for a long period of time. Well, Dave, you know what it- what that- what it caused you there at- at the- you know, with your cameras and whatnot.
 
 [00:07:28] Dave Fluehe (recording):  
 Oh yeah.
 
 [00:07:29] Ted Randall (recording):  
-So where we've got to move. We're just going to have to get it out of there until we can figure out what the problem is.
+Yeah, so we're- we've got to move. We're just going to have to get it out of there until we can figure out what the problem is.
 
 [00:07:33] Linda Moulton Howe (recording):  
 And the bottom line is that there was a dramatic upsurge of this on July 6 that caused so many problems. But you had been having these power surges before July 6. You've been since July 6. Frankly, had some something that falls in the category of seismic activity, whatever the source was. And even today, July 18, you have yet another power surge that causes even more equipment problems. And you're going to have to move. And yet no one has an answer to the power surges before and after July 6.
@@ -182,7 +182,7 @@ No. The laser beam can carry its energy, and it's the reason it's effective is t
 Is there anything about the witnesses' descriptions, both in the newspaper building and in the radio station, of hearing the what sounded like a power hum surge followed by the light, and then another power surge followed by light again?
 
 [00:11:58] Michael Kelley (recording):  
-Well, the only thing it sounds like to me that I've heard of would be ball lightning. Not to look on as a plasma, but God knows how it's formed. It's a real mystery. And it, you know, it can sort of waft around eerily, supporting itself by electromagnetic forces, I guess. It's a very mysterious thing to me, anyway. I wouldn't be at all surprised if that didn't make a sound.
+Well, the only thing it sounds like to me that I've heard of would be ball lightning. That's, you know, localized plasma, but God knows how it's formed. It's a real mystery. And it, you know, it can sort of waft around eerily, supporting itself by electromagnetic forces, I guess. It's a very mysterious thing to me, anyway. I wouldn't be at all surprised if that didn't make a sound.
 
 [00:12:29] Linda Moulton Howe (recording):  
 Would it cause a flash of light in the building? As that woman said, it was like seeing a block of light on the wall opposite to her.
@@ -194,22 +194,34 @@ Yeah, that sounds more like a flash of lightning. Ball lightning could do that i
 And what would provoke the formation of ball lightning on a clear, sunny day?
 
 [00:12:54] Michael Kelley (recording):  
-I don't know, but what happens, you know, it's rare. But sitting there with a lightning rod, 400 feet in the air, that's how that power is. You know, it's never going to happen. That would happen on a radio station, I would think.
+I don't know, but it happens. You know, it's rare. But sitting there with a lightning rod, 400 feet in the air, that's how tall that tower is. You know, if it's ever going to happen, it would happen on a radio station, I would think.
 
 [00:13:10] Linda Moulton Howe (recording):  
 Is there any reason why the bird's wings, as opposed to their feet or something, why the bird's wings would burn off?
 
 [00:13:22] Michael Kelley (recording):  
-Well, the- you know, like a lightning rod itself or any object that's pointed, like the tip of a tree, anything that has any pointedness to it, when an electric field's around it, it concentrates on that point. And you can imagine these feathers would have that property. So if this was some sort of discharge, then the tips of these wings would be more susceptible than, of course, the top of a radio tower. The electricity will get concentrated by the fact that there's a-
+Well, the- you know, like a lightning rod itself or any object that's pointed, like the tip of a tree, anything that has any pointedness to it, when an electric field's around it, it concentrates on that point. And you can imagine these feathers would have that property. So if this was some sort of discharge, then the tips of these wings would be more susceptible. And, of course,
+
+[00:13:52] Art Bell:  
+Hmm.
+
+[00:13:52] Michael Kelley (recording):  
+The top of a radio tower, the electricity will get concentrated by the fact that there's a point there.
 
 [00:13:58] Linda Moulton Howe:  
-In a further development, reporter Christie Overstreet at Channel 5 in Nashville told Ted Randall that on Saturday, July 7th, the day after the mysterious power surge in Hartsville, an equally mysterious seismic disturbance was confirmed in Franklin, Tennessee, about 18 miles from Hartsville. The Tennessee Valley Authority yesterday reported to the Tennessee Emergency Management Agency that there was indeed seismic activity in the county on Saturday, July 7th. Between 10 and 10:30 that night, hundreds of people called authorities to report what they thought was either an earthquake or an explosion. TVA reported that seismic activity registered 2.6 on the Richter scale, with an epicenter of 4 miles southeast of the city of Franklin.
+In a further development, reporter Christie Overstreet at Channel 5 in Nashville told Ted Randall that on Saturday, July 7th, the day after the mysterious power surge in Hartsville, an equally mysterious seismic disturbance was confirmed in Franklin, Tennessee, about 18 miles from Hartsville.
+
+[00:14:20] Christie Overstreet (recording):  
+The Tennessee Valley Authority yesterday reported to the Tennessee Emergency Management Agency that there was indeed seismic activity in the county on Saturday, July 7th. Between 10 and 10:30 that night, hundreds of people called authorities to report what they thought was either an earthquake or an explosion. TVA reported that seismic activity registered 2.6 on the Richter scale, with an epicenter of 4 miles southeast of the city of Franklin.
 
 [00:14:48] Art Bell:  
 Wow.
 
-[00:14:49] Linda Moulton Howe:  
-And it happened at exactly 10:05 p.m. And that was as afternoon, Art.
+[00:14:49] Christie Overstreet (recording):  
+And it happened at exactly 10:05 p.m.
+
+[00:14:55] Linda Moulton Howe:  
+And that was as afternoon, Art.
 
 [00:14:57] Art Bell:  
 Holy smokes, Linda! I, you know, I'm not a physicist, but I don't... Look, ball lightning or lightning itself would be more localized. It wouldn't cover a mile.

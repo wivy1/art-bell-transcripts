@@ -115,7 +115,7 @@ Well, you know, we can, in a way, in a lot of ways, we should thank our lucky st
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:32] Ramona Bell:  
-Well, this is not Art Bell, but this is his better half. Hi, everyone. I'm Ramona Bell, and I want to introduce you to someone very close and very special to me. She hasn't been out here in Pahrump in quite a while, and had quite a shock when she first saw the place again after almost seven years, I think, Ama. And I would like you to - Art has introduced you to his mom, and now I want you to meet my mom. This is my mom, Julie Nichols. Hold on.
+Well, this is not Art Bell, but this is his better half. Hi, everyone. I'm Ramona Bell, and I want to introduce you to someone very close and very special to me. She hasn't been out here in Pahrump in quite a while, and had quite a shock when she first saw the place again after almost seven years, I think, Ama. And I would like you to intro- Art has introduced you to his mom, and now I want you to meet my mom. This is my mom, Julie Nichols. Hold on.
 
 [00:24:02] Julie Nichols:  
 Hey, hey, hey! This is Julie Nichols. Hi, everybody at the Santa Ana P&DC. This is me. I told you I was going to say hi. Anyway, I hope you guys have a good night. Thank you so much.
@@ -298,16 +298,16 @@ Yeah, this is Mark in Ohio.
 Hello, Mark.
 
 [00:33:24] Caller 5 (Mark):  
-And yes, is this a screener I'm talking to, Art?
+And yes, is this a screener I'm talking to or Art?
 
 [00:33:27] Art Bell:  
 No, I don't. Listen.
 
 [00:33:29] Caller 5 (Mark):  
-Well, you don't have screeners.
+Well, you don't have screeners. That's right.
 
 [00:33:30] Art Bell:  
-I'm Art Bell. I don't have screeners. I do have a mother-in-law. You heard from her, but I mean, I don't have screeners. So that's it, buddy. You're on the air.
+No, I'm Art Bell. I don't have screeners. I do have a mother-in-law. You heard from her, but I mean, I don't have screeners. So that's it, buddy. You're on the air.
 
 [00:33:38] Caller 5 (Mark):  
 Yeah. All right, Art. Oh, I got a real quick space joke for you. If you want to hear that.
@@ -400,7 +400,7 @@ Hello.
 Hello.
 
 [00:39:05] Caller 7:  
-Who's taking this call?
+I'm speaking with Art Bell?
 
 [00:39:07] Art Bell:  
 That would be me.
@@ -875,16 +875,34 @@ Now, if you read that on the back of a book in the bookstore, you'd take that bo
 I'm better than they are. No, here's the truth. There was the appearance of a massive investigation when Howard Hughes's secrets were stolen from his headquarters. Every power center in the world was shaken because Hughes was involved with all of them, with the CIA itself, with the Pentagon, with the Mafia, with the White House. He bribed presidents.
 
 [01:32:53] Art Bell:  
-He bribed. Excuse me.
+He bribed? Excuse me?
 
 [01:32:55] Michael Drosnin:  
-He bribed presidents with bundles of $100 bills. Oh, Howard Hughes was in his latter years like a villain in a James Bond movie. You never saw him, but he exerted enormous control from hiding. And when his secrets were stolen, the world shook. But it shook the CIA and the FBI so deeply that they never really investigated the case at all. They pretended to. I know this because I received under the Freedom of Information Act the files from the FBI and the CIA about their investigation or their pretended investigation of the burglary of Howard Hughes' headquarters. And here's what really happened. They decided not to investigate. They decided that Howard's secrets were too hot to handle. They decided that they did not want to find the evidence that Richard Nixon, still in the White House, had received $100,000 in secret cash from Howard Hughes.
+He bribed presidents with bundles of $100 bills.
+
+[01:33:01] Art Bell:  
+Oh. Oh.
+
+[01:33:03] Michael Drosnin:  
+Howard Hughes was in his latter years like a villain in a James Bond movie. You never saw him, but he exerted enormous control from hiding. And when his secrets were stolen, the world shook. But it shook the CIA and the FBI so deeply that they never really investigated the case at all. They pretended to. I know this because I received under the Freedom of Information Act the files from the FBI and the CIA about their investigation or their pretended investigation of the burglary of Howard Hughes' headquarters. And here's what really happened. They decided not to investigate. They decided that Howard's secrets were too hot to handle. They decided that they did not want to find the evidence that Richard Nixon, still in the White House, had received $100,000 in secret cash from Howard Hughes.
 
 [01:34:29] Art Bell:  
 I was going to press you for that, but there it is.
 
 [01:34:31] Michael Drosnin:  
-They decided that they did not want to find the truth about themselves. The CIA, the FBI, the Pentagon. So they were terrified of the mess they would be in if they actually tracked down the burglars and got hold of Howard Hughes's secrets, because then they would be legally obligated to prosecute the president. They would be legally obligated to prosecute themselves. So they decided in secret never to really look for the burglars at all. That is why I was able to do what they could not do because I decided to actually look. Okay. Now it took me six months, but I knew after three phone calls that something was terribly wrong because I made the three calls I would have made the first day I went to work at the Washington Post when I was 20 years old. I called the three people anyone investigating that break-in would have had to call, just to start looking into it. And those people had never been contacted by anyone. That's what got me going.
+They decided that they did not want to find the truth about themselves. The CIA, the FBI, the Pentagon. So they were terrified of the mess they would be in if they actually tracked down the burglars and got hold of Howard Hughes's secrets, because then they would be legally obligated to prosecute the president. They would be legally obligated to prosecute themselves. So they decided in secret never to really look for the burglars at all. That is why I was able to do what they could not do because I decided to actually look.
+
+[01:35:29] Art Bell:  
+What?
+
+[01:35:29] Michael Drosnin:  
+Okay.
+
+[01:35:30] Art Bell:  
+What?
+
+[01:35:30] Michael Drosnin:  
+Now it took me six months, but I knew after three phone calls that something was terribly wrong because I made the three calls I would have made the first day I went to work at the Washington Post when I was 20 years old. I called the three people anyone investigating that break-in would have had to call, just to start looking into it. And those people had never been contacted by anyone. That's what got me going.
 
 [01:36:03] Art Bell:  
 So, do you name these people?
@@ -1190,13 +1208,13 @@ And Hughes reacted with rage.
 You know, this sounds like science fiction.
 
 [01:54:25] Michael Drosnin:  
-Hughes reacted with rage because, as he put it to his henchmen, "Having Kissinger come here will only embarrass me. You know that I won't meet with him." Remember, Howard has seen no one now for you know something like a decade, and for the next decade, we'll see no one again.
+Hughes reacted with rage because, as he put it to his henchmen, "Having Kissinger come here will only embarrass me. You know that I won't meet with him." Remember, Howard has seen no one now for you know something like a decade.
 
-[01:54:49] Art Bell:  
-Right?
+[01:54:45] Art Bell:  
+A de-
 
-[01:54:49] Michael Drosnin:  
-He will see no one till he dies. No outsider enters his room. He didn't want Kissinger. He wanted an end to the test, and he said, "Go back and offer Nixon the money." And Nixon took the money and moved the bomb tests to Alaska.
+[01:54:45] Michael Drosnin:  
+And for the next decade, will see no one again, right? He will see no one till he dies. No outsider enters his room. He didn't want Kissinger. He wanted an end to the test, and he said, "Go back and offer Nixon the money." And Nixon took the money and moved the bomb tests to Alaska.
 
 [01:55:14] Art Bell:  
 Ah, I don't remember that. Move? No, I don't remember that. Move the bomb tests to Alaska. When? When did that?
@@ -2032,8 +2050,8 @@ After lying in bed for more than 15 years. Okay.
 [02:40:06] Caller 8 (Richard):  
 And there was a time with the governor.
 
-[02:40:08] Michael Drosnin:  
-Got a haircut and a shave, and he got totally dressed in his old flight outfit, which he then proceeded to take off before he took off in the airplane. Okay. But that was the only haircut that he had in that entire time.
+[02:40:07] Michael Drosnin:  
+He then got a haircut and a shave, and he got totally dressed in his old flight outfit, which he then proceeded to take off before he took off in the airplane. Okay. But that was the only haircut that he had in that entire time.
 
 [02:40:21] Caller 8 (Richard):  
 What about the time with the governor when he met the governor of? When he met the guy from Las Vegas.
@@ -2096,7 +2114,7 @@ This is -
 Hughes himself couldn't care less. For him, it was just whoever owned it. He wanted it. He paid for it. He got it.
 
 [02:44:19] Art Bell:  
-Yeah, but generally dealing with a mob for anybody else was well. For anybody else, there you go. West of the Rockies, you're on the air with Michael Drosnin. Good morning.
+Yeah, but generally dealing with the mob for anybody else was- well, for anybody else, there you go. West of the Rockies, you're on the air with Michael Drosnin. Good morning.
 
 [02:44:28] Caller 9:  
 Oh, hello. How are you?
@@ -2105,7 +2123,13 @@ Oh, hello. How are you?
 All right, well, sir.
 
 [02:44:30] Caller 9:  
-Thanks for taking my call. Actually, you've touched on pretty much everything that I wanted to talk about. I read the book Next to Hughes by Robert Maheu last year. One of the things I thought was really interesting is Robert Maheu himself never met Howard Hughes personally.
+Thanks for taking my call.
+
+[02:44:31] Art Bell:  
+Mm-hmm.
+
+[02:44:32] Caller 9:  
+Actually, you've touched on pretty much everything that I wanted to talk about. I read the book Next to Hughes by Robert Maheu last year. One of the things I thought was really interesting is Robert Maheu himself never met Howard Hughes personally.
 
 [02:44:44] Michael Drosnin:  
 No, no, never, never once.

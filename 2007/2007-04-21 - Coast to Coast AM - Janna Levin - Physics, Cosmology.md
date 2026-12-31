@@ -606,7 +606,7 @@ Yes.
 Has anybody measured it? Actually measured it?
 
 [01:07:38] Janna Levin:  
-Well, we can't seem to measure it directly, and it's very difficult to think of a way to measure it directly. The best way to measure it is to look at the universe because the universe responds to this vacuum energy in a way that most other things don't. So, in a way, we are measuring it by measuring the expansion of the universe. Now, it's possible that we'll find out that there's some other explanation going on, and people are also busy trying to understand if there's another explanation, if maybe there isn't any dark energy. But the best way, really, to measure it is by looking at the expansion of the universe. So it's been -
+Well, we can't seem to measure it directly, and it's very difficult to think of a way to measure it directly. The best way to measure it is to look at the universe because the universe responds to this vacuum energy in a way that most other things don't. So, in a way, we are measuring it by measuring the expansion of the universe. Now, it's possible that we'll find out that there's some other explanation going on, and people are also busy trying to understand if there's another explanation, if maybe there isn't any dark energy. But the best way, really, to measure it is by looking at the expansion of the universe. So it's been quite a surprise.
 
 [01:08:17] Art Bell:  
 What about gravity?
@@ -733,7 +733,19 @@ That's right. You can't go back again and say, let's say you know it's the famou
 Well, I've had it suggested to me that perhaps one way out of that paradox would be, at the instant you killed your grandfather, let's say, a new bubble is formed and a new universe is suddenly there in which things unravel in a very different way.
 
 [01:25:52] Janna Levin:  
-Yes, but doesn't it seem strange that you talked about this act, spooky action at a distance? Wouldn't that be the spookiest action at a distance of all? If I commit an act, I shoot a gun here in my apartment, and some terrible thing happens that the entire cosmos is replicated in some new bubble. That's really spooky action at a distance, and the whole history of the universe fractures into two splits. I mean, there are these discussions, but this is something that I myself find, you know, unpalpable. You know, unpalatable. And then there are two branches where one thing happened and another thing happened. So that's not the most satisfying resolution to my mind. But what is an interesting resolution is and it's really difficult to kind of stomach is the possibility that I'm not free to make every choice that I think I'm free to make, and that I can only make choices that are compatible in some sense with the laws of physics. And if the laws of physics say that I was born, and I went back in time, I'm not going to be able to change that history, and I will be born again, and those things will happen as they were before, and that this idea that we have infinite free will to make choices is maybe not a good idea, maybe not a correct idea. But I have to say, having even having said that, there are people who feel that they can prove that such strange things can happen, even if you just talk about billiard balls without any reference to free will. So it's really it is also an active discussion.
+Yes, but doesn't it seem strange that you talked about this act, spooky action at a distance?
+
+[01:25:57] Art Bell:  
+Mm-hmm.
+
+[01:25:57] Janna Levin:  
+Wouldn't that be the spookiest action at a distance of all? If I commit an act, I shoot a gun here in my apartment, and some terrible thing happens that the entire cosmos is replicated in some new bubble. That's really spooky action at a distance.
+
+[01:26:13] Art Bell:  
+It is.
+
+[01:26:13] Janna Levin:  
+And the whole history of the universe fractures into two splits. I mean, there are these discussions, but this is something that I myself find, you know, unpalpable. You know, unpalatable. And then there are two branches where one thing happened and another thing happened. So that's not the most satisfying resolution to my mind. But what is an interesting resolution is and it's really difficult to kind of stomach is the possibility that I'm not free to make every choice that I think I'm free to make, and that I can only make choices that are compatible in some sense with the laws of physics. And if the laws of physics say that I was born, and I went back in time, I'm not going to be able to change that history, and I will be born again, and those things will happen as they were before, and that this idea that we have infinite free will to make choices is maybe not a good idea, maybe not a correct idea. But I have to say, having even having said that, there are people who feel that they can prove that such strange things can happen, even if you just talk about billiard balls without any reference to free will. So it's really it is also an active discussion.
 
 [01:27:25] Art Bell:  
 Do- you've written about mathematicians, and you think that many of them have suffered mental illnesses? What about Einstein?

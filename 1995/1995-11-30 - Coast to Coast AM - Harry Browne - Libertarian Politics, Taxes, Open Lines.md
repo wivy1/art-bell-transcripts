@@ -640,8 +640,11 @@ So, and you're trying to go there as Harry Browne, not Mr. Smith, professional p
 [01:18:01] Art Bell:  
 All right, good question.
 
-[01:18:02] Caller 3 (Tom):  
+[01:18:03] Harry Browne:  
 Well,
+
+[01:18:03] Art Bell:  
+Kind of a repeat.
 
 [01:18:03] Harry Browne:  
 We discussed part. We discussed part of this before. The question is, can it be done in four years? In my book, Why Government Doesn't Work, I lay out a six-year plan. But instead of being like the Republicans' plan, where all the goodies are supposed to come at the end of the program, they're all loaded at the front of this program. We repeal the income tax the first year. We cut government in half the first year. We balance the budget the first year. Then we continue to cut from there. We sell off federal assets, assets that the government has acquired that it has no constitutional business owning, like 52% of the western lands, like all the pipelines and the mineral rights and the oil rights and all these other things. And we use the first proceeds that we get to buy annuities for all people who are dependent on Social Security today, so that they will have fixed contracts that they can depend on for the rest of their lives. Then we continue selling assets and use those proceeds to pay down the federal debt. And if we can get it down all the way to zero, get the federal debt down to zero, then we can eliminate the interest expense from the budget, and we should be able to operate the federal government on $100 billion a year. We could accomplish that whole program in six years, but 90% of it would be done within four years.
@@ -1259,9 +1262,15 @@ Oh man, long time. I've tried the first-time caller line one night and I don't k
 You did. Where are you?
 
 [02:15:00] Caller 12:  
-I'm in California, Contra Costa County.
+I'm in California.
 
 [02:15:03] Art Bell:  
+Okay.
+
+[02:15:03] Caller 12:  
+Contra Costa County.
+
+[02:15:04] Art Bell:  
 Yes, sir.
 
 [02:15:05] Caller 12:  
@@ -1571,7 +1580,7 @@ Absolutely.
 So,
 
 [02:29:26] Caller 15:  
-I mean, you know, a little spice helps.
+I mean, you know, a little spice helps things out.
 
 [02:29:28] Art Bell:  
 Every now and then, yes. Every now and then.

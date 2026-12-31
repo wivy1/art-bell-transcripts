@@ -608,19 +608,37 @@ Yes.
 Am I on the air now?
 
 [00:34:19] Art Bell:  
-I hope so. If not, we're not on the air, and I'm in.
+I hope so. If not,
+
+[00:34:20] Caller 12:  
+Okay.
+
+[00:34:20] Art Bell:  
+We're not on the air, and I'm in-
 
 [00:34:21] Caller 12:  
-What if? Just what if there's some traitors in our government that had something to do with that bombing in conjunction with the foreigners? Just would have.
+What if? Just what if there's some traitors in our government that had something to do with that bombing in conjunction with the foreigners? Just what if?
 
 [00:34:31] Art Bell:  
-Why would you even ask? So far, as far as we know, there aren't. There is no such thing.
+Why would you even ask? So far,
+
+[00:34:33] Caller 12:  
+Well, because-
+
+[00:34:33] Art Bell:  
+As far as we know, there aren't. There is no such thing.
 
 [00:34:35] Caller 12:  
 Well, it's very possible.
 
 [00:34:36] Art Bell:  
-Well, no, but why dig up something that we don't have any evidence for?
+Well, no,
+
+[00:34:37] Caller 12:  
+'Cause you-
+
+[00:34:37] Art Bell:  
+But why dig up something that we don't have any evidence for?
 
 [00:34:40] Caller 12:  
 Well, what about the Gulf War syndrome that the government dis did disfavor to our veterans?
@@ -629,10 +647,10 @@ Well, what about the Gulf War syndrome that the government dis did disfavor to o
 Gulf War syndrome.
 
 [00:34:48] Caller 12:  
-Yeah, what Joyce Riley, you know what she said about our government.
+Yeah, what Joyce Riley, you know what she said about our government giving-
 
 [00:34:52] Art Bell:  
-But that you see was all after the fact, sir. I would rather not try to imagine situations in which our own government is doing us in. Even with respect to the Gulf War syndrome, whatever wrong has been done was all after the fact, and whatever our troops were infected with or faced in the Gulf War, perhaps was not properly handled after the fact by authorities, that certainly is something I can imagine. But I don't imagine that our authorities had anything to do with making them sick in the first place. That's the difference, and so I don't think I you know there's enough to deal with that we do know about right now about what has happened without digging up and imagining something that would really be horrible. And surely our government, our own countrymen having something to do with this is beyond imagination. It's hard to imagine for me anybody except somebody who wants us dead for the sake of wanting us dead doing this, and to me that's evil. I was thinking about that a little bit earlier. What is the definition of true evil? To kill with no motivation other than to kill-that's almost pure evil, in my estimation. Almost pure evil to kill with nothing as a motivation other than, I mean, not to rob, not to steal, not to inherit something, whatever the normal motivations are for killing, but just to kill. West of the Rockies, you're on the air. Hello.
+Yeah, but that, you see, was all after the fact, sir. I would rather not try to imagine situations in which our own government is doing us in. Even with respect to the Gulf War syndrome, whatever wrong has been done was all after the fact, and whatever our troops were infected with or faced in the Gulf War, perhaps was not properly handled after the fact by authorities, that certainly is something I can imagine. But I don't imagine that our authorities had anything to do with making them sick in the first place. That's the difference, and so I don't think I you know there's enough to deal with that we do know about right now about what has happened without digging up and imagining something that would really be horrible. And surely our government, our own countrymen having something to do with this is beyond imagination. It's hard to imagine for me anybody except somebody who wants us dead for the sake of wanting us dead doing this, and to me that's evil. I was thinking about that a little bit earlier. What is the definition of true evil? To kill with no motivation other than to kill-that's almost pure evil, in my estimation. Almost pure evil to kill with nothing as a motivation other than, I mean, not to rob, not to steal, not to inherit something, whatever the normal motivations are for killing, but just to kill. West of the Rockies, you're on the air. Hello.
 
 [00:36:28] Caller 13 (Michelle):  
 Hello.
@@ -1509,7 +1527,13 @@ Hello. How are you?
 Okay, sir. Where are you?
 
 [02:15:11] Caller 14:  
-I'm in New Smyrna Beach, Florida. All right. I'm just wondering if Sean was aware that there was a full page ad in the USA Today in 1999, August 13th, concerning this date of September the 11th, and the Port Austin College in Michigan, they did a study determining when Christ was actually born, and they had believed, and I guess they had a lot, an extensive study, and they had a special meeting on September the 10th of 1999. That accounting for all the differentials in time, over the millennia, that Jesus Christ was born on September the 11th.
+I'm in New Smyrna Beach, Florida.
+
+[02:15:13] Art Bell:  
+All right.
+
+[02:15:15] Caller 14:  
+I'm just wondering if Sean was aware that there was a full page ad in the USA Today in 1999, August 13th, concerning this date of September the 11th, and the Port Austin College in Michigan, they did a study determining when Christ was actually born, and they had believed, and I guess they had a lot, an extensive study, and they had a special meeting on September the 10th of 1999. That accounting for all the differentials in time, over the millennia, that Jesus Christ was born on September the 11th.
 
 [02:15:56] Art Bell:  
 There was a full page ad in the USA Today saying this.
@@ -1518,7 +1542,13 @@ There was a full page ad in the USA Today saying this.
 Yeah, it was August the 13th.
 
 [02:16:02] Art Bell:  
-Really. 1999. We're going to have to go back to August the 13th.
+Really?
+
+[02:16:02] Caller 14:  
+1999.
+
+[02:16:03] Art Bell:  
+We're going to have to go back to August the 13th.
 
 [02:16:07] Caller 14:  
 Yeah.
@@ -1527,19 +1557,28 @@ Yeah.
 Of '99.
 
 [02:16:09] Caller 14:  
-Yeah, but he's saying that September 11th was the birth date of Christ, supposedly was what they were saying.
+Yeah.
+
+[02:16:09] Sean David Morton:  
+But he's saying that September 11th was the birth date of Christ, supposedly was what they were saying.
 
 [02:16:14] Art Bell:  
 Right.
 
-[02:16:15] Caller 14:  
-Which is which actually does correlate with the information of the Great Pyramid.
+[02:16:15] Sean David Morton:  
+Which actually does correlate with the information in the Great Pyramid of Giza.
 
 [02:16:18] Art Bell:  
 Does it really?
 
-[02:16:19] Caller 14:  
-The Great Pyramid of Giza does point to the Messianic Triangle as beginning in it's between September 11th and September 17th, I think, or between the 11th and the 27th of 2 BC, which is supposedly when the messianic figure physically incarnates and then disincarnates and or finishes his mission on Earth in April of 33 AD.
+[02:16:19] Sean David Morton:  
+The Great Pyramid of Giza does point to
+
+[02:16:21] Art Bell:  
+Wow.
+
+[02:16:21] Sean David Morton:  
+The Messianic Triangle as beginning in it's between September 11th and September 17th, I think, or between the 11th and the 27th of 2 BC, which is supposedly when the messianic figure physically incarnates and then disincarnates and or finishes his mission on Earth in April of 33 AD.
 
 [02:16:39] Art Bell:  
 All right,
@@ -1620,13 +1659,19 @@ And I see them going down Highway 101. I'm not sure if they're heading south or 
 Yes.
 
 [02:18:10] Caller 15:  
-And that's what really made me want to call in, thinking, you know, that's a lot of 101s. Highway 101. Right.
+And that's what really made me want to call in, thinking, you know, that's a lot of 101s. Highway 101.
 
 [02:18:18] Sean David Morton:  
-Highway 10.
+Right. Highway 10.
 
 [02:18:18] Caller 15:  
-September. Yeah. First or 11th, 2001. Dioxide.
+September
+
+[02:18:19] Sean David Morton:  
+Yeah.
+
+[02:18:19] Caller 15:  
+First or 11th, 2001. Dioxide.
 
 [02:18:23] Sean David Morton:  
 You know, hadn't even occurred to me that, of course, that Port Angeles is up in Canada. That's that would make sense. The specific aspect of the quatrain talking about passing the bridge, they will carry off millions, and to break the bridge resistance by a third. That's the part that we don't quite know, but carrying the infection, and then it means not faith but pestilence represents, I think, people who should be carrying faith as maybe missionaries as once again this points specifically I think to Islamic fundamentalists carrying not their own faith but going against the Koran and bringing this death and pestilence and actually the one thing I didn't mention I just want to mention very quickly is the very next quatrain, which is Century 8:22. The last two lines- the first two lines are a series of towns, but the last two lines are: the red town will not want to consent there too in high flight a gray cloth life ended. Our interpretation of that was the red town actually does mean Kabul in Aramaic, and they actually wear red yarmulkes sort of like red beanies on their heads underneath their turbans and in high flight a gray cloth life ended. Today, we were tearing that apart, thinking that this might mean that Osama bin Laden is actually killed through a series of a very high flight carpet bombing or bombing that's done of the area where he's at. Because remember, you can't get in those crevices and canyons up in Afghanistan where bin Laden is hiding. Because they've got
@@ -1821,10 +1866,22 @@ And I'm also a Gemini.
 All right.
 
 [02:24:59] Caller 19 (Gail):  
-But what was really strange is I dug out a couple of my sets of tarot cards, and I found I have one that was designed by Salvador Dali, and his tower has a great big piece or a chunk out of it with people with a person falling out of it, but above that is a crescent moon, and that was the same way it was the morning of the attack because when I went out to feed my horses, I saw that there was a crescent moon, so I came in and I threw a chart for New York at the time of trying to figure out if there was some correlation with the stars the way they were that day at that time over New York, and of course I'm not that great at deciphering. Well, but what's the symbol of Islam? The crescent moon, exactly. That's my question.
+But what was really strange is I dug out a couple of my sets of tarot cards, and I found I have one that was designed by Salvador Dali, and his tower has a great big piece or a chunk out of it with people with a person falling out of it, but above that is a crescent moon, and that was the same way it was the morning of the attack because when I went out to feed my horses, I saw that there was a crescent moon, so I came in and I threw a chart for New York at the time of trying to figure out if there was some correlation with the stars the way they were that day at that time over New York, and of course I'm not that great at deciphering.
+
+[02:25:34] Sean David Morton:  
+Well, but what's the symbol of Islam?
+
+[02:25:37] Caller 19 (Gail):  
+The crescent moon, exactly.
+
+[02:25:38] Art Bell:  
+That's right.
+
+[02:25:38] Caller 19 (Gail):  
+And that was my question.
 
 [02:25:39] Art Bell:  
-That's right, and.
+That's right, and-
 
 [02:25:40] Caller 19 (Gail):  
 And wasn't and I had noticed that it looked like there was Mars that was very, very close to it that night.
@@ -1836,7 +1893,13 @@ That's right.
 And of course Mars being the planet of war, and how all of this tied in. So you know, if somebody could decipher a little bit more about the tarot cards or the chart for New York over that particular day, I thought would be particularly interesting.
 
 [02:26:02] Sean David Morton:  
-The as I was saying before, you had the moon which was just moving into Cancer, which every astrological magazine was saying this conjunction with Cancer moving in, and it moved in literally about 15 minutes before the actual attack happened, which activated the solar eclipse of July, and once again, remember George Bush is a Cancer, so his July 6th of 1946. So there were two eclipses, a solar and lunar eclipse in July, kind of crucifying George Bush in the middle of it. But at the same time, activating his chart. I mean, one of the things that I was saying that I said on Art's program all the way back in March, as I told you that George Bush was going to become one of the most popular presidents in U.S. history, and of course, you know, it's all these things that were true on Monday that weren't true on Tuesday. On Monday, we had a multi billion dollar surplus. Nope, you know, no more. On Monday, we were trying to cut the Pentagon's budget by $20 billion. Well, that's not happening. On Monday, Social Security was going to get put in a lockbox. That's not going to happen. You think, you know, on Monday everybody thought George Bush, you know, was a rich kid who may have been a village idiot who has now got a 91% approval rating, higher than any president in U.S. history, and he hasn't even done anything yet.
+As I was saying before, you had the moon which was just moving into Cancer,
+
+[02:26:07] Caller 19 (Gail):  
+Mm-hmm.
+
+[02:26:07] Sean David Morton:  
+Which every astrological magazine was saying this conjunction with Cancer moving in, and it moved in literally about 15 minutes before the actual attack happened, which activated the solar eclipse of July, and once again, remember George Bush is a Cancer, so his July 6th of 1946. So there were two eclipses, a solar and lunar eclipse in July, kind of crucifying George Bush in the middle of it. But at the same time, activating his chart. I mean, one of the things that I was saying that I said on Art's program all the way back in March, as I told you that George Bush was going to become one of the most popular presidents in U.S. history, and of course, you know, it's all these things that were true on Monday that weren't true on Tuesday. On Monday, we had a multi billion dollar surplus. Nope, you know, no more. On Monday, we were trying to cut the Pentagon's budget by $20 billion. Well, that's not happening. On Monday, Social Security was going to get put in a lockbox. That's not going to happen. You think, you know, on Monday everybody thought George Bush, you know, was a rich kid who may have been a village idiot who has now got a 91% approval rating, higher than any president in U.S. history, and he hasn't even done anything yet.
 
 [02:27:15] Caller 19 (Gail):  
 Do you think that countries fall under particularly bad horoscopes?

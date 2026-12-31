@@ -402,7 +402,13 @@ Yeah, no, no rest. I know the parents are just totally frazzled. Bill,
 I could be making tons of money traveling, like I did last year for Steve Alten's publisher, but I can't do that because my wife, Laurie, absolutely needs a break. So I have to take a shift. She has to take a shift, and I work graveyards in order to work outside the home,
 
 [00:59:17] Art Bell:  
-I completely understand. I these these is this confirmed that the numbers that you gave me, 1996, 1 in 10,000, 2000, 1 in 5,000, 2006, 1 in 166. Are these numbers confirmed?
+I completely understand. I these these is this confirmed that the numbers that you gave me, 1996, 1 in 10,000, 2000, 1 in 5,000, 2006, 1 in 166.
+
+[00:59:30] William Louis McDonald:  
+It was-
+
+[00:59:30] Art Bell:  
+Are these numbers confirmed?
 
 [00:59:32] William Louis McDonald:  
 It was on the CNN and MSNBC and a whole bunch of other websites. I get all news all day long. I believe as do you. I get the news websites all day long. I have a laptop and a PC that I'm constantly checking. When Lori isn't working on our website, you know, I'm you know checking my news websites and I'm working on my timeline project, which one of the government think tanks actually helped me out with the financing? On thank God and God bless them. They made it possible for me to do a little bit of work at home here. But what ended up happening was a lot of the information that was on these websites. A number of my physicist friends were also, you know, calling me up and saying, "Hey Bill, did you see this?" And "Hey Bill, did you see that?" So I've had a lot of help from them.
@@ -746,10 +752,25 @@ The Department of Health and Human Services, autism is one of the number one thi
 Good luck, Hollywood.
 
 [01:53:50] William Louis McDonald:  
-Yeah, they are not going to stop as long as there is a Las Vegas, an Atlantic City, a Hollywood and a porn industry big in Los Angeles, New York, and Hong Kong, they're not going to stop. It's a religion of it's our way or death. And so, you know, autism has to take a back burner to war. Unfortunately for us parents, we're not getting any respite, and you know that's where private corporations and church organizations need to pick up the ball. A lot of the democratic agenda could be carried by church organizations and private industry, and they could use it in their advertising, if for no other reason. And they could do a lot of good and help out a lot of people, and let the government maintain its primary business of protecting us. And you know, that in a nutshell is my politics, but. the situation. Why is it not in the New York Times?
+Yeah, they are not going to stop as long as there is a Las Vegas, an Atlantic City, a Hollywood and a porn industry big in Los Angeles, New York, and Hong Kong, they're not going to stop. It's a religion of it's our way or death. And so, you know, autism has to take a back burner to war. Unfortunately for us parents, we're not getting any respite, and you know that's where private corporations and church organizations need to pick up the ball. A lot of the democratic agenda could be carried by church organizations and private industry, and they could use it in their advertising, if for no other reason. And they could do a lot of good and help out a lot of people, and let the government maintain its primary business of protecting us. And you know, that in a nutshell is my politics, but the situation. Why is it not in the New York Times?
+
+[01:54:50] Art Bell:  
+Mm.
 
 [01:54:51] William Louis McDonald:  
-You know, right now there is no political advantage to any candidate, wanting on either side of the aisle, to talking about autism because there's no money for autism. There's not going to be any money for autism. Autism, in order to explore and possibly even influence autism, they'd have to spend all of the money that they're putting into the NASA budget to go to the moon into autism, and they still might not get anywhere. Bill Gates and all those people are about to put a ton of money, billions upon billions upon billions of dollars into research on AIDS, and what's going to happen? No sooner are they going to get done figuring out how to vaccinate people against the A variant and the B variant and the C variant of HIV. All of a sudden, the D variant and the E variant are going to pop up out of Africa, and the new versions of this replicatable virus are going to once again, you know, start preying upon our species, which is massively overpopulated anyway. Because I believe that that's part of the natural scheme of things. That's how Earth maintains her checks and balances. You know, get too many rabbits in Australia, and all of a sudden the rabbits get sick from disease, and massive portions of the population die off.
+You know, right now there is no political advantage to any candidate, wanting on either side of the aisle-
+
+[01:55:01] Art Bell:  
+Mm.
+
+[01:55:02] William Louis McDonald:  
+To talking about autism because there's no money for autism. There's not going to be any money for autism. Autism, in order to explore and possibly even influence autism, they'd have to spend all of the money that they're putting into the NASA budget to go to the moon into autism, and they still might not get anywhere. Bill Gates and all those people are about to put a ton of money, billions upon billions upon billions of dollars into research on AIDS, and what's going to happen? No sooner are they going to get done figuring out how to vaccinate people against the A variant and the B variant and the C variant of-
+
+[01:55:41] Art Bell:  
+Mm-hmm.
+
+[01:55:41] William Louis McDonald:  
+HIV. All of a sudden, the D variant and the E variant are going to pop up out of Africa, and the new versions of this replicatable virus are going to once again, you know, start preying upon our species, which is massively overpopulated anyway. Because I believe that that's part of the natural scheme of things. That's how Earth maintains her checks and balances. You know, get too many rabbits in Australia, and all of a sudden the rabbits get sick from disease, and massive portions of the population die off.
 
 [01:56:14] Art Bell:  
 Bill. Do you think autism is part of that same chain?
@@ -1054,13 +1075,16 @@ Oh,
 We badly need a publisher.
 
 [02:22:02] Art Bell:  
-Okay, well then you badly need a publisher for the Oasis,
+Okay, well then you badly need a publisher for your book, Oasis Earth.
 
-[02:22:06] William Louis McDonald:  
-Oasis Earth.
+[02:22:05] William Louis McDonald:  
+The Oasis Earth Hypothesis.
 
 [02:22:07] Art Bell:  
 Yes, there you go.
+
+[02:22:08] William Louis McDonald:  
+And its companion-
 
 [02:22:09] Art Bell:  
 All right. And a way to contact you, Bill, would be?
@@ -1084,13 +1108,16 @@ You got lots of links up, and I want to thank everybody who's already put out bi
 All right, Karen in Columbus, Ohio. You're on with Bill McDonald.
 
 [02:23:51] Caller 11 (Karen):  
-Hello, Bill and Art. Thanks for taking my call. Talk about synchronicity. This evening, I was just going over, discussing with my daughter a paper she's doing, a research paper on autism, helping her to revise it, and we were discussing the dramatic increase in this phenomenon. And she was saying that there was a genetic component, and that it tended to run in families where there was high intelligence. And I was saying to her, it doesn't seem like the genetic component could be the only thing that would account for it, because otherwise, it would have been more prevalent in the past. Is it a dominant or a recessive gene? And what are autistic people or people who tend to carry the gene attracted to other people who carry the gene? And then we were-I was talking to her. I remember way back in the past, they had said that there was a study that showed that breast cancer was sometimes began that people carried the genetic component, and then something in the environment would cause it to occur into the physical body, and I was wondering if you knew if that was the case with autism that possibly the changes in the excuse me in the environment what was causing it to begin to manifest. But before you answer that, just real quick, what was interesting is I had just seen a few television programs lately about autism, and one of the really frightening things about it is that it's costing $60,000 in order to educate these children properly so that they can achieve their highest potential. That's a frightening amount of money, and for parents like you, Bill, I can't imagine how you begin to try and cover that kind of cost. And one other thing, what's interesting is after listening to you and talking to my daughter, I now realize that I think my uncle, who was extremely intelligent, and my brother both carried or have a mild form of autism. And my brother will tell you a story about when he was nine years old that'll make the excuse me the hair stand up on your arms about a UFO encounter with him and a friend where he saw like three ships in the back in a field, and they just stood there and or sat there and he goes into the whole story. But again, here's a UFO connection. So
+Hello, Bill and Art. Thanks for taking my call. Talk about synchronicity. This evening, I was just going over, discussing with my daughter a paper she's doing, a research paper on autism, helping her to revise it, and we were discussing the dramatic increase in this phenomenon. And she was saying that there was a genetic component, and that it tended to run in families where there was high intelligence. And I was saying to her, it doesn't seem like the genetic component could be the only thing that would account for it, because otherwise, it would have been more prevalent in the past. Is it a dominant or a recessive gene? And what are autistic people or people who tend to carry the gene attracted to other people who carry the gene? And then we were-I was talking to her. I remember way back in the past, they had said that there was a study that showed that breast cancer was sometimes began that people carried the genetic component, and then something in the environment would cause it to occur into the physical body, and I was wondering if you knew if that was the case with autism that possibly the changes in the excuse me in the environment what was causing it to begin to manifest. But before you answer that, just real quick, what was interesting is I had just seen a few television programs lately about autism, and one of the really frightening things about it is that it's costing $60,000 in order to educate these children properly so that they can achieve their highest potential. That's a frightening amount of money, and for parents like you, Bill, I can't imagine how you begin to try and cover that kind of cost. And one other thing, what's interesting is after listening to you and talking to my daughter, I now realize that I think my uncle, who was extremely intelligent, and my brother both carried or have a mild form of autism. And my brother will tell you a story about when he was nine years old that'll make the excuse me the hair stand up on your arms about a UFO encounter with him and a friend where he saw like three ships in the back in a field, and they just stood there and or sat there and he goes into the whole story. But again, here's a UFO connection. So anyway-
 
 [02:25:59] Art Bell:  
-Anyway, Karen, hold hold it there. That's a lot.
+Okay, Karen, hold it there. That's a lot for him to tackle, so-
 
-[02:26:01] William Louis McDonald:  
-Yeah, let me let me just add a few comments, Art.
+[02:26:02] Caller 11 (Karen):  
+Yeah, I'm sorry.
+
+[02:26:02] William Louis McDonald:  
+Well, let me just add a few comments, Art.
 
 [02:26:06] Art Bell:  
 Sure.
@@ -1114,7 +1141,7 @@ Good morning, gentlemen. I was I got on kind of late this morning. I was wonderi
 Some what?
 
 [02:29:56] Caller 12 (Bob):  
-Thimerosal. It's a
+Thimerosal. It's a preservative.
 
 [02:29:58] William Louis McDonald:  
 Oh right right right. I've got a ton of emails on that.
@@ -1135,7 +1162,10 @@ Right, but what I'm saying is, is that autism predates some of the chemistries t
 All right, wildcard line, Mark in Austin, Texas. You're on, Bill.
 
 [02:31:02] Caller 13 (Mark):  
-Hi, Art and Bill. Bill, I really want to thank you for your courage to bring this up. I really understand the pain that you go through in your parenting thing. I have a situation within my family, not my immediate, but my nephew. The other thing, I might have two pieces of a puzzle for you that I'm aware of. There are two doctors. One of them is a Dr. Cheryl Thelman, and she is an expert in hormonal disruptors and the effects on the cellular level. The other one, you are so spot on about EMF, and primarily around the increase of cell phone tower activity and all the other EMF waste that goes through all of us every day. And the other fellow is Dr. George Carlo. Now he's a PhD and MS and a JD, and he's been a public health scientist. He's an ophthalmologist and he's a lawyer. But what he did of most concern was he ran a study for 1993 to 1999 for the cell phone industry. Before, when his conclusion came out, they got rid of him. He has new information that just came out in research about a month ago, that has been proven over and over again of the effects of EMF on the cellular behavior and what happens inside the cell membrane once it hardens because of the constant irritant and the kinds of triggering mechanisms that go on within all the aspects of the internal cell, and this is every cell in our bodies. It's fantastic. Now, I don't expect you to remember all that. I've got your email. I will email you Dr. Selman's name. It'll be in the subject matter. I'll give you a connect to her, and she is connected with Doctor Carlo. I just really implore you to follow this up. I'm. I know you've got lots of information. I know you have a lot of needs and things, but I think this may be able to connect you into more resources than you've been able to get onto. All right.
+Hi, Art and Bill. Bill, I really want to thank you for your courage to bring this up. I really understand the pain that you go through in your parenting thing. I have a situation within my family, not my immediate, but my nephew. The other thing, I might have two pieces of a puzzle for you that I'm aware of. There are two doctors. One of them is a Dr. Cheryl Thelman, and she is an expert in hormonal disruptors and the effects on the cellular level. The other one, you are so spot on about EMF, and primarily around the increase of cell phone tower activity and all the other EMF waste that goes through all of us every day. And the other fellow is Dr. George Carlo. Now he's a PhD and MS and a JD, and he's been a public health scientist. He's an ophthalmologist and he's a lawyer. But what he did of most concern was he ran a study for 1993 to 1999 for the cell phone industry. Before, when his conclusion came out, they got rid of him. He has new information that just came out in research about a month ago, that has been proven over and over again of the effects of EMF on the cellular behavior and what happens inside the cell membrane once it hardens because of the constant irritant and the kinds of triggering mechanisms that go on within all the aspects of the internal cell, and this is every cell in our bodies. It's fantastic. Now, I don't expect you to remember all that. I've got your email. I will email you Dr. Selman's name. It'll be in the subject matter. I'll give you a connect to her, and she is connected with Doctor Carlo. I just really implore you to follow this up. I'm. I know you've got lots of information. I know you have a lot of needs and things, but I think this may be able to connect you into more resources than you've been able to get onto.
+
+[02:33:16] Art Bell:  
+All right.
 
 [02:33:17] William Louis McDonald:  
 Well, caller, I really appreciate that. If any contact information, any way that I can track these people down, if you can put it out to Bill underscore K-I-A at hotmail dot com, I would be enormously grateful. It's a journey, and it is a long-term detective operation, and Michael's care, Michael's education, and Michael's eventual welfare, is a one day at a time situation. And my wife and I obviously have stayed together. Incidentally, Art, according to the people that I talked to here in Arizona, 70% of the fathers of autistic children break up with the mothers and leave because they can't handle it.

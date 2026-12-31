@@ -314,7 +314,7 @@ Yeah,
 Yeah.
 
 [00:12:16] Mike Marcum:  
-Because basically, there's like liability factors. Because I've already tried buying those things to my partner, and apparently, they're still pretty mad at me too. So
+Because basically, there's like liability factors. Because I've already tried buying those off St. Joe Light and Power, and they're still pretty mad at me too. So
 
 [00:12:24] Art Bell:  
 They are.
@@ -1450,10 +1450,10 @@ Yeah, these things, I mean, they're harder'n heck to insulate as far as the seco
 I bet. I bet. What size wire do you have to use?
 
 [00:50:07] Mike Marcum:  
-Oh, it's well, since the output current is only three milliamp, it's really tiny. It's like a what gauge okay. Did it? I got bolts, spools, spools, spools of it.
+Oh, it's well, since the output current is only three milliamp, it's really tiny. It's like a- what gauge is it? I think I bought spools and spools and spools of it.
 
 [00:50:18] Art Bell:  
-Was I said? Look, I think no matter what happens, it is going to be incredibly dramatic.
+Well, as I said, look, I think no matter what happens, it is going to be incredibly dramatic.
 
 [00:50:27] Mike Marcum:  
 Yeah. Yeah. I think if I remember right, I think it's like 30 gauge.
@@ -1929,10 +1929,22 @@ Yeah. Well, she already knew about it anyway.
 Oh, she?
 
 [01:04:56] Mike Marcum:  
-Yeah. She said, well, she told me on TV, but.
+Yeah. She said, well-
 
-[01:04:58] Art Bell:  
-Okay. Yeah. Oh, this is very interesting. Now I didn't know that you've been doing this. So now, what does she say after listening to what you've said?
+[01:04:57] Art Bell:  
+She-
+
+[01:04:57] Mike Marcum:  
+She saw me on TV, but-
+
+[01:04:59] Art Bell:  
+Okay.
+
+[01:04:59] Mike Marcum:  
+Yeah.
+
+[01:05:00] Art Bell:  
+Now, oh, this is very interesting. Now I didn't know that you've been doing this. So now, what does she say after listening to what you've said?
 
 [01:05:07] Mike Marcum:  
 Basically, I told her, well, basically, in her opinion, I'm delusional and, among other things, and she put me on Risperdal. But evidently it's not a delusion because it has no effect on me, and I've been taking it for oh gee, about six months now.
@@ -2058,10 +2070,16 @@ I understand.
 Now eventually I hope to get to that point, but I can't do that right now.
 
 [01:10:07] Art Bell:  
-There are those, Madman, who would say this is crazy and suicidal, and you're going to be a crispy critter. And is there any way to talk you out of this? Ah, I guess if you're a psychiatrist, then nothing we could say would talk you out of it.
+There are those, Madman, who would say this is crazy and suicidal, and you're going to be a crispy critter. And is there any way to talk you out of this?
+
+[01:10:18] Mike Marcum:  
+Uh.
+
+[01:10:19] Art Bell:  
+I guess if your psychiatrist can't, then nothing we could say would talk you out of it.
 
 [01:10:24] Mike Marcum:  
-Ah, well let's see. Actually, my my basically my girlfriend had to talk me out of it.
+Uh, well, let's see. Actually, basically my girlfriend tried to talk me out of it.
 
 [01:10:31] Art Bell:  
 You mean, did she leave you because she couldn't?
@@ -2229,7 +2247,13 @@ Okay.
 Well, thank you, Art.
 
 [01:14:04] Art Bell:  
-All right. Thank you very much, sir. You. Bye. All right. Bye. A first-time caller line. You're on the air with Madman Marcum.
+All right. Thank you very much, sir.
+
+[01:14:05] Caller 7 (Rick):  
+See you. Bye-bye.
+
+[01:14:06] Art Bell:  
+All right. Bye. First-time caller line. You're on the air with Madman Marcum.
 
 [01:14:11] Caller 8 (Lee):  
 Hello.
@@ -2334,7 +2358,10 @@ Light comes coming back out. You know.
 Yeah, I was just thinking. I was just thinking of that.
 
 [01:16:22] Art Bell:  
-Well, you know, these you'll be putting a light through two different mediums if it's actually going somewhere else.
+Well, you know, these things-
+
+[01:16:23] Caller 9 (Eric):  
+You'll be putting a light through two different mediums if it's actually going somewhere else.
 
 [01:16:27] Art Bell:  
 Yeah, these things obviously you would try before you walk through yourself.
@@ -2903,13 +2930,16 @@ And well, I think he should do one thing before he steps through it. I think he 
 Then you could sell it as either a time travel machine or an improvement on the Kevorkian method.
 
 [01:40:47] Caller 17 (Chris):  
-Yeah. You could do a lot of things with it. I may be able to look at your blueprints while you're at it.
+Yeah. You could do a lot of things with it. I may be able to look at your blueprints.
+
+[01:40:49] Mike Marcum:  
+Yeah, automatically cremate you while you're at it.
 
 [01:40:51] Art Bell:  
-I'm sorry.
+I'm sorry?
 
-[01:40:52] Caller 17 (Chris):  
-Then I'll make your blueprints while you're at it.
+[01:40:52] Mike Marcum:  
+Said automatically cremate you while you're at it.
 
 [01:40:56] Art Bell:  
 That's right, and you have no much you have no idea how much money that kind of thing normally would cost, and your machine could run them through like that. All right, listen, we've got a break here. Caller, thank you.
@@ -3230,10 +3260,10 @@ Anything.
 God, that's an awful thought.
 
 [01:51:22] Caller 20:  
-Yeah, I mean, there could be something that we could, you know, that just could destroy the world.
+Yeah, I mean, there could be something that we could, you know, that just could destroy the world. You just don't know.
 
 [01:51:26] Art Bell:  
-So what would do? Do you urge him to slow up and not do this?
+So what would- do you urge him to slow up and not do this?
 
 [01:51:32] Caller 20:  
 No, not at all. I mean, I just don't think it's possible because-
@@ -3460,8 +3490,17 @@ Well, see, the idea is when you find the cat, if you find the cat, if it really 
 [01:57:36] Art Bell:  
 Yeah, that would be true. But Madman, I really do recommend a dog. I mean, cats just it's for example when you say to a cat come, it doesn't come.
 
+[01:57:46] Mike Marcum:  
+No.
+
 [01:57:46] Art Bell:  
-So if the cat was on the other side, it might just sit there, or for all you know, it'd get on the other side and find an extra-dimensional bird, and that would be the last you'd heard of that cat. Yeah, it'd be gone. At least the dog, you'd say, "Come on back here, Rover," and he'd be back. West of the Rockies, you're on the air with Madman Marcum.
+So if the cat was on the other side, it might just sit there, or for all you know, it'd get on the other side and find an extra-dimensional bird, and that would be the last you'd heard of that cat.
+
+[01:57:55] Mike Marcum:  
+Yeah.
+
+[01:57:56] Art Bell:  
+It'd be gone. At least the dog, you'd say, "Come on back here, Rover," and he'd be back. West of the Rockies, you're on the air with Madman Marcum.
 
 [01:58:03] Caller 25 (Brian):  
 Art, Art, this is Brian from Oahu.

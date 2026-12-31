@@ -117,10 +117,10 @@ That's right. He's been in photography and doing the magazine for 24 years, and 
 Right.
 
 [00:08:04] Linda Moulton Howe:  
-And yesterday, I interviewed Bob about what he saw at the Düsseldorf conference, including the unedited... And
+And yesterday, I interviewed Bob about what he saw at the Düsseldorf conference, including the unedited test- tent footage.
 
 [00:08:17] Bob Shell (recording):  
-What you can see is a being that looks similar to the one seen in the autopsy, lying on a table. Maybe it's a cot in a dimly illuminated area, which may be inside of a tent. You can't really tell it's a tent. It's a dark area. There's an emergency lantern hanging directly over the table that the creature's on. There's two people behind the table, and for convenience, I'm just calling them medical technicians because that seems to be what they are. They're wearing white lab coats like a medical technician would wear. The creature's not moving, at least not visibly moving. I do want to have someone look at this on a computer and see if any chest movement can be detected.
+And what you can see is a being that looks similar to the one seen in the autopsy, lying on a table. Maybe it's a cot in a dimly illuminated area, which may be inside of a tent. You can't really tell it's a tent. It's a dark area. There's an emergency lantern hanging directly over the table that the creature's on. There's two people behind the table, and for convenience, I'm just calling them medical technicians because that seems to be what they are. They're wearing white lab coats like a medical technician would wear. The creature's not moving, at least not visibly moving. I do want to have someone look at this on a computer and see if any chest movement can be detected.
 
 [00:09:06] Linda Moulton Howe (recording):  
 Does the head seem the same? Does the size seem the same? What -
@@ -209,10 +209,16 @@ Thanks, Art. Good to be here.
 The - an opening question would be with two doctorates and a zillion different possibilities of areas that you could investigate, and you know, work you could do, and no doubt teaching you could do, and all the things you could do. How in the world did you get into the field you're in?
 
 [00:19:00] Chet Snow:  
-Well, sometimes you have to get hit over the head. And actually, something similar to that happened to me about 12 years ago. It was actually late 1982. Two things happened. I was working for the United States Air Force at that time as an administrative officer in their historical department out at Travis Air Force Base in California, and enjoying that very much. Had really enviable lifestyle. I got to fly around the world and the country a lot and do very interesting things, when two things happened, one was there was an industrial accident that happened to me at work that led me to, how can I put it, find that the medical establishment couldn't solve and cure everything that they and I thought they could do, and spent a good deal of time with a problem of what's called phantom back pain. I'm sure you've heard about that.
+Well, sometimes you have to get hit over the head. And actually, something similar to that happened to me about 12 years ago. It was actually late 1982. Two things happened. I was working for the United States Air Force at that time as an administrative officer in their historical department out at Travis Air Force Base in California, and enjoying that very much. Had really enviable lifestyle. I got to fly around the world and the country a lot and do very interesting things, when two things happened, one was there was an industrial accident that happened to me at work that led me to, how can I put it, find that the medical establishment couldn't solve and cure everything that they and I thought they could do, and spent a good deal of time with a problem of what's called phantom back pain.
+
+[00:19:53] Art Bell:  
+Mm-hmm.
+
+[00:19:53] Chet Snow:  
+I'm sure you've heard about that, and-
 
 [00:19:55] Art Bell:  
-Oh no, I haven't.
+Oh no, I have it.
 
 [00:19:56] Chet Snow:  
 Yeah. Okay. Anyway,
@@ -767,16 +773,28 @@ I guess what he's referring to is that he can't go anywhere. Someone that can't 
 That's right.
 
 [01:03:54] Chet Snow:  
-Right. And what I would say to that is that probably this person has that we have that psychic veil for a reason. It's almost like a baby. A baby stubs its toe many times before it learns to walk. So if you keep thinking of stubbing your toe, you'd never learn to run. You'd never learn to function in life. So someone who keeps getting these instant flashes and they are too strong for them needs to do some work on that. You can build a boundary that will help you to work with that. In other words, your veil is too thin.
+Right. And what I would say to that is that probably this person has that we have that psychic veil for a reason. It's almost like a baby. A baby stubs its toe many times before it learns to walk. So if you keep thinking of stubbing your toe, you'd never learn to run. You'd never learn to function in life. So someone who keeps getting these instant flashes and they are too strong for them needs to do some work on that. You can build a boundary that will help you to work with that.
+
+[01:04:24] Art Bell:  
+All right.
+
+[01:04:24] Chet Snow:  
+In other words, your veil is too thin.
 
 [01:04:26] Art Bell:  
-All right. He also mentioned intense visions of future events. Now, well,
+All right. He also mentioned intense visions of future events. Now-
 
 [01:04:30] Chet Snow:  
-I think it goes with the other.
+Well, I think it goes with the other.
 
 [01:04:32] Art Bell:  
-Yeah, it does. Doctor, I had one in my whole life. I've had one, and when it came, I couldn't control it. And without going into details and boring you with the details, it was a near-term thing where I was sitting and wave after wave, almost like ocean waves, washing over me.
+Yeah, it does. Doctor, I had one.
+
+[01:04:35] Chet Snow:  
+Mm-hmm.
+
+[01:04:35] Art Bell:  
+In my whole life, I've had one, and when it came, I couldn't control it. And without going into details and boring you with the details, it was a near-term thing where I was sitting and wave after wave, almost like ocean waves, washing over me.
 
 [01:04:55] Chet Snow:  
 Yep.
@@ -800,13 +818,25 @@ So nothing is preordained.
 It is like - think of it like a huge river going down to the sea. The flow of the river is sort of there, and gravity makes it go downhill. But yet the river can meander, it can go right and left, it can flood, it can drought, it, you know, can go into a stream, etc. All of those are the free will that we have.
 
 [01:06:28] Art Bell:  
-Or there can be a gigantic earthquake causing even the Mississippi for a time to go backwards and change course.
+Or there can be a gigantic earthquake causing even the Mississippi for a time to go backwards.
 
 [01:06:35] Chet Snow:  
-And that also can happen. And it can - and that can happen within one flight.
+And change course. And that also can happen.
+
+[01:06:37] Art Bell:  
+Mm-hmm.
+
+[01:06:37] Chet Snow:  
+And it can - and that can happen within one flight.
 
 [01:06:40] Art Bell:  
-All right, Doctor, stay right there. We'll be right back to Doctor Snow and your calls in a moment.
+All right.
+
+[01:06:40] Chet Snow:  
+Absolutely.
+
+[01:06:41] Art Bell:  
+Doctor, stay right there. We'll be right back to Doctor Snow and your calls in a moment.
 
 We all know that information. Bit of a promo here. Next week, I'm going to be taking Sunday off, and we're going to do a replay of one of the best of our Dreamland series, and we have a zillion of them now in the cans. However, coming up November 5th, make that November 19th rather, Whitley Strieber, author of Communion and so much more. You're not going to want to miss that. That'll be the next live Dreamland, November 19th.
 
@@ -846,7 +876,7 @@ Laramie. All right. Welcome to the show.
 Thank you. This is a first-time call, and I'm very interested. Some of your program I don't get because you fade in and out in our area. But if this question has been addressed, I apologize. But my belief is that we bring into our world what we visualize. And if you have a lot of people visualizing these things coming about, will we bring them about in an untimely manner?
 
 [01:08:41] Art Bell:  
-No, it's a very good question. In other words, Doctor, put another way, are we, in fact, creating our own future, or is it there and we are simply seeing it? Are we creating it or are we seeing...
+No, it's a very good question. In other words, Doctor, put another way, are we, in fact, creating our own future, or is it there and we are simply seeing it? Are we creating it or are we seeing it?
 
 [01:09:00] Chet Snow:  
 Well, I think it's sort of the question of a self-fulfilling prophecy or not.
@@ -864,7 +894,13 @@ Yes.
 That were coming up with this as the scenarios in their unconscious.
 
 [01:09:25] Art Bell:  
-I know, but are they, are they sort of...
+Well, I know,
+
+[01:09:25] Chet Snow:  
+And-
+
+[01:09:26] Art Bell:  
+But are they, are they sort of...
 
 [01:09:27] Chet Snow:  
 And so, so now I see it as not so much that because people are talking about it, we're creating it, but in fact, it is coming to light, and people are becoming aware of it because it is coming so much closer to it. I personally feel that it's very important to look ahead so that you get a glimpse of what might be, and then you can make choices that are informed choices. See, I believe in information. That's my. That's my. I guess Helen Wambach said I have a research bump somewhere up there. I've looked for it. My wife hasn't found it yet, but we're still trying.
@@ -872,16 +908,20 @@ And so, so now I see it as not so much that because people are talking about it,
 [01:10:01] Art Bell:  
 All right, west of the Rockies, you're on the air with Doctor Snow. Hi.
 
-[01:10:05] Caller 4:  
-Thank you very much, Art. This is the Bill. This is the Sergeant of Star, Idaho, and and I'm very. If I may make a quick comment and ask a question.
+[01:10:05] Caller 4 (Bill):  
+Thank you very much, Art. This is Bill- this is the Sergeant of Star, Idaho, and I'm very- if I may make a quick comment and ask a question, please.
 
 [01:10:15] Art Bell:  
 All right, go ahead.
 
-[01:10:16] Caller 4:  
+[01:10:16] Caller 4 (Bill):  
 My comment is, Art. Is I've been listening to you for a long time, and it's really wonderful to hear the format of your program change ever so, evolve ever so slowly into something that that covers many of the areas that we're covering tonight.
 
-Yes, and Doctor Snow, if I may ask you, you spoke about the benefit of meditation, and I am a practitioner of meditation and have been for a long time. I follow a form by the Maharishi, and I'm wondering if there was any particular type of meditation that you suggest, or and and could you expound a little bit more the benefits of the - for the entire planet?
+[01:10:29] Art Bell:  
+Yes.
+
+[01:10:29] Caller 4 (Bill):  
+And Doctor Snow, if I may ask you, you spoke about the benefit of meditation, and I am a practitioner of meditation and have been for a long time. I follow a form by the Maharishi, and I'm wondering if there was any particular type of meditation that you suggest, or and and could you expound a little bit more the benefits of the - for the entire planet?
 
 [01:10:53] Art Bell:  
 All right, in about a minute, because that's all we've got.

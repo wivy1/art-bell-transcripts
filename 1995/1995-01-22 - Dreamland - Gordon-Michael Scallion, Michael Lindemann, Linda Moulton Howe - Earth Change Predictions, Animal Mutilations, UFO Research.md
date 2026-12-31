@@ -276,7 +276,13 @@ And I'm not going to read them. I'll allow you to go ahead and give us the highl
 [00:23:56] Gordon-Michael Scallion:  
 Okay. Probably would be helpful is to is to get an overview, view of the year first, like a little capsule. 1995 is going to be perhaps the most dynamic year. It's obviously already started that way from a geophysical point of view, but there's a lot more dynamics coming this year.
 
-In the 14 or 15 years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January, were so vivid, so clear, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
+In the 14 or 15 years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January-
+
+[00:24:28] Art Bell:  
+Mm-hmm.
+
+[00:24:29] Gordon-Michael Scallion:  
+Were so vivid, so clear, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
 
 The things that are going to happen that people need to know about is that the weather patterns that we've been seeing - this erratic weather patterns.
 
@@ -801,7 +807,7 @@ Absolutely. In fact, you know there are days, and you know I've had this convers
 That's right.
 
 [01:20:19] Michael Lindemann:  
-These are people who didn't need UFOs to feel complete or special. They were already accomplished. They were already they already had the recognition. They already had the job. They didn't need UFOs. So to me, one of the most impressive things going in was the quality of the people who have made it their business to look into this. One of the most impressive things about it. People have a very wrong idea that most of the people associated with this subject or who are taken in by this subject are you know airheads, weird beings, and stuff. Nothing could be further from the truth. These are among the most capable people.
+These are people who didn't need UFOs to feel complete or special. They were already accomplished. They were already they already had the recognition. They already had the job. They didn't need UFOs. So to me, one of the most impressive things going in was the quality of the people who have made it their business to look into this. One of the most impressive things about it. People have a very wrong idea that most of the people associated with this subject or who are taken in by this subject are you know airheads, weird beings, and stuff. Nothing could be further from the truth. These are among the most capable people who-
 
 [01:20:56] Art Bell:  
 Well, even in my career field, Michael, I do a regular weekday show, as you know, that deals mostly with very terrestrial topics.

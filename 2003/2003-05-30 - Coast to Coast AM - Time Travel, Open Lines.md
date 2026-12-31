@@ -139,28 +139,40 @@ Steve, how do you know you weren't dreaming? I mean, it's an obvious question.
 Ah, because it happened every night.
 
 [00:26:52] Art Bell:  
-Every night.
+Every night. Well-
 
 [00:26:52] Caller 1 (Steve):  
-I would rack my brain. I would talk to.
+I would rack my brain. I would talk to doctors.
 
 [00:26:55] Art Bell:  
-How do you know you were time traveling? In other words, you could see the stars passing, so you were obviously traveling, and of course scientists speculate if you travel far and fast enough, then you will in effect travel in time.
+How do you- How do you know you were time traveling? In other words, you could see the stars passing, so you were obviously traveling, and of course scientists speculate-
+
+[00:27:03] Caller 1 (Steve):  
+Ah, because-
+
+[00:27:04] Art Bell:  
+If you travel far and fast enough, then you will in effect travel in time.
 
 [00:27:10] Caller 1 (Steve):  
-Because let me turn my radio down. I'm
+Because- let me turn my radio down. I'm picking up feedback.
 
 [00:27:13] Art Bell:  
-Turn it off. Actually, oh, yeah,
+Turn it off, actually. Oh, yeah, feedback.
 
 [00:27:15] Caller 1 (Steve):  
-Feedback. Okay, there it is.
+Okay, there it is. It's off.
 
 [00:27:16] Art Bell:  
-Another subject.
+Another subject. Yes.
 
 [00:27:17] Caller 1 (Steve):  
-Yes, there we go. Now I got. Okay, thank you. Yeah, well, the reason why I know this was time travel was because as I progressed through this dream over the last 52 years, because like I said, I'm pushing 60.
+Okay, there we go. Now I got. Okay, thank you. Yeah-
+
+[00:27:21] Art Bell:  
+No, thank you.
+
+[00:27:21] Caller 1 (Steve):  
+Well, the reason why I know this was time travel was because as I progressed through this dream over the last 52 years, because like I said, I'm pushing 60.
 
 [00:27:32] Art Bell:  
 Yeah, we don't have a lot of time. And I'm taking up, so we got to get to it here.
@@ -544,7 +556,10 @@ Bright spots. You know, normally somebody would do an MRI on somebody and find b
 [00:39:16] Caller 4 (Grace):  
 That's who did it. It was the neurosurgeon that did this.
 
-[00:39:21] Art Bell:  
+[00:39:19] Art Bell:  
+Mm-hmm.
+
+[00:39:21] Caller 4 (Grace):  
 Yes.
 
 [00:39:22] Art Bell:  
@@ -1150,8 +1165,11 @@ I know, but being at the wrong place, wrong time, you could destroy thousands, i
 [01:09:30] Caller 10 (Kimberly):  
 Yeah, well, it's freaky when it happens to me because it actually drains me to the point where I get sick usually because I've given so much back that you know, in terms of what I've put out, it's just okay.
 
+[01:09:48] Art Bell:  
+So you're-
+
 [01:09:48] Caller 10 (Kimberly):  
-So you can have it back.
+You can have it back.
 
 [01:09:49] Art Bell:  
 You're a Pentium killer.
@@ -2528,10 +2546,7 @@ Now, I look, and I'm in the middle of some forest. I don't know where I am. I ha
 Uh-huh.
 
 [02:15:01] Caller 22:  
-I can't tell you where I am. I have no idea. And I get out, and I'm like, oh my god, where am I?
-
-[02:15:11] Caller 22:  
-I, you know, I don't know where I am.
+I can't tell you where I am. I have no idea. And I get out, and I'm like, oh my god, where am I? I, you know, I don't know where I am.
 
 [02:15:13] Art Bell:  
 Uh-huh.
@@ -2854,8 +2869,8 @@ Well, it was the government for a while there,
 [02:26:06] Art Bell:  
 Or at least you could take that point of view. It certainly seems that way. That it's a controlling. It's a very large controlling force when you control behavior.
 
-[02:26:15] Caller 24:  
-All right. Well, that's all I had. But I'm just going to keep tuning in. I just wanted to throw out the whole theory of that idea. And I thank you for having me.
+[02:26:14] Caller 24:  
+Mm-hmm. All right. Well, that's all I had, Art. But I'm just going to keep tuning in. I just wanted to throw out the whole theory of that idea. And I thank you for having me.
 
 [02:26:24] Art Bell:  
 So, you think the Nephilim?
@@ -2994,6 +3009,9 @@ Well, I suppose if you send it to the network and don't ask me for an address be
 
 [02:33:58] Caller 26 (Kathleen):  
 Oh, okay, that'd be fine. Yeah, I fell off a telephone pole myself, so I understand about trauma injury.
+
+[02:34:02] Art Bell:  
+Mm.
 
 [02:34:03] Caller 26 (Kathleen):  
 Wanted to ask about mass déjà vu.

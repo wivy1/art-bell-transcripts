@@ -78,7 +78,13 @@ Well, back in 1984, this my husband's mother, her mother, his grandmother, had a
 Right,
 
 [00:18:22] Deborah Moffitt:  
-And they lived. She lived right next door to my mother-in-law and my husband, and the Guatemalan housekeeper, very nice lady. I don't think, from what I've been told, did any of this on purpose. She was afraid that when she lost her job, when the grandmother died, she'd have to go back to Guatemala.
+And they lived. She lived right next door to my mother-in-law and my husband,
+
+[00:18:26] Art Bell:  
+Right.
+
+[00:18:27] Deborah Moffitt:  
+And the Guatemalan housekeeper, very nice lady. I don't think, from what I've been told, did any of this on purpose. She was afraid that when she lost her job, when the grandmother died, she'd have to go back to Guatemala.
 
 [00:18:40] Art Bell:  
 I see.
@@ -600,10 +606,22 @@ I looked at it, and then I looked back, and I looked again at it within like a b
 Oh, bad.
 
 [00:38:42] Deborah Moffitt:  
-My husband came out. I said, "You're not going to believe this," and he didn't. He said, "No, you didn't see it right to begin with. They were all turned backwards. Maybe this man had problems. He did these weird things. So just let it go." So I knew though what I saw.
+My husband came out. I said, "You're not going to believe this," and he didn't. He said, "No, you didn't see it right to begin with. They were all turned backwards. Maybe this man had problems. He did these weird things. So just let it go." So
+
+[00:38:55] Art Bell:  
+Mm.
+
+[00:38:55] Deborah Moffitt:  
+I knew though what I saw.
 
 [00:38:58] Art Bell:  
-Right. That's right. I understand. You know what you see, and what you see is what you saw.
+Right. That's right. I understand. You know
+
+[00:39:00] Deborah Moffitt:  
+Right.
+
+[00:39:00] Art Bell:  
+What you see, and what you see is what you saw.
 
 [00:39:03] Deborah Moffitt:  
 Right.
@@ -732,7 +750,19 @@ No, they died and they were all taken, just thrown away.
 That figures.
 
 [00:44:18] Deborah Moffitt:  
-Eventually, because within a month or so after that, the tenant died. Monty, his name was. He died.
+Eventually, because within a month or so after that, the tenant died.
+
+[00:44:22] Art Bell:  
+Okay.
+
+[00:44:22] Deborah Moffitt:  
+Monty,
+
+[00:44:22] Art Bell:  
+Oh.
+
+[00:44:23] Deborah Moffitt:  
+His name was. He died.
 
 [00:44:24] Art Bell:  
 Okay,
@@ -1134,7 +1164,13 @@ It started saying it didn't want us to go in the attic.
 Don't go in the attic.
 
 [01:02:58] Deborah Moffitt:  
-Right. It didn't want us to go into the attic. It started to pretend. It started to no. When it wrote, it would write all the time. It wrote. It pretended to be my mother-in-law's dead sister. My mother-in-law had a nickname when she was a child that only her one sister called her. It was Nini.
+Right. It didn't want us to go into the attic. It started to pretend. It started to no. When it wrote, it would write all the time. It wrote. It pretended to be my mother-in-law's dead sister. My mother-in-law had a nickname when she was a child that only her one sister called her.
+
+[01:03:15] Art Bell:  
+Yes.
+
+[01:03:15] Deborah Moffitt:  
+It was Nini.
 
 [01:03:16] Art Bell:  
 Right.
@@ -1512,7 +1548,7 @@ Yeah,
 It would be enough.
 
 [01:25:51] Deborah Moffitt:  
-In the book, Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, "Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one never knew anything about it. Even my kids didn't know about it.
+That's in the book, the Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, "Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one never knew anything about it. Even my kids didn't know about it.
 
 [01:26:24] Art Bell:  
 You said you indicated that something strange happened. Well, go ahead. Your husband died.
@@ -1554,7 +1590,19 @@ I wrote Unwelcomed because I wanted everything to be the truth. I wanted people 
 All right. Now, you indicate that something happened involving animals. What was that?
 
 [01:27:27] Deborah Moffitt:  
-Oh, this is very sad for me to talk about because the entity killed our animals when we left the first houses down on the other street. We left our dog down there the last night. We were going to pick him up in the morning because we had no place to put him, and we had wrought iron gates, and the entity took the dog, and he actually pulled the dog, a pit bull, big heavy pit bull. It actually pulled it through one of the three-, four-inch wrought iron slots.
+Oh, this is very sad for me to talk about because the entity killed our animals when we left the first houses down on the other street. We left our dog down there the last night. We were going to pick him up in the morning
+
+[01:27:40] Art Bell:  
+Right.
+
+[01:27:40] Deborah Moffitt:  
+Because we had no place to put him,
+
+[01:27:42] Art Bell:  
+Right.
+
+[01:27:42] Deborah Moffitt:  
+And we had wrought iron gates, and the entity took the dog, and he actually pulled the dog, a pit bull, big heavy pit bull. It actually pulled it through one of the three-, four-inch wrought iron slots.
 
 [01:27:57] Art Bell:  
 Oh my God!
@@ -1740,7 +1788,13 @@ So the next day, I remember I took possession of the spear because I knew if I h
 Right.
 
 [01:42:15] Deborah Moffitt:  
-Yeah. The gentleman there, we got to go in the back with all the tables, and the gentleman came out and told us he looked at it and he told us it was a spearhead from the Belgian Congo area. It was over 200 years old.
+Yeah. The gentleman there, we got to go in the back with all the tables, and the gentleman came out and told us he looked at it and he told us it was a spearhead from the Belgian Congo area.
+
+[01:42:26] Art Bell:  
+Right.
+
+[01:42:26] Deborah Moffitt:  
+It was over 200 years old.
 
 [01:42:27] Art Bell:  
 Really?
@@ -1878,7 +1932,19 @@ She said to me, she said, "Listen, the reason I can't get rid of this is because
 Yes.
 
 [01:47:12] Deborah Moffitt:  
-Okay. During the middle of the night, I think it was like 3:30 or so. My father-in-law jumps up in bed and he starts coughing like he can't breathe, just coughing and coughing, and shaking. And we thought we were going to have to call the ambulance because he wouldn't stop. Then, just like it started, he laid back down and went right back to sleep like nothing happened. So the next day, I told Doctor Paglini what happened, and she said he's the one that's giving it permission to stay in the house. And I found out the entity actually wrote to me and explained to me that my father-in-law, my father-in-law was a very not a very nice man, not a nice man at all, and he had got to the point he was sick of my mother-in-law, and so he was actually encouraging the entity to kill my mother-in-law. So when the entity explained this to me, I then not only did I have to protect her from the entity, but I had to protect her from her husband. And she was one of these old world Italian ladies. We would say to her, "Ma, you got to get rid of him. He's got to go, or we can't get rid of the entity." Oh no, no, it's not him. It's not him. We even sent him to a psychiatrist. Everything to try to find out if you know the hostility he had towards my mother-in-law. Nothing helped.
+Okay. During the middle of the night, I think it was like 3:30 or so. My father-in-law jumps up in bed and he starts coughing like he can't breathe,
+
+[01:47:21] Art Bell:  
+Right.
+
+[01:47:21] Deborah Moffitt:  
+Just coughing and coughing,
+
+[01:47:22] Art Bell:  
+Right.
+
+[01:47:23] Deborah Moffitt:  
+And shaking. And we thought we were going to have to call the ambulance because he wouldn't stop. Then, just like it started, he laid back down and went right back to sleep like nothing happened. So the next day, I told Doctor Paglini what happened, and she said he's the one that's giving it permission to stay in the house. And I found out the entity actually wrote to me and explained to me that my father-in-law, my father-in-law was a very not a very nice man, not a nice man at all, and he had got to the point he was sick of my mother-in-law, and so he was actually encouraging the entity to kill my mother-in-law. So when the entity explained this to me, I then not only did I have to protect her from the entity, but I had to protect her from her husband. And she was one of these old world Italian ladies. We would say to her, "Ma, you got to get rid of him. He's got to go, or we can't get rid of the entity." Oh no, no, it's not him. It's not him. We even sent him to a psychiatrist. Everything to try to find out if you know the hostility he had towards my mother-in-law. Nothing helped.
 
 Finally, she made him move out. When he moved out, the entity didn't leave. The entity still stayed, but he became more communi- He liked to talk even more when my father-in-law was gone. Once he, my father-in-law was gone, and I knew nothing was keeping him in the house, and Gary was still living with us at the time. I remember telling Mr. Entity, "You have to go now, Mr. Entity. No one's keeping you here, and you're not going to stay here." Gary was a researcher who was kind of down on his luck. He decided because the entity was so powerful that if he welcomed him into his life, maybe his life would be better. So Gary told me, he said, "I'm going to go in, and I'm going to tell Mr. Entity he can come with me. I'm leaving. I'm going to England. He can come with me." So I remember I went in and I told Mr. Entity, "All right, Mr. Entity, it's time for you to leave now. You have to go." Gary said, "You can go with him." And the entity wrote on the mirror, "I don't want to leave." And then he wrote, "I will not work with an inferior being. I will destroy him."
 
@@ -2153,10 +2219,31 @@ Yes,
 And not the bed or the bathroom.
 
 [02:02:00] Art Bell:  
-No, this I think she's talking about another picture, perhaps. Are you?
+No, this I think she's talking about another picture, perhaps.
+
+[02:02:03] Deborah Moffitt:  
+Right.
+
+[02:02:03] Art Bell:  
+Are you?
+
+[02:02:04] Caller 7 (Chaz):  
+We- you know, okay.
 
 [02:02:04] Deborah Moffitt:  
-Yes, a different picture. There's one. If you had the book, it's on nearly the last page. It's a really good picture, and it shows the kitchen.
+Yes, a different picture. There's one. If you had the book, it's on nearly the last page.
+
+[02:02:09] Caller 7 (Chaz):  
+Okay.
+
+[02:02:09] Deborah Moffitt:  
+It's a really good picture,
+
+[02:02:10] Caller 7 (Chaz):  
+Well, the-
+
+[02:02:10] Deborah Moffitt:  
+And it shows the kitchen.
 
 [02:02:13] Caller 7 (Chaz):  
 Okay,

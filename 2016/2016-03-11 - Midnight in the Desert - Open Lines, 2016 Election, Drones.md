@@ -569,7 +569,7 @@ No, no, it's not.
 Give me your coat. You're out of here.
 
 [00:52:50] Caller 8 (Heather):  
-But you know, it's kind of you know nothing. I mean, you know, it's kind of well. I don't want to say it, but yes, I'm going to say fascist.
+But you know, it's kind of, you know, not very mu- I mean, it's, you know, it's kind of, well, I don't want to say it, but yes, I'm going to say fascist.
 
 [00:53:00] Art Bell:  
 Why not? Why not take their coat and their shirt? Now, see, that's embarrassing.
@@ -1680,10 +1680,34 @@ No, it's our politicians.
 The people, if Social Security was put on any kind of rational basis, you'd have a rev- by the old folks because they'd say that they're being robbed of what they paid in, even though a lot of people are getting more than they ever paid in. So the fact is, Social Security really wasn't begun for the purpose that it has evolved into. And so now people would get mad if you try to cut back. I mean, you have to do something. You have to raise.
 
 [01:51:11] Art Bell:  
-My dear friend, if they hadn't robbed the fund, there'd be plenty of money to pay people from now for the next 30 or 40 years with no problem at all.
+My dear friend, if they hadn't robbed the fund, there'd be plenty of money to pay people-
+
+[01:51:16] Caller 22:  
+No, no, no.
+
+[01:51:16] Art Bell:  
+From now for the next 30 or 40 years-
+
+[01:51:18] Caller 22:  
+No.
+
+[01:51:18] Art Bell:  
+With no problem at all.
+
+[01:51:19] Caller 22:  
+No.
+
+[01:51:20] Art Bell:  
+Yes, yes, yes.
 
 [01:51:20] Caller 22:  
-Yes, yes, yes. People live now. Now people live longer. But if you were to take the money that you put in Social Security, that money does not pay for the benefits that the average worker eventually.
+No, people pay- People live- No, no. People live longer.
+
+[01:51:24] Art Bell:  
+Oh, come on.
+
+[01:51:24] Caller 22:  
+But if you were to take the money that you put in Social Security, that money does not pay for the benefits that the average worker eventually.
 
 [01:51:31] Art Bell:  
 Oh, sir, the reason the money isn't there is because they stole it. Come on, be real.
@@ -2242,10 +2266,10 @@ Mm-hmm.
 Different things that are state, and a lot of them are mad because he did shrink a lot of that kind of stuff, and they did lose some jobs, and it was it's nothing major, but they you know there's just we're living in that part of the country where that happens. So
 
 [02:16:18] Art Bell:  
-Governor Kasich, he really says a lot about how many jobs he's created in Ohio. I mean
+Governor Kasich, he really says a lot about how many jobs he's created in Ohio. I mean, that's-
 
 [02:16:26] Caller 29:  
-That's- And he has- He's created a lot. He you know, and he messed up a few. But we're in that we're right in that place where he's messed up a few. So this part, and we'll probably go. And they were talking about the upper part of the state, looking Kasich. Cincinnati's as much Kasich as they are. So I don't know. It's up in the air here, and it could go either way. I don't really care which way it goes. The thing with Kasich is, is he wants to run or wants to get in there. He might as well just go to Trump and say, Hey, take me as a vice president.
+And he has. He has. He's created a lot. He you know, and he messed up a few. But we're in that we're right in that place where he's messed up a few. So this part, and we'll probably go. And they were talking about the upper part of the state, looking Kasich. Cincinnati's as much Kasich as they are. So I don't know. It's up in the air here, and it could go either way. I don't really care which way it goes. The thing with Kasich is, is he wants to run or wants to get in there. He might as well just go to Trump and say, Hey, take me as a vice president.
 
 [02:17:02] Art Bell:  
 Well, you're certainly the only person who's called and said, I don't care how it goes.

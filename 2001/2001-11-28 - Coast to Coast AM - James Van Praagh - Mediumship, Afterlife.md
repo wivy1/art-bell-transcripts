@@ -476,10 +476,22 @@ Hi, Mr. Bell. How are you?
 Okay.
 
 [00:26:54] Caller 8:  
-I also had a question. Well, not really a question. I just wanted your opinion on something with the cloning. Sure, having to do with the Bible, sort of also, as the lady was saying before, I have a theory. The possibility of they found the shawl that Jesus Christ was supposedly buried in. I don't know if you heard about that or not.
+I also had a question. Well, not really a question. I just wanted your opinion on something.
+
+[00:26:58] Art Bell:  
+Sure.
+
+[00:26:59] Caller 8:  
+With the cloning.
+
+[00:27:00] Art Bell:  
+Sure.
+
+[00:27:00] Caller 8:  
+Having to do with the Bible, sort of also, as the lady was saying before, I have a theory. The possibility of they found the shawl that Jesus Christ was supposedly buried in. I don't know if you heard about that or not.
 
 [00:27:15] Art Bell:  
-I've done shows on it, sir.
+I've done shows on it, sir. Of course.
 
 [00:27:17] Caller 8:  
 Oh, really?
@@ -992,7 +1004,7 @@ Oh yeah.
 And Dan I have spent time with, and Dan, he's a wonderful guy. But you don't want to spend a lot of time with him because he absolutely freaks you out. I mean, he will start describing things, cars in certain locations, what's going on right now. He will tell you what's going on hither and yon, and it's unnerving. I mean, it's just not. I don't want to say it's unpleasant, but in some ways it is. It's absolutely unnerving. Do people react that way around you?
 
 [00:54:32] James Van Praagh:  
-All the time, all the time. I react that way around me. When I bring through messages to people, I mean, it always blows me away too. Because for instance, I was in New York two weeks ago, and I did a lecture for 500 people, and one of the readings that came through, I said there's a young man here who's a brother who died, and they had the same birth, the birthday one day apart. The man in the last row of the auditorium raised his hand. That's me. I said your brother's here has given me the name Constant, Constance. That's his name. And he went on and on all these details. And this guy stood up and goes, I don't believe in this sort of thing. And the brother said, Well, I know you don't believe this, but I'm going to freak you out right now and make you believe. He proceeded to tell this guy how the left wheel on his trailer carrying the boat fell off on the freeway. He told him how he died, how his grandfather died, what was located in a trunk. I mean, details.
+All the time, all the time. I react that way around me. When I bring through messages to people, I mean, it always blows me away too. Because for instance, I was in New York two weeks ago, and I did a lecture for 500 people, and one of the readings that came through, I said there's a young man here who's a brother who died, and they had the same birth, the birthday one day apart. The man in the last row of the auditorium raised his hand. That's me. I said your brother's here. He's giving me the name Constant, Constance. That's his name. And he went on and on all these details. And this guy stood up and goes, I don't believe in this sort of thing. And the brother said, Well, I know you don't believe this, but I'm going to freak you out right now and make you believe. He proceeded to tell this guy how the left wheel on his trailer carrying the boat fell off on the freeway. He told him how he died, how his grandfather died, what was located in a trunk. I mean, details.
 
 [00:55:21] Art Bell:  
 You're kidding.
@@ -2111,7 +2123,7 @@ Yep. The word love and the word God are two of the fastest vibrational words we 
 Now I realize that I do this kind of program, and so I want to draw these sorts of people that have experienced this kind of thing. But I'm telling you right now, James, I have never seen such a response in my life. And my opinion would be that things are in the middle of a change. That some sort of veil is beginning to thin out a little bit, and people they're just seeing more of the other side than they ever have before. Whatever it is.
 
 [02:10:28] James Van Praagh:  
-Art, you're so, gosh. I got to tell you how aware and smart you are, smart, Art, because you're right on. You're running with the beat of everything. Because right now
+Art, you're so - gosh, you are. I got to tell you how aware and smart you are, smart, Art, because you're right on. You're running with the beat of everything. Because right now
 
 [02:10:37] Art Bell:  
 I'm just observing.

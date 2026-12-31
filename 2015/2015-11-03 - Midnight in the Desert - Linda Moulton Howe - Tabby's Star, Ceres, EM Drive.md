@@ -54,7 +54,13 @@ Yeah, and so 15% after two years of Kepler's looking, that broke everybody's rec
 Did the mainstream get it wrong? Let me tell you, Linda, how it broke. It broke first in very low-level internet sites, but actually fairly trustworthy internet sites. I found it at that point, and I went, "Oh my God, this is a giant story," and got it on the air right away. It took about two or three. No, it took two days after that. It began to hit the mainstream press, and it you know in a lot of the mainstream press, for example, the Washington Post, they suggest it has dimmed at times by as much as 22%. Is that inaccurate?
 
 [00:11:24] Linda Moulton Howe:  
-That's what I was coming to. Okay, I'm looking at Tabetha's paper right now, and she's got a summary of all of the varying dimmings and brightening experiences, and when after four years it went to 22%. That is the most, and that is as Professor Wright, and he comes into this. Jason Thomas Wright at Penn State, not Yale. Tabetha is at Yale University, but he's a colleague, and there are many people who have been helping on this project. He came into this because when you get the kind of brightening that went up and down, up and down, as he said, they've had dozens of these episodes. Some at 10%, some at 7%, some at 5%, the 22%, 15%. What this means, when you add it to the fact that they are not getting symmetric dimming and brightening, this is erratic. This is multiple, and that means, from their point of view, that there have to be multiple objects that are huge, gigantic, and that they are many. There was one paper that I read called it a mess of objects, and it is that which astronomically is of great, I would say, great impact on all of this. And then it was the UK newspaper, the Mail, that took it to that level of alien megastructures, and that is when the megastructure issue came up. I think that's what they had all been talking about privately behind the scenes. Anyway, they reached out to SETI and Green Bank, but when it was sort of blasted out by the UK papers as "Could there be alien megastructures around this star?" that's when the astronomers want to pull back and go into the shadows because they're not prepared to say- Well, this leads again to my getting in touch with Professor Jason Wright because.
+That's what I was coming to. Okay, I'm looking at Tabetha's paper right now, and she's got a summary of all of the varying dimmings and brightening experiences, and when after four years it went to 22%. That is the most, and that is as Professor Wright, and he comes into this. Jason Thomas Wright at Penn State, not Yale. Tabetha is at Yale University, but he's a colleague, and there are many people who have been helping on this project. He came into this because when you get the kind of brightening that went up and down, up and down, as he said, they've had dozens of these episodes. Some at 10%, some at 7%, some at 5%, the 22%, 15%. What this means, when you add it to the fact that they are not getting symmetric dimming and brightening, this is erratic. This is multiple, and that means, from their point of view, that there have to be multiple objects that are huge, gigantic, and that they are many. There was one paper that I read called it a mess of objects, and it is that which astronomically is of great, I would say, great impact on all of this. And then it was the UK newspaper, the Mail, that took it to that level of alien megastructures, and that is when the megastructure issue came up. I think that's what they had all been talking about privately behind the scenes. Anyway, they reached out to SETI and Green Bank, but when it was sort of blasted out by the UK papers as "Could there be alien megastructures around this star?" that's when the astronomers want to pull back and go into the shadows
+
+[00:13:27] Art Bell:  
+I know.
+
+[00:13:27] Linda Moulton Howe:  
+because they're not prepared to say- Well, this leads again to my getting in touch with Professor Jason Wright because.
 
 [00:13:35] Art Bell:  
 All right, one more question, Linda. Jason Wright, in here in the Washington Post, it quotes Jason Wright. It says to Wright, it looked like the kind of star he and his colleagues had been waiting for. If none of the ordinary reasons for the star's flux quite seemed to fit, perhaps an ordinary one was in order. Aliens, and it occurred to me at that moment that both Tabetha and especially Wright would think long and hard, really long and hard, about their careers, their lives, their wives, their families, their future before they would ever utter such a word.
@@ -90,7 +96,13 @@ Well, that may be true, but now remember, they're trying to separate the wheat f
 I know.
 
 [00:20:51] Linda Moulton Howe:  
-And they're going through this list of all possible things natural, which between you and me and the other astronomers, the idea that there would be a horde of comets that would be rotating the star, causing this kind of effect. No, I think that just on the size level alone, that if you have things that are taking weeks to pass in dimness and brightness, that's not a group of comets. And I can't say that there's proof, but I'm trying to say they started off ticking off the natural things. Now, if you come back to this issue of the light that is coming from that sun, and depending upon what these structures are, and we can look at it with the Allen array, and they're even adding now a new kind of hardware that's going to increase the sensitivity of the Allen array by a factor of two, and their goal is to up the odds that SETI could detect an alien signal if there was one being transmitted. And when I say that, that has been the historic search of SETI to look for the beep-
+And they're going through this list of all possible things natural, which between you and me and the other astronomers, the idea that there would be a horde of comets that would be rotating the star
+
+[00:21:03] Art Bell:  
+Yeah, that's what I heard.
+
+[00:21:03] Linda Moulton Howe:  
+and causing this kind of effect. No, I think that just on the size level alone, that if you have things that are taking weeks to pass in dimness and brightness, that's not a group of comets. And I can't say that there's proof, but I'm trying to say they started off ticking off the natural things. Now, if you come back to this issue of the light that is coming from that sun, and depending upon what these structures are, and we can look at it with the Allen array, and they're even adding now a new kind of hardware that's going to increase the sensitivity of the Allen array by a factor of two, and their goal is to up the odds that SETI could detect an alien signal if there was one being transmitted. And when I say that, that has been the historic search of SETI to look for the beep-
 
 [00:22:05] Art Bell:  
 Yeah, I know. I know.
@@ -616,7 +628,7 @@ And now I'm going to go to the next sentences. We're now with the Georgia Army s
 Okay, here's what I don't get from all this, Linda.
 
 [01:55:24] Linda Moulton Howe:  
-The final lesson.
+Well, let's go to the final lesson.
 
 [01:55:25] Art Bell:  
 All right, go ahead.
@@ -779,7 +791,13 @@ Research- update on January, I believe they disclosed. Yeah, they. Ah, yeah, I b
 Right.
 
 [02:15:08] Caller 2 (Daniel):  
-And they're still considered- doing it. What do you think is the next big disclosure that's coming up?
+And they're still consider-
+
+[02:15:12] Art Bell:  
+There's-
+
+[02:15:12] Caller 2 (Daniel):  
+doing it. What do you think is the next big disclosure that's coming up?
 
 [02:15:16] Art Bell:  
 Okay.
@@ -883,10 +901,10 @@ And when you had Steven Greer on, he was talking about all the way to ten. I don
 Nor do I.
 
 [02:20:46] Caller 4 (Bill):  
-But my point to this, and then I'll let her comment. And I do love you. I listened to you. I loved you at the citizens' hearing. I thought you made the best points, and I was just floored.
+But my point to this, and then I'll let her comment. And I do love you. I listened to you. I loved you at the citizens' hearing. I thought you made the best points, and I was just floored. But anyway-
 
 [02:20:57] Art Bell:  
-But okay, go ahead quickly. Your question, please.
+Okay, go ahead quickly. Your question, please.
 
 [02:20:59] Caller 4 (Bill):  
 If you go all the way to ten, that means we're just sentient beings, and there really is no life, no compassion. I don't. I don't know. But my point is, is how many are there in between? I mean, can't there be ones visiting us that are a two?
@@ -928,13 +946,13 @@ All right, Linda, we're running out of time. Show's ending. Have you been follow
 Not really. I know that he has taken a very negative approach on the grays. I think Lyn Buchanan is more accurate. That it isn't even so much what they look like as that they there can be a mixed bag. But it's that you can have something that looks the same, and some are friendly, and some are not.
 
 [02:26:17] Art Bell:  
-Well, Dr. Jacobs is now believing that we are actually being invaded by hybrids, a result of the genetic work that you were just talking about, we're out of time, Linda. We're out of time. Show's ending.
+Well, Dr. Jacobs is now believing that we are actually being invaded by hybrids, a result of the genetic work that you were just talking about, we're out of time, Linda. We're out of time. Show's ending, so-
 
 [02:26:30] Linda Moulton Howe:  
 We'll have to do a show on just hybrids sometime.
 
 [02:26:33] Art Bell:  
-Yes.
+Yes, indeed.
 
 [02:26:33] Linda Moulton Howe:  
 It's a huge story.

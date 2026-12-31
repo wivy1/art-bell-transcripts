@@ -1222,7 +1222,13 @@ I bet you do.
 Spontaneous feelings. I suspect that if the Democrats decide to run Hillary, I think they'll lose. But the mediator, sort of the wrench in the ointment there is Donald Trump.
 
 [01:42:29] Art Bell:  
-All right, separating everything here. This, yes, Donald Trump. This is your personal view, as opposed to your remote view.
+All right, separating everything here. This, yes, Donald Trump. This is your personal view, as opposed to your remote-
+
+[01:42:35] Joseph McMoneagle:  
+Yeah, it's-
+
+[01:42:36] Art Bell:  
+View.
 
 [01:42:36] Joseph McMoneagle:  
 Well, it's spontaneous psychic information. I guess you could call it that.
@@ -1252,6 +1258,12 @@ Gardnerville, you're on the air with Joe McMoneagle. Hi. Hello.
 Hi.
 
 [01:43:25] Art Bell:  
+Turn your-
+
+[01:43:26] Caller 2:  
+Hi. Yeah, I have-
+
+[01:43:26] Art Bell:  
 Turn your instrument down, if you would, please.
 
 [01:43:28] Caller 2:  
@@ -1261,16 +1273,55 @@ Yes.
 Okay.
 
 [01:43:29] Caller 2:  
-I have a question. If two people are remote viewing each other, can they see what each other's doing? And maybe that's part of the reason they stop the program. Because
+I have a question. If two people are remote viewing each other,
+
+[01:43:34] Art Bell:  
+Huh.
+
+[01:43:35] Joseph McMoneagle:  
+Mm-hmm.
+
+[01:43:36] Caller 2:  
+Can they see what each other's doing? And maybe that's part of the reason they stop the program. Because-
 
 [01:43:44] Joseph McMoneagle:  
-No, no, that wouldn't be a reason to stop the program. There probably are two instances in reality where they believe a remote viewer might have seen another remote viewer, and in both cases, the remote viewings were done by two individuals separated by a number of years.
+No, no, that wouldn't be a reason to stop the program. There probably are two instances in reality where they believe a remote viewer might have seen another remote viewer, and in both
+
+[01:44:00] Caller 2:  
+Oh.
+
+[01:44:00] Joseph McMoneagle:  
+Cases, the remote viewings were done by two individuals separated by a number of years.
+
+[01:44:06] Art Bell:  
+Huh.
 
 [01:44:07] Caller 2:  
-Oh, also, can they block? Can someone block you from remote viewing?
+Oh.
+
+[01:44:07] Joseph McMoneagle:  
+So-
+
+[01:44:08] Caller 2:  
+Also, can they block?
+
+[01:44:09] Joseph McMoneagle:  
+So-
+
+[01:44:10] Caller 2:  
+Can someone block you from remote viewing?
+
+[01:44:13] Art Bell:  
+Hmm.
 
 [01:44:14] Joseph McMoneagle:  
-No, there's no demonstrated method for blocking remote viewing, and that may come closer to the reason for closing the project down than not. If you have no defense against remote viewing, then you're left with the possibility of ridicule, and they've pretty much gotten their share of ridicule out of it by just releasing it onto the internet. So,
+No, there's no demonstrated method for blocking remote viewing, and that may come closer to the reason for closing the project down than not.
+
+[01:44:29] Caller 2:  
+Oh.
+
+[01:44:29] Joseph McMoneagle:  
+If you have no defense against remote viewing, then you're left with the possibility of ridicule, and they've pretty much gotten their share of ridicule out of it by just releasing it onto the internet. So,
 
 [01:44:44] Caller 2:  
 Okay, well, thank you.
@@ -1569,7 +1620,13 @@ Right.
 That unfortunately just doesn't happen.
 
 [02:04:23] Art Bell:  
-The third question was concerning remote influencing, which we have already answered, and she can review in the program.
+The third question was concerning remote influencing, which we have already answered, and she can review
+
+[02:04:28] Joseph McMoneagle:  
+Yeah.
+
+[02:04:28] Art Bell:  
+In the program.
 
 [02:04:29] Joseph McMoneagle:  
 But you know, there is one part of that that you have to say is influencing.

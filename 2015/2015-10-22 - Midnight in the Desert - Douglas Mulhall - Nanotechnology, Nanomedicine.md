@@ -17,7 +17,7 @@ Coming up in a moment, we're going to turn our attention toward nanotechnology. 
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:11:46] Art Bell:  
-Just a little addendum here. We search the properties carefully. Look very carefully at this property, and no bullet holes. So apparently somebody's trying to scare me, I guess. And then they follow it up by taking down the website for about three or four hours. Brilliant, absolutely brilliant. I've got new rules of the show. I'm considering putting up. I'm contemplating going all the way to Germany now. Here is Douglas Mulhall. Hi, hi, Douglas. Welcome to the show.
+Just a little addendum here. We searched the properties carefully. Look very carefully at this property, and no bullet holes. So apparently somebody's trying to scare me, I guess. And then they follow it up by taking down the website for about three or four hours. Brilliant, absolutely brilliant. I've got new rules of the show. I'm considering putting up. I'm contemplating going all the way to Germany now. Here is Douglas Mulhall. Hi, hi, Douglas. Welcome to the show.
 
 [00:12:21] Douglas Mulhall:  
 Hello, Art. Good. How are you after all these years?
@@ -101,10 +101,16 @@ Why, I know I haven't.
 And the answer is probably not.
 
 [00:18:32] Art Bell:  
-Yeah, I haven't got my copy, so
+Yeah, I haven't got my copy, so- Yeah.
 
-[00:18:34] Douglas Mulhall:  
-Exactly. All right. You know, there's a lot of communicators out there who have the opportunity to do something. So the bottom line is that despite all of our advanced technologies, movements towards singularity, and everything that we'll be talking about tonight, our governments and corporations are woefully unprepared and have not prepared the population for the options of you know what would we do next? There's been no public discussion about it at that level, and so I think that's sort of at the top of the show. That shows where we're at in terms of our sociological capacity to handle advanced technologies.
+[00:18:35] Douglas Mulhall:  
+Exactly.
+
+[00:18:37] Art Bell:  
+All right.
+
+[00:18:37] Douglas Mulhall:  
+So, you know, there's a lot of communicators out there who have the opportunity to do something. So the bottom line is that despite all of our advanced technologies, movements towards singularity, and everything that we'll be talking about tonight, our governments and corporations are woefully unprepared and have not prepared the population for the options of you know what would we do next? There's been no public discussion about it at that level, and so I think that's sort of at the top of the show. That shows where we're at in terms of our sociological capacity to handle advanced technologies.
 
 [00:19:24] Art Bell:  
 How about you personally? When you hear this news, if this news were to become 100% (they really are there), how would you greet that? I mean-
@@ -290,10 +296,22 @@ Exactly. So, but the wonderful news is that this shows that you know more than 2
 Really terrible. Yeah.
 
 [00:38:13] Douglas Mulhall:  
-To very precisely targeted mechanisms that use these nanoparticles to get to the point of the source of the problem. Now the nanoparticles don't do that on their own. They need a lot of mechanisms that are connected to them, and fortunately, we have those mechanisms today. And some of those mechanisms include, for example, antibodies. That the purpose of an antibody, the body manufactures antibodies to recognize a particular pathogen in the body and then create an immune response.
+To very precisely targeted mechanisms that use these nanoparticles to get to the point of the source of the problem. Now the nanoparticles don't do that on their own. They need a lot of mechanisms that are connected to them, and fortunately, we have those mechanisms today. And some of those mechanisms include, for example, antibodies. That the purpose of an antibody, the body manufactures antibodies to recognize a particular pathogen in the body
+
+[00:38:53] Art Bell:  
+Right.
+
+[00:38:53] Douglas Mulhall:  
+And then
+
+[00:38:54] Art Bell:  
+Fight.
+
+[00:38:54] Douglas Mulhall:  
+Create an immune response.
 
 [00:38:55] Art Bell:  
-Right, bring white cells fight.
+Right. Bring white cells, fight.
 
 [00:38:58] Douglas Mulhall:  
 Yeah, they actually cause the white cells to come to a particular spot and start attacking, and it also develops the capacity to actually get into the pathogen. So you need something to actually recognize. So number one, the nanoparticle can be loaded with a particular drug that can go to the point of the problem. But number two, you need these antibodies in order to do the targeting, and antibodies are not the only thing, but they are now there are about 50 antibodies that have been through or in the process of going through regulatory approval at the European Medical Agency and in Europe and in the United States, so
@@ -533,7 +551,13 @@ They pushed it.
 And that, you know, 10 years ago on this show, you and I talked about the article that was written by Bill Joy, called "Why the Future Doesn't Need Us." And at the time, it was the most published article in the history of humanity. It went like wildfire through the internet. And Bill basically said exactly that. He said there are some technologies we just shouldn't simply go there. But I think that Bill has come to the inevitable conclusion that we're going to go there anyways. So Bill Joy's article still stands out there as an iconic example of where we're going. And in the ensuing 10 years, I have yet to see a better piece than what he wrote. All of the, you know, everyone, Kurzweil, Rothblatt, everyone who very, very smart people. I haven't seen an evolution beyond that would in any way contradict what Joy said in that article.
 
 [00:59:56] Art Bell:  
-They're saying that what they're doing are going to do at CERN. By the way, it's going to the highest power it's ever gone, and this experiment is, I believe, expected perhaps within the week. And this experiment may cause, they said, some magnetic waves from here to leak into another dimension.
+They're saying that what they're doing are going to do at CERN. By the way, it's going to the highest power it's ever gone.
+
+[01:00:02] Douglas Mulhall:  
+Mm-hmm.
+
+[01:00:02] Art Bell:  
+And this experiment is, I believe, expected perhaps within the week. And this experiment may cause, they said, some magnetic waves from here to leak into another dimension.
 
 [01:00:16] Douglas Mulhall:  
 Mm-hmm.
@@ -988,13 +1012,13 @@ That's a good question, Art. It's tied into Bartonella infections and sometimes 
 But you cannot cure Morgellons. Moreover, don't even really know altogether what it is.
 
 [01:40:53] Douglas Mulhall:  
-They haven't even been targeted yet.
+There has- they haven't even been targeted yet.
 
 [01:40:55] Art Bell:  
-So you don't even really.
+So you don't even really-
 
-[01:40:56] Douglas Mulhall:  
-That's the issue.
+[01:40:55] Douglas Mulhall:  
+So that's the issue.
 
 [01:40:57] Art Bell:  
 To be fair, you don't know what Morgellons is, and you definitely don't know how to cure it.
@@ -1531,7 +1555,7 @@ Yes. Well, I think what this caller has in mind are nanobots that begin to be ac
 Yeah, but why bother when you can actually have real live robots walking around doing the same thing? So why go to all that trouble?
 
 [02:11:07] Art Bell:  
-Well, I think he's okay. Well, anything else?
+Well, I think he's- Okay. Well, anything else, caller?
 
 [02:11:11] Douglas Mulhall:  
 There's easier ways to do it. That would be my only argument.

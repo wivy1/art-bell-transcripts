@@ -2629,8 +2629,11 @@ Yeah, really, and I'm so happy to be able to look forward for good or ill instea
 [02:23:24] Art Bell:  
 If that's the way it worked out.
 
+[02:23:24] Caller 4:  
+So that's- That's one.
+
 [02:23:26] Richard C. Hoagland:  
-That's one. Can I interrupt you for a second?
+Ma'am, can I interrupt you for a second?
 
 [02:23:28] Caller 4:  
 Yeah.
@@ -2810,7 +2813,7 @@ Hey, Jeff.
 Hi there.
 
 [02:34:57] Caller 5 (Jeff):  
-Richard, you've got me sold on the fact that there are, in fact, ancient structures buried beneath the sands of Mars. I guess where I really haven't seen you present much evidence is your theory regarding the migration of Martians to Earth is that speculation on your part, or do you have?
+Richard, you've got me sold on the fact that there are, in fact, ancient structures buried beneath the sands of Mars. I guess where I really haven't seen you present much evidence is your theory regarding the migration of Martians to Earth. Is that speculation on your part, or do you have-
 
 [02:35:19] Richard C. Hoagland:  
 No, we actually have data, and I've been holding off until I can present it in a coherent fashion, and you know, dot the i's and cross the t's, because it is such an important thing. I mean, tonight, Art, I-
@@ -2879,13 +2882,7 @@ Because they saw it coming.
 They saw it coming.
 
 [02:38:02] Richard C. Hoagland:  
-It's in the physics. It's in the hyperdimensional physics model. So we need some night to really grapple with all the cool things. I was going to get into a bit of it tonight as the practical benefit of going to Mars, because what's on Mars, if I'm right, are hyperdimensional machines - a technology light years better than ours that doesn't use fossil fuels that would make Steven Greer drool.
-
-[02:38:28] Caller 5 (Jeff):  
-Okay,
-
-[02:38:29] Richard C. Hoagland:  
-That he could take off the shelf and plug in, and it will run.
+It's in the physics. It's in the hyperdimensional physics model. So we need some night to really grapple with all the cool things. I was going to get into a bit of it tonight as the practical benefit of going to Mars, because what's on Mars, if I'm right, are hyperdimensional machines - a technology light years better than ours that doesn't use fossil fuels that would make Steven Greer drool, okay, that he could take off the shelf and plug in, and it will run.
 
 [02:38:33] Art Bell:  
 Yes,
@@ -3118,14 +3115,17 @@ Yeah, hi, gentlemen. It's Bob from San Francisco Bay Area.
 [02:44:44] Art Bell:  
 Hi, Bob.
 
-[02:44:44] Caller 8 (Bob):  
-My old stomping grounds. Hi, Richard.
+[02:44:45] Richard C. Hoagland:  
+My old stomping grounds.
+
+[02:44:45] Caller 8 (Bob):  
+I used to- Hi, Richard.
 
 [02:44:47] Richard C. Hoagland:  
 Hi there.
 
 [02:44:47] Caller 8 (Bob):  
-I used to yeah I used to work for a fella that I think you know that we took out a Buckminster.
+I used to yeah I used to work for a fella that I think you know that we took out Buckminster F-
 
 [02:44:57] Art Bell:  
 Where'd he go?

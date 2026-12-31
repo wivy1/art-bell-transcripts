@@ -126,10 +126,10 @@ They had they prevented something. That's all I can say.
 Ah. Well, look. Every time there's a conference about global trade, it is attended by many demonstrators, and there's always trouble. So, as we move toward a global economy and a global government, there's going to be a lot of trouble. There's no question about it.
 
 [00:24:45] Caller 2 (Jeff):  
-Well, they appear to be the this appears the new world is you know it's the type it's the evil the beast type beyond all that stuff.
+Well, they appear to be the this appears the new world is you know it's the type it's the evil the beast type beyond all that stuff. Like in- Like in-
 
 [00:24:54] Art Bell:  
-Like people always imagine that, but what if it worked out differently? What if some great global government came to be?
+People always imagine that, but what if it worked out differently? What if some great global government came to be?
 
 [00:25:06] Caller 2 (Jeff):  
 Yeah, let's see that.
@@ -300,16 +300,22 @@ Hey, Art, how are you doing?
 I'm all right, sir.
 
 [00:39:27] Caller 7 (Paul):  
-I guess you get asked that a little too much. You know, I'm really glad you're quitting smoking. That's something that I'm trying to deal with too, and I totally relate to the radio experience. When I did radio, I was like totally probably a pack a night. Anyway. I was more like a-
+I guess you get asked that a little too much. You know, I'm really glad you're quitting smoking. That's something that I'm trying to deal with too, and I totally relate to the radio experience. When I did radio, I was like totally probably a pack a night. Anyway.
+
+[00:39:46] Art Bell:  
+I was more like a-
+
+[00:39:46] Caller 7 (Paul):  
+I keep see-
 
 [00:39:47] Art Bell:  
 Listen. I was a pack a show, buddy. I'm serious, pack a show.
 
 [00:39:53] Caller 7 (Paul):  
-That's rough. That's rough. I don't know how you-
+That's rough. That's rough. I don't know how you keep your-
 
 [00:39:54] Art Bell:  
-Listen. We're here at the top of the hour, so real quick.
+Anyway, listen. We're here at the top of the hour, so real quick.
 
 [00:39:57] Caller 7 (Paul):  
 Well, I just keep seeing 11:11, and I don't know why that is. I've checked it out on the internet. Apparently, there's something about it there, but for a lot of people, you were talking about global government. I think what people need to do is watch what's happening in the Middle East, especially with Israel. And one of the major signs is-
@@ -395,7 +401,7 @@ Well, just in the next three years, for example, there are four U.S. companies t
 Okay, I for example, I've heard of I think it's ginkgo biloba, something like that.
 
 [00:50:40] Joel Garreau:  
-Oh yeah, no, no, no, no. This is not no. This is not any of that.
+Oh yeah, no, no, no, no. This is not- no. This is not any of that, that New Age stuff.
 
 [00:50:44] Art Bell:  
 A whole new class of drug.
@@ -565,16 +571,22 @@ This is the one in which Australia is an isolated ecosystem, and so from time to
 Oh yes, Joel. Just let me stop you. They really did that. They created this, and they actually killed all the mice in Australia.
 
 [01:19:02] Joel Garreau:  
-100% of the lab mice died.
+Yeah, 100% of the lab mice died.
 
 [01:19:04] Art Bell:  
-God! Of the lab mice. Did they actually?
+God! Of the lab mice.
 
-[01:19:07] Joel Garreau:  
+[01:19:05] Joel Garreau:  
 Yeah.
 
+[01:19:06] Art Bell:  
+Did they actually-
+
+[01:19:06] Joel Garreau:  
+Of the lab mice.
+
 [01:19:07] Art Bell:  
-Did they actually?
+Yeah, did they actually-
 
 [01:19:07] Joel Garreau:  
 They did not get out into the wild.
@@ -818,7 +830,7 @@ Sure. I mean, one of the questions. I mean, this is why it's raising profound qu
 I love them, Joel. I absolutely love that genre of movie.
 
 [02:08:46] Joel Garreau:  
-Yeah, and you know, in some ways, I think that helped inoculate us. I mean, you look at 1984, that book. You know, I mean, that portrayed a world in which computers, you know, at the behest of a horrible dictator, enslave the world. Well, you know, in some ways, that was kind of an inoculant. I mean, to this day, when we see something bad going, we say "1984" or we say "Brave New World," you know, and we shudder. And you know, it's a shorthand way of us humans saying that's a road that we don't want to take. I mean, I think that's the real value of these horror stories: is that it's a way of you know for us processing change as fast as we can. I think we're storytelling animals. I think that's how.
+I do- I do too. Yeah, and you know, in some ways, I think that helped inoculate us. I mean, you look at 1984, that book. You know, I mean, that portrayed a world in which computers, you know, at the behest of a horrible dictator, enslave the world. Well, you know, in some ways, that was kind of an inoculant. I mean, to this day, when we see something bad going, we say "1984" or we say "Brave New World," you know, and we shudder. And you know, it's a shorthand way of us humans saying that's a road that we don't want to take. I mean, I think that's the real value of these horror stories: is that it's a way of you know for us processing change as fast as we can. I think we're storytelling animals. I think that's how we process information.
 
 [02:09:35] Art Bell:  
 Or the Forbin Project. I don't know if you ever saw that one. I think it was a Forbin Project. Essentially, that machines are given control over most of what we have, including our nuclear weapons, that sort of thing, and the machines, being perhaps wiser, is the right word than we are, decide that we're on the path to self-destruction, and machines essentially do something that we might not think of as being in our own best interest.
@@ -941,16 +953,28 @@ Really?
 Joel? Do you believe there's a creator or not? We all climbed out of primordial muck. Is that it? And we've-
 
 [02:25:55] Art Bell:  
-Well, here's where we get to try it now. Now, why even bother arguing all of that? As Joel says, why not look ahead?
+Well, here's where we get to try it now. Now, why even bother arguing all of that? As Joel says, why not look ahead? No matter-
 
 [02:26:03] Caller 11 (Diane):  
-All right, let's look ahead. Let's look ahead at what he said regarding the smart pill to de-trigger a human's need for sleep. I believe we have that already in crystal meth, and look at the results of that.
+All right, let's look ahead. Let's look ahead at what he said regarding the smart pill to
+
+[02:26:10] Art Bell:  
+Okay.
+
+[02:26:10] Caller 11 (Diane):  
+De-trigger a human's need for sleep. I believe we have that already in crystal meth, and look at the results of that.
 
 [02:26:17] Art Bell:  
 I don't think crystal meth is exactly what he was talking about.
 
 [02:26:20] Caller 11 (Diane):  
-Well, but what would be the results? People stay up for days and days, and then they kill their children.
+Well, but what would be the results?
+
+[02:26:22] Joel Garreau:  
+Yeah, no, I mean, that's-
+
+[02:26:22] Caller 11 (Diane):  
+People stay up for days and days, and then they kill their children.
 
 [02:26:26] Joel Garreau:  
 I can address that.
@@ -1037,7 +1061,10 @@ Okay. As far as you talk about heaven and hell, okay. And the last caller, she w
 Fundamentalism.
 
 [02:33:45] Caller 13 (Rob):  
-Oh my God, I'm stuck. Okay, my question is: If God is omnipotent, why would He create a hell where somebody would be destined to go there, knowing that? Then why create that person in the first place? And none of that.
+Oh my God, I'm stuck. Okay, my question is: If God is omnipotent, why would He create a hell where somebody would be destined to go there, knowing that? Then why create that person in the first place?
+
+[02:34:02] Joel Garreau:  
+I'm not enough of a theologian to handle that one.
 
 [02:34:02] Art Bell:  
 Well, that maybe, yeah, that one may be a little bit out of any of our leagues.

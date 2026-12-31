@@ -319,10 +319,16 @@ I know.
 That photograph, without any ability to argue, is the same photograph as the one that I received from Courtney Brown.
 
 [00:22:57] Caller 7:  
-I know, but here's the second point. Here's my big point. What I'm really going to get to is saying that this was never went through the intermediary of film. This was a digital transmission from the original digital signal from his CCD display to - through Courtney Brown to your website because the reason I'm saying that is the film size is the same on the two.
+I know, but here's the second point. Here's my big point. What I'm really going to get to is saying that this was never went through the intermediary of film. This was a digital transmission from the original digital signal from his CCD display.
+
+[00:23:15] Art Bell:  
+Mm-hmm.
+
+[00:23:16] Caller 7:  
+To - through Courtney Brown to your website because the reason I'm saying that is the film size is the same on the two.
 
 [00:23:25] Art Bell:  
-Yes, sir.
+Mm-hmm. Yes.
 
 [00:23:25] Caller 7:  
 And the only way that's going to happen is if you don't go through an analog intermediate stage.
@@ -1840,6 +1846,10 @@ Heaven. So you were talking to God with heaven in the- as a backdrop.
 [01:05:07] Caller 23 (Dave):  
 Well, yeah, you can say with God.
 
+[01:05:09] Art Bell:  
+All right.
+
+[01:05:09] Caller 23 (Dave):  
 He's just reassuring me, reassuring everybody else that things will work out. You know, it's you don't have to you know panic. You know, people are panicking.
 
 [01:05:16] Art Bell:  
@@ -3576,7 +3586,13 @@ This follow-up from Mr. Gibbs.
 Yes.
 
 [02:13:35] Caller 49 (Ron):  
-I wrote a letter to him and to get his catalog and stuff. I have a project that I have been working on some time. It's still on paper. I have not even started to build a model, and I call it my dream recorder. And what it's what I'm going to do is to pick up brain waves in the rapid eye movement period of sleep and process them into digital information, and then, oh, then turn around and process that into so I can put it on a computer screen.
+I wrote a letter to him.
+
+[02:13:37] Art Bell:  
+Uh-huh.
+
+[02:13:37] Caller 49 (Ron):  
+And to get his catalog and stuff. I have a project that I have been working on some time. It's still on paper. I have not even started to build a model, and I call it my dream recorder. And what it's what I'm going to do is to pick up brain waves in the rapid eye movement period of sleep and process them into digital information, and then, oh, then turn around and process that into so I can put it on a computer screen.
 
 [02:14:27] Art Bell:  
 Well, that would be excellent. Considering the dreams some people have, that would be very entertaining indeed, wouldn't it? And we will be able to do that one day. And if you think that's interesting, imagine the reverse. After managing to store the digital data on a computer, you would then, in effect, be able to download a dream to somebody, to somebody else's brain. Going to take a lot of the fun out of reality. First-time caller line, you're on the air. Hi.

@@ -170,10 +170,22 @@ Of course, yeah.
 That was it.
 
 [00:32:34] Art Bell:  
-So no, you were just suddenly there with no explanation of where that time went at all. Did you look down? Did you look down?
+So no, you were just suddenly there,
+
+[00:32:37] Whitley Strieber:  
+Yeah.
+
+[00:32:38] Art Bell:  
+with no explanation of where that time went.
+
+[00:32:40] Whitley Strieber:  
+No explanation at all, except that we knew Star-
+
+[00:32:42] Art Bell:  
+Did you look down? Did you look down at-
 
 [00:32:43] Whitley Strieber:  
-Except for that, that was the explanation. That's what we finally decided.
+We knew Starfire. That was the explanation. That's what we finally decided.
 
 [00:32:46] Art Bell:  
 Yeah. Did you look down to see how much actual time had passed?
@@ -293,7 +305,7 @@ Well, Art, I, you know, listening to that comment about grounding it more in the
 No, that's absolutely right, Whitley, and then I also believe there's an observational problem with quantum physics in the first place. In other words, when you actually watch it happen, it won't happen.
 
 [00:43:10] Whitley Strieber:  
-Well, exactly, but the thing that most one of the most interesting things about the whole idea of quantum events taking place at a large on a larger scale has been recent. It's been recently discovered. Previously, it was always believed that quantum events and things like superposition and indeterminacy and quantum entanglement only happened on a very, very, very small scale, like the things that like photons and electrons and nothing larger. Recently, it's been discovered that a fullerene, which is an actual particle, it's certainly not large, but by our standards, but in terms and compared to a photon, it's enormous. It can also be observed in superposition. This means that physical matter actually can go into superposition, and what that means in terms of our perception and our experience of the world, nobody actually knows.
+Well, exactly, but one of the most interesting things about the whole idea of quantum events taking place at a large on a larger scale has been recent. It's been recently discovered. Previously, it was always believed that quantum events and things like superposition and indeterminacy and quantum entanglement only happened on a very, very, very small scale, like the things that like photons and electrons and nothing larger. Recently, it's been discovered that a fullerene, which is an actual particle, it's certainly not large, but by our standards, but in terms and compared to a photon, it's enormous. It can also be observed in superposition. This means that physical matter actually can go into superposition, and what that means in terms of our perception and our experience of the world, nobody actually knows.
 
 [00:44:18] Art Bell:  
 Mm-hmm.
@@ -582,16 +594,25 @@ Okay, all right. Well, we did this on the air in front of millions of people, an
 I'm going to want to study that, too.
 
 [01:21:50] Art Bell:  
-Oh, you should definitely look into that.
+Oh, you should definitely look into that because it was
 
 [01:21:52] Starfire Tor:  
 I like it, thank you.
 
 [01:21:54] Art Bell:  
-Because it was as real as a heart attack.
+as real as a heart attack. So, you call it one thing, call it focusing intention or mass
 
-[01:21:55] Art Bell:  
-So, you call it one thing, call it focusing intention or mass consciousness or whatever you want to call it. But do you see it as different from reality shift manifestation?
+[01:22:00] Starfire Tor:  
+Oh.
+
+[01:22:00] Art Bell:  
+consciousness or whatever you want to call it, but
+
+[01:22:02] Starfire Tor:  
+Right.
+
+[01:22:03] Art Bell:  
+do you see it as different from reality shift manifestation?
 
 [01:22:06] Starfire Tor:  
 No, no, no. As I said, I did not discover reality shifts. They are a natural part of the human ability. What I did do was I discovered what it actually is, how it works, the mechanism. And because I discovered the mechanism, I've been able to create protocols that, if you follow my protocols, you get a reality shift. Okay. So. Here's how it works in a nutshell. I've already explained that the brain is the interface to the core matrix, and even the dreaming brain accesses the streaming data from coexisting timelines. That's mainly what dreams are. So what I've taught is that let's say you have these wildfires in California. In fact, this is exactly how we did it. This is documented. Anybody can come onto my list, or they can join my Facebook, and they can actually see. They can go back and look at the timestamps and read what I wrote and read the responses, including Whitley Strieber's, and you will see that this actually happened. Okay, and yes, this will be very familiar to you now, Art.
@@ -612,10 +633,16 @@ Okay.
 You say you go through, or you look through other timelines. Well, how do you do that?
 
 [01:24:06] Starfire Tor:  
-I teach it. I mean, you just can't do it. You know, I'm being very quick with my words, but I have.
+I teach it. I mean, you just can't do it. You know, I'm being very quick with my words, but I have-
 
 [01:24:15] Art Bell:  
-We have the luxury of time with a program like this, so I want to understand. Is this a mental process only? You sit down, close your eyes, and go through what you consider to be different timelines and find one where it rained. Is that the process, or if not, take the time to explain to me what the process is.
+Well, we have the luxury of time with a program like this, so
+
+[01:24:18] Starfire Tor:  
+Okay!
+
+[01:24:18] Art Bell:  
+I want to understand. Is this a mental process only? You sit down, close your eyes, and go through what you consider to be different timelines and find one where it rained. Is that the process, or if not, take the time to explain to me what the process is.
 
 [01:24:35] Starfire Tor:  
 Okay, using your brain and the soul, anything and everything that allows you to-you can call it psychic if you want. You can call it the interface connection. Some people who I work with need to go find what's called a vortex, some place where their own energy is amplified. Sometimes what are called haunted locations work for that as well. But what I teach is for people to use their brains primarily to reach out through the bridge work of the various frequencies of coexisting timelines until they find one, where there is rain falling in the area that we need it. If we can't find rain, there will be no manifestation of rain. So you know that's a rule for reality shift manifestation. I take people through a variety of exercises that I teach to hone their brains to be able to do this to take their brains out of the amnesia that they're in. In fact, some of the methodology is just to get people to smell new things, go to new places, think about new things, to educate new gray matter, to formulate their brains even before they go to sleep. I have them think about certain images, certain colors, certain things in their own lives, so that their brain is not trapped in only the assimilation, the dumbness, the amnesia that the core matrix wants everyone to think that it's a singular timeline, nothing unusual is going on. Go with the program and live your life. Pay no attention to the little man behind the curtain, such as in The Wizard of Oz. So, through you know, over the years, I've developed ways to help to enhance the brain to be able to detect the difference between just daydreaming and thinking to when it's actually glommed onto a coexisting timeline. In fact, scientists now have been talking about ways to amplify the brain, even to help prevent Alzheimer's and other loss of brain power simply by introducing new techniques, new games, new things for the brain to do. Well. I've been doing that for years.
@@ -913,13 +940,13 @@ They just happen. I'm very talented with reality shifts, and even I wouldn't cla
 Okay, "I don't know" is a good answer. David in Victoria, British Columbia. How are you doing, David?
 
 [02:06:40] Caller 3 (David):  
-Oh, I'm doing great. Thanks, honor, Art and Starfire. It's a dynamic duo going there. I wanted to relate a, what I thought for years was a precognitive dream. I only remembered this a few years ago, but like fifty five, it would have been 40 years, 45 years ago. I was ten, and I had a really super lucid dream about. I even saw myself walking in the PJs down a path by the house. I was taken to this like, sort of a chrome big giant pill. It was like a ship or some sort, and I was shown these screens. Eventually, got a little awareness of a being that was like a cocoon, sort of from the movie guy, like glowy guy. But this was way before the movie came out. Anyway, showed me these screens where there were these like, urban warfare, and it seemed to be like in North America, and tanks rolling through cities, and mommies screaming, clutching their babies, and stuff-just horrible stuff. And for I thought it was, well, was that precognitive? Oh no, no.
+Oh, I'm doing great. Thanks, honor, Art and Starfire. It's a dynamic duo you got going there. I wanted to relate a, what I thought for years was a precognitive dream. I only remembered this a few years ago, but like fifty five, it would have been 40 years, 45 years ago. I was ten, and I had a really super lucid dream about. I even saw myself walking in the PJs down a path by the house. I was taken to this like, sort of a chrome big giant pill. It was like a ship or some sort, and I was shown these screens. Eventually, got a little awareness of a being that was like a cocoon, sort of from the movie guy, like glowy guy. But this was way before the movie came out. Anyway, showed me these screens where there were these like, urban warfare, and it seemed to be like in North America, and tanks rolling through cities, and mommies screaming, clutching their babies, and stuff-just horrible stuff. And for I thought it was, well, was that precognitive? Oh no, oh no.
 
 [02:07:46] Starfire Tor:  
-Okay,
+Okay, well-
 
-[02:07:46] Caller 3 (David):  
-Well, I had-I know now. I don't really think it was precognitive at all. I think I was being sort of gauged or tested of what would my emotional reaction be.
+[02:07:47] Caller 3 (David):  
+But I had- I know now. I don't really think it was precognitive at all. I think I was being sort of gauged or tested of what would my emotional reaction be.
 
 [02:07:56] Starfire Tor:  
 Well, you know, any time that I hear somebody say something like that, I have a criterion. So the first thing I want to know is, what were you watching? A movie? Were you reading something? What were you personally exposed to? Could be a dream. It could be something stimulated from what you were exposed to. Then the other thing I want to ask you is, have you ever had actual precogs where you dream something and then wham it happened because that tells a lot. People don't have singular precogs.
@@ -982,7 +1009,7 @@ Good morning.
 Rare pleasure, and really happy to speak to both you and to Starfire. I was wondering if Starfire, if you had ever come across anybody who had lack of oxygen, like a you know medical condition that caused them to, you know, see precognitively, and or happen to other universes. I had an experience in 2001, in which, and I did have a precog the morning of 9/11. Right, getting ready for work at 4 o'clock in the morning. Was a very busy person, and actually, part of my question and comment was about Gordon-Michael Scallion because when I was in the hospital, I was having similar experiences to him, and then Art mentioned Gordon-Michael. The thing was, my oxygen levels had resulted from 20 plus years of chronic sleep apnea untreated.
 
 [02:14:58] Starfire Tor:  
-Yeah,
+Mm-hmm. Yeah.
 
 [02:14:59] Caller 5 (Ed):  
 And by the time I made it to hospital, I was like collapsing.
