@@ -520,7 +520,7 @@ Yeah.
 Now, and the what I've just described to you are the alternating layers that make up the 2 to 3 millimeters.
 
 [00:46:24] Unknown Speaker 1 (recording):  
-Right. Boy, that's a weird one.
+Right. Hmm. Boy, that's a weird one.
 
 [00:46:30] Linda Moulton Howe (recording):  
 Yeah,
@@ -716,7 +716,13 @@ Okay, so you guys-if anybody should be able to come up with somebody who's doing
 Yeah, that's our job to keep the DoD informed on what research is going on in materials.
 
 [00:53:04] Linda Moulton Howe:  
-So there are some slices, Art, of some of the conversations.
+So there are some slices, Art,
+
+[00:53:06] Art Bell:  
+Wow.
+
+[00:53:06] Linda Moulton Howe:  
+of some of the conversations.
 
 [00:53:08] Art Bell:  
 So, in other words, that was a collage of industry and government people who had no idea what this is.
