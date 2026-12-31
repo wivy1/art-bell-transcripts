@@ -2620,7 +2620,7 @@ Well, or it's west too.
 Yes. Well, Jitong is east facing south.
 
 [02:43:28] Art Bell:  
-But, but, but, but from China, America could be reached either from the east or the west.
+But from China, America could be reached either from the east or the west.
 
 [02:43:33] Caller 37:  
 Well, if it was west, it would be Euc.
