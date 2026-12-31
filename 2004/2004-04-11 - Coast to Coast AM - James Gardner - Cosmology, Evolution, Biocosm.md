@@ -1793,7 +1793,7 @@ I haven't actually. I'm planning to do more of that in my next book.
 Are you?
 
 [02:07:41] James Gardner:  
-Yeah, it's the next book is going to is tentatively called Dreams of a Cosmic Community.
+Yeah, it's - the next book is going to - is tentatively called Dreams of a Cosmic Community.
 
 [02:07:47] Art Bell:  
 Huh.
