@@ -2603,10 +2603,16 @@ No, that's- But we have 50 years where we had a standoff with the Russians.
 Yes, that is our one example.
 
 [02:28:23] Richard C. Hoagland:  
-Exactly,
+Exactly.
 
 [02:28:24] Art Bell:  
-But it's not an example. MAD, mutual assured destruction may not be a constant.
+And MAD-
+
+[02:28:24] Richard C. Hoagland:  
+But it's 50 years of example.
+
+[02:28:26] Art Bell:  
+MAD, mutual assured destruction may not be a constant.
 
 [02:28:28] Richard C. Hoagland:  
 Now, remember the ups and downs our relationship went through. Remember the, you know, we had

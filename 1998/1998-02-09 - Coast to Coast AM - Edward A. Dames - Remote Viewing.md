@@ -1994,7 +1994,13 @@ Just thanks, Art, for your show. You got a wonderful show. I've been listening t
 Thank you.
 
 [02:51:30] Caller 19 (Jim):  
-I know we're getting close to the top of the hour. Major Dames is the reason President Clinton will not go out here the remainder of his term. Same reason millions are going to suffer in D.C. And I'll listen off the air. Thank you.
+I know we're getting close to the top of the hour. Major Dames, is the reason President Clinton will not go out here the remainder of his term-
+
+[02:51:39] Art Bell:  
+Mm-hmm.
+
+[02:51:40] Caller 19 (Jim):  
+The same reason millions are going to suffer in D.C.? And I'll listen off the air. Thank you.
 
 [02:51:43] Art Bell:  
 All right, interesting question. I doubt you're going to get an answer.

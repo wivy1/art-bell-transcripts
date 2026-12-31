@@ -1627,7 +1627,13 @@ What can you tell us about what you know about the people in Montana, the people
 Okay. First of all, I have to applaud you because you are at least being honest and using common sense on this. Most of the people in Billings on the local talk show here in the morning are, first of all, they're shocked that you know this is great as far as local press coverage, and now it's national press coverage of such a terrible event, and everyone has this misperception of what's going on up here. Most people are absolutely opposed to what these Freemen have been doing. I mean, they've been basically terrorizing this area for about a year now.
 
 [01:48:09] Art Bell:  
-Well, this caller just laid. This caller just laid out. Yeah, we'll let them get specific. This caller just laid out sort of a success story from taking the Schweitzer class.
+Well, this caller just laid. This caller just laid out. Yeah, we'll let them get specific.
+
+[01:48:14] Caller 11 (Richard):  
+Yeah, please.
+
+[01:48:14] Art Bell:  
+This caller just laid out sort of a success story from taking the Schweitzer class.
 
 [01:48:20] Caller 11 (Richard):  
 But that's

@@ -1316,12 +1316,30 @@ Yes.
 Why, uh, why had there not been a test with regard to paternity for support of Little Grasshopper?
 
 [01:26:16] Derrel Sims:  
-First of all, she's divorced from her husband, and it's the strangest thing with many abductees. They never ever. It's almost as if these people are told not to look or not to look for evidence. That's one of the reasons it's difficult to get abductees to even come forward with evidence. And I've done this in support groups and asked people, "How many of you people ever feel like you've had a medical procedure of some kind by these entities?" Almost every hand will go up. How many of you people will go down and get an X ray for me tomorrow, or this week, or this month? And all hands will go down.
+First of all, she's divorced from her husband, and it's the strangest thing with many abductees. They never ever. It's almost as if these people are told not to look or not to look for evidence. That's one of the reasons it's difficult to get abductees to even come forward with evidence. And I've done this in support groups and asked people, "How many of you people ever feel like you've had a medical procedure of some kind by these entities?"
 
-[01:26:49] Art Bell:  
-Why do you think they won't do it?
+[01:26:42] Art Bell:  
+Mm-hmm.
+
+[01:26:42] Derrel Sims:  
+And almost every hand will go up.
+
+[01:26:44] Art Bell:  
+Mm.
+
+[01:26:44] Derrel Sims:  
+How many of you people will go down and get an X ray for me tomorrow, or this week, or this month? And all hands will go down.
+
+[01:26:50] Art Bell:  
+Why do you think that?
 
 [01:26:51] Derrel Sims:  
+They won't do it.
+
+[01:26:52] Art Bell:  
+Wh-
+
+[01:26:52] Derrel Sims:  
 Because they're instructed not to do it. These entities do not want anyone having any evidence of their existence.
 
 [01:26:59] Art Bell:  

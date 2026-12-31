@@ -1448,7 +1448,7 @@ In fact, I notified him when his private line had been tapped by CIA.
 Did he ever ask you about this?
 
 [01:37:44] Philip J. Corso:  
-No, he never did. He didn't know I was involved, and I never told him. The only one that knew really on Capitol Hill was Thurmond knew, and Senator Bridges, Senator Eastland knew. But those were only two, and McCormick knew. I forgot about McCormick. I was great friends with John McCormick, the Speaker of the House. He knew also.
+No, he never did. He didn't know I was involved, and I never told him. The only one that knew really on Capitol Hill was Thurmond knew, and Senator Bridges, Senator Eastland knew. But those were only two, and McCormack knew. I forgot about McCormack. I was great friends with John McCormack, the Speaker of the House. He knew also.
 
 [01:38:07] Art Bell:  
 He knew

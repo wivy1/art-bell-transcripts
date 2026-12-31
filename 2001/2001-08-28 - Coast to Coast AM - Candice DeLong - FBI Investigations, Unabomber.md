@@ -839,10 +839,10 @@ You're absolutely right.
 All right. You have a good night. Thank you.
 
 [00:40:59] Caller 9 (Rick):  
-You too, Art.
+You too, Art. Thanks.
 
 [00:40:59] Art Bell:  
-Thanks. Take care. They're police are a total different, just totally a different breed. They're incredible people. I worked with them as a police dispatcher solidly for a year. Speaking of the police and law enforcement, that's coming up next as we visit with the FBI, how's your memory? It used to be so carefree. Now we contemplate the fate of the whole human race. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
+Take care. They're- Police are a total different, just totally a different breed. They're incredible people. I worked with them as a police dispatcher solidly for a year. Speaking of the police and law enforcement, that's coming up next as we visit with the FBI, how's your memory? It used to be so carefree. Now we contemplate the fate of the whole human race. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:42:22] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
