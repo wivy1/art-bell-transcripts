@@ -212,6 +212,9 @@ But can you give a brief description of it so everybody understands roughly what
 [00:17:32] Lori Toye:  
 Okay. Yes. And in fact, we have a video too out which would give in detail all the literal explanations of the prophecy. But basically, what you're looking at are major earth changes on the west coast of the United States.
 
+[00:17:47] Art Bell:  
+Mm.
+
 [00:17:48] Lori Toye:  
 What you'll see is a visual representation of California shattered and broken to a series of islands.
 
@@ -1208,10 +1211,10 @@ You think it's a natural function.
 It's a natural function, and we limit it by our labels, and like I said before, I mean this is a natural thing that happens to us, I think just by nature, the fact of the lifestyles that we're leading right now do everything to shut down the natural part of us that is part of this life giving force. I think that there are many prophets out there, many prophetic people.
 
 [01:17:33] Art Bell:  
-All right, well, let us try another one of them here on our toll-free line. You're on the air with Lori Toye.
+All right, well, let us try another one of them here on our toll-free line. You're on the air with Lori Toye. Hello.
 
 [01:17:39] Caller 9:  
-Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if I was right. You sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and perish?
+Uh, I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if I was right. You sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and perish?
 
 [01:17:59] Art Bell:  
 I'd say probably more like drowning looking at the map, but we'll ask Lori about it. Thank you. Lori, Nevada is to be ground zero for a meteor strike, a giant one, isn't it?

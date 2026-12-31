@@ -2162,7 +2162,13 @@ Ah, well, in other words, he's saying that might be keeping the bulge from going
 Right, and not only that, it might be keeping -
 
 [01:59:46] Art Bell:  
-Well, no, wait a minute, wait a minute. That's a good one. Stop right there while you're ahead. What about that, James?
+Well, no, wait a minute, wait a minute. That's a good one. Stop right there while you're ahead.
+
+[01:59:48] Caller 10 (Ken):  
+Okay.
+
+[01:59:49] Art Bell:  
+What about that, James?
 
 [01:59:50] James McCanney:  
 Well, that's a good question. I don't believe the lake is very deep, but certainly-
@@ -2560,11 +2566,17 @@ But the I understand there's a lot of ants there. One of the problems they had w
 [02:20:04] Art Bell:  
 Oh.
 
-[02:20:05] Caller 18:  
-That was like a bad place to hide out.
+[02:20:05] James McCanney:  
+Uh, so-
 
-[02:20:07] Caller 18:  
-Maybe I don't want to go.
+[02:20:05] Caller 18:  
+Sounds like a bad place to hide out.
+
+[02:20:07] James McCanney:  
+Uh, possibly, yeah.
+
+[02:20:07] Art Bell:  
+Does, doesn't it? Maybe I don't want to go.
 
 [02:20:09] James McCanney:  
 Unless you like red ants, which I've had a few encounters with those guys.
@@ -2576,7 +2588,13 @@ That'd be a hell of a way to go.
 That would not be good.
 
 [02:20:16] Art Bell:  
-No, I'd rather stay on top. Rather stay on top. All right, caller. Is that it?
+No, I'd rather stay on top.
+
+[02:20:17] Caller 18:  
+They might turn into giant ants.
+
+[02:20:19] Art Bell:  
+Rather stay on top. All right, caller. Is that it?
 
 [02:20:22] Caller 18:  
 Yes.

@@ -1097,7 +1097,7 @@ Yeah, this is way out there though.
 Something waking up.
 
 [01:38:26] Edward A. Dames:  
-As you know, we've actually it's been 15 years since Richard C. Hoagland I think has published his book.
+As you know, we've actually it's been 15 years since Richard Hoagland I think has published his book.
 
 [01:38:35] Art Bell:  
 That's right.
@@ -2666,7 +2666,7 @@ And PSI TECH's address is PO Box 3762, Beverly Hills, California nine zero two o
 Nine zero two one two.
 
 [03:16:30] Edward A. Dames:  
-I'd like to wish Richard C. Hoagland a happy birthday.
+I'd like to wish Richard Hoagland a happy birthday.
 
 [03:16:34] Art Bell:  
 Oh well, he I think he's getting he's going to have a real good birthday, actually.

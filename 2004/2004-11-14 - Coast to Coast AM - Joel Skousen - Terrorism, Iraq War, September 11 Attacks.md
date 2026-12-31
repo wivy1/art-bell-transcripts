@@ -1330,10 +1330,10 @@ No, I mean I've traveled there and in the late '90s, and I have to tell you, it 
 It worked on you.
 
 [01:54:39] Caller 13 (Billy Haley):  
-Well,
+Well, it's-
 
 [01:54:39] Art Bell:  
-In other words, you wouldn't travel any longer?
+In other words, you wouldn't travel any longer to those same areas?
 
 [01:54:41] Caller 13 (Billy Haley):  
 Exactly. Well, I mean, I'm afraid simply because it's getting a little bit out of control, you know. It's I don't understand how when Americans can be so open-minded towards so many things, how they can be so close-minded towards so many things. And it's like when you have a president doesn't have a passport, you know. Since until he becomes president, he doesn't even convey himself very well. This is a world leader that you know people are supposed to be looking to, and he can't speak properly when he's in front of his own people. And

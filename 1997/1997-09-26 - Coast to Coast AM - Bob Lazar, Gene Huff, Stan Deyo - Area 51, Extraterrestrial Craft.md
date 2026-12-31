@@ -2321,10 +2321,22 @@ Well, or something along those lines. I don't think that would have been left ou
 Unless they weren't the aliens that knew that.
 
 [03:29:01] Bob Lazar:  
-Yeah. Anyway, I just no, I don't believe that was. I believe they had a little dummy there because they were sitting there looking at it like they were trying to size it up as to is this thing the right size or so on and so.
+Yeah, but-
+
+[03:29:01] Gene Huff:  
+Anyway-
+
+[03:29:02] Bob Lazar:  
+Boy, I fi- I just- No, I don't believe that was. I believe they had a little dummy there because they were sitting there looking at it like they were trying to size it up as to is this thing the right size or so on and so.
 
 [03:29:12] Gene Huff:  
-Anyway, Dr. Michael Wolf alleges that he was one of the men in the white lab coats. All right, that's where he fits in that.
+Anyway, Dr. Michael Wolf alleges that he was one of the men in the white lab coats.
+
+[03:29:17] Art Bell:  
+All right.
+
+[03:29:17] Gene Huff:  
+That's where he fits in that.
 
 [03:29:18] Art Bell:  
 All right, we're going to break here at the bottom of the hour. Only one segment to go, and we're trying to fit in as much as we can. When we come back, I want to ask Bob whether he ever actually saw one of these craft close up, lift off the ground, i.e. defy gravity. We'll be right back.

@@ -1523,7 +1523,13 @@ That we're going to have-
 But-
 
 [02:08:39] Eugene Mallove:  
-It's kind of like the free information that we have. We now have virtually free information, correct? Despite the fact that we have small charges for web access.
+It's kind of like the free information that we have. We now have virtually free information.
+
+[02:08:44] Caller 7 (Richard):  
+Correct.
+
+[02:08:44] Eugene Mallove:  
+Despite the fact that we have small charges for web access.
 
 [02:08:47] Art Bell:  
 Oh, yeah, but they're busily trying to figure out ways to tax it, and they're talking about a per-bit tax over modems.

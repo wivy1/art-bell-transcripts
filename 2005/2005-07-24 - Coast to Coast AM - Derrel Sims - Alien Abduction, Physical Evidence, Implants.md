@@ -1465,8 +1465,8 @@ Well, I was really surprised because there was one of our guys who works in the 
 [01:33:06] Art Bell:  
 This is getting pretty strange.
 
-[01:33:08] Derrel Sims:  
-That this he never knew he was in America. Never ever knew any of this. This was like something out of Mission Impossible.
+[01:33:07] Derrel Sims:  
+Didn't know that it- this- he never knew he was in America. Never ever knew any of this. This was like something out of Mission Impossible.
 
 [01:33:15] Art Bell:  
 It's getting strange, definitely.

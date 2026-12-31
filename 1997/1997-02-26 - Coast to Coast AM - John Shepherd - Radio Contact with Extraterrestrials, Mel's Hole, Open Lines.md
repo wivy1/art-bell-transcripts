@@ -2092,13 +2092,13 @@ All right, thank you.
 Take care. First-time caller line, you're on the air. Hi.
 
 [02:38:19] Caller 26 (J.J.):  
-Hi, Art. This is J.J. from Austin, Austin, Texas.
+Hi, Art. This is J.J. from Austin.
 
-[02:38:24] Art Bell:  
-Yes, sir.
+[02:38:23] Art Bell:  
+Austin, Texas.
 
-[02:38:26] Caller 26 (J.J.):  
-Two callers ago, the gentleman that finds it hard to believe that there might be something out there. People like that really amuse me.
+[02:38:24] Caller 26 (J.J.):  
+Yes, sir. Two callers ago, the gentleman that finds it hard to believe that there might be something out there. People like that really amuse me.
 
 [02:38:40] Art Bell:  
 Well, you've got to allow that it may be so.
@@ -3034,9 +3034,15 @@ Well, I...
 And calls himself...
 
 [03:17:20] Art Bell:  
-Mr. KABC. Well, I think that KABC would be very upset if he continued to call himself Mr. KFI while he was on KABC.
+Mr. KABC. Well, I think that KABC would be very upset if he continued to call himself Mr. KFI while he was on-
 
-[03:17:29] Caller 37:  
+[03:17:28] Caller 37:  
+No, I mean-
+
+[03:17:28] Art Bell:  
+KABC. Wouldn't make sense.
+
+[03:17:30] Caller 37:  
 Doesn't the man have a name?
 
 [03:17:32] Art Bell:  

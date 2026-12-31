@@ -2967,16 +2967,13 @@ What you two fellows are talking about is moral relativism. Anything goes, and t
 No, sir. Sir, I really appreciate this call, but I want to talk to some of these people that I've met in the last six years that have fidgets out there.
 
 [02:20:55] Caller 16 (Bill):  
-Oh, I'm sure you do. You don't want to talk about this, do you? You don't want to talk about Christ. You don't want to. Sir,
+Oh, I'm sure you do. You don't want to talk about this, do you? You don't want to talk about Christ. You don't want to talk about the teachings of Christ.
 
-[02:20:59] Mr. Fidget:  
-I'm washing the blood myself, sir. You're preaching to the choir.
-
-[02:21:03] Mr. Fidget:  
-Goodbye.
+[02:21:00] Mr. Fidget:  
+Sir, I'm washed in the blood myself, sir. You're preaching to the choir. Goodbye.
 
 [02:21:03] Caller 16 (Bill):  
-No, you know I'm not preaching to the choir.
+No, no, you know I'm not preaching to the choir.
 
 [02:21:05] Art Bell:  
 All right, well, but your preaching is what you're doing, and we don't do that here.
