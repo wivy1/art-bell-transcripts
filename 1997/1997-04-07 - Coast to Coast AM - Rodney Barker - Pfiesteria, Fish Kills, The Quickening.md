@@ -944,10 +944,10 @@ Yes, sir. Where in North Carolina?
 Charlotte.
 
 [01:10:35] Art Bell:  
-Charlotte.
+Charlotte. All r-
 
 [01:10:36] Caller 4:  
-I've suffered with the neurotoxin degrees bacterially for over 20 years, and it is a terrible thing to go through. I now do support group work. I found some answers that helped me after 20 years. I became housebound, city bound, and then housebound, couldn't get out of bed. I'm now living 98% normal life again, and Rodney Barker's book. We, I've been, of course, keenly aware of this because of my illness. I've been looking into all this.
+And I've suffered with the neurotoxin degrees bacterially for over 20 years, and it is a terrible thing to go through. I now do support group work. I found some answers that helped me after 20 years. I became housebound, city bound, and then housebound, couldn't get out of bed. I'm now living 98% normal life again, and Rodney Barker's book. We, I've been, of course, keenly aware of this because of my illness. I've been looking into all this.
 
 [01:11:07] Art Bell:  
 All right, but let me ask you: Have you seen a lot of publicity about it there in North Carolina?
@@ -959,7 +959,13 @@ Well, it's been like his book when it came out. There's been a two-minute snitch
 All right, sir, I appreciate the call.
 
 [01:12:09] Rodney Barker:  
-Yeah, I was in Charlotte the beginning of last week, and in Charlotte is more inland; it's not on the coast. And he's right in terms of the regional coverage. I did a couple of TV spots and a couple of radio shows there. I mean, I don't know what it takes to sort of blanket the media. I've done a number of national shows. I was on Dateline two weeks ago, as well as Good Morning America and CNN, and there is the New York Times. And I know in Raleigh this has been a big story. And-
+Yeah, Art, I was in Charlotte the beginning of last week, and in- Charlotte is more inland; it's not on the coast. And-
+
+[01:12:16] Art Bell:  
+Right.
+
+[01:12:17] Rodney Barker:  
+He's right in terms of the regional coverage. I did a couple of TV spots and a couple of radio shows there. I mean, I don't know what it takes to sort of blanket the media. I've done a number of national shows. I was on Dateline two weeks ago, as well as Good Morning America and CNN, and there is the New York Times. And I know in Raleigh this has been a big story. And-
 
 [01:12:38] Art Bell:  
 All right, if I play the bureaucrat who thinks Rodney Barker is full of it and that this is just some sort of overblown non-story that Rodney Barker is blowing up to sell books. How do you answer it?
