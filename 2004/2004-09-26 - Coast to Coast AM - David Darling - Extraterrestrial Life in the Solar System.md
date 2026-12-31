@@ -424,7 +424,19 @@ Would you turn your radio off, please?
 Yes, I can.
 
 [00:30:24] Art Bell:  
-Okay, wonderful. That's something everybody should do when they get on the air because of our delay. No, off, sir. Turned it up actually. Great. There you go. Go all the way off. So, what did he tell you?
+Okay, wonderful. That's something everybody should do when they get on the air because of our delay. No, off, sir. Turned it up actually.
+
+[00:30:36] Caller 6:  
+Great. Right on.
+
+[00:30:36] Art Bell:  
+There you go all the way off.
+
+[00:30:38] Caller 6:  
+Um-
+
+[00:30:38] Art Bell:  
+So, what did he tell you?
 
 [00:30:39] Caller 6:  
 Well, I remember as a kid, about seven years old, and we watched the movie, The Day the Earth Stood Still.
@@ -2033,7 +2045,13 @@ Yeah, and you know, I've not had a near-death experience myself. I suppose it's 
 Excuse me, did you say you did have one?
 
 [02:04:25] David Darling:  
-No, I didn't. I haven't had one, so I'm kind of having to go off other testimonies. But so many of these are told with such conviction that they're not. I can't believe they're hoaxes. I don't believe they're hallucinations. I think people are actually telling what they what has really happened.
+No, I didn't. I haven't had one.
+
+[02:04:26] Art Bell:  
+Did not.
+
+[02:04:27] David Darling:  
+So I'm kind of having to go off other testimonies. But so many of these are told with such conviction that they're not. I can't believe they're hoaxes. I don't believe they're hallucinations. I think people are actually telling what they what has really happened.
 
 [02:04:40] Art Bell:  
 I do too.

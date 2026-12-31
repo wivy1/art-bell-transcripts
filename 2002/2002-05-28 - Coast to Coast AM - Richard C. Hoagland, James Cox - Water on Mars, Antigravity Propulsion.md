@@ -2816,10 +2816,10 @@ And he might be very fearful of me, of course, being a competitor. But boy, does
 Oh, sure. And if the two of you were to get together, it could happen. Dynamite! It would happen very quickly.
 
 [02:05:56] James Cox:  
-And plus, he knows how to.
+And plus, he knows how to- He's a successful entrepreneur.
 
-[02:05:57] Art Bell:  
-He's a successful entrepreneur. Absolutely, a brilliant mind.
+[02:06:00] Art Bell:  
+Absolutely, a brilliant mind.
 
 [02:06:02] James Cox:  
 Yes.

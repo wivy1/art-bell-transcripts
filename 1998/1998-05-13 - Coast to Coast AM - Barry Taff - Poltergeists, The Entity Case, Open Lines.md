@@ -887,7 +887,13 @@ Oh.
 The man who came down was starting to come down just before Jeff heard this. Turned back and fired the camera at Jeff to see where he was going because the attic was dark. And Jeff was basically strung up by a plastic clothesline that had wrapped itself around his neck in a bowline knot, and pulled itself over the rafter on a bolt or a nail, and was hanging him.
 
 [01:19:33] Art Bell:  
-He was being hung by an entity
+He was being-
+
+[01:19:36] Barry Taff:  
+Hung, physically hung.
+
+[01:19:36] Art Bell:  
+Hung by an entity?
 
 [01:19:37] Barry Taff:  
 By a force we couldn't see.

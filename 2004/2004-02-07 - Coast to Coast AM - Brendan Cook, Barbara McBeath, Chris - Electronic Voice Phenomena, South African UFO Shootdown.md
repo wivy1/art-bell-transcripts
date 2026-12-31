@@ -308,7 +308,7 @@ And a disc. He said it was a disc, and I turned around. I said, "Who the hell's 
 Uh-huh.
 
 [00:14:37] Chris:  
-And they, the people said, nobody. Nobody. And I said, well, then I said, run, get up there and see what you can do, bring it down. Let's get it out of here, because if it's hostile towards the forces on the ground,
+And they, the people said, nobody. Nobody. And I said, well, then I turned around, get up, get up there and see what you can do, bring it down. Let's get it out of here, because if it's hostile towards the forces on the ground,
 
 [00:14:51] Art Bell:  
 Right?
@@ -485,16 +485,34 @@ Okay.
 But it's very pretty. And in the area where it fell, it's also a very restricted area because the war, during the war, this was a heavily patrolled area for soldiers to patrol by foot, and many soldiers lost their lives on these patrols against terrorism, insurrections, and stuff like that. Trying to get into the country to put bombs in the streets.
 
 [00:24:40] Art Bell:  
-Understood. All right. This, so this thing is on the ground, and it's apparently after hours you waited while the glowing and to touch it you had hurt. So I assume everybody waited until all of this faded, or what? What happened next?
+Understood.
+
+[00:24:41] Chris:  
+Um.
+
+[00:24:41] Art Bell:  
+All right. This, so this thing is on the ground, and it's apparently after hours you waited while the glowing and to touch it you said hurt. So I assume everybody waited until all of this faded, or what? What happened next?
 
 [00:24:56] Chris:  
-Well, what happened next? The falling, we couldn't touch it, and everybody complained and started getting sick and that. And then it took about there was already a truck there already, a gas truck we call it petrol, a gas truck there, the city spends military truck there already, but this thing was quite heavy. We couldn't once it cooled down and everything else. It's like it was going through a cooling process, but at the same time, one of the lieutenants turned around and said, Sir, please take a look. That hatch is open.
+Well, what happened next? The following, we couldn't touch it, and everybody complained and started getting sick and that. And then it took about there was already a truck there already, a gas truck we call it petrol, a gas truck there, a Mercedes-Benz military truck there already, but this thing was quite heavy. We couldn't once it cooled down and everything else. It's like it was going through a cooling process.
+
+[00:25:25] Art Bell:  
+Mm-hmm.
+
+[00:25:26] Chris:  
+But at the same time, one of the lieutenants turned around and said, Sir, please take a look. That hatch is open.
 
 [00:25:35] Art Bell:  
 That hatch is open.
 
 [00:25:36] Chris:  
-Yes, I put my attention to it. He says, I don't know if it. I hope there's no hostile coming out of this thing because we got you know all we got is R1s and R4s, which is Galil guns, and a few mortars, and that's it. And we've got no way of fighting this thing. You know, at the time, and that's somewhat I felt. I call the perimeter off, and I'm very nervous because we are very close to the border.
+Yes.
+
+[00:25:37] Art Bell:  
+Okay.
+
+[00:25:38] Chris:  
+I put my attention to it. He says, I don't know if it. I hope there's no hostile coming out of this thing because we got you know all we got is R1s and R4s, which is Galil guns, and a few mortars, and that's it. And we've got no way of fighting this thing. You know, at the time, and that's somewhat I felt. I call the perimeter off, and I'm very nervous because we are very close to the border.
 
 [00:26:03] Art Bell:  
 How many of you were there?
@@ -686,7 +704,7 @@ One woke up during the flight, and we one of the one of my men who was always on
 Oh my God!
 
 [00:36:26] Chris:  
-It knocked it out. I don't know if it survived. All I wanted, and then I panicked, and then all of us started panicking. You know, here is all these Dutch, you know, Dutch people on board. You know, really panicking, and then we told the pilot, "You put all the floor to the gas, get us out of here." And he said, "I will do it." And instead, we were still right on time. We were really panicking the whole from Cuxa, from Cape Verde's all the way to Washington. It was panicking, stoking, because then it's panicking that some one guy said to me, I read about- you know, because we don't get all the news like you do in Africa during that time. We had a lot of censoring and stuff going on.
+It knocked it out. I don't know if it survived. All I wanted, and then I panicked, and then all of us started panicking. You know, here is all these Dutch, you know, Dutch people on board. You know, really panicking, and then we told the pilot, "You put all the floor to the gas, get us out of here." And he said, "I will do it." And instead, we were still right on time. We were really panicking the whole from Cuxa, from Cape Verde's all the way to Washington. It was panicking, stoking, because then it sunk in that some one guy said to me, I read about- you know, because we don't get all the news like you do in Africa during that time. We had a lot of censoring and stuff going on.
 
 [00:37:09] Art Bell:  
 Yes.
