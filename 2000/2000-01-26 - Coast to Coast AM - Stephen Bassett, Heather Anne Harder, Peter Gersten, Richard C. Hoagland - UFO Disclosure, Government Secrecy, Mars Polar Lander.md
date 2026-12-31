@@ -2449,7 +2449,7 @@ I remember that fact.
 All right. And group that designed that flag is based in the Arctic. By the way, the Mars flag.
 
 [02:54:06] Art Bell:  
-You have, me? Did you said the Mars flag?
+You have- Pardon me? Did you said the Mars flag?
 
 [02:54:09] Caller 5 (Dave):  
 The title of the article was "Mars Flag Unfurled in Space," and that was that was the last shuttle mission. Remember, every
