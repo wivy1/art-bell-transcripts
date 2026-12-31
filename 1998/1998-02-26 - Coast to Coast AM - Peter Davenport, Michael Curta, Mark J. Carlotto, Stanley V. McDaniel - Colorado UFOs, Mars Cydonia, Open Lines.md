@@ -2288,7 +2288,13 @@ It's a little fast. And there's a writer who recently wrote this great novel abo
 Well, I suppose so. It also mentions here two of his frequent guests are Linda Moulton Howe and Whitley Strieber, both of whom have been known operatives of the CIA on UFO disinformation. Now, where did you get that?
 
 [02:39:25] Caller 15 (Michael Hemmingson):  
-Okay, well that information. I mean that's pretty stuff I got off the net from doing research.
+Okay, well, that information-
+
+[02:39:27] Art Bell:  
+I mean, that's pretty-
+
+[02:39:28] Caller 15 (Michael Hemmingson):  
+Stuff I got off the net from doing research.
 
 [02:39:30] Art Bell:  
 You know, I don't think the word indictment is too strong. I mean, you're not a federal jury, of course, but grand jury,
