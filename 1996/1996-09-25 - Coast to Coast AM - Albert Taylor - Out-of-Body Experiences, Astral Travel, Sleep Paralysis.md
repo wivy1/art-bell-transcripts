@@ -1701,14 +1701,29 @@ Hello, Jared.
 [02:13:16] Caller 3 (Jared):  
 Hello. I had an episode of sleep paralysis last night. As a matter of fact, and I was laying on my side, and I was totally conscious through all of this because I was watching. I was watching the clock radio digital clock next to my bed. I was timing how long this was going to last because it was the first time I was actually conscious through something like that.
 
-[02:13:37] Caller 3 (Jared):  
+[02:13:37] Albert Taylor:  
+Mm-hmm.
+
+[02:13:38] Caller 3 (Jared):  
 And my first response was to fight it, to try to move my body, to try to you know jump out of bed so it would go away. The more I tried, the harder it was, and so I finally decided to let go and to see what would happen. As soon as I you know said, okay, I'm gonna let go. As soon as I let go, I started you know I was hearing this noise, very loud noise, like somebody was spraying a water hose onto the side of a tin barn, almost.
 
 [02:14:09] Albert Taylor:  
 Right. Right. Horrific noise.
 
 [02:14:11] Caller 3 (Jared):  
-Oh, it was awful, and it kept getting louder and louder the more I you know, got sucked into it, so to speak, my, I got this really odd sensation that my body was vibrating, and I began to, you know, feel this sense of levitation.
+Oh, it was awful, and it kept getting louder and louder the more
+
+[02:14:14] Albert Taylor:  
+Right.
+
+[02:14:15] Caller 3 (Jared):  
+I, you know, got sucked into it, so to speak.
+
+[02:14:16] Albert Taylor:  
+Mm-hmm.
+
+[02:14:17] Caller 3 (Jared):  
+My- I got this really odd sensation that my body was vibrating, and I began to, you know, feel this sense of levitation.
 
 [02:14:28] Albert Taylor:  
 Mm-hmm.
@@ -1716,8 +1731,11 @@ Mm-hmm.
 [02:14:29] Caller 3 (Jared):  
 The experience got so bizarre that immediately, as soon as I felt the levitation, I began to fight it, you know, just all of a sudden I started fighting it because I had to get out of this, you know, it was so, you know, weird, is very foreign to me. I started fighting and fighting, and finally, I snapped out of it and I jumped out of bed, turned on, turned all the lights on, and started calling people. And I called a friend of mine who has petit mal epilepsy, and he was telling me that you know things like that happen to him all the time.
 
-[02:14:58] Caller 3 (Jared):  
-Huh. But my, what my question is is if you let yourself go into you know the levitation and what have you, can you get so enthralled into that? I mean, can you get so enthralled into where you don't want to go back into your body, or to where you just don't ever go back into your body?
+[02:14:58] Albert Taylor:  
+Uh-huh.
+
+[02:14:59] Caller 3 (Jared):  
+But my- what my question is is if you let yourself go into you know the levitation and what have you, can you get so enthralled into that? I mean, can you get so enthralled into where you don't want to go back into your body, or to where you just don't ever go back into your body?
 
 [02:15:17] Albert Taylor:  
 You know, no, no. See, the body has like an automatic recall kind of mechanism. If you're out for a while, for a while, you'll start feeling drawn back, like pulled back, and it's very difficult to fight. And you eventually you'll just almost literally be kind of slammed or sucked back in.
@@ -1734,8 +1752,17 @@ Yeah, my main fear was that if I kept going and going and going, because I didn'
 [02:15:56] Albert Taylor:  
 Now, one thing that I have found is that, and this is another warning that I give people, and I don't give many, just a couple, is that while out of body, if you experience a higher consciousness of who you are, all of a sudden, I mentioned that earlier, that all of a sudden I realized that that was my home, that was my natural state, and when I came back to the body, I have to tell you now how it is now. I'm permanently homesick. I always think about it because it's a wonderful feeling. So that may be something you may have to deal with. Is just the euphoria feeling, or the wonderful lightness and well-being that you feel while out of body, you almost crave it. That's about the only warning I would say. But you don't have to worry about not being able to return, or being drawn away by something beyond something supernatural that keeps you from returning. You don't have to worry about that at all.
 
+[02:16:48] Art Bell:  
+Suppose-
+
 [02:16:48] Albert Taylor:  
-As a matter of fact, the best thing to do is try to get rid of all your fears. Well, this is a very natural part of our existence, and it's a very wonderful thing.
+Matter of fact, the best thing to do is try to get rid of all your fears.
+
+[02:16:52] Caller 3 (Jared):  
+Well, I was-
+
+[02:16:52] Albert Taylor:  
+This is a very natural part of our existence, and it's a very wonderful thing.
 
 [02:16:56] Caller 3 (Jared):  
 I was absolutely afraid to go back to sleep last night, and as a matter of fact, I stayed up all morning and slept through all of my classes. But yeah, I stayed up all night. And but after listening, you know, to the show so far, it's a bit comforting, and I think I will go to sleep tonight, and I'm almost looking forward to it happening again, just so that I have the opportunity to let myself go further than I did last night.
@@ -2202,7 +2229,10 @@ All right, hi, Debbie.
 [02:46:44] Caller 7 (Debbie):  
 Hi, Al. And the last-I had one about a year ago, and I guess some people would call them recurring dreams.
 
-[02:46:54] Caller 7 (Debbie):  
+[02:46:54] Albert Taylor:  
+Mm-hmm.
+
+[02:46:55] Caller 7 (Debbie):  
 And I've always had these since I was five years old. I guess they're the same thing. Would you say they were the same thing?
 
 [02:47:01] Albert Taylor:  
@@ -2683,7 +2713,37 @@ Well, that’s kind of part of it, but I mean, how would you bring it on? I gues
 Well, in my book, chapter 14, I list about five different techniques that I’ve not only tested on myself, I’ve tested on all my students, on my family, and my mother, my son, and I have a lot of success with these techniques. Try one until you feel very comfortable with. Another thing, since we’re all up early in the morning right now, one thing that I found that works for me too is sleep deprivation. And since we’re all up now, I challenge or I suggest that those of you who are going back to sleep after the show try to lay there and relax your body one muscle at a time, like I said, and see if your body falls asleep. That's a great way to induce it.
 
 [03:16:33] Art Bell:  
-You know, I as I said earlier, I was doing that because I had real trouble, and somebody sent me a letter and said, "Try that. Just concentrate on your finger, relax it, then your arm, then your body, then your neck, then your you know go right. Yeah, start if you want to start at your toe and move upward, but one piece at a time, force it to relax.
+You know, I as I said earlier, I was doing that because I had real trouble, and somebody sent me a letter and said, "Try that. Just concentrate on your finger.
+
+[03:16:44] Albert Taylor:  
+Mm.
+
+[03:16:45] Art Bell:  
+Relax it.
+
+[03:16:46] Albert Taylor:  
+Mm-hmm.
+
+[03:16:46] Art Bell:  
+Then your arm.
+
+[03:16:47] Albert Taylor:  
+Mm-hmm.
+
+[03:16:48] Art Bell:  
+Then your body, then your neck, then your- you know, go right-
+
+[03:16:51] Albert Taylor:  
+Yeah, exactly.
+
+[03:16:51] Art Bell:  
+Start, if you want to start at your toe and move upward, but
+
+[03:16:54] Albert Taylor:  
+Mm-hmm.
+
+[03:16:55] Art Bell:  
+One piece at a time, force it to relax."
 
 [03:16:56] Albert Taylor:  
 Right.
@@ -2692,7 +2752,13 @@ Right.
 And by the- before you're ever done, you'll be asleep.
 
 [03:17:00] Albert Taylor:  
-Exactly. That's what happens. That's what happens.
+Exactly. That's what happens.
+
+[03:17:01] Art Bell:  
+Huh.
+
+[03:17:01] Albert Taylor:  
+That's what happens.
 
 [03:17:02] Art Bell:  
 All right.

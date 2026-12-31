@@ -467,7 +467,13 @@ I went to the school as long as I went to the other school. It was approximately
 Two months. And what was the school all about? I mean, what did they have you doing?
 
 [00:29:28] Dan Sherman:  
-Well, that's a hefty chapter in the book, right there. It was interacting with a computer terminal. I guess that's the best way I can describe it. I would sit at the computer terminal at a computer screen, and I had headphones on, and my instructor would interface with me through the headphones, and I never saw my instructor. Okay. He would describe to me what I was supposed to do, and then he would leave me alone for like hours at a time, sometimes days at a time, you know, until I had mastered the task that I was told to do. And it was a gradual process. First, I started with, well, let me back up. We had sine waves, or I had sine waves in front of me on the computer terminal.
+Well, that's a hefty chapter in the book, right there. It was interacting with a computer terminal. I guess that's the best way I can describe it. I would sit at the computer terminal at a computer screen, and I had headphones on, and my instructor would interface with me through the headphones, and I never saw my instructor.
+
+[00:29:54] Art Bell:  
+Okay.
+
+[00:29:56] Dan Sherman:  
+He would describe to me what I was supposed to do, and then he would leave me alone for like hours at a time, sometimes days at a time, you know, until I had mastered the task that I was told to do. And it was a gradual process. First, I started with, well, let me back up. We had sine waves, or I had sine waves in front of me on the computer terminal.
 
 [00:30:22] Art Bell:  
 Okay.
@@ -533,7 +539,13 @@ Exactly.
 Except that in this case, there were no you were not hardwired to anything, and you're telling me that once you mentally matched the audio tone, you'd begin to move the sine wave. That is a kind of a biofeedback.
 
 [00:32:14] Dan Sherman:  
-Well, it was actually a very, very momentous occasion because I could definitely sense when that happened. It was like something had fallen into place, and I call it in the book. I call it clicking. I clicked on it. It wasn't a physical clicking, but it's the closest thing I can come to describing it. No, okay, and it's in it. I must caution everybody to understand that this is not a tonal type of thing either. It's just that the tone that was going into my ears was the only way that they could begin my mental process to understand what was going on, and it was kind of like a gradual process, and it ended up with my mind clicking onto what it needed to click onto. It's a very, very difficult thing to describe.
+Well, it was actually a very, very momentous occasion because I could definitely sense when that happened. It was like something had fallen into place, and I call it in the book. I call it clicking. I clicked on it. It wasn't a physical clicking, but it's the closest thing I can come to describing it.
+
+[00:32:34] Art Bell:  
+No, okay.
+
+[00:32:35] Dan Sherman:  
+And it's in it. I must caution everybody to understand that this is not a tonal type of thing either. It's just that the tone that was going into my ears was the only way that they could begin my mental process to understand what was going on, and it was kind of like a gradual process, and it ended up with my mind clicking onto what it needed to click onto. It's a very, very difficult thing to describe.
 
 [00:33:06] Art Bell:  
 And there would be ten of these, and you would have to manipulate finally each one by clicking on it, or coming in harmony with it, or however you want to put it.
@@ -839,7 +851,13 @@ Yeah, initially my communications had to do with numbers. I was just passed a se
 Okay. Ah, so then you had no idea, really, what was being said to you?
 
 [00:55:50] Dan Sherman:  
-Well, initially, the number strings were just number strings to me. I mean, it was they didn't mean anything to me. Obviously, maybe it was some sort of code. Maybe they were just testing my ability to pass numbers. I don't know. All right. But there was a structure to the messages. I would initially get what I would call a preamble, and this was a for it began with three numbers, which was 118. That would always be there, all the time, every time that I communicated, or excuse me, that they communicated with me. I would type 118 and then a slash, and then usually a five, or almost, well, always. I can't remember never having it this way, but I would type a five-digit number after that, and I always called that the zip code. You know, he was sending me the zip code, and then a slash, and then the ideas would come, and I would type in the ideas, and they were separated. Each idea or intuition or communication would be separated by a slight pause, and I would always put a slash there. The total communication would last anywhere from 30 to 45 seconds, sometimes even shorter.
+Well, initially, the number strings were just number strings to me. I mean, it was they didn't mean anything to me. Obviously, maybe it was some sort of code. Maybe they were just testing my ability to pass numbers. I don't know.
+
+[00:56:02] Art Bell:  
+All right.
+
+[00:56:04] Dan Sherman:  
+But there was a structure to the messages. I would initially get what I would call a preamble, and this was a for it began with three numbers, which was 118. That would always be there, all the time, every time that I communicated, or excuse me, that they communicated with me. I would type 118 and then a slash, and then usually a five, or almost, well, always. I can't remember never having it this way, but I would type a five-digit number after that, and I always called that the zip code. You know, he was sending me the zip code, and then a slash, and then the ideas would come, and I would type in the ideas, and they were separated. Each idea or intuition or communication would be separated by a slight pause, and I would always put a slash there. The total communication would last anywhere from 30 to 45 seconds, sometimes even shorter.
 
 [00:57:10] Art Bell:  
 All right. Ideas expressed in numbers, or ideas expressed as you and I are expressing them now. That's.
@@ -929,7 +947,13 @@ I would receive a lat long, latitude longitude, a time, and the disturbing ones 
 What do you think they meant by that potentiality for recall?
 
 [01:04:30] Dan Sherman:  
-I just assumed that they would always send a number after it, and it appeared that the number would be anywhere between one and a hundred because of the actual numbers that I was receiving. Okay. And I just equated it to the fact that this was how what the chances of the recall of the actual abduction would be. Because it.
+I just assumed that they would always send a number after it, and it appeared that the number would be anywhere between one and a hundred because of the actual numbers that I was receiving.
+
+[01:04:41] Art Bell:  
+Okay.
+
+[01:04:42] Dan Sherman:  
+And I just equated it to the fact that this was how what the chances of the recall of the actual abduction would be. Because it.
 
 [01:04:54] Art Bell:  
 Oh, I see. You mean of the abductee recalling what? Okay, I've got you.
@@ -983,13 +1007,31 @@ E one. E seven. E seven.
 Excuse me, E six.
 
 [01:07:04] Dan Sherman:  
-E six. I was shooting for sevens.
+E six. I was shooting for sevens. I left it as an E six.
 
-[01:07:08] Art Bell:  
-I left it as an E six. Okay. That's what I meant. In other words, did your work in this area, oh, cross in any way to the other work you were doing? Did you advance at a faster rate? Did you get any special privilege?
+[01:07:07] Art Bell:  
+Okay. That's what I meant. In other words, did your work in this area, oh, cross in any way to the other work you were doing? Did you advance at a faster rate? Did you get any special privilege?
 
 [01:07:22] Dan Sherman:  
-No. No. No, not because of the of my gray, the gray project. No. I. lot of things that I was kind of in an interesting career field and interesting jobs, whereby I was treated fairly well, but not because of the gray project, but because of other lesser classified projects. The I'd kind of like to go back to the onion effect, sure, and try to get people to understand why it's very, very difficult to come out with a story like this. The gray project is hidden behind the black project. A black project is hidden behind Top Secret and code word and compartmental type of things, and then it just goes right on down the line. What you when you pass by a base when you by a base, you see you know planes or radar dishes or whatever. These are what you can readily see with your eyes. That's an unclassified mission. Whatever it is that you see, that's unclassified information, obviously, because they can't hide visual things. Right. And then you step up into confidential, and for official use only, whatever you want to call it. And then you would go to secret, and then top secret, and then black, and then gray. When you have a gray project, you have to have the black project surrounding it because that is what actually protects the gray project from being found out by government officials and anybody who is doing any type of snooping around in that particular location, the base or the unit or whatever? So there's a hierarchy of information, and if you do release any gray information, and just locations like you were talking about, are just locations. If I mention a location and the word black in the same sentence or in the same ideas, that is release of government classified information.
+No. No. No, not because of the of my gray, the gray project. No. I. lot of things that I was kind of in an interesting career field and interesting jobs, whereby I was treated fairly well, but not because of the gray project, but because of other lesser classified projects.
+
+[01:07:45] Art Bell:  
+Hmm.
+
+[01:07:47] Dan Sherman:  
+The- now I'd kind of like to go back to the onion effect
+
+[01:07:51] Art Bell:  
+Sure.
+
+[01:07:52] Dan Sherman:  
+And try to get people to understand why it's very, very difficult to come out with a story like this. The gray project is hidden behind the black project. A black project is hidden behind Top Secret and code word and compartmental type of things, and then it just goes right on down the line. What you when you pass by a base when you by a base, you see you know planes or radar dishes or whatever. These are what you can readily see with your eyes. That's an unclassified mission. Whatever it is that you see, that's unclassified information, obviously, because they can't hide visual things.
+
+[01:08:31] Art Bell:  
+Right.
+
+[01:08:33] Dan Sherman:  
+And then you step up into confidential, and for official use only, whatever you want to call it. And then you would go to secret, and then top secret, and then black, and then gray. When you have a gray project, you have to have the black project surrounding it because that is what actually protects the gray project from being found out by government officials and anybody who is doing any type of snooping around in that particular location, the base or the unit or whatever? So there's a hierarchy of information, and if you do release any gray information, and just locations like you were talking about, are just locations. If I mention a location and the word black in the same sentence or in the same ideas, that is release of government classified information.
 
 [01:09:27] Art Bell:  
 Mm-hmm. So you've got to dance very carefully.
@@ -1856,7 +1898,13 @@ Exactly, flatten the line.
 So they were training your brain to be able to assimilate something or another, some kind of tone.
 
 [02:11:54] Dan Sherman:  
-Well, first I had to hone in on that actual ability, and then once that ability was there for that particular level or plane or whatever you want to call it. We can equate it to a tone, but it had nothing to do with tones as far as communication goes. Right. Once that clicked, so to speak, and kind of zeroed in and focused, then I was to exercise or try to flatten the line even more and move the line, manipulate the line.
+Well, first I had to hone in on that actual ability, and then once that ability was there for that particular level or plane or whatever you want to call it. We can equate it to a tone, but it had nothing to do with tones as far as communication goes.
+
+[02:12:12] Art Bell:  
+Right.
+
+[02:12:14] Dan Sherman:  
+Once that clicked, so to speak, and kind of zeroed in and focused, then I was to exercise or try to flatten the line even more and move the line, manipulate the line.
 
 [02:12:29] Art Bell:  
 How good did you get?
@@ -1892,7 +1940,13 @@ Yeah. Exactly. I mean, they're having a hard enough time just finding things tha
 No, that's absolutely true. Or this, higher. Would you please ask Dan if he'd be willing to speculate about what the aliens and the government are up to? In other words, what's going on? The big picture. Any thoughts?
 
 [02:14:30] Dan Sherman:  
-Wow. You know, there's something happened to me while I was at school that I have in the book. I wrote the book, and it had to do with noise cancellation. I saw a van in one of the times that I got out of the van that would take me to the schoolhouse. I got out of the van and I saw a light shining on the left of me in front of the van, obviously I was very, very used to getting out of the van and going to the door. You know that that whole process and everything was the same all the time. Well, this light was different than what I was normally used to, so I kind of looked at it, and then I went around to the back of the van to let me out to see what was on the other side of the van. Well, actually, I stooped down first and I saw there were wheels, so and I saw there was a vehicle on the other side of the van. So I went around and I got to the back of the van and I looked around and I saw a white van, another van parked next to it. Right. And just as I got around there, the van driver honked his horn, and obviously it startled me so badly that I turn I rapidly turn around and walked towards the destination I was supposed to go towards, but in the short time that I saw that van, I saw a very distinguishable mark on it. It was a dent in the bumper. Well, later on, make a long story short, I saw that van again, but it wasn't in the schoolhouse. It was outside when I was driving, and so I followed it, and it went to a company that specializes, or that their whole mission is noise cancellation, and I thought, that's very interesting correlation. How you know? Because here I am manipulating sine waves, and you know that obviously there's there could be some sort of link there, somehow, some way. Maybe there's a black project co-located there that I wasn't involved with, that had to do with noise cancellation, or what I was doing was some sort of experiment with that, with the human mind. So there's another avenue that it could be. I don't know.
+Wow. You know, there's something happened to me while I was at school that I have in the book. I wrote the book, and it had to do with noise cancellation. I saw a van in one of the times that I got out of the van that would take me to the schoolhouse. I got out of the van and I saw a light shining on the left of me in front of the van, obviously I was very, very used to getting out of the van and going to the door. You know that that whole process and everything was the same all the time. Well, this light was different than what I was normally used to, so I kind of looked at it, and then I went around to the back of the van to let me out to see what was on the other side of the van. Well, actually, I stooped down first and I saw there were wheels, so and I saw there was a vehicle on the other side of the van. So I went around and I got to the back of the van and I looked around and I saw a white van, another van parked next to it.
+
+[02:15:36] Art Bell:  
+Right.
+
+[02:15:36] Dan Sherman:  
+And just as I got around there, the van driver honked his horn, and obviously it startled me so badly that I turn I rapidly turn around and walked towards the destination I was supposed to go towards, but in the short time that I saw that van, I saw a very distinguishable mark on it. It was a dent in the bumper. Well, later on, make a long story short, I saw that van again, but it wasn't in the schoolhouse. It was outside when I was driving, and so I followed it, and it went to a company that specializes, or that their whole mission is noise cancellation, and I thought, that's very interesting correlation. How you know? Because here I am manipulating sine waves, and you know that obviously there's there could be some sort of link there, somehow, some way. Maybe there's a black project co-located there that I wasn't involved with, that had to do with noise cancellation, or what I was doing was some sort of experiment with that, with the human mind. So there's another avenue that it could be. I don't know.
 
 [02:16:41] Art Bell:  
 All right, I have a question for you, Dan. Alrighty, I have interviewed people from a company called Pair Inc., which has a product derived from research done at Princeton, and it is a computer program that allows a person to sit down and basically it's a random number generator, and you can pull down two photographs on the computer screen, one on the left, which I would favor would be total random noise, you know, like a television with no antenna on it, right? Random noise. And on the right, you would bring down a photograph of it doesn't matter a bridge, a castle, a building, something. And these two images would begin to intermix. And your job would be to sit in front of the computer monitor and try and affect one of the pictures to predominate, to solidify, you know, the bridge or the random noise. And you would sit there and concentrate. And the computer program would score you on your ability to do that. I've got that program, and I have found, and this is the honest to God truth, folks. I'm telling you that if you walk away and just let the program run on itself, the scores will be tiny: 8, 10, 12, 14, 20 at the most. But if you sit there and concentrate and actually try to solidify one of the photographs, inevitably your scores will be 60, 70, 80, even 90 or better. And in other words, I'm telling you, it works. Now it seems to me that with your training, Dan, you would be a prime candidate to try a program like that.
@@ -2624,7 +2678,19 @@ Individual pieces out, but I have certain memories of the discussions that we ha
 All right, that's pretty general. You said, yeah, yeah. You said your impression was that they had a shorter lifespan. Can you give me a sense of what added up to that impression?
 
 [02:58:15] Dan Sherman:  
-Well, we were discussing. I think I actually one of the. I think that same discussion. I asked him about the sexes, and you know, if they have a sex, right, sexes and things like that, right, and. And they said he said yes. They have two different sexes, and then somehow we got into the conversation of, and again, this isn't a lengthy you know conversation where you're talking for four hours. I understand. This is they when we did discuss informally, the discussions probably went on for about a minute or even less sometimes.
+Well, we were discussing. I think I actually one of the. I think that same discussion. I asked him about the sexes, and you know, if they have a sex,
+
+[02:58:28] Art Bell:  
+Right.
+
+[02:58:28] Dan Sherman:  
+Sexes and things like that.
+
+[02:58:29] Art Bell:  
+Right.
+
+[02:58:30] Dan Sherman:  
+And they said he said yes. They have two different sexes, and then somehow we got into the conversation of, and again, this isn't a lengthy you know conversation where you're talking for four hours. I understand. This is they when we did discuss informally, the discussions probably went on for about a minute or even less sometimes.
 
 [02:58:53] Art Bell:  
 Sure.

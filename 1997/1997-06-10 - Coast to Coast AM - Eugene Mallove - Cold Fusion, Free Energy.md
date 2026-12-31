@@ -67,13 +67,25 @@ Right, watts of electrical power in.
 Uh-huh.
 
 [00:17:30] Eugene Mallove:  
-As a power measurement versus let's say watts or BTUs or any heat unit you want.
+As a power measurement versus let's say watts or BTUs or any
+
+[00:17:35] Art Bell:  
+Right.
+
+[00:17:35] Eugene Mallove:  
+Heat unit you want.
 
 [00:17:36] Art Bell:  
-Heat unit
+Heat unit, right.
 
 [00:17:37] Eugene Mallove:  
-Coming out. Now they were getting elevations in that over unity, in other words, more out in terms of heat units than electric units going in, and that is not an ordinary chemical reaction. You know, lighting a match, a matchbook will in effect do that too. You realize it. You just put a little bit of energy in and you trigger a reaction that produces a lot more energy out. Except in a chemical reaction like a match or a candle or a log, it's self-limited. You know, it just produces a certain amount of energy and then it goes out.
+Coming out.
+
+[00:17:38] Art Bell:  
+Uh-huh.
+
+[00:17:38] Eugene Mallove:  
+Now they were getting elevations in that over unity, in other words, more out in terms of heat units than electric units going in, and that is not an ordinary chemical reaction. You know, lighting a match, a matchbook will in effect do that too. You realize it. You just put a little bit of energy in and you trigger a reaction that produces a lot more energy out. Except in a chemical reaction like a match or a candle or a log, it's self-limited. You know, it just produces a certain amount of energy and then it goes out.
 
 [00:18:10] Art Bell:  
 Then goes out, right?
@@ -986,10 +998,10 @@ Okay. Well, let me understand something. At the orbital position of the shuttle 
 Yes,
 
 [01:37:05] Art Bell:  
-There was essentially no atmosphere present. In other words, very
+There was essentially no atmosphere present. In other words, they-
 
-[01:37:11] Eugene Mallove:  
-Very thin.
+[01:37:10] Eugene Mallove:  
+Very, very, very thin.
 
 [01:37:11] Art Bell:  
 They were in a vacuum essentially.
@@ -998,7 +1010,37 @@ They were in a vacuum essentially.
 Very very thin.
 
 [01:37:14] Art Bell:  
-Very so thin as to be hardly measurable. So to get the amount of electrical energy at the other end of that tether to blow the fuses, which they did, they blew circuit breakers and everything else as that thing literally severed itself. That energy had to come from, had come from somewhere.
+Very, so thin as
+
+[01:37:15] Eugene Mallove:  
+Mm-hmm.
+
+[01:37:15] Art Bell:  
+To be hardly measurable.
+
+[01:37:16] Eugene Mallove:  
+Mm-hmm.
+
+[01:37:17] Art Bell:  
+So to get the amount of electrical energy at the other end of that tether
+
+[01:37:21] Eugene Mallove:  
+Mm-hmm.
+
+[01:37:21] Art Bell:  
+To blow the fuses, which they did, they blew circuit breakers and everything else as that thing
+
+[01:37:26] Eugene Mallove:  
+Mm-hmm.
+
+[01:37:26] Art Bell:  
+Literally severed itself.
+
+[01:37:28] Eugene Mallove:  
+Mm-hmm.
+
+[01:37:29] Art Bell:  
+That energy had to come from, had come from somewhere.
 
 [01:37:34] Eugene Mallove:  
 Well, you see, they were relying on. My understanding is, and it's limited at this point. I would like to investigate it more. Is that it came from electric fields around the Earth? Was the intent to be tapped? Okay, the normal magnetic fields.
@@ -1097,13 +1139,16 @@ Right. There are certain. Now, you have to understand that we've had many intern
 I'm so sick of vested interests. Period. Back to the phone lines. Wildcard line, you're on the air. Good morning, with Dr. Mallove.
 
 [01:45:55] Caller 4:  
-Good morning, Mr. Bell. I started to say, Dr. Good morning.
+Good morning, Doc- Mr. Bell. I started to say, Dr. Bell.
+
+[01:45:58] Eugene Mallove:  
+Good morning.
 
 [01:45:59] Art Bell:  
 No, no, no.
 
 [01:45:59] Caller 4:  
-Well, while I was waiting, I have to tell you, waiting to come on the air, when you said, "Are you overweight?" I instantly sucked in my gut. I've been fighting the battle of the bulge. I've been meaning to send for that product instead of starving myself out the dust all the time.
+Well, while I was waiting, I have to tell you, waiting to come on the air, when you said, "Are you overweight?" I instantly sucked in my gut. I've been fighting the battle of the bulge. I've been meaning to send for that product instead of starving myself half to death all the time.
 
 [01:46:14] Art Bell:  
 Okay,
@@ -1643,16 +1688,16 @@ Right.
 All right. Wildcard line, you're on the air with Dr. Mallove. Hi,
 
 [02:29:39] Caller 10:  
-Hello, Art, Dr. Mallove. I really enjoyed the conference in Denver, and I certainly agree that Newman's presentation there was disturbing because of his experience. But a couple of the things that I picked up there that were most interesting to me was the information from Dr. John Moreland about the history of these actions back going back to Le Bon's work in 1907, 1908. Absolutely, as far as the physics and radioactivity are concerned.
+Hello, Art, Dr. Mallove. I really enjoyed the conference in Denver, and I certainly agree that Newman's presentation there was disturbing because of his experience. But a couple of the things that I picked up there that were most interesting to me was the information from Dr. John Moreland about the history of these actions back going back to Le Bon's work in 1907, 1908.
+
+[02:30:08] Eugene Mallove:  
+Absolutely. Absolutely.
+
+[02:30:09] Caller 10:  
+As far as the physics and radioactivity are concerned.
 
 [02:30:13] Eugene Mallove:  
-Right.
-
-[02:30:13] Caller 10:  
-They're apparently
-
-[02:30:14] Eugene Mallove:  
-What this caller is bringing to the fore. We keep encountering very unusual new anomalies or resurrecting old ones. Should I say it was a fellow by the name of T. Henry Moray who allegedly had a rather powerful electric generator, was witnessed by many people, and then it sort of disappeared. Many people have had these things kind of disappear, but now, with hindsight, physicists are looking into this. Good people like Morland, and they're finding that in all likelihood, these people had these things, and the particular units that we're talking about used radioactive materials, radium, to create electricity directly. My understanding is this summer at the Tesla Symposium in Colorado Springs, Brown, Doctor Brown will be there to demonstrate a 200-watt electric generator based on this radioactive material. We'll see, but clearly there's a patent position on it. There are past reports of Moray and so forth. Most fascinating.
+Right. They're apparently- What this caller is bringing to the fore. We keep encountering very unusual new anomalies or resurrecting old ones. Should I say it was a fellow by the name of T. Henry Moray who allegedly had a rather powerful electric generator, was witnessed by many people, and then it sort of disappeared. Many people have had these things kind of disappear, but now, with hindsight, physicists are looking into this. Good people like Morland, and they're finding that in all likelihood, these people had these things, and the particular units that we're talking about used radioactive materials, radium, to create electricity directly. My understanding is this summer at the Tesla Symposium in Colorado Springs, Brown, Doctor Brown will be there to demonstrate a 200-watt electric generator based on this radioactive material. We'll see, but clearly there's a patent position on it. There are past reports of Moray and so forth. Most fascinating.
 
 [02:31:20] Art Bell:  
 Thanks for bringing it up. All right, east of the Rockies. You're on the air with Dr. Mallove. Hi.
@@ -1958,13 +2003,7 @@ Oh yeah, I just had a one quick comment and a discussion point.
 Sure.
 
 [02:46:26] Caller 17:  
-First of all, I think we should do a reverse speech on JC.
-
-[02:46:30] Art Bell:  
-Either that
-
-[02:46:31] Caller 17:  
-Or have him on as a guest.
+First of all, I think we should do a reverse speech on JC. Either that or have him on as a guest.
 
 [02:46:33] Art Bell:  
 Well, I did that once, and we've got an hour of tape on JC, and I've had so many requests that maybe I'll send it off to David.
@@ -2132,19 +2171,19 @@ Well, maybe he'll be on again.
 All right, take care. Maybe they don't understand the full process or how that high-level stuff is being converted and what into what. Yes, good question. West of the Rockies, you're on the air.
 
 [02:50:17] Caller 19 (Steven):  
-Morning. Steven, Phoenix.
+Morning, Art. Steven, Phoenix.
 
 [02:50:18] Art Bell:  
-Hello, Steve. How are you doing this morning?
+Hello, Steve.
 
-[02:50:21] Caller 19 (Steven):  
-Okay.
+[02:50:19] Caller 19 (Steven):  
+How are you doing this morning?
 
 [02:50:21] Art Bell:  
-Steve. That's good.
+Okay, Steve.
 
-[02:50:22] Caller 19 (Steven):  
-Listen, I missed this reversal guy. You can tell me on the air after I hang up. What? What? I don't even know what it was about. And I want to ask you this: Being earthquake conscious, I haven't heard about from Gordon. What's cooking with him? Are you going to have him on the show again?
+[02:50:21] Caller 19 (Steven):  
+That's good. Listen, I missed this reversal guy. You can tell me on the air after I hang up. What? What? I don't even know what it was about. And I want to ask you this: Being earthquake conscious, I haven't heard about from Gordon. What's cooking with him? Are you going to have him on the show again?
 
 [02:50:39] Art Bell:  
 He's in. I'm not sure what the right word is. A sabbatical.

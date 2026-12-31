@@ -2082,7 +2082,13 @@ Well, listen. Since I've been such a longtime listener, I have had the pleasure 
 Oh yes.
 
 [02:28:49] Caller 20:  
-And I've gone to his website and actually listened to older broadcasts. And I got to tell you, he's still one of my favorite guests. However, with each broadcast lately, it seems like he reveals less and less, and it's a little bit of a disappointment. I think back to the last show, for example. I mean, and he's always he's great because he's always on your show for four or five hours. But I think back and what I learned on his last appearance, and it's like the big announcement was that he's going into teaching. It's just a little bit of a disappointment. And
+And I've gone to his website and actually listened to older broadcasts. And I got to tell you, he's still one of my favorite guests. However-
+
+[02:28:57] Art Bell:  
+Same here.
+
+[02:28:59] Caller 20:  
+With each broadcast lately, it seems like he reveals less and less, and it's a little bit of a disappointment. I think back to the last show, for example. I mean, and he's always he's great because he's always on your show for four or five hours. But I think back and what I learned on his last appearance, and it's like the big announcement was that he's going into teaching. It's just a little bit of a disappointment. And
 
 [02:29:23] Art Bell:  
 Well, there was a lot more than that in that show. Now, come on, be fair. He talked about-

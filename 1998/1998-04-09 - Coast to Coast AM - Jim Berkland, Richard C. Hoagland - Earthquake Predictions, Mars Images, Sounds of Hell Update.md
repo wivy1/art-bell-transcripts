@@ -1565,7 +1565,13 @@ Why does these water wells suddenly become inoperative in an earthquake?
 Well, it shuts off the aquifer. That happened in this very house I'm sitting. It fell in back in 1943, and it operated until 1980, and suddenly, with the Livermore earthquake that I mentioned, my cat came back with the power. The water well dried up. We couldn't. We had to quickly get the well driller to come out and buzz down a 450 foot. And I, of course, claimed as a casualty loss from the earthquake. And the IRS said, "No way." I said, "Well, this type of thing does happen associated with a lot of earthquakes. It's not that unusual." Well, maybe if some geologist would sign a statement along that line, I said, "I don't think that'll be too much trouble." And maybe it was. Yeah, it was legitimate. I did a little research paper, and the same thing happened with the Tehachapi earthquake and the 1906 quake, and so.
 
 [01:45:43] Art Bell:  
-Good for you. Good for you.
+Good for you.
+
+[01:45:44] Jim Berkland:  
+Uh-huh.
+
+[01:45:44] Art Bell:  
+Oh, good for you.
 
 [01:45:46] Jim Berkland:  
 When you're right, pursue it.

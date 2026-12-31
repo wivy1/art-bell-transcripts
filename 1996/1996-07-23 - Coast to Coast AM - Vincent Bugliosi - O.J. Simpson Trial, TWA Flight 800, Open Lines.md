@@ -550,7 +550,19 @@ Well, he has sent me four letters since 1972. Manson is very intelligent, and he
 All right, one one more here. I would like to ask, says Rick in Reno, why you consistently, you Vincent, oppose the release of Leslie Van Houten, one of the three girls I'm acquainted acquainted with. Leslie, old friend of my wife's, I also know her parents. Blah blah blah blah, blah, and apparently her father, now in his seventies, tells me he's vowed to live to see his daughter free, even if he has to make it to 120.
 
 [01:03:13] Vincent Bugliosi:  
-Well, if anyone gets out, obviously it should be Leslie for the simple reason that she was not involved in the five Tate murders. She's been convicted of two murders, but not the seven murders that the others and Manson, of course, has been convicted of nine. Leslie Van Houten may be rehabilitated. Now I don't know. You know, I forget the girl's name, the lady's name, Diane Sawyer had had a special on the girls in 1995, I think, or 1994, and they made a good impression because millions around the country saw them, and they formed the conclusion that these female defendants had been rehabilitated. Let's assume, for the sake of argument, that these girls are rehabilitated, that they'll never do it again. I'm not in any position to make any assessment of that. I haven't seen them personally since 1971. Where people are not thinking clearly here is that they're assuming that when you're rehabilitated, you're entitled to be set free, as if that's the only reason why we incarcerate people. Certainly, that's one of the reasons we put people behind bars. It's not the main reason.
+Well, if anyone gets out, obviously it should be Leslie for the simple reason that she was not involved in the five Tate murders. She's been convicted of two murders, but not the seven murders that the others and Manson, of course, has been convicted of nine. Leslie Van Houten may be rehabilitated. Now I don't know. You know, I forget the girl's name, the lady's name, Diane Sawyer.
+
+[01:03:36] Art Bell:  
+Mm-hmm.
+
+[01:03:37] Vincent Bugliosi:  
+Had had a special.
+
+[01:03:38] Art Bell:  
+Right.
+
+[01:03:39] Vincent Bugliosi:  
+On the girls in 1995, I think, or 1994, and they made a good impression because millions around the country saw them, and they formed the conclusion that these female defendants had been rehabilitated. Let's assume, for the sake of argument, that these girls are rehabilitated, that they'll never do it again. I'm not in any position to make any assessment of that. I haven't seen them personally since 1971. Where people are not thinking clearly here is that they're assuming that when you're rehabilitated, you're entitled to be set free, as if that's the only reason why we incarcerate people. Certainly, that's one of the reasons we put people behind bars. It's not the main reason.
 
 [01:04:19] Art Bell:  
 Yeah, there's punishment.
@@ -2855,10 +2867,10 @@ But it what it is if you believe in buying weapons instead of building schools.
 I didn't say I believed in buying weapons. I said I believed in a good defense.
 
 [02:58:42] Caller 30:  
-And people that buy weapons and put all their stake in building weapons, if there's no war, they will make war.
+And people that buy weapons and put all their stake in building weapons, if there's no war, they will make war. Because-
 
 [02:58:50] Art Bell:  
-Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. But don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First-time caller line, you're on the air.
+For crissakes. Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. But don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First-time caller line, you're on the air.
 
 [02:59:32] Caller 31:  
 Hello.

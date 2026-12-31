@@ -2213,7 +2213,7 @@ Yes.
 Hi.
 
 [02:03:37] Caller 5:  
-And hi, Jim. It's great to hear you. It kind of blew me away when I heard earlier that you were going to be on the show. And I would like to say, in your defense, that I know you know what you're talking about. When Art was pressing you earlier for companies to name that are in the energy conservation service and that kind of thing, if you look in the current San Diego Yellow Pages, you will find 14 companies under Energy Conservation and Energy Consulting, and Documentation.
+And hi, Jim. It's great to hear you. It kind of blew me away when I heard earlier that you were going to be on the show. And I would like to say, in your defense, that I know you know what you're talking about. When Art was pressing you earlier for companies to name that are in the energy conservation service and that kind of thing, if you look in the current San Diego Yellow Pages, you will find 14 companies under Energy Conversation- Conservation and Energy Consulting, and Documentation.
 
 [02:04:11] Art Bell:  
 All right. So you're saying all the names of the companies are there.
