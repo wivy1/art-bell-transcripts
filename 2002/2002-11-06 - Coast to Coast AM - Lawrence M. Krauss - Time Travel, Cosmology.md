@@ -1160,7 +1160,7 @@ Well, I don't know where almost definitely is, but I'd say if you ask me, I bet 
 Maybe the dinosaurs weren't just given a long enough run.
 
 [01:38:21] Lawrence M. Krauss:  
-Exactly, that's true. We don't know. It could have been that if they had been, they'd be watching I Love Lucy now. But we don't know. And so I'm willing to believe, even if intelligence, however, is very, very rare, that there's still intelligent civilizations out there. I think that's not unlikely. What, however, is extremely unlikely. In fact, so unlikely as to be virtually impossible to imagine is that those intelligent civilizations are coming here, right now, or have in the time we've been cognizant.
+Exactly, that's true. We don't know. It could have been that if they had been, they'd be watching I Love Lucy now. But we don't know. And so I'm willing to believe, even if intelligence, however, is very, very rare, that there's still intelligent civilizations out there. I think that's not unlikely. What, however, is extremely unlikely, in fact, so unlikely as to be virtually impossible to imagine, is that those intelligent civilizations are coming here, right now, or have in the time we've been cognizant.
 
 [01:38:55] Art Bell:  
 Why is that hard to imagine?
