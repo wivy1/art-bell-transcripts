@@ -3244,10 +3244,10 @@ Thank you, Art. Something else I'd like to say is I do believe his story. When y
 Sure.
 
 [03:01:41] Caller 48 (Pam):  
-But you know, and he was a young person, and I can see why he's been reluctant to come forward because of tonight. All of the, you know, what was he do? You know, what were they doing hunting in the middle night? Well, I have to tell you, I've done it.
+But you know, and he was a young person, and I can see why he's been reluctant to come forward because of tonight. All of the, you know, what was he do? You know, what were they doing hunting in the middle night? Well, I have to tell you, I've done it. You know, and from-
 
-[03:01:54] Art Bell:  
-You know, a lot of people, a lot of people have done.
+[03:01:56] Art Bell:  
+A lot of peop- a lot of people have done-
 
 [03:01:57] Caller 48 (Pam):  
 Right. You know, we're from small towns here in Oregon, where you know, from logging communities, and hey, you know, we've all poached deer, you know, to feed families, and you know, in the '70s, fur there was a lot of money in it, and I've hung out with the guys enough hunting that I can see where the adrenaline rush would definitely get you chasing something like that.

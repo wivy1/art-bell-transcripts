@@ -1775,7 +1775,7 @@ How could you possibly? You just a little while ago you said that no, there is n
 No, what I said was is that there is life, intelligent life on other places, and the place is called heaven, and this is where these guys reside.
 
 [02:44:29] Art Bell:  
-Yes, but not. But then I said, but not okay, heaven, but not on other planets. And you -
+Yes, but not. But then I said, but not okay, heaven, but not on other planets. And you- and you agree-
 
 [02:44:35] Patrick Heron:  
 Well, I don't think there are. I think we're the only show in town.

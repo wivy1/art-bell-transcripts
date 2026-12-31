@@ -555,7 +555,22 @@ Yes, sir.
 You're next door. Are you my neighbor? What can I do for you, my friend?
 
 [00:35:27] Caller 2:  
-I'm from Phoenix. I'm a real- I sense and I know what you mean because I've been saying for a long time that there's been an earthquake in Arizona because it needs it for the corruption, negligence, and as far as personal and prejudice. Well, I'm saying be very honest, very truthful, just like you are.
+I'm from Phoenix. I'm a real- I sense and I know what you mean because I've been saying for a long time that there's been an earthquake in Arizona because it needs it for the corruption,
+
+[00:35:39] Louis Turi:  
+Mm-hmm.
+
+[00:35:39] Caller 2:  
+Negligence, and as far as personal and prejudice.
+
+[00:35:44] Art Bell:  
+Well, all right.
+
+[00:35:44] Caller 2:  
+I'm saying be very honest, very truthful, just like you are.
+
+[00:35:48] Louis Turi:  
+Okay.
 
 [00:35:48] Art Bell:  
 All right, thank you. All right, what he's saying, yeah, Dr. Turi, is that Arizona is somehow corrupt, or Arizona deserves an earthquake? Is that the reason that earthquakes happen?

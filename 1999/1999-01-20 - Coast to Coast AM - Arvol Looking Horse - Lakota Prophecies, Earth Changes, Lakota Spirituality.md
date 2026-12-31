@@ -1456,7 +1456,13 @@ We generally don't allow direct quoting of the Bible here.
 Well, but it has to do with the native ceremonies.
 
 [02:09:13] Art Bell:  
-I understand. Why would why? Just out of curiosity, why would a Christian? It's a biblical scripture.
+I understand. Why would why? Just out of curiosity, why would a Christian-
+
+[02:09:22] Caller 16:  
+It's a Jew- it's from the Torah.
+
+[02:09:22] Art Bell:  
+H- biblical scripture-
 
 [02:09:24] Caller 16:  
 It's from the Hebrew.
