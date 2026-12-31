@@ -219,10 +219,10 @@ Well, I mean, there are certain things as we discussed. We have the laws of phys
 No, I understand and I sympathize with that. I but I would I'd submit that science isn't about proof. Mathematics is about proof. Science is about evidence and theories. And you know, the better the theory, the more evidence there is to support it. Take Newtonian mechanics. Newtonian mechanics is a great theory at large scales and slow speeds, but it fails, you know, at some extremes. Other theories of matter completely failed at small scales when quantum mechanics took over. So everything is really just a theory, and it evolves as a theory. So, you know, what it really is, I believe, is these are the rules that are in the quote matrix or in the system, the digital system. These are the rules that we have to deal with, and we're uncovering those as we, you know, as we develop experiments that push the boundaries of physics. So things like relativity are, you know, great enhancements to Newtonian mechanics. Quantum mechanics is the one that's blown the doors off of this stuff.
 
 [00:45:01] Art Bell:  
-Well, I appreciate your sympathy. I actually, what's the right word? I guess I envy people who have absolute faith. I talk to them every night here on the radio. Absolute faith in God, Jesus, the Lord, all of it. They just absolutely buy every bit of it, and I envy them. I don't have anything bad to say about them at all. I actually envy them because it's, you know, they live with such calm, absolute faith. I wish I could do that. I can't do that, and so I imagine that the world that you talk about, this digital construct, is absolutely possible, as possible as anything else we talk about. And I would, I just, I'd wonder: Do you really think that's what we're in, Jim? And you do, right? A digital.
+Well, I appreciate your sympathy. I actually, what's the right word? I guess I envy people who have absolute faith. I talk to them every night here on the radio. Absolute faith in God, Jesus, the Lord, all of it. They just absolutely buy every bit of it, and I envy them. I don't have anything bad to say about them at all. I actually envy them because it's, you know, they live with such calm, absolute faith. I wish I could do that. I can't do that, and so I imagine that the world that you talk about, this digital construct, is absolutely possible, as possible as anything else we talk about. And I would, I just, I'd wonder: Do you really think that's what we're in, Jim? And you do, right? A digital-
 
 [00:45:58] Jim Elvidge:  
-And I actually agree with you, Art. I mean, my background is engineering, and I took more physics classes than anything else. I probably would have headed in that direction if I thought there was more money in it than engineering. But so yeah, I have. I'm trained in the scientific method, and I was that kind of person. I'm that kind of you know left-brained person that needs to be shown things and needs to be shown proof. But over time, I realized that there's really not much proof about anything, so it really comes down to the amount of evidence, and I think there's zero evidence or very little evidence for a continuous deterministic theory of reality, and a ton of evidence for this greater theory that I'm talking about.
+Yeah. And I actually agree with you, Art. I mean, my background is engineering, and I took more physics classes than anything else. I probably would have headed in that direction if I thought there was more money in it than engineering. But so yeah, I have. I'm trained in the scientific method, and I was that kind of person. I'm that kind of you know left-brained person that needs to be shown things and needs to be shown proof. But over time, I realized that there's really not much proof about anything, so it really comes down to the amount of evidence, and I think there's zero evidence or very little evidence for a continuous deterministic theory of reality, and a ton of evidence for this greater theory that I'm talking about.
 
 [00:46:46] Art Bell:  
 All right, quick two-minute-
@@ -441,7 +441,13 @@ That's a - that to me might be kind of the smoking gun of this whole thing, and 
 Yes.
 
 [01:07:51] Jim Elvidge:  
-And there are these artifacts in the world, artifacts like books and records and the Google index and things like that. So we've gone down this path. We've created all this stuff, and then for some reason, God, the system, all that there is, the universe, whatever we want to call it, has replaced some of those artifacts with Berenstain. They replaced Berenstein with Berenstain, and so now we're all baffled because what we have in our conscious recollection-they didn't replace all the artifacts. We still have in our memories the old thing, but the other artifacts in this quote reality learning lab have been replaced. So the model explains it really well. I don't know why this would happen. It certainly, you know, it might be another, you know, it might be hey, you know, guys, here's another indication that you're not living in a deterministic materialistic reality. I don't know. Okay, it really is a fascinating thing.
+And there are these artifacts in the world, artifacts like books and records and the Google index and things like that. So we've gone down this path. We've created all this stuff, and then for some reason, God, the system, all that there is, the universe, whatever we want to call it, has replaced some of those artifacts with Berenstain. They replaced Berenstein with Berenstain, and so now we're all baffled because what we have in our conscious recollection-they didn't replace all the artifacts. We still have in our memories the old thing, but the other artifacts in this quote reality learning lab have been replaced. So the model explains it really well. I don't know why this would happen. It certainly, you know, it might be another, you know, it might be hey, you know, guys, here's another indication that you're not living in a deterministic materialistic reality. I don't know.
+
+[01:08:45] Art Bell:  
+Okay.
+
+[01:08:45] Jim Elvidge:  
+But it really is a fascinating thing.
 
 [01:08:47] Art Bell:  
 All right, so let's imagine for a second that we're sitting in front of a computer 300 years from now, and it's a computer we can't even imagine, but it can create these artificially intelligent. Sorry, Jim. Conscious entities that are in this world that this amazing computer has created, but all of a sudden the very worst happens and it blue screens. Oh, damn! We don't have it backed up. Well, what happened to those intelligent, conscious beings that were running around in that packet tossing world? They're suddenly gone, and there's no backup. And so a body might say, "Well, yeah, but they're not really gone because, well, you know, energy is never really eradicated; it's still somewhere."
@@ -1167,10 +1173,10 @@ But they don't have to be like giant objects. They could be very small.
 We have telescopes that would seem to indicate they're large, but go ahead.
 
 [02:01:22] Jim Elvidge:  
-There are many black holes.
+There are mini black holes.
 
 [02:01:24] Art Bell:  
-There are.
+There are?
 
 [02:01:25] Jim Elvidge:  
 Yes.

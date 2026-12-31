@@ -114,7 +114,7 @@ We are. I'm going to share some information that I received through my father. R
 All right.
 
 [00:18:23] Caller 3 (Rob):  
-But he worked for an aerospace company and is now retired. But did actually talk quite a bit about some of the secret things that are going on.
+But he worked for an aerospace company and is now retired. But did actually talk quite a bit about some of the secret things that are going on. And -
 
 [00:18:35] Art Bell:  
 Okay, like what?
@@ -192,10 +192,10 @@ Yes, sir.
 And we're talking about global warming, and I noticed I was on Robert Hoagland's website at
 
 [00:26:01] Art Bell:  
-Richard C. Hoagland.
+Richard Hoagland's.
 
 [00:26:02] Caller 4 (Thomas):  
-Richard, okay, sorry. I think it's a enterprise something or other.
+Richard, okay, sorry. I think it's Enterprise something or other. It should be -
 
 [00:26:06] Art Bell:  
 Dot com. `enterprisemission.com`. Yes.
@@ -1027,7 +1027,19 @@ Well, that's true.
 I think we're less violent, but the technology is better, so we know so much more now. And a few bad people can do much more damage for the same reasons. How much damage could you do with a spear or a bow and arrow? And now you can do so much more. So I think we're evolving. I see so many good people and compassionate people. There are others, of course, but I think the technology throws us a curveball there, so it appears much worse than it is, because we know so much more now.
 
 [01:36:51] Art Bell:  
-I guess that's an acceptable explanation. Just that the media tells us, they do tell us a majority of bad stuff. I was noting that earlier. I mean, that's just the nature, I guess, of the media. I don't know if it's all the news fit to print. Some good news could be fit to print.
+I guess that's an acceptable explanation. Just that the media tells us, they do tell us a majority of bad stuff. I was noting that earlier. I mean -
+
+[01:37:01] Brian L. Weiss:  
+I know.
+
+[01:37:02] Art Bell:  
+That's just the nature, I guess, of -
+
+[01:37:03] Brian L. Weiss:  
+Yeah.
+
+[01:37:03] Art Bell:  
+Of the media. I don't know if it's all the news fit to print. Some good news could be fit to print, but -
 
 [01:37:08] Brian L. Weiss:  
 Would it be helpful if your what you talk about or what's up on your website got into the newspapers? Because that's really the interesting news, and in the larger perspective, in the bigger picture, this may be the more important news.

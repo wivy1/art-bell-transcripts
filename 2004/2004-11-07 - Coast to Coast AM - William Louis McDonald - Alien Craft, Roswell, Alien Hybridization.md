@@ -1174,7 +1174,13 @@ A life network, a life net that asserts itself omnidirectionally throughout the 
 Right.
 
 [01:39:44] William Louis McDonald:  
-And it will not be possible to launch a test bed into hyperspace. And even if we did, there would be no way in hell to navigate it. I believe that remote viewing is the first step that our species is taking toward being able to navigate hyperspace. And I believe that the first guy to come up with this idea was Frank Herbert, who wrote Dune back in the late '60s and had it published around 1972 in Analog Magazine.
+And it will not be possible to launch a test bed into hyperspace. And even if we did, there would be no way in hell to navigate it. I believe that remote viewing is the first step that our species is taking toward being able to navigate-
+
+[01:40:04] Art Bell:  
+Mm-hmm.
+
+[01:40:04] William Louis McDonald:  
+Hyperspace. And I believe that the first guy to come up with this idea was Frank Herbert, who wrote Dune back in the late '60s and had it published around 1972 in Analog Magazine.
 
 [01:40:18] Art Bell:  
 Well, you used a lot of interesting words to describe the process of death, for example, and what happens. But it still, to me, when it breaks down, sounds kind of like call it the collective, if you will, or hive mind, if you will.

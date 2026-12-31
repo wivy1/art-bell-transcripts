@@ -99,10 +99,28 @@ Yeah, a lot of them are Venus. A lot of them are aircraft.
 Yeah, no doubt, no doubt. I mean, a lot of them I think are explainable, but I mean, I've gone through a lot of the reports, and some of them I think are quite interesting. But of recent spectacular sightings, you know, if you ask me this question a year or two from now, I probably have a great answer because I'm working on the third volume of UFOs and the National Security State, which covers the recent years. But I can I'll tell you offhand. I mean, two of the big ones, famous ones, and I think are important is the 2008 Stephenville, Texas sighting, which was seen by many people, and the object that a lot of very qualified witnesses described was enormous, absolutely enormous. A few of them got a very close view of it, and that object was being pursued by F-16 jet interceptors, and we've got a lot of good data on that sighting.
 
 [00:20:48] Art Bell:  
-Any video? Any video?
+Any video?
+
+[00:20:48] Richard Dolan:  
+I think that's a good one. Hmm?
+
+[00:20:50] Art Bell:  
+Any video?
 
 [00:20:52] Richard Dolan:  
-No, unfortunately. What we do have is radar data, however, which was acquired by MUFON from the FAA, and so we do know that there was an object tracked by FAA, an unknown, and we do have trackings of the F-16s who were seemingly in pursuit of it. So there's there is some data. You've got that, and you've got some witness testimony that I think is actually quite compelling. And then the other one that I think, and I personally did some investigation into this, and it's a well-known case from 2002 near Washington D.C. This is another case in which F-16 jet interceptors were chasing multiple unidentified objects that seemingly had the ability totally to outperform them. I spoke to two witnesses directly. This did get reported in the Washington Post and got repeated elsewhere. The one of the Air Force Individuals who was interviewed for that story, unnamed, but said we had it on radar and it just disappeared off the radar.
+No.
+
+[00:20:53] Art Bell:  
+No?
+
+[00:20:53] Richard Dolan:  
+Unfortunately. What we do have is radar data, however, which was
+
+[00:20:56] Art Bell:  
+Okay.
+
+[00:20:56] Richard Dolan:  
+Acquired by MUFON from the FAA, and so we do know that there was an object tracked by FAA, an unknown, and we do have trackings of the F-16s who were seemingly in pursuit of it. So there's there is some data. You've got that, and you've got some witness testimony that I think is actually quite compelling. And then the other one that I think, and I personally did some investigation into this, and it's a well-known case from 2002 near Washington D.C. This is another case in which F-16 jet interceptors were chasing multiple unidentified objects that seemingly had the ability totally to outperform them. I spoke to two witnesses directly. This did get reported in the Washington Post and got repeated elsewhere. The one of the Air Force Individuals who was interviewed for that story, unnamed, but said we had it on radar and it just disappeared off the radar.
 
 [00:21:53] Richard Dolan:  
 Yeah, yeah.
@@ -171,7 +189,7 @@ I'm sure I would have come across it. I don't know. I don't really know what to 
 Well, I recently saw an earthquake movie. That then the CGI was so good in it that as they showed California being destroyed, you couldn't tell it from the real thing for the most part. I mean, it was that good. So, you know, we're sort of doomed in the photographic area, I guess.
 
 [00:25:09] Richard Dolan:  
-Well, it's tricky. The only thing that I would suggest is that we're I you know I feel like we're developing new means of electronic detection all the time, not simply old-fashioned photographs, but infrared and heat sensor type means of detection and other things, and so I think there's a lot of different data that increasingly is coming our way, and I don't, I mean, presumably everything can be faked, but you know, it's possible that there are new means of detection coming along all the time, or that we're that we use that.
+Well, it's tricky. The only thing that I would suggest is that we're I you know I feel like we're developing new means of electronic detection all the time, not simply old-fashioned photographs, but infrared and heat sensor type means of detection and other things, and so I think there's a lot of different data that increasingly is coming our way, and I don't, I mean, presumably everything can be faked, but you know, it's possible that there are new means of detection coming along all the time, or that we're- that we use that may be easier to work with.
 
 [00:25:47] Art Bell:  
 Well, when radar tracks something doing 25 or 30 thousand miles an hour through our atmosphere, and there have been those detections, that's incredibly fast. Nothing even close to what we can do, unless it's a rocket. I mean, these things are traversing the atmosphere and making turns to, you know, turn us into jelly, that sort of thing. We do have that, and it seems real. And then, of course, we have the military, as you pointed out earlier, chasing these things as well. As well, they should.
@@ -308,7 +326,13 @@ Well, I was waiting for people to latch on to Ron Paul, which in fact they did, 
 Right. I loved him too. I interviewed him. He's a very nice guy. Ah, all right. So, where to go now? Somebody asks on the computer for you to please address the whole controversy around the Roswell slides.
 
 [00:48:06] Richard Dolan:  
-You're going to be kidding me. No, sure. Well, that was a big thing a few months ago, and some people, I guess, are still interested in that. So what happened was, and I played a peripheral role in this, peripheral at best, but I was involved for the great unveiling, as it were, of them in Mexico City a couple of months ago. So for several years, researchers Donald Schmitt and Tom Carey, who wrote a very excellent book on Roswell called Witness to Roswell, and I highly recommend it, came across what they thought was evidence. It was presented to them of two old Kodachrome slides that belonged to a deceased individual, actually a deceased couple, from the 1940s, that appeared to them to depict an alien body on the glass.
+Oh, you gotta be kidding me.
+
+[00:48:07] Art Bell:  
+No. I would-
+
+[00:48:08] Richard Dolan:  
+Sure. Well, I- that was a big thing a few months ago, and some people, I guess, are still interested in that. So what happened was, and I played a peripheral role in this, peripheral at best, but I was involved for the great unveiling, as it were, of them in Mexico City a couple of months ago. So for several years, researchers Donald Schmitt and Tom Carey, who wrote a very excellent book on Roswell called Witness to Roswell, and I highly recommend it, came across what they thought was evidence. It was presented to them of two old Kodachrome slides that belonged to a deceased individual, actually a deceased couple, from the 1940s, that appeared to them to depict an alien body on the glass.
 
 [00:49:01] Art Bell:  
 Right.
@@ -397,7 +421,13 @@ Oliver North.
 You have the cocaine connection in the 1970s and '80s, which we now. I mean, that's absolutely. They did a movie, Kill the Messenger, about Gary Webb, all about that. This is. I mean, no one is acknowledging it, but that doesn't make it any less true. So yeah, narco trafficking is a big part of the black budget money. I think that circulates, and then you know, laundering that creates its own, you know. There's all kinds. The laundered money goes into other types of business ventures, I guess I should say, and it gets leveraged into other things. So it's a huge financial win.
 
 [00:58:44] Art Bell:  
-So that implies the U.S. That I'm sorry, it implies the U.S. makes deals, which essentially say, "Look, you've got a lot of money, more money than anybody will ever need. We need money for one of our black budget projects, whatever it may be. You get the money to us. We offer you some level of protection." I mean, that that is the kind of deal that has to get made, right?
+So that implies the U.S.-
+
+[00:58:44] Richard Dolan:  
+These- I'm sorry.
+
+[00:58:45] Art Bell:  
+That- I'm sorry, it implies the U.S. makes deals, which essentially say, "Look, you've got a lot of money, more money than anybody will ever need. We need money for one of our black budget projects, whatever it may be. You get the money to us. We offer you some level of protection." I mean, that that is the kind of deal that has to get made, right?
 
 [00:59:13] Richard Dolan:  
 Yeah, I think that's basically about right. I mean, it's a mafia type of a world. I mean, unfortunately, when people watch news groups like CNN, they get the kindergarten version of reality, basically the propaganda version in which we have elected officials who sort of work for us and work for freedom. I mean, none of that is true. I mean, not one aspect of that is true. What is true is that you have the United States acting as the police force for an international financial empire. That's what it does. And because the reality is so upside down from the official CNN version of things, I mean, the CNN must is necessary to exist because, I mean, my God, if they were to actually tell the truth on what they're doing, there'd be a revolution the next day, they'd be dusting off the guillotines, so you have to have absolute lies. I mean, that permeates our world.
@@ -525,7 +555,19 @@ Can you even imagine if you were given that talk, that briefing? What could be b
 I can imagine. I have a couple of these stories, actually, not simply of presidents, but of undersecretaries and other individuals who talked, and the stories became known to me. But what would be said is, well, you know, another one came to Ben Rich, by the way, who was the head of Lockheed Skunk Works, from Kelly Johnson, supposedly. This was told to Rich as a third hand, but Kelly Johnson said the same thing to Rich, which was like, you know, the truth on this is awful, horrible, terrifying. The public can never know. It's that bad. So what could it be? Well, one thing could be that you know there are beings here that would probably terrify the hell out of most of us. You know, you mentioned Whitley Strieber a couple of times. I know Whitley fairly well too. And one of the most salient things that Whitley said about these other beings, in my opinion, anyway, was just how not up to speed we are in dealing with them. You know, he said like when you're dealing mind to mind with these beings, it's almost like your soul is stripped naked, like you're just not able to connect. I mean, you're like a cowering dog in you know in front of a frightening human being. So his opinion is that we just don't have the capacity to deal with these other beings. And what if that's true? How could we, as a species, as a civilization, relate to them when they, when their very presence, kind of disrupts our field, as it were, or disrupts our mind?
 
 [01:19:48] Art Bell:  
-I actually had. Yeah, I actually had Whitley break into tears during an interview. And you know, the poor guy has really, really taken a lot of ribbing because he has told. He did particularly so, Richard, on my show. He came up with a brutal truth, and it really was brutal and somewhat embarrassing for him. And he's taken, frankly, a lot of undeserved heat for that. I have so much respect for Whitley. We have been very close friends, and the way he played it, the truth he told, caused me to I get very angry with the people who do that to him.
+I actually had-
+
+[01:19:48] Richard Dolan:  
+Maybe there's really no way we can deal with it.
+
+[01:19:50] Art Bell:  
+Yeah, I actually had Whitley break into tears during an interview. And you know,
+
+[01:19:54] Richard Dolan:  
+Oh, wow.
+
+[01:19:54] Art Bell:  
+The poor guy has really, really taken a lot of ribbing because he has told. He did particularly so, Richard, on my show. He came up with a brutal truth, and it really was brutal and somewhat embarrassing for him. And he's taken, frankly, a lot of undeserved heat for that. I have so much respect for Whitley. We have been very close friends, and the way he played it, the truth he told, caused me to I get very angry with the people who do that to him.
 
 [01:20:27] Richard Dolan:  
 They should read his work because he's one of the most thoughtful people out there. I mean, aside from anything else he has to say, he's actually one of the deep thinkers in this field that we really need.
@@ -806,7 +848,7 @@ I believe he's part owner of the Knicks, right?
 Oh gosh, yeah. I wish that would be nice. There's a Charles Dolan who owns, I think it's Cablevision or something like that on Long Island. No, in fact, my Dolan family, I can tell you, my father, whose name is also Richard, Richard T. Dolan, is the only one in his family with that name. It's everyone else that he's related to has a different last name. And my dad grew up not even knowing his father. It was.
 
 [01:50:17] Caller 1 (Scotty):  
-Hey, you were talking about ufology, right?
+Hey, hey, you were talking about ufology, right?
 
 [01:50:19] Art Bell:  
 Yes.
@@ -848,7 +890,7 @@ No way.
 Yes, way.
 
 [01:51:52] Caller 2 (Kurt):  
-Oh my goodness. Oh my goodness. Oh.
+Oh my goodness. Oh my goodness. Oh, shoot. Oh.
 
 [01:51:59] Art Bell:  
 Okay, go ahead.

@@ -93,10 +93,10 @@ Up there at an 8, huh?
 Yeah. If he had just a little bit more evidence, it would probably be a 10.
 
 [00:18:22] Art Bell:  
-Yeah, evidence, of course, is very, very difficult. Do you have any idea, or even a best guess? I'll settle for a best guess, Butch, about why aliens would abduct and even mutilate a human being, or a cow for that matter. In other words, what are the things going on?
+Yeah, evidence, of course, is very, very difficult. Do you have any idea, or even a best guess? I'll settle for a best guess, Butch, about why aliens would abduct and even mutilate a human being, or a cow for that matter. In other words, what do you think's going on? Why?
 
 [00:18:41] Butch Witkowski:  
-Why? There have been so many. I've found so many different reasons that that was taking place from the, of course, the government side of it, where people are saying, well, the government is doing that because they made this deal with the aliens back in the '50s to abduct people just for experimentation or examination, and then they would return them, and then you get the cows are used for some mixture of their blood and organs to make some type of a food supply that they rub on themselves, which is saturated in their skin because they do not eat like we do. You know, there's just one after the other, which nobody can ever say anything that you know this stuff has taken place, or you know we know of the abduction scenario. You know we know there's a capture, we know there's an examination, we know there's a conference where the abductors speak to the abductees, we know there's a tour of the ship, lost time, the return, and it's all the same. It never changes in that respect.
+Well, there've been so many. I've found so many different reasons that that was taking place from the, of course, the government side of it, where people are saying, well, the government is doing that because they made this deal with the aliens back in the '50s to abduct people just for experimentation or examination, and then they would return them, and then you get the cows are used for some mixture of their blood and organs to make some type of a food supply that they rub on themselves, which is saturated in their skin because they do not eat like we do. You know, there's just one after the other, which nobody can ever say anything that you know this stuff has taken place, or you know we know of the abduction scenario. You know we know there's a capture, we know there's an examination, we know there's a conference where the abductors speak to the abductees, we know there's a tour of the ship, lost time, the return, and it's all the same. It never changes in that respect.
 
 [00:19:49] Art Bell:  
 Well, that's almost evidence of a sort all by itself. The fact that it never changes. All right, Todd, Todd, Butch, hold tight. We're at a break point, and we're going to come back and get a whole lot deeper into this. And anybody who knows anything about the mutilation of human beings by others from elsewhere, we'll be talking to you too. Other side of the world, actually, from the majority of you. Good morning. I am Art Bell, and it is a night off for George. We're looking into human abduction and mutilation, and we'll get back to that in a moment. Coming up tomorrow night, continuing the Coast Weekend, is Ian Punnett, here now to tell us what's up for Saturday. Hi, Ian.
@@ -358,13 +358,13 @@ Yeah, they were all over it, but they never touched the other carcass, which was
 There's got to be a reason they could uncover, Butch, for that. There's got to be all I can think of is you know animals operate on sense of smell very strongly. I don't know what other senses they might have that we don't know about, but I know the sense of smell is a very strong one, and maybe there is some scent, and maybe they'll look into that that causes the animals to not be interested.
 
 [00:46:25] Butch Witkowski:  
-One of the and again, it's the New Mexico State Police, I believe, that's doing some work on that. Where they've sent stuff to private labs, and the organs like the heart and the liver are like mush. They're like peanut butter. And to do something like that to an animal, it would take a huge burst of radioactivity, a radiation burst of some sort, to turn that to turn those organs to that. And another thing they found: the blood, that little bit that they find inside the bodies, doesn't clot for several days. Now, I have pups, and you know my pups get into trouble too, and they'll nick or cut themselves, and they're you know it's the blood stops within a matter of minutes, just like a human. But this blood doesn't it doesn't clot. It doesn't. It doesn't do anything for several days, and then it will start to coagulate and it will clot. They took the body, took photographs, of course, of everything, and the body was in good condition. Now you got to take into account of the heat in that area of the world, just like where you're at, just like Southeast Asia. The heat there is unbearable. So this victim was killed within 48 to 72 hours prior to discovery. Yet there were no signs of putrefaction, no signs of any wounds on the body made by any predator animals, no bullet holes. The body gave off no odor, and the body showed no signs of rigor mortis or livor mortis.
+One of the and again, it's the New Mexico State Police, I believe, that's doing some work on that. Where they've sent stuff to private labs, and the organs like the heart and the liver are like mush. They're like peanut butter. And to do something like that to an animal, it would take a huge burst of radioactivity, a radiation burst of some sort, to turn that to turn those organs to that. And another thing they found: the blood, that little bit that they find inside the bodies, doesn't clot for several days. Now, I have pups, and you know my pups get into trouble too, and they'll nick or cut themselves, and they're you know it's the blood stops within a matter of minutes, just like a human. But this blood doesn't it doesn't clot. It doesn't. It doesn't do anything for several days, and then it will start to coagulate and it will clot. They took the body, took photographs, of course, of everything, and the body was in good condition. Now you got to take into account of the heat in that area of the world, just like where you're at, just like Southeast Asia. The heat there is unbearable. So this victim was killed within 48 to 72 hours prior to discovery. Yet there were no signs of putrefaction, no signs of any wounds on the body made by any predator animals, no bullet holes. The body gave off no odor, and the body showed no signs of rigor mortis or livor mortis. That's very strange.
 
 [00:47:59] Art Bell:  
-That's very incredible. Yeah, very strange. High strangeness, indeed.
+That's incredible. Yeah, very strange. High strangeness, indeed.
 
 [00:48:03] Butch Witkowski:  
-You hit a rabbit on the road and come back a day later in a good heat. That rabbit's almost the size of your car.
+I mean, you hit a rabbit on the road and come back a day later in a good heat. That rabbit's almost the size of your car.
 
 [00:48:08] Art Bell:  
 That's right.
@@ -784,7 +784,19 @@ And that's another good point. Just like the guy from Africa.
 Yeah, we know what's in a frog, but for our students, we do it again and again and again and again. So who's to know about their motivation?
 
 [01:38:52] Butch Witkowski:  
-Right, and one of the things that was strange, though, about the case in Brazil, which everybody that looked at the reports found the same thing. Where the guy was found, of course, all the sexual organs and the anus had been cored out and removed and all that. Now, they had to take his pants off to do that, right? They couldn't do it through his underwear. But when they find the body, the underwear is intact. It is pulled back up. Now,
+Right, and one of the things that was strange, though, about the case in Brazil, which everybody that looked at the reports found the same thing. Where the guy was found, of course, all the sexual organs and the anus had been cored out and removed and all that. Now, they had to take his pants off to do that, right?
+
+[01:39:13] Art Bell:  
+Mm. Mm-hmm.
+
+[01:39:14] Butch Witkowski:  
+They couldn't do it through his underwear.
+
+[01:39:16] Art Bell:  
+Right.
+
+[01:39:16] Butch Witkowski:  
+But when they find the body, the underwear is intact. It is pulled back up. Now,
 
 [01:39:23] Art Bell:  
 In the case of a serial killer, that usually indicates some sort of remorse or something,

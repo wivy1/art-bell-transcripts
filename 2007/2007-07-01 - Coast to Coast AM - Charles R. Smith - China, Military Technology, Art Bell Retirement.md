@@ -14,7 +14,13 @@ A top U.S. commander in South Korea on Monday criticized last week's missile tes
 Oh God! BBC News reports that a study in Denmark reveals that antioxidant vitamins like A, E, and C may actually increase the risk of early death. Beta carotene produced an approximate 7% increased risk of health death, rather health death. Unbelievable! Vitamin E, a 4% increase. Vitamin A, a 16% increase. Considering that 10 to 20% of the adult population in Europe and North America may consume the supplements, the public health consequences may be pretty big. Now, one day something is good for you, and the next day it kills you. What I love about science: one day everything is just spiffy, and whatever it is is great for you. Drink it, eat it, or avoid it. Live longer. But then the next day, whatever it was, is going to kill you. The government has announced it will publish guidance for schools on how creationism and intelligent design relate to science teaching, and has reiterated that it sees no place for either one on the science curriculum. It has also defined intelligent design, the idea that life is simply too complex to have arisen without the guiding hand of greater intelligence, as a religion, along with creationism. Now, why? What's the matter with intelligent design? I would say a good portion of this audience probably, at least, considers the possibility. Don't you that we were intelligently designed by God, or by extraterrestrials, somebody may have come down. There may have been a sphere, as in the movie. Who knows? But why do they want to rule out the possibility of intelligent design by somebody? A commercial airline pilot has reported seeing two unidentified objects near the sky in Guernsey. A bright yellow, flat disc shape, estimated to be twice the size of a Boeing 737, spotted on Monday, twelve to fifteen miles northeast of the island. Captain Ray Bowyer was flying a plane from Southampton to Alderney when he saw the objects through binoculars, Mr. Bowyer said, he was pretty shaken up by the sighting. This is not something you see every day of the week. It was pretty scary, said he. At first, he thought it was the sun simply reflecting off greenhouses in Guernsey. He said the objects were bright like the sun, but did not hurt his eyes when he looked at them. The stationary objects were also observed by other aircraft and other passengers on the plane. So there you have it. Yet another big UFO sighting. I still want you to go look at the witch. That really does look like a witch. Unless kind of like the scientists they interview. This is in Spanish, mind you, on Spanish TV, so you'll just. But there's subtitles, and they interview a scientist who puts on a silly little hat, makes fun of the whole thing. But I don't think you can watch that video and make fun of it. Whatever it is, it doesn't belong flying in those skies. All right, listen, we're going to go to unscreened open line calls in just very few moments here. Let me give you the numbers. If you're west of the Rockies, 800-618-8255. Anywhere east of the Rockies, 800-825-5033. That's 800-825-5033. If you're actually on the Rockies, I have no idea what you do. First-time callers, area code 818-501-4721. That's 818-501-4721. Wildcard line, we've got a lot of those. Area code 818-501-4109. Once again, area code 818-501-4109. The international line. Simply call your operator if you're outside the U.S. Your international operator and tell her you want to call a toll-free international number. It is toll-free. 800-893-0903. That's 800-893-0903. Just a word, quick word about last night's program. I thought it was spectacular, and I thought I made it clear last night. But if I didn't, let me make it clear now, and you can go back and clear it up by listening. I said it was breaking news, and it certainly was. And what I said was, it was breaking around the world, and that is to say, we got an article from Australia. Within the hour, we received two more articles from Great Britain, and by the time I'd gone off the air last night, it was beginning to hit the press here in the U.S. And my guess is that if you watch very carefully and listen very carefully to the U.S. media over the next week. You're going to hear that story breaking all over the place. That's strangely the way the media in this country works. Even after an event, months after an event, boom, boom, boom. It's like somebody threw a switch. We'll be right back. And here's a little bit of perhaps good news. You all heard, I'm sure, that the autism numbers in human beings had alarmingly risen. Indeed, it has. Something like 101 in every 171 children now. Well, this is not a cure, but it's on the way. Symptoms of mental retardation and autism have been reversed for the first time in a laboratory in mice, U.S. scientists created mice that showed symptoms of fragile X syndrome, the leading cause of mental retardation and autism in humans. Then they reversed symptoms of the condition by inhibiting the action of an enzyme, enzyme rather, in the brain. The study by MIT appears in Proceedings of the National Academy of Sciences. This implies that future treatment may still be effective even after symptoms are already pronounced. Fragile X syndrome is linked to a mutation in a gene carried on the X chromosome called the FMR1. It can cause symptoms ranging from mild learning disabilities to severe autism, the researchers, based at MIT's Institute for Learning and Memory, targeted an enzyme called PAK, P-A-K, which affects the number, size, and shape of connection between brain cells. They found that by inhibiting the enzyme, stopped mice with fragile X syndrome behaving in erratic ways. Prior to treatment, they showed signs of hyperactivity, not having purpose, repetitive movements. Abnormalities were corrected. Further analysis, rather, showed that not only were structural abnormalities in connection between brain cells righted, but proper electronic communication was restored between the cells, so maybe there is hope. We'll be right back. Top of the coming hour, Charles R. Smith, who has written a book called Deception, and it's going to be about the state of the world right now and what we face, and the whole world is facing, as you know, as they're experiencing in England right now. I suspect we're eventually going to have that kind of terrorism here. So we'll talk about that. First-time caller line, you're on the air. Hi.
 
 [00:23:01] Caller 1:  
-Oh, hey, Art. Hey. We're really sorry to hear you going.
+Oh, hey, Art.
+
+[00:23:02] Art Bell:  
+Hey.
+
+[00:23:02] Caller 1:  
+Well, we're really sorry to hear you going.
 
 [00:23:05] Art Bell:  
 Oh well, thank you.
@@ -170,7 +176,13 @@ Art.
 Yes. Turn your radio off, please.
 
 [00:29:38] Caller 5:  
-Done. Okay. I think it's only fitting that you got to break that story last night regarding Roswell.
+Done.
+
+[00:29:39] Art Bell:  
+Okay.
+
+[00:29:40] Caller 5:  
+I think it's only fitting that you got to break that story last night regarding Roswell.
 
 [00:29:45] Art Bell:  
 Well, I didn't. Let me say again, I didn't break it. And if you listen carefully, the author we had on last night had it as the last chapter in his book. So, you know, some people have known about it since December. What did happen last night was it began breaking in the world press. So,
@@ -209,7 +221,7 @@ Well, I hope he's not hunting you down now.
 Oh no, no. But I'm just saying that having spoken with Comshutter and listening to him chronicle his experience as a young man out there and what happened, it was very believable, very honest guy. I mean, no agenda, not trying to make a buck, not trying to impress some kid like myself at the time, and I just you know it's it all fit.
 
 [00:32:12] Art Bell:  
-It all you bet it fits. Thank you very much. This sealed affidavit, not sealed any longer. To me, is a clincher. Believe me, this man Walter Haut could have taken this public when he was alive. He could have written books. He could have made a ton of money. He could have done a lot of things. Instead, he kept his oath. Only writing this and only releasing this affidavit on his death. No, I believe it, and I think it's the most substantial piece of evidence that we've got that Roswell absolutely occurred. Wildcard line, you're on the air.
+It all fi- You bet it fits. Thank you very much. This sealed affidavit, not sealed any longer. To me, is a clincher. Believe me, this man Walter Haut could have taken this public when he was alive. He could have written books. He could have made a ton of money. He could have done a lot of things. Instead, he kept his oath. Only writing this and only releasing this affidavit on his death. No, I believe it, and I think it's the most substantial piece of evidence that we've got that Roswell absolutely occurred. Wildcard line, you're on the air.
 
 [00:32:53] Caller 6:  
 Hello, Art.
@@ -598,6 +610,9 @@ Well, again, my point though, I can see I can see how far they would go, and the
 [01:06:36] Charles R. Smith:  
 There's no doubt about that, but they don't believe that we would ever do it. They hold $1 trillion in Treasury bills. They know full well that if we start playing these little games with let's dance around the maypole and what can we cut off today, all they have to do is start dumping treasury bills.
 
+[01:06:55] Art Bell:  
+Hmm.
+
 [01:06:57] Charles R. Smith:  
 So at their highest level, they certainly do not believe in at any one point, and we're not reinforcing any sort of strong message back to them.
 
@@ -931,8 +946,14 @@ The MTV revolution, which was frankly the real one of the real reasons why the S
 [01:31:25] Art Bell:  
 Yeah, there certainly is some of that going on.
 
-[01:31:27] Charles R. Smith:  
-McConnell warned about when I interviewed him back in the 1990s. He's currently the you know the head of the national intelligence, and I have a great deal of respect for Admiral McConnell. He was very clear about what was going on and how the Chinese are using our own technology in very much the same fashion that we could say South Africa was applying technology to control their citizens before apartheid.
+[01:31:25] Charles R. Smith:  
+That was something that Admiral McConnell warned about when I interviewed him back in the 1990s.
+
+[01:31:31] Art Bell:  
+Mm-hmm.
+
+[01:31:32] Charles R. Smith:  
+He's currently the you know the head of the national intelligence, and I have a great deal of respect for Admiral McConnell. He was very clear about what was going on and how the Chinese are using our own technology in very much the same fashion that we could say South Africa was applying technology to control their citizens before apartheid.
 
 [01:31:58] Art Bell:  
 Well, they're absolutely doing it. They're controlling information. However, the information age itself will slowly make ways around that. In other words, it's kind of like trying to stop the internet. Well, they've stopped some of it, but it's a very tall order indeed, Charles. Information has a way.
@@ -1205,7 +1226,7 @@ Charles,
 Well, you know it's rather interesting. I can point out, ask one question, and I can also point out one other thing. You've got a vested interest, and I can ask if they've made such magnificent changes. Why do we have accusations right now that there are child labor being used to make Olympic materials? And believe me, I understand you know the IOC and its operations, and I also fully understand that there is an opposition group saying right now because of what's happening in Sudan, maybe a boycott might be in order. That might not exactly suit the your caller very much, but I'm sure that when we're talking about people in Darfur who are looking at Chinese warplanes with Chinese trained pilots dropping Chinese made bombs, that might be a different story.
 
 [02:01:09] Caller 11 (Jeff):  
-No, it isn't. No, it isn't. If that was the case, why don't we just boycott the NBA here in China? Because the United States goes ahead and starts a war against someone who never did anything against us in Iraq? Makes no sense. Listen, you don't understand the changes that are here. Are they are seismic?
+No, it isn't. No, it isn't. If that was the case, why don't we just boycott the NBA here in China? Because the United States goes ahead and starts a war against someone who never did anything against us in Iraq? Makes no sense. Listen, you don't understand the changes that are here, Art. They are seismic.
 
 [02:01:26] Art Bell:  
 No, I do. I do understand them.
@@ -1277,13 +1298,19 @@ No, I've been told that if I set foot in China at the moment, I would be arreste
 Actually, that's probably a pretty good point. Wade in Kentucky, you're on with Charles Smith.
 
 [02:06:29] Caller 12 (Wade):  
-Yeah, hi, Art. Before I ask my question of Charles regarding the caller that just called in from Beijing, just tonight I happened to be coming across the International Herald Tribune, which is a mostly liberal newspapers, connect New York Times, had two op-ed pieces dealing with the effects of the Chinese economy on the populace, and it was very scowling, you know, very, very negative on the effects of the Chinese economy. Things are not as hunky dory as your caller is.
+Yeah, hi, Art. Before I ask my question of Charles regarding the caller that just called in from Beijing, just tonight I happened to be coming across the International Herald Tribune, which is a mostly liberal newspapers, connect New York Times, had two op-ed pieces dealing with the effects of the Chinese economy on the populace, and it was very scowling, you know, very, very negative
+
+[02:06:54] Art Bell:  
+Mm-hmm.
+
+[02:06:54] Caller 12 (Wade):  
+On the effects of the Chinese economy. Things are not as hunky dory as your caller is.
 
 [02:07:00] Art Bell:  
-No, they're not hunky dory. I don't. I'm not sure the caller said that. Yeah.
+No, they're not hunky dory. I don't. I'm not sure the caller said that.
 
 [02:07:04] Caller 12 (Wade):  
-Okay. My question is for Charles. For the last several weeks now, and you brought this up with Dale Brown last week when you interviewed him. A lot of people are expecting war soon between the United States and Iran, and I was wanting to ask Charles, does he think the likelihood of war with Iran is coming, and does he expect a general worldwide war very soon? A lot of people think that we're just one step away a major terrorist incident, a major military incident, from just having a international conflagration, not only in the Middle East but perhaps around the world.
+Yeah. Okay. My question is for Charles. For the last several weeks now, and you brought this up with Dale Brown last week when you interviewed him. A lot of people are expecting war soon between the United States and Iran, and I was wanting to ask Charles, does he think the likelihood of war with Iran is coming, and does he expect a general worldwide war very soon? A lot of people think that we're just one step away a major terrorist incident, a major military incident, from just having a international conflagration, not only in the Middle East but perhaps around the world.
 
 [02:07:39] Art Bell:  
 Okay, Charles, what do you expect with Iran?
@@ -1409,10 +1436,7 @@ Well, after listening and all this talk about missiles, I don't really think tha
 That's right.
 
 [02:18:59] Caller 16 (Phil):  
-And it wouldn't take much to slip a nuke in a 45-foot container, and bring it in, and either do it in the harbor or distribute it one at a time throughout the trains and trucking system throughout the country. And if something was to go off, there'd be no incoming missile to track the origin of, and nobody would know where it came from.
-
-[02:19:20] Caller 16 (Phil):  
-So who do you retaliate against? So the threat of mutually assured destruction isn't there because we don't have the other end.
+And it wouldn't take much to slip a nuke in a 45-foot container, and bring it in, and either do it in the harbor or distribute it one at a time throughout the trains and trucking system throughout the country. And if something was to go off, there'd be no incoming missile to track the origin of, and nobody would know where it came from. So who do you retaliate against? So the threat of mutually assured destruction isn't there because we don't have the other end.
 
 [02:19:29] Art Bell:  
 Well, there would be ways of tracking if a nuclear weapon went off and it came from a nation state. We would be aware, ultimately, of where that weapon came from.

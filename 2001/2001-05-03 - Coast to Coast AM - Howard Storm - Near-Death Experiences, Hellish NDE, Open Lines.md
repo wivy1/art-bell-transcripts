@@ -3152,7 +3152,13 @@ If you- if- I don't know if you do your shopping, but the people at the meat dep
 Yes.
 
 [03:21:03] Caller 32 (Steve):  
-And there was people. This woman came over and almost grabbed the pie rolls that she had right out of her hand. And within 10 seconds, there must have been 10 people right in that area trying to clean up what was in that.
+And there was people. This woman came over and almost grabbed the pot roast that she had right out of her hand.
+
+[03:21:09] Art Bell:  
+Huh.
+
+[03:21:09] Caller 32 (Steve):  
+And within 10 seconds, there must have been 10 people right in that area trying to clean up what was in that- what was on sale.
 
 [03:21:16] Art Bell:  
 Gee, look here. The discount beef counter. It's just got little purple spots. Don't let that bother you.

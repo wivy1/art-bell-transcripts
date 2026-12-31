@@ -695,13 +695,10 @@ You know, after the First World War, Germany was in pretty bad shape economicall
 When it finally got down to it, though, we all know what the Final Solution was. What about that part of it?
 
 [01:15:29] William Pierce:  
-Well, you know, one of the things that Hitler and his followers were determined to do in Germany was to free German society from the very disproportionately a strong Jewish influence that had built up during the period of the Weimar Republic. The German newspapers were disproportionately in Jewish hands. The legal profession was very heavily in Jewish hands. The Jews had developed a disproportionately strong influence in the universities, in the arts, and Germans.
+Well, you know, one of the things that Hitler and his followers were determined to do in Germany was to free German society from the very disproportionately a strong Jewish influence that had built up during the period of the Weimar Republic. The German newspapers were disproportionately in Jewish hands. The legal profession was very heavily in Jewish hands. The Jews had developed a disproportionately strong influence in the universities, in the arts, and Germans were-
 
 [01:16:12] Art Bell:  
-Why? Why?
-
-[01:16:13] Art Bell:  
-Before we go on, why, by the way, do you think that occurred?
+Why? Why? Why? Before we go on, why, by the way, do you think that occurred?
 
 [01:16:17] William Pierce:  
 Well, the Jews have, by working together, by having a strong sense of racial solidarity, by cooperating with each other, had a great advantage toward doing that sort of thing in every country that they have moved into.
@@ -1157,10 +1154,10 @@ So they would eventually come and they would bail us out, as Mexico was, except 
 That's right.
 
 [01:46:20] Art Bell:  
-And they would have the power to tax us.
+And they would have the power-
 
 [01:46:23] Andrew Gause:  
-That's right, the taxing power. You know, that's a. It's a good excuse to put like a buck. A you know, of course it would small. It would start very small. You know, well, we they're going to bail us out, and it's over 20 years, and we only have to pay a dollar a week or something. You know, something small.
+To tax us. That's right, the taxing power. You know, that's a- it's a good excuse to put like a buck a- you know, of course it would small- it would start very small. You know, well, we they're going to bail us out, and it's over 20 years, and we only have to pay a dollar a week or something. You know, something small.
 
 [01:46:41] Art Bell:  
 Well, all right. On the day of the defaults, or if everybody saw it coming as inevitable,
@@ -1322,9 +1319,12 @@ Yeah. Well, that's according to the Federal Reserve and the Treasury. Now they'v
 And Andrew, do you have a place you can escape to from all those phones? Because they're going, it's going to start going nuts in there.
 
 [01:57:44] Andrew Gause:  
-Yeah. I okay. I certainly can.
+Yeah. I- okay. I certainly can.
 
-[01:57:46] Andrew Gause:  
+[01:57:48] Art Bell:  
+Um-
+
+[01:57:48] Andrew Gause:  
 I shouldn't have done that.
 
 [01:57:50] Art Bell:  

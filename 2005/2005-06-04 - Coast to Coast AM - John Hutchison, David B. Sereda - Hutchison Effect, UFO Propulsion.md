@@ -428,7 +428,13 @@ That's right. Frequency fields.
 Okay, how big are these fields? How strong?
 
 [00:42:49] John Hutchison:  
-I used actually a lot of dummy loads, load down, but 450 kilohertz at roughly, I would say just under 500 watts. But take a dummy load and bleed a lot of that off.
+I used actually a lot of dummy loads, load down, but 450 kilohertz at roughly, I would say just under 500 watts. But take a dummy load
+
+[00:43:02] Art Bell:  
+Okay.
+
+[00:43:02] John Hutchison:  
+And bleed a lot of that off.
 
 [00:43:04] Art Bell:  
 All right, all right. So you're not using all of it. Some of it goes to a dummy load, but it's way down low, 450 kilohertz. That'd be down below the lowest AM broadcast station.
@@ -989,7 +995,13 @@ Indeed,
 Go full forward. Is that my work was presented at MIT May 21 by Ken Shoulders, as in regards to charge cluster technologies. And what Ken does is do the metal samples on a microscopic level, but he can actually freeze in time and space, radioactive waste. So we feel that we have a commonality in getting rid of the nuclear problem.
 
 [01:16:36] Art Bell:  
-He can freeze nuclear waste. He can in time. What do you mean by that?
+He can freeze nuclear waste
+
+[01:16:38] John Hutchison:  
+He can f-
+
+[01:16:39] Art Bell:  
+In time. What do you mean by that?
 
 [01:16:41] John Hutchison:  
 Well, he has a way of discharging in a chamber some radioactive materials with high voltage, and it seems to what appears is a similarity on a microscopic level to the SEMs and X-ray diffraction of my metal samples.
@@ -1034,7 +1046,7 @@ Yeah, absolutely. There are certain nuclear reactions. For the last show we did,
 How much energy are we talking about?
 
 [01:21:12] David B. Sereda:  
-Well, certainly from what I know, this particular company that's in England, they I have introduced them to Air Products. Air Products is the largest hydrogen manufacturing company in America, and Air Products is very interested in this particular fuel cell because they can take ordinary garbage, which you know gives off methane, and they can produce.
+Well, certainly from what I know, this particular company that's in England, they I have introduced them to Air Products. Air Products is the largest hydrogen manufacturing company in America, and Air Products is very interested in this particular fuel cell because they can take ordinary garbage, which you know gives off methane, and they can produce energy.
 
 [01:21:35] Art Bell:  
 All right, I want to understand the scale, David.
@@ -1043,7 +1055,13 @@ All right, I want to understand the scale, David.
 Yeah.
 
 [01:21:38] Art Bell:  
-So when I well, how much electricity?
+I want to- So when I ask
+
+[01:21:39] David B. Sereda:  
+Well,
+
+[01:21:39] Art Bell:  
+How much electricity?
 
 [01:21:40] David B. Sereda:  
 It depends how radioactive the material is and how much energy, how many emissions the material is giving off because you have high-level radioactive waste you have low-level waste.
@@ -1184,10 +1202,10 @@ That's right. And they forget, of course, that I have a lot of mail corresponden
 Science Applications International Corporation.
 
 [01:33:20] John Hutchison:  
-I have all this stuff printed out. It comes to almost 2 inches of material, and it seems to go in waves. And I get, you know, they say, "well, can you send us videos?" So I'll send videos to the Air Force Division of the Pentagon. I don't want to mention names in case I get hit on the head
+I have all this stuff printed out. It comes to almost 2 inches of material, and it seems to go in waves. And I get, you know, they say, "well, can you send us videos?" So I'll send videos to the Air Force Division of the Pentagon. I don't want to mention names in case I get hit on the head because-
 
 [01:33:35] Art Bell:  
-Because yeah, I don't want you hit on the head.
+Yeah, I don't want you hit on the head.
 
 [01:33:54] Art Bell:  
 I can't get over that ad. It's like a form of time travel. All right. Once again, John Hutchison and David Sereda. David, you know that's one thing that goes to John's credibility. He does such wild, out on the edge stuff, and then claims these contacts with you know NASA. I mean, DoD, big important people, space related agencies, that kind of thing. Can you verify these contacts?
@@ -1742,16 +1760,34 @@ I understand.
 I don't know. So we - it's basically our job to convince the defense contractors to apply for a contract to get into this stuff, and that is kind of what I've started.
 
 [02:18:24] Art Bell:  
-Yeah, I was going to say, David, you're a smart guy. How do you go about proving John's work to anybody at all, any middle person?
+Yeah, I was going to say, David, you're a smart guy. How-
+
+[02:18:26] David B. Sereda:  
+Yeah, I've talked to-
+
+[02:18:26] Art Bell:  
+How do you go about proving John's work to anybody at all, any middle person even?
 
 [02:18:30] David B. Sereda:  
-Trying to show it on paper, and this paper is kind of for me was a landmark because I finally got it down on paper, and I'm glad to send it to if you want to read it, and it really does show the feasibility of this actually happening, and the Hutchison effect is instrumental. Now,
+Trying to show it on paper, and this paper is kind of for me was a landmark because I finally got it down on paper, and I'm glad to send it to you if you want to read it, and it really does show the feasibility of this actually happening, and the Hutchison effect is instrumental. Now,
 
 [02:18:48] Art Bell:  
-All right. Again, it's a 50-page paper on the propulsion and physics of UFOs, reducing the mass gravity effect.
+All right. Again, it's a 50-page paper
+
+[02:18:50] David B. Sereda:  
+50-page paper.
+
+[02:18:50] Art Bell:  
+On the propulsion and physics of UFOs,
+
+[02:18:53] David B. Sereda:  
+Yeah.
+
+[02:18:53] Art Bell:  
+Reducing the mass gravity effect, right?
 
 [02:18:54] David B. Sereda:  
-Right at that and breaking the speed of light and beyond, and also, it involves you know advanced telecommunications, being able to look at light waves much higher frequency than we're looking at today with new types of Tesla coils. And there's a lot of things in the paper, including invisibility. You know how to make mass go invisible. But I believe it's going to happen. I mean, what I was told is to be patient. You know, wait for an administration that does want to spend money on exotic research. I mean, that's why America, all the great scientists came from Europe to come here, including Tesla, do their work because in their countries no one would fund them. The Avro Arrow story, which is a very famous story in Canada, Avro Arrow Corporation was doing almost Mach 2 in real F wing fighter planes before we did here in the United States. The Diefenbaker dismantled the program, and all the engineers got hired by Boeing and NASA. They were all Canadian engineers who developed the first F wing fighter planes here in America and started doing Mach 1.5 and approaching Mach 2. And I think John Hutchison is really an intuitive genius, and he should be put in a lab with. Like he said, he doesn't do the math, but he has proven on an experimental model that this is worth pursuing.
+That and breaking the speed of light and beyond, and also, it involves you know advanced telecommunications, being able to look at light waves much higher frequency than we're looking at today with new types of Tesla coils. And there's a lot of things in the paper, including invisibility. You know how to make mass go invisible. But I believe it's going to happen. I mean, what I was told is to be patient. You know, wait for an administration that does want to spend money on exotic research. I mean, that's why America, all the great scientists came from Europe to come here, including Tesla, do their work because in their countries no one would fund them. The Avro Arrow story, which is a very famous story in Canada, Avro Arrow Corporation was doing almost Mach 2 in real F wing fighter planes before we did here in the United States. The Diefenbaker dismantled the program, and all the engineers got hired by Boeing and NASA. They were all Canadian engineers who developed the first F wing fighter planes here in America and started doing Mach 1.5 and approaching Mach 2. And I think John Hutchison is really an intuitive genius, and he should be put in a lab with. Like he said, he doesn't do the math, but he has proven on an experimental model that this is worth pursuing.
 
 [02:20:13] Art Bell:  
 More interestingly, he actually builds these things. That's I think fascinating thing about John.

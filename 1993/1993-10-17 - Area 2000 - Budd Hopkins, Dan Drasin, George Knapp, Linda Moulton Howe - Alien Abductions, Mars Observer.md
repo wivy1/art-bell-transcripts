@@ -254,10 +254,22 @@ All right, so if we presume then that these are, as he suspects, they might be e
 [00:26:10] Dan Drasin:  
 Certainly a possible motivation. We know, for example, that in 1960, a report entitled "Proposed Studies on the Implications of Peaceful Space Activities for Human Affairs" was delivered to the chairman of NASA's Committee on Long Range Studies. It was prepared under contract, and the report outlines the need to investigate the possible social consequences of any discovery of extraterrestrial intelligence, and also to consider whether such a discovery should be kept from the public in order to avoid political change, possible devastating effects on scientists due to the discovery that many of their own most cherished theories could be at risk, and so forth.
 
-Now, this does not- certainly does not concur with scientific method as I learned it, and as most of us understand it. All right. We also know that science and politics are very much interwoven.
+Now, this does not- certainly does not concur with scientific method as I learned it, and as most of us understand it. But-
+
+[00:27:00] Art Bell:  
+All right.
+
+[00:27:00] Dan Drasin:  
+We also know that science and politics are very much interwoven.
 
 [00:27:05] Art Bell:  
-All right. In the real world. Dan, stand by just one moment, please. I've got to do a quick station identification. We'll be right back to Linda Moulton Howe, and Dan Drasin. You're listening to Area 2000.
+All right.
+
+[00:27:06] Dan Drasin:  
+In the real world.
+
+[00:27:06] Art Bell:  
+Dan, stand by just one moment, please. I've got to do a quick station identification. We'll be right back to Linda Moulton Howe, and Dan Drasin. You're listening to Area 2000.
 
 [00:27:26] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
@@ -352,11 +364,11 @@ Now, what that means, of course, is that whatever is going on in Mars, right her
 
 So something absolutely enormous is going on on this planet, and the point is, in terms of the foreboding that people feel-a sense of something about to happen-rather than there being necessarily some single solitary event, what's been happening is that more and more and more people are coming to realize that this crazy stuff is actually going on. People are having these experiences, and the evidence is amassing itself. So, really, this can't be kept under wraps for much longer.
 
-[00:34:14] Art Bell:  
-When do you think? My guess: We're talking about an astrological event in July next July. Is coming next July.
+[00:34:11] Art Bell:  
+Mm. When do you think? My guess: We're talking about an astrological event in July, next July, this coming next July.
 
 [00:34:21] Budd Hopkins:  
-Well, I wasn't talking about the astrological event, which may or may not have much of effect on us. I'm talking about the very fact that the evidence, as it comes together, supporting the idea of an alien intelligence operating within our world and affecting our lives in a very profound way, abducting people from childhood on for some kind of ongoing genetic experiment, which implies the production of some sort of hybrid life form between them and us. This is so incredibly widespread that it simply the days are numbered, really, in which we're going to be able to keep this thing secret.
+Yeah. Well, I wasn't talking about the astrological event, which may or may not have much of effect on us. I'm talking about the very fact that the evidence, as it comes together, supporting the idea of an alien intelligence operating within our world and affecting our lives in a very profound way, abducting people from childhood on for some kind of ongoing genetic experiment, which implies the production of some sort of hybrid life form between them and us. This is so incredibly widespread that it simply the days are numbered, really, in which we're going to be able to keep this thing secret.
 
 [00:35:05] Art Bell:  
 How would you think, Budd, that it would break open if that magic moment comes and all of this builds to some kind of climax? How would you think it might come?
@@ -475,10 +487,10 @@ But this is something that I mean this just turned up in a completely accidental
 So here we are again. When we talk about these breakthroughs, they are coming left, right, and center. And as I say, the evidence is simply accumulating at such a rapid rate that society is going to have to get itself together and decide. You know, we're going to have to decide how to affect this transition into a period where we are dealing quite consciously with the existence of a non-human intelligence.
 
 [00:46:11] Art Bell:  
-How about the number of abductions? You'd be the one to know, Budd. I'm sure you get reports. I've got them right.
+How about the number of abductions? You'd be the one to know, Budd. I'm sure you get reports left and right.
 
-[00:46:16] Budd Hopkins:  
-I pick up at least two new cases every single day. And I would guess that we have in the United States. Well, it's many, many millions. We might be dealing with 5 million abductions.
+[00:46:17] Budd Hopkins:  
+Yeah, I pick up at least two new cases every single day. And I would guess that we have in the United States. Well, it's many, many millions. We might be dealing with 5 million abductions.
 
 If I can have a second, I'd like to read you something. I just read this letter today. I received from a woman, and this is just so typical. And I thought it would be interesting for people to understand what would suggest an abduction. This is a woman who's 35, describing about an event that happened when she was 11 or 12.
 
@@ -794,13 +806,28 @@ And an extremely bright bright flash that filled the room, and I remember waitin
 Mm.
 
 [01:08:58] Caller 2:  
-So it repeated itself in about 10 minutes, and I walked out and back, and I didn't hear a sound. Everything seemed normal, but it you know I don't particularly connect it with anything. I feel that I shouldn't really try to interpret it in any way.
+So it repeated itself in about 10 minutes, and I walked out and back, and I didn't hear a sound. Everything seemed normal, but it you know I don't particularly connect it with anything. I feel that I shouldn't really try to-
 
-[01:09:20] Budd Hopkins:  
-And so, all right, you said you walked out the back.
+[01:09:18] Art Bell:  
+Right.
+
+[01:09:18] Caller 2:  
+Interpret it in any way, and so-
+
+[01:09:21] Art Bell:  
+All right.
+
+[01:09:21] Budd Hopkins:  
+You said you walked out the back? Or looked out the back?
 
 [01:09:23] Caller 2:  
-I looked out the back. I walked out and back. I was. At which you get dressed and the one thing that I remember distinctly was that, and this is a recollection later on. There was a complete lack of sound. I didn't hear anything.
+I walked out and back. I was-
+
+[01:09:26] Budd Hopkins:  
+What, you get dressed and-
+
+[01:09:27] Caller 2:  
+And the one thing that I remember distinctly was that, and this is a recollection later on. There was a complete lack of sound. I didn't hear anything.
 
 [01:09:37] Budd Hopkins:  
 Well,
@@ -857,15 +884,25 @@ Well, you see, every case involves a very distinct human being who has had some 
 So. All right, as a researcher, do you make that judgment as you hear the story? Are there times, Budd, where you think it better not to tell them?
 
 [01:13:00] Budd Hopkins:  
-Yes, I well, I try to make the decision with that person. In other words, we do this as a kind of a joint process. Understand.
+Yes, I well, I try to make the decision with that person. In other words, we do this as a kind of a joint process.
 
+[01:13:07] Art Bell:  
+I understand.
+
+[01:13:08] Budd Hopkins:  
 This is why I try to do a very solid, long interview before I do any kind of regression hypnosis. There are just too many things to consider, and we have a little kit which is mailed out. It's an eight-page brochure really about when to do this and when not to look into your experiences, and this is available again through the Intruders Foundation, through IF.
 
 [01:13:34] Art Bell:  
 And how do they get hold of it?
 
 [01:13:36] Budd Hopkins:  
-Well, they can write to just the letters IF, and it's box 30233, 30233, New York, New York, and the zip is 10110011. And we will send this out free of charge to anybody who feels that they've had this experience and wants some information about whether or not they should look into it.
+Well, they can write to just the letters IF, and it's box 30233, 30233.
+
+[01:13:45] Art Bell:  
+Right.
+
+[01:13:46] Budd Hopkins:  
+New York, New York, and the zip is one hundred eleven, 10011. And we will send this out free of charge to anybody who feels that they've had this experience and wants some information about whether or not they should look into it.
 
 [01:14:04] Art Bell:  
 That's great. That's IF, which stands for Intruders Foundation. Intruders Foundation, box 30233, New York, New York, 10011.
@@ -1391,18 +1428,16 @@ Mm-hmm.
 Yeah. You are aware of that. Yeah. Okay. Now you're aware of that, and you still are- why cannot everybody on a that wants to know the truth? I mean, this Mars mission, it was the most important event, and once again, the government in control of the planet, whether they're Russians or Americans or Chinese or whatnot-silly mortals, right?
 
 [01:39:52] Art Bell:  
-All right, all right, Colleen.
-
-[01:39:53] Caller 11:  
-Thank you.
-
-[01:39:54] Art Bell:  
-We're going to hold it there. Budd, I want to ask you about how you deal with people who bring up the religious connection. How you deal with the whole subject of religion as it mixes in with this?
+All right, all right, caller. Thank you. We're going to hold it there. Budd, I want to ask you about how you deal with people who bring up the religious connection. How you deal with the whole subject of religion as it mixes in with this?
 
 [01:40:05] Budd Hopkins:  
 It's of course a very difficult situation, and I found myself once dealing with a young girl, 13, who was- had been abducted the night before, along with her mother and her sister. They had identical experiences. They remembered the whole thing in great detail the next morning, and the 13-year-old was a born-again Christian who wanted to be a missionary and so forth, and was in tears and absolutely terrified by what had happened, and felt that her religion had been challenged.
 
-Right, and she prayed to God to save her when she was on the table. These experiments were being done, and to her, and I found myself in a position of trying to defend her faith by saying that, of course, at the time of Copernicus, the word, the belief was that if this was to be understood that the Earth was not the center of the universe, then that not all of religion was over with. And I said, of course, that belief has been accepted that we're not the center of the universe, and religion is thriving.
+[01:40:37] Art Bell:  
+Right.
+
+[01:40:38] Budd Hopkins:  
+And she prayed to God to save her when she was on the table. These experiments were being done, and to her, and I found myself in a position of trying to defend her faith by saying that, of course, at the time of Copernicus, the word, the belief was that if this was to be understood that the Earth was not the center of the universe, then that not all of religion was over with. And I said, of course, that belief has been accepted that we're not the center of the universe, and religion is thriving.
 
 And I also pointed out that there must have been other times in her life when she prayed and her prayers were not answered, and that if that has ever happened to her, then she would have to realize that maybe this is there's some theological reasons for all this that's happened, and that perhaps her the theologians in her religion will make sense sometime somehow of the presence of another life form, which is different from ours.
 
@@ -1447,10 +1482,19 @@ Oh well, listen, you can have a CIA operative. I'm sure. From I've read enough a
 Everything is in little compartments.
 
 [01:43:34] Budd Hopkins:  
-Oh, absolutely. That's the way the intelligence community works. And I'm certain that with UFO material, it has been very highly restricted to just very, very narrow ranges. Otherwise, we'd have more people coming forward. Okay. I thank you for your raising the point.
+Oh, absolutely. That's the way the intelligence community works. And I'm certain that with UFO material, it has been very highly restricted to just very, very narrow ranges. Otherwise, we'd have more people coming forward.
 
-[01:43:48] Art Bell:  
-Thank you. All right. Thank you, caller. And I guess that is true, isn't it? And so, do you get a lot of interest? Have you ever had government people walk up to you, Budd, and ask you questions about this?
+[01:43:46] Caller 12:  
+Okay.
+
+[01:43:46] Budd Hopkins:  
+But I thank you for your raising the point.
+
+[01:43:48] Caller 12:  
+Thank you.
+
+[01:43:49] Art Bell:  
+All right. Thank you, caller. And I guess that is true, isn't it? And so, do you get a lot of interest? Have you ever had government people walk up to you, Budd, and ask you questions about this?
 
 [01:44:00] Budd Hopkins:  
 Well, as I say, not in any formal official way. Lord knows, you know. I suppose the government probably some branch thereof knows quite a lot about what I do, that I'm not aware of.

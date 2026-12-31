@@ -599,7 +599,13 @@ Yes.
 They're fantastic. Anyway, I called them up because I've been kind of bogged down and I've been kind of feeling some things for years that I didn't want to mention to people because it seemed kind of weird.
 
 [00:41:25] Art Bell:  
-Bogged down or energy-wise, or do you- oh, as in succubus or incubus?
+Bogged down, or-
+
+[00:41:27] Caller 5 (Gemini):  
+Energy-wise.
+
+[00:41:28] Art Bell:  
+Or do you- oh, as in succubus or incubus?
 
 [00:41:31] Caller 5 (Gemini):  
 No, no, no, as in just feeling oppressed.
@@ -776,7 +782,13 @@ Yeah.
 And that's it. All right. So, what is your first recollection? Your first recollection.
 
 [00:49:45] Caller 6 (Sarah) (recording):  
-The first thing that I remember was being in a very complete, utterly black place. It- I didn't have any sense of up or down or direction or perspective. It was just as black as you can imagine. And in this place, I had an awareness that I still had a body, but other than that, I had no idea where I was or what was happening next at all. You know, I was just kind of stunned.
+The first thing that I remember was being in a very complete, utterly black place. It- I didn't have any sense of up or down or direction or perspective. It was just as black as you can imagine. And in this place, I had an awareness that I still had a body, but other than that, I had no idea where I was or what was happening next-
+
+[00:50:10] Art Bell (recording):  
+Huh.
+
+[00:50:11] Caller 6 (Sarah) (recording):  
+At all. You know, I was just kind of stunned.
 
 [00:50:13] Art Bell (recording):  
 Was there any sense of the real world? The Sarah was…
@@ -854,7 +866,13 @@ Yes. At one point, off in what seemed to be the distance, because it was farther
 And you discerned this black against the white because you had been in total blackness, right?
 
 [00:52:56] Caller 6 (Sarah) (recording):  
-Right. Well, it- the- well, against the flames. It was completely covered with flames. Oh, right. Flames were shooting out of it. It had like a huge, not like a halo, but more like it was surrounded by flames that shot out from its body.
+Right. Well, it- the- well, against the flames. It was completely covered with flames.
+
+[00:53:01] Art Bell (recording):  
+Oh, brother.
+
+[00:53:02] Caller 6 (Sarah) (recording):  
+Flames were shooting out of it. It had like a huge, not like a halo, but more like it was surrounded by flames that shot out from its body.
 
 [00:53:09] Art Bell (recording):  
 How old were you when this occurred?
@@ -2369,7 +2387,13 @@ Well, just give me a truth or trash answer.
 Okay. Oh no, no, no.
 
 [02:10:08] Art Bell:  
-Yes, yes, yes. No, but I don't have more time. So, was that story truth or trash? Your vote?
+Yes, yes, yes.
+
+[02:10:08] Caller 16:  
+I have more than that!
+
+[02:10:09] Art Bell:  
+No, but I don't have more time. So, was that story truth or trash? Your vote?
 
 [02:10:14] Caller 16:  
 It was trash.
@@ -2435,10 +2459,22 @@ Yes, sir.
 Okay. Do you work at an area near me?
 
 [02:13:30] Caller 17:  
-Approximately 93 miles, bearing probably.
+Approximately 93 miles.
+
+[02:13:33] Art Bell:  
+Uh-huh.
+
+[02:13:34] Caller 17:  
+Bearing probably-
 
 [02:13:36] Art Bell:  
-Then let's just spit it out. You work at Area 51.
+Then let's just spit it out.
+
+[02:13:37] Caller 17:  
+Zero three zero.
+
+[02:13:38] Art Bell:  
+You work at Area 51.
 
 [02:13:40] Caller 17:  
 Yes, that's what it's commonly referred to.
@@ -2668,8 +2704,14 @@ His head cut off.
 [02:21:36] Caller 21 (Gabriel):  
 Yes.
 
+[02:21:38] Art Bell:  
+Whew!
+
+[02:21:39] Caller 21 (Gabriel):  
+And that's recorded.
+
 [02:21:39] Art Bell:  
-And it's recorded. And it's recorded. And this man, you're claiming, is alive today?
+And- and is he- and it's recorded. And this man, you're claiming, is alive today?
 
 [02:21:44] Caller 21 (Gabriel):  
 Well, no. What happened is later on, like two years later, he shot his wife who ran across the street.
@@ -3119,6 +3161,12 @@ Okay.
 And so anyway, we had to go out into the woods, and we were following- the 293rd Combat Engineers were there up there in Bad Hersfeld as well, and they had a Cat, and we were following them. Now this wrecker is a six-by-six vehicle as well. I mean, it's-
 
 [02:38:11] Art Bell:  
+Did they tell you-
+
+[02:38:11] Caller 33 (Deek Richards):  
+It's a-
+
+[02:38:12] Art Bell:  
 Did they tell you what you were going out to recover?
 
 [02:38:14] Caller 33 (Deek Richards):  
@@ -3134,7 +3182,13 @@ They did not.
 You didn't know.
 
 [02:38:19] Caller 33 (Deek Richards):  
-No, they did not. We just knew that we were on our way out there to do something.
+No, they did not.
+
+[02:38:20] Art Bell:  
+All right.
+
+[02:38:20] Caller 33 (Deek Richards):  
+We just knew that we were on our way out there to do something.
 
 [02:38:24] Art Bell:  
 Okay.

@@ -1048,10 +1048,16 @@ And I took him to the garage, and I opened the freezer, and I laid it on the flo
 And Gary's reaction?
 
 [01:27:31] Jonathan Reed:  
-Well, his jaw dropped open, and he was speechless, and for some time. And I don't know that he. Well, he said a few expletives. That even for Sirius Radio shouldn't be said.
+Well, his jaw dropped open, and he was speechless, and for some time. And I don't know that he. Well, he said a few expletives
+
+[01:27:44] Art Bell:  
+Mm-hmm.
+
+[01:27:45] Jonathan Reed:  
+That even for Sirius Radio shouldn't be said.
 
 [01:27:47] Art Bell:  
-That's quite right.
+That's quite all right. We get the idea.
 
 [01:27:48] Jonathan Reed:  
 And at that point, he kind of backed up against the wall, and I said, "Well, I got to put this back in the freezer." And he just stood there; he didn't say anything. And I walked by him, and he was just like in a trance. And I said, "I got to go in the house. I got to sit down."
@@ -1138,7 +1144,13 @@ During the first nine days. And there's a reason I'm referencing nine days.
 Okay.
 
 [01:32:51] Jonathan Reed:  
-There were probably, including Gary and myself, there were probably eight other people, or let's say ten people, and that included some of my own family, some of my-I mean, my girlfriend, some very good close friends of mine, and some people that I worked with who I respected. So there was no question that this was really there because other people saw it. Other people even took pictures of it. But to make the story-long story short-the sanity of this was short-lived because the next day, when we started to call, when Gary started to call people, we started to realize that there was funny sounds on our phone. There was extra little click sounds on our phone, and I thought, well, you know, why is that? You know, and then we called some people who were from supposedly the MUFON group, Mutual UFO Network.
+There were probably, including Gary and myself, there were probably eight other people,
+
+[01:33:00] Art Bell:  
+Right.
+
+[01:33:00] Jonathan Reed:  
+Or let's say ten people, and that included some of my own family, some of my-I mean, my girlfriend, some very good close friends of mine, and some people that I worked with who I respected. So there was no question that this was really there because other people saw it. Other people even took pictures of it. But to make the story-long story short-the sanity of this was short-lived because the next day, when we started to call, when Gary started to call people, we started to realize that there was funny sounds on our phone. There was extra little click sounds on our phone, and I thought, well, you know, why is that? You know, and then we called some people who were from supposedly the MUFON group, Mutual UFO Network.
 
 [01:34:07] Art Bell:  
 Yep, I was going to ask about that.
@@ -2758,7 +2770,7 @@ Go ahead.
 Yeah, Doctor Reed. It sounds like Freddie has gone from being the frozen ET burrito in the freezer to walking around in your garage. I was wondering, does he consume any sustenance or leave any refuse? Does he eat anything?
 
 [03:08:14] Art Bell:  
-Okay. All right. That's a good question. All right. Does he take in any?
+Okay. All right. That's a good question. All right. Does he take in any food?
 
 [03:08:19] Jonathan Reed:  
 I tried to feed him all kinds of things, including dog food, tuna fish, steak, grass, vegetables. The only thing he ever took that I ever saw him consume was water.

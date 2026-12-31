@@ -73,13 +73,19 @@ I know, and I don't understand. It's not even just ourselves. These people, the 
 Well, if they can still muster up, we shouldn't respond. We shouldn't do anything to our enemies, and all the rest of it. In this instance, then there is nothing that you could do to these people in this country that would move them off that position. Nothing, because this is the worst.
 
 [00:18:14] Caller 1 (Tom):  
-Precisely, and the reason I will state this: the reason they have made no demands is because their only goal is to destroy our way of life. Apparently, our way of life.
+Precisely, and the reason I will state this: the reason they have made no demands is because their only goal is to destroy our way of life.
 
 [00:18:25] Art Bell:  
-Apparently,
+Apparently.
 
-[00:18:28] Caller 1 (Tom):  
-In their country, they have no freedoms. Women cannot. Professional women who could save the lives of their own children cannot practice. Their people cannot be educated. Their people cannot use TVs, phones, internet, anything to advance their own lives, while the leaders of that country use those devices themselves to wage war on their people and on others. It's it a just.
+[00:18:25] Caller 1 (Tom):  
+Our way of life
+
+[00:18:26] Art Bell:  
+Apparently.
+
+[00:18:27] Caller 1 (Tom):  
+Affects- In their country, they have no freedoms. Women cannot. Professional women who could save the lives of their own children cannot practice. Their people cannot be educated. Their people cannot use TVs, phones, internet, anything to advance their own lives, while the leaders of that country use those devices themselves to wage war on their people and on others. It's it a just.
 
 [00:18:53] Art Bell:  
 Well, I you know I consider myself a civilized person.
@@ -813,9 +819,15 @@ What do you know about Osama bin Laden?
 Well, first of all, he's a bright guy. He's twisted for some reason, and nobody really knows yet. I don't know if we'll ever know, but he's twisted this religion, Islam, so out of proportion to what. I mean, the Quran.
 
 [01:08:30] Art Bell:  
-Well, you were saying though that he was a playboy. You know, he had.
+Well, you were saying though that he was a playboy. You know,
 
 [01:08:34] David Hagberg:  
+Well, yeah.
+
+[01:08:34] Art Bell:  
+He had, what, three hundred million dollars?
+
+[01:08:35] David Hagberg:  
 First of all, his dad was born very, very poor in Yemen and moved to Saudi Arabia. And he had a whole ton of wives. I think he's got like 50 kids. And he got a construction contract to do something for the Saudis, and he did it well. And then they said, "All right, Kate, you're doing a good job. Do Medina and Mecca. These are the two holiest places for all of Islam." And he rebuilt those two holy places, and he was in like yeah, this is big. And so the family became instant multibillionaires, and so Osama, as a young man, lots of kids. He was one of the favorite sons. He went off to it was a university in Cairo and studied business. He went to London. He was a playboy, drank, raised hell, gambled, and all that. And then he went off to Afghanistan to help fight the Russians because they were against the Islamic Republic of Afghanistan. And something happened to him out there. He, no one knows quite yet, but he went from this playboy image to this. I don't know any other word than religious zealot. And his sole aim at the time, he says, I want Western influences out of the east, out of the Arabian Peninsula, Saudi Arabia, and I don't know whether I mean there's some speculation. So here, Saddam Hussein, a little ragtag band of poorly fed, poorly equipped Afghani Mujahideen, kicked this big Russian army out of Afghanistan, and so he had this win, and maybe that reinforced him. What's old saying? Power corrupts, and absolute power corrupts absolutely. He was adored by these people. I mean, almost to a godlike status. He might begin to believe his own PR. And at some point during the Gulf War, when Saudi allowed us to basing privileges for our fighter aircraft, and had to go in and kick Saddam Hussein out of Kuwait. Remember, the Arabs looked on that whole thing quite differently than Americans do too, because Kuwait really is a province or was a province of Iraq, and so Saddam was just doing what he thought was right, and a lot of Arabs thought was right. Nonetheless, at that point, bin Laden said he wants all Americans out of Saudi Arabia. Period and statement. And he was so rabid about it that the Saudi ruling family kicked him out of the country, and which reinforced his anger even more. And at some point, he issued what's called a fatwa, and that is a religious or holy order. Here's a guy. He's not an imam or a preacher or anything, but he issued a holy order saying that it is every Muslim's duty, any place, anywhere, at any time, to kill any and all Americans, as men, women, children. I don't care what they're doing, where they are. Your duty is to kill them now. Now that's not religion. That's not the that's not Islam. That's not the Muslim religion. And the Quran is a beautiful book that far less violent than let's say our Bible. The basic they believe you're shaving in the morning, right? You look in the mirror.
 
 [01:12:00] Art Bell:  
@@ -1068,13 +1080,13 @@ Japanese Bushido, and now the Arabs have picked this up. The terrorists have pic
 Can we go put this bullet between his eyes legally? We have some rules against assassination, right?
 
 [01:32:39] David Hagberg:  
-Yeah, we do. And as a matter of fact, it's interesting to note that it wasn't Cheney; might have been Rumsfeld or somebody. One of them up there was talking with Bush, and I was calling Paul, and he said it was asked the same question, and he said we are looking at those laws right now. I don't know if there's a law. I think it was an executive, presidential executive order, a direction.
+Yeah, we do. And as a matter of fact, it's interesting to note that it wasn't Cheney; might have been Rumsfeld or somebody. One of them up there was talking with Bush, and I was calling Paul, and he said it was asked the same question, and he said we are looking at those laws right now. I don't know if there's a law. I think it was an executive, presidential executive order, a direction
 
 [01:33:03] Art Bell:  
 That's right.
 
 [01:33:04] David Hagberg:  
-I mean, the CIA is an executive branch organization, and I think they're going to revise. Now we're getting on shaky grounds. I think you know, "Thou shalt not kill." Well, does that mean we don't declare war on Germany or on Nazi Germany? I mean, at what point do we keep turning other cheek? We're running out of cheeks. That's the problem. And I and if it's illegal, in my novels, the guy go and do it anyway, and he got and when he got finished, they might put him in jail or slap his hand or something or whatever. They wouldn't find him.
+To his- I mean, the CIA is an executive branch organization, and I think they're going to revise. Now we're getting on shaky grounds. I think you know, "Thou shalt not kill." Well, does that mean we don't declare war on Germany or on Nazi Germany? I mean, at what point do we keep turning other cheek? We're running out of cheeks. That's the problem. And I and if it's illegal, in my novels, the guy go and do it anyway, and he got and when he got finished, they might put him in jail or slap his hand or something or whatever. They wouldn't find him.
 
 [01:33:43] Art Bell:  
 In your novel, at one point, a CIA agent in a meeting with bin Laden that he later pays for, is handed a twelve-digit number that represents a nuclear device that was in Russia. Right now, or a Russian republic. Now, the obvious message from bin Laden back to the CIA was, "Hey guys, I've got one."
@@ -1200,7 +1212,7 @@ Absolutely, and it depends upon our rapid response, our decisive response agains
 Right away. All right. While we're sending incredible amounts of force overseas right now, stationing them around Afghanistan, no doubt as best we can, got the planes, you know, all the best we have, and we're calling up the reserves and we're getting this massive, massive force ready for something. And the American people are probably going to expect something rather spectacular. Is that going to be in the picture? Are we going to turn those camps to dust?
 
 [01:42:48] David Hagberg:  
-Well, it's not going to be quite as easy as I always want to be able to give you these real neat, tidy answers like I have in my books. First of all, the Brits, the British government, fought in Afghanistan from about 1820 to maybe 1920, somewhere in that era, and there were massacres and stuff, and they left with the tail between their legs. The Russians, these are tough, battle-hardened soldiers who had no mercy. These guys were tough. They went in for 10 years and a modern army and got chewed up by a little ragtag band. If we go-
+Well, again, it's not going to be quite as easy as- I always want to be able to give you these real neat, tidy answers like I have in my books. First of all, the Brits, the British government, fought in Afghanistan from about 1820 to maybe 1920, somewhere in that era, and there were massacres and stuff, and they left with the tail between their legs. The Russians, these are tough, battle-hardened soldiers who had no mercy. These guys were tough. They went in for 10 years and a modern army and got chewed up by a little ragtag band. If we go-
 
 [01:43:24] Art Bell:  
 Yeah, lost about a hundred thousand, I guess.
@@ -1215,7 +1227,7 @@ Up to the Stone Age,
 Yeah, up to the Stone Age,
 
 [01:43:56] Art Bell:  
-Yeah, they're
+Yeah, they're in pretty pathetic shape.
 
 [01:43:57] David Hagberg:  
 No, we need to go after. We need to go after bin Laden personally and his camps and his followers. Unfortunately, part of that, which is why I think Pakistan is kind of jumped and afraid to help up. A lot of those training camps are in Pakistan.

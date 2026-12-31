@@ -289,7 +289,7 @@ Oh, I am definitely one of the coolest things is driving the gas powered car. Th
 But they're fun.
 
 [00:25:59] Caller 3:  
-Get out on the road and be able to...
+Get out on a road and be able to open it up. Freedom.
 
 [00:26:00] Art Bell:  
 All that power. That power is fun, isn't it?
@@ -325,16 +325,16 @@ Is the only thing reporting. It was one afternoon talk show host and one local n
 Yes,
 
 [00:26:49] Caller 4:  
-Didn't hear anything since. But the last three days, there have been a goofy green light in the air, which I think was Tuesday night. It was sighted, and ever since then, there have actually been fighter planes all over this place in the last three days, and there's been no answers.
+Didn't hear anything since. But the last three days, there have been a goofy green light in the air, which I think was Tuesday night. It was sighted, and ever since then, there have actually been F-16 fighter planes all over this place in the last three days, and there's been no answers and no explanation.
 
 [00:27:05] Art Bell:  
-And explanation. You're not the only person who has noticed this. I've had a lot of emails. So a goofy green light.
+Well, you're certainly not- You're not the only person who has noticed this. I've had a lot of emails. So a goofy green light.
 
 [00:27:11] Caller 4:  
-Yeah,
+Yeah, it was a goo-
 
 [00:27:11] Art Bell:  
-Can you get a little beyond goofy green light?
+Can you get a little beyond goofy green light? I mean-
 
 [00:27:13] Caller 4:  
 Well, what I saw was a quick glance. I haven't seen it myself, but what I saw on the news was that it was like almost like a contrail, but it was a greenish. It was as I think the sun was setting, so it was kind of mixed with the orange, and some clouds, and it was just a green light looking like a long trail, almost like a contrail, but it was green. And ever since then, we had the turnpike shut down for a couple hours. I think it was Wednesday afternoon. There was military moving stuff. Friends of mine at least seen F-16 fighter jets flying around the last two and a half days, and after that, today was kind of calm here on Sunday. But other than that, I don't know what the heck's going on. I mean, I don't know if it was a threat to the power plants or if this was actually a UFO that was sighted out here. Nobody's saying nothing.
@@ -1156,13 +1156,25 @@ That's quite true. They only have so much latitude by moving the receive section
 That's right. So you got to wait till the Earth kind of moved it back into position again, which probably won't be for another six months or so, and then they do I guess plan to you know look at this again.
 
 [01:03:25] Art Bell:  
-Well, I wonder if they found it yet again, Doctor. Whether then would that be a time to begin jumping up and down?
+Well, I wonder if they found it yet again-
+
+[01:03:29] David Darling:  
+Yeah.
+
+[01:03:29] Art Bell:  
+Doctor, whether then would that be a time-
+
+[01:03:31] David Darling:  
+Yeah.
+
+[01:03:32] Art Bell:  
+To begin jumping up and down?
 
 [01:03:33] David Darling:  
 Then they start to you know yeah then they start to get a little bit excited, I think. I think one more time on that one, that would really be good.
 
 [01:03:41] Art Bell:  
-You know anything of the nature of the signal that had been received at all. Why it was? I mean, was there something about the signal that was particularly interesting?
+Uh-huh. Do you know anything of the nature of the signal that had been received at all? Why it was? I mean, was there something about the signal that was particularly interesting?
 
 [01:03:51] David Darling:  
 Well, any of these signals. The reason they're interesting is that they're kind of like narrowband signals.

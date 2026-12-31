@@ -164,13 +164,13 @@ Yes. The first of all, back in terms of the comparison to diesel and gasoline, o
 Is that right?
 
 [00:16:51] Joe Jobe:  
-Which is unique because -
+Which is unique because in Europe -
 
 [00:16:52] Art Bell:  
 Did you say 2%?
 
 [00:16:54] Joe Jobe:  
-2%.
+2%. Less -
 
 [00:16:55] Art Bell:  
 2% of Americans drive diesel. That's incredible. All right, look. Again, I've got this RV that's a diesel pusher, and I can tell you there's no difference between diesel and gasoline in terms of the way a vehicle performs. Period. Except the diesel gets better mileage than the gas engine.
@@ -324,10 +324,10 @@ And it's somewhat of a byproduct,
 Or in this case, fuel.
 
 [00:31:23] Joe Jobe:  
-In this case, fuel. Well, there's been three economic studies done in the last two years, independent studies that have been done, all of them conclude a couple of very important things. One of the very interesting conclusions is that the increased utilization of soybean oil for biodiesel will allow the meal portion of the oil to have to absorb less of the value, while the oil portion of the soybean is absorbing more of the value. So what happens is the meal will actually be sold as food and feed. The meal will actually be cheaper to domestic livestock producers and as food and feed in international protein markets. While the oil is then used for biodiesel, and it increases the manufacturing sector and decreases imported petroleum, which is our single largest component of our national trade.
+In this case, fuel. Well, there's been three economic studies done in the last two years, independent studies that have been done, all of them conclude a couple of very important things. One of the very interesting conclusions is that the increased utilization of soybean oil for biodiesel will allow the meal portion of the oil to have to absorb less of the value, while the oil portion of the soybean is absorbing more of the value. So what happens is the meal will actually be sold as food and feed. The meal will actually be cheaper to domestic livestock producers and as food and feed in international protein markets. While the oil is then used for biodiesel, and it increases the manufacturing sector and decreases imported petroleum, which is our single largest component of our national trade debt.
 
-[00:32:28] Art Bell:  
-Joe, big question: If we made a sudden move, if America made a sudden move to biodiesel, are we equipped agriculturally now in America to produce sufficient amounts?
+[00:32:27] Art Bell:  
+All right. Joe, big question: If we made a sudden move, if America made a sudden move to biodiesel, are we equipped agriculturally now in America to produce sufficient amounts?
 
 [00:32:45] Joe Jobe:  
 Well, we will. I won't say never, but it is unlikely that we are going to be able to completely displace all diesel fuel out there.

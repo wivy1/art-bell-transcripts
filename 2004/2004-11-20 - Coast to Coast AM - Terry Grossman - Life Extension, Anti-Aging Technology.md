@@ -585,7 +585,19 @@ This is the current promise of embryonic stem cells today, and there are actuall
 Oh.
 
 [00:58:24] Terry Grossman:  
-And what happens is they receive injections of stem cells, embryonic stem cells that are available elsewhere than the United States, and these cells will travel anywhere in the body that they are needed. They have enough knowledge to know that okay, there's a problem in the spinal cord, yes, an injury, spinal cord injury, or there's a problem in the liver, or there's cancer in the lung, and they will travel to wherever these problems are and immediately take up residence there and become the needed cells.
+And what happens is they receive injections of stem cells, embryonic stem cells that are available elsewhere than the United States, and these cells will travel anywhere in the body that they are needed.
+
+[00:58:37] Art Bell:  
+Yes.
+
+[00:58:37] Terry Grossman:  
+They have enough knowledge to know that okay, there's a problem in the spinal cord.
+
+[00:58:42] Art Bell:  
+Yes.
+
+[00:58:42] Terry Grossman:  
+There's an injury, spinal cord injury, or there's a problem in the liver, or there's cancer in the lung, and they will travel to wherever these problems are and immediately take up residence there and become the needed cells.
 
 [00:58:53] Art Bell:  
 Now, does this mean that, for example, let's take a heart? Does this mean a damaged heart would begin to repair itself? Does it mean a new heart would begin growing in the patient? Does it mean a heart could be grown in a petri dish or you know something like that? How might it work?
@@ -1820,7 +1832,13 @@ Yeah, absolutely. I mean, the disease of aging is you know it's a universal dise
 Is that the class you really would put it in? The disease of aging.
 
 [02:38:01] Terry Grossman:  
-Yes, in both of the books that I wrote, the Baby Boomers' Guide to Living Forever, I initially espouse this theory that aging can be regarded as a disease, and then followed up with it in our latest book that I wrote with Ray Kurzweil, "Fantastic Voyage: Live Long Enough to Live Forever," we have quite a bit of information about these. If I can mention,
+Yes, in both of the books that I wrote, the Baby Boomers' Guide to Living Forever, I initially espouse this theory that aging can be regarded as a disease, and then followed up with it in our latest book that I wrote with Ray Kurzweil, "Fantastic Voyage: Live Long Enough to Live Forever,"
+
+[02:38:20] Art Bell:  
+Mm-hmm.
+
+[02:38:20] Terry Grossman:  
+We have quite a bit of information about these. If I can mention,
 
 [02:38:22] Art Bell:  
 Oh, you-
@@ -2123,7 +2141,7 @@ Ah, hello. Thank you for taking my call.
 You're very welcome.
 
 [02:51:21] Caller 14:  
-I have a question. I was diagnosed with migraine headaches at the beginning. It wasn't that, and they diagnosed me with pseudotumor cerebri. What I really had was an AV malformation that led to aneurysm. So I went like this for about a little over a year. Now it affected my optical nerves. With this stem cells, is there something where they would do like an injection to the optical nerve to help it regrow, so I might able to get my eyesight back? You know-
+I have a question. I was diagnosed with migraine headaches at the beginning. It wasn't that, and they diagnosed me with pseudotumor cerebri. What I really had was an AV malformation that led to aneurysm. So I went like this for about a little over a year. Now it affected my optical nerves. With this stem cells, is there something where they would do like an injection to the optical nerve to help it regrow, so I might able to get my eyesight back? You know, because-
 
 [02:51:56] Art Bell:  
 I think the answer to that is going to be a yes, and we're almost out of time, Doctor.

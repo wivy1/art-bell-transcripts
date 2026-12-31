@@ -149,7 +149,10 @@ No, it's not all over. The recommendation the president started a time running. 
 When you count now, how does it come out?
 
 [00:16:48] Harry Reid:  
-Well, President Clinton, when he vetoed the last time they tried to do this under a different statutory framework, we were able to get 33 Democrats and two Republicans. With Senator Ensign there now, who is a Republican, we're hopeful that we're going to get more. I'm working hard on the Democrats. He's working hard on the Republicans, and our goal is to get 51. That's what we need. We're not there yet. We're probably in the 37 or 38, or 38, something like that.
+Well, President Clinton, when he vetoed the last time they tried to do this under a different statutory framework, we were able to get 33 Democrats and two Republicans. With Senator Ensign there now, who is a Republican, we're hopeful that we're going to get more. I'm working hard on the Democrats. He's working hard on the Republicans, and our goal is to get 51. That's what we need. We're not there yet. We're probably in the 37 or 38, something like that.
+
+[00:17:15] Art Bell:  
+Mm-hmm.
 
 [00:17:16] Harry Reid:  
 But we have a lot of things to do. We hope to be able to change people's minds. The two senators from Utah certainly should try to help us because they know what it's like to have nuclear waste jammed down their throat. They tried to do it in Indian reservation there. We have great expectations for the two senators from Vermont, who haven't voted with us before, and that's an extremely environmentally conscious state. We hope that there are two Democrats there, or I should say a Democrat and an independent in New Hampshire. We have hopes there. That's turned into an extremely environmentally conscious state. So anyway, we're working on all kinds of things to get the numbers up to 51.
@@ -554,10 +557,7 @@ I'm sure not.
 See, and I mean, look how far we've come in that. People are out there. You get the emails. I get the emails. I get the letters. You get the letters. It is making a difference. But you know, I've really stopped. I said to lecture audiences 10 years ago, that I had resigned as caretaker of the universe,
 
 [00:47:18] Brad Steiger:  
-And, you know, I see now that it's where each of us-we each have to make that choice-and it's for us as individuals to have that goal.
-
-[00:47:30] Brad Steiger:  
-And maybe the greater society will always turn a deaf ear. Maybe that's the way it's supposed to be, but that doesn't mean we should be discouraged from keeping getting the message out. And of course, I made it very simplistic. I mean, there's all kinds of things in the book. I mean, it's a big fat book, but
+And, you know, I see now that it's where each of us-we each have to make that choice-and it's for us as individuals to have that goal. And maybe the greater society will always turn a deaf ear. Maybe that's the way it's supposed to be, but that doesn't mean we should be discouraged from keeping getting the message out. And of course, I made it very simplistic. I mean, there's all kinds of things in the book. I mean, it's a big fat book, but
 
 [00:47:45] Art Bell:  
 Right. But still, that's the central.
@@ -1695,6 +1695,9 @@ Oh, here's one for you, Brad. There is a scientist I heard Whitley interviewing 
 [01:39:40] Brad Steiger:  
 No. So we have a natural phenomenon which is very difficult to explain at this moment in space and time, and then we have what I think we are believing and conceding is a spiritual phenomena.
 
+[01:39:53] Art Bell:  
+Huh.
+
 [01:39:53] Brad Steiger:  
 The orbs from the other side that represent either the vehicles with which the visitors, the other travel or manifest, and then the spirit of those who have gone to the other side.
 
@@ -2422,7 +2425,13 @@ All right, listen, everybody. I have never in my life seen anything like this ma
 Now, Senator Harry Reid actually does come from a smaller town than I do, Searchlight, Nevada. From humble beginnings in the tiny town of Searchlight to the second highest-ranking Democrat in the U.S. Senate, Harry Reid has distinguished himself as a fighter for Nevadans and all American families in the corridors of power in Washington D.C. Recognizing his trajectory in public service, the Las Vegas Sun said that Reid quote has gone from underdog to the Senate's top dog end quote Parade magazine, the nation's largest weekly, identified Senator Reid as one of a handful of leaders in Washington who possesses quote integrity and guts end quote. The Nevadans first elected him to the Senate in 1986, and he has developed a reputation as a consensus builder and a very, very accomplished legislator. He is my senator in Washington. And here's something, just a partial statement. I won't read it all because really he can tell you about it. But this was a statement by Senator Reid, Friday, February 15th. Quote: Today, President Bush has betrayed our trust and endangered the American public by deciding to ship 77,000 tons of nuclear waste across the entire country and store it at Yucca Mountain, Nevada. As a candidate for president, George W. Bush declared, quote: "I believe sound science, not politics, must prevail in Washington. Must prevail in the designation of any high-level nuclear waste repository, and Washington as well. As president, I would not sign legislation that would send nuclear waste to any proposed site unless it's been deemed scientifically safe." End quote. He said this while campaigning in Nevada in May of 2000. You know, he was here in Nevada. Said that, didn't ask us to read his lips, but asked us to believe him. Nevadans did. George W. Bush would not be president without having received Nevada's votes in the electoral college. You remember that debacle of an election that we had. Well, without Nevada, it would not have been President Bush, and without that promise, I doubt that he would have had Nevada here. From I'm not sure exactly where. Maybe at home in Searchlight is Senator Harry Reid, Senator.
 
 [02:09:12] Harry Reid:  
-Yes, I am in Searchlight. I have a home in there, here, I should say, and that's where I am.
+Yes, I am in Searchlight. I have a home in there.
+
+[02:09:16] Art Bell:  
+And-
+
+[02:09:16] Harry Reid:  
+Here, I should say, and that's where I am.
 
 [02:09:17] Art Bell:  
 At home. All right. Well, as you well know, your little town is actually smaller than mine Pahrump.
@@ -2446,13 +2455,19 @@ Well, from the time that he made that statement till today, the science has been
 Oh, great!
 
 [02:11:37] Harry Reid:  
-So President Bush simply should not have done this. We learn we learn in Time Magazine that came out today that he was you know we're trying to get rid of soft money you know corporate money,
+So President Bush simply should not have done this. We learn we learn in Time Magazine that came out today that he was you know we're trying to get rid of soft money you know corporate money.
 
 [02:11:49] Art Bell:  
-And
+Mm.
 
 [02:11:49] Harry Reid:  
-So Time Magazine has gone into a review as to what money President Bush took in soft money and $25,000. We know that he took from the Nuclear Energy Institute Energy Institute, the same group of people that's trying to put nuclear waste in Nevada, so he had plenty of information not to do what he did. Just just up, just withhold what he was doing until he had some evidence to show there was sound science. He didn't wait to do that. I think it was unfair. I think he misled the American, not only the people of Nevada, but the American people. This. I'll stop by just saying this. The number one issue in America today, with every environmental group. Now, you on any issue, you usually get some environmental groups that don't always agree one way or the other. But here, they all agree that transportation of nuclear waste cannot be done safely.
+And so Time Magazine has gone into a review as to what money President Bush took in soft money and $25,000. We know that he took from the Nuclear Energy Institute Energy Institute, the same group of people that's trying to put nuclear waste in Nevada, so he had plenty of information not to do what he did. Just just up, just withhold what he was doing until he had some evidence to show there was sound science. He didn't wait to do that. I think it was unfair. I think he misled the American, not only the people of Nevada, but the American people. This. I'll stop by just saying this. The number one issue in America today, with every environmental group. Now, you on any issue, you usually get some environmental groups that don't always agree one way or the other.
+
+[02:12:34] Art Bell:  
+Right.
+
+[02:12:34] Harry Reid:  
+But here, they all agree that transportation of nuclear waste cannot be done safely.
 
 [02:12:39] Art Bell:  
 What are the options? What else could be done besides sending it out here to us.
@@ -2542,10 +2557,7 @@ And how long will this stuff have to be safely stored?
 Yucca Mountain. Yeah. Okay. Where are we? Realistically, politically, is it all over, or what are the options that are ahead of us, if any?
 
 [02:19:15] Harry Reid:  
-No, it's not all over. The recommendation the president started a time running. The governor of Nevada now has till about the middle of April to veto this. He will do that probably on early April. It'll come to Congress, and Congress has 90 days to act on it.
-
-[02:19:31] Harry Reid:  
-Both houses of Congress have to override Guinn's veto. Governor Guinn's veto. The House of Representatives is a lost cause. That will happen automatically. But it's not going to happen automatically in the Senate. Senator Ensign and I. He's the other senator from Nevada. We're going to. He's a Republican. I'm a Democrat. We're going to work to try to get some more votes.
+No, it's not all over. The recommendation the president started a time running. The governor of Nevada now has till about the middle of April to veto this. He will do that probably on early April. It'll come to Congress, and Congress has 90 days to act on it. Both houses of Congress have to override Guinn's veto. Governor Guinn's veto. The House of Representatives is a lost cause. That will happen automatically. But it's not going to happen automatically in the Senate. Senator Ensign and I. He's the other senator from Nevada. We're going to. He's a Republican. I'm a Democrat. We're going to work to try to get some more votes.
 
 [02:19:50] Art Bell:  
 When you count now, how does it come out?
@@ -2711,8 +2723,11 @@ Well, on many days you live near it. You know, you can drive toward Henderson or
 [02:38:02] Harry Reid:  
 Or when I come back to Nevada, you know, I commute from Searchlight to Vegas, and then of course fly to Reno.
 
+[02:38:08] Art Bell:  
+Mm-hmm.
+
 [02:38:08] Harry Reid:  
-I did want to say, and I'm you know I'm not promoting any of your products, but I'm going to make a call tomorrow to this radio, I need a good radio out here because you know that we depend a lot on radio in Searchlight. So I'm glad glad I listened for no other reason than to get that number for the radio.
+And I did want to say, and I'm you know I'm not promoting any of your products, but I'm going to make a call tomorrow to this radio, I need a good radio out here because you know that we depend a lot on radio in Searchlight. So I'm glad glad I listened for no other reason than to get that number for the radio.
 
 [02:38:24] Art Bell:  
 There you go. Well, all right. I guess everybody. What can we do? I guess the next question is, what can everybody do across country that's worried about what's happening? What can we do?

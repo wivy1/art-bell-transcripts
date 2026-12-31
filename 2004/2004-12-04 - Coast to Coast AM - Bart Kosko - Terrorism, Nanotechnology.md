@@ -957,7 +957,7 @@ I don't know about owning the world, Art, but it's a lot of power. And
 Well, what do most people do with power?
 
 [01:23:56] Bart Kosko:  
-I realize that. And there's a there's 192 countries signed up at the UN, and it's like the high school or grade school playground at times-a slugout. Every country wants to get ahead, and most are kind of locked in a stalemate with their neighbors and ancient grudges and all sorts of things that we really, fortunately, don't have over here. At least, to the extent that other countries do, it's a big concern. But I do want to point out also that a lot of the efforts recently in Congress to limit studies on cloning, for example, and stem cell research have the net effect, Art, of simply transferring the technological advantage abroad.
+I realize that. They- And there's a- there's 192 countries signed up at the UN, and there's- it's like the high school or grade school playground at times-a slugout. Every country wants to get ahead, and most are kind of locked in a stalemate with their neighbors and ancient grudges and all sorts of things that we really, fortunately, don't have over here. At least, to the extent that other countries do, it's a big concern. But I do want to point out also that a lot of the efforts recently in Congress to limit studies on cloning, for example, and stem cell research have the net effect, Art, of simply transferring the technological advantage abroad.
 
 [01:24:33] Art Bell:  
 Yes.
@@ -1584,7 +1584,7 @@ We have them at USC.
 I beg your pardon.
 
 [02:08:51] Bart Kosko:  
-We have them at USC. My colleagues have a hippocampus chip and other devices that interface directly with neurons. There's an increasing number of implants, from retinal implants of chips, and even into cortex, and the beginnings of experiments. I think you're referring to of using focus thought to make decisions and trying those out with people who are fully disabled.
+We have them at USC. We have- My colleagues have a hippocampus chip and other devices that interface directly with neurons. There's an increasing number of implants, from retinal implants of chips, and even into cortex, and the beginnings of experiments. I think you're referring to of using focus thought to make decisions and trying those out with people who are fully disabled.
 
 [02:09:13] Art Bell:  
 Well, or in a fighter plane, for example, using thought to control weapons systems and the flight characteristics of the airplane, professor.
@@ -1908,7 +1908,13 @@ Hi. My name is Tom. I'm from New Jersey.
 Yo.
 
 [02:27:54] Caller 10 (Tom):  
-I had a question. Would it be feasible if a terrorist came over with a as a walking Petri dish and infecting everyone he could?
+I had a question. Would it be feasible if a terrorist came over with a as a walking Petri dish-
+
+[02:28:03] Art Bell:  
+Hmm.
+
+[02:28:04] Caller 10 (Tom):  
+And infecting everyone he could?
 
 [02:28:08] Art Bell:  
 Yeah. Okay. Your question is exceedingly clear, Professor. In other words, infect a terrorist with something so that he is the weapon himself. It's something new. He's got it. He's going to expire from it, but before he does, he's going to pass it on.
@@ -2315,7 +2321,7 @@ No, we learn from our mistakes. We learn from the explosions. We make better pro
 So, so-
 
 [02:52:42] Bart Kosko:  
-The threat of litigation is important to achieve that.
+And the threat of litigation is important to achieve that.
 
 [02:52:46] Art Bell:  
 At some future date, some cell phone executive may sit in front of a Senate committee and say, "Some cell phones had to explode for this industry to advance."

@@ -233,7 +233,19 @@ That's a scientific kind of family.
 Oh yeah,
 
 [00:26:24] Art Bell:  
-That's like the man I had on the air the other night. Yeah, brilliant man, one of our nation's top theoretical physicists and astronomers, but dead cold on anything after we kick the bucket.
+That's like the man I had on the air the other night.
+
+[00:26:26] Caller 4 (Margaret):  
+Yes, that's right.
+
+[00:26:26] Art Bell:  
+Brilliant man, one of our nation's top theoretical physicists-
+
+[00:26:30] Caller 4 (Margaret):  
+Mm-hmm.
+
+[00:26:30] Art Bell:  
+And astronomers, but dead cold on anything after we kick the bucket.
 
 [00:26:35] Caller 4 (Margaret):  
 That's right.
@@ -245,7 +257,25 @@ Dead cold.
 Well, when you have an experience like that, I think, and I've really enjoyed Dannion Brinkley so much too. He's then brought many a bright spot to some kind of dismal times as my mother's had Alzheimer's, and whenever I hear some of his talks, I you know, he's just a wonderful storyteller. Firstly, and just you know brings such hope and.
 
 [00:27:02] Art Bell:  
-He does indeed. He does. Well, all right. In terms of you know what happened to you, I'm going to take a shot at it here, loosely. All right. Here it is. I think maybe that could have been any of. Maybe this won't help you, but it could. Probably one of the things that you described, either it was grandmother herself making her presence known to you, or I suppose it could have been somebody who or something that came to get her. I'd probably go for the first one. And you know, a slight caveat here. Imagine the possibility that it could have been manifested from your own id. We all have to consider those possibilities. Even my guests coming up tonight have to consider the possibility, because you see, I believe that what they're actually recording on tape is it's for real. There's no hokey pokey here. There's no baloney. What's being recorded on tape is real. However, you have to imagine that they're going out with what in their heads, with the intent of recording the voices of the dead, right? So who is to say that their own active, alive, thinking brains do not manifest this on the tape? That has to be considered as one of the possibilities, as you may have manifested the event that you connect with your grandmother. Now, on the day that my dad died, you may recall he had cancer for some time, and on the day that he died, I got the news, you know, very in the middle of the nightish kind of news, and early the next morning, a very unusual thing happened that's never happened before nor since, and that is, a small bat landed on my front porch, and this bat was a baby bat, and it just stayed there. It wasn't hurt. It didn't hit anything. It just, for whatever reason, in its little bat head decided to land on my front porch, right, not up, not hanging, as it could have, but down, right in front of our door. This little tiny baby bat, and my wife scooped him up and took him into the shade. You know, this was in the desert when it was hot, and we didn't want him hot, so we took him around to our breezeway and we put him in the shade. And the little bat stayed there all day long. And when nightfall came, the little bat went away. That happened the day my dad died. So I don't know. What do you think? Wildcard line, you're on the air.
+He does indeed.
+
+[00:27:03] Caller 4 (Margaret):  
+He does.
+
+[00:27:03] Art Bell:  
+Well, all right. In terms of you know what happened to you-
+
+[00:27:05] Caller 4 (Margaret):  
+Mm-hmm.
+
+[00:27:06] Art Bell:  
+I'm going to take a shot at it here, loosely.
+
+[00:27:08] Caller 4 (Margaret):  
+Okay.
+
+[00:27:08] Art Bell:  
+All right. Here it is. I think maybe that could have been any of. Maybe this won't help you, but it could. Probably one of the things that you described, either it was grandmother herself making her presence known to you, or I suppose it could have been somebody who or something that came to get her. I'd probably go for the first one. And you know, a slight caveat here. Imagine the possibility that it could have been manifested from your own id. We all have to consider those possibilities. Even my guests coming up tonight have to consider the possibility, because you see, I believe that what they're actually recording on tape is it's for real. There's no hokey pokey here. There's no baloney. What's being recorded on tape is real. However, you have to imagine that they're going out with what in their heads, with the intent of recording the voices of the dead, right? So who is to say that their own active, alive, thinking brains do not manifest this on the tape? That has to be considered as one of the possibilities, as you may have manifested the event that you connect with your grandmother. Now, on the day that my dad died, you may recall he had cancer for some time, and on the day that he died, I got the news, you know, very in the middle of the nightish kind of news, and early the next morning, a very unusual thing happened that's never happened before nor since, and that is, a small bat landed on my front porch, and this bat was a baby bat, and it just stayed there. It wasn't hurt. It didn't hit anything. It just, for whatever reason, in its little bat head decided to land on my front porch, right, not up, not hanging, as it could have, but down, right in front of our door. This little tiny baby bat, and my wife scooped him up and took him into the shade. You know, this was in the desert when it was hot, and we didn't want him hot, so we took him around to our breezeway and we put him in the shade. And the little bat stayed there all day long. And when nightfall came, the little bat went away. That happened the day my dad died. So I don't know. What do you think? Wildcard line, you're on the air.
 
 [00:29:57] Caller 5 (George):  
 Yes. Good evening, Art.
@@ -458,7 +488,19 @@ So, it's like everything else. You got to kind of weigh it a little bit. I mean,
 Yeah, but we could do what they do in Arizona, where they bivouac them in these army camps.
 
 [00:40:51] Art Bell:  
-Well, you really did, right? But yeah, well, sure I did. But that's not for hardcore people. You know, that that bivouac thing-that's for short-time county or state kind of offenders, level people who didn't do murders and rapes and all that sort of thing. But if you're running out, the security would be too loose.
+Well-
+
+[00:40:52] Caller 7:  
+You've seen that, right?
+
+[00:40:52] Art Bell:  
+They really have, but the- Yeah, well, sure I did. But that's not for hardcore people. You know, that that bivouac thing-that's for short-time county or state kind of offenders, level people who didn't do murders and rapes and all that sort of thing.
+
+[00:41:07] Caller 7:  
+But if you're running out of-
+
+[00:41:07] Art Bell:  
+The security would be too loose.
 
 [00:41:09] Caller 7:  
 If you're running out of room, it's a good way to start. I mean, because you have to protect society. If you're going to let people off, even though they're habitual criminals because they did something minor, they're just going to victimize another person. How many stories do we have to hear that somebody got out of jail and killed somebody else when they should have been in there?
@@ -586,8 +628,11 @@ Yes, we have.
 [00:51:16] Art Bell:  
 It seems to me. And then if you really wanted to go into the investigation mode, you'd go back and find a recording of that person when they were alive and compare waveforms. And if you got a match, you'd have a pretty strong argument.
 
-[00:51:29] Brendan Cook:  
-Yes, we would. Oh, definitely.
+[00:51:29] Barbara McBeath:  
+Yes, we would.
+
+[00:51:30] Brendan Cook:  
+Oh, definitely.
 
 [00:51:31] Art Bell:  
 Right.
@@ -920,7 +965,10 @@ Okay.
 And this was recorded by GIS member Barry, and we had been investigating this building in the dark, and someone had just turned on the lights when he recorded this voice. It sounds like a young child. There was no children there in the building, and it says it's dark in here.
 
 [01:10:09] Art Bell:  
-There we go. There's no mistaking that. There's no two ways about that. That is not even close to or could guess to be a an adult voice. That is a child. Yes.
+There we go. There's no mistaking that. There's no two ways about that. That is not even close to or could guess to be a an adult voice. That is a child.
+
+[01:10:32] Brendan Cook:  
+Yes.
 
 [01:10:33] Barbara McBeath:  
 You can tell the way he pronounces his words.
@@ -1367,7 +1415,19 @@ Oh yeah. Oh my God, that's clear. That's so clear. That's a, clearly a child say
 The room is always cold. It is. I mean, just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
 [01:36:02] Art Bell:  
-That's interesting. I really hear something else with that in two different places. In the middle of what she was saying, I really thought I could hear the same child's voice start to say, something. Yes. You also heard that?
+That's interesting. I really hear something else with that in two different places. In the middle of what she was saying, I really thought I could hear the same child's voice start to say-
+
+[01:36:13] Barbara McBeath:  
+Start to say something.
+
+[01:36:14] Art Bell:  
+Something.
+
+[01:36:15] Brendan Cook:  
+Yes.
+
+[01:36:15] Art Bell:  
+You also heard that?
 
 [01:36:17] Barbara McBeath:  
 Yes.
@@ -1408,8 +1468,17 @@ Yes.
 [01:37:04] Barbara McBeath:  
 Oh, it's that disposable camera.
 
-[01:37:06] Art Bell:  
-Yeah, it's the camera. Disposable camera. Okay. Oh, really?
+[01:37:06] Brendan Cook:  
+Yeah, it's the camera that's being wound.
+
+[01:37:07] Barbara McBeath:  
+It's a disposable camera.
+
+[01:37:08] Art Bell:  
+Okay. Oh, wow.
+
+[01:37:09] Brendan Cook:  
+Yeah, but really-
 
 [01:37:10] Barbara McBeath:  
 But it sounds like it. It laughs. It's like there's a giggle in there when she's talking.

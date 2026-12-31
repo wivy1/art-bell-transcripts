@@ -241,13 +241,19 @@ So they lost their funding, and through some phone calls I made, and one thing l
 Good Lord!
 
 [00:31:06] Robert Bigelow:  
-So that's a good thing because these every launch is very expensive. So any time that you could triple the value, the volume of space, you kind of triple the value, so to speak, of the module itself and on per launch. So you're putting that each launch to very good use. And so, that's part of the value of these systems is the volume that they can carry. The other value is the safety, because of the shielding involved, and also because of the designs for our radiation protection. These systems are safer to be inside than the conventional construction of aluminum solid aluminum structure is.
+So that's a good thing because these every launch is very expensive. So any time that you could triple the value, the volume of space, you kind of triple the value, so to speak, of the module itself and on per launch. So you're putting that each launch to very good use. And so, that's part of the value of these systems is the volume that they can carry. The other value is the safety, because of the shielding involved, and also because of the designs for our radiation protection. These systems are safer to be inside than the conventional construction of aluminum solid aluminum structure is. Both from a-
 
 [00:31:52] Art Bell:  
-Okay, can you is it reasonable for you to explain the difference, or are we getting into guarded?
+Okay, can you is it reasonable for you to explain the difference, or are we getting into guarded territory?
 
 [00:31:57] Robert Bigelow:  
-Oh no, no, no. We can do that in fairly kind of you know general terms. I can't name names of materials and things like that. Okay, we can in general terms because there's all already quite a bit out in the literature on this.
+Oh no, no, no. We can do that in fairly kind of you know general terms. I can't name names of materials and things like that.
+
+[00:32:05] Art Bell:  
+Okay.
+
+[00:32:05] Robert Bigelow:  
+But we can in general terms because there's already quite a bit out in the literature on this.
 
 [00:32:10] Art Bell:  
 Okay, how much safer?
@@ -1132,16 +1138,22 @@ Quite well, thank you.
 Great. Well, I just want to say it's great to have you back in this country. By the way, it's a couple months you've been here, but Mr. Bigelow, I know you have your place out in the desert there as well. I was wondering if any, like, if he had any plans of having a certain kind of colony or like setting up a country there in the future for next generations. When the next comment is also if any-
 
 [02:12:15] Art Bell:  
-I'm not sure I got that one straight. What was the question again?
+I'm not sure I got that one straight. What was the question again? Setting up a-
 
 [02:12:19] Caller 1 (Marcus):  
-Setting up. Basically, I know he's talking about private businesses and you know company or countries and things interested in going there. And I was wondering if there's any plans to like have a some kind of country actually or things set up on the station that he is building. And the next comment would be just basically, have any secret societies or secret police been monitoring him, and have any of these people been talking about trying to get that for themselves?
+Basically, I know he's talking about private businesses and you know company or countries and things interested in going there. And I was wondering if there's any plans to like have a some kind of country actually or things set up on the station that he is building. And the next comment would be just basically, have any secret societies or secret police been monitoring him, and have any of these people been talking about trying to get that for themselves?
 
 [02:12:52] Art Bell:  
 Okay, I'm still not sure I got the first question, Robert. Did you?
 
 [02:12:57] Robert Bigelow:  
-Well, I'll take a stab at it. I guess you know we're the space now has evolved into less of a question mark in terms of can it possibly happen for us? To oh my gosh, okay, it looks like it has a good chance. And what do we do for how do we prepare for success? And what is the business program like? And who are those prospective clients going to be? And so if we look at who's going to populate, yes, we've looked a lot at who the prospects are to populate these complexes, and all of that, however, is orchestrated in the context of a business plan that would be respectable if you were to present it to a banker or to a Wall Street person. It has to have enough integrity that it's going to stand on its own feet and be able to be conscripted if necessary into a stock market offering situation or a portion of it, or that it has borrowing capabilities and it has the kind of horsepower that that provides. Now, we have not we don't we're not in contact with any kind of esoteric groups that are overseeing what we do, and probably they're so good at that that we don't even we're not aware that they are peering into what we're doing. We're fairly transparent, you know. We folks wouldn't have to look too hard, the NSA or anybody else, into what we're doing. CIA. I mean, we're pretty transparent, and-
+Well, I'll take a stab at it, I guess. You know, we're-
+
+[02:13:00] Art Bell:  
+Okay.
+
+[02:13:04] Robert Bigelow:  
+The space now has evolved into less of a question mark in terms of can it possibly happen for us? To oh my gosh, okay, it looks like it has a good chance. And what do we do for how do we prepare for success? And what is the business program like? And who are those prospective clients going to be? And so if we look at who's going to populate, yes, we've looked a lot at who the prospects are to populate these complexes, and all of that, however, is orchestrated in the context of a business plan that would be respectable if you were to present it to a banker or to a Wall Street person. It has to have enough integrity that it's going to stand on its own feet and be able to be conscripted if necessary into a stock market offering situation or a portion of it, or that it has borrowing capabilities and it has the kind of horsepower that that provides. Now, we have not we don't we're not in contact with any kind of esoteric groups that are overseeing what we do, and probably they're so good at that that we don't even we're not aware that they are peering into what we're doing. We're fairly transparent, you know. We folks wouldn't have to look too hard, the NSA or anybody else, into what we're doing. CIA. I mean, we're pretty transparent, and pretty-
 
 [02:14:36] Art Bell:  
 Have you become aware of any surveillance at all?

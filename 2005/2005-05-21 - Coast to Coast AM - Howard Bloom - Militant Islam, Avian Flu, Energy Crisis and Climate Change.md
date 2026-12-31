@@ -562,7 +562,7 @@ Yeah, I can't remember. I'm not sure.
 Anyway, he's sort of retired away from Nevada and away from all of this. But yes, he staunchly maintains his story, what he saw, what he did. He doesn't enlarge on it. He hasn't magnified the story over the years, it's still the same story, and you either believe him, I guess, or not.
 
 [00:40:35] Caller 9 (Alan):  
-Yeah, I believe him. I saw it. I wish I had more people that saw it. I wish my wife was with me or someone. The only other thing I'd like to talk about is this fellow from Rolling Stone magazine you had on the other day. Talked about gasoline and the future of energy.
+Yeah, I believe him. I saw it. I wish I had more people that saw it. I wish my wife was with me or someone. The only other thing I'd like to talk about is this fellow from Rolling Stone magazine you had on the other day. Talked about gasoline and the future of energy and-
 
 [00:40:50] Art Bell:  
 The Long Emergency.
@@ -1072,9 +1072,15 @@ Right.
 And I'm beginning to read stories now of scientists suggesting we're facing the strong possibility, stronger each time I read the story, of a pandemic.
 
 [01:35:07] Howard Bloom:  
-Yes, and that's been a real heavy-duty fear for a long, long time, and it basically comes down to this: there are two massive communities of life on this planet. There's the multicellular family of life, and we're a part of that. Mice are a part of that. Cockroaches are a part of that. And there's the unicellular family of life, which is far more numerous than we are. The number of different species. We counted 11 million species, and then realized about six months ago that we'd undercounted dramatically. And these bacterial- our bacterial brothers because they are our brothers. We all came from bacterial foremothers 3.5 billion years ago. That these bacterial relatives of ours do research and development so much faster than we do that it is ridiculous. It's absolutely ridiculous. They invented antibiotics because they make war with each other and they use weapons of mass destruction. They use chemical weapons. Those are weapons we stole, and we call them antibiotics. Well, guess what? Because these things do research and development so fast, and we come up with a new antibiotic within 10 to 15 years, they've got a way around it.
+Yes, and that's been a real heavy-duty fear for a long, long time, and it basically comes down to this: there are two massive communities of life on this planet. There's the multicellular family of life, and we're a part of that. Mice are a part of that. Cockroaches are a part of that. And there's the unicellular family of life, which is far more numerous than we are. The number of different species. We counted 11 million species, and then realized about six months ago that we'd undercounted dramatically. And these bacterial- our bacterial brothers because they are our brothers. We all came from bacterial foremothers 3.5 billion years ago. That these bacterial relatives of ours do research and development so much faster than we do that it is ridiculous. It's absolutely ridiculous. They invented antibiotics because they make war with each other and they use weapons of mass destruction. They use chemical weapons.
 
-So now the fact is, we also work in tremendous companionship with them. There, you and I consist of 100 trillion cells each. 50 trillion of the cells that make up you, and 50 trillion of the cells that make up me-half of our cells don't even claim to be part of us. They are bacterial colonies living in our gut, living in our skin, living in our throat. They garrison us. They are our protective troops. They also take the food that you and I think we can eat, but we can't, like a chocolate éclair, and they turn it into stuff we can eat. They digest it. They turn out our vitamins, many of our vitamin B's. They turn out our vitamin P. They turn out our vitamin K. We can't exist without these microbial companions. But the fact is that some of them prefer eating us to feeding us. And yes, we have a serious problem. The greatest experts on pandemics and on the avian flu, especially I forget his name. He's down at St. Jude in Memphis, I think it is. But these people have been predicting a pandemic that could wipe out as many as 2 billion human beings.
+[01:36:01] Art Bell:  
+Mm-hmm.
+
+[01:36:01] Howard Bloom:  
+Those are weapons we've stolen. We call them antibiotics. Well, guess what? Because these things do research and development so fast, and we come up with a new antibiotic within 10 to 15 years, they've got a way around it.
+
+So now the fact is, we also work in tremendous companionship with them. There- Art, you and I consist of 100 trillion cells each. 50 trillion of the cells that make up you, and 50 trillion of the cells that make up me-half of our cells don't even claim to be part of us. They are bacterial colonies living in our gut, living in our skin, living in our throat. They garrison us. They are our protective troops. They also take the food that you and I think we can eat, but we can't, like a chocolate éclair, and they turn it into stuff we can eat. They digest it. They turn out our vitamins, many of our vitamin B's. They turn out our vitamin P. They turn out our vitamin K. We can't exist without these microbial companions. But the fact is that some of them prefer eating us to feeding us. And yes, we have a serious problem. The greatest experts on pandemics and on the avian flu, especially I forget his name. He's down at St. Jude in Memphis, I think it is. But these people have been predicting a pandemic that could wipe out as many as 2 billion human beings.
 
 [01:37:18] Art Bell:  
 That's right.
@@ -1362,7 +1368,7 @@ But one thing that I haven't been able to scope out is what the oil companies ar
 Well, you're the one who told me that we don't think past the next quarter. So why are you at all optimistic?
 
 [02:02:01] Howard Bloom:  
-You have a very good point because these are things that are going to be healthy for these companies 7, 10, and 15 years from now. And every company president in America is afraid for his very toes if he doesn't show a quarterly profit, a big quarterly profit.
+You have a very good point because these are things that are going to be healthy for these companies 7, 10, and 15 years from now. And every company president in America is afraid for his very tuchus if he doesn't show a quarterly profit, a big quarterly profit.
 
 [02:02:18] Art Bell:  
 That's right.
@@ -1635,10 +1641,22 @@ Well, you know, maybe it's time for me and you to do something that I know I hav
 Yeah, it actually was a puzzle to me, Howard, that it was so. It was almost not even a part of the last presidential race. I mean, it wasn't even a part of the debate. It was a total puzzle to me.
 
 [02:23:42] Howard Bloom:  
-But I think what you're proving, Art, with this show and with the kind of response that we're getting, even though we've just barely started and taken calls, is that everybody, every single one of us, knows how important the energy issue is, and that it is the core issue of the day. And if that's what the Democratic Party addresses in an optimistic way with techno lust because you know we all stop dead in our tracks when we see a window full of the latest techno goodies.
+But I think what you're proving, Art, with this show and with the kind of response that we're getting, even though we've just barely started and taken calls, is that everybody, every single one of us, knows how important the energy issue is, and that it is the core issue of the day. And if that's-
+
+[02:23:57] Caller 14:  
+Ar-
+
+[02:23:58] Howard Bloom:  
+What the Democratic Party addresses in an optimistic way with techno lust because you know we all stop dead in our tracks when we see a window full of the latest-
+
+[02:24:08] Caller 14:  
+Hey, Art?
+
+[02:24:08] Howard Bloom:  
+Techno goodies.
 
 [02:24:09] Art Bell:  
-Yes,
+Yes, caller.
 
 [02:24:09] Caller 14:  
 Can I ask one more quick question? What I've heard, and I don't know much about this. Maybe Howard can expound on it, and I'll let you go. I hear a lot of the more conservative, more Republicans talking about this new technology of horizontal drilling. If Howard could expound on that,

@@ -1298,13 +1298,13 @@ I knew they didn't. I knew it was a lie. I had a Vatican intelligence officer co
 Oh, you did.
 
 [01:09:47] Kathleen Keating:  
-I did, and even to the page count of how many pages they were going to release, and that it was an outright lie. In the, I ran the Bible code on it, and it said that the Fatima Third Secret was a fake release by Rome to dupe the public. And I also
+I did, and even to the page count of how many pages they were going to release, and that it was an outright lie. In the, I ran the Bible code on it, and it said that the Fatima Third Secret was a fake release by Rome to dupe the public. And I also-
 
 [01:10:05] Art Bell:  
 It said specifically that?
 
-[01:10:07] Kathleen Keating:  
-Yes, it said that, and even more shocking was Father Martin's code, which are you ready for this? It says Martin Malachi Priest, secret, cast out demons. It describes him there. That. That he was killed.
+[01:10:06] Kathleen Keating:  
+It said that. Yes, it said that, and even more shocking was Father Martin's code, which are you ready for this? It says Martin Malachi Priest, secret, cast out demons. It describes him there. That. That he was killed.
 
 [01:10:33] Art Bell:  
 Well, I heard rumors that he was pushed.
@@ -1622,7 +1622,7 @@ So I guess it would depend for me on how serious I thought the anthrax threat wa
 Well, most of the anthrax problems can be curbed with antibiotics. We do have that Russian strain that only Cipro will touch, and then there's the other strain that you can die, nothing will help you if you don't act quickly. So I think it's something. I'm not going to tell people not to take the vaccine, but I think that people should read about it and really make an informed decision.
 
 [01:22:42] Art Bell:  
-Well, right now they don't. They can't make a decision. There's nobody giving that.
+Well, right now they don't. They can't make a decision. There's nobody giving that vaccination.
 
 [01:22:47] Kathleen Keating:  
 Oh, I know because it's not approved. But we are seeing a lot of vaccines being developed, and I'm really skeptical about them because of the information I found out about various things like West Nile and Ebola, and the fact that they have been manufactured, and we know that someone's going to be reaping the benefits for these vaccines for the diseases that they've created.
@@ -1811,7 +1811,13 @@ I find 90%.
 Uh-huh. Then that's it's almost like saying almost all knowledge is in there.
 
 [01:29:15] Kathleen Keating:  
-It is the book of knowledge, I believe, because it it's just it's incredible. Now, we each have five paths to our lives, and the Bible code accounts for that because free will's a witch, you know. It's terrible. People make their minds up about different things. They get married. They get divorced. But you'd be surprised, Art. I mean, you've got spouses, and they're not in your code. Say because I didn't run that. That's personal to you. But people have that. Their first spouse, second spouse, whatever. Deaths are listed. Death delayed. It's amazing.
+It is the book of knowledge, I believe, because it it's just it's incredible. Now, we each have five paths to our lives, and the Bible code accounts for that because free will's a witch, you know. It's terrible. People make their minds up about different things. They get married. They get divorced.
+
+[01:29:29] Art Bell:  
+Mm-hmm.
+
+[01:29:29] Kathleen Keating:  
+But you'd be surprised, Art. I mean, you've got spouses, and they're not in your code, per se, because I didn't run that. That's personal to you. But people have that. Their first spouse, second spouse, whatever. Deaths are listed. Death delayed. It's amazing.
 
 [01:29:45] Art Bell:  
 Death delayed.

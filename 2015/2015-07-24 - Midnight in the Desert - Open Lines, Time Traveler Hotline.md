@@ -2547,7 +2547,7 @@ Oh, hi.
 Hi.
 
 [02:10:22] Caller 25:  
-I just turned off my device. Hi.
+Yeah, I just turned off my device. Hi.
 
 [02:10:24] Art Bell:  
 Bless you.

@@ -1161,7 +1161,13 @@ And if money fails, if the means of payment should fail, we go back to barter in
 Well, while the third world nations or the third tier are the least prepared, isn't it true that if there is actually a collapse, they are the best prepared to weather it, and we are the least prepared to weather it in the sense that we are so dependent upon the very technology that could be going down the drain?
 
 [01:51:44] Gary North:  
-I think that is the case. There are intermediate countries. The ones that you can say are the most threatened. The most threatened country is Japan. They import 100% of their oil. They import most of their food. They live on exports. Their banks are the biggest in the world. They're the least liquid in the world. They've been going through nine years almost now of recession. Japan is the most vulnerable country from the point of view of strictly economics. Now I think there are other countries militarily: Taiwan, South Korea, Israel. These countries have military problems that they've got to deal with. But if you're talking pure economics, Japan is going to be the big loser in this thing. So I would say, yeah, that probably is the right assessment. That the bigger they are, the harder they fall. The more heavily dependent they are on the division of labor, the more at risk they are.
+I think that is the case. There are intermediate countries. The ones that you can say are the most threatened. The most threatened country is Japan. They import 100% of their oil. They import most of their food.
+
+[01:52:03] Art Bell:  
+That's right.
+
+[01:52:03] Gary North:  
+They live on exports. Their banks are the biggest in the world. They're the least liquid in the world. They've been going through nine years almost now of recession. Japan is the most vulnerable country from the point of view of strictly economics. Now I think there are other countries militarily: Taiwan, South Korea, Israel. These countries have military problems that they've got to deal with. But if you're talking pure economics, Japan is going to be the big loser in this thing. So I would say, yeah, that probably is the right assessment. That the bigger they are, the harder they fall. The more heavily dependent they are on the division of labor, the more at risk they are.
 
 [01:52:44] Art Bell:  
 All right,
@@ -1190,8 +1196,11 @@ Hi. I'm wondering what would be recommended as far as preparation for people who
 [01:53:23] Art Bell:  
 Yeah, a lot of the American population, just like her, they live payday to payday. Gary.
 
+[01:53:27] Gary North:  
+Yeah, I'm -
+
 [01:53:27] Caller 3 (Jesse):  
-Yeah, I'm in Brooklyn. It's like it's Manhattan. I know that it could be hit really hard, so I'm concerned.
+And in Brooklyn, it's like it's Manhattan. I know that it could be hit really hard, so I'm concerned.
 
 [01:53:34] Gary North:  
 Sure. On my site, I have some kind of minimal things you can do in that report. You can just click through it. If you're not on the web, you can get it at the public library if you have to. Really, in one sense, let's go to the real basics. What do we really need? Not what do we want, but what do we really need? And it comes back to pretty simple calories, beans and rice,

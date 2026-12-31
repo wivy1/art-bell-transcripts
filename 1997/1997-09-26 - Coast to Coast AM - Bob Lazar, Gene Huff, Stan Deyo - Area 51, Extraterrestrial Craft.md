@@ -1888,7 +1888,7 @@ Reader's Digest version.
 [02:56:11] Bob Lazar:  
 Yeah, Reader's Digest version of this, which is typically longer than the entire story itself.
 
-[02:56:15] Gene Huff:  
+[02:56:18] Gene Huff:  
 Do you want me to tell it?
 
 [02:56:20] Bob Lazar:  
@@ -2564,10 +2564,7 @@ All right, transparent. Is that correct?
 Yeah.
 
 [03:46:41] Bob Lazar:  
-Well, that was a. I was going to touch on that when I had mentioned that all the seats were facing in one direction. Between each archway in the craft, there's obviously the skin of the craft. That one archway that the seats face is apparently unique. Now I say apparently because the other archways may in fact do this, but I saw no evidence of that. But the one time when I went into the craft, there was another team working in there, and they energized that portion, that archway in the craft, where the skin of the craft became transparent. Now that's not the most amazing thing. I mean, we have liquid crystals that do that too. It's true. In fact, I think the new Buick sunroofs do that. However, this is more metallic than crystalline, so this was certainly another, you know, unique material that can be used as, you know, obviously a transparent, translucent viewport or some sort of video or whatever their output is,
-
-[03:47:55] Gene Huff:  
-Display panel.
+Well, that was a. I was going to touch on that when I had mentioned that all the seats were facing in one direction. Between each archway in the craft, there's obviously the skin of the craft. That one archway that the seats face is apparently unique. Now I say apparently because the other archways may in fact do this, but I saw no evidence of that. But the one time when I went into the craft, there was another team working in there, and they energized that portion, that archway in the craft, where the skin of the craft became transparent. Now that's not the most amazing thing. I mean, we have liquid crystals that do that too. It's true. In fact, I think the new Buick sunroofs do that. However, this is more metallic than crystalline, so this was certainly another, you know, unique material that can be used as, you know, obviously a transparent, translucent viewport or some sort of video or whatever their output is, display panel.
 
 [03:47:56] Art Bell:  
 All right.

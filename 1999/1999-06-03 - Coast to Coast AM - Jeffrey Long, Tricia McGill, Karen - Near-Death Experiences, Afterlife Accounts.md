@@ -890,7 +890,7 @@ Your head hit the headlight of the truck?
 Yes, that's what I was told. So because they had- there was blood and everything that they found on the truck and the paramedics had, you know, said that, you know, how it wouldn't have gotten there unless my head had actually hit it.
 
 [00:41:50] Art Bell:  
-So were you thrown out of the vehicle?
+So were you out of- thrown out of the vehicle?
 
 [00:41:53] Karen:  
 I wasn't thrown out of the vehicle. It was-
@@ -1622,16 +1622,34 @@ Can I say something here?
 Yes.
 
 [01:18:56] Tricia McGill:  
-It's important for everybody to know that excessive grief is very harmful to the one you're grieving for because it holds them earthbound, and if the grief goes on for a very long time, the longer they hang around the earth plane, the more they become, like you said, they go back into the earth ways, and they sometimes will forget- grief- and to- the one that died- The Irish have it right.
+It's important for everybody to know that excessive grief is very harmful to the one you're grieving for because it holds them earthbound, and if the grief goes on for a very long time, the longer they hang around the earth plane, the more they become, like you said, they go back into the earth ways, and they sometimes will forget- grief-
+
+[01:19:20] Art Bell:  
+Hmm.
+
+[01:19:20] Tricia McGill:  
+And to- the one that died- The Irish have it right.
 
 [01:19:26] Art Bell:  
 Yeah, I guess they do. They have a big party.
 
 [01:19:30] Tricia McGill:  
-Yeah, they do. It's a celebration. Anyway, sorry to interrupt. Go on.
+Yeah, they do.
+
+[01:19:31] Art Bell:  
+Yeah.
+
+[01:19:31] Tricia McGill:  
+It's a celebration.
+
+[01:19:33] Art Bell:  
+So-
+
+[01:19:33] Tricia McGill:  
+Anyway, sorry to interrupt. Go on.
 
 [01:19:34] Art Bell:  
-No, that's quite all right, Karen. Obviously, something in you, and here's what I guess I want to ask. Obviously, you're struggling really, very strongly with what they're telling you, and you're not feeling like this is what you want to do at all. And you must have had some growing antagonism toward the whole process that was going on, or-
+No, that's quite all right. Karen, obviously, something in you, and here's what I guess I want to ask. Obviously, you're struggling really, very strongly with what they're telling you, and you're not feeling like this is what you want to do at all. And you must have had some growing antagonism toward the whole process that was going on, or-
 
 [01:20:00] Karen:  
 No, you know what? It wasn't antagonism. It was just extreme, extreme grief over leaving my son.
@@ -1696,14 +1714,20 @@ Right.
 [01:23:04] Karen:  
 So he hadn't really learned that patience with him. But let me think. I've just lost my train of thought.
 
-[01:23:17] Art Bell:  
-Well, your husband- you'd been shown the future of your son, and you found it somewhat disagreeable, I guess.
+[01:23:17] Tricia McGill:  
+Well-
+
+[01:23:19] Art Bell:  
+Your husband- you'd been shown the future of your son, and you found it somewhat disagreeable, I guess.
 
 [01:23:28] Karen:  
 Yeah, especially like I had said before, you know, around seven or eight when my husband was to get remarried. That's when I especially found it disagreeable because I didn't like the way that his new stepmother was going to be taking for him. I didn't like it at all, you know. And I became so upset again and cried, and you know, I couldn't let this happen to my son. It couldn't be real, you know. I, you know-
 
 [01:23:54] Art Bell:  
 So by now, these guys are probably saying to themselves, "We can't deal with this one."
+
+[01:23:58] Karen:  
+No, they-
 
 [01:23:58] Tricia McGill:  
 No, let's just kick her out.
@@ -2255,13 +2279,13 @@ That's true.
 You can get yourself prepared mentally for it, and if you don't fear death, what a marvelous way to approach your own end of your own physical life.
 
 [01:52:36] Art Bell:  
-In other words, my lucky listeners might die one day.
+In other words, my lucky listeners might die one day. They- we all-
 
 [01:52:40] Tricia McGill:  
 They will all die. One out of one is going to die here.
 
-[01:52:43] Art Bell:  
-That's right, and they're going to get up there, and instead of being completely confused, they're going to say, "Hey, I heard the Art Bell show. I'm cool with this." Something like that.
+[01:52:41] Art Bell:  
+And they'll get up- That's right, and they're going to get up there, and instead of being completely confused, they're going to say, "Hey, I heard the Art Bell show. I'm cool with this." Something like that.
 
 [01:52:55] Jeffrey Long:  
 Absolutely. Well, you know what? I think the understanding of the near-death experience is very clear that there is a bigger picture, that there is a life after death, and I think we have some glimpses, mind you, not a detailed picture, but some glimpses of what happens. And yes, your listeners are very much blessed by your willingness to share the Karens of the world and the experiences they've had, and I really think that will help people to prepare people for what lies ahead, because that's, Art, that's really what's going to happen.

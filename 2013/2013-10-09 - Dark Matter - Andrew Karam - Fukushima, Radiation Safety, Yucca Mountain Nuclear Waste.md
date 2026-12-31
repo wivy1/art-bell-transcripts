@@ -349,7 +349,13 @@ The World Health Organization estimated somewhere between 4,000 to 9,000 cancers
 
 But what they also found out was that, and I can't remember the exact number, but it was in the thousands of people who were evacuated from the area have died as a result of substance abuse or depression, anxiety, suicide, and things like that. You know, basically, they felt that the mental stress from the accident was just as great, if not greater, than the actual the cancers caused by the radiation.
 
-And what I thought was the most appalling statistic from that was that significantly over 100,000 women had abortions unnecessarily because they were exposed to radiation from the accident, not enough to cause any reproductive problems, but their doctors yeah, but they were scared, and their doctors didn't know enough to say no, you don't have to worry about it. And I think from that perspective, we can say that misinformation and unwarranted fears were far more deadly than the accident itself.
+And what I thought was the most appalling statistic from that was that significantly over 100,000 women had abortions unnecessarily because they were exposed to radiation from the accident, not enough to cause any reproductive problems, but their doctors-
+
+[00:43:15] Art Bell:  
+Enough to worry them.
+
+[00:43:16] Andrew Karam:  
+Yeah, but they were scared, and their doctors didn't know enough to say no, you don't have to worry about it. And I think from that perspective, we can say that misinformation and unwarranted fears were far more deadly than the accident itself.
 
 [00:43:29] Art Bell:  
 All right, back to Japan.
@@ -1440,7 +1446,13 @@ Right, they scrammed at the appropriate time, but if the generators were up high
 Yeah, there were a couple things they could have done differently. You know, one is they could have put a bigger wall around the generators. They could have built a bigger seawall to shield it against a higher tsunami, or they could have put the generators higher up. And that's one of those things. In retrospect, they probably should have done one or more of all of those. But again, it's getting back to what I mentioned early on: is that they just didn't think that it was necessary because that height tsunami is supposed to only happen once every maybe 10,000 years or so.
 
 [01:57:14] Art Bell:  
-Andy, a question for you: if the generators had been in a safe place, I know safe. But if they'd been in a place where they would have continued running, let me put it that way: would that have kept everything okay?
+Andy, a question for you: if the generators had been in a safe place,
+
+[01:57:22] Andrew Karam:  
+Mm-hmm.
+
+[01:57:23] Art Bell:  
+I know, "safe." But if they'd been in a place where they would have continued running, let me put it that way: would that have kept everything okay?
 
 [01:57:33] Andrew Karam:  
 They would have had a better shot. They were still losing water from the reactor, and they would still have had to been able to suck water in from the ocean to put into the reactor. But they at least they would have had the pumps to be able to do that if the pipes were still intact.
@@ -2026,7 +2038,13 @@ By the way, I want to know Dark Matter XM is not an official site. It's a fan si
 [02:31:04] Andrew Karam:  
 Okay, yeah, and I did agree, or I had been answering questions on that and discussing some stuff with some of the people logged onto that before the show, and I'm going to be back again for an hour or until my coffee runs out afterwards. But yeah, probably for about an hour afterwards.
 
-But anyhow, getting to the depleted uranium. Natural uranium can't sustain a nuclear reaction because it just doesn't have enough of the U-235, which is what fissions. So they've got to enrich the amount of U-235 by a factor of about maybe 8 to 10 in order to make nuclear fuel. What that means is that for every pound of nuclear fuel they make, they're making several pounds of depleted uranium, uranium that the U-235 has been taken out of. So that depleted uranium, believe it or not, depleted uranium is not all that radioactive, and they use it for radiation shielding in some industrial applications because it's just this really dense stuff. It's twice as dense as lead, and it doesn't give off all that much radiation.
+But anyhow, getting to the depleted uranium. Natural uranium can't sustain a nuclear reaction because it just doesn't have enough of the U-235, which is what fissions. So they've got to enrich the amount of U-235 by a factor of about maybe 8 to 10 in order to make nuclear fuel. What that means is that for every pound of nuclear fuel they make, they're making several pounds of depleted uranium, uranium that the U-235 has been taken out of.
+
+[02:31:51] Art Bell:  
+Right.
+
+[02:31:51] Andrew Karam:  
+So that depleted uranium, believe it or not, depleted uranium is not all that radioactive, and they use it for radiation shielding in some industrial applications because it's just this really dense stuff. It's twice as dense as lead, and it doesn't give off all that much radiation.
 
 [02:32:05] Art Bell:  
 Kind of used for weapons too, right?

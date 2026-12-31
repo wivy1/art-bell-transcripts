@@ -188,13 +188,19 @@ But one thing about I'm an old ex Air Force type, about your age. It's sort of l
 Ah, thank you.
 
 [00:29:58] Caller 3 (Rex):  
-Really sympathetic sort of thing there. Listen, I am agnostic at best about things, but my wife is a devout Catholic. And when I first mentioned, I listened to you off and on and throughout the years since about '94, and I'd missed the original Rod presentations. But when I on this latest flap, I caught him caught your discussion, and I related it to my wife, and she said she's a nurse, and she said, "Well, you know, they're everywhere as you describe, right in the sea, in the air, some large, some small, some inside the house, some as short as 4 inches."
+Really sympathetic sort of thing there. Listen, I am agnostic at best about things, but my wife is a devout Catholic. And when I first mentioned, I listened to you off and on and throughout the years since about '94, and I'd missed the original Rod presentations. But when I on this latest flap, I caught him caught your discussion, and I related it to my wife, and she said she's a nurse, and she said, "Well, you know, they're everywhere as you describe, right in the sea, in the air, some large, some small, some inside the house, some as short as 4 inches." Right?
 
 [00:30:35] Art Bell:  
-They sure as heck are.
+They sure as heck are. And-
 
 [00:30:36] Caller 3 (Rex):  
-Right. And she said, "Well, that cameraman back, I think it was in Pennsylvania, who got the unmistakable corroborated video that they're studying. That's a rod, right?"
+Right. And she said, "Well-"
+
+[00:30:37] Art Bell:  
+Sure as heck, that cameraman back, I think it was in Pennsylvania, who got the unmistakable corroborated video that they're studying. That's a rod.
+
+[00:30:46] Caller 3 (Rex):  
+Right.
 
 [00:30:47] Art Bell:  
 No two ways. It's anything but.
@@ -272,7 +278,19 @@ It sure is. I've recently done. I work at a medical laboratory, and I've recentl
 Yeah.
 
 [00:33:42] Caller 4:  
-All bacteria strains, all antibiotics. It's really scary, and I think something that may be going on that would explain a number of these phenomena. That we're experiencing what you've called a quickening. Absolutely, no doubt about it. And I think what's happening is that the universe is trying to tell us we got to wake up. We got to use the abilities, spiritual, psychological, psychic, whatever that have remained latent in the human race for so long. We've got to use them. We've got to wake up and start using them. And if it's a crisis that mandates that we use them, that may be what gets us to finally wake up, or we'll become extinct.
+All bacteria strains, all antibiotics. It's really scary, and I think something that may be going on that would explain a number of these phenomena. That we're experiencing what you've called a quickening.
+
+[00:34:00] Art Bell:  
+Mm-hmm.
+
+[00:34:01] Caller 4:  
+Absolutely, no doubt about it.
+
+[00:34:02] Art Bell:  
+Mm-hmm.
+
+[00:34:03] Caller 4:  
+And I think what's happening is that the universe is trying to tell us we got to wake up. We got to use the abilities, spiritual, psychological, psychic, whatever that have remained latent in the human race for so long. We've got to use them. We've got to wake up and start using them. And if it's a crisis that mandates that we use them, that may be what gets us to finally wake up, or we'll become extinct.
 
 [00:34:30] Art Bell:  
 It's an absolute possibility. Our becoming extinct, that is.
@@ -365,7 +383,13 @@ All right, I'll tell you this: I think that if another major incident occurs, if
 Hi yes.
 
 [00:39:46] Art Bell:  
-Hi, extinguish your radio first. That's the number one thing. There you are.
+Hi, extinguish your radio first. That's the number one thing.
+
+[00:39:50] Caller 7:  
+Um-
+
+[00:39:50] Art Bell:  
+There you are.
 
 [00:39:52] Caller 7:  
 It's WVOC radio, and it's in Columbia, South Carolina.
@@ -653,7 +677,13 @@ Father Martin was way high up in the Catholic Church. He did exorcisms in the ci
 Yeah, and you know the real number is staggering. I mean, those are the number of people who found their way to him.
 
 [01:11:48] Art Bell:  
-But that's correct. Yes, those are his numbers. Yes, I know. But obviously, it's an indicator that something's happening.
+But that's correct. Yes, those are his numbers.
+
+[01:11:52] Gordon-Michael Scallion:  
+Yeah.
+
+[01:11:52] Art Bell:  
+Yes, I know. But obviously, it's an indicator that something's happening.
 
 [01:11:56] Gordon-Michael Scallion:  
 It is, and it's a subject that for at least a millennium, has always been in the hands of primarily of Catholicism, not exclusively. But it was something that the church dealt with as one of the things that they could do to protect, you know, their parishioners. And so you know when it when something came up, it was let's get a Catholic priest in. And yet, my experience has been that all religions are dealing with this, and they're dealing with this, and in a significant way. Every day here at our institute, we receive between 100 and 300 letters on an average day. After your show, we'll probably get five or ten thousand, and so we have a staff that goes through all those and we database them and we try to do whatever we can do with our limited resources. But one of the things that we're seeing that's coming more and more is that people are trying to figure out what's really going on in this crazy world. Everybody says, you know, the world is going crazy, things are never going to be the same again. 9/11 drove that home, put it in their consciousness. But when they start looking deeper, they see problems at other levels. They see other things that are going on that are upsetting. And in my opinion, these things are really being driven by forms of possession. And possession is not simple. There are many levels of it, many forms of it.
@@ -689,7 +719,7 @@ Is that, Gordon, what happens to people like, you know, in the sniper case? The 
 Well, you know the profilers and the psychologists will look at it one way, and the shrinks will look at it a slightly different way. And you know, basically, what we see is a young man, and so we're going to say he was a troubled young man, and it's his childhood or it's this or that. And in what I see is that it was somebody who was angry, very angry, but angry to the point where it wasn't vented outward; it was kept inward, and so there was this in this internal anger just built and built, and once it reached a certain threshold, it spilled over and it allowed a possession to occur. And
 
 [01:18:05] Art Bell:  
-Well, whatever what was had to eclipse reality for that person.
+Well, whatever it was had to eclipse reality for that person.
 
 [01:18:09] Gordon-Michael Scallion:  
 Yeah, for him, it becomes it's just like you know it's hard for us to understand a suicide bomber.
@@ -728,10 +758,10 @@ And not just you know one or two. We're talking about many. A lot of them, and t
 Let's deal with this for a second. I mean, you really hit on something that I've wanted to talk about. I have talked about it to a limited degree. I call them headshakers, where people just walk into an office, kill everybody in the office, or with a gun start shooting teachers or students, or all the things that have been going on, or the latest being the sniper thing. All of this stuff, I've been looking at it for a few years now, seeing it drastically increase, and saying to the audience, you know, I think, you know, this really is something happening now. In other words, I don't remember as a child growing up, you know, in the '50s, I don't remember these headlines, or if they were there, they were so tiny as to be just infinitesimal compared to the number of things going on now, and people say, "Well, you can attribute it to the media. You know, the media just didn't report this kind of thing like that then." I don't think I believe that. In other words, I think we're really seeing something new, and you've got to wonder where it's coming from. And I guess you know.
 
 [01:22:06] Gordon-Michael Scallion:  
-Well, the media did report on it, but the cases were far and few between.
+Well, the media did report on it, but the cases were far and few between, you know.
 
 [01:22:10] Art Bell:  
-You know, indeed,
+Indeed.
 
 [01:22:11] Gordon-Michael Scallion:  
 We're in the you know communications you know revolution right now. We're fact we're almost through it in my opinion. But the only difference between you know then we had radio, we had newspapers, and newspapers had two editions a day. So instead of watching you know television every hour, you know, so we get it a little faster now. But there was all kinds of media in the '50s. I mean, in the '50s, you could, at least where I came from, you could, you know, as a child, somebody was seven years old. I mean, I could walk up and down the streets, day or night, and I always felt safe.
@@ -950,7 +980,13 @@ She ran, got a flashlight, went to pick up the phone. The phone didn't work. Was
 Before he even made the decision.
 
 [01:58:32] Gordon-Michael Scallion:  
-Yeah, yeah. Oh my God. And he did not for days believe any of it. He didn't believe any of the things that had transpired, what where he had been, what he had done. He just it was just like a total block of that time period.
+Yeah, yeah.
+
+[01:58:35] Art Bell:  
+Oh my God.
+
+[01:58:36] Gordon-Michael Scallion:  
+And he did not for days believe any of it. He didn't believe any of the things that had transpired, what where he had been, what he had done. He just it was just like a total block of that time period.
 
 [01:58:45] Art Bell:  
 So it's like you knocked something out of him.
@@ -1243,11 +1279,8 @@ I find it's interesting that you mentioned that the planets have their own kind 
 [02:38:11] Art Bell:  
 Exorcism.
 
-[02:38:12] Gordon-Michael Scallion:  
-Exorcism.
-
-[02:38:13] Caller 10 (Lawrence):  
-There you go. Thank you. And anyway, one of the things that they came up with is the time of changing, and it's like I could never do anything for my friend. I mean, I can pray and I can, and I know those things matter. But I wondered if there was maybe, you know, with regard to like that time of changing, if there was maybe a better time or any kind of a better technique to utilize, just for a layman to know.
+[02:38:12] Caller 10 (Lawrence):  
+Exorcism. There you go. Thank you. And anyway, one of the things that they came up with is the time of changing, and it's like I could never do anything for my friend. I mean, I can pray and I can, and I know those things matter. But I wondered if there was maybe, you know, with regard to like that time of changing, if there was maybe a better time or any kind of a better technique to utilize, just for a layman to know.
 
 [02:38:37] Art Bell:  
 That's a good question.

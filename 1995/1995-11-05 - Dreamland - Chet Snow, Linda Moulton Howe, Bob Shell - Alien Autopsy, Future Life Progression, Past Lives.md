@@ -7,10 +7,7 @@
 [00:00:11] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
-[00:00:33] Art Bell:  
-Indeed,
-
-[00:00:36] Art Bell:  
+[00:00:37] Art Bell:  
 It is indeed. And I wasn't sure where my mic was there for a second. Hi everybody, welcome in. Good to have you. It is Sunday evening once again Dreamland underway. A couple of heads-up items for you. I'm Art Bell. One heads-up: we were going to have Zecharia Sitchin on a regular syndicated program, Coast to Coast AM, but Zecharia Sitchin, because of events in Israel, will not be with us this coming week, but rather the following week. So look for Zecharia Sitchin. A lot of people waiting for him. 1 a.m. on Thursday morning, the 15th. That'll be on Coast, and I'm looking forward to it.
 
 [00:01:23] Art Bell:  
@@ -299,8 +296,11 @@ That's an interesting comment. There may be, I suppose, there are many universes
 [00:28:47] Chet Snow:  
 Yes, that's right. And size is very relative, isn't it?
 
+[00:28:49] Art Bell:  
+It sure is.
+
 [00:28:49] Chet Snow:  
-It really is what we think.
+It really isn't what we think.
 
 [00:28:51] Art Bell:  
 It sure is. Our Earth, relative to what's around and out there, is but a speck.
@@ -598,13 +598,16 @@ Back now with Doctor Snow. Whether it's France then or the U.S. you're looking a
 Well, doomed is not the right word, and in any case, and I certainly don't believe that it's doom. And as I say, having had the experiences I've had, not only with my grandmother, but now with working with literally thousands of individuals in both the future progressions and their past life regressions, I've come to realize that this is not the end of the world, no matter what.
 
 [00:50:56] Art Bell:  
-Well, no, perhaps not. It may well change our civilization.
+Well, no, perhaps not.
 
-[00:50:59] Chet Snow:  
-Yes, that's very likely.
+[00:50:57] Chet Snow:  
+It may well change our civilization. Yes, that's very likely.
+
+[00:51:01] Art Bell:  
+Well, if you look at- yeah, but, Doc-
 
 [00:51:01] Chet Snow:  
-Well, if you look at my book, freeways are likely to go the way of the dodo.
+I say in my book, freeways are likely to go the way of the dodo.
 
 [00:51:04] Art Bell:  
 Doctor, if you look at your book, or Lori Toye's map, or Gordon-Michael Scallion's map, you can say it's not the end. But for millions, if not billions, of people, it will be the end.
@@ -716,10 +719,13 @@ Well, Doctor Moody's work with the psychomanteum isn't laboratory conditions eit
 But it is closer to a controlled experiment.
 
 [01:00:48] Chet Snow:  
-Yes, I suppose so. In that he has put together a certain number of physical, you know, attributes to like certain things in a room and a chair placed at a certain angle, exactly, and is getting pretty good success with this. But my grandmother didn't wait for all that.
+Yes, I suppose so. In that he has put together a certain number of physical, you know, attributes to like certain things in a room and a chair placed at a certain angle,
 
-[01:01:03] Chet Snow:  
-She came on her own time.
+[01:00:58] Art Bell:  
+Exactly.
+
+[01:00:58] Chet Snow:  
+And is getting pretty good success with this. But my grandmother didn't wait for all that. She came on her own time.
 
 [01:01:07] Art Bell:  
 I suppose your experience settled your mind, didn't it?
@@ -1021,7 +1027,13 @@ Oh, I think there's no doubt of what is possible to influence others through the
 Well, you know, I really wish I agreed with you. When I look around the world now and maybe I'm too close to the news and too close to events, but I see the deterioration, the evil aspect of human behavior, to be completely overwhelming, the good, and that's a very dark thought. And I'm sorry I have it, but it's what I see.
 
 [01:20:15] Chet Snow:  
-Well, it may be true. People in the news profession, after all, you know you've kind of come along as front line warriors in all of that stuff, and you have to listen to all the negative things. One of the things that people have been asking for for a long time is, wouldn't it be good if some of the positive news that's going on in the world were given the same amount of play as all of the negative news?
+Well, it may be true. People in the news profession, after all, you know you've kind of come along as front line warriors in all of that stuff,
+
+[01:20:24] Art Bell:  
+That's right.
+
+[01:20:24] Chet Snow:  
+And you have to listen to all the negative things. One of the things that people have been asking for for a long time is, wouldn't it be good if some of the positive news that's going on in the world were given the same amount of play as all of the negative news?
 
 [01:20:37] Art Bell:  
 Well, that would be nice, but then you see, it's not news, and yet
@@ -1419,7 +1431,7 @@ Hi, this is Jim calling from Portland, Oregon.
 Hi, Jim.
 
 [01:46:39] Caller 12 (Jim):  
-As I'd like to see your guest, I think he's very wrong about ghosts.
+Yes, I'd like to say to your guest, I think he's very wrong about ghosts.
 
 [01:46:43] Chet Snow:  
 Okay.
@@ -1464,10 +1476,10 @@ Yeah, how you doing?
 I'm doing fine, sir.
 
 [01:47:58] Caller 13:  
-I got one thing for you, Dr. Snow. You know, he uses parts of the Bible. I'm a born-again Christian myself, and when he talked about testing the spirits, you know, he needs to go on. He says, "Try the spirits to see if they are of God." For many false, you know, prophets have gone out.
+I got one thing for you, Dr. Snow. You know, he uses parts of the Bible. I'm a born-again Christian myself, and when he talked about testing the spirits, you know, he needs to go on. He says, "Try the spirits to see if they are of God." For many false, you know, prophets have gone out. But for-
 
-[01:48:16] Chet Snow:  
-But I have no problem with that.
+[01:48:17] Chet Snow:  
+Well, I have no problem with that.
 
 [01:48:18] Caller 13:  
 Well, okay, and for the end times, you know, if people would look at the Bible, Matthew 24, and even in Second Timothy, for

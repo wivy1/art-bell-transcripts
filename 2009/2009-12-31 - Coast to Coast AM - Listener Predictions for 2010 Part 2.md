@@ -226,7 +226,7 @@ Well, you know, as a ham radio operator, I'd like to see the sun get active. We'
 That's what my research tells me as well.
 
 [00:23:10] Art Bell:  
-Well, that's because it's true.
+Mm-hmm. Well, that's because it's true.
 
 [00:23:11] Caller 4:  
 But I feel if it isn't, you know, the beginning of the year, midyear, the end of the year, sometime this year, we will have to pay notice to some major changes.
@@ -279,8 +279,8 @@ All right, let me just that'd be very interesting. Actually, would this major ce
 [00:24:35] Caller 5 (Dusty Wallace):  
 No, no. This year, he will come out and say that he was abducted. Maybe not was abducted this year. Maybe earlier in their life.
 
-[00:24:45] Art Bell:  
-Well, that would be certainly major news. I would think that a major celebrity would be I don't know, very hesitant to admit something like that publicly. Okay. But you know, you never know. It's a good prediction. It's an interesting prediction, and it's number 60. Okay. Thank you. Thank you very much. That would be, you know, I've got to say, you guys are getting points for very, very interesting predictions this year for next, and I mean really interesting. If I go back over them, these are just sort of different this year, and I'm not sure why. Well, last year was certainly influenced by the financial disaster. This year, I think perhaps people are freed up a little bit to think about other things, and I guess that's why it might be happening. But it is pretty cool. First-time caller line, you are on the air.
+[00:24:44] Art Bell:  
+Mm-hmm. Well, that would be certainly major news. I would think that a major celebrity would be I don't know, very hesitant to admit something like that publicly. Okay. But you know, you never know. It's a good prediction. It's an interesting prediction, and it's number 60. Okay. Thank you. Thank you very much. That would be, you know, I've got to say, you guys are getting points for very, very interesting predictions this year for next, and I mean really interesting. If I go back over them, these are just sort of different this year, and I'm not sure why. Well, last year was certainly influenced by the financial disaster. This year, I think perhaps people are freed up a little bit to think about other things, and I guess that's why it might be happening. But it is pretty cool. First-time caller line, you are on the air.
 
 [00:25:48] Caller 6 (Mark):  
 Hey, Art, this is Mark in San Diego.
@@ -1306,7 +1306,7 @@ Absolutely, they said 2010. That's- it's like that's the clarion call.
 Got it.
 
 [01:30:02] Caller 29 (Mary):  
-Thank you.
+Thank you, Art.
 
 [01:30:02] Art Bell:  
 All right, that is prediction number 84. Thank you.
@@ -1314,7 +1314,7 @@ All right, that is prediction number 84. Thank you.
 [01:30:05] Caller 29 (Mary):  
 Thank you, sir.
 
-[01:30:08] Art Bell:  
+[01:30:06] Art Bell:  
 Wow, wow, that also sounds likely, and that would be, I think, the only real reason that we would suddenly have the space program come alive and suddenly get funded from an otherwise nearly empty fund. We need it, and by that, and I've said this for years. I, of course, was very much alive when we went to the moon, and I saw what it did to the people. I saw the hope and the- What's the right word? I don't know. There was sort of a national pride, a really, really big, overwhelming feeling of national pride, and you know, a trip to Mars or something big in space, I think, would bring about would bring that about again, and it's something we could really use. I don't know if the Obama administration's thinking that way. Probably not because of the tight financial times. But what price do you put on that kind of national pride and that hope that suddenly is put into so many people? Wildcard line, you're on the air. Hello.
 
 [01:31:30] Caller 30 (Blair):  
@@ -1675,7 +1675,7 @@ Yes, but they've already worked it out with Russia, and they're going to split w
 Okay, so you're talking about World War Three.
 
 [01:51:29] Caller 36 (Fred):  
-Well, it won't actually be a World War Three because it's going to be more or less almost prearranged. Obama will fail to retaliate because
+Well, it won't actually be a World War Three because it's going to be more or less almost prearranged. Obama will fail to retaliate because that's part of the plan.
 
 [01:51:42] Art Bell:  
 Prearranged or not, sir, like a marriage, you know. If the United States was attacked by nuclear devices from Russia and China, I guarantee that's World War Three.

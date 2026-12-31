@@ -2166,10 +2166,10 @@ All right. There you go. Thank you very much for the call. East of the Rockies, 
 Yes. What I'm interested in is, what is your scientific background that eventually got you headed this way? It was just playing around, or what? And then, for Art.
 
 [01:12:15] Art Bell:  
-Okay. The answer to the question is just playing around. You don't have. You're not a physicist, are you, Mike? Ah. Oh, I see.
+Okay. The answer to the question is just playing around. You don't have- you're not a physicist, are you, Mike?
 
-[01:12:24] Mike Marcum:  
-I just turned 23 last week, so.
+[01:12:21] Mike Marcum:  
+Uh, no. Let's see, I just turned 23 last week, so.
 
 [01:12:25] Art Bell:  
 He's just a guy, sir.
@@ -2832,13 +2832,22 @@ I was just wondering. I don't think anyone's brought this up yet, but you've kin
 Oh, severe! I mean, he could be a French fry.
 
 [01:37:38] Caller 17 (Chris):  
-Well, I mean, not. I mean, just beyond that, you know, there's a lot of.
+Well, I mean, not- I mean, just beyond that, you know, there's a lot of-
 
-[01:37:41] Mike Marcum:  
-Or, if I make it.
+[01:37:40] Art Bell:  
+Or- or-
+
+[01:37:42] Mike Marcum:  
+If I ma- like if I make it.
+
+[01:37:44] Art Bell:  
+Yeah.
 
 [01:37:44] Caller 17 (Chris):  
 Yeah, if you make it through, yeah.
+
+[01:37:44] Mike Marcum:  
+If I make it through.
 
 [01:37:46] Art Bell:  
 Or he could survive it wholly intact, or he could come out on the other side with a shredded liver. I mean, who knows?
@@ -3643,14 +3652,11 @@ How big?
 [02:01:10] Mike Marcum:  
 10,000 volt. Let's see, at about 25,000 microfarads.
 
-[02:01:14] Art Bell:  
-Wow.
-
 [02:01:15] Art Bell:  
-That is going to be a big capacitor.
+Wow. That's- that is going to be a big capacitor.
 
 [02:01:18] Mike Marcum:  
-Yeah, and now I've seen in a few that like AC oil capacitors that's well, you tell the company use them, they don't want to part with them, but those are AC oil, and I need like the electrolytic type.
+Yeah, and now I've seen in a few that like AC oil capacitors that's- well, utility company uses them. They don't want to part with them, but those are AC oil, and I need like the electrolytic type.
 
 [02:01:29] Art Bell:  
 Well, look, you're reaching a big audience. Somebody will come up with one for you. Do not go appropriate one.

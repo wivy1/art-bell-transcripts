@@ -1567,7 +1567,7 @@ Yeah, yeah.
 I wonder if this sort of thing is genetically passed on.
 
 [01:32:08] Caller 18 (Betsy):  
-Absolutely. My dad was ordinary. My grandmother was too.
+Absolutely. My dad was ornery. My grandmother was too.
 
 [01:32:11] Art Bell:  
 Yeah.
@@ -2071,7 +2071,13 @@ Well, yeah, I got about a half a dozen more. Isn't a Black Hawk crash?
 A helicopter, a Black Hawk helicopter?
 
 [01:54:34] Caller 23:  
-Yes, sir. Huh. That's when they're having problems with the rotors and had to keep grinding them. Well, ours got grounded pretty fast. Heck, a semi ran over us on the Autobahn in a convoy once. It made the VW Bug look like an accordion.
+Yes, sir.
+
+[01:54:35] Art Bell:  
+Uh-huh.
+
+[01:54:36] Caller 23:  
+That's when they're having problems with the rotors and had to keep grinding them. Well, ours got grounded pretty fast. Heck, a semi ran over us on the Autobahn in a convoy once. It made the VW Bug look like an accordion.
 
 [01:54:53] Art Bell:  
 And you were in it.
@@ -2287,7 +2293,7 @@ I turned around and looked down, and still she had a few items in her hand, noth
 Okay.
 
 [02:07:28] Caller 26:  
-Turn around, and out comes the elderly couple. He never changed a facial expression; he just looked the same all the time. She smiled very slightly and nodded toward me, and they moved away. They went toward their car. I went back inside, and I was starting to feel dizzy, like in my head. You know, I'm saying, what is going on here? So I went over to the proprietor and I said, "What did that woman buy?" And he told me, you know, this, that, this, that, and placemats. I said, "What?" Then I realized what she had hit me in the back with was rolled-up placemats like a tube. That's what it looked like to me. I thought it was a gray tube. It was.
+Turn around, and out comes the elderly couple. He never changed a facial expression; he just looked the same all the time. She smiled very slightly and nodded toward me, and they moved away. They went toward their car. I went back inside, and I was starting to feel fizzy, like in my head. You know, I'm saying, what is going on here? So I went over to the proprietor and I said, "What did that woman buy?" And he told me, you know, this, that, this, that, and placemats. I said, "What?" Then I realized what she had hit me in the back with was rolled-up placemats like a tube. That's what it looked like to me. I thought it was a gray tube. It was.
 
 [02:08:11] Art Bell:  
 Yes, well, I'm not getting the point of all this.
@@ -2299,7 +2305,13 @@ Okay, so I asked him, well, where are they? And he sent me over to them. When I 
 Yes.
 
 [02:08:32] Caller 26:  
-Now I called up a mentor of mine, Helen Armeanus, in New York, and I told her what happened. I was really shook. You know, I couldn't believe it. He couldn't drive the car either. We went all over the place, and it was empty, and he couldn't get out of there. But I asked her, and she said, "Well, a little girl was giggling because that angel had the part of playing the child." And she said, "You were asking, and they appeared to you." She said, "But you just didn't see it at the time." And she said, "What they were talking, what the language they were speaking that you didn't understand, was English backwards." But when I tell you, Art, this child, this gorgeous child, was the exact image of the cherub on the placemat.
+Now I called up a mentor of mine, Helen Armeanus, in New York, and I told her what happened. I was really shook. You know, I couldn't believe it. He couldn't drive the car either. We went all over the place, and it was empty, and he couldn't get out of there. But I asked her, and she said, "Well, a little girl was giggling because that angel had the part of playing the child." And she said, "You were asking, and they appeared to you." She said, "But you just didn't see it at the time." And she said, "What they were talking, what the language they were speaking that you didn't understand, was English backwards." But when I tell you, Art, this child, this gorgeous child, was the exact image-
+
+[02:09:08] Art Bell:  
+On the-
+
+[02:09:09] Caller 26:  
+Of the cherub on the placemat.
 
 [02:09:10] Art Bell:  
 I've got you. All right, sir. I appreciate the call. That's pretty weird stuff. Twilight Zone all the way. I don't know. It's a strange world. Sometimes there's sort of little slips that happen. That sounds like a little slip. Old '50s car. There's that little girl. We'll be right back.
@@ -3235,7 +3247,7 @@ And slipped on a rock. Been through two avalanches. Had a leader fall climbing, 
 Holy bull! Holy smokes!
 
 [02:49:25] Caller 40 (Derek):  
-I've been. I was in the service and been shot up enough. I think I paid for my adventures, as it were. But the funny thing that came out of it all was that years later, went to visit, you know, aged relative of, you know, one of my aunts, and you know, went visit him in the hospital, and he was close to death, and he came back, you know, like my aunt said, you know, he really enjoyed talking to you.
+I've been. I was in the service and been shot up enough. I don't know. I think I paid for my adventures, as it were. But the funny thing that came out of it all was that years later, went to visit, you know, aged relative of, you know, one of my aunts, and you know, went visit him in the hospital, and he was close to death, and he came back, you know, like my aunt said, you know, he really enjoyed talking to you.
 
 [02:49:53] Art Bell:  
 Oh.

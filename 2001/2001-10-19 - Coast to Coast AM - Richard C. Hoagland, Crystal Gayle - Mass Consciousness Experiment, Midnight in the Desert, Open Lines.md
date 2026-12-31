@@ -1303,10 +1303,28 @@ Ah. I was just wondering, and I guess lately, in what you're talking about tonig
 Yes.
 
 [01:39:52] Caller 16 (Jonathan):  
-Okay. I was raised, you know, basically Baptist, and lately, though, I guess it was a couple of years ago, I finished reading the New Testament, and I was just amazed by kind of what the words of Jesus, the teachings of Jesus, and I've always been fascinated with Star Wars and stuff.
+Okay. I was raised, you know, basically Baptist, and lately, though, I guess it was a couple of years ago, I finished reading the New Testament, and I was just amazed by kind of what the words of Jesus, the teachings of Jesus, and I've always been fascinated with Star Wars and stuff, and-
 
 [01:40:10] Art Bell:  
-And well, hold it, sir. Let me ask you. I know what I can see what road you're going down here.
+Uh-huh. Well-
+
+[01:40:11] Caller 16 (Jonathan):  
+You know, God-
+
+[01:40:12] Art Bell:  
+Listen-
+
+[01:40:12] Caller 16 (Jonathan):  
+You know how-
+
+[01:40:13] Art Bell:  
+Listen-
+
+[01:40:13] Caller 16 (Jonathan):  
+What I'm-
+
+[01:40:14] Art Bell:  
+Hold it, sir. Let me ask you. I know what ro- I can see what road you're going down here.
 
 [01:40:18] Caller 16 (Jonathan):  
 Okay.
@@ -1897,7 +1915,7 @@ Yes.
 The moment I started thinking of that, I got this very peculiar chill that crossed my entire body. I mean, it actually forced me to pull over the side of the road.
 
 [02:16:13] Art Bell:  
-Okay, now let me stop you and tell you something that Richard C. Hoagland told me privately. I was not going to say this because it's so anecdotal, but Richard said he's had a whole boy. What happened to our connection?
+Okay, now let me stop you and tell you something that Richard Hoagland told me privately. I was not going to say this because it's so anecdotal, but Richard said he's had a whole bunch- Boy, what happened to our connection?
 
 [02:16:27] Caller 26 (Ron):  
 Ah, could have been a truck going by. I'm sitting on the side of the road in my truck right now.

@@ -98,7 +98,13 @@ Yes.
 Well, this is kind of similar, but what do you think about this? Because a guy knew he told me about this. This is what he thinks, but it kind of makes sense to me. And anyway, anyway, I heard if you travel in space, you know, and if you just keep going and going, you would end up back in like in the beginning of time.
 
 [00:28:41] Art Bell:  
-You would end up in the beginning of time. Well, others, yeah, there's there is that there is that possibility. Yes, yeah. If you could travel fast enough, long enough, I suppose that could occur.
+You would end up in the beginning of time. Well, others, yeah, there's there is that there is that possibility, yes. Uh-huh.
+
+[00:28:49] Caller 2:  
+Yeah.
+
+[00:28:50] Art Bell:  
+If you could travel fast enough, long enough, I suppose that could occur.
 
 [00:28:54] Caller 2:  
 Yeah, that'd be you know that'd be kind of cool. I wish I could do that.
@@ -380,7 +386,7 @@ Is that right?
 Yeah. So that door does swing both ways.
 
 [00:51:54] Art Bell:  
-Yeah. Well, when you have God, has it conversely the other side? Has it pushed you to want to be the first one through the door?
+Yeah. Well, when you have gone, has it, conversely, the other side, has it pushed you to want to be the first one through the door?
 
 [00:52:04] Candice DeLong:  
 I like going through the door with someone right next to me. As a matter of fact, just thinking of a we had a drug arrest back in Chicago, and you know we arrest druggies at four in the morning because they're just getting to bed.
@@ -493,8 +499,14 @@ No, it's the Privacy Act.
 [00:56:30] Art Bell:  
 The Privacy Act.
 
+[00:56:31] Candice DeLong:  
+Privacy Act.
+
+[00:56:31] Art Bell:  
+All right.
+
 [00:56:32] Candice DeLong:  
-Privacy Act. Which covers a lot.
+Which covers a lot.
 
 [00:56:33] Art Bell:  
 All right. Well, you have the Privacy Act in the left hand, and you have the this new Patriot Act in your right hand, and what do you end up with?
@@ -1048,13 +1060,25 @@ No, and that would surprise me. Believe me, the FBI wants this guy badly.
 You said this guy.
 
 [01:39:28] Candice DeLong:  
-Yeah. And if it turns out to be a woman, I will eat my book on public TV,
+Yeah. And if it turns out to be a woman, I will eat my book on public TV.
 
 [01:39:34] Art Bell:  
-National TV. Why'd you say this guy? Well,
+Well, all right, why'd you-
+
+[01:39:35] Candice DeLong:  
+National TV.
+
+[01:39:36] Art Bell:  
+Why'd you say "this guy"?
 
 [01:39:37] Candice DeLong:  
-A few reasons. Historically, there has never been a case like this. It's a it's Think of the anthrax letters as little bombs. Mail bombers, such as Ted Kaczynski, or people that place bombs down. There has never been a serial bomber that was a woman. That's one thing, and we have to look at. You have to look at statistics when you're profiling, and so that that is one of the reasons right there. Also, why? Well, that is the $64,000 question. There's an awful lot of crimes, types of crimes that are only committed by men.
+Well, a few reasons. Historically, there has never been a case like this. It's a it's Think of the anthrax letters as little bombs. Mail bombers, such as Ted Kaczynski, or people that place bombs down. There has never been a serial bomber that was a woman. That's one thing, and we have to look at. You have to look at statistics when you're profiling, and so that that is one of the reasons right there. Also-
+
+[01:40:10] Art Bell:  
+Why?
+
+[01:40:11] Candice DeLong:  
+Well, that is the $64,000 question. There's an awful lot of crimes, types of crimes that are only committed by men.
 
 [01:40:19] Art Bell:  
 Well, those are the questions I'm paid to ask. So, so I really do wonder why. I mean, serial killers are almost all exclusively white Anglo-Saxon men. Bombers are men.
@@ -1078,7 +1102,13 @@ Okay, I would say this as a profiler and as a just an observer and as a woman, I
 So same reason that a lot of men wouldn't partner with a woman, huh? Right, basically.
 
 [01:41:10] Candice DeLong:  
-Yeah, absolutely. No woman can do my job. So you know that kind of attitude. So, but I feel so strongly that the anthrax bomber is a man. Like I said, I would eat my book on national TV if it turns out I'm wrong.
+Yeah, absolutely.
+
+[01:41:11] Art Bell:  
+Okay. It's interesting.
+
+[01:41:12] Candice DeLong:  
+"No woman can do my job." So you know that kind of attitude. So, but I feel so strongly that the anthrax bomber is a man. Like I said, I would eat my book on national TV if it turns out I'm wrong.
 
 [01:41:28] Art Bell:  
 You're aware of this story of the missing biochemist, right?
@@ -1277,8 +1307,11 @@ Well, at that time, you didn't hear about anything but O.J.
 [01:58:26] Candice DeLong:  
 That's true.
 
-[01:58:27] Candice DeLong:  
-But that's a case where you know where it was certainly out in the open. What happened?
+[01:58:27] Art Bell:  
+Mm-hmm. All right.
+
+[01:58:28] Candice DeLong:  
+But here's a case where, you know, where it was certainly out in the open what happened.
 
 [01:58:31] Art Bell:  
 Are you aware that on the Afghan-Pakistani border areas right now, there's a gigantic outbreak of Ebola?
@@ -1599,7 +1632,19 @@ Yes,
 1999 was apprehended simply because God blessed her. A border patrol agent thought he seemed a little nervous when she was questioning him. Asked him if she could look in the trunk, and he, stupidly for him, wisely for us, said yes. And then she noticed some wires.
 
 [02:22:52] Art Bell:  
-Well, no, no, no. Let's back up a little bit. I've been through borders north and south many times. Now, if they ask you if it's okay to look in the trunk, you don't really have an option to say no. It isn't, do you? I mean, if you say no, then you go to what's called the secondary, and they rip every piece of your vehicle apart, pretty much, right?
+Well, no, no, no. Let's back up a little bit. I've been through borders north and south many times. Now, if they ask you if it's okay to look in the trunk, you don't really have an option to say "No, it isn't," do you? I mean-
+
+[02:23:06] Candice DeLong:  
+I don't think so, no.
+
+[02:23:07] Art Bell:  
+If you say no, then you go to what's called the secondary-
+
+[02:23:10] Candice DeLong:  
+Yeah.
+
+[02:23:11] Art Bell:  
+And they rip every piece of your vehicle apart, pretty much, right?
 
 [02:23:15] Candice DeLong:  
 Right, right.
@@ -1689,7 +1734,10 @@ Yeah, Israel's beginning to get rather proactive themselves. They fired a missil
 Well, we definitely need to locate them. I don't think we can. I'm not in favor of executing people. I think when we get away from charging, giving due process, a trial, when we get too far afield of that, we have really lost our way.
 
 [02:27:25] Art Bell:  
-Yeah, I know. And I don't want to see that happen.
+Yeah, I know.
+
+[02:27:27] Candice DeLong:  
+And I don't want to see that happen.
 
 [02:27:28] Art Bell:  
 That's what I was talking about earlier. But I mean, that's what's at risk. And you know, sometimes in war, this is a war. Sometimes in war, you've got to kill the enemy. I mean, you just got to kill them. Assassination is a word, but if you know that there's a guy, you know, in southern Lebanon, for example, that's driving in a car with lots of bombs made up and ready to go to dispatch to bombers that'll come across our borders, and you have a chance to send out an F-15 or something, and you know, send one up his tailpipe. You do you do that or not? You say not, huh?

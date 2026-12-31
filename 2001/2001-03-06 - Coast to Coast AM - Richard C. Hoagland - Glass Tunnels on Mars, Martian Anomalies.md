@@ -925,7 +925,13 @@ Yeah,
 Of delicate leaks leading up to the ultimate NASA announcement. Oh my God, Arthur, look at that down there that you found.
 
 [00:46:57] Art Bell:  
-There might be life on Mars. Now, Arthur did not quantify what he meant by large life in the sense that, is it current large life, or is it an old ancient civilization large life?
+There might be life on Mars. Do you- Now, Arthur did not quantify what he meant by large life
+
+[00:47:05] Richard C. Hoagland:  
+Oh, you-
+
+[00:47:06] Art Bell:  
+In the sense that, is it current large life, or is it an old ancient civilization large life?
 
 [00:47:12] Richard C. Hoagland:  
 And thereby hangs the $64 billion tale.

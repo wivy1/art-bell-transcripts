@@ -305,7 +305,13 @@ That's right. You know, when I was in London last- two years ago, giving a talk 
 Maybe.
 
 [00:27:57] Michio Kaku:  
-Well, two years ago he changed his mind. He made the front page of the Sunday London Times, and I was quoted in that article too.
+Well, two years ago he changed his mind. He made the front page of the Sunday London Times,
+
+[00:28:02] Art Bell:  
+And what did-
+
+[00:28:02] Michio Kaku:  
+And I was quoted in that article too.
 
 [00:28:04] Art Bell:  
 What did he say?
@@ -887,7 +893,13 @@ That's right. It's just going to go right around the atmosphere and whip out all
 Oh, oh yes.
 
 [00:55:27] Michio Kaku:  
-Now, I'm not superstitious or anything, but I almost fell off my chair.
+Now, I'm not superstitious or anything,
+
+[00:55:29] Art Bell:  
+Mm.
+
+[00:55:29] Michio Kaku:  
+But I almost fell off my chair.
 
 [00:55:30] Art Bell:  
 No, it's the-
@@ -1433,7 +1445,19 @@ Okay, chaos theory, I think, was overhyped five to seven years ago when it first
 Well, what does seem to be occurring, though, is a short cyclical change or a profound long-term change. We would have no way of knowing, but the weather seems to be genuinely changing right now, becoming more violent, as though there is more heat on the planet. Heat equaling energy, equaling very violent storms, hurricanes, tornadoes, whatever. We're getting a lot more of it, and they're now talking about- meteorologists are talking about actual change, couching their language very carefully. Disaster agencies are talking about super disasters. So you know, there's something in the air. It's changing.
 
 [01:49:56] Michio Kaku:  
-Definitely, the South Pole is slowly beginning to break apart. The Larsen Ice Shelf is unstable. Parts of Alaska are beginning to thaw out now, and sea levels we think are starting to- are going to begin to rise in the 21st century, which means that many parts of the United States could be underwater in the 21st century. So we are talking about yes, pollution creating a global warming. The first effects will be felt with super hurricanes, breaking up of the ice caps very slowly, melting of the tundra of Alaska, and this is all happening now.
+Definitely, the South Pole is slowly beginning to break apart. The Larsen Ice Shelf is unstable. Parts of Alaska are beginning to thaw out now, and sea levels we think are starting to- are going to begin to rise in the 21st century,
+
+[01:50:13] Art Bell:  
+Mm-hmm.
+
+[01:50:15] Michio Kaku:  
+Which means that many parts of the United States could be underwater in the 21st century.
+
+[01:50:20] Art Bell:  
+Mm-hmm.
+
+[01:50:20] Michio Kaku:  
+So we are talking about yes, pollution creating a global warming. The first effects will be felt with super hurricanes, breaking up of the ice caps very slowly, melting of the tundra of Alaska, and this is all happening now.
 
 [01:50:37] Art Bell:  
 Do you think there will be a critical mass point where there is a collective realization that this change is underway and accelerating? We may not be quite there, but you can sort of feel the first vibrations of people realizing that uh-oh, uh-oh.

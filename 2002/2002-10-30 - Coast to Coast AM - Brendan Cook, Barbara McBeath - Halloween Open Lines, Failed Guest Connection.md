@@ -53,8 +53,8 @@ Okay. What happened to me was a fellow came into the gas station. He couldn't pu
 [00:21:54] Art Bell:  
 You had to show him how to pump gas.
 
-[00:21:55] Caller 1 (Teresa):  
-Pardon me.
+[00:21:54] Caller 1 (Teresa):  
+He came into the gas station. Pardon me?
 
 [00:21:56] Art Bell:  
 How old was this somebody?
@@ -213,7 +213,7 @@ Yeah, but it passed. I mean, you know, the world continues. We will, we'll have 
 Yeah, but you know, when I see you know, like the Democrats, you know, nullify the law in New Jersey, which is totally, you know, to me, it's like a was like a coup. I just can't, you know, I think that they're very capable of murdering somebody just to keep hold of the Senate.
 
 [00:30:39] Art Bell:  
-Oh, I look. Do I think killings could be committed for political reasons? Oh, sure, I think that. But do I think that that was the case here? No, I really don't. I really don't. And if it was, I mean, even if you went out on a limb and you imagined that, yes, it's murder, and then you try to imagine what would be gained from that, particularly when he's replaced with somebody like Walter Mondale, then that doesn't make sense. I don't. I don't think so. I've been called naive by many, and I'm sure this will get me lots of "Boy, you really are naive, aren't?" But I try to look at it myself, and I thought about it. You know, it occurs to everybody when somebody like that dies in a plane crash. You think, "Oh, wonder what was behind that somewhere." But an awful lot of people die in plane crashes, don't they? West of the Rockies, you're on the air. Hello.
+Oh, I look. Do I think killings could be committed for political reasons? Oh, sure, I think that. But do I think that that was the case here? No, I really don't. I really don't. And if it was, I mean, even if you went out on a limb and you imagined that, yes, it's murder, and then you try to imagine what would be gained from that, particularly when he's replaced with somebody like Walter Mondale, then that doesn't make sense. I don't. I don't think so. I've been called naive by many, and I'm sure this will get me lots of "Boy, you really are naive, Art." But I try to look at it myself, and I thought about it. You know, it occurs to everybody when somebody like that dies in a plane crash. You think, "Oh, wonder what was behind that somewhere." But an awful lot of people die in plane crashes, don't they? West of the Rockies, you're on the air. Hello.
 
 [00:31:43] Caller 4 (Ron):  
 Yes. My name is Ron from Mill Valley.
@@ -438,7 +438,7 @@ That recording you have of the deepest hole that the Russians dug.
 Oh yes.
 
 [00:38:28] Caller 7 (Joe):  
-Would you?
+And would you-
 
 [00:38:31] Art Bell:  
 And I just lost my phone lines yet again. Let's try another one. Wildcard line. You're on the air. Hello.

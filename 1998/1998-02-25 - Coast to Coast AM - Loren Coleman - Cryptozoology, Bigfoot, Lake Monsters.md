@@ -1047,10 +1047,7 @@ Sentries, in effect, sentries in the woods, right?
 And that's the way you find animals. You don't find it. Sir Edmund Hillary, when he went for the Yeti in the Himalayas, he went into a valley with 300 people. Now you know that that's going to scare anything away. So you've got to plant yourself and become part of the landscape.
 
 [01:07:46] Art Bell:  
-Makes yeah makes sense to me. West of the Rockies, you're on the air with Loren Coleman.
-
-[01:07:51] Loren Coleman:  
-Hello.
+Makes yeah makes sense to me. West of the Rockies, you're on the air with Loren Coleman. Hello.
 
 [01:07:51] Caller 4 (Kathy):  
 Hi.
@@ -1178,7 +1175,19 @@ All right, one more for you here. "Art, in 1978, I had recently graduated from c
 Yeah, it's a good case, and it's pretty typical. Here you have two scientists who aren't even willing to venture in and see if there's any traces or footprints. How are we going to find these creatures if geologists and biologists don't even want to? Are scared of them?
 
 [01:14:47] Art Bell:  
-Well, it's a good point, but you know, it's scary. It's like the moment, Loren. People just don't think about man. I'm going to go collect a footprint, or I'm going to try to see if I can get some hair. It's more like I'm going to see if I can get away alive.
+Well, it's a good point, but you know-
+
+[01:14:52] Loren Coleman:  
+It's scary.
+
+[01:14:53] Art Bell:  
+It's like the moment, Loren. People-
+
+[01:14:55] Loren Coleman:  
+Sure.
+
+[01:14:55] Art Bell:  
+Just don't think about man. I'm going to go collect a footprint, or I'm going to try to see if I can get some hair. It's more like I'm going to see if I can get away alive.
 
 [01:15:02] Loren Coleman:  
 Oh, I know, I know, I know. I totally understand these folks, but on the other side of it, you know, it would be nice sometime if some of those people go back and get real evidence.
@@ -1232,10 +1241,10 @@ Well, I think when Mount St. Helens went up, it took out a lot of animals out, a
 All right. West of the Rockies, you're on the air with Dr. Loren Coleman. Hi.
 
 [01:16:28] Loren Coleman:  
-Just Loren Coleman. Hi.
+Just Loren Coleman.
 
 [01:16:29] Caller 6 (Corey):  
-This is Corey from Colorado Springs.
+Hi, this is Corey from Colorado Springs.
 
 [01:16:32] Art Bell:  
 Corey, hello. Get closer to your phone. You're kind of hollow. Sound.
@@ -1819,16 +1828,28 @@ Doctor, have you? Do you have any books that you have written?
 Me?
 
 [01:47:18] Art Bell:  
-Yes, you have two, right?
+Yes.
+
+[01:47:18] Loren Coleman:  
+Yeah.
+
+[01:47:18] Art Bell:  
+You have two, right?
 
 [01:47:19] Loren Coleman:  
 No, I have about eight.
 
 [01:47:20] Art Bell:  
-You have eight?
+You have about eight?
 
 [01:47:21] Loren Coleman:  
-In that area, and then I've got eight others in the human service area. But Mysterious America, Curious Encounters, Tom Slick and the Search for the Yeti. This book coming out in April of 1999 with Patrick Huyghe, a science writer from Omni. It doesn't have a title yet, but it's going to look at the international Bigfoot picture around the world.
+In that area-
+
+[01:47:22] Art Bell:  
+You have eight books?
+
+[01:47:22] Loren Coleman:  
+And then I've got eight others in the human service area. But Mysterious America, Curious Encounters, Tom Slick and the Search for the Yeti. This book coming out in April of 1999 with Patrick Huyghe, a science writer from Omni. It doesn't have a title yet, but it's going to look at the international Bigfoot picture around the world.
 
 [01:47:42] Art Bell:  
 Are these generally available? The ones that are already out are they in circulation at bookstores?
@@ -1906,10 +1927,16 @@ I'm in Orlando, Florida.
 Okay. You're going to have to yell at us. You're not too loud.
 
 [01:49:15] Caller 17:  
-Hear me better now.
+Can you hear me better now?
 
 [01:49:16] Art Bell:  
-Yes. Oh, much.
+Yes.
+
+[01:49:16] Caller 17:  
+Yeah.
+
+[01:49:16] Art Bell:  
+Oh, much.
 
 [01:49:17] Caller 17:  
 Okay. Good. I have a question. Back in the mid-'50s, I recall as a child, there was a discovery out on either the San Nicolas Islands or on Catalina Island, and they discovered a lead coffin there with bodies in there, and I think the one was 10 or 12 foot tall, well preserved. Do you recall that?

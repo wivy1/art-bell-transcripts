@@ -733,7 +733,13 @@ Okay, so you were referring to the distinct lack of sexual identification by phy
 Ah, yeah. You know, I always hear the stories and stuff, but you know, we never hear about that feature of it. And I'm just wondering, how is this happening, and how are the people, or how is the women getting pregnant and stuff like that?
 
 [01:28:25] Art Bell:  
-Oh, these are humans, or at least they begin that way, and these creatures are manipulating us, our DNA, producing these hybrids. If I'm understanding, pardon me.
+Oh, these are humans, or at least they begin that way, and these creatures are manipulating us, our DNA, producing these hybrids. If I'm understanding-
+
+[01:28:38] David Jacobs:  
+Take sperm and egg-
+
+[01:28:39] Art Bell:  
+Pardon me?
 
 [01:28:39] David Jacobs:  
 Yeah, taking sperm and eggs, putting them together.
@@ -772,10 +778,13 @@ The clock strikes twelve, and Midnight in the Desert is pounding packets your wa
 And I'd like to add we have a first-time caller line. If you have never called the program, you can call area code 775-285-5800, 775-285-5800.
 
 [01:35:44] Art Bell:  
-Once again, Professor David Jacobs, welcome back, Professor. Good, good to have you. A lot of people want to talk to you, so I want to try and fit some calls in if we can do that.
+Once again, Professor David Jacobs, welcome back, Professor. Good, good to have you.
 
-[01:35:55] Art Bell:  
-So let's do it on a phone line. It's midnight in Butte, and you're on the air.
+[01:35:51] David Jacobs:  
+Well-
+
+[01:35:51] Art Bell:  
+A lot of people want to talk to you, so I want to try and fit some calls in if we can do that. So let's do it on a phone line. It's midnight in Butte, and you're on the air.
 
 [01:36:03] Caller 2 (Lucy):  
 Hello.
@@ -1114,10 +1123,22 @@ I don't know if they could go that far.
 Well, jump off a cliff.
 
 [01:59:10] David Jacobs:  
-Anything is possible. I don't know if they could go that far, but I don't want to know. I don't want to have that. You know, I don't want to see that happen. But nobody does. They can, in fact, control people very, very well. Very well, indeed.
+Anything is possible. I don't know if they could go that far, but I don't want to know. I don't want to have that. You know, I don't want to see that happen.
+
+[01:59:21] Art Bell:  
+Well, nobody does.
+
+[01:59:22] David Jacobs:  
+But they can, in fact, control people very, very well. Very well, indeed.
 
 [01:59:29] Art Bell:  
-Okay. All right. First-time caller line, real quick. You're on the air. Going once. Yes. Hello.
+Okay. All right. First-time caller line, real quick. You're on the air. Going once.
+
+[01:59:34] Caller 8:  
+Hello?
+
+[01:59:35] Art Bell:  
+Yes. Hello.
 
 [01:59:36] Caller 8:  
 Yes. Hey. I was wondering if, by any chance, this could lead us to the mark of the beast.
@@ -1228,7 +1249,13 @@ Well, trust me, you need to talk to him.
 Yeah, does he do hypnosis with abductees or?
 
 [02:05:24] Art Bell:  
-Not that I'm aware of, but he's got a lot of information that coincides, awfully closely with what you're telling me. So I just talk to Nick and let me know how it works out. Okay, Dale on Skype, you're on the air with Professor. Hi.
+Not that I'm aware of, but he's got a lot of information that coincides, awfully closely with what you're telling me. So I just talk to Nick and let me know how it works out.
+
+[02:05:37] David Jacobs:  
+Okay.
+
+[02:05:38] Art Bell:  
+Okay, Dale on Skype, you're on the air with Professor. Hi.
 
 [02:05:42] Caller 11 (Dale):  
 Hi, Art Bell. Awesome to talk to you. Great show tonight, and made especially better since we had to wait a day for it.

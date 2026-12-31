@@ -236,7 +236,13 @@ See, there's something you don't get. You've been on the air the whole time. I d
 Oh, I apologize. I thought you were screened.
 
 [00:17:58] Art Bell:  
-There's nothing to apologize for. You're in bed. I mean, fortunately, you didn't tell us more, but
+There's nothing to apologize for.
+
+[00:18:00] Caller 4 (Jeff):  
+My -
+
+[00:18:00] Art Bell:  
+You're in bed. I mean, fortunately, you didn't tell us more, but
 
 [00:18:05] Caller 4 (Jeff):  
 Trust me, I'm alone.
@@ -1025,7 +1031,7 @@ You know, I'm not sure that I'm totally opposed to the idea.
 Oh, it's everyone.
 
 [00:52:00] Art Bell:  
-As I think about it, I'm not necessarily. I mean, we look. We have porous, horrible, porous borders, and you know, I'd have to think about it a little bit. I understand what the scariness is for you as it progresses toward what you see as the mark of the beast. But at some point, a national identification card may be necessary. It may be necessary. I don't know. Would it be that horrible? It'd be one more card to carry around. We have now drivers' licenses and Social Security cards and various credit cards and identification licenses of varying sorts and so forth that we have to carry around. Would a national ID card be that awful? On the other hand, would it help very much? Because whatever can be made can be forged, right? West of the Rockies, you have reached the air. Good morning.
+You know, as I think about it, I'm not necessarily. I mean, we look. We have porous, horrible, porous borders, and you know, I'd have to think about it a little bit. I understand what the scariness is for you as it progresses toward what you see as the mark of the beast. But at some point, a national identification card may be necessary. It may be necessary. I don't know. Would it be that horrible? It'd be one more card to carry around. We have now drivers' licenses and Social Security cards and various credit cards and identification licenses of varying sorts and so forth that we have to carry around. Would a national ID card be that awful? On the other hand, would it help very much? Because whatever can be made can be forged, right? West of the Rockies, you have reached the air. Good morning.
 
 [00:52:55] Caller 18 (Eddie):  
 Good morning, Art. It's nice to talk to you. Eddie, San Diego.
@@ -1148,7 +1154,25 @@ We have a problem rising alone in the city of Toronto. We have Toronto is known 
 Well, on the other side of the coin, you know what? The immigration to the West Coast of Canada by a lot of Asians has really been a positive thing for Canada.
 
 [00:56:14] Caller 19:  
-Oh sure, but then you're just talking about British Columbia, right? And then you got, you know, Ontario and Quebec. Like, look at just Ontario and Quebec on the provincial level. Quebec wanted to leave.
+Oh sure, but then you're just talking about British Columbia, right?
+
+[00:56:17] Art Bell:  
+Well -
+
+[00:56:17] Caller 19:  
+And then you got, you know, Ontario and Quebec.
+
+[00:56:20] Art Bell:  
+Yes.
+
+[00:56:20] Caller 19:  
+Like, look at just Ontario and Quebec on the provincial level. Quebec wanted to leave.
+
+[00:56:22] Art Bell:  
+Well, no, you're right.
+
+[00:56:23] Caller 19:  
+You know.
 
 [00:56:23] Art Bell:  
 No, you're right. I know there's a lot of discon- All right, so your prediction.
@@ -2852,10 +2876,22 @@ Is it going to be the great sucking sound?
 No, I don't think so.
 
 [02:25:55] Art Bell:  
-Well, then, what do you mean? You're going to have to be specific enough so I can write it down. I mean, God's plan is always unfolding.
+Well, then, what do you mean? You're going to have to be specific enough
+
+[02:25:58] Caller 50:  
+Okay.
+
+[02:25:58] Art Bell:  
+So I can write it down. I mean, God's plan is always unfolding.
 
 [02:26:02] Caller 50:  
-It is. It is. Okay, God has been speaking to me for probably the last 9, 10 years.
+It is. It is.
+
+[02:26:03] Art Bell:  
+Right, so -
+
+[02:26:03] Caller 50:  
+Okay, God has been speaking to me for probably the last 9, 10 years.
 
 [02:26:08] Art Bell:  
 Yes.
@@ -2915,7 +2951,7 @@ And I've got a very strong premonition that cold fusion will be rediscovered som
 Really?
 
 [02:27:47] Caller 51 (John):  
-I don't know why, but I think there's more to that cold fusion story from Salt Lake, and I think it's going to come back up again this coming year.
+Yeah, I don't know why, but I think there's more to that cold fusion story from Salt Lake, and I think it's going to come back up again this coming year.
 
 [02:27:55] Art Bell:  
 All right, your prediction is going to be number 47. I thought that Pons and, is it Fleischmann, didn't they go to France, was it, or somewhere in Europe, right?

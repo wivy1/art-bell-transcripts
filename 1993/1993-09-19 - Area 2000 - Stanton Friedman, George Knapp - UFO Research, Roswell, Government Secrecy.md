@@ -502,7 +502,7 @@ The wildcard direct lines are area code 702-385-7214. And if you have never call
 Good. There are a couple of other questions I certainly have for you. There's a lot of researchers now that are talking about the possibility of other dimensions as a source of these visits, as opposed to travel from another planet, and I wonder how you feel about those theories.
 
 [00:55:34] Stanton Friedman:  
-Well, having worked on nuclear fusion and nuclear fission propulsion systems, and I recognize that one possible means of coming here, although I haven't the faintest idea of how to do it, is to warp space and time. It isn't necessary, though. Fusion propulsion, fusion is what goes on in the sun, is capable of getting us to the stars with a little help from some cosmic freeloading, such as we use in all our planetary probes, you know, using the gravitational field of one planet to get here to the next one. Yeah, I don't feel you need to come back from another dimension as the source.
+Well, having worked on nuclear fusion and nuclear fission propulsion systems, and I recognize that one possible means of coming here, although I haven't the faintest idea of how to do it, is to warp space and time. It isn't necessary, though. Fusion propulsion, fusion is what goes on in the sun, is capable of getting us to the stars with a little help from some cosmic freeloading, such as we use in all our planetary probes, you know, using the gravitational field of one planet to get here to the next one. Yeah, I don't feel you need to fall back on another dimension as the source.
 
 Otherwise, if somebody is coming, and I think some aliens originate, say, in a planet around either Zeta One or Zeta Two Reticuli, two stars in the constellation of Reticulum, we got to go below the equator to see them. They're only 37 light years away, which is just down the street, and they're only about a twentieth of a light year apart, which is like 100 times closer to each other than our star, the Sun, is to the next star over. And they're bigger than our moon. So instead of looking at the aliens, looking at the camera, I think the timing from there, whether they warp space and time or use a fusion, is totally unknown, which is the most likely propulsion system. It doesn't really change the fact that they're much more closer to origin.
 
@@ -825,7 +825,7 @@ Not quite, George. That's a long story, and I don't know whether you've seen the
 I gave you a plug there, by the way.
 
 [01:23:05] Stanton Friedman:  
-I understood. Appreciate the plug. I wish only the publisher was alive and well and still.
+I understood. Appreciate the plug. I wish only the publisher was alive and well and selling books.
 
 [01:23:12] Art Bell:  
 All right. Well, to the both of you, I say again, wouldn't it be valuable somehow to get some of this scrapping out of the way between researchers for the sake of the whole subject?

@@ -1213,7 +1213,13 @@ Burdened. And
 I'm a dog lover too.
 
 [00:59:09] Art Bell:  
-No, I've got it. Burdened with large amounts of satchel explosive, high explosive charges have to be very high explosive charges, and then I suppose we drop these animals, and they want to go in, they want to get out of the weather, winter is coming in Afghanistan, and so they would run into the caves where they would then blow up.
+No, I've got it. Burdened with large amounts of satchel explosive, high explosive charges have to be very high explosive charges.
+
+[00:59:20] Caller 17:  
+Well, depending on the size of the animal.
+
+[00:59:20] Art Bell:  
+And then, and then, and then I suppose we drop these animals, and they want to go in, they want to get out of the weather, winter is coming in Afghanistan, and so they would run into the caves where they would then blow up.
 
 [00:59:33] Caller 17:  
 Well, more or less, and some type of triggering device where they're if they're shot once they're they stop breathing or whatever.
@@ -2770,13 +2776,13 @@ Yes. Yes. Well, but the idea is that if your well goes bad, you're done. I mean,
 Water is absolutely critical.
 
 [02:01:04] Caller 35 (Tom):  
-Right, and so that would drive them over the border, and that's where you set up your schools.
+Right, and so that would drive them over the border, and that's where you set up your schools. And, um-
 
-[02:01:11] Art Bell:  
-And how would you get rid of it though? After you were done,
+[02:01:12] Art Bell:  
+How would you get rid of it though? After you were done?
 
 [02:01:15] Caller 35 (Tom):  
-It will wash out. But the thing is that for about three or four years, and I'm not talking about one. I'm talking about you know, put down three or four hundred of these bunker busters, send them down 1,000 feet into the ground.
+Oh, it will wash out. But the thing is that for about three or four years, and I'm not talking about one. I'm talking about you know, put down three or four hundred of these bunker busters, send them down 1,000 feet into the ground.
 
 [02:01:29] Art Bell:  
 Maybe if we took my last caller's idea about Tang and simply turned all of their water, including their well water, into Tang, they would throw up their hands and run out.
@@ -3037,10 +3043,22 @@ Now, basically, you're suggesting that we microwave people.
 No, no, I mean it is that. I mean it's a sound deal. Now, I know they've experimented with it. The human body resonates at 57 to 56 cycles, and that's the sound that you put out.
 
 [02:10:07] Art Bell:  
-I've heard that that would actually cause people to get in fights, cause people to socially disintegrate, all that kind of thing, and explode them.
+I've heard that that would actually cause people to get in fights, cause people to socially disintegrate, all that kind of thing.
+
+[02:10:16] Caller 39:  
+And explode them.
+
+[02:10:18] Art Bell:  
+Well, at the extreme.
 
 [02:10:18] Caller 39:  
-Well, it's affecting the body too, so there would be some that you would explode. They could probably even end up fighting amongst themselves. But you could do it at a safe distance, remote control it, and as one of your listeners said, also use infrared. See them out, get up to a cave, put that sound into the cave, no problem.
+It disrupts the human body too, so-
+
+[02:10:20] Art Bell:  
+Yeah. There would be some that you would explode.
+
+[02:10:21] Caller 39:  
+But they could probably even end up fighting amongst themselves. But you could do it at a safe distance, remote control it, and as one of your listeners said, also use infrared. See them out, get up to a cave, put that sound into the cave, no problem.
 
 [02:10:39] Art Bell:  
 Gotcha, sir.

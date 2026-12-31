@@ -565,13 +565,13 @@ And I had some beefs with his argument of well, I differ with your opinion on hi
 Really.
 
 [00:40:18] Caller 8 (Matt):  
-Well, my argument was he was kind of elusive and when you wanted people were asking questions about his rituals and he really didn't get into that very much saying that it was pretty much a lot of symbolisms involved there. I
+Well, my argument was he was kind of elusive and when you wanted people were asking questions about his rituals and he really didn't get into that very much saying that it was pretty much a lot of symbolisms involved there. But-
 
 [00:40:35] Art Bell:  
-I too agree with you that he was holding back.
+I too, I too agree with you that he was holding back.
 
 [00:40:40] Caller 8 (Matt):  
-Yeah, that had something a problem with. I mean, he definitely stated that he didn't believe in the entity of Satan so much as. But then when he was asked what they believed in, what they practiced, and said that they followed in the shadow of Satan,
+Yeah, that I had something, a problem with. I mean, he definitely stated that he didn't believe in the entity of Satan so much as. But then when he was asked what they believed in, what they practiced, and said that they followed in the shadow of Satan,
 
 [00:40:57] Art Bell:  
 And he also at the end of the program, you probably didn't hear it, but he did the old traditional hail Satan thing.
@@ -970,10 +970,10 @@ I have that software on the computer right in front of me.
 Yeah. Well, the stuff that they're using there, of course, is exquisitely done as far as having random processes, but nobody gets better at it.
 
 [01:15:40] Art Bell:  
-Well,
+Well, here's-
 
 [01:15:42] Alan Vaughan:  
-Here and this has been true, you know, for the last 50 years of parapsychology. They use targets. You're either right or you're wrong.
+And this has been true, you know, for the last 50 years of parapsychology. They use targets. You're either right or you're wrong.
 
 [01:15:52] Art Bell:  
 Yes, but here's the $64 million question: Are we predicting, in fact, what the computer will select, or are we affecting what the computer will select?
@@ -1579,7 +1579,7 @@ I believe we are going to be able to get some control over it.
 But the control will come from an external source.
 
 [01:58:35] Alan Vaughan:  
-Yeah, people may not be aware of it. Why wouldn't say the control? Well, it's a new technology. I call it alien mind technology. We already have the latent powers; they're just going to be awakening what we already have within us, but don't use.
+Yeah, people may not be aware of it. Well, I wouldn't say the control. Well, it's a new technology. I call it alien mind technology. We already have the latent powers; they're just going to be awakening what we already have within us, but don't use.
 
 [01:58:52] Art Bell:  
 Let me read you something I got, if I might. It is entitled "What Would Happen If the Magnetic Field of the Earth Suddenly Changed?" If the magnetic field of the Earth suddenly changed, and this does, science knows, happen naturally every 250,000 years or so, the consequences would be fascinating for life. We can see from the fossil record that the past field changes had no significant effect on living organisms. This is most curious because the field reversal, north magnetic pole shifting to Antarctica and the south magnetic pole shifting to the Arctic region in the northern hemisphere, one might expect the field to go to zero strength for a century or so. This would allow cosmic rays to freely penetrate the Earth's surface, causing mutations. We also know from studies of the sun's magnetic dynamo that this phenomenon can change abruptly, as it did during the quote Little Ice Age end quote on the Earth a few hundred years ago. There were no sunspots. Repeat, no sunspots observed on the sun for fifty years or so. Then, rather abruptly, the familiar eleven-year cycle began over the course of a few decades. So, a lot of people feel that what we know or think of, or science thinks of, as ongoing and a very slow evolution of humankind is not, in fact, that at all. That it occurs very rapidly when there is a sudden eruption from the sun and the Earth is irradiated, and there are mutations which we now think of as evolution. Does that sound reasonable?
@@ -2263,7 +2263,7 @@ Any trauma.
 Yeah, that seems to awaken their psychic abilities, often starting with premonitions or negative things, which always have the strongest amount of energy. But then learning how to control it, and I doubt that there is a physical change in the brain. It's the theory I adhere to is that consciousness is using the brain as an instrument, and that and this theory is borne out in some you know strange ways too. I think of kids who are even a young adults who've had half their brains removed, and they do fine.
 
 [02:46:30] Art Bell:  
-It's true. It is true, and it's hard to imagine how that can be, other than the fact that we simply don't make use of the majority of our brain, and there are so many areas of it that we
+It's true. It is true, and it's hard to imagine how that can be, other than the fact that we simply don't make use of the majority of our brain, and there are so many areas of it that we simply don't understand.
 
 [02:46:44] Alan Vaughan:  
 Well, but it seems to be able to transfer to other say with an oh, I had a friend who had been a Trappist monk, but he had a stroke that destroyed so much of his brain, and I had and I was doing sending healing to him, and the doctors didn't think he'd survive the night, but he did, and to retrain himself to learn how to speak.

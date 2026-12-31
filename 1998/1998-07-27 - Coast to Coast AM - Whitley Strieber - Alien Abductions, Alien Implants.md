@@ -2603,7 +2603,7 @@ Yeah. In this material world.
 Yeah.
 
 [02:40:18] Caller 16 (Matt):  
-Now, my question is: I've heard it said numerous times by your guests of these warnings, adverse changes.
+Yeah. My question is: I've heard it said numerous times by your guests of these warnings of Earth changes.
 
 [02:40:26] Art Bell:  
 Yes.
@@ -3150,7 +3150,19 @@ Well, if these are beings that can travel through space and time, why couldn't t
 Well, I have letters from many people who say that the visitors walked into right into the middle of one of their dreams. It never happened to me, but I-
 
 [03:21:27] Caller 22 (Mike):  
-I did write you once a long time ago. After reading, I think it was Transformation. But yes, it was a wonderful experience. After Transformation, I was laying in bed one night, and again, you know, I didn't. That was a scary experience for me because I was just laying in bed. I'd read your other book, and I was laying on my side, and no one was in the house but myself. And it was almost as if somebody took a finger and just poked me in the back. Well, needless to say, I freaked out. You know, I jumped up like ready to fist a cup. And that also means that maybe the reason they don't contact people so much is because I get the feeling that when that occurred to me that they were afraid of me and that our primitive, our conscious mind is maybe a little, little too primitive. Even though our technology is going at such a rapid pace right now, our psychology, our unconscious, our conscious is still a little primitive in some way, and that's why they don't communicate with us as well. Maybe I, and again, like you say, maybe it's all a dream.
+I did write you once a long time ago. After reading, I think it was Transformation. But yes, it was a wonderful experience. After Transformation, I was laying in bed one night, and again, you know, I didn't. That was a scary experience for me because I was just laying in bed. I'd read your other book, and I was laying on my side, and no one was in the house but myself. And it was almost as if somebody took a finger and just poked me in the back. Well, needless to say, I freaked out. You know, I-
+
+[03:21:57] Whitley Strieber:  
+Yeah.
+
+[03:21:57] Caller 22 (Mike):  
+Jumped up like ready to fisticuff.
+
+[03:22:00] Whitley Strieber:  
+Yeah, we got a lot of that poking.
+
+[03:22:00] Caller 22 (Mike):  
+And that also made me think that maybe the reason they don't contact people so much is because I get the feeling that when that occurred to me that they were afraid of me and that our primitive, our unconscious mind is maybe a little, little too primitive. Even though our technology is going at such a rapid pace right now, our psychology, our unconscious, our conscious is still a little primitive in some way, and that's why they don't communicate with us as well. Maybe I, and again, like you say, maybe it's all a dream.
 
 [03:22:30] Whitley Strieber:  
 I don't think so. I once would have said, yeah, maybe it is, but no, I don't think so. In fact, I'm sure not. I mean, I'm a guy lying here on a bed, talking on the telephone with a whole lot of people, and I have an implant in my left ear that cannot be removed by a surgeon, and I don't think that's a dream.

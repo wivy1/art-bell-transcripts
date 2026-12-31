@@ -264,7 +264,13 @@ Wanna take a ride? From the high desert and the Great American Southwest. This i
 Little stumble there, but you get the idea. Here in the desert, in the Southwest part of the United States, we get a lot of booms, and when I say booms, I mean really big booms. We've had high weirdness here in the desert. I have a very good friend across town. I think I've told this story, and he built a porch. And when he built the porch, he sunk some big hunks of wood into the ground. The noise at night, the vibration, was so bad that he had to tear down that porch. Are you listening, Jerry? It kept him awake at night. He couldn't sleep. And then there are the booms. We've got the Air Force out here practicing dropping bombs. They cause big booms. And then we have these unexplainable, inexplicable booms that just occur, and the whole house feels like it moves. But nothing like what's going on in Rhode Island. And I think Linda has more on that. Hi, Linda.
 
 [00:53:56] Linda Moulton Howe:  
-Yes, I do, and it is a very fascinating event in this whole kind of series of them. You go back to 2011. That's when my first Earthfiles report started, where I was getting a lot of emails from people saying there was this huge loud boom. It shook our walls. It shook the floor. The dogs started barking. The cats ran away. We ran out the door. We were expecting to see an explosion. We were expecting, and some people think cars are crashing outside. One man said it felt like a truck had impacted in the side of my house, and they run outside. It's still. They don't hear anything. They don't see an explosion. Their neighbors are not coming out onto the street. That has been one of the most peculiar characteristics from the beginning in 2011 on to this day. Is that people have said, "I don't understand how there could have been that much force in my house, and my neighbors didn't feel or hear anything."
+Yes, I do, and it is a very fascinating event in this whole kind of series of them. You go back to 2011. That's when my first Earthfiles report started, where I was getting a lot of emails from people saying there was this huge loud boom. It shook our walls. It shook the floor. The dogs started barking. The cats ran away. We ran out the door. We were expecting to see an explosion. We were expecting, and some people think cars are crashing outside. One man said it felt like a truck had impacted in the side of my house, and they run outside. It's still. They don't hear anything. They don't see an explosion. Their neighbors are not coming out onto the street. That has been one of the most peculiar characteristics from the beginning in 2011 on to this day,
+
+[00:54:58] Art Bell:  
+Wow.
+
+[00:54:58] Linda Moulton Howe:  
+Is that people have said, "I don't understand how there could have been that much force in my house, and my neighbors didn't feel or hear anything."
 
 And I had been reporting about a lot of this, and it was in the spring of 2013. It was May of 2013, and I got a first an email communication, and then a phone call from a man who introduced himself. Said I could not use his real name or where he actually lived, but that he was saying that he was calling and making contact with me on behalf of a whistleblower geophysicist who was working at Hill Air Force Base in Utah. And he said that the radio he had listened and heard me on various radio programs and had seen Earthfiles about all of these booms, and that that's why the geophysicist was reaching out to me. And he said the intermediary that they were talking about it, and the geophysicist surprised him when he said that the mysterious booms that were being heard not only in North America but many parts of the world, and that he expected them to become more frequent and intense around the world because this is a quote from the whistleblower. Something was going on in the inner core of the Earth. They don't know if it's a magnetic pole change that involves restructuring of minerals within the soil down to the mantle and core. They don't know if it's a regular occurrence that happens in cycles on the Earth, or if it is a short-term, one-time boom phenomenon, or something very serious. They really have no idea what's going on.
 
@@ -798,7 +804,13 @@ Hi, welcome back into my home, Art Bell.
 Thank you.
 
 [02:30:08] Caller 8:  
-I have a question for you, Linda. You know, I'm on the West Coast. I'm actually on one of the San Juan Islands off of Washington's coast. Now, the news forecasters and everybody have been talking about the big one, the big one, the big one, and I've lived here since 1978, and the big one's always been discussed, but it seems like it's ramped up quite a bit.
+I have a question for you, Linda. You know, I'm on the West Coast. I'm actually on one of the San Juan Islands off of Washington's coast.
+
+[02:30:20] Linda Moulton Howe:  
+Right.
+
+[02:30:20] Caller 8:  
+Now, the news forecasters and everybody have been talking about the big one, the big one, the big one, and I've lived here since 1978, and the big one's always been discussed, but it seems like it's ramped up quite a bit.
 
 [02:30:39] Linda Moulton Howe:  
 They have.
