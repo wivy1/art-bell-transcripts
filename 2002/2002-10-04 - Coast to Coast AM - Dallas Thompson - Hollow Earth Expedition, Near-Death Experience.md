@@ -3749,7 +3749,7 @@ He actually it took him to a deeper level of thought, realizing wait a minute I 
 Who understands you.
 
 [02:16:40] Dallas Thompson:  
-Yeah, that understands me, and there's a lot of people out there like me, you know, and that's why I say I get thousands of email from your cell.
+Yeah, that understands me, and there's a lot of people out there like me, you know, and that's why I say I get thousands of email from your show.
 
 [02:16:47] Art Bell:  
 Caller, would you say that you're one of the people that understands Dallas?
