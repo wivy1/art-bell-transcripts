@@ -2135,10 +2135,10 @@ Yeah, they did.
 Part, yeah.
 
 [02:33:30] John Milor:  
-But there were there were people
+But there were people that spoke up.
 
 [02:33:32] Art Bell:  
-almost got an almost got an apology from the guy who's not a mediator here yesterday. Not quite, but almost.
+Almost got an- almost got an apology from the guy who's not a mediator here yesterday. Not quite, but almost.
 
 [02:33:40] John Milor:  
 Yeah, but there were people that spoke up, but they were quickly hushed, mainly out of fear. They didn't want to rock the boat or anything, and I tell you, I think if the Christian Church would have rose up at that time, Hitler would have never had that rise in power.

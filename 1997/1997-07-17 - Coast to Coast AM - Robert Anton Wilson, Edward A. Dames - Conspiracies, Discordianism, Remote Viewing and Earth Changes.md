@@ -1837,7 +1837,13 @@ If they brought David Oates in, people like Brett Aven's sister, and would be sa
 Well, before they would ever do it, though, on a high-profile case like that, or any high-profile case. I mean, look for example at lie detectors, still not admissible, basically in court. And they've been around for how many years now? Years and years and years and years, and still not admissible. So,
 
 [01:53:40] Caller 23 (Paula):  
-Well, whether it was admissible or not, they could still go through the tapes to look for clues, and then also it is speech. So if they would get like other scientists to say, like Richard Holman said, it was scientific. He's a scientist, and maybe run it by Dr. Henry Lee, and see if they could get it admitted to let the jury decide if what they said in reverse, you know, what weight do we want to give it?
+Well, whether it was admissible or not, they could still go through the tapes to look for clues, and then-
+
+[01:53:47] Art Bell:  
+Oh, yeah.
+
+[01:53:47] Caller 23 (Paula):  
+Also it is speech. So if they would get like other scientists to say, like Richard Hoagland said, it was scientific. He's a scientist, and maybe run it by Dr. Henry Lee, and see if they could get it admitted to let the jury decide if what they said in reverse, you know, what weight do we want to give it?
 
 [01:54:05] Art Bell:  
 Well, but see, there you are again. Thank you. It would not be admissible. So you can't let the jury decide anything because it's not admissible as evidence. So you couldn't bring it in the courtroom. You couldn't present it to the jury. You couldn't let them. It's just like a lie detector. The results of that are not allowed to be brought into the court and presented to a jury. So, as much as I do believe there is certainly something to reverse speech, I definitely believe that. I think that it's got a long way to go before you're going to see it used in a courtroom. Maybe never. East of the Rockies, you're on the air, huh?
@@ -2083,7 +2089,7 @@ Or I want yours.
 All right, I can arrange it.
 
 [02:02:41] Ed Dames:  
-Anyway, the tapes are in mail. As we had to produce and distribute the tapes ourselves, rather than getting involved in other avenues, and that led to a great delay and a lot of travail on our part, a lot of period of disappointment on the part of many thousands of people at the Dutchel now. Module one has been mailed. Many people have that module already, and others will have it within 24 hours, 48 hours.
+Anyway, the tapes are in mail. As we had to produce and distribute the tapes ourselves, rather than getting involved in other avenues, and that led to a great delay and a lot of travail on our part, a lot of period of disappointment on the part of many thousands of people, but that's over now. Module one has been mailed. Many people have that module already, and others will have it within 24 hours, 48 hours.
 
 [02:03:10] Art Bell:  
 That's good news for a lot of people. It is. All right, and that is a way to you're literally giving away the secrets of the realm. How to remote view?

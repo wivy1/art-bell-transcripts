@@ -505,7 +505,19 @@ Literally into thin air.
 It did.
 
 [00:39:26] Caller 6 (Mr. Smith):  
-Okay, now I saw some stuff on the internet, and it looked very, very convincing to me. Two different angles. One looked to be taken from a satellite, and one was taken from allegedly a predator drone, military predator the plane was going along. It looked like it took some evasive action in order not to collide with something because it took a sharp left turn, I think. And it flown. It kept flying on, and the satellite view showed that there was a bright flash of light. But before that, three different orbs, orb-like UFOs, came and started circling. I'm talking circling the aircraft from left to right, not in front of it or behind it, but around the middle of the aircraft. And they all got into lockstep with each other. These three, yes, they were circling around. I don't know if you've seen it or not. Have you?
+Okay, now I saw some stuff on the internet, and it looked very, very convincing to me. Two different angles. One looked to be taken from a satellite, and one was taken from allegedly a Predator drone.
+
+[00:39:42] Art Bell:  
+Mm-hmm.
+
+[00:39:43] Caller 6 (Mr. Smith):  
+Military Predator drone.
+
+[00:39:44] Art Bell:  
+Mm-hmm.
+
+[00:39:44] Caller 6 (Mr. Smith):  
+And the plane was going along. It looked like it took some evasive action in order not to collide with something because it took a sharp left turn, I think. And it flown. It kept flying on, and the satellite view showed that there was a bright flash of light. But before that, three different orbs, orb-like UFOs, came and started circling. I'm talking circling the aircraft from left to right, not in front of it or behind it, but around the middle of the aircraft. And they all got into lockstep with each other. These three, yes, they were circling around. I don't know if you've seen it or not. Have you?
 
 [00:40:27] Art Bell:  
 This is new to me. So.

@@ -392,7 +392,13 @@ Well, there's a bunch of hungry ghosts cruising around, but -
 I don't. That doesn't mean they avoided ghostdom. They're just over there well-fed.
 
 [00:38:52] Caller 5 (Ross):  
-That's true, but if everyone fed their family's hungry ghosts, then the phenomenon would be kind of taken care of.
+That's true, but if everyone fed-
+
+[00:38:55] Art Bell:  
+Spiritually.
+
+[00:38:55] Caller 5 (Ross):  
+Their family's hungry ghosts, then the phenomenon would be kind of taken care of.
 
 [00:38:59] Art Bell:  
 Well, either that or on the other hand, you would have a bunch of well-fed ghosts over there, spiritually well-fed, because you put up their pictures, the pictures of departed loved ones, and you and the Buddhists do do that, of course. They have shrines to the relatives, and in fact, in a lot of the Orient, ancestor worship is the religion. Ancestor worship is, in fact, the religion. You never know; you could be onto something there. Wildcard line, you're on the air. Hello.

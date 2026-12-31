@@ -956,7 +956,7 @@ Because it seems to be that what we've landed in is the middle of an ancient cit
 I don't see a city.
 
 [01:19:48] Richard C. Hoagland:  
-Well, because it's underneath. It's buried under the floodplain of all the detritus and all the rubble and all the junk that flowed down from the southern highlands when all hell broke loose and these floods, 10,000 times the volume of the water of the Amazon in flood, flowed down across this plain. Now, what was left sticking up out of this flood, out of this boulder this detritus, this sand and mud and gravel and all kinds of other junk that basically settled in this vast river valley. Sticking up a half a mile away, apparently, are the tips of two Cydonia type archeology pyramids. One of them still closed, so we're seeing the exterior facing. That's the left one.
+Well, because it's underneath. It's buried under the floodplain of all the detritus and all the rubble and all the junk that flowed down from the southern highlands when all hell broke loose and these floods, 10,000 times the volume of the water of the Amazon in flood, flowed down across this plain. Now, what was left sticking up out of this flood, out of this boulder field, this detritus, this sand and mud and gravel and all kinds of other junk that basically settled in this vast river valley. Sticking up a half a mile away, apparently, are the tips of two Cydonia type archeology pyramids. One of them still closed, so we're seeing the exterior facing. That's the left one.
 
 [01:20:37] Art Bell:  
 You're talking about what they're calling the Twin Peaks, right?
@@ -1166,7 +1166,7 @@ You're going to have to stay close to the phone. All right. Anybody else? I mean
 Well, that's one of the major reasons for both Pathfinder. We are told, as well as the Global Surveyor program, which is getting to Mars and goes in within September. That is supposed to find, as a follow-on to the Missing Mars Observer, where the global inventory of water on Mars went. Unless you evoke a catastrophic model, meaning something extraordinary happened and blew the atmosphere and the water into space, you're never going to solve it. And as part of that incredible cataclysm, waters gushed down from the poles, from the incredible rain, from the you know rapidly falling temperatures that the planet would have undergone at that moment of cataclysm, and it buried under debris what was sitting at nineteen five twenty two five west of Cydonia. And somebody in NASA, this is my point. Somebody in NASA suspected this or knew this and intended for this spacecraft to land and explore this, and they dropped this little guy within half a mile of one of the only things sticking up for hundreds of miles around this lander.
 
 [01:35:55] Art Bell:  
-All right, on the website, you've got the NASA Ames super resolution close up of the right twin peak. Now, clearly, it would seem that something of a pyramid type shape, not consistent with the rest of the terrain or rock around it. Whatever's up there, looks like the top of a possible pyramid sticking up. I can see that myself. Can is that what you're seeing?
+All right, on the website, you've got the NASA Ames super resolution close up of the right twin peak. Now, clearly, it would seem that something of a pyramid type shape, not consistent with the rest of the terrain or rock around it. Whatever's up there, looks like the top of a possible pyramid sticking up. I can see that myself. Ken, is that what you're seeing?
 
 [01:36:24] Ken Johnston:  
 The one on the left actually looks like it. It has the structure that looks like it is the top of a pyramid area.
@@ -1553,7 +1553,7 @@ Of course. It could be. There are. I've got another explanation. Perhaps the one
 Yes.
 
 [01:57:08] Ron Nicks:  
-You might say, as a geologist, well maybe that one's older. Maybe that one is, you know, has been around longer than the other one, and therefore would have more subdued edges. But on closer inspection, if that's the case, then why is it that the one that would be older would retain more detail of what appears to be horizontal and vertical structure face on the face that you see? And again, it's just a coloration pattern. My first words to Richard were, Richard, this feature on the right, this peak on the right, looks like a stepped pyramid to me. It looks not, the Pyramid of the Sun. Looks like a Mexican pyramid.
+You might say, as a geologist, well maybe that one's older. Maybe that one is, you know, has been around longer than the other one, and therefore would have more subdued edges. But on closer inspection, if that's the case, then why is it that the one that would be older would retain more detail of what appears to be horizontal and vertical structure face on the face that you see? And again, it's just a coloration pattern. My first words to Richard were, Richard, this feature on the right, this peak on the right, looks like a stepped pyramid to me. It looks not- The words I used were the Pyramid of the Sun. Looks like a Mexican pyramid.
 
 [01:57:48] Art Bell:  
 It really does.
@@ -2162,7 +2162,7 @@ Yogi, Yabba Dabba Doo, yeah. Yep, yep, yep.
 Okay, that I think is part of this tongue-in-cheek business that we're being dealt with by this team. The real mission is the mission we're not getting to see. But we got a tip of the iceberg when Peter Smith deliberately put this bait out there, the top of the pyramid withdrew it, but has left enough clues on the mirror site. So we, the American people, if we demand to get the ground truth that this mission can give us, but we politically have to really want to know, Art, we can now make a stunning breakthrough in this 15-year agonizing saga: Is there or ever was there life on Mars?
 
 [02:22:51] Art Bell:  
-Well, look. I'll say this much: I'm not a geologist, and I'm not Richard C. Hoagland. But the one very interesting photograph, the high-resolution photograph that we now confirm really was theirs, was removed intentionally for some reason from their site. Thank God for mirror sites that caught it. But why would they remove such an interesting, high-resolution photograph. That is a very reasonable question, and it demands a reasonable answer.
+Well, look. I'll say this much: I'm not a geologist, and I'm not Richard C. Hoagland. But the one very interesting photograph, the high-resolution photograph that we now confirm really was theirs, was removed intentionally for some reason from their site. Thank God for mirror sites that caught it. But why would they remove such an interesting, a particularly high-resolution photograph? That is a very reasonable question, and it demands a reasonable answer.
 
 [02:23:21] Richard C. Hoagland:  
 Well, there's a correlation to the question. If you go and look at the website for the public relations press release for that day,

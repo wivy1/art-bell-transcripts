@@ -3083,7 +3083,7 @@ Yeah, and were you aware that Benjamin's magazine, Share International, is actua
 Really?
 
 [02:58:36] Caller 30 (Jeffrey):  
-Yes.
+Yes. Absolutely.
 
 [02:58:37] Art Bell:  
 Well, then maybe the UN believes that Benjamin's Maitreya is real and is going to come back and organize the world in the way that the UN hasn't been able to do yet.

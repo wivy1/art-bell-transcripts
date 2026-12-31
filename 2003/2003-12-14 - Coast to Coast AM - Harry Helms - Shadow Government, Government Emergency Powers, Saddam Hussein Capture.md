@@ -1019,7 +1019,13 @@ True, but these spy transmissions have long fascinated me because how often do t
 Well, make your best case. I mean, the world has changed to some degree. Ham radio is threatened by the arrival of the internet and the computer. If you were to try to make your best case, Harry, about why people should still listen to shortwave and why it's still fun to listen to shortwave, what would you say?
 
 [00:50:31] Harry Helms:  
-Two things. One is that shortwave radio is simplicity is a virtue because when everything else fails, when the internet is down through denial of service attacks or too many users trying to access a certain dialit number, shortwave still gets through.
+Two things. One is that shortwave radio is simplicity is a virtue because when everything else fails, when the internet is down through denial of service attacks
+
+[00:50:42] Art Bell:  
+Uh-huh.
+
+[00:50:42] Harry Helms:  
+or too many users trying to access a certain dialit number, shortwave still gets through.
 
 [00:50:48] Art Bell:  
 Well said.

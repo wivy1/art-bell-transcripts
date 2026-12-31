@@ -731,7 +731,7 @@ I'm sorry. Reverse speech.
 Yes.
 
 [01:32:35] Caller 1 (Ed):  
-How does one really know what you're saying if you try to think about it in advance in your subconscious mind? I mean, how do you really know if you're sincere or not? Because it sounds like the way you describe it, you're taking a chance, and you can say that you could have positive or negative effects. You just don't know. You're just taking a
+How does one really know what you're saying if you try to think about it in advance in your subconscious mind? I mean, how do you really know if you're sincere or not? Because it sounds like the way you describe it, you're taking a chance, and you can say that you could have positive or negative effects. You just don't know. You're just taking a chance.
 
 [01:32:59] Art Bell:  
 I'm not quite discerning your question properly. Reverse speech is an inadvertent subconscious thing. In other words, you cannot control it unless, for example, you are giving a speech, a rehearsed speech. But if you are in normal emotional interactive conversation, reverse speech is a naturally occurring thing.
@@ -1750,7 +1750,7 @@ Oh thank you
 That you know this sounds to be kind of on the same all the same avenue as
 
 [02:29:47] Art Bell:  
-Well only if you classify the avenue is weird. In other words, I don't see the connection to bismuth magnesium layered materials in micron levels, but Layered micron levels, I might add, but what you described is really interesting. I wonder what that is. It does not sound natural to Earth, and I wonder if they've done any testing with regard to isotope ratios. First-time caller line, you're on the air. Hi. Hello. Going once, going twice, go on. Wild card line, you're on the air. Good morning.
+Well, only if you classify the avenue as weird. In other words, I don't see the connection to bismuth magnesium layered materials in micron levels, but Layered micron levels, I might add, but what you described is really interesting. I wonder what that is. It does not sound natural to Earth, and I wonder if they've done any testing with regard to isotope ratios. First-time caller line, you're on the air. Hi. Hello. Going once, going twice, go on. Wild card line, you're on the air. Good morning.
 
 [02:30:27] Caller 19 (Mark):  
 Yes, Art.

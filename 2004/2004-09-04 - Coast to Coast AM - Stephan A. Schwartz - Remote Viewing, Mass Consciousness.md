@@ -222,10 +222,16 @@ Yeah, pretty much the main reason why they do that. I come to find out we did re
 I'm betting it is. It might, not because of how severe it was when it hit land, but because of how godforsakenly slow it's moving.
 
 [00:15:03] Caller 5:  
-It's moving. Yeah, it's unreal. I've never seen something like this. Like I said, I've been a longtime Florida resident. Craziness, Andrew. It hit me twice. I was in Fort Myers, Florida. It came through the whole south part of Florida. We got hit by him about 150 to 180 mile wind gusts. It was horrible. And then, not even two days later, I go up to Fort Walton Beach, Florida, back where my mother lived to visit her, and sure enough, it comes right into Northwest Panhandle, hits us again. So yeah, the hurricanes don't have too much of luck. Also, I was in Fort Myers during Hurricane Charley, just not even two and a half weeks ago. One thing a lot of people don't realize is that it gets crazy during those times. People, I guess, lose all sense of reality. They had looting going on in downtown Fort Myers. They had to, believe it or not, bring in National Guard to direct traffic with M16s. I mean, people, I guess, just lose their mind out there. Not-
+It's moving. Yeah, it's unreal. I've never seen something like this. Like I said, I've been a longtime Florida resident. Craziness, Andrew. It hit me twice. I was in Fort Myers, Florida. It came through the whole south part of Florida. We got hit by him about 150 to 180 mile wind gusts. It was horrible. And then, not even two days later, I go up to Fort Walton Beach, Florida, back where my mother lived to visit her, and sure enough, it comes right into Northwest Panhandle, hits us again. So yeah, the hurricanes don't have too much of luck. Also, I was in Fort Myers during Hurricane Charley, just not even two and a half weeks ago. One thing a lot of people don't realize is that it gets crazy during those times. People, I guess, lose all sense of reality. They had looting going on in downtown Fort Myers. They had to, believe it or not, bring in National Guard
+
+[00:15:54] Art Bell:  
+Oh my God.
+
+[00:15:54] Caller 5:  
+To direct traffic with M16s. I mean, people, I guess, just lose their mind out there.
 
 [00:16:00] Art Bell:  
-Alone is a, thank you, is a sight to see. I've been in a number of South American countries and some Asian countries where, you know, people with submachine guns walking around are a common sight. But they're not a common sight on the average American main street. That's for damn sure. And when you see them, it definitely gets your attention. East of the Rockies, you're on the air. Hello. Hello there. Okay, well, I guess not. First-time caller line, you're on the air. Hello.
+That alone is a, thank you, is a sight to see. I've been in a number of South American countries and some Asian countries where, you know, people with submachine guns walking around are a common sight. But they're not a common sight on the average American main street. That's for damn sure. And when you see them, it definitely gets your attention. East of the Rockies, you're on the air. Hello. Hello there. Okay, well, I guess not. First-time caller line, you're on the air. Hello.
 
 [00:16:30] Caller 6 (Dave):  
 Yeah, hi, Art.
@@ -1472,13 +1478,13 @@ People who are willing to blow their children up.
 That too. I mean, this is just incredibly strong. So, how much do we assign to the importance of the level of the strength of the intent?
 
 [01:33:11] Stephan A. Schwartz:  
-I think intent. This is the realm of the will. That's my personal view.
+I think intent. This is the realm of the will. That's my personal view. I can't-
 
 [01:33:15] Art Bell:  
-I can't
+Yes.
 
-[01:33:15] Stephan A. Schwartz:  
-I can't support this science. I mean, I can't cite experiments exactly, but as I can in other things.
+[01:33:16] Stephan A. Schwartz:  
+I can't support this scient- I mean, I can't cite experiments exactly, but as I can in other things.
 
 [01:33:22] Art Bell:  
 I'm just wondering how strong an ingredient intent is.
@@ -1907,7 +1913,7 @@ They describe in detail the development of virtual reality, which I also did not
 Well, what is our 2050 world like, Stephan?
 
 [01:57:06] Stephan A. Schwartz:  
-Well, the 2050 world is there has been massive global climate change. There's been a finally some of it is still an issue. People live very differently than they do today. They live in communities which there's been some sort of energy revolution. A revolution, and it has allowed, and there's also been another generation of information revolution, so that it's possible to transmit enormous quantities of energy of information.
+Well, the 2050 world is there has been massive global climate change. There's been a finally some of it is still an issue. People live very differently than they do today. They live in communities which there's been some sort of energy revolution. A revolution, and it has allowed, and there's also been another generation of information revolution, so that it's possible to transmit enormous quantities of ener- of information.
 
 [01:57:43] Art Bell:  
 Well, that's cool, and so
@@ -2357,7 +2363,13 @@ Well, that's you know a fairly well expressed point of view. But as a remote vie
 Well, you could go back in time. Could you go back? You know, I never thought about that. Yes, you could go back to the moment of the Big Bang. Yes, you could.
 
 [02:24:14] Art Bell:  
-Well, wouldn't that be a scenic trip? I never thought about it. Wouldn't that be scenic? The moment of the Big Bang.
+Well, wouldn't that be a scenic trip?
+
+[02:24:16] Stephan A. Schwartz:  
+I never thought about it.
+
+[02:24:16] Art Bell:  
+I mean, wouldn't that be scenic? The moment of the Big Bang.
 
 [02:24:19] Stephan A. Schwartz:  
 I'm not sure whether you would get very useful information because somebody would say, well, it goes from infinitely small to. I'm not. I'm just not sure what you would how helpful what you would get would be. But
@@ -2680,8 +2692,14 @@ Oh, this is across all the studies.
 [02:43:23] Stephan A. Schwartz:  
 Well, if you could eliminate, in every patient who checked into a hospital, if you could eliminate one day in the hospital. Think of the billions of dollars that would save.
 
-[02:43:34] Art Bell:  
-You're right. It's a b with billions. Yes, indeed. All right. First-time caller line. You're on the air with Stephan Schwartz. Hello.
+[02:43:35] Art Bell:  
+You're right.
+
+[02:43:35] Stephan A. Schwartz:  
+Billions of dollars.
+
+[02:43:35] Art Bell:  
+It's a B with billions. Yes, indeed. All right. First-time caller line. You're on the air with Stephan Schwartz. Hello.
 
 [02:43:43] Caller 20:  
 Hello.

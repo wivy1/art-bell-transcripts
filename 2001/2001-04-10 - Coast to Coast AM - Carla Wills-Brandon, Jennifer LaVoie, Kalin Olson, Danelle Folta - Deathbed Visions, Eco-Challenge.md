@@ -2003,10 +2003,16 @@ As she came to comfort you?
 And not like a ghost, but solid, huh?
 
 [02:20:09] Caller 3:  
-No, just a real person. Her standing there, and she didn't look like she did when I left. She looked healthier, better. You know,
+No, just a real person. Her standing there, and she didn't look like she did when I left. She looked healthier.
+
+[02:20:16] Carla Wills-Brandon:  
+Health-
+
+[02:20:17] Caller 3:  
+Better. You know, like-
 
 [02:20:17] Art Bell:  
-Like yeah. There is another thing that is repetitively reported, right, Doctor?
+Yeah. There is another thing that is repetitively reported, right, Doctor?
 
 [02:20:21] Carla Wills-Brandon:  
 Yes, typically in these and after death communications, and also in deathbed visions. If the deceased before passing had just been very, very ill, like my father-in-law, when they visit, they look healthy. A lot of times, they are younger. They look energetic, happy, full of life, positive. It's typically a very positive experience.

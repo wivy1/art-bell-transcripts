@@ -245,7 +245,7 @@ Well, of course the information can be verified by somebody successfully remotel
 There's no question about it. It is real. I agree with that. Wildcard line, you're on the air with Dr. Brian O'Leary. Hello.
 
 [00:27:23] Caller 2 (Michael):  
-Hi, Michael in Riverside. I was thinking that perhaps most of our investment in space travel and exploration has been towards the bottom line, as unfavorable as it is that we're really just there prospecting for wealth, and that's another reason why we wouldn't be they NASA wouldn't be particularly interested in drawing attention towards anomalies which might interfere with a greater Sutter's Fort type operation.
+Hi, Michael in Riverside. I was thinking that perhaps most of our investment in space travel and exploration has been towards the bottom line, as unfavor- unlikable as it is that we're really just there prospecting for wealth, and that's another reason why we wouldn't be they NASA wouldn't be particularly interested in drawing attention towards anomalies which might interfere with a greater Sutter's Fort type operation.
 
 [00:27:55] Art Bell:  
 That's interesting. In other words, you're suggesting the goal of the space program was instead prospecting for gold or diamonds or uranium or whatever might be worth a lot of money.

@@ -2439,7 +2439,7 @@ Yeah.
 But then there's secret spots.
 
 [02:14:19] Caller 57:  
-Okay, like a real popular spot in Maui is Pāʻia.
+Okay, let's say, like a real popular spot in Maui is Pāʻia.
 
 [02:14:26] Art Bell:  
 Uh huh.

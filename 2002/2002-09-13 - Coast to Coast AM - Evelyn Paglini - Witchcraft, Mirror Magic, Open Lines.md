@@ -1361,7 +1361,7 @@ My world is like nothing people can imagine.
 It's the real truth.
 
 [01:36:57] Evelyn Paglini:  
-It is the real truth. It always has been. There have always been secret societies, traditions, since the beginning of time, and they have access to power.
+It is the real truth. It always has been. There have always been secret societies, traditions, since the beginning of time, and they have access to power and to knowledge.
 
 [01:37:09] Art Bell:  
 Well, there's an interesting one. All these secret societies that exist, do many of them, Evelyn, ultimately have some part of the puzzle, some ritual that they've discovered that the societies formed around that really does work and is known to those at the top, the very top of those societies. That it's a glue that holds them together.

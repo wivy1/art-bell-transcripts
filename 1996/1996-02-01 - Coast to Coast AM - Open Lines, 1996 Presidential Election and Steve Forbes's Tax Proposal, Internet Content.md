@@ -2795,7 +2795,7 @@ Well, what you really think is that the election would be close, maybe eight poi
 I. If you think that, I think you need a political examination. Bill Clinton would wipe Forbes out. First of all, Forbes. Forbes plan on the flat tax thing alone would destroy it. Would the would absolutely destroy his candidacy. Just that alone. That's why I don't think he's going to even get the nomination because you can't run on it. And Bob Dole's already attacking.
 
 [02:03:13] Art Bell:  
-Charlie, if I were a political prognostologist, I would pronounce you terminal.
+Charlie, if I were a political proctologist, I would pronounce you terminal.
 
 [02:03:18] Caller 26 (Charlie):  
 Well, I would say I would say if you honestly if you honestly sit there and you honestly believe that Forbes would stand any kind of a chance a of getting the nomination, which he won't, and b of beating Bill Clinton, you got you got a very, very serious problem.

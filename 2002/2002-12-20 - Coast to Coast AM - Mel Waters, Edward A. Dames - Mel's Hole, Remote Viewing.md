@@ -2838,13 +2838,13 @@ I'm not denigrating the terrible them.
 [02:43:47] Art Bell:  
 No, no, no, of course not. No, of course not. I mean, you're right. A continent dying and that is occurring would be a larger spike in the larger scheme of things. No question about it. East of the Rockies, you're on the air without a lot of time. And Major Ed Dames, hello.
 
-[02:44:00] Caller 12 (Brad):  
+[02:44:00] Caller 12:  
 Yeah. Good evening, Art. Good evening, Major Dames. Art, I just need to say that I was here with you the last time you were saying goodbye, and once again, the voice in the night will be gone. It's no disrespect intended to any of the people that have taken over for you, but it will not be the same.
 
 [02:44:16] Art Bell:  
-That's very kind, thank you. Do you have a question, Brad?
+That's very kind, thank you. Do you have a question for Ed?
 
-[02:44:18] Caller 12 (Brad):  
+[02:44:18] Caller 12:  
 Yes, Major Dames. Just a quick, I guess, observation here and a question for you. Without getting too religious or spiritual and offending anybody, it's already hard enough, I think, for a lot of people to believe in Jesus of Nazareth as the Son of God. And the Bible is very clear, both in Timothy and also in the Book of Revelation, that in the end times, many will follow the doctrines of demons, and great delusion will be poured out upon people. Have you considered the possibility that all of this is nothing more than a demonic deception of great magnitude?
 
 [02:44:51] Art Bell:  

@@ -1400,7 +1400,13 @@ Well, right now, Bill Clinton has Bob Dole in check. Maybe not checkmate, but cl
 Well, he has until today. He's saying that the president didn't do enough yet, and then the president.
 
 [01:51:49] Art Bell:  
-I know, but Dole's Dole's law. Dole's backtracking earlier earlier in the day today means that Bill Clinton's got him in check.
+I know, but Dole's-
+
+[01:51:51] Caller 12:  
+Dole's lost.
+
+[01:51:51] Art Bell:  
+Dole's backtracking earlier in the day today means that Bill Clinton's got him in check.
 
 [01:51:57] Caller 12:  
 Right.

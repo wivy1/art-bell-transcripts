@@ -1196,7 +1196,13 @@ Mm-hmm. The oil cartels. The writing is on the wall for them. They're dead. Okay
 You can't beat them, join them.
 
 [01:49:53] Eugene Mallove:  
-You have to. They'll have to. Anyone who does not will be going against the grain. Every once in a while in history, the critical mass of intelligence and data come together, as has come in cold fusion, and washes away the old. You're not going to have horse and buggies being the dominant form of transportation when you have automobiles, and you're not going to have trains being the dominant form when you have airplanes.
+You have to. They'll have to. Anyone who does not will be going against the grain. Every once in a while in history, the critical mass of intelligence and data come together,
+
+[01:50:04] Art Bell:  
+Yes.
+
+[01:50:04] Eugene Mallove:  
+As has come in cold fusion, and washes away the old. You're not going to have horse and buggies being the dominant form of transportation when you have automobiles, and you're not going to have trains being the dominant form when you have airplanes.
 
 [01:50:17] Art Bell:  
 Well, I heard an interesting fact on, of all things, yesterday, the Travel Channel. They said, "Do you know that it was just 66 years from the time the Wright brothers flew until we first landed on the moon?"

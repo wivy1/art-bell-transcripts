@@ -266,10 +266,16 @@ Years and years and years, probably as I say, every state in the union, includin
 What were some of the more interesting trips that you can recall you made?
 
 [00:23:26] Brad Steiger:  
-Oh, there's so many. One one trip. This is a situation where Sherry and I did go out, so we still do it from time to time. Okay. This was in a bed and breakfast, and we'll just say the Northwest for now. Okay.
+Oh, there's so many. One one trip. This is a situation where Sherry and I did go out, so we still do it from time to time.
 
-[00:23:45] Art Bell:  
-You usually do you usually protect? Generally, sources, you know, incidents, people, and they'll change names,
+[00:23:34] Art Bell:  
+Okay.
+
+[00:23:36] Brad Steiger:  
+This was in a bed and breakfast, and we'll just say the Northwest for now.
+
+[00:23:44] Art Bell:  
+Okay. You usually do you usually protect? Generally, sources, you know, incidents, people, and they'll change names,
 
 [00:23:53] Brad Steiger:  
 Oh yes, yes, yes, yes, because real estate values and all these things.
@@ -521,10 +527,10 @@ How long did it take them to find you? By the way, from the time this occurred u
 Oh, my poor little seven-year-old sister was with me. So the man screaming, of course, yeah, to my father then, who then, and that was a terrible place. It bloody and painful and terrible, and I would leave again, and I would be above, and I was watching. And the interesting thing: time and space simply did not exist. I thought of my mother, and I thought, "Oh, oh, I've spoiled the plans." You know, my mother, what's my mother's doing? And suddenly I was right beside her in the kitchen as she was making lunch and doing things. Then I thought, oh, we were going to get together, my friends and I were going to see a big double feature cowboy movie tonight. What are they doing? And I was suddenly beside each of them as they were working on their respective family farms in days. But as I say, I came back.
 
 [00:50:07] Art Bell:  
-Do you recall a sense of physical self during that time at all? I mean, is there any way to describe
+Do you recall a sense of physical self during that time at all? I mean, is there any way to describe-
 
 [00:50:14] Brad Steiger:  
-I had of physical self, and I realized I was dying. And I didn't want to leave. I didn't want to leave my parents. Didn't want to leave my sister. Didn't want to leave my friends. And then, as I say, there was a feeling. As I then that geometric design came, and after that, I was in just like a state of calm ecstasy. That I mean, I was just everything was peaceful. I was contented. I felt one. I felt totally at one. And I kept again. I felt. I suppose because I said I was an extremely religious little boy, I felt I was probably going into the arms of Jesus, is what I felt, because that would have been my orientation and the angels and so forth. But when I went wherever I went, I went to kind of an idyllic dimension, I guess, until I regained consciousness, probably a couple days later in the hospital. I was taken to.
+I had the sense of physical self, and I realized I was dying. And I didn't want to leave. I didn't want to leave my parents. Didn't want to leave my sister. Didn't want to leave my friends. And then, as I say, there was a feeling. As I then that geometric design came, and after that, I was in just like a state of calm ecstasy. That I mean, I was just everything was peaceful. I was contented. I felt one. I felt totally at one. And I kept again. I felt. I suppose because I said I was an extremely religious little boy, I felt I was probably going into the arms of Jesus, is what I felt, because that would have been my orientation and the angels and so forth. But when I went wherever I went, I went to kind of an idyllic dimension, I guess, until I regained consciousness, probably a couple days later in the hospital. I was taken to.
 
 [00:51:14] Art Bell:  
 But you just stopping you again for a second, as a-
@@ -578,7 +584,13 @@ There are people who are ghost magnets, you know, who seem to attract them. I'm 
 Maybe you ought to tell that whole story.
 
 [00:57:27] Brad Steiger:  
-Well, that was, it's a very detailed story, but I'll just finish this, and then I can go put it in context. All right. At any rate, it began, the ghost began to form in front of us. No, I don't see anything because he had been writing me. Finally, then, when it got solid, more solid, and he was about to pull out his police special, that's when I said yes.
+Well, that was, it's a very detailed story, but I'll just finish this, and then I can go put it in context.
+
+[00:57:34] Art Bell:  
+All right.
+
+[00:57:35] Brad Steiger:  
+At any rate, it began, the ghost began to form in front of us. No, I don't see anything because he had been writing me. Finally, then, when it got solid, more solid, and he was about to pull out his police special, that's when I said yes.
 
 [00:57:50] Art Bell:  
 Really?
@@ -809,7 +821,31 @@ Huh.
 And I had when I was a little boy, I had my bacon really saved. Two dogs materialized and drove it away up a tree, and there were no such dogs around or in that area. And after that, they disappeared. So I feel strongly that my guardians and my guides can assume that form when necessary. But they drove the entities back. It was an incredible experience, absolutely incredible. I know the people, the hand. It was just maybe a dozen Those people. The still the fear of finding our way back out of the ruins. The flashlights is as if they're again. The energy was totally taken from them. It was very dark. We had and I know everyone just kind of clung together in a line. But the dogs all the way back to the main gate where they let tourists come in and then they were gone.
 
 [01:23:41] Art Bell:  
-It's interesting that you should mention a policeman because I get literally every day emails. I get through them all, but without identifying anybody, which I would never do for their own protection. Right. I get a disproportionate number of emails and letters from law officers all across the country, in cities all across the country, who have had all kinds of strange paranormal experiences, which they're willing to describe to me. But inevitably, at the end, please, Art, you know, I've got a career; I really can't talk about this publicly. I've heard just about everything described, and they have a disproportionately large number of these experiences.
+It's interesting that you should mention a policeman because I get literally every day emails. I get through them all, but without identifying anybody, which I would never do for their own protection.
+
+[01:23:51] Brad Steiger:  
+Right.
+
+[01:23:52] Art Bell:  
+I get a disproportionate number of emails and letters from law officers all across the country,
+
+[01:24:01] Brad Steiger:  
+Mm-hmm.
+
+[01:24:01] Art Bell:  
+In cities all across the country,
+
+[01:24:03] Brad Steiger:  
+Mm-hmm.
+
+[01:24:03] Art Bell:  
+Who have had all kinds of strange paranormal experiences,
+
+[01:24:08] Brad Steiger:  
+Yes.
+
+[01:24:08] Art Bell:  
+Which they're willing to describe to me. But inevitably, at the end, please, Art, you know, I've got a career; I really can't talk about this publicly. I've heard just about everything described, and they have a disproportionately large number of these experiences.
 
 [01:24:24] Brad Steiger:  
 You know, I've been sending out a questionnaire since 1967, and law enforcement officers have just moved. I give a percentage, you know, percentile rating of the different professions and occupations that contact me. And you're right. Either we are greedy really gaining sensitive law enforcement officers, or they are becoming encouraged to speak out, and again, personally, you know, some of my very best friends, the dear friend I mentioned with the bagpipes, was a former police officer before he became a private detective, and other police officers have always been primary areas, UO areas, even flying me in certain places, you know, in planes and so forth. There's just an overwhelming number of police officers who have these experiences. I get remarkable stories, you know, about just knowing. I mean, picking up a bank robber or a thief rather before it's been called in, because they just drove past and knew that that man had robbed such and such a place, and having them already arrested before the report
@@ -2108,7 +2144,13 @@ And I started to put elements of it together, separating parts of it here and th
 And may I ask what your ethnic heritage is?
 
 [02:53:44] Caller 6 (Bob):  
-Oh, nationality-wise, yes. I'm Irish.
+Oh, nationality-wise?
+
+[02:53:46] Brad Steiger:  
+Yes.
+
+[02:53:47] Caller 6 (Bob):  
+I'm Irish.
 
 [02:53:49] Brad Steiger:  
 Okay.

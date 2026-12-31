@@ -115,10 +115,10 @@ You believe that the Antichrist will be known in 2006? Is that the official pred
 That is that. I think in 2007 his true identity will come out. But he but the
 
 [00:15:18] Art Bell:  
-Well we no no wait wait wait. We need a prediction for 2006. It's
+Well we no no wait wait wait. We need a prediction for 2006.
 
 [00:15:23] Caller 2 (Rick):  
-Bono. Bono is the Antichrist. His coronation has already begun. The process of instilling him as the Antichrist has begun. He is he's entered into the network of the United Nations, and more and more power is going to be bestowed upon him in 2006. It is Bono is the Antichrist.
+It's Bono. Bono is the Antichrist. His coronation has already begun. The process of instilling him as the Antichrist has begun. He is he's entered into the network of the United Nations, and more and more power is going to be bestowed upon him in 2006. It is Bono is the Antichrist.
 
 [00:15:45] Art Bell:  
 All right, but this will be known in 2006.
@@ -2586,8 +2586,11 @@ Yes, and?
 [01:47:31] Caller 46:  
 They're going to start fighting back and saying it's time. You know, we're in the majority. We're the older people. We're the boomers, and we've always set things that -
 
-[01:47:43] Caller 46:  
+[01:47:43] Art Bell:  
 We are the older people, and we rule.
+
+[01:47:47] Caller 46:  
+And we-
 
 [01:47:47] Art Bell:  
 And you youngsters will lick our boots and do our bidding.
@@ -2995,10 +2998,10 @@ A few weeks ago because of the burning factories.
 Yes.
 
 [02:04:51] Caller 53 (Richard):  
-I thought, oh, that is what probably had happened. But I still have this nagging conviction that it's a nuclear wind that is sort of airborne. And when I check the map of China, I realize that there's a coast and there is a large conflagration of water around the Leye River inland China and a rise in the topography that would block a wind again, so I guess my prediction is there will be some kind of nuclear, either accident or event, and the winds will sweep across southern China.
+I thought, oh, that is what probably had happened. But I still have this nagging conviction that it's a nuclear wind that is sort of airborne. And when I check the map of China, I realize that there's a coast and there is a large conflagration of water around the Leye River inland China and a rise in the topography that would block a wind again, so I guess my prediction is there will be some kind of nuclear, either accident or event, and the winds will-
 
-[02:05:29] Art Bell:  
-Yeah.
+[02:05:27] Art Bell:  
+Sweep, sweep across southern China, yeah.
 
 [02:05:30] Caller 53 (Richard):  
 Be blown. Whether it's going to be a Korean inspired test or something, I really couldn't go that far. But I that that would be my prediction.
@@ -3160,10 +3163,10 @@ Then I don't think he is.
 Then what was that whole thing with the burial?
 
 [02:09:47] Caller 56 (Derek):  
-I think they thought he was at the beginning, and they discovered he wasn't dead, but went on ahead with a new
+I think they thought he was at the beginning.
 
-[02:09:54] Art Bell:  
-Oh boy, oh boy. So Pope is not dead.
+[02:09:51] Art Bell:  
+And they discovered he wasn't dead, but went on ahead with a new- Oh boy, oh boy. So Pope is not dead.
 
 [02:09:58] Caller 56 (Derek):  
 I don't think so.
@@ -3400,13 +3403,19 @@ Okay, well let me read you the basically the second dream I had. At this time, I
 Are you related to my last caller?
 
 [02:18:37] Caller 60 (Peter):  
-No, no. Early morning or evening. At that, the one moon or sun moved on. I heard voices. I heard voices like I'm talking to you right now.
+No.
+
+[02:18:38] Art Bell:  
+No.
+
+[02:18:39] Caller 60 (Peter):  
+Early morning or evening. At that, the one moon or sun moved on. I heard voices. I heard voices like I'm talking to you right now.
 
 [02:18:46] Art Bell:  
 Yes.
 
 [02:18:47] Caller 60 (Peter):  
-Get a little quieter. I heard voices, and the words that were spoken were, "The harbor is mined." And
+Except a little quieter. I heard voices, and the words that were spoken were, "The harbor is mined." And
 
 [02:18:53] Art Bell:  
 Okay, I've got to write down what your prediction is. So, what do I write?

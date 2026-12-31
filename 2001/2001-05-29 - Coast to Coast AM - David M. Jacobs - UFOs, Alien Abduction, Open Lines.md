@@ -1508,9 +1508,9 @@ Your home.
 Oh yeah, but I figure we're in the forest. There's magnetic energies around. There's volcano rocks that are here. That there's no volcano around. So.
 
 [02:15:46] Art Bell:  
-Listen.
+Well, listen.
 
-[02:15:46] Caller 6 (Alicia):  
+[02:15:48] Caller 6 (Alicia):  
 It could be a natural anomaly that we don't, that no one talks about, or everyone's so used to that.
 
 [02:15:57] Art Bell:  
@@ -1721,7 +1721,13 @@ I've always been, you know, into UFOs, interested in UFOs, I should say, and par
 Yep.
 
 [02:24:33] Caller 8:  
-I had dreams that night that my car was stopped in the middle of the snow, and I was surrounded by what appeared to be deer with arms and legs and hands. If you look at a deer head-on, what do you see? Large eyes, small face. Of course, you have the big ears because deers have the ears.
+I had dreams that night that my car was stopped in the middle of the snow, and I was surrounded by what appeared to be deer with arms and legs and hands.
+
+[02:24:44] Art Bell:  
+Uh-huh.
+
+[02:24:45] Caller 8:  
+Now, if you look at a deer head-on, what do you see? Large eyes, small face. Of course, you have the big ears because deers have the ears.
 
 [02:24:53] Art Bell:  
 That's right.

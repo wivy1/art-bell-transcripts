@@ -2306,7 +2306,13 @@ Yes, yes.
 But what is it you're telling us?
 
 [02:56:37] Caller 13 (John Doe):  
-UFO sightings. UFO sightings. All sightings. In Lucedale, Mississippi, they are no longer UFOs. They are IAFOS. They have been identified. As you may know, a week ago, or a couple days ago, a week a couple days ago on Fox 40, they showed pictures.
+UFO sightings. UFO sightings.
+
+[02:56:40] Art Bell:  
+Oh, sightings.
+
+[02:56:41] Caller 13 (John Doe):  
+In Lucedale, Mississippi, they are no longer UFOs. They are IFOs. They have been identified. As you may know, a week ago, or a couple days ago, a week a couple days ago on Fox 40, they showed pictures.
 
 [02:56:59] Art Bell:  
 Yep.

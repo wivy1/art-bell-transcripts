@@ -683,7 +683,7 @@ And this was fairly. These kinds of things were fairly commonplace in Glenrock.
 Yeah, you know, growing up with it doesn't seem that unusual. But you get out of and try to tell people about these things, and it's like you know we just walked off the surface of Mars because it's an everybody in Glenrock sort of thing.
 
 [01:06:13] Whitley Strieber:  
-For example, Darren and his family and friends were kind enough to gather for us when we were there, and among the people was a wonderful elderly couple who had had the experience back in 1975 of driving down the highway at night with this huge lighted object above them, shining a searchlight down, which they were swerving to avoid, and then finding that car from the sheriff's department drove past them, chasing the object, and they watched it chasing the object off down the highway.
+For example, Darren and his family and friends were kind enough to gather for us when we were there, and among the people was a wonderful elderly couple who had had the experience back in 1975 of driving down the highway at night with this huge lighted object above them, shining a searchlight down, which they were swerving to avoid, and then finding that a sheriff's car from the sheriff's department drove past them, chasing the object, and they watched it chasing the object off down the highway.
 
 [01:06:59] Art Bell:  
 Oh my!
@@ -995,19 +995,31 @@ Just, yeah, just playing it off from my video
 All right.
 
 [01:32:56] Art Bell:  
-All right.
+All right, go right ahead.
 
-[01:32:56] Whitley Strieber:  
-Go right ahead. Let the listeners listen to that and see what they we're holding. Yeah, we're. I'm sorry, we're just getting it started here.
+[01:32:57] Whitley Strieber:  
+Let the listeners listen to that and see what they think.
+
+[01:32:59] Art Bell:  
+Go ahead.
+
+[01:33:01] Whitley Strieber:  
+Okay.
+
+[01:33:07] Art Bell:  
+Okay, we're holding.
+
+[01:33:08] Whitley Strieber:  
+Yeah, we're- I'm sorry, we're just getting it started here.
 
 [01:33:11] Art Bell:  
-Okay. This is a videotape that was taken during a missing time segment that wasn't even discovered until
+Okay. This is a videotape that was taken during a missing time segment that wasn't even discovered until a month later.
 
 [01:33:17] Whitley Strieber:  
-A month later.
+Until a month later. Here it goes.
 
 [01:33:19] Art Bell:  
-Until a month later, here it goes. Okay.
+Okay.
 
 [01:33:24] Marla Hendricks (recording):  
 I wish they would show us again. Perfect UFO. I want to see it again.

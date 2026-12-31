@@ -557,10 +557,10 @@ Well, here's what I think, Ed. It seems to me that if North Korea used a nuclear
 No, we would not.
 
 [00:58:05] Art Bell:  
-I think we would. Ed, why would we not?
+I think we would, Ed. Why would we not obliterate?
 
-[00:58:08] Edward A. Dames:  
-Too many civilians, too many innocent people. Most of the combatants, the combatants, we'll have no problem obliterating. That's what they sign them to do: become obliterated and obliterate in turn. But we are the world is going to stop this war really quickly. It when we escalate to a nuclear war, the pressure from the rest of the world to stop this thing now, will be so great. It will stop. We might get one in, Art, and the North Koreans might get one more in. And yes, there'll be a lot of devastation. But that cloud is going to drift over to China. Well, I mean the peninsula is connected.
+[00:58:07] Edward A. Dames:  
+'Cause too many civilians, too many innocent people. Most of the combatants, the combatants, we'll have no problem obliterating. That's what they sign them to do: become obliterated and obliterate in turn. But we are the world is going to stop this war really quickly. It when we escalate to a nuclear war, the pressure from the rest of the world to stop this thing now, will be so great. It will stop. We might get one in, Art, and the North Koreans might get one more in. And yes, there'll be a lot of devastation. But that cloud is going to drift over to China. Well, I mean the peninsula is connected.
 
 [00:58:49] Art Bell:  
 Right, of course. Yes.
@@ -1085,10 +1085,16 @@ Well, that seems to me that's putting it mildly. I mean, the end of the world pe
 The end of the world people are hot at it every time they get an opportunity. All I'm saying, as a professional remote viewer, this is the end of life on Earth as we know it.
 
 [01:33:06] Art Bell:  
-Yeah, I'm getting that message.
+Yeah, I'm getting that message, I guess.
 
-[01:33:08] Edward A. Dames:  
-I guess it's like the bridge's out ahead type of thing. You're on the freeway and the big sign, bridge out ahead. That's it. That's all she wrote.
+[01:33:09] Edward A. Dames:  
+It's like the bridge is out ahead type of thing. You're on the freeway and the big sign, bridge out ahead.
+
+[01:33:13] Art Bell:  
+Bridge out ahead, yes.
+
+[01:33:14] Edward A. Dames:  
+That's it. That's all she wrote.
 
 [01:33:17] Art Bell:  
 Well, that's not quite all she wrote, Ed. If 2 billion people die, then by present estimates, that'd be 4 billion that might live. That's still human beings somehow going forward. Although I suppose I could ask why and would those people wish they were dead, as in the old scenario of, you know, better to die than to live with what the world would be.
@@ -1880,7 +1886,13 @@ Hello, Mr. Bell. Hi, Mr. Dames. This is Michael. I'm calling from Coeur d'Alene 
 Welcome.
 
 [02:25:16] Caller 11 (Michael):  
-And I wanted to lend a little astrophysical support to the event that Mr. Dames is describing. If you study the Milky Way Galaxy that is, you'd know that the sun travels along our spiral arm where we reside.
+And I wanted to lend a little astrophysical support to the event that Mr. Dames is describing.
+
+[02:25:24] Art Bell:  
+Mm.
+
+[02:25:26] Caller 11 (Michael):  
+If you study the Milky Way Galaxy that is, you'd know that the sun travels along our spiral arm where we reside.
 
 [02:25:37] Art Bell:  
 Yes.

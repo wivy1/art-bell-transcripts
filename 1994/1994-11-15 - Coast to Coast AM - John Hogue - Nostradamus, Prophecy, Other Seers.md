@@ -1552,7 +1552,19 @@ Wyoming, yeah, that one of the things he wanted to accomplish was to gut the End
 You mean gut? You mean destroy it?
 
 [02:14:52] Caller 12 (Human Catalyst):  
-Right. He said, "I don't care, spotted humpback this, you know, we're going to turn that around." So there can be more development.
+Right. He said-
+
+[02:14:53] John Hogue:  
+Okay.
+
+[02:14:53] Caller 12 (Human Catalyst):  
+He said, "I don't care, spotted humpback this, you know, we're going to turn that around." So-
+
+[02:14:59] John Hogue:  
+Well, th-
+
+[02:14:59] Caller 12 (Human Catalyst):  
+You know, there can be more development.
 
 [02:15:01] Art Bell:  
 All right.
@@ -1621,7 +1633,7 @@ Muhammad.
 That's a narrow way. And, well, you can call- You know, you called Jesus Christ. I don't know what other name you said he was called by, but he did say that.
 
 [02:18:11] Art Bell:  
-Well, as, as-
+Well, as John-
 
 [02:18:12] John Hogue:  
 So did Buddha. So did Muhammad. So did Krishna.

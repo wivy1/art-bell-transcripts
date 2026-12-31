@@ -593,10 +593,10 @@ I mean, so many exorcisms seem to involve the removal of a spirit that is, to ou
 [00:36:03] James R. Lewis:  
 Yeah. Well, I think that even if we say that in all those cases it's a case of a soul who was human trying to get back, that if that soul is willing to dominate another person to override their will to take over possession of their body, yes, we're talking about a soul that that's not very ethical.
 
-So that whether one wants to believe in a devil doing that or not, interesting question.
+So that whether one wants to believe in a devil doing that or not-
 
-[00:36:43] Art Bell:  
-The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as ethical. I don't know.
+[00:36:41] Art Bell:  
+Just an interesting question, the ethics of possessing somebody else. One would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as ethical. I don't know.
 
 [00:37:04] James R. Lewis:  
 Well, I mean, if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that there's a higher ethic that requires you to do that. But I don't think that our ordinary-
@@ -939,7 +939,13 @@ Well, I think that there's a lot of confusion in contemporary angel literature. 
 In the contemporary angel literature, that that boundary gets not just confused, but it seems like it drops, so that my dead uncle George, who comes and helps me, I start describing him as an angel. And then even in some of the popular movies, we see people dying, and we see them portrayed in heaven as having wings, which was traditionally just described to angels and not departed human beings. But I think the contemporary angel literature really collapses those boundaries, and so that any kind of visitation from the other side is thought of as being angelic.
 
 [01:05:18] Art Bell:  
-Does this mean I might get wings? I mean, I've always said I kind of always envisioned. I like the wing part of it, but
+Does this mean I might get wings?
+
+[01:05:20] James R. Lewis:  
+Let's see.
+
+[01:05:23] Art Bell:  
+I mean, I've always said I kind of always envisioned. I like the wing part of it, but
 
 [01:05:29] James R. Lewis:  
 Well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and spiritual flight and all of that. I don't think that that's meant to be taken quite so literally.

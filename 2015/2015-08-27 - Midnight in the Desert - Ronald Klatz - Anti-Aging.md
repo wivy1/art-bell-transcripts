@@ -2238,14 +2238,14 @@ Yes,
 [02:09:23] Caller 9 (Rebecca):  
 I take a lot. I use a lot of anti-aging creams, and none of them seem to really work. And I was wondering what the doctor might recommend, especially for women, like maybe that aren't super expensive for an average-
 
-[02:09:39] Ronald Klatz:  
-That's an impossible question for me, Unfortunately,
+[02:09:36] Ronald Klatz:  
+That's an impossible question for me, unfortunately.
 
 [02:09:39] Art Bell:  
 Okay.
 
-[02:09:39] Ronald Klatz:  
-Again, it comes down to you know there's a million different anti-aging creams out there. Some of them are beneficial. Some of them are not, and a lot of it depends on the individual. I wish I had an easy answer for you, but I don't. Except to say that there are things that do work.
+[02:09:40] Ronald Klatz:  
+Because, again, it comes down to you know there's a million different anti-aging creams out there. Some of them are beneficial. Some of them are not, and a lot of it depends on the individual. I wish I had an easy answer for you, but I don't. Except to say that there are things that do work.
 
 [02:09:54] Art Bell:  
 All right. Hello. You're on the air with Dr. Klatz.

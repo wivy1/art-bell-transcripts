@@ -740,13 +740,31 @@ Yeah, I have a problem with Richard. I used to be a big fan of his, and I still 
 Well, yeah, sure they would look for any little thing to jump on.
 
 [00:52:31] David Adair:  
-Right, all they got. Well, see, he really pointed out the face on Mars. He pointed out the Cydonia region, and I'm telling you that was serious. And he really had him on the run. But when he kept going with the series, all they had to do was the Senate committee goes, look what else he's saying. You know, all the ancient civilizations, all stuff. And you know, right now in the 3D world, we haven't improved as micro life up there. They're now NASA's now recanting their story back on that.
+Right, all they got. Well, see, he really pointed out the face on Mars. He pointed out the Cydonia region, and I'm telling you that was serious. And he really had him on the run. But when he kept going with the series, all they had to do was the Senate committee goes, look what else he's saying. You know, all the ancient civilizations, all stuff. And you know, right now in the 3D world, we haven't even proved there's micro life up there. They're now NASA's now recanting their story back on that.
 
 [00:52:54] Art Bell:  
-Well, I don't look. I don't dismiss the possibility there was a civilization at one time on Mars. I think it's distinctly
+Well, I don't- Look, I don't dismiss the possibility there was a civilization at one time on Mars. I think it's distinctly possible.
 
 [00:53:00] David Adair:  
-Very probable. But the problem, what the point I'm making here is, is that I know it. They got an exit ramp and they took it. I know it. It killed the very thing he started. I'm going. Oh God, no! He had him. You know, and so anyhow, other than that, I don't any problems with it, but it's. I just wanted. I just wish we. I've been punching at them for so long, and I can't get a whole punch through that wall. It's just so tough. But let me tell you another thing.
+Very probable. But the problem, what the point I'm making here is, is that-
+
+[00:53:05] Art Bell:  
+I know, it'd give them a-
+
+[00:53:06] David Adair:  
+They got an exit ramp.
+
+[00:53:07] Art Bell:  
+I know.
+
+[00:53:07] David Adair:  
+And they took it.
+
+[00:53:08] Art Bell:  
+I know.
+
+[00:53:08] David Adair:  
+And it killed the very thing he started. I'm going. Oh God, no! He had him. You know, and so anyhow, other than that, I don't any problems with it, but it's. I just wanted. I just wish we. I've been punching at them for so long, and I can't get a whole punch through that wall. It's just so tough. But let me tell you another thing.
 
 [00:53:27] Art Bell:  
 All right, but you have been out on your own limbs, David.

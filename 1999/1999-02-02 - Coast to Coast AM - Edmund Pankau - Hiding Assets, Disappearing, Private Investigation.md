@@ -275,10 +275,46 @@ Yes.
 And then I did a foolish thing. I got out of the car and started flashing the lights.
 
 [00:28:47] Art Bell:  
-Yes, that is definitely crossing into the Darwin Award category. You flash lights at the craft now. If this is something like out of Independence Day.
+Yes.
+
+[00:28:47] Caller 4 (Larry):  
+At the craft.
+
+[00:28:48] Art Bell:  
+That is definitely crossing into the Darwin Award category. You flash lights at the craft. Now,
+
+[00:28:55] Caller 4 (Larry):  
+Yes, sir.
+
+[00:28:55] Art Bell:  
+If this is something like out of Independence Day.
 
 [00:28:59] Caller 4 (Larry):  
-Yeah, well, I did flash it, but she got very upset, disturbed about it. She says, "Take me home right away." So I got back in the car and we took off. We looked up again; it wasn't there anymore, but it was just sitting there.
+Yeah, well, I did
+
+[00:29:00] Art Bell:  
+Last-
+
+[00:29:00] Caller 4 (Larry):  
+Flash it, but she got very-
+
+[00:29:03] Art Bell:  
+Upset?
+
+[00:29:03] Caller 4 (Larry):  
+Disturbed about it, and she says,
+
+[00:29:05] Art Bell:  
+Mm-hmm.
+
+[00:29:05] Caller 4 (Larry):  
+"Take me home right away."
+
+[00:29:07] Art Bell:  
+Mm-hmm.
+
+[00:29:07] Caller 4 (Larry):  
+So I got back in the car and we took off. We looked up again; it wasn't there anymore, but it was just sitting there.
 
 [00:29:13] Art Bell:  
 What do you think could have happened had you continued? If you had continued to flash the lights,
@@ -518,7 +554,7 @@ Of course. How many times I've heard that. Thank you very much.
 All right. You're welcome, and take care. West of the Rockies. You're on the air. Hi.
 
 [00:35:58] Caller 8 (Jack):  
-Hey, Art. Jack, Tempe.
+Hey, Art. Jack, Tempe, Arizona.
 
 [00:36:00] Art Bell:  
 Hi, Jack.
@@ -527,7 +563,13 @@ Hi, Jack.
 How's it going today?
 
 [00:36:01] Art Bell:  
-All right. If you were to take all your assets, whatever they may be, right, and disappear, Jack, where would you go?
+All right. If you were to take all your assets, whatever they may be,
+
+[00:36:05] Caller 8 (Jack):  
+Right.
+
+[00:36:05] Art Bell:  
+And disappear, Jack, where would you go?
 
 [00:36:07] Caller 8 (Jack):  
 Where would I go?
@@ -1497,7 +1539,7 @@ I used to have it in the state bread and butter license. They don't have it anym
 Yeah. This is exactly the kind of guy that you would typically help, isn't it, Ed?
 
 [01:23:57] Edmund Pankau:  
-Exactly that, and you know what I'd probably do is tell them to move to Honduras. They'd give them a Honduras driver's license.
+Exactly that, and you know what I'd probably do is tell them to move to Honduras. They'd give them a Honduras driver's license. No problem.
 
 [01:24:03] Caller 9 (Joe):  
 I don't know if I have to go that far, do I?
@@ -2498,7 +2540,13 @@ Oh, it's for sale. There are mega information companies that make a living buyin
 So you would simply inquire about buying their mailing list?
 
 [02:03:59] Edmund Pankau:  
-Exactly. Or going to the company that has it and says, "I want you to tell me if this name shows up on it, and you know what would be the fee to tell me if it's there?"
+Exactly. Or-
+
+[02:04:01] Art Bell:  
+What if they didn't-
+
+[02:04:01] Edmund Pankau:  
+Or going to the company that has it and says, "I want you to tell me if this name shows up on it, and you know what would be the fee to tell me if it's there?"
 
 [02:04:11] Art Bell:  
 Or in worst case where they wouldn't do that, would you simply approach an employee and try and slip them a few hundred bucks under the table and say, please?

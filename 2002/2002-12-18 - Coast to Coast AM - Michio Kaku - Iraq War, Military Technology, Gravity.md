@@ -1755,10 +1755,16 @@ Until when? When if such a thing would occur, Professor, would we ever see it? I
 It'd be very difficult. We would notice that the Earth's orbit was gradually being perturbed. That 365 and a quarter days was no longer the span of the year, and we would have very little notice. Now, of course, scientists have also found the wandering black hole in our galaxy. That is more noticeable because it warped starlight, and that's how we identified this wandering black hole by looking at the bending of starlight as it moved. A planet, however, would not do that. A planet would not bend starlight. It would be totally invisible, and it could creep up right next to us and we never know it. And again, I don't expect that to happen.
 
 [02:41:56] Art Bell:  
-Interesting. I understand.
+Isn't that interesting? I understand you don't.
 
 [02:41:57] Michio Kaku:  
-We're talking theory that there could be rogue planets out there.
+But we're talking theory that there could be
+
+[02:41:58] Art Bell:  
+Yes.
+
+[02:41:59] Michio Kaku:  
+Rogue planets out there.
 
 [02:42:00] Art Bell:  
 We certainly are. All right, I'm going to squeeze in a couple calls here. First-time caller line, you're on the air with Professor Kaku. Hi.

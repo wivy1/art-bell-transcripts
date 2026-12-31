@@ -1480,12 +1480,21 @@ Hi, Art, Martin, your stories are fascinating. I have a question, but first, can
 I don't remember that. I vaguely.
 
 [02:06:24] Caller 11:  
-Well, anyway, then my question is, Martin, could you give us more info on not only for weapons, and also how ELF waves can be used as weapons? The ELF waves?
+Well, anyway, then my question is, Martin, could you give us more info on non-lethal weapons, and also how ELF waves can be used as weapons?
+
+[02:06:34] Martin Caidin:  
+The ELS waves?
 
 [02:06:36] Art Bell:  
-ELF waves, yes. Oh, extremely low frequency stuff. That
+ELF waves, yes.
 
-[02:06:41] Caller 11:  
+[02:06:37] Martin Caidin:  
+Oh.
+
+[02:06:38] Art Bell:  
+Extremely low frequency stuff.
+
+[02:06:40] Martin Caidin:  
 That's between 16 and 30 hertz.
 
 [02:06:43] Art Bell:  

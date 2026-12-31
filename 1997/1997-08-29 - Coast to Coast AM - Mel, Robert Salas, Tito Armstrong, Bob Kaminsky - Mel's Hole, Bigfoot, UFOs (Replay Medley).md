@@ -518,7 +518,7 @@ Yeah.
 Well, that's true.
 
 [00:18:38] Caller 4:  
-Mel? Mel and...
+Mel? Mel and Art?
 
 [00:18:39] Mel Waters:  
 Yeah, hi.
@@ -992,7 +992,7 @@ Hello, Terry. Oh, you up in Washington again? Yeah.
 You're right. Well, I was wondering about how much does 15 miles of fishing line weigh?
 
 [00:30:16] Mel Waters:  
-I have no idea. I'm just letting that sucker go down. I have not.
+I have no idea. I'm just letting that sucker go down. I have not reeled it in.
 
 [00:30:20] Caller 8 (Terry):  
 What if you've already hit the bottom and you got a pound of fishing line on it?
@@ -1043,10 +1043,16 @@ Yeah, he does. But the weight of the line would keep pulling the line down.
 Yeah, yeah, yeah. But there-
 
 [00:31:18] Caller 8 (Terry):  
-And-
+And it'll-
 
 [00:31:18] Art Bell:  
-There would be so much line down there by then, but-
+There would be so much-
+
+[00:31:19] Caller 8 (Terry):  
+And-
+
+[00:31:19] Art Bell:  
+Line down there by then, but-
 
 [00:31:20] Caller 8 (Terry):  
 What pound test line is it?
@@ -1280,7 +1286,13 @@ Sure.
 First of all, if he's putting line down the well, let's say-
 
 [00:36:22] Art Bell:  
-Wait a minute, sir. We've got to stop this because people are going to call it a well. There has never been there's never been any water found in this hole.
+Wait a minute, sir. We've got to stop this because people are going to call it a well. There has never been-
+
+[00:36:27] Caller 11 (Conrad):  
+Oh, okay. Well, a hole.
+
+[00:36:28] Art Bell:  
+There's never been any water found in this hole.
 
 [00:36:30] Caller 11 (Conrad):  
 Okay, a hole.

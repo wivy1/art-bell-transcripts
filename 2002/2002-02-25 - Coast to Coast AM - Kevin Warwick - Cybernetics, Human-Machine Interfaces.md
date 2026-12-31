@@ -661,7 +661,19 @@ I mean, all of these. So something this powerful is going to have very powerful 
 Exactly that. And the big question is: should you stop the good ones because there are potential bad ones? I mean, at the moment, I think it's still, realistically, it's still early days. We need to, from a scientific point of view, we need to have a look and see what might be possible, what not. We can't really say, "Oh, this is extremely dangerous. We shouldn't go that route," because we don't really know enough quite yet.
 
 [00:48:41] Art Bell:  
-Well, right, right, you are, a professor with this chip that you're about to attach to your nervous system, what are the range of possibilities from the low side to the high side?
+Well-
+
+[00:48:42] Kevin Warwick:  
+We nearly-
+
+[00:48:42] Art Bell:  
+Right, right you are. Professor, with this chip that you're about to attach to your nervous system-
+
+[00:48:48] Kevin Warwick:  
+Yep.
+
+[00:48:48] Art Bell:  
+What are the range of possibilities from the low side to the high side?
 
 [00:48:54] Kevin Warwick:  
 Well, movement is one thing we want to look at: remote control movement and studying the signals that go with moving fingers and the wrist and so on.
@@ -937,10 +949,10 @@ Have you two discussed that at all?
 Well, of course. I mean, young men don't do it for me, so it shouldn't be. But it's what I will feel. We've discussed it, yeah, but we don't know what the feeling will be from person to person.
 
 [01:07:41] Art Bell:  
-Boy, you're really ready to take some possible leaps here, aren't you?
+Boy, you're really ready to take some possible leaps here, aren't you? Real leaps.
 
-[01:07:46] Kevin Warwick:  
-Really, it's tremendously exciting. Yeah, I mean, just a small result on that. Just a small result. Just getting some indication of another person's emotional feelings would be absolute tremendous. Whether we could go that far.
+[01:07:47] Kevin Warwick:  
+Well, it's tremendously exciting. Yeah, I mean, just a small result on that. Just a small result. Just getting some indication of another person's emotional feelings would be absolute tremendous. Whether we could go that far.
 
 [01:08:02] Art Bell:  
 John in Montana brings up a good point. He asks, could the implant be implanted by law enforcement agencies as a tool to track and locate someone via ground-based scanners and satellites and so forth and so on and so on. In other words, people have been convicted of crimes as a condition of their release could be required to have implants for GPS tracking that sort of thing. We could do that right now, couldn't we?

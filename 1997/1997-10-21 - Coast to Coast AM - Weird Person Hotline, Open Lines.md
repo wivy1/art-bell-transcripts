@@ -1243,7 +1243,7 @@ Yeah, yeah. Have you seen the October issue of Discover magazine?
 Oh no, I don't think I have. No, I just got back to the country, so I haven't seen it.
 
 [01:13:02] Caller 11:  
-There is an interesting article in there, and they scientists were doing tests on rats, and they found that the they found out that nitrates and nitrite compounds in both in rats and humans are first line of defense against bacteria like E. coli, bacteria and Salmonella, so that may explain why a lot of people are getting sick. Because we're cutting down, a lot of people are not having enough nitrates in their bodies.
+There is an interesting article in there, and they- some scientists were doing tests on rats, and they found that the they found out that nitrates and nitrite compounds in both in rats and humans are first line of defense against bacteria like E. coli, bacteria and Salmonella, so that may explain why a lot of people are getting sick. Because we're cutting down, a lot of people are not having enough nitrates in their bodies.
 
 [01:13:39] Art Bell:  
 Well, that's a possibility. Thank you. I, you know, I'm I am very distrustful of studies done on rats that are then immediately converted to have human, to be relative to human beings. Because so many times in the past we have either taken things off the market or allowed them to go on the market based on tests on rats. And I think that is insufficient. I want to see human trials before I'm a believer. Anyway, let us continue and go here to my weird person line. You're on the air. Hello.
@@ -1255,7 +1255,7 @@ Hello, Art Bell.
 Yes.
 
 [01:14:23] Caller 12:  
-Oh, I just got through. That's great. Okay, just listen to the show.
+Oh, I just got through. That's great. Okay, just listening to the show.
 
 [01:14:26] Art Bell:  
 Okay, you're going to have to speak up, good and loud. I can barely hear you.
@@ -1453,7 +1453,7 @@ He was gone.
 He was gone.
 
 [01:18:59] Caller 13 (Teddy):  
-Yeah, but he was gone.
+Yeah, but up to that-
 
 [01:18:59] Art Bell:  
 But you spent five hours following an ant.
@@ -3118,13 +3118,19 @@ Oh, my fax number. Okay, then.
 I can send you the information if I find something.
 
 [02:18:57] Art Bell:  
-I said to me, and I will immediately follow up.
+Fax it to me and I will immediately follow up.
 
 [02:19:00] Caller 23 (Larry):  
 I thought you'd be interested in this story.
 
 [02:19:01] Art Bell:  
-Of course, I would even be willing to interview them from an oil company dungeon.
+Of course. I-
+
+[02:19:03] Caller 23 (Larry):  
+All right, sir.
+
+[02:19:04] Art Bell:  
+I would even be willing to interview them from an oil company dungeon.
 
 [02:19:10] Caller 23 (Larry):  
 All right, well, I'll do a little digging and see if I can come up with any more information. And if anybody else listening knows any more about it, you know, call in.
@@ -3172,19 +3178,25 @@ And I don't think that's weird.
 It's not.
 
 [02:20:43] Art Bell:  
-No. Well,
+No.
 
 [02:20:44] Caller 24:  
-I just. Well,
+No. Well, I just-
 
 [02:20:46] Art Bell:  
-I mean, not at least not in the context of my program. Well, that's the norm.
+Well, I mean, not- at least not in the context of my program. That's-
+
+[02:20:49] Caller 24:  
+Well, I-
+
+[02:20:50] Art Bell:  
+That's the norm.
 
 [02:20:51] Caller 24:  
-Actually,
+Actually, I-
 
 [02:20:52] Art Bell:  
-I. Now, people who eat glue, swallow rocks, collect toenails, that's weird.
+Now, people who eat glue, swallow rocks, collect toenails, that's weird.
 
 [02:20:58] Caller 24:  
 That's weird. That's weird. That toenail thing there, that was a real kick to me.
@@ -3193,7 +3205,7 @@ That's weird. That's weird. That toenail thing there, that was a real kick to me
 Can you imagine an entire coffee can full of toenails?
 
 [02:21:08] Caller 24:  
-I just wonder, you know, if that might not be a pollution problem in relation to ship releasing mass amounts of athlete's foot into the atmosphere.
+I just wonder, you know, if that might not be a pollution problem in relationship to releasing mass amounts of athlete's foot into the atmosphere.
 
 [02:21:17] Art Bell:  
 Oh my God! I never thought about that.

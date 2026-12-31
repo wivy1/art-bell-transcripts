@@ -1435,7 +1435,13 @@ And I do concur. There are always there's always what they call collateral damag
 Normally, yeah. And yesterday when this occurred, I was at work. I'm an engineer by trade, so excuse me, I'm playing the cold ones. And you know, the first thing that came out of my mouth and the co-workers as well was, "My God, I hope when we, not if, but when we retaliate against this, that we do, you know, keep down on the collateral damage as much as possible," but over the last 24 hours, I've been thinking about this, and it's become more and more imperative to me that this is. Yesterday, the rules changed, and the policies and the rhetoric I think is probably going out the door on this. And what we're looking at here is an act of war, and if we declare war against it, then I think we may have to come to the point very quickly where we decide we have to make a moral decision as a country and as a people whether we're going to go at this in the way that it truly needs to be going at, or make a token action.
 
 [01:58:25] Art Bell:  
-If Bin Laden and his people did this, then I think we need to kill them, and in order to really kill them, sir, I think it's going to take more than cruise missiles. It's going to take blood and guts, Marines on the ground. They're going to have to go in, find him, and take him out. Then after that, I certainly can understand any nation supporting him, harboring him, take out their military ability, take out their infrastructure. But if you begin killing their civilians, if you just go in and you know ride one down, and use a thermonuclear device or something of that sort and kill a bunch of civilians, then I don't see how we're any different.
+If Bin Laden and his people did this, then I think we need to kill them, and in order to really kill them, sir, I think it's going to take more than cruise missiles. It's going to take blood and guts, Marines on the ground.
+
+[01:58:38] Caller 17 (Jean):  
+I agree.
+
+[01:58:38] Art Bell:  
+They're going to have to go in, find him, and take him out. Then after that, I certainly can understand any nation supporting him, harboring him, take out their military ability, take out their infrastructure. But if you begin killing their civilians, if you just go in and you know ride one down, and use a thermonuclear device or something of that sort and kill a bunch of civilians, then I don't see how we're any different.
 
 [01:59:02] Caller 17 (Jean):  
 Oh no, no, and I totally agree. I mean, nuclear weapons, anything of that kind of mass should be left totally out of this.

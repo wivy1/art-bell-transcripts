@@ -1712,7 +1712,13 @@ Oh yeah, I played the futures market. That's fun. And I don't believe.
 But you're not advising that.
 
 [02:00:44] Gerald Celente:  
-No, not at all. And I don't advise buying stocks and companies because I don't believe a damn thing they say. And so I go, I like the real thing. And if there is another, I'm going to tell you when people ask me what did I do at 9/11, I'll tell you what I did when 9/11 happened because, as you know from my writings, I wrote in Trends 2000, "You're waking up in the new millennium," and terrorism is pandemic. I mean, it didn't surprise me one bit. Only the type of, oh, a USA Today story, December 14th, 2000, and one of our top ten trends. And for the year of 2001, December 14th, 2000, 2001 will not be our year, trendseer says, and I went on to say that a wave of anti-Americanism would sweep the globe, and Americans wouldn't be safe at home or abroad. So when 9/11 happened, I wasn't surprised. The first thing I did was I called up. I had all my money for the business. We had a lot of money in the money markets. So I called up. I said, "You know, why you transfer it to our bank over here?" Boom. Sorry, we can't do that. What do you mean can't do that? Well, the markets are closed. I said, yeah, I know. I know, Wall Street. I can't get the money out.
+No, not at all. And I don't advise buying stocks and companies because I don't believe a damn thing they say. And so I go, I like the real thing. And if there is another, I'm going to tell you when people ask me what did I do at 9/11, I'll tell you what I did when 9/11 happened because, as you know from my writings, I wrote in Trends 2000, "You're waking up in the new millennium," and terrorism is pandemic. I mean, it didn't surprise me one bit. Only the type of, oh, a USA Today story, December 14th, 2000, and one of our top ten trends. And for the year of 2001,
+
+[02:01:27] Art Bell:  
+Mm.
+
+[02:01:27] Gerald Celente:  
+December 14th, 2000, 2001 will not be our year, trendseer says, and I went on to say that a wave of anti-Americanism would sweep the globe, and Americans wouldn't be safe at home or abroad. So when 9/11 happened, I wasn't surprised. The first thing I did was I called up. I had all my money for the business. We had a lot of money in the money markets. So I called up. I said, "You know, why you transfer it to our bank over here?" Boom. Sorry, we can't do that. What do you mean can't do that? Well, the markets are closed. I said, yeah, I know. I know, Wall Street. I can't get the money out.
 
 [02:02:09] Art Bell:  
 Yeah, we'll convert that to a

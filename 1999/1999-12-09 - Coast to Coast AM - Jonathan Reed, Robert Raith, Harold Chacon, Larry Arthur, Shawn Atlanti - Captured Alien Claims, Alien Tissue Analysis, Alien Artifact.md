@@ -1684,7 +1684,7 @@ Yes.
 Okay.
 
 [02:08:31] Jonathan Reed:  
-It actually split the back quarter of his skull open about one inch by one and a half inch, breaking the bone and exposing the intracranial material.
+It actually split the back quarter of his skull open about one inch by one and a half inch, breaking the bone and exposing the inner cranial material.
 
 [02:08:44] Art Bell:  
 And it was lying there on the ground, the raw ground at that point.

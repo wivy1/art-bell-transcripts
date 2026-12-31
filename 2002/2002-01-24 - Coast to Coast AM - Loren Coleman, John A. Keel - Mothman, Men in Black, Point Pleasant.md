@@ -1109,10 +1109,22 @@ Yeah, we have enough trouble with all these other things without chasing the gov
 Well, a lot of people have speculated that they need animals that have been exposed in certain areas. You know, in specific areas, they have to take samples or something. In certain areas, a lot of people think it may be speculate. It might be environmentally some sort of environmental test that's going on because changes show up very quickly in cows. I guess.
 
 [01:32:59] John A. Keel:  
-Well, wouldn't they come out in the open and go to the farmer and say, "Listen, we've got a problem. We want to look at your animals." Well, why do it in the middle of the night?
+Well, why wouldn't they come out in the open and go to the farmer and say, "Listen, we've got a problem. We want to look at your animals."
+
+[01:33:08] Art Bell:  
+Well, that would-
+
+[01:33:09] John A. Keel:  
+Why do it in the middle of the night?
 
 [01:33:11] Art Bell:  
-Well, because people like John Keel would write big stories about it. That's cool. And then we would find out we had a big environmental problem they didn't really apparently want to discuss. So they might not go up to the farmer and say all that.
+Well, because people like John Keel would write big stories about it.
+
+[01:33:15] John A. Keel:  
+Well, that's true.
+
+[01:33:17] Art Bell:  
+And then we would find out we had a big environmental problem they didn't really apparently want to discuss. So they might not go up to the farmer and say all that.
 
 [01:33:28] John A. Keel:  
 We know we have a big environmental problem on all levels, water and air and.
@@ -1280,7 +1292,13 @@ Oh, isn't that odd?
 Then we had also we had phantom photographers who would drive up and photograph somebody's house, and asked to photograph the children, and this is going on in recent years in England, and they call them phantom social workers, but they're very interested in children.
 
 [01:52:32] Art Bell:  
-That's spooky. That is really that's really spooky. Do you have any best guess about what they were?
+That's-
+
+[01:52:33] John A. Keel:  
+That's spooky.
+
+[01:52:34] Art Bell:  
+That is really spooky. God, that's really spooky. Do you have any best guess about what they were?
 
 [01:52:44] John A. Keel:  
 There again, I don't know, because I put out the word to all the police up and down the Ohio Valley to watch out for these guys, and sometimes I would miss them by 10 minutes, and they would disappear somewhere. And eventually, you know, this built up into the Men in Black lore, and they finally made a comedy out of it in the movies. There's another Men in Black movie coming up this year.

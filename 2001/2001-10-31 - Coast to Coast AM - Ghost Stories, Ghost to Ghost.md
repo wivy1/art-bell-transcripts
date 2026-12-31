@@ -649,7 +649,7 @@ I'm coming upon it, and I'm doing about 40 backwards. As I'm looking up in the r
 And you were no doubt convinced you'd been saved by some sort of angelic presence.
 
 [00:30:44] Caller 6 (Dean):  
-Exactly, sir.
+Exactly, sir. And to make it-
 
 [00:30:45] Art Bell:  
 All right, all right. And to make it,
@@ -871,7 +871,7 @@ Yes.
 And they'd run across you into the bathroom?
 
 [00:42:34] Caller 9 (Melanie):  
-In front of my bed, they were running in front of my bed into my bathroom. I live in a very small apartment, and let me just mention that I do live on my own. I'm a single female. Okay. So I was alerted. My apartment wasn't bright.
+In front of my bed, they were running in front of my bed into my bathroom. I live in a very small apartment, and let me just mention that I do live on my own. I'm a single female. Okay. So I was alerted. My apartment wasn't bright. It was-
 
 [00:42:49] Art Bell:  
 Maybe they all have little teeny weeny pea-sized bladders.
@@ -1015,7 +1015,13 @@ Good morning, Art. Happy Halloween.
 And same to you, sir.
 
 [00:47:24] Caller 10 (Paul):  
-This is Paul. Let's say from Central Illinois. Okay. I'm a sheriff's deputy, and
+This is Paul, we'll say from Central Illinois.
+
+[00:47:28] Art Bell:  
+Okay.
+
+[00:47:30] Caller 10 (Paul):  
+I'm a sheriff's deputy, and
 
 [00:47:33] Art Bell:  
 Oh, you are.
@@ -1153,7 +1159,7 @@ Yes, that's on Halloween night.
 Inevitably,
 
 [00:52:50] Caller 11 (Dave):  
-I convinced some friends. I'm actually my girlfriend, who's now I'm getting married to nine years later.
+I convinced some friends, actually my girlfriend, who's now I'm getting married to nine years later.
 
 [00:52:56] Art Bell:  
 She's marrying you?
@@ -1321,7 +1327,13 @@ The house still seems haunted. Never seen any people.
 All right, we're running short on time. Okay,
 
 [00:57:52] Caller 11 (Dave):  
-Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvairs parked around that house. And I was like, "Are you kidding me? You know, what are you talking about?" He said, "Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvairs parked around that house you were talking about." Yes, I was. So I decided to grab a friend of mine, and we went out there.
+Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvairs parked around that house. And I was like, "Are you kidding me? You know, what are you talking about?" He said, "Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvairs parked around that house you were talking about."
+
+[00:58:13] Art Bell:  
+Yes, and?
+
+[00:58:13] Caller 11 (Dave):  
+I was- So I decided to grab a friend of mine, and we went out there.
 
 [00:58:18] Art Bell:  
 And?
@@ -1426,7 +1438,13 @@ And a mist around it, and I got up out of bed because I had been released from t
 Yeah, yeah.
 
 [01:03:23] Caller 12 (Alan):  
-Fell backwards away. Right. And I ran back into the bed and just covered up and started praying.
+Just fell backwards away.
+
+[01:03:25] Art Bell:  
+Right.
+
+[01:03:26] Caller 12 (Alan):  
+And I ran back into the bed and just covered up and started praying.
 
 [01:03:28] Art Bell:  
 Oh yeah. See, at that point, I'd have a heart attack.
@@ -1951,10 +1969,10 @@ Yeah.
 But that is that's to me that's a very terrifying story.
 
 [01:29:59] Art Bell:  
-Would have done it. Yeah, would have done it for me too, sir.
+That would have done it. Yeah, would have done it for me too, sir.
 
 [01:30:01] Caller 18 (Scott):  
-Much for the authenticity of that. On several occasions, I wish he was here to verify. But I swear to God, I'm telling you the truth.
+He's vouched for the authenticity of that on several occasions. I wish he was here to verify. But I swear to God, I'm telling you the truth.
 
 [01:30:08] Art Bell:  
 I'm sure you are. Thank you very much. All right. Yep. Headless. Why would something appear to us? Why would a spirit appear to us in a headless form? I can only think of a few reasons. Either is a poltergeist screwing around with us, trying to scare the hell out of us, which it certainly would succeed. Or it could be, as I suggested, I might have guessed, that death was coming for me. Two headless horsemen, right? Suits coming for you. And then, what other possibilities exist out there. That there is some form of death where headless beings live. Rather not think about that one. West of the Rockies, you're on the air.
@@ -2776,13 +2794,13 @@ There is the Cadillac is gone. And now mind you, this rectangle is completely en
 Yes.
 
 [02:10:35] Caller 28 (Austin):  
-We looked around on the ground. I could see my Renault Dauphine tracks in the dirt where we had spun around. We walked over to where the hearse had been parked. No tracks, nothing. My friend walks over to me and he looks me in the eye and he says, "Austin, I think maybe this is an omen about your driving.
+We looked around on the ground. I could see my Renault Dauphine tracks in the dirt where we had spun around. We walked over to where the hearse had been parked. No tracks, nothing. My friend walks over to me and he looks me in the eye and he says, "Austin, I think maybe this is an omen about your driving."
 
 [02:10:57] Art Bell:  
-About your oh
+About your dr- Oh!
 
 [02:10:58] Caller 28 (Austin):  
-About my driving." And I just laughed it off. We got back in the car. We started driving back down the dirt road. We got back onto Brea Canyon Boulevard. We went about a mile, driving as I always normally did. We hit this particularly tricky turn, and the car flipped over three times.
+About my driving. And I just laughed it off. We got back in the car. We started driving back down the dirt road. We got back onto Brea Canyon Boulevard. We went about a mile, driving as I always normally did. We hit this particularly tricky turn, and the car flipped over three times.
 
 [02:11:19] Art Bell:  
 Wow, what a story! You swear that's true?

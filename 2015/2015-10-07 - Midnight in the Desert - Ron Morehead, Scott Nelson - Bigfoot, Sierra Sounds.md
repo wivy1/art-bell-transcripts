@@ -1393,10 +1393,10 @@ These have language. We know that.
 All right.
 
 [01:43:09] Scott Nelson:  
-The nature of language would say that if that species wide, if one clan has language, it would essentially be species wide.
+Well, the nature of language would say that if that species wide, if one clan has language, it would essentially be species wide.
 
-[01:43:22] Art Bell:  
-Okay. All right, gentlemen, hold tight. Here we go. One more time.
+[01:43:21] Art Bell:  
+Huh. Okay. All right, gentlemen, hold tight. Here we go. One more time.
 
 [01:43:48] Unknown Speaker 1 (recording):  
 Right there, just seen him go right through there.
@@ -2039,7 +2039,13 @@ That much if you don't want to believe in it. But you know, most people can only
 He says the Lord, the Lord wouldn't let it happen. Not something like that. Non-human. The Lord wouldn't let it happen.
 
 [02:27:20] Ron Morehead:  
-Well, where's the Lord? Where is he? You know, what is he? It's energy forces within all of us. I think we all have a connection to God. He's looking at God like a separate entity someplace. And basically, I don't believe that at all. Even Jesus said the kingdom of God is within you. And basically, I wish that all could be one with the Father. As I'm one with the Father, well, we got to become one with the Father. Not look at Him as a separate entity. Somebody you're going to talk to a plate about or something. But he's got the concept of a God somewhere else.
+Well, where's the Lord? Where is he? You know, what is he? It's energy forces within all of us. I think we all have a connection to God. He's looking at God like a separate entity someplace.
+
+[02:27:30] Art Bell:  
+Mm-hmm.
+
+[02:27:31] Ron Morehead:  
+And basically, I don't believe that at all. Even Jesus said the kingdom of God is within you. And basically, I wish that all could be one with the Father. As I'm one with the Father, well, we got to become one with the Father. Not look at Him as a separate entity. Somebody you're going to talk to a plate about or something. But he's got the concept of a God somewhere else.
 
 [02:27:52] Art Bell:  
 Even the Lord didn't strike down Dick Nixon. It took the Supreme Court, I believe. Congress. All right. Anyway, to the phones. Hello. You're on the air.

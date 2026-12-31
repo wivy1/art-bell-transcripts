@@ -961,16 +961,34 @@ Buddy. No, look. I don't care what it is that you're about to say. Nobody's goin
 Well, when we continue about that to explain who, what, when, where, how, and why that we stop the murder of our troops in Iraq, and that means doing Roman Catholic exorcism. Nobody will permit this information to get out.
 
 [00:38:46] Art Bell:  
-You're the exorcism guy, aren't you? Listen, no one will permit the information to get out. Yeah, me either. Me and
+You're the exorcism guy, aren't you? Listen.
+
+[00:38:48] Caller 14:  
+Yep.
+
+[00:38:48] Art Bell:  
+You better-
+
+[00:38:49] Caller 14:  
+No one will permit the information to get out.
+
+[00:38:50] Art Bell:  
+Yeah, me either. Me-
 
 [00:38:52] Caller 14:  
-Because of that,
+And because of that,
 
 [00:38:53] Art Bell:  
-Me either. Now listen.
+Me either.
 
-[00:38:56] Caller 14:  
-Consequence.
+[00:38:54] Caller 14:  
+There's gonna be dire-
+
+[00:38:54] Art Bell:  
+Now, me either. Now listen.
+
+[00:38:55] Caller 14:  
+Dire consequence.
 
 [00:38:56] Art Bell:  
 All right, got you. Thank you very much. Well, you know, you don't need my permission or anybody else's permission to do an exorcism, brother. Get it on. Exorcise whatever you think is bad out. Or if you're Canadian, oot. But you know, just quit bothering the talk show hosts about it. 30 hours. First-time caller line. You're on the air. Hello.

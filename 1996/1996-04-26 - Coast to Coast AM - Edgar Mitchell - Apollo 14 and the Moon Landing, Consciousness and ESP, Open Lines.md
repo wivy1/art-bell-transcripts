@@ -2181,7 +2181,13 @@ Just like a meteor flashes across the sky, and the optic nerve is sensitive enou
 Were there many worries, doctor, that something the size of, you know, a pebble or even a grain of sand would impact a spacecraft at high velocity?
 
 [02:43:13] Edgar Mitchell:  
-That was all. That that was all part of the computation of how thick the spacecraft was and so forth. And sure, during periods of high solar, of sunspot activity, we shouldn't be in space not because of meteor particles, but because of the high energy that could penetrate and damage our bodies. And there is always a possibility that a high-velocity particle could fracture a spacecraft cabin. Sure, very low probability, but it's there.
+That was all. That that was all part of the computation of how thick the spacecraft was and so forth. And sure, during periods of high solar, of sunspot activity, we shouldn't be in space not because of meteor particles, but because of the high energy that could penetrate and damage our bodies. And there is always a possibility that a high-velocity particle could fracture a spacecraft cabin. Sure.
+
+[02:43:47] Art Bell:  
+Hmm. All right.
+
+[02:43:48] Edgar Mitchell:  
+A very low probability, but it's there.
 
 [02:43:50] Art Bell:  
 All right, let's take a few phone calls, if you wouldn't mind.
@@ -2718,7 +2724,13 @@ Once again, here I am. Very rare opportunity, three-hour opportunity at that to 
 Hello there.
 
 [03:29:17] Art Bell:  
-Hi, Doctor. My one. A little earlier we talked about whether I would ever have a chance to fly as you flew or in any other way. I had one great experience, Doctor, and that was I flew in the Concorde from this country to Paris. Oh man, at Mach 2 plus, and they let me go up into the cockpit at Mach 2, and it was all very exciting. And I remember putting my hand on the window when we were doing about Mach 2, and this thing was roaring along, and the window was so hot you couldn't hold your hand on it.
+Hi, Doctor. My one. A little earlier we talked about whether I would ever have a chance to fly as you flew or in any other way. I had one great experience, Doctor, and that was I flew in the Concorde from this country to Paris at-
+
+[03:29:33] Edgar Mitchell:  
+Neat machine, isn't it?
+
+[03:29:34] Art Bell:  
+Oh man, at Mach 2 plus, and they let me go up into the cockpit at Mach 2, and it was all very exciting. And I remember putting my hand on the window when we were doing about Mach 2, and this thing was roaring along, and the window was so hot you couldn't hold your hand on it.
 
 [03:29:46] Edgar Mitchell:  
 That's a problem.

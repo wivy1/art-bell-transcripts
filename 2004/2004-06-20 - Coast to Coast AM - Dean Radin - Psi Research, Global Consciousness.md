@@ -2224,7 +2224,13 @@ Not publicly, no. No.
 It could happen some other way.
 
 [02:23:39] Art Bell:  
-So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not? It would be the easier way to go.
+So I hadn't considered until you mentioned it the concept of a parallel effort, but sure, why not?
+
+[02:23:45] Dean Radin:  
+Right.
+
+[02:23:45] Art Bell:  
+It would be the easier way to go.
 
 [02:23:47] Dean Radin:  
 Much easier.

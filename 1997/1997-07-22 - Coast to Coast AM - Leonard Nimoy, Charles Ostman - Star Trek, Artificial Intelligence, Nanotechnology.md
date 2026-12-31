@@ -5,7 +5,7 @@
 **Topics:** Star Trek, Artificial Intelligence, Nanotechnology  
 
 [00:00:23] Leonard Nimoy (recording):  
-The center of the Earth, science calls it the core, legend calls it hell. Somewhere between the two lies man's imagination. It is man's blessing to explore his world, and his curse that he is never satisfied with what he finds. Astonishingly, even as we probe the edge of our solar system, we have only penetrated our own planet's crust by a handful of miles. The Earth itself poses a formidable obstacle. What scientists call the Earth's core begins approximately 1,800 miles straight down and reaches a temperature of 9,000 degrees Fahrenheit at its molten nickel-iron center, a scalding link to our cosmic creation. The center of the Earth is one of mankind's greatest untapped mysteries, hypnotically enticing, eternally elusive. 130 years ago, Jules Verne fantasized that the center of the Earth was not an inferno, but rather a habitable place, a place that could be explored. And explore it he did in 1864 with words. And now we will explore it as well with words and sounds as we embark on a journey to the center of the Earth.
+The center of the Earth, science calls it the core, legend calls it hell. Somewhere between the two lies man's imagination. It is man's blessing to explore his world, and his curse that he is never satisfied with what he finds. Astonishingly, even as we have probed the edge of our solar system, we have only penetrated our own planet's crust by a handful of miles. The Earth itself poses a formidable obstacle. What scientists call the Earth's core begins approximately 1,800 miles straight down and reaches a temperature of 9,000 degrees Fahrenheit at its molten nickel-iron center, a scalding link to our cosmic creation. The center of the Earth is one of mankind's greatest untapped mysteries, hypnotically enticing, eternally elusive. 130 years ago, Jules Verne fantasized that the center of the Earth was not an inferno, but rather a habitable place, a place that could be explored. And explore it he did in 1864 with words. And now we will explore it as well with words and sounds as we embark on a journey to the center of the Earth.
 
 [00:01:54] Art Bell:  
 In a moment, Leonard Nimoy. Hello everybody, I'm Art Bell, and this is Coast to Coast AM. And what you just heard came from Leonard Nimoy's Journey to the Center of the Earth, which is a two CD audio book by Simon and Schuster, available from Simon and Schuster. He also has available The Time Machine, and you know me and time, so it was kind of a toss-up. Both of these, two CD sets available from Simon and Schuster. In a moment, Leonard Nimoy here for only a very short time, unfortunately. So we will pummel him with questions. And now I shouldn't have to introduce him. This is Leonard Nimoy. Leonard, welcome to the program.
@@ -1205,7 +1205,7 @@ Well, to some degree, probably both. In other words, if you grew up utterly with
 Maybe the computer just needs a happy two-parent family.
 
 [01:15:09] Art Bell:  
-Yeah, but you see, that's what it would not have. Well, thank you very much. And all right. And once you set that computer free, and we're really not just talking about a computer here. We're talking about a sentience, something that is aware of itself, is able to build and improve itself and learn. Something right now. We cannot do at anywhere near the scale that this machine, this sentience would be able to do it. Now that could very, very quickly get out of control. And if that conscience was on the internet, which it certainly would be, it would have access to everything and everybody. Think about it. East of the Rockies, you're on the air. Hi.
+Yeah, but you see, that's what it would not have. Well, thank you very much. And all right. And once you set that computer free, and we're really not just talking about a computer here. We're talking about a sentience, something that is aware of itself, is able to build and improve itself and learn. Something right now. We cannot do at anywhere near the scale that this machine, this sentience would be able to do it. Now that could very, very quickly get out of control. And if that sentience was on the internet, which it certainly would be, it would have access to everything and everybody. Think about it. East of the Rockies, you're on the air. Hi.
 
 [01:15:59] Caller 12:  
 Hello, Art Bell.
@@ -1817,16 +1817,22 @@ It's what many thought to be extremely secure telecommunication systems are usin
 Yes, that's right.
 
 [01:58:21] Art Bell:  
-And you're saying these guys
+And you're saying, uh-uh.
 
 [01:58:23] Charles Ostman:  
-Blowed it within seven weeks. Seven seven weeks. The NSA swarmed in, as one might expect. The guys with the black suits, literally, you know, Stephen Dorris said, "Would you come with us, please?" Now, what they've done, of course, is the students were very above board. They said, "Look, we just did this as an experiment to show how fallible this really is."
+These guys blow it open in seven weeks.
+
+[01:58:25] Art Bell:  
+Seven, seven weeks.
+
+[01:58:25] Charles Ostman:  
+So the point is, the NSA swarmed in, as one might expect. The guys with the black suits, literally, you know, stepped in the door, said, "Would you come with us, please?" Now, what they've done, of course, is the students were very above board. They said, "Look, we just did this as an experiment to show how fallible this really is."
 
 [01:58:38] Art Bell:  
 Those and those students were just getting Cs. Think what the A students can do.
 
-[01:58:42] Charles Ostman:  
-So in other words, they were now they're being funded. By the way, in fact, Doctor Adleman and his group of students and a few other folks and biophysicists, mind you, not computer science guys per se, but biophysicists are being financed to actually, you know, sort of invent the Nathan Grisham scheme. But the whole point being that you are correct that everything is in a state of flux. That this really is a domain where, in one hand, it's extremely robust, but on the other hand, there is Achilles' heel, and it can be, in fact, very fragile. But once again, this is why using the artificial life model as a mechanism for installing self-protection, a sense of awareness, a desire to maintain one's health, if you will, yes, is exactly what's required to make this system work.
+[01:58:41] Charles Ostman:  
+They- Right, exactly. So in other words, they were now they're being funded. By the way, in fact, Doctor Adleman and his group of students and a few other folks and biophysicists, mind you, not computer science guys per se, but biophysicists are being financed to actually, you know, sort of invent the next encryption scheme. But the whole point being that you are correct that everything is in a state of flux. That this really is a domain where, in one hand, it's extremely robust, but on the other hand, there is Achilles' heel, and it can be, in fact, very fragile. But once again, this is why using the artificial life model as a mechanism for installing self-protection, a sense of awareness, a desire to maintain one's health, if you will, yes, is exactly what's required to make this system work.
 
 [01:59:26] Art Bell:  
 But it's also exactly what's required for it to get out of hand.
