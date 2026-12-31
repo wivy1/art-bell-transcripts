@@ -1003,7 +1003,31 @@ Yeah, that's just one example of a cult, but they're really fascinating. You kno
 Well, okay, I, you know, I'll go along with you. It is fascinating that people will submit their will to somebody with a lot of charisma like that. It is odd, and it's kind of like people are giving up everything else in their life, their own, in essence, soul and willpower and everything else, and giving it to the leader of the cult. It's true.
 
 [00:53:07] Caller 10 (Brandon):  
-Yeah, it's weird. Anyways, that's not why I called. I, oh, I did want to tell you as a suggestion for a show, sure. But yeah, no. You talk a lot about near-death experiences, and you talk a lot about you know life after death and consciousness, and definitely my favorite shows. You did a show a couple weeks ago with a gentleman about past life progression, and I honestly, like, I've listened to a lot of your shows. I listen to them all the time, and that to me was the most fascinating show, and it really opened my eyes a lot. But I had a strange experience with you know the whole you know out-of-body experience. I've listened to some of your shows where the people kind of explain how to do it. You know, you get in that meditative state, and you know you kind of find yourself in a sort of trance where you feel this very, very strange vibration where your consciousness kind of leaves your body and it really freaked me out. But when it happened to me, it clicked in. This is an experience I had when I was a very, very little boy, and I went and I you know I talked to my wife about it, who's you know she's a little skeptical. I talk about your show all the time with her, and I'm trying to convert her, but I'm it's work in progress. Anyways, I told her about this, and she clicked in, and she's like, I had that same experience when I was a kid, but I couldn't really describe it.
+Yeah. It's crazy st-
+
+[00:53:08] Art Bell:  
+It's weird.
+
+[00:53:10] Caller 10 (Brandon):  
+Anyways, that's not why I called. I-
+
+[00:53:12] Art Bell:  
+Oh.
+
+[00:53:12] Caller 10 (Brandon):  
+Well, I did want to tell you as a suggestion-
+
+[00:53:14] Art Bell:  
+Sure.
+
+[00:53:14] Caller 10 (Brandon):  
+For a show.
+
+[00:53:15] Art Bell:  
+Sure.
+
+[00:53:17] Caller 10 (Brandon):  
+But yeah, no. You talk a lot about near-death experiences, and you talk a lot about you know life after death and consciousness, and definitely my favorite shows. You did a show a couple weeks ago with a gentleman about past life progression, and I honestly, like, I've listened to a lot of your shows. I listen to them all the time, and that to me was the most fascinating show, and it really opened my eyes a lot. But I had a strange experience with you know the whole you know out-of-body experience. I've listened to some of your shows where the people kind of explain how to do it. You know, you get in that meditative state, and you know you kind of find yourself in a sort of trance where you feel this very, very strange vibration where your consciousness kind of leaves your body and it really freaked me out. But when it happened to me, it clicked in. This is an experience I had when I was a very, very little boy, and I went and I you know I talked to my wife about it, who's you know she's a little skeptical. I talk about your show all the time with her, and I'm trying to convert her, but I'm it's work in progress. Anyways, I told her about this, and she clicked in, and she's like, I had that same experience when I was a kid, but I couldn't really describe it.
 
 [00:54:41] Art Bell:  
 Really,
@@ -1572,10 +1596,16 @@ Yes.
 And I included her, and then four other people sent in the same thing.
 
 [01:18:11] Art Bell:  
-That's right. I remember. I remember.
+That's right.
 
-[01:18:14] Caller 15:  
-You were bouncing all over the room. It was so good. I was just thrilled. The wife was just. She was bouncing in the bedroom with me.
+[01:18:11] Caller 15:  
+Except they didn't have the frames.
+
+[01:18:11] Art Bell:  
+I remember. I remember.
+
+[01:18:13] Caller 15:  
+And you were bouncing all over the room. It was so good. I was just thrilled. The wife was just. She was bouncing in the bedroom with me.
 
 [01:18:22] Art Bell:  
 And there was one just as big as that, sir. Somebody, I had lost something. I can't remember what it was, but it wasn't a tool, you know. And somebody said, "Open your closet, look in your toolbox," and I'll be damned if it wasn't there. I forget what the item was now, but it may have been my keys or something that I had lost, and it was there. So, blew me away. That still doesn't mean that you know I'm gulping the Kool-Aid, but it does look like there's something to it.

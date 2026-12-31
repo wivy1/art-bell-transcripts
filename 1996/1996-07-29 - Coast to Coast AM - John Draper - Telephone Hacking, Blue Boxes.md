@@ -395,13 +395,16 @@ And I said, "Well, I don't know." He says, "Why don't you use a fictitious name?
 All right, well, Captain, Captain, that was the day. Those were the days that AT&T had it all. They were the phone company, right?
 
 [00:35:11] John Draper:  
-Correct. There was only one phone company, the big phone company.
+Correct. There was only one phone company, the phone company.
 
-[00:35:16] John Draper:  
-Huh.
+[00:35:16] Art Bell:  
+Uh-huh.
 
-[00:35:17] Art Bell:  
-The best. By the way, do you still favor? Do you favor? Do you have favorite? AT&T still your favorite?
+[00:35:17] John Draper:  
+The Bell System.
+
+[00:35:18] Art Bell:  
+The Bell System. By the way, do you still favor? Do you favor? Do you have favorite? AT&T still your favorite?
 
 [00:35:25] John Draper:  
 No, I don't use AT&T.
@@ -2656,7 +2659,13 @@ Yeah. Well, I guess you could say so, Art. I'm a big listener of you, but Captai
 Well, wait a minute. No, I've said more. I've said more grandiose things about him than he said about himself.
 
 [01:46:44] Caller 6 (Dark Knight):  
-Yeah, but I mean, you're still coming off like you're the top chief guy, and you don't do anything anymore. Well, can I say it? Of course, I don't do anything anymore. What do you want me to do? Go back to jail? No, guys. I'm not saying that. I'm just saying that you know you don't need to come across like that. You know, and you come across pretty poorly.
+Yeah, but I mean, you're still coming off like you're the top chief guy, and you don't do anything anymore.
+
+[01:46:52] John Draper:  
+Well, what can I say? Of course, I don't do anything anymore. What do you want me to do? Go back to jail?
+
+[01:46:58] Caller 6 (Dark Knight):  
+No, guy, I'm not saying that. I'm just saying that you know you don't need to come across like that. You know, and you come across pretty poorly.
 
 [01:47:06] Art Bell:  
 Well, how would you have him come across?
@@ -3154,10 +3163,7 @@ Yeah.
 Not to me.
 
 [02:01:23] Art Bell:  
-You don't-
-
-[02:01:24] Art Bell:  
-Okay. All right. Let us move ahead here. Wildcard line, you're on the air with Captain Crunch.
+You don't- Okay. All right. Let us move ahead here. Wildcard line, you're on the air with Captain Crunch.
 
 [02:01:31] Caller 14:  
 Hey, Captain.
@@ -4472,7 +4478,13 @@ But but still, they can tap your phone at the central office, right?
 Yeah, but it's more or less a software tap.
 
 [02:36:48] Art Bell:  
-Exactly, exactly. So the only it gives you privacy with regard to people sitting with scanners or other portable phones or baby monitors or any of that baloney. Right. You don't hear anything. It's just white noise.
+Exactly, exactly. So the only it gives you privacy with regard to people sitting with scanners or other portable phones or baby monitors or any of that baloney.
+
+[02:37:00] John Draper:  
+Right.
+
+[02:37:00] Art Bell:  
+You don't hear anything. It's just white noise.
 
 [02:37:02] John Draper:  
 Right.
@@ -5635,10 +5647,7 @@ No, it doesn't.
 You ask Keith. I got a question for Captain.
 
 [03:10:30] Art Bell:  
-I did.
-
-[03:10:31] Art Bell:  
-I did ask Keith, and it was the browser that was falsely detecting cookies.
+I did. I did ask Keith, and it was the browser that was falsely detecting cookies.
 
 [03:10:36] Caller 42 (Harrison):  
 Well, I don't know, Art.

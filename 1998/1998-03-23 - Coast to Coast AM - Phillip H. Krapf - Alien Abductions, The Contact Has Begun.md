@@ -770,7 +770,13 @@ No, I always subscribe to the- I've been a subscriber to the Times since my firs
 Well, the reason I said all that is because I was going to suggest why you could have looked at the date on the Times and how many newspapers were stacked up to know exactly how long you had been gone.
 
 [00:50:50] Phillip H. Krapf:  
-Oh, I didn't have to do that. I knew basically how long I've been gone. I kept track of kept telling myself what time is it now? What how long did this meeting last? How long did I sleep? So I kept a pretty good I pretty had a pretty good idea of what day it was, what time it was.
+Oh, I didn't have to do that. I knew.
+
+[00:50:56] Art Bell:  
+You knew.
+
+[00:50:57] Phillip H. Krapf:  
+I knew. I knew basically how long I've been gone. I kept track of kept telling myself what time is it now? What how long did this meeting last? How long did I sleep? So I kept a pretty good I pretty had a pretty good idea of what day it was, what time it was.
 
 [00:51:16] Art Bell:  
 All right. Anyway, here you are standing there next to the table, right?
@@ -1478,7 +1484,13 @@ It just basically started hitting the bookshelves. I think the bookstores. I thi
 All right. The name of the book is "The Contact Has Begun." What an intriguing title! You may not have picked it, but it's a good one, and a lot of people are going to want to read it now. Available generally now in bookstores across America. Is there an eight hundred number people can order your book?
 
 [01:33:19] Phillip H. Krapf:  
-Well, they can order it through the publisher itself, Hay House, by calling the 800 number, 654-5126, or through the internet, Hay House, `www.hayhouse.com`. It's also I know it's in B. Dalton. I know it's in Barnes & Noble. It's in the in it's in the large New Age bookstores, and I Yeah, that's the only ones that I know about. There are some that I've checked some bookstores, but smaller ones that don't carry it.
+Well, they can order it through the publisher itself, Hay House, by calling the 800 number, 654-5126, or through the internet, Hay House, `www.hayhouse.com`. It's also I know it's in B. Dalton. I know it's in Barnes & Noble.
+
+[01:33:36] Art Bell:  
+All right.
+
+[01:33:37] Phillip H. Krapf:  
+It's in the large New Age bookstores, and I don't- Yeah, that's the only ones that I know about. There are some that I've checked some bookstores, but smaller ones that don't carry it.
 
 [01:33:54] Art Bell:  
 All right. Well, anyway, folks, 1-800-654-5126. If you want to order the book and can't find it in a bookstore, otherwise B. Dalton and no doubt other bookstores as time goes on.

@@ -2724,7 +2724,7 @@ And this one lad stayed the you know the usual year like they do, and I kept see
 Oh my God!
 
 [02:00:58] Caller 31 (Tom):  
-And I said to him, "Well, what are you doing here, looking at me? Didn't you aren't you supposed to go somewhere?" He said, "Well, I don't know. I always thought about you because you're the only man that ever loved me. You washed my clothes for nothing. You cooked for me for nothing while I was going to school. You treated me better than anybody else I ever knew. You treated me better than my father. And that's kind of like I just feel like I'm attracted to you. And when I'm with you, your heart energy seems to dispel the negative stuff that's on this side that's trying to get after me."
+And I said to him, "Well, what are you doing here, looking at me? Didn't you aren't you supposed to go somewhere?" He said, "Well, I don't know. I always thought about you because you're the only man that ever loved me. You washed my clothes for nothing. You cooked for me for nothing while I was going to school. You treated me better than anybody else I ever knew. You treated me better than my father. And that's kind of like I just feel like I am attracted to you. And when I'm with you, your heart energy seems to dispel the negative stuff that's on this side that's trying to get after me."
 
 [02:01:39] Art Bell:  
 Yeah, I think most of the negative stuff is on this side. Thank you very much for the call. At least I certainly hope it's that way, don't you? That the negative stuff is on this side, and it's not so negative over there. Not a lot of time. First-time caller line. You are on the air. Hello.

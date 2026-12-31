@@ -812,7 +812,13 @@ Many different explanations, and really, what we need is the physics of what is 
 Doctor, when Bob Bigelow came to see me and I signed the non-disclosure agreement, he told me a story about two cameras that were recording 24 hours a day, mounted high on observation poles, which were more or less looking at each other. In other words, you had two cameras at a distance, looking at each other, each with a video recorder running, looking for some event or another. Are you able to tell any of that story?
 
 [01:10:50] Colm Kelleher:  
-I could give a brief description of actually what happened. Just picture a long line of telephone poles that are running along a property. On two adjacent telephone poles that are separated by about 200 feet, there are three cameras on each of those two poles, making a total of six television cameras.
+I could give a brief description of actually what happened. Just picture a long line of telephone poles that are running along a property. On two adjacent telephone poles that are separated by about 200 feet, there are three cameras on each of those two poles, making a total of six-
+
+[01:11:13] Art Bell:  
+Six-
+
+[01:11:13] Colm Kelleher:  
+Television cameras.
 
 [01:11:14] Art Bell:  
 Oh, okay.
@@ -1288,8 +1294,11 @@ I'd be really hard pressed to come up with an explanation, except that if we can
 [01:50:19] Art Bell:  
 Sure.
 
+[01:50:19] Colm Kelleher:  
+And, uh-
+
 [01:50:19] Caller 4:  
-And I wish you the best of luck. I'd certainly love to know. At least get some idea.
+I wish you the best of luck. I'd certainly love to know. At least get some idea.
 
 [01:50:25] Art Bell:  
 We all would.

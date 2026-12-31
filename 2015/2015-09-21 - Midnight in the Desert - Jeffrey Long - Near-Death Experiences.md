@@ -80,7 +80,13 @@ Wow, I mean your curiosity is enormous. There, I mean to the point you'd be will
 Yes.
 
 [00:14:28] Jeffrey Long:  
-Get yourself into a life-threatening event, and that I mean that speaks volumes. That speaks both your interest and the interest of so many other people. Of course, speaking from it medically as a physician, it would be of course unethical to do that. Of course, it would be difficult and probably impossible to find any physicians that would be willing to do that. I mean, heck, you'd lose your license if you did that. So you know,
+Get yourself into a life-threatening event, and that I mean that speaks volumes. That speaks both your interest and the interest of so many other people. Of course, speaking from it medically as a physician, it would be of course unethical to do that.
+
+[00:14:42] Art Bell:  
+Of course.
+
+[00:14:42] Jeffrey Long:  
+And I think it would be difficult and probably impossible to find any physicians that would be willing to do that. I mean, heck, you'd lose your license if you did that. So you know,
 
 [00:14:51] Art Bell:  
 Well, if it didn't work out and it was found out, yes. But if there's any such a doctor listening out there willing to do it, you know how to get hold of me.
@@ -983,8 +989,11 @@ Yes, amazing. El Paso, Texas, I think. Hello.
 [02:05:04] Caller 10:  
 Hello, Art. Hello, Doctor. I know you don't have a lot of time, so I'll be quick. I wanted to get the doctor's opinion on whether my experience was a genuine near-death experience. I was feeling very, very sick at the time. I felt like I was dying. It turns out all I had was bronchitis. Anyway, in the hospital, as I lay there, I felt like I was dying, and I called out to a friend of mine who had recently passed away, and I saw him, and he told me basically, "It's not your time yet. If you do want to come with me, let's go. If you don't, I'll stay with you and be your guardian angel throughout your life." And I wanted, sorry. I wanted the doctor's opinion as to if that was a genuine experience or not.
 
-[02:05:54] Jeffrey Long:  
-Boy, yeah, that's good. I mean, the very classic thing that occurs in near-death experience statement. It is not your time. In other words, not time to leave your earthly life, and having a choice again. Common in near-death experience is a choice to leave your earthly life and go to that blissful unearthly life. So that is so typical that it's somewhat irrelevant if you had a you know a life-threatening a serious life-threatening event at that time. You can that's a good example of an experience. While you know even if it's not a near-death experience, it's still obviously profoundly meaningful and significant. So that would be what we call an NDE-like experience, and it's certainly in the same spectrum of near-death experiences, and certainly has that same degree of reality, significance, and meaning. So I certainly would mark that up as for real.
+[02:05:54] Art Bell:  
+Boy. That's-
+
+[02:05:55] Jeffrey Long:  
+Yeah, that's good. I mean, the very classic thing that occurs in near-death experience statement. It is not your time. In other words, not time to leave your earthly life, and having a choice again. Common in near-death experience is a choice to leave your earthly life and go to that blissful unearthly life. So that is so typical that it's somewhat irrelevant if you had a you know a life-threatening a serious life-threatening event at that time. You can that's a good example of an experience. While you know even if it's not a near-death experience, it's still obviously profoundly meaningful and significant. So that would be what we call an NDE-like experience, and it's certainly in the same spectrum of near-death experiences, and certainly has that same degree of reality, significance, and meaning. So I certainly would mark that up as for real.
 
 [02:06:44] Art Bell:  
 Boy, I'm still stuck on a lady who was looking through her own mouth. Man, oh man! From her throat. Anthony, hello. You're on the air with Doctor Long.

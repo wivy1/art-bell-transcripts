@@ -2139,10 +2139,28 @@ Howdy. This is Jim. I'm outside of Barstow, California.
 Hey, Jim.
 
 [02:48:10] Caller 21 (Jim):  
-Hi, Sir Charles. Quick question for you. The infrared laser that you're talking about transferring energy to a receiving station. How would that affect our atmosphere? That much energy heading into our air, how would that affect?
+Hi, Sir Charles. Quick question for you. The infrared laser that you're talking about transferring energy to a receiving station. How would that affect our atmosphere? That much energy
+
+[02:48:21] Charles Shults III:  
+Well-
+
+[02:48:21] Caller 21 (Jim):  
+Heading into our air, how would that
+
+[02:48:23] Art Bell:  
+Ah.
+
+[02:48:23] Caller 21 (Jim):  
+Affect our climate?
 
 [02:48:24] Charles Shults III:  
-That's an excellent question. The answer is, we would select a frequency of light that passes easily through our atmosphere to minimize the interaction. So that overall, let me give you an example. Did you know that the light reflected from the full moon, which is sunlight, raises the temperature of the atmosphere about one-hundredth of one degree centigrade?
+That's an excellent question.
+
+[02:48:26] Art Bell:  
+It is, yes.
+
+[02:48:26] Charles Shults III:  
+And the answer is, we would select a frequency of light that passes easily through our atmosphere to minimize the interaction. So that overall, let me give you an example. Did you know that the light reflected from the full moon, which is sunlight, raises the temperature of the atmosphere about one-hundredth of one degree centigrade?
 
 [02:48:45] Art Bell:  
 No, I didn't know that.

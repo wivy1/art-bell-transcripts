@@ -1826,7 +1826,13 @@ Well, Hudson, there's the Hudson budget, and then there's the Fumento budget. We
 I'm trying to put together this. That's very interesting. Okay.
 
 [02:26:03] Michael Fumento:  
-Yeah, I'm square peg in a round hole. Whatever. But they like my work and I like them. So my money all comes from at this point is all coming from foundations that have nothing whatsoever to do with biotech. In fact, my biggest funder right now. The original money came from a gun manufacturer.
+Yeah, I'm square peg in a round hole. Whatever. But they like my work and I like them. So-
+
+[02:26:10] Art Bell:  
+Mm-hmm.
+
+[02:26:11] Michael Fumento:  
+My money all comes from at this point is all coming from foundations that have nothing whatsoever to do with biotech. In fact, my biggest funder right now. The original money came from a gun manufacturer.
 
 [02:26:30] Art Bell:  
 Isn't that right?
@@ -1862,13 +1868,19 @@ I, to be honest, don't know what it means.
 Well, here I'll just clarify it for you. I just wanted to ask what you think about working toward, or what's your position on feminist values or feminist science countering masculine science and ideas of progress?
 
 [02:27:42] Michael Fumento:  
-Well, I don't like science driven by ideology. So that answers your question.
+Well, I don't like science driven by ideology. So that answers your question. Feminist science is-
 
-[02:27:47] Caller 10:  
-Feminist science, ideology?
+[02:27:47] Art Bell:  
+All right.
 
-[02:27:50] Michael Fumento:  
-Well, I'm sorry. If there is such a thing, I've never. Now I've heard of feminist ideology.
+[02:27:49] Caller 10:  
+Ideology?
+
+[02:27:50] Art Bell:  
+Well, I'm sorry.
+
+[02:27:51] Michael Fumento:  
+If there is such a thing, I've never. Now I've heard of feminist ideology.
 
 [02:27:55] Caller 10:  
 Well, could there not be masculine?

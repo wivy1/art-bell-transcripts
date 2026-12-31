@@ -1439,7 +1439,7 @@ That's, that's, this is another scientist on the east coast that's doing the sam
 So what do you think they were trying to do? Reproduce this?
 
 [01:16:16] Caller 2 (Chuck):  
-Well, here's here's what here's what I found out later is is they can take and take these spore cells, and they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're at least Sporso. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over 2,000 years, and I put something on the board that said reward for you know ancient old meat caches in
+Well, here's here's what here's what I found out later is is they can take and take these spore cells, and they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're... these spore cells. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over 2,000 years, and I put something on the board that said reward for you know ancient old meat caches in
 
 [01:17:00] Art Bell:  
 Frozen frozen flesh
@@ -2960,11 +2960,15 @@ And they were standing in the street, you know, facing towards the middle of the
 Right.
 
 [02:29:36] Caller 14:  
-And they were sat just side by side talking, and between them and me was another car, and this guy was driving crazy. I don't know if he was drunk or what, but it almost seemed to me as if he was aiming for them. This happened like maybe 100, about oh, probably 150, 200 feet away ahead of me, and it's like he was aiming at their legs. And you know, it was like watching something horrible that was
+And they were sat just side by side talking, and between them and me was another car, and this guy was driving crazy. I don't know if he was drunk or what, but it almost seemed to me as if he was aiming for them. This happened like maybe 100, about oh, probably 150, 200 feet away ahead of me, and it's like he was aiming at their legs. And you know, it was like watching something horrible that was going to happen, because they were-
 
 [02:30:00] Art Bell:  
-Otherwise, or just he actually seemed to be aiming at them?
+Was he driving erratically otherwise, or just-
 
+[02:30:04] Caller 14:  
+He actually seemed to be aiming at them.
+
+[02:30:06] Art Bell:  
 So he took a bead on them.
 
 [02:30:08] Caller 14:  

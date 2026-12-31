@@ -1905,10 +1905,10 @@ Okay.
 Real chain.
 
 [01:41:16] Caller 4 (Sherry):  
-The brother, my brother, has just owned our family, so I didn't know if you meant that.
+Because the brother, my brother, has disowned our family, so I didn't know if you meant that.
 
 [01:41:19] James Van Praagh:  
-No, no, no, no. He's talking about no. That's what he's talking about.
+No, no, no, no. He's talking about- no, that's not what he's talking about.
 
 [01:41:22] Caller 4 (Sherry):  
 Okay.
@@ -2148,7 +2148,13 @@ It wasn't. It was in the daytime. It was in the day. Clear, beautiful day.
 I got to tell you, I just see black. So it could be right when he passes out of the body, there's a darkness real fast.
 
 [01:50:08] Caller 5 (Darcy):  
-Well, they don't know why it happened. I'm sorry. They don't know why it happened. There was that, you know, he was a beautiful sunny day, and right.
+Well, they don't know why it happened.
+
+[01:50:10] James Van Praagh:  
+I'm sorry?
+
+[01:50:10] Caller 5 (Darcy):  
+They don't know why it happened. There was that, you know, he was a beautiful sunny day, and right.
 
 [01:50:15] James Van Praagh:  
 Do you know about his heart?
@@ -2574,7 +2580,19 @@ Because I have a feeling this man has been a long time in the spirit world, and 
 Yeah, I. but unfortunately I carried the burden that I didn't really get a chance to get home at least say goodbye. I really wanted to, but as Art knows in the military, you got to do what they say or else.
 
 [01:58:40] James Van Praagh:  
-Right, right. You know what, Fred? Let me just say one thing to you. Thoughts are real things; otherwise, it cannot do this. Okay. Right. If and it's energy, and energy travels through the ethers. Obviously, because you're hearing Art's show, and how does that you hear that? Well, it's transmitted to the air, and you have a receiver. It's the same exact thing. I'm receiving at a higher frequency.
+Right.
+
+[01:58:40] Art Bell:  
+That's right.
+
+[01:58:40] James Van Praagh:  
+You know what, Fred? Let me just say one thing to you. Thoughts are real things; otherwise I could not do this. Okay?
+
+[01:58:46] Caller 7 (Fred):  
+Right.
+
+[01:58:47] James Van Praagh:  
+If- and it's energy, and energy travels through the ethers. Obviously, because you're hearing Art's show, and how does that you hear that? Well, it's transmitted to the air, and you have a receiver. It's the same exact thing. I'm receiving at a higher frequency.
 
 [01:58:58] Caller 7 (Fred):  
 Okay.
@@ -2952,13 +2970,31 @@ Okay, Greg. Okay. And what's your name again?
 Oscar.
 
 [02:09:15] James Van Praagh:  
-Oscar. Okay. I've been over there about seven years. No, he passed away. Maybe. How long have we been friends? Now four. How long have you been over there? Four years, seven years, or four years something?
+Oscar. Okay. How long's he been over there, about seven years?
+
+[02:09:23] Caller 10 (Oscar):  
+No, he passed away maybe- How long have we been friends?
+
+[02:09:26] James Van Praagh:  
+No, four- How long's he been over there? Four years, seven years, or four years something?
 
 [02:09:29] Caller 10 (Oscar):  
 Like three years.
 
 [02:09:31] James Van Praagh:  
-Okay. Hold on. This man loves color. This man, Oscar. He was color. No, listen what I say. He loves color. He loved color. Oh. He loved things that were colorful, very color. He loved colors. I'm being told.
+Okay. Hold on. This man loves color. This man, Oscar.
+
+[02:09:39] Caller 10 (Oscar):  
+He was color?
+
+[02:09:40] James Van Praagh:  
+No, listen what I say. He loves color. He loved color.
+
+[02:09:43] Caller 10 (Oscar):  
+Oh.
+
+[02:09:44] James Van Praagh:  
+He loved things that were colorful, very color. He loved colors, I'm being told to tell you.
 
 [02:09:48] Caller 10 (Oscar):  
 It's true. He was a very good artist.
@@ -3063,13 +3099,31 @@ Well, the it was ruled a suicide.
 Did she jump from somewhere?
 
 [02:13:55] Caller 11 (Dave):  
-No, she didn't. She just killed herself. Right. She was found at home.
+No.
+
+[02:13:55] James Van Praagh:  
+She didn't?
+
+[02:13:55] Caller 11 (Dave):  
+No.
+
+[02:13:56] James Van Praagh:  
+She just killed herself?
+
+[02:13:56] Caller 11 (Dave):  
+Right. She was found at home.
 
 [02:13:59] James Van Praagh:  
-With a gun.
+With a gun?
 
 [02:14:00] Caller 11 (Dave):  
-No, it was overdose. It was her wrist, I believe.
+Oh, no, it was-
+
+[02:14:01] James Van Praagh:  
+Overdose?
+
+[02:14:03] Caller 11 (Dave):  
+It was her wrist, I believe.
 
 [02:14:05] James Van Praagh:  
 Mm. I don't like that at all. It doesn't sound right to me. The death itself, we. That does not sound right to me.
@@ -3099,7 +3153,19 @@ Do you see anyone around her now, or
 This is I'm talking about before she passed over?
 
 [02:15:20] Caller 11 (Dave):  
-Oh, I see him. Where she is now, do you see anyone with her, or we'd like to? It's better for us if we knew that she was at peace now.
+Oh, I see.
+
+[02:15:20] James Van Praagh:  
+Understand?
+
+[02:15:21] Caller 11 (Dave):  
+Where she is now, do you see anyone with her, or-
+
+[02:15:23] James Van Praagh:  
+Uh-huh.
+
+[02:15:24] Caller 11 (Dave):  
+We'd like to- it'd sit better with us if we knew that she was at peace now.
 
 [02:15:29] James Van Praagh:  
 You know, David, I'm not getting her. I can't pick up on her per se. I'm not picking up on her. I can't. I can ask someone if they know about this.
@@ -3612,7 +3678,13 @@ Wow.
 Anyway, if it was the real thing, you wouldn't hear anything. It's not like, I mean, remember we're dealing here with a base that the government does not admit exists, so you're not exactly going to get a press release saying, "We shot down a private plane invading secret airspace over Area 51." You're not going to get that.
 
 [02:30:12] Caller 14 (Sean):  
-Well, I got to say, I heard that and it just it scared the heck out of me. Understand something else?
+Well, I got to say, I heard that and it just it scared the heck out of me.
+
+[02:30:17] Art Bell:  
+I understand.
+
+[02:30:17] Caller 14 (Sean):  
+That was something else.
 
 [02:30:18] Art Bell:  
 I understand, and thank you very much. We're going to do more of that when I go to Egypt. They did a really bang up job of putting together, and it's a very labor intensive thing for the network to do, but they take segments from shows that were particularly intriguing and weave them together, and they'll be doing more of that when I go to Egypt. It worked out very well. People seem to really enjoy it. On my international line, you are on the air. Hello.

@@ -191,7 +191,7 @@ And I understand you have the feeling of falling in zero g.
 Now what happens? Yeah, your inner equilibrium gets out of kilter up there because it doesn't have the gravity field to center itself on which one.
 
 [00:14:03] Art Bell:  
-But how about what would it be like, David, to have just a little bit of g? I mean, like a tenth or a twentieth of gravity to the point where, like, you could put your finger on the floor and push and you'd go boing into the air gently, and come back down.
+But how about what would it be like, David, to have just a little bit of g? I mean, like a tenth or a twentieth of gravity to the point where, like, you could put your finger on the floor and push and you'd go boing into the air gently, and come back down again.
 
 [00:14:17] David Adair:  
 That'd be like on the moon. That's a one-sixth gravity field. It'd be pretty good. Matter of fact, you can increase it a little bit more. Like Gene was saying earlier, we don't have to spin this wheel that fast. We could create a half-g field out on the outside ring, which would take care of all the toilets and plumbing and water flow and all that such. Be pretty much like on Earth, but still, let's say you weigh a hundred and or let's say you weigh 200 pounds here on Earth.
@@ -1058,19 +1058,19 @@ Well, not really, because see, after you shoot it out there, the parachute's not
 Well, now there's another problem. What did it come down on?
 
 [01:02:14] David Adair:  
-Well, I was in a big cow field, huge cow field, miles of it. There was four farms intersected with each other, and the four farmers let me get right in the four corners where all the four farms met. I was allowed to get right at that center point, and so I had private farms in 360 degrees in all directions for miles. And I was really lucky as farmers let me do that. And they had tuck a backhoe and dug out a big dirt pit with a dirt rim, and I could do silo launching because everything was successful.
+Well, I was in a big cow field, huge cow field, miles of it. There was four farms intersected with each other, and the four farmers let me get right in the four corners where all the four farms met. I was allowed to get right at that center point, and so I had private farms in 360 degrees in all directions for miles. And I was really lucky as farmers let me do that. And they had tuck a backhoe and dug out a big dirt pit with a dirt rim, and I could do silo launching because not everything was successful. But-
 
 [01:02:48] Art Bell:  
-But so you did have some failures.
+So you did have some failures.
 
 [01:02:51] David Adair:  
-Oh man!
+Oh man, did I ever!
 
 [01:02:52] Art Bell:  
 Oh, I'm so glad to hear that.
 
 [01:02:53] David Adair:  
-Oh God! All yeah. Well, I tell you, well, your failures were modest. I would have to say, because boy, mine when they messed up, it was horrible. That's why I did silo launching so if they explode, I don't fling shrapnel in all directions and hurting cows that always were nearby.
+Oh God, Art. Yeah. Well, I tell you, well, your failures were modest. I would have to say, because boy, mine when they messed up, it was horrible. That's why I did silo launching so if they explode, I don't fling shrapnel in all directions and hurting cows that always were nearby.
 
 [01:03:12] Art Bell:  
 Well, my silo launch, the one I did, it blew up the silo and a giant limb off a tree in my backyard, and actually that was the end of my home rocketry career and pretty much my rocketry career anyway.
@@ -1232,7 +1232,7 @@ I worked on it for about 4 years, up until I was 17 years old.
 Did you have help?
 
 [01:15:07] David Adair:  
-I had a lot of help. See, there was not only did I have the financial help, I also had this big state-of-the-art machine shop. I had other machinists around me, but then with the funding, I could hire other machine shops, subcontracts off-the-shelf equipment and materials, which was everywhere at that time that we could use. So it was a collective effort, but it got even more crowded, I guess, because the congressman brought in a person who functioned like a project manager, and this was a retired Air Force general at the time named Curtis LeMay.
+I had a lot of help. See, there was not only did I have the financial help, I also had this big state-of-the-art machine shop. I had other machinists around me, but then with the funding, I could hire other machine shops, subcontract stuff off-the-shelf equipment and materials, which was everywhere at that time that we could use. So it was a collective effort, but it got even more crowded, I guess, because the congressman brought in a person who functioned like a project manager, and this was a retired Air Force general at the time named Curtis LeMay.
 
 [01:15:42] Art Bell:  
 Oh, he was the big guy when I was in the Air Force.

@@ -150,7 +150,13 @@ Well, it's pretty unlikely, actually. If anything, I think that what might more 
 Oh, very quickly.
 
 [00:14:45] Chris Conrad:  
-Yeah, I would think so. In fact, it's an interesting situation in Canada where a drug enforcement expert has said that he has detected cannabinoids in hemp shirts, and so therefore, he wants them a dangerous narcotic. See that brings us back to the thing about what is a narcotic? A shirt? How does a shirt be a narcotic? I mean, they're just extending these definitions beyond the scope of reason and to the absurd.
+Yeah, I would think so. In fact, it's an interesting situation in Canada where a drug enforcement expert has said that he has detected cannabinoids in hemp shirts, and so therefore, he wants them considered a dangerous narcotic.
+
+[00:15:01] Art Bell:  
+Really?
+
+[00:15:02] Chris Conrad:  
+See, now that brings us back to the thing about what is a narcotic? A shirt? How does a shirt be a narcotic? I mean, they're just extending these definitions beyond the scope of reason and to the absurd.
 
 [00:15:13] Art Bell:  
 So then, what kind of progress are we actually making toward? I haven't even started on the issue of marijuana yet, but with regard to hemp for commercial use, is there progress being made?
@@ -708,7 +714,7 @@ Well, you're not making an anti-marijuana case; you're making a pro-marijuana ca
 No, I'm not making a pro-marijuana.
 
 [01:12:37] Art Bell:  
-Well, you really are, isn't he, Chris? Because
+Well, you really are, isn't he, Chris? Because that is your argument.
 
 [01:12:39] Chris Conrad:  
 Actually, yes, because this is one of our points: is that that pill only contains 1 out of 60 medically active compounds, whereas the herb itself contains 60. So, you know, the federal government has picked out one compound and said this is medicine, and the rest are not. But reality shows us that there's research that's been done in Czechoslovakia and the European countries showing that another compound, cannabidiol or CBD, actually is more helpful for some of these conditions such as pain.

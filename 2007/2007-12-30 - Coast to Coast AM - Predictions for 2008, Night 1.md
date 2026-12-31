@@ -181,13 +181,13 @@ Yes, they've upgraded as of last week.
 Okay.
 
 [00:15:18] Caller 3 (Rick):  
-And my prediction is that it will hit Mars, and it will reveal a pre-civilization that people like Richard C. Hoagland have always known was there.
+And my prediction is that it will hit Mars, and it will reveal a pre-civilization that people like Richard Hoagland have always known was there.
 
 [00:15:32] Art Bell:  
 Okay. Reveal civilization. What do you expect to see? Some parts of a broken building, that sort of thing.
 
 [00:15:40] Caller 3 (Rick):  
-Yeah, it's kind of like if you go back and look at Richard C. Hoagland's website. There's a lot of satellite imagery that was taken that shows grid-like formations underneath the surface, probably just dozens of buildings. And
+Yeah, it's kind of like if you go back and look at Richard Hoagland's website. There's a lot of satellite imagery that was taken that shows grid-like formations underneath the surface, probably just dozens of buildings. And
 
 [00:15:53] Art Bell:  
 I remember that particular photograph really did get my attention. So yeah, maybe something would kick up a bunch of Mars dust, and there it would be.
@@ -3015,7 +3015,7 @@ Okay. I almost don't want to write this one down.
 Oh yes, she needs a little brother or sister.
 
 [02:30:17] Art Bell:  
-Huh. I'm going to. I'm going to. You really. This came to you psychically in some.
+Uh-huh. I'm going to- I'm going to- You really- This came to you psychically in some tru-
 
 [02:30:24] Caller 58 (Jane):  
 Absolutely.

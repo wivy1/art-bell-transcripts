@@ -377,10 +377,16 @@ Yes, it is. It's extremely bad. We don't. We basically. Well, I talked to some o
 Holy moly. Now our theoretical physicists are presently in this dimension, beginning to realize there are other dimensions. Some of our best are saying that, but they're speculating ten some more, and you're saying as many as fifty. Fifty
 
 [00:15:04] Caller 2 (Robert):  
-That we've explored. There are a lot more. We and we didn't find. Basically, we found part of the tech technology in Europa, which is has an intelligent race. I don't know if it has it here. We haven't really got to the point where we could.
+That we've explored. There are a lot more. We and we didn't find. Basically, we found part of the tech technology in Europa, which is has an intelligent race. I don't know if it has it here. We haven't really got to the point where we could explore-
 
 [00:15:22] Art Bell:  
-We're very curious about Europa in this dimension, thinking it might have some form of life, but probably fairly primitive.
+We're very curious about Europa in this dimension, thinking-
+
+[00:15:26] Caller 2 (Robert):  
+I know.
+
+[00:15:26] Art Bell:  
+It might have some form of life, but probably fairly primitive.
 
 [00:15:31] Caller 2 (Robert):  
 Well, this is. I don't know quite how to explain it. This dimension, this dimension's probably it's fairly dangerous to go to.
