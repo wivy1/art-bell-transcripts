@@ -1552,11 +1552,41 @@ Well, the black projects community has had a lot of R&D over the years that we s
 [02:09:27] Eugene Mallove:  
 Right, we don't really know about. Pretty confident they're brain dead. Okay, we have proof they're brain dead. In fact, okay, because we found one of these characters running around, and we proved he was brain dead. Okay, so the basic bottom line is this: private entrepreneurs need to feel, see, and smell the free energy, and it's not going to come just by technical papers and conferences. Thank you. Those are fine and wonderful. Thank you. It's going to come by demonstration devices and then prototypes, and then the rest will be history. Look at the personal computer revolution. That is the prototype.
 
-[02:10:08] Richard C. Hoagland:  
-Oh, you sound like me now. You're absolutely right. That is the prototype of the conversation two hours ago, which is why don't we have the prototypes, Gene? And my answer? We're nearing it. My answer is you're not. You're going to have a conspiracy to keep us from ever having the prototype, unless there's a political breakthrough.
+[02:10:08] Art Bell:  
+Oh, you sound like me now.
 
-[02:10:28] Art Bell:  
-And I bolstered that by I mean, here we are with an honest to God crisis in power, and no matter how you believe the crisis is generated, I don't care. There's a crisis; lights are going out, and we can't even get our leadership to mention other methods of power, existing ones.
+[02:10:09] Eugene Mallove:  
+That is the-
+
+[02:10:09] Art Bell:  
+I mean, you're absolutely right.
+
+[02:10:11] Eugene Mallove:  
+That is the prototype.
+
+[02:10:11] Richard C. Hoagland:  
+We're back to the conversation two hours ago,
+
+[02:10:14] Art Bell:  
+Yep.
+
+[02:10:14] Richard C. Hoagland:  
+Which is why don't we have the prototypes, Gene? And my answer-
+
+[02:10:18] Eugene Mallove:  
+We're nearing it.
+
+[02:10:19] Richard C. Hoagland:  
+My answer is you're not. You're going to have a conspiracy to keep us from ever having the prototypes,
+
+[02:10:25] Art Bell:  
+All right.
+
+[02:10:25] Richard C. Hoagland:  
+Unless there's a political breakthrough.
+
+[02:10:27] Art Bell:  
+And I bolster that by saying, I mean, here we are with an honest to God crisis in power, and no matter how you believe the crisis is generated, I don't care. There's a crisis; lights are going out, and we can't even get our leadership to mention other methods of power, existing ones.
 
 [02:10:45] Eugene Mallove:  
 So I am. Let us talk a little bit about this political issue, okay? We have had we in the cold fusion field are I would have to say experts on what can happen over a 12-year period of time when numerous scientists, some of whom work in the government, and are working on positive cold fusion devices and so forth, and positive proof of this. What can happen when they attempt to just get heard, shall we say, by the head of the Department of Energy, by the president's advisors and so forth. Now, in we are now in the fourth administration, during which cold fusion has been an issue. This is just cold fusion. Forget the other issue. Right. The first administration, the it was not the president's fault at all. It was the con job of the academic scientist Glenn Seaborg, may he rest in peace, went into President Bush's office on April 14th. This is record. He wrote it down. Okay, he boasted about it. He went in before any experiments had been done in cold fusion by anybody to verify or reject it, and told President Bush, you know, it's not fusion. Okay, and they said, well, let's have an investigation anyway because it obviously a big flap in the press, and they did the investigation, and the kangaroo court occurred, and then there was the Department of Energy report. And to get that report turned around and to be re-investigated based on new data has been impossible. The Clinton administration, including Gore and Clinton, both passed the buck. I received a call from the White House in February 2000, thanks to Sir Arthur C. Clarke. They asked me to write an 8,500-word memorandum to the president, which I did. It's posted on our website. And the president did not respond. I did receive on January 24, 2001, a thank you note, which he had written. He was president in the last few days of office, January 18th, thanking me for the memorandum. Nothing whatsoever was done. Well, that's. I have resubmitted it. The same thing with a cover letter to President Bush. It went out on March 20th to Ari Fleischer and to because of the Communications Office and President Bush. We tell them the memorandum. We shall see what will happen. I ask for only one single thing: one, no money, just one thing.

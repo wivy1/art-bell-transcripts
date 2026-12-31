@@ -352,11 +352,14 @@ If you wanted to fire it into the ocean, Ed, you could fire roughly south and ea
 [00:23:25] Ed Dames:  
 That's right, but I mean, my point is that you have to test it, and that's a much safer direction for North Korea to test their missiles than the other two directions, north and west. Number one. Number two is, I worked. I had an office in NSA as well as all the other intelligence agencies. Anybody that talked to Richard from NSA would already tonight be behind bars. They would have lost their job and be facing a much longer jail time than these this evening.
 
+[00:23:55] Art Bell:  
+Richard?
+
 [00:23:55] Richard C. Hoagland:  
-I didn't say they were current. I said they were former.
+I didn't say they were current. I said they were former, okay?
 
 [00:23:57] Ed Dames:  
-Okay. Well, then they didn't. If they were former, they have no access to current intelligence.
+Well, then they didn't. If they were former, they have no access to current intelligence.
 
 [00:24:02] Richard C. Hoagland:  
 You don't know my sources unless you're going to sit down.

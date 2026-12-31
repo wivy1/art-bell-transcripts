@@ -605,10 +605,10 @@ Anchorage. All right.
 We did a seminar up there with Nick Begich, and it was a really great show.
 
 [00:43:18] Art Bell:  
-Excellent. I love Alaska. I used to live there. I love. There's once you've been to Alaska, it's very. There's no other
+Excellent. I love Alaska. I used to live there. I love- there's- once you've been to Alaska, it's very interesting-
 
 [00:43:24] Robert Ghost Wolf:  
-Place like it anywhere.
+There's no other place like it anywhere.
 
 [00:43:25] Art Bell:  
 No, there really isn't. And people just think, ah, wilderness. You know, I've seen it in Oregon or California. No, not like Alaska. Anyway, listen. So your background, you're Métis, means your background is what? Mixed blood. What's the blood?
@@ -1349,10 +1349,10 @@ In the '80s,
 Toward the latter part of the '80s, it was already beginning.
 
 [01:40:40] Art Bell:  
-Good Lord! So we've gone from the first through the now into the beginning of the fifth.
+Good Lord! So we've gone from the first through the- now into the beginning of the fifth.
 
 [01:40:46] Robert Ghost Wolf:  
-What's happening now is that the fourth and the fifth are sort of overlaying, because you've got the collapse of the atmosphere. This is causing all this harmful radiation to come in, and then you get into science. What is the harmful rays causing? How is it causing cells to mutate? How is it causing animal life to mutate? Why are the rivers lifeless? Why do I go to the woods now and 10 years ago I would find 37 herbs. I go now if I find two growing, I'm lucky. Why is this occurring? Why are life forms disappearing from this earth? Why are there again new life forms appearing on the Earth? Now, whether chupacabra is real or whether chupacabra is a story, we can go back and forth on that.
+Mm-hmm. What's happening now is that the fourth and the fifth are sort of overlaying, because you've got the collapse of the atmosphere. This is causing all this harmful radiation to come in, and then you get into science. What is the harmful rays causing? How is it causing cells to mutate? How is it causing animal life to mutate? Why are the rivers lifeless? Why do I go to the woods now and 10 years ago I would find 37 herbs. I go now if I find two growing, I'm lucky. Why is this occurring? Why are life forms disappearing from this earth? Why are there again new life forms appearing on the Earth? Now, whether chupacabra is real or whether chupacabra is a story, we can go back and forth on that.
 
 [01:41:29] Art Bell:  
 Sure.
@@ -1424,10 +1424,10 @@ Well, or we have to look at the past to know the future. If you look at the past
 Maybe a few.
 
 [01:52:21] Art Bell:  
-Maybe a few. That's right. Maybe
+Maybe a few. That's right. Maybe-
 
 [01:52:24] Robert Ghost Wolf:  
-They didn't all come from here.
+Maybe they didn't all come from here.
 
 [01:52:25] Art Bell:  
 Maybe there's ruins under ruins.
@@ -2402,7 +2402,7 @@ Hello. I have a question for each of you, if I may.
 You may.
 
 [03:00:59] Caller 17:  
-First, Mister Bell, what does it take to get a refund from Cytech? I haven't heard from them after I sent my module back about two months ago.
+First, Mister Bell, what does it take to get a refund from PSI TECH? I haven't heard from them after I sent my module back about two months ago.
 
 [03:01:09] Art Bell:  
 Well, first of all, as far as I know, I have no idea what the refund policy is. I don't recall that there was any guaranteed refund, so I can't answer your question. There certainly was never one advertised.

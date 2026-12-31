@@ -68,7 +68,7 @@ Yeah, they knew before I got in there because one of the people had called the h
 Sure.
 
 [00:05:10] Gordon-Michael Scallion:  
-So in the hospital I went. But Lolly had passed. I was in a room by myself. There was a secondary bed in there, but no one was in the bed. And finally, one of the nurses came in and she said, "Look at we're going to set a series of tests for you in the morning. In the meantime, we're going to do some things for you, make you more comfortable." And so, one of the nurses came in and hooked a couple of IVs to my each arm.
+So in the hospital I went. Several hours had passed. I was in a room by myself. There was a secondary bed in there, but no one was in the bed. And finally, one of the nurses came in and she said, "Look at we're going to set a series of tests for you in the morning. In the meantime, we're going to do some things for you, make you more comfortable." And so, one of the nurses came in and hooked a couple of IVs to my each arm.
 
 [00:05:45] Art Bell:  
 Right.
@@ -155,9 +155,9 @@ Presumption that something earlier in life caused this.
 So I left, did not schedule any further appointments, and literally went home to my boat and just sat there and didn't do anything for a couple of days. And so a friend of mine who I went sailing with, you know, came over and I confided in him what had happened. And since he was a dream therapist, and had a he also had an MD degree, but he most of his work in dream analysis. He said, "Well, let's start a dream journal for you. Start watching, seeing what's happening." And up to this point, I couldn't ever tell you any dream I had in my life. I told him that I said, "I don't think I dream. I can't remember anything." He says, "We'll start this journal and we'll see." And he says, "And tell me about your experience." And he says, "If you take me sailing, that'll be the trade." So off we go sailing, and I told him the story, and he wrote it all down. And I said, "Okay, you know." He says, "Well, let's go sailing next week." He says, "It'll be like therapy for both of us." And the next week, he comes down the boat and he's got the morning paper. And he hands me the paper, and he said, "You see the morning's paper?" And I said, "I said no. I said that I really can't deal with news or anything right now. I'm afraid if I look at the paper, the same thing is going to happen to me as when I looked at Johnny Carson." And I said, "I. I just stopped watching TV. I stopped doing everything. I just was kind of hiding." He says, "Well, you really need to look at this." I looked at it, and it was a very specific event that had happened in the world, dealing with a plane crash. And I said, "Well, I said I don't understand." He says, "Well, that was on your list of things."
 
 [00:14:05] Art Bell:  
-The list of things that you made in the hospital, or that you
+The list of things that you made in the hospital, or that you record-
 
-[00:14:12] Gordon-Michael Scallion:  
+[00:14:11] Gordon-Michael Scallion:  
 A list of things that the woman had told me. She said. She said there will be a series of events in the next 30 days that will happen that I will tell you about, and the purpose of these things is so that you understand of what is going on in your life and what your real purpose is. Now, all of this was metaphysical to me, and I had absolutely no understanding of what she was saying, why she was saying it. But these events-that was one event, and then every event on that sheet literally happened. And every
 
 [00:14:49] Art Bell:  

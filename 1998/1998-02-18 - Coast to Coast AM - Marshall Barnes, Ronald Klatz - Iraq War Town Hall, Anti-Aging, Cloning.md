@@ -374,10 +374,28 @@ Absolutely.
 And that the American people on this issue, with the exception of "if we're going to do it, let's really do it," are utterly divided.
 
 [00:36:32] Marshall Barnes:  
-I'll tell you one other thing that added to this whole feeling is the ABC special on what the CIA was doing to try to get rid of Saddam, and when it showed that they didn't support the democratic opposition against Saddam, and instead we're trying to do a military coup to get rid of Saddam, and it failed, and they let the Democratic opposition over there get wiped out by the Iraqi army. That was like, you know, I mean, again, see, it's like most people just want to get rid of Saddam, and they don't, so they don't have to do all this other stuff.
+I'll tell you one other thing that added to this whole feeling is the ABC special on what the CIA was doing to try to get rid of Saddam, and when it showed that they didn't support the democratic opposition against Saddam, and instead we're trying to do a military coup to get rid of Saddam, and it failed, and they let the Democratic opposition over there get wiped out by the Iraqi army.
+
+[00:36:55] Art Bell:  
+Yep.
+
+[00:36:56] Marshall Barnes:  
+That was like, you know, I mean, again, see, it's like most people just want to get rid of Saddam, and they don't, so they don't have to do all this other stuff.
 
 [00:37:02] Art Bell:  
-I know, Marshall. We're out. Listen, we're out of time. We're out of time. So thank you for the inside view, my friend.
+I know, Marshall. We're out. Listen, we're out of time.
+
+[00:37:04] Marshall Barnes:  
+Okay, sure.
+
+[00:37:05] Art Bell:  
+We're out of time. So-
+
+[00:37:06] Marshall Barnes:  
+Okay.
+
+[00:37:06] Art Bell:  
+Thank you for the inside view, my friend.
 
 [00:37:08] Marshall Barnes:  
 No problem.

@@ -215,16 +215,16 @@ Oh my God!
 We had 832 players post $10,000 apiece to play in the tournament. That $8,320,000, man, that's got some whiskers on it.
 
 [00:15:59] Art Bell:  
-Oh yeah, it sure does. You know my.
+Oh yeah, it sure does. You know, my-
 
 [00:16:01] Amarillo Slim:  
-Anyway, let me finish.
+Anyway, let me tell you-
 
-[00:16:03] Art Bell:  
+[00:16:02] Art Bell:  
 Go and finish up. Yeah. Yeah.
 
-[00:16:04] Amarillo Slim:  
-Quail.
+[00:16:02] Amarillo Slim:  
+This is a good story about this quail.
 
 [00:16:05] Art Bell:  
 Yeah.

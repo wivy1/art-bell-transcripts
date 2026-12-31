@@ -184,7 +184,37 @@ Okay, first of all, there's let's start with the youth organizations. Their Maso
 Where this is where they train the youth to receive the sacred secrets, right?
 
 [00:28:53] Caller 2:  
-I don't know. I wouldn't say train, as it makes it sound like Hitler Youth, it isn't. Oh no, anything like that. No, but yeah, there's Rainbow for Girls, Job's Daughters, and then DeMolay. And first off, I'd like to say probably the most famous Mason was George Washington. George Washington. George Washington was a Mason. As for DeMolay, which is before you become a Mason, DeMolay is up to the age, I think, of 21, and then at the age of 21, you can become a mason.
+I don't know. I wouldn't say train, as it makes it sound like Hitler Youth. It isn't any-
+
+[00:28:59] Art Bell:  
+Oh, no.
+
+[00:29:00] Caller 2:  
+Anything like that.
+
+[00:29:00] Art Bell:  
+No, no. No, of course not.
+
+[00:29:03] Caller 2:  
+But yeah, there's Rainbow for Girls, Job's Daughters, and then DeMolay.
+
+[00:29:07] Art Bell:  
+DeMolay.
+
+[00:29:07] Caller 2:  
+And first off, I'd like to say probably the most famous Mason was George Washington.
+
+[00:29:12] Art Bell:  
+George Washington.
+
+[00:29:13] Caller 2:  
+George Washington was a Mason.
+
+[00:29:15] Art Bell:  
+Mm-hmm.
+
+[00:29:15] Caller 2:  
+As for DeMolay, which is before you become a Mason, DeMolay is up to the age, I think, of 21, and then at the age of 21, you can become a mason.
 
 [00:29:25] Art Bell:  
 But what about Mozart and Franklin Roosevelt? These are not trivial masons.
@@ -3728,7 +3758,7 @@ Oh.
 And he's even planning on maybe shooting a video in Roswell, or Pahrump.
 
 [02:29:55] Art Bell:  
-Or Pahrump. All right. Thank you.
+Or Pahrump. Oh, God. All right. Thank you.
 
 [02:29:59] Caller 23:  
 Okay. Thank.

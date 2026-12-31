@@ -1661,16 +1661,16 @@ Yes.
 In the past, I can only reference to the present time in Vietnam when friends of mine, comrades of mine, died, thinking and believing they were fighting for the right reason. Only for us in the living to find out later, some 20 years later, that there was much political intrigue. If you know what I'm saying.
 
 [02:05:35] Art Bell:  
-There's always political intrigue in wars, sir. And for you to suggest that 20 years later their lives were given in vain makes me angry. Oh no,
+There's always political intrigue in wars, sir. And for you to suggest that 20 years later their lives were given in vain makes me angry. So be careful.
 
 [02:05:45] Caller 25:  
-No, no, not at all. No, no. Twenty
+Oh, no, no, no, not at all. No, no. I don't-
 
 [02:05:48] Art Bell:  
-Years has not changed a damn thing. And those people who gave their lives gave them valiantly and gave them with cause. And right,
+Twenty years has not changed a damn thing. And those people who gave their lives gave them valiantly and gave them with cause. And as-
 
 [02:05:58] Caller 25:  
-Right, Art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for.
+Right, right, Art, right, correct, Art. And what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for.
 
 [02:06:19] Art Bell:  
 Yes.
@@ -1937,13 +1937,13 @@ I have a few things I can go all over with this. The transuniversal idea, you kn
 It's real easy for me to see that this planet could have just easily been an exile prison, so to speak. left here, and this whole idea of these forms of religion is kind of like a light kissing way to get out of prison, appease the warden, and maybe we'll go back. And after the last 5,000 documented years, it's been diluted and corrupted so bad that we have a bunch of people running around, you know, insanely with this idea. And what I'd like to know is if it has that crossed your concept of what's been, what's gone on, what's going on.
 
 [02:20:16] Robert Morning Sky:  
-Regards to this being like a penal colony,
+In regards to this being like a penal colony?
 
 [02:20:18] Caller 31:  
-Well, originally it's being a penal colony, and the whole concept of the it's a very intriguing
+Well, originally as being a penal colony, and the whole concept of the-
 
 [02:20:24] Robert Morning Sky:  
-Thought. Our research, and and again, I have to stress that a lot of where my material came from were from the ancient myths and legends of primitive, you know, across the globe. I don't want to say just Native Americans, and then it was a process of going through and taking linguistic analysis, comparing them, finding the patterns, and seeing you know what common threads there were, and what we have uncovered seems to be more in line with, for example, what Mr. Sitchin has suggested that there wasn't a deliberate colonization effort here, and that man is essentially a slave, a beast created to serve the gods. However, because of our unique situation, we have found that there were ancient civilizations that that predated even the existence of Earth. That there was there there were civilizations on Mars and Venus, including the moons of Jupiter and Saturn. There was an additional planet that obviously doesn't exist any longer now, where the asteroid belt was. And so, the idea that you present is plausible. It perhaps is a slightly different way of saying that we are servants to the gods. Perhaps I don't know about prisoners to a warden. Actually, it kind of works in my mind, but not the whole story is quite that. Not quite that.
+It's a very intriguing thought. Our research, and and again, I have to stress that a lot of where my material came from were from the ancient myths and legends of primitive, you know, across the globe. I don't want to say just Native Americans, and then it was a process of going through and taking linguistic analysis, comparing them, finding the patterns, and seeing you know what common threads there were, and what we have uncovered seems to be more in line with, for example, what Mr. Sitchin has suggested that there wasn't a deliberate colonization effort here, and that man is essentially a slave, a beast created to serve the gods. However, because of our unique situation, we have found that there were ancient civilizations that that predated even the existence of Earth. That there was there there were civilizations on Mars and Venus, including the moons of Jupiter and Saturn. There was an additional planet that obviously doesn't exist any longer now, where the asteroid belt was. And so, the idea that you present is plausible. It perhaps is a slightly different way of saying that we are servants to the gods. Perhaps I don't know about prisoners to a warden. Actually, it kind of works in my mind, but not the whole story is quite that. Not quite that.
 
 [02:21:48] Art Bell:  
 All right, west of the Rockies, you're on the air with Robert Morning Sky. Hello. Oh,

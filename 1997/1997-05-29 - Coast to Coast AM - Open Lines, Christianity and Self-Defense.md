@@ -1969,10 +1969,10 @@ Yes. Hi, Art. Dan here in Virginia.
 Hi.
 
 [01:52:14] Caller 25 (Dan):  
-That was a great program last night, especially on the amalgams.
+That was a great program last night, especially on the amalgams. There's-
 
 [01:52:18] Art Bell:  
-Don't get me started. I've got root canals and amalgam, and do you know how much money it cost me to get myself in this condition?
+Oh, don't get me started. I've got root canals and amalgam, and do you know how much money it cost me to get myself in this condition?
 
 [01:52:27] Caller 25 (Dan):  
 Oh, probably 10,000.
@@ -2377,7 +2377,7 @@ People changes.
 Yes.
 
 [02:08:28] Caller 28 (Kenny):  
-Well, don't people run the government?
+Well, don't people run the government? Remember-
 
 [02:08:32] Art Bell:  
 That's an open question. They go and they vote and they send people to Washington.

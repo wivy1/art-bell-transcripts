@@ -104,7 +104,13 @@ On this subject, Carter said, "I want you to hand over the files on UFOs and ext
 You go to Congress.
 
 [00:16:47] Steven M. Greer:  
-"Go to the Congress to get it." Now, this is a man giving his testimony. Now, the woman who reported this was in the loop was then asked by the Carter White House to look into this. And of course, this is something very worrisome because you're talking about a president of the United States denied access by a sitting CIA director from the previous administration.
+"Go to the Congress to get it." Now, this is a man giving his testimony. Now, the woman who reported this was in the loop was then asked by the Carter White House to look into this. And of course, this is something very worrisome because you're talking about a president of the United States
+
+[00:17:07] Art Bell:  
+Yes.
+
+[00:17:08] Steven M. Greer:  
+Denied access by a sitting CIA director from the previous administration.
 
 [00:17:11] Art Bell:  
 No matter what party or political view he would be, he'd be the president of the United States.

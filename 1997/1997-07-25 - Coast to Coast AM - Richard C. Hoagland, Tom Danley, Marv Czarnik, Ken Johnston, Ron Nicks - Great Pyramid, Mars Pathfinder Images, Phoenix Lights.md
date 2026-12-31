@@ -391,8 +391,14 @@ Now this was in November, right?
 [00:33:43] Tom Danley:  
 Right.
 
-[00:33:43] Richard C. Hoagland:  
-And, Art, I predicted that there were certain times when one would try to go into the Soquelites chamber.
+[00:33:44] Richard C. Hoagland:  
+And remember, Art, I predicted that there were certain times when one would try to go into
+
+[00:33:50] Art Bell:  
+Yes.
+
+[00:33:50] Richard C. Hoagland:  
+the so-called Isis chamber?
 
 [00:33:51] Art Bell:  
 Yes.
@@ -563,7 +569,7 @@ Anyway, we do have his number, so when we switch off, all right. From Tom, I wil
 Right.
 
 [00:44:44] Richard C. Hoagland:  
-Anyway, Tom, why don't you finish with this segue in terms of the bags? Because when you went and got the inspector, and he evidenced really interesting surprise: a guy who works for Hawes. This raises a really interesting speculation as to what might be going on. So why don't you wrap that part of it up?
+Anyway, Tom, why don't you finish with this segue in terms of the bags? Because when you went and got the inspector, and he evidenced really interesting surprise: a guy who works for Hawass. This raises a really interesting speculation as to what might be going on. So why don't you wrap that part of it up?
 
 [00:45:06] Tom Danley:  
 Okay. Well, I did, like I said before, it did take some explanation before he appeared to really believe what I was saying about the digging and stuff, and I couldn't really tell from his reaction why he was reluctant to tell his boss. You know, it could be that since he was in charge of security there, that maybe this is doesn't look good for him or his boss or exactly what I'm not sure. But so far as I know, he certainly was going to tell his boss and take him up there.
@@ -1838,7 +1844,7 @@ All right, let me give a breaking news update here. The Art Bell audience has co
 Oh my.
 
 [02:08:57] Richard C. Hoagland:  
-Copy this down. You see, as you know from Scotty Rollins,
+Copy this down. Now, you see, as you know from Scotty Rowland-
 
 [02:09:01] Art Bell:  
 Richard, stop. We better do this fast because it's going on the air, and if it's not supposed to be there, they'll take it down.

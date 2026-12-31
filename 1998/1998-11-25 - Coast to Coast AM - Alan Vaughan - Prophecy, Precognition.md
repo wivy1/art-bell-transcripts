@@ -2038,7 +2038,13 @@ And it has to do with the stock market. I am. I don't like to call myself a prop
 Sure.
 
 [02:36:27] Caller 9 (John):  
-Because I think the stock market is going to make its high Friday, this Friday, November 27th, and this high is going to last for a long time. I also wanted to get the doctor's feedback on financials, on astrology in general, and what you think?
+Because I think the stock market is going to make its high Friday, this Friday, November 27th, and this high is going to last for a long time. I also wanted to get the doctor's feedback on financials-
+
+[02:36:42] Alan Vaughan:  
+Well, that's wha- I-
+
+[02:36:43] Caller 9 (John):  
+On astrology in general, and what you think?
 
 [02:36:45] Alan Vaughan:  
 Yeah, but why are you contradicting me? I say it's going to be over 9,100 at the end of the year, and it's about 9,300 now.

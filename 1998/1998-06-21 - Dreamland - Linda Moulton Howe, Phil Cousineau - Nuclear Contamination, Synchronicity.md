@@ -590,7 +590,7 @@ Very, very curious.
 Yeah.
 
 [01:04:16] Phil Cousineau:  
-Yes. Anyway, the conclusion of the book is one that I'm still very fond of. This is my book UFOs: A Manual for the Millennium. It's still available through HarperCollins, in which I suggest this. Very playfully I say I remember seeing my first flying saucer. I was eight years old and I was at the drive-in in my hometown. Well, that's to say I was there to watch a triple feature of science fiction films, and I remember that first moment. I will remember till the day I died watching The War of the Worlds and The Angry Red Planet. Maybe you.
+Yes. Anyway, the conclusion of the book is one that I'm still very fond of. This is my book UFOs: A Manual for the Millennium. It's still available through HarperCollins, in which I suggest this. Very playfully I say I remember seeing my first flying saucer. I was eight years old and I was at the drive-in in my hometown. Well, that's to say I was there to watch a triple feature of science fiction films, and I remember that first moment. I will remember till the day I died watching The War of the Worlds and The Angry Red Planet. Maybe you remem-
 
 [01:04:51] Art Bell:  
 Oh yes, oh of course.

@@ -1255,7 +1255,19 @@ He said, "In all of the data you have collected that we see on your website, is 
 Right.
 
 [01:43:09] Peter Davenport:  
-This was one incident in which I was almost stunned to silence for I estimate three to five seconds, saying to myself, "Good mother of all creation, if you people do not know the answer to that question you've just posed to me,
+This was one incident in which I was almost stunned to silence for I estimate three to five seconds, saying to myself, "Good mother of all creation, if you people-
+
+[01:43:23] Art Bell:  
+Don't know.
+
+[01:43:24] Peter Davenport:  
+Do not know the answer to that question you've just-
+
+[01:43:26] Art Bell:  
+That's right.
+
+[01:43:27] Peter Davenport:  
+Posed to me,
 
 [01:43:27] Art Bell:  
 That's right.
@@ -1303,7 +1315,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is Peter Davenport is here and we're talking about UFOs. However, perhaps I don't know from a slightly different perspective, maybe a more jaundiced one. I think a lot of you out there are frustrated with the whole subject, the way both Peter and myself are, and I mean very seriously frustrated. It's a profound, important subject. I mean, if we're being visited, if our skies are full of things from elsewhere, or very secret things that we don't know about that our government has, either way, it's a pretty big story. I'd say, wouldn't you? Our government. I don't know how to crack that shell. I don't know how to get in there. I don't know how to get the information. Even if I decided to devote my life from this moment forward, you know, whatever it took to try and go get it, I don't know how to do that, Peter.
 
 [01:49:51] Peter Davenport:  
-Yeah. I don't either. Except to say, Art, that there's no substitute to just simply rolling up your sleeves, becoming a candidate. And what we have to do is sweep out the old entrenched guard that have led us to this catastrophe that, in my opinion, our country faces a $25 trillion debt or unfunded liability. People always talk about the $6.5 trillion accumulated debt on the budget. What they often don't recognize is that people are now talking about the unfunded liability of Social Security. That is how much they expect they will have to pay out in the future versus how much they expect to take in. The difference is the unfunded liability. It's like looking at your children's college education six or eight years in the future.
+Yeah. I don't either. Except to say, Art, that there's no substitute to just simply rolling up your sleeves, becoming a candidate. And what we have to do is sweep out the old entrenched guard that have led us to this catastrophe that, in my opinion, our country faces a $25 trillion debt or unfunded liability.
+
+[01:50:19] Art Bell:  
+Mm-hmm.
+
+[01:50:20] Peter Davenport:  
+People always talk about the $6.5 trillion accumulated debt on the budget. What they often don't recognize is that people are now talking about the unfunded liability of Social Security. That is how much they expect they will have to pay out in the future versus how much they expect to take in. The difference is the unfunded liability. It's like looking at your children's college education six or eight years in the future.
 
 [01:50:49] Art Bell:  
 Yes, I notice our president is about to make an announcement, I believe, probably in the State of the Union, maybe later, that people should be given the opportunity to opt out of the standard Social Security fund and put their money into other things, you know, like securities and stuff like that. And I wondered at the time why he would say something like that. I wonder what he knows that we don't.
@@ -1960,10 +1978,22 @@ She's always sat in the front row there and has given hard questions to every pr
 That's right.
 
 [02:40:56] Caller 7 (Roland):  
-On PBS the other night on the NOW show with David Brancaccio, he interviewed her, and when the current president at the first press meeting, she asked him a hardball question about separation of church and state regarding you know they're going to use a church to put out some of the charity money, and as a result, she no longer sits in the front row as the common courtesy. She's now in the back row. So this is how.
+On PBS the other night on the NOW show with David Brancaccio, he interviewed her, and when the current president at the first press meeting, she asked him a hardball question about separation of church and state regarding you know they're going to use a church to put out some of the charity money, and as a result, she no longer sits in the front row as the common courtesy.
+
+[02:41:23] Art Bell:  
+Yeah.
+
+[02:41:23] Caller 7 (Roland):  
+She's now on the back row. So-
+
+[02:41:24] Art Bell:  
+Yeah.
+
+[02:41:25] Caller 7 (Roland):  
+This is how, you know-
 
 [02:41:25] Art Bell:  
-Not only that, but she generally earned the chuckles of her colleagues, the derisive chuckles when she would ask a question. East of the Rockies, you're on the air with Peter Davenport. Hi.
+Yeah, isn't that a shame? Not only that, but she generally earned the chuckles of her colleagues, the derisive chuckles when she would ask a question. East of the Rockies, you're on the air with Peter Davenport. Hi.
 
 [02:41:38] Caller 8:  
 Hi, Art. Hi, Peter.

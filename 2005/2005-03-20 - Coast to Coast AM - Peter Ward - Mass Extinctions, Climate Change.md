@@ -1940,7 +1940,7 @@ I was lucky enough actually to meet Edward Teller, who is the father of the hydr
 And they came up to the conclusion that there was less risk of asteroid impact than there was. I think, oh, they had to prorate it over hundreds of years, and so it came out to you had less risk of dying from an asteroid impact than from being hit by lightning. But the fact that all the deaths happened in one year, and they looked at it over sort of 1,000-year timescales, didn't make me feel any happier about this.
 
 [02:09:34] Art Bell:  
-Well, did they conclude that a nuclear device could explode it on the surface, or what? Board in as they did in the movie, or how would it be done?
+Well, did they conclude that a nuclear device could explode it on the surface, or what? Bored in as they did in the movie, or how would it be done?
 
 [02:09:44] Peter Ward:  
 Yeah, you...

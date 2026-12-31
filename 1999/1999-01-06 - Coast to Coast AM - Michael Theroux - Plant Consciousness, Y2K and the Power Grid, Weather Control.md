@@ -2452,7 +2452,13 @@ Okay.
 You have many, many different groups within the Air Force you're looking at, and I, you have to think that that, and if you've been in the military,
 
 [03:01:00] Art Bell:  
-Air Force actually, so be careful.
+Air Force.
+
+[03:01:01] Michael Theroux:  
+Yeah.
+
+[03:01:01] Art Bell:  
+Actually, so be careful here.
 
 [03:01:02] Michael Theroux:  
 Yeah, and I've been in the military, and I know how things work in the military, and there is there's a lot of disorganization in the military.

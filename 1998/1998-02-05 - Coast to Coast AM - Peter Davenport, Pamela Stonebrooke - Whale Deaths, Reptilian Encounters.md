@@ -461,7 +461,13 @@ Well, now let us at least be fair. You've got to admit that your story, you know
 It is, but you know, the thing is, Art, and since I had this experience and went public with it, I can't tell you how many letters and emails I've received from people having the same experience. Well, you know, the night that I was on,
 
 [00:53:11] Art Bell:  
-I do. I mean, I that call after call of people. I mean,
+I do. I-
+
+[00:53:13] Pamela Stonebrooke:  
+I mean, I- That's one of the reasons-
+
+[00:53:14] Art Bell:  
+We had call after call after call of people. I mean,
 
 [00:53:17] Pamela Stonebrooke:  
 You wouldn't have believed the mail that I got, and plus the fact that when I started researching, I realized there are a lot of other abductees who quietly mentioned this in a part of their book. Or you have to understand that sex is so repressed in our society, so you put sex in any context, it's taboo. Minus the fact that it's with an interdimensional being
@@ -1088,7 +1094,13 @@ Well, I'll tell you one thing: the women that I've met are so incredibly evolved
 Yeah,
 
 [01:24:31] Pamela Stonebrooke:  
-I mean it's an accepted fact. But as a man though, very well respected. But the point is, you introduce a new species.
+I mean it's an accepted fact.
+
+[01:24:33] Art Bell:  
+But as a man, though-
+
+[01:24:34] Pamela Stonebrooke:  
+Very well respected. But the point is, you introduce a new species.
 
 [01:24:38] Art Bell:  
 That's right.

@@ -937,10 +937,16 @@ As far as eyewitnesses, you know, we have eyewitnesses that, without a doubt, th
 So you think you've got the right guy? The question is, would that represent a sort of a deal between the devils? Is that what you're suspecting?
 
 [01:05:42] Mike:  
-I'm not. We're not even at that point in the investigation. Are for the simple matter that -
+I'm not. We're not even at that point in the investigation, Art, for the simple matter that-
 
 [01:05:46] Art Bell:  
-All right, Mike, hold that thought. We'll get right back to it after the bottom of the hour break.
+All right, Mike, hold that thought.
+
+[01:05:48] Mike:  
+Sure.
+
+[01:05:48] Art Bell:  
+We'll get right back to it after the bottom of the hour break.
 
 [01:07:07] Art Bell:  
 Good morning. My guest is a man named Mike. Not his real name. He's a private investigator subcontractor of Channel Four Television KFOR, working with Jayna Davis on the story since the bombing. They think they've got John Doe No. 2 nailed. We'll talk to Mike again in a moment.
@@ -1268,10 +1274,22 @@ I know, I know, but Channel Four is saying so, and you're here this morning sayi
 Well, here's- let me, let me- let's put it this way, Art. If I assume you know we have him under surveillance. I assume if this guy packs up and wants to drive out and leave, I can assure you that if my investigators or myself sees that, there's going to be plenty of phone calls made to people to try to put a quick hiatus on it if it happens.
 
 [01:26:45] Art Bell:  
-And in fact, of course, if he's under surveillance by the FBI, obviously if he tried to flee, they too be on him like, like, like-
+And in fact, of course, if he's under surveillance by the FBI, obviously if he tried to flee, they'd too be on him-
 
 [01:26:52] Mike:  
-Sure, and if he's not guilty, why flee? And you know who knows? You know who who really knows on that? Can't get in his head. I wish I could.
+Sure.
+
+[01:26:52] Art Bell:  
+Like, like-
+
+[01:26:53] Mike:  
+Sure.
+
+[01:26:53] Art Bell:  
+Yeah.
+
+[01:26:53] Mike:  
+And if he's not guilty, why flee? And you know who knows? You know who who really knows on that? Can't get in his head. I wish I could.
 
 [01:27:00] Art Bell:  
 Do you think that the FBI's, in fact, telling you to go ahead and broadcast? I mean, Channel Four to go ahead and broadcast might have been, from their point of view, a good idea because John Doe No. 2 suspect, if he did see the broadcast, would probably pack his bags and begin heading for parts unknown.
@@ -2232,7 +2250,7 @@ I'm not convinced yet. As far as this quote, Arab accent, I do not believe that 
 Okay, then you again. You weren't listening closely because I said that that was in the original fax. But according to Mike, the private investigator we had on, it was a foreign language or foreign sounding, but not necessarily specifically identified as Arabic.
 
 [02:29:41] Caller 23 (Gary):  
-Okay. Well, as you well know, and Israeli or Palestinian accent is is for the average person is not distinguishable to an Arab or Libyan accent.
+Okay. Well, as you well know, an Israeli or Palestinian accent is is for the average person is not distinguishable to an Arab or Libyan accent.
 
 [02:29:53] Art Bell:  
 Okay, and as I just tried to tell you, sir, they didn't distinguish it. That that was an error.

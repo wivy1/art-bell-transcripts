@@ -352,7 +352,7 @@ Yes, supposedly.
 Oh come on.
 
 [00:32:03] Caller 3 (James):  
-But you know what? You know what? We're pretty sure it turned out to be.
+But you know what? You know what we're pretty sure it turned out to be?
 
 [00:32:05] Art Bell:  
 What?
@@ -904,7 +904,7 @@ Yes, absolutely. And they've just recently come out with new warnings about how 
 Well, here's an interesting one, and this is just really recent science, but it's hard science. It has always been thought that our sun is extremely stable, and that it always has been, and that it is decaying at a certain rate. And billions of years in our future, which we always tell our children, our sun will someday wink out, stop producing enough light to support life here, so forth and so on, and it'll just sort of slowly peter out. Well, unfortunately, astronomers are now seeing suns just like ours, thought to be extremely stable, suddenly giving off bursts or CMEs so strong that they sterilized every single planet around them. Now these are not rogue suns. These are suns, just like ours.
 
 [01:14:42] John Hogue:  
-Fuller mainstream.
+Solar mainstream.
 
 [01:14:43] Art Bell:  
 Yeah,
@@ -1183,7 +1183,7 @@ Well, let me put you through a test. All right. Well, let's say that you, John H
 No, I wouldn't.
 
 [01:40:28] Art Bell:  
-You would,
+You wouldn't.
 
 [01:40:28] John Hogue:  
 But unfortunately, it gets even worse. There may even be situations where people have somnambulant genetic slaves, which are organ resource resources. They're in stasis, and organs are taken from them.
@@ -1384,7 +1384,7 @@ Yes, you may live another 300 years after that if you could last 30. It's defini
 Oh, I well,
 
 [01:56:04] John Hogue:  
-Bro, the world it would be a reversal of nations in Nostradamus.
+Throw the world- it would be a reversal of nations in Nostradamus's-
 
 [01:56:08] Art Bell:  
 Well, for one thing, we'd better give up sex if that happens, and we'll be at just the wrong stage to give it up with our hormones raging away, right?

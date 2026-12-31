@@ -512,7 +512,7 @@ When, you know, Doe was Bo and T was Peep and all that,
 Right. Right.
 
 [01:00:06] Richard C. Hoagland:  
-You know these people had a consistent philosophical position and some considered perspective in exactly how they were going to transcend their fellow human relationships, and it had to do with a physical. I repeat, a physical transition, a la a spacecraft. All right, and nothing in their literature, nothing in the 20 years that I've been able to find, nothing in the dialogues or reportage or personal statements and recollections of the various former members, like Dick Josselyn, who was on Larry King a couple of times,
+You know these people had a consistent philosophical position and some considered perspective in exactly how they were going to transcend their fellow human relationships, and it had to do with a physical. I repeat, a physical transition, a la a spacecraft. All right, and nothing in their literature, nothing in the 20 years that I've been able to find, nothing in the dialogues or reportage or personal statements and recollections of the various former members, like Dick Joslyn, who was on Larry King a couple of times,
 
 [01:00:54] Art Bell:  
 Right.
@@ -734,7 +734,13 @@ No, of course not.
 I do want to clear that up because it makes it sound as though the Old Navy stores are leading some giant conspiracy, and we don't know that to be the fact at all.
 
 [01:13:24] Richard C. Hoagland:  
-Of course not. What I'm saying is there is a group, an institution, which is trans transinstitutional, meaning that it has members in interesting places, both government and non-government, corporate and non-corporate, private, whatever. And in concert, these individuals are pursuing an agenda that is very fixated on extraterrestrial phenomenology, very fixated on our true ancient history, viz. Egypt.
+Of course not.
+
+[01:13:25] Art Bell:  
+Yeah.
+
+[01:13:26] Richard C. Hoagland:  
+What I'm saying is there is a group, an institution, which is transinstitutional, meaning that it has members in interesting places, both government and non-government, corporate and non-corporate, private, whatever. And in concert, these individuals are pursuing an agenda that is very fixated on extraterrestrial phenomenology, very fixated on our true ancient history, viz. Egypt.
 
 [01:13:53] Art Bell:  
 All right. All right. Then, then let me ask you this: Do you would this be fair to say that things were getting too hot, that people were beginning to get too close to possibly the truth, and somebody somewhere, I'm trying to think as you're thinking now, wanted to shut it down, and I think you're saying that they used the Heaven Gate suicides. We'll put that in quotes now as a means to shut that down. Is that what you're saying?
@@ -1070,7 +1076,13 @@ And there's someone sitting there with a keypad and a bunch of buttons and a cou
 All right. Well, I haven't seen the video, so I would ask you. You already talked about it.
 
 [01:34:23] Richard C. Hoagland:  
-I will make a copy. I will get it to you. I've FedExed to you.
+I will make a copy. I will get it to you.
+
+[01:34:25] Art Bell:  
+Good.
+
+[01:34:25] Richard C. Hoagland:  
+I will FedEx it to you.
 
 [01:34:26] Art Bell:  
 But I mean, are you suggesting here on the air that this STS-80 video unambiguously, that's a strong word, shows...

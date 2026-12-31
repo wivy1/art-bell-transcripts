@@ -77,7 +77,7 @@ Yes. Sometime tonight we'll get these up. These are truly astonishing. If you re
 Yeah,
 
 [00:16:38] Richard C. Hoagland:  
-You could basically have the Earth go back to its natural luster because you'd put all the factories, you recycle the wastes, and do all that kind of stuff. Well, obviously that would never make it here because people like green grass and trees and being outside. But on a planet like Mars, where the air cannot be breathed and where the environment is frigid and cold and inhospitable to anything but a sophisticated high technology colony, ecologies, architectural ecologies, huge enclosed condominiums on the order of several cubic miles in and a mile or so on a side, and maybe several thousand feet tall.
+You could basically have the Earth go back to its natural luster because you'd put all the factories, you recycle the wastes, and do all that kind of stuff. Well, obviously that would never make it here because people like green grass and trees and being outside. But on a planet like Mars, where the air cannot be breathed and where the environment is frigid and cold and inhospitable to anything but a sophisticated high technology colony, arcologies, architectural ecologies, huge enclosed condominiums on the order of several cubic miles in and a mile or so on a side, and maybe several thousand feet tall.
 
 [00:17:19] Art Bell:  
 Boy,
@@ -125,7 +125,7 @@ The critical thing, Art, is these are not. I repeat, they are not aligned with t
 Okay.
 
 [00:21:02] Richard C. Hoagland:  
-And Van Flandern and I have been discussing this all afternoon because this incredible rectilinear pattern, which is at an angle to the scan, is very important in decoding what's going on in this whole complex. This is looking like the high-tech megalopolis that we projected 15 years ago. The archeology concept. I mean, I'm just sitting here imagining what this thing must have been like to live in when it was new. But it's if not several hundred thousand years old, it could in fact be several million because it is incredibly eroded.
+And Van Flandern and I have been discussing this all afternoon because this incredible rectilinear pattern, which is at an angle to the scan, is very important in decoding what's going on in this whole complex. This is looking like the high-tech megalopolis that we projected 15 years ago. The arcology concept. I mean, I'm just sitting here imagining what this thing must have been like to live in when it was new. But it's if not several hundred thousand years old, it could in fact be several million because it is incredibly eroded.
 
 [00:21:42] Art Bell:  
 All right. What does Tom Van Flandern- First of all, has he seen this?
@@ -764,7 +764,7 @@ Yes, and it's these were all predictive things, and this one is you know it's a 
 You believe the aircraft still is present physically somewhere? Wasn't hauled away and buried or something?
 
 [01:15:56] Edward A. Dames:  
-Based upon some technical remote probing probes that we've done, some cursory research, we think the aircraft is relatively intact and findable.
+Based upon some technical remote viewing probes that we've done, some cursory research, we think the aircraft is relatively intact and findable.
 
 [01:16:07] Art Bell:  
 All right, we'll talk about that and more when we come back. My guest is Major Ed Dames, PSI TECH's Ed Dames. Stay right where you are. You might want to pick up the phone and call a friend or a neighbor and let them know what's on the radio this night. Have you seen the news from Korea? The North Korean news agency is beginning to talk about war. Now they do that, but not the kind of rhetoric that I'm seeing tonight. That, coupled with the obvious starvation and now cannibalism reports from North Korea, say they really are on the edge. We'll be right back.
@@ -1213,8 +1213,8 @@ Oh, absolutely! The video coming from Mexico is astounding, and we're actually i
 [01:52:52] Edward A. Dames:  
 It goes beyond that. Just an interesting note: there was an earlier series of observation satellites. I don't want to go into nomenclature right now because I'll burn badly if I do. But an earlier a series, one particular series of surveillance satellites used to pick up what this gentleman is describing: these very fast walkers.
 
-[01:53:17] Art Bell:  
-That's it. All right.
+[01:53:16] Art Bell:  
+Fast walkers. That's it. All right.
 
 [01:53:18] Edward A. Dames:  
 We and then all of a sudden, a very interesting thing happened. Very, very funny. A new generation of satellites was placed up in space to replace this earlier generation.
@@ -1631,7 +1631,7 @@ And indeed, Courtney Brown did for a period of time work with Major Ed Dames, an
 Well, I was wondering if he saw the same things that Courtney saw, or if he had more details, or etc.
 
 [02:25:28] Art Bell:  
-All right, question. The early work that you did with Courtney Brown,
+All right. That's a fair enough question. The early work that you did with Courtney Brown,
 
 [02:25:33] Edward A. Dames:  
 I don't remember what Courtney got on against the target of God, but the Galactic Federation was a term that I first used with the military team. In fact, Mel Riley, one of these country's first remote viewers, who I later trained in coordinate remote viewing, was the first one that I ever gave this particular cue to see, and it was what we call today a topical search. It could perhaps be a false premise that there's no such thing as a Galactic Federation, but in fact there was, and we were going after the headquarters, and we described a particular world that science fictiony, but what can we do with that kind of information? Really, nothing. It's just there's nothing we can do with it. We can't go to that place to verify it. We can use it as grist for a book, but I don't know what else to say about it.
@@ -2354,7 +2354,7 @@ I would like to ask Ed. He mentioned earlier about the Mexican UFO video.
 Yes.
 
 [03:10:02] Caller 14 (Ron):  
-And he uncovered that Ed. I was wondering what he found out.
+And he hadn't covered that yet, and I was wondering what he found out.
 
 [03:10:08] Art Bell:  
 Well, we did cover that. Were you not listening?

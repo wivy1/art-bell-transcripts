@@ -260,7 +260,13 @@ Mm-hmm.
 What is the difference?
 
 [00:10:30] Richard C. Hoagland:  
-Scale. Size. In other words, the sun is hiccuping, but on a scale bigger, much bigger than it normally does.
+Scale. Size.
+
+[00:10:32] Art Bell:  
+Size.
+
+[00:10:32] Richard C. Hoagland:  
+In other words, the sun is hiccuping, but on a scale bigger, much bigger than it normally does.
 
 [00:10:37] Art Bell:  
 As in firecracker compared to bomb.

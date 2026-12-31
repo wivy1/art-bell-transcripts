@@ -1310,7 +1310,7 @@ Who was burned at the stake for being a witch because she said these things from
 Well, the one thing that Father Malachi Martin said to me was, Art, if you can imagine and close your eyes and imagine the worst thing possible, it is worse than that, Art. That's what he said.
 
 [01:50:51] Stan Deyo:  
-Well, a lot of people are going to die if the rest of it follows. And I must confess, I can only remember parts of it. It was what 25 years ago that I Stefan was told this.
+Well, a lot of people are going to die if the rest of it follows. And I must confess, I can only remember parts of it. It was what 25 years ago that I sat and was told this.
 
 [01:51:06] Art Bell:  
 Would that description sound accurate to you, though?

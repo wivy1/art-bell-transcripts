@@ -776,10 +776,10 @@ Okay, that's all great. So, if you think about it conceptually, you have just ta
 Well, I'm not computing what you're saying. You're saying it's on the one hand a great technology. On the other, you're saying but you can't get fuel.
 
 [00:54:24] Mark McLaughlin:  
-That's well. You they
+That's- well, you- they consume them, but-
 
 [00:54:26] Art Bell:  
-Consume them. So I don't. Why is it a great technology if you can't get fuel?
+So I don't- why is it a great technology if you can't get fuel?
 
 [00:54:30] Mark McLaughlin:  
 Because I think over time, as we develop better energy sources, power generation sources that are not that are carbonless, we will be able to generate quantities of hydrogen.
@@ -1301,19 +1301,31 @@ Well, because we can.
 And is that the right choice?
 
 [01:22:02] Art Bell:  
-No, I.
+No, I didn't say-
 
 [01:22:03] Mark McLaughlin:  
-You made you cost you money to do what you did. I know you did it for good reason.
+You made- you c- it cost you money to do what you did.
+
+[01:22:05] Art Bell:  
+I know.
+
+[01:22:06] Mark McLaughlin:  
+You did it for the w- you did it for good reason.
 
 [01:22:09] Art Bell:  
 I don't know. I not necessarily. I did it because I thought it was cool. I did it because
 
 [01:22:14] Mark McLaughlin:  
-That was one of your reasons, you said.
+That was one of your reasons, you said. Yeah.
 
 [01:22:16] Art Bell:  
-That was, well, that was actually above the ecological reason. I'm telling the honest truth here. And I really did look at this all very carefully before I did it. So it was slight madness, to be honest with you, to do it. But I'm not sorry I did it. I'm happy with it. I love it. I it's like a pet that I have out there. I love it. I won't deny that. But it's more of a. It's like. It's like a. I don't know.
+That was, well, that was actually above the ecological reason. I'm telling the honest truth here.
+
+[01:22:21] Mark McLaughlin:  
+Mm-hmm.
+
+[01:22:22] Art Bell:  
+And I really did look at this all very carefully before I did it. So it was slight madness, to be honest with you, to do it. But I'm not sorry I did it. I'm happy with it. I love it. I it's like a pet that I have out there. I love it. I won't deny that. But it's more of a. It's like. It's like a. I don't know.
 
 [01:22:44] Mark McLaughlin:  
 Do you use the system to charge batteries and then you?
@@ -2783,13 +2795,28 @@ Mm-hmm.
 And we depend on airplanes. And I would say that the aircraft landing at McCarran International Airport far outweigh the exhaust produced by vehicles, by particularly cars.
 
 [02:27:45] Art Bell:  
-Well, I mean it's a good point. Airplanes really do use a lot of that jet fuel. Yeah, they do, and they're lined up all day and all night long. They're landing at
+Well, I mean it's a good point. Airplanes really do use a lot of that jet fuel.
 
-[02:27:57] Caller 21 (Brian):  
+[02:27:52] Mark McLaughlin:  
+Yeah, they do.
+
+[02:27:53] Art Bell:  
+And they're lined up all day and all night long. They're landing at-
+
+[02:27:57] Mark McLaughlin:  
 And they're full of people, aren't they?
 
 [02:27:59] Art Bell:  
-Yeah, yeah, yeah. They're full of people.
+Yeah.
+
+[02:28:00] Caller 21 (Brian):  
+Yeah.
+
+[02:28:01] Art Bell:  
+Yeah, they're full of people.
+
+[02:28:01] Mark McLaughlin:  
+Yeah.
 
 [02:28:02] Caller 21 (Brian):  
 We depend on that, but can we please clean up the air the aircraft before you pick on the cars? My car virtually doesn't it doesn't burn anything.
@@ -2804,7 +2831,19 @@ Well,
 I want to see your car.
 
 [02:28:16] Caller 21 (Brian):  
-It blew four parts per million hydrocarbons. You know, oh my God. You know, but well, you have to multiply them by hundreds of thousands. You know, hundreds of thousands of vehicles. Yeah, well, there's other contributing factors that other than strictly automobiles.
+It blew four parts per million hydrocarbons.
+
+[02:28:20] Art Bell:  
+Yeah.
+
+[02:28:20] Caller 21 (Brian):  
+You know, oh my God. You know, but-
+
+[02:28:22] Mark McLaughlin:  
+Well, you have to multiply them by hundreds of thousands. You know, hundreds of thousands of vehicles.
+
+[02:28:29] Caller 21 (Brian):  
+Yeah, well, there's other contributing factors that other than strictly automobiles.
 
 [02:28:34] Art Bell:  
 Okay, well, he's making a very good point, Mark. He's right. I mean, it's not just cars.

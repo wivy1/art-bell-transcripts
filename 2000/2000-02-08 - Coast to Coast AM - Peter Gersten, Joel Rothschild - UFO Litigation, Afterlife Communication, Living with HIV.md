@@ -301,13 +301,23 @@ Are they going to let you be the guy who removes his finger from the dike and st
 [00:25:34] Peter Gersten:  
 Well, I would think so. I would in choreographing this script before I came into this 3D reality. I would think that that would be part of the script I would do for myself. In auditioning for the role of the UFO lawyer, I think that was one of the you know things I had to audition for. So with my creativity and imagination, sure, I would program that into my cosmic computer program when I came down here and became the UFO lawyer. Why not?
 
-Why not? To me, and you're part of it. If it wasn't for you, Cause wouldn't be where it is today, and we wouldn't have those people in the courtroom. Because it was in January of 1998, after being on your program, that I resurrected Cause and made it an internet organization with a website that is now you know, with the same web wizard Keith Rowland. It's unbelievable, and you are a main co-conspirator in this whole thing.
+[00:26:00] Art Bell:  
+And why not?
+
+[00:26:00] Peter Gersten:  
+Sounds good to me, and you're part of it. If it wasn't for you, Cause wouldn't be where it is today, and we wouldn't have those people in the courtroom. Because it was in January of 1998, after being on your program, that I resurrected Cause and made it an internet organization with a website that is now you know, with the same web wizard Keith Rowland. It's unbelievable, and you are a main co-conspirator in this whole thing.
 
 [00:26:22] Art Bell:  
 God, I hate that language. Main co-conspirator. Yeah, I guess I am. Well, I hope that it results in something. Anything. What is the most likely, or in order of likelihood, what are the most prominent possibilities of resolution here or next step?
 
 [00:26:51] Peter Gersten:  
-As you mentioned, there's plenty evidence out there that the object exists-reliable, responsible, credible evidence.
+Well, as you mentioned, there's plenty evidence out there that the object exists.
+
+[00:26:56] Art Bell:  
+Yes.
+
+[00:26:56] Peter Gersten:  
+Reliable, responsible, credible evidence.
 
 [00:26:57] Art Bell:  
 Sure.
@@ -1249,7 +1259,7 @@ Hello, Joel. Very quickly, I'd like to recount to you, Joel, my own experiences,
 [01:47:51] Joel Rothschild:  
 Well, I appreciate that. I have to add to what I didn't say is, in the years after Albert's death, also I had the best luck.
 
-[01:47:59] Caller 1 (William):  
+[01:47:59] Art Bell:  
 Really?
 
 [01:48:00] Joel Rothschild:  
@@ -1334,7 +1344,13 @@ Oh yes, he goes to funerals. Yeah.
 Yeah, it's always tough to deal with hate. I mean, it hurts, and it's incredibly difficult.
 
 [01:51:59] Art Bell:  
-Well, hate of your fellow man-that's one thing, and it's hard enough. But to be suggesting that the creator, the God, would bring this forth on homosexuals-that was predominantly said at that time. That must have been really rough. Maybe not. Maybe not so rough for you. I don't know. I don't know.
+Well, hate of your fellow man-that's one thing, and it's hard enough. But to be suggesting that the creator, the God, would bring this forth on homosexuals-that was predominantly said at that time. That must have been really rough.
+
+[01:52:15] Joel Rothschild:  
+Well-
+
+[01:52:15] Art Bell:  
+Maybe not. Maybe not so rough for you. I don't know. I don't know what your belief system was then.
 
 [01:52:17] Joel Rothschild:  
 Well, the intellectual answer to that is that it's predominantly heterosexuals in Asia. It's predominantly heterosexuals in Africa, and now in this country, it's predominantly heterosexual women that are getting it.

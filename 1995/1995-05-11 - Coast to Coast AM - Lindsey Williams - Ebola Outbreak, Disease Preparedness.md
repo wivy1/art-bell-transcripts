@@ -791,7 +791,13 @@ That may be so, but it seems to me then they have developed something that allow
 [01:21:03] Lindsey Williams:  
 Well, according to both The Hot Zone book and according to today's newspaper, there is no known substance today that can stop this. This is lethal, and there is nothing that they can do about it. If a person gets it, either their immune system overcomes it or they die.
 
-Now, in the case of AIDS, the article that I read a few moments ago, two infants overcame it because their immune systems, growing immune systems, maturing immune systems-correct wording-actually overcame it.
+Now, in the case of AIDS, the article that I read a few moments ago, two infants overcame it because their immune systems, growing immune systems, maturing immune systems-were the correct wording-
+
+[01:21:33] Art Bell:  
+Mm-hmm.
+
+[01:21:33] Lindsey Williams:  
+actually overcame it.
 
 Now, you probably remember the report that came from the International AIDS Conference in Berlin, Germany, where they gave a cure for AIDS right in the minutes of the International-
 

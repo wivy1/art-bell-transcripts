@@ -2900,7 +2900,7 @@ All right, I'd be glad to answer that for you. Not always, but generally, a thre
 Good morning, Mister Bell. Another great show. My name is Pat. I'm calling from New York. My question's directed to Mister Korff.
 
 [02:59:52] Art Bell:  
-Okay, they are now off as of about 12 minutes ago. They're
+Okay, they are now off as of about 12 minutes ago. They're off the air.
 
 [03:00:01] Caller 3 (Pat):  
 You didn't mention Mister Korff's book. Could I at least get that from you?

@@ -385,7 +385,7 @@ And he was a bomber pilot during World War II, and after the war, he got out and
 How do you do that? I mean, I'm 48 years old. I'm 48. I'm 52 years old, and until I got until I was 48, I had never seen one in my whole life. So how the hell do you chase them?
 
 [00:27:02] Caller 4:  
-Well, he was chasing them for the government. They've given him large. Need to chase them, and he was in on the big New Mexico fiasco where they had to crash.
+Well, he was chasing them for the government. They'd give him alerts, and he'd chase them, and he was in on the big New Mexico fiasco where they had to crash.
 
 [00:27:16] Art Bell:  
 You mean way back in 1947 in Roswell?
@@ -1627,7 +1627,7 @@ Is new?
 Is new. It is clean. It is a wonderful place to live.
 
 [01:26:24] Art Bell:  
-Oh.
+Uh-oh.
 
 [01:26:24] Caller 15 (John):  
 Lifespan of most males is roughly 95 years old. The few females that we have.
@@ -2533,7 +2533,7 @@ Sure, sure.
 Besides, it would be too easy a way to get to you.
 
 [01:50:26] Caller 20:  
-Oh yeah. Well, I mean, it's just well, how else it gets the government, you know? I don't know. I'm just real nervous right now talking about this. I've never talked to, and I'm on national radio talking about this, and I feel rather kind of uneasy.
+Oh yeah. Well, I mean, it's just- Well, hell, it's the government, you know? I don't know. I'm just real nervous right now talking about this. I've never talked to- and I'm on- hell, I'm on national radio talking about this, and I feel rather kind of uneasy.
 
 [01:50:43] Art Bell:  
 How long has the U.S. government been in contact with an alien life form?
@@ -4249,7 +4249,19 @@ But I don't understand how is a history. In other words, if you are going to rec
 Yeah,
 
 [02:51:50] Art Bell:  
-You that's knowledge that any of us who are good history buffs could have. So, what is that going to mean?
+You- that's knowledge that any of us
+
+[02:51:52] Caller 32 (Steve):  
+Mm-hmm.
+
+[02:51:53] Art Bell:  
+Who are good history buffs could have.
+
+[02:51:54] Caller 32 (Steve):  
+Right.
+
+[02:51:55] Art Bell:  
+So, what is that going to mean?
 
 [02:51:56] Caller 32 (Steve):  
 It will see what will happen. I can list a long list of events that are repeating themselves in history, and these are intricate and minute events that are triggering greater events. And if you had a history professor who was good enough, he would be able to verify things for everything on the list as I was giving it off. You see.

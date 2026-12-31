@@ -1328,7 +1328,13 @@ you will not do mind control, and that's what they saw it as.
 And well, yeah, you mean they believed enough in it to actually say, don't do it.
 
 [01:27:01] Lyn Buchanan:  
-Oh yeah. Oh yeah. We were. Yeah, we were sort of told. I was told the first day that I got there that under no circumstances would I ever do anything like that, and that General Stubblebine had put me there in error, and therefore I was to become a remote viewer, but I would not do active mental work.
+Oh yeah. Oh yeah. We were. Yeah, we were sort of told. I was told the first day that I got there that under no circumstances would I ever do anything like that, and that-
+
+[01:27:13] Art Bell:  
+Huh.
+
+[01:27:14] Lyn Buchanan:  
+General Stubblebine had put me there in error, and therefore I was to become a remote viewer, but I would not do active mental work.
 
 [01:27:26] Art Bell:  
 What do you mean, put there in error?
@@ -2390,7 +2396,13 @@ Hi. Hi. My name's Chris. I'm calling from San Diego, California. First off, I'm 
 Thank you.
 
 [02:35:32] Caller 12 (Chris):  
-I personally have, for the last year, been deeply in a ritual practice on meditation, and I've been on my own on this, and I've had some experiences on my own that I haven't been able to explain, and been on my own doing, and this is the first time that I've ever come close to anything that's kind of related to what I've gone through. So, what I'm looking for here is just I will share a brief experience, and then maybe any advice or comments. A lot of the times when I go into my meditations, I get into a certain state, and I'm not doing this intentionally. I'm just focusing on my breathing. Where when I close my eyes, I see black, and after a while, the blackness will dissolve, and I'll be in my living room, or I'll be at the local Starbucks where I've hung out. I've gone back to Tucson where I've seen friends of friends that I've never met, and I've confirmed certain things. I was able to confirm a friend that I never met a car that they drove, and I described it to a T, and later was there physically and was able to confirm it. And it's never been a point where I know I'm not leaving my body. I know I'm still in my apartment, and I've always. It always felt like reality was coming towards me.
+I personally have, for the last year, been deeply in a ritual practice on meditation, and I've been on my own on this, and I've had some experiences on my own that I haven't been able to explain, and been on my own doing, and this is the first time that I've ever come close to anything that's kind of related to what I've gone through. So, what I'm looking for here is just I will share a brief experience, and then maybe any advice or comments. A lot of the times when I go into my meditations, I get into a certain state, and I'm not doing this intentionally. I'm just focusing on my breathing. Where when I close my eyes, I see black, and after a while, the blackness will dissolve, and I'll be in my living room, or I'll be at the local Starbucks where I've hung out. I've gone back to Tucson where I've seen friends of friends that I've never met, and I've confirmed certain things. I was able to confirm a friend that I never met a car that they drove, and I described it to a T, and later was there physically and was able to confirm it. And I've never- it's never been a point where I know I'm not leaving my body. I know I'm still in my apartment, and I've always. It always felt like reality was coming towards me.
+
+[02:36:48] Art Bell:  
+Mm-hmm.
+
+[02:36:49] Caller 12 (Chris):  
+And-
 
 [02:36:50] Art Bell:  
 All right. So and so, what do you have a question from all this?

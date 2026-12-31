@@ -859,7 +859,7 @@ All right. This is George in Philadelphia.
 Hi, George.
 
 [00:52:54] Caller 12 (George):  
-Okay. Had a you had a call around before talking about Al Bielek, and you were wondering where he is?
+Okay. You had a caller on before talking about Al Bielek, and you were wondering where he is?
 
 [00:53:00] Art Bell:  
 Well, not so much. I said I was going to try and contact him. You're going to have to talk real strong on your phone, yell at us.
@@ -1954,6 +1954,12 @@ Art, how do you know? How do you know what anti means?
 Well, I know. I've read. I've certainly read about Christ's life.
 
 [01:30:25] Caller 24:  
+There's no doubt-
+
+[01:30:25] Art Bell:  
+And if it's anti-
+
+[01:30:26] Caller 24:  
 There's no doubt in my mind that Jesus is my brother.
 
 [01:30:30] Art Bell:  

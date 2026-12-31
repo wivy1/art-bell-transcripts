@@ -1880,10 +1880,7 @@ So it just reminds me out of something out of an old detective novel or somethin
 Well, interesting.
 
 [02:07:28] Caller 1:  
-But what I wanted to ask was
-
-[02:07:31] Caller 1:  
-Guess who you think would be the next pope? And I have ventured to guess, or a possible candidate, of the Archbishop of Milan, Carlo M. Martini. And I was wondering if you were familiar with him.
+But what I wanted to ask was, would you guess who you think would be the next pope? And I have ventured to guess, or a possible candidate, of the Archbishop of Milan, Carlo M. Martini. And I was wondering if you were familiar with him.
 
 [02:07:49] Malachi Martin:  
 Yes, I know Carlo Martini. He was rector of the last house in which I lived. Oh, he wasn't rector when I was there. Oh, the Pontifical Biblical Institute. Right. Jesuit, a very brilliant man, by the way, and good at his biblical profession as well as in carding. He has become a front-runner for the papacy.

@@ -3219,7 +3219,13 @@ Yeah.
 Started me recording, and pretty soon I had my own labels.
 
 [02:19:14] Art Bell:  
-Yeah. Well, I'm afraid I'm involved in a path so deeply now that I'm. But you never know. You never know. I might suddenly get involved with R&B, ragtime, and bluegrass. Yeah. I thought you know something Wayne I thought I hated bluegrass, and I really did I hated it I thought it was hick horrible music, and then one time during my radio career in the early years, I went to work because I was hungry, for a country and western station in Santa Barbara, California, and I was determined to hate that music, and I mean really hate it, and I had to go on the air and you know sound like I liked it, and I for two or three weeks I hated it, but pretty soon, all of a sudden there was one or two tunes that I was starting to really like, and then three or four, and then five or six, and I thought, oh my god, I'm turning into a country hick, and I fell in love with country music. That's how it happened. It was just exposure, repetitive exposure, and pretty soon I started finding tunes I loved. So it can happen. It can happen that way. Things you think you hate, when you finally taste them, you find out, gee, I've acquired a taste.
+Yeah. Well, I'm afraid I'm involved in a path so deeply now that I'm. But you never know. You never know. I might suddenly get involved with R&B, ragtime, and bluegrass. Yeah. I thought you know something Wayne I thought I hated bluegrass, and I really did I hated it I thought it was hick horrible music, and then one time during my radio career in the early years, I went to work because I was hungry, for a country and western station in Santa Barbara, California, and I was determined to hate that music, and I mean really hate it, and I had to go on the air and you know sound like I liked it, and I for two or three weeks I hated it.
+
+[02:20:05] Wayne Green:  
+Mm-hmm.
+
+[02:20:05] Art Bell:  
+But pretty soon, pretty soon, all of a sudden there was one or two tunes that I was starting to really like, and then three or four, and then five or six, and I thought, oh my god, I'm turning into a country hick, and I fell in love with country music. That's how it happened. It was just exposure, repetitive exposure, and pretty soon I started finding tunes I loved. So it can happen. It can happen that way. Things you think you hate, when you finally taste them, you find out, gee, I've acquired a taste.
 
 [02:20:44] Wayne Green:  
 All right, I'm going to send you a cassette, since that you like those of Kukuruza, and this is a Russian bluegrass group that I recorded here in my studio, and you are going to just be astounded.

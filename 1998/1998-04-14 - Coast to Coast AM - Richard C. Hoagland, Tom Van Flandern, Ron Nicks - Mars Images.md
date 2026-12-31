@@ -230,7 +230,13 @@ To be seen as well, who knows?
 Be seen from the parent planet. That's why they're looking up instead of something that they could see from the surface, which they can't.
 
 [00:33:56] Richard C. Hoagland:  
-This afternoon, Tom and I were actually speculating wildly, and he was trying to figure out how they might have lit these things in the dark during the night side passes when the moon, yes, Mars would have been kind of toward the sun, so you were looking at the night side. And I reminded him of some work by my good friend, now departed, Krafft Ehricke, who came over in the late '40s with von Braun's team. He was at Rockwell International. He was one of the developers of the liquid fuel hydrogen Centaur rocket. He was one of the pioneers of the American space program, but he was a synoptic genius. Krafft Ehricke, he wanted to utilize the solar system for the betterment of all mankind. And during the '70s and early '80s, railed against NASA's lack of imagination and foresight and vision and all those things to the point where he wrote a stunning book called The Magnificent Heritage, which was basically his prescription for how we humankind could inherit the solar system. And unfortunately, because of the politics of the time, he wound up having to have it published in the Soviet Union at the height of the Cold War. Art, American publishers would not touch it. NASA did not want to talk about inheriting the solar system. Well, as part of his grand vision, Krafft came up with a concept called solettes, which were huge mile-sized mirrors made of mylar that would be orbited around the Earth and attitude stabilized so they could project spot beams of sunlight onto the dark side to either warm up crops during cold fronts and freezes in Florida so your oranges wouldn't go up in price, or light cities where power had gone out after major disasters so rescue workers would have 24 hours of essentially sunlight to rescue people and pull them up from downed buildings and all that. Well, that concept I said to Tom would make a wonderful way for the ancient, ancient prototypical Martians to have illuminated the monuments of Mars.
+This afternoon, Tom and I were actually speculating wildly, and he was trying to figure out how they might have lit these things in the dark during the night side passes when the moon, yes, Mars would have been kind of toward the sun, so you were looking at the night side. And I reminded him of some work by my good friend, now departed, Krafft Ehricke, who came over in the late '40s with von Braun's team. He was at Rockwell International. He was one of the developers of the liquid fuel hydrogen Centaur rocket. He was one of the pioneers of the American space program, but he was a synoptic genius. Krafft Ehricke, he wanted to utilize the solar system for the betterment of all mankind. And during the '70s and early '80s, railed against NASA's lack of imagination and foresight and vision and all those things to the point where he wrote a stunning book called The Magnificent Heritage, which was basically his prescription for how we humankind could inherit the solar system. And unfortunately, because of the politics of the time, he wound up having to have it published in the Soviet Union at the height of the Cold War. Art, American publishers would not touch it. NASA did not want to talk about inheriting the solar system. Well, as part of his grand vision, Krafft came up with a concept called solettes, which were huge mile-sized mirrors made of mylar that would be orbited around the Earth and attitude stabilized so they could project spot beams of sunlight onto the dark side to either warm up crops during cold fronts and freezes in Florida so your oranges wouldn't go up in price, or light cities where power had gone out after major disasters so rescue workers would have 24 hours of essentially sunlight to rescue people and pull them up from downed buildings and all that.
+
+[00:35:50] Art Bell:  
+Makes sense.
+
+[00:35:50] Richard C. Hoagland:  
+Well, that concept I said to Tom would make a wonderful way for the ancient, ancient prototypical Martians to have illuminated the monuments of Mars.
 
 [00:36:00] Art Bell:  
 All right, here's another one for the both of you, either one of you, and that is, let's think about it for a second. If we here on Earth now had the technology to construct a monument on the Moon to be seen from Earth, what would we construct? What would we put on the Moon to be seen from Earth?
@@ -797,7 +803,7 @@ Well, you know that's an interesting question because, given some of the other s
 Yes.
 
 [01:38:50] Richard C. Hoagland:  
-And we have several of our colleagues now who, thank goodness, are doing this on their own, and I don't have to do it myself. And one of them, Mike Bara, called me this afternoon, and he are you aware that Clinton is speaking at Johnson, and B, are you aware that Orion is exactly at 33 degrees as he's starting his speech? And I was not aware of either. Either.
+And we have several of our colleagues now who, thank goodness, are doing this on their own, and I don't have to do it myself. And one of them, Mike Bara, called me this afternoon, and he said, A, are you aware that Clinton is speaking at Johnson, and B, are you aware that Orion is exactly at 33 degrees as he's starting his speech? And I was not aware of either. Either.
 
 [01:39:10] Art Bell:  
 So you really think we are on the precipice of disclosure?
@@ -941,7 +947,13 @@ Well, remember, if we're building a space station in Earth Ironically, that spac
 My God, the bulb is going on. You're suggesting the space station could go to Mars.
 
 [01:51:33] Richard C. Hoagland:  
-It could go to Mars. All you need to do is put the right rockets on it, and it doesn't care where it lives.
+It could go to Mars.
+
+[01:51:34] Art Bell:  
+Wow.
+
+[01:51:34] Richard C. Hoagland:  
+All you need to do is put the right rockets on it, and it doesn't care where it lives.
 
 [01:51:40] Art Bell:  
 Wow.

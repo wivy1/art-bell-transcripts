@@ -1162,10 +1162,16 @@ But so if you have a if you said you probably next week, you're gonna have a sho
 Are yes, are you Are you surprised that two-thirds of the records of Gulf War exposure are, well, seem to be missing?
 
 [01:25:37] Caller 14 (Craig):  
-No, not now. You know, I up to about a year ago was thinking this was just some kind of mass hypochondria. But with all the things that have come out, particularly about the possibility that no one thought of a biological contaminant that the troops, like I did, I was an infantryman. Well,
+No, not now. You know, I up to about a year ago was thinking this was just some kind of mass hypochondria. But with all the things that have come out, particularly about the possibility that no one thought of a biological contaminant
+
+[01:25:49] Art Bell:  
+Mm-hmm.
+
+[01:25:50] Caller 14 (Craig):  
+that the troops, like I did, I was an infantryman, and-
 
 [01:25:53] Art Bell:  
-As I said earlier tonight, all the officials commenting on this only talk about very carefully, only speak about gas. They don't talk about biological. Yes.
+Well, as I said earlier tonight, all the officials commenting on this only talk about very carefully, only speak about gas. They don't talk about biological. Yes.
 
 [01:26:03] Caller 14 (Craig):  
 Well, I think that's the other scary thing is they don't want to admit the troops on the ground had no defense against biological weapons. The normal NBC gear,
@@ -2767,10 +2773,10 @@ I see. Well, so you'd be fairly benign. Thank you. I have found over the years o
 Art, great to talk to you.
 
 [02:27:14] Art Bell:  
-Yes, good time caller,
+Yes, good to ha-
 
-[02:27:15] Caller 62:  
-And I'm calling from the Big Island.
+[02:27:14] Caller 62:  
+...time caller, and I'm calling from the Big Island.
 
 [02:27:17] Art Bell:  
 Oh, you are?
@@ -4506,8 +4512,11 @@ Mid-March. All right. There's plenty of time then, and I will get that informati
 [03:29:02] Caller 86:  
 Okay.
 
-[03:29:03] Caller 86:  
-All right. Is there a particular name of a book, or what is this thing called that happens?
+[03:29:03] Art Bell:  
+All right?
+
+[03:29:04] Caller 86:  
+Is there a particular name of a book, or what is this thing called that happens?
 
 [03:29:11] Art Bell:  
 It's an out-of-body experience. In other words, a body... a person first will experience a kind of... that you'll feel paralyzed...

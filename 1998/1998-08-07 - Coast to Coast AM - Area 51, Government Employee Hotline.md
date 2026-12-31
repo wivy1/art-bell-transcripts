@@ -201,10 +201,16 @@ Yeah, I'd be jellyfied.
 [00:14:44] Art Bell:  
 That's it. All right. Thank you very much, my friend. Take care. East of the Rockies, you're on the air. Hi.
 
-[00:14:52] Caller 2:  
-Hey. Hey. I tell you.
+[00:14:50] Caller 2:  
+Hey.
 
-[00:14:52] Art Bell:  
+[00:14:51] Art Bell:  
+Hey.
+
+[00:14:52] Caller 2:  
+I tell you.
+
+[00:14:53] Art Bell:  
 You're going to have to speak up a little louder.
 
 [00:14:55] Caller 2:  
@@ -214,7 +220,13 @@ How's this here, sir?
 Much better, thank you. Where are you?
 
 [00:14:59] Caller 2:  
-Not going to give my location. All right, but I will give you a number.
+Not going to give my location.
+
+[00:15:01] Art Bell:  
+All right.
+
+[00:15:02] Caller 2:  
+But I will give you a number.
 
 [00:15:03] Art Bell:  
 So a number?
@@ -853,7 +865,7 @@ There was no cooperation. They were just dogging us to see what we were flying.
 Ah.
 
 [00:31:29] Caller 5:  
-They knew the F-18s and these two other aircraft and the 14s had left and they just met up because they knew what the procedures were.
+They knew the two F-18s and these two other aircraft and the 14s had left and they just met up because they knew what the procedures were.
 
 [00:31:39] Art Bell:  
 What's it like riding in an aircraft like that?

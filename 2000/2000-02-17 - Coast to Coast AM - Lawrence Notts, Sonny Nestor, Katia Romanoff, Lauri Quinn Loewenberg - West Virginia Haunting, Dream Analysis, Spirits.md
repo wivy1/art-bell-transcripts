@@ -1568,7 +1568,7 @@ You're not happy?
 No, I'm not. I'm not happy. No.
 
 [01:33:28] Lauri Quinn Loewenberg:  
-Are they literal?
+Are they literal, or are they symbolic?
 
 [01:33:29] Art Bell:  
 They're so literal. They're literal down to furnishings in the house. My mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain.

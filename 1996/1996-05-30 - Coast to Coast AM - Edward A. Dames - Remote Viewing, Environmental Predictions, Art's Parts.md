@@ -209,7 +209,7 @@ You know, and as long as they can have an identity with Jesus, they can somehow 
 Jesus was light-haired, blue-eyed, white skin. So there you are.
 
 [00:29:40] Caller 3 (Ali):  
-Yeah, that is. I mean, if you look at the Bible, it's not you know it's not correct. It's not in line with what the Bible says in Revelation about Jesus. But also, you know, it's interesting that Louis Farrakhan, who's somebody that we, you know, the you know the man for the main group of Muslims don't we don't accept him at all. He's a liar about our religion, basically. But that's what they have, though. They believe in a man who manifested as God. You know, God manifested a man who was a black man, and so that's their-that's where they get their idea of black supremacy. So I think I would say this. I'd be bolder to say this: the idea of a man having some special link with God that the rest of humanity doesn't have might be one of the main things that's keeping racial supremacy alive.
+Yeah, that is. I mean, if you look at the Bible, it's not you know it's not correct. It's not in line with what the Bible says in Revelation about Jesus. But also, you know, it's interesting that Louis Farrakhan, who's somebody that we, you know, the you know the man for the main group of Muslims don't we don't accept him at all. He's a liar about our religion, basically. But that's what they have, though. They believe in a man who manifested as God. You know, God manifested a man who was a black man, and so that's their-that's where they get their idea of black supremacy. So I think I would say this. I'd be as bold as to say this: the idea of a man having some special link with God that the rest of humanity doesn't have might be one of the main things that's keeping racial supremacy alive.
 
 [00:30:27] Art Bell:  
 No, I think you're dead on the money, and I thank you for the call. I think you're right on. It just might be. Why? I guess that's a natural thing. Maybe it's a natural thing that people begin to conclude that they are special. They are closer to God than others. Others, therefore, are somewhat godless. Therefore, their race, their connection to their God, is somehow more special. You see, I don't think of God that way. I just don't think of God that way. I don't. I don't think the God, my God, anyway, looks down at white people and says, "Oh, you're my special people," or black people, or any other people, essentially. Oh, you're my special people. You know, you're a notch up. That's not godly. God, I'm sure, doesn't see the color of skin. He sees the way we act here on earth. He sees all the rest of these things. That's my God. He's a kind of a fair guy. He's not. He's not a god of retribution. He doesn't strike down children just for the fun of it. He doesn't crash airliners just whimsically. It's not my God. You know, I think there's free will and free choice, and that's the kind of God that I have. It's a sort of a loose-I admit-a kind of a loose interpretation of the Creator, but it is mine. My God doesn't like one race better than another. How about your God? Christian identity, white supremacy, and Christian values. Give me a break. East of the Rockies, you're on the air. Hello.
@@ -643,7 +643,7 @@ No, no. The answer is no. I wouldn't be talking to you on the phone. When I spea
 God, what advice do you give to individuals if somebody called you and said, "All right, I believe you. All this is going to happen. I think you're right. What can I do?"
 
 [01:12:45] Edward A. Dames:  
-All right, you need to move to a cold climate. Colder the better. Here are the parameters. Cold climates will stay the introduction of tropical diseases. African equine encephalitis, chickenpox, Ebola, a number of other orphan diseases are tropical and they can't mutate fast enough to become other than latent in cold weather. So cold climates they are are very will will be of survival value as well as presenting the opportunity for fresh water. Snowpacks have lots of fresh water. So that's one thing. The winds that will be predominant in the mid latitudes of the earth mostly are going to be very high. So if you could build underground or be in extremely solid structures, that that will be necessary. Food will be a real problem, a very, very serious problem. And
+All right, you need to move to a cold climate. Colder the better. Here are the parameters. Cold climates will stay the introduction of tropical diseases. African equine encephalitis, chikungunya, Ebola, a number of other orphan diseases are tropical and they can't mutate fast enough to become other than latent in cold weather. So cold climates they are are very will will be of survival value as well as presenting the opportunity for fresh water. Snowpacks have lots of fresh water. So that's one thing. The winds that will be predominant in the mid latitudes of the earth mostly are going to be very high. So if you could build underground or be in extremely solid structures, that that will be necessary. Food will be a real problem, a very, very serious problem. And
 
 [01:13:46] Art Bell:  
 So, in other words, store food.
@@ -748,7 +748,7 @@ Ah, it's 30 now.
 30 people?
 
 [01:21:03] Edward A. Dames:  
-Yeah, 30. And these people are trained at standards as good or better than the technical milpering team that I employed for the for military operations.
+Yeah, 30. And these people are trained at standards as good or better than the technical remote viewing team that I employed for the mil- for military operations.
 
 [01:21:14] Art Bell:  
 Well, you've I'm sure you've scared a lot of people this morning. What I guess I'd better do is ask you if on another night we can schedule a program with you at an earlier hour to begin at an earlier hour.
@@ -811,10 +811,16 @@ Yeah, Charlie, liberal in California.
 Speaking of 300 mile an hour destructive winds.
 
 [01:29:48] Caller 8 (Charlie Liberal):  
-Yeah, right. Let me just say that I wanted to thank that black college for keeping this despicable, you know, the black Supreme Court Justice, what's his face? From speaking at one of their forums. What's his face?
+Yeah, right. Let me just say that I wanted to thank that black college for keeping this despicable, you know, the black Supreme Court Justice, what's his face?
 
-[01:30:08] Art Bell:  
-We're talking about a Supreme Court Justice of the United States.
+[01:30:02] Art Bell:  
+What's his face?
+
+[01:30:02] Caller 8 (Charlie Liberal):  
+From speaking at one of their forums.
+
+[01:30:07] Art Bell:  
+What's his face? We're talking about a Supreme Court Justice of the United States.
 
 [01:30:12] Caller 8 (Charlie Liberal):  
 Well, he's a lowlife. Anyway, but I think what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
@@ -1085,7 +1091,7 @@ Okay. Can you tell me with respect to the pieces they're now testing?
 Mm-hmm.
 
 [01:56:07] Art Bell:  
-I've caught you up. In other words, the outside was pure aluminum. The inside is pure aluminum. They've measured and re-measured and re-measured according to Linda yesterday, and each time they remeasured, comes out the same. The weight is roughly twice what it should be. They thought, aha, a bad alloy, something inside. So they did all the same testing on the inside, and damn if it still doesn't come out to be 9999 aluminum, but twice the weight. So now they're moving toward isotope testing. What's a logical explanation for this?
+I've caught you up. In other words, the outside was pure aluminum. The inside is pure aluminum. They've measured and re-measured and re-measured according to Linda yesterday, and each time they remeasure, it comes out the same. The weight is roughly twice what it should be. They thought, aha, a bad alloy, something inside. So they did all the same testing on the inside, and damn if it still doesn't come out to be 9999 aluminum, but twice the weight. So now they're moving toward isotope testing. What's a logical explanation for this?
 
 [01:56:45] Caller 13 (Mr. Nomad):  
 Well, that all this coming to a conclusion that it's an isotope. This is just you know from what I know about chemistry. I'm not an expert, but if you change the number of neutrons, then that becomes an isotope. It'll change the weight, but not really the chemical properties. So it'll look like aluminum, smell like aluminum, everything, except it'll just be heavier. But it may have different nuclear properties, how it reacts on like a nuclear level. So what it might be, obviously, just once again speculation. If this did come from an offworldly source, you would probably have to go through great effort to make this particular isotope. If you say it weighs twice as much as it should, perhaps some sort of special design of metal for shielding for you know interstellar travel. It will make it less susceptible to damaging radiation from that occurs naturally from stars, etc. Well, might act like lead shielding, except weigh a lot less.

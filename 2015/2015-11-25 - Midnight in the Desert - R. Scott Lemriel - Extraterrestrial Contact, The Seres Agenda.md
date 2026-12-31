@@ -605,7 +605,7 @@ Classified on the 38th level. It's as classified as the extraterrestrial issue. 
 Let me guess. The Seres?
 
 [00:56:57] R. Scott Lemriel:  
-Well, not particularly them, but the good guy Galactic Alliance members, Plaitean maybe, but they-they-it's better to these tyrants. They don't care if they lose a few pilots and ships. They're expendable to them. They don't care. So that was shot down. In it were fiber optic cabling inside the inside of the interior, which is where we got fiber optics. They ran particles at very high speed to create an anti-magnetic or a gravitational field around the craft. And this computer chip, which taken decades to reverse engineer, so we got all of that from there, and then it's jobbed out secretly to the different defense plants and corporations to see if they can make practical products for people.
+Well, not particularly them, but the good guy Galactic Alliance members, Pleiadian maybe, but they-they-it's better to these tyrants. They don't care if they lose a few pilots and ships. They're expendable to them. They don't care. So that was shot down. In it were fiber optic cabling inside the inside of the interior, which is where we got fiber optics. They ran particles at very high speed to create an anti-magnetic or a gravitational field around the craft. And this computer chip, which taken decades to reverse engineer, so we got all of that from there, and then it's jobbed out secretly to the different defense plants and corporations to see if they can make practical products for people.
 
 [00:57:41] Art Bell:  
 Okay. Well, there's a lot of testimony from a lot of people to back you up on that,
@@ -1445,7 +1445,13 @@ Hi.
 Good evening. Question slash comment, more of a question. I believe that, like the NSA and the CIA, etc., that these beings don't need implants anymore. Implants have kind of become obsolete, as a lot of electronic devices do. They use people once they acquire people's DNA, they can enter people's minds using the electronic existing things like microwave dishes, etc., transmit and receive from people, and I'd just like to also top on the comment you said about love being stronger and compassion. That's all. Do you believe that they use DNA more than implants nowadays?
 
 [01:51:17] R. Scott Lemriel:  
-Oh, you're asking me? Yeah. No, you know the experimentation with DNA to shut down DNA is more of what you're referring to, like a telepathic function or a photographic memory function, or living 1,000 years. You shut those down in people. They appear to live normal lives, but what I'm sharing with you tonight is that's not really normal. They use implants to control people because they Once they're implanted, people generally think they're making up their own minds. But if you look at the condition of this world and way it's been run by elected people, it's not being run with any rationale. It's not being freedom of thinking, and it's because of the implantation process and how those work and what how they how they're put into people without their awareness or consent. This is old technology in the universe. It's misused technology for sure, and the process is underway now to get that reversed. That's very important.
+Oh, you're asking me? Yeah. No, you know the experimentation with DNA to shut down DNA is more of what you're referring to, like a telepathic function or a photographic memory function, or living 1,000 years. You shut those down in people. They appear to live normal lives, but what I'm sharing with you tonight is that's not really normal. They use implants to control people because they Once they're implanted, people generally think they're making up their own minds. But if you look at the condition of this world and way it's been run by elected people, it's not being run with any rationale. It's not being-
+
+[01:51:58] Art Bell:  
+For sure.
+
+[01:51:58] R. Scott Lemriel:  
+Freedom of thinking, and it's because of the implantation process and how those work and what how they how they're put into people without their awareness or consent. This is old technology in the universe. It's misused technology for sure, and the process is underway now to get that reversed. That's very important.
 
 [01:52:19] Art Bell:  
 Okay, on Skype, you're on the air with Scott. Hello,

@@ -3652,10 +3652,16 @@ No, no. You missed what I was going to say. It's good in every measurable way, a
 Yeah, but we're also exploiting people all over the world in order to maintain this lifestyle.
 
 [02:40:03] Art Bell:  
-Well, with freedom, one byproduct of that freedom is going to be some exploitation.
+Well-
+
+[02:40:03] Caller 44 (Rick):  
+And that comes back at-
+
+[02:40:04] Art Bell:  
+With freedom, one byproduct of that freedom is going to be some exploitation.
 
 [02:40:11] Caller 44 (Rick):  
-We also do that.
+We also do that exploitation-
 
 [02:40:12] Art Bell:  
 That's inevitable

@@ -2078,7 +2078,13 @@ As I mentioned earlier in the program, they can't do that. They don't own your s
 Here's another very interesting question. Please ask Ed if, in his opinion, a reconciliation between God and Satan is possible, when that might happen? Could it happen? Would it cancel everything virtually as we now know it? Could such a reconciliation occur?
 
 [03:58:29] Edward A. Dames:  
-I did think about that. I was think. My thoughts are that the God that that many of us know, especially as Christians, and not extreme extremists, is a very merciful God and a very loving God. So this angel, the devil, and the angel Satan were children of this God, and I'm sure that He loves them as much as He loves you and I. But the problem is, their minds are damaged and distorted, so that they can't recognize that love. Perhaps even hate the fact that they're loved. That these are my thoughts, and they can't make the decisions that would allow them to accept that mercy and that love anymore, because their minds became twisted and distorted because of the enormity of the sin. They had a great responsibility, and they partook of a great sin. Those are just my thoughts.
+I did think about that. I was think. My thoughts are that the God that that many of us know, especially as Christians, and not extreme extremists, is a very merciful God and a very loving God. So this angel, the devil, and the angel Satan-
+
+[03:58:52] Art Bell:  
+Mm-hmm.
+
+[03:58:52] Edward A. Dames:  
+Were children of this God, and I'm sure that He loves them as much as He loves you and I. But the problem is, their minds are damaged and distorted, so that they can't recognize that love. Perhaps even hate the fact that they're loved. That these are my thoughts, and they can't make the decisions that would allow them to accept that mercy and that love anymore, because their minds became twisted and distorted because of the enormity of the sin. They had a great responsibility, and they partook of a great sin. Those are just my thoughts.
 
 [03:59:36] Art Bell:  
 Gotcha. Wildcard line, you're on the air with PSI TECH's Major Ed Dames. Good morning.

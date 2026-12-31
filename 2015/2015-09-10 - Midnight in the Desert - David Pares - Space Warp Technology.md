@@ -1557,7 +1557,13 @@ Well, it's just this delta T concept is that we're speeding up time around the l
 A not a bad thing. Burning out the sun would be a bad thing. I, I, but I think the question about time is nevertheless a good one.
 
 [02:20:50] David Pares:  
-Yes, it is, and we have run time experiments with our mechanical stopwatches because you get into the. the fields that are generated from this thing, if it's a circuit, you know, it can destroy circuits if it's out in front of.
+Yes, it is, and we have run time experiments with our mechanical stopwatches because you get into the fields that are generated from this thing, if it's a circuit-
+
+[02:21:05] Art Bell:  
+Mm-hmm.
+
+[02:21:05] David Pares:  
+You know, it can destroy circuits if it's out in front of this thing.
 
 [02:21:09] Art Bell:  
 I would think yes.

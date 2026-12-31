@@ -1320,10 +1320,10 @@ Well, personally, you mentioned the concern about Christians. Well, I'm a Christ
 Probably true.
 
 [02:00:23] Caller 1 (Paul):  
-Yeah, and it seems to be a one to one correlation. And I've not found any exception. Any books that I picked up to read about UFO phenomena, inevitably I found that there is a definite belief in psychics and such phenomena. Okay,
+Yeah, and it seems to be a one to one correlation. And I've not found any exception. Any books that I picked up to read about UFO phenomena, inevitably I found that there is a definite belief in psychics and such phenomena in the book.
 
 [02:00:39] Art Bell:  
-Can you answer? Can you answer a just a good honest question for me?
+Okay, can you answer? Can you answer a just a good honest question for me?
 
 [02:00:42] Caller 1 (Paul):  
 Sure.

@@ -1088,7 +1088,13 @@ Uh-huh.
 Disappear.
 
 [01:04:52] Kathleen A. Keating:  
-Just walked into thin air. And I thought, you know, hey, it's me. I've been working on this subject matter too long. Too long. So I contacted Father Martin, and I described what had happened, and I told him what my research had been.
+Just walked into thin air. And I thought, you know, hey, it's me. I've been working on this subject matter too long.
+
+[01:05:01] Art Bell:  
+Too long.
+
+[01:05:02] Kathleen A. Keating:  
+Too long. So I contacted Father Martin, and I described what had happened, and I told him what my research had been.
 
 [01:05:08] Art Bell:  
 Yes.
@@ -2499,7 +2505,13 @@ You mean demonic revelation?
 No, either creative revelation or demonic revelation. In other words, how do we separate? This was a problem that Father Malachi Martin had in trying to decide whether or not to do an exorcism.
 
 [02:21:57] Kathleen A. Keating:  
-Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to give the dark side too much credit. Don't give them that control. They can't take it unless you give it and if it's a chemical thing, you need to be working with a physician for that.
+Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to give the dark side too much credit. Don't give them that control. They can't take it unless you give it to them.
+
+[02:22:30] Art Bell:  
+Mm-hmm.
+
+[02:22:31] Kathleen A. Keating:  
+And if it's a chemical thing, you need to be working with a physician for that.
 
 [02:22:36] Art Bell:  
 Right, that makes sense. All right. Again, going back to the rapture for a second, if you are not raptured and you're one of the ones left down here,
@@ -3291,7 +3303,13 @@ Oh, so the because I don't know. Again, I think the Pope will not last the year,
 Is there any candidate being considered from the United States at all that you're aware of, Kathleen?
 
 [02:55:58] Kathleen A. Keating:  
-It is possible. I've heard rumors that when there may be a shakeup coming in where they move the bishop or the cardinal from Puerto Rico into New York to take that, leaving Cardinal's position. That he may be one of the more primary candidates, but that's just speculation at this point.
+It is possible. I've heard rumors that when there may be a shakeup coming in where they move the bishop or the cardinal from Puerto Rico into New York to take that, leaving Cardinal's position. That he may be one of the more primary candidates.
+
+[02:56:17] Art Bell:  
+Wow.
+
+[02:56:17] Kathleen A. Keating:  
+But that's just speculation at this point.
 
 [02:56:19] Art Bell:  
 Really interesting, though.

@@ -362,7 +362,13 @@ Currently in Georgia, wanted to relay some information I received from friends a
 Oh, really? Massive numbers of troops moving from Europe and elsewhere in this country to Asia.
 
 [00:26:00] Caller 5 (Billy):  
-Yes, sir. The USS Nebraska, another nuclear sub, a guided missile cruiser, all East Coast units and an air wing that from what I've heard,
+Yes, sir. The USS Nebraska, another nuclear sub,
+
+[00:26:06] Art Bell:  
+Hmm.
+
+[00:26:07] Caller 5 (Billy):  
+A guided missile cruiser, all East Coast units and an air wing that from what I've heard,
 
 [00:26:15] Art Bell:  
 Okay. Let us yeah. Let us suppose this is all true. Why? What sudden interest do you think there would be in the Pacific region for us?
@@ -1370,7 +1376,7 @@ So you had already turned.
 Correct, and at that time, but because the central focus of it had been economic, and we kept picking it up as a military accident involving the money center of the United States slash world, right? With all of this other aspect about it, not realizing that when you think about a military accident, and in a strange kind of a way, it sort of represents a terrorism.
 
 [01:18:56] George Ure:  
-You know what? In radio, there's a very good analogy to the problem we're looking at. When you think about something called spread spectrum,
+You know, Art, in radio, there's a very good analogy to the problem we're looking at. When you think about something called spread spectrum,
 
 [01:19:06] Art Bell:  
 Yes,

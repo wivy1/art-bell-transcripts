@@ -1444,10 +1444,10 @@ All right, thank you, Art Bell.
 You bet. My site is kind of like an internet within an internet. You know, and I want to add something else about this Atoka incident. You know, I'm a national talk show host, so I do have some resources available the average citizen wouldn't. For example, to hire a lawyer back in that area to begin finding out what the hell's going on on the ground, to get an investigator, courtesy of my network, to find out what's going on on the ground back there, and so I'm fortunate in that regard. Of course, the other side of the coin is I tend to draw that kind of thing because of who I am. But I do have those resources. But there's a lot of this kind of stuff going on, folks. And what does the average car mechanic do, who gets a threat like this? Or the car salesman, or you know, just the average guy? What do they do? What resources do they have to find out what the system will not tell them? Well, the answer is none. And a lot of times you hear stories about people getting released, and people getting killed, because the system was so insane that it favored the potential criminal instead of the potential victim. It's crazy, and Oklahoma needs to change the way they do things. First-time caller line, you're on the air.
 
 [02:26:36] Caller 8:  
-Yeah, okay. Oklahoma,
+Yeah, okay. Is this Art?
 
 [02:26:38] Art Bell:  
-This is Arch. Yes, turn your radio off, please.
+Yes, turn your radio off, please.
 
 [02:26:40] Caller 8:  
 I just got it. You caught me in a spider. I'm in a truck out here. You were talking about that thing in Oklahoma.
@@ -2247,7 +2247,7 @@ Yeah.
 Saying something, doing something, becoming activist in some way, I'm not sure how many states are, you know, the way Oklahoma is with regard to the, you know, potential perpetrator and victim and the rights of each respectively, but things have got to change. I mean, they really have to change. This is or
 
 [03:11:32] Caller 22 (Bobby):  
-You're absolutely right. The comment I'd like to make though is a area of Tulsa, Oklahoma, which is…
+You're absolutely right. The comment I'd like to make, though, is the area, Atoka, Oklahoma, which is…
 
 [03:11:44] Art Bell:  
 West of the Rockies. Call toll free 1-800-618-8255.
@@ -2256,7 +2256,7 @@ West of the Rockies. Call toll free 1-800-618-8255.
 It's all militia, cattle growers.
 
 [03:11:54] Art Bell:  
-Okay, but that doesn't change anything. You know, it may be as you say. I really don't want to hear that that allegation, but that may be that doesn't change anything with regard to the complaints that I had about what occurred, and that is going to be repeated after the top of the hour. So if you want to know why I wasn't here yesterday, and you get the repeat hour that comes up here shortly, I think you'll get a pretty good idea of what happened. It was horrendous. It still is really going on. Still really is going on. Wildcard line, you're on the air. Hi,
+Well, okay, but that doesn't change anything. You know, it may be as you say. I really don't want to hear that that allegation, but that may be that doesn't change anything with regard to the complaints that I had about what occurred, and that is going to be repeated after the top of the hour. So if you want to know why I wasn't here yesterday, and you get the repeat hour that comes up here shortly, I think you'll get a pretty good idea of what happened. It was horrendous. It still is really going on. Still really is going on. Wildcard line, you're on the air. Hi,
 
 [03:12:33] Caller 23:  
 Let me get the radio turned down here, Art. Good morning.
@@ -2265,7 +2265,7 @@ Let me get the radio turned down here, Art. Good morning.
 Good morning.
 
 [03:12:35] Caller 23:  
-Say, Art, what's your feeling on this? I mean, you know, as you look at the Y2K, the whole disagreement up there, as I understand, it's fair trade versus.
+Say, Art, what's your feeling on this? I mean, you know, as you look at the Y2K, the whole disagreement up there, as I understand, it's fair trade versus free trade.
 
 [03:12:45] Art Bell:  
 Are you talking about WTO or Y2K?

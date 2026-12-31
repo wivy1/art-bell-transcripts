@@ -659,7 +659,13 @@ Well, time travel to the future is possible. Einstein showed that in 1905, movin
 Well, that would be one way. That would be one way, but of course we can't go that fast just yet, can we?
 
 [00:44:50] J. Richard Gott III:  
-Well, well, you know, we send protons at speeds faster than that in our particle accelerators, and so speeds that fast are certainly possible, and it's a matter of money
+Well, well, you know, we send protons at speeds faster than that in our particle accelerators, and so speeds that fast are certainly possible, and-
+
+[00:45:01] Art Bell:  
+For human beings?
+
+[00:45:02] J. Richard Gott III:  
+It's a matter of money.
 
 [00:45:03] Art Bell:  
 For human beings, you mean?

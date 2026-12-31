@@ -986,10 +986,10 @@ The Hale-Bopp comet, he refers to Dannion.
 Well, if you look at the Hopi Indians, you look at what the Hopi Indian tradition and prophecy. When you die a couple of times, you really start looking at those issues. You look at the Hopi Indian and the Native American culture. Then this comet signifies a very important event in the transition of spirituality, the second coming or the end of the world as we know it? And so, if in the hope in the Native American tradition, yes, I think it's significant within the context of the fact that we all are growing. This is that time. This is that chosen time for growth, expansion, combination, control, or subservience. So, sure, it is just one more of the keys and factors that each person identifies spiritually. That this is that time.
 
 [01:44:45] Art Bell:  
-All right. First,
+All right. First-
 
 [01:44:46] Dannion Brinkley:  
-Talking to someone from the homeland.
+Nice talking to someone from the homeland, too.
 
 [01:44:48] Art Bell:  
 Yes, indeed. First-time caller line. You're on the air with Dannion Brinkley. Hello.

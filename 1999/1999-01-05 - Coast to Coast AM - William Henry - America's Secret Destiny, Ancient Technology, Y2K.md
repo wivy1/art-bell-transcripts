@@ -2349,13 +2349,19 @@ Hi, Kevin.
 Yeah, I got a couple of problems with a couple of things that he said. One of the first things I noticed earlier, he was mentioning the number 22, and that being the number of chromosomes. I personally am Homo sapiens, and I believe I have 23 chromosome pairs. I want to make sure we're the same species.
 
 [02:38:05] William Henry:  
-That's right.
+He's right.
 
 [02:38:06] Caller 14 (Kevin):  
-But anyway,
+But anyway-
 
 [02:38:08] Art Bell:  
-So you simply hold it, William. You simply got that wrong.
+So you simply-
+
+[02:38:08] Caller 14 (Kevin):  
+A lot of-
+
+[02:38:09] Art Bell:  
+Hold it. William, you simply got that wrong?
 
 [02:38:12] William Henry:  
 No, Sitchin uses the 22 number plus the - there's an additional Y chromosome as well.

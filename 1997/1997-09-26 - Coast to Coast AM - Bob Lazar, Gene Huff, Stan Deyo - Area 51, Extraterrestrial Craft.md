@@ -1604,7 +1604,25 @@ Of course, I understand how it derives the strength. Yes.
 So yes, it's very easy to collapse one way, but that's one simple thing I thought would find uses somewhere somehow. Something that could be made right now. In fact, I've fashioned one out of thin metal. I have absolutely no use for it, but it's just one of those strange things. I've never seen anything like it, and it's certainly something that could be, I don't know, used in some sort of architecture somewhere.
 
 [02:33:56] Art Bell:  
-Now the craft you were in had all of its the generator, the amplifier, right. This was all on the first level. Everything was intact.
+Now the craft you were in had all of its- the generator, the amplifier-
+
+[02:34:02] Bob Lazar:  
+Right.
+
+[02:34:03] Art Bell:  
+All of-
+
+[02:34:03] Bob Lazar:  
+This was all on the-
+
+[02:34:04] Art Bell:  
+Everything-
+
+[02:34:04] Bob Lazar:  
+First level.
+
+[02:34:05] Art Bell:  
+Everything was intact.
 
 [02:34:07] Bob Lazar:  
 Absolutely.

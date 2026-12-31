@@ -602,7 +602,19 @@ The fact is that just because I prove a pattern could be due to chance doesn't m
 Well, everybody shoves around numbers, though. I remember before the last examination, we had people on who said they would stake their reputations. Tom Van Flandern was one that these objects were not natural. We had people quoting odds of billions, billions to one, and so I just thought the other side deserves some examination if there is a mathematical other side. Now, obviously, when bring somebody on, if it turns into an ad hominem type attack, then it's easy to recognize for what it is. It's either a good scientific argument against what you're saying or not, right?
 
 [00:34:33] Richard C. Hoagland:  
-The problem with Greenberg is he's still stuck back at the water's edge. You know, he is not acknowledging at all that, for instance, one of the key geometric numbers that comes out of this Cydonia work is 19.5. That number, that angle, is showing up over and over and over again in fields of inquiry light years from Cydonia. I don't. I don't necessarily disprove that. Generate that geometry is irrelevant to what that geometry can be used to predict. And the fact that that geometry predicts fundamental astrophysical phenomenon, which we now observe, such as major vorticular cyclonic activity at 19.5 latitude on planets ranging from Jupiter, Neptune, you know, peak latitude of sunspots. There are star spots. You know that other stars have sunspots.
+The problem with Greenberg is he's still stuck back at the water's edge. You know, he is not acknowledging at all that, for instance, one of the key geometric numbers that comes out of this Cydonia work is 19.5. That number, that angle, is showing up over and over and over again in fields of inquiry light years from Cydonia.
+
+[00:34:55] Art Bell:  
+I don't necessarily disagree with that.
+
+[00:34:55] Richard C. Hoagland:  
+So the fact that he can randomly generate that geometry is irrelevant to what that geometry can be used to predict. And the fact that that geometry predicts fundamental astrophysical phenomenon, which we now observe, such as major vorticular cyclonic activity-
+
+[00:35:16] Art Bell:  
+Yep.
+
+[00:35:16] Richard C. Hoagland:  
+At 19.5 latitude on planets ranging from Jupiter, Neptune, you know, peak latitude of sunspots. There are star spots. You know that other stars have sunspots.
 
 [00:35:28] Art Bell:  
 Well, sure they do.
@@ -1655,7 +1667,13 @@ Of getting worse
 Of getting worse.
 
 [01:38:22] Art Bell:  
-Well, and at the present given rates of change, right? The question now continues. At present, rates of change, Richard. At what point would we reach, in your opinion, a cutoff where human life, fairly fragile in this environment, is no longer sustainable?
+Well, and at the present given rates of change.
+
+[01:38:27] Richard C. Hoagland:  
+Yep.
+
+[01:38:28] Art Bell:  
+All right. The question now continues. At present rates of change, Richard. At what point would we reach, in your opinion, a cutoff where human life, fairly fragile in this environment, is no longer sustainable?
 
 [01:38:48] Richard C. Hoagland:  
 Well, looking at the past, looking at the long record of life on Earth, we find all kinds of interesting stuff that's happened.
@@ -2372,13 +2390,13 @@ Right?
 Yes.
 
 [02:23:39] Richard C. Hoagland:  
-Okay. The equivalent simple mathematical description of the hyperdimensional model is the angular momentum equivalence. In other words, we have found that the energy coming from other dimensions into this dimension seems to be proportional to simple total angular momentum. And I have produced a graph where I've looked at numbers from all over the solar system, and I'm trying to extend it now beyond as we get data from Hubble and other instrumentation. That I can graph on this beautiful, you know, two axis sheet of paper showing a nice straight line plot between the momentum of an object and the amount of internal energy it manifests from hyperdimensional physics, and it's pretty neat. It's pretty linear. It really seems to track. And I have been working on this for years since well 10 years since '88. In the next book, and maybe sooner on the web, you know, if I get it in the form that I really like, and other people can critique it, because I want to chop this around to people that know physics and
+Okay. The equivalent simple mathematical description of the hyperdimensional model is the angular momentum equivalence. In other words, we have found that the energy coming from other dimensions into this dimension seems to be proportional to simple total angular momentum. And I have produced a graph where I've looked at numbers from all over the solar system, and I'm trying to extend it now beyond as we get data from Hubble and other instrumentation. That I can graph on this beautiful, you know, two axis sheet of paper showing a nice straight line plot between the momentum of an object and the amount of internal energy it manifests from hyperdimensional physics, and it's pretty neat. It's pretty linear. It really seems to track. And I have been working on this for years since well 10 years since '88. In the next book, and maybe sooner on the web, you know, if I get it in the form that I really like, and other people can critique it, because I want to shop this around to people that know physics and-
 
 [02:24:42] Art Bell:  
 Sure.
 
 [02:24:43] Richard C. Hoagland:  
-other things. I will put this out there because this is kind of the predictive model. That's why I can come on your show and talk about all of these disparate things that you have generally lumped into this book of yours, which is a pretty neat book called The Quickening, that appear to be separate are in fact linked by this unifying model to be tested and tested and tested. I'm not sitting here tonight saying this is it, guys. I'm saying maybe it could be it, and we need to look closer and harder. And for God's sake, let's get rid of this damn secrecy, which is going to kill us.
+Other things. I will put this out there because this is kind of the predictive model. That's why I can come on your show and talk about all of these disparate things that you have generally lumped into this book of yours, which is a pretty neat book called The Quickening, that appear to be separate are in fact linked by this unifying model to be tested and tested and tested. I'm not sitting here tonight saying this is it, guys. I'm saying maybe it could be it, and we need to look closer and harder. And for God's sake, let's get rid of this damn secrecy, which is going to kill us.
 
 [02:25:18] Art Bell:  
 Well, let's talk for a second about this Type Zero, Type One thing. The lead news item this hour is: Pakistan has completed most preparations for testing a nuclear weapon. That's from U.S. intelligence. India, as you know, tested five a couple weeks ago. The fight between India and Pakistan along the disputed Kashmiri border continues with artillery and mortar fire. Now, I see a possible setup there. How about you?
@@ -2684,19 +2702,43 @@ I come from a school of thought where we buck the traditional system or academia
 This sounds like a long argument, and there's the end of the show bumper music coming on here, guys.
 
 [02:39:06] Caller 5:  
-Well, Richard, it's really truly an honor for two minds to meet and Art, your forum. You know, for here to eternity. I'm sure we're recorded on the cosmic.
+Well, Richard, it's really truly an honor for two minds to meet and Art, your forum, it was meant to be. And, you know, for-
 
-[02:39:19] Art Bell:  
-You know, it's going to be out there forever. Well, it'll keep going anyway
+[02:39:15] Art Bell:  
+Well-
 
-[02:39:25] Caller 5:  
-If contact was right. All right, sure we made that contact.
+[02:39:15] Caller 5:  
+For here to eternity. I'm sure we're recorded on the cosmic- You know, it's going to be out there forever.
+
+[02:39:20] Art Bell:  
+Well, it'll keep going anyway if Contact was right.
+
+[02:39:24] Caller 5:  
+Yeah.
+
+[02:39:24] Art Bell:  
+All right.
+
+[02:39:24] Caller 5:  
+I'm sure we made that contact.
 
 [02:39:25] Art Bell:  
-All right, thank you very much, and take care, and Richard, we are at the end of it here. Already, already. So, very good as always. I certainly appreciate your being here, and it will be until next time.
+All right, thank you very much, and take care, and Richard, we are at the end of it here.
+
+[02:39:30] Richard C. Hoagland:  
+Already?
+
+[02:39:31] Art Bell:  
+Already. So, very good as always. I certainly appreciate your being here, and it will be until next time.
 
 [02:39:39] Richard C. Hoagland:  
 The feeling is mutual, Art.
 
 [02:39:41] Art Bell:  
-Take care, Richard. You too. Good night. All right, that's it, folks. We are woefully and completely out of time. So thank you all. Something for you all to think about, whether it's as the conventional scientists say or as the unconventional says, and it could easily be that way. I'd be the last to deny that. For tonight, though, that's it from the High Desert. Good night.
+Take care, Richard.
+
+[02:39:42] Richard C. Hoagland:  
+You too.
+
+[02:39:42] Art Bell:  
+Good night. All right, that's it, folks. We are woefully and completely out of time. So thank you all. Something for you all to think about, whether it's as the conventional scientists say or as the unconventional says, and it could easily be that way. I'd be the last to deny that. For tonight, though, that's it from the High Desert. Good night.

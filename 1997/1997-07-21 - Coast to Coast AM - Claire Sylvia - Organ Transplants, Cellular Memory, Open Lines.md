@@ -1294,7 +1294,13 @@ No, I mean I understand when he left Washington for New York.
 All right, but well, see what they don't say in the film is he, I mean, you know, the crash I'm talking about, like 10, 15 years ago, when that plane crashed into the Potomac.
 
 [01:07:32] Art Bell:  
-I really don't. But you don't remember that. What is your point?
+I really don't, but anyw-
+
+[01:07:33] Caller 20:  
+You don't remember that?
+
+[01:07:34] Art Bell:  
+What is your point?
 
 [01:07:35] Caller 20:  
 Well, anyways, how on the air Howard Stern called whatever airline had you know whatever airline's plane crashed, called them up on the air and said, "How much is a plane ticket from Florida to the Potomac River?"
@@ -1714,10 +1720,10 @@ Slowed it up.
 Yeah, yeah. I was at the use of that drug, which then gave those three years gave me time to get things in order with my teenage daughter, figuring out what you know what would what we would do in case I didn't make it through her high school years, where she would want to live. I was very honest with her. Brought in her father, my ex-husband, and a psycho spiritual healer. We talked about things. I taught her about bank accounts and all kinds of things that she needed to know.
 
 [01:25:34] Art Bell:  
-Life about life, and
+Life. About life.
 
 [01:25:36] Claire Sylvia:  
-I did a lot of psychospiritual healing and a lot of holistic kinds of health.
+Life. And I did a lot of psychospiritual healing and a lot of holistic kinds of health.
 
 [01:25:43] Art Bell:  
 I would do the same thing. If faced with a fatal disease like cancer or anything else, I would try what the doctors had to offer. But then I think I would try any alternative method I could glom onto as well.
@@ -1840,10 +1846,10 @@ How long were you on the table?
 Five and a half hours.
 
 [01:34:29] Art Bell:  
-Five and one half hours, and so they had to open you up, remove two lungs. They
+Five and one half hours, and so they had to open you up, remove two lungs, and-
 
 [01:34:35] Claire Sylvia:  
-Sawed me in half.
+They sawed me in half.
 
 [01:34:36] Art Bell:  
 What?
@@ -3175,7 +3181,13 @@ It is Tuesday and it's 5:21 p.m. and late in the afternoon.
 All right, call us again, will you please?
 
 [02:58:48] Caller 36 (Betty Story):  
-I certainly will. Oh, one more thing. What my name is? My name is Betty Story, and as I said, I'm from Sacramento, and I'd like to say hello to my family. I haven't seen them for so long. I think they've forgotten what I look like.
+I certainly will.
+
+[02:58:49] Art Bell:  
+Oh, one more thing. What-
+
+[02:58:49] Caller 36 (Betty Story):  
+And by the way, my name is- My name is Betty Story, and as I said, I'm from Sacramento, and I'd like to say hello to my family. I haven't seen them for so long. I think they've forgotten what I look like.
 
 [02:58:59] Art Bell:  
 Well, Betty, I let your last name go out, which I normally don't do, but they we are of course aired in Sacramento, and I imagine your family is either hearing you or will hear about it. Thank you.
@@ -3184,7 +3196,7 @@ Well, Betty, I let your last name go out, which I normally don't do, but they we
 Oh, great! Thank you, Art.
 
 [02:59:12] Art Bell:  
-Take from the special economic zone in China. Well, well, well. How interesting. Hear what she said about the trucks. I'd like to get a copy of that videotape. Actually, I've got my own. It is the most shocking thing you've ever seen in your whole life. The amount of commerce coming across the border is not to be believed until you see it. Anyway, if you are outside the country, someplace or another, we do have a toll-free international line, and the way you utilize it is to call the AT&T operator. Actually, there are two ways. You can get the country code, the AT&T code, the AT&T country code for whatever country you're in. Dial that, or failing that, just get the AT&T operator and have her call 800-893-0903. That's 800-893-0903, and we will pay for the call on this end, even all the way from China.
+Take care. From the special economic zone in China. Well, well, well. How interesting. Hear what she said about the trucks. I'd like to get a copy of that videotape. Actually, I've got my own. It is the most shocking thing you've ever seen in your whole life. The amount of commerce coming across the border is not to be believed until you see it. Anyway, if you are outside the country, someplace or another, we do have a toll-free international line, and the way you utilize it is to call the AT&T operator. Actually, there are two ways. You can get the country code, the AT&T code, the AT&T country code for whatever country you're in. Dial that, or failing that, just get the AT&T operator and have her call 800-893-0903. That's 800-893-0903, and we will pay for the call on this end, even all the way from China.
 
 [03:00:26] Art Bell:  
 Wildcard. Wildcard line, you're on the air. Hi.
@@ -3319,7 +3331,7 @@ Hi, Art.
 Yes.
 
 [03:10:46] Caller 39:  
-Oh, we've got a leg here or something. Yeah, I'm happy to reach you. I want to tell you I really enjoyed Dannion Brinkley last night.
+Oh, we've got a lag here or something. Yeah, I'm happy to reach you. I want to tell you I really enjoyed Dannion last night.
 
 [03:10:53] Art Bell:  
 Ah, thank you.

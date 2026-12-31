@@ -248,7 +248,7 @@ Well, Art. It's. The horrible thing is that those places, like I wouldn't live i
 Sure would. You know, a lot of people have been sitting back. I think, kind of thinking silently, perhaps. Well, you know what? This is centuries away.
 
 [00:33:32] Whitley Strieber:  
-It's not.
+It's not. Here now.
 
 [00:33:33] Art Bell:  
 Not going to bother me. Not going to bother my children. Wrong. Wrong. It is, and it may account for the loss of many highly populated countries. And I suppose some could shrug at the loss of 80 million in Bangladesh as an example.

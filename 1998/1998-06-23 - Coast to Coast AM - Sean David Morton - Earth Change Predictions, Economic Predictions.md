@@ -1337,7 +1337,13 @@ And in it says so much of the Great Pyramid, the function of the Queen's Chamber
 Well, exact. The Queen's Chamber has to do with the material path.
 
 [02:13:22] Caller 9 (Dan):  
-We're talking about exactly dense materialism versus a higher octave.
+We're talking about-
+
+[02:13:23] Sean David Morton:  
+There's three paths in the-
+
+[02:13:24] Caller 9 (Dan):  
+Exactly, dense materialism versus a higher octave.
 
 [02:13:29] Art Bell:  
 Okay, I hate to push it here, but we're about out of time here.

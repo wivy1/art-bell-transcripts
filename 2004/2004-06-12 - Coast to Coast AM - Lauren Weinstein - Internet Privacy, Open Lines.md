@@ -1901,7 +1901,13 @@ Yeah.
 Is that probably applicable here?
 
 [02:35:26] Lauren Weinstein:  
-I think it may well be applicable if we assume enough exposure and understanding of the issues and technology involved. Unfortunately, if people haven't had the time, and this is what usually happens, people have lives; they're busy. They don't have the time to read all the fine print and the click-through licenses and all these sorts of things. So they have to make their decisions in a lot of cases based on hype, and then you don't necessarily get good decisions. But if people had the true story, and that's why I'm so glad that you've devoted this show to this topic tonight and this morning. It's this kind of discussion that helps to give people enough to go out there and look for more if they're interested and really get to understand these issues, and that's where we can really start to move in what I think would be the right direction.
+I think it may well be applicable if we assume enough exposure and understanding of the issues and technology involved. Unfortunately, if people haven't had the time, and this is what usually happens, people have lives; they're busy. They don't have the time to read all the fine print in the-
+
+[02:35:44] Art Bell:  
+That's right.
+
+[02:35:44] Lauren Weinstein:  
+In the click-through licenses and all these sorts of things. So they have to make their decisions in a lot of cases based on hype, and then you don't necessarily get good decisions. But if people had the true story, and that's why I'm so glad that you've devoted this show to this topic tonight and this morning. It's this kind of discussion that helps to give people enough to go out there and look for more if they're interested and really get to understand these issues, and that's where we can really start to move in what I think would be the right direction.
 
 [02:36:17] Art Bell:  
 Otherwise, it's head in the sand time.

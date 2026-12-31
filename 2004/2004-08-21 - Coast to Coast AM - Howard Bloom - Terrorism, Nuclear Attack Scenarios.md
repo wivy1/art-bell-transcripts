@@ -175,8 +175,8 @@ Yep. I know. I know.
 [00:31:06] Caller 2 (Ryan):  
 They're calling these towns now micropolises, not metropolises, but micropolises.
 
-[00:31:14] Art Bell:  
-In other words, a little thing that's about to get big fast.
+[00:31:12] Art Bell:  
+Micropolises. In other words, a little thing that's about to get big fast.
 
 [00:31:19] Caller 2 (Ryan):  
 Not yet, but the business they set up on the outskirts, so they will be in downtown once it expands.

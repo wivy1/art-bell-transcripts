@@ -1214,10 +1214,10 @@ Mm-hmm. Yes.
 And how much agreement is there with you, professor?
 
 [01:55:46] Richard Massey:  
-Agreement?
+Agreement for what? I mean, among astronomers?
 
 [01:55:47] Art Bell:  
-I mean, your colleagues. In other words, when you write on your what you think about dark matter and what you think you have discovered, is there a general agreement?
+Your colleagues. In other words, when you write on your what you think about dark matter and what you think you have discovered, is there a general agreement?
 
 [01:55:58] Richard Massey:  
 Yeah, yeah, yeah, yeah. It's now becoming the crucial thing about dark matter is it doesn't just explain one phenomenon. It doesn't just explain spinning galaxies, or it doesn't just explain the universe being held together, or the Bullet Cluster behaving in a certain way, or the early universe collapsing into form these filaments. It explains very, very many different things, and that's the that's a really crucial aspect of dark matter, and why it's become so widely accepted, is that scientifically it's really important that any sort of explanation that you invoke explains more than it's intrinsically complex. So dark matter explains lots of different phenomena altogether, and so there and and it really works as a very coherent picture as a whole, because it explains lots of things. People are generally widely accepted. I mean, of course, you know, when it was first introduced and it's explaining one thing away, then everybody was skeptical. Why would you invent something some mysterious new substance that's invisible? Yeah, right. Of course, nobody believed that. Yeah. Well, as time has gone, it seems that lots and lots and lots of different phenomena have been explained by this dark matter. That is why scientists are now widely believing that, as mysterious and unbelievable as it is, it really is the best explanation for all these different different stories.

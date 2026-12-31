@@ -907,13 +907,19 @@ They didn't see it at all? I mean, I noticed them backing away, but -
 No, these guys were doing a mariachi extravaganza show, you know, for cable TV there in Mexicali, and they had no idea. They, you know, they passed them off as insects. I was there at that location. We actually set up lights in April, and I could actually see them with the naked eye zipping by. We caught a lot of them on video, and it was just like they're so freaking fast, man! How do you catch one of these things? But I saw them there at that same location. It's another habitat, I feel.
 
 [01:02:00] Caller 1 (Susan):  
-Well, it's just interesting that a swallow or a bird would notice it and chase it down,
+Well, it's just interesting that a swallow or a bird would notice it and chase it down.
 
 [01:02:05] Art Bell:  
 Or a cat? How about a cat?
 
 [01:02:07] Jose Escamilla:  
-And how about that? I've got footage coming from Pennsylvania from a gentleman that videotaped his cat. The last time I was on Art Bell was last July, and this guy said I'm going to set up my camera with my cat because he's always doing crazy things. And he sent me an email saying, Jose, I caught a rod that my cat was chasing, and he couldn't catch it. And I'm still waiting to see the footage. I mean, this is all I've gotten over emails. Okay, so until I get the footage and visualize it myself, I really can't present it. But according to this guy, he said, "Hey, I followed Art's, you know, Art's groove there. I set up the camera, and sure enough, I caught a rod inside the house that my cat was jumping at." So -
+And I've got footage com-
+
+[01:02:08] Caller 1 (Susan):  
+Yeah, how about that?
+
+[01:02:09] Jose Escamilla:  
+I've got footage coming from Pennsylvania from a gentleman that videotaped his cat. The last time I was on Art Bell was last July, and this guy said I'm going to set up my camera with my cat because he's always doing crazy things. And he sent me an email saying, Jose, I caught a rod that my cat was chasing, and he couldn't catch it. And I'm still waiting to see the footage. I mean, this is all I've gotten over emails. Okay, so until I get the footage and visualize it myself, I really can't present it. But according to this guy, he said, "Hey, I followed Art's, you know, Art's groove there. I set up the camera, and sure enough, I caught a rod inside the house that my cat was jumping at." So -
 
 [01:02:45] Caller 1 (Susan):  
 Hey, Art.

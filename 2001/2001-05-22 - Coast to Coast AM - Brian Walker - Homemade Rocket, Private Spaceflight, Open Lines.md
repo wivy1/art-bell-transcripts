@@ -1073,7 +1073,13 @@ Right. This is the. Let me scroll. Okay. This is the first capsule that came off
 Are you not accepting the first one?
 
 [01:16:00] Brian Walker:  
-No, I'll give a real brief explanation here about how this project is evolved. I first of all make no claims to being a genius or a rocket scientist or having all the answers. I'm just someone pursuing a dream, and my dream was to put myself into space.
+No, I've-
+
+[01:16:01] Art Bell:  
+No?
+
+[01:16:03] Brian Walker:  
+I'll give a real brief explanation here about how this project is evolved. I first of all make no claims to being a genius or a rocket scientist or having all the answers. I'm just someone pursuing a dream, and my dream was to put myself into space.
 
 [01:16:16] Art Bell:  
 Oh, all right.
@@ -2480,9 +2486,15 @@ Well, you're going to shock a lot of people if you do it. I mean, it's going to 
 Well, you know, it's funny because I get a lot of this. I get emails from people that tell me. In fact, I just got. I mean, the emails are pouring in. I'm looking on my computer screen here right now, and I'm getting lots of. Here's a good one. Good luck. I hope you make it. It's not think like a good Klingon. It was a good day to die.
 
 [02:22:13] Art Bell:  
-Well, actually, there is that. You know, there is that. I mean, in the back of your mind, always, any time you're going to do something like you're going to do, you've got to think a little that way. That look, I know what I'm doing. I know there is some inherent risk, and if I die, I die. Well, there's worse ways to go.
+Well, actually, there is that. You know, there is that. I mean, in the back of your mind, always, any time you're going to do something like you're going to do, you've got to think a little that way. That look, I know what I'm doing. I know there is some inherent risk, and if I die, I die.
 
-[02:22:37] Brian Walker:  
+[02:22:36] Brian Walker:  
+Well-
+
+[02:22:37] Art Bell:  
+There's worse ways to go.
+
+[02:22:38] Brian Walker:  
 Exactly right. And the thing is, is I have no desire to hasten. And when it comes time to launch, if I get that feeling that things aren't right, I just won't go. I mean, fortunately, I have the option to say no. It isn't right. I'm not going to do it because this is not.
 
 [02:22:56] Art Bell:  

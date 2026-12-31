@@ -2198,10 +2198,10 @@ Yeah, and "skin" is actually slang for "I conned or I fooled them." But you know
 Yes.
 
 [01:49:53] David John Oates:  
-Quite an amazing reversal. Let me see now. Oh, you know, we did a couple on the Queen a while back, and the death of Princess Di. You know, I'm just running down my page here, seeing what we're
+Quite an amazing reversal. Let me see now. Oh, you know, we did a couple on the Queen a while back, and the death of Princess Di. You know, I'm just running down my page here, seeing what we're-
 
 [01:50:07] Art Bell:  
-Whatever you've got. That's hot.
+That's fine. Whatever you've got that's hot.
 
 [01:50:09] David John Oates:  
 Seeing what we've got. Okay, this is the Queen on the death of Princess Di.

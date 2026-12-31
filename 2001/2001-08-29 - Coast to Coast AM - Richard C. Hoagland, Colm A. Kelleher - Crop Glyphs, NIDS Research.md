@@ -484,7 +484,7 @@ Actually, it was over the holiday weekend, so
 Oh great for everybody's sake. Good.
 
 [00:49:41] Colm Kelleher:  
-Yeah, exactly. So he put it on dry ice and kept it in his freezer for a few days, and then sent it to us. And we immediately, on receipt, we put it into a minus 85-degree freezer, which really flash froze it and stopped the decomposition because the whole deal is to try to get biologically viable samples, and decomposition reverses that whole thing. So we flash froze it, and then we got samples of the greenish tissue under the jaw, we have sent them out to a lab to be looked at, and so far the feedback has been very, very preliminary. That there does seem to be some difference with the green substance, but we haven't nailed down anything in terms of actual molecules that are in there. Oh, that's what we're hoping to do.
+Yeah, exactly. So he put it on dry ice and kept it in his freezer for a few days, and then sent it to us. And we immediately, on receipt, we put it into a minus 85-degree freezer, which really flash froze it and stopped the decomposition because the whole deal is to try to get biologically viable samples, and decomposition reverses that whole thing. So we flash froze it, and then we got samples of the greenish tissue under the jaw, we have sent them out to a lab to be looked at, and so far the feedback from the lab has been very, very preliminary. That there does seem to be some difference with the green substance, but we haven't nailed down anything in terms of actual molecules that are in there. Oh, that's what we're hoping to do.
 
 [00:51:24] Art Bell:  
 Is the lab saying it is biological? The green substance is it biological, part of that animal in some way or external?

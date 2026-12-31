@@ -1498,13 +1498,13 @@ Well, the French are using essentially a modified Westinghouse pressurized water
 Okay, Chris, in Texas, you're on the air with Paul Gunter.
 
 [03:11:49] Caller 14 (Chris):  
-How dare you have this dirty, disgustinger on the air? This Chris, I am one of J.C.'s disciples. I am in charge of the Texas French clan.
+How dare you have this dirty disgustator on the air? This Chris, I am one of J.C.'s disciples. I am in charge of the Texas French clan.
 
 [03:11:59] Art Bell:  
 All right, fine. Do you have it? Do you have a question for my guest, Mister Disciple?
 
 [03:12:03] Caller 14 (Chris):  
-Yes, I do. How dare you decide to be one of release all of our nuclear secrets? What do you think is going to be the bad deal with our mutants?
+Yes, I do. How dare you decide to be one of release all of our nuclear secrets? What do you think, there's going to be some Godzillas or mutants?
 
 [03:12:11] Art Bell:  
 Off into the ether with you. Florida brings Matthew. Hi, Matthew.
@@ -1654,7 +1654,7 @@ Yeah. Well, I have to say that I've been involved in this since 1975, and I've s
 Now he also asked about a international fund, perhaps channeled through the United Nations or whatever, to deal with the problem in Japan.
 
 [03:22:08] Paul Gunter:  
-Yeah, well, you know, again, I was in Japan in Tokyo in December of 2012, at the same time that the United Nations International Atomic Energy Agency was in Koriyama in a promotional event to restart Japan's reactors, so the International Atomic Energy Agency arm of the United Nations is an active promoter for nuclear power. And even though the Japanese public and the political will right now has every reactor, all 50 reactors in Japan are closed, and there is a desperate effort for the Japanese government and the Japanese industry to get some of these reactors back online. But right now, all what was 50 they have four that are destroyed, and two Fukushima five and six will never come back online. So that's down to 48, but they are still trying to get a number of that 48 back online. And the UN arm is actively cheerleading Japan's restart of this dangerous technology.
+Yeah, well, you know, again, I was in Japan in Tokyo in December of 2012, at the same time that the United Nations International Atomic Energy Agency was in Koriyama in a promotional event to restart Japan's reactors, so the International Atomic Energy Agency arm of the United Nations is an active promoter for nuclear power. And even though the Japanese public and the political will right now has every reactor, all 50 reactors in Japan are closed, and there is a desperate effort for the Japanese government and the Japanese industry to get some of these reactors back online. But right now, all- what was 54, they are- they have four that are destroyed, and two Fukushima five and six will never come back online. So that's down to 48, but they are still trying to get a number of that 48 back online. And the UN arm is actively cheerleading Japan's restart of this dangerous technology.
 
 [03:23:43] Art Bell:  
 Okay, Steve in Indiana, your turn.

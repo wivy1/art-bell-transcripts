@@ -1922,10 +1922,16 @@ East of the Rockies, you're on the air. Hi. Hello. Going once, going twice. Gone
 Hi, this is Sam from Medford.
 
 [02:22:07] Art Bell:  
-Yes, sir. Oregon. Medford,
+Yes, sir.
 
 [02:22:08] Caller 12 (Sam):  
-Oregon. And I just called in because I've been on Mars.
+Oregon.
+
+[02:22:08] Art Bell:  
+Medford, Oregon.
+
+[02:22:09] Caller 12 (Sam):  
+And I just called in because I've been on Mars.
 
 [02:22:14] Art Bell:  
 Really?

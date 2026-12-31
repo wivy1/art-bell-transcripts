@@ -163,13 +163,7 @@ Had it been a dirigible, it would have come flaming down. So,
 Right, exactly. So anyway, the worst thing that happened was some of that flak came down in the mountains, San Gabriel Mountains, and set them on fire, and some houses got on fire because of the burning debris.
 
 [00:30:39] Art Bell:  
-Right. The Battle of Los Angeles.
-
-[00:30:41] Caller 2 (Bob):  
-All right.
-
-[00:30:41] Art Bell:  
-Well, thank you very much, Bob. As a matter of fact, I recall the newspaper headlines, anyway. East of the Rockies, you're on the air. Good morning.
+Right. The Battle of Los Angeles. All right. Well, thank you very much, Bob. As a matter of fact, I recall the newspaper headlines, anyway. East of the Rockies, you're on the air. Good morning.
 
 [00:30:48] Caller 3 (Kathleen):  
 Good morning to you. This is Kathleen, Houston.
@@ -952,7 +946,13 @@ Actually, I do, but in several different places. Human to human in transit. I ca
 Name them.
 
 [01:48:03] Edward A. Dames:  
-South Korea, Yalta, the and Crimea, Indonesia is a big one. Let's see: South Korea, Indonesia, Cambodia, Thailand, Vietnam. These were these are where a total of 100 people have died. 100 human cases alone. This thing, you have to think of a virus as a single organism with a brain. If you think, if those of your listeners are familiar with Rupert Sheldrake's idea of a morphogenetic field, these viruses are talking to each other. It's a multi pronged attack. They're want food, and the food is mammals. That's what they eat. They eat us and they eat birds. Okay, that's how they survive. And it's a very, very intelligent organism. It isn't just one microbe swimming around in some of these bloodstream eating cells. It's an entire organism, a holistic gestalt.
+South Korea, Yalta, the and Crimea, Indonesia is a big one. Let's see: South Korea, Indonesia, Cambodia, Thailand, Vietnam. These were these are where a total of 100 people have died. 100 human cases alone. This thing, you have to think of a virus as a single organism with a brain. If you think, if those of your listeners are familiar with Rupert Sheldrake's idea of a morphogenetic field, these viruses are talking to each other. It's a multi pronged attack. They want food, and the food is mammals. That's what they eat. They eat us.
+
+[01:48:51] Art Bell:  
+Mm-hmm.
+
+[01:48:51] Edward A. Dames:  
+And they eat birds. Okay, that's how they survive. And it's a very, very intelligent organism. It isn't just one microbe swimming around in somebody's bloodstream eating cells. It's an entire organism, a holistic gestalt.
 
 [01:49:09] Art Bell:  
 And do you see man coming up with a viable defense against this?

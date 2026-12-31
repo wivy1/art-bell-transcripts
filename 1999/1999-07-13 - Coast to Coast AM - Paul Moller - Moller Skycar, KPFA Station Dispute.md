@@ -826,7 +826,13 @@ And you drove an Avanti.
 Oh yes.
 
 [00:47:41] Caller 2 (Annel):  
-Car, and you had a silver flying saucer in your garage that blew me away when I walked in there to take care of your kitties. I was just a kid.
+Car, and you had a silver flying saucer in your garage.
+
+[00:47:46] Paul Moller:  
+That's correct.
+
+[00:47:46] Caller 2 (Annel):  
+That blew me away when I walked in there to take care of your kitties. I was just a kid.
 
 [00:47:51] Art Bell:  
 Excuse me, Doctor. You had a silver flying saucer?
@@ -1433,6 +1439,9 @@ Wow.
 
 [01:16:12] Caller 9:  
 Well, is there any provision for the vehicles for people that live in wooded areas that might not have direct access to a vertical takeoff?
+
+[01:16:21] Art Bell:  
+Huh.
 
 [01:16:21] Paul Moller:  
 Well, it wouldn't take much of an area, would it, to just to clear out? You know, if you cleared out an area of 15 feet or, say, 20 feet long by 10 feet wide, you could take off. Certainly, something.

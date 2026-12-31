@@ -3294,10 +3294,16 @@ Who's Bob Green?
 Or Crane, I mean.
 
 [02:36:38] Art Bell:  
-Bob Crane. Yeah. Oh, I've had Bob on many.
+Bob Crane?
+
+[02:36:39] Caller 50 (Brad):  
+Yeah.
+
+[02:36:39] Art Bell:  
+Oh, I've had Bob on many times.
 
 [02:36:41] Caller 50 (Brad):  
-Really?
+Have you really?
 
 [02:36:42] Art Bell:  
 Oh, yes.

@@ -1827,7 +1827,13 @@ And I'm hearing a lot of static here. Are you getting it?
 No.
 
 [02:08:13] Caller 22 (Joe):  
-Okay, great. No. I think that you're probably not a bad Christian. I think that you're probably just an intelligent man who knows enough to know that you don't have all of the answers, and you keep an open mind about whatever information there might be.
+Okay, great.
+
+[02:08:14] Art Bell:  
+No.
+
+[02:08:15] Caller 22 (Joe):  
+I think that you're probably not a bad Christian. I think that you're probably just an intelligent man who knows enough to know that you don't have all of the answers, and you keep an open mind about whatever information there might be.
 
 [02:08:30] Art Bell:  
 Well, I hope that's true. Either that, or I'm somewhere between a bad Christian and the Antichrist.

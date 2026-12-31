@@ -185,10 +185,10 @@ Why?
 Because if you run scared or if you get worried, you panic and you lose your composure, and that's what they want.
 
 [00:10:37] Art Bell:  
-And you make mistakes, right?
+And you make mistakes.
 
 [00:10:38] Bruce Wallace:  
-Like this evening, we went you know down the street to a fast food restaurant. On the way back, we were going through an intersection where on the green light, and there wasn't heavy traffic or anything, but a vehicle came along and just blatantly ran a red light in an attempt to ram my car.
+Right. Like this evening, we went you know down the street to a fast food restaurant. On the way back, we were going through an intersection where on the green light, and there wasn't heavy traffic or anything, but a vehicle came along and just blatantly ran a red light in an attempt to ram my car.
 
 [00:11:11] Art Bell:  
 Well, then you are. I repeat, even though you say you're not, because you've not made a mistake. That's a close call. That's a close call.

@@ -1985,7 +1985,7 @@ The other thing that happened is that I got called before you and I hitched up, 
 Yes,
 
 [01:43:20] Richard C. Hoagland:  
-Yeah. All the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape. To date, then was done by CBN, by the Christian Broadcasting Network, by Pat Robertson, *The 700 Club*.
+Yeah. All the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape. To date, then was done by CBN, by the Christian Broadcast Network, by Pat Robertson, *700 Club*.
 
 [01:43:39] Michael Heiser:  
 What do you make of that, Art?
@@ -2152,7 +2152,7 @@ No.
 [01:55:03] Michael Heiser:  
 On Tuesday night here on Coast, George is going to have Hugh Ross on, and Hugh Ross is a very well known old Earth creationist, PhD astronomer, blah blah blah blah blah.
 
-[01:55:14] Unknown Speaker 4:  
+[01:55:14] Art Bell:  
 Right.
 
 [01:55:15] Michael Heiser:  
@@ -2860,10 +2860,16 @@ But what if, you know, I mean, the panel has to deal with what if we run head on
 If it didn't bother Aquinas, you know, I'll give you another name: C.S. Lewis. Very common name, very familiar across Christian, non-Christian perspectives. He actually wrote a trilogy:
 
 [02:35:51] Richard C. Hoagland:  
-Perelandra,
+Perelandra, Out of the Silent Planet.
 
-[02:35:51] Michael Heiser:  
-Out of the Silent Planet, Parallax, Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff. Is our Christian theologians have tackled
+[02:35:52] Michael Heiser:  
+Perelandra, Out of the Silent Planet, That Hideous Strength, where he dealt with this. I mean, this is old stuff.
+
+[02:35:58] Art Bell:  
+Is our-
+
+[02:35:59] Michael Heiser:  
+Christian theologians have tackled-
 
 [02:36:01] Art Bell:  
 Is our origin negotiable?

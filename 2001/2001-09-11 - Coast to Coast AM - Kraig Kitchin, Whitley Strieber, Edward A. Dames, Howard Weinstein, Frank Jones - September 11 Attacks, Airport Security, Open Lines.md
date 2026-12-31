@@ -1462,7 +1462,19 @@ Well, actually, what I'd like to do is first tell you when I first heard about t
 Sure.
 
 [01:55:09] Caller 22:  
-But you know, as time went on, and I changed the channel, I noticed everybody else was carrying it. So, what else I wanted to touch on was I was watching a little bit of TV here and there, and they had nobody had said anything, but there was this guest they had on. I can't remember the guy's first name, but his last name was Sick. The gentleman was like an advisor to Carter, Reagan, and them. And he was basically what he was talking about was you know he was talking about Bin Laden and everything. And he says you know that's all fine and dandy, but the gentleman there has basically all he's done in the past is car bombs, boat bombs, stuff like that. For so for him to do something like this, number one would have taken a lot of financial backing.
+But you know, as time went on, and I changed the channel, I noticed everybody else was carrying it. So, what else I wanted to touch on was I was watching a little bit of TV here and there, and they had nobody had said anything, but there was this guest they had on. I can't remember the guy's first name, but his last name was Sick. The gentleman was like an advisor to Carter, Reagan-
+
+[01:55:34] Art Bell:  
+Yes.
+
+[01:55:34] Caller 22:  
+And them.
+
+[01:55:35] Art Bell:  
+Yes, and?
+
+[01:55:35] Caller 22:  
+And he was basically what he was talking about was you know he was talking about Bin Laden and everything. And he says you know that's all fine and dandy, but the gentleman there has basically all he's done in the past is car bombs, boat bombs, stuff like that. For so for him to do something like this, number one would have taken a lot of financial backing.
 
 [01:55:59] Art Bell:  
 Well, he has a lot of money.
@@ -1582,7 +1594,7 @@ Right. To save some lives. But I'm almost 27. I don't know if that counts as you
 Well, you're young enough to be able to speak as one who's never seen America really in this situation before.
 
 [02:00:34] Caller 23 (Brandi):  
-Exactly. I called my mother when this first started happening. I was just before the Pentagon got hit, and she was just you know, Brandi, you need to calm down. There's no point in you getting so excited over all this and getting so upset. And I said, well, what's the point in, you know, somebody across the street from the World Trade Center getting upset? It doesn't do anybody any good. That's not the point. The point is, we've spent our whole lives believing that there's a measure of invulnerability in the U.S. We've never had, you know, an attack, civilians hurt like mad and killed, and the one time that we were invaded, we turned around and blasted the hell out of the ones that did it. And you know, we've got borders with friendly people, and you know, here we try so hard whenever we go to attack somebody, not to cause collateral damage and hurt civilians, and we try so hard, and that was the entire point. They took a plane planes full of people, full of gas, and crashed them into buildings that were full of people, and they knew that those buildings would be full of people, and that's why they did it when they did it. And I just I haven't I've only just about the past few hours got to the point where I feel like I can cry, you know. I've gotten I was just stunned and shaking for hours. I couldn't, you know. I felt like I should be crying because I did when Oklahoma City got blown up. But I just it's thousands of people. They were just at work, and some maniac. Because we, you know, wear blue jeans and we allow girls to run around uncovered, and you know, they just come over and blow up people. It's just unbelievable.
+Exactly. I called my mother when this first started happening. I was just before the Pentagon got hit, and she was just you know, Brandi, you need to calm down. There's no point in you getting so excited over all this and getting so upset. And I said, well, what's the point in, you know, somebody across the street from the World Trade Center getting upset? It doesn't do anybody any good. That's not the point. The point is, we've spent our whole lives believing that there's a measure of invulnerability in the U.S. We've never had, you know, an attack, civilians hurt like mad and killed, and the one time that we were invaded, we turned around and blasted the hell out of the ones that did it. And you know, we've got borders with friendly people, and you know, here we try so hard whenever we go to attack somebody, not to cause collateral damage and hurt civilians, and we try so hard, and that was the entire point. They took a plane planes full of people, full of gas, and crashed them into buildings that were full of people, and they knew that those buildings would be full of people, and that's why they did it when they did it. And I just I haven't I've only just about the past few hours got to the point where I feel like I can cry, you know. I've gotten I was just stunned and shaking for hours. I couldn't, you know. I felt like I should be crying because I did when Oklahoma City got blown up. But I just- it's unbel- thousands of people. They were just at work, and some maniac. Because we, you know, wear blue jeans and we allow girls to run around uncovered, and you know, they just come over and blow up people. It's just unbelievable.
 
 [02:02:34] Art Bell:  
 I agree completely with you. I haven't been able to cry yet. My wife has cried many times today, and I haven't been able to cry yet. Maybe that's a good thing.
@@ -1935,7 +1947,13 @@ Yes, Sean.
 And I was just listening to your comments about some of this, and one of the comments I have is if we should capture these guys alive. From what I understand, if we were like maybe condemn them to death by pigs or dogs or something, they would be denied the opportunity to paradise, and that would be something to scare them. I would think.
 
 [02:26:57] Art Bell:  
-Well, we don't do that kind of thing. That's the difference between them and us. We don't do that sort of thing. We do have capital punishment, but we don't let dogs tear people apart. I guess that's the- that is a main observable difference between what they do and what we do. We don't kill innocent civilians, or we try not to. When we do attack, we try to avoid killing innocents. Their whole purpose was to kill innocents.
+Well, we don't do that kind of thing.
+
+[02:27:00] Caller 31 (Sean):  
+I know.
+
+[02:27:00] Art Bell:  
+That's the difference between them and us. We don't do that sort of thing. We do have capital punishment, but we don't let dogs tear people apart. I guess that's the- that is a main observable difference between what they do and what we do. We don't kill innocent civilians, or we try not to. When we do attack, we try to avoid killing innocents. Their whole purpose was to kill innocents.
 
 [02:27:26] Caller 31 (Sean):  
 Oh, I know.

@@ -160,8 +160,8 @@ Right? Isn't it easily said, Mike, that you know God may have started the proces
 [00:33:36] Michael Heiser:  
 Yeah, and that's where most of these guys were. I mean, I think there may have been one or two that would be willing to say, it was sort of you know random. In other words, when you take that position that you just articulated that God started the process that involves a deliberate decision. You're speaking of God as a person making intelligent decisions and whatnot. And that's the common view for people who are in the sciences who happen to be Christians who accept evolution. There might have been one or two of these people that I knew that would have taken a step back even from that and made it a little more random, closer to what you would think of as a secular Darwin position. They were somewhere in between there. But I agree with you. I think that that idea, and then that the sub question is, tell me why God couldn't make that decision, you know. Tell me, right? Exactly. You know, how on what basis would you say that God is limited and kept from making that decision? And to me, that just kills the conversation. But you know, again, that that's me. So I'm not troubled by the idea that if there is this thing, this force of nature, you know, and in God's hand, you know, some providential thing that we call evolution, you know, maybe life evolved somewhere else, and then the discussion changes to well, you know, would God have a purpose in that? What would the point be? What's the relationship between that and us? And you know, you get into a whole a number of layers of other questions. But I don't think the discussion needs to stop with the first question, you know, about probability of evolution.
 
-[00:35:18] Art Bell:  
-Simply could have evolved from stardust. I mean, basically, stardust, mud puddles, lightning strikes, you name it, right?
+[00:35:17] Art Bell:  
+Or we simply could have evolved from stardust. I mean, basically, stardust, mud puddles, lightning strikes, you name it, right?
 
 [00:35:30] Michael Heiser:  
 Yeah, I mean, see that that is an issue because if I were to say that to again to one of my friends, you know, Professor So-and-So, he would say whatever. But someone who's sort of been trained to think that, well, the reason you know Art Bell is suggesting that, or the reason someone is saying that, is because they want me to accept the idea that you know I'm an extraterrestrial, or extraterrestrials are our space brothers, and in other words, they because they've sort of been conditioned to respond a certain way. They, you know, unfortunately will they won't really stop to think. Well, there's two or three or four or ten different ways to sort of look at this, and they'll kind of gravitate to the one they really dislike, you know, and then you know it becomes a real thing to fight over.
@@ -338,7 +338,7 @@ Yeah, because they're different people, and she just flagged you know again 8 of
 Okay, and my next question for you, Mike, would be the UFO community. In other words, when you came out with these findings, how did the UFO community react to it? Was there a lot of anger? Were people lashing out at you, or what happened?
 
 [01:00:36] Michael Heiser:  
-Well, it was mixed as you might expect. I unveiled this at a conference in Roswell, and Rich Dolan and I talked afterwards, and Rich was really enthusiastic about it. I mean, he more or less said this is the kind of thing that we need to be doing, and you know, I expect that from Rich. I think Rich is a serious researcher, and have a high regard for his commitment to doing real research. My biggest disappointment was actually Stan Friedman, because he didn't want to really hear anything about it. He, I think he somehow got my novel, you know, which is has a lot of you know, there's a lot of religious angle to it, and the whole UFO question, confused with this report because he just sort of went off on it, and I was a religious fundamentalist or something like that. It's like Stan, you it validates this other work you did. I think you might want to actually read the document and not get it confused with the novel. So it was mixed. You know, but that wasn't a surprise, and that's okay. I just wanted to-
+Well, it was mixed as you might expect. I unveiled this at a conference in Roswell, and Rich Dolan and I talked afterwards, and Rich was really enthusiastic about it. I mean, he more or less said this is the kind of thing that we need to be doing, and you know, I expect that from Rich. I think Rich is a serious researcher, and have a high regard for his commitment to doing real research. My biggest disappointment was actually Stan Friedman, because he didn't want to really hear anything about it. He, I think he somehow got my novel, you know, which is has a lot of you know, there's a lot of religious angle to it, and the whole UFO question, confused with this report because he just sort of went off on it, and I was a religious fundamentalist or something like that. It's like Stan, you it validates this other work you did. I think you might want to actually read the document and not get it confused with the novel. So it was mixed. You know, but that wasn't a surprise, and that's okay. I just wanted to try-
 
 [01:01:44] Art Bell:  
 Is it unfair, Mike, to suggest, as Stanton seemed to, that your religious background influenced you in some way? I mean, I think it's a fair question.
@@ -896,7 +896,7 @@ Hey, how you doing?
 Okay, sir, where are you?
 
 [02:15:07] Caller 4:  
-I'm in Philly,
+I'm in Philly.
 
 [02:15:09] Art Bell:  
 Philadelphia. Okay.
@@ -904,8 +904,14 @@ Philadelphia. Okay.
 [02:15:11] Caller 4:  
 Yeah.
 
-[02:15:11] Art Bell:  
-All right, Philadelphia.
+[02:15:11] Michael Heiser:  
+All right.
+
+[02:15:12] Caller 4:  
+Yeah.
+
+[02:15:12] Michael Heiser:  
+Philadelphia.
 
 [02:15:13] Caller 4:  
 Okay, my question is, when I listen to you, you know, with your theories and all in your beliefs, you know, biblical times and the Bible, it kills me that black people have been just excluded from everything. And then your source, which you probably would admit, is mostly lies and deception, and things have been taken out and added to it. So, where are you coming up with all this?

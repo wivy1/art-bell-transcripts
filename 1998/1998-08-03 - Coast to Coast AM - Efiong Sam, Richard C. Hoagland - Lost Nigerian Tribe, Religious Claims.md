@@ -707,7 +707,7 @@ All right. On that note, hold it right there. We're coming to the bottom of the 
 Ooh, people get so angry. You should read some of the faxes I have here. Present them with something that challenges whether it's baloney or not what they believe, and I'm telling you, they go totally, absolutely crackers bananas. That's it.
 
 [01:06:15] Art Bell:  
-We are talking now about two tribes, lost tribes. I believe we're talking about lost tribes of Israel, the Canaanites and the Edomites. I believe my guest is Nigerian Efiong Sam, and he says, God is here on Earth and now alive, and he is in one of these tribes. Is he in the Calabarians or the Edomites?
+We are talking now about two tribes, lost tribes. I believe we're talking about lost tribes of Israel, the Calabarians and the Edomites, I believe. My guest is Nigerian Efiong Sam, and he says, God is here on Earth and now alive, and he is in one of these tribes. Is he in the Calabarians or the Edomites?
 
 [01:06:45] Efiong Sam:  
 Oh, he's at Calabar.
@@ -2693,7 +2693,7 @@ Yeah. I'd like to hear you ask Father Malachi Martin that question. I'm telling 
 Well, let's see what the audience has for an answer.
 
 [02:47:58] Caller 21 (Harold):  
-Yeah. Another thing. I, excuse me. I, my father used to work for Curric. He was a sexton, and that's a glorified word for janitor.
+Yeah. Another thing. I, excuse me. I, my father used to work for church. He was a sexton, and that's a glorified word for janitor.
 
 [02:48:10] Art Bell:  
 Yeah.

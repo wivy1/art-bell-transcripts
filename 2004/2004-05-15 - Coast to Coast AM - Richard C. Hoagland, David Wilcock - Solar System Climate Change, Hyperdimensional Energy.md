@@ -1694,7 +1694,13 @@ Yes, but my question was, Richard, really, if we understood it to be of this mag
 Who is we, Kemosabe?
 
 [02:16:35] Art Bell:  
-Well, whatever group you imagine to be doing this would stop.
+Well-
+
+[02:16:35] Richard C. Hoagland:  
+Are you suppressing it?
+
+[02:16:36] Art Bell:  
+Whatever group you imagine to be doing this would stop.
 
 [02:16:39] Richard C. Hoagland:  
 How about the National Science Foundation? How about Science Magazine? How about Nature?

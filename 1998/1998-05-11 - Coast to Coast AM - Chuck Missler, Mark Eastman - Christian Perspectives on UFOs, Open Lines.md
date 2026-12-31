@@ -1153,13 +1153,13 @@ Well, see, that's we wanted to find out if this Balducci thing was real or if it
 Oh yes.
 
 [01:15:37] Chuck Missler:  
-And it was Balducci's remark he happened to allude, and I forgot the guy's name though. He's alluding to one of the experts or scientists, but he called him an MJ12 scientist, which I thought was interesting because if nothing else,
+And it was Balducci's remark he happened to allude, and I forgot the guy's name though. He's alluding to one of the experts or scientists, but he called him an MJ12 scientist, which I thought was interesting because if nothing else, if nothing else, it-
 
 [01:15:49] Art Bell:  
 Couldn't have been a slip of the tongue.
 
 [01:15:50] Chuck Missler:  
-It could have been.
+It could have been, or-
 
 [01:15:51] Art Bell:  
 No, no, no, no. It couldn't. Come on now, MJ12 scientist. That is not. That's not Freud at work somewhere there.
@@ -1513,7 +1513,7 @@ Right.
 But in doing the CAT scans and the rest at one of the prominent university clinics, they and they ask her when she had her bone biopsies, it turns out that in her hip there are two evidence of two bone biopsies, and she has no recollection of that. When she indicated she doesn't know what you know what they're talking about, she lost credibility with the examiners because you can't have a procedure like that and not know it. Turns out to make a long story short, by piecing all the evidence together, that apparently was a byproduct of this encounter she had some long you know so many many years ago. Her husband and the woman were quite troubled for a number of other reasons, and their I met with their pastor, and I advised her for lots of reasons. Now that it's disclosed between her and her husband and the pastor, to keep it private because if that gets out, she'll be their lives will be ruined by journalists and people trying to publish in this area, that for their own personal well-being to just keep it quiet. And but the point is, because of those kinds of experiences, I probably have a stronger view about the abductions than Dr. Eastman has. But I think that something is going on. Perhaps many of the encounters, and I think that's what John Mack is dealing with, are very real to the people involved, and they've been profiled.
 
 [01:52:06] Art Bell:  
-Okay, but this goes back to my original theory, extended from the good doctors, and that was that if our DNA is deteriorating, then somebody, somebodies may well have, in effect, seeded us here, and made an early, albeit somewhat clumsy attempt, to strengthen their own DNA by actually physically mixing with us. When that didn't work out so well, they, or God, as you will, flooded the planet and got rid of the mistakes, and just barely got started all over again. I mean, the whole thing kind of makes sense. If, and if you look at present-day abductions, again, they seem oriented toward genetics and toward reproduction. It seems like a more sophisticated attempt at once what once was a Neville.
+Okay, but this goes back to my original theory, extended from the good doctors, and that was that if our DNA is deteriorating, then somebody, somebodies may well have, in effect, seeded us here, and made an early, albeit somewhat clumsy attempt, to strengthen their own DNA by actually physically mixing with us. When that didn't work out so well, they, or God, as you will, flooded the planet and got rid of the mistakes, and just barely got started all over again. I mean, the whole thing kind of makes sense. If, and if you look at present-day abductions, again, they seem oriented toward genetics and toward reproduction. It seems like a more sophisticated attempt at once what once was a Nephilim.
 
 [01:53:02] Chuck Missler:  
 Well, I think see, all of this is really tiptoeing around the record that we have, in other words, part of our dynamic is the recognition that we're in possession of a message from that creator, and you can prove it in the sense that we have 66 books that we call the Bible that we now have discovered is an integrated message on the one hand, and the second point is that it-you can prove its origin had to be outside the time dimension, the dimensionality of time, and that lays out both the history, but also gives us a clue as to what's really going on, and we're the pawns or prizes, however you want to look at it, of a cosmic conflict, and that's also the interesting conclusion, in effect, of guys like David Jacobs in his way with his recent publication called *The Threat*. That's John Mack's conclusion.

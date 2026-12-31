@@ -2917,7 +2917,13 @@ Hi, Art.
 Hello.
 
 [02:00:11] Caller 53:  
-I have another border thing. What's going to happen is the president and guys-they don't want to put up a fence or anything like that to protect our borders. But what's going to happen is we're going to have a bunch of people on our side go down there and try to stop the Mexicans from coming over, not with guns, but with bow and arrows at night, because of the fact that you can't tell if somebody's getting shot with a bow and arrow or not. There's no noise, no nothing, no flash, and you know there's going to be a huge problem with that because there's going to be just a lot of people starting to do it, and once you have a lot of Mexicans come up dead and stuff like that, then our government feels like they're going to have to do something, put more border agents down there and stuff like that.
+I have another border thing.
+
+[02:00:14] Art Bell:  
+Oh.
+
+[02:00:14] Caller 53:  
+What's going to happen is the president and guys-they don't want to put up a fence or anything like that to protect our borders. But what's going to happen is we're going to have a bunch of people on our side go down there and try to stop the Mexicans from coming over, not with guns, but with bow and arrows at night, because of the fact that you can't tell if somebody's getting shot with a bow and arrow or not. There's no noise, no nothing, no flash, and you know there's going to be a huge problem with that because there's going to be just a lot of people starting to do it, and once you have a lot of Mexicans come up dead and stuff like that, then our government feels like they're going to have to do something, put more border agents down there and stuff like that.
 
 [02:01:00] Art Bell:  
 All right, number 115, border trouble, and that's a definite theme. God, we've had a lot of those. A lot of predictions about trouble in Mexico, South America, trouble at the border, almost so that you could, at this point, about declare it the leading trend. International line, you're on the air. Where are you calling from?

@@ -1016,7 +1016,13 @@ Wombat rescue.
 Yeah, yeah, they're native marsupials out there, kind of a good-sized critter out there, but a lot of them are becoming- were becoming endangered, and I can tell you this right now. The wombats now, and I do believe to some degree with the work that I've done out there, they're making a comeback out there.
 
 [00:39:13] Art Bell:  
-Well, that's wonderful. They're making a comeback, but Mel, what the hell happened? In other words, here you were in Australia with all this money, and now you're back here and you've fallen on hard times.
+Well, that's wonderful that you've done all that.
+
+[00:39:13] Mel Waters:  
+Wombat is on the way back.
+
+[00:39:16] Art Bell:  
+But Mel, what the hell happened? In other words, here you were in Australia with all this money, and now you're back here and you've fallen on hard times.
 
 [00:39:26] Mel Waters:  
 Well, you know, I'll tell you I accept that their offer is good. I was basically, you know, I was to leave town. I left town. I was actually told to leave my car and wait at the rest stop. One of those, you know, we get off the road outside of Ellensburg, and I was taken to the airport, and then taken to San Francisco, and then taken to Australia. And so I left the country. I had my two dogs with me, and we-

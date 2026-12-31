@@ -854,7 +854,13 @@ You know, and I don't see why I shouldn't. Anybody shouldn't be allowed to self-
 Okay, let's just for a second talk about danger. All right, I want to know the truth, and I really want a straight across truthful answer about is there any danger in any of these psychedelics, and if so, what kind of danger, how severe? Lay it out.
 
 [01:17:45] Daniel Pinchbeck:  
-Right. I mean, there doesn't there is psychological danger definitely, and yeah, there definitely are dangers. Some of the dangers are dangers that we don't actually have kind of categories for. I mean, if you read my book, I had an experience with a substance called DPT, dipropyltryptamine, which is a kind of analog of DMT.
+Right. I mean, there doesn't there is psychological danger definitely, and yeah, there definitely are dangers. Some of the dangers are dangers that we don't actually have kind of categories for. I mean, if you read my book, I had an experience with a substance called DPT, dipropyltryptamine-
+
+[01:18:12] Art Bell:  
+Yes.
+
+[01:18:12] Daniel Pinchbeck:  
+Which is a kind of analog of DMT.
 
 [01:18:14] Art Bell:  
 Yes.

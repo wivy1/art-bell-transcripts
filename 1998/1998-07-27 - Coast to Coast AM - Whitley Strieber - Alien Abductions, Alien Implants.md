@@ -1531,7 +1531,19 @@ Hyperdimensional words?
 What people used to call words of power. And they affected me when he uttered them.
 
 [01:20:21] Art Bell:  
-In other words, you understood you were hearing important or powerful words, but you didn't understand the precise meaning of them, right?
+In other words, you understood you were hearing-
+
+[01:20:24] Whitley Strieber:  
+I understood-
+
+[01:20:24] Art Bell:  
+Important or powerful words, but you didn't understand the precise meaning of them.
+
+[01:20:28] Whitley Strieber:  
+Right.
+
+[01:20:28] Art Bell:  
+Is that correct?
 
 [01:20:29] Whitley Strieber:  
 At the time, I didn't even notice that some of them weren't in English. At least not in English, as I understand it. But then later, when I realized that there were some words that had contained whole, vast, complicated ideas.
@@ -1916,7 +1928,7 @@ You know, I never think about it. I just, I'm like a soldier in a battle. I'm no
 But you're not a horror novelist.
 
 [01:55:42] Whitley Strieber:  
-Not anymore.
+Not anymore, no.
 
 [01:55:43] Art Bell:  
 Well, I don't know that you ever were. I mean, it was never really horror in the classic sense.

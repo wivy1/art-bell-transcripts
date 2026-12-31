@@ -1664,7 +1664,13 @@ Wow.
 And I felt that there was, you know, I was just intensely drawn to this thing. Now, all I can tell you is that I know what you're asking on the airwaves right now. You're the abduction, if you were abducted,
 
 [01:55:51] Art Bell:  
-Or met a creature. Yeah.
+Or met a
+
+[01:55:52] Caller 23:  
+I-
+
+[01:55:52] Art Bell:  
+Creature. Yeah.
 
 [01:55:53] Caller 23:  
 Pardon me?

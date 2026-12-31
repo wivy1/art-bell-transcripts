@@ -734,10 +734,22 @@ It's great to hear from you.
 Well, thank you.
 
 [02:11:09] Art Bell:  
-Okay, thank you, Sabrina. And let's go to Jesse in Oklahoma City, Oklahoma. You're on with Michael Shrimpton.
+Okay.
+
+[02:11:10] Caller 12 (Sabrina):  
+I appreciate it.
+
+[02:11:10] Art Bell:  
+Thank you, Sabrina. And let's go to Jesse in Oklahoma City, Oklahoma. You're on with Michael Shrimpton.
+
+[02:11:17] Michael Shrimpton:  
+Hi, Jesse.
 
 [02:11:17] Caller 13 (Jesse):  
-Hi, good evening, gentlemen. How are we doing today?
+Good evening, gentlemen. How are we doing today?
+
+[02:11:19] Art Bell:  
+All right.
 
 [02:11:19] Michael Shrimpton:  
 We're doing fine.
@@ -767,7 +779,7 @@ Rob in North Hollywood, California. Your turn with Michael.
 Hi, Rob. That's a great place to live, North Hollywood.
 
 [02:13:29] Caller 14 (Rob):  
-And I was just wondering, first of all, why when the president walked into that school on September 11th, and he walked in and he saw the very first airplane after it hit the tower, he was advised of that. Then he went to classroom, sat down, and then he was advised of the second aircraft that said we're under attack. Now, why would the president of the United States sit in a chair for nine minutes, knowing the country is under attack, that he is a personal target of terrorism, that there's airplanes hijacked, that in fact where he's sitting there may be an airplane aiming right for the school he's sitting in? Why would he sit for nine whole minutes while people are burning to death in buildings and jumping out on fire, while the country and people are being killed, sitting there for nine minutes? Why isn't he running to one of those phones? The president of the United States used to go into my facility at an FBO, a fixed base operation in airport, used to come into my facility.
+And I was just wondering, first of all, why when the president walked into that school on September 11th, and he walked in and he saw the very first airplane after it hit the tower, he was advised of that. Then he went to classroom, sat down, and then he was advised of the second aircraft that said we're under attack. Now, why would the president of the United States sit in a chair for nine minutes, knowing the country is under attack, that he is a personal target of terrorism, that there's airplanes hijacked, that in fact where he's sitting there may be an airplane aiming right for the school he's sitting in? Why would he sit for nine whole minutes while people are burning to death in buildings and jumping out on fire, while the country and people are being killed, sitting there for nine minutes? Why isn't he running to one of those phones? The president of the United States used to go into my facility at an FBO, a fixed base operation in airport, used to come into my facility where I work.
 
 [02:14:18] Art Bell:  
 Okay, caller, hold it, hold it. First of all, I had to just eliminate some of your language, so I'm sure you can present this question without taking the Lord's name in vain or whatever, right?

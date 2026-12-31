@@ -969,7 +969,13 @@ I cannot write the same stories I used to write because of
 lawsuits.
 
 [01:24:45] Jack Anderson:  
-Lawsuits. We, our government is increasingly becoming a government of the lawyers, by the lawyers, and for the lawyers. We have more lawyers than all the rest of the world combined.
+Lawsuits.
+
+[01:24:46] Art Bell:  
+Mm.
+
+[01:24:47] Jack Anderson:  
+We, our government is increasingly becoming a government of the lawyers, by the lawyers, and for the lawyers. We have more lawyers than all the rest of the world combined.
 
 [01:24:57] Art Bell:  
 Yeah, I know.

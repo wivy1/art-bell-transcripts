@@ -684,7 +684,7 @@ Okay.
 You know what I'm talking about, right?
 
 [02:33:21] David Lewis Anderson:  
-Oh yeah, actually, we've had a number of people sending emails to us on the subjects. But Ryan, thank you for the questions. With regards to superconductivity, it can be important in our work when we're trying to create certain types of control fields that move very close to the speed of light. So, obviously, superconductivity is a natural part of this science in how we initiate different control fields, if you will. If you really want to move something fast, close to the speed of light, you need something superconductive.
+Oh yeah, actually, we've had a number of people sending emails to us on the subjects. But Ryan, thank you for the questions. With regards to superconductivity, it can be important in our work when we're trying to create certain types of control fields that move very close to the speed of light. So, obviously, superconductivity is a natural part of this science in how we initiate different control fields, if you will. If you really want to move something fast, close to the speed of light, you need something superconductive. With regard-
 
 [02:34:00] Art Bell:  
 Doctor, you're using- I'm sorry, you're using electromagnetic fields modulated by lasers or controlled by lasers. How would you put it?

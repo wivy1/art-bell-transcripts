@@ -2630,7 +2630,7 @@ Well, don't give up the ship yet. This is going to be an important day.
 Why wasn't James Bovard, who we might want to have on your program someday, the journalist from the Wall Street Journal, called to testify? Why wasn't anyone from the state investigators investigating the child abuse and molestation charges called?
 
 [02:57:34] Art Bell:  
-Did you hear Congressman Schiff earlier?
+Yeah. Yeah. Did you hear Congressman Schiff earlier?
 
 [02:57:37] Caller 26 (Woody):  
 Yes, I did. And also, you know, they still haven't asked any of these agents about the missing infrared video, the missing audio recordings, and the missing ATF video. Also, you know why a Parkland hospital was notified, you know, at 6 o'clock in the morning, how many burn units they had in their hospital, yet there weren't any. There weren't any fire trucks there.

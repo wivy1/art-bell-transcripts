@@ -2186,7 +2186,7 @@ No, no, just because he found something doesn't mean he did accurate measurement
 Maybe the military did the measurements.
 
 [02:16:08] Richard C. Hoagland:  
-They put it up on the Explorer 1 end. There were two. James, there were all kinds of spacecraft that we sent on sizzling lunar trajectories between 1958, when Explorer 1 went up, and 1968, when the first Apollo 8 went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you.
+They put it up on the Explorer 1 end. There were two. James, there were all kinds of spacecraft that we sent on cislunar trajectories between 1958, when Explorer 1 went up, and 1968, when the first Apollo 8 went around the moon. Those spacecraft carried all kinds of measurement instruments to actually measure the belts, not theoretical profiles, but actual measurements at different times, different you know solar flare activity, et cetera. The fact that the radiation is high does not mean it was lethal. Now, here's the question I have for you.
 
 [02:16:44] James Collier:  
 Okay.
@@ -2861,7 +2861,7 @@ Not in-
 Provided it's under control.
 
 [02:56:36] James Collier:  
-Richard, not in your wildest dreams are you going to equate a rotor helicopter to that gimbal? A gimbal engine means if a person puts your hand, your palm up straight with your fingers pointing at the ceiling, and where the heel of your palm is is the thruster engine, and tilt it over a little bit. And just think about it. At best, it would push it in that direction upward, except it's falling on its own weight, and so as soon as you gimble the engine over, which means move it moves.
+Richard, not in your wildest dreams are you going to equate a rotor helicopter to that gimbal? A gimbal engine means if a person puts your hand, your palm up straight with your fingers pointing at the ceiling, and where the heel of your palm is is the thruster engine, and tilt it over a little bit. And just think about it. At best, it would push it in that direction upward, except it's falling on its own weight, and so as soon as you gimbal the engine over, which means move it moves.
 
 [02:57:07] Richard C. Hoagland:  
 It was also throttleable. Remember that-

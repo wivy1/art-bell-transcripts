@@ -310,7 +310,13 @@ And I had one of these old organs in my room, and down the hallway I could hear 
 Right.
 
 [00:26:08] Caller 6 (Candy):  
-And it was beautiful yet eerie, and I kept coloring, and I thought, well, it's going to end any time soon. But it kept going, and I kept more curious about it. So when I went down the hallway, there was this chill in the air, and Grampa had told me a couple of months previously that if I were to experience anything scary, just to call on the name of Jesus, and everything would be all right. And I was getting scared. Or by the moment, I kept walking up the hallway to my room, and I called on the name of Jesus, but it didn't go away.
+And it was beautiful yet eerie, and I kept coloring, and I thought, well, it's going to end any time soon. But it kept going, and I kept more curious about it. So when I went down the hallway, there was this chill in the air, and Grampa had told me a couple of months previously that if I were to experience anything scary, just to call on the name of Jesus,
+
+[00:26:40] Art Bell:  
+Mm-hmm.
+
+[00:26:40] Caller 6 (Candy):  
+And everything would be all right. And I was getting scareder by the moment. I kept walking up the hallway to my room, and I called on the name of Jesus, but it didn't go away.
 
 [00:26:55] Art Bell:  
 Did you get into the room?

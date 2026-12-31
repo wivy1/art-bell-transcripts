@@ -1033,13 +1033,19 @@ Well, that's true.
 So who the hell knows what they are? But I'll tell you this: I can tell you what they are not. They are not products of Doug and Dave.
 
 [01:08:14] Caller 12 (Eric):  
-No. Well, what about the troopa cabra?
+No. Well, what about, uh, chupacabra?
 
 [01:08:18] Art Bell:  
-Well, that's always possible. I like the guy last hour who said, "You remember when Ross Perot talked about the giant sucking sound from the south?" All right,
+Well, that's always possible.
+
+[01:08:20] Caller 12 (Eric):  
+Well-
+
+[01:08:20] Art Bell:  
+I like the guy last hour who said, "You remember when Ross Perot talked about the giant sucking sound from the south?"
 
 [01:08:30] Caller 12 (Eric):  
-Nice talking to you, Art.
+All right, nice talking to you, Art.
 
 [01:08:31] Art Bell:  
 Yeah, goodbye. I thought that was cute. First-time caller line, you're on the air.
@@ -1321,7 +1327,7 @@ I think the cost of that might be a little prohibitive for a quarter.
 Well, if they could even make them, maybe the U.S. Mint can make them.
 
 [01:17:11] Art Bell:  
-You know, nobody. Yeah, that's right. Nobody has yet made this that we know of, so it's a good point. But what do you think? I mean, wouldn't what a flying saucer? Wouldn't that be good?
+You know, nobody. Yeah, that's right. Nobody has yet made this that we know of, so it's a good point. But what do you think? I mean, wouldn't- would a flying saucer? Wouldn't that be good?
 
 [01:17:22] Caller 17:  
 I think it would be great. Now, I don't know what you put on the other side. I think you mentioned it earlier, but-
@@ -1476,7 +1482,7 @@ So then, why?
 Well, I just because it made me feel peaceful, and I recall that's the way that I greeted these people on the ship or wherever.
 
 [01:26:56] Art Bell:  
-Oh, I see. All right. Well, maybe that was it. Sort of like Spock's "Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like going to the dentist when the dentist says, "This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you wound hurt at all, it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
+Oh, I see. All right. Well, maybe that was it. Sort of like Spock's "Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like going to the dentist when the dentist says, "This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you, "Won't hurt at all," it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
 
 [01:27:32] Caller 19:  
 Good morning, Art. I've been trying to reach you for a long, long time.

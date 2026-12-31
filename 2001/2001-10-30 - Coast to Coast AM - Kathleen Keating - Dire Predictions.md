@@ -8,7 +8,13 @@
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, as the case may be, across all twenty-four time zones worldwide. I'm Art Bell. This is Coast to Coast AM. By the way, anybody catch the fifth inning of the World Series where they played my theme? That was kind of cool. I thought. Welcome. Good to have you all. The war, the war, the war. First of all, I sat tonight watching Tommy Thompson and some appointed doctor on Larry King tonight, and boy, I don't know, folks. I know Tommy Thompson is kind of king. You may have seen him on 60 Minutes of everything is safe, everything is okay, which you know I guess is a message that somebody in his position probably has to deliver. But even Larry King at one point said, Tommy, don't you think there's some danger in continually telling everybody that everything's all right? Yes, he said yes. So, I don't know whether any of you happen to see it and interpret it the same way I did, but it's kind of like, yeah, right, everything's fine, just fine. An American bomb, a really, really big American bomb, blasted huge plumes of smoke a thousand feet into the skies over Afghanistan's front lines on Tuesday, in what's being called an unusually mighty airstrike. Mighty big. And you have to wonder if they might have used a fuel air bomb, the first fuel air bomb. They actually produced something that really is more akin to a mushroom cloud, so I don't know. But whatever they dropped, it was really, really big. U.S. authorities suspect that Osama bin Laden's inner circle may have issued-get this, folks-issued new orders for attacks against Americans, and are concerned that the terrorists might strike, even if they are cut off from their command. Now, of course, in Afghanistan. Now, of course, I'm sure there would be a doomsday order. You know, if you cannot talk to us, if you cannot speak to us, do the following. So I don't think everything's okay. It doesn't. Everything doesn't feel okay. It feels like something is going to happen soon. Even the government, without giving specifics, which by the way they say they don't have, is saying something is going to happen soon. The Pentagon today confirming the presence of our guys on the ground in Afghanistan. Not a lot of them, but they are there. The news story that broke about an hour before I got on the air yesterday is a big one today. A hospital worker gravely ill with inhalation anthrax today, as the growing list of victims prompted investigators to worry that the bacteria might be spreading at postal facilities from one piece of mail to another. This woman, as I told you last night, became the first outside the news media or postal service to be infected with this horrible form of. She, I wonder if she'll make it. I think it's a nip and tuck about whether she'll make it. Oh, once the inhalation anthrax is gone, pretty far you don't make it. Still, we have to keep all of this in perspective. What's going on right now? Even though it's horrible that it's killed people, 16 infected, I think three dead, maybe more to come. Three more suspected ongoing right now. Even though all of that is true, it's honest. Not much. In the bigger scheme of things, you know, with 20,000 killing the flu, it's not much. So what we've going, what we've got going on here so far, is a distraction. It would seem. It is engendering terror, to be sure. But if you keep it in perspective, it's not too terrifying. What we have to worry about would be some sort of other biological attack, in my opinion, smallpox, something like that. And I think it's reasonable to say to all of you that there could develop a situation, and you need to keep your eyes on it. For you to become isolated, for you and your family to become isolated, and you should prepare for some period of isolation if you can handle it. You know, just do the basic stuff. Don't go crazy. Have some food around. Obviously water. Things that, if you had to spend at least a few days, or heaven forbid, a week or a month in isolation, you could do so. So think about that. You know, I think it's proper that we all think about that. Now, on the Drudge site, this hour is a story from New Scientist entitled "Anthrax Preparation Indicates Home Grown Origin." Let me read a little bit of this to you. As anthrax continues to turn up in U.S. postal facilities and postal workers, evidence is now emerging that it is an American product. Not only are the bacteria genetically close to the strain the U.S. has used in its own anthrax weapons in the 1960s, but New Scientist can reveal that these spores also seem to have been prepared according to, get this, folks, the secret U.S. weaponization recipe. The secret U.S. weaponization recipe. This is troubling, say bioterrorism specialists. While the terrorists behind the anthrax-laced mail, U.S. might not, I have got hold of the strain of anthrax in several laboratories around the world. The method the U.S. developed for turning a wet bacterial culture into a dangerous dry powder is a closely guarded secret. Its apparent use in the current state or spate of attacks could mean that the secret is out. The alternative is that someone is using anthrax produced by the old U.S. biological weapons program that ended in 1969, in which case the scope for further attacks could be limited. Experiments to determine which is true are now underway in this country. So this could be our own. Stuff could easily be our own stuff, and you've got to wonder if the terrorists are sitting back saying, "Nice addition, we didn't do it," but nice addition, or maybe they did do it and it's just sort of a cover for whatever else is about to happen. And it really does feel like something is about to happen. The government warnings aside, and they're warning now of the short term, sometime they say in the next week, you can just feel it, can't you? I can. Now, the fact that the anthrax is homegrown, by the way, doesn't indicate that it's being sent by Americans. You've got to bear that in mind, although it does mean that apparently it came from our stock, which is something to think about. You know, we constantly talk about how loose the Russians are. You know, with nukes hither and yon in little huts without locks, very lax security. The biological, the terrible biological weapons they have there. But if this came from here, from America, if this is homegrown, then who's got the lax security? Wouldn't be too hard for something from Russia to make its way to Bin Laden, right? Look at a map. And then I suppose here, but we're supposed to be the ones with the big time security. And here they're saying it's our anthrax. I want to think about that a little bit. No offense to Tommy Thompson, because I think he's a great guy, but I'm sorry, I don't believe it. He flat out just said America's safe. Baloney. America is not safe. God, they just crashed two airplanes into the World Trade Center buildings, brought them down, crashed into the Pentagon. We've got a small outbreak of anthrax right now, and the possibility of a you know something awful biologically coming at us. We've got warnings saying this week something is going to happen. I would not say America is safe, and I just I have a hard time listening to Tommy Thompson, from his 60 Minutes appearance to his appearance tonight on Larry King. I just, I don't know. It's like I really think Americans can handle the truth, and the truth is, of course, there's some danger. Good God, look around you. We're at war. Of course, there is danger. Anyway, to the phone lines. First-time caller line, you are on the air.
 
 [00:10:15] Caller 1 (Chris):  
-Hi, Art. Hello, Chris from Minnesota. How are you?
+Hi, Art.
+
+[00:10:16] Art Bell:  
+Hello.
+
+[00:10:17] Caller 1 (Chris):  
+Chris from Minnesota. How are you?
 
 [00:10:17] Art Bell:  
 Ah, okay, Chris. Welcome to the show.
@@ -554,7 +560,19 @@ You've been watching Tommy Thompson too.
 I have. His appointment was one of the first Bush appointments, and I was a little bit skeptical. I don't know what his qualifications are. Being from Michigan, he's much like the Republican slug governor John Engler.
 
 [00:33:31] Art Bell:  
-Well, he had really he had kind of a good rep, frankly. Oh, he had a good rep, and but boy, in the position he's in now, I'm just I am not comforted because he's going overboard on the we're all safe save. Everything's okay. Side that gives me the heebie-jeebies.
+Well, he had really-
+
+[00:33:32] Caller 10 (Stephen):  
+And, um-
+
+[00:33:32] Art Bell:  
+He had kind of a good rep, frankly. Tommy Thompson-
+
+[00:33:35] Caller 10 (Stephen):  
+Oh, he had a-
+
+[00:33:36] Art Bell:  
+Good rep, and but boy, in the position he's in now, I'm just I am not comforted because he's going overboard on the "we're all safe, everything's okay" side. That gives me the heebie-jeebies.
 
 [00:33:48] Caller 10 (Stephen):  
 I totally agree. Again, like I said, I don't know what his health and human services qualifications would be, but I, from what I've been feeling, my gut instinct is everyone else has been pretty much honest. Secretary Defense, other people that Bush appointed.
@@ -631,8 +649,8 @@ Right.
 [00:37:03] Caller 11 (Larry):  
 Why don't they blow up the absolute to the end the opium fields? I can't understand why they would not do that.
 
-[00:37:11] Art Bell:  
-I can't either. If that is you know they say we're going after their money.
+[00:37:10] Art Bell:  
+Thank you. I can't either. If that is you know they say we're going after their money.
 
 [00:37:16] Caller 11 (Larry):  
 Well, wouldn't that be the way?
@@ -1526,13 +1544,31 @@ Yeah, ah, it says $13.95 each. So if they've done that, they really have reduced
 They have, and it's just for you. And there will be people there from now until the trumpet sounds, God willing.
 
 [01:20:40] Art Bell:  
-I'm going to give the number again here in a second. Okay. It's 1-866-308-6235. Correct?
+I'm going to give the number again here in a second.
+
+[01:20:41] Kathleen Keating:  
+Okay.
+
+[01:20:42] Art Bell:  
+It's 1-866-308-6235. Correct?
 
 [01:20:49] Kathleen Keating:  
-Correct, and they're great people, and they ship very quickly. And I'm really happy to say that.
+Correct.
+
+[01:20:49] Art Bell:  
+And that's the-
+
+[01:20:50] Kathleen Keating:  
+And they're great people, and they ship very quickly.
+
+[01:20:53] Art Bell:  
+24 hours-
+
+[01:20:53] Kathleen Keating:  
+And I'm really happy to say that.
 
 [01:20:54] Art Bell:  
-24 hours a day?
+24 hours a day, seven days-
 
 [01:20:55] Kathleen Keating:  
 24 hours a day, seven days a week.
@@ -2039,7 +2075,7 @@ And I'm really I'm grateful to listen to your program, Kathleen. You have a lot 
 All right. Well, I thank you. I you know,
 
 [01:42:27] Kathleen Keating:  
-Father Martin would agree that I think that you have a special.
+Father Martin would agree that I think that you have a special mission.
 
 [01:42:31] Art Bell:  
 You know, I'm not a worthy messenger of God to be sure, or even anybody else connected with Him. I don't feel that way, so it gives me the heebie-jeebies. The whole thing gives me the heebie-jeebies. East of the Rockies, you're on the air with Kathleen Keating. Hello.
@@ -2684,7 +2720,7 @@ And I really think that her prophecies will come to fruition. A lot of people do
 Definitely. Thank you.
 
 [02:08:11] Art Bell:  
-All right. Okay. Thank you, ma'am. Take care. West of the Rockies. You're on the air with Kathleen A. Keating. Hi.
+All right. Okay. Thank you, ma'am. Take care. West of the Rockies. You're on the air with Kathleen Keating. Hi.
 
 [02:08:16] Caller 28 (Dieter):  
 Hi, Art. This is Dieter from Salt Lake City.
@@ -2819,7 +2855,7 @@ That must mean we're running out of time.
 Well, in the movie it meant exactly that, actually. All right, listen, Kathleen, hold on. We're at the bottom of the hour. When we get back, we'll give you that book offer deal again for Kathleen Keating, who's got a brand new book called The Gates of Hell. The gates of hell seems like they're wide open right now, doesn't it? Rolling and riding Once again, Kathleen Keating and your calls. So, Kathleen, you ready?
 
 [02:13:15] Kathleen Keating:  
-Yeah, I am. Artist, I may. That was an 866 number.
+Yeah, I am. Art, if I may, that was an 866 number.
 
 [02:13:18] Art Bell:  
 866\.
@@ -2828,7 +2864,13 @@ Yeah, I am. Artist, I may. That was an 866 number.
 Instead of 888, it's 866-30.
 
 [02:13:22] Art Bell:  
-Is that what I said? Did I? That's okay. It is 866. I'm sorry. It looks like.
+Is that what I said? Did I say eight eight ei-
+
+[02:13:23] Kathleen Keating:  
+That's okay.
+
+[02:13:24] Art Bell:  
+It is 866. I'm sorry. It looks like-
 
 [02:13:26] Kathleen Keating:  
 Oh, no problem.
@@ -3035,7 +3077,7 @@ Well, I've done a lot of research with the Bible and with government sources and
 What about the number of the beast? It says to calculate the number. Has that been reviewed or any reference of that in the Bible code?
 
 [02:20:51] Kathleen Keating:  
-It has, and I've run the code on the Antichrist. That is on my website, and another code is in the Gates of Hell for you to say
+It has, and I've run the code on the Antichrist. That is on my website, and another code is in the Gates of Hell for you to see.
 
 [02:21:01] Caller 33:  
 Okay because the reference that I was told-I don't mean to bring any disrespect-but I was told that it had the title of the papacy.
@@ -3044,10 +3086,19 @@ Okay because the reference that I was told-I don't mean to bring any disrespect-
 Well, that you will see the antipope rising out of the Vatican, and he will be the cohort. But the actual antichrist is not in the Vatican.
 
 [02:21:20] Caller 33:  
-Okay, then I guess that was just a reference to the beast or the power of the beast.
+Okay, then I guess that was just a reference to the beast or the power of the bea-
 
-[02:21:25] Art Bell:  
-Well, all right. Thank you. All right, thank you. And Dan in Denver, you're right. I'm a goof. It was 13 days, not 17 days. 13 days of the Cuban Missile Crisis that I just happened to recently see. 17 stuck in my head. East of the Rockies, you're on the air with Kathleen Keating. Hello.
+[02:21:25] Kathleen Keating:  
+Well-
+
+[02:21:26] Art Bell:  
+All right.
+
+[02:21:26] Caller 33:  
+Thank you.
+
+[02:21:27] Art Bell:  
+All right, thank you. And Dan in Denver, you're right. I'm a goof. It was 13 days, not 17 days. 13 days of the Cuban Missile Crisis that I just happened to recently see. 17 stuck in my head. East of the Rockies, you're on the air with Kathleen Keating. Hello.
 
 [02:21:41] Caller 34:  
 Hello.

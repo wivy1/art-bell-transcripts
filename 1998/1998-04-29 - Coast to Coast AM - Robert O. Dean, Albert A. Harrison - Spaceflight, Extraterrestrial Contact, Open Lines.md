@@ -143,10 +143,10 @@ Well, when you do a five-hour night radio program, those things happen.
 Yeah.
 
 [00:14:54] Art Bell:  
-900 feet is what it was. But that's, I mean, that's still. If you think of something,
+900 feet is what it was. But that's, I mean, that's still. If you think of something-
 
 [00:14:59] Caller 1 (Ken):  
-Something 900 miles long, the blizzard is clear.
+I was thinking something 900 miles long, the blizzard is clear.
 
 [00:15:01] Art Bell:  
 No, no, no, no. Nine, even 900 feet long. That's really big, right? And going 24,000 miles an hour. Unless there's a whole bunch of alien technology involved,
@@ -1115,7 +1115,7 @@ My question is, if let's say for the argument that these are fallen angelic bein
 All right. I think that's more up your alley than mine.
 
 [01:55:10] Art Bell:  
-Yeah, I'm not exactly sure how to answer that. My only point in suggesting the kind of communications I've had in about 20, 15 to 20 easily, is that it would be a totally unacceptable scenario, and they would be thought of as devils, and they'd be shot.
+Yeah, I'm not exactly sure how to answer that. My only point in suggesting the kind of communications I've had in about 20, 15 to 20 easily, is that it would be a totally unacceptable scenario, and they would be thought of as devils, and they'd be shot. They'd-
 
 [01:55:30] Caller 9 (Jim):  
 I think something too that Western culture, the idea of maybe devils as being little red guys with pitchforks and horns, and angels, you know the good guys being white with little wings. I think that's something that Western culture is kind of made up in their minds. You know, I personally believe that angelic beings are actually created. I think that there were probably several races created, and that some actually fell. You know, so I believe in actually more than one race of angelic being. If you know,

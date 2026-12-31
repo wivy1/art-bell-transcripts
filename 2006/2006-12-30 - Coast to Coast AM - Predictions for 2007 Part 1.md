@@ -1211,13 +1211,13 @@ Hello, Art. Good to talk to you.
 And to you, sir.
 
 [01:34:39] Caller 28 (Pete):  
-All right. My prediction is that George Steinbrenner, the owner of the Yankees, will step down due to illness and turn it over to his son-in-law.
+All right. My prediction is that George Steinbrenner, the owner of the Yankees, will step down due to illness and turn it over to his son-in-law Hal.
 
 [01:34:49] Art Bell:  
 Really?
 
 [01:34:50] Caller 28 (Pete):  
-Yes.
+Yes. Mm-hmm.
 
 [01:34:52] Art Bell:  
 Okay.

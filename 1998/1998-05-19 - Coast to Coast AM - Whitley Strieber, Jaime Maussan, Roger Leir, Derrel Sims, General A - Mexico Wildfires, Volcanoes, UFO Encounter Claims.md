@@ -471,7 +471,7 @@ So I tried to watch something on the news, and there was a little blurb on Chann
 Yes.
 
 [00:54:27] Roger Leir:  
-And the phone call was from my friend, the general, who happened to be in Lake Encino and was chiding me because he couldn't get a hold of me. And I said, "What you know? What was so important that you needed to get me right away?" And he says, "Well, he I don't know what you guys are doing to me, but since you've gotten involved with this field, which is all of a sudden, I've seen the craziest thing tonight I've ever seen in my life." And what he described, which I'll let him describe in his own words, from this spot in Lake Encino, he would be looking towards the west, and high up on the hill, he would be looking down on this object.
+And the phone call was from my friend, the general, who happened to be in Lake Encino and was chiding me because he couldn't get a hold of me. And I said, "What you know? What was so important that you needed to get me right away?" And he says, "Well," he says, "I-" He says, "I don't know what you guys are doing to me, but since you've gotten involved with this field, which is all of a sudden, I've seen the craziest thing tonight I've ever seen in my life." And what he described, which I'll let him describe in his own words, from this spot in Lake Encino, he would be looking towards the west, and high up on the hill, he would be looking down on this object.
 
 [00:55:09] Art Bell:  
 All right, how much can you tell us? I understand the general is to be referred to as General A, and he's going to be anonymous for the A, I suppose. What can you tell us? How much can you tell us if anything about him?

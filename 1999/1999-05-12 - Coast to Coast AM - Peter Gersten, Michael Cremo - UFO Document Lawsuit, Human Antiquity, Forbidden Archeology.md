@@ -2248,7 +2248,19 @@ That's what you said. This is the first you've heard that theory?
 Put in those terms, yeah.
 
 [02:40:12] Caller 3:  
-Yeah. What does- how does it ring with you? Does it make- I mean, it makes more sense to me that you know millions of years ago there were beings that were cursed. I mean, they started out as sons of God and they were cursed to the point of being ignorant cavemen, which would hold true to the theory that there were you know intelligent beings millions of years ago, and there were also Cro-Magnon men who were cursed to be-
+Yeah. What does- how does it ring with you? Does it make- I mean, it makes more sense to me that you know millions of years ago there were beings that were cursed. I mean, they started out as sons of God and they were cursed-
+
+[02:40:26] Michael Cremo:  
+Well-
+
+[02:40:26] Caller 3:  
+To the point of being ignorant cavemen, which would, you know, hold true to the theory that there were you know intelligent beings millions of years ago, and there were also Cro-Magnon men-
+
+[02:40:41] Michael Cremo:  
+Right, well, that's-
+
+[02:40:41] Caller 3:  
+Who got cursed to being a-
 
 [02:40:43] Michael Cremo:  
 That's what the evidence actually suggests to me, that, you know, I don't deny the existence of ape men. I think the ape men were there, but the physical evidence tends to suggest that human beings like ourselves were coexisting with them. So that would go along with the picture that you just painted.

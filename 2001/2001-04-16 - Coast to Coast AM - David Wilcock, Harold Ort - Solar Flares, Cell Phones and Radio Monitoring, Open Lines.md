@@ -3170,10 +3170,10 @@ Unfortunately, but I believe it will probably come to volition at some point her
 I'm thinking it's probably already happened.
 
 [02:45:39] Caller 10:  
-It's more than likely, probably so. Probably somewhere in Europe for sure. It's going to be-
+It's more than likely, probably so. Probably somewhere in Europe for sure.
 
 [02:45:44] Art Bell:  
-A real interesting future world, with multiple copies of people running around.
+It's going to be a real interesting future world, with multiple copies of people running around.
 
 [02:45:48] Caller 10:  
 I don't believe there'll be complete copies, though. It seems like there's something in the DNA. It's not the mitochondrial DNA. The I can't wrangle my tongue, but it's not a direct, complete duplicate.

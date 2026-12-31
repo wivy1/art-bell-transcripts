@@ -1549,7 +1549,7 @@ Well, I
 Absolutely nothing is written in stone. We're creating this.
 
 [01:56:28] Art Bell:  
-Okay,
+Okay, I-
 
 [01:56:29] Alex Collier:  
 As it goes along.

@@ -313,13 +313,19 @@ Well, all I can tell you is what Adrain told me about this. His case is kind of 
 That's us.
 
 [00:35:07] Sean David Morton:  
-That's us. All right. That makes these beings you know literally physically ill. So it's very difficult for them to be around.
+That's us. All right. That makes these beings you know literally physically ill. So it's very
 
 [00:35:12] Art Bell:  
-They are so ascended that they to be around our base selves,
+Really?
+
+[00:35:12] Sean David Morton:  
+Difficult for them to be around any-
+
+[00:35:13] Art Bell:  
+They are so ascended that they cannot stand to be around our base selves, eh?
 
 [00:35:18] Sean David Morton:  
-Eh? So he claims, and he says that that's also presented some major problems for you know. Well, this gets gets off into because I'm relating things.
+So he claims, and he says that that's also presented some major problems for you know. Well, this gets gets off into because I'm relating things.
 
 [00:35:27] Art Bell:  
 Fine, so maybe I'll start calling them the stuck up tall guys. The stuck up tall guys,
@@ -1825,7 +1831,7 @@ And there's lots of seismologists and geologists that they predict that it's abo
 I don't think it's right away. Once again, I don't see it happening for another year. They've been pretty good about... My, my vision of Mount Rainier was of a, how can I say, sort of a very grumpy Indian man, like an American Indian who was cloaked in a white cloak with his legs being very uncomfortable and it was almost as if he was readjusting his legs in order to get more comfortable. I see the mountain actually shifting. I think that actually Mount Baker is more volatile than Rainier is. Remember that if the Rainier was to actually blow, there would be so much soot and ash and gas coming out of Rainier that it would have the potential of actually lowering the temperature of the North American continent by almost three degrees. Mount Pinatubo in the Philippines when it blew in '91 lowered the temperature of North America by almost one degree, which has had a lot to do with causing a lot of the freak weather of the early 1990s. This is once again one of those things where, because I work with maps and because I do meditations with maps, that the closer I get to an event, the easier it is for me to see and feel.
 
 [02:58:48] Art Bell:  
-Of all the prophecy envisions that you have had, Sean, what would you say is the scariest and most foreboding?
+Of all the prophecy and visions that you have had, Sean, what would you say is the scariest and most foreboding?
 
 [02:59:00] Sean David Morton:  
 The New Madrid Fault and the destruction of New York City, the the major like an atomic blast over New York City, some sort of chemical weapon sometime around 2002 that was - that takes out Washington D.C. or actually what's left of Washington D.C. by that time. A lot of it had to do with the plague as well. I mean, that was just something that couldn't be escaped. It was just everywhere.

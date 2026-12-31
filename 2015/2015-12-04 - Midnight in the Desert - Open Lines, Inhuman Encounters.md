@@ -571,7 +571,13 @@ Okay. So I was thinking. I think in the next 200 years, I think we may move, sta
 And you really think that will happen within 200 years?
 
 [00:39:20] Caller 6 (Justin):  
-Maybe more. I mean, you look at the European Union and what that's done for Europe after a lot of history of infighting between different countries. I think that one-world government is going to happen sooner or later, and I think it could solve many conflicts. My two-part question is: Do you think ISIS wants to draw us out into combat, like what happened in?
+Maybe more. I mean, you look at the European Union and what that's done for Europe after a lot of history of infighting between different countries. I think that one-world government is going to happen sooner or later, and I think it could solve many conflicts. My two-part question is: Do you think ISIS wants to draw us out into combat, like-
+
+[00:39:41] Art Bell:  
+Yeah.
+
+[00:39:41] Caller 6 (Justin):  
+What happened in-
 
 [00:39:42] Art Bell:  
 Absolutely, without question, they want American troops on the ground, yes.
@@ -583,10 +589,22 @@ Because yeah, because we saw that Iraq really sent our country into an economic 
 Sir, I'm going to say this again: the center of their ideological world, and I'm not talking about all Muslims. I'm talking about ISIS, is to initiate to begin the end of the world to bring about Armageddon. That's what they want.
 
 [00:40:24] Caller 6 (Justin):  
-Yeah. So, but I still see it as two separate things. Do they want to draw us out, or because if they draw all the Western countries out together, then that would be going against their Armageddon. Because
+Yeah. So, but I still see it as two separate things. Do they want to draw us out, or because if they draw all the Western countries out together, then that would be going against their Armageddon. Because-
 
-[00:40:36] Art Bell:  
-Well, actually, against actually, sir, if you think about it, they're doing a pretty good job already. They've got Russia in there bombing the people who are trying to eject Assad, right?
+[00:40:37] Art Bell:  
+Well, actually-
+
+[00:40:37] Caller 6 (Justin):  
+The world would be united against them.
+
+[00:40:38] Art Bell:  
+Actually, sir, if you think about it, they're doing a pretty good job already. They've got Russia in there-
+
+[00:40:45] Caller 6 (Justin):  
+Right.
+
+[00:40:45] Art Bell:  
+Bombing the people who are trying to eject Assad, right?
 
 [00:40:51] Caller 6 (Justin):  
 Mm-hmm.

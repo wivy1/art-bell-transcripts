@@ -1077,7 +1077,13 @@ Yes, that is going to be, but it's not a warning, Bob.
 No,
 
 [01:47:27] Malachi Martin:  
-It's we have no word in English. It's avertismo in French is avvertimiento in Spanish. It means a putting on notice, like the sheriff putting up a notice on your front door saying you haven't paid your rent for three months. If you don't pay it by the following month, you will be blah blah blah blah blah blah blah. That's sort of a and it's a putting on notice.
+It's we have no word in English. It's avertismo in French is avvertimiento in Spanish. It means a putting on notice, like the sheriff putting up a notice on your front door saying you haven't paid your rent for three months. If you don't pay it by the following month, you will be blah blah blah blah blah blah blah.
+
+[01:47:46] Caller 3 (Bob):  
+Mm-hmm.
+
+[01:47:46] Malachi Martin:  
+That's sort of a- and it's a putting on notice.
 
 [01:47:52] Caller 3 (Bob):  
 It's putting on a note. I don't quite understand. You know what? I did have something very similar to that last call that was 37 years old that mentioned about that feeling is that? Could you maybe give a little more emphasis or like describe that more what it could be?

@@ -1162,7 +1162,7 @@ Yeah, and and it was just like, oh man, that's just a bunch of planes, but but R
 We know what jets sound like, yes.
 
 [01:14:56] Caller 7 (John):  
-Yeah, you can hear it, and it's like there is absolutely no sound, and it was bizarre. But it's just like one of those things where you're always like, no man,
+Yeah, you can hear it, and it's like there is absolutely no sound, and it was bizarre. But it's just like one of those things where you're always like, no man, it's-
 
 [01:15:06] Art Bell:  
 Can't can't be. You're sort of in denial about it.
@@ -1603,12 +1603,22 @@ Actually, when you think about it, heroin chic kind of works.
 That's what they are.
 
 [01:54:14] Art Bell:  
-In other words, models have always sought to reduce themselves by any means.
+In other words, models have always sought to reduce themselves-
 
+[01:54:23] Caller 14:  
+By any means.
+
+[01:54:24] Art Bell:  
 By any means, frequently tossing their cookies or whatever else it takes.
 
 [01:54:29] Caller 14:  
-Right, and they're also on the cutting edge. So whether it's a good fat or a bad, they tend to be on the forefront of it.
+Right.
+
+[01:54:29] Art Bell:  
+Heroin chicks.
+
+[01:54:31] Caller 14:  
+And they're also on the cutting edge. So whether it's a good fad or a bad, they tend to be on the forefront of it.
 
 [01:54:37] Art Bell:  
 Yeah, but I don't think it has all that much to do with heroin. That's that's my-

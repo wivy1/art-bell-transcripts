@@ -1876,7 +1876,13 @@ Yes, they did. You know, I was I have very little doubt of the fact that remote 
 Well, I want to say I too believe that remote viewing is a valid, real discipline, and I'm scared to death that what you heard discussed tonight, if it doesn't move, is going to result in damage. There's no question about it, and that damage could be stopped right now if Professor Brown decided to do that.
 
 [01:53:11] Caller 4 (Gary):  
-Absolutely, I feel like that you and Mr. Strieber have put your point very, very plainly. You know that it would be so simple to stop this. I'm not going to make a judgment. I'm really not qualified to make a judgment. However, you know I can't myself see any reason why he couldn't at least submit the rolls of photographs to someone that's expert at examining them. Yes, perhaps getting a judgment from them on the authenticity or where they are.
+Absolutely, I feel like that you and Mr. Strieber have put your point very, very plainly. You know that it would be so simple to stop this. I'm not going to make a judgment. I'm really not qualified to make a judgment. However, you know I can't myself see any reason why he couldn't at least submit the rolls of photographs to someone that's expert at examining them.
+
+[01:53:41] Art Bell:  
+Yes, exactly.
+
+[01:53:41] Caller 4 (Gary):  
+Perhaps getting a judgment from them on the authenticity or where they are.
 
 [01:53:45] Art Bell:  
 All right,
@@ -1885,7 +1891,7 @@ All right,
 Right.
 
 [01:53:47] Art Bell:  
-You agree with me?
+You agree, Whitley?
 
 [01:53:48] Whitley Strieber:  
 I agree completely. Incidentally, Art, I have now gotten into my notes and I'm going to be at Borders, 3700 Torrance Boulevard, from 4 to 6.

@@ -1259,10 +1259,10 @@ Yeah. Because I was always fascinated by this, because I thought to myself, why?
 Of course not.
 
 [01:17:42] Whitley Strieber:  
-But a man comes who's a rape victim, and they can reveal their real inner hardness.
+But a man comes who's a rape victim, and they can reveal their real inner hardness and cruelty.
 
 [01:17:50] Art Bell:  
-Yeah, it says something about our society.
+That, yeah, that says- Well, it says something about our society.
 
 [01:17:53] Whitley Strieber:  
 Yeah, it does. And these testosterone-soaked, uneasy guys, very uneasy with their own sexuality.
@@ -1766,7 +1766,13 @@ As we look at your abduction and we look at all the other abductions and what st
 The reproductive aspect is persistent throughout all of the stories. But one of the problems I do have with like with Budd and with David Jacobs is that they tend to just filter out the stories that are really, really weird. Instead of they really don't want to hear that. But the actual truth is that these letters that we got from around the world. I mean, the things that happen to people are beyond belief weird. I was actually really a kind of tame compared to what happened to some people.
 
 [01:56:48] Art Bell:  
-Well, you know something. I'll tell you something, Whitley, and I have a lot of respect for those two gentlemen. But they have believe it or not, as far out on a limb as they are considered, and you both of us really far out. We're considered far out on a limb. If you take something that's just plain too weird, even though you might feel it has substantial value, it's so weird that it would perhaps compromise the limited out on the limb position that you've got now, and you might end up sawing yourself off. So they have limits too.
+Well, hey, you know something? I'll tell you something, Whitley, and I have a lot of respect for those two gentlemen, but they have-
+
+[01:56:55] Whitley Strieber:  
+Me too.
+
+[01:56:56] Art Bell:  
+Believe it or not, as far out on a limb as they are considered, and you both of us really far out. We're considered far out on a limb. If you take something that's just plain too weird, even though you might feel it has substantial value, it's so weird that it would perhaps compromise the limited out on the limb position that you've got now, and you might end up sawing yourself off. So they have limits too.
 
 [01:57:25] Whitley Strieber:  
 Everybody does. We're only human. Definitely, I agree with you. But at the same time, I tried the things I've done. I tried to. We did a book, Anne and I, called The Communion Letters, which is. It gives a it's about 120 or so of the letters, and it really is not filtered for anything. It's simply in sort of general subject areas to try to give readers an idea of just how bizarre this really is.

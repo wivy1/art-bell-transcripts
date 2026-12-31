@@ -1703,7 +1703,19 @@ Yeah. Go ahead.
 Okay. Nick, if you could maybe expound upon the cumulative effect of the technology that you've been sharing with, in the context of a an effort to manipulate the minds and thoughts of humanity from a religious point of view using holographic technology. Technology that could actually transmit voices into the minds of people, project imagery, etc., in the context of there being some great salvational experience in light of the kinds of catastrophic events that are not only happening now but prophetically are going to happen down the road, and how we as people can be deceived into believing that all of a sudden there's some great spiritual age, yeah, new age spiritual salvational program coming to our rescue.
 
 [02:23:49] Nicholas J. Begich:  
-All right, this is holographic projection is real possible now. I mean, we have that technology. The idea of projecting a voice, so it almost sounds like it emanates from a three-dimensional space, heterodyning sound and manipulating sound in very specific ways. Like to create that illusion is possible. So yeah, that can be done. And again, in the right context, it might be used. The idea again, kind of going back to sort of Brzezinski's take on the whole thing. You know, would they use it for our own good? You know, which is really what we're talking about. And you know, I think a lot of people in government really honestly believe that what they do is for our own good and would make those decisions without necessarily consulting us. And that's, I think, the greatest fear. You know, these issues go back to lots of things within our government. Think about this: a half a million Americans experimented on without anyone ever being held accountable. I think there was only one case of someone actually suing and winning, and it was the CIA's drugging of an individual who was said to have committed suicide, but in fact was drugged. That's right. But out of a half a million, only one. You know, that's a pretty sad state of affairs under any kind of accountability.
+All right, this is holographic projection is real possible now. I mean, we have that technology. The idea of projecting a voice, so it almost sounds like it emanates from a three-dimensional space, heterodyning sound and manipulating sound in very specific ways. Like to create that illusion is possible. So yeah, that can be done. And again, in the right context, it might be used. The idea again, kind of going back to sort of Brzezinski's take on the whole thing. You know, would they use it for our own good? You know, which is really what we're talking about. And you know, I think a lot of people in government really honestly believe that what they do is for our own good and would make those decisions without necessarily consulting us. And that's, I think, the greatest fear. You know, these issues go back to lots of things within our government. Think about this: a half a million Americans experimented on without anyone ever being held accountable. I think there was only one case of someone actually suing and winning, and it was the CIA's drugging of an individual who was said to have committed suicide.
+
+[02:25:00] Art Bell:  
+Right.
+
+[02:25:00] Nicholas J. Begich:  
+But in fact was drugged.
+
+[02:25:01] Art Bell:  
+That's right.
+
+[02:25:02] Nicholas J. Begich:  
+But out of a half a million, only one. You know, that's a pretty sad state of affairs under any kind of accountability.
 
 [02:25:10] Art Bell:  
 Even though that is, that is, what you're stating is a well-known fact. People are in denial about it because they just don't want to believe their own government would do this to them. They don't want to believe that, and I understand that.

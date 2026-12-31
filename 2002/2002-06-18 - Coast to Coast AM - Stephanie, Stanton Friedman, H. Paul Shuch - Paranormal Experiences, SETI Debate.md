@@ -1261,7 +1261,13 @@ So of course, it's something that should be looked at.
 Well, Stan, you must have thoughts on why it really hasn't been looked at yet by the SETI Institute. I mean, you must have some strong thoughts about that.
 
 [01:10:10] Stanton Friedman:  
-There are the straightforward scientific ones. The spectral class is one. The big searches of individual stars, and right now we're talking. I'm aligning this in a sense with the search for planets around other stars, where they're using optical telescopes, but still the basic focus is on certain types of stars because Zeta Reticuli doesn't fall quite within the middle. Now, I would object to the use of the term binary in the traditional sense. The two stars are far enough apart, so there's no problem at all with having independent planetary orbits around either one without influencing the other one. People, when they use the term binary, mean two stars that are revolving around each other, and it's conceivable they actually revolve
+There are the straightforward scientific ones. The spectral class is one. The big searches of individual stars, and right now we're talking. I'm aligning this in a sense with the search for planets around other stars, where they're using optical telescopes, but still the basic focus is on certain types of stars because Zeta Reticuli doesn't fall quite within the middle. Now, I would object to the use of the term binary in the traditional sense. The two stars are far enough apart, so there's no problem at all with having independent planetary orbits around either one without influencing the other one.
+
+[01:10:54] Art Bell:  
+Uh-huh.
+
+[01:10:54] Stanton Friedman:  
+People, when they use the term binary, mean two stars that are revolving around each other, and it's conceivable they actually revolve
 
 [01:11:01] H. Paul Shuch:  
 Around a common center of mass.
@@ -1585,10 +1591,10 @@ Probably with some sort of primates aboard. So certainly, if we have monkeys on 
 Stan,
 
 [01:31:49] Stanton Friedman:  
-No indication that everybody has a lot of people have looked at that possible explanation. It's a natural White Sands Missile Range is over the mountains, 100 miles west. Well, a little more than that, west of Roswell. The monkey experiments didn't start till later. As far as we know, some of the key witnesses were part of the 509, the only atomic bombing squad in the world. I talked to people who were there. If it doesn't fit, you must acquit. It wasn't a balloon. It certainly wasn't a mogul balloon. It wasn't monkeys. It wasn't crash test dummies. Although, you know, interesting, the Air Force has really discovered something new. They discovered time travel for crash test dummies. They dropped them in '53, and somehow they were observed in '40s, 1947. That was
+No indication that everybody has a lot of people have looked at that possible explanation. It's a natural White Sands Missile Range is over the mountains, 100 miles west. Well, a little more than that, west of Roswell. The monkey experiments didn't start till later. As far as we know, some of the key witnesses were part of the 509, the only atomic bombing squad in the world. I talked to people who were there. If it doesn't fit, you must acquit. It wasn't a balloon. It certainly wasn't a mogul balloon. It wasn't monkeys. It wasn't crash test dummies. Although, you know, interesting, the Air Force has really discovered something new. They discovered time travel for crash test dummies. They dropped them in '53, and somehow they were observed in '40s, 1947, which is-
 
 [01:32:37] Art Bell:  
-Good.
+That was good.
 
 [01:32:38] H. Paul Shuch:  
 Now that doesn't surprise me at all because I would imagine that the energy costs of time travel are on a par with, or maybe even less than, the energy requirements for interstellar travel.
@@ -2577,16 +2583,16 @@ But that's why it's so important. If aliens are coming here, somebody got throug
 By the way, Stanton Friedman is no Oppenheimer. You you you didn't have anything to do with no. They had nuclear weapons. You didn't. Did you have the opportunity?
 
 [02:42:43] Stanton Friedman:  
-I suppose I could have looked for that opportunity. I worked on more exciting technology: nuclear rockets, nuclear power plants for space. I never really sought employment in the nuclear weapons business. I'm
+I suppose I could have looked for that opportunity. I worked on more exciting technology: nuclear rockets, nuclear power plants for space. I never really sought employment in the nuclear weapons business.
 
 [02:42:55] H. Paul Shuch:  
-Probably closer to that industry than
+I'm probably closer to that industry than Stan is-
 
 [02:42:57] Stanton Friedman:  
-Stanton is
+Yeah.
 
 [02:42:57] H. Paul Shuch:  
-Because during my Lockheed years, I was developing the missiles used to develop to deliver those physics experiments.
+Because during my Lockheed years, I was developing the missiles used to develop- to deliver those physics experiments.
 
 [02:43:03] Art Bell:  
 No kidding.

@@ -326,7 +326,13 @@ All right, sir. I appreciate it. Thank you, and thank you for reciting that, whi
 Morning, Art.
 
 [00:32:17] Art Bell:  
-Hi, where are you, sir?
+Hi.
+
+[00:32:18] Caller 5:  
+Hey-
+
+[00:32:18] Art Bell:  
+Where are you, sir?
 
 [00:32:19] Caller 5:  
 I am listening to you on 710 KCMO in Kansas City.

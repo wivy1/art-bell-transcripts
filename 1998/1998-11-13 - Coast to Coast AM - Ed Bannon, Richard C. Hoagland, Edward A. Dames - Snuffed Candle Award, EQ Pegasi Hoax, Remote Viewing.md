@@ -425,7 +425,7 @@ You know what somebody else said? Here's something for you to contemplate, Richa
 Yep.
 
 [00:26:01] Art Bell:  
-Okay. If we were to attack Iraq with our super accurate GPS-guided missiles, and Leonids were to suddenly take out the GPS constellation, or enough of it, our well-guided missiles wouldn't be guided at all.
+Okay. If we were to attack Iraq with our super accurate GPS-guided missiles, and Leonids were to suddenly take out the GPS constellation, or enough of it, our well-guided missiles would- wouldn't be guided at all.
 
 [00:26:20] Richard C. Hoagland:  
 They would not be well guided.

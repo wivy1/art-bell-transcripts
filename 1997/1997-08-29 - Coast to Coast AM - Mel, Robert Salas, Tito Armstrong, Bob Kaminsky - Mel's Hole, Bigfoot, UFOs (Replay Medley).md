@@ -1817,10 +1817,22 @@ Scream and talk.
 Exactly. Listen. This is the first one. I think it's a little less credible. Pretty horrible stuff. Now, to me, that one, Dan, has always sounded kind of like a human in the tortures of hell somewhere something like that.
 
 [01:18:09] Caller 13 (Dan Doty):  
-I think I've heard that sound before too. You do from a movie called Legend of Boggy Creek.
+I think I've heard that sound before too.
+
+[01:18:11] Art Bell:  
+You do?
+
+[01:18:12] Caller 13 (Dan Doty):  
+From a movie called Legend of Boggy Creek.
 
 [01:18:15] Art Bell:  
-Could be. It sounds like it. You just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Definitely not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound, indeed. Have you ever heard anything like that?
+Could be.
+
+[01:18:16] Caller 13 (Dan Doty):  
+It sounds like it.
+
+[01:18:17] Art Bell:  
+I mean, you just never know. It could be, but it always sounded to me like a human being going through some horrible torture, and humans can almost sound animalistic. Now comes the second one. Now this sound by every Bigfoot expert I've talked to, is said to be the genuine sound of a real Bigfoot. Definitely not something you'd want to meet in the middle of the woods or anywhere else, anytime, ever. A horrible sound, indeed. Have you ever heard anything like that?
 
 [01:19:09] Caller 13 (Dan Doty):  
 Actually, just hello.
@@ -2924,7 +2936,7 @@ Oh, sorry about that. I just wanted to call about this Bigfoot thing.
 What do you think?
 
 [02:02:52] Caller 21:  
-Well, I have a hard time believing. I have to agree with the gentleman who called in and said he couldn't. It was given force of bad name shooting. What they weren't sure they were at.
+Well, I have a hard time believing. I have to agree with the gentleman who called in and said he couldn't. It was giving sportsmen a bad name shooting what they weren't sure they were at.
 
 [02:03:01] Art Bell:  
 Yeah, but that is not the issue. The issue is whether or not.

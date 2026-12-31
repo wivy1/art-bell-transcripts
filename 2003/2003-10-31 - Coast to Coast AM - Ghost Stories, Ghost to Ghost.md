@@ -562,10 +562,22 @@ Yes.
 And he was so frightened that he refused to go back to his bunk. He insisted on sleeping closer to the desk.
 
 [00:30:28] Art Bell:  
-Ah, well, I can't say that I blame him at all, but no, not there. Why would you give it particular credence since it was a psychiatric ward?
+Ah, well, I can't say that I blame him at all, but-
+
+[00:30:31] Caller 3 (Rob):  
+No, not there.
+
+[00:30:31] Art Bell:  
+Why would you give it particular credence since it was a psychiatric ward, after all?
 
 [00:30:37] Caller 3 (Rob):  
-Well, this particular ward, it was for what we called adjustment disorders, which was nothing terribly serious. It's just usually young kids that when they got out of boot camp, they get thrown into their first command.
+Well, this particular ward, it was for what we called adjustment disorders, which-
+
+[00:30:42] Art Bell:  
+Uh-huh.
+
+[00:30:42] Caller 3 (Rob):  
+Was nothing terribly serious. It's just usually young kids that when they got out of boot camp, they get thrown into their first command.
 
 [00:30:49] Art Bell:  
 Well, okay, so you never saw this entity.

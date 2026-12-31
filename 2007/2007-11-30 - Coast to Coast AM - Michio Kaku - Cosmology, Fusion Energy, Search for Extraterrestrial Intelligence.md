@@ -272,10 +272,10 @@ Yes, indeed.
 Very impressive. I wanted to tell you on the air about a very large triangular craft that I saw a long time ago when I was in my early teens.
 
 [00:33:19] Art Bell:  
-Okay,
+Okay. They're real.
 
-[00:33:19] Caller 5 (Wade):  
-They're real. Yeah, it was unbelievable. I pointed it out to my father, and he said weather balloon. And I just-
+[00:33:20] Caller 5 (Wade):  
+It- yeah, it was unbelievable. I pointed it out to my father, and he said weather balloon. And I just said, "No, I don't think so."
 
 [00:33:30] Art Bell:  
 How old are you now? How old are you now?
@@ -590,7 +590,7 @@ And had access to billions of dollars' worth of funds. You know, he created the 
 Well, there you have it. So there must have been at least a bit of temptation, professionally and from a economic point of view.
 
 [00:56:43] Michio Kaku:  
-Yeah, it was tempting. It would be you know a lifetime job if I was designing hydrogen warheads. But I'd
+Yeah, it was tempting. It would be you know a lifetime job if I was designing hydrogen warheads. But my point of view-
 
 [00:56:49] Art Bell:  
 You'd still be doing it now, wouldn't you?
@@ -1163,7 +1163,7 @@ Right.
 According to the laws of thermodynamics, you always create waste heat, so that there will be waste electromagnetic waste radiation coming from a planet, no matter how they try to keep their presence a secret. It will broadcast, and you know that's what the SETI people are hoping. They're hoping that it's going to be in the hydrogen frequencies because that's the only frequency that they look at right now, but if that
 
 [01:48:04] Art Bell:  
-By the way, is that going to change with this new setup with the new?
+By the way, is that going to change with this new setup with the new 350?
 
 [01:48:08] Michio Kaku:  
 No, that's why I still give it a few percent in the sense that there are a lot of frequencies out there, and there are a lot of ways to massage frequencies. You can you know you can split up speed frequencies. You can transform these frequencies. You know, even your email is compressed and is transformed when your email is sent. So there's a good chance that their emails, their transmissions, will also be compressed and transformed. So it's not going to be simple. It's not going to be just the hydrogen frequencies.

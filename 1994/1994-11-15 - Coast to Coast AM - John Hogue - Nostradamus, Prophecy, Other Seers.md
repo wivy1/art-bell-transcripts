@@ -2161,7 +2161,13 @@ Well, it's based on the Garden of the World, which has been interpreted since th
 Or the Garden State, New Jersey.
 
 [02:56:18] John Hogue:  
-Yeah, and also the fact that well, the potential the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city that even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
+Yeah, and also the fact that well, the potential the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city that even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact-
+
+[02:56:51] Art Bell:  
+Oh, jeez.
+
+[02:56:52] John Hogue:  
+The northern new suburb, Novi Belgrade, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
 
 [02:57:09] Art Bell:  
 Maybe it is. Do you believe that within the next year, this world will turn on its axis, causing massive changes?

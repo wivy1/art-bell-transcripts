@@ -984,7 +984,13 @@ I interviewed a very interesting gentleman named Matthew Alper. Have you ever he
 I haven't heard of him.
 
 [01:18:57] Art Bell:  
-But his hypothesis is that there is virtually a God part of the brain of our brains that we are predisposed to believe in a creator and a higher force, and this is a function of the brain which refuses to accept the possibility of mortality. With not a thing, but the worms crawl in and the worms crawl out, and so our brain, in its own self-defense, cooks up this need to worship.
+But his hypothesis is that there is virtually a God part of the brain-
+
+[01:19:03] Guillermo Gonzalez:  
+I've heard-
+
+[01:19:03] Art Bell:  
+Of our brains that we are predisposed to believe in a creator and a higher force, and this is a function of the brain which refuses to accept the possibility of mortality. With not a thing, but the worms crawl in and the worms crawl out, and so our brain, in its own self-defense, cooks up this need to worship.
 
 [01:19:30] Guillermo Gonzalez:  
 Mm-hmm.
@@ -1304,8 +1310,8 @@ Mm-hmm.
 [01:41:37] Guillermo Gonzalez:  
 And but yeah, we just say that well, read the book and decide for yourself whether or not you think we're biased. But the first 10 chapters of the book are just empirical. They're just based on mainstream science. There's no religious or metaphysical assumptions anywhere in the first half of the book, where we just present the evidence, and then in the second half we just discuss its implications.
 
-[01:42:05] Art Bell:  
-If Jill Tarter was here, what do you think she'd be saying to you, or perhaps Seth?
+[01:42:03] Art Bell:  
+Mm-hmm. If Jill Tarter was here, what do you think she'd be saying to you, or perhaps Seth?
 
 [01:42:10] Guillermo Gonzalez:  
 What would she be saying to me?

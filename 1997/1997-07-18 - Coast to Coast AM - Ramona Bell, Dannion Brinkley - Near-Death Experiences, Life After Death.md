@@ -1754,7 +1754,13 @@ Sure, you begin to forget. I mean, there was so much about mine that I couldn't 
 Yeah, we've got. We'll get to that after the top of the hour. I want to talk a little bit about Egypt because you've got some late breaking news on Egypt. East of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
 [03:37:10] Caller 3:  
-Good evening, gentlemen. Good evening. Pleasure to speak with you both.
+Good evening, gentlemen.
+
+[03:37:11] Art Bell:  
+Good evening.
+
+[03:37:12] Caller 3:  
+Pleasure to speak with you both.
 
 [03:37:13] Art Bell:  
 Where are you?
@@ -1762,11 +1768,14 @@ Where are you?
 [03:37:14] Caller 3:  
 I'm in Montgomery, Alabama.
 
+[03:37:15] Art Bell:  
+Okay.
+
 [03:37:15] Dannion Brinkley:  
 All right, homeboy.
 
 [03:37:17] Caller 3:  
-Yes, we're more home than you think. I'm from Aiken, South Carolina.
+Yes, sir, more home than you think. I'm from Aiken, South Carolina.
 
 [03:37:20] Dannion Brinkley:  
 All right.
@@ -1775,16 +1784,28 @@ All right.
 My mom too, was born there in 1950. So she says she heard your name.
 
 [03:37:26] Dannion Brinkley:  
-What's your mom?
+Who's your mom?
 
 [03:37:27] Caller 3:  
 Julia Collins.
 
 [03:37:30] Dannion Brinkley:  
-Kin to Daniel Duncan, who owns a roofing company. There, I know who that is.
+I don't think I know her, but I should.
+
+[03:37:32] Caller 3:  
+She's kin to Daniel Duncan, who owns a roofing company there.
+
+[03:37:36] Dannion Brinkley:  
+Oh, I know who that is.
 
 [03:37:37] Caller 3:  
-Yes. Info. So it's nice to speak with you. I had a question. My mom was diagnosed about a month ago with incurable lung cancer, and she's not very religious, but she has a great spirit, and she thinks more of others than what she thinks of herself. So she's always thinking of others. For example, the other day she was she asked me, well, she called my brother and said he needed to call me and talk to me and settle me down because she could sense that I was very apprehensive about her condition. So she's dying and she's worrying about me, and I'm healthy. I was wondering what your opinion of what happens to people? I don't know what your religious faith is per se, but what happens to people who are not necessarily able to be saved and baptized? But what happens to those people when they go on, especially if they lived a good life and have a good spirit when they die?
+Yes, sir.
+
+[03:37:38] Dannion Brinkley:  
+Kinfolks.
+
+[03:37:40] Caller 3:  
+So it's nice to speak with you. I had a question. My mom was diagnosed about a month ago with incurable lung cancer, and she's not very religious, but she has a great spirit, and she thinks more of others than what she thinks of herself. So she's always thinking of others. For example, the other day she was she asked me, well, she called my brother and said he needed to call me and talk to me and settle me down because she could sense that I was very apprehensive about her condition. So she's dying and she's worrying about me, and I'm healthy. I was wondering what your opinion of what happens to people? I don't know what your religious faith is per se, but what happens to people who are not necessarily able to be saved and baptized? But what happens to those people when they go on, especially if they lived a good life and have a good spirit when they die?
 
 [03:38:32] Dannion Brinkley:  
 Yeah, they will lift out of their body. They will watch what's going on. They will be surrounded by love. They'll be met by a relative or a being that lets them know if that's what they need to make a safe passage. They will go through a tunnel and come into a place of bright, brilliant, beautiful light. They will be met by a beautiful being. They will see their life pass before them, and then they will begin to move to higher, more wondrous planes. We all leave the world the same way. This system, what changed me the most, other than the panoramic life review, was the simple fact that whoever created the system, or method by which you leave this world, loved us very, very much. It is like a triumph going home.
@@ -1793,25 +1814,46 @@ Yeah, they will lift out of their body. They will watch what's going on. They wi
 Yes, I'm sorry. Is there intending hell per se, or are you aware of that? Is there anything I can say that can comfort her?
 
 [03:39:31] Art Bell:  
-Yeah, yeah, is that
+Yeah, yeah.
 
-[03:39:32] Dannion Brinkley:  
-I love her very much.
+[03:39:31] Dannion Brinkley:  
+You tell her that I love her very much.
 
 [03:39:33] Art Bell:  
-And you can listen. What you can do is get his books. Get a copy of his show, let her hear this.
+And you can listen. What you can do is
+
+[03:39:36] Dannion Brinkley:  
+Buy my books. Okay.
+
+[03:39:38] Art Bell:  
+Yeah, get his books. Get a copy of the show, let her hear this.
 
 [03:39:42] Caller 3:  
-Okay. I think what Jim do and
+Okay.
+
+[03:39:43] Art Bell:  
+That's what you can do.
+
+[03:39:43] Caller 3:  
+Thank you, gentlemen.
 
 [03:39:44] Dannion Brinkley:  
-Tell us from one aching night to another aching night. Don't worry. Find comfort and be around your family. Don't go through some kind of extensive life saving capable technique. Be loving. Keep your family together. Talk about the life. Get your mom to talk about the life and spend life celebrating and laughing of all the things that you've loved and enjoyed in your life.
+And tell her from one Aikenite to another Aikenite, don't worry.
+
+[03:39:50] Caller 3:  
+Yes, sir.
+
+[03:39:50] Dannion Brinkley:  
+Find comfort and be around your family. Don't go through some kind of extensive life saving capable technique. Be loving. Keep your family together. Talk about the life. Get your mom to talk about the life and spend life celebrating and laughing of all the things that you've loved and enjoyed in your life. So that we
 
 [03:40:11] Caller 3:  
-Ladies and gentlemen, I appreciate. Thank you, Dannion.
+Thank you, gentlemen. I appreciate it.
 
-[03:40:15] Art Bell:  
-There are religions that say if you haven't been baptized, if you haven't done this, if you haven't done that, there's not a chance that you're going to go to the place you want to go to.
+[03:40:13] Dannion Brinkley:  
+Thank you.
+
+[03:40:13] Art Bell:  
+Thank you. Dannion, there are religions that say if you haven't been baptized, if you haven't done this, if you haven't done that, there's not a chance that you're going to go to the place you want to go to.
 
 [03:40:29] Dannion Brinkley:  
 Rubbish.
@@ -1997,7 +2039,13 @@ Well, I'm going to put an extra little check in my order for your books. I alrea
 You're so wonderful, thank you.
 
 [03:47:06] Caller 5 (Frankie):  
-So you told me you were wonderful. I described you as being awesome. Wow. You should know you're wonderful.
+So you told me you were wonderful. I described you as being awesome.
+
+[03:47:11] Dannion Brinkley:  
+Wow.
+
+[03:47:11] Caller 5 (Frankie):  
+You said, "No, you're wonderful."
 
 [03:47:13] Art Bell:  
 Thank you, ma'am. Hey, take care.
@@ -2101,7 +2149,13 @@ So. Well, I'm here for them. That's the most important part. That's what we're d
 Yeah, that's what I think too. So, wildcard line, your turn with Dannion Brinkley. Hi.
 
 [04:08:46] Caller 6:  
-Hello. Hello. Art, I wanted to ask you a question, and then I want to talk to Dannion Brinkley very quickly. Did you hear about Shoemaker's accident today?
+Hello?
+
+[04:08:46] Dannion Brinkley:  
+Hello.
+
+[04:08:47] Caller 6:  
+Art, I wanted to ask you a question, and then I want to talk to Dannion Brinkley very quickly. Did you hear about Shoemaker's accident today?
 
 [04:08:57] Art Bell:  
 Yes, I reported on that a couple of hours ago.
@@ -2113,7 +2167,7 @@ I'm sorry, I didn't tune in until 12 o'clock.
 Automobile accident.
 
 [04:09:03] Caller 6:  
-Right. I'm terribly sorry. I wanted to tell you too that we love you and we have lots of prayers going out to you. Whatever your problems are, there are problems.
+Right. I'm terribly sorry. I wanted to tell you too that we love you and we have lots of prayers going out to you. Whatever your problems are, they're our problems.
 
 [04:09:12] Art Bell:  
 Well, thank you.
@@ -2176,7 +2230,13 @@ Who come back and are amazed at that. So love passes all things, and I don't hav
 All right, let's go here. First-time caller line, you're on the air with Dannion Brinkley. Hi.
 
 [04:14:12] Caller 7:  
-Hello. Hello, Dannion.
+Hello?
+
+[04:14:12] Art Bell:  
+Hello.
+
+[04:14:12] Caller 7:  
+Dannion?
 
 [04:14:13] Dannion Brinkley:  
 Yes, sir.
@@ -2191,10 +2251,28 @@ Thank you very much.
 I understand fully, but you know that we come here to serve, and that's the priority.
 
 [04:14:26] Dannion Brinkley:  
-Period. Service is paramount. It gives you back your whole self. It gives you a value when you go give your, when you go help someone who has nothing to give but their love. You find a value of your love, and once you have that, you begin to have a basis to take control of your life and to deal with people, to put people in your life or take people out of your life because of the value you've received from helping someone who couldn't really give you anything back except thanks and their love. That changed me, and to see the look in a lady's eyes as lying in the bed, who's hurt so bad and she's frightened, and when she sees me, she smiles, and for those brief moments that she has that moment where she's cared about and loved, and that I'm there, that makes all the difference in the world. How can that be bought? There's no power. And remember, there's no way when you look at the panoramic life of you. One day I'm going to be her looking up at me. She is you. Yeah, that's what I figured. When you know the panoramic life of you, it becomes. There is no separateness.
+Period. Service is paramount. It gives you back your whole self. It gives you a value when you go give your, when you go help someone who has nothing to give but their love. You find a value of your love, and once you have that, you begin to have a basis to take control of your life and to deal with people, to put people in your life or take people out of your life because of the value you've received from helping someone who couldn't really give you anything back except thanks and their love. That changed me, and to see the look in a lady's eyes as lying in the bed, who's hurt so bad and she's frightened, and when she sees me, she smiles, and for those brief moments that she has that moment where she's cared about and loved, and that I'm there, that makes all the difference in the world.
 
-[04:15:32] Caller 7:  
-They are us.
+[04:15:15] Caller 7:  
+How can that be bought?
+
+[04:15:18] Dannion Brinkley:  
+There's no power. And remember,
+
+[04:15:19] Caller 7:  
+There's no way.
+
+[04:15:20] Dannion Brinkley:  
+When you look at the panoramic life review, one day I'm going to be her looking up at me.
+
+[04:15:25] Caller 7:  
+She is you.
+
+[04:15:27] Dannion Brinkley:  
+Yeah, that's what I figured. When you know the panoramic life review, it becomes
+
+[04:15:30] Caller 7:  
+There's no separateness. They are us.
 
 [04:15:35] Dannion Brinkley:  
 Yeah. Well, thanks a lot for you know really thanking and to call me and to tell me that because I'm trying. That's all any of us can do, but I'm trying as hard as I can.

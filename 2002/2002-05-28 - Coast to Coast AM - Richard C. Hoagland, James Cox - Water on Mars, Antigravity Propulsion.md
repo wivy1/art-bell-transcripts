@@ -31,23 +31,29 @@ Got it.
 [00:00:47] Richard C. Hoagland:  
 The deep blue areas in the polar regions are believed to contain up to 50% water ice in the upper one meter, 3 feet of soil.
 
-[00:00:57] Art Bell:  
-3 feet of soil
+[00:00:56] Art Bell:  
+Wow. 3 feet of soil.
 
 [00:00:58] Richard C. Hoagland:  
 In the upper 3 feet of soil.
 
 [00:01:00] Art Bell:  
-I was the measurement. The measurements of that satellite look down only
+I was the measurement. The measurements of that satellite look down-
 
 [00:01:06] Richard C. Hoagland:  
-About 3 feet.
+Only about 3 feet.
 
 [00:01:06] Art Bell:  
 Only about 3 feet.
 
 [00:01:07] Richard C. Hoagland:  
-Because the neutrons and the gamma rays are only coming out from the surface, so there could be a huge amount of ice below that that they're not seeing.
+Because-
+
+[00:01:08] Art Bell:  
+Wow.
+
+[00:01:09] Richard C. Hoagland:  
+The neutrons and the gamma rays are only coming out from the surface, so there could be a huge amount of ice below that that they're not seeing.
 
 [00:01:17] Art Bell:  
 Wow.
@@ -56,7 +62,13 @@ Wow.
 And they say this in their own statements. Dr. Boynton was very clear that this stuff could go down to a mile or more in the soil.
 
 [00:01:24] Art Bell:  
-Well, why wasn't this a gigantic story, Richard? Here, it was yes, here
+Well, why wasn't this a gigantic story, Richard? In other words-
+
+[00:01:28] Richard C. Hoagland:  
+Here?
+
+[00:01:29] Art Bell:  
+It was- yes, here.
 
 [00:01:30] Richard C. Hoagland:  
 Because we're busy wondering why Bush was at Normandy as opposed to being at Ground Zero on you know Memorial Day. The news in this country is totally trapped into politics. They can't raise their head to see the distant horizon and the bigger things are going to affect humanity, including all Americans for all of time.
@@ -155,7 +167,25 @@ And since NASA can't explain recent water, recent being, you know, a few million
 Yes,
 
 [00:04:32] Richard C. Hoagland:  
-Has got to be some other hydrogen compound, which of course is arm waving. It's weasel wording. Well, the most prevalent hydrogen compound in the universe is water. Sure, simplest model here, guys, is water. Water,
+Has got to be some other hydrogen compound, which of course is arm waving. It's weasel wording.
+
+[00:04:40] Art Bell:  
+Well-
+
+[00:04:40] Richard C. Hoagland:  
+The most prevalent hydrogen compound in the universe is water.
+
+[00:04:45] Art Bell:  
+Sure.
+
+[00:04:45] Richard C. Hoagland:  
+Simplest model here, guys-
+
+[00:04:47] Art Bell:  
+Is water.
+
+[00:04:47] Richard C. Hoagland:  
+Is water.
 
 [00:04:47] Art Bell:  
 The obvious.
@@ -2408,10 +2438,16 @@ Yes, we
 Much quieter.
 
 [01:50:59] James Cox:  
-In fact, I have a friend who's- there's another patent that I mentioned, my dipolar force field propulsion system, which is electric force field propulsion, which is the other area technology. It's propellantless propulsion that NASA is the one that NASA uses, where you use your field to interact with the atmosphere, and you could presumably get into orbital velocity if you could have enough electricity to drive the thing. And Michael McDonald, who has been on your show in the past as the UFO hacker, has formed a company called Beta Voltec. His website is info at betavoltake dot com, and he has a nuclear isotope power source that he is promoting, and he wants to team up with me to use it in my field propulsion system for launching satellites into orbit.
+In fact, I have a friend who's- there's another patent that I mentioned, my dipolar force field propulsion system, which is electric force field propulsion, which is the other area technology. It's propellantless propulsion that NASA is the one that NASA uses, where you use your field to interact with the atmosphere, and you could presumably get into orbital velocity if you could have enough electricity to drive the thing. And Michael McDonald, who has been on your show in the past as the UFO hacker, has formed a company called Beta Voltec. His website is info at betavoltake dot com, and he has a nuclear isotope power source that he is promoting, and he wants to team up with me to use it in my field propulsion system-
+
+[01:52:07] Art Bell:  
+Oh, really?
+
+[01:52:07] James Cox:  
+For launching satellites into orbit.
 
 [01:52:09] Art Bell:  
-That would make all the sense in the world.
+Oh, um, that would make all the sense in the world.
 
 [01:52:11] James Cox:  
 And he's really a good businessman. He has the company fully organized in Tulsa, Oklahoma.
@@ -2705,13 +2741,13 @@ Yes, and then of course the flying car version is a four-passenger vehicle where
 Have you talked to any of the flying car people?
 
 [02:05:29] James Cox:  
-Well, I certainly want to talk to Moller. He's he was quite capable of understanding the Dean Drive. If I he's a busy person and is difficult.
+Well, I certainly want to talk to Moller. He's he was quite capable of understanding the Dean Drive. If I he's a busy person and is difficult to access.
 
 [02:05:38] Art Bell:  
-Very very busy.
+Very, very busy. He's actually getting ready to launch.
 
-[02:05:39] James Cox:  
-He's actually and he might be very fearful of me, of course, being a competitor. But boy, does he have the technology? He could whiz bang this thing together in a car easy with what he knows.
+[02:05:40] James Cox:  
+And he might be very fearful of me, of course, being a competitor. But boy, does he have the technology? He could whiz bang this thing together in a car easy with what he knows.
 
 [02:05:50] Art Bell:  
 Oh, sure. And if the two of you were to get together, it could happen. Dynamite! It would happen very quickly.
@@ -2942,10 +2978,16 @@ Now, all these technologies, after 100 years, have been perfected and are part o
 And they all came from just a dream.
 
 [02:12:45] James Cox:  
-And he now deserves another radical transformation.
+And he now deserves another radical transformation at the start of this century.
 
 [02:12:48] Art Bell:  
-They all started, James. They all started with just a dream, like somebody sitting in traffic, you know, in LA. They started with a dream, just that way, you know. Somebody way back when said, "You know, I bet we could navigate through the air somehow."
+They all started, James. They all started with just a dream.
+
+[02:12:52] James Cox:  
+Yes.
+
+[02:12:52] Art Bell:  
+Like somebody sitting in traffic, you know, in LA. They started with a dream, just that way, you know. Somebody way back when said, "You know, I bet we could navigate through the air somehow."
 
 [02:13:04] James Cox:  
 But there is a resistance today that these pioneers did not have competition. The competition was the horse and buggy. Today I face a very heavily powerful forces that do not want me to succeed.
@@ -3398,7 +3440,7 @@ How many years do you think you have left during which you would finally be will
 Well, you know, I would love to go into space, and if that's what you're talking about, I,
 
 [02:31:40] Art Bell:  
-No, I didn't mean that. But if you want to answer,
+Well, no, I didn't mean that. But if you want to answer, fine.
 
 [02:31:42] James Cox:  
 That would be certainly something. The inert the flying car, which is the five year or the end game of after five years and $100 million, to it would not be that much more difficult to hermetically seal that flying car. I call it an inertia craft vehicle, and go to space with an oxygen tank. I might even win the X Prize, which is $10 million.

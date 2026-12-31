@@ -722,7 +722,13 @@ Good morning to those of you who are just joining us. We spent the past hour wit
 We're going to go up into the Upper Midwest, Wisconsin, and talk with a young fellow named John McKinnon. John was the manager of a television station in that area. John, are you there?
 
 [00:45:17] John McKinnon:  
-Yes, I am. Good evening, Mr. Bell. Good evening. Morning, I guess it is.
+Yes, I am. Good evening, Mr. Bell.
+
+[00:45:20] Art Bell:  
+Good evening.
+
+[00:45:20] John McKinnon:  
+Morning, I guess it is.
 
 [00:45:21] Art Bell:  
 Yeah, it's morning. I'm going to have to ask you to stay good and close to your phone, John.
@@ -731,7 +737,13 @@ Yeah, it's morning. I'm going to have to ask you to stay good and close to your 
 Okay. Is that all right?
 
 [00:45:26] Art Bell:  
-That's much better, John. Okay. Great. Keep it right up there.
+That's much better, John.
+
+[00:45:27] John McKinnon:  
+Okay. Great.
+
+[00:45:28] Art Bell:  
+Keep it right up there.
 
 [00:45:29] John McKinnon:  
 All right.
@@ -1313,7 +1325,16 @@ Yeah, just a fair shot. I wasn't. I wasn't there to judge her or her beliefs, bu
 Life affirming, actually. First-time caller line. You're on the air with John McKinnon. Hello.
 
 [01:15:11] Caller 14:  
-Good morning, Art. Art. Good morning, John.
+Good morning, Art.
+
+[01:15:12] Art Bell:  
+Morning.
+
+[01:15:12] Caller 14:  
+Morning, John.
+
+[01:15:13] John McKinnon:  
+Good morning.
 
 [01:15:13] Art Bell:  
 Where are you, sir?
@@ -1322,10 +1343,22 @@ Where are you, sir?
 New Orleans.
 
 [01:15:15] Art Bell:  
-New Orleans, all right. The party capital of the world.
+New Orleans, all right.
 
-[01:15:18] Caller 14:  
-Yep. John, the town that you were hosting the show in is it kind of like a religious type town or?
+[01:15:17] Caller 14:  
+The party capital of the world.
+
+[01:15:18] Art Bell:  
+Yep.
+
+[01:15:19] Caller 14:  
+John,
+
+[01:15:20] John McKinnon:  
+Yes, sir.
+
+[01:15:20] Caller 14:  
+the town that you were hosting the show in is it kind of like a religious type town or?
 
 [01:15:27] John McKinnon:  
 No, it wasn't a religious. We did run only on Sundays. Had we run any kind of religious church services
@@ -2357,13 +2390,13 @@ Okay.
 Where are you?
 
 [02:00:39] Caller 30:  
-Oh, I'm in Umpo.
+Oh, I'm in Humble.
 
 [02:00:41] Art Bell:  
 Where?
 
 [02:00:41] Caller 30:  
-Umpo, Texas.
+Humble, Texas.
 
 [02:00:42] Art Bell:  
 Okay. And
@@ -2477,10 +2510,16 @@ and then I and they said, okay, you know, took it down. Thank you. Do you know w
 Do you?
 
 [02:03:04] Caller 30:  
-This is this is humble, and that that was Friendswood.
+This is Humble, and that was Friendswood.
 
 [02:03:07] Art Bell:  
-I see. So, so do you think they did anything with it?
+I see.
+
+[02:03:08] Caller 30:  
+So.
+
+[02:03:08] Art Bell:  
+So do you think they did anything with it?
 
 [02:03:10] Caller 30:  
 No, they didn't because they didn't find her body until almost two weeks after I called.

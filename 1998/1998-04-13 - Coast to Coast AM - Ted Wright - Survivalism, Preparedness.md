@@ -584,13 +584,13 @@ Oh.
 Or your listeners, or wherever they are, anyway. But you know, this is this happened in San Francisco, where I spent a lot of time by the Presidio.
 
 [00:35:06] Art Bell:  
-Yeah.
+Yes.
 
 [00:35:06] Caller 8:  
-And I read the Bible every day. I pray a lot. I am a Christian, but I'm a fanatic. And a
+And I read the Bible every day. I pray a lot. I am a Christian, but I'm a fanatic. And-
 
 [00:35:12] Art Bell:  
-Fanatic Christian.
+A fanatic Christian?
 
 [00:35:13] Caller 8:  
 I sure am. I anointed a prophet a long time ago on a 700 Club broadcast, and I called up and received a word of wisdom from Mr. Kinchlow and a man named Moses that were giving a word of wisdom that day about a prophet watching. But my life changed after that, and I now give oracles publicly like they did in ancient Greece. One of the places like the Oracles of Delphi that were given in the-
