@@ -1874,7 +1874,7 @@ And waited for the moment of death.
 Yeah.
 
 [01:58:24] Art Bell:  
-Now, I have a copy of this medical study, doctor. They actually did this, and they observed the loss of between a half and three quarters of an ounce at the instant of death. Can you imagine any scientific reason in the world why that could be true?
+Now, I have a copy of this medical study, doctor. They actually did this, and they observed the loss of between a half and three quarters of an ounce at the instant of death. Do you- Can you imagine any scientific reason in the world why that could be true?
 
 [01:58:50] Melvin Morse:  
 Well, when you stop breathing, I guess you stop exchanging, you know, water. You're not, you know, you're not taking in, you know, when you're breathing, you lose quite a bit of water and you gain quite a bit of water.

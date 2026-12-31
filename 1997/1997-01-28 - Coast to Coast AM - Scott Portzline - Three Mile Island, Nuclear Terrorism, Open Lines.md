@@ -968,10 +968,10 @@ There was an accident. It was unsafe.
 But here, I mean, I heard about this plot, you know, and a cult down the street. That's all bull.
 
 [01:19:36] Scott Portzline:  
-You haven't seen what I've seen. I've shown this to people at the NRC. I've shown this to newspaper editors. I've shown it to Dawson County detectives. They all are incredulous.
+You haven't seen what I've seen. I've shown this to people at the NRC. I've shown this to newspaper editors. I've shown it to the Dauphin County detectives. They all are incredulous.
 
 [01:19:47] Caller 6 (Lenny):  
-I heard about it myself. But the simple fact is, if you met the Beverly Hillbilly and talked to him, you know, it's just a simple-he messed up. He didn't believe it when he should have.
+Yeah, I heard about it myself. But the simple fact is, if you met the Beverly Hillbilly and talked to him, you know, it's just a simple-he messed up. He didn't believe it when he should have.
 
 [01:19:57] Scott Portzline:  
 So there were obviously human errors that happened during that accident, but no one knows how it started. No one can explain why emergency feedwater valve. No one can explain why the door stuck open. No one can explain why the hotwell line was broken. Now, does it sound like I don't know what I'm talking about? Just the of these items, we looked at over 30,000 pages of documents.
@@ -1181,7 +1181,7 @@ They wouldn't have known sabotage or criminal evidence if it hit them between th
 Right. Somebody could argue. Look, Three Mile Island is ancient history, and to some degree, I would agree with that. And I understand that you've had reason to investigate it for many years. I'm concerned with now, with all of these millions of people who live close to plants. And if there's not sufficient security at those plants, if somebody with a truck bomb or a handheld rocket of some kind could create an accident, accident hell, create an act of sabotage, terrorism that would kill 100,000 people, then we need to do something about it.
 
 [01:34:14] Scott Portzline:  
-Oh, we absolutely do. Let's talk about Nowville by the insiders. Currently at Three Mile Island, there's a man working there who's a convicted sex crime. He calls himself a bad boy. He was there at the time of the accident, and in his deposition, he calls himself a bad boy, and what he admitted to doing was breaking into a woman's home on three separate occasions, stealing her lingerie, masturbating on the lingerie. The court prosecuted him and ordered him into psychiatric therapy, an electronic ankle bracelet to monitor his whereabouts. And
+Oh, we absolutely do. Let's talk about now, though, by the insiders. Currently at Three Mile Island, there's a man working there who's a convicted sex crime. He calls himself a bad boy. He was there at the time of the accident, and in his deposition, he calls himself a bad boy, and what he admitted to doing was breaking into a woman's home on three separate occasions, stealing her lingerie, masturbating on the lingerie. The court prosecuted him and ordered him into psychiatric therapy, an electronic ankle bracelet to monitor his whereabouts. And
 
 [01:34:50] Art Bell:  
 You're saying this person, without naming him, please,

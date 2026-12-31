@@ -62,7 +62,7 @@ Right.
 Since the last program, Kathy, that we did, or the program we did with you, I take it that our show produced quite a number of leads.
 
 [00:07:31] Kathy Kramer:  
-I ended up probably with over 500 calls, and as many as I could, I sent out flyers to different people and spoke with some people, and but but but still, we just don't. We had one group of people that are art dealers in San Diego that said that they would gather and dispense flyers and everything. We had a very supportive response from a lot of people.
+I ended up probably with over 500 calls, and as many as I could, I sent out flyers to different people and spoke with some people, and but but but still, we just don't. We had one group of people that are Art Bell listeners in San Diego that said that they would gather and dispense flyers and everything. We had a very supportive response from a lot of people.
 
 [00:08:00] Art Bell:  
 Well, that's wonderful. I understand that we actually produced more calls than the TV shows.

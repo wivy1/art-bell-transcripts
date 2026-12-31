@@ -342,7 +342,7 @@ Okay, that's the energy that's left in any volume of space if you were to cool e
 That's right.
 
 [01:18:03] Steven Greer:  
-And I have a document where the Department of Defense of the United States is demanding that the FBI turn over those files to them, and they wouldn't. And so, you know, you have all these sort of feuds within the government.
+And I have a document where the Department of Defense of the United States is demanding that the FBI turn over those files to them, and they wouldn't. And so, you know, you have all these sort of fiefdoms within the government. But-
 
 [01:18:17] Art Bell:  
 Even to this very day, they won't turn it over.

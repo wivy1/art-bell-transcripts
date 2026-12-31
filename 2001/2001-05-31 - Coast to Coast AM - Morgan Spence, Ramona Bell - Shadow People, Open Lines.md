@@ -341,7 +341,7 @@ And then they could feel like they could have babies as well as tear you up.
 Baby reptilians?
 
 [00:35:38] Caller 3:  
-Yeah, like reptilian baby reptilians and everything, and they're like mammal reptilians. It's kind of weird to kind of have babies and look like and according to description, like little Triceratops rexes that run around tearing people up.
+Yeah, like reptilian baby reptilians and everything, and they're like mammal reptilians. It's kind of weird to kind of have babies and look like and according to description, like little Tyrannosaurus rexes that run around tearing people up.
 
 [00:35:51] Art Bell:  
 Ah,
@@ -1835,7 +1835,13 @@ I believe so. I believe you know perception is something that is very unreliable
 That's true.
 
 [02:30:35] Morgan Spence:  
-And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream. So who really knows? And doesn't matter whether it's just a dream or not. That doesn't mean that there isn't an entity that's communicating something to us or studying us.
+And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream.
+
+[02:31:10] Art Bell:  
+Mm-hmm.
+
+[02:31:11] Morgan Spence:  
+So who really knows? And does it matter whether it's just a dream or not? That doesn't mean that there isn't an entity that's communicating something to us or studying us.
 
 [02:31:19] Art Bell:  
 Yeah. Well, the kind of communication that went on there, we can all do without. Anything else, ma'am?

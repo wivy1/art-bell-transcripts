@@ -49,7 +49,19 @@ Right, we're going to start at 12 noon tomorrow. We'll be there till 3, and what
 You can draw a lot of people. All right. Well, that's tomorrow in San Antonio. Then one more time, tell them where it is.
 
 [00:03:24] Caller 1 (Floyd):  
-Yeah, we're saying tomorrow, but it's actually it's Saturday. Yeah, today. Saturday, May 3rd. Right. From 12 noon to 3 p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblate.
+Yeah, we're saying tomorrow, but it's actually it's Saturday.
+
+[00:03:27] Art Bell:  
+Yeah, today.
+
+[00:03:27] Caller 1 (Floyd):  
+Saturday, May 3rd.
+
+[00:03:29] Art Bell:  
+Right.
+
+[00:03:29] Caller 1 (Floyd):  
+From 12 noon to 3 p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblate.
 
 [00:03:35] Art Bell:  
 All right, my friend. Let us know how it turns out.
@@ -259,7 +271,13 @@ Less pleasant. The problem, as I see it, is we have science by committee. And
 Remember, well, they admitted that. Well,
 
 [00:24:17] Richard C. Hoagland:  
-And committees, you know, camels are horses designed by committees. That's the standing joke. You don't get real innovation or real courage from a committee. The all other joke is that you can take the IQ of a committee and divide by the number of people on the committee in terms of the average IQ, and that's the IQ of the committee itself. Right. I remember. Now, remember, I used to be with Cronkite. I was at CBS. I covered this extraordinary, unprecedented adventure called going to the moon.
+And committees, you know, camels are horses designed by committees. That's the standing joke. You don't get real innovation or real courage from a committee. The other joke is that you can take the IQ of a committee and divide by the number of people on the committee in terms of the average IQ, and that's the IQ of the committee itself.
+
+[00:24:40] Art Bell:  
+Right.
+
+[00:24:42] Richard C. Hoagland:  
+I remember. Now, remember, I used to be with Cronkite. I was at CBS. I covered this extraordinary, unprecedented adventure called going to the moon.
 
 [00:24:52] Art Bell:  
 Well, how how does NASA's? You said remember many times, Richard, you have said NASA was once one kind of agency, very open, and over the years it has changed.
@@ -383,13 +401,13 @@ Well, for instance, Kohoutek I believe, was a 1.5 million year period. Am I not 
 I don't even remember what the formal number was, but the uncertainty included.
 
 [00:36:27] Richard C. Hoagland:  
-Exactly. In other words, when you get out past a million, are we really
+Exactly. In other words, when you get out past a million, Art,
 
-[00:36:31] Art Bell:  
-Don't know?
+[00:36:30] Art Bell:  
+We really don't know.
 
 [00:36:31] Richard C. Hoagland:  
-The uncertainties are such that it could be two. That's why you need more data. You need more observations. Now, here's the other problem here, and this is why I say a tragedy in the making. We have not had a comet like Hale-Bopp in not only lack of astronomy.
+No. The uncertainties are such that it could be two. That's why you need more data. You need more observations. Now, here's the other problem here, and this is why I say a tragedy in the making. We have not had a comet like Hale-Bopp in not only lack of astronomy.
 
 [00:36:46] Art Bell:  
 Well, I've never seen anything.
@@ -522,13 +540,13 @@ Well, what I thought was interesting, and I want to go back to this proprietary 
 Yeah, but if in one of these projects, Richard, one of these awarded projects, grants to a scientist, a piece of data came along of the magnitude I just talked about, right? They admitted it would not make it to the public right away. Now, yes, some of the deep space, really interesting, you know, look at the suns being born did make it to us.
 
 [00:52:19] Richard C. Hoagland:  
-Oh, as long as it's politically neutral, but ah, yes, are not politically neutral. Now, what I thought was really important is the example they gave. And the earlier in the show last night, they basically gave you a what we would call Geico answer, garbage in, garbage out. They claim the reason we can't see live data, the politics and the contracts notwithstanding,
+Oh, as long as it's politically neutral, but ah, yes, are not politically neutral. Now, what I thought was really important is the example they gave. And the earlier in the show last night, they basically gave you a what we would call GIGO answer, garbage in, garbage out. They claim the reason we can't see live data, the politics and the contracts notwithstanding,
 
 [00:52:40] Art Bell:  
-Yes, is
+Yes.
 
 [00:52:40] Richard C. Hoagland:  
-Because technically it can't be done. And what I will vehemently defend is that the curves are going in the wrong direction. Back in the '60s, when I was hanging out with Cronkite and company, we had live television from not only the moon, but from Ranger probes to the moon, from Mariner probes to Mercury, from Mariner flybys of Mars. You know, they were put on the tape recorder, and when those pictures were beamed back,
+Is because technically it can't be done. And what I will vehemently defend is that the curves are going in the wrong direction. Back in the '60s, when I was hanging out with Cronkite and company, we had live television from not only the moon, but from Ranger probes to the moon, from Mariner probes to Mercury, from Mariner flybys of Mars. You know, they were put on the tape recorder, and when those pictures were beamed back,
 
 [00:53:05] Art Bell:  
 I remember that
@@ -664,7 +682,13 @@ Right. Let me stop you there and see if I understand. In STS-48, the argument is
 No, it would have been the puff of gas from the thrusters, basically.
 
 [01:04:21] Art Bell:  
-Yeah, but but Richard, objects once in motion in a certain direction in space should continue in that direction. Yes, right. And if they don't, then you have to account for it by saying, "Well, the shuttle itself moved, and so our view of that object changed." Which I think is what Tom was suggesting was occurring with STS-48. Correct, Tom?
+Yeah, but but Richard, objects once in motion in a certain direction in space should continue in that direction, yes?
+
+[01:04:28] Richard C. Hoagland:  
+That's right.
+
+[01:04:29] Art Bell:  
+And if they don't, then you have to account for it by saying, "Well, the shuttle itself moved, and so our view of that object changed." Which I think is what Tom was suggesting was occurring with STS-48. Correct, Tom?
 
 [01:04:43] Tom Van Flandern:  
 Yes, that's that is what one of the explanations put forward.
@@ -1174,10 +1198,10 @@ That means it's made many, many, many, many, many trips around the sun in the in
 No, but on the other hand, just talking about the satellite model, I think I don't have too much doubt that there are satellites in orbit around the nucleus of Halley. On the positive side, for example, I thought thought when you mentioned period, I thought you were going to talk about the period of rotation.
 
 [01:39:03] Richard C. Hoagland:  
-No, I was thinking the orbit. But you go on to rotation. Well,
+No, I was thinking the orbit. But you go on to rotation if you-
 
 [01:39:06] Tom Van Flandern:  
-Yeah, the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
+Well, yeah, the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
 
 [01:39:26] Richard C. Hoagland:  
 The other problem is that with a short period comet, and people probably think the 75 years is a long time. Well, it is for a human lifetime, but for celestial events, it's just an eye blink. All right. That meant that comet Halley, and we know that it has been changed in terms of its orbit, had to have interacted at least once with one of the major planets of the solar system, right, Tom? If it did a Shoemaker-Levy 9, if it came close to Jupiter or Saturn on its way in the first time or the second time or the ten thousandth time, then that close approach could have stripped off most, if not all, of the satellites, leaving just one object. In other words, Halley is not a good example, and it's the only one we went to because of the historical politics of the missions, not the true science of the missions.
@@ -1186,10 +1210,22 @@ The other problem is that with a short period comet, and people probably think t
 All right. One of the questions that I asked the two NASA gentlemen last night was if the equivalent of Shoemaker-Levy 9 were coming toward Earth. Could we have done anything about it? And they paused and they thought and they basically said, Nope. You know, we might have done something to a piece of it or pieces of it, but basically we would have been impacted. And if we'd been hit by pieces like that, it would have ended all life. You gentlemen agree?
 
 [01:40:52] Tom Van Flandern:  
-I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If Shoemaker-Levy 9 had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
+I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If Shoemaker-Levy 9 had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp now, we'd hardly have noticed.
 
 [01:41:20] Art Bell:  
-Noticed. However, it is possible that something could be on a trajectory that would hit Earth.
+Now, however, it is possible that
+
+[01:41:22] Tom Van Flandern:  
+It is.
+
+[01:41:22] Art Bell:  
+Something could be on a trajectory that would
+
+[01:41:26] Tom Van Flandern:  
+Not-
+
+[01:41:26] Art Bell:  
+Hit Earth.
 
 [01:41:27] Tom Van Flandern:  
 Not only possible, but it happened in 1913.
@@ -1430,7 +1466,13 @@ All right, Richard, we are going to discuss coming up Cydonia, but somebody writ
 Tom?
 
 [01:50:29] Tom Van Flandern:  
-No, I think. The short answer to that one is no. That that was it was great science fiction, but no, it was just it was like who was it? Jonathan the prediction of the moons of Mars before they were discovered. Swift. Yes, it was just an inspiration by a well educated, well informed, and very creative writer.
+No, I think. The short answer to that one is no. That that was it was great science fiction, but no, it was just it was like who was it? Jonathan the prediction of the moons of Mars before they were discovered.
+
+[01:50:44] Richard C. Hoagland:  
+Jonathan Swift.
+
+[01:50:44] Tom Van Flandern:  
+Swift. Yes, it was just an inspiration by a well educated, well informed, and very creative writer.
 
 [01:50:54] Art Bell:  
 Yes, but it points to the high probability in his mind when he wrote that science fiction of life of Europa being the one place where life is most likely other than Earth to exist,
@@ -1561,16 +1603,13 @@ That's right.
 Can they- can they get the high-resolution pictures of Cydonia on purpose?
 
 [01:58:21] Tom Van Flandern:  
-There there are ways when that the orbit could conspire against them and never overfly that area because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia
+There there are ways when that the orbit could conspire against them and never overfly that area because the camera can't be pointed; it always looks down, straight down. So the spacecraft orbit has to take it over Cydonia. But the odds are that that will happen a few times during the two-year mapping mission. So they should be able to get something in the Cydonia area.
 
 [01:58:49] Art Bell:  
-Area. Well, now wait a minute. You're confusing me. You said that there was only a 1 to 3% chance that the high-resolution camera would take. No, no,
-
-[01:58:56] Tom Van Flandern:  
-No.
+Well, now wait a minute. You're confusing me. You said that there was only a 1 to 3% chance that the high-resolution camera would take pictures.
 
 [01:58:56] Richard C. Hoagland:  
-If you look at the whole planet, all right, Mars is 4,200 miles across.
+No, no, no, no, no. If you look at the whole planet, all right, Mars is 4,200 miles across.
 
 [01:59:00] Tom Van Flandern:  
 Uh huh.
@@ -1968,10 +2007,13 @@ Why?
 Well, because they've taken pictures of it.
 
 [02:19:31] Richard C. Hoagland:  
-Some in NASA would have to be aware of it.
+Some in NASA would have to be aware of it. Again, I come back to we're not dealing with a monolithic agency. The very fact that-
 
-[02:19:33] Richard C. Hoagland:  
-Again, I come back to we're not dealing with a monolithic agency. The very fact that you have two representatives on your program that didn't know simple things that I know is evidence of the compartmentalization and the bureaucratization of an agency which is in its middle years.
+[02:19:39] Art Bell:  
+I understand.
+
+[02:19:39] Richard C. Hoagland:  
+You have two representatives on your program that didn't know simple things that I know is evidence of the compartmentalization and the bureaucratization of an agency which is in its middle years.
 
 [02:19:55] Art Bell:  
 All right, Richard, I just got a fax and you got a copy of it too, and I'm going to read it. And I want you to react to it. It's from Bob in Morgantown, West Virginia. It says, "Newsflash: STS-82 audio. What did they see? As I was watching live downlink from STS-82 at the end of the fifth EVA, the crew got back into the and the camera changed to Mission Control Center (MCC). Suddenly, the following broke through on the soundtrack: crew voices. What was that flash? That light that flashed by me. There it is again. I thought I must be seeing things. What? I just thought it was my imagination. I saw it too, so it's not. There were two of them. There's another one. What are they? I just saw lights flashing in here. I wonder if they're question mark taking pictures. What is that? There. There's this thing. It just passed in front of us. What are the lights? Which ones? I missed, and then it it it it misses for a second, but I had that one the whole time. Yeah, I had that one too. 
@@ -2143,10 +2185,10 @@ I never got a response. Now I don't know whether it's because I'm me. I mean NAS
 Yeah, well that's part of it, probably.
 
 [02:28:14] Richard C. Hoagland:  
-Or is it because he's too busy, or because he is merely tipping his hat politically and doesn't really mean anything he said about following up on Cydonia, or none of the above? It would be very worthwhile under this administration, which has definitely done more for openness in politics than many other administrations, look at the nuclear issue under Helen O'Leary. Yes, if Dan Goldin were directed to come on your show with 15 million interested Americans who are taxpayers, who are part of that political constituency that wants to see these images taken, if he would be responsive just politically, then we could have a discussion about all the other reasons he may not be aware of, including fundamentally important scientific reasons for testing this
+Or is it because he's too busy, or because he is merely tipping his hat politically and doesn't really mean anything he said about following up on Cydonia, or none of the above? It would be very worthwhile under this administration, which has definitely done more for openness in politics than many other administrations, look at the nuclear issue under Helen O'Leary. Yes, if Dan Goldin were directed to come on your show with 15 million interested Americans who are taxpayers, who are part of that political constituency that wants to see these images taken, if he would be responsive just politically, then we could have a discussion about all the other reasons he may not be aware of, including fundamentally important scientific reasons for testing this hypothesis.
 
 [02:29:07] Art Bell:  
-Hypothesis. All right. Well, I think to that they might indeed be responsive, and you can depend on the fact that they are listening this morning, and so we would offer that of debate if they are interested, and if they are not interested, then in my mind that tells a story as well. However, the fact that they came to us once indicates to me, particularly after this level of discussion, that they may come to us again, and I think it would be a worthy, worthy reasoned debate to have in front of the American people, and they seem to want to do that. So let's cross our fingers, knock on wood, and send faxes.
+All right. Well, I think to that they might indeed be responsive, and you can depend on the fact that they are listening this morning, and so we would offer that level of debate if they are interested, and if they are not interested, then in my mind that tells a story as well. However, the fact that they came to us once indicates to me, particularly after this level of discussion, that they may come to us again, and I think it would be a worthy, worthy reasoned debate to have in front of the American people, and they seem to want to do that. So let's cross our fingers, knock on wood, and send faxes.
 
 [02:29:44] Richard C. Hoagland:  
 There is a precedent on your show.
@@ -2754,13 +2796,16 @@ Three-sided, actually, but go ahead.
 [02:59:57] Caller 9 (Bill):  
 Okay. Frame 35A74, enlargement of the cliff on ejecta blanket of ancient Martian impact crater, lack of damage or blast shadow around the cliff, despite major impact event at close range, suggests cliff is of later origin than crater. Now, my point is regarding the five-sided image on you know mass on the crater itself and the cliff. I think a chipmunk with it with an intelligence with an IQ of about zero point five looking at that, if he were a chipmunk scientist, would say that I don't think could be caused by natural natural origin, natural effects. It had to be maybe maybe artificially produced, man-made, or in other words, by an intelligence. 
 
-So I what I'm trying to say is I'm a little nervous here. Excuse me. I wish you could ask Dan Goldin. Don't you think that alone, looking at it from a natural scientist's point of view, where you have this cliff, where you pointed out the cliff masks the crater to the right of it, those your hypothesis it covers the crater from looking at it from the Martian surface, from the face, and also in other words, so the cliff, which came first, the crater or the cliff? All right.
+So I what I'm trying to say is I'm a little nervous here. Excuse me. I wish you could ask Dan Goldin. Don't you think that alone, looking at it from a natural scientist's point of view, where you have this cliff, where you pointed out the cliff masks the crater to the right of it, those your hypothesis it covers the crater from looking at it from the Martian surface, from the face, and also in other words, so the cliff, which came first, the crater or the cliff?
 
 [03:01:04] Art Bell:  
-In other words, would Dan Goldin find that to be a compelling question scientifically, Richard?
+All right. In other words, would Dan Goldin find that to be a compelling question scientifically, Richard?
 
-[03:01:08] Richard C. Hoagland:  
-I mean, detail, please. Well, I'll tell you who found it to be a stunning anomaly that needed answers, and that was Gerry Soffen many years ago. After I, while I was writing monuments, we were doing the research. David Webb, member of the President's Space Commission, President Reagan's Space Commission, and Tom Van Flandern, who was at that time chair of the small group at the University of California in Berkeley, that was looking into doing the second phase of the investigation, and I had occasion to meet with the Viking project scientist Gerry Soffen in a hotel room in downtown Washington. And among other things, I showed him exactly that relationship, right? And he walked right up to the screen, and he was so profoundly intrigued and realized this was incredibly interesting and anomalous. And then he turned around and he invited me to give an invited presentation at the tenth anniversary Viking dinner in 1986.
+[03:01:08] Caller 9 (Bill):  
+I mean, detail, please.
+
+[03:01:10] Richard C. Hoagland:  
+Well, I'll tell you who found it to be a stunning anomaly that needed answers, and that was Gerry Soffen many years ago. After I, while I was writing monuments, we were doing the research. David Webb, member of the President's Space Commission, President Reagan's Space Commission, and Tom Van Flandern, who was at that time chair of the small group at the University of California in Berkeley, that was looking into doing the second phase of the investigation, and I had occasion to meet with the Viking project scientist Gerry Soffen in a hotel room in downtown Washington. And among other things, I showed him exactly that relationship, right? And he walked right up to the screen, and he was so profoundly intrigued and realized this was incredibly interesting and anomalous. And then he turned around and he invited me to give an invited presentation at the tenth anniversary Viking dinner in 1986.
 
 [03:02:11] Art Bell:  
 Well, they were going to hold. All right, so then this would be a compelling presentation to make to the school.
@@ -2835,16 +2880,25 @@ This is Ken out in Ventura County.
 All right. Question.
 
 [03:05:01] Caller 11 (Ken):  
-And I have a comment for you, Art, and a question. What date May was the sliver of the moon and the? Let me see here. Is it May 8th or May? I believe it was the eighth.
+And I have a comment for you, Art, and a question. What date May was the sliver of the moon and the-
 
-[03:05:18] Art Bell:  
-Okay.
+[03:05:14] Art Bell:  
+Let me see here.
+
+[03:05:15] Richard C. Hoagland:  
+Is it May 8th or May-
+
+[03:05:16] Art Bell:  
+I believe it was the eighth.
 
 [03:05:18] Caller 11 (Ken):  
-I looked at the star chart tonight, and the eighth rings a bell.
+Okay.
+
+[03:05:19] Richard C. Hoagland:  
+Yeah, I looked at the star chart tonight, and the eighth rings a bell, I think.
 
 [03:05:22] Art Bell:  
-I think. Yeah, here it is. May 8th. May 8th is correct, sir. Do you have a question?
+Yeah, here it is. May 8th. May 8th is correct, sir. Do you have a question?
 
 [03:05:28] Caller 11 (Ken):  
 No, I have a comment for you, though, Art.
@@ -3020,10 +3074,10 @@ I got some really good views of Hale-Bopp. I've got a 16-inch Dob, and I put a b
 What do you think of the waves? Wait till you see the pictures I'm going to publish on the web about the waves and how they relate to Van Flandern's model.
 
 [03:12:26] Art Bell:  
-All right. That's
+All right. I'll move to the next-
 
 [03:12:27] Richard C. Hoagland:  
-Most interesting data.
+Stunningly interesting data.
 
 [03:12:29] Art Bell:  
 There have been some remarkable, remarkable photographs. One of the best I've ever seen, Richard. I've got up on my website. It was somebody in Alaska who took a picture of Hale-Bopp with the Northern Lights. To be honest, absolutely blazing away up there.

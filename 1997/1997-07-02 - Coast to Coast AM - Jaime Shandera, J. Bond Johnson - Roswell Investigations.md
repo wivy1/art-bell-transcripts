@@ -620,7 +620,13 @@ All of them.
 All of them.
 
 [01:16:44] Jaime Shandera:  
-Nothing on Russell. Nothing at all. It just never happened. Nothing. Now that brings a bigger question mark than if they'd found a few files. They found a few simple files. It would have been kind of logical. But nobody even thought enough to put a few simple files in. He was so important. You wipe the slate clean. It all goes into a secret category.
+Nothing on Roswell. Nothing at all.
+
+[01:16:47] J. Bond Johnson:  
+It just never happened.
+
+[01:16:49] Jaime Shandera:  
+Nothing. Now that brings a bigger question mark than if they'd found a few files. They found a few simple files. It would have been kind of logical. But nobody even thought enough to put a few simple files in. He was so important. You wipe the slate clean. It all goes into a secret category.
 
 [01:17:04] Art Bell:  
 Well, yeah, if the people out there believe that all of the files would disappear, or conversely that there never were any files, and I think we know better than that. With an incident of this magnitude, there would be many, many reports generated. There's no question about that. And if you don't believe that, I've got a bridge for you because I too was in the more modern Air Force, and everything was done agonizingly, repetitively, carefully, and everything is documented. Things you wouldn't even imagine need to be documented are documented.
@@ -1541,10 +1547,16 @@ Are you still in contact with this man?
 He could probably be found, but he was so frightened. It was unbelievably frightened. But there's some additional details in there which I don't want to give out on the air at this point because they go into part of a manuscript that's going together. We have a some things we're you know we're working on in that regard. But those details that I'm leaving out at this moment track back precisely to the aspect of the aerial reconnaissance and everything else. And it gets right down to the nitty details that you have to find to validate the process.
 
 [02:20:51] Art Bell:  
-All right, aerial reconnaissance means pilots cruise airplanes.
+All right, aerial reconnaissance means pilots, crews, airplanes.
 
 [02:20:57] Jaime Shandera:  
-Means so at least one airplane.
+Means-
+
+[02:20:57] Art Bell:  
+So-
+
+[02:20:57] Jaime Shandera:  
+At least one airplane.
 
 [02:20:58] Art Bell:  
 At least one airplane.
@@ -1562,7 +1574,13 @@ Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255,
 It is Jaime Shandera, an investigative journalist, who's done a very, very careful, exhaustive investigation of Roswell is my guest. He'll be back in a moment with your questions. All right, back now to my guest, Jaime Shandera. Jaime, I've got a notice of a press conference I would like to read you here. Very short. A press conference scheduled for 9 o'clock a.m. July 4, 1997, at the Pearson Auditorium on the New Mexico Military Institute campus in Roswell, New Mexico, is going to present the results of scientific tests performed on crash debris found near Roswell, New Mexico, 50 years ago, that once and for all will prove the downed vehicle was not of Earth origin. A research scientist from a major university involved in testing is going to be on hand to discuss the methodology and the results of the isotopic radio ratio tests. Rather, I'll get that right one day. Of the Roswell debris, supporting conclusions and a battery of tests conducted by universities, big ones and national labs, will be provided that conclude the Roswell debris is this is important manufactured material of extraterrestrial origin. Jaime, if in fact they have this, they have the scientific reports, and you've got actual manufactured material. In other words, something functional that is made of materials, not of earth, that they can, with a chain of evidence, link to Roswell. That sounds like the smoking gun, doesn't it?
 
 [02:24:18] Jaime Shandera:  
-Well, yeah, it sounds like at least the first step to the smoking gun. I can see Colonel Haynes saying, "Well, we don't know where they got it." You know, it's you know, every time you get your hopes up that you know that something is a major breakthrough. I hope it all pans out exactly as it's being.
+Well, yeah, it sounds like at least the first step to the smoking gun. I can see Colonel Haynes saying, "Well, we don't know where they got it." You know, it's you know, every time you get your hopes up that you know that something is a major breakthrough. I hope it all pans out exactly
+
+[02:24:38] Art Bell:  
+So do I.
+
+[02:24:39] Jaime Shandera:  
+as it's being-
 
 [02:24:40] Art Bell:  
 Well, tomorrow night I will have a guest on this subject, so we will and then of course on the fourth Friday we are going to know for sure. I guess, aren't we?
@@ -1703,7 +1721,13 @@ What Area 51?
 Right. Okay. Right. Okay.
 
 [02:32:23] Caller 3 (Rand):  
-And he had on there, amongst other people, he had Barry Goldwater on there, and Barry Goldwater apparently, and you know, he's not exactly your claiming, you know, New Age or mystic, esoteric type of person. No. He said that he had talked during apparently I think it was the 1964 campaign. He had talked to Curtis LeMay because there even as far back as '64 there were rumblings about things that went on in Roswell and that type of thing. And he supposedly asked Curtis LeMay, and Curtis LeMay, who normally he claimed was not very excitable, was very businesslike and professional, got very upset and said something to the effect-
+And he had on there, amongst other people, he had Barry Goldwater on there, and Barry Goldwater apparently, and you know, he's not exactly your claiming, you know, New Age or mystic, esoteric type of person.
+
+[02:32:33] Art Bell:  
+No.
+
+[02:32:34] Caller 3 (Rand):  
+He said that he had talked during apparently I think it was the 1964 campaign. He had talked to Curtis LeMay because there even as far back as '64 there were rumblings about things that went on in Roswell and that type of thing. And he supposedly asked Curtis LeMay, and Curtis LeMay, who normally he claimed was not very excitable, was very businesslike and professional, got very upset and said something to the effect-
 
 [02:32:57] Art Bell:  
 Actually cussed him out,
@@ -1751,7 +1775,13 @@ Well, the there's something very interesting happens with Wright-Patterson. It t
 Sure.
 
 [02:34:33] Jaime Shandera:  
-Well, that opened up an entire underground facility, refrigerated facility, at Wright-Patterson Air Force Base. And the story is that was all turned into a skiff facility, a specially compartmented information facility called a skiff, SCIF.
+Well, that opened up an entire underground facility, refrigerated facility, at Wright-Patterson Air Force Base. And the story is that was all turned into a SCIF facility.
+
+[02:34:47] Art Bell:  
+SCIF?
+
+[02:34:47] Jaime Shandera:  
+A specially compartmented information facility called a SCIF, S-C-I-F.
 
 [02:34:55] Art Bell:  
 Uh huh.
@@ -1874,10 +1904,10 @@ I will do that. All right, thank you very much. Craig Roberts, of course, was on
 Hi, this is Ek in San Diego, and I'm also on your website right now, and they're all discussing it. But something I've been dying to ask is, why has none of the major media asked Gordon Cooper about his open statements about ET crashes and landings that he's witnessed? Do they think he's crazy? Do they just dismiss it? They don't say anything.
 
 [02:45:48] Jaime Shandera:  
-The biggest problem that the media has is they're uneducated, and you know that that seems like a you know a cheap shot in one sense, but it isn't. The problem that the media has is that they operate under the what is what I refer to as a broadcast mentality, and Art knows I think exactly what I'm talking about. They work on immediate deadline, and if you're talking about something that needs a story needs to develop over a few months, let alone years, forget it.
+The biggest problem that the media has is they're uneducated, and you know that that seems like a you know a cheap shot in one sense, but it isn't. The problem that the media has is that they operate under the what is what I refer to as a broadcast mentality, and Art knows I think exactly what I'm talking about. They work on immediate deadline, and if you're talking about something that needs a story needs to develop over a few months, let alone years, forget it. It's right now.
 
 [02:46:14] Caller 6 (Ek):  
-It's right now. Do you think he's credible?
+Do you think he's credible?
 
 [02:46:16] Jaime Shandera:  
 Well, yeah, I don't know him, but yeah, I think that many of his statements are indeed credible. The problem is that too many people allow their education to limit their thinking, and that's a shame. You know, somebody thinks, well, I was taught this, therefore anything else couldn't be. I have a degree that says I know this, therefore anything outside of that realm couldn't be.
@@ -2222,10 +2252,16 @@ Well, let's work backwards here.
 Yeah, let's take them one at a time, caller. In the proper chronology, what was your first question, please?
 
 [03:13:01] Caller 11:  
-Barney Barnett was. Yes, Barney Barnett.
+Barney Barnett was a wit-
+
+[03:13:02] Art Bell:  
+Yes, Barney Barnett. All right.
+
+[03:13:03] Caller 11:  
+Yeah.
 
 [03:13:03] Art Bell:  
-All right. Did you investigate the credibility?
+Did you investigate the credibility?
 
 [03:13:05] Jaime Shandera:  
 I didn't investigate the credibility. The problem, of course, with Barney Barnett's story is it was secondhand to begin with. So the problem of narrowing it in. Now, Stan Friedman did an awful lot of work on Barney Barnett, and he puts a lot of stock in Barney Barnett's story. I don't put stock in the Plains of San Agustin location. I have that's problematical for me. So I don't know how else to answer that question beyond that, that aspect.

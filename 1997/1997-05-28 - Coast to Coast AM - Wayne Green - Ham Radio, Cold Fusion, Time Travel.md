@@ -5,7 +5,7 @@
 **Topics:** Ham Radio, Cold Fusion, Time Travel
 
 [00:00:13] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, from the Hawaiian and Tahitian island chains, even Guam. Here's out Guam, all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, boy, what a treat you're in for! Wayne Green is here, and I know some of you out there are going, huh? Who's Wayne Green? Well, it's easier to answer who isn't Wayne Green and what hasn't he done. He sent me a list of things that Wayne Green has done. I'll give you a few in a moment. I'm not going to begin to read all of these. So that's what's coming up tonight, and you name it, we'll talk about it. Now, as I said, it really might be easier to list what Wayne Green has not done: piloted a nuclear attack submarine 800 feet under the Pacific. Now that I would like to try. Piloted an Air Force C-5B. Oh man, that's a big aircraft. Climbed the Great Wall of China. Has operated a ham station from the famed American Embassy in Tehran. Operated from the Korean DMZ as a ham. From King Hussein's palace in Amman, Jordan. That must have been fun. I've been to 132 countries. Helped new technologies like cellular phones, personal computers, and compact discs to grow into major industries. Represented the U.S. at an international communications conference. Represented New Hampshire for Governor Sununu at a governors conference in Halifax, served on the New Hampshire Economic Development Commission, has had a hundred long editorials published thus far, began the first personal computer magazine Byte, started the first computer magazine devoted to a single computer, 80 Micro, started one of the first personal computer software companies, opened computer stores nationwide, eventually sold a chain of 58 stores, and I'm about a third of the way through the list. He's that kind of guy. He's done it all, or has he? Wayne Green from New Hampshire. Wayne.
+From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, from the Hawaiian and Tahitian island chains, even Guam. They hear us out in Guam, all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, boy, what a treat you're in for! Wayne Green is here, and I know some of you out there are going, huh? Who's Wayne Green? Well, it's easier to answer who isn't Wayne Green and what hasn't he done. He sent me a list of things that Wayne Green has done. I'll give you a few in a moment. I'm not going to begin to read all of these. So that's what's coming up tonight, and you name it, we'll talk about it. Now, as I said, it really might be easier to list what Wayne Green has not done: piloted a nuclear attack submarine 800 feet under the Pacific. Now that I would like to try. Piloted an Air Force C-5B. Oh man, that's a big aircraft. Climbed the Great Wall of China. Has operated a ham station from the famed American Embassy in Tehran. Operated from the Korean DMZ as a ham. From King Hussein's palace in Amman, Jordan. That must have been fun. I've been to 132 countries. Helped new technologies like cellular phones, personal computers, and compact discs to grow into major industries. Represented the U.S. at an international communications conference. Represented New Hampshire for Governor Sununu at a governors conference in Halifax, served on the New Hampshire Economic Development Commission, has had a hundred long editorials published thus far, began the first personal computer magazine Byte, started the first computer magazine devoted to a single computer, 80 Micro, started one of the first personal computer software companies, opened computer stores nationwide, eventually sold a chain of 58 stores, and I'm about a third of the way through the list. He's that kind of guy. He's done it all, or has he? Wayne Green from New Hampshire. Wayne.
 
 [00:02:57] Wayne Green:  
 Well, good morning, Art.
@@ -947,7 +947,13 @@ Do you hear the story about the 57-year-old lady who got the heart and lungs of 
 Mm-hmm.
 
 [00:55:02] Art Bell:  
-Woke up with the cravings of that teenage boy. Right. Exact cravings, and even more than that.
+Woke up with the cravings of that teenage boy.
+
+[00:55:06] Wayne Green:  
+Right. Well, I-
+
+[00:55:06] Art Bell:  
+Exact cravings, and even more than that.
 
 [00:55:07] Wayne Green:  
 Yeah.
@@ -1384,13 +1390,25 @@ Yeah, so-
 We don't say anything about that.
 
 [01:17:56] Art Bell:  
-Yeah, exactly right. And that brings me to colloidal silver. This must be my night to be skeptical of things, but you know, we talked briefly before the program. I decided, man, I'm going to give this a try. I'm a sucker for these things, and so I took high quality, high quantities of colloidal silver for a month before I went on vacation to Mexico. Right. And by the way, I'm not blaming Mexico.
+Yeah, exactly right. And that brings me to colloidal silver. This must be my night to be skeptical of things, but you know, we talked briefly before the program. I decided, man, I'm going to give this a try. I'm a sucker for these things, and so I took high quality, high quantities of colloidal silver
 
-[01:18:24] Wayne Green:  
+[01:18:18] Wayne Green:  
+Mm-hmm.
+
+[01:18:19] Art Bell:  
+for a month before I went on vacation to Mexico.
+
+[01:18:22] Wayne Green:  
+Mm-hmm. Right.
+
+[01:18:23] Art Bell:  
+And by the way, I'm not blaming Mexico. I'm blam-
+
+[01:18:26] Wayne Green:  
 Oh, let's blame Mexico.
 
-[01:18:26] Art Bell:  
-No, I'm blaming the airplane. While I was in Mexico, I continued. We took our supply of colloidal silver, and we took it there, and then continued to take it for two days after we got home until we both came down with one of the worst cases of the flu that we've ever had, which I'm sure I contracted on the airplane. And I thought colloidal silver kills all viruses. My butt.
+[01:18:27] Art Bell:  
+Nuh-uh. I'm blaming the airplane. While I was in Mexico, I continued. We took our supply of colloidal silver, and we took it there, and then continued to take it for two days after we got home until we both came down with one of the worst cases of the flu that we've ever had, which I'm sure I contracted on the airplane. And I thought colloidal silver kills all viruses. My butt.
 
 [01:18:53] Wayne Green:  
 But you didn't use Bob Beck's bioelectrifier.
@@ -1408,13 +1426,19 @@ Well-
 Come on, you've got the unit there.
 
 [01:19:15] Art Bell:  
-But I know, and-
+But I know.
 
 [01:19:16] Wayne Green:  
-And it's is small enough to fit in the shirt pocket.
+And it's small enough to fit in the shirt pocket.
 
-[01:19:20] Art Bell:  
-But you have a big pocket. It discouraged me though because the claim that people, the colloidal silver people claim, they claim, Wayne, that it kills all viruses.
+[01:19:21] Art Bell:  
+But wha-
+
+[01:19:21] Wayne Green:  
+If you have a big pocket.
+
+[01:19:22] Art Bell:  
+It discouraged me though because the claim that people, the colloidal silver people claim, they claim, Wayne, that it kills all viruses.
 
 [01:19:35] Wayne Green:  
 Well, I don't know what other damage you're doing to your body. Oh, fair amount. I, you know, do you have mercury fillings?
@@ -3533,13 +3557,19 @@ Yeah. The I heard a bit about what Wayne Green was just saying about a study don
 You're not an American dentist, are you?
 
 [02:43:50] Caller 10:  
-No, I'm a Canadian dentist. I can sell in the world.
+No, I'm a Canadian dentist.
+
+[02:43:52] Art Bell:  
+I can tell.
+
+[02:43:52] Caller 10:  
+The best in the world.
 
 [02:43:52] Art Bell:  
 All right. All right. Look, we're talking amalgam and we're talking mercury, and the argument is about poisoning. Wayne and others suggest that we are poisoning ourselves with mercury. Is that your opinion?
 
 [02:44:08] Caller 10:  
-That is a fact. Okay. It's not basically an opinion; it's an effect.
+That is a fact. Okay. It's not basically an opinion; it's a fact.
 
 [02:44:14] Art Bell:  
 It's a fact.

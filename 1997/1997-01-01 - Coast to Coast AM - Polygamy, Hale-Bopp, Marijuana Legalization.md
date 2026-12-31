@@ -889,10 +889,10 @@ That's the way it is.
 Yeah, but those were the days when wives didn't work, though.
 
 [00:57:57] Caller 14:  
-It's in the history book. All right, all right,
+It's in the history book.
 
 [00:57:59] Art Bell:  
-All right. Thank you. So the bankers, huh? Well, we've heard it all now. The bankers. That one doesn't make sense. I'm not saying it's not true. It just doesn't make sense. There might have been a dowry, I suppose. But under most circumstances, wives didn't work, and you'd have several mortgages to pay off. So, from the banker's point of view, you would think they'd like it, unless there were too many defaults. Because poor Harry's trying to pay off four mortgages. Wildcard line, you're on the air. Hi.
+All right, all right. All right. Thank you. So the bankers, huh? Well, we've heard it all now. The bankers. That one doesn't make sense. I'm not saying it's not true. It just doesn't make sense. There might have been a dowry, I suppose. But under most circumstances, wives didn't work, and you'd have several mortgages to pay off. So, from the banker's point of view, you would think they'd like it, unless there were too many defaults. Because poor Harry's trying to pay off four mortgages. Wildcard line, you're on the air. Hi.
 
 [00:58:42] Caller 15 (Michael):  
 Good evening, Art. This is Michael in Los Angeles.
@@ -1110,6 +1110,9 @@ You do, huh?
 [01:08:33] Caller 17:  
 Which might be nice to know before this thing traveling behind Hale-Bopp gets here.
 
+[01:08:39] Art Bell:  
+Um.
+
 [01:08:40] Caller 17:  
 If I have your fax number, I could fax you an outline.
 
@@ -1204,10 +1207,7 @@ Some counties in Nevada.
 Yeah, and another thing is, why don't the cement masons and bricklayers contribute to the floods at the Truckee River and build portable walls to replace the sacks being used?
 
 [01:10:35] Art Bell:  
-Well, it wouldn't be a problem if you had multiple wives because you'd send them down there, and they would- all of them would sandbag together.
-
-[01:10:42] Art Bell:  
-Your home would be cool. All right, thank you. First-time caller line, you're on the air. Hello.
+Well, it wouldn't be a problem if you had multiple wives because you'd send them down there, and they would- all of them would sandbag together. Your home would be cool. All right, thank you. First-time caller line, you're on the air. Hello.
 
 [01:10:55] Caller 19:  
 Hi, this is a call from Houston.
@@ -1255,7 +1255,7 @@ You would certainly think by now, Mister Bopp would have made some kind of state
 I just found that kind of strange.
 
 [01:11:32] Art Bell:  
-I do too.
+I do too. I mean-
 
 [01:11:34] Caller 19:  
 I have another weird observation for you.
@@ -1861,10 +1861,19 @@ It shows the wings go in an oval direction.
 Right.
 
 [01:29:33] Caller 26 (Tony):  
-Okay. These are oval gyros. They throw the weight in a instead of centralizing the weight in all equally different directions, it throws it in one direction, and thereby it can counter gravity.
+Okay. These are oval gyros. They throw the weight in a instead of centralizing the weight in all equally different directions, it throws it in one direction.
 
-[01:29:53] Caller 26 (Tony):  
-Well, it's the most inexpensive anti-gravity.
+[01:29:47] Art Bell:  
+Huh.
+
+[01:29:47] Caller 26 (Tony):  
+And thereby it can counter gravity.
+
+[01:29:53] Art Bell:  
+Well.
+
+[01:29:54] Caller 26 (Tony):  
+It's the most inexpensive anti-gravity.
 
 [01:29:58] Art Bell:  
 Well, yeah, but I mean, what are its uses? I mean, for example, could you put it in my Geo Metro?
@@ -2152,10 +2161,10 @@ Yeah.
 Oh, you know, I really can't believe that you're actually a football fan because you know, there's no explosions in football.
 
 [01:36:43] Art Bell:  
-Oh yes. Oh yes, explosions of human flesh. Have you never seen somebody, a receiver, running down, a receiver jumping into the air when there are two defenders about to crash into him and turn him into a human sandwich? That's an explosion. No, but
+Oh yes. Oh yes, explosions of human flesh. Have you never seen somebody, a receiver, running down, a receiver jumping into the air when there are two defenders about to crash into him and turn him into a human sandwich? That's an explo- Trust me.
 
-[01:37:02] Caller 31:  
-I'm always looking at the tight pants. You know what I'm tired of talking about?
+[01:37:01] Caller 31:  
+Yeah, but I'm always looking at the tight pants. You know what I'm tired of talking about?
 
 [01:37:07] Art Bell:  
 What?
@@ -4285,7 +4294,7 @@ Well, some of the atmospheric anomalies of recent times may be due to an approac
 All right, thank you very much. That could be. Heaven help us. I would send that directly to the webmaster, Keith, at `webmaster@artbell.com`. `webmaster@artbell.com`. And if you have any spiffy artwork that you would like to submit for the new logo, that's the place to send it. `webmaster@artbell.com`. He really likes to get a lot of emails too. By the way, Wildcard Line, you're on the air.
 
 [02:39:05] Caller 52 (Mike):  
-Morning, Carl.
+Morning, Art.
 
 [02:39:05] Art Bell:  
 Hello.
@@ -4413,11 +4422,20 @@ And there has been talk here in the South, as unusual as this may sound. You kno
 [02:43:24] Art Bell:  
 Think so?
 
+[02:43:25] Caller 53 (Mike):  
+Um.
+
 [02:43:25] Art Bell:  
 Think it's possible? Think it would be over tobacco?
 
 [02:43:29] Caller 53 (Mike):  
-I don't think it would be over tobacco. I think it will be over states' rights, states' rights, and individual rights.
+I don't think it would be over tobacco. I think it'll be over-
+
+[02:43:32] Art Bell:  
+States' rights.
+
+[02:43:33] Caller 53 (Mike):  
+States' rights and individual rights.
 
 [02:43:35] Art Bell:  
 Well, there is going to be trouble. The federal government is making a big, big mistake with their reaction to this California-Arizona vote. Really, a big mistake, and I'm really sorry to see it. And their comments are, you know, this business about the voters being asleep at the switch. Very unfortunate.

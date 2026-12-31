@@ -1201,7 +1201,7 @@ Now, what's interesting, if you've ever heard anybody talk about ghosts, they've
 Oh, what a good point! Others, theoretical physicists, really brilliant minds, have described other dimensions, which is another way of saying another vibratory level. You said vibration, right? So
 
 [01:40:25] Sylvia Browne:  
-Absolutely, vibration that goes. My spirit guide says that you, us, me, us. She said you're at a very, very dense, thick fog-like, you know, density. We go at a much lighter vibrational, and you know, and it really threw me for a loop as a young girl in Kansas City, Missouri. When she said, you know, we're just as real as you are, and I thought, now, you know, that sounds crazy because, I mean, you feel your skin, you know, you're here. She said, no, no, you're very, very, you know. In fact, she actually said you're ghosts in our world, which I thought-
+Absolutely, vibration that goes. My spirit guide says that you, us, me, us. She said you're at a very, very dense, thick fog-like, you know, density. She said we go at a much lighter vibrational, and you know, and it really threw me for a loop as a young girl in Kansas City, Missouri. When she said, you know, we're just as real as you are, and I thought, now, you know, that sounds crazy because, I mean, you feel your skin, you know, you're here. She said, no, no, you're very, very, you know. In fact, she actually said you're ghosts in our world, which I thought-
 
 [01:41:11] Art Bell:  
 You're ghosts in our world.

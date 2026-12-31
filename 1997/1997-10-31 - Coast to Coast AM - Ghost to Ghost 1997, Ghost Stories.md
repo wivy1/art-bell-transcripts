@@ -169,7 +169,19 @@ You know. And this picture was beautiful. And I said I had to have it. You know,
 Oh darn! I was gonna guess she came to you in the night.
 
 [00:36:39] Caller 3:  
-Well, let me finish. Let me finish. All right. It totally blew me away. I was getting up out of bed, and the lamp was still on. Right, and there was a reflection on a TV on a dark TV screen, and the reflection was about 6 inches by 6 inches. And? And it was some mad character, a devious-looking smile. Reflect. It wasn't me. It was coming. It was coming from the wall where I placed this picture of the girl that played Marie Laveau. And by just moving, putting the picture in a certain way with a poster behind it and whatnot.
+Well, let me finish. Let me finish.
+
+[00:36:42] Art Bell:  
+All right.
+
+[00:36:44] Caller 3:  
+It totally blew me away. I was getting up out of bed, and the lamp was still on. Right, and there was a reflection on a TV on a dark TV screen, and the reflection was about 6 inches by 6 inches.
+
+[00:36:59] Art Bell:  
+And?
+
+[00:37:00] Caller 3:  
+And it was some mad character, a devious-looking smile. Reflect. It wasn't me. It was coming. It was coming from the wall where I placed this picture of the girl that played Marie Laveau. And by just moving, putting the picture in a certain way with a poster behind it and whatnot.
 
 [00:37:23] Art Bell:  
 Yes.
@@ -241,7 +253,13 @@ Yeah, basically, basically.
 I think I've got the picture.
 
 [00:39:52] Caller 4 (Eric):  
-Typical bachelor pad. Yeah. I worked late nights predominantly, but one night it was Halloween night in, like I said, seventy seven or seventy eight. I worked in the evening from 4 to 12, and when I got home, now these guys, you know, the other three guys had been sort of dabbling in the occult. They'd been they'd gotten a bunch of books on demonology and stuff.
+Typical bachelor pad, you know.
+
+[00:39:53] Art Bell:  
+Mm-hmm.
+
+[00:39:55] Caller 4 (Eric):  
+I worked late nights predominantly, but one night it was Halloween night in, like I said, seventy seven or seventy eight. I worked in the evening from 4 to 12, and when I got home, now these guys, you know, the other three guys had been sort of dabbling in the occult. They'd been they'd gotten a bunch of books on demonology and stuff.
 
 [00:40:22] Art Bell:  
 Oh my!
@@ -337,7 +355,13 @@ Well, inside the basement, far corner, was a footlocker. Okay, old World War One
 Right.
 
 [00:43:18] Caller 4 (Eric):  
-And inside that footlocker was a radio. It's funny you'd mentioned the transistor radio earlier. Right. This was a transistor radio. It had been in a fire. Was one of the other guys. It was. It had been his brother's, and he had stuck it inside the footlocker after it had burned. Why I don't know, but he did. And it was one of those things where the footlocker itself was damaged. Nobody could get into it without destroying it because his younger brother had gone ahead and you know pulled a practical joke on him and stuck some superglue in there.
+And inside that footlocker was a radio. It's funny you'd mentioned the transistor radio earlier.
+
+[00:43:25] Art Bell:  
+Right.
+
+[00:43:26] Caller 4 (Eric):  
+This was a transistor radio. It had been in a fire. Was one of the other guys. It was. It had been his brother's, and he had stuck it inside the footlocker after it had burned. Why I don't know, but he did. And it was one of those things where the footlocker itself was damaged. Nobody could get into it without destroying it because his younger brother had gone ahead and you know pulled a practical joke on him and stuck some superglue in there.
 
 [00:43:56] Art Bell:  
 Yep, that'll do it. All right, so we've got to get to the punchline here.
@@ -841,7 +865,19 @@ I'd been back from Vietnam. I was 22.
 So it's like party time. You've got your own place.
 
 [01:20:53] Caller 9 (Fred):  
-Oh, you know it. All right. So I'm listening to late-night talk radio. Unfortunately, this is back to 1972. I don't think I was listening to you at that time, but I was listening to the radio, and I turned it off and I was getting ready to go to bed. All of a sudden, you know, we have a lot of at that time we had a lot of factories going on around here. I mean, steel mills were all still going on. You know, great guns. Sure, but now they're all dead. But the thing that is, I'm laying in bed, and I start hearing what sounded like breathing, labored breathing.
+Oh, you know it.
+
+[01:20:54] Art Bell:  
+All right.
+
+[01:20:56] Caller 9 (Fred):  
+So I'm listening to late-night talk radio. Unfortunately, this is back to 1972. I don't think I was listening to you at that time, but I was listening to the radio, and I turned it off and I was getting ready to go to bed. All of a sudden, you know, we have a lot of at that time we had a lot of factories going on around here. I mean, steel mills were all still going on. You know, great guns.
+
+[01:21:22] Art Bell:  
+Sure.
+
+[01:21:23] Caller 9 (Fred):  
+But now they're all dead. But the thing of it is, I'm laying in bed, and I start hearing what sounded like breathing, labored breathing.
 
 [01:21:34] Art Bell:  
 Of course, labored,
@@ -970,9 +1006,15 @@ Reno. Okay.
 My story is it actually comes out of the '70s from Bremerton, Washington.
 
 [01:38:37] Art Bell:  
-All right, you're going to have to get into that phone and yell out his. Okay. Okay.
+All right, you're going to have to get into that phone and yell at us, 'cause you-
 
 [01:38:40] Caller 11:  
+Okay.
+
+[01:38:41] Art Bell:  
+Okay.
+
+[01:38:41] Caller 11:  
 All right, I tended bar off and on for the American Legion in Bremerton, Washington, back in the '70s.
 
 [01:38:46] Art Bell:  
@@ -2242,7 +2284,13 @@ Yeah, I live alone. The next day, I overheard a neighbor telling another neighbo
 Ha ha ha ha! But so he took your book.
 
 [03:33:57] Caller 25:  
-I think he did, and I'm bent on revenge now. But I got a story here for you. All right. My story happening Canon City, Colorado, was going to school at a religious school.
+I think he did, and I'm bent on revenge now. But I got a story here for you.
+
+[03:34:03] Art Bell:  
+All right.
+
+[03:34:04] Caller 25:  
+My story happened in Canon City, Colorado. I was going to school at a religious school.
 
 [03:34:08] Art Bell:  
 Yes.
@@ -3091,7 +3139,13 @@ Exactly.
 Yes.
 
 [04:46:35] Caller 36 (John):  
-And it was interesting. It was like people trying to walk, but it didn't work right. It's like they thought they were there and thought they were still in the body, but it didn't work right. Right. Okay. Now on the grounds around that auditorium, that was where a lot of the killings had taken place. There was actually a trench. I didn't know it was a trench at the time. Where I would walk through it and get all sorts of creepy feelings. I wouldn't walk through there at night. I didn't know why. I didn't know why until two or three years later that that was. I didn't know it was a battle trench. But I would get these sort of feelings of the, you know, really dark sort of feelings of death and murder and such. So my friend and I laughed after a while. We'd had enough, and but after two or three days, you know, we got to talking about it and felt that we should do something. You know, if this is real, and if those are really spirits that you know are left over from the war and such, and you know, and that's terrible. Sort of what we were talking or what you were talking about earlier. You know, people being trapped on Earth, and-
+And it was interesting. It was like people trying to walk, but it didn't work right. It's like they thought they were there and thought they were still in the body, but it didn't work right.
+
+[04:46:45] Art Bell:  
+Right.
+
+[04:46:46] Caller 36 (John):  
+Okay. Now on the grounds around that auditorium, that was where a lot of the killings had taken place. There was actually a trench. I didn't know it was a trench at the time. Where I would walk through it and get all sorts of creepy feelings. I wouldn't walk through there at night. I didn't know why. I didn't know why until two or three years later that that was. I didn't know it was a battle trench. But I would get these sort of feelings of the, you know, really dark sort of feelings of death and murder and such. So my friend and I laughed after a while. We'd had enough, and but after two or three days, you know, we got to talking about it and felt that we should do something. You know, if this is real, and if those are really spirits that you know are left over from the war and such, and you know, and that's terrible. Sort of what we were talking or what you were talking about earlier. You know, people being trapped on Earth, and-
 
 [04:47:43] Art Bell:  
 Yes.

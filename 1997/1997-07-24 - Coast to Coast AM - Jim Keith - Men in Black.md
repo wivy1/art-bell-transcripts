@@ -794,7 +794,19 @@ Of course, you might not.
 That's true.
 
 [01:02:50] Art Bell:  
-Because how would anyone know? The old saying goes, "Dead men tell no tales." How would anyone know? Yes, first-time caller line. You're on the air with Jim Keith. Hello.
+Because-
+
+[01:02:50] Jim Keith:  
+True. How would anyone know?
+
+[01:02:51] Art Bell:  
+The old saying goes, "Dead men tell no tales."
+
+[01:02:54] Jim Keith:  
+How would anyone know?
+
+[01:02:55] Art Bell:  
+Yes, first-time caller line. You're on the air with Jim Keith. Hello.
 
 [01:02:58] Caller 6:  
 Hi. So glad to talk to you. Let me tell you about something that I saw, and then you tell me.
@@ -1340,16 +1352,16 @@ Yes.
 And when they, when he died, they, they, the, the, after the ceremony, the gravesite ceremony, they ushered the family away, and she said that the men in black came and they took the brooch from him, and they also he gave his papers to them before he died on what he was working about.
 
 [01:40:32] Art Bell:  
-Are you saying brooch? Do you mean brooch?
+Are you- you're saying "booch." Are you- do you mean brooch?
 
 [01:40:36] Caller 13 (Steve):  
-Brooch, yes,
+Brooch, yeah.
 
 [01:40:37] Art Bell:  
-All right.
+Brooch. All right.
 
 [01:40:37] Caller 13 (Steve):  
-I'm sorry, my grandmother called it a brooch.
+Yeah, I'm sorry, my grandmother called it a brooch.
 
 [01:40:39] Art Bell:  
 That's quite all right.
@@ -1415,13 +1427,13 @@ I was. First of all, I have a couple questions. I was referred to by a person wh
 All right. Does any of it involve the men in black?
 
 [01:44:59] Caller 14 (Cougar):  
-Yes, it does. Does.
+Yes, it does.
 
 [01:45:00] Art Bell:  
 In what way?
 
 [01:45:01] Caller 14 (Cougar):  
-Well, there was in the tiger's wood, the tiger's woods, and a railroad tracks. Me and about three or four other people were living on the streets four summers ago, and we had tents. We had two tents, and we lived in the woods there.
+Well, there was in the Tigard woo- the Tigard woods and a railroad tracks. Me and about three or four other people were living on the streets four summers ago, and we had tents. We had two tents, and we lived in the woods there.
 
 [01:45:15] Art Bell:  
 Yeah.
@@ -2335,7 +2347,13 @@ Anyway, probably would help.
 Go ahead.
 
 [02:37:52] Caller 26 (George):  
-This deal with internet. Internet.
+This deal with-
+
+[02:37:56] Art Bell:  
+Cunanan.
+
+[02:37:57] Caller 26 (George):  
+Cunanan.
 
 [02:37:58] Art Bell:  
 Can you tell us anything we don't know?

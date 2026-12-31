@@ -2301,9 +2301,9 @@ Oh, that would be that. No one else?
 No one else saw it. Just me.
 
 [03:14:14] Art Bell:  
-That wouldn't matter if you saw it. That would be really not good. I mean, really not good. I mean, wouldn't you?
+That wouldn't matter if you saw it. That would be really not good. I mean, really not good. I mean, wouldn't you scream-
 
-[03:14:23] Caller 22 (Stephen):  
+[03:14:24] Caller 22 (Stephen):  
 No, I wasn't afraid at all.
 
 [03:14:26] Art Bell:  

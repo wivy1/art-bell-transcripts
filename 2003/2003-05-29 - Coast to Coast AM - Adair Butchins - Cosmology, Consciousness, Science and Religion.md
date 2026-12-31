@@ -712,7 +712,13 @@ Yes.
 Yeah, but somebody hit mega bucks, so it could be that. Do you have? Maybe I should ask now. I mean, do you subscribe to one theory or the other personally, or does it matter?
 
 [01:10:05] Adair Butchins:  
-Well, my own theory, my own condition is, I think there's definitely a system at work. Whether you want to call it a god or whether there's an intelligence or something behind, I'm not sure, but I definitely think there is a system that seems to operate to make the universe as it is. I can't be very much more definite than that because I'm not all that definite myself about it. But I do believe that the laws of physics are paramount and they cannot be changed. And I do not. I believe the universe is orderly. I don't think that suddenly gravity will be reversed and we'll all fly off the world, or that the speed of light will change or anything like that. We can't prove it won't.
+Well, my own theory, my own condition is, I think there's definitely a system at work. Whether you want to call it a god or whether there's an intelligence or something behind, I'm not sure, but I definitely think there is a system that seems to operate to make the universe as it is. I can't be very much more definite than that because I'm not all that definite myself about it, but-
+
+[01:10:34] Art Bell:  
+Okay. Honest.
+
+[01:10:36] Adair Butchins:  
+I do believe that the laws of physics are paramount and they cannot be changed. And I do not. I believe the universe is orderly. I don't think that suddenly gravity will be reversed and we'll all fly off the world, or that the speed of light will change or anything like that. We can't prove it won't.
 
 [01:11:02] Art Bell:  
 Oh well, let's see. There is one condition that could begin to do that sort of thing. If the ever expanding universe instead began to snap back like a rubber band, then you would be rather surprised at the backwards things that would begin to occur. People would be falling up, and all kinds of water would be coming out of glasses, and it'd be a terrible world.
@@ -931,7 +937,7 @@ But that isn't the theory of the steady state theorem. Is that everything should
 Yes, indeed, things are changing. But as I explained, it doesn't totally rule out the steady state theory. I mean, there could be oscillations within oscillations, and so forth.
 
 [01:30:29] Adair Butchins:  
-That is interesting because it brings us to the theory of inflation. That is a very interesting point. If you want me to go on about inflation, that does give some kind of oscillation, and it brings us back to the steady state theorem, but in a completely different way.
+That is interesting because it brings us to the theory of inflation. That is a very interesting point. If you want me to go on about inflation, because that does give some kind of oscillation, and it brings us back to the steady state theorem, but in a completely different way.
 
 [01:30:59] Art Bell:  
 You seem to be describing all of these theories very elegantly, but I haven't yet reached and understood why you wrote about them all. What point you're trying to make, or what you personally believe, or what you were trying to drive home with the book that you wrote? What conclusions were you coming to?
@@ -1059,7 +1065,7 @@ I mean, we know that mathematics is something beyond ourselves because certain a
 Yes.
 
 [01:38:48] Adair Butchins:  
-And if you cut it one way, you get straight lines. Cut it another way, you get a different. This was discovered by Apollonius, I think, and about 300 BC or something, and only lately we've discovered that these sections not only describe the various orbits that comets and planets and stars make, it also describes a lot of the electrical theory as well. Now, Apollonius didn't know that when he was investigating conic sections, and so it seems that mathematics is definitely something beyond us. It's not something that we've invented, and I say that is part of the evidence that there is some kind of Platonic universe intersecting through consciousness, where all the things that we think of, like beauty and love and compassion and justice and so on, exist, and we live.
+And if you cut it one way, you get straight lines. Cut it another way, you get a different. This was discovered by Apollonius, I think, and about 300 BC or something, and only lately we've discovered that these sections not only describe the various orbits that comets and planets and stars make, it also describes a lot of the electrical theorem, theory as well. Now, Apollonius didn't know that when he was investigating conic sections, and so it seems that mathematics is definitely something beyond us. It's not something that we've invented, and I say that is part of the evidence that there is some kind of Platonic universe intersecting through consciousness, where all the things that we think of, like beauty and love and compassion and justice and so on, exist, and we live.
 
 [01:39:52] Art Bell:  
 Adair, do you imagine that consciousness could be a force that a directed consciousness could, in fact, be a force in the universe? That if many minds wished for something to occur, that it might occur.
@@ -1450,7 +1456,10 @@ Am I, am I being very obscure? I'm sorry.
 Well, no, concepts are made for this kind of ability to communicate, Adair. So don't worry about it. This is exactly what radio is for. So we can explore these concepts. Do you embrace that? Do you agree with Hawking?
 
 [02:16:35] Adair Butchins:  
-Well, not really. Not really.
+Well, not really, becau-
+
+[02:16:38] Art Bell:  
+Not really.
 
 [02:16:39] Adair Butchins:  
 No, because Penrose is another great mathematician. States that he believes in, he actually believes in the Big Bang. But the trouble is, nobody really knows what went on with the Big Bang. What we do have is a theory of inflation, which is also quite interesting, which can take us back to the steady state universe again.
@@ -1924,10 +1933,10 @@ I think they are looking for the science, the study of the universe. They're loo
 Why?
 
 [02:39:05] Adair Butchins:  
-Why?
+They have a-
 
 [02:39:06] Art Bell:  
-But why? I mean, they should, according to scripture, they should know exactly what's going on. Why the need to be looking into the cosmos?
+Why? But why? I mean, they should, according to scripture, they should know exactly what's going on. Why the need to be looking into the cosmos?
 
 [02:39:17] Adair Butchins:  
 I don't think they, the Christianity or Catholicism, claims to know everything about the physical universe.

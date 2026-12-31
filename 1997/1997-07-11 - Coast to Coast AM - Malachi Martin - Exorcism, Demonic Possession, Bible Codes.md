@@ -2588,7 +2588,19 @@ My name is James. I'm from El Paso, Texas.
 El Paso.
 
 [02:41:25] Caller 13 (James):  
-Yes, sir. I myself have been practicing Wicca for a number of years, and in growing up, I was around many people who had, I guess, in one way or another, stepped into the occult. You know, my mother was into astrology. My father was part of the Rosicrucians back in the '70s. Yes. Yes. And my wife was featured in a book called Something in the Blood. It was about vampiric lifestyles. And in dealing with all that, I found all the Alman Market. You know, I read quite a bit, and I found a void in books that deal with occult crimes, and so I am putting together a manuscript on a book, and I've researched occult crimes quite exhaustingly. And I have a question for you, Father. I found that many of the people who do commit these horrid crimes were tormented as children. You know, were probably picked on in school, had abusive parents.
+Yes, sir. I myself have been practicing Wicca for a number of years, and in growing up, I was around many people who had, I guess, in one way or another, stepped into the occult. You know, my mother was into astrology. My father was part of the Rosicrucians back in the '70s.
+
+[02:41:45] Malachi Martin:  
+Yes. Yes.
+
+[02:41:46] Caller 13 (James):  
+And my wife was featured in a book called Something in the Blood. It was about vampiric lifestyles. And in dealing with all that, I found on the market. You know, I read quite a bit.
+
+[02:41:59] Malachi Martin:  
+Mm-hmm.
+
+[02:41:59] Caller 13 (James):  
+And I found a void in books that deal with occult crimes, and so I am putting together a manuscript on a book, and I've researched occult crimes quite exhaustingly. And I have a question for you, Father. I found that many of the people who do commit these horrid crimes were tormented as children. You know, were probably picked on in school, had abusive parents.
 
 [02:42:26] Malachi Martin:  
 That's right. You're right there.

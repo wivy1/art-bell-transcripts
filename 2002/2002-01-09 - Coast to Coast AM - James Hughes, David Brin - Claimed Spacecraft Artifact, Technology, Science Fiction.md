@@ -703,10 +703,10 @@ Well, you know, yeah, we're a great country, still a very great country, and hav
 Yes, I understand. But the thing is, I decided years ago that nobody was going to provide the secret for me. I was going to have to discover it myself.
 
 [00:32:41] Art Bell:  
-And
+Mm-hmm.
 
-[00:32:41] James Hughes:  
-I have. My father asked me for his for his in my entire life. Well, well, for many years, my father asked me to invent anti-gravity, and that became part of my soul.
+[00:32:42] James Hughes:  
+And I have. My father asked me for his for his in my entire life. Well, more or less, for many years, my father asked me to invent anti-gravity, and that became part of my soul.
 
 [00:32:59] Art Bell:  
 That's a big charge to lay on a son.

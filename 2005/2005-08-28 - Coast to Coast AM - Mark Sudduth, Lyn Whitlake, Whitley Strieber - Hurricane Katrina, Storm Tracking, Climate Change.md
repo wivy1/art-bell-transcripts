@@ -170,7 +170,7 @@ Right, and I'm thinking about all the poor people who left their animals here, a
 God, that's right.
 
 [00:14:35] Caller 1 (Scott):  
-And in a worst-case scenario, I'm thinking, you know, maybe it won't be so bad. But then again, you know, you pray and you keep your powder dry. So we pray and we hope for the best. You know, we don't want anybody to get bilayed by a thing, but
+And in a worst-case scenario, I'm thinking, you know, maybe it won't be so bad. But then again, you know, you pray and you keep your powder dry. So we pray and we hope for the best. You know, we don't want anybody to get filleted by this thing, but
 
 [00:14:47] Art Bell:  
 Yeah, and I hope your powder stays dry, buddy.

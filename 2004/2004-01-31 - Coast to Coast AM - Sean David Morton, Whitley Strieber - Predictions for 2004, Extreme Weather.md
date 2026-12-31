@@ -1749,10 +1749,16 @@ It had problems in the wind, so they just dropped the whole project. It was mean
 I'm never going to look at bugs in the same way. You have a question. You have a question for Sean.
 
 [02:43:21] Caller 6:  
-Yes, yes. He stated that they're going to be excavating next to the Great Pyramid, and when I think of excavating, I think of like the Lost City, and they you know dig out all the sand. I was wondering, like,
+Yes, yes. He stated that they're going to be excavating next to the Great Pyramid, and when I think of excavating, I think of like the Lost City, and they you know dig out all the sand. I was wondering, like, what-
 
 [02:43:32] Sean David Morton:  
-No, no, no, no. It's inside the pyramid. Actually, an expedition inside the pyramid.
+No, no, no, no. It's inside the pyramid.
+
+[02:43:35] Caller 6:  
+Inside the-
+
+[02:43:35] Sean David Morton:  
+It's actually an expedition inside the pyramid.
 
 [02:43:37] Caller 6:  
 Oh, an expedition?

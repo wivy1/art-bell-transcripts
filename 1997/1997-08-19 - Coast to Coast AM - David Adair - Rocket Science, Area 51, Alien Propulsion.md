@@ -707,7 +707,13 @@ Well, I know that before the Challenger disaster, they were saying the odds of a
 Who said that? Probably NASA.
 
 [00:50:59] Art Bell:  
-Then of course it had to be revised to 1 in 25.
+NASA.
+
+[00:51:01] David Adair:  
+Right.
+
+[00:51:01] Art Bell:  
+And then of course it had to be revised to 1 in 25.
 
 [00:51:06] David Adair:  
 And it's not funny. I lost two friends on that thing I've known since I was 17 years old. Also, I'm the national spokesperson for the Ron McNair Challenger Foundation in Atlanta, Georgia.
@@ -2345,7 +2351,13 @@ Yes, sir.
 Let me ask you something. I meant to ask you this last time. What happened with the cold fusion water heater?
 
 [02:38:54] Art Bell:  
-Ah, oh, it's very much alive. We'll have Wayne Green on again, who will talk about that, caller? Thank you very much. All right, what I want you to do, David, is just stand by. We'll be back to you after the top of the hour. This gives you a good chance to rest. All right?
+Ah, oh, it's very much alive. We'll have Wayne Green on again, who will-
+
+[02:38:59] Caller 7:  
+Oh, good.
+
+[02:39:00] Art Bell:  
+Who will talk about that. Caller, thank you very much. All right, what I want you to do, David, is just stand by. We'll be back to you after the top of the hour. This gives you a good chance to rest. All right?
 
 [02:39:09] David Adair:  
 All right, yeah.
@@ -2609,10 +2621,22 @@ Stockbridge. One word.
 How do you spell that?
 
 [02:59:13] David Adair:  
-S T O B R I D G E, Georgia, 30281. 30281, and just put David Adair. Right, and if you want to learn where God's name that place is, I'm hanging on the edge of the outer belt of Atlanta, so I live in Atlanta. Okay,
+S T O C K B R I D G E, Georgia, 30281.
+
+[02:59:23] Art Bell:  
+30281, and just put David Adair?
+
+[02:59:28] David Adair:  
+Right. And if you wonder where in God's name that place is, I'm hanging on the edge of the outer belt of Atlanta, so I live in Atlanta.
 
 [02:59:36] Art Bell:  
-David Adair, 108 Park Place, right, Stockbridge, Georgia, 30281.
+Okay, David Adair, 108 Park Place,
+
+[02:59:41] David Adair:  
+Right.
+
+[02:59:41] Art Bell:  
+Stockbridge, Georgia, 30281.
 
 [02:59:45] David Adair:  
 Right. Also, since we're in a commercial vein here, I have two places here in LA I'm speaking at, and I thought I'd get those out.
@@ -2933,13 +2957,19 @@ Right.
 With all this technology out there and everything that seems to be going on around the world, and tying in with your book, The Quickening, couldn't the government just turn this on its own people and this technology against its own people to just basically make us all a bunch of slaves to the government? Maybe it's just me being paranoid, but it's a little scary to think about. I mean, look how long they've kept Area 51 secret from us. With, I mean, maybe it's just my paranoid mind working against me-the end of the millennium type of thing-but it just scares the bejesus out of me.
 
 [03:15:15] David Adair:  
-Well, obviously you're an intelligent person. First thing an intelligent creature is aware of-that things are getting dangerous around it. It-I'm afraid our society, with the apathy that we have running through America, the democratic system works. People go laugh at. No, don't laugh. It does work. But the reason the powers are having such a good time and everything is that they depend on one thing: apathy. As long as that apathy is in a democracy, man. You can have tyrants running things, but until people become cohesive, instead of being like a flashlight shining on the wall, they become cohesive and become a laser and burn through it. They're not going to have to worry to answer anything, but the system will react because at one time we pulled together and we absolutely rolled, you know, 40-year control of Democrats out of the office, and they had to bend to that will. We could make things change here if we'd only do it together. What is I don't know the statistics, but of the registered voters in this country, are it was like 12% vote. That's it.
+Well, obviously you're an intelligent person. First thing an intelligent creature is aware of-that things are getting dangerous around it. It-I'm afraid our society, with the apathy that we have running through America, the democratic system works. People go laugh at. No, don't laugh. It does work. But the reason the powers are having such a good time and everything is that they depend on one thing: apathy. As long as that apathy is in a democracy, man. You can have tyrants running things, but until people become cohesive, instead of being like a flashlight shining on the wall, they become cohesive and become a laser and burn through it. They're not going to have to worry to answer anything, but the system will react because at one time we pulled together and we absolutely rolled, you know, 40-year control of Democrats out of the office, and they had to bend to that will. We could make things change here if we'd only do it together. What is- I don't know the statistics, but of the registered voters in this country, Art, what is, like 12% vote? That's it. It's incredibly low.
 
 [03:16:23] Art Bell:  
-Well, it depends on the election you're talking about. Off your elections, you don't get many.
+Well, it depends on the election you're talking about.
+
+[03:16:25] David Adair:  
+Right.
+
+[03:16:25] Art Bell:  
+Off-year elections, you don't get many, you-
 
 [03:16:27] David Adair:  
-Oh, that's just incredibly low.
+That's just incredibly low.
 
 [03:16:29] Art Bell:  
 In local elections, you even get fewer.

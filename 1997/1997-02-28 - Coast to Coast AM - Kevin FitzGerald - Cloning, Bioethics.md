@@ -338,10 +338,10 @@ My guest is Doctor Kevin FitzGerald from Loyola University. He is a geneticist, 
 I really don't think we're going to go backwards. This one's out of the bottle. We'll ask about it. My guest is Dr. Kevin FitzGerald from Loyola University. He is a geneticist, a bioethicist, and a Jesuit priest. That's some kind of combination to discuss cloning, and that's the subject. Get back to him in a moment. You hear a lot of stuff on my show about my website. As a matter of fact, I wasn't going to do this, but there is a new version of the website up tonight. You're going to want to go take a look. And it really is cool. It's my kind of color scheme. At any rate, as you know, we put all kinds of interesting things on that website. Next week, we should have the alleged Chupacabra photographs up there from San Antonio, Texas. This weird creature, very befuddling, and that should be on the way to me from my source in San Antonio.
 
 [00:46:19] Art Bell:  
-Back now to Maywood, Illinois, and Dr. Kevin FitzGerald. Dr. Welcome back. We're joined by Los Angeles and San Francisco, so I suppose we've got to do a little bit of catch-up for them, but we are discussing the story of the cloned sheep and possibility then of cloning humans, and that's what we spent the last hour on, folks. Now I want to ask the doctor: Doctor, is it possible that we might be? You spoke of the different kind of genetic structure in cells, for example, the lungs, the kidneys, and so forth. That's
+Back now to Maywood, Illinois, and Dr. Kevin FitzGerald. Dr. Welcome back. We're joined by Los Angeles and San Francisco, so I suppose we've got to do a little bit of catch-up for them, but we are discussing the story of the cloned sheep and possibility then of cloning humans, and that's what we spent the last hour on, folks. Now I want to ask the doctor: Doctor, is it possible that we might be? You spoke of the different kind of genetic structure in cells, for example, the lungs, the kidneys, and so forth.
 
 [00:46:58] Kevin FitzGerald:  
-Correct.
+That's correct.
 
 [00:46:58] Art Bell:  
 As we unravel the human genome, is it possible that one day we might be able to, in effect, grow a lung?

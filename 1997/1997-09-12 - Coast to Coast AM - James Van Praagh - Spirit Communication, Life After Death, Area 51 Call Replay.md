@@ -2103,7 +2103,31 @@ Is there a wedding coming up?
 No.
 
 [01:48:53] James Van Praagh:  
-Okay. Do you know anything about a wedding or him being at a wedding? Was there another daughter who had a wedding? Tell me about a wedding. I don't know what this means. And if you heard about someone getting married recently, a friend of yours or something about a wedding. Oh, he said he's been to a wedding, so. Or he was at the wedding. Okay. All right. He also seems to be very compassionate person. He seems to help people and like really help people that are desperate and out of sorts. Okay. Understand? And someone owed someone money. Does that make sense? Owing money, there was money left after he died. Someone was troubled about money.
+Okay. Do you know anything about a wedding or him being at a wedding? Was there another daughter who had a wedding?
+
+[01:48:59] Caller 5 (Darcy):  
+Uh...
+
+[01:49:00] James Van Praagh:  
+Tell me about a wedding. I don't know what this means.
+
+[01:49:02] Caller 5 (Darcy):  
+Hmm.
+
+[01:49:02] James Van Praagh:  
+And if you heard about someone getting married recently, a friend of yours or something about a wedding.
+
+[01:49:08] Caller 5 (Darcy):  
+A wedding?
+
+[01:49:08] James Van Praagh:  
+No, he said he's been to a wedding, so. Or he was at the wedding, is what he's telling me.
+
+[01:49:12] Caller 5 (Darcy):  
+Okay.
+
+[01:49:13] James Van Praagh:  
+All right. He also seems to be very compassionate person. He seems to help people and like really help people that are desperate and out of sorts. Okay. Understand? And someone owed someone money. Does that make sense? Owing money, there was money left after he died. Someone was troubled about money.
 
 [01:49:32] Caller 5 (Darcy):  
 Yeah.

@@ -1774,7 +1774,7 @@ I have not looked into the video evidence very thoroughly. I know that in Brazil
 I must say, for example, when I first heard about my own sister going down to be near this John of God, you know, my eyebrows raised a little bit. You know, talking to other family members, we go, "Wow," you know, like that. But there might be something to it. In other words, there may be a connection. Apparently, is a connection to this business of consciousness, and it's becoming more and more obvious to me that it's absolutely real. That everything about this is absolutely real. Tell you what, we're going to call our guest back right now. His phone has been resting because it's one of those portable phones. So we've been giving it an opportunity to rest. Let's see if it's all set to roar here. Doctor, are you there?
 
 [01:53:27] Claude Swanson:  
-I'm here.
+I'm here, Art.
 
 [01:53:27] Art Bell:  
 Good, good, excellent, excellent. All right. What I want to do is allow some of the audience to ask you questions, and my guess is they're going to take a very wide range, indeed, kind of these areas that you might raise a little eyebrow about. I bet you get a lot of questions in that area. Obviously, you've done a lot of investigation into this kind of thing.

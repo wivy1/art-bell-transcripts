@@ -503,9 +503,18 @@ Yes.
 "Art, I'm very encouraged to hear what your guest is describing, but I have two questions. One, our elected officials are idiots. They're politicians. All they care about is getting reelected. Why does Doctor Greer believe that any of them would risk looking silly by talking about the UFO subject? I have a very hard time believing they would actually hold hearings."
 
 [01:03:37] Steven M. Greer:  
-Well, of course, historically they have in the past, both in '66, 1966 and 1968. Now, you know, your listener may be quite correct. There may be no one willing to do this. And let me say what we have in store in case that happens. All right. If the Congress and the White House do not do something constructive on this subject, we will do everything we can to see that either through the UN or some other suitable international event, the same information, witnesses, and data are presented to the public and to the public media. Now, there are ramifications to that. Obviously, if it goes outside of the chain of command and outside of the channels of the U.S. government, there could be concerns about the effect it would have on our government. But I think you know you have to understand we have been working on this for over three years, three and a half years, and we have concluded that if in 1997 there's not positive forward momentum in the Congress and in the administration to do something definitive on this subject, then we will need to take it to the public through some other venue. But we feel that for the sake of doing this well and doing it in the safest and highest way possible, that we need to give our elected officials a chance to respond and a chance to regain control of the subject and to be involved in a disclosure of this magnitude. Now, if they choose not to, then that's their choice. We can't control that, and I think you have to be somewhat detached from that and say, well, it's up to them. We're going to do the best we can and make the most convincing case we can, and beyond that, there's really not much we can do. We can't force them to do this, and what we can do is resolve both as a group of witnesses who are government witnesses who know about the UFO subject, as well as a group of researchers who have a great deal of evidence on the matter, is to then take it either through the UN or through some other nation or through some other public disclosure event, even if it has to be a privatized event in conjunction with other think tanks or some other institute of some renown.
+Well, of course, historically they have in the past, both in '66, 1966 and 1968. Now, you know, your listener may be quite correct. There may be no one willing to do this. And let me say what we have in store in case that happens. All right. If the Congress and the White House do not do something constructive on this subject, we will do everything we can to see that either through the UN or some other suitable international event, the same information, witnesses, and data are presented to the public and to the public media. Now, there are ramifications to that. Obviously, if it goes outside of the chain of command and outside of the channels of the U.S. government, there could be concerns about the effect it would have on our government. But I think you know you have to understand we have been working on this for over three years, three and a half years, and we have concluded that if in 1997 there's not positive forward momentum in the Congress and in the administration to do something definitive on this subject, then we will need to take it to the public through some other venue. But we feel that for the sake of doing this well and doing it in the safest and highest way possible, that we need to give our elected officials a chance to respond and a chance to regain control of the subject and to be involved in a disclosure of this magnitude. Now, if they choose not to, then that's their choice. We can't control that, and I think you have to be somewhat detached from that and say, well, it's up to them. We're going to do the best we can and make the most convincing case we can, and beyond that, there's really not much we can do. We can't force them to do this, and what we can do is resolve both as a group of witnesses who are government witnesses who know about the UFO subject, as well as a group of researchers who have a great deal of evidence on the matter, is to then take it either through the UN or through some other nation or through some other public disclosure event, even if it has to be a privatized event
 
-[01:05:51] Steven M. Greer:  
+[01:05:46] Art Bell:  
+Mm-hmm.
+
+[01:05:47] Steven M. Greer:  
+In conjunction with other think tanks or some other institute of some renown.
+
+[01:05:52] Art Bell:  
+All right.
+
+[01:05:52] Steven M. Greer:  
 So, I mean, there are other ways this can be done. And your listener actually was very wise to make that point. But what I would say is that we want to at first give them the chance to say no, and they can't say no until they at least have heard the truth and met these witnesses and seen the evidence. Then, if they turn their back on the subject, then we can say, look, I will be able with a clear conscience get on Larry King or Ted Koppel and say, look, we offered this to the White House and to the Congress. They met these people. They knew they were real. They saw the evidence. They saw the documents. They saw the photographs and videotapes and analysis of metal samples and everything else, and they still chose to do nothing. And now we're taking it to another venue. But see, what I don't want to be accused of is trying to grandstand the U.S. government. I would rather see this done through the appropriate channels in the highest and best and safest way possible. But you know, again, I think your listener is very sort of prescient in the sense that the point, one of the points I was going to make next, is that we need to resolve to get this information out by whatever means we can, and that we need to triage this like I do in the emergency department. Okay, here's the Congress and White House. If they won't act, the UN offer there. If they won't act, offer it to some other nation or some other prestigious institute or think tank. If that can't happen, Privatize it totally. Now you know, but it's something that you have to give people a chance to respond by educating them, and that's what we're trying to do this spring. We're trying to set up a situation where these members of Congress who have not been informed on this subject can be given extraordinary evidence, but also meet these extraordinary witnesses. And then, if they choose to turn their back on the subject, that's their choice.
 
 [01:07:41] Art Bell:  
@@ -988,7 +997,10 @@ Well, I envy you.
 [01:50:51] Caller 7 (Smoker Dave):  
 And I'm going out in about a couple hours here with my 4.5-inch Meade telescope.
 
-[01:50:56] Caller 7 (Smoker Dave):  
+[01:50:57] Art Bell:  
+Mm-hmm.
+
+[01:50:58] Caller 7 (Smoker Dave):  
 Have you been getting better with that?
 
 [01:50:59] Art Bell:  
@@ -1589,9 +1601,22 @@ Oh, yes.
 I was reared in that type of church. Number three, with your guest, I too have seen things up in the sky that I have no knowledge of what they are, but yeah, somewhat mysterious. What bothers me is he would not name those people that are willing to go public.
 
 [02:08:35] Art Bell:  
-Well, he is willing to do that at the appropriate time.
+Well, he is willing to do that at the appropriate time. Now-
 
-Yeah, but to do that ahead of time would put them in danger. And he, yeah, because he wants them all to come out at once.
+[02:08:38] Caller 13:  
+But it- Well-
+
+[02:08:39] Art Bell:  
+Yeah, but to do that ahead of time would put them in danger. And he-
+
+[02:08:43] Caller 13:  
+You think so? Why?
+
+[02:08:44] Art Bell:  
+Yeah, because he wants them all to come out at once.
+
+[02:08:47] Caller 13:  
+Hmm.
 
 [02:08:48] Art Bell:  
 He's going to do that this spring. Weren't you listening?
@@ -1954,16 +1979,16 @@ So in other words, that was your last meal.
 Huh. Yeah. You that you were encouraged. See, the world was so bleak because of everything that was going on, you know, all the famine and the plagues on the earth.
 
 [02:21:08] Art Bell:  
-So in other words, they give you a great last meal. They put you in a lazy boy. They put some good stereo headphones on, and then
+So in other words, they give you a great last meal. They put you in a lazy boy. They put some good stereo headphones on, and then-
 
-[02:21:16] Caller 18 (Lou):  
-You get gas and
+[02:21:15] Caller 18 (Lou):  
+And you just- you get gassed and you just go to sleep.
 
-[02:21:17] Art Bell:  
-You just go. And then you get gas, huh? And
+[02:21:18] Art Bell:  
+And then you get gassed, uh-huh.
 
-[02:21:18] Caller 18 (Lou):  
-Well, well, this gas started to come out, right?
+[02:21:19] Caller 18 (Lou):  
+And well, this gas started to come out, right?
 
 [02:21:21] Art Bell:  
 Yeah.
@@ -2516,8 +2541,11 @@ Well, you don't have to go that far away to get anomalies. There's a bunch of an
 [02:44:14] Caller 26:  
 Yeah, and I was wondering, like, there's a real distinct fish in Pyramid called the cui-ui fish.
 
-[02:44:19] Caller 26:  
-Yeah. And it's found in Pyramid Lake, and it's found in a couple lakes, I think. I think one in Africa and one in the Far East. I was wondering if it's related. They found a body that I guess they drowned in Pyramid Lake, and they found the subject in a lake on the other side of the world.
+[02:44:19] Art Bell:  
+Yeah.
+
+[02:44:20] Caller 26:  
+And it's found in Pyramid Lake, and it's found in a couple lakes, I think. I think one in Africa and one in the Far East. I was wondering if it's related. They found a body that I guess they drowned in Pyramid Lake, and they found the subject in a lake on the other side of the world.
 
 [02:44:38] Art Bell:  
 Well, again, you don't have to go very far to talk about anomalies. Do you know that there is a creature in Tahoe?
@@ -2673,7 +2701,13 @@ Well, you've got miles and miles of-
 Yeah. I think, well, I'm going- I'm measuring it by feet. You know, I convert feet to yards, so I don't know how many miles that is. I assume that's- it's a fair number of miles, though.
 
 [02:51:42] Art Bell:  
-Well, 5,280 feet is a mile. So you got- You really think you've got 80,000?
+Well, 5,280 feet is a mile. So you got-
+
+[02:51:44] Mel Waters:  
+Eighty-
+
+[02:51:45] Art Bell:  
+You really think you've got 80,000?
 
 [02:51:46] Mel Waters:  
 Yes, yeah, I get line in 5,000-yard spools, and so I'm- I've gone through that many.
@@ -3021,7 +3055,7 @@ That is wonderful. Oh gosh, I like that. That's great.
 You said 1,600 feet?
 
 [03:02:31] Caller 30 (Dave):  
-That's what they said. Yeah, 1,640 feet. It says with current technology is about-
+That's what they said. Yeah, 1,640 feet. It says with current technology is about as deep as-
 
 [03:02:34] Mel Waters:  
 Wow.
@@ -3351,10 +3385,7 @@ Anyways, I wanted to mention here. We've got many, many mediums of technology, a
 Yeah, that's true.
 
 [03:11:08] Caller 33 (Barry):  
-Anyways, you know maybe the way to go is to have someone lower in a sensor package, you know, which something that measures for noxious gases, temperature, and I'm sure they could focus a radar. You know, probably pencil-thin. You know, and just hook it up to an endless supply of a cable and lower it down.
-
-[03:11:35] Art Bell:  
-Yeah, be awful interesting.
+Anyways, you know maybe the way to go is to have someone lower in a sensor package, you know, which something that measures for noxious gases, temperature, and I'm sure they could focus a radar. You know, probably pencil-thin. You know, and just hook it up to an endless supply of a cable and lower it down. I think, yeah, that'd be awful interesting.
 
 [03:11:38] Art Bell:  
 Look, I'd be interested even if we don't get hold of the guy from Austin to lower a camera and a light down.
@@ -3576,19 +3607,28 @@ Pardon me?
 Do you think you have 20 pounds of line in the hole already?
 
 [03:17:29] Mel Waters:  
-Oh, I'm sure there's more line than that. It would break by then. You know, we're talking. How many? How many?
+Oh, I'm sure there's more line than that.
+
+[03:17:33] Caller 35 (Terry):  
+It would break by then.
+
+[03:17:34] Mel Waters:  
+You know, we're talking- how many? How many?
 
 [03:17:37] Art Bell:  
-There must be a lot of tension.
+There must be a lot of tension on-
 
 [03:17:38] Mel Waters:  
-About 20 spools of line.
+I have about 20 spools of line.
 
-[03:17:39] Art Bell:  
+[03:17:39] Caller 35 (Terry):  
 A lot of tension on that.
 
+[03:17:41] Art Bell:  
+Yeah.
+
 [03:17:41] Mel Waters:  
-Yeah. 20 spools of line on there.
+20 spools of line on there.
 
 [03:17:42] Art Bell:  
 Wow.

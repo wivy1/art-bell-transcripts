@@ -2836,7 +2836,13 @@ No difference there, right?
 Right, but China does not consider itself a Christian nation.
 
 [02:07:49] Art Bell:  
-So they did not consider. No, no, wait a minute. So then, if China is not a Christian nation, then they're not committing the same act. Is that right?
+So you mean-
+
+[02:07:49] Caller 35 (Dave):  
+Or they did not consider-
+
+[02:07:50] Art Bell:  
+No, no, no, wait a minute. So then, if China is not a Christian nation, then they're not committing the same act. Is that right?
 
 [02:07:59] Caller 35 (Dave):  
 Well, no. I'm what I'm saying is judgment always comes to the house of God first.
@@ -3061,10 +3067,22 @@ Personally-
 Yes.
 
 [02:17:38] Caller 38 (Sean):  
-In one aspect, I would have to say, with the amount of different calls you've had, and I have to kind of lean towards what you're saying about, you know, viruses and stuff. But I don't actually believe that either, because one thing when it comes to survival, mankind is the only out of all the animal species that actually has the ability to understand his untimely demise, but
+In one aspect, I would have to say, with the amount of different calls you've had, and I have to kind of lean towards what you're saying about, you know-
+
+[02:17:45] Art Bell:  
+The biological-
+
+[02:17:46] Caller 38 (Sean):  
+Viruses and stuff.
+
+[02:17:46] Art Bell:  
+Yeah.
+
+[02:17:47] Caller 38 (Sean):  
+But I don't actually believe that either, because one thing when it comes to survival, mankind is the only out of all the animal species that actually has the ability to understand his untimely demise, or his-
 
 [02:18:01] Art Bell:  
-Man is the only one who can arrange his own demise. He's the only one who has the intelligence. Better put a question mark after that to destroy himself, to remove every vestige of human presence on Earth. He's the only species that has the power that to do that to himself. West of the Rockies, you're on the air. Hello.
+But man is the only one who can arrange his own demise. He's the only one who has the intelligence. Better put a question mark after that to destroy himself, to remove every vestige of human presence on Earth. He's the only species that has the power that to do that to himself. West of the Rockies, you're on the air. Hello.
 
 [02:18:27] Caller 39 (Diane):  
 Hello.
@@ -3310,10 +3328,16 @@ Uh huh.
 That's pretty. That's what I call a spiritual signature.
 
 [02:26:46] Art Bell:  
-You're watching signs.
+You're watching signs, aren't you?
 
 [02:26:47] Caller 42 (Ann):  
-Yeah, signs, spiritual signatures, and I just think Yahweh is just letting man do his thing until he says that's it.
+Yeah, signs.
+
+[02:26:48] Art Bell:  
+Uh-huh.
+
+[02:26:48] Caller 42 (Ann):  
+Spiritual signatures, and I just think Yahweh is just letting man do his thing until he says that's it.
 
 [02:26:57] Art Bell:  
 Yeah. Well, somewhere out there, I'm sure they're going sixth seal, seventh seal, eighth, you know, on and on, right? International line, you're on the air. Hello.

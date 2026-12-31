@@ -410,7 +410,13 @@ And it's maneuverable all over the city. You can see everywhere.
 Right,
 
 [00:24:48] Caller 4:  
-And they did a time lapse that night, and the- excuse me, I'm a little nervous. Sorry. The planes. You could see the planes landing at Sky Harbor Airport.
+And they did a time lapse that night, and the- excuse me, I'm a little nervous.
+
+[00:24:55] Art Bell:  
+It's all right.
+
+[00:24:55] Caller 4:  
+Um, the planes. You could see the planes landing at Sky Harbor Airport.
 
 [00:25:01] Art Bell:  
 Right,

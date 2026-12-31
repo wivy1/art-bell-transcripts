@@ -5,7 +5,7 @@
 **Topics:** UFO Sightings in Texas, Earthquakes, Open Lines
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest. I bid you all good evening or good morning, as the case may be, in whatever exotic time zone you reside in, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south well into South America, north to the Poland worldwide. On the internet, this is Coast to Coast AM. Good morning, everybody. Great to be here. I have the distinct pleasure and honor. Isn't that the way they say it? Of welcoming WPHT AM in the nation's fifth largest market, Philadelphia, Pennsylvania. And I know that area well, for I once lived in a little town called Media, Pennsylvania, about 12 miles outside of Philly. And as a matter of fact, Philadelphia was where I got my first ham license, the FCC office in Philadelphia. I'll never forget that. Very nervous moment. My mom drove me into Philadelphia, and I took the test. It's also an area where I acquired my first pinball machine. A place called Chester, Pennsylvania. I was about thirteen, I think. I'll never forget that. Someday I'll tell you that story. Anyway, we are proud to have WPHT in Philadelphia. Along, they are, by the way, a very non-trivial radio station. They're 1210 on the dial and 50,000 watts of clear channel kaboom. So they are heard. I don't know in a circle that seems to you know primary coverage nighttime that goes up to Vermont, New Hampshire, probably out to eastern Ohio and then down south, it probably can be heard in North Carolina, and you get the picture if you draw a circle around Philadelphia. Plus the ships at sea, of course. So welcome, welcome to the program, and I want to thank Diane Kridland for helping us get on there. Thank you, Diane. Hopefully, we will not disappoint you. It's going to be mainly open lines tonight, and so I suspect we'll open the lines for Philadelphia at some point down the line here a little bit. But first, there is some breaking news, and it involves something seen in Texas. And I guess the calls began coming in to the Seattle UFO Reporting Center, and something very big has been seen down Texas Way. So in a moment, we will speak with Peter Davenport. And if any of you between Austin and Dallas saw whatever in the heck this was, I would like to open my East of the Rockies line for you, or any other line you can manage to get through on. And if everybody else would just hold off a little bit, this is kind of an ongoing tonight kind of thing. There was a well, we'll tell you all about it in a moment. But if whatever it was was seen by yourself, then please call us at 1-800-825-5033. 1-800-825-5033. You're going to hear all about it in just one moment.
+From the high desert and the great American Southwest. I bid you all good evening or good morning, as the case may be, in whatever exotic time zone you reside in, from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south well into South America, north to the Pole and worldwide on the internet, this is Coast to Coast AM. Good morning, everybody. Great to be here. I have the distinct pleasure and honor. Isn't that the way they say it? Of welcoming WPHT AM in the nation's fifth largest market, Philadelphia, Pennsylvania. And I know that area well, for I once lived in a little town called Media, Pennsylvania, about 12 miles outside of Philly. And as a matter of fact, Philadelphia was where I got my first ham license, the FCC office in Philadelphia. I'll never forget that. Very nervous moment. My mom drove me into Philadelphia, and I took the test. It's also an area where I acquired my first pinball machine. A place called Chester, Pennsylvania. I was about thirteen, I think. I'll never forget that. Someday I'll tell you that story. Anyway, we are proud to have WPHT in Philadelphia. Along, they are, by the way, a very non-trivial radio station. They're 1210 on the dial and 50,000 watts of clear channel kaboom. So they are heard. I don't know in a circle that seems to you know primary coverage nighttime that goes up to Vermont, New Hampshire, probably out to eastern Ohio and then down south, it probably can be heard in North Carolina, and you get the picture if you draw a circle around Philadelphia. Plus the ships at sea, of course. So welcome, welcome to the program, and I want to thank Diane Kridland for helping us get on there. Thank you, Diane. Hopefully, we will not disappoint you. It's going to be mainly open lines tonight, and so I suspect we'll open the lines for Philadelphia at some point down the line here a little bit. But first, there is some breaking news, and it involves something seen in Texas. And I guess the calls began coming in to the Seattle UFO Reporting Center, and something very big has been seen down Texas Way. So in a moment, we will speak with Peter Davenport. And if any of you between Austin and Dallas saw whatever in the heck this was, I would like to open my East of the Rockies line for you, or any other line you can manage to get through on. And if everybody else would just hold off a little bit, this is kind of an ongoing tonight kind of thing. There was a well, we'll tell you all about it in a moment. But if whatever it was was seen by yourself, then please call us at 1-800-825-5033. 1-800-825-5033. You're going to hear all about it in just one moment.
 
 [00:05:24] Art Bell:  
 All right. Once again, what I want to do is hold open my East of the Rockies line only for people who have seen the object that you're about to hear described. This is an ongoing story. The Seattle UFO Reporting Center is one of the biggest and busiest in the nation, and the guy who runs it is Peter Davenport. Here he is. Hi, Peter.
@@ -580,7 +580,7 @@ Morning, Art.
 Morning, sir.
 
 [00:38:35] Caller 9:  
-Hey, how about that budget with two hundred odd billion dollars just showing up like the financial records from the world's law office? Poof.
+Say, how about that budget with two hundred and odd billion dollars just showing up like the financial records from the Rose Law Office? Poof.
 
 [00:38:45] Art Bell:  
 You mean? Are you talking about the budget agreement they reached?
@@ -1498,10 +1498,16 @@ It's off. Yeah, I just wanted to say this is Ron from the High Desert in Califor
 Yes, Ron.
 
 [01:17:22] Caller 26 (Ron):  
-Yeah, I. You know, at 8:46 p.m. California time, I seen like something that came out of the sky. There was bright like a star falling, except immediately I thought it was a flare. But I live in the mountains, and what direction was it? It was in the easterly direction. It wasn't in the northeast. It was all right.
+Yeah, I. You know, at 8:46 p.m. California time, I seen like something that came out of the sky. There was bright like a star falling, except immediately I thought it was a flare. But I live in the mountains, and-
 
-[01:17:41] Art Bell:  
-Well, you are one of Gazillions who saw it. Apparently, it was over the Las Vegas area, is what we're getting, and was seen to the west in California. So it had to be a pretty, pretty doggone good altitude, I would say, to be seen that far away. So you're not the only one.
+[01:17:37] Art Bell:  
+What direction was it?
+
+[01:17:39] Caller 26 (Ron):  
+It was in the easterly direction. It wasn't in the northeast. It was more-
+
+[01:17:42] Art Bell:  
+All right, well, you are one of Gazillions who saw it. Apparently, it was over the Las Vegas area, is what we're getting, and was seen to the west in California. So it had to be a pretty, pretty doggone good altitude, I would say, to be seen that far away. So you're not the only one.
 
 [01:17:59] Caller 26 (Ron):  
 Well, and it fell to the ground. It was- is like a-
@@ -1828,10 +1834,16 @@ They're hard to intercept when you're over the horizon.
 Well, yeah, but that's what we have satellites for.
 
 [01:37:31] Caller 30:  
-Well, yeah, we do. And but one of the things that's been done is to locally heat the ionosphere and use VHF signals on the artificially enhanced ionosphere to refract these signals over the horizon. Yeah,
+Well, yeah, we do. And but one of the things that's been done is to locally heat the ionosphere and use VHF signals on the artificially enhanced ionosphere to refract these signals over the horizon.
 
 [01:37:45] Art Bell:  
-I'm quite. You're going to be getting a ahead of a lot of people in what they understand out there. I look. I fully understand what you're saying, and it is interesting research. However, when you talk about a billion watts or more, I'm sorry, a hundred billion watts, and you talk about a secondary goal of HAARP, which is to map underground tunnels and bunkers, then you've got to imagine enough radiation in a relatively small area returning to Earth to penetrate the ground. Now, that is a fairly serious amount of radiation, and wherever it is that it comes back to Earth, it must first pass through whatever is above Earth, and that is what people are concerned about. And I don't minimize that. I think that might be a concern.
+Yeah, I'm quite- you're going to be getting ahead of a lot of people in what they understand out there. I look. I fully understand what you're saying.
+
+[01:37:54] Caller 30:  
+Mm-hmm.
+
+[01:37:54] Art Bell:  
+And it is interesting research. However, when you talk about a billion watts or more, I'm sorry, a hundred billion watts, and you talk about a secondary goal of HAARP, which is to map underground tunnels and bunkers, then you've got to imagine enough radiation in a relatively small area returning to Earth to penetrate the ground. Now, that is a fairly serious amount of radiation, and wherever it is that it comes back to Earth, it must first pass through whatever is above Earth, and that is what people are concerned about. And I don't minimize that. I think that might be a concern.
 
 [01:38:33] Caller 30:  
 No, I see. I just feel that some of the things I can't get into specific parameters of some of the systems, but while this is the most powerful, there's been some systems in use that are very close to approaching, not in use by the United States, but by other countries that have been in use that, yes, sir, for horizon radar purposes. Oh
@@ -2350,7 +2362,13 @@ And it just doesn't really you know it's it it fades more than it's steady, for 
 Well, it is an amazing thing to me that so many people who have called tonight, listening now to 1210, have you know previously been listening to us at a great distance somewhere else, and boom, all of a sudden there we are.
 
 [02:03:23] Caller 37 (Jeff):  
-And it's like the signal, especially from 890 Chicago. That's the one I usually tune into normally. WLS, right? And it's just 1210's making them look.
+And it's like the signal, especially from 890 Chicago. That's the one I usually tune into normally, anyway.
+
+[02:03:31] Art Bell:  
+WLS.
+
+[02:03:32] Caller 37 (Jeff):  
+Right. And it's just, I don't know, 1210's making them look.
 
 [02:03:35] Art Bell:  
 Well, sure. I mean, 1210 from Philadelphia to where you are to be like one hop, one E layer hop.
@@ -3060,7 +3078,7 @@ Thanks.
 Yep. All right. All lines are open for everybody once again. I guess we have celebrated. Welcome, WPHT in Philadelphia. I'm Art Bell, and this is CBC.
 
 [02:31:24] Art Bell:  
-Held him on hold, just barely, sort of, because he actually came in under the line and violated my rule, but he's still here. Hello there.
+I held him on hold, just barely, sort of, because he actually came in under the line and violated my rule, but he's still here. Hello there.
 
 [02:31:35] Caller 47 (Third Trick Rick):  
 Hi, Art. Well, I was thinking about your mouse-flavored cat food. You know, you got to think kind of like a cat here.
@@ -3261,10 +3279,10 @@ Okay, all right. Do that for me because that was very interesting.
 I know, I know. When I can get, believe me, if I could get hold of Madman, we'd bring him on the air. But I fear the worst and hope for the best. He built what he thought was a time machine, and it's a long, complicated story. Anyway, he was going to walk through this thing, and I think he probably fried himself. It's sad. Now, since I was unable to connect with as many people in Philadelphia as I wanted to, I'm going to give out two things in case you're in Philadelphia or listening to Philadelphia. All right? They are my fax number. If you want to fax the program, it is area code 702-727-8499. Let me give it again. If you want to fax the program, it's area code 702-727-8499. If you want to send email, it's Art Bell. That's A R T B E L L at aol dot com. Art Bell at aol dot com. East of the Rockies. East of the Rockies, you're on the air.
 
 [02:36:27] Caller 50 (Brad):  
-Hi, Arthur. This is Brad in
+Hi, Art. This is Brad in Omaha.
 
 [02:36:29] Art Bell:  
-Omaha. Ah, yes, sir.
+Ah, yes, sir.
 
 [02:36:29] Caller 50 (Brad):  
 See, I got a suggestion for a guest. Why don't you have Bob Green on sometime?

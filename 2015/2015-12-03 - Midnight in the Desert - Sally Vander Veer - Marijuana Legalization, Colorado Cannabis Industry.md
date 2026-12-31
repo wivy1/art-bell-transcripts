@@ -1301,7 +1301,19 @@ Yeah, once it was created as a class one, there's no going back, as you know.
 Mm-hmm.
 
 [01:26:06] Art Bell:  
-Well, it'll take a congressional act, apparently, to send it back.
+Well-
+
+[01:26:06] Sally Vander Veer:  
+There's no going back.
+
+[01:26:08] Art Bell:  
+It'll take a-
+
+[01:26:09] Caller 2:  
+Coming around now.
+
+[01:26:10] Art Bell:  
+It'll take a congressional act, apparently, to send it back.
 
 [01:26:15] Caller 2:  
 One more question, Sally?

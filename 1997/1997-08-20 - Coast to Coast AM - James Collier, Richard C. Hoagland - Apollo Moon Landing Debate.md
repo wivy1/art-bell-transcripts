@@ -426,16 +426,16 @@ Don't know. Probably not because getting through that little door, was difficult
 Right. All right. Now, was it air cooled?
 
 [00:41:32] Richard C. Hoagland:  
-No, the camera wasn't cool at all. It was coated in white, and there was a special film inside that was a higher temperature film than normally is used on the earth. And the reason I know that is that a very good friend of mine, Charles Wyckoff, who is head of photographic development for EG&G. That's Edgerton, Germeshausen, and Grier, which is a major aerospace R and D firm, which has all kinds of you know involvement in the military and black budgets and black projects and in NASA, Charlie was approached by NASA before the Apollo program as the chief photographic scientist to develop a special set of films to go to the moon. And one of the criteria was a film that would be low fogging under the ambient radiation conditions expected, and would be resistant to the expected high temperatures. However, the high temperatures are highly overstated in most textbooks because although they claim that at noon on the moon is 250 above zero Fahrenheit, meaning it would be above the boiling point of water, the Apollo landings took place early in the morning when the sun was ten twelve degrees, and the suits and the cameras were white, so they reflected most of the light and the heat. So the actual film inside maintained very terrestrial temperatures
+No, the camera wasn't cool at all. It was coated in white, and there was a special film inside that was a higher temperature film than normally is used on the earth. And the reason I know that is that a very good friend of mine, Charles Wyckoff, who is head of photographic development for EG&G. That's Edgerton, Germeshausen, and Grier, which is a major aerospace R and D firm, which has all kinds of you know involvement in the military and black budgets and black projects and in NASA, Charlie was approached by NASA before the Apollo program as the chief photographic scientist to develop a special set of films to go to the moon. And one of the criteria was a film that would be low fogging under the ambient radiation conditions expected, and would be resistant to the expected high temperatures. However, the high temperatures are highly overstated in most textbooks because although they claim that at noon on the moon is 250 above zero Fahrenheit, meaning it would be above the boiling point of water, the Apollo landings took place early in the morning when the sun was ten twelve degrees, and the suits and the cameras were white, so they reflected most of the light and the heat. So the actual film inside maintained very terrestrial temperatures all the time.
 
 [00:42:56] Art Bell:  
-All the time. All right, gentlemen. James, I'm going to give you a chance to respond to that. We're at the top of the hour. Everybody, take a deep breath, and we'll be back. I presume we are just getting started. Or do you concede, James?
+All right, gentlemen. James, I'm going to give you a chance to respond to that. We're at the top of the hour. Everybody, take a deep breath, and we'll be back. I presume we are just getting started. Or do you concede, James?
 
 [00:43:07] James Collier:  
-No, no, he just made a statement.
+No, no, he just made a statement I've got to deal with.
 
 [00:43:10] Art Bell:  
-I've got to deal with it. All right, that's what I thought. Good. Stay right there. From the high desert near Dreamland, this is CBC.
+All right, that's what I thought. Good. Stay right there. From the high desert near Dreamland, this is CBC.
 
 [00:43:23] Unknown Speaker 1 (recording):  
 At nine on AM 1500 KSTP.
@@ -873,7 +873,13 @@ If there is, NASA will not give it to me.
 Well, I got it.
 
 [01:09:27] James Collier:  
-Well, you send it to me, and I will show it to Art Bell.
+Well, you send it to me,
+
+[01:09:28] Richard C. Hoagland:  
+I'll make you a copy and send it to you.
+
+[01:09:28] James Collier:  
+And I will show it to Art Bell.
 
 [01:09:30] Richard C. Hoagland:  
 Huh?
@@ -885,13 +891,13 @@ You send it to me.
 Okay.
 
 [01:09:32] James Collier:  
-Okay. I'm. We'll be back on the Art Bell show again if you can produce that tape. Send it over.
+Okay. We'll be back on the Art Bell show again if you can produce that tape. Send it overnight.
 
 [01:09:38] Richard C. Hoagland:  
-But I don't understand why it's significant because I can make a TV shot like a film shot.
+But I don't understand why it's significant because I can fake a TV shot like they can fake a film shot.
 
-[01:09:43] James Collier:  
-If you'd have done that, I wouldn't be doing this. I'd have said, "There's the moon. There's the Earth. We'd have seen it on television." Cronkite and you would have been real heroes. But neither one of you guys did that.
+[01:09:40] James Collier:  
+Well, we'll let the public decide. Because I would- if you'd have done that, I wouldn't be doing this. I'd have said, "There's the moon. There's the Earth. We'd have seen it on television." Cronkite and you would have been real heroes. But neither one of you guys did that.
 
 [01:09:53] Richard C. Hoagland:  
 Are you telling me that because something's on television, you believe it?
@@ -1071,10 +1077,10 @@ Means that the dust was picked up between the surface of the wheel and the axle.
 Don't go look in the mirror tonight. Your nose is going to hit it. When the dust comes up from the wheel,
 
 [01:15:46] Richard C. Hoagland:  
-I don't think that kind of comment is appropriate in this discussion.
+James, I don't think that kind of comment is appropriate in this discussion, all right?
 
 [01:15:49] James Collier:  
-All right. All right, I'm sorry. I took it back. I just exasperated for people who think that you're giving them this is junk physics. You're giving because I'm going to tell you what I-
+All right, I'm sorry. I took it back. I just exasperated for people who think that you're giving them this is junk physics. You're giving because I'm going to tell you what I-
 
 [01:15:59] Richard C. Hoagland:  
 No, what I did was to actually measure the pendulum swing of one of the sample bags on Apollo 17.
@@ -1172,23 +1178,23 @@ Okay.
 [01:18:14] Richard C. Hoagland:  
 If you have an impulsive, if you add energy, momentum to an object impulsively, like an explosion, or it's flung off like a wheel, it will rise in an arc. And he's absolutely right. It will descend at the same velocity and hit the surface at the same speed at which it left the surface.
 
-[01:18:35] James Collier:  
-All right.
+[01:18:36] James Collier:  
+All right, now-
 
-[01:18:36] Richard C. Hoagland:  
-Now that's in the ideal.
+[01:18:37] Richard C. Hoagland:  
+That's in the ideal.
 
-[01:18:38] Art Bell:  
-Let me down.
+[01:18:37] Art Bell:  
+I'll be damned. I'll be damned.
 
 [01:18:38] Richard C. Hoagland:  
-But that's with only one particle. All right.
+But that's with only one particle.
 
 [01:18:40] James Collier:  
-No.
+All right, no, now-
 
 [01:18:41] Richard C. Hoagland:  
-Now when you're riding on the moon with a wire mesh wheel, you're several hundred grams of dust, and you're flinging it backwards, and the dust is colliding with itself. James, you're not allowing for what's called equipartition of energy.
+When you're riding on the moon with a wire mesh wheel, you're collecting several hundred grams of dust, and you're flinging it backwards, and the dust is colliding with itself. James, you're not allowing for what's called equipartition of energy.
 
 [01:18:58] James Collier:  
 Yeah, right.
@@ -1551,10 +1557,10 @@ Yeah.
 That picture is a total fake.
 
 [01:35:01] James Collier:  
-I know.
+I know. Well, that's what I'm saying. They're all fake.
 
 [01:35:02] Richard C. Hoagland:  
-Well, that's what I'm saying. They're all fake. Alan Shepard in his own book. Now we spent a lot of time trying to track this picture down, trying to get a NASA number for it because as soon as I looked at it, I knew it had to be faked, and here's why: there was no third film camera on the moon.
+Now, this is what's important. Alan Shepard in his own book. Now we spent a lot of time trying to track this picture down, trying to get a NASA number for it because as soon as I looked at it, I knew it had to be faked, and here's why: there was no third film camera on the moon.
 
 [01:35:21] James Collier:  
 Right.
@@ -2584,16 +2590,22 @@ No, wait a minute. Listen to me.
 How do you know it's 12 inches?
 
 [02:39:48] James Collier:  
-Because I can see. He put his hand on it, and you can do the measurement yourself. When he comes down the cone, he puts his hand around the side of it, and then you do the measurement. It goes up to the ceiling. There is no cone in the real LM, Richard. And so when he comes down, he dives. The length of the cone. Wait, the length of the cone.
+Because I can see. He put his hand on it, and you can do the measurement yourself. When he comes down the cone, he puts his hand around the side of it, and then you do the measurement. It goes up to the ceiling. There is no cone in the real LM, Richard. And so when he comes down, he dives the length of the cone.
 
-[02:40:07] Richard C. Hoagland:  
-Cone. What? You know about the docking cone?
+[02:40:05] Richard C. Hoagland:  
+Well, wait, wait. Have you ever heard about the docking cone?
+
+[02:40:06] James Collier:  
+Wait, the length of the cone. What?
+
+[02:40:08] Richard C. Hoagland:  
+You know about the docking cone?
 
 [02:40:12] James Collier:  
-Yeah, it isn't in there. The cone, the docking cone, is in the tunnel. The drogue is in the tunnel. It's not inside the.
+Yeah, it isn't in there. The cone, the docking cone, is in the tunnel. The drogue is in the tunnel. It's not inside the LM.
 
 [02:40:18] Richard C. Hoagland:  
-The drogue is not the. Is not the cone.
+The drogue is not the- is not the cone.
 
 [02:40:20] James Collier:  
 There is no cone, as you see this inside. Enough. Let me finish this. He dives down. There's only 3 feet in reality, and I show you this in the video because I go and I videotape a real LM at 3 feet between the top ceiling and the top of the bell. He dives down 7 feet and he never touches the bell. His entire length of his 6-foot body and another foot of the cone. There's no question it was a fraud, none whatsoever, and no one who has ever seen it. No question.
@@ -2945,10 +2957,10 @@ This particular gentleman, I think, is very suspect. I would prefer you have an 
 I'll take anyone you got.
 
 [03:00:37] Richard C. Hoagland:  
-Well, no, it's not the easiest.
+Well, no, it's not up to me to get anyone.
 
-[03:00:38] James Collier:  
-Anyone
+[03:00:37] James Collier:  
+I'll take it, and I'll tell you what. If you can get it-
 
 [03:00:39] Richard C. Hoagland:  
 You have to provide documentation for your statement, like I do.

@@ -3327,16 +3327,22 @@ Well, they broke no law. It was a good practical joke, I think.
 Ha ha ha ha!
 
 [02:06:40] Caller 45 (Bill):  
-Yeah, you should look at it that way because I would have done the same thing if I had thought of it. I've pulled some good practical jokes and I've had a lot of practical jokes played on me, but I don't get too upset about it. You don't agree?
+Yeah, you should look at it that way because I would have done the same thing if I had thought of it. I've pulled some good practical jokes and I've had a lot of practical jokes played on me, but I don't get too upset about it.
+
+[02:06:55] Art Bell:  
+Mm-hmm.
+
+[02:06:56] Caller 45 (Bill):  
+You don't agree?
 
 [02:06:57] Art Bell:  
 No.
 
 [02:06:58] Caller 45 (Bill):  
-Well, but
+Well, I-
 
 [02:06:59] Art Bell:  
-You're entitled to your opinion, sir.
+But you're entitled to your opinion, sir.
 
 [02:07:01] Caller 45 (Bill):  
 Yeah. Okay.

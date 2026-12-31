@@ -1640,7 +1640,13 @@ They probably drop it down a big hole where it enters our water table and we dri
 I'm afraid I can't do that. Have a good evening.
 
 [01:25:18] Art Bell:  
-Oh, thank you. Yeah, he was a real McCoy. You could tell. Well, all right, future Area 51 employees, I now have three critical questions to which I don't have the real answer. So you could lie your tail ends off to me, and I wouldn't know. East of the Rockies, you're on the air. Hello. Hello. Hello. Yes, turn your radio off, please.
+Oh, thank you. Yeah, he was a real McCoy. You could tell. Well, all right, future Area 51 employees, I now have three critical questions to which I don't have the real answer. So you could lie your tail ends off to me, and I wouldn't know. East of the Rockies, you're on the air. Hello. Hello.
+
+[01:25:39] Caller 8:  
+Hello.
+
+[01:25:39] Art Bell:  
+Yes, turn your radio off, please.
 
 [01:25:41] Caller 8:  
 Got it off.
@@ -2273,13 +2279,13 @@ Right,
 They gave me all this information and showed me their history and all this stuff, and they told me that there were there was life on Mars and on this planet, and that there was a war between these two planets, and they developed this technology and all this stuff, and I guess the people on Mars were really really aggressive, and the only reason that the people on this other planet had to develop any weapons at all was to defend themselves against these people on Mars.
 
 [01:47:05] Art Bell:  
-And
+Mm-hmm.
 
-[01:47:07] Caller 12 (Rich):  
-Well, the people on Mars developed something that could actually blow up a planet, and
+[01:47:06] Caller 12 (Rich):  
+And, well, the people on Mars developed something that could actually blow up a planet, and
 
 [01:47:12] Art Bell:  
-Oh, you do have dreams, don't you?
+Boy, you do have dreams, don't you?
 
 [01:47:14] Caller 12 (Rich):  
 Yeah, I guess so, and it you know escalated and escalated and kaboom, planet gone, and I'm not exactly sure what happened to Mars, but obviously something bad, and the people that some people got away and from both planets and supposedly came here, and they didn't really tell me what happened then, but then I was just kind of sitting there on the planet going, well, okay, how do I get back to my place? You know, I was kind of in the past.
@@ -2411,7 +2417,7 @@ I was let go on a medical discharge about a week ago, and I've kind of been runn
 So you can't spend a lot of time on the phone. So give us something quick.
 
 [01:52:15] Caller 14:  
-Okay. Okay. What we're thinking of as aliens are there. They're extra dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51. The disasters that are coming, they the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now, Art.
+Okay. Okay. What we're thinking of as aliens are, they're extra dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51. The disasters that are coming, they the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now, Art.
 
 [01:53:11] Art Bell:  
 But they're not doing. They're not doing anything.
@@ -2786,13 +2792,19 @@ Oh, you did.
 Yeah, I was one of the men they called to close gaps.
 
 [02:04:44] Art Bell:  
-Excuse me, close gaps.
+Excuse me, close caps?
 
 [02:04:46] Caller 17:  
 Gaps.
 
 [02:04:47] Art Bell:  
-Gaps. Leaks. Leaks. I am going to ask you a question.
+Gaps.
+
+[02:04:47] Caller 17:  
+Leaks.
+
+[02:04:48] Art Bell:  
+Leaks. I am going to ask you a question.
 
 [02:04:53] Caller 17:  
 Okay.
@@ -3239,10 +3251,10 @@ Yeah, I'm not hearing you guys from up here in Canada, but I can hear KIRO from 
 From Seattle. So you're not hearing us in Canada. What station would you normally be hearing it on?
 
 [02:22:27] Caller 23:  
-I'd normally be hearing it on CFAX.
+I'd normally be hearing it on CFAX 1070.
 
 [02:22:29] Art Bell:  
-CFAX. Facts.
+CFAX.
 
 [02:22:30] Caller 23:  
 Yeah.
@@ -3794,7 +3806,13 @@ Really weird.
 And if that's not weird, as you know, I monitored my transmitter here, and I watched all the sync locks, and they were gone. Like this transmitter was gone.
 
 [02:40:08] Tony Howell:  
-Yeah, you just weren't touching anything in the sky. I mean, you were totally missing your satellite bird. Yeah.
+Yeah, you just weren't touching anything in the sky. I mean, you were totally missing your
+
+[02:40:15] Art Bell:  
+Satellite.
+
+[02:40:16] Tony Howell:  
+Bird, yeah.
 
 [02:40:17] Art Bell:  
 Oh, Tony.

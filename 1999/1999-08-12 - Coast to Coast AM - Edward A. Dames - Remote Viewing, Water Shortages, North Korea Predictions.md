@@ -1379,10 +1379,10 @@ All right, sir. Thank you.
 Remarkable. All right, West of the Rockies. You're on the air with Major Ed Dames. Hi.
 
 [01:42:23] Caller 9:  
-Hi. I just wanted to ask a question and then a comment. Have you read Hal Lindsey's The Late Great Planet Earth book?
+Hi. I just wanted to make a- ask a question and then a comment. Have you read Hal Lindsey's The Late Great Planet Earth book?
 
 [01:42:35] Edward A. Dames:  
-I have not. I'm aware.
+I have not. I'm aware of the book-
 
 [01:42:36] Caller 9:  
 Well, it's very interesting. He reveals and goes in detail about the prophecies of the Bible coming to pass, and we're in for a lot worse than what these days are now.

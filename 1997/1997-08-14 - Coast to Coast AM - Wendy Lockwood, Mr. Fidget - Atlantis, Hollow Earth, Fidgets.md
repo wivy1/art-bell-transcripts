@@ -1376,13 +1376,19 @@ Technologically, beyond where we are right now, sir.
 Far far, I can remember the cities and the technology they had in those cities. Oh my goodness, wonderful.
 
 [01:17:45] Caller 10 (Bill):  
-All right, I'm just curious. I mean, do you believe this also, or are you just yeah?
+All right, I'm just curious. I mean, do you believe this also, or are you just listening to this, take it for whatever it is?
 
 [01:17:49] Wendy Lockwood:  
-I don't disbelieve it.
+Yeah, I don't disbelieve it. I know it.
 
-[01:17:50] Art Bell:  
-I know it. No, I think I've been fairly clear. You're talking about it. I don't. Yeah, he's asking me.
+[01:17:51] Art Bell:  
+No, I think I've been fairly clear.
+
+[01:17:53] Wendy Lockwood:  
+You're talking to Art.
+
+[01:17:54] Art Bell:  
+I don't- Yeah, he's asking me.
 
 [01:17:56] Wendy Lockwood:  
 Yes.
@@ -1949,8 +1955,8 @@ No, Longs.
 [01:47:27] Caller 12:  
 Longs.
 
-[01:47:28] Mr. Fidget:  
-It's a Longs.
+[01:47:28] Art Bell:  
+It's a Longs?
 
 [01:47:29] Caller 12:  
 Uh huh. You're gonna have a crowd down here pretty soon.
@@ -1959,7 +1965,7 @@ Uh huh. You're gonna have a crowd down here pretty soon.
 A Longs where in Santa Cruz?
 
 [01:47:34] Caller 12:  
-It's near the river. It's on River Street near Soquel. Soquel Drive.
+Longs. It's near the river. It's on River Street near Soquel. Soquel Drive.
 
 [01:47:39] Art Bell:  
 Yeah, I know the area.
@@ -2070,10 +2076,28 @@ You saw me on TBS or something.
 Oh yeah, oh it was great on topics. Yeah, it was great.
 
 [01:51:00] Art Bell:  
-All right, now try and explain to me if you're able to how the fidget has some application in traveling time or in altering present reality because
+All right, now try and explain to me if you're able to how the fidget has some application in traveling time or in-
 
-[01:51:11] Mr. Fidget:  
-I that's where I was going with the stresses. You see, because we have these stresses on us and we all fidget in some way. We play with the material of our clothing. We bite our nails. We twirl our hair. We you know pick our nose and clean out our ear. You know we've got a lot of things we do for stress. But the key is we need to activate something. We need circumstances in our control when there are other circumstances outside of our control, and that I think is the secret to the fidget. It's circumstances in your control. If you're waiting in line or in traffic, if you've got a fidget, at least you can distract your mind to the fact that you're being told to wait. You know, and that is the secret to me. Now the wingnuts, and I hate to call them that, but people who say that they went back to 1986 and ended up in a whole different room or whatever, God help these people. You know, because I don't know about that. I've never left this time zone or anything like that, but I have had the most stressful times in my life relieved by having something to put that negative energy into the stress and the waiting. And I wanted to say something in regard to the Tuesday night call. Yeah, but you asked. Wait, let me say this one thing is very important.
+[01:51:08] Mr. Fidget:  
+Okay.
+
+[01:51:09] Art Bell:  
+In altering-
+
+[01:51:09] Mr. Fidget:  
+Well-
+
+[01:51:10] Art Bell:  
+Present reality, because I-
+
+[01:51:12] Mr. Fidget:  
+That's where I was going with the stresses. You see, because we have these stresses on us and we all fidget in some way. We play with the material of our clothing. We bite our nails. We twirl our hair. We you know pick our nose and clean out our ear. You know we've got a lot of things we do for stress. But the key is we need to activate something. We need circumstances in our control when there are other circumstances outside of our control, and that I think is the secret to the fidget. It's circumstances in your control. If you're waiting in line or in traffic, if you've got a fidget, at least you can distract your mind to the fact that you're being told to wait. You know, and that is the secret to me. Now the wingnuts, and I hate to call them that, but people who say that they went back to 1986 and ended up in a whole different room or whatever, God help these people. You know, because I don't know about that. I've never left this time zone or anything like that, but I have had the most stressful times in my life relieved by having something to put that negative energy into the stress and the waiting. And I wanted to say something in regard to the Tuesday night call.
+
+[01:52:17] Art Bell:  
+Yeah, but you-
+
+[01:52:17] Mr. Fidget:  
+You asked- Wait, though. Let me say this one thing. It's very important.
 
 [01:52:19] Art Bell:  
 Right.
@@ -2552,20 +2576,35 @@ Very interesting man.
 [02:11:17] Art Bell:  
 Where are you, ma'am?
 
-[02:11:18] Caller 15:  
-Indiana.
+[02:11:19] Caller 15:  
+Indiana. Fort Wayne.
 
 [02:11:20] Art Bell:  
 Indiana, Fort Wayne, Indiana.
 
-[02:11:21] Mr. Fidget:  
-In the country, good people, ma'am.
+[02:11:22] Caller 15:  
+And-
 
-[02:11:23] Art Bell:  
-Do you believe me when I tell you this wasn't a setup?
+[02:11:23] Mr. Fidget:  
+Nice country, good people.
+
+[02:11:24] Art Bell:  
+Ma'am, do you believe me when I tell you this wasn't a setup?
 
 [02:11:27] Caller 15:  
-Yeah, I really do. I believe in this kind of spontaneity. Yes, yes. Sometimes the world just clicks together.
+Yeah, I really do.
+
+[02:11:29] Art Bell:  
+I hope so.
+
+[02:11:29] Caller 15:  
+I believe in this kind of-
+
+[02:11:32] Mr. Fidget:  
+Spontaneity.
+
+[02:11:33] Caller 15:  
+Yes, yes. Sometimes the world just clicks together.
 
 [02:11:36] Art Bell:  
 Yeah.
@@ -2619,16 +2658,25 @@ No, I'm going to give it to my great grandkids.
 No, all right, back to our public here. First-time caller line, you're on the air with the fidget guy.
 
 [02:16:15] Caller 16 (Bill):  
-Well, I have a comment about Doctor Lockwood. This is Bill from Cleveland Heights, Art. Well,
+Well, I have a comment about Doctor Lockwood. This is Bill from Cleveland Heights, Art.
 
 [02:16:19] Art Bell:  
-Bill, Doctor Lockwood's already gone.
+Well, Bill, Doctor Lockwood's already gone.
 
 [02:16:21] Mr. Fidget:  
-She was fascinating. Let him say it, please.
+Ah, she was fascinating. Let him say it, please.
+
+[02:16:23] Art Bell:  
+Yeah, go ahead.
 
 [02:16:23] Caller 16 (Bill):  
-Yeah, yeah, okay. Go ahead. She got a lot of her information from an organization in New York City. It's in the phone book called the Lucis Trust, and interestingly enough, it used to be called the Lucifer Publishing Company. How about them apples? So
+Yeah, okay.
+
+[02:16:24] Art Bell:  
+Go ahead.
+
+[02:16:24] Caller 16 (Bill):  
+She got a lot of her information from an organization in New York City. It's in the phone book called the Lucis Trust, and interestingly enough, it used to be called the Lucifer Publishing Company. How about them apples? So
 
 [02:16:39] Art Bell:  
 You think it's all demonic, huh?
@@ -2799,19 +2847,55 @@ Well, but he asked you a fair question. I mean, you dealt with Plato. Yeah, go a
 I said, "What did you do today to make a direct influence in your community, to make a difference, to make things better in your world right there on your block?"
 
 [02:19:30] Caller 16 (Bill):  
-I try to follow the teachings. I'm not always successful, but I try to follow at least to follow the teachings of Jesus Christ. Well, that's not right. Not Plato. Not Plato.
+I try to follow the teachings. I'm not always successful,
+
+[02:19:34] Mr. Fidget:  
+The teachings of what?
+
+[02:19:34] Caller 16 (Bill):  
+But I try to follow, at least to follow the teachings-
+
+[02:19:37] Mr. Fidget:  
+The teachings of what?
+
+[02:19:37] Caller 16 (Bill):  
+Of Jesus Christ.
+
+[02:19:38] Art Bell:  
+Well, that's nice, but-
+
+[02:19:38] Caller 16 (Bill):  
+Not Plato.
 
 [02:19:39] Mr. Fidget:  
-Okay, Christ. Christ said, "Do unto others as you would have them do unto you." That's right. Would you want people to come on here and start dissing Christ? Okay, if you wouldn't want that, then you shouldn't be dissing somebody else's belief. Okay, that is Christ's teaching right there in a nutshell.
+Nice!
+
+[02:19:39] Caller 16 (Bill):  
+Not Plato.
+
+[02:19:40] Mr. Fidget:  
+Okay, Christ. Christ said, "Do unto others as you would have them do unto you."
+
+[02:19:44] Caller 16 (Bill):  
+That's right.
+
+[02:19:44] Mr. Fidget:  
+Would you want people to come on here and start dissing Christ? Okay, if you wouldn't want that, then you shouldn't be dissing somebody else's belief. Okay, that is Christ's teaching right there in a nutshell.
 
 [02:19:54] Caller 16 (Bill):  
-That's not Christ's teaching.
+That's not Christ's teachings. Christ-
 
 [02:19:56] Mr. Fidget:  
-Oh, you put him in front of me and you had him tell me.
+Oh, well, you put him in front of me and you have him tell me. Okay?
 
-[02:19:58] Caller 16 (Bill):  
-Christ's teaching. Christ said to seek the truth. Okay. Aren't you said you were a seeker of the truth?
+[02:19:59] Caller 16 (Bill):  
+Christ's teaching- Christ said to seek the truth.
+
+[02:20:03] Mr. Fidget:  
+Okay?
+
+[02:20:03] Caller 16 (Bill):  
+Art, you said you were a seeker of the truth?
 
 [02:20:05] Mr. Fidget:  
 Okay, all right.
@@ -2976,7 +3060,13 @@ I can do that.
 Take some calls.
 
 [02:26:10] Art Bell:  
-So tell the guy. Yeah, we will tell the guy with the digital. If he's got a digital camera, then he can go home right now. He's gonna. And he can email Keith as an attachment, and Keith can get it up probably before we're even done talking.
+So tell the guy. Yeah, we will tell the guy with the digital. If he's got a digital camera, then he can go home right now.
+
+[02:26:17] Mr. Fidget:  
+He's gonna.
+
+[02:26:18] Art Bell:  
+And he can email Keith as an attachment, and Keith can get it up probably before we're even done talking.
 
 [02:26:24] Mr. Fidget:  
 Okay. All right. He's on it. He's going.
@@ -4248,7 +4338,13 @@ Well, yeah. Well, you know, you can drive with one hand, and you know, you smoke
 No, he's really right. I mean, if you can smoke and drive, which smoking bone is connected to the driving bone, as it is to many other bones, and so if you can do that, you could fidget with one hand.
 
 [03:09:29] Mr. Fidget:  
-Well, well, from a manufacturer's perspective, Art, it would be very imprudent for me to recommend somebody smoke and drive, and even to let that comment go by. Although, really, I
+Well, well-
+
+[03:09:29] Art Bell:  
+No big deal.
+
+[03:09:30] Mr. Fidget:  
+From a manufacturer's perspective, Art, it would be very imprudent for me to recommend somebody smoke and drive, and even to let that comment go by. Although, really, I
 
 [03:09:39] Art Bell:  
 Yeah, I'll tell you one thing for sure, though, it's a damn sight easier to drop a fidget in your lap than it is a cigarette.
@@ -4419,13 +4515,22 @@ Who is this?
 Dan Bull with Cannabis Foods.
 
 [03:14:19] Mr. Fidget:  
-Dan.
+Dan!
 
 [03:14:20] Caller 30 (Dan Bull):  
 Yeah.
 
+[03:14:20] Mr. Fidget:  
+All right!
+
 [03:14:21] Art Bell:  
-Cannabis Foods. Yep. You mean like marijuana brownies and stuff?
+Cannabis Foods?
+
+[03:14:23] Caller 30 (Dan Bull):  
+Yep.
+
+[03:14:24] Art Bell:  
+You mean like marijuana brownies and stuff?
 
 [03:14:27] Caller 30 (Dan Bull):  
 Well, seed.
@@ -4737,7 +4842,7 @@ Well, I'll consult with the network and let you know if it's available tomorrow.
 Okay. You want to take my number?
 
 [03:22:37] Art Bell:  
-Well, no, no, don't give me your number over the air. Don't do that. Just listen on the air tomorrow. Okay.
+Is that- Well, no, no, don't give me your number over the air. Don't do that. Just listen on the air tomorrow. Okay.
 
 [03:22:43] Mr. Fidget:  
 Art Bell.

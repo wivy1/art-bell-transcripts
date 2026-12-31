@@ -185,7 +185,25 @@ Not yet, Al. Not yet. It's scary to me. It's really scary.
 It can be.
 
 [00:30:43] Art Bell:  
-And there's a threshold, and I just can't get past that threshold. It's like I'm a control freak and I feel myself losing control completely, and I just can't let go. And I remember asking you a question last time that you really couldn't exactly answer, and I don't blame you. And it is in America, a lot of people die in their sleep, right? A lot of people do. Now, how do you know that a good healthy percentage of those people who die in their sleep weren't soul traveling?
+And there's a threshold, and I just can't get past that threshold. It's like I'm a control freak and I feel myself losing control completely, and I just can't let go. And I remember asking you a question last time that you really couldn't exactly answer, and I don't blame you.
+
+[00:31:04] Albert Taylor:  
+Mm-hmm.
+
+[00:31:04] Art Bell:  
+And it is, in America, a lot of people die in their sleep.
+
+[00:31:09] Albert Taylor:  
+Mm-hmm.
+
+[00:31:09] Art Bell:  
+Right? A lot of people do.
+
+[00:31:10] Albert Taylor:  
+Mm-hmm.
+
+[00:31:11] Art Bell:  
+Now, how do you know that a good healthy percentage of those people who die in their sleep weren't soul traveling?
 
 [00:31:19] Albert Taylor:  
 Well, I can only go by my experience, and what I found out is that first of all, that when I leave my body, I'm not alone, and to tell you the truth, none of us are really alone. We just can't perceive what's really going on around us. We are here for a specific duration. Each one of us, each one of us has a different clock, different time to do in this particular physical plane.
@@ -789,7 +807,25 @@ It feels very discomforting.
 Yes,
 
 [01:12:10] Albert Taylor:  
-You feel like you can't breathe. You feel like some like something's weighing on your chest, or like you're gonna die. That's right. Yeah, and I you know I think and I don't know this for sure, but I think maybe God designed it so that not everyone does step through that stargate, so to speak, in stargate time. I'm really thinking about that. But maybe it's designed that you get to that point where you feel all these emotions and you go back because maybe not all of us, I don't know for sure, are ready for that type of experience. So that kind of keeps you from having something that may blow you your mind or blow you away. I don't know. All I know is that it took me a long time to overcome that, but sometimes, and see, it just depends on how fast that disconnection process happens. If it happens real slow, that's agonizing. If it takes a long time and you're in the paralysis for a long time, and that is terrible. But sometimes it happens so fast. Next thing I know, matter of fact, I wasn't even aware that I was disconnected. I just started rising above the body. So it all depends. Now the thing that you do regarding your sleep pattern is ideal for having an out-of-body experience. That's the perfect thing. Four hours' sleep, wake up, do something. If you don't eat when you wake up the first time, that's even better because that saves that energy that your body is going to use for processing food for leaving the body. So try that next time. Don't eat, drink water or whatever, but don't eat. The thing that I say, if you do that all the time, Art, you're very fortunate because people, most people, have to sleep eight hours and get up and go to work and they can't do what you do. But if you really want to do this, take advantage of the situation and just keep doing it over and over again, where you become complacent and you become more relaxed with it when you realize nothing has happened to you negative. That is negative, and the more comfortable you feel about it, the easier it's going to be for you to actually transition beyond the physical body.
+You feel like you can't breathe.
+
+[01:12:12] Art Bell:  
+Yes.
+
+[01:12:12] Albert Taylor:  
+You feel like something's weighing on your chest,
+
+[01:12:15] Art Bell:  
+That's-
+
+[01:12:15] Albert Taylor:  
+Or like you're gonna die.
+
+[01:12:16] Art Bell:  
+That's right.
+
+[01:12:17] Albert Taylor:  
+Yeah, and I, you know, I think, and I don't know this for sure, but I think maybe God designed it so that not everyone does step through that stargate, so to speak, in stargate time. I'm really thinking about that. But maybe it's designed that you get to that point where you feel all these emotions and you go back because maybe not all of us, I don't know for sure, are ready for that type of experience. So that kind of keeps you from having something that may blow you your mind or blow you away. I don't know. All I know is that it took me a long time to overcome that, but sometimes, and see, it just depends on how fast that disconnection process happens. If it happens real slow, that's agonizing. If it takes a long time and you're in the paralysis for a long time, and that is terrible. But sometimes it happens so fast. Next thing I know, matter of fact, I wasn't even aware that I was disconnected. I just started rising above the body. So it all depends. Now the thing that you do regarding your sleep pattern is ideal for having an out-of-body experience. That's the perfect thing. Four hours' sleep, wake up, do something. If you don't eat when you wake up the first time, that's even better because that saves that energy that your body is going to use for processing food for leaving the body. So try that next time. Don't eat, drink water or whatever, but don't eat. The thing that I say, if you do that all the time, Art, you're very fortunate because people, most people, have to sleep eight hours and get up and go to work and they can't do what you do. But if you really want to do this, take advantage of the situation and just keep doing it over and over again, where you become complacent and you become more relaxed with it when you realize nothing has happened to you negative. That is negative, and the more comfortable you feel about it, the easier it's going to be for you to actually transition beyond the physical body.
 
 [01:14:19] Art Bell:  
 Is it, for example, I have flying dreams and I love them. Is it possible, in soul travel, to essentially fly?
@@ -1062,7 +1098,13 @@ All right.
 Some things are going to happen.
 
 [01:36:32] Art Bell:  
-All right. We're at the bottom of the hour, and when we come back, I want to know what that thing was. Okay. All right, Albert Taylor is my guest. Can you imagine that, going into the future and seeing something in your future life that you didn't like? Could you change it? Did he change it? We'll find out when we get back.
+All right. We're at the bottom of the hour, and when we come back, I want to know what that thing was.
+
+[01:36:38] Albert Taylor:  
+Okay.
+
+[01:36:39] Art Bell:  
+All right, Albert Taylor is my guest. Can you imagine that, going into the future and seeing something in your future life that you didn't like? Could you change it? Did he change it? We'll find out when we get back.
 
 [01:36:53] Art Bell:  
 All right. Now you warn people about time travel, and so I want to follow up on that before we leave it. What is the danger?
@@ -1176,9 +1218,15 @@ I could find your boxes if I had an emotional attachment to your boxes,
 Only I can have an emotional attachment to a radio.
 
 [01:42:35] Albert Taylor:  
-That's about this. All right. If you're sending me something, I'd have a better chance.
+That's it.
 
-[01:42:37] Art Bell:  
+[01:42:36] Art Bell:  
+All right.
+
+[01:42:36] Albert Taylor:  
+If you're sending me something, I'd have a better chance.
+
+[01:42:38] Art Bell:  
 I understand. All right. Here's somebody else. This topic hits home. I thought I was the only one. When I leave my body, I feel alone sometimes. I'm out of control, and I just bounce off the walls. Once I leave the body, I'm okay. Then I'm not scared anymore, but still very alone. Have you ever heard that before?
 
 [01:43:03] Albert Taylor:  
@@ -1658,10 +1706,16 @@ Hi.
 Where pray tell are you?
 
 [02:10:01] Caller 3:  
-Right here in New York.
+Rochester, New York.
 
 [02:10:03] Art Bell:  
-Okay, you're going to have to yell at us a little bit. I can barely hear her.
+Okay, you're going to have to yell at us a little bit.
+
+[02:10:03] Albert Taylor:  
+I can barely hear her.
+
+[02:10:04] Art Bell:  
+I can barely hear her too.
 
 [02:10:05] Caller 3:  
 Okay, can you hear me?
@@ -1730,7 +1784,19 @@ Good morning. Want to hear something really, really eerie? Now listen to this. A
 Well, you know, I think that well, they say we are one or we're all of the same stuff. I think what Dannion's experiences, and you know that, has changed him profoundly. My experiences that I've had have changed me profoundly, and what they've done is awakened me to a greater part of who I am and who we are, and the same with Dannion. So, the fact that I'm echoing him and he's echoing me is kind of a confirmation to me, telling me that we're both on the right track.
 
 [02:16:43] Art Bell:  
-I've been getting a lot of faxes today, and as you well know, of course, Princess Di met a very untimely death. Right. Her burial probably underway about now. Right. And let's not forget Mother Teresa. And Mother Teresa. And I've been getting a lot of messages all day referring to these two passings, and suggesting that the good people are leaving now. And I'm beginning to feel left out. In other words, suggesting that something major is about to occur, and the better souls are on their way now ahead of whatever tribulation lies ahead.
+I've been getting a lot of faxes today, and as you well know, of course, Princess Di met a very untimely death.
+
+[02:16:51] Albert Taylor:  
+Right.
+
+[02:16:52] Art Bell:  
+Her burial probably underway about now.
+
+[02:16:55] Albert Taylor:  
+Right. And let's not forget Mother Teresa.
+
+[02:16:57] Art Bell:  
+And Mother Teresa. And I've been getting a lot of messages all day referring to these two passings, and suggesting that the good people are leaving now. And I'm beginning to feel left out. In other words, suggesting that something major is about to occur, and the better souls are on their way now ahead of whatever tribulation lies ahead.
 
 [02:17:20] Albert Taylor:  
 Yeah. I don't know. My mother is in her seventies. I like to think she's a good soul. She's just hanging out to help people.
@@ -2228,10 +2294,22 @@ No. Uh-uh. Not at all.
 Maybe next time. And this is just an experiment that I would want you to do. If I were studying the case, I would want you to ask it, "What do you want? Who are you?" Some kind of queries. You never know. It may not answer, but you never know. It may have something to input.
 
 [02:51:53] Caller 10:  
-Well, it used to scare the hell out of my wife because one night we were sleeping and she woke me up screaming and she said there was somebody on the ceiling. I thought you got to be crazy. It's four in the morning. There's nobody on the ceiling. But she said and she described exactly what I had seen. And then the same night or the night a night later, I don't remember, she had seen the same thing. Only he was sitting on the floor looking at it. This is I don't understand what to make of it and it scares me.
+Well, it used to scare the hell out of my wife because one night we were sleeping and she woke me up screaming and she said there was somebody on the ceiling. I thought you got to be crazy. It's four in the morning. There's nobody on the ceiling. But she said and she described exactly what I had seen. And then the same night or the night a night later, I don't remember.
+
+[02:52:12] Art Bell:  
+Hmm.
+
+[02:52:13] Caller 10:  
+She had seen the same thing. Only he was sitting on the floor looking at us.
+
+[02:52:16] Albert Taylor:  
+Hmm.
+
+[02:52:17] Caller 10:  
+And this is- I don't understand what to make of it and it scares me.
 
 [02:52:20] Art Bell:  
-Are you know? I'll give you some advice. Go see an exorcist. I'm serious.
+I- You know, I'll give you some advice. Go see an exorcist. I'm serious.
 
 [02:52:27] Caller 10:  
 I've never thought about that.
@@ -2405,7 +2483,13 @@ And I thought it was really odd that you know they said, well, you know, we're d
 And we go again.
 
 [02:58:31] Caller 13 (Dan):  
-Yeah, it was very odd, and it would always appear as a silhouette or a shadow, and very ominous, very ominous. And chase me in large buildings with what appeared to be buildings, I guess, with no doors. You know, experiences like that. And then I started to realize I had, I guess, what you would call a guide, an elder Indian, Native American, came to me and basically taught me that I could be anything in my dreams that I wanted, anything I could imagine. Well, one time, this black figure is chasing me in this dream, or what I perceived to be as a dream, and it was very real. I mean, much more real feeling than any dream I've ever had. Very vivid. Yes, very, very vivid. I mean, smells, the, I mean, adrenaline was unbelievable, and the utter fear, and basically, this figure was chasing me, and it entwined me. I mean, it was shapeless at times, and totally entwined me, and I was struggling to get free, and then I realized I remembered what this older Native American had told me, and I transformed myself into a wolf, and actually overcame this dark being, and ever since I overcame this being, I have not been able to reach that point of dream awareness, and I guess overall, my question is, how could I start to, I guess, get back into that state of mind or that state of spiritual or dream awareness?
+Yeah, it was very odd, and it would always appear as a silhouette or a shadow, and very ominous, very ominous. And chase me in large buildings with what appeared to be buildings, I guess, with no doors. You know, experiences like that. And then I started to realize I had, I guess, what you would call a guide, an elder Indian, Native American, came to me and basically taught me that I could be anything in my dreams that I wanted, anything I could imagine. Well, one time, this black figure is chasing me in this dream, or what I perceived to be as a dream, and it was very real. I mean, much more real feeling than any dream I've ever had.
+
+[02:59:16] Albert Taylor:  
+Right. Very vivid.
+
+[02:59:17] Caller 13 (Dan):  
+Yes, very, very vivid. I mean, smells, the, I mean, adrenaline was unbelievable, and the utter fear, and basically, this figure was chasing me, and it entwined me. I mean, it was shapeless at times, and totally entwined me, and I was struggling to get free, and then I realized I remembered what this older Native American had told me, and I transformed myself into a wolf, and actually overcame this dark being, and ever since I overcame this being, I have not been able to reach that point of dream awareness, and I guess overall, my question is, how could I start to, I guess, get back into that state of mind or that state of spiritual or dream awareness?
 
 [03:00:11] Albert Taylor:  
 Have you read very many books on the subject?
@@ -2453,10 +2537,19 @@ Plus a dollar.
 East of the Rockies, you're on the air. We don't have a lot of time with Albert Taylor. Hi.
 
 [03:02:08] Caller 14:  
-Hello, Art, and hello, Albert. Hello. I am calling from Akron, Ohio.
+Hello, Art, and hello, Albert.
+
+[03:02:09] Albert Taylor:  
+Hello.
+
+[03:02:10] Caller 14:  
+I am calling from Akron, Ohio.
 
 [03:02:11] Art Bell:  
 Yes, sir.
+
+[03:02:11] Albert Taylor:  
+Welcome.
 
 [03:02:12] Caller 14:  
 And I just was listening to your callers about the black figure.

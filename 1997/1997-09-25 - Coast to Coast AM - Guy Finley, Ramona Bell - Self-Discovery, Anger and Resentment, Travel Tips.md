@@ -269,7 +269,19 @@ And I went on vacation, and when I went on vacation, I talked to one of my neigh
 Right.
 
 [00:26:17] Art Bell:  
-In other words, you don't. She does. She's not streetwise. We don't let her roam in the street. And if she gets in the street, she's going to get hit by a car or something. You know, I don't want that to happen. Oh, I promise. I absolutely promise you, this dog will not see outdoors. Right. Except on a leash.
+In other words, you don't. She does. She's not streetwise. We don't let her roam in the street. And if she gets in the street, she's going to get hit by a car or something.
+
+[00:26:26] Guy Finley:  
+Yeah.
+
+[00:26:26] Art Bell:  
+And, you know, I don't want that to happen. Oh, I promise. I absolutely promise you, this dog will not see outdoors.
+
+[00:26:33] Guy Finley:  
+Right.
+
+[00:26:34] Art Bell:  
+Except on a leash.
 
 [00:26:35] Guy Finley:  
 Right.
@@ -382,7 +394,13 @@ All right, let's look at it at a slightly different angle, and I want you to, Ar
 I'm trying to do that, and I can promise you, you're not going to change my thinking.
 
 [00:35:59] Guy Finley:  
-Well, let's add a little more light to this. Let's look at it from a slightly different angle.
+Well, let's add a little more light to this. Let's-
+
+[00:36:01] Art Bell:  
+Sure.
+
+[00:36:01] Guy Finley:  
+Look at it from a slightly different angle.
 
 [00:36:03] Art Bell:  
 Sure.
@@ -391,7 +409,13 @@ Sure.
 You and I will agree that we have all seen. In fact, you just said that you know people who are angry all the time, right?
 
 [00:36:11] Art Bell:  
-Yes, irrational anger. In other words, anger that wells up from seemingly no place without a causative agent.
+Yes, irrational anger.
+
+[00:36:12] Guy Finley:  
+Irrational-
+
+[00:36:12] Art Bell:  
+In other words, anger that wells up from seemingly no place without a causative agent.
 
 [00:36:19] Guy Finley:  
 And when that anger is upon those individuals, you can clearly see that they are not calling the shots. Do you agree with me?
@@ -953,8 +977,11 @@ Hello.
 [01:17:12] Caller 1 (John):  
 Guy. How you doing?
 
-[01:17:13] Art Bell:  
-Hello. Where are you, sir?
+[01:17:13] Guy Finley:  
+Hello.
+
+[01:17:14] Art Bell:  
+Where are you, sir?
 
 [01:17:15] Caller 1 (John):  
 This is John. I'm calling from San Diego. First-time caller.
@@ -1212,13 +1239,13 @@ I'm suggesting that much of our life is spent with the view that we need to over
 Yes.
 
 [01:27:45] Guy Finley:  
-And that the real situation is that we are listening to a kind of weakness within ourselves that is describing our life to us that way, and that it's not a question of becoming more powerful than this world. It's a question of seeing through these states.
+And that the real situation is that we are listening to a kind of weakness within ourselves that is describing our life to us that way, and that it's not a question of becoming more powerful than this world. It's a question of seeing through these states-
 
 [01:28:01] Caller 2:  
-Well,
+Well, I try that.
 
 [01:28:01] Guy Finley:  
-I try finding us.
+that are defining us.
 
 [01:28:03] Caller 2:  
 I will rationalize, you know. Well, I'm being better. This guy's being an idiot. He's maybe jealous of me. So things like that, whatever. But I still come home pissed.
@@ -1934,7 +1961,13 @@ No, and me too. That's why I'm, you know, I'm so glad you're asking these questi
 Well, I believe that God helps those who help themselves, and I don't wait for the cosmic level to take care of things. I take it into my own hands, and I can almost see Guy sitting there shaking his head. But that's the way it is. Thank you very much for the call. There are a lot of people who just lay down, and I mean lay down, and they say, "Well, karma will eventually take care of him," and maybe it will. For me, Type A, I can't wait for karma. Wildcard line, you're on the air. Good morning.
 
 [02:03:35] Caller 7 (Jake):  
-Good morning, Art. Hello there. So happy to hear to get to you on this program.
+Oh. Good morning, Art.
+
+[02:03:37] Art Bell:  
+Hello there.
+
+[02:03:38] Caller 7 (Jake):  
+So happy to hear- to get to you on this program.
 
 [02:03:41] Art Bell:  
 Well, I'm glad you're here.
@@ -2634,31 +2667,40 @@ On paper.
 Yes, sir.
 
 [02:53:41] Art Bell:  
-And not so well at vocally expressing them.
-
-[02:53:44] Art Bell:  
-Yes, that's true.
+And not so well at vocally expressing them. Yes, that's true.
 
 [02:53:46] Caller 16:  
-So if we could just see what he said on paper, if we had a transcript of tonight's show, it would just all be swell. But well, perhaps we could take some exception as you pointed out about the money changers. However, generally, I just don't think you would have had such negative reactions. My take on it.
+So if we could just see what he said on paper, if we had a transcript of tonight's show, it would just all be swell. But well, perhaps we could take some exception as you pointed out about the money changers. However, generally, I just don't think you would have had such negative reactions.
+
+[02:54:00] Art Bell:  
+Mm-hmm.
+
+[02:54:01] Caller 16:  
+That's my take on it.
 
 [02:54:02] Art Bell:  
 All right, well I appreciate your call.
 
 [02:54:03] Caller 16:  
-Well, thank you, Mister.
+Well, thank you, Mr. Bell. Keep up-
 
 [02:54:04] Art Bell:  
 Thank you. It is merely a forum in which people are allowed to say what they wish to say. Wildcard line, you're on the air. Hello.
 
 [02:54:11] Caller 17 (Stan):  
-Hi, this is Stan. I'm calling from Mount Vernon, Washington, just about 60 miles north of Seattle. Okay. Really, a whole series of incidents have happened since January to me, to include meeting and talking with Nick Bunick, who he had on the line at one time as a guest.
+Hi, this is Stan. I'm calling from Mount Vernon, Washington, just about 60 miles north of Seattle.
+
+[02:54:16] Art Bell:  
+Okay.
+
+[02:54:18] Caller 17 (Stan):  
+Really, a whole series of incidents have happened since January to me, to include meeting and talking with Nick Bunick, who he had on the line at one time.
 
 [02:54:30] Art Bell:  
-Yes. As a guest,
+As a guest, yes.
 
 [02:54:31] Caller 17 (Stan):  
-And I went to his first seminar after surgery for cancer of the thyroid gland and the tonsil.
+Yeah, as a guest. And I went to his first seminar after surgery for cancer of the thyroid gland and the tonsil.
 
 [02:54:40] Art Bell:  
 Yes.

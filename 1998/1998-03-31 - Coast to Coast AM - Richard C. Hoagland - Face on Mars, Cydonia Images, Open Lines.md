@@ -629,7 +629,13 @@ I haven't a clue what he means by that. Okay. All right. Let's not get digressed
 Okay.
 
 [01:04:20] Richard C. Hoagland:  
-What I want to do is two things now. Now that we got about 20 minutes, I want to read you a story from the Chronicle by David Perlman, who's a longtime colleague. He and I covered a lot of NASA together back when I was doing that, you know, as part of the Cronkite team. And Larkeridge is part of a freelance group.
+What I want to do is two things now. Now that we got about 20 minutes, I want to read you a story from the Chronicle by David Perlman, who's a longtime colleague. He and I covered a lot of NASA together back when I was doing that, you know, as part of the Cronkite team and, you know,
+
+[01:04:36] Art Bell:  
+Sure.
+
+[01:04:36] Richard C. Hoagland:  
+Afterwards as part of a freelance group.
 
 [01:04:37] Art Bell:  
 Right.
@@ -1445,7 +1451,7 @@ I mean, politically, we've had a bit of a falling out. I support Stan's ethics. 
 I see.
 
 [02:19:46] Richard C. Hoagland:  
-I have put myself on the line for 15 years in pursuit of truth. Remember, if we convene a grand jury, I'm not going to be running it. It will be operated under the laws of the state of New Mexico. There will be, you know, district attorney. There will be the governor involved. There will be judges. There'll be court. There will be citizens who are you know asked to serve as grand jurors. All I will be able to do, along with any other supplicant to the court, will be to provide evidence. Will be a truly democratic and legal based process under the laws of the United States, and if we have to go to that measure, thank God we. I live in a state where Enterprise can actually use that as a court of last resort, and what I'm hoping is that everyone listening to us tonight will call friends and relatives in New Mexico and alert them to this possibility and say, finally, there's something we can do. We don't have to take their word.
+I have put myself on the line for 15 years in pursuit of truth. Remember, if we convene a grand jury, I'm not going to be running it. It will be operated under the laws of the state of New Mexico. There will be, you know, district attorney. There will be the governor involved. There will be judges. There'll be court. There will be citizens who are you know asked to serve as grand jurors. All I will be able to do, along with any other supplicant to the court, will be to provide evidence. But this will be a truly democratic and legal based process under the laws of the United States, and if we have to go to that measure, thank God we. I live in a state where Enterprise can actually use that as a court of last resort, and what I'm hoping is that everyone listening to us tonight will call friends and relatives in New Mexico and alert them to this possibility and say, finally, there's something we can do. We don't have to take their word.
 
 [02:20:42] Art Bell:  
 Well, you of course are being heard widely in New Mexico right now, as you well know.
@@ -1562,19 +1568,19 @@ One of the offshoots of that, one of the critical offshoots, is that if this pla
 What?
 
 [02:28:19] Richard C. Hoagland:  
-Demand by law that seatbelts be retained for the duration of the flight.
+Demand by law that seatbelts be retained for the duration of the flight. The reason is-
 
 [02:28:25] Art Bell:  
 Well, that's because so many people have bopped their heads during turbulence.
 
 [02:28:28] Richard C. Hoagland:  
-But why are they bopping their heads with turbulence?
+Ah, but why are they bopping their heads with turbulence?
 
 [02:28:31] Art Bell:  
 Well, because there's a lot of turbulence.
 
-[02:28:33] Richard C. Hoagland:  
-The physics of atmospheric interactions is changing. All of the things that you've documented on your show over the last several years: earthquakes, weird migrations, funny weather, all of this is predicted in the hyperdimensional model. And we need to do a show one night devoted solely to the details and specifics of this physics and how those predictions are coming true, including the slowdown of the Earth.
+[02:28:31] Richard C. Hoagland:  
+'Cause the physics- the physics of atmospheric interactions is changing. All of the things that you've documented on your show over the last several years: earthquakes, weird migrations, funny weather, all of this is predicted in the hyperdimensional model. And we need to do a show one night devoted solely to the details and specifics of this physics and how those predictions are coming true, including the slowdown of the Earth.
 
 [02:28:59] Art Bell:  
 I would love to do that.
@@ -1715,10 +1721,16 @@ Richard, would Mike Malin have to be one of those people?
 Mike Malin wasn't born practically when we went to the moon.
 
 [02:36:31] Art Bell:  
-Yeah, but that isn't what I asked. Regarding what's happening now with Mike Malin, would Malin have to be one of the people you're describing?
+Yeah, but that isn't what I asked. Regarding what's happening now, with Mike Malin-
+
+[02:36:36] Richard C. Hoagland:  
+Oh, he is a central player.
+
+[02:36:37] Art Bell:  
+Would Mike- would Malin have to be one of the people you're describing?
 
 [02:36:40] Richard C. Hoagland:  
-Malin would have to be if there is skulduggery afoot. Mike Malin to be centrally involved, which behooves him to be very, very good and very, very honest in the next few weeks.
+Malin would have to be if there is skulduggery afoot. Mike Malin has to be centrally involved, which behooves him to be very, very good and very, very honest in the next few weeks.
 
 [02:36:53] Art Bell:  
 All right, Wildcard line, you're on the air with Richard C. Hoagland. Hello.
@@ -2135,16 +2147,22 @@ I know, but it didn't say His handiwork includes putting others elsewhere.
 No, it says the heavens.
 
 [03:01:55] Art Bell:  
-Yeah,
+Yeah, just-
 
-[03:01:55] Richard C. Hoagland:  
-That encompasses anything.
+[03:01:56] Richard C. Hoagland:  
+That encompasses anything in the heavens.
 
 [03:01:57] Art Bell:  
 Their mere existence, surely Christians would say, yes, of course, that's all God.
 
 [03:02:01] Richard C. Hoagland:  
-But all we have to do is find out whether they're out there. Remember, if they're out there, the heavens declareth His handiwork.
+But all we have to do is find out whether they're out there.
+
+[03:02:04] Art Bell:  
+Hmm.
+
+[03:02:05] Richard C. Hoagland:  
+Remember, if they're out there, the heavens declareth His handiwork.
 
 [03:02:08] Art Bell:  
 No pun intended, but that's the devil in the details. See? See that one? You got faster on that one.

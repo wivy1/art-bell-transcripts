@@ -2230,31 +2230,58 @@ All right. Good. That's Richard C. Hoagland, and those are the Malin reversals. 
 Well, all right. Let us get right into it, David. We have reversals of the last appearance, Major Ed Dames, on my program. Let's rock.
 
 [01:51:11] David John Oates:  
-Okay, let us go right into this. I want to start off a little bit out of context first, but it's I think it's probably a reversal to set the theme for the entire trend. All right. He's talking about the about crops deteriorating, pathogens killing off plant life. Okay. Right.
+Okay, let us go right into this. I want to start off a little bit out of context first, but it's I think it's probably a reversal to set the theme for the entire trend. All right. He's talking about the about crops deteriorating, pathogens killing off plant life. Okay?
+
+[01:51:30] Art Bell:  
+Right.
 
 [01:51:31] Art Bell (recording):  
 Something that would eventually spread and kill all green growing things.
 
 [01:51:37] Ed Dames (recording):  
-We don't know if it's all green growing things. We know it doesn't affect algae. That's why. Well, that's right. That's right. It doesn't affect algae though. That plant life.
+We don't know if it's all green growing things. We know it doesn't affect algae. That's why I-
+
+[01:51:42] Art Bell (recording):  
+Well, that's right. That's right.
+
+[01:51:43] Ed Dames (recording):  
+It doesn't affect algae though. That plant life.
 
 [01:51:46] David John Oates:  
-Now backwards, he says very simply, decide to warn you. Decide to warn you. Decide to warn you.
+Now backwards, he says very simply, decide to warn you.
+
+[01:51:51] Ed Dames (reversed recording):  
+Decide to warn you. Decide to warn you.
+
+[01:51:53] David John Oates:  
+Okay?
+
+[01:51:54] Ed Dames (reversed recording):  
+Decide to warn you.
 
 [01:51:55] Art Bell:  
-Yes, very clear and very relevant.
+Decide to warn you. Yes, very clear and very relevant.
 
 [01:51:58] David John Oates:  
 Very common theme throughout his entire session. He must have used the word warn at least, probably at least two dozen times. And I eventually stopped doc documenting it. It was probably the most common word of all. He there are certain things that he believes in very, very, very strongly, and the disease, the plant pathogens, are certainly way up there. But there are also some reversals that cause me some questions. So let's move on to one of this one now. And this is now we're going to start running it in order. Okay.
 
 [01:52:32] Ed Dames (recording):  
-Sure. Actually, PSI TECH is working on it now. But we did not have that capability in 1991. If we did, we would have used it. Obviously, that would be a nifty tool. But we didn't have
+Sure. Actually, PSI TECH is working on it now. But we did not have that capability in 1991. If we did, we would have used it. Obviously, that would be a nifty tool. But we didn't have that.
 
 [01:52:44] David John Oates:  
-That. He's actually talking about psychokinesis, the ability to not only remote view but to also affect as well. And he's saying, "Forward, you know, we didn't have that ability back then, but we're working on it now." In reverse, we have an extremely clear reversal that says, "Defend that naval weapon." You cannot leave the weapon.
+He's actually talking about psychokinesis, the ability to not only remote view but to also affect as well. And he's saying, "Forward, you know, we didn't have that ability back then, but we're working on it now." In reverse, we have an extremely clear reversal that says, "Defend that naval weapon."
 
-[01:53:04] Ed Dames:  
-You cannot leave the weapon. You cannot leave the weapon. Okay.
+[01:53:03] Ed Dames (reversed recording):  
+You cannot leave the weapon. You cannot leave the weapon.
+
+[01:53:07] David John Oates:  
+And again.
+
+[01:53:07] Ed Dames (reversed recording):  
+You cannot leave the weapon.
+
+[01:53:09] David John Oates:  
+Okay?
 
 [01:53:10] Art Bell:  
 Defend that naval weapon.
@@ -2332,10 +2359,13 @@ Followed by, "I've seen the market."
 I've seen Manaki, I've seen Manaki,
 
 [01:55:41] David John Oates:  
-And again,
+And again.
+
+[01:55:42] Ed Dames (reversed recording):  
+I've seen Manaki.
 
 [01:55:43] Art Bell:  
-I've seen Manaki. I've seen the market.
+I've seen the market.
 
 [01:55:44] David John Oates:  
 Yeah, I presume referring to the stock markets. You know what I did, Art? I went out and got some gold this week after doing a day's reverse. I go, all right, that's it.
@@ -2368,10 +2398,22 @@ And I'll play it, and you decide for yourself. Okay.
 Well, I mentioned about the winds about a year ago that that the jet streams are becoming erratic, starting to slip and slide and drop down, and the winds would that the winds would be very high.
 
 [01:57:28] David John Oates:  
-And that was he says evil snow with black wood, and I actually saw a scene of devastation, contaminated snow, a charred remains. Okay. Evil snow wood. That's wood. Evil snow wood. That's wood. And again. Evil snow wood. That's
+And that was he says evil snow with black wood, and I actually saw a scene of devastation, contaminated snow, a charred remains. Okay?
 
-[01:57:45] Art Bell:  
-No problem.
+[01:57:39] Ed Dames (reversed recording):  
+Evil snow wood. That's wood. Evil snow wood. That's wood.
+
+[01:57:42] David John Oates:  
+And again.
+
+[01:57:43] Art Bell:  
+I got-
+
+[01:57:43] Ed Dames (reversed recording):  
+Evil snow wood. That's wood.
+
+[01:57:44] Art Bell:  
+Got it. No problem.
 
 [01:57:46] David John Oates:  
 Okay, and I just saw that as not metaphorical. Finally, I almost that was one of the ones I almost knocked out. And I need to say too that he had probably of all your guests I've done on your program, Ed Dames had the highest proportion of metaphor. I would say probably 60, 70% of his reversals were metaphoric in nature, referring to how I what I believe is the metaphoric structures and the unconscious abilities he has tapped into to do his remote viewing. So, and once again, I don't know Ed Dames. I one of my students trained under him by a name by the chap named Jack Johnson. I know he's listening to this program tonight, and I did ring Jack a couple of times while I was doing these to try to get some insight.
@@ -2383,7 +2425,19 @@ Insight, right?
 Into what was going on. In light, here's another interesting one. In light, well, no, we won't do that. I was going to do a metaphor.
 
 [01:58:39] Art Bell:  
-We'll skip it. Listen, David. Again, I think the reason I'm saying this to you is because I struggle with the metaphors. Right. And I think the majority of the public, particularly those relatively new to reverse speech, also struggle with metaphors. So, in getting the message of reverse speech out, it doesn't serve well.
+We'll skip it. Listen, David. Again, I think the reason I'm saying this to you is because
+
+[01:58:45] David John Oates:  
+Yes.
+
+[01:58:45] Art Bell:  
+I struggle with the metaphors.
+
+[01:58:47] David John Oates:  
+Right.
+
+[01:58:48] Art Bell:  
+And I think the majority of the public, particularly those relatively new to reverse speech, also struggle with metaphors. So, in getting the message of reverse speech out, it doesn't serve well.
 
 [01:58:58] David John Oates:  
 Well, I think I've tried to follow that with your program. I've stick primarily to the first level reversals. I must admit, I've wanted to get into it sometimes. I got a little bit frustrated, but I understand. You know, it took me years to grasp the metaphors, and I left them alone for. I started doing this in '84. And I started finding metaphors pretty well from the first time I started, but I didn't even begin to mess with them till '88, '89.
@@ -2410,7 +2464,10 @@ What he's talking about? UFOs. National Defense did not want us to did not want 
 You doubt it. You doubt it.
 
 [02:00:23] David John Oates:  
-Okay. You doubt it.
+Okay?
+
+[02:00:23] Ed Dames (reversed recording):  
+You doubt it.
 
 [02:00:24] Art Bell:  
 Very clearly, they make you doubt it.
@@ -2436,14 +2493,20 @@ Right.
 [02:01:16] David John Oates:  
 Backwards, he says two reversals. Receive the big fund, making it up, followed by deny source. A very strange reversal.
 
-[02:01:29] Ed Dames (recording):  
-Okay, big fund making it up. Did my choices? Rosie is the big fund making it up. Did my choices? Okay.
+[02:01:29] Ed Dames (reversed recording):  
+Rosie is the big fund making it up. Did my choices? Rosie is the big fund making it up. Did my choices?
+
+[02:01:36] David John Oates:  
+Okay?
 
 [02:01:37] Art Bell:  
-I hear received the big fund, making it up.
+I hear received the big fund.
 
-[02:01:40] David John Oates:  
-Let's do it again. Rosie is the big fund making it up.
+[02:01:39] David John Oates:  
+Making it up. Let's do it again.
+
+[02:01:41] Ed Dames (reversed recording):  
+Rosie is the big fund making it up.
 
 [02:01:43] Art Bell:  
 Okay, I hear it.
@@ -3147,7 +3210,13 @@ Well, I do notice that the press conference he gave was not near a rock quarry.
 Yeah, sure, but I wonder if he's going to pay all the members that left California to go there.
 
 [02:38:39] Art Bell:  
-Probably not. I mean, they probably did it voluntarily. I well, he didn't tell them that's where it's going to happen and all that. They guess they want to go, huh? Well, if somebody said, "Come to Texas with me, and we will watch God on Channel 18," and you fork over your life savings or a lot of your money, and you go to Texas to see God on Channel 18. Do you deserve what you get?
+Probably not. I mean, they probably did it voluntarily.
+
+[02:38:42] Caller 8:  
+I- well, if he didn't tell them that that's where it was going to happen and all that, I guess they wouldn't have gone, huh?
+
+[02:38:49] Art Bell:  
+Well, if somebody said, "Come to Texas with me, and we will watch God on Channel 18," and you fork over your life savings or a lot of your money, and you go to Texas to see God on Channel 18. Do you deserve what you get?
 
 [02:39:05] Caller 8:  
 Well, it was a small group or something like that from California originally, wasn't it? Would they have a branch in California?

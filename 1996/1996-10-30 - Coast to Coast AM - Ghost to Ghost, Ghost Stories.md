@@ -722,7 +722,7 @@ Hi, Art.
 Hello.
 
 [00:43:39] Caller 9 (Diane):  
-Hi, this is Diane in Hansford, the one with the frog story.
+Hi, this is Diane in Hanford, the one with the frog story.
 
 [00:43:42] Art Bell:  
 Oh yes, Diane. Welcome to the show.

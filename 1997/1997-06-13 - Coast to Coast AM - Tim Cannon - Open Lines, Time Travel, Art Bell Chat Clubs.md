@@ -90,13 +90,13 @@ Yeah, well, I just wanted to mention, you know, that that if you take the top it
 Yeah,
 
 [00:18:27] Caller 1 (Scott):  
-And then pull it back out and spin it, you have to. Yeah,
+And then pull it back out and spin it, you have to-
 
 [00:18:30] Art Bell:  
-But you're-
+Yeah, but you're-
 
 [00:18:31] Caller 1 (Scott):  
-Adding a lot of weight.
+Have to add a lot of weight.
 
 [00:18:32] Art Bell:  
 Yeah, but you're forgetting something. What happens to metal when you get it very cold?
@@ -423,16 +423,16 @@ Hello there. This is Fritz calling from Phoenix.
 Well, Fritz, in open line, I can't believe it. How you doing?
 
 [00:31:22] Caller 3 (Fritz):  
-Fine, fine. Well, and the reason I'm calling is it was three months ago Phoenix experienced a matter of all sightings.
+Fine, fine. Well, and the reason I'm calling is it was three months ago Phoenix experienced the mother of all UFO sightings.
 
 [00:31:30] Art Bell:  
-Mothership.
+Mothership, actu-
 
 [00:31:31] Caller 3 (Fritz):  
-Action over a metropolitan area by a large ship.
+Over a metropolitan area by a large ship, yes.
 
 [00:31:34] Art Bell:  
-Yes. Yes, and I am curious, Fritz. You are pretty much of a skeptic in a lot of areas.
+Yes, and I am curious, Fritz. You are pretty much of a skeptic in a lot of areas.
 
 [00:31:40] Caller 3 (Fritz):  
 What do you mean, skeptic?
@@ -969,22 +969,28 @@ All right. Well, I appreciate it, and there you go, Terence, if you're listening
 Good morning. I'm calling from Little Rock.
 
 [01:07:23] Art Bell:  
-Little Rock, Arkansas. Hi,
+Little Rock, Arkansas. Have you-
 
 [01:07:24] Caller 10 (Lea):  
-My name is Lea.
+Hi, my name is Lea.
 
 [01:07:26] Art Bell:  
-Lea, have you traveled in time?
+Lea, have you-
+
+[01:07:27] Caller 10 (Lea):  
+Yes.
+
+[01:07:27] Art Bell:  
+Have you traveled in time?
 
 [01:07:29] Caller 10 (Lea):  
-No, I just wanted to quickly ask you.
+No, I just wanted to quickly ask you-
 
 [01:07:31] Art Bell:  
-No, Lea,
+No, Lea.
 
 [01:07:31] Caller 10 (Lea):  
-Going to record your book.
+If you're going to record your book.
 
 [01:07:32] Art Bell:  
 No, no, no, no, no. Won't even answer that, Leila. That is my timeline. Oh, I'll guess I'll answer it. Damn it. Yes, yes, yes, yes. Eventually, I'm going to record my book. But listen to me. Listen to me, please. Listen to me. There is going to be a delay. Anybody out there who has written a book knows that once you have finished the book, contemplating, in effect, starting all over again from the beginning, is like saying you're going to have a baby after you have just delivered one. I mean, you try that with some women. You know, when they just deliver a baby, have a new baby. Ask them if they're ready to get pregnant, have another one right now. Well, that's kind of like my answer. So the answer is yes, yes. I will eventually put my book on tape. I did my first, but time must pass before I'm prepared to do that. So it's a yes, but not yet. On my timeline, you're on the air. Hello.
@@ -999,10 +1005,16 @@ My video cam.
 Yes, my husband is a great fan of yours. He listens to you every night, and he woke me up to get on the computer.
 
 [01:08:56] Art Bell:  
-So you could actually see me,
+So you could actually see me?
 
 [01:08:58] Caller 11:  
-Right? And I was wondering, are you able to hear the radio through the computer, or is it just a picture?
+Right. And-
+
+[01:08:59] Art Bell:  
+Uh-huh.
+
+[01:09:00] Caller 11:  
+I was wondering, are you able to hear the radio through the computer, or is it just a picture?
 
 [01:09:04] Art Bell:  
 Well, actually, it's interesting. You should mention that if you are equipped for RealAudio, then the answer would be yes. In other words, you can begin the RealAudio. Wait a minute! I'm going to turn around and I'm going to wave at you. The next picture you get on your computer is going to be me waving at you. Okay.
@@ -1356,10 +1368,10 @@ Now, what can you give us some sense of the future? I mean, or is that a violati
 The most important change in the future? As you know, in 2012 there will be some major changes. Technology will stay with us, but we tend to move it into, for example, we our motors are all switched to low compression ethanol motors. One of the most important things noticed in the 2012 change is we tend to change our power lines to low voltage electricity, because currently the high voltage EMF waves we're producing on the earth is interfering with our spiritual higher frequency domains. As far as our, that's part of the reason we're losing our telepathic communication and instinctual knowledge.
 
 [01:22:33] Art Bell:  
-Wow, listen, I've got a few commercials I've got to do here, but you sound so right on somehow that I would like to hold you over, sir.
+Wow, listen, I've got a few commercials I've got to do here, but you sound so right on somehow that I would like to hold you over.
 
 [01:22:42] Caller 14 (Mike):  
-I would be honored to speak with you for a little longer. Yet.
+Sir, I would be honored to speak with you for a little longer, yes.
 
 [01:22:44] Art Bell:  
 All right, stay right where you are. Oh, this guy sounds good. I wish I understood all of that, but he sounds awfully good, doesn't he? Ah, back now to my time traveler, and again, you sound like the real McCoy.
@@ -1791,13 +1803,13 @@ I get you guys on the line, and then I-it's like there's a million questions you
 The most important thing. I personally-I mean, there are various opinions. There's everyone's in our little sector has different opinions on what you would call the paradox and all that. I am sort of a maverick and don't believe in that because there are multi timelines.
 
 [01:40:11] Art Bell:  
-In other words, there are parallel timelines where. Well,
+In other words, there are parallel timelines where-
 
 [01:40:15] Caller 18 (Mike):  
-Yeah. Well, there's a multi parallel timeline.
+Well, yeah. Well, there's a multi parallel timeline.
 
 [01:40:17] Art Bell:  
-So here on Earth.
+So here on Earth, um-
 
 [01:40:20] Caller 18 (Mike):  
 Well, well, everywhere.
@@ -2363,10 +2375,10 @@ So much that he would cancel the program if it were not so important to planetar
 Well, it's required. They're going to suggest for the mission. In other words, they need that that kind of power, a long long-term power pack.
 
 [02:09:50] Caller 24:  
-But I thought it was cargo, not power. No,
+But I thought it was cargo, not power.
 
 [02:09:53] Art Bell:  
-I think the plutonium is used for to power the craft, or as part of the power system for the craft.
+Um, no, I think the plutonium is used for- to power the craft, or as part of the power system for the craft.
 
 [02:10:01] Caller 24:  
 Oh my goodness.

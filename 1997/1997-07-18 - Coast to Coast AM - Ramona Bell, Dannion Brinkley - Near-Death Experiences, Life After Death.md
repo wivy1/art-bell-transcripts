@@ -104,16 +104,22 @@ That's right. I care about phones. All right, baby. See you tomorrow afternoon.
 All right, sweetie.
 
 [00:06:46] Art Bell:  
-I love you. I love you too, hun. Bye.
+Take care.
+
+[00:06:46] Ramona Bell:  
+I love you.
+
+[00:06:47] Art Bell:  
+I love you too, hun. Bye.
 
 [00:06:48] Ramona Bell:  
 Bye.
 
 [00:06:49] Art Bell:  
-There you go. That's going to walk down in Southern California, Dannion. Dannion Brinkley.
+There you go. That's my wife down in Southern California, Dannion. Dannion Brinkley.
 
 [00:06:52] Dannion Brinkley:  
-My pal, you're an awful lucky man.
+Art Bell, you're an awful lucky man.
 
 [00:06:55] Art Bell:  
 I am. I know. I know. In fact, we're going to talk a little bit about that. But before we get into it, Dannion, let's catch the world up on who you are. You know, because not everybody in my audience knows. We've got so many new affiliates. This thing grows like an out of control weed.
@@ -152,7 +158,13 @@ But I guess what I mean is, you weren't. It was not in a regular combat situatio
 Well, I think the element of surprise, Art, is always good in warfare, and I was fighting a type of war what we call covert wars, the secret wars, the wars that held countries together or kept them apart, fighting proxy wars. You know, product of being growing up in, being born in 1950, that a lot of guys came home from the war, World War II, who just wanted to be people.
 
 [00:09:22] Art Bell:  
-Were you a assassin? Is that a too strong a word, or is it?
+Dannion, were you an assassin?
+
+[00:09:25] Dannion Brinkley:  
+Hmm.
+
+[00:09:26] Art Bell:  
+Is that a too strong a word, or is it?
 
 [00:09:29] Dannion Brinkley:  
 I was a good soldier, no matter what the combat situation was.

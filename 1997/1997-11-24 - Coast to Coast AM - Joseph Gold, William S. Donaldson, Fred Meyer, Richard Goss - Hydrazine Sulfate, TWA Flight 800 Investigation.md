@@ -1087,7 +1087,13 @@ All right, end of that story. Second point was, are you sure the air compressor,
 Well, I guess the straight answer to that is no. I don't think anybody could say that. Some of those packs were just about intact when they found them, and I have a very strong suspicion that if the NTSB could even pin, you know, could find anything that would support that idea, that it would be made known immediately.
 
 [02:02:31] Art Bell:  
-You bet. The following from a pilot. The CIA tape shows the 747's nose breaking loose, yet the fuselage falls nose downward. As a pilot for 35 years, it seems more likely it would have been instantly tail-heavy due to a major shift in the aircraft center of gravity. It's what he says here. Another CIA, FBI lie.
+You bet. The following from a pilot. The CIA tape shows the 747's nose breaking loose, yet the fuselage falls nose downward. As a pilot for 35 years, it seems more likely it would have been instantly tail-heavy due to a major shift in the aircraft, um-
+
+[02:02:51] William S. Donaldson:  
+Center of gravity.
+
+[02:02:52] Art Bell:  
+Center of gravity. It's what he says here. Another CIA, FBI lie.
 
 [02:02:57] William S. Donaldson:  
 That's true.
@@ -1399,7 +1405,7 @@ I'm calling from Washington State.
 All right.
 
 [02:29:55] Caller 4:  
-I work for the Boeing Company in Everett. I'm a toolmaker. I work out in production sometimes. I've been inside the center fuel tanks, as he described. They're about six feet tall. I'm five-ten. I can walk through there. And, um, I know people think, well, you work for the company, you're going to say good things about the product, but I know for a fact that safety is built into those airplanes with redundancy. I mean, we've got four or five backup systems, you know, to take care of things. You know, they're a well-built airplane. And I just think that what's going on is they've just been trying to cover it up. And I think what the government needs to do is come forward and tell the people that, hey, we're not immune to worldwide terrorism, that they can hit here too. And I think that's what's happened.
+I work for the Boeing Company in Everett. I've been- I'm a toolmaker. I work out in production sometimes. I've been inside the center fuel tanks, as he described. They're about six feet tall. I'm five-ten. I can walk through there. And, um, I know people think, well, you work for the company, you're going to say good things about the product, but I know for a fact that safety is built into those airplanes with redundancy. I mean, we've got four or five backup systems, you know, to take care of things. You know, they're a well-built airplane. And I just think that what's going on is they've just been trying to cover it up. And I think what the government needs to do is come forward and tell the people that, hey, we're not immune to worldwide terrorism, that they can hit here too. And I think that's what's happened.
 
 [02:31:00] Art Bell:  
 Well, I think that to imagine, or to even suggest publicly that it might have been terrorism, or to conclude that it might have been terrorism without specifically being able to point a finger and know who did it and who to go after, would have such a negative impact on the aircraft industry, on tourism, on our own national morale, that they might be indeed inclined to continue a lie. Is that out of line, Mr. Donaldson?
@@ -1534,10 +1540,16 @@ Yes. The book had put forth an explanation of a missile with an inactive warhead
 I see way too much damage for that. In other words, I don't know. First of all, the hole is only about 6 inches in diameter.
 
 [02:45:32] Art Bell:  
-So you don't believe that kinetic energy was involved? Or at least that is to say non-explosive.
+So you don't believe that kinetic energy was involved?
+
+[02:45:36] William S. Donaldson:  
+N- well-
+
+[02:45:37] Art Bell:  
+Or at least that is to say non-explosive.
 
 [02:45:38] William S. Donaldson:  
-It's technically possible, because a missile can be traveling three times the speed of sound, and if it hits main structural parts of the aircraft, it could deliver what would ultimately be a serious or fatal blow. But I see in this debris field that this thing just totally was disintegrated right from the very beginning, and it is a wide-fanned area of everything. I mean, seats, all kinds of parts from outside the airplane and inside the airplane. In fact, the first 10 pieces of debris, there's only one piece of external debris in the first 10. In other words, you get stuff from inside the cabin. So the integrity of the cabin was immediately lost, and really, the best way to describe this when you look at it is it was like a freight train. I don't know that an inert missile... I think the airplane would fly further and would shed parts for a lot longer time if that's what hit the airplane.
+Yeah, it's technically possible, because a missile can be traveling, you know, three times the speed of sound, and if it hits main structural parts of the aircraft, it could deliver what would ultimately be a serious or fatal blow. But I see in this debris field that this thing just totally was disintegrated right from the very beginning, and it is a wide-fanned area of everything. I mean, seats, all kinds of parts from outside the airplane and inside the airplane. In fact, the first 10 pieces of debris, there's only one piece of external debris in the first 10. In other words, you get stuff from inside the cabin. So the integrity of the cabin was immediately lost, and really, the best way to describe this when you look at it is it was like a freight train. I don't know that an inert missile... I think the airplane would fly further and would shed parts for a lot longer time if that's what hit the airplane.
 
 [02:46:44] Art Bell:  
 All right. Wildcard line, you're on the air with Bill Donaldson. Hello. Where are you, please?
