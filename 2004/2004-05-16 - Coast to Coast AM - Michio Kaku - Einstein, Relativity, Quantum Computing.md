@@ -617,7 +617,7 @@ Oh well, thank you very much.
 You really do. I, how do you manage to handle it? Television is so very different than, for example, what we're doing right now. It's a totally different world.
 
 [00:54:58] Michio Kaku:  
-Well, I just try to think like I'm talking to students or talking to a young person, and then you don't want to impress them with big, big sounding words. You know, Einstein once said that unless the theory can be explained to a child, the theory is probably worthless. Pictures, physical pictures, is what motivated Einstein, and we now realize that these children's pictures are what you know motivates the universe. Pictures that children can understand, and so when I'm on TV, I simply say to myself that I'm talking to a young person.
+Well, I just try to think like I'm talking to students or talking to a young person, and then you don't want to impress them with big, big sounding words. You know, Einstein once said that unless the theory can be explained to a child, the theory is probably worthless. Pictures, physical pictures, is what motivated Einstein, and we now realize that these children's pictures are what, you know, motivates the universe, pictures that children can understand. And so when I'm on TV, I simply say to myself that I'm talking to a young person.
 
 [00:55:33] Art Bell:  
 Well, I must say it works very well, and I remember seeing you on a, gosh, what was it? I mentioned it to you. It was a kind of an odd channel that I caught you on doing an interview, and I thought, what's he doing on that channel? But boy, was it ever a good interview! And I thought, there is the next Carl Sagan, and I guess you are the next Carl Sagan.

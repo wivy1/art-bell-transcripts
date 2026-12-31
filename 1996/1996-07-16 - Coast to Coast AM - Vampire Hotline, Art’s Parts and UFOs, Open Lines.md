@@ -2218,7 +2218,7 @@ I was thinking maybe you should open a werewolf line some night.
 Maybe I should, but tonight it's vampires, not werewolves.
 
 [02:08:12] Caller 26 (Jack):  
-Yeah. And you have a couple questions for you.
+Yeah. Anyway, I have a couple questions for you.
 
 [02:08:15] Art Bell:  
 Yes.
