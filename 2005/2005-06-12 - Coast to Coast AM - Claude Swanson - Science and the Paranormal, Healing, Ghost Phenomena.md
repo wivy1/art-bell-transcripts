@@ -940,7 +940,7 @@ And it's only this sort of modern day and age, this computer age, where we're be
 Yeah.
 
 [00:56:42] Art Bell:  
-What he said at the beginning of the program was he wanted to know the truth. Well, so do I, about all of these things that we talk about, all of these things that don't quite fit into any particular box. You know, they just sort of they're mysteries, and I want to know more than anything else, which has been driving me to do shows on this kind of thing for years and years and years. More and more of it seems to be moving into the area of consciousness studies, in other words, human intent, that sort of thing. But I do want to know the truth, and this is yet another high-powered scientist who claims that the truth lies in areas that we've suspected for some time.
+What he said at the beginning of the program was he wanted to know the truth. Well, so do I, about all of these things that we talk about, all of these things that don't quite fit into any particular box. You know, they just sort of - they're mysteries, and I want to know more than anything else, which has been driving me to do shows on this kind of thing for years and years and years. More and more of it seems to be moving into the area of consciousness studies, in other words, human intent, that sort of thing. But I do want to know the truth, and this is yet another high-powered scientist who claims that the truth lies in areas that we've suspected for some time.
 
 [00:57:41] Art Bell:  
 Doctor Swanson, you began your book with a quote about the Hopi prophecy, and I wonder how you thought it was relevant.

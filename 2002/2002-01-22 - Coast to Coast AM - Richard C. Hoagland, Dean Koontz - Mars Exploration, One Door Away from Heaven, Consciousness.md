@@ -191,7 +191,7 @@ That's what THEMIS will do, at a resolution of about 50, 60 meters, something li
 Yeah.
 
 [00:30:37] Richard C. Hoagland:  
-You can tell the difference between asphalt and concrete and grass and mountains and deserts, and sandas,
+You can tell the difference between asphalt and concrete and grass and mountains and deserts, and savannas,
 
 [00:30:44] Art Bell:  
 Sure.
