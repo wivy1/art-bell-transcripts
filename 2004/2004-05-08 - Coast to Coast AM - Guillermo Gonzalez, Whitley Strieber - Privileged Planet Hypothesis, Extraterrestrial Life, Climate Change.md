@@ -2313,7 +2313,7 @@ Yes.
 If we continue along our current Moore's trends, as it were, and with quantum computing, then we, you know, there's a possibility now that we could develop an artificial silicon quantum entity that could pass the Turing test. If we could do that, then possibly the discussion as to whether we've imbued silicon with awareness and consciousness is moot.
 
 [02:43:02] Guillermo Gonzalez:  
-Well, it's a question of can you reduce consciousness and self-awareness to states, physical states, whether they be quantum states or gates in a silicon array, and that's the position taken by physicalism, the philosophical position of physicalism, is that yes, the mind is an excretion of the brain, like bile is an excretion of the liver, and I think the philosophical arguments against that are very strong. And again, I would recommend philosopher J.P. Moreland and his writings. He's written in philosophy journals on this.
+Well, it's a question of can you reduce consciousness and self-awareness to states, physical states, whether they be quantum states or gates in a silicon array? And that's the position taken by physicalism, the philosophical position of physicalism, is that yes, the mind is an excretion of the brain, like bile is an excretion of the liver, and I think the philosophical arguments against that are very strong. And again, I would recommend philosopher J.P. Moreland and his writings. He's written in philosophy journals on this.
 
 [02:43:40] Caller 9 (Paul):  
 J.P. More- Moreland?
