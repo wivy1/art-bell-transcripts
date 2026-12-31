@@ -300,7 +300,7 @@ Well, I think the market is way too high. However, what we are creating is the a
 That's true.
 
 [00:25:03] Michio Kaku:  
-Think of the automobile market. The automobile industry in the 1920s had a shakeout, and out of that shakeout came Ford and General Motors. By the 1940s, we're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
+Think of the automobile market. The automobile industry in the 1920s had a shakeout, and out of that shakeout came Ford and General Motors by the 1940s. We're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
 
 [00:25:29] Art Bell:  
 Boy, it sure yeah, but it sure is. I heard that a stock or stocks on the Nasdaq were worth more than all of our you know GM and Ford and Chrysler and all of that thrown together.
