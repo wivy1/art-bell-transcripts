@@ -2152,7 +2152,7 @@ Interesting.
 Yeah.
 
 [01:49:07] Albert Taylor:  
-Interesting. I think yeah. Well, you know, in a way, you can look at it like if you want to be afraid in the life that now because you're creating of the that you're setting up the possible learning experiences for the next life.
+Interesting. I think yeah. Well, you know, in a way, you can look at it like if you want to be afraid, be afraid in the life that now because you're creating- you're setting up the possible learning experiences for the next life.
 
 [01:49:20] Caller 7 (John):  
 Right.
