@@ -788,7 +788,19 @@ They get very serious about it.
 They're very serious about this. I always thought it would be a little boring, though, to do a regression with the Dalai Lama, because what would you get?
 
 [01:12:11] Art Bell:  
-Dalai Lama after Dalai Lama, exactly. Unless they made a mistake somewhere along the line, right? But that's fascinating. Well, if reincarnation is real, and the evidence that you talk about is pretty strong, then the next thing that I'd like to know, I guess, is how it works. And I can't think of anybody better to ask than somebody who's done this research about the nature of reincarnation itself. What do we know? Do we come back right away?
+Dalai Lama after Dalai Lama, Dalai Lama.
+
+[01:12:13] Brian L. Weiss:  
+Exactly.
+
+[01:12:13] Art Bell:  
+Unless they'd made a mistake somewhere along the line.
+
+[01:12:16] Brian L. Weiss:  
+Right.
+
+[01:12:18] Art Bell:  
+But that's fascinating. Well, if reincarnation is real, and the evidence that you talk about is pretty strong, then the next thing that I'd like to know, I guess, is how it works. And I can't think of anybody better to ask than somebody who's done this research about the nature of reincarnation itself. What do we know? Do we come back right away?
 
 [01:12:46] Brian L. Weiss:  
 Well, I'll tell you what. I'm just talking from my own research, and this is with 3,000 patients since Catherine, and more than that individually, many more in groups, but just 3,000 in my office, and we seem to go on. This is the whole idea of consciousness being non-local, being greater than the physical brain or the physical body.
@@ -1289,10 +1301,10 @@ Yes, right. But to use it for teaching purposes, I can do that, and that's so. I
 I'm kind of surprised they released that to you.
 
 [01:45:45] Brian L. Weiss:  
-I think there was some guilt because they never released it. But so
+I think there was some guilt because they never released it. But guilt -
 
 [01:45:49] Art Bell:  
-Did they? Did they give the tape back to you with that caveat that you could go ahead and use it in teaching, but no selling, no public network display?
+So did they? Did they give the tape back to you with that caveat that you could go ahead and use it in teaching, but no selling, no public network display?
 
 [01:45:59] Brian L. Weiss:  
 That's right.
@@ -1751,7 +1763,13 @@ Well, the thing that kind of scares me is I've had general anesthesia twice for 
 Sure.
 
 [02:22:57] Caller 7 (John):  
-And it was instantaneous. And you would think that during that one day, I've read one place that your you actually brain waves go flat because they put you all the way under. You know, they don't want you to. You know, and it was instantaneous. In other words, they say count one to five, and you're sitting there on four, and then you're fixing to say five, and they say, "Mr. Williams, can you move?" I said, "You know, you want to say, 'Sure, I can move.'" And
+And it was instantaneous. And you would think that during that, when they - I've read one place that your you actually brain waves go flat because they put you all the way under. You know, they don't want you to. You know, and it was instantaneous. In other words, they say count one to five,
+
+[02:23:18] Art Bell:  
+Mm-hmm.
+
+[02:23:18] Caller 7 (John):  
+and you're sitting there on four, and then you're fixing to say five, and they say, "Mr. Williams, can you move?" I said, "You know, you want to say, 'Sure, I can move.'" And
 
 [02:23:28] Art Bell:  
 But you can't.

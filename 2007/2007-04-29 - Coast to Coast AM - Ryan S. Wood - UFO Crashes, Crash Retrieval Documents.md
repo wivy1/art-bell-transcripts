@@ -50,7 +50,7 @@ In terms of this organization that had presented some projects to NBC, and they 
 Wait, wait, wait, wait! It's important that we understand. Some organization, unnamed, presented some projects, unnamed, to NBC that rejected them. I don't understand.
 
 [00:19:39] Caller 1:  
-Oh no! It was more than that. It seemed that NBC had initiated, from what this particular gentleman was saying on the tape, malpractice, fraud, attempted theft, and racism, and general.
+Oh no! It was more than that. It seemed that NBC had initiated, from what this particular gentleman was saying on the tape, malpractice, fraud, attempted theft, and racism, and General Electric -
 
 [00:19:55] Art Bell:  
 All right. Well, that listen, that's reaching a little bit. I'm sorry. I don't. You know, I'm not going to continue with that because I have no idea what this gentleman is talking about, and he's making very specific allegations of a sort that I simply can't confirm right now. So I'll see what I can do. You know, I'll take a look. A worldwide push for justice of some kind because of something unnamed. Anyway, I'll take a look and see what we can find. All right, unscreened, open lines calls. Anything you want to talk about is fair game, and we'll come back and begin to pick more of you from the lineup in a moment. Coming up next hour, Ryan Wood. Ryan will talk about things like why saucers crash. He'll talk about the Majestic Documents. He's an expert on that, whether they're real or fake. And I'm really interested in why saucers crash. He's a crash retrieval kind of guy. He will talk about several specific crashes, so that you have to look forward to coming up next. More of all of you. Well, all right, as promised. Here we go. Wildcard line. You are on the air.
@@ -292,7 +292,7 @@ Yeah, well, it's the Majestic Documents have come from seven different sources f
 Wow, you believe these to be authentic?
 
 [00:46:17] Ryan S. Wood:  
-This particular manual, I you know, I would go to 99, you know, 9%, and my dad would probably say 96.7% or something. You know, we've studied it every which way to Sunday from every word to every nuance to type to other documents inside the archives. And every place we look we have not found showstoppers or real problems, and we've verified all sorts of subtleties of the hot lead printing press and interviewed people that were in the Government Printing Office that looked at this. The one guy who wrote the style manual for the Special Operations Manual flipped through the originals and said, "Wow, I think this is real." Well, the Z's are raised off the line which is an artifact of the Monotype Modern hot lead printing press that was in use back in the '50s, and just some really obscure subtleties that say, yeah, I think this is totally real.
+This particular manual, I you know, I would go to 99 point, you know, 9%, and my dad would probably say 96.7% or something. You know, we've studied it every which way to Sunday from every word to every nuance to type to other documents inside the archives. And every place we look we have not found showstoppers or real problems, and we've verified all sorts of subtleties of the hot lead printing press and interviewed people that were in the Government Printing Office that looked at this. The one guy who wrote the style manual for the Special Operations Manual flipped through the originals and said, "Wow, I think this is real." Well, the Z's are raised off the line which is an artifact of the Monotype Modern hot lead printing press that was in use back in the '50s, and just some really obscure subtleties that say, yeah, I think this is totally real.
 
 [00:47:24] Art Bell:  
 All right. Even if something can be authenticated as having been produced or copied in the '50s, doesn't make it authentic. So, what else do you look for? I mean, you look for.
@@ -370,13 +370,13 @@ Oh yeah, yeah. I actually during one of the breaks, I'll try to email it to you.
 Okay.
 
 [00:55:05] Ryan S. Wood:  
-And see if we can, you know, get it posted so people can look at it or something. Ah, but that's one particularly fascinating area. There's also there's two interlocking pentagon shapes of roads.
+And see if we can, you know, get it posted so people can look at it or something. Ah, but that's one particularly fascinating area. There's also there's two interlocking pentagon shapes of roads. These are of roads.
 
-[00:55:25] Art Bell:  
-These are of roads.
+[00:55:26] Art Bell:  
+Yes.
 
 [00:55:26] Ryan S. Wood:  
-Yes. Deliberate pentagon shapes in this corner of Area 29 on White Sands, you know why? I don't know.
+Deliberate pentagon shapes in this corner of Area 29 on White Sands, you know why? I don't know.
 
 [00:55:36] Art Bell:  
 Is this something that people can go to Google Earth themselves now and identify?
@@ -682,10 +682,28 @@ Yeah.
 And I'm going to forward this on right now to the two webmasters we have in hopes that they're still awake and can possibly get them up for everybody to see. So I appreciate your having sent this, and indeed, folks, just in case you don't get to see it, it does show a very long convoy indeed going into what appears to be the side of a hill. So
 
 [01:25:24] Ryan S. Wood:  
-Yeah, and we've done some remote viewing targets on that underground complex and it's very large. And this picture was taken in 1996. You know, this is 10 years old, and it's just a fluke of luck that we get it where the trucks are actually going into the side of a hill.
+Yeah, and we've done some remote viewing targets on that underground complex and it's very large. And this picture was taken in 1996.
+
+[01:25:40] Art Bell:  
+Hmm.
+
+[01:25:41] Ryan S. Wood:  
+You know, this is 10 years old, and it's just a fluke of luck that we get it where the trucks are actually going into the side of a mountain.
 
 [01:25:49] Art Bell:  
-That's amazing. That's absolutely amazing. I've never seen anything quite like this. So hopefully we'll get it on the website for everybody to see. Very good. Cool. All right. How much do we know about the ability of these craft to quite obviously and apparently defy gravity?
+That's amazing.
+
+[01:25:50] Ryan S. Wood:  
+Yeah.
+
+[01:25:50] Art Bell:  
+That's absolutely amazing. I've never seen anything quite like this. So hopefully we'll get it on the website for everybody to see. Very good.
+
+[01:25:58] Ryan S. Wood:  
+Cool.
+
+[01:26:00] Art Bell:  
+All right. How much do we know about the ability of these craft to quite obviously and apparently defy gravity?
 
 [01:26:10] Ryan S. Wood:  
 Well, they certainly seem to be divine. The data says that you see water coming up above the surface slightly, maybe a foot off the surface when a UFO is hovering. So there's cases like that. We all know they disappear over the horizon in a couple of seconds, and that's thousands of G's, and our science doesn't know how to deal with that. It only takes just a teeny bit of quote antigravity or gravitational reduction to create a flywheel to just keep going and going and going and generate, in essence, free energy.
@@ -775,7 +793,7 @@ Cool.
 Now, with regard to these retrieval conferences, you began one. What goes on at those conferences? I mean, do you have people who come and actually testify about things they've seen or know about with regard to retrievals?
 
 [01:40:06] Ryan S. Wood:  
-I hope no. It's more like it's a traditional UFO conference in that sense. I have speakers that do PowerPoint presentations and write written proceedings, and I try to select people that are not only interesting, but they're good orators and deliver good, you know, charisma and value to the audience. So, but most of the time, I Linda Moulton Howe is a regular. She's been to every crash retrieval conference. I cover between three and six crashes at every conference. So there's an hour long presentation about a specific crash, where we'd have an expert in that particular crash talk about the status of it, where the investigations are, what they've learned, where they're going. It's been a wonderful forum to push the hard physical evidence and the core. In my opinion, the two things the government or the control group does not want the world to know. One is that they have real hardware and bodies, and two that abductions are real and they can't do a damn thing about it. And it's a big trauma that people's minds can be manipulated and changed and influenced, and they don't know what to do about that.
+I hope. No, it's more like it's a traditional UFO conference in that sense. I have speakers that do PowerPoint presentations and write written proceedings, and I try to select people that are not only interesting, but they're good orators and deliver good, you know, charisma and value to the audience. So, but most of the time, I Linda Moulton Howe is a regular. She's been to every crash retrieval conference. I cover between three and six crashes at every conference. So there's an hour long presentation about a specific crash, where we'd have an expert in that particular crash talk about the status of it, where the investigations are, what they've learned, where they're going. It's been a wonderful forum to push the hard physical evidence and the core. In my opinion, the two things the government or the control group does not want the world to know. One is that they have real hardware and bodies, and two that abductions are real and they can't do a damn thing about it. And it's a big trauma that people's minds can be manipulated and changed and influenced, and they don't know what to do about that.
 
 [01:41:52] Art Bell:  
 All right. Well, you've written a book. You've looked into a lot of crashes. You're holding these conferences. At any point, Ryan, have you felt as though you have been observed, or have you been contacted by anybody that you think may have been from our government?
@@ -1038,8 +1056,11 @@ No, I've never heard of anything like that. It reminds me of some abduction stor
 [02:03:04] Caller 8 (Randy):  
 Yeah, I just want to like I said, I was this is one project I was never asked to sign a non-disclosure form.
 
-[02:03:11] Art Bell:  
-Interesting,
+[02:03:10] Art Bell:  
+Hmm.
+
+[02:03:11] Ryan S. Wood:  
+Interesting.
 
 [02:03:12] Caller 8 (Randy):  
 Because it doesn't, you know, according to them it just didn't exist, you know, and they could never say it existed because my name's net you know it's not going to show up anywhere.
@@ -1114,10 +1135,40 @@ Pardon me.
 What year was it?
 
 [02:05:05] Caller 8 (Randy):  
-Oh God, 1988 or '89. It's back a few years. And like I said, every other black project I've worked on, I had to sign a non-disclosure, and they've all come out since then. But okay, this particular plant, you know, worked on a few things for Israeli Air, the Lave plane. I believe they built six of them.
+Oh God, 1988 or '89.
+
+[02:05:09] Art Bell:  
+Mm-hmm.
+
+[02:05:10] Caller 8 (Randy):  
+It's back a few years.
+
+[02:05:12] Art Bell:  
+Hmm.
+
+[02:05:13] Caller 8 (Randy):  
+And like I said, every other black project I've worked on, I had to sign a non-disclosure, and they've all come out since then, but -
+
+[02:05:22] Art Bell:  
+Okay.
+
+[02:05:24] Caller 8 (Randy):  
+This particular plant, you know, worked on a few things for Israeli Air, the Lavi plane. I believe they built six of them.
+
+[02:05:33] Art Bell:  
+Hmm.
+
+[02:05:34] Caller 8 (Randy):  
+But this particular cockpit -
 
 [02:05:34] Art Bell:  
-But very, very interesting. Really, I'm sorry. You said everything else that you did sign an agreement on has become public.
+Very, very interesting.
+
+[02:05:36] Caller 8 (Randy):  
+Really -
+
+[02:05:36] Art Bell:  
+And you - I'm sorry. You said everything else that you did sign an agreement on has become public.
 
 [02:05:42] Caller 8 (Randy):  
 Yes, yes.

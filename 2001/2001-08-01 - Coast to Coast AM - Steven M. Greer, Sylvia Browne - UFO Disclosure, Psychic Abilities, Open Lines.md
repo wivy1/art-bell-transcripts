@@ -293,7 +293,7 @@ I don't think they will. And here's the beauty of the situation. In fact, I was 
 No, no, I don't need to. I'm sure you're telling the truth.
 
 [00:32:51] Steven M. Greer:  
-I mean, it's astonishing. And I said, "Yes, sir, that's correct." But if you'll hold the hearings, I have 450 deep throats that will come with evidence, with documents, with testimony firsthand, and you don't need to be put in the loop because I will put you in the loop. Now, one of my problems, personally, is I'm sitting around hearing around what 450 of these guys know, and we would love to be able to have this live televised open hearing in Congress, but they're going to have to hear from not a few hundred, but tens of thousands of their constituents.
+I mean, it's astonishing. And I said, "Yes, sir, that's correct." But if you'll hold the hearings, I have 450 deep throats that will come with evidence, with documents, with testimony firsthand, and you don't need to be put in the loop because I will put you in the loop. Now, one of my problems, personally, is I'm sitting around carrying around what 450 of these guys know, and we would love to be able to have this live televised open hearing in Congress, but they're going to have to hear from not a few hundred, but tens of thousands of their constituents.
 
 [00:33:25] Art Bell:  
 It's really hard to get somebody to write a letter. You know that
@@ -1435,7 +1435,7 @@ Uh-huh. $5 bill, which I would have so much preferred. She just said thank you v
 Well, I'm not sure that's wholly equitable anyway. I mean, you tip somebody who deals your cards more than that. Anyway, that issue aside, you did do that then.
 
 [01:59:01] Sylvia Browne:  
-Oh yeah, but that was only once. You know, people say, you know, could you give me lottery numbers? I said I wish I could. Then we'd split it. You know, I mean, whatever it would be. But you know that you know you see in these tabloids once in a while. I'll link to them in the because you can't believe half of what they say anyway. Meg, you know, Madame, whatever will give you numbers.
+Oh yeah, but that was only once. You know, people say, you know, could you give me lotto numbers? I said I wish I could. Then we'd split it. You know, I mean, whatever it would be. But you know that you know you see in these tabloids once in a while. I'll link to them in the because you can't believe half of what they say anyway. Meg, you know, Madame, whatever will give you numbers.
 
 [01:59:25] Art Bell:  
 Yes.

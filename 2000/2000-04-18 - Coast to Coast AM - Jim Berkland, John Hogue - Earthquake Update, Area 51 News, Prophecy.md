@@ -254,7 +254,13 @@ Um-
 Why-
 
 [00:18:35] Jim Berkland:  
-Fault- the ground moved 30 feet and took a 30-foot-diameter sheep corral and turned it into the letter S. Horizontal movement of 30 feet. Okay. And movement, the strain along the San Andreas suggests that we're up to about 25 feet right now, of strain relief needed, and a big quake is the way it operates down there.
+Fault- the ground moved 30 feet and took a 30-foot-diameter sheep corral and turned it into the letter S. Horizontal movement of 30 feet.
+
+[00:18:43] Art Bell:  
+Okay.
+
+[00:18:44] Jim Berkland:  
+And the movement- the strain along the San Andreas suggests that we're up to about 25 feet right now, of strain relief needed, and a big quake is the way it operates down there.
 
 [00:19:01] Art Bell:  
 If the San Andreas moved 25 feet, what would happen?

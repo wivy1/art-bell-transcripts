@@ -365,13 +365,19 @@ Yeah, you're really going to hate my bumper music tonight.
 I like your music, and I dig that guy with the deep voice. Is that you, or is that-
 
 [00:33:43] Art Bell:  
-No, no. I have a fairly deep voice, but he puts me to shame. That's Ross Mitchell up in Reno, very good friend of mine.
+No, no. I have a fairly deep voice, but he puts me to shame. That's Ross Mitchell-
+
+[00:33:49] Cody Lundin:  
+Wow.
+
+[00:33:49] Art Bell:  
+Up in Reno, very good friend of mine.
 
 [00:33:51] Cody Lundin:  
 Wow, he's great.
 
 [00:33:52] Art Bell:  
-Yeah, oh yeah, absolutely great. So don't know. I exactly was not, or I guess I was a little unhappy with your being that unhappy with the word survivalist because yeah, some of the guys who did bad stuff called themselves survivalists, but that truly doesn't ruin the word. I mean,
+Yeah, oh yeah, absolutely great. So, I don't know. I exactly was not, or I guess I was a little unhappy with your being that unhappy with the word survivalist because yeah, some of the guys who did bad stuff called themselves survivalists, but that truly doesn't ruin the word. I mean,
 
 [00:34:10] Cody Lundin:  
 The media, the media called them survivalists, and that's my point again. We're dealing with people's lives, Art. I take that seriously. Survival instruction deals with whether people live or die based on the advice given. There's a time for accuracy, and this profession is it. And when you have a term that not only deals with acts of domestic terrorism that can also supposedly define a community college instructor who teaches outdoor survival skills, that's not accurate, and it further muddies the water, like a lot of survival shows out there, which ends up killing people. And we'll talk about your fascination with survival TV. And you know, you thought I was probably your buddy, but I'm going to be breaking your heart.
@@ -422,7 +428,7 @@ But right. But if someone asks you,
 It's a very personal question, but yeah.
 
 [00:37:58] Cody Lundin:  
-Are you wearing? Why do you wear pants, Art? Well, you know. So that's how I feel about the shoe thing. But if you wanted to train, you'd do it easy. You know, you'd start on you know, your kitchen floor, whatever, and then go out into a lawn. The beauty about Arizona and Nevada, you know, is it's hardcore. I mean, if you can go barefoot in Arizona, I've walked over some nasty stuff. And what fascinates me, even to this day, is I've gone barefoot all over the world, quite literally, and it's doable, you know, because people-
+Are you wearing? Why do you wear pants, Art? Well, you know. So that's how I feel about the shoe thing. But if you wanted to train, you'd do it easy. You know, you'd start on you know, your kitchen floor, whatever, and then go out into a lawn. The beauty about Arizona and Nevada, you know, is it's hardcore. I mean, if you can go barefoot in Arizona, I've walked over some nasty stuff. And what fascinates me, even to this day, is I've gone barefoot all over the world, quite literally, and it's doable, you know, because people do.
 
 [00:38:30] Art Bell:  
 Obviously you did it. But again, my question is: for me, if I started out and I wanted to get to the point from where I am now, which is zero, to tough feet, we'll call a ten, how long out there walking in the desert?

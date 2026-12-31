@@ -1306,7 +1306,7 @@ Yes.
 Okay.
 
 [01:45:52] Kent:  
-And after receiving the photographs, I immediately went over to the Federal Express supply closet, which there's other people that have access there, and we were able to photograph cylinders. So then I called Federal Express to, and the lady answered the phone, and I told her that I needed some FedEx supplies to include some photo cylinders.
+And after receiving the photographs, I immediately went over to the Federal Express supply closet, which there's other people that have access there, and we were all out of photograph cylinders. So then I called Federal Express to, and the lady answered the phone, and I told her that I needed some FedEx supplies to include some photo cylinders.
 
 [01:46:14] Art Bell:  
 Mm-hmm.
@@ -1483,10 +1483,16 @@ Oh yeah, that's a no-brainer.
 Okay.
 
 [01:52:23] Kent:  
-And then a few of the other photographs had had what looks like pyramidal structures, and the maintenance tech guy had made even a comment. He says, you know, if you look at these pictures real good, it looks like they took pictures of Egypt. And I looked at it, and I says, well, Egypt's not red, is it? And so, and at that time, I didn't know what I was looking at. And about that time, you know, when we're looking at the pictures, I heard, and oh my God! And there was one of the big wigs. He was standing right there in the doorway, and then he said, oh my God! It again. And now we were like five or six paces away from the doorway,
+And then a few of the other photographs had had what looks like pyramidal structures, and the maintenance tech guy had made even a comment. He says, you know, if you look at these pictures real good, it looks like they took pictures of Egypt. And I looked at it, and I says, well, Egypt's not red, is it? And so, and at that time, I didn't know what I was looking at. And about that time, you know, when we're looking at the pictures, I heard, and oh my God! And there was one of the big wigs. He was standing right there in the doorway, and then he said, oh my God! It again. And now we were like five or six paces away from the doorway.
 
 [01:53:15] Art Bell:  
-And he was at the door.
+Mm-hmm.
+
+[01:53:15] Kent:  
+And-
+
+[01:53:16] Art Bell:  
+He was at the door.
 
 [01:53:17] Kent:  
 Yeah, he was at the doorway to the break room, and there's you know a good sized man would take five or six steps to get to where we are. It took him three steps to get there, and you know he's given us a few unpleasant subtleties there as he's putting the photographs back in between the cardboard, and he immediately rushes out there with them, and so then a couple of minutes had gone by, the maintenance tech had told me that he didn't mean to get me in trouble, you know, he didn't get me in trouble, you know, and everything else, and so he had to go back to work, and then about two or so minutes later, there's a lady that walked in, and she told me to report up to Mister Skyler's office immediately.
@@ -1939,7 +1945,13 @@ Yes.
 Okay.
 
 [02:21:19] Kent (recording):  
-And after receiving the photographs, I immediately went over to the Federal Express supply closet, which there's other people that have access there, and we were allowed to photograph cylinders. So then I called Federal Express to, and a lady answered the phone, and I told her that I needed some FedEx supplies to include some photo cylinders. And she had courier would bring them by, and so then I didn't have much to do until FedEx got there. So I went into the break room. I like sitting there by one by the window there at the back table. And anyway, I was sitting there drinking some hot chocolate there when the maintenance tech guy walked in. You know, we always we've always seen each other in halls and whatever. You know, we've always give the guy greeting of the day, you know, and everything. And so we didn't really know each other, but you know, we've seen each other before. So he comes into the break room and he says, "You're taking break a little early," and I told him I was waiting on FedEx. So he had gone to the coffee machine and got himself a cup of coffee, and he was right-handed, and the photographs in question were right there on the side of the table. And now
+And after receiving the photographs, I immediately went over to the Federal Express supply closet, which there's other people that have access there, and we were all out of photograph cylinders. So then I called Federal Express to, and a lady answered the phone, and I told her that I needed some FedEx supplies to include some photo cylinders.
+
+[02:21:42] Art Bell (recording):  
+Mm-hmm.
+
+[02:21:43] Kent (recording):  
+And she had said, "Okay," that the courier would bring them by, and so then I didn't have much to do until FedEx got there. So I went into the break room. I like sitting there by one by the window there at the back table. And anyway, I was sitting there drinking some hot chocolate there when the maintenance tech guy walked in. You know, we always we've always seen each other in halls and whatever. You know, we've always give the guy greeting of the day, you know, and everything. And so we didn't really know each other, but you know, we've seen each other before. So he comes into the break room and he says, "You're taking break a little early," and I told him I was waiting on FedEx. So he had gone to the coffee machine and got himself a cup of coffee, and he was right-handed, and the photographs in question were right there on the side of the table. And now
 
 [02:22:42] Art Bell (recording):  
 These are the photographs that were in your possession to be turning over to FedEx.
@@ -2103,11 +2115,17 @@ Okay.
 [02:27:35] Kent (recording):  
 And, and then a few of the other photographs had had what looks like pyramidal structures. The maintenance tech guy made even a comment. He says, you know, if you look at these pictures real good, it looks like they took pictures of Egypt. And I looked at it. And I says, "Well, Egypt's not red, is it?" And so, and at that time, I didn't know what I was looking at. And about that time, you know, when we're looking at the pictures, I heard, "And oh my God!" And there was one of the bigwigs. He was standing right there in the doorway. And then he said, "Oh my God!" Again. And now we were like five or six paces away from the doorway.
 
+[02:28:28] Art Bell (recording):  
+Mm-hmm.
+
+[02:28:28] Kent (recording):  
+And-
+
 [02:28:29] Art Bell (recording):  
-And he was out the door.
+He was at the door.
 
 [02:28:30] Kent (recording):  
-He was at the doorway to the break room, and this, you know, a good sized man would take five or six steps to get to where we are. It took him three steps to get there, and you know, he's given us a few unpleasant subtleties there as he's putting the photographs back in between the cardboard, and he immediately rushes out there with them, and so then a couple of minutes had gone by. The maintenance tech had told me that he didn't mean to get me in trouble, you know. I said, well, he didn't get me in trouble, you know, and anything else, and so he had to go back to work, and then about two or so minutes later, there's a lady that walked in and she told me to report up to Mr. Skyler's office immediately.
+Yeah, he was at the doorway to the break room, and there's, you know, a good sized man would take five or six steps to get to where we are. It took him three steps to get there, and you know, he's given us a few unpleasant subtleties there as he's putting the photographs back in between the cardboard, and he immediately rushes out there with them, and so then a couple of minutes had gone by. The maintenance tech had told me that he didn't mean to get me in trouble, you know. I said, well, he didn't get me in trouble, you know, and anything else, and so he had to go back to work, and then about two or so minutes later, there's a lady that walked in and she told me to report up to Mr. Skyler's office immediately.
 
 [02:29:22] Art Bell (recording):  
 Uh-huh.
@@ -2167,7 +2185,7 @@ Yes.
 And you understand the implications of what you're saying?
 
 [02:31:28] Kent (recording):  
-Ah, yes, I
+Ah, yes, I do.
 
 [02:31:30] Art Bell (recording):  
 What made you decide to get hold of me?
@@ -2185,7 +2203,7 @@ I will definitely do that. And then I was talking to some other people, and they
 And are you worried about your own safety?
 
 [02:32:45] Kent (recording):  
-Not really, because I was you know I'm I was in the army, you know, and I took you know self defense courses and stuff. But as far as my safety from our a little bit because of the simple fact is that after that day, you know, he had left and gone to work, and I went ahead and gone out that night. You know, I'm I like to eat out a lot, and so I came back to my apartment and I went upstairs, and you know, I'm a single guy and I'm a lousy housekeeper.
+Not really, because I was you know I'm I was in the army, you know, and I took you know self defense courses and stuff. But as far as my immediate safety from our government, a little bit because of the simple fact is that after that day, you know, he had left and gone to work, and I went ahead and gone out that night. You know, I'm I like to eat out a lot, and so I came back to my apartment and I went upstairs, and you know, I'm a single guy and I'm a lousy housekeeper.
 
 [02:33:19] Art Bell (recording):  
 Kent, on that note, hold on, we'll come back to you after the break. My guest is Kent. I've got his last name, by the way, and a lot of other details, which at this moment I'm not giving out. We'll ask him if he wants to give them. At this point, he might as well, I suppose. I'm Art Bell, and this is Coast to Coast AM.

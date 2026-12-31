@@ -378,7 +378,19 @@ So they become self-fulfilling prophecies.
 Basically, and if you really apply that to society as a whole, I mean, you know, like the senators and everything passing the Homeland Security Act and none of them read it, or the Patriot Act and none of them read it.
 
 [00:35:57] Art Bell:  
-You know, I understand why you're upset with all of these things. And I don't think any of us accept them without being somewhat nervous. But if you were a senator or you were the president and you had to react to what happened on 9/11 and the ongoing terrorism threat that we face, what would? Wait, wait, wait. Let me finish. Let me finish. What would you do?
+You know, I understand why you're upset with all of these things. And I don't think any of us accept them without being somewhat nervous. But if you were a senator or you were the president and you had to react to what happened on 9/11 and the ongoing terrorism threat that we face, what would you-
+
+[00:36:14] Caller 6:  
+Well, is it truly-
+
+[00:36:14] Art Bell:  
+Wait, wait, wait. Let me finish.
+
+[00:36:15] Caller 6:  
+Go ahead.
+
+[00:36:16] Art Bell:  
+Let me finish. What would you do?
 
 [00:36:19] Caller 6:  
 I'd make sure I had all my ducks in a row and all the information was valid, and I had real proof that these things were real.

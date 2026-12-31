@@ -371,7 +371,7 @@ And let's see. This is Master Sergeant Blue called with questions about sent mes
 And biological.
 
 [00:51:11] Joyce Riley:  
-That's correct. And biological munitions. It goes down to say, they field destruction of small quantities using field method is okay. Destruction is not approved because it may have great international implications. Now this was declassified on five June of 1994. So the information that I have been able to put together from my sources, from those that served during the Persian Gulf, from the Brown Manila envelopes that have arrived, show absolute evidence that the U.S. government is lying. Now if I don't know if they thought we weren't going to be able to put this information together or figure it out ourselves, but all we needed to know was we had a bunch of people dying for no reason. We knew they were dying, and the Pentagon said they weren't dying. We people knew they were exposed over there, and they said they weren't exposed. Now, if you saw Major Eber on TV, he is the Marine major that was struggling with the Lou Gehrig's disease to be able to tell his story at the hearings.
+That's correct. And biological munitions. It goes down to say, they feel destruction of small quantities using field method is okay. Destruction is not approved because it may have great international implications. Now this was declassified on five June of 1994. So the information that I have been able to put together from my sources, from those that served during the Persian Gulf, from the Brown Manila envelopes that have arrived, show absolute evidence that the U.S. government is lying. Now if I don't know if they thought we weren't going to be able to put this information together or figure it out ourselves, but all we needed to know was we had a bunch of people dying for no reason. We knew they were dying, and the Pentagon said they weren't dying. We people knew they were exposed over there, and they said they weren't exposed. Now, if you saw Major Eber on TV, he is the Marine major that was struggling with the Lou Gehrig's disease to be able to tell his story at the hearings.
 
 Yes. Yes. This is incredibly important, and let me tell you why. Because his first statement that he made was that the Pentagon knew from day one that chemical weapons had been used. Now that's a Marine major in full uniform saying that. That is not Joyce Riley, an inactive reservist nurse, saying it.
 
@@ -1272,10 +1272,10 @@ That's right, and some of these cysts are turning into tumors. There has now bee
 What kind of worries me is that I have a rash on my calves. Also, sometimes at night my arms go numb, and I wake up and my whole arm is just numb.
 
 [02:03:46] Joyce Riley:  
-Okay, now
+Okay, now that's one of the-
 
 [02:03:46] Caller 15 (Mike):  
-That's and I'm wondering if it's something that internal that I can't feel or know about.
+And I'm wondering if it's something that internal that I can't feel or know about.
 
 [02:03:51] Joyce Riley:  
 That's one of the biggest symptoms reported: is your arms going numb at nighttime. Hopefully, it will not progress to the daytime where your arms can be numb in the daytime also.
@@ -1485,7 +1485,7 @@ I'm not shrugging it off at all. I'm horrified at this. But I'm saying, if someb
 But this is our government.
 
 [02:20:56] Caller 20:  
-It may be a portion of the government. She said that some of the officials didn't know about it themselves. You might also consider that if this bill's done, it affected all of last year. This may account for your mutated frogs too.
+It may be a portion of the government. She said that some of the officials didn't know about it themselves. You might also consider that if this bill's been in effect all of last year, this may account for your mutated frogs too.
 
 [02:21:11] Art Bell:  
 I feel like, well, all right, ma'am. Thank you very much for the call. Let me roll over this with you again. You want to see it? You want to see it? Go on up to the web, take a look. Don't take my word for it. It's a link to the Cornell Law School. I'm going to read it again. Art Bell, I just looked it up. 50 U.S.C. 1520 says the DOD may conduct tests involving the use of chemical or biological agents on civilian populations. All the statute requires before these tests may be conducted is that one, the Armed Services Committees of both houses of Congress are notified. Two, the test may not begin until 30 days after local civilian officials are notified. The statute does not define local officials, nor does it require notification to the public. West of the Rockies, you're on the air. No, I guess you're not. Wildcard line, you're on the air. Good morning.

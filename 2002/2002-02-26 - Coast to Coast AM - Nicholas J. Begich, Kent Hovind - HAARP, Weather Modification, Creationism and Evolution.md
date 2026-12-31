@@ -332,7 +332,13 @@ All right, your book. What is your latest?
 Earth Rising: The Revolution, which actually has a chapter that takes off on missile defense and some of the other attributes of HAARP, but it has quite a bit more in it in terms of technologies. And we're getting ready to put out another one that will essentially take these same subjects and under the new undersea sonars and some other topics that we're integrating into that writing in the next.
 
 [00:28:13] Art Bell:  
-All right then, Doctor. I hope lots of people go out and get it, and we'll be in touch soon. See if you can get through to their publicity people.
+All right then, Doctor. I hope lots of people go out and get it, and we'll be in touch soon.
+
+[00:28:19] Nicholas J. Begich:  
+Great.
+
+[00:28:19] Art Bell:  
+See if you can get through to their publicity people.
 
 [00:28:22] Nicholas J. Begich:  
 I will indeed.
@@ -343,8 +349,14 @@ Take care, my friend.
 [00:28:24] Nicholas J. Begich:  
 Thank you so much.
 
-[00:28:24] Art Bell:  
-Take care, all right. Little time left in this hour. I'm getting so many emails about this that I don't know what to do with it. This rash thing. I want to read you one from a man in Oklahoma. Okay, Dean writes, "Hi, I'm writing you this email after hearing you talk about the mystery rash that's popping up across the nation. I heard it of it on the coastal areas in the east and west, but my rash began about a week ago here in Oklahoma. Started with itching in my armpits and on my upper thigh area. Small red bumps or welp-like marks showed up within a day. Later that day, I noticed the same welps and bumps on my neck and upper chest area. Bumps. Some of them showing. Let's see. Let me start again. Let's see. Later that day, I noticed the same welts slash bumps on my neck and upper chest area. The bumps, some after showing up, will start fill in until all the skin in the area is a very bright red color. This redness with the welts slash bumps progressed very rapidly, very aggressively, until my entire body was covered from head to toe. It's extremely painful. I ran a low-grade fever, all the while feeling like a severe sunburn. After five to seven days, my skin began to peel away in the worst way, in huge patches of skin, flaking off at times, as the picture I have attached. This is most of the redness I left. There was something odd, small red spots are showing up even after the skin is peeled. I'm not sure if it might be coming back. I have a doctor had a doctor look at the rash, but no determination of any sort has been made yet." Now I am getting a gigantic magnitude of these. Not all describing it exactly as he has. This sounds pretty horrific to me. But the number of emails that I'm getting about this rash is troubling, and they're coming from areas not officially being reported as involved yet, more than not. Now that might say that we've got something much bigger going on here. I don't know. West of the Rockies, you are on the air. Hello.
+[00:28:25] Art Bell:  
+Bye.
+
+[00:28:25] Nicholas J. Begich:  
+Take care.
+
+[00:28:27] Art Bell:  
+All right. Little time left in this hour. I'm getting so many emails about this that I don't know what to do with it. This rash thing. I want to read you one from a man in Oklahoma. Okay, Dean writes, "Hi, I'm writing you this email after hearing you talk about the mystery rash that's popping up across the nation. I heard it of it on the coastal areas in the east and west, but my rash began about a week ago here in Oklahoma. Started with itching in my armpits and on my upper thigh area. Small red bumps or welp-like marks showed up within a day. Later that day, I noticed the same welps and bumps on my neck and upper chest area. Bumps. Some of them showing. Let's see. Let me start again. Let's see. Later that day, I noticed the same welts slash bumps on my neck and upper chest area. The bumps, some after showing up, will start fill in until all the skin in the area is a very bright red color. This redness with the welts slash bumps progressed very rapidly, very aggressively, until my entire body was covered from head to toe. It's extremely painful. I ran a low-grade fever, all the while feeling like a severe sunburn. After five to seven days, my skin began to peel away in the worst way, in huge patches of skin, flaking off at times, as the picture I have attached. This is most of the redness I left. There was something odd, small red spots are showing up even after the skin is peeled. I'm not sure if it might be coming back. I have a doctor had a doctor look at the rash, but no determination of any sort has been made yet." Now I am getting a gigantic magnitude of these. Not all describing it exactly as he has. This sounds pretty horrific to me. But the number of emails that I'm getting about this rash is troubling, and they're coming from areas not officially being reported as involved yet, more than not. Now that might say that we've got something much bigger going on here. I don't know. West of the Rockies, you are on the air. Hello.
 
 [00:31:00] Caller 1 (Chris):  
 Hello, Art.
@@ -1931,7 +1943,7 @@ Right. I was there a while ago.
 By the way, caller, if you really were there, then I'll bet you saw Stupidaurus, right?
 
 [01:47:56] Caller 10:  
-I did.
+I did, yes.
 
 [01:47:56] Art Bell:  
 Yeah. Now, what do you make of that?
@@ -2240,13 +2252,25 @@ The idea that all life was wiped out on the Earth, save that which was stored in
 Yeah, the Nephilim all gurgled and
 
 [02:05:33] Caller 12:  
-Exactly. Okay, so. Well, my question is related to that. The number of species on the planet today is unbelievably large. There's 750 species alone of insects, which means he would have had to collect 1.5 million insects alone and be able to tell the difference between male and female, which it's quite difficult to do, even for experts in some species.
+Exactly. Okay, so. Well, my question is related to that. The number of species on the planet today is unbelievably large. There's 750 species alone of insects, which means he would have had to collect 1.5 million insects alone and be able to tell the difference between male and female, which-
+
+[02:06:02] Art Bell:  
+Well, you know, that's a good point.
+
+[02:06:02] Caller 12:  
+It's quite difficult to do,
+
+[02:06:04] Art Bell:  
+That-
+
+[02:06:04] Caller 12:  
+Even for experts in some species.
 
 [02:06:06] Art Bell:  
-Okay, let's stop right there.
+Yeah, okay, all right, let's stop right there.
 
 [02:06:07] Caller 12:  
-I'm talking about millions.
+I'm just talking about insects.
 
 [02:06:08] Art Bell:  
 Okay, but stop right there. I mean that's really good. Two of each were taken aboard the ark. There are millions and millions of species, Doctor Hovind. What about that? Where did they appear afterwards, or was Noah a better collector than we think?

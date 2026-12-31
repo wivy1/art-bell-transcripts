@@ -1023,10 +1023,19 @@ I'm a dummy. One of you. What is the rooster tail?
 Okay, now the rover is the little car that drove on the moon, and when it moved along, it spit. You know, like a speedboat spit.
 
 [01:14:13] Richard C. Hoagland:  
-Wire wheels, Art, and it picked up lunar dust and like a centrifuge it spit it out. Spit it out the back.
+It had wire wheels, Art, and it picked up lunar dust and like a centrifuge it spit it out behind it.
 
-[01:14:19] James Collier:  
-It's called a rooster tail when you go water skiing or a boat, you know, a speed boat.
+[01:14:18] James Collier:  
+Spit it out the back. It's called a rooster tail when you go water skiing-
+
+[01:14:22] Art Bell:  
+All right.
+
+[01:14:22] James Collier:  
+Or a boat, you know, a speedboat kicks up the water.
+
+[01:14:24] Art Bell:  
+All right.
 
 [01:14:24] Richard C. Hoagland:  
 The dust particles will fly out tangential to the wheel rotating.
@@ -1068,10 +1077,10 @@ All right. Let me give you the law of physics, Mister Hoagland. The law of physi
 Well, wait a minute. These were not solid wheels. They were wire mesh wheels.
 
 [01:15:31] James Collier:  
-Damn bit of difference of laws.
+It doesn't make a damn bit of difference. The law of physics-
 
 [01:15:33] Richard C. Hoagland:  
-Means that the dust was picked up between the surface of the wheel and the axle. All the way down to the axle.
+Which means that the dust was picked up between the surface of the wheel and the axle. All the way down to the axle.
 
 [01:15:40] James Collier:  
 Don't go look in the mirror tonight. Your nose is going to hit it. When the dust comes up from the wheel,
@@ -1716,10 +1725,16 @@ And that Earth in that shot-
 But Jim, James, James, let me ask. You know, given the state of the art of television in 1969, which I was obviously intimately familiar with, given the fact that we were doing simulations showing the Earth above our lunar landscape here on Earth in the simulation. Why do you put so much importance in Ed Fendell pointing the camera up and looking at the Earth? In fact, there is video of him doing that, and I have looked through hundreds of hours of this stuff looking for other evidence of the things that we're pursuing. And you know, I will provide it to you. But to me, it's almost a non sequitur because so you've got a shot of the Earth on the TV. If you think they faked it, why wouldn't they faked that too?
 
 [01:46:14] James Collier:  
-I totally understand that, but I don't have it. And in my investigation, that was just one of the points. If I think you and I both agree, they faked a lot of video.
+I totally understand that, but I don't have it. And in my investigation, that was just one of the points. If I think you and I both agree, they faked a lot of video. All right.
 
 [01:46:24] Richard C. Hoagland:  
-No, I said they faked some. I didn't say a lot. Okay, some. I'll be very careful on a case-by-case basis to make the decision.
+No, I said they faked some. I didn't say a lot.
+
+[01:46:26] James Collier:  
+Some. Okay, some. I'll take some.
+
+[01:46:27] Richard C. Hoagland:  
+I mean, you have to be very careful on a case-by-case basis to make the decision.
 
 [01:46:31] James Collier:  
 Okay, then the other thing I says they never threw anything up in the air to show one-sixth gravity.
@@ -1758,10 +1773,28 @@ Right, junk science. Okay, so anyway, we've established. Let me move on now for 
 I was talking about Earth, so
 
 [01:48:00] James Collier:  
-Right,
+Right, right. But the basic-
 
-[01:48:00] Richard C. Hoagland:  
-Right. But for Earth, you were right, Art. But we're talking about being on the moon, yeah, in a vacuum. But so let me ask this point.
+[01:48:01] Richard C. Hoagland:  
+Well, for Earth, you were right, Art.
+
+[01:48:03] Art Bell:  
+Thank you, sir.
+
+[01:48:03] Richard C. Hoagland:  
+But we're talking about being on the moon.
+
+[01:48:05] Art Bell:  
+Uh-huh.
+
+[01:48:05] James Collier:  
+Yeah, in a vacuum.
+
+[01:48:06] Art Bell:  
+All right.
+
+[01:48:06] Richard C. Hoagland:  
+In a vacuum. But so let me ask this point.
 
 [01:48:09] James Collier:  
 Right.
@@ -1770,10 +1803,22 @@ Right.
 Remember the hammer and feather.
 
 [01:48:11] James Collier:  
-Yeah.
+Yeah, dropped-
 
 [01:48:11] Richard C. Hoagland:  
-I spent a lot of time getting NASA, not being in NASA, not being at CBS at that point, but just being me, right? Through friends and colleagues to get the astronauts to actually drop a heavy thing and a light thing on the moon simultaneously, right? As a replay of the old Galileo experiment,
+I spent a lot of time getting NASA, not being in NASA, not being at CBS at that point, but just being me,
+
+[01:48:19] James Collier:  
+Right.
+
+[01:48:19] Richard C. Hoagland:  
+Through friends and colleagues to get the astronauts to actually drop a heavy thing and a light thing on the moon simultaneously,
+
+[01:48:28] James Collier:  
+Right.
+
+[01:48:28] Richard C. Hoagland:  
+As a replay of the old Galileo experiment,
 
 [01:48:31] James Collier:  
 Correct.
@@ -1898,13 +1943,13 @@ Well, it would cost you a bit of money.
 Why
 
 [01:55:30] Richard C. Hoagland:  
-There are commercial firms. In fact, I was in Seattle talking with a friend of mine about doing exactly that, and he was talking with a major corporation. I will not mention which one that wanted to basically use a laser beam to write on the moon a sign that everybody on Earth, half the Earth, could see. That's the power of lasers now. All right,
+There are commercial firms. In fact, I was in Seattle talking with a friend of mine about doing exactly that, and he was talking with a major corporation. I will not mention which one that wanted to basically use a laser beam to write on the moon a sign that everybody on Earth, half the Earth, could see. That's the power of lasers now.
 
-[01:55:51] James Collier:  
-But this-
+[01:55:50] James Collier:  
+All right, but this-
 
 [01:55:51] Richard C. Hoagland:  
-That kind of laser pulsed off the little reflectors through an amateur telescope could easily be picked up by amateurs.
+So that that kind of laser pulsed off the little reflectors through an amateur telescope could easily be picked up by amateurs.
 
 [01:55:57] Art Bell:  
 James, let's go back to something that was quite contentious. You said that if what you believe is true, and we did not go to the moon, right? Richard C. Hoagland would have had to have been part of the cover-up with Walter Cronkite.
@@ -1940,16 +1985,22 @@ Yeah, but 10,000 pounds of down thrust. I don't care what you're telling me. It 
 Well, in all the NASA videos, I will put the photographs up on our website of the striations under the Apollo 14 because I specifically looked to see if we could see that evidence, and it's there.
 
 [01:59:41] James Collier:  
-It's not on Apollo 16. Where did you get it?
+It's not on Apollo 16. Where did you get in the-
 
 [01:59:43] Richard C. Hoagland:  
 Well, but remember, we landed at different places on the moon.
 
 [01:59:47] James Collier:  
-I know it doesn't make any difference.
+I know, but it doesn't make any difference. They-
 
 [01:59:48] Richard C. Hoagland:  
-It's not homogenous. It's heterogeneous. It has different characteristics. No, but that's why we ostensibly went to different places.
+The moon's surface is not homogeneous. It's heterogeneous. It has different characteristics.
+
+[01:59:52] James Collier:  
+I know, but it's-
+
+[01:59:52] Richard C. Hoagland:  
+That's why we ostensibly went to different places.
 
 [01:59:54] James Collier:  
 I know, but the soil they took soil samples. They hand pounded a core into the ground 3 feet, so we know at that point in some places,
@@ -2663,7 +2714,7 @@ Big time.
 Because why didn't they make it big enough so it would all be plausible?
 
 [02:44:17] James Collier:  
-That's exactly what Jerry Kluger said. He said, in quote, he says, and I have it on video.
+That's exactly what Jerry Kluger said. He said, in quote, he says, and I have it on video. I tape-
 
 [02:44:21] Richard C. Hoagland:  
 Maybe it's because you're-

@@ -707,7 +707,19 @@ I've had them all, I think.
 Well, good. Then you won't mind this one, I hope. How do you know you're not crazy as a loon?
 
 [00:45:40] Michelle LaVigne:  
-Well, you know, I've asked myself that question too, and I'll be honest with you, most people who start exploring this, and myself included, wished at one point that we were crazy as loons, because crazy is something you can go see a doctor for and get treatment for.
+Well, you know, I've asked myself that question too.
+
+[00:45:42] Art Bell:  
+I bet.
+
+[00:45:42] Michelle LaVigne:  
+And I'll- and I'll be honest with you, most people who start exploring this, and myself included, wished at one point that we were crazy as loons.
+
+[00:45:49] Art Bell:  
+Yeah.
+
+[00:45:49] Michelle LaVigne:  
+Because crazy is something you can go see a doctor for and get treatment for.
 
 [00:45:52] Art Bell:  
 In your case, I know you went to John Mack, and he is ahead of the field.
@@ -947,7 +959,7 @@ Well, with the recent experiences of the White House, the lawn, and all the rest
 They're not happy about that kind of thing. All right, Michelle, hold on just a moment. We'll be right back to you. My guest is Michelle LaVigne. The book she has written, "The Alien Abduction Survival Guide," and yes, we will tell you how to get it. our newsletter, Michelle LaVigne, and the time always seems too short. Michelle, let's go east of the Rockies and say you're on with Michelle. Hi.
 
 [01:03:02] Caller 3:  
-Yeah, there's one real quick thing I want to say. Do you recall the spaceships that they were seeing in Korea here about two weeks ago?
+Yeah, Art, there's one little quick thing I want to say. Do you recall the spaceships that they were seeing in Korea here about two weeks ago?
 
 [01:03:09] Art Bell:  
 Yes, sir, I do.
@@ -971,7 +983,7 @@ Well, he mentioned that that was the first type of spacecraft that he designed.
 Well, we'll. I'll tell you what. When we get a photo, we'll talk to Stan and we'll find out if that's one of them.
 
 [01:03:34] Caller 3:  
-Okay, and I have two questions to ask her.
+Okay, and I have two questions to ask her. Number one-
 
 [01:03:36] Art Bell:  
 All right, all right. Where are you by the way?
@@ -1151,7 +1163,13 @@ Okay, if I can make a couple of quick comments and a question for your guest.
 Yes.
 
 [01:10:58] Caller 5:  
-Okay, I've had the experience. I wouldn't say it was an abduction. This is approximately two two and a half years ago. I had the experience of being elevated, and then turned on my side and examined by somebody or something with an instrument that was shaped like a gun, or thereof, and they shot something through my abdomen. That was into that dream, and then second here last year, Miss LaVigne, I saw an object. It was elevated. It was rather large. It was triangular shaped with elevated wings. Several lights, streams of lights, and I assure you, it wasn't a jet airliner, by virtue of the way the lights were arranged. Now, prior to this, about a week prior to this, this is during Labor Day weekend or before or after. Twice I had the experience. I was in a deep sleep, and I was then all of a sudden I started awake with a sensation of being scanned with an electronic device, and upon waking up, it seemed like when I started awake or opened my eyes, I saw like a large metallic, not a large but a long, slender metallic object that disappeared in front of me.
+Okay, I've had the experience. I wouldn't say it was an abduction. This is approximately two two and a half years ago. I had the experience of being elevated, and then turned on my side and examined by somebody or something with an instrument that was shaped like a gun, or thereof, and they shot something through my abdomen.
+
+[01:11:21] Art Bell:  
+Hmm.
+
+[01:11:21] Caller 5:  
+That was the end of that dream, and then second here last year, Miss LaVigne, I saw an object. It was elevated. It was rather large. It was triangular shaped with elevated wings. Several lights, streams of lights, and I assure you, it wasn't a jet airliner, by virtue of the way the lights were arranged. Now, prior to this, about a week prior to this, this is during Labor Day weekend or before or after. Twice I had the experience. I was in a deep sleep, and I was then all of a sudden I started awake with a sensation of being scanned with an electronic device, and upon waking up, it seemed like when I started awake or opened my eyes, I saw like a large metallic, not a large but a long, slender metallic object that disappeared in front of me.
 
 [01:12:18] Art Bell:  
 All right, I would say you're a candidate for regression.

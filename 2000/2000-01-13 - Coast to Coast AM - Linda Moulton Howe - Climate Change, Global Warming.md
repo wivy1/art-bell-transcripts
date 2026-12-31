@@ -275,7 +275,13 @@ Well, maybe they're not finished yet.
 They've screwed us up big time.
 
 [00:31:49] Caller 2 (Larry):  
-Maybe that's just a step along the way. Huh? It's just an idea.
+Maybe that's just a step along the way.
+
+[00:31:52] Art Bell:  
+Huh?
+
+[00:31:53] Caller 2 (Larry):  
+It's just an idea.
 
 [00:31:54] Art Bell:  
 Well, maybe that's why all the saucers are still around.

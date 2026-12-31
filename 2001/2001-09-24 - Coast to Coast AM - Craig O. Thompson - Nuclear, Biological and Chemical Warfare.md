@@ -197,10 +197,22 @@ The Israel issue. The Israel is killing innocent women and children, and the dea
 No, we're not.
 
 [00:26:42] Caller 4 (Karen):  
-That's what. No, no, no, we're not. That's what they're led to believe.
+That's what-
+
+[00:26:42] Art Bell:  
+No, no, no, we're not.
+
+[00:26:43] Caller 4 (Karen):  
+That's what they're led to believe, actually.
 
 [00:26:44] Art Bell:  
-We're not. We're not the only country, and the Palestinians kill Israelis too, almost every day.
+We're not the- No, we're not the only country, and the-
+
+[00:26:46] Caller 4 (Karen):  
+And-
+
+[00:26:46] Art Bell:  
+Palestinians kill Israelis too, almost every day.
 
 [00:26:50] Caller 4 (Karen):  
 I know, and she and I was also told that you never hear about the Palestinians that are killed. You only hear about the Israelis that are killed.
@@ -1514,7 +1526,13 @@ Well, it's so easy to fly. I mean, I lived, I grew up in California and saw crop
 All right, first-time caller line. You're on the air with Craig O. Thompson. Hi.
 
 [02:18:35] Caller 20:  
-Hi, Mr. Bell. Honored to speak to you. Thank you. Tried so many times to get in. This is my first time. I was successful. Yes, I do have a question. In my mind, because I can't quote the author that said this, but to defeat the enemy, we have to know the enemy's mind. And you know, if I were the enemy or the terrorist, and I hated America the way these people do, obviously they're basically, in my mind, they're totally insane and below the scale of evolution. In any event, what is the let me get to my question? What is the possibility that they could construct, or how difficult would it be for them to construct a nuclear device to construct a nuclear device here in the states using materials that were, you know, obviously smuggled in? I know they have to get hold of plutonium to do that. But a small nuclear device, you know, you could put that thing in a 20-gallon trash can, and you could set it in the middle. I'm in Denver. You could put it in the middle of downtown Denver, whatever. You could even get away, put it on a timer. And it seems to me that if they really wanted to hurt us, that that would be a much more. I mean, I and I don't dispute what your guys are talking about. I've listened the whole show, and all these threats are very real. And but it just seems to me that maybe we're you know we're again underestimating them.
+Hi, Mr. Bell. Honored to speak to you.
+
+[02:18:38] Art Bell:  
+Thank you.
+
+[02:18:39] Caller 20:  
+Tried so many times to get in. This is my first time I was successful. Yes, I do have a question. In my mind, because I can't quote the author that said this, but to defeat the enemy, we have to know the enemy's mind. And you know, if I were the enemy or the terrorist, and I hated America the way these people do, obviously they're basically, in my mind, they're totally insane and below the scale of evolution. In any event, what is the let me get to my question? What is the possibility that they could construct, or how difficult would it be for them to construct a nuclear device to construct a nuclear device here in the states using materials that were, you know, obviously smuggled in? I know they have to get hold of plutonium to do that. But a small nuclear device, you know, you could put that thing in a 20-gallon trash can, and you could set it in the middle. I'm in Denver. You could put it in the middle of downtown Denver, whatever. You could even get away, put it on a timer. And it seems to me that if they really wanted to hurt us, that that would be a much more. I mean, I and I don't dispute what your guys are talking about. I've listened the whole show, and all these threats are very real. And but it just seems to me that maybe we're you know we're again underestimating them.
 
 [02:20:11] Art Bell:  
 All right. Well, I think we have some detection teams for nuclear devices-they tend to give off, you know, radiation that can be detected. I believe I may be wrong about that.
@@ -1903,11 +1921,17 @@ Well, that doesn't make it- Yeah, but that doesn't make it wrong. It does not.
 [02:43:08] Caller 25:  
 I'm not. I'm not saying it makes it wrong, but I'm saying it's just another voice that goes the opposite way of what you do, and that's really in a way good because you allow those voices to be heard. But my point is this: Where is the proof for this? You know, when we first started off going down this road, they were going to give us evidence of what was happening with Osama Bin Laden.
 
-[02:43:28] Art Bell:  
-Okay, all right,
+[02:43:27] Art Bell:  
+All right. Okay, all right.
 
 [02:43:28] Caller 25:  
-Listen, sir. Now today, I look at Bush on television. He says, "Well, it's classified." Isn't that the same old traditional nonsense that we've gone through before in this country? Listen to the American.
+You know-
+
+[02:43:28] Art Bell:  
+Listen, sir.
+
+[02:43:29] Caller 25:  
+Now today, I look at Bush on television. He says, "Well, it's classified." Isn't that the same old traditional nonsense that we've gone through before in this country? Listen to the American.
 
 [02:43:38] Art Bell:  
 All right, take a breath. Hold it. Hold it. Take a breath. I think. I think. First of all, as a Muslim, you should be more gentle and not insult my guests that way.

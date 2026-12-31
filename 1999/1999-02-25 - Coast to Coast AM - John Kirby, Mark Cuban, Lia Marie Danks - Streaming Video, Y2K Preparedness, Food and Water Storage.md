@@ -106,7 +106,7 @@ Yes, I would.
 Okay, about three years ago, a professor at the college in the town that I live, whose opinion I respect, handed me a sheaf of papers, and he said, "Please read this now." And something in his tone of voice caused me to go ahead and read it. And it was the computer printout of the early version of Ed Yourdon's book, Time Bomb 2000.
 
 [00:11:28] Art Bell:  
-Oh yes,
+Oh yes, of course.
 
 [00:11:28] Lia Marie Danks:  
 When it was you know very early on. And I studied history for about 35 years. It's kind of the link that Gary and I found. He's a doctor of history. And you know, when you do that, you start seeing the larger picture, and how down through the centuries humanity's always gone right up to the edge, and fallen over sometimes. And so, when I saw what Ed Yourdon was showing in this, the possibilities, I began to be concerned, but at that time, this was nearly three years ago. Nobody else was concerned.
@@ -1309,7 +1309,13 @@ Lia, I'm going to ask you a very provocative question, which you can decline to 
 I'm in the process.
 
 [01:09:13] Art Bell:  
-Basics. You're in the process. So by the time something happens, if it does, and I'm not saying Y2K is going to happen. Maybe it'll be a big nothing. But let's operate under the assumption that something will happen. And you have food, and you have water, and you have all the things you need to stay alive. But what happens when people come a-knocking on your door?
+Basics. You're in the process.
+
+[01:09:15] Lia Marie Danks:  
+Mm-hmm.
+
+[01:09:16] Art Bell:  
+So by the time something happens, if it does, and I'm not saying Y2K is going to happen. Maybe it'll be a big nothing. But let's operate under the assumption that something will happen. And you have food, and you have water, and you have all the things you need to stay alive. But what happens when people come a-knocking on your door?
 
 [01:09:40] Lia Marie Danks:  
 I knew you were going to ask that.
@@ -1732,10 +1738,10 @@ Let's see if you can answer this one. Suppose you, as a single mother, are not p
 Right, I probably would go out looking for food for them. But I'm preparing now, and my question is, most people I talk with, pastors, neighbors, friends, family, they poo poo the subject, and it's difficult to speak with them about it. And I would like to get the word out there to speak with them. So I'm making tapes of Gary North and Lia's. I'm going to make tapes of Lia's show and Ed Yourdon's, and pass them out. And the question I have is, I have a well in the backyard, and if there's not electricity, how do I get the well to work? Is there a hand pump?
 
 [01:27:17] Lia Marie Danks:  
-How deep is the well?
+How deep is the well, first?
 
 [01:27:18] Art Bell:  
-How deep?
+Oh, that's a- How deep?
 
 [01:27:21] Lia Marie Danks:  
 Do you know how deep the well is?
@@ -3029,11 +3035,14 @@ That's true. I never thought of that. I just- I'm just-
 [02:26:00] Caller 14 (Cindy):  
 Medicinal purposes, or.
 
+[02:26:01] Art Bell:  
+I'm just-
+
 [02:26:01] Lia Marie Danks:  
-So you could fill up your washing machine and use it for cleaning.
+Yeah, you could fill up your washing machine, use it for cleaning.
 
 [02:26:04] Caller 14 (Cindy):  
-Huh.
+Uh-huh.
 
 [02:26:04] Lia Marie Danks:  
 Sure.

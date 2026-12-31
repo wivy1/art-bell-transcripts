@@ -763,13 +763,13 @@ Calling you from beautiful Ventura by the sea.
 Yes, sir.
 
 [00:46:20] Caller 11 (Mitch):  
-Southern California.
-
-[00:46:23] Caller 11 (Mitch):  
-Your fax, or whatever it was you're reading from last night about the bubonic plague, fleas.
+Southern California. Your fax, or whatever it was you're reading from last night about the bubonic plague, fleas.
 
 [00:46:31] Art Bell:  
-Oh yes. By Ojai.
+Oh yes.
+
+[00:46:32] Caller 11 (Mitch):  
+By Ojai.
 
 [00:46:33] Art Bell:  
 Yes.
@@ -928,10 +928,7 @@ Yes.
 Because they're all Americans.
 
 [00:50:22] Art Bell:  
-That's right.
-
-[00:50:25] Art Bell:  
-That's the idea.
+That's right. That's the idea.
 
 [00:50:26] Caller 12:  
 Yeah, that's why all these little supremacist groups are wrong.
@@ -994,10 +991,16 @@ We'll find out, okay. And one more thing, I'm going to slaughter this name, the 
 We're going to have a class in this. I can only do it one at a time. Say this, Chupa,
 
 [00:54:22] Caller 13 (Pete):  
-Chupa,
+Chupa.
 
-[00:54:25] Art Bell:  
-Cabra, cabra. Now say it quickly,
+[00:54:24] Art Bell:  
+Cabra.
+
+[00:54:25] Caller 13 (Pete):  
+Cabra.
+
+[00:54:26] Art Bell:  
+Now say it quickly.
 
 [00:54:26] Caller 13 (Pete):  
 Chupacabra.
@@ -1163,6 +1166,9 @@ Right.
 
 [01:00:38] Caller 15 (Laurie):  
 His bail was set at 150 thou.
+
+[01:00:41] Art Bell:  
+Mm.
 
 [01:00:42] Caller 15 (Laurie):  
 Now, if they would have lived over in our county, it would have only been a 5,000 bail.
@@ -1500,8 +1506,11 @@ Hemp for Victory?
 [01:13:39] Caller 20:  
 Yeah, it's a really good story. Was put up by the United States government. It's a war film.
 
-[01:13:45] Caller 20:  
-Huh. It was right after marijuana had became illegal, and then all of a sudden, whoops, we needed it for production for the war effort.
+[01:13:45] Art Bell:  
+Uh-huh.
+
+[01:13:46] Caller 20:  
+It was right after marijuana had became illegal, and then all of a sudden, whoops, we needed it for production for the war effort.
 
 [01:13:54] Art Bell:  
 Hemp for Victory, huh?
@@ -1602,8 +1611,11 @@ Yes, I've had calls.
 [01:19:15] Caller 21 (Kathy):  
 Okay, for about the past six months.
 
+[01:19:17] Art Bell:  
+Mm-hmm.
+
 [01:19:17] Caller 21 (Kathy):  
-Well, we had that. We had that. Earthquake in Seattle.
+Well, we had that earthquake in Seattle.
 
 [01:19:22] Art Bell:  
 Yes.
@@ -1616,6 +1628,9 @@ Yes,
 
 [01:19:30] Caller 21 (Kathy):  
 He said. See, we haven't been getting this news in Portland.
+
+[01:19:33] Art Bell:  
+Mm-hmm.
 
 [01:19:33] Caller 21 (Kathy):  
 They don't talk about it on the TV stations. They play it down really low. My girlfriend in Kentucky said, "Oh yeah, they're telling us Mount Rainier is going to go."
@@ -1869,7 +1884,19 @@ And what will we then be to you?
 Serfs.
 
 [01:34:22] Art Bell:  
-Serfs. Serfs. Slaves. Slaves. Slaves and serfs. Great. All right. Well, thank you. That's depressing. You know, wouldn't you think that somebody from another galaxy, another place, would have transcended the need for war, even if we haven't, even if we're still the good old warlike Americans that that we've always been? Somehow, you would think that the others would have transcended that. But I guess not. Maybe that's not true at all, and maybe the ones that do end up ruling are the most warlike of all. Klingons. Let's see, east of the Rockies, you're on the air. Good morning.
+Serfs?
+
+[01:34:23] Caller 24 (Davros):  
+Serfs.
+
+[01:34:25] Art Bell:  
+Slaves?
+
+[01:34:26] Caller 24 (Davros):  
+Slaves.
+
+[01:34:27] Art Bell:  
+Slaves and serfs. Great. All right. Well, thank you. That's depressing. You know, wouldn't you think that somebody from another galaxy, another place, would have transcended the need for war, even if we haven't, even if we're still the good old warlike Americans that that we've always been? Somehow, you would think that the others would have transcended that. But I guess not. Maybe that's not true at all, and maybe the ones that do end up ruling are the most warlike of all. Klingons. Let's see, east of the Rockies, you're on the air. Good morning.
 
 [01:35:05] Caller 25:  
 Hello, Art.
@@ -2013,7 +2040,7 @@ Good morning.
 Yes, sir.
 
 [01:40:40] Caller 27 (Chuck):  
-Radio.
+Get my radio.
 
 [01:40:40] Art Bell:  
 Yes, get that radio.
@@ -3103,6 +3130,9 @@ Okay, how's that?
 
 [02:39:06] Art Bell:  
 That's better.
+
+[02:39:07] Caller 41:  
+Mm-hmm.
 
 [02:39:07] Art Bell:  
 That's better. Now you sound like a real immortal.

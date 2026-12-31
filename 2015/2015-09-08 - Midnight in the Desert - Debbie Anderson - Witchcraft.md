@@ -887,7 +887,13 @@ I see.
 You want to talk to her?
 
 [00:53:23] Art Bell:  
-Okay. Yeah. Yes, we do. But the device is still on. I'm telling you, the spell's coming. Turn it off, or she's never going to get her advice.
+Okay.
+
+[00:53:24] Debbie Anderson:  
+Yeah, please.
+
+[00:53:24] Art Bell:  
+Yeah. Yes, we do. But the device is still on. I'm telling you, the spell's coming. Turn it off, or she's never going to get her advice.
 
 [00:53:34] Caller 2 (Brad):  
 Okay, we want the advice.
@@ -1372,8 +1378,8 @@ Hi.
 [01:21:41] Debbie Anderson:  
 Hi, Larry.
 
-[01:21:43] Caller 6 (Larry):  
-Hi. How you doing?
+[01:21:42] Caller 6 (Larry):  
+This is for your- Hi. How you doing?
 
 [01:21:45] Art Bell:  
 Doing fine. Go ahead.
@@ -2345,7 +2351,7 @@ Yep.
 Okay.
 
 [02:03:03] Caller 16 (Torch):  
-You call me Torch.
+You can call me Torch.
 
 [02:03:04] Art Bell:  
 Okay, Torch.
@@ -2384,7 +2390,16 @@ Well-
 That hurt a lot. But what I think what you're asking me is, would I feel guilty over what they did afterwards? And no, I would not.
 
 [02:04:03] Caller 16 (Torch):  
-No, no, no, no karma involved there.
+No?
+
+[02:04:04] Art Bell:  
+No.
+
+[02:04:04] Debbie Anderson:  
+No.
+
+[02:04:05] Caller 16 (Torch):  
+No karma involved there?
 
 [02:04:06] Art Bell:  
 Well,
@@ -2642,7 +2657,13 @@ Good evening, Quake Guy.
 Thank you very much. Two quick questions. I'm currently dating a woman who identifies as a witch, and I've asked her recently if she's been doing any magic, just jokingly, and she told me she wasn't able to because she didn't have her book of spells with her. It's currently up north, away from where we currently are. I was wondering if you also require your spell book with you or on hand or within the vicinity in order to do spells. And another second, quick question is when you were discussing earlier the ability to materialize things for oneself and to use witchcraft for personal gain. I've been told that that's sort of like a black witch magic. Do you expect some sort of repercussion or some sort of karma imbalance to come from doing that? And I will take my answer off the air. Thanks a lot, Art.
 
 [02:14:56] Art Bell:  
-Okay, well, two answers. Surely the spell book.
+Okay, well, two answers.
+
+[02:14:57] Debbie Anderson:  
+Surely.
+
+[02:14:58] Art Bell:  
+The spell book.
 
 [02:14:59] Debbie Anderson:  
 The spell book, it's for me. It's all in my head, and ultimately with witches, it becomes all in your head. You don't need to have your book there.
@@ -2651,7 +2672,13 @@ The spell book, it's for me. It's all in my head, and ultimately with witches, i
 Sure.
 
 [02:15:07] Debbie Anderson:  
-The second part, the second question is it personal gain? Can it ever be considered to be wrong if you're ill and have no money to use witchcraft to get
+The second part, the second question, is it-
+
+[02:15:13] Art Bell:  
+Personal gain.
+
+[02:15:13] Debbie Anderson:  
+Personal gain. Can it ever be considered to be wrong if you're ill and have no money to use witchcraft to get
 
 [02:15:25] Art Bell:  
 Money?

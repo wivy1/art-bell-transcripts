@@ -797,10 +797,22 @@ Well, but that would suggest that large craft, real ones could appear over our c
 I think that if the Air Force had signatures, that NORAD,
 
 [01:13:40] Art Bell:  
-That they would have gone after.
+That they would have gone after it.
 
 [01:13:41] Edward A. Dames:  
-Yes, absolutely. Yeah, that's a good point. Real ones, there was just not enough of a threshold danger or threat or semblance of a threat to do anything about it. Even the FAA wasn't concerned.
+Yes, absolutely.
+
+[01:13:42] Art Bell:  
+Yeah, that's a good point.
+
+[01:13:42] Edward A. Dames:  
+But here, when there was just not enough of a threshold danger or threat or semblance of a threat to do anything about it.
+
+[01:13:50] Art Bell:  
+All right.
+
+[01:13:50] Edward A. Dames:  
+Even the FAA wasn't concerned.
 
 [01:13:52] Art Bell:  
 All right. Well, we'll see where this goes. We've got it out on the table now. I'm amazed. I never would have guessed that in million years.

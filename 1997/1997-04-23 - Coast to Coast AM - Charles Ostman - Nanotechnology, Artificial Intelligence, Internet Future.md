@@ -3292,10 +3292,10 @@ Missed that.
 Okay, well again I'm kind of fading late, so I can't go through the details of it all. But the point is that yes, there will be, in my opinion, a layer of chaos. We're going to be transitioning away from these orthogonal, hard asset-based, geographically defined, autonomous nation-state-based economy systems, and going to a completely different realm, but that transitional layer, and it may be going to be chaos. It'll be chaos, and it'll be a lot of fallout. It'll be a lot of restructuring. That I already accept that to be the case, and I know that this coincides with just interestingly enough with the same timeline that all these other prophecy folks are talking about with the orthogonal countries. Who knows what these things are going to?
 
 [03:12:29] Art Bell:  
-Just a big coincidence,
+Just a big coincidence, right?
 
 [03:12:31] Charles Ostman:  
-Right? But at least in my world, from the stuff that I'm aware of, that I can theorize and draw charts and graphs, this I can prove because of these theorems. This is the world I'm from, and it just it is interesting that they do coincide. I must admit, I hear these things and go, Well, is there a macro pattern to all this?
+But at least in my world, from the stuff that I'm aware of, that I can theorize and draw charts and graphs, this I can prove because of these theorems. This is the world I'm from, and it just it is interesting that they do coincide. I must admit, I hear these things and go, Well, is there a macro pattern to all this?
 
 [03:12:48] Caller 26 (Chris):  
 Well, you know, as it is, I think people are bombarded with so much information these days that it's hard for people to process it all.

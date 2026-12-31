@@ -57,7 +57,7 @@ And one of the things that they talked about was an invention called HAARP, whic
 Yes, good old HAARP.
 
 [00:18:43] Caller 1 (Bill Geddes):  
-Yeah. And the main topic of the program was controlling the weather, and basically they showed the guy that was hired by how this guy I don't - I can't remember the scientist's name.
+Yeah. And the main topic of the program was controlling the weather, and basically they showed the guy that was hired by how this guy I don't - I can't remember the scientist's name. But -
 
 [00:18:59] Art Bell:  
 You may recall the Air Force uses the slogan actually "Owning the weather."
@@ -153,7 +153,7 @@ Yes.
 From the commercialization of space flight. You got like SpaceShipOne and the Space Island Group who have got plans to go up in the next few years. They've got to record the same things that've been recorded on the STS missions and ask questions.
 
 [00:26:59] Art Bell:  
-Well, yes. If those things are really going on, then we could expect, I would think, the truth from such a private mission. However, I don't know that you know. I mean, we're going to see things perhaps flitting about in orbit or just outside the orbit of the U.S. or the U.S. the world. But still, that's not the same as going to the moon or going elsewhere. I would like something a private. Wouldn't you love to have a private spaceship go to the moon?
+Well, yes. If those things are really going on, then we could expect, I would think, the truth from such a private mission. However, I don't know that you know. I mean, we're going to see things perhaps flitting about in orbit or just outside the orbit of the U.S. or the U.S. the world. But still, that's not the same as going to the moon or going elsewhere. I would like someth- a private - wouldn't you love to have a private spaceship go to the moon?
 
 [00:27:31] Caller 2 (Tim):  
 Oh yeah.
@@ -1263,13 +1263,25 @@ Yes, I think that was in Nature recently.
 That's right. Yes, they actually created an aurora. Now, if you can do that, if you can beam something from Earth and cause the ionosphere to jump around like jelly and start creating lights and all that sort of thing, you're beginning to manipulate forces that you don't have the first idea of the outcome.
 
 [01:38:43] Charles Seife:  
-Well, there can be lots of effects, but actually, that's one of the electromagnetic radiation is something that scientists do have a pretty good handle on. It's the auroras there that the effects of that are a little less certain. I'm more worried at what would happen if they start using that for advertising?
+Well, there can be lots of effects, but actually, that's one of the electromagnetic radiation is something that scientists do have a pretty good handle on. It's the auroras there that the effects of that are a little less certain.
+
+[01:38:57] Art Bell:  
+Hmm.
+
+[01:38:58] Charles Seife:  
+I'm more worried at what would happen if they start using that for advertising?
 
 [01:39:02] Art Bell:  
-Well-
+Well, that's what was -
 
 [01:39:03] Charles Seife:  
-Can you imagine these glowing signs at night saying "Drink Coke"?
+Can you imagine these glowing signs at night -
+
+[01:39:05] Art Bell:  
+Well -
+
+[01:39:05] Charles Seife:  
+Saying "Drink Coke"?
 
 [01:39:06] Art Bell:  
 I know that's what was actually suggested by the scientists when they were asked about it-to either light up cities or, yeah, put advertisements up in the sky. I thought that was-I don't know-perhaps a little disingenuous on their part, Charles, because I don't know. I think they're working on other stuff. The Air Force is up there. All these lettered agencies are up there, and I just don't think they're working on the Coke in the sky idea.
@@ -1380,7 +1392,19 @@ All right. An even more fascinating one might be that experiment. The experiment
 At the PEAR lab?
 
 [01:45:08] Art Bell:  
-Oh yes. All right. Well, yes. I'm talking now specifically about the Human Consciousness Project. You don't know about that? Oh, it's so fascinating. What they've done is they've taken computers and scattered them geographically around the world, reporting back to Mama Computer at Princeton. And these computers are constantly generating random numbers.
+Oh yes. All right. Well -
+
+[01:45:10] Charles Seife:  
+Mm-hm.
+
+[01:45:10] Art Bell:  
+Yes, I'm talking now specifically about the Human Consciousness Project.
+
+[01:45:15] Charles Seife:  
+Hmm, I'm not familiar.
+
+[01:45:16] Art Bell:  
+You don't know about that? Oh, it's so fascinating. What they've done is they've taken computers and scattered them geographically around the world, reporting back to Mama Computer at Princeton. And these computers are constantly generating random numbers.
 
 [01:45:33] Charles Seife:  
 Yes.
@@ -2289,7 +2313,13 @@ Well, and your response to that is?
 Is that you know pray about it, ask him, go to the source.
 
 [02:48:15] Art Bell:  
-Okay. All right. Well, I appreciate it, and I certainly get the idea. And it comes down to one word: faith, of course. Faith is what? Faith is a belief in something that you can't prove, right, Charles?
+Okay.
+
+[02:48:15] Caller 15:  
+You know -
+
+[02:48:16] Art Bell:  
+All right. Well, I appreciate it, and I certainly get the idea. And it comes down to one word: faith, of course. Faith is what? Faith is a belief in something that you can't prove, right, Charles?
 
 [02:48:28] Charles Seife:  
 That's absolutely right. And in fact, I don't think that science and faith are incompatible. They just don't seem to move in the same spheres. Stephen Jay Gould called them non-overlapping magisteria. That faith and religion worked and explained certain things, and science explains others. My sphere is science, and I just never was able to move to the other sphere, for better or for worse.

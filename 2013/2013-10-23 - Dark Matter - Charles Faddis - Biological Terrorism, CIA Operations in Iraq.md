@@ -65,10 +65,10 @@ That depends on how good you are. You know.
 Yes, I'm sure. Listen, we've got a lot of time, and we can go into all kinds of areas that'll probably get you in trouble. But I do want to talk to you about your book. I am, I'm a classic doomsday story lover. I don't care whether it's nuclear conflict, biological. I guess the totality of a biologic attack, you know, something really horrible. I'm into all that kind of stuff, and I read those books and see those movies. And you, so you've written something, right?
 
 [00:20:49] Charles Faddis:  
-Right. So the latest book I've written is a novel, and it's called Kaffa, and we can talk about the title and where that comes from. And it's about a fictional biological weapons attack On the United States, in this case, using the plague. And you know, when I write fiction, I try to do a couple of things. I mean, one is I try to make it fun, so it doesn't turn into a textbook or tedious. You know, it should be a fast read. It should be entertaining. But the second thing is, you know, I do try to write something that actually reflects, as much as I can, the reality of intelligence operations, counterterrorism operations, real threats. So you know, my books are not filled with cars that fly and nuclear wristwatches and all the James Bond stuff. It's you know, it's a much grittier, street level look at a world where people stay alive mostly by being quick and thinking two steps ahead, and you know you sort of live by your wits. And the biological weapons thing is actually a great topic for that because it's not science fiction. It is unfortunately what most WMD experts call the number one most realistic terrorist WMD threat that we are. Oh,
+Right. So the latest book I've written is a novel, and it's called Kaffa, and we can talk about the title and where that comes from. And it's about a fictional biological weapons attack On the United States, in this case, using the plague. And you know, when I write fiction, I try to do a couple of things. I mean, one is I try to make it fun, so it doesn't turn into a textbook or tedious. You know, it should be a fast read. It should be entertaining. But the second thing is, you know, I do try to write something that actually reflects, as much as I can, the reality of intelligence operations, counterterrorist operations, real threats. So you know, my books are not filled with cars that fly and nuclear wristwatches and all the James Bond stuff. It's you know, it's a much grittier, street level look at a world where people stay alive mostly by being quick and thinking two steps ahead, and you know you sort of live by your wits. And the biological weapons thing is actually a great topic for that because it's not science fiction. It is unfortunately what most WMD experts call the number one most realistic terrorist WMD threat that we are-
 
 [00:22:06] Art Bell:  
-I think so. I think so because biological agents multiply all by themselves without with our help, right?
+Oh, I think so. I think so because biological agents multiply all by themselves without with our help, right?
 
 [00:22:14] Charles Faddis:  
 Exactly right. I mean, what you're talking about. I mean, there's also the possibility of engineering, you know, nasty new things. But by and large, what you're talking about is being worried about people spreading pathogens that are already out there and are already engineered to kill human beings.
@@ -197,22 +197,40 @@ Yes.
 Is it your view that that really was the premise that launched that war, or just the publicly stated premise?
 
 [00:36:39] Charles Faddis:  
-You know, it is no. It's my view that a lot of that the people who launched that war believed that was true, but it did. If that had not been the premise, they would have found another one. If that makes sense. Now it does.
+You know, it is no. It's my view that a lot of that the people who launched that war believed that was true, but it did. If that had not been the premise, they would have found another one. If that makes sense. In other words, the deci-
 
 [00:36:53] Art Bell:  
-It makes a lot of sense.
+Oh, it does. It makes a lot of sense.
 
 [00:36:54] Charles Faddis:  
-The decision was made that we were going to get rid of Saddam. I think they legitimately had convinced themselves that, and we're talking now the administration that there were weapons of mass destruction and they weren't really going to be dissuaded. But even if you had, even if they had been convinced to the contrary, they would have been looking for another pretext. I should, you know, just to clarify here, I was actually named to head the first team going into Iraq in year January or February of 2002, and at the time that I was named to head that team, I was told that I was in charge of that. By the way, I shouldn't complain about that because I not only volunteered for it, I more or less demanded to take it. Okay, so I got what I deserved. But in any event, the word was we were sending in teams. I basically demanded, you know, said, "Hey, based on prior experience, I need to be the dude who takes the first team in." They agreed. I went. I so we were told that we were going into Iraq certainly by February 2002. We didn't actually get in until that summer, but that has to do with delays. We were attempting to get in there prior to that, and our mission from the day the team was stood up was to prepare the ground for an invasion. So we were not told. I mean, obviously, when you go in on the ground in a mission like this, you have a lot of requirements, and obviously, you're going to go collect on weapons of mass destruction. But we were not told go find out whether or not they have weapons of mass destruction. We were told we know they have weapons of mass destruction. We are going to invade. That decision has already been made as of February. 02. Primary in addition to everything else you're doing, your number one mission is go what we would call in the trade prepare the ground for the invasion.
+The decision was made that we were going to get rid of Saddam. I think they legitimately had convinced themselves that, and we're talking now the administration that there were weapons of mass destruction and they weren't really going to be dissuaded. But even if you had, even if they had been convinced to the contrary, they would have been looking for another pretext. I should, you know, just to clarify here, I was actually named to head the first team going into Iraq in year January or February of 2002.
+
+[00:37:32] Art Bell:  
+Okay.
+
+[00:37:32] Charles Faddis:  
+And at the time that I was named to head that team, I was told that I was in charge of that. By the way, I shouldn't complain about that because I not only volunteered for it, I more or less demanded to take it.
+
+[00:37:43] Art Bell:  
+Okay.
+
+[00:37:44] Charles Faddis:  
+So I got what I deserved. But in any event, the word was we were sending in teams. I basically demanded, you know, said, "Hey, based on prior experience, I need to be the dude who takes the first team in." They agreed. I went. I so we were told that we were going into Iraq certainly by February 2002. We didn't actually get in until that summer, but that has to do with delays. We were attempting to get in there prior to that, and our mission from the day the team was stood up was to prepare the ground for an invasion. So we were not told. I mean, obviously, when you go in on the ground in a mission like this, you have a lot of requirements, and obviously, you're going to go collect on weapons of mass destruction. But we were not told go find out whether or not they have weapons of mass destruction. We were told we know they have weapons of mass destruction.
+
+[00:38:37] Art Bell:  
+Mm-hmm.
+
+[00:38:37] Charles Faddis:  
+We are going to invade. That decision has already been made as of February '02. Primary- in addition to everything else you're doing, your number one mission is go what we would call in the trade prepare the ground for the invasion.
 
 [00:38:50] Art Bell:  
 Gotcha.
 
 [00:38:51] Charles Faddis:  
-You be the first guys on the ground to prep the ground for the military invasion that has the decision has already been made by the president. It will. God,
+You be the first guys on the ground to prep the ground for the military invasion that has the decision has already been made by the president. It will-
 
 [00:38:58] Art Bell:  
-That's dangerous. Can you give me a clue of what preparing for a ground invasion would entail for eight people?
+God, that's dangerous. Can you give me a clue of what preparing for a ground invasion would entail for eight people?
 
 [00:39:14] Charles Faddis:  
 So we go in with eight, and then obviously over a period of time we flow in a certain number of individuals afterward. But the size of the team still stays small. In other words, we're never talking more than a few dozen individuals total. We're collecting intelligence on the Iraqi military, for instance, because the U.S. Army and the U.S. Air Force have endless things they'd like to know about everything: their comms, their weapons, their morale, their logistical system, yada yada, everything in the world. So we're collecting boatloads of intelligence. We're establishing relations with the locals, with the Kurds in the north, to so that we're prepared to bring troops in. So we're checking roads, checking bridges, checking infrastructure. We're doing, we're identifying places for drop zones, helicopter landing zones. I mean, there's an endless amount of work. Some of it is strategic and cell of intelligence. Some of it's groundwork.

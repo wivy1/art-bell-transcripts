@@ -1898,7 +1898,7 @@ Okay.
 Time travel has always fascinated me, probably more than any other subject. And here's the question: if I were to come to you, Al, and I were to say, "Look, I have nearly unlimited resources. Certainly enough to be able to try and duplicate the project you've talked about. I want to experiment with time travel. Do you have enough technical knowledge to assist in building the equipment that it would take to do it again?"
 
 [02:23:12] Al Bielek:  
-I would not be able to do that fully at this time? No, because much of that technical expertise that I knew well in the '40s, as Ed Cameron has not all come back. The basic theory I understand. The more precise mathematics, the more fine details, the finesse, if you will, of how to build that equipment is largely lost.
+I would not be able to do that fully at this time, no, because much of that technical expertise that I knew well in the '40s as Ed Cameron has not all come back. The basic theory I understand. The more precise mathematics, the more fine details, the finesse, if you will, of how to build that equipment is largely lost.
 
 [02:23:37] Art Bell:  
 All right, and this is speculative. Then, Al, if we had somebody who could put together the technical aspect of it, and there was enough money to do it, and you had an opportunity to be part of it, would you run away from it or run to it? In other words, would you become involved again or not?
@@ -2065,11 +2065,20 @@ Yes.
 [02:32:47] Caller 11 (Charlie):  
 About the rotating fields on the transmitters, if you was to cross south of the equator, would the rotating fields need to go clockwise instead of counterclockwise?
 
+[02:33:00] Art Bell:  
+Um-
+
 [02:33:00] Caller 11 (Charlie):  
-I know it sounds a little stupid, but
+I know it sounds a little stupid, but-
 
 [02:33:02] Art Bell:  
-No, it doesn't. It does not sound stupid. It does not sound stupid. I'll tell you what I'm going to do. We are so woefully short of time here, toward the top of the hour, that I'm going to ask you to. Is it possible for you to hold on, sir?
+No, it doesn't.
+
+[02:33:03] Caller 11 (Charlie):  
+Yeah, I-
+
+[02:33:03] Art Bell:  
+It does not sound stupid. It does not sound stupid. I'll tell you what I'm going to do. We are so woefully short of time here, toward the top of the hour, that I'm going to ask you to. Is it possible for you to hold on, sir?
 
 [02:33:15] Caller 11 (Charlie):  
 Sure.
@@ -2100,10 +2109,7 @@ Yep.
 Okay, go ahead.
 
 [02:36:11] Al Bielek:  
-Post Office Box 671091 Marietta, Georgia. That's M A R I E T T A, Georgia, and the zip is. Trying to read it down here. Hang on a second.
-
-[02:36:32] Al Bielek:  
-It is 30066.
+Post Office Box 671091 Marietta, Georgia. That's M A R I E T T A, Georgia, and the zip is- Trying to read it down here. Hang on a second. It is 30066.
 
 [02:36:37] Art Bell:  
 Three zero zero six six.
@@ -2736,8 +2742,14 @@ Yes, Mr. Bielek. Please correct me if I'm confusing you with someone else. But d
 [03:04:09] Al Bielek:  
 Yes, that's true, and that was in the Montauk Project.
 
-[03:04:12] Caller 23:  
-Okay. Could you please speak a little to that, especially as to what, if anything, was found, and also the nature of the crafts that got people to Mars?
+[03:04:13] Caller 23:  
+Okay.
+
+[03:04:13] Al Bielek:  
+I-
+
+[03:04:13] Caller 23:  
+Could you please speak a little to that, especially as to what, if anything, was found, and also the nature of the crafts that got people to Mars?
 
 [03:04:23] Art Bell:  
 You bet. We'll ask about it, caller. Where are you from?
@@ -2817,10 +2829,16 @@ Yes.
 [03:07:48] Al Bielek:  
 Ah, no further back than the 1927 thing, as Al Bielek. What else may have been accomplished at Montauk? I still have not pulled all my memories on that, and there were many projects going on I had no connection with.
 
-But we do know from data at Montauk that they were capable of going at least 100,000 years into the past, and it is said by those who worked on the project 1 million years into the future, perhaps they could go further. We don't know. They had a capability of going very far into the past or the future. I did not engage in any of those far out trips, not to my knowledge.
+But we do know from data at Montauk that they were capable of going at least 100,000 years into the past, and it is said by those who worked on the project 1 million years into the future, perhaps they could go further. We don't know. They had a capability of going very far into the past or the future. I did not engage in any of those far out trips.
 
 [03:08:27] Caller 25:  
-Had you ever caused or altered the course of history?
+Had you-
+
+[03:08:27] Al Bielek:  
+Not to my knowledge.
+
+[03:08:28] Caller 25:  
+Had you ever caused some- altered the course of history?
 
 [03:08:32] Al Bielek:  
 I'm sorry. What?

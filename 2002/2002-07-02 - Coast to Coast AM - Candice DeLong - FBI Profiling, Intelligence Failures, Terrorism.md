@@ -155,7 +155,13 @@ That's right, and I'm going around the video camera and I'm going around taking 
 And where exactly are you in California again?
 
 [00:33:12] Caller 3:  
-Right now I'm in L.A. and I've driven to Oceanside. I spent a day out in Oceanside and I've seen a couple dead birds on rooftops. I've seen some on the highways, and they're telling people to get their horses shots because of this. And I'm thinking a correlation between them not spraying, you know, those chem spray stuffs, and this virus has now come out.
+Right now I'm in L.A. and I've driven to Oceanside. I spent a day out in Oceanside and I've seen a couple dead birds on rooftops. I've seen some on the highways, and they're telling people to get their horses shots because of this. And I'm thinking a correlation between them not spraying, you know, those chem spray stuffs.
+
+[00:33:28] Art Bell:  
+Yes.
+
+[00:33:28] Caller 3:  
+And this virus has now come out. And-
 
 [00:33:31] Art Bell:  
 Well, okay, they may be. Thank you very much. Two separate stories, but I appreciate your reporting to us. Anyway, I don't know that I would connect the apparent cessation of the chemtrail activity with the death of the birds-that might be a bit of a reach. In fact, both-I want to know about the death of the birds. He mentioned Oceanside and other areas in Southern California. Said he was in L.A. now. So, if anybody else out there is confirming those stories, I'd like to obviously follow up on it. The first part he said certainly is accurate. I've received a lot of information indicating that chemtrail activity seems to have either lessened or stopped. So it's something I'm monitoring very carefully. Thank you. A wild card line-you're on the air. Good morning. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
@@ -1704,10 +1710,22 @@ And they tortured him.
 Yes, they admit that they did. It's been in the newspapers. I'm not telling tales out of school.
 
 [02:29:53] Art Bell:  
-Okay, well then the obvious question is, do we go that far? Do we? That's French. I mean, do we go that far? Well, should we go that far?
+Okay, well then the obvious question is, do we go that far? Do we? That's French. I mean, do we go that far?
+
+[02:30:03] Candice DeLong:  
+Well-
+
+[02:30:04] Art Bell:  
+Should we go that far?
 
 [02:30:06] Candice DeLong:  
-I think when one considers what they would do to us if we were committing terrorist, trying to commit terrorist acts in their country,
+I think when one considers what they would do to us-
+
+[02:30:10] Art Bell:  
+Yes.
+
+[02:30:10] Candice DeLong:  
+If we were committing terrorist, trying to commit terrorist acts in their country,
 
 [02:30:14] Art Bell:  
 Yes,

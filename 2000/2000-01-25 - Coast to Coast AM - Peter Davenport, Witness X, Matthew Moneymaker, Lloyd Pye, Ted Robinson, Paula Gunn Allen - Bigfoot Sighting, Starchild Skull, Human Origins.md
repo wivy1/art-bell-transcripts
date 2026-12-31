@@ -883,8 +883,8 @@ So they are the couple that contacted me and asked my evaluation of it, what I w
 [00:59:25] Art Bell:  
 That's an amazing. That's an amazing story.
 
-[00:59:28] Lloyd Pye:  
-I became the caretaker.
+[00:59:27] Lloyd Pye:  
+It's still their property, but I became the caretaker.
 
 [00:59:29] Art Bell:  
 Now I understand fully the woman's feeling about the skulls. Most women wouldn't want skulls hanging around,
@@ -1859,10 +1859,10 @@ Native people see them all the time, by the way.
 Yes, is there? With regard to motive, what motive is there in myth or in whatever that that you could tell us about their interaction with us? Why are they interacting with us? What, what do we know?
 
 [02:07:06] Paula Gunn Allen:  
-Largely, they don't unless we ask them to. And largely, we're very careful about asking them to. See, Art, what your question implies is a very Western idea. As a Western, especially as an American, you think there's got to be a reason. But the reason would better be: what are we doing on their planet? Because they were here before us. And then the next question is, why are we interfering with them? And why don't we let them be? They mostly let us be. Well, they don't really, which is one of the reasons why we've got a problem. Better question is, why do they abduct people? That's a good. Well,
+Largely, they don't unless we ask them to. And largely, we're very careful about asking them to. See, Art, what your question implies is a very Western idea. As a Western, especially as an American, you think there's got to be a reason. But the reason would better be: what are we doing on their planet? Because they were here before us. And then the next question is, why are we interfering with them? And why don't we let them be? They mostly let us be. Well, they don't really, which is one of the reasons why we've got a problem. Better question is, why do they abduct people? That's a good question.
 
-[02:07:43] Art Bell:  
-I did ask that.
+[02:07:42] Art Bell:  
+Well, I did ask that.
 
 [02:07:44] Paula Gunn Allen:  
 I do wish I knew the answer. I don't know the answer. I do know that I don't particularly trust them, and I do know that I'm not real. I'm not one of those people that, and no, most Indian people that I know are not. We don't go around courting them and trying to get them to come talk to us because they are very different. It's like courting a bear.

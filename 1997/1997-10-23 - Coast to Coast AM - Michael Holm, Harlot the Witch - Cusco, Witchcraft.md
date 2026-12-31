@@ -1961,7 +1961,19 @@ All right.
 I did what I did in that church, Mr. Bell. I did out of virtue. To know, what must, what I must have known at that time. Donnie, I
 
 [02:43:38] Art Bell:  
-I buy what you're saying. That you believe that, and that that is your firm belief.
+I buy what you're saying,
+
+[02:43:39] Harlot the Witch:  
+Okay.
+
+[02:43:40] Art Bell:  
+that you believe that,
+
+[02:43:41] Harlot the Witch:  
+Yes.
+
+[02:43:41] Art Bell:  
+and that that is your firm belief.
 
 [02:43:42] Harlot the Witch:  
 Thank you.
@@ -2162,13 +2174,19 @@ Huh?
 You believe in astral projection
 
 [02:52:02] Harlot the Witch:  
-To a degree.
+To a degree. Only to a slim degree.
 
 [02:52:03] Caller 15 (Naomi):  
-Okay. Well, I know. All right. I listened to just one of his rerun shows while he was on vacation, and he was talking about astral projection.
+Okay. Well, I know Art, I listened to just one of his rerun shows while he was on vacation,
+
+[02:52:07] Harlot the Witch:  
+Mm-hmm.
+
+[02:52:07] Caller 15 (Naomi):  
+and he was talking about astral projection.
 
 [02:52:10] Harlot the Witch:  
-I've had many people try that on me before, and I just chew it up, spit it out, and send it back.
+Mm-hmm. I've had many people try that on me before, and I just chew it up, spit it out, and send it back.
 
 [02:52:14] Caller 15 (Naomi):  
 Okay. Well, astral projection is a very natural thing. I mean, you can just lay down. Okay. You understand the astral? Astral projection is natural. Why can't magic be the same way? Why can't you sit down and relax and communicate with the world with the forces, why you keep saying, well, God this, God that, God's this horrible being, and he's not this old man sitting up on a throne.
@@ -2234,16 +2252,34 @@ And he does the rest.
 Right.
 
 [02:54:23] Harlot the Witch:  
-I can't take no one to hell. It's not in my
+I can't take no one to hell. It's not in my power.
 
 [02:54:26] Caller 16:  
 Well. You said that your job is to trick them and
 
 [02:54:29] Harlot the Witch:  
-Oh yes,
+Oh yes, to trick them and to lead them,
 
 [02:54:30] Caller 16:  
-To deceive them and to practice witchcraft and yep whatnot. Well, I'm at a point now that if I could make a deal with the devil for a life of prosperity and wealth, I'll go with you because I, you know, I'm struggling day to day, and I'm tired of it. And I watch, you know, I watch my kids go without food, and I'm ready to go. Can you do that?
+deceive them,
+
+[02:54:31] Harlot the Witch:  
+and to lead them astray.
+
+[02:54:31] Caller 16:  
+And you practice witchcraft and
+
+[02:54:32] Harlot the Witch:  
+Exactly.
+
+[02:54:32] Art Bell:  
+Yep.
+
+[02:54:33] Harlot the Witch:  
+Mm-hmm.
+
+[02:54:33] Caller 16:  
+whatnot. Well, I'm at a point now that if I could make a deal with the devil for a life of prosperity and wealth, I'll go with you because I, you know, I'm struggling day to day, and I'm tired of it. And I watch, you know, I watch my kids go without food, and I'm ready to go. Can you do that?
 
 [02:54:57] Harlot the Witch:  
 Uncalled for, that. Having your kids go without food is uncalled for.
@@ -2288,7 +2324,7 @@ Go ahead.
 Can you practice your witchcraft to send me these riches?
 
 [02:56:17] Harlot the Witch:  
-All I need, sir, and I tell you what is there. If there is any way that before you leave the air, Art Bell can get and believe you me, I'm only upping up on this. If Mister Bell would be so kind to do so, I will give you my phone number. You give me your phone number. We'll talk off the air and we'll go from there. How about that? Would that be okay with you, sir?
+All I need, sir, and I tell you what is there. If there is any way that before you leave the air, Art Bell can get and believe you me, I'm on the up and up on this. If Mister Bell would be so kind to do so, I will give you my phone number. You give me your phone number. We'll talk off the air and we'll go from there. How about that? Would that be okay with you, sir?
 
 [02:56:40] Caller 16:  
 Sounds good to me.
@@ -2390,13 +2426,13 @@ All right, first-time caller line, you're on the air with Harlot, Patsy.
 Hi, Patsy.
 
 [03:03:45] Harlot the Witch:  
-Hi, Vassar.
+Hi there, sir.
 
 [03:03:46] Caller 17:  
-Hi, Harlot. This is a great show. Let me come online by saying, first of all, I am a die-hard Christian. Good.
+Hi, Art. This is a great show. Let me come online by saying, first of all, I am a die-hard Christian.
 
 [03:03:52] Harlot the Witch:  
-Here we go.
+Good. Here we go.
 
 [03:03:53] Caller 17:  
 From a standpoint, if you will allow me, Patsy, I would like to say a few things in my belief, and then you're more than welcome to respond to them.
@@ -2483,10 +2519,16 @@ Oh yeah, you and I would both be burned.
 They would come to my door, and you know what?
 
 [03:10:09] Caller 18:  
-Oh yeah, I know.
+Oh yeah. Oh yeah, I know.
 
 [03:10:10] Harlot the Witch:  
-Both you and Art would be burned in the town square. And I would love it.
+And you know what?
+
+[03:10:10] Caller 18:  
+Both you, I and Art would be burned in the town square.
+
+[03:10:13] Harlot the Witch:  
+And I would love it.
 
 [03:10:14] Art Bell:  
 Don't rule it out yet.
@@ -2528,7 +2570,19 @@ I agree with you. You do have to take responsibilities for your actions in this 
 And Satan is, you know, and Satan is my master, and everything that I do. It's like if I curse someone, I let it be known, let it be recorded on this night, let it be written in the books that must be that this must be recorded in, that I, Harlot, I Patsy, have committed this evil act of magic, and I will be held accountable. I must be held accountable. I must receive no mercy. In retaliation, I must be more hateful than my enemy. I must always be more hateful, more conniving, and more evil. The more retaliation that I bring upon myself, it increases the evil. Hail Satan, that's what I'm all about.
 
 [03:12:43] Caller 18:  
-I guess I have a question for you. Yes, okay. I'm pagan myself, and what I don't I've always viewed Satanism as a radically dissenting Christian sect because you follow the same belief system. It's just you work the opposite side of the street.
+I guess I have a question for you.
+
+[03:12:45] Harlot the Witch:  
+Yes, okay.
+
+[03:12:46] Caller 18:  
+I'm pagan myself,
+
+[03:12:49] Harlot the Witch:  
+Mm-hmm.
+
+[03:12:49] Caller 18:  
+and what I don't I've always viewed Satanism as a radically dissenting Christian sect because you follow the same belief system. It's just you work the opposite side of the street.
 
 [03:13:06] Harlot the Witch:  
 Ma'am, it is nowhere near the same. Let me give you a perfect example. In the Christian church, they do this: "Blessed are the poor in spirit. Blessed are the merciful, and so on. Blessed they may be in the eyes of God. Unblessed, unholy, blessed they are because they will be trodden upon and stomped down by cloven hooves and our army. It's different, hon. It's totally different.
@@ -2561,7 +2615,13 @@ I'll take one more phone call, if you will.
 No, we're about out of time here.
 
 [03:16:17] Harlot the Witch:  
-Okay. All right. Good night, America. And Art, I would like to be calling around and just dropping in some time and saying hi.
+Okay.
+
+[03:16:17] Art Bell:  
+All right.
+
+[03:16:17] Harlot the Witch:  
+Good night. Good night, America. And Art, I would like to be calling around and just dropping in some time and saying hi.
 
 [03:16:23] Art Bell:  
 All right.

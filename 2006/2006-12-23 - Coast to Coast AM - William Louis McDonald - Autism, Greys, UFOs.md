@@ -134,7 +134,13 @@ I want to tell you about something that happened to me when I was in the Philipp
 Okay.
 
 [00:31:43] Caller 3 (Will):  
-In 1980, a friend of mine and I we were skating around. I was stationed up at the Navy Hospital at Subic Bay, and we were skating around the hospital, a circular road around the hospital, just skating. And then he went in. I said, "Well, I'm going to go around one more time." And I went around that last time, and when I got back in front of the barracks, a huge light shined down on me. It just appeared from nowhere. Just a huge light, shining down on me. I looked up, and all I could see was this bright light. That I didn't hear any noise, I didn't feel any air, as if it was a helicopter, and it just sat there in the middle of the sky.
+In 1980, a friend of mine and I we were skating around. I was stationed up at the Navy Hospital at Subic Bay.
+
+[00:31:51] Art Bell:  
+Mm-hmm.
+
+[00:31:52] Caller 3 (Will):  
+And we were skating around the hospital, a circular road around the hospital, just skating. And then he went in. I said, "Well, I'm going to go around one more time." And I went around that last time, and when I got back in front of the barracks, a huge light shined down on me. It just appeared from nowhere. Just a huge light, shining down on me. I looked up, and all I could see was this bright light. That I didn't hear any noise, I didn't feel any air, as if it was a helicopter, and it just sat there in the middle of the sky.
 
 [00:32:29] Art Bell:  
 That's odd.
@@ -555,7 +561,7 @@ So excited. I don't know about that. So concerned would fit a bit more easily. B
 That's wonderful news, Art, because I haven't been in the Far East since 1994. So it's been a while. I made probably six or seven extended trips from say 1987 through 1994, and a major business deal was destroyed in the Kobe earthquake. And I haven't been back since. So if those changes are occurring, I'm thrilled.
 
 [01:24:27] Art Bell:  
-Absolutely. Moving back though to the abductees, how did you put all that together? I mean, how did you get from these alarming numbers with autism to the greys? I mean, I can see how you got there. I just kind of want you to explain.
+Absolutely. Moving back though to the abductees, how did you put all that together? I mean, how did you get from these alarming numbers with autism to the greys? I mean, I can see how you got there. I just kind of want you to explain to the audience.
 
 [01:24:40] William Louis McDonald:  
 Well, I've interviewed probably over 1,200 people since 1991 who claim to be abducted, and out of those, 248 were stories by people whose stories you couldn't break. People who had a military or an intelligence community pedigree, people who were just down home, honest, like Whitley Strieber and Anne Strieber, people who were trustworthy, and people who clearly were not the victims of child sexual abuse, persons who were not psychotic to some degree, people who weren't struggling with combinations of neurosis and depression, and as a result, you know, I then looked at their stories and I compared them to other people's stories, and it was that those 248 stories that then coalesced and you know conformed into patterns and trends, which ended up in the illustrations that I produced over the last 12 to 14 years. And so it was a gradual process. Art. I didn't just wake up and one morning and decide this stuff. This has been going on since 1992. That I've started to see patterns and things that were developing. But when you become the parent of a child who has pervasive developmental disorder and autism spectrum disorder, then these patterns that you've worked with in the UFO community for years suddenly scream at you because you're staring it in the face. It's right there in front of you, in your own
@@ -824,7 +830,7 @@ This is all incredibly alarming, and too much of this is making sense to me. It'
 But I also want to announce tonight about the big black triangle sighting. Are you willing to do that as well?
 
 [02:00:25] Art Bell:  
-Oh, of course. We'll get to that as we come back
+Oh, of course. We'll get to that as we come back, and then-
 
 [02:00:28] William Louis McDonald:  
 Because it turns out, Art, you're not a liar.

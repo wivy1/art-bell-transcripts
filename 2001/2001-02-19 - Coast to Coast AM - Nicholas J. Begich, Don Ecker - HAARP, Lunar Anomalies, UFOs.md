@@ -2631,7 +2631,13 @@ So the American flag could stand out.
 Sure.
 
 [03:29:47] Art Bell:  
-And so it waggled around, and people said, "Look, it's air." Yeah. Well, obviously, if you're going to fake something, you're going to do a better job than that, and it's not going to flap around at all.
+And so it waggled around, and people said, "Look, it's air."
+
+[03:29:53] Don Ecker:  
+Yeah.
+
+[03:29:53] Art Bell:  
+Well, obviously, if you're going to fake something, you're going to do a better job than that, and it's not going to flap around at all.
 
 [03:29:59] Don Ecker:  
 Ladies and gentlemen, believe me, we went to the moon.

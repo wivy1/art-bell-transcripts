@@ -1229,7 +1229,13 @@ Bell Laboratory confirmed that they thought we got it from the Russians.
 Well, at that time, and I'm just saying what I believe. Our technological advances were far ahead of the Soviets, were they not?
 
 [01:27:41] John B. Alexander:  
-Yes, in most areas, some they weren't. Yeah, that was not across the board. I mean, there were areas that the Soviets had done some work that exceeded our capabilities.
+Yes, in most areas.
+
+[01:27:43] Philip J. Corso:  
+In some areas they were, some they weren't.
+
+[01:27:46] John B. Alexander:  
+Yeah, that was not across the board. I mean, there were areas that the Soviets had done some work that exceeded our capabilities.
 
 [01:27:54] Philip J. Corso:  
 In fact, I we were really one day. I went to the general. See, I was the first project officer on anti missile. Then I recommended the colonel, a friend of mine. He came to me one day and he said, "Phil, I got something very serious. The Soviets can take their ICBMs and change trajectory in the air." That was a very serious thing. That left us almost without any defenses.

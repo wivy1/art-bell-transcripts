@@ -2730,7 +2730,7 @@ Hi.
 Hello there.
 
 [02:01:45] Caller 9 (Laura):  
-This is Laura from.
+This is Laura from New-
 
 [02:01:46] Art Bell:  
 Laura, pick up your telephone.
@@ -2829,7 +2829,7 @@ She didn't know how to love herself, and she didn't treat herself good. It was a
 What about dad?
 
 [02:03:44] James Van Praagh:  
-Well, hold on, because I want to finish with my mother because she's pushing. She's pushing in here. She's telling me about the weight problem. That there's a weight problem.
+Well, hold on, because I want to finish with my mother because she's pushing. She's pushing in here. She's telling me about the weight problem. That there's a weight problem. And-
 
 [02:03:53] Caller 9 (Laura):  
 Hurry up and wait.
@@ -3966,10 +3966,16 @@ And
 I do. They should thank me.
 
 [02:42:37] Caller 18:  
-They should. I think your listeners should check out the Skeptical Inquirer. I don't work for them. I just recently discovered it about a week ago. As a matter of fact, but it is to me it is just excellent reading. If you're interested in the scientific,
+They should. I think your listeners should check out the Skeptical Inquirer. I don't work for them. I just recently discovered it about a week ago, as a matter of fact.
+
+[02:42:46] Art Bell:  
+Mm-hmm.
+
+[02:42:46] Caller 18:  
+But it is, to me it is just excellent reading. If you're interested in the scientific explanation.
 
 [02:42:50] Art Bell:  
-Oh no, it is, it is absolutely is. I agree.
+Oh no, it is. It absolutely is. I agree.
 
 [02:42:52] Caller 18:  
 And all right, enjoy the show. Thank you for taking the call.

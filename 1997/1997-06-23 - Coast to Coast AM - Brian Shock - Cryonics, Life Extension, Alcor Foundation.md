@@ -1044,7 +1044,19 @@ I don't believe they can take care of the body. They can keep it in good shape. 
 Well, okay, there you are, Brian.
 
 [01:35:55] Brian Shock:  
-Okay, I'm not really sure how to address that question. What I was hearing first, I think, was you were drawing a say distinction between freezing living tissue and freezing a dead organism, a person. Yep. Yep. Well, I don't think we can necessarily draw that distinction because death is a very open concept right now. It used to be that a person was dead when their heart stopped. Well, clearly that's not the case because people are revived from that condition all the time happens every day. Right now, we can't even necessarily think of cessation of brain activity as real death because, well, people who go in for this hypothermic arrest surgery we've been talking about-they have no brainwaves.
+Okay, I'm not really sure how to address that question. What I was hearing first, I think, was you were drawing a say distinction between freezing living tissue and freezing a dead organism, a d-
+
+[01:36:12] Art Bell:  
+Yep.
+
+[01:36:12] Brian Shock:  
+Person.
+
+[01:36:13] Art Bell:  
+Yep.
+
+[01:36:13] Brian Shock:  
+Well, I don't think we can necessarily draw that distinction because death is a very open concept right now. It used to be that a person was dead when their heart stopped. Well, clearly that's not the case because people are revived from that condition all the time happens every day. Right now, we can't even necessarily think of cessation of brain activity as real death because, well, people who go in for this hypothermic arrest surgery we've been talking about-they have no brainwaves.
 
 [01:36:48] Art Bell:  
 And yet they come back.

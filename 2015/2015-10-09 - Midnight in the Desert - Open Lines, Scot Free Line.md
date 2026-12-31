@@ -680,7 +680,13 @@ And what year she died, and she said it was 1905. A couple other questions, noth
 Well, maybe that's like cussing at you.
 
 [00:44:30] Caller 8 (Maple):  
-Exactly, and I didn't think anything of it. Well, Sierra, the girl that was with us, my cousin's friend, she was writing it all down. So after we saw it, we were all a little freaked out. We stopped after and we went over the numbers and letters that it was saying, and at the end it spelled out the word onion. And so we were like, oh, that's kind of weird. Now, on your guest last night, I believe he was talking about the deep web. Now, I guess the instead of .com, those sites are called .onion. So I'd never been on the deep web before, but we decided to go on a Tor Browser, and we typed in this gibberish that she gave us, and then dot onion, and it went to a child torture porn site. No word of a lie.
+Exactly, and I didn't think anything of it. Well, Sierra, the girl that was with us, my cousin's friend, she was writing it all down. So after we saw it, we were all a little freaked out. We stopped after and we went over the numbers and letters that it was saying, and at the end it spelled out the word onion. And so we were like, oh, that's kind of weird. Now, on your guest last night, I believe he was talking about the deep web. Now, I guess the instead of .com, those sites are called .onion. So I'd never been on the deep web before, but we decided to go on a Tor Browser, and we typed in this gibberish that she gave us, and then dot onion, and it went to a child torture porn site.
+
+[00:45:10] Art Bell:  
+My G-
+
+[00:45:10] Caller 8 (Maple):  
+No word of a lie.
 
 [00:45:12] Art Bell:  
 You really are living on the edge, aren't you?
@@ -689,7 +695,13 @@ You really are living on the edge, aren't you?
 It was insane. It was the scariest ghost thing that has ever happened to me, and the only so.
 
 [00:45:20] Art Bell:  
-Well, that's quite enough, and you better stay off the dark web.
+Well, that's quite enough. And-
+
+[00:45:22] Caller 8 (Maple):  
+Yeah.
+
+[00:45:23] Art Bell:  
+And you better stay off the dark web.
 
 [00:45:25] Caller 8 (Maple):  
 Exactly. Yeah, I don't ever want to go back there. That's for sure.
@@ -1268,7 +1280,7 @@ Yes,
 And I learned how to isomerize, make hash oil, and I had a little bit of it in a bottle carrier, yeah. Excuse me, a bottle cap.
 
 [01:12:47] Art Bell:  
-Yeah.
+Yes.
 
 [01:12:48] Caller 17:  
 And a little bag in my pocket, and we were sitting in this neighborhood smoking this stuff.
@@ -1577,7 +1589,19 @@ I said, "Are you sure he's in the house?" And she says, "He's getting ready to g
 Yes.
 
 [01:24:16] Caller 20 (Jack):  
-And this is where I know for sure that there are spirits and souls. Because as I walked through the frame of the door. I felt him go straight through me, and a tingling feeling all around me. And I pulled back the curtain in the shower, and he had died of a massive heart attack. Slumped over in the tub.
+And this is where I know for sure that there are spirits and souls. Because as I walked through the frame of the door. I felt him go straight through me, and a tingling feeling all around me.
+
+[01:24:31] Art Bell:  
+Mm.
+
+[01:24:31] Caller 20 (Jack):  
+And I pulled back the curtain in the shower, and he had died of a massive heart attack.
+
+[01:24:35] Art Bell:  
+Oh, my God.
+
+[01:24:35] Caller 20 (Jack):  
+Slumped over in the tub.
 
 [01:24:36] Art Bell:  
 You know, sir, I've heard so many stories like that. That's really something. That is freaky. And I've heard people say I was over my, you know, dying grandfather or something, and he died, and I felt his soul go through me. And so you really did feel that, huh?
@@ -1820,7 +1844,7 @@ Right, we don't put those on the air. But all right, thank you very much. I appr
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:36:16] Art Bell:  
-Or of course on Skype at MITD51 or outside North America MITD55. And with that in mind, let's see where we go. Let's give that prison time to set up. By the way, there has been no, as of yet, J.C. presence. So, if this show goes by without J.C. making some sort of appearance. I am going to conclude that the person doing the posting on Facebook, well, just is not working for the Lord. Let's put it that way. Oklahoma City. Hello. Hello. Going once.
+Or of course on Skype at MITD51 or outside North America MITD55. And with that in mind, let's see where we go. Let's give that person time to set up. By the way, there has been no, as of yet, J.C. presence. So, if this show goes by without J.C. making some sort of appearance. I am going to conclude that the person doing the posting on Facebook, well, just is not working for the Lord. Let's put it that way. Oklahoma City. Hello. Hello. Going once.
 
 [01:37:05] Caller 23:  
 Art?
@@ -2789,7 +2813,7 @@ Not good, no.
 Well, we got our, you know, Pentax and try and take pictures. We had seen a lot of your things that we thought were UFOs.
 
 [02:14:33] Art Bell:  
-Okay, you're breaking up a little on me. You're going to have to be good and close to the microphone, whatever.
+Okay, you're breaking up a little on me. You're going to have to be good and close to the microphone, whatever that-
 
 [02:14:38] Caller 32 (Trey):  
 I'm actually hearing that too.

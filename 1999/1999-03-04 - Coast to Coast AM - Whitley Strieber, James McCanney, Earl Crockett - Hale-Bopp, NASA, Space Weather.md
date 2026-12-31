@@ -86,10 +86,16 @@ Well, well, we have some things that we can get into later on in the program tha
 Listen, no offense, but the hell with the rest of the program. If you have information on Hale-Bopp, I want to know about it. I'm serious, and either one of you, both of you, are welcome to spill your guts on what you know about this.
 
 [00:04:57] James McCanney:  
-Earl, should I start out and-
+Earl, should I start out and you-
 
 [00:04:59] Earl Crockett:  
-Well, I have a little background that will lead right into this. For one thing, that what we stand for at the Millennium Group more than anything, is that we have a great deal of issue with the way that science is being conducted, primarily by NASA and by the astronomy community.
+Well-
+
+[00:05:00] James McCanney:  
+Go ahead, Earl.
+
+[00:05:00] Earl Crockett:  
+Art, we have a little background that will lead right into this. For one thing, that what we stand for at the Millennium Group more than anything, is that we have a great deal of issue with the way that science is being conducted, primarily by NASA and by the astronomy community.
 
 [00:05:16] Art Bell:  
 Do you think they're being dishonest?
@@ -578,13 +584,7 @@ Explain this one, Hurricane Gilbert. Remember Hurricane Gilbert? Had it was I be
 Oh yeah,
 
 [00:31:53] Whitley Strieber:  
-Went all the way up into the stratosphere, farther than any storm cells they had ever seen. It was an extremely unusual situation.
-
-[00:32:01] Art Bell:  
-What does that mean?
-
-[00:32:02] Whitley Strieber:  
-Does that have anything to do with what you're talking about?
+Went all the way up into the stratosphere, farther than any storm cells they had ever seen. It was an extremely unusual situation. What does that mean? Does that have anything to do with what you're talking about?
 
 [00:32:04] James McCanney:  
 Well, the fact is that the sun has pumped up electrically, and that filters down through our five layers of magnetic field, and it's pumping up our ionosphere to level above normal, and
@@ -991,8 +991,8 @@ So there's still enough that the object's still there.
 [00:48:08] Art Bell:  
 Yeah, but revisiting for a second, the first photograph Chuck Shramek took, then the supposed university professor photograph that our friend down in Atlanta, Courtney Brown, Professor Brown at Emory, still will not tell us where he got.
 
-[00:48:25] Art Bell:  
-Let me ask you.
+[00:48:26] Whitley Strieber:  
+Let me ask you-
 
 [00:48:26] Art Bell:  
 And the whole scandal. What the hell? You're telling us there is some kind of companion after all of that? After they proved with a photograph from Hawaii that the photograph that was given to us was fraudulent. We put both up. The real one. The fraudulent one.

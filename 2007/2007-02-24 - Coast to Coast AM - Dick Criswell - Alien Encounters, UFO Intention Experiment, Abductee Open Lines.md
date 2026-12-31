@@ -291,7 +291,7 @@ Okay, it's off.
 Okay.
 
 [00:29:25] Caller 8:  
-Okay, in '98, I was working in my shop on some airplane parts I was building, and I had this terrible, terrible feeling of being watched. And I happen to notice that my cats were staring at something I couldn't see by the door. So I took a chance and I said, "I know you guys are here. Talk to me." So in the back of my mind, I hears this voice that says, "Why do you make these things?" I says, "It pleases me and it makes me happy." And while they were mulling on that, I says, "Tell me how your invisible machines work." And they said there are many ways. I said, "Show me." So I flew out of my body towards one of these gray aliens that were in my garage, and I got smaller and smaller, atomically small, and I passed through the atoms of his biosuit, and I arrived in an area where I saw millions and millions of orbiting atoms around cup, millions and millions of electrons orbiting around copper atoms. And full size, this would have been a plate of metal underneath the suit. And excuse me, my cat is sitting on my script.
+Okay, in '98, I was working in my shop on some airplane parts I was building, and I had this terrible, terrible feeling of being watched. And I happen to notice that my cats were staring at something I couldn't see by the door. So I took a chance and I said, "I know you guys are here. Talk to me." So in the back of my mind, I hears this voice that says, "Why do you make these things?" I says, "It pleases me and it makes me happy." And while they were mulling on that, I says, "Tell me how your invisible machines work." And they said there are many ways. I said, "Show me." So I flew out of my body towards one of these gray aliens that were in my garage, and I got smaller and smaller, atomically small, and I passed through the atoms of his biosuit, and I arrived in an area where I saw millions and millions of orbiting atoms around cop- millions and millions of electrons orbiting around copper atoms. And full size, this would have been a plate of metal underneath the suit. And excuse me, my cat is sitting on my script.
 
 [00:30:50] Art Bell:  
 Why do you have a script?
@@ -1373,7 +1373,7 @@ Yeah, I talked to you about remote viewing and about an experience that I had. I
 Oh yes, I recall.
 
 [01:35:22] Caller 19 (Miles):  
-Well, you know, toying around with the idea of getting into it, but I'm kind of like you when it comes to your view of mass consciousness, and I'm not really sure where it comes from. You know, if it's a God-given gift or if it's actually you know a Lucifer, and I go back and forth sometimes. And one of the things that made me think that it could be of Lucifer is Donahue's interview.
+Well, you know, toying around with the idea of getting into it, but I'm kind of like you when it comes to your view of mass consciousness, and I'm not really sure where it comes from. You know, if it's a God-given gift or if it's actually, you know, of Lucifer, and I go back and forth sometimes. And one of the things that made me think that it could be of Lucifer is Donahue's interview.
 
 [01:35:49] Art Bell:  
 Donahue.

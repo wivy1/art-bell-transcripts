@@ -1799,10 +1799,10 @@ Any anyway, I'm stuck on that for some reason. It's
 It's interesting. I mean, it's something that you wouldn't think, especially because you could. I can imagine the boy had left the door open for the paramedics to come in. He was lying flat on his back on the couch, not moving.
 
 [01:12:44] Art Bell:  
-Parallel.
+Paralyzed.
 
 [01:12:45] Leland Gregory:  
-The paramedics in their gloves and their suits and all that. You know, I'm sure they looked like something out of ET, and they did a full examination, and then they finally asked him. You know, you said, "Where is it? Where is the problem?" He said, "Right here." And it was, you know, belly button.
+Here comes the paramedics in their gloves and their suits and all that. You know, I'm sure they looked like something out of ET, and they did a full examination, and then they finally asked him. You know, you said, "Where is it? Where is the problem?" He said, "Right here." And it was, you know, belly button.
 
 [01:13:01] Art Bell:  
 All right, onward.

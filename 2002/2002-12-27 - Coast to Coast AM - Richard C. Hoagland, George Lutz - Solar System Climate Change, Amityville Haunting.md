@@ -188,7 +188,7 @@ Well, a few years ago, I mean, we have Hubble in orbit, and it can take images o
 Way out there.
 
 [00:12:49] Richard C. Hoagland:  
-Way out there. It's 4 billion plus miles. It's actually it's it comes inside the orbit of Neptune for a period of time, and then it goes back out. It's a very elliptical orbit, tilted very, very significantly to the rest of the.
+Way out there. It's 4 billion plus miles. It's actually it's it comes inside the orbit of Neptune for a period of time, and then it goes back out. It's a very elliptical orbit, tilted very, very significantly to the rest of the plane of the planets.
 
 [00:13:04] Art Bell:  
 Yeah, well, it's way out there. What evidence do we have there's warming on Pluto?
@@ -605,7 +605,7 @@ And we have absolute unequivocal proof this is going on. Whereas on the other di
 We don't.
 
 [00:36:19] Richard C. Hoagland:  
-In Sumer, all we have is the chera and camera, camera and mirrors of. He's the bad guy. He's the bad guy. We must take him out. We must.
+In Sumer, all we have is the chimera and mirrors of "He's the bad guy. He's the bad guy. We must take him out. We must have regime change."
 
 [00:36:28] Art Bell:  
 No, and your explanation, Richard, is every bit as good as the non-existent explanation given by our administration, which is none at all. I mean, none at all.
@@ -1172,7 +1172,7 @@ Good night, and see you later.
 Really?
 
 [01:07:34] Art Bell:  
-Yeah.
+Yeah. All right.
 
 [01:07:35] George Lutz:  
 We invited him back another time, you know, to come back for dinner, and he said he would, and that was it.
@@ -1375,8 +1375,14 @@ I believe that since I was not allowed up on the third floor to the to where the
 [01:24:04] Art Bell:  
 And Mary, you believe that house is going to, as you put it, implode again?
 
+[01:24:07] Mary Pascarella:  
+Absolutely.
+
+[01:24:07] Art Bell:  
+All right.
+
 [01:24:08] Mary Pascarella:  
-Absolutely. You get somebody that's very susceptible.
+You get somebody that's very susceptible.
 
 [01:24:11] Art Bell:  
 Mary, we're out of the thing you walk, time, and I've got to go. But I want to thank you for calling in, and thank you so much.
@@ -1672,11 +1678,11 @@ Do you think that his case should be reviewed for the reasons you're talking abo
 [01:41:15] George Lutz:  
 I don't know that what I think. I don't know if that matters.
 
-[01:41:18] Art Bell:  
-It probably doesn't, but it's an important question.
+[01:41:16] Art Bell:  
+It probably doesn't, but it's an important question. Do you-
 
-[01:41:21] George Lutz:  
-Do you? That his appeals they have failed. I don't. I think that a disservice was done to him terribly years ago. That he that it wasn't a full-blown insanity plea. That it wasn't appealed on that basis. That it wasn't an absolute. That he needed psychiatric care and still does. I think it's inhumane to think that. Okay, they got the guy. He did it. Yes, physically he did the murders, but spiritually, emotionally, no. I don't believe that he's in a pure sense responsible for that as a human being. I think that he needs help, and I don't think that anyone cares enough to try to get it for him anymore. We did what we could, and we tried a number of different ways. And his attorney, William Weber, was wanted to do a book and make money off him, and signed Ronald DeFeo up for a 5% cut of whatever book that his lawyer did, you know, put together. So it became obvious that these people were not going to try to help him.
+[01:41:18] George Lutz:  
+He had his appeals. They've failed. I don't. I think that a disservice was done to him terribly years ago. That he that it wasn't a full-blown insanity plea. That it wasn't appealed on that basis. That it wasn't an absolute. That he needed psychiatric care and still does. I think it's inhumane to think that. Okay, they got the guy. He did it. Yes, physically he did the murders, but spiritually, emotionally, no. I don't believe that he's in a pure sense responsible for that as a human being. I think that he needs help, and I don't think that anyone cares enough to try to get it for him anymore. We did what we could, and we tried a number of different ways. And his attorney, William Weber, was wanted to do a book and make money off him, and signed Ronald DeFeo up for a 5% cut of whatever book that his lawyer did, you know, put together. So it became obvious that these people were not going to try to help him.
 
 [01:42:25] Art Bell:  
 The final night that you spent in that house, you've never talked about. You've always refused to talk about the last night in the house. Why?
@@ -1768,13 +1774,19 @@ Yeah, don't do that.
 [01:49:10] George Lutz:  
 What went through my mind then? I know the main thing was: how do we fix this? What caused this? That's the obvious stuff.
 
-[01:49:19] Art Bell:  
-All right. Well, obviously aside the
+[01:49:16] Art Bell:  
+All right. Well, obviously aside-
+
+[01:49:18] George Lutz:  
+The revulsion that I remember feeling also. I mean, this is-
+
+[01:49:21] Art Bell:  
+Of course.
 
 [01:49:21] George Lutz:  
-Revulsion that I remember feeling, also, I mean, this is not a pleasant thing.
+This is not a pleasant thing.
 
-[01:49:25] Art Bell:  
+[01:49:22] Art Bell:  
 Yeah, of course not. And seeing somebody levitate in the air.
 
 [01:49:29] George Lutz:  
@@ -1894,11 +1906,17 @@ Yeah, and really, if you're buying the house and you're walking into that, you k
 [01:54:09] George Lutz:  
 Well, the mattresses weren't there, nothing like that. I mean, we had our own beds. The it was one of those things that was decided at the closing. What happened at the closing was that they had the people that ran the estate had filled up the oil tank, which was almost another $2,000 in cash that was needed right then and there too. So the actual cash out of pocket at the closing, including the furniture and everything, was about $24,000, something like that. On the last night that we were in there, the I wasn't able to get up out of bed. There was a storm going on. As far as we were concerned, as a family in the house while we were awake,
 
-[01:54:50] Art Bell:  
+[01:54:47] Art Bell:  
 A storm in the house?
 
-[01:54:51] George Lutz:  
-No house. While we were in the house, there was a storm going on right around outside.
+[01:54:48] George Lutz:  
+No, out-
+
+[01:54:49] Art Bell:  
+Out-
+
+[01:54:50] George Lutz:  
+While we were in the house, there was a storm going on right around outside.
 
 [01:54:56] Art Bell:  
 Okay.

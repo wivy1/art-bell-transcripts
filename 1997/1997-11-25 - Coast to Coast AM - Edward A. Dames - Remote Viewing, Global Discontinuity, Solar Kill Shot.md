@@ -104,7 +104,13 @@ You what?
 Yeah, I took one by mistake once.
 
 [00:24:28] Caller 2:  
-Anyway, the house plant started to grow big and beautiful and gigantic.
+Anyway, the house plant started to grow big and beautiful and
+
+[00:24:34] Art Bell:  
+Really?
+
+[00:24:35] Caller 2:  
+Gigantic.
 
 [00:24:36] Art Bell:  
 Really?
@@ -656,13 +662,19 @@ But anyway, I don't know. It just seems like nobody's really talking about the, 
 I talk. I talk about it all the time.
 
 [00:41:06] Caller 8 (Mary):  
-Well, I know you do, but the government doesn't, and the media doesn't.
+Well, I know you do, but the government doesn't, and the TV doesn't.
 
 [00:41:09] Art Bell:  
-That's right.
+Well, that's right.
 
 [00:41:10] Caller 8 (Mary):  
-They don't. Yeah.
+Yeah.
+
+[00:41:10] Art Bell:  
+They don't.
+
+[00:41:10] Caller 8 (Mary):  
+Yeah.
 
 [00:41:11] Art Bell:  
 Why do you think they don't?
@@ -1163,10 +1175,16 @@ And well, I was going to suggest the exceptions of Nagasaki and Hiroshima.
 And some unfortunate circumstances in Vietnam too, when hatreds were really really flared on both sides. But it is not our policy any longer to do that. These are the '90s. To equip.
 
 [01:28:22] Art Bell:  
-Things have changed. Well, yes. Now we of course don't intentionally target them, and when they do occur, we call it collateral damage.
+Mm-hmm.
 
-[01:28:31] Edward A. Dames:  
-But that's not. That's a lot different than intentionally attempting. I used to recruit people for Delta Force. I used to recruit young troops for Delta Force, and I had to ask them, you know, Sergeant so-and-so, do you have any qualms about killing civilians? And the answer was, no, sir. Well, that was part of the answer that I needed, believe it or not, because you couldn't have a person put a bullet through a civilian mistakenly, and then have them try to, you know.
+[01:28:22] Edward A. Dames:  
+Things have changed.
+
+[01:28:24] Art Bell:  
+Well, yes. Now we of course don't intentionally target them, and when they do occur, we call it collateral damage.
+
+[01:28:30] Edward A. Dames:  
+That's correct. But that's not- that's a lot different than intentionally attempting. I used to recruit people for Delta Force. I used to recruit young troops for Delta Force, and I had to ask them, you know, Sergeant so-and-so, do you have any qualms about killing civilians? And the answer was, no, sir. Well, that was part of the answer that I needed, believe it or not, because you couldn't have a person put a bullet through a civilian mistakenly, and then have them try to, you know.
 
 [01:28:55] Art Bell:  
 How many answered the wrong way?
@@ -1976,13 +1994,13 @@ But also the pitfalls involved in. We want our students, those who are really in
 East of the Rockies, you're on the air with Major Ed Dames. Good morning. Where are you, please?
 
 [02:37:27] Caller 14 (Dave):  
-Yeah, this is Dave, and I'm in Gary.
+Yeah, hi, this is Dave, and I'm in Gary, Indiana.
 
 [02:37:30] Art Bell:  
-Dave. Hi.
+Hi, Dave.
 
 [02:37:31] Caller 14 (Dave):  
-One of your faxers stole my thunder with the pyramids, and I was kind of a two-part question. I was kind of curious. The dating of the pyramids and so forth has been dated as possibly being much older. Could they have been built for this reason?
+Hi. One of your faxers stole my thunder with the pyramids, and I was kind of a two-part question. I was kind of curious. The dating of the pyramids and so forth has been dated as possibly being much older. Could they have been built for this reason?
 
 [02:37:48] Art Bell:  
 Oh, that is such a good question, Ed. There are many people who believe, and of course we know that these cycles have occurred before, and there are many people who believe that a previous civilization constructed the pyramids as, or specifically, to protect against something like this, or to affect something like this. Any anything on that?
@@ -2000,7 +2018,7 @@ There's a lot of good ones, aren't?
 I know, I know.
 
 [02:38:39] Edward A. Dames:  
-Infinite number of good ones.
+There's an infinite number of good ones.
 
 [02:38:41] Art Bell:  
 I know so many questions.
@@ -2438,7 +2456,7 @@ I'm in West Virginia, Casper.
 Yes, sir.
 
 [03:09:47] Caller 22:  
-Yeah, I got one question for Major Dames. According to one of your targetings, there was an extraterrestrial race on Mars that was supposed to be kind of a helpful group that you did like in '96 when you were on Art Bell. You remember that?
+Yeah, I got one question for Major Ed Dames. According to one of your targetings, there was an extraterrestrial race on Mars that was supposed to be kind of a helpful group that you did like in '96 when you were on Art Bell. You remember that?
 
 [03:10:02] Art Bell:  
 Yeah, that that that was work that was done early work in conjunction with the one who's been disowned, right, Ed?

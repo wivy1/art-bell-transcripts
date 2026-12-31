@@ -1899,13 +1899,19 @@ Yeah, right.
 Just by coincidence.
 
 [02:19:59] Roger Leir:  
-So he finally calls me back, and his voice was undoubtedly stressed. He said- I said, "Where are you?" I said, "I'm in the-" He said, "I'm in the car." I said, "Well, what'd you find?" He said, very briefly, "I cannot talk to you now. I cannot talk to you on this phone. I may be in trouble." And he said, "I'll call you when I get to a landline." And I did not hear from him for a day and a half. I became quite concerned and made numerous phone calls to try and get him, and I couldn't get him. Now, Whitley, you're going to, I'm sure, attest to this too, from the experience, personal experience you've had, and the experience that I've had working with Derrel and so on. Sometimes abductees who are, for whatever the reason, allowed to retain some conscious memories have some absolute wonderful things about the people that are committing this experience. The visitors, if you want to call them visitors.
+So he finally calls me back, and his voice was undoubtedly stressed. He said- I said, "Where are you?" I said, "I'm in the-" He said, "I'm in the car." I said, "Well, what'd you find?" He said, very briefly, "I cannot talk to you now. I cannot talk to you on this phone. I may be in trouble." And he said, "I'll call you when I get to a landline." And I did not hear from him for a day and a half. I became quite concerned and made numerous phone calls to try and get him, and I couldn't get him. Now, Whitley, you're going to, I'm sure, attest to this too, from the experience, personal experience you've had, and the experience that I've had working with Derrel and so on. Sometimes abductees who are, for whatever the reason, allowed to retain some conscious memories have some absolute wonderful things about the people that are committing this experience. The visitors, if you want to call them visitors. They get-
 
 [02:21:14] Whitley Strieber:  
-The memories get very plastic.
+The memories are very plastic.
 
 [02:21:15] Roger Leir:  
-Yeah, they get spiritual effects, and they can do really no good. They see God, they see all kinds of things, and you ask, you know, why is he not using a voice changer now? And I'm going to let him give you his own particular opinion, but I wanted to make that obvious observation.
+Yeah, they get-
+
+[02:21:16] Whitley Strieber:  
+They're very plastic.
+
+[02:21:16] Roger Leir:  
+Spiritual effects, and they can do really no good. They see God, they see all kinds of things, and you ask, you know, why is he not using a voice changer now? And I'm going to let him give you his own particular opinion, but I wanted to make that obvious observation.
 
 [02:21:36] Art Bell:  
 Well, I think that you- the fact that you have known him for 30 years is important, so you know exactly really who he is.
@@ -2709,10 +2715,10 @@ Go ahead.
 If these, anyway, visitors, if they are really advanced, I mean, far. I mean, you're talking about thousands per hour or something like that traveling, whatever.
 
 [03:15:17] Whitley Strieber:  
-Yeah.
+Yeah, very fast.
 
 [03:15:17] Caller 13:  
-Very. I mean, if they would have, if they had anything harm, I mean, I'm sure that they would have had that long time ago. But I kind of believe the general, to be honest with you. What he was saying.
+I mean, if they would have- if they had anything harm, I mean, I'm sure that they would have had that long time ago. But I kind of believe the general, to be honest with you. What he was saying.
 
 [03:15:25] Whitley Strieber:  
 Well, I'm glad to hear that. I hope you're right.

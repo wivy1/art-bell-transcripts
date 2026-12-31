@@ -199,7 +199,13 @@ And he says, "You know, it's the spacemen." And I said, "What do you mean?" He s
 This was not an officer. Was it an officer?
 
 [00:25:02] Caller 3:  
-No, he was a civilian. There was about 20 techs, and he was one of the civilians.
+No, he was a civilian. There was about 20 techs,
+
+[00:25:04] Art Bell:  
+Oh, a civilian.
+
+[00:25:05] Caller 3:  
+And he was one of the civilians.
 
 [00:25:07] Art Bell:  
 And he wasn't kidding.
@@ -2284,7 +2290,7 @@ Gotcha, hon. I got to run. We've got a bottom end of the hour thing to do here. 
 Well, we're having an Area 51 caller night. Time to time, I'm going to go to that line and pick up a call that claims it's from Area 51 or some government secret worker somewhere ready to spill the beans. That special number, area code 775-727-1222. Unless that's you, don't call that number. Now, there's a big full moon out there, and so it is left up to your discernment. It may well be that three out of four, seven out of eight, even nine out of ten of the callers may be affected by the moon. They may not be telling the truth, but you've got to ask yourself: Am I comfortable that they're all lying? Probably not. If only one of them is real, somewhere along the line here, you're going to get the real stuff. The question is: Well, for you, what do you discern to be true? And now we leap back into the unknown, and to our government line, Area 51 type line, whatever it in world it is. You're on the air. Hello there.
 
 [01:47:23] Caller 31 (John):  
-Good morning, Art. John. I'm in San Antonio.
+Good morning, Art. John. I'll say I'm in San Antonio.
 
 [01:47:27] Art Bell:  
 John in San Antonio. All right.
@@ -3091,7 +3097,13 @@ I can tell you, my first name is Scott, and I'm about 24 years old.
 Okay, Scott.
 
 [02:31:35] Caller 42 (Scott):  
-I didn't actually work in Area 51, but I did work in the United States Navy on an aircraft carrier. And I'll just get to the point. I was out cleaning in Midway one time, and we were cleaning up when we pulled off for medical cleanup, and we found a chip that we never saw before. And when we brought it back to our aircraft carrier, I was in supply division, and supply's in charge of anything going in and off the ship
+I didn't actually work in Area 51, but I did work in the United States Navy.
+
+[02:31:40] Art Bell:  
+All right.
+
+[02:31:41] Caller 42 (Scott):  
+On an aircraft carrier. And I'll just get to the point. I was out cleaning in Midway one time, and we were cleaning up when we pulled off for medical cleanup, and we found a chip that we never saw before. And when we brought it back to our aircraft carrier, I was in supply division, and supply's in charge of anything going in and off the ship
 
 [02:32:01] Art Bell:  
 Yes, sir.
@@ -3148,16 +3160,22 @@ Well, all right, all right, Scott. Let me ask you this. Obviously, if you were i
 Oh yeah.
 
 [02:33:41] Art Bell:  
-To know is
+To know if it
 
 [02:33:41] Caller 42 (Scott):  
-No way.
+Oh, there's no way.
 
 [02:33:42] Art Bell:  
-There's no way. Not one of ours.
+Not
+
+[02:33:42] Caller 42 (Scott):  
+There's no way.
+
+[02:33:43] Art Bell:  
+Not one of ours?
 
 [02:33:44] Caller 42 (Scott):  
-No because I work supply division. I saw this type of stuff all the time coming in and off the ship.
+No way, 'cause I work supply division. I saw this type of stuff all the time coming in and off the ship.
 
 [02:33:49] Art Bell:  
 Yes,

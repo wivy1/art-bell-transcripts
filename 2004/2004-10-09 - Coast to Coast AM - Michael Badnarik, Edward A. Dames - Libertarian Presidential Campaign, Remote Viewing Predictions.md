@@ -2152,10 +2152,19 @@ Do you ever do foreign interviews? Do you do interviews for, for example, the Ge
 Yes, many times. Do documentaries in Japan? Many times I live on the Hawaiian Islands, so oftentimes I make them come to me. So and that's tough for them. A tough for people to come to paradise, right? So the Germans, the Brits, the Japanese have been here recently.
 
 [02:39:30] Art Bell:  
-I'm sure the Germans are just heartbroken when they're told they have to go to Hawaii. Right, absolutely heartbroken. Wildcard line, you're on the air with Major Ed Dames. Hi.
+I'm sure the Germans are just heartbroken when they're told they have to go to Hawaii.
+
+[02:39:35] Ed Dames:  
+Right, right.
+
+[02:39:36] Art Bell:  
+Absolutely heartbroken. Wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [02:39:39] Caller 6:  
 Hi. Good morning, Art and Major Dames. First of all, Major Dames, I want to let you know that intuitively, I respect your integrity. So, and according to you, after the kill shot event, the population of the planet will be reduced significantly. What do you believe will be the determining factors, other than location, for who survives and who doesn't?
+
+[02:40:09] Art Bell:  
+Hmm.
 
 [02:40:09] Ed Dames:  
 We're talking Mad Max, so you're going to see the worst that you can see today. Picture Bosnia Herzegovina years a few years ago. Picture Africa today. The picture of Vlad the Impaler. Picture the worst of mankind. The worst. That's what you're going to see. So, add that into the equation. You will need to be in an area that would preferably be isolated and with groups of people that are like-minded.
@@ -2335,13 +2344,22 @@ Yeah, but we know that we see it happening too. So it doesn't. It no longer take
 West of the Rockies. You're on the air with Major Ed Dames. Hi.
 
 [02:48:54] Caller 10:  
-Hi. Yes. Isn't it a friendly universe, or wouldn't it be like Mars Attacks?
+Hey. Yes. Isn't it a friendly universe, or wouldn't it be like Mars Attacks?
 
 [02:48:59] Art Bell:  
 What? What about Mars Attacks?
 
 [02:49:02] Caller 10:  
-Isn't it a friendly universe, or wouldn't it be Mars Attacks? It appears to be actually more than friendly. It appears to be you know what more than friendly. It appears to be more than at a deeper level in terms of longer range time more more than friendly. In fact, you think of it this way: if anybody is going to grow growth wise evolutionarily, you're only as strong as your weakest link. So it's in the best interest of those folks out there who are not barbaric or are evolved, for us to grow fast, so they can move on as well.
+Isn't it a friendly universe, or wouldn't it be Mars Attacks?
+
+[02:49:06] Ed Dames:  
+It appears to be actually more than friendly. It appears to be, you know, what's more than friendly. It appears to be-
+
+[02:49:13] Art Bell:  
+More than.
+
+[02:49:13] Ed Dames:  
+At a deeper level in terms of longer range time more more than friendly. In fact, you think of it this way: if anybody is going to grow growth wise evolutionarily, you're only as strong as your weakest link. So it's in the best interest of those folks out there who are not barbaric or are evolved, for us to grow fast, so they can move on as well.
 
 [02:49:35] Art Bell:  
 Gotcha. Wildcard line, you're on the air with Major Ed Dames.

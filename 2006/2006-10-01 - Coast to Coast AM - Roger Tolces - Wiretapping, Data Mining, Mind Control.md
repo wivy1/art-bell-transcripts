@@ -665,10 +665,16 @@ Well, I'm worried about what's happening.
 Where is the limit for you? You apparently think everything's okay.
 
 [01:12:41] Art Bell:  
-No, I think that.
+No, I-
+
+[01:12:42] Roger Tolces:  
+When does it-
+
+[01:12:42] Art Bell:  
+I think that-
 
 [01:12:43] Roger Tolces:  
-When does it?
+When does it-
 
 [01:12:43] Art Bell:  
 Okay, I'm trying to answer your question. I think that the limit is when you begin to see a misuse of that information. When you see a misuse of warrantless searches. When you see people, for example, oh I don't know. Let's construct an example. Let's say somebody writes an email, and in that email, oh they admit they are cheating on their taxes. All right, so somehow this giant vacuum cleaner vacuums that up, and instead of discarding it because it's not relevant to a terrorist act, it's delivered to the IRS, and then you're arrested for tax evasion or something like that. I would say that would be my limit.
@@ -1133,7 +1139,7 @@ How's that better?
 Yeah, that's better.
 
 [01:56:24] Caller 11:  
-I wiggle the wire now. How about this, Art? Say with all your different shows, and you are interested in UFOs. Say you had an informant that would call you up and say, "Okay, I worked in Area 51. I can prove this, and I'm willing to spill the beans." Well, if they're tapping your phone lines, and that keyword happens to be in their computer and grabs it before you get to him, now would that be right? He's out.
+I wiggled the wire. Now, how about this, Art? Say with all your different shows, and you are interested in UFOs. Say you had an informant that would call you up and say, "Okay, I worked in Area 51. I can prove this, and I'm willing to spill the beans." Well, if they're tapping your phone lines, and that keyword happens to be in their computer and grabs it before you get to him, now would that be right? He's out.
 
 [01:56:48] Art Bell:  
 I have always, sir, I have always assumed that my phones are tapped.
@@ -1805,7 +1811,7 @@ Can you comment on that?
 It's not a short discussion. It's a long one. It's and actually we had we did a show with George Noory, a whole two hours show on it some time ago. Unfortunately, I think it's beyond the ability to replay it. But I have that show on CD, so you could contact me, and I could.
 
 [02:38:18] Art Bell:  
-Well, you did the show, right? So I mean, you could give us a nutshell view.
+Well, you did the show, right? So I mean, you could give us a nutshell view of what-
 
 [02:38:21] Roger Tolces:  
 Yeah, a nutshell. Is it under Title 50, Chapter 32, Section 1520A, the government has the ability to do bioweapons experiments on its own citizens, and it's under the non-lethal weapons program.

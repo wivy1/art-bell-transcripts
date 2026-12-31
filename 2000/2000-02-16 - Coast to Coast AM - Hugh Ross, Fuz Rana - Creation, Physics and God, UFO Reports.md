@@ -146,7 +146,7 @@ Some do, but not all. And prayer results were in fact obtained that equaled thos
 No, I would expect that prayers coming from individuals who have a you know a correct perception of who God is and what God can do, and would have more effective results from their prayers than those who would deny that. I'm simply making the point that you know watch the label. I know a lot of people who say I am X when in fact they really don't believe what the teachers of the religion teach. They believe something quite different. In fact, we're all held accountable to individually examine these things and see what is true. So yeah, I would expect that there'd be better results from those people who really do believe those things that are more correct about the one that created the universe.
 
 [00:15:59] Art Bell:  
-How do we know he's the one who created the universe? How do we know Christians, after all, are the minority? I know that because that was a question on Who Wants to Be a Millionaire the other night. Are the minority in the world? With regard,
+How do we know he's the one who created the universe? How do we know Christians, after all, are the minority? I know that because that was a question on Who Wants to Be a Millionaire the other night. Are the minority in the world? With regard to-
 
 [00:16:13] Hugh Ross:  
 We're the largest minority, but we are a minority.
@@ -284,7 +284,7 @@ The Hebrew word for day, yom, can mean a long period of time, 24 hours or approx
 If there was, and I'm still struggling with this prior to the Big Bang thing, if there was no time and matter and space, well, there must have been space. You're going to get silly layman's questions from me, but-
 
 [00:30:30] Hugh Ross:  
-It doesn't have to be space.
+There doesn't have to be space.
 
 [00:30:32] Art Bell:  
 Doesn't have to be space.
@@ -945,8 +945,20 @@ Sure.
 [01:47:38] Caller 4 (Daniel):  
 I had a question about the commonality between free will that we think all acknowledge that we have free will as humans, and that angels, as the Bible teaches explicitly, that angels have the free will to choose to follow or not, and that's kind of the predicament we're in, is based on choices made by first angels and then us, and I think that we all kind of walk around, especially a lot of Christians, and they don't really think about that on a day-to-day basis. How this is battles being played out, and I just wanted to ask him about your guest about the in the gospel it says Jesus says, but as the days of Noah were, so also will the coming of the Son of Man be the second coming. He's talking about, and I wanted to make that reference to the days of Noah as in the fallen angels coming to Earth. Actually, the Bible calls them the Nephilim.
 
+[01:48:47] Art Bell:  
+Mm-hmm.
+
+[01:48:48] Caller 4 (Daniel):  
+And-
+
 [01:48:48] Art Bell:  
-Well, we sort of covered that. They thought they were here and are not here now. Correct, Doctors?
+Well, we sort of covered that.
+
+[01:48:50] Caller 4 (Daniel):  
+Okay.
+
+[01:48:51] Art Bell:  
+They thought they were here and are not here now. Correct, Doctors?
 
 [01:48:54] Hugh Ross:  
 Yeah, I take the position that the Nephilim were here, but they disappeared at the time of David’s mighty men. And there's a number of scriptures in the Bible that point out that the demons are being restrained from doing that kind of thing again. So it's not happening now, but it was happening then. The reference to the fact that in the days of the coming of the Lord, people become as wicked as they did during the days before the flood. Hey, if you want a little piece of chilling evidence, in the days before the flood, the murder rate had to be at least 19 out of 20 people dying death from murder. Today, that murder rate is 1 out of 3 if you take into account abortions. It's the first time in human history where murder has become the number one cause of death for the human species. First time since the days before the flood.

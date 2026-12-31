@@ -542,7 +542,7 @@ Oh sure nobody understands it a lot. That's the point I was trying to make. Mode
 Well. We are about to try something really new. My guest coming up shortly is Dr. Seth Shostak. He is the fellow who runs the SETI program. We'll sort of do an in-depth request for a short biographical biographical sketch here in a moment. And you know what SETI is, right? And you know what Arecibo is, don't you? That great big dish that you saw in the movie Contact, built into the side of a, well, between, I don't know, between two hills and a giant valley. It's the doggoneest thing and you've ever seen, the largest radio telescope in the world. And you know what they're looking for, and you know what they're listening for, and we have made connection with Puerto Rico. It was quite a job. It's like I got it done in the last three seconds before I had to come back on the air. So we'll see how the audio is here in a moment. But we have webcams up, or I should say, Arecibo has twin webcams up right now, so that during the course of the interview, if you go to my website at `www.artbell.com` and scroll down to the guest area, you'll see Seth Shostak's name and SETI, and you'll see the webcam there. You click on that, and I think. Now I say, I think we've got Seth seated in front of one of the webcams, or in front of one of the webcams. I'm not sure. I'm seeing a little boy there, and I'm seeing a fellow in a green shirt and pair of Levi's, and a whole bunch of computers. And now the photograph is changing a little bit. Ooh, that must be Seth, because now he's on the telephone. So in other words, we're going to have live webcam available for you on the website, not just from Seth, but from myself as well. You'll be able to see both sides of the interview underway, and we can even arrange it perhaps so it's done at the same time. I don't know. We're going to try. So, that's the plan, and we will we'll see how the plan goes in a minute. All right. I can now see. I'm looking at the SETI Cam from Puerto Rico, and I think I'm seeing Seth. Seth, welcome to the program.
 
 [00:43:11] Seth Shostak:  
-It's good to be here. All right. I'm sort of curious, actually, which of the SETI cams you're looking at because there's one sort of a frontal view and there's one sort of a back view.
+It's good to be here, Art. I'm sort of curious, actually, which of the SETI cams you're looking at because there's one sort of a frontal view and there's one sort of a back view.
 
 [00:43:20] Art Bell:  
 All right. I'm going to tell you what I see. I see you. I believe. Do you have a green shirt on and jeans?
@@ -1852,10 +1852,7 @@ No, I've done that actually before on your show two years ago, I think, Art. You
 What happened?
 
 [02:04:51] Seth Shostak:  
-I got a lot of email.
-
-[02:04:53] Seth Shostak:  
-But I'll be happy to give it out again and see whether it works again. It was-
+I got a lot of email. But I'll be happy to give it out again and see whether it works again. It was-
 
 [02:04:58] Art Bell:  
 Oh, it'll work.
@@ -2317,7 +2314,13 @@ I know.
 But these big things-if there really were such big alien objects, sort of cruising through the atmosphere.
 
 [02:32:50] Art Bell:  
-Alien, as in, I'm not-they are there, Seth. It's not if I'm telling you they are there because I saw one. Okay. Now the only question is, to whom does it belong?
+Alien, as in, I'm not-they are there, Seth. It's not if I'm telling you they are there because I saw one.
+
+[02:32:57] Seth Shostak:  
+Okay.
+
+[02:32:57] Art Bell:  
+Now the only question is, to whom does it belong?
 
 [02:33:00] Seth Shostak:  
 Right. Well, exactly. That's the next point, and there I'm afraid you gotta you know attack that beard with Occam's razor again, and and just say, well, there are two possibilities. One is it's some sort of phenomenon that you know it's terrestrial. It's either some sort of aircraft that I don't know about, or it's some other phenomenon that I don't understand or don't know about, or it's the alien. And you know, the aliens are a pretty easy explanation because they're capable of anything, after all. But on the other hand, Occam's razor, which says you know take the simpler possibility first, suggests well you ought to consider all the possibilities here on Earth.
@@ -2773,13 +2776,40 @@ All right, all right. Back to these people waiting on the line, and they have be
 Hello.
 
 [03:08:42] Art Bell:  
-Hello. Where are you, sir? Indianapolis area. Okay. David. Yes, David.
+Hello. Where are you, sir?
+
+[03:08:44] Caller 8 (David):  
+Indianapolis area.
+
+[03:08:46] Art Bell:  
+Okay.
+
+[03:08:46] Caller 8 (David):  
+David.
+
+[03:08:47] Art Bell:  
+Yes, David.
 
 [03:08:48] Caller 8 (David):  
-Wouldn't it be? I got a question. If is noise from the galactic center any type of a problem? Is life in the galactic center?
+Wouldn't it be? I got a question. If- is noise from the galactic center any type of a problem?
+
+[03:09:00] Seth Shostak:  
+Is life in the galactic center?
 
 [03:09:02] Art Bell:  
-No, he said, I think he said, “Noise from the galactic center a problem for you?”
+No, he said-
+
+[03:09:03] Caller 8 (David):  
+Noise.
+
+[03:09:03] Art Bell:  
+I think he said, noise from the galactic center-
+
+[03:09:05] Seth Shostak:  
+Oh.
+
+[03:09:05] Art Bell:  
+A problem for you?
 
 [03:09:07] Seth Shostak:  
 Well, not in general, because we almost never point this telescope at the galactic center. As a matter of fact, this telescope here in Arecibo can't point at the galactic center because you know it points not entirely. It points straight up, but you know we can point 20 degrees from straight up in any direction
@@ -2791,7 +2821,13 @@ By moving the feed horn, I take it.
 Yeah, exactly. By moving the feed horn and the receiver. But in any case, that still doesn't allow us to get any closer than about 25 degrees away from the galactic center.
 
 [03:09:36] Art Bell:  
-Well, there you are, caller. Okay. They're lucky. They're not looking at it. All right. I take it that Australia or Great Britain might be able to do that.
+Well, there you are, caller.
+
+[03:09:37] Caller 8 (David):  
+Okay.
+
+[03:09:38] Art Bell:  
+They're lucky. They're not looking at it. All right. I take it that Australia or Great Britain might be able to do that.
 
 [03:09:48] Seth Shostak:  
 Yes, actually, Australia can very easily. And when we were running this experiment in 1995 in Australia, another an Australian astronomer and I actually did point at the galactic center with this instrument. See what we could see, and there was a lot of noise.
@@ -3058,7 +3094,7 @@ I'm sure they're going to be very curious in the morning to see what happened. I
 Yeah, I'm sure they will. Seth, what a pleasure as always. We'll do it again. You name the time. I'm always yours.
 
 [03:20:44] Seth Shostak:  
-Great. All right. It's actually been my pleasure, and I always enjoy it.
+Great, Art. It's actually been my pleasure, and I always enjoy it.
 
 [03:20:47] Art Bell:  
 Take care, Seth.

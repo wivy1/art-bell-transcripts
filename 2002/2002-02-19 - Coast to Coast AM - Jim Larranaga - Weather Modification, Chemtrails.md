@@ -96,10 +96,10 @@ Well, I know I don't know if he's a reverend, a pastor, or whatever. His name is
 No, don't say his name.
 
 [00:27:26] Caller 1 (Mary):  
-Okay. Anyway, he's from the Mideast and he's a very spiritual man. And I'm just going to tell you this last one.
+Okay. Anyway, he's from the Mideast and he's a very spiritual man. And I'm just going to tell you this last one, but-
 
 [00:27:37] Art Bell:  
-Well, just tell me if you would please. What was wrong with you that?
+Well, just tell me if you would please. What was wrong with you that-
 
 [00:27:40] Caller 1 (Mary):  
 Well, I was feeling I had no energy. I had no desire to care for my family. All I wanted to do was lay around. And the other thing was, I have unforgiveness for things that happened against me by family members. You know that it happened like 20 years before, or 10 years.
@@ -644,10 +644,16 @@ Oh, I think so.
 Some of it has been testing for biochemical dispersment, biochemical agents, and that sort of thing. But I'm tending to agree with you with regard to these chemtrails. Now, I mean, it produces a gigantic change in weather, but you know, a lot of us wonder what kind of change is it producing in us? In other words, what kind of unintended, for example, health consequences could there be to doing something like that?
 
 [01:06:52] Jim Larranaga:  
-Yeah. Well, and people have you've heard of SAD, seasonal affective disorder, where there are a lot of people who need sunlight. And again, in the research that this document, they do refer to weather as a way of really impacting the morale of troops. Is the scenario they give? But yes, you could have entire cities and towns just depressed if you have enough impact on their weather system. You can really alter people's.
+Yeah. Well, and people have you've heard of SAD, seasonal affective disorder, where there are a lot of people who need sunlight. And again, in the research that this document, they do refer to weather as a way of really impacting the morale of troops. Is the scenario they give? But yes, you could have entire cities and towns just depressed if you have enough impact on their weather system. You can really alter people's-
 
 [01:07:22] Art Bell:  
-You certainly can. Now, let me tell you how much difference there is. When I go out and it's a beautiful, clear day, and you can see forever as the song says. You have a cheery, happy mood when that day begins, and then it's an hour or two old, and you get all these crosshatches in the sky, and pretty soon it's a gray, almost. You live in Minneapolis. You know what it feels like just before it's going to snow, right?
+You certainly can.
+
+[01:07:24] Jim Larranaga:  
+Their mind.
+
+[01:07:24] Art Bell:  
+Now, let me tell you how much difference there is. When I go out and it's a beautiful, clear day, and you can see forever as the song says. You have a cheery, happy mood when that day begins, and then it's an hour or two old, and you get all these crosshatches in the sky, and pretty soon it's a gray, almost. You live in Minneapolis. You know what it feels like just before it's going to snow, right?
 
 [01:07:47] Jim Larranaga:  
 Oh yeah, yeah.
@@ -713,16 +719,22 @@ Before you came on, they're installing this incredible laser on a C-130 aircraft
 Okay, there's one right now on a 747-400F, and you can do a lot of things with a laser that would impact the weather. You know, you can burn off fog. You can burn off ice. I mean, you can do a lot of damage with a laser. But they're carrying lasers, and as I mentioned previously, the unmanned aerospace vehicles. They're looking for ways to get technology into the sky for a multitude of reasons. But weather manipulation is right on the menu. I think.
 
 [01:11:43] Art Bell:  
-All right. I got news recently, which could be accurate or perhaps inaccurate, but I'm going to believe it's accurate. That the HAARP facility in Alaska has gone to full power.
+All right. I got news recently, which could be accurate or perhaps inaccurate, but I'm going to believe it's accurate. That the HAARP facility in Alaska
+
+[01:11:54] Jim Larranaga:  
+Mm-hmm.
+
+[01:11:54] Art Bell:  
+has gone to full power.
 
 [01:11:56] Jim Larranaga:  
 Yes.
 
 [01:11:56] Art Bell:  
-Or has been authorized to go to full power.
+Or has been authorized to go to full power. I don't-
 
 [01:11:58] Jim Larranaga:  
-I thought of recently too.
+I saw that recently too.
 
 [01:11:59] Art Bell:  
 Oh, you did.
@@ -820,13 +832,13 @@ That can control hail. They've got large parts of their country that get pummele
 A machine?
 
 [01:21:03] Jim Larranaga:  
-Yeah, I don't know the technology yet, but the headlines I saw was they've developed some sort of machine that can change the upper atmosphere so that you don't get that cooling effect that suddenly shoots the hail up and down again.
+Yeah, I don't know the technology yet, but the headlines I saw was they've developed some sort of machine that can change the upper atmosphere so that you don't get that cooling effect that suddenly shoots the hail up and down again. And-
 
-[01:21:16] Art Bell:  
-And
+[01:21:17] Art Bell:  
+Yeah, that's how it gets bigger and bigger, right? In other words, it's going up and down.
 
-[01:21:17] Jim Larranaga:  
-Yeah, that's how it gets bigger and bigger, right? In other words, yeah, it keeps going up and down, up and down, up and down, until something falls and hits you in the head.
+[01:21:20] Jim Larranaga:  
+It keeps- Yeah, it keeps rolling up and down, up and down, up and down, until something falls and hits you in the head.
 
 [01:21:24] Art Bell:  
 So whatever the technology is, it prevents either prevents that action of going up and down and up and down, or in some way produces enough heat that that effect no longer can take place.
@@ -952,13 +964,13 @@ Would believe so. Just guess. Some sort of resonating, or you know, some sort of
 That's right, Jim. How many countries do we know of, other than probably ourselves, that are tampering with the weather?
 
 [01:30:23] Jim Larranaga:  
-What I have found is the history of it is the Russians were the early, really researchers in this, and we took the ball and ran with it. And then the only other evidence I could find at any notations was that China was now doing some things on within their own country. Those are the three majors that I'm aware of. But you know, there are crops everywhere, and there are people that have interest in making sure that their economies stay stable.
+What I have found is the history of it is the Russians were the early, really researchers in this, and we took the ball and ran with it. And then the only other evidence I could find at any notations was that China was now doing some things on within their own country. Those are the three majors that I'm aware of. But you know, there are crops everywhere, and there are people that have interest in making sure that their economies stay stable, so-
 
 [01:30:55] Art Bell:  
-So the U.S., Russia, and China.
+The U.S., Russia, and China.
 
 [01:30:58] Jim Larranaga:  
-Yeah.
+Yep.
 
 [01:31:05] Art Bell:  
 You don't believe in this whole global warming scenario, do you?
@@ -1507,7 +1519,7 @@ That's I hadn't considered that, but yeah, that would be wow. It's mind blowing,
 That's right. Or if the Russians or specifically the Chinese are doing something to enhance or change their own weather, then it could indeed amount to a weather war if we were trying to change that, God, what a mess! Wildcard line, you're on the air with Jim Larranaga. Hi.
 
 [02:06:50] Caller 13 (Chris):  
-Yeah, so Chris calling from Norfolk, Virginia.
+Yes, hello, Art. Chris calling from Norfolk, Virginia.
 
 [02:06:54] Art Bell:  
 Yes, sir.

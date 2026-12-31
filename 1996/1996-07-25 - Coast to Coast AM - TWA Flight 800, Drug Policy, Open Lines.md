@@ -1501,7 +1501,7 @@ Well, true, but also, even if you did take a swig of some kind of mouthwash with
 I'm sorry, I don't have a problem with that.
 
 [01:16:58] Caller 16:  
-But
+But- okay, but-
 
 [01:16:58] Art Bell:  
 In the airline industry, it ought to be zero tolerance. Look-
@@ -1516,7 +1516,7 @@ Yeah, look, wait a minute now.
 Okay.
 
 [01:17:02] Art Bell:  
-If I'm next week, I'm flying in a 747, right?
+If I'm- next week I'm flying in a 747, right?
 
 [01:17:05] Caller 16:  
 Right.
@@ -1797,8 +1797,8 @@ Hello. I'm calling from Galveston, Texas.
 [01:32:11] Art Bell:  
 Galveston, yes, sir.
 
-[01:32:13] Caller 20:  
-I want to make a comment about the guy from the left coast. You know that guy who said that Clinton, you know, was just pretty much promoting Clinton.
+[01:32:12] Caller 20:  
+Yes. I want to make a comment about the guy from the left coast. You know that guy who said that Clinton, you know, was just pretty much promoting Clinton.
 
 [01:32:25] Art Bell:  
 Oh yeah,
@@ -2605,7 +2605,7 @@ Mm-hmm.
 I don't disagree with you.
 
 [01:59:58] Caller 29 (Josie):  
-And and he would be the good in the foreign policy issues and the things where presidents are needed, appointing the right kind of people in the
+And he would do- be the good in the foreign policy issues and the things where presidents are needed, appointing the right kind of people in the
 
 [02:00:07] Art Bell:  
 Yep.
@@ -2704,7 +2704,13 @@ Good morning, Art. This is Chris from Peoria.
 Hello, Chris. How's Peoria this morning?
 
 [02:03:59] Caller 30 (Chris):  
-Oh, it's kind of quiet. I want to make a comment about—somebody was talking earlier about capital punishment.
+Oh, it's kind of quiet.
+
+[02:04:00] Art Bell:  
+Ah.
+
+[02:04:01] Caller 30 (Chris):  
+I want to make a comment about—somebody was talking earlier about capital punishment.
 
 [02:04:06] Art Bell:  
 Oh yes.
@@ -3039,10 +3045,13 @@ Alrighty. I'll be happy to do that.
 All right. For all the computer people out there with the inclination, one more time, and it will not be revealed until the first hour of the Hoagland program tomorrow night. Tomorrow night. I don't care who gets it, but here it is. Good luck.
 
 [02:16:08] Art Bell:  
-Yes, I am excited.
+Yes, I am excited. This is CBC.
+
+[02:16:35] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:16:57] Art Bell:  
-Certainly is. Open lines throughout the remainder of the morning. This morning, and then Richard C. Hoagland tomorrow morning. Actually, tomorrow night. Actually, tonight. And I'll tell you, the man never fails to fascinate. If you've never heard him, you're in for a real treat. You're back on the air again, sir.
+Certainly is. Open lines throughout the remainder of the morning. This morning, and then Richard C. Hoagland tomorrow morning. Actually, tomorrow night. Actually, it's tonight. And I'll tell you, the man never fails to fascinate. If you've never heard him, you're in for a real treat. You're back on the air again, sir.
 
 [02:17:18] Caller 34 (Phil):  
 Thank you. Yes, about the pyramids, I have a recipe here I believe would work if somebody wanted to build one.

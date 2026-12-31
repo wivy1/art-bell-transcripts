@@ -1862,7 +1862,13 @@ Hi, Art.
 Hi.
 
 [01:55:52] Caller 1:  
-The thing that I wanted to call in and say was his assertion that you can't use psychic abilities for evil or for you know reptile brain things. I don't think it's true because I'm a reformed criminal. I used to break into houses. I used to steal things, anything that wasn't nailed down. I used to sell drugs. I would use these things to keep myself from getting caught. I mean, you know, I would know when the police car was four blocks away, and I'd know to get out of the house. I'd know when the guy buying drugs from me wasn't, you know, really somebody who was buying drugs. I'd know it was an undercover cop. I'd say, Ah, no, no, I don't think I'll sell to you. You know, don't know what you're talking about. And it's, I mean, in my current job, I use it to drive away annoying customers. You know, that's not exactly a good act.
+The thing that I wanted to call in and say was his assertion that you can't use psychic abilities for evil or for you know reptile brain things.
+
+[01:56:00] Art Bell:  
+Yes.
+
+[01:56:00] Caller 1:  
+I don't think it's true because I'm a reformed criminal. I used to break into houses. I used to steal things, anything that wasn't nailed down. I used to sell drugs. I would use these things to keep myself from getting caught. I mean, you know, I would know when the police car was four blocks away, and I'd know to get out of the house. I'd know when the guy buying drugs from me wasn't, you know, really somebody who was buying drugs. I'd know it was an undercover cop. I'd say, Ah, no, no, I don't think I'll sell to you. You know, don't know what you're talking about. And it's, I mean, in my current job, I use it to drive away annoying customers. You know, that's not exactly a good act.
 
 [01:56:45] Art Bell:  
 Well, are you sure that you were able to do that, or were you using a lower form of intuition?

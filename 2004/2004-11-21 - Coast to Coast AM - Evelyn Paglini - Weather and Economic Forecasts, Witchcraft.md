@@ -238,10 +238,16 @@ I was contacted by email, which is probably not the most glamorous form of conta
 Oh yeah, I've seen that.
 
 [00:28:59] Caller 4:  
-You've seen it. Okay.
+You've seen it?
+
+[00:28:59] Art Bell:  
+Mm-hmm.
+
+[00:29:00] Caller 4:  
+Okay.
 
 [00:29:00] Art Bell:  
-I appreciate the call, sir. Thank you. Sure, I've seen that. Yes, that's a popular piece of spam going around. I guess there's a lot of people absolutely fascinated by the idea of time travel, and then there's the other side, the other possibility, and that is that you cannot know all of these are fake. As we discussed last night, there was the story run by the regular news services of the fellow grabbed for supposedly insider trading. He claimed no insider information, just time travel. That's what he told the SEC, just time travel, and a lot of other stories. Well, maybe a few are true. Who knows? Wildcard line, you are on the air. Hello.
+Mm-hmm. I appreciate the call, sir. Thank you. Sure, I've seen that. Yes, that's a popular piece of spam going around. I guess there's a lot of people absolutely fascinated by the idea of time travel, and then there's the other side, the other possibility, and that is that you cannot know all of these are fake. As we discussed last night, there was the story run by the regular news services of the fellow grabbed for supposedly insider trading. He claimed no insider information, just time travel. That's what he told the SEC, just time travel, and a lot of other stories. Well, maybe a few are true. Who knows? Wildcard line, you are on the air. Hello.
 
 [00:29:44] Caller 5 (Jeff):  
 Good evening, Art. This is Jeff from Nashville.
@@ -1989,7 +1995,7 @@ Should I use my intention in any particular way?
 Well, the intent is to be open like a vessel, so it can be filled with the knowledge and the purpose.
 
 [02:14:47] Caller 15:  
-To be empty.
+Mm-hmm. To be empty.
 
 [02:14:51] Evelyn Paglini:  
 Yes. If you go in with a preconceived idea, then what you've done is you've let your conscious mind be what I call the guardian of the doorway to the astral plane, and they're going to keep it shut.

@@ -199,11 +199,21 @@ Yeah, that's not really. That's certainly an impressive credential. I was in the
 Yeah. Before you sort of disavow that, though. Well, you know what I'm interested.
 
 [00:15:06] Dr. Brian O'Leary:  
-Well, I disavow it relatively speaking because my whole life has been intensive research over the last 10 to 15 years on the paranormal UFOs, free energy, and stuff.
+Well, I disavow it relatively speaking because my whole life has been intensive research over the last 10 to 15 years on the paranormal UFOs, free energy, and so on.
 
 [00:15:16] Art Bell:  
-Oh, I know. That will fill the bulk of our.
+Oh, believe me, I know.
 
+[00:15:17] Dr. Brian O'Leary:  
+That will-
+
+[00:15:18] Art Bell:  
+We're gonna-
+
+[00:15:18] Dr. Brian O'Leary:  
+That will fill the bulk of our, our-
+
+[00:15:20] Art Bell:  
 Okay, we're going to get to that. But what I want to ask you about is that magic moment. If you can remember back, way back when, when somebody notified you that you were actually going to go to Mars. Now, obviously, then you thought, "Hey, I'm going to go to Mars." What was that like?
 
 [00:15:36] Dr. Brian O'Leary:  
@@ -270,7 +280,13 @@ So at that time, given my worldview at the time, my perspectives, I well, at fir
 Are you at all privy, by the way, to any of the results you obtained in that area? I've always been very interested in psychokinesis.
 
 [00:20:02] Dr. Brian O'Leary:  
-Oh yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on a little bit is that I've done a trilogy of books, and I call it my New Science trilogy. And the middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert Jahn and that's J-A-H-N. Robert Jahn and Brenda Dunne and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers, zeros and ones, and they're designed to run randomly. The zeros and ones are generated like about 100 per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually influence the random event generator and somewhat repeatable pattern.
+Oh yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on a little bit is that I've done a trilogy of books, and I call it my New Science trilogy. And the middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert Jahn and that's J-A-H-N. Robert Jahn and Brenda Dunne and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers.
+
+[00:20:41] Art Bell:  
+Right.
+
+[00:20:42] Dr. Brian O'Leary:  
+Zeros and ones, and they're designed to run randomly. The zeros and ones are generated like about 100 per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually influence the random event generator and somewhat repeatable pattern.
 
 [00:21:14] Art Bell:  
 To what degree?
@@ -677,7 +693,10 @@ Hello. This is Bob in Wichita.
 [01:02:55] Art Bell:  
 In Wichita, yes, Bob.
 
-[01:02:56] Caller 2 (Bob):  
+[01:02:57] Dr. Brian O'Leary:  
+Hi, Bob.
+
+[01:02:57] Caller 2 (Bob):  
 When I was in Cal, when I was in California. Bruce Dupont was on the radio on KPFK with Roy of Hollywood, and I got to talk to Bruce. And I sent for the literature, which cost $20 at that time. And I'm fairly well versed in reading and all that stuff, and some science. And I could not decipher what the text was supposed to mean. Do you know?
 
 [01:03:35] Dr. Brian O'Leary:  
@@ -807,7 +826,7 @@ And the question I had was, has he met met Dennis Lee, and has he had any experi
 I have met Dennis a couple of times. Actually, I met him in Las Vegas, of all places, about three weeks ago at the Whole Life Expo. There, he was also speaking there, and he's a good man, and he's all part of this overall effort to create energy sources that make a lot of sense ecologically for the Earth in the long run, and so he's one of the many people involved in this.
 
 [01:12:12] Caller 4:  
-Have you seen any of his prototype? Have you seen?
+Have you- have you seen any of his prototy- have you seen the prototype work?
 
 [01:12:15] Dr. Brian O'Leary:  
 No, I haven't personally visited him or seen his prototypes. No, I have visited Troy Reed in Oklahoma and a number of other American inventors. Some of whom did not want to be reported in my book at all, which initially surprised me. But then I later discovered yes, if anybody wants to be discreet in this country, that's the way you have to be, and that's one of the reasons why Japan is moving ahead of us.
@@ -978,7 +997,7 @@ Now back to Maui, Hawaii, I trust. And Doctor, are you there?
 Yes, I am, Art. I'm glad to be back.
 
 [01:22:14] Art Bell:  
-Yeah, I'm glad to be back, too. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got to sit down and have a few martinis or ten together. Did they ever?
+Yeah, I'm glad to be back, too. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got to sit down and have a few martinis or ten together. Did they ever- did one of them-
 
 [01:22:36] Dr. Brian O'Leary:  
 Well, that didn't happen to me. I wish it had, of course. And but in a way, maybe it's good because it means I'm being just totally honest. That there really is nothing that I know that they told me. And I did. It's interesting because you know I mentioned just before the break that this group called the Starlight Coalition, which was convened by Laurance Rockefeller and Steven Greer,
@@ -1017,7 +1036,19 @@ It's area code 970-482-3731.
 Three seven three one, and that's where you can see them actually demonstrated.
 
 [01:24:53] Dr. Brian O'Leary:  
-Well, it's an organization called the International Association for New Science. It's an organization that I co-founded, and it's out of Fort Collins, Colorado, and we will be hosting this meeting in Denver, April 27th to 29th. Okay, and that that would be a great meeting to come to. And the other thing is to just yes, buy my books because they give you all the information you need to go to the resources that you need to get into this field more in depth.
+Well, it's an organization called the International Association for New Science.
+
+[01:24:58] Art Bell:  
+Yes.
+
+[01:24:58] Dr. Brian O'Leary:  
+It's an organization that I co-founded, and it's out of Fort Collins, Colorado, and we will be hosting this meeting in Denver, April 27th to 29th.
+
+[01:25:10] Art Bell:  
+Okay.
+
+[01:25:10] Dr. Brian O'Leary:  
+And that that would be a great meeting to come to. And the other thing is to just yes, buy my books because they give you all the information you need to go to the resources that you need to get into this field more in depth.
 
 [01:25:23] Art Bell:  
 All right, and the number to buy your book again is 1-800-

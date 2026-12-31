@@ -410,7 +410,7 @@ Yeah, the helicopter can't be everywhere at once. I guess.
 If you get caught, okay, okay. Now I get caught. Well, it used to be unwritten rule way back in the days that anybody that did that, you beat the hell out of them as a lesson, because maybe the fine they get from failure to heed a siren and this sort of thing is not going to really motivate them not to do that again. But if they get their rear end kicked real hard, they may remember that. And that that was the old school, way back, and that that's not the way it is now. But there was a reason for that, because they know that otherwise it encourages people to do that to try to get away.
 
 [00:31:30] Art Bell:  
-What do you feel about the Second Amendment? Basically, in other words, there are a lot of guns out there. A lot of people have guns. Should they be able to? A lot of police chiefs say, "
+What do you feel about the Second Amendment? Basically, in other words, there are a lot of guns out there. A lot of people have guns. Should they be able to? A lot of police chiefs say, "Uh-uh."
 
 [00:31:40] Alexander Jason:  
 Well, yeah, police chiefs. I mean, they're mostly bureaucrats. I believe that every responsible person should be allowed to have a gun and to be able to carry a gun, if unless there's a reason why you shouldn't be allowed to. And I do believe that, and I think that would be a better country. I made a this whole subject of use of deadly force and when you can do it, when you can't for citizens is was so important to me. I made a video on this thing, which was sold all around the country, and it explains this whole situation and goes through different scenarios that this happens or that happens, and we have we interview policemen as far as describing what they do when they arrive at the scene, how they evaluate whether it's justified or not. The district attorney who's tried thousands of cases, and we actually interviewed criminals in the prison. And I got criminals who were who had been involved in firearm-related incidents, and especially a bunch of burglars. And it was really interesting to hear their interviews. And I said, "What do you fear most when you when you go into a house?" And they would say, "Well, someone has a gun in there."
@@ -485,7 +485,10 @@ Well, we call them drop guns.
 Yeah.
 
 [00:38:48] Alexander Jason:  
-Listen, everything's changed. You know, in the old days, that that there were things like that. These days, it's just very uncommon. And with all the forensic science work that's been done, For example, if you're going to try to shoot somebody outside and drag them back inside, the physical evidence component available to the police is so great that it's very, very difficult to do things like that. There was a case just a few years ago where a policeman apparently did drop a gun. He shot somebody. The guy had not been armed. He had a gun. The extra gun with him dropped it.
+Listen, everything's changed. You know, in the old days, that that there were things like that. These days, it's just very uncommon. And with all the forensic science work that's been done, For example, if you're going to try to shoot somebody outside and drag them back inside, the physical evidence component available to the police is so great that it's very, very difficult to do things like that. There was a case just a few years ago where a policeman apparently did drop a gun. He shot somebody. The guy had not been armed. He had a gun, an extra gun with him.
+
+[00:39:19] Art Bell:  
+Dropped it.
 
 [00:39:20] Alexander Jason:  
 He just dropped the gun. So that's the gun the guy had. Well, they looked at it and they found it had fibers on it, and when they looked at his clothing, the fibers matched his clothing, which matched the rug in his house and that sort of thing. So, I mean, you better be a super duper master criminal if you're going to try to pull stuff like that nowadays.
@@ -806,7 +809,19 @@ The Black Talon is a hollow is a particularly good design of a hollow point bull
 Yeah, but I just don't understand the psychology here. In other words, if you have a gun and you have bullets in it, and you have to use it to defend yourself with deadly force, then you want it to be as deadly as possible. And I don't see how you get kinder, gentler, more gentle bullets. Yeah,
 
 [01:11:14] Alexander Jason:  
-Well, you're absolutely right, isn't it silly? I said, well, these bullets are are very damaging, or they're very hurtful. Well, yes, that's what they're supposed to do. Yes, that's kind of a general idea. We had Clinton who said something like, "Wow, we shouldn't have bullets like this around." Well, okay, what kind of bullets do we have? Blanks. Well, what's the alternative? Oh, it's just silliness that the press jumps on, and the average the public don't understand these issues. They'll read the headlines and agree with it. It's very silly, as you pointed out.
+Well, you're absolutely right, isn't it silly? I said, well, these bullets are are very damaging, or they're very hurtful. Well, yes, that's what they're supposed to do.
+
+[01:11:21] Art Bell:  
+Yeah.
+
+[01:11:21] Alexander Jason:  
+Yes, that's-
+
+[01:11:22] Art Bell:  
+Yeah.
+
+[01:11:22] Alexander Jason:  
+That's kind of the general idea. We had Clinton who said something like, "Wow, we shouldn't have bullets like this around." Well, okay, what kind of bullets do we have? Blanks. Well, what's the alternative? Oh, it's just silliness that the press jumps on, and the average the public don't understand these issues. They'll read the headlines and agree with it. It's very silly, as you pointed out.
 
 [01:11:39] Art Bell:  
 Yes, all right, good. Wildcard line, you're on the air with Alex Jason. Hi.
@@ -920,16 +935,25 @@ That's right.
 Okay. Second part of your question, caller.
 
 [01:14:53] Caller 2:  
-Well, the second part had to do. But just please tell your guests that just because I am an unwelcome visitor, you don't have the right to shoot me. If you present a gun, I will run. But instead of just getting a subpoena to appear as a witness in court, which you don't want, you're going to wind up having me come back with the deputy sheriffs, and you're going to wind up going to jail for threatening me. Sure,
+Well, the second part had to do. But just please tell your guests that just because I am an unwelcome visitor, you don't have the right to shoot me. If you present a gun, I will run. But instead of just getting a subpoena to appear as a witness in court, which you don't want, you're going to wind up having me come back with the deputy sheriffs, and you're going to wind up going to jail for threatening me.
 
-[01:15:12] Alexander Jason:  
-I agree with you. Anybody, a salesman or a process server, you don't pull a gun on them unless your life is threatened. In a process server, I would just-I guess you're going to have to let them in because they have more powers than the police in some aspects.
+[01:15:11] Alexander Jason:  
+Sure. I agree with you. Anybody, a salesman or a process server, you don't pull a gun on them unless your life is threatened.
+
+[01:15:17] Caller 2:  
+Yeah.
+
+[01:15:17] Alexander Jason:  
+And a process server, I would just-I guess you're going to have to let them in because they have more powers than the police in some aspects.
 
 [01:15:24] Caller 2:  
-I'm not going to come in. I'm just going to-I'm just not going to leave until you.
+No, I'm not going to come in. I'm just going to-I'm just not going to leave until you-
 
 [01:15:28] Alexander Jason:  
 Okay. Well, I wouldn't. I would counsel people not to point a gun, to call the police if you're in doubt about who this guy is. You want him off there? Call the police.
+
+[01:15:34] Caller 2:  
+Happens ev-
 
 [01:15:35] Art Bell:  
 I'm curious, caller. Do you like your job?
@@ -1658,25 +1682,58 @@ Hello.
 Hi, Dave. In Sacramento, we're Crime Scene Cleanup Company and advised with the SID Lab, Pipe Tech, Master in L.A. Question I have concerns the skeletal and skull cap that's often left behind by transport companies at the crime sites itself. Some of the coroners are asking us to save this, and I wanted to know if there's any kind of sizing that we could determine whether or not we could handle it a different way.
 
 [02:02:51] Art Bell:  
-Boy, I wish I knew what you just said. I
+Boy, I wish I knew what you just said. I-
 
-[02:02:53] Caller 10 (Dave):  
-I wish I did too. Okay. Well, after transport company takes the body away,
+[02:02:53] Alexander Jason:  
+I wish I did too. I'm- Leaving what?
+
+[02:02:55] Caller 10 (Dave):  
+Okay. Well, after transport company takes the body away,
 
 [02:02:58] Alexander Jason:  
 Yes,
 
 [02:02:58] Caller 10 (Dave):  
-And we're cleaning up the site, often behind because of explosion of large, you know, the shotguns or a variety of weapons. There'll be pieces of a head. Oh, skull. Yeah, skull cap. There'll be cranium, pieces of cranium.
+And we're cleaning up the site,
 
-[02:03:11] Alexander Jason:  
-Exactly.
+[02:03:00] Alexander Jason:  
+Yeah.
+
+[02:03:01] Caller 10 (Dave):  
+Often behind because of explosion of large, you know, the shotguns or-
+
+[02:03:04] Alexander Jason:  
+Yeah.
+
+[02:03:04] Caller 10 (Dave):  
+Or a variety of weapons. There'll be pieces of a head.
+
+[02:03:08] Alexander Jason:  
+Oh, skull, yeah.
+
+[02:03:09] Caller 10 (Dave):  
+Yeah, skull cap.
+
+[02:03:09] Alexander Jason:  
+There'll be cranium, pieces of the cranium.
 
 [02:03:11] Caller 10 (Dave):  
+Exactly.
+
+[02:03:12] Alexander Jason:  
+Well-
+
+[02:03:12] Caller 10 (Dave):  
 And we're being told that this can be used in the reconstruction of evidence.
 
 [02:03:15] Alexander Jason:  
-Oh, absolutely. They shouldn't leave that behind. And if you do, if you come across that when you're cleaning up, you should notify the people to come back and pick it up.
+Oh, absolutely. They shouldn't leave that behind. And if you do, if you come across that
+
+[02:03:19] Caller 10 (Dave):  
+Exac-
+
+[02:03:19] Alexander Jason:  
+When you're cleaning up, you should notify the people to come back and pick it up.
 
 [02:03:22] Caller 10 (Dave):  
 Exactly what we're being told. And what I wanted to ask though is, is there a minimum or millimeter type of size that that would, you know, exclude things? Because sometimes we're finding just pieces of bone and jaws, pieces of jaws, but we're not necessarily finding large pieces.
@@ -2261,10 +2318,16 @@ Hi, Art. You've had a lot of questions and things about guns and things. What ab
 Well, it's not deadly force, but what is it, Alex?
 
 [02:34:28] Alexander Jason:  
-Well, each state I think defines it, and I think in California, just talking about making it a felony to use it to inappropriately. I forget how they define that, but you have to check on your own state. It's not deadly force, and you can use that even though if you're not in fear of your life. But you have to check your local laws about that.
+Well, each state I think defines it, and I think in California, just talking about making it a felony to use it to inappropriately. I forget how they define that, but you have to check on your own state. It's not deadly force, and you can use that even though if you're not in fear of your life. But you have to check your local laws about that. I don't- I'm not-
 
 [02:34:47] Caller 16:  
-Okay, and I have one more question. Okay, what do you know about UFOs?
+Okay, and I have one more question.
+
+[02:34:49] Alexander Jason:  
+Okay.
+
+[02:34:50] Caller 16:  
+What do you know about UFOs?
 
 [02:34:51] Alexander Jason:  
 Don't know anything about it.

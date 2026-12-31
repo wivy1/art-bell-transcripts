@@ -3073,7 +3073,13 @@ And but now I want to say something about the Bible Code.
 Yeah.
 
 [04:15:36] Caller 15:  
-What I wanted to say is, since this is a book that's so old and so well preserved in its content, I think that you had a brilliant idea when you said God would probably realize that at this time in history, most books would be taken from the Masoretic text, and thus the use he chose the use of that. Kathleen Keating and I think thought of Malachi has mentioned the hidden book that there's a hidden book of the Bible that would come to light in the last days, and I think that this is the way God is trying to tell us because the things that come up so often and seem miraculous are all these words about World War II and the evil that came to light through us, and the things that will come to light about the Antichrist and there are words in there about the Antichrist that they didn't even get to tonight.
+What I wanted to say is, since this is a book that's so old and so well preserved in its content, I think that you had a brilliant idea when you said God would probably realize that at this time in history, most books would be taken from the Masoretic text.
+
+[04:15:56] Art Bell:  
+Mm-hmm.
+
+[04:15:56] Caller 15:  
+And thus the use- he chose the use of that. Kathleen Keating and I think Father Malachi has mentioned the hidden book that there's a hidden book of the Bible that would come to light in the last days, and I think that this is the way God is trying to tell us because the things that come up so often and seem miraculous are all these words about World War II and the evil that came to light through us, and the things that will come to light about the Antichrist and there are words in there about the Antichrist that they didn't even get to tonight.
 
 [04:16:33] Art Bell:  
 I'm sure there are.

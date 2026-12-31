@@ -3043,6 +3043,9 @@ I do remember that. Yes.
 [03:46:20] Caller 25 (Kevin):  
 Okay, I was on the road of 93 up near Nothing, Arizona, and that eye passed right over me when I was driving on it. I tell you what, that was some type of experience there. But my question is that I've noticed within the past five or six years that the western part of Phoenix has been getting hit with a lot more tornadoes. Why is that?
 
+[03:46:44] Art Bell:  
+Mm-hmm.
+
 [03:46:45] Warren Faidley:  
 There's actually a good reason for that.
 

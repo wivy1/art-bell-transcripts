@@ -371,7 +371,7 @@ Yes, Master.
 A slower schedule,
 
 [00:35:14] Dannion Brinkley:  
-But it but if I can see how I can do it, so the other thing, Art, and thanks for letting me talk, everybody, and thanks for just letting me look at do something other than this roof, because we must, without any question, take our practical spirituality, reincorporate it back in our lives, and put it in the healthcare system. I know that Medicaid and Medicare was destroying it, and it had to go somewhere. Money for health for profit has to be something good because it's America. But these people are scared. They're lined with strokes, and their families are in the halls, and they are scared because they don't have the kind of love that people send to me to this night, and that I know from being what I've been through, just that we are powerful spiritual beings, and that I know where to go and what to do with that because I've been having to deal with it for 22 years to stay alive. And they need us, and we need to talk about it and educate. And you know what? I'm hearing into politics, Art. You let me get on the air, and I finally get to talk to somebody. And the Access to Medical Treatment Act.
+But it but if I can see how I can do it, so the other thing, Art, and thanks for letting me talk, everybody, and thanks for just letting me look at do something other than this roof, because we must, without any question, take our practical spirituality, reincorporate it back in our lives, and put it in the healthcare system. I know that Medicaid and Medicare was destroying it, and it had to go somewhere. Money for health for profit has to be something good because it's America. But these people are scared. They're lying with strokes, and their families are in the halls, and they are scared because they don't have the kind of love that you people send to me to this night, and that I know from being what I've been through, just that we are powerful spiritual beings, and that I know where to go and what to do with that because I've been having to deal with it for 22 years to stay alive. And they need us, and we need to talk about it and educate. And you know what? I'm hearing into politics, Art. You let me get on the air, and I finally get to talk to somebody. And the Access to Medical Treatment Act.
 
 [00:36:33] Art Bell:  
 I know that means a lot to you.
@@ -3533,7 +3533,7 @@ He came on, you know, and he was kind of ranting and raving about how scared he 
 Yes.
 
 [02:30:20] Caller 28 (Stephen):  
-Then he, you know, it was tore up and almost crying. I thought it was going to be a crank call because I thought at any time it was just going to be a crank call.
+Then he, you know, he was tore up and almost crying. I thought it was going to be a crank call because I thought at any time it was just going to be a crank call.
 
 [02:30:28] Art Bell:  
 No.
@@ -3626,7 +3626,7 @@ Uh huh. No.
 Ah well, that was my guess.
 
 [02:32:58] Art Bell:  
-Good guess. All right. I'll tell you what I'll do. I'll tell you. I'll tell you now, because I know that some of you will go to morning shows on the East Coast. My special guest is named Mark Ehrman. Ehrman, not Mark Fuhrman. Ha ha ha ha ha. Mark Ehrman, and he is here making notes like crazy and watching this crazy night occur to us. And he is here from Penthouse Magazine. So Penthouse is going to do a story. They got a hell of a story now, huh? Ha ha ha ha ha. So here. So what you will see in the background is me. If you look at the studio camera, but people are going up there like crazy right now, you will see me just after the failure has occurred, and you'll see Mark Ehrman from Penthouse Magazine making notes like crazy. So there you are, folks. I didn't want to hang people up. I just thought I'd. And by the way, everybody's guessed everybody from my son to I've got a whole stack of faxes here, guessing that he was everybody, but who he is. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning.
+Good guess. All right. I'll tell you what I'll do. I'll tell you. I'll tell you now, because I know that some of you will go to morning shows on the East Coast. My special guest is named Mark Ehrman. Ehrman, not Mark Fuhrman. Ha ha ha ha ha. Mark Ehrman, and he is here making notes like crazy and watching this crazy night occur to us. And he is here from Penthouse Magazine. So Penthouse is going to do a story. They got a hell of a story now, huh? Ha ha ha ha ha. So here. So what you will see in the background is me. If you look at the studio cam, I bet people are going up there like crazy right now, you will see me just after the failure has occurred, and you'll see Mark Ehrman from Penthouse Magazine making notes like crazy. So there you are, folks. I didn't want to hang people up. I just thought I'd. And by the way, everybody's guessed everybody from my son to I've got a whole stack of faxes here, guessing that he was everybody, but who he is. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Good morning.
 
 [02:34:20] Caller 29:  
 Hello.
@@ -4409,7 +4409,19 @@ Yep, that's exactly right, and we had a number of people verify that. Now, that'
 Right, and on a moment's notice, with the idea that they were exposed to it. At least the impression I got that they had access to information as it was fed into Cheyenne, Wyoming, that they saw something that scared them and prompted them to leave very quickly. And I'm wondering possibly if that's connected to what this caller was, this man who was frightened earlier was referring to in the in respect to some impending disaster or disaster.
 
 [03:02:59] Art Bell:  
-Yeah, for a second, just forget about the fact that I was seem to be blown off the air. I mean, I've never seen it. Forget about that and just go back to the content of the call as much as you heard.
+Yeah, for a second, just forget about the fact that I was seem to be blown off the air. I mean, I've never seen it.
+
+[03:03:06] Caller 36 (Mike):  
+Right.
+
+[03:03:06] Art Bell:  
+Forget about that and just-
+
+[03:03:07] Caller 36 (Mike):  
+Right.
+
+[03:03:07] Art Bell:  
+Go back to the content of the call as much as you heard.
 
 [03:03:11] Caller 36 (Mike):  
 Yeah, I well, it was strange. I mean, I'm a little nervous. I'm not used to speaking on the radio, but I didn't know what happened. I thought possibly that you had gotten off the air with him and was speaking to him, and you had cut the music on yourself because it sounded like he was starting to lose it, and you were, you know, just trying to calm him down.

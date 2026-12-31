@@ -557,10 +557,22 @@ We have never found a child who has said they saw their mother and father during
 Oh my! You're right. That's very interesting. How wide is that study?
 
 [01:00:46] J. Timothy Green:  
-Melvin Morse studied hundreds of hundreds.
+Melvin Morse?
 
-[01:00:50] Art Bell:  
-Uh-huh. But they saw grandparents.
+[01:00:48] Art Bell:  
+Uh-
+
+[01:00:48] J. Timothy Green:  
+Studied hundreds of children.
+
+[01:00:49] Art Bell:  
+Hundreds.
+
+[01:00:50] J. Timothy Green:  
+Uh-huh.
+
+[01:00:51] Art Bell:  
+But they saw grandparents?
 
 [01:00:53] J. Timothy Green:  
 They would see grandparents. They would see siblings who had died. They would see pets. But they would never say that they saw anyone who was still alive. And if this was just some type of hope or wish fulfillment or something like that, you would expect children to say that, “Well, I saw my mother and father.”
@@ -1661,10 +1673,22 @@ Wow!
 And one night, so she decided she was going to do it the next day. She fell asleep that night, and she had a dream in which she was with this man with a big book. She was out of her body. She floated up to this place. She saw this man with a big book and was in a robe. And she was taken, and she was told, "Listen, we know what you're planning on doing. There is a hell. You will go there if you do this. And this is a great gift that you're being given. And so we just don't want you to do this. And many things happened, and I can't go into. But and she came back down. But
 
 [02:30:36] Art Bell:  
-Same, same, same basic
+Same, same, same basic underlying-
 
-[02:30:38] J. Timothy Green:  
-Underlying that she was going to do something that was evil, and was kind of given a warning, not to do it.
+[02:30:40] J. Timothy Green:  
+Same basic- that she was going to do something that was
+
+[02:30:42] Art Bell:  
+Evil.
+
+[02:30:42] J. Timothy Green:  
+Evil,
+
+[02:30:43] Art Bell:  
+Yeah.
+
+[02:30:43] J. Timothy Green:  
+and was kind of given a warning, not to do it.
 
 [02:30:49] Art Bell:  
 Wow.
@@ -1718,16 +1742,28 @@ A lot of people have talked about the second coming of Christ in the Christian c
 That would be it, wouldn't it?
 
 [02:32:57] J. Timothy Green:  
-Right. Like the we lost this in the Garden of Eden when Adam and Eve were.
+Right. Like the we lost this in the Garden of Eve when Adam and Eve were-
 
 [02:33:08] Art Bell:  
 And that would be the moment we would get it back.
 
 [02:33:11] J. Timothy Green:  
-Exactly. I love the you know the Michelangelos where the fingers of God is almost touching that of man.
+Exactly.
+
+[02:33:12] Art Bell:  
+Doc-
+
+[02:33:12] J. Timothy Green:  
+I love the, you know, the Michelangelos where the fingers are almost- of God is almost touching that of man.
 
 [02:33:17] Art Bell:  
-Yes. Well, we. I do too. We'll be right back.
+Yes. What we-
+
+[02:33:17] J. Timothy Green:  
+I love-
+
+[02:33:18] Art Bell:  
+I do too. We'll be right back.
 
 [02:35:17] Art Bell:  
 Good morning, everybody. J. Timothy Green, Ph.D. Doctor Green is my guest, and we are talking about, I guess, what's over there, huh?
@@ -1754,7 +1790,13 @@ Uh-huh.
 Now, there have been a lot of experiments with chambers of that sort, and I would think that, though the movie took that dramatically far beyond where we could take it or where I think it would go, wouldn't such a chamber, indeed, produce an altered state that would take one into the realm that we are discussing this night?
 
 [02:37:17] J. Timothy Green:  
-It would. It would. It would help to do that, and the way it would help is that it would, it filters out all of the incoming coming, right? Sensory input.
+It would. It would. It would help to do that, and the way it would help is that it would, it filters out all of the incoming coming,
+
+[02:37:27] Art Bell:  
+Right.
+
+[02:37:28] J. Timothy Green:  
+sensory input.
 
 [02:37:29] Art Bell:  
 Exactly.
@@ -2210,13 +2252,19 @@ Fishing?
 That's right. So I approached his crib, and I tried to say to him, but I couldn't talk. But I was trying to project to him, “let's go fishing.” And he stirred, and he sat up, and I and I don't want to use the term heard. I felt in my mind, “nah.” And then I really wanted to go, so I projected to him, “come on.” And then the next thing I it literally was more like a feeling than than than than something I heard. Oh okay. And anyway, I'll cut that story short because basically that was the gist of the of what I considered telepathy. It was the only time it happened. So I do believe that I believe obviously obviously in spiritual matters and that we're spiritual beings. So there's a huge universe, so to speak.
 
 [03:04:00] Art Bell:  
-I was waiting for you to tell me that two diaper-laden little runts went tromping off to the nearest lake and went. Well,
+I was waiting for you to tell me that two diaper-laden little runts went tromping off to the nearest lake and went fishing.
 
 [03:04:05] Caller 12:  
-we did try.
+Well, we did try. And I-
 
 [03:04:08] Art Bell:  
-All right. Well, listen, I've got to scoot. That's a very, very interesting story. Thank you. Now I can remember diapers. I can remember being in diapers. I can remember that far back. And I remember. Well, I don't know that I want to say that. I, I, I, I just I remember. I remember diapers. I remember the very uncomfortable nature of diapers at times. You know what times I'm talking about, right? I remember that. Now that was before I could really speak, and I was crying. I would have to cry, in order to get attention and get a new diaper. I know it sounds stupid, but I do remember that. First-time caller line, you're on the air. Hi.
+All right. Well, listen,
+
+[03:04:09] Caller 12:  
+Thanks a lot.
+
+[03:04:09] Art Bell:  
+I've got to scoot. That's a very, very interesting story. Thank you. Now I can remember diapers. I can remember being in diapers. I can remember that far back. And I remember. Well, I don't know that I want to say that. I, I, I, I just I remember. I remember diapers. I remember the very uncomfortable nature of diapers at times. You know what times I'm talking about, right? I remember that. Now that was before I could really speak, and I was crying. I would have to cry, in order to get attention and get a new diaper. I know it sounds stupid, but I do remember that. First-time caller line, you're on the air. Hi.
 
 [03:05:04] Caller 13 (Joe):  
 Hello.
@@ -2444,10 +2492,22 @@ This is Chris from Las Vegas. Is this Art Bell?
 Yes, it is.
 
 [03:18:20] Caller 17 (Chris):  
-Oh, I have an interesting story. Okay,
+Oh, I have an interesting story.
 
-[03:18:22] Art Bell:  
-turn your radio off. That's number one. Okay. I will hold while you do that. Otherwise, your interesting story will sound confused because there's a delay.
+[03:18:21] Art Bell:  
+Okay, turn your radio off. That's number one.
+
+[03:18:25] Caller 17 (Chris):  
+Okay.
+
+[03:18:26] Art Bell:  
+I will hold while you do that. Otherwise,
+
+[03:18:28] Caller 17 (Chris):  
+Hello?
+
+[03:18:28] Art Bell:  
+your interesting story will sound confused because there's a delay.
 
 [03:18:32] Caller 17 (Chris):  
 Okay. Well, I've had few lucid dreams and I've also had an outer body experience. It happened when I was five years old. I didn't understand it. I used to be like a strange kid and I'd lay on the bed all the time and I'd relax and just breathe. And one day, I found myself out of my body in the corner of my room, and I was just sort of like playing around because I was a kid. And I looked back and I saw my body on the bed, and I was like, "Oh my goodness!" And I, I jumped back in it real fast. I ran out of my room, and I ran to my mother to tell her what went on, and she couldn't understand what went on. She couldn't.
@@ -2603,7 +2663,7 @@ Maybe is right. So you recognize what your mind has a reference for, and that's 
 Yes, I'm. I'm. I'm saying that's that. That that shouldn't be true, is what I'm saying.
 
 [03:23:04] Art Bell:  
-Well, I agree with you. I mean, maybe we're being visited by an entire colony of little bugs from the planet Octarus. Maybe we've been stepping on them for some time now. didn't even know it. Oops, there goes another actorian. East of the Rockies, you're on the air. Hello.
+Well, I agree with you. I mean, maybe we're being visited by an entire colony of little bugs from the planet Arcturus. Maybe we've been stepping on them for some time now. Didn't even know it. Oops, there goes another Arcturian. East of the Rockies, you're on the air. Hello.
 
 [03:23:27] Caller 19:  
 Hey, Art, how you doing?
@@ -2615,7 +2675,7 @@ I'm doing.
 Let me get my radio.
 
 [03:23:31] Art Bell:  
-That's good. Catch your radio. Where are you?
+That's good. Get your radio. Where are you?
 
 [03:23:34] Caller 19:  
 I'm calling you from beautiful Lake Okoboji, Iowa.
@@ -2834,7 +2894,13 @@ Well, basically, what I with another word for let's say our soul or our blueprin
 Yes.
 
 [03:31:33] Caller 21 (Andrew):  
-In terms of being able that being that our blueprints being a link to an astral plane, and on that astral plane, that is another link to both the past, the present, and the future. And this is how, when let's say the shaman or the walker between worlds, he's able to penetrate those realms. Yes. And as Dr. Green said, he's able to bring back that information and act as a mirror or as the one to provide the information that these people are seeking.
+In terms of being able that being that our blueprints being a link to an astral plane, and on that astral plane, that is another link to both the past, the present, and the future. And this is how, when let's say the shaman or the walker between worlds, he's able to penetrate those realms.
+
+[03:31:57] Art Bell:  
+Yes.
+
+[03:31:58] Caller 21 (Andrew):  
+And as Dr. Green said, he's able to bring back that information and act as a mirror or as the one to provide the information that these people are seeking.
 
 [03:32:08] Art Bell:  
 Yes.

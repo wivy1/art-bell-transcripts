@@ -375,13 +375,19 @@ Do you remember much about the craft?
 Yes, I do. I could tell you all about it. I was beamed up in a blue beam up to a small scout ship, taken up into a large mothership, which appeared to be cigar shaped. And there were mantis-like beings overseeing it. I seen the reptilians too, but in my particular case, it was the Greys with the mantis beings standing much taller over them. And they put a implant in me, and I've recovered this after like 20 years. It took me 20 years of regression. I had hypnotic regression to help me recover the memories of it.
 
 [00:38:25] Art Bell:  
-Where was the implant in your?
+Where was the implant, in your body?
 
 [00:38:27] Caller 6 (Keith):  
 It was in my lungs, actually. It was what we've discussed. What the best of my knowledge is that we're studying heart and lung function.
 
 [00:38:40] Art Bell:  
-Okay. Did you know what these creatures ultimately, what their motivation for taking human beings is?
+Okay.
+
+[00:38:40] Caller 6 (Keith):  
+And also-
+
+[00:38:41] Art Bell:  
+Did you know what these creatures ultimately, what their motivation for taking human beings is?
 
 [00:38:47] Caller 6 (Keith):  
 Well, it's a kind of like a harvest. They're harvesting energy, and the motivation for them is they don't have emotions, and that's part of what they're studying with us. And also, I tend to think they're not having their their race is kind of ending, and they're trying to rejuvenate their race with our DNA.

@@ -878,13 +878,31 @@ Oh, well, 10 fingers on each hand.
 Yes, and I'm curious if anyone else has ever experienced that one.
 
 [00:36:44] Art Bell:  
-I've heard of. I believe I've heard of an extra finger. That's all I've ever heard of. You know, six fingers. Yeah, I've heard of that. That's a human anomaly that sometimes occurs. But 10? 10. No way. No way. No way.
+Um, I-
+
+[00:36:45] Caller 10 (Philip):  
+As I-
+
+[00:36:46] Art Bell:  
+I've heard of- I believe I've heard of an extra finger. That's all I've ever heard of. You know, six fingers. Yeah, I've heard of that. That's a human anomaly that sometimes occurs. But 10?
+
+[00:36:58] Caller 10 (Philip):  
+10.
+
+[00:36:58] Art Bell:  
+No way.
+
+[00:36:59] Caller 10 (Philip):  
+Yeah.
+
+[00:36:59] Art Bell:  
+No way. No way.
 
 [00:37:00] Caller 10 (Philip):  
-The story gets. The story gets a lot better here. As I.
+The story gets. The story gets a lot better here. As I grew up-
 
 [00:37:03] Art Bell:  
-Better than 10 fingers.
+Better than 10 fingers? Yeah.
 
 [00:37:04] Caller 10 (Philip):  
 Yeah, better than 10 fingers. As I grew up, I was in a bookstore, and I ran. I was in the new age section, and I ran across a book that was kind of interesting looking. And I looked through it, and it was about a person who has experienced contacts with aliens throughout this person's life, and had illustrations of each being.
@@ -1025,7 +1043,7 @@ This is Iris, calling from Howard Beach, New York City.
 Ah, New York City, yes, sir.
 
 [00:40:20] Caller 12 (Iris):  
-Yes, I'm-
+Yes, I'm just call-
 
 [00:40:20] Art Bell:  
 77 WABC.

@@ -180,10 +180,10 @@ Right. That's all I remember. However, I grew up on the knee of my grandfather.
 Who told you stories?
 
 [00:12:25] Caller 3:  
-Absolutely, and my great grandfather. And that's and people forget that we are the grandchildren and the great grandchildren of the greatest generation this country's ever seen. And sometimes I get irritated when I hear people say, "Well, can you imagine this generation going to war? They wouldn't be able to make the sacrifices." Yes, we would. And I would also like to encourage any Muslim family out there that's feeling persecuted to start within their mosque to gather together their young men, take them down to the local recruiting office, get a news camera down there, and say we're willing to have our sons and daughters fight for America. And with a couple of shots like that, you'd stop seeing the persecution, and you know people would be questioning the loyalty.
+Absolutely, and my great grandfather. And that's and people forget that we are the grandchildren and the great grandchildren of the greatest generation this country's ever seen. And sometimes I get irritated when I hear people say, "Well, can you imagine this generation going to war? They wouldn't be able to make the sacrifices." Yes, we would. And I would also like to encourage any Muslim family out there that's feeling persecuted to start within their mosque to gather together their young men, take them down to the local recruiting office, get a news camera down there, and say we're willing to have our sons and daughters fight for America. And with a couple of shots like that, you'd stop seeing the persecution, and you know people would be not questioning the loyalty so much.
 
-[00:13:14] Art Bell:  
-Do you know, sir? Do you know? You remember those scenes of the Palestinians celebrating?
+[00:13:13] Art Bell:  
+Do you kn- Do you know, sir? Do you know? You remember those scenes of the Palestinians celebrating?
 
 [00:13:19] Caller 3:  
 Oh, I absolutely.
@@ -824,10 +824,16 @@ Well, as long as you can call me like this and sing this tune, you can be pretty
 Well, you know, when you put words in my mouth last night after I had been cut off and said that I somehow thought this was what we had coming, and I said exactly the opposite when I first came on the line.
 
 [00:53:59] Art Bell:  
-No, no, no. I think that's dirty. Pull. That's exactly what you think.
+No, no, no.
+
+[00:54:00] Caller 16:  
+I think that's dirty pool.
+
+[00:54:00] Art Bell:  
+What? No. That's exactly what you think.
 
 [00:54:02] Caller 16:  
-I said exact. I said. I said. I
+I said exact- I said I unequivocally condemned it.
 
 [00:54:04] Art Bell:  
 That is exactly, sir, what you think.
@@ -1262,7 +1268,7 @@ Yeah, it's getting close, but you know there are still some reservations, and un
 Yes, and because people are angry and they're frustrated, they're beginning to just get outright angry. And
 
 [01:20:23] Caller 24 (Brandi):  
-They're taking, and they're looking for a place to direct it. They don't have one, and so they're going to the wrong places. And people, there was a report about a guy trying to run over a woman with a shawl in her head in New York City.
+And they're taking, and they're looking for a place to direct it. They don't have one, and so they're going to the wrong places. And people, there was a report about a guy trying to run over a woman with a shawl on her head in New York City.
 
 [01:20:34] Art Bell:  
 Yeah.
@@ -1796,7 +1802,7 @@ I got to the point where all of a sudden I realized like, what is wrong with me?
 You're not alone.
 
 [01:57:04] Caller 35:  
-I know, and it's just like I know everybody wants a solution right away. But you know, I mean, everybody's talking about getting over there. Let's do something. Let's go annihilate them. But you know what? We don't want to send our boys over there without a plan. You know, let's take our time and do this right and get it done right the first time without putting our country and our husbands, fathers.
+I know, and it's just like I know everybody wants a solution right away. But you know, I mean, everybody's talking about getting over there. Let's do something. Let's go annihilate them. But you know what? We don't want to send our boys over there without a plan. You know, let's take our time and do this right and get it done right the first time without putting our country and our husbands, fathers at risk.
 
 [01:57:32] Art Bell:  
 Yes, I could not agree more. And yet, I can feel what's happening because it's happening to me too. Oh boy, can I feel it?
@@ -1994,7 +2000,13 @@ Well,
 It doesn't matter what your beliefs are.
 
 [02:20:49] Art Bell:  
-I have been fortunate, sir, to have traveled all around the world. I've been around the world several times, and so I've been in a lot of countries, a lot of countries, and I can tell you right now that even the best-and there are some really good ones out there, as well as really bad ones-but even the best isn't even close to what we have.
+I have been fortunate, sir, to have traveled all around the world. I've been around the world several times, and so I've been in a lot of countries, a lot of countries, and I can tell you right now that even the best-
+
+[02:21:03] Caller 38:  
+Mm-hmm.
+
+[02:21:03] Art Bell:  
+And there are some really good ones out there, as well as really bad ones-but even the best isn't even close to what we have.
 
 [02:21:11] Caller 38:  
 Yes, sir. And I'll be brief. I'm honestly taking up too much time. I understand, but and give me 30 more seconds. This is going to be very rough. And with what the president and secretary of state are saying, the conclusion that I see happening-it's not nuclear war. It's not laser-guided weapons. It's people like myself going in there as ground troops.

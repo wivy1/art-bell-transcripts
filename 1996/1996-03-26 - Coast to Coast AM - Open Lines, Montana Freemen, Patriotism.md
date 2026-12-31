@@ -1497,16 +1497,22 @@ Can I tell you what happened?
 You can after the break. I've got a break coming up, and if you want to hold on, I'll hold you. All right, stand by. Well, here we go. You're going to hear their side of it coming up here in a moment, and we will listen.
 
 [01:41:47] Art Bell:  
-Hi, everybody. I'm Art Bell. My first inclination was to take on this caller, but I'm not. I did a little bit because I couldn't stand it. But instead, I'm going to let him say what he wants to say. I think you're about to get the view of somebody in sympathy with the Freemen, and so I need to listen. So do you. Let's listen. You're back on the air again.
+Hi, everybody. I'm Art Bell. My first inclination was to take on this caller, but I'm not. I did a little bit because I couldn't stand it. But instead, I'm going to let him say what he wants to say. I think you're about to get the view of somebody in sympathy with the Freemen, and so I need to listen. So do you. Let's listen. You're back on the air again. Hello?
 
-[01:42:08] Caller 19:  
-Hello. Yes, thank you. I appreciate you giving me the opportunity to explain what this is. I am not a freeman.
+[01:42:09] Caller 19:  
+Yes, thank you. I appreciate you giving me the opportunity to explain what this is. I am not a freeman.
 
 [01:42:14] Art Bell:  
 No, but you seem to be clearly in sympathy with them.
 
 [01:42:17] Caller 19:  
-Yes, yes, I am, and I am part of the militia of Montana.
+Yes.
+
+[01:42:17] Art Bell:  
+Would that be fair?
+
+[01:42:18] Caller 19:  
+Yes, I am, and I am part of the militia of Montana.
 
 [01:42:21] Art Bell:  
 Oh, you are.
@@ -1737,10 +1743,10 @@ They are.
 They are, and they and they quote say we're not going in. You know, and I I quite frankly these are people that have nothing else left to do, you know. They have nothing else to lose, and so it is. It's easy. I hope it. You know, we're all thinking that that it. You know, they'll come to their senses and walk out.
 
 [01:54:57] Art Bell:  
-I hope so,
+I hope so.
 
 [01:54:58] Caller 20 (Murph):  
-Gentlemen. But basically, these were guys that just couldn't pay their taxes. They got into bad debt.
+And be gentlemen. But basically, these were guys that just couldn't pay their taxes. They got into bad debt.
 
 [01:55:02] Art Bell:  
 Yep.
@@ -1992,10 +1998,22 @@ To get him on our ballot.
 All right.
 
 [02:04:12] Caller 23:  
-In doing so, I formed a party, which I call the No Party Party. Now, I was one of the people that went to that July meeting in Dallas. It would be a long story to tell you why I left there very unchanted.
+In doing so, I formed a party, which I call the No Party Party. Now, I was one of the people that went to that July meeting in Dallas. It would be a long story to tell you-
 
 [02:04:27] Art Bell:  
-Well, you- all right, well, you- okay, you don't, you don't have time. I thought it was United We Stand. Was there a party?
+Well, you-
+
+[02:04:27] Caller 23:  
+Why I left there-
+
+[02:04:29] Art Bell:  
+All right, well, you-
+
+[02:04:29] Caller 23:  
+Very unchanted.
+
+[02:04:30] Art Bell:  
+Okay, you don't, you don't have time. I thought it was United We Stand. Was there a party?
 
 [02:04:36] Caller 23:  
 That was Ross Perot's party.
@@ -2369,7 +2387,13 @@ I believe they make their interest payments and they roll it over.
 Well, well-
 
 [02:17:30] Caller 25 (Jim):  
-You know, I believe. I mean, I can't say that with any certainty, but-
+You know, I believe.
+
+[02:17:31] Caller 24 (Bob):  
+Well, that's exactly what these people are doing.
+
+[02:17:31] Caller 25 (Jim):  
+I mean, I can't say that with any certainty, but-
 
 [02:17:33] Caller 24 (Bob):  
 See, what's good for the goose-
@@ -2519,7 +2543,7 @@ And no, it's not. I cut off. Whatever. I'm not trying to zing you. I'm trying to
 Who's going to pay for Iraq, man?
 
 [02:21:30] Caller 24 (Bob):  
-Oh no. Here's the key. Here's the key. These patriots go and do consummate research. They sit at the law libraries and they find laws. The same laws that lawyers use. We didn't write the book. We find these laws. We go in the court. We apply them, and they're denied every single time. And the judges know what they're doing. Now, where's the anarchy? Is the anarchy in obeying laws? And if I find a law that the law should work, or is anarchy judges taking a certain class of people that have found the law and denying it?
+Oh no. Here's the key. Here's the key. These patriots go and do consummate research. They sit at the law libraries and they find laws. The same laws that lawyers use. We didn't write the book. We find these laws. We go in the court. We apply them, and they're denied every single time. And the judges know what they're doing. Now, where's the anarchy? Is the anarchy in obeying laws? And if I find a law that the law should work, or is anarchy judges taking a certain class of people that have found the law and denying it? Because that is-
 
 [02:22:09] Caller 25 (Jim):  
 Well, everything you're saying is based upon whether, in fact, that law is, in fact, there.
@@ -3070,19 +3094,25 @@ It is, and that was really yesterday. But I'm not. We may return to it. Who know
 Oh, I'll tear them up. But anyway, what I was going to ask, I'm heading toward your stomping grounds today.
 
 [02:42:00] Art Bell:  
-Oh yes, yes.
+Oh yes?
 
 [02:42:01] Caller 29 (Sky):  
-And I was wondering, no, would there be any remote chance of catching you anywhere and possibly getting a particular book signed?
+Yes, and I was wondering, would there be any remote chance of catching you anywhere and possibly getting a particular book signed?
 
 [02:42:08] Art Bell:  
 That is an awkward question to be asking me on the air. And
 
 [02:42:14] Caller 29 (Sky):  
-Could you address it off the air? I mean, I certainly understand.
+Could you address it off the air?
+
+[02:42:15] Art Bell:  
+Um.
+
+[02:42:16] Caller 29 (Sky):  
+I mean, I certainly understand, you know.
 
 [02:42:18] Art Bell:  
-You know, well, what I'll say to you is, no, you should have contacted me in the first place off the air. That's what I. That's all I can say. Because anything I say to you, Sky, is said to millions of people.
+Well, what I'll say to you is, no, you should have contacted me in the first place off the air. That's what I. That's all I can say. Because anything I say to you, Sky, is said to millions of people.
 
 [02:42:29] Caller 29 (Sky):  
 Oh, completely understood. And they got the whackos and everything else out there.

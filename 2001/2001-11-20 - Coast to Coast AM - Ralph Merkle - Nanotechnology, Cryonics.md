@@ -252,8 +252,8 @@ It is. It is part of the media pornography that is assaulting our nation. Star T
 [00:22:29] Art Bell:  
 I have seen every single episode of Star Trek, the original Star Trek with Captain Kirk.
 
-[00:22:35] Caller 3 (J.C.):  
-You're in league with the media.
+[00:22:34] Caller 3 (J.C.):  
+You would. You would, because you're in league with the media pornographers.
 
 [00:22:37] Art Bell:  
 You don't love Captain Kirk and Spock.
@@ -2194,7 +2194,7 @@ All right, here's something I want to throw on the table: reincarnation and the 
 Well, you're going to be outside Dr. Merkle's box here because I don't think he's a particular believer in reincarnation.
 
 [02:16:23] Ralph Merkle:  
-Well, it's not something that I personally have thought about, have pursued, but we do have people involved in cryonics and signed up members who are
+Well, it's not something that I personally have thought about, have pursued, but we do have people involved in cryonics and signed up members who are believers in reincarnation.
 
 [02:16:33] Art Bell:  
 Really? Now that is, that's really amazing.
@@ -2242,10 +2242,16 @@ Okay, go.
 Yeah. I've got two questions, one on each subject, actually. And the first on the subject of cryonics. Let me see if I've got it right. The blot the body and the brain is frozen after death.
 
 [02:20:55] Ralph Merkle:  
-After you're legally dead. After you're legally dead, and you get your choice whether you want whole body or neuro. Just you know when you sign up, which insurance policy you fill out,
+After you're legally dead. After you're legally dead, and you get your choice whether you want whole body or neuro. It's just, you know, when you sign up, which insurance policy you fill out.
 
 [02:21:05] Art Bell:  
-Or just the head.
+Or just the-
+
+[02:21:05] Caller 14:  
+Okay.
+
+[02:21:06] Art Bell:  
+Just the head.
 
 [02:21:07] Caller 14:  
 So if that's the case, and kind of to dip into theology here a little bit, once you're dead, it would seem the soul has already left the body, so it would be kind of difficult to bring that back or to reanimate the body. You could maybe physically reanimate the body, but wouldn't the soul already be gone?

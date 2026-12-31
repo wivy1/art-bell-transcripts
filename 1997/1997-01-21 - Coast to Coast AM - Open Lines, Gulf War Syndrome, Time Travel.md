@@ -61,10 +61,16 @@ Yep. Oh, because you know he's getting fined, not his campaign fund. So it shoul
 All right, sir. Well, here is somebody's top 10 list of places where you can get the money. 10. Donate simply 10,000 pints of plasma at the D.C. Blood Bank. Masquerade as a cameraman photographing Dennis Rodman at the Chicago Bulls basketball games. Junket to three generous Buddhist temples, a la Al Gore. Open after-hours lemonade stand in the seedier parts of D.C. Remote view Wednesday night's Powerball numbers. Now that's good. Audition for Laprina spokesman. "When the U.S. Speaker gets his hands caught in the cookie jar, he reaches for Laprina." Open up the Treasury printing presses. Set up three-card monte racket in the Capitol building rotunda. Or start 1-900 number service, "The Naughty Pages of Congress." And finally, take the Hillary Rodham crash course in Arkansas realty development and cattle futures. Thank you, Mark. $300,000 easily by any of those methods. Wildcard line, you're on the air.
 
 [00:12:41] Caller 3 (Fritz):  
-Well, good morning, George.
+Well, good morning to Art.
 
 [00:12:43] Art Bell:  
-Well, good morning, Fritz. Hello, Fritz.
+Well, good morning to you.
+
+[00:12:44] Caller 3 (Fritz):  
+Fritz.
+
+[00:12:45] Art Bell:  
+Hello, Fritz.
 
 [00:12:46] Caller 3 (Fritz):  
 Well, I'm very proud of you that you straightened out this remote viewing disaster with the Hale-Bopp. And well, you did a pretty good job, I would say. You trashed Courtney Brown. He deserves it. And anybody who bought his book, Cosmic Watcher, just throw it in the trash can.
@@ -483,7 +489,7 @@ Aloha, yes, Hawaii.
 Yes.
 
 [00:29:14] Caller 11 (Joe B):  
-This is Joe B from Hawaii.
+This is Joe B from Kauai.
 
 [00:29:16] Art Bell:  
 How you doing?
@@ -975,7 +981,13 @@ Oh.
 Nor does it affirm that it does. What it means is that that photograph, the one claimed to be from a top ten astronomer, was fraudulently obtained by some unknown person from the Hawaiian website.
 
 [00:36:43] Caller 14:  
-Yeah. Well, I was thinking that, you know, I don't know why everybody, well, you know, why you get so upset over it though, because the kind of stuff you do kind of lends itself to always that possibility.
+Yeah. Well, I was thinking that, you know, I don't know why everybody, well, you know, why you get so upset over it though, because the kind of stuff you do kind of lends itself to a possibility of hoaxes.
+
+[00:36:55] Art Bell:  
+Always that possibility.
+
+[00:36:57] Caller 14:  
+To say the least.
 
 [00:36:57] Art Bell:  
 No, it's always, always, always possible. But you do the best you can. I mean, in this case, we had a tenured university professor, a graduate physics student saying this was from a top 10 university astronomer, and that's fairly heavy.
@@ -1100,7 +1112,13 @@ Yep.
 We bought it next year, and it works great.
 
 [00:41:38] Art Bell:  
-Great. Glad to hear it. Where'd you go?
+Great. Glad to hear it. Where'd you-
+
+[00:41:40] Caller 16:  
+Yep.
+
+[00:41:40] Art Bell:  
+Where'd you go?
 
 [00:41:41] Caller 16:  
 We went back to here and called you to tell you about it.
@@ -1283,7 +1301,7 @@ Really?
 It's unbelievable. I live in the desert and -
 
 [00:45:15] Caller 18 (Beth):  
-Yeah, we have a telescope as well, and it's really a good thing to look up and down when the terminator is right at half point and it's a half moon.
+Yep, we have a telescope as well, and it's really a good thing to look up and down when the terminator is right at half point and it's a half moon.
 
 [00:45:23] Art Bell:  
 Sure.
@@ -1556,13 +1574,7 @@ And credibility.
 He was after ratings.
 
 [00:53:25] Art Bell:  
-He was worried.
-
-[00:53:26] Caller 21:  
-No.
-
-[00:53:26] Art Bell:  
-He was worried about, he said, my ratings and my credibility. If you recall, he said, "If you release this, you will not get the benefit you think you will," whatever that is, "and your credibility will suffer, and you will get good ratings if you don't release it." That kind of thing.
+He was wor- No, he was worried about, he said, my ratings and my credibility. If you recall, he said, "If you release this, you will not get the benefit you think you will," whatever that is, "and your credibility will suffer, and you will get good ratings if you don't release it." That kind of thing.
 
 [00:53:45] Caller 21:  
 Yes, I understand. I- the way I interpreted what he was saying, he was a man, in my opinion, that was looking for ratings, or had a concern about ratings.
@@ -3831,7 +3843,7 @@ I'm... But sir, I'm giving you a way to absolutely...
 No, I will give you a way to contact me because frankly, to alarm the public is not the way to go.
 
 [02:26:02] Art Bell:  
-So you're going to call me, give me the prediction, let me make it.
+So you're going to call me, give me the prediction, let me make it so I can alarm the public. Is that right?
 
 [02:26:04] Caller 52 (Kyle):  
 No, I will make no prediction. I'm telling you that if there were remote viewing, we would have known.
@@ -3879,7 +3891,7 @@ Okay. Well, then, when you decide to let the public know, let me know, and we'll
 Hey, Art, it's PJ from Canyon Country. How you doing?
 
 [02:27:07] Art Bell:  
-I'm fine.
+How you- I'm fine.
 
 [02:27:08] Caller 53 (PJ):  
 That's good. Well, first of all, I'd like to offer congratulations to The X-Files for sweeping the Golden Globe Awards for Sci-Fi for Best Drama, which is quite an accomplishment.
@@ -4116,7 +4128,7 @@ That's right.
 Ignited, literally ignited.
 
 [02:37:40] Caller 56 (Mark):  
-Right, and it would serve. I feel it would serve like two purposes. One, it would be like an experiment on Europa, for it to uncover its light.
+Right, and it would serve. I feel it would serve like two purposes. One, it would be like an experiment on Europa, for it to uncover its life, if there is-
 
 [02:37:48] Art Bell:  
 Well, we're supposed to keep our hands off Europa. I saw that movie.
@@ -4464,19 +4476,31 @@ That country is the American Republic.
 Okay.
 
 [02:48:05] Caller 61 (Thor):  
-Remember the Pledge of Allegiance? "I pledge allegiance to the flag, the Republic for which it stands."
+Remember the Pledge of Allegiance?
+
+[02:48:06] Art Bell:  
+Yes, I- Yes.
+
+[02:48:06] Caller 61 (Thor):  
+"I pledge allegiance to the flag, the Republic for which it stands."
 
 [02:48:08] Art Bell:  
-Yes, I. Well,
+Yes, I-
 
 [02:48:09] Caller 61 (Thor):  
-What's happened is here's the answer. Remember, a while back you had a question: Why can't we have more than one wife? And why is marijuana illegal?
+Well, what's happened is here's the answer. Remember, a while back you had a question: Why can't we have more than one wife?
+
+[02:48:16] Art Bell:  
+Yes.
+
+[02:48:16] Caller 61 (Thor):  
+And why is marijuana illegal?
 
 [02:48:18] Art Bell:  
 Yes.
 
 [02:48:19] Caller 61 (Thor):  
-The answer to all those questions are is in the Constitution. Okay.
+The answer to all those questions, Art, is in the Constitution. Okay.
 
 [02:48:23] Art Bell:  
 Okay.

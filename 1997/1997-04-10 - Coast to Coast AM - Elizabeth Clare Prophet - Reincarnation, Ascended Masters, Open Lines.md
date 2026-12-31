@@ -143,10 +143,10 @@ No, just a very strong present conflict between what whatever it is that creates
 Well, the war has been going on a long time. Aliens arrived on planet Earth, according to Zechariah's vision, about half a million years ago. And there's a certain group of people in this world who will never say die? They will always be engaged in some type of war, and also in the desire to amass wealth and territory.
 
 [00:15:08] Art Bell:  
-And
+Mm-hmm.
 
 [00:15:09] Elizabeth Clare Prophet:  
-That that still is in the minds of adversaries in the United States and throughout the world. War is still a business in this world.
+And that, that still is in the minds of adversaries in the United States and throughout the world. War is still a business in this world.
 
 [00:15:18] Art Bell:  
 Certainly is. I have written a book myself. You've got a brand new book. I wrote a book, and I'll just briefly tell you about it and see if I can get a comment from you. It's called The Quickening, Elizabeth. And I've spent about 13 years in this incarnation of this radio show, and during that time, every day, religiously, I study the news. And I have noticed over the last decade or so that events in every single area of human endeavor-social, political, geophysical, economic-every in every endeavor of human activity, events appear to be accelerating at an exponential rate. And I just call it the quickening. It's just a name I gave to it. But it seems to me that we are headed for an event. I am not a prophet, and I don't know what that event would be. But I see us racing toward something At an ever increasing speed. What might that be?
@@ -206,7 +206,13 @@ They don't reincarnate.
 I'm talking about these individuals in the mansion.
 
 [00:25:27] Art Bell:  
-Yeah, the the in Los Angeles, right? That's what I'm saying. They're literally their spirit or their soul. And by the way, may I ask, is the spirit and the soul the same thing?
+Yeah, the-
+
+[00:25:27] Elizabeth Clare Prophet:  
+In Los Angeles.
+
+[00:25:29] Art Bell:  
+In Los Angeles, right? That's what I'm saying. They're literally their spirit or their soul. And by the way, may I ask, is the spirit and the soul the same thing?
 
 [00:25:40] Elizabeth Clare Prophet:  
 No, not really. If you take soul with a lower case s, you find out that the soul that is within us and it is attached to the solar plexus chakra. Actually, it's attached to the seat of the soul chakra just below the solar plexus. That is the place where the soul resides in our bodies, and that soul does not have immortality until that soul becomes the bride of her Holy Christ self, who is at a much higher plane. So as long as the soul does not have immortality because she has not balanced her karma, she is vulnerable to going through death. So what we want to do, what is our responsibility as people, is to protect our soul and to elevate that soul until that soul becomes the bride of Christ within us. Then we make the step from our mortality to our immortality. I don't know if you've heard of the Blessed Mother of Our Lord, but she has counselled us to pray unceasingly for souls who will die unless they come into union with God before the end of this life, and that's part of the being at the end of the age of Pisces.
@@ -476,7 +482,13 @@ No.
 How? So then, how did they get on the wrong path? I mean, how do you think it happened? Do you have any idea how you get from where you are to where they went? Oh, what went wrong?
 
 [00:46:48] Elizabeth Clare Prophet:  
-I came. I came to the conclusion as I was pondering this subject this week that these people do not have enough of the God stuff in them to be centered in that flame in the heart to remain as individuals. It seems that at some point they gave up their independent identity and became one group who are all going to do the same thing, and they're all going to go somewhere together? It's very odd to me that highly intelligent people cannot see the folly of their doings. And I had to conclude that they must not have spent much time meditating on the tremendous power that God has placed in the heart flame, the heart flame that beats on the altar of our heart from the time we're born to the time we leave. That is the heart flame of God. And when you have that, live that, walk and talk with God, you become very individualistic. You know, you go back to the prophets and to Moses and the great lights that have come down to us. These individuals are not going to be moved because there's 38 of them or there's 37 of them. These people are not moved because they have a separate identity, and these people seem to not have had a separate identity. They saw themselves as almost like a flank of birds, you know, one one hole.
+I came. I came to the conclusion as I was pondering this subject this week that these people do not have enough of the God stuff in them to be centered in that flame in the heart to remain as individuals. It seems that at some point they gave up their independent identity and became one group who are all going to do the same thing, and they're all going to go somewhere together? It's very odd to me that highly intelligent people cannot see the folly of their doings. And I had to conclude that they must not have spent much time meditating on the tremendous power that God has placed in the heart flame, the heart flame that beats on the altar of our heart from the time we're born to the time we leave. That is the heart flame of God. And when you have that, live that, walk and talk with God, you become very individualistic. You know, you go back to the prophets and to Moses and the great lights that have come down to us. These individuals are not going to be moved because there's 38 of them or there's 37 of them. These people are not moved because they have a separate identity, and these people seem to not have had a separate identity. They saw themselves as almost like a flank of birds, you know, one-
+
+[00:48:19] Art Bell:  
+Sure.
+
+[00:48:20] Elizabeth Clare Prophet:  
+One whole.
 
 [00:48:22] Art Bell:  
 All right. Well, the lack of a separate identity is typical of the way people will describe the effect of somebody in a cult. And of course, people have said that what you do amounts to a cult. I'm sure you argue with that. To me, it seems a cult, As opposed to a mainstream religion, only seems to be a difference in size. I can't quite figure it out. A cult is very difficult to define, but apparently in the classic sense, you have just suggested that these people were in a cult, that they had no separate identity, and that was stripped from them. You do not teach that, do you?
@@ -1265,10 +1277,10 @@ Thank you.
 Elizabeth. I believe you are well intentioned. However, I believe you are rewriting the gospel, the Christian gospel, using bits and pieces to suit your own beliefs. And I know this will sound very strong. I think you are being misled by deceiving spirits, which the Bible warns against time and time again.
 
 [01:46:24] Art Bell:  
-All right. Go ahead and answer that, Elizabeth. Well,
+All right. Go ahead and answer that, Elizabeth.
 
 [01:46:28] Elizabeth Clare Prophet:  
-I would say I would say to her that I understand her concerns, but the scriptures also say, "Judge not, lest ye be judged." And in a sense, you, the caller, are judging me when you don't know what is in my heart or in the innermost recesses of my being.
+Well, I would say I would say to her that I understand her concerns, but the scriptures also say, "Judge not, lest ye be judged." And in a sense, you, the caller, are judging me when you don't know what is in my heart or in the innermost recesses of my being.
 
 [01:46:50] Art Bell:  
 Well,
@@ -1661,10 +1673,16 @@ Right.
 But I think reincarnation is certainly a possibility. What about you?
 
 [02:03:25] Caller 16:  
-Well, I mean, I'm convinced there's reincarnation. I've had some interesting experiences, like with memories and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
+Well, I mean, I'm convinced there's reincarnation. I've had some interesting experiences, like with memories and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant.
+
+[02:04:02] Art Bell:  
+All right, that-
+
+[02:04:03] Caller 16:  
+That weekend, I made sure to go to one.
 
 [02:04:05] Art Bell:  
-That sounds exactly to me like thank you. What Elizabeth Clare Prophet said started her on this whole path in a sandbox when she was very young. I think what did she say? Six, and suddenly she was in Egypt. Suddenly in Egypt, you know, I don't. I wouldn't necessarily tell you that I can agree or embrace everything that she embraces, but on the other hand, what I did want to do was do what the rest of the media does not do, and that's what we do here. And that is, I'll try and really find out what a person is about, what they really do believe. And there are several things that came through with crystal clarity, and that is that she believes in life, are not dead, and that she is not leading a group of people to a self-propelled Armageddon, as would seem to be the case with the Heaven's Gate group. We'll be right back.
+That sounds exactly to me like thank you. What Elizabeth Clare Prophet said started her on this whole path in a sandbox when she was very young. I think what did she say? Six, and suddenly she was in Egypt. Suddenly in Egypt, you know, I don't. I wouldn't necessarily tell you that I can agree or embrace everything that she embraces, but on the other hand, what I did want to do was do what the rest of the media does not do, and that's what we do here. And that is, I'll try and really find out what a person is about, what they really do believe. And there are several things that came through with crystal clarity, and that is that she believes in life, not death, and that she is not leading a group of people to a self-propelled Armageddon, as would seem to be the case with the Heaven's Gate group. We'll be right back.
 
 [02:06:44] Art Bell:  
 Well, wait till you hear this. This is from Steve in Portland, who always writes "Till the Comet Do Us Part." Does Hillary Clinton listen to Coast to Coast? This is an Associated Press article. Hillary Rodham Clinton today denied administration officials tried to hush up a key figure in the Whitewater investigation by finding him work, calling that suggestion part of a never-ending fictional conspiracy. She said (get this, folks) the fuss over the Whitewater probe reminded her of, quote, "some people's obsession with UFOs and Hale-Bopp comet some days." End quote. Hours later, President Clinton threw back his head and laughed when he heard about his wife's remark, and said, "Did she say that? That's pretty good," he told reporters. Asked if he agreed with Mrs. Clinton's assessment, the president added, "If I didn't, I wouldn't disagree with her in public." I bet you wouldn't. And that reminds me of a an earlier an earlier news story about. It was entitled. It was the Associated Press. It's buried under here. Yeah, here it is. Mrs. Clinton denies hush money. Actually, it does cover the UFO thing in here. Let me read it to you as it came across Reuters. Hillary Rodham Clinton says the Whitewater affair is a never-ending fictional conspiracy pursued by zealous zealous critics, who are a reminder of the UFO cult followers who committed mass suicide. The first lady's colorful remarks were part of a denial of any White House attempt to get hush money to former associate general Webster Hubbell to keep him from telling all he knows. Now, I liked the headline. Mrs. Clinton denies hush money. Would you what what else would you expect? I mean, how else would you read that headline? Mrs. Clinton admits hush money, or yes, we paid him big bucks, or you know, I just of course she denies hush money, and I'm not saying that any hush money was paid. I'm just laughing at the headline, and by the way, I've got some pretty good quotes for you as the show goes on. First-time caller line, you're on the air. Hello.
@@ -2072,7 +2090,19 @@ Sure, broken arrow kind of deal.
 Oh yeah, they're just dropping these insidious little hints and they're slowly brainwashing the general public. Now, when they find the plane, if it winds up being a crash or down airplane for whatever reason, they're going to still be saying he was trying to fly it to Outer Mongolia somewhere and trying to make him out to be some sort of a crook. And well, what if something did go wrong? You know what the heck? This is the way our media is going anymore.
 
 [02:40:43] Art Bell:  
-Well, that's because it's that, sir. That's sir, sir, sir, sir, sir. That's because it's a sexy story to tell.
+Well,
+
+[02:40:43] Caller 24 (Charlie):  
+We do have-
+
+[02:40:44] Art Bell:  
+That's because it's-
+
+[02:40:45] Caller 24 (Charlie):  
+We do have governmental censorship of our news.
+
+[02:40:46] Art Bell:  
+That, sir, that, sir, sir, sir, sir, sir. That's because it's a sexy story to tell.
 
 [02:40:53] Caller 24 (Charlie):  
 And they're...

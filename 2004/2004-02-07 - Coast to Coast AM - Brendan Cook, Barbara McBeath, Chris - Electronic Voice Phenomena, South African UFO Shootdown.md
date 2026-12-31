@@ -986,7 +986,13 @@ Yes, it would have been. But he felt like it was very possible to be able to com
 All right, the two of you. Now we're about to hear recordings from the other side tonight. Do either one of you have any doubt whatsoever that what you're hearing is from the other side?
 
 [00:55:19] Brendan Cook:  
-No, I don't at all.
+No.
+
+[00:55:19] Barbara McBeath:  
+No.
+
+[00:55:20] Brendan Cook:  
+I don't at all.
 
 [00:55:22] Art Bell:  
 How many years have you?
@@ -1040,7 +1046,13 @@ We just don't take membership. We go out.
 Why not?
 
 [00:56:45] Barbara McBeath:  
-It causes too much problems. That's not true. And you can't do an investigation with a lot of people. I mean, it can't even be serious. There's just too much talking. You can't make people be quiet.
+It causes too much problems.
+
+[00:56:49] Art Bell:  
+Yes, I'm sure.
+
+[00:56:49] Barbara McBeath:  
+And you can't do an investigation with a lot of people. I mean, it can't even be serious. There's just too much talking. You can't make people be quiet.
 
 [00:57:00] Art Bell:  
 Right. Understood. All right. All right. Even though you claim that these voices can be gathered from any place, really, you do tend to go to the graveyards and the prisons and the very dark places, the haunted mansions. Why?
@@ -1949,13 +1961,28 @@ We've had some of them email us and tell us that.
 Now I know that for a while you were experimenting with a recorder that would give you immediate results. In other words, a gentleman put together a device for you that I had been suggesting that would record and play in a delayed fashion, you know, a few seconds, and you'd be able to actually on-site hear what was said. Where's that gone? Are you not using that anymore, or do you still use it?
 
 [01:41:31] Brendan Cook:  
-We still are using it. Okay. The only problem has been is we have to modify the tapes that we use for it. So obviously, for one, it's not digital, so it's not as clear as some of the recordings we can do now.
+We still are using it.
+
+[01:41:32] Art Bell:  
+Okay.
+
+[01:41:33] Brendan Cook:  
+The only problem has been is we have to modify the tapes that we use for it. So obviously, for one, it's not digital, so it's not as clear as some of the recordings we can do now.
 
 [01:41:45] Art Bell:  
 Yes.
 
 [01:41:46] Brendan Cook:  
-And also, because of having to modify the tapes, we're running into problems where there's tape lag and you know voices being slowed down or speeded up, and I mean, it just it's so hard to distinguish between any legitimate EVP. None about like four or five of them. Actually, we're on our fifth prototype of it right now.
+And also, because of having to modify the tapes, we're running into problems where there's tape lag and you know voices being slowed down or speeded up, and I mean, it just it's so hard to distinguish between any legitimate EVP.
+
+[01:42:04] Art Bell:  
+Gotcha.
+
+[01:42:05] Barbara McBeath:  
+Done about like four or five of them.
+
+[01:42:06] Brendan Cook:  
+Yeah, I think we're on our- Actually, we're on our fifth prototype of it right now.
 
 [01:42:10] Art Bell:  
 Okay, might I suggest, Brendan, that you move into the digital world with this idea with this concept. Digital delays now are fairly common. We're using one as you and I talk right now. That delays what we're saying by six seconds in case Janet runs in the room or something, you know. And so that could be done with what you're doing as well.

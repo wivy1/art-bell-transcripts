@@ -1034,7 +1034,13 @@ Oh my! I should have known that before. All right, what is your website, please,
 It is `www.mysticalblend.com`.
 
 [01:46:31] Art Bell:  
-Ah, that's `www.mysticalblend` one word. One word. Dot com.
+Ah, that's `www.mysticalblend` one word.
+
+[01:46:38] Evelyn Paglini:  
+One word.
+
+[01:46:39] Art Bell:  
+Dot com.
 
 [01:46:39] Evelyn Paglini:  
 Yes.

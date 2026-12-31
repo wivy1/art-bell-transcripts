@@ -371,10 +371,10 @@ Now, did you write that or did he write that? Did he give you a draft?
 He gave me a draft of it, and I had to just fill in a few things. I it was no great, fantastic thing. It was a very, very simple press release, very short and to the point. Here we are, and that was it. I brought it to the local newspapers, the radio station, and came home and had lunch. Went back to the base, and the phones were ringing off the hook. I shouldn't say phones. The phone was ringing off the hook. I answered the telephone continually until oh, I would guess it was around four o'clock. It started tapering off by four thirty. I thought I could get out of there, and I came home and had dinner.
 
 [00:34:07] John Kirby:  
-So it sounded like a fairly mundane day for Walter. But well,
+So it sounded like a fairly mundane day for Walter, but certainly-
 
 [00:34:11] Art Bell:  
-Now there's a part that I don't get. In other words, Walter is just sort of going ho hum. You know, it's just another day. Here I had this press release about the Air Force captures a flying disc, and I just took it down there and came home and I had lunch, like it was no big deal. I mean, he must have known what he was delivering.
+Well, now there's a part that I don't get. In other words, Walter is just sort of going ho hum. You know, it's just another day. Here I had this press release about the Air Force captures a flying disc, and I just took it down there and came home and I had lunch, like it was no big deal. I mean, he must have known what he was delivering.
 
 [00:34:30] John Kirby:  
 Well, you know, it's odd. I'm wondering whether people got so so used to the fact that there were flying discs flying around. That's why I read some of the history, all the articles in the newspapers. People were seeing this stuff, and people had been trying to capture one. I figured, well, I captured one, and that's it. But the big question I've got, Art, and the thing that's always bothered me about the Roswell case is, if a flying saucer were downed at an air force base, would you go public and say we've captured one, or would you try and keep it under wraps? I still don't understand why Blanchard came out with that release.
@@ -626,7 +626,13 @@ Well, when I talked with Frank, unfortunately I don't have this on mic, but he'l
 Uh huh.
 
 [00:58:32] John Kirby:  
-And that's exactly what Corso reported as technology that was dispersed from the Roswell crash into industry. So I thought that was pretty interesting. Well, let's ask Frank what the craft was like as best he can remember. Right. Can you describe the craft in as much detail as you remember, Frank?
+And that's exactly what Corso reported as technology that was dispersed from the Roswell crash into industry. So I thought that was pretty interesting. Well, let's ask Frank what the craft was like as best he can remember.
+
+[00:58:43] Art Bell:  
+Right.
+
+[00:58:47] John Kirby (recording):  
+Can you describe the craft in as much detail as you remember, Frank?
 
 [00:58:51] Frank Kaufmann (recording):  
 Well, as much as I can remember, the craft was about oh maybe twenty twenty four feet twenty twenty four feet in length, by twelve fourteen feet in width, and approximately six feet in height. Ah. It wasn't round with a dome type. It was almost like a V shape, or well, similar to a stealth bomber. And that that order of design. There was a glow still around the craft itself, but it diminished quite rapidly by the time we got there. And one the chemical boys, I imagine they were examining it, I guess, for about 45 minutes, if I can remember it, before we were allowed to get close to it.
@@ -1406,7 +1412,7 @@ Why is it that he never addressed the moon hoax, or has he?
 Well, it's it is a fair question.
 
 [01:45:07] Caller 4:  
-Has he commented on why the footprints and all the tracks and everything are all clearly seen? I mean, they're
+Has he commented on why the footprints and all the tracks and everything are all clearly, clearly seen? I mean, they're-
 
 [01:45:17] Art Bell:  
 Many times, sir.
@@ -1415,7 +1421,13 @@ Many times, sir.
 You have asked him that.
 
 [01:45:20] Art Bell:  
-Oh, many times. Which is answer for that: that the sand is very fine, and is displaced by the pressure, and so the tracks remain in the granule. It's very fine granule material.
+Oh, many times.
+
+[01:45:21] Caller 4:  
+What's his answer for that?
+
+[01:45:23] Art Bell:  
+That the sand is very fine, and is displaced by the pressure, and so the tracks remain in the granule. It's very fine granule material.
 
 [01:45:37] Caller 4:  
 Does that sound reasonable to you?
@@ -1505,7 +1517,7 @@ I agree. Thank you, Fritz.
 Take care.
 
 [01:49:13] Art Bell:  
-Take care. And I may not be successful. So, what I would advise my audience is, it was an historic broadcast on Sunday, this last Sunday, truly historic, and you should get a copy of it, and you can do so. And I mean, really historic. This is a program everybody should have a copy of. You can get it by calling 1-800-917-4278, and you want to request the Dreamland interview with Colonel Philip Corso, this past Sunday. The number again is 1-800-917-4278. And by the way, for those of you who would like a copy of The Quickening, I've got that isn't what I want to use for offering music. What happened there? I've got. There are a few copies available. If you would like to jump and get one, you will not get an autographed edition. But soon, your ability to get the book at all is going to be gone for a while because it's going to go into general release in late August or early September. I'm Art Bell. We're going to pause here at the bottom of the hour, and we'll be right back.
+Take care. And I may not be successful. So, what I would advise my audience is, it was an historic broadcast on Sunday, this last Sunday, truly historic, and you should get a copy of it, and you can do so. And I mean, really historic. This is a program everybody should have a copy of. You can get it by calling 1-800-917-4278, and you want to request the Dreamland interview with Colonel Philip Corso, this past Sunday. The number again is 1-800-917-4278. And by the way, for those of you who would like a copy of The Quickening, I've got- That isn't what I want to use for bumper music. What happened there? I've got- There are a few copies available. If you would like to jump and get one, you will not get an autographed edition. But soon, your ability to get the book at all is going to be gone for a while because it's going to go into general release in late August or early September. I'm Art Bell. We're going to pause here at the bottom of the hour, and we'll be right back.
 
 [01:52:05] Art Bell:  
 When was the last time a cop pulled you over? I'm still trying to get out of the habit. Inevitably, after I get a ticket, I always thank the cop, and I'm always kicking myself for it afterward. You know, why did I thank him? I mean, you have a little conversation. He hands you a ticket, which is going to cost you money, and like a fool, you say thank you. And he says thank you. Have a nice day. You know, and it's all. Here's a little list of a few things never to say when you get pulled over. No, you assume the position, piggy. I'm surprised you stopped me. Dunkin' Donuts has a three for one special. No, I don't know how fast I was going. The little needle stops at 110. I know I was weaving, but I was trying to hit all the little green men. Or the number one thing never to say: back off, Barney. I've got a piece. Believe me, never, never say that.
@@ -1553,7 +1565,13 @@ I believe so. Yes, the story was accurate. The twin apparently survived inside h
 Ah.
 
 [01:57:20] Art Bell:  
-There was an operation. I mean, there's no way that a man is going to give birth. Right. Let's think about that. But it is possible, apparently, for a fetus, his twin in this case, to have survived internally.
+There was an operation. I mean, there's no way that a man is going to give birth.
+
+[01:57:24] Caller 6 (Gary):  
+Right.
+
+[01:57:24] Art Bell:  
+Come on, let's think about that. But it is possible, apparently, for a fetus, his twin in this case, to have survived internally.
 
 [01:57:31] Caller 6 (Gary):  
 Yes, same thing happened to my mother. It's very rare, but it does happen. She was, I believe, 37 years old when she had stomach problems. They couldn't figure out what it was. They went in and found what appeared to be
@@ -1667,16 +1685,28 @@ No, more like about 10, 12 somewhere in there.
 Yes. So I mean, it'd be such a wider audience. And he has done, you know, Larry King, and he will, I guess, do other shows. But I think it'd be cool.
 
 [02:01:02] Art Bell:  
-All right. I'll consider it.
+All right.
+
+[02:01:02] Caller 7 (Charles):  
+Yeah.
+
+[02:01:03] Art Bell:  
+I'll consider it.
 
 [02:01:04] Caller 7 (Charles):  
-Okay. All right. Oh, I want one more thing.
+Okay.
+
+[02:01:05] Art Bell:  
+All right?
+
+[02:01:05] Caller 7 (Charles):  
+Oh, I want one more thing.
 
 [02:01:07] Art Bell:  
 Sure.
 
 [02:01:08] Caller 7 (Charles):  
-Do you know is FM radio ever broadcast in mono, as opposed to stereo?
+Do you know is FM radio ever broadcast in monaural, as opposed to stereo?
 
 [02:01:14] Art Bell:  
 Yes, it is.
@@ -2069,10 +2099,34 @@ Mm-hmm.
 So?
 
 [02:23:47] Caller 12 (Sam):  
-Well, we colonize. We well, first man on Mars. It happens about 2008. Okay. We begin colonizing about 2015 because it becomes more cheaper for us to people start having airlines in the atmosphere above in the in outer space and they travel around the world much faster. Just basically, space travel drops in price as a whole. That figures. And then we start colonizing about 2015, as I said, and then they a new form of government starts taking over in 2030. Okay. And it's more of a global government.
+Well, we colonize. We well, first man on Mars. It happens about 2008.
+
+[02:23:53] Art Bell:  
+Okay.
+
+[02:23:55] Caller 12 (Sam):  
+We begin colonizing about 2015 because it becomes more cheaper for us to people start having airlines in the atmosphere above in the in outer space and they travel around the world much faster. Just basically, space travel drops in price as a whole.
+
+[02:24:13] Art Bell:  
+That figures.
+
+[02:24:14] Caller 12 (Sam):  
+And then we start colonizing about 2015, as I said, and then they a new form of government starts taking over in 2030.
+
+[02:24:26] Art Bell:  
+Okay.
+
+[02:24:27] Caller 12 (Sam):  
+And it's more of a global government.
 
 [02:24:32] Art Bell:  
-Well, that figures. And how did you get an opportunity to go to Mars? I mean, you claim that you're a homosexual, and you were in a an elite group that would not have favored you. Were you was was your going to Mars a different kind of being banished, or how did you get to go to Mars?
+Well, that figures.
+
+[02:24:33] Caller 12 (Sam):  
+And-
+
+[02:24:34] Art Bell:  
+How did you get an opportunity to go to Mars? I mean, you claim that you're a homosexual, and you were in a an elite group that would not have favored you. Were you was was your going to Mars a different kind of being banished, or how did you get to go to Mars?
 
 [02:24:52] Caller 12 (Sam):  
 Well, it has nothing to do with my homosexuality. It was actually before the revolution.
@@ -3481,19 +3535,43 @@ Yes.
 Because they'd talk about stuff.
 
 [03:18:00] Art Bell:  
-Yes. Yes. So that gives some credence to what you're saying. Okay. Well, pretty neat idea. It's it gets my mind going all the time. You know what my son said to me earlier today?
+Yes. Yes. So that gives some credence to what you're saying.
+
+[03:18:04] Caller 31:  
+Hmm. Okay, well-
+
+[03:18:06] Art Bell:  
+Pretty neat idea.
+
+[03:18:07] Caller 31:  
+It's- it gets my mind going all the time.
+
+[03:18:10] Art Bell:  
+You know what my son said to me earlier today?
 
 [03:18:13] Caller 31:  
 What's that?
 
 [03:18:13] Art Bell:  
-He's he was thinking about the Big Bang and he said, "Dad, I think that time and space began at exactly the same time." Okay.
+He's he was thinking about the Big Bang and he said, "Dad, I think that time and space began at exactly the same time."
 
-[03:18:24] Caller 31:  
-But did it end at the same time before?
+[03:18:22] Caller 31:  
+Okay. But did it end at the same time before?
 
 [03:18:28] Art Bell:  
-Well, I asked him what was occurring one second before that time, and he went into deep thought and he hasn't said a word to me since. He overloaded his poor little neurons. Yeah. Thanks for the call. That's right. I expect him to come back later today with some sort of answer to that. But you know, he was thinking, and he was thinking about the Big Bang. I've got a program thanks to Richard C. Hoagland called Redshift. Boy, is it good, and it shows the Big Bang, and he was watching that on the computer, and that set him to thinking about time and the nature of time and space. And he said, I think they both began at the same time. Which was a good comment to make, but I did. I asked him, Well, then, what occurred one second before that? And he didn't. He had not much else to say. We'll see what he comes up with. First-time caller line, you're on the air. Hi.
+Well, I asked him what was occurring one second before that time.
+
+[03:18:32] Caller 31:  
+Uh-huh.
+
+[03:18:33] Art Bell:  
+And he went into deep thought and he hasn't said a word to me since.
+
+[03:18:36] Caller 31:  
+He overloaded his poor little neurons.
+
+[03:18:39] Art Bell:  
+Yeah. Thanks for the call. That's right. I expect him to come back later today with some sort of answer to that. But you know, he was thinking, and he was thinking about the Big Bang. I've got a program thanks to Richard C. Hoagland called Redshift. Boy, is it good, and it shows the Big Bang, and he was watching that on the computer, and that set him to thinking about time and the nature of time and space. And he said, I think they both began at the same time. Which was a good comment to make, but I did. I asked him, Well, then, what occurred one second before that? And he didn't. He had not much else to say. We'll see what he comes up with. First-time caller line, you're on the air. Hi.
 
 [03:19:26] Caller 32:  
 Hi, Art. I'm not calling you from the future. I'm not a traveler. I'm actually calling you from a place called the present.
@@ -3607,7 +3685,13 @@ Mm-hmm.
 You see, your life would be more of a circle instead of a chop-chop line.
 
 [03:21:51] Art Bell:  
-That's a good point. I appreciate the call, sir. Thank you. We're woefully out of time. West of the Rockies, you're on the air. Hello. Going once, going twice. Yes, hello.
+That's a good point. I appreciate the call, sir. Thank you. We're woefully out of time. West of the Rockies, you're on the air. Hello. Going once, going twice.
+
+[03:22:00] Caller 34 (Diane):  
+Hello?
+
+[03:22:01] Art Bell:  
+Yes, hello.
 
 [03:22:01] Caller 34 (Diane):  
 Yes, hi, Art. This is Diane from California.

@@ -248,7 +248,7 @@ Yeah, yeah.
 What were you going to say?
 
 [00:39:03] Caller 4 (Dan):  
-I wrote down. I still got the letter. I wrote down my name, south side Oatman Mountain, UFOs. I wrote down the time.
+I wrote down. I've still got the letter. I wrote down my name, south side Oatman Mountain, UFOs. I wrote down the time.
 
 [00:39:12] Art Bell:  
 Wow!
@@ -263,9 +263,15 @@ I hear you. So you thought this was like your final note to the world?
 Yeah. And I had not turned on the truck or the lights or anything because I was so terrified. And then one of my friends asked me, and this is where you know I didn't know hardly anything about any UFO activity or anything at this time. I was pretty green because I like you know I wasn't listening to your show or really into that at that time. But I just had a sense of fear that was unlike anything I had ever experienced. I can't even explain how scared I was.
 
 [00:39:52] Art Bell:  
-You want to take a shot at telling me what you think was inside those craft? I mean, it was aliens?
+All right. You want to take a shot at telling me what you think was inside those craft? I mean -
 
 [00:40:01] Caller 4 (Dan):  
+I was -
+
+[00:40:01] Art Bell:  
+Aliens?
+
+[00:40:02] Caller 4 (Dan):  
 I've always tried to be really objective about it, and I honestly can't say one way or the other whether it was aliens or human something that we've developed that's hidden. But I do know, without a doubt, in my mind, that it was either the craft was driven by either anti-gravity or what you've talked about on some of your other shows with turning it into zero mass.
 
 [00:40:26] Art Bell:  
@@ -386,10 +392,10 @@ Yeah, and when you look more carefully at the data, and they didn't put it toget
 The probability that the unknowns were -
 
 [00:52:18] Stanton Friedman:  
-Misknowns.
+Missed knowns.
 
 [00:52:19] Art Bell:  
-Misknowns.
+Missed knowns.
 
 [00:52:20] Stanton Friedman:  
 The two groups don't match in any of the six characteristics which they looked at: apparent size, color, shape, speed. In other words, if there was no difference, you'd expect that pretty much, you know, the same percentages would be green, yellow, or fast, slow. You know, all the characteristics that they looked at, and they weren't. And so that really shook me up. And then by one of these synchronicity things, I guess, shortly after finding that, within a year or so, I was project engineer. I was working for Aerojet General Nucleonics on the West Coast, I was project engineering a contract out of the Foreign Technology Division of the United States Air Force, same place that Project Blue Book was, and was making either every month, every two month trips back to Wright-Patterson Air Force Base. And while I was there, my contract was oh, it had a great title: "Analysis and Evaluation of Fast and Intermediate Reactors for Space Vehicle Applications." The word that was left out of the title was Soviet. Trying to evaluate because I had worked on our programs, were they going to be able to put up nuclear power plants in space, which would be very nice because they give you lots of power. My conclusion, incidentally, in the highly classified report, which I still don't have a copy of, put out two volumes. One was unclassified. One was nobody saw it. I don't think my boss got a copy.
@@ -1492,7 +1498,7 @@ Yeah, I mean, you know, just a little article in the New York Times. It's crazy,
 With regard to dogfights, is there actual? I don't know any paper on the radio transmissions that occurred, or what I mean, how's it documented?
 
 [02:08:09] Stanton Friedman:  
-Well, I'll give you one example of a guy who managed to live to tell the tale. This guy is a lawyer now. He's 78. He was a Navy pilot. He was on duty, and the radar people at another base instructed him to, you know, there was a scramble, dashed to his airplane, took off, got up to 20,000 feet. They had vectored him in, told him what direction to go, you know, and so forth. He sees this UFO down below, bright light, and then he watches as it comes up to his 20,000 feet altitude, and then it's coming straight at him. He pulls, presses the trigger. I don't know whether you pull it or push it on his guns, and nothing happens. There was a bright light coming from this thing, and I said, "That's probably why you're alive, isn't it?" And somebody had forgotten the plane wasn't loaded with ammunition; had been sitting out on the
+Well, I'll give you one example of a guy who managed to live to tell the tale. This guy is a lawyer now. He's 78. He was a Navy pilot. He was on duty, and the radar people at another base instructed him to, you know, there was a scramble, dashed to his airplane, took off, got up to 20,000 feet. They had vectored him in, told him what direction to go, you know, and so forth. He sees this UFO down below, bright light, and then he watches as it comes up to his 20,000 feet altitude, and then it's coming straight at him. He pulls, presses the trigger. I don't know whether you pull it or push it on his guns, and nothing happens. There was a bright light coming from this thing, and I said, "That's probably why you're alive, isn't it?" And somebody had forgotten the plane wasn't loaded with ammunition; had been sitting out on the tarmac.
 
 [02:09:03] Art Bell:  
 Oh, no kidding.

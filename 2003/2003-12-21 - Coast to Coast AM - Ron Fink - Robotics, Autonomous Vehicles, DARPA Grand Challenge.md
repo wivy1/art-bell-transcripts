@@ -104,10 +104,10 @@ It last July.
 Yeah.
 
 [00:07:13] Caller 1 (Thomas):  
-This is a pilot very familiar with the area. He has flown over the same route for years. The guy
+This is a pilot very familiar with the area. He has flown over the same route for years. Okay.
 
 [00:07:20] Art Bell:  
-Takes people on Grand Canyon tours, folks. So he traverses the same ground all the time.
+The guy takes people on Grand Canyon tours, folks. So he traverses the same ground all the time.
 
 [00:07:27] Caller 1 (Thomas):  
 Yeah, he has never seen this object before. This was in July of this year.
@@ -131,16 +131,16 @@ He obviously got down on deck and took a very close photograph. Actually, in a w
 Doesn't it?
 
 [00:08:07] Art Bell:  
-Yeah, it really does.
+Yeah, it really does look like-
 
 [00:08:08] Caller 1 (Thomas):  
-There's no doubt. There's a door open there.
+I mean, there's no doubt. There's a door open there.
 
 [00:08:10] Art Bell:  
-It does seem to be a door. And if you look,
+It does seem to be a door. It really does.
 
 [00:08:13] Caller 1 (Thomas):  
-I don't know if you're looking at it, Art.
+And if you look, I don't know if you're looking at it, Art.
 
 [00:08:16] Art Bell:  
 I'm looking at it.
@@ -956,7 +956,7 @@ No, this- a lady had report- another teacher- A teacher had reported it. No one 
 Wow.
 
 [00:39:13] Caller 8:  
-It looked like it was octagon, and I could it was and I could see the silvery like you know like the regular jet aircraft type of color to it, and it was it just boom. I just I had it zeroed right in at five o'clock in the morning, and then it just it got so light out that it was getting hard to see it, but I could zeroed in for a while, and then it just- it took off.
+It looked like it was octagon, and I could it was and I could see the silvery like you know like the regular jet aircraft type of color to it, and it was it just boom. I just I had it zeroed right in at five o'clock in the morning, and then it just it got so light out that it was getting hard to see it, but I could zero it in for a while, and then it just- it took off.
 
 [00:39:32] Art Bell:  
 Yeah. Do you-
@@ -2769,7 +2769,13 @@ Now, because I'm also fielding an entry, I'm actually not one of the people that
 That's right. That wouldn't be fair, would it?
 
 [01:58:41] Ron Fink:  
-So I won't know until everybody else knows exactly what the route is. But there will be things that people know. For example, we may know beforehand that it goes from Las Vegas to Pahrump to somewhere else and back to Las Vegas.
+So I won't know until everybody else knows exactly what the route is.
+
+[01:58:45] Art Bell:  
+Hmm. Hmm.
+
+[01:58:47] Ron Fink:  
+But there will be things that people know. For example, we may know beforehand that it goes from Las Vegas to Pahrump to somewhere else and back to Las Vegas.
 
 [01:58:56] Art Bell:  
 Fascinating, fascinating. And how many do you think will be involved in the race itself? How many teams?
