@@ -2645,7 +2645,7 @@ Right.
 A lot of the time, you're only using half that, so you're charging the batteries, right? If you suddenly need the 100 horsepower, that comes out of the battery. Oh, well. As the electric motors, you run the battery down a little bit, but you've stored a lot of energy there, and then you keep adding to that.
 
 [02:22:00] Art Bell:  
-Yeah. So you have not really yet told us anything that we discuss the hybrid car, and quite obviously it seems like a pretty viable option. I
+Yeah. So you have not really yet told us anything that we- We discussed a hybrid car, and quite obviously it seems like a pretty viable option, I think.
 
 [02:22:08] Caller 18:  
 Yes. But the answer that your reporter gave you was that it has a big engine to get the acceleration, then runs on electricity. That's exactly backwards.
