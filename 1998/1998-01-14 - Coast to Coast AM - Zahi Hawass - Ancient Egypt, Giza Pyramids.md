@@ -989,13 +989,13 @@ No, no, no, no. You know the plateau is 100 feet above the level of the water, a
 Ah, doctor, when you stand, many people don't know this because when they see photographs of the pyramids, they only see the pyramids. But if you turn around in the other direction, you see nothing but Cairo. Every place, and usually hanging over Cairo, like many major cities, there is an awful lot of dirty, polluted air. This air, many times, must reach Giza. Is it doing damage?
 
 [01:15:32] Zahi Hawass:  
-It does, and this is why next year we are making and they are finishing the whole project of the conservation of the whole plateau. We'll stop cars going up the plateau. We are moving that camel and horse drivers to the desert? They will not wander any more around the pyramids, and that really is a part of saving the pyramids from the surrounding. And we hope really to finish it by next year.
+It does, and this is why next year we are making and they are finishing the whole project of the conservation of the whole plateau. We'll stop cars going up the plateau. We are moving the camel and horse drivers to the desert. They will not wander any more around the pyramids, and that really is a part of saving the pyramids from the surrounding. And we hope really to finish it by next year.
 
 [01:16:00] Art Bell:  
 Is anybody going to take control of those people who give camel rides? Because they get you up on a camel, and you're way high up in the air, and then they don't let you down until you pay them.
 
 [01:16:12] Zahi Hawass:  
-This exactly was going to happen in two months from now. We are moving all of them in a controlled area. That every tourist will ride a camel and horse. The police, the tourist police, will know the number, and it will be following one route, and therefore nothing like this is going to happen again.
+This exactly what's going to happen in two months from now. We are moving all of them in a controlled area. That every tourist will ride a camel and horse. The police, the tourist police, will know the number, and it will be following one route, and therefore nothing like this is going to happen again.
 
 [01:16:31] Art Bell:  
 I see. West of the Rockies, you're on the air with Doctor Zahi Hawass. Hello.
