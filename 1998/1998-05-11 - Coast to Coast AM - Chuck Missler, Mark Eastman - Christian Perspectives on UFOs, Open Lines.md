@@ -626,10 +626,10 @@ Hi there.
 Hi, and I had a couple of things for you. One was my guess for the space station name was ISIS.
 
 [00:33:33] Art Bell:  
-ISIS.
+ISIS?
 
-[00:33:34] Caller 7 (Eleanor):  
-Just using the first letters I-S-S-A. You know, International Space Station Association.
+[00:33:35] Caller 7 (Eleanor):  
+Uh-huh. Just using the first letters I-S-S-A. You know, International Space Station Association.
 
 [00:33:42] Art Bell:  
 That's not. That's not bad.
@@ -1705,7 +1705,7 @@ Supernatural beings. I mean, the beings are usually described as a result in the
 Magic to us, gentlemen.
 
 [02:03:41] Chuck Missler:  
-Yeah, indeed, indeed. But I think one of the things as we get into this, as having talked to a lot of people about this, let's not confuse the beings that came down, whatever they were, and the hybrids that derive from them. What the distinct?
+Yeah, indeed, indeed. But I think one of the things as we get into this, as having talked to a lot of people about this, let's not confuse the beings that came down, whatever they were, and the hybrids that derive from them. You with me? Distinct-
 
 [02:03:54] Art Bell:  
 I'm with you.
@@ -1945,10 +1945,10 @@ I think it does. I think again that's something we see clinically, and secondly,
 Art, one of the reasons, one of the main reasons we wrote this book is because we saw Chuck and I saw that the nature of the UFO phenomenon and the nature of the so-called aliens, the fact that they're interdimensional beings here performing what are in effect miraculous, somewhat supernatural events, with an agenda to deceive, which Jacques Vallée pointed out in his book *Messengers of Deception* and other books, that this was all anticipated in the Bible. That before the second coming of Christ, Jesus Himself said, as Chuck was alluding to in the last hour, that there would be the coming of supernatural beings with supernatural power who would deceive the entire world into a coming great deception, and it would be orchestrated by beings that, from our perspective, according to the Bible, would look like gods. They would be in effect; they would have all power. In the Greek, is the pos dunamos. They would look like omnipotent beings whose agenda is to deceive the entire world, and they would indeed look like gods. And what we see in the UFO phenomenon, in the alien phenomenon, is interdimensional beings manifesting from beyond our space-time domain, in agreement with Vallée and Hynek and others, who, when they come on the scene, they consistently lie. In fact, John Keel in his book Operation Trojan Horse and others talks about the fact of all the false prophecies that have been given through channeling and face-to-face contact with these entities. They regularly blow it, and so they seem to be deceivers. Jacques Vallée has come to that conclusion. Hynek, John Keel, and others, even Whitley Strieber in his early books, Transformation, admitted that they were deceivers. And that they even had the nature of what looked like demons, and so demonic entities. Now, so we're seeing what we believe in the UFO phenomenon was anticipated. Aspects of it was anticipated in the Bible.
 
 [02:22:53] Chuck Missler:  
-I think that's one of the key things about our book that we want to keep in focus is that if we're correct, and there's ways to test that, but if we're correct, then the then then people are at some level of risk of being deceived and being pawns in something far larger than they have any awareness of. And what the book attempts to do is explain why we have that view, explains how to test our view, and some remedies or preventatives in terms of what I would call spiritual hygiene to be on the guard for these things. It's interesting that Jacques Vallée, in his books, argues that someone who believes they've had an abduction experience should not allow themselves to be hypnotized. And these kinds of thoughts are startling to many because it's such a commonly used clinical technique. Well,
+I think that's one of the key things about our book that we want to keep in focus is that if we're correct, and there's ways to test that, but if we're correct, then the then then people are at some level of risk of being deceived and being pawns in something far larger than they have any awareness of. And what the book attempts to do is explain why we have that view, explains how to test our view, and some remedies or preventatives in terms of what I would call spiritual hygiene to be on the guard for these things. It's interesting that Jacques Vallée, in his books, argues that someone who believes they've had an abduction experience should not allow themselves to be hypnotized. And these kinds of thoughts are startling to many because it's such a commonly used clinical technique. And yet-
 
-[02:23:45] Art Bell:  
-again, gentlemen, I think that you have made a wonderful case for both possibilities. That's my take so far. Now, I want to open the phone lines and just let people ask you questions. We're at the bottom of the hour, so when we come back, if you're ready, we'll subject you to the great numbers of people from coast to coast and beyond. How's that?
+[02:23:46] Art Bell:  
+Well, again, gentlemen, I think that you have made a wonderful case for both possibilities. That's my take so far. Now, I want to open the phone lines and just let people ask you questions. We're at the bottom of the hour, so when we come back, if you're ready, we'll subject you to the great numbers of people from coast to coast and beyond. How's that?
 
 [02:24:05] Chuck Missler:  
 Wonderful.
@@ -2361,10 +2361,10 @@ Yeah. Paul the Apostle dealt with that in the book of Romans, where he said that
 [02:45:32] Art Bell:  
 All right. My guess is lots of people have lots of questions. Top of the hour. Can you both hold on?
 
-[02:45:39] Unidentified guest:  
-I… sir.
+[02:45:39] Chuck Missler:  
+I sure can, sure.
 
-[02:45:39] Unidentified guest:  
+[02:45:39] Mark Eastman:  
 Yes, we can.
 
 [02:45:40] Art Bell:  
@@ -2470,13 +2470,25 @@ Well, did you know that our science now has the ability to take a human fetus an
 And that I didn't know that.
 
 [02:59:27] Mark Eastman:  
-Yeah, Art. These types of genetic experiments have been going on for some time. I'm not sure that anybody's produced any offspring by that method, but there have been xenografts, where they'll take you know that type of genetic, you know those type of genetic experimentations.
+Yeah, Art. These types of genetic experiments have been going on for some time. I'm not sure that anybody's produced any offspring by that method, but there have been xenografts, where they'll take-
+
+[02:59:41] Art Bell:  
+Yes.
+
+[02:59:41] Mark Eastman:  
+You know, that type of genetic, you know those type of genetic experimentations.
 
 [02:59:45] Art Bell:  
-But if our conclusions about the genetic tampering and experimentation are correct, then that would be even with the science we know today, a logical progression for these dimensional beings.
+But if our conclusions about the genetic tampering and experimentation are correct, then that would be even with the science we know today, a logical progression for these dimensional beings. Would it-
 
 [03:00:02] Mark Eastman:  
-One of the disturbing things about Genesis 6 is that when you look at the activities of Genesis 6, the intermingling, the messing up of the human genome, there's all of these stories in mythology about hybrid entities in the animal kingdom as well. And Chuck and I have pondered, you know, wondering, gee, could have could the activities that occurred back in those days really have been real, rather than mythological, and could those same activities be happening today?
+One of the-
+
+[03:00:03] Chuck Missler:  
+Well-
+
+[03:00:03] Mark Eastman:  
+Disturbing things about Genesis 6 is that when you look at the activities of Genesis 6, the intermingling, the messing up of the human genome, there's all of these stories in mythology about hybrid entities in the animal kingdom as well. And Chuck and I have pondered, you know, wondering, gee, could have could the activities that occurred back in those days really have been real, rather than mythological, and could those same activities be happening today?
 
 [03:00:29] Art Bell:  
 Exactly. All right. Wildcard line, you're on the air with Chuck Missler and Dr. Mark Eastman. Hi.
@@ -2632,13 +2644,25 @@ All right, back to my guests now, Chuck Missler and Dr. Mark Eastman, gentlemen.
 Sure.
 
 [03:11:53] Art Bell:  
-They were. It is generally believed made extinct by what's called the K-T event, a large object that impacted our planet. That's a conjecture.
+They were. It is generally believed made extinct by what's called the K-T event, a large object that impacted our planet.
+
+[03:12:07] Chuck Missler:  
+That's a conjecture.
+
+[03:12:07] Art Bell:  
+A large rock.
+
+[03:12:08] Chuck Missler:  
+Yeah. Mm-hmm.
+
+[03:12:09] Art Bell:  
+Conjecture?
 
 [03:12:09] Chuck Missler:  
-Yeah. Conjecture. I say it's a conjecture. Yeah.
+I say it's a conjecture, yeah.
 
-[03:12:14] Art Bell:  
-Is it conjecture you disagree with?
+[03:12:11] Art Bell:  
+Mm-hmm. Is it conjecture you disagree with?
 
 [03:12:16] Chuck Missler:  
 Well, we know that the dinosaurs coexisted with man. They found evidence of that.
@@ -2902,19 +2926,46 @@ The problem is the Bible is so arbitrary. You can claim about anything it says t
 Have you read it?
 
 [03:27:58] Caller 20 (Dave):  
-Yes, I've read it from cover to cover. Cover to cover, quite.
+Yes, I've read it.
+
+[03:28:00] Mark Eastman:  
+From cover to cover?
+
+[03:28:00] Caller 20 (Dave):  
+Cover to cover. Twice.
 
 [03:28:01] Mark Eastman:  
-Do you realize that there are dozens of scientific discoveries that we've discovered in modern times that were anticipated by the Bible writers?
+Do you realize that there are dozens of scientific discoveries that we've discovered in modern times-
+
+[03:28:06] Caller 20 (Dave):  
+Sure, there's also-
+
+[03:28:06] Mark Eastman:  
+That were anticipated by the Bible writers?
 
 [03:28:08] Caller 20 (Dave):  
-Let me finish. There are in the Bible. Dozens of contradictions.
+Dozens of Bible-
 
-[03:28:11] Mark Eastman:  
-Not a one. Well, show us one.
+[03:28:09] Mark Eastman:  
+Let me finish.
 
-[03:28:13] Caller 20 (Dave):  
-What about man shall not eat all of the insects or any other four-legged creatures? I don't know that insects are six-legged creatures. Is that from translation? If that's from translation, how come it's in every version of the Bible?
+[03:28:10] Caller 20 (Dave):  
+Dozens of mistakes in the Bible, dozens of contradictions.
+
+[03:28:10] Mark Eastman:  
+There were-
+
+[03:28:12] Chuck Missler:  
+Not a one.
+
+[03:28:12] Mark Eastman:  
+Well, show us one.
+
+[03:28:13] Chuck Missler:  
+Not a one.
+
+[03:28:14] Caller 20 (Dave):  
+What about man shall not eat all of the insects or any other four-legged creatures? I happen to know that insects are six-legged creatures. Is that from translation? If that's from translation, how come it's in every version of the Bible?
 
 [03:28:26] Chuck Missler:  
 Well, professor, I'm not sure what verse you're referring to.

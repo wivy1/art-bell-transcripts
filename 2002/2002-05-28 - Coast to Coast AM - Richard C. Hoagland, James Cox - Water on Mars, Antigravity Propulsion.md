@@ -2267,7 +2267,13 @@ And what I wanted to do for the readers tonight because I am
 I have listeners, listeners.
 
 [01:44:30] James Cox:  
-Excuse me, the readers to my website. Yeah, there you go. Is what I'm proposing to do is to put together a package that would have a video, a 45-minute video that summarizes all my test data.
+Excuse me. It's the readers to my website.
+
+[01:44:33] Art Bell:  
+Yeah, okay, there you go.
+
+[01:44:33] James Cox:  
+They have to read. Yeah. Oh, phew. Is what I'm proposing to do is to put together a package that would have a video, a 45-minute video that summarizes all my test data.
 
 [01:44:47] Art Bell:  
 That would be great.

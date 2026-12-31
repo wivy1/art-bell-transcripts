@@ -1680,7 +1680,7 @@ We first we heard it was poor, misguided farmers burning their lands.
 Yes.
 
 [02:27:36] Caller 7 (Eric):  
-Then I also heard supposedly drug dealers supposedly starting them to divert, you know, Mexican officials. Now, this I kind of wonder frankly if there isn't some burning of the rainforest down there because that is exactly what was happening in Indonesia, and Indonesia was putting out garbage about, oh, it's just El Nino, it's just El Nino, it's just El Nino. So I just wonder.
+Then I also heard supposedly drug dealers supposedly starting them to divert, you know, Mexican officials. Now, this I kind of wonder frankly if there isn't some burning of the rainforest down there because that is exactly what was happening in Indonesia, and Indonesia was putting out garbage about, oh, it's just El Nino, it's just El Nino, it's just El Nino. So I just wonder. I just wonder.
 
 [02:28:04] Art Bell:  
 Well one thing that I'm beginning to get the sense of, and that is, whatever the answer is, we're sure as hell not getting the truth.
@@ -2010,7 +2010,7 @@ Oh, I haven't had a chance to, but I was so tickled when you decided to do that.
 We've got about thirty of them now. We've got some very talented people out there. Benson, better watch out.
 
 [02:42:16] Caller 11:  
-Oh well, I hope they. I hope everybody. I hope all of that just kind of goes to show that Steve Benson isn't all as great as he thinks he is, and you know that he's not the only one capable of being Benson or of doing what he does.
+Oh well, I hope they. I hope everybody. I hope all of that just kind of goes to show that Steve Benson isn't all as great as he thinks he is, and you know that he's not the only one capable of being Bens- or of doing what he does.
 
 [02:42:32] Art Bell:  
 Of Bensonizing people.

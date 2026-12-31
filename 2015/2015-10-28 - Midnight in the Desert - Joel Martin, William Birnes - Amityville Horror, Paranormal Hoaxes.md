@@ -767,7 +767,13 @@ And you've also interviewed, and you also interviewed Malachi Martin, who was on
 What?
 
 [00:56:30] William Birnes:  
-Yep. He told a story. He told a story that this person who shall go nameless on UFO hunters. We were shadowed, not shadowed, but our paths were intersected a lot by people who were working for the government, and they identified themselves. This was not some strange men in black thing. These were people who said, "Look, I'm with the NSA. I'm with the CIA. I just want to talk to you." This particular case happened out on Long Island, and so we were talking about Malachi Martin, and this person who wanted to do his own life story but really couldn't because he had to get it through the board of review, told the story of how his con- very briefly, his contact in NGO, a government- a non-government organization investigating UFOs, his- the person who came to retrieve a piece of UFO data technology actually was Malachi Martin.
+Yep. He told a story.
+
+[00:56:32] Art Bell:  
+What?
+
+[00:56:34] William Birnes:  
+He told a story that this person who shall go nameless on UFO hunters. We were shadowed, not shadowed, but our paths were intersected a lot by people who were working for the government, and they identified themselves. This was not some strange men in black thing. These were people who said, "Look, I'm with the NSA. I'm with the CIA. I just want to talk to you." This particular case happened out on Long Island, and so we were talking about Malachi Martin, and this person who wanted to do his own life story but really couldn't because he had to get it through the board of review, told the story of how his con- very briefly, his contact in NGO, a government- a non-government organization investigating UFOs, his- the person who came to retrieve a piece of UFO data technology actually was Malachi Martin.
 
 [00:57:31] Art Bell:  
 What? I was interviewed recently, by the way, for a documentary on Malachi, British documentary coming out. I'm not sure when, pretty soon. And I was happy to do it. Malachi was an amazing man. But you're telling me he was a CIA agent?
@@ -1277,7 +1283,16 @@ Frankly.
 What's the difference is it shows that he can't remember the truth. I mean, if he came up with a story, he's coming up with two different versions of how he came up with it. I mean, what's the truth? You got to look.
 
 [01:42:48] Art Bell:  
-That's the trouble with lies. You got to remember them accurately.
+That's the trouble with lies.
+
+[01:42:49] Joel Martin:  
+We had-
+
+[01:42:50] Art Bell:  
+You got to remember them accurately.
+
+[01:42:52] Joel Martin:  
+We had-
 
 [01:42:52] Caller 3:  
 Exactly what you just said. That's the trouble with lies. And this is showing that Weber's lying, doesn't it? So who are you going to believe?
@@ -1487,7 +1502,13 @@ Yes, sir.
 Any questions for him, Bill?
 
 [01:51:27] Caller 4:  
-Well, Bill, I mean, I belong to an organization, and it's a three-letter organization of retired spooks, so to speak. We meet in Washington, D.C. every September, and the founder of the organization passed away about two, three years ago. G.W. was his initials, so Bill can recollect that, and if you know Sandy Grimes, he can put two and two together. But it's definitely true, sir.
+Well, Bill, I mean, I belong to an organization, and it's a three-letter organization of retired spooks, so to speak. We meet in Washington, D.C. every September, and the founder of the organization passed away about two, three years ago. G.W. was his initials, so Bill can recollect that, and if you know Sandy Grimes, he can put two and two together.
+
+[01:51:53] William Birnes:  
+Mm-hmm.
+
+[01:51:55] Caller 4:  
+But it's definitely true, sir.
 
 [01:51:56] Art Bell:  
 What a night! Bill, do you-
@@ -1637,7 +1658,13 @@ And you have presidents from George Washington, who had this UFO sighting at Val
 It does seem there's been a lot of talk of paranormal activity around the White House, right?
 
 [02:01:58] Joel Martin:  
-Yes, it has. Yes, there has, and around the first family and even the second family. If you watch the interview with Joe Biden, the vice president, if you watch the interview with Joe Biden on just this past Sunday night, I forget who interviewed him. I don't know the name of the interviewer, but he talked about how his son Beau had passed away. Of course, died of brain cancer, and he was talking about his little granddaughter. And his little granddaughter says, "Grandpa, Grandpa, I see Daddy. I see Daddy all the time." Now that would not have made it onto the 60 Minutes cut. I know because I had more hell from 60 Minutes than I care to describe years ago. But now it went on, no question asked. It's an after death communication. You want to call it anecdotal if you're Jim Randi, fine. But nonetheless, it was there because that little girl saw something that she could not otherwise describe except her father.
+Yes, it has. Yes, there has, and around the first family and even the second family.
+
+[02:02:04] Art Bell:  
+Right.
+
+[02:02:04] Joel Martin:  
+If you watch the interview with Joe Biden, the vice president, if you watch the interview with Joe Biden on just this past Sunday night, I forget who interviewed him. I don't know the name of the interviewer, but he talked about how his son Beau had passed away. Of course, died of brain cancer, and he was talking about his little granddaughter. And his little granddaughter says, "Grandpa, Grandpa, I see Daddy. I see Daddy all the time." Now that would not have made it onto the 60 Minutes cut. I know because I had more hell from 60 Minutes than I care to describe years ago. But now it went on, no question asked. It's an after death communication. You want to call it anecdotal if you're Jim Randi, fine. But nonetheless, it was there because that little girl saw something that she could not otherwise describe except her father.
 
 [02:02:55] Art Bell:  
 I'm with you, but I still say it's anecdotal.

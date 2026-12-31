@@ -1330,7 +1330,19 @@ No, no, no.
 Oh, yes, you were. You told me no. I'm not.
 
 [01:21:33] Caller 20:  
-Oh, yeah, that night. Okay, yeah. This is a totally separate incident. These are two different incidents. The first one, I was getting ready. Well, I actually already started. I never even put it back in my pants. I jumped right in the car and took off.
+Oh, yeah, that night. Okay.
+
+[01:21:35] Art Bell:  
+Yeah, I know.
+
+[01:21:35] Caller 20:  
+Yeah. This is a totally separate incident.
+
+[01:21:37] Art Bell:  
+I see.
+
+[01:21:37] Caller 20:  
+These are two different incidents. The first one, I was getting ready. Well, I actually already started. I never even put it back in my pants. I jumped right in the car and took off.
 
 [01:21:45] Art Bell:  
 Sure.
@@ -2095,7 +2107,7 @@ What's really not a speculation or an illusion is the change in the weather that
 Right.
 
 [01:56:31] Caller 27 (John):  
-It was just frightening, and it keeps sparking off thoughts in my mind. You know, my mind when I remember the people you've had on, like Ed Dames, he's mentioned the word ice age. You know, what goes up must come down, and also The Coming Global Superstorm, of course, and the Master of the Key has talked about that. And then you know, I was watching Sean Morton the last time he was on, and I was kind of in the hospital, and my wife was having a baby, and I was running in between rooms here trying to catch you, you know. But anyway, Sean-
+It was just frightening, and it keeps sparking off thoughts in my mind. You know, my mind when I remember the people you've had on, like Ed Dames, he's mentioned the word ice age. You know, what goes up must come down, and also The Coming Global Superstorm, of course, and the Master of the Key has talked about that. And then you know, I was watching Sean Morton the last time he was on, and I was kind of in the hospital, and my wife was having a baby, and I was running in between rooms here trying to catch you, you know. But anyway, Sean Mor-
 
 [01:57:00] Art Bell:  
 Trying to catch my show?
@@ -2950,10 +2962,22 @@ Okay, I had an incident. My daughter was 16 months old at the time, and she was 
 Yes.
 
 [02:41:20] Caller 39 (Wendy):  
-But my daughter's mouth was closed; it could not have come from her.
+But my daughter's mouth was closed.
+
+[02:41:22] Art Bell:  
+Oh.
+
+[02:41:22] Caller 39 (Wendy):  
+It could not have come from her.
 
 [02:41:24] Art Bell:  
-Oh, and you mean it was as in as close as your girl?
+Oh-ho-ho.
+
+[02:41:25] Caller 39 (Wendy):  
+And-
+
+[02:41:25] Art Bell:  
+And you mean it was as in as close as your girl?
 
 [02:41:28] Caller 39 (Wendy):  
 Huh?

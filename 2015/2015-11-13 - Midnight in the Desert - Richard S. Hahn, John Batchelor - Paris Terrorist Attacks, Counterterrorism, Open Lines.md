@@ -194,7 +194,13 @@ I don't know how you do that.
 You ask. Well, you ask. If you're the president of the United States, I guess you just ask.
 
 [00:26:32] Richard S. Hahn:  
-But you'd have to have an NSA-like agency with you know vast computer resources to monitor the Twitter accounts of virtually everyone and every terrorist organization. Every one of them uses some sort of trade craft. They don't say, "Hey, on September 11th, we're going to run planes into the World Trade Center in New York City." Of course, it's all in code, and it's all encrypted in some sort of coded language that's innocuous. And so, you know, how do you do that? The bottom line is is that you can't.
+But you'd have to have an NSA-like agency with you know vast computer resources to monitor the Twitter accounts of virtually everyone and every terrorist organization. Every one of them uses some sort of trade craft. They don't say, "Hey, on September 11th, we're going to run planes into the World Trade Center in New York City."
+
+[00:27:01] Art Bell:  
+It's true. That's true.
+
+[00:27:03] Richard S. Hahn:  
+Of course, it's all in code, and it's all encrypted in some sort of coded language that's innocuous. And so, you know, how do you do that? The bottom line is is that you can't.
 
 [00:27:15] Art Bell:  
 Well, I think Twitter could, for example, if they wanted to, Twitter could. They could actually stop messages from that part of the world if they wished to, I suppose. Or maybe I don't properly understand the nature of the internet. Maybe they couldn't. But that is where, as you pointed out, a lot of the recruiting for this kind of thing is going on.
@@ -1663,7 +1669,13 @@ Okay, well, you sound like a recruiter, and that's fine. I agree with you. I mea
 Just extend their time after high school.
 
 [01:59:36] Art Bell:  
-Yeah, my question for you, sir, was why not the draft?
+Yeah, my question-
+
+[01:59:37] Caller 19:  
+Oh!
+
+[01:59:37] Art Bell:  
+For you, sir, was why not the draft?
 
 [01:59:41] Caller 19:  
 Because the draft is taking a select of select few of us. They're not able to go ahead and take those kids that don't have a chance in life, that don't have an opportunity to learn something. They're going to be in the slums. They're going to be someplace in the middle of Chicago where they're shooting at each other. Take all of them. Take everyone when they come out of high school. But give them the two years or three years, whichever they choose to do.
@@ -1975,10 +1987,10 @@ Well, I'm just saying back to the original issue: whether it's defending ourselv
 I sure hope you're right.
 
 [02:22:16] Caller 26:  
-Well, if we believe in these, I don't know if I'm right. You know, but I've met Travis Walton personally a couple of times. I don't think he's lying. You know, I've met Whitley Strieber personally. Well,
+Well, if we believe any of these- I don't know if I'm right. You know, but I've met Travis Walton personally a couple of times. I don't think he's lying. You know, I've met Whitley Strieber personally.
 
 [02:22:26] Art Bell:  
-I know, but Travis Walton doesn't say we've got free energy. Travis Walton got taken up in a saucer.
+Well, I know, but Travis Walton doesn't say we've got free energy. Travis Walton got taken up in a saucer.
 
 [02:22:33] Caller 26:  
 Well, then what made the saucer fly is the point.

@@ -2305,7 +2305,7 @@ It was a natural progression again through the computer aspect. I need faster co
 Right.
 
 [02:02:28] Jan Newcombe Hodges:  
-Like 1 million hydrogen particles form and create one hydrogen electron. Okay. It's the same thing. It's the same frequency. They just found each other and bonded together because they're all the same resonance. And there's so much hydrogen out there that we'll never run out of that stuff. I mean, the energy is just it's there. We just tap into it at that frequency. So everything that we have here is like what has settled. We're the bottom feeders, basically, and there's so much that we can do higher up. We can get into the actual source of energy. We can get into the source of the universe, the way it operates. We can ride those waves. We can use that information, again, for good or bad.
+Like 1 million hydrogen particles form and create one hydrogen electron. Okay. It's the same thing. It's the same frequency. They just found each other and bonded together because they're all the same resonance. And there's so much hydrogen out there that we'll never run out of that stuff. I mean, the energy is just it's there. All we got to do is tap into it at that frequency. So everything that we have here is like what has settled. We're the bottom feeders, basically, and there's so much that we can do higher up. We can get into the actual source of energy. We can get into the source of the universe, the way it operates. We can ride those waves. We can use that information, again, for good or bad.
 
 [02:03:17] Art Bell:  
 Yes.
@@ -2974,10 +2974,10 @@ Well, they have to deal with the rest. Yes.
 Do you imagine this wonderful world of conveniences and everything taken care of, Jan? Or do you imagine this terrible, Orwellian future where every move and even every private move and private everything is known to the people who have the number?
 
 [02:30:36] Jan Newcombe Hodges:  
-It's going to be both.
+It's going to be both. It will.
 
 [02:30:39] Art Bell:  
-It will. It'll be both.
+It'll be both.
 
 [02:30:40] Jan Newcombe Hodges:  
 Yes, it will.
@@ -3375,7 +3375,10 @@ A radio engineer, a friend of mine, told me that you can take two sounds of the 
 What about it, Jan?
 
 [02:48:46] Jan Newcombe Hodges:  
-Okay, I'm going to do a one-minute quickie here. Okay.
+Okay, I'm going to do a one-minute quickie here.
+
+[02:48:48] Art Bell:  
+Okay.
 
 [02:48:48] Jan Newcombe Hodges:  
 All right. Let's say we develop a camera that can take a photograph, not an X-ray, a photograph in an attosecond or in one quadrillionth of a second.

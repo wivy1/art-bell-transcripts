@@ -1859,10 +1859,22 @@ Good question.
 Absolutely.
 
 [02:23:13] Caller 13:  
-And what I wanted to bring up is because, you know, you'd have to control everybody's thoughts and actions, and with
+And what I wanted to bring up is because, you know, you'd have to control everybody's thoughts and actions, and with -
 
 [02:23:22] Art Bell:  
-Right, we've got it, sir. We've got it. Hold on and listen. All right.
+Right.
+
+[02:23:23] Caller 13:  
+People -
+
+[02:23:23] Art Bell:  
+We've got it, sir. We've got it.
+
+[02:23:24] Caller 13:  
+Yeah.
+
+[02:23:24] Art Bell:  
+Hold on and listen. All right.
 
 [02:23:26] Douglas Mulhall:  
 And there are two different visions of how this will unfold. One is the Borg total control of everybody, and the other is the rapid branching out of the human species into other species that have varying combinations of this artificial intelligence and human intelligence.
@@ -2234,7 +2246,13 @@ Thank you. I have a question. Douglas mentioned something in the beginning about
 But -
 
 [02:45:05] Douglas Mulhall:  
-But the normal laws of physics do apply at the nano level.
+But the normal laws of physics do apply -
+
+[02:45:07] Art Bell:  
+Do apply.
+
+[02:45:07] Douglas Mulhall:  
+At the nano level.
 
 [02:45:08] Art Bell:  
 There you go.

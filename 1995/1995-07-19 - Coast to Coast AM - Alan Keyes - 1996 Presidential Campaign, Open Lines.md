@@ -5,7 +5,7 @@
 **Topics:** 1996 Presidential Campaign, Open Lines  
 
 [00:00:20] Art Bell:  
-From the High Desert and the Great American Southwest, and great it is, and a beautiful night. I bid you welcome from Tahiti and the Hawaiian Islands, east to the Caribbean and the U.S. Virgin Islands, north to we believe the North Pole, and south down into northern South America. This is Coast to Coast AM. I calculated, even though the borders have extended, we still were in and out of overcoasts. So I guess it works.
+From the High Desert and the Great American Southwest, and great it is, and a beautiful night. I bid you welcome from Tahiti and the Hawaiian Islands, east to the Caribbean and the U.S. Virgin Islands, north to we believe the North Pole, and south down into northern South America. This is Coast to Coast AM. I calculated, even though the borders have extended, we still were in and out of and over coasts. So I guess it works.
 
 Hi, everybody, welcome to the program. 5 hours of uninterrupted live, unscreened talk radio - the most dangerous type and the most fun. We're going to start with something a little bit different this morning.
 
@@ -339,7 +339,7 @@ It doesn't make any sense.
 How do you have affirmative action without quotas? Really, I don't understand that either.
 
 [00:24:16] Alan Keyes:  
-The notion, if you were to return to the original notion that you were going to have, oh, I don't know, outreach. If you were going to make sure that certain portions and areas of the country and disadvantaged groups of people were given, you know, information, access, that you make sure your recruiters for companies would visit high schools that were in these areas, make sure kids were apprised of opportunities, help to create programs that would give people who were disadvantaged special training and so forth. That kind of action, I don't think anybody in the country objects to, especially if you're targeting disadvantage to bring people up to a you know even place at the starting line.
+The notion, if you were to return to the original notion that you were going to have, oh, I don't know, outreach. If you were going to make sure that certain portions and areas of the country and disadvantaged groups of people were given, you know, information, access, that you made sure your recruiters for companies would visit high schools that were in these areas, make sure kids were apprised of opportunities, help to create programs that would give people who were disadvantaged special training and so forth. That kind of action, I don't think anybody in the country objects to, especially if you're targeting disadvantage to bring people up to a you know even place at the starting line.
 
 That is different than establishing quotas and preferences that are based on gender, based on sort of biological factors and racial factors. I think most Americans see that as simply unfair. It's a return to the principle that you're going to be judged by your lineage, your heritage, your background, and so forth and so on, instead of being judged on the basis of your individual merit. And I think that that contradicts a long-standing American tradition that goes all the way back to the beginning of the colonies in this country, where people came here to escape that kind of system of ancestral privilege in the Old World. It is just a wrong principle, and I think it contradicts the basic American sense of fairness.
 
@@ -2202,7 +2202,7 @@ It looked as though she was either bribed or threatened to give that testimony. 
 Well, that's a fair assessment, and yours. I don't know if I agree with it.
 
 [02:26:26] Caller 19:  
-Thank you, Mike.
+Thank you, bye.
 
 [02:26:27] Art Bell:  
 Thank you, sir. And you know, I don't know if I agree with that or not. It seems to me the probability of a little 14-year-old talking about a rape at 10. You know, I'm sure she was coached. Everybody is going to give congressional testimony, nearly, is coached one way or the other about what to expect, how to approach it, and so forth and so on. And so would you be if you had to go testify in front of Congress. That doesn't make the story false, nor does it make it true.

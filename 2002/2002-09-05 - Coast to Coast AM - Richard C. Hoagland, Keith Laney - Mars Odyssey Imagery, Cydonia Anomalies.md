@@ -3497,7 +3497,13 @@ What?
 The Society for Creative Anachronisms.
 
 [02:18:53] Art Bell:  
-What? Do you know what that is? The Society for Creative Anachronisms, like BAMF, right?
+What?
+
+[02:18:54] Richard C. Hoagland:  
+You know what that is?
+
+[02:18:55] Art Bell:  
+The Society for Creative Anachronisms, like BAMF, right?
 
 [02:18:58] Richard C. Hoagland:  
 Society for Creative Anachronisms,

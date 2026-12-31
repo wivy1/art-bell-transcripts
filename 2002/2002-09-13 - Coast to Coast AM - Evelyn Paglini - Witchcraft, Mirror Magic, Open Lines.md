@@ -2387,7 +2387,13 @@ Okay, thank you. Okay, I had called once before, and I had talked to George when
 And what kind of things?
 
 [02:38:23] Caller 14:  
-Okay, he told me he used to have dreams about demons, and just he told me he had a dream about the devil, and the devil asked him to sign his book, and I guess he had signed this book, and I just I'm worried because he told me once that he was going to make me sick, and he used to talk about mirrors and reflections, and he told me I had got sick with leukemia at age 21, and I had had a perfect bill of health.
+Okay, he told me he used to have dreams about demons, and just he told me he had a dream about the devil, and the devil asked him to sign his book, and I guess he had signed this book, and I just I'm worried because he told me once that he was going to make me sick, and he used to talk about mirrors and the reflections, and he told me- I had got sick with leukemia at age 21,
+
+[02:38:50] Art Bell:  
+Mm-hmm.
+
+[02:38:50] Caller 14:  
+And I had had a perfect bill of health.
 
 [02:38:52] Art Bell:  
 Leukemia,

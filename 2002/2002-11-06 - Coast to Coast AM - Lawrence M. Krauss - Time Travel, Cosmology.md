@@ -386,10 +386,10 @@ Invite other ghosts in, but you want to invite your family's ghosts.
 Then maybe, but sir, then- But sir, then maybe they just have well-fed ghosts, and ours are hungry.
 
 [00:38:45] Caller 5 (Ross):  
-Well, there's a bunch of hungry ghosts cruising around, but -
+Well, there's a bunch of hungry ghosts cruising around, but I don't think you want to-
 
 [00:38:47] Art Bell:  
-I don't. That doesn't mean they avoided ghostdom. They're just over there well-fed.
+Yeah, but that doesn't mean they- that doesn't mean they avoided ghostdom. They're just over there well-fed.
 
 [00:38:52] Caller 5 (Ross):  
 That's true, but if everyone fed-

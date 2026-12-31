@@ -155,7 +155,13 @@ The problem is, Whitley, though, that a lot of it is financially untenable.
 It isn't.
 
 [00:20:12] Art Bell:  
-Well, no. Well,
+Well-
+
+[00:20:13] Whitley Strieber:  
+No, no.
+
+[00:20:13] Art Bell:  
+Well-
 
 [00:20:14] Whitley Strieber:  
 It's easy stuff. If we all did it, if Blair, Bush, the president, the I don't know what's happening in France right now. I think the prime minister just got arrested. So say the president of France, Berlusconi, the chancellor of Germany, Putin.
@@ -434,10 +440,16 @@ It must be quite recent. I think it's within the past few months. I'm. I'm just 
 Isn't doesn't this make it the mother of all national security issues? I mean, as bad as all the terrorist stuff is, isn't this much worse?
 
 [00:39:57] Whitley Strieber:  
-It is the greatest environmental change recorded in probably at least 10,000 years before
+It is the greatest environmental change recorded in probably at least 10,000 years.
+
+[00:40:04] Art Bell:  
+Uh-
+
+[00:40:04] Whitley Strieber:  
+Before-
 
 [00:40:05] Art Bell:  
-Yes
+Yes.
 
 [00:40:06] Whitley Strieber:  
 Recorded history. There's never been one this big in the history recorded history of mankind. It may be that the last time this happened, it destroyed a great civilization. Maybe that's what all the Atlantis legends are about. I don't know, but it is drastic. It is very, very serious.
@@ -700,19 +712,25 @@ Well, here's a couple of interesting things. First off, dealing with the folklor
 Yes,
 
 [01:10:56] Sean David Morton:  
-That as many people know, in regards to
+That, as many people know, in regards to the Super-
 
-[01:10:59] Art Bell:  
+[01:11:00] Art Bell:  
 Don't tell me who's going to win yet.
 
 [01:11:01] Sean David Morton:  
 Okay, well, then let me just
 
 [01:11:03] Art Bell:  
-We'll get to that right at the top of the hour.
+We'll get to that right at the top of the hour, okay?
 
 [01:11:04] Sean David Morton:  
-I'll tell you the folklore then. The folklore is that if the AFC, the American Football Conference, wins the Super Bowl, it is usually, and I would say, and I would say this has been pretty true. I'd say true, probably 80%, maybe as high as 85% of the time, that the years afterwards have been bad years. Bad years for the market, usually bad years for the economy. That there's been a contraction, if you will, very much like you know people can predict what Wall Street's going to do by looking at hemlines, for example, miniskirts. It's a good year. Midis, you know, down to the ground. It's a bad year. So if the AFC wins the Super Bowl, it usually means that the stock market does poorly and that and the economic indicators go down and that you actually have a contraction of the economy. For example, two years ago, when the New England Patriots beat the Rams, the big upset of the Rams, the next day the stock market tanked. It went down something like 450 points, I think, the next day. Most people who know the common knowledge of this now, whether or not it's true or not, people think it's true. So once again, the stock market usually is like the heartbeat, if you will. And of course, if the NFC wins,
+I'll tell you the folklore then.
+
+[01:11:06] Art Bell:  
+Yes.
+
+[01:11:06] Sean David Morton:  
+The folklore is that if the AFC, the American Football Conference, wins the Super Bowl, it is usually, and I would say, and I would say this has been pretty true. I'd say true, probably 80%, maybe as high as 85% of the time, that the years afterwards have been bad years. Bad years for the market, usually bad years for the economy. That there's been a contraction, if you will, very much like you know people can predict what Wall Street's going to do by looking at hemlines, for example, miniskirts. It's a good year. Midis, you know, down to the ground. It's a bad year. So if the AFC wins the Super Bowl, it usually means that the stock market does poorly and that and the economic indicators go down and that you actually have a contraction of the economy. For example, two years ago, when the New England Patriots beat the Rams, the big upset of the Rams, the next day the stock market tanked. It went down something like 450 points, I think, the next day. Most people who know the common knowledge of this now, whether or not it's true or not, people think it's true. So once again, the stock market usually is like the heartbeat, if you will. And of course, if the NFC wins,
 
 [01:12:12] Art Bell:  
 Yes,
@@ -1159,7 +1177,7 @@ That's possible as well. I think that whatever's going to occur this year, speci
 Yes,
 
 [01:53:26] Sean David Morton:  
-Yours is the only program left. Yours and Coast to Coast during the week that features this kind of phenomenon on a regular basis, and I think you're going to see a return to this, and this will be linked, I believe, with record crop circle phenomenon as well. And I think you're going to see some very, very interesting revelations in regards to the crop circles. I think more and more people are going to come closer to possibly interpreting maybe what the crop circles mean, one way or another.
+Yours is the only program left. Yours and Coast to Coast during the week that features this kind of phenomenon on a regular basis, and I think you're going to see a return to this, and this will be linked, I believe, with record crop circle phenomenon as well. And I think you're going to see some very, very interesting revelations in regards to the crop circles. I think more and more people are going to come closer to possibly interpreting maybe what the crop circles mean, one way or another. One other-
 
 [01:53:53] Art Bell:  
 What do you think they mean?
@@ -1818,10 +1836,22 @@ Well, I don't think the real power lies with government at all. I mean, I think,
 That's incredible. I mean, that governments are nothing but franchises of corporations that have various interests.
 
 [02:46:21] Sean David Morton:  
-Yes. I think that they're that they basically set things up to, you know, like Jack in the Box versus McDonald's or you know, Pizza Hut versus Shakey's or what have you-that you have various franchises competing for various market shares, which I think is what it's boiled down to.
+Yes. And I think that they're- that they basically set things up to-
+
+[02:46:25] Art Bell:  
+Wow.
+
+[02:46:26] Sean David Morton:  
+You know, like Jack in the Box versus McDonald's or you know, Pizza Hut versus Shakey's or what have you-that you have various franchises competing for various market shares, which I think is what it's boiled down to.
 
 [02:46:36] Art Bell:  
-Well, that's what capitalism is. But the question is-is it really you know at the top just you know pulling the puppet strings on our government? I don't know if I believe that.
+Well, that's what capitalism is.
+
+[02:46:38] Sean David Morton:  
+Right.
+
+[02:46:38] Art Bell:  
+I- but the question is, is it really you know at the top just you know pulling the puppet strings on our government? I don't know if I believe that.
 
 [02:46:48] Sean David Morton:  
 Well, the real power is not as transient as voted governments that come and go. It's you know the real power is at places where you know people who run places like Area 51 or the Dulce Mesa or you know top-secret technology programs. You know the people the set standard bureaucracy, if you will, that doesn't come or go, that is not elected. I mean, you know, the president United States can't visit Area 51 as an example because he doesn't have a clearance. Well, who does? So it just gives you know idea of the hierarchies that are involved with public, publicly elected officials that come and go, as opposed to an established complex of power that stays in power with a continuity of power over a long period of time.

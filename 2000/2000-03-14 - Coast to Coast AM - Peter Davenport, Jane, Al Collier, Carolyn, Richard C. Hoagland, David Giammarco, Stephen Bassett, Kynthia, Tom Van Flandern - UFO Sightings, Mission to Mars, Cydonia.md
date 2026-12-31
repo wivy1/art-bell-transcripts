@@ -260,13 +260,25 @@ All right. Speaking on CNN's Pinnacle program on
 Ah, you've got that
 
 [00:15:06] Art Bell:  
-On Sunday, March 12th. NASA's Dan Goldin said human beings will be setting foot on Mars in no less than ten years and no more than twenty. Now that doesn't quite follow faster, better, cheaper, unmanned, and all the rest of it. Ten years and no more than twenty, and women. Wait a minute. Yes,
+On Sunday, March 12th. NASA's Dan Goldin said human beings will be setting foot on Mars in no less than ten years and no more than twenty. Now that doesn't quite follow faster, better, cheaper, unmanned, and all the rest of it. Ten years and no more than twenty, and women.
+
+[00:15:25] Richard C. Hoagland:  
+Well, now, wait a minute. Wait a minute.
+
+[00:15:26] Art Bell:  
+Yes.
 
 [00:15:27] Richard C. Hoagland:  
-Goldin's timetable. Yes,
+Goldin's timetable.
 
 [00:15:29] Art Bell:  
-And women. Yes,
+Yes.
+
+[00:15:29] Richard C. Hoagland:  
+And women.
+
+[00:15:30] Art Bell:  
+Yes.
 
 [00:15:30] Richard C. Hoagland:  
 Was 30 years.
@@ -1244,7 +1256,7 @@ Well...
 All of this-
 
 [01:27:27] Stephen Bassett:  
-All of these types of fax is Dick is conveniently made available on his website. They can go there and get that information. The other thing I want to mention tonight: this is breaking news, and this is important.
+All of these types of faxes Dick has conveniently made available on his website. They can go there, get that information. The other thing I want to mention tonight: this is breaking news, and this is important.
 
 [01:27:36] Art Bell:  
 Yes.
@@ -1457,16 +1469,46 @@ Right, got it.
 Now, if you want to email it, you can email to `senator_mccain@mccain.senate.gov`. And what I would recommend is people send more faxes to Dan Goldin.
 
 [01:42:31] Art Bell:  
-Yes, I like sending faxes to Dan. Which, of course,
+Yes, I like sending faxes to Dan Goldin.
 
 [01:42:34] Richard C. Hoagland:  
-Well, yeah, Dan has not been getting enough attention from most of us for the last couple three months, and he needs to know that we're still here and we still care. And of course, you want to ask him in your faxes, "Hey Dan, what's this new timetable of ten years to Mars? What have you found up there that's going to get you the money to get there in 10 years?" Yes, let's. His fax number is 202-358-2810. 202-358-2810. And when I say his fax number, it's in his headquarters office at NASA headquarters.
+Which, of course- Well, yeah, Dan has not been getting enough attention from most of us for the last couple three months, and he needs to know that we're still here and we still care. And of course, you want to ask him in your faxes, "Hey Dan, what's this new timetable of ten years to Mars?"
+
+[01:42:49] Art Bell:  
+Yes.
+
+[01:42:49] Richard C. Hoagland:  
+"What have you found up there that's going to get you the money to get there in 10 years?"
+
+[01:42:52] Art Bell:  
+Yes, let's ask.
+
+[01:42:52] Richard C. Hoagland:  
+His fax number is 202-358-2810. 202.
+
+[01:43:01] Art Bell:  
+202.
+
+[01:43:02] Richard C. Hoagland:  
+358.
+
+[01:43:03] Art Bell:  
+358.
+
+[01:43:04] Richard C. Hoagland:  
+2810. And when I say his fax number, it's in his headquarters office at NASA headquarters in Washington, D.C.
 
 [01:43:10] Art Bell:  
-Yeah, these are public fax machines.
+Yeah, these are public fax machines, folks.
 
 [01:43:12] Richard C. Hoagland:  
-Absolutely. So now, if you want to copy Ted Koppel and CNN and you know a bunch of other numbers,
+Absolutely.
+
+[01:43:12] Art Bell:  
+So-
+
+[01:43:13] Richard C. Hoagland:  
+Now, if you want to copy Ted Koppel and CNN and you know a bunch of other numbers,
 
 [01:43:19] Art Bell:  
 That'd be nice.
@@ -1595,7 +1637,22 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 With a man who wrote the book On the Face on Mars, Richard C. Hoagland. He's been at that and working on it for the better part of 20 years. That's a long time. With us also tonight, Thomas Van Flandern, an astronomer who has a unique view of what might occasionally occur to planets. How does all that fit in? Well, I'm sure we'll get to that shortly. I'm Art Bell. Once again, Richard C. Hoagland and Professor Van Flandern. Gentlemen, welcome back. Tom, have you seen Mission to Mars yet?
 
 [01:53:36] Tom Van Flandern:  
-Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I liked the movie. Wasn't great. I'd give it a 6 on a scale of 1 to 10, but I did like the ending very much. I liked that because, of course, I knew a lot of things about it being even more fact-based than the movie makers probably gave it credit for themselves.
+Yes, I saw it on opening night last Friday.
+
+[01:53:40] Richard C. Hoagland:  
+Ha ha!
+
+[01:53:40] Tom Van Flandern:  
+Ha ha.
+
+[01:53:41] Richard C. Hoagland:  
+See that?
+
+[01:53:42] Art Bell:  
+Reaction?
+
+[01:53:43] Tom Van Flandern:  
+I liked the movie. Wasn't great. I'd give it a 6 on a scale of 1 to 10, but I did like the ending very much. I liked that because, of course, I knew a lot of things about it being even more fact-based than the movie makers probably gave it credit for themselves.
 
 [01:54:08] Art Bell:  
 Sure. Your criticisms of the movie, if any?
@@ -1784,10 +1841,13 @@ Yes.
 Anyway, this NEAR mission has been producing the most astonishing confirmations of what Tom has been talking about for 25 years, and the most amazing thing is that the project people are actually almost saying it right out loud, Tom.
 
 [02:14:55] Tom Van Flandern:  
-That's right. At the press conference they held a week after the spacecraft went into orbit around the asteroid Eros and began taking close-up pictures, Andrew Cheng at Applied Physics Laboratory announced that it seemed clear that Eros must be a fragment of a planet-sized body.
+That's right. At the press conference they held a week after the spacecraft went into orbit around the asteroid Eros and began taking close-up pictures, Andrew Cheng at Applied Physics Laboratory announced that it seemed clear that Eros must be a fragment of a planet-sized body. That was his phrase.
+
+[02:15:23] Art Bell:  
+Huh.
 
 [02:15:23] Richard C. Hoagland:  
-That was his phrase. Which is a stunning change from the previous positions of every NASA planetary scientist going back generations, Art.
+Which is a stunning change from the previous positions of every NASA planetary scientist going back generations, Art.
 
 [02:15:30] Art Bell:  
 Oh no, it's true. I mean, how can they make such a statement without sort of apologizing for what they might have thought in the past?

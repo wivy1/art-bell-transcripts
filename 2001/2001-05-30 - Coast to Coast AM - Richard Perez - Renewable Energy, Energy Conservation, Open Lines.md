@@ -65,10 +65,7 @@ No, but that's what
 Terms of literature.
 
 [00:15:17] Art Bell:  
-No, that's what web searches are for. So you go to a you know one of the search engines, enter that, and I'm sure you'll get all the world's information. That's what's good about the internet. If you have if you don't have the internet, wonder why you ought to get it. That's the answer. Any subject you care to know about can be discerned, boom, like that. You can go to one of the many fine search engines on the web, enter a single word or a phrase, and literally have in front of you all of the information possible on that subject, including the one you just mentioned. So, if you've been iffy on the internet, you know, should I really get a computer and get involved? Yes, you should. It is a resource that in today's world you can't do without. You really, I mean, you could do without it. You could say, "The hell with it." But if you really want good information, the internet is the only way.
-
-[00:16:23] Art Bell:  
-West of the Rockies, you're on the air. Hello.
+No, that's what web searches are for. So you go to a you know one of the search engines, enter that, and I'm sure you'll get all the world's information. That's what's good about the internet. If you have if you don't have the internet, wonder why you ought to get it. That's the answer. Any subject you care to know about can be discerned, boom, like that. You can go to one of the many fine search engines on the web, enter a single word or a phrase, and literally have in front of you all of the information possible on that subject, including the one you just mentioned. So, if you've been iffy on the internet, you know, should I really get a computer and get involved? Yes, you should. It is a resource that in today's world you can't do without. You really, I mean, you could do without it. You could say, "The hell with it." But if you really want good information, the internet is the only way. West of the Rockies, you're on the air. Hello.
 
 [00:16:26] Caller 2:  
 Hello.
@@ -77,7 +74,7 @@ Hello.
 Yes, hello. Extinguish your radio for us.
 
 [00:16:28] Caller 2:  
-Yes. Hello, Art.
+Oh, yes. Hello, Art.
 
 [00:16:30] Art Bell:  
 Hi.
@@ -2345,7 +2342,7 @@ Well, actually, if what you say is true, then maybe people should be buying like
 Well, yeah, some of that's already passed. But you know, if things keep going the way they are, I certainly don't have a crystal ball on stock prices. It just seems to me that you know any technology or many technologies that are developed in universities or the military eventually get passed off into commercial hands. And at that point, you know, you could look at a lot of examples of that. And at that point, you know, there's really not a need for us to use our tax dollars to fund the research. Your guest said that we pretty much have solar panels figured out. It's just a matter of implementing them.
 
 [02:25:02] Art Bell:  
-How do you think people are going to react when gas gets to about three bucks a gallon, which it probably will by summer?
+Boy. How do you think people are going to react when gas gets to about three bucks a gallon, which it probably will by summer?
 
 [02:25:08] Caller 15:  
 Well, I don't know. I spent a lot of time over in Europe, in the Netherlands, and you know, when I rent a car, that's the biggest expense is that four dollar a gallon fuel over there.

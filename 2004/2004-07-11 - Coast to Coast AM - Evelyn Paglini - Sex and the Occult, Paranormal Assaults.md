@@ -780,7 +780,7 @@ You cannot live without me. You see my face before you, no matter where you go.
 And this
 
 [01:02:16] Evelyn Paglini:  
-And in your mind, what you're doing is you're bombarding the sleeping subject. Mentally, you are breaking into the psyche, and you are planting seeds. And in your mind's eye, with your visualization technique, you are making love to that person, and they mentally are responding back. And you are establishing a bond that is unbelievable. We haven't even done a blood moon ritual yet.
+And within your mind, what you're doing is you're bombarding the sleeping subject. Mentally, you are breaking into the psyche, and you are planting seeds. And in your mind's eye, with your visualization technique, you are making love to that person, and they mentally are responding back. And you are establishing a bond that is unbelievable. We haven't even done a blood moon ritual yet.
 
 [01:02:54] Art Bell:  
 A blood moon ritual. You need me. You want me. You desire me. You cannot live without me. You see my face everywhere.
@@ -2142,16 +2142,22 @@ So the moment you open that door, don't be surprised somebody comes through.
 That's why training is necessary, not dabbling.
 
 [02:20:22] Caller 13:  
-Exactly, and I have to say, and I didn't even realize, but I knew that something was happening to me sexually. You know, I would wake up, like she said, I would wake up, I would be drained. I was
+Exactly, and I have to say, and I didn't even realize, but I knew that something was happening to me sexually. You know, I would wake up, like she said, I would wake up, I would be drained.
+
+[02:20:35] Evelyn Paglini:  
+Mm-hmm.
+
+[02:20:37] Caller 13:  
+I was-
 
 [02:20:37] Evelyn Paglini:  
-Confused, exhausted, drained,
+Confused, exhausted, drained.
 
-[02:20:40] Caller 13:  
-Confused,
+[02:20:39] Caller 13:  
+Yeah. Confused, exhausted.
 
 [02:20:40] Evelyn Paglini:  
-Exhausted, out of context. It's like the body and the mind are not connected.
+Out of context. It's like the body and the mind are not connected.
 
 [02:20:44] Caller 13:  
 Exactly.
@@ -2220,10 +2226,16 @@ Yes, you're.
 Or you must have attracted it. Did you?
 
 [02:23:58] Caller 13:  
-No, I no. This is not something I was looking for. No one would. I was just trying to develop myself psychically because I do have some psychic abilities and you're right. I should have been around somebody who knew a lot more and who could have guided me through.
+No, I no. This is not something I was looking for. No one would. I was just trying to develop myself psychically because I do have some psychic abilities and you're right. I should have been around somebody who knew a lot more and who could have guided me through this and given me some warning and-
 
 [02:24:14] Evelyn Paglini:  
-Correct. More guidance and more discipline. They seek out those who are sensitive and those who are highly sexual.
+Correct. More guidance and more discipline.
+
+[02:24:17] Art Bell:  
+Yep.
+
+[02:24:17] Evelyn Paglini:  
+They seek out those who are sensitive and those who are highly sexual.
 
 [02:24:23] Caller 13:  
 Exactly.
@@ -2718,10 +2730,10 @@ And aren't you, in fact, I mean, you're giving this information to people who wi
 But I'm also putting enough power into the right hand so that they can not be a victim anymore.
 
 [02:47:08] Caller 19:  
-But what about
+Mm-hmm. But what about the other-
 
 [02:47:09] Evelyn Paglini:  
-And make them aware that it doesn't.
+And to make them aware that it does happen to others.
 
 [02:47:10] Art Bell:  
 All right. Well, let's see. Let's see if we can answer a question. What are the likely or typical karmic repercussions from this?

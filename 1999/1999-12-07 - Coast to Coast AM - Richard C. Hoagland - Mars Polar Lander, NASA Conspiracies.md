@@ -640,7 +640,10 @@ And that doesn't come from nothing. Somewhere there is power orchestrating this,
 No, we're still here, and we're we are winning in a weird way. Art and everybody listening tonight, we are winning. What we need to do now is to take what we know and make it effective politically. There has to be a way to translate our anger and our ire at being led down this primrose path one too many times, of being lied to, of having dumb, stupid reporters asking dumb, stupid questions and ignoring the obvious, like why don't you switch antennas now? Why do you wait four days?
 
 [00:51:28] Art Bell:  
-Why send?
+Mm-hmm. Why send-
+
+[00:51:30] Richard C. Hoagland:  
+Unless that happens.
 
 [00:51:30] Art Bell:  
 Why send people home? Were there really two guys programming stuff to one of the Mars spacecraft who had nothing to do with NASA?
@@ -754,7 +757,19 @@ And we no sooner walked out of that studio than they then announced that they ha
 Yeah,
 
 [01:00:58] Richard C. Hoagland:  
-Not that they lost it a few minutes before, but 14 hours before. And I stood up three days later at the National Press Club, and I said, "There is a rogue group inside NASA, a cancer on NASA," parodying you know, old John Dean talking about the Nixon presidency. And this cancer, we now know who it is, we know where it came from, and we know what has to be done to eliminate it, provided anybody really cares. Because ultimately, you know, you get the government you deserve. If people don't give a damn about this tonight, if this is just listening to you and me on the radio because they have nothing better to do at quarter to Mountain Time, then it's not going to change, and their space program is gone. And we will sit here until whatever's going to happen happens, and the favored tiny few, the elite, who have maneuvered us into this position through keeping us in ignorance, they will have won.
+Not that they lost it a few minutes before, but 14 hours before. And I stood up three days later at the National Press Club, and I said, "There is a rogue group inside NASA, a cancer on NASA," parodying, you know, good old John Dean
+
+[01:01:16] Art Bell:  
+Sure.
+
+[01:01:16] Richard C. Hoagland:  
+Talking about the Nixon presidency.
+
+[01:01:18] Art Bell:  
+Right.
+
+[01:01:19] Richard C. Hoagland:  
+And this cancer, we now know who it is, we know where it came from, and we know what has to be done to eliminate it, provided anybody really cares. Because ultimately, you know, you get the government you deserve. If people don't give a damn about this tonight, if this is just listening to you and me on the radio because they have nothing better to do at quarter to Mountain Time, then it's not going to change, and their space program is gone. And we will sit here until whatever's going to happen happens, and the favored tiny few, the elite, who have maneuvered us into this position through keeping us in ignorance, they will have won.
 
 [01:01:58] Art Bell:  
 People care, Richard. They just don't know what to do.
@@ -894,10 +909,10 @@ You got it. They can email our kind of counter identity, which is lunaranomalies
 Well, I suppose so. And unless you can tell me what you think the end game is, in other words, if we don't change anything, then what is the end game for those who are doing what you think they're doing?
 
 [01:08:51] Richard C. Hoagland:  
-The end game is that most of us are going to be sitting here with rather terrible things happening while a few think they're going to get away. That's what it is. It has to do with Earth change? See
+The end game is that most of us are going to be sitting here with rather terrible things happening while a few think they're going to get away. That's what it is. It has to do with Earth change. It has to do with-
 
 [01:09:00] Art Bell:  
-That-that's where I have a problem. If the Arctic ice is melting, if the North Atlantic current is beginning to change, which would be incredibly awful, if the ice shelves in the Antarctic are slipping away, if the ozone is thinning even more, and it is, by the way, they've had a recent measurement showing that over Europe, for example, it is really thinning right now. There's a lot of bad environmental signs. I mean, we're all on the same ship here, partner.
+See, that's where I have a problem. If the Arctic ice is melting, if the North Atlantic current is beginning to change, which would be incredibly awful, if the ice shelves in the Antarctic are slipping away, if the ozone is thinning even more, and it is, by the way, they've had a recent measurement showing that over Europe, for example, it is really thinning right now. There's a lot of bad environmental signs. I mean, we're all on the same ship here, partner.
 
 [01:09:36] Richard C. Hoagland:  
 Unless they plan not to be on this ship, unless they are planning to go home, as they perceive home, which is Mars. I mean, this is very heavy stuff, and I don't think we can probably do it justice without all the documentation. I intend to put on the web.
@@ -966,10 +981,10 @@ And of all those efforts, of the English effort and the American effort, the guy
 Okay,
 
 [01:17:40] Richard C. Hoagland:  
-That's the story we have been told. What is not known is that these people that were brought over, deliberately placed in the army, in the CIA, and in NASA as part of Operation Paperclip, had some pretty crazy and strange and bizarre credentials, Because in addition to being good rocket engineers and scientists, it turns out that they also were card-carrying members of the Nazi Party, who had these extraordinary beliefs. Particularly, some of them sharing the beliefs of Heinrich Himmler in the destiny of the Aryan race, in the progenitor of the Aryan race on the planet Mars, and in the destiny of the Nazis to rule the world for the next 1,000 years and return to that planet. And as recently as 1984, it turns out from documents I am sitting here tonight looking at, which will be published on the web in the next few days, there has been under FOIA, the Freedom of Information Act, the most interesting set of paper trails as to who we actually brought over and what they did.
+That's the story we have been told. What is not known is that these people that were brought over, deliberately placed in the army, in the CIA, and in NASA as part of Operation Paperclip, had some pretty crazy and strange and bizarre credentials, Because in addition to being good rocket engineers and scientists, it turns out that they also were card-carrying members of the Nazi Party, who had these extraordinary beliefs. Particularly, some of them sharing the beliefs of Heinrich Himmler in the destiny of the Aryan race, in the progenitor of the Aryan race on the planet Mars, and in the destiny of the Nazis to rule the world for the next 1,000 years and return to that planet. And as recently as 1984, it turns out from documents I am sitting here tonight looking at, which will be published on the web in the next few days, there has been under FOIA, the Freedom of Information Act, the most interesting set of paper trails as to who we actually brought over and what they did in our-
 
 [01:18:55] Art Bell:  
-Well, you know what? All of this argument works rather well if you're talking about Europe or North America, but when you begin to talk about the Chinese getting into space and or the Japanese, then you know you've got to make a different argument because I don't think they would have the same religious cultural restrictions about saying, "Hey, look, an ancient civilization. Maybe, maybe we did come from Mars. Maybe we were Martian."
+No, you know what? All of this argument works rather well if you're talking about Europe or North America, but when you begin to talk about the Chinese getting into space and or the Japanese, then you know you've got to make a different argument because I don't think they would have the same religious cultural restrictions about saying, "Hey, look, an ancient civilization. Maybe, maybe we did come from Mars. Maybe we were Martian."
 
 [01:19:27] Richard C. Hoagland:  
 Let me stop you there. Today, well, actually, yesterday, but today, kind of, is an anniversary. It's December 7th.
@@ -1005,10 +1020,16 @@ Oh well,
 Adolf Hitler. Well, this was a world conspiracy, a religious conspiracy against a West. All right, the underpinnings of Nazism, which is part of what we have been carefully looking at, are so intriguing in terms of this cult phenomenon, in terms of the belief systems. When you actually read Mein Kampf, which very few people have, you find that Adolf Hitler, in the most extraordinary phrase, and I don't have it in front of me, so I can't quote it. But we will have it up on the web verbatim, word for word. He basically looks to, and this is going to strike a responsive chord, to Freemasonry in Europe as a model for how he will define his order and his party and create a church which will enslave men and women through appealing not to their brains, not to their minds, but to their emotions.
 
 [01:20:42] Art Bell:  
-Do you mean from a structural point?
+Do you mean from a structural point of view?
 
 [01:20:45] Richard C. Hoagland:  
-From a structural perspective, and in terms of similar beliefs, because you know beliefs are kind of like technology; it's all who's behind them.
+From a structural perspective,
+
+[01:20:47] Art Bell:  
+Mm-hmm.
+
+[01:20:47] Richard C. Hoagland:  
+And in terms of similar beliefs, because you know beliefs are kind of like technology; it's all who's behind them.
 
 [01:20:55] Art Bell:  
 And the Chinese?
@@ -1085,8 +1106,8 @@ So this is not a secret. What is astonishing, of course, given that we have foun
 [01:26:54] Art Bell:  
 Even all of this, Richard, going back to the faxer's original contention with the Europeans, the Chinese, the Japanese, others planning Mars missions, at some point, you know, it's going to fall apart. It's going to fall apart.
 
-[01:27:12] Richard C. Hoagland:  
-But will that point be when it is too late, when it doesn't matter? In other words, if we're looking at a clock ticking,
+[01:27:11] Richard C. Hoagland:  
+At some point, but will that point be when it is too late, when it doesn't matter? In other words, if we're looking at a clock ticking,
 
 [01:27:19] Art Bell:  
 Yeah,
@@ -1209,7 +1230,7 @@ You know he should be speaking out.
 Absolutely. The phone number there, the fax number. We've tested all these; these really work. They ring through. There are real live fax machines at the other end of these numbers.
 
 [01:36:03] Art Bell:  
-In addition, folks, they're public fax machines, including that of Dan Goldin. So we're not swapping somebody's private number. These are all public.
+In addition, folks, they're public fax machines, including that of Dan Goldin. So we're not swapping somebody's private number. These are all public taxpayer-
 
 [01:36:12] Richard C. Hoagland:  
 Now we'll get to that later.
@@ -1479,7 +1500,7 @@ It can't happen. It must not be allowed to happen.
 All right, wild card line, you're on the air with Richard C. Hoagland. Good morning.
 
 [01:51:18] Caller 2 (Dave):  
-Good morning. This is Dave. I'm calling from San Jose, listening on KSFO.
+Hi. Good morning. This is Dave. I'm calling from San Jose, listening on KSFO.
 
 [01:51:22] Art Bell:  
 Yes, sir.
@@ -1566,10 +1587,7 @@ Yeah, absolutely, and if people-
 But we're talking beliefs here, and we're talking whacked out religious idiots who basically think nothing of killing people for death magic in pursuit of their own agendas.
 
 [01:53:57] Caller 2 (Dave):  
-Absolutely, Richard. And if people want to do a search, all they have to do is go to a basically a Yahoo search and do a search of Jack Parsons and punch in the Babylon working, and you'll have the Crowley Parsons JPL connection brought right to you. I know it sounds outlandish, but it's the reality.
-
-[01:54:17] Caller 2 (Dave):  
-I mean,
+Absolutely, Richard. And if people want to do a search, all they have to do is go to a basically a Yahoo search and do a search of Jack Parsons and punch in the Babylon working, and you'll have the Crowley Parsons JPL connection brought right to you. I know it sounds outlandish, but it's the reality. I mean-
 
 [01:54:17] Richard C. Hoagland:  
 There's a paper trail.
@@ -1788,10 +1806,10 @@ Well, but it's important to see the flow of ebb and flow of the undercurrents po
 It's all true about the web. It's absolutely true, and taxing it is an insane idea. The irony of it, though, is that the government birthed the web, and now here it is, probably their arch enemy.
 
 [02:03:43] Richard C. Hoagland:  
-Well, the rogue elements that are trying to steal the Constitution from us-it certainly is theirs. But again, Art, I come back to what I've said earlier. Which means they're not
+Well, the rogue elements that are trying to steal the Constitution from us-it certainly is theirs. But again, Art, I come back to what I've said earlier.
 
 [02:03:52] Art Bell:  
-Quite perfect, huh?
+Which means they're not quite perfect, huh?
 
 [02:03:53] Richard C. Hoagland:  
 Nothing is perfect. These guys put their pants on one leg at a time, just like everybody else. And we have caught them in all kinds of very inconsistent lies.

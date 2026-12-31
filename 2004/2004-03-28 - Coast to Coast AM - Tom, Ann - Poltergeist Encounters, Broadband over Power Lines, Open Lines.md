@@ -113,7 +113,7 @@ Now, I did hear in the background your wife earlier when I called. You know, aft
 Well, she's you know had a lot of the experiences right along with us. Actually, she's had some of the more harrowing in our current house. You know, we have a large we're in the large master bedroom, and we have a large bathroom. And then there's a third room, which is the toilet area, as we call it. And twice recently, when she went into that bathroom, this is at night. The door closed behind her, though it was not locked. We couldn't turn the doorknob to get her out. Like I was fighting something on the other end, but it wasn't her. And the lights went out. The light was turned off. And that happened to her twice.
 
 [00:06:57] Art Bell:  
-What do you think? Now, now, this thing followed you from one house to another. Is that?
+What do you think? Now, now, this thing followed you from one house to another. Is that correct?
 
 [00:07:03] Tom:  
 We, we, well, maybe. We're just not 100% for sure because there was some downtime, as I'd like to call it. We went through oh, approximately a year at the other house. We were at the first house for several years, and then all the supernatural, the paranormal things started. The third year went on for about a year there. We moved and bought this house. We were here for nine months, absolutely nothing was going on. Things had seemingly returned to normal. Then, boom! It was November 19th, off the top of my head, of 2003. It all started here again, at this new location. The same kind of thing.
@@ -758,7 +758,7 @@ I took the ride through Chernobyl last night, and I was absolutely appalled.
 Yes.
 
 [00:50:49] Caller 2 (Mary):  
-Darkness. It was like I could hear the absolute silence there.
+Barrenness. It was like I could hear the absolute silence there.
 
 [00:50:53] Art Bell:  
 Yes.
@@ -1088,7 +1088,13 @@ You know, I can tell you what was happening to you. You were having an OBE.
 Exactly, and I didn't find out until I had heard about OBEs and had done a lot of reading about them, but I didn't know about that vibrational state.
 
 [01:09:17] Art Bell:  
-Yeah, that's it. All right, you were having one, and if you they tell me because I can't muster up the oomph to do it.
+Yeah, that's it. All right.
+
+[01:09:19] Caller 5:  
+Right.
+
+[01:09:19] Art Bell:  
+You were having one, and if you- They tell me, because I can't muster up the oomph to do it, but they-
 
 [01:09:25] Caller 5:  
 Oh, it's so scary.
@@ -1223,7 +1229,19 @@ Okay, I have too. I knew someone.
 Are you one of them?
 
 [01:13:43] Caller 6:  
-No. No, I'm not. I'm not. But I knew someone who knew a person. He's passed away since then. But I don't know about the person. I think the person with six fingers has as well. He said he was huge. And when I heard the story on the radio, I remembered the story that my friend had told me. He was a giant, and he had six fingers, and he had a very bad temper,
+No.
+
+[01:13:44] Art Bell:  
+No.
+
+[01:13:44] Caller 6:  
+I'm not.
+
+[01:13:45] Art Bell:  
+Okay.
+
+[01:13:45] Caller 6:  
+I'm not. But I knew someone who knew a person. He's passed away since then. But I don't know about the person. I think the person with six fingers has as well. He said he was huge. And when I heard the story on the radio, I remembered the story that my friend had told me. He was a giant, and he had six fingers, and he had a very bad temper,
 
 [01:14:08] Art Bell:  
 And hell of a fist.
@@ -2656,13 +2674,13 @@ Oh, okay.
 For the rest of the school year. And anyway, after the school year was over with, her and her father came over and said, "Well, we're going home now." And I says, "Well, where are you going?" He says, "Well, we're going to the stars." And he pointed at he says, "After you turn 61, get on some radio program and say if you'd like to see us again or not." And I says, "Well, okay, I'll do that."
 
 [02:16:49] Art Bell:  
-So you want to see them?
+So you want to see them, huh?
 
 [02:16:50] Caller 12 (Chuck):  
 That's what I'm doing tonight.
 
 [02:16:50] Art Bell:  
-So you want to see him?
+So you want to see them?
 
 [02:16:52] Caller 12 (Chuck):  
 Yeah.

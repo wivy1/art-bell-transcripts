@@ -3235,7 +3235,7 @@ And there are other things in life. Some of them more important, frankly, than t
 So, what do I like about it? I like doing it. I like this free form of talk radio. I like unscreened calls. I like the unexpected. So that's the answer.
 
 [02:26:18] Art Bell:  
-On the air. Hi.
+Wildcard line, you're on the air. Hi.
 
 [02:26:19] Caller 30 (Jose):  
 Oh, hello, Art.
@@ -3768,13 +3768,10 @@ Well, then, then what would you do as the net guru if you were, with regard to t
 [02:49:56] Caller 35:  
 Well, my feeling is is that right now, the technology isn't sufficient, and it's going to take time for it to become sufficient. And you have to look at the amount of time that it developed over before it got into the mainstream public view, and understand that you're going to need a developmental period that's in that realm.
 
-Some problems are very difficult to solve. Internet Relay Chat, as I started to mention, is a real-time service. And how do you censor something in real time without losing that spontaneity that's there? You know, I mean, on a radio show like you have here, you have a tape delay. So if somebody says a bad word, you can hit a button.
+Some problems are very difficult to solve. Internet Relay Chat, as I started to mention, is a real-time service. And how do you censor something in real time without losing that spontaneity that's there? You know, I mean, on a radio show like you have here, you have a tape delay. So if somebody says a bad word, you can hit a button and-
 
-[02:50:35] Caller 35:  
-That's right.
-
-[02:50:36] Art Bell:  
-That's right.
+[02:50:35] Art Bell:  
+That's right. That's right.
 
 [02:50:37] Caller 35:  
 But in IRC, you don't have a delay, and you would really ruin the spontaneity because it's not just a two people conversation and then going to the air. It's a everybody can participate type situation at the same time. In other words, it's not an audience.
@@ -3783,10 +3780,22 @@ But in IRC, you don't have a delay, and you would really ruin the spontaneity be
 I know how it works.
 
 [02:50:52] Caller 35:  
-Okay, so there's problems that I don't see a good solution for there. Without saying that parents have to be involved with what their children's doing. All right,
+Okay, so there's problems that I don't see a good solution for there. Without saying that parents have to be involved with what their children's doing-
 
 [02:51:01] Art Bell:  
-Let me let me give you a parallel. All right, okay. A better parallel in the amateur radio, ham radio world.
+All right.
+
+[02:51:02] Caller 35:  
+In real time.
+
+[02:51:02] Art Bell:  
+Let me give you a parallel. All right?
+
+[02:51:04] Caller 35:  
+Okay.
+
+[02:51:05] Art Bell:  
+A better parallel in the amateur radio, ham radio world.
 
 [02:51:08] Caller 35:  
 Mm-hmm.
@@ -3937,7 +3946,13 @@ And everything.
 Exactly. All right. Why do we have a movie rating system? Why do we not allow children to go into X-rated movies?
 
 [02:57:56] Caller 37 (Mark):  
-Well, it's the same reason why we wouldn't want them getting passed on either either arbitrarily going into one of the areas on the net that that has it. So if they know how to download it, exactly, it just comes up arbitrarily. Or the other problem that they're having, which I have a real problem with as well is people who distribute it knowingly on the net.
+Well, it's the same reason why we wouldn't want them getting passed on either either arbitrarily going into one of the areas on the net that that has it. So if they know how to download it-
+
+[02:58:08] Art Bell:  
+Exactly.
+
+[02:58:09] Caller 37 (Mark):  
+It just comes up arbitrarily. Or the other problem that they're having, which I have a real problem with as well is people who distribute it knowingly on the net.
 
 [02:58:19] Art Bell:  
 Right.

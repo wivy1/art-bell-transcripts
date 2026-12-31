@@ -1154,10 +1154,13 @@ Of course.
 We know that. And how do we discern between the bogus and the non-bogus?
 
 [01:20:15] Edward A. Dames:  
-Well, if you do some research on the web, you can see the differences between a man-made and a non-man-made crop circle, especially in the nodes.
+Well, if you do some research on the web, you can see the differences between a man-made and a non-man-made crop circle, especially in the nodes. The way that-
 
 [01:20:25] Art Bell:  
 Yeah, the nodes. That's right.
+
+[01:20:26] Edward A. Dames:  
+Well, that's how people can-
 
 [01:20:26] Art Bell:  
 Is it a molecular change that actually occurs?
@@ -1895,7 +1898,7 @@ That's right.
 You've talked about tonight.
 
 [01:57:07] Edward A. Dames:  
-Absolutely. Even then, we won't be used directly.
+Absolutely. Even then, we won't be used directly by the gov-
 
 [01:57:09] Art Bell:  
 Oh, I don't know. If you began hitting them one after another, the big ones, calling a hurricane landfalls that kind of thing, two or three days out, you'd get their attention real quick.
@@ -2108,10 +2111,19 @@ Yes, sir.
 Yeah, I had a question about for to for this guy. I don't know if I really like him. He won't tell us how exactly it works, and if it's a spiritual thing.
 
 [02:04:23] Edward A. Dames:  
-It's okay that you don't like me. That's fine. It's not a spiritual thing. I'm telling you over and over again, there is nothing spiritual about remote viewing. It is a mind tool, as much as learning mathematics or number theory or something else like that. Period. Spiritual stuff is is that's what you when you can't I can't tell you about spiritual stuff because when you deal with the spirit, there are no words. There's no way to communicate. There's thoughts. There is no way to communicate spiritual experiences to another human being because spiritual experiences are not in the mind.
+It's okay that you don't like me. That's fine. It's not a spiritual thing. I'm telling you over and over again, there is nothing spiritual about remote viewing. It is a mind tool, as much as learning mathematics or number theory or something else like that. Period. Spiritual stuff is is that's what you when you can't I can't tell you about spiritual stuff because when you deal with the spirit, there are no words. There's no way to communicate
+
+[02:04:46] Caller 20 (Bobblehead):  
+Well, there's thought.
+
+[02:04:46] Edward A. Dames:  
+A spir- There is no way to communicate spiritual experiences to another human being because spiritual experiences are not in the mind.
+
+[02:04:55] Art Bell:  
+Hmm.
 
 [02:04:55] Caller 20 (Bobblehead):  
-I don't know. I mean, how do you know that?
+Hmm. I don't know. I mean, how do you know that?
 
 [02:05:00] Edward A. Dames:  
 Try it. Try you. You tell me about your experiences and try to get me to understand that because you can't understand it.
@@ -2126,7 +2138,13 @@ Yeah. But make him make him make him understand it, is what he's saying.
 Okay. Well, over the last year, you know, I had an instance where I stayed in a graveyard for four days without sleeping or eating, and I was in touch with a lot of spirits.
 
 [02:05:27] Art Bell:  
-Well, I bet you were. You're probably hallucinating your tail end off by the third day.
+Well-
+
+[02:05:27] Caller 20 (Bobblehead):  
+It-
+
+[02:05:27] Art Bell:  
+Yeah, I bet you were. You're probably hallucinating your tail end off by the third day.
 
 [02:05:32] Caller 20 (Bobblehead):  
 No, I'm not. I spent a week and a half in a mental hospital too.
@@ -2324,7 +2342,7 @@ Okay, Ed,
 What's up with these people on the air?
 
 [02:13:21] Art Bell:  
-Okay, let him let him answer. Hold it.
+Okay, well, let him- let him answer. Hold it.
 
 [02:13:23] Caller 23 (Kurt):  
 Can't do a damn thing.
@@ -2366,7 +2384,7 @@ Obviously, he can pinpoint things tom- he can pinpoint things now. Okay, tomorro
 Okay, well, I-
 
 [02:14:05] Caller 23 (Kurt):  
-Pinpoint man.
+Mr. Pinpoint Man.
 
 [02:14:06] Art Bell:  
 I don't disagree with that at all. Ed?

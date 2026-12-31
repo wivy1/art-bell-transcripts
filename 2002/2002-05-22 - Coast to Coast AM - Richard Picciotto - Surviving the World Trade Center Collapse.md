@@ -2072,7 +2072,19 @@ It's Saudi money that did this to you, and to hear you, not mention a word of th
 All right. Well, listen, we're going to hold it there, caller. The Masonic Bank. I can see where that's going. I, you know, do you want to respond to that at all? I mean,
 
 [02:29:14] Richard Picciotto:  
-Well, you know, I'll definitely- I'll respond to anything. You know, I talk about what I know about what I, you know, I know, you know, I know a lot of the hijacks was Saudi. The Saudis are supposedly our friends. Yeah, well, you know, they were our friends when they were afraid of their oil fields and Kuwait was being invaded and they were the next on line.
+Well, you know, I'll definitely- I'll respond to anything. You know, I talk about what I know about what I, you know, I know, you know, I know a lot of the hijacks was Saudi. The Saudis are supposedly our friends.
+
+[02:29:30] Art Bell:  
+Yeah, well, you know that-
+
+[02:29:31] Richard Picciotto:  
+They were our friends when they were afraid of their oil fields and Kuwait
+
+[02:29:35] Art Bell:  
+Yeah.
+
+[02:29:35] Richard Picciotto:  
+Was being invaded and they were the next on line.
 
 [02:29:37] Art Bell:  
 Yeah.
@@ -2279,7 +2291,16 @@ I like to be one of the first people. I'm just a citizen. I like to thank you fo
 Yes, I thank you. I know you know all the firemen saved a lot of people's lives that day. You know, we all did what we had to do.
 
 [02:42:11] Caller 14:  
-Yeah, and geez, it's just it's always sad to see this stuff happen. But how do you? I mean, do you guys when you guys after all this has happened? I mean, do you sleep? Do you have any problems? That are you guys on vacation because of this? Because this is like seriously. I wish.
+Yeah, and geez, it's just it's always sad to see this stuff happen. But how do you? I mean, do you guys when you guys after all this has happened? I mean, do you sleep? Do you have any problems? That are you guys on vacation because of this? Because this is
+
+[02:42:27] Richard Picciotto:  
+Nah.
+
+[02:42:27] Caller 14:  
+Like serious. I don't know.
+
+[02:42:28] Richard Picciotto:  
+I wish.
 
 [02:42:29] Art Bell:  
 Okay, well, you already said he's on light duty, but you know, a good question is, do you have nightmares about this?

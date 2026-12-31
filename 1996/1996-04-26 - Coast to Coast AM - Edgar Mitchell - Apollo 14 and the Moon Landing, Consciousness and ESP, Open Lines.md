@@ -140,7 +140,13 @@ That wasn't the question.
 The question, well,
 
 [00:26:00] Art Bell:  
-the question was, don't you think that somebody who does not profess that does not profess a specific faith could still generally operate their life by the golden rule?
+The question was, don't you think that somebody who does not profess-
+
+[00:26:03] Caller 3 (Sarah):  
+There's so many choices.
+
+[00:26:04] Art Bell:  
+That does not profess a specific faith could still generally operate their life by the golden rule?
 
 [00:26:08] Caller 3 (Sarah):  
 Sir Art.
@@ -263,10 +269,7 @@ Art, I know your time is limited with each caller, so I wanted to say I've been 
 By all means.
 
 [00:30:47] Caller 5:  
-I've got your P.O. box, and I'm going to do it.
-
-[00:30:49] Caller 5:  
-Thank you, Art Bell.
+I've got your P.O. box, and I'm going to do it. Thank you, Art Bell.
 
 [00:30:50] Art Bell:  
 All right. I'll look forward to it. Take care. Thank you. West of the Rockies, you're on the air. Hi. Hello, hello. Going once, twice, three times, gone. East of the Rockies, you're on the air. Good morning. Eddie. Do the wild thing. It's 702-727-1295. First of all, we can't take your last name.
@@ -900,10 +903,10 @@ Good morning.
 I lost my train of thought. I'm sorry.
 
 [01:05:26] Art Bell:  
-Well, you never got it. Actually,
+Well, you never got it.
 
-[01:05:27] Caller 19:  
-I want to comment on that guy that called about a week ago. I thought that was the most hilarious thing I've ever heard in my life.
+[01:05:28] Caller 19:  
+Actually, I want to comment on that guy that called about a week ago. I thought that was the most hilarious thing I've ever heard in my life.
 
 [01:05:37] Art Bell:  
 Which guy are you talking?
@@ -1726,7 +1729,13 @@ Does it seem likely to you, Doctor, that a that the Big Bang is the correct theo
 Well, all the evidence it gets stronger and stronger and stronger the more you look at it. That there's something like the Big Bang. The problem is not with the Big Bang itself; it's with what happens in the first few nanoseconds of the event, and defining precisely what happens at each instant. And they're narrowing in on that. But something close to the way the current standard description of the Big Bang did take place.
 
 [01:59:03] Art Bell:  
-If it's the Big Bang or some modification of the Big Bang, then doesn't it follow that if Roswell really occurred, if there really was a crash at Roswell, or there have been others, or there are others to visit, that any materials gathered would likely, frankly, be very much like the materials we have here on Earth. In other words, all Material sourced from a common,
+If it's the Big Bang or some modification of the Big Bang, then doesn't it follow that if Roswell really occurred, if there really was a crash at Roswell, or there have been others, or there are others to visit, that any materials gathered would likely, frankly, be very much like the materials we have here on Earth. In other words, all-
+
+[01:59:26] Edgar Mitchell:  
+Well, yeah. Well, sure.
+
+[01:59:27] Art Bell:  
+Material sourced from a common point.
 
 [01:59:29] Edgar Mitchell:  
 The the in my own book, I discuss this at considerable length. What really comes out of it is that the Big Bang tells us that all matter is interconnected in some way, and this comes out of an experiment only 12 years ago called the Aspect experiment, or more formally Bell's theorem, which has been tested and proven to be correct. That matter once in connection or correlated with each other remains correlated in some sense, and I trace this up to being responsible for what we experience as our inner experience. Non-locality is the correct term, and we experience our ESP, our intuition, our creativity, as a result of that very fundamental physical relationship that that exists in nature, and it's always existed in nature, and it's responsible for us having our inner experience the way we have them.
@@ -2103,7 +2112,10 @@ But NASA has measured in recent years the ozone depletion, and I find it very di
 Absolutely. The question here is not are the measurements accurate. The question is the meaning and the interpretation. And the evidence continues to mount that these are indeed man-made events, and that they're having a deleterious effect on our whole ecological system. It's affecting the food chain. The measurements are showing that it's affecting the food chain, clear down to the level of the newts, the frogs, the life cycle of the fishes, and so forth, which eventually works its way up to affect us.
 
 [02:33:04] Art Bell:  
-So we should be watching these indicator species, these - very, very carefully, and recognizing that very likely we're causing the problem.
+So we should be watching these indicator species, these-
+
+[02:33:08] Edgar Mitchell:  
+Very, very carefully, and recognizing that very likely we're causing the problem.
 
 [02:33:14] Art Bell:  
 As we take down the forests, the rainforest, and as we venture into places we've never been before, we seem to be getting more ebolas, more mad cow diseases, more viruses that we can't explain and can't deal with. More of the same thing, Doctor.
@@ -2621,7 +2633,7 @@ Oh, that's right.
 And got bumped from the flight because of it. Which, as it turned out, Ken helped get them back. So, as Jim Lovell says, they were blessings come in disguises. But we were pre-flight quarantined to prevent disease from getting into space, and we were post-flight quarantined to keep space disease from getting here. It turns out there wasn't any.
 
 [03:18:04] Art Bell:  
-Obviously, since you were slated for 14, when the problems occurred, 13, I'm sure to have your attention.
+Obviously, since you were slated for 14, when the problems occurred, 13, I'm sure it had your attention.
 
 [03:18:13] Edgar Mitchell:  
 Mm-hmm.
@@ -2796,12 +2808,9 @@ Oh, I was going to ask that. Did it? In other words, it doesn't remain a constan
 No, it starts to warm up a little bit, but the thermal controls then take over and keep you reasonably comfortable.
 
 [03:31:12] Art Bell:  
-All right, back to the phones we go. First-time caller line, you're on the air with Doctor Edgar Mitchell.
+All right, back to the phones we go. First-time caller line, you're on the air with Doctor Edgar Mitchell. Hi.
 
-[03:31:17] Edgar Mitchell:  
-Hi.
-
-[03:31:17] Caller 33:  
+[03:31:18] Caller 33:  
 Hi, I'm calling from Garden Grove. Good morning.
 
 [03:31:19] Art Bell:  
@@ -2813,10 +2822,13 @@ California.
 [03:31:21] Art Bell:  
 All right.
 
+[03:31:22] Edgar Mitchell:  
+Yeah.
+
 [03:31:22] Caller 33:  
 Doctor Mitchell.
 
-[03:31:22] Art Bell:  
+[03:31:23] Edgar Mitchell:  
 Mm-hmm.
 
 [03:31:23] Caller 33:  
@@ -2832,7 +2844,7 @@ What were yours?
 Well, my first thought was, "What am I doing here?" But it's an awesome experience. It's absolutely wonderful if you're an explorer, and that's the way I consider myself.
 
 [03:31:40] Caller 33:  
-Do you remember what you said, though? Your actual personal.
+Do you remember what you said, though? Your actual first words?
 
 [03:31:42] Edgar Mitchell:  
 No, I don't remember what I said. It was probably more. We can go back on the record and check it out.
@@ -3011,10 +3023,10 @@ All right.
 Here's a question I'd like to pose. It's kind of a multifaceted question. I, me, and a friend of mine discussed something about actual artificial intelligence, and I'd like to know if the government, or he, or a group of his comrades have been working on anything like this, artificial intelligence in the form like a cyborg or a robot.
 
 [03:42:20] Art Bell:  
-Well, we were actually discussing that a little earlier, very briefly on that.
+Well, we were actually discussing that a little earlier. Doc-
 
-[03:42:26] Edgar Mitchell:  
-Artificial intelligence is just managing information, and we're being very, very successful at artificial ways, or robotic ways, or computerized ways to manage information. But the real question is, what is the difference between the way the biological organism manages information and a computer chip? I maintain that there's always going to be a difference, but we're getting pretty sophisticated with our artificial intelligence.
+[03:42:24] Edgar Mitchell:  
+Well, you know, very briefly on that. Artificial intelligence is just managing information, and we're being very, very successful at artificial ways, or robotic ways, or computerized ways to manage information. But the real question is, what is the difference between the way the biological organism manages information and a computer chip? I maintain that there's always going to be a difference, but we're getting pretty sophisticated with our artificial intelligence.
 
 [03:42:55] Art Bell:  
 We are, and it's a, an interesting thing to wonder where it's going.

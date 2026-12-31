@@ -191,7 +191,7 @@ Yes, rather disturbing. But I, you know, I think that's a fairly small percentag
 Well, I did notice that even President Clinton finally made reference to Y2K, and he kind of hedged. You know, he kind of hedged. In effect, conceding there may be a problem ahead. So, your scenarios are interesting, and I don't disagree with you. There are certain groups of people out there that literally hope this kind of thing will occur. I think shining the light of day on it will lessen it. Myself, in other words, the more we tell people about what could occur, the more pressure builds to do something about it to ensure it doesn't.
 
 [00:19:54] Joel Skousen:  
-And if we're, if government were taking the stand of denial, which they are not at this point, they're very taking a very proactive role in this. If they were taking the denial stand, then one might suspect that they really wanted something to occur. When you look at, for example, one of the major side effects of Y2K will most certainly be a destabilization of the stock market. In fact, the government is intervening in massive amounts to get this 300 point downturn turned around, including you know backhanded payments to certain big corporations. But churned in $1 billion into the stock market two days ago in order to
+And if we're, if government were taking the stand of denial, which they are not at this point, they're very taking a very proactive role in this. If they were taking the denial stand, then one might suspect that they really wanted something to occur. When you look at, for example, one of the major side effects of Y2K will most certainly be a destabilization of the stock market. In fact, the government is intervening in massive amounts to get this 300 point downturn turned around, including you know backhanded payments to certain big corporations. But churned in $1 billion into the stock market two days ago in order to shore up-
 
 [00:20:30] Art Bell:  
 Oh, I know they do that. That you can almost see the intervention occurring if you watch the ticker during the day. You can see you can if you're smart you can actually sense the moment of intervention.
@@ -203,7 +203,7 @@ And because of that intervention though that does tell you what you see so much 
 Really?
 
 [00:22:02] Joel Skousen:  
-But I think the Y2K will, in effect, destabilize the market. It will take every bit of power they've got to keep these markets up. This, combined with the Asian crisis, has got some very negative fundamentals pulling down on the market. And it doesn't take very much for a ballooned up market to lose public confidence. That's why it's very important to watch what kind of power they've got to continue to.
+But I think the Y2K will, in effect, destabilize the market. It will take every bit of power they've got to keep these markets up. This, combined with the Asian crisis, has got some very negative fundamentals pulling down on the market. And it doesn't take very much for a ballooned up market to lose public confidence. That's why it's very important to watch what kind of power they've got to continue to beef up public-
 
 [00:22:24] Art Bell:  
 Well, a balloon which is particularly blown up past its usual capacity has a very thin skin and it doesn't take much to break it.
@@ -353,7 +353,13 @@ That's right.
 So it's going to be a massive, massive launch.
 
 [00:29:19] Joel Skousen:  
-And even more so with this doctrine, because once Clinton said we're going to absorb a first strike, he's saying we invite you to throw everything at the first launch. Now let me tell you why I think Clinton's doing this.
+And even more so with this doctrine, because once Clinton said we're going to absorb a first strike, he's saying we invite you to throw everything at the first launch. Now let me-
+
+[00:29:27] Art Bell:  
+Yeah.
+
+[00:29:28] Joel Skousen:  
+Let me tell you why I think Clinton's doing this.
 
 [00:29:29] Art Bell:  
 Why?

@@ -392,10 +392,16 @@ Sure.
 I want to know how I can get a copy of your new book.
 
 [00:33:07] Art Bell:  
-I don't have a new book. What do you mean, new book? Well,
+I don't have a new book. What do you mean, new book? Well, wait a minute. Let me-
 
-[00:33:10] Caller 4 (Jeff):  
-Wait a minute. Let me. The art of antennas. You know, where you have the texts that have arcs from and sparks from their Achilles' heels, 10 feet in the air, and what you're doing with that, and how you can bring hams back to the youth.
+[00:33:11] Caller 4 (Jeff):  
+The art of antennas. You know, where you have the techs that have arcs from-
+
+[00:33:15] Art Bell:  
+Oh, please.
+
+[00:33:16] Caller 4 (Jeff):  
+And sparks from their Achilles' heels, 10 feet in the air, and what you're doing with that, and how you can bring hams back to the youth.
 
 [00:33:23] Art Bell:  
 Right. What I'm going to do is I'm going to I'm not going to write a book. Thank you very much. I've got four of those under my belt. Well, I may write another one someday. If I do, I'll give you a hint. It's going to be about time travel. I'm pretty hot on that. But with regard to the antenna, I'm going to put up a website, the old `artbell.com` URL I retain, and I'm going to put something fairly comprehensive up there as soon as I find the right person to host it for me. I don't know anything about HTML. I'm fairly computer savvy, actually, but I've never, you know, bothered to learn about HTML, and I'm not sure I want to. So, I'm waiting until I get the right offer, and then I'll put up a website. International line, you're on the air. Hi. Hello.
@@ -455,7 +461,19 @@ And I'm not like a conspiracy theorist, but I can see kind of a sinister, possib
 So can I.
 
 [00:36:19] Caller 6 (Patrick):  
-I'm out here just a little bit west of Portland, Oregon. I'm a geological range away. I could theoretically get on a ham and talk to you where you are, or maybe somebody in New York State, even conditions are right.
+I'm out here just a little bit west of Portland, Oregon. I'm a geological range away. I could theoretically get on a ham and talk to you where you are.
+
+[00:36:27] Art Bell:  
+Mm-hmm.
+
+[00:36:28] Caller 6 (Patrick):  
+Or maybe somebody in New York State, even.
+
+[00:36:31] Art Bell:  
+Mm-hmm.
+
+[00:36:31] Caller 6 (Patrick):  
+Conditions are right.
 
 [00:36:32] Art Bell:  
 Yes.
@@ -503,7 +521,13 @@ This is Steve from Ontario, Canada.
 Yes.
 
 [00:40:08] Caller 7 (Steve):  
-I'm going to show you another direction that your subject, with the second thing there, is going to be taking you in. Is my daughter twice now has this is back like 10, 12 years ago, maybe even a little further, where she's had babies disappear from her womb. Once the doctor thought she had a miscarriage. Another time, the doctor said that everything was there, the baby was there, and everything. And the next time she went back, everything was there except the baby. And this is happening.
+I'm going to show you another direction that your subject, with the sex thing there, is going to be taking you in.
+
+[00:40:15] Art Bell:  
+Huh.
+
+[00:40:15] Caller 7 (Steve):  
+Is my daughter twice now has this is back like 10, 12 years ago, maybe even a little further, where she's had babies disappear from her womb. Once the doctor thought she had a miscarriage. Another time, the doctor said that everything was there, the baby was there, and everything. And the next time she went back, everything was there except the baby. And this is happening.
 
 [00:40:42] Art Bell:  
 You know, I've heard of this. I've had other people tell this tale, and you're right. That'll open another floodgate. There's all kinds of things associated with this topic that are really strange.
@@ -668,7 +692,25 @@ Well, ultimately, I think that's what will happen. Well, ultimately, that certai
 When the oil runs out, essentially, what happens to the United States? I mean, when you look ahead as a futurist and you see us beginning to run out of oil, do we make some magical change? Is there anything in the wind, or are we just going to run out of oil?
 
 [01:00:38] Richard Heinberg:  
-Well, there's no energy source on the horizon that will permit a simple and easy transition to, you know, running our cars, our, you know, 150 million cars on something else other than petroleum. So we're in for a major change in our way of life. I don't think there's any way around that. People talk about hydrogen cars, for example, but we there are no hydrogen reserves anywhere. You have to make hydrogen from something else, and right now, virtually all commercially produced hydrogen is made from fossil fuels, from natural gas or oil.
+Well, there's no energy source on the horizon that will permit a simple and easy transition to, you know, running our cars, our, you know, 150 million cars on something else other than petroleum. So we're in for a major change in our way of life. I don't think there's any way around that. People talk about hydrogen cars, for example, but-
+
+[01:01:10] Art Bell:  
+Yeah.
+
+[01:01:11] Richard Heinberg:  
+We- there are no hydrogen reserves anywhere. You have to make hydrogen from something else, and-
+
+[01:01:15] Art Bell:  
+That's right.
+
+[01:01:15] Richard Heinberg:  
+Right now, virtually all commercially produced hydrogen is made from fossil fuels, from natural gas or-
+
+[01:01:22] Art Bell:  
+Yes.
+
+[01:01:23] Richard Heinberg:  
+Or oil.
 
 [01:01:24] Art Bell:  
 Something the hydrogen people don't talk a lot about. I do hear talk of using alternative methods like the sun and wind power and so forth.
@@ -1366,14 +1408,14 @@ Right.
 [02:00:57] Caller 10 (Terry):  
 I was wondering if I could give the website so people could look at it. It's-
 
-[02:01:01] Richard Heinberg:  
+[02:01:01] Art Bell:  
 Not on the air. No, you can't.
 
 [02:01:03] Caller 10 (Terry):  
-No?
+No? Okay.
 
 [02:01:03] Art Bell:  
-No, we have a rule against that. But if you want to send me an email, we can get, if it's interesting, we'll get a link up. Okay?
+Actually, no, we have a rule against that. But if you want to send me an email, we can get, if it's interesting, we'll get a link up. Okay?
 
 [02:01:08] Caller 10 (Terry):  
 Okay.
@@ -2237,10 +2279,10 @@ Yes.
 And that's the kind of thing. Those are the kinds of hard choices we need to be making, triage, in a sense.
 
 [02:49:39] Art Bell:  
-And that's the message in The Party's Over, right?
+And that's the message in The Party's Over.
 
 [02:49:42] Richard Heinberg:  
-Yeah,
+Right. Yeah, in the-
 
 [02:49:42] Art Bell:  
 People can get this on Amazon, places like that?

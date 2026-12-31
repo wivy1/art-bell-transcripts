@@ -2033,7 +2033,7 @@ And this, of course, was before E911, which is enhanced 911, where the- Where as
 They knew-
 
 [01:18:12] Leland Gregory:  
-Displayed on the monitor. They know exactly where it is.
+It's displayed on the monitor. They know exactly where it is.
 
 [01:18:14] Art Bell:  
 They know where you are, yeah.
@@ -3545,10 +3545,7 @@ And tried to find out, yeah. And he probably did. There's a lot of calls, like y
 When is the next?
 
 [01:53:29] Leland Gregory:  
-When is the next earthquake? We had one guy that called every five minutes, saying, "When's the next earthquake going to happen?" She said, "Sir, we don't have that kind of information." He'd call back. "You guys have got to know. You're the 911 center, right?" "Yeah." "Well, you got to know, when's the next earthquake?" She said, "Sir, we really don't know. We really can't tell when the next earthquake's going to be." He kept calling back. Finally, the operator said... He said, "When's the next earthquake?" She said, "It's going to be in five minutes. Hold on."
-
-[01:53:57] Leland Gregory:  
-You know?
+When is the next earthquake? We had one guy that called every five minutes, saying, "When's the next earthquake going to happen?" She said, "Sir, we don't have that kind of information." He'd call back. "You guys have got to know. You're the 911 center, right?" "Yeah." "Well, you got to know, when's the next earthquake?" She said, "Sir, we really don't know. We really can't tell when the next earthquake's going to be." He kept calling back. Finally, the operator said... He said, "When's the next earthquake?" She said, "It's going to be in five minutes. Hold on." You know?
 
 [01:54:01] Art Bell:  
 Well, it takes a village.

@@ -187,7 +187,13 @@ Well, you're also able to hear it there in Hawaii. I don't know if you knew that
 Oh, I didn't know that.
 
 [00:14:34] Art Bell:  
-Oh yes, you can hear it right there. At any rate, so you were an astronaut, eh?
+Oh yes, you can hear it right there.
+
+[00:14:37] Dr. Brian O'Leary:  
+Great!
+
+[00:14:37] Art Bell:  
+At any rate, so you were an astronaut, eh?
 
 [00:14:39] Dr. Brian O'Leary:  
 Yeah, that's not really. That's certainly an impressive credential. I was in the astronaut program in 1967 and '68, and that was just of course that was during the Apollo program, and I was appointed to go to Mars. I had just completed my PhD work at Berkeley about Mars, and I was selected as an astronaut to go to Mars, and then cut it out from the program, and when that happened, I
@@ -798,10 +804,10 @@ I have met Dennis a couple of times. Actually, I met him in Las Vegas, of all pl
 Have you seen any of his prototype? Have you seen?
 
 [01:12:15] Dr. Brian O'Leary:  
-No, I haven't personally visited him or seen his prototypes. No, I have visited Troy Reed in Oklahoma and a number of other American inventors. Some of whom did not want to be reported in my book at all, which initially surprised me. But then I later discovered yes, if anybody wants to be discreet in this country, that's the way you have to be, and that's one of the reasons
+No, I haven't personally visited him or seen his prototypes. No, I have visited Troy Reed in Oklahoma and a number of other American inventors. Some of whom did not want to be reported in my book at all, which initially surprised me. But then I later discovered yes, if anybody wants to be discreet in this country, that's the way you have to be, and that's one of the reasons why Japan is moving ahead of us.
 
-[01:12:38] Caller 4:  
-Why Japan is moving ahead of us. Now I'm told that the government is very active in discouraging these free energy devices. I'm even told that people have been put in jail like Dennis Lee, and people have been sabotaged.
+[01:12:40] Caller 4:  
+Now I'm told that the government is very active in discouraging these free energy devices. I'm even told that people have been put in jail like Dennis Lee, and people have been sabotaged.
 
 [01:12:55] Dr. Brian O'Leary:  
 Yes, there has been there have been innumerable suppression tactics and techniques used against many of these people, and it's very sad. A lot of the most the brightest and best inventors have become expatriated because they found no atmosphere conducive to doing research here. For example, Bruce DePalma, the inventor of the N machine, former MIT faculty member and free energy inventor, is now in New Zealand. He had to leave the country pretty much because there really was no support for his work here.
@@ -918,10 +924,16 @@ All right, Doctor?
 Yeah, I would say that Hoagland's scenario is one of many, many parallel scenarios, any one of which might trigger the others.
 
 [01:17:53] Art Bell:  
-All right, that's not
+All right, on that-
 
 [01:17:54] Dr. Brian O'Leary:  
-So exciting about our time. All right. And I don't know whether I necessarily support that as the initial triggering event, but we are in for a paradigm shift, and I, boy, my trilogy of books amply describe that. I, the evidence is just so abundant. I think that's the good news. The bad news is that this chaotic transitional period is very queasy. It's almost like we, we inhabit these two realities at once.
+And that's what's so exciting about our time.
+
+[01:17:56] Art Bell:  
+All right.
+
+[01:17:57] Dr. Brian O'Leary:  
+And I don't know whether I necessarily support that as the initial triggering event, but we are in for a paradigm shift, and I, boy, my trilogy of books amply describe that. I, the evidence is just so abundant. I think that's the good news. The bad news is that this chaotic transitional period is very queasy. It's almost like we, we inhabit these two realities at once.
 
 [01:18:19] Art Bell:  
 All right, hold it right there for a moment. We'll be right back to you. For several months now, we have been literally preaching to you, Doctor O'Leary. Back to the phone lines for a second. East of the Rockies, you're on the air. Hello. Hello there. Goodbye. West of the Rockies, you're on the air with Doctor O'Leary. Hello.
@@ -966,10 +978,10 @@ Yeah, I'm glad to be back, too. All right. I listen. Before we get back into whe
 Well, that didn't happen to me. I wish it had, of course. And but in a way, maybe it's good because it means I'm being just totally honest. That there really is nothing that I know that they told me. And I did. It's interesting because you know I mentioned just before the break that this group called the Starlight Coalition, which was convened by Laurance Rockefeller and Steven Greer,
 
 [01:22:59] Art Bell:  
-Apollo
+Oh.
 
 [01:23:00] Dr. Brian O'Leary:  
-14 astronaut Ed Mitchell, and a number of other people. And the committee asked me on their behalf to write the astronauts that I knew and to ask them just point blank, directly, in a friendly way, did Did you see anything?
+Apollo 14 astronaut Ed Mitchell, and a number of other people. And the committee asked me on their behalf to write the astronauts that I knew and to ask them just point blank, directly, in a friendly way, did Did you see anything?
 
 [01:23:15] Art Bell:  
 Yes.

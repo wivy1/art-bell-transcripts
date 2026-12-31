@@ -293,7 +293,7 @@ It certainly is. I'm Art Bell, and we are, I believe, doing a commercial radio f
 I'm still here.
 
 [00:21:51] Art Bell:  
-All right. This is absolutely amazing. Another thing that we have all been wondering, and there may not be an answer for it, you're at the bottom of the world, and the satellites that would allow communications are geosynchronous at the equator, and so I can't imagine how you're talking to me, Mike.
+All right. All right. This is absolutely amazing. Another thing that we have all been wondering, and there may not be an answer for it, you're at the bottom of the world, and the satellites that would allow communications are geosynchronous at the equator, and so I can't imagine how you're talking to me, Mike.
 
 [00:22:13] Mike:  
 Well, I don't understand it myself. I mentioned in my email that in terms of some of the technical parts of the whole situation down here, I'm fairly ignorant. I show up, I make some good food, and go home most days. I try to learn what I can, but things like satellite placement are a bit beyond my scope.
@@ -611,9 +611,15 @@ Then we started talking about the events over Arkansas, and pieces are slowly bu
 A white, a white powdery substance.
 
 [00:48:29] Peter Davenport:  
-Yep, and there was also some kind of. They called it magenta powder. I don't know much about colors. I presume magenta is close to purple. What the nature of that was, I don't know, but as a consequence of the program we did last week with that delightful young gal whose name was Jane on the radio, and Al Collier. We have gotten a gob of reports from people from Oklahoma, from Kansas, from Missouri, from Southwest Arkansas, and just today we got a report from a gentleman who is in Memphis. In fact, if we have time before the bottom of the hour, I'd like to play his the cut I got with this guy. He got a good look at the object at 8:45 or 8:46 that Thursday night. This is just two weeks ago, the 9th of March again, and he asserts, and he had a very good look at this object, that the object he saw slowed down and then momentarily dimmed, and then it brightened up considerably, to brighter than it had been when he first saw it, and it accelerated to the north. And we now have evidence that there were at least four, and I'm beginning to think now perhaps five aerial events between 8 p.m. that Thursday night and 11:45. 8:26 seen from Derby. I may have erred on the time when I reported that last week. It was 8:26, not 8:46, I believe. Then 8:46, 20 minutes later, 10 o'clock, and 11:45. To the best of my, and also we just got a fascinating written report from a couple. They live just 4 miles south of the Missouri border, who were standing outside looking at the night sky, at about seven minutes past ten, and the whole area lit up, much the way Jane described it last week. It turned silver, not green. The trees weren't green, they were silver. Wow. That is bright light.
+Yep, and there was also some kind of. They called it magenta powder. I don't know much about colors. I presume magenta is close to purple. What the nature of that was, I don't know, but as a consequence of the program we did last week with that delightful young gal whose name was Jane on the radio, and Al Collier. We have gotten a gob of reports from people from Oklahoma, from Kansas, from Missouri, from Southwest Arkansas, and just today we got a report from a gentleman who is in Memphis. In fact, if we have time before the bottom of the hour, I'd like to play his the cut I got with this guy. He got a good look at the object at 8:45 or 8:46 that Thursday night. This is just two weeks ago, the 9th of March again, and he asserts, and he had a very good look at this object, that the object he saw slowed down and then momentarily dimmed, and then it brightened up considerably, to brighter than it had been when he first saw it, and it accelerated to the north. And we now have evidence that there were at least four, and I'm beginning to think now perhaps five aerial events between 8 p.m. that Thursday night and 11:45. 8:26 seen from Derby. I may have erred on the time when I reported that last week. It was 8:26, not 8:46, I believe. Then 8:46, 20 minutes later, 10 o'clock, and 11:45. To the best of my, and also we just got a fascinating written report from a couple. They live just 4 miles south of the Missouri border, who were standing outside looking at the night sky, at about seven minutes past ten, and the whole area lit up, much the way Jane described it last week. It turned silver, not green. The trees weren't green, they were silver.
 
-[00:50:37] Art Bell:  
+[00:50:36] Art Bell:  
+Wow.
+
+[00:50:36] Peter Davenport:  
+That is bright light.
+
+[00:50:38] Art Bell:  
 Yes, it is.
 
 [00:50:38] Peter Davenport:  
@@ -2479,8 +2485,8 @@ Ah, that's nice. Thank you, dear.
 [02:45:08] Caller 7:  
 You're welcome. Bye-bye.
 
-[02:45:08] Art Bell:  
-See you later. That's one of the sadder experiences of my life that I don't care to repeat. And he gave us a whole. But we have it stored in a bottle. You have stored in a bottle. This cayenne stuff is so strong that you dare not even get a little bit of it on your hand or nose or God help you, your eye or anything like that. I mean, this is dangerous stuff. Really dangerous stuff. And when you do use it in chili. You use like a lot of chili and about a half a teaspoon of this stuff, and even then, you're risking internal Armageddon. The Wildcard line, you're on the air. Hello.
+[02:45:09] Art Bell:  
+Yeah, see you later. That's one of the sadder experiences of my life that I don't care to repeat. And he gave us a whole. But we have it stored in a bottle. You have stored in a bottle. This cayenne stuff is so strong that you dare not even get a little bit of it on your hand or nose or God help you, your eye or anything like that. I mean, this is dangerous stuff. Really dangerous stuff. And when you do use it in chili. You use like a lot of chili and about a half a teaspoon of this stuff, and even then, you're risking internal Armageddon. The Wildcard line, you're on the air. Hello.
 
 [02:45:52] Caller 8:  
 Hey, Art.

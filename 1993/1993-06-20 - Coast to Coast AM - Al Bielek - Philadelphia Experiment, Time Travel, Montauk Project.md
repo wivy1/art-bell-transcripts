@@ -171,7 +171,7 @@ Very true, and even without cooking, you have frequencies which will affect the 
 Over long term as well?
 
 [00:21:33] Al Bielek:  
-Long term or short term? The window frequency, short term. That, of course, isn't modern data, and it's all a result of the thorough experiment and with the aftermath and all of the studies that were made,
+Long term or short term? The window frequency, short term. That, of course, isn't modern data, and it's all a result of the Philadelphia Experiment and with the aftermath and all of the studies that were made,
 
 [00:21:45] Art Bell:  
 I don't want to get too technical on everybody, Al. But I would be interested. What kind of frequency range are you talking about when you say window frequencies?
@@ -811,7 +811,7 @@ I'm gonna have a really hard time believing this. How come we don't own the worl
 All right, that is actually that's a very good question, Mr. Bielek. With this kind of technology that you say now is down to the point of a backpack and an individual becoming invisible, we are more or less own the world.
 
 [01:31:06] Al Bielek:  
-Well, that depends upon who you consider is owning it, because you then get into a political arena involving who is really running the show in terms of a super secret government who manipulated much of this technology. At least in the later phases, it did not in terms of the Philadelphia Experiment because that was a homegrown experiment involving the Institute for Advanced Study in the Navy, but then it got into the phases after 1947. You then start running into political considerations, the UFO problem, a group called MJ-12, and the secret government. And the secret government is determined to have a one-world government, the so-called New World Order, which I'm sure everybody's heard the term promulgated by Bush and company.
+Well, that depends upon who you consider is owning it, because you then get into a political arena involving who is really running the show in terms of a super secret government who manipulated much of this technology, at least in the later phases. They did not in terms of the Philadelphia Experiment because that was a homegrown experiment involving the Institute for Advanced Study in the Navy, but then it got into the phases after 1947. You then start running into political considerations, the UFO problem, a group called MJ-12, and the secret government. And the secret government is determined to have a one-world government, the so-called New World Order, which I'm sure everybody's heard the term promulgated by Bush and company.
 
 And this is the real gist of it: the secret government. They have control of all of the technology. We no longer, as a nation, really control all of that technology. We no longer, as a nation, have the kind of authority and position we once had.
 
@@ -1325,7 +1325,7 @@ Well, if you go into classical electromagnetism, you're going to find that there
 I'd just like to know the name of the set of the equations.
 
 [02:06:03] Al Bielek:  
-I couldn't give you all of that.
+I couldn't give you all of that information.
 
 [02:06:04] Caller 12:  
 Okay, but that's fine because the name is Maxwell's equations, which probably any sophomore in physics now understands.
@@ -1361,7 +1361,7 @@ All right. Out of state, you're on the air with Al Bielek in Phoenix. Good morni
 Yes. Questions for your guests. So then the government can send someone into the future to learn anything they want, I would suppose. And what would the aliens think about humans having such capabilities now?
 
 [02:08:25] Al Bielek:  
-Well, in terms of that, they were part and parcel of the Montauk Project, so that they were in this sense aiding and abetting the project. They were assisting in terms of the Montauk Project in terms of the more standardized time travel. That was not alien technology. That was homegrown technology here on Earth. The Germans prior to the end of World War II had functioning time machines. Dr. Neumann had one in the laboratory in '44, and the work that's been done since then after the war was over, has important and strictly homegrown technology that is Earth technology, and in a larger sense, there has been contributions by aliens because of the agreement and the treaty that was made in 1954 with Eisenhower.
+Well, in terms of that, they were part and parcel of the Montauk Project, so that they were in this sense aiding and abetting the project. They were assisting in terms of the Montauk Project in terms of the more standardized time travel. That was not alien technology. That was homegrown technology here on Earth. The Germans prior to the end of World War II had functioning time machines. Dr. Neumann had one in the laboratory in '44, and the work that's been done since then after the war was over, has in part been strictly homegrown technology that is Earth technology, and in a larger sense, there has been contributions by aliens because of the agreement and the treaty that was made in 1954 with Eisenhower.
 
 [02:09:14] Art Bell:  
 All right, caller.

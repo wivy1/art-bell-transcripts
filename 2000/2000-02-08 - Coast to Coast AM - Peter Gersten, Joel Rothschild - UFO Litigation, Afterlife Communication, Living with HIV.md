@@ -269,13 +269,13 @@ Yeah, same document.
 Yeah.
 
 [00:22:38] Peter Gersten:  
-Basically, it has component search results. One box says records found, and the other box says no records. So what you have in the records found box is an X that is blocked over, and in the no records box is an X. Now, of course, they would have to check the records found box first. Would there be no reason to check it after the no records? You know. So for some reason they checked that, crossed it out, then checked the no records. Now I don't know why it's a regular form. Why they didn't just destroy the form and start over again, with it with a clean copy. But it's funny because this judge was so open to my arguments, he was very sharp. He was an independent thinker, and usually, I can use a comparison in a criminal case when you sum up the summations, the closing arguments. You're supposed to confine yourself to the evidence that was introduced at trial, and not go outside of the evidence and make all kinds of inferences. Sure. Well, it's the same thing in the argument before the federal judge. I was supposed to confine myself to my responses that I had made, my arguments on paper in response to the summary judgment motion, and comment on that, argue those points, and not argue points that weren't in those papers. But in referring, it's funny. I think I'm hanging out with Richard too much. In referring to this SD Form 472, where it initially had record found checked and then crossed out, then no record. I said to the judge, "Judge, there is some belief that within the Department of Defense there are the good guys for disclosure and the bad guys who are for secrecy, and maybe, maybe this is some type of message from the good guys that they're off record." You're right.
+Basically, it has component search results. One box says records found, and the other box says no records. So what you have in the records found box is an X that is blocked over, and in the no records box is an X. Now, of course, they would have to check the records found box first. Would there be no reason to check it after the no records? You know. So for some reason they checked that, crossed it out, then checked the no records. Now I don't know why it's a regular form. Why they didn't just destroy the form and start over again, with it with a clean copy. But it's funny because this judge was so open to my arguments, he was very sharp. He was an independent thinker, and usually, I can use a comparison in a criminal case when you sum up the summations, the closing arguments. You're supposed to confine yourself to the evidence that was introduced at trial, and not go outside of the evidence and make all kinds of inferences. Sure. Well, it's the same thing in the argument before the federal judge. I was supposed to confine myself to my responses that I had made, my arguments on paper in response to the summary judgment motion, and comment on that, argue those points, and not argue points that weren't in those papers. But in referring, it's funny. I think I'm hanging out with Richard too much. In referring to this SD Form 472, where it initially had record found checked and then crossed out, then no record. I said to the judge, "Judge, there is some belief that within the Department of Defense there are the good guys for disclosure and the bad guys who are for secrecy, and maybe, maybe this is some type of message from the good guys that they're off record."
 
 [00:24:26] Art Bell:  
-You've been hanging out with Richard Dulo. I know,
+You're right. You've been hanging out with Richard too long.
 
 [00:24:28] Peter Gersten:  
-Right?
+I know, right?
 
 [00:24:29] Art Bell:  
 That was good, though.
@@ -545,14 +545,18 @@ Yeah,
 So I was as skeptical as anybody could be, and I went along with the pact to pass it.
 
 [00:53:34] Art Bell:  
-That's not even skeptical. If you're a, you know,
+That's not even skeptical. If you're a, you know, you're just-
 
 [00:53:37] Joel Rothschild:  
 I was a doubter.
 
 [00:53:38] Art Bell:  
-Yeah. Well, no faith.
+Yeah. Well-
 
+[00:53:40] Joel Rothschild:  
+No faith.
+
+[00:53:41] Art Bell:  
 Well, if you're an atheist, actually, you almost don't you almost have faith? There is no God. Doesn't it go beyond just simple skepticism?
 
 [00:53:49] Joel Rothschild:  
@@ -978,16 +982,22 @@ Yeah, and they had made the pact that whoever died first would try to signal the
 Yeah, this L.A. Times article, and sure enough, you know what happened? They brought up a Mason's ring.
 
 [01:26:48] Joel Rothschild:  
-Right,
+Right. It was the father's ring.
 
-[01:26:48] Art Bell:  
-It was the father's ring that belonged. Yeah, now that's so that's so incredibly unlikely.
+[01:26:50] Art Bell:  
+That belonged- Yeah, now that's so-
+
+[01:26:53] Joel Rothschild:  
+What are the chan-
+
+[01:26:54] Art Bell:  
+That's so incredibly unlikely.
 
 [01:26:54] Joel Rothschild:  
 Right,
 
 [01:26:55] Art Bell:  
-They had made just like we're talking about right now. This is in today's news.
+They had made a pact just like we're talking about right now. This is in today's news.
 
 [01:26:59] Joel Rothschild:  
 Exactly,
@@ -1827,10 +1837,10 @@ It happen to you?
 Ah, that's kind of hard for me to say though because I have a- I know there's one woman who passed away from having cancer, and the only regret that I have is I never really got to know her, and so I can't really really answer answer that, but I was just wondering, you know, for any close friends or family, if any good things would happen afterwards.
 
 [02:17:32] Joel Rothschild:  
-The only time I ever heard of anything like that was tonight on your show, Art. The guy that called and said that was the first time I've ever heard of anything like that. Well,
+The only time I ever heard of anything like that was tonight on your show, Art. The guy that called and said that was the first time I've ever heard of anything like that.
 
 [02:17:40] Art Bell:  
-Where there's one, there'll be more.
+Well, where there's one, there'll be more.
 
 [02:17:41] Joel Rothschild:  
 Yeah, and in my particular case, yes, that was the case.
@@ -2067,7 +2077,13 @@ And I felt you. I thought this guy really wrote from the heart because when I wa
 Try to be straightforward.
 
 [02:37:31] Caller 14:  
-It came right off the page as though I was talking with you. We, you know, and I thought how ironic. I really lived close to this guy, and I might have met him at some point, you know. And one time, about eight years ago, when my niece died in Germany, she was in the navy. She was 22, and she hit a tree and died. I woke up and knew. And when they called me, and they say we're having a hard time getting the body into the country from Germany through all the difficulties they had with the navy and all the you know the red tape. And I heard her voice. I was standing in my room, and she said, "I'll be home in seven days." I'll be, and she told me when and where and what. And I called my mother, and she says, "Oh no, that's impossible. We tried doing that, and they said it couldn't happen." I said, "She's going to be there at this time," and it happened. Signals. That was a very unexplainable thing.
+It came right off the page as though I was talking with you. We, you know-
+
+[02:37:36] Joel Rothschild:  
+Thank you.
+
+[02:37:36] Caller 14:  
+And I thought how ironic. I really lived close to this guy, and I might have met him at some point, you know. And one time, about eight years ago, when my niece died in Germany, she was in the navy. She was 22, and she hit a tree and died. I woke up and knew. And when they called me, and they say we're having a hard time getting the body into the country from Germany through all the difficulties they had with the navy and all the you know the red tape. And I heard her voice. I was standing in my room, and she said, "I'll be home in seven days." I'll be, and she told me when and where and what. And I called my mother, and she says, "Oh no, that's impossible. We tried doing that, and they said it couldn't happen." I said, "She's going to be there at this time," and it happened. Signals. That was a very unexplainable thing.
 
 It happened to me, and I did hear a voice, and it did come to me like that. And I didn't try to go against it. I just went with it and told the people I needed to be told, and it did happen. You know how do you explain these things?
 
@@ -2279,10 +2295,10 @@ I just wanted to comment on a caller, the gentleman you had earlier this evening
 Oh yes,
 
 [02:53:13] Caller 18 (Richard):  
-All the news broadcasts had it on and everything like that. And two days later, you didn't hear anything else about it. Ah,
+All the news broadcasts had it on and everything like that. And two days later, you didn't hear anything else about it.
 
 [02:53:21] Art Bell:  
-yes, and to continue that story, then about two months, I think two or three months went by, and you heard nothing at all. Then all of a sudden, one night, all three networks had the story full tilt boogie on the evening news.
+Ah, yes, and to continue that story, then about two months, I think two or three months went by, and you heard nothing at all. Then all of a sudden, one night, all three networks had the story full tilt boogie on the evening news.
 
 [02:53:38] Caller 18 (Richard):  
 Right, right. They didn't say anything else about that, and you know we have two major military bases, Air Force bases here in Tucson. We have Davis-Monthan Air Force Base, and then there's a Luke Air Force Base in Phoenix. And to me, it just seems odd that the fact that they had this huge thing in the sky, it was on all the radio stations, and yet there was no possible way that any of the military could have known anything about it. I mean, there's got to be something going on there.
@@ -2597,10 +2613,10 @@ Well, she's referring to him as if, as in the father of Jesus Christ.
 Yes.
 
 [03:05:27] Caller 22:  
-You know, and there's nothing wrong with that. I just she touched on something about Pope John Paul II leaving leaving the Vatican or passing away, and I've come across some interesting information that corroborates that. Actually, oh,
+You know, and there's nothing wrong with that. I just she touched on something about Pope John Paul II leaving leaving the Vatican or passing away, and I've come across some interesting information that collaborates that, actually.
 
 [03:05:44] Art Bell:  
-Now you're you're agreeing?
+Oh, now you're agreeing?
 
 [03:05:46] Caller 22:  
 No, just just the part about the pope.
@@ -2651,7 +2667,13 @@ Las Vegas.
 Yes, sir.
 
 [03:06:37] Caller 23 (Don):  
-And I listened to your show since I saw the article before Christmas in the paper Sun, and I bought the radio, which the crank, and I bought that book about childhood Jesus. Now, ever I thought and talked to you about the experience you had in France of being jerked out of your body, sent through the air, 2,000 miles an hour.
+And I listened to your show since I saw the article before Christmas in the paper-
+
+[03:06:44] Art Bell:  
+Uh-huh.
+
+[03:06:45] Caller 23 (Don):  
+Sun, and I bought the radio, which the crank, and I bought that book about childhood Jesus. Now, ever I thought and talked to you about the experience you had in France of being jerked out of your body, sent through the air, 2,000 miles an hour.
 
 [03:07:01] Art Bell:  
 No, I didn't say an any miles per hour
@@ -3089,16 +3111,22 @@ And I was saying that there's no such thing as a hell. And I'll be real quick ri
 Maybe you weren't dying,
 
 [03:17:36] Caller 28:  
-right? Well, I think it was an experience. I was I spent three days on the other side in heaven, and so I know for a fact. No, wait a minute now.
+right? Well, I think it was an experience. I was I spent three days on the other side in heaven, and so I know for a fact-
 
 [03:17:48] Art Bell:  
+No, no, wait a minute now.
+
+[03:17:49] Caller 28:  
+What's that?
+
+[03:17:49] Art Bell:  
 Wait a minute. You're telling me you experienced nothing, and in the next breath, you're telling me you spent three days on the other side.
 
 [03:17:57] Caller 28:  
-Well, it was an experience. You know, you were saying it was death, or maybe I wasn't experiencing death, but it was an experience for three days. Well,
+Well, it was an experience. You know, you were saying it was death, or maybe I wasn't experiencing death, but it was an experience for three days.
 
 [03:18:06] Art Bell:  
-what exactly do you remember?
+Well, what exactly do you remember?
 
 [03:18:09] Caller 28:  
 What I remember was I was brought into ICU in a hospital. Right. I was in a bed for three days. What I remember was.

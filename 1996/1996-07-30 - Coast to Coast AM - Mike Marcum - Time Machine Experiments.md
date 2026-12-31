@@ -212,7 +212,10 @@ Well, I was planning on doing each one of these. Like I was going to get try to 
 In other words, you're going to hook the secondary of one to the primary of the next?
 
 [00:10:23] Mike Marcum:  
-No, I wasn't going to do something like that because they'd probably explode, Ben. But that's a good point.
+No, I wasn't going to do something like that because they'd probably explode then, but-
+
+[00:10:26] Art Bell:  
+I guess. A good point.
 
 [00:10:27] Mike Marcum:  
 Yeah,
@@ -221,7 +224,7 @@ Yeah,
 They sure might.
 
 [00:10:28] Mike Marcum:  
-No, what I did was I paralleled parallel to primary coil and series to secondary.
+No, what I did was I paralleled the primary coil and series the secondaries.
 
 [00:10:33] Art Bell:  
 Ah, okay. So you liberated the transformers. Now, those things must be awful. How heavy are they?
@@ -389,13 +392,16 @@ Okay. This was all okay.
 Or did they stand outside with a bullhorn saying, "You're surrounded, Marcum"?
 
 [00:15:20] Mike Marcum:  
-Okay. Basically, the incident with the BB gun happened about, if I remember right, about 2 o'clock. This was on Sunday. This I happened around two. Then the guy, the cop, comes next with a BB gun about six. Then at 11 o'clock that night, they come in. They just walk right in with a search warrant.
+Okay. Basically, the incident with the BB gun happened about, if I remember right, about 2 o'clock. This was on Sunday. This I happened around two. Then the guy, the cop, comes next with a BB gun about six. Then at 11 o'clock that night, they come in. They just walk right in with a search warrant. So-
 
 [00:15:36] Art Bell:  
-So. Walk right in, huh?
+Walk right in, huh?
 
 [00:15:37] Mike Marcum:  
-Yeah, because door was open. They just opened, came right in.
+Yeah, 'cause-
+
+[00:15:38] Art Bell:  
+The door was open, they just opened, came right in?
 
 [00:15:41] Mike Marcum:  
 Yep.
@@ -776,7 +782,7 @@ That's a big one. And you get what four forty primary out of that?
 Yeah.
 
 [00:26:05] Art Bell:  
-Uh huh. Now transformers. You need to get the voltage high, right, for the generator?
+Uh huh. Now transformers. You need to get the voltage high, right, for the Ja-
 
 [00:26:12] Mike Marcum:  
 Yeah, I got that made too.
@@ -785,10 +791,13 @@ Yeah, I got that made too.
 You do?
 
 [00:26:15] Mike Marcum:  
-Yeah.
+Yeah. Basically, heck, I've had-
 
-[00:26:16] Mike Marcum:  
-Basically, heck, I've had last time you showed. I had, well, I've had some help, quite a bit, actually.
+[00:26:19] Art Bell:  
+How-
+
+[00:26:20] Mike Marcum:  
+Since I was last on your show, I had, well, I've had some help, quite a bit, actually.
 
 [00:26:24] Art Bell:  
 How big a transformer do you have?
@@ -1278,7 +1287,7 @@ Thank you, WTAZ. I've been looking for this song. The people at WTAZ sent me bac
 [00:42:57] Art Bell:  
 Yes.
 
-[00:42:59] Art Bell:  
+[00:43:04] Art Bell:  
 All right. I have as my guest, Madman Marcum, Mike Marcum, actually, who began by building a simple Jacob's ladder controlled by a laser, which, if I recall correctly, he took out of a laser disc machine. He threw a screw through it. It disappeared. Then he moved on up, borrowed, stole, actually, transformers from the power company got arrested just short of his gigantic experiment. Now there have been many developments, and he has done the most incredible job. He's got a garage now, a laboratory, where he has built what he believes to be a time machine, and it's big. I mean, the scale of this thing is massive, and we'll catch up on that in a second. Then we'll launch into the phones and let you talk to him while he's still here in this time frame. Honor it.
 
 [00:44:03] Art Bell:  
@@ -3169,14 +3178,20 @@ That'd be a bad. You wouldn't want that,
 [01:51:03] Caller 20:  
 Like Pandora's box, possibly.
 
-[01:51:05] Mike Marcum:  
-Yeah.
+[01:51:05] Art Bell:  
+Yeah. Yeah.
 
 [01:51:06] Mike Marcum:  
-Like somebody from the other side sneaks through back here.
+Like somebody from the other side sneak through back to here?
 
 [01:51:08] Caller 20:  
-Yeah, just on coincidence of the space where it opened, or something. Where something could be going through that space where it opened.
+Yeah, just on coincidence of the space where it opened.
+
+[01:51:10] Art Bell:  
+Or something, worse yet-
+
+[01:51:12] Caller 20:  
+Like something could be going through that space where it opened.
 
 [01:51:15] Mike Marcum:  
 Yeah, that could be true. Like open right in front of an airplane or something.

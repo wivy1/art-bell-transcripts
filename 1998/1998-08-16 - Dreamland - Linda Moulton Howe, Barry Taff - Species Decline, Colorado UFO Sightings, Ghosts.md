@@ -92,7 +92,7 @@ Well, now switching gears to unusual phenomena and unidentified sky objects, I t
 All right. Now, this is a minister you're going to hear from.
 
 [00:18:54] Larry Riesel (recording):  
-Well, as we're sitting there facing to the west, then it would be more to our southwest, probably about 10 to 15 miles away from us. We watched this orange object come up over these bluffs, these mesas, probably about oh 50 feet above these bluffs, and then wink out. And then again, about another 15 minutes, did it again. And it would be it hang there stationary for a while. It was kind of looked like a molten orange liquid. And as when it went down again, you could see an arc of orange light behind one of the mazes of the bluff.
+Well, as we're sitting there facing to the west, then it would be more to our southwest, probably about 10 to 15 miles away from us. We watched this orange object come up over these bluffs, these mesas, probably about oh 50 feet above these bluffs, and then wink out. And then again, about another 15 minutes, did it again. And it would be it hang there stationary for a while. It was kind of looked like a molten orange liquid. And as when it went down again, you could see an arc of orange light behind one of the mesas of the bluff.
 
 [00:19:39] Linda Moulton Howe (recording):  
 And it just repeated this half a dozen times.
@@ -173,16 +173,46 @@ And the orange object winks out, and the next thing I know, it's probably 20,000
 Well, from your sky watches the last couple of years, what was the other most astonishing thing you've seen?
 
 [00:22:13] Nona (recording):  
-Same area, okay. You just have to see the area to know it's very remote. It was one of these orange globes that we see. Only it was to me it was not round. These orange globes that we see so near prominent around here. This was more oval shaped, and it wasn't as orangey; it was just a light, and it had no nothing. I mean, it there was no things on it, you know, no no lights. I think it was just a glow. But the thing that when it looked like these little twinkling lights just flew out of it was coming out, and they were going in this direction, if I remember correctly. Okay, they came out the south door. Okay, we'll call it like the thing had a door on it. Came out of the south door, circled around, and went to the north. All these little lights, and I don't know how many. I didn't count them.
+Same area, okay. You just have to see the area to know it's very remote. It was one of these orange globes that we see. Only it was to me it was not round. These orange globes that we see so- they're prominent around here.
+
+[00:22:25] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:22:26] Nona (recording):  
+This was more oval shaped.
+
+[00:22:29] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:22:29] Nona (recording):  
+And it wasn't as orangey; it was just a light.
+
+[00:22:32] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:22:32] Nona (recording):  
+And it had no nothing. I mean, it there was no things on it, you know, no no lights, anything. It was just a glow.
+
+[00:22:40] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:22:41] Nona (recording):  
+But the thing that when it looked like these little twinkling lights just flew out of it was coming out, and they were going in this direction, if I remember correctly. Okay, they came out the south door. Okay, we'll call it like the thing had a door on it. Came out of the south door, circled around, and went to the north. All these little lights, and I don't know how many. I didn't count them.
 
 [00:23:01] Linda Moulton Howe (recording):  
-But more than half a dozen.
+Mm-hmm. But more than half a dozen?
 
 [00:23:03] Nona (recording):  
-Oh yeah, yeah, a lot.
+Oh yeah, yeah.
 
-[00:23:06] Linda Moulton Howe (recording):  
-Yeah. And what happened to the orange glowing thing after the little twinkly lights?
+[00:23:05] Linda Moulton Howe (recording):  
+A lot.
+
+[00:23:05] Nona (recording):  
+Yeah.
+
+[00:23:09] Linda Moulton Howe (recording):  
+And what happened to the orange glowing thing after the little twinkly lights?
 
 [00:23:13] Nona (recording):  
 After a while, it blinked out.

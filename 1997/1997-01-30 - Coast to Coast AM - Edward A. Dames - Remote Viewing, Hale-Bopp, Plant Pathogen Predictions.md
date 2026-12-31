@@ -530,10 +530,13 @@ Mm-hmm.
 All right. Now, the entire Courtney Brown affair, it has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
 
 [00:49:02] Ed Dames:  
-Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
+Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and I enjoyed- I enjoy, as always, talking about my work. It's very interesting.
 
-[00:50:36] Ed Dames:  
-I enjoyed I enjoy as always talking about my work. It's very interesting. And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, "I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what Courtney has done is he's taken away people's hope because this gave people a great deal of hope. Just like that young man, someone told him that this could be done. They knew people could do it, and now somebody was telling him, "Yes, it's true." And what I think Courtney did was he threw away that hope in the minds of a lot of people. I think that these training tapes are very timely to say the least, very serendipitous.
+[00:50:41] Art Bell:  
+Mm-hmm.
+
+[00:50:42] Ed Dames:  
+And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, "I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what Courtney has done is he's taken away people's hope because this gave people a great deal of hope. Just like that young man, someone told him that this could be done. They knew people could do it, and now somebody was telling him, "Yes, it's true." And what I think Courtney did was he threw away that hope in the minds of a lot of people. I think that these training tapes are very timely to say the least, very serendipitous.
 
 [00:51:33] Art Bell:  
 Mm-hmm.
@@ -637,10 +640,7 @@ I would certainly think so. Psi Tech has in the past, for example, located gas c
 We not only located the biological warfare or chemical canisters. We entered the bunker, the command bunker of Saddam Hussein, and downloaded all his battle plans. Then we went into his mind for the National Security Council and downloaded his intent. Then we went deeper and looked at his emotional state and how he got there from childhood.
 
 [00:59:17] Art Bell:  
-Wow.
-
-[00:59:18] Art Bell:  
-Would it be possible at a distance? Forget the efficacy of doing such a thing for a second. Would it be possible to kill at a distance?
+Wow. Would it be possible at a distance? Forget the efficacy of doing such a thing for a second. Would it be possible to kill at a distance?
 
 [00:59:30] Ed Dames:  
 Negative. You cannot do that using mind alone. The Czechs foisted that kind of idea upon the Russians early in the Cold War, and it's a complete farce. It was called psychotronics in those days. Psychotronics has evolved into other things these days. But no, you can't do it. You must use machinery to kill at a distance. And there, we're talking about attacking the clocking system of a human, that's our brain waves and our neurosystems, and effecting damage, but you can't do it mind to mind.
@@ -973,10 +973,10 @@ And they contain an engineered pathogen, which will first a plant pathogen, a pl
 That's correct. Now, luckily, again, this pathogen does not seem to affect phytoplankton in the oceans. Otherwise, we'd be hard pressed to breathe because we'd have no oxygen.
 
 [01:27:35] Art Bell:  
-I believe it is true that most of the oxygen that we get actually does come from the ocean, doesn't it? As opposed to the trees, I don't know what the breakdown is. Yeah, I think it's about 10 percent
+I believe it is true that most of the oxygen that we get actually does come from the ocean, doesn't it? As opposed to the trees, I don't know what the breakdown in percentages is.
 
-[01:27:45] Ed Dames:  
-That. But you better be glad that now we're affecting the oceans. What's killing a lot of the phytoplankton in the ocean are is the ozone, is increased UVB, a short wave ozone. So we're still going to have an aggravated problem with phytoplankton. But I don't think we're going to lose all of it.
+[01:27:44] Ed Dames:  
+Yeah, I think it's about 80% or something like that. But you better be glad that now we're affecting the oceans. What's killing a lot of the phytoplankton in the ocean are is the ozone, is increased UVB, a short wave ozone. So we're still going to have an aggravated problem with phytoplankton. But I don't think we're going to lose all of it.
 
 [01:28:04] Art Bell:  
 All right, Ed. Can I take the gloves off with you for a second? I've got a fax in front of me, and it's going to let you come back with a hard answer, I would think. "Art, if you wanted to, if you want to know who perpetrated the Hale-Bopp hoax, you need look no further than your guest tonight. Who else would have had the motive? Who had the most to gain from Courtney's falling on his face. Who was your guest's main competitor? Who was stealing your guest's thunder? Who else could hide it from Courtney and everybody else?" They note you were in Hawaii. You told us that. I've seen this bandied about on the internet, so I thought I'd let you answer it directly.
@@ -1548,8 +1548,11 @@ Okay.
 [02:08:05] Caller 4 (Robin):  
 Two questions, if there's time. The first question being, I thought I heard a reference to something I read in Robert Monroe's books.
 
-[02:08:14] Caller 4 (Robin):  
-What that about humanity being more or less part of a garden, and our soul is kind of the fruit of that garden?
+[02:08:14] Art Bell:  
+What was that?
+
+[02:08:15] Caller 4 (Robin):  
+About humanity being more or less part of a garden, and our soul is kind of the fruit of that garden?
 
 [02:08:26] Ed Dames:  
 I mentioned that it appears to me that we're being harvested. I knew Bob Bob Monroe, but I don't remember him saying that.
@@ -1642,10 +1645,10 @@ I wanted to ask both of you if you're aware that Mr. Shramek happened to be on a
 Sir, when we actually look a target a specific event or a thing, we go in with no preconceived notions to speak of. Now, as individuals, we may have ideas about what something is. For instance, I truly thought that TWA Flight 800 was blown up by a bomb until I remote viewed it and saw that a part broke. So we can have predispositions consciously, but in the act of remote viewing, all that goes out. We shunt all our predispositions away. So even if we felt suspicious about someone or something, we adjudicate that in the process. The protocols shunt all our biases away, so it doesn't help us to have names or photos or things like that.
 
 [02:13:20] Caller 6 (Clyde):  
-I see. Well, since Shramek was involved there, I thought perhaps that would help you. Well,
+I see. Well, since Shramek was involved there, I thought perhaps that would help you, Ed.
 
 [02:13:26] Art Bell:  
-Chuck Shramek was only involved in that he took the first photograph. The photograph, sir, that is said to have been hoaxed, or I believe has certainly been hoaxed, had nothing to do with Chuck Shramek.
+Well, Chuck Shramek was only involved in that he took the first photograph. The photograph, sir, that is said to have been hoaxed, or I believe has certainly been hoaxed, had nothing to do with Chuck Shramek.
 
 [02:13:39] Caller 6 (Clyde):  
 The Hawaiian photo.
@@ -2434,7 +2437,7 @@ Well, I am.
 What what is your point? What are you trying to ask here?
 
 [02:49:41] Caller 19 (Jolene):  
-That it's already here. We got vacuum ion resistant antibiotics.
+That it's already here. We got vancomycin-resistant antibiotics.
 
 [02:49:48] Art Bell:  
 Oh oh oh oh oh I see where you're going. Yes, we have many diseases that are now resistant to antibiotics, and there is a general immune system breakdown. That's well underway, right, Ed?
@@ -2926,10 +2929,10 @@ Mostly fear.
 Well, yeah, there's a lot of fear. There's a there's definitely going to be a lot of fear. But I'm one of those crazy people that has a lot of hope, and I plan on surviving, and I plan on making sure my family survives.
 
 [03:18:35] Art Bell:  
-I would guess that would be most of my audience. I want to confirm something, Art. This is email. Missed the first few minutes of program tonight, so don't know if you are aware of the latest from JPL, another source here, folks, heard on the Los Angeles NBC 11 o'clock news, they have found a new asteroid in Earth orbit with a nine and one half month return rate. They say they'll need a few more passes to know if it's going to be a problem. They said it was about the same size as the one that caused the meteor crater in Arizona. That should it hit L.A., it would make Northridge look like an inconvenience. Just thought you'd want to know. Unbelievable. East of the Rockies, you're on the air with Major Ed Dames. Hello. Radio,
+I would guess that would be most of my audience. I want to confirm something, Art. This is email. Missed the first few minutes of program tonight, so don't know if you are aware of the latest from JPL, another source here, folks, heard on the Los Angeles NBC 11 o'clock news, they have found a new asteroid in Earth orbit with a nine and one half month return rate. They say they'll need a few more passes to know if it's going to be a problem. They said it was about the same size as the one that caused the meteor crater in Arizona. That should it hit L.A., it would make Northridge look like an inconvenience. Just thought you'd want to know. Unbelievable. East of the Rockies, you're on the air with Major Ed Dames. Hello.
 
-[03:19:20] Caller 28:  
-Got it. Good morning, Art.
+[03:19:19] Caller 28:  
+Let me get my radio. Got it. Good morning, Art.
 
 [03:19:21] Art Bell:  
 Where are you, sir?
@@ -2953,12 +2956,13 @@ I was, you know, someone brought up the Kennedy assassination earlier, and I don
 In other words, was Marilyn Monroe murdered?
 
 [03:20:12] Caller 28:  
-Yes. Ed.
+Yes.
+
+[03:20:13] Art Bell:  
+Mm-hmm. Ed?
 
 [03:20:14] Ed Dames:  
-I
-
-Don't know. I just want to qualify one thing. Although there was a flechette fired from close range in the JFK assassination, there was also a high-powered round that came in from the outside. So I'm not discounting that. Marilyn Monroe, don't know. There's just too many things to look at, Art.
+I don't know, Art. I just want to qualify one thing. Although there was a flechette fired from close range in the JFK assassination, there was also a high-powered round that came in from the outside. So I'm not discounting that. Marilyn Monroe, don't know. There's just too many things to look at, Art.
 
 [03:20:31] Art Bell:  
 I know a whole world full of them, and not a lot of time left. First-time caller line, you're on the air with Major Ed Dames. Hi.

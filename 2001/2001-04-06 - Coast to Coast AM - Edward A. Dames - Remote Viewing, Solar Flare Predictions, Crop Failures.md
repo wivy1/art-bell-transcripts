@@ -203,16 +203,22 @@ Do you know who sings it?
 No.
 
 [00:24:50] Caller 3 (Sue):  
-Okay, you probably should tell me.
+Okay, you probably wouldn't tell me if you did.
 
 [00:24:52] Art Bell:  
-No, okay. That's an honest answer. I really don't know.
+No, you know, I-
+
+[00:24:53] Caller 3 (Sue):  
+Okay.
+
+[00:24:54] Art Bell:  
+That's an honest answer. I really don't know.
 
 [00:24:56] Caller 3 (Sue):  
 Oh, I think that is beautiful.
 
 [00:24:58] Art Bell:  
-Oh, it is. It's. Goodbye, baby.
+Oh, it is. It's-
 
 [00:24:59] Caller 3 (Sue):  
 Oh, that one, right?
@@ -602,7 +608,19 @@ So we could call this cold fusion meets hot fusion.
 It's cold fusion and nucleon exchange reactions.
 
 [00:35:36] Art Bell:  
-But that's really what it is. Cold fusion meets hot fusion, right? Because that's what the sun is. The sun is hot fusion.
+But that's really what it is. Cold fusion meets hot fusion, right?
+
+[00:35:40] Caller 6 (Dan):  
+Both.
+
+[00:35:40] Art Bell:  
+Because that's what the sun is.
+
+[00:35:41] Caller 6 (Dan):  
+Yeah.
+
+[00:35:41] Art Bell:  
+The sun is hot fusion.
 
 [00:35:43] Caller 6 (Dan):  
 Nuclear reactions happen two places in the sun in the photosphere and in the core.
@@ -995,7 +1013,7 @@ It's a it's an excellent way, but it pertains to that particular event only. For
 Oh boy, have we been talking about! Do you have something on shadow people?
 
 [01:07:38] Edward A. Dames:  
-I don't, but I can have it. But this is the way it must be done in using technical remote viewing technology.
+I don't, but I can have it. But this is the way it must be done in using technical remote viewing technology, Art.
 
 [01:07:44] Art Bell:  
 I knew I should have called you. I knew it. Go ahead.
@@ -1151,10 +1169,10 @@ You know what? You'll like this part. Your cat will love it.
 Well, I don't care. Well, I care about my cat, but I mean, it's got to be palatable for me. So, all right. So, I could probably handle chlorella, but it's big. But no, not the earthworms, Ed.
 
 [01:19:45] Edward A. Dames:  
-You need to get protein from somewhere else. I mean, you'll have all the necessary building blocks to rebuild cells in your bodies.
+You need to get protein from somewhere else. I mean, you'll have all the necessary building blocks to rebuild cells in your bodies, and-
 
 [01:19:54] Art Bell:  
-And what about fish? What about fish from the ocean? Are the oceans going to die?
+What about fish? What about fish from the ocean? Are the oceans going to be-
 
 [01:19:57] Edward A. Dames:  
 The oceans are going to die, Art. The oceans are going to die. At least, at least a good deal of the ocean life is going to go real fast. Remember, I mentioned that this natural logarithmic curve that it's not a bell curve like you learned in high school. It's a straight-up curve.
@@ -1391,10 +1409,10 @@ Well, who's the wizard of Oz behind it?
 Very good question. Very good question, and that's what we're after now, because that has now become the object of my institute's attention in terms of a project. Exactly that. We've got some good sketches of this projector, by the way, too, and we know that we're dealing with a technology that is way ahead of it. It's an actual technology. It's not done by angels or devils or wizards. It's an actual technology that's owned by somebody, and we're very interested in who that somebody is at this moment, and that's what we're working on now.
 
 [01:36:44] Art Bell:  
-Probably the government. Same people.
+Probably the government. Same people that-
 
 [01:36:46] Edward A. Dames:  
-No, no, no, no. This is a tech. This is a technology that is. I don't know.
+No, no, no, no, Art. This is a tech- This is a technology that is, I don't know how-
 
 [01:36:51] Art Bell:  
 Far beyond.
@@ -1496,7 +1514,19 @@ Remember the wizard who tried to keep the crusaders from going into that cave be
 Yes.
 
 [01:42:03] Edward A. Dames:  
-And he kept- he said, "I'm telling you, blokes, that's a bloody dangerous rabbit." Yeah. Remember that. Yep. That's what I think I sound like sometimes. That guy. "I'm telling you, blokes, that's a bloody dangerous rabbit out there." But in terms of science, I want to point something out to you. Microbes, whether it's the human immunodeficiency virus or whether it's a prion that causes bovine spongiform encephalopathy and its human equivalent, Creutzfeldt-Jakob, microbes collectively are. Think about this. Are exhibiting a higher collective intelligence, a higher IQ than mankind. They're beating us. They're smarter than us.
+And he kept- he said, "I'm telling you, blokes, that's a bloody dangerous rabbit there."
+
+[01:42:06] Art Bell:  
+Yeah.
+
+[01:42:07] Edward A. Dames:  
+Remember that?
+
+[01:42:07] Art Bell:  
+Yep, yep.
+
+[01:42:08] Edward A. Dames:  
+That's what I think I sound like sometimes. That guy. "I'm telling you, blokes, that's a bloody dangerous rabbit out there." But in terms of science, I want to point something out to you. Microbes, whether it's the human immunodeficiency virus or whether it's a prion that causes bovine spongiform encephalopathy and its human equivalent, Creutzfeldt-Jakob, microbes collectively are. Think about this. Are exhibiting a higher collective intelligence, a higher IQ than mankind. They're beating us. They're smarter than us.
 
 [01:42:43] Art Bell:  
 You know, earlier before you came on tonight, I read a Reuters news story. Headline is: I could go into the details, two pages long. "Canada finds first case of mad deer disease in the wild."
@@ -1853,7 +1883,7 @@ I don't know.
 Well, I'm a vegetarian.
 
 [02:08:59] Art Bell:  
-I mean, all you can do is sort of size up your neighbor as they go to the mailbox, you know.
+I mean, all you can do is sort of size up your neighbor as they go to the mailbox, you know, and-
 
 [02:09:03] Caller 8:  
 Oh, oh dear.
@@ -2261,19 +2291,25 @@ That's correct. I think that as individuals, though, if individuals become aware
 Yeah. So the only way to help them is to warn them, right?
 
 [02:38:21] Edward A. Dames:  
-To warn them and/or to teach them. Either you show them where the steps so they get out of the they zig when they should zig and zag when they should zag, or you teach them to zig and zag themselves. Either way, but you're not going to stop what's- the juggernaut that's coming.
+To warn them and/or to teach them. Either you show them where the steps so they get out of the they zig when they should zig and zag when they should zag, or you teach them to zig and zag themselves. Either way.
+
+[02:38:32] Art Bell:  
+All right.
+
+[02:38:32] Edward A. Dames:  
+But you're not going to stop what's com- the juggernaut that's coming.
 
 [02:38:35] Art Bell:  
 All right.
 
 [02:38:35] Edward A. Dames:  
-The leviathan that's coming down on-
+The leviathan that's coming down on them.
 
 [02:38:41] Art Bell:  
 All right. Wildcard line, you're on the air with Major Ed Dames. Hello.
 
 [02:38:45] Caller 13:  
-Hello. Good morning, and good morning. And you know, you're absolutely right. I remember 4 years ago when you first came on the show, and on the web pages and everything else, people were ripping you, and they were unbelievable amount of detractors. But the point is, from what I hear from you, it's always solidly down the middle of the line. You're just telling us what needs to be told, and people obviously they're emotional one way or the other from whatever way they're going. All I'm telling you is I'm a fan, and believe me, I don't get any money either by saying that off of your products. But the point is, on your website lately, I see you have a new web page listed, and you have down below on the first page a thing called I think the Word. If you click on that link, it's all scripture. Was that intended for some purpose?
+Hello. Good morning, and good morning, Ed. And you know, you're absolutely right. I remember 4 years ago when you first came on the show, and on the web pages and everything else, people were ripping you, and they were unbelievable amount of detractors. But the point is, from what I hear from you, it's always solidly down the middle of the line. You're just telling us what needs to be told, and people obviously they're emotional one way or the other from whatever way they're going. All I'm telling you is I'm a fan, and believe me, I don't get any money either by saying that off of your products. But the point is, on your website lately, I see you have a new web page listed, and you have down below on the first page a thing called I think the Word. If you click on that link, it's all scripture. Was that intended for some purpose?
 
 [02:39:39] Edward A. Dames:  
 That's my personal web page. I can put anything I want on it, and there's only one link there. It's the words of Jesus of Nazareth, his own words translated into about 50 languages. That's the only link I have. It's just a personal thing. I'm not ashamed of publishing the words of Jesus of Nazareth.

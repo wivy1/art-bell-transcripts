@@ -644,7 +644,7 @@ It wasn't just how many. What was the megatonnage and throw weights today? It wa
 When you delivered this information to the White House, how do you think it was received?
 
 [00:48:10] Edward A. Dames:  
-Well, I liked how it was received. Normally, staffer- Well, I briefed the National Security Council too, but at the White House, it was you generally dealt with civilians who all they were familiar with were nuclear weapons and what might the SS-18 have in it? How many decoys? How many MIRVs? That kind of thing.
+Well, I watched how it was received. Normally, staffer- Well, I briefed the National Security Council too, but at the White House, it was you generally dealt with civilians who all they were familiar with were nuclear weapons and what might the SS-18 have in it? How many decoys? How many MIRVs? That kind of thing.
 
 [00:48:28] Art Bell:  
 Sure.

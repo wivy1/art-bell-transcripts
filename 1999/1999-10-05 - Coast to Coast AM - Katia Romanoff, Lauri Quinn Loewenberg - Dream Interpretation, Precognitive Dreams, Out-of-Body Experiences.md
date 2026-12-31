@@ -88,10 +88,10 @@ A digital cellular phone. Okay, well that answers all that.
 Well, let me finish this real quick.
 
 [00:28:54] Art Bell:  
-Go ahead.
+Yeah, go ahead.
 
 [00:28:55] Caller 1:  
-Well, I know you. You know, when I belonged to NRA, they in their magazines would have instances, newspaper reports that show the homeowner did this or woman defended herself, etc. And I thought maybe if you got one of those instances and just read it or reported it, you know, after it was confirmed in the newspapers or somewhere from your listeners that would help even out, you know, the sloppily edited liberal media always pointing out the bad uses of it, but never the good uses of it.
+So I won't annoy you. You know, when I belonged to NRA, they in their magazines would have instances, newspaper reports that show the homeowner did this or woman defended herself, etc. And I thought maybe if you got one of those instances and just read it or reported it, you know, after it was confirmed in the newspapers or somewhere from your listeners that would help even out, you know, the sloppily edited liberal media always pointing out the bad uses of it, but never the good uses of it.
 
 [00:29:25] Art Bell:  
 All right. Well, clearly, I'd be happy to do that. I'd be more than happy to do that. And whenever I get stories of anybody who has successfully defied, and there are many, many, many, many, many. It's just that the tragedies, you know, the kids who kill other kids, people going into schools with guns and beginning to wildly shoot in offices and day trading and all that crap. All of that is what garners the headlines, to be immediately followed by the latest anti-gun effort. I don't know if I had to make a call. I am afraid I would say that I think that the days of gun ownership in America are numbered. Now everybody's going to fight as hard as they can, but I think the days are numbered. They're going to manage to get so many restrictions of the Second Amendment. I don't think they can get rid of it entirely. That would be a political impossibility. The American people would not go for that. But they can tie it up so far that gun ownership damn near becomes impossible, and I think that's what their goal is. They are pursuing gun manufacturers with regard to liability when somebody is shot. That ought to do it. That's going to put a lot of them out of business. But guns are always going to be available if they are essentially legal. They're just going to make it tighter and harder and harder and harder for a legitimate citizen to own a gun. It's crazy.
@@ -2369,7 +2369,25 @@ And when you know I was I kept trying to get him to open it up and he wouldn't d
 Oh man.
 
 [02:39:34] Caller 12:  
-And you know you've always heard how if you see yourself dead in a dream, supposedly you die, or if you fall, obviously you didn't. And you land, you die. I was just curious about that.
+And you know you've always heard how if you see yourself dead in a dream, supposedly you die, or if you fall-
+
+[02:39:41] Art Bell:  
+Obviously you didn't.
+
+[02:39:41] Caller 12:  
+In a dream and you land-
+
+[02:39:42] Art Bell:  
+No.
+
+[02:39:42] Caller 12:  
+You die.
+
+[02:39:43] Art Bell:  
+No, you didn't.
+
+[02:39:43] Caller 12:  
+I was just curious about that.
 
 [02:39:45] Art Bell:  
 Yeah. Well, ladies.

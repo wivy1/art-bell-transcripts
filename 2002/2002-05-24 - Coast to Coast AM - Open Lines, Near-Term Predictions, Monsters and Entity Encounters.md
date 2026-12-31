@@ -43,10 +43,16 @@ I have a ham radio. I'm ham radio operator, and I listen to all the frequencies.
 Yeah.
 
 [00:25:16] Caller 1 (Bob):  
-How does he know it's a fire leak? And they don't know it isn't. FBI is there, and they're telling, oh, they don't know yet.
+How does he know it's a fire leak? And they don't know what it is, and FBI's there, and they're telling, oh, FBI's say-
 
-[00:25:22] Art Bell:  
-They don't know, and it could be terrorism. Who the hell knows at this point?
+[00:25:20] Art Bell:  
+Well, they don't- they don't know yet. They don't know,
+
+[00:25:22] Caller 1 (Bob):  
+No.
+
+[00:25:23] Art Bell:  
+And it could be terrorism. Who the hell knows at this point?
 
 [00:25:26] Caller 1 (Bob):  
 Right. You know what's happening right now is that it's really crazy. I've been watching. It may sound odd, but I know where a few people from the Palestinian nation are. Where they hang out here in the valley.

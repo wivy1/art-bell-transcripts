@@ -709,13 +709,10 @@ Yeah, that's a, that's a bunch of verbiage, which means that consciousness can o
 Hmm.
 
 [01:13:00] Larry Dossey:  
-This gets to be pretty heavy duty to try to lay this out very simply in a short period of time, but the gist of this is that these studies, of which there are 19, which he was able to identify, show that consciousness can reach back into the past, and if an event has happened and has been measured, but and here's the key point, has not yet been observed by a human, then consciousness in the present can reach back and affect that event, even though we presume that it has already taken place, so this is hard evidence that.
+This gets to be pretty heavy duty to try to lay this out very simply in a short period of time, but the gist of this is that these studies, of which there are 19, which he was able to identify, show that consciousness can reach back into the past, and if an event has happened and has been measured, but and here's the key point, has not yet been observed by a human, then consciousness in the present can reach back and affect that event, even though we presume that it has already taken place, so this is hard evidence that in these-
 
 [01:13:36] Art Bell:  
-Wait a minute!
-
-[01:13:37] Art Bell:  
-I'm not sure I understand all that.
+Wait a minute! I'm not sure I understand all that.
 
 [01:13:38] Larry Dossey:  
 Let me give you an example of how this works,
@@ -736,16 +733,13 @@ Okay, and so they're just doing what bacteria do; they just are going to multipl
 Gotcha.
 
 [01:14:06] Larry Dossey:  
-All right. Now this is recorded on, let's say, an automatic system, say a magnetic tape, but nobody looks at it. Nobody actually knows what the bacteria replication rate has
+All right. Now this is recorded on, let's say, an automatic system, say a magnetic tape, but nobody looks at it. Nobody actually knows what the bacteria replication rate-
+
+[01:14:18] Art Bell:  
+Oh.
 
 [01:14:19] Larry Dossey:  
-Been.
-
-[01:14:19] Art Bell:  
-All right.
-
-[01:14:21] Larry Dossey:  
-Now stick with me here.
+Has been. All right? Now stick with me here.
 
 [01:14:22] Art Bell:  
 I think I'm getting it.
@@ -988,16 +982,22 @@ One of the times I was really very offended and almost very close to shutting yo
 Oh, it's a good question, actually.
 
 [01:32:28] Caller 3:  
-Thank you very much, sir. All right,
+Thank you very much, Art. And then-
 
-[01:32:30] Art Bell:  
-I'm not sure you're going to like the answer, but and it may not be the case in your specific case, but overall, Doctor, how would you answer that?
+[01:32:29] Art Bell:  
+All right. I'm not sure you're going to like the answer, but and it may not be the case in your specific case, but overall, Doctor, how would you answer that?
 
 [01:32:37] Larry Dossey:  
-Your sister died of a brain hemorrhage. Is that what you said?
+Your sister died of a brain hemorrhage. Is that what you said, caller?
 
 [01:32:39] Art Bell:  
-Brain, brain tumor, a brain tumor.
+Brain, brain tumor.
+
+[01:32:40] Larry Dossey:  
+A brain tumor.
+
+[01:32:41] Art Bell:  
+Yep.
 
 [01:32:42] Larry Dossey:  
 Well, I think that where we get into real trouble where we try to simplify and trivialize the origins of illness. I think that without question, there are psychological causes. There are certainly physical causes. There are environmental causes. There are certainly genetic causes. Now, in any given illness, I defy anyone to be able to define those explicitly. I think that in most diseases, the origin of the disease is pretty much a mystery, and we're stuck trying to do the best we can as far as understanding where it came from. I think a lot of metaphysical mischief is done by making people feel guilty for getting sick. I think that this begins as a tremendous insight, namely that the mind does make a difference in health, but it's often carried to ridiculous extremes, and so you heap a lot of sense of guilt on families and so on for perpetrating illness. I think we need to take a deep breath and back off and look at this again.
@@ -1139,10 +1139,13 @@ Well, that's true.
 And I think this is one of the things that we're dealing with. This is like a spiritual type thing that we have to deal with as it comes, and you can't. It's like the linear time we live in that is not real for us. It's not really real. It kind of inhibits us.
 
 [01:44:24] Art Bell:  
-Well,
+Well, let me pose a question based on what you just said. That is, Doctor,
 
-[01:44:25] Art Bell:  
-Let me pose a question based on what you just said. That is, Doctor, how long do you suppose it might be? And I know it's just a wild guess before alternative methods, the kind of thing we're talking about tonight, would be included in any school curriculum.
+[01:44:29] Larry Dossey:  
+Uh-huh.
+
+[01:44:29] Art Bell:  
+How long do you suppose it might be? And I know it's just a wild guess before alternative methods, the kind of thing we're talking about tonight, would be included in any school curriculum.
 
 [01:44:45] Larry Dossey:  
 Let me give you the data.
@@ -1415,10 +1418,7 @@ Okay. The only thing I'm not clear about here is you're suggesting now we can re
 Right, what they were doing? They were using electromagnetic coils and placing them next to the temporal lobes, and then they were running pre-recorded brainwaves from Indian swamis, fakirs, adepts Back through these.
 
 [02:06:00] Art Bell:  
-God, that's something to think about.
-
-[02:06:02] Art Bell:  
-It would, in fact, be possible to modulate, in effect, an electromagnetic wave in that manner.
+God, that's something to think about. It would, in fact, be possible to modulate, in effect, an electromagnetic wave in that manner.
 
 [02:06:12] Caller 10 (Mad Max):  
 Right.
@@ -2209,7 +2209,7 @@ No, no, just the amp readers.
 But with a steady current or with just a momentary?
 
 [02:34:05] Caller 22:  
-Oh, it's steady. It'll have like the little.
+Oh, it's steady. It'll have like the little red light.
 
 [02:34:08] Art Bell:  
 No, that's not normal at all, and you should immediately apply to an electric company as somebody who can produce electricity. That is not normal. There could be a quick static discharge that would certainly show. Had you acquired that much static, but if you're putting off real juice, then there are a lot of people who would like to talk to you. All we need is a whole bunch of people like you, and we don't need Con Ed anymore in New York. Wildcard line, you're on the air.
@@ -2436,7 +2436,19 @@ Yes.
 Well, it's about time to say goodbye, Tom.
 
 [02:40:15] Art Bell:  
-All right. Okay. Goodbye. Bye bye. West of the Rockies, you're on the air. Hello.
+All right.
+
+[02:40:16] Caller 25 (Larry):  
+Okay.
+
+[02:40:16] Art Bell:  
+Goodbye.
+
+[02:40:16] Caller 25 (Larry):  
+Bye bye.
+
+[02:40:17] Art Bell:  
+Bye bye. West of the Rockies, you're on the air. Hello.
 
 [02:40:22] Caller 26:  
 Hi, Art.
@@ -2451,10 +2463,7 @@ Yeah, I have to laugh every time you have that guy on about the God spot in the 
 Yes.
 
 [02:40:29] Caller 26:  
-And I try to imagine how the guy who you know would dance around the campfire and chant, you know, that all the women in the clan would want to, you know, make make him the lead breeder, you know, so his children. You know what?
-
-[02:40:47] Caller 26:  
-And where's the young bucks that are out bringing home the bacon? You know, they're up in them for the guy who dances around and chants.
+And I try to imagine how the guy who you know would dance around the campfire and chant, you know, that all the women in the clan would want to, you know, make make him the lead breeder, you know, so his children. You know what? And where's the young bucks that are out bringing home the bacon? You know, they're up in them for the guy who dances around and chants.
 
 [02:40:56] Art Bell:  
 That's right.

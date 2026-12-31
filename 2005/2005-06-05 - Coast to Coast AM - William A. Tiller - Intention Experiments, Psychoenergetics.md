@@ -2635,7 +2635,13 @@ Yes, please.
 Is that better?
 
 [02:29:30] Art Bell:  
-Better. Yes. Go ahead.
+Better.
+
+[02:29:31] William A. Tiller:  
+Yes.
+
+[02:29:31] Art Bell:  
+Yes. Go ahead.
 
 [02:29:32] Caller 19:  
 Professor Tiller, I was wondering, Art, and also real quick, I hope you stay with us. You know, you dropped out when you come on two days a week, and I hope you hang in those two days a week because nobody can compare to you.
@@ -2644,10 +2650,22 @@ Professor Tiller, I was wondering, Art, and also real quick, I hope you stay wit
 You're very kind. Thank you.
 
 [02:29:46] Caller 19:  
-Professor Tiller, can you draw a comparison? It seems to me that quantum physics is exactly what the field of research that you're in is. Or draw a distinction between the two.
+Professor Tiller, can you draw a comparison? It seems to me that quantum physics is exactly what the field of research that you're in is. Or
+
+[02:29:55] William A. Tiller:  
+Okay, let me-
+
+[02:29:56] Caller 19:  
+Draw a distinction between the two?
 
 [02:29:58] Art Bell:  
-All right. Very good. He's exactly right. It circles back, and we-I said that to you, and you said, "But, but, but, but."
+All right.
+
+[02:29:58] William A. Tiller:  
+Okay, let-
+
+[02:29:59] Art Bell:  
+Very good. He's exactly right. It circles back, and we-I said that to you, and you said, "But, but, but, but."
 
 [02:30:04] William A. Tiller:  
 He's exactly right, and he's exactly wrong.

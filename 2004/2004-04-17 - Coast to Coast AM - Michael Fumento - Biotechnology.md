@@ -127,8 +127,8 @@ Okay. I thought it was a screener.
 [00:19:12] Art Bell:  
 No, I just- I don't have a screener.
 
-[00:19:14] Caller 2 (Steve):  
-Yeah. Okay. Anyway, hopefully George is listening because I've been trying to get a hold of George for a long time to continue this. I want to talk to you about near-death experiences.
+[00:19:13] Caller 2 (Steve):  
+Yeah, I know. Yeah. Okay. Anyway, hopefully George is listening because I've been trying to get a hold of George for a long time to continue this. I want to talk to you about near-death experiences.
 
 [00:19:24] Art Bell:  
 Okay.
@@ -302,7 +302,13 @@ Thank you. Am I on?
 Yes.
 
 [00:31:03] Caller 5 (Andy):  
-Oh, I'm sorry. I'm sorry. Anyway, I'm in Tulsa, Oklahoma, on KFAQ 1170. It's a clear channel station, just taking over the airwaves all the way to the West Coast. So pleasure to be on. If I may take just a moment to preface what I'm about to say, I have not had a near-death experience. However, I have a very almost an abstract idea I wanted to throw out to you, and it's this. And here's the preface to the story. I actually had a hip replacement several years ago, and during the healing time, I was-I had the misfortune of it popped out of the socket, and so I dislocated the hip. Very, very painful. Went to the emergency room. There is a drug that the anesthesiologists gave to me intravenously, and it's an amnesia drug. And the reason being is, of course, they had me on some painkillers, but as they relocated or actually fixed the problem with the hip, I don't remember them doing so. And they say, "Well, because you don't remember, it's like it never happened." Okay, so that's the preface. Now, as I apply this to life itself, you know, I don't disrespect anybody for their views if they're Christian or other religions or atheist. But as far as I'm concerned, if when we die, there is nothing, we go no place or whatever, and it's just black and we're not aware of it, then would we ever have any memory of this life on Earth? And if there's no memory because we don't exist after we die, then perhaps it never happened. Now, I know that sounds very abstract, but-
+Oh, I'm sorry. I'm sorry. Anyway, I'm in Tulsa, Oklahoma, on KFAQ 1170. It's a clear channel station, just taking over the airwaves all the way to the West Coast. So-
+
+[00:31:16] Art Bell:  
+All right.
+
+[00:31:16] Caller 5 (Andy):  
+Pleasure to be on. If I may take just a moment to preface what I'm about to say, I have not had a near-death experience. However, I have a very almost an abstract idea I wanted to throw out to you, and it's this. And here's the preface to the story. I actually had a hip replacement several years ago, and during the healing time, I was-I had the misfortune of it popped out of the socket, and so I dislocated the hip. Very, very painful. Went to the emergency room. There is a drug that the anesthesiologists gave to me intravenously, and it's an amnesia drug. And the reason being is, of course, they had me on some painkillers, but as they relocated or actually fixed the problem with the hip, I don't remember them doing so. And they say, "Well, because you don't remember, it's like it never happened." Okay, so that's the preface. Now, as I apply this to life itself, you know, I don't disrespect anybody for their views if they're Christian or other religions or atheist. But as far as I'm concerned, if when we die, there is nothing, we go no place or whatever, and it's just black and we're not aware of it, then would we ever have any memory of this life on Earth? And if there's no memory because we don't exist after we die, then perhaps it never happened. Now, I know that sounds very abstract, but-
 
 [00:33:04] Art Bell:  
 It is abstract. But I do understand what you're saying, and it's the great thing to ponder, isn't it? I vacillate in my own beliefs, and you've got to imagine one possibility. Despite all we've done here on the airwaves and all the people we've interviewed with regard to near-death experiences, there's one thing you've got to remember, and that's that that's all we've done. We've interviewed people who have been near death or have experienced what the doctors determined to be clinical death. I've interviewed a lot of people like that, but I haven't yet short of EVPs, interviewed anybody after death, and so one possibility hanging out there that nobody wants to consider, but really you have to, is that there is nothing, that as prior to our birth, so it is following our death, that there is absolutely nothing, no awareness, no existence, no continuing soul, and all the rest of it. I don't consider that as a high probability, but I do consider it as a probability, with no proof otherwise. West of the Rockies, you're on the air. Hello.
@@ -677,10 +683,16 @@ Okay, I have a question for you, Michael. My dad passed away of cancer, and we w
 Actually, there are dozens of drugs in human clinical trials that work under those means, now they're actually called cancer vaccines. It's a bit of a misnomer because we think of a vaccine as something you get before you ever get the disease,
 
 [01:03:17] Art Bell:  
-Preventative. Yes,
+Preventative, yes.
 
 [01:03:18] Michael Fumento:  
-Right. But these are post-cancer. You get the cancer, and you're right. You take a little bit of it, and you culture it. You build antibodies to it, and then you inject it back into the body.
+Right.
+
+[01:03:19] Art Bell:  
+Mm-hmm.
+
+[01:03:19] Michael Fumento:  
+But these are post-cancer. You get the cancer, and you're right. You take a little bit of it, and you culture it. You build antibodies to it, and then you inject it back into the body.
 
 [01:03:32] Art Bell:  
 Do you know the current state of that research, Michael? Whether it's proving effective or where they are in trials or what's going on?
@@ -1676,13 +1688,19 @@ Okay, well then we'll just speak for me.
 But on the other hand, Michael, I love McDonald's. I mean, give me a quarter pounder any day of the week. Just having fun. We're going to go to the phones, Michael. Oh wait, no, there is one more question that I want to plunder you with, if I can, or is it pummel? I this vaccine controversy you were mentioning yourself vaccines earlier as one great perhaps defense. There's a big controversy that's been going on. They had Marines that refused to take vaccinations, and I'll just ask you outright, Michael, do you think there's any reasonable basis on which these people are refusing to take these vaccines?
 
 [02:17:04] Michael Fumento:  
-No, pure panic. I've written on this repeatedly. People can go to my website at `fumento.com` and just feed in the word the words anthrax and vaccine and pull up a number of articles. And there's
+No, pure panic. I've written on this repeatedly. People can go to my website at `fumento.com` and just-
+
+[02:17:10] Art Bell:  
+Yes.
+
+[02:17:10] Michael Fumento:  
+Feed in the word- the words anthrax and vaccine and pull up a number of articles. These things-
 
 [02:17:17] Art Bell:  
-No problem with it, huh?
+And there's no problem with it, huh?
 
 [02:17:19] Michael Fumento:  
-No, they tend to be a bit more painful than the average shot.
+No, they tend to be a bit more painful than the average shot, but-
 
 [02:17:22] Art Bell:  
 But beyond that?

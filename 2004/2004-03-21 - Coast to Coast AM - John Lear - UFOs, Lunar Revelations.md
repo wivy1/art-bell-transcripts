@@ -596,7 +596,7 @@ Yeah. Would you go to the light or would you go to the dark? That's a question f
 Well, I don't know. If I had to go tonight, I'd probably go to the white light because I miss some of my friends, and I want to go back to you know where everybody else goes, and you see all your friends for a few minutes, and then you get sent back to Earth.
 
 [00:52:42] Art Bell:  
-Huh? So you think that there'd be that all your friends are in the right place?
+Uh-huh. So you think that there'd be- that all your friends are in the right place?
 
 [00:52:50] John Lear:  
 Well,
@@ -920,7 +920,7 @@ Gravity A and Gravity B. You want to explain that?
 Two kinds of gravity. You know, Gravity A is works on an atomic scale. Gravity B is the gravity that holds you on the Earth and the Earth in orbit around the Sun and that type of deal. Gravity A works on an atomic scale and it's what's currently known as the strong force.
 
 [01:18:55] Art Bell:  
-Know, most theoretical physicists really have a hard time trying to explain gravity at all.
+You know, most theoretical physicists really have a hard time trying to explain gravity at all.
 
 [01:19:02] John Lear:  
 Yeah,
@@ -1463,16 +1463,22 @@ I'm glad you enjoy it, but I on this occasion I didn't chuckle.
 You've been chuckling pretty much all through this interview.
 
 [01:58:08] Art Bell:  
-Well, maybe I you know in a way, I can't grasp all of this. And you know what? And wait a minute, wait a minute, let me finish. And I can't.
+Well, maybe I you know in a way, I can't grasp all of this.
+
+[01:58:16] Caller 3 (Mike):  
+And you know what?
+
+[01:58:16] Art Bell:  
+And I- and wait a minute, wait a minute, let me finish. And I can't-
 
 [01:58:21] Caller 3 (Mike):  
-I'm on a three-second delay, but go ahead.
+I'm on a three-minute- three-second delay, but go ahead.
 
 [01:58:24] Art Bell:  
 No, you're not.
 
 [01:58:24] Caller 3 (Mike):  
-I'm listening to you on the radio.
+I'm listening to you on the radio and the phone.
 
 [01:58:25] Art Bell:  
 Well, don't listen to me on the radio.
@@ -1490,7 +1496,7 @@ Okay, all the way off.
 On the other hand, I don't reject it either. It's as plausible as other explanations for why we're here and what we're about. It is as plausible.
 
 [01:58:44] Caller 3 (Mike):  
-Ask your guests what religion he is. He an atheist or something?
+Ask your guest what religion he is. He an atheist or something?
 
 [01:58:47] Art Bell:  
 Well, you ask him.
@@ -1727,10 +1733,16 @@ Riverside, yes, sir.
 I can remember sitting in physics class, staring out the window, and couldn't figure out how the moon could not spin. Is that what was termed rotational lock, John?
 
 [02:15:37] John Lear:  
-Yeah. Wait. What do you say, Art?
+Yeah. Wait-
+
+[02:15:38] Caller 6 (Dan):  
+How can that-
+
+[02:15:39] John Lear:  
+What'd he say, Art? I mean, I'm sorry.
 
 [02:15:40] Art Bell:  
-I mean, okay. He's saying he you remember sitting in school, wondering how the moon could not spin. Talked about the rotational lock, right? And your question, caller?
+Okay. He's saying he- you remember sitting in school, wondering how the moon could not spin. Talked about the rotational lock, right? And your question, caller?
 
 [02:15:52] Caller 6 (Dan):  
 Yeah.
@@ -2108,7 +2120,7 @@ Temporarily, I'm in Richmond, Virginia, or heading into Richmond, Virginia.
 Oh, okay. On the fly, okay.
 
 [02:38:21] Caller 12:  
-Yeah, on the fly. So, well, I'd like to say two things, and one is about the thought of the instantaneous gravity, and I've done some studying my own, and I chose chemistry as my major because I think that chemistry over physics is just a personal belief that chemistry over physics is going to wind up being the determining science, the one that we will come to understand and how it affects our world and understand it a little better than physics. But instantaneously, I have a feeling I keep going back to calculus and how, when even as humans we try to understand an integral, you take a an integral or something and you still you get the antiderivative and you still have to have a constant on the end and the constant is usually not solved for and we just drop it off because you still have infinitesimally small rectangles underneath the function curve that you can never get the exact value and that's I keep going back to that and thinking that the instantaneous gravity is includes that constant but that's just my thought about that you got me thinking about it so I wanted to hear it
+Yeah, on the fly. So, well, I'd like to say two things, and one is about the thought of the instantaneous gravity, and I've done some studying my own, and I chose chemistry as my major because I think that chemistry over physics is just a personal belief that chemistry over physics is going to wind up being the determining science, the one that we will come to understand and how it affects our world and understand it a little better than physics. But instantaneously, I have a feeling I keep going back to calculus and how, when even as humans we try to understand an integral, you take a an integral or something and you still you get the antiderivative and you still have to have a constant on the end and the constant is usually not solved for and we just drop it off because you still have infinitesimally small rectangles underneath the function curve that you can never get the exact value and that's I keep going back to that and thinking that the instantaneous gravity is includes that constant but that's just my thought about that. You got me thinking about it, so I wanted to share it.
 
 [02:39:38] Art Bell:  
 Sounds like quite a few of you out there took up the challenge. It's really hard to even consider something that's instantaneous. There is no speed to it. It's instantaneous, which has to mean I guess that it was always there. It's here now, and will always be. And I don't know any other way to try and grasp it myself.
@@ -2300,10 +2312,10 @@ So you don't, for one second, dismiss the possibility of a greater creative forc
 Now, what was that?
 
 [02:47:21] Art Bell:  
-You don't dismiss possibility of a greater creative force.
+You don't dismiss possibility of a greater creative force, then?
 
 [02:47:24] John Lear:  
-Then absolutely not. Who do you think made all this?
+Absolutely not. Who do you think made all this?
 
 [02:47:28] Art Bell:  
 Huh. Well, that will satisfy many, in a way. That's interesting, isn't it? West of the Rockies, you're on the air with John Lear and Art Bell. Good morning.
@@ -2324,7 +2336,13 @@ Well, okay. Why not? If a soul is actually the word John said was transmitted wi
 I don't know. I'm beginning to think it's when you're born. But the fact is, you can have memories of in the womb, but that doesn't necessarily mean you have a soul. So it's up for grabs. You pick one.
 
 [02:48:28] Art Bell:  
-So that contemporary argument will continue, and of course that argument's been going on for a long time. Well, when the heart starts beating. Well, at the moment you get spanked and draw your first breath, or at the moment of conception. I know one lady I used to work for who said, "It's when you say, 'How you doing, babe.'" you know it's always it's a pleasure to have you here, John. And when you're here, you always leave me with about a million things to think very deeply about. And that's what you did tonight. I'm going to be thinking about the instantaneous nature of gravity now for a long time. And I'm going to be asking any scientific. So you haven't written any books or anything we can plug for you here at the end, huh, John?
+So that contemporary argument will continue, and of course that argument's been going on for a long time. Well, when the heart starts beating. Well, at the moment you get spanked and draw your first breath, or at the moment of conception. I know one lady I used to work for who said, "It's when you say, 'How you doing, babe?'"
+
+[02:48:57] John Lear:  
+Good one.
+
+[02:48:58] Art Bell:  
+It's, you know, it's always- it's a pleasure to have you here, John. And when you're here, you always leave me with about a million things to think very deeply about. And that's what you did tonight. I'm going to be thinking about the instantaneous nature of gravity now for a long time. And I'm going to be asking any scientific. So you haven't written any books or anything we can plug for you here at the end, huh, John?
 
 [02:49:23] John Lear:  
 Nothing.

@@ -956,10 +956,10 @@ Correct. Correct.
 Okay. I'm trying to get where we're going with this interview, Dick. You've obviously had an experience. Where else are we supposed to go with the interview? What else would you like to talk about?
 
 [01:12:42] Dick Criswell:  
-We can talk about ghost experiences and things like that. If you want,
+We can talk about ghost experiences and things like that, if you want.
 
 [01:12:48] Art Bell:  
-You've had ghost experiences at the same time?
+Mm-hmm. You've had ghost experiences at the same time?
 
 [01:12:52] Dick Criswell:  
 Yes, and I find that ghost experiences occur to people that have had UFO experiences, and it just seems like it's more. It happens after a UFO experience or before, and I find that with some of my abductees that they've had some kind of experience with the paranormal.
@@ -983,7 +983,7 @@ And what causes them to come to you?
 They were either referred to me by an individual, or for some reason they just seek me out by word of mouth or whatever in the area.
 
 [01:13:40] Art Bell:  
-If somebody wants to contact you, Dick, how would they do that?
+Mm-hmm. If somebody wants to contact you, Dick, how would they do that?
 
 [01:13:44] Dick Criswell:  
 They can contact me through the website, which is `canyoustandthetruth.com`. It's Dick at `canyoustandthetruth.com`. They can also reach me at my cell phone, which is.
@@ -1955,7 +1955,7 @@ Do you know where it actually came from?
 No, the history of it, the beginning history of it. It's very old. Ouija boards have been around for a lot longer than I have, so no, I don't know the actual beginning of the Ouija board.
 
 [02:11:55] Caller 30 (Hawk):  
-Well, I, my grandmother brought one from the hills of Kentucky that was given to her by someone who called herself a witch, and it was old at that time. And this was nothing like the ones they have now. This was handmade, and it was called a Rajan spirit calling board. R A J A N, and it was not a game like the Ouija board they sell in a game box. This was in a wooden box with symbols on it, and when you opened it, everything was wrapped in black silk, and there was rattles. There was an actual pyramid that you set on the board. It was made out of a dark colored wood, and it had an actual crystal mounted in an eye position hole on one side of the pyramid. And it was supplied with candles and an old hourglass and these ancient looking rattles.
+Well, I, my grandmother brought one from the hills of Kentucky that was given to her by someone who called herself a witch, and it was old at that time. And this was nothing like the ones they have now. This was handmade, and it was called a Rajan spirit calling board. R A J A N, and it was not a game like the Ouija board they sell in a game box. This was in a wooden box with symbols on it, and when you opened it, everything was wrapped in black silk, and there was rattles. There was an actual pyramid that you set on the board. It was made out of a dark colored wood, and it had an actual crystal mounted in an eye position hole on one side of the pyramid. And it was supplied with candles and an old hourglass and these ancient looking rattles. And-
 
 [02:13:15] Art Bell:  
 Did you give it a try?
@@ -2234,7 +2234,7 @@ It is. Hey, I've been watching. I you've stole my thunder, but Fox Network has b
 I know I'm hearing about it all over now.
 
 [02:30:52] Caller 36:  
-Okay, well I you know I know we're short on time, so but you know it's great talk to you.
+Okay, well I you know I know we're short on time, so but you know it's great talk to you. Okay?
 
 [02:30:58] Art Bell:  
 Okay, good to talk to you, sir. Thank you. And I don't know what we've set loose, but again, I guess it's a success from the point of view that what we're getting are sightings of things in the sky. We're not getting abduction reports, other than the ones that come from some time ago. But we are getting massive numbers of sightings in the sky, and well, that's kind of what we asked for. East of the Rockies, you're on the air.
@@ -2246,7 +2246,13 @@ Art.
 Yes.
 
 [02:31:26] Caller 37:  
-Hi. Hi. I'm so happy to get through. I knew I was going to get through. I was laying in bed, sleeping, and my grandson got up to go to the bathroom, and my husband turned on the radio, and I just got up and called you and got through.
+Hi.
+
+[02:31:27] Art Bell:  
+Hi.
+
+[02:31:28] Caller 37:  
+I'm so happy to get through. I knew I was going to get through. I was laying in bed, sleeping, and my grandson got up to go to the bathroom, and my husband turned on the radio, and I just got up and called you and got through.
 
 [02:31:42] Art Bell:  
 Okay.

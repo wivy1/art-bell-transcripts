@@ -59,10 +59,16 @@ It's phenomenal. It is phenomenal to believe that we could have such a huge prob
 I saw an interview on CNN with a Gulf War vet who was quite ill and who had gone to the Veterans Administration, and everybody could go to. And what they essentially told him was, "You're concentrating on your health problems too much. Get a life."
 
 [00:08:01] Joyce Riley:  
-Oh, I'm hearing that so much. In fact, I saw the autopsy report of one 26-year-old man recently, and he was told. Now he's the 82nd Airborne. His mother was kind enough to share the information with and she told me that he was told by the VA that he just had apron strings that were too tight. Now we're talking about a young man who further,
+Oh, I'm hearing that so much. In fact, I saw the autopsy report of one 26-year-old man recently, and he was told. Now he's the 82nd Airborne. His mother was kind enough to share the information with and she told me that he was told by the VA that he just had apron strings that were too tight. Now we're talking about a young man who further-
 
 [00:08:24] Art Bell:  
-Gosh, I'm sorry, go ahead.
+Oh, gosh.
+
+[00:08:25] Joyce Riley:  
+Who-
+
+[00:08:26] Art Bell:  
+I'm sorry, go ahead.
 
 [00:08:26] Joyce Riley:  
 Yeah, who further deteriorated, and let me just tell you, she made a statement, and I must tell you how much I commend this lady. She lives in Salt Lake City, and she said to the doctor, she said, "No, doctor, you don't understand. Guys in the 82nd Airborne don't have tight apron strings, or they wouldn't jump out of airplanes in the first place." Now, how dare we put our men and women in this position?
@@ -609,10 +615,7 @@ Oh, absolutely, absolutely. They want their health back. They want their lives b
 What I'm afraid is that a lot of them are going to just die quietly.
 
 [01:15:05] Joyce Riley:  
-Yes.
-
-[01:15:06] Joyce Riley:  
-Yes.
+Yes. Yes.
 
 [01:15:06] Art Bell:  
 West of the Rockies, you're on the air with Joyce Riley. Hello.
@@ -864,7 +867,13 @@ No, Joyce Riley, sir.
 Sorry, Joyce. One thing I have a problem with is names and events. I have not much difficulty with, you know, a set course of events in order to accomplish a task. I can do that, but I forget names. What happened to me was I came back from the war in March, and apparently I was fine until July. I got sick. I got so sick that they hospitalized me. I had a 105-degree temperature, and then a couple about a couple weeks later, maybe a month, I got real sick. I had ocular palsy. I had loss of sensation in the fingertips of both hands. Loss of reflexes in all extremities. They were afraid that I was going to go into respiratory arrest. They hospitalized me at Fort Bragg. My wife is extremely scared. I would like to know what is the mortality rate? Those who have expressed that they have some symptoms, how many of them have or will die within, you know, a couple of years?
 
 [01:35:01] Joyce Riley:  
-Oh, there's. I can't give you any estimate. I don't know because a lot of this has to do with the strength of your own immune system. If you get treatment, there's a lot of alternative agents out there that help. Alternative medicine items that work. I don't. I don't know how to answer your question. I can simply say find out as much as you can about the disease. Get outside the VA because you're not going to be told the truth inside the VA. Get some help. Does your wife have any symptoms?
+Oh, there's. I can't give you any estimate. I don't know because a lot of this has to do with the strength of your own immune system. If you get treatment, there's a lot of alternative agents out there that help. Alternative medicine items that work. I don't. I don't know how to answer your question. I can simply say find out as much as you can about the disease. Get outside the VA because you're not going to be told the truth inside the VA.
+
+[01:35:25] Caller 8 (Matthew):  
+Okay.
+
+[01:35:25] Joyce Riley:  
+Get some help. Does your wife have any symptoms?
 
 [01:35:28] Caller 8 (Matthew):  
 She has a few. One of the ones I do have is night sweats. She's really complained about that. She has expressed some concern to you.
@@ -1854,7 +1863,19 @@ Thank you.
 Children, pregnant women, and I know this is it marks a very, very small difference, but at least they kept the damn thing secret, and it was revealed years later. Hazel O'Leary came forth and said, "Oh yes, we did this, we did this, and we did that, and we're not proud of it, and that's that." And that was then, and this is now. And now, they just say it straight out. You make it part of the make it the law. God, we've lost our minds. I'm telling you, this is way beyond the pale. This is so awful. Maybe I'm not misreading this. I know I'm not misreading this. Go take a look yourself. There's a link right down my web page. It will take you to the Cornell Law Library, and you will read. You'll be able to read this particular, a section, of code. It's real. East of the Rockies, you're on the air.
 
 [02:44:16] Caller 31:  
-Hello, Art. Hello. With regard to the government testing biological weapons on civilians and chemicals. Yeah, and chemicals. Well, it doesn't surprise me. As a matter of fact, you may recall about it's been about a decade ago there was this huge scandal about the government testing chemical and biological weapons on civilians in the subways of New York?
+Hello, Art.
+
+[02:44:17] Art Bell:  
+Hello.
+
+[02:44:18] Caller 31:  
+With regard to the government testing biological weapons on civilians-
+
+[02:44:25] Art Bell:  
+And chemicals.
+
+[02:44:26] Caller 31:  
+Yeah, and chemicals. Well, it doesn't surprise me. As a matter of fact, you may recall about it's been about a decade ago there was this huge scandal about the government testing chemical and biological weapons on civilians in the subways of New York?
 
 [02:44:46] Art Bell:  
 Yeah, yeah. I mean, that was but sir, but sir, but sir, that was a scandal.

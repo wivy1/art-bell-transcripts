@@ -225,10 +225,10 @@ And I wanted to talk to you about the Y2K.
 Okay.
 
 [00:33:28] Caller 4 (Bill):  
-And nobody's really mentioned anything about what FEMA is, the Federal Emergency Management Agency.
+And nobody's really mentioned anything about what FEMA is, the Federal Emergency Management Agency. And-
 
 [00:33:36] Art Bell:  
-What do you mean? What do you mean what they are?
+What do you mean? What do you mean where they are?
 
 [00:33:38] Caller 4 (Bill):  
 No, what they do.
@@ -279,7 +279,7 @@ Right, and I think what they're planning on doing with all the National Guards t
 You might be right.
 
 [00:34:48] Caller 4 (Bill):  
-Well, Clinton's been trying. Even when he was governor of Arkansas, he was trying to get rid of.
+Well, Clinton's been trying. Even when he was governor of Arkansas, he was trying to get rid of all handguns.
 
 [00:34:52] Art Bell:  
 But you see, there might actually be a reason to have some form of martial law if anarchy begins to, you know, rear its ugly head. Another. Where do you live?
@@ -597,10 +597,16 @@ But it's a pretty rare experience, frankly. It depends on where you are again an
 Well. You'd have to be a pretty stupid farmer to sit there and wait while everything went to seed, wouldn't you?
 
 [00:58:22] Patrick Roy Mooney:  
-Sure. Sometimes you're caught by that. Sometimes just the growing conditions work against you, and that happens. But we're talking about rare occasions here, as opposed to having to buy seed.
+Sure. Sometimes you're caught by that. Sometimes just the growing conditions work against you, and that happens. But we're talking about rare occasions here, as opposed to having to buy seed every-
 
 [00:58:32] Art Bell:  
-Here in the desert, we grow, believe it or not, artichokes. They're really good. Boy, I love artichokes, and I'm not a vegetable kind of guy anyway. But I love artichokes, and so my wife grows them with great success. But a couple of times, we've waited too long, and of course, they go to seed, and then they're not much good. So I would understand that, but it would take a really dumb farmer to generally allow his entire crop to go to seed. You wouldn't expect that. What are the implications of the possible dangers of this? In other words, could it go really wrong?
+Here in the desert, we grow, believe it or not, artichokes.
+
+[00:58:36] Patrick Roy Mooney:  
+Yeah.
+
+[00:58:36] Art Bell:  
+They're really good. Boy, I love artichokes, and I'm not a vegetable kind of guy anyway. But I love artichokes, and so my wife grows them with great success. But a couple of times, we've waited too long, and of course, they go to seed, and then they're not much good. So I would understand that, but it would take a really dumb farmer to generally allow his entire crop to go to seed. You wouldn't expect that. What are the implications of the possible dangers of this? In other words, could it go really wrong?
 
 [00:59:11] Patrick Roy Mooney:  
 Yes, it could. There, or I mean, there's several concerns here about it. The biggest one, frankly, is that there are 1.4 billion people out there around the planet.
@@ -1407,7 +1413,7 @@ Oh yeah, it's not long.
 No, because you know you plant a garden and you plant in your backyard your little you know your little plot. You know not to grow your zucchini next to your pumpkins because you're going to get some weird tasting fruit. So now what are we going to be able to trust?
 
 [01:53:32] Patrick Roy Mooney:  
-Yeah, no, there are a lot of concerns. Frankly, we think that the seeds should be if they're sold at all, we hope they won't be. They should be labeled as being damaged goods because they don't do what seeds normally do, which is
+Yeah, no, there are a lot of concerns. Frankly, we think that the seeds should be if they're sold at all, we hope they won't be. They should be labeled as being damaged goods because they don't do what seeds normally do, which is reproduce themselves.
 
 [01:53:43] Art Bell:  
 Reproduce.

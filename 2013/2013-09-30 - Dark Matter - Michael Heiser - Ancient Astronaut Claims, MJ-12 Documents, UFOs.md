@@ -788,9 +788,15 @@ So you have faith in God, but in terms of a biological being, you need actual ph
 I would not use the word faith. I would use the idea that there is a God is more reasonable. I don't really divorce reason and faith, you know, that much, and I mean some people do, some people don't. But I think faith without reason is pretty useless.
 
 [02:07:35] Caller 1:  
-Right. I mean, I look at faith as just something in your head, just something that you believe in, but there is no actual proof that faith.
+Right. I mean, I look at faith as just something in your head, just something that you believe in, but there is no actual proof that faith-
 
 [02:07:47] Michael Heiser:  
+But you-
+
+[02:07:47] Caller 1:  
+Have faith in that.
+
+[02:07:48] Michael Heiser:  
 But you do have reasons that you believe in whatever you know whatever it is you believe, and I think that's perfectly appropriate. So what I'm saying is, I believe that it's more coherent to believe in a creator than not. To me, that's more reasonable. And you know, this isn't a logic class, so we don't need to you know go down a really boring road for radio. But I'm hoping you get the idea.
 
 [02:08:12] Caller 1:  
@@ -1600,8 +1606,29 @@ Oh, yeah, the old bromide. In answer to your first question, could they these hi
 [03:19:00] Caller 16:  
 Well, I'll tell you. My grandma and I both saw it, and she was she was she believed it may have been my grandfather who died before I was born. We both experienced something paranormal. I just experienced something very strange. It was a light, and it had form, and it was a real. It was a thing. She experienced a light, but it had a different appearance to her. So her impression. She's a very religious person, by the way. So I was surprised that she didn't come out of it with a as a religious experience, but she felt that it was her husband Bob, my grandfather. I got no impression from it other than that it was not of. I can't say it was not not of this world because obviously it was of this world, but it was not something that you know performed according to the nine year old physics that I knew at the time and never has. So there's something else out there. I know this. I don't know what it is.
 
+[03:19:59] Art Bell:  
+Mm-hmm.
+
 [03:20:00] Michael Heiser:  
-Even though you didn't get an impression, I hope you don't mind the conversation here. I'm just I'm curious. Even though you didn't get an impression, would you? Does that rule out a person, you know, in other words, personhood for this thing or whatever it was to you? I'm wondering if you rule it out.
+Even though you didn't get an impression-
+
+[03:20:03] Caller 16:  
+Right.
+
+[03:20:03] Michael Heiser:  
+I hope you don't mind the conversation here. I'm just-
+
+[03:20:05] Caller 16:  
+No.
+
+[03:20:06] Michael Heiser:  
+I'm curious. Even though you didn't get an impression-
+
+[03:20:09] Caller 16:  
+Mm-hmm.
+
+[03:20:10] Michael Heiser:  
+Would you? Does that rule out a person, you know, in other words, personhood for this thing or whatever it was to you? I'm wondering if you rule it out.
 
 [03:20:19] Caller 16:  
 No, not at all.

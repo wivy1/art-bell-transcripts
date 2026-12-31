@@ -2216,10 +2216,10 @@ Right.
 And then you said reversals take place roughly how frequently?
 
 [02:42:37] Ramon E. Lopez:  
-About every half a million years or so, every five hundred thousand years, roughly. I mean, there's well,
+About every half a million years or so, every five hundred thousand years, roughly. I mean, there's a great variability.
 
 [02:42:43] Art Bell:  
-There's a big but, but but we then we're overdue.
+Well- but wai- then we're overdue.
 
 [02:42:49] Ramon E. Lopez:  
 Yes and no. I mean, when you look at the record, some of them sometimes it's 1 million years or more in a reversal. Sometimes it's much quicker.

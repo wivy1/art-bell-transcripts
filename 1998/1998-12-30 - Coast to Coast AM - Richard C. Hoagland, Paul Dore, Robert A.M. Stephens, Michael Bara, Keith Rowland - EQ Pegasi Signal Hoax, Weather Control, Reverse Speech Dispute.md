@@ -197,16 +197,31 @@ Say it. What evidence?
 Yeah, let's get to that. What is?
 
 [00:11:57] Richard C. Hoagland:  
-A lot of this has been based on innuendo and finger pointing. If you go to Mr. Dore's website, you will see a litany of people that are quote supposed to have done this. Hoaxers. By the way-
+A lot of this has been based on innuendo and finger pointing. If you go to Mr. Dore's website, you will see a litany of people that are quote supposed to have done this, hoaxed this. By the way-
 
 [00:12:08] Paul Dore:  
-Oh, that's hard proof. Where's your evidence? Where's the hard proof?
+Oh, that's hard proof. Where's your evidence?
+
+[00:12:09] Richard C. Hoagland:  
+I-
+
+[00:12:11] Paul Dore:  
+Where's the hard proof?
+
+[00:12:11] Richard C. Hoagland:  
+Sorry, none of it is true.
+
+[00:12:13] Paul Dore:  
+Where's the hard proof?
 
 [00:12:13] Richard C. Hoagland:  
-Sorry, none of it is true. You have no proof. You have simple accusations.
+You have no proof. You have simple accusations.
+
+[00:12:16] Art Bell:  
+All right.
 
 [00:12:16] Paul Dore:  
-All right, that's not proof.
+That's not proof.
 
 [00:12:18] Richard C. Hoagland:  
 The only piece of hard electronic fingerprint type evidence comes from you.
@@ -215,7 +230,13 @@ The only piece of hard electronic fingerprint type evidence comes from you.
 Where?
 
 [00:12:24] Richard C. Hoagland:  
-You posted on the GeoCities website on a newsgroup, apparently forging their codes, some kind of message which was traced back to your UK website address.
+You posted on the GeoCities website
+
+[00:12:28] Paul Dore:  
+Where?
+
+[00:12:28] Richard C. Hoagland:  
+On a newsgroup, apparently forging their codes, some kind of message which was traced back to your UK website address.
 
 [00:12:37] Art Bell:  
 All right, let Paul. Hold it, hold it. All right, hold it. Let's let Paul respond to that. Respond to that now, Paul. You did in fact make a posting that I heard you say on another show. You intentionally misled people.
@@ -233,10 +254,22 @@ Yes, exactly. And it's evidently coming from my email address because you can tr
 Oh yes, listen on the internet, anybody can be anybody.
 
 [00:13:51] Paul Dore:  
-Exactly, as we well know. But it's not proof.
+Exactly.
+
+[00:13:52] Art Bell:  
+As we all know.
+
+[00:13:53] Paul Dore:  
+That is not proof.
 
 [00:13:56] Art Bell:  
-No, but you are acknowledging that you did forge one header in an attempt.
+No, but you are acknowledging that you did forge one header in an-
+
+[00:14:00] Paul Dore:  
+Yes.
+
+[00:14:00] Art Bell:  
+In an attempt.
 
 [00:14:01] Paul Dore:  
 Yes.
@@ -245,10 +278,16 @@ Yes.
 Now, Art, let me ask this question. You know, if there's a major bank robbery in town, about four or five million dollars or pounds has been stolen. Does someone who is not involved immediately rush to the bank and stuff banknotes in their pocket and then?
 
 [00:14:14] Paul Dore:  
-Hang on, why do you say I'm not involved? I am involved because I've had my resume ripped off by the likes of yourselves. And
+Hang on, why do you say I'm not involved? I am involved because I've had my resume ripped off by the likes of yourselves. And to-
 
 [00:14:22] Richard C. Hoagland:  
-Now, Mr. Dore, there you go again. As Ronald Reagan said, there you go again.
+Now, Mr. Dore,
+
+[00:14:23] Paul Dore:  
+And to claim-
+
+[00:14:23] Richard C. Hoagland:  
+There you go again. As Ronald Reagan said, there you go again.
 
 [00:14:27] Art Bell:  
 Paul, let me jump in here again. I believe that you went on another radio show and named another individual as the hoaxer.
@@ -821,31 +860,40 @@ You've put it in quotes subsequent to a certain date, but prior to that, you've 
 That's in terms of the IP codes, remember?
 
 [00:34:32] Paul Dore:  
-No, infamous IP codes. Oh my God!
+No.
+
+[00:34:32] Richard C. Hoagland:  
+Infamous IP codes?
+
+[00:34:33] Paul Dore:  
+No, it's in "Oh My God."
 
 [00:34:35] Art Bell:  
 Yeah, he's referring to the one message that you do admit you forged, Paul.
 
 [00:34:41] Paul Dore:  
-No, it's not.
+No, it's not. Well, he might be-
 
-[00:34:41] Art Bell:  
-Well, I think he is.
+[00:34:42] Art Bell:  
+I think he is. I think he is, yeah.
 
 [00:34:43] Paul Dore:  
-He might be, but yeah, he'd throw you a lot. But there's other places where it appears without quotes, quite blatantly without quotes. In the first message, oh my God, he says my name without quotes, and it goes on to say.
+He might be, but yeah, he'd throw you a lot. But there's other places where it appears without quotes, quite blatantly without quotes. In the first message, oh my God, he says my name without quotes, and it goes on to say that it-
 
 [00:34:57] Richard C. Hoagland:  
-And what's the date?
+And what's the date of that?
 
 [00:34:58] Paul Dore:  
-Hang on, it goes on to say.
+Hang on, it goes on to say that it was calculated-
 
 [00:35:00] Richard C. Hoagland:  
 What is the date of that?
 
 [00:35:00] Paul Dore:  
-Why you interrupt me because you don't like?
+Why are you interrupting me? Because you don't like this question?
+
+[00:35:02] Richard C. Hoagland:  
+What's the date?
 
 [00:35:03] Art Bell:  
 He's just asking you what is the date of that.
@@ -2134,7 +2182,13 @@ In fact, to put it in language to where the 25 million listeners can understand.
 Okay, I wouldn't have said all that, but all right, I'm going to read what you did
 
 [01:35:28] Robert A.M. Stephens:  
-I'm guilty of those things, and I want to say something about Richard C. Hoagland. Richard C. Hoagland has never, ever, ever hurt me. Has never written a bad email to me. He has never badmouthed me. He has never ever criticized me. He has never, in any way, shape, or form, ever done anything outside the norm of being an absolute professional.
+I'm guilty of those things, and I want to say something about Richard Hoagland.
+
+[01:35:31] Art Bell:  
+Right.
+
+[01:35:31] Robert A.M. Stephens:  
+Richard Hoagland has never, ever, ever hurt me. Has never written a bad email to me. He has never badmouthed me. He has never ever criticized me. He has never, in any way, shape, or form, ever done anything outside the norm of being an absolute professional.
 
 [01:35:48] Art Bell:  
 All right. Having said that, let me read what you did write to, at least in part, what you wrote to Peter Gersten, then was published in the CAUS newsletter. You wrote, "I am not in this UFO culture, and it frankly leaves me not only empty but deeply angered and hurt at the slander, hate, falsehoods, lies, allegory, allusions, general, overall dementia regarding the real issues that we are confronted that are confronting our nation, its people, the world, concerning the visitors, intruders, and the inexplicable events happening to us. I can say categorically that in the plethora of lies on nearly 1,200 UFO sites, there is not one shred of organized truth. The truth will never be divulged under this protocol. Never. If any of you were attacked as you have attacked NASA or some of the other agencies, would you tell the attacker anything? The answer is no. A case in point, on one site, the Enterprise Mission, I believe, presents to the public by a Dr. Richard C. Hoagland. He's not a doctor actually, and hosted by a Mike Bara, states over and over that NASA plots and executes all unmanned and manned space flights by Masonic symbols and astrological signs, among many other lies. There is a pathological lie, intent to do harm with malice. NASA plots all unmanned and manned space flights by the following: one, algebraic formulas within the field of orbital mechanics; two, locator trajectories based on target intent. Nothing more, nothing less. Space flight is not subject to mumbo jumbo.
@@ -2154,10 +2208,10 @@ Absolutely.
 I don't know where we want to begin here, Richard.
 
 [01:39:21] Richard C. Hoagland:  
-Well, I am. You know, tonight's a night for me to be rather confused, and I'm not normally confused. I can normally follow.
+Well, I am. You know, tonight's a night for me to be rather confused, and I'm not normally confused. I can normally follow fairly well.
 
 [01:39:28] Robert A.M. Stephens:  
-I'm sorry, I can't hear you very well.
+I didn't hear that. I'm sorry. Speak up, Richard.
 
 [01:39:30] Art Bell:  
 Oh, you can't hear Richard?
@@ -2364,10 +2418,10 @@ And I'm also saying there's a lot of other issues that need to be addressed. It 
 Okay, Mr. Stephens. Let's ask you this. Maybe this will help clarify things. What evidence do you see that causes you to conclude that weather control is in fact underway?
 
 [01:44:45] Robert A.M. Stephens:  
-I think that there are categorical things in high Earth space that have to do with the tropopause that I have problems with, and I can't get to a clear answer on it. And NOAA doesn't know. And you go through your chain of command to the best that you possibly can in emails and government servers, and you get to a dead end. If you're interested, some of this stuff I've been interested in. Most of it, no, and it's just by association. So you respond, you go, well, now wait a minute, now wait a minute, you're telling me this, and you go to try to make a follow-up on it, and you reach a closed door. And the whole focus is on the National Reconnaissance Office and the Office of Intruder Assessment. And I got problems with both those outfits, and I've had problems with has nothing to do with UFOs. But I think the whole this whole enigma. This is what I say. I think Peter Gersten and I think Richard C. Hoagland and Art Bell as a mediator to say 25 million Americans. I think you, every one of you people, are absolutely seriously looking for the data. I really seriously do.
+I think that there are categorical things in high Earth space that have to do with the tropopause that I have problems with, and I can't get to a clear answer on it. And NOAA doesn't know. And you go through your chain of command to the best that you possibly can in emails and government servers, and you get to a dead end. If you're interested, some of this stuff I've been interested in. Most of it, no, and it's just by association. So you respond, you go, well, now wait a minute, now wait a minute, you're telling me this, and you go to try to make a follow-up on it, and you reach a closed door. And the whole focus is on the National Reconnaissance Office and the Office of Intruder Assessment. And I got problems with both those outfits, and I've had problems with has nothing to do with UFOs. But I think the whole this whole enigma. This is what I say. I think Peter Gersten and I think Richard C. Hoagland and Art Bell as a mediator to say 25 million Americans. I think you, every one of you people, are absolutely seriously looking for the data. I really seriously do. But I think the way it's gone about-
 
-[01:45:44] Richard C. Hoagland:  
-You just called me a pathological liar.
+[01:45:43] Richard C. Hoagland:  
+Mr. Stephens, you just called me a pathological liar.
 
 [01:45:46] Art Bell:  
 Yeah, I've got to agree. On the one hand, you're saying Richard, along with myself and others, is a serious researcher. I'm not a researcher. I'm a talk show host. Richard is a researcher.
@@ -2376,7 +2430,13 @@ Yeah, I've got to agree. On the one hand, you're saying Richard, along with myse
 Right.
 
 [01:45:58] Art Bell:  
-And you're saying he's a serious, honest researcher. And you said that five minutes after calling him a pathological liar.
+And you're saying he's a serious, honest researcher.
+
+[01:46:01] Robert A.M. Stephens:  
+Mm-hmm.
+
+[01:46:01] Art Bell:  
+And you said that five minutes after calling him a pathological liar.
 
 [01:46:05] Robert A.M. Stephens:  
 I will qualify that very shortly. Do you want me to qualify it now?
@@ -2403,22 +2463,34 @@ All right. Now, when you tell other ph, you're not a PhD. I'm sorry. I could cal
 Mr. Stephens.
 
 [01:47:28] Robert A.M. Stephens:  
-It is very hard to make that when, in fact, Washington D.C. did not get bombed by those persons and did not have this on both sides. That's my data. That's my - and I would say that a statement like that is half a lie.
+It is very hard to make that when, in fact, Washington D.C. did not get bombed by those persons and did not have this on both sides. That's my data. That's my - and I would say that a statement like that is pathologic-
 
-[01:47:44] Richard C. Hoagland:  
-What are you talking about?
+[01:47:42] Richard C. Hoagland:  
+Mr. Stephens! What are you talking about?
+
+[01:47:46] Art Bell:  
+Yeah, I-
 
 [01:47:46] Robert A.M. Stephens:  
-Yeah. Doctor Sauder said that he had a very big indifference with you. Let's. I'll come back to him. Joe Gill, Hawaii. You wanted him when he was working with Enterprise Mission. You wanted him to leave Hawaii because an asteroid was going to destroy.
+Doctor Sauder said that he had a very big indifference with you. Let's. I'll come back to him. Joe Gill, Hawaii. You wanted him when he was working with Enterprise Mission. You wanted him to leave Hawaii because an asteroid was going to destroy the island of Hawaii.
 
-[01:47:58] Richard C. Hoagland:  
-Joe Gill has he ever worked?
+[01:47:57] Richard C. Hoagland:  
+Who is Joe Gill, and has he ever worked at Enterprise?
+
+[01:48:00] Robert A.M. Stephens:  
+Got it right here. I'll read you this.
 
 [01:48:00] Art Bell:  
-Listen, this is getting very confusing, and I, Mr. Stephens, I don't know.
+All right, I- Listen, I- This is getting very confusing, and I, Mr. Stephens, I don't know.
 
 [01:48:06] Robert A.M. Stephens:  
-You have asked me to qualify pathologists. I've qualified it.
+It's not confusing.
+
+[01:48:07] Art Bell:  
+Yes, it is.
+
+[01:48:07] Robert A.M. Stephens:  
+You asked me to qualify pathologics. I've qualified it.
 
 [01:48:10] Art Bell:  
 No, you haven't.
