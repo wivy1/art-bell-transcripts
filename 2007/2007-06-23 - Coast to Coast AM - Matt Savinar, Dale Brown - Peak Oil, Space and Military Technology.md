@@ -455,7 +455,7 @@ I'm a realist. I just know that's not going to happen.
 I don't think it's going to happen either. That's why I'm pretty pessimistic about our about you know what the future holds for us.
 
 [00:40:00] Art Bell:  
-Have you done a lot of this is fodder for a future program? But have you done any research into alternative fringe stuff?
+Have you done a lot of... This is fodder for a future program, but have you done any research into alternative fringe stuff?
 
 [00:40:10] Matt Savinar:  
 You mean like free energy?
