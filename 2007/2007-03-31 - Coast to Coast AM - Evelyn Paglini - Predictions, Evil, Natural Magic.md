@@ -942,7 +942,7 @@ Yes.
 And so, anytime you talk to a remote viewer, and he wants to say it's a no-no. You can, with your audience and good conscience, tell them about your experiments. And as far as remote influencing, don't you think that using the forces of nature and putting rain where drought was isn't that influencing?
 
 [01:16:51] Art Bell:  
-It is, yes.
+It is, yes. It is.
 
 [01:16:53] Evelyn Paglini:  
 And so how can you say that there is no such thing as remote influencing? You can, with the power of the millions of minds that you were directing, proved it. Now take it into magic, Art.
@@ -1692,16 +1692,28 @@ Yeah, before we go to the phones, Art, can I make one more little statement?
 Yes,
 
 [02:14:47] Evelyn Paglini:  
-I know you have cats, and so do I, and I'm very worried because I feel that this recall is not over. I feel that it's going to spread and continue to spread, and so I really want to tell people out there that have pets, please be very, very careful, because I think this is not over with yet.
+I know you have cats, and so do I, and I'm very worried because I feel that this recall is not over. I feel that it's going to spread and continue to spread, and so I really want to tell people out there that have
+
+[02:15:01] Art Bell:  
+Mm-hmm.
+
+[02:15:01] Evelyn Paglini:  
+Pets, please be very, very careful, because I think this is not over with yet.
 
 [02:15:06] Art Bell:  
-Yeah, and I read something earlier that said cats are going to be far more affected than our dogs.
+Yeah, and I read something earlier that said cats are going to be far more affected than our dogs. There's something about their-
 
 [02:15:10] Evelyn Paglini:  
-Yeah, and I have cats, and so do you, and so I just thought I'd put that out there. Thank you.
+Yeah, and I have cats, and so do you,
+
+[02:15:13] Art Bell:  
+Yeah.
+
+[02:15:13] Evelyn Paglini:  
+And so I just thought I'd put that out there. Thank you.
 
 [02:15:15] Art Bell:  
-Something about their physiology. Thank you, Lori in Vancouver. You're on with Evelyn.
+Something about their physiology. Thank you. Lori in Vancouver, you're on with Evelyn.
 
 [02:15:19] Caller 21 (Lori):  
 Thank you. I really appreciate your show and your intelligence, both of you.
@@ -1764,7 +1776,7 @@ I've already bought like six bottles of this Punch, and I just listen intently t
 Thank you.
 
 [02:19:24] Caller 23 (Joanne):  
-You've been very blessed, Dr. Paglini.
+You've been very blessed. Dr. Paglini?
 
 [02:19:28] Evelyn Paglini:  
 Yes.
@@ -1920,10 +1932,16 @@ There was like no sound whatsoever. I got up in the morning. I told my mother th
 And your point is?
 
 [02:26:20] Caller 26 (Jerome):  
-My point is this: I turn around and I see like a bright light, you know. And I open my eyes, I see this mist like hovering over my bed. And there, as time or whatever, like birds are chirping, everything, you know. I mean, it's morning, and everything like ceased. You know, I mean, totally. And I don't know what to make of it or whatever. It was like so unbelievable that, you know, like something like.
+My point is this: I turn around and I see like a bright light, you know. And I open my eyes, I see this mist like hovering over my bed. And there, as time or whatever, like birds are chirping, everything, you know. I mean, it's morning, and everything like ceased. You know, I mean, totally. And I don't know what to make of it or whatever. It was like so unbelievable that, you know, like something like
 
 [02:27:05] Art Bell:  
-I'm trying to call. I'm trying to figure out why you would want to go back to sleep if you found something black hovering above your bed. I would think getting up and starting the day and getting out of bed would be a definite option.
+Well, I'm trying to-
+
+[02:27:05] Caller 26 (Jerome):  
+Entered the room.
+
+[02:27:06] Art Bell:  
+I'm trying to call- I'm trying to figure out why you would want to go back to sleep if you found something black hovering above your bed. I would think getting up and starting the day and getting out of bed would be a definite option.
 
 [02:27:20] Caller 26 (Jerome):  
 Right. That's what I thought.
@@ -1932,13 +1950,25 @@ Right. That's what I thought.
 Well, yeah, but you went back to bed.
 
 [02:27:24] Caller 26 (Jerome):  
-No, all I did was like I laid down, and as soon as I closed my eyes, it's daylight, and I closed my eyes. You know, and there was something like penetrating my eyes to open it because it's like a bright light. And my mom used to babysit like five kids, and they were screaming. No, no, for real.
+No, all I did was like I laid down, and as soon as I closed my eyes, it's daylight, and I closed my eyes. You know, and there was something like penetrating my eyes to open it because it's like a bright light. And my mom used to babysit like five kids,
+
+[02:27:47] Art Bell:  
+And they were screaming, right.
+
+[02:27:48] Caller 26 (Jerome):  
+At like the time.
+
+[02:27:49] Art Bell:  
+Mm-hmm.
+
+[02:27:49] Caller 26 (Jerome):  
+No, no, for real.
 
 [02:27:51] Art Bell:  
 Yeah, and they were screaming. You said-
 
-[02:27:54] Caller 26 (Jerome):  
-Please listen.
+[02:27:51] Caller 26 (Jerome):  
+Please, Art, Art, please listen.
 
 [02:27:55] Art Bell:  
 I am listening. You said they were screaming.

@@ -616,7 +616,7 @@ And I was wondering if you've seen the video by Norio Hayakawa. It's called The 
 I'm familiar with the video. I haven't seen it yet.
 
 [00:48:06] Caller 2:  
-Okay, this was made in late '91, and according to him, in the fall of '95, there's going to be a fake encounter with the aliens in our government, trying to prove that the aliens are dangerous and they're going to attack us, and that this is going to be, is kind of a hoax to promote this one world government. Have you heard Dan series on that?
+Okay, this was made in late '91, and according to him, in the fall of '95, there's going to be a fake encounter with the aliens in our government, trying to prove that the aliens are dangerous and they're going to attack us, and that this is going to be, is kind of a hoax to promote this one world government. Have you heard any theories on that?
 
 [00:48:32] Art Bell:  
 All right, thank you.
@@ -1081,7 +1081,13 @@ All right. By our standards, then, that would make them very fragile beings, wou
 [01:17:36] Kevin Randle:  
 They seem to be very fragile, yes. And they- but, but again, without better information from the autopsies, I mean, we talk about the outward structures and what they looked like from that point of view, but we have very limited information of any of the internal structures or things like that.
 
-I think Len Stringfield has done some work that suggested they had a big heart-lung pumping station that pumps a clear, clear fluid through the bodies, but they didn't have a- the separate organs like we do for the heart and the lung. But we have very limited information on that.
+I think Len Stringfield has done some work that suggested they had a big heart-lung pumping station that pumps a clear, clear fluid through the bodies.
+
+[01:18:00] Art Bell:  
+Hmm.
+
+[01:18:00] Kevin Randle:  
+But they didn't have a- the separate organs like we do for the heart and the lung. But we have very limited information on that.
 
 [01:18:06] Art Bell:  
 Still, somehow it's nice to think of them as, by human standards, kind of glass-jawed. In other words, we could take one swipe at them and probably knock them across the room and break several bones.

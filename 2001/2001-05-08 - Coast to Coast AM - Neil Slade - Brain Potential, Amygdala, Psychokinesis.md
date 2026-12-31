@@ -605,7 +605,7 @@ No, obviously not. You have to know what you're doing. But I mean, even with som
 Yes, but the people who I've been involved with who've done acupuncture, I trust implicitly, and these are people with decades of experience.
 
 [00:58:29] Art Bell:  
-I mean, I'd want to have an MRI machine going or something, so they knew exactly where they were going. But somehow they know
+I mean, I'd want to have an MRI machine going or something, so they knew exactly where they were going. But somehow they know, huh?
 
 [00:58:36] Neil Slade:  
 This particular point that I had done in my head is not that uncommon in acupuncture. So again, you know, don't try this at home, folks. You know, all acupuncture should be done by somebody who is a qualified, licensed acupuncture specialist. So you know, it sounds pretty hairy, but I've had I generally had very good experience with acupuncture.
@@ -1331,7 +1331,13 @@ As a transformer.
 In other words, if the discipline involved by this man is to have the brain arrange these nerve cells so that they're conducting in a manner that would be similar to a transformer, that's very interesting.
 
 [01:40:30] Neil Slade:  
-I many years ago, I read all of the Carlos Castaneda books.
+I rec- Many years ago, I read-
+
+[01:40:32] Art Bell:  
+Huh.
+
+[01:40:32] Neil Slade:  
+All of the Carlos Castaneda books.
 
 [01:40:35] Art Bell:  
 Yes.
@@ -1571,7 +1577,13 @@ Well, I'll give you a good example, and I think most people could relate to this
 Yeah, like when you come back from a trip.
 
 [02:01:28] Neil Slade:  
-Yeah, you know, or you open up your refrigerator and there's just there's stuff that's been growing and it's ready to move inside your. How does that affect?
+Yeah.
+
+[02:01:28] Art Bell:  
+Chaos.
+
+[02:01:29] Neil Slade:  
+You know, or you open up your refrigerator and there's just there's stuff that's been growing and it's ready to move inside your. How does that affect?
 
 [02:01:38] Art Bell:  
 Is that what your fridge looks like?

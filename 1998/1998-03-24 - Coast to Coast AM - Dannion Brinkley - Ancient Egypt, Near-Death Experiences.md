@@ -296,10 +296,10 @@ You know, that can be said about a lot of us.
 You know about the Brookings report, right?
 
 [00:22:58] Dannion Brinkley:  
-No, no.
+No.
 
 [00:22:58] Art Bell:  
-It was a report done for the government that suggested if alien contact was made, or if we were to discern something about our background, like you and I are talking about right now, it could not be released. The social disruption, the paradigms of science that would fall, would be so great that the information would have to be withheld. That was a report done for the government by the Brookings Institute.
+No? It was a report done for the government that suggested if alien contact was made, or if we were to discern something about our background, like you and I are talking about right now, it could not be released. The social disruption, the paradigms of science that would fall, would be so great that the information would have to be withheld. That was a report done for the government by the Brookings Institute.
 
 [00:23:29] Dannion Brinkley:  
 Well, I can accept that someone thinks that, okay, but I don't buy it. 48 years old, Art, like a lot of people in this age group, and we can take anything. We just want to know the truth. And I believe that the opportunity of where what's happened in Egypt in the Middle East, we will either seize the day. I don't have to go to Mars to discover if these chambers are there. And the belief that how they built the pyramids is one thing, but what the pyramids, a lot of them are built on these cult temples, as they call them, are so old that they are 10 to 20 thousand years older than we've ever thought that they could be, or at least 7,000 years older. And even Egyptologists are admitting to 150 to 200 to 300 years older than their estimates because of the writings that they're discovering, and that there are writings now on monuments that are being discovered that no one's been there for 10,000 years digging holes to wear irrigation. Then we're in a place where we have the chance to watch it, to be observant of it, to be a part of this unfoldment. I want to know because at first I know that you don't die.
@@ -329,10 +329,16 @@ Oh, that's right.
 I wrote "At Peace in the Light."
 
 [00:29:03] Art Bell:  
-Thank you.
+Thank you. At peace.
 
 [00:29:04] Dannion Brinkley:  
-At peace. Yeah, but I'm not my person in the company of Betty Eadie. She's a great person. And there are people still arguing that, but there's those of us who've moved on past it and are trying to do with it that, like my hospice work and the hospice work of everybody in the CIA, and commitment to veterans and commitment to the elderly and caring about the quality of that. Using what happened to this in this event that's happened to me three times, and really applying it.
+Yeah, but I mean-
+
+[00:29:05] Art Bell:  
+So much light, it's hard-
+
+[00:29:06] Dannion Brinkley:  
+I don't mind being in the company of Betty Eadie. She's a great person. And there are people still arguing that, but there's those of us who've moved on past it and are trying to do with it that, like my hospice work and the hospice work of everybody in the CIA, and commitment to veterans and commitment to the elderly and caring about the quality of that. Using what happened to this in this event that's happened to me three times, and really applying it.
 
 [00:29:32] Art Bell:  
 You know why I put that down? Because you and I were talking about Betty Eadie earlier today.
@@ -985,43 +991,61 @@ I know. So there must be a reason that you are.
 Well, I think I don't. You know, I try not to ponder that because we're all. I'm in a state of being. You know, I'm playing the hand I'm dealt. I'm putting as much love and compassion as I am possible and capable with my flawed nature and personality that I can. And you know what, Art? I don't see me any different than so many other people out there. You know, I don't see such a great difference. I'm a survivor, and in the course of surviving, I've learned how to be, try to be more loving, and to be more compassionate, and to care more. I think that all of us are really trying to do that, and we just need each other's support to do it. And I take a great deal of strength and comfort from the love that people give me, and the things, just like he just said, and I try with all my heart to give that love back. And maybe that has a color and a hue and a tone to it that helps us really know we are still connected to the other side.
 
 [01:12:05] Art Bell:  
-Yeah, I had a guest on the other night who just made me a believer in auras. I'll tell you, east of the Rockies, you're on the air with Dannion Brinkley.
+Yeah, I had a guest on the other night who just made me a believer in auras. I'll tell you, east of the Rockies, you're on the air with Dannion Brinkley. Hello.
 
-[01:12:14] Caller 8 (Gary):  
-Hello, Art.
+[01:12:13] Caller 8 (Gary):  
+Art, how are you doing?
 
 [01:12:14] Art Bell:  
-How are you doing?
-
-[01:12:15] Caller 8 (Gary):  
-Fine.
-
-[01:12:15] Art Bell:  
-Where are you?
+Fine. Where are you?
 
 [01:12:16] Caller 8 (Gary):  
 I'm calling from Flint, Michigan.
 
 [01:12:17] Art Bell:  
-All right. And who are you?
+All right.
 
-[01:12:20] Dannion Brinkley:  
+[01:12:19] Caller 8 (Gary):  
+And-
+
+[01:12:19] Dannion Brinkley:  
+And who are you?
+
+[01:12:20] Art Bell:  
 Yeah, who are you?
 
 [01:12:21] Caller 8 (Gary):  
-Gary. Gary from Flint, Michigan.
+Gary.
+
+[01:12:21] Art Bell:  
+Gary.
+
+[01:12:21] Caller 8 (Gary):  
+Gary from Flint, Michigan.
 
 [01:12:23] Dannion Brinkley:  
-Hi, Gary.
+Hi, Jerry.
 
 [01:12:24] Caller 8 (Gary):  
-Gary with a G. I can. G-A-R-Y.
+Gary with a G.
 
-[01:12:27] Art Bell:  
+[01:12:25] Dannion Brinkley:  
+Hi, Gary.
+
+[01:12:25] Caller 8 (Gary):  
+G-A-R-Y.
+
+[01:12:27] Dannion Brinkley:  
 Got it.
 
 [01:12:27] Caller 8 (Gary):  
-Hi, Dannion. I can't believe I'm talking to you.
+Hi, Dannion.
+
+[01:12:28] Dannion Brinkley:  
+Hi, Ga-
+
+[01:12:29] Caller 8 (Gary):  
+I can't believe I'm talking to you.
 
 [01:12:31] Dannion Brinkley:  
 Is that good or bad?
@@ -1369,10 +1393,22 @@ Yes.
 Do you?
 
 [01:31:37] Caller 13 (Joanne):  
-Mm-hmm. I had my own switch off the tree to be spanked with.
+Mm-hmm.
+
+[01:31:38] Art Bell:  
+Do you-
+
+[01:31:38] Caller 13 (Joanne):  
+I cut my own switch off the tree to be spanked with.
 
 [01:31:41] Art Bell:  
-Yeah, yeah, that's like digging your own grave later on.
+Yeah.
+
+[01:31:43] Caller 13 (Joanne):  
+Uh-huh.
+
+[01:31:44] Art Bell:  
+Yeah, that's like digging your own grave later on.
 
 [01:31:47] Caller 13 (Joanne):  
 I had four healthy children.
@@ -1417,7 +1453,7 @@ Well, of course. I mean, you know. I mean, if that's what my mother did, me and 
 Conventional thinking now is that little Johnny must have what little Johnny wants, and if little Johnny wants to dump ashtrays on the floor to see what kind of design they make, then that's a growing experience for little Johnny.
 
 [01:33:28] Caller 13 (Joanne):  
-That's almost little Johnny.
+That's what's wrong with little Johnny.
 
 [01:33:29] Art Bell:  
 Yes, yeah, you're damn right. It is.

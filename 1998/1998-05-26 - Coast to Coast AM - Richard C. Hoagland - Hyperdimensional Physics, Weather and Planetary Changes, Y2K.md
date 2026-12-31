@@ -254,16 +254,34 @@ By I believe I forget who publishes it. You know, some institution that's
 Is gravity a function of mass?
 
 [00:16:40] Richard C. Hoagland:  
-Ah, yes. But there is a proportional constant that relates mass to acceleration of things falling for another object under the force of gravity. That proportionality constant, which is called G, which every high school physics class measures at some point. You know, when a kid enters a physics class in high school, right? At some point, you duplicate what's called the Cavendish experiment.
+Ah, yes. But there is a proportional constant that relates mass to acceleration of things falling for another object under the force of gravity. That proportionality constant, which is called G, which every high school physics class measures at some point. You know, when a kid enters a physics class in high school?
+
+[00:17:02] Art Bell:  
+Right.
+
+[00:17:02] Richard C. Hoagland:  
+At some point, you duplicate what's called the Cavendish experiment.
 
 [00:17:05] Art Bell:  
-All right, real quick now because we're coming on.
+All right, real quick now because we're coming on a break.
 
 [00:17:06] Richard C. Hoagland:  
-Basically, measures this constant of gravity. Well, guess what, guys? In the last few months, the constant of gravity has changed by in one measurement 6% compared to the standard textbook models.
+Which basically measures this constant of gravity. Well, guess what, guys? In the last few months, the constant of gravity has changed by in one measurement 6%-
 
-[00:17:20] Art Bell:  
-What? What? What? What? What? The constant of gravity? You mean on Earth?
+[00:17:18] Art Bell:  
+What?
+
+[00:17:18] Richard C. Hoagland:  
+Compared to the standard textbook models.
+
+[00:17:21] Art Bell:  
+What?
+
+[00:17:21] Richard C. Hoagland:  
+6%.
+
+[00:17:22] Art Bell:  
+What? What? What? The constant of gravity? You mean on Earth?
 
 [00:17:24] Richard C. Hoagland:  
 On Earth, in laboratory, including the one upstairs.
@@ -656,7 +674,13 @@ No, but you want good radio. You want controversy.
 Look, good. A lot of times, Richard. A lot of times, good radio is balanced radio.
 
 [00:38:10] Richard C. Hoagland:  
-All right. Sometimes it is. And well, this isn't Republicans and Democrats. This is people who are willing to play fair. The fact that Greenberg wants to exempt off the board fundamental things at Cydonia, whose geometry he agrees with, but he doesn't want to give us the credit for it. Tells me he's playing dirty pool. And of course, well I know, but because we have said so much about him, you're going to be forced now to bring him on and make his argument. That's fine. I just am not going to dignify the man who I don't think is a scientist. I think he is on a political witch hunt, and I am not going to.
+All right. Sometimes it is. And well, this isn't Republicans and Democrats. This is people who are willing to play fair. The fact that Greenberg wants to exempt off the board fundamental things at Cydonia, whose geometry he agrees with, but he doesn't want to give us the credit for it. Tells me he's playing dirty pool. And of course-
+
+[00:38:29] Art Bell:  
+Well, I know, but isn't it-
+
+[00:38:30] Richard C. Hoagland:  
+Because we have said so much about him, you're going to be forced now to bring him on and make his argument. That's fine. I just am not going to dignify the man who I don't think is a scientist. I think he is on a political witch hunt, and I am not going to dignify-
 
 [00:38:42] Art Bell:  
 But I mean, is that not obvious rather quickly in any debate whether it's really witch hunt or whether somebody's coming at you intellectually, honestly, like Edgar Mitchell, for example?
@@ -2081,7 +2105,13 @@ Well, I happen to have exquisite information as to how Sarah got onto this quest
 Oh, good. Good.
 
 [01:59:09] Richard C. Hoagland:  
-So you can have an effect, or you are having an effect. This is kind of like the Open University of the Air. My own metaphor, my own analogy here is because of national security, because of secrecy, because of computers, because of experts, because of the priesthood. This Y2K problem has been relatively unknown even in the last couple of years. Imagine if we'd been able to freely discuss this problem 10 years ago, we would not be facing a problem in the next couple of years because there would have been time to deal with it. Now we have almost no time. Similarly, in terms of the geological and meteorological and environmental factors, including the consciousness part, which we really haven't gotten into, I know. If we can get rid of some of this infernal nonsensical security and secrecy, which has no means to serve except to protect those who are still doing stuff they don't want the rest of us to know about, there is no enemy anymore. Really, come on, that technology, that knowledge, which is fundamentally revolutionary, it tosses oil and coal and nuclear in it in the ash can of history, which means, of course, it threatens a few mega empires, economic and otherwise. That technology can be used to serve all of us and to guide us into a much more fruitful future, where this planet is going to do pretty nasty things to us, not because it doesn't like us, but because it's the nature of the physics of the solar system in which we live.
+So you can have an effect, or you are having an effect. This is kind of like the Open University of the Air. My own metaphor, my own analogy here is because of national security, because of secrecy, because of computers, because of experts, because of the priesthood. This Y2K problem has been relatively unknown even in the last couple of years. Imagine if we'd been able to freely discuss this problem 10 years ago, we would not be facing a problem in the next couple of years because there would have been time to deal with it. Now we have almost no time. Similarly, in terms of the geological and meteorological and environmental factors, including the consciousness part, which we really haven't gotten into.
+
+[01:59:56] Art Bell:  
+I know.
+
+[01:59:57] Richard C. Hoagland:  
+If we can get rid of some of this infernal nonsensical security and secrecy, which has no means to serve except to protect those who are still doing stuff they don't want the rest of us to know about, there is no enemy anymore. Really, come on, that technology, that knowledge, which is fundamentally revolutionary, it tosses oil and coal and nuclear in it in the ash can of history, which means, of course, it threatens a few mega empires, economic and otherwise. That technology can be used to serve all of us and to guide us into a much more fruitful future, where this planet is going to do pretty nasty things to us, not because it doesn't like us, but because it's the nature of the physics of the solar system in which we live.
 
 [02:00:40] Art Bell:  
 All right, this is from the Sunday Times. Western intelligence is now warning of possible nuclear meltdown in the former Soviet bloc as a result of the so-called Millennium Bug. This is expected to cripple computers worldwide at midnight of December 31st, 1999. Intelligence sources say some 65 Soviet-made civilian nuclear power plants scattered across the former Warsaw Pact countries could malfunction as their computers fall victim to the Y2K glitch that makes them interpret the 00 data as 1900 instead of 2000 nuclear power plants. Richard?
@@ -2213,19 +2243,37 @@ Well, what does going shallow mean? If you look at it in terms of an Earth-Moon 
 My question is, why was that particularly demonstrable in thirteen versus any of the other any other mission?
 
 [02:07:22] Richard C. Hoagland:  
-And this is where hyperdimensional physics has one hell of an answer, because that was the only mission, Art, manned or unmanned, where we turned off because of lack of electrical power every rotating thing in the spacecraft. Remember, they powered down the IMU inertial measuring unit, yes, which spinning gyroscopes.
+And this is where hyperdimensional physics has one hell of an answer, because that was the only mission, Art, manned or unmanned, where we turned off because of lack of electrical power every rotating thing in the spacecraft. Remember, they powered down the IMU-
+
+[02:07:40] Art Bell:  
+Absolutely.
+
+[02:07:40] Richard C. Hoagland:  
+Inertial measuring unit-
+
+[02:07:41] Art Bell:  
+Yes, yes.
+
+[02:07:41] Richard C. Hoagland:  
+Which has little spinning gyroscopes.
 
 [02:07:43] Art Bell:  
 Correct.
 
 [02:07:44] Richard C. Hoagland:  
-Over that long distance, 200,000 miles, the hyperdimensional effect of little spinning gyros, which are spinning at tens and thousands of RPMs, correct, was enough. I believe in this model to change that trajectory and change the force of gravity versus a spacecraft with things in it that spin.
+Over that long distance, 200,000 miles, the hyperdimensional effect of little spinning gyros, which are spinning at tens and thousands of RPMs-
+
+[02:07:54] Art Bell:  
+Correct.
+
+[02:07:55] Richard C. Hoagland:  
+Was enough, I believe in this model, to change that trajectory and change the force of gravity versus a spacecraft with things in it that spin.
 
 [02:08:06] Art Bell:  
 Well, that's a very interesting contention.
 
 [02:08:09] Richard C. Hoagland:  
-We have a thousand of them. Physics is specific predictions based on empirical models, and that's why I can't wait to get you know. There's a guy out in California who I met. I met his family in the University of Utah, who apparently is so upset with NASA only putting $50,000 into the Podkletnov experiment.
+We have a thousand of them. Physics is specific predictions based on numerical models, and that's why I can't wait to get you know. There's a guy out in California who I met. I met his family in the University of Utah, who apparently is so upset with NASA only putting $50,000 into the Podkletnov experiment.
 
 [02:08:31] Art Bell:  
 Yes. The anti-gravity.

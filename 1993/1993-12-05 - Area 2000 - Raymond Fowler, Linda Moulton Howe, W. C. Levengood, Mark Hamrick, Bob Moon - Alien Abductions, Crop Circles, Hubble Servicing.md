@@ -1039,18 +1039,24 @@ Yes.
 Oh, you've got to take everything into consideration, and you might not believe it to be so, but you at least included this part of your baseline.
 
 [01:45:11] Art Bell:  
-Indeed. Line two. Good evening. You're on the air with Ray Fowler. Hello.
+Indeed. Line two. Good evening. You're on the air with Ray Fowler.
 
 [01:45:14] Caller 9:  
-Hello. I was sleeping about three or four years ago, and I woke up. I just wanted to look down. I looked down. I found my body, stretched out in bed, still asleep. I was literally sitting there beside myself, watching myself sleeping.
+Hello.
 
-Then the wall in front of me lit up and intense bright light, and then black hole images, black hole images appeared in this world of loud light. And the images, they seem to be symbolic or symbols of events or things that happened during the course of my life. But I was so freaked out about what happened, what I was looking at.
+[01:45:16] Art Bell:  
+Hello.
+
+[01:45:17] Caller 9:  
+I was sleeping about three or four years ago, and I woke up. I just happened to look down. I looked down and saw my body stretched out in bed, still asleep. I was literally sitting there beside myself, watching myself sleeping.
+
+Then the wall in front of me lit up and intense bright light, and then black hole images, black hole images appeared in this wall of white light. And the images, they seem to be symbolic or symbols of events or things that happened during the course of my life. But I was so freaked out about what happened, what I was looking at.
 
 [01:46:26] Art Bell:  
 Caller, I'm curious, how did you end up with that impression from the black holes, that it was symbolic of events in your life. Was this just a feeling, or was it?
 
 [01:46:34] Caller 9:  
-They were almost like pictures of there was one particular image that that still stays with me because when I saw this, yeah, I couldn't sit there and look at it.
+They were like- They were almost like pictures of- There was one particular image that that still stays with me because when I saw this, yeah, I couldn't sit there and look at it.
 
 [01:46:56] Art Bell:  
 All right, caller, I'm terribly sorry. We're at the end of the program, and I'm going to have to go.

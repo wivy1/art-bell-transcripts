@@ -365,11 +365,17 @@ Okay, okay.
 [00:39:22] Albert Taylor:  
 I went to the class because I was looking for answers on what was happening to me because it went from happening once every couple weeks to happening several times a week, three times a week, and then sometimes three times a night. So it got my attention.
 
-[00:39:37] Art Bell:  
-Oh, that'd get my attention too. Yeah,
+[00:39:36] Art Bell:  
+Wow. Oh-
+
+[00:39:38] Albert Taylor:  
+So I-
+
+[00:39:38] Art Bell:  
+That'd get my attention too. And-
 
 [00:39:40] Albert Taylor:  
-Yeah, and I would you know, and this was happening at night, and then I'd have to go and literally fly to Houston Space Center and help train the astronauts on how to assemble the space station in the giant pool there. So it was, and it was, let's say, distracting and stressful. So I went to her and to the class, and during the class, she was the first person outside of my family that ever said, "Has anybody ever ever felt paralyzed at night?" And my hand shot up because I'd never heard anybody talk about that except for my family. And I said, "Yeah, it happens to me all the time." And she immediately replied, and she was the first person ever said. She said, "You may be having out of body experiences."
+Yeah. Yeah, and I would you know, and this was happening at night, and then I'd have to go and literally fly to Houston Space Center and help train the astronauts on how to assemble the space station in the giant pool there. So it was, and it was, let's say, distracting and stressful. So I went to her and to the class, and during the class, she was the first person outside of my family that ever said, "Has anybody ever ever felt paralyzed at night?" And my hand shot up because I'd never heard anybody talk about that except for my family. And I said, "Yeah, it happens to me all the time." And she immediately replied, and she was the first person ever said. She said, "You may be having out of body experiences."
 
 [00:40:21] Art Bell:  
 Were you worried for your mental stability?
@@ -540,7 +546,13 @@ The more you hear. So the slower you go, if you go through fast, some of those t
 All right, doctor. All right, all right. Let's say that I'm up to step number four, and I've got the buzzing, and I feel kind of paralyzed, and I want to take the next step. In other words, I want out of my body. This is where I fail. This is where I get scared, and I can't make it. What can I do at that juncture to jump to go?
 
 [00:49:36] Albert Taylor:  
-Well, there's two things you need to do. First, is that you need to calm down because it's exciting and the excitement can bring you back. You need to suspend any kind of ideas you have on what's going to happen. Just be an observer because if you think about something, you could scare yourself during that process. Yeah, it could happen very easily. And then once that happens, if you have, if you can't see already, because sometimes the vision, your vision just comes on. If you can't see, say to yourself, "I want to see." And it's really, I know it sounds simple, but ask and you shall receive.
+Well, there's two things you need to do. First, is that you need to calm down because it's exciting and the excitement can bring you back. You need to suspend any kind of ideas you have on what's going to happen. Just be an observer because if you think about something, you could scare yourself during that process.
+
+[00:49:56] Art Bell:  
+Huh.
+
+[00:49:57] Albert Taylor:  
+Yeah, it could happen very easily. And then once that happens, if you have, if you can't see already, because sometimes the vision, your vision just comes on. If you can't see, say to yourself, "I want to see." And it's really, I know it sounds simple, but ask and you shall receive.
 
 [00:50:14] Art Bell:  
 Okay.
@@ -734,14 +746,20 @@ Right.
 [01:05:17] Albert Taylor:  
 Things like that. But one of the reasons I got into it is because I was really trying to draw a connection because I was having encounters with deceased relatives, and I was trying to see if there was something physically I could do to connect the two, and that's why I looked into the technology that was available today and the activities that people were conducting around the world.
 
-[01:05:44] Art Bell:  
-All right, slow up.
+[01:05:43] Art Bell:  
+All right. All right, slow up.
 
 [01:05:45] Albert Taylor:  
 Do this.
 
 [01:05:45] Art Bell:  
-Slow up. Yeah. I mean, you just blurt these things out. You were having encounters with dead relatives. Now that's an artifact of an NDE, not an OBE.
+Slow up. Yeah. I mean, you just blurt these things out. You were having encounters with dead relatives. Now that's an artifact of an NDE,
+
+[01:05:56] Albert Taylor:  
+Yeah, by the way-
+
+[01:05:56] Art Bell:  
+Not an OBE.
 
 [01:05:58] Albert Taylor:  
 As a matter of fact. Yeah, I didn't tell you. We didn't. I. That's. I didn't know that I was going to be going into a realm that we go into when we die. I had. I didn't know about that.
@@ -1291,7 +1309,13 @@ I can imagine my past or my life review when I die, and I can imagine it in many
 I haven't had that. I haven't had a near-death experience, but it is really, really common, and especially when you first come out of your body on the astral plane, depending on what your focus is, that encounter it is like an exchange of energy, but it is sexual.
 
 [01:55:35] Art Bell:  
-I mean, after all, sex is a function of our bodies, right? It's a physical function, so you would think out of body. But pardon me?
+I mean, after all, sex is a function of our bodies, right? It's a physical function,
+
+[01:55:40] Albert Taylor:  
+Right. But it- but consciousness thing too.
+
+[01:55:41] Art Bell:  
+So you would think out of body. But pardon me?
 
 [01:55:44] Albert Taylor:  
 It's a consciousness thing too. Because I and I was doing some little bit of research into this. Is no one that I talked to could describe to me an orgasmic experience? You can you know what it feels like, but very few people can actually put it into words. So if you look at that, and then what she talked about merging with a higher aspect of something, be it God, Jesus, or her higher self, that it was very similar. So that leads me to believe that there it's a lot more than just on the physical level because it exists in multiple areas on the non-physical level and it means something.

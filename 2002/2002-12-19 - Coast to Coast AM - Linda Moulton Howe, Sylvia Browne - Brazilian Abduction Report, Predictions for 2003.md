@@ -1418,7 +1418,13 @@ It's over. But, you know, I'm finding more and more people. I started to tell yo
 Yeah, yeah. Well, that might be. Might be. All right.
 
 [01:51:34] Sylvia Browne:  
-But so many have wonderful guides and loved ones that watch over us. I mean, you know, you can't discredit the fact when I was standing in a room with a woman that was dying because I've seen so many death and dying, and she said Ruth's here, and everybody in the family said, "No, Ruth isn't here. She's in Colorado." She said, "I'm telling you, Ruth isn't." Of course, the woman died two hours later. The phone rang, and they said Ruth was dead. How do you explain that? I mean, and I could give you story after story, thousands of stories that make your hairs stand up on end. I mean, after a while, you've got to say, "Hey, come on, something's going on here."
+But so many have wonderful guides and loved ones that watch over us. I mean, you know, you can't discredit the fact when I was standing in a room with a woman that was dying because I've seen so many death and dying, and she said Ruth's here, and everybody in the family said, "No, Ruth isn't here. She's in Colorado."
+
+[01:51:51] Art Bell:  
+Uh-huh.
+
+[01:51:51] Sylvia Browne:  
+She said, "I'm telling you, Ruth is." And of course, the woman died two hours later. The phone rang, and they said Ruth was dead. How do you explain that? I mean, and I could give you story after story, thousands of stories that make your hairs stand up on end. I mean, after a while, you've got to say, "Hey, come on, something's going on here."
 
 [01:52:08] Art Bell:  
 You believe? Many believe it's impossible for any sensible person to walk outside and look into the night sky and not believe there are others. There must be others.

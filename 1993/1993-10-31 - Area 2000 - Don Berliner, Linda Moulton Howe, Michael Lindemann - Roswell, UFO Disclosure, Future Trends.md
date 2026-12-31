@@ -332,7 +332,13 @@ Okay. But back to this idea of comparing the early days with today. I don't see 
 Today, most of the coverage we see is unfortunately under the heading of entertainment, because there is not all that much breaking news on the subject. Gradual trends, gradual development, but hardly any spectacular sightings that produce news coverage, that warrant news coverage. And so with abductions, they're so complicated, and they are so emotional and so personal that they're very difficult to cover, and so the public isn't aware of a tremendous detail on these. And so,
 
 [00:33:15] Art Bell:  
-All right, let's go backwards. You wrote the book Crash Corona. Tell me a little bit about that crash. What impresses you so much and everybody else about it, and what's new in terms of people coming forward?
+All right, let's go backwards.
+
+[00:33:17] Don Berliner:  
+Yes.
+
+[00:33:17] Art Bell:  
+You wrote the book Crash Corona. Tell me a little bit about that crash. What impresses you so much and everybody else about it, and what's new in terms of people coming forward?
 
 [00:33:30] Don Berliner:  
 What impresses me is the witnesses. After all, this is all you have in the great majority of UFO incidents, whether they're conventional sightings or crashes and retrievals or whatever. Neither you nor I was there when it happened, so all we have is the testimony of people who claim to have been there and seen something very unusual. In the case of the crash near Corona, New Mexico, in '47, it's the number of witnesses, the caliber of those witnesses, the behavior of the witnesses.
@@ -353,13 +359,13 @@ Oh boy, I don't. Oh, over a dozen first-hand witnesses, and more than that many 
 How much did the witnesses actually see? When we say witnesses, are we talking about people who saw the crash itself, saw the pieces on the ground, saw the alien bodies that some people have talked about? What kind of witness testimony are we talking about?
 
 [00:34:57] Don Berliner:  
-We're talking about people who saw and handled wreckage and can describe it in detail. We're talking about people who say they were involved in SGIs, in trading it out, loading it on military aircraft, being members of crews that flew the stuff out from Roswell Army Airfield, including pilots of the transport airplanes, people who were involved in the cover-up, people who claim to have seen the remains at other bases. What about Roswell?
+We're talking about people who saw and handled wreckage and can describe it in detail. We're talking about people who say they were involved in, as GIs, in crating it up, loading it on military aircraft, being members of crews that flew the stuff out from Roswell Army Airfield, including pilots of the transport airplanes, people who were involved in the cover-up, people who claim to have seen the remains at other bases. Just about every aspect of it.
 
-[00:35:42] Art Bell:  
-About Roswell? After reading this, oh well,
+[00:35:41] Art Bell:  
+That's a lot of testimony.
 
-[00:35:43] Don Berliner:  
-Well, well, that's why we can write a book about you know Roswell.
+[00:35:42] Don Berliner:  
+Oh, yeah. Well, well, that's why you can write a book about it. You're not stuck writing a little magazine article. There's a lot of testimony.
 
 [00:35:50] Art Bell:  
 There has never, there never has been since Roswell an incident of similar seriousness, has it?
@@ -694,7 +700,13 @@ I'm calling from Oceanside, California.
 Oceanside, yes, sir.
 
 [01:02:00] Caller 3:  
-Hi, Mr. Berliner. Hi, Art. Hey, for the most part, whenever I hear people talking about things dealing with aliens and visits from outer space, It's always when will the government release information, or how is the government going to do it, and things like that. How about the possibility of an alien spacecraft just plain coming out of the sky and exposing themselves to the you know some great population center?
+Hi, Mr. Berliner.
+
+[01:02:02] Don Berliner:  
+Hi.
+
+[01:02:02] Caller 3:  
+Hi, Art. Say, for the most part, whenever I hear people talking about things dealing with aliens and visits from outer space, It's always when will the government release information, or how is the government going to do it, and things like that. How about the possibility of an alien spacecraft just plain coming out of the sky and exposing themselves to the you know some great population center?
 
 [01:02:39] Art Bell:  
 Coming down at say the White House, something like that.
@@ -1355,17 +1367,17 @@ The other thing is- the other question I had is on- when- if the government buil
 [01:39:21] Don Berliner:  
 Frequently.
 
-[01:39:21] Caller 14:  
-Okay. No, most any time when they build a new aircraft. What? The other item is that why are you investigating putting on putting on a box model of the simulator?
+[01:39:22] Caller 14:  
+Okay. No, most any time when they build a new aircraft. The other item is that why aren't you investigators checking on, checking in on, on investigating, say, the simulator companies?
 
-[01:39:30] Art Bell:  
-And
+[01:39:37] Art Bell:  
+All right. Should I-
 
-[01:39:31] Caller 14:  
-So it's no longer a paper model.
+[01:39:38] Caller 14:  
+Because nobody has brought that up before. That's it.
 
-[01:39:42] Art Bell:  
-That's it. All right, thank you very much. Don, is that how you classify yourself? By the way, are you an investigator?
+[01:39:41] Art Bell:  
+All right, thank you very much. Don, is that how you classify yourself? By the way, are you an investigator?
 
 [01:39:49] Don Berliner:  
 Not primarily. I'm a writer and reporter. I've done some investigating, but I say in the case of the book, Stan Friedman did the great bulk of the investigating, and well, I would not describe myself that way.
@@ -1421,13 +1433,7 @@ I am not.
 Different Berliner, I guess.
 
 [01:42:52] Don Berliner:  
-No,
-
-[01:42:53] Caller 16:  
-No, no.
-
-[01:42:55] Don Berliner:  
-That's Berlitz.
+No, no, no. That's Berlitz.
 
 [01:42:56] Caller 16:  
 Oh, I'm sorry. Okay, I screwed that one up altogether. Okay, second question. We're all getting old. I'm sorry. Earlier, Al Bielek was mentioned, and I wondered if you had done any research or writing about the Philadelphia Experiment. I just understood that you said you're not really a researcher, but I wondered what you knew about that.

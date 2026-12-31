@@ -143,7 +143,13 @@ It does seem like they ought to, you know, if remote viewing is accurate, then t
 Well, given the highly potentially cataclysmic nature of what he's saying, I would like to suggest that maybe he has some other people on that would corroborate, or some of the other individuals that he remote views and teams with on with him to-
 
 [00:27:52] Art Bell:  
-That's a good idea. Yes, it's good. That's good. I like that idea.
+That's a good idea.
+
+[00:27:53] Caller 2 (John):  
+Uh, say-
+
+[00:27:53] Art Bell:  
+Yeah, it's good. That's good. I like that idea.
 
 [00:27:56] Caller 2 (John):  
 But okay, but no, Mister Dean Radin, and that was an amazing interview you did with him. He was talking about how these random number generating nodes were actually becoming more less random prior to September 11th.
@@ -281,7 +287,13 @@ Oh, yes.
 But that cloning issue of his, you know, I mean, how can somebody expect to clone an arm or a liver or a heart or something like that without having the nervous system, the endocrine system, and all these glands that you know help make up the operation of these organs?
 
 [00:36:59] Art Bell:  
-I don't know. I've wondered. Yeah, I've wondered about that for a long time myself. I understand Ron Reagan is going to make an appeal at the Democrats' convention just about to start for stem cell research to go forward full speed, and so it's going to look an awful lot like Ron Reagan is endorsing the Democrats.
+I don't know. I've wondered.
+
+[00:37:01] Caller 6 (Kevin):  
+Exactly.
+
+[00:37:01] Art Bell:  
+Yeah, I've wondered about that for a long time myself. I understand Ron Reagan is going to make an appeal at the Democrats' convention just about to start for stem cell research to go forward full speed, and so it's going to look an awful lot like Ron Reagan is endorsing the Democrats.
 
 [00:37:20] Caller 6 (Kevin):  
 Well, I agree with the stem cell research. You can find stem cells in the umbilical cord, you know, between the child and the placenta.
@@ -992,7 +1004,13 @@ I think the latter, Art, principally because his son, who appears to be followin
 For a long time, but they haven't escalated to the point where they, for example, as you were doing, suggest that we actually put our own system together based on the transmissions conveniently made for us by the fence. What would you need? What do you need, Peter, to make this idea happen? You need volunteers. Do you need people who write software? Do you need people who might already have the software to put it in your hand? What do you need?
 
 [01:58:56] Peter Davenport:  
-Well, if anybody has been working on this type of technology, please get in touch with me because I would like to know where you are with your technology, with your project, and how what they have done might be of assistance to us. Now we have to build a relatively specialized system, although it is my understanding that the passive radar system that works at the University of Washington, with relatively little adaptation, then that is principally writing of code, as you correctly suggest. Yes, you need an algorithm and a substantial body of code to handle all of this veritable torrent of information that is going to be coming down to your antennas. But we have put together a small team of electrical engineering and physicists who are very interested in this project. Frankly, I cannot be much help in that domain for reasons that I've already explained during this program, but the real message here, the message that I find so terribly exciting, is that this project, if it is successful, and there is no reason it shouldn't be successful, is going to take away from the U.S. government the monopoly that it has enjoyed heretofore for the last 57 years since the dawning of the age of modern ufology. We are offering, in fact, threatening may not be too strong a term here. This project will take away the U.S. government's monopoly with regard to its ability to detect UFOs, not just in the atmosphere, but for thousands of miles out from the surface of the Earth, that is what I find interesting, because it is going to allow us.
+Well, if anybody has been working on this type of technology, please get in touch with me because I would like to know where you are with your technology, with your project, and how what they have done might be of assistance to us. Now we have to build a relatively specialized system, although it is my understanding that the passive radar system that works at the University of Washington, with relatively little adaptation, then that is principally writing of code, as you correctly suggest.
+
+[01:59:32] Art Bell:  
+Yes.
+
+[01:59:32] Peter Davenport:  
+You need an algorithm and a substantial body of code to handle all of this veritable torrent of information that is going to be coming down to your antennas. But we have put together a small team of electrical engineering and physicists who are very interested in this project. Frankly, I cannot be much help in that domain for reasons that I've already explained during this program, but the real message here, the message that I find so terribly exciting, is that this project, if it is successful, and there is no reason it shouldn't be successful, is going to take away from the U.S. government the monopoly that it has enjoyed heretofore for the last 57 years since the dawning of the age of modern ufology. We are offering, in fact, threatening may not be too strong a term here. This project will take away the U.S. government's monopoly with regard to its ability to detect UFOs, not just in the atmosphere, but for thousands of miles out from the surface of the Earth, that is what I find interesting, because it is going to allow us.
 
 [02:00:57] Art Bell:  
 But they're going to find it threatening.
@@ -1016,7 +1034,19 @@ It's going to cause a lot of stomach acid to be generated in Washington, D.C. Th
 Then they'd have control of it.
 
 [02:02:39] Peter Davenport:  
-Then they would have control, but they're transmitting the signal. Yes, we are only sitting and listening to it.
+Then they would have control, but-
+
+[02:02:40] Art Bell:  
+But they're transmitting the signal.
+
+[02:02:42] Peter Davenport:  
+Yes.
+
+[02:02:44] Art Bell:  
+God.
+
+[02:02:44] Peter Davenport:  
+We are only sitting and listening to it.
 
 [02:02:47] Art Bell:  
 Yes.
@@ -1256,7 +1286,13 @@ In two cases, I have submitted the idea twice to the same billionaire, and in on
 However, there must have been some unusual level of interest, or you would not have been given audience.
 
 [02:27:01] Peter Davenport:  
-A great deal of interest. They actually sat up and said, "What? You're able to detect UFOs with this system unambiguously, objectively, and without the aid of an eyewitness, a human eyewitness." Right. And that is what we are talking about tonight. And I said, "Yes, that is the case." And we need money. The money will go principally for some hardware. Although, if people would like to see how simple a passive radar receiver is, they can go to our website, `ufocenter.com`. I've posted my article there. It shows photographs of what a passive radar system, a simple one, looks like, and it's really no more complicated than a Bayan radio, for heaven's sake.
+A great deal of interest. They actually sat up and said, "What? You're able to detect UFOs with this system unambiguously, objectively, and without the aid of an eyewitness, a human eyewitness?"
+
+[02:27:14] Art Bell:  
+Right.
+
+[02:27:14] Peter Davenport:  
+And that is what we are talking about tonight. And I said, "Yes, that is the case." And we need money. The money will go principally for some hardware. Although, if people would like to see how simple a passive radar receiver is, they can go to our website, `ufocenter.com`. I've posted my article there. It shows photographs of what a passive radar system, a simple one, looks like, and it's really no more complicated than a Bayan radio, for heaven's sake.
 
 [02:27:47] Art Bell:  
 Yeah, yeah, that, that part of it, right. But-
@@ -1430,7 +1466,25 @@ Hi. I was wondering for a long time. Wouldn't UFOs generate a wavefront and a wa
 Yeah. Very good point. The problem is you wouldn't know what you were listening to unless you knew what that transmitted signal was. But amplifying on your point, it is possible that they may generate trails of ionized particles in the atmosphere, the way a meteor does. In which case, we'll be able to detect them by reflecting the signal off that trail behind them,
 
 [02:42:01] Art Bell:  
-What you're talking about really would allow a picture of whatever it is, if it is sophisticated sufficiently, a picture to be drawn on a screen of what it is screeching across the sky, and going to raise a lot of concerns. East of the Rockies, you're on the air with Peter Davenport. Hello. Yes, you.
+What you're talking about really would allow a picture of whatever it is, if it is sophisticated sufficiently, a picture to be drawn on a screen of what it is screeching across the sky, and-
+
+[02:42:16] Peter Davenport:  
+Yep.
+
+[02:42:17] Art Bell:  
+It's gonna raise a lot of concerns.
+
+[02:42:18] Peter Davenport:  
+Yeah.
+
+[02:42:18] Art Bell:  
+East of the Rockies, you're on the air with Peter Davenport. Hello.
+
+[02:42:22] Caller 16:  
+Uh.
+
+[02:42:23] Art Bell:  
+Yes, you.
 
 [02:42:24] Caller 16:  
 Oh, okay. The passive radar could it be launched into space on some sort of platform and used to monitor extraterrestrial activity or anything like that from up in space?
@@ -1532,7 +1586,13 @@ Yes.
 If we get this network set up, I can foresee a scenario in which they will come to us for information and request whether we might be willing to share with them what we are detecting with our systems.
 
 [02:49:33] Art Bell:  
-Granted, that's one scenario. Yes, and I see others where guys with rifles come in and take your stuff away.
+Granted, that's one scenario.
+
+[02:49:36] Peter Davenport:  
+Yes.
+
+[02:49:36] Art Bell:  
+And I see others where guys with rifles come in and take your stuff away.
 
 [02:49:41] Peter Davenport:  
 Yeah, yeah. I hope again. I hope our government hasn't gotten to that stage. I've lived under governments like that, and it's very unpleasant. If our government is going down that path, then I think it's time that we force the issue and get some attention on it and get things turned around in this country.

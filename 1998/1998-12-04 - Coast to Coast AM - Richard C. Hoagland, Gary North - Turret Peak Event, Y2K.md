@@ -338,13 +338,7 @@ Welcome back.
 Thank you.
 
 [00:25:26] Caller 1:  
-I can't wait to see you on Millennium.
-
-[00:25:28] Art Bell:  
-I'll tell you what.
-
-[00:25:28] Caller 1:  
-We gave up on that show a year ago, but now we have to watch this one.
+I can't wait to see you on Millennium. I'll tell you what. We gave up on that show a year ago, but now we have to watch this one.
 
 [00:25:31] Art Bell:  
 All right, good.
@@ -1516,13 +1510,13 @@ That's right.
 The difficulty, Art, is when the phrase "the computer is down" refers to your health, your future, your money, your electricity, your everything. When those four words really puts your life in danger or your financial health in danger, then we're going to see what people do. And I don't think they're going to walk away quietly and come back in an hour.
 
 [01:33:41] Art Bell:  
-That's- here's somebody from Rochester, New York, who writes, "To the point tonight, you're interviewing Gary North again. One of his quote must do to keep my life as much like it is now mandates is to stock up on prescription medications. Clearly, this does make sense to a lot of listeners who value their current lifestyle. Unfortunately, there is a bit of a problem with the practical implementation of all this. Where and how, for example, do I go about obtaining an extra six months' supply of all the medicines that I and my family take every day? Your audience can't go directly to a pharmacy to order or purchase their supply, nor can they, with any expectation of success, go to their doctor and request a set of prescriptions for the upcoming Y2K survival needs." He makes a good point.
+That's- here's somebody from Rochester, New York, who writes, "To the point tonight, you're interviewing Gary North again. One of his quote must do to keep my life as much like it is now mandates is to stock up on prescription medications. Clearly, this does make sense to a lot of listeners who value their current lifestyle. Unfortunately, there is a bit of a problem with the practical implementation of all this. Where and how, for example, do I go about obtaining an extra six months' supply of all the medicines that I and my family take every day? Your audience can't go directly to a pharmacy to order or purchase their supply, nor can they, with any expectation of success, go to their doctor and request a set of prescriptions for the upcoming Y2K survival needs." He makes a good point. So in other words-
 
 [01:34:33] Gary North:  
-Excellent point. How the hell does he do it?
+Excellent point.
 
 [01:34:34] Art Bell:  
-What does he do?
+How the hell does he do it? What does he do?
 
 [01:34:37] Gary North:  
 There's no answer. So go to the next question. It's a brilliantly stated point for which there is no answer. If the system is down, if the computer is down, there's no answer for that question.

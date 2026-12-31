@@ -218,7 +218,7 @@ Nothing. Okay, so you went out with the group, right?
 Yes.
 
 [00:26:18] Art Bell:  
-And it was estimated there were 1,000 people there by another caller.
+And it was estimated there were 1,000 people there by another caller. Is that-
 
 [00:26:23] Caller 3:  
 I would say four to five hundred. I did not see 1,000.
@@ -227,7 +227,7 @@ I would say four to five hundred. I did not see 1,000.
 All right. All right, four or five hundred.
 
 [00:26:29] Caller 3:  
-We just missed the crowd at eleven, at 10:20. I mean, 20 minutes after the hour.
+And he dismissed the crowd at eleven, at 10:20. I mean, 20 minutes after the hour. He-
 
 [00:26:34] Art Bell:  
 So then it sounds like what my wife saw would have been about the right time, about 10:15.

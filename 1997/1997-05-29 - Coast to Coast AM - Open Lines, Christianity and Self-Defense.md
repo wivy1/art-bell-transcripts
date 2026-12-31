@@ -553,10 +553,16 @@ Would be that the block was molten at some point.
 That would have probably melted the hair. No, he surmised that it was actually poured like concrete.
 
 [00:36:23] Art Bell:  
-Oh yeah, that's what I meant when I said molten.
+Oh yeah.
+
+[00:36:23] Caller 7 (Scott):  
+And he-
+
+[00:36:24] Art Bell:  
+That's what I meant when I said molten.
 
 [00:36:25] Caller 7 (Scott):  
-Okay, yes, liquid, and he was able to figure out which minerals and whatnot, you know, could be used to do this, and said that you know, people probably just brought the raw materials in baskets and made a mold and poured them in place.
+I see. Okay, yes, liquid, and he was able to figure out which minerals and whatnot, you know, could be used to do this, and said that you know, people probably just brought the raw materials in baskets and made a mold and poured them in place.
 
 [00:36:43] Art Bell:  
 It's certainly possible. Yeah, you know, I've heard that theory, and it makes sense. I think to me.
@@ -1854,13 +1860,25 @@ Right.
 And then when we finally got into an area where we could pick up your program, and you were talking about your book, I thought, "Isn't that wonderful?" I'm not the only one that noticed.
 
 [01:43:40] Art Bell:  
-That's right, and I at first, you know, the book came out the first printing, and I guess I knew it would do well, but I've got to tell you, I was blown away. My publisher was blown away. Everybody concerned and around it was blown away. It went in two weeks, and there's just it was ridiculous, and it's because it's a mass feeling, and a lot of people have not been communicating it to each other.
+That's right, and I at first, you know, the book came out the first printing, and I guess I knew it would do well, but I've got to tell you, I was blown away. My publisher was blown away. Everybody concerned and around it was blown away. It went in two weeks, and there's just it was ridiculous, and it's because it's a mass feeling, and-
+
+[01:44:08] Caller 23:  
+Right.
+
+[01:44:08] Art Bell:  
+And a lot of people have not been communicating it to each other.
 
 [01:44:11] Caller 23:  
 That's right.
 
 [01:44:12] Art Bell:  
-But the minute they hear it described, they go, "Yeah, you know, that's exactly what I feel."
+But the minute they hear it described, they go, "Yeah."
+
+[01:44:16] Caller 23:  
+Yeah.
+
+[01:44:16] Art Bell:  
+"You know, that's exactly what I feel."
 
 [01:44:18] Caller 23:  
 That's right. That's right. It's very real, and-
@@ -3544,7 +3562,13 @@ He believes that he has his in his ear, not nose.
 Oh, it's not in his nose.
 
 [03:05:24] Art Bell:  
-Right, and the first thing to do is to confirm that there is really something there, and to do that, you've got to go to a doctor, and a doctor will be more than happy to oblige you with an X-ray or an MRI or whatever, and take a look and be sure something is really there.
+Right, and the first thing to do is to confirm that there is really something there, and to do that, you've got to go to a doctor, and a doctor will be more than happy to oblige you with an X-ray or an MRI or whatever-
+
+[03:05:35] Caller 43:  
+Uh huh.
+
+[03:05:35] Art Bell:  
+And take a look and be sure something is really there.
 
 [03:05:38] Caller 43:  
 Uh huh.

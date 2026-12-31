@@ -625,7 +625,13 @@ Well,
 Several states, and the only thing that kept me from being in the pen over murder when this damn little sheriff came in and threw the collar down in front of my kids and, "I just shot your dog. He was down there running with coyotes." Well, you had a big old red tick hound, and the red tick hound was this big old dumb pup, and the coyote females came and he was down running through the brush.
 
 [00:41:24] Art Bell:  
-Well, I would ask you the same thing I asked the man with the cat at a distance. How would you know the difference between a feral dog and a-
+Well, I would ask you the same thing I asked the man with the cat. At a distance, how would you know the difference between a feral dog
+
+[00:41:30] Caller 12:  
+Well.
+
+[00:41:30] Art Bell:  
+And a-
 
 [00:41:31] Caller 12:  
 He answered your question. You just didn't want to hear it. I'm not for it or against. I'm against it. Okay.
@@ -949,7 +955,13 @@ There's a similar ring around much of the Mediterranean, and it's related to pla
 Yes.
 
 [01:01:49] Jim Berkland:  
-Well, here down in Owen in Mammoth Lakes, within a week there were three quakes of over 6.5 magnitude. And then when the big earthquake hit Landers in 1992, down your way.
+Well, here down in Owen in Mammoth Lakes, within a week there were three quakes of over 6.5 magnitude.
+
+[01:01:58] Art Bell:  
+Huh.
+
+[01:01:59] Jim Berkland:  
+And then when the big earthquake hit Landers in 1992, down your way.
 
 [01:02:03] Art Bell:  
 Right.
@@ -1186,7 +1198,7 @@ And every year they were saying we're 10 years away, we're a decade away, and I 
 Right?
 
 [01:20:17] Jim Berkland:  
-And I spread my hands out on the desk and I leaned over and told all these experts, gentlemen, we have an earthquake prediction gap, and not one of them smiled. Oh boy! So, some people take themselves too seriously. But what I do is say, keep an open mind. If we don't keep an open mind, ears and eyes, we're not really being scientific. And it always troubled me. I was trained for 10 years in college and university. I taught the universities on the East and West Coast, and was always kind of middle of the road, mainstream scientist. And I didn't think you could predict earthquakes until 1974, when I looked into six earthquakes that had greeted me as county geologist for Santa Clara County in late 1973, and all six of those quakes occurred at the time of the new or full moon, and I thought, "Well, this is a preferred time. This is kind of a seismic window, time of high potential for quakes." And I made a prediction on January 8th that we'd have a four to five magnitude quake in the county, and it happened two days later. And I thought, "Boy, this is simple. What's the tough about predicting earthquakes?" And I kept it quiet for a couple of years. When I was asked to speak to the alumni scholarship award-winning ceremony at San Jose State University, they said they couldn't interest the media that I have anything interesting and stimulating and controversial with the terms. And I said, "Well, I have something along that line. It's not ready for publication, but okay, I'll do it." And I didn't realize how effective they were. There were four television cameras and 10 reporters with pencils poised to hear me speak and make a prediction, which didn't happen. So I said, call me back in October, and I got a double header on the first day of my window in October on the day of the eclipse of the moon. USGS said he's merely matching two random series of events. It's a little better than reading tea leaves, and they haven't changed their opinion ever since. So there are so many things that are happening. The windows, the seismic windows from the tides, tell me approximately when I have an eight-day window associated with the high tides.
+And I spread my hands out on the desk and I leaned over and told all these experts, gentlemen, we have an earthquake prediction gap, and not one of them smiled. Oh boy! So, some people take themselves too seriously. But what I do is say, keep an open mind. If we don't keep an open mind, ears and eyes, we're not really being scientific. And it always troubled me. I was trained for 10 years in college and university. I taught the universities on the East and West Coast, and was always kind of middle of the road, mainstream scientist. And I didn't think you could predict earthquakes until 1974, when I looked into six earthquakes that had greeted me as county geologist for Santa Clara County in late 1973, and all six of those quakes occurred at the time of the new or full moon, and I thought, "Well, this is a preferred time. This is kind of a seismic window, time of high potential for quakes." And I made a prediction on January 8th that we'd have a four to five magnitude quake in the county, and it happened two days later. And I thought, "Boy, this is simple. What's the tough about predicting earthquakes?" And I kept it quiet for a couple of years. When I was asked to speak to the alumni scholarship award-winning ceremony at San Jose State University, they said they couldn't interest the media. Did I have anything interesting and- "Stimulating and controversial" were the terms. And I said, "Well, I have something along that line. It's not ready for publication, but okay, I'll do it." And I didn't realize how effective they were. There were four television cameras and 10 reporters with pencils poised to hear me speak and make a prediction, which didn't happen. So I said, call me back in October, and I got a double header on the first day of my window in October on the day of the eclipse of the moon. USGS said he's merely matching two random series of events. It's a little better than reading tea leaves, and they haven't changed their opinion ever since. So there are so many things that are happening. The windows, the seismic windows from the tides, tell me approximately when I have an eight-day window associated with the high tides.
 
 [01:22:25] Art Bell:  
 But you've got to be able to say where too.
@@ -1423,7 +1435,13 @@ Right.
 Real damage. But more lamentable was the loss of several thousand lives. Oh, my hackles rose on seeing that. What do these British mean, telling us lost several thousand when I know for a fact it was only a few hundred? Come on, where they think we are a third world country? And I was very provincial.
 
 [01:41:37] Art Bell:  
-I really have wondered about this accident or accident, a tragedy toll that we get. It seems so strangely released. And -
+I really have wondered about this accident or accident, a tragedy toll that we get.
+
+[01:41:43] Jim Berkland:  
+Mm-hmm.
+
+[01:41:44] Art Bell:  
+It seems so strangely released. And -
 
 [01:41:46] Jim Berkland:  
 Yes.
@@ -2440,7 +2458,13 @@ Well, I'm really surprised you haven't felt one of the fours they've had there i
 Right, all right. Well, I think I once asked you, and it was kind of an interesting answer, as I recall. If you could be at the site of a very large earthquake, would you do it? Would you go there?
 
 [02:43:27] Jim Berkland:  
-Yes, but I wouldn't be on top of the county building, as it was for the Loma Prieta quake. That's the only quake of the 80-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about 5 feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And -
+Yes, but I wouldn't be on top of the county building, as I was for the Loma Prieta quake.
+
+[02:43:32] Art Bell:  
+Uh-huh.
+
+[02:43:33] Jim Berkland:  
+That's the only quake of the 80-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about 5 feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And -
 
 [02:43:56] Art Bell:  
 Well, I lived 10 years of my life on the island of Okinawa, Jim, and I went through a lot of really big earthquakes. And I would have no desire whatsoever to experience another one. And I have experienced several. We had a pretty good one here in the desert, as you know, a number of years ago.
@@ -2482,7 +2506,19 @@ Is there a is that? I mean, I'm 60 miles south of Lake Erie, so I don't know. Yo
 You could have felt that easily. Yes.
 
 [02:45:08] Caller 21:  
-You know that that was the one thing, and then the other thing is I'm. I heard your other fireworks buddy call Art. I'm a pyrotechnician, and basically, we did a build a 36-inch-diameter shell and fired it at a big competition up here in our area. And the gas company actually brought a seismologist in, because about 2 miles away, I guess they had an underground line running, and they were actually worried that this thing coming out of the mortar would affect 2 miles away, their gas line. Would the waves? Would there be that easily, Jim? The transmission of the force of you know it was about a 970-pound shell that we popped about 2,000 feet in the air.
+You know that that was the one thing, and then the other thing is I'm. I heard your other fireworks buddy call Art. I'm a pyrotechnician, and basically, we did a build a 36-inch-diameter shell and fired it at a big competition up here in our area. And the gas company actually brought a seismologist in, because about 2 miles away, I guess they had an underground line running.
+
+[02:45:35] Art Bell:  
+Mm-hmm.
+
+[02:45:36] Caller 21:  
+And they were actually worried that this thing coming out of the mortar would affect
+
+[02:45:42] Jim Berkland:  
+Hmm.
+
+[02:45:42] Caller 21:  
+Two miles away, their gas line. Would the waves? Would there be that easily, Jim? The transmission of the force of you know it was about a 970-pound shell that we popped about 2,000 feet in the air.
 
 [02:46:00] Art Bell:  
 Would that show up seismically, Jim?

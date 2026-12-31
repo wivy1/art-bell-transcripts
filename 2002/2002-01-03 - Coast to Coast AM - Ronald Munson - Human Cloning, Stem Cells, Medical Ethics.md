@@ -2000,7 +2000,7 @@ Well, there, I think we would have say we have certain principles that would vio
 Well, but they wouldn't be. That's just it, though. They wouldn't be human beings as we understand.
 
 [02:29:31] Ronald Munson:  
-Well, I'm afraid that we would then have to talk about what would they be. I'm not sure they wouldn't be human beings. I think that we would recognize that if they were not human beings, they were sufficiently close that we would, as a same moral philosophy, they have an interest. Namely, their interest is not to be treated in ways that we would treat subhumans that we have created in ways to be subservient, which is to say, we would want to give them the same rights that we have.
+Well, I'm afraid that we would then have to talk about what would they be. I'm not sure they wouldn't be human beings. I think that we would recognize that if they were not human beings, they were sufficiently close that we would, as they say in moral philosophy, they have an interest. Namely, their interest is not to be treated in ways that we would treat subhumans that we have created in ways to be subservient, which is to say, we would want to give them the same rights that we have.
 
 [02:30:07] Art Bell:  
 Well, at what percentage of human full human DNA do your moral objections begin? Considering that there's 2% difference between the highest primate and humans,

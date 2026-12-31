@@ -1120,7 +1120,13 @@ Abilene, Texas.
 Okay.
 
 [02:17:32] Caller 1:  
-I had a question for your for him. Was that not back in the mid-'70s? If he had any ideas, we had some. There were lots of reports of cattle mutilation. I was in the Air Force at Cannon Air Force Base at Clovis, New Mexico, from 1974 to 1977. But back in 1975, '76, around Melrose, New Mexico, where we had bomb ranges, we had lots of reports of cattle mutilation. And I wonder if any of the studies have been done in that area.
+I had a question for your for him. Was that not back in the mid-'70s? If he had any ideas, we had some. There were lots of reports of cattle mutilation. I was in the Air Force at Cannon Air Force Base at Clovis, New Mexico, from 1974 to 1977. But back in 1975, '76, around Melrose, New Mexico, where we had bomb ranges, we had lots of reports of cattle mutilation.
+
+[02:18:01] Art Bell:  
+Okay.
+
+[02:18:01] Caller 1:  
+And I wonder if any of the studies have been done in that area.
 
 [02:18:04] Art Bell:  
 Okay, this was in Clovis.
@@ -1189,7 +1195,7 @@ Okay, Colm.
 Yeah, well, the last point is definitely feasible, but the fact is there were so many different eyewitnesses, and I'm speaking about the Illinois case that saw this object going right over them, and in addition to the four or five cops that saw this object, we went on the ground out there, and we beat the bushes. We got an additional 20 eyewitnesses, many of whom saw this object up close and personal, and there was absolutely no way it was a anything like a C-130. But it could have had a transponder signature that corresponded to a C-130 that was picked up. That's definitely possible. In terms of the other questions, the information that we've got for this thing is it is this is not a dirigible in the usual understanding of dirigible. This is a very sturdy, high tech composite object. In other words, we're not talking about a standard dirigible that goes up to 100,000 feet. This thing is built for those altitudes.
 
 [02:24:07] Caller 3:  
-Okay. What about propulsion? Though there still should have been some noise, you know, because even if it's a, you know, what helium or whatever filled or something that light float that makes it float, it still has to have some kind of propulsion.
+Okay. What about propulsion, though? Wouldn't that- there still should have been some noise, you know, because even if it's a, you know, what helium or whatever filled or something that light float that makes it float, it still has to have some kind of propulsion.
 
 [02:24:21] Colm Kelleher:  
 Yeah, and you know, some of the eyewitnesses and some of the witnesses that report these objects do talk about a very low frequency hum sometimes associated. Some people say, yeah, these things are silent, but other people talk about a very a barely discernible hum.
@@ -1216,7 +1222,19 @@ Hi, hi, Art. This is Christine from California. A huge fan. I was so shocked to 
 I'm sorry.
 
 [02:26:06] Caller 4 (Christine):  
-Well, I just it's pretty much a comment than a question, I guess. The way the when you get you were talking about the physical evidence, you know it always pans out to be you know something mundane. And I remember the story about the snail. I guess I think it was on when George was on that story. I heard it, but it just seems like you know they're toying with us, you know, on purpose, isn't it? You know, is doesn't it seem that way to you? Almost-
+Well, I just it's pretty much a comment than a question, I guess. The way the- when you get- you were talking about the physical-
+
+[02:26:18] Art Bell:  
+Evidence.
+
+[02:26:18] Caller 4 (Christine):  
+Evidence.
+
+[02:26:19] Art Bell:  
+Yes.
+
+[02:26:19] Caller 4 (Christine):  
+You know, it always pans out to be you know something mundane. And I remember the story about the snail. I guess I think it was on when George was on that story. I heard it, but it just seems like you know they're toying with us, you know, on purpose, isn't it? You know, is doesn't it seem that way to you? Almost-
 
 [02:26:50] Art Bell:  
 Well, that is a question. Are they toying with us?
@@ -1288,10 +1306,16 @@ Good morning. This is Mike from Dover, Delaware.
 Hello, Mike.
 
 [02:35:40] Caller 5 (Mike):  
-Hi. I just wanted to ask a little bit more about what happened at the ranch. What was the time frame relation between when the this figure crawled out of the tube and when the camera equipment was damaged? Was that before or after?
+Hi. I just wanted to ask a little bit more about what happened at the ranch.
+
+[02:35:45] Art Bell:  
+Okay.
+
+[02:35:45] Caller 5 (Mike):  
+What was the time frame relation between when the- this figure crawled out of the tube and when the camera equipment was damaged? Was that before or after?
 
 [02:35:57] Colm Kelleher:  
-It was before the creature crawled out of the tube in August of '97, and the cameras were damaged, I believe, in June or July of '98.
+It was before. The creature crawled out of the tube in August of '97, and the cameras were damaged, I believe, in June or July of '98.
 
 [02:36:11] Caller 5 (Mike):  
 Okay.

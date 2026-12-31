@@ -74,10 +74,22 @@ And they can go down to the surface, and they can keep going down and down, and 
 I'm going to ask you to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half-hour mark, folks. Linda, are you there?
 
 [00:05:25] Linda Moulton Howe (recording):  
+Me?
+
+[00:05:25] Art Bell (recording):  
 Yes, I hear you.
 
+[00:05:27] Linda Moulton Howe (recording):  
+Yeah, uh-
+
 [00:05:27] Art Bell (recording):  
-All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
+All right. So we were on the smaller pieces, and you-
+
+[00:05:30] Linda Moulton Howe (recording):  
+Ri-
+
+[00:05:30] Art Bell (recording):  
+Said they weighed 160 grams each.
 
 [00:05:33] Linda Moulton Howe (recording):  
 Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions. Now, on the we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual. That anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawn off from something that's unknown. He thought that was strange that it should measure so exactly. The last piece is a approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a- this small, very, very thin object with very thin slit-
@@ -101,7 +113,7 @@ Okay.
 Well, over and over and over again in every one of these, it was, and this is the phrase that is correct to use: greater than 99% aluminum, and could not detect any other element. Because scientists are reluctant to say that anything is 100% anything, because even putting your fingerprints or brushing it on soil can add something that might be picked up at one hundredth of a percent. If you understand what I mean.
 
 [00:08:41] Art Bell (recording):  
-I do. Now, what does that mean? Now, for example, is there much terrestrial production done in pure aluminum, or is it usually for strength and alloy?
+I do. Now, what does that mean? Now, for example, is there much terrestrial production done in pure aluminum, or is it usually, for strength, an alloy?
 
 [00:08:52] Linda Moulton Howe (recording):  
 Usually, when we're building with aluminum in something, we are putting, adding manganese or other alloys to strengthen, and tomorrow or Tuesday, this scientist is going to be meeting with a metallurgical professional to discuss exactly these issues of aluminum alloys and 100% alloy. And I hope that next Sunday I can have a further update on that. But I want to say that there's something else interesting that showed up in the scanning electron microscope, which gets into this question of whether or not there's anything structural. It's certainly not an alloy. But what they found in one of the five little squares were silicon granules. They were one to two microns, and they seem to be embedded in the surface of the aluminum, and on this square there were striations across it, as if a little square had itself been either scratched or abraded by something. And it raised the speculation, which ranges from could these pieces have had impact with something that was sandy or dusty, or is there a processing mechanism in the manufacturing of these little pieces that somehow brought a silicon polishing dust to them? We're going to learn a little bit more about that from the metallurgist. And when you come to the, we'll call it the very thin blade. It was less than a millimeter, just extremely thin and light.
@@ -239,7 +251,7 @@ So it is not normal for scrap aluminum punch-out material that's thrown away to 
 Right.
 
 [00:20:27] Linda Moulton Howe:  
-So, all right, maybe the mystery about the weight discrepancy will be explained if we find there is an aluminum coating around a denser internal metal. Those tests will be done in the last week of May, and I'll be able to report back on the Memorial Day weekend. Dreamland finding a coated alloy does not mean the fragments are from an extraterrestrial craft either. Pure aluminum does not exist naturally because the element is so reactive with other elements that all 99% pure aluminum has been processed by someone somewhere. Aluminum does not corrode, so using it as a metal coating is part of our 20th century industrial technology. And if it works here, maybe it's used to build round ships that travel through time and space somewhere else too.
+So, all right, maybe the mystery about the weight discrepancy will be explained if we find there is an aluminum coating around a denser internal metal. Those tests will be done in the last week of May, and I'll be able to report back on the Memorial Day weekend Dreamland. Finding a coated alloy does not mean the fragments are from an extraterrestrial craft either. Pure aluminum does not exist naturally because the element is so reactive with other elements that all 99% pure aluminum has been processed by someone somewhere. Aluminum does not corrode, so using it as a metal coating is part of our 20th century industrial technology. And if it works here, maybe it's used to build round ships that travel through time and space somewhere else too.
 
 [00:21:19] Art Bell:  
 Well, it's a real mystery now. In other words, all of this careful testing on the outside picked up nothing else except what I recall you to say was a little bit of virtual sand. That's all it turned out to be.
@@ -251,7 +263,7 @@ Yeah, they found 1 or 2 micron silicon fragments, and I have confirmed that sili
 All right, the big headline is it really can't be aluminum, aluminum, aluminum. It's not at this weight.
 
 [00:22:51] Linda Moulton Howe:  
-With weight discrepancy, there's got to be something else there.
+No- with weight discrepancy, there's got to be something else there.
 
 [00:22:56] Art Bell:  
 Fascinating.

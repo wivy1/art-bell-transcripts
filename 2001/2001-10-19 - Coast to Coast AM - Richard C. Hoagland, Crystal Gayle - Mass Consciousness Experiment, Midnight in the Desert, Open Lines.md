@@ -71,7 +71,13 @@ The awfulness that happened on September 11th. Registered other things in histor
 Yep.
 
 [00:04:54] Art Bell:  
-Okay, I'll tell the rest of the story. You're going to be on the air again to do a whole show soon, okay? Okay. Thank you, my friend. Good night. We're going to basically do open lines, but I'll tell you, I had to just in case there are new listeners right now. I had to get Richard on to explain the basis of it. Well, we did it, folks. We drove this sucker right up off the graph. I have here it is in front of me, and Keith, my webmaster, is in Las Vegas right now, and I will have him get up the official graph itself as soon as he gets to a computer. But he's you know at a show or having fun or doing something. So all I could think to do to show you was to bring up my webcam, which I've done. My webcam has taken a picture of the email graph that we received from Princeton, and here's the thing that's going to make you sit down and go, whatever it is, you go. I went, oh, oh my God. We conducted sort of a two-part experiment after 10 o'clock, between 10 and 11, and it was at the bottom of the hour, and then again at the top of the hour. And I've got to tell you all here it is in black and white. On the bottom, you will see the hours involved. 2100 is 9 o'clock. 2300 is 11 o'clock. For those of you that don't know military time, that's along the bottom.
+Okay, I'll tell the rest of the story. You're going to be on the air again to do a whole show soon, okay?
+
+[00:05:00] Richard C. Hoagland:  
+Okay.
+
+[00:05:01] Art Bell:  
+Thank you, my friend. Good night. We're going to basically do open lines, but I'll tell you, I had to just in case there are new listeners right now. I had to get Richard on to explain the basis of it. Well, we did it, folks. We drove this sucker right up off the graph. I have here it is in front of me, and Keith, my webmaster, is in Las Vegas right now, and I will have him get up the official graph itself as soon as he gets to a computer. But he's you know at a show or having fun or doing something. So all I could think to do to show you was to bring up my webcam, which I've done. My webcam has taken a picture of the email graph that we received from Princeton, and here's the thing that's going to make you sit down and go, whatever it is, you go. I went, oh, oh my God. We conducted sort of a two-part experiment after 10 o'clock, between 10 and 11, and it was at the bottom of the hour, and then again at the top of the hour. And I've got to tell you all here it is in black and white. On the bottom, you will see the hours involved. 2100 is 9 o'clock. 2300 is 11 o'clock. For those of you that don't know military time, that's along the bottom.
 
 Now, how do you get to this? You go to my website at `artbell.com`. `artbell.com`. Click on program, and then click on Art Bell Studio Cam. Because that's the only way I could get this graph on the website quickly was to take a webcam picture of it. We'll have the detailed graph up there a little later for you, but I took a picture of it with my webcam. So go up there and look at it. And if this doesn't blow your mind, nothing ever will. Beginning at a little bit right at ten o'clock, actually, right, it's at ten o'clock, and then goes obviously through eleven o'clock and a little after. In other words, when we did this, the 39 sensors around the world fed sudden information to Princeton that produced a graph that just went up off scale. Not really off scale, but I got right to the top of the scale anyway. My! Now the scientists at Princeton are now going to want to experiment very much with us because of what we just did. Take a look yourself. I'm telling you, this is a sit down, look at it, and go. Oh my God! The chart seems to cover from September 10th all the way through. Make that September 18th all the way through September 19th, and so you're going to look at the all that time, and exactly, folks, when we did the experiment last night, she took off. It is an absolute vertical spike. Actually, two spikes. Gigantic spikes. As you might imagine, the times when we did this. Now the people at Princeton are scientists, and you know it's going to be their attitude, of course. That, well, they'll probably go. I go, oh my god, and you will too. But the scientists, I'm sure, go, what has happened here? We need to do this again. So we're going to be getting together with the people at Princeton, and we are going to accommodate them in one way or the other. But I'm telling you right now, when you see this, your blood is going to turn cold or warm, depending. I suppose it could go either way, because really this is a good thing. I think. I, you know, I told you about this power. I told you it worked, and now look at this. We've got it on a graph. We've got proof. Now this may not be proof to the scientists at Princeton, because they'll go, You know, they'll need it to happen. I guess on some sort of regularly scheduled or random basis, so they have control and they can prove it. But when you see this, I guarantee you, you're going to go, holy mackerel! I was part of that. I did that. All those minds at work at once caused this grant to cause this spike just jump out of nothing, right at the time we did it, no other spike even remotely close to it in the two-day watch period that we've got on the graph until we did that, and right up to the top of the chart, we went. It works. It really works. Never in my life, I you know I was convinced anyway that it worked with all the experiments we had done with regard to the weather and healing and things we've done like that. But to see it right up almost off the chart completely at the time we did it last night, well, all I can say is you've got to see it. So, if you want to see it, if you want to see visual proof of what we did last night from Princeton on my webcam right now, take a look. It'll blow your mind. Guarantee it'll blow your mind. That's incredible. Absolutely blinking incredible. So we should think about this and what it means and what it could mean and the magnitude of the power that we're talking about here is sobering to even consider. Holy smokes! Absolutely astounding stuff. All right, go to `artbell.com`. On program and then look over on the right-hand side for Art Bell Studio Cam and click on that because that's the only thing I could do given just a couple of seconds before airtime. But it's eminently readable and for those of you who participated in this, I'm telling you, you're going to go through the roof. All right, we'll take a brief break. I've got so much more. It's going to be open lines all night tonight. What a great subject! What a great subject for open lines.
 
@@ -367,22 +373,22 @@ Hi, this is Anthony from Connecticut.
 Hello, Anthony.
 
 [00:39:31] Caller 5 (Anthony):  
-Hi. Well, I want to say that I think that.
+Hi. Well, I want to say that I think that- Hello?
 
 [00:39:35] Art Bell:  
-Hello.
+Yeah.
 
 [00:39:35] Caller 5 (Anthony):  
-Yeah. Yeah.
+Yeah.
 
 [00:39:36] Art Bell:  
 Speak.
 
-[00:39:37] Caller 5 (Anthony):  
-Yeah. Okay. Here's the telemetry.
+[00:39:38] Caller 5 (Anthony):  
+Yeah, how you do- Oh, okay, I hear the delay. My radio's on, sorry.
 
 [00:39:39] Art Bell:  
-Is on the other. Always turn off your radio.
+On the other- Always turn off your radio.
 
 [00:39:41] Caller 5 (Anthony):  
 Well, I'm away from it. Okay.
@@ -615,8 +621,8 @@ Good night. One more time. Listen to the words, folks.
 [00:57:20] Art Bell:  
 Gee, I didn't know Crystal was part Cherokee. Did you? Little newsflash for you.
 
-[00:58:58] Art Bell:  
-Oh, you tell me, does that capture this show or what? Get on. So Crystal's maturity. That's called Midnight in the Desert. Crystal Gayle, incredible, incredible. What an incredible day all the way around today. Just one of those spike went off the chart days to have Crystal out here to hear this song, and then just before airtime to have this chart showing what we did. I'm. Listen to me. I'm telling you, I don't know that I'm going to keep doing this. I really don't know. I feel like I'm out in an arena that, you know, could come back to bite me. I could be all wet on that. I just have this feeling that a power this awesome, this significant, and now in my mind, this proven, is something that... You know, I'm out of my depth here. But then again, I think everybody's out of their depth when they talk about what should be done with this because who could know? Who could know what should be done with this, or what it could do, or the good you could do with it, or the mistake you could make with it? All right. So much to think about. On the first-time caller line, you're on the air. Hello.
+[00:58:54] Art Bell:  
+Oh, you tell me, does that capture this show or what? Dead on. So Crystal's part Cherokee. That's called Midnight in the Desert. Crystal Gayle, incredible, incredible. What an incredible day all the way around today. Just one of those spike went off the chart days to have Crystal out here to hear this song, and then just before airtime to have this chart showing what we did. I'm. Listen to me. I'm telling you, I don't know that I'm going to keep doing this. I really don't know. I feel like I'm out in an arena that, you know, could come back to bite me. I could be all wet on that. I just have this feeling that a power this awesome, this significant, and now in my mind, this proven, is something that... You know, I'm out of my depth here. But then again, I think everybody's out of their depth when they talk about what should be done with this because who could know? Who could know what should be done with this, or what it could do, or the good you could do with it, or the mistake you could make with it? All right. So much to think about. On the first-time caller line, you're on the air. Hello.
 
 [01:00:30] Caller 6 (Cindy):  
 Hi, Art, my name's Cindy. I'm calling from Glenwood Springs, Colorado.
@@ -838,10 +844,10 @@ Well, that you know you can put that down to synchronicity.
 Yeah, there's lots more weird stuff though. Another example: one day my boss is on the roof because we do roofing, and I had the weird thought that he might slip and fall. I got down the ladder. I was, I had it was a weird body buzz, the same kind of feeling you probably got when you got the results back.
 
 [01:14:41] Art Bell:  
-Don't tell me. It's
+Don't tell me.
 
 [01:14:43] Caller 8 (Dan):  
-Sure enough he ended up slipping, but he caught himself. I ended up warning him.
+It's- Sure enough he ended up slipping, but he caught himself. I ended up warning him, though.
 
 [01:14:47] Art Bell:  
 So he didn't fall off?
@@ -1321,7 +1327,13 @@ Right.
 What do you think?
 
 [01:41:05] Caller 16 (Jonathan):  
-Well, the mere fact that everyone was thinking about it. I mean, that has. Oh, I think that has a lot to do with it. You. It has everything to do with it. There's many tools. I mean, the way I look at it, you know, if you think about it this way, to get this result, maybe it's the end result that's what you're looking for. Maybe that's what the mind that you tap into. It's just
+Well, the mere fact that everyone was thinking about it. I mean, that has. Oh, I think that has a lot to do with it. You-
+
+[01:41:13] Art Bell:  
+It has everything to do with it.
+
+[01:41:14] Caller 16 (Jonathan):  
+There's many tools. I mean, the way I look at it, you know, if you think about it this way, to get this result, maybe it's the end result that's what you're looking for. Maybe that's what the mind that you tap into. It's just
 
 [01:41:26] Art Bell:  
 Yeah, but what produced the end results here? Was it a conduit through God, as instituted by the prayer, or was it what was it just something that is, you know, the ability of the human mind to project in this manner? I have no idea.
@@ -1813,10 +1825,16 @@ You know, I'm not one to give you advice in this area. I think that a lot of us 
 Right. Well, being you know being here in the South, as it were, it's kind of you know. Like I said, this is the first time I've even ever said this out loud. I mean, I've always it's coming handy in things like going to clubs and things like that and meeting women and all that. But it's always been self-serving, and now it's to a point to where I just you know I just want it to stop, you know, and or at least you know settle down some.
 
 [02:08:00] Art Bell:  
-You have power over women.
+You have power over women?
 
 [02:08:03] Caller 25:  
-No, no, no, no, no, no, no. That's what it sounded like. No, I mean, but I can sit in a club and suddenly I'm aware that someone's looking at me, and I just I scan around the club, and if I see that someone's looking at me, I make that initial contact, and you know I can always tell just by looking at someone, by making that eye contact, I can tell whether they're sad inside or they're happy for some reason or they're celebrating, and I know how to initiate the conversation, and that's the only extent to which you know I use that, but maybe my question or my yeah, well, question comment regarding the chart was, you know, we've always known that you know we can read brainwaves, and I forget the name of the device that you know they can hook up to your brain to see your brainwave patterns, but
+No, no, no, no, no, no, no. But I-
+
+[02:08:05] Art Bell:  
+That's what it sounded like!
+
+[02:08:07] Caller 25:  
+No, I mean, but I can sit in a club and suddenly I'm aware that someone's looking at me, and I just I scan around the club, and if I see that someone's looking at me, I make that initial contact, and you know I can always tell just by looking at someone, by making that eye contact, I can tell whether they're sad inside or they're happy for some reason or they're celebrating, and I know how to initiate the conversation, and that's the only extent to which you know I use that, but maybe my question or my yeah, well, question comment regarding the chart was, you know, we've always known that you know we can read brainwaves, and I forget the name of the device that you know they can hook up to your brain to see your brainwave patterns, but
 
 [02:08:54] Art Bell:  
 Electroencephalograph, I believe.
@@ -2104,10 +2122,10 @@ Good morning, Lord.
 Yes, yes, sir.
 
 [02:26:50] Caller 30 (John):  
-Hi, Gazamas, our son.
+Ohayo gozaimasu, Art-san.
 
 [02:26:53] Art Bell:  
-Welcome. How, Gazamas?
+Welcome. Ohayo gozaimasu.
 
 [02:26:56] Caller 30 (John):  
 I'm John in Vermont.
@@ -2443,13 +2461,19 @@ Well, then you're lucky because Keith remotely did this for me. He got a real go
 Good. And I wanted to say I understand your prudent caution with this, and I appreciate it. And I think that that's the wisest thing to do. But.
 
 [02:41:19] Art Bell:  
-What?
+But.
 
 [02:41:19] Caller 33 (Brandy):  
 But.
 
 [02:41:20] Art Bell:  
-The other shoe drops. I. The sandal comes down on the floor.
+The other shoe drops.
+
+[02:41:23] Caller 33 (Brandy):  
+I-
+
+[02:41:24] Art Bell:  
+The sandal comes down on the floor.
 
 [02:41:25] Caller 33 (Brandy):  
 Well, but that's not pursuing knowledge because you're afraid of what might be done with it.
@@ -2587,7 +2611,19 @@ I appreciate it.
 Okay.
 
 [02:45:30] Art Bell:  
-Thank you, my friend. All right. All right. Bye. West of the Rockies, you are on the air. Good morning.
+Thank you, my friend, and good night.
+
+[02:45:31] Caller 34 (Tony):  
+All right.
+
+[02:45:32] Art Bell:  
+Take care.
+
+[02:45:32] Caller 34 (Tony):  
+All right, bye-bye.
+
+[02:45:33] Art Bell:  
+West of the Rockies, you are on the air. Good morning.
 
 [02:45:35] Caller 35:  
 Good morning, Art.

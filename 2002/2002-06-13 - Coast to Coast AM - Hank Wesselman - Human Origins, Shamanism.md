@@ -811,10 +811,22 @@ Really. Well, this I actually explained to him the fine points of potassium-argo
 Right.
 
 [00:45:53] Hank Wesselman:  
-And when these volcanic ashes are projected out of a volcano, they contain a radioactive isotope of potassium called potassium-40, which decays at a predictable rate.
+And when these volcanic ashes are projected out of a volcano, they contain a radioactive isotope of potassium called-
+
+[00:45:59] Art Bell:  
+Ah.
+
+[00:45:59] Hank Wesselman:  
+Potassium-40.
+
+[00:46:00] Art Bell:  
+Which decays at a predictable-
+
+[00:46:02] Hank Wesselman:  
+Rate.
 
 [00:46:03] Art Bell:  
-Rate
+Rate.
 
 [00:46:03] Hank Wesselman:  
 Into argon. Now argon's a gas, and so it gets trapped inside the crystals of the lava or the feldspars or the glass, the volcanic glass. So the argon can't escape. So what you can do is you can bring back these rock samples to the United States or to Europe, and you can subject them to an unnatural act in a laboratory. If you're with me, and you can release the argon gas in a vacuum tube, which has been, you know, sterilized so to speak, without having any atmospheric argon in it, and you can convert the, you know, amount of argon gas that is released into a statistical measure of time that tells you exactly when that lava flow or those feldspars or that pumice was belched out of a volcano in the past.
@@ -1390,10 +1402,16 @@ And they've fallen away from what the Polynesians would call the balanced teachi
 Really,
 
 [01:16:06] Hank Wesselman:  
-And that we came as seeds of light, seeds of light as individuals, but we were accompanied by great spiritual guardians who knew the purpose of our destiny.
+And that we came as seeds of light, seeds of light as individuals, but we were accompanied by great spiritual guardians-
+
+[01:16:14] Art Bell:  
+Seeds-
+
+[01:16:14] Hank Wesselman:  
+Who knew the purpose of our destiny.
 
 [01:16:16] Art Bell:  
-Seeds of light
+Seeds of light.
 
 [01:16:17] Hank Wesselman:  
 And our life path. It's a very interesting myth, and they believe that these seeds of light came to this star, and specifically to this water planet, and that we descended and took up residence in primitive life forms, in which we then evolved and changed through time to become who and what we are today. The Polynesians also believe that these guardians from other star systems, some of them embodied as well, so that they would be here when we were ready to learn the meaning of our fate and our existence and our destiny.
@@ -1555,7 +1573,7 @@ Well, sure.
 This got my attention, and I think, Art, what was happening was that my something had double clicked my program. My consciousness was beginning to expand, but I wasn't ready. And so I kind of put a bookmark in my life. I wrote cryptic notes to myself in my field journals, and I went back to doing science because in those days that's where I worshipped. I worshipped at the altar of science.
 
 [01:27:19] Art Bell:  
-Yeah, well, if you were to send reports like that back home, you know, they'd have you on a flight so fast that
+Yeah, well, if you were to send reports like that back home, you know, they'd have you on a flight so ho- so fast that-
 
 [01:27:27] Hank Wesselman:  
 This isn't the sort of thing you reveal to your colleagues.
@@ -1567,7 +1585,7 @@ No, it isn't. Not not if you want to remain in the field.
 That's right.
 
 [01:27:33] Art Bell:  
-So you didn't, but you kept a record.
+Uh-huh. So you didn't, but you kept a record.
 
 [01:27:36] Hank Wesselman:  
 Well, 10 years later, I was finishing up my PhD in Berkeley, and one night I was you know asleep next to my wife, who was about to give birth to our first child.
@@ -2456,10 +2474,10 @@ You're up in Oregon.
 No, sir.
 
 [02:15:28] Hank Wesselman:  
-In Washington.
+In Washington?
 
-[02:15:29] Caller 9:  
-I'm in Cincinnati.
+[02:15:28] Caller 9:  
+No, sir. I'm in- no, I'm in Cincinnati.
 
 [02:15:30] Hank Wesselman:  
 Oh, you're in Cincinnati.

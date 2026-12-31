@@ -1880,7 +1880,13 @@ That's right. But remember now, she was coming back. If there is a God, if there
 Oh, I'd agree with that. I'd agree with that 100%. But another thing I heard coming from her Christian background and their beliefs in this eternal hell, I look at it as a way to give Christians or people that are not Christians who just can't measure up, so to speak, a way to see that they're not going to be tormented forever.
 
 [01:54:34] Art Bell:  
-Well, you know, I feel yeah. You can look at it any way you want. It was- she was pretty credible, wasn't she?
+Well, you know, I-
+
+[01:54:35] Caller 7 (Harry):  
+That's what I feel.
+
+[01:54:36] Art Bell:  
+Yeah. You can look at it any way you want. It was- she was pretty credible, wasn't she?
 
 [01:54:41] Caller 7 (Harry):  
 Yes, absolutely. Hey, Art, can I take a stab at what's going on, just real quick?

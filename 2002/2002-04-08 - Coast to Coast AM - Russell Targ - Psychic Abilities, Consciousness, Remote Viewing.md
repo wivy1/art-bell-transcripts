@@ -137,7 +137,13 @@ What do you mean?
 Saving energy because you turn the lights on early and it's dark? You turn it on and you don't have to.
 
 [00:29:27] Art Bell:  
-But then I know it goes. And wait a minute, hold it a minute. If it's good to save energy, then why not do it all year?
+But then if-
+
+[00:29:28] Caller 4 (Robert):  
+I know, it goes either way.
+
+[00:29:29] Art Bell:  
+No, wait a minute, hold it a minute. If it's good to save energy, then why not do it all year?
 
 [00:29:35] Caller 4 (Robert):  
 I agree.
@@ -545,13 +551,19 @@ Did you see the graph of the 9/11 event, where about four hours prior to the eve
 Yes, it certainly looks like. I think we have 36 random event generators all over the world.
 
 [00:53:26] Art Bell:  
-That's right, eggs, and
+That's right, eggs.
 
 [00:53:27] Russell Targ:  
-They all became surprisingly non-random
+And they all became surprisingly non-random
 
 [00:53:30] Art Bell:  
-Just prior to the 9/11. Prior to the 9/11 event, right now, do you believe that those graphs are somehow representing some sort of mass consciousness reaction? And of course, the four-hour prior to the event thing says a lot about the nature of time itself. I mean, it's really intriguing. Is that what you think they're looking at?
+Just prior to the 9/11 event.
+
+[00:53:31] Russell Targ:  
+Prior to the 9/11 event.
+
+[00:53:32] Art Bell:  
+Right. Now, do you believe that those graphs are somehow representing some sort of mass consciousness reaction? And of course, the four-hour prior to the event thing says a lot about the nature of time itself. I mean, it's really intriguing. Is that what you think they're looking at?
 
 [00:53:55] Russell Targ:  
 Well, Roger Nelson and Dean Radin, who looked extensively at that data, are very convinced that it shows this kind of coherence occurring just before the event. I think that's possibly what it shows. The statistics are really not high enough to get me very excited about a one-time event like that, because although it's a significant event, if the whole world came to its feet at 8:30 in the morning, then I would expect the event on the random number generator to be around 8:30 rather than around 6 o'clock. So the postulate is that the whole world is galvanized by a world event, and therefore all the remote random number generators will become coherent or incoherent. There's no even talking point. There's no ontology that says two and a half hours before the event you should see significance, because if you have a broad enough space in time when you're looking at the random number generators before or after or during, then you can always find something. If there had been a big spike when the airplanes hit the towers, then I would be quite excited.
@@ -725,13 +737,25 @@ That's right. The film Resurrection.
 Yes,
 
 [01:11:32] Russell Targ:  
-Ellen Burstyn got into trouble from saying, "I don't know about this God stuff. I just seem to be able to help people."
+Ellen Burstyn got into trouble from saying, "I don't know about this God stuff."
+
+[01:11:36] Art Bell:  
+Yeah.
+
+[01:11:37] Russell Targ:  
+"I just seem to be able to help people."
 
 [01:11:38] Art Bell:  
-That's right. That's it. Was a it was a perfect example. That film. I'll never forget that movie. In fact,
+That's right. That's- it was a perfect example, that film. I'll never forget that movie. In fact,
 
 [01:11:45] Russell Targ:  
-But the Reiki healers and the energy healers and all the people who do therapeutic touch are not involved in a spiritual practice. Certainly, most of the healing we know about has been through prayer circles who follow the teachings of Jesus, who had many, many healings described in the Bible.
+But the Reiki healers and the energy healers and all the people who do therapeutic touch are not involved in a spiritual practice.
+
+[01:11:54] Art Bell:  
+Mm-hmm. Mm-hmm.
+
+[01:11:56] Russell Targ:  
+Certainly, most of the healing we know about has been through prayer circles who follow the teachings of Jesus, who had many, many healings described in the Bible.
 
 [01:12:09] Art Bell:  
 Oh yes,
@@ -1130,16 +1154,16 @@ April 15th.
 That's April 15th.
 
 [01:49:39] Art Bell:  
-You know, somebody told me to try something which I have been using since, and maybe you can tell me about this. Maybe you can tell me about what I'm doing. I don't have the slightest idea, but I was told when you are stressed, when you are in a difficult situation, take a moment, close your eyes, wash yourself in white light, feel it purify you. Blah blah blah. You know, go through the whole experience personally and just wash it over you, and you, and there is no question about it. It works. It actually works. You can sit there and you can cleanse yourself of this worry and this tension, and that's good for your mind and
+You know, somebody told me to try something which I have been using since, and maybe you can tell me about this. Maybe you can tell me about what I'm doing. I don't have the slightest idea, but I was told when you are stressed, when you are in a difficult situation, take a moment, close your eyes, wash yourself in white light, feel it purify you. Blah blah blah. You know, go through the whole experience personally and just wash it over you, and you, and there is no question about it. It works. It actually works. You can sit there and you can cleanse yourself of this worry and this tension and stress.
 
-[01:50:23] Russell Targ:  
-For your body.
+[01:50:22] Russell Targ:  
+That's good for your mind and for your body.
 
 [01:50:24] Art Bell:  
 It actually it works.
 
 [01:50:25] Russell Targ:  
-It reduces the cortisol level, which is as it is to your health. It's one of the things that you can do.
+It reduces the cortisol level, which is hazardous to your health. It's one of the things that you can do.
 
 [01:50:34] Art Bell:  
 Is it a kind of self-healing?
@@ -1562,7 +1586,7 @@ And apparently time, so
 So we think that it's not electromagnetic signal
 
 [02:30:50] Art Bell:  
-Because electromagnetic would have best go at the speed of light, right?
+Because electromagnetic would at best go at the speed of light, right?
 
 [02:30:54] Russell Targ:  
 That's right.
@@ -1643,10 +1667,10 @@ Absolutely.
 Okay.
 
 [02:35:14] Caller 13 (Steve):  
-Two questions, though, Dr. Targ. I'm wondering, have you done any research relating to either getting back to what we were talking about intuition before, about any somatic or psychological manifestations of not following one's intuition? The reason I ask is because I've done a lot of writing for my graduate program here on trying to make a case to my school that a lot of what people interpret as anxiety and depression may actually be what you're talking about relating to the way their mind interacts with their consciousness and not following intuition. Have you ever?
+Two questions, though, Dr. Targ. I'm wondering, have you done any research relating to either getting back to what we were talking about intuition before, about any somatic or psychological manifestations of not following one's intuition? The reason I ask is because I've done a lot of writing for my graduate program here on trying to make a case to my school that a lot of what people interpret as anxiety and depression may actually be what you're talking about relating to the way their mind interacts with their consciousness and not following intuition. Have you ever- is- any research?
 
 [02:35:50] Russell Targ:  
-Any research? There's a whole discipline in a whole part of ESP research called psi missing, and in psi missing, you use your ESP to determine what the right answer is, and then do something different. So there are people who are very skeptical about ESP, but have psychic abilities nonetheless. So when you give a devoted skeptic an ESP test, he will use his ESP to determine what's right, and then choose something different. So he winds up with a significant result, but it's significantly fewer than you would expect.
+Oh yeah, there's a whole discipline in a whole part of ESP research called psi missing, and in psi missing, you use your ESP to determine what the right answer is, and then do something different. So there are people who are very skeptical about ESP, but have psychic abilities nonetheless. So when you give a devoted skeptic an ESP test, he will use his ESP to determine what's right, and then choose something different. So he winds up with a significant result, but it's significantly fewer than you would expect.
 
 [02:36:31] Caller 13 (Steve):  
 Well, then, do you think that a lot of people who actually experience anxiety are actually at some subtle level picking up on or not properly manifesting what you're talking about? Is that it's actually their intuition speaking to them at a level that can only come out and be manifested somatically through their body.

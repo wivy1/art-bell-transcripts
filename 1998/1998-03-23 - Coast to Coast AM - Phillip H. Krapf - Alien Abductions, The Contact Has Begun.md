@@ -620,10 +620,16 @@ And also, I, quite frankly, I value my privacy, and I'm paying a price that I do
 People rarely understand. People in the audience don't understand that I'm now on 400 radio stations across the country, and when you become, when you achieve some certain level of notoriety, everybody out there thinks, "Oh, wouldn't that be great? Love to do that." And I'm I tell them all the time, Phillip, be careful what you wish for, because there really is a very serious price you pay for becoming so public.
 
 [00:41:51] Phillip H. Krapf:  
-Yes, I'm finding that out, and it's not pleasant. I don't like it. It affects you psychologically. It affects you physically. That's right. That's right.
+Yes, I'm finding that out, and it's not pleasant. I don't like it. It affects you psychologically. It affects you- it affects me even-
 
-[00:42:03] Art Bell:  
-Who is your publisher?
+[00:42:01] Art Bell:  
+That's right.
+
+[00:42:02] Phillip H. Krapf:  
+Physically.
+
+[00:42:02] Art Bell:  
+That's right. Who is your publisher?
 
 [00:42:05] Phillip H. Krapf:  
 It's Hay House.
@@ -1979,7 +1985,7 @@ Hi, Art.
 Turn your radio off, if you would, and tell us where you're calling from.
 
 [01:55:04] Caller 8:  
-I'm from Hawaii. One second.
+Calling from Hawaii. One second.
 
 [01:55:05] Art Bell:  
 Hawaii. All right. Yeah, it's very important you get your radio off, folks, because there is a delay.
@@ -1987,8 +1993,8 @@ Hawaii. All right. Yeah, it's very important you get your radio off, folks, beca
 [01:55:10] Caller 8:  
 Okay, I'm back. Sorry about that.
 
-[01:55:12] Art Bell:  
-Go right ahead.
+[01:55:11] Art Bell:  
+All right. Go right ahead.
 
 [01:55:13] Caller 8:  
 Have two questions for you, Phillip. First one is: Were there children on board?

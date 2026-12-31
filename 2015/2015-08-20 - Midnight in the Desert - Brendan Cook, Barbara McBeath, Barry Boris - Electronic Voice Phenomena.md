@@ -559,7 +559,7 @@ Yep.
 Okay.
 
 [00:30:03] Barbara McBeath:  
-Basically, anything that records, you can use.
+And basically, anything that records, you can use.
 
 [00:30:08] Art Bell:  
 Can I get you two to switch phones? You, Barbara, you're doing so well. You're loud, whereas Brendan is not, and that's so not normal. Not normal.
@@ -949,7 +949,10 @@ Yeah.
 I would say it's over.
 
 [00:44:14] Barbara McBeath:  
-Yeah, over half.
+Yeah, I-
+
+[00:44:14] Brendan Cook:  
+Over half.
 
 [00:44:16] Art Bell:  
 My goodness.
@@ -1230,8 +1233,8 @@ Oh,
 [00:58:20] Barbara McBeath:  
 And he was an older dog, and he just went flying sideways down the stairs. And that was when it dawned on me something's come home with us. And I said, "Get out of this house! You weren't invited to be here. Get out and go back where you came from." And that was the only event that's happened in this house that we're living in now.
 
-[00:58:44] Art Bell:  
-Okay. All right. So we've got EVPs. Let's do it. Let me see if I can do it properly. I've got them scattered all over any number of computers here. This first one, I guess, has a title of "Let Me Go." If that helps you understand. Who wants to set it up, Barb? I guess.
+[00:58:43] Art Bell:  
+Mm-hmm. Okay. All right. So we've got EVPs. Let's do it. Let me see if I can do it properly. I've got them scattered all over any number of computers here. This first one, I guess, has a title of "Let Me Go." If that helps you understand. Who wants to set it up, Barb? I guess.
 
 [00:59:10] Brendan Cook:  
 Well, Barb's pointing at me, so apparently that's me.
@@ -1785,7 +1788,7 @@ Yeah, but just disappearing into a wall.
 Where it was headed and disappeared at was into the wall.
 
 [01:23:05] Art Bell:  
-Okay, that sounds like walking through a wall to me. If you see it disappear into a wall, presumably it came out on the other side, and you just didn't see it. But maybe not. You actually have video of that. I would dearly love to see it, and I guess your website is going to have to get back up before we see it.
+Okay, that sounds like walking through a wall to me. If you see it disappear into a wall, presumably it came out on the other side, and you just didn't see it. But maybe not. You actually have video of that. I would dearly love to see it, and I guess your website is going to have to get back up before we see it, eh?
 
 [01:23:24] Brendan Cook:  
 Yes, within the month it will be back up. I promise.
@@ -2054,8 +2057,8 @@ How did you get dragged into the group?
 [01:35:12] Barry Boris:  
 I met Barbara. Well, I had met Brendan online, and he invited me to a meeting that they were having, and where I met Barbara and her husband, and we took a liking to one another. And when they set up their group, they invited me to join them.
 
-[01:35:30] Art Bell:  
-I mean, it's not the normal kind of invitation you get. You know, we record voices of the dead. Come join us.
+[01:35:28] Art Bell:  
+Mm-hmm. I mean, it's not the normal kind of invitation you get. You know, we record voices of the dead. Come join us.
 
 [01:35:37] Barry Boris:  
 No, I had the interest. You know, prior to that, I read a lot, and it was a time that I wanted to experience it myself, and so I found a group that you know was local, and we hooked up,

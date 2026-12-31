@@ -91,6 +91,9 @@ Holy mackerel, 43 states.
 [00:13:07] Harry Reid:  
 Yep.
 
+[00:13:07] Art Bell:  
+Um.
+
 [00:13:08] Harry Reid:  
 And there'll be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
 
@@ -1420,10 +1423,7 @@ My guest is Brad Steiger, and as I mentioned a moment ago, if you have any stori
 Once again, from the rumbling thunder emerges Brad Steiger. Hey, Brad,
 
 [01:31:03] Brad Steiger:  
-I gotta get one of those.
-
-[01:31:06] Brad Steiger:  
-What was you know, *Young Frankenstein*?
+I gotta get one of those. What was- You know, *Young Frankenstein*?
 
 [01:31:08] Art Bell:  
 Yeah, oh yeah,
@@ -1749,6 +1749,9 @@ No, I've never. I guess they never really looked close enough. They kind of look
 [01:41:26] Art Bell:  
 By all means.
 
+[01:41:27] Brad Steiger:  
+Yes.
+
 [01:41:27] Caller 3:  
 I send it along.
 
@@ -1780,10 +1783,31 @@ Okay, and then you say, if I ask the doctor, what would the doctor say? I mean,
 Well, I don't know. That's what we want to know.
 
 [01:42:59] Brad Steiger:  
-That's why we were asking. What?
+That's why we were asking.
+
+[01:43:00] Caller 3:  
+Yeah.
+
+[01:43:01] Brad Steiger:  
+What, uh-
 
 [01:43:01] Art Bell:  
-So next time you go to the doctor, show him. Okay. And ask him.
+So next time you go to the doctor,
+
+[01:43:02] Caller 3:  
+Okay.
+
+[01:43:03] Art Bell:  
+Show him.
+
+[01:43:04] Caller 3:  
+Okay.
+
+[01:43:04] Art Bell:  
+And ask him.
+
+[01:43:05] Caller 3:  
+I'll ask him.
 
 [01:43:05] Brad Steiger:  
 Ask him.
@@ -1973,11 +1997,20 @@ All right. That's probably why I didn't get it before because it didn't come thr
 [01:49:56] Caller 5 (John):  
 What's really strange is the way he made this. It's like he totally constructed it from car parts. He took these batteries and mounted them in like, I can't even describe. You'll know when you see the picture. But like his first experiments was was turning it with a hand crank, and then he went to like compressed air. The structure of the tower had a built-in metal pipe that you could tell that was for compressed air that he disassembled before he died.
 
+[01:50:24] Art Bell:  
+Hmm.
+
 [01:50:25] Brad Steiger:  
-Fascinating. Really strange.
+Fascinating.
 
 [01:50:25] Caller 5 (John):  
-Yeah, the whole thing is really strange. But I got a lot of good pictures and all. I will try to get them to you. I sent my phone number, so I keep my phone number in case I can't get through this time. I'll try to keep getting them through.
+Really strange. Yeah, the whole thing is really strange. But I got a lot of good pictures and all. I will try to get them to you.
+
+[01:50:30] Art Bell:  
+All right.
+
+[01:50:31] Caller 5 (John):  
+I sent my phone number, so keep my phone number in case I can't get through this time. I'll try to keep getting them through.
 
 [01:50:35] Art Bell:  
 All right, and I can clearly see why it didn't. I'm going to try and rename this.
@@ -2664,7 +2697,7 @@ So much potential here. North Dakota and Nevada are the geothermal of wind. And 
 How do we get there? How do we go there? You're right about Nevada, sun and wind. I've got wind generators here and solar panels here, and I power my house that way, Senator. But it's very expensive.
 
 [02:36:02] Harry Reid:  
-First of all, wind now has a tax credit, and it can compete with anything. We are doing great things, and all through the farms in the Midwest, they're putting windmills on their farms. The reason they're doing it, they're able to sell that power. But we're doing a good job. Wind is competitive because we in Congress have given them a tax credit, and they now can compete with natural gas and coal. Where we have not given them financial incentives is solar and geothermal. They're doing it on their own, so to speak. We need to also incentivize that because the cost of electricity is more than the actual cost at the power plant. It's what it does with people's health and what it does the environment generally, and that we have to get to having not less than 3% of our energy produced by renewables. But we've got to get it up to. We Senator Jeffords and I joined in legislation during the energy debate that we said by the year 2020, you would have to have 20%. I'm sorry, 2015. You have to have 20% of your energy produced with alternatives. That we lost that. We only got 39 votes on that. That's too bad. But we are. We did defeat an effort last Thursday to eliminate all alternative energy. So, under a new bill, we'll have 10% by that same time, rather than 20%.
+Art, first of all, wind now has a tax credit, and it can compete with anything. We are doing great things, and all through the farms in the Midwest, they're putting windmills on their farms. The reason they're doing it, they're able to sell that power. But we're doing a good job. Wind is competitive because we in Congress have given them a tax credit, and they now can compete with natural gas and coal. Where we have not given them financial incentives is solar and geothermal. They're doing it on their own, so to speak. We need to also incentivize that because the cost of electricity is more than the actual cost at the power plant. It's what it does with people's health and what it does the environment generally, and that we have to get to having not less than 3% of our energy produced by renewables. But we've got to get it up to. We Senator Jeffords and I joined in legislation during the energy debate that we said by the year 2020, you would have to have 20%. I'm sorry, 2015. You have to have 20% of your energy produced with alternatives. That we lost that. We only got 39 votes on that. That's too bad. But we are. We did defeat an effort last Thursday to eliminate all alternative energy. So, under a new bill, we'll have 10% by that same time, rather than 20%.
 
 [02:37:23] Art Bell:  
 Well, I hope we can get there because it is a race, and if we lose it, some awful things are going to happen to our economy.

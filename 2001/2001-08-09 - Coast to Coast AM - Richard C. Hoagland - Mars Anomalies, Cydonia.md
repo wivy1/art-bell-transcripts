@@ -523,8 +523,14 @@ And everybody says she's got a point, but they don't want to be quoted on it.
 [00:23:38] Art Bell:  
 Well, that's right. If you go to most doctors and you talk to them about what she did, for example, to cure her own cancer, they'll all, almost all of them, will absolutely agree. But boy, will they say that officially? Oh, not a chance.
 
-[00:23:54] Caller 6:  
-No, of course not. But you can't argue with the fact that she did, and how she did it, and that's all there's to it.
+[00:23:53] Caller 6:  
+Yeah, I know. No, of course not.
+
+[00:23:55] Art Bell:  
+Not a chance.
+
+[00:23:55] Caller 6:  
+But you can't argue with the fact that she did, and how she did it, and that's all there's to it.
 
 [00:24:00] Art Bell:  
 No, you're absolutely right. There's no argument about it. She did it. Thank you. Thank you very much. Yes, now on the air. Not one, but with two affiliates in our nation's capital. That's good, though. Wildcard line, you're on the air. Hi.
@@ -1019,7 +1025,7 @@ Yes, sir.
 I don't know if you saw the one I sent you about the company that's coming out with the
 
 [00:37:45] Art Bell:  
-Whatever you have on in the background. Turn it off, please. TV overunity. I you know I have a real problem with overunity because I don't think it's possible, or at least I've not yet seen it demonstrated, even at the toy level.
+Whatever you have on in the background. Turn it off, please. TV, huh? Overunity. I, you know, I have a real problem with overunity because I don't think it's possible, or at least I've not yet seen it demonstrated, even at the toy level.
 
 [00:38:02] Caller 13 (George):  
 Right.
@@ -2999,7 +3005,13 @@ Based on the celestial mechanics of comets and asteroids.
 That's right.
 
 [02:04:35] Richard C. Hoagland:  
-You can't really cheat celestial mechanics. It's pretty simple stuff, and he basically sees the signature in his evidence of explosions or collisions. All right, ejections.
+You can't really cheat celestial mechanics. It's pretty simple stuff, and he basically sees the signature in his evidence of explosions or collisions. All right?
+
+[02:04:45] Art Bell:  
+Yes.
+
+[02:04:45] Richard C. Hoagland:  
+Big ones.
 
 [02:04:46] Art Bell:  
 Yes.

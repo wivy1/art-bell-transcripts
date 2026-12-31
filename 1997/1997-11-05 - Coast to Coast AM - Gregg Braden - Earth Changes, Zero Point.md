@@ -1172,13 +1172,10 @@ And we believe that was a constant up until the mid-'80s is when we began seeing
 But even 7.8 to 9 hertz is a relatively large movement, indeed, in that short period of time.
 
 [01:39:26] Gregg Braden:  
-It is.
-
-[01:39:26] Art Bell:  
-You know, there's almost, and maybe you found this. I have not read your book, and maybe you found this with the people you were working with. There, almost universally, there seems to be a sense within people that time is speeding up. Have you found that in your?
+It is. You know, there's almost, and maybe you found this. I have not read your book, and maybe you found this with the people you were working with. There, almost universally, there seems to be a sense within people that time is speeding up. Have you found that in your-
 
 [01:39:40] Art Bell:  
-I've I found that. You see, every people aren't going to believe this, Gregg, but Gregg has not been a listener to the show. He might have heard a couple of tapes in the past or something.
+Have I found that! You see, every- people aren't going to believe this, Gregg, but Gregg has not been a listener to the show. He might have heard a couple of tapes in the past or something.
 
 [01:39:51] Gregg Braden:  
 That's what I've heard.
@@ -1637,7 +1634,13 @@ I'm a ham.
 Okay, well then you are you know this. The properties of the ionosphere are changing significantly enough that you have to remodulate the way some of your signals are being sent because the ionosphere doesn't hold the same properties any longer. There's a ham magazine called Propagation that just carried the article. Started out speaking of the drop of the magnetic fields and then related that to the ham radio technology because the ionosphere is essentially weakening right now in response to the magnetic of the earth dropping.
 
 [02:11:32] Art Bell:  
-All right, and one other item, a point to ponder: your guest suggests this loss of Earth's magnetics, which he has suggested would last approximately three days, would cause a total loss of our power grid, a blackout three days. Now you won't know this, Gregg, but I interview from time to time a man called Father Malachi Martin, who has been an advisor to several popes. He's a Vatican insider. And we've talked about the Hopi, we've talked about the Mayans, we've talked about many ancients, but you know then there's this Christianity side, and Father Malachi Martin says three days of darkness, or what he calls three days of darkness, will be coming soon, so it kind of fits right in, doesn't it?
+All right, and one other item, a point to ponder: your guest suggests this loss of Earth's magnetics, which he has suggested would last approximately three days, would cause a total loss of our power grid, a blackout three days. Now you won't know this, Gregg, but I interview from time to time a man called Father Malachi Martin, who has been an advisor to several popes. He's a Vatican insider. And we've talked about the Hopi, we've talked about the Mayans, we've talked about many ancients, but you know then there's this Christianity side,
+
+[02:12:12] Gregg Braden:  
+Right.
+
+[02:12:12] Art Bell:  
+And Father Malachi Martin says three days of darkness, or what he calls three days of darkness, will be coming soon, so it kind of fits right in, doesn't it?
 
 [02:12:23] Gregg Braden:  
 Well, it's interesting, Art. This is a whole section that we didn't get into tonight. Maybe we can do it another time. The three days or 72 hours is a number that comes up a lot in the mystical traditions, the pyramids, initiations, the ancient traditions, the Christian traditions, as initiates have trained themselves to go through that period of time, demonstrating what at some future date Earth would expect to go through. That's the relationship there.

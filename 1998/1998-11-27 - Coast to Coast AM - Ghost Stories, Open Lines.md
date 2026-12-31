@@ -1705,7 +1705,13 @@ Well, we take-
 What's going to walk through?
 
 [01:46:17] Caller 15:  
-We take precautions. We do a lot of work to protect ourselves. We call on higher powers, and whatever your faith system - be that God, angels - we do call on their assistance. We're not going to be foolish about this. I would - I have a healthy respect for these things. And being interested in documenting this occurrence, we did have tape recorders on hand, and because sometimes you can get something known as electronic voice phenomena, which is basically recordings of ghost voices.
+We take precautions.
+
+[01:46:19] Art Bell:  
+Mm-hmm.
+
+[01:46:19] Caller 15:  
+We do a lot of work to protect ourselves. We call on higher powers, and whatever your faith system - be that God, angels - we do call on their assistance. We're not going to be foolish about this. I would - I have a healthy respect for these things. And being interested in documenting this occurrence, we did have tape recorders on hand, and because sometimes you can get something known as electronic voice phenomena, which is basically recordings of ghost voices.
 
 [01:46:53] Art Bell:  
 You bet.
@@ -1978,7 +1984,13 @@ Bolted hatch. What had happened was a torpedo hit, perfect, right into one of th
 Right.
 
 [02:06:06] Caller 18:  
-All right. But all these men drowned in there, and you-
+All right.
+
+[02:06:08] Art Bell:  
+Oh, God.
+
+[02:06:08] Caller 18:  
+But all these men drowned in there, and you-
 
 [02:06:10] Art Bell:  
 And that's what you were hearing.
@@ -2731,13 +2743,25 @@ To talk with Art Bell in the Kingdom of Nye. From east of the Rockies, dial 1-80
 It sure is, and this is the stretch run. Boy, what a night, huh? When I ask for ghost stories, I get them. No question about that. Young lady on the line got disconnected somehow. We got her back. That's almost a miracle. So we'll get back to her in just a moment.
 
 [02:55:32] Art Bell:  
-I wonder if they speeded up her voice, or if she just had ten cups of coffee to do that. All right. Well, anyway, you're back, and I cannot imagine a worse situation. Filing for divorce, you find out you're pregnant. You're living with your family, and you're thinking- Pardon me?
+I wonder if they speeded up her voice, or if she just had ten cups of coffee to do that. All right. Well, anyway, you're back, and I cannot imagine a worse situation. Filing for divorce, you find out you're pregnant. You're living with your family, and you're think-
+
+[02:55:48] Caller 26 (Tracy):  
+His family.
+
+[02:55:49] Art Bell:  
+Pardon me?
 
 [02:55:50] Caller 26 (Tracy):  
 His family.
 
 [02:55:51] Art Bell:  
-His- Even worse yet. And you're considering an abortion.
+His fa- Even worse yet.
+
+[02:55:53] Caller 26 (Tracy):  
+Mm-hmm.
+
+[02:55:53] Art Bell:  
+And you're considering an abortion.
 
 [02:55:55] Caller 26 (Tracy):  
 Right.

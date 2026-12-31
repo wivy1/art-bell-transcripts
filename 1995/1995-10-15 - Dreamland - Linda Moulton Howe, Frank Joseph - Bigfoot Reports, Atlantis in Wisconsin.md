@@ -29,7 +29,19 @@ Got it.
 Oh, well, that's not the end. Well, recently in July 1989, Skip Holmbach of Seattle was visiting a mining claim near Darrington, Washington, a logging town in the foothills of the North Cascade Mountain Range, and he heard sounds that he said were like somebody pounding with a hammer, like building something in the forest. And then something came down from the mountain.
 
 [00:07:00] Skip Holmbach (recording):  
-Fell off an 80-foot cliff, down through the trees, busting branches on its way. Hit the ground, fell on a pile of granite boulders that were covered with, I'd say, a two-inch layer of moss. Bounced off those boulders and rolled 150 feet down a hillside and landed at my feet. It was just laying there in a heap. I had, and all I had with me was a 22 caliber pistol. a hillside with a bear laying there dead on the ground or unconscious on the ground, and I'm wondering what I'm going to do next. Right. If I'm going to die, if I'm going to be mauled to where I can't make it back to the car, and while all these things are going through my head and I'm making amends with my maker, the thing starts to move, and then I'm forced into a decision of what to do next. Trying to stay rational, I decided the best move I could make would be to fire a shot over its head. Hopefully that would scare it, and in the instant that it ran one way, I would run downhill and escape it. Well, it didn't work that way. When I fired the shot over its head, it was almost completely vertical. What I saw happen there was I saw a hand go out from its left side. It rolled kind of slightly onto its right side as that hand came out. Then it rolled over to its left side a little bit, put another hand out to its other side, and it stood up vertically, just like a man would do in a helping manner from a laying down position, kind of like a push up almost. Stood straight up, turned around. It had its back toward me this whole time. Turned around, looked me straight in the eye, then turned back around after the shot went off, and walked down the trail away from me, like I wasn't even there.
+Fell off an 80-foot cliff, down through the trees, busting branches on its way. Hit the ground, fell on a pile of granite boulders that were covered with, I'd say, a two-inch layer of moss. Bounced off those boulders and rolled 150 feet down a hillside and landed at my feet. It was just laying there in a heap. I had, and all I had with me was a 22 caliber pistol.
+
+[00:07:30] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:07:32] Skip Holmbach (recording):  
+So here I am on a hillside with a bear laying there dead on the ground or unconscious on the ground, and I'm wondering what I'm going to do next.
+
+[00:07:43] Linda Moulton Howe (recording):  
+Right.
+
+[00:07:44] Skip Holmbach (recording):  
+If I'm going to die, if I'm going to be mauled to where I can't make it back to the car, and while all these things are going through my head and I'm making amends with my maker, the thing starts to move, and then I'm forced into a decision of what to do next. Trying to stay rational, I decided the best move I could make would be to fire a shot over its head. Hopefully that would scare it, and in the instant that it ran one way, I would run downhill and escape it. Well, it didn't work that way. When I fired the shot over its head, it was almost completely vertical. What I saw happen there was I saw a hand go out from its left side. It rolled kind of slightly onto its right side as that hand came out. Then it rolled over to its left side a little bit, put another hand out to its other side, and it stood up vertically, just like a man would do in a helping manner from a laying down position, kind of like a push up almost. Stood straight up, turned around. It had its back toward me this whole time. Turned around, looked me straight in the eye, then turned back around after the shot went off, and walked down the trail away from me, like I wasn't even there.
 
 [00:09:10] Linda Moulton Howe (recording):  
 Good heavens! What exactly did you see when it turned around?
@@ -41,7 +53,13 @@ What I saw, and here is the part that really has me concerned. This creature, wh
 Right.
 
 [00:09:45] Skip Holmbach (recording):  
-Could have swore that I saw, or heard that sound, and that I saw a silver cone come out of the side of that thing's head. But now there's the problem. I can't remember if that was actually on the hillside, or if that was one of the dreams that I had because I had nightmares for three years over this thing. Huh? And anyway, to finish the story, it got up, walked away.
+Could have swore that I saw, or heard that sound, and that I saw a silver cone come out of the side of that thing's head. But now there's the problem. I can't remember if that was actually on the hillside, or if that was one of the dreams that I had because I had nightmares for three years over this thing.
+
+[00:10:05] Linda Moulton Howe (recording):  
+Huh.
+
+[00:10:07] Skip Holmbach (recording):  
+And anyway, to finish the story, it got up, walked away.
 
 [00:10:11] Linda Moulton Howe (recording):  
 Wait, what did you see when it turned around?
@@ -128,7 +146,19 @@ Well, I'm speaking to you from St. Paul, Minnesota.
 St. Paul, excellent. Well, all right. This is one that I'm not very familiar with. Atlantis. I always thought somehow in the back of my mind, maybe this is just ridiculous, but I'd always thought it was somewhere between America and Africa or something, and sank into the Atlantic Ocean. Is that the traditional story regarding Atlantis?
 
 [00:21:12] Frank Joseph:  
-It's a traditional story, and it is the correct one. Oh, the idea behind the title for my book, Atlantis in Wisconsin, is to show that not the city of Atlantis was located there, but that the Atlanteans in fact came to American shores and specifically used a spot in Wisconsin, which I'll talk about later, as a very important part of the copper trade or the Bronze Age. The actual city of Atlantis itself, all indications show, that it was a very great and splendid and powerful city located about 200 miles due west of the Straits of Gibraltar. It was not a continent; it was a large size island which over time sank. And in its final destruction, was a very violent volcanic eruption which destroyed the island totally and sank the island. That is what I believe Atlantis really was.
+It's a traditional story, and it is the correct one.
+
+[00:21:15] Art Bell:  
+Oh!
+
+[00:21:15] Frank Joseph:  
+The idea behind the title for my book, Atlantis in Wisconsin, is to show that not the city of Atlantis was located there,
+
+[00:21:23] Art Bell:  
+Oh.
+
+[00:21:23] Frank Joseph:  
+But that the Atlanteans in fact came to American shores and specifically used a spot in Wisconsin, which I'll talk about later, as a very important part of the copper trade or the Bronze Age. The actual city of Atlantis itself, all indications show, that it was a very great and splendid and powerful city located about 200 miles due west of the Straits of Gibraltar. It was not a continent; it was a large size island which over time sank. And in its final destruction, was a very violent volcanic eruption which destroyed the island totally and sank the island. That is what I believe Atlantis really was.
 
 [00:22:06] Art Bell:  
 Okay, before we leave the original Atlantis, I really would like to know something about it. I my I always thought, sorry, Frank, that Atlantis was mythology, was not real. What evidence is there to indicate Atlantis even ever really was?
@@ -667,10 +697,10 @@ I'm going to do that here. I'm going to offer our listeners here a little bit of
 All right.
 
 [01:08:50] Frank Joseph:  
-And they can order those books in a special deal on this show only by calling 1-800-777-3454. five four,
+And they can order those books in a special deal on this show only by calling 1-800-777-3454. And I might say-
 
-[01:09:01] Art Bell:  
-And when can they call? Can they call now?
+[01:09:02] Art Bell:  
+When can they call? Can they call now?
 
 [01:09:04] Frank Joseph:  
 They can call any time. It's a toll free, 24-hour number.
@@ -796,10 +826,28 @@ Yeah, 7.6 on the Richter scale. That is a very serious earthquake.
 It's a very serious earthquake.
 
 [01:15:32] Art Bell:  
-And it is one of a major series. And here we've got volcanoes going off. And I too, I am not a rocket scientist, but I do imagine there's a possibility. I wouldn't call it playing. You detonate nuclear devices under the water. You're not playing. You're doing something fairly.
+And it is one of a major series. And here we've got volcanoes going off. And I too, I am not a rocket scientist, but I do imagine there's a possibility. I wouldn't call it playing. You detonate nuclear devices under the water. You're not playing. You're doing something fairly-
 
 [01:15:47] Frank Joseph:  
-And we're not talking about one. We're talking about a series of major devices set off in a seismically active zone. Now, I mean, common sense would tell me there's going to be repercussions of that. To say nothing of the marine life destroyed, the ecological obscenity that takes place. We're doing precisely the same things that the Atlanteans did in their arrogance, thinking oh we can do anything we want, we can show off our power. And what happened is the Earth rebelled. The Earth rebelled and destroyed the Atlanteans, tore down their civilization, wiped most of them out, so that they are only a mythological memory now. And that is going to happen to us unless we learn from that historical parallel. That's what I try to push harder in my work than anything else.
+And we're not talking about one. We're talking about a series of
+
+[01:15:50] Art Bell:  
+I know.
+
+[01:15:51] Frank Joseph:  
+Major devices
+
+[01:15:51] Art Bell:  
+I know.
+
+[01:15:52] Frank Joseph:  
+Set off in a seismically active zone.
+
+[01:15:54] Art Bell:  
+You're- That's right.
+
+[01:15:54] Frank Joseph:  
+Now, I mean, common sense would tell me there's going to be repercussions of that. To say nothing of the marine life destroyed, the ecological obscenity that takes place. We're doing precisely the same things that the Atlanteans did in their arrogance, thinking oh we can do anything we want, we can show off our power. And what happened is the Earth rebelled. The Earth rebelled and destroyed the Atlanteans, tore down their civilization, wiped most of them out, so that they are only a mythological memory now. And that is going to happen to us unless we learn from that historical parallel. That's what I try to push harder in my work than anything else.
 
 [01:16:30] Art Bell:  
 So you either straighten out our act, or we will one day be a mythological memory.
@@ -967,7 +1015,13 @@ Okay, we'll start with that.
 But I'd like to ask about space travel.
 
 [01:30:34] Frank Joseph:  
-No, I don't believe they had space travel. I don't think there's any indication of that. I agree with this gentleman a hundred percent. Yes, they had a technology that was at least the equal of ours, and then more advanced in some ways. But it was of a different type of technology. Right. We have evolved electronic and atomic technology. I do not believe they had that to much of a degree. Perhaps electronics to some small degree, but their science appears to have been based on a very close observation of natural forces, and that they use these natural forces, coupled with their genius, to achieve great scientific things. One of them, for example, the creation of the Great Pyramid. Now I cannot get into that. That's a huge subject. But I believe not. I'm not the only researcher who's done this, by the way. I can't claim that. But many researchers, I'm talking about like Fix and Bauval, have shown that the Great Pyramid was built by Atlanteans who had a superb technology that definitely shows in advance of our own, because the Great Pyramid cannot be duplicated by our technology. So yes, they did have a superior technology in some regards. It was also based, as Cayce said, on the recognition of the ultimate power which we don't have. The ultimate power is spiritual power, not atomic power, electronic power, and they harnessed the Atlanteans harnessed that spiritual power somehow and put it towards material ends, and it was okay as far as it went. But when it was turned to greed, they destroyed themselves.
+No, I don't believe they had space travel. I don't think there's any indication of that. I agree with this gentleman a hundred percent. Yes, they had a technology that was at least the equal of ours, and then more advanced in some ways. But it was of a different type of technology.
+
+[01:30:48] Art Bell:  
+Right.
+
+[01:30:49] Frank Joseph:  
+We have evolved electronic and atomic technology. I do not believe they had that to much of a degree. Perhaps electronics to some small degree, but their science appears to have been based on a very close observation of natural forces, and that they use these natural forces, coupled with their genius, to achieve great scientific things. One of them, for example, the creation of the Great Pyramid. Now I cannot get into that. That's a huge subject. But I believe not. I'm not the only researcher who's done this, by the way. I can't claim that. But many researchers, I'm talking about like Fix and Bauval, have shown that the Great Pyramid was built by Atlanteans who had a superb technology that definitely shows in advance of our own, because the Great Pyramid cannot be duplicated by our technology. So yes, they did have a superior technology in some regards. It was also based, as Cayce said, on the recognition of the ultimate power which we don't have. The ultimate power is spiritual power, not atomic power, electronic power, and they harnessed the Atlanteans harnessed that spiritual power somehow and put it towards material ends, and it was okay as far as it went. But when it was turned to greed, they destroyed themselves.
 
 [01:32:06] Art Bell:  
 Well, fortunately, we don't have greed here on Earth now. So-

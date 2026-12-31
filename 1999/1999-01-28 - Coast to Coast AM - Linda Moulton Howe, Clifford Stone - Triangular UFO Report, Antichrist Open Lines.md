@@ -147,7 +147,7 @@ Did they have people vomiting on the Russian side too?
 I don't know. But on our side. On our side, I was there. I know what happened there. On the Soviet side, we could see it. We could tell that they were panicking just like us.
 
 [00:14:50] Linda Moulton Howe (recording):  
-Were the men who were vomiting within what distance from the?
+Were the men who were vomiting within what distance from this?
 
 [00:14:59] Clifford Stone (recording):  
 I would say they the closest approach was probably maybe 200 meters.
@@ -415,10 +415,10 @@ You don't think Falwell knows what he's talking about?
 Well, I come from a conservative background like he preaches, but
 
 [00:57:17] Art Bell:  
-Can you honestly say you have never walked down the street and found yourself walking by somebody who seemed like evil personified? I mean, just absolutely evil. You never-
+Can you honestly say you have never walked down the street and found yourself walking by somebody who seemed like evil personified? I mean, just absolutely evil. You've never-
 
 [00:57:35] Caller 1:  
-There are people like
+Yeah, there are people like that.
 
 [00:57:36] Art Bell:  
 Yeah. Haven't you ever felt that? It's like you can almost feel a little chill go down your spine when you're in their presence. You know it. You feel it.
@@ -796,7 +796,7 @@ And that-that is your mission in life. That's your mission in life. In other wor
 Well, no, it's not subjects. I have no. I have no ability to follow for people to follow me. People will just eventually fall apart. I heard a couple nights on your show, some lady called in and said people are walking around like zombies.
 
 [01:12:17] Art Bell:  
-That's right,
+Zombies. That's right.
 
 [01:12:19] Caller 4:  
 And that's reality for him. I mean, Art is so easy for. I mean, another guy called in the other night and talking to America, right? It's obvious.
@@ -889,10 +889,16 @@ Exactly, but it's not a concentration camp.
 Oh my!
 
 [01:14:25] Caller 4:  
-Now this is the weird part, Art, is that everyone's going to be drugged. Okay, they're going to be.
+Now this is the weird part, Art, is that everyone's going to be drugged. Okay, they're going to be-
 
-[01:14:31] Art Bell:  
-So what? How will be that? How will that be substantially different than the situation we have now?
+[01:14:32] Art Bell:  
+So what? How-
+
+[01:14:32] Caller 4:  
+They'll be asleep.
+
+[01:14:33] Art Bell:  
+How will be th- How will that be substantially different than the situation we have now?
 
 [01:14:38] Caller 4:  
 Well, the difference, I mean, how will it be substantially different? Is imagine right now, Art, if you were teleported to the insides of a wall where you couldn't stand more than three foot feet from one person. Okay, imagine yourself being, or not even three feet, one feet, one foot. Okay.
@@ -1894,7 +1900,7 @@ Describe it to me.
 I don't want to give it away, but it is a figure which has a double leg.
 
 [01:45:18] Art Bell:  
-Say that again, please. It's a figure that.
+Say that again, please. It's a figure that what?
 
 [01:45:19] Caller 14:  
 It's a symbol that has a double leg.
@@ -2722,19 +2728,37 @@ Well, I'm not sure. I just pointed out something good. I pointed out something I
 I mean, just look around, Art. I mean, I don't have to go into a big.
 
 [02:07:48] Art Bell:  
-Well, give me just one that one example of an evil thing science has. Well,
+Well, give me just one-
+
+[02:07:49] Caller 19:  
+That.
+
+[02:07:50] Art Bell:  
+One example of an evil thing science has. Well,
 
 [02:07:53] Caller 19:  
 The A bomb.
 
 [02:07:54] Art Bell:  
-Yeah, I knew you were going to say that, damn it. I was about to. I was about to accept that.
+Yeah, I knew you were going to say that, damn it.
+
+[02:07:55] Caller 19:  
+Okay.
+
+[02:07:55] Art Bell:  
+I was about to. I was about to accept that.
 
 [02:07:58] Caller 19:  
-I mean, we could talk. We could talk for weeks about the evils that.
+I mean, we could talk. We could talk for weeks about the evils that-
 
-[02:08:01] Art Bell:  
-Well, all right, give me one example other than the A bomb.
+[02:08:02] Art Bell:  
+Well, all right,
+
+[02:08:02] Caller 19:  
+Science has-
+
+[02:08:03] Art Bell:  
+Give me one example other than the A bomb.
 
 [02:08:05] Caller 19:  
 Pardon me.
@@ -2977,7 +3001,13 @@ Well, Mister Bell, it's in Ontario calling.
 You're in Ontario.
 
 [02:14:15] Caller 22:  
-Yes, I've called you about four times in the past, and I always was able to get through on the east of the Rockies line.
+Yes.
+
+[02:14:16] Art Bell:  
+Okay.
+
+[02:14:16] Caller 22:  
+I've called you about four times in the past, and I always was able to get through on the east of the Rockies line.
 
 [02:14:22] Art Bell:  
 Yes,

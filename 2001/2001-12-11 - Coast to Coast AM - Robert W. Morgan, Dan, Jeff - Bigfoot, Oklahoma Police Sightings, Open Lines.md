@@ -92,13 +92,13 @@ No.
 Ogopogo.
 
 [00:27:11] Art Bell:  
-Well, try and give me a visual of if I were to see Champ face to.
+Well, try and give me a visual of if I were to see Champ face to-
 
 [00:27:16] Caller 2:  
-Well, there's two
+Well, there's two-
 
 [00:27:17] Art Bell:  
-Snouts or whatever.
+Snout or whatever.
 
 [00:27:18] Caller 2:  
 There's two species they believe.
@@ -845,16 +845,22 @@ Yeah, sure,
 If you don't mind, and that is when you were your friend was firing his weapon, his new weapon, was it a high-powered a weapon or a small caliber?
 
 [01:20:50] Dan:  
-It was a Desert Eagle .44.
+It was a Desert Eagle .44. It was a fairly-
 
 [01:20:52] Robert W. Morgan:  
-It was a fairly,
+Boy.
 
-[01:20:52] Dan:  
-It was a big gun, big caliber.
+[01:20:53] Dan:  
+It was a big gun, big handgun.
 
 [01:20:54] Robert W. Morgan:  
-I guess it was. Okay, I was curious that sometimes they'll come to target practice and watch.
+I guess it was. Okay, I was curious that-
+
+[01:20:57] Dan:  
+And I-
+
+[01:20:58] Robert W. Morgan:  
+Sometimes they'll come to target practice and watch.
 
 [01:20:59] Dan:  
 And when we both had a target picture, you know, we both had guns drawn and a target picture to shoot at, and we're both trained, you know, to kill. And at no time did either one of us it never crossed either one of our minds to go ahead and shoot it because we knew we were, you know, our the caliber of weapons that we had were just too small. There's no way.
@@ -1739,10 +1745,16 @@ Yes.
 And a friend of mine, Calpino Tarola, he was a exploratory archaeologist who's looking for the lost gold of Pizarro. He was looking for gold, and he saw them on two separate occasions. In fact, there was there is an India there is a feeling among the Native Americans, and it seems to go even into South America, that if you really do something bad toward the Bigfoot, you have what they call bad luck. And whether you bring it about yourself or is there something mystical? I don't know.
 
 [02:31:54] Art Bell:  
-You know, I've got a Native American on tomorrow night, so I will ask him about exactly that. Can you hold tight here at the bottom of the hour?
+You know, I've got a Native American on tomorrow night, so I will ask him about exactly that. Can you hold-
+
+[02:31:58] Robert W. Morgan:  
+Yes.
+
+[02:31:59] Art Bell:  
+Hold tight here at the bottom of the hour?
 
 [02:32:01] Robert W. Morgan:  
-Bet.
+You bet.
 
 [02:32:01] Art Bell:  
 All right, Robert Morgan is my guest.
@@ -2036,7 +2048,7 @@ You know, the Vietnamese when they were hunting us, they could tell we were in t
 Yeah, I know.
 
 [02:51:41] Robert W. Morgan:  
-Okay, so why not? So if I were shot down behind their lines, I just might, you know. If I just might. I'm going to live.
+Okay, so why not? So if I were shot down behind their lines, I just might, you know. If I- I just might. I'm going to live.
 
 [02:51:48] Art Bell:  
 Robert, bless you, my friend, and good night.

@@ -559,7 +559,13 @@ I did. I didn't, Art, because my team members were sending me information on the
 You going to release that tonight?
 
 [00:51:57] Edward A. Dames:  
-I'll tell you a little bit about it. Yes, all right, I will.
+I'll tell you a little bit about it. Yes.
+
+[00:52:00] Art Bell:  
+All right.
+
+[00:52:00] Edward A. Dames:  
+I will.
 
 [00:52:01] Art Bell:  
 All right. The reason I asked though about the first hour was I got hold of this radio broadcast. Ed, somebody sent it in from 1952. It was an old radio drama called The Shadow People, and I'll be damned if they didn't nail it right on the head. A lot of people thought I made that up on my program, and I didn't. I it caught fire here, but it's been around for a long, long time. Obviously, this was in '52. Heck, I was seven years old, and it describes to a T this incredible shadow person phenomena that's been so big on this program for so long now. And I mean, it just flat nails it. So it obviously did not begin on this program. The shadow people apparently have been around for as long as we've been here to talk of them. And you once took on as a remote viewing job viewing the what we call these shadow people. And you want to remind us all what you said they were.
@@ -625,13 +631,25 @@ Yeah, 1952 and *Coming Dawn*. But when you put a lot of emphasis on it, people s
 How much in your years of remote viewing have you figured out about what happens to us, Ed, when we die? How much do you know? I mean, classic heaven, classic hell, nothing like we imagine at all. A continuation, no continuation. Worms crawl in, worms crawl out. I mean, what have you found out?
 
 [00:58:10] Edward A. Dames:  
-Well, the worms crawl in, crawl out of the old body.
+Well, the worms crawl in, crawl out
+
+[00:58:12] Art Bell:  
+Yeah.
+
+[00:58:12] Edward A. Dames:  
+Of-
 
 [00:58:13] Art Bell:  
-Sure, yeah, the body. Yeah, but us and the brain.
+Of the old body.
+
+[00:58:14] Edward A. Dames:  
+Sure, yeah, the body.
+
+[00:58:15] Art Bell:  
+Yeah, but us, our essences.
 
 [00:58:16] Edward A. Dames:  
-When the brain is dead, the what your thinking mechanism is gone. But this but the spiritual and the soul aspect of there is a continuity of not there is not a continuity of consciousness-the way we think of it-in other words, you don't take your thinking mechanism because the brain needs that.
+And the brain. When the brain is dead, the what your thinking mechanism is gone. But this but the spiritual and the soul aspect of there is a continuity of not there is not a continuity of consciousness-the way we think of it-in other words, you don't take your thinking mechanism because the brain needs that.
 
 [00:58:35] Art Bell:  
 So then, in one sense, it's the big sleep.
@@ -1258,7 +1276,13 @@ Look at the news tonight. I mean, here it is. John Walker Lindh and other Al Qae
 I don't know if they'll get it done. But we have two. We have two targets. The other one I don't want to talk about. But one is definitely an assassination. And what we're trying to do now is identify the individual who is the target, and it is a male. Individual is the target, and we're and let him know that you know he may not necessarily be a dead man walking, but he's in danger.
 
 [01:37:00] Art Bell:  
-Huh? Ed, I don't want to tell him he's a dead man walking. When you remote view something like terrorists on the way to their to a nuclear plant to blow something up, or you remote view somebody's assassination or the plans to assassinate somebody, are you very clear on the fact that you can intervene by, for example, coming on this radio program or making something so public that it disturbs the ripple of what otherwise is going to be. Or once you have viewed it, is there a sort of an absolute point where nothing is going to change it? That's a very interesting question.
+Huh? Ed, I don't want to tell him he's a dead man walking. When you remote view something like terrorists on the way to their to a nuclear plant to blow something up, or you remote view somebody's assassination or the plans to assassinate somebody, are you very clear on the fact that you can intervene by, for example, coming on this radio program or making something so public that it disturbs the ripple of what otherwise is going to be. Or once you have viewed it, is there a sort of an absolute point where nothing is going to change it? That's a
+
+[01:37:47] Edward A. Dames:  
+There-
+
+[01:37:47] Art Bell:  
+Very interesting question.
 
 [01:37:48] Edward A. Dames:  
 Yeah, there is an absolute point, and this isn't always the case. Where, let's back up just for a moment or slow down. Geophysical events are faits accomplis as far as remote viewing is concerned. We can always describe
@@ -1789,7 +1813,19 @@ Okay. You know, in lots of scenarios and movies and in science fiction and even 
 Ronald Reagan said that a lot of times, wistfully almost.
 
 [02:12:04] Edward A. Dames:  
-Well, actually, we're going to have some enemies, and they may not necessarily unite us, but they're coming. They're here now, very insidious, very powerful, and we probably will not be able to defeat them. But they're here. They're microbes. Microbes are our enemy. And you think you've seen some problems now with microbes? Just wait. What's coming? Okay. What is? So I say the attack of the fungi.
+Well, actually, we're going to have some enemies, and they may not necessarily unite us, but they're coming. They're here now, very insidious, very powerful, and we probably will not be able to defeat them. But they're here. They're microbes. Microbes are our enemy. And you think you've seen some
+
+[02:12:26] Art Bell:  
+Hmm.
+
+[02:12:26] Edward A. Dames:  
+Problems now with microbes? Just wait what's coming. Okay.
+
+[02:12:30] Art Bell:  
+What is?
+
+[02:12:30] Edward A. Dames:  
+That's why I say the attack of the fungi.
 
 [02:12:31] Art Bell:  
 Yes. Meaning?
@@ -2395,7 +2431,13 @@ It's real.
 As something.
 
 [02:43:11] Edward A. Dames:  
-It's real. It's coming around again, and this time when it comes around, it's going to get us coming and going, and that will cause number one, the planet to wobble and tilt, which will do the same thing it did to that little city off the coast of Cuba that National Geographic is investigating now. Yes, yes. 2,200 feet under.
+It's real. It's coming around again, and this time when it comes around, it's going to get us coming and going, and that will cause number one, the planet to wobble and tilt, which will do the same thing it did to that little city off the coast of Cuba that National Geographic is investigating now.
+
+[02:43:27] Art Bell:  
+Yes, yes, yes.
+
+[02:43:27] Edward A. Dames:  
+2,200 feet under.
 
 [02:43:28] Art Bell:  
 Right.

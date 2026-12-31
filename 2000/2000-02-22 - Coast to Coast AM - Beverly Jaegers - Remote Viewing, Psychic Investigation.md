@@ -82,6 +82,9 @@ I have no idea.
 [00:05:55] Art Bell:  
 Yes, you do. You know you should know about these things. So tell me, what is it about women and their age? They won't tell their age.
 
+[00:06:02] Beverly Jaegers:  
+I have- Well, I-
+
 [00:06:03] Art Bell:  
 Either that, or they don't tell the right age.
 
@@ -818,7 +821,13 @@ Yeah. Yeah, they, they are, and we do a lot of profiling, and sometimes the wome
 So the difference between the sexes extends itself even to what you're likely to read, which means that you're reading from your, to some degree, from your own perspective. Something I thought that everybody tried to eliminate in doing this kind of sensitive receiving.
 
 [00:41:29] Beverly Jaegers:  
-It's just a natural thing that occurs. Men have more facility with the fact, just the fact, man. Where if we're doing a profile, that tapping might be and has been important. And I seem to be flat down in the middle because I can go either way with that. It depends on the job and the jobs that we're asked to do are frequently ones that require more of the hard stuff-
+It's just a natural thing that occurs.
+
+[00:41:32] Art Bell:  
+Yeah.
+
+[00:41:33] Beverly Jaegers:  
+Men have more facility with the facts, just the facts, ma'am. Where if we're doing a profile, that cat thing might be and has been important. And I seem to be flat down in the middle because I can go either way with that. It depends on the job and the jobs that we're asked to do are frequently ones that require more of the hard stuff-
 
 [00:41:56] Art Bell:  
 Yeah.
@@ -1922,7 +1931,13 @@ Basically, I've had it most of my life. I'm 60. Thank you for that, Art.
 All right.
 
 [01:39:53] Caller 4 (Kathy):  
-I'm Kathy in Phoenix, formerly from Altamont, Illinois, and have stood on top of the main Cahokia mound. Wonderful place. But I, it's done nothing but be harmful to me. Really, I.
+I'm Kathy in Phoenix, formerly from Alton, Illinois, and have stood on top of the main Cahokia mound. Wonderful place.
+
+[01:40:03] Beverly Jaegers:  
+Mm-hmm.
+
+[01:40:04] Caller 4 (Kathy):  
+But I, it's done nothing but be harmful to me. Really, I.
 
 [01:40:08] Art Bell:  
 In what way?

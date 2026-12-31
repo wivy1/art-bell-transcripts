@@ -1937,10 +1937,10 @@ Oh yeah.
 Pure crystal balls.
 
 [02:44:16] Art Bell:  
-Oh yes, indeed. Oh, he
+Oh yes, indeed.
 
 [02:44:19] Evelyn Paglini:  
-That was not an exorbitant amount of money. He got a very good deal.
+Oh, he- that was not an exorbitant amount of money. He got a very good deal.
 
 [02:44:22] Art Bell:  
 Ah well, he did. He was just really surprised. It was actually one of the funnier stories I've heard in a long time. First-time caller line, your turn with Dr. Evelyn Paglini. Hello.
@@ -2029,7 +2029,7 @@ I understand the EP, Evelyn Paglini. What is the Q?
 Question.
 
 [02:52:46] Art Bell:  
-Very good. West of the Rockies, you're on the air with Doctor Evelyn Paglini. Hello.
+That's very good. West of the Rockies, you're on the air with Doctor Evelyn Paglini. Hello.
 
 [02:52:52] Caller 17 (Debbie):  
 Hi, this is Debbie from Orange County.

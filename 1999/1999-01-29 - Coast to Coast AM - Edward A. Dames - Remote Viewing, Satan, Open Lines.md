@@ -686,10 +686,16 @@ The second real edge is the inherent potential of evil in the minds of men, and 
 Well,
 
 [01:29:04] Edward A. Dames:  
-Far more.
+Far more dam-
 
 [01:29:04] Art Bell:  
-I think that's what I was trying to point out when I was talking about the phone ringing off the hook on this night we had last night for people who thought they were little devils, who thought they were the Antichrist. What, however, you want to think of the Antichrist? It's
+I think that's what I was trying to point out when I was talking about the phone ringing off the hook on this night we had last night for people who thought they were little devils, who thought they were the Antichrist. What- however-
+
+[01:29:21] Edward A. Dames:  
+Yeah.
+
+[01:29:21] Art Bell:  
+You want to think of the Antichrist.
 
 [01:29:23] Edward A. Dames:  
 It's that state of men's mind that is is really far stronger in terms of. I mean, these two angelic beings who have chosen an error-they're agents, they're instigators of sin. Sin is the knowing pursuit of evil. Chronic sin is iniquity. These forces are greatly outnumbered by good angels, to use a simple term. But these forces are allowed to operate, and it appears that their activity has to be allowed to run its course, so that both angels, the minds of angels, and men can see the results of their actions, errors, or on a cosmic scale. So, and it's also important to realize that these agencies-they do not steal your soul; they can't because they don't own it. But they and ourselves, without any help from them, can cause it to be lost, extinguished forever. They can set up to have it extinguished, or we can set ourselves up.
@@ -1361,10 +1367,10 @@ I mean, that's the way the Bible suggests it, you know, Armageddon will unfold.
 Yes, and I tend to suspect that that is going to happen. That's why this project of mine was so demoralizing, because it doesn't appear that there is any escape, and, in fact, the devil, satanic forces, are really playing a minor part.
 
 [02:37:02] Art Bell:  
-And the devil, well, minor, I don't know. The devil are
+And the dev- well, minor, I don't know. The devil actu-
 
 [02:37:05] Edward A. Dames:  
-Catalyzing. They are catalyzing.
+They are catalyzing. They are catalyzing.
 
 [02:37:07] Art Bell:  
 Catalyzing
@@ -1916,7 +1922,19 @@ All of them. I think that we harbor and here in the West a great dislike of Musl
 Ed, let me read this to you and ask you this question. It's one that's going to be on many minds out there. From Vancouver, BC, Dan asks: Does Ed think it possible that if Satan is such a powerful entity, that perhaps you, Ed, have been used as a puppet and fed false information? Now, that surely is something you must have considered.
 
 [03:34:49] Edward A. Dames:  
-Absolutely, of course, because my mind is a far weaker mind than an angel of that degree. So, of course, it's a possibility. Am I personally afraid that it happened? No, I'm not. But is it possible? Yes, of course.
+Absolutely, of course, because my mind is a far weaker mind than an angel of that-
+
+[03:34:56] Art Bell:  
+Mm.
+
+[03:34:56] Edward A. Dames:  
+Degree.
+
+[03:34:57] Art Bell:  
+Mm-hmm.
+
+[03:34:58] Edward A. Dames:  
+So, of course, it's a possibility. Am I personally afraid that it happened? No, I'm not. But is it possible? Yes, of course.
 
 [03:35:13] Art Bell:  
 Interesting, you would acknowledge that. West of the Rockies, you're on the air with Major Ed Dames. Hi.

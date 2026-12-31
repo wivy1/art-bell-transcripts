@@ -1187,10 +1187,16 @@ Yeah. First, I had a couple questions and then one short comment. But I was just
 Good question.
 
 [01:38:31] Scott Corrales:  
-Ah, the chupacabras is a recent phenomenon in the incarnation to which it's been come. Which it's been known. It's from 1995. If you go back to the '70s, you'll see similar activity, but there was no creature associated with it.
+Ah, the chupacabras is a recent phenomenon in the incarnation to which it's been come. Which it's been known. It's from 1995.
+
+[01:38:42] Caller 7 (Chris):  
+Oh, so it's-
+
+[01:38:42] Scott Corrales:  
+If you go back to the '70s, you'll see similar activity, but there was no creature ever associated with it.
 
 [01:38:47] Caller 7 (Chris):  
-Because I was wondering, as far as reproduction, because I get the impression that that when the Sasquatch and the chupacabra is being talked about, it's talked about singly, like a chupacabra or a sasquatch, and I was wondering, they must be reproducing, or at some point, what would their lifespan be? I mean, they would either have to die off, like anything.
+Hmm. Because I was wondering, as far as reproduction, because I get the impression that that when the Sasquatch and the chupacabra is being talked about, it's talked about singly, like a chupacabra or a sasquatch, and I was wondering, they must be reproducing, or at some point, what would their lifespan be? I mean, they would either have to die off, like anything.
 
 [01:39:14] Art Bell:  
 Well, that's actually, you know, we've been talking about that. In other words, have you noticed they appear, they are a problem, and then they are gone again for a while. Now, I'm not sure what that suggests, but I understand where you're coming from with your question, and I think the last thing we would want is for these things to begin to reproduce in a prolific manner.
@@ -1553,13 +1559,13 @@ The winged cat.
 That's right.
 
 [02:03:55] Art Bell:  
-You know what? I think I saw a photograph of that thing. It's been making the rounds still.
+You know what? I think I saw a photograph of that thing.
 
-[02:03:59] Scott Corrales:  
-That's horrible.
+[02:03:58] Scott Corrales:  
+It's been making the rounds still, a year later.
 
 [02:04:00] Art Bell:  
-That's horrible. They cut open a cat to give it wings.
+That's horrible! That's horrible! They cut open a cat to give it wings?
 
 [02:04:04] Scott Corrales:  
 It's astounding. What will go on? But people will sometimes sink to chupacabras-like levels.
@@ -1580,10 +1586,16 @@ I have an interesting story about a chupacabra and UFO connection.
 All right.
 
 [02:04:25] Caller 14 (Chuck):  
-We, I say, we a friend of mine and I had. Had actually it was me that heard the newscast from a local TV station about a man who had had some sort of encounter. And at that particular time, I'd really just heard you know little bits and pieces about the chupacabra.
+We, I say, we a friend of mine and I had. Had actually it was me that heard the newscast from a local TV station about a man who had had some sort of encounter. And at that particular time, I'd really just heard, you know,
+
+[02:04:43] Art Bell:  
+That was-
+
+[02:04:43] Caller 14 (Chuck):  
+Little bits and pieces about the chupacabra.
 
 [02:04:44] Art Bell:  
-No wait a minute! Now I heard that. Was that near Nashville?
+Now wait a minute! Now I heard that. Was that near Nashville?
 
 [02:04:48] Caller 14 (Chuck):  
 Yeah, it was in the Orlinda community. Yes, yes, just outside of Springfield. Yes, yes, and we investigated that before the MUFON organization showed up.
@@ -1782,7 +1794,13 @@ And then maybe the British owe us a big apology, and we'd no doubt owe the Mexic
 Right, you're absolutely right.
 
 [02:22:59] Art Bell:  
-I would just like to know if there's really anything that you feel would come of the president apologizing for slavery. Would there be any difference in your life, in people's hearts, or anything?
+I would just like to know if there's really anything that you feel would come of the president apologizing for slavery. Would there be any difference in your life,
+
+[02:23:08] Caller 17 (Jerry):  
+No.
+
+[02:23:08] Art Bell:  
+In people's hearts, or anything?
 
 [02:23:10] Caller 17 (Jerry):  
 No, not at all. I just feel that this is just a way of you know starting over and improving you know the future for us because I get the impression that our thoughts you know are causing us to move towards destruction and that's the only thing that I see.
@@ -2568,7 +2586,7 @@ Another thing tonight, President Clinton was very interesting. When Clinton came
 They were even crushing people between the rocks. I mean, think of the apology those people ought to get.
 
 [02:52:22] Caller 30:  
-That's right. There's so many apologies due for a lot of things, and I'm not condoning what my great-great-great-grandfather did. But on the other hand, I just want to say this again, please: is that Clinton came on tonight. He indicated within 30 to 50 years that the white people in the country will be outnumbered, and he's like shoving this down our throats and saying this is something we're going to have to accept and we're going to have good race relations, whether we like it or not. And I'm just going to say this, and I've said it before, and you've probably heard me when I've said it previously. Name on your left hand five things that a black person has invented, manufactured, brought to market.
+That's right. There's so many apologies due for a lot of things, and I'm not condoning what my great-great-great-grandfather did. But on the other hand, I just want to say this again, please: is that Clinton came on tonight. He indicated within 30 to 50 years that the white people in the country will be outnumbered, and he's like shoving this down our throats and saying this is something we're going to have to accept and we're going to have to have good race relations, whether we like it or not. And I'm just going to say this, and I've said it before, and you've probably heard me when I've said it previously. Name on your left hand five things that a black person has invented, manufactured, brought to market.
 
 [02:53:00] Art Bell:  
 Oh, well, you sound. See, you sound like a racist.

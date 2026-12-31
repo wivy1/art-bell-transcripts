@@ -1712,7 +1712,13 @@ I agree with you. That's pretty frightening. It really kind of argues against an
 There we go. I'm going to get left behind myself. And those guys are selling a few books, aren't they?
 
 [01:56:58] Art Bell:  
-Boy, I got some emails on that one. I'll tell you. That's my wife in the other room laughing. Well, so where are we with all this? I mean, you know, we're at this impasse where I guess we both know what's happening, and we both know that nothing realistically is going to get done. So it's an impasse. What do you...
+Boy, I got some emails on that one. I'll tell you. That's my wife in the other room laughing. Well, so where are we with all this? I mean, you know, we're at this impasse where I guess we both know what's happening, and we both know that nothing realistically is going to get done. So it's an impasse. What do you-
+
+[01:57:23] Peter Ward:  
+Well, it is, but-
+
+[01:57:23] Art Bell:  
+What do-
 
 [01:57:23] Peter Ward:  
 But we could talk about the good news.
@@ -1721,7 +1727,7 @@ But we could talk about the good news.
 Oh, I'm all for that. Let's hear the good news.
 
 [01:57:27] Peter Ward:  
-The good news is we're living on a much safer planet than we had considered previously. The good news is the rate at which rocks from space are falling down on us is much lower than we had worried about 10 years ago.
+All right. The good news is we're living on a much safer planet than we had considered previously. The good news is the rate at which rocks from space are falling down on us is much lower than we had worried about 10 years ago.
 
 [01:57:43] Art Bell:  
 Huh.

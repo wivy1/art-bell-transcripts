@@ -3344,7 +3344,13 @@ Right, but that's how the Latin calendar, the Latin-based names of the months, s
 Right.
 
 [03:16:43] Caller 17 (Starwalker):  
-Your caller was interesting. I had a similar experience. I was heavily into the occult and had a conversion experience myself. And I want to throw you a little curveball on that because I, to my knowledge, just hasn't been mentioned when possession has been talked about on your show. Malachi Martin mentioned the experience of being perfectly possessed. Yes, the higher order, the Adeptus spirits, are actually religious spirits. The higher you go in the hierarchy of the deceptive spirits, the more they mimic the true spirits. So the common you know impression of demons and possessing spirits being really like Darth Vader is very misleading because the higher order spirits appear as religious spirits.
+Your caller was interesting. I had a similar experience. I was heavily into the occult and had a conversion experience myself. And I want to throw you a little curveball on that because I, to my knowledge, just hasn't been mentioned when possession has been talked about on your show. Malachi Martin mentioned the experience of being perfectly possessed.
+
+[03:17:06] Art Bell:  
+Yes.
+
+[03:17:08] Caller 17 (Starwalker):  
+The higher order deceptive spirits are actually religious spirits. The higher you go in the hierarchy of the deceptive spirits, the more they mimic the true spirits. So the common you know impression of demons and possessing spirits being really like Darth Vader is very misleading because the higher order spirits appear as religious spirits.
 
 [03:17:34] Art Bell:  
 We are going to replay this Sunday a program with Malachi Martin that a lot of people have never heard. One in which Ed Dames came on with Malachi Martin.

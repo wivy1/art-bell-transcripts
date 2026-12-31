@@ -526,10 +526,10 @@ Five days a week, and so you know our season started right around in the springt
 You mean the?
 
 [00:50:10] Todd Robbins:  
-Yeah.
+Yeah. Mm-hmm.
 
 [00:50:11] Art Bell:  
-I can imagine.
+Oh. I can imagine.
 
 [00:50:13] Todd Robbins:  
 I'm just glad I'm sitting down when it happens. Let's just we'll leave it at that. We'll let the imagination go with that.
@@ -651,8 +651,8 @@ I mean, it's not the most pleasant thing. But you know, the irony of it is, it c
 [00:58:59] Art Bell:  
 Oh, I have a really bad back, a really bad one, Todd.
 
-[00:59:04] Todd Robbins:  
-Oh, I might we have to get together one of these days,
+[00:59:03] Todd Robbins:  
+Oh, there you go. Oh, I might- We have to get together one of these days.
 
 [00:59:08] Art Bell:  
 But not that bad, Todd. No, I wouldn't lie on a bed of nails.
@@ -886,7 +886,7 @@ Oh yeah, yeah.
 You sound like you are. I just it's like so hard to believe, Todd, and yet I know it's true. And for any of the rest of you who didn't,
 
 [01:12:14] Todd Robbins:  
-The fact that you say it's hard to believe, I that just pleases me mightily.
+The fact that you say it's hard to believe, I- that just pleasures me mightily.
 
 [01:12:19] Art Bell:  
 It is hard to believe. I'm sorry, but to me, whether you have ground glass or you've well chunks are obviously worse, but ground glass is still, for example, when it goes through the intestinal tract, I don't care what sort of good foods you've consumed, has the potential to. It seems to me to eviscerate you from the inside out.
@@ -916,13 +916,13 @@ Yeah, that's true. It's usually a 60 or 75 watt bulb, so I can make the joke abo
 Is there any difference, by the way, in the wattage of light bulbs?
 
 [01:13:46] Todd Robbins:  
-No,
+No, no, no.
 
 [01:13:46] Art Bell:  
 In terms of your ability to crunch them and consume them safely?
 
-[01:13:51] Todd Robbins:  
-The I was just saying I would use the cheaper bulbs out in Coney Island because instead of coating them, they would sand blast them as part of the process, and they would hit the bulbs on the inside and make the glass a little bit thinner and a little bit easier on the teeth. But that was about the only thing. But as I was telling you, there's one funny little story.
+[01:13:49] Todd Robbins:  
+No. The- I was just saying I would use the cheaper bulbs out in Coney Island because instead of coating them, they would sand blast them as part of the process, and they would hit the bulbs on the inside and make the glass a little bit thinner and a little bit easier on the teeth. But that was about the only thing. But as I was telling you, there's one funny little story.
 
 [01:14:10] Art Bell:  
 All right, funny little story. Hold on to it.
@@ -1298,7 +1298,13 @@ Charles Rosskam. And one of my best friends growing up was a guy who had he trav
 Yeah, but you know, again, I want to draw the line. This is not magic, meaning there's no trick here.
 
 [01:42:25] Caller 2 (Eric):  
-Yeah, this is like a total like the blockhead, yeah, you know, like the blockhead act and the geek and all that. Yeah, the real physical thing meant to make you cringe. I have a lot of respect for what he does because that's a
+Yeah, this is like a total like the blockhead, yeah, you know, like the blockhead act and the geek and all that. Yeah, the real physical thing meant to make you cringe.
+
+[01:42:38] Art Bell:  
+Ri-
+
+[01:42:38] Caller 2 (Eric):  
+Yeah, I have a lot of respect for what he does because that's a
 
 [01:42:40] Todd Robbins:  
 Thank you.
@@ -1709,7 +1715,13 @@ Straight back.
 Mm-hmm.
 
 [02:01:30] Art Bell:  
-Doesn't seem like that would be possible. Yeah, and then they what hammer it with a hammer?
+Doesn't seem like that would be possible.
+
+[02:01:35] Todd Robbins:  
+Yeah.
+
+[02:01:36] Art Bell:  
+And then they what, hammer it with a hammer?
 
 [02:01:39] Todd Robbins:  
 Yeah, there's technique for holding it, you know, so that when you do it, you're not getting the full force of the blow of the hammer. That's the one little trick, little finesse of the thing, but it's very effective.
@@ -2000,8 +2012,17 @@ And they want to expand a little bit, so we're talking with a guy who wants to t
 [02:17:12] Caller 8:  
 That's pretty cool.
 
-[02:17:13] Art Bell:  
-Yeah. Again, it's a trick, though, right?
+[02:17:13] Todd Robbins:  
+Yeah. Yeah.
+
+[02:17:15] Art Bell:  
+If it is a-
+
+[02:17:15] Todd Robbins:  
+Yeah, it could be.
+
+[02:17:16] Art Bell:  
+Again, it's a trick, though, right?
 
 [02:17:18] Todd Robbins:  
 It's just you know animal behavior,

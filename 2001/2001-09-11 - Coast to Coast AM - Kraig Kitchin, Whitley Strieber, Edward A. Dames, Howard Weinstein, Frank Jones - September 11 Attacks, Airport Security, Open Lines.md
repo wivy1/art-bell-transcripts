@@ -390,7 +390,13 @@ And then, as we were watching this, all of a sudden, bang went the other tower, 
 It is an act of war, yes, and I think we view it that way. There's a somewhere here. I've got a recent, yeah, here it is, a Gallup poll. I'll let you know what the American people think right now. It says more than half, 55%, in fact, said they thought Tuesday's attacks represent the beginning of a sustained terrorist campaign against the U.S. that will continue for several weeks or more. 3 in 10 disagreed. Almost 9 in 10 said they considered the attacks an act of war. I said 9 in 10. Half were very confident in the president's ability to handle the situation. Another third, somewhat confident. 9 in 10 said the attacks were the most tragic events of their lifetime. So there you have a quick read on what Americans think.
 
 [00:31:56] Caller 4:  
-It's terrible. It's really terrible. And what really shook us here was we've never really had a terrorist attack here in Australia, and we just feel so sorry for those people in the airplane and way it seemed to have been timed to make sure that there was a maximum amount of police and firemen and other emergency personnel that would be there and would be killed in the second. You know, they just seemed to just aim for maximum amount of casualties, and that's the thing that's most shocking here that you that someone can just go to work in the morning and that's it.
+It's terrible. It's really terrible. And what really shook us here was we've never really had a terrorist attack here in Australia, and we just feel so sorry for those people in the airplane and just the way it seemed to have been timed to make sure that there was a maximum amount of police and firemen and
+
+[00:32:23] Art Bell:  
+That's right.
+
+[00:32:23] Caller 4:  
+Other emergency personnel that would be there and would be killed in the second. You know, they just seemed to just aim for maximum amount of casualties, and that's the thing that's most shocking here that you that someone can just go to work in the morning and that's it.
 
 [00:32:42] Art Bell:  
 And that's it.
@@ -591,7 +597,13 @@ And is that all right to do?
 Yes, please be my guest. And we are now turning our attention to any other targets that are outstanding that this command and control center, this authorizing authority, has on its plate. We want to see if there are any more targets that have not been hit, and that's what we're turning our attention to now, Art.
 
 [00:49:54] Art Bell:  
-All right. Well, when you get news on that, get hold of me right away, and I'll get you on the air. In the meantime, a lot of people are emailing me and saying, "Well, why didn't the remote viewers know this was going to happen?" Remote viewers are not psychics. They are people who look at specific targets.
+All right. Well, when you get news on that, get hold of me right away, and I'll get you on the air. In the meantime, a lot of people are emailing me and saying, "Well, why didn't the remote viewers know this was going to happen?" Remote viewers are not psychics.
+
+[00:50:08] Edward A. Dames:  
+Absolutely.
+
+[00:50:08] Art Bell:  
+They are people who look at specific targets.
 
 [00:50:12] Edward A. Dames:  
 We have to turn our attention to something. In fact, our attention was on the Chandra Levy murderer. We were looking for the murderer himself.
@@ -2199,7 +2211,13 @@ So far.
 But they are mothers and fathers who now are have kids that are homeless or parentless, not homeless, but parentless. And that's another real tragedy that we're going to have to deal with in the very, very near future.
 
 [02:42:38] Art Bell:  
-Sure, a lot of them were workers in that building. Again, 50,000 people on an average day at work in that in those buildings, in those towers, and another 100,000 every day visiting. So you can only-it's horrible to imagine how many might have been in there.
+Sure, a lot of them were workers in that building. Again, 50,000 people on an average day at work in that- in those buildings,
+
+[02:42:46] Caller 35 (Jake):  
+This is true.
+
+[02:42:47] Art Bell:  
+In those towers, and another 100,000 every day visiting. So you can only-it's horrible to imagine how many might have been in there.
 
 [02:42:54] Caller 35 (Jake):  
 That is just a number that just we will never know until well. Eventually, we will know, but it's going to be staggering. All that's all I have to say, and just God bless America, and let's keep on trucking.

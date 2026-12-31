@@ -521,7 +521,7 @@ Within two hours, I got a response from a gentleman in Pennsylvania, Doylestown,
 All right. So, what do you think you saw?
 
 [00:32:58] Caller 4:  
-Well, I know it wasn't a meteor. I know it wasn't Venus. I know it wasn't. At first, I might have thought it might have been.
+Well, I know it wasn't a meteor. I know it wasn't Venus. I know it wasn't. At first, I might have thought it might have been a stealth-
 
 [00:33:06] Art Bell:  
 Well, you keep telling me what you know it isn't.
@@ -1160,10 +1160,10 @@ Kind of like an astronomer who's trying to look through the lights of the city.
 Well, it's worse than that. It's the-
 
 [01:13:48] Art Bell:  
-It is worse.
+Yeah, it is worse, I guess.
 
 [01:13:48] Dean Radin:  
-I guess it's the astronomer looking up at the sky and finding some amazing thing, and then it goes out over the newswires, and everyone turns on their lights and tries to see it. And of course, the use of the telescope immediately disappears.
+It's the astronomer looking up at the sky and finding some amazing thing, and then it goes out over the newswires, and everyone turns on their lights and tries to see it. And of course, the use of the telescope immediately disappears.
 
 [01:14:00] Art Bell:  
 Precisely. So, just the news of your project, your ongoing project, creates additional non-randomness as people consider the concept. Is that- would that be fair?
@@ -1961,7 +1961,7 @@ Oh, that's way way above chance because when a person is hot at 30%, the really 
 So then, without question, remote viewing is real. It's a real, documentable phenomenon.
 
 [02:17:18] Dean Radin:  
-Oh, there's no question of it. I mean, anyone who studies all of the evidence in the public domain will immediately see that it's real. Again, the reason why it's not front page news everywhere is mainly because the spin put on it through the entertainment media is crazy, and the ability of people to handle it in a kind of a calm way, a rational calm way. Yes, this can be real, and also it doesn't mean that the universe is coming to an end as we know it. You know, they're both true. That yes, this can be real, and tomorrow you'll still be able to go to McDonald's and get a hamburger. They're not. You know, they're decoupled, and for a lot of people who have very strong opinions about the way the world is, they simply cannot accept that something as bizarre sounding as remote viewing can be real because it threatens their belief system, and they have the internal sense, they actually have a physical sense, that this will destroy me if I allow this to be true. And but I mean that's a psychological thing. It has nothing to do with the nature of the data, and the data is quite-
+Oh, there's no question of it. I mean, anyone who studies all of the evidence in the public domain will immediately see that it's real. Again, the reason why it's not front page news everywhere is mainly because the spin put on it through the entertainment media is crazy, and the ability of people to handle it in a kind of a calm way, a rational calm way. Yes, this can be real, and also it doesn't mean that the universe is coming to an end as we know it. You know, they're both true. That yes, this can be real, and tomorrow you'll still be able to go to McDonald's and get a hamburger. They're not. You know, they're decoupled, and for a lot of people who have very strong opinions about the way the world is, they simply cannot accept that something as bizarre sounding as remote viewing can be real because it threatens their belief system, and they have the internal sense, they actually have a physical sense, that this will destroy me if I allow this to be true. And but I mean that's a psychological thing. It has nothing to do with the nature of the data, and the data is quite clear.
 
 [02:18:32] Art Bell:  
 Well. In what way, since remote viewers are not told what the target is. They're only assigned some sort of number as a reference for it. The question has always been: Is it possible that the remote viewer is virtually reading the mind of the person assigning the target, or is the remote viewer really going to some sort of collective where all information resides, one way or the other, and able to pluck it from that?

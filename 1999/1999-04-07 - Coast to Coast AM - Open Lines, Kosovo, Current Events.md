@@ -502,7 +502,13 @@ Yeah, yep.
 There was also talk about creating weapons that would create the EMP pulse for damaging electronics as well.
 
 [00:27:42] Art Bell:  
-I know, but how do you do that? How do you make an EMP pulse without a nuclear detonation?
+I know, but how do you do that? How do you make an EMP pulse
+
+[00:27:48] Caller 6:  
+Mm-hmm.
+
+[00:27:49] Art Bell:  
+without a nuclear detonation?
 
 [00:27:51] Caller 6:  
 Oh, they must have some kind of design feature that would create it. You know, some kind of resonance at a certain frequency or range of frequencies that would just give a huge pulse. It's like a sudden burst from a transmitter or something.
@@ -547,9 +553,9 @@ To me, this looks like just a big show where we show everybody how big and bad w
 Well, here's what I would ask, and I really do mean this sincerely. How now is this supposed to end? In other words, we bomb, we bomb, we bomb, we bomb, we bomb, and then we bomb until he finally- Milosevic finally says, "Okay, troops can come in and enforce the peace." So that means we put troops in on the ground from now until doomsday, roughly. Is that about it?
 
 [00:29:59] Caller 7:  
-I look at it as if- You know, if we're the ones leading this situation, or the NATO is leading the situation, all the countries of NATO should be responsible for the refugees.
+I look at it as if- You know, if we're the ones leading this situation, or the NATO is leading the situation, all the countries of NATO should be responsible for the refugees. You know-
 
-[00:30:10] Art Bell:  
+[00:30:11] Art Bell:  
 Well, many of them are taking refugees. What I mean is, then we're going to have to be there forever, holding everybody apart, putting our service people in harm's way, trying to keep the peace, and they're going to be there forever, just like they're going to be there forever in Bosnia, and pretty soon we're not going to have enough troops to keep every place forever.
 
 [00:30:34] Caller 7:  
@@ -595,7 +601,7 @@ Yeah, there were quite a lot of people, and that was just the early part.
 I understand.
 
 [00:32:18] Caller 8 (Gordy):  
-It was open until 6. Well, I went back around oh, 4 or 4:30, and there were still quite a lot of people there.
+It was open until 6. I was- Well, I went back around oh, 4 or 4:30, and there were still quite a lot of people there.
 
 [00:32:25] Art Bell:  
 Oh, I know it was really something. All right, my friend, thank you.
@@ -739,7 +745,19 @@ They hate us.
 They must not like that one bit.
 
 [00:36:10] Caller 9 (Sasquatch):  
-No, not one bit, because they know we can neutralize everything. Their entire blue-water fleet, their entire air fleet, their entire rocket forces, and they really must be very shaky about that. Well, and the Chinese as well, but the Chinese being, you know, the Chinese, they're playing their cards very close to their vest.
+No, not one bit, because they know we can neutralize everything. Their entire blue-water fleet, their entire air fleet, their entire rocket forces,
+
+[00:36:20] Art Bell:  
+Mm-hmm.
+
+[00:36:21] Caller 9 (Sasquatch):  
+and they really must be very shaky about that.
+
+[00:36:24] Art Bell:  
+Well-
+
+[00:36:24] Caller 9 (Sasquatch):  
+And the Chinese as well, but the Chinese being, you know, the Chinese, they're playing their cards very close to their vest.
 
 [00:36:30] Art Bell:  
 Ah, yes. Well, they do that. All right, thank you very much. That is big news, you know, that we have a new weapon, and I think we do have a new weapon. Something generates an EMP big enough to knock out a city's electronics. Let me think that one over a little bit.

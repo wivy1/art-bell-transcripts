@@ -164,13 +164,13 @@ Well, I suppose it could be somebody's sense of humor, but to design this Chilbo
 Yeah,
 
 [00:13:25] Art Bell:  
-Would have required pretty serious study and thought. I mean, you'd really have to kind of think it out to come up with this before.
+Would have required pretty serious study and thought. I mean, you'd really have to kind of think it out to come up with this before you ever-
 
 [00:13:35] Colm Kelleher:  
 Oh, definitely, yeah.
 
 [00:13:36] Art Bell:  
-You know, before you ever got to the let's trumpet out in the field, or drop it, or irradiate it from a plane part.
+You know, before you ever got to the let's tromp it out in the field, or drop it, or irradiate it from a plane part.
 
 [00:13:45] Colm Kelleher:  
 Yes, I saw an alternative explanation for the DNA, and that is that the usually DNA has about nine nucleotides per spiral in the in a double helix, and one of the interpretations I saw was six nucleotides per spiral, which means the actual bonding in the DNA in the return glyphs, if you want to call it like that, is very, very different from the normal nine turns per spiral in normal DNA as we know it, and that actually implies a totally different structure of the backbone of the DNA in the return glyph. So it's not actually a triple helical DNA; it's just an entirely different bonding structure.
@@ -469,7 +469,13 @@ What?
 Which you know is like a reminiscent of a Godfather movie.
 
 [00:48:48] Art Bell:  
-Yes, but- and send it to you?
+Yes.
+
+[00:48:50] Colm Kelleher:  
+But, uh-
+
+[00:48:51] Art Bell:  
+And send it to you?
 
 [00:48:52] Colm Kelleher:  
 Yeah, put it in the mail and send it to us. Put it in the mail because that was the only way we could actually examine the head because we had the tongue removed, we had the left eye gone, and then we had the greenish substance underneath the jaw, so-
@@ -514,10 +520,16 @@ They haven't got that far. They just said that there are different differences i
 You see, folks, this is why NIDS is important. The only way we're ever going to get to the bottom of this kind of thing is with this kind of work, and that takes money. It takes money. I mean, labs don't do a lot of pro bono work in this area.
 
 [00:52:15] Colm Kelleher:  
-That's correct. That's absolutely correct.
+That's correct.
+
+[00:52:17] Art Bell:  
+You gotta-
+
+[00:52:17] Colm Kelleher:  
+That's absolutely correct.
 
 [00:52:18] Art Bell:  
-I don't have the money.
+Gotta pony up the money.
 
 [00:52:19] Colm Kelleher:  
 There's no free lunches.
@@ -1365,9 +1377,15 @@ Yes, and actually James McCampbell, who is also very well known for research wit
 Caller?
 
 [01:53:26] Caller 12 (Chris):  
-Yes. Also, Scientific American in a past issue, I forget what year and month, they did an article on that, on the same thing, in which they were discussing how the experimental setup, how people can hear, some people in a ring can hear microwaves.
+Yes. Also, Scientific American in a past issue, I forget what year and month, they did an article on that, on the same thing, in which they were discussing how the experimental setup, how people can hear, some people, at any rate, can hear microwaves.
 
 [01:53:47] Art Bell:  
+Mm-hmm.
+
+[01:53:48] Caller 12 (Chris):  
+And-
+
+[01:53:48] Art Bell:  
 All right. Thank you very much. That could account for that story. Who knows?
 
 [01:53:51] Colm Kelleher:  
@@ -1421,11 +1439,14 @@ Okay.
 [01:57:08] Colm Kelleher:  
 Well, logistically, that particular one with 409 separate circles, like I mentioned before, it would need an enormous number of people to have carried that out because I'm not sure if it was discussed on the show before. But from any given point in this circle, there's so many hills and valleys in that actual field that it is impossible to see all points in the circle from any vantage point. In other words, if you're trying to coordinate this kind of 409 circle construction in the rain during the night, you would need an army of people with walkie-talkies.
 
+[01:57:54] Caller 13 (Indo):  
+Right.
+
 [01:57:54] Art Bell:  
-Right. All right. Well, I'm sorry, I can't get to it that quickly.
+All right. Well, I'm sorry, I can't get to it that quickly, but I-
 
 [01:57:57] Colm Kelleher:  
-But yeah, I'm looking at it right now.
+Yeah, I'm looking at it right now. I-
 
 [01:57:59] Art Bell:  
 Oh, you are. So you're saying that at any angle, even from an airplane?
@@ -1437,7 +1458,19 @@ Well, not from an airplane, but I'm talking about from the ground. And the aeria
 Right. I guess so. It's obviously that you're saying that it's not made by man.
 
 [01:58:36] Colm Kelleher:  
-Well, I'm saying it's not made on the ground. I would speculate that it's made from the air.
+Well, I'm saying it's not made on the ground. I-
+
+[01:58:39] Caller 13 (Indo):  
+Oh.
+
+[01:58:40] Colm Kelleher:  
+I would speculate-
+
+[01:58:42] Caller 13 (Indo):  
+I see.
+
+[01:58:42] Colm Kelleher:  
+That it's made from the air.
 
 [01:58:45] Caller 13 (Indo):  
 Wow. That's and you were mentioned, I think, before either by aircraft or of some sort that you can't even you know begin to speculate on how they did it, like whether it be microwave radiation or something like that.

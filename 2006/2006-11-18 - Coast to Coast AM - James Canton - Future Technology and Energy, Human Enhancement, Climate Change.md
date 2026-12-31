@@ -121,7 +121,7 @@ Yeah, and I have kind of a question. I kind of really never had an opinion eithe
 I do. Yeah, yeah. The answer is I do. Now, every single one of the remote viewers says that there is no current program, but I'm suspicious of that for a whole lot of reasons. One, it's only the current or the you know the past remote viewers, the ones that we knew were remote viewers in the CIA program. They are the only ones who are saying we don't have a program now. Everybody else suspects, including me, that we do. If you know what they say doesn't make sense. They say on the one hand it worked, we could find gas canisters and all that kind of terrible stuff on the other side of the world. Boy, if it worked, then we would still be using it, wouldn't we?
 
 [00:23:28] Caller 2 (Brian):  
-That's my point. As well as kind of confused on.
+That's my point. That's what I was kind of confused on.
 
 [00:23:31] Art Bell:  
 Well, your confusion is understandable. So I think we still have a program underway, and it's very black. And so the answer is, yeah, I think we do.
@@ -163,7 +163,7 @@ Well, they, but believe it or not, they've been investigating that SG-3 for year
 Up where?
 
 [00:25:51] Caller 3 (Chris):  
-Up to the Russian borehole that you were talking about a couple of.
+Up to the Russian borehole that you were talking about a couple of, like -
 
 [00:25:55] Art Bell:  
 They sent an exorcist up there.
@@ -175,7 +175,7 @@ Yes, they did.
 Huh. Okay.
 
 [00:26:01] Caller 3 (Chris):  
-And I was, and they said they have proof, and they also go along with the person in the story who said.
+And I was, and they said they have proof, and they also go along with the person in the story who said it was -
 
 [00:26:10] Art Bell:  
 Excuse me, but what were they going to attempt to do? Exorcise hell?
@@ -499,7 +499,13 @@ Well, this is again, this is the other part of all of this. The other part of al
 God,
 
 [01:06:12] James Canton:  
-I mean that metaphorically. People are not having babies there. They have no immigration there. They really have major challenges. There's a bounty if you're willing to get married, for instance, in Japan. You know, there's more people leaving Japan than coming. You know, any place else. For instance, in Italy alone, there's more people on the dole, right? And there's more people in pensions than there are working in the workforce. They cannot exist in Italy and much of Europe without opening up the arms to immigration. Well, you're going to have to enhance people's longevity, or you're not going to have enough people.
+I mean that metaphorically. People are not
+
+[01:06:13] Art Bell:  
+Yes, of course.
+
+[01:06:14] James Canton:  
+Having babies there. They have no immigration there. They really have major challenges. There's a bounty if you're willing to get married, for instance, in Japan. You know, there's more people leaving Japan than coming. You know, any place else. For instance, in Italy alone, there's more people on the dole, right? And there's more people in pensions than there are working in the workforce. They cannot exist in Italy and much of Europe without opening up the arms to immigration. Well, you're going to have to enhance people's longevity, or you're not going to have enough people.
 
 [01:06:47] Art Bell:  
 Yeah, that's important. All right, let's move on to enhancement. That's a fascinating word. When you say enhancement, human enhancement, you mean what?
@@ -645,13 +651,19 @@ No. Well, that's the whole notion of again, you know, your book, my book, there'
 Yes.
 
 [01:34:49] James Canton:  
-When you start to get into quantum computing, you realize it's not about just more efficient or more secure computers. It's about that you can have simultaneous events occurring. All those are like two different dimensions occurring. You can have two different simultaneous things happening. It's not a linear approach. It's a multi-dimensional approach.
+When you start to get into quantum computing, you realize it's not about just more efficient or more secure computers. It's about that you can have simultaneous events occurring. All those are like two different dimensions occurring. You can have two different simultaneous things happening. It's not a linear approach. It's a
+
+[01:35:07] Art Bell:  
+Mm-hmm.
+
+[01:35:07] James Canton:  
+Multi-dimensional approach.
 
 [01:35:09] Art Bell:  
-The multitasking.
+It's multitasking.
 
 [01:35:10] James Canton:  
-How do you get things done?
+Of how you get things done.
 
 [01:35:11] Art Bell:  
 Yeah, multitasking. Well, here's something that I'm concerned about with the change occurring as rapidly as it's occurring. Well, for example, Doctor, when I was a child, I was told that by the time I'm an adult, and I'm 61 years old now, well, gee, robots would be just doing everything for me. We'd all have our hands lying slackly at our side, with not very much to do because robots would be doing it all. Well, I worry about saying nanotechnology will come along and save our butts because if it moves as slowly as, for example, robot technology has moved, then it's not going to be fast enough for the changes we're we see in front of us right now.
@@ -806,10 +818,28 @@ That's a problem. That's a problem in Latin America, right? You've got that. Of 
 Yes.
 
 [01:57:34] James Canton:  
-And until you have government leaders that are, quite frankly, a lot smarter and more aware of the regional and national carrying capacity, until you get carrying capacity on the radar of leaders, this is moot. This is just you know another conversation about, gee, we're going to just let these things kind of collide. Religion will collide with you know the economics of carrying capacity, and we'll hopefully we'll treat everybody.
+And until you have government leaders that are, quite frankly, a lot smarter and more aware of the regional and national carrying capacity, until you get carrying capacity on the radar of leaders, this is moot. This is just you know another
+
+[01:57:53] Art Bell:  
+Got it.
+
+[01:57:53] James Canton:  
+Conversation about, gee, we're going to just let these things kind of collide. Religion will collide with you know the economics of carrying capacity, and we'll
+
+[01:58:01] Art Bell:  
+Is it ever. Doctor -
+
+[01:58:02] James Canton:  
+Hopefully we'll treat everybody.
 
 [01:58:03] Art Bell:  
-Doctor, we're out of time. Your book, The Extreme Future, is available. I suggest people go and grab it. I thank you for being here. I think it's time for you to go rest. It was a very, very, very long flight, but it has been fascinating. We'll do it again sometime.
+Doctor, we're out of time.
+
+[01:58:05] James Canton:  
+Okay.
+
+[01:58:05] Art Bell:  
+Your book, The Extreme Future, is available. I suggest people go and grab it. I thank you for being here. I think it's time for you to go rest. It was a very, very, very long flight, but it has been fascinating. We'll do it again sometime.
 
 [01:58:17] James Canton:  
 I'd like to do that. Thanks so much.
@@ -1040,10 +1070,16 @@ Yeah, and with that, a lot of people, you know, from that, I have understood tha
 Well, yeah. What I mentioned is that I've been hearing rumors, and I don't want to start any panic because I that's all they are is rumors at this point. But I have been unfortunately hearing rumors of strains of the AIDS virus that are not treatable with the current life-extending drugs that they have now. What they can do right now, generally, is to reduce the viral count in your body, so that you live longer. It still eventually kills you. They may come up with a vaccine for AIDS eventually, or even a cure for AIDS. Who knows? But right now, about the best they can do, it is my understanding, is to reduce the viral count in your body through sort of a cocktail of antiviral medicines, and that extends your life. But I'm hearing these rumors that in Africa they have now begun to see strains that are not affected by these antiviral drugs. I hope that's inaccurate. West of the Rockies, Don in Washington? You're on the air.
 
 [02:22:38] Caller 15 (John):  
-John.
+John in Washington.
 
 [02:22:40] Art Bell:  
-Washington. Well, it says Don, but if it's John, so be it.
+Well, it says Don, but
+
+[02:22:43] Caller 15 (John):  
+That's okay.
+
+[02:22:43] Art Bell:  
+If it's John, so be it.
 
 [02:22:45] Caller 15 (John):  
 I put you down in the queue of quality. Thank you, sir, very much. I'm really surprised that I actually got through. I'll make it as fast as I can. I do have a couple of questions. You've heard of Eagle Rock or Crow's Nest in Washington and in California? I'm sorry. Navy-

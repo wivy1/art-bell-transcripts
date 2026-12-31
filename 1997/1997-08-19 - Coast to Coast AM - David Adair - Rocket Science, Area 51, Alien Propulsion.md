@@ -1094,7 +1094,13 @@ And then the congressman jumped in. He was really helpful in that area, and so h
 But so you went to White Sands.
 
 [01:11:33] David Adair:  
-Yeah, we end up at White Sands. We land there. Von Braun told me be careful of some people I might run into, and he kind of gave me some warnings about some things. And even LeMay stayed back at Wright-Patterson. He told me if be careful. He said, "Boy, you're getting in some very touchy areas. He said you could be in trouble. What I do wrong? Actually, you did nothing wrong, but it's what you're building that could be a real problem. So it started getting a little. I could sense something was not right. So I had told my dad previously that he always smoked a pipe, and I said, "If anything goes bad, I call you. Tell you just light your pipe, take it easy. I want you to burn everything in the shop, in the lab, everything. Tear up the models, the prototypes, just crush nothing left.
+Yeah, we end up at White Sands. We land there. Von Braun told me be careful of some people I might run into, and he kind of gave me some warnings about some things. And even LeMay stayed back at Wright-Patterson. He told me if be careful. He said, "Boy, you're getting in some very touchy area," and he said, "You could be in trouble." "What'd I do wrong?" "Actually, you did nothing wrong, but it's what you're building that could be a real problem."
+
+[01:12:02] Art Bell:  
+Hmm.
+
+[01:12:03] David Adair:  
+So it started getting a little- I could sense something was not right. So I had told my dad previously that he always smoked a pipe, and I said, "If anything goes bad, I call you. Tell you just light your pipe, take it easy. I want you to burn everything in the shop, in the lab, everything. Tear up the models, the prototypes, just crush nothing left.
 
 [01:12:26] Art Bell:  
 Yeah.
@@ -1364,7 +1370,7 @@ When they pulled these tarps back, here sits a thing that's a twin of my engine,
 Oh my.
 
 [01:32:02] David Adair:  
-And I'm going holy cow, man! And I was kind of definitely impressed and kind of disappointed. I thought I would had an edge on this engine, but obviously I didn't. And they pull it all back and they're asking me to take a look at it. And I went, "God, this is fantastic! Look at the size of this thing." So they said, "Yeah, we've we got some problems with, didn't we? Wonder if you could give us some clues on some things." And I start thinking, "Well, you know, is this your engine?" They go, "Oh yeah, our people have been working on it, but the people's working on are somewhere else right now, and we just like to have your input." And I'm going, "Something's wrong with this picture." So I went, "Okay." So I asked him. I said, "You know, we're getting ready to launch Apollo 14 at this time. This is June 20th, 1971." And I go, "Why does he keep using liquid fuel engines when you guys got this thing?" He said, "Well, we're still got some problems with it." And he said, "You want to? You do want to help your country, don't you, son?" I went, "Yes, sir, I do." You know, I listened to Anita Bryant, and so I just played. You know, okay, yes, sir, I'd be glad to help my country. So they said, "Fine." Won't you take a look at the thing? I walked away. You know, yeah, you're lying. So I get to the engine, and the first thing I've noticed is really strange is there's a shadow in the engine. Now there's no shadows on the floors anywhere. So how can we get a shadow in the engine?
+And I'm going holy cow, man! And I was kind of definitely impressed and kind of disappointed. I thought I would had an edge on this engine, but obviously I didn't. And they pull it all back and they're asking me to take a look at it. And I went, "God, this is fantastic! Look at the size of this thing." So they said, "Yeah, we've we got some problems with, didn't we? Wonder if you could give us some clues on some things." And I start thinking, "Well, you know, is this your engine?" They go, "Oh yeah, our people have been working on it, but the people's working on are somewhere else right now, and we just like to have your input." And I'm going, "Something's wrong with this picture." So I went, "Okay." So I asked him. I said, "You know, we're getting ready to launch Apollo 14 at this time. This is June 20th, 1971." And I go, "Why is the Cape using liquid fuel engines when you guys got this thing?" He said, "Well, we're still got some problems with it." And he said, "You want to? You do want to help your country, don't you, son?" I went, "Yes, sir, I do." You know, I listened to Anita Bryant, and so I just played. You know, okay, yes, sir, I'd be glad to help my country. So they said, "Fine." Won't you take a look at the thing? I walked away. You know, yeah, you're lying. So I get to the engine, and the first thing I've noticed is really strange is there's a shadow in the engine. Now there's no shadows on the floors anywhere. So how can we get a shadow in the engine?
 
 [01:33:35] Art Bell:  
 Yeah.
@@ -1970,10 +1976,22 @@ He really- the boy really stepped out on the line.
 And Greer is one serious guy.
 
 [02:14:37] David Adair:  
-He's very serious, not to be taken lightly about it. And that was one of the things that pulled me toward him because I have nine medical doctors in my family, and of course he's an ER doctor, and so I just know how they think and feel and how they operate, and I could deal with that, and I mean that in a kind way, but he just finally started just collating everything together, and he just said, "There's just too much cohesion here; just everything is starting to stick together." And you're checking out some stuff, and then he just finally said, "You got to testify." And I dragged my feet up until four days before the testifying was take place, and I finally said, "Okay, I'll go." And they sent me a plane ticket, and off I went. But the thing that really got me to answer the question why I did it now is because Greer wasn't sure or not, but they he really had a feeling they might do a major disclosure at this meeting, and I was sitting there knowing what I went through. I thought, God, if I don't go and I miss a full disclosure behind closed doors, and I had a chance to hear it, I just couldn't, I couldn't resist it, and so I decided to take the oath and take the risk and see if they were going to make a full disclosure. Maybe I would hear more about what I saw a long time ago. So that's really what pulled me into it because curiosity killed the cat, maybe. But well,
+He's very serious, not to be taken lightly about it. And that was one of the things that pulled me toward him because I have nine medical doctors in my family, and of course he's an ER doctor, and so I just know how they think and feel and how they operate, and I could deal with that, and I mean that in a kind way, but he just finally started just collating everything together, and he just said, "There's just too much cohesion here; just everything is starting to stick together." And you're checking out some stuff, and then he just finally said, "You got to testify." And I dragged my feet up until four days before the testifying was take place, and I finally said, "Okay, I'll go." And they sent me a plane ticket, and off I went. But the thing that really got me to answer the question why I did it now is because Greer wasn't sure or not, but they he really had a feeling they might do a major disclosure at this meeting, and I was sitting there knowing what I went through. I thought, God, if I don't go and I miss a full disclosure behind closed doors, and I had a chance to hear it, I just couldn't, I couldn't resist it, and so I decided to take the oath and take the risk and see if they were going to make a full disclosure. Maybe I would hear more about what I saw a long time ago. So that's really what pulled me into it because curiosity killed the cat, maybe. But-
 
 [02:16:10] Art Bell:  
-I know Doctor Greer to be an incredibly careful person, right? I'm sure that you wouldn't have been in Washington without being fully vetted. So everybody in the audience has got to keep certainly better bear that in mind as they try to judge your story. That is incredible, caller. Anything else?
+Well, I know Doctor Greer to be an incredibly careful person.
+
+[02:16:14] David Adair:  
+Right.
+
+[02:16:14] Art Bell:  
+And I'm sure that you wouldn't have been in Washington without being fully vetted. So everybody in the audience has got to keep the b- certainly better bear that in mind as they try to-
+
+[02:16:24] David Adair:  
+Right.
+
+[02:16:24] Art Bell:  
+Judge your story. That is incredible. Caller, anything else?
 
 [02:16:27] Caller 3 (Wendell):  
 Yeah, what exactly, or why was Congress actually investigating this? That they brought you in to testify. Do you think there was a hidden agenda there?
@@ -3305,10 +3323,22 @@ There was emblems like that, but boy, I tell you what, that those markings saved
 Real quick, we're running out of time.
 
 [03:24:27] David Adair:  
-Anyway, I matched the emblems. I wrote them down and hand them to the guy, and he goes, "Holy smokes!" So I matched the emblems that he remembered, and that metal came off the engine.
+Anyway, I matched the emblems. I wrote them down and hand them to the guy, and he goes, "Holy smokes!" So I matched the emblems that he remembered.
+
+[03:24:34] Art Bell:  
+Incredible.
+
+[03:24:34] David Adair:  
+And that metal came off the engine.
 
 [03:24:36] Art Bell:  
-David, we're out of time. We got to go. We're going to do it again.
+David, we're out of time. We got to go.
+
+[03:24:37] David Adair:  
+Right.
+
+[03:24:37] Art Bell:  
+We're going to do it again.
 
 [03:24:38] David Adair:  
 All right.
@@ -3317,7 +3347,7 @@ All right.
 Stay in touch, my friend.
 
 [03:24:40] David Adair:  
-Oh, thanks, Art, for having me on.
+Oh, thanks, Art, for having me on, bud.
 
 [03:24:42] Art Bell:  
-But thank you. Take care, David Adair. If you want a copy of this program, 1-800-917-4278. That's 1-800-917-4278. Good night.
+Thank you. Take care, David Adair. If you want a copy of this program, 1-800-917-4278. That's 1-800-917-4278. Good night.

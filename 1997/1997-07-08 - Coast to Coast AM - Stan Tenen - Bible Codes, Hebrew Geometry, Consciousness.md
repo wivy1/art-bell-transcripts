@@ -929,7 +929,19 @@ Yeah.
 You know, you look and you look and you look and you look and you finally say, "I'm destined to be single without a soulmate all my life." And then, boom! The minute you give up, there she is.
 
 [01:50:28] Stan Tenen:  
-It's also the principle of which anything is created in the world. Babies come into the world this way. First, we know, we see, we intellectualize, we see our partner at a distance, and we think, we decide we want a child, we fantasize about it. Then we have to live with our partner, and that's work and passion and compassion. We have to literally make love, and that making love process, which is called the petite mort, the little death, is in fact a giving up. And then, when the child is ultimately born, we have to release that child into the world and let go of it, and so the creative process, even in that most elemental of human experiences, is the same. It's based on in this form of analysis. This isn't the only way you can analyze it, of course. These three three conditions that all have to be present. You have to know what you're doing. You have to work hard at it, and you have to let go of it. Now, I wrote up on the internet a little experiment you can do when you're driving along behind a guy that's driving too slowly, and there's no way to pass. And I describe in detail how you think about what you want, how you put in the appropriate effort, how you let go.
+It's also the principle of which anything is created in the world. Babies come into the world this way. First, we know, we see, we intellectualize, we see our partner at a distance, and we think, we decide we want a child, we fantasize about it. Then we have to live with our partner, and that's work and passion and compassion. We have to literally make love, and that making love process, which is called the petite mort, the little death, is in fact a giving up. And then, when the child is ultimately born, we have to release that child into the world and let go of it, and so the creative process, even in that most elemental of human experiences, is the same. It's based on in this form of analysis. This isn't the only way you can analyze it, of course. These three three conditions that all have to be present. You have to know what you're doing. You have to work hard at it, and you have to let go of it. Now, I wrote up on the internet a little experiment you can do when you're driving along behind a guy that's driving too slowly, and there's no way to pass. And I describe in detail how you think about what you want.
+
+[01:51:42] Art Bell:  
+Uh-huh.
+
+[01:51:42] Stan Tenen:  
+How you put in the appropriate effort.
+
+[01:51:44] Art Bell:  
+May I stop you for one -
+
+[01:51:45] Stan Tenen:  
+And how you let go.
 
 [01:51:46] Art Bell:  
 Just one second. Let me stop you and tell you what I think about in that situation, dual mounted fifty caliber machine guns, and a button convenient on my steering wheel, which I can press, totally peppering the car in front of me, and destroying it totally. This is not the kind of person who should reach out and try to have the experience you're talking about.
@@ -1079,7 +1091,13 @@ I said potentially.
 Yes.
 
 [01:57:56] Stan Tenen:  
-Right. We don't know. We observed. You told me you observed when you brought this stone that was excavated in the pyramid near your fluorescent watch face.
+Right. We don't know. We observed. You told me you observed when you brought this stone that was excavated in the pyramid -
+
+[01:58:03] Art Bell:  
+Yes, sir.
+
+[01:58:04] Stan Tenen:  
+Near your fluorescent watch face.
 
 [01:58:06] Art Bell:  
 Yes, sir.
@@ -1145,7 +1163,13 @@ All right, anything can happen once we open the phone line. So let's see what th
 Good morning, Art and Stan. How are you?
 
 [02:06:48] Art Bell:  
-Fine. Where are you?
+Fine.
+
+[02:06:48] Stan Tenen:  
+Good morning.
+
+[02:06:48] Art Bell:  
+Where are you?
 
 [02:06:49] Caller 1:  
 I am calling from Cle Elum, Washington.
@@ -1235,10 +1259,16 @@ That's right. That's what I'm saying. This isn't a matter of believing in Judais
 It just is.
 
 [02:14:43] Stan Tenen:  
-It's an idealization that you find when you use mathematical methods to compare radii's in the ideal to circumferences in the ideal, and you always, no matter where you are, no matter what your consciousness is, no matter what you believe, you're going to find that value of pi in whatever numbers you know.
+It's an idealization that you find when you use mathematical methods to compare radii's in the ideal to circumferences in the ideal, and you always, no matter where you are, no matter what your consciousness is, no matter what you believe, you're going to find that value of pi -
+
+[02:15:00] Art Bell:  
+No, it -
+
+[02:15:00] Stan Tenen:  
+In whatever number system you express it in.
 
 [02:15:01] Art Bell:  
-Absolutely makes sense. Wildcard line, you're on the air with Stan Tenen. Hi.
+No, it absolutely makes sense. Wildcard line, you're on the air with Stan Tenen. Hi.
 
 [02:15:06] Caller 2:  
 Hi. I wanted to ask a couple questions. One was when you were talking about the identification with God being overwhelming, and this is what Carl Jung said, that an unmediated realization of God could be overwhelming to people.
@@ -1295,13 +1325,22 @@ I've heard the title. I haven't seen it.
 Okay, he was using 22 space intervals and coming up with sentences such as "Yeshua is my name," "Yeshua is gift." And I don't have the book here, or I could give you some other ones. But he also used the 22 interval spacing to determine some of the prophetic things, such as Hitler, the Third Reich.
 
 [02:25:41] Art Bell:  
-Okay, that's Straussman's work you're talking about.
+Okay, that's Drosnin's work you're talking about.
 
-[02:25:43] Caller 3 (Janie):  
-Yeah. Well, I'm not sure. Yeah, the Third Reich was mentioned in there.
+[02:25:43] Stan Tenen:  
+Yeah. In fact -
+
+[02:25:44] Caller 3 (Janie):  
+Well, I'm not sure. Yeah, the Third Reich was mentioned in there.
 
 [02:25:46] Stan Tenen:  
-Yeah, that that's basically that's the part of this that is not valid. The codes that have been detected statistically are valid, but the interpretations about Hitler and Yeshua and Joe Camel and Buddha-all that's been done to-are not valid, and there are sound technical reasons why that's true.
+Yeah, that -
+
+[02:25:47] Caller 3 (Janie):  
+Yeah.
+
+[02:25:47] Stan Tenen:  
+That's basically - that's the part of this that is not valid. The codes that have been detected statistically are valid, but the interpretations about Hitler and Yeshua and Joe Camel and Buddha-all that's been done to-are not valid, and there are sound technical reasons why that's true.
 
 [02:26:16] Art Bell:  
 I understand. I asked this and didn't get back to it. If I were to have Mr. Drosnin on the program with you, and there would be an ensuing debate about his interpretation of the coding and yours, what form would that take?
@@ -1400,7 +1439,19 @@ Well, yes, actually, if these theories that we're working with check out, then o
 Right.
 
 [02:33:07] Stan Tenen:  
-And we've discovered that the meanings we found by this rational analytic process actually match up with the traditional letter name meanings for the letters. But that the benefit of our operational meanings is that you could actually add them together to figure out what the root word means. So that, for instance, the word that we translate now as Sabbath, which we know is in a colloquial sense means the seventh day of the week, the actual Hebrew letters say to sit within yourself, which implies meditation.
+And we've discovered that the meanings we found by this rational analytic process actually match up with the traditional letter name meanings for the letters. But that the benefit of our operational meanings is that you could actually add them together to figure out what the root word means. So that, for instance, the word that we translate now as Sabbath, which we know is in a colloquial sense means the seventh day of the week.
+
+[02:33:33] Caller 5 (Rebecca):  
+Right.
+
+[02:33:34] Stan Tenen:  
+The actual Hebrew letters say to sit within yourself.
+
+[02:33:37] Caller 5 (Rebecca):  
+Beautiful.
+
+[02:33:37] Stan Tenen:  
+Which implies meditation.
 
 [02:33:39] Caller 5 (Rebecca):  
 Oh, that's beautiful.

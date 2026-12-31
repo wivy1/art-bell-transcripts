@@ -317,7 +317,13 @@ Yes.
 Yes, you're on the air.
 
 [00:25:46] Caller 3 (Fran):  
-I'm sorry, I couldn't understand which line was on. I was listening to everyone else. Thank you for taking my call. My name is Fran. I'm in more or less the middle of Arizona, in the Verde Valley.
+I'm sorry, I couldn't understand which line was on. I was listening to everyone else.
+
+[00:25:50] Art Bell:  
+Okay, well-
+
+[00:25:50] Caller 3 (Fran):  
+Thank you for taking my call. My name is Fran. I'm in more or less the middle of Arizona, in the Verde Valley.
 
 [00:25:57] Art Bell:  
 Yes, ma'am.
@@ -785,10 +791,10 @@ All right. No, that's fine. No need to.
 And then the city in the government was given that money in turn, and then we were. They'd been working for some 15, 12. I guess maybe it was 12 years. Around 12 years to get this station off the ground. Nine months ago, they hired me to get it off the ground, and nobody thought it would work. And it, but we finally we did get this thing off the ground, and it became quite popular. In fact, it had from all you know, my estimations had at times actually outrated the local networks, even in prime time, because of the kind of programming we were putting on.
 
 [00:47:56] Art Bell:  
-All right, what exactly were you doing? You said you were going to sort of do a TV version of what I was doing here.
+All right, what exactly were you doing? You said you were going to sort of do a TV version of what I was doing here on the radio.
 
 [00:48:03] John McKinnon:  
-Oh, yes, I started out with an investigative report on this gentleman in the area. His name is Billy D. He's very well known in this area, who has claimed to have been abducted by a UFO. Now let me get let me preface this with I'm very conservative, I'm a lifelong Irish Catholic. I have never seen a UFO, and like your wife, I don't want to see a UFO either. I'm not interested in it, and I was very skeptical about Billy D. And the board of directors of this channel was very skeptical about having Billy D on this station.
+Well, I tr- yes, I started out with an investigative report on this gentleman in the area. His name is Billy D. He's very well known in this area, who has claimed to have been abducted by a UFO. Now let me get let me preface this with I'm very conservative, I'm a lifelong Irish Catholic. I have never seen a UFO, and like your wife, I don't want to see a UFO either. I'm not interested in it, and I was very skeptical about Billy D. And the board of directors of this channel was very skeptical about having Billy D on this station.
 
 [00:48:43] Art Bell:  
 They didn't much like you're doing that sort of thing.
@@ -1397,7 +1403,13 @@ All right. Well, so do you think you were panicking the people up there?
 Geez, I don't know if it was panic. I think that it made them feel very uncomfortable, and that's not really an excuse to deny somebody the First Amendment right to a public station. This was really a real adulteration of any kind of First Amendment rights. I wasn't taking any stance at all on these shows. I wasn't saying to people, "Go out and believe it." Oddly enough,
 
 [01:17:33] Art Bell:  
-Or even I believe, or anything else. You were just doing interviews, just the way I do. Just doing interviews.
+Or even I believe, or anything else.
+
+[01:17:36] John McKinnon:  
+No, I never said-
+
+[01:17:36] Art Bell:  
+You were just doing interviews, just the way I do. Just doing interviews.
 
 [01:17:38] John McKinnon:  
 Exactly what you did.

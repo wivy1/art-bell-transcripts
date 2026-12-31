@@ -145,8 +145,11 @@ Oh yes,
 [00:28:33] Caller 2:  
 And about the special, special the, especially the segment about the man who turned water into gasoline.
 
+[00:28:40] Art Bell:  
+Mm-hmm.
+
 [00:28:41] Caller 2:  
-Well, I understand that he lived into the 1970s, and actually it was something like acetylene that he was making. You know those toy cans that they used to have through.
+Well, I understand that he lived into the 1970s, and actually it was something like acetylene that he was making. You know those toy cans that they used to have to-
 
 [00:28:53] Art Bell:  
 Well, you know, I okay, you're going to have to pardon me, but I don't buy that one any more than I buy the other one. To be honest with you, a man who was able that's like the man who turned lead into gold, right? A man who would be able to turn water into gasoline would be put in the same crusher as the car she mentioned at the beginning of the call and turned into the same small postage stamp little guy. You know they just wouldn't put up with that. First-time caller line, you're on the air. Hello.
@@ -497,7 +500,16 @@ One billionth of a meter, and that basically means being able to pick up individ
 How would you possibly do that? I mean, something that you cannot even see. How do you see it, and then how do you manipulate it?
 
 [00:48:52] Douglas Mulhall:  
-Well, that's a very good question because a lot of people think that most of the ways in which you do it is, you know, to sort of physically pick something up and put it somewhere else, which is being done. There, for example, as early as the early 1980s, IBM succeeded to spell the words IBM in xenon atoms by simply taking physically taking a picking up these atoms and putting them in a row. And the way that it's done is with something called a, without getting too technical, a scanning tunneling microscope, and that basically has a little tip on it that allows you to-that is so small that you can pick up a single atom and push it around.
+Well, that's a very good question because a lot of people think that most of the ways in which you do it is, you know, to sort of physically pick something up and put it somewhere else, which is being done. There, for example, as early as the early 1980s, IBM succeeded to spell the words IBM in xenon atoms by simply taking physically taking a picking up these atoms and putting them in a row. And the way that it's done is with something called a, without getting too technical, a scanning tunneling microscope, and that basically has a little tip on it
+
+[00:49:29] Art Bell:  
+Uh-huh.
+
+[00:49:30] Douglas Mulhall:  
+that allows you to-that is so small that you can pick up a single atom and push it around.
+
+[00:49:36] Art Bell:  
+Huh.
 
 [00:49:36] Douglas Mulhall:  
 Now that was happening in two dimensions because you know they hadn't figured at that time how to actually pick these things up, and they still have trouble putting them on top of each other. But actually, today, most of the consumer technologies that are using nanotechnologies don't use physical technologies to manipulate atoms; they use chemistry.
@@ -553,8 +565,14 @@ And because the surface tension of the water just he just won't sink into it.
 [00:52:07] Art Bell:  
 Yeah, CNN did a big story on that recently.
 
-[00:52:09] Douglas Mulhall:  
-Think of the opposite, where the water is sitting on the bug, and that's basically what happens. Oh, you've got these thousands and thousands of legs standing up, and they're so packed together that the both the surface tension and the chemical makeup of the liquid doesn't get through to the material. Now that's a simple representation, obviously.
+[00:52:08] Douglas Mulhall:  
+Right. Think of the opposite, where the water is sitting on the bug, and that's basically what happens
+
+[00:52:15] Art Bell:  
+Oh.
+
+[00:52:15] Douglas Mulhall:  
+is you've got these thousands and thousands of legs standing up, and they're so packed together that the both the surface tension and the chemical makeup of the liquid doesn't get through to the material. Now that's a simple representation, obviously.
 
 [00:52:31] Art Bell:  
 How then does it otherwise change the a composition and make up and reaction of the material that, let's say, the couch is made out of? Otherwise, I mean, is there? Does it feel different when you sit on it? Does it react different?
@@ -983,7 +1001,13 @@ That have to worry about the next quarter.
 Yeah.
 
 [01:29:03] Art Bell:  
-You know exactly. Ordered to do what they.
+You know, so they're
+
+[01:29:03] Douglas Mulhall:  
+Exactly.
+
+[01:29:04] Art Bell:  
+ordered to do what they're-
 
 [01:29:05] Douglas Mulhall:  
 But you know, the interesting thing is, Art, about that, and it's really a sidetrack to nanotechnology. But it's a little bit like you have this ingrained idea that making these buildings stronger is going to cost a whole lot of extra money, and it's just not the case. And now, with these nanostructured materials, you're actually going to be able to do it very cheaply. And that is one of the early revolutions that nanostructured materials is going to bring. This stuff is cheap. It's cheap to manufacture, and that's the key thing. You're going to have cheap, super strong materials that allow us to do this. And really, it's just going to be a question of policy priority as to whether, for example, the Federal Emergency Management Agency (FEMA) and local municipalities across the country get up to speed in terms of enabling this and enacting zoning requirements that get these technologies into place, so that we don't have to put up with this nonsense. For example, of having to evacuate every time we have a hurricane, or watching our buildings fall down around us every time we have an earthquake. So, your question about how long is this going to take to be implemented? We can do it now with some of this stuff. There's no question about it, especially in the area of strong materials.
@@ -1706,7 +1730,10 @@ I think that the earlier signs of that we're already seeing, given that our life
 Uh huh. So the entire contents of a person's brain, prior to physical death, would simply be downloaded, where it would reside in some sort of newfangled storage device until an appropriate body can be found. Is that about right?
 
 [02:28:07] Douglas Mulhall:  
-But just add one thing to that, Art, and that comes back to the theme of the merger between man and machine.
+But just add one thing to that, Art, and that comes back to the theme of the merger between
+
+[02:28:12] Art Bell:  
+Man and machine.
 
 [02:28:13] Douglas Mulhall:  
 Man and machine. That you may already have a backup attached to your brain that actually takes over when your body dies, so that you can then switch over to another body that is cloned.
@@ -1958,7 +1985,13 @@ Far from speculative, the Foresight Institute, which is founded by Eric Drexler,
 Well, that makes me feel really good.
 
 [02:42:48] Art Bell:  
-The whole phrase "fail safe" doesn't do much for me, but that's me again, and I just worry that these failsafes, these things that cannot go wrong, I just read so many stories about things that seem to go wrong. When scientists say it can't happen, but well, you know, darn it, darn it, it happened. I mean, look at look at Three Mile Island. You know, we can't have a nuclear.
+The whole phrase "fail safe" doesn't do much for me, but that's me again, and I just worry that these failsafes, these things that cannot go wrong, I just read so many stories about things that seem to go wrong. When scientists say it can't happen, but
+
+[02:43:08] Douglas Mulhall:  
+Well, you know, Art-
+
+[02:43:08] Art Bell:  
+then, you know, darn it, darn it, it happened. I mean, look at look at Three Mile Island. You know, we can't have a nuclear accident.
 
 [02:43:13] Douglas Mulhall:  
 Yeah, I have to agree with you on that. I mean, I have to be clear that although I'm taking the role of the positive guy here, actually, what I'm saying is not that I believe these are all wonderful technologies and we're not going to have any trouble with them because we are going to have trouble with them, and an example of that, again, that I refer to in my upcoming book, is that when these guys were looking for these nanobacteria, you know where they found them? They found them in fetal bovine serum that is used, yeah, that is used to manufacture vaccines. And what they found was,

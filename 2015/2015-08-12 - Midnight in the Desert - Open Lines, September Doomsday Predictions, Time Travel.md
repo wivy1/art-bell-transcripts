@@ -2648,7 +2648,7 @@ Mm-hmm.
 Such a bad idea after all. What do you think?
 
 [02:01:24] Caller 22 (Nicholas):  
-Well, I was pro-euro when it came out. Now I think I was wrong. So you know, it's like the pound's a good thing. I mean, you've only got to see what happened in Ireland. They had their zombie hotels and stuff. You know, they ended up with I think 15% unemployment. Although it's improved, it's like they've you know made a good you know bed of it. But you know, I think in Greece it's just
+Well, I was pro-euro when it came out. Now I think I was wrong. So you know, it's like the pound's a good thing. I mean, you've only got to see what happened in Ireland. They had their zombie hotels and stuff. You know, they ended up with I think 15% unemployment. Although it's improved, it's like they've you know made a good you know bed of it. But you know, I think in Greece it's just getting-
 
 [02:01:45] Art Bell:  
 Yeah. I would love to get a call from Greece. I mean, have you been there? How bad is it really getting in Greece? Can you tell?

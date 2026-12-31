@@ -147,10 +147,22 @@ Huh. All right. Well, look, a wonderful report as always. Do you know anything a
 Yeah, there have been at least two, if not more, that have surfaced in this century. The most famous was, I think, it was taken from a dig in Guatemala.
 
 [00:13:30] Art Bell:  
-That's where yeah, that's where this one we're going to be talking about came from.
+That's where- Yeah, that's where this one we're-
+
+[00:13:32] Linda Moulton Howe:  
+Right.
+
+[00:13:32] Art Bell:  
+Going to be talking about came from.
 
 [00:13:33] Linda Moulton Howe:  
-And it is perfectly machined. I believe that one even has moving teeth in the skull. And the big question has been, could this be a modern 20th century creation to be planted to cause a big hoax? That was what some people argued. However, others who were associated with that dig and that find insist that where the skull was found was associated with artifacts and layers that simply defy the 20th century explanation. And then, if it is prior to the industrialized age, how could anyone in past centuries have taken one solid piece of quartz crystal and carved it with the fineness of this skull, which you probably have a photo of?
+And it is perfectly machined. I believe that one even has moving teeth in the skull.
+
+[00:13:41] Art Bell:  
+Hmm.
+
+[00:13:41] Linda Moulton Howe:  
+And the big question has been, could this be a modern 20th century creation to be planted to cause a big hoax? That was what some people argued. However, others who were associated with that dig and that find insist that where the skull was found was associated with artifacts and layers that simply defy the 20th century explanation. And then, if it is prior to the industrialized age, how could anyone in past centuries have taken one solid piece of quartz crystal and carved it with the fineness of this skull, which you probably have a photo of?
 
 [00:14:28] Art Bell:  
 I do.
@@ -448,10 +460,10 @@ The well, the question is that what scientific proof do you have on the power of
 Well, here's what I think. I go by all the letters that I get, and by the people what people tell me what goes on. I cannot prove that Max does what people say he does. I believe it, just like I cannot prove that I have a soul, but I believe it.
 
 [00:36:30] Art Bell:  
-Well, all right,
+Well, all right. I-
 
 [00:36:31] JoAnn Parks:  
-Max does exactly what people say he does.
+Believe that Max does exactly what people say he does.
 
 [00:36:34] Art Bell:  
 Okay, JoAnn, let's try from this point of view. You say there have been healings.
@@ -987,14 +999,14 @@ Oh, hello, Art.
 [00:58:10] Art Bell:  
 Hello. Where are you?
 
-[00:58:11] Caller 10 (Edward):  
-Yeah, I hear you fine.
+[00:58:12] Caller 10 (Edward):  
+Me, uh, pretty good here?
 
 [00:58:13] Art Bell:  
-Where are you?
+Yeah, I hear you fine. Where are you?
 
 [00:58:14] Caller 10 (Edward):  
-All good. I'm. This is Edward from LaSalle, Illinois.
+Oh, good. I'm- This is Edward from LaSalle, Illinois.
 
 [00:58:17] Art Bell:  
 All right.

@@ -20,7 +20,13 @@ Oh, a few days back.
 Few days ago, yeah. And so, of course, I had no idea that I would be running into. I usually try to stay pretty objective, Dale. I have been on a search, a lifelong search, and I think many of us have to try and figure out if there is some sort of conscious existence, you know, beyond death. And I've been at that for years and years and years, and I guess you have too, because it says here in personal goals that you, too, are really seeking to try and figure out if there is something that is beyond this life. How sure are you there is?
 
 [00:19:32] Dale Kaczmarek:  
-Well, I am very sure. It's I've been investigating sites and locations for 25, 30 years now. I have never actually seen one myself, but I believe through the evidence we've collected over the years, as far as our electronic equipment that we bring along to investigate sites, being in locations where I've have little brushes with the paranormal, including cold spots that I felt should not be there, strange odors and psychic smells, and many of the photographs that we have taken at unusual locations, or sometimes just pictures that people have sent me from around the world that show unusual forms, shapes, semi-transparent figures of people or animals, sometimes that were not there when these people took the photographs. So, right, it's not just a matter of whether I believe or disbelieve in the subject. I think it's just the preponderance of the evidence that I've gotten over the years that really has directed me to the path of trying to seek out what these things really are.
+Well, I am very sure. It's I've been investigating sites and locations for 25, 30 years now. I have never actually seen one myself, but I believe through the evidence we've collected over the years, as far as our electronic equipment that we bring along to investigate sites, being in locations where I've have little brushes with the paranormal, including cold spots that I felt should not be there, strange odors and psychic smells, and many of the photographs that we have taken at unusual locations, or sometimes just pictures that people have sent me from around the world that show unusual forms, shapes, semi-transparent figures of people or animals, sometimes that were not there when these people took the photographs. So-
+
+[00:20:22] Art Bell:  
+Right.
+
+[00:20:23] Dale Kaczmarek:  
+It's not just a matter of whether I believe or disbelieve in the subject. I think it's just the preponderance of the evidence that I've gotten over the years that really has directed me to the path of trying to seek out what these things really are.
 
 [00:20:35] Art Bell:  
 Okay, so then your approach to this has been evidentiary. In other words, you've tried to simply collect evidence on audio or video or photographs or going in with equipment to measure that kind of thing. You've been looking for direct and hard evidence.
@@ -65,7 +71,19 @@ I would be the one. Dale Kaczmarek is my guest from Chicago. He heads a society 
 Thank you.
 
 [00:25:11] Art Bell:  
-I am getting your last name correct, am I not? Kaczmarek. Kaczmarek. Kaczmarek. Okay. Thank you. You have taken. Let me get begin with my own scary, frightening experience here. You've looked at that photograph on the website. What do you think?
+I am getting your last name correct, am I not?
+
+[00:25:14] Dale Kaczmarek:  
+Kaczmarek.
+
+[00:25:15] Art Bell:  
+Kaczmarek.
+
+[00:25:16] Dale Kaczmarek:  
+Mm-hmm.
+
+[00:25:17] Art Bell:  
+Kaczmarek. Okay. Thank you. You have taken. Let me get begin with my own scary, frightening experience here. You've looked at that photograph on the website. What do you think?
 
 [00:25:37] Dale Kaczmarek:  
 Well, at first glance, and I've actually had a chance to get a copy off there and print it out on my color printer here.
@@ -302,7 +320,7 @@ And my amygdala's automatically clicked forward into my frontal lobes, and I ins
 Okay.
 
 [00:45:55] Neil Slade:  
-Okay. Your frontal lobes try, they're always on to a certain extent, okay. And one of the things your frontal lobes do is they try to make sense of perplexing information. They try to solve problems. And what you were dealing with that night was a mental threat, okay, which originates in your reptile brain. And this, and on that evening, it was thoughts and fears of Satanism, and all the questions that this woman Harlot was very a disturbing topic to you. Now, in the same way that an old lady can lift a car off a person in an inhuman burst of strength in an emergency, we've all heard these stories.
+Okay. Your frontal lobes try, they're always on to a certain extent, okay. And one of the things your frontal lobes do is they try to make sense of perplexing information. They try to solve problems. And what you were dealing with that night was a mental threat, okay, which originates in your reptile brain. And this, and on that evening, it was thoughts and fears of Satanism, and all the questions that this woman Harlot- It was very a disturbing topic to you. Now, in the same way that an old lady can lift a car off a person in an inhuman burst of strength in an emergency, we've all heard these stories.
 
 [00:46:46] Art Bell:  
 Sure.
@@ -452,7 +470,13 @@ That's correct.
 So technically, one could imagine constructing a device that if you could cause a manifestation within it, and turn on a strong electromagnetic field. If you're crazy enough to try this, you might actually, if the movement is electromagnetic, you might somehow manage to trap an entity. What do you think?
 
 [01:06:21] Dale Kaczmarek:  
-Well, if that was to be done, it probably would have to be a concentric circle. In other words, totally not just. It'd have to be three-dimensional. In other words, the ghost would not be able to escape by going up, by going down. Right. It'd have to be totally encompass this ghost or this being.
+Well, if that was to be done, it probably would have to be a concentric circle. In other words, totally not just. It'd have to be three-dimensional. In other words, the ghost would not be able to escape by going up, by going down.
+
+[01:06:34] Art Bell:  
+Right.
+
+[01:06:35] Dale Kaczmarek:  
+It'd have to be totally encompass this ghost or this being.
 
 [01:06:39] Art Bell:  
 We could do that. I mean, I know enough about electronics to know that you could create a field, a very strong 360-degree magnetic field, and that's what we're talking about here. And that you could activate it at the flip of a switch. Now, I don't know if it would be a good idea to try it. I'm just saying that technically, it seems to me that if the mode of travel or manifestation is electromagnetic, that you might trap it in that manner. Would you do that kind of an experiment, or would you say that doesn't sound like such a good idea?
@@ -524,7 +548,13 @@ Poltergeist activity is much more associated with a rapid deterioration and an a
 All right. Well, it seems like in all the years that I've done interviews about ghosts, when people are killed and die suddenly, murdered, hit by a car when they weren't expecting it, suicides, that sort of thing, that seems to bring some sort of action too, or the greater likelihood of something lingering on Earth. Now, it seems to me, I don't know, I don't, you know, something, Dale. I don't know if there's a heaven and a hell. I rather imagine there is, but I can't think of anything that would be more hellish than to die and to remain here, seeing things progress and move on, and seeing the people you know and the places you're familiar with, and not being able to interact with them at all. That would be pretty hellish, wouldn't it?
 
 [01:12:37] Dale Kaczmarek:  
-Oh yes, and that's you know sometimes the ghost that is involved with this scenario doesn't know how to get to the other side to cross over, or sometimes they will themselves back simply because they don't want to leave. They want to stick around and they want to, you know, be helpful, be a part of the family, even though they really can't. And it's very saddening because they see their friends grow old and they die, and people. It's like you said, a very hellish situation, and that's why I believe that places that are haunted, the spirits that are in these homes, businesses, restaurants, bowling alleys, whatever, are making the noise, are making the attempts to attract attention to the fact that they are there. That they are there. They need some sort of help. They're sort of reaching out the best way they can by scaring the people half to death. Sometimes to bring somebody in, to finally show them the way out. I've noticed that very often in investigating homes where I can talk to people on the phone, you can hear things crashing in the background. You can hear the woman hysterics saying, "Get over here! Get over! Something's going."
+Oh yes, and that's you know sometimes the ghost that is involved with this scenario doesn't know how to get to the other side to cross over, or sometimes they will themselves back simply because they don't want to leave. They want to stick around and they want to, you know, be helpful, be a part of the family, even though they really can't. And it's very saddening because they see their friends grow old and they die, and people. It's like you said, a very hellish situation, and that's why I believe that places that are haunted, the spirits that are in these homes, businesses, restaurants, bowling alleys, whatever, are making the noise, are making the attempts to attract attention to the fact that they are there.
+
+[01:13:26] Art Bell:  
+That they are there.
+
+[01:13:28] Dale Kaczmarek:  
+They need some sort of help. They're sort of reaching out the best way they can by scaring the people half to death. Sometimes to bring somebody in, to finally show them the way out. I've noticed that very often in investigating homes where I can talk to people on the phone, you can hear things crashing in the background. You can hear the woman in hysterics saying, "Get over here! Get over! Something's going."
 
 [01:13:50] Art Bell:  
 Yep.
@@ -584,7 +614,7 @@ Yes, it is.
 We are going to get the lines open here shortly, and I'm going to allow people to ask you questions. What would you say? I get you. You investigate this kind of thing. What for you was the scariest moment you've had?
 
 [01:18:16] Dale Kaczmarek:  
-Oh, first of all, I should probably say I don't get scared too often. But I will say one that still to this day at least means kind of tingling. I was doing an investigation in a cemetery called Southwest in Southwest City, Missouri, called Evergreen Cemetery. There were reports of a strange, semi-transparent figure of a woman that would be seen there almost nightly.
+Oh, first of all, I should probably say I don't get scared too often. But I will say one that still to this day leaves me kind of tingling. I was doing an investigation in a cemetery called Southwest in Southwest City, Missouri, called Evergreen Cemetery. There were reports of a strange, semi-transparent figure of a woman that would be seen there almost nightly.
 
 [01:18:37] Art Bell:  
 Yeah.

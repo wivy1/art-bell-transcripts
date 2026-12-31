@@ -453,10 +453,10 @@ Yep.
 Do you know what I've got in my hand? I've got an ad for the CIA. It appeared in a newspaper, and it's designed to appeal to students to join the CIA. It says, "Central Intelligence Agency." It's a real newspaper story. It says, "Student Program, Summer 1999." Listen to me closely. "College sophomores and juniors are invited to apply. CIA Student Programs for Summer 1999. Programs are designed to give promising undergraduate and graduate students the opportunity to gain practical work experience to complement their academic studies while earning competitive income. Students will participate in meaningful work assignments commensurate with their academic training. Housing assistance is provided. Other work programs for students are also available. Desired majors: electrical engineering, computer engineering, computer science, mathematics, economics, physics, remote sensing, languages, international studies, logistics, supply," and it goes on and on and on. I've got the whole ad. "Must be U.S. citizen. Minimum GPA of at least 2.75 required," blah, blah. And then you can fill out the form and it is a real CIA ad. Now, Richard, remote sensing?
 
 [00:30:01] Richard C. Hoagland:  
-Okay. Now, in truth, for all the skeptics who are screaming into the radio at the moment, remote sensing is a technical term applying to sensors in spacecraft above the Earth.
+Okay. Now, in truth, for all the skeptics who are screaming into the radio at the moment, remote sensing is a technical term applying to sensors in spacecraft above the Earth. You know, spy satellites.
 
 [00:30:12] Art Bell:  
-You know, it's also the term that was applied to-
+It's also the term that was applied to-
 
 [00:30:15] Richard C. Hoagland:  
 Exactly, it could be a double entendre.
@@ -1455,7 +1455,7 @@ All right, from New York City, Richard. New York City, Richard's Manhattan, Rich
 Nope.
 
 [01:19:25] Art Bell:  
-No.
+No, huh?
 
 [01:19:25] Richard C. Hoagland:  
 I love the higher desert.

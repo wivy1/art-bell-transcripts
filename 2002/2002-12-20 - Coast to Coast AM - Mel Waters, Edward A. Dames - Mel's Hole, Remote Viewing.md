@@ -176,13 +176,13 @@ Like ice, like ice, but not cold.
 Right. I mean, it wasn't cold, and so was what was going on here. So we you know we lowered it. We put it in the bucket. Well, I told you that it caught fire, and the eventually one of these Basque fellows took the bucket of ice set in the back of his pickup truck, drove off, and took it home and stuck it inside of his wood stove.
 
 [00:06:58] Art Bell:  
-Had the ice been put out?
+Had the ice been put out? That's a weird thing to say.
 
 [00:07:02] Mel Waters:  
-No, no, no. It was just kind of no.
+No, no, no. It was just kind of, you know.
 
 [00:07:04] Art Bell:  
-Well, I mean, he had it in his vehicle. Was it?
+No, well, I mean, he had it in his vehicle. Was it?
 
 [00:07:06] Mel Waters:  
 He just had it in the back of his pickup truck.

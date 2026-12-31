@@ -290,11 +290,23 @@ They were interesting creatures. I am also not convinced, but I have yet to.
 [00:29:51] Zecharia Sitchin:  
 I would like to be convinced, but I'm yet to be convinced.
 
-[00:29:56] Art Bell:  
-There is more and more and more of this kind of thing, coming to us, are we being conditioned for what is to come?
+[00:29:55] Art Bell:  
+Mm-hmm. There is more and more and more of this kind of thing, coming to us. Are we bei-
+
+[00:30:02] Zecharia Sitchin:  
+Yes.
+
+[00:30:02] Art Bell:  
+Are we being conditioned for what is to come?
 
 [00:30:07] Zecharia Sitchin:  
-Well, what I believe is that somebody is scouting us, and this happened the first time that they came here. First, they sent their scouts or their robots. By the way, these are robots. These are not, you know the biological. These are androids. Let's call them. Okay, so what would happen when the Anunnaki themselves come back? That that was your question.
+Well, what I believe is that somebody is scouting us, and this happened the first time that they came here. First, they sent their scouts or their robots. By the way, these are robots. These are not, you know, the-
+
+[00:30:26] Art Bell:  
+Biological.
+
+[00:30:26] Zecharia Sitchin:  
+And these are androids, let's call them. Okay, so what would happen when the Anunnaki themselves come back? That that was your question.
 
 [00:30:37] Art Bell:  
 Yes, sir.
@@ -323,7 +335,13 @@ Of tribe against tribe, etc. So the evil is obvious. But the other thing, which 
 So I think that these are two things that we really ought to focus on and try to change the course of mankind before the day, which the Bible called the Day of the Lord, or the second coming of the Kingdom of Heaven to Earth. Before that really takes place, we ought to change our ways.
 
 [00:34:24] Art Bell:  
-All right, Dr. Sitchin, I want to ask you this: In an old movie called The High and Mighty, in the old days when that airplane is going across the Pacific, there came a point around mid-Pacific where they only had enough fuel to go forward to wherever they were going. They could not go back. A little red light would come on in the cockpit and say, "Point of no return."
+All right, Dr. Sitchin.
+
+[00:34:24] Zecharia Sitchin:  
+If possible.
+
+[00:34:25] Art Bell:  
+I want to ask you this: In an old movie called The High and Mighty, in the old days when that airplane is going across the Pacific, there came a point around mid-Pacific where they only had enough fuel to go forward to wherever they were going. They could not go back. A little red light would come on in the cockpit and say, "Point of no return."
 
 [00:34:43] Zecharia Sitchin:  
 That's correct.
@@ -379,7 +397,13 @@ All right, and I will also give the number so people can pre-register. It's 1-80
 And we'll deal with the issue of time.
 
 [00:38:13] Art Bell:  
-The issue of time, Dr. Sitchin. It has been a great honor to have you on the program, and I look forward to your coming back.
+The issue of time, Dr. Sitchin. It has been a great honor to have you on the program, and I-
+
+[00:38:18] Zecharia Sitchin:  
+Thank you, Art.
+
+[00:38:19] Art Bell:  
+I look forward to your coming back.
 
 [00:38:21] Zecharia Sitchin:  
 Thank you very much.

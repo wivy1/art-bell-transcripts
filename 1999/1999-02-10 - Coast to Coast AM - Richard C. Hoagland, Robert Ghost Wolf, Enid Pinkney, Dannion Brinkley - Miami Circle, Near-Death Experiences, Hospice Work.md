@@ -1420,7 +1420,7 @@ Yep.
 And I believe that what is a direct result of our efforts is the fact that they are now going live on March the 2nd with Fox, and they're going to open tombs, things that have been sealed for 4,000 years, and to open up these tombs and to open up chambers that heretofore no one's ever even described. Most of them said it didn't exist because the ability to be opened and the openness that's been discovered because of the work we've done. I mean, you talk to the people and you narrate.
 
 [01:41:38] Art Bell:  
-What are these chambers? What are they?
+What are these chambers? What are they going to-
 
 [01:41:41] Dannion Brinkley:  
 They have a new. They're going to open a chamber. They're going to open up the door that the remember the German with the robot who went into the air shaft and they found the door, and they're going to open this up. They're going to, they're opening up to let people look and see more stuff than ever, and I think it was because of the great debate that we had last year that you were the moderator on, and people respect your opinions and what you see because you're very, very open-minded. But you know, you're very good at looking at those situations, and I think that this great debate that's going to be in Egypt on March the 8th. I mean, I know I'm going to be there because it'll decide and help put input into what all these issues are. See, Art, I believe just like this place in Miami, these sites and what Robert said, there are these mystical sites. They didn't, they weren't just chosen because they were at the mouth of a river.

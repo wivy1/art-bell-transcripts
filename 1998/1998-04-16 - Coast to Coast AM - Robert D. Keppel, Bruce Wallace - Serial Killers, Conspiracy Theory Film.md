@@ -419,10 +419,7 @@ No, no.
 I just wanted to give you an example.
 
 [00:23:02] Art Bell:  
-No.
-
-[00:23:03] Art Bell:  
-Okay, let's give me an example by saying, a colonel.
+No. Okay, let's- give me an example by saying, a colonel.
 
 [00:23:10] Bruce Wallace:  
 Well-
@@ -632,7 +629,13 @@ And you're suggesting that drugs are coming in on regular basis to U.S. Air Forc
 Attention for the Marine Corps, because they're the finest. Nobody will look at them, especially the ordinary units, as opposed to the special forces units.
 
 [00:35:48] Art Bell:  
-If all you were saying, was true, then your life for doing what you're doing right now wouldn't be worth two cents. Well. Because it's an ongoing thing. I mean, fine. You can talk about something that happened a long time ago, and one can imagine being public would make you safe. But if what you're really saying on national radio right now is true, your life wouldn't be worth a plug nickel.
+If all you were saying, was true, then your life for doing what you're doing right now wouldn't be worth two cents.
+
+[00:35:57] Bruce Wallace:  
+Well.
+
+[00:35:58] Art Bell:  
+Because it's an ongoing thing. I mean, fine. You can talk about something that happened a long time ago, and one can imagine being public would make you safe. But if what you're really saying on national radio right now is true, your life wouldn't be worth a plug nickel.
 
 [00:36:11] Bruce Wallace:  
 Well, ask. Okay, I'll change the names, but ask CID agent Mike Wilson, who was my next door neighbor up until just recently. I called up Special Agent. Let's change the name to Heath from the NCIS. Right down the road from here, called up Master Sergeant. Let's call him Pena from the Marines CID.
@@ -674,10 +677,22 @@ Yeah.
 And the CIA was in that meeting, and that's my whole. I mean, I can name the names. I'll give you the.
 
 [00:38:00] Art Bell:  
-I know you. You name names. So you send me the names. I'll do the checking, and I'll have you back on. All right? Okay. Can we?
+I know you- you name names.
 
-[00:38:08] Bruce Wallace:  
-Can I offer my book?
+[00:38:02] Bruce Wallace:  
+I'll give you those names.
+
+[00:38:02] Art Bell:  
+So you send me the names. I'll do the checking.
+
+[00:38:04] Bruce Wallace:  
+And you do the checking.
+
+[00:38:05] Art Bell:  
+And I'll have you back on. All right?
+
+[00:38:07] Bruce Wallace:  
+Okay. Can we- can I offer my book?
 
 [00:38:09] Art Bell:  
 Well, next time around, after I've checked, we'll have you back on soon if what you say is accurate, we'll be right back. You are on the air.
@@ -767,7 +782,7 @@ Yeah, and well, the other thing was that I mean there were three separate countr
 Good Lord.
 
 [00:41:54] Caller 1:  
-Picked up at late hour guard shifts, and then distributed to the of the country.
+Picked up at late hour guard shifts, and then distributed to the rest of the country.
 
 [00:42:01] Art Bell:  
 Well, all right. Let me hit you, no pun intended, with the same question that a lot of people hit this guy with. Even if you choose to believe his story, if they wanted they in quotes wanted him dead or wanted you dead, after 25 years, you wouldn't be on the phone with me.

@@ -33,7 +33,7 @@ Can you explain to our listeners what those projects are?
 Project Moon Dust is the Air Force's overall field exploitation program for the recovery of failed, lost, or abandoned spacecraft.
 
 [00:06:52] Clifford Stone (recording):  
-Is the Air Force's actual attempt to go out and recover the space debris.
+Operation Blue Fly is the Air Force's actual attempt to go out and recover this type of debris.
 
 [00:07:01] Linda Moulton Howe (recording):  
 So what you're saying, it could be satellites from, let's say, the Soviet Union that came down, or there was actually a category of unknown objects?
@@ -177,10 +177,16 @@ They gave the description of the torso as being slender, and also the head being
 Anything about eyes?
 
 [00:15:04] Clifford Stone (recording):  
-The eyes were. I can't remember what they. In the documentation, we're referring to them as being like a pear shape. I got that wrong. A tear shape, with the larger portion pointing inward toward the nose. Huge black eyes.
+The eyes were. I can't remember what they. In the documentation, we're referring to them as being like a pear shape. I got that wrong. A tear shape, with the larger portion pointing inward toward the nose.
 
-[00:15:28] Linda Moulton Howe (recording):  
-And any indication of size?
+[00:15:26] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:15:27] Clifford Stone (recording):  
+Huge black eyes.
+
+[00:15:29] Linda Moulton Howe (recording):  
+Mm-hmm. And any indication of size?
 
 [00:15:33] Clifford Stone (recording):  
 Between 3.5 to 4 feet tall.
@@ -934,7 +940,7 @@ Well, it could be. You know, as I said before, if my hypothesis is correct, they
 [01:28:38] Art Bell:  
 Marc, I live in a little town called Pahrump, Nevada, which is about 65 miles west of Las Vegas, and just a hop, skip, and a mountain from the infamous Area 51. And I can tell you, a lot of things are seen in the valley where I live, and I mean a lot of things from there on up north. And the attitude of the people where I live is, we see them, we don't talk about them.
 
-Well, I saw one. I saw a large, triangular, silent craft that passed over me at about 150 feet. It was very low, Marc, and very silent, going too slow for normal aerodynamic flight, and utterly silent. I could hear crickets at a quarter mile, and I couldn't hear this thing. This occurred several months ago, and I've seen other things in that valley, but that was the most. And I've seen here some photos of a craft, and I'm curious about shapes since my side.
+Well, I saw one. I saw a large, triangular, silent craft that passed over me at about 150 feet. It was very low, Marc, and very silent, going too slow for normal aerodynamic flight, and utterly silent. I could hear crickets at a quarter mile, and I couldn't hear this thing. This occurred several months ago, and I've seen other things in that valley, but that was the most significant. And I see in here you are showing us photos of a craft, and I'm curious about shapes since my sighting.
 
 [01:29:42] Marc Davenport:  
 Well, I've photos of crafts of all different shapes. Generally, the shape has something to do with the sphere, either completely spherical or a disc disc shape, or something, you know, variation of oval or a toroid or something like that. I think the reason that is because that's efficient shape to use with a field because fields are usually that shape.
@@ -1093,10 +1099,7 @@ Yeah, I'm calling from Idaho.
 Okay.
 
 [01:40:00] Caller 4:  
-I wanted to ask Marc what he felt about some of the stuff that I've been hearing.
-
-[01:40:04] Caller 4:  
-I listened to, when I was in Salt Lake City, K-Talk Radio, and they had this woman out of New Mexico who's publishing these journals called the Phoenix Journals. And I wonder what you felt about those and the validity of some of the stuff that's coming out through those journals. Are you familiar with them?
+I wanted to ask Marc what he felt about some of the stuff that I've been hearing. I listened to, when I was in Salt Lake City, K-Talk Radio, and they had this woman out of New Mexico who's publishing these journals called the Phoenix Journals. And I wonder what you felt about those and the validity of some of the stuff that's coming out through those journals. Are you familiar with them?
 
 [01:40:22] Marc Davenport:  
 Yeah, I am.

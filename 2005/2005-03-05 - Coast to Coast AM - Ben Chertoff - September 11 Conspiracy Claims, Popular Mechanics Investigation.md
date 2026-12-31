@@ -288,13 +288,19 @@ And it's a real science. So you know, he if anyone was qualified to do it, he wa
 Oh, I know.
 
 [01:01:32] Ben Chertoff:  
-Pixels will spill into the other side. I mean, it's a very inexact science to try to analyze something from a video.
+Pixels will spill into the other side. I mean, it's a very inexact science to try to analyze something from a video. So -
 
 [01:01:40] Art Bell:  
-I was like trying to find stuff on Mars.
+I know. It's like trying to find stuff on Mars.
 
 [01:01:42] Ben Chertoff:  
-Exactly, exactly. Which is why we tried to focus on the photograph itself. And when you when he looked at the photograph and very quickly figured out that to a certain extent there's sun glint and also the plane is banked to the left. The engine is to the right of where this pod is supposed to be. And if you actually watch the footage in full motion, you can see most of it is just the shadow from the engine as it's flying into the building. But when you see it on the video, there's this enlargement effect that happens from the video and that has turned into this pod.
+Exactly.
+
+[01:01:42] Art Bell:  
+Same problem.
+
+[01:01:42] Ben Chertoff:  
+Exactly. Which is why we tried to focus on the photograph itself. And when you when he looked at the photograph and very quickly figured out that to a certain extent there's sun glint and also the plane is banked to the left. The engine is to the right of where this pod is supposed to be. And if you actually watch the footage in full motion, you can see most of it is just the shadow from the engine as it's flying into the building. But when you see it on the video, there's this enlargement effect that happens from the video and that has turned into this pod.
 
 [01:02:17] Art Bell:  
 So then, in every way, a standard 767.
@@ -402,7 +408,7 @@ I mean, there's what they would do is oftentimes during the Cold War intercept S
 All right. So who was actually scrambled? Who got where?
 
 [01:14:20] Ben Chertoff:  
-Well, what they did was Northam. I'm sorry. Northeast Air Defense Sector NORAD is divided into smaller segments, but Northeast Air Defense Sector, which is up in, I believe it's up in New York, upstate New York. New York. I'm sorry. Boston Air Traffic Control, Boston Center, called NEADS and said, "We've got a problem. You guys should scramble flights." So they scrambled. But the problem is standard operating procedure for NORAD, and this is still the case today. When you scramble a jet, the pilots are told to take off, and they're not given a location. They're told to get to the air, vector it out to a holding pattern, usually offshore, to keep them outside of the domestic traffic patterns because you remember that civilian airspace is extremely crowded, and of course, air traffic control has sovereignty over. I mean, civilian air traffic control has sovereignty over all of the civilian airspace, so they would be vectored usually offshore to kind of hang there and then told where to go. Now, at that point, they had had advance warning on one plane, and that was the plane that I believe it was the plane that hit the North Tower. They New York Air Traffic Control finally spotted United Airlines Flight 175, which is the plane that hit the South Tower. By this point, no, I'm sorry, I mixed that up slightly. No, they were informed that Flight 11 was hijacked, and then there was. I mean, you have to understand that as a civilian air traffic controller, having never had a situation like this before, it was very confusing, and there was.
+Well, what they did was North Am- I'm sorry. Northeast Air Defense Sector NORAD is divided into smaller segments, but Northeast Air Defense Sector, which is up in, I believe it's up in New York, upstate New York. New York. I'm sorry. Boston Air Traffic Control, Boston Center, called NEADS and said, "We've got a problem. You guys should scramble flights." So they scrambled. But the problem is standard operating procedure for NORAD, and this is still the case today. When you scramble a jet, the pilots are told to take off, and they're not given a location. They're told to get to the air, vector it out to a holding pattern, usually offshore, to keep them outside of the domestic traffic patterns because you remember that civilian airspace is extremely crowded, and of course, air traffic control has sovereignty over. I mean, civilian air traffic control has sovereignty over all of the civilian airspace, so they would be vectored usually offshore to kind of hang there and then told where to go. Now, at that point, they had had advance warning on one plane, and that was the plane that I believe it was the plane that hit the North Tower. They New York Air Traffic Control finally spotted United Airlines Flight 175, which is the plane that hit the South Tower. By this point, no, I'm sorry, I mixed that up slightly. No, they were informed that Flight 11 was hijacked, and then there was. I mean, you have to understand that as a civilian air traffic controller, having never had a situation like this before, it was very confusing, and there was.
 
 [01:16:05] Art Bell:  
 Sure was. I heard there was a great deal of confusion.
@@ -426,12 +432,18 @@ Yeah, the way air traffic control radar works, and this is something that's alwa
 Because they're actively transmitting.
 
 [01:16:43] Ben Chertoff:  
-That's how transponders work exactly, and it'll tell you the altitude because remember you're looking on a two-dimensional screen, so you'll see the altitude, you'll see where the flight's coming from, where it's going to, what flight number it is, what the airline is, and some other information. When you turn off the transponder, you have to rely on primary radar, and the way radar systems work that day at most of the air traffic control systems is that you couldn't see primary radar returns, which is actually radar from bouncing out the plane and coming back.
+That's how transponders work exactly, and it'll tell you the altitude because remember you're looking on a two-dimensional screen, so you'll see the altitude, you'll see where the flight's coming from, where it's going to, what flight number it is, what the airline is, and some other information. When you turn off the transponder, you have to rely on primary radar, and the way radar systems work that day at most of the air traffic control systems is that you couldn't see primary radar returns, which is actually radar from a -
 
-[01:17:13] Art Bell:  
-Yeah.
+[01:17:11] Art Bell:  
+Bouncing off it.
 
-[01:17:13] Ben Chertoff:  
+[01:17:11] Ben Chertoff:  
+Bouncing out the plane and coming back.
+
+[01:17:14] Art Bell:  
+Yep.
+
+[01:17:14] Ben Chertoff:  
 Paint. You couldn't see that on the same screen that you could see the transponders.
 
 [01:17:18] Art Bell:  
@@ -762,7 +774,13 @@ Right, and that seems to be the one that at the end they'll say, "Well, okay, fi
 And?
 
 [01:43:00] Ben Chertoff:  
-Well, it turns out that the damage to the building facade, and they were able to piece this together from the evidence that they that was collected from Ground Zero. Of course, that is indeed another conspiracy in itself that all the steel was shipped overseas immediately afterwards. I mean, of course, most of the steel was. I mean, you had two buildings' worth of steel, but a lot of it was collected as evidence. I mean, small pieces of it. You don't need all the steel to make your to do your investigation. What happened was with World Trade Center Seven when the North Tower collapsed, an enormous amount of debris fell on the building itself and actually scooped out upwards of 25% of the south facade. And of course, there no, I'm sorry.
+Well, it turns out that the damage to the building facade, and they were able to piece this together from the evidence that they that was collected from Ground Zero. Of course, that is indeed another conspiracy in itself that all the steel was shipped overseas immediately afterwards. I mean, of course, most of the steel was. I mean, you had two buildings' worth of steel, but a lot of it was collected as evidence. I mean, small pieces of it. You don't need all the steel to make your to do your investigation. What happened was with World Trade Center Seven when the North Tower collapsed, an enormous amount of debris fell on the building itself and actually scooped out upwards of 25% of the south facade.
+
+[01:43:43] Art Bell:  
+My God.
+
+[01:43:43] Ben Chertoff:  
+And of course, there are no - I'm sorry?
 
 [01:43:44] Art Bell:  
 I just said my God. That's already documented visually at this point.
@@ -1125,7 +1143,13 @@ You would think, and that's you know as journalists, you know it's kind of our j
 That's why I asked you about how long this is going to go on. I think forever. Frank in Tampa says, "What liars you both are! Shame on you! As you're both agents for the murders, agents for the murders, he calls us. You have lost your credibility, Art, and your guest doesn't have any. Liars. That's just what you are. Liars, liars, liars, liars, liars, liars." Nine times he says liars, and that's the message. These minds, if you wish to call them that, are not going to change.
 
 [02:17:30] Ben Chertoff:  
-It's amazing the liar argument. I mean, are they calling everyone we spoke to liars? I guess we couldn't find one person who gave any of these theories any thought whatsoever. I mean, it's just categorically the opposite. I mean, are they all liars?
+It's amazing the liar argument. I mean, are they calling everyone we spoke to liars?
+
+[02:17:36] Art Bell:  
+I guess.
+
+[02:17:36] Ben Chertoff:  
+We couldn't find one person who gave any of these theories any thought whatsoever. I mean, it's just categorically the opposite. I mean, are they all liars?
 
 [02:17:46] Art Bell:  
 First-time caller line. You're on the air with Ben Chertoff. Hello.
@@ -1170,16 +1194,22 @@ Wildcard line, you're on the air with Ben Chertoff. Hi.
 Yes. Hi.
 
 [02:21:38] Art Bell:  
-Oh, you're going to have to yell at us, son.
+Oh, you don't- you're going to have to yell at us, hon.
 
 [02:21:40] Caller 5:  
 Oh, I'm sorry. My son was at the military base here in Florida, when they got a call from the press, or actually from the White House, that plane in Pennsylvania, they had an order to shoot it down. But I think it went down before they could do this, because he was right on the phone with me, and I immediately called Fox News.
 
 [02:22:01] Art Bell:  
-Well, I sure wouldn't doubt that, ma'am.
+Well, I sure wouldn't doubt that, ma'am. I -
 
 [02:22:03] Ben Chertoff:  
-That actually-that is the truth. There was an order out there, and they were setting up a combat radio.
+That actually-that is the truth. There was an order out there, and they were
+
+[02:22:07] Caller 5:  
+Yeah.
+
+[02:22:07] Ben Chertoff:  
+Setting up a combat radius.
 
 [02:22:09] Caller 5:  
 And there's something here too about you. You were talking about your connection with Michael Chertoff.
@@ -1293,10 +1323,10 @@ That the well, first of all, the 16-foot hole that's quoted all over, and it was
 Yeah, before the roof collapsed.
 
 [02:28:24] Ben Chertoff:  
-Right. Well, the only 16-foot hole was on Ring C, and that was an exit hole from the landing gear, according to Mete Sozen, who had studied this with ASCE, who did the building performance report. And there was the problem, and I think the reason why there why the speculation was kind of able to run out of control like it has is because there aren't that many pictures available
+Right. Well, the only 16-foot hole was on Ring C, and that was an exit hole from the landing gear, according to Mete Sozen, who had studied this with ASCE, who did the building performance report. And there was the problem, and I think the reason why there why the speculation was kind of able to run out of control like it has is because there aren't that many pictures available before -
 
-[02:28:51] Caller 7:  
-Before. How do you get level wings that level, that close to the ground, without dragging a cowling or an engine or a portion of that aircraft right through that whole lawn section?
+[02:28:52] Caller 7:  
+How do you get level wings that level, that close to the ground, without dragging a cowling or an engine or a portion of that aircraft right through that whole lawn section?
 
 [02:29:02] Ben Chertoff:  
 Well, there were, and they

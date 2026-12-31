@@ -1067,7 +1067,7 @@ So this is a ghost. This is a scary story in a crowd. Okay. So we're all sitting
 On his chest.
 
 [01:25:20] Caller 3:  
-It just seemed to come out where his heart was. His hands were on the wheel. Like I said, we're all lucid except for Peggy in the front. So, the thing just rapidly spread. I mean, it just got bigger and bigger, and it obliterated him, and it scared everybody. Of course, Peggy hopped in the car and didn't even so much as put a fingernail out the window, and everybody was saying, "What was that?" You know. And then they thought, "Well, oh, it's an arc. It's an arc." You know, they thought it was a flashbulb. But the point was, it couldn't have been a flashbulb. And we don't know what it was. Never knew. I've mentioned it to a few people. Never could explain it. The only discrepancy here was I saw it as orange, and my best friend sitting next to me saw it as white. And I couldn't tell you. The guy just had a blank look, looked at us. Why we all looked at him, I don't know. He wouldn't have interested us. He was just kind of a older guy. So I don't know. What do you make of that?
+It just seemed to come out where his heart was. His hands were on the wheel. Like I said, we're all lucid except for Peggy in the front. So, the thing just rapidly spread. I mean, it just got bigger and bigger, and it obliterated him, and it scared everybody. Of course, Peggy hopped in the car and didn't even so much as put a fingernail out the window, and everybody was saying, "What was that?" You know. And then they thought, "Well, oh, it's a narc. It's a narc." You know, they thought it was a flashbulb. But the point was, it couldn't have been a flashbulb. And we don't know what it was. Never knew. I've mentioned it to a few people. Never could explain it. The only discrepancy here was I saw it as orange, and my best friend sitting next to me saw it as white. And I couldn't tell you. The guy just had a blank look, looked at us. Why we all looked at him, I don't know. He wouldn't have interested us. He was just kind of a older guy. So I don't know. What do you make of that?
 
 [01:26:13] Brad Steiger:  
 Well, that's the spirit mimics I was talking about.
@@ -1406,10 +1406,22 @@ From one figure that I heard several years ago, it's estimated that there have b
 Right.
 
 [01:41:38] Caller 6:  
-But if you have an accident with someone, and you get out and you talk and you exchange and you have an interchange with them with some emotional context, then that person is differentiated from the other the mass of people. Okay. It is not therefore necessary that although we count 6 billion people on the face of the earth today, it is not really necessary that all 6 billion of those people be actually soul beings such as you and I. Let's say that if you and I are having an exchange, let's say you came to my house and we sat down over drinks and we discussed something and laughed and joked about it, we would know that you and I are both soul beings because we're having an exchange. However, if you go to the Department of Motor Vehicles and have your license renewed, the person behind that counter may be pleasant, but they might as well be a well-programmed automaton because there's no soul-level exchange taking place. And as a result, it's perhaps possible that there really aren't any more than perhaps as little as maybe tens of thousands of real souls on the face of the earth, and the rest of this is all here for our edification.
+But if you have an accident with someone, and you get out and you talk and you exchange and you have an interchange with them with some emotional context, then that person is differentiated from the other the mass of people. Okay. It is not therefore necessary that although we count 6 billion people on the face of the earth today, it is not really necessary that all 6 billion of those people be actually souled beings such as you and I.
+
+[01:42:07] Brad Steiger:  
+Mm-hmm.
+
+[01:42:07] Caller 6:  
+Let's say that if you and I are having an exchange, let's say you came to my house and we sat down over drinks and we discussed something and laughed and joked about it, we would know that you and I are both souled beings because we're having an exchange. However, if you go to the Department of Motor Vehicles and have your license renewed, the person behind that counter may be pleasant, but they might as well be a well-programmed automaton because there's no soul-level exchange taking place. And as a result, it's perhaps possible that there really aren't any more than perhaps as little as maybe tens of thousands of real souls on the face of the earth, and the rest of this-
+
+[01:42:48] Art Bell:  
+Well, I-
+
+[01:42:49] Caller 6:  
+Is all here for our edification.
 
 [01:42:50] Art Bell:  
-I am sure that some DMV people I've encountered have seemed somewhat soulless, but I think that's going a little far.
+I admit, sir, that some DMV people I've encountered have seemed somewhat soulless, but I think that's going a little far.
 
 [01:42:56] Caller 6:  
 Well, it's just a speculation. Well, no, it's not. It's not necessary for there to be 6 billion souls. So, and when he talked about-

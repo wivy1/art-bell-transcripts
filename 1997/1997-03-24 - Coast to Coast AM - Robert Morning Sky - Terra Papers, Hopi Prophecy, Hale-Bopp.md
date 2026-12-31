@@ -863,13 +863,13 @@ Thank you, sir. Another fine program.
 I'm glad you're enjoying it. Where are you?
 
 [01:41:32] Caller 3 (Robert):  
-I'm in the. This is Robert. I'm in the San Joaquin Valley, California.
+I'm in the- This is Robert. I'm in the San Joaquin Valley, California.
 
 [01:41:35] Art Bell:  
 Okay.
 
 [01:41:36] Caller 3 (Robert):  
-Before I mention the two things, that to Robert, you might want to know that at the top of the hour, KOMO News.
+Before I mention the two things to Robert, you might want to know that at the top of the hour, KOMO News.
 
 [01:41:42] Art Bell:  
 Yes.
@@ -1340,16 +1340,13 @@ I'm sorry, folks. I have seen military operations. I have seen flares at work. T
 Well, I think flares are the rough. You know, when you're down in Florida, it's swamp gas. When you're in the desert, it's got to be flares.
 
 [02:14:03] Robert Morning Sky:  
-I guess so. Would you believe we actually had a media person suggest that there was some sort of the equivalent of a desert swamp gas that might be causing this?
+I guess so. Would you believe we actually had a media person suggest that there was some sort of the equivalent of a desert swamp gas that might be causing this? I couldn't believe this. They actually went on the air and said this. However-
 
-[02:14:14] Robert Morning Sky:  
-I couldn't believe this. They actually went on the air and said this.
-
-[02:14:18] Caller 11 (Bill):  
+[02:14:19] Art Bell:  
 Well, they can't resist.
 
-[02:14:19] Robert Morning Sky:  
-However, one of the prophecies, and we touched on it last time I was on your program. But one of the prophecies that may be disturbing suggests that we will see. The wording is very clear: warriors descending from the sky, and a second part or another part of the prophecy, I should say, suggests that we will see balls of light, silver balls of light descending in the west. And so, I would suggest this indicates certainly some sort of visitation, and certainly the appearance of some sort of extraterrestrial with some sort of contact.
+[02:14:20] Robert Morning Sky:  
+One of the prophecies, and we touched on it last time I was on your program. But one of the prophecies that may be disturbing suggests that we will see. The wording is very clear: warriors descending from the sky, and a second part or another part of the prophecy, I should say, suggests that we will see balls of light, silver balls of light descending in the west. And so, I would suggest this indicates certainly some sort of visitation, and certainly the appearance of some sort of extraterrestrial with some sort of contact.
 
 [02:14:56] Art Bell:  
 All right, first-time caller line. You're on the air with Robert Morning Sky. Good morning.
@@ -2290,7 +2287,7 @@ Well, I think that.
 And it may be that for that reason, society has treated women like dog poop.
 
 [03:02:04] Caller 27 (Ten):  
-That's right. That's why I don't want to travel back in time. I kind of-
+That's right. That's why I don't want to travel back in time. I kind of like it now.
 
 [03:02:07] Art Bell:  
 Well, what makes you think it's going to be better in the future? I mean, suppose you were to go 50 years into the future and women couldn't vote anymore.

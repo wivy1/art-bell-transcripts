@@ -428,7 +428,13 @@ Federal investigators say they're getting closer to finding the cause of last ye
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:05] Art Bell:  
-It is, and here I am once again. Again, those of you in the American Southwest, where I am, I know it's weird, but it's happening. Hurricane Nora, winds 85 miles an hour, gusting higher, headed north now at 17 miles per hour, and expected, probably midway up the Baja Peninsula, expected to come slamming into Arizona, parts of California and Nevada and Utah. So, just what we needed, now folks. The hurricane. For the most part of human history, we could only watch, like bystanders, the beautiful dance of nature. But today, we are on the cusp of an epoch-making transition from being passive observers of nature to being active choreographers of nature. Michio Kaku, Ph.D. And my guest, Doctor, welcome back. What's neon? Well, the Neumann probe. So, if we were to initiate contact or try to make contact, we did send out. You'll recall a little spacecraft with all kinds of information about our civilization. Did we, in effect, in that spacecraft, tell them to dog on much?
+It is, and here I am once again. Again, those of you in the American Southwest, where I am, I know it's weird, but it's happening. Hurricane Nora, winds 85 miles an hour, gusting higher, headed north now at 17 miles per hour, and expected, probably midway up the Baja Peninsula, expected to come slamming into Arizona, parts of California and Nevada and Utah. So, just what we needed, now folks. The hurricane. For the most part of human history, we could only watch, like bystanders, the beautiful dance of nature. But today, we are on the cusp of an epoch-making transition from being passive observers of nature to being active choreographers of nature. Michio Kaku, Ph.D. And my guest, Doctor, welcome back.
+
+[00:41:04] Michio Kaku:  
+Glad to be on.
+
+[00:41:05] Art Bell:  
+Well, the Neumann probe. So, if we were to initiate contact or try to make contact, we did send out. You'll recall a little spacecraft with all kinds of information about our civilization. Did we, in effect, in that spacecraft, tell them to dog on much?
 
 [00:41:25] Michio Kaku:  
 I think so. I think we should not advertise our existence until we know what's really out there, because after all, look what happened to Montezuma when Montezuma met Cortez. The great Aztec Empire, 5,000 years of civilization, was dissolved within a matter of months. Right.
@@ -485,7 +491,13 @@ Yeah, well, you see, a microgram, that you can't even see, a dust particle that'
 No, I know, and we're ready to send Mr. Wolf up there.
 
 [00:47:03] Michio Kaku:  
-Right, and given the fact that the booster rocket, the Titan IV booster rocket, misfires 1 in 20 times, that makes me uneasy. A track record of 1 in 20. Now, to be fair, you know NASA does say that a misfire with the Cassini mission is 1 in 1 million, right? But hey, you know Jimmy the Greek wouldn't believe those odds. You know Jimmy the Greek would say, "Well, have you launched a million space probes and only one has failed?" The first thing he would say was, "Look at the track record." You know, what's the track record with horses? What's the track record with booster rockets? And booster rockets, unfortunately, have a nasty tendency of blowing up. Yes, we're in our infancy. We're still a Type Zero civilization, right? And as a consequence of that, 1 in 20 have blown up on the launch pad. And if one of them has Cassini on board, that could be havoc for Florida. For example, I had a chat with the guy who was in charge of emergency evacuation for NASA, 25 years of service to NASA. Alan Kohn is the guy's name, and he was in charge of all the evacuation for the previous mission. He told me that NASA was planning for emergencies such that plutonium will go into Disney World. And I said, "What?"
+Right, and given the fact that the booster rocket, the Titan IV booster rocket, misfires 1 in 20 times, that makes me uneasy. A track record of 1 in 20. Now, to be fair, you know NASA does say that a misfire with the Cassini mission is 1 in 1 million, right? But hey, you know Jimmy the Greek wouldn't believe those odds. You know Jimmy the Greek would say, "Well, have you launched a million space probes and only one has failed?" The first thing he would say was, "Look at the track record." You know, what's the track record with horses? What's the track record with booster rockets? And booster rockets, unfortunately, have a nasty tendency of blowing up.
+
+[00:47:42] Art Bell:  
+Yes.
+
+[00:47:42] Michio Kaku:  
+We're in our infancy. We're still a Type Zero civilization, right? And as a consequence of that, 1 in 20 have blown up on the launch pad. And if one of them has Cassini on board, that could be havoc for Florida. For example, I had a chat with the guy who was in charge of emergency evacuation for NASA, 25 years of service to NASA. Alan Kohn is the guy's name, and he was in charge of all the evacuation for the previous mission. He told me that NASA was planning for emergencies such that plutonium will go into Disney World. And I said, "What?"
 
 [00:48:15] Art Bell:  
 What?
@@ -1028,7 +1040,13 @@ Now again, here's Art.
 And my guest is one of our nation's premier theoretical physicists, Dr. Michio Kaku. We were discussing what might occur if you were to pop out of a black hole into another dimension where everything is virtually different, where all the laws of physics are virtually different. That wouldn't be such a good idea, would it, Doctor?
 
 [01:35:17] Michio Kaku:  
-No, that wouldn't be a good idea because the atoms of your body may not be stable. In which case, the atoms will fall apart. Now, within our universe, the universe of our bubble that we see around us, the laws of physics are pretty much the same. We don't see any big difference going from one part of a universe to another with our telescopes. Right. However, if you go between bubbles now, it is possible to open up a wormhole to go between bubbles, which is still quite controversial. Then, of course, the laws of physics could change dramatically. You go to what is called the false vacuum. A new vacuum state emerges, in which case atoms will dissolve and reform, and quarks, for example, may not be stable. In which case, new forms of matter could exist. So that, of course, is a real wild card, not just going into a black hole and winding up in some part of the universe where you don't know where, winding up in a universe where your atoms may not be stable and may reconfigure into a new thing, or for that matter, new laws of science opening up. So when your science teacher told you that the laws of physics are always the same, he should have said the laws of physics are the same in our bubble universe, but in other bubbles they could be quite different. They could be different. What are called lower states of the vacuum. In which case, you got to be very careful. Now, I'm also careful in all my books to state that the civilization that could do this kind of fantastic maneuvering between dimensions would probably be like a Type Two or a type three civilization, even a type one civilization would be quite hard-pressed to manipulate stars and to combine them and to reform them to open up these wormholes. But for a type two civilization that already has mastered the power of a star, this would be child's play with them.
+No, that wouldn't be a good idea because the atoms of your body may not be stable. In which case, the atoms will fall apart. Now, within our universe, the universe of our bubble that we see around us, the laws of physics are pretty much the same. We don't see any big difference going from one part of a universe to another with our telescopes.
+
+[01:35:36] Art Bell:  
+Right.
+
+[01:35:36] Michio Kaku:  
+However, if you go between bubbles now, it is possible to open up a wormhole to go between bubbles, which is still quite controversial. Then, of course, the laws of physics could change dramatically. You go to what is called the false vacuum. A new vacuum state emerges, in which case atoms will dissolve and reform, and quarks, for example, may not be stable. In which case, new forms of matter could exist. So that, of course, is a real wild card, not just going into a black hole and winding up in some part of the universe where you don't know where, winding up in a universe where your atoms may not be stable and may reconfigure into a new thing, or for that matter, new laws of science opening up. So when your science teacher told you that the laws of physics are always the same, he should have said the laws of physics are the same in our bubble universe, but in other bubbles they could be quite different. They could be different. What are called lower states of the vacuum. In which case, you got to be very careful. Now, I'm also careful in all my books to state that the civilization that could do this kind of fantastic maneuvering between dimensions would probably be like a Type Two or a type three civilization, even a type one civilization would be quite hard-pressed to manipulate stars and to combine them and to reform them to open up these wormholes. But for a type two civilization that already has mastered the power of a star, this would be child's play with them.
 
 [01:37:03] Art Bell:  
 All right. Well, then a good question is: if there are type two and type three civilizations, why have they not yet visited us?
@@ -1079,7 +1097,7 @@ All right, here's somebody with a criticism for you.
 Yeah.
 
 [01:41:45] Art Bell:  
-Ah, quote. I find it's from Tim in Orlando. I find the Gauducos scientific egocentrism is rather appalling. How can we make such predictions about other possible civilizations? It assumes that all life is based on carbon and evolves the same way as man. Is it not more likely that life is very much more diverse and evolves very much unlike humans have evolved on Earth?
+Ah, quote. I find it's from Tim in Orlando. I find the good doctor's scientific egocentrism is rather appalling. How can we make such predictions about other possible civilizations? It assumes that all life is based on carbon and evolves the same way as man. Is it not more likely that life is very much more diverse and evolves very much unlike humans have evolved on Earth?
 
 [01:42:10] Michio Kaku:  
 Yes, I think he raises a valid point. But you see, I'm talking about energy. Forget carbon for the moment. Energy has to come from someplace. It comes from a planet. It comes from a star. It comes from a galaxy. There's no other choice. That's all there is. So even if you forget carbon, you're talking about type one, type two, and type three, because that's the only energy source available.
@@ -1100,7 +1118,13 @@ Okay, as we know from astronomical observations, there's a beautiful fountain of
 Can you give everybody a basic 101 on string theory?
 
 [01:44:27] Michio Kaku:  
-Okay, very simple. 2,000 years ago, the Greeks looked at violin strings and they were marveling that with mathematics they could look at harmonies. They were the first ones to figure out octaves and what A, B, C correspond to in terms of frequencies, right? Well, the Greeks wanted to explain the universe this way. They thought that it was so beautiful these strings that the universe could be explained as vibrating strings. Yes. They never got anywhere because they didn't understand light. They didn't understand gravity. They didn't understand the nuclear force. Well, today we think that these little strings vibrating in hyperspace, ten-dimensional hyperspace, can explain everything, because one frequency corresponds to an electron, another frequency corresponds to a quark, and of course, how many frequencies are there? An infinite number of them, right? And that explains the infinite number of particles that we see in the universe. Now we have so many damn particles, right? Protons, neutrons, quarks, pions, and Oppenheimer, the great scientist, said that we should give a Nobel Prize to the physicist who does not discover a new particle that year. Well, now we have a simple explanation of why there are so many damn particles. With nothing but notes on a superstring, a very tiny string, and it's a marvelous idea. People are kicking themselves, saying, "Why didn't I think of that?" But there's a price you pay, and the price you pay is that it only vibrates in hyperspace. It cannot vibrate in four dimensions. It only vibrates in ten-dimensional hyperspace, which means that there's enough room now to accommodate light and gravity and the nuclear force. The forces now are accommodated because we have more dimensions. And when these higher dimensions vibrate, you get forces.
+Okay, very simple. 2,000 years ago, the Greeks looked at violin strings and they were marveling that with mathematics they could look at harmonies. They were the first ones to figure out octaves and what A, B, C correspond to in terms of frequencies, right? Well, the Greeks wanted to explain the universe this way. They thought that it was so beautiful these strings that the universe could be explained as vibrating strings.
+
+[01:44:53] Art Bell:  
+Yes.
+
+[01:44:53] Michio Kaku:  
+They never got anywhere because they didn't understand light. They didn't understand gravity. They didn't understand the nuclear force. Well, today we think that these little strings vibrating in hyperspace, ten-dimensional hyperspace, can explain everything, because one frequency corresponds to an electron, another frequency corresponds to a quark, and of course, how many frequencies are there? An infinite number of them, right? And that explains the infinite number of particles that we see in the universe. Now we have so many damn particles, right? Protons, neutrons, quarks, pions, and Oppenheimer, the great scientist, said that we should give a Nobel Prize to the physicist who does not discover a new particle that year. Well, now we have a simple explanation of why there are so many damn particles. With nothing but notes on a superstring, a very tiny string, and it's a marvelous idea. People are kicking themselves, saying, "Why didn't I think of that?" But there's a price you pay, and the price you pay is that it only vibrates in hyperspace. It cannot vibrate in four dimensions. It only vibrates in ten-dimensional hyperspace, which means that there's enough room now to accommodate light and gravity and the nuclear force. The forces now are accommodated because we have more dimensions. And when these higher dimensions vibrate, you get forces.
 
 [01:46:12] Art Bell:  
 All right. Let me quickly interrupt you here and pass on a message. Last night, my guest was Boris Said. Boris Said wanted to pass on greetings to you. Said he knows you.
@@ -1406,13 +1430,19 @@ No one has ever seen a north pole by itself, that's called a monopole, mono pole
 Yes.
 
 [02:04:10] Michio Kaku:  
-So if you have a big magnet with a north and a south pole, your flying saucer is going to tip over, sure. Simply spin and point toward north.
+So if you have a big magnet with a north and a south pole, your flying saucer is going to tip over-
+
+[02:04:15] Art Bell:  
+Sure.
+
+[02:04:16] Michio Kaku:  
+Simply spin and point toward north.
 
 [02:04:17] Art Bell:  
 Well, Doctor, I saw something that did it.
 
-[02:04:21] Michio Kaku:  
-Well, in which case, consistent with the laws of physics, okay, it's probably some kind of magnetic device using monopoles rather than anti-gravity, because so far we've never seen any form of anti-gravity. Exotic matter would have anti-gravity, but we've never seen exotic matter.
+[02:04:20] Michio Kaku:  
+Mm-hmm. Well, in which case, consistent with the laws of physics, okay, it's probably some kind of magnetic device using monopoles rather than anti-gravity, because so far we've never seen any form of anti-gravity. Exotic matter would have anti-gravity, but we've never seen exotic matter.
 
 [02:04:38] Art Bell:  
 Well, you are connected to some of the nation's leading researchers.
@@ -1622,7 +1652,13 @@ Between planetary-
 And what about the concept of a sail?
 
 [02:15:16] Michio Kaku:  
-Yeah. Now then, we go to the next generation beyond that, which uses light. Okay. There's several versions being proposed. One is the laser sail, where you shoot a laser beam from a moon to a sail. The sail captures the laser beam and then floats and is pushed by the pressure of light. Right. That has been looked very seriously now, for perhaps the first probes to the nearby stars may be used. May use laser inflated sails. My favorite is the ramjet fusion engine, which of course has a lot of technical problems. We haven't seen fusion yet, but once fusion is in the bag, then we may be able to use a scoop to scoop hydrogen gas in the forward direction, fuse it in the chamber, and then blast your way to the nearby stars. So the ramjet fusion engine, I think, is perhaps the best bet. Once we start now to talk 50 years in the future, when we have a better handle on fusion power, which of course is still a pie in the sky. So again, the three leading contenders are ion engines, which is actually we have them already. The next after that is are the photon engines based on laser beams, and the one that is perhaps the dark horse is the ramjet fusion propulsion device, which probably will take us to the nearby stars. Again, it'll take us many decades to reach.
+Yeah. Now then, we go to the next generation beyond that, which uses light. Okay. There's several versions being proposed. One is the laser sail, where you shoot a laser beam from a moon to a sail. The sail captures the laser beam and then floats and is pushed by the pressure of light.
+
+[02:15:35] Art Bell:  
+Right.
+
+[02:15:36] Michio Kaku:  
+That has been looked very seriously now, for perhaps the first probes to the nearby stars may be used. May use laser inflated sails. My favorite is the ramjet fusion engine, which of course has a lot of technical problems. We haven't seen fusion yet, but once fusion is in the bag, then we may be able to use a scoop to scoop hydrogen gas in the forward direction, fuse it in the chamber, and then blast your way to the nearby stars. So the ramjet fusion engine, I think, is perhaps the best bet. Once we start now to talk 50 years in the future, when we have a better handle on fusion power, which of course is still a pie in the sky. So again, the three leading contenders are ion engines, which is actually we have them already. The next after that is are the photon engines based on laser beams, and the one that is perhaps the dark horse is the ramjet fusion propulsion device, which probably will take us to the nearby stars. Again, it'll take us many decades to reach.
 
 [02:16:37] Art Bell:  
 That would be some very serious propulsion in space.
@@ -1670,10 +1706,10 @@ Really?
 Paraplegics, right, can look at a oscilloscope screen of their own brainwaves. Okay. You are now looking at the oscilloscope screen of your own brainwaves, and then when you think a certain thought, it creates a certain blip. By training yourself, you can then modify the blips on the screen at will. At will.
 
 [02:19:31] Caller 2 (Eric):  
-That kind of sounds like modified biofeedback. That absolutely,
+That kind of sounds like modified biofeedback. That-
 
 [02:19:35] Art Bell:  
-I know a man, Dannion Brinkley, my good friend, recovering well now, by the way, who can regulate his own pulse rate.
+Absolutely. I know a man, Dannion Brinkley, my good friend, recovering well now, by the way, who can regulate his own pulse rate.
 
 [02:19:43] Michio Kaku:  
 And if you can regulate your own brain waves, then of course you can begin to type letters on a typewriter by thinking about it. And again, this is not science fiction; it's already been done. I've actually seen people do this. And again, people are trained by biofeedback to recognize patterns on a oscilloscope screen, like the letter A, for example, corresponds to a certain blip on the screen. You move your right hand, and A pops up. That can then be used to drive a typewriter. And then you can actually drive cars by thinking about it. You can put the helmet on and communicate by radio and drive a car remote control. This has already been done for people who are paraplegic who have a hard time moving their body.

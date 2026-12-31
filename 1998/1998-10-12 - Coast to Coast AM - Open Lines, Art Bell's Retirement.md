@@ -328,7 +328,13 @@ Or really both.
 I just find it an interesting phenomenon. I just wanted to get your thoughts on it because it is something that-
 
 [00:15:58] Art Bell:  
-Well, my thoughts are that people who write books go on talk shows to sell books.
+Well, my thoughts are
+
+[00:16:00] Caller 2:  
+Mm-hmm.
+
+[00:16:01] Art Bell:  
+that people who write books go on talk shows to sell books.
 
 [00:16:08] Caller 2:  
 And you think that that's not a problem? That's not-
@@ -753,7 +759,7 @@ Here's how-
 Of a creator and be an atheist?
 
 [00:45:55] Caller 7:  
-Not a creator, but a God. I think God happened just like everything else did. And what it does is that you have this thing built into you. I pointed to the idea that you have to take a lot of things on faith because that's how our mind works and filters the inputs. So it's a natural thing for us to do. But if you can be a deist and say, "Well, yeah, there might be," you know, I can say there was.
+Not a creator, but a God. I think God happened just like everything else did. And what it does is that you have this thing built into you. I pointed to the idea that you have to take a lot of things on faith because that's how our mind works and filters the inputs. So it's a natural thing for us to do. But if you can be a deist and say, "Well, yeah, there might be," you know, I can say there was a-
 
 [00:46:18] Art Bell:  
 Oh, now, wait a minute.
@@ -948,13 +954,10 @@ And said that they were - it was indeed a time travel event that produced them.
 Exactly. He said they weren't alien, but they were indeed man-made.
 
 [00:53:54] Art Bell:  
-No, that's-
+No, that's ex-
 
 [00:53:55] Caller 9 (Stephen):  
 And they were from the future when they were experimenting with this. He said that they were spinning and they popped out of time and popped back-
 
 [00:53:59] Art Bell:  
-That's exactly correct. Yes, thank you very much.
-
-[00:54:02] Art Bell:  
-Listen, I have an announcement that I want to make. You may recall about a year ago, I told you that there was an event, a threatening, terrible event that occurred to my family, which I could not tell you about. Because of that event and a succession of other events, what you're listening to right now is my final broadcast on the air. This is it, folks. I'm going off the air, and will not return. And what I will tell you right now is what I told you then. When the time comes, when I can tell you what occurred, I will tell you through the press, through the media of one sort or another. I will explain to you the entire thing. It's not that I want to hold anything back from my audience. However, for the protection of my family, until it is otherwise revealed, I can't discuss it. I won't discuss it. And if you were in my position, you would do exactly the same thing. And when you finally hear whatever it is, what it is, whenever you hear it, I think you will then understand. At any rate, I wanted to tell you. I didn't want to go without saying a word. So I'm telling you now. What you're listening to is my final broadcast. It's been a good run, and you've been a great audience, and it's been an absolutely incredible forum. And my presumption is that the forum will continue. At any rate, it certainly is my hope that the forum will continue. And again, when the time comes, when this information can be released, you can be sure that I will release it, and I would assume, because of the magnitude of the forum that I have held at that time, that you'll get the whole story. But the time will come when I'll tell it. So, for now and for the foreseeable future, that's it. That is the end of this man's broadcast career. So, thank you and goodbye.
+That's exactly correct. Yes, thank you very much. Listen, I have an announcement that I want to make. You may recall about a year ago, I told you that there was an event, a threatening, terrible event that occurred to my family, which I could not tell you about. Because of that event and a succession of other events, what you're listening to right now is my final broadcast on the air. This is it, folks. I'm going off the air, and will not return. And what I will tell you right now is what I told you then. When the time comes, when I can tell you what occurred, I will tell you through the press, through the media of one sort or another. I will explain to you the entire thing. It's not that I want to hold anything back from my audience. However, for the protection of my family, until it is otherwise revealed, I can't discuss it. I won't discuss it. And if you were in my position, you would do exactly the same thing. And when you finally hear whatever it is, what it is, whenever you hear it, I think you will then understand. At any rate, I wanted to tell you. I didn't want to go without saying a word. So I'm telling you now. What you're listening to is my final broadcast. It's been a good run, and you've been a great audience, and it's been an absolutely incredible forum. And my presumption is that the forum will continue. At any rate, it certainly is my hope that the forum will continue. And again, when the time comes, when this information can be released, you can be sure that I will release it, and I would assume, because of the magnitude of the forum that I have held at that time, that you'll get the whole story. But the time will come when I'll tell it. So, for now and for the foreseeable future, that's it. That is the end of this man's broadcast career. So, thank you and goodbye.

@@ -143,7 +143,19 @@ Art, that's the area that is most incomplete and has not been satisfactorily dis
 Is it the kind of thing, Paul, where somebody anonymously mailed something or handed something to somebody?
 
 [00:19:30] Paul Davids:  
-No, it's not that, Art. No, it's very, very personal relationship. In other words, somebody military person involved who's a pensioner, who you know, people worry: are they going to lose their pension?
+No, it's not that, Art. No, it's very, very personal relationship.
+
+[00:19:35] Art Bell:  
+In other words, somebody-
+
+[00:19:35] Paul Davids:  
+There's a military person involved-
+
+[00:19:37] Art Bell:  
+Ah.
+
+[00:19:37] Paul Davids:  
+Who's a pensioner, who you know, people worry: are they going to lose their pension?
 
 [00:19:44] Art Bell:  
 No, of course I know.
@@ -281,7 +293,7 @@ So two big stories from Roswell, really.
 Yeah, yeah, and I think.
 
 [00:30:07] Art Bell:  
-Or put a different way, two hard science stories.
+Or put a different way, two hard science stories from Roswell.
 
 [00:30:12] Linda Moulton Howe:  
 That's it, Art. That's it, exactly.
@@ -755,7 +767,7 @@ And as far as I know, all this is now in an area called Tonopah.
 Tonopah.
 
 [01:25:03] Michael Hesemann:  
-Yeah.
+Yeah. Tonopah, Nevada.
 
 [01:25:04] Art Bell:  
 Yes. We certainly know Tonopah. Let me ask you this, Michael: Is there an equivalent in Europe anywhere to our Area 51?

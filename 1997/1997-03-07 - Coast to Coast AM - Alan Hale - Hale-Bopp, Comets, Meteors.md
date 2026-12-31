@@ -682,7 +682,13 @@ Yes, he did.
 Yeah. Now the fact that he was 90 something may or may not have had anything to do with that. But
 
 [00:48:33] Art Bell:  
-That's right. Listen, we're heard all over the world, and I've got a fax here that says, "Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies?" So, what about somebody way down in Australia?
+That's right. Listen, we're heard all over the world, and I've got a fax here that says, "Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies?"
+
+[00:48:49] Alan Hale:  
+Okay.
+
+[00:48:49] Art Bell:  
+So, what about somebody way down in Australia?
 
 [00:48:52] Alan Hale:  
 Okay, right now he is out of luck.
@@ -853,7 +859,19 @@ And of course that kind of fed the whole Apollo project begin with. And I rememb
 But it's like it skipped a generation.
 
 [00:58:02] Alan Hale:  
-Yeah, in fact, I'm, I am right now. I'm about a month or two older than Neil Armstrong was when he was walking on the moon. I've got about another month to go, and I'll catch up to what the age that Buzz Aldrin was at when he was walking on the moon. And obviously, we're not there. I think it's been very frustrating. There's, again, I think a major pullback in a lot of ways. Certainly, science education. I think the way science is being funded in this country, it's a large discussion here. It's a very deep subject, and there's certainly a lot of things. Of course, Apollo was not really science-driven. It was politically driven.
+Yeah, in fact, I'm, I am right now. I'm about a month or two older than Neil Armstrong was when he was walking on the moon. I've got about another month to go, and I'll catch up to what the age that Buzz Aldrin was at
+
+[00:58:14] Art Bell:  
+Mm-mm.
+
+[00:58:14] Alan Hale:  
+When he was walking on the moon.
+
+[00:58:15] Art Bell:  
+Mm-hmm.
+
+[00:58:16] Alan Hale:  
+And obviously, we're not there. I think it's been very frustrating. There's, again, I think a major pullback in a lot of ways. Certainly, science education. I think the way science is being funded in this country, it's a large discussion here. It's a very deep subject, and there's certainly a lot of things. Of course, Apollo was not really science-driven. It was politically driven.
 
 [00:58:38] Art Bell:  
 Well, that's true.
@@ -898,7 +916,13 @@ Okay. So did I. And I thought, by the way, it started out at least dramatically 
 It depends on the size of the object. If you're talking something that's ten meters, fifteen meters, we've had two hits this century that we know of, both were in Siberia. If we're talking larger objects, say a hundred meters or so, I'm pulling a number out of the air here, but perhaps every few thousand years we'll have something like that, or maybe even a longer timescale than that. The object which made the meteor crater near Flagstaff, Arizona, was made about 49,000 years ago, and that was about 100 meters in diameter. At least that's what Gene Shoemaker tells me. If we're talking about big objects that are a few miles in diameter, ones that could really wipe us out as far as life forms here on the Earth, we're probably talking about something which happens over timescales of many millions of years, if not tens of millions of years. The Cretaceous-Tertiary impact was 65 million years ago, and that seems to be the last really significant impact. So the chances of something like that happening in our lifetime are probably very remote, but it's not zero.
 
 [01:04:17] Art Bell:  
-All right. Let's say, for the sake of conversation, that we identified something that was headed our way, as in the movie Asteroid. In the movie Asteroid, I was quite surprised the first time they just let this sucker come in and do what it did to Kansas City, and then they finally decided to act when they saw the second big one. If something the size of that second one were headed toward us, would what they did be a viable alternative? That is, blowing it to smithereens. They thought.
+All right. Let's say, for the sake of conversation, that we identified something
+
+[01:04:21] Alan Hale:  
+Okay.
+
+[01:04:22] Art Bell:  
+That was headed our way, as in the movie Asteroid. In the movie Asteroid, I was quite surprised the first time they just let this sucker come in and do what it did to Kansas City, and then they finally decided to act when they saw the second big one. If something the size of that second one were headed toward us, would what they did be a viable alternative? That is, blowing it to smithereens. They thought.
 
 [01:04:46] Alan Hale:  
 Yeah, you're not going to blow it to smithereens. The best you could probably do is break it into a few larger, few smaller fragments, say a half dozen or so. What you do, I think, depends entirely on how much lead time you have. If we have some decent survey efforts going on, which we're starting to initiate some now, we may very well have a 50 or 100 year warning.
@@ -1696,7 +1720,13 @@ Okay. I appreciate this, Dr. Hale. I wanted to double check with you. That was t
 For space research.
 
 [01:50:35] Caller 4:  
-For space research. Is there a web page involved?
+For space research.
+
+[01:50:36] Alan Hale:  
+Mm-hmm.
+
+[01:50:37] Caller 4:  
+Is there a web page involved?
 
 [01:50:40] Alan Hale:  
 We are just putting one together. I actually have a colleague of mine in Memphis who has put up a very temporary one. It's very much under construction right now.
@@ -1750,10 +1780,16 @@ Aha! Instead of and see, I went out and bought this camera attachment for my Mea
 Pretty fast. I've been using four hundred or a thousand.
 
 [01:51:56] Art Bell:  
-For a hundred or a thousand, and what? How long an exposure?
+Four hundred or a thousand, and what? How long an exposure?
 
 [01:52:00] Alan Hale:  
-30 or 40 seconds. You start getting much longer than that. You start to get trailing, and you don't want to do that.
+30 or 40 seconds. You start getting much longer than that. You start to get trailing,
+
+[01:52:05] Art Bell:  
+Okay.
+
+[01:52:05] Alan Hale:  
+And you don't want to do that.
 
 [01:52:06] Art Bell:  
 All right. Well, oh, that's a really good tip. All right. First,

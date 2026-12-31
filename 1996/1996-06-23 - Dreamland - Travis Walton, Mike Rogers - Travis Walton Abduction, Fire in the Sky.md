@@ -371,7 +371,13 @@ All right, you would have seen the footprints. You two hold on. We're at the top
 Once again, here I am, Mike Rogers and Travis Walton, the main pair from Fire in the Sky are my guests, and we're sort of retelling the Fire in the Sky story their way, not necessarily the way you saw it in the HBO movie. We're telling you the real story, and we'll get back to it in a moment. Travis Walton and Mike Rogers once again, and the point of the story that we have come to is the crew, the entire crew in the truck, returning to the point where they saw the disc, the saucer, whatever you want to call it. They saw the beam hit Travis. They saw Travis jump like a rag doll, and they took off running and got about a quarter mile away. Turned around, went back, searched for Travis. Travis was nowhere to be found. No footprints leading in any direction. And so I take it after about what 30 minutes, Mike, you decided he's not here. We might as well go.
 
 [00:22:03] Mike Rogers:  
-Yeah, it was about a half an hour search there, and we got ahead and jumped back in the truck and decided we needed to go into town. And on the way back into town, it was my idea that we should go get some people to help us search for Travis. But I didn't have it in mind that we should notify the authorities because 20 years ago in that area, that that wasn't the thing to do. Ken Peterson, on the other hand, being the good little Mormon boy that he was, he argued against that. Felt that we should tell everything right up front. And unlike the movie where I'm shown calling the authorities, it wasn't I. It was Ken Peterson. And when the guy came over and met with us there in a parking lot in Heber, Arizona, Ken proceeded to tell him the whole thing. And of course, we went ahead and jumped in. And
+Yeah, it was about a half an hour search there, and we got ahead and jumped back in the truck and decided we needed to go into town. And on the way back into town, it was my idea that we should go get some people to help us search for Travis. But I didn't have it in mind that we should notify the authorities because 20 years ago in that area, that that wasn't the thing to do. Ken Peterson, on the other hand, being the good little Mormon boy that he was, he argued against that. Felt that we should tell everything right up front. And unlike the movie where I'm shown calling the authorities, it wasn't I. It was Ken Peterson. And when the guy came over and met with us there in a parking lot in Heber, Arizona, Ken proceeded to tell him the whole thing. And of course-
+
+[00:22:50] Art Bell:  
+That was-
+
+[00:22:50] Mike Rogers:  
+We went ahead and jumped in and-
 
 [00:22:52] Art Bell:  
 Who was that? Was that the sheriff?
@@ -1043,7 +1049,13 @@ Uh-huh.
 Did you- during the time Travis was missing, did you have any contact in any form with him? And his last question was: In the past 17 years, has anything occurred to you to cause you now believe that the incident was a hoax? And answered no. Okay.
 
 [01:05:08] Mike Rogers:  
-And my questions were a little different. They asked me the first couple. They asked me, for instance, after after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975? And Travis Walton was reported missing. Did you have any verbal or personal contact with him? And did you conspire with the Walton brothers or anyone else to perpetrate hoax about that UFO sighting in 1975?
+And my questions were a little different. They asked me the first couple. They asked me, for instance, after after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975? And Travis Walton was reported missing. Did you have any verbal or personal contact with him?
+
+[01:05:30] Art Bell:  
+Mm-hmm.
+
+[01:05:31] Mike Rogers:  
+And did you conspire with the Walton brothers or anyone else to perpetrate a hoax about that UFO sighting in 1975?
 
 [01:05:38] Art Bell:  
 All right, those are the straight-on questions, and you all passed with flying colors, to say the least.

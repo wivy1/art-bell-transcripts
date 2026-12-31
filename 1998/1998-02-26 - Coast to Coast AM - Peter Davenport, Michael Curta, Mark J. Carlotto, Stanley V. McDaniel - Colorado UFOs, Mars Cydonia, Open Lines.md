@@ -2192,10 +2192,22 @@ They contacted me.
 They con they who did they go to? They went right to Michael Hemmingson in San Diego. Find out if it was. Well, actually, I don't know. Let me ask you. What did the Washington Post ask you?
 
 [02:35:19] Caller 15 (Michael Hemmingson):  
-Actually, all he, the guy I think his name is Marc Fisher. That's right. He basically he asked me why did I write it, and he also he was mainly interested in people's if I was getting feedback from it, which I told him, yeah, I was.
+Actually, all he, the guy I think his name was Marc Fisher.
+
+[02:35:23] Art Bell:  
+That's right.
+
+[02:35:24] Caller 15 (Michael Hemmingson):  
+Yeah. He basically he asked me why did I write it, and he also he was mainly interested in people's if I was getting feedback from it.
 
 [02:35:34] Art Bell:  
-Do you still, as the post would say, stand by your story?
+Yeah.
+
+[02:35:34] Caller 15 (Michael Hemmingson):  
+Which I told him, yeah, I was.
+
+[02:35:38] Art Bell:  
+Do you still, as the Post would say, stand by your story?
 
 [02:35:43] Caller 15 (Michael Hemmingson):  
 I stand by my story as a speculation, not as an attack. Merely as could it be possible?

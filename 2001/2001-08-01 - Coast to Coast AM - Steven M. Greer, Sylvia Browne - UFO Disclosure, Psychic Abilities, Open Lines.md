@@ -1934,17 +1934,23 @@ Now, this was just like just the energy in the air. It was like voices so clearl
 [02:27:33] Art Bell:  
 So you both heard this.
 
-[02:27:34] Caller 2:  
-That there is no good or evil. That there is only this moment, and good and evil is a way to keep us fighting ourselves. And while we fight ourselves, they're going to sell us mindless, spineless consumerism. And that was what we heard clear as day. And that, you know-
+[02:27:35] Caller 2:  
+Yep. That there is-
+
+[02:27:36] Art Bell:  
+Okay.
+
+[02:27:36] Caller 2:  
+No good or evil. That there is only this moment, and good and evil is a way to keep us fighting ourselves. And while we fight ourselves, they're going to sell us mindless, spineless consumerism. And that was what we heard clear as day. And that, you know-
 
 [02:27:47] Art Bell:  
 Yeah, you know that sounds like an anti-capitalist message.
 
 [02:27:50] Caller 2:  
-Well, it's not even that.
+Well, it's not even that. It's not even that.
 
-[02:27:51] Art Bell:  
-It's not even that? An anti-capitalist cloud message.
+[02:27:52] Art Bell:  
+An anti-capitalist cloud message.
 
 [02:27:53] Caller 2:  
 No, it was just you know. And since then, I've been living on that, and I watch every night as Peter Jennings, Tom Brokaw, sells us lies of good and evil. Walt Disney, you know, sells us lies of good and evil, and it's everywhere. I mean, from the moment we're out here, and that message came so clear to me. And since then, I've been living in such peace that you know, every day, every day I thank those cloud aliens for bringing me that truth that there really is no good or evil, and that's the way we fight ourselves is by separating the existence into two separate parts.

@@ -129,7 +129,13 @@ So, in other words, there's really no way for individual submarines to confirm t
 That is correct, and there are a number of safeguards set up to ensure that messages. Essentially, messages like this are called emergency action messages, or EAMs. These are the kinds of messages that would trigger a nuclear response to an attack. And because they are one-way in nature and cannot be confirmed, you can imagine there are all kinds of redundant safeguards built into that system to ensure that there are no accidental launches.
 
 [00:14:11] Art Bell:  
-All right. I want to ask this. You know, I watch all the sub movies, so my questions are going to come from what I've seen in the movies.
+All right. I want to ask this. You know, I watch all the sub movies,
+
+[00:14:15] Officer X:  
+Sure.
+
+[00:14:16] Art Bell:  
+So my questions are going to come from what I've seen in the movies.
 
 [00:14:18] Officer X:  
 That's fine.
@@ -258,7 +264,25 @@ Right.
 So, I mean, as you can imagine.
 
 [00:26:54] Art Bell:  
-Oh well, if you presume the worst, which you have to, then obviously you're not going to go to the surface, particularly if you've got somebody dogging you on the surface. So that makes sense, right?
+Oh well, if you presume the worst, which you-
+
+[00:26:57] Officer X:  
+Exactly.
+
+[00:26:58] Art Bell:  
+Which you have to,
+
+[00:26:59] Officer X:  
+Right.
+
+[00:26:59] Art Bell:  
+Then obviously you're not going to go to the surface, particularly if you've got somebody dogging you on the surface.
+
+[00:27:04] Officer X:  
+Exactly.
+
+[00:27:04] Art Bell:  
+So that makes sense, right?
 
 [00:27:05] Officer X:  
 Exactly.
@@ -383,16 +407,28 @@ They don't immediately start. But about 45, 60 seconds after we surfaced, they s
 Huh, brother.
 
 [00:35:55] Officer X:  
-Yeah, and you know, absolute pandemonium. You know, breaking out on the ship, massive relief all the way around, and then shortly after that, the there was you know when we returned from the mission. By the way, we found out later that what had happened was that the antenna that we had deployed, the trailing wire, was faulty. It had a short. Now it has a circuit to test that, but it had shorted in such a way that the circuit to detect it didn't work. So the antenna read normal; it appeared to be normal, but in fact it did not function.
+Yeah, and you know, absolute pandemonium. You know, breaking out on the ship, massive relief all the way around, and then shortly after that, the there was you know when we returned from the mission. By the way, we found out later that what had happened was that the antenna that we had deployed, the trailing wire,
 
-[00:36:32] Art Bell:  
-Understood.
+[00:36:15] Art Bell:  
+Mm-hmm.
+
+[00:36:16] Officer X:  
+Was faulty. It had a short. Now it has a circuit to test that, but it had shorted in such a way that the circuit to detect it didn't work. So the antenna read normal; it appeared to be normal, but in fact it did not function.
+
+[00:36:31] Art Bell:  
+Understood. Understood.
 
 [00:36:33] Officer X:  
-Right, and that was compounded by the fact that the station in Thurso, Scotland, one of the stations which should have never been off the air, especially in DEFCON three, had an accident at the transmitter site that forced it off the air for a period of about 12 hours, and it was the closest transmitter. If it had been functioning, even with the antenna shorted, we probably would have still heard it. But because it was down at that exact moment, you know, we heard nothing, and so it was kind of, you know, it was a series of things that went badly wrong. This was over.
+Right, and that was compounded by the fact that the station in Thurso, Scotland, one of the stations which should have never been off the air, especially in DEFCON three, had an accident at the transmitter site that forced it off the air for a period of about 12 hours, and it was the closest transmitter. If it had been functioning, even with the antenna shorted, we probably would have still heard it. But because it was down at that exact moment, you know, we heard nothing, and so it was kind of, you know, it was a series of things that went badly wrong.
 
-[00:37:08] Art Bell:  
-I'm sorry. I said, "My God, that's a scary."
+[00:37:07] Art Bell:  
+My God.
+
+[00:37:07] Officer X:  
+When this was over, there was- I'm sorry.
+
+[00:37:09] Art Bell:  
+I said, "My God, that's a scary scenario."
 
 [00:37:11] Officer X:  
 It was extremely scary. But there was a board of inquiry, and you can imagine it was kind of a big deal that all this had transpired. And eventually, the navigation officer resigned from the Navy. And I recall that after that action happened, that I approached the executive officer and I said something like, "You know, I'm really glad that Commander. So much I was leaving, and you know, I don't think that a man like that needs to be around nuclear weapons." And his statement at the time was, "The navigator was doing his duty. The navigator was saying what he believed to be right with all of his heart and his conviction, and his actions were motivated by the desire to do his duty." And he addressed me and basically said, "I believe your actions were motivated primarily by fear." And you know, the navigator was prepared to do his duty.
@@ -521,7 +557,13 @@ How did they miss that fact?
 Well, I mean, I think you know when I entered and went through the psychological evaluations, I did believe in the mission. In a way, I think the problem with the military, especially nuclear war in the military, is that it's kind of an abstract idea. You know, you train for it, you talk about it, you discuss it, but the consequences of that action are almost never discussed in military circles. In other words, when you're going through training and you're discussing what would be involved in launching nuclear weapons, no one sits there and says, "By the way, do you realize that if you take action or this action, that you know millions of people you don't even know will die?" Nobody says that because basically no one believes it'll ever happen, and so it's kind of a game, I guess, almost. And I hate to phrase it that way, but I don't really know how else to put it. It was never real to me. It was always an abstract ideal. I entered the service because you know I wanted the training, I wanted the job skills, I wanted whatever. You know, and
 
 [00:48:38] Art Bell:  
-But for those hours, but for those tense, crazy hours on the ground, it got real.
+But for those hours-
+
+[00:48:38] Officer X:  
+That was just part of the deal.
+
+[00:48:39] Art Bell:  
+But for those tense, crazy hours on the Grant, it got real.
 
 [00:48:43] Officer X:  
 It became very real, and the thing that I mentioned about the Tomahawk missiles on the Dallas that was also very frightening to me was that at the time when I left the service, when I entered the service, there was one prevailing theoretical tactical type train of thought. It was called MAD or mutually assured destruction.
@@ -530,7 +572,13 @@ It became very real, and the thing that I mentioned about the Tomahawk missiles 
 You bet.
 
 [00:49:03] Officer X:  
-You launch your weapons, and I'll launch all of mine, and we'll all die.
+You launch your weapons, and I'll launch all of mine,
+
+[00:49:06] Art Bell:  
+Right.
+
+[00:49:06] Officer X:  
+And we'll all die.
 
 [00:49:07] Art Bell:  
 Right.
@@ -947,7 +995,19 @@ I would say he probably came to a point where the more he thought about it, the 
 Maybe he's hoping there'll be some kind of change. I'm not really sure what kind of change can change the hearts and the minds of individuals faced in a crisis situation the way he was at that point. So I'm sitting here trying to think. You know, his motivation might have been to produce some sort of change in procedure or the thinking of the military. He complained about that a limited nuclear war might be possible or is becoming more possible now.
 
 [01:22:11] Caller 3:  
-Yeah, but he was a lieutenant junior grade in the service. You know, coming on the air and saying, "Listen, that's not going to change a thing." They're pretty, you know, military set in its ways. You know, a simply traditional institution, and you know they're going to listen to the general before they listen to Lieutenant JG. So.
+Yeah, but he was a lieutenant junior grade in the service. You know, coming on the air and saying, "Listen, that's not going to change a thing." They're pretty, you know, military's set in its ways.
+
+[01:22:20] Art Bell:  
+Mm-hmm.
+
+[01:22:21] Caller 3:  
+You know, a typically traditional institution, and you know they're going to listen to the general before they listen to Lieutenant JG.
+
+[01:22:27] Art Bell:  
+Mm-hmm.
+
+[01:22:28] Caller 3:  
+So, uh-
 
 [01:22:28] Art Bell:  
 All right. I appreciate your call. Thank you.
