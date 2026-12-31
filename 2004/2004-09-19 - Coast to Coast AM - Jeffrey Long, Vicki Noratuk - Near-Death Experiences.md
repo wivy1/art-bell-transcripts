@@ -179,16 +179,28 @@ Well, the opposite just happened, and she was a wild woman.
 Was she?
 
 [00:25:32] Caller 4 (Tim):  
-Huh.
+Uh-huh.
 
 [00:25:33] Art Bell:  
-Just great big old insight smile, huh?
+Just great big old Enzyte smile, huh?
 
 [00:25:35] Caller 4 (Tim):  
 Oh yeah, and I was really, really happy that night. So can you please upload it, Art, please?
 
 [00:25:41] Art Bell:  
-I don't know. Email me. We'll make a deal. Okay. I'll see you later. Oh man. Well, that was the first reaction of that type that I've heard of so far. Well, the stuff I got. That's the best yet. Well, let's see here. All right, sir. I'm not absolutely certain which one it was, but call your wife. Get her in. Is she in there? She's there. All right. You all have a good night there now. East of the Rockies, you're on the air. Hello.
+I don't know. Email me.
+
+[00:25:42] Caller 4 (Tim):  
+Please.
+
+[00:25:43] Art Bell:  
+We'll make a deal.
+
+[00:25:45] Caller 4 (Tim):  
+Okay.
+
+[00:25:46] Art Bell:  
+I'll see you later. Oh man. Well, that was the first reaction of that type that I've heard of so far. Well, the stuff I got. That's the best yet. Well, let's see here. All right, sir. I'm not absolutely certain which one it was, but call your wife. Get her in. Is she in there? She's there. All right. You all have a good night there now. East of the Rockies, you're on the air. Hello.
 
 [00:26:20] Caller 5 (Mark):  
 Yes, Art.
@@ -986,7 +998,7 @@ No, she doesn't have a visual component to her dream. Rapid eye movement is you 
 Is she ever in the dream state where it would have occurred if she had been sighted?
 
 [01:10:48] Jeffrey Long:  
-Oh, Vicki,
+Vicki? You dream-
 
 [01:10:48] Vicki Noratuk:  
 In my dreams are taste, touch, sound, and smell. I have very vivid dreams, but I just don't have any visual impressions. No light, no colors, nothing.
@@ -1379,7 +1391,7 @@ You were a very troubled young lady.
 Yes.
 
 [01:36:30] Art Bell:  
-Were you very troubled?
+Weren't you? Very troubled.
 
 [01:36:33] Vicki Noratuk:  
 And so this experience healed a lot of that. And she was there to meet me because prior to her death, I did go down and see her. She died 2 years before this, she died in 1971. And she asked my forgiveness before she died, and she said, "I'm off my rocker. I'm off my rocker." And I said, "Yeah, Grandma, I know you are." And so she asked me to forgive her and said that she was sorry for everything that she had done, and that she honestly believed I was Grandpa in a female body. And I told her, "You did some terrible things to me, but I do forgive you," which I honestly did. And she was there, reaching her arms out to me, and she, before she was actually dead, she repented of everything, and she asked me to pray with her, and she said that she wanted God to forgive her for everything. And so then Jesus was there, and He held up His hand and said, "No, you may not go to my father's house now. It is not your time yet."
@@ -1703,10 +1715,22 @@ And that's not unusual, Vicki. The great, great majority of near-death experienc
 Yeah,
 
 [02:02:47] Jeffrey Long:  
-Maybe that. Very well put. You can't retain all that because it is so enormous, and the magnitude of that knowledge is too great.
+Maybe that rings a bell.
+
+[02:02:48] Vicki Noratuk:  
+Very well put.
+
+[02:02:49] Jeffrey Long:  
+You can't retain all that because it is so enormous, and the magnitude
+
+[02:02:53] Vicki Noratuk:  
+It's too big.
+
+[02:02:54] Jeffrey Long:  
+Of that knowledge is too great.
 
 [02:02:55] Art Bell:  
-Yes,
+Yes. Yes.
 
 [02:02:55] Jeffrey Long:  
 We're just not physically with the brain we have able to remember it or retain it.
@@ -2213,7 +2237,19 @@ Okay, I'm going to try and fit someone in. I'm sorry, I haven't been better abou
 Okay,
 
 [02:39:16] Art Bell:  
-Turn your radio off. That's number one. Okay, and I'm going to tell the audience your name is Sharon, and not your last name. Okay, what's up, Sharon?
+Turn your radio off. That's number one.
+
+[02:39:18] Caller 14 (Sharon):  
+Okay, it's off.
+
+[02:39:18] Art Bell:  
+And I'm going to tell the audience your name is Sharon,
+
+[02:39:21] Caller 14 (Sharon):  
+Okay.
+
+[02:39:21] Art Bell:  
+And not your last name. Okay, what's up, Sharon?
 
 [02:39:24] Caller 14 (Sharon):  
 Hi, I was calling because of the near-death experience I had in 1974.

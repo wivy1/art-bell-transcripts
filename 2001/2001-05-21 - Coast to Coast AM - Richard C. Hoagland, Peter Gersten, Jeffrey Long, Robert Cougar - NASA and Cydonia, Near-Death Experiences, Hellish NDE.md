@@ -211,6 +211,9 @@ Right.
 [00:13:51] Richard C. Hoagland:  
 This was accomplished at the end of last week by April 19th, and the data released on that date.
 
+[00:13:59] Art Bell:  
+So-
+
 [00:13:59] Richard C. Hoagland:  
 And there's nothing, Art, on any NASA website.
 
@@ -662,7 +665,13 @@ Because the ocean rise and fall, as Linda correctly pointed out on Friday, from 
 Right.
 
 [00:39:17] Richard C. Hoagland:  
-So the last time the ocean was that low, Nicks tells me, was, get this, hold on to your hats, folks, 65 million years ago by conventional geological dating.
+So the last time the ocean was that low, Nicks tells me, was, get this, hold on to your hats, folks, 65 million years ago-
+
+[00:39:29] Art Bell:  
+Gosh.
+
+[00:39:29] Richard C. Hoagland:  
+By conventional geological dating.
 
 [00:39:30] Art Bell:  
 That's close to the dinos, right?
@@ -671,7 +680,7 @@ That's close to the dinos, right?
 That's dinosaur time. All right.
 
 [00:39:34] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [00:39:34] Richard C. Hoagland:  
 So the only other thing that the fallback position is, if we're looking at a catastrophic model, if we're looking at pole shifts, we're looking at Rand Flem-Ath, Charles Hapgood, Einstein, etc. If there had been a major event in the last few thousand years, that plateau could have sunk en masse through some geology that most geophysics is not currently familiar with to that depth, but only if it was a geophysics we're not familiar with. So this is looking more and more like the infamous A word.
@@ -1304,10 +1313,16 @@ Yes.
 Okay.
 
 [01:36:37] Robert Cougar:  
-But now I probably couldn't have added two and two together. It was like a different kind of emotional logic had come into being with me that I never quite experienced before. Either having to deal with what was going on. I was in what I call fast thought time. There was a lot of stuff to process. There was more than one conversation going on at the same time, and I could read all of those conversations. I understood the processes, and I, you know what I mean. I was going in parallel with the different things happening and understanding it all. It was not overwhelming from that standpoint of not being able to capture it all. You know, I wasn't trying to capture it, but it was thrust on. Right.
+But now I probably couldn't have added two and two together. It was like a different kind of emotional logic had come into being with me that I never quite experienced before. Either having to deal with what was going on. I was in what I call fast thought time. There was a lot of stuff to process. There was more than one conversation going on at the same time, and I could read all of those conversations. I understood the processes, and I, you know what I mean. I was going in parallel with the different things happening and understanding it all. It was not overwhelming from that standpoint of not being able to capture it all.
+
+[01:37:16] Art Bell:  
+All right.
+
+[01:37:16] Robert Cougar:  
+You know, I wasn't trying to capture it, but it was thrust on-
 
 [01:37:19] Art Bell:  
-Gotcha.
+All right. Gotcha.
 
 [01:37:20] Robert Cougar:  
 Yeah.
@@ -1747,10 +1762,10 @@ Yeah, hello. I'd like to comment on the last interview by Patch Adams. He seemed
 Even angry.
 
 [02:25:52] Caller 3:  
-It was. It was. It was. It was sad. I felt like saying when I heard that that other guy on the radio talk to you, I almost thought like maybe when he mentioned about mechanics, maybe he should be maybe he should put a website that says Stop Gearhead.com. Well,
+It was. It was. It was. It was sad. I felt like saying when I heard that that other guy on the radio talk to you, I almost thought like maybe when he mentioned about mechanics, maybe he should be maybe he should put a website that says Stop Gearhead.com.
 
 [02:26:09] Art Bell:  
-you know, it's interesting the reaction that came to the Patch Adams interview, both positive and negative, and that's all I got, by the way, was positive and negative people who completely identified with him in every way, and those who reacted as that caller did, and found him to be bitter, angry, and to some degree, I suppose you might suggest that that's exactly what he was, bitter and angry, that he's been fighting this fight for so long and he's fed up with it, and he's had it, and he just let it go, he just let it rip, which was fine. I let him do that, and that's what I do with guests here generally. I let them go, I let them say what they want to say, and I want I let them deliver the message they want to deliver, and most notably, I don't try to save them from themselves. If you follow me, west of the Rockies, you're on the air. Good morning.
+Well, you know, it's interesting the reaction that came to the Patch Adams interview, both positive and negative, and that's all I got, by the way, was positive and negative people who completely identified with him in every way, and those who reacted as that caller did, and found him to be bitter, angry, and to some degree, I suppose you might suggest that that's exactly what he was, bitter and angry, that he's been fighting this fight for so long and he's fed up with it, and he's had it, and he just let it go, he just let it rip, which was fine. I let him do that, and that's what I do with guests here generally. I let them go, I let them say what they want to say, and I want I let them deliver the message they want to deliver, and most notably, I don't try to save them from themselves. If you follow me, west of the Rockies, you're on the air. Good morning.
 
 [02:27:06] Caller 4 (Todd):  
 Hi. Yes, I'd like to tell Art Bell in five minutes.
@@ -1846,10 +1861,10 @@ Yes, I have a hand like Phil Keaggy's. I'm missing the middle finger half of it.
 I see.
 
 [02:34:51] Caller 4 (Todd):  
-So, but the whole experience has enhanced my life quite a bit. I feel like I'm more in tune with some spiritual things going on around me in the spiritual realm. Well,
+So, but the whole experience has enhanced my life quite a bit. I feel like I'm more in tune with some spiritual things going on around me in the spiritual realm.
 
 [02:35:04] Art Bell:  
-that's what everybody who's had an NDE says.
+Well, that's what everybody who's had an NDE says.
 
 [02:35:07] Caller 4 (Todd):  
 It's true. It's absolutely true. And I'm a Bible believing, you know, person. And I'm actually on my eighth time through the Bible, reading it from cover to cover. And I believe that that experience was something that maybe God wanted it to happen. You know, for a reason.
@@ -2113,10 +2128,10 @@ Right.
 Late this afternoon, we had a beautiful blue sky, and then someone saw fit to decorate it with chemtrails.
 
 [02:45:06] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:45:06] Caller 8 (Mary):  
-I'm really mad because why don't they just leave it alone? It's definitely not commercial airline pass.
+I'm really mad because why don't they just leave it alone? It's definitely not commercial airline paths, because-
 
 [02:45:13] Art Bell:  
 Well, you're not mad. That that draws to mind mental images of foam and spittle dropping from your mouth. You're angry.
@@ -2290,7 +2305,7 @@ And it was going up the river and was on Eglin Air Force Base there, and there w
 No, no.
 
 [02:57:07] Caller 11 (Kim):  
-So I'm just wondering that was a forerunner to of stealth or,
+So I'm just wondering that was a forerunner to a stealth, or-
 
 [02:57:12] Art Bell:  
 I would have no way of knowing, but I wouldn't think that propeller technology would have any relationship to stealth. Although I suppose they could be.
@@ -2602,10 +2617,10 @@ Right.
 And I don't know what I am. Really, I don't know what I am. I do think there is a creative force, a God force. And that's about as far as I can go.
 
 [03:06:14] Caller 14 (Kathy):  
-Well, I do hear your heart crying out for the truth, and if you could just give me 30 seconds, I just want to tell you something. This is very simple. Forget everything you've ever heard, especially what the Christians have said. I'm going to be real brief. God is holy. Satan is evil. Adam and Eve used their free will to choose to do the one thing God warned them not to do. God, being a God of justice, had to follow through with the penalty of death, but being a God of mercy, did not want them to have eternal death. Became a man, lived a holy life, and died for us, because we are their children. We inherited their sin. But
+Well, I do hear your heart crying out for the truth, and if you could just give me 30 seconds, I just want to tell you something. This is very simple. Forget everything you've ever heard, especially what the Christians have said. I'm going to be real brief. God is holy. Satan is evil. Adam and Eve used their free will to choose to do the one thing God warned them not to do. God, being a God of justice, had to follow through with the penalty of death, but being a God of mercy, did not want them to have eternal death. Became a man, lived a holy life, and died for us, because we are their children. We inherited their sin. So that we-
 
 [03:06:50] Art Bell:  
-What? But you know what an insidious plan for us. In other words, the God you speak of, on the one hand, gives us paradise, and then gives us free will, and tempts us. He would have to know, since he is God, beyond our ability to resist. Crunch, big bite of apple, and out of the pool, everybody. Right. It just, I don't know. The whole story never quite clicked with me for some reason. That's my problem. It just doesn't quite click with me. Such an all-knowing, all being, all loving God would know exactly the twisted little scenario that he's setting up for mankind, wouldn't he, or shouldn't he? And that's just one of the little problems that I have with it all. West of the Rockies, You're on the air. Hello.
+But what? But you know what an insidious plan for us. In other words, the God you speak of, on the one hand, gives us paradise, and then gives us free will, and tempts us. He would have to know, since he is God, beyond our ability to resist. Crunch, big bite of apple, and out of the pool, everybody. Right. It just, I don't know. The whole story never quite clicked with me for some reason. That's my problem. It just doesn't quite click with me. Such an all-knowing, all being, all loving God would know exactly the twisted little scenario that he's setting up for mankind, wouldn't he, or shouldn't he? And that's just one of the little problems that I have with it all. West of the Rockies, You're on the air. Hello.
 
 [03:07:50] Caller 15 (Bobby):  
 Hello. This is Bobby in San Diego.

@@ -59,7 +59,7 @@ That you're to be able to tell their story from their perspective, to be able to
 By definition, of course.
 
 [00:15:01] Jaime Shandera:  
-By definition, and disinformation is a very big part of that process. And one of the things we had to learn early on was that disinformation will always be there. It is standard operating procedure. And so what you have to do is you can never ever take straight out of face value anything from an intelligent person.
+By definition, and disinformation is a very big part of that process. And one of the things we had to learn early on was that disinformation will always be there. It is standard operating procedure. And so what you have to do is you can never ever take straight out of face value anything from an intelligent person. An intelligence person.
 
 [00:15:24] Art Bell:  
 All right, Jaime. The guard against this in America is supposed to be the press, the newspapers, the investigative broadcast media, and so forth and so on. Has the press fulfilled its duty in this over the years, as the ongoing examination of Roswell and not just Roswell, but what goes beyond Roswell, contact with alien beings, recovered crash debris, and so forth and so on, is concerned? Has the press done its job?
@@ -1280,7 +1280,19 @@ That's correct.
 All right, let's try and pick up the story now and develop it from, the doctor. In other words, we know what we've laid out what happened.
 
 [02:04:57] Jaime Shandera:  
-All right, now there's still one individual that was in that room that we haven't accounted for yet. And that would be the low man on the totem pole. He was a warrant officer and he was a weather officer, and he was insinuated into the picture at the point of the cover story. Insinuated into the In other words, he had no reason to be there or anything else. But he was on the late shift, meaning that the other personnel had gone home.
+All right, now there's still one individual that was in that room that we haven't accounted for yet.
+
+[02:05:01] Art Bell:  
+And that would be?
+
+[02:05:02] Jaime Shandera:  
+That would be the low man on the totem pole. He was a warrant officer and he was a weather officer, and he was insinuated into the picture at the point of the cover story.
+
+[02:05:14] Art Bell:  
+Insinuated into the picture?
+
+[02:05:15] Jaime Shandera:  
+Insinuated. In other words, he had no reason to be there or anything else. But he was on the late shift, meaning that the other personnel had gone home.
 
 [02:05:25] Art Bell:  
 Yes.

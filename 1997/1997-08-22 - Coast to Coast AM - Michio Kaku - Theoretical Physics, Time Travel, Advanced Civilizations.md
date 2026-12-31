@@ -350,7 +350,19 @@ That's all wrong. Most of these textbooks for kids are written by science hacks 
 Yes.
 
 [00:42:25] Michio Kaku:  
-I mean, you couldn't pass elementary school till you told the teacher that a straight line is the shortest distance between two points. Right. Well, that's wrong. That's not correct at all. Take a sheet of paper and mark two points, and then fold the sheet of paper so that the two points touch each other. The shortest distance between two points is a wormhole. If you have access to the third dimension, and you can bend a two-dimensional sheet of paper in the third dimension. So once you have access to a higher dimension, it's child's play to drill a hole through space and wind up on the other side of the universe. Now this is why, by the way, we now believe that time travel may be a real possibility. I was in London last year, and Stephen Hawking at the same time made a formal announcement that he now believes that time machines are in fact possible. And the Sunday London Times quoted Stephen Hawking, quoted me, and mentioned my book Hyperspace, which has a whole chapter explaining how time machines could be consistent with the laws of physics. However, as I was also very careful to point out the Sunday London Times, the energy necessary to open up a hole in time is really for a Type II or a Type III civilization.
+I mean, you couldn't pass elementary school till you told the teacher that a straight line is the shortest distance between two points.
+
+[00:42:31] Art Bell:  
+Right.
+
+[00:42:31] Michio Kaku:  
+Well, that's wrong. That's not correct at all. Take a sheet of paper and mark two points, and then fold the sheet of paper
+
+[00:42:39] Art Bell:  
+Uh-huh.
+
+[00:42:39] Michio Kaku:  
+So that the two points touch each other. The shortest distance between two points is a wormhole. If you have access to the third dimension, and you can bend a two-dimensional sheet of paper in the third dimension. So once you have access to a higher dimension, it's child's play to drill a hole through space and wind up on the other side of the universe. Now this is why, by the way, we now believe that time travel may be a real possibility. I was in London last year, and Stephen Hawking at the same time made a formal announcement that he now believes that time machines are in fact possible. And the Sunday London Times quoted Stephen Hawking, quoted me, and mentioned my book Hyperspace, which has a whole chapter explaining how time machines could be consistent with the laws of physics. However, as I was also very careful to point out the Sunday London Times, the energy necessary to open up a hole in time is really for a Type II or a Type III civilization.
 
 [00:43:40] Art Bell:  
 Might I ask this? There are many, many, many people who speak of something called zero-point energy. That energy that they speculate is all around us, and all we need to do is figure out how to tap it properly. Is that within the realm of possibility?
@@ -386,7 +398,13 @@ Yeah, but their DNA, if they even have DNA, is going to be so different from our
 Okay, then short of a Stargate as the one in the movie on Earth, we've got if we want to travel in time, really travel or really go a good distance, we've got to get to a black hole. What is the closest black hole we have thus far identified?
 
 [00:48:34] Michio Kaku:  
-Well, just last year we discovered the first, and that was M87 and NGC 4258, the very first black hole. They're very far away, on the order of 30 to 50 million light years away. However, they are just the first ones to be discovered because they're so big. They're galactic in size. They weigh about 1 million suns. However, in our own Milky Way, we now believe, and this was just announced by NASA, by the way, we now believe in the center of our own Milky Way there could be a black hole, and there could be ones even close to the Earth. Okay, but like I said, if you have a power of a Type II civilization, like the Federation of planets, which is a very typical Type II civilization, you'd be able to harness the power of the star on the Earth. Okay, maybe that's what the dilithium crystals do for Captain Kirk. Right. The point is that they, by definition, have 1 quadrillion times more energy than our greatest machines, by definition. Okay, and for them, it's child's play for them to just simply open up holes in space and time.
+Well, just last year we discovered the first, and that was M87 and NGC 4258, the very first black hole. They're very far away, on the order of 30 to 50 million light years away. However, they are just the first ones to be discovered because they're so big. They're galactic in size. They weigh about 1 million suns. However, in our own Milky Way, we now believe, and this was just announced by NASA, by the way, we now believe in the center of our own Milky Way there could be a black hole, and there could be ones even close to the Earth. Okay, but like I said, if you have a power of a Type II civilization, like the Federation of planets, which is a very typical Type II civilization, you'd be able to harness the power of the star on the Earth. Okay, maybe that's what the dilithium crystals do for Captain Kirk, right?
+
+[00:49:22] Art Bell:  
+Mm-hmm.
+
+[00:49:23] Michio Kaku:  
+The point is that they, by definition, have 1 quadrillion times more energy than our greatest machines, by definition. Okay, and for them, it's child's play for them to just simply open up holes in space and time.
 
 [00:49:37] Art Bell:  
 But I seem to recall that in the use of that sort of technology, they could not go into warp anywhere near a planet, or it would be destroyed. So how would it be used upon a planet?
@@ -724,7 +742,25 @@ All right, back now to my guest, Dr. Michio Kaku and Dr. We've just had Los Ange
 Okay, a Type Zero civilization is one like ours that uses dead plants or oil for energy. But a Type One civilization, which is about maybe 200 years away from us, is a truly planetary civilization that can control the weather, mine the oceans, control earthquakes. A Type Two civilization is stellar. They can ignite stars and play with stars, just like the Federation of planets on Star Trek. So Star Trek is a typical Type Two civilization. A type three civilization is galactic. They can control not just individual stars, but star clusters. And the Borg or the Foundation would be a typical type three civilization, or like in Star Wars with the Empire. We are type zero. However, you know, we aspire to be type one, and maybe one day we'll attain type two or even type three status.
 
 [01:24:23] Art Bell:  
-Perhaps. Here's a fact, Doctor. When I was a kid, I had an ant farm. I watched those little critters for a while, and then let them go. Was more interested in playing Doctor with a little blonde girl down the street than mating with an ant. However, this does not obviate the possibility that one of my fellow man, for reasons of his own, may be intensely involved in the study of those tiny creatures for a range of reasons, including biological, genetic, interactive, etc. We should not get into the trap of applying our own reasoning and motivations to others, no matter what class civilization they, in quotes, represent.
+Perhaps.
+
+[01:24:24] Michio Kaku:  
+Perhaps.
+
+[01:24:24] Art Bell:  
+Here's a fax. Doctor, when I was a kid, I had an ant farm. I watched those little critters for a while, and then-
+
+[01:24:32] Michio Kaku:  
+Mm-hmm.
+
+[01:24:33] Art Bell:  
+Then let them go.
+
+[01:24:34] Michio Kaku:  
+Mm-hmm.
+
+[01:24:34] Art Bell:  
+Was more interested in playing doctor with a little blonde gal down the street than mating with an ant. However, this does not obviate the possibility that one of my fellow man, for reasons of his own, may be intensely involved in the study of those tiny creatures for a range of reasons, including biological, genetic, interactive, etc. We should not get into the trap of applying our own reasoning and motivations to others, no matter what class civilization they, in quotes, represent.
 
 [01:25:03] Michio Kaku:  
 Mm-hmm, right. But as a physicist, I also realize that if a Type II civilization were to probe nearby star systems, there's so many, so many potential ant colonies, right?
@@ -891,7 +927,19 @@ Well, I wonder, from a societal point of view, if something like that occurred, 
 Here we go once again, Dr. Kaku. We were talking about Cassini, and I asked, "Well, if it blew up or something, the worst happened. A couple hundred thousand people died. Whatever, what would that do to us? I recall the setback when the shuttle Challenger blew up. We damn near gave up the space program. We didn't, but we considered it. This would probably cause us to think very hard about venturing forth, wouldn't it?
 
 [01:38:24] Michio Kaku:  
-That's right. That's why I think we have to save the space program from itself. We have to save the space program from the NASA bureaucrats who think that we can shoot plutonium into outer space and not have to worry about the consequences of these things. My professors were the ones who created plutonium. Most of the nuclear arsenal of the United States were made by my professors, and they always told me that you have to handle the stuff with extreme caution. Extremely radioactive. A particle that you can't even see will cause you lung cancer. Right. And unfortunately, some of my professors actually died because of exposure to radiation because they were careless, okay. But they always impressed upon me how dangerous radiation is, and if you let it get out of hand. And when I was in Russia last year, talking to Russian physicists, I saw what actually happened when they let radiation loose on whole cities, whole populations were irradiated in Russia. And I think the Cassini thing is a very bad idea. And I would even suggest that people write President Clinton, and urge him to cancel this mission. You know, Saturn is not going to go away. I want to explore Saturn. I'm a physicist. I would love to have pictures of Saturn and the rings and so on and so forth. But it's not going to go away. And if we lose Cassini and we lose a city, or if we irradiate a region of the world with plutonium, that's the end of the space program, and that would be a tremendous tragedy. It would be a backlash.
+That's right. That's why I think we have to save the space program from itself. We have to save the space program from the NASA bureaucrats who think that we can shoot plutonium into outer space and not have to worry about the consequences of these things. My professors were the ones who created plutonium. Most of the nuclear arsenal of the United States were made by my professors, and they always told me that you have to handle the stuff with extreme caution.
+
+[01:38:50] Art Bell:  
+Mm.
+
+[01:38:50] Michio Kaku:  
+Extremely radioactive. A particle that you can't even see will cause you lung cancer.
+
+[01:38:55] Art Bell:  
+Right.
+
+[01:38:55] Michio Kaku:  
+And unfortunately, some of my professors actually died because of exposure to radiation because they were careless, okay. But they always impressed upon me how dangerous radiation is, and if you let it get out of hand. And when I was in Russia last year, talking to Russian physicists, I saw what actually happened when they let radiation loose on whole cities, whole populations were irradiated in Russia. And I think the Cassini thing is a very bad idea. And I would even suggest that people write President Clinton, and urge him to cancel this mission. You know, Saturn is not going to go away. I want to explore Saturn. I'm a physicist. I would love to have pictures of Saturn and the rings and so on and so forth. But it's not going to go away. And if we lose Cassini and we lose a city, or if we irradiate a region of the world with plutonium, that's the end of the space program, and that would be a tremendous tragedy. It would be a backlash.
 
 [01:39:46] Art Bell:  
 I am told that only a few years more would bring the ability, even in deep space, to collect enough energy with solar technology to accomplish the same thing. Anyway, is that right?
@@ -990,10 +1038,22 @@ Possibly, if the origin of life is just within the solar system, then it's just 
 In which case they'd regard us more kindly, in all probability.
 
 [01:47:33] Michio Kaku:  
-In some sense, yes. Take a look at what made us intelligent. We became intelligent because we have an opposable thumb that allows us to manipulate tools. We have stereo vision. We're predators, and predators are smarter than prey. And by having stereo vision and an opposable thumb and a language, those are the three ingredients that allowed us to become intelligent. So, in outer space, we expect alien beings to have tentacles, maybe, or thumbs of some sort, stereo eyes of some sort, and a language communication by which they can transmit culture and science. But other than that, that's all you really need for the creation of intelligent life in outer space. Those three things. So they don't have to look like us. And when I see pictures of aliens from outer space, they look too similar to us with eyes, nose, mouth, shoulders, jaws, torso, legs, arms, so on and so forth, in exact proportion as a small ape. So I tend to frown upon that because if I were to see a picture of a lobster, I'd say, My God, that looks more realistic to me than something that looks so obviously like a human being. However, if panspermia turns out to be true, then perhaps eyes, nose, face, chin, shoulders, or so, in the exact proportion of an ape, may turn out to be more universal.
+In some sense, yes. Take a look at what made us intelligent. We became intelligent because we have an opposable thumb that allows us to manipulate tools. We have stereo vision. We're predators, and predators are smarter than prey. And by having stereo vision and an opposable thumb and a language, those are the three ingredients that allowed us to become intelligent. So, in outer space, we expect alien beings to have tentacles, maybe, or thumbs of some sort, stereo eyes of some sort, and a language communication by which they can transmit culture and science. But other than that, that's all you really need for the creation of intelligent life in outer space. Those three things. So they don't have to look like us. And when I see pictures of aliens from outer space, they look too similar to us with eyes, nose, mouth, shoulders, jaws, torso, legs, arms, so on and so forth, in exact proportion as a small ape. So I tend to frown upon that because if I were to see a picture of a lobster, I'd say, My God, that looks more realistic to me than something that looks so obviously like a human being. However, if panspermia turns out to be true, then perhaps eyes, nose, face, chin, shoulders,
+
+[01:48:47] Art Bell:  
+Common.
+
+[01:48:47] Michio Kaku:  
+Torso, in the exact proportion of an ape, may turn out to be more universal.
 
 [01:48:52] Art Bell:  
-All right. If I might, back to space for a second. If you were to go back in time through a wormhole, this is a fact. Every time you went back, you would alter that evolution.
+All right. Back-
+
+[01:48:53] Michio Kaku:  
+However-
+
+[01:48:54] Art Bell:  
+If I might, back to space for a second. If you were to go back in time through a wormhole, this is a fact. Every time you went back, you would alter that evolution.
 
 [01:49:02] Michio Kaku:  
 That's right.
@@ -1524,10 +1584,28 @@ Well, actually, we have a theory of that now. Before, it was very embarrassing a
 Right.
 
 [02:38:21] Michio Kaku:  
-We now believe this is called the inflationary universe theory, which again is part of this hyperspatial theory that I'm talking about. That the universe came out of nothing. That out of nothing came something. And think of boiling water. When water just begins to boil, bubbles form, and these bubbles begin to expand very rapidly, and then you get boiling water. Right. Well, we don't think that there was cosmic nothing, the capital N in the beginning. But bubbles began to form, and because of the quantum principle, because of uncertainty, you know, you cannot have pure nothing. You have to have some something, and these bubbles begin to grow rapidly and begin to create whole universes. Okay, so this theory comes out of MIT, and in fact, Alan Guth, who's a friend of mine, is the creator of this theory, and he's actually calculated what it would take to create universes, even in your basement. He's actually done the calculation, believe it or not, what it would take to create a small Big Bang in your basement. And I asked him once whether or not you get killed doing this. Yeah. And he said, "Well, yes, yes, yes. There is a small aftereffect; would be about the equivalent of a hydrogen bomb. However, if you had enough energy, so
+We now believe this is called the inflationary universe theory, which again is part of this hyperspatial theory that I'm talking about. That the universe came out of nothing. That out of nothing came something. And think of boiling water. When water just begins to boil, bubbles form,
+
+[02:38:39] Art Bell:  
+Yes.
+
+[02:38:39] Michio Kaku:  
+And these bubbles begin to expand very rapidly, and then you get boiling water.
+
+[02:38:44] Art Bell:  
+Right.
+
+[02:38:44] Michio Kaku:  
+Well, we now think that there was cosmic nothing, the capital N in the beginning. But bubbles began to form, and because of the quantum principle, because of uncertainty, you know, you cannot have pure nothing. You have to have some something, and these bubbles begin to grow rapidly and begin to create whole universes. Okay, so this theory comes out of MIT, and in fact, Alan Guth, who's a friend of mine, is the creator of this theory, and he's actually calculated what it would take to create universes, even in your basement. He's actually done the calculation, believe it or not, what it would take to create a small Big Bang in your basement. And I asked him once whether or not you get killed doing this.
+
+[02:39:24] Art Bell:  
+Yeah.
+
+[02:39:25] Michio Kaku:  
+And he said, "Well, yes, yes, yes. There is a small aftereffect; would be about the equivalent of a hydrogen bomb." However, if you had enough energy, and again-
 
 [02:39:33] Art Bell:  
-Even the neighborhood should be concerned.
+So even the neighborhood should be concerned.
 
 [02:39:35] Michio Kaku:  
 That's right. And again, we come back to the same thing. You could do all sorts of paranormal feats of magic, you know, as Arthur C. Clarke once said, any sufficiently advanced technology is indistinguishable from magic.
@@ -1536,7 +1614,7 @@ That's right. And again, we come back to the same thing. You could do all sorts 
 Right.
 
 [02:39:48] Michio Kaku:  
-But it takes energy-an enormous concentration of energy-and Professor Guth at MIT has calculated it would take about 1 trillion degrees of energy concentrated into a little ball to create one of these bubbles, right, in your own basement. Okay, and again, this is something that a Type II civilization would consider easy, but for us, it's mind-boggling. I mean, who can create a trillion trillion degrees in your basement, right? that's hotter than a supernova, for example.
+But it takes energy-an enormous concentration of energy-and Professor Guth at MIT has calculated it would take about a trillion trillion degrees of energy concentrated into a little ball to create one of these bubbles, right, in your own basement. Okay, and again, this is something that a Type II civilization would consider easy, but for us, it's mind-boggling. I mean, who can create a trillion trillion degrees in your basement, right? that's hotter than a supernova, for example.
 
 [02:40:16] Art Bell:  
 Oh yes.
@@ -1557,13 +1635,19 @@ Well, I would have added, in this universe, we appreciate his sort of fellow ver
 I see.
 
 [02:41:19] Art Bell:  
-First-time caller line. You're on the air with Doctor Kaku. Hello. Hello. Hello. Hello.
+First-time caller line. You're on the air with Doctor Kaku. Hello.
+
+[02:41:23] Caller 6:  
+Hello.
+
+[02:41:25] Art Bell:  
+Hello? Hello?
 
 [02:41:25] Caller 6:  
 Hello.
 
 [02:41:26] Art Bell:  
-Go ahead.
+Hello? Hello? Go ahead.
 
 [02:41:27] Caller 6:  
 My question for the Doctor is: Has any studies been done about reflection points in the universe? Say that. Say, if you're looking yourself in the mirror, what you're actually seeing isn't that second; it's like a trillionth of a second ago. So, my question is: Is there any points in space where we can see or listen to the Earth as it was 10,000 years ago?
@@ -1710,13 +1794,13 @@ It would also be invented probably along with a replicator.
 Yeah. Right. However, you know, Larry Krauss, who wrote the book "The Physics of Star Trek," you know, he's a friend of mine, and he and I both agree that the transporter we haven't got a clue really. With warp drive, we have a theory. You know. You just need dilithium crystals and ten to the nineteen billion electron volts. But with transporters, we don't even know how to start with a transporter. It seems so simple, right? You see it on television every night, right?
 
 [02:50:27] Art Bell:  
-Oh yes, reruns.
+Oh yes.
 
 [02:50:28] Michio Kaku:  
-But unfortunately, we physicists don't got a clue as to how to do it.
+Reruns. But unfortunately, we physicists don't got a clue as to how to do it.
 
 [02:50:31] Art Bell:  
-All right, gotcha. Well, to the Rockies, you're on the air with Dr. Kaku. Hello.
+All right, gotcha. West of the Rockies, you're on the air with Dr. Kaku. Hello.
 
 [02:50:36] Caller 9 (Robert):  
 Good morning, Mr. Bell. This is Robert in the San Joaquin Valley in the shaky state of California that moves northward at the rate that the average fingernail grows.

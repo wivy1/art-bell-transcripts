@@ -416,10 +416,10 @@ Exactly.
 What hit you?
 
 [00:27:47] Stan Romanek:  
-After the second sighting, well, you know,
+After the second sighting, well, you know, after-
 
 [00:27:51] Art Bell:  
-After, during the second sighting, it says here that something beamed your vehicle.
+No, during the second sighting, it says here that something beamed your vehicle.
 
 [00:27:58] Stan Romanek:  
 That was actually the last sighting.
@@ -602,7 +602,7 @@ Somebody called up and just I never heard this voice before, but they said, "Wel
 Yeah.
 
 [00:33:49] Stan Romanek:  
-And he goes, "well, if you value your existence, I would probably forget about the whole thing." At that point, I got pretty tight with the gentleman, and gentleman, any.
+And he goes, "well, if you value your existence, I would probably forget about the whole thing." At that point, I got pretty irate with the gentleman, and he-
 
 [00:33:58] Art Bell:  
 If you value your existence.
@@ -1289,7 +1289,13 @@ Okay, this is a very well known principle in biofeedback. Now, in my own brain r
 The only paranormal experiences I've ever had are when I wasn't even expecting them nor trying.
 
 [01:06:29] Neil Slade:  
-Exactly. That is exactly correct. Now, exactly.
+Exactly.
+
+[01:06:29] Art Bell:  
+That is exactly correct. Now-
+
+[01:06:31] Neil Slade:  
+Exactly.
 
 [01:06:32] Art Bell:  
 Now I have sat here in previous programs that we've done, and I've tried telekinesis really hard. In fact, I put a pen and stood a pen on my desk straight up vertically, and I sat here, Neil, so hard, scrunching my face up in concentration, so hard, trying to put a push on the top of that pen, just enough to tip that pen over on my desk. Scrunching my face so hard, you'd think I was sitting on the can, you know, trying to get something done, and it didn't budge. I mean, it just didn't budge. But maybe there's another approach, the one you're talking about.
@@ -1478,10 +1484,10 @@ Right.
 Anyway, so one of the most effective methods that we learned for jump-starting this creative, intelligent part of the brain was to visualize this amygdala switch, one inch inside each temple.
 
 [01:16:00] Art Bell:  
-Right. And
+Right.
 
 [01:16:00] Neil Slade:  
-You visualize it like it's the light switch on your wall.
+And you visualize it like it's the light switch on your wall.
 
 [01:16:03] Art Bell:  
 Yes.
@@ -1535,16 +1541,22 @@ Yes. Well, all getting around to my UFO experience, ultimately, the conversation
 You finally have been initiated.
 
 [01:20:26] Neil Slade:  
-Finally, been yes. But anyway, you know, I say a lot of things on the website about brain self control. That's what I teach. That's what the books and the music and the website are about. Now people can gain control over their own brain and behavior so that life works. And I couldn't keep doing it unless I didn't constantly, unless I was getting reinforcing encouragement from people who were giving me evidence that this in fact was possible and that they were doing it. So tonight, for example, here's a letter from Katie, age 17. Well, I have never met. I'm not paying her to write me this. I, you know, why on earth would she write this unless she had an experience? She wrote to me. She says, "Your page opened the doors to the hidden ecstasy that was in prison for all these years. All my life, and even in my childhood, I was mostly exposed to the evils of other people in this world. Things seemed dark and dreary all my life, and whenever I would make a mistake, I beat myself up for it. Last year, I had a near breakup with my friend, and it hurt me pretty bad. And this past summer, I was put under much stress, and I was mentally damaged because of it. Until now, when I clicked forward, a wonderful feeling rushed over me like rapids of light and warmth. I began to laugh nonstop for about five to ten minutes. I felt so full of light; I just wanted to hug everyone. It's how my friend once described being on the ecstasy drug times one million. I'm still feeling it now. It is so overwhelming. Sometimes I want to break down and cry. It's so beautiful. Thank you so much for getting this info out. It helps so many people, and it helped me."
+Finally, been yes. But anyway, you know, I say a lot of things on the website about brain self control. That's what I teach. That's what the books and the music and the website are about. Now people can gain control over their own brain and behavior so that life works. And I couldn't keep doing it unless I didn't constantly, unless I was getting reinforcing encouragement from people who were giving me evidence that this in fact was possible and that they were doing it. So tonight, for example, here's a letter from Katie, age 17. Well, I have never met. I'm not paying her to write me this. I, you know, why on earth would she write this unless she had an experience? She wrote to me. She says, "Your page opened the doors to the hidden ecstasy that was in prison for all these years. All my life, and even in my childhood, I was mostly exposed to the evils of other people in this world. Things seemed dark and dreary all my life, and whenever I would make a mistake, I beat myself up for it. Last year, I had a near breakup with my friend, and it hurt me pretty bad. And this past summer, I was put under much stress, and I was mentally damaged because of it. Until now, when I clicked forward, a wonderful feeling rushed over me like rapids of light and warmth. I began to laugh nonstop for about five to ten minutes. I felt so full of light; I just wanted to hug everyone. It's how my friend once described being on the ecstasy drug times one million. I'm still feeling it now. It is so overwhelming. Sometimes I want to break down and cry. It's so beautiful. Thank you so much for getting this info out. It helps so many people, and it helped me." So-
 
 [01:22:13] Art Bell:  
 Yeah, I mean it works. It works.
 
 [01:22:15] Neil Slade:  
-It and I think the thing that makes a difference is
+It- and I think the thing that makes a difference is that-
 
 [01:22:19] Art Bell:  
-Now I experience it for the most part briefly. Yeah, Neil, when you take me through it, and you take everybody through it, it really works. I really feel it, but it doesn't last for me. It's like a little tickle does you, and then unless you do it, you can repeatedly do it. But it's not a lasting. It's not like the switch stays forward for 24 hours.
+Now I experience it for the most part briefly.
+
+[01:22:23] Neil Slade:  
+Yeah.
+
+[01:22:24] Art Bell:  
+Neil, when you take me through it, and you take everybody through it, it really works. I really feel it, but it doesn't last for me. It's like a little tickle does you, and then unless you do it, you can repeatedly do it. But it's not a lasting. It's not like the switch stays forward for 24 hours.
 
 [01:22:43] Neil Slade:  
 Yes, absolutely. It's you know there's a big wide variance in the responses that people come that I've come to observe. Some people they're sort of like on the cusp of a big change, and if you just tell them where to focus their concentration,
@@ -1832,10 +1844,10 @@ What's probably, you know, I think, and I thought about this the other day. How 
 Isn't that very dangerous, or could be very dangerous?
 
 [01:46:53] Neil Slade:  
-Well, I'm not recommending it. I'm saying this may be the only possible way for someone to know. Now, in the when
+Well, I'm not recommending it. I'm saying this may be the only possible way for someone to know. Now, in the-
 
 [01:47:00] Art Bell:  
-When you do that, may I ask a question about that? Since you've done research in this area, when you go into, and I have considered myself trying a sensory deprivation chamber.
+What- when you do that, may I ask a question about that? Since you've done research in this area, when you go into, and I have considered myself trying a sensory deprivation chamber.
 
 [01:47:13] Neil Slade:  
 Uh-huh. I have done that.
@@ -2006,7 +2018,7 @@ Yes. Well, you know the one thing this particular Davis laboratory was finding, 
 Right.
 
 [01:59:39] Neil Slade:  
-However, once you start stepping up the frequencies, okay, and they were talking about millions of cycles per second, you can then decrease the wattage, and the frequency will then go fault will then go much further.
+However, once you start stepping up the frequencies, okay, and they were talking about millions of cycles per second, you can then decrease the wattage, and the frequency will then go much further.
 
 [01:59:56] Art Bell:  
 Right.

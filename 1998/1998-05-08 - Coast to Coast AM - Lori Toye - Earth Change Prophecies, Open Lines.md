@@ -50,10 +50,16 @@ What had you done? I mean, I know when I have a dream, when I wake up in the mor
 It was very much consecutively. It was a reoccurring dream. I had it about three times, and it was very interesting because I guess this is the way I could explain it. It was like an infusion.
 
 [00:07:25] Art Bell:  
-What was the map of? Just of the United States of the U.S.
+What was the map of? Just of the U.S.?
 
-[00:07:29] Lori Toye:  
-The United States.
+[00:07:28] Lori Toye:  
+United States.
+
+[00:07:29] Art Bell:  
+Of the U.S.
+
+[00:07:30] Lori Toye:  
+Of the United States.
 
 [00:07:33] Art Bell:  
 These beings that presented this to you in the dream, in what manner did they present it? Did they communicate to you? Did they say something to you? Was it telepathic?
@@ -289,7 +295,7 @@ And I know Gordon quite well, and I know Gordon is absolutely the real McCoy. I 
 [00:23:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
-[00:23:43] Art Bell:  
+[00:27:05] Art Bell:  
 Well, all right. I want to say something to my audience at this point. I am a skeptic, as you know, about things that are channeled. I don't like. There's not. I just don't like channeling. I don't know why I don't trust it. And even when it comes to prophecy, I am somewhat skeptical. I was introduced to Lori Toye's map by a neighbor of mine here in Pahrump. That's how I found out about it, the I Am America map. And he had one of the first versions of it, and he brought it to me and he said, "You know, Art, I'm kind of skeptical about these kind of things, but I think this lady is really on to something," and he brought the map over and laid it out for me. This gentleman is now passed on. His name was Bob. He was very good friend, and I said, "Holy smokes, or a derivative thereof," because I had the map at that point of Gordon Michael Scallion's, and I looked at one map and I looked at the other, and that's when I uttered an expletive deleted, and that is when I began to pursue Lori Toye as a guest. I mean, here is a young housewife with three small children who gets a message that is so powerful that she sells her house to produce a map, risking everything. Can you imagine that? I mean, try and imagine that in your mind. So, I'm telling you, I tend to put stock in Lori's map and in Gordon's map. Having said that, here she is once again, Lori.
 
 [00:28:51] Lori Toye:  
@@ -929,9 +935,12 @@ And another thing I'd like to add is that I feel that the spiritual teachings an
 Yeah, I had a vision with a master teacher, and I have five angels that guide me constantly because I'm teaching in a junior college. I have workshops and speak and write internationally, and that's the kind of information I'm trying to disseminate: is that spiritual principles are absolutely necessary for the millennium that's coming. That we need to live and deal with the times to come. Yeah, and that the reason things are getting so chaotic at this point is we're coming to a crisis where people are going to have to say, "You have to choose. You can't sit on the fence if you're going to be wanting to improve the situation. You have to say, 'Yes, I choose to deny that there are higher forces, or choose to accept it and go with it, and have trust and hope, and know that it's going to work out for the best. So it has.
 
 [01:24:11] Lori Toye:  
-I can't agree with you more. All right.
+I can't agree with you more.
 
-[01:24:13] Caller 3:  
+[01:24:13] Art Bell:  
+All right.
+
+[01:24:14] Caller 3:  
 It comes down to a very basic choice, and-
 
 [01:24:16] Lori Toye:  
@@ -1492,11 +1501,17 @@ You are reading from.
 [01:52:45] Caller 8 (James):  
 I am reading from the testimony of the prophet Joseph Smith, in the first part of the Book of Mormon.
 
-[01:52:50] Art Bell:  
+[01:52:51] Art Bell:  
 Isn't that interesting?
 
 [01:52:52] Caller 8 (James):  
-Yeah, that is interesting. Because I've been listening to you for a long time, and I often associate the things of truth because I believe as you two do, Art, that true religion and true and science is one day going to be brought together.
+Yeah, that's what I was thinking. I was-
+
+[01:52:53] Lori Toye:  
+That is interesting.
+
+[01:52:54] Caller 8 (James):  
+Because I've been listening to you for a long time, and I often associate the things of truth because I believe as you two do, Art, that true religion and true and science is one day going to be brought together.
 
 [01:53:04] Art Bell:  
 Oh yes.
@@ -2093,10 +2108,16 @@ Well, if you can have the Kingdom of Nye, why couldn't we have the kingdom of Su
 Well, you can.
 
 [02:39:32] Caller 16:  
-Okay. So we're fair there. Anyhow, we've you know heard so much about the El Nino and the weird weather that's happening around. The strange thing is, it's-
+Okay. So we're fair there. Anyhow, we've you know heard so much about the El Nino and the weird weather that's happening around. The strange thing is-
 
-[02:39:42] Art Bell:  
-Let me say this, sir. Just stop you for one second. It's not just El Nino. I wonder when that is going to dawn on the public. It's not El Nino pumped a lot of moisture in my direction, in our direction. That's for sure. But if you look at weather patterns, El Nino totally aside because people tend to blame everything on El Nino, there are basic, profound weather changes underway right now that have nothing to do with El Nino.
+[02:39:43] Art Bell:  
+It's- Let me say this, sir. Just stop you for one second. It's not just El Nino. I wonder when that is going to dawn on the public. It's not ju- El Nino pumped a lot of moisture in my direction, in our direction.
+
+[02:39:58] Caller 16:  
+Mm.
+
+[02:39:59] Art Bell:  
+That's for sure. But if you look at weather patterns, El Nino totally aside because people tend to blame everything on El Nino, there are basic, profound weather changes underway right now that have nothing to do with El Nino.
 
 [02:40:12] Caller 16:  
 Well, let me tell you about some of the strange things that have happened here. I know that you were stationed at Wheeler Air Force Base and used to like get out your Volkswagen and chase tornadoes, among other things.
@@ -2267,7 +2288,7 @@ Yeah, and the thing is, you know, you don't print those things up in the size an
 Of course not.
 
 [02:54:18] Caller 18 (Mark):  
-And there's two more things here. I was looking at our newspaper for Saturday, and they had some interesting vital statistics. There's a new BBC Seven Series program about humans, about the facts of life, and they say it's quite a paradox how we completely change from conception to birth. But for the average person, over a full lifetime, you'll get to kiss for two weeks. You'll be able to name 2,000 people and call 150 of them friends. Have sex with five different people and fall in love twice. And one year that you're the exception is talk on the phone for two and a half years. I think you're going to blow that one away.
+And there's two more things here. I was looking at our newspaper for Saturday, and they had some interesting vital statistics. There's a new BBC Seven Series program about humans, about the facts of life, and they say it's quite a paradox how we completely change from conception to birth. But for the average person, over a full lifetime, you'll get to kiss for two weeks. You'll be able to name 2,000 people and call 150 of them friends. Have sex with five different people and fall in love twice. And one here that you're the exception is talk on the phone for two and a half years. I think you're going to blow that one away.
 
 [02:54:59] Art Bell:  
 Oh, I have long ago. I've done that one, Ian. I appreciate the call, sir. Thank you.
@@ -2363,16 +2384,22 @@ Okay. I was wondering. I was listening to the show tonight, and a lot of people 
 A couple of people talking about it,
 
 [02:57:45] Caller 20 (Mikhail):  
-Yeah. And I'm living here in Sedona, and of course, you know, we have the black helicopters riding around here all the time and stuff. And the latest rumor around town is they have-
+Yeah. And I'm living here in Sedona, and of course, you know, we have the black helicopters riding around here all the time and stuff. And the latest rumor around town is they-
 
 [02:57:54] Art Bell:  
-Black helicopters too. Big deal.
+I have black helicopters too. Big deal.
 
 [02:57:57] Caller 20 (Mikhail):  
 What?
 
 [02:57:57] Art Bell:  
-I said I've got black helicopters too, over overhead all the time. Big deal. I mean, they're the black helicopters. So what?
+I said I've got black helicopters too, overhead all the time. Big deal.
+
+[02:58:01] Caller 20 (Mikhail):  
+Oh, I know. Yeah.
+
+[02:58:02] Art Bell:  
+I mean, they're the black helicopters. So what?
 
 [02:58:03] Caller 20 (Mikhail):  
 Yeah. Well, I was talking to someone today who, the other day who know has some connections here with ex-CIA agents who are all over the place, and they said that what the black helicopters are doing here is they're dropping like biological stuff over the area to over

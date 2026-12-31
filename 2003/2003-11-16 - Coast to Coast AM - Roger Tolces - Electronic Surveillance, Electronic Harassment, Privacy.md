@@ -72,13 +72,13 @@ But see, the reason why I was kind of thinking maybe it was being abducted is be
 Uh huh. Well, I guess they kind of could, but they don't kind of often do that. Aliens have more sophisticated methods. Is there any other earthly human motivation you can think of for anybody wanting to know what you would be saying in your car?
 
 [00:15:19] Caller 1:  
-I don't know of any, but the situation was is that night.
+I don't know of any, but the situation was is that night, or that-
 
 [00:15:23] Art Bell:  
 Are you working on a secret government project, perhaps?
 
 [00:15:26] Caller 1:  
-No, I'm not. But
+No, I'm not. But I-
 
 [00:15:28] Art Bell:  
 Putting together missiles late at night.
@@ -682,7 +682,13 @@ So, you know, you've got to know what you're doing to do it right. Of course, yo
 Well, okay, here we go. My presumption is for example, with the work that I do, I have presumed for years that probably my phones are tapped, probably my email is read, and so I always conduct myself in that full knowledge. I don't think it's unrealistic; it's entirely possible. I've had all kinds of sensitive things cross my computer and over my telephone lines, but I'm aware enough not to discuss critical information on the telephone at all. I just don't. I'm that aware, and I guess more people should be.
 
 [00:54:34] Roger Tolces:  
-Yeah, but keep in mind that the founding fathers' intent was that it would take a judicial order in order for you to be lawfully listened to. And one of the things that's happening now is as we move into this paranoia that the Patriot Bill has had passed, you know, this whole Patriot Bill that got passed.
+Yeah, but keep in mind that the founding fathers' intent was that it would take a judicial order in order for you to be lawfully listened to.
+
+[00:54:41] Art Bell:  
+Mm.
+
+[00:54:42] Roger Tolces:  
+And one of the things that's happening now is as we move into this paranoia that the Patriot Bill has had fast-, you know, this whole Patriot Bill that got fast-tracked.
 
 [00:54:51] Art Bell:  
 Is it not justified? Is the paranoia not justified?
@@ -733,7 +739,13 @@ And you don't think that if a law enforcement agency found it necessary to do so
 Well, first of all, they'd have to identify the existence of that phone, and if they shut off the caller identification setup, then it would be pretty tricky to track it down.
 
 [00:59:15] Art Bell:  
-Well, you and I both know you can get close to a person with a cell phone, and you can have a frequency readout of exactly not only the frequency, but the
+Well, you and I both know you can get close to a person with a cell phone, and you can have a frequency readout of exactly-
+
+[00:59:23] Roger Tolces:  
+Yeah.
+
+[00:59:23] Art Bell:  
+Not only the frequency, but the
 
 [00:59:26] Roger Tolces:  
 ESN.
@@ -745,10 +757,10 @@ Yes.
 Electronic serial number.
 
 [00:59:28] Art Bell:  
-Yes.
+Yes, so-
 
 [00:59:28] Roger Tolces:  
-You can't do that if you're close proximity, but then again, these people are slippery. They're not going to let you sit right next to them and do that. At least I wouldn't expect so.
+Yeah, you can't do that if you're close proximity, but then again, these people are slippery. They're not going to let you sit right next to them and do that. At least I wouldn't expect so.
 
 [00:59:36] Art Bell:  
 But still, the presumption is they buy a phone, they're going to use it. So you follow them until they use it, and you collect the information you need. If you're the CIA or somebody, I suppose there are ways.
@@ -2295,7 +2307,13 @@ They'd blast me, and that would take care of it. But then once they realized tha
 Yeah.
 
 [02:35:39] Roger Tolces:  
-And then and I kind of just walked away from it. Like a Mexican standoff.
+And then and I kind of just walked away from it.
+
+[02:35:43] Art Bell:  
+Huh.
+
+[02:35:44] Roger Tolces:  
+Something like a Mexican standoff.
 
 [02:35:45] Art Bell:  
 Well, all right, but in your business, Roger, there have got to be times when you conclude the possibility that you might not walk away.

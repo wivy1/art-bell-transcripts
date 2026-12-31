@@ -119,7 +119,7 @@ Well, that's okay. It's you know, no one, no one's here listening anyway because
 Oh, amen! When you hear the shouts outside your door and you see the flickering light of the lit torches and you hear the chants, well, you'll know life is nearly over.
 
 [00:16:46] Caller 1 (Travis):  
-Yeah, just look for some surprises. That's awesome. Take care, Art. I gotta go.
+Yeah, just look for some surprises. That's all. So take care, Art. I gotta go.
 
 [00:16:51] Art Bell:  
 Yeah, I'm sure you do. Good luck to you.
@@ -133,10 +133,7 @@ See you later. Even if they don't, sir. I love you.
 Anyway, take the points in Tennessee, huh? From near St. Louis, or how to live a short life. I'm Art Bell. We'll be right back.
 
 [00:20:22] Art Bell:  
-Well,
-
-[00:20:23] Art Bell:  
-Cherielle, guess what, folks? We've got a new alien photograph, and it's a good one. It looks a little bit like the Jonathan Reed alien, but this comes from a completely separate source. It's not the Jonathan Reed alien, in my view, but it's a damn good alien photograph. And I'll tell you all we know about it right now. I received a fax shortly before airtime. As always, I always set Keith on this path just before airtime, it's not my fault. It's when people send them, I can't help it. And this photograph was submitted to Russell Dowden and Sunny Salas, I guess S A L A S, and they've got a website. And I guess we're about to test that website's ability to take a lot of hits.
+Well, cheerio. Guess what, folks? We've got a new alien photograph, and it's a good one. It looks a little bit like the Jonathan Reed alien, but this comes from a completely separate source. It's not the Jonathan Reed alien, in my view, but it's a damn good alien photograph. And I'll tell you all we know about it right now. I received a fax shortly before airtime. As always, I always set Keith on this path just before airtime, it's not my fault. It's when people send them, I can't help it. And this photograph was submitted to Russell Dowden and Sunny Salas, I guess S A L A S, and they've got a website. And I guess we're about to test that website's ability to take a lot of hits.
 
 What we know about the photograph is a 44-year-old woman gave gave it to them, saying that her close friend had taken this photograph on board a U.S. naval vessel. She told their webmaster that he had to get the picture out to someone before it caused a stir with other ranking officers, and the photograph is indeed causing a big stir. Now, I just read you what they sent me. I have no way of knowing if this was taken on board a U.S. naval vessel. I have no history of the photograph, other than it is clear, and it is startling.
 
@@ -197,16 +194,16 @@ Mm-hmm.
 And three months later, I met someone that lived 30 miles from a town named after a town in Texas, or at least the same name, in a state up north.
 
 [00:25:59] Art Bell:  
-Well,
+Well, this is-
 
 [00:25:59] Caller 2:  
-This is. And I didn't even know that there was a town by that name.
+And I didn't even know that there was a town by that name in that state.
 
 [00:26:03] Art Bell:  
 Listen, I've got so many details, names, places, names of the school that I went to, all of these different things. I am so tempted. I'm not going to name the town in Mississippi. This is just one example, but I'm so tempted to go to this town. It really exists, and begin to look up these people and see if there's something to it. That's how serious it is.
 
 [00:26:26] Caller 2:  
-Why usually have dreams because of things like parallel things like I know my brother had an old trunk. I don't know how old it was, but I think it was at least from the turn of the century. I don't know where he got it. And the night that we had it, the first night, I had a dream of being back during the Civil War, somewhere like Virginia or something. And I've never really been to Virginia, and being a widow of some guy in the war, and there were all these people in something that I knew was probably a park now, and they were in Union Blue, wandering around, it was really strange, and they were going to hang this guy that looked like General Lee or something, and it was really strange.
+Well, I usually have dreams because of things like parallel things like I know my brother had an old trunk. I don't know how old it was, but I think it was at least from the turn of the century. I don't know where he got it. And the night that we had it, the first night, I had a dream of being back during the Civil War, somewhere like Virginia or something. And I've never really been to Virginia, and being a widow of some guy in the war, and there were all these people in something that I knew was probably a park now, and they were in Union Blue, wandering around, it was really strange, and they were going to hang this guy that looked like General Lee or something, and it was really strange.
 
 [00:27:06] Art Bell:  
 That's the kind of dream that I'm talking about. Now, that's a that's really too much, and I think that it really does say something about our brain's ability to either we've got a little writer and director in our brains that occasionally spring forth and give us a complete surprise, or you know we're really doing some serious traveling here.
@@ -290,10 +287,10 @@ Well, okay. Well, I don't know. I don't know what it means. This is the first ti
 So you got the bad guys over there going low pressure, low pressure, lower pressure, and the good guys going you know high pressure, high pressure.
 
 [00:30:45] Caller 3 (Greg):  
-I don't know what it means. This is a first, and the fact that I got through without any problem-and I mean, you're talking about dreams. Then you were
+I don't know what it means. This is a first, and the fact that I got through without any problem-and I mean, you're talking about dreams. I mean-
 
 [00:30:52] Art Bell:  
-Meant to get through.
+Then you were meant to get through then.
 
 [00:30:53] Caller 3 (Greg):  
 It's too synchronistic. It's very strange. And Ed Dames is coming on tonight. I don't know what's going to happen. I want to go to sleep tonight. Hopefully, nothing.
@@ -1182,10 +1179,28 @@ Yes, I mentioned to you on a previous program that when the voice recorder is pu
 That's what you said.
 
 [01:31:23] Edward A. Dames:  
-Was that, and that is what took the aircraft down? Not a missile. Not wind shear. Not a Not a an air-driven pump in system three breaking or something like that. It was an altercation in the cabin. And that's exactly what happened. Very easy task for technical remote viewing.
+And it was that- and that is what took the aircraft down. Not a missile.
+
+[01:31:26] Art Bell:  
+That's-
+
+[01:31:26] Edward A. Dames:  
+Not wind shear.
+
+[01:31:27] Art Bell:  
+Yep.
+
+[01:31:27] Edward A. Dames:  
+Not a- not a- an air-driven pump in system three breaking or something like that. It was an altercation in the cabin.
+
+[01:31:35] Art Bell:  
+And that's exactly what happened.
+
+[01:31:35] Edward A. Dames:  
+This happens to be a very easy task for technical remote viewing. Very easy.
 
 [01:31:40] Art Bell:  
-Very easy. In other words, this is the kind of task that remote viewing, technical remote viewing, shines at.
+It's- In other words, this is the kind of task that remote viewing, technical remote viewing, shines at.
 
 [01:31:46] Edward A. Dames:  
 Yes, and another one is that I'm working right now. I'm halfway done with it. The technical lead of NASA's Near Earth Asteroid Rendezvous mission. This is a spacecraft that is supposed to rendezvous next month with the Eros asteroid for the first time. A spacecraft will rendezvous with an asteroid.
@@ -1365,7 +1380,7 @@ Intermediate TRV skills in four months. That means an hour a day or an hour ever
 All right.
 
 [01:41:40] Edward A. Dames:  
-Are people are interested in background on the tapes or want to see cuts from our media presentation, streaming video, those kinds of things, or want to order on the on the on our website? Can bounce over to our website via your site.
+Art, your- people are interested in background on the tapes or want to see cuts from our media presentation, streaming video, those kinds of things, or want to order on our website can bounce over to our website via your site.
 
 [01:41:56] Art Bell:  
 And you've got streaming video that gives a little sample of. Oh, that's really cool.
@@ -1943,7 +1958,7 @@ That was actually my question way back earlier last year when I asked Ed. We're 
 Right,
 
 [02:26:04] Caller 12 (Missing Learjet Tim):  
-DME.
+CME.
 
 [02:26:05] Art Bell:  
 Yes,
@@ -1994,7 +2009,13 @@ Yes, you are.
 Oh, okay. I didn't know when I was going to be on.
 
 [02:27:57] Art Bell:  
-Well, now is the time. Where are you?
+Well, now is the time.
+
+[02:27:59] Caller 13 (Steve):  
+Okay.
+
+[02:28:00] Art Bell:  
+Where are you?
 
 [02:28:00] Caller 13 (Steve):  
 This is Steve calling from Clearwater, Florida.

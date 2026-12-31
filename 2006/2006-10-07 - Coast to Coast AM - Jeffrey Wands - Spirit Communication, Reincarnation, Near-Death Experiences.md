@@ -224,7 +224,7 @@ Is there any basis for this death threat?
 Well, yes. I mean, if you see, a lot of people don't know the history of this. Some jerk, according to the FBI, went into the University of California at San Diego, went to the library there where they don't monitor or did not at that time monitor who used their computers. This was years ago now, and wrote this hate letter against Filipino people and signed my name to it. Now, my dearly departed wife was half Filipino, and so that probably was the motivation for whoever did it doing it. But now that I'm here in the Philippines, of course, it's kind of dangerous.
 
 [00:27:40] Caller 4:  
-Yeah, well -
+Yeah, well, I wish you the best -
 
 [00:27:40] Art Bell:  
 And you know, somebody decided to start it circulating again. No doubt, because I am here in the Philippines. So there you have it.
@@ -969,10 +969,10 @@ Not this one.
 Not that one. All right. Well, then my question to you is this: When you get somebody sitting in front of you, or that you are consulting, and you look at their soul path or soul map, if you will, and you see really something tragic, really something awful coming up, do you tell them about it?
 
 [01:31:46] Jeffrey Wands:  
-I will tell them in a way where I wouldn't say, God forbid, if you were sitting in front of me, and I would say to you know, you're going to die three weeks from now. I will tell them in a way to tell them to look for this bump in the road, and hopefully they can prevent this bump in the road. And a lot of -
+I will tell them in a way where I wouldn't say, God forbid, if you were sitting in front of me, and I would say to you know, you're going to die three weeks from now. I will tell them in a way to tell them to look for this bump in the road, and hopefully they can prevent this bump in the road. And a lot of cases -
 
 [01:32:01] Art Bell:  
-Yeah, but that's not a bump in the road. That's more like a ravine opening up after a nine point earthquake.
+Well, yeah, but that's not a bump in the road. That's more like a ravine opening up after a nine point earthquake.
 
 [01:32:06] Jeffrey Wands:  
 You're right.
@@ -1158,7 +1158,7 @@ Okay. Where do you plan to go from here, Jeffrey? I mean, are you going to just 
 I think probably the thing I would like to do, maybe more in time, would be to teach and to get people to be more aware of their own abilities. That probably would be one of the things that I would like to do. I mean, I'm a big radio fan. You know, I do a show in New York, not to the degree of what you're doing, but you know, I do a weekly show. Of course, in my situation, we play music because it's an adult contemporary format. But you know, I would say probably I love doing radio. That would be something that I would you know want to continue to do.
 
 [01:49:14] Art Bell:  
-It's a there is no better way to communicate. Television, of course, requires pictures and visual support for whatever is being done. Where, of course, in radio, you can kind of create a mental picture that just I don't know television actually takes away from in many instances. So radio is a wonderful medium in every way I can think of. Okay, I'll tell you what. Shortly, we will begin to take calls. If and I'm sure a million people are going to want to talk to you. One thing I would like to stay away from, though, Jeffrey, here on the radio, is people to call up to get readings from you. I don't want to do that. I'm not going to allow that to occur.
+Mm-hmm. It's a - there is no better way to communicate. Television, of course, requires pictures and visual support for whatever is being done. Where, of course, in radio, you can kind of create a mental picture that just I don't know television actually takes away from in many instances. So radio is a wonderful medium in every way I can think of. Okay, I'll tell you what. Shortly, we will begin to take calls. If and I'm sure a million people are going to want to talk to you. One thing I would like to stay away from, though, Jeffrey, here on the radio, is people to call up to get readings from you. I don't want to do that. I'm not going to allow that to occur.
 
 [01:49:57] Jeffrey Wands:  
 No problem.

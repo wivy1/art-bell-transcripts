@@ -227,13 +227,13 @@ And so-
 I said, okay.
 
 [00:28:19] Art Bell:  
-So now wait a minute. Let me get this straight. You think they're out of their minds? They're crazy, and you're going to stand in the middle of it. It's like, "Here, Frank, hold these two wires." Da.
+So now wait a minute. Let me get this straight. You think they're out of their minds? They're crazy, and you're going to stand in the middle of it. It's like, "Here, Frank, hold these two wires." Duh.
 
 [00:28:30] Caller 2:  
-No,
+Well, no,
 
 [00:28:30] Art Bell:  
-Isn't it a little like that? I mean, here you go strolling into the middle. You think they're out of their minds. They say, "Stand over there," right?
+Isn't it a little like that? I mean, here you go strolling into the middle. I- you think they're out of their minds. They say, "Stand over there," right?
 
 [00:28:38] Caller 2:  
 Well, yeah, sort of. I had to sit in-
@@ -647,13 +647,13 @@ Well, are you sure in your mind now that when you flushed the energy, that's the
 Oh yes, absolutely. I've been here four months, and it's the first time.
 
 [00:40:30] Art Bell:  
-Did you? Excuse me. How did you? Once you gathered up the bad energy from the house,
+How- how did you- Excuse me. How did you- Once you gathered up the bad energy from the house,
 
 [00:40:36] Caller 6:  
 Right?
 
 [00:40:36] Art Bell:  
-Well, I mean, how did you get? How did you keep it in one place? Energy is so-
+How- well, I mean, how did you get- how did you keep it in one place? Energy is so-
 
 [00:40:40] Caller 6:  
 Okay. Okay, I transferred it. I transferred it into my urine. In fact, I didn't want to go that far, but anyway, I transferred it into my urine. I've been drinking coffee all morning and thought, "Okay, this is it. I'll do this," and then I went into the bathroom and took a leak.
@@ -830,10 +830,16 @@ I've got a story here now that suggests Central Florida. If the drought continue
 That's correct. I think people have gotten since World War II in this country. People have become very used to a stable, reliable infrastructure that they could depend upon. You know, the electricity pretty much flowed all the time, or most all the time. The gasoline flows, the trucks flow, the trains flow. Everyone has gotten used to everything working very nicely and smoothly, and I believe that we're just seeing the tip of the iceberg right now. With things, the pendulum is swinging the other way, and with what we're doing to the systems of the planet, you're going to see much, much worse swings in the pendulum in future years. I think in 10 years you'll look back at this time and say, "Boy, we thought it was bad then. That was nothing."
 
 [01:01:08] Art Bell:  
-Yes, and then there's man-made stuff too. If that's not, it probably is in part at least. North Korea's state radio warned America yesterday that the scrapping of a 1994 agreement to help Korea build nuclear reactors would amount to, in quotes, a declaration of war. No, that's what I do. I laugh too. We get all these things, and so a declaration of war.
+Yes, and then there's man-made stuff too. If that's not, it probably is in part at least. North Korea's state radio warned America yesterday that the scrapping of a 1994 agreement to help Korea build nuclear reactors would amount to, in quotes, a declaration of war. No, that's what I do. I laugh too. I mean,
+
+[01:01:30] Matthew Stein:  
+Yeah.
+
+[01:01:31] Art Bell:  
+We get all these things, and so a declaration of war.
 
 [01:01:34] Matthew Stein:  
-Yeah, I don't know why we shouldn't be providing North Korea with nuclear reactors. I mean, you know, doesn't that seem like a smart thing to do?
+Gee, I don't know why we shouldn't be providing North Korea with nuclear reactors. I mean, you know, doesn't that seem like a smart thing to do?
 
 [01:01:40] Art Bell:  
 Well, you see, we agreed to give them nuclear reactors, and so basically, what they're saying to us is, if you're going to be an Indian giver, it's an act of war. At least that's the way I read this.
@@ -1538,7 +1544,7 @@ Very, very fast.
 Very fast.
 
 [01:59:46] Matthew Stein:  
-I mean, within five minutes, if the wind was going the other way, within five minutes, my house would have been engulfed in flames, and it would have been a thing I could have done about it.
+I mean, within five minutes, if the wind was going the other way, within five minutes, my house would have been engulfed in flames, and it wouldn't have been a thing I could have done about it.
 
 [01:59:53] Art Bell:  
 East of the Rockies, you're on the air with Matthew Stein. Good morning.
@@ -1787,7 +1793,16 @@ The end of tonight's show.
 The end of tonight's show only. Thank you, Matthew.
 
 [02:10:21] Matthew Stein:  
-I really thank you very much for having me on the show. I appreciate it. Good night. Hope to talk to you again sometime. Good night.
+I really thank you very much for having me on the show. I appreciate it. And-
+
+[02:10:25] Art Bell:  
+Good night.
+
+[02:10:26] Matthew Stein:  
+Hope to talk to you again sometime.
+
+[02:10:28] Art Bell:  
+Good night.
 
 [02:12:51] Art Bell:  
 Ah, you notice anything different about this? It's a slightly different version, actually. Same artist, slightly different version, and the genius of phasing, Robert Sampler, sent it to me. "Year of the Cat." It's a haunting song. Good morning, everybody. We're about to go to open lines. Anything you want to talk about is fair game. This guy really knows how to phase. Believe me, he does it the old-fashioned way. He works. We'll be right back.
@@ -1841,13 +1856,13 @@ You sent it to me, right?
 Yeah.
 
 [02:15:39] Art Bell:  
-No,
+Yeah.
 
 [02:15:39] Caller 11:  
-I didn't.
+No, I didn't.
 
 [02:15:40] Art Bell:  
-No.
+No?
 
 [02:15:40] Caller 11:  
 I want to know if I sent because I called, I emailed your program when Mike Siegel was running it.

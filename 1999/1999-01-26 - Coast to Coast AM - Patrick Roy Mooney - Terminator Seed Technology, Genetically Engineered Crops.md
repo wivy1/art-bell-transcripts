@@ -1065,7 +1065,7 @@ That's yes, and their motto is hope, health, and science. By the way,
 Hope, health, and science.
 
 [01:33:51] Caller 7 (Bob):  
-Monsanto.
+Mm-hmm. Monsanto.
 
 [01:33:52] Art Bell:  
 Hopefully, but they don't say what they're hoping for, though.
@@ -1074,7 +1074,7 @@ Hopefully, but they don't say what they're hoping for, though.
 Right. It was reported 10 years ago by Greenpeace: Monsanto was putting toxins into the Mississippi, and it wasn't reported very heavily.
 
 [01:34:03] Art Bell:  
-Well, that may or may not be true.
+Yeah, well, that may or may not be true.
 
 [01:34:06] Caller 7 (Bob):  
 They made you know that's chemical warfare. If they did that, in a sense, they made Agent Orange. That was exposed.
@@ -1335,7 +1335,7 @@ Oh, is this the Art Bell show?
 Yes, it is.
 
 [01:45:59] Caller 11:  
-Hi. I want to talk to you about this tetracycline.
+Hi. I want to talk to him about this tetracycline.
 
 [01:46:03] Art Bell:  
 Yes.
@@ -1761,13 +1761,19 @@ Ha ha ha! That's great. All right, that's R A F I, right?
 Yeah.
 
 [02:07:21] Art Bell:  
-That's your organization, R A F I, Suite 202, 110 Osborne Street, Winnipeg, Manitoba, Canada. And your, it can't be. It's not a zip code. It's a you call it.
+That's your organization, R A F I, Suite 202, 110 Osborne Street, Winnipeg, Manitoba, Canada. And your-
+
+[02:07:32] Patrick Roy Mooney:  
+Postal code.
+
+[02:07:32] Art Bell:  
+It can't be. It's not a zip code. It's a- you call it a-
 
 [02:07:34] Patrick Roy Mooney:  
 Call it a postal code.
 
 [02:07:35] Art Bell:  
-Postal code
+A postal code.
 
 [02:07:36] Patrick Roy Mooney:  
 Does the same kind of thing, but it's obviously different. It's R3L, run three laps, 1J4. I'll jog four.
@@ -2091,10 +2097,16 @@ Yeah, I'd like. You know, I'd like to talk to Willie about that.
 I listened to the show back in ’97, in the summer.
 
 [02:34:47] Art Bell:  
-Did you? I should have Willie back on. As a matter of fact, there's a whole raft of people that I need to have back on. To be honest,
+Did you? I should have Willie back on.
 
-[02:34:53] Caller 22 (John):  
-that was really interesting. Back, I remember summer ’97. I had a security guard job, so I wasn't able to call in. I was sitting in my car, but that was pretty neat.
+[02:34:50] Caller 22 (John):  
+Uh-huh.
+
+[02:34:50] Art Bell:  
+As a matter of fact, there's a whole raft of people that I need to have back on, to be honest.
+
+[02:34:54] Caller 22 (John):  
+That was really interesting. Back, I remember summer ’97. I had a security guard job, so I wasn't able to call in. I was sitting in my car, but that was pretty neat.
 
 [02:35:01] Art Bell:  
 Yeah, it's like we got to just lay back for five hours and
@@ -3076,16 +3088,16 @@ All right, well then it would make sense. Thank you. Here's another Art's Hole h
 Good morning, Art.
 
 [03:22:43] Art Bell:  
-Good morning to you,
+Good morning to you.
 
 [03:22:44] Caller 32 (Gina):  
-Gina. I'm calling from Pasadena, California.
+This is Gina. I'm calling from Pasadena, California.
 
 [03:22:46] Art Bell:  
 Hi, Gina.
 
 [03:22:48] Caller 32 (Gina):  
-790 KABC, where it all comes to talk.
+790 KABC, where L.A. comes to talk.
 
 [03:22:50] Art Bell:  
 That's it. That's the place.

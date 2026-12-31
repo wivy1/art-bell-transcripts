@@ -8,7 +8,13 @@
 A child would be screaming for mom. Did you do that?
 
 [00:00:16] Joy Gilbert:  
-No, no. I didn't have those feelings of fear, Art. I experienced the being that came into my room at night have the same love for me and the same feelings for me as my grandfather did.
+No, uh-uh.
+
+[00:00:18] Art Bell:  
+No.
+
+[00:00:18] Joy Gilbert:  
+I didn't have those feelings of fear, Art. I experienced the being that came into my room at night have the same love for me and the same feelings for me as my grandfather did.
 
 [00:00:31] Art Bell:  
 So you took it as a natural, as a child would take magic as a natural thing.
@@ -976,13 +982,46 @@ Hi.
 I don't think the Bigfoot guy was insane. I don't think this person is. I think these people-they just seem so genuine to me. I mean, you know.
 
 [00:49:38] Art Bell:  
-Well, that's the way I'm reading it too. That's how I feel.
+Well, that's the way I'm reading it too.
 
-[00:49:41] Caller 4 (Brian):  
-Okay, a couple of questions. how now? This may sound sound a little flip, but how would you encourage something like this to happen? Because my life is so incredibly mundane. No, I'm being serious. I mean, if you were to see a craft, you know, I mean, I've tried to signal them. I've seen half a dozen things different, you know, craft in my life, and I've tried to signal them. You know, get their attention. And I mean, have you ever done anything to get their attention? So this would spice up.
+[00:49:40] Caller 4 (Brian):  
+That's how I feel. Okay, a couple of questions. How- now, this may seem, sound a little flip, but how would you encourage something like this to happen?
+
+[00:49:49] Art Bell:  
+Uh-huh.
+
+[00:49:49] Caller 4 (Brian):  
+Because my life is so incredibly mundane. No.
+
+[00:49:53] Joy Gilbert:  
+No.
+
+[00:49:53] Caller 4 (Brian):  
+No, I'm being serious. I mean, if you were to see a craft,
+
+[00:49:55] Joy Gilbert:  
+Yeah.
+
+[00:49:55] Caller 4 (Brian):  
+You know, I mean, I've tried to signal them. I've seen half a dozen things different, you know, craft in my life, and I've tried to signal them. You know, get their attention. And,
+
+[00:50:03] Joy Gilbert:  
+Yeah.
+
+[00:50:04] Caller 4 (Brian):  
+I mean, have you ever done anything to get their attention?
 
 [00:50:06] Art Bell:  
+So this would spice up,
+
+[00:50:06] Joy Gilbert:  
+No.
+
+[00:50:07] Art Bell:  
 It would spice up your life a little bit. You wouldn't mind it happening, right?
+
+[00:50:09] Joy Gilbert:  
+Yeah.
 
 [00:50:09] Caller 4 (Brian):  
 Right.
@@ -1108,13 +1147,19 @@ Yeah, Zecharia Sitchin, and also the things that Hoagland found on the moon. And
 Oh, no, it's a good question.
 
 [00:57:34] Caller 5:  
-Both Hoagland, they both, they both seem more realistically about it in that it could be friendly or even trying to deceive us.
+Both Hoagland, they both, they both
+
+[00:57:36] Art Bell:  
+That's right.
+
+[00:57:36] Caller 5:  
+Seem more realistically about it in that it could be friendly or even trying to deceive us.
 
 [00:57:43] Art Bell:  
 All right, where are you, sir?
 
 [00:57:45] Caller 5:  
-Gilbert, Oceanside.
+Um, Oceanside.
 
 [00:57:45] Art Bell:  
 Oceanside. All right, Joy. In a sense, what these men are saying is similar. And when you look to the end game of Sitchin and you look to the end game of Hoagland, both of them rather think that previous civilizations, perhaps many, have existed. And in fact, there is a lot of recent evidence to indicate that man may have walked upon the earth long ago, developed technologically, and frankly disappeared and reappeared.
@@ -1159,7 +1204,13 @@ All right. Hi, Irene.
 Can I tell you, Art? We have you on our radio station now on CFUN.
 
 [00:59:00] Art Bell:  
-CFUN. Yes, that's what I heard. We're on the air in Vancouver. Hooray!
+CFUN. Yes,
+
+[00:59:00] Caller 6 (Irene):  
+Yes.
+
+[00:59:00] Art Bell:  
+That's what I heard. We're on the air in Vancouver. Hooray!
 
 [00:59:03] Caller 6 (Irene):  
 Isn't that wonderful?
@@ -1168,10 +1219,16 @@ Isn't that wonderful?
 It is.
 
 [00:59:04] Caller 6 (Irene):  
-Better reception now. May I ask your guest, please? I read an article some time ago that people with O negative blood somehow had been fathered all negative blood somehow had been found by this person he's speaking to because they don't have the
+Better reception now. May I ask your guest, please? I read an article some time ago that people with O negative blood somehow had been fathered by these persons she's speaking to because they don't have the rhesus factor. And the fact is that their blood can be given to any other human being, but they can only have their own group, O negative group. Otherwise they'll die. Would she know anything about this blood factor?
 
-[00:59:15] Art Bell:  
-I'm trying to recall who it was that said it to me, but it escapes me right now. I think it was my guest last week on Dreamland, yes, Mr. Winters, who suggested that about two thirds of the white people on Earth are descendant of people from elsewhere, and that the real Earth beings are those of color. Do you know anything about that?
+[00:59:31] Art Bell:  
+All right. What about that, Joy?
+
+[00:59:33] Joy Gilbert:  
+No, I, no, I don't know anything about that.
+
+[00:59:37] Art Bell:  
+I heard, and I'm trying to recall who it was that said it to me, but it escapes me right now. I think it was my guest last week on Dreamland, yes, Mr. Winters, who suggested that about two thirds of the white people on Earth are descendant of people from elsewhere, and that the real Earth beings are those of color. Do you know anything about that?
 
 [01:00:03] Joy Gilbert:  
 Yes, I do.
@@ -1569,7 +1626,7 @@ Right.
 And the best way I can describe this, Joy, I'm a little nervous. Excuse me.
 
 [01:27:01] Joy Gilbert:  
-Oh, very fine.
+Oh, you're fine.
 
 [01:27:03] Caller 10 (David):  
 It was a man, probably about five four, very stocky, very muscular. And later on in life, after seeing the statue of the thinking man, it just struck me as the same thing. And my question to you would be, what, will it ever be my time to remember?
@@ -1605,4 +1662,4 @@ Good night.
 Good night.
 
 [01:27:47] Art Bell:  
-That's Joy Gilbert. My rose-colored-glasses abductee. What a joy she was on the show. And that's what it's all about, folks. That's what Dreamland is all about. If you would like a copy of tonight's program, I can imagine you well might. Or you would like to subscribe to our newsletter, which is going to have a photograph of the Roswell piece that's up on my website right now. Well, the number to call is 1-800-917-4278. That number's 24 hours a day. One eight hundred nine one seven eight. That was fun, wasn't it? That's it for tonight. Sorry, the clock rules when you do network radio from the High Desert. I'm Art Bell. Good night.
+That's Joy Gilbert. My rose-colored-glasses abductee. What a joy she was on the show. And that's what it's all about, folks. That's what Dreamland is all about. If you would like a copy of tonight's program, I can imagine you well might. Or you would like to subscribe to our newsletter, which is going to have a photograph of the Roswell piece that's up on my website right now. Well, the number to call is 1-800-917-4278. That number's good 24 hours a day. One eight hundred nine one seven four two seven eight. That was fun, wasn't it? At any rate, that's it for tonight. Sorry, the clock rules when you do network radio from the High Desert. I'm Art Bell. Good night.

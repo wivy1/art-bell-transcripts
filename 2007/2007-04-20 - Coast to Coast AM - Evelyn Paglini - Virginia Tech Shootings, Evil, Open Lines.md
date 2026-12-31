@@ -842,7 +842,7 @@ In some cases, I suppose the programs we've had on the air have indeed stuck our
 Let's talk about scientific consensus for a moment. The Earth is flat. The universe revolves around it. Bloodletting will cure you. Tobacco use is good for you. Those are some examples of scientific consensus.
 
 [01:27:39] Art Bell:  
-In the past, yes.
+In the past, yes. Uh-huh.
 
 [01:27:41] Caller 13 (Don):  
 It seems like you were rather impressed with that last weekend with your guest, and the second thing would be the tipping point.
@@ -1559,13 +1559,19 @@ Yeah, just one last thing. Have you ever heard of the Art Bell drinking game?
 I think I have. Yes, it's like all the other drinking games in the world. I appreciate the call, sir. East of the Rockies, you're on the air.
 
 [02:24:58] Caller 34:  
-Yes, still work.
+Yes, hello, Art.
 
 [02:24:59] Art Bell:  
 Hi.
 
 [02:25:00] Caller 34:  
-I'm just wondering. I mean, you keep saying it's today's society. Do you think it could be strictly an American thing? I mean, like in Canada, I don't notice this. Germany, Australia, Norway, Sweden. I mean, you have Atlanta courtroom shooting, Baltimore snipers. It just keeps going on and on and on.
+I'm just wondering. I mean, you keep saying it's today's society.
+
+[02:25:04] Art Bell:  
+Mm-hmm.
+
+[02:25:05] Caller 34:  
+Do you think it could be strictly an American thing? I mean, like in Canada, I don't notice this. Germany, Australia, Norway, Sweden. I mean, you have Atlanta courtroom shooting, Baltimore snipers. It just keeps going on and on and on.
 
 [02:25:24] Art Bell:  
 They have had some random school shootings. Yeah, in fact, elsewhere, so it does occur elsewhere. Is it more prevalent in America?

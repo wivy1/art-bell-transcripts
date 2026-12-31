@@ -183,7 +183,7 @@ Hey, what's up, Art?
 You at the moment, sir.
 
 [00:21:18] Caller 4:  
-Great. Question for you. Haven't heard from the GIS in a while. Are they gonna be on-
+Great. Question for you. Haven't heard from the GIS in a while. Are they gonna be on any-
 
 [00:21:25] Art Bell:  
 Scheduled for a show very soon.
@@ -240,10 +240,10 @@ Actually, in a way, sir, that also makes sense. That the ultimate evolutionary p
 Yes.
 
 [00:23:59] Art Bell:  
-Okay. Well, listen. I very much appreciate your call, and if you'd like to fire me an email, maybe we could find out more from you. But that's all very interesting, isn't it? Semi-eternal. In other words, you could choose to end your life if you wanted to. Otherwise, you would be eternal. Wildcard line, you're on the air.
+Okay. Well, listen. I very much appreciate your call, and if you'd like to fire me an email, maybe we could find out more from you. But that's all very interesting, isn't it? Semi-eternal. In other words, you could choose to end your life if you wanted to. Otherwise, you would be eternal. Huh. Wildcard line, you're on the air.
 
 [00:24:20] Caller 6 (Gary):  
-Hi, Gary, San Antonio. Thanks for taking my call, sir.
+Art, Gary, San Antonio. Thanks for taking my call, sir.
 
 [00:24:22] Art Bell:  
 You betcha.
@@ -654,10 +654,10 @@ Sure. Sure. Right.
 So, anyway, you have independently confirmed in these two incidences and maybe more what Ernie told you.
 
 [00:51:09] Robert Collins:  
-I haven't. I can let me. I'm trying to qualify or quantify that. I have. The only thing we can confirm is that the fact that they had the 106s at the time. That's the only thing that we can confirm. We can't confirm the incident because the Air Force denies it. You can't and you can't confirm the incident on the south area of Sandia Base back in 1964 because then again that gets denied. The only things we can confirm or what sources tell us is what the makeup of Wright-Patterson and the tunnels and the vaults.
+I haven't. I can let me. I'm trying to qualify or quantify that. I have. The only thing we can confirm is that the fact that they had the 106s at the time. That's the only thing that we can confirm. We can't confirm the incident because the Air Force denies it. You can't and you can't confirm the incident on the south area of Sandia Base back in 1964 because then again that gets denied. The only things we can confirm or what sources tell us is what's the makeup of Wright-Patterson and the tunnels and the vaults.
 
 [00:51:45] Art Bell:  
-Get to that. On the F-106, You would think that it would be possible to confirm the loss of a pilot, whether it would be listed as an accident or some other way.
+Well, we'll get to that. On the F-106, you would think that it would be possible to confirm the loss of a pilot, whether it would be listed as an accident or some other way.
 
 [00:51:54] Robert Collins:  
 In that case, it would just be listed as an accident, lost at sea, or something, and presumed dead.

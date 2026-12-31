@@ -700,10 +700,10 @@ Again, it's like it's just like seeing them. I can't tell you. I could tell you,
 Fine. Have you ever had any support for what you're saying? In other words, have you ever talked to somebody and had them admit they're from Zeta Reticuli or some such, or you know, in some way, verify that what you're thinking, you're seeing, is really what you're seeing?
 
 [00:50:38] Caller 12:  
-I. There was.
+I. There was. Not exactly-
 
 [00:50:43] Art Bell:  
-Exactly. You weren't ready for that one, were you?
+You weren't ready for that one, were you?
 
 [00:50:46] Caller 12:  
 Well, no. Like you're saying, did I ever? I'm thinking you're asking me, did I ever confront somebody on it?
@@ -1393,7 +1393,13 @@ You would see 0.0018% of the whole entire library.
 Wow!
 
 [01:20:48] Caller 21 (Mario):  
-So this is where it becomes even more spooky and interesting. The library is searchable, and if I'd love to talk to you a little bit more about it. I don't have any sponsorship or anything like that. I just found it to be a mind-blowing experience. So, yeah, just wondering if you'd like to know a little bit more about it.
+So-
+
+[01:20:49] Art Bell:  
+Pretty impressive.
+
+[01:20:49] Caller 21 (Mario):  
+This is where it becomes even more spooky and interesting. The library is searchable, and if I'd love to talk to you a little bit more about it. I don't have any sponsorship or anything like that. I just found it to be a mind-blowing experience. So, yeah, just wondering if you'd like to know a little bit more about it.
 
 [01:21:06] Art Bell:  
 Well, I'll find out more about it. How's that?

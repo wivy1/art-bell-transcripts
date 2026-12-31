@@ -146,13 +146,19 @@ My name is Bill. I'm in Payson, Arizona, and we used to call you when we lived u
 And what pray tell do you talk about?
 
 [00:19:19] Caller 3 (Bill):  
-Well, I haven't been to it yet, but I'm going to send you a letter. And we don't have a computer, but I'm going to fax it to your screener in L.A. And then she, or I'll call her, and then she can tell me how to get it to you. But they were talking about your move overseas, you know, to Manila.
+Well, I haven't been to it yet, but I'm going to send you a letter. And we don't have a computer, but I'm going to fax it to your screener in L.A. And then she, or I'll call her, and then she can tell me how to get it to you.
+
+[00:19:30] Art Bell:  
+Okay.
+
+[00:19:30] Caller 3 (Bill):  
+But they were talking about your move overseas, you know, to Manila.
 
 [00:19:34] Art Bell:  
 I can imagine.
 
 [00:19:35] Caller 3 (Bill):  
-Yeah.
+Yeah. Well, you know-
 
 [00:19:36] Art Bell:  
 Not every talk show host picks up and goes to the other side of the world and then keeps talking.
@@ -226,19 +232,19 @@ Huh. Art, I'd like to make a proposal if I could.
 I'm listening.
 
 [00:24:30] Caller 5 (Ron):  
-My wife is ill, and she's got cancer that might be very dangerous to her health. Serious, it is serious, and I know you don't like doing mass consciousness experiments, but I'd sort of like to put it out there for the coast.
+My wife is ill, and she's got cancer that might be very dangerous to her health. Serious, it is serious, and I know you don't like doing mass consciousness experiments, but I'd sort of like to put it out there for the Coast listeners.
 
 [00:24:46] Art Bell:  
-Okay, well, what - I don't do mass consciousness experiments. We do do prayer, of course.
+Okay, well, what - I don't do mass consciousness experiments. We do do prayer, of course. And-
 
 [00:24:52] Caller 5 (Ron):  
 Well, that would be fine.
 
 [00:24:53] Art Bell:  
-Yeah.
+Yeah, that's a kind of-
 
 [00:24:53] Caller 5 (Ron):  
-That's kind of. And what I was going to do was I was going to try to call Dean Radin and see if there's any blips on his screen whenever you know we talk about this and see if there is not something that is revealed in his eggs. You know the generators, the number generators.
+And what I was going to do was I was going to try to call Dean Radin and see if there's any blips on his screen whenever you know we talk about this and see if there is not something that is revealed in his eggs. You know the generators, the number generators.
 
 [00:25:13] Art Bell:  
 Well, you know you can watch the eggs yourself. Have you tried?
@@ -307,10 +313,16 @@ Just fine, sir.
 Ah, that's good. My question, or not my question, but my theory: we all are getting really sick and tired of the moon debunk promoters out there.
 
 [00:29:29] Art Bell:  
-Yeah.
+Yeah, I'm kind of tired of it too.
 
 [00:29:30] Caller 7:  
-I kind of like to use their own so-called evidence against them, and they always complain about the shadows going in different directions. Well, the other night, your buddy Mister Hoagland was on talking about the ancient glass structures on the moon. Let me run this theory by you. Say you got a very large glass or crystal structure, and then you got this big old bright sun out there, and the crystal structure is cut like into facets. Well, if the sun is coming through there, and when it hits those various facets, deflecting light,
+I kind of like to use their own so-called evidence against them.
+
+[00:29:35] Art Bell:  
+Okay.
+
+[00:29:35] Caller 7:  
+And they always complain about the shadows going in different directions. Well, the other night, your buddy Mister Hoagland was on talking about the ancient glass structures on the moon. Let me run this theory by you. Say you got a very large glass or crystal structure, and then you got this big old bright sun out there, and the crystal structure is cut like into facets. Well, if the sun is coming through there, and when it hits those various facets, deflecting light,
 
 [00:30:07] Art Bell:  
 It should produce a big rainbow effect.
@@ -728,10 +740,16 @@ Right. Well, basically, it goes something like this. Once upon a time, we were m
 Right?
 
 [00:54:25] Howard Bloom:  
-Totally intermixed. They spent eight years trying to toss Saddam out of power and put a revolutionary government like their own in charge, and they failed. They it cost them 1 million lives and God knows how many millions of dollars, and they failed. And then they came up with a clever scheme, according to the Guardian. The scheme went like this: there was a man named Ahmad Chalabi, and Ahmad Chalabi had spent 25 years working his way up in contacts in Washington. He had worked his way up in the level of his contacts in Congress, the Senate, in the Pentagon, and in the White House. And the Iranian intelligence agency phonied up a bunch of documents showing exactly where all of the weapons of mass destruction were and exactly what their nature was. Diagrams, charts, the whole thing, everything that you.
+Totally intermixed. They spent eight years trying to toss Saddam out of power and put a revolutionary government like their own in charge, and they failed. They it cost them 1 million lives and God knows how many millions of dollars, and they failed. And then they came up with a clever scheme, according to the Guardian. The scheme went like this: there was a man named Ahmad Chalabi, and Ahmad Chalabi had spent 25 years working his way up in contacts in Washington. He had worked his way up in the level of his contacts in Congress, the Senate, in the Pentagon, and in the White House. And the Iranian intelligence agency phonied up a bunch of documents showing exactly where all of the weapons of mass destruction were and exactly what their nature was.
+
+[00:55:10] Art Bell:  
+Mm-hmm.
+
+[00:55:11] Howard Bloom:  
+It- Diagrams, charts, the whole thing, everything that you would need to know.
 
 [00:55:15] Art Bell:  
-Boy, and I'll tell you, when we found out, we should drop Chalabi like a hot rock.
+Boy, and I'll tell you, when we found out, we sure dropped Chalabi like a hot rock.
 
 [00:55:19] Howard Bloom:  
 Well, what did we do? We dropped him in a way that was so peculiar and so mysterious that it hasn't been explained to this day. All of a sudden, we raided his home one day. We never gave an adequate reason why. He was our golden boy, who would take over Iraq for us, as far as we were concerned. And suddenly he was humiliated, and we never got an explanation. The only explanation we got was something vague about Chalabi having something to do with Iranian intelligence.
@@ -1144,7 +1162,7 @@ Very high conversion rate.
 Pretty damn good, yes.
 
 [01:31:53] Howard Bloom:  
-Now, what one of my friends from NSF has been doing is funding a lot of the technologies that are needed for space solar power. Specifically, if you send one satellite up and it unfurls its great vast arrays because they fold up like fans, they're fairly easy to carry, and you send another one up and another one up and another one up and another one up. They have. He's been funding robotic intelligences that will allow all of these assemblies to hook up together. But then I said to my friends in the space community a few weeks ago, it's not a good idea to have one central source of anything that can always be knocked out of the sky. Wouldn't it be better if Minneapolis had its own space solar power satellite? If the fans of the Brooklyn Dodgers, they don't exist anymore, but if the fan of the Oakland Dodgers had their own space solar power satellite up in space, in other words, if many independent groups could have their own space solar power satellites, so that like the internet, it's a vastly distributed form of ownership.
+Now, what one of my friends from NSF has been doing is funding a lot of the technologies that are needed for space solar power. Specifically, if you send one satellite up and it unfurls its great vast arrays because they fold up like fans, they're fairly easy to carry, and you send another one up and another one up and another one up and another one up. They have. He's been funding robotic intelligences that will allow all of these assemblies to hook up together. But then I said to my friends in the space community a few weeks ago, it's not a good idea to have one central source of anything that can always be knocked out of the sky. Wouldn't it be better if Minneapolis had its own space solar power satellite? If the fans of the Brooklyn Dodgers, they don't exist anymore, but if the fan of the Oakland Dodgers had their own space solar power satellite up in space, in other words, if many independent groups could have their own space solar power satellites, so that like the internet, it's a vastly distributed form of ownership. Not a-
 
 [01:32:55] Art Bell:  
 Yeah, the grid can be fed here on Earth,

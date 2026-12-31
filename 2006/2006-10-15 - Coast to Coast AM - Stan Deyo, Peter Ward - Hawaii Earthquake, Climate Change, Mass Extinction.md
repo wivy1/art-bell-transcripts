@@ -240,16 +240,22 @@ Aloha indeed. And over very quickly to Carol, also on the Big Island of Hawaii. 
 Yes, hi. I'm on the Hamakua Coast, and I'm about. I was looking at a map. It's about 60 miles from where the epicenter was. I'm on the east coast and look out on the Pacific in an old plantation house. And I'll tell you, I this is the strongest earthquake I experienced here. And the whole time that the earthquake was happening, the walls were just shaking. My next door neighbor said he was outside and he looked at his house and he thought it was going to come off of its foundation. And when I finally got up, I had glass all over the kitchen. I had broken glasses and broken plates and dishes, and they were strewn all over the floor. In the afternoon, I discovered I couldn't get a drawer open because my stove had moved. I measured the amount of movement that it had moved almost 3 inches on the floor. And this is also a post and pier house, so you know there's a lot of movement. It's a single wall construction, so there was a lot of movement. But the whole time, the whole 30 seconds, it felt like about two minutes, and it was glass breaking the whole time. I just it was just incredible. And we do have the landslides. We had power out on the Hamakua coast. We had power out here for five hours. It finally went on about noon.
 
 [00:26:12] Art Bell:  
-Okay. Well, even as far away as Honolulu, there are houses, hon, that have just come off their foundation. There are places on the street where the sidewalk has separated from the stores that it is adjacent to. That kind of thing. So, it's pretty serious.
+Okay. Well, even as far away as Honolulu,
 
-[00:26:28] Caller 4 (Carol):  
+[00:26:16] Caller 4 (Carol):  
 Yeah.
 
+[00:26:16] Art Bell:  
+There are houses, hon, that have just come off their foundation. There are places on the street where the sidewalk has separated from the stores that it is adjacent to. That kind of thing. So, it's pretty serious.
+
+[00:26:28] Caller 4 (Carol):  
+That far away, yeah.
+
 [00:26:29] Art Bell:  
-That far away.
+That far away, yeah.
 
 [00:26:30] Caller 4 (Carol):  
-Yeah, that's just amazing. Well, it's really good to talk with you and enjoy the Philippines. I was there for two years in the '60s in the Peace Corps, and I loved it.
+That's just amazing. Well, it's really good to talk with you and enjoy the Philippines. I was there for two years in the '60s in the Peace Corps, and I loved it.
 
 [00:26:41] Art Bell:  
 All right, Carol. Thank you very, very much for the call.
@@ -489,10 +495,16 @@ Yeah, I bet it's going to be hard to get to sleep tonight.
 Yeah, probably a little bit. But the cat's home, and the bed is made, and things are back up on the walls, and all the broken glass is in the trash. So I think -
 
 [00:45:20] Art Bell:  
-All right, well, Kathy and everybody else, keep your electronics off until you're sure the power is stable. Also, don't let your cat out. Your cat might take off under these conditions.
+All right, well, Kathy and everybody else, keep your electronics off until you're sure the power is stable. Also,
+
+[00:45:25] Caller 7 (Kathy):  
+Yeah.
+
+[00:45:25] Art Bell:  
+Don't let your cat out. Your cat might take off under these conditions.
 
 [00:45:28] Caller 7 (Kathy):  
-The cat was on the screen. I had to let him out.
+The cat was on the screen. I couldn't- I had to let him out.
 
 [00:45:31] Art Bell:  
 All right, thanks, Kathy.
@@ -672,7 +684,7 @@ All right, Peter. Let me ask you this. I'm curious about it. I'm sure a lot of t
 Yes, and those are precisely the places where the hydrogen sulfide is produced. We happily have what we call a mixed ocean over most of the oceans, except for those dead zones. Now, let's assume that the ocean changes from our present happy condition to the Mesozoic condition where it wasn't mixed at all, but a little bit of oxygen on top and no oxygen on the bottom. So, take one of those 200 or so dead zones, expand it to the size of the global ocean, and you have conditions, horrible conditions, and so my sense is that the way you get to that is by increasing global temperature, because obviously, Art, you know that the way the currents work now, the world tries to equilibrate. It's got a warm tropics and it's got a cold Arctic, and all that warm water goes north, and all that cold water goes south. But if the Arctic is warm and the tropics are warm, everything slows down and stops, and that's when the world goes dead. Ocean oxygen drops, hydrogen sulfide increases, bang, mass extinction.
 
 [01:05:46] Art Bell:  
-Well, where does most of our oxygen come from? There's a lot of controversy about that. I mean, some people say it's the rainforests. Others say it is the ocean, and still others say it's the trees. And I just, it's very confusing, Professor. Where does most of our oxygen come from?
+Wow. Where does most of our oxygen come from? There's a lot of controversy about that. I mean, some people say it's the rainforests. Others say it is the ocean, and still others say it's the trees. And I just, it's very confusing, Professor. Where does most of our oxygen come from?
 
 [01:06:12] Peter Ward:  
 Well, there was a professor, a colleague of mine at the University of Washington, and Don Brownlee, and I, colleague of mine, who was the Stardust principal investigator, who brought back that bit of comet. Well, we wondered what would be the end of the Earth, and we thought that life on Earth, or at least animal life, would end when you killed off all vegetation. And so we asked this guy, David Catling. So, David, if you made every single plant on the planet go away right now, how long would it be, or would it ever occur that oxygen would disappear? And he said that he did the calculations, and he said it would take 20 million years. In 20 million years, after the last plant died, there would be no oxygen left on the surface. So there's a series of feedbacks going round and round. It's not just the plants that are producing all the oxygen, as we know. There's oxygen coming in and out of chemical reactions, but it's driven by the plants. So if we remove the plants, we eventually remove all oxygen on our planet Earth, and that will happen. We estimate in 500 million years.
@@ -767,13 +779,19 @@ Well, the dead is when you can somehow cut off the free exchange of oxygen from 
 Oh, I know.
 
 [01:23:49] Peter Ward:  
-I was- I actually got a script of it. The last time we spoke, I'd been given a script before it came out, and you and I had a wonderful conversation about this. But the speed of it was too fast. In the movie, everything happens so quickly. They would drop such temperatures so quickly. It's not going to be that fast. But the premise of the movie is right on. This is right.
+I was- I actually got a script of it. The last time we spoke, I'd been given a script before it came out, and you and I had a wonderful conversation about this. But the speed of it was too fast. In the movie, everything happens so quickly. They would drop such temperatures so quickly. It's not going to be that fast. But the premise of the movie is right on. This is-
 
 [01:24:08] Art Bell:  
-Well, it had to be fast. It was a you know less than two-hour movie. I mean, you can only do so much.
+Right. Well, it had to be fast. It was a you know less than two-hour movie. I mean, you can only do so much.
 
 [01:24:14] Peter Ward:  
-True enough. No, the dead zones are increasing in size. I live at right next to a beautiful body of water called Puget Sound, and we have a big arm of it called Hood Canal, which is very long. It's tens of miles long, and it is absolutely dead now. The last sort of gasp was this summer. This isn't a deep ocean. This is a fjord, and it's happening in Norway. As you know, it's happening in many places. The Gulf of Mexico is especially scary. But when they go from oxygenated to non-oxygenated, it's the microbes that change, and they're packed. The more, or the less oxygen you get, actually, the more microbes you can get, and it's these nasty devils that produce the toxins and the gases that are so poisonous.
+True enough.
+
+[01:24:15] Art Bell:  
+Two hours. Yeah.
+
+[01:24:16] Peter Ward:  
+No, the dead zones are increasing in size. I live at right next to a beautiful body of water called Puget Sound, and we have a big arm of it called Hood Canal, which is very long. It's tens of miles long, and it is absolutely dead now. The last sort of gasp was this summer. This isn't a deep ocean. This is a fjord, and it's happening in Norway. As you know, it's happening in many places. The Gulf of Mexico is especially scary. But when they go from oxygenated to non-oxygenated, it's the microbes that change, and they're packed. The more, or the less oxygen you get, actually, the more microbes you can get, and it's these nasty devils that produce the toxins and the gases that are so poisonous.
 
 [01:24:57] Art Bell:  
 So, when they say dead zones, they really mean dead. No fish.
@@ -1331,7 +1349,13 @@ I think we've gone past. I think we've tipped into. Well, I'll give you one exam
 Gee, even if you could get it so Windows doesn't crash, I'd be happy.
 
 [02:26:04] Peter Ward:  
-I agree, entirely.
+I agree,
+
+[02:26:05] Art Bell:  
+Br-
+
+[02:26:05] Peter Ward:  
+Entirely.
 
 [02:26:07] Art Bell:  
 Brian, you're on the air with Professor Ward.

@@ -1159,28 +1159,31 @@ The Second Coming of the Messiah about a Pentagon analyst who comes up with a so
 Right.
 
 [02:20:37] Caller 8 (Ronald):  
-Step two. Step two, we all secure the manufacturer's statement of origin for our automobiles. That gives us control over our vehicles. They can't tow those away from us anymore. When you buy your car, you just get a certificate of title and you sign away the MSO. Step three, everybody gets the grant deed for their land. Now their land can no longer be taken away. Now, on one day, everybody, even military and police, on step four tear up their national ID card. This gets rid of the global military-industrial complex because there are no more corporations because we have they have no more employees.
+Step two. Step two, we all secure the manufacturer's statement of origin for our automobiles. That gives us control over our vehicles. They can't tow those away from us anymore. When you buy your car, you just get a certificate of title and you sign away the MSO. Step three, everybody gets the grant deed for their land. Now their land can no longer be taken away. Now, on one day, everybody, even military and police, on step four tear up their national ID card. This gets rid of the global military-industrial complex because there are now no more corporations because we have- they have no more employees.
 
 [02:21:09] Art Bell:  
-And step five.
+And step five?
 
-[02:21:10] Caller 8 (Ronald):  
-Step five, burn all of the currency.
+[02:21:09] Caller 8 (Ronald):  
+We're employees through- Step five, burn all of the currency.
 
-[02:21:13] Art Bell:  
-Burn all the currency.
+[02:21:14] Art Bell:  
+Burn all the currency. All right.
 
 [02:21:14] Caller 8 (Ronald):  
-Eradicate them.
+That will eradicate them.
 
 [02:21:15] Art Bell:  
 Listen,
 
 [02:21:16] Caller 8 (Ronald):  
-That's my solution.
+And that's my solution.
 
 [02:21:17] Art Bell:  
 Don't burden yourself with step five. Send it off to me, UPS. I'll give you an address, right?
+
+[02:21:22] Caller 8 (Ronald):  
+Okay.
 
 [02:21:23] Richard Dolan:  
 I'll just jump in real quickly, and I thought the caller, you know, he's talking about corporations essentially posing as nation- nations posing as corporations. No, corporations posing as nations. That is right. I mean, I think what we're in an era of basically transnational corporate control over our reality, and we kind of touched on that earlier in the program. In terms of solutions, with respect to the caller, I've you know there are always people who come in with the solution to all of the world's problems, and I just don't think it's that simple. Never have. This has been- He's not the first, and I'm sure he won't be the last to have solved how to fix all of it.
@@ -1371,8 +1374,17 @@ Well, all right, you had me at orange orb, and then you lost me at 190. So let m
 [02:30:20] Caller 12 (Ted):  
 No, no, it's my IQ. It's just
 
-[02:30:22] Richard Dolan:  
-I know that's what you said. It is. We got that. But if you actually had an IQ of 190, you'd probably be one of the top 10 most intelligent people in the entire world. And I mean, if that's the case, then good for you. As far as the orb goes, there are a lot of orange orb stories. I've gotten them from individuals that I know very well and that I know are truthful with me. I think the orange orb phenomenon is real. There's, they seem to be intelligent. There actually, there's a number of these cases where there seems to be a telepathic kind of connection between the orb and the person, to the extent that someone wakes up at like 2 in the morning and they have an urge to look out their bedroom window and voila, there's an orb out there. There's something going on, and I've heard these stories many times, not just a few times. So I think this is a real thing. In terms of everything that you're saying, it did to you or for you, I don't know how to comment on that. I'm not aware of anyone having experience with these things and they suddenly are no longer able to read, or if the orb somehow affects one's intelligence or anything like that. I don't know. I've never. That's something that's completely foreign to my research.
+[02:30:22] Art Bell:  
+Yeah, yeah, yeah.
+
+[02:30:23] Richard Dolan:  
+I know that's what you said it is.
+
+[02:30:24] Art Bell:  
+We got that, but you kind of-
+
+[02:30:24] Richard Dolan:  
+But if you actually had an IQ of 190, you'd probably be one of the top 10 most intelligent people in the entire world. And I mean, if that's the case, then good for you. As far as the orb goes, there are a lot of orange orb stories. I've gotten them from individuals that I know very well and that I know are truthful with me. I think the orange orb phenomenon is real. There's, they seem to be intelligent. There actually, there's a number of these cases where there seems to be a telepathic kind of connection between the orb and the person, to the extent that someone wakes up at like 2 in the morning and they have an urge to look out their bedroom window and voila, there's an orb out there. There's something going on, and I've heard these stories many times, not just a few times. So I think this is a real thing. In terms of everything that you're saying, it did to you or for you, I don't know how to comment on that. I'm not aware of anyone having experience with these things and they suddenly are no longer able to read, or if the orb somehow affects one's intelligence or anything like that. I don't know. I've never. That's something that's completely foreign to my research.
 
 [02:31:29] Art Bell:  
 I love people who say "I don't know" when they don't know. Here in Pahrump, Nevada, I think you're my first caller from Pahrump, Nevada. You're on the air.

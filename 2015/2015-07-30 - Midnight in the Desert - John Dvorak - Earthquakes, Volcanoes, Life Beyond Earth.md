@@ -139,7 +139,7 @@ Oh.
 Yes, it is possible.
 
 [00:14:37] Art Bell:  
-You were going to say no.
+I thought you were going to say no.
 
 [00:14:40] John Dvorak:  
 This is the scenario that people worry about a great deal. To back up a little bit, in the last few decades, one of the things we've learned about earthquakes is that they are not random, and they don't reoccur like clockwork.
@@ -783,7 +783,13 @@ Well, that's right. And when you feel in your heart, you're very much torn apart
 Yes.
 
 [00:54:49] John Dvorak:  
-But they're extremely awesome. And if I could tell you, remember there was an earthquake in Chile about four years ago. It did a huge amount of destruction.
+But they're extremely awesome. And if I could tell you, remember there was an earthquake in Chile about four years ago.
+
+[00:54:58] Art Bell:  
+I do.
+
+[00:54:59] John Dvorak:  
+It did a huge amount of destruction.
 
 [00:55:00] Art Bell:  
 I do.
@@ -1698,13 +1704,22 @@ Yeah, he goes into the black hole, and it's a little confusing, but he basically
 That's right. If I had been an advisor on that film, I would have said, "Okay, let's not use a black hole. Let's use a wormhole." A wormhole has that type of physics. However, nobody has proof of the existence of a wormhole yet. That's one of the very curious things in the history of physics. Einstein developed the general theory of relativity in 1915. Less than a year later, a German scientist called Schwarzschild found solutions. Two. One was a black hole. One is a wormhole. And now we have lots of evidence for the existence of black holes, but we still don't know if wormholes are a reality.
 
 [01:54:40] Art Bell:  
-You know, the end of that movie confused me a little bit too. Did you watch?
+You know, the end of that movie confused me a little bit too. Did you watch-
 
 [01:54:44] Caller 3:  
-Actually, use a wormhole as a plot point for them to travel across the universe,
+They actually use a wormhole as a plot point for them to travel across the universe.
+
+[01:54:50] Art Bell:  
+Mm-hmm.
 
 [01:54:50] John Dvorak:  
-Right. And that's what happens with a wormhole if they exist. Also, I had no idea what was the thing with the fight with Matt Damon. That didn't move the narrative along at all.
+Right. And that's-
+
+[01:54:51] Caller 3:  
+And they just use it like a portal.
+
+[01:54:51] John Dvorak:  
+That's what happens with a wormhole if they exist. Also, I had no idea what was the thing with the fight with Matt Damon. That didn't move the narrative along at all.
 
 [01:55:02] Art Bell:  
 You should be an advisor on a movie. Would you like to do that?
@@ -2227,11 +2242,11 @@ Yes,
 [02:27:34] John Dvorak:  
 Or people have also suggested it's a phase change in the minerals.
 
-[02:27:40] Art Bell:  
-They said it was like it rang the-
+[02:27:39] Art Bell:  
+Huh. They said it was like it rang the-
 
 [02:27:41] John Dvorak:  
-Earthquakes that deep.
+For earthquakes that deep.
 
 [02:27:42] Art Bell:  
 Yeah, it rang the earth like a bell. They said.

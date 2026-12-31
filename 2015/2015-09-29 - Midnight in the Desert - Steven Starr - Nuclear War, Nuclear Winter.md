@@ -263,10 +263,10 @@ So in a way, multiple warheads are just a way of doing more with less, sort of.
 Well, you know, if you want to get into the calculations, if you set off a number of smaller warheads over an area, you actually create more blast damage and just as big a thermal effects as one big warhead. Military planners tend to focus on blast, which is because they wanted you know, and so that's why a city like New York or well Washington D.C. would be a good example. They might target it with say 40 warheads, where actually one of these 800 kiloton warheads would be more than enough to set the whole city and way beyond into the suburbs on fire.
 
 [00:36:11] Art Bell:  
-100 and some odd miles, right? Of yeah,
+100 and some odd miles, right? Of just-
 
 [00:36:14] Steven Starr:  
-It's a you know they calculate these firestorms based on average weather conditions, but even under the very worst weather conditions, for 800 kiloton warhead, you're going to have about 90 square miles where you're going to have a certain fire zone. But on average weather conditions, it's more like about 150 square miles, and it can be more than that on an exceptionally clear day. So I, on my website, I focus on fire because as we mentioned earlier, it's the fire is what creates the smoke, and the smoke gets up into the stratosphere and can block the sunlight and create these ice age weather conditions on Earth that eliminate the ability to grow food crops for years.
+Yeah, it's a- you know, they calculate these firestorms based on average weather conditions, but even under the very worst weather conditions, for 800 kiloton warhead, you're going to have about 90 square miles where you're going to have a certain fire zone. But on average weather conditions, it's more like about 150 square miles, and it can be more than that on an exceptionally clear day. So I, on my website, I focus on fire because as we mentioned earlier, it's the fire is what creates the smoke, and the smoke gets up into the stratosphere and can block the sunlight and create these ice age weather conditions on Earth that eliminate the ability to grow food crops for years.
 
 [00:36:54] Art Bell:  
 Assuming a full exchange, how long would a nuclear winter?
@@ -758,13 +758,13 @@ Yeah. They, you know, if we had anything similar that today, it would destroy al
 Sure.
 
 [01:27:31] Steven Starr:  
-So that's another issue with all these spent fuel pools. That doesn't have it's not nuclear war, but you know, it's something that we ought to worry about. So that's another reason why I'm not really a big fan of nuclear power. I just I see that I my opinion they need to. That's something that they that we need to address immediately. We have to get the spent fuel out of these swimming pools and into at least interim storage. Yeah,
+So that's another issue with all these spent fuel pools. That doesn't have it's not nuclear war, but you know, it's something that we ought to worry about. So that's another reason why I'm not really a big fan of nuclear power. I just I see that I my opinion they need to. That's something that they that we need to address immediately. We have to get the spent fuel out of these swimming pools and into at least interim storage.
 
 [01:27:55] Art Bell:  
-They want to move it a few miles from me if they can. Yeah,
+Yeah, they want to move it a few miles from me if they can. I'm not-
 
 [01:27:59] Steven Starr:  
-I think they should put it in the basement of the White House. You know.
+Yeah, I think they should put it in the basement of the White House. You know.
 
 [01:28:04] Art Bell:  
 Ah, yeah. Well.
@@ -803,10 +803,10 @@ Uh-huh.
 But you know, that's a problem. We're moving towards an arms race in space, and you know, it's. But I think, as far as I know, nobody's got stations out there with you know weapons mounted on them.
 
 [01:30:39] Art Bell:  
-Well, there sure would be a good reason to have them up there. I mean, well,
+Well, there sure would be a good reason to have them up there. I mean-
 
 [01:30:43] Steven Starr:  
-They used to talk about we originally, we actually planned to put them on the moon at one point. That was a long time ago, but
+Well, they used to talk about we originally, we actually planned to put them on the moon at one point. That was a long time ago, but
 
 [01:30:50] Art Bell:  
 Well, the moon that that would be too much warning. But I mean, my goodness, if they're sitting up there on satellites now, you're talking about. I don't know that there'd be any warning at all, would there?
@@ -1031,10 +1031,10 @@ I'll be darned. Back to something we discussed sort of a few little while ago. I
 I don't think there are. Although I would say that you know I have no way to know that they're not. I think that the they don't really have to keep them in space because they have so many ready to go here on Earth that can hit they can hit any target they want on Earth in at least at the very most an hour and most of the time 30 minutes or less.
 
 [01:51:14] Art Bell:  
-Usually, if we can do something, we do it, and I'll leave it. Yeah,
+Usually, if we can do something, we do it, and I'll leave it at that.
 
 [01:51:18] Steven Starr:  
-There's that's part of the reason when they talk about moving nuclear weapons to Europe. You know, this is all a political thing. You know, it's although it's dangerous because if you put you forward based nuclear weapons say in NATO countries, then you make them in a sense not only easier to use but they're also more at risk for terrorism and threat. It's a bad idea, and you can still hit any target you want with a U.S. Trident sub can carry up to 200 warheads. You know that are independently targetable. Oh, under the START treaty, they supposedly carry less, but you know, just one sub has enough warheads to take out every major city in Russia or you know whatever. And they also have outfitted some of these subs to carry conventional warheads. So, and they or cruise missiles.
+Yeah. There's- and that's part of the reason when they talk about moving nuclear weapons to Europe. You know, this is all a political thing. You know, it's although it's dangerous because if you put you forward based nuclear weapons say in NATO countries, then you make them in a sense not only easier to use but they're also more at risk for terrorism and threat. It's a bad idea, and you can still hit any target you want with a U.S. Trident sub can carry up to 200 warheads. You know that are independently targetable. Oh, under the START treaty, they supposedly carry less, but you know, just one sub has enough warheads to take out every major city in Russia or you know whatever. And they also have outfitted some of these subs to carry conventional warheads. So, and they or cruise missiles.
 
 [01:52:14] Art Bell:  
 Okay.
@@ -1355,7 +1355,13 @@ And we seem to have moved into a- All right. Let me try another approach. I freq
 Well, I believe Carl Sagan talked about that one time, and he said that he had a theory that once a civilization became intelligent enough to create, you know, nuclear power, that it was more likely to self-destruct, and that's the reason why we didn't, you know, wind up communicating with many others. But you know, I'm not I listened to a National Press Club conference not too long ago where there were quite a few like hard bitten military guys and Air Force pilots and they came forward with a lot of data showing their interactions with UFOs and you know I mean I don't I'm not going to rule out a lot of possibilities that are out there I think but whatever it takes for us to consider ourselves a species you know if it takes a disease you know that threatens to wipe out humanity or if it takes a spaceship to land and we realize we're not the only life force well whatever it takes it's okay with me if we can come to the grips with the fact that the nuclear weapons that we have amount to a self-destruct mechanism for the human race.
 
 [02:16:31] Art Bell:  
-All right, let's go to Flip on Skype. Hi. Hello.
+All right, let's go to Flip on Skype. Hi.
+
+[02:16:35] Caller 7 (Flip):  
+Hello, Art.
+
+[02:16:36] Art Bell:  
+Hello.
 
 [02:16:37] Caller 7 (Flip):  
 I had a quick question for Mr. Starr. What would happen if somebody were to hijack a commercial airliner and crash it into a nuclear power plant?

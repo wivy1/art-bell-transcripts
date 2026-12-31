@@ -180,14 +180,23 @@ All right, let's try.
 [00:15:11] Josh Grindlay:  
 You know, Art, I don't know. I don't think this debate is going to be very useful when we have such biased views and such lack of comprehension of simple facts and figures. Maybe we are going to respond to the fact that Columbus was aware the Earth was round. He watched masts of ships appear before the ships appeared. That's what happens on a spherical globe, Jon.
 
+[00:15:33] Jon the Morgile:  
+That's a fallacy.
+
 [00:15:33] Art Bell:  
-That's a good one. Oh, good one.
+Good one. Oh, good one.
 
 [00:15:35] Jon the Morgile:  
-That is a fallacy. We have
+That is a fallacy. We have excellent-
 
 [00:15:36] Josh Grindlay:  
-No, no, it's not. It's an observed fact. Go out on a boat, and you'll see it for yourself.
+No, it's not a fallacy.
+
+[00:15:37] Art Bell:  
+No, it's not!
+
+[00:15:38] Josh Grindlay:  
+It's observed fact. Go out on a boat, and you'll see it for yourself.
 
 [00:15:42] Art Bell:  
 Obviously, they're going to see the mast first, Jon. Of course they are.
@@ -385,10 +394,10 @@ All of it.
 Yeah, that makes the spin of the Earth look trivial. But again, that has nothing to do with, you know, the motion of the plane in flight from, you know, now I think we're sort of using relative velocities because you're making it as if the plane were flying in a frame of reference that was the ether, as it used to be called, before we understood what space was all about, and that's not what's going on here. The plane is taken off from a point on the solid Earth. You would like it to be flat, but of course it's demonstrably round. But that has nothing to do with that your misconception about relative velocities.
 
 [00:24:18] Jon the Morgile:  
-No, it has nothing to do with relative velocities, sir. It has.
+No, it has nothing to do with relative velocities, sir. It has to do-
 
 [00:24:21] Josh Grindlay:  
-That's what you're trying to say. You're saying if I'm flying east, I'm flying faster than I'm flying.
+Well, that's what you're trying to say. You're saying if I'm flying east, I'm flying faster than I'm flying west.
 
 [00:24:25] Jon the Morgile:  
 It has to do. Okay, so if you're driving down the highway and you're going 65 miles an hour down the highway, and the car coming towards you is going 65.
@@ -512,10 +521,10 @@ Yeah, it's a good question, and the reason is, see, you're still thinking of the
 No, no, no. I'm letting it be flat now, so that makes it even worse when it's flat.
 
 [00:37:16] Jon the Morgile:  
-Okay, well, let's- Yeah. No, no. Well, then you're- but you're misunderstanding though. You got to understand the North Pole is in the center of the dartboard, okay? And then the next ring out on the dartboard is the Northern Hemisphere, and then the next ring out on the dartboard is the Southern Hemisphere. Now, first of all, and this is admitted, all of the maps that we have are all wrong. You can fit Canada twice in the length of Russia, so all of the relative sizes are wrong on the maps, anyways. So it's really
+Okay, well, let's- Yeah. No, no. Well, then you're- but you're misunderstanding though. You got to understand the North Pole is in the center of the dartboard, okay? And then the next ring out on the dartboard is the Northern Hemisphere, and then the next ring out on the dartboard is the Southern Hemisphere. Now, first of all, and this is admitted, all of the maps that we have are all wrong. You can fit Canada twice in the length of Russia, so all of the relative sizes are wrong on the maps, anyways. So it's really-
 
 [00:37:44] Josh Grindlay:  
-That means if I were walking from A to B, all those maps being wrong, I could get there much faster or much longer than my map would have told me. Is that what you're saying?
+So that means if I were walking from A to B, all those maps being wrong, I could get there much faster or much longer than my map would have told me. Is that what you're saying?
 
 [00:37:53] Jon the Morgile:  
 No, well, the maps still work because, like, okay, you can walk around.
@@ -524,10 +533,16 @@ No, well, the maps still work because, like, okay, you can walk around.
 They're wrong, but they still work. Okay.
 
 [00:37:59] Jon the Morgile:  
-No, no. You well, you're twisting my words. The reason that the maps are inaccurate is because they're assuming that the Earth is a globe when taking the measurements and you know measuring the relative differences in sizes of the continents, but you can, you have to study the model. I mean, I wish you would at least study the flat Earth model before assuming that it's-
+No, no. You well, you're twisting my words. The reason that the maps are inaccurate is because they're assuming that the Earth is a globe when taking the measurements and you know measuring the relative differences in sizes of the continents, but you can, you have to study the model. I mean, I wish you would at least study the flat Earth model before assuming that it's incorrect.
 
 [00:38:21] Josh Grindlay:  
-I think it would be fascinating to study because I've already pointed out to you here, and I'm not sure you've been following what I'm saying. That what your model is suggesting is already, you know, self-contradictory. We can't have the same three-hour time difference between New York and L.A. if my light bulb, the sun, is only 3,000 miles above them on a flat plane.
+Oh, I think it would be fascinating to study because I've-
+
+[00:38:24] Jon the Morgile:  
+Yeah.
+
+[00:38:24] Josh Grindlay:  
+I've already pointed out to you here, and I'm not sure you've been following what I'm saying. That what your model is suggesting is already, you know, self-contradictory. We can't have the same three-hour time difference between New York and L.A. if my light bulb, the sun, is only 3,000 miles above them on a flat plane.
 
 [00:38:42] Art Bell:  
 Right.
@@ -668,13 +683,19 @@ The pretty pictures
 You're not-
 
 [00:42:58] Jon the Morgile:  
-Trump science. Yeah.
+Trump science.
+
+[00:42:58] Art Bell:  
+Yes.
+
+[00:42:58] Jon the Morgile:  
+So, yeah.
 
 [00:42:59] Art Bell:  
-You're not responding.
+You're not responding. The Hubble-
 
 [00:43:00] Josh Grindlay:  
-The Hubble stuff is just all just fluffy pretty pictures and no science. Is that it?
+So the Hubble stuff is just all just fluffy pretty pictures and no science. Is that it?
 
 [00:43:05] Jon the Morgile:  
 They are definitely pretty pictures.
@@ -734,7 +755,25 @@ We can see it with our own eyes, sir.
 You're failing to see what's right in front of you because you cannot imagine our world is any but flat.
 
 [00:44:59] Josh Grindlay:  
-No, no, I can imagine what you're talking about, and I have trouble taking it seriously because it's so demonstrably false. And you're accusing me of listing the fact.
+No, no, I can imagine what you're talking about, and I just
+
+[00:45:02] Jon the Morgile:  
+No, you-
+
+[00:45:02] Josh Grindlay:  
+have trouble taking it seriously because it's so
+
+[00:45:05] Jon the Morgile:  
+Well-
+
+[00:45:05] Josh Grindlay:  
+demonstrably false.
+
+[00:45:07] Jon the Morgile:  
+And I'll tell you.
+
+[00:45:07] Josh Grindlay:  
+And you're accusing me of listing the fact.
 
 [00:45:09] Jon the Morgile:  
 Well, hang on a second, and I'll tell you. Six months ago, I would have agreed with you that our world is a globe spinning around the sun, and if you would have mentioned the word flat Earth, I would have laughed and gone about my business.
@@ -791,13 +830,13 @@ You would be forced to conclude, Jon. There's absolutely no alternative that we 
 And see that.
 
 [00:47:21] Josh Grindlay:  
-Copernicus came along and understood that it was just the. And
+Copernicus came along and understood that it was just the
 
 [00:47:26] Jon the Morgile:  
-That is exactly why that is
+And that is exactly why, that is exactly-
 
-[00:47:27] Josh Grindlay:  
-Exactly the heliocentric view. And we've been on that course ever since. All the all of the misconceptions and things that didn't quite fit in the Ptolemaic view of what our solar system is all about, which was a much, much simpler thing to understand. We had no clue that there were galaxies or and everything else going on until the 1920s. So this is the last several hundred years, 500 years, 400 years since Copernicus, when all of this revolution has taken place. But right up through the last 50 years, so what? You're doing the right thing to be skeptical, but this is exactly what science has done.
+[00:47:29] Josh Grindlay:  
+heliocentric view. And we've been on that course ever since. All the all of the misconceptions and things that didn't quite fit in the Ptolemaic view of what our solar system is all about, which was a much, much simpler thing to understand. We had no clue that there were galaxies or and everything else going on until the 1920s. So this is the last several hundred years, 500 years, 400 years since Copernicus, when all of this revolution has taken place. But right up through the last 50 years, so what? You're doing the right thing to be skeptical, but this is exactly what science has done.
 
 [00:48:06] Jon the Morgile:  
 Doctor, have you ever read Zetetic Astronomy by Doctor Rowbotham?
@@ -956,13 +995,13 @@ Coming to you at the speed of light in the darkness. This is Midnight in the Des
 Here I am. We've got with us Jon. He's anonymous beyond that name, for business purposes, and Doctor Josh Grindlay. And we're discussing whether or not the Earth is flat. It's been pretty spirited, I would say. I would like to get a couple more points in. I can sense the doctor is getting close to bailing. But a couple of more points. And for example, here's one. Jon says, how can the upper atmosphere be adjacent to the vacuum of outer space?
 
 [00:54:44] Josh Grindlay:  
-Gravity, Jon. Gravity pulls the atmosphere, keeps it on this round globe. Why is it round? Because that's the equilibrium shape that a mass must assume. That's why stars are round, spherical. They're not pancakes. So all of this we understand, Jon. But again, I'm not trying to sound like I'm belittling. I hope I don't convey that. I'm trying to convince you, Jon, that you ought to lighten up here and understand what the whole world of science has arrived at, not just recently, but over hundreds of years, and with such incredible discovery in the last decade or two. Those Hubble images we were talking about. I could also talk about X-ray images that we have from the Chandra telescope. So it's gravity,
+Gravity, Jon. Gravity pulls the atmosphere, keeps it on this round globe. Why is it round? Because that's the equilibrium shape that a mass must assume. That's why stars are round, spherical. They're not pancakes. So all of this we understand, Jon. But again, I'm not trying to sound like I'm belittling. I hope I don't convey that. I'm trying to convince you, Jon, that you ought to lighten up here and understand what the whole world of science has arrived at, not just recently, but over hundreds of years, and with such incredible discovery in the last decade or two. Those Hubble images we were talking about. I could also talk about X-ray images that we have from the Chandra telescope.
 
-[00:55:37] Jon the Morgile:  
-Gravity, and you got
+[00:55:35] Jon the Morgile:  
+So it's gravity. Gravity, and you got grav-
 
 [00:55:37] Josh Grindlay:  
-Gravity, and you think they're all fake? It's just this is just so discouraging.
+And you think they're all fake? It's just this is just so discouraging.
 
 [00:55:41] Art Bell:  
 Well, everything that does seem to be proof, Doctor, you're right, seems to be then judged to be fake by Jon, and Jon sounds like such a bright guy that I just can't figure how he you know he obviously believes this.
@@ -1013,10 +1052,13 @@ Yeah that have never been that have never ever been detected, even though
 That's right. But there now is an enormous big telescope in the state of Washington, and another one in Louisiana, and another one in Italy, and in Europe, and those gigantic gravitational wave telescopes are now almost sensitive enough to detect the gravitational wave sources that we have proven are out there.
 
 [00:58:27] Jon the Morgile:  
-Gravity is a theoretical fantasy that was dreamed up by
+Gravity is a theoretical fantasy that was dreamed up by proponents of the globe model.
+
+[00:58:29] Art Bell:  
+Woof!
 
 [00:58:30] Josh Grindlay:  
-Jon. I don't. I don't think that's what anybody else but you and your colleagues and your-
+Well, Jon, I don't- I don't think that's what anybody else but you and your colleagues and your-
 
 [00:58:38] Jon the Morgile:  
 No, that is what it is. That's what gravity did.
@@ -1217,10 +1259,10 @@ Oh, I can- I can tell you about it. So, okay.
 is all something we understand. And what you're proposing, beginning with your model for the sun, which is the most fantastic thing that is has nothing whatsoever to do with physics. Magnetic anomalies producing the enormous luminosity of the sun that is keeping us all warm and you know alive.
 
 [01:06:26] Jon the Morgile:  
-Well, the celestial bodies are
+Well, the celestial bodies, including
 
-[01:06:30] Josh Grindlay:  
-Totally fanciful thinking.
+[01:06:27] Josh Grindlay:  
+Jon, this is totally fanciful thinking that you're-
 
 [01:06:30] Jon the Morgile:  
 The sun and the moon and the stars and the wandering stars, the planets, and you know the celestial bodies are definitely beautiful and mysterious features of our world. It's not a heliocentric model with an infinite universe. The whole model is wrong.
@@ -1247,7 +1289,13 @@ Well, I'm sorry, sir, but I could say the same thing. It's been irrefutably prov
 Jon, an open mind is looking at data, data, my friend, pictures, real measurements, not distorted maps with the North Pole at the center and all this
 
 [01:07:30] Jon the Morgile:  
-Perfectly visible buildings from over 50 miles away and planes that somehow have identical durations traveling east and west on a globe spinning to the east. No, but you went through it and you glossed over it. You didn't.
+Perfectly visible buildings from over 50 miles away and planes that somehow have identical durations traveling east and west on a globe spinning to the east.
+
+[01:07:39] Josh Grindlay:  
+Well, Jon, we went through all that. I-
+
+[01:07:41] Jon the Morgile:  
+No, but you went through it and you glossed over it. You didn't.
 
 [01:07:44] Josh Grindlay:  
 Oh, I didn't gloss over anything, Jon. You just weren't listening. You weren't understanding.
@@ -1394,16 +1442,16 @@ Well, then you've misled. You've misled a lot of people because on an Earth that
 No, no, that's only Jon. Look, because you don't understand simple geometry. That would only be true, Jon, if the Earth's spin axis were perpendicular to its orbit around the Sun. Then we would have equal days and nights, correct? But it's not. The Earth is tilted.
 
 [01:12:55] Jon the Morgile:  
-The tilt has.
+The tilt has nothing to do-
 
 [01:12:56] Josh Grindlay:  
 That's why we have seasons, Jon. That's why we have winter in the north.
 
 [01:13:01] Jon the Morgile:  
-The reason we have seasons is because the-
+The reason we have seasons is because the sun-
 
 [01:13:02] Josh Grindlay:  
-Opposite time that the sun is in the southern hemisphere. These are all basic facts.
+At the opposite time that the sun is in the southern hemisphere. These are all basic facts.
 
 [01:13:07] Jon the Morgile:  
 The sun is traveling in an oscillating flat circle around the magnetic center, which is fixed on.
@@ -1445,10 +1493,10 @@ As I told Art, this debate is interesting. It's been fun, and I respect your poi
 Yeah, there was. And again, I was simply compelled to look at the evidence and scrutinize both models and draw rational, verifiable conclusions. And I wish you would do the same thing.
 
 [01:15:27] Josh Grindlay:  
-Okay, well, Jon, this is what I do every day. I do verifiable models, and
+Okay, well, Jon, this is what I do every day. I do verifiable models, and-
 
 [01:15:33] Jon the Morgile:  
-And well, by saying that gravity is a proved fact, you are not a scientist, sir.
+Well, by saying that gravity is a proved fact, you are not a scientist, sir.
 
 [01:15:37] Josh Grindlay:  
 Oh, Jon. Jon, listen. This gets to be the point where it's just not useful to discuss. It's not just me thinking that gravity is a proven fact. This goes back to all of the physics. I refuse to, you know, there are points at which I'm sorry.
@@ -1505,7 +1553,7 @@ Oh, this is what science is all about questioning, questioning.
 No, it isn't, sir. Because I've already proved to you in this conversation that the world is flat and stationary.
 
 [01:18:21] Josh Grindlay:  
-No, you have not. But then you think you have. But your proof is demonstrably wrong, and I'm not going to go back over it. I've pointed out to you. No, you've ways that your so-called proof is ridiculous. We can measure distances. Haven't even considered that we're living on a spherical surface. So we're not going to go back over this again. This is where we started an hour and a half ago. So again, the tragedy is you're just denying intellectual history and thinking. It has nothing to do with being led astray. It's the opposite. It's the exact opposite. What science does is to confront the very primitive ways we could only understand our world back in prehistoric times. What you're proposing is, of course, exactly what everybody thought more or less must be the case. We're on a flat earth. It began as a on the back of a turtle or God knows what. All of this has taken over tens of thousands of years, but really only over the last 500 years, 2,000 years. Again, going back to the Greeks, to finally be clarified, and there's no fakery or you know misleading thing going on, but which is of course what you require to make your theory stand up in light of all the evidence. And when you say
+No, you have not. But then you think you have. But your proof is demonstrably wrong, and I'm not going to go back over it. I've pointed out to you. No, you've ways that your so-called proof is ridiculous. We can measure distances. Haven't even considered that we're living on a spherical surface. So we're not going to go back over this again. This is where we started an hour and a half ago. So again, the tragedy is you're just denying intellectual history and thinking. It has nothing to do with being led astray. It's the opposite. It's the exact opposite. What science does is to confront the very primitive ways we could only understand our world back in prehistoric times. What you're proposing is, of course, exactly what everybody thought more or less must be the case. We're on a flat earth. It began as a on the back of a turtle or God knows what. All of this has taken over tens of thousands of years, but really only over the last 500 years, 2,000 years. Again, going back to the Greeks, to finally be clarified, and there's no fakery or you know misleading thing going on, but which is of course what you require to make your theory stand up in light of all the evidence. And when you say that NASA is fake-
 
 [01:19:44] Jon the Morgile:  
 Well, actually the simple verifiable truth
@@ -1517,10 +1565,10 @@ Reveals what-
 Has nothing to do with the globe. The globe is demonstrably false, and in fact it's preposterous if you scrutinize it.
 
 [01:19:55] Josh Grindlay:  
-Well, okay. At that point, Jon, I'm sorry, I'm going to sign off because it. I've tried to can you know make you aware of the beauty.
+Well, okay. At that point, Jon, I'm sorry, I'm going to sign off because it. I've tried to can you know make you aware of the beauty of sci-
 
 [01:20:04] Jon the Morgile:  
-So you've regurgitated the programming is all you've done.
+No, you've regurgitated the programming is all you've done.
 
 [01:20:07] Art Bell:  
 Well, actually, I think he's done a great job, Doctor. I want to have you back and talk about black holes, pulsars, all kinds of good things.
@@ -1696,7 +1744,7 @@ Well, it tells us something about I don't know what it tells us. You know, it's 
 You know, and as I'm not sure how old he was, but I assume we're probably in the same generation.
 
 [01:40:41] Art Bell:  
-Sounds like
+Sounds like. Yeah.
 
 [01:40:42] Caller 2:  
 I love space, and I'm jealous of your generation. You guys got to see the moonwalk. We have nothing. We shut down our space program. It's a shame. It's a shame.
@@ -1954,16 +2002,28 @@ Oh, Ernest. Ernest, this is our overseas line, buddy. So no matter how much mone
 I'm sorry. You know, you have you don't post where the
 
 [01:53:47] Art Bell:  
-Okay
+Okay, here, let-
 
 [01:53:48] Caller 6 (Ernest):  
-Where the call-in information is. Can you give me the
+Where the call-in
+
+[01:53:48] Art Bell:  
+Yes.
+
+[01:53:48] Caller 6 (Ernest):  
+Information is.
+
+[01:53:49] Art Bell:  
+Right.
+
+[01:53:49] Caller 6 (Ernest):  
+Can you give me the-
 
 [01:53:50] Art Bell:  
 It's at `artbell.com`.
 
 [01:53:53] Caller 6 (Ernest):  
-Okay, thanks.
+Okay, thanks, buddy.
 
 [01:53:54] Art Bell:  
 All right, thank you, thank you very much. And call me over there, and we'll talk. That line is restricted for people outside of North America. That means America and Canada in this case. So if you're outside America and Canada, it's Skype at MITD55. MITD55. Let's go then. Where? I don't know. Let's try Chris on Skype. Hello, Chris. I think I tried Chris on Skype. Did I do it wrong? No, I didn't. Chris, are you there? Apparently not. Well, let me try it once more. Is this Chris? Hello, Chris. Hello. Turn your radio off, please.
@@ -2128,7 +2188,13 @@ Okay.
 Our solar technology right now, even on the spacecraft that we, the most advanced solar technology, it's still not up in the upper percentage of efficiency, and especially the stuff you put on the roof of your house. But what if you could create a 100% efficient photoelectric cell that would actually produce a kilowatt of electricity over one square meter? The only way to do that, Art, is to embed or embody alpha or beta particle in the selenium to cause the photoelectrons being thrown off to do that at a faster rate. And if you could create a 100% efficient photocell, then that could accompany your space flight. So even if you're out there, way even in the Oort cloud, you're going to be able to power your spacecraft. Now there's a doctor that worked at Los Alamos, and I won't mention his name, but he's from Dallas. He's no longer with us. He's the one who came up with these calculations about this 100% efficient photocell, and if you could do that, and he also introduced an intriguing method of traveling through the universe.
 
 [02:02:54] Art Bell:  
-All right, one thing at a time. If you could produce such a solar device, you would be rich beyond belief. The Arabs would be after you. You'd be in all kinds of trouble with even the oil companies here. So, if you, yeah, I am right. So if you've got something like that, you know, buy a gun.
+All right, one thing at a time. If you could produce such a solar device, you would be rich beyond belief. The Arabs would be after you. You'd be in all kinds of trouble with even the oil companies here. So, if you-
+
+[02:03:08] Caller 9 (Rex):  
+You're right.
+
+[02:03:08] Art Bell:  
+If you- Yeah, I am right. So if you've got something like that, you know, buy a gun.
 
 [02:03:14] Caller 9 (Rex):  
 Well, Art, that brings me to a very paranoid feeling, and I have these equations in front of me right now.

@@ -154,6 +154,9 @@ Yes.
 [00:21:50] Andrew Killgore:  
 Big power politics, Middle East rivalries, various kinds.
 
+[00:21:56] Art Bell:  
+Mm-hmm.
+
 [00:21:57] Andrew Killgore:  
 You know, the interesting thing is that Massoud Barzani, who is the head of the faction that invited Saddam Hussein to send the army in,
 
@@ -287,10 +290,10 @@ Now they admire us too, though. Don't- I'm not- I don't give a false impression.
 All right, well, but let me stop you for a second. As you know, a bomb went off and killed a lot of Americans in Saudi Arabia. They have been conspicuously silent this time, not saying a word. Saudi Arabia probably is the prime example of what you just discussed-a nation that fears Western ways, polluting their otherwise pure society. In fact, that is probably their greatest fear, and one of the reasons the Americans died over there. And is that why they kept their mouths shut through all of this thus far?
 
 [00:34:44] Andrew Killgore:  
-Yes, I don't think I don't think we would ought we would get support from really from any Arab country. It's possible that King Hussein of Jordan would say something, but I haven't seen anything yet that he not yet,
+Yes, I don't think I don't think we would ought we would get support from really from any Arab country. It's possible that King Hussein of Jordan would say something, but I haven't seen anything yet that he said.
 
-[00:34:58] Art Bell:  
-Not yet.
+[00:34:56] Art Bell:  
+Not yet. Not yet.
 
 [00:34:58] Andrew Killgore:  
 And he would let's see, he would be the most likely one. I'd Hosni Mubarak in Egypt, the president of Egypt. He no, I don't. I don't think he would support us either. Possibly the King of Morocco might say something, but I doubt it.
@@ -1670,13 +1673,13 @@ Right.
 I don't know.
 
 [02:06:35] Caller 16 (Matt):  
-I have rats too, but oh,
+I have rats too, but-
 
 [02:06:36] Art Bell:  
-You do?
+Oh, you do?
 
 [02:06:37] Caller 16 (Matt):  
-Oh yeah, I have a pair of fat rats. My daughter Jessica, you talked to her before.
+Oh yeah, I have a pair of pet rats. My daughter Jessica, you talked to her before.
 
 [02:06:41] Art Bell:  
 I did.
@@ -2555,7 +2558,13 @@ Faxed him.
 I know. I know. That's because the they tried to deliver a diplomatic message and they refused to accept it. So that was the final thing they could do is they faxed it. I know.
 
 [02:47:57] Caller 28 (Tim):  
-Do you think one day there'll be like an email in our national archive somewhere, next to the Constitution, possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if things did not work out when you're catching the lead. That's what his back was against the wall.
+Do you think one day there'll be like an email in our national archive somewhere, next to the Constitution or-
+
+[02:48:04] Art Bell:  
+Sheesh.
+
+[02:48:05] Caller 28 (Tim):  
+Possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if things did not work out when you're catching the lead. That's what his back was against the wall.
 
 [02:48:26] Art Bell:  
 I've been looking at this all day. He had to do what he did, but it is incredibly risky because I think Saddam has got to respond, and we could be in a war before you know it.
@@ -2645,16 +2654,28 @@ I see that a lot out here in Arizona. I don't know. Perhaps I'm politically para
 Well, you may be.
 
 [02:53:36] Caller 30 (Charlie):  
-I may be, but I see this a lot. It seems, as a matter of fact, the caller before the last one, I didn't even hear him because on this radio station they had cut you off. We've been getting all kinds of strange noises, which to me seem rather odd. In Arizona, here, I feel like. Well,
+I may be, but I see this a lot. It seems, as a matter of fact, the caller before the last one, I didn't even hear him because on this radio station they had cut you off. We've been getting all kinds of strange noises, which to me seem rather odd. In Arizona, here, I feel like-
 
 [02:53:55] Art Bell:  
-See now, here you go again.
+Well, see now, here you go again.
 
 [02:53:57] Caller 30 (Charlie):  
 What do you mean?
 
 [02:53:58] Art Bell:  
-I mean, I just finished explaining very carefully that in the process of radio, from here up to satellite, down to Oregon, up to satellite again, down. No, wait a minute. Let me finish. Down to New Jersey, back up again, down to the various radio stations, and then correctly transmitted to the radio that you're listening to. A lot of stuff can happen.
+I mean, I just finished explaining very carefully that in the process of radio,
+
+[02:54:03] Caller 30 (Charlie):  
+Uh-huh.
+
+[02:54:03] Art Bell:  
+From here up to satellite, down to Oregon, up to satellite again, down-
+
+[02:54:08] Caller 30 (Charlie):  
+Yeah.
+
+[02:54:08] Art Bell:  
+No, wait a minute. Let me finish. Down to New Jersey, back up again, down to the various radio stations, and then correctly transmitted to the radio that you're listening to. A lot of stuff can happen.
 
 [02:54:20] Caller 30 (Charlie):  
 Can happen. No, I realize that.
@@ -2663,10 +2684,10 @@ Can happen. No, I realize that.
 Yeah.
 
 [02:54:22] Caller 30 (Charlie):  
-I realize that. But I just think that it's rather odd, you know, that that should happen. Perhaps maybe the people at the local radio station here just. Well,
+I realize that. But I just think that it's rather odd, you know, that that should happen. Perhaps maybe the people at the local radio station here just-
 
 [02:54:32] Art Bell:  
-Let's take it a step further then. Let's. Why don't we take it a step further? See, the Clinton administration knew that Hard Copy was going to be running that story about Morris at the very moment that they ran it. I mean, they've got a TV guy. They know when it's going to run, right?
+Well, let's take it a step further then. Let's. Why don't we take it a step further? See, the Clinton administration knew that Hard Copy was going to be running that story about Morris at the very moment that they ran it. I mean, they've got a TV guy. They know when it's going to run, right?
 
 [02:54:48] Caller 30 (Charlie):  
 Right.
@@ -2936,13 +2957,13 @@ And I, I just don't, I don't believe we've gone beyond our bounds. There's no lo
 Well, first of all, you're picking the wrong moment to proffer that argument because at the moment we're acting independently. We're not acting under the auspices of the UN at this moment. We're acting unilaterally.
 
 [03:08:23] Caller 33:  
-So
+It just, it ires me-
 
-[03:08:25] Art Bell:  
-Forget the blue helmets. We're do this is America.
+[03:08:24] Art Bell:  
+So forget the blue helmets. We're do- this is America.
 
 [03:08:27] Caller 33:  
-Well, yeah, but what I'm saying in the future, what irks me is that you have this president who didn't go to Vietnam.
+Well, they- yeah, but what I'm saying in the future, what ires me is that you have this president who didn't go to Vietnam.
 
 [03:08:36] Art Bell:  
 So what?
@@ -2960,10 +2981,10 @@ He protested against it, but he's sending people over there in a war.
 He has every right to do that.
 
 [03:08:44] Caller 33:  
-Yeah, sure he does. All right,
+Yeah, sure he does. And I-
 
-[03:08:47] Art Bell:  
-And end of story. Thanks, but I'm not. I'm not. I don't want to play that game. I'm no happier with what Bill Clinton did in Vietnam than anybody else. But this man was elected. He's legitimate president of the United States, he is the Commander in Chief. Whether you like it or not, and the U and I, I no matter what, I'm telling you right now, if our armed services are ordered to accomplish a mission by the Commander in Chief of the United States, they will damn well do it. And I guess I don't like, much as I too am disgusted with his record on Vietnam, I don't like the suggestion that our troops ought not follow orders. Or ought not do what they're doing, and should feel disgust and disdain, and not be ordered about by somebody who himself avoided service. Be that as it may. He is the commander in chief and the president of this country. And it rankles me to hear that kind of suggestion. Wildcard line, you're on the air. Hello.
+[03:08:46] Art Bell:  
+All right, and end of story. Thanks, but I'm not. I'm not. I don't want to play that game. I'm no happier with what Bill Clinton did in Vietnam than anybody else. But this man was elected. He's legitimate president of the United States, he is the Commander in Chief. Whether you like it or not, and the U and I, I no matter what, I'm telling you right now, if our armed services are ordered to accomplish a mission by the Commander in Chief of the United States, they will damn well do it. And I guess I don't like, much as I too am disgusted with his record on Vietnam, I don't like the suggestion that our troops ought not follow orders. Or ought not do what they're doing, and should feel disgust and disdain, and not be ordered about by somebody who himself avoided service. Be that as it may. He is the commander in chief and the president of this country. And it rankles me to hear that kind of suggestion. Wildcard line, you're on the air. Hello.
 
 [03:10:02] Caller 34 (Flora):  
 Hi. I just love your show, and you're a lifeline for me because the. Oh, I'm sorry. I'm Flora from Oregon.

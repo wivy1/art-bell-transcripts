@@ -143,7 +143,7 @@ Like that.
 I mean, you know, so suddenly. So that's what's weird about it.
 
 [00:16:00] Art Bell:  
-Yeah, well, that's what's weird about the coming global change.
+Yeah, well, that's what's weird about the coming global change, weather-wise.
 
 [00:16:03] Caller 3:  
 I got a premonition, you know.
@@ -2057,19 +2057,19 @@ And what they have learned is that if you do certain exercises and certain a cer
 Maybe Mars, but not much beyond.
 
 [02:03:36] Robert Zimmerman:  
-No, not much beyond. But then you get to Mars, you know, you do it step by step. Then maybe, but then maybe you know. And they're still looking at other solutions. That's interesting to me. Talking to American doctors and American scientists and astronauts-they don't want to listen to the Russian results. They say, "Oh no, the exercise doesn't help." But they haven't done the work, and I don't understand how they can just dismiss it. The Russians-the Russians seem to be pretty confident about this. However, if we're going to go to Mars to really understand the problem, you're going to have to go 18 months, maybe, or even 24 in orbit to see the consequences of that and how you can reduce the bone loss even more. And once again, that's directly applicable to osteoporosis on Earth. And it's once again the medical results from every long space mission, especially our Skylab missions, was immeasurable in terms of medical research.
+No, not much beyond. But then you get to Mars, you know, you do it step by step. Then maybe, but then maybe you know. And they're still looking at other solutions. That's interesting to me. Talking to American doctors and American scientists and astronauts-they don't want to listen to the Russian results. They say, "Oh no, the exercise doesn't help." But they haven't done the work, and I don't understand how they can just dismiss it. The Russians-the Russians seem to be pretty confident about this. However, if we're going to go to Mars to really understand the problem, you're going to have to go 18 months, maybe, or even 24 in orbit to see the consequences of that and how you can reduce the bone loss even more. And once again, that's directly applicable to osteoporosis on Earth. And it's once again the medical results from every long space mission, especially our Skylab missions, was immeasurable in terms of medical research on Earth.
 
 [02:04:30] Art Bell:  
 How would you be from a continuing medical point of view, Robert, if you were living on Mars?
 
 [02:04:38] Robert Zimmerman:  
-Well, in this
+Well, in this case-
 
 [02:04:39] Art Bell:  
 In the same field.
 
 [02:04:41] Robert Zimmerman:  
-In terms of bone loss, except that's not a problem. As soon as you put some gravity there, the problem goes away.
+Yeah, in terms of bone loss, except that's not a problem. As soon as you put some gravity there, the problem goes away.
 
 [02:04:47] Art Bell:  
 Okay, so if you were living on Mars, this wouldn't be an issue.
@@ -2111,13 +2111,31 @@ And to learn how to live on Mars is what you do on the moon. And some of the pro
 Is there something so valuable on the moon or Mars potentially to make all this profitable?
 
 [02:06:05] Robert Zimmerman:  
-Don't know. You know, it's the same question that you could have asked Columbus. It's an old, it's the old cliche, but it's really true. You really there was no way of knowing what where the profit was going to be. I'll use better yet the British settlers when they first came to Virginia. They thought they were going to find gold everywhere. Of course, gold was not where the profit was. In fact, the first six or seven years of the Virginia colony, they lost a fortune and they lost a lot of lives. Almost two-thirds of the colonists died until they discovered, and this was a discovery that happened after they got there. They discovered tobacco, and then they started to make a real profit from Virginia. Later on, in the North America, in the English colonies, the New England colonies, they didn't come with the same goals, but by then they had learned how to colonize a new world, so they could actually just create self-sufficient colonies for people to live in. Well, they came to practice religion.
+Don't know. You know, it's the same question that you could have asked Columbus. It's an old, it's the old cliche, but it's really true. You really there was no way of knowing what where the profit was going to be. I'll use better yet the British settlers when they first came to Virginia. They thought they were going to find gold everywhere. Of course, gold was not where the profit was. In fact, the first six or seven years of the Virginia colony, they lost a fortune and they lost a lot of lives. Almost two-thirds of the colonists died until they discovered, and this was a discovery that happened after they got there. They discovered tobacco, and then they started to make a real profit from Virginia. Later on, in the North America, in the English colonies, the New England colonies, they didn't come with the same goals, but by then they had learned how to colonize a new world, so they could actually just create self-sufficient colonies for people to live in.
+
+[02:06:55] Art Bell:  
+Well, tobac-
+
+[02:06:55] Robert Zimmerman:  
+And they came to practice religious-
 
 [02:06:57] Art Bell:  
-Tobacco, however, will not serve even rare Martian tobacco.
+Yeah. Tobacco, however, will not serve-
+
+[02:06:59] Robert Zimmerman:  
+Faith.
+
+[02:06:59] Art Bell:  
+Even rare Martian tobacco.
 
 [02:07:01] Robert Zimmerman:  
-No, that's true. So we don't. The point I was trying to get at is that they didn't know about tobacco when they came, and we don't know what Mars will get us there. One of the things I think the space is going to bring us is minerals, because I mean, for example, not so much Mars, but the asteroids. You get an iron, a stony iron asteroid, you can pull out pure iron in quantities more than has been mined in the history of the human race, very quickly. So there's actual real minerals to be mined that could be very useful for both industries on Earth and so on space. On top of that, there's always the energy question. Space has gobs of free energy coming from the sun, and that can be there. That's a technological problem that has to be solved, but it's not a difficult problem to solve. It's how to turn that energy and get it down to Earth.
+No, that's true.
+
+[02:07:02] Art Bell:  
+So-
+
+[02:07:02] Robert Zimmerman:  
+We don't. The point I was trying to get at is that they didn't know about tobacco when they came, and we don't know what Mars will get us there. One of the things I think the space is going to bring us is minerals, because I mean, for example, not so much Mars, but the asteroids. You get an iron, a stony iron asteroid, you can pull out pure iron in quantities more than has been mined in the history of the human race, very quickly. So there's actual real minerals to be mined that could be very useful for both industries on Earth and so on space. On top of that, there's always the energy question. Space has gobs of free energy coming from the sun, and that can be there. That's a technological problem that has to be solved, but it's not a difficult problem to solve. It's how to turn that energy and get it down to Earth.
 
 [02:07:52] Art Bell:  
 Collect that energy and then perhaps microwave it to Earth or something along those lines.
@@ -2666,7 +2684,19 @@ So if I just let me make sure I understand the question you're asking: Could we 
 Yeah, that's right. As it stands, the dumping ground is going to be miles from me, Yucca Mountain.
 
 [02:42:25] Robert Zimmerman:  
-I can understand the concern. This is getting back to the third aspect of space exploration. I mentioned you got to learn how to get to another planet, and then you got to learn how to live on the planet. Well, the third aspect of that is how to get off the Earth, and that's the biggest problem of all. Because cheap access to space is still a problem, and the reason you don't use space as a method of dumping our nuclear waste is we don't have a really good, reliable, and cheap way to haul it up out of orbit, and the reliability is very important because if you're taking nuclear waste up on a ship and you have an explosion, you've now caused a much bigger problem.
+I can understand the concern. This is getting back to the third aspect of space exploration. I mentioned you got to learn how to get to another planet, and then you got to learn how to live on the planet. Well, the third aspect of that is how to get off the Earth, and that's the biggest problem of all. Because cheap access to space is still a problem, and the reason you don't use space as a method of dumping our nuclear waste is we don't have a really good, reliable, and cheap way to haul it up out of orbit, and the reliability is very important because if you're taking nuclear waste up on a ship and-
+
+[02:43:03] Art Bell:  
+Yes.
+
+[02:43:03] Robert Zimmerman:  
+You have an explosion-
+
+[02:43:04] Art Bell:  
+Obviously.
+
+[02:43:04] Robert Zimmerman:  
+You've now caused a much bigger problem.
 
 [02:43:06] Art Bell:  
 Much.

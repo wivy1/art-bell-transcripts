@@ -20,7 +20,13 @@ My pleasure.
 All right, I don't know where I can tap your knowledge on all of this. I guess you heard what I just had to say. The U.S. intel is saying, well, maybe it wasn't 400 kilotons. Maybe the North Koreans didn't get as much as they wanted. They still can't even really confirm there was a test. What's your feeling? Do you think there has been a test?
 
 [00:07:39] Kenneth Sewell:  
-Well, it's unfortunate, but this hasn't been unexpected. They've been very close to testing. I think they were waiting for the right moment. Now, I did disagree with one thing you said. Okay. Tomorrow morning, we're going to hear the government start their spin, telling us that they're years away from reducing the size and the throw weight of this nuclear weapon to where it gets to a point where it can threaten the closest neighbors of North Korea and the United States. But we're overlooking another aspect of this. In my book, Red Star Rogue, we told the story of how a Russian submarine was commandeered and almost destroyed Pearl Harbor back in 1968. People are forgetting that the second largest submarine fleet in Asia is in North Korea. They have over 48 submarines capable of making it to the United States coast, and even more capable of threatening Taiwan and South Korea and Japan and Indonesia.
+Well, it's unfortunate, but this hasn't been unexpected. They've been very close to testing. I think they were waiting for the right moment. Now, I did disagree with one thing you said.
+
+[00:07:51] Art Bell:  
+Okay.
+
+[00:07:51] Kenneth Sewell:  
+Tomorrow morning, we're going to hear the government start their spin, telling us that they're years away from reducing the size and the throw weight of this nuclear weapon to where it gets to a point where it can threaten the closest neighbors of North Korea and the United States. But we're overlooking another aspect of this. In my book, Red Star Rogue, we told the story of how a Russian submarine was commandeered and almost destroyed Pearl Harbor back in 1968. People are forgetting that the second largest submarine fleet in Asia is in North Korea. They have over 48 submarines capable of making it to the United States coast, and even more capable of threatening Taiwan and South Korea and Japan and Indonesia.
 
 [00:08:35] Art Bell:  
 Okay, and those submarines would be more than capable of carrying whatever it is that they've come up with, weight-wise, right?
@@ -847,10 +853,10 @@ One question, though, I did want to ask you, and it's from my background in Air 
 We didn't say anything.
 
 [02:10:57] Caller 2:  
-Okay, you're hearing me. Good. I've followed intelligence work for 50 years, and my recollection is that Francis Gary Powers and the U-2 was shot down at 50,000 feet. Can you talk somewhat about the ability to maneuver away from anti-aircraft fire, like the Russians shot at ours? The thing that you said earlier, which touched me off on this, was that you had to get these rockets when they were in their forthcoming stage, and you had to be about 100 kilometers away. Seems to me the big 747 would be extremely vulnerable to rocket fire, like the Russians brought ours down.
+Okay, you're hearing me. Good. I've followed intelligence work for 50 years, and my recollection is that Francis Gary Powers and the U-2 was shot down at 50,000 feet. Can you talk somewhat about the ability to maneuver away from anti-aircraft fire, like the Russians shot at Powers? The thing that you said earlier, which touched me off on this, was that you had to get these rockets when they were in their forthcoming stage, and you had to be about 100 kilometers away. Seems to me the big 747 would be extremely vulnerable to rocket fire, like the Russians brought Powers down.
 
-[02:11:45] Art Bell:  
-Yeah, that's a very good question, Doctor.
+[02:11:44] Art Bell:  
+Okay. All right. Yeah, that's a very good question, Doctor.
 
 [02:11:47] Doug Beason:  
 Yeah, that's a great question. In fact, that was one of the again one of the early criticisms of the airborne laser is how do you protect it against? First of all, how do you get it close enough so that you can make sure the laser energy that you're putting on target is energetic enough, but yet how do you move it away far enough to be able to detect the aircraft? Well, as it turns out, the concept of operations that is the CONOPS that Air Combat Command has right now is just like it has with any other what they call high value target. That is, there are several very slow moving yet very valuable assets that the U.S. military uses, such as the Airborne Warning and Control System AWACS or even fuel tankers that need to be brought up close to the adversary's borders, but you don't want to bring them so close that they're close enough for surface-to-air missiles. That's the biggest threat, and the second threat is other enemy aircraft. And so, what you typically do is that you, excuse me, you provide it with CAP or close air patrols. That is, aircraft, fighter aircraft that surround it to keep it safe from enemy aircraft, and also you keep it far enough away from the enemy border so that the surface-to-air missiles can't reach it. And so, we that type of technique is already used for other type of aircraft, and it's envisioned that that type of technique will be used to protect the airborne laser. But in addition, something else that is nice about the airborne laser is because it can defend against rockets that are ballistic missiles that are punching through the cloud barrier, you can also use the same sensors on board and also the laser on board to protect itself against any surface air missile missiles. So not only do you have the concept of operations that helps-that is, you keep it away from the borders, you have fighter aircraft protecting you-but also you use the laser itself on board as a self-protection mechanism. Great question.
@@ -877,7 +883,7 @@ Hello. Congratulations, first of all, there, Art, and -
 Thank you.
 
 [02:17:06] Caller 3:  
-I wanted to bring up the point that it was reported some time back, I think it was around 10 years, that none other than Donald Rumsfeld was involved in giving North Korea plutonium.
+I wanted to bring up the point that it was reported some time back, I think it was around 10 years, that none other than Donald Rumsfeld was involved in giving North Korea plutonium. And -
 
 [02:17:19] Art Bell:  
 Okay, that's actually that's a pretty good question, Doctor. Do you know whether we have? I can't imagine that we would have delivered plutonium to North Korea, but
@@ -930,7 +936,13 @@ Well, they-I'm sure that they got it somewhere else. I don't know where, but tha
 Indeed. Okay, let's go to a wild card line and Bill in Arizona. Bill, you're on the air with Dr. Doug Beason.
 
 [02:22:21] Caller 4 (Bill):  
-Hello, Doctor. Hello, Art. First of all, congratulations, Art.
+Hello, Doctor. Hello, Art.
+
+[02:22:23] Art Bell:  
+Hi.
+
+[02:22:23] Caller 4 (Bill):  
+First of all, congratulations, Art.
 
 [02:22:25] Art Bell:  
 Thank you.
@@ -1061,11 +1073,11 @@ Yeah. Well, that's the whole proliferation question. Excuse me. You know, I don'
 [02:33:38] Doug Beason:  
 Well, I know that the Japanese are not prohibited by any external armistice, if the term was used earlier on that, it's mostly a part of their constitution about how they have their own defense force, and of course they have all the options that are open to them as a sovereign nation. And it would really depend upon the path that they decide to go forward on. I guess I'll just step back on that. I do know that they are very interested in using nuclear power for civilian, peaceful purposes. The whole global nuclear energy program, project that the current administration is pushing, is one that has been realized worldwide that to get away from the environmental disastrous environmental effects of having coal or oil burning nations to get away from that and to go to something which is much cleaner and much safer that you're going to have to embrace more nuclear energy. And I know that the Japanese are very interested in that, are and really leaders in the world right now in developing very efficient, highly safe type of nuclear reactors, along with several other countries. And here they are in a situation where they may feel threatened, but again, like any nation, they have a variety of options that are open to them.
 
-[02:35:11] Art Bell:  
-Wildcard line, you're on the air with Dr. Beason. Hello.
+[02:35:10] Art Bell:  
+Mm-hmm. Wildcard line, you're on the air with Dr. Beason. Hello.
 
 [02:35:14] Caller 8:  
-Hello. Thank you for taking my call and congratulations too.
+Hello. Thank you for taking my call, Art, and congratulations too.
 
 [02:35:17] Art Bell:  
 Thank you.

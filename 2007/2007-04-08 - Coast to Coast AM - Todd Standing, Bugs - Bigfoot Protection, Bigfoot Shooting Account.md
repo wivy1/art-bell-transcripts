@@ -820,7 +820,13 @@ I just go to little theaters in cities wherever anybody will let me play, and
 Oh.
 
 [00:55:03] Todd Standing:  
-Yeah, even actually I got accepted into a film festival. But when I told them I wanted to do my petition there, they said no petition. I said, well, no petition, no film, and they said, okay, well, you can't come to the film festival because there's no reason for me. I'm not about filmmaking. I'm not about getting notoriety and famous. I'm about getting protection for the species and proving they exist. If they're not going to assist me in that plight, then there's no point in me going there. So,
+Yeah, even actually I got accepted into a film festival. But when I told them I wanted to do my petition there, they said no petition. I said, well, no petition, no film, and they said, okay, well, you can't come to the film festival.
+
+[00:55:14] Art Bell:  
+Got it.
+
+[00:55:14] Todd Standing:  
+Because there's no reason for me. I'm not about filmmaking. I'm not about getting notoriety and famous. I'm about getting protection for the species and proving they exist. If they're not going to assist me in that plight, then there's no point in me going there. So,
 
 [00:55:25] Art Bell:  
 Well, is video three sufficiently compelling with the testimony, for example, of the man who examined it, as you just explained, to get this legislation through?
@@ -1667,10 +1673,22 @@ Hey, Bugs, have you over these years? It's been a lot of years now. Guilt. Have 
 Oh yes, Art. Yes, because I don't know what I killed. I don't know if it's a human or what. And you know, I served in Vietnam. I took life because I had to protect my own, and I have no guilt for that, but this I do have a lot of guilt. My wife will tell you that, because I don't know what I killed. And you know, if I had it all to do over, no way would I pull that trigger.
 
 [02:15:13] Art Bell:  
-You're saying the private parts, male and female, were as human. Todd, does that ring right to you?
+You're saying the private parts, male and female, were as human.
+
+[02:15:19] Bugs:  
+Yeah.
+
+[02:15:19] Art Bell:  
+Todd, does that ring right to you?
 
 [02:15:21] Todd Standing:  
-Absolutely, yeah, for sure. I mean, any primate species you look at, gorillas or chimpanzees, it's all going to be very significantly similar. So, yeah, I would say a gluteus that just looks like that's what I've actually got is what we call the ass shot, and you see clear set of glutes, you know, that don't even look so much like a gorilla anymore. They look more human like because these animals are so bipedal and upright that the similarities would just be exceptional. Like he's speaking, so yeah, absolutely.
+Oh, absolutely, yeah, for sure. I mean, any-
+
+[02:15:23] Art Bell:  
+It does.
+
+[02:15:23] Todd Standing:  
+Any primate species you look at, gorillas or chimpanzees, it's all going to be very significantly similar. So, yeah, I would say a gluteus that just looks like that's what I've actually got is what we call the ass shot, and you see clear set of glutes, you know, that don't even look so much like a gorilla anymore. They look more human like because these animals are so bipedal and upright that the similarities would just be exceptional. Like he's speaking, so yeah, absolutely.
 
 [02:15:49] Art Bell:  
 Well, Todd, do you know-
@@ -1910,7 +1928,13 @@ You got it, Todd. Thank you for being my guest. It has been spectacular. It's a 
 Thank you,
 
 [02:36:35] Art Bell:  
-And obviously we'll do it again. So take care of it. Okay, take care, my friend. Good night.
+And obviously we'll do it again. So take care of-
+
+[02:36:38] Todd Standing:  
+Fantastic. I look forward to it.
+
+[02:36:39] Art Bell:  
+Okay, take care, my friend. Good night.
 
 [02:36:41] Todd Standing:  
 You too. Good night.

@@ -113,7 +113,7 @@ Oh, thank you.
 Yeah.
 
 [00:17:03] Art Bell:  
-You have a ghost story?
+All right. You have a ghost story, Crystal?
 
 [00:17:04] Caller 2 (Crystal):  
 Yes, I do. I grew up in a haunted house, and when I was about six years old, I was making my bed, and I would like stand up at the head of the bed and pick up the covers and you know pull them up in the air and try to make them fall down flat on the bed.
@@ -1316,7 +1316,7 @@ Greetings, Gary.
 Yeah, I have a lot of crazy experiences that I had with the Ouija board, and I wanted to tell you about an experience that I had, where I was at this point in time, I was about 17, and I was I just moved to Houston, Texas, to stay with my mom. And I was at this time using the Ouija board quite often, and I was using it by myself, and it worked. And I was talking to-
 
 [02:30:10] Art Bell:  
-Why were you using a Ouija board?
+Why? Why were you using a Ouija board?
 
 [02:30:13] Caller 34 (Gary):  
 It was interesting because it was working for me, and I was able to. However, that it works, it was working for me using it by myself.

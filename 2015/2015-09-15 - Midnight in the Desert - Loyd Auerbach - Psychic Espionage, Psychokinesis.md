@@ -938,10 +938,16 @@ I, Loyd, you know what? I'll let you handle that one.
 Okay. Well, you know, we do. We at least today we do associate. And there was last week some concern about some terrorist attacks on the anniversary of September 11th. So September does have an association with certainly the end of the world. And our world changed on September 11, 2001. We did have an end of the world. We had an ending to kind of the way that we viewed the world.
 
 [01:18:41] Art Bell:  
-Well, it ended for some people, and our model of the world certainly changed, but not really.
+Well, it ended for some people, and our model of the world certainly changed.
 
-[01:18:47] Loyd Auerbach:  
-It wasn't an apocalyptic thing, and you know personally, I don't subscribe to the apocalyptic ending idea. And even when you're talking about dreams, you know the caller said that he doesn't dream. That he remembered this dream is important, certainly to him. And there's something perhaps in that, but he does dream. We all dream, unless you have a really bizarre sleep pattern. We may not remember our dreams, but we all dream, and there may have been something very negative in that. And maybe because it was spurred on by all this talk of something bad happening, could have created that dream, or he may actually have had a dream of something negative about to happen in his world, not necessarily to the whole world.
+[01:18:45] Loyd Auerbach:  
+Yeah.
+
+[01:18:46] Art Bell:  
+But not really the end.
+
+[01:18:48] Loyd Auerbach:  
+It didn't really- It wasn't an apocalyptic thing, and you know personally, I don't subscribe to the apocalyptic ending idea. And even when you're talking about dreams, you know the caller said that he doesn't dream. That he remembered this dream is important, certainly to him. And there's something perhaps in that, but he does dream. We all dream, unless you have a really bizarre sleep pattern. We may not remember our dreams, but we all dream, and there may have been something very negative in that. And maybe because it was spurred on by all this talk of something bad happening, could have created that dream, or he may actually have had a dream of something negative about to happen in his world, not necessarily to the whole world.
 
 [01:19:35] Art Bell:  
 Well, you know, there's a little bit of me that does worry when people are having these mass thoughts that the end is coming, and I know it happens. You know, every few years it comes along again and again and again, and the world never ends. However, one of these days they could be right. You know, someone-

@@ -491,7 +491,7 @@ It- now it's flying under the radar, and nobody's hearing about cold fusion.
 That's right.
 
 [01:00:30] Art Bell:  
-Because of what? Because it doesn't work, or because what?
+Because of why? Because it doesn't work, or because what?
 
 [01:00:32] Eugene Mallove:  
 It's exactly like the transistor. Precisely like the transistor. It's a solid state phenomenon, typically a catalytic phenomenon. You can look up in any chemistry book, and you can look into the standard catalysis processes that are used in industry. Ask any industrial chemist about catalysis, and you'll find out that catalysis in chemical energy, of course, is itself a very difficult thing. But the transistor-suppose you'd had a transistor announcement, and you had a small group, not a large group, with billions behind it, and you had to develop a semiconductor industry while, A, you had no- virtually no money. All right, millions have been spent on cold fusion, without question, tens of millions have been spent.
@@ -1208,7 +1208,13 @@ I fully agree. Arthur, I call him Arthur because we have a lot of correspondence
 Gentlemen, some of what's on the horizon in free energy, zero point, whatever you want to call it, does any of this, in your opinions collectively, stem from the work of Tesla?
 
 [01:50:53] Eugene Mallove:  
-Yes, yes, some cases, absolutely. Tesla and many other people. The literature is very rich with inventors. Tesla was a brilliant mind. Okay, and he made speculations about thermodynamics, incompleteness of thermodynamics, for example, that ran completely counter to what the self satisfied, smug people today who say the second law is a barrier, blah blah blah blah blah blah. Textbook chapter A, B, and C says it can't be done. Tesla was far ahead of them. In 1900, he wrote an essay for Century Magazine in which he showed his contempt for the so-called fixed science of thermodynamics. He also had contempt for the so-called fixed science of electromagnetism.
+Yes.
+
+[01:50:53] Richard C. Hoagland:  
+Yes.
+
+[01:50:53] Eugene Mallove:  
+Some cases, absolutely. Tesla and many other people. The literature is very rich with inventors. Tesla was a brilliant mind. Okay, and he made speculations about thermodynamics, incompleteness of thermodynamics, for example, that ran completely counter to what the self satisfied, smug people today who say the second law is a barrier, blah blah blah blah blah blah. Textbook chapter A, B, and C says it can't be done. Tesla was far ahead of them. In 1900, he wrote an essay for Century Magazine in which he showed his contempt for the so-called fixed science of thermodynamics. He also had contempt for the so-called fixed science of electromagnetism.
 
 [01:51:50] Art Bell:  
 Doctor-
@@ -1234,7 +1240,7 @@ What, what, what-
 [01:52:13] Eugene Mallove:  
 Well, first of all, I don't think it will be a device. I think it'll be something more profound than that.
 
-[01:52:18] Richard C. Hoagland:  
+[01:52:18] Art Bell:  
 Okay.
 
 [01:52:19] Eugene Mallove:  
@@ -1262,7 +1268,13 @@ We will have proof of that.
 There's power available from the air,
 
 [01:53:14] Eugene Mallove:  
-From ether. Ether, from the ether. Let's put it that. Okay, and these experiments are incontrovertible.
+From ether. From the ether. Let's put it that-
+
+[01:53:18] Art Bell:  
+Okay.
+
+[01:53:19] Eugene Mallove:  
+And these experiments are incontrovertible.
 
 [01:53:22] Art Bell:  
 That sounds Tesla-like.
@@ -1652,13 +1664,19 @@ It's those large-
 Arthur's so-called bushes. They look like-
 
 [02:16:35] Eugene Mallove:  
-It's on a 2, 2 and a half, 2.8-kilometer strip, 20 kilometers long. But up at the top of the strip, okay, you see, you should link this on your website, all right. You see what looks like very large organic forms. Richard, do you have it on your website?
+It's on a 2, 2 and a half, 2.8-kilometer strip, 20 kilometers long. But up at the top of the strip, okay, you see, you should link this on your website, all right. You see what looks like very large organic forms.
+
+[02:16:49] Art Bell:  
+Richard, do you have it on your website?
 
 [02:16:51] Richard C. Hoagland:  
 We're in the process of preparing a report.
 
+[02:16:53] Art Bell:  
+All right.
+
 [02:16:53] Eugene Mallove:  
-It looks extraordinary, and I don't know what it is, but-
+It looks extraordinary, and I don't know what it is, but I-
 
 [02:16:57] Art Bell:  
 I don't know either. All right, the suggestion is right that it's some kind of shrubbery, that it's some kind of growing something. Is that true?
@@ -1864,8 +1882,8 @@ All right, I've got it all, so I'll find it.
 [02:27:32] Richard C. Hoagland:  
 It is there, and believe me, you know we'll tell people well in advance. We've got several weeks here, but what they did today and what they've been doing around the country in filming, you know, they went to San Francisco and spent a whole day with Kynthia in the studio filming her exquisite modeling. The analog modeling of the face on Mars because the shape and shading does.
 
-[02:27:54] Eugene Mallove:  
-Oh yes.
+[02:27:53] Art Bell:  
+Oh yeah. Oh yes.
 
 [02:27:54] Richard C. Hoagland:  
 They're going to Van Flandern and talking about his exploded planet hypothesis and what JPL did to the so-called cat box image.
@@ -1954,11 +1972,14 @@ How are you doing?
 [02:31:16] Ron Nicks:  
 Just fine.
 
-[02:31:16] Art Bell:  
+[02:31:17] Eugene Mallove:  
 Good. Let's hear what you have to say.
 
-[02:31:18] Ron Nicks:  
-Yeah. Well, we had a fascinating day today looking at some stunning images, discussing some of those images for this upcoming program. Essentially, talking about sand dunes and not sand dunes! Golly, that one seems to be a pretty popular idea.
+[02:31:18] Art Bell:  
+Yeah.
+
+[02:31:19] Ron Nicks:  
+Well, we had a fascinating day today looking at some stunning images, discussing some of those images for this upcoming program. Essentially, talking about sand dunes and not sand dunes! Golly, that one seems to be a pretty popular idea.
 
 [02:31:36] Art Bell:  
 Yeah, why don't you, as long as you're here, comment on that? I mean, that's what the critics are saying. Sand dunes. What do you say?

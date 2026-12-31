@@ -612,10 +612,10 @@ Oh no.
 Oh yes. Well, we'll ignore them.
 
 [00:36:01] Caller 13 (Teresa):  
-Okay. So, anyways, then. Well, wait,
+Okay. So, anyways, then, um, it start-
 
 [00:36:03] Art Bell:  
-Wait a minute. You heard a noise that was in your head.
+Well, now wait, wait a minute. You heard a noise that was in your head?
 
 [00:36:06] Caller 13 (Teresa):  
 Yeah, I was driving along and I heard a noise.
@@ -627,7 +627,7 @@ Yeah.
 And I, you know, I never heard it before. I couldn't figure out what was wrong. I was thinking, you know, I really lost it. Well, this went on for about a month, and then finally, and it not only happened in the car, it would happen at work, just at random times.
 
 [00:36:23] Art Bell:  
-What kind of a noise? Can you can you make a sound that?
+What kind of a noise? Can you make a sound that would-
 
 [00:36:26] Caller 13 (Teresa):  
 Like an explosion type of noise.
@@ -658,20 +658,20 @@ Oh, now that is fairly incredible. And that that went on for a month, Teresa.
 [00:36:56] Caller 13 (Teresa):  
 It went on for about a month. I could be you know going for a walk with my dog or driving. It would just happen randomly. Not every day, but I would hear this weird noise. And then during impact, I realized, my God, that's what I've been hearing all this.
 
-[00:37:10] Art Bell:  
-Oh,
+[00:37:11] Art Bell:  
+Ha ha ha!
 
-[00:37:11] Caller 13 (Teresa):  
-I couldn't believe it.
+[00:37:13] Caller 13 (Teresa):  
+Oh, I couldn't believe it.
 
-[00:37:13] Art Bell:  
-All right, that we'll call it Teresa's Big Bang story. How's that?
+[00:37:14] Art Bell:  
+All right, that- we'll call it Teresa's Big Bang story. How's that?
 
-[00:37:17] Caller 13 (Teresa):  
-All right.
+[00:37:18] Caller 13 (Teresa):  
+Okay.
 
-[00:37:18] Art Bell:  
-So what do you folks think? Truth or trash? An explosion in Teresa's head, which went away at the moment of impact. West of the Rockies, you're on the air.
+[00:37:19] Art Bell:  
+All right, so what do you folks think? Truth or trash? An explosion in Teresa's head, which went away at the moment of impact. West of the Rockies, you're on the air.
 
 [00:37:30] Caller 14:  
 I think it's trash.
@@ -1052,12 +1052,12 @@ It was full of travel checks and the like, and they were and cash, and they were
 And you just set it there, and that number came up?
 
 [00:49:41] Caller 24 (Eugene):  
-Each time the number came up. Everyone they go, oh rupees, boxes, you know, meant like big money. Well,
+Each time the number came up. Everyone they go, oh rupees, boxes, you know, meant like big money.
 
-[00:49:51] Art Bell:  
-And so then you broke. How much money?
+[00:49:50] Art Bell:  
+Well, and so then you broke the- How much money did you-
 
-[00:49:53] Caller 24 (Eugene):  
+[00:49:54] Caller 24 (Eugene):  
 Well, I don't know exactly how much I won. What I did was I told them it was just a mistake, and said to forget the whole thing. And they go, Ramroo buggy money. Like, what does that mean? Something about money? And they said, No, it means good luck in Nepalese.
 
 [00:50:11] Art Bell:  
@@ -1220,13 +1220,13 @@ All right, nobody makes money like that. I'm calling from Detroit, and I think h
 All right. Well, we don't say bullcrap. We say trash.
 
 [00:55:07] Caller 26:  
-Trash. I'm sorry about that. I want to be.
+Trash. I'm sorry about that. I want to be appropriate.
 
-[00:55:09] Art Bell:  
-We call it trash
+[00:55:11] Art Bell:  
+You can call it trash crap if you-
 
-[00:55:10] Caller 26:  
-Crap, if you. It's Trash, Art, no doubt.
+[00:55:12] Caller 26:  
+It's trash, Art, no doubt.
 
 [00:55:12] Art Bell:  
 All right. Well, all right. Well, don't say nobody does it. Listen, I live near Las Vegas. Things like this do happen. West of the Rockies, you're on the air. What do you think of Rogers' incredible rags to riches story?
@@ -2764,13 +2764,19 @@ The little fish ate the big fish. Oh man, that is an incredible story.
 Yeah, and this little fish was no bigger than 4 inches. He was about 3 to 4 inches.
 
 [01:50:38] Art Bell:  
-He must have been a little bigger, eating all of that.
+He must have been a little bigger after eating all of that. All right.
 
-[01:50:41] Caller 71 (Angel Eyes):  
+[01:50:43] Caller 71 (Angel Eyes):  
 He was small, but I'll tell you, he had some guts to him.
 
-[01:50:45] Art Bell:  
-Well, that's must be why they call him guts to him. Yeah, thank you. That must be why they call him a fighting fish.
+[01:50:46] Art Bell:  
+Well, that's- Must be why they call him a-
+
+[01:50:47] Caller 71 (Angel Eyes):  
+Pardon the pun.
+
+[01:50:48] Art Bell:  
+Guts to him. Yeah, thank you. That must be why they call him a fighting fish.
 
 Ah, all right. We'll get back to another heartwarming story here in a moment. The VTEC. I can't. I just picture that in my mind.
 
@@ -3012,13 +3018,25 @@ Correct.
 I've got you.
 
 [01:59:04] Caller 77 (Gary):  
-A casket, you know, a sealed casket.
+A casket, you know, a-
 
 [01:59:06] Art Bell:  
+Sure.
+
+[01:59:06] Caller 77 (Gary):  
+Sealed casket.
+
+[01:59:07] Art Bell:  
 Yes, I've got you.
 
 [01:59:08] Caller 77 (Gary):  
-The captain wanted to open the casket. You know. A little eerie. Federal law doesn't allow you to do that.
+The captain wanted to open the casket.
+
+[01:59:10] Art Bell:  
+Yeah?
+
+[01:59:13] Caller 77 (Gary):  
+A little eerie. Federal law doesn't allow you to do that.
 
 [01:59:17] Art Bell:  
 I understand.
@@ -3062,11 +3080,11 @@ A what?
 [02:00:38] Caller 78 (Raven):  
 Ivy.
 
-[02:00:39] Art Bell:  
-Ivy plant.
+[02:00:40] Art Bell:  
+Ivy plant. Yeah, okay.
 
-[02:00:40] Caller 78 (Raven):  
-Yeah. Okay. Beautiful, beautiful. She brought it in and said, "Look what I found."
+[02:00:41] Caller 78 (Raven):  
+Yeah. Beautiful, beautiful. She brought it in and said, "Look what I found."
 
 [02:00:43] Art Bell:  
 Right.
@@ -4437,13 +4455,19 @@ Yeah, Calvin from Kansas City. I thought our troops were supposed to leave Bosni
 That's right, and it was so predictable, wasn't it? East of the Rockies, you're on the air.
 
 [02:52:01] Caller 136:  
-Yeah, the story about the lady who thought she was shot, got hit by a Pillsbury dough can. Yes, that was in the Truth and Trash. That was in the Playboy Urban Myth article too.
+Yeah, the story about the lady who thought she was shot, got hit by a Pillsbury dough can?
+
+[02:52:06] Art Bell:  
+Yes.
+
+[02:52:06] Caller 136:  
+That was in the Truth and Trash. That was in the Playboy Urban Myth article too.
 
 [02:52:09] Art Bell:  
-Well, it was a cool story. I'll tell you that. Yeah,
+Well, it was a cool story. I'll tell you that.
 
 [02:52:11] Caller 136:  
-Brett Butler used it in her act. It's a good one, though, isn't it?
+Yeah, Brett Butler used it in her act. It's a good one, though, isn't it?
 
 [02:52:14] Art Bell:  
 Yes, it is. West of the Rockies, you're on the air.
@@ -4833,10 +4857,16 @@ I do.
 Oh, you are. You know they look for radio broadcasters, don't you?
 
 [03:02:47] Art Bell:  
-MUFON is the Mutual UFO Network. Yeah,
+MUFON is the Mutual UFO Network.
 
-[03:02:51] Caller 180:  
-I just got their material. I think it's great. Do you know the guy out here in Hawaii? He's a major in the Air Force. Ain't that a trip?
+[03:02:50] Caller 180:  
+UFO Net- Yeah, I just got their material. I think it's great.
+
+[03:02:53] Art Bell:  
+Uh-
+
+[03:02:53] Caller 180:  
+Do you know the guy out here in Hawaii? He's a major in the Air Force. Ain't that a trip?
 
 [03:02:57] Art Bell:  
 Yep. East of the Rockies, you're on the air.

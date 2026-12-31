@@ -991,13 +991,13 @@ And I'm just wondering, you know, what was that? I mean, it wasn't like an intui
 So, in other words, an iron hand saved your butt.
 
 [01:47:29] Caller 5 (Chris):  
-You can say that, but it was very profound. And I'm just wondering if anybody has ever experienced anything like that before.
+You can say that, but it was very profound. And I'm just wondering if anybody has ever experienced anything like that before. And—
 
 [01:47:37] Art Bell:  
-That's a little story. I'll give you that. Pretty cool, actually.
+Well, that's a hell of a story. I'll give you that. Pretty cool, actually.
 
 [01:47:42] Caller 5 (Chris):  
-Well, see, the thing is, it happened one more time about five or six years later at a red light, where the red light turned green. I'm at the I'm the lead car in the intersection, and that unseen hand is back on my chest, and I can't really think or breathe or concentrate or do anything for about five seconds, and when it goes away, the cars behind me honk their horn, and I proceed into the intersection just in time to stop as a truck runs the red light just where I would have been had that not had happened.
+Well, see, the thing is, Art, it happened one more time about five or six years later at a red light, where the red light turned green. I'm at the I'm the lead car in the intersection, and that unseen hand is back on my chest, and I can't really think or breathe or concentrate or do anything for about five seconds, and when it goes away, the cars behind me honk their horn, and I proceed into the intersection just in time to stop as a truck runs the red light just where I would have been had that not had happened.
 
 [01:48:14] Art Bell:  
 So you have a guardian hand in your life.
@@ -1012,13 +1012,13 @@ Yes, they do.
 I mean,
 
 [01:48:28] Art Bell:  
-But you have been saved by the guardian hand.
+But you have been saved by the guardian hand. Now—
 
 [01:48:32] Caller 5 (Chris):  
-No, I don't know why because there's nothing special about me. I'll tell you that. I'm just a single guy who lives with two dogs.
+I don't know. I don't know why because there's nothing special about me. I'll tell you that. I'm just a single guy who lives with two dogs.
 
-[01:48:39] Art Bell:  
-There is now. There is now. All right. Well, that's one way of the story. Saved by the hand. Way better than talk to the hand, right? Saved by the hand. Had his life saved twice by the hand. Anybody else out there experience anything like that? Actually, that's a pretty cool story. David in Oklahoma, you're on the air. Hi,
+[01:48:37] Art Bell:  
+Well, there is— There is now. There is now. All right. Well, that's one whale of a story. Saved by the hand. Way better than talk to the hand, right? Saved by the hand. Had his life saved twice by the hand. Anybody else out there experience anything like that? Actually, that's a pretty cool story. David in Oklahoma, you're on the air. Hi,
 
 [01:49:06] Caller 6 (David):  
 Roswells, Art. Thanks. Yeah, back in 1999, I lived in Mount Vernon, Indiana. It goes along. It's nothing but cornfields all the way from the- It's about 5 miles from Illinois state line, and it. And if you followed I-64, it ends up at Scott Air Force Base. I've heard stories before that Scott Air Force Base had UFOs. Well, back in 1999, me and my kids' mom just got home. It was about 9:30 at night, and I looked off to toward the Wabash River, toward Illinois, and here come this light toward us. She goes on in, takes a shower. I get the kids out, take them in the bed, come back out. I'm getting groceries out, and I just stopped because this thing is just coming so low. It flies completely over my head. It couldn't have been moving a half a mile an hour. It took like three minutes to cover to get completely past me, and it was. And I had a yard light out in front of my yard between the road and my front of my house, you probably got about 200 feet. Well, the thing completely covered from the road all the way to the front of my house wide, and it was probably a football field long. There was nothing, no sound, no crickets. No, I mean you could hear the crickets, but there was no sound of this thing at all. It was totally amazing. And then about a few years later, well, it was back in 2006. I was up in Chicago, and I heard a guy describe it as an aircraft carrier was blocking the O'Hare Airport, and it was hovering above the O'Hare Airport. And this was on a local radio station in Chicago.
@@ -1360,10 +1360,16 @@ You can call me S J. I'm a West Coast fisherman, and I've got some great stories
 Well, I'm glad aliens have a lighter side. Let's hear about that.
 
 [02:13:39] Caller 14 (S J):  
-Well, for one thing, I've always suspected that a lot of the crop circles are done by alien kids that are on field trip to Earth, and it's part of yeah, it's part of their classwork. And a guy says, "Look, we've been teaching you about the solar system and galactic references and connections, and draw it on that field down there just for the fun of it." And a kid gets on as you know, basically a super califragist. Remember those Etch A Sketches? Well, they've got one that's century.
+Well, for one thing, I've always suspected that a lot of the crop circles are done by alien kids that are on field trip to Earth, and it's part of yeah, it's part of their classwork. And a guy says, "Look, we've been teaching you about the solar system and galactic references and connections, and draw it on that field down there just for the fun of it." And a kid gets on as you know, basically a super califragist. Remember those Etch A Sketches? Well, they've got one that's century—
 
 [02:14:22] Art Bell:  
-You're not trying to tell me that Romney has been doing any of these crop circles, are you?
+You're not trying to tell me that—
+
+[02:14:23] Caller 14 (S J):  
+47, right?
+
+[02:14:24] Art Bell:  
+That Romney has been doing any of these crop circles, are you?
 
 [02:14:30] Caller 14 (S J):  
 Oh God! You know the humor that's inherent in our situation needs to be brought out because sometimes the irony is all you can live for, you know what I mean?
@@ -1504,7 +1510,7 @@ No, not too bad. About 6:30 on October 11th on Highway 160, right at the bottom 
 All right,
 
 [02:22:14] Caller 17 (Dave):  
-October 11th of this year. I spent there's a wide spot there, and I spent the night there. I drive a truck for a living, and I spent there, and I got up just about sunup. And you know, I pulled a flatbed, so I got out, kicked my tires, everything like that. Checked, you know, straps, chain, and about I'm going to say 1,500 feet. There's that little rise, that little white spot there was on top of a no. About 1,500 feet out there, there was a object. I don't know what it was.
+October 11th of this year. I spent there's a wide spot there, and I spent the night there. I drive a truck for a living, and I spent there, and I got up just about sunup. And you know, I pulled a flatbed, so I got out, kicked my tires, everything like that. Checked, you know, straps, chain, and about I'm going to say 1,500 feet. There's that little rise, that little wide spot there is on top of a knoll. About 1,500 feet out there, there was a object. I don't know what it was.
 
 [02:22:47] Art Bell:  
 All right,
@@ -1534,7 +1540,7 @@ I have these photographs. Okay.
 Well, may the good Lord bless you.
 
 [02:23:26] Caller 17 (Dave):  
-Hold on a second.
+Hold on a second. The ob—
 
 [02:23:27] Art Bell:  
 Yes.
@@ -1906,13 +1912,19 @@ Yeah, I don't know. I really can't explain it, but it was really weird. I sat ar
 There's no question. TV can suck the life right out of you.
 
 [02:36:21] Caller 21 (Gary):  
-Yeah, yeah, you're right. But I just got all my energy drained in.
+Yeah, yeah, you're right. But I just got all my energy drained, and—
 
 [02:36:27] Art Bell:  
-I hear you. I hear you.
+I hear you.
 
-[02:36:30] Caller 21 (Gary):  
-I'm glad I didn't go.
+[02:36:28] Caller 21 (Gary):  
+I—
+
+[02:36:29] Art Bell:  
+I hear you.
+
+[02:36:29] Caller 21 (Gary):  
+I didn't go, and I'm glad I didn't go.
 
 [02:36:32] Art Bell:  
 I'm glad you didn't go too. A guardian energy sucker. Let's go to Michigan and Dean. Hello, Dean.
@@ -2230,7 +2242,19 @@ Yeah, I just I thought he was. I thought some of the stuff he said was pretty fa
 I'm with you all the way. Look, I'm with you all the way. Timothy Good has a very long and distinguished reputation in ufology, and so I guess I would say I was surprised at the way he laid some of this out tonight. It was pretty tough. Really tough.
 
 [02:55:31] Caller 28 (Mike):  
-I agree. What was really weird about it was, this is the way I always look at it. If you're really looking hard enough for something, you're going to find it. And I think, you know, how he said that he sat down and he telepathically sent out a message to everybody passing through the hotel or whatever. I mean, how many hotels has he gone to and done that? And then, you know, I mean, to me, that's all I'm trying to say is, you know, if you're looking hard enough to find something, and if you're, and that's your career, your life, you're going to run into something that's to you seem versus whoever's doing that's going to seem abnormal or paranormal or out of this world. And I just, I'm not trying to say that he's uncredible. Like you said, he's. I looked him up online, and he seems, you know, like a respectable guy in his field and everything like that. And I'm not saying he is.
+I agree. What was really weird about it was, this is the way I always look at it. If you're really looking hard enough for something, you're going to find it. And I think, you know, how he said that he sat down and he telepathically sent out a message to everybody passing through the hotel or whatever. I mean, how many hotels has he gone to and done that? And then, you know, I mean, to me, that's all I'm trying to say is, you know, if you're looking hard enough to find something, and if you're, and that's your career, your life, you're going to run into something that's to you seem versus whoever's doing that's going to seem abnormal or paranormal or out of this world. And I just, I'm not trying to say that he's uncredible. Like you said, he's. I looked him up online, and he seems, you know, like a respectable guy in his field and everything like that. And I'm not saying he isn't.
+
+[02:56:14] Art Bell:  
+He's all of that.
+
+[02:56:15] Caller 28 (Mike):  
+And I'm not saying he is.
+
+[02:56:16] Art Bell:  
+No, he's a—
+
+[02:56:17] Caller 28 (Mike):  
+He—
 
 [02:56:17] Art Bell:  
 Right, right. He's all of that, sir. Look, I had the same reaction. Now you don't argue with somebody who said, look, I saw this really cute girl, and I sent her a mental message, and she came over and curtsied. That's what he said, right? I don't think I'm getting that wrong. Well, there's nothing to argue with, and there's nothing to say, oh, gee, but there's nothing to confirm it either. I have attempted to send out messages like that to cute girls. I mean, not trying to get a curtsy, mind you, but message sent. Definitely. All right, let me see. Let's go here. North Carolina and Stephen, you're in my birth state. Stephen,

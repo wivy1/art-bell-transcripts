@@ -1053,13 +1053,13 @@ Yes, sir. This involves the city of Atlanta, Georgia. My prediction is that Atla
 Well, it sounds like you're almost suggesting Atlanta might be the new capital of the United States or something. Am I touching the right area here?
 
 [00:48:56] Caller 15 (Paul):  
-Well, that of course that would suggest that something bad happens.
+Well, that of course that would suggest that something bad happens to Washington.
 
 [00:49:02] Art Bell:  
-It certainly would.
+It certainly would. So either you're- either-
 
-[00:49:04] Caller 15 (Paul):  
-So either you're not necessarily. I'm not sure. I mean, I just have a feeling that for some reason it's Atlanta's turn to really be prominent in the headlines, and I know that's extremely vague.
+[00:49:05] Caller 15 (Paul):  
+Not necessarily. I'm not sure. I mean, I just have a feeling that for some reason it's Atlanta's turn to really be prominent in the headlines, and I know that's extremely vague.
 
 [00:49:22] Art Bell:  
 It is pretty vague. I mean, I could write down the South rises again, right? Look, I'll write it down anyway. Number 82, and I really appreciate it. That's exactly again the kind of thing that I want, and I understand that you will not necessarily know all the details of what you envision, but there's enough there to go by. And you know, should something like that happen, as I was saying last night, if somebody hits one way off the wall and hits it right on the head, then my inclination would be to reach out and interview that person and find out what else they think. West of the Rockies, you're on the air. Hi.
@@ -2457,10 +2457,16 @@ Oh well, thank you. Okay, my prediction for this year is not going to be such a 
 Well, that would certainly follow a super drought, wouldn't it?
 
 [01:42:39] Caller 43 (Brenda):  
-Yeah.
+Mm, yes, sir.
 
 [01:42:40] Art Bell:  
-And there are certainly areas suffering drought right now, as much as some areas are getting. Other areas are very much in drought, and there are areas that would normally supply us with a great deal of food. So
+And there are certainly areas suffering drought right now, as much as some areas are getting. Other areas are very much in drought.
+
+[01:42:46] Caller 43 (Brenda):  
+Mm-hmm.
+
+[01:42:47] Art Bell:  
+And there are areas that would normally supply us with a great deal of food. So
 
 [01:42:51] Caller 43 (Brenda):  
 Yes, especially after all this rain that we've had this in 2005, 2006 is going to be the exact opposite.
@@ -3142,7 +3148,13 @@ You know, if I was making a new science fiction movie, if I was directing it,
 Yeah.
 
 [02:06:28] Art Bell:  
-You know what I'd do? I'd have like this security guard outside a building late at night, and he'd been having visions of a comet hitting Earth.
+You know what I'd do?
+
+[02:06:29] Caller 56 (Michael):  
+What?
+
+[02:06:29] Art Bell:  
+I'd have like this security guard outside a building late at night, and he'd been having visions of a comet hitting Earth.
 
 [02:06:37] Caller 56 (Michael):  
 Yeah.

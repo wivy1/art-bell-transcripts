@@ -168,10 +168,10 @@ I can almost remember when I could not.
 I mean like when you cut your finger and went.
 
 [00:08:16] Morgan:  
-No,
+No. Well, I can remember that.
 
 [00:08:17] Art Bell:  
-Well, I can remember that. What?
+Or what? I mean, what?
 
 [00:08:20] Morgan:  
 I was born with the bloodlust, and from a very early age, I was drinking blood.
@@ -1401,7 +1401,7 @@ Yes.
 Did he, like, tell you this, or did you just realize, holy smokes, Morgan's a vampire?
 
 [00:35:27] Caller 6 (Jason):  
-Well, you know he's disgusted with him, and I've seen his fangs, and I've seen the coffins by going and visiting my friends, and I've asked him stuff about it. It's kind of interesting, cool.
+Well, you know, he's discussed it with me, and I've seen his fangs, and I've seen the coffins by going and visiting my friends, and I've asked him stuff about it. It's kind of interesting, cool.
 
 [00:35:38] Art Bell:  
 So you have no problem with it?
@@ -1583,7 +1583,13 @@ And we screen the blood.
 Okay, and this is a common thing, Art. It's been going on for centuries. I mean, vampirism is bigger than you think. Just go on the internet and you'll see what I mean.
 
 [00:39:11] Art Bell:  
-Well, I did. I went and hit Google with vampire, and it was just unending. So I do admit. I'm actually admitting. I'm blown away. And were you the one who said you had a friend who's a werewolf? Well, really?
+Well, I did. I went and hit Google with vampire, and it was just unending. So I do admit. I'm actually admitting. I'm blown away. And were you the one who said you had a friend who's a what?
+
+[00:39:22] Caller 9:  
+Werewolf.
+
+[00:39:23] Art Bell:  
+Well, really?
 
 [00:39:25] Caller 9:  
 Yeah, they have what they call. Well, they have role playing groups all over the country, but a lot of these guys in the role playing groups are actually vampires and werewolves. They actually are. They're not just pretending. They really are.
@@ -3125,7 +3131,19 @@ Yes, and I've also had the others. That is the dropping thing, and I'm sure a wh
 But that's a classic case of their mind interpretation of a non-physical event.
 
 [02:20:48] Art Bell:  
-Yeah, but see, here's the problem. How do you get past that? In other words, how do you say to yourself in that panicked, horrid little moment, instant when you're dropping, "Well, wait a minute. This is cool. Let's drop"? Oh no, it doesn't work that way. No, it doesn't.
+Yeah, but see, here's the problem. How do you get past that? In other words, how do you say to yourself in that panicked, horrid little moment, instant when you're dropping, "Well, wait a minute. This is cool.
+
+[02:21:00] William Buhlman:  
+Well-
+
+[02:21:01] Art Bell:  
+Let's drop"? Oh no, it doesn't work that way.
+
+[02:21:04] William Buhlman:  
+No, it doesn't.
+
+[02:21:04] Art Bell:  
+It's like, it's like-
 
 [02:21:05] William Buhlman:  
 That's why you have to become educated about the topic, and it's really just the way it is. It's like any other topic. You have to learn about it. You can't control every aspect of this, and I'm certainly not inferring you can.
@@ -3176,7 +3194,13 @@ And I'll ask you another time.
 All right.
 
 [02:21:54] Caller 11:  
-And Art, my friend, actually my first love just passed away a couple days ago. Well, the song that I heard three times, "Waiting for You," was "If You Could Read My Mind."
+And Art, my friend, actually my first love just passed away a couple days ago.
+
+[02:21:59] Art Bell:  
+I'm so sorry.
+
+[02:22:00] Caller 11:  
+Well, the song that I heard three times waiting for you was "If You Could Read My Mind."
 
 [02:22:06] Art Bell:  
 Oh yeah.
@@ -3194,7 +3218,13 @@ Right.
 Yeah.
 
 [02:22:10] Caller 11:  
-Well, here's a question that I'd like to ask your guests. My mother, five months before she passed away, my father told us that they had separate bedrooms, and her bedroom was next to his, and he heard a noise like in the kitchen, and he thought, "What's Mom doing up?"
+Well, here's a question I'd like to ask your guest.
+
+[02:22:12] Art Bell:  
+Mm-hmm.
+
+[02:22:13] Caller 11:  
+My mother, five months before she passed away, my father told us that they had separate bedrooms, and her bedroom was next to his, and he heard a noise like in the kitchen, and he thought, "What's Mom doing up?"
 
 [02:22:29] Art Bell:  
 Speak up good and loud.
@@ -3659,10 +3689,16 @@ Well, plus in the mind of the administration, it may represent a form of escape.
 Well, or it just didn't fit into their belief system, whatever that may be. Whether whatever it doesn't matter.
 
 [02:44:08] Art Bell:  
-But I would think, actually, getting really right down to it, that administrations ought to rethink that because. want to keep the prison population. What's the right word? Not agitated, right?
+But I would think, actually, getting really right down to it, that administrations ought to rethink that because they want to keep the prison population. What's the right word? Not agitated, right? And-
 
 [02:44:23] William Buhlman:  
-And yeah, well, plus that this is a life-changing experience that could rehabilitate prisoners.
+Yeah, well, plus that this is a life-changing experience
+
+[02:44:27] Art Bell:  
+Yes, yes, yes.
+
+[02:44:27] William Buhlman:  
+that could rehabilitate prisoners.
 
 [02:44:29] Art Bell:  
 That as well, but even that aside for a second, an escape without an actual physical escape would be certainly a psychological release that would keep prisons a lot calmer than they sometimes are.
@@ -3676,8 +3712,8 @@ They wouldn't go for it.
 [02:44:56] William Buhlman:  
 It's weird because there is a very narrow-minded take on this whole subject. You know, it's the old. It's still the old philosophy. If you can't, you know, see it and feel it,
 
-[02:45:06] Caller 15:  
-Yeah,
+[02:45:06] Art Bell:  
+Yeah.
 
 [02:45:07] William Buhlman:  
 We don't want to deal with it. And it's a shame because this is, you know, this is so important to everybody because this is where we're all going. We're all going to become non-physical beings very shortly. I mean, in the big picture, what's 30 years or 20 years or whatever? And this is important stuff that impacts everybody's life.

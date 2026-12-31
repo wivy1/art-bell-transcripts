@@ -122,13 +122,13 @@ Right.
 Continued, you know, the footsteps, the daily routines, that sort of thing. Doesn't that worry you a little bit with respect to how you view ghosts?
 
 [00:12:28] Barbara McBeath:  
-No. The personality.
+No. The personal-
 
 [00:12:33] Art Bell:  
 Jimmy, it's Jimmy, the Area 51 dog.
 
-[00:12:35] Barbara McBeath:  
-My guard dog. I'm sorry.
+[00:12:34] Barbara McBeath:  
+Excuse me, it's my dog. Yeah, my guard dog. I'm sorry.
 
 [00:12:39] Art Bell:  
 That's quite all right.
@@ -178,8 +178,8 @@ Well, sometimes we do, and sometimes we're idiots. I mean, there are people who 
 [00:15:24] Barbara McBeath:  
 Well, those entities, I believe, are not the same thing as ghosts, even though they're perceived the same.
 
-[00:15:32] Art Bell:  
-What do you think? The people who call in something strange from a Ouija board-what is it they're reaching? If they're not reaching a ghost, what are they reaching?
+[00:15:30] Art Bell:  
+Uh-huh. What do you think? The people who call in something strange from a Ouija board-what is it they're reaching? If they're not reaching a ghost, what are they reaching?
 
 [00:15:43] Barbara McBeath:  
 I, my own personal belief is that these entities that come to you when they- when you are holding a séance or playing with a Ouija are natural spirit beings of this world that have never lived. They have never had a body.
@@ -1025,13 +1025,19 @@ And the Vatican has actually since then had people researching this phenomenon.
 Really?
 
 [00:59:43] Brendan Cook:  
-As far as I know, still to this day are researching it.
+And as far as I know, still to this day are researching it.
 
 [00:59:46] Art Bell:  
 So the Vatican's looking into this.
 
 [00:59:47] Brendan Cook:  
-Oh yeah, yeah, they are. In fact, the Pope at the time, and I cannot remember his name, was completely aware of it.
+Oh yeah.
+
+[00:59:48] Art Bell:  
+Oh, my.
+
+[00:59:48] Brendan Cook:  
+Yeah, they are. In fact, the Pope at the time, and I cannot remember his name, was completely aware of it.
 
 [00:59:54] Art Bell:  
 Okay, number 12.

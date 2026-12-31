@@ -423,7 +423,7 @@ Listen, sir, I'd like to interject a note of caution from the cultural mecca of 
 Oh well, thank you.
 
 [00:47:45] Caller 7:  
-All right. Anyway, listen, I had an experience with a Ouija board, and just a note that the you know biblically, I don't know how you feel about Christianity, but the scriptures do tell us that ghosts, you know, the spirits of the dead do not come back to haunt the living. Fact, they're demons taking manifestations in order to fool the relatives of those who've already passed on.
+All right. Anyway, listen, I had an experience with a Ouija board, and just a note that the you know biblically, I don't know how you feel about Christianity, but the scriptures do tell us that ghosts, you know, the spirits of the dead do not come back to haunt the living. In fact, they're demons taking manifestations in order to fool the relatives of those who've already passed on.
 
 [00:48:07] Art Bell:  
 So how then, if that's the case, do you account for some of the stories like we've heard this morning-the lady with the car and no brakes, spirits that seem to be those of departed loved ones that are here to help?
@@ -2335,7 +2335,13 @@ That's quite a story.
 Yeah, William Butler Yeats, the ghost of Roger Casement.
 
 [02:40:29] Art Bell:  
-Thank you, my friend. Have a good morning, Mister Fitzpatrick. Line three, you're on the air.
+Thank you, my friend.
+
+[02:40:30] Caller 37 (Pat Fitzpatrick):  
+Bye.
+
+[02:40:30] Art Bell:  
+Have a good morning, Mister Fitzpatrick. Line three, you're on the air.
 
 [02:40:34] Caller 38:  
 Good morning.
@@ -2434,7 +2440,7 @@ And well, it I guess eventually disappeared because we both went to sleep and di
 But it was enough that you knew that it was something.
 
 [02:44:49] Caller 39:  
-It was there. There was a definite apprehension, you know, a feeling of apprehension in the air, and I'm sure that people who have lived out on the reservation or visited, or been in the sacred parts, which is the Augustus Navajo Mountain. It's part of the sacred area. Have stories like this, and I'd be interested to hear from them too.
+It was there. There was a definite apprehension, you know, a feeling of apprehension in the air, and I'm sure that people who have lived out on the reservation or visited, or, you know, been in the sacred parts, which is- I guess Navajo Mountain is part of the sacred area, have stories like this, and I'd be interested to hear from them too.
 
 [02:45:11] Art Bell:  
 Maybe you will. Thank you for the call.
@@ -2496,7 +2502,7 @@ Good evening.
 You take care. Now, sailors particularly wouldn't sail under those conditions. And you know that goes for sailors today too. It hasn't changed. You don't venture out to sea with that sort of thing around you. You don't do it. You just don't do it today or then. Good morning, on the first-time caller line, you're on the air.
 
 [02:49:23] Caller 41 (Mark):  
-Hi, this is Mark again from KERN, Bakersfield.
+Hi, this is Mark again from KNZR in Bakersfield.
 
 [02:49:26] Art Bell:  
 Hi, Mark.

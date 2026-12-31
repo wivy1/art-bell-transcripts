@@ -545,7 +545,7 @@ Absolutely true. What he means by a fast market, first of all, is a market where
 Can you give me any sense? I watched the numbers literally minute by minute as they change, and I watched the market go down 200 points. Then it began to recover up through oh, I forget one sixty, one fifty, something like that, and then all of a sudden it took us a steep dive, and it did that two or three times, and each time the dive would become steeper. What brings it back? Is it a wave of people bargain hunting buying?
 
 [00:56:46] Andrew Gause:  
-Yeah, you know, as I said, people have been trained to buy on the dips, and that's what you saw today. That was very observant of you. I didn't know if everybody picked that up, but that's exactly what happened. You would have it was driven down, and then you'd have a wave of buyers coming in and saying, "Oh, down 150 points, that's a buying opportunity," and then they sat back and you know drove the market up maybe 10 or 15%, and then watched as all of that buying was sucked up in the wave of sellers. And in fact, it went down another hundred points. So I think by the third wave of that, they decided to have better wait, take a little wait and see attitude. And I think all of the bargain hunters are going to stand on the sidelines tomorrow and take a wait and see attitude. I do not think that we're going to have that relief wave of buying that everyone hopes for in the morning. It's going to be quite the opposite. It'll be as the caller indicated, a strong limit down opening and strong selling following right through the morning. Again, I anticipate that 550 breaker by lunchtime tomorrow.
+That's right. Yeah, you know, as I said, people have been trained to buy on the dips, and that's what you saw today. That was very observant of you. I didn't know if everybody picked that up, but that's exactly what happened. You would have it was driven down, and then you'd have a wave of buyers coming in and saying, "Oh, down 150 points, that's a buying opportunity," and then they sat back and you know drove the market up maybe 10 or 15%, and then watched as all of that buying was sucked up in the wave of sellers. And in fact, it went down another hundred points. So I think by the third wave of that, they decided to have better wait, take a little wait and see attitude. And I think all of the bargain hunters are going to stand on the sidelines tomorrow and take a wait and see attitude. I do not think that we're going to have that relief wave of buying that everyone hopes for in the morning. It's going to be quite the opposite. It'll be as the caller indicated, a strong limit down opening and strong selling following right through the morning. Again, I anticipate that 550 breaker by lunchtime tomorrow.
 
 [00:57:40] Art Bell:  
 Are they likely to reconsider the break points? In other words, these breakers were designed when the market was much, much smaller than it is now.
@@ -698,7 +698,13 @@ Yeah, that's what the previous fax was just alluding to, and certainly that dang
 All right, I'm showing the Nikkei 225 now down 725.67 about an hour ago, or 4.26% of the totality of the market.
 
 [01:07:42] Andrew Gause:  
-That's pretty moderate when you consider, again, the Hong Kong market down over 15%. So the Japanese really have not taken the brunt of this. Of course, their correction occurred some time before. Again, it's the bond market that the Japanese are most involved in. They're not as big equity investors as other countries, China being the most predominant. The Japanese holding Treasury bonds. There is a sense of security there, especially in a rising bond market. But if anything at all causes them to sell their Treasury bonds, yeah, then I would run for the door. All bets are off then, because I'm telling what can happen.
+That's pretty moderate when you consider, again, the Hong Kong market down over 15%. So the Japanese really have not taken the brunt of this. Of course, their correction occurred some time before. Again, it's the bond market that the Japanese are most involved in. They're not as big equity investors as other countries, China being the most predominant. The Japanese holding Treasury bonds. There is a sense of security there, especially in a rising bond market. But if anything at all causes them to sell their Treasury bonds, yeah, then I would run for the door. All bets are off then, because-
+
+[01:08:18] Caller 4:  
+Yes, sir.
+
+[01:08:18] Andrew Gause:  
+No telling what can happen.
 
 [01:08:19] Art Bell:  
 All right, thank you very much for the call. Appreciate it. Wildcard line, you're on the air with Andrew Gause. Good morning.

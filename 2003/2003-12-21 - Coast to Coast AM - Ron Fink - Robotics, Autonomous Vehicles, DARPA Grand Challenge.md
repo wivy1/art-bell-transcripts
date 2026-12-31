@@ -1740,7 +1740,13 @@ Right.
 Yeah.
 
 [01:12:14] Ron Fink:  
-And so it was kind of a disaster for many of the smaller teams that were put into this marginal category. For example, there were a number of teams that were fielded by large, well-known technical universities, Caltech, Carnegie Mellon, and others that were not put into the maybe status. The maybe status was primarily reserved for people who didn't have enough of a reputation.
+And so it was kind of a disaster for many of the smaller teams that were put into this marginal category. For example, there were a number of teams that were fielded by large, well-known technical universities, Caltech, Carnegie Mellon, and others
+
+[01:12:36] Art Bell:  
+Oh, yes.
+
+[01:12:36] Ron Fink:  
+That were not put into the maybe status. The maybe status was primarily reserved for people who didn't have enough of a reputation.
 
 [01:12:51] Art Bell:  
 So you're telling me politics was part of it.
@@ -3429,7 +3435,7 @@ Oh yeah.
 You mean could some external force take control of your car, like say, the police?
 
 [02:33:23] Caller 11 (Mike):  
-Well, let's say, oh, there's an area that they, quote unquote, whoever they are, these people that
+Well, let's say, oh, there's an area that they, quote unquote, whoever they are, these people that run our-
 
 [02:33:31] Art Bell:  
 We know they're out there.

@@ -40,7 +40,7 @@ And she was unable to process food in her stomach, so she had to be fed intraven
 And the quality of life is not good.
 
 [00:06:21] Bob Guccione:  
-Terrible. And then again, although chemo does often knock out the tumors, they invariably come back, and when they come back, they're more virulent than ever. And Kathy elected not to take that route. She decided on hydrazine sulfate, and everything went swimmingly well until they discovered that mesentery. She found that she couldn't swallow. And that was it. There was just nothing, nothing more that we could do.
+Terrible. And then again, although chemo does often knock out the tumors, they invariably come back, and when they come back, they're more virulent than ever. And Kathy elected not to take that route. She decided on hydrazine sulfate, and everything went swimmingly well until they discovered that mass. She found that she couldn't swallow. And that was it. There was just nothing, nothing more that we could do.
 
 [00:06:51] Art Bell:  
 It's very important that people understand that it was not, A, it was certainly not hydrazine sulfate that killed her.
@@ -987,7 +987,19 @@ So let's just let's wait and see. Remember, I'm prepared to eat my words in Apri
 You want you say those words one more time for the audience that joined us at midnight. Your prediction is that by April of '99, what?
 
 [01:41:23] Stephen Bassett:  
-Assessment is that the government, no later than the beginning of the primary season for the presidential election in '99, which is April, about 15 months away. Prior to that, not next month likely, but within 12 months, 14, 15 months, the government will be forced to disclose its position, and will, based upon certainly my assessment of the field, be forced to acknowledge the validity of the alien hypothesis as the explanation for the UFO phenomena. It is an inevitability that we've been heading for 50 years, and we're getting near the end of the line. And what we're talking about tonight is why that's going to happen. We were talking about the second point of the compass. In other words, this encroaching circle that's closing in on the government posture, and that's the leaking cover-up, which is a good metaphor, leaking people who are pooling together, in a sense, outside the circle, growing larger and larger, whose stories are inevitably going to be told in one fashion or another. Let's move to the third point of the compass in this circle. That is constituted by what I call much more direct action. In other words, pointed directly at the government for specific purposes. Examples of this are straightforward as Operation Right to Know's activities. They started what I call direct demonstrations on this issue. Obviously, this isn't an anti-war issue or the Vietnam War, so we're not talking about huge demonstrations, but they were out there, all the way back to '91, demonstrating in front of the White House, President's Post, GAO. Right. A lot of that activity was organized and directed by Elaine Douglass, who is the also, in addition to being belonging to Operation Right to Know back then, was is now the director of MUFON in the District of Columbia, MIT graduate, very sharp. They were simply punching, punching on the door, and the media was showing up and covering it. This is direct action.
+Assessment is that the government, no later than the beginning of the primary season for the presidential election in '99, which is April, about 15 months away. Prior to that, not next month likely, but within 12 months, 14, 15 months, the government will be forced to disclose its position, and will, based upon certainly my assessment of the field, be forced to acknowledge the validity of the alien hypothesis as the explanation for the UFO phenomena. It is an inevitability that we've been heading for 50 years, and we're getting near the end of the line. And what we're talking about tonight is why that's going to happen. We were talking about the second point of the compass. In other words, this encroaching circle that's closing in on the government posture, and that's the leaking cover-up, which is a good metaphor, leaking people who are pooling together, in a sense, outside the circle, growing larger and larger, whose stories are inevitably going to be told in one fashion or another. Let's move to the third point of the compass in this circle. That is constituted by what I call much more direct action. In other words, pointed directly at the government for specific purposes. Examples of this are straightforward as Operation Right to Know's activities. They started what I call direct demonstrations on this issue. Obviously, this isn't an anti-war issue or the Vietnam War, so we're not talking about huge demonstrations, but they were out there, all the way back to '91, demonstrating in front of the White House,
+
+[01:42:54] Art Bell:  
+Oh, yes.
+
+[01:42:55] Stephen Bassett:  
+Washington Post, GAO.
+
+[01:42:56] Art Bell:  
+Right.
+
+[01:42:57] Stephen Bassett:  
+A lot of that activity was organized and directed by Elaine Douglass, who is the also, in addition to being belonging to Operation Right to Know back then, was is now the director of MUFON in the District of Columbia, MIT graduate, very sharp. They were simply punching, punching on the door, and the media was showing up and covering it. This is direct action.
 
 [01:43:17] Art Bell:  
 Occasional coverage, occasional coverage, but nothing extensive.

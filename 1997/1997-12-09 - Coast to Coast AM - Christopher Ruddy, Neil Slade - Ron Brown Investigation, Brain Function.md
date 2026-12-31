@@ -1835,7 +1835,7 @@ I know the feeling, Neil.
 Okay, we're talking about the frontal lobes pop. Imagine what that feels like.
 
 [01:54:43] Art Bell:  
-Yeah. Oh, it must be incredible! All right, Neil Slade, hang on. We're going to take calls when we come back. If you've been with us for a while, then I do presume you're following this, and it absolutely makes sense. Think about that puddle, though, folks.
+Yeah. Oh, it must be incredible! All right, Neil Slade, hang on. We're going to take calls when we come back. If you've been with us for a while, then I do presume you're following this, and it absolutely makes sense. Think about that frontal lobe, folks.
 
 [01:55:01] Ross Mitchell (recording):  
 Now again, here's Art.
@@ -2270,7 +2270,7 @@ No, no, I walked away that day. Now I have gone back on occasion, and I didn't w
 No, I understand.
 
 [02:26:32] Neil Slade:  
-This day, you will be able to manipulate that machine and walk away with a little change in your pocket. So I think it is possible to do that. I'm personally, I'm not very good at that with self-misshing.
+This day, you will be able to manipulate that machine and walk away with a little change in your pocket. So I think it is possible to do that. I'm personally, I'm not very good at that with slot machines.
 
 [02:26:48] Art Bell:  
 All right, listen, Neil. Do you have? I've been talking to you for a long time now. Do you have a book or a tape that you would like to plug here?

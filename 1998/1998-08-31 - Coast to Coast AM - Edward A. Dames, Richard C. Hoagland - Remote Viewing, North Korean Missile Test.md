@@ -779,10 +779,10 @@ Oh, no kidding.
 And in fact,
 
 [00:53:36] Art Bell:  
-Well, that makes sense. Actually, I mean, if she went down, the odds of managing to get down in an emergency on land as you're crossing the Pacific, particularly that area, are slim and none of hitting land. If well,
+Well, that makes sense. Actually, I mean, if she went down, the odds of managing to get down in an emergency on land as you're crossing the Pacific, particularly that area, are slim and none of hitting land. If you're-
 
 [00:53:47] Ed Dames:  
-There was a storm. She got caught in bad weather. And there's much more to this, but I'll try to make it short.
+Well, there was a storm. She got caught in bad weather. And there's much more to this, but I'll try to make it short.
 
 [00:53:53] Art Bell:  
 I don't want you to give anything away here. You shouldn't.
@@ -794,10 +794,16 @@ No, I won't. Not until the proper time, of course. And I'll tell you what the pr
 Right.
 
 [00:54:18] Ed Dames:  
-The ditching, but she drowned. That was interesting, as far as I was concerned, because for many years, I thought that her remains would. We weren't. We finished up the wreckage portion of the project so rapidly that we had additional resources left to look for her remains. Right. That's when we discovered that she drowned very close to her aircraft.
+The ditching, but she drowned. That was interesting, as far as I was concerned, because for many years, I thought that her remains would. We weren't. We finished up the wreckage portion of the project so rapidly that we had additional resources left to look for her remains.
+
+[00:54:37] Art Bell:  
+All right.
+
+[00:54:37] Ed Dames:  
+And that's when we discovered that she drowned very close to her aircraft.
 
 [00:54:41] Art Bell:  
-Right. Do you believe that her wreckage can be found today?
+All right. Do you believe that her wreckage can be found today?
 
 [00:54:46] Ed Dames:  
 Oh, absolutely. That's what we're going out to do.
@@ -1759,7 +1765,13 @@ Yeah, every single bit of that is bunk.
 Okay.
 
 [01:49:56] Ed Dames:  
-And then, by the way, is anybody out there with a voice stress analyzer or any other type of lie machine? Put it on. I'll say it again. It's bunk. Total bunk. Okay. Bit of it.
+And then, by the way, is anybody out there with a voice stress analyzer or any other type of lie machine? Put it on. I'll say it again. It's bunk. Total bunk.
+
+[01:50:07] Art Bell:  
+Okay.
+
+[01:50:07] Ed Dames:  
+Every bit of it.
 
 [01:50:08] Art Bell:  
 Okay. Ah, fair enough. Now I'm going to expose myself. I had a cousin named Freddie Lenz, who was a multimillionaire, who died in Long Island under unusual circumstances. The police have officially ruled his death as a suicide. I asked you publicly on the air to look into it for me some weeks ago, months ago, a couple months ago. I guess I don't know. And you did so. And I just got this fax. "Art, on Ed's last appearance, he was going to remote view the death of your cousin and let you know whether it was an accident, suicide, or murder? Has he done so?" Jean and Jim, Saint Louis, Missouri. Jean and Jim, listening to KTRS. The answer is yes. He has done so, and privately gave me the information. And Ed, I'll go right ahead and tell them what you told me.
@@ -1807,7 +1819,10 @@ We even, I think, we identified the substance too. But there's no need to go int
 Freddie had a big 60 Minutes piece done on him. Also, he was a very high-profile person, and so I think that even though he was my first cousin and best friend as a youngster, that since the question was on the air, the answer should have been on the air too. So that's the answer. And I appreciate it, Ed. Back to the lines. First-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [01:54:43] Caller 10:  
-How are you doing, Ed? Hi.
+How are you doing, Ed?
+
+[01:54:45] Ed Dames:  
+Hi.
 
 [01:54:46] Art Bell:  
 Where are you, sir?
@@ -2178,7 +2193,7 @@ Okay.
 Yep.
 
 [02:07:04] Ed Dames:  
-So now all of a sudden we have a scenario where now who's the biggest banks in the world, aren't? Well, they usually end with words like a vowels, a and o, Sumitomo, etc. The biggest banks in the world are Japanese.
+So now all of a sudden we have a scenario where now who's the biggest banks in the world, Art? Well, they usually end with words like a vowels, a and o, Sumitomo, etc. The biggest banks in the world are Japanese.
 
 [02:07:20] Art Bell:  
 Mitsubishi.
@@ -2418,10 +2433,10 @@ Now the West Edge. Consider, I submit to you that you really need to consider th
 That's living underground, though, isn't it?
 
 [02:18:15] Ed Dames:  
-No, no, it's not. It's living in canyons. I've outlined the reasons why on our show. There's some. There's a lot of reasons why, but mostly it's. There's a lot of fresh water there. There are some caves. If you look at my website, you'll see some of the cave complexes there. There are other people that are moving moved up there already, and that's the one place we know of that where there will be a population
+No, no, it's not. It's living in canyons. I've outlined the reasons why on our show. There's some. There's a lot of reasons why, but mostly it's. There's a lot of fresh water there. There are some caves. If you look at my website, you'll see some of the cave complexes there. There are other people that are moving moved up there already, and that's the one place we know of that where there will be a population of like mind-
 
 [02:18:46] Caller 17 (Joel):  
-Like mine, jet stream won't come down? I thought the whole northern hemisphere was going to be you know 200-mile-an-hour wind.
+Jet stream won't come down? I thought the whole northern hemisphere was going to be you know 200-mile-an-hour wind.
 
 [02:18:51] Ed Dames:  
 Even if it does, the canyons there are so deep. Same thing with Switzerland, Liechtenstein. The canyons are very deep, and if winds are coming down and hitting the sides of the mountains, the canyons have still air in them. Any hole will have still air. That's why kivas worked for the Anasazi.

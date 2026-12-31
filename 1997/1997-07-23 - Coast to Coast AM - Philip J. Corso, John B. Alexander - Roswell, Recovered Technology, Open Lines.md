@@ -881,7 +881,7 @@ We invented a small atomic engine that's in the Saturn probes and the Mars probe
 Yes.
 
 [01:07:22] Philip J. Corso:  
-It was our little ion engine that we built for Belvoir, and we could never harden that, so we couldn't put it in anything that man could travel in it, because we couldn't harden it, meant keep the radiation out.
+It was our little ion engine that we built at Fort Belvoir, and we could never harden that, so we couldn't put it in anything that man could travel in it, because we couldn't harden it, meant keep the radiation out.
 
 [01:07:34] Art Bell:  
 All right, but then all other, some other materials from that filing cabinet, for example, this fiber that you're talking about, actually turned out to be what we now know as fiber optics. Is that right?
@@ -1190,7 +1190,7 @@ We made that. The army did.
 And that came from this technology as well.
 
 [01:25:51] Philip J. Corso:  
-For the hydrodynamic, we had a car at Harry Diamond Laboratory, a little cart that ran on water, same as in the greatest circuits. The electricity we put water through and it ran. And I told Senator Glenn about this, and he wanted a photograph that I had. I gave it to him, and I told him, call Harry Diamond Lab. They still might have it up there, so north of, Philadelphia, north of Washington D.C.
+For the hydrodynamic, we had a car at Harry Diamond Laboratory, a little cart that ran on water, same as integrated circuits. The electricity we put water through and it ran. And I told Senator Glenn about this, and he wanted a photograph that I had. I gave it to him, and I told him, call Harry Diamond Lab. They still might have it up there, so north of, Philadelphia, north of Washington D.C.
 
 [01:26:12] Art Bell:  
 Do you retain a photograph of this?
@@ -1580,7 +1580,7 @@ Yes, I had knowledge that.
 Oh.
 
 [01:49:51] Philip J. Corso:  
-The Germans confirmed it. Wilbert Smith, the great Canadian genius, confirmed it to me in person, right in the Pentagon. He came to visit us. I had a good session with him. Then the general came back from his meeting, and he told Wilbert Smith. He said, "You and the colonel have a lot to talk about. I'm going to send him up to your laboratory. I was supposed to go up to Mayboro, his laboratory in Lake Ontario area. Of course, I put it off. And when they did call the Grouper, they told me Wilbur Smith in 1962, when I was growing up, he had died of cancer. So that was a great loss. Then the general got a hold, and I told the general that he said, "Sit right down to the table, and you write down everything that you discussed with Mr. Smith, because he's gone now."
+The Germans confirmed it. Wilbert Smith, the great Canadian genius, confirmed it to me in person, right in the Pentagon. He came to visit us. I had a good session with him. Then the general came back from his meeting, and he told Wilbert Smith. He said, "You and the colonel have a lot to talk about. I'm going to send him up to your laboratory. I was supposed to go up to Mayboro, his laboratory in Lake Ontario area. Of course, I put it off. And when they did call to go up there, they told me Wilbur Smith in 1962, when I was going up, he had died of cancer. So that was a great loss. Then the general got a hold, and I told the general that he said, "Sit right down to the table, and you write down everything that you discussed with Mr. Smith, because he's gone now."
 
 [01:50:35] Art Bell:  
 Well, Colonel, you're getting up in age, 82. There are no doubt contemporaries of yours out there, probably around the same age. A lot of them may be listening to you right now. What do you want them to do?

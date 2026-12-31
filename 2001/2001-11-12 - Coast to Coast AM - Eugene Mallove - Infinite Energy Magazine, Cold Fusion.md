@@ -99,7 +99,7 @@ I thought about the idea in high school years, 30 years ago.
 Nobody's stolen your idea yet.
 
 [00:16:27] Caller 2 (Charles):  
-No, I have an expired patent on it too. It's just that everybody. Well, nobody told me. It's a big yawn, and-
+No, I have an expired patent on it too. It's just that everybody- Well, nobody's helped me. It's a big yawn, and-
 
 [00:16:35] George Noory:  
 Have you tried to get grant money or anything like that?
@@ -1256,15 +1256,27 @@ Right?
 And it's based on some kind of magnets, and it's again it's self-generating, something like you're talking about, but perhaps at a lesser level.
 
 [02:12:34] Eugene Mallove:  
-Well, this is something that is pervade. If using the word hummingbird, my understanding is that a man by the name of Dennis Lee was not carried through. In my opinion, I have not seen anything that he has purveyed as far as a free energy source that is testable. I went to one of his meetings in New Hampshire, Bedford, New Hampshire, when he came here, and he harangued for about four hours, but he gave no proofs that he really had anything. And then, to top it off, my understanding is this: he was exhibiting a technology that is owned by a good colleague of mine who is an inventor whose name is Paul Pantone. He did not mention that Paul Pantone's technology of sort of an unusual plasma fuel source for fossil fuel devices like lawnmowers and so forth.
+Well, this is something that is purveyed. If using the word hummingbird, my understanding
+
+[02:12:38] Caller 17 (Michael):  
+Huh?
+
+[02:12:38] Eugene Mallove:  
+Is that a man by the name of Dennis Lee,
+
+[02:12:41] Caller 17 (Michael):  
+Yes.
+
+[02:12:41] Eugene Mallove:  
+Who has not carried through, in my opinion. I have not seen anything that he has purveyed as far as a free energy source that is testable. I went to one of his meetings in New Hampshire, Bedford, New Hampshire, when he came here, and he harangued for about four hours, but he gave no proofs that he really had anything. And then, to top it off, my understanding is this: he was exhibiting a technology that is owned by a good colleague of mine who is an inventor whose name is Paul Pantone. He did not mention that Paul Pantone's technology of sort of an unusual plasma fuel source for fossil fuel devices like lawnmowers and so forth.
 
 He did not mention Paul's name, which was unethical in my opinion. So I am very, very dubious as to whether Mr. Dennis Lee, who puts all sorts of ads in national magazines and newspapers, whether he has anything at all. Some of the things that he showed, by the way, at these exhibits-the exhibit in New Hampshire, at least-are standard things that are explained by normal physics, like dropping a magnet through a thick-walled copper pipe, and it goes down. It seems like it's virtually weightless as it goes down, so very slowly. This is a very standard physics thing, and he just is a magician, as far as I'm concerned.
 
-[02:14:17] Caller 17 (Michael):  
-So,
+[02:14:17] George Noory:  
+Well.
 
 [02:14:18] Eugene Mallove:  
-Really, I don't. When I hear the word hummingbird, I get the creeps.
+So really, I don't- When I hear the word hummingbird, I get the creeps.
 
 [02:14:22] George Noory:  
 It's you know what though. It's exciting to talk with you, and I can't wait to do it more again next hour because I have literally learned more in just a few hours, Doctor Mallove, talking with you than I have in any book.
@@ -1479,11 +1491,14 @@ And I'm sure the Chinese officials and the Chinese scientists, both in and not s
 
 And if you read his letter of support on their website, aetherometry.com, that's A E T H E R O M E T R Y, you will see that he advised them to take it seriously. They didn't. They preferred, at the time, early '90s, I believe it was, to put their resources elsewhere. Of all countries that should have taken this very seriously, it wasn't a government policy issue. It was simply a bureaucratic mistake that they preferred to put their money in research in another area. And so, Mr. Soudak left Israel Aircraft Industries for that and other reasons. Now finds himself in the United States, and he is working with the Correas to see how this technology might go forward.
 
-[02:37:58] Caller 20 (Mike):  
-But
-
 [02:37:58] George Noory:  
-Okay, Thanks, Mike. Appreciate your call. We'll go to some more callers. Let's go to West of the Rockies, Phoenix, Arizona. Caller, Steve. You're on Coast to Coast. Hi, Stephen.
+Hmm.
+
+[02:37:59] Caller 20 (Mike):  
+But-
+
+[02:38:00] George Noory:  
+Okay, thanks, Mike. Appreciate your call. We'll go to some more callers. Let's go to West of the Rockies, Phoenix, Arizona. Caller, Steve. You're on Coast to Coast. Hi, Stephen.
 
 [02:38:10] Caller 21 (Steve):  
 Good morning.
@@ -1568,16 +1583,16 @@ Is the Big Fizzle?
 It's a Big Fizzle. This doesn't surprise me at all because, after all, a scientific establishment that dumps on cold fusion the way this one did, that buys fictions for over 80 years, such as special relativity, which has so many problems. In addition to the fact that it does have efficacy and goodness, in some of its formulas do do describe some things that are happening, but it's not the full picture.
 
 [02:43:06] George Noory:  
-Well, I've always wondered, Doctor Mallove, about the Big Bang. They always say that something exploded.
+Well, I've always wondered, Doctor Mallove, about the Big Bang. They always say that something exploded. Well-
 
 [02:43:16] Eugene Mallove:  
-Well, space space time they call it.
+Yeah, space-time, they call it.
 
 [02:43:18] George Noory:  
-How could something explode if it wasn't there yet? Well,
+How could something explode if it wasn't there yet?
 
 [02:43:22] Eugene Mallove:  
-Yeah, you got an essence of part of the problem. I actually believe the universe is probably infinitely old. Didn't have a beginning, won't have an end. Galaxies are coming into existence.
+Well, yeah, you got an essence of part of the problem. I actually believe the universe is probably infinitely old. Didn't have a beginning, won't have an end. Galaxies are coming into existence.
 
 [02:43:37] George Noory:  
 Do you believe that there may be more than one universe?
@@ -2273,10 +2288,19 @@ And he allowed them to inspect the car. They couldn't tear it apart or anything,
 Carbide,
 
 [03:24:14] Caller 26 (Rick):  
-Right? When dropped in water, it reacts with the water and forms a acetylene gas. Acetylene,
+Right? When dropped in water, it reacts with the water and forms acetylene gas.
 
-[03:24:23] George Noory:  
-Right? Well, why do why'd you call him a huckster though if it worked?
+[03:24:22] Eugene Mallove:  
+Acetylene, right.
+
+[03:24:24] George Noory:  
+Hmm.
+
+[03:24:25] Caller 26 (Rick):  
+And-
+
+[03:24:25] George Noory:  
+Well, why'd you call him a huckster though if it worked?
 
 [03:24:27] Caller 26 (Rick):  
 Well, the reason is that if you know anything about the oxyacetylene torch, what it does, it cuts metal.

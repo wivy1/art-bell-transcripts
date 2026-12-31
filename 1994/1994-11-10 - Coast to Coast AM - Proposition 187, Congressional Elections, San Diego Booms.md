@@ -1407,7 +1407,13 @@ And well, I mentioned about what happened there.
 Right, and what did he remember?
 
 [01:23:01] Caller 21 (John Vasquez):  
-Well, he remembered the staff in a seal and Colonel. However, the formation, the mandatory formation, he had no knowledge of that. It seems to me he had repressed memories. Yeah. And I told him what date, what time.
+Well, he remembered the staff in a seal and Colonel. However, the formation, the mandatory formation, he had no knowledge of that. It seems to me he had repressed memories.
+
+[01:23:16] Art Bell:  
+Hmm.
+
+[01:23:17] Caller 21 (John Vasquez):  
+Yeah. And I told him what date, what time.
 
 [01:23:20] Art Bell:  
 Well, I guess listen, I've got to run, but there are going to be a lot of other people that they're going to be able to contact, and I think your story, ultimately, is verifiable. If it is so, it should be absolutely verifiable. It may take a little research. They may have to regress a few people, and free a few memories. But if it occurred, I would think that it would certainly be verifiable. On the toll-free line, you're on the air. Good morning.
@@ -2094,15 +2100,18 @@ They're trying to deliver.
 They're trying to deliver. At least if they can show that the Republicans voted consistently in favor of these things, and it was the Democrats that deadlocked Democrats who were pulling back on term limits and pulling back on a balanced budget.
 
 [02:01:00] Art Bell:  
-Well, they don't want maybe the answer is maybe. Thank you very much for the call. The answer is a big maybe, and I'll tell you why. Because everybody thought it would be that way for the Republicans. In other words, the Republicans were able to do that to the president. Let's face it; over the last couple of years, they have stonewalled a bunch of his programs. Now, the president is constantly charged. It's been gridlocked for the sake of gridlock.
+Well,
+
+[02:01:00] Caller 33 (Dennis):  
+They don't want a balanced budget.
+
+[02:01:00] Art Bell:  
+Maybe. Maybe. The answer is maybe. Thank you very much for the call. The answer is a big maybe, and I'll tell you why. Because everybody thought it would be that way for the Republicans. In other words, the Republicans were able to do that to the president. Let's face it; over the last couple of years, they have stonewalled a bunch of his programs. Now, the president is constantly charged. It's been gridlocked for the sake of gridlock.
 
 Now, that argument aside for a second, it did work. What the Republicans did did work, and the American people have ended up, rightfully or wrongfully, blaming it on the president. Right. So he may be able to do the same thing: stop gridlock, veto, whatever it is, whatever the Republicans might bring up, and successfully say, "Well, look now, they haven't done a damn thing."
 
-[02:02:15] Art Bell:  
-On
-
 [02:02:22] Art Bell:  
-The toll-free line, you're on the air. Hi,
+On the toll-free line, you're on the air. Hi,
 
 [02:02:24] Caller 34 (Steve):  
 Hi. This is Steve. I'm in San Antonio. This is WOAI.
@@ -2161,7 +2170,7 @@ Now, I know Mike Synar was a Democrat too, and the Democrats were the ones that 
 See what you're documenting for me is absolutely correct. The country, the entire country, not just Republicans, but the whole country, has moved to the right.
 
 [02:05:30] Caller 35:  
-That's right. That they're angry and they're not going to put up any more of this. And I don't care if Clinton vetoes everything comes to him. I just think they didn't do anything else in Washington. They need to undo a bunch of things.
+That's right. That they're angry and they're not going to put up any more of this. And I don't care if Clinton vetoes everything comes to him. I'd just soon they didn't do anything else in Washington. They need to undo a bunch of things.
 
 [02:05:46] Art Bell:  
 Well, yes, but you see, that's what the Republicans may indeed do. So don't hope for vetoes because what they send him will be a lot of undoing legislation, less government, not more, less tax, not more, that sort of thing, ma'am.
@@ -3335,7 +3344,7 @@ And I think that's the best thing the Republicans can do now. Not go to the far 
 On the toll-free line, you're on the air.
 
 [02:57:53] Caller 53:  
-All right. What issue of Omni did they do your interview?
+Art, what issue of Omni did they do your interview?
 
 [02:57:59] Art Bell:  
 Well, I don't know, ma'am. They told me it'd be three or four months that they do them that far ahead.
@@ -3750,10 +3759,10 @@ The message is, believe me, unmistakable, absolutely unmistakable with what we d
 Well, the funny thing here is that Bill Clay had the postal or headed the postal committee, the Postal Service Oversight Committee, and last year a company that a relative of his has an interest in bought a building for $4 million, and two hours later sold the Postal Service for $12 million.
 
 [03:06:12] Art Bell:  
-And
+Mm-mm-mm.
 
 [03:06:13] Caller 57 (Dave):  
-Allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a $10 million loss in the selling of-sale of the building after it's been-
+And allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a $10 million loss in the selling of-sale of the building after it's been-
 
 [03:06:30] Art Bell:  
 Refurbished. So, in other words, you get them coming and going.
@@ -4008,7 +4017,7 @@ Alrighty, I just.
 What's on your mind, Trent?
 
 [03:17:43] Caller 61 (Trent):  
-Oh, doctor, I'm just glad 187 passed.
+Oh, I'd like to- I'm just glad 187 passed.
 
 [03:17:49] Art Bell:  
 Ah, me too.

@@ -628,8 +628,8 @@ Well, I've never seen any like other scripts where there's a reaper. In fact, wh
 [00:34:43] Art Bell:  
 Really?
 
-[00:34:44] Ellen Muth:  
-I don't think it's possible to be typecast as that. I mean, I've been in situations where you know the media says she always plays a victim in most of her you know projects, but I firmly believe that only you can typecast yourself because basically it's up to you whether or not you want to take on a role, and if you continue to take victim roles or reaper roles.
+[00:34:43] Ellen Muth:  
+So I don't think it's possible to be typecast as that. I mean, I've been in situations where you know the media says she always plays a victim in most of her you know projects, but I firmly believe that only you can typecast yourself because basically it's up to you whether or not you want to take on a role, and if you continue to take victim roles or reaper roles.
 
 [00:35:13] Art Bell:  
 Do you make a good victim?
@@ -2307,7 +2307,13 @@ And you're calling from where, Chad?
 I'm a truck driver driving through Nebraska.
 
 [02:04:33] Art Bell:  
-Through Nebraska, okay. What's up?
+Through Nebraska. Okay.
+
+[02:04:35] Caller 15 (Chad):  
+Yeah.
+
+[02:04:36] Art Bell:  
+What's up?
 
 [02:04:37] Caller 15 (Chad):  
 Well, I was wondering, has anybody reported any UFO sightings by the I-80 corridor last week?
@@ -2766,13 +2772,19 @@ Talk with Art Bell. Call the Wildcard line at area code 775-727-1295. The first-
 Hey, you remember the guy who is a Satan worshipper? Said he was anyway. Well, maybe his masters intervened because he's managed to get through again. So he'll be right back. If I recall properly, and I think that I do, as we were at the point we were disconnected, this caller, was telling us that he was going to get into the church. See if he's there. Are you there, caller?
 
 [02:32:29] Caller 9:  
-Yeah, and sorry about that. Listen, when I was on hold before, it went like some kind of a default message.
+Hi, Art.
+
+[02:32:30] Art Bell:  
+Yeah. You-
+
+[02:32:30] Caller 9:  
+Sorry about that. Listen, it- when I was on hold before, it went like some kind of a default message.
 
 [02:32:36] Art Bell:  
-Get it now?
+Did it now?
 
 [02:32:37] Caller 9:  
-Yeah, and then it went into a busy signal, and then I got cut off.
+Yeah, and then it went into a busy signal, and then I got cut off. Sorry about that.
 
 [02:32:41] Art Bell:  
 Do you think perhaps the long hand of he who you worship perhaps came along and snapped the line?

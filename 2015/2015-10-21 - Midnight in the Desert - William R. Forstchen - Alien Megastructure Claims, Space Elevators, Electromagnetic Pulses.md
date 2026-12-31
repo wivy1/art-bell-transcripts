@@ -125,10 +125,16 @@ Yeah, right. I mean, we like to nation build. Maybe they like to, you know, plan
 Well, it'll be fun to watch the planet building from 1,500 light years away as we figure it out.
 
 [00:29:32] Art Bell:  
-Well, here's one little problem I see. As you just mentioned, 1,500 light years out, there they are, 1,500 years ago, harnessing the power of a sun because that's what we're seeing, 1,500 years ago. So if they were doing that, then oh, just imagine what they're doing now. I mean, just even if you project technology increase at only the pace of us, right? Look at the last-I don't care-50 years. Where were we then? Where are we now? In fact, that's a big deal going on right now. Today is supposed to be some special day. It's what did the president call it, or the White House? I think it's the- What do they call it? Anyway, it's about that movie, Back to the Future, right? So, oh
+Well, here's one little problem I see. As you just mentioned, 1,500 light years out, there they are, 1,500 years ago, harnessing the power of a sun because that's what we're seeing, 1,500 years ago. So if they were doing that, then oh, just imagine what they're doing now. I mean, just even if you project technology increase at only the pace of us, right? Look at the last-I don't care-50 years. Where were we then? Where are we now? In fact, that's a big deal going on right now. Today is supposed to be some special day. It's what did the president call it, or the White House? I think it's the- What do they call it? Anyway, it's about that movie, Back to the Future, right? So-
 
 [00:30:31] William R. Forstchen:  
-Yes, October 21st, 2015 is supposed to be the day from Back to the Future.
+Oh yes, October 21st, 2015
+
+[00:30:33] Art Bell:  
+Yeah, yeah, yeah, yeah.
+
+[00:30:34] William R. Forstchen:  
+Is supposed to be the day from Back to the Future.
 
 [00:30:35] Art Bell:  
 That's right. That's right. And so, you know, the White House is saying people should speculate on the next 30 years, and I think that'd be a cool topic for Friday night, by the way, folks. That we speculate on the next 30 years. So I'm putting off Back to the Future Day until Friday. In the meantime, as I said, imagine where they would be from a technological point of view. Now, well, you can't imagine. I can't imagine. So presumably, while we are limited by the speed of light, actually we're nowhere near it. If we could get to the speed of light, they may have, you know, long ago conquered that. And well, here's something cool to think about. What if they've been watching us, Professor, and they just now become aware of the fact that we're aware of them?
@@ -752,7 +758,19 @@ Yes. That for me, researching it, figuring it out, talking to people at NASA, an
 Have you had any discussions with anybody from NASA about this whole idea?
 
 [01:06:59] William R. Forstchen:  
-That was the beauty of the project. My publisher, W. Tor. Forge, I think one of the greatest publishers out there, Tom Doherty, had been talking with NASA for years, and his premise was brilliant. In that, back in the '50s and the '60s, NASA had a whole legion of cheerleaders, guys like Asimov, Clarke, Heinlein, Bradbury. Right. Today, everything is almost dystopic, and yes, I do that too. I've written quite a few dystopic novels, so when my publisher called me and said, "How would you like to write a positive story about the space program?" I was count me in. So I had a lot of fun working with the folks with Goddard on this one.
+That was the beauty of the project. My publisher, W. Tor. Forge, I think one of the greatest publishers out there, Tom Doherty, had been talking with NASA for years, and his premise was brilliant. In that, back in the '50s and the '60s, NASA had a whole legion of cheerleaders,
+
+[01:07:20] Art Bell:  
+Mm-hmm.
+
+[01:07:20] William R. Forstchen:  
+Guys like Asimov, Clarke, Heinlein, Bradbury.
+
+[01:07:23] Art Bell:  
+Right.
+
+[01:07:25] William R. Forstchen:  
+Today, everything is almost dystopic, and yes, I do that too. I've written quite a few dystopic novels, so when my publisher called me and said, "How would you like to write a positive story about the space program?" I was count me in. So I had a lot of fun working with the folks with Goddard on this one.
 
 [01:07:43] Art Bell:  
 In the book, how do you deal with the trash problem?
@@ -788,7 +806,13 @@ Well, there's the beauty of it because you're overcoming gravity when you're bui
 Okay. Other than the possibility of being halfway to anywhere, which certainly you would be, what would you tout as the economic benefits of this? What else could you do with it beyond launching elsewhere?
 
 [01:10:30] William R. Forstchen:  
-Me, the biggest thing of all, 20 years after becomes operational, and you start to put up solar arrays the size of Manhattan. Right. You can take most of the oil fields of the world and just cover them over and let them go back into the desert. You don't need that energy source anymore. You're harnessing the sun's energy because unlike a solar panel on Earth, you are getting pure, unfiltered, twenty-four-seven, three-sixty-five sunlight on solar panels in space. It makes the solar panel at last a truly economically viable energy source.
+Me, the biggest thing of all, 20 years after becomes operational, and you start to put up solar arrays the size of Manhattan.
+
+[01:10:38] Art Bell:  
+Right.
+
+[01:10:39] William R. Forstchen:  
+You can take most of the oil fields of the world and just cover them over and let them go back into the desert. You don't need that energy source anymore. You're harnessing the sun's energy because unlike a solar panel on Earth, you are getting pure, unfiltered, twenty-four-seven, three-sixty-five sunlight on solar panels in space. It makes the solar panel at last a truly economically viable energy source.
 
 [01:11:07] Art Bell:  
 And so we really begin to yield the source or the power of our own sun.
@@ -1151,7 +1175,25 @@ It would be a field day. It would be an absolute field day for them. And then di
 That's certainly believable. Yes.
 
 [01:36:57] William R. Forstchen:  
-So you have a cascading series of events that trigger mass starvation, death from exposure, death from disease, or death from your neighbors. Let me just quickly throw in: a couple weeks back, my fiance and I decided to do a simulated weekend of getting some of our emergency food out, relying on a backup solar generator. We got about 24 hours into it, and we're finally staring at each other. And a rather funny moment, I went and took a nap, and I came out about an hour later, and I said, "I smell Fritos on your breath." Yeah, I hear you. You've been cheating. You've been cheating on me. You're eating Fritos, and but it led to a very serious conversation that the emergency rations we had was Cadillac-type food compared to people a mile away would be killing each other over a can of peaches, sure, or a can of dog food,
+So you have a cascading series of events that trigger mass starvation, death from exposure, death from disease, or death from your neighbors. Let me just quickly throw in: a couple weeks back, my fiance and I decided to do a simulated weekend of getting some of our emergency food out, relying on a backup solar generator. We got about 24 hours into it, and we're finally staring at each other. And a rather funny moment, I went and took a nap, and I came out about an hour later, and I said, "I smell Fritos on your breath." Yeah, I hear you. You've been cheating. You've been cheating on me.
+
+[01:37:41] Art Bell:  
+Yeah.
+
+[01:37:42] William R. Forstchen:  
+You're eating Fritos, and but it led to a very serious conversation that the emergency rations we had was Cadillac-type food compared to people a mile away would be killing each other
+
+[01:37:56] Art Bell:  
+Yes.
+
+[01:37:56] William R. Forstchen:  
+Over a can of peaches,
+
+[01:37:57] Art Bell:  
+Sure.
+
+[01:37:58] William R. Forstchen:  
+Or a can of dog food.
 
 [01:37:59] Art Bell:  
 Right? And we all need to understand that these big eighteen-wheeler trucks, along with the trains, long haul, bring us food that needs to be renewed every few days, and then after that, the store shelves go empty very, very quickly, so my thinking along those lines is 20 year type storeable food.
@@ -1202,10 +1244,16 @@ Right.
 Now, do it now, not later.
 
 [01:40:57] Art Bell:  
-I also have a water well in the ground. That's where we get our water, Professor, and the battery backup and the alternative energy that I've got: wind generator and solar panels. Pull will drive the of the pump in the ground, so I have water, and the and water probably is going to be your first, most important asset. Without water, you don't live.
+I also have a water well in the ground. That's where we get our water, Professor, and the battery backup and the alternative energy that I've got, wind generator and solar panels, will drive the pump in the ground, so I have water, and water probably is going to be your first, most important asset. Without water, you don't live.
 
 [01:41:25] William R. Forstchen:  
-The first thing anybody should go out and get tomorrow if they're not if they're saying okay, I'm going to start, go to Walmart, any camping supply store for 20 or 25 bucks, you can get a basic water filter system that will protect you from almost any waterborne disease. Right. Or even just get a gallon of bleach and several drops per. It's either a pint or a quart. Ain't going to taste good, but at least you're not going to come down with some gastrointestinal disaster three to five days ahead.
+The first thing anybody should go out and get tomorrow if they're not if they're saying okay, I'm going to start, go to Walmart, any camping supply store for 20 or 25 bucks, you can get a basic water filter system that will protect you from almost any waterborne disease.
+
+[01:41:43] Art Bell:  
+Right.
+
+[01:41:43] William R. Forstchen:  
+Or even just get a gallon of bleach and several drops per. It's either a pint or a quart. Ain't going to taste good, but at least you're not going to come down with some gastrointestinal disaster three to five days ahead.
 
 [01:41:58] Art Bell:  
 Right now, the likelihood of any of this occurring, as I mentioned, and I'm going to mention again, if North Korea did something, I mean the good old days, the mad days, I miss them. Now we have-
@@ -1289,10 +1337,28 @@ Hi, this is Scott.
 Hey, Scott.
 
 [01:46:20] Caller 1 (Scott):  
-Hey, my idea is for a space elevator. Yeah, like there's three of them, three or four of them on the country. Couldn't they become like ground wires if there ever is a an electrical attack on the United States grid?
+Hey, my idea is for a space elevator.
+
+[01:46:24] Art Bell:  
+Yes.
+
+[01:46:24] Caller 1 (Scott):  
+Like there's three of them, three or four of them on the country. Couldn't they become like ground wires if there ever is a an electrical attack on the United States grid?
 
 [01:46:34] Art Bell:  
-Well, you know what I'm saying, Professor. He raises a good point. Being the superconductors you mentioned, they would be, and combining that with the EMP idea, none of that sounds good at all.
+Well,
+
+[01:46:35] Caller 1 (Scott):  
+You know what I'm saying?
+
+[01:46:36] Art Bell:  
+Professor,
+
+[01:46:37] Caller 1 (Scott):  
+Yeah, w-
+
+[01:46:37] Art Bell:  
+He raises a good point. Being the superconductors you mentioned, they would be, and combining that with the EMP idea, none of that sounds good at all.
 
 [01:46:49] William R. Forstchen:  
 However, we're going to have to build the space elevators along the equator, and preferably on one of the island chains out in the Pacific. Almost, you could build a space elevator within the continental United States, but the stress loads would get really weird. So, I doubt if we would ever see one built in the United States. It has to be—the best, the optimal place is—build it on the equator.

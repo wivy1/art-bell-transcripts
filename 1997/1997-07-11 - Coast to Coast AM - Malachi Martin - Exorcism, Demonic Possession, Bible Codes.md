@@ -44,7 +44,13 @@ Okay, it's a question of locating that that speaker, and I joined the Jesuits, t
 No, it's really not boring at all.
 
 [00:06:32] Malachi Martin:  
-It was very, very exciting. And then they brought me back to Rome to a place called the Biblical Institute. That's the central part of the Vatican which trains professors of Bible. And I became a professor and with tenure of Hebrew and paleography, and New Testament and Old Testament, and of one or two other languages like Aramaic, which is used in the Bible, and was the language to which Jesus spoke. But I arrived just down there in 1957, '58, and the old Pope Pacelli, Pius the 12th, had died, and his successor was John the 23rd. And his great collaborator was a Jesuit called Father Bea, Augustin Bea, a German Jesuit who lived in Rome had been Rome for years, and he took a shine to me, and his room was just beside mine in the Jesuit house, and at that time John the 23rd was very keen on establishing a new relationship with the Jewish community. So he brought me over to John the 23rd, who was very keen to have some young man, and I was in my thirties. Some young man who was trained in Talmud, which I was, and in Bible and in the biblical languages, because John was setting up a huge network of relationships with Jewish organizations in Europe and in America. And then, because he was going to hold a thing called the Second Vatican Council, which met finally in 1962 and lasted until 1965, lasted all 3 years. John died in the middle of it in 1963, but his successor, Paul the Sixth, kept it up, and I was functioning all that time. But however, I had gone to my superiors in 1959, 1960, and said, "Look, I'm not satisfied the way things are going." And they said, "Why?" Well, I said, "Because I don't agree with some of the policy decisions being made, and I don't agree the way these decisions are being implemented."
+It was very, very exciting. And then they brought me back to Rome to a place called the Biblical Institute. That's the central part of the Vatican which trains professors of Bible. And I became a professor and with tenure of Hebrew and paleography, and New Testament and Old Testament, and of one or two other languages like Aramaic, which is used in the Bible,
+
+[00:07:01] Art Bell:  
+Yes.
+
+[00:07:01] Malachi Martin:  
+And was the language to which Jesus spoke. But I arrived just down there in 1957, '58, and the old Pope Pacelli, Pius the 12th, had died, and his successor was John the 23rd. And his great collaborator was a Jesuit called Father Bea, Augustin Bea, a German Jesuit who lived in Rome had been Rome for years, and he took a shine to me, and his room was just beside mine in the Jesuit house, and at that time John the 23rd was very keen on establishing a new relationship with the Jewish community. So he brought me over to John the 23rd, who was very keen to have some young man, and I was in my thirties. Some young man who was trained in Talmud, which I was, and in Bible and in the biblical languages, because John was setting up a huge network of relationships with Jewish organizations in Europe and in America. And then, because he was going to hold a thing called the Second Vatican Council, which met finally in 1962 and lasted until 1965, lasted all 3 years. John died in the middle of it in 1963, but his successor, Paul the Sixth, kept it up, and I was functioning all that time. But however, I had gone to my superiors in 1959, 1960, and said, "Look, I'm not satisfied the way things are going." And they said, "Why?" Well, I said, "Because I don't agree with some of the policy decisions being made, and I don't agree the way these decisions are being implemented."
 
 [00:08:55] Art Bell:  
 All right, may I, may I, if I can, stop you there and ask you a few specifics? What did you disagree with?
@@ -134,7 +140,13 @@ Art, there's a point in connection with what we were just talking about in the p
 Yes, sir.
 
 [00:21:01] Malachi Martin:  
-And priests are normally called father. It has become the habit that if you're not called father officially, since I have three doctorates, I chose to be called Doctor Martin or Father Martin. Many people have called me as that, and there's no difficulty with that, except, for instance, in the archdiocese where I live in New York, the archdiocese does not want any priest that's not part of the diocese, and I'm not part of the diocese, not to wear clerical clothes, brown collar and the black suit,
+And priests are normally called father. It has become the habit that if you're not called father officially, since I have three doctorates, I chose to be called Doctor Martin or Father Martin. Many people have called me as that, and there's no difficulty with that, except, for instance, in the archdiocese where I live in New York, the archdiocese does not want any priest that's not part of the diocese, and I'm not part of the diocese, and not to wear clericals. Clerical clothes,
+
+[00:21:31] Art Bell:  
+Yes.
+
+[00:21:31] Malachi Martin:  
+Round collar and the black suit,
 
 [00:21:33] Art Bell:  
 Yes,
@@ -197,10 +209,22 @@ Yes.
 Well, Art, I'm very glad you've told me that because nobody else did. Nobody brought it to my attention. What I used to say, and it still holds retroactively, that if between the end of winter '97 and the end of spring '97, there were such signs in the skies. Then that heralded something very, very awesome, and something awesome and therefore fearful in within say six or nine months of that time. Certainly before winter of 1998 is over, and probably before this calendar year '97 is over. And I still say it,
 
 [00:26:05] Art Bell:  
-Father. You said you worked extensively on the Dead Sea Scrolls. How much of the information in the Dead Sea Scrolls is now not public, and will it ever be? And what do the Dead Sea Scrolls reveal?
+Father. You said you worked extensively on the Dead Sea Scrolls.
+
+[00:26:10] Malachi Martin:  
+Did.
+
+[00:26:15] Art Bell:  
+How much of the information in the Dead Sea Scrolls
+
+[00:26:18] Malachi Martin:  
+Mm-hmm.
+
+[00:26:19] Art Bell:  
+Is now not public, and will it ever be? And what do the Dead Sea Scrolls reveal?
 
 [00:26:26] Malachi Martin:  
-Well, the answer to the first question is very simple, and it is a needed statement. There was, for quite a while, a constant rumor being repeated, especially in the popular press, that somehow, rather, either Roman Catholic priests or Jewish rabbis or Jewish scholars or some group anyway, had found certain scrolls, certain writings from Wadi Qumran. That's the place in Jordan now, where the original writers of the Dead Sea Scrolls lived, at a place called Ein Feshka. And that they these, if they revealed these documents, that they would upset every traditional view of Christianity and Judaism. Now, we have examined every inch. The truth is, we have examined every inch of every Dead Sea scroll. Every scroll produced in the scrollery, produced by the scribes transcribing them by hand. There is nothing extraordinary being kept from the public. What is being kept from the public is the publication of all the documents because it takes a terrific amount of time to decipher them, and to print them, and publish them, and translate them. But nothing has been hidden by a cabal of scholars, Christian or Jewish, and it gives a very false impression. That's the first thing to say that it is all accessible. It now is all accessible, and as time goes on, it will be more and more studied and illuminated by scholarship.
+Well, the answer to the first question, Art, is very simple, and it is a needed statement. There was, for quite a while, a constant rumor being repeated, especially in the popular press, that somehow, rather, either Roman Catholic priests or Jewish rabbis or Jewish scholars or some group anyway, had found certain scrolls, certain writings from Wadi Qumran. That's the place in Jordan now, where the original writers of the Dead Sea Scrolls lived, at a place called Ein Feshka. And that they these, if they revealed these documents, that they would upset every traditional view of Christianity and Judaism. Now, we have examined every inch. The truth is, we have examined every inch of every Dead Sea scroll. Every scroll produced in the scrollery, produced by the scribes transcribing them by hand. There is nothing extraordinary being kept from the public. What is being kept from the public is the publication of all the documents because it takes a terrific amount of time to decipher them, and to print them, and publish them, and translate them. But nothing has been hidden by a cabal of scholars, Christian or Jewish, and it gives a very false impression. That's the first thing to say that it is all accessible. It now is all accessible, and as time goes on, it will be more and more studied and illuminated by scholarship.
 
 [00:28:17] Art Bell:  
 There then are large unpublished portions. There are the Dead Sea Scrolls.
@@ -260,10 +284,16 @@ Ah.
 that if viewed actually allow for example in Genesis one to enter a state of experiencing not just what is written in Genesis but what actually occurred. It's a most intriguing.
 
 [00:34:31] Malachi Martin:  
-I must read that book out. I haven't read it yet.
+I must read that book, Art. I haven't read it yet.
 
 [00:34:35] Art Bell:  
-So that and then he claims, of course, that some people have not come out of the experience as whole people anymore, and that only those who are the most pure are able to have this experience. Anybody can have it, but not anybody can come out of it a totally sane.
+So that and then he claims, of course, that some people have not come out of the experience as whole people anymore,
+
+[00:34:42] Malachi Martin:  
+Really?
+
+[00:34:43] Art Bell:  
+And that only those who are the most pure are able to have this experience. Anybody can have it, but not anybody can come out of it a totally sane.
 
 [00:34:53] Malachi Martin:  
 Gee whiz! I didn't know that. I must look at that book.
@@ -878,7 +908,7 @@ There is this peculiar thing, this, and it's the demon. There are demons assigne
 And yet you're dissatisfied and empty.
 
 [01:17:42] Malachi Martin:  
-Yet you are empty, dry, and despondent.
+And yet you are empty, dry, and despondent.
 
 [01:17:46] Art Bell:  
 Yes.
@@ -1502,10 +1532,16 @@ And the bird disappeared.
 Okay.
 
 [01:48:38] Caller 5 (Stephen):  
-And my question on that would be if what your thoughts on shamanism were generally, and if it is purported to be a positive endeavor by those who practice it, why I ended up having this negative confrontation. That's one story that I'd like you to comment on. The other is that my father passed away about four years ago, in a very painful circumstances after long, protracted illness.
+And my question on that would be if what your thoughts on shamanism were generally, and if it is purported to be a positive endeavor by those who practice it, why I ended up having this negative confrontation. That's one story that I'd like you to comment on. The other is that my father passed away about four years ago,
+
+[01:49:01] Malachi Martin:  
+Mm-hmm.
+
+[01:49:02] Caller 5 (Stephen):  
+Under very painful circumstances after a long, protracted illness.
 
 [01:49:06] Malachi Martin:  
-Yeah.
+Yes, yes.
 
 [01:49:06] Caller 5 (Stephen):  
 And about two months ago, I had a visitation from him.

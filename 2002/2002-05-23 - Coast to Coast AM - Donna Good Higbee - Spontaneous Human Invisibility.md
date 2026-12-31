@@ -755,10 +755,16 @@ I know.
 And so he stopped, and he turned around, and he started to walk back towards them. Now he can still hear himself. He can hear them. It wasn't until he got 3 feet in front of them and said, "What's wrong with you? I'm right here," that they could see him again.
 
 [01:15:52] Art Bell:  
-And then suddenly, now, did they report? In other words, do you have stories from the witnesses of seeing people suddenly appear? Do you have as many stories that way as you do of those who have disappeared?
+And then suddenly, now, did they report? In other words, do you have stories from the witnesses of seeing people suddenly appear? Do you have as many stories that way as you do of those who have disappeared? Probably not.
 
-[01:16:08] Donna Good Higbee:  
-Probably not. So well, no, I've got no, not quite as many. You're right. I have a number of them, especially once people found out I was collecting this database, people wanted to say, "Well, guess what happened to me," and they would write to me. But yeah, most of them are from the point of view of the poor person who experienced it, who just has to get it off their shoulders and tell their experience. Now, I do want to say to those people that are listening that think, "Oh, well, anybody can make up a story." There are a few components of this phenomenon that I am not reporting, I am not talking about, and it helps to keep these letters honest because when they write in and they have those components in them, and I've not spoken a word to anyone about them, I know that this person's having that experience. So I learned that in the UFO field. There are certain things you just simply don't identify or report.
+[01:16:09] Donna Good Higbee:  
+I think so. Well, no, I've got- no, not quite as many. You're right. I have
+
+[01:16:15] Art Bell:  
+Yeah.
+
+[01:16:15] Donna Good Higbee:  
+A number of them, especially once people found out I was collecting this database, people wanted to say, "Well, guess what happened to me," and they would write to me. But yeah, most of them are from the point of view of the poor person who experienced it, who just has to get it off their shoulders and tell their experience. Now, I do want to say to those people that are listening that think, "Oh, well, anybody can make up a story." There are a few components of this phenomenon that I am not reporting, I am not talking about, and it helps to keep these letters honest because when they write in and they have those components in them, and I've not spoken a word to anyone about them, I know that this person's having that experience. So I learned that in the UFO field. There are certain things you just simply don't identify or report.
 
 [01:17:01] Art Bell:  
 Many of the finest UFO reporters I know, and that includes Peter Davenport, who used to be here regularly, does exactly the same thing. There are things he will hold back that helps him qualify the storyteller.
@@ -788,10 +794,28 @@ Oh, any kind
 Yeah, as in shadow people, as in what we call shadow people, as just a name. These shadow beings, these whatever they are, that sort of are at the edge of vision, and occasionally then in full vision. I would think there might be a correlation.
 
 [01:18:31] Donna Good Higbee:  
-There could be. I honestly haven't.
+There could be. I honestly haven't-
 
 [01:18:33] Art Bell:  
-Or this you know we're off into as a parallel study here. We're into Zulu land here. I mean nobody exactly has done a lot of work in this area except you, and so I don't know that we can end up drawing a whole lot of conclusions about what this phenomena is. We're just guessing, right?
+Or this, you know-
+
+[01:18:33] Donna Good Higbee:  
+At that as-
+
+[01:18:34] Art Bell:  
+We're off in-
+
+[01:18:35] Donna Good Higbee:  
+As a parallel study here.
+
+[01:18:36] Art Bell:  
+We're into Zulu land here. I mean nobody exactly has done a lot of work in this area except
+
+[01:18:42] Donna Good Higbee:  
+Yeah.
+
+[01:18:42] Art Bell:  
+You, and so I don't know that we can end up drawing a whole lot of conclusions about what this phenomena is. We're just guessing, right?
 
 [01:18:53] Donna Good Higbee:  
 Well, yes, I don't know for sure, but I've got some kind of some interesting stuff here that if you'll bear with me, even though it may not seem related at this very second, it will pull together.
@@ -959,7 +983,7 @@ They never saw me as a police officer. They didn't see my uniform. They saw me j
 And how do you think you did that?
 
 [01:33:40] Caller 5 (Ron):  
-I kind of projected in your mind that I was just a you know just a customer.
+I kind of like projected in your mind that I was just a, you know, just a customer.
 
 [01:33:47] Art Bell:  
 So you were.
@@ -1040,10 +1064,16 @@ You've had this ability all your life.
 A good portion of it.
 
 [01:36:20] Art Bell:  
-A good portion of it, since you did the reading of the ninja things and designing your.
+A good portion of it.
+
+[01:36:21] Caller 5 (Ron):  
+A good portion-
+
+[01:36:21] Art Bell:  
+Since you did the reading of the ninja things and decided you would try-
 
 [01:36:24] Caller 5 (Ron):  
-It was just kind of like gave me the hint that just I didn't know if that could work at the time, and at the start, I was a kid. I thought, well, I could probably make this work, and then I just slowly developed it from there. It's like I don't use it all the time now, but you know, once in a great while.
+Well, it was just kind of like gave me the hint that this- I didn't know if that could work at the time, and at the start, I was a kid. I thought, well, I could probably make this work, and then I just slowly developed it from there. It's like I don't use it all the time now, but you know, once in a great while.
 
 [01:36:39] Donna Good Higbee:  
 It's almost like a telepathic hypnosis in a way.
@@ -1127,10 +1157,16 @@ Okay. Well, the cloud has been referred to in literature for ages. It's said tha
 So there is a relationship.
 
 [01:40:38] Donna Good Higbee:  
-There's a relationship in that the end.
+There's a relationship in that the end-
 
 [01:40:40] Art Bell:  
-I mean, we're talking about the end result, vibratory levels in both cases.
+I mean, we're- but we're talking about-
+
+[01:40:42] Donna Good Higbee:  
+The end result-
+
+[01:40:43] Art Bell:  
+Vibratory levels in both cases.
 
 [01:40:45] Donna Good Higbee:  
 Yeah, the end result of this way is that you are unseen. But it's something that you do, or the shaman does, or the whomever does, purposely with intent to be unseen, so that they, you know, gurus in India can do this. I mean, they're doing it these days. I mean, this kind of a thing, I think, has been recorded and documented for a great long time. Now, what's happening to the people that I'm working with? They are not using their willpower or intent to do this. This is happening to them, completely spontaneously, out of the blue. They don't want it. They don't know what's going on. It's not really the same phenomenon. The end result looks the same, but I believe it has a different cause. As we go through this,
@@ -1286,13 +1322,25 @@ Oh, if it does, yes, yes, for sure, because once it reaches the level of the per
 Oh my God! And that's true. In what way is that documented?
 
 [01:54:59] Donna Good Higbee:  
-That's documented through the HeartMath Institute in Northern California. I don't know the exact city just offhand.
+That's documented through the HeartMath Institute in Northern California. I don't know the exact city just offhand. But-
 
 [01:55:06] Art Bell:  
-So the man.
+So the man's own-
 
 [01:55:07] Donna Good Higbee:  
-I believe the man that did its name was Dr. Rein, but again, I have to go back through my notes. I'm just doing this out because I get so excited. I had to tell you.
+I believe the man that did its name was Dr. Rein, but again, I have to
+
+[01:55:12] Art Bell:  
+Ah, okay, okay.
+
+[01:55:12] Donna Good Higbee:  
+Go back through my notes. I'm just-
+
+[01:55:14] Art Bell:  
+Okay.
+
+[01:55:14] Donna Good Higbee:  
+Doing this out because I get so excited. I had to tell you.
 
 [01:55:17] Art Bell:  
 Okay, but no question about it. You're saying separate from the man, his DNA in a petri dish or whatever,
@@ -2015,13 +2063,19 @@ And then a woman came up to the one she had just left and very successfully used
 Oh my!
 
 [02:39:21] Donna Good Higbee:  
-And then there's a another one where a gentleman says that his whole family was practicing their golf swings, and let's see. Oh, he was just a young man. He wasn't practicing, but he thought he'd be cute and just walk in front of the camera and be on the film. And when the tape was viewed later, he was there all right. And then he blinked off the film. Everybody else was there practicing the swing.
+And then there's a another one where a gentleman says that his whole family was practicing their golf swings, and let's see. Oh, he was just a young man. He wasn't practicing, but he thought he'd be cute and just walk in front of the camera and be on the film. And when the tape was viewed later, he was there all right. And then he blinked off the film.
+
+[02:39:44] Art Bell:  
+Yes.
+
+[02:39:44] Donna Good Higbee:  
+But everybody else is there practicing the swing.
 
 [02:39:46] Art Bell:  
-It actually. And then he,
+It actually caught-
 
 [02:39:47] Donna Good Higbee:  
-Yeah, he blinked off, was gone maybe five seconds, and then blinked back on the film again and continued.
+And then he- yeah, he blinked off, was gone maybe five seconds, and then blinked back on the film again and continued.
 
 [02:39:53] Art Bell:  
 Oh, that's incredible! That's the kind of evidence that I was talking about.
