@@ -359,7 +359,7 @@ It's definitely there, and you know, we have alternate fuels, and not just tires
 Ah, now how much of a process? As a matter of curiosity, for example, for garbage, do you have to go through there? I would think the yield wouldn't be quite as high as it would be with tires.
 
 [00:28:12] Stan Abrams:  
-We have a process that has been around now for probably 20 years. That they separate the waste stream in the garbage. If a typical waste truck comes to your site, we can take between 50% and 60% of it out and combust it.
+We have a process that has been around now for probably 20 years that they separate the waste stream in the garbage. If a typical waste truck comes to your site, we can take between 50% and 60% of it out and combust it.
 
 [00:28:29] Art Bell:  
 Wow!
