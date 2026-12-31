@@ -14,7 +14,7 @@ Listen now, if you own any stocks, mutual funds, or bonds, many of you have noti
 All right, coming up now, Robert Morning Sky. But I was sent this email by Chris, and I won't give his last name. And he forwards the following to me from Robert Morning Sky's website. Ladies, ladies and gentlemen, there is no such thing as the Blue Star Kachina. The name Blue Star Kachina was a device of my invention that I used to bring some clarity to a visual display, Nanga Sohu, boy, I messed that up. I bet the Chasing Star Kachina has never been called the Blue Star Kachina by any Hopi, except me. There is no such thing. Last year, I began to speak out on the Hopi prophecies and their links to ancient Egypt and the Hale-Bopp comet. I repeated a name that only I had ever used for the Chasing Star Kachina. I am the only Hopi who has ever called this star Blue Star Kachina. Yet, over the course of the last few months, several well-known researchers have used the name in their work. Not only was I never given credit? But these very same researchers are claiming to have spent time with Hopi elders learning the secrets of the "quote blue star kachina." This is a blatant falsehood. There have been many channelers, psychics, clairvoyants, other gifted individuals who have claimed to have received these revelations about the blue star kachina from their spiritual sources. This is a blatant falsehood, ladies and gentlemen. There is no such thing as the blue star kachina in the Hopi world. The blue star kachina exists only in the vocabulary of Robert Morning Sky, and Robert Morning Sky is a nobody. Is that an accurate quote, Robert?
 
 [00:06:00] Robert Morning Sky:  
-Yes, it is.
+Yes, sir, it is.
 
 [00:06:02] Art Bell:  
 Did I pronounce it correctly?
