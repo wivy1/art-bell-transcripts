@@ -613,7 +613,7 @@ Oh yes.
 This is a very, you know, you have to be a real smart person to play chess, right? You know, it's very cerebral. What they found out was that all this high-level thought, all this, all these very, with a lot of, you know, games where you have a lot of rules, or math where you have again a lot of rules. This is the natural domain for machines, just because you program them with rules. It's not natural for humans. That's why we think it's so hard.
 
 [00:57:03] Art Bell:  
-Well, it's a mechanical part of it, though, that didn't come through.
+Well, actually, it's a mechanical part of it, though, that didn't come through.
 
 [00:57:06] Daniel H. Wilson:  
 Yeah. So if you know, and so it's everything. Essentially, it's everything a two-year-old can do, is what was really hard. So recognizing shapes and colors, getting up and walking, learning how to walk after you fall down, learning to recognize speech, learning to recognize faces, social stuff, you know, all that stuff, really, really hard. And as it turns out, if you look at the human brain, there's just huge areas of the brain that are devoted to all these things. There's the motor cortex. There's all the vision stuff up in the front. You know,

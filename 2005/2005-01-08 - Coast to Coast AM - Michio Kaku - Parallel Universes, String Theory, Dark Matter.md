@@ -693,7 +693,7 @@ Well, heck, folks, the ride is half the fun. People keep saying, "Are we there y
 Okay, so gravity, if I'm correct, I think I am, is a function of mass, right? Gravity is mass, or it comes from mass. You have mass, you have gravity, and so what Dr. Kaku is saying, I think, is that we're detecting the gravity, which means something is there, but doggone it, we can't see it. But the fact that there's gravity there indicates that there's mass there. So that means there probably is another universe there, Dr. Kaku. If we tried to imagine what the nature of this universe might be like, is that so impossible as to not even be worth a try, or can you make guesses at what it might be like?
 
 [01:10:28] Michio Kaku:  
-Well, this is a very active area of theoretical physics. We physicists create universes with our equations, and each universe we think could be a well-defined parallel universe. String theory predicts millions of different kinds of universes, and we think that our universe is one of the universes predicted by string theory. Millions, billions of universes can be found within string theory.
+Well, this is in a very active area of theoretical physics. We physicists create universes with our equations, and each universe we think could be a well-defined parallel universe. String theory predicts millions of different kinds of universes, and we think that our universe is one of the universes predicted by string theory. Millions, billions of universes can be found within string theory.
 
 [01:10:53] Art Bell:  
 Would there be any similarity, do you suppose, in nearby universes? Would there be any commonality in the fact that they were nearby, or would the next universe be as likely as different as A to Z?
