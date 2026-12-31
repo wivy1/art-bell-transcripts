@@ -565,7 +565,7 @@ It's an eastern type of Bigfoot.
 Okay.
 
 [00:38:05] Loren Coleman:  
-Florida and the South has what I've called Napes for years, and what locally different people call boogers or swamp apes or skunk apes in Louisiana. You have the Honey Island swamp monster.
+Florida and the South has what I've called Napes for years, and what locally different people call boogers or swamp apes or skunk apes. In Louisiana, you have the Honey Island swamp monster.
 
 [00:38:21] Art Bell:  
 Really?
