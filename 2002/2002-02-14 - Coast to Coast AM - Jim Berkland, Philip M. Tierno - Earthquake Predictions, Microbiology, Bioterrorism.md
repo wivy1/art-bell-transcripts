@@ -538,7 +538,7 @@ Well, I hope it's. Well, I don't know what it. It hasn't been explained. If it's
 Where did you get this?
 
 [00:34:44] Jim Berkland:  
-It was somebody sent me a copy from the Times, and it's been on the internet here. There's a whole series of things on my website, under phenomena.
+It's- it was in- somebody sent me a copy from the Times, and it's been on the internet here. There's a whole series of things on my website, under phenomena.
 
 [00:34:52] Art Bell:  
 Oh, really?
@@ -1588,7 +1588,13 @@ Well, it would kill me. I'm a beef eater. I love beef. Wildcard line, you're on 
 Good morning, Mr. Bell.
 
 [02:34:37] Art Bell:  
-Good morning. Where are you?
+Good morning. Where are-
+
+[02:34:38] Caller 2 (Brandy):  
+Morning, Doctor.
+
+[02:34:39] Art Bell:  
+Where are you?
 
 [02:34:40] Caller 2 (Brandy):  
 This is Brandy in East Tennessee.
@@ -1599,7 +1605,7 @@ Okay.
 [02:34:43] Caller 2 (Brandy):  
 Doctor.
 
-[02:34:44] Art Bell:  
+[02:34:44] Philip M. Tierno:  
 How are you?
 
 [02:34:46] Caller 2 (Brandy):  
@@ -1735,7 +1741,7 @@ Evolution occurred slowly.
 Gotcha. Gotcha. All right, Doctor. We're out of time. That's how quickly it goes. Boy, what a fantastic guest you are! Kind of the Carl Sagan of microbiology. Really something. I really appreciate your being here, and I hope that when we invite you back, you will come.
 
 [02:47:47] Philip M. Tierno:  
-My pleasure. Yes,
+My pleasure. Yes, definitely.
 
 [02:47:49] Art Bell:  
 I hope you sell lots and lots of books, and I'm sure you will. Good night, sir.

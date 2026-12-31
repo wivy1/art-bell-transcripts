@@ -1027,11 +1027,14 @@ You lie!
 [00:55:27] Caller 9 (Chuck):  
 I swear! I swear!
 
-[00:55:31] Art Bell:  
-Wait a minute.
+[00:55:28] Art Bell:  
+You lie!
 
-[00:55:32] Art Bell:  
-Do you have a tape of this?
+[00:55:29] Caller 9 (Chuck):  
+And he said, "Get away," and I stopped.
+
+[00:55:30] Art Bell:  
+All right, all right, all right. Wait a minute. Do you have a tape of this?
 
 [00:55:33] Caller 9 (Chuck):  
 I don't have a tape of that. That's what I was going to get to. That-
@@ -1040,7 +1043,19 @@ I don't have a tape of that. That's what I was going to get to. That-
 That's Rose Mary.
 
 [00:55:37] Caller 9 (Chuck):  
-When the cat said that, I looked at Stav and I said, "What did he say?" And the hair was standing up on my and he said, "He said get away, man. He said get away, man." So we started freaking out. So I just dropped the blanket. I said, "Hey, it's your cat," and I walked away. Oh, of course. And so he had to deal with the cats. Well, we had this tape, but it had cut off way before that.
+When the cat said that, I looked at Stav and I said, "What did he say?" And the hair was standing up on my and he said, "He said get away, man. He said get away, man." So we started freaking out. So I just dropped the blanket. I said, "Hey, it's your cat."
+
+[00:55:48] Art Bell:  
+Uh-huh.
+
+[00:55:49] Caller 9 (Chuck):  
+And I walked away.
+
+[00:55:50] Art Bell:  
+Oh, of course.
+
+[00:55:50] Caller 9 (Chuck):  
+And so he had to deal with the cats. Well, we had this tape, but it had cut off way before that.
 
 [00:55:55] Art Bell:  
 Oh yeah, Rose Mary did it right.
@@ -1490,10 +1505,22 @@ Wow! If you wow, that's now that's an interesting bit of trivia.
 Yes, it is, and Mount Shasta is a major opening.
 
 [01:11:41] Art Bell:  
-Okay, so if you think you've got a hole that goes endlessly, get a compass, and if the compass spins, spins that baby goes all
+Okay, so if you think you've got a hole that goes endlessly-
 
-[01:11:49] Caller 12:  
-Goes all the way through.
+[01:11:45] Caller 12:  
+Yep.
+
+[01:11:45] Art Bell:  
+Get a compass, and if the compass spins-
+
+[01:11:47] Caller 12:  
+Spins.
+
+[01:11:48] Art Bell:  
+That baby goes all-
+
+[01:11:48] Caller 12:  
+You have a hole that goes all the way through.
 
 [01:11:50] Art Bell:  
 Ah, that's hot stuff. And what do you know about what's in the inner Earth?
@@ -1583,10 +1610,16 @@ Quite. There's tunnels that intersect with Hawaii.
 How can you say all of this without fear of?
 
 [01:14:02] Caller 12:  
-Well, when I got out of the military, they tried to tell me that you can't do this, you can't do that, and looked at them and I said, "Kiss me." I said, "Once I'm out of your military,
+Well, when I got out of the military, they tried to tell me that you can't do this, you can't do that, and looked at them and I said, "Kiss me." I said, "Once I'm out of your-"
 
 [01:14:14] Art Bell:  
-Almost never kisses you. That's one thing I remember from it.
+Military almost never kisses you. That's one thing-
+
+[01:14:16] Caller 12:  
+Yeah, well, that's right.
+
+[01:14:17] Art Bell:  
+I remember from it.
 
 [01:14:18] Caller 12:  
 But I also have a very rare blood type, so they don't mess with me. Anyway, but anyway,
@@ -2072,7 +2105,7 @@ The red glow was it coming from the eyes?
 It was from the eyes.
 
 [01:33:36] Art Bell:  
-Your fingers.
+That figures.
 
 [01:33:36] Caller 15 (Jim):  
 You could see it. It was distinct.
@@ -2807,7 +2840,19 @@ In a way.
 Okay.
 
 [02:07:49] Caller 23 (Jimmy):  
-I predict the future in a way because of knowing the past. I'm telling you, we did not win the Cold War the way people tell us. We were warned about all of this stuff before the so-called collapse of the Soviet Union by Anatoliy Golitsyn, who defected in 1968, and he wrote a lot of reports to the CIA, and those reports were then put in a book. And the thing is, when a man predicts many years before that the Berlin Wall is going to be taken down, There'll be a new unification of Germany. But this is all a trick,
+I predict the future in a way because of knowing the past. I'm telling you, we did not win the Cold War the way people tell us. We were warned about all of this stuff before the so-called collapse of the Soviet Union by Anatoliy Golitsyn, who defected in 1968, and he wrote a lot of reports to the CIA, and those reports were then put in a book. And the thing is, when a man predicts many years before that the Berlin Wall is going to be taken down-
+
+[02:08:15] Art Bell:  
+Yes.
+
+[02:08:15] Caller 23 (Jimmy):  
+There'll be a new unification of Germany.
+
+[02:08:17] Art Bell:  
+Yes.
+
+[02:08:17] Caller 23 (Jimmy):  
+But this is all a trick,
 
 [02:08:19] Art Bell:  
 Right?
@@ -2903,7 +2948,13 @@ So anyway, this old man used to be down where I'm living. I live in the lower ar
 Gotcha.
 
 [02:12:54] Caller 24 (Jack):  
-He had to sell it. Okay. So anyway, the lady in the house, she had her two children living here for a good number of years. And one day, the younger of the two, he was walking down the hallway upstairs, and he saw this old man walking down, you know, down the hallway. Freaked the kid out, right? He was only about 12 then. And he told his mom, and his mom, of course, told me, and I says, "Well, doesn't this sound like the previous owner of this house?" I said, "I tell you what, I want you to do. I want you to call and see if this man had died." As it was, he had not died. Okay, he loved this house so much that what had the essence of him-yep-some of it stayed behind.
+He had to sell it. Okay. So anyway, the lady in the house, she had her two children living here for a good number of years. And one day, the younger of the two, he was walking down the hallway upstairs, and he saw this old man walking down, you know, down the hallway. Freaked the kid out, right? He was only about 12 then. And he told his mom, and his mom, of course, told me, and I says, "Well, doesn't this sound like the previous owner of this house?" I said, "I tell you what, I want you to do. I want you to call and see if this man had died." As it was, he had not died. Okay, he loved this house so much that what had the essence of him-
+
+[02:13:39] Art Bell:  
+Yep.
+
+[02:13:40] Caller 24 (Jack):  
+Some of it stayed behind.
 
 [02:13:41] Art Bell:  
 Okay, what you're talking about is a living ghost, and there is increasing evidence of living ghosts of people who have become so attached to a physical place during their lifetime, even if it still is going on, that their essence remains in that house in a way that we might perceive as a ghost or an entity, even though they still live. Now, that throws kind of a big kink in a lot of, you know, what we the traditional thoughts about ghosts, and about life and death and the nature of life and consciousness itself. You know, this throws a whole lot of kinks into it. Interesting. First-time caller line, you're on the air.

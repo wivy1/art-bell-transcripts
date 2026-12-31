@@ -305,19 +305,19 @@ Yes, I have. Did occur there. In fact, that exorcism was the landmark exorcism i
 Yes,
 
 [00:28:11] Malachi Martin:  
-Are over. These two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
+Or over, these two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
 
 [00:29:34] Art Bell:  
-In you know the movie I saw the movie, of course, like everybody else did. Yes,
+In you know the movie I saw the movie, of course, like everybody else did.
 
 [00:29:38] Malachi Martin:  
-Yes.
+Yes, yes, yes.
 
 [00:29:38] Art Bell:  
-I assume there was some dramatic license with the pea green pea soup and all the rest of it. Yes,
+I assume there was some dramatic license with the pea green pea soup and all the rest of it, but-
 
 [00:29:42] Malachi Martin:  
-Tremendous, tremendous license. Because you know, Art. Here's the point. Here's the difficulty. There is no way. There is no way you can convey to anybody who hasn't been through it this very upsetting sensation of being in the presence of a possessing demon, the only parallel might be, I suppose, if you once faced certain death, unless something were to happen.
+Yes, tremendous, tremendous license. Because you know, Art. Here's the point. Here's the difficulty. There is no way. There is no way you can convey to anybody who hasn't been through it this very upsetting sensation of being in the presence of a possessing demon, the only parallel might be, I suppose, if you once faced certain death, unless something were to happen.
 
 [00:30:11] Art Bell:  
 Certainly,
@@ -482,10 +482,10 @@ Sure,
 And went through the normal crises. But the result was that they lost the grace of their religious vocation and closed their schools. They closed all schools.
 
 [00:41:38] Art Bell:  
-The potential for human evil never ceases to amaze me. I know,
+The potential for human evil never ceases to amaze me.
 
-[00:41:43] Malachi Martin:  
-It's fantastic, and the point is that the potential was there, and now that's only one example. I mean, that's that is only one example. For instance, in that year alone, 1968 alone, there were 300 I think it was 48 annulments, marriage annulments. That is, Rome decided that certain people had not been really married. They could consider themselves separate and go off and form a new marriage. There were 340 something, 48. I think I better make a round figure, 340 in 1968.
+[00:41:42] Malachi Martin:  
+I know, Art. It's fantastic, and the point is that the potential was there, and now that's only one example. I mean, that's that is only one example. For instance, in that year alone, 1968 alone, there were 300 I think it was 48 annulments, marriage annulments. That is, Rome decided that certain people had not been really married. They could consider themselves separate and go off and form a new marriage. There were 340 something, 48. I think I better make a round figure, 340 in 1968.
 
 [00:42:20] Art Bell:  
 The numbers are changing quickly. Father, relax, take care. We'll be back to you after the top of the hour. My guest is Father Malachi Martin. Does it surprise you to know that exorcisms since 1970 are up 800%? Now, just what do you suppose that might mean?
@@ -1169,10 +1169,13 @@ Father, what is? How does one delineate? Is there a delineation between the spir
 Well, I'll tell you, it's a question of usage. Art, the soul is this: that we're not merely flesh and blood; that we're not merely matter, dimensional matter, sensible and tactile and olfactory.
 
 [01:37:26] Malachi Martin:  
-But there's something else. We are something else in addition to that. It's the old story of the British cartoon in Punch, you know. I adore your body, and she says, "Well, what about my soul?"
+But there's something else. We are something else in addition to that. It's the old story of the British cartoon in Punch, you know. I adore your body, and she says, "Well, what about my soul?" It's an old thing in Punch magazine.
 
-[01:37:39] Malachi Martin:  
-It's no thing in Punch magazine. Yes, but that's the so it's generally it's the idea that I am more than my mere flesh and blood. Spirit, we use it's talking again about soul, but it's talking about soul as a thinking, willing, and remembering faculty. The soul has three main faculties. They're called, by the way, the Trinitarian faculties, and one is thinking to reason, which is so human, and one is willing, formally saying, "I will do this, I won't do that," and then the faculty of remembering, recalling, because those three are trinitarian powers. They call them because they resemble the Father, Son, and the Holy Ghost, and the Holy Spirit. I'm getting old-fashioned. I'm still old-fashioned about the Holy Ghost.
+[01:37:41] Art Bell:  
+Yes.
+
+[01:37:42] Malachi Martin:  
+But that's the- so it's generally it's the idea that I am more than my mere flesh and blood. Spirit, we use it's talking again about soul, but it's talking about soul as a thinking, willing, and remembering faculty. The soul has three main faculties. They're called, by the way, the Trinitarian faculties, and one is thinking to reason, which is so human, and one is willing, formally saying, "I will do this, I won't do that," and then the faculty of remembering, recalling, because those three are trinitarian powers. They call them because they resemble the Father, Son, and the Holy Ghost, and the Holy Spirit. I'm getting old-fashioned. I'm still old-fashioned about the Holy Ghost.
 
 [01:38:30] Art Bell:  
 Quite right.
@@ -1829,10 +1832,10 @@ Father. He asked about also how he could protect his family from evil.
 That's a big question.
 
 [02:30:06] Art Bell:  
-Yes, it is,
+Yes, it is.
 
 [02:30:07] Malachi Martin:  
-Chief. I'll tell you something, Arthur. I'm sure you can echo this. I had a very good father and mother. There were nine children, by the way, and of course they taught us our Catholic. Some of we were taught by the nuns and taught by the fathers and taught by the teachers in the school in Ireland. This was in rural Ireland in the 1920s and '30s. Okay, they taught us formal religion, but all I really learned about virtue and religion, I learned from watching my father and mother. I didn't know I was watching. I didn't know I was learning, but I was learning.
+The chief- I'll tell you something, Arthur. I'm sure you can echo this. I had a very good father and mother. There were nine children, by the way, and of course they taught us our Catholic. Some of we were taught by the nuns and taught by the fathers and taught by the teachers in the school in Ireland. This was in rural Ireland in the 1920s and '30s. Okay, they taught us formal religion, but all I really learned about virtue and religion, I learned from watching my father and mother. I didn't know I was watching. I didn't know I was learning, but I was learning.
 
 [02:30:39] Art Bell:  
 Sure.
@@ -1840,7 +1843,10 @@ Sure.
 [02:30:39] Malachi Martin:  
 I learned what anger was, what patience was, what compassion was, what sorrow was, what What purity was? What good behavior was? What politeness was? What humanness was? From I imitated everything I saw, and that's where I really learned it. So first thing is example, the example you give your children, and number two, there is formal instruction. I was shocked a few weeks ago when I went up to say mass in Long Island, and before mass, as I was vesting, putting on my vestments, several people came up and said, "Will I hear that confession?" Which I did, and some of them were young, eighteen teenagers, 18-year-olds, and the old people. There was no difficulty. You give them a penance, they could say the prayers, make an act of contrition. The young people didn't know the act of contrition, didn't know how to say "I'm sorry" to God, and didn't know that they couldn't recite the Hail Mary or the Our Father. Now tell me, come on, you know if you don't instruct people in prayer, how are they going to pray? So it's instruction with primarily example, and then there's one more thing out which we have lost completely: the consciousness of what we can do as parents. A father or a mother has, according to Christian tradition and Catholic tradition, has the power of giving a blessing to their children. Literally a blessing. It's not quite the blessing a priest gives, but it's a more powerful because it's the blessing of a father or a mother.
 
-[02:32:12] Malachi Martin:  
+[02:32:12] Art Bell:  
+Hmm.
+
+[02:32:13] Malachi Martin:  
 And how do you do? You make the sign of the cross in the far with your thumb, and say, "I bless you. I give you my blessing as your mother. I give you my blessing as your father." And on top of all that, there is this privilege of parents that Christian parents they can ask God for special favors for their children, and God will grant it to a parent when He won't grant it to other people. Why? Because of the parents' position.
 
 [02:32:40] Art Bell:  
@@ -2753,10 +2759,10 @@ Hey, how are you doing? While I know how you're doing, I'm not going to ask you 
 Thank you.
 
 [03:04:14] Caller 11 (Gordon):  
-Hey, my I grew up. My dad's a pastor of a church, and all my uncles are ministers, Baptist generally. Father Martin, but I'm not ashamed to say that in in Jesus' name, I I genuinely love you because you're just there's so much love. No,
+Hey, my I grew up. My dad's a pastor of a church, and all my uncles are ministers, Baptist generally. Father Martin, but I'm not ashamed to say that in in Jesus' name, I I genuinely love you because you're just- there's so much love.
 
 [03:04:28] Malachi Martin:  
-That's a lovely thing to be told in the morning, and thank you very much for telling me that.
+No, that's a lovely thing to be told in the morning, and thank you very much for telling me that.
 
 [03:04:32] Caller 11 (Gordon):  
 Well, I can't help it, you know. It's just you kind of project that. But my question is this: you said that the Antichrist, possibly or maybe even in your mind, certainly, which I don't know that I have an opinion on it, is already born at this point.
@@ -3029,7 +3035,7 @@ Well, I was told that Lucifer can appear as an angel of light.
 That's right.
 
 [03:12:46] Caller 13 (Shane):  
-And I'm just wondering what your thoughts on the life of Knock and the-
+And I'm just wondering what's your thought on the likes of Knock and the-
 
 [03:12:50] Malachi Martin:  
 Oh, I firmly believe in the 1879 revelation of Knock. I firmly believe in it.
@@ -3158,7 +3164,13 @@ God bless, Shane.
 God bless you and Art also.
 
 [03:14:53] Art Bell:  
-Thanks, brother. Well, west of the Rockies. You're on the air with Doctor, actually Father, Both Malachi Martin. Hi,
+Thanks, brother. Well, west of the Rockies. You're on the air with Doctor, actually Father-
+
+[03:14:59] Malachi Martin:  
+Yeah.
+
+[03:15:00] Art Bell:  
+Both, Malachi Martin. Hi.
 
 [03:15:01] Caller 14 (Mitch, the Magic Christian):  
 King Arthur. Mitch, the Magic Christian.

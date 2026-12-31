@@ -1457,7 +1457,7 @@ That is correct. That's absolutely correct.
 Its own neural networks. In other words, it can build and improve itself.
 
 [01:31:02] Charles Ostman:  
-Exactly correct. That couldn't be said any better. And let me again forgive me. I do need to regress just a little bit. Sponsored mainly by the military, amongst others, had a specific interest in developing what I call the next generation of synthetic sentient engines, if you will. The traditional world of AI, which goes back to the days of Marvin Minsky and those of that ilk, our
+Exactly correct. That couldn't be said any better. And let me again forgive me. I do need to regress just a little bit. Sponsored mainly by the military, amongst others, had a specific interest in developing what I call the next generation of synthetic sentient engines, if you will. The traditional world of AI, which goes back to the days of Marvin Minsky and those of that ilk-
 
 [01:31:21] Art Bell:  
 Artificial intelligence.
@@ -1772,7 +1772,7 @@ Right.
 And he said one of these days, and you can just sort of let that trail off.
 
 [01:55:56] Charles Ostman:  
-Well, yes, and one of these days. Now, here's what I suggest. In fact, I've actually had quite a bit of discussion with people who are either currently or in the past were involved in certain government agencies, some of which I really can't name actually. But I was in fact in San Francisco about six months ago and had a chat with a fellow who was in fact the former director of artificial intelligence development for the DNA, and the reason we had the chat was because, and I very much understood what he was getting at, that if somebody really wanted to cause harm from a strategic implementation perspective, I.e., you know, sabotage a country, cause it to fail, if you will, it wouldn't be by military action in the traditional sense. It wouldn't be by blowing something up or even releasing biohazards. Although those kinds of events would certainly be terrible and cause some kind of localized damage, but what would bring a country to its knees almost instantly would be sabotaging the telecommunications infrastructure. Sure, believe me, it's taken very seriously. In fact, I'll give you a little another little anecdote, if you will. Dr. Adleman, who's very well known for having invented, if you will, the DNA computer, which is a whole other subject, by the way, which could go on for a long time, but perhaps we shouldn't. But the theory is that DNA can, in fact, be used as a computational engine. Why? Because proteins, when they're broken apart and then allowed to reassemble, can, in fact, perform the process of numerical. I'm sorry, symbolic representation of very large numerical processes.
+Well, yes, and one of these days. Now, here's what I suggest. In fact, I've actually had quite a bit of discussion with people who are either currently or in the past were involved in certain government agencies, some of which I really can't name actually. But I was in fact in San Francisco about six months ago and had a chat with a fellow who was in fact the former director of artificial intelligence development for the DNA, and the reason we had the chat was because, and I very much understood what he was getting at, that if somebody really wanted to cause harm from a strategic implementation perspective, I.e., you know, sabotage a country, cause it to fail, if you will, it wouldn't be by military action in the traditional sense. It wouldn't be by blowing something up or even releasing biohazards. Although those kinds of events would certainly be terrible and cause some kind of localized damage, but what would bring a country to its knees almost instantly would be sabotaging the telecommunications infrastructure. Sure, believe me, it's taken very seriously. In fact, I'll give you a little another little anecdote, if you will. Dr. Adleman, who's very well known for having invented, if you will, the DNA computer, which is a whole other subject, by the way, which could go on for a long time, but perhaps we shouldn't. But the theory is that DNA can, in fact, be used as a computational engine. Why? Because proteins, when they're broken apart and then allowed to reassemble, can, in fact, perform the process of numerical. I'm sorry, symbolic representation of very large numerical processes. And-
 
 [01:57:18] Art Bell:  
 Are you suggesting that you could assign numbers to DNA in effect?
@@ -1997,16 +1997,16 @@ Well, you know, I remember I was listening to your show, which was the weirdest 
 Ah, yes.
 
 [02:12:58] Caller 14 (Brian):  
-Sort of. Well, it wasn't to me. It wasn't like that. It was like the most pungent. I hate to use the word, but urine and bo you've ever smelled in your entire life. Now I played football and been you know a wrestler in high school and so I you know and I've
+Sort of. Well, it wasn't to me. It wasn't like that. It was like the most pungent. I hate to use the word, but urine and bo you've ever smelled in your entire life. Now I played football and been you know a wrestler in high school and so I, you know, and I've been in-
 
 [02:13:14] Art Bell:  
 Locker rooms, yeah.
 
 [02:13:15] Caller 14 (Brian):  
-I've smelled that stuff, but
+I've smelled that stuff, but this-
 
 [02:13:17] Art Bell:  
-Like a locker room times ten.
+Like a locker room times ten, huh?
 
 [02:13:19] Caller 14 (Brian):  
 This was the most pungent thing I've ever smelled in my entire life. You know, especially being as they call the jungla in Panama. That's I believe that's the Spanish Panamanian word.

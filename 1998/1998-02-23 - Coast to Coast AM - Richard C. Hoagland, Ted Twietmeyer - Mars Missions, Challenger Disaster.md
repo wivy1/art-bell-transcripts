@@ -2060,13 +2060,13 @@ So, I mean, from the get-go, the whole SETI concept has very serious fallacies a
 Actually, you know what, Richard, that particular reversal I found to be the most incredible reversal that I think I've ever heard of any reversal on any subject out of anybody's mouth. The odds of the word Cydonia ever coming up, ever, ever, ever coming up in reverse are have got to be. There must be as many zeros behind it as there are that that face is a something natural.
 
 [02:24:24] Richard C. Hoagland:  
-Exactly, are very good comparison.
+Exactly, Art. Very good comparison.
 
 [02:24:27] Art Bell:  
 All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hello. Yeah, do that radio.
 
-[02:24:33] Caller 7:  
-I can hear you.
+[02:24:33] Richard C. Hoagland:  
+I can't hear you.
 
 [02:24:34] Art Bell:  
 All right, he's going to have to speak up, good and loud. Where are you, sir?

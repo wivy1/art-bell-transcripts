@@ -1237,7 +1237,7 @@ Yes.
 Now,
 
 [01:35:19] Edward A. Dames:  
-Individual.
+Single individual.
 
 [01:35:19] Art Bell:  
 You know, this would have seemed so preposterous not long ago, but we all know they just caught a cell. I think in Buffalo, wasn't it?
@@ -1339,10 +1339,10 @@ Go to the individual directly, indirectly, and say your life is threatened by an
 Well, I suppose it would depend on what the individual who received the message would do about it, if anything. And if nothing, then probably it would come off as planned. And if something, then and of course we never know because that person wouldn't be around to tell us that. Gee, they should have listened to that group that called them, you know, about the assassination attempt.
 
 [01:42:31] Edward A. Dames:  
-Yeah, correct. Or one of the protection agencies. That let's say the individual is a government official. Then one of the yeah.
+Yeah, correct. Or one of the protection agencies. That let's say the individual is a government official. Then one of the pr-
 
 [01:42:39] Art Bell:  
-Let's be
+Yeah, let's be-
 
 [01:42:39] Edward A. Dames:  
 Then an agency would.
@@ -1627,10 +1627,10 @@ I'm saying the whole thing comes down like a house of cards, and it's possibly c
 Oh, so they're not so much mourning for us as they are their investments, their money.
 
 [02:03:41] Edward A. Dames:  
-I think that that's what the I that
+I think that that's what the pro- I- that- I'm guessing.
 
-[02:03:43] Art Bell:  
-I'm guessing. What about this? A beacon of freedom for the world, this shining star of democracy that we're said to be? Why aren't they out there mourning for that? They're worried about their money in our banks.
+[02:03:44] Art Bell:  
+What about this? A beacon of freedom for the world, this shining star of democracy that we're said to be? Why aren't they out there mourning for that? They're worried about their money in our banks.
 
 [02:03:56] Edward A. Dames:  
 Well, because it's human nature-yeah, fear and desire, fear and desire. You know, we bounce back and forth. Let's put some big drivers, big drivers. I'll get back to the fungi in a minute.

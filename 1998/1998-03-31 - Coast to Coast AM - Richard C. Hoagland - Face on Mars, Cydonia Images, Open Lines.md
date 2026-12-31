@@ -662,16 +662,40 @@ Okay.
 Lovers of the paranormal. This is what really didn't make me sit down. Well, okay. Lovers of the paranormal. Yes. Fans of UFOs and true believers. Yes. Convinced the government has long hidden the truth about the legendary face on Mars. Will be delighted by NASA's news. Mars Global Surveyor, the spacecraft now transmitting the best high-resolution pictures of the Martian surface ever, is about to try shooting close-ups of that famous face as the spacecraft flies above the controversial rocks home in the Cydonia region of the Red Planet. Scientists at the Jet Propulsion Laboratory in Pasadena announced yesterday that Global Surveyor will make three tries to capture the image at high resolution early next month, and will make the pictures available on the Internet as soon as they are received. When the two Viking spacecraft landed on Mars in 1976 and sought in vain for evidence of life, pictures of the Cydonia region taken from orbit showed a large and curious rock that resembled a human or ape-like face. Prosaic scientists called it just another Mars rock, but more speculative folk insisted that the image was proof that some ancient civilization had left a huge humanoid statue on the planet. Some linked the face to the builders of the Tower of Babel. Some to extraterrestrials, and some to other rocks that were seen as the ruins of ancient Martian monuments. Many still convinced that the National Aeronautics and Space Administration is deliberately concealing the truth insist that the best Viking pictures have never been released. "Quote: Most scientists believe that everything we've seen on Mars is of natural origin," said Carl Pilcher, NASA's acting chief of Solar System exploration. However, he went on. We also believe it is appropriate to seek to resolve speculation about features in the Cydonia region by obtaining images when it is possible to do so. The new images will not cost taxpayers anything extra, as the spacecraft has already been scheduled to fly over the Cydonia region. It will also try photography of the site of last summer's Mars Pathfinder landing, as well as the sites where Viking spacecraft landed more than 20 years ago. Now let me tell you what's wrong with that. I know David Perlmutter. He's a very serious science journalist. What he did when this news came out is he put in a phone call either to Dan Goldin or to Carl Pilcher. And if there had been a hint of serious art in their response. If they had done more than giggle into the phone, if they had said, you know, David, this could be something significant. You'd better write a story that prepares your readers for something major. He would have written a totally different story. But this is the cart and parcel of the kind of story which has been written at the giggle factor level over the last 22 years. Nothing has changed, and that's why I'm not optimistic.
 
 [01:08:44] Art Bell:  
-All right. Well, let me give you what would be the worst possible scenario. All right. We have pressured them politically into doing what they're about to do. You acknowledge that. I think we all know it's true. With our gazillions of faxes and emails, and now they're really doing it. I mean, they've given us the three dates, and they're really going to do it. Here's what I see possibly happening. You said they turn the spacecraft around, right? Well, they have to turn it from side to side.
+All right. Well, let me give you what would be the worst possible scenario. All right. We have pressured them politically into doing what they're about to do. You acknowledge that. I think we all know it's true. With our gazillions of faxes and emails, and now they're really doing it. I mean, they've given us the three dates, and they're really going to do it. Here's what I see possibly happening. You said they turn the spacecraft around, right?
+
+[01:09:12] Richard C. Hoagland:  
+Well, they have to turn it from side to side.
+
+[01:09:13] Art Bell:  
+Yeah.
 
 [01:09:14] Richard C. Hoagland:  
-Yeah. If when they pass to the left of the objects they want to photograph, they got to roll it to the right so the camera points down toward the left, and vice versa.
+If- when they pass to the left of the objects they want to photograph, they got to roll it to the right
+
+[01:09:18] Art Bell:  
+Right.
+
+[01:09:19] Richard C. Hoagland:  
+So the camera points down toward the left,
+
+[01:09:20] Art Bell:  
+Right.
+
+[01:09:21] Richard C. Hoagland:  
+And vice versa.
 
 [01:09:21] Art Bell:  
 And this is done fairly low in the Martian atmosphere, right?
 
 [01:09:25] Richard C. Hoagland:  
-The periapsis or the closest approach will be 106 miles above the surface. That's still above the Martian atmosphere, by the way. But it's basically a John Glenn's orbital altitude back in 1962 above the Earth with a state-of-the-art 1990s camera. We should be able to read the darn license plates. Or as Malin once quipped in the Washington Post, following our first press conference back in '88, he said he would not believe that there was anything artificial down there unless he could see the lawn furniture.
+The periapsis or the closest approach will be 106 miles above the surface.
+
+[01:09:30] Art Bell:  
+Right.
+
+[01:09:30] Richard C. Hoagland:  
+That's still above the Martian atmosphere, by the way. But it's basically a John Glenn's orbital altitude back in 1962 above the Earth with a state-of-the-art 1990s camera. We should be able to read the darn license plates. Or as Malin once quipped in the Washington Post, following our first press conference back in '88, he said he would not believe that there was anything artificial down there unless he could see the lawn furniture.
 
 [01:09:55] Art Bell:  
 All right. Well, here are two scenarios. One is they get too close. The resolution is too high, and an object that was intended to be seen from a distance in space is rendered nothing more than a pile of rocks close up. That's one. Scenario two is the worst of all, and that is that they turn the spacecraft, it plunges into the atmosphere, and they blame it on you. Don't rule it out.
@@ -1139,13 +1163,13 @@ I know. All right.
 I'm trying to. I'm trying to lay out to the American people tonight the extraordinary possibility that yes, we could get honest data, but it's not going to happen just because we want it, just because we wish it. It's only going to happen if we apply ourselves. And I'm going to announce in the next few minutes a mechanism that we have come up with here at Enterprise that may, in fact, up the odds that we get real, honest pictures. That's the announcement I'm going to make in the next few minutes.
 
 [01:56:18] Art Bell:  
-You're going to want.
+You're going to want-
 
 [01:56:19] Richard C. Hoagland:  
-We can do.
+Something we can do.
 
 [01:56:20] Art Bell:  
-You're going to want an absolute live download. I'm guessing.
+You're going to want an absolute live download, I'm guessing.
 
 [01:56:24] Richard C. Hoagland:  
 No. No, because you're not going to get that. All right. There are technical constraints to converting those that line.
@@ -1562,7 +1586,19 @@ My other point.
 Yes.
 
 [02:27:31] Richard C. Hoagland:  
-We were talking before about reasons for cover-up. The big reason, the covering up that we're part of a cyclic civilization of rise and fall, rise and fall, destruction and reassembly, destruction and Part of the fallout of the last 15 years of me doing this, of the team and the various colleagues that I brought into this, has been the rediscovery of this extraordinary physics through the geometry at Cydonia. Right. Hyperdimensional physics.
+We were talking before about reasons for cover-up. The big reason, the covering up that we're part of a cyclic civilization of rise and fall, rise and fall, destruction and reassembly, destruction and reassembly. Part of the fallout of the last 15 years of me doing this, of the team and the various colleagues that I brought into this,
+
+[02:27:52] Art Bell:  
+Right.
+
+[02:27:53] Richard C. Hoagland:  
+Has been the rediscovery of this extraordinary physics through the geometry at Cydonia.
+
+[02:27:58] Art Bell:  
+Right.
+
+[02:27:59] Richard C. Hoagland:  
+Hyperdimensional physics.
 
 [02:27:59] Art Bell:  
 Yes, sir.
@@ -1607,10 +1643,16 @@ Wait,
 Part of the physics, part of the serendipitous discoveries that I have made as part of this search, which would be proven if the artifacts on Mars are incontrovertibly tested and found to be artificial, is specific talented individuals who I have discovered over the last five years, Art, literally can work with this physics in their mind, and one of them I want to do a show with you very soon. Her name is Mary Ann Cassio Schenefeld, and she is working tonight with among others Dr. Robert Gallo, applying this hyperdimensional physics of the mind to some of his modalities in clinical trials with things like Beres Drops with people who have HIV and cancer.
 
 [02:30:01] Art Bell:  
-Well, I know what they're working on an enzyme. I think that comes from the urine of pregnant women.
+Well, I know what they're- they're working on an enzyme, I think, that comes from the urine of pregnant women.
 
 [02:30:05] Richard C. Hoagland:  
-That's a separate protocol. This is another discussion. All right. Okay. And Shenefield is working with Gallo and other people. And I would like to do a show with her and the people from the hospital and me and you to basically attack the human part of the equation. People say to me often, "Why should we care if there are ruins on Mars? Who the hell cares?"
+That's a separate protocol. This is another discussion, all right?
+
+[02:30:08] Art Bell:  
+Okay.
+
+[02:30:09] Richard C. Hoagland:  
+And Shenefield is working with Gallo and other people. And I would like to do a show with her and the people from the hospital and me and you to basically attack the human part of the equation. People say to me often, "Why should we care if there are ruins on Mars? Who the hell cares?"
 
 [02:30:26] Art Bell:  
 Oh no, there's lots. I'm not one of those. But I do want to say this, Richard. Look, I for years have been posting photographs on my website. Some genuine, some BS, but it doesn't matter. What I have found is that no matter how genuine the photograph, there is never ever, Ever, ever agreement on its legitimacy. I mean, people, we've got experts all over. I did it with "Hey, Art, I applied Adobe Photoshop to your picture, and it's obviously a fake because pixel number 474 has a shadow on the right-hand side," and there's just never going to be agreement on this kind of thing. Now, can you address that issue?
@@ -2030,10 +2072,10 @@ That's right.
 Who's no longer with us, Kathy Keeton, who took a very strong stance with Omni.
 
 [02:51:44] Art Bell:  
-Yeah, I've been getting a lot of behind the scenes, quiet. We can't talk about it yet. Kind of phone calls about this, and so of you.
+Yeah, I've been getting a lot of behind-the-scenes, quiet, "we can't talk about it yet" kind of phone calls about this, and so have you. So-
 
-[02:51:49] Richard C. Hoagland:  
-So there are some serious people who are looking into this as statistically aberrant. And again, it's when it gets to be enough of a stink that the society finally produces a correction. These things only work when no one's paying attention.
+[02:51:50] Richard C. Hoagland:  
+There are some serious people who are looking into this as statistically aberrant. And again, it's when it gets to be enough of a stink that the society finally produces a correction. These things only work when no one's paying attention.
 
 [02:52:11] Art Bell:  
 All right. Well, we'll leave it there. One more, and then we'll go back to the phones. Art. Is there any scenario that Richard could give in less than an hour where he would admit that he was simply wrong about the face on Mars? It seems Richard is attempting to set up a win win pictures and his good motive. Richard's entire career may be before him this week. I hope he's right. However, I believe people are just not going to buy into a conspiracy theory if the pictures prove him wrong.
@@ -2132,13 +2174,37 @@ Boy, he said that's a model. He didn't say he believed that. He said, "What do y
 All right. Well, he's trying to see if you are willing to consider that's what it is because that's what he believes it is. Richard, I'm sure of that.
 
 [03:00:09] Richard C. Hoagland:  
-If I could sit down with this guy, which would be kind of a neat thing. I mean, I have done Christian radio, and frankly, I found the Christian radio listeners are very perceptive and sharp in their questions and want to know. I would have an extraordinarily interesting time debating a whole range of permutations around the classic, you know, documents that we revere in this society, like the Bible, the Old Testament, etc. Because the interpretations of certain passages and phrases, and attributing them to specific features on another planet would make for one extraordinary adventure, and an insight would be gained into both the human condition, into the Creator, into who we are, what we are to be compared against. I mean, this is the kind of debate that we should be open to and close to. Close,
+If I could sit down with this guy, which would be kind of a neat thing. I mean, I have done Christian radio, and frankly, I found the Christian radio listeners are very perceptive and sharp in their questions and want to know. I would have an extraordinarily interesting time debating a whole range of permutations around the classic, you know, documents that we revere in this society, like the Bible, the Old Testament, etc. Because the interpretations of certain passages and phrases, and attributing them to specific features on another planet would make for one extraordinary adventure, and an insight would be gained into both the human condition, into the Creator, into who we are, what we are to be compared against. I mean, this
+
+[03:00:56] Art Bell:  
+All right, Rich-
+
+[03:00:57] Richard C. Hoagland:  
+Is the kind of debate that we should be open to,
+
+[03:00:59] Art Bell:  
+Richard.
+
+[03:00:59] Richard C. Hoagland:  
+As opposed to closed to.
 
 [03:01:00] Art Bell:  
-Richard. What evidence of God do you see anywhere other than Earth?
+Richard, what evidence of God do you see anywhere other than Earth?
 
-[03:01:05] Richard C. Hoagland:  
-Well, I am sitting at roughly 7,000 or 8,000 feet. Right. If I were to take the phone outside on the veranda and look straight up, there are literally a million stars spangling back at me tonight. That to me is overwhelming. Remember the phrase, "The heavens declareth His handiwork."
+[03:01:06] Richard C. Hoagland:  
+Well, I am sitting at roughly 7,000 or 8,000 feet.
+
+[03:01:11] Art Bell:  
+Right.
+
+[03:01:12] Richard C. Hoagland:  
+If I were to take the phone outside on the veranda and look straight up,
+
+[03:01:15] Art Bell:  
+Mm-hmm.
+
+[03:01:16] Richard C. Hoagland:  
+There are literally a million stars spangling back at me tonight. That to me is overwhelming. Remember the phrase, "The heavens declareth His handiwork."
 
 [03:01:26] Art Bell:  
 But you would be accused of being deceived. Yes, they are there, but you evaded my question. There is no evidence that any of those dots of light, or any of the planets that we imagine revolve around them, harbor anything that would be evidence of God's works anywhere but Earth.
@@ -2255,10 +2321,16 @@ All right, on that note, we're going to have to hold on. We're at the bottom of 
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art
 
 [03:07:08] Art Bell:  
-Love that song. Good morning, everybody. Richard C. Hoagland is here. We'll get right back to him. The fat endorsed by the way by Mister Hankey. All right, back to Richard C. Hoagland. Richard,
+I love that song. Good morning, everybody. Richard C. Hoagland is here. We'll get right back to him. The fat endorsed by the way by Mister Hankey. All right, back to Richard C. Hoagland. Richard-
 
 [03:07:18] Richard C. Hoagland:  
-Yes, I shouldn't do this, but if people do call that line tonight, I will autograph the books.
+Art?
+
+[03:07:19] Art Bell:  
+Yes?
+
+[03:07:19] Richard C. Hoagland:  
+I shouldn't do this, but if people do call that line tonight, I will autograph the books.
 
 [03:07:26] Art Bell:  
 Really,

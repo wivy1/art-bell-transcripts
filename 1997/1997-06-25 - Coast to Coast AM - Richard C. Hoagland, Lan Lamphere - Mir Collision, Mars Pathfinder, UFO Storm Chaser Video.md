@@ -748,8 +748,8 @@ The last tornado I was on Highway Nine, about 9 miles south of Norman, actually,
 [01:22:15] Art Bell:  
 If it was a white tube, it probably had not yet.
 
-[01:22:19] Lan Lamphere:  
-It's on the website. It's on the website. It's the first photograph that you'll see on.
+[01:22:18] Lan Lamphere:  
+Yeah, it's on the website. It's on the website. It's the first photograph that you'll see on.
 
 [01:22:21] Art Bell:  
 Oh, okay.

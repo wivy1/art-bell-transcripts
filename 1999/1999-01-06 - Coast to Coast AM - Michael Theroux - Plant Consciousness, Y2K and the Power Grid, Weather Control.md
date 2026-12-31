@@ -2395,7 +2395,7 @@ Okay.
 Very clearly.
 
 [02:58:03] Caller 14 (Joe):  
-Okay. So now, Michael, when I'm listening to you, I'm listening to an individual who you know has never really seen something, broad daylight, eight ten hours, right? And they know what they see. You know, they have good visibilities. They're normal people, and then everybody takes the word of the Air Force as opposed to them, and that's what I think Art has a real touch for, and that's the incredible frustration of normal, ordinary, decent, law-abiding people that have their head screwed on right,
+Okay. So now, Michael, when I'm listening to you, I'm listening to an individual who you know has never really seen something, broad daylight, eight ten hours, right? And they know what they see. You know, they have good visual abilities. They're normal people, and then everybody takes the word of the Air Force as opposed to them, and that's what I think Art has a real touch for, and that's the incredible frustration of normal, ordinary, decent, law-abiding people that have their head screwed on right,
 
 [02:58:42] Art Bell:  
 Yep.

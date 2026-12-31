@@ -581,7 +581,13 @@ I went through the program with Paul Smith. Paul Smith, and I room.
 Really, really, really, really. I've never heard this before. What were the results?
 
 [00:32:10] Edward A. Dames:  
-Well, we're not talking remote viewing here. We're talking about attempting out of bodies and altered states in order just to experience a side of ourselves that for me it was unconscious. What's an unconscious?
+Well, we're not talking remote viewing here. We're talking about attempting out of bodies and altered states -
+
+[00:32:16] Art Bell:  
+That's right.
+
+[00:32:16] Edward A. Dames:  
+In order just to experience a side of ourselves that for me it was unconscious. What's an unconscious?
 
 [00:32:22] Art Bell:  
 Oh no, I see the connection. I mean, I see that why that training would be valuable in what you do, and so for you, what were the results? Were you able to achieve out of body?
@@ -656,7 +662,7 @@ And you can get what?
 Get a set of DVDs, my instruction DVDs, systematic, very, very thorough instruction, and you will become a remote viewer. And you can choose to look at whatever you want to look at.
 
 [00:37:13] Art Bell:  
-Well, that's pretty inviting, all right. And I've talked to many of your students in the past, Ed, and they have high praise. That's the truth. Every single one of your students that has called here has always had high praise for- when, Ed, do you do it anymore in person? I know you've got the DVDs out, but are you conducting any?
+Well, that's pretty inviting, all right. And I've talked to many of your students in the past, Ed, and they have high praise. That's the truth. Every single one of your students that has called here has always had high praise for- when, Ed, do you do it anymore in person? I know you've got the DVDs out, but are you conducting any real -
 
 [00:37:37] Edward A. Dames:  
 Yes, I have a clinic in Las Vegas every six months for people who have learned on the DVDs and want more specialized training, higher level skills. It's called a skill enhancement clinic. I just had one two weeks ago in Las Vegas.
@@ -785,13 +791,13 @@ Yes. There's several quite good programs that have emerged that in England at Ba
 Really?
 
 [00:53:18] Richard Tarnas:  
-There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance liberal -
+There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance -
 
 [00:53:42] Art Bell:  
 So what's old is -
 
 [00:53:43] Richard Tarnas:  
-Education that's centered on astrology, much as it was.
+Liberal education that's centered on astrology, much as it was.
 
 [00:53:47] Art Bell:  
 Uh huh. So what's old is new. In other words, it's back in vogue to be studied. I've been to the Vatican, and I remember walking in a very important building, and at the Vatican, and seeing this giant monster globe that was divided into the signs of the zodiac, Richard, and it stopped me in my tracks. I went, "My God, I'm in the Vatican, and here are the astrological signs on a giant globe," and it just hit me like a rock.
@@ -1466,10 +1472,10 @@ All right, well, do you have an actual question?
 Yes, I do. Richard, however, you know, you talk about the zeitgeist and you've kind of countered you know, Art. I know you've ascribed to the convergence, you know, the convergent validity of that, of the -
 
 [01:54:51] Art Bell:  
-Your question, sir.
+Your question, sir. Your -
 
 [01:54:54] Caller 1 (Jim):  
-Like my question is, is that do you feel like the zeitgeist is a collective way of us describing our? I don't think we are separate in our -
+Yeah. Like my question is, is that do you feel like the zeitgeist is a collective way of us describing our? I don't think we are separate in our -
 
 [01:55:09] Art Bell:  
 You're not doing the question part.
@@ -1574,13 +1580,19 @@ So, oh, tell me about it.
 So, but I would just guess that it's probably it not played a major factor in recent centuries, though it played an enormous role in earlier centuries. But let me just answer one other question.
 
 [02:02:23] Art Bell:  
-I'd be more suspicious.
+I'd be more suspicious. I'd be more suspicious, but -
 
 [02:02:26] Richard Tarnas:  
 You think it's around?
 
 [02:02:28] Art Bell:  
-Yeah, like with Reagan. I do indeed, sir.
+Yeah, I -
+
+[02:02:28] Richard Tarnas:  
+Like with Reagan?
+
+[02:02:29] Art Bell:  
+I do indeed, sir.
 
 [02:02:31] Richard Tarnas:  
 Could you - you and you could be right. In answer to the question that the caller brought in, I think it's one enormous commonality that we need to look at is that between Christianity and astrology is that both of these perspectives look upon the world as being ultimately informed by a creative intelligence, whether you call that intelligence God, or a you know, or the a cosmic mind. It ultimately is seeing a certain creative order to the cosmos, and that it that has a transcendent sovereignty. And in that sense, there's a great deal of commonality between Catholicism or Christianity and astrology.
@@ -1627,8 +1639,17 @@ Yeah, I can hear a little better now.
 [02:05:13] Caller 3:  
 Okay, I'll even do better. How about that?
 
+[02:05:15] Richard Tarnas:  
+That's great.
+
 [02:05:15] Art Bell:  
-All right, that's really good. So keep it at that level and rock.
+All right, that's really good. So -
+
+[02:05:17] Caller 3:  
+Thank you.
+
+[02:05:17] Art Bell:  
+Keep it at that level and rock.
 
 [02:05:19] Caller 3:  
 Thank you. I was just, you know, I'm really of two minds on this, and I sense even in, and I'm not speaking for Art, but I sense in Art there's a little bit of split brain thinking in this, and which I'm following, and I might be wrong about that, but it seems to me that on the quantum level, when you said that, when this was mentioned, I feel that I tend to agree with almost the singularity universality, you know, quantum mindset of how this is applicable. But then there's the science part of my brain, and it's not judgmental. It's just what I'm stuck with. There's a science part of my brain that says, "Can this be used in any predictive way? Is there a practical way to use this to-"

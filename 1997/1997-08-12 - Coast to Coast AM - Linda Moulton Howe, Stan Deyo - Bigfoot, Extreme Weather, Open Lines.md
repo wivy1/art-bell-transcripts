@@ -3368,13 +3368,13 @@ I take care. I guess he's going. Yeah, I'll of course do that. And I'll tell you
 Good morning, Art. It's Stan in Australia.
 
 [03:02:05] Art Bell:  
-Oh, supposed to use last names, you know?
+Oh, hi.
 
-[03:02:07] Caller 28 (Stan Deyo):  
-Stan Deyo in Australia.
+[03:02:05] Caller 28 (Stan Deyo):  
+I know we're not supposed to use last names, you know.
 
-[03:02:09] Art Bell:  
-Well, that's all right for you, Stan. How are you doing, buddy?
+[03:02:07] Art Bell:  
+Stan Deyo in Australia. Well, that's all right for you, Stan. How are you doing, buddy?
 
 [03:02:13] Caller 28 (Stan Deyo):  
 Fine. I just heard what you were saying about this Gabriel's fist, and I have to concur completely with what you said about the impact area, because it is impossible to track these things. If we couldn't do Skylab and some of the other things that fell down more accurately, we did try to think of something that far out. The number of revolutions, the skip factor in the atmosphere. Yeah, it's ridiculous. Someone's spreading a spurious rumor. I'm certain of it. I checked with a lot of my people. Nobody's heard a thing about it.

@@ -1561,8 +1561,20 @@ I was wondering, are you the Texe Marrs that I have heard about?
 [02:18:28] Art Bell:  
 No, he is not Texe Marrs.
 
-[02:18:30] Jim Marrs:  
-It is not Texe Marrs. No relation, as far as I know.
+[02:18:29] Jim Marrs:  
+No.
+
+[02:18:31] Caller 9 (Lynn):  
+It is not Texe Marrs.
+
+[02:18:31] Jim Marrs:  
+No.
+
+[02:18:32] Caller 9 (Lynn):  
+Okay.
+
+[02:18:32] Jim Marrs:  
+No relation, as far as I know.
 
 [02:18:35] Caller 9 (Lynn):  
 All right. Well, I would like to share an experience that I had when I lived in California. I'm in Amarillo, Texas. Here, my name is Lynn, and I had an experience with some creatures. I was homeless at the time. We were living outside of a town in the San Joaquin Valley, and there were kids that were coming out and raiding our homeless camp. And I happened to be there by myself one day, and I saw the grass moving, and I chased this thing down into the bushes, and I caught up with it, and I opened the bushes, and it wasn't reptilian, and it wasn't humanoid, and it wasn't what people call what the greys look like, with the big eyes and everything. And I haven't shared this with too many people.
@@ -2709,7 +2721,19 @@ I would not.
 Okay, but if you could read that Jeremiah chapter 4, it talks about.
 
 [03:20:21] Art Bell:  
-I would be happy to. And now that you have said it, many will rush to their Bibles and read. So your mission is accomplished.
+I would be happy to. And now that you have said it, many will rush to their Bibles-
+
+[03:20:25] Caller 20 (Kathy):  
+Right.
+
+[03:20:26] Art Bell:  
+and read.
+
+[03:20:26] Caller 20 (Kathy):  
+And it-
+
+[03:20:26] Art Bell:  
+So your mission is accomplished.
 
 [03:20:27] Caller 20 (Kathy):  
 Thank you.

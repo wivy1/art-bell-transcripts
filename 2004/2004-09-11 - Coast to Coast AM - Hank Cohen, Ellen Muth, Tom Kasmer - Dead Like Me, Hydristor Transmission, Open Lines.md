@@ -2322,10 +2322,10 @@ Well, yeah, me and my stepson, we team drive, and we were heading westbound, rig
 What do you think you saw, Chad?
 
 [02:05:42] Caller 15 (Chad):  
-Well, I would think it would be a UFO. The reason why
+Well, I would think it would be a UFO. The only reason why I did that is-
 
 [02:05:47] Art Bell:  
-I did that, well, of course it's a UFO. But let's get really down to cases. It's an unidentified flying object, no question about that. Do you think you saw an alien craft?
+Well, of course it's a UFO. But let's get really down to cases. It's an unidentified flying object, no question about that. Do you think you saw an alien craft?
 
 [02:05:59] Caller 15 (Chad):  
 I would say probably three. Yes,
@@ -2907,10 +2907,10 @@ Well, I know that, but I'm asking, what would have impressed you if you'd or how
 Well, I would have come at things probably from far more of a non-atheistic, less material reductionist view,
 
 [02:35:14] Art Bell:  
-And more of a Satan is a real entity. Satan is something to be loved and cherished and
+Mm-hmm. And more of a Satan is a real entity. Satan is something to be loved and cherished and worshipped.
 
 [02:35:20] Caller 9:  
-Worshipped. Yeah, well, you know, Michael Aquino kind of had a good idea about this. I don't know if you're familiar with the Temple of Set. Aquino did a pretty good job with this up until they really got into the medallion and degree worshipping. Then they kind of screwed the pooch.
+Yeah, well, you know, Michael Aquino kind of had a good idea about this. I don't know if you're familiar with the Temple of Set. Aquino did a pretty good job with this up until they really got into the medallion and degree worshipping. Then they kind of screwed the pooch.
 
 [02:35:37] Art Bell:  
 Aren't you a little concerned for the, you know, your soul?

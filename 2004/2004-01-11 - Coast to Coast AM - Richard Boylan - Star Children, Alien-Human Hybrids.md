@@ -642,10 +642,16 @@ No, I think maybe about three New Year'ses ago.
 Oh.
 
 [00:36:27] Caller 9 (Gino):  
-He was on and talking about when it gets up to around 500 with the poles reversing
+He was on and talking about when it gets up to around 500-
+
+[00:36:30] Art Bell:  
+Oh.
+
+[00:36:30] Caller 9 (Gino):  
+With the poles reversing constantly.
 
 [00:36:31] Art Bell:  
-Constantly. Yes. Yes. Yes.
+Yes. Yes, yes, yes.
 
 [00:36:33] Caller 9 (Gino):  
 And at that time, I think it went up to around 350 or something. Explosions that had happened, and never went above 200 in the 400 years they're looking. So, just wondering how that was measuring out with his recent insights and how he's doing and all that.

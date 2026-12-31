@@ -3949,10 +3949,16 @@ Hello.
 Hello.
 
 [02:28:54] Caller 40:  
-Yeah, heard you talking to some other people on the phone. I wasn't gonna call in, but I thought. Well,
+Yeah, heard you talking to some other people on the phone. I wasn't gonna call in, but I thought-
+
+[02:28:59] Art Bell:  
+Well, you-
+
+[02:28:59] Caller 40:  
+That-
 
 [02:29:00] Art Bell:  
-look. First of all, to qualify, you have got to at least believe you are the Antichrist. Do you?
+Look. First of all, to qualify, you have got to at least believe you are the Antichrist. Do you?
 
 [02:29:05] Caller 40:  
 Yeah.
@@ -3960,8 +3966,8 @@ Yeah.
 [02:29:05] Art Bell:  
 You do?
 
-[02:29:07] Caller 40:  
-I do.
+[02:29:06] Caller 40:  
+Yeah, I do.
 
 [02:29:08] Art Bell:  
 Well, based on what?
@@ -4135,13 +4141,25 @@ He lives now.
 Maybe we oughtn't give his name. He lives in this country.
 
 [02:33:38] Caller 41:  
-He's going to sue you if he's going to come after you with a lawsuit. If I say his name, this is my feeling, and he's going to. Well,
+He's going to want to sue you if- he's going to come after you with a lawsuit if I say his name. This is my feeling, and he's going to be very-
 
 [02:33:45] Art Bell:  
-then don't say his name
+Well, then don't say his name then.
 
 [02:33:47] Caller 41:  
-there. Well, that's why I'm not. Just hint, hint off the air, and you realize immediately what I'm saying is probably who it is.
+Well, that's why I'm not.
+
+[02:33:48] Art Bell:  
+Just hint-
+
+[02:33:49] Caller 41:  
+I could say it off the air,
+
+[02:33:49] Art Bell:  
+Hint- hint around.
+
+[02:33:50] Caller 41:  
+And you would realize immediately what I'm saying is probably who it is.
 
 [02:33:54] Art Bell:  
 Just hint around.

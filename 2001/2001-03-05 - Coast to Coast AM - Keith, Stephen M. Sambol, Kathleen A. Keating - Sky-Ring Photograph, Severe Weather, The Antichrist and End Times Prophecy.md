@@ -2294,13 +2294,13 @@ So, you loosely believe it would be a bad idea to make a deal.
 Oh, I actually avidly believe that it would be a bad idea to make a deal with the Antichrist.
 
 [02:01:28] Art Bell:  
-I mean,
+Huh.
 
 [02:01:28] Caller 4 (Jonathan):  
-If it's-
+I mean, if it's-
 
-[02:01:28] Art Bell:  
-Well, you then explain your first statement. You said you're actively or avidly anti-Catholic. Why?
+[02:01:29] Art Bell:  
+Well, you're- then explain your first statement. You said you're actively or avidly anti-Catholic. Why?
 
 [02:01:36] Caller 4 (Jonathan):  
 Well, I. I have basically a religion. That. I mean, I kind of. It's very hard to explain. It's kind of complex. It just it's the only thing that I basically have basics like the only thing that actually is proven fact to me, and it's got to do basically with mathematics and all sorts of things. But I feel it actually explains the world.

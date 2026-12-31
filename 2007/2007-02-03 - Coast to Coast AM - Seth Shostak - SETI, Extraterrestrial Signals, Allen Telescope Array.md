@@ -155,16 +155,22 @@ What do you mean by proof, anyway?
 Well, I'm you know actual proof. For example, somebody has cancer, and it's a diagnosis that is fatal. They're going to die. But you, John, have aimed your healing powers at them, and now the new MRI shows absolutely no tumor or cancer where there previously was. That would be proof.
 
 [00:26:38] Caller 4 (John):  
-Okay.
+Okay. Well -
 
-[00:26:38] Art Bell:  
-Well, you don't like that.
+[00:26:39] Art Bell:  
+You don't like that.
 
 [00:26:40] Caller 4 (John):  
 What about like the weather? Weather control? Because I've
 
 [00:26:45] Art Bell:  
-Well, John. Again, if you can supply some proof, we're okay. How would you like to do it? For example, I live in a very dry area here in the desert. Pick a day, call the rain in. I'll believe.
+Well, John. Again, if you can supply some proof, we're -
+
+[00:26:50] Caller 4 (John):  
+Okay.
+
+[00:26:50] Art Bell:  
+How would you like to do it? For example, I live in a very dry area here in the desert. Pick a day, call the rain in. I'll believe.
 
 [00:26:59] Caller 4 (John):  
 Yeah, you know, I could work. I could try, but I mean, I couldn't guarantee it. But
@@ -782,10 +788,10 @@ Right. Well, it is true we pick up satellites all the time. Now, you know, you g
 Right.
 
 [01:13:25] Seth Shostak:  
-Defense satellite? But keep in mind that you know we're set up to average the signal over seconds or even minutes, really minutes of time. Okay, so we're smearing out the signal over seconds or minutes. We do that once again for the same reason that when you make a time exposure with a camera, you can increase its sensitivity by leaving the shutter open for a long period of time. So we do that. That's typical radio astronomy practice. Actually, you what's called the integration time. You just leave the thing on for a minute and you average the signal over a minute to beat down the noise to get the noise down. But that means all the information has gone away, right? You take an ordinary television signal and it's changing millions of times a second. That's the only way you can you know put pictures up on your screen at 30 frames a second. It's got to put millions of bits per second into your TV. Well, when you average for a second or a minute, you know all those bits get smeared out. So, you know, I don't think the military is terribly worried about us, and we, for our part, we don't, to begin with, we don't have any of the encryption codes or anything like that. I'm sure all this stuff is encrypted, but beyond that, we don't care about any of that. All we want to know is, is this ET, or is it DOD? You know, is it just the -
+Defense satellite? But keep in mind that you know we're set up to average the signal over seconds or even minutes, really minutes of time. Okay, so we're smearing out the signal over seconds or minutes. We do that once again for the same reason that when you make a time exposure with a camera, you can increase its sensitivity by leaving the shutter open for a long period of time. So we do that. That's typical radio astronomy practice. Actually, you what's called the integration time. You just leave the thing on for a minute and you average the signal over a minute to beat down the noise to get the noise down. But that means all the information has gone away, right? You take an ordinary television signal and it's changing millions of times a second. That's the only way you can you know put pictures up on your screen at 30 frames a second. It's got to put millions of bits per second into your TV. Well, when you average for a second or a minute, you know all those bits get smeared out. So, you know, I don't think the military is terribly worried about us, and we, for our part, we don't, to begin with, we don't have any of the encryption codes or anything like that. I'm sure all this stuff is encrypted, but beyond that, we don't care about any of that. All we want to know is, is this ET, or is it DOD? You know, is it just the Air -
 
 [01:14:40] Art Bell:  
-Right? So, how do you rule out DOD?
+Right. So, how do you rule out DOD?
 
 [01:14:43] Seth Shostak:  
 Well, what you do is you look at the way the signal is changing frequency with time. Actually, just is it moving up and down the dial because a satellite that's wheeling overhead? You've seen satellites, of course.
@@ -1025,7 +1031,7 @@ Just a bit.
 Yeah, well, a bit. But in any case, and you find that well, every country has its own way of doing things. They're not all the same. They don't work in lockstep with other countries in general. They will on some issues, and then on other issues, they're not. I would say that the idea of global warming is still met with some skepticism here in this country. I think that's because you know we do like the idea of a certain amount of malevolence from the government. The Americans like that. We're a young country. We've been around for a couple of hundred years, right? You don't find that automatic assumption that the government is somehow you know conspiring against you in Europe, for example. Maybe
 
 [01:30:32] Art Bell:  
-I'll tell you though, it's beginning to move that way in this country. It really is.
+I'll tell you though, it's beginning to move that way in this country. It really is. There's a -
 
 [01:30:36] Seth Shostak:  
 You think there's a certain complacency here?
@@ -1316,7 +1322,7 @@ Well -
 The bottom line on this.
 
 [01:52:50] Art Bell:  
-Wait a minute, satellites. Satellites are pretty much, for the most part, other than Google Earth and a few things like that, they're in the hands of our government.
+Well, wait a minute, satellites. Satellites are pretty much, for the most part, other than Google Earth and a few things like that, they're in the hands of our government.
 
 [01:53:00] Seth Shostak:  
 Exactly, but not always. But not necessarily. Well, not necessarily. Not exclusively our government. They're in the hands of lots of governments.

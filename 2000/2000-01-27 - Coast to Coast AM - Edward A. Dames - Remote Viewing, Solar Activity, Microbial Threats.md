@@ -1164,7 +1164,13 @@ No, I'm not going to be doing this with them in the classroom. It will only be s
 Right.
 
 [01:29:52] Edward A. Dames:  
-I'm turning straight. I'm going back into science and technology again, to because that's where technically remote viewing really succeeds. Diagnosing failures, material failures, accidents, elucidating the causes of diseases. Where, for instance, is the reservoir of Ebola, the reservoir of chickenpox, other viruses? We really shine at this, and that's the kind of.
+I'm turning straight. I'm going back into science and technology again, to because that's where technically remote viewing really succeeds. Diagnosing failures, material failures, accidents, elucidating the causes of diseases. Where, for instance, is the reservoir of Ebola, the reservoir of chikungunya, other-
+
+[01:30:18] Art Bell:  
+Right.
+
+[01:30:18] Edward A. Dames:  
+Other viruses? We really shine at this, and that's the kind of.
 
 [01:30:22] Art Bell:  
 All right, then let's look at a couple of technical type things. One, you have explained several times about TWA 800, the EgyptAir 990 crash. On the other hand, is appears to be extremely politically sensitive. I've seen I don't know how many statements now from our people that seem to want to suggest, look, this was a suicide. It was a suicide, and Egypt kind of got all that turned around for a while, and people backtracked a thousand miles an hour. You could hear the political gears grinding as the statements came out. And you have described for us what you saw occur on EgyptAir nine ninety.

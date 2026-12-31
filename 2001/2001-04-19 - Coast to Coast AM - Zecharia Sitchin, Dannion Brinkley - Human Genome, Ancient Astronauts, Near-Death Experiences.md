@@ -896,7 +896,7 @@ And doing a TV show.
 I know, dying. It's dying.
 
 [00:58:38] Dannion Brinkley:  
-Lost everything, and what I went through in the course of understanding what people go through in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, my- that wasn't a near-death experience. That was a death experience.
+And lost everything, and what I went through in the course of understanding what people go through in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, my- that wasn't a near-death experience. That was a death experience.
 
 [00:59:03] Art Bell:  
 Yeah, a death experience. Now, slow up for a second, Dan. There was a lady who had a tumor in her brain, and 60 Minutes did a piece on it. It was the most amazing thing you ever saw, actually, it was a bulging blood vessel, is what it was, and there was no way they could operate on her because to do so would have killed her.
@@ -2627,7 +2627,13 @@ Okay.
 Okay.
 
 [02:41:15] Art Bell:  
-Okay. Thank you for the call. East of the Rockies, you're on the air with Dannion Brinkley. Good morning.
+Okay.
+
+[02:41:15] Dannion Brinkley:  
+And you have a-
+
+[02:41:15] Art Bell:  
+Thank you for the call. East of the Rockies, you're on the air with Dannion Brinkley. Good morning.
 
 [02:41:19] Caller 3 (Brian):  
 Hi, this is Brian from Fort Smith.
@@ -3350,10 +3356,10 @@ Okay.
 Music therapies. I like Steven Halpern, but-
 
 [03:07:47] Art Bell:  
-Yeah.
+Yeah, it really is-
 
 [03:07:47] Dannion Brinkley:  
-There's a lot of music therapy.
+There's a lot of music-
 
 [03:07:48] Art Bell:  
 Yeah, it would be different for different people, but like gold, there's something inherently spiritual about music. It'll be different things for different people, of course, but music is special in the same way. Oh, almost as gold is.
@@ -3526,8 +3532,11 @@ Hi, this is Dave from Columbia.
 [03:18:56] Art Bell:  
 Hi, Dave.
 
+[03:18:56] Dannion Brinkley:  
+Hi, Dave.
+
 [03:18:56] Caller 11 (Dave):  
-Hi, Dannion.
+Hey, Dannion.
 
 [03:18:58] Dannion Brinkley:  
 How are you?
@@ -3539,10 +3548,16 @@ Fine.
 Thanks for being up, and thanks for calling.
 
 [03:19:02] Caller 11 (Dave):  
-Oh, I work nights. This is what I do. So, nothing going on at the gas station. The reason I'm calling is that I was going to call on that suicide issue, like you were talking about before. However, you kind of answered that. But the other thing I want to ask about is that you say- you said that there was machines in, like, South Africa, and what was the other place that there was in-
+Oh, I work nights. This is what I do. So, nothing going on at the gas station. The reason I'm calling is that I was going to call on that suicide issue, like you were talking about before. However, you kind of answered that. But the other thing I want to ask about is that you say- you said that there was machines in, like, South Africa, and-
+
+[03:19:24] Dannion Brinkley:  
+Yeah.
+
+[03:19:24] Caller 11 (Dave):  
+What was the other place that they were-
 
 [03:19:25] Dannion Brinkley:  
-Germany.
+In Germany.
 
 [03:19:26] Caller 11 (Dave):  
 East Germany, to talk to the other side? Is this true?

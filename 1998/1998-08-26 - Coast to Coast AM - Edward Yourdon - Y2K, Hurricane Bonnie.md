@@ -1199,13 +1199,13 @@ Well, if the toilets not flushing, I mean that I mean I had that experience in 1
 What are you doing in New Mexico for that eventuality?
 
 [01:56:24] Edward Yourdon:  
-I happen to live in an area of New Mexico where every house has its own well. I mean, not for any particular reason; it's just that there's an aquifer that's readily available. I'm in the process of installing solar panels on the roof right now, as well. So
+I happen to live in an area of New Mexico where every house has its own well. I mean, not for any particular reason; it's just that there's an aquifer that's readily available. I'm in the process of installing solar panels on the roof right now, as well.
 
 [01:56:40] Art Bell:  
-You're living-
+So you're living-
 
 [01:56:40] Edward Yourdon:  
-People are doing-
+Which lots of people are doing.
 
 [01:56:41] Art Bell:  
 You're really living what you're preaching, aren't you?
@@ -1388,7 +1388,13 @@ Yes, good morning. Hello, Art and Ed, this is Harry from St. Louis.
 Yes, sir.
 
 [02:10:32] Caller 4 (Harry):  
-I think that my question may have been answered in the beginning of this segment, but I'd like to ask it again anyway, just to make sure I can get some details.
+I think that my question may have been answered in the beginning of this segment, but I'd like to ask it again anyway, just-
+
+[02:10:37] Art Bell:  
+Sure.
+
+[02:10:37] Caller 4 (Harry):  
+To make sure I can get some details.
 
 [02:10:40] Art Bell:  
 Sure.

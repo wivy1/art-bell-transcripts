@@ -295,19 +295,25 @@ I heard. I've heard something like that. There was a man. He may have been in En
 Yes.
 
 [00:28:56] Caller 4:  
-And the minute he woke up, he had a craving for chicken McNuggets and beer. And this was the last meal of the dead teenager. He died
+And the minute he woke up, he had a craving for chicken McNuggets and beer. And this was the last meal of the dead teenager. He died-
 
 [00:29:05] Art Bell:  
-McNuggets
+Oh my god.
 
 [00:29:06] Caller 4:  
-In the car next to him.
+Chicken nuggets in the car next to him.
 
 [00:29:07] Art Bell:  
-Oh my god. Oh my god.
+Oh my god.
 
 [00:29:09] Caller 4:  
-And so I, yeah, I believe it. I. I don't know if that's the seat or if it's one of the seats, or one of maybe one of the access points, or maybe this has always been happening, but like you say with the quickening, maybe 20 years ago this was happening, but the mass consciousness was not able to become aware of this.
+And so I, yeah, I believe it.
+
+[00:29:12] Art Bell:  
+I-
+
+[00:29:12] Caller 4:  
+I don't know if that's the seat or if it's one of the seats, or one of maybe one of the access points, or maybe this has always been happening, but like you say with the quickening, maybe 20 years ago this was happening, but the mass consciousness was not able to become aware of this.
 
 [00:29:31] Art Bell:  
 Dead on. You are absolutely dead on. Thank you very much. Absolutely dead on. What do you, the rest of you, think about that? There is no question that we are affected by electromagnetic energy. We are, in essence, electrical beings. Neurons firing in our brains, impulses sent, for example, so that when we hurt ourselves or burn ourselves, we go out. Well, that's a little electrical signal that was sent. So, would electrical signals be affected by large, changing magnetic or electromagnetic fields? Yes, of course. And again, it translates right back to this incredible story. Could it be that our soul is perhaps even evenly somehow distributed in our entire body? You cannot rule out that possibility. And if that is true, then it gives weight to what 20/20 ran last night and tells us something about the nature of the soul, doesn't it? Or is it some sort of stored genetic memory? I don't know. Fascinating. East of the Rockies, you're on the air. Hi.
@@ -2784,7 +2790,19 @@ Oh, I did. Well, no, I did enjoy. I enjoyed when you were on Dark Skies. You kno
 Yeah, that was cool.
 
 [02:31:12] Caller 30 (Ten):  
-That was cool. But listen, I want to tell you to prove my point. I don't watch Larry King. Tell you anything? You know what I mean.
+That was cool. But listen, I want to tell you to prove my point. I don't watch Larry King.
+
+[02:31:18] Art Bell:  
+Um.
+
+[02:31:19] Caller 30 (Ten):  
+Tell you anything?
+
+[02:31:20] Art Bell:  
+Um, you don't wa-
+
+[02:31:22] Caller 30 (Ten):  
+You know what I mean?
 
 [02:31:23] Art Bell:  
 I watch Larry King about once a year.

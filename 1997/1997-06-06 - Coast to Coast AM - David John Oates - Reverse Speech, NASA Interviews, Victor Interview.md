@@ -32,10 +32,10 @@ Yes.
 What is the conventional explanation for why people stutter?
 
 [00:06:27] David John Oates:  
-Well, it depends. There's many different reasons. I'm actually not an expert on it. I really, you know, I've been concerned with my own unique stutter, which is a hereditary condition. My grandfather stuttered and my father stuttered.
+Well, it depends. There's many different reasons. I'm actually not an expert on it. I really, you know, I've been concerned with my own unique stutter, which is a hereditary condition. My grandfather stuttered and my father stuttered, and-
 
 [00:06:42] Art Bell:  
-And oh, okay. Well, so genetic.
+Oh, okay. Well, so genetic.
 
 [00:06:45] David John Oates:  
 Right. In the case of my family, it was a malformed muscle on the base of the tongue, and my father had an operation in his early preaching years. Dad was a country minister, and after his first two years of giving sermons and stuttering quite severely, he finally went in and got the operation done, and it cured him immediately. I haven't gone that route. I've chosen to use my stutter as a gauge for my self-confidence and the way I'm communicating and my own composure.
@@ -1142,7 +1142,13 @@ No, that's a different that's a different thing. Now this was a burst we think f
 And backwards he says I'm afraid of that. Afraid it's the one. Afraid of that? Afraid of that? I'm a little bit unclear.
 
 [01:20:06] Art Bell:  
-Oh no, it's not. The one. I'm sorry, David. David. David. I'm sorry, I messed up your. No, that's fine. I'll do it again. I'm sure. I'm going to learn to keep my shut. I sit here mind blown at what I'm hearing, and so I tend to obscure the second one. You were on. Do it again.
+Oh no, it's not. The one. I'm sorry, David. David. David. I'm sorry, I messed up your-
+
+[01:20:11] David John Oates:  
+No, that's fine. I'll do it again. I'm sure-
+
+[01:20:14] Art Bell:  
+I'm going to learn to keep my mouth shut. I sit here mind blown at what I'm hearing, and so I tend to obscure the second one. You were on. Do it again.
 
 [01:20:21] David John Oates:  
 Right. Afraid of that. Afraid of that. I'm. Afraid of that. Afraid of that. I'm. Yeah. Yeah. He's afraid. He's afraid that what's the one? Is this an antimatter cloud or is this what? You know. And so you've got to realize with reversals, you're actually getting footnotes from the unconscious. It's probably a far better term than the total truth. You get little snippets of thoughts here and there.
@@ -1654,14 +1660,38 @@ Honestly, Art, I've been sitting on these reversals for three or four days, and 
 [01:53:31] Art Bell:  
 Oh, really?
 
-[01:53:34] David John Oates:  
-Oh, yeah. What kind of? Oh, from concerned friends, primarily. You know, people still in shock about the fire. And, but I mean, this is what reverse speech is all about. It's time. You know, my first public appearances with reverse speech has been to present the theory. In.
+[01:53:33] David John Oates:  
+Oh, yeah.
+
+[01:53:34] Art Bell:  
+What kind of people?
+
+[01:53:35] David John Oates:  
+Oh, from concerned friends, primarily. You know, people still in shock about the fire. And, but I mean, this is what reverse speech is all about. It's time. You know, my first public appearances with reverse speech has been to present the theory. In.
 
 [01:53:48] Art Bell:  
-In other words, you've had these up on your website, so there have been people who have been hearing these right prior to the program, and they were so shocked they said, "You better not play these on the air."
+In other words, you've had these up on your website, so there have been people who have been hearing these-
+
+[01:53:54] David John Oates:  
+Right.
+
+[01:53:55] Art Bell:  
+Prior to the program-
+
+[01:53:56] David John Oates:  
+Right.
+
+[01:53:56] Art Bell:  
+And they were so shocked they said, "You better not play these on the air."
 
 [01:53:59] David John Oates:  
-Exactly correct. But it's time to get the truth out. Reverse speech will help us to uncover all those secrets and all those mysteries that we know is being hidden by the government and by agencies. And I'm sorry, guys, but I'm here. I don't know what else to say on that one. You know. Okay, do we still have time?
+Exactly correct. But-
+
+[01:54:01] Art Bell:  
+Uh-huh.
+
+[01:54:02] David John Oates:  
+It's time to get the truth out. Reverse speech will help us to uncover all those secrets and all those mysteries that we know is being hidden by the government and by agencies. And I'm sorry, guys, but I'm here. I don't know what else to say on that one. You know. Okay, do we still have time?
 
 [01:54:21] Art Bell:  
 Oh, we do, we do, we do.
@@ -1838,10 +1868,10 @@ Really freaky.
 Well, I think it's. It's. I don't think they understand themselves, and what you're getting is their own questions.
 
 [01:59:31] Art Bell:  
-All right, we've got time for one more, I think. Okay,
+All right, we've got time for one more, I think.
 
 [01:59:33] David John Oates:  
-They're talking about asteroids in orbit. You know, they're looking for asteroids.
+Okay. They're talking about asteroids in orbit. You know, they're looking for asteroids.
 
 [01:59:38] Don Savage (recording):  
 Right. What we're doing now is starting on a the right path, which is to catalog and identify all of the Earth-crossing asteroids that that could potentially threaten the Earth. And we think there's probably about 2,000. I believe we have.
@@ -2582,10 +2612,10 @@ This is the CBC Radio Network. I'm Art Bell. Top of the morning, everybody. It's
 Yeah, just one or two more. Before I do, I just want to say that someone by the name of Victor just posted on my website, and I want to read you the post.
 
 [02:41:54] Art Bell:  
-All right.
+All right. What did he say?
 
 [02:41:56] David John Oates:  
-What did he say? Says just because your reverse speech can tell people what's in my head? You will never find out my identity. Take care. You are correct, Art. Most likely, you are making a lot of people angry. Take care, Victor.
+Says just because your reverse speech can tell people what's in my head? You will never find out my identity. Take care. You are correct, Art. Most likely, you are making a lot of people angry. Take care, Victor.
 
 [02:42:11] Art Bell:  
 Yeah, that that sounds like I. I bet that is Victor.

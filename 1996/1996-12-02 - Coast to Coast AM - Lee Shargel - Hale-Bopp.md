@@ -182,7 +182,25 @@ Even I don't know about that one.
 Nobody does. Well, I'm saying nobody. Nobody in the public domain knows about it. That's another satellite that's taking some very interesting pictures out there of Hale-Bopp and some other things.
 
 [00:09:05] Art Bell:  
-Well, let me tell you something else to add to the mystery. As you know, the shuttle is up right now, and they have extended the shuttle's mission by one day. Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that. They don't want anybody going outside. They have nevertheless, they have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
+Well, let me tell you something else to add to the mystery. As you know, the shuttle is up right now.
+
+[00:09:11] Lee Shargel:  
+Right.
+
+[00:09:11] Art Bell:  
+And they have extended the shuttle's mission by one day.
+
+[00:09:15] Lee Shargel:  
+Right.
+
+[00:09:15] Art Bell:  
+Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that.
+
+[00:09:21] Lee Shargel:  
+They don't want anybody going outside.
+
+[00:09:23] Art Bell:  
+They have nevertheless, they have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
 
 [00:09:40] Lee Shargel:  
 Yeah, isn't it interesting that the door doesn't open? It's always open before.
@@ -356,10 +374,22 @@ Well, I must say the photographs of the companion, the object, whatever the hell
 I have 17 of them. It's very clear.
 
 [00:17:12] Art Bell:  
-Photographs.
+Seventeen photographs.
 
 [00:17:13] Lee Shargel:  
-It's very clear that there's an object there. It's not clear what it is, other than that it is an object. It looks like a globe. It may possibly be transparent or have the ability to be transparent, but it is reflecting light, and it's also absorbing light.
+It's very clear that there's an object there. It's not clear what it is,
+
+[00:17:17] Art Bell:  
+Right.
+
+[00:17:17] Lee Shargel:  
+Other than that it is an object. It looks like a globe. It may possibly be transparent or have the ability to be transparent,
+
+[00:17:25] Art Bell:  
+Mm-hmm.
+
+[00:17:26] Lee Shargel:  
+But it is reflecting light, and it's also absorbing light.
 
 [00:17:29] Art Bell:  
 Now, you're saying the exact same things that so many others have, and it's also clear to you that there is an incoming signal with a specific message which we haven't heard before, a greeting and a warning.
@@ -794,7 +824,13 @@ I'm calling from New Haven, Connecticut.
 Well, good morning.
 
 [00:37:30] Caller 8:  
-Good morning to you and to you both. I was just wondering about the crop circle. If they could be also giving the same message that the doctor was.
+Good morning to you and to you both.
+
+[00:37:32] Lee Shargel:  
+Good morning.
+
+[00:37:33] Caller 8:  
+I was just wondering about the crop circle. If they could be also giving the same message that the doctor was.
 
 [00:37:40] Art Bell:  
 Oh, actually, that's that. In a way, that's a very, very good question, Doctor. The crop circle phenomenon. It can't all be Doug and Dave. You say the message coming from this object is mathematical in nature, and a lot of people have looked at crop circles and have seen them as mathematical messages. Any comments?
@@ -917,7 +953,19 @@ Well, it would only it would affect primarily species on the surface. Most of th
 Or underwater,
 
 [00:40:47] Lee Shargel:  
-Or underwater, and they're primarily nocturnal. Oh, and I'm sure that this didn't happen in one day. This happened over a long period of time, and the radiation level built up and became stronger and stronger and stronger. And the result was probably that the dinosaurs couldn't reproduce.
+Or underwater, and they're primarily nocturnal.
+
+[00:40:50] Caller 10 (John):  
+Oh.
+
+[00:40:50] Lee Shargel:  
+And I'm sure that this didn't happen in one day. This happened over a long period of time,
+
+[00:40:56] Caller 10 (John):  
+Is it-
+
+[00:40:56] Lee Shargel:  
+And the radiation level built up and became stronger and stronger and stronger. And the result was probably that the dinosaurs couldn't reproduce.
 
 [00:41:06] Caller 10 (John):  
 Could ever? Could is this like is this radiation wave? How many times does it hit the Earth?

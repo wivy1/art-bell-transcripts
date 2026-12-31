@@ -712,7 +712,13 @@ Yeah. I used to work for him as a technician.
 Did you really?
 
 [00:32:29] Caller 4 (John):  
-And I worked for Heath as a technician. There was another case where you know we worked for Heathkit as a technician. You had to be good. I think you can imagine that because you can imagine what kind of stuff would come in that wouldn't work because it was wired wrong. But not only would it not be
+And I worked for Heath as a technician. There was another case where you know we worked for Heathkit as a technician. You had to be good. I think you can imagine that because you can imagine what kind of stuff would come in that wouldn't work because it was wired wrong. But not only-
+
+[00:32:44] Art Bell:  
+I know.
+
+[00:32:44] Caller 4 (John):  
+Not only would it not be-
 
 [00:32:46] Art Bell:  
 That must have been a really frustrating job.

@@ -687,10 +687,10 @@ All right.
 They can go visit our web page at `www.seismo-watch.com`, and they can leave me or our group a message that they'd like to receive these bulletins.
 
 [00:38:44] Art Bell:  
-All right, but I really, really, really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
+All right, but I really, really, really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960, right?
 
 [00:39:04] Charles Watson:  
-It.
+That's it.
 
 [00:39:04] Art Bell:  
 All right, Charles. I want to thank you for being here, and we're going to all watch this very, very carefully and see where it goes from here, and if it does go from here, we'll have you back on.
@@ -810,13 +810,19 @@ Well, were these, in fact, only people who had had access to the White House, or
 I had heard on the radio today that they included Republicans that were not actively involved in the White House and did not have business.
 
 [00:58:36] Art Bell:  
-Well, then they're in trouble. If that's going to be true, they're in trouble. But I can't say that I've heard that except from you right now. So if that's true, they're really in trouble, and the congressional investigations will be a big problem for them. But let's see if anybody else can confirm that fact. Just sort of a general enemies list with a lot of names in there that would have no relevance to somebody who needed a security clearance for the White House. Interesting. I say, let's dust those papers. Let's get some prints, some latent. First-time caller line, you're on the air. Hi. Turn it off. Yeah,
+Well, then they're in trouble. If that's going to be true, they're in trouble. But I can't say that I've heard that except from you right now. So if that's true, they're really in trouble, and the congressional investigations will be a big problem for them. But let's see if anybody else can confirm that fact. Just sort of a general enemies list with a lot of names in there that would have no relevance to somebody who needed a security clearance for the White House. Interesting. I say, let's dust those papers. Let's get some prints, some latents. First-time caller line, you're on the air. Hi.
+
+[00:59:18] Caller 5 (Valerie):  
+It off.
+
+[00:59:19] Art Bell:  
+Turn it off. Yes.
 
 [00:59:19] Caller 5 (Valerie):  
-I'm talking to my husband.
+Yeah, my- I'm talking to my husband.
 
 [00:59:20] Art Bell:  
-Yes.
+Yes, yes.
 
 [00:59:20] Caller 5 (Valerie):  
 My name's Valerie, and I'm calling from Hayfork, California.
@@ -930,10 +936,10 @@ All right,
 because they were the parents of a neighbor of mine.
 
 [01:02:56] Art Bell:  
-All right. Well, we don't need to go into all right.
+All right. Well, we don't need to go into- All right.
 
-[01:02:58] Caller 5 (Valerie):  
-Drug addict and a narc for the county.
+[01:02:57] Caller 5 (Valerie):  
+Who happened to be a big drug addict and a narc for the county.
 
 [01:03:00] Art Bell:  
 All right. Oh, and a narc.
@@ -1935,10 +1941,10 @@ Yeah, it's better than thinking you're about to become a volcano.
 [01:44:30] Caller 17 (Ralph):  
 Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. And I wanted to bring it to the attention that to everybody's attention that that after an earthquake I do believe that there are gases that are released and the sulfur smell that they had encountered is somewhat similar to what happens after an earthquake in a volcanic area. 
 
-That's one question. Another you know thing that I was thinking about was the church situation. I do believe the government is correct in their does in their belief that there isn't a conspiracy because the situation that I was involved with with the L.A. burnings where the riots became very the L.A.
+That's one question. Another you know thing that I was thinking about was the church situation. I do believe the government is correct in their does in their belief that there isn't a conspiracy because the situation that I was involved with with the L.A. burnings where the riots became very-
 
 [01:45:41] Art Bell:  
-Riots, sir, yeah,
+The L.A. riots, sir, yeah.
 
 [01:45:43] Caller 17 (Ralph):  
 And what the situation is where they retaliated against a lot of the shop owners that were not blacks and saw that they had been rebuilt basically through the government, you know, aids and things like that and loans. I think that it's a possibility. I don't know if you can reflect on this or not, but I think is it a possibility that they are doing it themselves?
@@ -2725,13 +2731,13 @@ Hi there.
 Hi there. I just got in. I didn't hear the first part of your show, but change the subject for a second. What did you think about the Belmont Stakes?
 
 [02:19:32] Art Bell:  
-Well, I thought that I had a caller who called it. Yeah,
+Well, I thought that I had a caller who called it.
 
 [02:19:37] Caller 27:  
-I was listening to that.
+Yeah, I was listening to that.
 
 [02:19:38] Art Bell:  
-Did you put any money on Editor's?
+Did you put any money on Editor's Note?
 
 [02:19:41] Caller 27:  
 No, but I was trying to get through to Art Bell's OTB that same night that he was on, and let him know that I heard him say that I was in horse racing for a few years, and so that caught my ear. I think that was pretty interesting.
@@ -2863,10 +2869,7 @@ Well, I know about triangular things that make no noise, but the one I saw was b
 You're listening to the CBC Radio Network.
 
 [02:26:01] Art Bell:  
-Good morning, everybody. Good to be here. If you'd like to join us online, you're welcome to do so. We're in a chat room on AOL. Just go on AOL and hit keyword and type Art Bell, A R T B E L L, and then go into the Grassy Knoll chat room. There I am. So join us if you will. There is an ongoing discussion of many things in there right now. And east of the Rockies, you're on the air. Good morning. Going once, going twice, gone like the wind. West of the Rockies, you're on the air. Hi.
-
-[02:26:36] Art Bell:  
-Hello there.
+Good morning, everybody. Good to be here. If you'd like to join us online, you're welcome to do so. We're in a chat room on AOL. Just go on AOL and hit keyword and type Art Bell, A R T B E L L, and then go into the Grassy Knoll chat room. There I am. So join us if you will. There is an ongoing discussion of many things in there right now. And east of the Rockies, you're on the air. Good morning. Going once, going twice, gone like the wind. West of the Rockies, you're on the air. Hi. Hello there.
 
 [02:26:37] Caller 29 (Italian Stallion):  
 Yes, hello.

@@ -251,13 +251,19 @@ Well, I tell you, I realize I know that you're a very skeptical person.
 I'm just kidding you, sir. I don't care. I don't agree with everything on the program.
 
 [00:28:49] Caller 3:  
-No, I understand that you don't. But I mean, like, but I you have to be. It's just interesting, you know. You the people that you have on, a lot of you know very smart people,
+No, I understand that you don't. But I mean, like, but I you have to be. It's just interesting, you know. The people that you have on, a lot of, you know, very smart people,
+
+[00:29:01] Art Bell:  
+Unusual-
+
+[00:29:02] Caller 3:  
+Intelligent people,
 
 [00:29:03] Art Bell:  
-Intelligent people. Yes, we have.
+Yes, we have those.
 
 [00:29:03] Caller 3:  
-They have certain views on things, and
+And they have certain views on things, and
 
 [00:29:06] Art Bell:  
 Yes,
@@ -1721,13 +1727,19 @@ Now, I am all in favor of that because the last thing I want to do on a cross-co
 Yeah.
 
 [01:51:12] Brian Walker:  
-So I'm in total favor. I have no problems, and the place where I plan to launch from is a very remote area where there's no, I mean, it's population density of about one person every 500 square miles. But still,
+So I'm in total favor. I have no problems, and the place where I plan to launch from is a very remote area where there's no, I mean, it's population density of about one person every 500 square miles.
 
 [01:51:23] Art Bell:  
-Don't you have to have a license?
+But still, don't you have to have a license?
 
 [01:51:25] Brian Walker:  
-Well, I will apply for a waiver and say, hey, here's where I want to launch. This is where I want to go, and if the FAA determines that my flight will not cause any threat and danger to existing air traffic, then they're compelled to issue me a waiver. The FAA's concern is not for my general health and well-being; it's for the safety of the general public. That's what they're there for.
+Well, I will apply for a waiver and say, hey,
+
+[01:51:27] Art Bell:  
+Okay.
+
+[01:51:28] Brian Walker:  
+Here's where I want to launch. This is where I want to go, and if the FAA determines that my flight will not cause any threat and danger to existing air traffic, then they're compelled to issue me a waiver. The FAA's concern is not for my general health and well-being; it's for the safety of the general public. That's what they're there for.
 
 [01:51:48] Art Bell:  
 Absolutely.
@@ -2285,10 +2297,10 @@ Well, the impact is going to be similar to a skydiver landing.
 Yeah, I did that already, so I knew what that. It's like jumping off a truck at 8 miles an hour or something.
 
 [02:14:28] Brian Walker:  
-Well, not
+Well, now-
 
-[02:14:29] Caller 8:  
-Until our five miles an hour.
+[02:14:28] Caller 8:  
+That's what they tol- or five miles an hour.
 
 [02:14:31] Brian Walker:  
 Right. Well, when I like, I recently took up skydiving because that's part of my training for this, and I've managed just so far have all except one of a stand up landing. The capsule itself does not have landing gear per se, but just before I land, there's a big inflatable bag that comes out from beneath the capsule to absorb the impact

@@ -2255,10 +2255,10 @@ An MHD reactor?
 Mm-hmm.
 
 [02:01:27] David Anderson:  
-No, it's when I said a plasma generator, it's like a plasma generator. Typically, what we do is is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator. You're just
+No, it's when I said a plasma generator, it's like a plasma generator. Typically, what we do is is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator. Uh, but-
 
 [02:01:56] Caller 7 (Anne):  
-Ionizing a gas field.
+You're just ionizing a gas field.
 
 [02:01:58] David Anderson:  
 Ah, yeah, to create the initial power required to open the field. Yes, you could say that simply is that we're using that to ionize it. If you want to say that, the reagent is used mainly to generate the amount of energy we need to open the field.

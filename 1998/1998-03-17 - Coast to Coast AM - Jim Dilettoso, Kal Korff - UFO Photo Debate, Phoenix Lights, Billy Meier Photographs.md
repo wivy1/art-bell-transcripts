@@ -2027,22 +2027,34 @@ I don't know what you're-
 Person who is not a source of authority because his boss is present here in the building right now?
 
 [02:12:22] Kal Korff:  
-Jim, I'm simply telling Art because he may not know and the listeners may not know that Docc Hilford has already done a radio show where he says that about you. And well,
+Jim, I'm simply telling Art because he may not know and the listeners may not know that Docc Hilford has already done a radio show where he says that about you. And-
 
 [02:12:31] Jim Dilettoso:  
-Docc Hilford is is.
+Well, Docc Hilford is-
 
 [02:12:33] Art Bell:  
-Okay, look. Look. Other people may have said something. A newspaper may have said something. I don't know what these people said. I just know, Kal, that you said it. And so I asking you to provide proof that he's swindled. That's such a strong thing to lay on somebody.
+Okay, look. Look. Other people may have said something. A newspaper may have said something. I don't know what these people said. I just know, Kal, that you said it. And so I was asking you to provide proof that he's swindled. That's such a strong thing to lay on somebody.
 
 [02:12:51] Kal Korff:  
-Art, if you look at Ortega's article or whatever the quote was, I think he says basically the same thing. Docc Hilford has said that, and he's laying on the show.
+Art, if you'll look at Ortega's article-
+
+[02:12:54] Art Bell:  
+Ortega's ar-
+
+[02:12:55] Kal Korff:  
+or whatever the quote was, I think he says basically the same thing. Docc Hilford has said that, and he's laying on the show.
 
 [02:13:01] Art Bell:  
-But they're not here right now. No, but you are, Kal. You did say it. Now, now, please. If you call somebody a swindler and or a con artist, you should be able to back it up. Not with what other people have said, but on your own
+But they're not here right now.
+
+[02:13:03] Kal Korff:  
+No, but-
+
+[02:13:03] Art Bell:  
+You are, Kal. You did say it. Now, now, please. If you call somebody a swindler and or a con artist, you should be able to back it up. Not with what other people have said, but on your own steam.
 
 [02:13:19] Kal Korff:  
-Steam. So you're saying eyewitness testimony is not to be relied in this case? Why don't you?
+So you're saying eyewitness testimony is not to be relied in this case? Why don't you?
 
 [02:13:23] Art Bell:  
 I don't have an eyewitness here now, Kal. I have you.
@@ -2050,17 +2062,32 @@ I don't have an eyewitness here now, Kal. I have you.
 [02:13:26] Kal Korff:  
 Oh yeah, but I'm not Docc Hilford, okay?
 
-[02:13:29] Jim Dilettoso:  
+[02:13:27] Art Bell:  
+And you said it.
+
+[02:13:30] Jim Dilettoso:  
 But Docc Hilford was not in the Tony Ortega story.
 
-[02:13:30] Kal Korff:  
-No, but he's been on the air talking about you being a con artist, Jim. And you know that. Hey, I'm just quoting the witness, just like when I interviewed people who were there with Meier Holt's photos.
+[02:13:33] Kal Korff:  
+No, but he's been on the air talking about you being a con artist, Jim. And you know that.
+
+[02:13:37] Jim Dilettoso:  
+His opinion, and his boss-
+
+[02:13:39] Kal Korff:  
+Hey, I'm just quoting the witness, just like when I interviewed people who were there with Meier hoax photos.
+
+[02:13:44] Jim Dilettoso:  
+Email.
 
 [02:13:45] Art Bell:  
-Email. All right.
+All right.
+
+[02:13:46] Kal Korff:  
+Sorry?
 
 [02:13:46] Jim Dilettoso:  
-Sorry, you said court records.
+You said court records.
 
 [02:13:48] Art Bell:  
 All right, gentlemen. On that note, we'll have to hold it. It's the bottom of the hour, and we will continue for another 30 minutes, and then we'll have open lines. So the debate continues between Kal Korff and Jim Dilettoso. I'm Art Bell, and this is Coast to Coast AM.
@@ -2116,17 +2143,32 @@ You did. All right.
 [02:17:58] Jim Dilettoso:  
 Absolutely.
 
-[02:17:59] Kal Korff:  
-All right. Second question would be: why?
+[02:17:59] Art Bell:  
+All right.
+
+[02:18:00] Kal Korff:  
+Second question would be: why?
 
 [02:18:01] Jim Dilettoso:  
 Well, let's go to the Don Ecker show first.
 
 [02:18:04] Kal Korff:  
-Okay. Can we make sure he answers the question?
+Okay. Can we make sure he answers the question why?
 
 [02:18:05] Art Bell:  
-Well, we got a straight answer to the first one. Let's move on now to the second one. When Don the Don Ecker show, go ahead.
+Well, we got a straight an-
+
+[02:18:06] Jim Dilettoso:  
+I'll answer the question.
+
+[02:18:07] Art Bell:  
+We got a straight answer to the first one. Let's move on now to the second one.
+
+[02:18:11] Jim Dilettoso:  
+When D-
+
+[02:18:11] Art Bell:  
+Don, the Don Ecker show, go ahead.
 
 [02:18:13] Jim Dilettoso:  
 When Don Ecker called me and invited me to be on the show, I agreed and came on the show. And the first part of the show where he asked me about my educational background, I said I have a high school diploma. I have over 180 credits in various colleges, and I have no degree. And I've taught at universities and blah blah blah. The first caller in was Kal Korff, who slammed me with this McGill thing. And to excuse the situation and try to cover my tracks, I deliberately said, "Yeah, it's an honorary degree."

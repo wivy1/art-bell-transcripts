@@ -1591,7 +1591,19 @@ And it's kind of odd how it came to me. I was working on a painting that really 
 Yes.
 
 [01:40:55] Caller 20 (Scott):  
-And I was just getting thinking about the idea, and I've been going nuts with all of the Hoagland material that you've been right so graciously giving us right. And I just started to think about the crests, and I'd seen some video on TV where where the I'm sure you've seen it too. Round balls moving incredible speeds, and they're gone.
+And I was just getting thinking about the idea, and I've been going nuts with all of the Hoagland material that you've been-
+
+[01:41:03] Art Bell:  
+Right.
+
+[01:41:03] Caller 20 (Scott):  
+So graciously giving us.
+
+[01:41:06] Art Bell:  
+Right.
+
+[01:41:07] Caller 20 (Scott):  
+And I just started to think about the crafts, and I'd seen some video on TV where where the I'm sure you've seen it too. Round balls moving incredible speeds, and they're gone.
 
 [01:41:19] Art Bell:  
 Absolutely, yes.

@@ -1337,19 +1337,19 @@ Okay. First of all, you write all of your dreams down, and you start to become v
 Oh ho!
 
 [02:07:53] J. Timothy Green:  
-You see what I mean? So it's it just becoming very familiar with your dreams can help you, and then using these dream signs, and there are a number of other techniques that have been found to be very useful, but it's basically getting to know your dreams, becoming familiar with them, analyzing them. I think it's extremely important for people who want to do this to be in a group that meets at least once or twice a week. I'm sorry, once or twice a month.
+You see what I mean? So it's it just becoming very familiar with your dreams can help you, and then using these dream signs, and there are a number of other techniques that have been found to be very useful, but it's basically getting to know your dreams, becoming familiar with them, analyzing them. I think it's extremely important for people who want to do this to be in a group that meets at least once or twice a week. I'm sorry, once or twice a month. And to have-
 
-[02:08:28] Art Bell:  
-And to compare notes.
+[02:08:27] Art Bell:  
+To compare notes.
 
 [02:08:28] J. Timothy Green:  
-I'm sorry, yeah,
+I'm sorry? Yeah.
 
 [02:08:29] Art Bell:  
-Compare notes. Yeah,
+To compare notes, yeah.
 
 [02:08:30] J. Timothy Green:  
-And the only people there are a lot of people who I have worked with. I have led groups, lucid dream groups, and many people catch on very, very quickly. Other people don't quite catch on, and but if you analyze and if you work with them for a while, you can find out why. For instance, as you said in your own case, there's some fears. In my case, there were some belief systems that I had to that were blocking my way. There also are some.
+And the only people- there are a lot of people who I have worked with. I have led groups, lucid dream groups, and many people catch on very, very quickly. Other people don't quite catch on, and but if you analyze and if you work with them for a while, you can find out why. For instance, as you said in your own case, there's some fears. In my case, there were some belief systems that I had to that were blocking my way. There also are some.
 
 [02:09:03] Art Bell:  
 Would that be your traditional academic background as a

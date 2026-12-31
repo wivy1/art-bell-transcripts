@@ -674,7 +674,7 @@ What is it?
 It's trying to gain knowledge
 
 [00:49:27] Art Bell:  
-About your-
+About your own-
 
 [00:49:28] Barbara McBeath:  
 Find out how this supernatural world works.
@@ -1130,13 +1130,19 @@ Yeah.
 How often does more than one recording device pick up the same EVP?
 
 [01:11:16] Brendan Cook:  
-It really is not very often, and the reason is we're normally not next to each other. The one case I can think of, just off the top of my head, in Rawlins Prison in Wyoming, all five of us were in the death house, and we were all recording. The death house is a very, very small, small area, and there was a very loud "get out" that came from just sounded like a gruff old man, and all five people recorded that voice. And
+It really is not very often, and the reason is we're normally not next to each other. The one case I can think of, just off the top of my head, in Rawlins Prison in Wyoming, all five of us were in the death house, and we were all recording. The death house is a very, very small, small area, and there was a very loud "get out" that came from just sounded like a gruff old man, and all five people recorded that voice.
 
 [01:11:47] Barbara McBeath:  
-Also on the video camera, it picked it up.
+And also on the video camera, it picked it up.
 
 [01:11:50] Brendan Cook:  
-Right. So it does happen if we're all next to each other, but we try to spread out and cover as much of the area as we can.
+Right.
+
+[01:11:50] Art Bell:  
+Oh.
+
+[01:11:50] Brendan Cook:  
+So it does happen if we're all next to each other, but we try to spread out and cover as much of the area as we can.
 
 [01:11:56] Art Bell:  
 Okay. Still in the mausoleum. Here comes number 5. What about this one?
@@ -1484,10 +1490,16 @@ No.
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon, so we know that there was a dungeon.
 
 [01:27:29] Brendan Cook (recording):  
-He was an inmate.
+He was an inmate?
 
 [01:27:30] Tina Hill (recording):  
-Yeah. Okay. Four times. Four different times, and he talks about the dungeon, so we know that.
+Yeah.
+
+[01:27:30] Brendan Cook (recording):  
+Okay.
+
+[01:27:31] Tina Hill (recording):  
+Four times. Four different times, and he talks about the dungeon, so we know that.
 
 [01:27:37] Art Bell:  
 My.
@@ -1538,10 +1550,16 @@ No.
 Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [01:28:38] Brendan Cook (recording):  
-He was an inmate.
+He was an inmate?
 
 [01:28:39] Tina Hill (recording):  
-Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
+Yeah.
+
+[01:28:39] Brendan Cook (recording):  
+Okay.
+
+[01:28:40] Tina Hill (recording):  
+Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [01:28:50] Art Bell:  
 That one's awful, guys.
@@ -1697,7 +1715,13 @@ And he doesn't. She doesn't sound very pleased about the whole thing either.
 Well, he wouldn't be. Okay. But you over the years, there's no way you two cannot have concluded something about the nature of the other side after hearing all of these. Truly, I mean, you must have concluded something.
 
 [01:34:27] Barbara McBeath:  
-Well, you're going to get into theology then, you know, and
+Well, you're going to get into theology then,
+
+[01:34:30] Brendan Cook:  
+Yeah.
+
+[01:34:30] Barbara McBeath:  
+You know, and
 
 [01:34:31] Brendan Cook:  
 About all I've concluded is that there is another side. That's it. That's, I mean, our voices that we've recorded range in emotion, what they're saying,
@@ -1823,7 +1847,13 @@ All right, Mike in Auburn, Washington has a question, which I thought was good. 
 No, no, and you know, ultimately, I mean, that form of, like, contemporary information is the ultimate. I mean, if we could record something like that, it would be amazing. We have had cases where we've recorded things we didn't know about,
 
 [01:40:42] Barbara McBeath:  
-Like the plastic eyes. When we were in the mausoleum at one time, we recorded a voice that said "plastic eyes," and they do use plastic eyes on bodies.
+Like the plastic eyes. When we were in
+
+[01:40:44] Brendan Cook:  
+Right.
+
+[01:40:44] Barbara McBeath:  
+The mausoleum at one time, we recorded a voice that said "plastic eyes," and they do use plastic eyes on bodies.
 
 [01:40:53] Art Bell:  
 Oh,
@@ -2092,10 +2122,16 @@ Yes, and there's times that we don't get anything when we go to a location.
 How often? Out of curiosity.
 
 [01:54:55] Brendan Cook:  
-Oh,
+Oh, there's-
 
 [01:54:56] Barbara McBeath:  
-It happens. I mean, you know, I mean, the majority of the time we're pretty lucky, and one of us will record something. You know, but there have been occasions when we've gone to a location that we have recorded EVPs before, and we won't get anything. None of us, you know, will get any kind of recording. So it happens, and I don't know what the conditions are.
+It happens. I mean, you know, I mean, the majority of the time we're pretty lucky, and one of us will record something.
+
+[01:55:02] Brendan Cook:  
+Yeah.
+
+[01:55:02] Barbara McBeath:  
+You know, but there have been occasions when we've gone to a location that we have recorded EVPs before, and we won't get anything. None of us, you know, will get any kind of recording. So it happens, and I don't know what the conditions are.
 
 [01:55:18] Art Bell:  
 Well, on the one hand, you have said in the past that you can get recordings anywhere,
@@ -2323,10 +2359,16 @@ Not really. Not really. That's again, though, a direct response, isn't it? Is th
 Now, and you know what's interesting? Barbara brought this up tonight to me. This was recorded at a-it's a place in Salt Lake called This Is The Place Heritage Park. It was the original Mormon. Well,
 
 [02:08:50] Barbara McBeath:  
-They have a big monument
+They have a big monument thing there.
 
 [02:08:51] Brendan Cook:  
-Thing there, but it was where the Mormons, you know, originally settled in the Salt Lake Valley. And this was recorded in. It was called the Kimball House, which was actually a prophet of the Mormon Church, and it was recorded right next to his first wife's bedroom. Oh, so I mean, take of it what you will. It's obviously a woman's voice, and recorded right next to her bedroom.
+Yeah, but it was where the Mormons, you know, originally settled in the Salt Lake Valley. And this was recorded in. It was called the Kimball House, which was actually a prophet of the Mormon Church, and it was recorded right next to his first wife's bedroom.
+
+[02:09:06] Art Bell:  
+Oh.
+
+[02:09:06] Brendan Cook:  
+So, I mean, take of it what you will. It's obviously a woman's voice, and recorded right next to her bedroom.
 
 [02:09:12] Art Bell:  
 Could be the first wife, then.
@@ -2733,7 +2775,7 @@ Yeah, when you've got a an analog recorder running, there is motor noise, and th
 Yeah, and we always
 
 [02:24:35] Caller 14 (Janie):  
-I've already heard that, but I wondered if I went back to like my grandparents' house. Their house was haunted, and there was a ghost, and he did talk to me.
+I've already heard that, but I wondered if I went back to like my grandparents' house. Their house was haunted, and there was a ghost, and he did talk to me. He called me by name.
 
 [02:24:46] Barbara McBeath:  
 Well, what I would recommend, if you know, you can use anything that'll record sound for recording EVP. But I would recommend that you ask it and invite it to talk with you, just like people. Most people won't butt into conversations without being invited to speak. And also, when you're listening, use headphones to listen. When you get back home to listen to your recording,

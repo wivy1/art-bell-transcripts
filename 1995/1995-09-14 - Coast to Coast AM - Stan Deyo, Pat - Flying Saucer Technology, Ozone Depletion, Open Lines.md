@@ -516,11 +516,14 @@ Yeah, let's let's let's do that. All right, here we go. West of the Rockies, you
 [01:00:22] Caller 1 (Joe):  
 Oh, hi. How's it going?
 
-[01:00:27] Art Bell:  
+[01:00:24] Art Bell:  
 Okay.
 
-[01:00:27] Caller 1 (Joe):  
-All right. My name's Joe. I'm from Ararat, Grampy.
+[01:00:26] Stan Deyo:  
+All right.
+
+[01:00:26] Caller 1 (Joe):  
+My name's Joe. I'm from Arroyo Grande.
 
 [01:00:29] Art Bell:  
 Yes.

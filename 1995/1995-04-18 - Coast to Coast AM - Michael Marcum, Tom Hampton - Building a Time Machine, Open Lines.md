@@ -2208,7 +2208,7 @@ All right, hold on just a moment. We'll be right back to you.
 
 All right, Michael. I would like your reaction to this.
 
-“Art, thanks so much. I've really been tiring of hearing all the crap that's going on in the world: the dollar-yen crisis, the Iran, Russia, China nuclear crisis. Everything in the U.S. is in crisis. The O.J. crisis. It's refreshing not to have to listen to any of it at eleven o'clock tonight. No, instead you've chosen to share with all of us someone near Kansas City, my hometown, who is either truly on the cutting edge or merely yet another deranged madman. I frankly don't care if he is. It's just so nice to hear the tale of somebody's courage and following their intuition and going for their dream. Thank you, Waldo and Tarachibi.”
+“Art, thanks so much. I've really been tiring of hearing all the crap that's going on in the world: the dollar-yen crisis, the Iran, Russia, China nuclear crisis. Everything in the U.S. is in crisis. The O.J. crisis. It's refreshing not to have to listen to any of it at eleven o'clock tonight. No, instead you've chosen to share with all of us someone near Kansas City, my hometown, who is either truly on the cutting edge or merely yet another deranged madman. I frankly don't care if he is. It's just so nice to hear the tale of somebody's courage and following their intuition and going for their dream. Thank you, Waldo in Tehachapi.”
 
 There you are. You're not a deranged madman, are you, Michael?
 

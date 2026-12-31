@@ -1700,10 +1700,10 @@ That's true.
 Have you ever taken with you magnetometers, other instruments that would indicate some sort of paranormal energy?
 
 [01:38:41] Brendan Cook:  
-Well, we do. We take EMF detectors, thermal scanners, the infrared cameras, things like that. And and
+Well, we do. We take EMF detectors, thermal scanners, the infrared cameras, things like that. And-
 
 [01:38:49] Art Bell:  
-How frequently can you correlate the, you know, an EVP with something else?
+And how frequently can you correlate the, you know, an EVP with something else?
 
 [01:38:56] Brendan Cook:  
 Well, put it this way: not as much as we'd like, because we'd like to see the correlation, just to say that's how it's happening.

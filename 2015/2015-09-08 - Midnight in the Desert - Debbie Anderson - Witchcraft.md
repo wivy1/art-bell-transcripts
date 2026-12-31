@@ -674,13 +674,13 @@ I would say yes. In a way, I mean, I cannot compare you and Father Martin, or pe
 I think that's a fair assessment, yes.
 
 [00:41:07] Art Bell:  
-Yeah, it is. People won't like it, you know, making that that analogy. But I think it's a fitting one, and so you're the real thing, and it's a little hard for me to know what to ask a witch. You know, it's funny when Sharon called when we had the trouble. Every phone line in this place lit up people with questions, and so I'm tempted to open the phone lines really early and let people ask questions, if that wouldn't bother you,
+Yeah, it is. People won't like it, you know, making that that analogy. But I think it's a fitting one, and so you're the real thing, and it's a little hard for me to know what to ask a witch. You know, it's funny when Sharon called when we had the trouble. Every phone line in this place lit up people with questions, and so I'm tempted to open the phone lines really early and let people ask questions, if that wouldn't bother you.
 
 [00:41:38] Debbie Anderson:  
-Not at all. Oh no, I'd be glad to. Whatever I can do to serve,
+Not at all. Oh no, I'd be glad to. Whatever I can do to serve, I'm happy to.
 
 [00:41:41] Art Bell:  
-I let me okay. Let me ask this: If somebody came to you, and I'm not suggesting that you do this because I know you don't help people in the same sense or way that that Evelyn Paglini did, but if somebody came to you with a real problem, would you or could you give them advice from the position you're in, or is that something you avoid?
+Let me- Okay. Let me ask this: If somebody came to you, and I'm not suggesting that you do this because I know you don't help people in the same sense or way that that Evelyn Paglini did, but if somebody came to you with a real problem, would you or could you give them advice from the position you're in, or is that something you avoid?
 
 [00:42:08] Debbie Anderson:  
 Oh no, I'm very happy to give people advice.

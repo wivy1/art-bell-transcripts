@@ -1553,10 +1553,16 @@ And as a consequence, we have not even seen Kim Jong Il in the last several mont
 So he's going to get nuclear weapons, and he'd like to sign this treaty with us.
 
 [02:04:31] Michio Kaku:  
-One security blanket.
+He wants security blanket.
 
 [02:04:32] Art Bell:  
-Yeah, of course. Well, so why will we not sign this? I guess if we don't sign, then we get the demonstration I talked about pretty soon.
+Yeah, of course. Well, so-
+
+[02:04:33] Michio Kaku:  
+Right.
+
+[02:04:33] Art Bell:  
+Why will we not sign this? I guess if we don't sign, then we get the demonstration I talked about pretty soon.
 
 [02:04:40] Michio Kaku:  
 Well, I think we should sign. I think we should broker some deal, and I think China is in a good, good position to do that because the North Koreans trust the Chinese, and we can deal with the Chinese because you know, after all, Kmart is flooded with Chinese goods. So I think we're in a situation where the North Koreans will opt for a compromise. They've even said that quote, "Everything is on the table." That's a quote from the North Korean government.

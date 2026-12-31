@@ -551,7 +551,7 @@ Yeah, I guess they're all just sitting off planet watching us.
 Nothing's changed, sir. There are still plenty of sightings. Is it's just that information like that gets pushed way out of the news, and I don't mean a little bit out of the news. I mean all the way out of the news. Generally, even with multitudes of sightings of UFOs, something really exciting, all you get is sort of a kicker story at the end. But since September 11th, the news has been so totally consumed with the tragic events in New York, in Pennsylvania, and Washington. It's just and then the war, and that has been the totality of the news, and everything has been washed away. And of course, UFOs, being at the end of the list anyway, were the very first to go. West of the Rockies, you are on the air. Hello.
 
 [00:31:27] Caller 8:  
-Hi, Bill?
+Hi, Art Bell?
 
 [00:31:28] Art Bell:  
 Yes.
@@ -800,10 +800,34 @@ Well,
 I'm not any sort of a mage.
 
 [00:38:54] Art Bell:  
-Well, all right, but I'd like to see him levitate. That one I'd go for. Sleight of foot. Come on now, sleight of foot. Explain it to me. Since you apparently know how this levitation trick is done, tell me. It's like the Bush energy plan. Come on. Very much. Don't slide back into politics now.
+Well, all right, but I'd like to see him levitate. That one I'd go for. Sleight of foot. Come on now, sleight of foot. Explain it to me. Since you apparently know how this-
+
+[00:39:06] Caller 11 (Tawasi):  
+The Bush-
+
+[00:39:06] Art Bell:  
+Levitation trick is done, tell me.
+
+[00:39:10] Caller 11 (Tawasi):  
+It's like the Bush energy plan.
+
+[00:39:12] Art Bell:  
+Come on.
+
+[00:39:12] Caller 11 (Tawasi):  
+It's very much decep-
+
+[00:39:13] Art Bell:  
+Don't slide back into politics now.
 
 [00:39:15] Caller 11 (Tawasi):  
-Very deceptive. He looks as if he's rising off of the ground and he's just stepping up on his foot. If you look at it on a VCR in slow motion, the guy stands on his toe, and moves his hands and.
+It's very deceptive.
+
+[00:39:16] Art Bell:  
+Yeah.
+
+[00:39:16] Caller 11 (Tawasi):  
+He looks as if he's rising off of the ground and he's just stepping up on his foot. If you look at it on a VCR in slow motion, the guy stands on his toe, and moves his hands and.
 
 [00:39:27] Art Bell:  
 But wait a minute. Levitation would mean feet both come up off the floor and hover in midair. Is that or is that not what happens?
@@ -1046,7 +1070,13 @@ So they get stuck.
 Yeah. That one, I guess, has become so common as to not even be worth including anymore.
 
 [00:48:56] Leland Gregory:  
-Right. I don't include that. Except for I did consider including the one where, when they were destroying, when they were tearing down a building, they found a skeleton. What? Of they found a skeleton of someone that was stuck in one of the air ducts.
+Right. I don't include that. Except for I did consider including the one where, when they were destroying, when they were tearing down a building, they found a skeleton.
+
+[00:49:08] Art Bell:  
+What?
+
+[00:49:08] Leland Gregory:  
+Of- they found a skeleton of someone that was stuck in one of the air ducts.
 
 [00:49:14] Art Bell:  
 You know, you would think that during the period that the body was becoming a skeleton, since it was in an air duct, somebody would have noticed a foul odor.
@@ -4491,7 +4521,13 @@ Oh, there will be.
 Oh yeah, they've already started this morning.
 
 [02:21:27] Art Bell:  
-Yeah, you can depend on it. There will be. It's like they were so important to everybody that I don't even know what to say. Thank you very much, sir. Okay. Take care. It was just it's like a piece of your life is gone. Same thing with Lennon. I-I just went into a deep shock. How could it be? You know, such talented people, so young. There always was the dream, you know, of them getting back together, and there always were the rumors, and it almost happened, you know. But maybe it's as well that it did not. Maybe it never would have been the same. Who knows? Maybe they were wise in the end not to have done that. I don't know. It's almost-it's-it's kind of worth considering a little bit, you know, what somebody like George Harrison means to all of us. And why it rips at us in this manner, and I think it's because music is so much an important part of life. Life would not be the same without music, would it? There wouldn't be the same moments, and the same joy and feeling, and you know, it's just one of those joyful things in life. There's a lot of pain. There's a lot of pain in life. That's what it is. It's a big test, and there's a lot of pain, and music is one of the things that removes that for you. And they were at the very center of the very best that changed everything. Idle thoughts. West of the Rockies, you're on the air. Hello.
+Yeah, you can depend on it. There will be. It's like they were so important to everybody that I don't even know what to say. Thank you very much, sir.
+
+[02:21:42] Caller 12 (Wade):  
+Okay.
+
+[02:21:43] Art Bell:  
+Take care. It was just it's like a piece of your life is gone. Same thing with Lennon. I-I just went into a deep shock. How could it be? You know, such talented people, so young. There always was the dream, you know, of them getting back together, and there always were the rumors, and it almost happened, you know. But maybe it's as well that it did not. Maybe it never would have been the same. Who knows? Maybe they were wise in the end not to have done that. I don't know. It's almost-it's-it's kind of worth considering a little bit, you know, what somebody like George Harrison means to all of us. And why it rips at us in this manner, and I think it's because music is so much an important part of life. Life would not be the same without music, would it? There wouldn't be the same moments, and the same joy and feeling, and you know, it's just one of those joyful things in life. There's a lot of pain. There's a lot of pain in life. That's what it is. It's a big test, and there's a lot of pain, and music is one of the things that removes that for you. And they were at the very center of the very best that changed everything. Idle thoughts. West of the Rockies, you're on the air. Hello.
 
 [02:23:17] Caller 13 (Patrick):  
 Hi.
@@ -4500,7 +4536,13 @@ Hi.
 Now turn your radio off, please.
 
 [02:23:19] Caller 13 (Patrick):  
-Yeah, I hit the power button. It took a minute for it to go off. Yes, sir. Yes, thank you. Yeah, it's off.
+Yeah, I hit the power button. It took a minute for it to go off.
+
+[02:23:23] Art Bell:  
+Yes, sir.
+
+[02:23:23] Caller 13 (Patrick):  
+Yes, thank you. Yeah, it's off.
 
 [02:23:29] Art Bell:  
 Okay. Go ahead.

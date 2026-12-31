@@ -358,7 +358,13 @@ To me, I believe that God allows suffering and pain because we allow our free wi
 So then, are you saying that when bad things happen, it's our free will? When good things happen, it's God's hand intervening.
 
 [00:32:31] Caller 2 (Mike):  
-No, not particularly, and not in good deeds or good ways. I believe that. I mean, give an example. My I have a cousin in Chicago who's on. I mean, who's been having seizures and spells for the last year, and he's been just bedridden, and there's been a lot of grief on my mom's side of the family, especially my aunt because she's the mother of my cousin.
+No, not particularly.
+
+[00:32:33] Art Bell:  
+No?
+
+[00:32:33] Caller 2 (Mike):  
+In good- and not in good deeds or good ways. I believe that. I mean, give an example. My I have a cousin in Chicago who's on. I mean, who's been having seizures and spells for the last year, and he's been just bedridden, and there's been a lot of grief on my mom's side of the family, especially my aunt because she's the mother of my cousin.
 
 [00:32:58] Art Bell:  
 Yes.
@@ -488,16 +494,22 @@ They should not be there.
 And what did they say they thought they were?
 
 [00:37:34] Caller 4 (Grace):  
-They don't know. And before I went and had the MRI done, I was on a ship that had a great big bright light on it, you know, like the-
+They don't know. And before I went and had the MRI done, I was on a ship that had a great big bright light on it, you know, like the operating room.
 
-[00:37:48] Art Bell:  
-Whoa, whoa, whoa, whoa! You were taken aboard a spacecraft.
+[00:37:47] Art Bell:  
+You were- whoa, whoa, whoa, whoa! You were taken aboard a spacecraft.
 
 [00:37:51] Caller 4 (Grace):  
 Yes.
 
 [00:37:53] Art Bell:  
-Uh-huh. This wasn't. Wait a minute! It wasn't a dream.
+Uh-huh.
+
+[00:37:54] Caller 4 (Grace):  
+And I-
+
+[00:37:54] Art Bell:  
+This wasn't- Wait a minute! It wasn't a dream.
 
 [00:37:57] Caller 4 (Grace):  
 No.
@@ -1274,7 +1286,7 @@ Well, it's all right. I mean, you're on the air.
 Well, I'm a first-time caller, and I've been waiting, so I don't want to...
 
 [01:16:22] Art Bell:  
-Here you are. You're on the air. So now's the time.
+Well, here you are. You're on the air. So now's the time.
 
 [01:16:26] Caller 12:  
 Okay. Well, I want to address the question that you posed to the guest that was on last night. You asked him, "Did time exist before the Big Bang?"
@@ -1556,7 +1568,13 @@ This is Ed calling from Toledo.
 Yes, Ed.
 
 [01:34:37] Caller 16 (Ed):  
-Albert Einstein proposed that time and space are closely related, and as we hurtle through the universe in our galaxy, we're constantly moving through the galaxy.
+Albert Einstein proposed that time and space are closely related.
+
+[01:34:43] Art Bell:  
+Uh-huh.
+
+[01:34:44] Caller 16 (Ed):  
+And as we hurtle through the universe in our galaxy, we're constantly moving through the galaxy.
 
 [01:34:52] Art Bell:  
 Indeed, so
@@ -1847,7 +1865,13 @@ Welcome back, creatures of the night. First time call, actually, time traveler l
 Yes, sir.
 
 [01:48:08] Art Bell:  
-Okay. Where and when? How? Why?
+Okay. Where and when?
+
+[01:48:10] Caller 18 (Steve):  
+Well-
+
+[01:48:10] Art Bell:  
+How? Why?
 
 [01:48:11] Caller 18 (Steve):  
 Well, okay. It started in the mid-'80s when I started meeting a bunch of people who told me that I glow for whatever reason.
@@ -1973,7 +1997,7 @@ They have them. You don't.
 As far as I don't know, I never did get them.
 
 [01:51:07] Art Bell:  
-That doesn't seem fair. They've got you taking the pictures, and then they keep pictures. That's not fair.
+Well, that doesn't seem fair. They've got you taking the pictures, and then they keep pictures. That's not fair.
 
 [01:51:12] Caller 18 (Steve):  
 Well, maybe so, but at the time it didn't seem to matter. And finally, I was going down. I'm going to zip through some time here. They told me to go to a park, and I went to this. Involved in this was a girl that was this girl with green eyes, and I told her that she had to stay away from me because I couldn't focus on anything when she was around because she gave me the willies, frankly. So I went out one night by myself without these people, to see what would happen if I went by myself and I took another friend with me,
@@ -2291,10 +2315,10 @@ Well, they wouldn't find that with a telescope.
 Well, maybe not. Maybe not. But a race that sufficiently advantaged, advanced to be able to travel in that manner or communicate in that manner, probably would be capable of creation. Because, dear, we're not that far from that ability ourselves right now. So that'd be a pretty big shock to the religious world, wouldn't it?
 
 [02:06:35] Caller 21:  
-Well, I'm sure it would, but I don't. But
+Well, I'm sure it would, but I don't- I think they'd find a way to-
 
 [02:06:36] Art Bell:  
-So would worm. So would wormwood.
+But so would worm- so would wormwood.
 
 [02:06:39] Caller 21:  
 Yeah.
@@ -2542,11 +2566,14 @@ Right.
 [02:16:13] Caller 22:  
 And there was like a little small. It's like a door. I don't want to call it a door, but it's an open. It really there was nothing there. But it's like a door that you could open and you could walk out. I thought it was a joke.
 
+[02:16:29] Art Bell:  
+Uh-huh.
+
 [02:16:30] Caller 22:  
 And then, again, a flashbulb, bam. I don't remember anything, and I remember people laughing, and that's all I can remember.
 
 [02:16:41] Art Bell:  
-Like, hey, lookie's back! Ha ha.
+Like, hey, look, he's back! Ha ha.
 
 [02:16:43] Caller 22:  
 Yeah, and that was it.
@@ -3203,16 +3230,16 @@ Yeah, they may be making some breakthrough there.
 I wouldn't be surprised.
 
 [02:43:23] Art Bell:  
-All right, well, I appreciate your call. Yeah,
+All right, well, I appreciate your call, and-
 
-[02:43:26] Caller 28 (Jay):  
-I wrote a book on this on the subject of immortality, and
+[02:43:25] Caller 28 (Jay):  
+Yeah, I wrote a book on this on the subject of immortality, and
 
 [02:43:29] Art Bell:  
-You did.
+You did?
 
 [02:43:30] Caller 28 (Jay):  
-On metaphysics, and just a couple of months ago, I finished it and got it printed. And I told George I was going to send him a copy of it. I'll send a holograph copy to you if you'd like.
+Uh-huh, on metaphysics, and it's just a couple of months ago, I finished it and got it printed. And I told George I was going to send him a copy of it. I'll send a holograph copy to you if you'd like.
 
 [02:43:41] Art Bell:  
 I would dearly love that.

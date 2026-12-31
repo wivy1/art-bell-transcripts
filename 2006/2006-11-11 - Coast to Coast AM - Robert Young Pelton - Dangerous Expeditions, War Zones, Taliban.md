@@ -1332,7 +1332,7 @@ I was just in Norway.
 Yeah,
 
 [02:17:10] Robert Young Pelton:  
-It's an extremely wealthy country up there with Equatorial Guinea in terms of per capita wealth, because of the oil there, they tax the bejesus out of the people there, and it's a very mono- sort of, listic society. But they're also very concerned about world events, and the standard of living is very high. It's very expensive, but it's sort of a little oasis. I mean, they don't really have any problems there, and I don't know. It's an interesting place to learn about the world because things are so good there.
+It's an extremely wealthy country up there with Equatorial Guinea in terms of per capita wealth, because of the oil there, they tax the bejesus out of the people there, and it's a very mono- sort of, lithic society. But they're also very concerned about world events, and the standard of living is very high. It's very expensive, but it's sort of a little oasis. I mean, they don't really have any problems there, and I don't know. It's an interesting place to learn about the world because things are so good there.
 
 [02:17:41] Caller 13 (Keith):  
 My ancestry is of Norwegians, so I was just kind of curious because I've never been there. Secondly, and this is a bit of a touchier question. Again, I was talking to the screener, and she thought it was a very touchy subject, and I'll be very as light as I can. But it's regarding race. You said lack of money is a big cause of shootings and violence, and if you look at the rap world, the NFL, and basketball, every day they are in the news for a gun crime.

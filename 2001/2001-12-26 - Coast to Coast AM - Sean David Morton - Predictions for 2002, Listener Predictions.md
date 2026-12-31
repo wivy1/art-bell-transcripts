@@ -1009,10 +1009,10 @@ And then when we realized that the target was a little off and what we were doin
 Well, I gotta say that's laying it on. I mean, if you are sure enough of your talent to come to Vegas and lay down 1,000 bucks every time they spin the wheel, I'm impressed.
 
 [01:05:30] Sean David Morton:  
-Well, it's piece of cake. So, and actually, we would have won twelve, but as I said, we lost the first one. So that was so we were at a thousand and then we pushed one. So, well,
+Well, it's piece of cake. So, and actually, we would have won twelve, but as I said, we lost the first one. So that was so we were at a thousand and then we pushed one. So.
 
 [01:05:36] Art Bell:  
-Then everybody would ask, okay, then if you can do that consistently or even close to consistently, you could be a multi-millionaire, say over a period of a year. So why not go for it?
+Well, then everybody would ask, okay, then if you can do that consistently or even close to consistently, you could be a multi-millionaire, say over a period of a year. So why not go for it?
 
 [01:05:49] Sean David Morton:  
 Well, I'm doing it. It's just once you learn how to do it, it's like I'm not that obsessed with money. It's just not a you know once you actually know how to do it and you realize that you can just kind of pluck it out of the air, and this is like I said, what I try to teach people in all the classes that I'm doing. I actually teach this exact technique.

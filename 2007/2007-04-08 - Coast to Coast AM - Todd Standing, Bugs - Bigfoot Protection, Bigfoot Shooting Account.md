@@ -196,7 +196,7 @@ Good. Hey, I wanted to call to say about Todd Standing.
 Yes.
 
 [00:22:22] Caller 3:  
-I went to his trailer. I'm actually from the same city he's from, and I went to his trailer here, and he promotes it as being a documentary, correct? But when you went to it, like it started off showing the footage and showing the Bigfoot and all that, and then all of a sudden it morphed into this like Blair Witch Project movie. Like, I think he's a hoaxer personally because his documentary morphed into a movie about like these happy-go-lucky twenty-nothing teens that were went into the woods and got lost, and then like a Bigfoot was chasing them or something like that.
+I went to his trailer. I'm actually from the same city he's from, and I went to his trailer here, and he promotes it as being a documentary, correct? But when you went to it, like it started off showing the footage and showing the Bigfoot and all that, and then all of a sudden it morphed into this like Blair Witch Project movie. Like, I think he's a hoaxer personally because his documentary morphed into a movie about like these happy-go-lucky twenty-something teens that were went into the woods and got lost, and then like a Bigfoot was chasing them or something like that.
 
 [00:23:04] Art Bell:  
 Yeah, I haven't had the opportunity. I tried to get on his website, and it was clogged up and didn't come up earlier, so I haven't seen it yet.
@@ -394,7 +394,13 @@ On the flowers. Ah, this has been a good while back. There had been some experim
 Did it work?
 
 [00:30:40] Caller 7:  
-Ah, it was working, but apparently I've never heard any follow-up on it. Of course, maybe the fact was the bees were doing their thing back then, and you know it might have kind of, pardon the pun, died on the vine. But you know this may be time to resurrect some of these wild-haired thoughts, and you know we might gonna need all the help we can get.
+Ah, it was working, but apparently I've never heard any follow-up on it. Of course, maybe the fact was the bees were doing their thing back then, and you know it might have kind of, pardon the pun, died on the vine. But
+
+[00:30:53] Art Bell:  
+Yeah.
+
+[00:30:53] Caller 7:  
+You know this may be time to resurrect some of these wild-haired thoughts, and you know we might gonna need all the help we can get.
 
 [00:31:00] Art Bell:  
 It may be with the bees going wherever they're going away, and with as much trouble as we are having with the world's oceans-in other words, no fish left in 50 years if nothing changes. I mean that's most of the world's food supply, isn't it? That which is pollinated on land, and then of course we've got the sea, or do we?

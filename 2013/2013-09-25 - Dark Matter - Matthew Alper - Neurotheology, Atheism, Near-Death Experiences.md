@@ -1544,16 +1544,31 @@ And I account for that in my chapter, a biohistorical hypothesis that basically 
 And you're claiming that has changed?
 
 [02:15:04] Matthew Alper:  
-No, well, what I'm claiming is there's something. One of the ways that evolution occurs, it either occurs through there's a couple of ways. One is natural selection. So, for instance, it gets cold, and those with the less furry coat die off, and the furrier coats reproduce. So you end up-
+No, well, what I'm claiming is there's something. One of the ways that evolution occurs, it either occurs through there's a couple of ways. One is natural selection. So, for instance, it gets cold, and those with the less furry coat die off, and the furrier coats reproduce. So you end up with-
 
 [02:15:21] Art Bell:  
-Back to - yeah. Earlier, you said we were not evolving.
+Back to the fur-
+
+[02:15:21] Caller 2:  
+Yeah, earlier you said-
+
+[02:15:22] Matthew Alper:  
+Right.
+
+[02:15:22] Caller 2:  
+We were done evolving.
 
 [02:15:24] Matthew Alper:  
-No, that's right.
+No, we're-
+
+[02:15:24] Art Bell:  
+That's right!
+
+[02:15:25] Matthew Alper:  
+We're-
 
 [02:15:25] Art Bell:  
-You did.
+You did!
 
 [02:15:26] Matthew Alper:  
 No, we're not. But there's something called the pioneer effect, which is another way that life evolves. And when you have migrations of small communities, like when like Darwin studied the finches, he found that on all these islands, you had a slight variation of finches, and that's because the pioneer Effect. Let's say five finches fly to another island, start reproducing, based on let's say the genetics of the alpha male. Let's say it is slightly longer tail.

@@ -1683,13 +1683,13 @@ This is Dave in Kansas City, and I'd like to make a statement about some of the 
 Well, that's speculation.
 
 [02:25:20] Caller 9 (Dave):  
-That's true, but I still believe that's what is caused by it because the coincidence is just, to me, is you know just too much.
+That's true, but I still believe that's what is caused by it because the coincidence is just, to me, is you know just too much
 
 [02:25:35] Art Bell:  
-Well, it's an-
+Well, it's an in-
 
 [02:25:36] Caller 9 (Dave):  
-A coincidence, and we're going to see more of this.
+To be a coincidence, and we're going to see more of this.
 
 [02:25:38] Art Bell:  
 Yeah, it is.

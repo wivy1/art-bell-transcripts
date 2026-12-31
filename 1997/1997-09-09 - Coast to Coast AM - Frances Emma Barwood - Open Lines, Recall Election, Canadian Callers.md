@@ -2087,13 +2087,13 @@ Here on the East Coast, we have quite a few strange places. We're not sure if th
 Did you hear the guy who called a little while ago and said he doesn't even look up in the sky because it scares him, and he doesn't believe any of this?
 
 [02:03:44] Caller 23:  
-Well, I see
+Well, he must be from Ontario.
 
 [02:03:45] Art Bell:  
-From Ontario. I think he was,
+I think he was, yeah.
 
 [02:03:46] Caller 23:  
-Yeah. Yeah. Well, they can't see the sky too well there. They got a lot of pollution.
+Yeah. Well, they can't see the sky too well there. They got a lot of pollution.
 
 [02:03:51] Art Bell:  
 Maybe it is true that if you live in a city all your life and you're used to having pollution, that to go, for example, up north, which is what he said, and to suddenly see the open sky would scare you.

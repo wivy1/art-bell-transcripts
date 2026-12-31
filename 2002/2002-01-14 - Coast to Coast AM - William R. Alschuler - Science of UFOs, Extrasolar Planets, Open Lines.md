@@ -1070,7 +1070,13 @@ I have a few friends who worked in the defense industry for a number of years, a
 Do you ever get into the middle of conversations with them where they obviously would prefer not to go there?
 
 [01:04:26] William R. Alschuler:  
-Very rarely. Really rarely. Mostly, you know, if that happens, they're just very straightforward and say, "I can't talk about that." You know.
+Very rarely.
+
+[01:04:28] Art Bell:  
+Yeah.
+
+[01:04:28] William R. Alschuler:  
+Really rarely. Mostly, you know, if that happens, they're just very straightforward and say, "I can't talk about that." You know.
 
 [01:04:34] Art Bell:  
 I see. Fascinating. All right.

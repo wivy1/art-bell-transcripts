@@ -336,10 +336,10 @@ I wanted to talk to you, Art, about something I heard a couple weeks ago on the 
 It does ring a bell.
 
 [00:33:37] Caller 5:  
-Well, they it's the first group I've heard of that is out there, I guess, now to try to keep tabs on the animal right groups and try to get out to people what they're doing. The woman they interviewed talked about. I think she said it was 313 different acts of terrorism in this country, according to FBI files from 77 to 93. And it's something that
+Well, they it's the first group I've heard of that is out there, I guess, now to try to keep tabs on the animal right groups and try to get out to people what they're doing. The woman they interviewed talked about. I think she said it was 313 different acts of terrorism in this country, according to FBI files from 77 to 93. And it's something that you prob-
 
 [00:34:01] Art Bell:  
-You. I mean, the animal rights people breaking into research facilities-that kind of thing.
+I mean, the animal rights people breaking into research facilities-that kind of thing.
 
 [00:34:06] Caller 5:  
 All kind, yeah, arson. I guess all types of things. You probably talked about why the media does not link up the Unabomber with these type of left-wing animal rights environmental groups, like they tried to link up McVeigh with.
@@ -1610,13 +1610,25 @@ Hillary's hotline to the dead. How about that?
 You know, for a woman who's so self-confident and so smart, I'm really surprised how, when she gets in front of grand jury, she tends to forget a lot of things, and now she's apparently not doesn't have as much self-confidence as she I thought, and she needs to consult with people like Eleanor Roosevelt. I don't know.
 
 [01:31:26] Art Bell:  
-It's called grand jury forgetfulness. Common disease.
+It's called
+
+[01:31:27] Caller 26 (Russell):  
+All right.
+
+[01:31:27] Art Bell:  
+Grand jury forgetfulness. It's a common disease.
 
 [01:31:31] Caller 26 (Russell):  
 All right, Art.
 
 [01:31:32] Art Bell:  
-All right, take care. Known to affect brain cells nearly instantaneously, as you turn around and face a grand jury, you know, all the information goes out of your head, and you cannot recall. That is the key operative phrase. If you don't want to say something, you just say, "I don't recall." And if you don't recall, well, you really can't be charged for something you don't recall. And if you don't recall it, then you can't describe it, and you later cannot be shown to be having been untruthful, which would of course land you in jail. So, forgetfulness is a common disease in front of any jury. First-time caller line, you're on the air. Hello.
+All right, take care.
+
+[01:31:33] Caller 26 (Russell):  
+Take care.
+
+[01:31:34] Art Bell:  
+Known to affect brain cells nearly instantaneously, as you turn around and face a grand jury, you know, all the information goes out of your head, and you cannot recall. That is the key operative phrase. If you don't want to say something, you just say, "I don't recall." And if you don't recall, well, you really can't be charged for something you don't recall. And if you don't recall it, then you can't describe it, and you later cannot be shown to be having been untruthful, which would of course land you in jail. So, forgetfulness is a common disease in front of any jury. First-time caller line, you're on the air. Hello.
 
 [01:32:14] Caller 27:  
 Hello, It's good to get you on the air.

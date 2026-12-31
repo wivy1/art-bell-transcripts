@@ -2566,7 +2566,7 @@ I was interested to read about the in the report about the absence of you know S
 Yes.
 
 [01:47:02] Caller 30 (Steve):  
-And in it, it says that you know Cetti is more or less putting a strain on the validity of these landforms in you know three ways. Number one, the Mars messages aren't radio signals, which you know Cetti usually use this for you know you know verification.
+And in it, it says that you know SETI is more or less putting a strain on the validity of these landforms in you know three ways. Number one, the Mars messages aren't radio signals, which you know SETI usually uses for you know you know verification.
 
 [01:47:17] Art Bell:  
 Well, that's the only things that he's doing, sir. They're looking with radio telescopes.
