@@ -758,7 +758,7 @@ You get tremendous strength and flexibility. You get basically about 30 times th
 You betcha.
 
 [01:10:10] Douglas Mulhall:  
-We're starting to talk about something that is practical now. Why is this important? The reason it's important is because right now it costs $10,000 a pound to put material into space, and a space elevator would take it down to $100 a pound.
+We're starting to talk about something that is practical. Now, why is this important? The reason it's important is because right now it costs $10,000 a pound to put material into space, and a space elevator would take it down to $100 a pound.
 
 [01:10:22] Art Bell:  
 Oh, absolutely. Why is it important? My God, if you could take an elevator into geosync orbit, holy mackerel, holy mackerel! That would change everything. To even contemplate something like that is just-it seems like it's totally beyond-and it is beyond anything I understand. But again, so you would have strength, and then what about the weight of such a substance?
