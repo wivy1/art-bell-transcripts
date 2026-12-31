@@ -3091,14 +3091,14 @@ And you think that's what we're hearing?
 [02:42:07] Caller 14:  
 Yeah, I think so. I think they're still caught in the schoolhouse. Maybe were maybe went to school at one time or lived at one time or whatever. I think everybody's got some people just aren't ready to let go. The only way to put it, there's still a presence there, still a soul or different things. I mean, I know.
 
-[02:42:25] Barbara McBeath:  
-Does it bother you at all?
+[02:42:24] Brendan Cook:  
+Does it- does it bother you at all?
 
 [02:42:27] Caller 14:  
 No, it doesn't bother me.
 
-[02:42:28] Barbara McBeath:  
-Okay,
+[02:42:28] Brendan Cook:  
+Okay.
 
 [02:42:28] Caller 14:  
 I think it's fascinating, really.

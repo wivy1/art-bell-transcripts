@@ -665,16 +665,22 @@ Well, I get to it from a connection, a local host connection. You know, I call u
 But I mean, once on the, is it on the web?
 
 [01:14:05] Caller 9 (Paul):  
-Well, actually, the group is on Internet Relay Chat, which is the Internet.
+Well, actually, the group is on Internet Relay Chat,
+
+[01:14:08] Art Bell:  
+Internet.
+
+[01:14:08] Caller 9 (Paul):  
+Which is the Internet.
 
 [01:14:09] Art Bell:  
-IRC.
+IRC, yeah.
 
 [01:14:10] Caller 9 (Paul):  
-Yeah. Yep. IRC. So
+Yep, IRC. And-
 
-[01:14:12] Art Bell:  
-How would they get to it?
+[01:14:11] Art Bell:  
+So how would they get to it?
 
 [01:14:14] Caller 9 (Paul):  
 They connect to a server. The way that I do it is, you know, I just type in server, and then, you know, I think mine goes to Boston University. And, you know, as long once they connect with the server, a screen comes up showing them, you know, the various areas that they can enter. And it's a pretty interesting thing. And but
@@ -1243,13 +1249,10 @@ Ah well, yeah, I had a couple of beers.
 All right, sir, I can tell. I have here what I call my talkaholic meter, and it just took a big jump. People don't believe that. You see, there are more ways to measure one's alcoholic content than you know by going into something. It can even be done over the phone. It's my own personal invention. It's called the talkaholic meter, and so that's right. You've got it. I can tell. West of the Rockies, you're on the air.
 
 [01:45:47] Caller 18:  
-Hello, Art. It's back.
+Hello, Art. Just a sec, let me turn down the radio.
 
 [01:45:50] Art Bell:  
-Turn down the radio. Turn down that radio.
-
-[01:45:53] Art Bell:  
-We'll just wait while he goes about a half mile.
+Turn down that radio. We'll just wait while he goes about a half mile.
 
 [01:45:57] Caller 18:  
 Oh, I'm back.
@@ -1659,10 +1662,10 @@ Any cat that has more than two colors is normally a calico cat, and normally if 
 This cat looks like a marble. You know, with sort of
 
 [02:33:44] Caller 22 (Barb):  
-Sounds pretty.
+It sounds pretty.
 
 [02:33:45] Art Bell:  
-A swirl of color. Oh, it's a very, very pretty cat. There's.
+A swirl of color. Oh, it's a very, very pretty cat. There's no question about it.
 
 [02:33:48] Caller 22 (Barb):  
 I love the way she sounds on the phone.
@@ -1915,10 +1918,19 @@ Well, do you think the Unabomber, since you mentioned it, do you think the Unabo
 No, I think he's a very far right. I think he's a very far left liberal. Interesting thing.
 
 [02:47:45] Art Bell:  
-Oh wait, wait a minute! Hold it! Hold it! You said you think he is a very far left liberal. Is that right?
+Oh wait, wait a minute! Hold it! Hold it! You said you think he is a very far left liberal.
+
+[02:47:48] Caller 25 (Charlie Liberal):  
+Yeah.
+
+[02:47:48] Art Bell:  
+Is that right?
+
+[02:47:49] Caller 25 (Charlie Liberal):  
+Uh-huh.
 
 [02:47:50] Art Bell:  
-Huh. I just wanted to be sure I heard that correctly.
+I just wanted to be sure I heard that correctly.
 
 [02:47:52] Caller 25 (Charlie Liberal):  
 Actually, if you look, if you look at it's very interesting. You know, you look at the very extreme liberals; they're all very intelligent. Whereas the extreme right wingers, you know, you got guys like McVeigh, whose IQ is probably below sea level, says I think it says a lot about political philosophies.
@@ -2128,7 +2140,13 @@ He mentions Britain's Lord Mountbatten made a suggestion investigating these thi
 Yes,
 
 [03:09:59] Caller 27:  
-As a side thing, in some messages to her about royal history, I mentioned Lord Mountbatten's study of this. Right, and they did not ignore the letter. They still wrote back about the main subject.
+As a side thing, in some messages to her about royal history, I mentioned Lord Mountbatten's study of this.
+
+[03:10:05] Art Bell:  
+That's right.
+
+[03:10:06] Caller 27:  
+And they did not ignore the letter. They still wrote back about the main subject.
 
 [03:10:11] Art Bell:  
 If I were to tell you, sir, that I have a security clearance -
@@ -2335,7 +2353,10 @@ Yeah, and you know what it what it does. And if you drink on it, what it does is
 The trouble is that a lot of people who are actually alcoholics have more than just a physical addiction.
 
 [03:19:24] Caller 29 (Kurt):  
-Yeah, it's a psychological addiction as well.
+Yeah, it's a psychological-
+
+[03:19:26] Art Bell:  
+Addiction as well.
 
 [03:19:27] Caller 29 (Kurt):  
 But when you take this pill every day, and if you do drink, you will not feel anything. I was on it for three months, and I haven't drank since February 24th.
@@ -2394,7 +2415,13 @@ Thank you. So I hope it works. You know, they've been looking for that for years
 First-time caller line, you're on the air.
 
 [03:21:41] Caller 30:  
-Yeah, Art. Hello. It's nice to talk to you. You got a great show.
+Yeah, Art?
+
+[03:21:42] Art Bell:  
+Hello.
+
+[03:21:43] Caller 30:  
+It's nice to talk to you. You got a great show.
 
 [03:21:45] Art Bell:  
 Thank you. Where are you?
@@ -2478,10 +2505,7 @@ Well, I'm going to have to go through it now, and I don't want to go through it,
 
 "Art, I just had to contact you about your new cat. The man who called was actually right about his definition of declawing." You know, and on and on, and it's going to go, "Don't declaw your cat." Well, this cat is going to be declawed, front only, and is going to be fixed in whichever way it turns out. We're actually not sure whether Ghost is a boy or a girl yet. That is going to happen. There is going to be a feline leukemia test. There are going to be shots. There is going to be a bath. There is going to be everything you can imagine, and then there's going to be an inside-only cat, and that's the way I do it.
 
-Subject dropped. For those of you who think it's mean and cruel, fine. We're going to have to disagree. But in the morning, I guarantee my Nazi uniform goes on, and I go down to Dr. Mengola, and I give him my kitty, and that's it. And I go down.
-
-[03:29:38] Art Bell:  
-God. And, and so the fight's going to go on, and then I get another one. Says, "Where the heck is it?" Enough already. Tell all of the animal rights activists to. I can't say that on the air. I have a Siamese who's clawless. That's all four paws. She scales fences, catches birds. We're talking some mondo blue jays here, and yes, even squirrels. I've come home to several beheaded squirrels on my front porch. Oh my! So don't let anyone tell you they cannot function properly. And blah, blah. And besides, what's wrong with caring about your furniture anyway? So yeah, I agree with all that. I mean, people disagree violently on this. I know. But I, I, I believe it is my belief that if you do declaw cat front paws only, thank you, you don't let it outside because you are removing its ability to properly defend itself. There is no question about that. But I've got another cat now. Would it be fair for my declawed cat to live in a house with a clawed cat, who would clawed up but good? No, it wouldn't be fair. Would I want to see my furniture shredded? No. Will I let my cat outside? No, I will not. Will it grow up fat, happy, and sassy? Hopefully, yes. My other one has, and as I said earlier, has become very adept with it. So I don't want to hear all this. It's what's going to happen, you know, in the morning. Doctor Mengola gets my cat, and that's it. Then I get him back.
+Subject dropped. For those of you who think it's mean and cruel, fine. We're going to have to disagree. But in the morning, I guarantee my Nazi uniform goes on, and I go down to Dr. Mengele, and I give him my kitty, and that's it. God. And, and so the fight's going to go on, and then I get another one. Says, "Where the heck is it?" Enough already. Tell all of the animal rights activists to. I can't say that on the air. I have a Siamese who's clawless. That's all four paws. She scales fences, catches birds. We're talking some mondo blue jays here, and yes, even squirrels. I've come home to several beheaded squirrels on my front porch. Oh my! So don't let anyone tell you they cannot function properly. And blah, blah. And besides, what's wrong with caring about your furniture anyway? So yeah, I agree with all that. I mean, people disagree violently on this. I know. But I, I, I believe it is my belief that if you do declaw cat front paws only, thank you, you don't let it outside because you are removing its ability to properly defend itself. There is no question about that. But I've got another cat now. Would it be fair for my declawed cat to live in a house with a clawed cat, who would clawed up but good? No, it wouldn't be fair. Would I want to see my furniture shredded? No. Will I let my cat outside? No, I will not. Will it grow up fat, happy, and sassy? Hopefully, yes. My other one has, and as I said earlier, has become very adept with it. So I don't want to hear all this. It's what's going to happen, you know, in the morning. Doctor Mengele gets my cat, and that's it. Then I get him back.
 
 "Dear Art, considering that the quickening is being fueled, if not directly caused, by the world's annual population growth of 90 million, we are trying to support more and more people with a shrinking natural resource base, and true per capita wealth has been slowing and decreasing for years. Ever wonder why it takes two incomes to support most households nowadays? Nothing can grow forever on a finite planet. That includes the economy as well as the population. I think the whole notion that GNP must grow forever, lest we fall behind, is a big part of why life is getting so hectic and dangerous. GNP growth is largely a response to population growth, and neither can continue indefinitely in a finite world." Signed, the Unabomber. No, just kidding. Actually signed Carl, but Carl, I have a feeling that is the psychology of the Unabomber, and I'm not comparing you, Carl, to the Unabomber. I'm just saying I think that's what he thinks.
 

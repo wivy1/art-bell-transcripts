@@ -253,7 +253,7 @@ Well, I was going to say that if you have, if you're going to have Roger Leir on
 All right, I have an idea. I have an idea. Why don't you do this for me? Go find the link you were just talking about, and send it over to `webmaster@artbell.com`. Now, if you do that, Keith will look for the link and put it up on the website. How would that be?
 
 [00:24:32] Caller 5 (Ryan):  
-Sounds good.
+Okay. Sounds good.
 
 [00:24:33] Art Bell:  
 Okay, can you do that?
@@ -658,10 +658,22 @@ Understood. Understood. Okay.
 All right.
 
 [00:46:42] Caller 12:  
-Okay. Yeah, I appreciate everything you're doing, Art. Thank you.
+Okay.
+
+[00:46:43] Art Bell:  
+Thank you very mu-
+
+[00:46:43] Caller 12:  
+Yeah, I appreciate everything you're doing, Art. Thank you.
 
 [00:46:45] Art Bell:  
-Okay. Thank you, my friend, and take care. You know, I guess that said it the way I want to say it. It is sort of subjective. You know, anybody can sort of say they're a psychic, and separating the wheat from the chaff is really a job when it comes to that. You're on the air with Dark Matter and Art Bell. Hi. Hello. I guess I didn't push the button. What a dummy! And now you're on the air. I can tell because you have your radio on. Hello.
+Okay. Thank you, my friend.
+
+[00:46:46] Caller 12:  
+All right.
+
+[00:46:47] Art Bell:  
+And take care. You know, I guess that said it the way I want to say it. It is sort of subjective. You know, anybody can sort of say they're a psychic, and separating the wheat from the chaff is really a job when it comes to that. You're on the air with Dark Matter and Art Bell. Hi. Hello. I guess I didn't push the button. What a dummy! And now you're on the air. I can tell because you have your radio on. Hello.
 
 [00:47:18] Caller 13:  
 Just turned it off. Sorry, Art.
@@ -1518,7 +1530,13 @@ Okay. So they said the missile misfired. All right. So I live in Fountain Hills,
 Right.
 
 [01:32:53] Caller 27 (Lloyd):  
-Okay. So anyway, off to my left is a bunch of balls. I know this sounds stupid, but yellow and green balls. It looked like energy to me, bright and shiny, and all that stuff. Anyway, and then I looked off to the right, and coming up from behind the trees. Of course, this is way beyond the trees, but coming up from behind the trees comes this. I don't know what you'd call it-a craft of some kind-and it's coming up very fast, and it's almost transparent, and it's coming up to the curvature of the earth, and then it starts following the curvature of the earth. Now this thing is huge, and I can't tell you how huge, except when airplanes go over here, they're going over to 32,000 feet. They look like little nothing, like little dots. I'm sure hundreds of them could fit on this thing, without a doubt. So anyway, I could watch this thing from those trees. It went, followed the curvature of the earth, and it went beyond New Mexico because I could see New Mexico because I've seen missile misfirings from White Sands, so I can see that far. At any rate, this thing went over, and I would imagine I saw it for possibly absolute tops five minutes as it went along the curvature of the earth. And at five minutes, it went-I'm going to say-for numbers 1,000 miles that I could see it. So anyway, it's going 12,000 miles an hour, something like that. Now, now that's that's the boring part of the thing. Boring. The thing is, the thing is, where was it built? Why was it built? Did it come out of the ocean when they were giving us all this distractions with the missile misfiring and these green and yellow balls and all that? And where is it going? And where is it going to land if it does land somewhere? And that's the end of my story. And I'm, while I was at 81 years old at that time, I'm not selling a book. All I gain out of this is ridicule from my friends when I told them, "Hey, yeah, okay." So that's probably what I'll get from you too.
+Okay. So anyway, off to my left is a bunch of balls. I know this sounds stupid, but yellow and green balls. It looked like energy to me, bright and shiny, and all that stuff. Anyway, and then I looked off to the right, and coming up from behind the trees. Of course, this is way beyond the trees, but coming up from behind the trees comes this. I don't know what you'd call it-a craft of some kind-and it's coming up very fast, and it's almost transparent, and it's coming up to the curvature of the earth, and then it starts following the curvature of the earth. Now this thing is huge, and I can't tell you how huge, except when airplanes go over here, they're going over to 32,000 feet. They look like little nothing, like little dots. I'm sure hundreds of them could fit on this thing, without a doubt. So anyway, I could watch this thing from those trees. It went, followed the curvature of the earth, and it went beyond New Mexico because I could see New Mexico because I've seen missile misfirings from White Sands, so I can see that far. At any rate, this thing went over, and I would imagine I saw it for possibly absolute tops five minutes as it went along the curvature of the earth. And at five minutes, it went-I'm going to say-for numbers 1,000 miles that I could see it. So anyway, it's going 12,000 miles an hour, something like that. Now, now that's that's the boring part of the thing. Boring. The thing is, the thing is, where was it built? Why was it built? Did it come out of the ocean when they were giving us all this distractions with the missile misfiring and these green and yellow balls and all that?
+
+[01:34:44] Art Bell:  
+Oh, I see.
+
+[01:34:46] Caller 27 (Lloyd):  
+And where is it going? And where is it going to land if it does land somewhere? And that's the end of my story. And I'm, while I was at 81 years old at that time, I'm not selling a book. All I gain out of this is ridicule from my friends when I told them, "Hey, yeah, okay." So that's probably what I'll get from you too.
 
 [01:35:08] Art Bell:  
 No, I won't ridicule you.
@@ -1608,7 +1626,19 @@ Well, anyway, I got about 30 pictures. I've been taking these pictures for the l
 I've been really curious about this whole Planet X thing. I mean, if Planet X was the kind of thing that you could, well, you mentioned, hold your sunglasses up to the camera and then take a picture and see it, a whole planet, you know.
 
 [01:37:50] Caller 28 (Brent):  
-Well, you don't see the whole planet. You just see, you know, it's like a light, you know. I mean, it's really small, but when you take it when you take the picture, you can see that. Now then, then a few months later, which about two or three months ago, I forget what the guy's name, but he said if you take the picture and get there's a dormant sun with it, and so I was look I was thumbing through my pictures that I got, and I can understand where he was talking about the dormant sun because I have about six of them, and you know, and it's up there. All you got to do, and if you want to Google it, go Google and punch in Planet X. It'll tell you all about that, you know.
+Well, you don't see the whole planet. You just see, you know, it's like a light, you know. I mean, it's really small, but when you take it when you take the picture, you can see that. Now then, then a few months later, which about two or three months ago, I forget what the guy's name, but he said if you take the picture and get- There's a dormant sun with it. And so I was thumbing through my pictures that I got, and-
+
+[01:38:14] Art Bell:  
+Uh-huh.
+
+[01:38:14] Caller 28 (Brent):  
+I can understand where he was talking about the dormant sun because I have about six of them, and you know, and it's up there. All you got to do, and if you want to Google it, go Google and punch in Planet X.
+
+[01:38:27] Art Bell:  
+Oh, I know. I know.
+
+[01:38:28] Caller 28 (Brent):  
+It'll tell you all about that, you know, but-
 
 [01:38:29] Art Bell:  
 Oh, I know, and I don't. I'm not buying it. I'm sorry. I've been hearing about Planet X since I could read, and that would be a while. People believing that there is a Planet X, and people like this last gentleman who think that Planet X is just basically sitting there in full view. I'm sorry, sir. I just don't buy it. I just don't buy it. Now, could there be a Planet X that would be a rogue planet and would enter our system and cause havoc? Yes, that's certainly a possibility. Astronomically, it's a possibility. But is there a Planet X just hanging out there in our system right now? No. No, I don't think so. I just don't think so. You're on Dark Matter. Hello.
@@ -2770,7 +2800,19 @@ Exactly.
 Yes, they could, and they have.
 
 [02:55:28] Caller 52 (Ron):  
-Yes, I was talking to someone today about that very thing, about how much wide open space, even here in Tennessee, people think it's all populated. But that's I remember wasn't that up around the Red River Gorge area of Kentucky? So it's not far from here anyway.
+Yes, I was talking to someone today about that very thing, about how much wide open space, even here in Tennessee, people think it's all populated, but-
+
+[02:55:38] Art Bell:  
+No.
+
+[02:55:38] Caller 52 (Ron):  
+But best I remember, wasn't that up around the Red River Gorge area of Kentucky?
+
+[02:55:43] Art Bell:  
+It was.
+
+[02:55:43] Caller 52 (Ron):  
+So it's not far from here anyway.
 
 [02:55:45] Art Bell:  
 It was, sir. Yes, thank you very much. I've got to run. I've got to do a break now. If I don't do a break, we're going to be at the end of the show. So, yes, the answer to that is yes. If I find the opportunity to do a show on feral humans,

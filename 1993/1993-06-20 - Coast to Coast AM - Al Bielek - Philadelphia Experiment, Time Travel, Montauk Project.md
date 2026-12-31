@@ -1625,16 +1625,22 @@ All right, where are you calling from?
 I called earlier from Alaska, but I did have a question.
 
 [02:30:58] Art Bell:  
-All right, now you know one call per customer, folks. So I'm just going to pass that one by. Line three, you're on the air. Hello. Hello, where are you calling from, sir?
+All right, now you know one call per customer, folks. So I'm just going to pass that one by. Line three, you're on the air.
+
+[02:31:04] Caller 20:  
+Hello.
+
+[02:31:05] Art Bell:  
+Hello, where are you calling from, sir?
 
 [02:31:06] Caller 20:  
 I'm calling from San Diego, California.
 
 [02:31:09] Art Bell:  
-All right, fine. That's right by the border,
+All right, fine.
 
-[02:31:11] Caller 20:  
-And I'm not at all skeptical, but please answer these three very brief questions for me. You were about to tell us who shot JFK, and you got interrupted. Please tell us who shot him and why.
+[02:31:10] Caller 20:  
+That's right by the border, and I'm not at all skeptical, but please answer these three very brief questions for me. You were about to tell us who shot JFK, and you got interrupted. Please tell us who shot him and why.
 
 [02:31:21] Art Bell:  
 All right, stop, stop. Who shot JFK? Al.
@@ -1914,7 +1920,7 @@ Okay. Yeah, I've had some problems from the station regarding some involvement h
 All right, good question. Are they ahead of us? Behind us? Where are they?
 
 [02:41:12] Al Bielek:  
-Sorry, what was the?
+I'm sorry, what was the que-
 
 [02:41:13] Art Bell:  
 The Russians, Al. Where are they with these experiments now?

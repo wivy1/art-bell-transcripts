@@ -284,10 +284,10 @@ Hmm.
 The Czechs told the Americans. That is registered on the NBC logs, the nuclear, biological, and chemical logs of Schwarzkopf. Those are in the property or the responsibility of Central Command. He was the commander in chief. Central Command. We have logs showing, and these were previously classified and have been declassified. Logs showing that the Czech alarms were sounding. The American troops were told, "Do not go to MOPP four. Don't worry about it. It's all a mistake." So the Czech alarm- Czechs did go to MOPP four. Now, the New York Times, Phil Shenon in his excellent article that just appeared, stated that the Czechs were in MOPP four and they looked over and saw the military troops unprotected. They asked the question of what is going on, and the American commander said, "We don't want to panic our troops." Now, think about this, America.
 
 [00:31:27] Art Bell:  
-I'm thinking that just appeared in the New York
+I'm thinking.
 
-[00:31:30] Joyce Riley:  
-We're talking about men's lives. We're talking about their future. We're talking about the health now of a country, and we were told, "Don't worry about it. We don't want to scare you." So they didn't go to MOP four. Now the problem is we have Gulf War veterans that did don their MOP four gear and that didn't don their MOP four gear that are sick. But you see, they didn't realize they were exposed to biologicals. Now here's the problem: biologicals, when you take your suit off, they get all over you, but they stay alive.
+[00:31:28] Joyce Riley:  
+That just appeared in the New York Times. We're talking about men's lives. We're talking about their future. We're talking about the health now of a country, and we were told, "Don't worry about it. We don't want to scare you." So they didn't go to MOP four. Now the problem is we have Gulf War veterans that did don their MOP four gear and that didn't don their MOP four gear that are sick. But you see, they didn't realize they were exposed to biologicals. Now here's the problem: biologicals, when you take your suit off, they get all over you, but they stay alive.
 
 [00:32:03] Art Bell:  
 Right.

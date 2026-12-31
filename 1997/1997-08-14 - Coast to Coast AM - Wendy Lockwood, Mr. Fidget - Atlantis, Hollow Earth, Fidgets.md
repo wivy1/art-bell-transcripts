@@ -2403,7 +2403,31 @@ Oh well, you know I don't want to go out usually without 20.
 Yeah, 20 fidgets. That's going to be a healthy night of experience for me. You know I can only make this amazing contact with so many people a day before I burn up. You know.
 
 [02:05:22] Art Bell:  
-Yeah, I understand. I yesterday when they came in, we put them. We of course. Well, actually, I'm not. I don't even know if I'm ready to go into that right now. But cats like fidgets. I can tell you that much. Two of them disappeared, and I thought, oh my god. But it was my cats. Now how they managed to carry away these things, I don't know, but they did. What I would like to do is, I guess, let you talk to my audience and let them ask questions. Let's do it. All right. Listen, everybody. For a little while longer, I'm going to leave this photograph up on the studio cam of the fidgets. I put it up there prior to airtime, and so let's just go to the phone and see what happens. This is just all too weird. West of the Rockies, you're on the air with the fidget guy.
+Yeah, I understand. I- yesterday when they came in, we put them- We, of course-
+
+[02:05:29] Mr. Fidget:  
+Yeah.
+
+[02:05:30] Art Bell:  
+Well, actually, I'm not- I don't even know if I'm ready to go into that right now. But-
+
+[02:05:33] Mr. Fidget:  
+No problem.
+
+[02:05:33] Art Bell:  
+Cats, cats like fidgets. I can tell you that much. Two of them disappeared, and I thought, oh my god.
+
+[02:05:40] Mr. Fidget:  
+Oh.
+
+[02:05:41] Art Bell:  
+But it was my cats. Now how they managed to carry away these things, I don't know, but they did. What I would like to do is, I guess, let you talk to my audience and let them ask questions.
+
+[02:05:53] Mr. Fidget:  
+Let's do it.
+
+[02:05:54] Art Bell:  
+All right. Listen, everybody. For a little while longer, I'm going to leave this photograph up on the studio cam of the fidgets. I put it up there prior to airtime, and so let's just go to the phone and see what happens. This is just all too weird. West of the Rockies, you're on the air with the fidget guy.
 
 [02:06:13] Caller 14:  
 Yes, I have a question.
@@ -2931,16 +2955,16 @@ I can agree, although there have been times in my life when I didn't understand 
 Well, since we're all not like that guy that you're both talking about, yes, we've all done that, huh?
 
 [02:20:38] Mr. Fidget:  
-Yeah.
+Yeah. Today-
 
 [02:20:39] Art Bell:  
-Today, in other words, we're not perfect people.
+Well, in other words, we're not perfect people.
 
 [02:20:41] Caller 16 (Bill):  
-What you two fellows are talking about is moral relativism. Anything goes, and that's the philosophy of Plato. And that is, sir.
+What you two fellows are talking about is moral relativism. Anything goes, and that's the philosophy of Plato. And that is-
 
 [02:20:49] Mr. Fidget:  
-I really appreciate this call, but I want to talk to some of these people that I've met in the last six years that have fidgets out there.
+No, sir. Sir, I really appreciate this call, but I want to talk to some of these people that I've met in the last six years that have fidgets out there.
 
 [02:20:55] Caller 16 (Bill):  
 Oh, I'm sure you do. You don't want to talk about this, do you? You don't want to talk about Christ. You don't want to. Sir,
@@ -4239,15 +4263,21 @@ Okay.
 I'm just calling because this is one of the most interesting shows I've heard, and you have some pretty interesting topics usually.
 
 [03:06:04] Art Bell:  
-Strange.
+Strange show.
 
 [03:06:04] Caller 25 (Brian):  
-And this is just something seems pretty simple it seems, but I'm just kind of still unclear about the fidget, and I was wondering for people that just tuned in if you could.
+And this is just something seems pretty simple, it seems, but-
+
+[03:06:09] Mr. Fidget:  
+Thanks, Bri-
+
+[03:06:09] Caller 25 (Brian):  
+I'm just kind of still unclear about the fidget, and I was wondering for people that just tuned in if you could.
 
 [03:06:14] Mr. Fidget:  
 I'll do it one more time.
 
-[03:06:16] Caller 25 (Brian):  
+[03:06:16] Art Bell:  
 All right.
 
 [03:06:16] Mr. Fidget:  

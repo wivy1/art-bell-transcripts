@@ -29,7 +29,7 @@ Isn't that awesome?
 Um, you know, I guess there was a day some years ago when I would have been quite shocked. But I mean, the discovery of water. The discovery of the basic building blocks for life, and I assume they're talking about small life, microscopic.
 
 [00:06:07] Whitley Strieber:  
-Well, they don't actually know what they're talking about. They're talking about. They're talking about.
+Well, they don't actually know what they're talking about. They're talking about- They're talking about chemicals.
 
 [00:06:14] Art Bell:  
 You want to just let that stand right there, or
@@ -41,7 +41,19 @@ What?
 You want to just let that statement stop and stand right there?
 
 [00:06:21] Whitley Strieber:  
-Well, I. They don't know what they're talking about, but that's what the scientific community does: is they talk about what they don't know. And right now, there are molecules of formaldehyde, ammonia, and benzene turning up in the analysis of the atmosphere by the Mars Express spacecraft,
+Well, I-
+
+[00:06:21] Art Bell:  
+They don't know what they're talking about.
+
+[00:06:22] Whitley Strieber:  
+That's, of course- But that's what the scientific community does: is they talk about what they don't know.
+
+[00:06:27] Art Bell:  
+Yeah.
+
+[00:06:27] Whitley Strieber:  
+And right now, there are molecules of formaldehyde, ammonia, and benzene turning up in the analysis of the atmosphere by the Mars Express spacecraft,
 
 [00:06:44] Art Bell:  
 Mm-hmm.
@@ -254,7 +266,13 @@ Permanent enough for the two of us.
 Exactly, permanent enough for all of us, and it's absolutely urgent at this point that they find out what is going on, and what has gone on in the past. I would say this, in terms of the welfare of mankind, the single most important science right now is paleoclimatology. We have got to figure out how this happened, and to determine whether or not the changes that are taking place in the oceans right now will cause it again. That is essential.
 
 [00:20:06] Art Bell:  
-It is, and we understand so very little of it. What the warning signs would be, if any, and the process that would cause this to ensue, but there must be one because the evidence is there that it did occur. So you think the latest evidence they've discovered, Whitley, will cause them to dig deeper? I don't know. In other words, proceed with the science to find out what happened, so we can understand if it'll happen again.
+It is, and we understand so very little of it. What the warning signs would be, if any,
+
+[00:20:13] Whitley Strieber:  
+If any! Exac-
+
+[00:20:13] Art Bell:  
+And the process that would cause this to ensue, but there must be one because the evidence is there that it did occur. So you think the latest evidence they've discovered, Whitley, will cause them to dig deeper? I don't know. In other words, proceed with the science to find out what happened, so we can understand if it'll happen again.
 
 [00:20:37] Whitley Strieber:  
 Well, I don't know what's going to happen. I the National Oceanic and Atmospheric Administration's budget for paleoclimatology is going to be slashed next year.
@@ -1101,10 +1119,22 @@ That's right.
 update from that. I mean, I don't know some other form of memory, but we are getting pretty close.
 
 [01:23:41] Guillermo Gonzalez:  
-I mean, Ray Kurzweil, for example, the futurist and computer expert, argues that according by using Moore's law of advancement in computer technology, within only a few decades, we will be able to transfer our minds into machines, into-
+I mean, Ray Kurzweil, for example, the futurist and computer expert, argues that according by using Moore's law of advancement in computer technology, within only a few decades, we will be able to transfer our minds into machines, into computers.
 
 [01:24:00] Art Bell:  
-Well, if that should that occur, Professor, would you imagine that it all would be? I mean, we talked about the I a little while ago. If you were to transfer or download the contents of a human brain into an artificial hard drive, would you also be sending the I along with it?
+Well, if that should that occur, Professor, would you imagine that it all would be? I mean, we talked about the I a little
+
+[01:24:11] Guillermo Gonzalez:  
+Yeah.
+
+[01:24:11] Art Bell:  
+While ago. If you were to transfer or download the contents of a human brain into an artificial hard drive,
+
+[01:24:19] Guillermo Gonzalez:  
+Yeah.
+
+[01:24:20] Art Bell:  
+Would you also be sending the I along with it? Or-
 
 [01:24:23] Guillermo Gonzalez:  
 And that's the central question.
@@ -1890,7 +1920,13 @@ With people. I don't want-
 Well, perhaps as a man who believes in God, you'd like to answer?
 
 [02:19:40] Guillermo Gonzalez:  
-Yeah. Well, first of all, let me say with regard to whether we should be more afraid or afraid if we were alone in the galaxy, I'd say we might be more afraid if we weren't alone. First of all, but I'd say look at the evidence for the non-materiality of the soul, or, sorry, of the mind. Say, work by philosopher J.P. Moreland and neuroscientist Eccles, and also the quantum physicists who are convinced about the non-materiality of the soul or of the mind based on quantum physics, on the Copenhagen interpretation.
+Yeah. Well, first of all, let me say with regard to whether we should be more afraid or afraid if we were alone in the galaxy, I'd say we might be more afraid if we weren't alone. First of all, but I'd say look at the evidence for the non-materiality of the soul, or, sorry, of the mind. Say, work by philosopher J.P. Moreland and neuroscientist Eccles, and also the quantum physicists who are convinced about the non-materiality of the soul or of the mind based on quantum physics,
+
+[02:20:16] Art Bell:  
+Mm.
+
+[02:20:16] Guillermo Gonzalez:  
+On the Copenhagen interpretation.
 
 [02:20:17] Art Bell:  
 They talk a lot about non-locality.
@@ -2235,7 +2271,13 @@ For Doctor Gonzalez, I have a question about. You seem to think, and correct me 
 Well, that's just a speculation. I really have no idea how that affect the probability of making the Earth more or less likely to be self-destructed. But I think it improves the odds for survival of the human race if we spread ourselves out.
 
 [02:36:03] Caller 8:  
-Okay. Well, my question specifically is, how does that stand given the precedent that's already here for countries at war to focus on survival? Meaning, if they can survive by retreating, then they should do it. So if we can't hold land here on Earth, but we could hold it on Mars, then why wouldn't we go ahead and blow it up and defeat our enemy?
+Okay. Well, my question specifically is, how does that stand given the precedent that's already here for countries at war to focus on survival? Meaning, if they can survive by retreating, then they should do it. So
+
+[02:36:20] Guillermo Gonzalez:  
+Yeah.
+
+[02:36:20] Caller 8:  
+If we can't hold land here on Earth, but we could hold it on Mars, then why wouldn't we go ahead and blow it up and defeat our enemy?
 
 [02:36:33] Guillermo Gonzalez:  
 Yeah, I don't know if I can. We can play definite or find definite answers to these psychology kind of questions as to what a country might or might not do, you know. Yeah, I don't. I don't want to speculate on that.

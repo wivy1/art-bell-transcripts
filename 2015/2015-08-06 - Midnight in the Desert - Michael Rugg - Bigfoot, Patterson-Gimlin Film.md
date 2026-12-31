@@ -126,8 +126,8 @@ You do hear that thrown around a lot, especially by skeptics. And my question is
 [00:12:44] Art Bell:  
 Well, there's a big Bigfoot Northwest University you could have credential there, right?
 
-[00:12:51] Michael Rugg:  
-That would have been good if I had known about that. Yeah. So, and then I started, of course, purchasing any Bigfoot toy or article that came out. And then you know, in 1961, there was a book written by Ivan Sanderson called "Abominable Snowmen: Legend Come to Life," and that was right at the time that I was starting high school. So during my scholarly years in both high school and college, I attempted to make this a major study. Every chance I got to bring it up and to make it a part of the curriculum that I was undergoing, I would do so. But I got a lot of flack back from the professors.
+[00:12:48] Michael Rugg:  
+Oh, yeah. That would have been good if I had known about that. Yeah. So, and then I started, of course, purchasing any Bigfoot toy or article that came out. And then you know, in 1961, there was a book written by Ivan Sanderson called "Abominable Snowmen: Legend Come to Life," and that was right at the time that I was starting high school. So during my scholarly years in both high school and college, I attempted to make this a major study. Every chance I got to bring it up and to make it a part of the curriculum that I was undergoing, I would do so. But I got a lot of flack back from the professors.
 
 [00:13:33] Art Bell:  
 Oh, I bet you have. In your view, is the Abominable Snowman and Bigfoot the same thing?
@@ -1270,7 +1270,13 @@ I was calling tonight because it's an interesting show.
 Oh yes.
 
 [01:37:01] Caller 3 (Brian):  
-I'm enjoying it, and I wanted to say that George Lucas actually believed in Yeti and Sasquatch, Bigfoot. In Episode Five, he had a Yeti dragging Luke off into a cave, and Sasquatch made an appearance in every one of his shows. You would know him as Chewbacca. You know, so, George Lucas really believed in this himself, and there's a lot of famous people out there that believe in it, as well as a lot of people that you know, like myself and yourself. I enjoyed the show, and I just want to make a shout out to my brother Billy. I'm on the show, bro. This is great, Art. It was awesome being on with you. Thank you for taking my call and good luck, buddy.
+I'm enjoying it, and I wanted to say that George Lucas actually believed in Yeti and Sasquatch, Bigfoot. In Episode Five, he had a Yeti dragging Luke off into a cave, and Sasquatch made an appearance in every one of his shows. You would know him as Chewbacca. You know, so, George Lucas really believed in this himself, and there's a lot of famous people out there that believe in it, as well as
+
+[01:37:38] Art Bell:  
+That's right.
+
+[01:37:38] Caller 3 (Brian):  
+A lot of people that you know, like myself and yourself. I enjoyed the show, and I just want to make a shout out to my brother Billy. I'm on the show, bro. This is great, Art. It was awesome being on with you. Thank you for taking my call and good luck, buddy.
 
 [01:37:52] Art Bell:  
 My first trucker. Thank you. Thank you very much. And I want to note, that not only is the quality of the audio that we get, no matter who it would be, even a trucker, as you just heard, going down the highway, but the intellectual quality of the callers is also really off the charts. So thank you all.
@@ -1581,8 +1587,8 @@ No, just a bunch of boys sitting around laughing and talking, roasting the weeni
 [01:54:58] Art Bell:  
 That's kind of like loud music.
 
-[01:55:00] Michael Rugg:  
-Well, this is one of the things that-
+[01:54:59] Michael Rugg:  
+Yeah. Well, this is one of the things that-
 
 [01:55:01] Caller 9 (John):  
 We started-
@@ -1612,7 +1618,7 @@ Mm-hmm.
 That's generally what it's about. And they will throw a pretty good-
 
 [01:55:39] Caller 9 (John):  
-Tell you-
+I'm gonna tell you-
 
 [01:55:41] Michael Rugg:  
 Go ahead.
@@ -1627,7 +1633,13 @@ Oh.
 Yeah, but did they hit you?
 
 [01:55:54] Caller 9 (John):  
-No. What? They did not.
+No.
+
+[01:55:54] Michael Rugg:  
+What?
+
+[01:55:55] Caller 9 (John):  
+They did not.
 
 [01:55:56] Michael Rugg:  
 No, they never hit you.

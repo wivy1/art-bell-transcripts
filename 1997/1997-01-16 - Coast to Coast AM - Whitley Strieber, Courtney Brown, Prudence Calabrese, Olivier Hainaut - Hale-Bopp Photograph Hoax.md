@@ -424,8 +424,11 @@ Yes, I am.
 [00:45:09] Art Bell:  
 All right. I take it you both were able to hear the information in the first hour.
 
-[00:45:13] Courtney Brown:  
-Yes, I did as well.
+[00:45:13] Whitley Strieber:  
+Yes.
+
+[00:45:14] Courtney Brown:  
+I did as well.
 
 [00:45:15] Art Bell:  
 All right. I think it might be appropriate to start with you, Professor Brown. Do you acknowledge that this photograph is a fraud?
@@ -451,9 +454,19 @@ Now you must understand, Art, that this photograph has nothing to do with anythi
 Well, let's stop there for one second, Doctor. On that same program, the 14th, you made reference to the fact that you also had a top 10 university astronomer.
 
 [00:47:39] Courtney Brown:  
-Now, are we talking about the first?
+Now, are we talking about the first-
 
-We're talking about the first one where I talked about the Hale-Bopp remote viewing sessions. We're talking yes, one in which Prudence was on.
+[00:47:41] Art Bell:  
+We're talking about the program-
+
+[00:47:41] Courtney Brown:  
+About the first one where I talked about the Hale-Bopp remote viewing sessions,
+
+[00:47:44] Art Bell:  
+We're talk- Yes.
+
+[00:47:44] Courtney Brown:  
+or the second one in which Cal- and Prudence was on?
 
 [00:47:47] Art Bell:  
 We're talking about the first one. You made reference to the first one.
@@ -792,11 +805,15 @@ Well, that's tough, Whitley. If you don't agree with me, that's fine. We have to
 What are the reasons?
 
 [00:59:09] Courtney Brown:  
-I just told you. You hardly gave me a chance to say them before. Do you want me to say them?
+I just told you. You hardly gave me a chance to say them before. Do you want me to repeat them?
+
+[00:59:12] Art Bell:  
+Say them? Yeah.
+
+[00:59:13] Courtney Brown:  
+I'll do it.
 
 [00:59:13] Art Bell:  
-Yeah, I'll do it.
-
 Repeat them. You're worried about legal action.
 
 [00:59:16] Courtney Brown:  
@@ -849,22 +866,40 @@ I mean,
 The impression was obvious when both of you, both of you, this is apparently beat-up-Courtney night, and that's okay.
 
 [01:01:24] Art Bell:  
-Oh no, no, no!
+Oh no, no, no! This is
 
 [01:01:25] Courtney Brown:  
-This let me speak, Art.
+Let me speak, Art.
 
 [01:01:26] Art Bell:  
-Get into the truth night.
+getting to the truth night.
 
 [01:01:27] Courtney Brown:  
-Let me speak. I have given you my opinion as soon as I mention that person's name, and I'm not, I'm not, I'm still having difficulty accepting the idea that someone with that type of a reputation would actually do this purposefully. I just am still having trouble with that. And so, until because I know that as soon as I mention his name for whatever reason, his career is seriously damaged. I am not willing to do that, especially at this time.
+Let me speak.
+
+[01:01:28] Art Bell:  
+Speak.
+
+[01:01:28] Courtney Brown:  
+I have given you my opinion as soon as I mention that person's name, and I'm not, I'm not, I'm still having difficulty accepting the idea that someone with that type of a reputation would actually do this purposefully. I just am still having trouble with that. And so, until because I know that as soon as I mention his name for whatever reason, his career is seriously damaged. I am not willing to do that, especially at this time.
 
 [01:01:53] Art Bell:  
-Well, let me tell you something, Courtney. In my opinion, if you don't give his name, then your career is damaged. Then your reputation is damaged.
+Well, let me tell you something, Courtney. In my opinion, if you don't give his name, then your career is damaged. Then your-
 
-[01:02:03] Courtney Brown:  
-In other words, Troy. In other words, Art and Whitley, listen to this. It- this has had an effect on me. It not only lost my sleep, and it has also affected my whole day. This is not a good day, as far as I'm concerned. But the point is, that is my choice. I am taking responsibility for the fact that some information was slipped to me. The reality is, since it was not something that Farsight actually did, since it was not remote viewing, since it was not something that we actually did, we had no business actually talking about it. We had no business actually even accepting it or mentioning it. It wasn't ours. We made that mistake. I should never. I made the mistake of pressuring Prudence to go on the show and actually talk about it. I made the mistake of actually.
+[01:02:01] Courtney Brown:  
+That's my choice.
+
+[01:02:02] Art Bell:  
+Then your reputation is damaged. In other words-
+
+[01:02:04] Courtney Brown:  
+That's my choice, Art.
+
+[01:02:05] Art Bell:  
+In other words, if you-
+
+[01:02:05] Courtney Brown:  
+Art and Whitley, listen to this. It- this has had an effect on me. It not only lost my sleep, and it has also affected my whole day. This is not a good day, as far as I'm concerned. But the point is, that is my choice. I am taking responsibility for the fact that some information was slipped to me. The reality is, since it was not something that Farsight actually did, since it was not remote viewing, since it was not something that we actually did, we had no business actually talking about it. We had no business actually even accepting it or mentioning it. It wasn't ours. We made that mistake. I should never. I made the mistake of pressuring Prudence to go on the show and actually talk about it. I made the mistake of actually.
 
 [01:02:48] Art Bell:  
 Courtney, you got evidence. We've got evidence from this astronomer. Courtney,
@@ -1410,10 +1445,10 @@ Uh huh. All right. This is typical of the faxes coming in. "Art, obviously, Cour
 Art, we've talked about this, but you gave one of your faxes. You want to hear one of mine?
 
 [01:28:03] Art Bell:  
-Yes, sir.
+Yeah, sure.
 
 [01:28:04] Courtney Brown:  
-When they came over just now.
+One that came over just now?
 
 [01:28:05] Art Bell:  
 Go ahead.
@@ -1589,13 +1624,13 @@ All right, what is it?
 I told you. What do you want me to do? Repeat it for the fifth time?
 
 [01:35:34] Art Bell:  
-No. And if you feel that we've covered as much as we can cover,
+No. And if you feel that we've covered as much as we can cover, I-
 
 [01:35:37] Courtney Brown:  
-I really think we have.
+I really think we have. It's time to replay the show.
 
 [01:35:40] Art Bell:  
-It's time to replay the show. All right.
+All right.
 
 [01:35:40] Courtney Brown:  
 And let all the audience know, I take responsibility for being stupid enough to come on the show and talk about somebody else's data. I was duped. I shouldn't have done that. But let everyone know, I am not backing away from the remote viewing data. The remote viewing data is a separate issue, and whoever wanted to get me tried to get me because of that remote viewing data, and your listeners should put two and two together and look at those sessions again.
@@ -1670,7 +1705,11 @@ Yeah, about Professor Brown here. I knew it. I said on your Malachi Martin show,
 [01:40:58] Whitley Strieber:  
 Well, I was treated to a lot of private conversation from Courtney and Prudence, and I have to say that it sounded extremely sincere to me. And I've been in this for so long and seen the way that the debunking and the disinformation work. It's always possible that they are victims of this thing.
 
-Of course it is. It must not be forgotten.
+[01:41:19] Art Bell:  
+Of course it is.
+
+[01:41:20] Whitley Strieber:  
+That must not be forgotten.
 
 [01:41:21] Art Bell:  
 Of course it is. But it is for me impossible to understand why at this point he will not release these rolls of film or seems hesitant to. And I don't know.

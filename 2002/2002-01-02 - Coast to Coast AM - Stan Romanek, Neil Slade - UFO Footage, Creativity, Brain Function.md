@@ -719,7 +719,13 @@ Well, that's easy, stansufo at yahoo dot com. So anybody out there who's either 
 Exactly. Now there are lots of other witnesses. In fact,
 
 [00:37:19] Art Bell:  
-Okay, again, please because of the investigation, we're trying to be sensitive to the investigation. People can see the other witnesses for themselves on the videotape up there on my website right now. Let's not give their name.
+Don't- Okay, again,
+
+[00:37:21] Stan Romanek:  
+Sure.
+
+[00:37:21] Art Bell:  
+Please, because of the investigation, we're trying to be sensitive to the investigation. People can see the other witnesses for themselves on the videotape up there on my website right now. Let's not give their name.
 
 [00:37:34] Stan Romanek:  
 Yes, that's right.
@@ -2300,13 +2306,19 @@ It happens when she's emotionally charged, rather than when she's, you know, jus
 Well, I investigate ghosts a lot, and I talked to a lot of ghost investigators, and every single one of them will tell you that young teenage girls have more incidents of poltergeist activity and a general paranormal activity surrounding them than any other demographic group in the world. Young teenage girls, hormones raging, emotional as hell, just every which way but loose. Right at a certain age, even boys can to some degree empathize with that period of time. And apparently this energy produces paranormal events in the immediate area of these people. You know about that?
 
 [02:22:26] Neil Slade:  
-No, this is the first time I've heard it. It does seem to me more likely that females, being of the, you know, emotional, you know, more nonverbal, right-brained type of.
+No, this is the first time I've heard it. It does seem to me more likely that females, being of the, you know, emotional, you know, more nonverbal, right-brained type of persuasion.
 
 [02:22:41] Art Bell:  
-Well, that's an area you should be looking into.
+Well, that's an area then you should be looking into, trust-
 
 [02:22:43] Neil Slade:  
-Sure, it would be more likely to happen in that those kind of circumstances.
+Sure.
+
+[02:22:44] Art Bell:  
+It-
+
+[02:22:45] Neil Slade:  
+This would be more likely to happen in that those kind of circumstances.
 
 [02:22:49] Art Bell:  
 It would bolster some of your arguments, and what I'm telling you is absolutely true. East of the Rockies, you're on the air with Neil Slade. Hi.

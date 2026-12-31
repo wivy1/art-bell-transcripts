@@ -435,16 +435,28 @@ Yeah, see that and that you know that happens here. That could have very well ha
 I certainly do.
 
 [00:27:48] Albert Taylor:  
-And the Russians, the Soviets, wanted it back, and we did send it back to them after we took the thing apart and blueprinted everything.
+And the Russians, the Soviets, wanted it back.
+
+[00:27:52] Art Bell:  
+Yeah.
+
+[00:27:52] Albert Taylor:  
+And we did send it back to them after we took the thing apart and blueprinted everything.
 
 [00:27:57] Art Bell:  
 Absolutely, and that's of course what they're doing with ours right now.
 
 [00:27:59] Albert Taylor:  
-That may very well be. And to tell you the truth, wouldn't you? Even if you have an agreement, it's a once in a lifetime chance.
+That may very well be. And to tell you the truth, wouldn't you? Even if you have an agreement, it's a once in a lifetime chance to get technology.
 
 [00:28:07] Art Bell:  
-What I said the first night. Absolutely, I'd be in there with more Fujifilm than they could stock in a year.
+What I said the first night. Absolutely, I'd be in there with more Fujifilm-
+
+[00:28:10] Albert Taylor:  
+Yeah.
+
+[00:28:11] Art Bell:  
+Than they could stock in a year.
 
 [00:28:12] Albert Taylor:  
 That's probably what's happening. But before the crew landed, they did destroy a lot of data and equipment.
@@ -2634,7 +2646,19 @@ Yeah, it's a big difference. A dream is something that is fleeting and may you m
 Yeah, yeah, I'll witness that one for you. Wildcard line, you're on the air with Doctor Albert Taylor. Hi.
 
 [02:08:59] Caller 14 (Christopher):  
-Hi. Good morning, Art. Good morning, Albert. This is Christopher calling from Honolulu, Hawaii. Listening to you on KHVH AM 830.
+Hi. Good morning, Art.
+
+[02:09:02] Albert Taylor:  
+Morning.
+
+[02:09:02] Caller 14 (Christopher):  
+Good morning, Albert.
+
+[02:09:03] Albert Taylor:  
+Morning.
+
+[02:09:03] Caller 14 (Christopher):  
+This is Christopher calling from Honolulu, Hawaii. Listening to you on KHVH AM 830.
 
 [02:09:09] Art Bell:  
 Where the stupid time change has cost us an hour.

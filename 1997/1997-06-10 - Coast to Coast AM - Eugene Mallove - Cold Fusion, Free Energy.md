@@ -221,7 +221,13 @@ To murder cold fusion in its cradle.
 [00:33:14] Eugene Mallove:  
 Yes, and it's even worse than that, actually, because prior to that, prior to the disaster of fudging data in the summer of '89, and by the way, publishing it in a journal that was edited by a man who was working under one of the hot fusion laboratory people-that is, under the director of the hot fusion laboratory at MIT-talk about peer review. You know, having sort of pressure put on, there would be no question that this data was going to be published and certified as some sort of peer-reviewed piece of work. You know, it was just incredible. But what they did in the in earlier in the spring of '89 was to tell one of the major newspapers in Boston that they had found Evidence of fraudulent activity on the part of Pons and Fleischmann, and this is what happened.
 
-I well remember the day I was called at midnight by the director of the Plasma Fusion Center, the Hot Fusion Lab at MIT, and he said, "Look, CBS News is telling me that the Boston Herald is going to have this story that says I said that Pons and Fleischmann were possibly guilty of fraud and schlock science, scientific schlock." And of course, at the time of being green and not knowing what was really going on, I respected this professor. I thought that he was probably correct, and the Boston Herald was misinterpreting what he had said. He wanted me to issue a retraction over the AP, UPI and so forth, which I did, of course, not knowing any better at the time, I assumed he was correct and was not deceiving me. Turned out that he was not correct. It turns out that the very words he used against Pons and Fleischmann to plant a story against them and set the F word in motion, the fraud word, became very popular. Then, you know, this report of his behavior was wrong, and he almost got a reporter fired. If that reporter had not had an audio tape of his interview with the director of the Plasma Fusion Center at MIT, that reporter would have been fired on the spot. That was the opening shot, I would say, of the war against Pons and Fleischmann.
+I well remember the day I was called at midnight by the director of the Plasma Fusion Center, the Hot Fusion Lab at MIT, and he said, "Look, CBS News is telling me that the Boston Herald is going to have this story that says I said that Pons and Fleischmann were possibly guilty of fraud and schlock science."
+
+[00:34:38] Art Bell:  
+Wow.
+
+[00:34:38] Eugene Mallove:  
+"Scientific schlock." And of course, at the time of being green and not knowing what was really going on, I respected this professor. I thought that he was probably correct, and the Boston Herald was misinterpreting what he had said. He wanted me to issue a retraction over the AP, UPI and so forth, which I did, of course, not knowing any better at the time, I assumed he was correct and was not deceiving me. Turned out that he was not correct. It turns out that the very words he used against Pons and Fleischmann to plant a story against them and set the F word in motion, the fraud word, became very popular. Then, you know, this report of his behavior was wrong, and he almost got a reporter fired. If that reporter had not had an audio tape of his interview with the director of the Plasma Fusion Center at MIT, that reporter would have been fired on the spot. That was the opening shot, I would say, of the war against Pons and Fleischmann.
 
 [00:35:40] Art Bell:  
 All right, so that war, you think, began not because of some deep dark oil company conspiracy, not at all, but rather a war over funding for alternative energy, hot fusion versus cold fusion. Is that
@@ -482,13 +488,25 @@ Okay. Now, there's another form of nuclear energy that people have known about. 
 An ongoing hot fusion.
 
 [01:07:41] Eugene Mallove:  
-Ongoing hot fusion reaction caused readily by the fact that the sun is enormous. It has gravitational containment of the fusion reaction, and so it burns for billions of years. Not burns literally, but fuses. Hydrogen becomes helium. Okay, helium is a different type of element. There's a change in elements.
+Ongoing hot fusion reaction caused readily by the fact that the sun is enormous. It has gravitational containment of the fusion reaction, and so it burns for billions of years. Not burns literally, but fuses. Hydrogen becomes helium. Okay, helium is a different type of element.
+
+[01:07:59] Art Bell:  
+Right.
+
+[01:07:59] Eugene Mallove:  
+There's a change in elements.
 
 [01:08:01] Art Bell:  
 Right.
 
 [01:08:01] Eugene Mallove:  
-That's fusion. Now, fusion is also used in hydrogen bombs and thermonuclear bombs, the kind we have in our arsenal, the ones that are 1,000 times as powerful as the Hiroshima bomb.
+That's fusion. Now,
+
+[01:08:03] Art Bell:  
+'Kay.
+
+[01:08:03] Eugene Mallove:  
+Fusion is also used in hydrogen bombs and thermonuclear bombs, the kind we have in our arsenal, the ones that are 1,000 times as powerful as the Hiroshima bomb.
 
 [01:08:12] Art Bell:  
 The really big bangs.
@@ -506,13 +524,31 @@ Now that's hot fusion, and the other kind of hot fusion, of course, is what the 
 And to try to contain it, I take it with magnetic fields.
 
 [01:08:38] Eugene Mallove:  
-Magnetic fields and things of this sort. Now, let me just tell you to show how to show what I hope people will perceive as my integrity. I am a man of integrity. I always supported that. I always thought it was a good idea to put research money into that process, even if it were to cost a lot of money.
+Magnetic fields and things of this sort. Now, let me just tell you to show how to show what I hope people will perceive as my integrity. I am a man of integrity. I always supported that. I always thought it was a good idea to put research money into that process,
+
+[01:08:54] Art Bell:  
+Into hot fusion.
+
+[01:08:54] Eugene Mallove:  
+Even if it were to cost a lot of money.
 
 [01:08:55] Art Bell:  
 No, it makes sense.
 
 [01:08:56] Eugene Mallove:  
-If you have a potentially infinite supply of water and energy, certainly it would be wonderful if we could get to the goal.
+Okay, if you have a potentially infinite supply of water,
+
+[01:08:59] Art Bell:  
+Certainly.
+
+[01:08:59] Eugene Mallove:  
+Energy,
+
+[01:09:00] Art Bell:  
+Certainly.
+
+[01:09:00] Eugene Mallove:  
+It would be wonderful if we could get to the goal.
 
 [01:09:03] Art Bell:  
 All right, where are we now, presently, with the hot fusion technology? How I know I've heard reports that they've achieved it for very tiny amounts of instant portions of a second or something or another.
@@ -551,7 +587,13 @@ Yeah, Chernobyl. With the hot fusion process, assuming that you could get a plan
 Mm-hmm.
 
 [01:10:31] Art Bell:  
-Would there be a danger that would exceed the fission process?
+Would there be a danger that would exceed the fission
+
+[01:10:37] Eugene Mallove:  
+Mm-hmm.
+
+[01:10:37] Art Bell:  
+Process?
 
 [01:10:38] Eugene Mallove:  
 No, a hot fusion plant, in the if one were to be built, and I'm sure they will never be built at this point, will would not be danger a danger of meltdown or explosion. There would be highly radioactive materials. That's something that the hot fusion people don't ordinarily advertise.
@@ -983,7 +1025,7 @@ Okay, I cannot comment on that particular episode because I'm not well versed in
 From the vacuum?
 
 [01:36:20] Eugene Mallove:  
-Generating electric power right now. Dr. Paulo and Alexandra Correa have small devices that generate electric power.
+They are generating electric power right now. Dr. Paulo and Alexandra Correa have small devices that generate electric power.
 
 [01:36:28] Art Bell:  
 This goes back. It goes back to Tesla, doesn't it?
@@ -1967,13 +2009,19 @@ Well, Tom Brokaw was interviewing some guy, and he was making comments about rac
 I'm not sure they're exactly the same thing.
 
 [02:44:32] Caller 16:  
-Well, you know, I understand the gist of what he's saying, but
+Well, you know, I understand the gist of what he's saying, but he's unrealistic.
 
 [02:44:34] Art Bell:  
-I understand what he's saying too, and he's full of it. Yeah,
+I understand what he's saying too, and he's full of it.
 
 [02:44:37] Caller 16:  
-I have no problem. You know what? Look at all there is millions of kinds of species of animals. Don't you think humans are the same? There is all kinds of different humans. Big deal, you know. And I am really tired of people trying to tell me how to think.
+Yeah, he's full of it.
+
+[02:44:37] Art Bell:  
+I have no problem.
+
+[02:44:38] Caller 16:  
+You know what? You know what? Look at all there is millions of kinds of species of animals. Don't you think humans are the same? There is all kinds of different humans. Big deal, you know. And I am really tired of people trying to tell me how to think.
 
 [02:44:50] Art Bell:  
 Well, me too. And actually, I don't listen to them anymore. And I suggest to you the same thing.
@@ -2639,10 +2687,10 @@ Ed Storms. He's a retired chemist from Los Alamos.
 Well, first of all, it was not a she. It was a he that I had on.
 
 [03:08:37] Caller 29 (Jim):  
-Well, Ed, with that. Secondly,
+Well, Ed, yeah, would fit that.
 
 [03:08:41] Art Bell:  
-I've never heard of the person you're talking about, so the answer is no.
+Secondly, I've never heard of the person you're talking about, so the answer is no.
 
 [03:08:46] Caller 29 (Jim):  
 Oh, I'm sorry about that. Anyway, he has quite a bibliography of the published materials, and but to get to my main point, I was looking at F. S. Williams' Michael Faraday bibliography, and that led me to the Experimental Researches in electricity and magnetism, and so forth. And Faraday worked, you know, discovered the principles of diamagnetic magnetic materials and the properties they have, and what he would do it would suspend the item that he was investigating on a silk thread. He had a huge electromagnet he made from a large anchor chain link that he had.

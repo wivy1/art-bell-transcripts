@@ -2453,10 +2453,34 @@ And I mean this thing was oh god, it was so scary being inside this thing, and I
 That's right.
 
 [03:23:41] Caller 15 (Chris):  
-Okay. One of the side effects of this is now this is 10 years later. I haven't noticed any strange bumps or growths or anything like that. But I have noticed an enhanced ability, like you know when you pick up the phone before it rings and there and the person you're thinking about's on the other end of the line and that kind of thing going on.
+Okay. One of the side effects of this is now this is 10 years later. I haven't noticed any strange bumps or growths or anything like that.
+
+[03:23:50] Art Bell:  
+Mm-hmm.
+
+[03:23:51] Caller 15 (Chris):  
+But I have noticed an enhanced ability, like you know when you pick up the phone before it rings and there and the person you're thinking about's on the other end of the line and that kind of thing going on.
 
 [03:24:01] Art Bell:  
-Oh yes. Well, precognition. But how can you attribute that to the MRI you had? Did it begin immediately following that?
+Oh yes.
+
+[03:24:02] Caller 15 (Chris):  
+Well, that-
+
+[03:24:02] Art Bell:  
+Precognition. But how can you-
+
+[03:24:04] Caller 15 (Chris):  
+Precognition, but also-
+
+[03:24:05] Art Bell:  
+How can you- yes, but how can you attribute that to the MRI you had?
+
+[03:24:09] Caller 15 (Chris):  
+Well, I-
+
+[03:24:09] Art Bell:  
+Did it begin immediately following that?
 
 [03:24:10] Caller 15 (Chris):  
 I'm saying since then there's been throughout my life, you know at random you might have an occasion you know where something like that would happen and you say well that was just a coincidence or whatever.

@@ -452,7 +452,7 @@ I'm calling from Edmonton, Alberta, Canada.
 Oh yes, sir.
 
 [00:52:09] Caller 6:  
-I just thought I'd bring something to your attention. I can't call on east of the Rockies anymore. It's not available in my calling area.
+I just thought I'd bring something to your attention. I can't call on east of the Rockies anymore. Not available in my calling area.
 
 [00:52:15] Art Bell:  
 Oh well, then you'll be able to call on west of the Rockies.
@@ -1291,8 +1291,14 @@ All right, thanks.
 [01:43:46] Caller 17:  
 That's what you get your job for.
 
-[01:43:48] Art Bell:  
-Thank you, Mister. That's a good point. Hired to talk, born to talk. So now I don't think anybody's done those numbers, but now that you've said it, somebody will.
+[01:43:49] Art Bell:  
+Well-
+
+[01:43:49] Caller 17:  
+Take care, mister.
+
+[01:43:50] Art Bell:  
+That's a good point. Hired to talk, born to talk. So now I don't think anybody's done those numbers, but now that you've said it, somebody will.
 
 "Dear Art, what if Bill Clinton ever exhales? Al Gore, what if Al Gore ever gets an original thought or even a personality? What if Hillary Clinton ever tells the truth? What if we ever find an honest politician?" Wow, that's from Nora down in San Diego. Thanks, Nora.
 
@@ -1943,16 +1949,10 @@ Well, thank you. I just kind of wanted to comment on the, what you call the quic
 Yes, sir.
 
 [02:12:23] Caller 27:  
-I believe it'd be better named as maybe the tribulation,
+I believe it'd be better named as maybe the tribulation, maybe possibly.
 
 [02:12:27] Art Bell:  
-Maybe
-
-[02:12:27] Caller 27:  
-Possibly.
-
-[02:12:28] Art Bell:  
-Maybe possibly.
+Well, maybe possibly.
 
 [02:12:29] Caller 27:  
 Yeah.

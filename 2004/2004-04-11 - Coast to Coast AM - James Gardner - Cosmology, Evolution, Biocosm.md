@@ -236,7 +236,7 @@ No, I don't. He was planning on coming back. The reason why I called is that som
 Yes.
 
 [00:20:34] Caller 5 (Thomas):  
-And if any of the viewers would know how to contact,
+And if any of the viewers would know how to contact 'em-
 
 [00:20:36] Art Bell:  
 We only have listeners. We're radio, not TV.
@@ -503,13 +503,19 @@ I think so, especially with the situation. I mean, we're talking maybe hundreds 
 Well, it's going to be kind of fun tonight, as you know. My guest is going to be talking about the fact that he has concluded that we were designed, that everything for us was designed by a superintelligent being or beings. Now, this is going to be fun.
 
 [00:34:06] Caller 9 (Derek):  
-Yes, I'm looking forward to it. By the way,
+Yes, I'm looking forward to it, by the way.
 
 [00:34:07] Art Bell:  
-Yes, so am I. All right, take care.
+Yeah, so am I.
+
+[00:34:08] Caller 9 (Derek):  
+Very much.
+
+[00:34:08] Art Bell:  
+All right, take care.
 
 [00:34:09] Caller 9 (Derek):  
-Thank you.
+Thank you, sir.
 
 [00:34:10] Art Bell:  
 It should be quite interesting, and there's two really main tacks you can take. One that we were intelligently designed, and every little detail designed for our comfort and pleasure here on Earth, or it seems that way. Or that we did come from the mud puddle, wiggled our way out, began to breathe, right, and came forth, and that everything around us is simply it appears to be perfect, it looks to be perfect put here for our very existence. But you know, other another argument certainly would be that evolution itself, the process of evolution, ensured that everything was perfect, and did it would it not have evolved in this manner, we wouldn't be here. Did I say what I wanted to say? Not really. It's really hard to put into words. I guess that the process of evolution would make it appear as though everything were perfectly placed because it could be no other way. Otherwise, yes, we would not be here. First-time caller line, you're on the air. Hi.
@@ -2596,8 +2602,8 @@ Wow.
 [02:46:48] Caller 28 (William):  
 And I'm currently ranked up there with Plato and the Socrates. I have a PhD in metaphysical philosophy.
 
-[02:46:58] Art Bell:  
-Then well, okay, then maybe he's making the case, James, that this change that you're expecting, maybe will is there a possibility that we'll be surprised that it will not come from manipulation of our genetic structure? It will not come from anything we do by digging inside our own psyches, but rather the change will just be some natural evolutionary surprise.
+[02:46:57] Art Bell:  
+Mm-hmm. Then- well, okay, then maybe he's making the case, James, that this change that you're expecting, maybe will is there a possibility that we'll be surprised that it will not come from manipulation of our genetic structure? It will not come from anything we do by digging inside our own psyches, but rather the change will just be some natural evolutionary surprise.
 
 [02:47:28] James Gardner:  
 That's possible. I mean, you have, for instance, you have every three or four hundred years you have an individual like Isaac Newton or Albert Einstein, who is who suddenly appears that can an individual like that can only be characterized as a mutant.

@@ -587,10 +587,10 @@ Yeah.
 I've been doing this about 12 years. My prediction is this: between the bird flu, possibility of blackouts, like the global superstorm that you guys have been talking about, I am telling you now that it starts tomorrow, it lasts for 18 days, and it's over March 5th. It is five planets that intersect at 13 degrees. It's statistically highly improbable. If you'll go on the internet and just do a basic search, you will come up with a whole. You will be able to basically verify what I'm saying.
 
 [00:40:30] Art Bell:  
-All right. So
+All right. So look out. Look out.
 
-[00:40:31] Caller 9:  
-Look out. Look out. Trying to put an all points bulletin out, and I can't believe nobody's called.
+[00:40:32] Caller 9:  
+Trying to put an all points bulletin out, and I can't believe nobody's called.
 
 [00:40:35] Art Bell:  
 Well, you just did. The next 18 days, look out, right?
@@ -1196,7 +1196,13 @@ Yes, these are we're beginning to exhibit pre-extinction human pre-extinction be
 You, however, blame it on no doubt angels.
 
 [01:31:17] Aaron C. Donahue:  
-No, I don't blame the angels. Don't do that sort of thing. No, in fact, demons don't do it either.
+No, I don't blame- the angels don't do that sort of thing.
+
+[01:31:20] Art Bell:  
+Hmm.
+
+[01:31:21] Aaron C. Donahue:  
+No, in fact, demons don't do it either.
 
 [01:31:23] Art Bell:  
 Oh,
@@ -1556,7 +1562,7 @@ You know, in a lot of ways, if I were to take just a few of the words you use, l
 Really?
 
 [02:06:19] Art Bell:  
-You'd be yeah, really. Well, maybe a psychic, you know, kind of religious guy.
+You'd be yeah, really. Well, maybe a psychic, you know, kind of religious guy, but I mean-
 
 [02:06:25] Aaron C. Donahue:  
 Very passionate about our children and our future, and our only chance is to do this. I'm risking my life to do it. I are I could be put yourself in my shoes. I can see lottery numbers. Why, why don't I just buy an island somewhere and disappear?
@@ -2171,7 +2177,19 @@ How?
 Truth. You make them see it, and you live by an example. And in my case, there were several ways that really cued my parents in that they have been manipulated. For example, angelic possession or angelic influences outside of your awareness. It's a matter of timing. If you teach a person how to watch themselves and how they behave and their timing, they'll realize that there are some things that you do in your life you don't know why you did them.
 
 [02:38:57] Art Bell:  
-I'm still stuck on the phrase angelic possession? Yeah, that's pretty wild. Got to think backwards when a person talks to you. Let's see. Wildcard line, you're on the air with Aaron Donahue. Hello.
+I'm still stuck on the phrase angelic possession.
+
+[02:39:01] Aaron C. Donahue:  
+Yeah.
+
+[02:39:02] Art Bell:  
+That's pretty wild.
+
+[02:39:04] Aaron C. Donahue:  
+It is.
+
+[02:39:04] Art Bell:  
+Got to think backwards when a person talks to you. Let's see. Wildcard line, you're on the air with Aaron Donahue. Hello.
 
 [02:39:10] Caller 17:  
 Hi, Art.
@@ -2304,6 +2322,9 @@ Books, huh?
 
 [02:42:33] Aaron C. Donahue:  
 We're all systems of information, and the intelligence that gave Aleister Crowley that particular book also had a system, a code that you could use to decipher it. And these things work on your subconscious mind when you read them, and the Bible is designed to distort your reality and distort who you think you are, and to prevent you from being successful in the future. Like I say, it's a Christian world that we live in.
+
+[02:42:59] Art Bell:  
+Mm-hmm.
 
 [02:42:59] Aaron C. Donahue:  
 Your world is dying. It's over. Look what your Christian world did. I'm not talking to you, Art. I'm just speaking.

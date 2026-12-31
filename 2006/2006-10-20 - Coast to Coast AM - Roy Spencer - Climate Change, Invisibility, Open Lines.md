@@ -764,7 +764,7 @@ Because I wasn't going to give her sex.
 There you go.
 
 [01:23:16] J.C.:  
-But that's implying that we were in that kind of a relationship, and we-
+But that's implying that we were in that kind of a relationship, and we weren't!
 
 [01:23:20] Art Bell:  
 And you know, she was actually a big supporter of yours. She sent me countless emails, J.C.
@@ -1325,7 +1325,7 @@ Never?
 I have never gambled.
 
 [01:36:54] Art Bell:  
-Sounds like sex. All right.
+Sounds like sex. All right. From -
 
 [01:36:56] J.C.:  
 I've never done anything sinful in my life, Mister Bell.
@@ -1334,10 +1334,10 @@ I've never done anything sinful in my life, Mister Bell.
 Never done anything sinful in your life?
 
 [01:37:02] J.C.:  
-I'm pure righteous light.
+I am pure righteous light.
 
-[01:37:04] Art Bell:  
-Dave, just down from Alaska. You're on with J.C. if you can handle it.
+[01:37:03] Art Bell:  
+All right. Dave, just down from Alaska. You're on with J.C. if you can handle it.
 
 [01:37:09] Caller 15 (Downtown Dave):  
 Oh, no problem. Hey, Art, this is Downtown Dave. I used to call quite a bit in the '90s.
@@ -1393,17 +1393,23 @@ Listen, listen, you are you first have no way to judge me.
 [01:38:17] Caller 15 (Downtown Dave):  
 Oh, I'm a Christian. Hey, I'm a born-in-the-blood Christian.
 
-[01:38:20] J.C.:  
-You know what?
+[01:38:17] J.C.:  
+And if you're trying to see Jesus in me and you can't, then you must be a blind person!
+
+[01:38:22] Caller 15 (Downtown Dave):  
+And you know what?
 
 [01:38:23] Art Bell:  
 Wait a minute, J.C. Listen to this man.
 
+[01:38:24] Caller 15 (Downtown Dave):  
+You know what?
+
 [01:38:24] J.C.:  
-You raise your voice to me, sir.
+Don't you raise your voice to me, sir.
 
 [01:38:25] Caller 15 (Downtown Dave):  
-The power of life and death are in the tongue. Art Bell knows that, and that's why he's got so much life because he's got a great tongue.
+Hey, the power of life and death are in the tongue. Art Bell knows that, and that's why he's got so much life because he's got a great tongue.
 
 [01:38:31] J.C.:  
 He's got a forked tongue. He's got a devil lizard tongue that he sits there and he puts out at the microphone and sends his evil out over the airwaves to corrupt America.
@@ -1850,7 +1856,7 @@ And the other person said, "Where did you hear that?" She goes, "Well, I was lis
 I'm a real Tess Gerritsen fan. She wrote a book called Gravity.
 
 [02:01:37] Caller 22 (Alan):  
-Onto her, yeah.
+Oh, you turned me on to her, yeah.
 
 [02:01:39] Art Bell:  
 You've read Gravity?
@@ -1868,7 +1874,13 @@ Initially, everybody kind of spazzed out. Initially, but then the Koreans surpri
 Actually around the world, it's pretty much that way. I expected a much bigger U.S. reaction, but everybody seems like they're going to let it slide.
 
 [02:02:26] Caller 22 (Alan):  
-That's the way you know. Really, it's just like you could not even tell that anything happened over here, you know. And this morning, I'm reading the Korea Herald, and the party in power, the party that's in power right now is the Uri Party, and they're very liberal, very ultra liberal. And they sent an envoy up to North Korea and say, "Well, we have some businesses we're doing with you, and that's not going to change because you guys are actually pretty good guys, you know. We trust you." And I'm reading this, I'm going, "God, Lord, you got to be kidding!"
+That's the way you know. Really, it's just like you could not even tell that anything happened over here, you know. And this morning, I'm reading the Korea Herald, and the party in power, the party that's in power right now is the Uri Party, and they're very liberal, very ultra liberal.
+
+[02:02:43] Art Bell:  
+Mm-hmm.
+
+[02:02:43] Caller 22 (Alan):  
+And they sent an envoy up to North Korea and say, "Well, we have some businesses we're doing with you, and that's not going to change because you guys are actually pretty good guys, you know. We trust you." And I'm reading this, I'm going, "God, Lord, you got to be kidding!"
 
 [02:02:56] Art Bell:  
 Yeah, I'd have the same reaction. You got to be kidding. I note that today he has said, "I'm sorry," and I thought, you know, when it comes to nuclear detonations, sorry just doesn't get it.

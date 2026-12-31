@@ -461,7 +461,7 @@ Well, and there's another thing to consider as well. I'm sure that their website
 Oh, I'm sure.
 
 [00:40:35] Charles Shults III:  
-You know, it would take some time to sort through all that material.
+It would take, you know, some time to sort through all that material.
 
 [00:40:38] Art Bell:  
 Right, but you've had the advantage of talking to some people on the inside, and you would think they would have tried to have taken it further.
@@ -1271,19 +1271,13 @@ Right. Right.
 So we've got to walk the balance, and the system is there is no real checks or balances system for it. And you know the human ego gets in the way of human common sense every time.
 
 [01:45:47] Art Bell:  
-Well, certainly, any government is not going to be regulating out at the leading edge of these sciences.
+Well, certainly, any government is not going to be regulating out at the leading edge of these sciences. So-
 
 [01:45:57] Charles Shults III:  
 Well, they can't. They don't understand it.
 
 [01:45:59] Art Bell:  
-Exactly correct.
-
-[01:45:59] Charles Shults III:  
-Yes.
-
-[01:45:59] Art Bell:  
-So these leading sciences are always sort of on the edge of making their own decisions about whether to progress or not. Is there a lot of talk in scientific circles about that question?
+Exactly correct. Yes. So these leading sciences are always sort of on the edge of making their own decisions about whether to progress or not. Is there a lot of talk in scientific circles about that question?
 
 [01:46:12] Charles Shults III:  
 Well, you know, I've noticed something, and I don't know if anybody's ever taken notice of this. You don't see any evil, mad scientists, do you? I mean, think about it.
@@ -1712,7 +1706,13 @@ Yeah.
 What?
 
 [02:06:49] Caller 6 (John):  
-Smallpox and anthrax to see if their testers are working.
+Smallpox and anthrax-
+
+[02:06:51] Art Bell:  
+What?
+
+[02:06:51] Caller 6 (John):  
+To see if their testers are working.
 
 [02:06:55] Art Bell:  
 Really?
@@ -2081,10 +2081,10 @@ Yeah. Yeah. Maybe you might be able to answer this: Why we don't have a moon bas
 I don't know answers for any of that. Do you believe that we did not go to the moon?
 
 [02:26:46] Caller 11:  
-I don't have any definitive proof, but I just wonder why we aren't able to prove that.
+I don't have any definitive proof, but I just wonder why we aren't able to prove what's supposed to be left behind.
 
 [02:26:50] Art Bell:  
-Is that what you lean toward believing that we didn't go?
+Is that what you lean toward? Is that what you lean toward believing that we didn't go?
 
 [02:26:54] Caller 11:  
 Well, I've just had people show me some books. Like one is how NASA mooned America.

@@ -172,7 +172,13 @@ And so my mother originally was from Glasgow, Scotland, and she had come over as
 Nothing, huh?
 
 [00:11:22] Caller 2 (Dan):  
-No one. So the next morning, when they got up, my mother was still pretty upset. She hadn't got much sleep. My father said, "Well, I can stay home today and you know take care of the kids, whatever, and I'll go to work and just be with you, you know." And she said, "No, no, go ahead to work. I'll be okay. Have coffee with friends, and I'll get over it." So he went off to work, and he came back within an hour because when he arrived at work, there was a telegram on his desk, and he opened the telegram, and the telegram said that my grandmother, my mother's mother, had died the night before when lightning struck the tenement houses in Glasgow.
+No one. So the next morning, when they got up, my mother was still pretty upset. She hadn't got much sleep. My father said, "Well, I can stay home today and you know take care of the kids, whatever, and I'll go to work and just be with you, you know." And she said, "No, no, go ahead to work. I'll be okay. Have coffee with friends, and I'll get over it." So he went off to work, and he came back within an hour because when he arrived at work, there was a telegram on his desk, and he opened the telegram, and the telegram said that my grandmother, my mother's mother, had died the night before when lightning struck the tenement
+
+[00:12:03] Art Bell:  
+Wow.
+
+[00:12:04] Caller 2 (Dan):  
+Houses in Glasgow.
 
 [00:12:06] Art Bell:  
 Wow!
@@ -286,7 +292,19 @@ And I'm thinking serial killer. I'm thinking something I didn't know.
 Just bad.
 
 [00:16:48] Caller 3 (Glenn):  
-But I just bad, and I was ready to go because I should have seen it. My ears were telling me it was there, but I couldn't see it. And I'm looking around trying to figure: should I go back to the right, or should it go to the left? And I'm in New York, so it's not necessarily always a friendly place. And I'm out in the middle of this sump, and you can't see that good to get to the back street of the neighborhood I was heading to, I had to make a left, about 10 yards, go across the pipe to the right, go another 25 yards, and then up the side of the hill, bring me to the dead end street up there, into the neighborhood where I'd have about thirty more blocks to my house. And the trail on the other side went away from the creek, so whatever should have been down there on that bank would have had about a thirty-yard trip to where it was, and I had a thirty-yard trip. So I got up and bolted. I figured I could beat it. I hang to the left, run to the right, and I'm in full sprint. And I'm an ath I'm athletic type. I'm six two.
+But I just bad, and I was ready to go because I should have seen it. My ears were telling me it was there, but I couldn't see it. And I'm looking around trying to figure: should I go back to the right, or should it go to the left? And I'm in New York, so it's not necessarily always a friendly place. And I'm out in the middle of this sump, and you can't see that good to get to the back street of the neighborhood I was heading to, I had to make a left, about 10 yards, go across the pipe to the right, go another 25 yards, and then up the side of the hill, bring me to the dead end street up there, into the neighborhood where I'd have about thirty more blocks to my house.
+
+[00:17:22] Art Bell:  
+Uh-huh.
+
+[00:17:25] Caller 3 (Glenn):  
+And the trail on the other side went away from the creek, so whatever should have been down there on that bank would have had about a thirty-yard trip to where it was, and I had a thirty-yard trip. So I got up and bolted. I figured I could beat it.
+
+[00:17:37] Art Bell:  
+Uh-huh.
+
+[00:17:38] Caller 3 (Glenn):  
+I hang to the left, run to the right, and I'm in full sprint. And I'm athletic type. I'm six two.
 
 [00:17:44] Art Bell:  
 I understand running. If you're in that kind of fear, running is good.
@@ -799,7 +817,13 @@ Well, I've got a real exciting and some tragic information here.
 Okay.
 
 [00:42:00] Caller 8 (Peggy):  
-In 1977, my ex-husband's wife shot and killed her two children, and then killed herself. He and I were the data processing department for a major mail order company in Tucson.
+In 1977, my ex-husband's wife shot and killed her two children,
+
+[00:42:06] Art Bell:  
+Oh my God.
+
+[00:42:06] Caller 8 (Peggy):  
+And then killed herself. He and I were the data processing department for a major mail order company in Tucson.
 
 [00:42:13] Art Bell:  
 Yes.
@@ -1570,10 +1594,16 @@ Right.
 We had turned on. I was with my cousin Mark, and my friend Peter, and TV had ended. Yet we hadn't turned the TV off. We were just doing other things. We by that time, a stereo would come on.
 
 [01:22:56] Art Bell:  
-I was going to ask: Is that back to the days when TV stations would sign off, play the Star-Spangled Banner, and go off air?
+I was going to ask: Is that back to the days when TV stations would sign off, play the Star-Spangled Banner, and go off the air?
+
+[01:23:02] Caller 16 (Murray):  
+That's right. That's right.
+
+[01:23:03] Art Bell:  
+Yeah.
 
 [01:23:03] Caller 16 (Murray):  
-That's right. I believe the last show was Star Trek, and then they would do that, and that was out of Jeff City, Missouri. It was the only TV you could get.
+I believe the last show was Star Trek, and then they would do that, and that was out of Jeff City, Missouri. It was the only TV you could get.
 
 [01:23:10] Art Bell:  
 Okay, so I remember all that. Yes,
@@ -2422,13 +2452,25 @@ And by this time, Vern hasn't shown up. Vern's gone. He's just disappeared, and 
 Let me jump to the conclusion: this friend of yours did commit suicide and was later found.
 
 [02:10:16] Caller 26 (Raven):  
-Commit suicide, and then they talk to their third friend, Kim, and Kim was also similar. God, I've been having the dreams too.
+He did commit suicide, and then they talk to their third friend, Kim, and Kim was like,
 
-[02:10:23] Art Bell:  
+[02:10:20] Art Bell:  
+Als- similar dreams.
+
+[02:10:21] Caller 26 (Raven):  
+"God, I've been having the dreams too."
+
+[02:10:22] Art Bell:  
 Got it. Got it. And so this friend actually did commit suicide. Did they finally find the body?
 
-[02:10:27] Caller 26 (Raven):  
-And in each dream, as the months went by, he looked more and more like ugly and decomposing. And after a while, was like fungus all over his face, and like slime and decay. And he just you know got more and more messed up. And you know after I was like, "Bury me!" You know, like that.
+[02:10:26] Caller 26 (Raven):  
+He did. And in each dream, as the months went by, he looked more and more like ugly and decomposing. And after a while, it was like
+
+[02:10:36] Art Bell:  
+Oh, God.
+
+[02:10:36] Caller 26 (Raven):  
+Fungus all over his face, and like slime and decay. And he just you know got more and more messed up. And you know after I was like, "Bury me!" You know, like that.
 
 [02:10:46] Art Bell:  
 Yeah, I got it. All right,

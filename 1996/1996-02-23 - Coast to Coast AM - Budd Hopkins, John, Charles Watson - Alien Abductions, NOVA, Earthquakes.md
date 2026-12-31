@@ -437,13 +437,13 @@ I explained to her that I had four samples from a landing area in connection of 
 Wait, wait, wait, wait, wait a minute, Budd. They say it's fungus here.
 
 [00:50:33] Budd Hopkins:  
-Yeah, they said it's fungus without ever having looked at anything. In other words, it is fungus in the same way that an abduction recollection is a false memory. For the reason that UFOs don't exist, therefore they can't land, and therefore they can't do anything to the ground, and therefore any memory of such a landing or an experience is has to be false because they, in their infinite wisdom and in their wisdom and their intense belief system know that such things can't happen. They declined to look at any of the evidence I had to look at the photographs, to have the photographs studied, or to have anybody come and look at any of the wounds on any of the abductees or learn anything about it. They simply proclaimed them no evidence. Well, they proclaimed them to be nothing more than the everyday bumps and bruises one might expect to get.
+Yeah, they said it's fungus without ever having looked at anything. In other words, it is fungus in the same way that an abduction recollection is a false memory. For the reason that UFOs don't exist, therefore they can't land, and therefore they can't do anything to the ground, and therefore any memory of such a landing or an experience is has to be false because they, in their infinite wisdom and in their wisdom and their intense belief system know that such things can't happen. They declined to look at any of the evidence I had to look at the photographs, to have the photographs studied, or to have anybody come and look at any of the wounds on any of the abductees or learn anything about it. They simply proclaimed them no evidence.
 
-[00:51:26] Unknown Speaker 5:  
-Yeah.
+[00:51:20] John Velez:  
+Well, they proclaimed them to be nothing more than the everyday bumps and bruises one might expect to get.
 
-[00:51:28] Budd Hopkins:  
-I had a woman who was a writer for a rather cheap little magazine, but a debunker looked at one of these slides that I had, and it had it has 55, I believe, perfect circles arranged in a grid-like pattern with a large curving, perfectly symmetrical curve around each side enclosing it. It's about two and a half inches across. It ended up on the tip of the buttock, really, high up, of a woman who had an abduction experience in Costa Rica. And this woman proclaimed it an everyday, normal kind of bruise. Which, as I always said, made me wonder what this woman has on her panty while all this is said. But she looked at the picture. But the point is, they did. They declined to look at anything, to bring anybody around to study the scars, to look at any of the medical records. They simply proclaimed that there is no evidence. Now, what Dr. Pritchard was talking about, and which I explained to them at the beginning, as I said, we have every single solitary type of evidence one could possibly want to support the reality of these abduction experiences except one type of evidence, and I said, we do not have an object that could be taken into a laboratory, and this is what Dr. Pritchard was talking about, we do not have an object that all of science would look at and say, this could not have originated on Earth. In other words, we do not have a piece of the UFO. think the government's got them, but we don't. We don't have an object that can be absolutely attested to as non-earthly in its origin. But we have every other single solitary kind of evidence.
+[00:51:26] Budd Hopkins:  
+Yeah. I had a woman who was a writer for a rather cheap little magazine, but a debunker looked at one of these slides that I had, and it had it has 55, I believe, perfect circles arranged in a grid-like pattern with a large curving, perfectly symmetrical curve around each side enclosing it. It's about two and a half inches across. It ended up on the tip of the buttock, really, high up, of a woman who had an abduction experience in Costa Rica. And this woman proclaimed it an everyday, normal kind of bruise. Which, as I always said, made me wonder what this woman has on her panty while all this is said. But she looked at the picture. But the point is, they did. They declined to look at anything, to bring anybody around to study the scars, to look at any of the medical records. They simply proclaimed that there is no evidence. Now, what Dr. Pritchard was talking about, and which I explained to them at the beginning, as I said, we have every single solitary type of evidence one could possibly want to support the reality of these abduction experiences except one type of evidence, and I said, we do not have an object that could be taken into a laboratory, and this is what Dr. Pritchard was talking about, we do not have an object that all of science would look at and say, this could not have originated on Earth. In other words, we do not have a piece of the UFO. think the government's got them, but we don't. We don't have an object that can be absolutely attested to as non-earthly in its origin. But we have every other single solitary kind of evidence.
 
 [00:53:17] Art Bell:  
 Well, let's discuss with someone lesser evidence that they mentioned here. They say that you claim that you have x-rays showing an implant. Now, surely they came to you and said, let us have the x-rays.
@@ -815,16 +815,22 @@ I take it you're a disappointment. When did you begin to realize, John, when did
 About three months after the initial taping, which would make it May or June of last year, they called me to recruit me to, you know, So they asked me for permission to do a photo session in order to create promotional materials and packaging for the media. They recruited me at that time to help promote the program. I think what they had had in mind at the time was to get me on the air with Denise DiIanni, and I would be the mindless idiot that would talk about little gray men and flying saucers, and Denise would be the authority figure representing NOVA and the scientific community. And thank God, because I have some friends in the media that were concerned enough to send me an advance copy, we're able to utilize this time to get our side of the story across.
 
 [01:16:56] Art Bell:  
-Everybody who watches the program should bear in mind what they have heard this morning from the both of you as they watch that program.
+Everybody who watches the program should bear in mind what they have heard this morning from the both of you as they watch that program. I mean-
 
-[01:17:03] Art Bell:  
+[01:17:06] John Velez:  
 I would hope so.
 
-[01:17:05] Art Bell:  
-It's either science or it's not science. It's either science or it's opinion. And I always thought NOVA was in the science business. Where did I? I guess until now. All right.
+[01:17:08] Art Bell:  
+It's either science or it's not science. It's either science or it's opinion. And I always thought NOVA was in the science business.
+
+[01:17:18] John Velez:  
+So did I.
+
+[01:17:18] Art Bell:  
+I guess until now.
 
 [01:17:19] John Velez:  
-Before we go off the air, I really want to thank you on the air for giving us an opportunity to tell our side. It's a heck of a lot more than NOVA did.
+Art, before we go off the air, I really want to thank you on the air for giving us an opportunity to tell our side. It's a heck of a lot more than NOVA did.
 
 [01:17:29] Art Bell:  
 Well, I want to give you two the opportunity to once again give out the address where people can write in protest of what's about to happen.
@@ -1583,7 +1589,7 @@ Okay. Cool. Hold on. Charles Watson, a consulting geologist, is my guest, and no
 Here are the numbers. If you are a first-time caller to the program, it's area code 702-727-1222. This really is a chance to ask somebody who knows. 702-727-1222. The wildcard lines are area code 702-727-1295, 702-727-1295. West of the Rockies toll free. It's 1-800-618-8255, 1-800-618-8255. East of the Rockies, 1-800-825-5033. East of the Rockies, 1-800-825-5033. Now let's see what we can do for the folks, Charles. West of the Rockies, you're on the air with Charles Watson. Hello.
 
 [02:05:50] Caller 3:  
-Hi, Art. Hi, Charles. I've been really fascinated with your show tonight. I do have two questions. The first one is that. that's quake that was south of Indonesia. I don't understand the geographical parameters of the Ring of Fire.
+Yes. Hi, Art. Hi, Charles. I've been really fascinated with your show tonight. I do have two questions. The first one is that quake that was south of Indonesia. I don't understand the geographical parameters of the Ring of Fire.
 
 [02:06:11] Art Bell:  
 All right, so what is the Ring of Fire? That's the first question, and what else, ma'am?

@@ -104,16 +104,22 @@ Ancient ancestors.
 Mm-hmm.
 
 [00:07:33] Richard C. Hoagland:  
-You would find... go to your National Geographic. You know, the last several years of issues where they've dealt with anthropological issues, and you will see this type of image staring back at you, as representative of what we used to be. So then you ask yourself: This is, by the way, the first time a face, in this intricate manner, has ever appeared at any of the quote crop circles at any time in the whole phenomenon going back to the '70s.
+You would find... go to your National Geographic. You know, the last several years of issues where they've dealt with anthropological issues, and you will see this type of image staring back at you, as representative of what we used to be. So then you ask yourself: This is, by the way, the first time a face, in this intricate manner, has ever appeared at any of the quote crop circles at any time in the whole phenomenon going back to the '70s, mid-'70s.
 
 [00:07:58] Art Bell:  
 Yeah, absolutely. Ever. Nobody's ever seen this until now.
 
-[00:08:01] Richard C. Hoagland:  
-This is one of a kind. It's. I'll remind everybody, 2001. All right, and a friend of mine made some projections about things that might happen in 2001 that, you know, people might think about. So I started off thinking, okay, let's assume for a moment this is real. What would be the point? And I think I would agree with your emailers, Art, that the point is kind of a heads-up.
+[00:08:00] Richard C. Hoagland:  
+No. No, this is a one of a kind. It's. I'll remind everybody, 2001. All right, and a friend of mine made some projections about things that might happen in 2001 that, you know, people might think about. So I started off thinking, okay, let's assume for a moment this is real. What would be the point? And I think I would agree with your emailers, Art, that the point is kind of a heads-up.
 
 [00:08:27] Art Bell:  
-No, it was a caller's last night. I mean, everybody said the same thing. I kept asking, what's the message? If the message they all said soon.
+No, it was the callers last night.
+
+[00:08:28] Richard C. Hoagland:  
+Pun intended.
+
+[00:08:29] Art Bell:  
+I mean, everybody said the same thing. I kept asking, what's the message? If the message they all said soon.
 
 [00:08:37] Richard C. Hoagland:  
 Okay.
@@ -242,10 +248,22 @@ What?
 Are you sure? I mean, are you sure there's enough of a connection to be calling this?
 
 [00:12:48] Richard C. Hoagland:  
-Oh, if you look at it, and we're not the only ones. This is all over the web tonight, all over the world. People have spotted, and the anomalists in this country, you know, people like Mac Tonnies and Chris Joseph and many others, have been commenting about this all evening, that it's a one to one correlation, except there are interesting differences, and the differences are where we have a stunning story. All right. So let me now go down to image 5, because as I delved deeper into this, like about three or four in the afternoon, I found that exactly one year ago, on this date, August 14th, nineteen- 2000, another crop circle had appeared in the same field, across from the- By God, there it is, right out there. Yep, the radio dish.
+Oh, if you look at it, and we're not the only ones. This is all over the web tonight, all over the world. People have spotted, and the anomalists in this country, you know, people like Mac Tonnies and Chris Joseph and many others, have been commenting about this all evening, that it's a one to one correlation, except there are interesting differences, and the differences are where we have a stunning story. All right. So let me now go down to image 5, because as I delved deeper into this, like about three or four in the afternoon, I found that exactly one year ago, on this date, August 14th, nineteen- 2000, another crop circle had appeared in the same field, across from the Chilbolton-
+
+[00:13:32] Art Bell:  
+By God, there it is. There.
+
+[00:13:34] Richard C. Hoagland:  
+Right out there.
+
+[00:13:34] Art Bell:  
+Yep.
+
+[00:13:35] Richard C. Hoagland:  
+See the radio dish?
 
 [00:13:35] Art Bell:  
-Yep, yep.
+Yep, yep, yep.
 
 [00:13:36] Richard C. Hoagland:  
 Look at this extraordinary, highly geometric glyph that appeared. If you go back up to image number 2, can you see where the bend of the field is?
@@ -602,7 +620,7 @@ Somewhat meaningful.
 Is it meaningful, and is the idea of equivalence?
 
 [00:23:36] Art Bell:  
-Holy smokes!
+Holy smokes, Richard!
 
 [00:23:36] Richard C. Hoagland:  
 You've got your technology. This is our technology.
@@ -1007,13 +1025,13 @@ No, that's almost that's hard to believe. Hard to believe that the number devote
 Not just diabolists and people engaged in malefic cultism, but people who embrace alternative belief systems that are sometimes collectively described under that umbrella, New Age. But of course, within New Ageism comes the theosophical beliefs that and kindred beliefs that were the foundation of much of modern witchcraft and are bedfellows with much else in the occult. It's difficult to talk about the occult without it becoming dark. I mean, I met most of the leaders within the witchcraft, early witchcraft, modern movement, apart of course from those from the nineteenth century that lived into the twentieth century. But I met them in the '60s, and I got to know them slightly well. And they would later be described as the best of their kind, the white witches, the white pagans, the ones that would do no harm, and in fact, whose own writings have become textbooks used in adult education centers. However, behind closed doors, they were quick to reveal to me that there was a dark side, and that side was one that they were not reluctant to tap into. The most more notorious figures, the late Alex Sanders, was quite open about the fact.
 
 [00:49:08] Art Bell:  
-Oh, isn't that so interesting, Richard? Because here we have the Wiccans, and I have toyed around with asking for those devoted to the dark occasionally to call in and explain themselves, and I've had some success in that regard. But most of the calls I get are from Wiccans who say, "Not only are we not devoted to the dark side, but there really is no dark side."
+Oh, isn't that so interesting, Bishop? Because here we have the Wiccans, and I have toyed around with asking for those devoted to the dark occasionally to call in and explain themselves, and I've had some success in that regard. But most of the calls I get are from Wiccans who say, "Not only are we not devoted to the dark side, but there really is no dark side."
 
 [00:49:33] Sean Manchester:  
 They would, wouldn't they? That is the standard practice of all clandestine and secret societies to deny the existence of the very thing to which they might possibly belong. Of course, those in the lower orders or the neophytes and newly initiated might quite genuinely not be aware of the truly dark and sinister aspects of that. But it wouldn't take long for them to make that discovery because the secrets of such cults, as they reveal themselves, are the darkness. The early progress is all light and natural, and embracing nature, and very environmentally sound. It's when they progress beyond those early initiations and learn what everyone talks about as the secrets of their particular group or coven or circle. And those secrets, as they become more and more enmeshed and involved, evince themselves as the very things we all fear they were in the beginning, which is and the engagement. I mean, my book From Satan to Christ does reveal that very story that somebody initiated having left university into what seemed like a benign coven of witches who merely wanted to embrace the old ways, the pagan ways, and worship nature. Within a very short space of time, she was engaging in animal sac- well, she personally wasn't, but she was witnessing animal sacrifices, death curses, and even she participated even in one or more black masses.
 
 [00:51:28] Art Bell:  
-Richard, I'm very curious. How does one cross that line from worshiping the forces of nature, which could and by some are attached to God? How do you cross that line to the dark and evil side? It apparently is quite easy.
+Bishop, I'm very curious. How does one cross that line from worshiping the forces of nature, which could and by some are attached to God? How do you cross that line to the dark and evil side? It apparently is quite easy.
 
 [00:51:44] Sean Manchester:  
 Well, my perception all along. I mean, I did actually throughout the '70s and the first half of the '80s investigate, infiltrate, and thoroughly look into much of what was going on during the occult explosion here in Britain, which included groups of so-called Wiccans. And I have to say that not at the ground level, the people who many people join these cults with the most sincere intentions and the most genuine motives. It's the leaders invariably who are the problem, those in control that want to control.
@@ -1055,7 +1073,7 @@ For example, a small child who kills. We have many of them in America, and has a
 Yes, absolutely. That is a sort of an abstract conception. It isn't genuine evil. It's simply the lack of good. It's the lack of a moral code. But evil, in reality, is gloomy, monotonous, barren, and boring. And when one faces that sort of absence of good, it's deeply depressing. But there is something beyond that which is more linked with the devil. And I even quote a late pope from the early '70s from a speech he delivered in 1972, where he said, "Evil is not merely a lack of something, but an effective agent, a living spiritual being, perverted and perverting, a terrible reality, mysterious and frightening." And I'm afraid I would have to agree with that analysis and definition of what is in effect supernatural evil. That would, I suppose, encompass the world of demons. Few can deny there are unseen forces, influences at work. It's how we define them that makes it interesting.
 
 [01:02:29] Art Bell:  
-Richard, you have done exorcisms. Could I talk you into describing for me what an exorcism is like when it's done? What is an exorcism like?
+Bishop, you have done exorcisms. Could I talk you into describing for me what an exorcism is like when it's done? What is an exorcism like?
 
 [01:02:43] Sean Manchester:  
 Well, exorcism is a last stand. It's the last thing you do after you've exhausted all other possibilities. It's it is literally what Christians are called upon, all Christians actually, the Gospel of Mark, chapter 16, I think verse 17, believers will cast out demons in my name. Is the actual quote, and it's it is the attempt to remove a demonic presence.

@@ -1066,10 +1066,10 @@ Oh my god!
 And we were like, you know, he's laying on the beach, and I don't know how to drive, and
 
 [00:55:42] Art Bell:  
-Probably the blood's pouring out all over.
+Probably the blood's pouring out.
 
 [00:55:44] Caller 13 (Barbara):  
-Yeah.
+All over, yeah.
 
 [00:55:44] Art Bell:  
 Oh my god!
@@ -2263,7 +2263,7 @@ Maybe, maybe that's it.
 Yeah.
 
 [01:37:46] Art Bell:  
-I wonder if that's it. All right. Thank you very much. What about it? Do you think that could be it? That's just a guess. That one just popped off the top of my little pointed head. All the people spending hours and hours on the internet, but these are all, well, no, they're not just local. Yes, they are. They're local exchange calls to local providers, which then use broadband phone lines. I don't know. I've got to think about that a little bit.
+I wonder if that's it. All right. Thank you very much. What about it? Do you think that could be it? That's just a guess. That one just popped off the top of my little pointed head. All the people spending hours and hours on the internet, but these are all, well, no, they're not just local. Yes, they are. They're local exchange calls to local providers, which then use broadband phone lines. I don't know. I've got to think about that a little bit. On the international line, you're on the air. Hi.
 
 [01:38:20] Caller 25 (Ryan):  
 Yes, hello, Art. I'm just following up the call from the guy in Winnipeg a little while ago.
@@ -2272,7 +2272,7 @@ Yes, hello, Art. I'm just following up the call from the guy in Winnipeg a littl
 Yes,
 
 [01:38:25] Caller 25 (Ryan):  
-Ryan from Edmonton in Canada.
+This is Ryan from Edmonton in Canada.
 
 [01:38:27] Art Bell:  
 Yes, yes, Ryan.
@@ -2599,7 +2599,7 @@ I think I did. That I was not capable, due to causes of psychic nature, of assum
 I wouldn't know 1095, Article 3 from 1092, Article 7, but I do know that they don't like to do that in the church. And so, whatever you did, you must have been a real basket case, because they just don't do that. I mean, a lot of people have requested what you have requested, and they just don't do it. First,
 
 [01:51:54] Caller 29:  
-Art Bell?
+Is this Art Bell?
 
 [01:51:55] Art Bell:  
 Yes.
@@ -2611,7 +2611,7 @@ Hi, I'm calling from Topeka, Kansas, and I called a your one eight hundred numbe
 Yes.
 
 [01:52:03] Caller 29:  
-East of the Rockies, but I couldn't get a hold of you, and then I called your first time number, and that's been like since two o two o'clock.
+East of the Rockies, but I couldn't get a hold of you, and then I called your first time number, and that's been like since two o'clock.
 
 [01:52:10] Art Bell:  
 Well, you've got me now.
@@ -2848,7 +2848,13 @@ Really.
 But now that it's years past, it's kind of funny.
 
 [02:00:26] Art Bell:  
-Yeah, things have a way of finally getting funny. I mean, real tragedies at the time.
+Yeah, things have a way of finally getting funny. I mean, real-
+
+[02:00:29] Caller 31:  
+Yeah.
+
+[02:00:29] Art Bell:  
+Tragedies at the time.
 
 [02:00:30] Caller 31:  
 Yes. Well, I was in high school, about 17 years old, and dating someone whose idea of a nice date was a 12-pack and a truck in the side of the road.

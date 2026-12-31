@@ -155,7 +155,13 @@ Ah, no, I did not. What did they say about Roswell?
 Well, they turned it into a complete farce, and they made Roswell look like an opportunistic little town that made up a fake UFO crash so they could get revenue because they were starving to death down here.
 
 [00:22:33] Art Bell:  
-Oh, Dateline, Dateline, Dateline. And they said, "You know, there's not one shred of evidence."
+Oh, Dateline, Dateline, Dateline.
+
+[00:22:35] Caller 2:  
+And they said, "You know, there's not one shred of evidence that any of that-"
+
+[00:22:36] Art Bell:  
+Now, it is true.
 
 [00:22:38] Art Bell:  
 Well, now wait a minute, wait a minute, wait a minute. It is true that Roswell has a couple of museums, but so what? The museums did not predate the crash.
@@ -389,10 +395,10 @@ All right. Yeah, we already got that. Thank you very much. East of the Rockies, 
 Hello. I have a question here. It's a little bit off that subject. Is that okay?
 
 [00:33:52] Art Bell:  
-Anything.
+Anything. Go ahead.
 
-[00:33:52] Caller 4 (Craig):  
-Go ahead. Anything. Okay. First, I'd like to say hi to all my friends out in Pound Twenty Six Hundred, and this Craig from Minneapolis.
+[00:33:53] Caller 4 (Craig):  
+Anything. Okay. First, I'd like to say hi to all my friends out in Pound Twenty Six Hundred, and this Craig from Minneapolis.
 
 [00:34:00] Art Bell:  
 Okay.
@@ -2190,7 +2196,13 @@ Okay.
 All right. Thank you very much. Again, there you've got Florida, where there has been a report of a creature that scarred up a Lexus. Apparently, been going after pets and animals and so forth. Really weird stuff. Really weird stuff. So we'll get obviously get that fax here shortly, and I'll read it to you. West of the Rockies, you're on the air. Hi.
 
 [02:07:18] Caller 30 (Rick):  
-Good morning, Mr. Bell. Hello. This is Rick from KABC Country.
+Good morning, Mr. Bell.
+
+[02:07:20] Art Bell:  
+Hello.
+
+[02:07:21] Caller 30 (Rick):  
+This is Rick from KABC Country.
 
 [02:07:22] Art Bell:  
 Hi, Rick.
@@ -2307,10 +2319,28 @@ It's true.
 So if just everyone could pay just a little more attention to the road, and I thank you very much.
 
 [02:10:39] Art Bell:  
-All right, I thank you. I want to bring something to the audience's attention that I'm questioning. Now, as you know, I'm going to Europe in about nine days, going on a 747, flight 866. Thank you very much. Leaving out about 8 p.m. from Kennedy for Copenhagen. Gee, but when I'm coming back, I'm coming back according to my ticket. It says TWA and on a 777, which is a brand new aircraft, and I got a fax here from Janet in Federal Way, Washington. She says there is no such thing. I talked to my husband. She said regarding 777. I swear to you, one simply does not exist for this carrier, meaning TWA. She said you can't be coming back on a 777. But I'm telling you, my ticket says TWA 777. So would somebody from TWA, the much beleaguered airline, no doubt at the moment, be willing to call in, please, and tell me is it possible? My ticket says I'm coming back on a 777. In fact, got it right here, right here, a 777 aircraft is what it says, right on the ticket itself, From London's Heathrow to Washington D.C. Oh, it's not TWA. God, I'm wrong. I'm so sorry, Janet. You're right, Janet. You're right. Forget it, TWA. It's United Airlines. I'm coming back on United. Well, I didn't know that. So sorry. That's how I'm going to do it on a 777. I'll be doggoned, United Airlines. Sorry about that, Janet. You're right on that score. It was TWA Vegas to St. Louis, St. Louis to New York, New York to Copenhagen. But on the way back from London Heathrow to D.C., it's going to be United Airlines 777. So TWA people, you can rest. You're right. I'll be coming back on United. Friendly skies all the way. I hope. East of the Rockies, you're on the air. Hi. Hi there.
+All right, I thank you. I want to bring something to the audience's attention that I'm questioning. Now, as you know, I'm going to Europe in about nine days, going on a 747, flight 866. Thank you very much. Leaving out about 8 p.m. from Kennedy for Copenhagen. Gee, but when I'm coming back, I'm coming back according to my ticket. It says TWA and on a 777, which is a brand new aircraft, and I got a fax here from Janet in Federal Way, Washington. She says there is no such thing. I talked to my husband. She said regarding 777. I swear to you, one simply does not exist for this carrier, meaning TWA. She said you can't be coming back on a 777. But I'm telling you, my ticket says TWA 777. So would somebody from TWA, the much beleaguered airline, no doubt at the moment, be willing to call in, please, and tell me is it possible? My ticket says I'm coming back on a 777. In fact, got it right here, right here, a 777 aircraft is what it says, right on the ticket itself, From London's Heathrow to Washington D.C. Oh, it's not TWA. God, I'm wrong. I'm so sorry, Janet. You're right, Janet. You're right. Forget it, TWA. It's United Airlines. I'm coming back on United. Well, I didn't know that. So sorry. That's how I'm going to do it on a 777. I'll be doggoned, United Airlines. Sorry about that, Janet. You're right on that score. It was TWA Vegas to St. Louis, St. Louis to New York, New York to Copenhagen. But on the way back from London Heathrow to D.C., it's going to be United Airlines 777. So TWA people, you can rest. You're right. I'll be coming back on United. Friendly skies all the way. I hope. East of the Rockies, you're on the air. Hi.
 
-[02:12:59] Caller 32:  
-Hello. I'm reaching for my radio as I speak. This is good. I tried to call you last night when we were discussing this Flight 800 thing. Yes. Yes. There was a book written, and I buy books at the secondhand stores, and just read it about a month and a half ago. So it's an old book written during the time of the Nicaraguan problem.
+[02:12:58] Caller 32:  
+Hi there.
+
+[02:12:59] Art Bell:  
+Hello.
+
+[02:13:00] Caller 32:  
+I'm reaching for my radio as I speak.
+
+[02:13:02] Art Bell:  
+This is good.
+
+[02:13:03] Caller 32:  
+I tried to call you last night when you were discussing this Flight 800 thing.
+
+[02:13:08] Art Bell:  
+Yes. Yes.
+
+[02:13:10] Caller 32:  
+There was a book written, and I buy books at the secondhand stores, and just read it about a month and a half ago. So it's an old book written during the time of the Nicaraguan problem.
 
 [02:13:22] Art Bell:  
 Yes.
@@ -2886,7 +2916,13 @@ One more thing, Art.
 Yes, sir.
 
 [02:36:08] Caller 41 (Jim):  
-Farmington, New Mexico, the Four Corners area. Right. Spring of 1997 is going to be in the headlines. I've had a premonition about house size blocks of ice.
+Farmington, New Mexico, the Four Corners area.
+
+[02:36:12] Art Bell:  
+Right.
+
+[02:36:12] Caller 41 (Jim):  
+Spring of 1997 is going to be in the headlines. I've had a premonition about house size blocks of ice.
 
 [02:36:26] Art Bell:  
 About what?
@@ -2904,10 +2940,22 @@ Falling here in the Four Corners area.
 Do you plan to move?
 
 [02:36:34] Caller 41 (Jim):  
-No, but I'm concerned about it. If I live through it, and I think I do, but I think there'll be upwards to a dozen, maybe 18, or a few more, is very scary. Oh, spring of '97.
+No, but I'm concerned about it. If I live through it, and I think I do, but I think there'll be upwards to a dozen, maybe 18, or a few more, is very scary.
+
+[02:36:48] Art Bell:  
+Oh.
+
+[02:36:48] Caller 41 (Jim):  
+Spring of '97.
 
 [02:36:50] Art Bell:  
-Blocks of ice. Yeah, as in entering the atmosphere.
+Blocks of ice.
+
+[02:36:52] Caller 41 (Jim):  
+Yeah.
+
+[02:36:52] Art Bell:  
+As in entering the atmosphere?
 
 [02:36:54] Caller 41 (Jim):  
 Yes.
@@ -3033,19 +3081,28 @@ I'm doing fine, sir. Where are you?
 I'm calling from Minneapolis, Minnesota.
 
 [02:40:10] Art Bell:  
-All right.
+Minneapolis. All right.
 
 [02:40:11] Caller 43:  
-And what are we talking about tonight? Crop circles and airplane crashes and all that kind of jazz.
+And what are we talking about tonight? Crop circles and airplane crashes and all that kind of jazz?
+
+[02:40:20] Art Bell:  
+All that-
 
 [02:40:20] Caller 43:  
-All that. I'm a little late turning in.
+That what I hear? I'm a little late turning in.
 
 [02:40:22] Art Bell:  
 All that jazz.
 
 [02:40:23] Caller 43:  
-All that jazz. Yeah. Well, I love your show, Art, and I love to hear about the crop circles,
+All that jazz.
+
+[02:40:24] Art Bell:  
+Yeah.
+
+[02:40:24] Caller 43:  
+Well, I love your show, Art, and I love to hear about the crop circles,
 
 [02:40:31] Art Bell:  
 Now well, I've got one up in Nebraska. I mean, the guy called from Nebraska a little while ago, and they've got one in Butte, Nebraska.
@@ -3240,7 +3297,19 @@ Well, there's a lot of dispute about that. I've heard everything from eight to t
 Okay, because they said that the altitude on a stinger is somewhere in the range of about 9,400 feet, and if it was at twelve to thirteen, there was no way. Plus,
 
 [02:46:21] Art Bell:  
-Well, now hold it, slow up. We, our network, checked with the military on the day this occurred at my behest, and the military told my network it depends on the Stinger model, but it can be from 1 to 8 miles, a mile being 5,280 feet. Right. So you can do the math.
+Well, now hold it, slow up. We, our network, checked with the military on the day this occurred at my behest, and the military told my network it depends on the Stinger model, but it can be from 1 to 8 miles.
+
+[02:46:37] Caller 45 (Bob):  
+Okay.
+
+[02:46:37] Art Bell:  
+A mile being 5,280 feet.
+
+[02:46:39] Caller 45 (Bob):  
+Right.
+
+[02:46:40] Art Bell:  
+So you can do the math.
 
 [02:46:43] Caller 45 (Bob):  
 For sure. Okay. Now I was just the thing. Did you hear the network news that they found the black boxes?
@@ -4188,10 +4257,10 @@ Not really.
 No, I get $6 an hour just whenever it comes in.
 
 [03:13:19] Art Bell:  
-How do you get that as a self-employed person? Cleaning
+How do you get that as a self-employed person?
 
-[03:13:21] Caller 56 (Annie):  
-Houses.
+[03:13:20] Caller 56 (Annie):  
+Cleaning houses.
 
 [03:13:21] Art Bell:  
 Oh, oh, I see. All right, but you could still go get another job if you wanted to, right?

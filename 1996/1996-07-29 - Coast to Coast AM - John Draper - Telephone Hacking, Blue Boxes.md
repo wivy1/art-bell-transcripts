@@ -1250,13 +1250,13 @@ And what did they do? Did they arrest you on the spot, or did they-
 Yeah. Just as I was getting out of my car, they swarmed all over me and they dragged me into the. They took me down to the magistrate's office.
 
 [00:59:41] Art Bell:  
-Well, they needed physical evidence. Did they have a search warrant? Go in and.
+Well, they needed physical evidence. Did they have a search warrant? Go in and-
 
 [00:59:44] John Draper:  
-Oh yeah, they went into my place and they found all my credit
+Oh yeah, they went into my place and they found all my equipment and blue boxes and-
 
 [00:59:49] Art Bell:  
-Blue boxes. Ah, bad, bad. Well, what did you do? Did you say, "This is not me. I don't have any idea how those damn things got there. Somebody must have come in in the middle of the night and left them in my apartment."
+Ah, bad, bad. Well, what did you do? Did you say, "This is not me. I don't have any idea how those damn things got there. Somebody must have come in in the middle of the night and left them in my apartment."
 
 [01:00:00] John Draper:  
 Well, after I contacted the attorney, I was told to say nothing.
@@ -1684,18 +1684,12 @@ So easy to get around.
 Here's a question. I'm getting them by fax. Question, Captain, are all local calls traceable after the call with new wiretap technology? How long is it safe to stay on a line, if at all, before your call can be traced?
 
 [01:13:04] John Draper:  
-It can be
+It can be immediately traced.
 
 [01:13:06] Art Bell:  
-Immediately
-
-[01:13:07] John Draper:  
-Traced.
-
-[01:13:08] Art Bell:  
 Immediately?
 
-[01:13:08] John Draper:  
+[01:13:07] John Draper:  
 Right.
 
 [01:13:08] Art Bell:  
@@ -2620,7 +2614,7 @@ All right. Well, I'm going to leave... right there.
 Oh, I'm sure there is.
 
 [01:44:38] Art Bell:  
-Hey Captain, when people email you asking for help with Blue Boxes and such, what? How do you respond? Do you have a form response, or do you take pity on them? I mean, surely you don't help people out anymore, do you?
+Hey Captain, when people email you asking for help with Blue Boxes and such, what- how do you respond now? Do you have a form response, or do you take pity on them? I mean, surely you don't help people out anymore, do you?
 
 [01:44:51] John Draper:  
 Oh no.
@@ -2776,7 +2770,19 @@ This is the Doctor Don from Oregon.
 Yes, sir.
 
 [01:48:34] Caller 7 (Doctor Don):  
-And my question is, I listened earlier when Captain Crunch, you were talking about the technology's been here for quite some time to tap phone lines instantly, like six years, he said. There's nothing. And my question is, well, I just saw something on the news the other night on CNN, where President Clinton was dating this new supercomputer that IBM commissioned to build, and they said that it's amazing speed. Now, now, don't quote me because I can't remember exactly what he said, but he said the calculation time in one second would be equivalent to someone with a hand calculator to do the same task would take like over 30,000 years.
+And my question is, I listened earlier when Captain Crunch, you were talking about the technology's been here for quite some time to tap phone lines instantly, like six years, you said, or something?
+
+[01:48:49] John Draper:  
+Mm-hmm.
+
+[01:48:50] Caller 7 (Doctor Don):  
+And my question is, well, I just saw something on the news the other night on CNN, where President Clinton was dating this new supercomputer that IBM
+
+[01:49:01] Art Bell:  
+Oh, yeah.
+
+[01:49:02] Caller 7 (Doctor Don):  
+Commissioned to build, and they said that it's amazing speed. Now, now, don't quote me because I can't remember exactly what he said, but he said the calculation time in one second would be equivalent to someone with a hand calculator to do the same task would take like over 30,000 years.
 
 [01:49:22] Art Bell:  
 Yeah, I heard this. They were about to come out with a computer 100,000 times faster, something.
@@ -2869,7 +2875,7 @@ Both.
 Anyhow, well, call-
 
 [01:51:16] Caller 8:  
-Captain.
+There you go, Captain.
 
 [01:51:18] Art Bell:  
 Ah, there you go. That's a Stern call. Wild Card Line, you're on the air with Captain Crunch. Hi.
@@ -3816,13 +3822,19 @@ Well, I was a little confused why anybody would want to do that when they have a
 That's right.
 
 [02:13:48] John Draper:  
-And I would. And why would somebody have a public number
+And I would- and why would somebody
+
+[02:13:50] Art Bell:  
+And be rude?
+
+[02:13:50] John Draper:  
+Have a public number-
 
 [02:13:52] Art Bell:  
-And be rude? And
+And be rude?
 
-[02:13:53] John Draper:  
-Be rude to somebody.
+[02:13:52] John Draper:  
+And be so rude to somebody?
 
 [02:13:54] Art Bell:  
 Understood.
@@ -3882,7 +3894,13 @@ Olympus. That was during which administration?
 Nixon.
 
 [02:15:42] Art Bell:  
-Nixon. So Nixon was Olympus, and you had the phone number, and you could listen in. Oh, thank God! So, where does toilet paper come into this?
+Nixon. So Nixon was Olympus, and you had the phone number, and you could listen in. Oh, thank God! So-
+
+[02:15:49] John Draper:  
+Now-
+
+[02:15:49] Art Bell:  
+Where does toilet paper come into this?
 
 [02:15:52] John Draper:  
 Well, we were-I was at a party with about three other people, and one of the persons picked the number and called it and asked for Olympus.
@@ -4136,13 +4154,13 @@ They wanted to investigate what the underground was like, and he interviewed a l
 Seven. Tell me, describe the difference between a good hacker and a bad hacker. The bad hacker obviously destroys email, blah blah blah. What is a good hacker?
 
 [02:25:30] Caller 22 (Seven):  
-Good hacker is someone who understands the technology they have before them, the foundation of the internet, the different tools they have available to them, the programming languages, has a fair understanding of it, has the ability to explore the limits of the technology. In other words, not doing what they're told to do, but exploring the boundaries, maybe finding some new uses for the internet, actually being a productive member of the internet community and designing new uses for the internet, instead of letting it just stay where it is now, hoping that someone else comes along and develops something. For example, a good example of a good hacker that then has created the World Wide Web. That was created by hackers because of their exploration and knowledge of the internet. We're able to put two and two together and come up with a new use for it. Yeah,
+Good hacker is someone who understands the technology they have before them, the foundation of the internet, the different tools they have available to them, the programming languages, has a fair understanding of it, has the ability to explore the limits of the technology. In other words, not doing what they're told to do, but exploring the boundaries, maybe finding some new uses for the internet, actually being a productive member of the internet community and designing new uses for the internet, instead of letting it just stay where it is now, hoping that someone else comes along and develops something. For example, a good example of a good hacker that then has created the World Wide Web. That was created by hackers because of their exploration and knowledge of the internet. We're able to put two and two together and come up with a new use for it. Yeah?
 
-[02:26:09] Art Bell:  
-That's
+[02:26:10] Art Bell:  
+That's right.
 
-[02:26:09] Caller 22 (Seven):  
-Right. And things continue to happen. There are good hackers out there. There are bad ones, obviously.
+[02:26:10] Caller 22 (Seven):  
+That kind of thing continues to happen. There are good hackers out there. There are bad ones, obviously.
 
 [02:26:14] Art Bell:  
 In the same way that I'm a ham operator, and ham operators early in electronics developed a lot of things that contributed to national security and the advancement of electronics generally.
@@ -4394,13 +4412,7 @@ Okay.
 Very briefly, I work at a small hotel here, and we had a- three weeks ago had a meeting with the general manager, and he was ranting and raving. It's a small hotel, so there's only one person that staffs the front desk and does everything: answers phone, checks people in, checks out, concierge, right? You get real busy. So the gentleman is walking around and he's waving this phone bill in his hand, and he just hit. I mean, he's really mad. And so what he says is that there's a scam going on, and people are calling in and getting to a room in a hotel, and getting talking to the person in the room to taking the phone off the hook, and leaving it off the hook. And he says what happens is at that point they can then call around the world. And he shows us the phone bill, and it was three separate calls on the same day to Vietnam, totaling $870.
 
 [02:33:37] Art Bell:  
-My God,
-
-[02:33:37] Caller 25 (Mike):  
-You know
-
-[02:33:38] Art Bell:  
-I've heard of this. Have you, Captain?
+My God. You know, I've heard of this. Have you, Captain?
 
 [02:33:41] John Draper:  
 Ah, it wouldn't surprise me.
@@ -5360,10 +5372,22 @@ That kind of thing.
 Yep.
 
 [03:00:08] Caller 36:  
-But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for?
+But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for, and the different phone companies?
 
-[03:00:26] Art Bell:  
-All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
+[03:00:24] Art Bell:  
+All right, that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, Captain-
+
+[03:00:38] John Draper:  
+Now, in a-
+
+[03:00:39] Art Bell:  
+The phone companies-
+
+[03:00:40] John Draper:  
+Sorry.
+
+[03:00:40] Art Bell:  
+Do bill differently, don't they? In other words, I see a lot of advertisements. Some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
 
 [03:00:50] John Draper:  
 Well, okay, Pac Bell and AT&T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, 80¢ for every call. That's AT&T's rates. At least that's what AT&T's rates were last time I checked. Now they may have changed. And don't quote me on this, please.
@@ -5848,22 +5872,25 @@ About the size of a postage stamp?
 No, sir. It's about a third of your screen.
 
 [03:12:55] John Draper:  
-Huh, third of the screen.
+Huh, third of the screen. It's not bad.
 
 [03:12:56] Art Bell:  
-Oh, yes. New technology. West of the Rockies. You're on the air with Captain Crunch.
+Oh, yeah. It's new technology. West of the Rockies. You're on the air with Captain Crunch. Hello.
 
 [03:13:02] Caller 44:  
-Hello. All right. This is region 909.
+Art, this is region 909.
 
 [03:13:05] Art Bell:  
-Where is that? And it says
+Where's that?
 
-[03:13:06] Caller 44:  
-Southern California.
+[03:13:05] Caller 44:  
+It's in Southern California.
+
+[03:13:07] Art Bell:  
+Okay.
 
 [03:13:07] Caller 44:  
-Okay. You were the news. What I got a problem with? I've got a phone bill for $185.
+You were the news. What I got a problem with? I've got a phone bill for $185.
 
 [03:13:15] Art Bell:  
 And you didn't make the calls.

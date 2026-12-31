@@ -706,10 +706,16 @@ And of course, they can get it through the website as well. And you can call 1-8
 Colorado zip code.
 
 [00:38:27] Neil Slade:  
-80206. 80206.
+80206.
 
-[00:38:32] Art Bell:  
-All right. Well, obviously, we've got a link up there right now. Is there an email address where anybody can contact you?
+[00:38:28] Art Bell:  
+80206.
+
+[00:38:31] Neil Slade:  
+And of course, they can get it through the website as well.
+
+[00:38:33] Art Bell:  
+$12.95. All right. Well, obviously, we've got a link up there right now. Is there an email address where anybody can contact you?
 
 [00:38:39] Neil Slade:  
 Sure. It's nslade.
@@ -760,7 +766,13 @@ Sure. Where are you, by the way?
 We're just east of the Twin Cities, about 80 miles. We are in a small town called Wheeler, Wisconsin.
 
 [00:45:07] Art Bell:  
-Wheeler, Wisconsin. Right. Okay. Boy, you've done a lot of stuff. I definitely have heard of all the Iron Mountain stuff that you've done. I've heard a lot about that, and you did all that, huh?
+Wheeler, Wisconsin.
+
+[00:45:10] Stewart Best:  
+Right.
+
+[00:45:11] Art Bell:  
+Okay. Boy, you've done a lot of stuff. I definitely have heard of all the Iron Mountain stuff that you've done. I've heard a lot about that, and you did all that, huh?
 
 [00:45:21] Stewart Best:  
 Oh yes.
@@ -1720,7 +1732,7 @@ Right.
 No sound, just floating along.
 
 [01:51:11] Art Bell:  
-Okie-doke. So we've got one or two things here. We've got either-
+Okie-doke. So we've got one or two things here. We've got either it's-
 
 [01:51:15] Stewart Best:  
 Let me tell you a story.
@@ -2230,7 +2242,19 @@ Yes. The well, actually.
 Or that was the Nephilim.
 
 [02:17:47] Stewart Best:  
-That was the Nephilim, was the product. The Nephilim simply means fallen ones.
+That was the Nephilim,
+
+[02:17:49] Art Bell:  
+Yeah.
+
+[02:17:49] Stewart Best:  
+Was the product.
+
+[02:17:50] Art Bell:  
+Yeah.
+
+[02:17:50] Stewart Best:  
+The Nephilim simply means fallen ones.
 
 [02:17:51] Art Bell:  
 Fallen angels mating with our ladies, earth girls.
@@ -2902,7 +2926,7 @@ Yes.
 Oh, have you received their email today about the Holy Rock, which is the Rock of Abraham and Isaac? And it was also reported in Haaretz, the newspaper in Jerusalem.
 
 [02:55:27] Stewart Best:  
-No, yeah, but-
+No, I haven't.
 
 [02:55:28] Caller 10:  
 Okay. What they're stating is that what Haaretz was alluding to is that they've had reports of the rock starting to- water was coming from the rock to make-
@@ -2920,10 +2944,10 @@ Okay, well, in one of the prophecies in Ezekiel, what will happen in the millenn
 Well, earlier in the program, much earlier in the program, I said I had been taking a youth elixir.
 
 [02:56:38] Caller 10:  
-No, this isn't Scotch, though.
+Yeah, but this- no, this isn't Scotch, though. No.
 
 [02:56:42] Art Bell:  
-Goodbye. East of the Rockies, You're on the air. Hi, Stewart Best, Art Bell, whoever else might be around.
+Goodbye. East of the Rockies, You're on the air. Hi. With Stewart Best, Art Bell, whoever else might be around.
 
 [02:56:50] Caller 11:  
 Good morning, Art.
@@ -2947,7 +2971,10 @@ Yes, yes, sir.
 Well, so there is no doubt that things are happening. My question is, what- Stewart, What do you attribute the Earth's magnetic field to? I mean, whenever we see magnetism, there's always an electric current to go with it. And one theory that I've looked into is basically an electric current around the iron core.
 
 [02:57:31] Stewart Best:  
-Yes, that's sure-
+Yes, that-
+
+[02:57:32] Art Bell:  
+Sure.
 
 [02:57:32] Caller 11:  
 Of the Earth.

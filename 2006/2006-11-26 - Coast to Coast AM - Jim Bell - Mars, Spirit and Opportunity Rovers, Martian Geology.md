@@ -410,7 +410,7 @@ Yeah, I actually put it back in my chest.
 Now you're the first one I've ever heard that put back an implant.
 
 [00:40:05] Caller 6 (Terry):  
-Yeah, it is. That's it's actually really weird.
+Yeah, it is. That's it's actually really weird. I couldn't understand it.
 
 [00:40:07] Art Bell:  
 Wait a minute. Wait a minute. Why did you put it back?
@@ -520,7 +520,7 @@ And the Opportunity rover has just passed 9,500 meters, or you know, more than 6
 What have we learned, Professor, that we did not know before the missions?
 
 [00:49:49] Jim Bell:  
-I think if I had to boil it down to one thing, that would be this: that there was liquid water on the surface of Mars a long time ago.
+I think if I had to boil it down to one thing, that would be this: that there was liquid water on the surface of Mars a long time ago. In other words-
 
 [00:50:01] Art Bell:  
 No, no longer in doubt.
@@ -735,7 +735,7 @@ Listen, at some point during the weekend, I wanted to mention this. Being here o
 
 And toward that end, and any other end, if you'd like to get hold of me, here is the way you do it. I'm `artbell@aol.com`, or perhaps better, `artbell@mindspring.com`. That's A-R-T-B-E-L-L at Mindspring, M-I-N-D-S-P-R-I-N-G dot com. `Artbell@mindspring.com`, and I certainly on any subject would love to hear from you. In a moment, we continue with Professor Bell.
 
-Well, all right, let's get a couple of things out of the way very quickly, Professor Bell. The face on Mars. Do the latest images that we've received of the face on Mars do they make it a dead issue? Is it Richard C. Hoagland? I've done many shows. I'm sure you've heard him many times. With Richard, he sees things that I and I don't. I see rocks most times when he sees faces. But these latest images - is it a dead issue now?
+Well, all right, let's get a couple of things out of the way very quickly, Professor Bell. The face on Mars. Do the latest images that we've received of the face on Mars do they make it a dead issue? Is it- Richard Hoagland, I've done many shows. I'm sure you've heard him many times. With Richard, he sees things that I and I don't. I see rocks most times when he sees faces. But these latest images - is it a dead issue now?
 
 [01:23:41] Jim Bell:  
 Well, I don't know. I mean, you know, it's the latest images that have been coming down across the planet are spectacular and they show you know amazing landforms. I don't know if that I don't personally think that feature is a face, but do I think that makes it less spectacular? No, I, you know, as a geologist, as a as someone who admires beautiful photography, space photography, you know, they're beautiful landforms. I want to understand what causes mesas and knobs and hills and dales and channels and other things on Mars, and so do the you know the folks that I know who work on this and the approach that people like that are taking, I think it's reasonable. You know, you put forth a hypothesis and you come up with tests to test the hypothesis and you see if your idea matches what's coming back in the data and you know just because I haven't been swayed, or others haven't been swayed. Doesn't mean you should stop. I mean, just you know, ask people like Copernicus and Galileo, right?
@@ -951,7 +951,13 @@ All right, here comes another Richard question. In the 19th century, serious mai
 Yeah, that would be a fun experiment to try. I, my estimate would be no, that we would not be able to see that. Again, it comes down to two issues. One is the sensitivity of the camera for taking pictures of astronomical objects is not very high. You also have to remember that the Earth is only is a morning or an evening star on Mars, just like Venus is for us. So it's always in the twilight sky. So it's never in the pitch black skies. It's already lose lost a bunch of contrast. It's also the Earth is only about the size of one or so pixel picture elements in the camera. So we don't, you know, we've seen the Earth in our pictures. But it appears just as a point like star in the sky. And so, unfortunately, we I don't think we'd have the sensitivity to do that experiment. It'd be a cool
 
 [01:49:54] Art Bell:  
-Is Mars is the Mars sky itself actually? If we were standing on the surface of Mars, would we see a reddish color in the sky? There are people who say it's blue.
+Is Mars is the Mars sky itself actually? If we were standing on the surface of Mars-
+
+[01:50:00] Jim Bell:  
+Mm-hmm.
+
+[01:50:00] Art Bell:  
+Would we see a reddish color in the sky? There are people who say it's blue.
 
 [01:50:05] Jim Bell:  
 Yeah, no, we would see a reddish color, and it's similar to the colors that we see in the sky on the Earth after there's been a big volcanic eruption, you know, Mount Pinatubo in your neighborhood went off not too long ago, and we got around the world. We were blessed with these beautiful reddish sunsets because of all the dust that was injected into the atmosphere of the Earth. That's the same process on Mars. We know Mars has a lot of dust in its atmosphere. The famous Mars dust storms sometimes completely cover the surface from view. We've seen that you know several times in the spacecraft era, and people going back to the 19th century with telescopes saw that as well.
@@ -976,7 +982,13 @@ It's discretionary funding. It's discretionary spending on the part of our gover
 All right, let's talk for a second about the private sector. It's not that there's nothing going on. For example, a very good friend of mine, Robert Bigelow, as you know, has launched a spacecraft and has eventual plans to try and put a hotel in space.
 
 [01:55:27] Jim Bell:  
-Yep. No, and I think that's that there is a definite future in that. There's a definite future in space tourism. There's a definite future in individual entrepreneurs, business people reaching out into the space frontier. I think those days are coming. But still, a dedicated, long-term program of getting astronauts into low Earth orbit, sending them to asteroids, sending them to the moon, sending them to Mars, is still only within the reach of one or more governments working together to put that kind of money together.
+Yep. No, and I think that's that there is a definite future in that. There's a definite future in space tourism. There's a definite future in individual entrepreneurs, business people reaching out into the space frontier. I think those days are coming. But still, a dedicated, long-term program of getting astronauts into low Earth orbit, sending them to asteroids, sending them to the moon, sending them to Mars, is still only within the reach of one or more-
+
+[01:56:00] Art Bell:  
+Governments.
+
+[01:56:01] Jim Bell:  
+Governments working together to put that kind of money together.
 
 [01:56:05] Art Bell:  
 That said, how has NASA's attitude about the kind of thing that Robert Bigelow and some others are doing? How has it morphed over time? I know that in the beginning, you guys weren't really all that wild about the private sector going to space. Has that changed?
@@ -1078,6 +1090,9 @@ I have a question here to lead off with. Do you think that a man could exist for
 
 [02:09:12] Jim Bell:  
 Well, that's a good question, John. I don't know. I sort of doubt it because the pressure is very low. It's not a vacuum, but it's only about 1% of the atmospheric pressure on the Earth. And so you know, the human body and your organs and your skin and all that you know assumes a certain needs a certain kind of pressure to maintain its shape and function, and your lungs and all that. So I think maybe a few seconds, but not minutes. But I'm not a doctor. I'm not a you know I'm not a biologist or a doctor, so I'm probably not qualified to give a you know real physiological answer. I'm just guessing.
+
+[02:09:55] Caller 7 (John):  
+Yeah-
 
 [02:09:55] Art Bell:  
 Do you think we would? Do you think we would explode as we would in the vacuum of space?

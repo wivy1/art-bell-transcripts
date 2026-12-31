@@ -1192,8 +1192,11 @@ Hi. Hello.
 [01:54:10] Art Bell:  
 Hello.
 
+[01:54:11] Craig O. Thompson:  
+Hello.
+
 [01:54:11] Caller 13:  
-Hello. This is really interesting. It's really bizarre that you would practically answer my question.
+This is really interesting. It's really bizarre that you would practically answer my question.
 
 [01:54:18] Art Bell:  
 Oh.
@@ -1201,7 +1204,7 @@ Oh.
 [01:54:18] Caller 13:  
 I live in Goldsboro, Pennsylvania, about 1,000 yards from Three Mile Island.
 
-[01:54:23] Art Bell:  
+[01:54:23] Craig O. Thompson:  
 Mm-hmm.
 
 [01:54:24] Caller 13:  
@@ -1715,13 +1718,19 @@ Hey, how's it going, Art?
 Okay.
 
 [02:34:36] Caller 22 (Richie):  
-Hey, Craig. I got one question. What's the likeliness or the possibility of somebody taking a nuke and taking picking either coast and dropping it either right off the coast or in a tender spot somewhere where it could really set something off for the entire coast and not just thinking of one specific city?
+Hey, Craig. I got one question. What's the likeliness or the possibility of somebody taking a nuke and taking picking either coast and dropping it either right off the coast or in a tender spot somewhere where it could really set something off for the entire coast and not just thinking of one specific city area?
 
 [02:34:58] Art Bell:  
 You mean like some sort of geologic event?
 
 [02:35:00] Caller 22 (Richie):  
-Exactly. And starting it off with a nuke that they could somehow acquire.
+Exactly.
+
+[02:35:01] Art Bell:  
+Mm-hmm.
+
+[02:35:02] Caller 22 (Richie):  
+And starting it off with a nuke that they could somehow acquire.
 
 [02:35:05] Art Bell:  
 Yeah. A nuclear weapon, I think, is small potatoes compared to the energy released by geologic events. But could you begin one with a nuclear device? I don't know, Craig.

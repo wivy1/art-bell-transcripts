@@ -588,7 +588,7 @@ All right.
 As some people have surmised.
 
 [01:01:20] Art Bell:  
-All right. Good evening. You're on the air with George Knapp from Jackie Gaughan's Plaza Hotel. Where are you calling from?
+All right. Good evening. You're on the air with George Knapp from Jackie Gaughan's Plaza Hotel. Where are you calling from, please?
 
 [01:01:27] Caller 2:  
 San Diego.

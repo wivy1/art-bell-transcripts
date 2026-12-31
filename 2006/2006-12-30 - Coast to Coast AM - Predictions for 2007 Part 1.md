@@ -340,7 +340,7 @@ Well, listen. China wants Taiwan, and you know we've got kind of a deal where we
 Well, I'm leaning more towards airspace for planes flying over America and China, trying to close the gap between America and China.
 
 [00:35:31] Art Bell:  
-Okay. A big treaty with China.
+Mm-hmm. Okay. A big treaty with China.
 
 [00:35:34] Caller 8 (Pete):  
 Yeah, I'm thinking it's going to be an act of good faith, but that's my prediction. Late, like November or December of next year.
@@ -2196,8 +2196,8 @@ Okay, Al Qaeda hits a cruise ship, and you think it'll be, and you're even predi
 [02:28:04] Caller 48 (Patton):  
 Yes, it will go after a low-level cruise ship like Carnival.
 
-[02:28:09] Art Bell:  
-All right, thank you very, very much for the prediction. It is number forty-eight, and if I hurry, we're going to make fifty or better. And I've got that one down. Boy, oh boy, that is a distinct possibility. I think that cruise lines, not just Carnival, but all of them, are pretty much on the alert for a possible problem. They would, I suppose, be considered relatively soft targets compared to something in the continental U.S. All right, let me look at times here and go to the international line and Pamela in Ontario.
+[02:28:08] Art Bell:  
+Mm-hmm. All right, thank you very, very much for the prediction. It is number forty-eight, and if I hurry, we're going to make fifty or better. And I've got that one down. Boy, oh boy, that is a distinct possibility. I think that cruise lines, not just Carnival, but all of them, are pretty much on the alert for a possible problem. They would, I suppose, be considered relatively soft targets compared to something in the continental U.S. All right, let me look at times here and go to the international line and Pamela in Ontario.
 
 [02:28:47] Caller 49 (Pamela):  
 Hi, Art.

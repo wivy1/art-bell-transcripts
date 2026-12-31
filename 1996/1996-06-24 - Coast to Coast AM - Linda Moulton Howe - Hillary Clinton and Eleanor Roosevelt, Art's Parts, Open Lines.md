@@ -1705,19 +1705,19 @@ No, there haven't.
 Oh, yes, there have.
 
 [01:34:21] Caller 27:  
-Never before.
+Not in my city. Never before.
 
 [01:34:22] Art Bell:  
 Oh, there have too. Are you kidding?
 
 [01:34:24] Caller 27:  
-And I did want to mention another thing. In San Francisco,
+And I did want to mention another thing.
 
-[01:34:28] Art Bell:  
-Come on.
+[01:34:25] Art Bell:  
+In, in San Francisco? Come on, there have been home-
 
 [01:34:28] Caller 27:  
-There have been no. I've lived in this city 50 years, and I've never seen these people like they are now.
+No, I've lived in this city 50 years, and I've never seen these people like they are now.
 
 [01:34:33] Art Bell:  
 Well, then you haven't driven down to the right areas. Come on, give me a break. There have always been homeless. Are there markedly more homeless right now than ever before per capita? I don't think so. Is it rough out there? Yes, it is rough out there. Is it the Great Depression? No way, no way. Look at any economic statistic you want to. I accept the debt. Now that's a separate story. But I mean, in terms of the current condition of the economy, whether you want to look at unemployment or the performance of the stock market, or business inventories, or demand, or national sales figures, retail sales, or home sales, or whatever measure of the economy you want to use right now. You might argue that it's rough and that there is some downsizing going on, but the economy is also creating jobs. So it may be rough out there, but this is no great depression. And you sounded like you should be old enough to remember what a real recession or depression really is like. It's not like this, believe me.

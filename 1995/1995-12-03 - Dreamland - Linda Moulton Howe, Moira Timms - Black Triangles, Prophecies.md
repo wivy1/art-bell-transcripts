@@ -251,7 +251,7 @@ Which would-
 So-
 
 [00:30:05] Art Bell:  
-Which would point towards some sort of nuclear-
+Which would point toward some sort of nuclear-
 
 [00:30:08] Moira Timms:  
 So that could be the atomic bomb, you know,
@@ -260,7 +260,7 @@ So that could be the atomic bomb, you know,
 Yes.
 
 [00:30:10] Moira Timms:  
-An old prototype, you know, that kind of thing. And in fact, even when the atomic bomb was dropped, the code name was Baby Jesus, or Little Boy. There's variations as to what it was actually called.
+An old proto-, you know, that kind of thing. And in fact, even when the atomic bomb was dropped, the code name was Baby Jesus, or Little Boy. There's variations as to what it was actually called.
 
 [00:30:22] Art Bell:  
 It was Little Boy and Fat Man.

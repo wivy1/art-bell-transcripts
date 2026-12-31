@@ -53,7 +53,13 @@ Oh yes,
 Yes, and there was a lot of I purchased a video in '94 with some footage about that, and where it shows the shadow coming up towards the camera.
 
 [00:18:22] Art Bell:  
-Yeah, that's right. I've seen that footage, and it's very impressive to me. Now, as you know, last night Richard and I just rocked and rolled the whole time about various aspects of all this. I am in basic agreement with him regarding the fact that I really do believe, how I have come to believe, with some certainty that there was at one time life on Mars. Beyond that, and with regard to so much of what Richard has to say about NASA and the cabal and all the rest of it, I don't know. I'm not so sure about that. I am, of course, somewhat curious about the two-thirds and climbing number of missions that have failed to the Red Planet. I mean, there is something going on there. Maybe it's just really hard. East of the Rockies, you're on the air. Hi.
+Yeah, that's right. I've seen
+
+[00:18:23] Caller 1:  
+Yeah.
+
+[00:18:24] Art Bell:  
+that footage, and it's very impressive to me. Now, as you know, last night Richard and I just rocked and rolled the whole time about various aspects of all this. I am in basic agreement with him regarding the fact that I really do believe, how I have come to believe, with some certainty that there was at one time life on Mars. Beyond that, and with regard to so much of what Richard has to say about NASA and the cabal and all the rest of it, I don't know. I'm not so sure about that. I am, of course, somewhat curious about the two-thirds and climbing number of missions that have failed to the Red Planet. I mean, there is something going on there. Maybe it's just really hard. East of the Rockies, you're on the air. Hi.
 
 [00:19:20] Caller 2:  
 Art.
@@ -158,7 +164,13 @@ You're going to listen to people who have predictions, particularly guests that 
 Ah, well, I'll tell you, I only have one rule with predictions regarding candidates or those already in office, and that rule is that you're not allowed to predict their death, their assassination. Other than that, if people want to predict their winning or losing, that's fine. But anything else gets me knocks on my door by guys in dark suits with lumps, you know, like guns.
 
 [00:24:36] Caller 3 (Larry):  
-Understand your position, and I appreciate that. Yes, but are you going to say you've never had second thoughts or third thoughts about what happened in 2000 with a couple of your guests predicting Bush coming in and then him slipping by slipping in by a hair?
+Understand your position, and I appreciate that.
+
+[00:24:38] Art Bell:  
+Yes, that is my position.
+
+[00:24:38] Caller 3 (Larry):  
+But are you going to say you've never had second thoughts or third thoughts about what happened in 2000 with a couple of your guests predicting Bush coming in and then him slipping by slipping in by a hair?
 
 [00:24:51] Art Bell:  
 Well, but that was accurate.
@@ -1724,7 +1736,7 @@ Of dealing with large-scale systems in space. I mean, none of them could be buil
 Well, what kind of world would it be now if we didn't have a pen which you could write with upside down?
 
 [02:06:59] James McCanney:  
-Or zeppelin.
+Or Teflon.
 
 [02:07:00] Art Bell:  
 By the way, the movie was Armageddon.
@@ -1790,10 +1802,16 @@ But that isn't what the gentleman is saying here. He's saying that the given pol
 But who would have believed it in this country? They would have. There's a certain element of saying things, and of course, I run into that. Say, for example, just on this show, I have to pick and choose very carefully how I say things or how I build them into the total picture of what I'm saying, because and of course, that's the same with any international political situation. You have to estimate what that other group of people are going to believe, and if they're not going to believe what you're saying, then, you're actually creating a bigger problem for yourself than you are by trying to tell what you believe to be true.
 
 [02:14:23] Art Bell:  
-So, their point of view was then that if they had exposed us as a fraud, people would have said, "Oh, baloney! The only fraud here is the Soviet Union, and it's a bunch of damn sour grapes." Right. We, oh,
+So, their point of view was then that if they had exposed us as a fraud, people would have said, "Oh, baloney! The only fraud here is the Soviet Union, and it's a bunch of damn sour grapes."
+
+[02:14:39] James McCanney:  
+Right.
+
+[02:14:39] Art Bell:  
+We-
 
 [02:14:40] James McCanney:  
-Absolutely.
+Oh, absolutely.
 
 [02:14:40] Art Bell:  
 We saw ourselves go to the moon, so that's what we would say. I see what you're saying. All right. Interesting answer. Here come the folks. First-time caller line. You're on the air with Professor McCanney. Hello.
@@ -2330,7 +2348,13 @@ Allegations of that, but from my knowledge of the Tesla Tower, see the atmospher
 Right.
 
 [02:44:44] James McCanney:  
-So you have to literally do what I was telling you before to drill through the atmosphere and cause the current to then flow down. All right. By itself, it's not going to cause a tremendous current.
+So you have to literally do what I was telling you before to drill through the atmosphere and cause the current to then flow down.
+
+[02:44:54] Art Bell:  
+Mm-hmm. All right.
+
+[02:44:54] James McCanney:  
+In itself, it's not going to cause a tremendous current.
 
 [02:44:56] Art Bell:  
 Gotcha. West of the Rockies, you're on the air with Professor McCanney, hi.

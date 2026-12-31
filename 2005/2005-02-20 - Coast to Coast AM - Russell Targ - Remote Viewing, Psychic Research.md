@@ -1177,19 +1177,31 @@ I want to just very briefly invite experienced, trained remote viewers to send m
 By all means, I'm sure you'll get plenty of response. But my question was about a cosmic ethical barrier. In other words, is there any? Is there no limit to what can be done, both on the positive end, the negative side? What some people might consider the negative side-personal gain-some people might consider that sort of a beyond some sort of ethical line for all of this. But apparently, there is no such line. Is that right?
 
 [01:54:40] Russell Targ:  
-It's the same line that limits your ethical behavior in any other way, that is there ethics that limit whether you go out and beat somebody up and rob them. That I'm six and a half feet tall, I could go up out down the street and beat somebody up and rob her. I don't do that because -
+It's the same line that limits your ethical behavior in any other way, that is there ethics that limit whether you go out and beat somebody up and rob them. That I'm six and a half feet tall, I could go up out down the street and beat somebody up and rob her. I don't do that.
+
+[01:54:59] Art Bell:  
+But -
+
+[01:54:59] Russell Targ:  
+Because that -
 
 [01:55:00] Art Bell:  
-But there's no such -
+But, but there's no such line.
 
 [01:55:01] Russell Targ:  
-Because my ethical -
+Against my ethical -
 
 [01:55:02] Art Bell:  
 Got it. But -
 
 [01:55:03] Russell Targ:  
-Ethical purpose. People simply don't want to live in that kind of world.
+Ethical purpose.
+
+[01:55:04] Art Bell:  
+But -
+
+[01:55:04] Russell Targ:  
+People simply don't want to live in that kind of world.
 
 [01:55:07] Art Bell:  
 Yes, but in the process itself, there is no such limit. The only limit is your own ethical -
@@ -1561,7 +1573,7 @@ Yes.
 The great body of Stevenson's work is quite convincing that some aspect does persevere.
 
 [02:30:47] Art Bell:  
-Well, it certainly would be a good subject, but you're not again. You're not so much remote viewing anymore. I mean, you're sort of a father along with Ingo. I mean, you're right there at the -
+Well, it certainly would be a good subject, but you're not again. You're not so much remote viewing anymore. I mean, you're sort of a father along with Ingo. I mean, you're right there at the top of the pyramid.
 
 [02:31:00] Russell Targ:  
 Well, I'm very interested in using remote viewing in the stock market as a vehicle for convincing the world that this is real. I think the people understand money. See, I've published papers in Nature and the Proceedings of the Engineering Society, and it really doesn't make any difference. What people get excited about the reason that NOVA did a story about us is that we made money in the silver market. So we are re-investigating using psychic abilities in the market as a vehicle for demonstrating the reality of this.

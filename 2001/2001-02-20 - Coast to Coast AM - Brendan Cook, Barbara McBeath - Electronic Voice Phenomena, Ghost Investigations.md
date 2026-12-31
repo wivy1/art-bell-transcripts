@@ -89,13 +89,22 @@ It was like walking from one room to another.
 That'd do it. Looking down, seeing your own body. Go, oh, I died, huh?
 
 [00:10:08] Barbara McBeath:  
-I think a lot of cases, if there's like an accidental death, a murder…
+I think a lot of cases, if there's like an accidental death, a murder, and-
 
 [00:10:18] Art Bell:  
-And that's where most of the ghost stories come from.
+That's where most of the ghost stories come from.
+
+[00:10:20] Barbara McBeath:  
+Yes.
 
 [00:10:20] Art Bell:  
-Yes, they come from suicides. They come from unrequited love. They come from murders, as you said. They come from unexpected and fast deaths, and it would seem like whatever it is that's left, as you point out, I guess either doesn't know it's dead, or isn't prepared to accept the fact that it's dead.
+They come from suicides.
+
+[00:10:22] Barbara McBeath:  
+Yes.
+
+[00:10:22] Art Bell:  
+They come from unrequited love. They come from murders, as you said. They come from unexpected and fast deaths, and it would seem like whatever it is that's left, as you point out, I guess either doesn't know it's dead, or isn't prepared to accept the fact that it's dead.
 
 [00:10:47] Barbara McBeath:  
 That seems to be the case to me. What in the research that I've done,
@@ -158,7 +167,19 @@ That's why we're documenting and researching what we do come across. But I know 
 Kind of like the lady in the white dress who is found walking on the same road, right? And seen by people year after year after year doing the same thing. You know, to me, if you were conscious and you were trapped into that as a ghost, that would be a living hell. I mean-
 
 [00:14:07] Barbara McBeath:  
-Yes, it would. And ghosts are really to be pitied. Oh, from my viewpoint, I think they're very sad. I think they're almost it's kind of tragic how they are stuck and-
+Yes, it would.
+
+[00:14:08] Art Bell:  
+To have to just-
+
+[00:14:08] Barbara McBeath:  
+And ghosts are really to be pitied.
+
+[00:14:11] Art Bell:  
+Oh?
+
+[00:14:11] Barbara McBeath:  
+From my viewpoint, I think they're very sad. I think they're almost it's kind of tragic how they are stuck and-
 
 [00:14:26] Art Bell:  
 Stuck. So in other words, instead of off doing the heavenly boogie somewhere, the non-material heavenly boogie, they're down here stuck, repeating some something again and again and again.
@@ -509,13 +530,19 @@ You know, I have no idea. He might have been extremely upset that we were even i
 And you went in?
 
 [00:36:49] Brendan Cook:  
-Well, well, yeah.
+Well-
+
+[00:36:49] Barbara McBeath:  
+Yes.
+
+[00:36:49] Brendan Cook:  
+Yeah, well, yeah. Yeah.
 
 [00:36:51] Art Bell:  
-People lost your mind. If there was a sign up there on a room like that, I would not. What was the sign? Said what again?
+You people lost your mind? If there was a sign up there on a room like that, I would not. What was- the sign said what again? He-
 
 [00:36:59] Brendan Cook:  
-The sign. I mean, it was in big letters on the wall that said, "He who enters this room will die by the hands of the master Satan."
+The sign, I mean, it was in big letters on the wall that said, "He who enters this room will die by the hands of the master Satan."
 
 [00:37:07] Art Bell:  
 Oh, yeah. You guys, you must be really fearless. That's all I can say. The master Satan, great. All right, we've got time for another track, number 4. What's coming up?
@@ -1151,7 +1178,13 @@ Kick some human butt and spirit butt. Boy, that would be some fight to see. I gu
 I think it's neat how their personalities come through. I mean, every one of them have a definite personality.
 
 [01:07:47] Art Bell:  
-You really are making a very good point. The strength of the personalities coming through. Some in screams, some in whispers, some in threats. Yeah, in all different manners. Now that's a very good point. Very good point. And remember, folks, recorded on empty audio tapes. So this is no mistake of crosstalk or something not quite erased or any of the rest of it. This is voices that are appearing on tapes from nowhere. At least nowhere that we know about. All right, number 15.
+You really are making a very good point. The strength of the personalities coming through. Some in screams, some in whispers, some in threats.
+
+[01:07:56] Barbara McBeath:  
+Yeah.
+
+[01:07:57] Art Bell:  
+In all different manners. Yeah, that's a very good point. Very good point. And remember, folks, recorded on empty audio tapes. So this is no mistake of crosstalk or something not quite erased or any of the rest of it. This is voices that are appearing on tapes from nowhere. At least nowhere that we know about. All right, number 15.
 
 [01:08:19] Brendan Cook:  
 This one is really interesting because it's one that's directed right towards what we're talking about. Barbara had recorded a voice, and we were all sitting around her. She was playing this voice for us, and we were trying to figure out what this voice said. And this man's voice comes in, and he says, "It says Arthur."
@@ -1571,10 +1604,10 @@ Plus, they have a counter so that we know exactly where the voice is on the tape
 All right. Okay. So that's the equipment you use. And what kind of tape do you use?
 
 [01:27:39] Brendan Cook:  
-Well,
+Uh.
 
 [01:27:41] Barbara McBeath:  
-We've used all kinds: the Memorex, the TDK, Panasonic, it doesn't matter.
+Well, we've used all kinds: the Memorex, the TDK, Panasonic, it doesn't matter.
 
 [01:27:49] Brendan Cook:  
 And one thing I've just found out is, any of the chromium dioxide tapes have a tendency to bleed and duplicate voices.
@@ -2242,7 +2275,7 @@ If you have the ability to maybe transfer it to a WAV file, just you know the an
 [01:56:39] Art Bell:  
 All right, so it's GIS at ghostpix. That's P-I-X, G-H-O-S-T-P-I-X. GIS at `ghostpix.com`, right? And you'd like WAV files?
 
-[01:56:50] Caller 4 (Josh):  
+[01:56:50] Brendan Cook:  
 Yes.
 
 [01:56:50] Art Bell:  
@@ -2483,19 +2516,28 @@ Super fun.
 Their email is GIS at `ghostpix.com`. G-H-O-S-T-P-I-X dot com. Do you receive a lot of WAV files from people?
 
 [02:04:43] Brendan Cook:  
-You know, actually, we don't. We receive a lot of pictures. You will know how to send WAV files, but we actually don't receive a lot of WAV files, no.
+You know, actually, we don't. We receive a lot of pictures.
+
+[02:04:47] Art Bell:  
+You will now.
+
+[02:04:47] Brendan Cook:  
+And questions on how to send WAV files, but we actually don't receive a lot of WAV files, no.
 
 [02:04:53] Art Bell:  
 You're all- you're set up obviously for computers there because you've dealt with processing the audio, right?
 
-[02:04:59] Barbara McBeath:  
+[02:04:59] Brendan Cook:  
 Yes.
 
 [02:05:00] Art Bell:  
 So WAV files would be a good thing.
 
-[02:05:03] Barbara McBeath:  
-Yes. Yes. They're. Although we're. Yeah, they're easy, but most of the things that we post, we know what was happening at that time. We.
+[02:05:03] Brendan Cook:  
+Yes, yeah, they're extremely easy.
+
+[02:05:04] Barbara McBeath:  
+Although we're- yeah, they're easy, but most of the things that we post, we know what was happening at that time. We.
 
 [02:05:13] Art Bell:  
 In other words, you had control.

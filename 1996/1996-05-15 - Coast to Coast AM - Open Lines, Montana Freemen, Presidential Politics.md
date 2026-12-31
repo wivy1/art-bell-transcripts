@@ -863,10 +863,10 @@ Right.
 And so now they're held up with guns, and it's standoff. I mean, that's what's going on out there. It's a standoff. Federal government's not moving. Probably politically scared to death after Waco and Ruby Ridge.
 
 [01:00:58] Caller 14:  
-Yeah, but this is a little bit more advanced than the Waco,
+Yeah, but this is a little bit more advanced than the Waco thing, huh?
 
 [01:01:01] Art Bell:  
-I Know. Well, it's different.
+Well, it's different.
 
 [01:01:04] Caller 14:  
 Yeah.

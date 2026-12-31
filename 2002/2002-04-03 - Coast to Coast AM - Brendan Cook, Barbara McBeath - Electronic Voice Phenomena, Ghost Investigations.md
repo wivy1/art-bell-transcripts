@@ -260,7 +260,7 @@ I wanted to do a follow-up call. You had a gentleman on last fall that was talki
 That's right.
 
 [00:33:37] Caller 2 (Ralph):  
-I wonder if you could provide a little follow-up information.
+Wonder if you could provide a little follow-up information on that.
 
 [00:33:40] Art Bell:  
 Actually, right this second, I can't. I don't know what the current status is. What else they've dug up, whether they've been back there or anything else. So I would have to go back, and I will do so, to one of the parties. You know, there's a lot of fighting going on about that. A lot of researchers, sir. You may or may not know this, and if you don't, then let everybody know at the same time. A lot of researchers on those caves, those Illinois caves.
@@ -302,7 +302,7 @@ Saint Cloud, Minnesota.
 Okay.
 
 [00:34:44] Caller 3 (Patrick):  
-Patrick.
+Name's Patrick.
 
 [00:34:45] Art Bell:  
 Glad to have you, Patrick.
@@ -410,13 +410,19 @@ You know that's what I thought too. I mean, are both these bodies swimming in th
 Pretty much. In fact, it's a fairly even split there. So you would think that any fin motion would drive the fish forward more or less straight ahead, and maybe at more of so. This must been a fast fish.
 
 [00:36:52] Caller 3 (Patrick):  
-Fast fish. Well, northerns do grow quick. Start it with the frogs. Now I guess it's going to start with the fish. Well, well, I haven't seen a mutated frog in quite some time now, though.
+Fast fish. Well, northerns do grow quick. Started with the frogs. Now I guess it's going to start with the fish.
+
+[00:36:57] Art Bell:  
+Well. Well-
+
+[00:36:59] Caller 3 (Patrick):  
+Well, I haven't seen a mutated frog in quite some time now, though.
 
 [00:37:02] Art Bell:  
 Good.
 
 [00:37:02] Caller 3 (Patrick):  
-So that that is a good sign.
+So that is a good sign.
 
 [00:37:04] Art Bell:  
 All right. Well, listen, I appreciate your call, sir.

@@ -616,7 +616,13 @@ Yeah, yeah, yeah. The rules say one.
 All right.
 
 [00:28:18] Art Bell:  
-And you know you got to live by the rules, right? Yeah, right. Yeah. World is full of rules. Even we have them. Only one thought-out prediction. So give us your best. I mean, don't toy around here. We need your very best, and you need to think about this ahead of time. So the USA basketball team wins the gold this year. Coming. Good. West of the Rockies, you're on the air. Hello.
+And you know you got to live by the rules, right?
+
+[00:28:20] Caller 8 (Louis):  
+Yeah, right.
+
+[00:28:21] Art Bell:  
+Yeah. World is full of rules. Even we have them. Only one thought-out prediction. So give us your best. I mean, don't toy around here. We need your very best, and you need to think about this ahead of time. So the USA basketball team wins the gold this year. Coming. Good. West of the Rockies, you're on the air. Hello.
 
 [00:28:43] Caller 9:  
 All right.
@@ -1270,7 +1276,7 @@ Troops out of Iraq by the end of the year. That's very, very, very, very optimis
 Oh, that shadow government, I think he was talking about. He did mention it, but what it was talking about was the ones who they're hiding in West Virginia and hiding in Colorado.
 
 [00:51:56] Art Bell:  
-Yeah, we got that, but that is not, sir, what they call her.
+Yeah, we got that, but that is not, sir, what the caller meant.
 
 [00:51:59] Caller 19 (Fritz):  
 Yeah, I know. That's the other guy, sneaky bunch.
@@ -1375,10 +1381,16 @@ Right. It's going to hit the, probably hit in the ocean and create a tidal wave 
 Ah.
 
 [00:56:02] Caller 21 (Peter Zajac):  
-And this is based on.
+And this is based on biblical prophecy.
 
 [00:56:03] Art Bell:  
-Now, yes, I could tell right away. This is straight out of the Bible.
+Now this- yes, I could tell right away.
+
+[00:56:05] Caller 21 (Peter Zajac):  
+Yeah.
+
+[00:56:05] Art Bell:  
+This is straight out of the Bible.
 
 [00:56:07] Caller 21 (Peter Zajac):  
 Right. And it's going to happen when you see the, when you see summer coming.
@@ -2347,7 +2359,13 @@ Okay. I'm starting on the west coast: Seattle, Portland, San Francisco, L.A., Ch
 Well, I do notice Las Vegas was not on your list.
 
 [01:35:22] Caller 32 (Michelle):  
-Yeah, it didn't come up for me, and I was doing this intuitively, impression-wise. So, all right. For some reason, it didn't.
+Yeah, it didn't come up for me, and I was doing this intuitively, impression-wise. So-
+
+[01:35:28] Art Bell:  
+All right.
+
+[01:35:29] Caller 32 (Michelle):  
+For some reason, it didn't.
 
 [01:35:30] Art Bell:  
 Well, believe me, it is very carefully registered now as number 42, and I hope it. I sure hope it's wrong.

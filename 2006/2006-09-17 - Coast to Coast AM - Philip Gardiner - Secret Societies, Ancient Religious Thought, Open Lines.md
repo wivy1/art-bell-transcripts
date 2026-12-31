@@ -40,7 +40,13 @@ What an honor. What an honor indeed. I just wanted to first say before I get to 
 And I don't know any other way to. I don't. I honestly know no other way to deal with everybody here. I've always been honest with the audience, even in my personal life. And so, yeah, that's basically what it boiled down to. I tried to explain as best I could to everybody. I've had some, you know, I've lived long enough. I'm 61 years old now, and I've lived long enough to have had an awful lot happen to me. And it did boil down to that, and it was kind of either move forward with my life or just sort of stay there and fade away. And that's what would have happened. So I just, you know, I did what I've always done in my life. I turned it upside down.
 
 [00:25:03] Caller 1:  
-Unbelievable! I'm living in Detroit now, and in within a month I'll be in Honolulu, Hawaii, doing somewhat close to what you've done. Nothing on the same level. I'm not trying to make light of my situation, but I just wanted to thank you for what you did by that because I honestly thought that would be the end when I heard the news. I thought, well, for sure he's not going to, you know. And then to hear you from Manila doing this for your listeners, it's a great service, and I can't tell you how many nights that night you made me like settle down and relax and go to bed with all the problems I had? I got to think about quarks or you know the third moon that might be around a further planet. I mean, it was very, very therapeutic. But beyond all that, thank you. But I just have a quick question. I had a mental picture when you were in the desert of and after seeing the special actually of your quote compound. I'm curious where you are right now in terms of are the shades pulled? Do you try and keep it darker now? I know you used to say this is where we do our best work. Do you try?
+Unbelievable! I'm living in Detroit now, and in within a month I'll be in Honolulu, Hawaii, doing somewhat close to what you've done. Nothing on the same level. I'm not trying to make light of my situation, but I just wanted to thank you for what you did by that because I honestly thought that would be the end when I heard the news. I thought, well, for sure he's not going to, you know. And then to hear you from Manila doing this for your listeners, it's a great service, and I can't tell you how many nights that night you made me like settle down and relax and go to bed with all the problems I had? I got to think about quarks or you know the third moon that might be around a further planet. I mean, it was very,
+
+[00:25:40] Art Bell:  
+Yeah.
+
+[00:25:41] Caller 1:  
+Very therapeutic. But beyond all that, thank you. But I just have a quick question. I had a mental picture when you were in the desert of and after seeing the special actually of your quote compound. I'm curious where you are right now in terms of are the shades pulled? Do you try and keep it darker now? I know you used to say this is where we do our best work. Do you try and mimic that -
 
 [00:26:04] Art Bell:  
 Yes.
@@ -49,7 +55,13 @@ Yes.
 Still?
 
 [00:26:06] Art Bell:  
-Yes. Really. The answer to your question is absolutely yes. I have a little office. I have a little office here, and what I do is I darken it down and pull the shades. I've got mini blinds. I put those in first, followed by dark curtains, so I can make it like midnight in here.
+Yes.
+
+[00:26:06] Caller 1:  
+Really?
+
+[00:26:06] Art Bell:  
+The answer to your question is absolutely yes. I have a little office. I have a little office here, and what I do is I darken it down and pull the shades. I've got mini blinds. I put those in first, followed by dark curtains, so I can make it like midnight in here.
 
 [00:26:28] Caller 1:  
 Mr. Bell, I can't tell you how much of a thrill this was for me. What a pleasure to be able to speak with you. One of the highlights of my life. I've read all of your books, and I'm going to listen till the day I die. Thank you very, very much for Coast to Coast.
@@ -1300,7 +1312,13 @@ No, I can't let you do that, Chris. I can't let you do that because in the past 
 Oh no, no, no! But I understand. I'm sure your safety. There's another, and there's besides. I'll answer the Big Bang question, but there's also public safety issues around the Kundalini that if we could also go into just briefly.
 
 [02:01:01] Art Bell:  
-Well, get. Let's start with the Big Bang. Okay.
+Well, get - let's start with the Big Bang.
+
+[02:01:02] Caller 13 (Chris):  
+I'll do the Big Bang.
+
+[02:01:03] Art Bell:  
+Okay.
 
 [02:01:04] Caller 13 (Chris):  
 The deal is that no, yes, yes. The all that is God did create the universe. It wasn't as science understands it to be. Science in our society is still a very, very, very young format for understanding our universe. Okay, and it's also over the years it's become much more narrowed in its scope and in its willingness to understand differing viewpoints. I can tell you that the physical universe was, yes, it was created by the All That Is, that God, or God, however you choose to see it. It was not based on a Big Bang or an ever expanding model. Okay.
@@ -1708,7 +1726,19 @@ Well, she's an adult right now, and she has been going through a great deal in o
 Well, yeah. Look, America is based on pretty much a free-for-all. Now, the place where I draw that line is with children. Now, she said her daughter was an adult. Now, if she's an adult and she's at all familiar, really, with the net, for the most part, you can avoid that which you don't want to see, not entirely. Yes, she's right. Occasionally, things pop up that you don't want popping up. There's no question about it. It happens on the net, but pretty much you will be. Let's see, what's the way to put it? You will be the recipient of that which you seek. Not always, but for the most part. Let's go to Florida and Diane. Hello, Diane.
 
 [02:31:51] Caller 23 (Diane):  
-Hi. Hi. I've had three different experiences of kundalini rising. One was under the tutelage of somebody that didn't know what he was doing, in my opinion. And one that was a spontaneous one that was very quiet, and another very happy one. I've had things going on for years, happening to the body that no medical thing explained, and I had lots of questions. And I hit the books mostly from India on the subject.
+Hi.
+
+[02:31:52] Art Bell:  
+Hi.
+
+[02:31:53] Caller 23 (Diane):  
+I've had three different experiences of kundalini rising.
+
+[02:31:59] Art Bell:  
+Mm-hmm.
+
+[02:32:01] Caller 23 (Diane):  
+One was under the tutelage of somebody that didn't know what he was doing, in my opinion. And one that was a spontaneous one that was very quiet, and another very happy one. I've had things going on for years, happening to the body that no medical thing explained, and I had lots of questions. And I hit the books mostly from India on the subject.
 
 [02:32:32] Art Bell:  
 Right.

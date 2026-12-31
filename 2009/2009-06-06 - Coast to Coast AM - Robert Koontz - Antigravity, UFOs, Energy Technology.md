@@ -244,7 +244,13 @@ Still, in all though, you're one in a million. Most people who see UFOs curse th
 Yeah, I understand that, but also it was bright daylight. This was 11:30 in the afternoon on August 8 of 2002, and bright, bright day. And I stopped my car. I saw this unusual con- I thought it was a contrail. It wasn't a contrail, but it was so unusual I stopped my car. Now at that time, you were talking a lot about chemtrails, and I thought, well, maybe this is something to do with that. Now I don't necessarily know what chemtrails are or whether they're regular trails or not, but anyhow, I took these pictures and then I moved my car to get closer to the object. I drove about 6 miles, 7 miles. Now the object had to be moving slowly if I'm driving my car 6 or 7 miles to catch up with it, and I took I don't know three or four more pictures, took them home, blew them up on the computer, and I found that it was a disc-shaped object with a dome. It's not just a disc-shaped object. It's got a dome. There's two orientations of it. It's traveling slowly, and appears to be traveling trailing smoke. So, now my conclusion then was, well, not my conclusion. My thoughts were, what is going on, and what is holding that thing up in the air? I mean, you know, there wasn't the, it wasn't traveling fast enough for there to be some sort of lift, and the aerodynamic design of the thing wouldn't seem to be like an airplane. So, what is holding it up? And I came to the conclusion it was some sort of anti-gravitic system.
 
 [00:47:02] Art Bell:  
-Well, Bob, my late wife and I, if you've been a listener a long time, I think you know we had a sighting of a triangular object, and I estimated it, you know, 30 or 40 miles an hour. It was directly above us, and I said the exact same thing. Look, this was not aerodynamic flight. Simple as that. The air wasn't moving fast enough to hold this thing up. It was massive, and so same thing in your case. What did you conclude, Bob? Is this what? In other words, you thought very hard about this for a long time before reporting it seven years.
+Well, Bob, my late wife and I, if you've been a listener a long time, I think you know we had a sighting of a triangular object.
+
+[00:47:10] Robert Koontz:  
+I know that.
+
+[00:47:10] Art Bell:  
+And I estimated it, you know, 30 or 40 miles an hour. It was directly above us, and I said the exact same thing. Look, this was not aerodynamic flight. Simple as that. The air wasn't moving fast enough to hold this thing up. It was massive, and so same thing in your case. What did you conclude, Bob? Is this what? In other words, you thought very hard about this for a long time before reporting it seven years.
 
 [00:47:36] Robert Koontz:  
 Yeah.
@@ -283,10 +289,10 @@ Well, I don't necessarily believe they are hiding it, Art. Maybe they are hiding
 Yeah, but Bob, they are hiding it. I mean, they have not applied the technology in any way to the private sector, given it to any company who said, "Well, look, okay, we can build this little thing. It'll run your house. It'll run your city. Whatever." We're at a moment of crisis in the world. We're polluting the hell out of it, and so they are hiding it. I'm sorry, they're hiding it.
 
 [00:51:49] Robert Koontz:  
-The Russians might be. I don't know about American scientists. Now you know the way things get clogged up in the government. There could be some thick-headed character at the top of the food chain that's saying no to all this. And I, you know, it isn't as if President Obama or formerly President Bush is responsible because this never reaches their ears, in my opinion. A lot of this is held in held close to the vest by some clique or group of individuals at the CIA or at the national security level somewhere, and they keep a lid on it, at least at UFOs. My opinion, we've been visited. I can't, you know. Let's get. Let me be frank with you. I don't think that that was one of our crafts. I don't think we have flying saucers flying over Pennsylvania like that in the middle of the day. I mean, you know, maybe we do, but I don't think so. And so I think I'm pretty sure. And not only that, there's lots of other evidence. I've researched this enough to conclude pretty much 100% we're being visited by extraterrestrials that have anti-gravitic technology and other forms of technology that are extremely advanced. I don't know how far. Maybe million years. They could be 1 billion years more advanced than we are. And you know, the universe is supposed to be 14 billion years old, approximately, our solar system is only maybe 5 billion years old. So, what does that even before our solar system was formed, there could have been 9 billion years of development.
+The Russians might be. I don't know about American scientists. Now you know the way things get clogged up in the government. There could be some thick-headed character at the top of the food chain that's saying no to all this. And I, you know, it isn't as if President Obama or formerly President Bush is responsible because this never reaches their ears, in my opinion. A lot of this is held in held close to the vest by some clique or group of individuals at the CIA or at the national security level somewhere, and they keep a lid on it, at least at UFOs. My opinion, we've been visited. I can't, you know. Let's get. Let me be frank with you. I don't think that that was one of our crafts. I don't think we have flying saucers flying over Pennsylvania like that in the middle of the day. I mean, you know, maybe we do, but I don't think so. And so I think I'm pretty sure. And not only that, there's lots of other evidence. I've researched this enough to conclude pretty much 100% we're being visited by extraterrestrials that have anti-gravitic technology and other forms of technology that are extremely advanced. I don't know how far. Maybe million years. They could be 1 billion years more advanced than we are. And you know, the universe is supposed to be 14 billion years old, approximately, our solar system is only maybe 5 billion years old. So, what does that even before our solar system was formed, there could have been 9 billion years of development. Billions.
 
 [00:53:27] Art Bell:  
-Billions. There's a lot of anecdotal evidence, and I guess you can argue some serious photographic evidence and some serious evidence, but there's no smoking gun that I'm aware of, Bob. Now you've done a lot of research. Maybe you've stumbled into one, but there's nothing that you can say incontrovertibly. Here it is, smoking gun. We've been we're being visited. They're here. They have this technology, and if you've got that smoking gun, lay it out.
+Well, Bob, there's a lot of anecdotal evidence, and I guess you can argue some serious photographic evidence and some serious evidence, but there's no smoking gun that I'm aware of, Bob. Now you've done a lot of research. Maybe you've stumbled into one, but there's nothing that you can say incontrovertibly. Here it is, smoking gun. We've been we're being visited. They're here. They have this technology, and if you've got that smoking gun, lay it out.
 
 [00:53:56] Robert Koontz:  
 Okay, let me just put the evidence for it. Now, part of it is represents testimony. You know, when you have a nuclear, you know those. You were in the Air Force, I believe.
@@ -703,10 +709,10 @@ You- you can forget it. So, yeah.
 All right, let's touch on a couple of other things. What do you know about HAARP?
 
 [01:43:17] Robert Koontz:  
-Okay, HAARP is I'm not an expert on HAARP, but I do believe I know a little something about it. It is a phased array system that puts out three or four megahertz of megawatts of power, and as a phased array system, I assume they control the various elements of the phased array, so they can produce electromagnetic effects that are localized in space and time in various parts of the world. They can produce a little spot, maybe a few miles wide, over a certain area, and thus produce certain kinds of phenomena. Basically, I think they're heating the ionosphere and producing ionic effects, plasma-like effects, heating the ionosphere. Now, as to whether or not that is got some nefarious kind of whether not there's some kind of nefarious activity associated with HAARP, I cannot say with for certain, but my opinion is that there is no nefarious activity. I do believe they're investigating the effects of heating the ionosphere with electromagnetic waves, and that could have military weapons applications. It could have other applications for blocking communications from satellites. It could even be used possibly to disable satellites. But I don't think that it's being used to control the population, to induce mind control kind of things, or anything like that. I think it's either benign or semi benign. Now, I don't-
+Okay, HAARP is I'm not an expert on HAARP, but I do believe I know a little something about it. It is a phased array system that puts out three or four megahertz of megawatts of power, and as a phased array system, I assume they control the various elements of the phased array, so they can produce electromagnetic effects that are localized in space and time in various parts of the world. They can produce a little spot, maybe a few miles wide, over a certain area, and thus produce certain kinds of phenomena. Basically, I think they're heating the ionosphere and producing ionic effects, plasma-like effects, heating the ionosphere. Now, as to whether or not that is got some nefarious kind of whether not there's some kind of nefarious activity associated with HAARP, I cannot say with for certain, but my opinion is that there is no nefarious activity. I do believe they're investigating the effects of heating the ionosphere with electromagnetic waves, and that could have military weapons applications. It could have other applications for blocking communications from satellites. It could even be used possibly to disable satellites. But I don't think that it's being used to control the population, to induce mind control kind of things, or anything like that. I think it's either benign or semi benign. Now, I don't think-
 
 [01:44:59] Art Bell:  
-Even those who have built HAARP and are currently experimenting with it acknowledge that certain aspects of it could affect the physiology of human beings.
+Well, even those who have built HAARP and are currently experimenting with it acknowledge that certain aspects of it could affect the physiology of human beings.
 
 [01:45:09] Robert Koontz:  
 Well, I believe that's true, but as to whether or not it's actually being used to do that, I don't know. I don't think. My guess is that it wouldn't be, but you know, I'm not an expert in it. I don't even the experts. I listen to the experts. Nick Begich, I believe, you've had him on.
@@ -1153,7 +1159,7 @@ I couldn't believe.
 Sure.
 
 [02:27:33] Caller 13 (Brad):  
-I wonder if maybe with all the conductivity you have with your towers, if you're picking up just static electricity and causing that arc. And I'll take my answer off the phone.
+I wonder if maybe with all the conductivity you have with your towers, if you're picking up just static electricity and causing that arc. And I'll take my answer off the phone. Thank you.
 
 [02:27:44] Art Bell:  
 Okay. If that were the case, and I, believe me, I considered it. The towers, of course, are or the antenna-I guess I should say-is insulated in every case from the towers. It would have to be to function as it does. If that were the case, if it was simple static electric buildup, then you wouldn't notice. There wouldn't be a steady. You can sit there with the switch and go ch ch ch ch just that quickly, and you get the same size giant spark every time. So if it was static electricity, you'd have a buildup, and then you'd have a discharge in a period of time before it would build up again. There is no period of time before it builds up. So no, it's something else.
@@ -1249,7 +1255,7 @@ Hello there. Yes, I'm back.
 Good. Yes. Okay. So that it is all-consuming, and apparently it's consumed your finances. Is there anywhere to turn?
 
 [02:34:22] Robert Koontz:  
-Well, I don't know. I'm going. I was thinking about writing to the Department of Energy, but you know the atmosphere is so hostile against anything associated with free energy that I've been hesitant. Now maybe this will change things. Maybe things will change. I don't know. But so and then I tell you something. There's me and there's some other people like John Hutchison. I'm telling the people of Canada, you can make yourself some money. You could really, you know, it's going to take a couple years to get it worked out. But if you help this fellow out, it's you know, I can't.
+Well, I don't know. I'm going. I was thinking about writing to the Department of Energy, but you know the atmosphere is so hostile against anything associated with free energy that I've been hesitant. Now maybe this will change things. Maybe things will change. I don't know. But so and then I tell you something. There's me and there's some other people like John Hutchison. I'm telling the people of Canada, you can make yourself some money. You could really, you know, it's going to take a couple years to get it worked out. But if you put- help this fellow out, it's, you know, I tell you, I can't-
 
 [02:35:01] Art Bell:  
 Doctor, would you like to? Would you like to? You don't have to. But if you would like to give out your email address, you could mine for gold.
@@ -1282,10 +1288,22 @@ Photon.
 Right. Okay. And what is that in every atom a moving electron that circles around the nucleus, so I was wondering, where does that energy come from? Is it giving off energy, and where does it come from? If you had an atom that was just like by itself and left it with that electron, would it slow down after a while because it kept on giving off this energy?
 
 [02:36:59] Robert Koontz:  
-That's an excellent question. That's very fundamental to quantum physics, and it has to do with the wave nature of matter. But let me just say this: the according to conventional theory, the electron in that particular case, say you have a hydrogen atom with an electron around a proton, that electron is accelerating, and ordinarily, accelerating charged particles emit radiation, photons. But in this particular case, the photons are not emitted, and so that electron can circulate around that proton forever and not emit any known electromagnetic radiation. Your question, very good, very good, excellent.
+That's an excellent question. That's very fundamental to quantum physics, and it has to do with the wave nature of matter. But let me just say this: the according to conventional theory, the electron in that particular case, say you have a hydrogen atom with an electron around a proton, that electron is accelerating, and ordinarily, accelerating charged particles emit radiation, photons. But in this particular case, the photons are not emitted, and so you can- that electron can circulate around that proton forever and not emit any known electromagnetic radiation. Your question-
+
+[02:37:40] Art Bell:  
+All right.
+
+[02:37:40] Robert Koontz:  
+Very good, very good, excellent question.
 
 [02:37:42] Art Bell:  
-It is indeed, Doctor. We are out of time. Oh, what's that? We've just gone through a long. It's just amazing how quickly talk radio moves. You look up at the clock and sure, man, it's gone. So, Doctor, thank you for joining us this evening. I wish you the very best of luck, and perhaps somebody out there, a moneyed person, will see to it that your work continues, perhaps in more comfort.
+It is indeed, Doctor. We are out of time.
+
+[02:37:46] Robert Koontz:  
+Oh, what a shame.
+
+[02:37:46] Art Bell:  
+We've just gone through a long- It's just amazing how quickly talk radio moves. You look up at the clock and sure, man, it's gone. So, Doctor, thank you for joining us this evening. I wish you the very best of luck, and perhaps somebody out there, a moneyed person, will see to it that your work continues, perhaps in more comfort.
 
 [02:38:07] Robert Koontz:  
 Thank you, Art. I really appreciate you. You're a wonderful fellow, and you're a great man. Take care.

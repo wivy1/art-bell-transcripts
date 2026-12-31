@@ -1348,8 +1348,8 @@ Right. The main goal of this would vary then by individual. Is that correct?
 [01:10:25] James V. Hardt:  
 Yes.
 
-[01:10:27] Art Bell:  
-What sort of expectation would most people have, or would it be as different as the people? I'm trying to get to a sort of a why would I go through this kind of answer from you?
+[01:10:25] Art Bell:  
+Uh-huh. What sort of expectation would most people have, or would it be as different as the people? I'm trying to get to a sort of a why would I go through this kind of answer from you?
 
 [01:10:41] James V. Hardt:  
 Well, one could be curiosity. Another could be an interest in some kind of change in your life. For example, one time we had a famous author. He had written 16 books. Achieved international acclaim.
@@ -1538,13 +1538,25 @@ Mm-hmm.
 as in seeing entities, what they might regard as angels, or these kinds of experiences? Yes?
 
 [01:17:18] James V. Hardt:  
-There's a brainwave pattern for perceiving what we would generically call astral plane beings. Most people would describe them as angels, and I can give you one interesting example because there's a complex pattern that relates to this. One time we had a San Francisco 49er in training, and he was -
+There's a brainwave pattern for perceiving what we would generically call astral plane beings. Most people would describe them as angels, and I can give you one interesting example because there's a complex pattern that relates to this. One time we had a San Francisco 49er in training, and he was doing -
 
 [01:17:39] Art Bell:  
-Really? What was he trying to accomplish?
+Really?
+
+[01:17:39] James V. Hardt:  
+Yeah.
+
+[01:17:39] Art Bell:  
+What was he trying to accomplish?
 
 [01:17:41] James V. Hardt:  
-He was exploring. I wouldn't want to go into too much detail, but he went through five days with alpha dominance at the back of his head, which is a typical pattern, and on the fifth day it changed so that it was central dominance, and in order to see astral plane beings, centrals need to be higher than occipitals, and they both need to be above certain ranges in terms of the energy. He produced that pattern and he held it for about 20 minutes. And I said to my technician, "When he comes out of the chamber, he's going to have quite a story." Well, when he came out of the chamber, I can't say he was white as a sheet because he was a big black guy, but he was the most shaken I had ever seen him. And it took about half an hour of coaxing before I could assure him that it was okay to talk about what he had seen, and he had seen three angels in the chamber. Transformed his life.
+He was exploring. I wouldn't want to go into too much detail.
+
+[01:17:46] Art Bell:  
+Yeah, okay.
+
+[01:17:47] James V. Hardt:  
+But he went through five days with alpha dominance at the back of his head, which is a typical pattern, and on the fifth day it changed so that it was central dominance, and in order to see astral plane beings, centrals need to be higher than occipitals, and they both need to be above certain ranges in terms of the energy. He produced that pattern and he held it for about 20 minutes. And I said to my technician, "When he comes out of the chamber, he's going to have quite a story." Well, when he came out of the chamber, I can't say he was white as a sheet because he was a big black guy, but he was the most shaken I had ever seen him. And it took about half an hour of coaxing before I could assure him that it was okay to talk about what he had seen, and he had seen three angels in the chamber. Transformed his life.
 
 [01:18:35] Art Bell:  
 Three angels.
@@ -2894,10 +2906,13 @@ Well, it harmonizes.
 Wait a minute. Hold it. That was important. He said, "In a category I consider to be dangerous." Why, doctor?
 
 [02:30:39] James V. Hardt:  
-Because it releases. She said that it puts current into the brain.
+Because it releases - she said that it puts currents into the brain.
+
+[02:30:43] Art Bell:  
+Mm-hmm.
 
 [02:30:43] Caller 21:  
-Mm-hmm.
+Uh-huh.
 
 [02:30:44] Art Bell:  
 Yes.

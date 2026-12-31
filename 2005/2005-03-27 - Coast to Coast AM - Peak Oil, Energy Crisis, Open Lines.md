@@ -132,7 +132,7 @@ And then they, yeah, then they go, oh my God, you know, we forgot to raise the p
 Well, with China and India now, it's up to $55 a barrel. There's no such thing as local oil really anymore. I mean, it's all world spot oil, so it's the world price. You know, whatever. It's a demand market. We want the oil. We'll pay X number of dollars. We'll get it for now. But at some point, there won't be any sell at any price, almost or at least before we ever get to that conundrum, we get to the we can't afford it anyway price.
 
 [00:29:49] Caller 2 (Robert):  
-Yeah, yeah, but you know, everybody's heard this. They're intentionally holding back oil to drive the price up, and then they're coming back to say that we need to stock our military surplus and reserves and all this and that.
+Yeah, yeah, but you know, everybody's heard this. They're intentionally holding back oil to drive the price up, and then they're coming back to say that we need to stock our military surplus and reserves and all this and that, which is a lie.
 
 [00:29:59] Art Bell:  
 Okay, so you don't believe, you don't believe that the crisis is real at all.
@@ -1307,7 +1307,13 @@ From the Detroit Free Press, March 25th. Gas prices, the headline. Count yoursel
 That's absolutely right. And if you consider that the average item on a supermarket store has to travel somewhere around 1,400 petroleum miles to get there, you can just do basic math and figure out what food prices are going to be going to.
 
 [01:32:41] Art Bell:  
-Now, you see, I didn't know that. Is that true? The average item travels 1,400 petroleum miles?
+Now, you see, I didn't know that.
+
+[01:32:42] Caller 16 (Stephanie):  
+Yeah.
+
+[01:32:42] Art Bell:  
+Is that true? The average item travels 1,400 petroleum miles?
 
 [01:32:47] Caller 16 (Stephanie):  
 That's correct. That's correct.
@@ -2389,7 +2395,13 @@ Ah, well, honestly, I it's at the point now. I don't know if we have enough time
 I know.
 
 [02:20:52] Caller 25 (Sean):  
-And you know, the only reason we have 6 billion plus people on the planet is because of power that we get from oil to be able to transport foods quickly to keep them cold to keep them from spoiling.
+And you know, the only reason we have 6 billion plus people on the planet is because of power that we get from oil to be able to transport foods quickly to keep them cold-
+
+[02:21:05] Art Bell:  
+That's correct.
+
+[02:21:05] Caller 25 (Sean):  
+To keep them from spoiling.
 
 [02:21:06] Art Bell:  
 Dead right.
@@ -2949,7 +2961,7 @@ No, no, no. I'm just asking if you're ready to saddle up. Are you ready to get o
 Well, I'm just saying that we should adapt because that's what we have been doing over the years of technology, and we should adapt to something new. And there's always going to be something new because it even says that in the Bible.
 
 [02:48:00] Art Bell:  
-It?
+Does it?
 
 [02:48:00] Caller 33:  
 There shall be new things.
