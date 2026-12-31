@@ -1292,10 +1292,22 @@ Monday.
 Monday.
 
 [01:41:03] Caller 2 (Tim):  
-Okay. All right. Okay, I'll be listening.
+Okay.
+
+[01:41:04] Art Bell:  
+All right.
+
+[01:41:04] Caller 2 (Tim):  
+Okay, I'll be listening.
 
 [01:41:05] Art Bell:  
-Right. Thank you. Yeah, it'll make it interesting. Richard and I have a schism in this area, but that's okay. I mean, this is what disagreements are about, and it may well be that Richard will rethink it. It may be that he is rethinking it now. I don't know, or maybe he is going to maintain. We'll find out Monday.
+Right.
+
+[01:41:05] Caller 2 (Tim):  
+Thanks, Art.
+
+[01:41:05] Art Bell:  
+Thank you. Yeah, it'll make it interesting. Richard and I have a schism in this area, but that's okay. I mean, this is what disagreements are about, and it may well be that Richard will rethink it. It may be that he is rethinking it now. I don't know, or maybe he is going to maintain. We'll find out Monday.
 
 [01:41:30] Art Bell:  
 East of the Rockies, you're on the air. Hi.
