@@ -1715,7 +1715,7 @@ Yeah.
 Well, yeah. I mean, that's why I specifically asked for you know where's the crater in.
 
 [02:17:47] John Cogan:  
-Yeah. You know, and remember now you've got the clue to it up in Charleston, South Carolina, where you see it had a crust, and the crust was boulders, and as it heated up. The heat caused it to fracture, and the boulders came off, leaving the core, which was nickel iron, and it smacked the ocean. But the boulders slowed down as they fell off of the asteroid.
+Yeah. You know, and remember now you've got the clue to it up in Charleston, South Carolina, where you see it had a crust, and the crust was boulders, and as it heated up, the heat caused it to fracture, and the boulders came off, leaving the core, which was nickel iron, and it smacked the ocean. But the boulders slowed down as they fell off of the asteroid.
 
 [02:18:13] Caller 12:  
 Another question: You keep on saying an asteroid. Have you seen any kind of iridium spike in any of the sea floor sediment samples or any of the cores from the ice?

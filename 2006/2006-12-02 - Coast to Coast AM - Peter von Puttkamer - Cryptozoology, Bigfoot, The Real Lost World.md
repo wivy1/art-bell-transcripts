@@ -701,7 +701,7 @@ What you see is a narrow pathway with foliage around it. So when you're in it, y
 Oh my God! I can't even imagine bringing a camera crew, twenty, and then what, fifty people toting things for you. And did you lose anybody in this process?
 
 [01:32:38] Peter von Puttkamer:  
-No, we had a medic along. We were very mindful of that. We were lucky in that it didn't rain. It rains. It's incredible. You know, it's called the mother of all waters for a reason. And if you were to hit that mountain on a deluge day, I mean, it's just a part of it's just a clay face. So as you're scrambling up a steep slope. You'd be dealing with slippery red clay, and you're you'd be all over that mountain.
+No, we had a medic along. We were very mindful of that. We were lucky in that it didn't rain. It rains. It's incredible. You know, it's called the mother of all waters for a reason. And if you were to hit that mountain on a deluge day, I mean, it's just a part of it's just a clay face. So as you're scrambling up a steep slope, you'd be dealing with slippery red clay, and you're you'd be all over that mountain.
 
 [01:33:06] Art Bell:  
 How long did it take you to go from the forest canopy cover to the top?
