@@ -98,13 +98,13 @@ In other words, I think it's there.
 All right now,
 
 [00:07:05] Richard C. Hoagland:  
-And there are a whole bunch of reasons that we're going to go through. All the tests we've done, all the cross-checking, all the various inter-nasene you know viewings we've done, all of this comes up that we're looking at real data, and what's really there is there
+And there are a whole bunch of reasons that we're going to go through. All the tests we've done, all the cross-checking, all the various inter-nasene you know viewings we've done, all of this comes up that we're looking at real data, and what's really there is there. Now-
 
 [00:07:21] Art Bell:  
-Now. And I would like to also add, in the next hour, we're going to bring on the NASA-associated man who supplied you with these images. Is that correct?
+Yeah, and I would like to also add, in the next hour, we're going to bring on the NASA-associated man who supplied you with these images. Is that correct?
 
 [00:07:27] Richard C. Hoagland:  
-Because what makes this so extraordinary, Art, is this. Data did not come to us directly. It was filtered through a trusted colleague, who has been working for a year or two with the NASA Ames Marsoweb program, doing image processing for them as part of this worldwide virtual Mars network that they have set up for investigators to plug in to NASA data anywhere in the world. And as part of that system, he has established a lot of contacts with the NASA Ames people, with people in Washington, other NASA centers, with Dr. Malin and his group. And it was to him that this image actually was lovingly and cherishedly bequeathed, not to us, and we believe that this was part of someone's plan to give the data-the pristine, stunning, real, THEMIS infrared data of Cydonia-not to Hoagland and Company, who instantly would be accused of making everything up, because of course we want it to be real, but to someone that was one of their own, someone that it would be a little harder to accuse of fabrication, of fraud, of hoax, et cetera, et cetera. As the spin doctors will go to work, and you know they will.
+Precisely, because what makes this so extraordinary, Art, is this. Data did not come to us directly. It was filtered through a trusted colleague, who has been working for a year or two with the NASA Ames Marsoweb program, doing image processing for them as part of this worldwide virtual Mars network that they have set up for investigators to plug in to NASA data anywhere in the world. And as part of that system, he has established a lot of contacts with the NASA Ames people, with people in Washington, other NASA centers, with Dr. Malin and his group. And it was to him that this image actually was lovingly and cherishedly bequeathed, not to us, and we believe that this was part of someone's plan to give the data-the pristine, stunning, real, THEMIS infrared data of Cydonia-not to Hoagland and Company, who instantly would be accused of making everything up, because of course we want it to be real, but to someone that was one of their own, someone that it would be a little harder to accuse of fabrication, of fraud, of hoax, et cetera, et cetera. As the spin doctors will go to work, and you know they will.
 
 [00:08:47] Art Bell:  
 Well, so why don't I ask you right away? To what degree are you certain that you have not been hoaxed? That's a very important question.
@@ -158,7 +158,7 @@ And they said yes.
 So NASA will publish.
 
 [00:10:41] Richard C. Hoagland:  
-NASA Ames, the Marsoweb program
+NASA Ames, the Marsoweb program will publish this data.
 
 [00:10:43] Art Bell:  
 Is going to publish what everybody is going to see tonight.
@@ -395,7 +395,7 @@ Makes sense, right?
 And then they would begin to radiate their own heat, and that would come back up through the dust.
 
 [00:18:20] Art Bell:  
-All right, all of that makes sense, but
+All right, all of that makes sense, but to-
 
 [00:18:22] Richard C. Hoagland:  
 To the infrared camera, the dust is almost as transparent as glass. It doesn't see the dust particles because the wavelength of energy is so long it diffracts around the dust.
@@ -899,7 +899,13 @@ Yeah.
 It's flat as a pancake. It's flat as Kansas, Dorothy. So Ron and I are looking at this, and I said, Ron.
 
 [00:33:00] Art Bell:  
-So you're looking beneath a canyon filled with dust.
+So you're looking beneath a canyon-
+
+[00:33:01] Richard C. Hoagland:  
+You're looking beneath-
+
+[00:33:02] Art Bell:  
+Filled with dust.
 
 [00:33:03] Richard C. Hoagland:  
 Exactly.
@@ -1112,10 +1118,10 @@ Now let me tell you how we did this. This was total serendipity. Total serendipi
 Boy, are you sure somebody didn't slip the L.A. suburbs in on you here?
 
 [00:39:06] Richard C. Hoagland:  
-Well, this has been one of the questions that has been nagging us for the last week.
+Well, this has been one of the questions that has been nagging us for the last several weeks.
 
 [00:39:11] Art Bell:  
-All right, are we going to be able to trace? I mean,
+All right, are we going to be able to trace? I mean, are- My God, Richard!
 
 [00:39:14] Richard C. Hoagland:  
 If we didn't have the MOLA data, all right? And remember, nobody on the MOLA team has said there is a there's a canyon in Cydonia under that dust that's as deep as the Grand Canyon, have they?
@@ -1334,16 +1340,40 @@ And when you do that, L.A. pops out. That's all we did to make those buildings a
 All right.
 
 [00:49:23] Richard C. Hoagland:  
-The key question I've had from the beginning, in fact, I was the one that basically said at some point, "Guys, I don't think we're looking at noise. I think we're looking at real structures down there." They all kicked in, screamed, said, "Oh, come on!"
+The key question I've had from the beginning, in fact, I was the one that basically said at some point, "Guys, I don't think we're looking at noise. I think we're looking at real structures down there."
+
+[00:49:33] Art Bell:  
+No, this doesn't-
+
+[00:49:34] Richard C. Hoagland:  
+They all kicked and screamed-
+
+[00:49:34] Art Bell:  
+Yeah.
+
+[00:49:35] Richard C. Hoagland:  
+And said, "Oh, come on!"
 
 [00:49:36] Art Bell:  
-No, it doesn't look like noise, Richard.
+No, it doesn't look like noise. Richard, can you-
 
 [00:49:37] Richard C. Hoagland:  
-So let me make one more point.
+Well, let me make one more point.
 
 [00:49:40] Art Bell:  
-Okay, but this really is important. I said it at the beginning of the hour. I want to have some estimation of the scale of the objects that we're seeing.
+Okay, but this really is important. I said it-
+
+[00:49:42] Richard C. Hoagland:  
+Go ahead.
+
+[00:49:42] Art Bell:  
+At the beginning of the hour. I want to have some estimation of the scale of the objects-
+
+[00:49:48] Richard C. Hoagland:  
+Yeah.
+
+[00:49:48] Art Bell:  
+That we're seeing.
 
 [00:49:48] Richard C. Hoagland:  
 I was reading your mind.
@@ -2072,10 +2102,34 @@ They don't look anything like this. There are no blockies. There's no noise. The
 Laney, these conversations took place where, Keith?
 
 [01:16:39] Keith Laney:  
-On the private chat rooms when we're. So,
+On the private chat rooms when we're-
+
+[01:16:41] Art Bell:  
+So-
+
+[01:16:41] Keith Laney:  
+BAMF is always on the chat room.
 
 [01:16:42] Art Bell:  
-But private chat rooms. All right, but private chat rooms. You have no. I mean, it's the internet. On the internet, that is in private. You could be a dog on the internet. You could be anybody on the internet. I mean, everybody, past about fifth grade, right now, knows that. You know, you can spoof anything up there. So how can you really know who you were talking to?
+But private chat rooms. All right, but private chat rooms. You have no. I mean, it's the internet. On the internet-
+
+[01:16:48] Keith Laney:  
+It isn't private. It's public.
+
+[01:16:49] Art Bell:  
+You could be a dog on the internet.
+
+[01:16:51] Keith Laney:  
+Mm-hmm.
+
+[01:16:51] Art Bell:  
+You could be anybody on the internet. I mean, everybody, past about fifth grade, right now, knows that. You know, you can spoof anything up there.
+
+[01:16:59] Keith Laney:  
+Mm-hmm.
+
+[01:16:59] Art Bell:  
+So how can you really know who you were talking to?
 
 [01:17:05] Keith Laney:  
 Oh well, I mean, he's on there. It's obvious he knows what he's talking about. He's revealing inner details of what they're doing there and how they did this.
@@ -2519,13 +2573,13 @@ Well,
 And rather in
 
 [01:37:18] Richard C. Hoagland:  
-Also Keith.
+It's not just me. It's also Keith.
 
 [01:37:19] Art Bell:  
-Yeah, it's
+Yeah.
 
 [01:37:19] Richard C. Hoagland:  
-Mike Bara. It's Enterprise. It's all the people of the Enterprise Conference.
+It's Mike Bara. It's Enterprise. It's all the people of the Enterprise Conference.
 
 [01:37:22] Art Bell:  
 Well, that would be the entire group they'd want to get.
@@ -3245,13 +3299,25 @@ Yeah.
 It's their data. It's published on the Marsoweb NASA Ames website. If you go to that website, and in the paper we're preparing, which is a technical preliminary analysis, I will have links to the actual MOLA data, so you can go and click on it and look at the
 
 [02:12:04] Art Bell:  
-So then you're saying this is NASA. This is NASA data. This very dark blue purple whatever
+So then you're saying this is NASA.
+
+[02:12:06] Richard C. Hoagland:  
+This is their NASA data.
+
+[02:12:06] Art Bell:  
+So then this very dark blue purple whatever-
 
 [02:12:10] Richard C. Hoagland:  
-Yes, yes. All I did was to take it from their website.
+Yes, yes, yes.
+
+[02:12:10] Art Bell:  
+It reflects-
+
+[02:12:11] Richard C. Hoagland:  
+All I did was to take it from their website and arrange it in a nice pretty graphic.
 
 [02:12:13] Art Bell:  
-Excuse me. It reflects 4,700 meters.
+Excuse me. Reflects 4,700 meters.
 
 [02:12:16] Richard C. Hoagland:  
 That's their measurements. All of that data on that image is their measurements.
@@ -3563,7 +3629,7 @@ Well, now there's the problem. The minute I start putting three people on, I get
 After I had processed a few of them and asked about the blocks, and not gotten a satisfactory explanation, and went and did a little bit of further, you know, review into it, I decided, well, let me send this to Richard and see what he thinks about it. And
 
 [02:21:27] Art Bell:  
-Had you been in communication with Richard prior to?
+Had you been in communication with Richard prior to that?
 
 [02:21:29] Keith Laney:  
 No, no, no. Oh, no.
@@ -3572,7 +3638,13 @@ No, no, no. Oh, no.
 No, so you never had talked to Richard?
 
 [02:21:32] Keith Laney:  
-I mean, I had shot. You know, I've been a member of Enterprise Mission Community for a long time, and yes, I found little weird things and said, hey, look at this, but you know, never really any real contact.
+I mean, I had shot. You know, I've been a member of Enterprise Mission Community for a long time.
+
+[02:21:36] Art Bell:  
+Oh, okay.
+
+[02:21:36] Keith Laney:  
+And yes, I found little weird things and said, hey, look at this, but you know, never really any real contact.
 
 [02:21:42] Richard C. Hoagland:  
 Our first phone conversation was over this about what three weeks ago?

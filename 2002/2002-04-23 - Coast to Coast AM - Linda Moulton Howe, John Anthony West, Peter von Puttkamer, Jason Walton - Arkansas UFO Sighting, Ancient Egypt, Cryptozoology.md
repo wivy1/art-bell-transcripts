@@ -482,22 +482,34 @@ Oh yes.
 It's `www.magicalegypt.com`.
 
 [00:35:01] Art Bell:  
-Yeah, as I said to my audience, though, John, if they just go to tonight's guest info,
+Yeah, as I said to my audience, though, John, if they just go to tonight's guest info, we-
 
 [00:35:09] John Anthony West:  
-Ah right,
+Ah, right.
 
 [00:35:09] Art Bell:  
-We've got the link. So get it there. Okay. Yeah, absolutely.
+We've got the links.
+
+[00:35:10] John Anthony West:  
+They'll get it there? Okay.
+
+[00:35:11] Art Bell:  
+Okay. Yeah, absolutely.
 
 [00:35:12] John Anthony West:  
 Sorry. Okay.
 
 [00:35:13] Linda Moulton Howe:  
+Yeah, that-
+
+[00:35:13] John Anthony West:  
+Anyway.
+
+[00:35:14] Linda Moulton Howe:  
 Yeah, that's why.
 
-[00:35:14] John Anthony West:  
-Yeah, that's why. Yeah, anyway, yeah. Zahi, I mean, Zahi has now been made the director of antiquities, so he's now the big boss there. But he's kept his office on the Giza Plateau. He goes there every you know a couple of days every week. So he's the man in charge now, which from my point of view is actually good, believe it or not. I mean, a couple of years ago, you know, this was war, all-out war. It was like Israel and Palestine or something.
+[00:35:15] John Anthony West:  
+Yeah, anyway, yeah. Zahi, I mean, Zahi has now been made the director of antiquities, so he's now the big boss there. But he's kept his office on the Giza Plateau. He goes there every you know a couple of days every week. So he's the man in charge now, which from my point of view is actually good, believe it or not. I mean, a couple of years ago, you know, this was war, all-out war. It was like Israel and Palestine or something.
 
 [00:35:39] Art Bell:  
 I recall very well. Yes.
@@ -884,19 +896,19 @@ Okay, let's again nail down what we're talking about. You said a figment of peop
 Yeah, I believe that they. I mean, my own philosophy on this now, and having talked to you know all of these old timers about it, and also the eyewitness reports, is that I believe that Bigfoot may have indeed existed here, as it existed on many continents, but isn't necessarily here anymore. That I do think there's been an impact through the, you know, deforestation and industry and what have you. And I think if there's any still around, they've headed for the hills, you know. Which, I think there used to be a lot more reports on them than there are now. Although, you know, they still continue to come in.
 
 [01:15:31] Art Bell:  
-And yet, for example, in a relatively urban area like New Jersey, we've still got the Jersey Devil. Can we play one of those segments? I
+And yet, for example, in a relatively urban area like New Jersey, we've still got the Jersey Devil. Can we play one of those segments?
 
-[01:15:40] Peter von Puttkamer:  
-Sure.
+[01:15:39] Peter von Puttkamer:  
+I- Sure.
 
 [01:15:41] Art Bell:  
+Uh-
+
+[01:15:41] Peter von Puttkamer:  
 Can I do that?
 
-[01:15:42] Peter von Puttkamer:  
-Yeah, absolutely.
-
-[01:15:43] Art Bell:  
-Sort of just do it as we go. In New Jersey, of all places, what is it we're about to hear?
+[01:15:42] Art Bell:  
+Yeah, absolutely. Sort of just do it as we go. In New Jersey, of all places, what is it we're about to hear?
 
 [01:15:50] Peter von Puttkamer:  
 You know what? I'm not entirely sure, but I suspect it's one of the hunts.
@@ -1112,13 +1124,13 @@ No, no anchovies. I can't stand anchovies.
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell (recording):  
-Are you sure you're canceling this order then? No pizza.
+Are you sure you're canceling this order then?
 
-[01:26:57] Caller 11 (recording):  
-All right.
+[01:26:56] Caller 11 (recording):  
+No pizza.
 
 [01:26:57] Art Bell (recording):  
-Well, all right. Fine.
+All right. Well, all right. Fine.
 
 [01:26:58] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on artbell.com. Hit the library link to the secure server to order. Call now 1-888-727-5505.
@@ -1526,7 +1538,13 @@ A great monster.
 This is a great monster. This is one I am quite certain exists I think there's really something going on here for one thing if you haven't seen the photograph we've got one on our website monsterhunters.com but it's basically I think the best cryptozoological image that I've ever seen short of maybe that famous Patterson film from Sasquatch days back in 1967 I mean this is there isn't this is better than any image that was ever taken of Loch Ness or any other lake monster there's a picture of a juvenile version of one of these creatures that's been pulled from the belly of a sperm whale and it was propped up on the dock and I was taken by a first aid officer. This is at a whaling station in northern British Columbia in 1937, and these pictures were taken of it.
 
 [02:11:26] Art Bell:  
-All right, listen, I'm on. I'm trying to get on your website right now. It's jammed up, unfortunately, because we're talking about it. So, can you describe what's in this photo? I'll eventually get to it, but for us right now that can't see it.
+All right, listen, I'm on. I'm trying to get on your website right now. It's jammed up, unfortunately, because we're talking about it. So, can you describe what's in this photo? I'll eventually get to it, but for-
+
+[02:11:38] Peter von Puttkamer:  
+Yeah.
+
+[02:11:38] Art Bell:  
+For us right now that can't see it.
 
 [02:11:41] Peter von Puttkamer:  
 Sure, I'll tell you what it is. Is there's a see? Okay, I'll describe it briefly, and then I'll give you a little background on this creature. So, what it is essentially is a snake like creature with clear humps and a camel like head, and a tail that's quite detailed, and it's you know if you can actually blow this up and you can see a kind of an articulated, almost hand like you know almost like a lobster tail or something coming around on it, and it's about sort of 12 to 14 feet long.
@@ -1589,10 +1607,10 @@ The Cadborosaurus, the serpent, was about 20 feet, probably from the beach. It w
 We proceeded to land, and we landed beside this log that moved. We then realized that it was the Cadborosaurus.
 
 [02:15:36] Hansen (recording):  
-There was this huge neck and head came out of the water, and about 15 feet maybe behind that, there was the first big curve of a body with fins, and about another 15 feet behind that was the second fin. Second thing,
+There was this huge neck and head came out of the water, and about 15 feet maybe behind that, there was the first big curve of a body with fins, and about another 15 feet behind that was the second fin.
 
-[02:15:55] Art Bell:  
-And then here is yet one other.
+[02:15:54] Art Bell:  
+Second thing. And then here is yet one other.
 
 [02:16:00] Jason Walton (recording):  
 There's got to be some reason this animal comes into this part of the world. The sea serpents and these mysterious animals are sighted all over the place, all over the world, in every sea. But this animal is sighted every year, and we just have to think that it's here for some purpose, whether that's reproductive reasons. And if it wasn't for the fact that you have hundreds of people seeing exactly the same thing, there probably wouldn't be a point to all this. But it's the one thing that drives us all on.
@@ -1874,10 +1892,10 @@ They definitely weren't after that. They were obviously after the, you know, the
 Yes,
 
 [02:34:09] Art Bell:  
-Photography was all about them. But yeah,
+Photography was all about then. But... just happened to show up.
 
 [02:34:11] Peter von Puttkamer:  
-Where is that actually taken?
+Yeah, where is that actually taken?
 
 [02:34:13] Art Bell:  
 I don't have the whole story behind it, but I know it was one. I think it was some sort of professional photograph taken during the 9/11 disaster, and this just showed up on it. And I don't know what to make of it, but it shouldn't be there. Now, obviously, as you point out, we live in a time when people can do probably almost anything. But you know, people will argue, well, you know, okay, well, this thing isn't that really big. It's closer to the camera than you think. Even if that's true, with the blowup, you know, that's pretty historic to me.
@@ -2214,10 +2232,10 @@ Of the 5,000 ships sailing into New York Harbor this year, any one could carry t
 [02:55:12] Jason Walker:  
 In the meantime, chilling words from a senior al-Qaeda leader now in custody, Abu Zubaida, says the terrorist network knows how to build the so-called dirty bomb. He says they have the capability of getting it into America. This is USA Radio News.
 
-NTSB releasing more information now on Tuesday's deadly train collision near Los Angeles. Marion
+NTSB releasing more information now on Tuesday's deadly train collision near Los Angeles.
 
 [02:56:36] Richard Santiago:  
-Blakey, chairman of the NTSB, says they now know what happened.
+Marion Blakey, chairman of the NTSB, says they now know what happened.
 
 [02:56:39] Marion Blakey (recording):  
 The MetroLink train, in fact, would have been diverted onto a different track had it been able to proceed as planned. But in point of fact, it was struck before it could divert.
@@ -2722,11 +2740,14 @@ Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're
 [03:26:51] Art Bell (recording):  
 Are you sure you're canceling this order then?
 
-[03:26:56] Caller 11 (recording):  
+[03:26:55] Caller 11 (recording):  
 No pizza.
 
-[03:26:58] Art Bell:  
-All right. Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure
+[03:26:56] Art Bell (recording):  
+All right. Well, all right. Fine.
+
+[03:27:02] Art Bell:  
+Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure
 
 [03:28:29] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

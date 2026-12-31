@@ -65,7 +65,19 @@ So people thought I stuck my neck out.
 I thought I thought you were, you know, I said to myself, "Man, he's really done it this time because they're going to bring up these black boxes in the next couple of days, and he's going to get blown right out of the water."
 
 [00:05:55] Edward A. Dames:  
-Now remember that that our company's reputation is on the line on something like Yeah, I guess it was me and the company, but it really wasn't a risk at all. Once you master technical remote viewing skills, you can trust the data enough to be able to do that and know that you're not taking a risk. That, and because of the crash of EgyptAir Flight 990, was only take intermediate skills in remote viewing. Many of the tape trainees can could have done that, so it really was not a difficult problem to solve.
+Now remember that that our company's reputation is on the line on something like that.
+
+[00:06:00] Art Bell:  
+Yeah, I guess.
+
+[00:06:00] Edward A. Dames:  
+There goes me and the company, but it really wasn't a risk at all. Once you master technical remote viewing skills, you can trust the data enough to be able to do that and know that you're not taking a risk. That, and the cause of the crash of EgyptAir Flight 990, was- only takes intermediate skills in remote viewing.
+
+[00:06:22] Art Bell:  
+Mm.
+
+[00:06:22] Edward A. Dames:  
+Many of the tape trainees can could have done that, so it really was not a difficult problem to solve.
 
 [00:06:29] Art Bell:  
 Well, it sure did blow me away. I mean, when they came out with the news the next week after they brought up those flight recorders, I went, "Oh my God!"
@@ -467,7 +479,7 @@ So we sketched this and returned this to the Russians.
 And what did the Russians say?
 
 [00:32:00] Edward A. Dames:  
-Well, they were they were pretty fiber gasseded because it turns out that they held back some of the photos that they did not give to the public.
+Well, they were they were pretty flabbergasted because it turns out that they held back some of the photos that they did not give to the public.
 
 [00:32:07] Art Bell:  
 You mean they've still got photographs we haven't seen?

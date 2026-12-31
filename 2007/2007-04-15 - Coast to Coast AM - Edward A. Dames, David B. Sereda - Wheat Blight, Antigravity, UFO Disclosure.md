@@ -796,7 +796,7 @@ No, I haven't. I just now. I'm a truck driver. Just now stopped. I haven't had a
 No, no, no, no. I would very much prefer you do not do that.
 
 [01:47:48] Caller 1 (Andy):  
-Okay.
+Okay. Yeah.
 
 [01:47:48] David B. Sereda:  
 But email it to me.

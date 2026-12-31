@@ -247,7 +247,7 @@ Well, I was interested in experimental aircraft and space travel as a teenager b
 It sounds as though, though, if I had to guess, that your own sighting did it for you.
 
 [00:27:22] Raymond Fowler:  
-Yes, and when I look back in retrospect, and after I did the Andreasson Affair investigation, some other abduction reports, and recognized what had happened in my early childhood, also might have been involved with these experiences. I think that perhaps my interest might have been subconsciously influenced by that. That's just sheer speculation on my part, but there has been a burning interest as soon as they, you know, appeared in a 1947 way.
+Yes, and when I look back in retrospect, and after I did the Andreasson Affair investigation, some other abduction reports, and recognized what had happened in my early childhood, also might have been involved with these experiences. I think that perhaps my interest might have been subconsciously influenced by that. That's just sheer speculation on my part, but there has been a burning interest as soon as they, you know, appeared during the 1947 wave.
 
 [00:27:56] Art Bell:  
 Can you tell us about the Andreasson case?
@@ -297,7 +297,13 @@ Yeah, yeah. It would seem again if you take them what they told Betty at face va
 Because mankind is becoming sterile, I'd always heard it the other way, Ray. That that they were taking some sort of genetic something or another from us because their genetic code had become.
 
 [00:35:18] Raymond Fowler:  
-I was just going to get to that as well. They're having problems as well, but what they're saying is that mankind is becoming sterile. And as I mentioned, several years after this was told her, a number of major newspaper articles came out that indicated, I think, was 50% drop over the last several decades of sperm count in males.
+I was just going to get to that as well.
+
+[00:35:20] Art Bell:  
+Uh-huh.
+
+[00:35:21] Raymond Fowler:  
+They're having problems as well, but what they're saying is that mankind is becoming sterile. And as I mentioned, several years after this was told her, a number of major newspaper articles came out that indicated, I think, was 50% drop over the last several decades of sperm count in males.
 
 [00:35:43] Art Bell:  
 I believe. I believe I just heard that not long ago.
@@ -736,7 +742,7 @@ Hello.
 Yes, you're on the air, sir.
 
 [01:21:14] Caller 1:  
-Oh, yes. I like to ask you. I've read your book, Walker Watchers, actually, and I wanted to know. You said that these crafts can go through space time. I've actually that they could.
+Oh, yes. I like to ask you. I've read your book, Walkers, Watchers, actually, and I wanted to know. You said that these craft can go through space-time. I've actually- that they could-
 
 [01:21:38] Art Bell:  
 Okay, he gave up. He got nervous, Ray, and gave up.
@@ -820,7 +826,7 @@ Oh, good evening, Art, and Mr. Ray Fowler.
 Good evening.
 
 [01:28:14] Caller 3:  
-Uh, you know, as far as I'm loud and noisy, been here, and I live up here in Upward in Northeast California, and they've been sending B-52s, Art.
+Uh, you know, as far as them loud noises you've been hearing, I live up here in Upward in Northeast California, and they've been sending B-52s, Art.
 
 [01:28:23] Art Bell:  
 Hmm.
@@ -852,7 +858,13 @@ The man alleged to have done that has now been officially charged with the crime
 [01:30:09] Raymond Fowler:  
 Well, astronaut General McDivitt saw a cylindrical UFO with a pole sticking out of it back in Gemini 4. Gordon Cooper stated at a United Nations meeting that we were trying to get the United Nations to get involved in UFO research. Stated that there were NASA NASA officials that had encounters with UFOs. A very respectable professor was sharing the same program a podium with one of the astronauts. I won't mention names, but was talking to the astronaut, and the astronaut said that they see them practically every mission. He says, but if you quote me, I'll deny it. You know, yeah, that's hearsay, but I trust the person who told me. He talked to the astronaut personally. You're right. I think this is going on. Gordon Cooper. I was told by one fellow from NASA was not a player, and I don't think that he was very well liked by some people because of the statements he was making.
 
-In fact, he when he was in the Air Force back in '51 for two days, he was the leader of a fighter squadron, and they chased UFOs that were coming over the base, and they were just above the operating capability of the F-86s that they had. But they were round, metallic. They were making right angle turns. Whatever they were, they were under intelligent control, and they were made of a metallic material. But it seems that most likely the astronauts, as well as any military person, even an airline pilot. I don't know if you're even aware of this, but technology also applies to commercial areas, and once a commercial airline pilots make something clear: private aviation is important. Which, of course, if you ever see anything that might be a threat to national security, but UFOs are one of the things on the list. If they divulge the contents of the equivalents of a military cables report, they are subject to 10 years in jail and $10,000 fine, or both. In 1954, this was imposed upon all the major aircraft airline carriers. In over 400, I think it was 450 pilots protested and signed a petition against it, but it didn't do any good. Well, I can see why the military wants the information from the pilots. It's a shame, though, that they're being civilians. aren't a lot of talk about it.
+In fact, he when he was in the Air Force back in '51 for two days, he was the leader of a fighter squadron, and they chased UFOs that were coming over the base, and they were just above the operating capability of the F-86s that they had. But they were round, metallic. They were making right angle turns. Whatever they were, they were under intelligent control, and they were made of a metallic material. But it seems that most likely the astronauts, as well as any military person, even an airline pilot. I don't know if you're even aware of this, but JANAP 146E also applies to commercial carriers, and once a commercial airline pilot makes what they call the equivalent of a CIRVIS report, which they're supposed to do if they see anything that might be a threat to national security, but UFOs are one of the things on the list. If they divulge the contents of the equivalents of a military CIRVIS report, they are subject to 10 years in jail and $10,000 fine, or both. In 1954, this was imposed upon all the major aircraft airline carriers. In over 400, I think it was 450 pilots protested and signed a petition against it, but it didn't do any good.
+
+[01:32:53] Art Bell:  
+Ah.
+
+[01:32:53] Raymond Fowler:  
+Well, I can see why the military wants the information from the pilots. It's a shame, though, that they, being civilians, aren't allowed to talk about it.
 
 [01:33:02] Art Bell:  
 Sure, another aspect of this, Ray, would be something that's not talked about a lot. That is, we have a gigantic series of KH satellites and Landsats and other satellites that are capable of looking down on Earth. And one would imagine that if there were things flying about, there would have been significant evidence gathered from that.
@@ -922,13 +934,13 @@ But all of this stuff is speculation. These things happen, and you don't know th
 All right. Well, there may be a lot of wishful thinking involved in this entire area, and it often sometimes a little bit separated from reality. On our first-time caller line, good evening. You're on air with Ray Fowler.
 
 [01:39:44] Caller 6:  
-I'm-
+I'm the first caller. Didn't do too good.
 
 [01:39:47] Art Bell:  
-Well, try again.
+Oh, well, try again.
 
 [01:39:47] Caller 6:  
-Okay, here we go. I roll it down to ten, so it'll be better. I've read your book, The Watchers, and the book you talked about men becoming sterile, and the aliens could see the future but do little about it, about changing it. Also, the aliens were like showing the abductees the films about like Earth being destroyed, but possibly. What I want to know is, do you think the aliens could possibly be from the future? Possibly now that they need help, they're coming back for reproductive things, and they're taking the hybrids to the future. Something kind of wild, but well.
+Okay, here we go. I wrote it down this time, so it'll be better. I've read your book, The Watchers, and the book you talked about men becoming sterile, and the aliens could see the future but do little about it, about changing it. Also, the aliens were like showing the abductees the films about like Earth being destroyed, but possibly. What I want to know is, do you think the aliens could possibly be from the future? Possibly now that they need help, they're coming back for reproductive things, and they're taking the hybrids to the future. Something kind of wild, but well.
 
 [01:40:23] Art Bell:  
 Actually, not that wild. Thank you. You did very well there. You finally got it together. That's kind of what we've been talking about, isn't it, Ray?
@@ -995,11 +1007,14 @@ Reno, Nevada. Yes.
 [01:43:18] Caller 8:  
 Ray, have the aliens told anybody anything telling or profound, other than just directions to lay on the table and
 
-[01:43:28] Raymond Fowler:  
-Oh, absolutely.
+[01:43:28] Art Bell:  
+Oh, that's a good-
 
 [01:43:29] Caller 8:  
 Remember anything? Have they communicated anything?
+
+[01:43:30] Raymond Fowler:  
+Yeah, they allegedly have. They-
 
 [01:43:32] Art Bell:  
 Yeah, that's a good question. What have they said, Ray?

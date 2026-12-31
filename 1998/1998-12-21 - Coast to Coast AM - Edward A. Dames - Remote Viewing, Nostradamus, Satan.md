@@ -307,7 +307,7 @@ You really want me to do that?
 Absolutely. Look at the question that it will answer for us.
 
 [00:22:15] Edward A. Dames:  
-Well, we'd actually come up with the- Joe Firmage mentioned that a certain individual was actually- -acular, that this individual was- had in his vision, in the- 450 years ago. You know, some events are so big in time space that they're virtually cornerstones.
+Well, we'd have to actually- we'd actually come up with the- Joe Firmage mentioned that a certain individual was actually- -acular, that this individual was- had in his vision, in the- 450 years ago. You know, some events are so big in time space that they're virtually cornerstones.
 
 [00:22:42] Art Bell:  
 Yes.
@@ -568,7 +568,7 @@ You're talking about the Nostradamus quatrain.
 Yes, sir.
 
 [00:41:58] Edward A. Dames:  
-No, no, we ascertained that. All we know is we're dealing with a biological terrorist attack on what appears to be Shea Stadium, possibly the Yankee Stadium, and we did not download anything in terms of the quantity of life lost, the extent of damage,
+No, no, we have not ascertained that. All we know is we're dealing with a biological terrorist attack on what appears to be Shea Stadium, possibly the Yankee Stadium, and we did not download anything in terms of the quantity of life lost, the extent of damage,
 
 [00:42:18] Art Bell:  
 Yeah.
@@ -592,7 +592,7 @@ Let me reiterate something.
 And then there's Korea, Ed. Right?
 
 [00:43:06] Edward A. Dames:  
-Yes.
+Yes, that's correct.
 
 [00:43:07] Art Bell:  
 Another giant-
@@ -823,7 +823,7 @@ I don't know that to be sure. I- That could be true. I don't know. What I'm tell
 Yes.
 
 [00:57:22] Edward A. Dames:  
-Where are his? Are they on an individual level that had a great impact? That's what I'm looking at, because I think that many of us can see that entity's successes.
+Where are his fai- Are they on an individual level that had a great impact? That's what I'm looking at, because I think that many of us can see that entity's successes.
 
 [00:57:33] Art Bell:  
 Well, if he notices you looking, it's not athlete's foot he's going to give you. You know, it's nothing trivial. It's the whole thing. It's boy, I'll tell you, you had to have gone through a process of considering what you might be risking.
@@ -1099,10 +1099,16 @@ So, I guess what he's saying is you're treading into by the avenue you're taking
 So the creator is in us, Art. The creator is in us. It's a part of the creator is within our structure.
 
 [01:13:42] Art Bell:  
-Well, then-
+Well, then what-
 
 [01:13:42] Edward A. Dames:  
-We're really not going outside of the creator for this information. But the very mind of the creator is the arena in which we download data.
+We're really not going outside of the creator for this information.
+
+[01:13:46] Art Bell:  
+But-
+
+[01:13:46] Edward A. Dames:  
+The very mind of the creator is the arena in which we download data.
 
 [01:13:51] Art Bell:  
 What about the very mind of Satan? Is he not in us the same way?

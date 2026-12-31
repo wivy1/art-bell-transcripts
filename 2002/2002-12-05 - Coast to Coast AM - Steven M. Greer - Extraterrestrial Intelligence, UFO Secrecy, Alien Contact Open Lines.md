@@ -1099,10 +1099,10 @@ What do you mean performed?
 Actually, what happened was I was getting ready to play. We were playing outside at the park, figuring out what we were going to play. I had my hand outstretched, and it landed on my hand, literally landed on my hand.
 
 [01:31:50] Art Bell:  
-How do you know it was extraterrestrial?
+How do you know it was extraterrestrial? How do you know it was-
 
 [01:31:52] Caller 8:  
-How do you know? Well, because okay, all right, here it is, and I'll send you a drawing of this thing because it was, and I've studied biology and zoology and everything too. The little thing, about 2 inches long, landed on my hand and looked at me with a porpoise kind of a face, and it looked like a cross between a lizard and an insect, and didn't have any wings, and it had eight legs. Each of its eight legs had a little frog finger, like on the end of its leg, and here's this little thing. At first, I thought it was a dragonfly or a butterfly. I was looking at it out of my peripheral vision. Okay, then I looked at it, and it was sitting on my thumb. This is-I swear to God, this is the truth. Looking at me, and it had a beautiful opalescent color all over its whole body. It was about 15 different colors at the same time. Had a porpoise-like face with a benevolent little eye. Looked at me and smiled. I swear to God, looked at me with one eye and then the other. Because imagine, like a head, like a porpoise.
+Well, because, okay, all right, here it is, and I'll send you a drawing of this thing because it was, and I've studied biology and zoology and everything too. The little thing, about 2 inches long, landed on my hand and looked at me with a porpoise kind of a face, and it looked like a cross between a lizard and an insect, and didn't have any wings, and it had eight legs. Each of its eight legs had a little frog finger, like on the end of its leg, and here's this little thing. At first, I thought it was a dragonfly or a butterfly. I was looking at it out of my peripheral vision. Okay, then I looked at it, and it was sitting on my thumb. This is-I swear to God, this is the truth. Looking at me, and it had a beautiful opalescent color all over its whole body. It was about 15 different colors at the same time. Had a porpoise-like face with a benevolent little eye. Looked at me and smiled. I swear to God, looked at me with one eye and then the other. Because imagine, like a head, like a porpoise.
 
 [01:32:43] Art Bell:  
 A little ti-
@@ -1306,7 +1306,7 @@ I've had contact with three different types.
 All right. And what's the basis of saying that? I mean, why?
 
 [01:41:26] Caller 11 (Jerry):  
-Before I tell you what, how I know, you remember on your program several years ago they talked about the general and the major found out the truth and they committed suicide after Roswell.
+Well, before I tell you what, how I know, you remember on your program several years ago they talked about the general and the major found out the truth and they committed suicide after Roswell.
 
 [01:41:38] Art Bell:  
 Yes.
@@ -2757,7 +2757,13 @@ Well, to be strictly honest with you, the feeling I got was very ominous, very d
 You don't think that was just because you were scared? I mean, you were in a situation that you were very unfamiliar with, and that breeds fear.
 
 [02:42:53] Caller 22:  
-I've been on front line battle lines before, and I didn't feel the way I felt that night. It was just an innate sense, like I want to say, my gut feeling was saying, "Okay, this is a very, very bad thing."
+I've been on front line battle lines before, and I didn't feel the way I felt that night.
+
+[02:42:58] Art Bell:  
+Okay.
+
+[02:42:59] Caller 22:  
+It was just an innate sense, like I want to say, my gut feeling was saying, "Okay, this is a very, very bad thing."
 
 [02:43:06] Art Bell:  
 So you're telling us all an awful lot more happened the night of the Phoenix Lights than just the lights.

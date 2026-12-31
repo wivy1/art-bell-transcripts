@@ -706,6 +706,9 @@ The energy you collect, you could then send to Earth with virtually no loss.
 [01:04:34] William R. Forstchen:  
 We see talk all the time about the idea of putting up solar panels. In fact, just about a week ago, didn't the Japanese talk about orbiting, putting them around the moon or something? No environmental group on this planet is going to stand still for massive microwave beaming or laser beaming of energy back down to the Earth's surface.
 
+[01:04:58] Art Bell:  
+Yeah.
+
 [01:04:58] William R. Forstchen:  
 It just ain't going to happen.
 
@@ -716,7 +719,13 @@ I know.
 You need a hard wire. You need a space elevator to do it.
 
 [01:05:04] Art Bell:  
-And as you pointed out, it would be made of material that would conduct it without loss to speak of. Yes.
+And as you pointed out, it would be made of material-
+
+[01:05:09] William R. Forstchen:  
+Material.
+
+[01:05:09] Art Bell:  
+That would conduct it without loss to speak of, yes?
 
 [01:05:14] William R. Forstchen:  
 Yes.
@@ -922,8 +931,8 @@ Okay, when we left in the break, we were talking about Iran and North Korea. Ind
 [01:17:45] William R. Forstchen:  
 When we're looking at an EMP strike versus the silo busting and city busting methods of the cold of the potential nuclear war of the '60s, '70s, and '80s, MIRV multiple reentry vehicle weapons of the '70s and the '80s-they had to target down to within a couple hundred meters of their target. You don't need to do that with an EMP launch. It kind of a sick analogy. It's like horseshoes and hand grenades. All you got to do is get it close. In other words, you don't need sophisticated guidance systems, nor do you need heat shielding for reentry, which reduces the weight load significantly. All you got to do is loft the warhead towards where you want it to go, and detonate it when it's somewhere near where you want it to be.
 
-[01:18:41] Art Bell:  
-Can I ask you to hold on for a moment, please?
+[01:18:39] Art Bell:  
+Mm-hmm. Can I ask you to hold on for a moment, please?
 
 [01:18:45] William R. Forstchen:  
 Absolutely.
@@ -1490,7 +1499,13 @@ Thank you. I keep wanting people to mention the affiliates they're listening to,
 Okay. Now I'm hearing you an hour behind your broadcast, so forgive me if I cover something that's already been covered.
 
 [01:54:08] Art Bell:  
-You know what? You can't possibly make a mistake. We've covered so much. Virtually, it doesn't matter where you go. Go ahead.
+You know what? You can't possibly make a mistake. We've covered so much. It-
+
+[01:54:14] Caller 3 (Howard):  
+Okay.
+
+[01:54:14] Art Bell:  
+Virtually, it doesn't matter where you go. Go ahead.
 
 [01:54:16] Caller 3 (Howard):  
 But I had a question about this space elevator for the professor.
@@ -1652,10 +1667,10 @@ You've really made my night. Thank you.
 Oh, thank you.
 
 [02:05:17] Art Bell:  
-Thank you, Michelle. That's amazing. That's an amazing story. You really said that, Professor. What a.
+Thank you, Michelle. That's amazing. That's an amazing story. You really said that, Professor? What a-
 
 [02:05:25] William R. Forstchen:  
-I'm imploring Michelle, please send me an email tomorrow. Be forstchen at `montreat.edu`. I'd like to be back in touch. And
+I'm imploring Michelle, please send me an email tomorrow. bforstchen at `montreat.edu`. I'd like to be back in touch. And
 
 [02:05:33] Caller 5 (Michelle):  
 I will do that.
@@ -1666,11 +1681,11 @@ All right.
 [02:05:34] William R. Forstchen:  
 And I remember you.
 
-[02:05:36] Caller 5 (Michelle):  
+[02:05:36] Art Bell:  
 Thank you.
 
 [02:05:36] William R. Forstchen:  
-And I remember that day.
+And I remember that day. And-
 
 [02:05:39] Art Bell:  
 Pretty small world, huh?

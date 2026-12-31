@@ -1027,26 +1027,41 @@ Right.
 [00:55:08] Michael Marcum:  
 So.
 
+[00:55:09] Art Bell:  
+Um...
+
 [00:55:12] Michael Marcum:  
-And yeah, but
+And yeah, but-
 
 [00:55:14] Art Bell:  
-So you had you had witnesses as they expect.
+So you had witnesses-
 
-[00:55:17] Michael Marcum:  
-Basically, the further away was, the harder it was to find them.
+[00:55:15] Michael Marcum:  
+Basically, as you'd expect, basically, the further away it was, the harder it was to find them.
 
 [00:55:20] Art Bell:  
-Sure, but I mean, you had witnesses at that point or not?
+Sure.
+
+[00:55:21] Michael Marcum:  
+So-
+
+[00:55:21] Art Bell:  
+But I mean, you had witnesses at that point or-
 
 [00:55:25] Michael Marcum:  
 Yeah.
 
-[00:55:26] Art Bell:  
-Yes, you did. Okay.
+[00:55:25] Art Bell:  
+Not? Yes, you did. Okay.
 
 [00:55:27] Michael Marcum:  
-Yeah, and actually, I was actually getting video of these all this stuff, so.
+Yeah.
+
+[00:55:27] Art Bell:  
+So-
+
+[00:55:27] Michael Marcum:  
+And actually, I was actually getting video of these- all this stuff, so.
 
 [00:55:32] Art Bell:  
 So you have that video.
@@ -1920,7 +1935,7 @@ Hey, Art, this is Tom from Florida. How you doing?
 I'm doing well, Tom. What's up?
 
 [01:56:24] Caller 4 (Tom):  
-Yeah, I just wanted to. I missed part of the show, unfortunately, and I just wanted to ask Mike, did you have any feedback from the government or anything? Did any government officials get in contact with you? I mean,
+Yeah, I just wanted to. I missed part of the show, unfortunately, and I just wanted to ask Mike, did you have any feedback from the government or anything? Did any government officials get in contact with you? I mean, it just seems like-
 
 [01:56:35] Art Bell:  
 That's a very, very good question. A very good question.
@@ -2874,7 +2889,13 @@ Yes. Hi.
 Hey. Yeah. I'm here, and it's like it's. I'm here looking on the internet, and it says that, uh, says that his stuff melted down.
 
 [02:50:26] Art Bell:  
-Oh. Now, where did you? If I can ask, where did you read that?
+Oh.
+
+[02:50:27] Caller 19:  
+In his warehouse.
+
+[02:50:27] Art Bell:  
+Now, where did you- if I can ask, where did you read that?
 
 [02:50:31] Caller 19:  
 It's the. `InfoBarrel.com`.
@@ -3035,8 +3056,8 @@ Hi. Am I speaking?
 [02:56:30] Art Bell:  
 You are, but you've got very little time. So, if you have a question, fire it out.
 
-[02:56:35] Caller 21:  
-Yeah, I just wanted to know: Do you really think it's time or probability states? Because I'm pretty sure there's no such thing as the past or future. It's all the now, and you're really just changing probability.
+[02:56:34] Caller 21:  
+Okay. Yeah, I just wanted to know: Do you really think it's time or probability states? Because I'm pretty sure there's no such thing as the past or future. It's all the now, and you're really just changing probability.
 
 [02:56:48] Art Bell:  
 Mike, you have any comments on that?

@@ -413,6 +413,9 @@ Thank you.
 [00:30:33] Caller 2 (Deborah):  
 For the new little coming baby. Evelyn, My question tonight is: I'd like to know when you get the spirits and look insightful to things. If you have felt or are going to feel something towards what Art had mentioned on previous programs as this fish incident, the disappearance of fish. And what I wanted to ask you was that we had a news blurb tonight that was saying that the fish now is showing some sort of blood poisoning from the inside out, and it's saying do not eat the fish if you see them in these lakes and streams, and they are dying. Thank you.
 
+[00:31:15] Art Bell:  
+Mm-hmm.
+
 [00:31:15] Evelyn Paglini:  
 I would have to agree with what you're saying. I keep feeling that there is going to be a rash of contaminants that are going to be in our food found, and it's like I said before, it's going to send chills down us. We're going to wonder what can we eat.
 
@@ -420,10 +423,16 @@ I would have to agree with what you're saying. I keep feeling that there is goin
 Yeah, I'm already wondering
 
 [00:31:33] Evelyn Paglini:  
-Because it's going to be very bad, and it's like it's crossing. It's not like just your vegetables, like your lettuce, okay, and your tomatoes, and now it's into meat and poultry and into pet food and canned food. But it's going to be happening into other things, and it's like yes, the fish is contaminated, and there's going to be
+Because it's going to be very bad, and it's like it's crossing. It's not like just your vegetables, like your lettuce, okay, and your tomatoes, and now it's into meat and poultry and into pet food and canned food. But it's going to be happening into other things, and it's like yes, the fish is contaminated.
+
+[00:31:53] Art Bell:  
+Evelyn-
+
+[00:31:53] Evelyn Paglini:  
+And there's going to be-
 
 [00:31:55] Art Bell:  
-Evelyn. Do you think this is a lot of it is intentional or it's a big accident or what?
+Evelyn, do you think this is a lot of it is intentional or it's a big accident or what?
 
 [00:32:01] Evelyn Paglini:  
 I think it's both.
@@ -741,7 +750,7 @@ That is an urban legend. Let me nail that one right to the floor right now. That
 Oh yes.
 
 [00:55:45] Richard C. Hoagland:  
-How we know that it never happened is that there are some assiduous folks like at what's that? What's that website? But Snopes, Snopes, Snopes. You know, looks up legends, urban legends.
+How we know that it never happened is that there are some assiduous folks like at what's that? What's that website? But Snopes, Snoops, Snopes. You know, looks up legends, urban legends.
 
 [00:55:58] Art Bell:  
 Yes.
@@ -1181,7 +1190,13 @@ Hundreds of years.
 Hundreds of years.
 
 [01:37:05] Richard C. Hoagland:  
-Hundreds of years. In fact, you know who the first guy was? Who was actually was an astronomer who looked seriously into the size of honeycombs in terms of frequencies. Johann Kepler.
+Hundreds of years.
+
+[01:37:06] Art Bell:  
+So-
+
+[01:37:06] Richard C. Hoagland:  
+In fact, you know who the first guy was? Who was actually was an astronomer who looked seriously into the size of honeycombs in terms of frequencies. Johann Kepler.
 
 [01:37:18] Art Bell:  
 I wouldn't have guessed that.
@@ -1322,7 +1337,13 @@ You can cart them around because the natural hives are happy, they're pest free.
 Sure.
 
 [01:52:36] Richard C. Hoagland:  
-This guy was able to make the transition by going to the multiple sizes with very minimal losses-5%, some 6%, something like that. So that's usually what beekeepers sustain during a winter summer season. One of the things that was so interesting and how this relates to Kozyrev is Kozyrev found in his torsion experiments that at certain times of the year, as we orbit the sun on this spinning planet, his experiments worked fine. Other times of the year, he couldn't make them work at all. Now, what's that?
+This guy was able to make the transition by going to the multiple sizes with very minimal losses-5%, some 6%, something like that. So that's usually what beekeepers sustain during a winter summer season. One of the things that was so interesting and how this relates to Kozyrev is Kozyrev found in his torsion experiments that at certain times of the year, as we orbit the sun on this spinning planet,
+
+[01:53:01] Art Bell:  
+Mm-hmm.
+
+[01:53:02] Richard C. Hoagland:  
+His experiments worked fine. Other times of the year, he couldn't make them work at all. Now, what's that?
 
 [01:53:09] Art Bell:  
 Science really hates that.
@@ -1331,7 +1352,7 @@ Science really hates that.
 Huh?
 
 [01:53:11] Art Bell:  
-Science really hates
+Science really hates that.
 
 [01:53:12] Richard C. Hoagland:  
 Absolutely. That's what killed cold fusion? That unless you have the conditions right,
@@ -1650,7 +1671,16 @@ Good morning, gentlemen. I bring you greetings from the denizens of the Coast to
 Okay.
 
 [02:11:55] Caller 9 (Adam):  
-My question for you, Mr. Hoagland, is in two parts. It's referring to what you were discussing earlier about honeycombs and torsion wave energy. My first question is: Would it be possible to build a very large honeycomb and thereby use its power to, say, torture or kill a terrorist, a human being? Put a human being inside a massive honeycomb and use the torsion energy to deal with them. Perhaps these terrorists, we could do something with them. My second question is: I have an entire box of Honeycomb cereal in my pantry, and I'm now concerned about eating the cereal. Now, do you think that it's safe to eat the Honeycomb cereal, or do you think I should throw it out?
+My question for you, Mr. Hoagland, is in two parts. It's referring to what you were discussing earlier about honeycombs and torsion wave energy. My first question is: Would it be possible to build a very large honeycomb and thereby use its power to, say, torture or kill a terrorist, a human being? Put a human being inside a massive honeycomb and use the torsion energy to deal with them. Perhaps these terrorists, we could do something with them. My second question is: I have an entire box of Honeycomb cereal in my pantry, and I'm now concerned about eating the cereal.
+
+[02:12:35] Art Bell:  
+Mm-hmm.
+
+[02:12:35] Caller 9 (Adam):  
+Now, do you think that it's safe to eat the Honeycomb cereal, or do you think I should throw it out?
+
+[02:12:40] Richard C. Hoagland:  
+Throw it out.
 
 [02:12:40] Art Bell:  
 Okay. Throw it out, huh?
@@ -1683,7 +1713,13 @@ The problem with that whole model is this started in November 2006, and in Novem
 You might not see them,
 
 [02:14:18] Richard C. Hoagland:  
-And you're not going to notice anybody.
+And you're not going to notice
+
+[02:14:19] Art Bell:  
+No.
+
+[02:14:20] Richard C. Hoagland:  
+Anybody.
 
 [02:14:21] Art Bell:  
 Okay, Jeff in Kent, Washington, you're on with Richard.
@@ -1740,7 +1776,7 @@ Well, it sure seems like this is spreading exponentially.
 Yep.
 
 [02:19:11] Art Bell:  
-And it's frightening, Richard. It really
+And it's frightening, Richard. It really is.
 
 [02:19:14] Richard C. Hoagland:  
 Well. That's why we got to get a handle on it. And see again, if it weren't for the fact that we've got empirical examples, theory aside, you know, toss my idea tonight in the ash can if you want. The fact is that natural organic bee farmers and natural bee communities, hives, colonies,

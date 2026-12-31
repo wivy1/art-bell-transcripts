@@ -113,10 +113,16 @@ Do you understand? I'm so glad you called, Jason. Do you understand what I mean?
 Yeah.
 
 [00:31:57] Art Bell:  
-So you know, I'm watching the election here in Pahrump, and I'm seeing people call our sheriff a Nazi, and it really pisses me off.
+So you know, I'm watching the election here in Pahrump.
+
+[00:32:03] Caller 2 (Jason):  
+Uh-huh.
+
+[00:32:03] Art Bell:  
+And I'm seeing people call our sheriff a Nazi, and it really pisses me off.
 
 [00:32:08] Caller 2 (Jason):  
-Yeah. No, he's not, Art. He's doing his job.
+Yeah. No, he's not, Art. He's doing his job, man.
 
 [00:32:11] Art Bell:  
 I know that. I know that. I know that, and I want him to keep doing his job, and I don't want people making these kinds of charges to be able to poison just good, plain old tough law enforcement.
@@ -1004,10 +1010,10 @@ Yes, I have two things I'm doing here. I told you earlier that I'm writing a scr
 Yes,
 
 [01:20:39] Efiong Sam:  
-To submit to some agencies here in Hollywood so that they can make a movie about the end time. And secondly, I had a call from Calabar today. Before we were not allowed to reveal a message like this. The main reason this message being authorized to be revealed because the time is up.
+To submit to some agencies here in Hollywood so that they can make a movie about the end time. And secondly, I had a call from Calabar today. Before we were not allowed to reveal a message like this. The main reason this message being authorized to be revealed because the time is up. You know,
 
 [01:21:06] Art Bell:  
-And that is is that the message?
+And that is- Is that the message?
 
 [01:21:09] Efiong Sam:  
 Yes, is this message that I've just given to the world today that the time is up?
@@ -3218,7 +3224,13 @@ I'm looking at it because I've seen some really gory stuff on the net that's rea
 Let's put it this way: let's put it this way. I hope it's made up.
 
 [03:07:41] Caller 28:  
-Yeah. Yeah. I don't know what would do that.
+Yeah.
+
+[03:07:42] Art Bell:  
+Yeah.
+
+[03:07:42] Caller 28:  
+I don't know what would do that.
 
 [03:07:43] Art Bell:  
 I don't whatever it is. I don't want to know.

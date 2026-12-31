@@ -66,7 +66,13 @@ Actually, no sweat. No sweat. Gonna do it. This is to be congratulated to all of
 Well, Kath, it is a big deal for me, and of course, the station you're listening to, WABC, is really it. It's in my heart.
 
 [00:23:03] Caller 2 (Kathy):  
-All right, I got to ask you something. I've been watching the earthquakes for Nevada and California. I know a little worse. So is Drudge.
+Art, I got to ask you something. I've been watching the earthquakes for Nevada and California.
+
+[00:23:08] Art Bell:  
+I know, a little worse.
+
+[00:23:09] Caller 2 (Kathy):  
+And so is Drudge.
 
 [00:23:10] Art Bell:  
 Yeah, pretty worse.
@@ -132,16 +138,28 @@ I was just curious. It seems to me that he said that those reach or exceed the b
 Ah, that's what he said. Yes.
 
 [00:25:15] Caller 3 (Steve):  
-Why couldn't you run that off of a steam generator and just run it off to your battery pack?
+Why couldn't you run that off of a steam-
+
+[00:25:18] Art Bell:  
+Steam-
+
+[00:25:18] Caller 3 (Steve):  
+Electric generator, and-
+
+[00:25:19] Art Bell:  
+Well, you could.
+
+[00:25:19] Caller 3 (Steve):  
+Just run it off to your battery pack?
 
 [00:25:21] Art Bell:  
 You probably could.
 
 [00:25:23] Caller 3 (Steve):  
-I was just curious when he was saying that, and I haven't seen you because your battery's dead.
+I was just curious when he was saying that, and I haven't seen you because your back injury since.
 
-[00:25:27] Art Bell:  
-Right. There are some people working on exactly that right now, I don't know how far along it is, but it makes absolute sense to me, as it apparently does, Steve.
+[00:25:26] Art Bell:  
+No, there- Right. There are some people working on exactly that right now, I don't know how far along it is, but it makes absolute sense to me, as it apparently does, Steve.
 
 [00:25:36] Caller 3 (Steve):  
 Okay, no.
@@ -183,7 +201,7 @@ All right, I'll see what I can find out.
 Thank you, Hammond.
 
 [00:26:04] Art Bell:  
-All right, take care, y'all. See what I can find out. Did you all see the meteor that came down in the trailer park? That was pretty interesting. It fortunately, very fortuitously, came down, bounced off several of the power poles in the trailer park, and was just laying there on the ground-a great big black meteor. Actually, it was almost big enough to be something bigger than a meteor. But that's luck. Wouldn't you love to find one of those lying outside? Yes, indeed, outside. First-time caller line. You're on the air. Hello.
+All right, take care. Yeah, I'll see what I can find out. Did you all see the meteor that came down in the trailer park? That was pretty interesting. It fortunately, very fortuitously, came down, bounced off several of the power poles in the trailer park, and was just laying there on the ground-a great big black meteor. Actually, it was almost big enough to be something bigger than a meteor. But that's luck. Wouldn't you love to find one of those lying outside? Yes, indeed, outside. First-time caller line. You're on the air. Hello.
 
 [00:26:39] Caller 4 (Leonard):  
 Hello, Art.
@@ -640,13 +658,13 @@ The end of Twelve Monkeys. They ran this song. I just saw that movie again the o
 Now, where's my thunder? Where's my thunder? All right, thunder, please. Thunder. Oh, thunder. Under. All right. Major Ed Dames has been a guest on this program for you know I don't know how many years now, a whole lot of years, and he's a very controversial character. There's no question about it. As many people get angry with him as love him, but all seem to listen, and he's a remote viewer. Ed Dames was in the original military remote viewing program that ran for 20 years in the United States, funded with $20 million of black money, and then purportedly ended after 20 years. Ed Dames then went into the private sector and began remote viewing professionally. He also does a lot of pro bono work, by the way, and you're going to hear about some of that tonight. Ed Dames is the real McCoy. There's no question about it. I have been over whatever people may say about Ed. I've been over his military record, his entire military record, which he sent me, in great detail, and he has done exactly what he has said he has done, and he's the real thing. That's all I can tell you. Now, he's received the nickname Doctor Doom for a good reason. He talks about things that other remote viewers don't seem to want to talk about. Now, let me qualify that a little bit. That doesn't mean other remote viewers have not seen the same things that Ed Dames has seen, because they have. As a matter of fact, I've interviewed in recent days some of the nation's top remote viewers, and when actually pinned down, they admit that they've seen things that they wouldn't touch with a ten-foot pole, things like Ed Dames has seen. They just don't talk about it. Ed does. That's the real difference. But an awful lot of the remote viewers that I've interviewed lately will allude to the fact that they've seen some of the same things. They just haven't talked about them. Ladies and gentlemen, from Hawaii, here's Major Ed Dames. Ed, welcome back.
 
 [00:41:38] Edward A. Dames:  
-Hi. All right. Let me take my rose-colored glasses off.
+Hi, Art. Let me take my rose-colored glasses off.
 
 [00:41:41] Art Bell:  
 How many years, Ed, have we been?
 
 [00:41:44] Edward A. Dames:  
-Four years. Sorry.
+Four years, Art.
 
 [00:41:45] Art Bell:  
 Four years now, huh?
@@ -820,10 +838,16 @@ Number one, how to do that effect, like an internet search. If you use the wrong
 All right. So you know it was a knife. You know it was a murder. You know the victim is dead. Can you go from there and begin to find the perp and find out where the perpetrator is?
 
 [00:55:36] Edward A. Dames:  
-That's the fourth part of the yes, yes we can. We can find the perpetrator and we're doing that now in several different cases. I'm on a monster hunt for child murderers and as you know that's a project that we have. The way we do that is we look at certain parts elements of the murderer's life. First of all, we want to see make sure that it wasn't murder. Then we want to see how many people were involved in the crime.
+That's the fourth part of the yes, yes we can. We can find the perpetrator and we're doing that now in several different cases. I'm on a monster hunt for child murderers and as you know that's a project that we have. The way we do that is we look at certain parts elements of the murderer's life. First of all, we want to see, make sure that it was a murder. Then we want to see how many people were involved in the crime.
 
 [00:56:07] Art Bell:  
-All right, how many murderers? Ed, hold it right there. We're at the bottom of the hour and we'll pick this up in a moment. It's important because it's a lot of work that Ed's going to be doing is doing right now. I'm Art Bell, and this is Coast to Coast AM, 500 affiliates strong. It is indeed. By the way, we've got a really nice 500 station graphic on the website right now. If you haven't checked in, it's `artbell.com`. Take a look. It was done by the people at Premiere Radio Networks. Very nice, I would say. Congratulations to you all. Major Ed Dames is here, and we're talking about murder and finding murderers, victims, and their assailants. And there's good reason for that. We'll get back to it all in just a moment. Stay right where you are.
+All right.
+
+[00:56:07] Edward A. Dames:  
+How many murderers.
+
+[00:56:08] Art Bell:  
+Ed, hold it right there. We're at the bottom of the hour and we'll pick this up in a moment. It's important because it's a lot of work that Ed's going to be doing is doing right now. I'm Art Bell, and this is Coast to Coast AM, 500 affiliates strong. It is indeed. By the way, we've got a really nice 500 station graphic on the website right now. If you haven't checked in, it's `artbell.com`. Take a look. It was done by the people at Premiere Radio Networks. Very nice, I would say. Congratulations to you all. Major Ed Dames is here, and we're talking about murder and finding murderers, victims, and their assailants. And there's good reason for that. We'll get back to it all in just a moment. Stay right where you are.
 
 I have lately become fascinated, enamored with even a series called Law & Order on TV. And a lot of you, I'm sure, been watching it for years and years and years because it's been on for years and years, but I never watched it. About a month ago, we watched the first one, and now we're taping every single one that comes on TV. And I'm watching them, absolutely enamored of the presentation they do. It's really fun. It's kind of like following right along in a murder mystery as they develop the case. And I've really begun to enjoy those. So we're watching a lot of them. There are a lot of them in syndication, so there's a lot to see. Murder is a fascinating thing, and the trials and so forth that follow it are fascinating. But they're really, in a lot of ways, awfully ugly. And you know that's what Ed's dealing. And I remember several years ago, Ed, you said, "I've had it. I'm not going to do any more work on missing persons and murder cases. I just can't take it anymore." Remember?
 
@@ -858,10 +882,10 @@ No, it's easier than look than going out to their residence because if we descri
 How do you even identify the city, Ed?
 
 [01:01:51] Edward A. Dames:  
-Oh, that isn't as difficult as you think. For instance, we can actually turn our the attention, our unconscious attention, toward the most prominent feature, the closest recognizable feature, man-made or natural, and we, in a matter of less than an hour, we can sketch something unique that's found only in that city, the Seattle Space Needle or the Mount Rushmore, sure.
+Oh, that isn't as difficult as you think. For instance, we can actually turn our the attention, our unconscious attention, toward the most prominent feature, the closest recognizable feature, man-made or natural, and we, in a matter of less than an hour, we can sketch something unique that's found only in that city, the Seattle Space Needle or the Mount Rushmore, something like that, that's nearby.
 
-[01:02:17] Art Bell:  
-Okay, some identifier, yeah.
+[01:02:16] Art Bell:  
+Sure. Okay, some identifier, yeah.
 
 [01:02:18] Edward A. Dames:  
 Unconscious goes right; it solves the problem every time. So now we know where we're at because step four in our process is in drawing a conclusion is to compare the data that we now have collected via remote viewing with known elements. So we go to maps, our own memory, or photographs, or to a central database and say, "Aha! Here's what we have. We deduce the answer by comparing it with known elements." And so, looking for a murderer, we'll go after the murderer's workplace, and the and that is a that subset is a lot smaller than the murderer's residence in terms of description: a gas station, a florist, or something like that. Then, when we've ascertained the nature of the business of the employment, let's say it's just one employer and the one job site. After we've got that nailed down, then we go out and I hope that Chandra Levy's murderer is listening right now because I want to tell him it's a male. How we're going to find him by the time I get to Las Vegas on the 19th, we'll have a very detailed picture for you, Art, of who this person is.
@@ -1688,13 +1712,25 @@ And compare the two. Then take a frame of the dolphins of dolphins themselves. S
 Oh, sure, you're teaching them in their world in the way they perceive everything, two dimensions.
 
 [02:05:27] Edward A. Dames:  
-Well, they're very visual. When they wake up in the morning as a remote viewer, I can be inside, and you're really not going anywhere, but you're discerning that pattern of information that is a specific dolphin as it wakes up in the beginning of morning nautical twilight, where it's just dawn, where birds sing their dawn songs, and the dolphin wakes up, and the first thing it notices, and you can discern this as a remote viewer, is any little thing that's different visually, not acoustically, but visually.
+Well, they're very visual. When they wake up in the morning as a remote viewer, I can be inside, and you're really not going anywhere, but you're discerning that pattern of information that is a specific dolphin as it wakes up in the beginning of morning nautical twilight, where it's just dawn, where birds sing their dawn songs, and the dolphin wakes up, and the first thing it notices, and you can discern this as a remote viewer, is any little thing that's different visually.
+
+[02:05:54] Art Bell:  
+Huh.
+
+[02:05:55] Edward A. Dames:  
+Not acoustically, but visually.
 
 [02:05:56] Art Bell:  
 So they're very visual.
 
 [02:05:57] Edward A. Dames:  
-Extremely much more than we have done.
+Extremely.
+
+[02:05:58] Art Bell:  
+Oh, that's fascinating.
+
+[02:05:58] Edward A. Dames:  
+Much more than we had thought.
 
 [02:05:59] Art Bell:  
 Yeah, that's fascinating. All right, east of the Rockies, you're on the air with Major Ed Dames and Art Bell. Good morning.
@@ -1817,10 +1853,28 @@ And you don't have any time for depression. We're capacity constrained in terms 
 Well, what my question is is that somebody that's depressed-is there? What I'm asking is, is their mind more open to be psychic or to be to do what you're talking about, or?
 
 [02:10:45] Art Bell:  
-No, it sounds like quite the opposite, hon. As though depression, in order to remote view, would almost have to be put aside because the level of concentration that you have to remote.
+No, it sounds like quite the opposite, hon. As though depression, in order to remote view, would almost have to be put aside because the level of concentration that you have to devote to it.
 
 [02:10:55] Edward A. Dames:  
-No, no. Actually, it's forced aside. Forced aside. You can start a session depressed. God knows I've done it many times. Angry, depressed, you name it. But once after five minutes, you you're in you're into that target. You are remote viewing, and you don't have any excess resources left to be at that time to be depressed because it requires emotional energy, and all of your energy is going into this attention that you're holding on your target. Once the session ends, then you start to remember what you were doing prior to the session, and then you get depressed and angry again.
+No, no, Art.
+
+[02:10:56] Art Bell:  
+No?
+
+[02:10:56] Edward A. Dames:  
+Actually, it's forced aside.
+
+[02:10:57] Art Bell:  
+Forced aside, okay.
+
+[02:10:58] Edward A. Dames:  
+Once- You can start a session depressed. God knows I've done it many times. Angry, depressed, you name it.
+
+[02:11:03] Art Bell:  
+Yes.
+
+[02:11:04] Edward A. Dames:  
+But once after five minutes, you you're in you're into that target. You are remote viewing, and you don't have any excess resources left to be at that time to be depressed because it requires emotional energy, and all of your energy is going into this attention that you're holding on your target. Once the session ends, then you start to remember what you were doing prior to the session, and then you get depressed and angry again.
 
 [02:11:28] Art Bell:  
 So maybe that's a good reason to do it, huh?

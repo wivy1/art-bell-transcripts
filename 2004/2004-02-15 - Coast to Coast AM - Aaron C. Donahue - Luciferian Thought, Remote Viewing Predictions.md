@@ -905,7 +905,13 @@ Yes, and the war will be the time when we, if we go to war, and what I'm seeing 
 Well, thanks for the plug. But the recent news, you know, from Woods Hole and others, is pretty concerning. Now I'm watching how this story is developing very carefully, and big mainstream media, with a couple of exceptions, have ignored it so far, and I'm wondering when they're going to, you know, like if a light switch is thrown, they're going to suddenly discover, oh my God, look what's happening to the Gulf Stream! Oops.
 
 [01:02:33] Aaron C. Donahue:  
-Yes, and it is slowing down. Our winters are getting colder, and eventually we're going to have an ice age. That's so true. Europe and the United States will freeze over in its northern regions. You're going to have a permanent winter when that happens. And when does the light switch go on? Not until critical mass of awareness concerning the matter and media gets on board with us. Right now, we're in a state of collective denial, and denial is one of the seven stages of death. There was a time, Art, when, during the time of Ur, Iraq, the cradle civilization which we bombed recently did a bad thing to our psyche. Ur was the place where Abraham had existed, and they had stripped their resources to the point where Ur was destroyed. They had to leave Ur. This is the story of Abraham leaving Ur, which is now called Iraq today. It was once lush forest, and that they couldn't farm anymore. They could they had no more water. They had to leave Ur. It was an ecological disaster. In those days, you could leave for another area of Earth that was still alive and vibrant, and could supply nourishment to a human being. A life support system for that human being was everywhere, so you could destroy a local area and then move on.
+Yes, and it is slowing down. Our winters are getting colder, and eventually we're going to have an ice age. That's so true. Europe and the United States will freeze over in its northern regions. You're going to have a permanent winter when that happens. And when does the light switch go on? Not until critical mass of awareness concerning the matter and media gets on board with us. Right now, we're in a state of collective denial, and denial is one of the seven stages of death. There was a time, Art, when, during the time of Ur, Iraq,
+
+[01:03:04] Art Bell:  
+Yes.
+
+[01:03:04] Aaron C. Donahue:  
+The cradle civilization which we bombed recently did a bad thing to our psyche. Ur was the place where Abraham had existed, and they had stripped their resources to the point where Ur was destroyed. They had to leave Ur. This is the story of Abraham leaving Ur, which is now called Iraq today. It was once lush forest, and that they couldn't farm anymore. They could they had no more water. They had to leave Ur. It was an ecological disaster. In those days, you could leave for another area of Earth that was still alive and vibrant, and could supply nourishment to a human being. A life support system for that human being was everywhere, so you could destroy a local area and then move on.
 
 [01:03:50] Art Bell:  
 Yes, but those-
@@ -1268,7 +1274,13 @@ I have remote viewed, and I have viewed, and I've used PAN. I've used all the to
 They do indeed.
 
 [01:38:12] Aaron C. Donahue:  
-Now, the legs of Spider Woman are the four angels guarding the gates of Eden. It's no different. When you remote view this, or when you view it, when you look at it, what you find is you find something that happened a long time ago. Noah, Noah went through this thing in an artificial craft that he did not build. Noah's ark was a spaceship. And by the way, you find cattle mutilation all over the place prior to Noah's departure, and you find approximately 200,000 people. Why that number? Because that's required. The 144,000, as you might know, is required to maintain human genetic diversity. Why a whole human and why not just grind them up like a cow and then reformulate them? Because the human carries the light of the soul; the cow does not. It can be cleaned up and reformulated, and re-integrated into systems of information in the future, whereas a human cannot. We're very, very special, like our planet is very, very special. But you see the difference between that time and this time. The Hopi say we're passing into the fifth world, the fourth world. The difference is this: this time the Earth may not be able to be reseeded. We're not smart enough to fix this problem. What we're going to discover with this prebiotic chemistry that we come back from Mars with, we discover it.
+Now, the legs of Spider Woman are the four angels guarding the gates of Eden. It's no different. When you remote view this, or when you view it, when you look at it, what you find is you find something that happened a long time ago. Noah, Noah went through this thing in an artificial craft that he did not build. Noah's ark was a spaceship. And by the way, you find cattle mutilation all over the place prior to Noah's departure, and you find approximately 200,000 people. Why that number? Because that's required. The 144,000, as you might know, is required to maintain human genetic diversity. Why a whole human and why not just grind them up like a cow and then reformulate them? Because the human carries the light of the soul; the cow does not. It can be cleaned up and reformulated, and re-integrated into systems of information in the future, whereas a human cannot. We're very, very special, like our planet is very, very special. But you see the difference between that time and this time. The Hopi say we're passing into the fifth world,
+
+[01:39:24] Art Bell:  
+Mm-hmm.
+
+[01:39:25] Aaron C. Donahue:  
+The fourth world. The difference is this: this time the Earth may not be able to be reseeded. We're not smart enough to fix this problem. What we're going to discover with this prebiotic chemistry that we come back from Mars with, we discover it.
 
 [01:39:39] Art Bell:  
 Yes.

@@ -508,7 +508,13 @@ It really probably never ends fully. I wonder how many of that. In fact, that's 
 That's a very good question, Art, and I think I can honestly say that I don't think any one of these investigations that we've handled in the last four or four and a half years has ever been closed.
 
 [00:42:43] Art Bell:  
-I had a feeling. Yep. So that said, what the heck happened? What did you two do? What were the reports, and where'd you go?
+I had a feeling.
+
+[00:42:44] Peter Davenport:  
+Yep.
+
+[00:42:45] Art Bell:  
+So that said, what the heck happened? What did you two do? What were the reports, and where'd you go?
 
 [00:42:51] Peter Davenport:  
 Yeah, it is a fascinating story. I find this one particularly alarming, Art, and I think our listeners tonight will get a feeling of that. Why don't I start off, Bob, with a just a brief introduction of what happened? Maybe you can fill in the blanks, and then we'll play about a 77-second tape of the first report we got about this, just about two weeks ago.
@@ -691,7 +697,19 @@ All right, question. You remember the video, the now famous or infamous? I'm not
 Apparently so. It was wobbling slowly as it approached the elk, according to the witnesses. And as you heard, this gentleman just comment in this tape I just played. After it picked the animal up, it was almost as if it was overgrossed, as though it had too much weight, and it started wobbling in a much more pronounced fashion. And what people described to us, I found to be very reminiscent of that tape from Mexico City called the Las Lemitas tape. Jaime Maussan, who I know has been a guest on your program, described it and described his new evidence in that case, and it's rather convincing.
 
 [00:52:28] Art Bell:  
-Well, certainly the interview with the little girl who saw it, independent of any tape or any knowledge, that was extremely convincing. Yes, despite the best debunking efforts of the Confirmation program. So, the two of you-I mean, 14 witnesses-that's that's really incredible. You might get a couple of people, maybe even three, to concoct a story, but not-I don't think 14. And particularly under the conditions of we don't want anything. We really don't want to talk to you, and we certainly don't want our pictures taken. And you don't have permission to play the tape.
+Well, certainly the interview with the little girl who saw it, independent of any tape or any knowledge, that was extremely convincing.
+
+[00:52:36] Peter Davenport:  
+Yes, it was.
+
+[00:52:36] Art Bell:  
+Despite the best debunking efforts of the Confirmation program.
+
+[00:52:40] Peter Davenport:  
+Mm-hmm.
+
+[00:52:42] Art Bell:  
+So, the two of you-I mean, 14 witnesses-that's that's really incredible. You might get a couple of people, maybe even three, to concoct a story, but not-I don't think 14. And particularly under the conditions of we don't want anything. We really don't want to talk to you, and we certainly don't want our pictures taken. And you don't have permission to play the tape.
 
 [00:53:05] Peter Davenport:  
 Yeah, 14 witnesses is pretty good, Art.
@@ -2331,16 +2349,22 @@ So after a certain age, they just you know since we don't teach them to remember
 Well, I'll tell you what, as the Hawaiians would say, every time I hear about one of these, it gives me chicken skin. It really does. I mean, this one does freak me out a little bit. To hear, first of all, there's something about a child who barely has learned to talk, talking about being an adult in a past life, that just really freaks me out.
 
 [02:30:18] Caller 14 (Dan):  
-Yeah, I. But I really believe that you know we do live in different lives, and you know we keep living it until you know we have perfected it or we have mastered what we're supposed to accomplish or whatever. But as we get older from a young kid, we tend to forget those things that are in our past lives. And you know, I've done a past life regression with my mother before, you know, and I really believe into it because, you know, I saw myself as a different person, and then other people that are in with our lives are in with our lives here, you know, as in this year, our lives now.
+Yeah, I. But I really believe that you know we do live in different lives, and you know we keep living it until you know we have perfected it or we have mastered what we're supposed to accomplish or whatever. But as we get older from a young kid, we tend to forget those things that are in our past lives. And you know, I've done a past life regression with my mother before, you know, and I really believe into it because, you know, I saw myself as a different person, and then other people that are in with our lives are in with our lives here, you know, as in this year,
+
+[02:31:01] Art Bell:  
+All right.
+
+[02:31:01] Caller 14 (Dan):  
+Our lives now.
 
 [02:31:02] Art Bell:  
 All right,
 
 [02:31:02] Caller 14 (Dan):  
-They were connected with us before in the past lives, and
+They were connected with us before in the past life, and
 
 [02:31:06] Art Bell:  
-That may be, that
+That may be. That may be.
 
 [02:31:08] Caller 14 (Dan):  
 Yeah, because we you know me and my mother believe that you know we've been with each other for many lifetimes. You know, she's got a lot of. We were just talking about this the other day. You know, she believes that she had me as a child before, and she was afraid that I was going to die, and she had that fear for me, this you know, this time around.
@@ -3344,10 +3368,16 @@ And all of a sudden, now it was going the same speed as this V thing, and it was
 You know, it almost sounds like you're describing something organic. You know, when things join and come apart from each other, it almost sounds organic. If it weren't for the lights and you know the hardware sound to it, you could almost imagine an organic, an organism, actually, of some sort.
 
 [03:11:19] Caller 24 (Greg):  
-Right, yeah, I've heard you talk many times like that. You know, something waffing and
+Right, yeah, I've heard you talk many times like that. You know, something morphing and-
 
 [03:11:25] Art Bell:  
-Yeah, just based on your description, and or even earlier tonight, the report. Did you hear the story about the elk?
+Yeah, just based
+
+[03:11:26] Caller 24 (Greg):  
+Yeah.
+
+[03:11:26] Art Bell:  
+On your description, and or even earlier tonight, the report. Did you hear the story about the elk?
 
 [03:11:32] Caller 24 (Greg):  
 Yes.
@@ -3464,10 +3494,16 @@ Yeah. How's Richard? Is he good? Richard Hoag-
 Well, I don't know. How do you think you'd be a day or so after they cut your chest open?
 
 [03:15:11] Caller 26 (Italian Stallion):  
-Well, not too good,
+Well, not too good, but I-
 
-[03:15:12] Art Bell:  
-But I screwed with your heart. Probably not too good. He's probably not having a good day.
+[03:15:13] Art Bell:  
+Screwed with your heart.
+
+[03:15:14] Caller 26 (Italian Stallion):  
+Yeah.
+
+[03:15:14] Art Bell:  
+Probably not too good. He's probably not having a good day.
 
 [03:15:15] Caller 26 (Italian Stallion):  
 Well, I'm praying for him and everything. I love my. I can hear him over and over that person, and he's never boring to hear listen to. So.

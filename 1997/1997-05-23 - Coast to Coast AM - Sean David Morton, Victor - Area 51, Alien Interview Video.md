@@ -874,7 +874,7 @@ Level three and four below the below level one and two is the domain of the prog
 Can you-
 
 [01:22:26] Victor:  
-It includes the living quarters for the EBEs. By the way, breathe oxygen during the chaos of the phone number. I heard a bit of your earlier program. I'm not sure if I heard you correctly debating what the aliens breathe. They breathe oxygen. They can walk down any street in America and survive as well as they survive.
+It includes the living quarters for the EBEs, who, by the way, breathe oxygen. During the chaos of the phone number, I heard a bit of your earlier program. I'm not sure if I heard you correctly debating what the aliens breathe. They breathe oxygen. They can walk down any street in America and survive as well as they survive.
 
 [01:22:55] Art Bell:  
 Well, if that is the case, can you describe then the reason for the apparent seizure that that alien was having, or the reason that they die?
@@ -1186,10 +1186,22 @@ No. No. No, there is not.
 That is totally-
 
 [01:46:00] Victor:  
-I've seen other video, but this was the piece that I could take it in a metaphorical sense. Again, the Morton's misstatement in his newsletter is correct metaphorically. I did see the opportunity and I did take it, and this was the extent. This was the size of the bundle that I could metaphorically again smuggle out. There was- there were the riches that were- that are available are truly mind-boggling. And by the way, I was speaking to Morton during the commercial for a moment, and he brought up the alien autopsy, which I believe, in fact, I would say that I know has to be a hoax, because if only because the beings in that video do not resemble any of the beings in any of the other documentation, and I have not seen the actual autopsy from Roswell. So, all right, what sort of strange way it could be true, but I do not believe it.
+I've seen other video, but this was the piece that I could take it in a metaphorical sense. Again, the Morton's misstatement in his newsletter is correct metaphorically. I did see the opportunity and I did take it, and this was the extent. This was the size of the bundle that I could metaphorically again smuggle out. There was- there were the riches that were- that are available are truly mind-boggling. And by the way, I was speaking to Morton during the commercial for a moment, and he brought up the alien autopsy, which I believe, in fact, I would say that I know has to be a hoax, because if only because the beings in that video do not resemble any of the beings in any of the other documentation, and I have not seen the actual autopsy from Roswell. So-
+
+[01:47:08] Art Bell:  
+All right, what-
+
+[01:47:08] Victor:  
+I suppose in some sort of strange way it could be true, but I do not believe it.
 
 [01:47:15] Art Bell:  
-Victor, then clearly the style does not resemble any of the material from the '40s. All right, Victor. Then what do you say to the people who say this is a hoax?
+Victor, then-
+
+[01:47:16] Victor:  
+Certainly the style does not resemble any of the material from the '40s.
+
+[01:47:21] Art Bell:  
+All right, Victor. Then what do you say to the people who say this is a hoax?
 
 [01:47:26] Victor:  
 I say that's your right to believe that, and I only hope that you study the video before you jump to that conclusion. Also, I hope that this is the beginning of a trend. I believe that- I don't believe that the government can stand down at Area 51 and not have the kind of leak that it cannot spin to its advantage in the way that so many previous leaks have been spun.
@@ -1559,10 +1571,10 @@ Well, I was hoping that people will get the tape and or order the newsletter. If
 Yes, and you may, and you absolutely, of course, may go ahead.
 
 [02:41:20] Sean David Morton:  
-Out of respect for all the material that we were presenting tonight, and the just the intensity of what we were going through with Victor, I you know I didn't want to talk about it too much, but there is a complete issue 33 of the newsletter, the recent one called the Alien Invasion, is all about Victor. It has the photographs in it, along with a drawing of the scene itself. And but anyway, if you want to order the Delphi Associates newsletter, first let me give the number for people. So if they want to get their pencils out, the number for the Prophecy Research Institute, very slowly, is 310-217-7579.
+Out of respect for all the material that we were presenting tonight, and the just the intensity of what we were going through with Victor, I you know I didn't want to talk about it too much, but there is a complete issue 33 of the newsletter, the recent one called the Alien Invasion, is all about Victor. It has the photographs in it, along with a drawing of the scene itself. And but anyway, if you want to order the Delphi Associates newsletter, first let me give the number for people. So if they want to get their pencils out, the number for the Prophecy Research Institute, very slowly, is 310-217-7579. That's-
 
 [02:42:05] Art Bell:  
-Say it again. A little of that clip. It was 310.
+Say it again. A little of that got clipped. It was 310?
 
 [02:42:09] Sean David Morton:  
 310\. That's 310.
@@ -1577,13 +1589,25 @@ Right.
 Right.
 
 [02:42:14] Sean David Morton:  
-7579\. That's 310-217-7579. You can call the hotline for information. Specifically, the Delphi Associates newsletter. It comes out once a month. It's $50 for a one-year, twelve-issue subscription. We also have back issues of the newsletter. We have booklets of twelve a piece, volumes 1, 2, and 3. Those were all $20. And we've also got a videotape as well, which is called the Ultimate UFO Video, which has the best of UFO footage from all across the planet, along with quite a few television shows that I produced, like Declassified for the Sci-Fi Channel. It's two solid hours of just kick butt video. All right, it's great stuff.
+7579\. That's 310-217-7579. You can call the hotline for information. Specifically, the Delphi Associates newsletter. It comes out once a month. It's $50 for a one-year, twelve-issue subscription. We also have back issues of the newsletter. We have booklets of twelve a piece, volumes 1, 2, and 3. Those were all $20. And we've also got a videotape as well, which is called the Ultimate UFO Video, which has the best of UFO footage from all across the planet, along with quite a few television shows that I produced, like Declassified for the Sci-Fi Channel. It's two solid hours of just kick butt video.
+
+[02:42:57] Art Bell:  
+All right.
+
+[02:42:58] Sean David Morton:  
+It's great stuff.
 
 [02:42:58] Art Bell:  
 All right.
 
 [02:42:59] Sean David Morton:  
-So Prophecy Research Institute, 310-217-7579. Delphi Associates newsletter is $50. You can mail it to us at 2207 Hermosa Avenue. That's H-E-R-M-O-S-A 2207 Hermosa Avenue, and that's in Hermosa Beach, California at 90254. All right. That's the newsletter.
+So Prophecy Research Institute, 310-217-7579. Delphi Associates newsletter is $50. You can mail it to us at 2207 Hermosa Avenue. That's H-E-R-M-O-S-A 2207 Hermosa Avenue, and that's in Hermosa Beach, California at 90254.
+
+[02:43:22] Art Bell:  
+All right.
+
+[02:43:22] Sean David Morton:  
+That's the newsletter.
 
 [02:43:23] Art Bell:  
 All right. Good enough. Let's go to the phones and see what people are saying.
@@ -1840,11 +1864,14 @@ And I'm from Victoria, British Columbia.
 [02:52:58] Art Bell:  
 Yes, sir.
 
-[02:52:58] Caller 4 (Chris):  
-Right, Canadians. How's going, eh? Not too bad, eh? We're not that bad with that. Okay. Anyway, I was just wondering, considering the messianic figure that would be appearing, possibly. Do believe that this so-called figure, which is to arrive, could be a spurious or false Messiah, which would arrive before the true Christ? Because I just have a feeling that things are boiling down to some form of a deception and a crisis situation that might come in to usher him in.
+[02:52:58] Sean David Morton:  
+All right, Canadians. How's it going, eh?
+
+[02:53:01] Caller 4 (Chris):  
+Not too bad, eh? We're not that bad with that. Okay. Anyway, I was just wondering, considering the messianic figure that would be appearing, possibly. Do believe that this so-called figure, which is to arrive, could be a spurious or false Messiah, which would arrive before the true Christ? Because I just have a feeling that things are boiling down to some form of a deception and a crisis situation that might come in to usher him in, actually. I-
 
 [02:53:35] Art Bell:  
-Actually, well, just about everybody feels something's coming. This is one more angle, Sean.
+Well, just about everybody feels something's coming. This is one more angle, Sean.
 
 [02:53:42] Sean David Morton:  
 Yeah, I mean, there's a there's actually it's very interesting because in the history, how can I explain this from a hundred from what I've seen from 100 years from now in my soul travels there and my projections there. There's a figure that rises up out of Islam that becomes a very powerful figure who's very much worshipped as a messianic figure, uniting Islam together. He's called Jamal, the Beautiful One. At least that's how history records him. Comes out of Iran, specifically Persia, links a lot of the Islamic countries together. There is a conflict between the West and Islam that lasts between. It comes to a head actually the end of next. Well, it begins the end of next year and lasts for about four years or so up to about 2002-2003. There's also, in my opinion, a very false messianic figure, a guy running around calling himself Lord Maitreya. Very specifically, the Tibetan Buddhists talk about Lord Maitreya, but that Lord Maitreya does not come until the year 2489, so it's almost 500 years away. And that there's actually a series of, and this is one of the very interesting things about the prophecies and predictions within the pyramid at Giza, that it talks about a series of four more messianic figures. That this next 500-year period that we're entering into, from February 21st of 1999 up to 2489, is actually a 500-year age, which is known as the Messianic Age, in which there will be a messianic figure who comes in 2039, takes control in 2039, lives approximately 120 years, and then it's sort of a line of succession that's very much like how they pick the Dalai Lama. That actually the Christ essence will then infuse another candidate or another individual, and that these individuals are then born at the planetary chakra points. So the next one, the last Christ, was born within the chakra point of Giza, specifically near the Great Pyramid. There's six main chakra points on the planet: Lhasa, Tibet; Cairo, Egypt, specifically the Great Pyramid at Giza; Stonehenge, England; Machu Picchu; downtown Los Angeles, which is actually the fifth or throat chakra of the planet; and Osaka, Japan, actually right outside of Osaka in a place called Tenri City.
@@ -2094,7 +2121,13 @@ I am in Michigan, Lawrence, Michigan.
 Okay.
 
 [03:13:17] Caller 7 (Patrick):  
-My name is Patrick. I listen to out of 890 out of LS, 1100 out of Cleveland, 1140 out of Virginia.
+My name is Patrick. I listen to-
+
+[03:13:18] Art Bell:  
+Yes.
+
+[03:13:18] Caller 7 (Patrick):  
+Out of 890 out of LS, 1100 out of Cleveland, 1140 out of Virginia.
 
 [03:13:24] Art Bell:  
 Okay.

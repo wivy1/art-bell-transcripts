@@ -884,13 +884,25 @@ Oh, that's-I think would fall under the category of attractive nuisance.
 Uh huh.
 
 [00:51:54] Mel Waters:  
-You start warning people, and that gets people enticed.
+You start warning people, and that gets people enticed, so-
 
 [00:51:58] Art Bell:  
 But how about protecting people? I mean,
 
 [00:52:00] Mel Waters:  
-Oh well, again, that's what the corrugated metal on top was for. It was secured on there pretty good, so you can you know you couldn't open this up without basically busting the mechanism open.
+Oh well, again,
+
+[00:52:00] Art Bell:  
+My God, you could just-
+
+[00:52:01] Mel Waters:  
+That's what the corrugated metal on top was for. It was secured on there pretty good,
+
+[00:52:06] Art Bell:  
+Ah, okay, I see.
+
+[00:52:06] Mel Waters:  
+So you can you know you couldn't open this up without basically busting the mechanism open.
 
 [00:52:12] Art Bell:  
 So you began lowering fishing line into the hole from this centerpiece, right?
@@ -1033,8 +1045,8 @@ There was quite a period of time there where after the program, all hell had bro
 [00:58:31] Art Bell:  
 Now, this bear in mind, everybody. This was after our immediately after our broadcast.
 
-[00:58:36] Mel Waters:  
-Yeah, this was almost
+[00:58:35] Mel Waters:  
+Well, it- Yeah. Yeah. This was almost
 
 [00:58:37] Art Bell:  
 Nobody knew about the hole until the broadcast. Immediately after the broadcast, next day he goes back, and they're giving him this plane crash trash.
@@ -1349,7 +1361,13 @@ Yeah, yeah. I mean, they were very unique, and this was kind of a little folk ar
 What is the point though?
 
 [01:11:51] Mel Waters:  
-Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle? That was the thing. I mean, this was very personal item there that would you know I had another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
+Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle?
+
+[01:11:57] Art Bell:  
+Hmm.
+
+[01:11:58] Mel Waters:  
+That was the thing. I mean, this was very personal item there that would you know I had another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
 
 [01:12:11] Art Bell:  
 Makes no sense.
@@ -1472,10 +1490,10 @@ Okay. Okay. All right. Would you have any way of knowing if it was the same one?
 No, no. They were very. They were all custom made, so each one was a little bit different. I you know I
 
 [01:15:53] Art Bell:  
-Gotcha, gotcha.
+Gotcha, gotcha. Okay.
 
 [01:15:54] Mel Waters:  
-Okay, and I would know for a fact it was not the one I wore every day of my life.
+And I would know for a fact it was not the one I wore every day of my life.
 
 [01:15:57] Art Bell:  
 All right.
@@ -2111,10 +2129,16 @@ So you know, we're over there, and I'm, you know, they had done a lot of good wo
 This was the hole near Washington, right?
 
 [01:36:26] Mel Waters:  
-Yeah, yeah, yeah,
+Yeah, yeah.
+
+[01:36:26] Art Bell:  
+Okay, yeah.
+
+[01:36:27] Mel Waters:  
+And-
 
 [01:36:28] Art Bell:  
-So obviously you unraveled the story of the hole to them.
+And so obviously you unraveled the story of the hole to them.
 
 [01:36:32] Mel Waters:  
 Well, well, they were aware of thing too,
@@ -2495,7 +2519,7 @@ Yeah, they did that in the winter time.
 But it doesn't melt ice.
 
 [01:51:05] Mel Waters:  
-It didn't melt the ice. I'm. It came up there. It was. We looked in the bucket. We had ice cubes in there.
+It didn't melt the ice. I'm tell- It came up there. It was. We looked in the bucket. We had ice cubes in there.
 
 [01:51:15] Art Bell:  
 Did anything come back up with the ice cubes?

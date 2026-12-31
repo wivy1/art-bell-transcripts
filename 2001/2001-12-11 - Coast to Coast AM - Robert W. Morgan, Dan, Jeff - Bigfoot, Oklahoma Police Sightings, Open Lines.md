@@ -200,7 +200,7 @@ And here we are, huh?
 And all of a sudden, you have people there, and it had subsided. The water came in, or there was just land there. And we had another cataclysmic event happen, and that particular area sank.
 
 [00:32:01] Art Bell:  
-Well, 2,200 feet. It is as good a guess, sir, as any, or as good a scenario as any. All right, now everybody is predictably in an uproar. As I read you last night, some British scientists are all upset about Paulina Zelitsky's find, and they don't like it. They don't want to hear about it. They don't want to think that everything they have thought previously could be all wrong, and they could be all wet. And you know, there could have been people running around on Earth long before any of them said it could be. What kind of tragedy, personal one for them? Would that be a very serious one? So they have huffed and puffed and blown at Ms. Zelitsky's house, but she said, "Look, it's just fact. You know, you're not here in Cuba. You're in Great Britain. And so what the hell do you know? We have fact here, and we can prove what we're saying." So, I guess the report so long ago was right. The ones affected most negatively by change of any sort, aliens arriving, Earth's history, man's history, the ones who will be affected in the most negative, dire way will be the scientists who have postulated their theories as fact about when man first walked and all the rest of it. I mean, they're going to be so so upset. West of the Rockies, you are on the air. Good morning.
+Well, 2,200 feet. It is as good a guess, sir, as any, or as good a scenario as any. All right, now everybody is predictably in an uproar. As I read you last night, some British scientists are all upset about Paulina Zelitsky's find, and they don't like it. They don't want to hear about it. They don't want to think that everything they have thought previously could be all wrong, and they could be all wet. And you know, there could have been people running around on Earth long before any of them said it could be. What kind of tragedy, personal one for them, would that be? A very serious one. So they have puffed and puffed and blown at Ms. Zelitsky's house, but she said, "Look, it's just fact. You know, you're not here in Cuba. You're in Great Britain. And so what the hell do you know? We have fact here, and we can prove what we're saying." So, I guess the report so long ago was right. The ones affected most negatively by change of any sort, aliens arriving, Earth's history, man's history, the ones who will be affected in the most negative, dire way will be the scientists who have postulated their theories as fact about when man first walked and all the rest of it. I mean, they're going to be so so upset. West of the Rockies, you are on the air. Good morning.
 
 [00:33:39] Caller 4 (Michael):  
 Hey, Art. This is Michael from Bakersfield.
@@ -1784,7 +1784,13 @@ And so far, for whatever reason, each Tuesday night, and it's between 9 and 10 E
 Not good looking. I don't go on television. So, so you do a show, I take it, about Bigfoot?
 
 [02:37:04] Robert W. Morgan:  
-Yeah. Well, more than that, we do `theartistfirst.com` as to how you can get onto it. But we're the American Anthropological Research Foundation, of which I'm president. We're involved in a lot of things. Institute for Neuroscience Awareness is one, which has to do with EEG neural feedback for brain trauma, curing brain trauma problems, and circumventing it. We also have the Institute for Children with Challenges.
+Yeah. Well, more than that, we do `theartistfirst.com` as to how you can get onto it. But we're the American Anthropological Research Foundation, of which I'm president. We're involved in a lot of things. Institute for Neuroscience Awareness is one, which has to do with EEG neurofeedback for brain trauma,
+
+[02:37:24] Art Bell:  
+Mm-hmm.
+
+[02:37:24] Robert W. Morgan:  
+Curing brain trauma problems, and circumventing it. We also have the Institute for Children with Challenges.
 
 [02:37:31] Art Bell:  
 So you know something about these things?

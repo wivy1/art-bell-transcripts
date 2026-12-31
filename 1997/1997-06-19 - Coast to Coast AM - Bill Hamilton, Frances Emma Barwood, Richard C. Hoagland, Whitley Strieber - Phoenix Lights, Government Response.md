@@ -152,7 +152,13 @@ All right. Hopefully, you'll get some sort of a cogent answer to that. I, but I 
 Well, in a, we have a report that there are an unusual number of FBI personnel at a particular downtown hotel, and we are and I got a report from two sources, so we are sending in somebody who's an investigator to check this out even further to see if we can get an absolute verification on this.
 
 [00:17:35] Art Bell:  
-I also have, and I hesitate to repeat them. I don't like repeating them, but they make some sort of sense now. I have reports, and I've been getting continuing reports over the internet and elsewhere that there are large army convoys headed for Phoenix. Here's one, for example, that says at dawn on Wednesday, May 28, a U.S. Army military convoy of more than 100 trucks and other vehicles departed for Phoenix from Fort Huachuca. Is it near Sierra Vista? Huachuca. Thank you. Near Sierra Vista, Arizona, 70 miles south east of Tucson. The media were told that quote the people have nothing to worry about end quote and this high tech convoy is going to Phoenix for routine communications operations. Were you aware of this report?
+I also have, and I hesitate to repeat them. I don't like repeating them, but they make some sort of sense now. I have reports, and I've been getting continuing reports over the internet and elsewhere that there are large army convoys headed for Phoenix. Here's one, for example, that says at dawn on Wednesday, May 28, a U.S. Army military convoy of more than 100 trucks and other vehicles departed for Phoenix from Fort Huachuca, is it? Near Sierra Vista?
+
+[00:18:10] Bill Hamilton:  
+Huachuca.
+
+[00:18:11] Art Bell:  
+Huachuca. Thank you. Near Sierra Vista, Arizona, 70 miles south east of Tucson. The media were told that quote the people have nothing to worry about end quote and this high tech convoy is going to Phoenix for routine communications operations. Were you aware of this report?
 
 [00:18:32] Bill Hamilton:  
 Yes, I've gotten the same report myself on the internet, and I'm also checking into that to see. I don't know whether somebody was sending some bogus report, or whether this has some authenticity to it. I... you know.
@@ -875,10 +881,28 @@ Key people.
 All associated, key people, people with responsibilities and managerial and expert positions who could know something if there was something to know. I think borders on incredible and needs an investigation, given what the numbers say, what the pattern says, and what's going on currently around Phoenix.
 
 [01:20:50] Art Bell:  
-Not to mention, and we discussed in some detail this morning. You and I were both absolutely astounded and amazed that an event occurring March 13th would suddenly be reported by all these mass media here in the middle or latter part of June. It seems unreasonable beyond all expectations, and yet it occurred.
+Not to mention, and we discussed in some detail this morning. You and I were both absolutely astounded and amazed that an event occurring March 13th would suddenly be reported by all these mass media here in the middle or latter part of June. It seems unreasonable beyond all expectations, and yet it occurred. Now-
 
 [01:21:15] Richard C. Hoagland:  
-Well, there's no triggering event. No, there's no big UFO thing that's appeared over here, New York, let's say, or over Washington, where they haul out from the file the latest previous city which had something.
+Well, there's no triggering event.
+
+[01:21:17] Art Bell:  
+No.
+
+[01:21:17] Richard C. Hoagland:  
+There's no big UFO thing that's appeared over here,
+
+[01:21:20] Art Bell:  
+Right.
+
+[01:21:20] Richard C. Hoagland:  
+New York, let's say,
+
+[01:21:21] Art Bell:  
+Right.
+
+[01:21:21] Richard C. Hoagland:  
+Or over Washington, to where they haul out from the file the latest previous city which had something.
 
 [01:21:26] Art Bell:  
 Roswell is not yet really cranked up, so there's no reason for them to have done this. Now we discuss triggering events. For example, the USA Today, you told me, decided at about 10 o'clock that night they were going to run the story.
@@ -1055,13 +1079,13 @@ Yeah.
 In terms of modern, the modern United States, I think it probably is because of the degree to which it was photographed and the number of people who saw it. But it pales by comparison to things that have happened, for example, in Mexico.
 
 [01:38:01] Art Bell:  
-Sure. As a matter of fact, I was talking to somebody, Lee and Brit Elders, and the Mexican equivalent of the anchor for 2020, and he said, "My son,
+Sure. As a matter of fact, I was talking to somebody, Lee and Brit Elders, and the Mexican equivalent of the anchor for 20/20, and he said-
 
 [01:38:14] Whitley Strieber:  
-Yeah,
+Jaime Maussan, yes, I know him.
 
 [01:38:15] Art Bell:  
-That there had been an actual collision and damage between a UFO and a commercial Mexican aircraft?
+Yeah, yeah. Did you know that there had been an actual collision and damage between a UFO and a commercial Mexican aircraft?
 
 [01:38:24] Whitley Strieber:  
 Oh yes, I was aware of that.
@@ -1274,13 +1298,25 @@ To a high altitude, and then floated over the Soviet Union, then released where 
 Now these dummies were supposedly in a semi-human form, just very rough dummies.
 
 [02:03:47] Whitley Strieber:  
-No idea. There are two stories. One story is that there was a pilot in it who was killed. The other story is that there were there was a dummy or dummies in it. But in any case, the most interesting thing about this is not whether or not it could be true. It's I think it's not true. I think it can't be true. They may have debris that they may bring forward to show the craft. But if more debris,
+No idea. There are two stories. One story is that there was a pilot in it who was killed. The other story is that there were there was a dummy or dummies in it. But in any case, the most interesting thing about this is not whether or not it could be true. It's I think it's not true. I think it can't be true. They may have debris that they may bring forward to show the craft. But if so-
 
-[02:04:15] Art Bell:  
-Huh?
+[02:04:14] Art Bell:  
+More debris, huh?
 
-[02:04:15] Whitley Strieber:  
-Well, if so, it's going to be something that they cobbled together out of old materials in the past. I mean, it can't be any it can't be real.
+[02:04:16] Whitley Strieber:  
+Well, if so,
+
+[02:04:16] Art Bell:  
+God.
+
+[02:04:16] Whitley Strieber:  
+It's going to be something that they cobbled together out of old materials
+
+[02:04:20] Art Bell:  
+Yeah.
+
+[02:04:20] Whitley Strieber:  
+In the past. I mean, it can't be any it can't be real.
 
 [02:04:22] Art Bell:  
 What I don't understand about all of this, Whitley, is the following. It's almost as though they are intentionally trying to destroy their own credibility. Because if they really do this, they're going to be laughed at around the world. And what possible reason could the Air Force have for wanting to literally destroy its own credibility with yet a third explanation of what occurred?
@@ -1436,7 +1472,13 @@ You betcha.
 So, it that doesn't really that story doesn't hold water. And in addition, the Project Paperclip, which I've known about in the past, as I understand it, was not an operational project, but more of a. It was speculative, and the Popular Science article seems to imply that a belief that the ship that they were referring to was actually built. I don't think that the materials that they had available in those days would have been able to make to sustain a structure moving as fast as this aircraft was supposed to be able to move. In other words, it would have just fallen apart.
 
 [02:26:02] Art Bell:  
-All right, I want to turn the conversation for just a second. Then, after the bottom of the hour, we'll go to the phone. So you know everybody's going nuts trying to get through here, and I understand that. Tomorrow night, Ted Koppel is going to be covering the mutation of frogs, something that I've been covering for a very, very long time, along with other ecological problems that we're presently experiencing. That which I put in my book, and it's called The Quickening. And I believe firmly, Whitley, that we are, we really are undergoing a quickening. It seems so. It may be going faster than even I thought when I wrote the book. We've got an ice shelf about to break off in the Antarctic. We've got single-celled animals in the Antarctic beginning to show DNA structural changes, which is really frightening. We've got ozone holes opening up that are astronomically large, changes occurring in the ocean. We've got Pfiesteria, this really weird fish problem, and this bacterium that lies at the bottom of the ocean, waiting for pesticides or whatever it is that we throw in the water to activate. I could go on and on. Our environment is sort of crumbling before us, and I thought I'd just get your comments on it. I'm sure you've had time to think about it.
+All right, I want to turn the conversation for just a second. Then, after the bottom of the hour, we'll go to the phone. So you know everybody's going nuts trying to get through here, and I understand that. Tomorrow night, Ted Koppel is going to be covering the mutation of frogs, something that I've been covering for a very, very long time, along with other ecological problems that we're presently experiencing. That which I put in my book, and it's called The Quickening. And I believe firmly, Whitley, that we are, we really are undergoing a quickening. And if-
+
+[02:26:38] Whitley Strieber:  
+It would seem so.
+
+[02:26:39] Art Bell:  
+It may be going faster than even I thought when I wrote the book. We've got an ice shelf about to break off in the Antarctic. We've got single-celled animals in the Antarctic beginning to show DNA structural changes, which is really frightening. We've got ozone holes opening up that are astronomically large, changes occurring in the ocean. We've got Pfiesteria, this really weird fish problem, and this bacterium that lies at the bottom of the ocean, waiting for pesticides or whatever it is that we throw in the water to activate. I could go on and on. Our environment is sort of crumbling before us, and I thought I'd just get your comments on it. I'm sure you've had time to think about it.
 
 [02:27:24] Whitley Strieber:  
 Well, my first comment has to do with the El Nino that's developing in the-
@@ -1607,7 +1649,7 @@ Yeah.
 One of my favorite places. I'm really serious.
 
 [02:43:10] Caller 2:  
-Yes, we're getting unusual weather here. That's for sure. Listening to the show for the last eight months, I've, it seems like everybody's running around trying to figure out is it a resident, and I can pretty well guarantee you that there is alien forms on this earth, because some people, you know, we're contained in one the country. You just have so many people and so many places to go. And obviously, these people are here who know what's going on, but they're not talking. And I know people who have talked, and I guarantee you, there are alien beings on this earth. And these people are eyewitnesses. In fact, they have guarded spaceship and the aliens at the Air Force bases. And a lot has to do with Sandia Labs in New Mexico, Wright-Patterson Air Force Base in Dayton, and Eglin Air Force Base in Florida. In 1972, they were doing experiments on the material that came from the craft. I was told that it's a very thin, like a plexiglass type of structure, that was so hard they couldn't break it with anything they used on it. They used all kinds of penetrating devices, bombs, hand grenades, and they could not, you know, penetrate this material from the spaceship.
+Yes, we're getting unusual weather here. That's for sure. Listening to the show for the last eight months, I've, it seems like everybody's running around trying to figure out, is it or isn't? And I can pretty well guarantee you that there is alien forms on this earth, because some people, you know, we're contained in one the country. You just have so many people and so many places to go. And obviously, these people are here who know what's going on, but they're not talking. And I know people who have talked, and I guarantee you, there are alien beings on this earth. And these people are eyewitnesses. In fact, they have guarded spaceship and the aliens at the Air Force bases. And a lot has to do with Sandia Labs in New Mexico, Wright-Patterson Air Force Base in Dayton, and Eglin Air Force Base in Florida. In 1972, they were doing experiments on the material that came from the craft. I was told that it's a very thin, like a plexiglass type of structure, that was so hard they couldn't break it with anything they used on it. They used all kinds of penetrating devices, bombs, hand grenades, and they could not, you know, penetrate this material from the spaceship.
 
 [02:44:31] Art Bell:  
 May I ask you who told you all this? How you came upon this? What would be very secret information?
@@ -1697,10 +1739,22 @@ How's it going? I have two things. Comment for you, Art. Your rage over the cart
 Well, it's you know Benson has always been controversial and tasteless, but this one is way beyond that.
 
 [02:46:58] Caller 3 (James):  
-Mm-hmm. And for Whitley, my feeling and intuitive information I'm getting about this Phoenix thing and the alien thing is that there are two camps or three or four camps of aliens that are here, and in one form or another, and they've infiltrated the government and the media, and they are pulling strings, I.e., finger snapping. What do you think, Arthur and Whitley?
+Mm-hmm. And for Whitley, my feeling and intuitive information I'm getting about this Phoenix thing and the alien thing is that there are two camps or three or four camps of aliens that are here, and in one form or another, and they've infiltrated the government and the media, and they are pulling strings, I.e., finger snapping. What do you think, Art and Whitley?
 
 [02:47:29] Whitley Strieber:  
-That's a real interesting idea because there's something. It's beginning to look like spin control out of control, right? I mean, take those crop circles and spin them. Governor dancing around and jumping through hoops while darting in out of a courtroom to find out whether or not he's going to go to jail. Right. You have a seemingly hilarious story coming out of the Air Force, which one, which I suppose, is going to have far more impact than we can really imagine, because it's going to be inexplicably adopted as gospel by the media.
+That's a real interesting idea because there's something. It's beginning to look like spin control out of control, right? I mean, you have this-
+
+[02:47:41] Caller 3 (James):  
+Take those crop circles and spin them.
+
+[02:47:43] Whitley Strieber:  
+Governor dancing around and jumping through hoops while darting in and out of a courtroom to find out whether or not he's going to go to jail.
+
+[02:47:52] Art Bell:  
+Right.
+
+[02:47:52] Whitley Strieber:  
+You have a seemingly hilarious story coming out of the Air Force, which one, which I suppose, is going to have far more impact than we can really imagine, because it's going to be inexplicably adopted as gospel by the media.
 
 [02:48:11] Art Bell:  
 Well, they bought Doug and Dave, so why not?
@@ -1730,10 +1784,16 @@ Darn, because I would sure like to know. And yeah, and Whitley, that brings up a
 Well, it's interesting that between my wife and I, we've read over 200,000 letters.
 
 [02:50:17] Art Bell:  
-Wow, a lot of letters! Wow, it's a lot of letters in 10 years.
+Wow.
 
-[02:50:20] Whitley Strieber:  
-And in those letters, we have one in which there was a death connected with close encounter, and it's not at all obvious that the man was killed by the visitors. To the contrary, his death was much more mysterious.
+[02:50:17] Whitley Strieber:  
+It's a lot of letters.
+
+[02:50:18] Art Bell:  
+Wow, it's a lot of letters.
+
+[02:50:19] Whitley Strieber:  
+In ten years. And in those letters, we have one in which there was a death connected with close encounter, and it's not at all obvious that the man was killed by the visitors. To the contrary, his death was much more mysterious.
 
 [02:50:39] Art Bell:  
 Yeah, I was about to say I'm a lot less worried about the visitors and my own personal safety than I am about the two-legged ones walking around down here.
@@ -1751,7 +1811,13 @@ I never think about it. It was obvious to Anne and I back in as we began to real
 Well, I don't mean so much. Do you feel safe from, with respect to the visitors? But with all of this possible skullduggery and manipulation and all the rest of it going on.
 
 [02:52:13] Whitley Strieber:  
-Well, I've been the. I've been. I remember a lot of persecution, and because I'm still standing, it's always possible that someone will, of course, decide that I shouldn't be standing. Yeah, I mean, I remember
+Well, I've been the- I've been the
+
+[02:52:17] Art Bell:  
+I remember stories-
+
+[02:52:17] Whitley Strieber:  
+Brunt of a lot of persecution, and because I'm still standing, it's always possible that someone will, of course, decide that I shouldn't be standing. Yeah, I mean, I remember
 
 [02:52:28] Art Bell:  
 Stories about gas cans full of gas near.

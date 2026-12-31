@@ -989,10 +989,10 @@ Well, I - okay. Right away, that's what I want to know about. How can you be sur
 Well, it's turned off electrically. There's no electrical power.
 
 [00:52:42] Art Bell:  
-Well, yes, but they were on during the intent portion of it. They were.
+Well, yes, but they were on during the intent portion of it, right?
 
 [00:52:46] William A. Tiller:  
-It was on during the intent imprinting, exactly. And then we turned them off.
+They were on - it was on during the intent imprinting, exactly. And then we turned them off.
 
 [00:52:51] Art Bell:  
 Well, now was there an original program in the main one?
@@ -1343,7 +1343,7 @@ Dark matter.
 Well, we can come to that too, because there is a relationship.
 
 [01:14:13] Art Bell:  
-Well, could that be what you're talking about when you talk about that relationship?
+Well, could that be what you're talking about when you talk about that empty -
 
 [01:14:16] William A. Tiller:  
 Well, let me say there is a distinct connection, but it's more complicated than that. So I don't want to jump to that conclusion, but I can indicate how that can come about.
@@ -1718,10 +1718,10 @@ Does it surprise you, though, that -
 No, doesn't surprise me at all.
 
 [01:41:52] Art Bell:  
-That they worked?
+That they worked? It doesn't surprise -
 
 [01:41:53] William A. Tiller:  
-It doesn't surprise me. And the reason is from our experience, this coarse physical vacuum level of reality, in fact, is the precursor to the atom molecule level of reality. That is, that what goes into that level, the first level, which can be intent, mind, etc., that causes change in the physics relating to the atom molecule level. From where we stand now with our experiments, we can influence things both locally and nonlocally by working at that deeper level.
+No. And the reason is from our experience, this coarse physical vacuum level of reality, in fact, is the precursor to the atom molecule level of reality. That is, that what goes into that level, the first level, which can be intent, mind, etc., that causes change in the physics relating to the atom molecule level. From where we stand now with our experiments, we can influence things both locally and nonlocally by working at that deeper level.
 
 [01:42:38] Art Bell:  
 Professor, a next obvious step for you would be to have others attempt to replicate your experiments. Have you done that?
@@ -2353,7 +2353,19 @@ And I don't know. You would probably tell my religion just by this, and I will n
 Against what, your memory?
 
 [02:15:23] Caller 16:  
-Against your memory, which ties you down to earthly. You understand earthly events and it can, but it doesn't. And this is reinforced by Ouspensky. I don't know if you're familiar with him.
+Against your memory, which ties you down to earthly. You understand earthly events and feeling.
+
+[02:15:33] William A. Tiller:  
+It can, but it doesn't necessarily -
+
+[02:15:35] Caller 16:  
+And this is reinforced
+
+[02:15:36] William A. Tiller:  
+Yeah.
+
+[02:15:38] Caller 16:  
+By Ouspensky. I don't know if you're familiar with him.
 
 [02:15:42] William A. Tiller:  
 Yes, I've read Ouspensky.

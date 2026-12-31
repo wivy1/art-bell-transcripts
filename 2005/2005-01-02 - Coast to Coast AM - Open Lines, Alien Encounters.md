@@ -26,7 +26,7 @@ Mary.
 Mary. Okay, Mary. You know what this is all about now. You have had actual physical contact, Mary, with an alien?
 
 [00:11:52] Caller 1 (Mary):  
-Well, many times, but this is something that's very unusual. Hi. About two months ago, I had an alien actually enter into my body while I was fully awake, 7 o'clock at night. My family around. My husband saw me. It was bizarre.
+Well, many times, but this is something that's very unusual. About two months ago, I had an alien actually enter into my body while I was fully awake, 7 o'clock at night. My family around. My husband saw me. It was bizarre.
 
 [00:12:20] Art Bell:  
 When this event occurred, Mary, were you conscious of what was happening to you?
@@ -824,13 +824,13 @@ Wait a minute, you actually told the station you thought it might be the Jersey 
 Yeah, when we were spitballing back in headquarters, you know, later we're like, what did this guy hit? He didn't hit a deer.
 
 [00:53:51] Art Bell:  
-No, obviously. Now let me slow you down a little bit, and so that I understand the way I'm listening to what you're saying. It going down a highway, there couldn't be a tree. So whatever it was that was hit had to be so stationary that it would just-
+No, obviously. Now let me slow you down a little bit, and so that I understand the way I'm listening to what you're saying. It going down a highway, there couldn't be a tree. So whatever it was that was hit had to be so stationary that it would just cause it-
 
 [00:54:07] Caller 6 (Mike):  
 Or so large. You know, it was just there in the road. Yeah, he was right in the road. It's a clear stretch. Speed limit's 50 miles an hour. It's two one lane in each direction. It's a two-lane road. It's not lit because it's kind of rural. It's like a cut around the parkway. And whatever he hit, he hit significant enough to bend the car around.
 
 [00:54:23] Art Bell:  
-How fast do you figure the car was going?
+Yeah. How fast do you figure the car was going?
 
 [00:54:27] Caller 6 (Mike):  
 We didn't quiz him. We didn't have- there were slight skid marks. I would probably say he was doing 50, 45, 50. You know, we didn't do a workup. There was no fatality.
@@ -1061,13 +1061,25 @@ Okay, I used to live back in London, Ontario. I'm in British Columbia now, and m
 Okay.
 
 [01:10:02] Caller 9:  
-So anyway, I ended up moving out west. I was out here for a few years, and one night I had this dream, and the dog's in a hallway or a tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because, like, Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog." He goes, "Well, you should be dreaming about chicks, not dreaming about my dog," right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
+So anyway, I ended up moving out west. I was out here for a few years, and one night I had this dream, and the dog's in a hallway or a tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because, like, Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog."
+
+[01:10:42] Art Bell:  
+Mm-hmm.
+
+[01:10:42] Caller 9:  
+He goes, "Well, you should be dreaming about chicks, not dreaming about my dog," right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
 
 [01:10:51] Art Bell:  
 Oh, that's a good response.
 
 [01:10:53] Caller 9:  
-Yeah. Anyway, so I said, "Well, I was just concerned. It was awfully strange, right? It had been years." So he goes, "Well, my dog's in Windsor with my parents. Everything was cool." So I said, "Okay." So I go to work, come home. There's a message on the machine. "Phone Dennis." So I call back, and he said, "Brittany had passed away that night."
+Yeah, it was- yeah.
+
+[01:10:54] Art Bell:  
+Anyway.
+
+[01:10:55] Caller 9:  
+Anyway, so I said, "Well, I was just concerned. It was awfully strange, right? It had been years." So he goes, "Well, my dog's in Windsor with my parents. Everything was cool." So I said, "Okay." So I go to work, come home. There's a message on the machine. "Phone Dennis." So I call back, and he said, "Brittany had passed away that night."
 
 [01:11:13] Art Bell:  
 Oh my goodness!
@@ -1991,10 +2003,16 @@ I believe you.
 But it stays with me forever from that point. And what I did was, I said to the guy behind the counter, "Please, just come with me outside. Just come with me outside and look up." And he said, "First, I just want you to calm down." He said, "What is it that has you so excited?" I said, "Please, if you just come out with me, you'll see." Well, when I finally got this gentleman to come outside with me, lo and behold, Art, there was traffic, there was people,
 
 [01:55:26] Art Bell:  
-The world was-
+The world was back.
 
 [01:55:26] Caller 16 (Pat):  
-Everything was back. I just was absolutely flushed with embarrassment, so much so that I forgot to get the cough medicine. I go back home, and my child says to me, "Where have you been?"
+Everything was back.
+
+[01:55:28] Art Bell:  
+Yeah.
+
+[01:55:28] Caller 16 (Pat):  
+I just was absolutely flushed with embarrassment, so much so that I forgot to get the cough medicine. I go back home, and my child says to me, "Where have you been?"
 
 [01:55:39] Art Bell:  
 Yes, well.
@@ -2282,7 +2300,7 @@ Hello, Art, how you doing?
 I'm all right, sir. Sounds like you're shuffling the phone in your hand. You're going to have to hold it steady and speak to me.
 
 [02:06:40] Caller 20 (Philip):  
-Let me go ahead. I'm sorry. I was using a wireless headset.
+Yep. Let me go ahead. I'm sorry. I was using a wireless headset.
 
 [02:06:45] Art Bell:  
 Never, ever do that.
@@ -2872,8 +2890,8 @@ Engineers.
 [02:41:48] Art Bell:  
 Engineers. All right, engineers discussing a protective, I don't know, blanket around the Earth to prevent strikes.
 
-[02:41:57] Caller 26 (Jesse):  
-A force field where they had a big rock with lasers, and they were trying to explode this rock, right? And so what they were trying to do, from what I got, is eventually put these lasers on satellites up in space to blow up these you know incoming comets, maybe possibly missiles.
+[02:41:56] Caller 26 (Jesse):  
+Right. A force field where they had a big rock with lasers, and they were trying to explode this rock, right? And so what they were trying to do, from what I got, is eventually put these lasers on satellites up in space to blow up these you know incoming comets, maybe possibly missiles.
 
 [02:42:26] Art Bell:  
 All right, that's absolutely fascinating stuff. They called it Star Wars, you know. That's what they called it, and perhaps that's what you were observing. Isn't that fascinating? I wonder if we have a developed, mature technology that could so protect Earth, and if we did, would they tell us? Well, probably not, right? Our government is-don't ever doubt it-built on secrets. So that kind of thing really could have been going on, and again, that sounded pretty credible to me. East of the Rockies, you're on the air. Hello.

@@ -695,7 +695,7 @@ Actually, all he really claimed to be was not even a contractor for NASA. But wh
 That's correct. As a matter of fact, I looked at Kennedy Space Center's website and looked at the contractor list, and I could I couldn't find him anywhere on there.
 
 [00:46:54] Art Bell:  
-Then there were a number of other little tip-offs, like the newspaper that he supposedly communicated with in Montana that began all of this, and the publisher who said he told Peter Gersten, "Well, I didn't talk to him." And then there was there were several other little tip-offs, I guess, things that simply, and then finally, of course, this is the most incredible part of all, and this is what I would like to ask you about, Michael. He is like he just gave it up at some point. The evidence had mounted so high that he just he said, "That's it, you've got me. I'm a fraud. Everything I told you was a lie." And you know that's you got to admit that's really a puzzling end to it. You know, it's just like everything. Yeah, you got me. I'm a fraud.
+Then there were a number of other little tip-offs, like the newspaper that he supposedly communicated with in Montana that began all of this, and the publisher who said he told Peter Gersten, "Well, I didn't talk to him." And then there was there were several other little tip-offs, I guess, things that simply, and then finally, of course, this is the most incredible part of all, and this is what I would like to ask you about, Michael. He- It's like he just gave it up at some point. The evidence had mounted so high that he just he said, "That's it, you've got me. I'm a fraud. Everything I told you was a lie." And you know that's you got to admit that's really a puzzling end to it. You know, it's just like everything. Yeah, you got me. I'm a fraud.
 
 [00:47:48] Michael Theroux:  
 It is. It's very strange. I-
@@ -2390,7 +2390,13 @@ No.
 No. I you know I could probably look through our files and probably find something on it, but we've got well, I would say you know hundreds of thousands of reports.
 
 [02:56:59] Caller 14 (Joe):  
-Okay. Well, Michael, let me put it to you very briefly. What we have here is something like, and I've always equated to the Aztecs and the Incas having seen you know large house size ships off the coast. So the Injuns reported it to the emperors at that time, the Aztec emperor, and of course the Inca down in Peru, and they've seen it. They know it's real. You know, the first few messengers are killed because you know the emperor or the Inca at that time, and either Mexico or Peru. You know these guys are not. You know it can't be true.
+Okay. Well, Michael, let me put it to you very briefly. What we have here is something like, and I've always equated to the Aztecs and the Incas having seen you know large house size ships off the coast. So the Injuns reported it to the emperors at that time, the Aztec emperor, and of course the Inca down in Peru, and they've seen it. They know it's real. You know, the first few messengers are killed because you know the emperor or the Inca at that time,
+
+[02:57:32] Art Bell:  
+Mm-hmm.
+
+[02:57:33] Caller 14 (Joe):  
+in either Mexico or Peru. You know these guys are nuts. You know it can't be true.
 
 [02:57:37] Art Bell:  
 Well, we still kill the messenger today.

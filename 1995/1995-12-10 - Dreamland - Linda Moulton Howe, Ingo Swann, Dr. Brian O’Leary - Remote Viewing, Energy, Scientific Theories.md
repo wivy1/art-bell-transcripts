@@ -58,14 +58,14 @@ Oh, yes.
 [00:04:51] Linda Moulton Howe (recording):  
 Can you give that again?
 
-[00:04:52] Ingo Swann (recording):  
-Every time I've seen it happen with me or with other people, it's so amazing. Each time it happens, you never get used to it, you know. And it just blows your mind. And the really good ones just blow you away.
+[00:04:53] Ingo Swann (recording):  
+Every time you see it, every time I've seen it happen with me or with other people, it's so amazing. Each time it happens, you never get used to it, you know. And it just blows your mind. And the really good ones just blow you away.
 
 [00:05:07] Linda Moulton Howe (recording):  
 What would be one of your best?
 
 [00:05:10] Ingo Swann (recording):  
-Oh, one of the best ones was probably the one that happened. One of those that happened in 1973 after I said to the project at SRI that we would offer remote viewing as foretelling by the sponsors, you know. So they shipped out a coordinate, and there was a thing to do about it. And it turned out to be, I thought the coordinate was in the middle of the Atlantic Ocean. I said, there's only water here. And so Dr. Puthoff, who was working with me, said, well, I mean, he said, well, there must be something around here. Look around and see what you can see. So in the haze of this sort of land sticking up, and I said, well, there's a seashore we got over there. So it turned out that this was an island. And I said, well, I can call it an island, but that's not enough data to show that this is, well, that's just an average guess that there would be an island here. So we decided that I should draw the contour of the island. And we didn't have paper big enough in this locked room we were in, so we had to put a lot of sheets together as I was tracing the shoreline of this island. And it's almost a perfect match for the island, which is Kerguelen Island in the South Atlantic.
+Oh, one of the best ones was probably the one that happened. One of those that happened in 1973 after I said to the project at SRI that we would offer remote viewing as- for testing by the sponsors, you know. So they shipped out a coordinate, and there was a thing to do about it. And it turned out to be, I thought the coordinate was in the middle of the Atlantic Ocean. I said, there's only water here. And so Dr. Puthoff, who was working with me, said, well, I mean, he said, well, there must be something around here. Look around and see what you can see. So in the haze of this sort of land sticking up, and I said, well, there's a seashore we got over there. So it turned out that this was an island. And I said, well, I can call it an island, but that's not enough data to show that this is, well, that's just an average guess that there would be an island here. So we decided that I should draw the contour of the island. And we didn't have paper big enough in this locked room we were in, so we had to put a lot of sheets together as I was tracing the shoreline of this island. And it's almost a perfect match for the island, which is Kerguelen Island in the South Atlantic.
 
 And then I put some buildings on it and everything, and they had some outhouses which were sort of orange tents, and there was bird doo doo everywhere, you know, the birds were in abundance, a lot of them, so on and so on. And I said, "Well, there's some kind of research going on here." Well, it turned out not only was the contour really recognizable at that island in all respects, but that it happened to be a joint Soviet-French research installation. And when the gossip got out that their secret remote, their secret research station had been penetrated by a psychic, they protested. The French and the Soviets protested to Washington unofficially. That got into the gossip lights too, so we were blown away.
 
@@ -151,10 +151,7 @@ I just felt that this was really important, and it was very interesting to hear 
 Well, you're still back in your TV days, unless they're staring at the grill of the radio.
 
 [00:13:18] Linda Moulton Howe:  
-Listeners.
-
-[00:13:21] Linda Moulton Howe:  
-Listeners and viewers.
+Listeners. Listeners and viewers.
 
 [00:13:21] Art Bell:  
 Yeah, there you are. All right, Linda, wonderful, a wonderful, right on the money report, and boy, there's a lot to think about out there. Good. Thank you, Linda.
@@ -279,13 +276,16 @@ Oh yes, yes, and in fact, you know, that's another thing in your introduction. I
 To what degree?
 
 [00:21:16] Dr. Brian O'Leary:  
-That's personalized. That is matched with the person's own identity.
+That's personalized.
+
+[00:21:17] Art Bell:  
+Okay.
+
+[00:21:17] Dr. Brian O'Leary:  
+That is matched with the person's own identity.
 
 [00:21:19] Art Bell:  
-I understand. To what degree? What is the best they achieve?
-
-[00:21:24] Art Bell:  
-Do you know?
+I understand. To what degree? What is the best they achieve? Do you know?
 
 [00:21:25] Dr. Brian O'Leary:  
 Well, you mean the mind over matter effects?
@@ -522,10 +522,10 @@ That's right.
 In the bigger box concept, then it's possible because this is simply a previously unacknowledged source of energy that that's been lying in potential. It's like a reservoir waiting to be tapped, but we just have to know how to do it. Well, I have seen a number of machines worldwide, and this has really astounded me. Art, I think, and now I'm you know when I got into my third of my trilogy, this was 3 years ago, and I got into this subject. I thought I was going to have an easy time of it and just go around and take pictures of inventors around the world and do a photojournalistic report, which is what my new book is all about. But what happened to me was that I saw so many of these demonstrations. I saw one in India, Paramahamsa Tewari, for example. He has an N machine. This was originally invented by the MIT former MIT man who's now in New Zealand, Bruce DePalma. Well, at any rate, Tewari is the chief project engineer of the largest nuclear power plant construction project in India, and is a very high up government official there, is a PhD physicist and has won all sorts of prizes. He's a brilliant man, and the Indian government allows him in his off time, and he's going to have more off time in another year when he retires from the project to develop free energy, and so he's developed his own end machine, actually a couple of them, and very dramatically demonstrated to me the concept by basically he accelerated a wheel with magnets on it to a certain threshold revolutions per minute, and at that point enough excess energy was coming off so that you could plug unplug the motor, and then it runs as a generator indefinitely, generating electricity. Now the only thing is the only hitch is in this particular machine he has to turn it off after a while because it overheats. You see, we're not at the commercial prototype stage in some of these technologies, although that's beginning to happen rapidly too, and there are all sorts of professional organizing organizations starting on this whole thing. This technology is much further along than you would ever imagine. Japan is the most likely place for it to be developed. We already are seeing investments by a number of Japanese corporations in this technology. And there's another person whom I visited, Shuji Inomata, who is a Ph.D. chemist who works at the Electro Technical Laboratories at the Tsukuba Space Facility in Japan.
 
 [00:50:01] Art Bell:  
-All right, doctor, we're going to have to hold it there for a moment. We're at the bottom of the hour. Just hold on. Anyway, doctor, listen. You've got a bunch of books, and you've got a brand new book. I know, Miracle in the Void. It's beautiful. It's right in front of me. Why don't you tell people what they can get, how they can get it, what it costs, all that kind of stuff. Telephone numbers, whatever you like. Plug away. Oh,
+All right, doctor, we're going to have to hold it there for a moment. We're at the bottom of the hour. Just hold on. Anyway, doctor, listen. You've got a bunch of books, and you've got a brand new book. I know, Miracle in the Void. It's beautiful. It's right in front of me. Why don't you tell people what they can get, how they can get it, what it costs, all that kind of stuff. Telephone numbers, whatever you like. Plug away.
 
 [00:50:18] Dr. Brian O'Leary:  
-That's great. I appreciate that, Art. Well, the Miracle in the Void. The subtitle is Free Energy, UFOs, and Other Scientific Revelations. And it's a number of things. It's about the coming energy revolution, free energy and what it means to our planet. It's about existing devices currently and secretly being developed worldwide. And this is based on my well, it's also in a way it's like your book a little bit. It's both a personal odyssey and a journalistic look at the state of the art, based on my journey all over the world and visiting dozens of free energy inventors and theoreticians and other people. But it's also a concise examination between- as in the relationship between free energy and the UFO question.
+Oh, that's great. I appreciate that, Art. Well, the Miracle in the Void. The subtitle is Free Energy, UFOs, and Other Scientific Revelations. And it's a number of things. It's about the coming energy revolution, free energy and what it means to our planet. It's about existing devices currently and secretly being developed worldwide. And this is based on my well, it's also in a way it's like your book a little bit. It's both a personal odyssey and a journalistic look at the state of the art, based on my journey all over the world and visiting dozens of free energy inventors and theoreticians and other people. But it's also a concise examination between- as in the relationship between free energy and the UFO question.
 
 [00:51:03] Art Bell:  
 Well, it sure as hell isn't establishment stuff. So this,
@@ -699,16 +699,16 @@ The way to get around it is, first of all, think of the system as a larger syste
 Well, that makes it more like a regulation than a law.
 
 [01:04:31] Dr. Brian O'Leary:  
-Yeah, it's a regulation under a limited set of circumstances. It's a limiting case of reality, just like Newton's laws are a limiting case of reality. And so, yeah, it applies over a range of circumstances here in the Earth, but it doesn't hold the whole universe in its grip. And a number of Nobel laureates have pointed that out since the explication of that second law. So it's no big deal. It's just that we haven't been aware of this energy source primarily because it behaves the same in all directions and the same at all points. It's very similar to the problem of trying to weigh a beaker of water underneath the surface of the ocean. Oh,
+Yeah, it's a regulation under a limited set of circumstances. It's a limiting case of reality, just like Newton's laws are a limiting case of reality. And so, yeah, it applies over a range of circumstances here in the Earth, but it doesn't hold the whole universe in its grip. And a number of Nobel laureates have pointed that out since the explication of that second law. So it's no big deal. It's just that we haven't been aware of this energy source primarily because it behaves the same in all directions and the same at all points. It's very similar to the problem of trying to weigh a beaker of water underneath the surface of the ocean.
 
-[01:05:09] Art Bell:  
-There's a good parallel. That's a very good parallel. Doctors, stand by. We're at the top of the hour. Relax. You've got about seven minutes. My guest is Doctor Brian O'Leary from an area near Dreamland. This is Dreamland.
+[01:05:10] Art Bell:  
+Oh, there's a good parallel. That's a very good parallel. Doctor, stand by. We're at the top of the hour. Relax. You've got about seven minutes. My guest is Doctor Brian O'Leary from an area near Dreamland. This is Dreamland.
 
 [01:05:25] Caller 2 (Bob):  
-Any numbers for so I can learn more about the capabilities?
+Any numbers for so I can learn more about the capabilities? If you don't-
 
-[01:05:33] Dr. Brian O'Leary:  
-I'm sorry, I didn't catch your question.
+[01:05:31] Dr. Brian O'Leary:  
+I'm sorry, I didn't catch your question. Say that again?
 
 [01:05:33] Art Bell:  
 I think he's asking about remote viewing. Is that correct?
@@ -753,16 +753,22 @@ Well, I think you know anybody with new ideas, whether they turn out to be prove
 East of the Rockies, you're on the air with Doctor O'Leary. Hello. Hello there. Going once, twice, gone. Wild card line. You're on the air with Doctor O'Leary. Hello.
 
 [01:07:47] Caller 3:  
-Hi, Art Bell. Great show. Thank you. Just one question for your guests or comment is that the industry would be very industry would be really happy to have a free energy device because it would help reduce their cost quite significantly. And although I can see the utility industry going against that, there's many, many industries that would be in favor of it. For example, the automobile industry and industry could use a lot of energy. Maybe you could comment. I'll hang up.
+Hi, Art Bell. Great show.
+
+[01:07:49] Art Bell:  
+Thank you.
+
+[01:07:51] Caller 3:  
+Just one question for your guest or comment is that the industry would be very industry would be really happy to have a free energy device because it would help reduce their cost quite significantly. And although I can see the utility industry going against that, there's many, many industries that would be in favor of it. For example, the automobile industry and industry could use a lot of energy. Maybe you could comment. I'll hang up.
 
 [01:08:19] Art Bell:  
 All right, thank you. Yeah, it's the eternal question. I don't understand it either. While you understand there are a lot of energy producing industries that would probably come and run you off the road and make you go over a cliff or something if you really had something, there are enough other industries and people with money, and entrepreneurs and people who want to get rich that somehow these devices would make it.
 
 [01:08:45] Dr. Brian O'Leary:  
-Yes. Well, well, I'm very optimistic about this, Art. I think that they will, and I think that they will be made in Japan. I would love this country to wake up. Why?
+Yes. Well, well, I'm very optimistic about this, Art. I think that they will, and I think that they will be made in Japan. I would love this country to wake up.
 
 [01:08:54] Art Bell:  
-Why not here?
+Why- why not here?
 
 [01:08:56] Dr. Brian O'Leary:  
 Because for whatever reason, and this has been going on as we know for a number of years, and it's getting worse and worse as time goes on. And you know, we began the show, Art, with talking about the good old Apollo days when we had goals and visions and we united in common purpose. And right now we have two very big cosmic questions that are on our platter. One is the question of extraterrestrial or interdimensional intelligence, and the other is the question of supplanting our polluting energy infrastructure and creating a clean Earth through the use of some of these new energy technologies.
@@ -954,10 +960,10 @@ I would. Well, we already asked about the comet, but with regard to Neil Armstro
 I don't know. I didn't know Neil too well in the program, to be honest with you. And I, Art, and I, I did know Buzz Aldrin, and Buzz. You know, it's there's a question there. I, the only thing that I can say is that a number of us recently- And I want to give you some up-to-date news. It's more than just the quote from Armstrong, which I think is very related to this. And I did want to talk about this. It's really important. Is that a number of us have founded and formed what's called the Starlight Coalition, and also a congressional initiative? And the idea is to bring forward those credible witnesses, whether they be astronauts, former military, or current military and intelligence people who have had UFO experiences or eyewitnessed events. And that what we would like to do is to urge the president. Well, we have done already to issue an executive order granting immunity against prosecution for violating secrecy oaths.
 
 [01:20:18] Art Bell:  
-Oh
+Oh boy, is-
 
-[01:20:18] Dr. Brian O'Leary:  
-Boy!
+[01:20:19] Dr. Brian O'Leary:  
+Regarding U-
 
 [01:20:20] Art Bell:  
 Oh, is that ever a good idea? We're at the bottom of the hour, so hang tight. We'll come back and talk about exactly that. My guest is Dr. Brian O'Leary, astronaut scientist. He'll be back with this. At least you mentioned Buzz Aldrin. You got to speak to some astronauts. You were at least within the program. There must have been a time when you guys went out and had a few martinis, if not eight. And was there ever a time that one of them, who had been there, told you anything about seeing things that they would not otherwise talk about? Are you there? Oh, the doctor seems not to be there. Well, it's an interesting point to have lost him, isn't it? Doctor, are you there? Well, as usual, it looks like we've lost the doctor. So we're going to have to try to get him back on the line. Be patient, everybody. This is a fairly normal occurrence. Every now and then, the phone company simply dumps us, and I don't know what causes that. I have no way of knowing what causes that, but we'll try to get him back. Usually, it's when we're ready to talk about something very critical like this. Makes one
@@ -1044,7 +1050,13 @@ Yes, this is Doug in Spring Valley, and I have two questions and a comment.
 Yes.
 
 [01:26:53] Caller 8 (Doug):  
-Okay, two questions. Is this power system related to the Tesla system that was supposedly wireless power transmission? And well, okay, go ahead.
+Okay, two questions. Is this power system related to the Tesla system that was supposedly wireless power transmission? And-
+
+[01:27:02] Dr. Brian O'Leary:  
+Well-
+
+[01:27:03] Caller 8 (Doug):  
+Okay, go ahead.
 
 [01:27:04] Dr. Brian O'Leary:  
 Yeah, yeah. Well, that's basically true. And Tesla came up with one design, and there have been just literally hundreds of different designs of the kinds of systems that can pluck this energy out of the vacuum. So some of it is transmission that was in Tesla's time, but now I think we need to bring the context up to date and talk about it in terms of contemporary inventions that are coming along, and that includes solid state devices, cold fusion devices, rotating magnet devices, and certain Tesla devices.
@@ -1098,13 +1110,13 @@ This is Dave in Illinois.
 Hi, Dave.
 
 [01:29:50] Caller 10 (Dave):  
-Hi, Art.
+Hi, Art. You did an interview roughly a month ago with Wayne Green.
 
-[01:29:52] Caller 10 (Dave):  
-You did an interview roughly a month ago with Wayne Green.
+[01:29:56] Art Bell:  
+That's right.
 
-[01:29:56] Caller 10 (Dave):  
-That's right. And he seems to publicize a lot of these things. I was wondering if there was any connection between your guest tonight and Wayne.
+[01:29:57] Caller 10 (Dave):  
+And he seems to publicize a lot of these things. I was wondering if there was any connection between your guest tonight and Wayne.
 
 [01:30:03] Art Bell:  
 Well, do you know of Wayne Green?
@@ -1119,10 +1131,22 @@ Well, we are truly rudderless in the in in the. What was it they had with Bush, 
 Hello. How you doing?
 
 [01:31:06] Art Bell:  
-I'm doing fine. All right. Where are you?
+I'm doing fine.
 
-[01:31:10] Caller 11:  
-I'm calling from Minneapolis. Okay. I talked to you a couple weeks back when we did those compass readings.
+[01:31:07] Caller 11:  
+All right.
+
+[01:31:08] Art Bell:  
+Where are you?
+
+[01:31:09] Caller 11:  
+I'm calling from Minneapolis.
+
+[01:31:11] Art Bell:  
+Okay.
+
+[01:31:12] Caller 11:  
+I talked to you a couple weeks back when we did those compass readings.
 
 [01:31:14] Art Bell:  
 Yes.

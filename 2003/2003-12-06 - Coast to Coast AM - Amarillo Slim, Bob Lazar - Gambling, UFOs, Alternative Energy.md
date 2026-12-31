@@ -995,13 +995,13 @@ Well, either that's a big gap in physics, or we haven't made it public. And the 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:10] Art Bell:  
-It is, and my guest, of course, is Bob Lazar, the very controversial Bob Lazar. He's a physicist, and he's actually been where few living human beings have ever been, and that's standing right in front of the real McCoy. UFOs, flying saucers, flying discs. Some described one described, I recall, as the sports model, but the real thing. In fact, I believe what Bob saw resulted in the Testor model. Do you remember the Testor model of the saucer? Well, that came from at least in part, if not in totality, Bob's description-I think that's right. We'll ask about that in a moment. Bob Lazar. All right. The ability to create or manipulate gravity-some incredible thing to be sure. And Bob, we were talking about the, you know, the energy needs of the world, and then you brought up weapons. And you, Betja-I mean, do you believe, for example, that they have in fact developed weapons using this technology, and that we have them now in our arsenal?
+It is, and my guest, of course, is Bob Lazar, the very controversial Bob Lazar. He's a physicist, and he's actually been where few living human beings have ever been, and that's standing right in front of the real McCoy. UFOs, flying saucers, flying discs. Some described one described, I recall, as the sports model, but the real thing. In fact, I believe what Bob saw resulted in the Testor model. Do you remember the Testor model of the saucer? Well, that came from at least in part, if not in totality, Bob's description-I think that's right. We'll ask about that in a moment. Bob Lazar. All right. The ability to create or manipulate gravity-some incredible thing to be sure. And Bob, we were talking about the, you know, the energy needs of the world, and then you brought up weapons. And you betcha-I mean, do you believe, for example, that they have in fact developed weapons using this technology, and that we have them now in our arsenal?
 
 [01:07:21] Bob Lazar:  
 My own personal belief, absolutely.
 
 [01:07:23] Art Bell:  
-Absolutely.
+Absolutely, huh?
 
 [01:07:24] Bob Lazar:  
 Absolutely, because I saw evidence of that even when I worked there. Part of the briefing contained a couple hints about using gravity as a lens, or one of the gravity emitters as a lens to focus energy weapons. So, which to take a step back, if your particle beams and other energy type weapons of that sort disperse quickly in an atmosphere, and it's kind of hard to keep a focused, intense beam on your target. But if you can manipulate gravity, you know you can really, really change the dynamics of that.

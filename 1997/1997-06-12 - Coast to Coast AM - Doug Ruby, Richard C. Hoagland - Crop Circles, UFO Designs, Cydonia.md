@@ -514,10 +514,16 @@ Yeah.
 And that day you think about once. Maybe that day. The second day you're thinking about it five times. By the sixth or seventh day, there we're at December 31st, and it's New Year's Eve, and I cannot wait to go. The only thing I can think of is getting to the bookstore and hoping there's one open on New Year's Day in Melbourne, Florida. And there was, and they had one book on crop circles there, and I rushed home and read the thing. And this is not exactly what my soulmate here wanted me to do on New Year's Day, but, uh, that that is what happened.
 
 [00:58:39] Art Bell:  
-By the way, how have you done with your soulmate? I can understand that she'd probably be sitting there at that point, saying to herself, "Okay, honey, whatever you want to do." Yeah, condescending.
+By the way, how have you done with your soulmate? I can understand that she'd probably be sitting there at that point, saying to herself, "Okay, honey, whatever you want to do." You know, sort of a-
 
-[00:58:56] Doug Ruby:  
-You're absolutely right. Poor Jeannie has taken a beating here. She has never she just doesn't see this. She's not tremendously interested in it, and it's been a wild thing for all along. Especially when I almost did not for another synchronicity after this happened. I did not fly almost for January, February, and March at all.
+[00:58:55] Doug Ruby:  
+Yeah.
+
+[00:58:56] Art Bell:  
+Condescending way.
+
+[00:58:57] Doug Ruby:  
+Yeah, you're absolutely right. Poor Jeannie has taken a beating here. She has never she just doesn't see this. She's not tremendously interested in it, and it's been a wild thing for all along. Especially when I almost did not for another synchronicity after this happened. I did not fly almost for January, February, and March at all.
 
 [00:59:16] Art Bell:  
 You didn't?
@@ -831,7 +837,13 @@ Congratulations yourself. You know, someone tried to give me your book months an
 Absolutely.
 
 [01:34:21] Richard C. Hoagland:  
-Because this is an energy mechanism. It's a vehicle transport. It's the keys to the kingdom that can be applied to everything from vehicles all the way up to probably planets and beyond. Absolutely. And there's some very interesting connections in that regard of the crop circles with things that look suspiciously like planets and the moon, et cetera, and that's part of some of the quiet work we've been looking at, you know, that we may get to someday to talk about. But there is a tremendous convergence here. Earlier in the week, Art had a gentleman named Gene Mallove on, former chief science writer MIT, who was previewing an ABC telecast earlier this week on Wednesday of a so-called free energy technology and a technology which could radically reduce in the space of a couple of hours radioactivity from uranium 235 or 238, I guess, that would have taken billions of years to do, and it was literally done on a time-lapse camera. This physics, this technology-that someone-and I really think you're exquisitely right about the gift-is trying to provide in the most crystal-clear, prime directive. Gene, are you listening? Mechanism is precisely right in terms of which side of the force we're talking about, and it is so antithetical to the paranoia, the fear, the weirdness, the woo-woo factor, all the nonsense of UFOs-is exemplified in the exact opposite. In these incredible, artistic, and overwhelmingly affirming formations that are so democratically available, and someone-you know-the person that you want to kiss, the person who asked that question? Sure. If they landed on the White House lawn and gave it to us, it wouldn't mean anything. We have to be part of the equation. We have to be figuring it out. We must be a participant.
+Because this is an energy mechanism. It's a vehicle transport. It's the keys to the kingdom that can be applied to everything from vehicles all the way up to probably planets and beyond. Absolutely. And there's some very interesting connections in that regard of the crop circles with things that look suspiciously like planets and the moon, et cetera, and that's part of some of the quiet work we've been looking at, you know, that we may get to someday to talk about. But there is a tremendous convergence here. Earlier in the week, Art had a gentleman named Gene Mallove on, former chief science writer MIT, who was previewing an ABC telecast earlier this week on Wednesday of a so-called free energy technology and a technology which could radically reduce in the space of a couple of hours radioactivity from uranium 235 or 238, I guess, that would have taken billions of years to do, and it was literally done on a time-lapse camera. This physics, this technology-that someone-and I really think you're exquisitely right about the gift-is trying to provide in the most crystal-clear, prime directive. Gene, are you listening? Mechanism is precisely right in terms of which side of the force we're talking about, and it is so antithetical to the paranoia, the fear, the weirdness, the woo-woo factor, all the nonsense of UFOs-is exemplified in the exact opposite. In these incredible, artistic, and overwhelmingly affirming formations that are so democratically available, and someone-you know-the person that you want to kiss, the person who asked that question?
+
+[01:36:08] Doug Ruby:  
+Sure.
+
+[01:36:08] Richard C. Hoagland:  
+If they landed on the White House lawn and gave it to us, it wouldn't mean anything. We have to be part of the equation. We have to be figuring it out. We must be a participant.
 
 [01:36:18] Doug Ruby:  
 And what are we doing when we're doing that, Richard?
@@ -1731,16 +1743,22 @@ Oh yeah, this is Scott from Reno.
 Hi, Scott.
 
 [02:46:09] Caller 11 (Scott):  
-Yeah, I missed the first part of the show and I'm just totally lost.
+Yeah, I missed the first part of the show and I'm just totally lost, so-
 
 [02:46:15] Art Bell:  
-So, I can yes, I'm sure you would be totally lost.
+I can- Yes, I'm sure you would be totally lost.
 
 [02:46:19] Caller 11 (Scott):  
-I like I run in about.
+I, like, I-
+
+[02:46:21] Art Bell:  
+I-
+
+[02:46:21] Caller 11 (Scott):  
+Got in about two o'clock.
 
 [02:46:22] Art Bell:  
-All right then do do this for me. I don't know whether in Reno they repeat the first portion of the show.
+All right, then do this for me. I don't know whether in Reno they repeat the first portion of the show.
 
 [02:46:30] Caller 11 (Scott):  
 Usually at 4 o'clock, I think they do.
@@ -2085,7 +2103,13 @@ Right.
 2877.
 
 [02:59:45] Caller 17 (Bob):  
-2877. Yeah. Can you give me some idea what type of item is it?
+2877.
+
+[02:59:46] Art Bell:  
+Yeah.
+
+[02:59:47] Caller 17 (Bob):  
+Can you give me some idea what type of item is it?
 
 [02:59:50] Art Bell:  
 Well. What you get is a magnetic base, a square thing that is a very strong magnet.
@@ -2424,16 +2448,16 @@ And I was just wondering. The question that came to mind was there was one crop 
 Yes.
 
 [03:14:59] Caller 22 (Scotty):  
-And I was wondering if you would ask your guests next time you have in mind, which I'm sure you will.
+And I was wondering if you would ask your guest next time you have him on, which I'm sure you will-
 
 [03:15:06] Art Bell:  
-Yes,
+Yes.
 
 [03:15:06] Caller 22 (Scotty):  
-if you would spin one of those or spin a DNA strand and see what happens.
+If you would spin one of those or spin a DNA strand and see what happens.
 
-[03:15:08] Art Bell:  
-Oh, you're right. Of course, I can't even guess, but you bet I'll ask them.
+[03:15:12] Art Bell:  
+God, I- Oh, you're right. Of course, I can't even guess, but you bet I'll ask him.
 
 [03:15:19] Caller 22 (Scotty):  
 I think it'd be very interesting.

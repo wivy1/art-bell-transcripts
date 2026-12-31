@@ -959,7 +959,13 @@ Really? Oh, fantastic! I spoke to you back in '95 about an idea, and you actuall
 All right, all right. Do you actually have a question for him?
 
 [01:30:13] Caller 1 (Ty):  
-Yeah, I just wondered if he has been able to get some sort of confirmations from Bombardier and any other Canadian manufacturers, perhaps even working at the old Downsview site where the famous fifties Avrocar. Yeah, Avrocar was built for the U.S. Air Force.
+Yeah, I just wondered if he has been able to get some sort of confirmations from Bombardier and any other Canadian manufacturers, perhaps even working at the old Downsview site where the famous fifties-
+
+[01:30:36] Paul Moller:  
+Avrocar.
+
+[01:30:37] Caller 1 (Ty):  
+Yeah, Avrocar was built for the U.S. Air Force.
 
 [01:30:41] Art Bell:  
 So your question is whether he's got confirmation from Canadian companies on something?
@@ -1463,13 +1469,19 @@ Right. `moller.com`.
 And it says that our regular page is unavailable at this time. Please go back in a day or two.
 
 [01:59:08] Paul Moller:  
-That's what they had to put that up just because of the they were afraid that that would happen. Obviously, with the popularity of Art Bell's show,
+That's what they had to put that up just because of the they were afraid that that would happen. Obviously, with the popularity of Art Bell's show, so-
 
 [01:59:17] Art Bell:  
-And there goes another website. It'll be so. Be patient, is what the doctor is going to say.
+And there goes another website.
+
+[01:59:18] Caller 13:  
+Good.
+
+[01:59:19] Art Bell:  
+It'll be b- so be patient, is what the doctor is going to say. It'll be back.
 
 [01:59:21] Paul Moller:  
-You can come back and see us. You're going to find lots of things. There's model Skycars sold on there. There's been about a half a million of those sold already. You can get T-shirts. You can get almost anything because obviously we try to get do whatever method we can to raise money for the Skycar.
+Right. You can come back and see us. You're going to find lots of things. There's model Skycars sold on there. There's been about a half a million of those sold already. You can get T-shirts. You can get almost anything because obviously we try to get do whatever method we can to raise money for the Skycar.
 
 [01:59:38] Caller 13:  
 Okay, and I saw that the picture on front there, is that what the Skycar looks like? Because I wondered if when it when you do a turn, does it bank like a normal airplane?
@@ -1661,7 +1673,7 @@ Yeah. Yeah. All right. I loved your book, The Quickening. I wanted to ask, Mr. M
 Well, in fact, how about the whole question of manufacturing? In other words, would this is going to be a lot of money and a giant industry, right, Doctor?
 
 [02:07:01] Paul Moller:  
-Right, right. Yeah, we do some welding right now. I think eventually there'll be other techniques involved, but for the most part, the aircraft is composite, meaning it's built up carbon fiber and fiberglass. There is some aluminum riveted aluminum in the nacelles themselves for the moment, but that probably will be converted later on to composite as well. But we do have some welding when we join undercarriages and when we you know, bracket the cells to the Skycar still requires some steel, but there isn't a lot of welding as such, and most of that would be done automatically.
+Right, right. Yeah, we do some welding right now. I think eventually there'll be other techniques involved, but for the most part, the aircraft is composite, meaning it's built up carbon fiber and fiberglass. There is some aluminum riveted aluminum in the nacelles themselves for the moment, but that probably will be converted later on to composite as well. But we do have some welding when we join undercarriages and when we you know, bracket nacelles to the Skycar still requires some steel, but there isn't a lot of welding as such, and most of that would be done automatically.
 
 [02:07:38] Art Bell:  
 All right. Well, look, we're out of time for the program, but coming up in the spring, this is kind of, I'm sure, the next time my listeners will suddenly hear from and or see you this coming spring. Big demonstration above the lake, and that'll be covered by the major media. Correct?
@@ -2816,7 +2828,13 @@ I was going to mention the word cult. I mean, even some almost mainstream religi
 And most of the things he talks about, I mean, they're more they're not even really vampirism itself. And I mean, for those of me who've been around the vampire community and really know what it is, other than it's not a religion.
 
 [03:16:40] Art Bell:  
-All right, you are a vampire. You're claiming this, right? All right. In what way do you see yourself differently than Nemo has described himself so far?
+All right, you are a vampire.
+
+[03:16:42] Caller 20 (Sapphire):  
+Yes, I am.
+
+[03:16:42] Art Bell:  
+You're claiming this, right? All right. In what way do you see yourself differently than Nemo has described himself so far?
 
 [03:16:48] Caller 20 (Sapphire):  
 Well, some of the things he describes are true. The need for energy is very much an issue with vampirism, but the need for energy can take on many forms and it can be obtained in many forms. One of the things I do note that they dispute is the sanguinary version of it, or sanguinary or sanguinism version of blood drinking, and has often referred to those who do consume blood to be psychos. And in many truths, is not blood drinking is a worldwide cultural thing that has been, you know, known for, I mean, thousands of years. Then a many cultures that around the world and-
@@ -2825,7 +2843,13 @@ Well, some of the things he describes are true. The need for energy is very much
 You're a blood drinker.
 
 [03:17:23] Caller 20 (Sapphire):  
-I actually do both. I can consume energy and I can consume blood. And I have blood inside before.
+I actually do both. I can consume energy and I can consume blood.
+
+[03:17:27] Art Bell:  
+Ah.
+
+[03:17:28] Caller 20 (Sapphire):  
+And I have blood-fed before.
 
 [03:17:29] Art Bell:  
 So here, Nemo, we would seem to have a more traditional vampire.
@@ -2837,10 +2861,10 @@ But not. It's not like, oh, I'm going to go out and suck someone on the neck or 
 Well, where else do you get it?
 
 [03:17:41] Caller 20 (Sapphire):  
-Vampires and real live modern day vampires and actually requires a human who views himself as a vampire and a donor. Most vampires use screen donors who will undergo blood testing, HIV screening.
+Vampirism, real live modern-day vampirism, actually requires a human who views himself as a vampire and a donor. Most vampires use screen donors who will undergo blood testing, HIV screening.
 
 [03:17:55] Art Bell:  
-These days, you got to be careful. Yeah, yeah.
+These days, you got to be careful. Yeah, yeah. That's true.
 
 [03:17:57] Caller 20 (Sapphire):  
 I mean, this is a day and age we know HIV exists. We know-
@@ -3095,7 +3119,25 @@ No, I didn't say that.
 Okay, I misunderstood.
 
 [03:32:29] Caller 23:  
-I said I knew how to take it back because it was like a tentacle reaching out. You know, in the invisible realm, it just probably off while I was off guard, and so like a tentacle reaching out, I just kind of followed the trail back and said, "Give it back and let them know that don't do it."
+I said I knew how to take it back because it was like a tentacle reaching out.
+
+[03:32:32] Nemo Hennessy:  
+Ah.
+
+[03:32:32] Caller 23:  
+You know, in the invisible realm, it just probably off while I was off guard.
+
+[03:32:38] Nemo Hennessy:  
+All right.
+
+[03:32:38] Caller 23:  
+And so like a tentacle reaching out, I just kind of followed the trail back and said, "Give it back."
+
+[03:32:43] Nemo Hennessy:  
+All right.
+
+[03:32:43] Caller 23:  
+And let them know that don't do it.
 
 [03:32:46] Nemo Hennessy:  
 I would suggest that we are discussing two different things. What you are describing was actually an effect on your emotions and thoughts that you felt was being disturbed by another person, probably telepathically, from your description, and that you rejected that invasion, if you will, or that attempt to manipulate you or draw away from you.

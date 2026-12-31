@@ -2948,7 +2948,7 @@ Oh, doing pretty good. I had a comment and also a quickening question.
 Okay.
 
 [02:39:41] Caller 43 (Lewis):  
-Okay, and it my quickening question kind of ties into what I was thinking about, and I heard y'all talking about it. What if I the Lord decided to give us a fair warning, but yet the way we've always read the Bible, what if I He created all these other planets and they all had you know say different species from us? What if okay He gave them the same chance to straighten up the rack like He's you know trying to do for us? What if they didn't do the same thing, and that's why you know all the planets you know the way that they are now? Maybe He's giving us a you know fair warning. The same thing could happen to us.
+Okay, and it my quickening question kind of ties into what I was thinking about, and I heard y'all talking about it. What if, all right, the Lord decided to give us a fair warning, but yet the way we've always read the Bible, what if, all right, He created all these other planets and they all had, you know, say, different species from us? What if, okay, He gave them the same chance to straighten up their act like He's, you know, trying to do for us? What if they didn't do the same thing, and that's why you know all the planets you know the way that they are now? Maybe He's giving us a you know fair warning. The same thing could happen to us.
 
 [02:40:23] Art Bell:  
 Well, I've got a better one. Are you ready?

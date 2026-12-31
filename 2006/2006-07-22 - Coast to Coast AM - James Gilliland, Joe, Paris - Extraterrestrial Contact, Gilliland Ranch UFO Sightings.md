@@ -50,13 +50,19 @@ For the record,
 All righty. Well, any rate, you know where you're at. You can buy the Class B stuff right over the counter there in Manila.
 
 [00:24:17] Art Bell:  
-I can.
+I can?
 
 [00:24:18] Caller 1 (Stephen):  
-You sure can. You can buy.
+You sure can. You can buy -
 
 [00:24:20] Art Bell:  
-I didn't. I didn't know that. In the states, you do have your radio turned off, right?
+I didn't. I didn't know that.
+
+[00:24:20] Caller 1 (Stephen):  
+Here in the States.
+
+[00:24:21] Art Bell:  
+Uh-huh. You do have your radio turned off, right?
 
 [00:24:24] Caller 1 (Stephen):  
 Oh yes, sir.
@@ -101,7 +107,13 @@ Well, I mean, to a certain extent, I think that war is some war is just, but not
 Well, our best scientific minds are working on exactly that. So perhaps one of these days we'll be able to do that. Several of the very best minds we have in the world, including that of Dr. Michio Kaku, have said that for the human race to survive, and he's very serious about this, we may indeed have to go to another planet or indeed another universe. As you know, he presently believes there may be as many as 11 parallel universes, and we may need to escape to one of those if we're going to survive. But one wonders, even if we got the technology do that. Would we have socially progressed to the degree that once we got to this new universe, we would not do to it what we have done to our little portion of this one? West of the Rockies, you're on the air. Hi.
 
 [00:28:01] Caller 3:  
-Yeah. Hi, Art. Hello. I got a little prediction statement that I'd like to put out about 2008 and 1111, if I may.
+Yeah. Hi, Art.
+
+[00:28:01] Art Bell:  
+Hello.
+
+[00:28:03] Caller 3:  
+I got a little prediction statement that I'd like to put out about 2008 and 1111, if I may.
 
 [00:28:10] Art Bell:  
 You may indeed.
@@ -110,7 +122,7 @@ You may indeed.
 Okay. Well, a lot of people are the perception that the rapture will take place before this tribulation, but
 
 [00:28:22] Art Bell:  
-I know it worries me. If you believe that there's going to be a rapture that's going to whisk you away before the very worst of what may be coming comes, then you're liable not to be as proactive in trying to prevent its occurrence.
+Yeah, I know. It worries me. If you believe that there's going to be a rapture that's going to whisk you away before the very worst of what may be coming comes, then you're liable not to be as proactive in trying to prevent its occurrence.
 
 [00:28:37] Caller 3:  
 Right, although a lot of people, it's hard to sway prophecy as it's going to be played out.
@@ -865,7 +877,13 @@ What alphabet agencies have you had there?
 Oh, I'd hate to get these guys in trouble, but most of them -
 
 [01:41:36] Art Bell:  
-Well, don't. I mean, mentioning an agency, yeah, as opposed to mentioning a person. Just give me a few three letters.
+Well, don't. I mean, mentioning an agency,
+
+[01:41:38] James Gilliland:  
+Yeah.
+
+[01:41:39] Art Bell:  
+As opposed to mentioning a person. Just give me a few three-letter acronyms.
 
 [01:41:43] James Gilliland:  
 Yeah, we've had like FBI out here and CIA out here.
@@ -1362,19 +1380,25 @@ Excellent.
 And I- Great. Yeah, I've got a two quick scenarios run by you and James about what I call the ET or alien agenda. Let's assume that there's different ET races visiting the Earth, as James has said, and in the past they've advised our different governments of With different technologies and so forth, but let's say there's one group advising the U.S. government, a different ET group advising the French and the Germans, and so forth and so on. Say the nuclear powers, and they're putting us to work against each other here for their own purposes to implement a one-world government. Whichever human group wins that one-world government, then that ET group, in effect, becomes rulers of the Earth, and the rest of them take off. Now that's scenario number one. Now scenario number two is the same thing, same basic.
 
 [02:28:14] Art Bell:  
-Well, hold on. Scenario number one is interesting enough. Let's stop there and ask.
+Well, hold on. Scenario number one is interesting enough. Let's stop there and ask. Nick, is there -
 
 [02:28:20] Caller 13 (Mike):  
 Well, we got to get number two in here because it's...
 
 [02:28:22] Art Bell:  
-All right. Well, hold on to number two. Okay. Okay. Nick, what about number one? There, are they working us against each other, nation against nation, and see who wins?
+All right. Well, hold on to number two.
+
+[02:28:23] Caller 13 (Mike):  
+Okay. Okay.
+
+[02:28:24] Art Bell:  
+Nick, what about number one there? Are they working us against each other, nation against nation, and see who wins?
 
 [02:28:31] James Gilliland:  
 Well, basically, we've been working ourselves pretty well. I don't really think we need too much outer influence to do that. There are certain influences and different levels of influences going on, but as I said before, a lot of that is being taken care of right now by the higher forces, you might say, or the benevolent ones. And that has been going on in the past, and you know, hopefully, those type of energies, just due to the vibrational, you know, lifting, the awakening, healing of humanity, the Earth are not going to be allowed to function here much longer.
 
 [02:29:07] Art Bell:  
-All right, that's a hopeful no caller number two.
+All right, that's a hopeful no, caller. Number two?
 
 [02:29:10] Caller 13 (Mike):  
 Okay, thanks, and I hope that James is right that the higher energies went out here. Number two, instead of being military and political and technical advisors, these ET groups-let's let's call them coaches or managers of sports teams-and the sports teams are the different countries, you know, battling against each other here on Earth. And these ET entities are up in their mothership, casino mothership, embedded in the rings of Saturn, laying bets on which group's going to win down here. And then once we blow ourselves up, they take off and do the same thing somewhere else. So, thought that might be interesting for you guys to discuss. Thanks.
@@ -1476,7 +1500,13 @@ You know, one thing they keep saying, and I've been trying to nail it down, but 
 That's an absolute truth. It really is. I. There's nothing more damaging to a individual, and I've seen people who do this, than to hang on to the past and to constantly relive the past. It's very damaging to an individual. I have a feeling it's damaging to, for example, a nation as a whole. Vietnam might be an example. We still relive the pain of Vietnam, and it's very hurtful. First-time caller line, you're on the air with James Gilliland. Hello.
 
 [02:38:06] Caller 16 (Carol):  
-Hi, James, this is Carol. And hi, Art. I was wondering, you talk about enlightenment. Are these alien spiritual beings, or -
+Hi, James, this is Carol. And hi, Art.
+
+[02:38:11] Art Bell:  
+Hi.
+
+[02:38:11] Caller 16 (Carol):  
+I was wondering, you talk about enlightenment. Are these alien spiritual beings, or -
 
 [02:38:21] James Gilliland:  
 The ones we're in contact with? They're intensely spiritual, and their technology actually is a form of their spirituality. You might say they grew hand in hand, so they can actually use their technology to change the frequencies and change the actually the fields around the planet to assist us in this awakening and healing process. But you know, the answer to that question is yes. They're intensely spiritual. They're extremely loving, and they're here to assist us in this awakening and healing process.

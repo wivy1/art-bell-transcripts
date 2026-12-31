@@ -587,7 +587,13 @@ He actually has the 1970s and the 1952 crashes or the UFO incidents combined int
 All right.
 
 [00:58:39] Jeremy Meador:  
-So it took me probably about three or four trips before they opened up to me and started telling me because the first couple of times I went up there, I was told there was no stories available that no one had seen anything. But once I started telling them about my grandmother lived up there and I visit there all the time and showed them I was serious about the whole incident, they started opening up to me about all this.
+So it took me probably about three or four trips before they opened up to me and started telling me because the first couple of times I went up there, I was told there was no stories available that no one had seen anything. But once I started telling them about my grandmother lived up there and I visit there all the time and
+
+[00:58:54] Art Bell:  
+Right.
+
+[00:58:55] Jeremy Meador:  
+Showed them I was serious about the whole incident, they started opening up to me about all this.
 
 [00:59:00] Art Bell:  
 That's remarkable. Remarkable.
@@ -992,7 +998,7 @@ Yeah.
 So, what have you done with this material? Have you had it tested?
 
 [01:28:59] Jeremy Meador:  
-I haven't brought it to a laboratory because they want a lot of money to. They want $1,000, I was told by some of the geologists that work for. It's called the Robinson Mine, which is that big copper mine I was telling you about. I guess they employ 500 employees in the Ely area, and most a lot of them are geologists. We talked to three geologists from the mine. They gave the same kind of testing they do on the rocks at the mine. They were scratching it with knives, looking at the color, holding up to different types of charts and things. They said that it's the closest thing that it's related to is hematite, but I guess they said that it's not exactly like hematite, but that's what it's similar to. That's one rock sample. The other one that I don't have in my possession, I was shown twice. Well, this sample, it was yellow, almost like a bumblebee color, like what you picture a bumble like yellow.
+I haven't brought it to a laboratory because they want a lot of money to. They want $1,000, I was told by some of the geologists that work for. It's called the Robinson Mine, which is that big copper mine I was telling you about. I guess they employ 500 employees in the Ely area, and most a lot of them are geologists. We talked to three geologists from the mine. They gave the same kind of testing they do on the rocks at the mine. They were scratching it with knives, looking at the color, holding up to different types of charts and things. They said that it's the closest thing that it's related to is hematite, but I guess they said that it's not exactly like hematite, but that's what it's similar to. That's one rock sample. The other one that I don't have in my possession, I was shown twice. Well, this sample, it was yellow, almost like a bumblebee color, like what you'd picture a bumble- like yellow.
 
 [01:29:55] Art Bell:  
 Sure.
@@ -1802,7 +1808,7 @@ Well, all right, we're in open lines. Anything you want to talk about is fair ga
 And hello there, Dark Matter says you're on the air.
 
 [02:30:13] Caller 10 (Brandy):  
-Hey, is it Roswell?
+Hey, this Art Bell?
 
 [02:30:15] Art Bell:  
 It is.

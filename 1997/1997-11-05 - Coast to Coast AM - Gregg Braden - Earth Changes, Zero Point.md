@@ -1193,10 +1193,16 @@ Well, your book and the first chapter of Zero Point have a lot in common. As I b
 Well, we do mesh because I wrote my book from the perspective of somebody who watches the news and daily events very, very carefully. By the day, I spent hours looking at it, and I began saying on the air, "Look, something's going on. It's changing. We're headed towards something."
 
 [01:41:19] Gregg Braden:  
-Well, this
+Well, this is a-
 
 [01:41:20] Art Bell:  
-And let me finish what I could. And people would call me up and they say, "No, Art, it's not true. What you're seeing is the new world of instant communication, where all of this news is suddenly available to us." And I thought, well, maybe they're right. So that's what set me on the quest that ended up in my writing that book. I wanted to prove document that indeed these changes really are occurring, and that it's simply not a product of our modern communications. And that's what my book was all about.
+And let me finish if I could.
+
+[01:41:21] Gregg Braden:  
+Sure.
+
+[01:41:22] Art Bell:  
+And people would call me up and they say, "No, Art, it's not true. What you're seeing is the new world of instant communication, where all of this news is suddenly available to us." And I thought, well, maybe they're right. So that's what set me on the quest that ended up in my writing that book. I wanted to prove document that indeed these changes really are occurring, and that it's simply not a product of our modern communications. And that's what my book was all about.
 
 [01:41:55] Gregg Braden:  
 Well, that's I find that's really fascinating because as I was developing the information for the laying the groundwork for the Zero Point book, what I found working with life scientists is that this pulse, this resonant frequency of the Earth, every cell of every organism is tuned to this pulse, and our bodies included. And as this pulse increases, then in a very real sense to us, it does appear that time is speeding up, because our bodies are working day and night to match this pulse. As we've moved from 7.8 to whatever it is, whether it's nine or higher right now, our bodies now strive to match that pulse, and in a very real sense, time has sped up to our bodies.
@@ -1466,7 +1472,7 @@ Right, chemical releases in our own body.
 Certainly, what we now know, researchers have documented that emotion, every emotion that we have in our body, has a chemical equivalent. So whatever emotions we're expressing in our lives, we call it emotion. And what we're really doing is we're technicians moving body chemistry, moving pH around in ourselves. And endorphins are certainly a part of that. Hormones are part of that. Our endocrine system is all part of that. Highly sophisticated technology.
 
 [02:00:29] Art Bell:  
-Mm-hmm. And in the case of the female half of the species, very confusing. Very confusing. East of the Rockies, you're on here with Gregg Braden. Where are you calling from, please?
+Mm-hmm. And in the case of the female half of the species, very confusing. Very confusing. East of the Rockies, you're on the air with Gregg Braden. Where are you calling from, please?
 
 [02:00:40] Caller 2 (Dan):  
 This is Dan in Virginia.
@@ -1477,7 +1483,7 @@ Hi there.
 [02:00:42] Caller 2 (Dan):  
 Hi.
 
-[02:00:43] Art Bell:  
+[02:00:43] Gregg Braden:  
 Hi, Dan.
 
 [02:00:44] Caller 2 (Dan):  
@@ -1793,7 +1799,13 @@ And it'll hold it and then it'll fluctuate it back up, and then it'll pull it ba
 So is the question what might be the cause of that?
 
 [02:22:20] Caller 7 (Lady of Knik):  
-Yeah, what is causing this? I mean, I've had this for like seven years. I can see the ammeter needle doing that, you know, the clouds going in front of the sun, but not where you got your batteries got flat.
+Yeah, what is causing this? I mean, I've had this for like seven years. I can see the ammeter needle doing that.
+
+[02:22:25] Gregg Braden:  
+Right.
+
+[02:22:26] Caller 7 (Lady of Knik):  
+You know, the clouds going in front of the sun, but not where you got your battery's got a full charge.
 
 [02:22:30] Art Bell:  
 Are you using lead acid batteries?

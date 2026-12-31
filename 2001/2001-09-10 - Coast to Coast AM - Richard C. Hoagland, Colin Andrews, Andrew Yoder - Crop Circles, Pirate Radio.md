@@ -1285,7 +1285,7 @@ Then something really awful started happening to Bob, Mr. Heaver.
 Jay Eager Heaver had heard this story billions and billions of times before, this Uncle Mouth was just another of that breed of scum sucker, the radio pusher. This slimy piece of crud will give an innocent teenager a so-called legal transmitter with a few milliwatts of power. Before the poor kid realizes what is happening to him, he's hooked. Soon, a few milliwatts doesn't give him propagation he needs, so he gets a transmitter that runs on AC current. This is called mainlining. One watt, 10 watts, 100 watts. Soon the intense radio waves eat up the brain, and the pirate dies, a hideous death.
 
 [01:29:13] Tommy (recording):  
-Then he quit the football team, started wearing really strange clothing, and he even uses bad grammar. He doesn't want to be called Bob anymore. He claims his name is Doctor Hot Dog. He's so far gone. To support his habit, he shoplifts, steals, and drugs. Even sells advertising.
+Then he quit the football team, started wearing really strange clothing, and he even uses bad grammar. He doesn't want to be called Bob anymore. He claims his name is Doctor Hot Dog. He's so far gone. To support his habit, he shoplifts, deals in drugs. Even sells advertising.
 
 [01:29:39] J. Eager Heaver (recording):  
 Tommy, your friend is sick. From the sounds of it, he may spend years, maybe the rest of his life in a sanitarium. That's if we get to him in time.
@@ -1294,7 +1294,7 @@ Tommy, your friend is sick. From the sounds of it, he may spend years, maybe the
 Meanwhile, on the other side of the tracks.
 
 [01:30:04] Bob (recording):  
-Okay, just just let me borrow the electronics. I just gotta make a broadcast.
+Okay, okay, just just let me borrow an electron tube. I just gotta make a broadcast.
 
 [01:30:09] Uncle Mouth (recording):  
 I told you, bunking no money, no tube.

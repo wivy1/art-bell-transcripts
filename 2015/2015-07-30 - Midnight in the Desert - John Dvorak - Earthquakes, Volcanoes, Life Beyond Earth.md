@@ -456,7 +456,7 @@ Okay, doctor, we've got a worldwide audience, so I've got a couple of questions 
 Well, Mount Fuji will certainly erupt again, but what you're seeing now is not an indication of a run-up to an eruption of Fuji.
 
 [00:35:17] Art Bell:  
-Comforted.
+Comforting.
 
 [00:35:18] John Dvorak:  
 Mount Fuji was very active until 1707, and so that's now been over 300 years that it's been quiet. But it will erupt again. But what this listener is feeling and seeing is not a run-up to an eruption.
@@ -1047,7 +1047,7 @@ Absolutely fascinating stuff. Hold tight, we'll go ahead and get this out of the
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:09:19] Art Bell:  
-Thank you, Ross. Welcome back, everybody. Dr. Dvorak is my guest. We're talking about earthquakes and volcanoes, and soon more. There was recently, you know, I really should pay attention, I guess, to the people sending me all these questions. People live, of course, all over the place. Here's somebody from Miami who says, Art, what are the chances of that volcano in the Canary Islands off Africa erupting? I read that half the mountain might fall into the Atlantic. I remember this story and wipe out the East Coast in the Caribbean, Doctor.
+Thank you, Ross. Welcome back, everybody. Dr. Dvorak is my guest. We're talking about earthquakes and volcanoes, and soon more. There was recently, you know, I really should pay attention, I guess, to the people sending me all these questions. People live, of course, all over the place. Here's somebody from Miami who says, Art, what are the chances of that volcano in the Canary Islands off Africa erupting? I read that half the mountain might fall into the Atlantic. I remember this story and wipe out the East Coast and the Caribbean, Doctor.
 
 [01:09:56] John Dvorak:  
 Well, that is possible. It's an active volcano out there in the Canary Islands, and part of the evolution of those volcanoes, the same as here in Hawaii, is that part of them eventually slide into the ocean, and that creates a huge wave. Such things occur over a period of 10,000 years, 100,000 years, and so the probability of it happening is very low, but it is possible.
@@ -1509,7 +1509,13 @@ Yes.
 Hi, Sandra on Skype, you're on the air.
 
 [01:40:31] Caller 1 (Sandra):  
-Hi there. I live in San Francisco, and I'm loving your show right now because we're almost at a year from ago. Year ago in South Napa, there was a 6.0 earthquake, and that really scared me. And it wasn't, you know, so big in San Francisco, but just how it knocked that city down. And I don't think the Bay Area. There's just so many new people living here. I want your guest to say like how many days we really should be prepared because I'm a member of the neighborhood emergency response team, and they say 72 hours, but I think it's really five days.
+Hi there. I live in San Francisco.
+
+[01:40:34] Art Bell:  
+Ah.
+
+[01:40:34] Caller 1 (Sandra):  
+And I'm loving your show right now because we're almost at a year from ago. Year ago in South Napa, there was a 6.0 earthquake, and that really scared me. And it wasn't, you know, so big in San Francisco, but just how it knocked that city down. And I don't think the Bay Area. There's just so many new people living here. I want your guest to say like how many days we really should be prepared because I'm a member of the neighborhood emergency response team, and they say 72 hours, but I think it's really five days.
 
 [01:41:10] Art Bell:  
 If it was a big one, doctor, how long should she prepare for?
@@ -1557,7 +1563,7 @@ Happening over the next three days is like 1 out of 25,000 or something. If you 
 That's true, and it seems after earthquakes, people camp out on lawns and stuff like that for exactly that reason. They've seen so many buildings collapse, they just don't want to be inside anything.
 
 [01:43:46] John Dvorak:  
-Right, and it is best if you can if it's possible not to stay in a building during those hours. It isn't always possible, but one has to be aware of that. And even if you get a magnitude 4 earthquake, for the next couple of hours, you don't want to be standing on a ladder painting your house or in your car fixing it. Just do something else for the next few hours.
+Right, and it is best if you can if it's possible not to stay in a building during those hours. It isn't always possible, but one has to be aware of that. And even if you get a magnitude 4 earthquake, for the next couple of hours, you don't want to be standing on a ladder painting your house or under your car fixing it. Just do something else for the next few hours.
 
 [01:44:12] Art Bell:  
 That makes sense to me. Ladder is bad place, definitely, And I'm on and off roofs all the time, putting up antennas, doing that sort of thing. And

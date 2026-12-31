@@ -569,7 +569,7 @@ Well, I don't think so, and I don't think so because number one, I'm not an abdu
 I wasn't imagining you to be abducted. I was imagining you to cease living. Well, in other words, if you're really onto this, the last thing they would want is premature disclosure.
 
 [00:59:49] David M. Jacobs:  
-Right, and I think that the bottom line for them is is interruption of the activity itself, interruption of the program. That's where they draw the line. I don't think they particularly care if people know it, as long as they don't stop it. And you have to remember, in our arc, that I'm on the fringe of the fringe, and what I'm saying here is is completely insane for most scientists, for most academics, and for most people in general.
+Right, and I think that the bottom line for them is is interruption of the activity itself, interruption of the program. That's where they draw the line. I don't think they particularly care if people know it, as long as they don't stop it. And you have to remember now, Art, that I'm on the fringe of the fringe, and what I'm saying here is is completely insane for most scientists, for most academics, and for most people in general.
 
 [01:00:22] Art Bell:  
 Yeah, it's a good point. How do you get away with it?
@@ -830,7 +830,7 @@ The will to fight. I mean, that that really is the question. If what you're sayi
 Well, I think that's it. Yeah, do we have the ability to resist what's happening, and we certainly don't right now. It seems to me. I mean, we, you know, it's hard enough for us to stop individual abductions, and I know that there have been people who claim that they can and all that. But the problem is, is that is that most people, when they have abduction experiences, don't even know it themselves, so they don't know what's happened to them, and it's hard for them to say that they've stopped something.
 
 [01:28:51] Art Bell:  
-If a highly placed U.S. military source came to you and said, Doctor, your researches, we're going to tell you right on the money. We've known about this for some time. It is indeed, as you wrote in the book entitled "The Same Thing," a threat to our national security, to world security. What can you tell us about how to combat this? What would you say to him?
+If a highly placed U.S. military source came to you and said, Doctor, your research is, we're going to tell you, right on the money. We've known about this for some time. It is indeed, as you wrote in the book entitled "The Same Thing," a threat to our national security, to world security. What can you tell us about how to combat this? What would you say to him?
 
 [01:29:16] David M. Jacobs:  
 Right. Well, I would say I don't have the foggiest notion. I would say I really don't know how to combat it. I'm despairing of that. Of course, I don't. I don't really think in those terms of combating and fighting and all that. What I think in terms of is just figuring out what the heck is going on.
@@ -1328,10 +1328,10 @@ Exactly. Yeah, they their whole program is to be able to basically migrate here,
 Well, there, I think you agree with Dr. Jacobs.
 
 [02:03:51] David M. Jacobs:  
-Right, and I think that you have to remember that for most people, if it's happened over and over and over and over and over again since the time that they were born, which is what all the evidence seems to suggest, that you know, by the time a person is 40 or 49, they might have had literally hundreds of abductions. I mean, if it's only five a year, which is very, very low count, at age 40, you're dealing with 200, and it's you know, it was only. I mean, the numbers add up very, very quickly, and so the question is, how traumatic can it be if you've had these things done to you over and over and over again over all the course of your life? And the answer is that that oftentimes the trauma, oddly enough, comes in remembering it for the first time when they suddenly when they bring it bringing it to memory and you get this tremendous fear from people. But I found that after people get used to remembering it, there's still unease and there's still fear and all that. But it becomes they become more curious about it and attempt to leave them and it's not as traumatic as people might think it is. So so I don't look upon it as some abduction researchers do as just one trauma after another. I don't think that's necessarily true.
+Right, and I think that you have to remember that for most people, if it's happened over and over and over and over and over again since the time that they were born, which is what all the evidence seems to suggest, that you know, by the time a person is 40 or 49, they might have had literally hundreds of abductions. I mean, if it's only five a year, which is very, very low count, at age 40, you're dealing with 200, and it's you know, it was only. I mean, the numbers add up very, very quickly, and so the question is, how traumatic can it be if you've had these things done to you over and over and over again over all the course of your life? And the answer is that that oftentimes the trauma, oddly enough, comes in remembering it for the first time when they suddenly when they bring it bringing it to memory and you get this tremendous fear from people. But I found that after people get used to remembering it, there's still unease and there's still fear and all that. But it becomes they become more curious about it and it tends to leave them and it's not as traumatic as people might think it is. So so I don't look upon it as some abduction researchers do as just one trauma after another. I don't think that's necessarily true.
 
 [02:05:09] Art Bell:  
-So then relax and enjoy it. It's kind of flippin', but in the end, right now, that's almost all you've got to offer.
+So then "relax and enjoy it" is kind of flippant, but in the end, right now, that's almost all you've got to offer.
 
 [02:05:17] David M. Jacobs:  
 Right now, there are other things that happen to women, especially, and that is sperm collection procedures where there's sort of sexual contact between humans, which is sexual and it's not sexual since sperm is collected and all that. But and that can be fairly embarrassing and even traumatic for some people, and for children it can be quite traumatic. Because I won't go into all the things that can happen, but there's some pretty awful things that can happen too as well. But for but during the course of one's life, there is a certain familiarity with all this, and so it mitigates the trauma to a large extent. Now, having said that, a lot of people feel that it's spiritually uplifting and all that, and I've had a lot of people who were intent on recreating that feeling when they went back and remembered their experiences, and I have not found that yet. In all these years that I've been doing this, I have not found anything spiritually uplifting or transcendent or anything like that involved in this phenomenon. Even by people who desperately want it to be that way, that's not what they tell me when they begin to remember what happened to them.
@@ -2240,10 +2240,16 @@ I think I've summarized why the aliens are here, and I figured it all out.
 Why?
 
 [02:46:26] Caller 14 (Todd):  
-Basically, the aliens are like spiritually speaking, they're like fallen angels or the Lucifer's angels, and what they want to do is implement a total, a program of complete and total control over humanity. The hybrids are would be the vehicles. It would be like the Mark of the Beast. Is you get a body, and the body is something that they made. They download your brain and your life experience into it, and then from that point on, you have no soul. You're under like you would be like a TV set receiving consciousness that they program for you to have, and they would control your existence. And of course, the government is in collusion with them because the government, I mean, no reason.
+Basically, the aliens are like spiritually speaking, they're like fallen angels or the Lucifer's angels, and what they want to do is implement a total, a program of complete and total control over humanity. The hybrids are would be the vehicles. It would be like the Mark of the Beast. Is you get a body, and the body is something that they made. They download your brain and your life experience into it, and then from that point on, you have no soul. You're under like you would be like a TV set receiving consciousness that they program
+
+[02:47:00] Art Bell:  
+Hmm.
+
+[02:47:00] Caller 14 (Todd):  
+for you to have, and they would control your existence. And of course, the government is in cahoots with them because the government, I mean, no reason.
 
 [02:47:09] Art Bell:  
-Oh, they're under control anyway, aren't they?
+Oh, they're into control anyway, aren't they?
 
 [02:47:12] Caller 14 (Todd):  
 Well, that I was going to say. That's what they live for.

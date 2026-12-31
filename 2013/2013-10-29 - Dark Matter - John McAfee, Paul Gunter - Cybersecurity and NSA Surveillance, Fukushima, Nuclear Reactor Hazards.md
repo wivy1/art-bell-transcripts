@@ -262,7 +262,19 @@ They really can do that, and they are doing that.
 They are doing it. So check it out. Download the app and check it out. On Android for every Android phone, the Bank of America app. It specifically, no one reads the terms and conditions. No one. But if you dig into it, it'll say, you give us the right to use your camera at any time we choose, and to use your phone services, meaning they can call in and out any time we choose, because they have to send the picture to themselves, right?
 
 [00:26:49] Art Bell:  
-So if you're in bed with some girl, if you're yeah, I'm sorry, if you're in bed with some girl that you want to impress, and you say, honey, look at this, look at the kind of money I've got socked away in the bank. Click.
+So if you're in bed with some girl, if you're-
+
+[00:26:53] John McAfee:  
+Go ahead.
+
+[00:26:53] Art Bell:  
+Yeah, I'm sorry, if you're in bed with some girl that you want to impress,
+
+[00:26:55] John McAfee:  
+Yes.
+
+[00:26:56] Art Bell:  
+And you say, honey, look at this, look at the kind of money I've got socked away in the bank. Click.
 
 [00:27:02] John McAfee:  
 Right, the bank is for sure going. If you're moving money around, it's for sure going to take a photograph. You're not going to know it.
@@ -310,10 +322,22 @@ Well, what about Belize? That that would have to be bottom too.
 I don't think that was hitting bottom. I was perfectly confident and in my right body and mind the whole time. I basically lost everything. You know, I had a clash with a world government, and came out alive. So, you know, I don't call that hitting bottom. I think that's success on some measure.
 
 [00:29:56] Art Bell:  
-Okay, well, you're right. What I meant to say is that you've lost every. You said you lost a wife and so forth and so on. I guess you hit bottom with drugs, but you did lose everything in Belize, my business, house, and money.
+Okay, well, you're right. What I meant to say is that you've lost every. You said you lost a wife and so forth and so on. And I guess you hit bottom with drugs,
+
+[00:30:04] John McAfee:  
+Right.
+
+[00:30:04] Art Bell:  
+But you did lose everything in Belize. My goodness, house and money.
+
+[00:30:07] John McAfee:  
+Oh, absolutely.
+
+[00:30:09] Art Bell:  
+Everything gone.
 
 [00:30:09] John McAfee:  
-But I did not lose my self-respect or my will or anything else. I you know I'm still working and smiling and doing as I always did. You're right. I lost money and property.
+Everything. But I did not lose my self-respect or my will or anything else. I you know I'm still working and smiling and doing as I always did. You're right. I lost money and property.
 
 [00:30:22] Art Bell:  
 It sounds like you're doing what you love, and that's really what counts.
@@ -582,10 +606,10 @@ Apparently, not quite enough.
 These failed within the first day, and on March 11th, the at least we know unit one uncovered the reactor core. The water level dropped and exposed the top of the reactor fuel, and then the zirconium cladding that makes up these fuel assemblies. You know, it's a very strong alloy. But if you powder zirconium, it's that's flash powder for flash bulbs. It's used in high explosives. It's if it catches fire, it burns with what they call an exothermic reaction, so that it can chemically separate out water into an explosive environment of hydrogen and oxygen, and it just looks for a spark at that point. So, when you know, I mean, basically, it started out when they lost off-site power. We had what a condition called all control rods in, or scram, as it's referred to in the industries.
 
 [01:05:39] Art Bell:  
-And they were scrambled right away.
+And they were scrammed right away.
 
 [01:05:40] Paul Gunter:  
-They were scrambled within seconds.
+They were scrammed within seconds.
 
 [01:05:43] Art Bell:  
 Okay.
@@ -1210,13 +1234,13 @@ I didn't see that one, but we have seen spikes of particularly early on. We saw 
 All right, I want to go to Skype and say, Adam, you're on the air with Paul Gunter.
 
 [02:30:18] Caller 4 (Adam):  
-Hi, Paul. Good evening. In Peter Roswell's there, Art.
+Hi, Paul. Good evening. And peta-Roswells there, Art.
 
 [02:30:22] Art Bell:  
 Thank you.
 
 [02:30:23] Caller 4 (Adam):  
-With the FDA having a lot of trouble, even you know, just checking our food supply for normal routine hazards, I do have a concern about you know this radiation getting into our food chain here. If one wanted to get like an expensive but reliable radiation device to measure, like when you go to the grocery store. What would something like that run, and do you have any recommended sources for that?
+With the FDA having a lot of trouble, even you know, just checking our food supply for normal routine hazards, I do have a concern about you know this radiation getting into our food chain here. If one wanted to get like an inexpensive but reliable radiation device to measure, like when you go to the grocery store. What would something like that run, and do you have any recommended sources for that?
 
 [02:30:55] Art Bell:  
 Okay.
@@ -1285,13 +1309,13 @@ Oh, these are you know 15,000 times the radiation or more than Hiroshima. Hirosh
 Boy, that's frightening. That's really frightening. And as you pointed out, it would depend on which way the wind was blowing. Want to remind everybody, we've got Skype. If you want to reach me on Skype, I am `art.bell51`. Simple as that. You're on the air, and I can't tell Texas, Mike.
 
 [02:42:52] Caller 8 (Mike):  
-Hey, all right, how you doing?
+Hey, Art, how you doing?
 
 [02:42:55] Art Bell:  
 Okay, sir.
 
 [02:42:56] Caller 8 (Mike):  
-So, is this guy Paul a nuclear physicist?
+So, is this guy Paul- are you a nuclear physicist?
 
 [02:42:59] Paul Gunter:  
 I'm an environmental activist.
@@ -1477,7 +1501,13 @@ We've seen studies that show that phyto that the plankton being you know the sin
 Okay, Alabama, Rob.
 
 [03:05:41] Caller 12 (Rob):  
-Yes, I. Good evening, guys. Nice to talk to you, Art. It took me quite a while to call you back here to stop shaking when I heard you were back on the air.
+Yes, I. Good evening, guys.
+
+[03:05:44] Art Bell:  
+Good evening.
+
+[03:05:44] Caller 12 (Rob):  
+Nice to talk to you, Art. It took me quite a while to call you back here to stop shaking when I heard you were back on the air.
 
 [03:05:51] Art Bell:  
 Thank you.

@@ -344,7 +344,13 @@ Okay, I appreciate the report. Obviously, something has occurred in Arizona, and
 Art.
 
 [00:39:45] Art Bell:  
-Turn your radio off, please. No, that's all right.
+Turn your radio off, please.
+
+[00:39:46] Caller 6 (Alexandra):  
+I'm sorry.
+
+[00:39:47] Art Bell:  
+No, that's all right.
 
 [00:39:47] Caller 6 (Alexandra):  
 Hi. My name is Alexandra. I am in Las Vegas.

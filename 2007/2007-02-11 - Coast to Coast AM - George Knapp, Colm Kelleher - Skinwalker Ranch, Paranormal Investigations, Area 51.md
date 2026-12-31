@@ -99,7 +99,13 @@ We figured out a couple of things. For one, according to the company that was ma
 Well, that's interesting.
 
 [00:18:13] Art Bell:  
-Yeah, at least interesting. Very, very interesting indeed. All right, Wildcard Line, you're on the air. Hello. No, I guess you're not. That's just noise. Let's try it again. Wildcard Line, you're on the air. Hello. Hello. Turn off your radio, please.
+Yeah, at least interesting. Very, very interesting indeed. All right, Wildcard Line, you're on the air. Hello. No, I guess you're not. That's just noise. Let's try it again. Wildcard Line, you're on the air.
+
+[00:18:28] Caller 3 (Ken):  
+Hello.
+
+[00:18:29] Art Bell:  
+Hello. Turn off your radio, please.
 
 [00:18:31] Caller 3 (Ken):  
 Yes. Good morning, Bill.
@@ -185,7 +191,19 @@ Okay, I'm calling. First of all, I wanted to say how great it is that you share 
 Right.
 
 [00:25:29] Caller 6:  
-And we, I had heard that this man and wife come up there. They have lions, so they come up there on the weekends and everything. So when I saw the car near the where the cages were, I thought, well, they're there, and they were. And we're standing there, leaning on the railing, and so it was not a moat, but it was ground between the railing we were on and the cage. And then all of a sudden, a lion comes from around the corner, and I'm looking at him. He's looking at me, and I went, "Hello." I didn't know what else to do. Hi, kitty, kitty. Yeah, right. And you know, he was looking at me, and then all was it.
+And we, I had heard that this man and wife come up there. They have lions, so they come up there on the weekends and everything. So when I saw the car near the where the cages were, I thought, well, they're there, and they were. And we're standing there, leaning on the railing, and so it was not a moat, but it was ground between the railing we were on and the cage.
+
+[00:25:56] Art Bell:  
+Mm-hmm.
+
+[00:25:57] Caller 6:  
+And then all of a sudden, a lion comes from around the corner.
+
+[00:26:02] Art Bell:  
+Hm.
+
+[00:26:02] Caller 6:  
+And I'm looking at him. He's looking at me, and I went, "Hello." I didn't know what else to do. Hi, kitty, kitty. Yeah, right. And you know, he was looking at me, and then all was it.
 
 [00:26:19] Art Bell:  
 Was he looking at you like meat?
@@ -762,7 +780,7 @@ Boy, it really is. There have been sort of offshoots to all of this, and the ear
 [01:31:13] George Knapp:  
 Well, on Lazar, I know that the world of ufology has pretty made up its mind that Bob is not truthful, and I don't think it's as simple as that. Now, there are gaps in his story and things that don't add up. For example, I always have said from day one that the weakest part of the story dealt with his lack of academic credentials. The schools that he went to say he was never there, and Bob has never gone to any great lengths to prove that he was there. However, you know I lived through this stuff. I know the strange things that were happening back there. I know how government agencies reacted to the story coming out, and the phones were tapped, and people were followed around, and threats were made back then. I know how Los Alamos Lab reacted to my inquiries about his employment. I know what happened when he got into legal trouble here, and the stories that he told the courts when he was facing prison time. I believe him. I believe he is telling the story as he knows it. That does not mean it is a literal truth, because we both know that games can be played by the folks who run these kinds of programs. So, you know, I think there was something out there. I think Bob is telling the truth about it. I don't exactly know why it all spilled out as it did, but I hope to one day.
 
-John Lear is also a complicated guy. I don't take everything he says literally, but I owe him a debt of gratitude because way back when I was starting in this stuff, in fact, he got me to do the first UFO program. I a little talk show called On the Record that we did about a year before I ever met Lazar, and it was incredible. I put him on that little talk show that nobody watches that aired like 5 o'clock in the morning and had politicians normally on it, and my phone rang off the hook. And I wonder what the heck is this deal? I mean, I'd always had a, you know, the same kind of curiosity about UFOs as the next guy, but you know, had John on again, and the response was tremendous, and I realized this is something I've got to look into. This is something that touches the pulse of the public. So, I owe John a debt of gratitude in that sense, and he provided me the great deal of information in the beginning. I do not take everything he says though literally.
+John Lear is also a complicated guy. I don't take everything he says literally, but I owe him a debt of gratitude because way back when I was starting in this stuff, in fact, he got me to do the first UFO program. I had a little talk show called On the Record that we did about a year before I ever met Lazar, and it was incredible. I put him on that little talk show that nobody watches that aired like 5 o'clock in the morning and had politicians normally on it, and my phone rang off the hook. And I wonder what the heck is this deal? I mean, I'd always had a, you know, the same kind of curiosity about UFOs as the next guy, but you know, had John on again, and the response was tremendous, and I realized this is something I've got to look into. This is something that touches the pulse of the public. So, I owe John a debt of gratitude in that sense, and he provided me the great deal of information in the beginning. I do not take everything he says though literally.
 
 [01:33:24] Art Bell:  
 That makes two of us. I agree with you on all counts. I have interviewed now I think Bob Lazar two or three times, and I'll tell you something, George. When you get somebody with a wild story, you interview them once. It's there it is, and the generally the second and third time you interview them, the story grows, and that never happens with Bob. Bob's story is so consistent; his presentation of it is so calm, collected, and the story doesn't grow. It's just what it is, and I believe he's telling the truth.
@@ -1088,7 +1106,7 @@ I'm sorry, I don't, I haven't seen it. I don't have access to it. We're not on v
 Yeah,
 
 [02:09:21] George Knapp:  
-I remember what you're mentioning. Yeah, I remember you referencing it. I have not seen it.
+But I remember what you're mentioning. Yeah, I remember you referencing it. I have not seen it.
 
 [02:09:27] Caller 13 (Dan):  
 Yeah, it was an incredible video. In fact, I was shocked by it because you could see detail on it. You could see windows and everything.
@@ -1250,13 +1268,13 @@ Wait, wait, wait, wait. Stop, stop there. I'm not aware they're nuclear powered.
 No, they have Pratt and Whitney engines on both.
 
 [02:24:14] Caller 18 (Jason):  
-Well, you can look this up at Federation of American Scientists online, you can punch in ASPEN, and that stands for Aerospace Plane with Nuclear Engines. In fact, we've been working on one since the Manhattan Project. The you know the United States was interested in making an atomic powered aircraft in order to basically stay up there forever. I mean, basically 20 years.
+Well, you can look this up at Federation of American Scientists online, you can punch in ASPEN, and that stands for Aerospace Plane with Nuclear Engines. In fact, we've been working on one since the Manhattan Project. The you know the United States was interested in making an atomic powered aircraft in order to basically stay up there forever. I mean, basically 20 years would be the life-
 
 [02:24:38] Art Bell:  
-No, I don't doubt.
+No, I, look, I don't doubt, caller, I don't-
 
 [02:24:39] Caller 18 (Jason):  
-Wait, this is the question I want to ask.
+But wait, this is the question I want to ask, is that-
 
 [02:24:41] Art Bell:  
 Okay, ask.

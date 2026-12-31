@@ -544,6 +544,12 @@ Hi, Phil. Hello.
 [00:57:48] Art Bell:  
 Hi.
 
+[00:57:49] Kris Sherwood:  
+How's-
+
+[00:57:49] Art Bell:  
+Yeah, I see we've-
+
 [00:57:50] Kris Sherwood:  
 How's that hum sounding to you now? Is it getting any better?
 
@@ -1013,7 +1019,13 @@ But let me just add a positive thing to that, though. I would like to say to the
 Okay, and you maintain, both of you, that it has stopped because it is understood.
 
 [01:52:53] Ed Sherwood:  
-Yeah, think of a- I give you an analogy which perhaps people would understand. Poltergeist is very much like this. I witnessed a woman generating poltergeist activity years ago who didn't realise it was coming from her. She was going through a very emotional time, and she asked me to come in as a psychic to try to sense what was happening in her home. I put out my psychic feelers. I didn't pick up a spirit. I didn't pick up an ET. I didn't pick up an entity. I suspected by the behaviour of this poltergeist, which ended up aggressing me, that it was coming from her. And I tell, I said to her, I suspect that you have some issues that you have great difficulty talking about. Let's talk about them. Let's talk about the very things you have the most difficulty talking about. She broke down. It was very upsetting. She revealed all these things. No more poltergeist activity. She brought out of her subconscious into her conscious mind the very things that were generating, co-creating this phenomena. We feel that if you take now, think of instead of one person, imagine the collective mind of 6 billion people on this planet, day in day out, generating psychokinetic energy in the form of thought, intention, attention, and emotion. Yes, yes, that's tremendous energy, and the we have we have seen tremendous signs of this energy manifesting. I think we exist in a psychokinetic universe. I've long thought this, and this phenomenon is partly to reveal that to us, to teach us that, you know, we're in this time with many things happening, historic things happening in our skies, on the ground, in the cosmos, and I think that this is part of one of those revelatory things for human consciousness to realize our collective energy potential and-
+Yeah, think of a- I give you an analogy which perhaps people would understand. Poltergeist is very much like this. I witnessed a woman generating poltergeist activity years ago who didn't realise it was coming from her. She was going through a very emotional time, and she asked me to come in as a psychic to try to sense what was happening in her home. I put out my psychic feelers. I didn't pick up a spirit. I didn't pick up an ET. I didn't pick up an entity. I suspected by the behaviour of this poltergeist, which ended up aggressing me, that it was coming from her. And I tell, I said to her, I suspect that you have some issues that you have great difficulty talking about. Let's talk about them. Let's talk about the very things you have the most difficulty talking about. She broke down. It was very upsetting. She revealed all these things. No more poltergeist activity. She brought out of her subconscious into her conscious mind the very things that were generating, co-creating this phenomena. We feel that if you take now, think of instead of one person, imagine the collective mind of 6 billion people on this planet, day in day out, generating psychokinetic energy in the form of thought, intention, attention, and emotion.
+
+[01:54:15] Art Bell:  
+Yes. Yes.
+
+[01:54:16] Ed Sherwood:  
+That's tremendous energy, and the we have we have seen tremendous signs of this energy manifesting. I think we exist in a psychokinetic universe. I've long thought this, and this phenomenon is partly to reveal that to us, to teach us that, you know, we're in this time with many things happening, historic things happening in our skies, on the ground, in the cosmos, and I think that this is part of one of those revelatory things for human consciousness to realize our collective energy potential and-
 
 [01:55:04] Kris Sherwood:  
 And tried to channel it toward more positive ends and may-
@@ -1091,7 +1103,16 @@ Yes, hello. I'm just going to get right into my question here, not to be rude, a
 Not yet. I've got the story. It says an object crashed in Iran, but of course we don't get that much news out of Iran. I'll see what I can do. Go to Whitley Strieber's Unknown Country. He's got a story on it. In the meantime, Heather, let me read you what I do have. It's an update. There are preliminary reports of a possible huge explosion in the Iranian desert last week, we reported on a dramatic UFO incident in South Africa involving an apparent meteor crash with a very unusual sound associated with it. Now another crash has taken place this time in Iran. Authorities do not believe the object that crashed was an aircraft. Iran News reports the object was glowing brightly as it crashed into the Berez Mountains in central Iran on Wednesday morning. The object was observed to be on fire as it crashed and was emitting thick smoke. Similar incidents have been reported all over Iran for the past year, and many officials believe that they may be U.S. espionage devices. As in South Africa, there's been no report of any official effort to find the debris. However, the rash of such reports that we're receiving from around the world suggests that either unusual craft are crashing, or there are incoming meteors that are not part of any known meteor event. So there you have it. That's all we have right now. As I get more, you will get it. Gerald in Frisco, Texas, you're on the air.
 
 [02:01:54] Caller 12 (Gerald):  
-Hello, Art. I think you're right about plants. I think they will grow to please you and do things for you.
+Hello, Art.
+
+[02:01:55] Art Bell:  
+Hi.
+
+[02:01:55] Caller 12 (Gerald):  
+I think you're right about plants. I think they will grow to please you and do things for you.
+
+[02:02:00] Art Bell:  
+Mm-hmm.
 
 [02:02:00] Caller 12 (Gerald):  
 I've been watching plants very carefully for a long time now, and I have developed some devices that you can use to observe the plants' plants' response to you.
@@ -1108,8 +1129,8 @@ Well, what is it?
 [02:02:31] Caller 12 (Gerald):  
 Well, I haven't really named it yet. I'm going to release it in about March. First, I'll come out with a paper that'll pick up where the Secret Life of Plants left off. Talk about what happened between the '70s and now, and then I'll come out with how to build this device. What do you think we should call it?
 
-[02:02:52] Art Bell:  
-I have no idea. You haven't really told me about it yet.
+[02:02:50] Art Bell:  
+Okay. I have no idea. You haven't really told me about it yet.
 
 [02:02:55] Caller 12 (Gerald):  
 Okay.
@@ -1127,7 +1148,7 @@ I stand insultated.
 Yeah, you're always insultated.
 
 [02:03:54] Caller 13 (J.C.):  
-Yes, Mister.
+Yes, Mister Bell. You-
 
 [02:03:55] Art Bell:  
 Your entire life is an insultation.
@@ -1157,10 +1178,10 @@ It's not her. I'm telling you right now, it is not Edna.
 Well, if Edna would get on a motorcycle and go biking away with somebody, why wouldn't she put up a website and brag about it?
 
 [02:05:00] Caller 13 (J.C.):  
-I refuse to believe such insultation, and I am insulted that they would even insinuate such things that she's on the internet soliciting herself to other people. Now, listen, you listen, you've got people on here talking about talking to plants and all kinds of things like that. That's and the. What's the matter?
+I refuse to believe such insultation, and I am insulted that they would even insinuate such things that she's on the internet soliciting herself to other people. Now, listen, you listen, you've got people on here talking about talking to plants and all kinds of things like that. That's- and the- I'm going to tell you what about the Martians. They're devils.
 
-[02:05:19] Art Bell:  
-Wait a minute. What's the matter with talking to a plant?
+[02:05:17] Art Bell:  
+What's the matter? Wait a minute. What's the matter with talking to a plant?
 
 [02:05:21] Caller 13 (J.C.):  
 Because well, first they're going to talk to it. They're probably smoking it. It's called Reefer Madness. A bunch of druggies is what you've got on here. And I'm going to tell you another thing too. I've got my eye on your friend Tess Gerritsen and her new satanic book.
@@ -1172,7 +1193,13 @@ Tess Gerritsen.
 Yes, Tess Gerritsen. She is a demonetizer.
 
 [02:05:41] Art Bell:  
-She is. She's what a hell of an author, I'll tell you.
+She is.
+
+[02:05:42] Caller 13 (J.C.):  
+Yes, she is. She's an evil woman. She's-
+
+[02:05:42] Art Bell:  
+She's one hell of an author, I'll tell you.
 
 [02:05:44] Caller 13 (J.C.):  
 She's the female version of Art Bell, and I'm warning you not to have her back on there because that just drives my blood pressure through the roof. And another thing,
@@ -1181,13 +1208,19 @@ She's the female version of Art Bell, and I'm warning you not to have her back o
 I would love to have her back on. You know she actually took the trouble to take her latest book, autograph it for me, and send it all the way to the Philippines.
 
 [02:05:57] Caller 13 (J.C.):  
-I'm sure she did. I'm sure she did.
+I'm sure she did.
+
+[02:05:59] Art Bell:  
+Yes, she did.
+
+[02:05:59] Caller 13 (J.C.):  
+I'm sure she did.
 
 [02:06:01] Caller 13 (J.C.):  
 You know why? You ought to burn that thing.
 
-[02:06:05] Art Bell:  
-Oh, really?
+[02:06:03] Art Bell:  
+Because- Oh, really?
 
 [02:06:06] Caller 13 (J.C.):  
 Yes, Mister Bell. And I, if I do not feel so well tonight, because I was attacked by a cat.
@@ -1673,7 +1706,7 @@ And when you do your shortwave, do you usually have like a certain number that y
 Yeah, and we're going to pick a new one pretty soon. I'll let you know about that. I'm not currently on the air. I've got to get my equipment going.
 
 [02:26:46] Caller 22 (John):  
-You know what? Maybe maybe you were you came back for a reason, Art, because you know the power went off, and then you led the whole valley.
+You know what? Maybe maybe you were you came back for a reason, Art, because you know the power went off, and then you led the whole valley. Thanks, Art.
 
 [02:26:52] Art Bell:  
 Are you here?

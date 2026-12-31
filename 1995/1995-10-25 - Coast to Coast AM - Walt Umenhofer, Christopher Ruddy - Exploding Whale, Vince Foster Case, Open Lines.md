@@ -217,11 +217,14 @@ Oh no!
 [00:16:39] Walt Umenhofer:  
 And the people I bought it from was Dunham's Oldsmobile in Eugene here, and their slogan, by the way, is a whale of a deal.
 
-[00:16:46] Walt Umenhofer:  
-That thing
+[00:16:48] Walt Umenhofer:  
+That thing, and it hit my car with such force
 
-[00:16:47] Walt Umenhofer:  
-And it hit my car with such force that it exploded. There wasn't a piece of glass bigger than the quarter of an inch.
+[00:16:52] Art Bell:  
+Yeah.
+
+[00:16:52] Walt Umenhofer:  
+That it exploded. There wasn't a piece of glass bigger than the quarter of an inch.
 
 [00:16:56] Art Bell:  
 Oh my God!
@@ -248,10 +251,16 @@ Yeah,
 And they just flat stopped taking pictures and took off.
 
 [00:17:58] Walt Umenhofer:  
-So I down there. The people got to my car first, before because we were the furthest ones down there.
+See, so I got down there. The people got to my car first, before, because we were the furthest ones down there.
+
+[00:18:05] Art Bell:  
+Mm. That's right.
+
+[00:18:06] Walt Umenhofer:  
+And
 
 [00:18:06] Art Bell:  
-That's right. You had said you'd be the farthest away.
+You had said you'd be the farthest away.
 
 [00:18:08] Walt Umenhofer:  
 The guy from the everybody come up. This jeep arrived with all these hard hat officials. Oh my God, whose car is this? Well, it's mine, you SOB.
@@ -565,13 +574,13 @@ It's in print now.
 Because I was wondering, what's the big advantage to the first edition?
 
 [00:35:23] Art Bell:  
-Well, listen, I don't want to go into that.
+Well, listen, I don't want to go into that right now.
 
 [00:35:25] Caller 5:  
 No, you listen. Don't tell me to listen.
 
 [00:35:28] Art Bell:  
-Well, no. Well, all right. Goodbye. I know who he is. He's the guy who calls and yells every morning. Welcome to the Rockies. You're on the air with Walt Umenhofer. Hello.
+Well, no. Well, all right. Goodbye. I know who he is. He's the guy who calls and yells every morning. West of the Rockies, you're on the air with Walt Umenhofer. Hello.
 
 [00:35:36] Caller 6 (Bill):  
 Hey, Walt. Sounds like a wild story there. I was trying to picture myself being in that scene. Oh, this is Bill from Olympia, in case anyone cares. And I'm trying to imagine watching this whale blow up and all this stuff coming down. And I'm trying to decide what do I run or do I watch stuff fall and dodge the big ones?
@@ -613,10 +622,7 @@ A Regency.
 A brand new one, too.
 
 [00:37:13] Walt Umenhofer:  
-Yeah.
-
-[00:37:15] Caller 7:  
-A brand new smelly Regency.
+Yeah. A brand new smelly Regency.
 
 [00:37:17] Caller 7:  
 Okay, thank you.
@@ -898,10 +904,16 @@ Yeah.
 Go.
 
 [00:49:32] Christopher Ruddy:  
-I made mistakes from ignorance, inexperience and overwork. I did not knowingly violate any law or standard of conduct. No one in the White House, to my knowledge, violated any law or standard of conduct, including any action in the Travel Office. There was no intent to benefit any individual or specific group. The FBI lied in their report to the AG. The press is covering up the illegal benefits they received from the Travel Office. The GOP has lied and misrepresented its knowledge and its role, and covered up a prior investigation. The Usher's office plotted to have excessive costs incurred, taking advantage of cocky and HRC. The public will never believe the innocence of the Clintons and their loyal staff. The Wall Street Journal editors lie without consequence. I was not meant for the job, where the spotlight of public life in Washington, here ruining people is considered sport. And
+I made mistakes from ignorance, inexperience and overwork. I did not knowingly violate any law or standard of conduct. No one in the White House, to my knowledge, violated any law or standard of conduct, including any action in the Travel Office. There was no intent to benefit any individual or specific group. The FBI lied in their report to the AG. The press is covering up the illegal benefits they received from the Travel Office. The GOP has lied and misrepresented its knowledge and its role, and covered up a prior investigation. The Usher's office plotted to have excessive costs incurred, taking advantage of cocky and HRC. The public will never believe the innocence of the Clintons and their loyal staff. The Wall Street Journal editors lie without consequence. I was not meant for the job, where the spotlight of public life in Washington, here ruining people is considered sport.
 
 [00:50:45] Art Bell:  
-That's it. That's it. The part that really grabbed me was they. I just in a suicide note. If I don't think you would say the public would never believe the innocence of the Clintons.
+And that's it.
+
+[00:50:46] Christopher Ruddy:  
+That's it.
+
+[00:50:48] Art Bell:  
+The part that really grabbed me was they, I, it just, in a suicide note, it, I don't think you would say the public would never believe the innocence of the Clintons.
 
 [00:51:01] Christopher Ruddy:  
 Well, it was interesting. Mr. Alton said, you know, he said, any time you have a note that suddenly appears when there needs to be such a document, and that it seemingly benefits someone, it's just immediate cause for concern. And of course, here you have so many disjointed statements that all the experts believe that these statements had been taken from other documents that he had maybe had written in other contexts and had been put together. That a good forger will always try to imitate known writings of the person they're trying to forge.
@@ -1974,10 +1986,7 @@ It came out yesterday as $160 billion.
 Uh huh.
 
 [02:24:11] Caller 20 (Doctor Democrat):  
-So he
-
-[02:24:14] Caller 20 (Doctor Democrat):  
-Has cut $140 billion in three years.
+So he has cut $140 billion in three years.
 
 [02:24:14] Art Bell:  
 He raised taxes. Even he admitted too much.
@@ -1986,10 +1995,10 @@ He raised taxes. Even he admitted too much.
 Yeah, on the rich because the rich were getting away with murder under Bush and Reagan.
 
 [02:24:21] Art Bell:  
-Well, wait a minute. No, no, he told the rich just the other day that he hurt them needlessly. He said, "I raised your taxes too much." Well, he wants
+Well, wait a minute. No, no, he told the rich just the other day that he hurt them needlessly. He said, "I raised your taxes too much."
 
 [02:24:28] Caller 20 (Doctor Democrat):  
-Their votes. He just can't beat an American style. I wish you. If you're so much fun, Doc, you might win once in a while.
+Well, he wants their votes. He just can't beat an American style. I wish you. If you're so much fun, Doc, you might win once in a while.
 
 [02:24:35] Art Bell:  
 All right. Thanks for the call. Ha ha. God, I don't know. I don't know. It's easier talking about flying saucers. Ha know, how can you defend the absolutely indefensible, and yet bravely, Doc comes forward and tries. Absolutely incredible, just absolutely incredible. These people are incredible. They deserve awards. Some sort of award should be given to talk show callers like Doc. Unbelievable. First-time caller line, you are on the air. Hello.

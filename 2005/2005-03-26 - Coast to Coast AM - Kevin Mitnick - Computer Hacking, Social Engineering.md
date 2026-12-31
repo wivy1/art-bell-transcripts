@@ -2081,7 +2081,7 @@ Well, no, wait. One at a time. Answer.
 Okay, I don't think so. I don't think they would have deliberately made Explorer riddled with vulnerability.
 
 [02:16:20] Art Bell:  
-Plus, Exploder is a very derogatory term, sir. Your second question.
+Plus, Exploder is a very derogatory term, sir. And your second question?
 
 [02:16:26] Caller 7 (TJ):  
 And my second question was: I use System Suite 5.0, and they have a pretty good firewall. Do you know anything about that?
@@ -2483,10 +2483,16 @@ All right. Take care. I use a virtual private network myself for certain things,
 Yeah, yeah, yeah, yeah. I think it would do the job. There's there have been vulnerabilities identified with different types of implementations. I don't know what yours is, but it certainly raises the bar.
 
 [02:31:22] Art Bell:  
-On top of that, of course, it's virtually always connected. Right now, in my case, so
+On top of that, of course, it's virtually always connected.
+
+[02:31:28] Kevin Mitnick:  
+Right. Now-
+
+[02:31:28] Art Bell:  
+In my case, so-
 
 [02:31:29] Kevin Mitnick:  
-What the threat is? Let's say, let's imagine Art that you're running an 80 you are running an 802.11 network at home. You mentioned that earlier in the show.
+Yeah, what the threat is, let's say, let's imagine, Art, that you're running an 80- you are running an 802.11 network at home. You mentioned that earlier in the show.
 
 [02:31:35] Art Bell:  
 I did, yes.
@@ -2672,13 +2678,19 @@ I can't hear you too well.
 Yeah, I can't hear you too well either. You've got-
 
 [02:43:44] Caller 16:  
-I'm sorry.
+I'm sorry, I have to-
 
 [02:43:45] Art Bell:  
 You're a Mac user, and you've got your security updated.
 
 [02:43:47] Caller 16:  
-Yep, and my operating system's updated and everything, and everything coming in is fine. But if when I use my credit card, is it secure, or is there a way that I could make sure that you know when I hit the return key that my information is still secure from my-
+Yep.
+
+[02:43:48] Art Bell:  
+And-
+
+[02:43:48] Caller 16:  
+Yeah, my operating system's updated and everything, and everything coming in is fine. But if when I use my credit card, is it secure, or is there a way that I could make sure that you know when I hit the return key that my information is still secure from my-
 
 [02:44:05] Kevin Mitnick:  
 I mean, are you talking about using your credit card over a browser?

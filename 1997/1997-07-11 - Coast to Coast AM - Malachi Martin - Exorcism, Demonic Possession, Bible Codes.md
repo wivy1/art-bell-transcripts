@@ -410,7 +410,7 @@ It's a fantastic thing. It is a fantastic affair.
 What I would give to be able to see that.
 
 [00:43:14] Malachi Martin:  
-You can see it all right, but if you can in a short visit, though, you just look at it and you pass on because you haven't got the time.
+You can. You can see it all right, but if you can in a short visit, though, you just look at it and you pass on because you haven't got the time.
 
 [00:43:23] Art Bell:  
 Right.
@@ -872,7 +872,7 @@ You haven't got to explain your terms to me at all, I know where you're going wi
 Ah, can you perform an exorcism on somebody who is a non-Catholic or even somebody without apparent faith?
 
 [01:14:30] Malachi Martin:  
-Sure you can if they consent. I mean, if there's the basic consent. There's a civil as well as a religious aspect of this. There's a civil aspect. You can't do something to somebody unless you get the consent of somebody who has authority over them.
+Sure. Sure you can if they consent. I mean, if there's the basic consent. There's a civil as well as a religious aspect of this. There's a civil aspect. You can't do something to somebody unless you get the consent of somebody who has authority over them.
 
 [01:14:46] Art Bell:  
 Is it possible to perform an exorcism on somebody without their consent? In other words, in worst case scenario, could somebody literally be tied to a bed or bound in some way by family members and have somebody like you called in?
@@ -1211,7 +1211,13 @@ Yeah.
 Provided you honor Christ and-
 
 [01:38:57] Caller 3:  
-Oh yes. It's a strange combination, but as most Wiccans find a place that's comfortable for themselves. I've started a couple of covens, and that was one of the main things that I would present to the people: is for them to find a place for them that was comfortable.
+Oh yes. Oh yes. It's a strange combination, but as most Wiccans find a place that's comfortable for themselves.
+
+[01:39:08] Malachi Martin:  
+Mm-hmm. Mm-hmm.
+
+[01:39:09] Caller 3:  
+I've started a couple of covens, and that was one of the main things that I would present to the people: is for them to find a place for them that was comfortable.
 
 [01:39:18] Malachi Martin:  
 Yes.
@@ -2804,16 +2810,40 @@ Yes, that's a difficult thing to. It is called that by a lot of people, but it. 
 Is it true that she lived on the Eucharist for 60 some years alone?
 
 [02:55:30] Malachi Martin:  
-Yes. Yes. This was verified. Without eating any food. Yes, this was verified. But she's not the first one. Teresa of Konnersreuth was the same thing, and the Nazis certified that because they didn't believe it and they isolated her, and she lived right through it all, with the same food only, just the host, special host. So Luisa Piccarreta, but that's it's not the first time in history, and won't be the last.
+Yes. Yes. This was verified.
 
-[02:55:57] Art Bell:  
-Yes.
+[02:55:32] Caller 14 (Garrett):  
+Without eating any food?
+
+[02:55:33] Malachi Martin:  
+Yes, this was verified. But she's not the first one. Teresa of Konnersreuth was the same thing, and the Nazis certified that because they didn't believe it and they isolated her, and she lived right through it all, with the same food only, just the host, the consecrated host.
+
+[02:55:50] Caller 14 (Garrett):  
+Just the host.
+
+[02:55:51] Malachi Martin:  
+So Luisa Piccarreta, but that's it's not the first time in history, and won't be the last.
 
 [02:55:58] Caller 14 (Garrett):  
-All right. Thank you, Father. All right. Very inspiring.
+Yes.
+
+[02:55:59] Art Bell:  
+All right.
+
+[02:55:59] Caller 14 (Garrett):  
+Thank you, Father.
 
 [02:56:00] Art Bell:  
-Yes. All right. Thank you very much, caller, and take care.
+All right.
+
+[02:56:00] Malachi Martin:  
+It's very inspiring.
+
+[02:56:01] Caller 14 (Garrett):  
+Yes.
+
+[02:56:02] Art Bell:  
+All right. Thank you very much, caller, and take care.
 
 [02:56:10] Caller 15 (Keith):  
 Good morning, gentlemen.

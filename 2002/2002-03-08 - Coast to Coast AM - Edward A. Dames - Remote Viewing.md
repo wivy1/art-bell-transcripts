@@ -269,10 +269,10 @@ Okay. I called this show twice. Okay. And the first time I talked to Barbara Sim
 Ah, yes.
 
 [00:35:55] Caller 5:  
-The second time I talked to George. Okay,
+The second time I talked to George.
 
 [00:35:57] Art Bell:  
-And the third time you got me.
+Okay, and the third time you got me.
 
 [00:35:59] Caller 5:  
 Third time I got you. Is this Art Bell?
@@ -637,7 +637,13 @@ Yes. It was. I mentioned here before that the that it appears from our work that
 Had something to do with lasers, didn't it?
 
 [00:52:03] Edward A. Dames:  
-We thought it had to do with lasers. We thought it had to do with a couple of other things, and we were prepared to build it. Except one thing happened. We found out that all of our work that described this mechanism, and we have tons of work-probably actually two yards, linear yards of remote viewing sessions, 45 minutes to two hours each. It is not describing something that we built. It's describing something that's already on the planet, and this was a great surprise to
+We thought it had to do with lasers. We thought it had to do with a couple of other things, and we were prepared to build it. Except one thing happened. We found out that all of our work that described this mechanism, and we have tons of work-probably actually two yards, linear yards of remote viewing sessions,
+
+[00:52:19] Art Bell:  
+Yes.
+
+[00:52:19] Edward A. Dames:  
+45 minutes to two hours each. It is not describing something that we built. It's describing something that's already on the planet, and this was a great surprise to
 
 [00:52:29] Art Bell:  
 Oh, really?
@@ -1452,13 +1458,16 @@ No, don't. I came and say that cold
 Not equaling evil. Cold equaling without emotion or without without emotions.
 
 [01:48:09] Edward A. Dames:  
-Totally emotional. Completely emotional. I would not put the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I actually didn't establish an association between the term.
+Totally a-emotional. Completely a-emotional. I would not put the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I actually didn't establish an association between the term.
 
 [01:48:39] Art Bell:  
-Well, you know, to a human being, Ed, a cold, beautiful, beautiful intellect, pure intellect, but utterly cold, would be evil. Would would it would seem evil? Because the only thing that gives us, with our intelligence, warmth is our emotion and our heart.
+Well, you know, to a human being, Ed, a cold, beautiful, beautiful intellect, pure intellect, but utterly cold, would be evil. Would would it would seem evil? Because the only thing that gives us, with our intelligence, warmth is our emotion.
+
+[01:49:01] Edward A. Dames:  
+And our heart. Yeah.
 
 [01:49:02] Art Bell:  
-Right. So so so you come up with that word, evil.
+Right. So you come up with that word, evil.
 
 [01:49:08] Edward A. Dames:  
 I didn't make that connection. I was frightened, but I did never made a connection of evil. It's just something I would not want to be around. This thing, when you turn your attention to it, knows you're looking at it. I don't know where it is in time, or but it is sentient and it's real.
@@ -2355,7 +2364,13 @@ Would that sort of be a confirmation or no?
 It may be that I'm not smart enough to understand, or that I just don't have any frame of reference. I don't know what it means.
 
 [02:36:43] Caller 15 (Terry):  
-Okay. All right, my simple man. Okay, thanks a lot.
+Okay. All right.
+
+[02:36:43] Edward A. Dames:  
+I'm a simple man.
+
+[02:36:44] Caller 15 (Terry):  
+Okay, thanks a lot.
 
 [02:36:46] Art Bell:  
 All right, you're very welcome. Yeah, that that that is problem. Things that we have no frame of reference for, are very difficult for you for obvious reasons. I mean, we just it's totally beyond our understanding.

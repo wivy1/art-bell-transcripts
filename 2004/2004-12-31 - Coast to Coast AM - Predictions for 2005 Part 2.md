@@ -2666,7 +2666,19 @@ Lynden, Washington, 3 miles from Canada.
 Excellent. Okay, and you have come to us with a vision of something.
 
 [02:19:26] Caller 40 (Stephen):  
-Yeah. An earthquake, 7.1 magnitude, by January 9th. Sometimes when I make these predictions, I'm like a week. The stuff happens a week after the date that I predicted. But this would be a like a 7.1 earthquake. If you took a line out from the border of Peru and Ecuador, go out to the Galapagos, and then go back into Panama in a triangle, it will occur somewhere in that zone. And of course, it's going to cause a lot of panic in Panama and Colombia. But it won't cause the kind of destruction that we saw in Southeast Asia. But it just will scare a lot of people.
+Yeah. An earthquake, 7.1 magnitude, by January 9th. Sometimes when I make these predictions, I'm like a week. The stuff happens a week after the date that I predicted. But this would be a like a 7.1 earthquake. If you took a line out from the border of Peru and Ecuador, go out to the Galapagos, and then go back into Panama,
+
+[02:19:49] Art Bell:  
+Yes.
+
+[02:19:49] Caller 40 (Stephen):  
+In a triangle,
+
+[02:19:50] Art Bell:  
+Uh-huh.
+
+[02:19:51] Caller 40 (Stephen):  
+It will occur somewhere in that zone. And of course, it's going to cause a lot of panic in Panama and Colombia. But it won't cause the kind of destruction that we saw in Southeast Asia. But it just will scare a lot of people.
 
 [02:20:08] Art Bell:  
 Well, earthquakes sure do that real well. And you believe it to be somewhere near Panama and Colombia. Panama and Colombia to be affected anyway.

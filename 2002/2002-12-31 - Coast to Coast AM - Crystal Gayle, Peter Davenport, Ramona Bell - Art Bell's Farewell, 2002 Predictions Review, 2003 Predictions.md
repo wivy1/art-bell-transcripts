@@ -152,7 +152,13 @@ Yes, I am.
 Uh-huh. All right. I'm going to give you an opportunity to make the number 1 prediction.
 
 [00:32:56] Caller 1 (Jamie):  
-Think it's a doozy here. Okay. I think we'll be announcing a manned mission to Mars.
+Think it's a doozy here.
+
+[00:32:59] Art Bell:  
+Okay.
+
+[00:32:59] Caller 1 (Jamie):  
+I think we'll be announcing a manned mission to Mars.
 
 [00:33:06] Art Bell:  
 Ah, that's a pretty good one. I hope you're right. I hope you're right. You know, I really do. Do you think that if we went to Mars, that the things that Richard C. Hoagland has been observing, the cities that appear to be below the surface, the significance of the face on Mars, other things of that sort, would suddenly be known to the world as a result of a mission to Mars, or would they keep it secret?
@@ -407,7 +413,13 @@ This is Scott. I'm calling out of Oklahoma City, listening on the XM system.
 Okay, Scott. Well, you're going to get make prediction number 4.
 
 [00:53:14] Caller 4 (Scott):  
-I'm glad I got this one in early because I have a feeling other people feel this way too. Okay. What we're about to step into, either with Iraq or with Korea.
+Oh, I'm glad I got this one in early because I have a feeling other people feel this way too.
+
+[00:53:20] Art Bell:  
+Okay.
+
+[00:53:21] Caller 4 (Scott):  
+What we're about to step into, either with Iraq or with Korea.
 
 [00:53:26] Art Bell:  
 Yes.
@@ -617,10 +629,10 @@ I hope so, Art.
 All right,
 
 [01:12:21] Caller 8:  
-This is where I am, and this is where I hope to stay.
+This is where I am, and this is where I hope to stay, yeah.
 
-[01:12:22] Art Bell:  
-Yeah, I understand, and I'm sure you hope the geography remains there, so that can be number 8 is your prediction, my friend.
+[01:12:23] Art Bell:  
+I understand, and I'm sure you hope the geography remains there, so that can be number 8 is your prediction, my friend.
 
 [01:12:29] Caller 8:  
 Yes, sir. Have a good life, Art.
@@ -1915,10 +1927,10 @@ Pretty good. Well, it's been great having you back on my show. Anyway.
 Take care, my friend.
 
 [02:30:39] Caller 30 (Jeff):  
-Bye, then. Bye, bye.
+Bye, then.
 
-[02:30:40] Art Bell:  
-Art builds time machine, huh? Well, I just told him the way it is. I could, I would. First-time caller line, you're on the air. Hello.
+[02:30:39] Art Bell:  
+Bye-bye. Art builds time machine, huh? Well, I just told him the way it is. I could, I would. First-time caller line, you're on the air. Hello.
 
 [02:30:51] Caller 31 (Dane):  
 Hello.
@@ -2002,10 +2014,22 @@ Yes.
 Happy New Year to you and Ramona.
 
 [02:32:39] Art Bell:  
-Thank you. All the best. It is indeed a new year, isn't it? That hasn't really sunk in yet. You know, I'm on the air, but here it is, a new year.
+Thank you.
+
+[02:32:40] Caller 33:  
+All the best. All the best.
+
+[02:32:40] Art Bell:  
+It is indeed a new year, isn't it? That hasn't really sunk in yet. You know, I'm on the air, but here it is, a new year.
 
 [02:32:46] Caller 33:  
-All the best in all of your future endeavors. Thanks for the memories. I'm sure I'm speaking for all of us.
+All the best in all of your future endeavors.
+
+[02:32:48] Art Bell:  
+Thank-
+
+[02:32:48] Caller 33:  
+Thanks for the memories. I'm sure I'm speaking for all of us.
 
 [02:32:51] Art Bell:  
 Thank you.
@@ -2185,13 +2209,19 @@ Hi, Art. I'm calling from Seoul, South Korea.
 Seoul, South Korea. Okay, I'm out of time. So give me one prediction very quickly.
 
 [02:43:22] Caller 38:  
-Military action coming up in the next year. The United States will not achieve its objective
+Military action coming up in the next year. The United States will not achieve its objective.
 
 [02:43:27] Art Bell:  
 In Korea?
 
-[02:43:30] Caller 38:  
-Two places, Korea and Iraq.
+[02:43:29] Caller 38:  
+In two places.
+
+[02:43:31] Art Bell:  
+Two places. Yeah, well-
+
+[02:43:31] Caller 38:  
+Korea and Middle East.
 
 [02:43:32] Art Bell:  
 A lot of people are saying that. All right, my friend, thank you very much. The last call being from Seoul, Korea.

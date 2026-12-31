@@ -234,7 +234,13 @@ You know, a normal contrail. You'll look up in the sky. You'll see a jet. You kn
 Water vapor.
 
 [00:14:18] Richard C. Hoagland:  
-You know, like the width of your hand held out at arms, your fist. You know, you'll see water vapor out the back, and then it disappears. It dissipates. Chemtrails cross the sky. They crisscross. They linger. They expand. They become a haze. They don't dissipate. They're not under any observation normal contrails of jet aircraft. Well, the other day, information came to my attention that in October of 2001, and the reason we all miss this, of course, is because it was in the wake of 9/11. Congressman Dennis Kucinich from Ohio introduced House Resolution 2977 in the first session of the 107th Congress, in which, among other things, he seeks to ban chemtrails. Now, what's important is not that the bill, you know, is been introduced because about only 6% of all bills introduced ever remain into law are. But the fact that in the bill's language, chemtrails are listed by definition as chemical or biological, you know, effluents that are released in the vicinity of human beings.
+You know, like the width of your hand held out at arms, your fist. You know, you'll see water vapor out the back, and then it disappears. It dissipates. Chemtrails cross the sky. They crisscross. They linger. They expand. They become a haze. They don't dissipate. They're not under any observation normal contrails of jet aircraft. Well, the other day, information came to my attention that in October of 2001, and the reason we all miss this, of course, is because it was in the wake of 9/11. Congressman Dennis Kucinich from Ohio introduced House Resolution 2977 in the first session of the 107th Congress, in which, among other things, he seeks to ban chemtrails. Now, what's important is not that the bill, you know, is been introduced because about only 6% of all bills introduced ever are made into law, Art.
+
+[00:15:19] Art Bell:  
+Mm-hmm.
+
+[00:15:19] Richard C. Hoagland:  
+But the fact that in the bill's language, chemtrails are listed by definition as chemical or biological, you know, effluents that are released in the vicinity of human beings.
 
 [00:15:32] Art Bell:  
 Now, I wonder how, Richard, he could put that in there without having some greater basis for belief that something is going on other than people who have been on this program, for example, is that worth investigating? He must know something, eh?
@@ -2235,10 +2241,22 @@ I would say about all animals. You know, frankly, I regard all animals as our te
 Back up, back up a little bit. Why? Why do they beach themselves?
 
 [02:32:32] Penelope Smith:  
-Some of the reasons that they beach themselves in certain areas when they are suffering from diseases, from pollution, or the low-frequency sonar, the different sounds that are being projected into the ocean, is they are trying to communicate, and they communicate this to me. They are trying. They go way out of their way to go on beaches where people will see them, in order to communicate what's happening in the oceans, in order to communicate that we're hurting our environment, we're hurting ourselves, we're hurting the whales, and we need to change. And they do this with great love and great intention, and deliberation. They have councils out there and decide how they're going to reach people. That's you know whales like Humphrey that went up the Sacramento River. Believe me, that was all intentional to reach lots and lots of people. They deliberately tried to reach mass levels of people. They're incredibly conscious beings.
+Some of the reasons that they beach themselves in certain areas when they are suffering from diseases, from pollution, or the low-frequency sonar, the different sounds that are being projected into the ocean, is they are trying to communicate, and they communicate this to me. They are trying. They go way out of their way to go on beaches where people will see them, in order to communicate what's happening in the oceans, in order to communicate that we're hurting our environment, we're hurting ourselves, we're hurting the whales, and we need to change. And they do this with great love and great intention, and deliberation. They have councils out there and decide how they're going to reach people. That's you know whales like Humphrey that went up the Sacramento River. Believe me, that was all intentional to reach lots and lots of people. They deliberately tried to reach mass levels of people.
+
+[02:33:28] Art Bell:  
+Wow.
+
+[02:33:28] Penelope Smith:  
+They're incredibly conscious beings.
 
 [02:33:31] Art Bell:  
-That's something to seriously think about. Wildcard line. Absolutely. One call. I think we have time for wildcard line. You're on the air with Penelope Smith. Hello.
+That's something to seriously think about. Wildcard line.
+
+[02:33:34] Penelope Smith:  
+Absolutely.
+
+[02:33:35] Art Bell:  
+One call I think we have time for. Wildcard line, you're on the air with Penelope Smith. Hello.
 
 [02:33:39] Caller 7:  
 Hi, Art. Hi, Penelope. I have two cats, a male and a female, and they hate each other's guts. I don't know what to do. They're brother and sister. When they were babies, they used to clean each other and sleep together. And now they just you know stay away from each other and fight for my attention over each other.

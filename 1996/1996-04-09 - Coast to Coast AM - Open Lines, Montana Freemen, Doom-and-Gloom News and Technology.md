@@ -403,10 +403,7 @@ What am I hearing in the background there?
 You are hearing a cooling system.
 
 [00:34:36] Art Bell:  
-Well, then it can talk.
-
-[00:34:37] Art Bell:  
-All right, there. That's better. Anyway, where were you headed?
+Well, then it can talk. All right, there. That's better. Anyway, where were you headed?
 
 [00:34:44] Caller 6 (Byron):  
 I hear too many people sit there and try to make excuses for them. People in the past have called you and said, "Oh, it's a witch hunt," and all this, and that's just a bunch of baloney. Got a bunch of crackpots who think they can start writing checks on everybody else's accounts and.
@@ -891,10 +888,10 @@ I wear shoes with. You want to hear? Listen to this. Now listen. Can you hear th
 You wear the Velcro.
 
 [00:56:16] Art Bell:  
-Right, and I now that I think about it, the art of tying my shoe-it's let's see-can I remember vaguely, only vaguely? Yes, a genetic memory, perhaps. Well,
+Right, and I now that I think about it, the art of tying my shoe-it's let's see-can I remember vaguely, only vaguely? Yes, a genetic memory, perhaps.
 
 [00:56:28] Caller 11:  
-I got a second one for you-one that's is equally bad, and this is one that I inflict on myself.
+Well, I got a second one for you-one that's equally bad, and this is one that I inflict on myself.
 
 [00:56:33] Art Bell:  
 All right.
@@ -1211,7 +1208,7 @@ I've been there. I enjoyed it.
 Really?
 
 [01:10:50] Caller 15 (Elizabeth):  
-But I don't think that's how you should spend your entire life, then.
+But I don't think that's how you should spend your entire lifespan.
 
 [01:10:55] Art Bell:  
 Really? Somehow I wouldn't have thought of you fitting into that role very well.
@@ -2468,16 +2465,28 @@ Boy.
 But this guy, you know, his dog won the fight and died later from internal injuries. And then the parting statement of the whole article was, the guy goes, "Yeah, it's pretty tough when you lose a dog. When you have a sport like this, you just really gotta love dogs." And it was just, you know, I don't know if that was artistic license on the part of the writer, but you know, I know how some of these people seem to be. I've known a person that fought dogs here in Louisiana. It's common in some areas. We're still having problems with cockfighting here.
 
 [02:22:17] Art Bell:  
-Well, when I was overseas, they used to have what were called habu mongoose fights, and that's snake and yeah,
+Well, when I was overseas, they used to have what were called habu mongoose fights, and that's snake and-
 
 [02:22:26] Caller 39 (Jim):  
-Okinawa
+Yeah, Okinawa habu, yeah.
 
 [02:22:27] Art Bell:  
-Habu, yeah, yeah, that's right. And I didn't even like those.
+And mong- Yeah, that's right. And I didn't even like those. I-
 
-[02:22:30] Caller 39 (Jim):  
-I just anytime you pit an ass like you know this thing going on with Marty Stouffer right now about the staged animal shows, but anyway, it's a sad thing. If you go to the Miami International Airport right now, you'll find jackrabbits living in that airport, and they are there because they got loose from a crate and they were brought there to train greyhounds with.
+[02:22:31] Caller 39 (Jim):  
+Yeah.
+
+[02:22:31] Art Bell:  
+I just-
+
+[02:22:31] Caller 39 (Jim):  
+Anytime you pit an ass like you know this thing going on with Marty Stouffer right now.
+
+[02:22:36] Art Bell:  
+Mm-hmm.
+
+[02:22:36] Caller 39 (Jim):  
+About the staged animal shows, but anyway, it's a sad thing. If you go to the Miami International Airport right now, you'll find jackrabbits living in that airport, and they are there because they got loose from a crate and they were brought there to train greyhounds with.
 
 [02:22:56] Art Bell:  
 Right, right. I just I couldn't be a part of any of it really.

@@ -95,10 +95,10 @@ So hopefully people will stop sending that out.
 There was this other one that I sent you. It was called the Croc Hunter. It was about Bin Laden. You know when the Croc Hunter goes out and catches Bin Laden and
 
 [00:12:45] Art Bell:  
-I haven't seen it yet. No, I haven't seen it. I'll look for it in my email. I'm getting so much email, you won't believe. Okay,
+I haven't seen it yet. No, I haven't seen it. I'll look for it in my email. I'm getting so much email, you won't believe.
 
 [00:12:51] Caller 2 (Dave):  
-That's basically a wave.
+Okay, that's basically a wave.
 
 [00:12:57] Art Bell:  
 A wave file?
@@ -440,7 +440,13 @@ Hi. My question is really kind of something a little bit different. How come? Wh
 Yeah,
 
 [00:32:59] Caller 9:  
-And save the astronauts. Why can't they do the same thing for an airplane, for the cabin?
+And save the astronauts.
+
+[00:33:02] Art Bell:  
+Yes.
+
+[00:33:02] Caller 9:  
+Why can't they do the same thing for an airplane, for the cabin?
 
 [00:33:05] Art Bell:  
 Well,
@@ -524,7 +530,7 @@ Can I make a suggestion?
 Sure.
 
 [00:34:45] Caller 10:  
-First of all, people who are into the we deserve it syndrome, it has nothing to do with foreign policy. Like you've been saying, these people aren't just out to destroy us. They're out to destroy the West. It's not all of a stone paranoia. Governments around the world are frightened by these people. That's the issue. The issue is a matter of survival. It's not a matter of what whether we deserve it in our foreign policy. These people are beyond negotiation. I would like to make a couple suggestions to you. The first thing is, and I know you probably feel very controversial about this, is that there should be some sort of specially researched prayer session on your show one particular evening that possibly could be linked to radio stations throughout the world that would allow everybody to concentrate in a constructive way on prayer. And there's that doctor whose name escapes me in Arizona, New Mexico, who you probably know; he's a physician. You know who I'm-
+First of all, people who are into the we deserve it syndrome, it has nothing to do with foreign policy. Like you've been saying, these people aren't just out to destroy us. They're out to destroy the West. It's not Oliver Stone paranoia. Governments around the world are frightened by these people. That's the issue. The issue is a matter of survival. It's not a matter of what whether we deserve it in our foreign policy. These people are beyond negotiation. I would like to make a couple suggestions to you. The first thing is, and I know you probably feel very controversial about this, is that there should be some sort of specially researched prayer session on your show one particular evening that possibly could be linked to radio stations throughout the world that would allow everybody to concentrate in a constructive way on prayer. And there's that doctor whose name escapes me in Arizona, New Mexico, who you probably know; he's a physician. You know who I'm-
 
 [00:35:45] Art Bell:  
 I listened and I heard that female officer, and I'll never forget that all my life. So I've heard that, Sergeant.
@@ -812,7 +818,7 @@ The one that stays in my mind is a very dangerous case for me. It was a woman wh
 So not the devil, or-
 
 [00:58:11] Ralph Sarchie:  
-Or no, it's not what we would consider Satan or the devil. We call them devils because they were very high on the hierarchy of angelic spirits prior to them being cast out of heaven.
+No, it's not what we would consider Satan or the devil. We call them devils because they were very high on the hierarchy of angelic spirits prior to them being cast out of heaven.
 
 [00:58:26] Art Bell:  
 Well, what kind of behavior, Sergeant, would lead you to believe that, for example, in this case, and I obviously you're not going to identify, and I don't want you to. But I mean, what kind of behavior would delineate between somebody needing an exorcism and somebody who, you know, perhaps should better be at Bellevue or any number of other answers that would be short of demonic possession?
@@ -1558,7 +1564,7 @@ And I can't say if this actually happened or not because in my life, when it com
 Karl was like a shadow person story in a way, and a lot of things like that seen in the twilight. I don't know. How would you know if you were in throes of obsession, Sergeant? How would you know?
 
 [01:53:01] Ralph Sarchie:  
-Well, you know, you would have to look and see basically how your life has been running. If you've been, you've always had, you know, a steady way about yourself, and you didn't suffer from any kind of mental problem, and all of a sudden you start to get these overwhelmingly powerful thoughts into your mind. You know, I would just start to pray. Basically, the prayer that I would use is the Rosary. It's very powerful, a very powerful prayer, especially in time of trouble. But you know, you would basically want to see if there were other things taking place in your life. Maybe some outward manifestation. It can be where the demonic will skip that stage of infestation and skip all outward manifestations and just attack internally enough to break down. You will. I actually had a case of that nature where it started out as a form of obsession and wound up moving into a full-blown possession. But at that point, you would really have to stop praying and seek somebody's help.
+Well, you know, you would have to look and see basically how your life has been running. If you've been, you've always had, you know, a steady way about yourself, and you didn't suffer from any kind of mental problem, and all of a sudden you start to get these overwhelmingly powerful thoughts into your mind. You know, I would just start to pray. Basically, the prayer that I would use is the Rosary. It's very powerful, a very powerful prayer, especially in time of trouble. But you know, you would basically want to see if there were other things taking place in your life. Maybe some outward manifestation. It can be where the demonic will skip that stage of infestation and skip all outward manifestations and just attack internally enough to break down your will. I actually had a case of that nature where it started out as a form of obsession and wound up moving into a full-blown possession. But at that point, you would really have to stop praying and seek somebody's help.
 
 [01:54:24] Art Bell:  
 Sergeant, what- is Catholicism the only Western religion that recognizes possession of this sort and does exorcism?
@@ -1681,16 +1687,28 @@ Exactly.
 Well, first-time caller line, you're on the air with Sergeant Ralph Sarchie. Hi.
 
 [02:00:39] Caller 14:  
-Yeah. Hi, Art. Listen, I was wondering if the sergeant could briefly touch on the case of the Calvelli. It's something that's a bit sensitive, but if you could touch on that, please. You're in New York City. Yes, the case of the Calvelli.
+Yeah. Hi, Art. Listen, I was wondering if the sergeant could briefly touch on the case of the Calvelli. It's something that's a bit sensitive, but if you could touch on that, please.
+
+[02:00:50] Art Bell:  
+You're in New York City?
+
+[02:00:51] Caller 14:  
+Yes, the case of the Calvelli.
 
 [02:00:53] Art Bell:  
-Are you familiar with that case, Sergeant? The Calvelli?
+Do you- are you familiar with that case, Sergeant?
 
-[02:00:58] Ralph Sarchie:  
-No, I'm not.
+[02:00:55] Ralph Sarchie:  
+The Calvelli? No, I'm not. Could you tell me about it?
 
 [02:00:59] Art Bell:  
-Tell me about it. Caller? What are you talking about? Caller? Oh, he's gone. So I guess we've probably been scammed. It was him, perhaps so. Wildcard line, you're on the air with Sergeant Ralph Sarchie. Hi.
+Caller, what are you talking about? Caller? Oh, he's gone. So I guess-
+
+[02:01:06] Ralph Sarchie:  
+We've probably been scammed.
+
+[02:01:08] Art Bell:  
+It was him, perhaps so. Wildcard line, you're on the air with Sergeant Ralph Sarchie. Hi.
 
 [02:01:14] Caller 15 (Dan):  
 Yeah, hi, Sergeant Ralph. This is Dan in Sacramento. I was curious to I wanted to ask you if you had any experience or if you were if it's possible that people that immerse themselves in heavy metal rock music, like the real dark, negative music. If that's a way to open yourself up to possession or to be oppressed by demonic spirits, and also the other-I think the question was kind of answered-is how people can open themselves up to possession or how it happens.

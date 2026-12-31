@@ -275,13 +275,19 @@ We call that an ice age.
 I've heard about this so-called failsafe. I hope that's right.
 
 [00:34:39] Caller 6 (Patrick):  
-Well, we call that an ice age, and you know, there's there during the more severe ice ages throughout history, there are corresponding core samples that show the magnetic field flip-flopping four or five times within a period of just a few years. And as you know, the Earth stabilizes to its new polarity, and so to tie this all together, I this is just a theory that I've discussed with a few people, or I don't have a lot to back it up, but that HAARP may be an attempt to be able to set up an artificial magnetic field to keep the Earth from freezing over solid.
+Well, we call that an ice age, and you know, there's there during the more severe ice ages throughout history, there are corresponding core samples that show the magnetic field flip-flopping four or five times within a period of just a few years. And as you know, the Earth stabilizes to its new polarity, and so to tie this all together, I this is just a theory that I've discussed with a few people, or I don't have a lot to back it up, but that HAARP may be an attempt to be able to set up an artificial magnetic field to -
+
+[00:35:17] Art Bell:  
+To get us through it.
+
+[00:35:17] Caller 6 (Patrick):  
+Keep the Earth from freezing over solid.
 
 [00:35:18] Art Bell:  
 I got it. All right.
 
 [00:35:19] Caller 6 (Patrick):  
-The ice age survivable.
+Make the ice age survivable.
 
 [00:35:20] Art Bell:  
 I've got it. All right. So HAARP saving our butts from otherwise what would be a rough ride in a magnetic reversal. I don't know. Good, good theory actually with a sound basis behind it, but theory. I don't know, and it could be anything from that to the scientists just can do it, so they're doing it, and they're going to see what happens. These are you know some of the questions that we're going to be asking tonight. I mean, do they really know what is going to happen when they hit the ionosphere with 1 billion watts of power and modulated frequencies designed to actually have a sum and difference and produce a chain reaction in the ionosphere? Do we really know what that's going to do? Probably not. So is it one of those cases where the scientists are just going to go ahead and do it because they can do it and see what happens, or do we really have solid reason to believe it will do some certain specific thing? On the first-time caller line, you're on the air.
@@ -1444,7 +1450,13 @@ Part of some kind of.
 I exaggerate a little, but anyway, affect them mentally profoundly.
 
 [01:37:48] Guy Cramer:  
-At this point, I don't know if profoundly might be the capability that's there. I definitely believe that they could increase the positive ion ratios to overdose these people in positive ions, and that that has a series of psychological detrimental effects on people. It takes the fight out of soldiers. Well, doesn't make them a bunch of blithering idiots though.
+At this point, I don't know if profoundly might be the capability that's there. I definitely believe that they could increase the positive ion ratios to overdose these people in positive ions, and that that has a series of psychological detrimental effects on people. It takes the fight out of soldiers.
+
+[01:38:09] Art Bell:  
+Well -
+
+[01:38:09] Guy Cramer:  
+It doesn't make them a bunch of blithering idiots though.
 
 [01:38:11] Art Bell:  
 Well, ELF very low combinations of frequencies, though, have been shown, haven't they, to do very weird things to biology?
@@ -1825,7 +1837,13 @@ I have testified in front of Congress numerous times.
 Was Guy there for you?
 
 [01:57:51] Joseph A. Resnick:  
-No, Guy wasn't there. I testified in front of Honorable Helen Bentley.
+No, Guy wasn't there. I testified in front of -
+
+[01:57:55] Art Bell:  
+Go ahead -
+
+[01:57:55] Joseph A. Resnick:  
+Honorable Helen Bentley.
 
 [01:57:57] Art Bell:  
 Yes, go ahead, Guy. I'm sorry.
@@ -2032,13 +2050,13 @@ Certainly, an ICBM defense would be considered a weaponization of sorts.
 Well, actually, that's a countermeasure.
 
 [02:05:58] Art Bell:  
-It's
+It's, well -
 
 [02:05:58] Joseph A. Resnick:  
-Well, that's a countermeasure. That's not a weapon.
+That's a countermeasure. That's not a weapon.
 
 [02:06:00] Art Bell:  
-Well -
+Well, that's -
 
 [02:06:00] Joseph A. Resnick:  
 There's a difference between ECMs and CMs.
@@ -2305,10 +2323,10 @@ That's really strange.
 Came in and came out.
 
 [02:19:57] Art Bell:  
-But
+But he -
 
 [02:19:58] Joseph A. Resnick:  
-He probably harped us.
+Probably harped us.
 
 [02:19:59] Art Bell:  
 Okay, so what do you say to that? Is there a classified angle to that, and you can't talk about it?
@@ -2335,10 +2353,10 @@ Let me digress just for a second, Art, with regard to the caller's inquiry and t
 A defensive weapon?
 
 [02:21:45] Joseph A. Resnick:  
-No, it's not a weapon. It's a mechanism.
+No, it's not a weapon. It's a mechanism. It's defense.
 
-[02:21:48] Art Bell:  
-Defense. Hey, it was your word.
+[02:21:49] Art Bell:  
+Hey, it was your word.
 
 [02:21:50] Joseph A. Resnick:  
 No, I.
@@ -2410,7 +2428,7 @@ No, sir. I don't think it's possible.
 And again,
 
 [02:23:15] Joseph A. Resnick:  
-Frequencies, Guy. I don't think the frequency is high enough to do that. With my understanding of the hydrocarbon carboxyl chains and the composition, even as the caller points out, marginal combustion had not taken place. What he's alluding to is the trails and possible contrails and excitation.
+The frequencies, Guy. I don't think the frequency is high enough to do that. With my understanding of the hydrocarbon carboxyl chains and the composition, even as the caller points out, marginal combustion had not taken place. What he's alluding to is the trails and possible contrails and excitation.
 
 [02:23:33] Art Bell:  
 Yes.
@@ -2434,10 +2452,34 @@ And in 25 years, I have not seen or been able to reduce to practice in any of th
 How compartmentalized is the whole HAARP project?
 
 [02:24:45] Joseph A. Resnick:  
-Art, let me speak to this, Guy if I might just for a minute. Guy has some insights into this too. I've mentioned a number of times the various agencies. There's got at my last count there were 13 agencies involved in this, so it's compartmentalized. For example, years ago I was working on a project, and I think I talked about this earlier. By the time I realized what I was doing, it was already exactly and declassified, and it was like the Oldsmobile.
+Art, let me speak to this, Guy if I might just for a minute. Guy has some insights into this too. I've mentioned a number of times the various agencies. There's got at my last count there were 13 agencies involved in this, so it's compartmentalized. For example, years ago I was working on a project, and I think I talked about this earlier. By the time I realized what I was doing -
+
+[02:25:09] Art Bell:  
+Mm-hmm.
+
+[02:25:10] Joseph A. Resnick:  
+It was already -
+
+[02:25:11] Art Bell:  
+Exactly.
+
+[02:25:11] Joseph A. Resnick:  
+Gone and declassified, and it was like -
+
+[02:25:13] Art Bell:  
+Right.
+
+[02:25:14] Joseph A. Resnick:  
+The Oldsmobile.
 
 [02:25:14] Art Bell:  
-Right, right.
+Right.
+
+[02:25:15] Joseph A. Resnick:  
+Gone.
+
+[02:25:15] Art Bell:  
+Right.
 
 [02:25:16] Joseph A. Resnick:  
 So you know, if it is something happen, if it does exist now, in 10 years, it's you know you'll find it in Kmart. Way it happens.
@@ -2709,6 +2751,9 @@ I used to operate a phased array radar, and I wanted to know the definition of p
 [02:37:02] Art Bell:  
 Okay. Anybody want to tackle the definition of phased array?
 
+[02:37:05] Joseph A. Resnick:  
+Guy?
+
 [02:37:06] Guy Cramer:  
 No, go ahead, Joe.
 
@@ -2842,13 +2887,19 @@ You would upset. You may cause an electrical anomaly to occur. I don't think tha
 Well, at 3 billion watts,
 
 [02:44:52] Joseph A. Resnick:  
-That's assuming. No, the question was an operation was not an operational system. The question was flying over the phased array network.
+That's assuming. No, the question was an operation was not an operational system. The question was flying over the phased array -
+
+[02:45:01] Art Bell:  
+Uh-huh.
+
+[02:45:01] Joseph A. Resnick:  
+Network.
 
 [02:45:02] Art Bell:  
 Well, they do, in fact, as Guy mentioned, have a.
 
 [02:45:06] Joseph A. Resnick:  
-There's an no-fly zone.
+There's a no-fly zone.
 
 [02:45:08] Art Bell:  
 Yes, and if a plane we're speculating, if a plane did go through it, what the actual physical effect upon the airplane would be? And I thought the term "fry" under these conditions might not be all that far from what would happen. You have a disagreement, you two, on this. You don't like the word "fry," Doctor.

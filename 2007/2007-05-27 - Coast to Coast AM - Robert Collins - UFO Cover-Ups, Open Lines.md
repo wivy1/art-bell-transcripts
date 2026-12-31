@@ -1185,7 +1185,7 @@ Yeah, got severely burned by the radiation from that thing. That was supposedly 
 Okay, so you actually know though how the anti-gravity systems work.
 
 [01:16:51] Robert Collins:  
-Well, this goes back to the latest in what's going on in the world of physics, and then what the sources are telling me, and I compare what the sources are telling me with what's going on in physics. And right now, the source they're saying that superconducting capacitors or superconducting currents, and the superconducting currents are used for deep space and superconducting capacitor configurations are used for the atmospheres of planets.
+Well, accord- This goes back to the latest in what's going on in the world of physics, and then what the sources are telling me, and I compare what the sources are telling me with what's going on in physics. And right now, the source they're saying that superconducting capacitors or superconducting currents, and the superconducting currents are used for deep space and superconducting capacitor configurations are used for the atmospheres of planets.
 
 [01:17:21] Art Bell:  
 Okay, to maneuver in atmosphere.
@@ -1356,13 +1356,19 @@ The documents were.
 Is that what you're referring to?
 
 [01:30:09] Robert Collins:  
-The drawings.
+The drawings? No,
 
 [01:30:10] Art Bell:  
-No,
+Yes.
 
 [01:30:10] Robert Collins:  
-The drawings in the book are official drawings from Wright-Patt. Okay. They are official Air Force drawings.
+The drawings in the book are official drawings from Wright-Patt.
+
+[01:30:14] Art Bell:  
+Okay.
+
+[01:30:14] Robert Collins:  
+They are official Air Force drawings.
 
 [01:30:16] Art Bell:  
 All right, and you're really certain of that?

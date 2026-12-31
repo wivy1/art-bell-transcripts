@@ -1808,7 +1808,7 @@ Yeah, I'm just I'm so uptight. I'm ready just to strangle somebody at all times.
 I understand.
 
 [01:57:50] Caller 35:  
-And you know, and then you know, I've been listening to people on the radio yesterday. I mean, I'm just screaming at the radio because this lady was on there saying, "How dare!" Well, Hillary Clinton was there on the steps in New York, and she was blah blah blah. And where the heck was Bush? Ah, here he was zigzagging all over the country and not, you know, coming to New York where he should have been, and or back at the White House. She was saying, "You know, it's like, what you want?"
+And you know, and then you know, I've been listening to people on the radio yesterday. I mean, I'm just screaming at the radio because this lady was on there saying, "How dare!" Well, Hillary Clinton was there on the steps in New York, and she was blah blah blah. And where the heck was Bush? Ah, here he was zigzagging all over the country and not, you know, coming to New York where he should have been, and or back at the White House. She was saying, "You know, it's like, what? You want him to be-"
 
 [01:58:19] Art Bell:  
 Well, dear listener,
@@ -1820,7 +1820,13 @@ You want him to be a sitting duck.
 Yeah, every belly button has an opinion.
 
 [01:58:24] Caller 35:  
-I know. I mean, you know, but it's like he shouldn't be a sitting duck. You know what? Zigzag him around. He is the president. You think this country's in turmoil right now? Just think what it'd be like if we didn't have a leader.
+I know. I mean,
+
+[01:58:25] Art Bell:  
+Right.
+
+[01:58:25] Caller 35:  
+You know, but it's like he shouldn't be a sitting duck. You know what? Zigzag him around. He is the president. You think this country's in turmoil right now? Just think what it'd be like if we didn't have a leader.
 
 [01:58:35] Art Bell:  
 I'm worried about him going to New York. To New York later today.
@@ -1904,10 +1910,16 @@ I wanted to say a couple things. First of all, just like that caller said in Sau
 Well, I do think that our country propagandizes its own people like every other country in the world. However, I think those probably were legitimate pictures of the news reaching the Palestinians, or at least some of them. Now, whether it should have been run again and again and again, and whether it's really representative of you know a whole West Bank celebration or not, that's another question.
 
 [02:02:44] Caller 37 (Bob):  
-Okay, and if I may just also address, I know that there's probably many listeners that you have that are Arab Americans, and I've heard a couple callers the last few nights calling and saying whether they're Arab Americans and saying I don't know, you know, how whether or not I what I can say or how I should act. Some of them are scared, and I've heard Americans saying that you know they don't really know what to explain to their children that are maybe noticing that Arab American children are being made fun of or threatened in school. They don't really know how to explain it to them because they have these same feelings themselves. I would just say that if I was an Arab American, the only advice I could give would be that if somebody is beginning to give you a hard time or a whole group, if you were in fact born here, I would just you know lift my chin up and open your eyes at them and say I was born here, and leave it at that, and that should send the message. And if you were not born here, then you can equally say I love this country, and if that doesn't send the message to them, you know then they really are blinded. But
+Okay, and if I may just also address, I know that there's probably many listeners that you have that are Arab Americans, and I've heard a couple callers the last few nights calling and saying whether they're Arab Americans and saying I don't know, you know, how whether or not I what I can say or how I should act. Some of them are scared, and I've heard Americans saying that you know they don't really know what to explain to their children that are maybe noticing that Arab American children are being made fun of or threatened in school. They don't really know how to explain it to them because they have these same feelings themselves. I would just say that if I was an Arab American, the only advice I could give would be that if somebody is beginning to give you a hard time or a whole group, if you were in fact born here, I would just you know lift my chin up and open your eyes at them and say I was born here, and leave it at that, and that should send the message. And if you were not born here, then you can equally say I love this country, and if that doesn't send the message to them, you know then they really are blinded.
 
 [02:03:47] Art Bell:  
-Some yes, but they probably are. In other words, if they're taking that tact in the first place, then they probably are blinded, or they wouldn't be doing that in the first place. You know, it's an irrational action born of frustration and anger and ignorance.
+Well, some- but some- yes, but they probably are.
+
+[02:03:50] Caller 37 (Bob):  
+Hmm.
+
+[02:03:50] Art Bell:  
+In other words, if they're taking that tact in the first place, then they probably are blinded, or they wouldn't be doing that in the first place. You know, it's an irrational action born of frustration and anger and ignorance.
 
 [02:04:03] Caller 37 (Bob):  
 Yeah, this is true. And finally, if I could just take another moment, I want to express that it's true that the rest of the world is dealing with this same problem that we are, and has been for a while. And I think we have their support of major nations that maybe wouldn't have supported us in the past. For example, Russia has been concerned for a long time about terrorism on the Kremlin coming from Bin Laden, and China itself actually has actually resorted to recognizing the Taliban and signed an economic agreement with them only about two weeks ago. For the only reason, to do the only reason that they did that was because they found out that the Muslim separatists in the Xinjiang province of China were training in Bin Laden's camps in Afghanistan and Pakistan, and they didn't know how else to deal with it. But now they're going to be able to join us and Russia and other countries, and we'll see what happens, right?
@@ -2068,7 +2080,7 @@ Yes.
 You know, there's some obvious things. I mean, all of us commented to ourselves, "Man, that thing is a sore thumb," and someone's going to fly a plane into it. I mean, I said that in 1977, and here's my point.
 
 [02:31:11] Art Bell:  
-Yeah, I don't understand your point. I mean,
+Yeah, I don't understand your point. I mean, you may-
 
 [02:31:13] Caller 40:  
 Well, my point is that my point is this: that I mean, it was obvious to us that that thing was a sore thumb, and you know what? We didn't.
@@ -2149,10 +2161,10 @@ Oh, I already have one. It's called a driver's license. So I don't need a nation
 I think they have something a little more secure in mind.
 
 [02:35:19] Caller 42 (Marcus):  
-I would.
+I would-
 
 [02:35:21] Art Bell:  
-You would want.
+You would what?
 
 [02:35:21] Caller 42 (Marcus):  
 No, no, I'd be totally against that.
@@ -2398,7 +2410,19 @@ When you say, I'd like to define this. When you say bomb a country, what does th
 Go after every bit of communication they have, their fuel lines, everything that keeps the government running, that keeps the country running. So the government and the heads of it will say, you know, we can't afford to have you here. Look what they'll do if they know you're here.
 
 [02:45:16] Art Bell:  
-Good, I'm with you all the way. With you all the way. Infrastructure, baby, take it out. Those who actually did this, take them out and don't bring them back unnecessarily for court. If this is war, then as they killed so many of us, I have no compunction about going over there and shooting them dead, deader than doorknails, and then take out the infrastructure of the country that's been harboring them. I have no problem with that. The only time and moment I have a problem is people who keep saying we need another Nagasaki or Hiroshima. In other words, bombing civilian population. We don't need to do that.
+Good, I'm with you all the way. With you all the way. Infrastructure, baby, take it out. Those who actually did this,
+
+[02:45:20] Caller 47 (Raymond):  
+Communications, everything.
+
+[02:45:21] Art Bell:  
+Take them out and-
+
+[02:45:23] Caller 47 (Raymond):  
+Right.
+
+[02:45:23] Art Bell:  
+Don't bring them back unnecessarily for court. If this is war, then as they killed so many of us, I have no compunction about going over there and shooting them dead, deader than doorknails, and then take out the infrastructure of the country that's been harboring them. I have no problem with that. The only time and moment I have a problem is people who keep saying we need another Nagasaki or Hiroshima. In other words, bombing civilian population. We don't need to do that.
 
 [02:45:51] Caller 47 (Raymond):  
 I can't support that. Yeah, I can't support that either. I think you're 100% right.

@@ -800,7 +800,7 @@ I'm in Las Vegas.
 Las Vegas, all right.
 
 [00:40:20] Caller 1:  
-Yep I just am fascinated that you have a Jesse on the show tonight Junior it's beautiful and I was just wondering when he handled any of that material Did he get a hold of any soft materials, and did he get sick later, him or his deck?
+Yep, I just am fascinated that you're having Jesse on the show tonight, Junior. It's beautiful and I was just wondering when he handled any of that material Did he get a hold of any soft materials, and did he get sick later, him or his deck?
 
 [00:40:37] Art Bell:  
 All right, that's good. Did anybody get ill, or any any anything at all unusual that you would attribute to the handling of that material?
@@ -815,10 +815,10 @@ The again going back to that material, the anomalous material that seemed to sna
 Yeah, not at the time. You know, this only years later when they started, you know, when people started coming out talking about this, did that attribute become known to me? Oh, I did do remember that my dad saying that he had one of his men take a sledgehammer and try to indent a larger piece of the metal and couldn't even scratch it.
 
 [00:41:46] Art Bell:  
-Of the of the very light aluminum, line. Yes,
+Of the of the very light aluminum, line.
 
 [00:41:49] Jesse Marcel Jr.:  
-I remember him saying that. But as far as the metal with the memory, I don't recall. I remember seeing anything like that, but I heard other people talk about that, but not for years after this.
+Yes, I remember him saying that. But as far as the metal with the memory, I don't recall. I remember seeing anything like that, but I heard other people talk about that, but not for years after this.
 
 [00:42:00] Art Bell:  
 So it's possible that that was myth.
@@ -2745,7 +2745,7 @@ Yes, I thought that was very sad.
 Gratitude for you.
 
 [02:15:42] Caller 24:  
-Right, but there's like 10 different snapshots. There's a panorama, a map of Florida, Moon Fountain, Nine Ton Gate, Polaris Telescope, Part Shaped Table, Giant Obselis, Mars, Saturn, and Crescent Bedroom and Bath, and Sundial. And it was very strange because he lived, you know, the Sundial. They said that that's the way he lived. He was like from the Dark Ages or something.
+Right, but there's like 10 different snapshots. There's a panorama, a map of Florida, Moon Fountain, Nine Ton Gate, Polaris Telescope, Heart-Shaped Table, Giant Obselis, Mars, Saturn, and Crescent Bedroom and Bath, and Sundial. And it was very strange because he lived, you know, the Sundial. They said that that's the way he lived. He was like from the Dark Ages or something.
 
 [02:16:08] Art Bell:  
 Well, there are a lot of things we don't understand.

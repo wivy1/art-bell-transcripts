@@ -830,7 +830,13 @@ Right. Well, yeah.
 Now I think that there is something out on the other side of physical death, but I'm not absolutely positive. Are you?
 
 [00:37:30] Caller 9 (Marianne):  
-Yes, I've heard. I've heard from them.
+Yes, I've heard-
+
+[00:37:30] Art Bell:  
+How?
+
+[00:37:31] Caller 9 (Marianne):  
+I've heard from them.
 
 [00:37:32] Art Bell:  
 How?
@@ -1453,7 +1459,7 @@ There's nothing obvious about them exactly.
 No. Yes. But there are a couple of things that I've been told, or that I've heard from them, that are sort of germane to what we're talking about right now.
 
 [01:17:47] Art Bell:  
-Not every encounter you've had. You've had a recent one, haven't you?
+Not every encounter you've had, particu- You've had a recent one, haven't you?
 
 [01:17:51] Whitley Strieber:  
 Well, I'm going to try to talk about it later tonight. It happened on June the 6th.

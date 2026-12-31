@@ -911,19 +911,25 @@ We're in the golden age. When the suns are at their farthest points from each ot
 Where does God fit into this, Jason?
 
 [02:05:01] Jason Martell:  
-Well, you know, God is that's a little bit higher level topic than you know I would have any data, but I think
+Well, you know, God is that's a little bit higher level topic than you know I would have any data, but I think where
 
 [02:05:09] Art Bell:  
-Oh I know, but I just couldn't resist. I'm sorry.
+Oh, I know, but I just
 
-[02:05:12] Jason Martell:  
-Yeah, that's right.
+[02:05:10] Jason Martell:  
+Yeah.
+
+[02:05:10] Art Bell:  
+Couldn't resist. I'm sorry.
+
+[02:05:11] Jason Martell:  
+It's cool. Yeah, that's fine.
 
 [02:05:13] Art Bell:  
 You mentioned God, and we're talking about these giant cycles, and I'm just wondering where God would fit in. I don't necessarily expect an answer, but
 
 [02:05:21] Jason Martell:  
-I have an answer for you. But I think my answer is again relying on our current sciences available, as well as a little, you know, slice of faith. I think that the gods and things that are referenced in our current Bible and various texts, you know, most other cultures don't just speak of a god; they speak of gods. Even the Hebrew Bible, gods. So I think what we're looking at is all these ancient cultures that we revere now: Egyptians, Mayans, Toltecs, Mesopotamia. They're all speaking of a time when they got to interact with what they considered to be godlike beings. We don't have any of that now, and so we only look at a level higher than what these beings probably were to the actual one God. There is a wonderful Sumerian tale that explains the Anunnaki's view of God, and the Anunnaki themselves explain to the Sumerians: we believe in a one God, and we call it the Father of all creation. And I kind of like that; it's a nice phrase.
+Well, I have an answer for you. But I think my answer is again relying on our current sciences available, as well as a little, you know, slice of faith. I think that the gods and things that are referenced in our current Bible and various texts, you know, most other cultures don't just speak of a god; they speak of gods. Even the Hebrew Bible, gods. So I think what we're looking at is all these ancient cultures that we revere now: Egyptians, Mayans, Toltecs, Mesopotamia. They're all speaking of a time when they got to interact with what they considered to be godlike beings. We don't have any of that now, and so we only look at a level higher than what these beings probably were to the actual one God. There is a wonderful Sumerian tale that explains the Anunnaki's view of God, and the Anunnaki themselves explain to the Sumerians: we believe in a one God, and we call it the Father of all creation. And I kind of like that; it's a nice phrase.
 
 [02:06:26] Art Bell:  
 I kind of like it too. Well, we do have the Grays. Maybe. What is your view, by the way, on that? Are we being currently visited, in your view?
@@ -1655,8 +1661,8 @@ I got a quick question. I'm curious about the pyramids, and could we not combine
 [02:58:31] Jason Martell:  
 Electromagnetic pulse?
 
-[02:58:33] Caller 17 (Greg):  
-Yeah, love the white noise. The recordings of the white noise in Egyptian pyramids.
+[02:58:31] Caller 17 (Greg):  
+The white noise. Yeah, love the white noise. The recordings of the white noise in Egyptian pyramids.
 
 [02:58:37] Jason Martell:  
 Oh, huh. So you're saying could we start to like detect resonance?
@@ -1746,13 +1752,22 @@ Hi, Art. It's great to hear your voice again after all these years.
 Thank you.
 
 [03:05:40] Caller 21 (Ron):  
-You're welcome. My question is, whatever happened to Hale-Bopp? I know it came through. I watched it in the summer of '97, just as clear as a bell with the two wings, and it did bear a striking resemblance to the glyph of Nibiru that was in Sitchin's books, and I read them all, and I just wondered, whatever happened to that planet? Where did it go? I mean, that we should have seen it on its return. Yeah, the comet. We should have seen it return on its return.
+You're welcome. My question is, whatever happened to Hale-Bopp? I know it came through. I watched it in the summer of '97, just as clear as a bell with the two wings, and it did bear a striking resemblance to the glyph of Nibiru that was in Sitchin's books, and I read them all, and I just wondered, whatever happened to that planet? Where did it go? I mean, that, it, we should have seen it
+
+[03:06:09] Art Bell:  
+Comet.
+
+[03:06:09] Caller 21 (Ron):  
+On its return. Yeah, the comet. We should have seen it return on its return, as it
 
 [03:06:14] Art Bell:  
-As it's got a longer return time than that, I believe.
+I think it's got a longer return time than that, I believe.
 
 [03:06:17] Jason Martell:  
 Right.
+
+[03:06:17] Art Bell:  
+Jason, do you
 
 [03:06:18] Jason Martell:  
 Yeah, I think, sir. Again, I'm not accurate, but I would say that Nibiru, excuse me, Hale-Bopp's comet was similar to Nibiru in that it was very elongated, and it's probably not going to come around into the inner part of our solar system for a very long time. Let's say it's on a 3,600-year comparable orbit to Nibiru.

@@ -278,7 +278,19 @@ Yes, I did, and I was trying to find some correlations in prophecy. The thing th
 Well, I call that active when somebody says, "Look, I have three separate high-level sources. Sources so high that if you heard the names, they're household names." You know, if you study this sort of thing at all, you would know these people immediately. Those are big people, and if three people separately have said, "Look, we have received extraterrestrial signals, and the information is being held back," that's a big story, John. That's a really big story.
 
 [00:45:55] John Hogue:  
-It's the story of the 21st century, yeah. In many regards, and strangely foreseen, some of the questions you were asking him about what, why would they suppress it? Why would they withhold it? I think that there's a struggle going on behind the scenes where many groups of people, both extraterrestrial and terrestrial, that belong to what are called esoteric groups, like the Ashoka Nine and other groups, the Illuminati, many names bandied about out there. There's a shadow government or a shadow world of power seekers and brokers that are trying to figure out how they can transfer what was basically a national centric version of this kind of pulling the strings behind the backs of us to an international and intergalactic form of doing this, and they're still trying to work it out. And the last thing they need to have happen is some other person from some other source suddenly spring on them the revelation, spring on the world that there's another life source out of there, out in space. And if that were to happen, there's two prophets of the 20th century, very, very different people, made a similar prediction in their reflections about extraterrestrial life that if it was discovered overnight, and they both believed fervently that it was true and it would be discovered. But they said when that would happen overnight, the human race would stop squabbling and fighting its little childish problems and unite. And one of those men was the scientist and futurist Arthur C. Clarke. Ironically, the other was Adolf Hitler.
+It's the story of the 21st century.
+
+[00:45:58] Art Bell:  
+Yeah.
+
+[00:45:58] John Hogue:  
+In many regards, and strangely foreseen, some of the questions you were asking him about what, why would they suppress it? Why would they withhold it?
+
+[00:46:09] Art Bell:  
+Yes.
+
+[00:46:11] John Hogue:  
+I think that there's a struggle going on behind the scenes where many groups of people, both extraterrestrial and terrestrial, that belong to what are called esoteric groups, like the Ashoka Nine and other groups, the Illuminati, many names bandied about out there. There's a shadow government or a shadow world of power seekers and brokers that are trying to figure out how they can transfer what was basically a national centric version of this kind of pulling the strings behind the backs of us to an international and intergalactic form of doing this, and they're still trying to work it out. And the last thing they need to have happen is some other person from some other source suddenly spring on them the revelation, spring on the world that there's another life source out of there, out in space. And if that were to happen, there's two prophets of the 20th century, very, very different people, made a similar prediction in their reflections about extraterrestrial life that if it was discovered overnight, and they both believed fervently that it was true and it would be discovered. But they said when that would happen overnight, the human race would stop squabbling and fighting its little childish problems and unite. And one of those men was the scientist and futurist Arthur C. Clarke. Ironically, the other was Adolf Hitler.
 
 [00:47:43] Art Bell:  
 Adolf Hitler. John, I was going to ask you before you just said that if there was anything at all, since you're such a student of Nostradamus, that he had said that in reflection of, for example, the first hour's news, that in reflection would hint at what we just heard.
@@ -632,7 +644,7 @@ So, so what what could be learned from this? I mean, you know, I'm sorry that I 
 All right, buddy. Well, listen. You've scared the hell out of me.
 
 [01:56:12] John Hogue:  
-They they learned it.
+They learned it.
 
 [01:56:13] Art Bell:  
 So-
@@ -767,10 +779,10 @@ This is Irish. I'm on the island of Hawaii.
 Oh yes, hi from island to island. Welcome.
 
 [02:11:52] Caller 4 (Irish):  
-Okay, thank you very much. First off, you don't go to the west of the Rockies often enough. You're George. You George, you need to push us aside.
+Okay, thank you very much. First off, you don't go to the west of the Rockies often enough, you or George. You need to push us aside. Second thing-
 
 [02:12:02] Art Bell:  
-Well, here you are. Actually, did you say you're in Hawaii?
+No, well, here you are. Actually, did you say you're in Hawaii?
 
 [02:12:08] Caller 4 (Irish):  
 I'm on the island of Hawaii.
@@ -905,7 +917,13 @@ Hello. Good morning, Art.
 Morning, sir. We don't have a lot of time before the break. So fire away.
 
 [02:19:08] Caller 6:  
-It's an honor. Hello, John. Hello. I wanted to know if you have the opinion that should there be a nuclear conflagration as a result of this next war that we are currently, I guess, beginning, that do you believe that there would be any kind of divine intervention or even alien intervention as there has been perhaps in the past?
+It's an honor. Hello, John.
+
+[02:19:10] John Hogue:  
+Hello.
+
+[02:19:10] Caller 6:  
+I wanted to know if you ha- are of the opinion that should there be a nuclear conflagration as a result of this next war that we are currently, I guess, beginning, that do you believe that there would be any kind of divine intervention or even alien intervention as there has been perhaps in the past?
 
 [02:19:29] John Hogue:  
 I would simply say that it's certainly the wish of the way we're programmed not to take care of ourselves and be responsible for ourselves as a civilization. That is certainly a deep urge we have to have somebody save us from ourselves. But my view is that when faced with these disasters, we will have to face it ourselves and fix it ourselves and find whatever's divine intervention that's already latent in our sleeping hearts.
@@ -922,7 +940,7 @@ Yeah, man, that's it. All right, John, hold on. We're approaching the bottom of 
 Once again, John Hogue. John Michael from Los Angeles, California, notes oftentimes psychics will predict things of a personal nature, with the caveat that they can be changed due to our choices. However, the predictions from Nostradamus seem to be etched in stone. I'm wondering what John feels about society's ability to change what otherwise may be.
 
 [02:22:46] John Hogue:  
-Well, it only appears like it's in stone. It's it a lot of things in Nostradamus. If you look at the whole length and breadth of his many prophecies, show alternative futures. A lot of the ones that don't seem to go anywhere have fragments of images that look like something that happened, but not quite. Sample is his prophecy about the spread of Nazism throughout the German towns and principalities at this time, he included Switzerland into it. He talked about the Anschluss in Austria, but he included Switzerland. And so, if you study it, you realize that there was a very strong Nazi party representation in the German cantons of Switzerland, who almost joined in with the Austrians into the Greater Reich, but they decided not to. So there's an example of something that sounds like it could have happened, but it didn't. And after 30 years of studying Nostradamus, I've actually found more opportunities for alternative futures in his prophecies than the ones that we so mechanically fulfill.
+Well, it only appears like it's in stone. It's it a lot of things in Nostradamus. If you look at the whole length and breadth of his many prophecies, show alternative futures. A lot of the ones that don't seem to go anywhere have fragments of images that look like something that happened, but not quite. Example is his prophecy about the spread of Nazism throughout the German towns and principalities at this time, he included Switzerland into it. He talked about the Anschluss in Austria, but he included Switzerland. And so, if you study it, you realize that there was a very strong Nazi party representation in the German cantons of Switzerland, who almost joined in with the Austrians into the Greater Reich, but they decided not to. So there's an example of something that sounds like it could have happened, but it didn't. And after 30 years of studying Nostradamus, I've actually found more opportunities for alternative futures in his prophecies than the ones that we so mechanically fulfill.
 
 [02:23:55] Art Bell:  
 Yeah, well, let's hope there's an alternative to what we seem to be facing right now. West of the Rockies, you're on the air with John Hogue.
@@ -931,7 +949,7 @@ Yeah, well, let's hope there's an alternative to what we seem to be facing right
 Yes. Good evening, John. Good evening, Art. I'm calling from Anchorage, Alaska. My name is Terry, and we don't worry about predictions up here. We just take care of ourselves, and I think Art knows that. But I have a comment, you know, about the American Party. I think there's a lack of energy called voter energy in our great democracy at work here. But I have a question concerning the radical portion of Islam. You know, when it comes to the all the various religions in the world, it seems like in one phase or another they have they had to deal with the radical element at one time, and within Islam, that radical faction has never really been dealt with by the members of that religion, and do you see anything in the future, John, for them sort of taking care of themselves as far as that religion goes?
 
 [02:24:58] John Hogue:  
-Yeah, yeah, I do. I think that it may take 30 years. It may take exhaustive war and self destruction of a lot of things. I think that element is in all religions. It's there is a movement as strong in Christianity that that is seeing. In fact, in the last week, a lot of evangelical speakers are absolutely livid and happy about the fact that it looks like the apocalypse is around the corner. I have, in my own contacts in Islam, seen people as bright-eyed about doomsday on their side too, and in the middle of all that are a lot of good, moderate people who just who want to try to understand the mystery in the guides that it's been given to them, either through Jesus or Muhammad. And eventually, what's going to happen? They're going to be like that Richard Nixon silent majority. Eventually, with all the trouble and stuff, that voter apathy, that that religious apathy will finally get busted, and the impatience to change will happen, and the radicals on both sides will be hosed down, so to speak.
+Yeah, yeah, I do. I think that it may take 30 years. It may take exhaustive war and self destruction of a lot of things. I think that element is in all religions. It's there is a movement as strong in Christianity that that is seeing. In fact, in the last week, a lot of evangelical speakers are absolutely livid and happy about the fact that it looks like the apocalypse is around the corner. I have, in my own contacts in Islam, seen people as bright-eyed about doomsday on their side too, and in the middle of all that are a lot of good, moderate people who just who want to try to understand the mystery in the guise that it's been given to them, either through Jesus or Muhammad. And eventually, what's going to happen? They're going to be like that Richard Nixon silent majority. Eventually, with all the trouble and stuff, that voter apathy, that that religious apathy will finally get busted, and the impatience to change will happen, and the radicals on both sides will be hosed down, so to speak.
 
 [02:26:07] Art Bell:  
 Yeah, I hope it's not before we're all all the rest of us are hosed down. First-time caller line, you're on the air with John Hogue. Hello.

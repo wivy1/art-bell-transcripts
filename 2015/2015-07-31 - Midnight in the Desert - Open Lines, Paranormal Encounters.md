@@ -2073,10 +2073,10 @@ Hello, Art. Hi, this is James. How are you doing tonight, sir?
 Very well, thank you.
 
 [01:41:55] Caller 18 (James):  
-Oh, Art, I've been waiting to talk to you for quite some time.
+Oh, Art, I've been wanting to talk to you for quite some time.
 
-[01:42:01] Art Bell:  
-Oh. Oh, you are there.
+[01:42:00] Art Bell:  
+Uh-oh. Oh, you are there.
 
 [01:42:04] Caller 18 (James):  
 Yes, sir.
@@ -2410,7 +2410,7 @@ Out of the bay, out of the water.
 Out of the water, and it was this really large, green yellowish light, and I was like, "What in the world is that?" And as it came up, you could see kelp dripping on the sides of it, because we're Monterey Bay has lots of kelp in it.
 
 [01:57:37] Art Bell:  
-Oh yes, was this like a metallic object? How big was it?
+Oh yes, was this like a metallic object? How big was it? Describe it.
 
 [01:57:42] Caller 21 (Joy):  
 All I could see was the light at that point.

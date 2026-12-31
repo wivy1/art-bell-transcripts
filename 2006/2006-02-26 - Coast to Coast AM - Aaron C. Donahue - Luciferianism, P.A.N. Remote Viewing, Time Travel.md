@@ -680,7 +680,13 @@ That's correct. And recently, I did it in Japan for 10 days in a row.
 In Japan.
 
 [00:52:49] Aaron C. Donahue:  
-Yes, in Japan. In other words, I'm doing it from a remote location. In this case, California, over 3,000 miles away. I hit 11 lotteries in a row. A specific lottery. Here's the interesting thing.
+Yes, in Japan. In other words, I'm doing it from a remote location. In this case, California, over 3,000 miles away. I hit 11 lotteries in a row. A specific lottery.
+
+[00:53:01] Art Bell:  
+You're a-
+
+[00:53:01] Aaron C. Donahue:  
+Now, here's the interesting thing.
 
 [00:53:02] Art Bell:  
 You're a dead man.
@@ -1040,7 +1046,13 @@ That's a great question. In fact, to talk about this last segment, I'm by the wa
 That's non-locality. That's the basis of remote viewing, right?
 
 [01:17:38] Aaron C. Donahue:  
-It can be. It depends on who's teaching this. For me, no, because I feel that there's so much more to this, and PAN explains it. As you do it, as you learn PAN, you understand the limitations of remote viewing. Okay. In PAN, we're looking at the mind is an actual time machine because you see in remote viewing you're locked 99% of the time into historical sources of information.
+It can be. It depends on who's teaching this. For me, no, because I feel that there's so much more to this, and PAN explains it. As you do it, as you learn PAN, you understand the limitations of remote viewing.
+
+[01:17:54] Art Bell:  
+Okay, then-
+
+[01:17:55] Aaron C. Donahue:  
+In PAN, we're looking at the mind is an actual time machine because you see in remote viewing you're locked 99% of the time into historical sources of information.
 
 [01:18:03] Art Bell:  
 Right.
@@ -1223,7 +1235,7 @@ The mark of the beast. That that will be upon us. How quickly?
 Well, again, we are in the age of this right now, and expect it very, very soon. Again.
 
 [01:29:05] Art Bell:  
-Well, I mean, you work-you work with numbers, right? So you ought to know when that one's.
+Well, I mean, you work-you work with numbers, right? So you ought to know when that one's coming up.
 
 [01:29:10] Aaron C. Donahue:  
 I do, Art. I do, and I know dates, and I don't want to give them out right now. That's for a future show, a future time, not now. Right now, I'm instructed to tell this, not that. And you'll understand why after the show. In the next few months, you understand why, because you see, if you know a good thing, the ethics of being a psychic or as an ethics of being a prophet, is thus: if you know a good thing, you stay quiet.
@@ -1673,10 +1685,10 @@ Right.
 You can. You're in a position where you really need this, and this is not. You don't have to trade your soul for something like this. This is something you can do, regardless of you know what background you have. You got to leave your belief system at the door if you're going to do this, because PAN will not allow a Christian or a Muslim or a Buddhist to enter. You're screened at the door of your belief system. You got to leave it there. But if you can do that, and I got a feeling about you, I think you'll be very successful. And it isn't difficult for you to learn. And yes, we are teaching people and screening people right now. And I need more women because I have just truckloads of men signed up for this. And of course, I love women. You have no idea how much I love them. So I would love to see more equality, and I would like to see some of my top students to be female, and that would help the whole planet.
 
 [01:58:59] Art Bell:  
-Sounds like
+Sounds like a-
 
 [01:58:59] Aaron C. Donahue:  
-Because you're going to be a future leader.
+Really, because you're going to be a future leader.
 
 [01:59:01] Art Bell:  
 Sounds like a date.
@@ -1694,7 +1706,13 @@ Okay.
 Good.
 
 [01:59:06] Art Bell:  
-All right. Take care. And thank you very much, and I'm sure you'll recognize her when she pops in wherever it is.
+All right.
+
+[01:59:07] Caller 10 (Fargo):  
+Bye.
+
+[01:59:07] Art Bell:  
+Take care. And thank you very much, and I'm sure you'll recognize her when she pops in wherever it is.
 
 [01:59:12] Aaron C. Donahue:  
 She'll remind me.

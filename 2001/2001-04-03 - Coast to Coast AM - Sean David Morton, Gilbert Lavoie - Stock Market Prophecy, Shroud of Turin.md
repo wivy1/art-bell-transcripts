@@ -356,7 +356,7 @@ Woven. Yes, what you're seeing there is something that is really unique, and tha
 All right, go right ahead.
 
 [01:10:02] Gilbert Lavoie:  
-What we're what's happening there is that's actually at 64 times magnification, right over the nose. That particular, we're right, we're really deep into the cloth, right over an image area, and I think probably one of the most fascinating things before we get there is really just to talk about. And those images are sort of not in the order that probably would best be to approach this. But probably on my website, if people can get to it, `shroudofjesus.com`. Or actually, you have the two pictures there, a little further down, and that's the positive and negative picture of the man of the shroud. As I say, the face of the man of the shroud. Do you see those?
+What we're what's happening there is that's actually at 64 times magnification, right over the nose. That particular, we're right, we're really deep into the cloth, right over an image area, and I think probably one of the most fascinating things before we get there is really just to talk about. And those images are sort of not in the order that probably would best be to approach this. But probably on my website, if people can get to it, `shroudofjesus.com`. Or actually, you have the two pictures there, a little further down, and that's the positive and negative picture of the man of the shroud. As I say, the face of the man of the shroud. Do you see those a little further down?
 
 [01:10:48] Art Bell:  
 All right, now I'm on your website right now, so I made it. Others can make it. Where should I go? I'm on the front page.
@@ -512,10 +512,10 @@ Yes, blood areas on the negative picture, the original, are positive, and when y
 Right, and then there is a long horizontal, almost looks like a scratch line, or surely not blood in that case. What is that?
 
 [01:28:08] Gilbert Lavoie:  
-By the beard down below.
+By the beard down below?
 
 [01:28:09] Art Bell:  
-Yes, huh?
+Yes, uh-huh.
 
 [01:28:10] Gilbert Lavoie:  
 That's a fold, and that's just a fold in the cloth.
@@ -1307,7 +1307,7 @@ Actually, you were listening to me on the delay.
 On the delay.
 
 [02:44:06] Art Bell:  
-What I said was at the very end. I all I can do is I'll say I hope it's true. That's what.
+What I said was at the very end. All I can do is I'll say I hope it's true. That's what I -
 
 [02:44:12] Caller 1 (Michael):  
 Yeah, yeah, yeah. I heard that. I heard that, and that's kind of fascinating. My name is Michael. I'm calling from Norfolk, Virginia.
@@ -2009,7 +2009,13 @@ All right, how long are we going to be waiting?
 Oh well, I can certainly send you a few now.
 
 [03:23:21] Art Bell:  
-Do it, okay? `artbell@mindspring.com`.
+Do it.
+
+[03:23:22] Caller 8 (Jeff):  
+Okay.
+
+[03:23:22] Art Bell:  
+`artbell@mindspring.com`.
 
 [03:23:24] Caller 8 (Jeff):  
 Okay, Art.

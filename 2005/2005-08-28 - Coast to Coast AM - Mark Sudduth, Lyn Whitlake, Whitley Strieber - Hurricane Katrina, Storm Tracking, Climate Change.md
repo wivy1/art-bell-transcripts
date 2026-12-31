@@ -115,8 +115,8 @@ We decided to stay because, of course, my parents decided to stay. I want to mak
 [00:13:26] Art Bell:  
 Well, again,
 
-[00:13:26] Caller 1 (Scott):  
-Texas for a couple years.
+[00:13:27] Caller 1 (Scott):  
+... off to Texas for a couple years.
 
 [00:13:27] Art Bell:  
 Yeah, again, what are your expectations? They're talking about New Orleans being buried. You know, worst case scenario, under 20 or 30 feet of water.
@@ -827,7 +827,7 @@ Another one.
 And an ill-defined area of low pressure is located about 590 miles northeast of the northern Leeward Islands. Shower activity associated with this system is poorly organized, and upper-level winds are not favorable for tropical cyclone formation. So we've got one out there in the infamous Cape Verde area. It might be our next friend.
 
 [01:10:36] Art Bell:  
-All right. Is this going to be the story from now on? That's an impossible question for you to answer. But I mean, is it going to get worse and worse? Are these years of hurricanes going to be more and more violent? Is that what you're saying?
+All right. Is this going to be the story from now on? That's an impossible question for you to answer. But I mean, is it going to get worse and worse? Are these years of hurricanes going to be more and more violent? Is that what you think?
 
 [01:10:49] Lyn Whitlake:  
 Well, they tend to go in cycles. You know, like 20 to 30 years, and we have been in one of these cycles since about 1995, when there seems to be more, greater number of hurricanes developing. On the average, every year there are some off years when you have an El Niño or El Niño rather, you have strong westerly winds aloft across the tropics, which tends to shear off these tropical systems, many of them, before they can develop. But mostly, when we're in this cycle we're in now, we'll tend to see more, on the average, every year hurricanes, which has been the case for about the last 10 years. So maybe another 20 years, we can look for a break.
@@ -1121,7 +1121,13 @@ Well, it is.
 What's going to happen is going to happen. It's right there. So, Whitley, you and I have written a lot about climate, climate change, rapid climate change.
 
 [01:33:30] Whitley Strieber:  
-And this is part of it. It is exactly the sort of thing that I was afraid and you were afraid would start to happen, and it is happening. And the National Weather Service is saying this is only the beginning for this year. That there are going to likely be even stronger storms or more storms between now and the end of the season, which probably won't come until mid or late October. So we could be back on the air in a few weeks with another storm. Hopefully, we won't be. Unfortunately, unfortunately, New Orleans. The situation there is it's almost unimaginable if this does not drop back to the point where the storm surge is under 15 feet, and if the levees are breached. Right now, they are looking at estimates predicting 60 to 80% of the city's houses destroyed by the wind, and with flood damage, in addition to that, homeless American city, 1 million people without homes.
+And this is part of it. It is exactly the sort of thing that I was afraid and you were afraid would start to happen, and it is happening. And the National Weather Service is saying this is only the beginning for this year. That there are going to likely be even stronger storms or more storms between now and the end of the season, which probably won't come until mid or late October. So we could be back on the air in a few weeks with another storm. Hopefully, we won't be. Unfortunately, unfortunately, New Orleans. The situation there is it's almost unimaginable if this does not drop back to the point where the storm surge is under 15 feet,
+
+[01:34:18] Art Bell:  
+Right.
+
+[01:34:19] Whitley Strieber:  
+And if the levees are breached. Right now, they are looking at estimates predicting 60 to 80% of the city's houses destroyed by the wind, and with flood damage, in addition to that, homeless American city, 1 million people without homes.
 
 [01:34:39] Art Bell:  
 Did you say? Did you say 60 to 80% of the buildings?
@@ -2525,10 +2531,10 @@ Yes, hello.
 Yeah. Brown is the name. Or I was in one. Had one question I wanted to ask, and I'm going to hang up, and I want to see who's going to answer it.
 
 [03:11:40] Art Bell:  
-I'm the only person here.
+Okay, well, I'm the only person here.
 
-[03:11:42] Caller 18 (Brown):  
-Bonnet Carré Spillway, that was built above New Orleans to take care of the Mississippi River in case it ever did get up like that. They could break it and let it run into the Lake Pontchartrain.
+[03:11:40] Caller 18 (Brown):  
+What happened... Bonnet Carré Spillwell, Spillway, that was built above New Orleans to take care of the Mississippi River in case it ever did get up like that. They could break it and let it run into the Lake Pontchartrain.
 
 [03:11:54] Art Bell:  
 Okay, well,

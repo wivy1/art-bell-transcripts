@@ -1175,7 +1175,7 @@ So, you know, it's used both ways, and I think that's the problem. With I think 
 Mm-hmm. If you did a traffic stop and you found somebody in possession of a small amount, typically would you take the time to bust them for that, write them a ticket, or what?
 
 [02:11:51] Mark Fuhrman:  
-Well, that was you know, putting me in that position was a long time ago when, you know, when I first came on the department, it was still a felony. A no choice, Mister Mayor. You have a choice. I think it would depend on who I'm dealing with. Am I dealing with some kids? Am I dealing with, you know, working people? Am I dealing with a good citizen, or am I dealing with a convict that I'll do anything to be able to take him out of circulation, to be able to see what he's up to, why he's there?
+Well, that was you know, putting me in that position was a long time ago when, you know, when I first came on the department, it was still a felony. There's a no choice. Misdemeanor, you have a choice. I think it would depend on who I'm dealing with. Am I dealing with some kids? Am I dealing with, you know, working people? Am I dealing with a good citizen, or am I dealing with a convict that I'll do anything to be able to take him out of circulation, to be able to see what he's up to, why he's there?
 
 [02:12:23] Art Bell:  
 So you make those kind of judgments in the street.
@@ -1493,7 +1493,7 @@ Oh, I mean, you look. You look at Brad Roberts. Brad Roberts is with me. Sees bl
 Is that right? Well, if all of that is true, how can a passionate and she certainly seemed passionate, Marcia Clark, not want to put Brad Roberts up there to back up every word you said? I-
 
 [02:32:52] Mark Fuhrman:  
-Well, I think- I think I'll answer it with some questions. Did Phil Vannatter find the blood inside the Bronco? I'm going to tell you right now. I'm standing there when the blood's found. He did not. He found it before that, okay, that's fine. Kind of sounds like two independent observations and conclusions by two experienced veteran detectives is even more powerful than one, is it not? But the problem is, is once Brad Roberts and I have all this evidence that we found, they have no more thunder. Brad Roberts also talked to O.J. Simpson before anybody did, and he made statements about what's going on here. And Brad finally says, "Well, there's a blood trail leads from Bundy right up here." He starts hyperventilating and sweating and saying, "Oh man!" Just chanting it.
+Well, I think- I think I'll answer it with some questions. Did Phil Vannatter find the blood inside the Bronco? I'm going to tell you right now. I'm standing there when the blood's found. He did not. He found it before that, okay, that's fine. Kind of sounds like two independent observations and conclusions by two experienced veteran detectives is even more powerful than one, is it not? But the problem is, is once Brad Roberts and I have all this evidence that we found, they have no more thunder. Brad Roberts also talked to O.J. Simpson before anybody did, and he made statements about what's going on here. And Brad finally says, "Well, there's a blood trail leads from Bundy right up here." He starts hyperventilating and sweating and saying, "Oh man, oh man, oh man!" Just chanting it.
 
 [02:33:45] Art Bell:  
 Really.

@@ -176,7 +176,7 @@ So I had another friend, a psychologist, named Foster Bradshaw, and I finally go
 Uh huh.
 
 [00:17:56] Robert Monroe:  
-And I said, well, thinking about my business and my home and my wife and two children, and I said, "Well, how long would this take?" He says, "Well, that's not important how long it takes." Well, I says, "How long do you think it would take?" He says, "Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, "Well, Brad, what would you do?" Knowing that he has a wife who had two grand pianos, and that's why his industrial psychologist in New York maintains things like that. I says, "What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, "It's not my problem. It's yours."
+And I said, well, thinking about my business and my home and my wife and two children, and I said, "Well, how long would this take?" He says, "Well, that's not important how long it takes." Well, I says, "How long do you think it would take?" He says, "Well, oh, maybe ten to fifteen to twenty years." And I had my usual run with him, and I said, "Well, Brad, what would you do?" And knowing that he has a wife who had two grand pianos, and that's why he's an industrial psychologist in New York, to maintain things like that. I says, "What would you do, Brad?" He looks at me with this lofty, all lofty smile and says, "It's not my problem. It's yours."
 
 [00:18:42] Art Bell:  
 Yeah, nice answer. How much experimentation had you begun to do with this? In other words, once you realized it wasn't going to kill you, as you continued to have these experiences, what did you try to do?
@@ -265,7 +265,13 @@ And you know, even then, in the whole idea, we were microwaving signals in. I th
 If I might, Mr. Monroe, how were you actually able to document that? If a person is there sleeping, how do you correlate the time of the out-of-body experience with a particular state of sleep?
 
 [00:26:25] Robert Monroe:  
-Well, it was very simple. In the '60s, it became a lot simpler than it might seem at first. We took various type of body measurements, electrical measurements, and occasionally then we got into EEG patterns. But we did not have the equipment at that time to be able to do it properly. Anyway, what we found is that when a person was in one stage of sleep, they our subjects who in turn became proficient. I might add, in performing this out of body, we took readings on them in these activities that they were doing and matched them up with the biological signs of these two different stages of sleep. And this is where we began to get the connection that led us to really where we are now.
+Well, it was very simple. In the '60s, it became a lot simpler than it might seem at first. We took various type of body measurements, electrical measurements, and occasionally then we got into EEG patterns. But we did not have the equipment at that time to be able to do it properly. Anyway, what we found is that when a person was in one stage of sleep, they our subjects who in turn became proficient. I might add, in performing this out of body, we took readings on them in these activities that they were doing and matched them up with the biological signs of these two different stages of sleep. And this is where we began to get the connection
+
+[00:27:17] Art Bell:  
+Hmm.
+
+[00:27:17] Robert Monroe:  
+That led us to really where we are now.
 
 But through those early periods, the we did some of it. We did at UVA, for example, back in the early days in the '60s, and that's where we at least got the beginnings of working on an EEG pattern. Out of that, through the we attracted attention from various scientific people, as a result of just simply word spreading that we were looking at something from a different point of view, as against a strictly mystical approach to it.
 
@@ -281,10 +287,16 @@ And moving slowly through the '60s, we developed means of inducing these various
 All right, are these the sounds that are now known as the Hemi-Sync tapes?
 
 [00:29:58] Robert Monroe:  
-The Hemi-Sync stage, in other words, Hemi-Sync. Yes.
+The Hemi-Sync tapes, in other words, Hemi-Sync. Yes.
 
 [00:30:02] Art Bell:  
-Hemi, as in hemisphere of the brain, I take.
+Hemi, as in hemisphere of the brain,
+
+[00:30:04] Robert Monroe:  
+That's right.
+
+[00:30:04] Art Bell:  
+I take it.
 
 [00:30:05] Robert Monroe:  
 That's right. And what the what these patterns we did find was that it's a special method that we didn't invent. What's called a binaural beat, but we did indeed use that as a system of a means of getting these low frequency vibrational patterns into the brain. In other words, the binaural beat.
@@ -949,16 +961,16 @@ Yes.
 And then and then in the book you say, "Do electric fields attract the second body? And is this the medium through which it travels?" And I thought that was kind of interesting.
 
 [01:16:50] Robert Monroe:  
-Well, I've learned, of course, that it's not electromagnetic. That's for sure. It we we've become very acutely aware of an energy field that our science knows nothing about because of simple reason they can't measure it. And you are using this right now. In other words, Skip was talking about brainwave patterns, but these are generated by this other energy field, and they're the effect, and the cause. The factor is this other energy field.
+Well, I've learned, of course, that it's not electromagnetic. That's for sure. It we we've become very acutely aware of an energy field that our science knows nothing about because of simple reason they can't measure it. And you are using this right now. In other words, Skip was talking about brainwave patterns, but these are generated by this other energy field, and they're the effect, and the causative factor is this other energy field.
 
 [01:17:25] Art Bell:  
-And there is no relationship to the electromagnetic.
+And there is no relationship to the electromagnetic energy.
 
 [01:17:28] Robert Monroe:  
-No, not as such.
+No, not as such. Mm-hmm.
 
 [01:17:29] Art Bell:  
-Huh.
+Uh-huh.
 
 All right.
 

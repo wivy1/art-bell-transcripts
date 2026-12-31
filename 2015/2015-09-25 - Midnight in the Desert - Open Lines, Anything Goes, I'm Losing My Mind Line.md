@@ -122,10 +122,10 @@ Ah, no, not particularly. But who knows? They may have been. That's a very popul
 Yes.
 
 [00:13:39] Art Bell:  
-All right. Well, listen, thank you very much. My, I'm also reminded, by the way, that this is the weekend of the super blood moon, right? Eclipse, a super blood moon eclipse, and of course, the people who thought we were all going to die on the 23rd have revised to the 28th, I believe. So that's the new day to die is the 28th, according to, well, the internet. I'm going to try this one more time, Tiger Lily. Hello.
+Uh-huh. All right. Well, listen, thank you very much. My, I'm also reminded, by the way, that this is the weekend of the super blood moon, right? Eclipse, a super blood moon eclipse, and of course, the people who thought we were all going to die on the 23rd have revised to the 28th, I believe. So that's the new day to die is the 28th, according to, well, the internet. I'm going to try this one more time, Tiger Lily. Hello.
 
 [00:14:15] Caller 3 (Tiger Lily):  
-Hi, Art.
+Hi, Art. Glad to talk to you.
 
 [00:14:16] Art Bell:  
 Oh, it is. It is you. You are there.
@@ -309,19 +309,25 @@ I don't think the world is flat. Yeah, ignore all that. Ignore the guy behind th
 Yes.
 
 [00:29:44] Caller 5:  
-And I know you don't. You're not like a trafficker of, you know, kind of controversial subjects. But
+And I know you don't. You're not like a trafficker of, you know, kind of controversial subjects. But I believe-
 
 [00:29:56] Art Bell:  
 What are you talking about? That's all we have here is controversial subjects.
 
 [00:29:59] Caller 5:  
-This whole thing about Black Lives Matter-I swear, I'm not a racist, and I have no problems with anybody.
+This whole thing about Black Lives Matter-I swear, I'm not a racist, and I have no problems with anybody. But-
 
 [00:30:11] Art Bell:  
 Usually, when somebody says I'm not a racist, they're about to make a racist remark.
 
-[00:30:16] Caller 5:  
-Yeah, yeah, that's exactly why I almost didn't call in.
+[00:30:14] Caller 5:  
+Yeah. Yeah, yeah, that's exactly
+
+[00:30:17] Art Bell:  
+Yeah.
+
+[00:30:18] Caller 5:  
+Why I almost didn't call in.
 
 [00:30:20] Art Bell:  
 Yeah, well, probably you shouldn't have. All right, don't, don't make a racist remark. I don't want to hear a racist remark.
@@ -1884,13 +1890,19 @@ Yeah, and my the dog was actually looking at it, and I was like, I thought I was
 So this thing has no, it's never attacked you.
 
 [01:29:53] Caller 19 (Ed):  
-It never attacked me. And the two times I went towards it, the one to let me put my arm into it, and I felt that cold shot of electricity, and it dissipated in the second time. It backed away from me as I was going towards it.
+It never attacked me. And the two times I went towards it, the one to let me put my arm into it, and I felt that cold shot of electricity, and it dissipated. And the second time
+
+[01:30:04] Art Bell:  
+Yeah.
+
+[01:30:04] Caller 19 (Ed):  
+It backed away from me as I was going towards it.
 
 [01:30:06] Art Bell:  
 Probably thought you were going to reach in them again.
 
 [01:30:08] Caller 19 (Ed):  
-Yeah, and you know, looking through all the theories over the years, and you know, I don't know if anyone's ever going to figure out what these things are, but
+It is. Yeah, and you know, looking through all the theories over the years, and you know, I don't know if anyone's ever going to figure out what these things are, but
 
 [01:30:16] Art Bell:  
 I don't either.
@@ -2738,8 +2750,8 @@ But from the ceiling. And this was chemical. I don't you know. I don't think it 
 [02:03:31] Art Bell:  
 So here you were in a club,
 
-[02:03:33] Caller 31 (Michael):  
-Going on in the mind chemically
+[02:03:31] Caller 31 (Michael):  
+So I just wondered if there's something going on in the mind chemically.
 
 [02:03:35] Art Bell:  
 Partying it up, and you went to the ceiling, saw yourself on the floor dancing.
@@ -3156,8 +3168,8 @@ Is that me?
 [02:24:16] Art Bell:  
 Yes, it is, Joe. You weren't being attentive.
 
-[02:24:19] Caller 37 (Joe):  
-Okay.
+[02:24:20] Caller 37 (Joe):  
+Okay. I've got-
 
 [02:24:21] Art Bell:  
 Very quickly, because my program is ending.

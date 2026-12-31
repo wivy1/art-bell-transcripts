@@ -101,19 +101,19 @@ Hi, Art. It’s a pleasure to talk to you.
 Hi.
 
 [00:25:00] Caller 3 (Daniel):  
-Hi, I have a kind of a silly question for you. Seeing as there's so much debate as to whether or not we ever landed on the moon, has anybody ever attempted to view it from Earth to see if we can see like the flag on the moon? Has anybody ever tried to set up a telescope and view that here from Earth to kind of-
+Hi, I have a kind of a silly question for you. Seeing as there's so much debate as to whether or not we ever landed on the moon, has anybody ever attempted to view it from Earth to see if we can see like the flag on the moon? Has anybody ever tried to set up a telescope and view that here from Earth to kind of dispute-
 
 [00:25:16] Art Bell:  
 They've done it.
 
 [00:25:19] Caller 3 (Daniel):  
-They have done it.
+They have done it?
 
 [00:25:20] Art Bell:  
 Yes, it's been done.
 
-[00:25:22] Caller 3 (Daniel):  
-That was just on my mind. Thanks.
+[00:25:21] Caller 3 (Daniel):  
+Oh, good. Okay. That was just on my mind. Thanks.
 
 [00:25:24] Art Bell:  
 Oh, you're very welcome. Yes, to the very best of my knowledge, it has been done. They've seen where the lander was, that sort of thing. I think there have been additional pictures from some of the orbiting satellites that we put around the moon, that sort of thing. I'm not one of those who doubts for a second that we went to the moon. I'm somebody who is intensely curious about why we haven't gone back and why we haven't gone further. I really think there's more to that than meets the eye. Not only has the U.S. not done it, but nobody else has either. We've sent a lot of mechanical things to and past the moon and much further out, but have we actually sent men? No. Isn't that curious? Doesn't that spark your curiosity a little bit? Of course, everybody can say it's money, and it is very expensive to send men to the moon and back, or Mars, or whatever. But the fact that we did it so long ago now, and have never done it again, that is suspicious. East of the Rockies, Scott, you're on the air in Redding.
@@ -125,7 +125,13 @@ Good morning.
 Hi.
 
 [00:26:36] Caller 4 (Scott):  
-I wanted to ask you another question about the status of those missing NASA tapes from the lunar landing in 1969. Do you have any leads on that?
+I wanted to ask you another question about the status of those missing NASA tapes from the lunar landing in 1969. Do you-
+
+[00:26:44] Art Bell:  
+Yeah, okay.
+
+[00:26:44] Caller 4 (Scott):  
+Do you have any leads on that?
 
 [00:26:46] Art Bell:  
 No.
@@ -203,10 +209,10 @@ Okay.
 It's - it. Perhaps it has real possibilities, and you know, I guess it would not take that much energy to compress that air, as you point out. So maybe it's a real winner. Who knows?
 
 [00:34:00] Caller 6 (James):  
-Well, that's what I was thinking. Like for pollution in cities and all that, and it doesn't solve the entire oil consumption problem. But for carbon dioxide in major cities, you know, if people drove them, it'd be all right.
+Well, that's what I was thinking. Like for pollution in cities and all that, and it doesn't solve the entire oil consumption problem. But for carbon dioxide in major cities, you know, if people drove them, it'd be all right. Commuting to work.
 
 [00:34:15] Art Bell:  
-Commuting to work. Listen, direct one of those emails if you would to me, and that goes for the rest of you. To anybody who would like to send me an email, you're more than welcome to. I love to read them. I am. I can't answer them all. There is no way I can possibly answer them all, but the important ones to answer or to respond to, I have certainly begun to do so. I am `artbell@mindspring.com`. That's A-R-T-B-E-L-L at MindSpring, M-I-N-D-S-P-R-I-N-G dot com. I am also `artbell@aol.com`, but the mailbox is not quite as large, and the one at mindspring is nearly endless as long as I keep downloading. So `artbell@mindspring.com`. On the first-time caller line, it's Scott from Tulsa. Hi.
+All right. Listen, direct one of those emails if you would to me, and that goes for the rest of you. To anybody who would like to send me an email, you're more than welcome to. I love to read them. I am. I can't answer them all. There is no way I can possibly answer them all, but the important ones to answer or to respond to, I have certainly begun to do so. I am `artbell@mindspring.com`. That's A-R-T-B-E-L-L at MindSpring, M-I-N-D-S-P-R-I-N-G dot com. I am also `artbell@aol.com`, but the mailbox is not quite as large, and the one at mindspring is nearly endless as long as I keep downloading. So `artbell@mindspring.com`. On the first-time caller line, it's Scott from Tulsa. Hi.
 
 [00:35:03] Caller 7 (Scott):  
 Hey, how's it going?
@@ -275,7 +281,19 @@ It was only about 40 nanoseconds. In fact, it turns out that the faster you go, 
 All right, but what I've always wanted, and I sense what you definitely want is not a fast rocket or a fast plane, but a machine that can somehow achieve the same goal. Yes?
 
 [00:46:42] Ronald Mallett:  
-Oh, that's right. That's right. Well, the thing is, is that what my interest, of course, was, was a time machine that could go into the past. But in a sense, even a rocket is a machine that can go into the future. I mean, one of the things that you have to realize is that if time is slowing down, that means that everyone that was on board that jet plane, their heart rate, you know, their metabolism-these are clocks. This means that all your metabolic processes, all your physiological processes were slowing down. In other words, you were aging less. This means that the faster that you were going, the less that you aged compared to everyone else. So, in a sense, you were able to go into the future compared to everyone else who was stationary. So, traveling on a rocket would take you into the future. But if you wanted to have a device that was stationary, you could actually do it by using gravity. Turns out that-
+Oh, that's right. That's right. Well, the thing is, is that what my interest, of course, was, was a time machine that could go into the past. But in a sense, even a rocket is a machine that can go into the future. I mean, one of the things that you have to realize is that if time is slowing down, that means that everyone that was on board that jet plane-
+
+[00:47:07] Art Bell:  
+Right.
+
+[00:47:07] Ronald Mallett:  
+Their heart rate, you know, their metabolism-these are clocks. This means that all your metabolic processes, all your physiological processes were slowing down. In other words, you were aging less.
+
+[00:47:19] Art Bell:  
+Sure.
+
+[00:47:19] Ronald Mallett:  
+This means that the faster that you were going, the less that you aged compared to everyone else. So, in a sense, you were able to go into the future compared to everyone else who was stationary. So, traveling on a rocket would take you into the future. But if you wanted to have a device that was stationary, you could actually do it by using gravity. Turns out that-
 
 [00:47:43] Art Bell:  
 Here's an off the wall question, Professor. What about pilots who, pilots and aircrew who, on a regularly scheduled basis, traverse the Earth? You know, make flights from the U.S. to, for example, where I am here in the Philippines. In other words, the other side of the world, and back and forth, back and forth. They're doing this all the time. Is there any collective effect on people like that?
@@ -316,7 +334,13 @@ All right, now let me stop you there. And I understand; I do understand the noti
 Right.
 
 [00:54:28] Art Bell:  
-So obviously, there's something very much that I don't understand, and I'm sitting here looking at the at your graphic right now on the Coast website. So, could you explain to me the sort of basically maybe so that the majority of us can understand without the motion that we're talking about, how can you possibly imagine a machine that would accomplish it?
+So obviously, there's something very much that I don't understand, and I'm sitting here looking at the at your graphic right now on the Coast website. So, could you explain to me the sort of basically maybe so that the majority of us can understand without the motion that we're talking about, how-
+
+[00:54:47] Ronald Mallett:  
+Right.
+
+[00:54:47] Art Bell:  
+How can you possibly imagine a machine that would accomplish it?
 
 [00:54:51] Ronald Mallett:  
 Right. Very, very good point. And to do that, you have to go to Einstein's second theory. What most people don't realize when they hear of Einstein's theory of relativity, they think of it as one theory. Einstein had actually developed two theories. The first theory, as you were pointing out, actually has to do with speed and time. That's the special theory of relativity. His second theory was called the general theory of relativity, and it has to do with gravity. And in that theory, Einstein said that gravity can slow down time. Also, in other words, the stronger you have a gravitational field, the more time can slow down. Now, let me use the example of the atomic clocks again. Let's suppose that you take two atomic clocks. If you're at the surface of the Earth, because you're at the surface of the Earth and you're closer to the center of the Earth, gravity is stronger there than if you're at the top of a mountain. If you're at the top of the mountain, you're farther from the center of the Earth, and gravity is weaker at the top of the mountain. Okay.
@@ -1158,7 +1182,19 @@ Thank you very much.
 Okay, all right. Thank you, Vic, and take care. Oh boy, so many people want to talk to you. I guess we'll make it the fourth wild card line, and Dave in Alabama.
 
 [02:31:32] Caller 17 (Dave):  
-Hello there, this is Dave. And Doctor Mallett. If we take a Möbius strip, a one-sided strip of paper, and draw a line down the center, it meets up with itself because there's only one side. Now, if we wanted to travel to a point on the opposite side, so to speak, we have the option of traveling down the line or simply punching through the paper, punching a hole. My question is: Is it possible that the configuration of the twist that you're going to try to impart to space could be manipulated in such a way to provide a punch through point or a sweet spot, if you will? And I'll listen off air.
+Hello there, this is Dave. And Doctor Mallett. If we take a Möbius strip, a one-sided strip of paper, and draw a line down the center, it meets up with itself-
+
+[02:31:41] Ronald Mallett:  
+Right.
+
+[02:31:41] Caller 17 (Dave):  
+Because there's only one side. Now, if we wanted to travel to a point on the opposite side, so to speak, we have the option of traveling down the line or simply punching through the paper-
+
+[02:31:52] Ronald Mallett:  
+Right.
+
+[02:31:52] Caller 17 (Dave):  
+Punching a hole. My question is: Is it possible that the configuration of the twist that you're going to try to impart to space could be manipulated in such a way to provide a punch through point or a sweet spot, if you will? And I'll listen off air.
 
 [02:32:09] Ronald Mallett:  
 Yeah, that's possible if you actually set it up the configuration of lasers in a way that could create that. It's a possibility that you could create that kind of a twist.

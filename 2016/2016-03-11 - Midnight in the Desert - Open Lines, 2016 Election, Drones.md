@@ -339,7 +339,7 @@ Well, I know, but I mean it seems like sometimes just you get a little perturbed
 Oh, come on, you should have one more nice thing to say.
 
 [00:41:53] Caller 4 (Phil):  
-Okay, I do have one more.
+Okay, I do have one more nice-
 
 [00:41:56] Art Bell:  
 I'm kidding, sir. Thank you very much for the call. Have a great night. Anyway, good. I'm glad to hear you guys are jumping on it. It is interesting. Love him, hate him, with unmitigated hate, whatever. It's interesting. It is the most interesting political season I think I'll ever see in my life. It's even better than House of Cards, and I love House of Cards. Binge watch it whenever I can. But anybody out there, Mister and Missus Trump, for by acclamation, right? Some of you will know what that means. Hello there, Myrtle Beach, I think.
@@ -1873,13 +1873,19 @@ I thought you gave a different number.
 Oh no no no no! You're on our special line. I'm sorry. Next to it.
 
 [02:01:28] Caller 25 (Kyle):  
-Oh my God! I was going to be crazy. I was gonna go crazy because I'm like, I'm not calling the first time caller line. Sorry.
+Holy cow! I was going to be crazy. I was gonna go crazy because I'm like, I'm not calling the first time caller line. Sorry.
 
 [02:01:33] Art Bell:  
 Yeah, you're on the special line. Anyway, go ahead.
 
 [02:01:36] Caller 25 (Kyle):  
-Special line. Yeah. Anyways, my name's Kyle from I Falls.
+Special line. Yeah.
+
+[02:01:37] Art Bell:  
+Yeah.
+
+[02:01:37] Caller 25 (Kyle):  
+Anyways, my name's Kyle from I Falls.
 
 [02:01:39] Art Bell:  
 Right.
@@ -2042,10 +2048,16 @@ You know, I'm curious. I haven't heard Rush. What are his comments about Trump?
 Short of him walking on water, okay? Because he's now he was obviously vehemently at first opposed to Trump because he was a clown and a huckster and a carny and on and on and on.
 
 [02:08:24] Art Bell:  
-Wait a minute, he went from that to endorsing him, or in
+Wait a minute, he went from that to endorsing him, or in-
 
 [02:08:28] Caller 27:  
-Really he's changing. He's more or less changing horses. Is what he's going from Ted Cruz, which has been his oxygen, guys for guys like him and Levin and Sean Hannity. This was the fringy guy, and this was Ted Cruz. Now that their momentum is changing, they're all speaking from the other sides of their mouths. So you know, but this is years of Limbaugh, you know, complaining and talking. You know, this government's doing.
+He w- no, no.
+
+[02:08:29] Art Bell:  
+Really?
+
+[02:08:29] Caller 27:  
+He's chang- he's more or less changing horses, is what he's going from Ted Cruz, which has been his oxygen, guys for guys like him and Levin and Sean Hannity. This was the fringy guy, and this was Ted Cruz. Now that their momentum is changing, they're all speaking from the other sides of their mouths. So you know, but this is years of Limbaugh, you know, complaining and talking. You know, this government's doing this.
 
 [02:08:55] Art Bell:  
 I really want to be clear here, sir. You're telling me that Rush is now behind Trump.

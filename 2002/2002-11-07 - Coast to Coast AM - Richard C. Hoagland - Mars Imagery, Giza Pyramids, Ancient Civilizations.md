@@ -1534,7 +1534,13 @@ Down to the Queen's Chamber,
 Yes,
 
 [01:23:05] Richard C. Hoagland:  
-And we do know that they actually drilled through those walls into those rooms. And I was told by friends of mine at the Smithsonian that some very interesting stuff was shipped to Washington. Of course, when we try to track it down in the public archives, there's the kind of records, bills of lading, and all that-not a trace. But a very well-known archaeologist from Egypt stood up in an open meeting of archaeologists in Tennessee in that time frame, witnessed by a very well-known American archaeologist whose name, oddly enough, is Gypsy Graves, an archaeologist with a last name Graves. Yes, for real. And she lives in Florida, and she is a wonderful individual. She led the first woman team of archaeologists in the '80s that the Egyptian government, Zahi, permitted to actually dig on and around the plateau.
+And we do know that they actually drilled through those walls into those rooms. And I was told by friends of mine at the Smithsonian that some very interesting stuff was shipped to Washington. Of course, when we try to track it down in the public archives, there's the kind of records, bills of lading, and all that-not a trace. But a very well-known archaeologist from Egypt stood up in an open meeting of archaeologists in Tennessee in that time frame, witnessed by a very well-known American archaeologist whose name, oddly enough, is Gypsy Graves, an archaeologist with a last name Graves.
+
+[01:23:48] Art Bell:  
+Yeah.
+
+[01:23:48] Richard C. Hoagland:  
+Yes, for real. And she lives in Florida, and she is a wonderful individual. She led the first woman team of archaeologists in the '80s that the Egyptian government, Zahi, permitted to actually dig on and around the plateau.
 
 [01:24:03] Art Bell:  
 Hold tight, Richard. We're at the top of the hour. We'll be right back. Can you imagine that? A big warehouse somewhere with all of those artifacts. Many of them with Egyptian-like writings on them, no doubt. Tightly guarded, no doubt. Think it could be.

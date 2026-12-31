@@ -419,7 +419,7 @@ You know, contrived the response.
 Of course. Okay, I see. I see.
 
 [00:24:52] Peter Gersten:  
-So I called NASA today and I asked for Dr. Weiler and he's out of town for a couple days. So I made some further inquiry as to whether in fact this letter was authentic. And they go into their computer and they have a database of letters that they send the addressees. And sure enough, my name was there. But they also indicated that Dr. Weiler did not write the letter because Dr. Weiler does not write letters. He has action offices write the letters.
+So I called NASA today and I asked for Dr. Weiler and he's out of town for a couple days. So I made some further inquiry as to whether in fact this letter was authentic. And they go into their computer and they have a database of letters that they send the addressees. And sure enough, my name was there. But they also indicated that Dr. Weiler did not write the letter because Dr. Weiler does not write letters. He has action officers write the letters.
 
 [00:25:19] Art Bell:  
 Uh-huh.
@@ -1307,7 +1307,7 @@ I might have to interject. Whenever Cougar talks about the communication from th
 How do you know it's a lie?
 
 [01:35:44] Robert Cougar:  
-Well, being in a heavenly experience, I had a heavenly interview as well to compare it to, so I had some preparation myself in order to have, I guess, some kind of resistance against it. Even though I was stripped completely naked, I did have, I did kind of know better in the back of my head, but they were really overwhelming me with their versions of things. And
+Well, being in a heavenly experience, I had a heavenly NDE as well to compare it to, so I had some preparation myself in order to have, I guess, some kind of resistance against it. Even though I was stripped completely naked, I did have, I did kind of know better in the back of my head, but they were really overwhelming me with their versions of things. And
 
 [01:36:03] Art Bell:  
 Did you have a sense of yourself? Were you in the physical? Could you touch yourself?
@@ -1505,7 +1505,7 @@ And one of the other things, other than what I talked about earlier about feelin
 Yeah. Do you think that was a real depiction of what hell is like, what you described?
 
 [01:52:30] Robert Cougar:  
-I think that there's probably many different levels and areas and aspects of it, and I was kind of given the raw treatment here. I was taken to the throne room, and the halls of feasting and stuff. But like I said, they did not show me anything that I would consider the killing fields or the torture chambers or whatever they do down there. They weren't trying to do that. They weren't trying to trap me and keep me there and make me suffer.
+I think that there's probably many different levels and areas and aspects of it, and I was kind of given the royal treatment here. I was taken to the throne room, and the halls of feasting and stuff. But like I said, they did not show me anything that I would consider the killing fields or the torture chambers or whatever they do down there. They weren't trying to do that. They weren't trying to trap me and keep me there and make me suffer.
 
 [01:52:51] Art Bell:  
 Yeah, very interesting. They were offering you. Here it is, folks. Every kind of debauchery you can imagine. Want to join in? It's here for the taking.
@@ -1637,7 +1637,19 @@ Was sickened trying to resist this overwhelming temptation. The take I got on th
 Oh, oh, yes.
 
 [02:04:07] Jeffrey Long:  
-The whole course of this experience was that of trying to make him think that he was a part of them. I mean, even to this very chilling concept that, hey, you have to kill on Earth here in order to survive. So, doesn't that make you like us, who kill with impunity? You know, out of evil. And as this, with this half truth, they sort of gradually took him down the path of step by step. You know, starting out with a very logical sort of familial connection greeting, and they're just going down the path, showing him even famous people. Wouldn't you like to be famous? Wouldn't you like to have this feedback of being rich, of being powerful on Earth? And look at how these people felt, and he felt it just like them. And then finally to the bowels of hell, where you're actually seeing all these people acting out, and as Cougar's relayed to me, and every possible type of perversion, gluttony, in an environment that superficially looks like it might actually be a form of heaven, but it's not.
+The whole course of this experience was that of trying to make him think that he was a part of them. I mean, even to this very chilling concept that, hey, you have to kill on Earth here in order to survive. So, doesn't that make you like us, who kill with impunity? You know, out of evil. And as this, with this half truth, they sort of gradually took him down the path of step by step. You know, starting out with a very logical sort of familial connection greeting, and they're just going down the path, showing him even famous people. Wouldn't you like to be famous? Wouldn't you like to have this feedback of being rich, of being powerful on Earth? And look at how these people felt, and he felt it just like them. And then finally to the bowels of hell, where you're actually seeing all these people acting out, and as Cougar's relayed to me, and, you know,
+
+[02:05:00] Art Bell:  
+Mm-hmm.
+
+[02:05:00] Jeffrey Long:  
+Every possible type of perversion, gluttony,
+
+[02:05:03] Art Bell:  
+Right.
+
+[02:05:04] Jeffrey Long:  
+In an environment that superficially sounds like it might actually be a form of heaven, but it's not.
 
 [02:05:09] Art Bell:  
 Lost minus love.

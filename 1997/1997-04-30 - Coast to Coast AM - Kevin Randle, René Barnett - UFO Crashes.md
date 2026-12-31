@@ -140,10 +140,10 @@ Were they trying to suggest that the more humid a location, the more likely sigh
 I think what they attempted to do after the Roswell crash takes place. Suddenly they know what the answer is. They're presented with a technology that's far superior to ours. If we can crack the codes, we leap ahead of our enemies. We have the technology then that could rule the world if we can figure it out. And if we can convince our enemies that nothing happened at Roswell, then we don't have to worry about espionage.
 
 [00:10:30] Art Bell:  
-Oh no, that makes sense. That's right,
+Oh no, that makes sense.
 
 [00:10:32] René Barnett:  
-And then the stigma became that if you've seen a flying saucer, then you must be out of your mind or under the influence of alcohol.
+That's right. And then the stigma became that if you've seen a flying saucer, then you must be out of your mind or under the influence of alcohol.
 
 [00:10:43] Kevin Randle:  
 Or you're one of those guys with three teeth and bib overalls that sucks down beer all the time. You can't be trusted. But what's interesting, if you take a look at the files, even the Air Force files show this: the higher the level of education, the more qualified the observer. The longer the object is in sight, the less likely they're going to find an explanation for it. So it's just the opposite as of what they had suggested that the lower the educational level, these are fleeting things that you only see for a moment, and it's people who haven't been highly educated or highly trained. And when you look at the Project Blue Book file, you find exactly the opposite.
@@ -476,7 +476,13 @@ All right, René, we're about to break off with you. So remind everybody tomorro
 That's right, that's right. And next Tuesday, the alien interview follow up. Also on that same show on the UFO subject, we're going to be running a feature on the elusive Mister Robert Bigelow, the Las Vegas.
 
 [00:37:00] Art Bell:  
-Oh, I know Bob Bigelow. All right. As a matter of fact, he's somebody I had a lot of dealings with. All right, René Barnett, thank you. Everybody should be watching the top ten tomorrow night.
+Oh, I know Bob Bigelow.
+
+[00:37:02] René Barnett:  
+All right.
+
+[00:37:03] Art Bell:  
+As a matter of fact, he's somebody I had a lot of dealings with. All right, René Barnett, thank you. Everybody should be watching the top ten tomorrow night.
 
 [00:37:10] René Barnett:  
 Thank you,
@@ -958,9 +964,9 @@ Can you imagine in your mind what they could have told him that would have been 
 It's kind of like the question of what is so incredible about the Roswell case they can't tell us about, or what happened there.
 
 [01:16:10] Art Bell:  
-Or maybe, maybe exactly the same thing. Hold on, we're at the top of the hour. We'll be right back. My guest is Kevin Randle. I'm Art Bell, and this, this is CBC. It
+Or maybe, maybe exactly the same thing. Hold on, we're at the top of the hour. We'll be right back. My guest is Kevin Randle. I'm Art Bell, and this, this is CBC.
 
-[01:16:26] Ross Mitchell (recording):  
+[01:16:31] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:16:54] Art Bell:  
@@ -1483,9 +1489,12 @@ Top three, top five.
 Oh, I think it's clearly in the top ten.
 
 [01:48:41] Art Bell:  
-All right, hint hint.
+All right.
 
-[01:48:42] Art Bell:  
+[01:48:41] Kevin Randle:  
+Hint, hint.
+
+[01:48:43] Art Bell:  
 West of the Rockies, you're on the air with Kevin Randle. Hello.
 
 [01:48:48] Caller 11:  
@@ -1645,17 +1654,21 @@ Mm-hmm. Good question, Kevin. And let's fold that into a bigger question: the Au
 Well, I think according to the United States Air Force, there is no Aurora program.
 
 [01:53:53] Art Bell:  
-Yeah. Well, there's according to the United States Air Force, there's also no Area 51. Well,
+Yeah. Well, there's according to the United States Air Force, there's also no Area 51.
 
 [01:53:58] Kevin Randle:  
-And I've been out there and I've never seen Area 51 so.
+Well, and I've been out there and I've never seen Area 51 so.
 
 [01:54:02] Art Bell:  
 Well, yeah, but you know you know what I live in Pahrump, Nevada, and I tell this story because it's true. Any morning about four thirty, you want to go down by our VFW here in Pahrump, there will be several buses sitting out there, and right on the very side of them it will say Area 51, and they are there waiting to take employees to the non-existent Area 51.
 
 [01:54:25] Kevin Randle:  
-There you go. Every every morning.
+There you go.
 
+[01:54:25] Art Bell:  
+Every, every morning.
+
+[01:54:26] Kevin Randle:  
 I think we are developing the next generation of military aircraft, and I'm not sure exactly what the capabilities are, and if it's not Aurora, they changed the code name on it. It doesn't mean it doesn't exist. They merely changed the code name, and that's one of the things that the Air Force did with their UFO investigation. They said, well, we had Project Sign, we closed it down. It doesn't exist anymore. And all they did was change the name to Project Grudge. Then they announced that Project Grudge had been closed down, and all they'd done was change the name to Project Blue Book.
 
 [01:54:55] Art Bell:  
@@ -1851,7 +1864,19 @@ I'm in Chicago.
 Chicago. Okay.
 
 [02:08:40] Caller 16:  
-Didn't you have somebody who had just written a book at one time or two mentioned the fact that Menzel was a government agent, I believe? That who was Menzel from Harvard? I know I read that. I know I did read that, but because I remember.
+Didn't you have somebody who had just written a book at one time, Art, who mentioned the fact that Menzel was a government agent, I believe?
+
+[02:08:49] Art Bell:  
+That who was?
+
+[02:08:50] Caller 16:  
+Menzel, from Harvard.
+
+[02:08:52] Art Bell:  
+Um...
+
+[02:08:53] Caller 16:  
+Well, I know I read- I know I did read that, but because I remember-
 
 [02:08:57] Kevin Randle:  
 Well, actually, actually, if you go back, Thornton Page and Carl Sagan did a book. They had arranged a symposium at an AIAA meeting about UFOs. And in the course of Menzel's lecture, he mentioned that he had been, of course, working for the government in a decrypting capability during the Second World War. And I don't find that particularly heinous. I mean, anybody who was a science, any kind of scientific capability in the Second World War, I think, contributed to our effort to win the war.
@@ -1881,10 +1906,16 @@ Or on a radio program like this, Kevin, what the press, the media, and possibly 
 I think it's not only still going on; it's probably increased. And I've always said the standard of success in the UFO community is when you get labeled a government agent. You know, you've arrived when people feel enough feel enough venom against you to call you a government agent.
 
 [02:13:03] Art Bell:  
-Right. Well, in that case, then I've made it. I've been called, and you know how I began to deal with it. People would call up and they'd say, "You're CIA, aren't you?" And I just finally I began to say, "Sure, so what?" And they go they go, "Okay, thank you, goodbye." I gave up on it. And
+Right. Well, in that case, then I've made it. I've been called, and you know how I began to deal with it. People would call up and they'd say, "You're CIA, aren't you?" And I just finally I began to say, "Sure, so what?" And they go they go, "Okay, thank you, goodbye." I gave up on it.
 
 [02:13:22] Kevin Randle:  
-And and the problem the problem also in the UFO field is is we I think Whitley Strieber has said it that we tend to eat our young. Yes. And he is absolutely correct. I think there's no problem with disagreeing with one another. If for example Stan Friedman and I disagree on some aspects of the Roswell case, for example, I don't think there's a problem with us disagreeing about that because we agree on the basic premise that there was some kind of an extraterrestrial event.
+And the problem also in the UFO field is we- I think Whitley Strieber has said it, that we tend to eat our young.
+
+[02:13:32] Art Bell:  
+Yes.
+
+[02:13:33] Kevin Randle:  
+And he is absolutely correct. I think there's no problem with disagreeing with one another. If for example Stan Friedman and I disagree on some aspects of the Roswell case, for example, I don't think there's a problem with us disagreeing about that because we agree on the basic premise that there was some kind of an extraterrestrial event.
 
 [02:13:55] Art Bell:  
 Yes.

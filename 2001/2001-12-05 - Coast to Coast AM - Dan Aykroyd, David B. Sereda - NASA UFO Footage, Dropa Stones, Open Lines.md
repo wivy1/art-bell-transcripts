@@ -449,10 +449,16 @@ Yes.
 I didn't. I did not have my shoe off while he was standing there. Oh, I and I had loafers on, and I slipped my shoe off, and there was a piece of paper inside of it. I picked it up, and it was my name in my handwriting. And I don't know how he-
 
 [00:36:13] Art Bell:  
-Now, during all the time that from the point where he received this piece of paper from you, he didn't bend down. He didn't. That's what I was going to ask. He didn't bend down.
+Now, during all the time that from the point where he received this piece of paper from you-
 
-[00:36:24] Caller 6 (Barb):  
-And now all your five senses tell you that this is impossible.
+[00:36:20] Caller 6 (Barb):  
+He didn't bend down.
+
+[00:36:20] Art Bell:  
+In- until- He didn't be- That's what I was going to ask. He didn't bend down.
+
+[00:36:23] Caller 6 (Barb):  
+And I didn't bend down. And now all your five senses tell you that this is impossible.
 
 [00:36:29] Art Bell:  
 That's right.
@@ -575,13 +581,31 @@ Well, here's the thing, ma'am. Here's the thing. If time travel is real, most of
 So I remember Dr. Kaku saying that.
 
 [00:40:02] Art Bell:  
-There you are. So maybe that's what. But still, you might have a vague remembrance of what really did happen in another timeline. Listen, I've got to go. The show's okay. We're going to be talking with Dan Aykroyd to hear.
+There you are. So maybe that's what. But still, you might have a vague remembrance of what really did happen in another timeline. Listen, I've got to go. The show's-
 
-[00:40:16] Caller 7 (Diane):  
-Cool. All right. Thanks, Art.
+[00:40:13] Caller 7 (Diane):  
+Okay.
+
+[00:40:14] Art Bell:  
+We're going to be talking with Dan Aykroyd here in a minute.
+
+[00:40:17] Caller 7 (Diane):  
+Cool.
 
 [00:40:18] Art Bell:  
-All right. Bye-bye. Thank you. Dan Aykroyd and David Sereda coming up next on Coast to Coast AM. I'm Art Bell.
+All right.
+
+[00:40:18] Caller 7 (Diane):  
+Thanks, Art.
+
+[00:40:18] Art Bell:  
+All right. All right.
+
+[00:40:19] Caller 7 (Diane):  
+Bye-bye.
+
+[00:40:19] Art Bell:  
+Thank you. Dan Aykroyd and David Sereda coming up next on Coast to Coast AM. I'm Art Bell.
 
 [00:41:57] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -658,7 +682,13 @@ They should be compensated for their efforts and for their continuing research, 
 All right. Before we dive into anything pretty, and we've got a lot of serious stuff to dive into, the one question I really do have for you is when you made Ghostbusters II, did you have a lot of fun? Was that fun?
 
 [00:50:33] Dan Aykroyd:  
-I had a lot. Well, I made both one and two with Bill Murray and Harold Ramis. Right. Who's brilliant, brilliant. You know, he's into Velikovsky and those guys, and you know, he knows he can talk about Madame Blavatsky and the false spiritualists. I mean, he's brilliant. And then Billy, a brilliant comedian, Ivan, a great director. Myself, we were this pool of talent that came together at a very special time. And
+I had a lot. Well, I made both one and two with Bill Murray and Harold Ramis.
+
+[00:50:38] Art Bell:  
+Right.
+
+[00:50:38] Dan Aykroyd:  
+Who's brilliant, brilliant. You know, he's into Velikovsky and those guys, and you know, he knows he can talk about Madame Blavatsky and the false spiritualists. I mean, he's brilliant. And then Billy, a brilliant comedian, Ivan, a great director. Myself, we were this pool of talent that came together at a very special time. And
 
 [00:50:58] Art Bell:  
 I mean, I know it's work, it's work, but at the same time, it really did look like you must have had a lot of fun doing it.
@@ -847,7 +877,19 @@ You know, they sent a paperclip through. So here we had an Einstein-Rosen bridge
 You're telling me they sent a paperclip from China?
 
 [01:06:14] Dan Aykroyd:  
-From this place in Argentina, yes. Argentina. Into this container. That's the way the original case read. Now we had to change it in our story. You know, dramatization and all that. The first year of Psi Factor was really, really great. The second year, we had to develop the characters. The third year, people were falling in love with the characters. Therefore, we had to make some of the cases more revolve around the characters at the risk and at the peril of not being as accurate as we were in the first year.
+From this place in Argentina, yes.
+
+[01:06:16] Art Bell:  
+Argentina.
+
+[01:06:16] Dan Aykroyd:  
+Through into this container. That's the way the original case read.
+
+[01:06:20] Art Bell:  
+Wow.
+
+[01:06:20] Dan Aykroyd:  
+Now we had to change it in our story. You know, dramatization and all that. The first year of Psi Factor was really, really great. The second year, we had to develop the characters. The third year, people were falling in love with the characters. Therefore, we had to make some of the cases more revolve around the characters at the risk and at the peril of not being as accurate as we were in the first year.
 
 [01:06:41] Art Bell:  
 Did you begin to grieve at that?
@@ -1126,10 +1168,28 @@ If you- and so that's a contact. It's not a. It is. It is kind of a positive con
 Yes, I know.
 
 [01:28:42] Dan Aykroyd:  
-They don't feel as invasive. They've been giving, they've been given knowledge. They've been given information. They've been given an insight into why the particular species of being that abducted them came to do so. But the species written about in David's book. First of all, let me, David, let's just put an image in the listeners out there. Okay. Of to tell us, describe to me, and tell it, and tell Art and I what is a Dropa stone? What does it look like? And
+They don't feel as invasive. They've been giving, they've been given knowledge. They've been given information. They've been given an insight into why the particular species of being that abducted them came to do so. But the species written about in David's book. First of all, let me, David-
+
+[01:29:03] David B. Sereda:  
+Mm.
+
+[01:29:04] Dan Aykroyd:  
+Let's just put an image in the listeners out there. Of-
+
+[01:29:06] David B. Sereda:  
+Okay.
+
+[01:29:06] Dan Aykroyd:  
+Of- tell us, describe to me, and tell it, and tell Art and I what is a Dropa stone? What does it look like? And-
 
 [01:29:14] David B. Sereda:  
-Okay, first of all, in world culture, a Chinese professor named Chi Pu Tei in 1938 led an archaeology team of Tibetan and Chinese archaeologists into the high mountains of Bayan Kara Ula on the Tibetan Chinese border, and that's 1938. They found the skeletal remains of what appeared to be tiny people with large bulbous heads in a grave site with interlocking caves, and that's an image I think that stands out in everybody's mind.
+Okay, first of all-
+
+[01:29:15] Dan Aykroyd:  
+What is its significance in world culture?
+
+[01:29:18] David B. Sereda:  
+A Chinese professor named Chi Pu Tei in 1938 led an archaeology team of Tibetan and Chinese archaeologists into the high mountains of Bayan Kara Ula on the Tibetan Chinese border, and that's 1938. They found the skeletal remains of what appeared to be tiny people with large bulbous heads in a grave site with interlocking caves, and that's an image I think that stands out in everybody's mind.
 
 [01:29:44] Dan Aykroyd:  
 Where was that again?

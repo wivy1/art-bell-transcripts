@@ -562,7 +562,7 @@ Yes, Art. Many Roswells, tetra Roswells, and 51s from BellGab. I have a couple o
 All right.
 
 [00:42:11] Caller 11:  
-When I was a kid, about 13 or 14, me and a couple of friends were laying in our living room watching a couple of scary movies, and there was a big lightning storm outside, and a big crash happened outside, and in come this big flowing ball that came through the front room window, across our heads, and dissipated on the back wall.
+When I was a kid, about 13 or 14, me and a couple of friends were laying in our living room watching a couple of scary movies, and there was a big lightning storm outside, and a big crash happened outside, and in come this big flowing ball that came through the front room window, crossed our heads, and dissipated on the back wall.
 
 [00:42:41] Art Bell:  
 Ball lightning?
@@ -823,16 +823,40 @@ Ah, I was actually calling about a medical thing that happened to me that was qu
 Okay, did I say that too? By the way. All right. Medical. What happened?
 
 [00:54:03] Caller 16:  
-Well, I was having some shoulder pain, and I went to the local hospital, and they were going to give me an MRI to check it out, see if I tore anything in my shoulder. And they asked me if I work with metal or anything before you do an MRI, and I said, "Yeah, I'm a pipe fitter welder." And they said, "Well, we'll have to do an X-ray first." So they X-ray up around my head, my shoulder area, and they said, "Oh, you have a piece of metal in your shoulder." I didn't think anything of it, and I said, Well, maybe you know, something gets under the skin. In my profession, if I'm fitter, sharp metal could happen. So they said, Well, we can't remove it. People with this and you know, this stuff, metal in the shoulder or something like that. We're going to send you to a bigger hospital up in Boston. So they do. I go in there thinking they just got to pull a shot of metal out. You know, I'm thinking, is it a bigger operation or something? Yeah, they just numbed up the area and he pulls out this metal and I take a look and it's like a little shiny cylinder tube, like stainless steel. And I-
+Well, I was having some shoulder pain, and I went to the local hospital, and they were going to give me an MRI to check it out, see if I tore anything in my shoulder. And they asked me if I work with metal or anything before you do an MRI, and I said, "Yeah, I'm a pipe fitter welder." And they said, "Well, we'll have to do an X-ray first." So-
+
+[00:54:22] Art Bell:  
+Right.
+
+[00:54:23] Caller 16:  
+They X-ray up around my head, my shoulder area, and they said-
+
+[00:54:26] Art Bell:  
+Okay.
+
+[00:54:26] Caller 16:  
+"Oh, you have a piece of metal in your shoulder."
+
+[00:54:30] Art Bell:  
+Really?
+
+[00:54:31] Caller 16:  
+I didn't think anything of it, and I said, Well, maybe you know, something gets under the skin. In my profession, you bump into sharp metal. Could happen. So they said, Well, we can't remove it. People with this and you know, this stuff, metal in the shoulder or something like that. We're going to send you to a bigger hospital up in Boston. So they do. I go in there thinking they just got to pull a shot of metal out. You know, I'm thinking, is it a bigger operation or something? Yeah, they just numbed up the area and he pulls out this metal and I take a look and it's like a little shiny cylinder tube, like stainless steel. And I-
 
 [00:55:07] Art Bell:  
 Wow.
 
 [00:55:07] Caller 16:  
-Asked to look at it, and before I could, you know, the doctor just walks out of the room with it. Yeah, I'm told just to patch me up, which was basically a band aid, and it wasn't really much of a procedure. And then I asked him if I could see the piece of metal, and he said, "Oh, we already got rid of it." And it was
+Asked to look at it, and before I could, you know, the doctor just walks out of the room with it. Yeah, I'm told just to patch me up, which was basically a band aid, and it wasn't really much of a procedure. And then I asked him if I could see the piece of metal, and he said, "Oh, we already got rid of it."
 
-[00:55:28] Art Bell:  
-Oh, and oh!
+[00:55:26] Art Bell:  
+Ooh.
+
+[00:55:28] Caller 16:  
+And it was-
+
+[00:55:30] Art Bell:  
+Oh, I want that!
 
 [00:55:30] Caller 16:  
 And then I go back. Then I go back to my local hospital, my local doctor. I go, that really wasn't much. And one of the nurses there just said, "Yeah, whenever anyone has one of those little pieces of metal in it, we send them into the bigger hospital in Boston."
