@@ -2398,23 +2398,50 @@ September 12th.
 [01:28:36] Art Bell:  
 Well, since- That's right. That's exactly right. Since September 12th. All right, here we go.
 
-[01:28:42] 911 Call (recording):  
-Yes, I have a problem. Are you on, man? What are you reporting and where are you? Oh, my \*\*\* is too small. Hello?
+[01:28:42] Unknown Speaker 13 (recording):  
+Yes, I have a problem.
 
-[01:28:56] 911 Call (recording):  
-Cellular 911. My penis is- My penis enlarger's stuck to my penis.
+[01:28:44] 911 Call (recording):  
+Are you on, man?
+
+[01:28:45] Unknown Speaker 14 (recording):  
+What are you reporting and where are you?
+
+[01:28:48] Unknown Speaker 13 (recording):  
+Oh, my \*\*\* is too small.
+
+[01:28:54] Unknown Speaker 14 (recording):  
+Hello?
+
+[01:28:56] Unknown Speaker 15 (recording):  
+Cellular 911.
+
+[01:28:57] Unknown Speaker 16 (recording):  
+My penis is- My penis enlarger's stuck to my penis.
 
 [01:29:02] Art Bell:  
 What?
 
-[01:29:02] 911 Call (recording):  
+[01:29:02] Unknown Speaker 15 (recording):  
 Are you really talking to me?
 
-[01:29:05] 911 Call (recording):  
+[01:29:05] Unknown Speaker 17 (recording):  
 Cellular 911.
 
-[01:29:14] 911 Call (recording):  
-Cellular- Hello? Hello? Are you guys having a really desperate problem or what? Yes. Do you want to suck my \*\*\*? No, but you can have your friends there do that for you. Okay, you need to stop using the 911. Oh God.
+[01:29:09] Unknown Speaker 18 (recording):  
+Hello?
+
+[01:29:14] Unknown Speaker 19 (recording):  
+Cellular- Hello? Hello? Are you guys having a really desperate problem or what?
+
+[01:29:25] Unknown Speaker 20 (recording):  
+Yes! Do you want to suck my \*\*\*?
+
+[01:29:30] Unknown Speaker 19 (recording):  
+No, but you can have your friends there do that for you. Okay, you need to stop using the 911 system.
+
+[01:29:33] 911 Call (recording):  
+Oh God.
 
 [01:29:35] Art Bell:  
 Ah, see that's bad stuff.
@@ -2455,277 +2482,277 @@ This is a an irate caller again.
 [01:30:36] Art Bell:  
 Another one. All right. Another one. Here we go.
 
-[01:30:39] Unknown Speaker 13 (recording):  
+[01:30:39] Unknown Speaker 21 (recording):  
 Can I help you?
 
-[01:30:40] Unknown Speaker 14 (recording):  
+[01:30:40] Unknown Speaker 22 (recording):  
 Yeah, you know what? Somebody stole my truck right now.
 
-[01:30:43] Unknown Speaker 13 (recording):  
+[01:30:43] Unknown Speaker 21 (recording):  
 Okay, hold on.
 
-[01:30:45] Unknown Speaker 14 (recording):  
+[01:30:45] Unknown Speaker 22 (recording):  
 Hello?
 
-[01:30:47] Unknown Speaker 15 (recording):  
+[01:30:47] Unknown Speaker 23 (recording):  
 Communications.
 
-[01:30:48] Unknown Speaker 13 (recording):  
+[01:30:48] Unknown Speaker 21 (recording):  
 Hey, I-
 
-[01:30:49] Unknown Speaker 15 (recording):  
+[01:30:49] Unknown Speaker 23 (recording):  
 Transfer this?
 
-[01:30:50] Unknown Speaker 13 (recording):  
+[01:30:50] Unknown Speaker 21 (recording):  
 Yeah, it's that guy that-
 
 [01:30:51] 911 Call (recording):  
 Call him again.
 
-[01:30:52] Unknown Speaker 13 (recording):  
+[01:30:52] Unknown Speaker 21 (recording):  
 His truck was freaking towed last month for a 3-day impound. He's telling me it was stolen 10 minutes ago.
 
-[01:30:57] Unknown Speaker 15 (recording):  
+[01:30:57] Unknown Speaker 23 (recording):  
 For a 30-day impound.
 
-[01:30:58] Unknown Speaker 13 (recording):  
+[01:30:58] Unknown Speaker 21 (recording):  
 Yeah, and he is screaming at me and the translator, so-
 
-[01:31:01] Unknown Speaker 15 (recording):  
+[01:31:01] Unknown Speaker 23 (recording):  
 Oh, okay, hold on.
 
-[01:31:04] Unknown Speaker 13 (recording):  
+[01:31:04] Unknown Speaker 21 (recording):  
 Go ahead, sir.
 
-[01:31:05] Unknown Speaker 15 (recording):  
+[01:31:05] Unknown Speaker 23 (recording):  
 911 emergency. How may I help you?
 
-[01:31:08] Unknown Speaker 14 (recording):  
+[01:31:08] Unknown Speaker 22 (recording):  
 Hey, can you call for me or what?
 
-[01:31:10] Unknown Speaker 15 (recording):  
+[01:31:10] Unknown Speaker 23 (recording):  
 Excuse me?
 
-[01:31:12] Unknown Speaker 14 (recording):  
+[01:31:12] Unknown Speaker 22 (recording):  
 Hey, I, I need a help.
 
-[01:31:15] Unknown Speaker 15 (recording):  
+[01:31:15] Unknown Speaker 23 (recording):  
 I'm sorry, I can't understand you, sir. You need a what?
 
-[01:31:18] Unknown Speaker 14 (recording):  
+[01:31:18] Unknown Speaker 22 (recording):  
 I, I have a problem.
 
-[01:31:20] Unknown Speaker 15 (recording):  
+[01:31:20] Unknown Speaker 23 (recording):  
 They're telling me that your car was impounded a month ago. Did you pick up your car from the tow yard?
 
-[01:31:24] Unknown Speaker 14 (recording):  
+[01:31:24] Unknown Speaker 22 (recording):  
 I don't know, \*\*\*\*-
 
-[01:31:26] Unknown Speaker 15 (recording):  
+[01:31:26] Unknown Speaker 23 (recording):  
 Hey, don't talk to me that way.
 
-[01:31:27] Unknown Speaker 14 (recording):  
+[01:31:27] Unknown Speaker 22 (recording):  
 \*\*\*\* you!
 
-[01:31:28] Unknown Speaker 15 (recording):  
+[01:31:28] Unknown Speaker 23 (recording):  
 Okay, goodbye!
 
-[01:31:29] Unknown Speaker 14 (recording):  
+[01:31:29] Unknown Speaker 22 (recording):  
 No, because you can't hear me or what?
 
-[01:31:31] Unknown Speaker 16 (recording):  
+[01:31:31] Unknown Speaker 24 (recording):  
 Okay, I can hear you. I- You're fine.
 
-[01:31:33] Unknown Speaker 14 (recording):  
+[01:31:33] Unknown Speaker 22 (recording):  
 It's supposed to be a live shot. 911, all right? Oh, just call me. I don't f\*\*king say that loud.
 
-[01:31:42] Unknown Speaker 16 (recording):  
+[01:31:42] Unknown Speaker 24 (recording):  
 Okay, I don't know what you're talking about, but let me try to-
 
-[01:31:44] Unknown Speaker 14 (recording):  
+[01:31:44] Unknown Speaker 22 (recording):  
 You want me to-
 
-[01:31:45] Unknown Speaker 16 (recording):  
+[01:31:45] Unknown Speaker 24 (recording):  
 Okay, sir.
 
-[01:31:46] Unknown Speaker 14 (recording):  
+[01:31:46] Unknown Speaker 22 (recording):  
 Fuck you!
 
-[01:31:47] Unknown Speaker 16 (recording):  
+[01:31:47] Unknown Speaker 24 (recording):  
 Sir.
 
-[01:31:48] Unknown Speaker 16 (recording):  
+[01:31:48] Unknown Speaker 24 (recording):  
 Hello?
 
-[01:31:49] Unknown Speaker 14 (recording):  
+[01:31:49] Unknown Speaker 22 (recording):  
 Hey!
 
-[01:31:49] Unknown Speaker 16 (recording):  
+[01:31:49] Unknown Speaker 24 (recording):  
 Okay, if you're gonna yell at me, I'm gonna disconnect with you, okay? There's no reason for you to yell at me.
 
-[01:31:53] Unknown Speaker 14 (recording):  
+[01:31:53] Unknown Speaker 22 (recording):  
 Can you hear me or what?
 
-[01:31:54] Unknown Speaker 16 (recording):  
+[01:31:54] Unknown Speaker 24 (recording):  
 Hey, sir.
 
-[01:31:55] Unknown Speaker 14 (recording):  
+[01:31:55] Unknown Speaker 22 (recording):  
 The \*\*\*\* long distance, so you could help me... my truck or what?
 
-[01:32:00] Unknown Speaker 16 (recording):  
+[01:32:00] Unknown Speaker 24 (recording):  
 Okay, well I'm not gonna help you if you're gonna yell and talk at me like that. Okay, so you need to calm down.
 
-[01:32:04] Unknown Speaker 14 (recording):  
+[01:32:04] Unknown Speaker 22 (recording):  
 So f\*\*k you.
 
-[01:32:06] Unknown Speaker 16 (recording):  
+[01:32:06] Unknown Speaker 24 (recording):  
 Okay.
 
-[01:32:07] Unknown Speaker 14 (recording):  
+[01:32:07] Unknown Speaker 22 (recording):  
 \*\*\*\* you.
 
-[01:32:08] Unknown Speaker 16 (recording):  
+[01:32:08] Unknown Speaker 24 (recording):  
 Okay.
 
-[01:32:08] Unknown Speaker 14 (recording):  
+[01:32:08] Unknown Speaker 22 (recording):  
 \*\*\*\* you.
 
-[01:32:09] Unknown Speaker 16 (recording):  
+[01:32:09] Unknown Speaker 24 (recording):  
 All right. Thank you.
 
-[01:32:10] Unknown Speaker 14 (recording):  
+[01:32:10] Unknown Speaker 22 (recording):  
 \*\*\*\* you.
 
-[01:32:12] Unknown Speaker 16 (recording):  
+[01:32:12] Unknown Speaker 24 (recording):  
 Okay, do you want to talk to somebody else?
 
-[01:32:16] Unknown Speaker 17 (recording):  
+[01:32:16] Unknown Speaker 25 (recording):  
 911.
 
-[01:32:17] Unknown Speaker 14 (recording):  
+[01:32:17] Unknown Speaker 22 (recording):  
 Hey, can you hear me or what?
 
-[01:32:19] Unknown Speaker 17 (recording):  
+[01:32:19] Unknown Speaker 25 (recording):  
 Excuse me?
 
-[01:32:20] Unknown Speaker 14 (recording):  
+[01:32:20] Unknown Speaker 22 (recording):  
 Hey, I need a help. Yeah, I need a help. F\*\*k!
 
-[01:32:25] Unknown Speaker 17 (recording):  
+[01:32:25] Unknown Speaker 25 (recording):  
 Hold on the line. I'll transfer you.
 
-[01:32:26] Unknown Speaker 14 (recording):  
+[01:32:26] Unknown Speaker 22 (recording):  
 To, to somebody, to cops or, or whoever, or-
 
-[01:32:31] Unknown Speaker 17 (recording):  
+[01:32:31] Unknown Speaker 25 (recording):  
 I'm gonna transfer you to-
 
-[01:32:33] Unknown Speaker 14 (recording):  
+[01:32:33] Unknown Speaker 22 (recording):  
 Well, I need a help.
 
-[01:32:36] Unknown Speaker 16 (recording):  
+[01:32:36] Unknown Speaker 24 (recording):  
 911.
 
-[01:32:38] Unknown Speaker 14 (recording):  
+[01:32:38] Unknown Speaker 22 (recording):  
 Yeah, can you hear me, please?
 
-[01:32:40] Unknown Speaker 16 (recording):  
+[01:32:40] Unknown Speaker 24 (recording):  
 Okay, why do you keep calling 911?
 
-[01:32:44] Unknown Speaker 14 (recording):  
+[01:32:44] Unknown Speaker 22 (recording):  
 Because I need your help!
 
-[01:32:45] Unknown Speaker 16 (recording):  
+[01:32:45] Unknown Speaker 24 (recording):  
 Okay, well, you can't hang up! Sir?
 
-[01:32:48] Unknown Speaker 14 (recording):  
+[01:32:48] Unknown Speaker 22 (recording):  
 Help! Can you go to the \*\*\*\* police or something to call me?
 
-[01:32:54] Unknown Speaker 16 (recording):  
+[01:32:54] Unknown Speaker 24 (recording):  
 Okay, hold on a second.
 
-[01:32:54] Unknown Speaker 18 (recording):  
+[01:32:54] Unknown Speaker 26 (recording):  
 Can you hear me?
 
-[01:32:56] Unknown Speaker 14 (recording):  
+[01:32:56] Unknown Speaker 22 (recording):  
 Fuck! Did you hear me or what? Fuck!
 
-[01:32:59] Unknown Speaker 16 (recording):  
+[01:32:59] Unknown Speaker 24 (recording):  
 Okay, what's up with this guy? I guess his car was impounded by somebody and he wants to report it stolen.
 
-[01:33:03] Unknown Speaker 14 (recording):  
+[01:33:03] Unknown Speaker 22 (recording):  
 Can you hear me or what?
 
-[01:33:04] Unknown Speaker 18 (recording):  
+[01:33:04] Unknown Speaker 26 (recording):  
 Yes.
 
-[01:33:05] Unknown Speaker 14 (recording):  
+[01:33:05] Unknown Speaker 22 (recording):  
 Can you hear me?
 
-[01:33:06] Unknown Speaker 18 (recording):  
+[01:33:06] Unknown Speaker 26 (recording):  
 Yes-
 
-[01:33:08] Unknown Speaker 14 (recording):  
+[01:33:08] Unknown Speaker 22 (recording):  
 Can you hear me or what? Can you hear me, yes or no?
 
-[01:33:16] Unknown Speaker 18 (recording):  
+[01:33:16] Unknown Speaker 26 (recording):  
 Okay, we-
 
-[01:33:17] Unknown Speaker 14 (recording):  
+[01:33:17] Unknown Speaker 22 (recording):  
 Okay!
 
-[01:33:18] Unknown Speaker 18 (recording):  
+[01:33:18] Unknown Speaker 26 (recording):  
 Okay, the police department has an officer that's gonna go out there.
 
-[01:33:19] Unknown Speaker 14 (recording):  
+[01:33:19] Unknown Speaker 22 (recording):  
 Somebody... help me... waiting for you-
 
-[01:33:23] Unknown Speaker 18 (recording):  
+[01:33:23] Unknown Speaker 26 (recording):  
 Can you send him over to-
 
-[01:33:24] Unknown Speaker 14 (recording):  
+[01:33:24] Unknown Speaker 22 (recording):  
 Fucking- What? Can you... waiting for you... fucking... or what?
 
-[01:33:29] Unknown Speaker 18 (recording):  
+[01:33:29] Unknown Speaker 26 (recording):  
 You know what? You can just hang up on him.
 
-[01:33:32] Unknown Speaker 16 (recording):  
+[01:33:32] Unknown Speaker 24 (recording):  
 Hello?
 
-[01:33:32] Unknown Speaker 18 (recording):  
+[01:33:32] Unknown Speaker 26 (recording):  
 Yeah.
 
-[01:33:33] Unknown Speaker 14 (recording):  
+[01:33:33] Unknown Speaker 22 (recording):  
 I need your help!
 
-[01:33:34] Unknown Speaker 18 (recording):  
+[01:33:34] Unknown Speaker 26 (recording):  
 You can just hang up on him. He's not listening, and we're taking care of it, so you can just hang up on him.
 
-[01:33:39] Unknown Speaker 16 (recording):  
+[01:33:39] Unknown Speaker 24 (recording):  
 Okay, and you guys are going to go out there?
 
-[01:33:41] Unknown Speaker 18 (recording):  
+[01:33:41] Unknown Speaker 26 (recording):  
 Yeah.
 
-[01:33:41] Unknown Speaker 16 (recording):  
+[01:33:41] Unknown Speaker 24 (recording):  
 Do you have a cell phone number?
 
-[01:33:42] Unknown Speaker 18 (recording):  
+[01:33:42] Unknown Speaker 26 (recording):  
 Unfortunately, yeah.
 
-[01:33:44] Unknown Speaker 16 (recording):  
+[01:33:44] Unknown Speaker 24 (recording):  
 Okay.
 
-[01:33:44] Unknown Speaker 18 (recording):  
+[01:33:44] Unknown Speaker 26 (recording):  
 Okay?
 
-[01:33:45] Unknown Speaker 16 (recording):  
+[01:33:45] Unknown Speaker 24 (recording):  
 Thank you.
 
-[01:33:45] Unknown Speaker 18 (recording):  
+[01:33:45] Unknown Speaker 26 (recording):  
 Thank you. Bye.
 
-[01:33:46] Unknown Speaker 16 (recording):  
+[01:33:46] Unknown Speaker 24 (recording):  
 They are.
 
 [01:33:48] Leland Gregory:  
@@ -2785,115 +2812,115 @@ They're going to squeeze one more in here. Three guns in a blanket. All right, h
 [01:35:12] Leland Gregory:  
 Okay.
 
-[01:35:12] Unknown Speaker 19 (recording):  
+[01:35:12] Unknown Speaker 27 (recording):  
 911 emergency.
 
-[01:35:13] Unknown Speaker 20 (recording):  
+[01:35:13] Unknown Speaker 28 (recording):  
 Hello? Is this the police department?
 
-[01:35:17] Unknown Speaker 19 (recording):  
+[01:35:17] Unknown Speaker 27 (recording):  
 Yes, it is.
 
-[01:35:18] Unknown Speaker 20 (recording):  
+[01:35:18] Unknown Speaker 28 (recording):  
 My name is George Brown.
 
-[01:35:20] Unknown Speaker 19 (recording):  
+[01:35:20] Unknown Speaker 27 (recording):  
 What can I do for you?
 
-[01:35:21] Unknown Speaker 20 (recording):  
+[01:35:21] Unknown Speaker 28 (recording):  
 I was walking through the park and, and two males chased me. They ran from under the blanket and chased me.
 
-[01:35:30] Unknown Speaker 19 (recording):  
+[01:35:30] Unknown Speaker 27 (recording):  
 Did they hurt you?
 
-[01:35:31] Unknown Speaker 20 (recording):  
+[01:35:31] Unknown Speaker 28 (recording):  
 Yes, they did.
 
-[01:35:32] Unknown Speaker 19 (recording):  
+[01:35:32] Unknown Speaker 27 (recording):  
 Are you bleeding?
 
-[01:35:34] Unknown Speaker 20 (recording):  
+[01:35:34] Unknown Speaker 28 (recording):  
 I-
 
-[01:35:35] Unknown Speaker 19 (recording):  
+[01:35:35] Unknown Speaker 27 (recording):  
 Do you need an ambulance?
 
-[01:35:37] Unknown Speaker 20 (recording):  
+[01:35:37] Unknown Speaker 28 (recording):  
 I don't know. I- I've been raped.
 
 [01:35:43] 911 Call (recording):  
 What?
 
-[01:35:46] Unknown Speaker 19 (recording):  
+[01:35:46] Unknown Speaker 27 (recording):  
 Okay, we've- we've got an officer and a policeman on the way. Is your assailant still around?
 
-[01:35:52] Unknown Speaker 20 (recording):  
+[01:35:52] Unknown Speaker 28 (recording):  
 No, I'm at home now. Should I- Should I take a shower?
 
-[01:35:56] Unknown Speaker 19 (recording):  
+[01:35:56] Unknown Speaker 27 (recording):  
 No, don't do anything. Wait until the- till the police officer gets there. What- Where are you?
 
-[01:36:02] Unknown Speaker 20 (recording):  
+[01:36:02] Unknown Speaker 28 (recording):  
 But- But I'm such a mess.
 
-[01:36:04] Unknown Speaker 19 (recording):  
+[01:36:04] Unknown Speaker 27 (recording):  
 Okay, there's a police officer on the way, and-
 
-[01:36:06] Unknown Speaker 20 (recording):  
+[01:36:06] Unknown Speaker 28 (recording):  
 I- I hope he's a nice officer.
 
-[01:36:09] Unknown Speaker 19 (recording):  
+[01:36:09] Unknown Speaker 27 (recording):  
 They're all very nice.
 
 [01:36:12] 911 Call (recording):  
 What's going on?
 
-[01:36:15] Unknown Speaker 19 (recording):  
+[01:36:15] Unknown Speaker 27 (recording):  
 He was raped.
 
-[01:36:19] Unknown Speaker 20 (recording):  
+[01:36:19] Unknown Speaker 28 (recording):  
 Is that all the information you need?
 
 [01:36:22] 911 Call (recording):  
 Thank you.
 
-[01:36:23] Unknown Speaker 19 (recording):  
+[01:36:23] Unknown Speaker 27 (recording):  
 He's gone now. He's at home. He's safe.
 
 [01:36:25] 911 Call (recording):  
 Ask him if he knows who it is.
 
-[01:36:26] Unknown Speaker 19 (recording):  
+[01:36:26] Unknown Speaker 27 (recording):  
 Do you know who attacked you?
 
-[01:36:28] Unknown Speaker 20 (recording):  
+[01:36:28] Unknown Speaker 28 (recording):  
 No, I don't.
 
-[01:36:29] Unknown Speaker 19 (recording):  
+[01:36:29] Unknown Speaker 27 (recording):  
 And you're home now?
 
-[01:36:31] Unknown Speaker 20 (recording):  
+[01:36:31] Unknown Speaker 28 (recording):  
 Yes, I am.
 
-[01:36:31] Unknown Speaker 19 (recording):  
+[01:36:31] Unknown Speaker 27 (recording):  
 And you're safe?
 
-[01:36:32] Unknown Speaker 20 (recording):  
+[01:36:32] Unknown Speaker 28 (recording):  
 I think so.
 
-[01:36:36] Unknown Speaker 19 (recording):  
+[01:36:36] Unknown Speaker 27 (recording):  
 Okay, what did your assailant look like?
 
-[01:36:38] Unknown Speaker 20 (recording):  
+[01:36:38] Unknown Speaker 28 (recording):  
 Um, they were both approximately 6 feet tall. Dark hair, both of them. That's all I remember. They were behind me.
 
-[01:36:51] Unknown Speaker 19 (recording):  
+[01:36:51] Unknown Speaker 27 (recording):  
 Okay. Okay, um, the officers are there now, so they'll talk to you.
 
-[01:37:02] Unknown Speaker 20 (recording):  
+[01:37:02] Unknown Speaker 28 (recording):  
 Thank you.
 
-[01:37:02] Unknown Speaker 19 (recording):  
+[01:37:02] Unknown Speaker 27 (recording):  
 Bye.
 
 [01:37:06] Art Bell:  
@@ -2920,187 +2947,187 @@ This is one of the calls from a lady who, when she calls, they all know her name
 [01:38:15] Art Bell:  
 Mean neighbors. Yeah, a lot of people get in trouble with neighbors. Here we go.
 
-[01:38:21] Unknown Speaker 21 (recording):  
+[01:38:21] Unknown Speaker 29 (recording):  
 911\.
 
-[01:38:22] Unknown Speaker 22 (recording):  
+[01:38:22] Unknown Speaker 30 (recording):  
 Really? Not the side of my property needs to be stopped.
 
-[01:38:24] Unknown Speaker 21 (recording):  
+[01:38:24] Unknown Speaker 29 (recording):  
 What stuff needs to be stopped?
 
-[01:38:27] Unknown Speaker 22 (recording):  
+[01:38:27] Unknown Speaker 30 (recording):  
 These people are harming me on my property.
 
-[01:38:29] Unknown Speaker 21 (recording):  
+[01:38:29] Unknown Speaker 29 (recording):  
 What people are bothering you?
 
-[01:38:31] Unknown Speaker 22 (recording):  
+[01:38:31] Unknown Speaker 30 (recording):  
 The people I used to live next door that moved out.
 
-[01:38:34] Unknown Speaker 21 (recording):  
+[01:38:34] Unknown Speaker 29 (recording):  
 Hmm. What are they doing?
 
-[01:38:35] Unknown Speaker 22 (recording):  
+[01:38:35] Unknown Speaker 30 (recording):  
 Nine one. You should see the hole they put in the side of my foot again.
 
-[01:38:39] Unknown Speaker 21 (recording):  
+[01:38:39] Unknown Speaker 29 (recording):  
 They put a hole in the side of your foot?
 
-[01:38:41] Unknown Speaker 22 (recording):  
+[01:38:41] Unknown Speaker 30 (recording):  
 Yes, they did.
 
-[01:38:42] Unknown Speaker 21 (recording):  
+[01:38:42] Unknown Speaker 29 (recording):  
 Mmm. How did they do that?
 
-[01:38:44] Unknown Speaker 22 (recording):  
+[01:38:44] Unknown Speaker 30 (recording):  
 They have a laser beam out here. They pop electricity and laser beams all the time.
 
-[01:38:49] Unknown Speaker 21 (recording):  
+[01:38:49] Unknown Speaker 29 (recording):  
 They're shooting laser beams out here?
 
-[01:38:51] Unknown Speaker 22 (recording):  
+[01:38:51] Unknown Speaker 30 (recording):  
 Yes. They've been hitting me in the ass too. Listen, I want these people arrested because they cannot harm my body.
 
-[01:38:57] Unknown Speaker 21 (recording):  
+[01:38:57] Unknown Speaker 29 (recording):  
 What kind of equipment are they using that they pop at it?
 
-[01:39:00] Unknown Speaker 22 (recording):  
+[01:39:00] Unknown Speaker 30 (recording):  
 Like I say, they have a laser beam.
 
-[01:39:02] Unknown Speaker 21 (recording):  
+[01:39:02] Unknown Speaker 29 (recording):  
 Oh.
 
-[01:39:03] Unknown Speaker 22 (recording):  
+[01:39:03] Unknown Speaker 30 (recording):  
 They have a thing that they had around the leg of the table that has small bulbs on it. They attach it and that's how they pop electricity around.
 
-[01:39:13] Unknown Speaker 21 (recording):  
+[01:39:13] Unknown Speaker 29 (recording):  
 You said they have small bulbs or balls around it?
 
-[01:39:17] Unknown Speaker 22 (recording):  
+[01:39:17] Unknown Speaker 30 (recording):  
 Bulbs. B-U-L-B-S.
 
-[01:39:19] Unknown Speaker 21 (recording):  
+[01:39:19] Unknown Speaker 29 (recording):  
 Oh. And then that has a laser beam attached to it, and that's what they're shooting at your foot?
 
-[01:39:24] Unknown Speaker 22 (recording):  
+[01:39:24] Unknown Speaker 30 (recording):  
 Yes. They've been hitting me in the ass too. Sitting at my table...
 
-[01:39:26] Unknown Speaker 21 (recording):  
+[01:39:26] Unknown Speaker 29 (recording):  
 In your ass too? Oh.
 
-[01:39:29] Unknown Speaker 22 (recording):  
+[01:39:29] Unknown Speaker 30 (recording):  
 Sitting at my table, I reported they've been hitting me in the ass, but they're hitting my knees. Well, I barely walk because he's not too hung. You should see the size of the hole that they put in the side of my foot. When I go to bed at night...
 
-[01:39:42] Unknown Speaker 21 (recording):  
+[01:39:42] Unknown Speaker 29 (recording):  
 Mm-hmm.
 
-[01:39:43] Unknown Speaker 22 (recording):  
+[01:39:43] Unknown Speaker 30 (recording):  
 They keep shooting that beam at me while I'm in my bed, and hitting my foot, that I can't even go to bed right away.
 
-[01:39:48] Unknown Speaker 21 (recording):  
+[01:39:48] Unknown Speaker 29 (recording):  
 Yeah.
 
-[01:39:49] Unknown Speaker 22 (recording):  
+[01:39:49] Unknown Speaker 30 (recording):  
 Go to sleep right away.
 
-[01:39:50] Unknown Speaker 21 (recording):  
+[01:39:50] Unknown Speaker 29 (recording):  
 So there's no place in the house you can go that the beams can't reach you?
 
-[01:39:54] Unknown Speaker 22 (recording):  
+[01:39:54] Unknown Speaker 30 (recording):  
 No, there isn't. I sit in the family room. I'm in my bedroom, and that night is dark out at night. And when...
 
-[01:40:00] Unknown Speaker 21 (recording):  
+[01:40:00] Unknown Speaker 29 (recording):  
 And your neighbors are doing this to you?
 
-[01:40:02] Unknown Speaker 22 (recording):  
+[01:40:02] Unknown Speaker 30 (recording):  
 They used to be in our house. They moved in to cause trouble. They moved out. They're still causing the trouble.
 
-[01:40:08] Unknown Speaker 21 (recording):  
+[01:40:08] Unknown Speaker 29 (recording):  
 They don't live with you anymore?
 
-[01:40:10] Unknown Speaker 22 (recording):  
+[01:40:10] Unknown Speaker 30 (recording):  
 They never did live with me.
 
-[01:40:11] Unknown Speaker 21 (recording):  
+[01:40:11] Unknown Speaker 29 (recording):  
 Oh, they lived...
 
-[01:40:12] Unknown Speaker 22 (recording):  
+[01:40:12] Unknown Speaker 30 (recording):  
 I don't know the people. They moved in next door to cause harm to me for that tramp that was after my husband.
 
-[01:40:18] Unknown Speaker 21 (recording):  
+[01:40:18] Unknown Speaker 29 (recording):  
 Oh. Is your... Your husband's dead, right? He died?
 
-[01:40:22] Unknown Speaker 22 (recording):  
+[01:40:22] Unknown Speaker 30 (recording):  
 Yes, he is. Been dead since...
 
-[01:40:27] Unknown Speaker 21 (recording):  
+[01:40:27] Unknown Speaker 29 (recording):  
 Okay. Okay. Well, we're talking...
 
-[01:40:29] Unknown Speaker 22 (recording):  
+[01:40:29] Unknown Speaker 30 (recording):  
 Been dead for 11 years or so.
 
-[01:40:30] Unknown Speaker 21 (recording):  
+[01:40:30] Unknown Speaker 29 (recording):  
 Oh, okay.
 
-[01:40:31] Unknown Speaker 22 (recording):  
+[01:40:31] Unknown Speaker 30 (recording):  
 He told these people to stop bothering us all. He told them to stop bothering him. That's how he had the cancer.
 
-[01:40:36] Unknown Speaker 21 (recording):  
+[01:40:36] Unknown Speaker 29 (recording):  
 Mm-hmm. Okay. Because he had these laser beams on him, too?
 
-[01:40:40] Unknown Speaker 22 (recording):  
+[01:40:40] Unknown Speaker 30 (recording):  
 Yes.
 
-[01:40:40] Unknown Speaker 21 (recording):  
+[01:40:40] Unknown Speaker 29 (recording):  
 Mm-hmm.
 
-[01:40:41] Unknown Speaker 22 (recording):  
+[01:40:41] Unknown Speaker 30 (recording):  
 They don't listen to nobody.
 
-[01:40:43] Unknown Speaker 21 (recording):  
+[01:40:43] Unknown Speaker 29 (recording):  
 Okay. All right.
 
-[01:40:44] Unknown Speaker 22 (recording):  
+[01:40:44] Unknown Speaker 30 (recording):  
 They're on drugs.
 
-[01:40:45] Unknown Speaker 21 (recording):  
+[01:40:45] Unknown Speaker 29 (recording):  
 Okay.
 
-[01:40:46] Unknown Speaker 22 (recording):  
+[01:40:46] Unknown Speaker 30 (recording):  
 They're on drugs.
 
-[01:40:47] Unknown Speaker 21 (recording):  
+[01:40:47] Unknown Speaker 29 (recording):  
 Okay.
 
-[01:40:47] Unknown Speaker 22 (recording):  
+[01:40:47] Unknown Speaker 30 (recording):  
 And they think they're very wealthy.
 
-[01:40:49] Unknown Speaker 21 (recording):  
+[01:40:49] Unknown Speaker 29 (recording):  
 Okay. Well, we will tell them to stop it, okay?
 
-[01:40:53] Unknown Speaker 22 (recording):  
+[01:40:53] Unknown Speaker 30 (recording):  
 I want them arrested because I have my assault and battery charges.
 
-[01:40:57] Unknown Speaker 21 (recording):  
+[01:40:57] Unknown Speaker 29 (recording):  
 Okay.
 
-[01:40:58] Unknown Speaker 22 (recording):  
+[01:40:58] Unknown Speaker 30 (recording):  
 You know what assault and battery is?
 
-[01:40:59] Unknown Speaker 21 (recording):  
+[01:40:59] Unknown Speaker 29 (recording):  
 Yes, I sure do.
 
-[01:41:00] Unknown Speaker 22 (recording):  
+[01:41:00] Unknown Speaker 30 (recording):  
 Well, the police department's supposed to arrest people for assault and battery.
 
-[01:41:04] Unknown Speaker 21 (recording):  
+[01:41:04] Unknown Speaker 29 (recording):  
 Okay. Well, we will. We'll go out there and look for them.
 
-[01:41:07] Unknown Speaker 22 (recording):  
+[01:41:07] Unknown Speaker 30 (recording):  
 Yeah, well, make sure you come out here and arrest them.
 
-[01:41:10] Unknown Speaker 21 (recording):  
+[01:41:10] Unknown Speaker 29 (recording):  
 All right. Thank you.
 
 [01:41:12] Art Bell:  
@@ -3154,46 +3181,46 @@ Oh yeah.
 [01:42:32] Art Bell:  
 All right. Here we go.
 
-[01:42:35] Unknown Speaker 23 (recording):  
+[01:42:35] Unknown Speaker 31 (recording):  
 I need a man with guns up here.
 
-[01:42:40] Unknown Speaker 24 (recording):  
+[01:42:40] Unknown Speaker 32 (recording):  
 You do.
 
-[01:42:41] Unknown Speaker 23 (recording):  
+[01:42:41] Unknown Speaker 31 (recording):  
 I do. I'm in the same room. I don't know what's going on, but this ****** is chasing a deer, you know what I'm saying? And this ****** is chasing a deer into my car. Now I'm going to pick the deer up and put him in the back seat. I'm going to tell you to get him sick, you know what I'm saying? That ****** is tearing my ****** car apart there.
 
 [01:43:01] 911 Call (recording):  
 You know what I'm saying?
 
-[01:43:02] Unknown Speaker 24 (recording):  
+[01:43:02] Unknown Speaker 32 (recording):  
 Well, where's all this taking place?
 
-[01:43:05] Unknown Speaker 23 (recording):  
+[01:43:05] Unknown Speaker 31 (recording):  
 You know where the farm garage is? In the 90? The farm garage, where they set up the farm? I don't mean to tell you that out here. They're carrying shit out of the backseat. And they're sitting in the back, standing there.
 
-[01:43:19] Unknown Speaker 24 (recording):  
+[01:43:19] Unknown Speaker 32 (recording):  
 And where are you at?
 
-[01:43:20] Unknown Speaker 23 (recording):  
+[01:43:20] Unknown Speaker 31 (recording):  
 I'm doing a telephone booth. The song champion telephone booth down. You want to stand here and see it.
 
-[01:43:26] Unknown Speaker 24 (recording):  
+[01:43:26] Unknown Speaker 32 (recording):  
 And where are you at?
 
-[01:43:27] Unknown Speaker 23 (recording):  
+[01:43:27] Unknown Speaker 31 (recording):  
 In the telephone booth. That's what I told you.
 
-[01:43:30] Unknown Speaker 24 (recording):  
+[01:43:30] Unknown Speaker 32 (recording):  
 Whereabouts?
 
-[01:43:31] Unknown Speaker 23 (recording):  
+[01:43:31] Unknown Speaker 31 (recording):  
 I'll tell you where the fog is. They said there was fog over here. Fog. You know them cars? Fog. By the Mobil station. Mobil. I was in the gas station. A dog came back and chained me in the downed telephone booth.
 
-[01:43:45] Unknown Speaker 24 (recording):  
+[01:43:45] Unknown Speaker 32 (recording):  
 You sure it's not a Sunoco station?
 
-[01:43:47] Unknown Speaker 23 (recording):  
+[01:43:47] Unknown Speaker 31 (recording):  
 Let me see. I mean, yeah, that one is the Sunoco station. This a**hole kicked my back window- I didn't take him with me there to get him sick, you understand?
 
 [01:44:09] 911 Call (recording):  
@@ -3262,22 +3289,22 @@ Okay.
 [01:46:19] Art Bell:  
 All right, here-
 
-[01:46:20] Unknown Speaker 25 (recording):  
+[01:46:20] Unknown Speaker 33 (recording):  
 911, what are you reporting?
 
-[01:46:22] Unknown Speaker 26 (recording):  
+[01:46:22] Unknown Speaker 34 (recording):  
 This is a test. I have just purchased a Magnavox Mobile 911, and I was told to call you in order to check and make sure the unit is working.
 
-[01:46:31] Unknown Speaker 25 (recording):  
+[01:46:31] Unknown Speaker 33 (recording):  
 Okay, well, that's really not legal to do, but we'll let it go. Okay, thanks.
 
-[01:46:35] Unknown Speaker 26 (recording):  
+[01:46:35] Unknown Speaker 34 (recording):  
 Thank you.
 
-[01:46:36] Unknown Speaker 25 (recording):  
+[01:46:36] Unknown Speaker 33 (recording):  
 Bye.
 
-[01:46:36] Unknown Speaker 26 (recording):  
+[01:46:36] Unknown Speaker 34 (recording):  
 Bye.
 
 [01:46:39] Art Bell:  
@@ -3337,103 +3364,103 @@ Yes.
 [01:48:38] Art Bell:  
 Yeah, neighbors. Here we go.
 
-[01:48:40] Unknown Speaker 27 (recording):  
+[01:48:40] Unknown Speaker 35 (recording):  
 Listen, I'm going to transfer you a super call, okay?
 
-[01:48:43] Unknown Speaker 28 (recording):  
+[01:48:43] Unknown Speaker 36 (recording):  
 Oh no, you're not.
 
-[01:48:44] Unknown Speaker 27 (recording):  
+[01:48:44] Unknown Speaker 35 (recording):  
 Yes, I...
 
-[01:48:45] Unknown Speaker 28 (recording):  
+[01:48:45] Unknown Speaker 36 (recording):  
 I know what you're doing.
 
-[01:48:46] Unknown Speaker 27 (recording):  
+[01:48:46] Unknown Speaker 35 (recording):  
 What?
 
-[01:48:47] Unknown Speaker 28 (recording):  
+[01:48:47] Unknown Speaker 36 (recording):  
 I know, you're sneaky.
 
-[01:48:49] Unknown Speaker 27 (recording):  
+[01:48:49] Unknown Speaker 35 (recording):  
 Let me tell you something.
 
-[01:48:50] Unknown Speaker 28 (recording):  
+[01:48:50] Unknown Speaker 36 (recording):  
 What?
 
-[01:48:51] Unknown Speaker 27 (recording):  
+[01:48:51] Unknown Speaker 35 (recording):  
 This lady believes that the people downstairs...
 
-[01:48:53] Unknown Speaker 28 (recording):  
+[01:48:53] Unknown Speaker 36 (recording):  
 Uh-huh.
 
-[01:48:54] Unknown Speaker 27 (recording):  
+[01:48:54] Unknown Speaker 35 (recording):  
 Are cooking a human being.
 
-[01:48:56] Unknown Speaker 28 (recording):  
+[01:48:56] Unknown Speaker 36 (recording):  
 A what?
 
-[01:48:57] Unknown Speaker 27 (recording):  
+[01:48:57] Unknown Speaker 35 (recording):  
 Are cooking a human being.
 
 [01:48:58] 911 Call (recording):  
 That's one of the trouble.
 
-[01:49:01] Unknown Speaker 28 (recording):  
+[01:49:01] Unknown Speaker 36 (recording):  
 Okay.
 
-[01:49:02] Unknown Speaker 27 (recording):  
+[01:49:02] Unknown Speaker 35 (recording):  
 Okay, and I know what.
 
-[01:49:03] Unknown Speaker 28 (recording):  
+[01:49:03] Unknown Speaker 36 (recording):  
 Brenda, this call's for you.
 
-[01:49:04] Unknown Speaker 27 (recording):  
+[01:49:04] Unknown Speaker 35 (recording):  
 Well, let me transfer this one first, okay?
 
-[01:49:06] Unknown Speaker 28 (recording):  
+[01:49:06] Unknown Speaker 36 (recording):  
 Uh huh.
 
-[01:49:07] Unknown Speaker 27 (recording):  
+[01:49:07] Unknown Speaker 35 (recording):  
 But she would like for us to send somebody out to check behind, because she thinks that a teenager disappeared and they may be cooking him.
 
-[01:49:14] Unknown Speaker 28 (recording):  
+[01:49:14] Unknown Speaker 36 (recording):  
 Okay.
 
-[01:49:14] Unknown Speaker 27 (recording):  
+[01:49:14] Unknown Speaker 35 (recording):  
 Okay?
 
-[01:49:15] Unknown Speaker 28 (recording):  
+[01:49:15] Unknown Speaker 36 (recording):  
 Uh-huh.
 
-[01:49:15] Unknown Speaker 27 (recording):  
+[01:49:15] Unknown Speaker 35 (recording):  
 Bye.
 
-[01:49:16] Unknown Speaker 28 (recording):  
+[01:49:16] Unknown Speaker 36 (recording):  
 May I help you?
 
-[01:49:17] Unknown Speaker 29 (recording):  
+[01:49:17] Unknown Speaker 37 (recording):  
 Yeah. What's going on is my neighbor downstairs, she lives downstairs.
 
-[01:49:24] Unknown Speaker 28 (recording):  
+[01:49:24] Unknown Speaker 36 (recording):  
 Your neighbor downstairs? Uh-huh.
 
-[01:49:26] Unknown Speaker 29 (recording):  
+[01:49:26] Unknown Speaker 37 (recording):  
 My neighbor downstairs is about two or three months. They cook something about between 10:30 to 11 o'clock at night. They're cooking right now. It smells... It doesn't smell like a regular food. It doesn't smell like that food.
 
-[01:49:41] Unknown Speaker 28 (recording):  
+[01:49:41] Unknown Speaker 36 (recording):  
 What do you think it is?
 
-[01:49:43] Unknown Speaker 29 (recording):  
+[01:49:43] Unknown Speaker 37 (recording):  
 Well, we thought about it. Maybe, I mean, our instincts, for some reason, tell us maybe they're cooking something. But cooking that food.
 
-[01:49:53] Unknown Speaker 28 (recording):  
+[01:49:53] Unknown Speaker 36 (recording):  
 Okay.
 
-[01:49:54] Unknown Speaker 29 (recording):  
+[01:49:54] Unknown Speaker 37 (recording):  
 No, they live right downstairs.
 
-[01:49:56] Unknown Speaker 28 (recording):  
+[01:49:56] Unknown Speaker 36 (recording):  
 Okay, we'll check it out for you. We'll check it out.
 
 [01:50:00] Art Bell:  
@@ -3523,22 +3550,22 @@ So the best you can do is get a you know the best you can do is get a first gene
 [01:52:43] Art Bell:  
 All right, here is something called Sundown, whatever that is. Here we go.
 
-[01:52:47] Unknown Speaker 30 (recording):  
+[01:52:47] Unknown Speaker 38 (recording):  
 Communications, can I help you?
 
-[01:52:49] Unknown Speaker 31 (recording):  
+[01:52:49] Unknown Speaker 39 (recording):  
 This is non-emergency.
 
-[01:52:50] Unknown Speaker 30 (recording):  
+[01:52:50] Unknown Speaker 38 (recording):  
 Okay.
 
-[01:52:51] Unknown Speaker 31 (recording):  
+[01:52:51] Unknown Speaker 39 (recording):  
 All right. Sir, could you tell me what time the sun goes down?
 
 [01:52:56] Art Bell:  
 Oh.
 
-[01:52:58] Unknown Speaker 30 (recording):  
+[01:52:58] Unknown Speaker 38 (recording):  
 I'm not sure on that one. Hang on just a second.
 
 [01:53:03] Art Bell:  
@@ -3612,160 +3639,160 @@ This is a very interesting call.
 [01:57:01] Art Bell:  
 All right, Itchy Legs.
 
-[01:57:02] Unknown Speaker 32 (recording):  
+[01:57:02] Unknown Speaker 40 (recording):  
 911 emergency.
 
-[01:57:04] Unknown Speaker 33 (recording):  
+[01:57:04] Unknown Speaker 41 (recording):  
 Look, my legs, they itch so bad I think I'm going to go crazy.
 
-[01:57:12] Unknown Speaker 32 (recording):  
+[01:57:12] Unknown Speaker 40 (recording):  
 Okay, your legs itch very bad?
 
-[01:57:14] Unknown Speaker 33 (recording):  
+[01:57:14] Unknown Speaker 41 (recording):  
 My- Are you listening to me?
 
-[01:57:16] Unknown Speaker 32 (recording):  
+[01:57:16] Unknown Speaker 40 (recording):  
 I sure am.
 
-[01:57:17] Unknown Speaker 33 (recording):  
+[01:57:17] Unknown Speaker 41 (recording):  
 All right now. My legs are itching so bad-
 
-[01:57:21] Unknown Speaker 32 (recording):  
+[01:57:21] Unknown Speaker 40 (recording):  
 Uh-huh.
 
-[01:57:22] Unknown Speaker 33 (recording):  
+[01:57:22] Unknown Speaker 41 (recording):  
 That they're driving me crazy.
 
-[01:57:25] Unknown Speaker 32 (recording):  
+[01:57:25] Unknown Speaker 40 (recording):  
 Okay, would you like to speak with the paramedics?
 
-[01:57:28] Unknown Speaker 33 (recording):  
+[01:57:28] Unknown Speaker 41 (recording):  
 I would like to speak to them, please. Thank you.
 
-[01:57:30] Unknown Speaker 32 (recording):  
+[01:57:30] Unknown Speaker 40 (recording):  
 Sure, let me transfer you. Hold on, please.
 
-[01:57:35] Unknown Speaker 34 (recording):  
+[01:57:35] Unknown Speaker 42 (recording):  
 Fire emergency?
 
-[01:57:36] Unknown Speaker 33 (recording):  
+[01:57:36] Unknown Speaker 41 (recording):  
 Hello. Is this medics?
 
-[01:57:38] Unknown Speaker 34 (recording):  
+[01:57:38] Unknown Speaker 42 (recording):  
 This is the fire department.
 
-[01:57:41] Unknown Speaker 33 (recording):  
+[01:57:41] Unknown Speaker 41 (recording):  
 Fire department?
 
-[01:57:41] Unknown Speaker 34 (recording):  
+[01:57:41] Unknown Speaker 42 (recording):  
 Uh-huh. What did you need?
 
-[01:57:42] Unknown Speaker 33 (recording):  
+[01:57:42] Unknown Speaker 41 (recording):  
 Well, I don't- I have no fire. I have no fire.
 
-[01:57:45] Unknown Speaker 34 (recording):  
+[01:57:45] Unknown Speaker 42 (recording):  
 Okay, you need paramedics?
 
-[01:57:47] Unknown Speaker 33 (recording):  
+[01:57:47] Unknown Speaker 41 (recording):  
 Excuse me?
 
-[01:57:47] Unknown Speaker 34 (recording):  
+[01:57:47] Unknown Speaker 42 (recording):  
 Do you need paramedics?
 
-[01:57:49] Unknown Speaker 33 (recording):  
+[01:57:49] Unknown Speaker 41 (recording):  
 Uh, I don't know whether I need paramedics. I don't know.
 
-[01:57:54] Unknown Speaker 34 (recording):  
+[01:57:54] Unknown Speaker 42 (recording):  
 What's the problem?
 
-[01:57:55] Unknown Speaker 33 (recording):  
+[01:57:55] Unknown Speaker 41 (recording):  
 My legs, my legs are itching something terrible. It's been that way for two, three days now.
 
-[01:58:02] Unknown Speaker 34 (recording):  
+[01:58:02] Unknown Speaker 42 (recording):  
 Okay, how's your breathing?
 
-[01:58:04] Unknown Speaker 33 (recording):  
+[01:58:04] Unknown Speaker 41 (recording):  
 My breathing is fine. It's just that my legs itch me something terrible.
 
-[01:58:09] Unknown Speaker 34 (recording):  
+[01:58:09] Unknown Speaker 42 (recording):  
 Is there a rash on it?
 
-[01:58:10] Unknown Speaker 33 (recording):  
+[01:58:10] Unknown Speaker 41 (recording):  
 A rash, that's right. I've been to the doctors, and I- I have a rash on my legs. Do you understand?
 
-[01:58:20] Unknown Speaker 34 (recording):  
+[01:58:20] Unknown Speaker 42 (recording):  
 Uh-huh.
 
-[01:58:21] Unknown Speaker 33 (recording):  
+[01:58:21] Unknown Speaker 41 (recording):  
 I'm not going crazy. I have all my marbles. Do you understand?
 
-[01:58:26] Unknown Speaker 34 (recording):  
+[01:58:26] Unknown Speaker 42 (recording):  
 Okay. Are you nauseous or have you been vomiting?
 
-[01:58:28] Unknown Speaker 33 (recording):  
+[01:58:28] Unknown Speaker 41 (recording):  
 Excuse me, please?
 
-[01:58:29] Unknown Speaker 34 (recording):  
+[01:58:29] Unknown Speaker 42 (recording):  
 Are you nauseous or have you been vomiting?
 
-[01:58:31] Unknown Speaker 33 (recording):  
+[01:58:31] Unknown Speaker 41 (recording):  
 No, no vomiting.
 
-[01:58:33] Unknown Speaker 34 (recording):  
+[01:58:33] Unknown Speaker 42 (recording):  
 Okay.
 
-[01:58:33] Unknown Speaker 33 (recording):  
+[01:58:33] Unknown Speaker 41 (recording):  
 Nothing like that. Just my legs itch me.
 
-[01:58:34] Unknown Speaker 34 (recording):  
+[01:58:34] Unknown Speaker 42 (recording):  
 How does your skin-
 
-[01:58:35] Unknown Speaker 33 (recording):  
+[01:58:35] Unknown Speaker 41 (recording):  
 I just don't- I just want- My, my legs itch.
 
-[01:58:38] Unknown Speaker 34 (recording):  
+[01:58:38] Unknown Speaker 42 (recording):  
 Okay, I need you to answer a couple questions. Are you-
 
-[01:58:41] Unknown Speaker 33 (recording):  
+[01:58:41] Unknown Speaker 41 (recording):  
 All right.
 
-[01:58:42] Unknown Speaker 34 (recording):  
+[01:58:42] Unknown Speaker 42 (recording):  
 Are you pale, cool, or sweaty?
 
-[01:58:43] Unknown Speaker 33 (recording):  
+[01:58:43] Unknown Speaker 41 (recording):  
 Am I what?
 
-[01:58:44] Unknown Speaker 34 (recording):  
+[01:58:44] Unknown Speaker 42 (recording):  
 Are you pale, cool, or sweaty?
 
-[01:58:46] Unknown Speaker 33 (recording):  
+[01:58:46] Unknown Speaker 41 (recording):  
 No, no, no, nothing like that. Just my legs itch.
 
-[01:58:50] Unknown Speaker 34 (recording):  
+[01:58:50] Unknown Speaker 42 (recording):  
 Okay, is there any pain with that?
 
-[01:58:52] Unknown Speaker 33 (recording):  
+[01:58:52] Unknown Speaker 41 (recording):  
 Any pain?
 
-[01:58:53] Unknown Speaker 34 (recording):  
+[01:58:53] Unknown Speaker 42 (recording):  
 Uh-huh.
 
-[01:58:54] Unknown Speaker 33 (recording):  
+[01:58:54] Unknown Speaker 41 (recording):  
 Just a very bad itch.
 
-[01:58:57] Unknown Speaker 34 (recording):  
+[01:58:57] Unknown Speaker 42 (recording):  
 Okay. So we'll be right there, okay?
 
-[01:58:59] Unknown Speaker 33 (recording):  
+[01:58:59] Unknown Speaker 41 (recording):  
 Now look, I don't want to spend a lot of money on an ambulance and things like that because it isn't so- My legs itch me very bad.
 
-[01:59:09] Unknown Speaker 34 (recording):  
+[01:59:09] Unknown Speaker 42 (recording):  
 That's fine. You can tell the paramedics when they get there, okay?
 
-[01:59:11] Unknown Speaker 33 (recording):  
+[01:59:11] Unknown Speaker 41 (recording):  
 All right. Thank you.
 
-[01:59:12] Unknown Speaker 34 (recording):  
+[01:59:12] Unknown Speaker 42 (recording):  
 Okay. Bye-bye.
 
 [01:59:15] Art Bell:  
@@ -3864,121 +3891,121 @@ Yeah.
 [02:01:57] Art Bell:  
 Here we go.
 
-[02:01:58] Unknown Speaker 35 (recording):  
+[02:01:58] Unknown Speaker 43 (recording):  
 Hi, ma'am. Can I help you?
 
-[02:02:00] Unknown Speaker 36 (recording):  
+[02:02:00] Unknown Speaker 44 (recording):  
 Yes. Would you tell me how to put batteries in my little fan here? It says I have a double A battery, but on here says one double A plus, and then the bottom says plus double A one.
 
-[02:02:15] Unknown Speaker 35 (recording):  
+[02:02:15] Unknown Speaker 43 (recording):  
 Okay.
 
-[02:02:16] Unknown Speaker 36 (recording):  
+[02:02:16] Unknown Speaker 44 (recording):  
 How do I, how do I do that?
 
 [02:02:17] Art Bell:  
 Ay yi yi.
 
-[02:02:18] Unknown Speaker 35 (recording):  
+[02:02:18] Unknown Speaker 43 (recording):  
 Well, did you open up the back where the batteries go in?
 
-[02:02:23] Unknown Speaker 36 (recording):  
+[02:02:23] Unknown Speaker 44 (recording):  
 I didn't hear you.
 
-[02:02:24] Unknown Speaker 35 (recording):  
+[02:02:24] Unknown Speaker 43 (recording):  
 Did you open it up where the batteries go in?
 
-[02:02:26] Unknown Speaker 36 (recording):  
+[02:02:26] Unknown Speaker 44 (recording):  
 Yeah.
 
-[02:02:27] Unknown Speaker 35 (recording):  
+[02:02:27] Unknown Speaker 43 (recording):  
 Okay. Is there any directions as far as which one? Because do you see where the plus is?
 
-[02:02:32] Unknown Speaker 36 (recording):  
+[02:02:32] Unknown Speaker 44 (recording):  
 I see where it's a little round wires.
 
-[02:02:37] Unknown Speaker 35 (recording):  
+[02:02:37] Unknown Speaker 43 (recording):  
 Okay, ma'am, hold on one second, okay?
 
-[02:02:39] Unknown Speaker 36 (recording):  
+[02:02:39] Unknown Speaker 44 (recording):  
 Okay.
 
-[02:02:40] Unknown Speaker 37 (recording):  
+[02:02:40] Unknown Speaker 45 (recording):  
 Plug in major today.
 
-[02:02:43] Unknown Speaker 35 (recording):  
+[02:02:43] Unknown Speaker 43 (recording):  
 Okay. Are you having trouble putting them in the right way?
 
-[02:02:46] Unknown Speaker 36 (recording):  
+[02:02:46] Unknown Speaker 44 (recording):  
 Yes, I am. I don't know how to put them in.
 
-[02:02:49] Unknown Speaker 35 (recording):  
+[02:02:49] Unknown Speaker 43 (recording):  
 Okay. Well, why don't you try putting them in? Make sure that the... See the part where the bump is?
 
-[02:02:55] Unknown Speaker 36 (recording):  
+[02:02:55] Unknown Speaker 44 (recording):  
 Right.
 
-[02:02:55] Unknown Speaker 35 (recording):  
+[02:02:55] Unknown Speaker 43 (recording):  
 That should be where it says plus.
 
-[02:02:58] Unknown Speaker 36 (recording):  
+[02:02:58] Unknown Speaker 44 (recording):  
 Right.
 
-[02:02:58] Unknown Speaker 35 (recording):  
+[02:02:58] Unknown Speaker 43 (recording):  
 Yeah. So wherever it says plus, that should be where the bump is.
 
-[02:03:02] Unknown Speaker 36 (recording):  
+[02:03:02] Unknown Speaker 44 (recording):  
 Okay. And the top one says one double A plus.
 
-[02:03:08] Unknown Speaker 35 (recording):  
+[02:03:08] Unknown Speaker 43 (recording):  
 Okay. Does it take one or two batteries?
 
-[02:03:10] Unknown Speaker 36 (recording):  
+[02:03:10] Unknown Speaker 44 (recording):  
 Two.
 
-[02:03:10] Unknown Speaker 35 (recording):  
+[02:03:10] Unknown Speaker 43 (recording):  
 Two batteries?
 
-[02:03:11] Unknown Speaker 36 (recording):  
+[02:03:11] Unknown Speaker 44 (recording):  
 Yes. And the one at the bottom says plus double A one. And the battery has a plus on it, and the other battery has a plus on it.
 
-[02:03:23] Unknown Speaker 35 (recording):  
+[02:03:23] Unknown Speaker 43 (recording):  
 Well, the plus is referring to the side of the battery, like the top part where the bump is.
 
-[02:03:29] Unknown Speaker 36 (recording):  
+[02:03:29] Unknown Speaker 44 (recording):  
 I see.
 
-[02:03:29] Unknown Speaker 35 (recording):  
+[02:03:29] Unknown Speaker 43 (recording):  
 Okay.
 
-[02:03:29] Unknown Speaker 36 (recording):  
+[02:03:29] Unknown Speaker 44 (recording):  
 Put them in the same way?
 
-[02:03:31] Unknown Speaker 35 (recording):  
+[02:03:31] Unknown Speaker 43 (recording):  
 Put them in exactly the same way. If that doesn't work, take them out and switch them around and see if that works.
 
-[02:03:35] Unknown Speaker 36 (recording):  
+[02:03:35] Unknown Speaker 44 (recording):  
 Okay.
 
-[02:03:36] Unknown Speaker 35 (recording):  
+[02:03:36] Unknown Speaker 43 (recording):  
 Okay.
 
-[02:03:36] Unknown Speaker 36 (recording):  
+[02:03:36] Unknown Speaker 44 (recording):  
 All right. Thank you, ma'am.
 
-[02:03:37] Unknown Speaker 35 (recording):  
+[02:03:37] Unknown Speaker 43 (recording):  
 Well, you're so welcome.
 
-[02:03:38] Unknown Speaker 36 (recording):  
+[02:03:38] Unknown Speaker 44 (recording):  
 God bless you.
 
-[02:03:39] Unknown Speaker 35 (recording):  
+[02:03:39] Unknown Speaker 43 (recording):  
 Okay. God bless you too.
 
-[02:03:40] Unknown Speaker 36 (recording):  
+[02:03:40] Unknown Speaker 44 (recording):  
 Okay. Bye bye.
 
-[02:03:41] Unknown Speaker 35 (recording):  
+[02:03:41] Unknown Speaker 43 (recording):  
 Bye bye.
 
 [02:03:42] Art Bell:  
@@ -4080,196 +4107,196 @@ Yes.
 [02:05:43] Art Bell:  
 Here we go. Snake in hand.
 
-[02:05:44] Unknown Speaker 38 (recording):  
+[02:05:44] Unknown Speaker 46 (recording):  
 911\.
 
-[02:05:45] Unknown Speaker 39 (recording):  
+[02:05:45] Unknown Speaker 47 (recording):  
 Got my son and she won't let go.
 
-[02:05:47] Unknown Speaker 38 (recording):  
+[02:05:47] Unknown Speaker 46 (recording):  
 So is it a snake?
 
-[02:05:49] Unknown Speaker 39 (recording):  
+[02:05:49] Unknown Speaker 47 (recording):  
 Yes.
 
-[02:05:49] Unknown Speaker 38 (recording):  
+[02:05:49] Unknown Speaker 46 (recording):  
 And is it around your son?
 
-[02:05:51] Unknown Speaker 39 (recording):  
+[02:05:51] Unknown Speaker 47 (recording):  
 She's got his thumb, his finger, and she keeps wrapping around him, and I can't get her off of him. I can't get her to release her hold.
 
-[02:05:59] Unknown Speaker 38 (recording):  
+[02:05:59] Unknown Speaker 46 (recording):  
 Okay. So it's a python and he's got a hold of the hand and it's around the rest of the boy?
 
-[02:06:03] Unknown Speaker 39 (recording):  
+[02:06:03] Unknown Speaker 47 (recording):  
 She's on his index finger.
 
-[02:06:07] Unknown Speaker 38 (recording):  
+[02:06:07] Unknown Speaker 46 (recording):  
 Okay.
 
-[02:06:07] Unknown Speaker 39 (recording):  
+[02:06:07] Unknown Speaker 47 (recording):  
 And she keeps wrapping around his arm and as soon as I get part of her off of him...
 
-[02:06:12] Unknown Speaker 38 (recording):  
+[02:06:12] Unknown Speaker 46 (recording):  
 So do you just need, do you need paramedics or do you just need some big strong men to help you out?
 
-[02:06:17] Unknown Speaker 39 (recording):  
+[02:06:17] Unknown Speaker 47 (recording):  
 Big strong... I can't get her to release her hold. She's just-
 
-[02:06:20] Unknown Speaker 38 (recording):  
+[02:06:20] Unknown Speaker 46 (recording):  
 Okay, is she- is she hurting his finger?
 
-[02:06:22] Unknown Speaker 39 (recording):  
+[02:06:22] Unknown Speaker 47 (recording):  
 Yes, she's got a good grip on him.
 
-[02:06:24] Unknown Speaker 38 (recording):  
+[02:06:24] Unknown Speaker 46 (recording):  
 We're going to need to send-
 
-[02:06:24] Unknown Speaker 39 (recording):  
+[02:06:24] Unknown Speaker 47 (recording):  
 She's not poisonous, and she's not
 
-[02:06:26] Unknown Speaker 38 (recording):  
+[02:06:26] Unknown Speaker 46 (recording):  
 Yeah.
 
-[02:06:26] Unknown Speaker 39 (recording):  
+[02:06:26] Unknown Speaker 47 (recording):  
 Real big.
 
-[02:06:27] Unknown Speaker 38 (recording):  
+[02:06:27] Unknown Speaker 46 (recording):  
 How old's the boy?
 
-[02:06:28] Unknown Speaker 39 (recording):  
+[02:06:28] Unknown Speaker 47 (recording):  
 He's 16.
 
-[02:06:30] Unknown Speaker 38 (recording):  
+[02:06:30] Unknown Speaker 46 (recording):  
 Okay, hang on just a minute.
 
-[02:06:32] Unknown Speaker 39 (recording):  
+[02:06:32] Unknown Speaker 47 (recording):  
 Okay.
 
-[02:06:33] Unknown Speaker 38 (recording):  
+[02:06:33] Unknown Speaker 46 (recording):  
 How big is the snake?
 
-[02:06:34] Unknown Speaker 39 (recording):  
+[02:06:34] Unknown Speaker 47 (recording):  
 She's about 5 feet long.
 
-[02:06:36] Unknown Speaker 38 (recording):  
+[02:06:36] Unknown Speaker 46 (recording):  
 Okay.
 
-[02:06:38] Unknown Speaker 39 (recording):  
+[02:06:38] Unknown Speaker 47 (recording):  
 What did you do? You just put your hand in there and she got you? You should know better than to try to get her when she's just fed. I can't. I don't know how.
 
-[02:06:47] Unknown Speaker 38 (recording):  
+[02:06:47] Unknown Speaker 46 (recording):  
 Ma'am, is he just on the arm? The snake. It's not on any other part of his body?
 
-[02:06:51] Unknown Speaker 39 (recording):  
+[02:06:51] Unknown Speaker 47 (recording):  
 It's on his finger.
 
-[02:06:52] Unknown Speaker 38 (recording):  
+[02:06:52] Unknown Speaker 46 (recording):  
 It's on his finger, and it's wrapped around his arm?
 
-[02:06:54] Unknown Speaker 39 (recording):  
+[02:06:54] Unknown Speaker 47 (recording):  
 Uh huh.
 
-[02:06:55] Unknown Speaker 38 (recording):  
+[02:06:55] Unknown Speaker 46 (recording):  
 Okay, we do have them on the way. It's...
 
-[02:06:56] Unknown Speaker 39 (recording):  
+[02:06:56] Unknown Speaker 47 (recording):  
 Okay.
 
-[02:06:57] Unknown Speaker 40 (recording):  
+[02:06:57] Unknown Speaker 48 (recording):  
 She's swallowing my finger. Oh.
 
-[02:07:00] Unknown Speaker 39 (recording):  
+[02:07:00] Unknown Speaker 47 (recording):  
 Oh, she... Yeah, she's got him pretty good.
 
-[02:07:03] Unknown Speaker 38 (recording):  
+[02:07:03] Unknown Speaker 46 (recording):  
 Is that him I can hear?
 
-[02:07:04] Unknown Speaker 39 (recording):  
+[02:07:04] Unknown Speaker 47 (recording):  
 Yeah. I told you we should sell her.
 
-[02:07:09] Unknown Speaker 40 (recording):  
+[02:07:09] Unknown Speaker 48 (recording):  
 Not funny.
 
-[02:07:10] Unknown Speaker 39 (recording):  
+[02:07:10] Unknown Speaker 47 (recording):  
 I'm not laughing. They're sending the paramedics to get her off of you. He just fed her. And he reached in to pick her up.
 
-[02:07:20] Unknown Speaker 38 (recording):  
+[02:07:20] Unknown Speaker 46 (recording):  
 Has it ate lately?
 
-[02:07:22] Unknown Speaker 39 (recording):  
+[02:07:22] Unknown Speaker 47 (recording):  
 Yeah. He just fed her.
 
-[02:07:23] Unknown Speaker 38 (recording):  
+[02:07:23] Unknown Speaker 46 (recording):  
 He... it just barely ate?
 
-[02:07:24] Unknown Speaker 39 (recording):  
+[02:07:24] Unknown Speaker 47 (recording):  
 Yeah, and that's why because she's... She won't eat... She's only eating mice.
 
-[02:07:31] Unknown Speaker 38 (recording):  
+[02:07:31] Unknown Speaker 46 (recording):  
 Uh huh.
 
-[02:07:32] Unknown Speaker 39 (recording):  
+[02:07:32] Unknown Speaker 47 (recording):  
 She normally eats. She can eat five or six of them at a time.
 
-[02:07:35] Unknown Speaker 38 (recording):  
+[02:07:35] Unknown Speaker 46 (recording):  
 Uh huh.
 
-[02:07:36] Unknown Speaker 39 (recording):  
+[02:07:36] Unknown Speaker 47 (recording):  
 And he only fed her one.
 
-[02:07:38] Unknown Speaker 38 (recording):  
+[02:07:38] Unknown Speaker 46 (recording):  
 Oh, so she's still hungry.
 
-[02:07:39] Unknown Speaker 39 (recording):  
+[02:07:39] Unknown Speaker 47 (recording):  
 She's... Yes. She's very hungry. He stuck his hand in the tank and she reached up and got him.
 
-[02:07:44] Unknown Speaker 38 (recording):  
+[02:07:44] Unknown Speaker 46 (recording):  
 I see.
 
-[02:07:44] Unknown Speaker 39 (recording):  
+[02:07:44] Unknown Speaker 47 (recording):  
 She's got a good hold on him. I can't pry her mouth loose.
 
-[02:07:48] Unknown Speaker 40 (recording):  
+[02:07:48] Unknown Speaker 48 (recording):  
 Oh.
 
-[02:07:50] Unknown Speaker 39 (recording):  
+[02:07:50] Unknown Speaker 47 (recording):  
 Try to relax.
 
-[02:07:51] Unknown Speaker 40 (recording):  
+[02:07:51] Unknown Speaker 48 (recording):  
 I can't relax.
 
-[02:07:53] Unknown Speaker 39 (recording):  
+[02:07:53] Unknown Speaker 47 (recording):  
 Try to. You can't feed her just one mouse. Gotta wait until we've got more.
 
-[02:08:09] Unknown Speaker 38 (recording):  
+[02:08:09] Unknown Speaker 46 (recording):  
 Okay, they are on their way. Is she releasing at all, or...?
 
-[02:08:12] Unknown Speaker 39 (recording):  
+[02:08:12] Unknown Speaker 47 (recording):  
 Not releasing at all. I can't get her mouth off of him. She's just... She's... They're on their way. She's clamped on. She's released.
 
-[02:08:23] Unknown Speaker 38 (recording):  
+[02:08:23] Unknown Speaker 46 (recording):  
 She's off him?
 
-[02:08:23] Unknown Speaker 39 (recording):  
+[02:08:23] Unknown Speaker 47 (recording):  
 Yeah.
 
-[02:08:24] Unknown Speaker 38 (recording):  
+[02:08:24] Unknown Speaker 46 (recording):  
 Oh, good. Okay, they should be getting real close.
 
-[02:08:28] Unknown Speaker 39 (recording):  
+[02:08:28] Unknown Speaker 47 (recording):  
 Yeah, they're here.
 
-[02:08:29] Unknown Speaker 38 (recording):  
+[02:08:29] Unknown Speaker 46 (recording):  
 Okay, I'll go ahead and let you go.
 
-[02:08:31] Unknown Speaker 39 (recording):  
+[02:08:31] Unknown Speaker 47 (recording):  
 Okay, thanks.
 
-[02:08:32] Unknown Speaker 38 (recording):  
+[02:08:32] Unknown Speaker 46 (recording):  
 Uh-huh. Bye-bye.
 
-[02:08:32] Unknown Speaker 39 (recording):  
+[02:08:32] Unknown Speaker 47 (recording):  
 Bye.
 
 [02:08:33] Art Bell:  
@@ -4332,94 +4359,94 @@ Okay, let's see. I, with some hesitance, press the button.
 [02:09:49] 911 Call (recording):  
 You're calling PT one
 
-[02:09:50] Unknown Speaker 41 (recording):  
+[02:09:50] Unknown Speaker 49 (recording):  
 Eight six eight, this is... May I help you?
 
-[02:09:52] Unknown Speaker 42 (recording):  
+[02:09:52] Unknown Speaker 50 (recording):  
 Hey, you silly blonde, how you doing tonight?
 
-[02:09:54] Unknown Speaker 41 (recording):  
+[02:09:54] Unknown Speaker 49 (recording):  
 Good.
 
-[02:09:55] Unknown Speaker 42 (recording):  
+[02:09:55] Unknown Speaker 50 (recording):  
 Good, good. Hey, I need to know about the savings that I get on your emergency plan, there.
 
-[02:10:01] Unknown Speaker 41 (recording):  
+[02:10:01] Unknown Speaker 49 (recording):  
 All right. Want to know, sir?
 
-[02:10:05] Unknown Speaker 42 (recording):  
+[02:10:05] Unknown Speaker 50 (recording):  
 Can you speak into the phone? Talk to me. I can't understand you.
 
-[02:10:08] Unknown Speaker 41 (recording):  
+[02:10:08] Unknown Speaker 49 (recording):  
 Okay, what is the information that you want to know?
 
-[02:10:11] Unknown Speaker 42 (recording):  
+[02:10:11] Unknown Speaker 50 (recording):  
 Well, on your emergency plan, you know that I need to know the savings on that there. 10-10-911. You know, for savings on the emergency calls.
 
-[02:10:21] Unknown Speaker 41 (recording):  
+[02:10:21] Unknown Speaker 49 (recording):  
 10-10-911?
 
-[02:10:22] Unknown Speaker 42 (recording):  
+[02:10:22] Unknown Speaker 50 (recording):  
 Yeah, for savings on all my emergency calls. What's the savings on that?
 
-[02:10:30] Unknown Speaker 41 (recording):  
+[02:10:30] Unknown Speaker 49 (recording):  
 For calling what, 911?
 
-[02:10:32] Unknown Speaker 42 (recording):  
+[02:10:32] Unknown Speaker 50 (recording):  
 Yeah, it's savings for 911 calls.
 
-[02:10:36] Unknown Speaker 41 (recording):  
+[02:10:36] Unknown Speaker 49 (recording):  
 I don't understand, sir. 911 is already free, sir. Why you want to use our...
 
-[02:10:40] Unknown Speaker 42 (recording):  
+[02:10:40] Unknown Speaker 50 (recording):  
 It's not free. Damn it! It's 75 cents a charge.
 
-[02:10:43] Unknown Speaker 41 (recording):  
+[02:10:43] Unknown Speaker 49 (recording):  
 911?
 
-[02:10:44] Unknown Speaker 42 (recording):  
+[02:10:44] Unknown Speaker 50 (recording):  
 Yep.
 
-[02:10:46] Unknown Speaker 41 (recording):  
+[02:10:46] Unknown Speaker 49 (recording):  
 Who are you calling damn it?
 
-[02:10:47] Unknown Speaker 42 (recording):  
+[02:10:47] Unknown Speaker 50 (recording):  
 Huh?
 
-[02:10:48] Unknown Speaker 41 (recording):  
+[02:10:48] Unknown Speaker 49 (recording):  
 Who are you calling damn it?
 
-[02:10:49] Unknown Speaker 42 (recording):  
+[02:10:49] Unknown Speaker 50 (recording):  
 You, you silly blonde. So how much can I save?
 
-[02:10:55] Unknown Speaker 41 (recording):  
+[02:10:55] Unknown Speaker 49 (recording):  
 You cannot save nothing, sir.
 
-[02:10:58] Unknown Speaker 42 (recording):  
+[02:10:58] Unknown Speaker 50 (recording):  
 Excuse me?
 
-[02:10:59] Unknown Speaker 41 (recording):  
+[02:10:59] Unknown Speaker 49 (recording):  
 Yes.
 
-[02:11:01] Unknown Speaker 42 (recording):  
+[02:11:01] Unknown Speaker 50 (recording):  
 You can't save nothing?
 
-[02:11:02] Unknown Speaker 41 (recording):  
+[02:11:02] Unknown Speaker 49 (recording):  
 No.
 
-[02:11:04] Unknown Speaker 42 (recording):  
+[02:11:04] Unknown Speaker 50 (recording):  
 So your guy's thing is worthless. Hello?
 
-[02:11:11] Unknown Speaker 41 (recording):  
+[02:11:11] Unknown Speaker 49 (recording):  
 Yeah, I'm there.
 
-[02:11:12] Unknown Speaker 42 (recording):  
+[02:11:12] Unknown Speaker 50 (recording):  
 Yeah. Okay, so what? Do I call another company or something?
 
-[02:11:20] Unknown Speaker 41 (recording):  
+[02:11:20] Unknown Speaker 49 (recording):  
 Yes, sir.
 
-[02:11:21] Unknown Speaker 42 (recording):  
+[02:11:21] Unknown Speaker 50 (recording):  
 You'd best check into it. 75 cents a charge. I want it for free.
 
 [02:11:26] Leland Gregory:  
