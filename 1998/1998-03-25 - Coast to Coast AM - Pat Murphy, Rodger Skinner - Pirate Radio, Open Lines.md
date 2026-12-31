@@ -535,13 +535,13 @@ That's right. That's right.
 And he said, "Well, I can talk to people across the world, you know, with on my computer."
 
 [00:25:08] Art Bell:  
-I know you are raising a really, really interesting question, and all that.
+I know. You are raising a really, really interesting question, and I'll-
 
 [00:25:15] Caller 2 (Gene):  
-Hobby has competition.
+The hobby now has competition.
 
-[00:25:17] Art Bell:  
-That's right. Listen on the air, and he's right. The state of ham radio in America, in the world, is a little tenuous. I look, I love ham radio, and if you watch my studio cams, you can see my ham rig in the background. I'm on ham radio a lot. I'm a radio freak, total freak, right? So I love it. But he's right. Times are a changing.
+[00:25:15] Art Bell:  
+Let me, let me- That's right. Listen on the air, and he's right. The state of ham radio in America, in the world, is a little tenuous. I look, I love ham radio, and if you watch my studio cams, you can see my ham rig in the background. I'm on ham radio a lot. I'm a radio freak, total freak, right? So I love it. But he's right. Times are a changing.
 
 When I began with ham radio, I built my own equipment. I built Heath kits. I built homebrew equipment. You know, stuff you really put together yourself. Those days are over and gone, and you really, with very few exceptions, cannot build the kind of equipment that is being used today. You've got to buy it. That's one.
 

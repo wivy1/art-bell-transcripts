@@ -1175,7 +1175,7 @@ In prison?
 Yeah, it was an extraordinary story. Whether you know whether you agree with someone's philosophy or not, I mean, the
 
 [01:35:49] Art Bell:  
-Why in prison? What did he do during?
+Why in prison, though? What did he do during-
 
 [01:35:51] Brad Steiger:  
 Oh, that's a whole. It's very vague, and of course, you will find those who feel that you know it was government who did it, or he definitely ran afoul. But it was the FDA, or the AMA, or the government, or whatever. I have received all kinds of literature over the years about it. It is a controversial subject. People have to explore it, make their own decisions. But certainly, I don't think you can justify you know having a man sent and die in prison because of his beliefs. You know, if you're not, if they can be disproven, or if they can be demonstrated as injurious, then that's one thing, and the person should be made to cease. But when one is, I mean, he was an accredited scientist. He some of the theories were off the wall to some people. Some of them, I'm quite certain, will probably prove to be valid, or at least valid to some degree. And of course, that's going to start an argument just by my saying that. But again, we have to explore these things with an attitude of openness. And I'm not giving a fair portrayal of his whole theory. I'm simply indicating what I found fascinating was the connection to UFOs.

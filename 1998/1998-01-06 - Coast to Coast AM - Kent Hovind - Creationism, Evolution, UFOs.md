@@ -269,13 +269,19 @@ Well, he knew full well that Eve had been tricked, and he did that voluntarily t
 Ah.
 
 [00:24:49] Kent Hovind:  
-Because of his love for her, just like Christ voluntarily became sin on the cross to
+Because of his love for her, just like Christ voluntarily became sin on the cross to pay-
 
 [00:24:54] Art Bell:  
 Chivalry.
 
 [00:24:55] Kent Hovind:  
-Chivalry, right? I mean, he knew full well what he was doing. According to First Timothy, Eve was deceived; Adam was not. He deliberately took the fruit to save his wife. So, if they lived 900 years and came pre-programmed and were incredibly intelligent, I mean, hundreds and hundreds of times more intelligent than the smartest man alive today. Yes. Plus, they could they lived so long they could pass on this information to their great great great great great great grandchildren. They were still alive. Graph out the dates given in Scripture. You know, Adam knew Noah's daddy for 56 years.
+us.
+
+[00:24:56] Art Bell:  
+Chivalry.
+
+[00:24:57] Kent Hovind:  
+Right. I mean, he knew full well what he was doing. According to First Timothy, Eve was deceived; Adam was not. He deliberately took the fruit to save his wife. So, if they lived 900 years and came pre-programmed and were incredibly intelligent, I mean, hundreds and hundreds of times more intelligent than the smartest man alive today. Yes. Plus, they could they lived so long they could pass on this information to their great great great great great great grandchildren. They were still alive. Graph out the dates given in Scripture. You know, Adam knew Noah's daddy for 56 years.
 
 [00:25:30] Art Bell:  
 All right.

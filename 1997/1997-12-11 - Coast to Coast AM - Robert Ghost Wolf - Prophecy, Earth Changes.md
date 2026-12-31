@@ -161,7 +161,13 @@ Sure, one guy shot an elk, must weigh thirty-two tons. You know, but what's been
 Mountain lions stalking?
 
 [00:25:36] Robert Ghost Wolf:  
-Yes, we're talking about the hunters would be stalking an elk, and hunters work you know in patterns going up a hill so they don't cross each other and wind up shooting each other. And what would happen is they would go up and they would see behind the footprints of the hunter that was tracking the elk, they would see in the footprints of the hunter the footprints of a puma. Now, now they've had a number of incidences even here in Spokane where there was an incident a few weeks ago where a mountain lion was in a schoolyard and they had like automatic doors.
+Yes, we're
+
+[00:25:36] Art Bell:  
+Stalking.
+
+[00:25:36] Robert Ghost Wolf:  
+talking about the hunters would be stalking an elk, and hunters work you know in patterns going up a hill so they don't cross each other and wind up shooting each other. And what would happen is they would go up and they would see behind the footprints of the hunter that was tracking the elk, they would see in the footprints of the hunter the footprints of a puma. Now, now they've had a number of incidences even here in Spokane where there was an incident a few weeks ago where a mountain lion was in a schoolyard and they had like automatic doors.
 
 [00:26:10] Art Bell:  
 Yeah.

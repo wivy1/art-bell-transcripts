@@ -2549,7 +2549,7 @@ The idea, the idea-
 We don't have enough examples yet, Richard, to conclude that.
 
 [02:28:18] Richard C. Hoagland:  
-We have 50 years where we had a standoff with the Russians.
+No, that's- But we have 50 years where we had a standoff with the Russians.
 
 [02:28:21] Art Bell:  
 Yes, that is our one example.

@@ -1625,10 +1625,10 @@ Good morning.
 Hi, turn your radio off, sir.
 
 [01:13:48] Caller 6:  
-Hi. I did.
+Hi. I did. Okay.
 
 [01:13:48] Art Bell:  
-Okay, where are you?
+Where are you?
 
 [01:13:49] Caller 6:  
 I'm in Boulder City, Nevada.
@@ -1916,7 +1916,13 @@ Okay, all right, got you. And we'll repeat that yet again. East of the Rockies, 
 Yeah, I had one more question I wanted to-
 
 [01:27:37] Art Bell:  
-No, you're not allowed to call twice in one show, sir. Oh, that's a sin. West of the Rockies, you're on the air with Cynthia Turnage.
+No, you're not allowed to call twice in one show, sir.
+
+[01:27:40] Caller 10:  
+Oh, I'm sorry.
+
+[01:27:41] Art Bell:  
+That's a sin. West of the Rockies, you're on the air with Cynthia Turnage.
 
 [01:27:46] Caller 11 (Cabot):  
 Yes, hello.
