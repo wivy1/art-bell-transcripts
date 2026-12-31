@@ -690,14 +690,32 @@ Oh no, I don't think so. I was just getting reports of it, and you know, it's on
 [00:59:06] David John Oates:  
 Okay, well then, listen to this.
 
-[00:59:08] Art Bell:  
-Sorry, you referring to the what some are calling an antimatter cloud?
+[00:59:08] Art Bell (recording):  
+Sir, are you referring to the what some are calling an antimatter cloud?
 
-[00:59:13] David John Oates:  
-No, that's a different thing. Now this was a burst. We think from very far away, and he says in reverse, "I'm afraid of that. Afraid it's the one." Very definitive statement. This thing does exist. I'm afraid of that. I'm afraid of that. I'm. I'll do it again. I'm afraid of that. I'm afraid of that. I'm. I'm afraid of that. It's the one.
+[00:59:13] Ray Villard (recording):  
+No, that's a different thing. Now this was a burst. We think from very far away.
+
+[00:59:18] David John Oates:  
+And he says in reverse, "I'm afraid of that. Afraid it's the one." Very definitive statement. This thing does exist.
+
+[00:59:26] Ray Villard (reversed recording):  
+I'm afraid of that. I'm afraid of that. I'm.
+
+[00:59:29] David John Oates:  
+I'll do it again.
+
+[00:59:29] Ray Villard (reversed recording):  
+I'm afraid of that. I'm afraid of that. I'm.
+
+[00:59:32] Art Bell:  
+Huh. I'm afraid of that. It's the one.
+
+[00:59:35] David John Oates:  
+Yeah. I'm afraid of that. Afraid it's the one.
 
 [00:59:37] Art Bell:  
-Yeah. I'm afraid of that. Afraid it's the one. Afraid it's the one.
+Afraid it's the one.
 
 [00:59:38] David John Oates:  
 Yeah. You know, speak for itself.
