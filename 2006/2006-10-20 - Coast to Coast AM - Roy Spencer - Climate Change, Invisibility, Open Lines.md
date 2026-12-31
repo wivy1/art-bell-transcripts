@@ -1370,10 +1370,19 @@ The Book of - No, no, we're talking about the Bible. We got to get some common g
 Excuse me, well, if you're talking about the Bible, I love the entire Bible, but my favorite scripture is Revelations.
 
 [01:37:52] Art Bell:  
-No, no, no. He asked, “What's your least?” Wait a minute, J.C. Your least favorite one?
+No, no, no. He asked you for your least-
 
-[01:37:56] Caller 15 (Downtown Dave):  
-Yeah.
+[01:37:52] J.C.:  
+Especially the part where-
+
+[01:37:54] Art Bell:  
+Wait a minute, J.C.
+
+[01:37:54] Caller 15 (Downtown Dave):  
+Yeah, your least favorite one.
+
+[01:37:56] Art Bell:  
+Yeah. Yeah.
 
 [01:37:56] J.C.:  
 I don't have any least favorite parts of the Bible.
@@ -2285,10 +2294,10 @@ Hi, Art. Art, I've got to tell you this. Your open lines tonight. You know, you'
 Well, it's great to be doing it. Thank you.
 
 [02:30:08] Caller 29 (Linda):  
-First of all, I want to know: Is J.C. part of the New World Order?
+First of all, I want to know: Is J.C. part of the New World Order? That's coming.
 
 [02:30:13] Art Bell:  
-That's coming. You know that I have yet to ask J.C. whether what he thinks about the New World Order.
+You know that I have yet to ask J.C. whether what he thinks about the New World Order.
 
 [02:30:19] Caller 29 (Linda):  
 That'd be.

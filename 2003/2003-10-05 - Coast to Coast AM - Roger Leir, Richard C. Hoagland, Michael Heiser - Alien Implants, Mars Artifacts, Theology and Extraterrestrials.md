@@ -914,10 +914,16 @@ Yeah, I understand.
 You could do that. What you then see on the right, under that overwhelming glare, remember, in a pre-dawn picture. Do you know how dark it is on Mars in a pre-dawn image? Imagine you're standing at Cydonia.
 
 [00:58:12] Art Bell:  
-Well, we have a lot of atmosphere, and so pre-dawn on Earth is not like pre-dawn on Mars. They it would be far darker until the sun actually
+Well, we have a lot of atmosphere, and so pre-dawn on Earth is not
 
-[00:58:22] Richard C. Hoagland:  
-Much darker and roughly 100 times darker.
+[00:58:18] Richard C. Hoagland:  
+Yep.
+
+[00:58:18] Art Bell:  
+Like pre-dawn on Mars. They- it would be far darker until the sun actually-
+
+[00:58:21] Richard C. Hoagland:  
+It would be much darker and roughly 100 times darker. Why?
 
 [00:58:24] Art Bell:  
 100 times, okay.
@@ -2444,31 +2450,55 @@ Which is an official public document through NASA, which questions whether somet
 Well, so did it suggest that such a discovery would perhaps better not be made public?
 
 [02:05:58] Richard C. Hoagland:  
-Yes, it did. Yes, it did.
+Yes.
+
+[02:05:58] Art Bell:  
+It did.
+
+[02:05:59] Richard C. Hoagland:  
+Yes.
 
 [02:05:59] Art Bell:  
-So it set a kind of a policy.
+It did. So it-
+
+[02:06:00] Richard C. Hoagland:  
+Yes.
+
+[02:06:00] Art Bell:  
+It set a kind of a policy.
 
 [02:06:02] Richard C. Hoagland:  
 And it questioned the role of several groups in society.
 
 [02:06:04] Art Bell:  
-Okay, so it said
+Okay, so it set-
 
-[02:06:06] Richard C. Hoagland:  
+[02:06:05] Richard C. Hoagland:  
 Such as religiously
 
 [02:06:06] Art Bell:  
-Yes,
+Yes.
 
 [02:06:07] Richard C. Hoagland:  
-minded people.
+Minded people.
 
 [02:06:08] Art Bell:  
-It set a kind of a policy baseline, right?
+It set a kind of a policy baseline, right? Which says-
 
 [02:06:11] Richard C. Hoagland:  
-And it recommended further studies, which we can't find. But if you look at the shape of what's happened on the Cydonia question for the last 20, 30 years since 1976, it has all the hallmarks of a Brookings response, namely keep it covered, keep it secret, keep it dissembled, keep it deflected, don't deal with it seriously, so the culture never has to grapple with the fundamental question.
+And it recommended
+
+[02:06:12] Art Bell:  
+You're not gonna-
+
+[02:06:12] Richard C. Hoagland:  
+Further studies,
+
+[02:06:13] Art Bell:  
+Yeah.
+
+[02:06:13] Richard C. Hoagland:  
+Which we can't find. But if you look at the shape of what's happened on the Cydonia question for the last 20, 30 years since 1976, it has all the hallmarks of a Brookings response, namely keep it covered, keep it secret, keep it dissembled, keep it deflected, don't deal with it seriously, so the culture never has to grapple with the fundamental question.
 
 [02:06:37] Art Bell:  
 Well, speaking of fundamentals, I asked, do you think fundamentalism has changed much in say 40 years since Brookings? no, it hasn't.
@@ -3067,10 +3097,16 @@ The question is how much.
 If the world hasn't changed since 1950, what the heck are we doing here?
 
 [02:40:36] Art Bell:  
-If you're, if you are our government, or you know, it's hard to be that. But if you're somebody very high up in government, and you're reading the Brookings report, and you're considering what your policy is going to be, or in fact, maybe is
+If you're, if you are our government, or you know, it's hard to be that. But if you're somebody very high up in government, and you're reading the Brookings report, and you're considering what your policy is going to be, or in fact,
+
+[02:40:52] Richard C. Hoagland:  
+Okay.
+
+[02:40:52] Art Bell:  
+Maybe is-
 
 [02:40:53] Richard C. Hoagland:  
-Now you're getting close to what I think is the real issue.
+See, now you're getting close to what I think is the real issue.
 
 [02:40:56] Art Bell:  
 Well, sure.

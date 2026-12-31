@@ -392,8 +392,8 @@ They could do it. And this government is the most powerful entity on earth. And 
 
 Consequently, if the violence continues, if the lawlessness continues, the drugs are coming in by the boatfuls. It's because someone I believe is looking the other way purposely, and I would go a step further and say that that there are that there is influence in our government to allow this kind of crime to go on because it's good for politics. I have heard judges talk about this.
 
-[00:35:53] Art Bell:  
-Yes, and you think that influence would be the secret societies?
+[00:35:51] Art Bell:  
+And you- Yes, and you think that influence would be the secret societies?
 
 [00:35:57] Jordan Maxwell:  
 Yes, because I know that, for instance, a classic example is that the Mafia itself is a Masonic order. It was founded by Giuseppe Mazzini and Garibaldi of Italy, both high degree Freemasons. And so, so much of the underworld is a Masonic order. They use Masonic symbolism. It's a fascinating story when you get behind all of these different societies and criminal societies.

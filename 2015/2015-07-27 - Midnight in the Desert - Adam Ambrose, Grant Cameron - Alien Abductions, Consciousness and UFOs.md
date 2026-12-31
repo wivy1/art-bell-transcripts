@@ -918,7 +918,13 @@ So it may be that near-death experiences and abduction experiences are not rando
 How many abductees do you think there are in totality?
 
 [01:29:09] Grant Cameron:  
-Okay. The Roper poll that was financed by Bob Bigelow in 1991 Came up with conservatively in the United States of America 2%, which on 320 million people would be 6.4 million experiencers, and that's conservative. I think most people in the field consider that to be a conservative estimate of experiencers. And the weird thing about that is that 43% of those experiencers are reporting downloads. That's 2.7 million people that experiencers who are reporting getting mathematical, technical, or scientific material in their heads that they did not learn in school or through any other means.
+Okay. The Roper poll that was financed by Bob Bigelow in 1991-
+
+[01:29:15] Art Bell:  
+Right.
+
+[01:29:16] Grant Cameron:  
+Came up with conservatively in the United States of America 2%, which on 320 million people would be 6.4 million experiencers, and that's conservative. I think most people in the field consider that to be a conservative estimate of experiencers. And the weird thing about that is that 43% of those experiencers are reporting downloads. That's 2.7 million people that experiencers who are reporting getting mathematical, technical, or scientific material in their heads that they did not learn in school or through any other means.
 
 [01:29:54] Art Bell:  
 Okay, here's a good question for you. Bob Bigelow is a friend of mine.
@@ -1164,7 +1170,13 @@ Ah, possible. I mean, if you take a look at quantum physics, there is no time an
 Look, I was just asking if you had a sliver of you that had doubts. If there was a little bit of you that
 
 [01:40:50] Grant Cameron:  
-I did before. The more I look at it, the less I believe in the evil alien. I was right with you maybe 10 years ago, 15 years ago. If you ask the experiencers and you say how many believe they're evil, only 10% of experiencers believe that they're evil.
+I did before. The more I look at it, the less I believe in the evil alien. I was right with you maybe 10 years ago, 15 years ago. If you ask the experiencers and you say how many believe they're evil, only 10% of experiencers believe that-
+
+[01:41:06] Art Bell:  
+Mm.
+
+[01:41:06] Grant Cameron:  
+They're evil.
 
 [01:41:07] Art Bell:  
 All right. Well, there are many who describe many. In other words, that there are many different alien species here.

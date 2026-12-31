@@ -1997,10 +1997,10 @@ Well, Jim and I have been working on this, the rest of the story, if you will. D
 All right, Doctor, I cannot thank you enough for being here tonight. You have really, really added to the whole picture of the Phoenix Lights. A lot of things that nobody simply has heard before. So thank you for being here.
 
 [02:07:47] Michael Tanner:  
-You're welcome, and good night.
+You're welcome.
 
 [02:07:48] Art Bell:  
-That's Doctor Michael Tanner. And Peter, Peter, I've got a whole lot of questions for you, if you wouldn't mind.
+And good night. That's Doctor Michael Tanner. And Peter, Peter, I've got a whole lot of questions for you, if you wouldn't mind.
 
 [02:07:57] Peter Davenport:  
 Absolutely.

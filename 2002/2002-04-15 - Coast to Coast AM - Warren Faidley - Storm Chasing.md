@@ -797,7 +797,13 @@ Yeah, there are people saying they clocked it at 98. You know, I was at the stat
 Yeah, because we're you know we're way at the west end here of town, and it comes right off that mountain over there.
 
 [00:44:53] Art Bell:  
-Yeah, I know. Funnels right down. It's very dangerous. Well, this is the worst I've seen. Thank you. Okay, take care. So we're undergoing some sort of change-a change in which not just the kind of weather you're hearing that I had here today, that we had here, but weather that's going to be different everywhere. In some places, perhaps that are normally violent, it will not be as violent. That's also one possibility. As a matter of fact, we've got a storm chaser coming on. There was a report on CNN the other day that were actually fewer tornadoes. Now, that means a big change. First-time caller line, you're on the air. Good morning. Evening.
+Yeah, I know. Funnels right down. It's very dangerous. Well, this is the worst I've seen. Thank you.
+
+[00:44:58] Caller 13:  
+Okay.
+
+[00:44:59] Art Bell:  
+Take care. So we're undergoing some sort of change-a change in which not just the kind of weather you're hearing that I had here today, that we had here, but weather that's going to be different everywhere. In some places, perhaps that are normally violent, it will not be as violent. That's also one possibility. As a matter of fact, we've got a storm chaser coming on. There was a report on CNN the other day that were actually fewer tornadoes. Now, that means a big change. First-time caller line, you're on the air. Good morning. Evening.
 
 [00:45:30] Caller 14:  
 Hello, Art.

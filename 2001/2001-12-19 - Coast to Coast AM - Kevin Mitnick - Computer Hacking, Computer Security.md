@@ -1118,7 +1118,13 @@ And what an intruder will do is they'll basically bind a malicious program to so
 The other program runs too.
 
 [01:33:49] Kevin Mitnick:  
-Yeah, what it does is the other secret program that the user doesn't is not aware of runs and it could open basic, you know, basically put essentially a computer wiretap on their.
+Yeah, yeah, what it does is the other secret program
+
+[01:33:52] Art Bell:  
+Runs.
+
+[01:33:52] Kevin Mitnick:  
+that the user doesn't, is not aware of, runs and it could open basic, you know, basically put essentially a computer wiretap on their computer.
 
 [01:34:00] Art Bell:  
 Now I fully understand that there's a big press to get the terrorists and that there are extraordinary means being exercised right now, but this Magic Lantern, I mean, it's a virus, so that means unknowingly it would plant itself in computers, private computers all over the country, and they could literally sit there and watch every single thing you type.
@@ -2363,7 +2369,13 @@ See, in hacking, you grow out of it.
 Imagine- yeah, but imagine their fear of turning you loose on a, you know, by then probably a 3 gigahertz machine, a million times more powerful than what you did before. I mean, they're that's how they're going to think, right?
 
 [02:35:37] Kevin Mitnick:  
-Of course, they'll think, you know, that they'll think recidivism, and I, oh, that's great, and I understand that, and they can go ahead and think like that, or anyone could think like that, but I know in my heart that I've grown out of this. It's it was fun. I did it. I did it for the thrill. I did it for the challenge. I did it for the intellectual curiosity. I mean, curiosity was a huge factor, of course. And now, I can take these same skills that I have and use it to help people protect themselves against, you know, security problems. Because in today's world, which is a lot different, as you know, Art, from, you know, back in the mid-'80s or even early '80s, the world has changed with computer security. It's a business enabler. There was no internet back then. Was the ARPANET. I don't know if you've used the ARPANET back then, but it was totally different.
+Of course, they'll think, you know, that they'll think recidivism, and I, oh, that's great, and I understand that, and they can go ahead and think like that, or anyone could think like that, but I know in my heart that I've grown out of this. It's it was fun. I did it. I did it for the thrill. I did it for the challenge. I did it for the intellectual curiosity. I mean, curiosity was a huge factor.
+
+[02:36:00] Art Bell:  
+Of course.
+
+[02:36:00] Kevin Mitnick:  
+And now, I can take these same skills that I have and use it to help people protect themselves against, you know, security problems. Because in today's world, which is a lot different, as you know, Art, from, you know, back in the mid-'80s or even early '80s, the world has changed with computer security. It's a business enabler. There was no internet back then. Was the ARPANET. I don't know if you've used the ARPANET back then, but it was totally different.
 
 [02:36:27] Art Bell:  
 What would you change if you could now go back in your life and you could change anything? What would you change?

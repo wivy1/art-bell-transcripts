@@ -341,13 +341,31 @@ Denial. I want to think about it. Denial of the right to strive.
 No, thrive.
 
 [00:32:00] Art Bell:  
-Thrive. Thrive. Okay, yeah.
+Thrive.
+
+[00:32:01] Whitley Strieber:  
+Thrive.
+
+[00:32:01] Art Bell:  
+Well, okay, yeah.
 
 [00:32:02] Whitley Strieber:  
-It is denying somebody their right to thrive.
+It is denying somebody
+
+[00:32:02] Art Bell:  
+Thrive.
+
+[00:32:02] Whitley Strieber:  
+their right to thrive.
 
 [00:32:03] Art Bell:  
-Thrive. In other words, to live. To and to live to not just live, but to live to the fullest. In other words,
+Thrive. In other words, to live.
+
+[00:32:06] Whitley Strieber:  
+Yep. Yep.
+
+[00:32:06] Art Bell:  
+To- and to live to- not just live, but to live to the fullest. In other words,
 
 [00:32:13] Whitley Strieber:  
 Yeah. To thrive.
@@ -356,10 +374,16 @@ Yeah. To thrive.
 In other words, for example, slavery,
 
 [00:32:17] Whitley Strieber:  
-Or slavery,
+Or slavery, or
 
 [00:32:18] Art Bell:  
-The way we slavery would be a sin by that definition,
+Would-
+
+[00:32:18] Whitley Strieber:  
+the way we, the way we-
+
+[00:32:19] Art Bell:  
+Slavery would be a sin by that definition.
 
 [00:32:22] Whitley Strieber:  
 A tremendous sin.
@@ -809,13 +833,25 @@ I wonder how you test something like that.
 Now that's the real question, and how do you test a ball of lightning? And yet, think about some of the reports that you and I both have heard over the years coming out of primarily Australia, where they have these visual images of these balls of energy that seem to be traveling at tremendous velocities, almost too fast to even track.
 
 [01:19:43] Art Bell:  
-I've seen them myself, not in person, but I've seen videotape of them from space.
+I've seen them myself,
+
+[01:19:45] Nick Begich:  
+And this-
+
+[01:19:45] Art Bell:  
+not in person, but I've seen videotape of them
+
+[01:19:48] Nick Begich:  
+Yep.
+
+[01:19:49] Art Bell:  
+from space.
 
 [01:19:50] Nick Begich:  
-That's right.
+That's right. And this-
 
-[01:19:50] Art Bell:  
-And they're like balls, shots of plasma that just rise at an unbelievable rate.
+[01:19:51] Art Bell:  
+They're like balls, shots of plasma that just rise at an unbelievable rate.
 
 [01:19:56] Nick Begich:  
 Yep. And this is exactly what the Department of Energy had patented all those years ago, and most likely more in line with what we're going to see in real missile defense. But now, put that concept on top of this concept that the president has introduced, which is preemptive warfare. In other words, you can establish a weapon system that can fire off so many rounds so rapidly, you could basically bring down the infrastructure of a small country before they even had an opportunity to know they were being attacked.
@@ -1541,7 +1577,7 @@ And it's WTAM-
 Of course, yes.
 
 [02:34:52] Caller 5 (Joan):  
-1100.
+Twe- 1100.
 
 [02:34:53] Art Bell:  
 You bet.

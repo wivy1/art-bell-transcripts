@@ -251,7 +251,7 @@ That ozone, which is a byproduct of life on Earth and the sunlight ultraviolet c
 Right.
 
 [00:20:52] Richard C. Hoagland:  
-That delicate balance has gone on for literally millions, if not hundreds of millions of years, until a technological civilization at our point in time in the planet evolved to create chlorofluorohydrocarbons, which is a chemistry that easily produces a molecule that does not exist in nature. That when it is released into the air from air conditioners and spray cans and you know sprayed Teflon and Pam and you know hair sprays for people who want to keep their hair in place, it floats up in the atmosphere until it is broken apart by sunlight and releases primarily the chlorine, which then goes the rest of the way to the stratosphere troposphere boundary and busily attacks, viciously attacks, assiduously attacks the ozone by combining with it, reducing ozone back to oxygen and a chlorine and oxygen atom. I forget, you know, the chemistry term for that. The point is that the more chlorofluorohydrocarbons we produce through the industrial process, the more we have been eating away at the protective shielding layer that keeps all life present on this planet.
+That delicate balance has gone on for literally millions, if not hundreds of millions of years, until a technological civilization at our point in time in the planet evolved to create chlorofluorohydrocarbons, which is a chemistry that busily produces a molecule that does not exist in nature. That when it is released into the air from air conditioners and spray cans and you know sprayed Teflon and Pam and you know hair sprays for people who want to keep their hair in place, it floats up in the atmosphere until it is broken apart by sunlight and releases primarily the chlorine, which then goes the rest of the way to the stratosphere troposphere boundary and busily attacks, viciously attacks, assiduously attacks the ozone by combining with it, reducing ozone back to oxygen and a chlorine and oxygen atom. I forget, you know, the chemistry term for that. The point is that the more chlorofluorohydrocarbons we produce through the industrial process, the more we have been eating away at the protective shielding layer that keeps all life present on this planet.
 
 [00:22:16] Art Bell:  
 All right, hold, hold-
@@ -428,7 +428,7 @@ Which is kind of one of the NASA family,
 Sure,
 
 [00:34:30] Richard C. Hoagland:  
-A very aggressive set of articles, not only on the fossil life from Mars, but also on the Finnish experiments. All right, the anti-gravity experiment that we covered some months ago.
+Ran a very aggressive set of articles, not only on the fossil life from Mars, but also on the Finnish experiments. All right, the anti-gravity experiment that we covered some months ago.
 
 [00:34:46] Art Bell:  
 Not everybody knows about that. I've got a lot of new affiliates. I always have new affiliates. Okay. So very briefly, 101 on what they did in Finland.

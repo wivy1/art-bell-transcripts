@@ -488,16 +488,22 @@ Question I have is eventually I want to retire out there, and I was wondering on
 In what categories?
 
 [00:38:11] Caller 4 (Al):  
-Well, anything of the unusual, for example. You know, I'm sure you've seen, you know,
+Well, anything of the unusual, for example. You know, I'm-
+
+[00:38:15] Art Bell:  
+Yes.
+
+[00:38:15] Caller 4 (Al):  
+Sure you've seen, you know,
 
 [00:38:16] Art Bell:  
 Yes.
 
 [00:38:16] Caller 4 (Al):  
-Lights that.
+Lights that stop or-
 
 [00:38:17] Art Bell:  
-The answer is a straight out, yes. All right, no question about it. Number one, I don't know, you could cover any category. Number one, our skies here are so gigantic, so big, so clear with such low humidity that on a summer night you have never in your life, if you're from a city, make it out here and see it sometime. It is the most breathtaking. I mean, from one horizon to the other goes the Milky Way, and the stars are so deep it's like you're in a new universe. It's an incredible place, the high desert.
+The answer- the answer is a straight out, yes. All right, no question about it. Number one, I don't know, you could cover any category. Number one, our skies here are so gigantic, so big, so clear with such low humidity that on a summer night you have never in your life, if you're from a city, make it out here and see it sometime. It is the most breathtaking. I mean, from one horizon to the other goes the Milky Way, and the stars are so deep it's like you're in a new universe. It's an incredible place, the high desert.
 
 [00:38:48] Caller 4 (Al):  
 Now, how far am I? To give me like a rough estimate from like Area 51, I know you're real close. Am I now, Logandale, Overton? I'm near Lake Mead. Is that east or west of where you're at?
@@ -647,7 +653,13 @@ Nice to have you. How long has the Ghost Investigators Society been an official 
 We've probably been all together now for about I'd say four years.
 
 [00:52:19] Art Bell:  
-Four years. Did you, by any chance, get an opportunity to listen to the program last night?
+Four years.
+
+[00:52:20] Barbara McBeath:  
+Mm-hmm.
+
+[00:52:21] Art Bell:  
+Did you, by any chance, get an opportunity to listen to the program last night?
 
 [00:52:27] Barbara McBeath:  
 I was able to catch some of it tonight.
@@ -1931,13 +1943,13 @@ But she says, "Have they no respect?" And then GIS member Jenny answers, "I know
 It does.
 
 [02:18:27] Brendan Cook:  
-It's a low EVP, but I mean that's all we kind of.
+It's a low EVP, but I mean that's all we kind of-
 
 [02:18:31] Art Bell:  
-Okay,
+Okay, folks.
 
 [02:18:31] Brendan Cook:  
-Pull the conclusion.
+Came to the conclusion.
 
 [02:18:32] Art Bell:  
 Let's see what we can hear.

@@ -1172,13 +1172,37 @@ But what if science itself is stacked against it? What if the whole point of sci
 That's right.
 
 [01:34:59] Art Bell:  
-All right. All right. Look, I want to let some people in on this conversation. If they don't, if I don't do it, they're going to scalp me. So, Eric, where are you, Eric? Hello, on Skype. Hi.
+All right. All right. Look, I want to let some people in on this conversation. If they don't, if I don't do it, they're going to scalp me. So, Eric, where are you, Eric? Hello, on Skype.
+
+[01:35:08] Caller 1 (Eric):  
+Hi. Hi.
+
+[01:35:09] Art Bell:  
+Hi.
 
 [01:35:09] Caller 1 (Eric):  
-Morning, Art. I'm from Ottawa, Canada, and actually, it's two o'clock in the morning.
+Good morning, Art. I'm from Ottawa, Canada, and actually, it's two o'clock in the morning here now.
 
 [01:35:14] Art Bell:  
-Oh, okay, Eric. You know what? Hold it, Eric. Eric. Eric. Eric. Eric. You're on the wrong line.
+Um, okay, Eric.
+
+[01:35:15] Caller 1 (Eric):  
+Now, I was curious-
+
+[01:35:15] Art Bell:  
+You know what? Hold it, Eric.
+
+[01:35:16] Caller 1 (Eric):  
+About the good-
+
+[01:35:17] Art Bell:  
+You're- Eric. Eric. Eric.
+
+[01:35:18] Caller 1 (Eric):  
+Yes, sir.
+
+[01:35:18] Art Bell:  
+Eric. You're on the wrong line.
 
 [01:35:21] Caller 1 (Eric):  
 Oh.

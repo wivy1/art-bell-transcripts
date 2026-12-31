@@ -207,7 +207,13 @@ This is the experience that a lot of people have with out-of-body experiences. I
 Well, they are going over the line. Now they may not flatline, but it sure feels like something awful.
 
 [00:13:47] Bruce Goldberg:  
-But it's not going to lead to a near-death experience. It's going to lead to a full-blown out-of-body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge. Now the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
+But it's not going to lead to a near-death experience. It's going to lead to a full-blown out-of-body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge.
+
+[00:13:59] Art Bell:  
+That's right.
+
+[00:13:59] Bruce Goldberg:  
+Now the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
 
 [00:14:22] Art Bell:  
 I know.
@@ -1455,7 +1461,19 @@ Oh, you will?
 I'll let you know what I'm going to be doing. Oh, excellent! Yeah. So I'll be, you know, I'll be doing age regression and past life there too. So you, but this is something that again I believe in always going back and reviewing things because regression usually causes psychosomatic issues. The nice thing about your situation is that you don't seem to be experiencing that now. So obviously you've gone through a lot of your own spiritual growth in the interim.
 
 [01:07:37] Art Bell:  
-All right. Well, she can contact you then when you get to Seattle, doctor. I have a question for you. It is true, and I've experienced it myself in a major crisis when you're about to die or something is you know you're really in crisis. Time slows to a crawl. What is it? What function accomplishes that for us? I've always wondered about that.
+All right. Well, she can contact you then when you get to Seattle, doctor. I have a question for you. It is true, and I've experienced it myself in a major crisis when you're about to die or something is-
+
+[01:07:47] Bruce Goldberg:  
+Mm-hmm.
+
+[01:07:48] Art Bell:  
+You know, you're really in crisis. Time slows to a crawl.
+
+[01:07:52] Bruce Goldberg:  
+Right.
+
+[01:07:52] Art Bell:  
+What is it? What function accomplishes that for us? I've always wondered about that.
 
 [01:07:57] Bruce Goldberg:  
 Well, what that is is actually an out-of-body experience. You are now dissociating, as we would say, psychiatrically. And what you're actually doing is entering into the alpha level. This is why people like who jog and run in hypnosis. They jog for 10 miles and then they don't realize what's happened. Or you're on the freeway. This is a more extreme example where you don't. In order to take the stress of the incident, especially since very often it involves physical pain, like a car accident can, or emotional pain, the woman's case of losing a parent. So in order to deal with that, the only way to deal with that without stressing yourself into a potential heart attack or myocardial infarction, as we call it, is to just slow things down. Now you're entering the space-time continuum where there is no time as we know it, and that's the only way you can deal with it as an adaptation and adjustment to the emotional stress behind that.
@@ -1794,22 +1812,34 @@ Oh, very good.
 Oh, yeah, that is a good question.
 
 [01:19:47] Bruce Goldberg:  
-You're blind. Let me show you the evidence of the of near-death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the mechanics of the operation of the o room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
+You're blind. Let me show you the evidence of the of near-death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the mechanics of the operation of the OR room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
 
 [01:20:05] Art Bell:  
 Now that is impressive.
 
 [01:20:07] Bruce Goldberg:  
-And that is that's Ray Moody's work. And we all know who Ray
+And that is that's Ray Moody's work. And we all know who Ray Moody is.
 
 [01:20:09] Art Bell:  
-Moody is. Oh, we sure do. And
+That is very- Oh, we sure do. And that's very impressive.
 
 [01:20:10] Bruce Goldberg:  
-That's very impressive. And Ray's also a good dear personal friend, and he speaks the truth with no forked tongue. My point here is that when you when you leave the body...
+And Ray's also a good dear personal friend, and he speaks the truth with no forked tongue.
+
+[01:20:15] Art Bell:  
+How-
+
+[01:20:15] Bruce Goldberg:  
+My point here is that when you when you leave the body...
 
 [01:20:17] Art Bell:  
-Wait a minute, wait a minute, hold it, hold it, hold it. Yeah, I've got a question.
+Wait a minute, wait a minute, hold it, hold it, hold it.
+
+[01:20:19] Bruce Goldberg:  
+Yeah.
+
+[01:20:19] Art Bell:  
+I've got a question.
 
 [01:20:20] Bruce Goldberg:  
 Yeah.

@@ -110,7 +110,7 @@ That's pretty damn strong stuff.
 It's astonishing given what I know of Arthur C. Clarke.
 
 [00:10:01] Art Bell:  
-It is now. Now, of course, everybody Arthur C. Clarke writes fiction. Now, he's also very revered for you know the Clarke Belt that's above us. A lot of people don't know about.
+It is now. Now, of course, everybody Arthur C. Clarke writes fiction. Now, he's also very revered for you know the Clarke Belt that's above us. A lot of people don't know about Sir Arthur Clarke-
 
 [00:10:13] Richard C. Hoagland:  
 Well, in 1945, in a magazine called Wireless World, the year you and I were born, Art.

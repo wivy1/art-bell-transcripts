@@ -1439,7 +1439,13 @@ That was after we went down the elevator shaft, an elevator several levels to th
 Oh.
 
 [01:28:17] Al Bielek:  
-And we were approached by this elderly civilian who introduced himself as Doctor John von Neumann, and we didn't believe him. He says, "Well, you're in no longer 1943 or 1983, and as since she had come the hard way and was 40 years older, and we had arrived quickly and were not 40 years older, but we didn't believe them. But nevertheless, they gave us the cook's tour of the underground. We saw all kinds of modern electronic equipment, like IBM 360 and 370 computers, which did not exist in '43. The hard disk drives, tape drives, large screen video displays, graphic displays.
+And we were approached by this elderly civilian who introduced himself as Doctor John von Neumann, and we didn't believe him. He says, "Well, you're in no longer 1943 or 1983." And in essence, he had come the hard way and was 40 years older, and we had arrived quickly and were not 40 years older, but we didn't believe them. But nevertheless, they gave us the cook's tour of the underground. We saw all kinds of modern electronic equipment, like IBM 360 and 370 computers, which did not exist in '43. The hard disk drives, tape drives, large screen video displays,
+
+[01:28:58] Art Bell:  
+Oh, God.
+
+[01:28:59] Al Bielek:  
+Graphic displays.
 
 [01:29:00] Art Bell:  
 Your eyes, your eyes must have been wide open.
@@ -1993,7 +1999,7 @@ Yes, that's true. I have been witness to that myself. And they didn't completely
 You bet.
 
 [01:59:48] Al Bielek:  
-Caused a rupture in spacetime, which literally allowed very large numbers of aliens and alien ships to come through, starting in '43. This gave rise to the problem of the alien bases in '45, '46 in the Pacific, the problems that occurred from '47 onward, like the Roswell '47 and '49, White Sands in '48, the overflight of the White House in '52, and of course the massive sightings that have occurred for years ever since. There have been, and from what I've researched, there have been UFOs and ETs on this planet for thousands of years, but in small numbers. With this rupture of space-time, it'll cave a doorway, shall we say, to large ships with large numbers of personnel to come through.
+Caused a rupture in spacetime, which literally allowed very large numbers of aliens and alien ships to come through, starting in '43. This gave rise to the problem of the alien bases in '45, '46 in the Pacific, the problems that occurred from '47 onward, like the Roswell '47 and '49, White Sands in '48, the overflight of the White House in '52, and of course the massive sightings that have occurred for years ever since. There have been, and from what I've researched, there have been UFOs and ETs on this planet for thousands of years, but in small numbers. With this rupture of space-time, it'll cave a doorway, shall we say, to large ships with large numbers of personnel to come through. And-
 
 [02:00:32] Art Bell:  
 So that tells you then, or everybody, why that technology is presently very dark and kept as secret as ever.

@@ -434,7 +434,13 @@ Yeah, just by the way they look
 And the way they comport themselves and so forth and so on.
 
 [00:42:05] Bob Lazar:  
-But you know, again, that's this is my estimation of what this guy was about.
+But you know, again, that's- this is my guesstimation of what-
+
+[00:42:09] Art Bell:  
+Sure.
+
+[00:42:09] Bob Lazar:  
+What this guy was about.
 
 [00:42:11] Art Bell:  
 Was he your constant shadow? Was he with you all the time?
@@ -566,10 +572,10 @@ Okay, I'm sitting here listening, trying to imagine any application for what you
 Yeah, there is there's none. There was no direct connection at all. This is you know one of the things that has perplexed me forever. But how could there be? But maybe this was the point that I was going to make. In fact, it is. It just popped back in my mind. What was strange about the interviews I had had was, you know, certainly there was some technical questions here and there. They essentially knew my background already, but what they were most concerned was what I had done in my spare time, which I found to be very unusual.
 
 [00:55:14] Art Bell:  
-Now, what had you done in your spare time? You had worked with propulsion systems in your spare time, right?
+Now, you're- what had you done in your spare time? You had worked with propulsion systems in your spare time, right?
 
 [00:55:21] Bob Lazar:  
-I mean, they were essentially concerned with more of my, you know, for lack of a better word, playtime than they were with what I was or what I had currently done.
+Right. I mean, they were essentially concerned with more of my, you know, for lack of a better word, playtime than they were with what I was or what I had currently done.
 
 [00:55:31] Art Bell:  
 All right. Well, let's take this back to Edward Teller. When you had a conversation with Edward Teller, did you talk about your playtime? Did you talk about?
@@ -835,11 +841,17 @@ I believe it or not, I really am completely uninterested in the topic UFOs and n
 [01:17:31] Art Bell:  
 All right, well this
 
-[01:17:32] Bob Lazar:  
-In the dark as well as
+[01:17:31] Bob Lazar:  
+I'm in the dark as well as-
 
 [01:17:33] Art Bell:  
-As far as all this is. This is a man who was given the job. He's now 82 years of age, by the way. He was given the job of he was actually handed a filing cabinet by a general, and he was given a job of figuring out what some of these things were, and introducing them into American industry, specifically Bell Labs and some others at the time. And these were artifacts from Roswell, and he is very, very credible. He wrote a book called The Day After Roswell.
+Fine.
+
+[01:17:33] Bob Lazar:  
+As far as all this is-
+
+[01:17:34] Art Bell:  
+This is a man who was given the job. He's now 82 years of age, by the way. He was given the job of he was actually handed a filing cabinet by a general, and he was given a job of figuring out what some of these things were, and introducing them into American industry, specifically Bell Labs and some others at the time. And these were artifacts from Roswell, and he is very, very credible. He wrote a book called The Day After Roswell.
 
 [01:18:07] Bob Lazar:  
 What specifically? What devices?
@@ -1115,10 +1127,16 @@ Oh, sorry, my fault.
 No, just go on. Just what was the reason? What were you? Were they trying to prosecute you for?
 
 [01:51:05] Stan Deyo:  
-There were a number of things, Bob. One of them was that. Oh. There were a number of things. Ah, geez. Can I just put the dog on? She wants to say something here. Just a second. I don't know. The as I said to you, I was doing some undercover work for the FBI, and they deny, of course, that there were 700 of us doing.
+There were a number of things, Bob. One of them was that. Oh. There were a number of things. Ah, geez. Can I just put the dog on? She wants to say something here. Just a second. I don't know. The as I said to you, I was doing some undercover work for the FBI, and they deny, of course, that there were 700 of us doing- Oh.
 
 [01:51:27] Art Bell:  
-Oh. It's a clear dog from Australia. Believe me, it's coming through very clearly.
+It's a cle-
+
+[01:51:27] Stan Deyo:  
+I'm sorry. We're-
+
+[01:51:28] Art Bell:  
+It's a clear dog from Australia. Believe me, it's coming through very clearly.
 
 [01:51:31] Stan Deyo:  
 These are the most popular dogs on the planet. They've seen a bird out here, and they're trying to eat it.
@@ -1481,7 +1499,13 @@ Well,
 In the sense that it was absorbing, at least in that particular.
 
 [02:15:07] Bob Lazar:  
-Well, a black hole, you know, by definition itself would be the source of the gravitational distortion, as opposed to you know this by focusing on it. And you know, you're also, you know, a black hole, quantum singularity, and blah blah blah blah.
+Well, a black hole, you know, by definition itself would be the source of the gravitational distortion, as opposed to, you know, this-
+
+[02:15:17] Art Bell:  
+The byproduct.
+
+[02:15:17] Bob Lazar:  
+By focusing on it. And you know, you're also, you know, a black hole, quantum singularity, and blah blah blah blah.
 
 [02:15:24] Art Bell:  
 Sure, but the theory is the same, isn't it? In other words, you saw the blackness because of the intense focus of the.

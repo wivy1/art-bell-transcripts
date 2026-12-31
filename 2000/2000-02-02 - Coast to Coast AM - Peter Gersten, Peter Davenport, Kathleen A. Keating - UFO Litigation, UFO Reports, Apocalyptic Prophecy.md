@@ -2538,10 +2538,10 @@ What advice would you give those strolling around wondering where everybody went
 I'd be praying an awful lot that I could make amends fast enough to get out of here. If not, I know that there are refuges that will be available to people.
 
 [02:23:07] Art Bell:  
-Bands
+R-
 
-[02:23:09] Kathleen A. Keating:  
-Of of almost going back to the early Christian days in the catacombs that will be living together and trying to survive the coming horrors. So I think the best thing you can do is try to keep focused on God. It's going to be very difficult because there's going to be a lot of
+[02:23:08] Kathleen A. Keating:  
+Bands of almost going back to the early Christian days in the catacombs that will be living together and trying to survive the coming horrors. So I think the best thing you can do is try to keep focused on God. It's going to be very difficult because there's going to be a lot of
 
 [02:23:25] Art Bell:  
 For those. It would be kind of a purgatory on earth.
@@ -3348,10 +3348,10 @@ Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this s
 Referring to the Antichrist.
 
 [02:57:26] Caller 16 (Bill):  
-Yeah, and referring to the whole you know apocalyptic writings. I
+Yeah, and referring to the whole you know apocalyptic writings. I under-
 
 [02:57:31] Kathleen A. Keating:  
-Sure sure. Jesus said quite specifically that there would be one that would come in his place who would be readily accepted, and woe to the people who accept him because they'd be better off dead, or better off never been born than to live in those times.
+Sure, sure. Jesus said quite specifically that there would be one that would come in his place who would be readily accepted, and woe to the people who accept him because they'd be better off dead, or better off never been born than to live in those times.
 
 [02:57:49] Caller 16 (Bill):  
 Well, I, I don't want to seem like I'm attacking your beliefs because I've learned better than that in my 50 years.

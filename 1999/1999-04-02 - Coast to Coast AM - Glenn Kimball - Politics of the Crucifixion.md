@@ -376,13 +376,13 @@ and a performer of miracles, we got something there.
 How well documented are the healings, the real miracles, the things that simply were obviously miracles?
 
 [00:40:45] Glenn Kimball:  
-They come to us from so many perspectives that once again, I think it's like hanging a picture on the wall. And if you use one nail, you can still turn the picture around in circles. But if you get them from a variety of different sources, then you begin to suspect that maybe you've got something real by the hand. We get these miracle reports from people like the great Muslim culture, the great Hindu culture, from the visitors to Jerusalem from the Roman Empire Senate records themselves, from people who you would never expect to vindicate Jesus under any circumstances, but in which did vindicate Jesus during his life and shortly after his life. That is what has converted me to being a Christian and being a believer in that.
+They come to us from so many perspectives that once again, I think it's like hanging a picture on the wall. And if you use one nail, you can still turn the picture around in circles. But if you get them from a variety of different sources, then you begin to suspect that maybe you've got something real by the hand. We get these miracle reports from people like the great Muslim culture, the great Hindu culture, from the visitors to Jerusalem from the Roman Empire Senate records themselves, from people who you would never expect to vindicate Jesus under any circumstances, but in which did vindicate Jesus during his life and shortly after his life. That is what has converted me to being a Christian and being a believer-
 
 [00:41:34] Art Bell:  
 Okay, then why-
 
 [00:41:34] Glenn Kimball:  
-As a total atheist.
+From a status of total atheist.
 
 [00:41:36] Art Bell:  
 Then why are the Hindus not Christians?
@@ -870,7 +870,7 @@ How's that?
 Oh, that's better.
 
 [01:30:06] Caller 1:  
-Okay, I think there's another faction as far as the crucifixion of Christ that you may have missed, and that's- Excuse me, I'm a little bit nervous.
+Okay, I think there's another faction as far as the crucifixion of Christ that you may have missed, and that's- You have to excuse me, I'm a little bit nervous.
 
 [01:30:21] Art Bell:  
 That's all right. What was the faction?
@@ -936,7 +936,13 @@ Yes. Hi, Art. This is Karen in Houston.
 Hi, Karen. Yell at us.
 
 [01:35:05] Caller 2 (Karen):  
-Fine. All right, Glenn. It's so good to hear you again. On the term chosen people, I have sort of another understanding of that terminology. I kind of think when any person claims to be a chosen people, I think it's more like they were people chosen. If that makes a difference, you see what I'm saying?
+Doing?
+
+[01:35:05] Art Bell:  
+Fine.
+
+[01:35:06] Caller 2 (Karen):  
+All right, Glenn. It's so good to hear you again. On the term chosen people, I have sort of another understanding of that terminology. I kind of think when any person claims to be a chosen people, I think it's more like they were people chosen. If that makes a difference, you see what I'm saying?
 
 [01:35:28] Glenn Kimball:  
 I do indeed.
@@ -1068,13 +1074,13 @@ Hello.
 Hello.
 
 [01:46:36] Caller 4:  
-Hi, Art. Hi, Doctor Kimball. I was just calling to make a comment about your Ark of the Covenant deal.
+Hi, Art. Hi, Doctor Kimball. I was just calling to make a comment about your Ark of the Covenant deal-
 
 [01:46:43] Art Bell:  
-Oh yeah.
+Oh yes.
 
 [01:46:44] Caller 4:  
-Costa Rica.
+In Costa Rica.
 
 [01:46:44] Art Bell:  
 Yes, yes.
@@ -1131,7 +1137,19 @@ It struck me as odd that you'd mention my country. I appreciate it. Thanks for h
 All right, you bet. Thank you very much for calling. Would you make a trip if you thought you could find it, Doctor?
 
 [01:48:23] Glenn Kimball:  
-I certainly would. I would fund it myself. It's a matter of - it's not only a sense of curiosity, but you mentioned earlier the overwhelming sense of omniscience, or of course that you have when you meet history face to face and what it does to change your life. And for me, I would go. If I was commanded by the heavens not to enter, I would not go. If I were told not to go by my mother, I wouldn't go. Mom, you're out there, I know. But if no one told me no, I could not go, and wouldn't prevent me-
+I certainly would. I would fund it myself. It's a matter of - it's not only a sense of curiosity, but you mentioned earlier the overwhelming sense of omni-
+
+[01:48:37] Art Bell:  
+Of-
+
+[01:48:37] Glenn Kimball:  
+Of omniscience, or-
+
+[01:48:39] Art Bell:  
+Of course.
+
+[01:48:40] Glenn Kimball:  
+That you have when you meet history face to face and what it does to change your life. And for me, I would go. If I was commanded by the heavens not to enter, I would not go. If I were told not to go by my mother, I wouldn't go. Mom, you're out there, I know. But if no one told me no, I could not go, and wouldn't prevent me-
 
 [01:49:05] Art Bell:  
 You'd be on your way.
@@ -1203,16 +1221,22 @@ And by the way, those eggs of bribery you talked about earlier - those hard-boil
 Is that me?
 
 [01:54:24] Art Bell:  
-That's you.
+That's you all right.
 
-[01:54:24] Caller 5 (Paul):  
-All right. This is Paul in Wichita Falls.
+[01:54:25] Caller 5 (Paul):  
+Oh, this is Paul in Wichita Falls.
 
 [01:54:26] Art Bell:  
 Hi, Paul.
 
 [01:54:27] Caller 5 (Paul):  
-I listen on 570 KLIF out of Dallas, and right now we have thunderstorms, so it's hard to hear you on the radio.
+I listen on 570 KLIF out of Dallas-
+
+[01:54:29] Art Bell:  
+Yes.
+
+[01:54:29] Caller 5 (Paul):  
+And right now we have thunderstorms, so it's hard to hear you on the radio.
 
 [01:54:31] Art Bell:  
 Well, apparently you're dredging something out.
@@ -1509,10 +1533,10 @@ So okay, I have read through the Bible at times, but I'm not one of those to mem
 Yes.
 
 [02:15:10] Caller 11:  
-Etc. But I had found an area in Matthew somewhere that said, going back to how Jesus was accused of all kinds of things, including smoking flax, and you know, it kind of makes me wonder if what they were talking about, smoking flax. I mean, he was alleged to have you know been gluttony and drunkenness and smoking flax.
+Etc. But I had found an area in Matthew somewhere that said, going back to how Jesus was accused of all kinds of things, including smoking flax, and you know, it kind of makes me wonder if what they were talking about, smoking flax. I mean, he was alleged to have, you know, been in gluttony and drunkenness and smoking flax, and-
 
 [02:15:36] Art Bell:  
-The second one to say that.
+Second one to say that.
 
 [02:15:37] Caller 11:  
 I want to ask if there's any evidence in his studies that found any kind of signs of that, and what is now like in my current situation, and I could go on quite at length here.

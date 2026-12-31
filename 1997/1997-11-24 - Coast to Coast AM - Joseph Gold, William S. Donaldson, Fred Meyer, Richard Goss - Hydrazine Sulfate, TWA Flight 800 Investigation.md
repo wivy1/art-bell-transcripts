@@ -776,7 +776,7 @@ Would it be a normal thing on such a flight to have that center fuel tank empty 
 Yes, and the reason the answer is yes is because of the in the northern hemisphere when you're flying east to west, you're fighting a headwind. In other words, from Paris to New York, for instance, you might have a 100 knot headwind at above 30,000 feet. So when they're coming from Paris to New York, for instance, they need every bit of fuel they've got. But when they turn around and go the other way from New York back to Paris, you've got this tremendous tailwind that's operating the whole time you're in flight. So in effect, if you filled that center tank up when you left Kennedy, you'd be hauling 80,000 pounds or more of dead weight, and that's really not safe. You don't want to land with that extra weight, especially when it's fuel in an airplane.
 
 [01:28:29] Art Bell:  
-I appreciate that answer because I've heard many talkers say it was insane to imagine the center fuel tank would have been empty on that long a journey. But that certainly explains it. Would there have been some fuel in that tank?
+I appreciate that answer because I've heard many talk hosts say it was insane to imagine the center fuel tank would have been empty on that long a journey. But that certainly explains it. Would there have been some fuel in that tank?
 
 [01:28:42] William S. Donaldson:  
 Right. There was approximately they're saying now 50 to 100 gallons. You're talking about an immense tank. Its measurements are 20 feet by 20 feet by 6 feet tall, roughly.
@@ -1318,7 +1318,13 @@ Right. It is a real possibility of a threat. In other words, they- we sold the- 
 But it would have to be modified because, as you said, it's an over-the-horizon air-to-air missile. Is there any evidence that they have converted a Phoenix to ground-to-air?
 
 [02:19:50] William S. Donaldson:  
-The problem is that we probably wouldn't get the evidence because it's relatively simple. What you have to do is take the launching rail off the aircraft, and there's a cooling system that goes to the seeker head on the missile that would have to be taken off. But with about 500 pounds of hardware and the missile rail, you could bolt it to a superstructure of a small boat, and you have a deadly, I mean a really deadly, anti-aircraft weapon.
+Yeah. The problem is that we probably wouldn't get the evidence because it's relatively simple. What you have to do is take the launching rail off the aircraft, and there's a cooling system that goes to the seeker head on the missile that-
+
+[02:20:07] Caller 3 (Ralph):  
+That's right.
+
+[02:20:08] William S. Donaldson:  
+Would have to be taken off. But with about 500 pounds of hardware and the missile rail, you could bolt it to a superstructure of a small boat, and you have a deadly, I mean a really deadly, anti-aircraft weapon.
 
 [02:20:19] Caller 3 (Ralph):  
 Now, have you thought of taking this whole scenario to one of these forensic animators and making your own animation and flooding the country with it, just the way the CIA did?
@@ -1435,7 +1441,10 @@ I'm calling from Washington State.
 All right.
 
 [02:29:55] Caller 4:  
-I work for the Boeing Company in Everett. I've been- I'm a toolmaker. I work out in production sometimes. I've been inside the center fuel tanks, as he described. They're about six feet tall. I'm five-ten. I can walk through there. And, um, I know people think, well, you work for the company, you're going to say good things about the product, but I know for a fact that safety is built into those airplanes with redundancy. I mean, we've got four or five backup systems, you know, to take care of things. You know, they're a well-built airplane. And I just think that what's going on is they've just been trying to cover it up. And I think what the government needs to do is come forward and tell the people that, hey, we're not immune to worldwide terrorism, that they can hit here too. And I think that's what's happened.
+I work for the Boeing Company in Everett. I've been- I'm a toolmaker. I work out in production sometimes. I've been inside the center fuel tanks, as he described. They're about six feet tall. I'm five-ten. I can walk through there. And, um, I know people think, well, you work for the company, you're going to say good things about the product, but I know for a fact that safety is built into those airplanes with redundancy. I mean, you've got four or five backup systems, you know, to take care of things. You know, they're a well-built airplane. And I just think that what's going on is they've just been trying to cover it up. And I think what the government needs to do is come forward and tell the people that, hey, we're not immune to worldwide terrorism, that they can hit here too. And I think that's what's happened.
+
+[02:31:00] William S. Donaldson:  
+Right.
 
 [02:31:00] Art Bell:  
 Well, I think that to imagine, or to even suggest publicly that it might have been terrorism, or to conclude that it might have been terrorism without specifically being able to point a finger and know who did it and who to go after, would have such a negative impact on the aircraft industry, on tourism, on our own national morale, that they might be indeed inclined to continue a lie. Is that out of line, Mr. Donaldson?

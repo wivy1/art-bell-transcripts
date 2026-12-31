@@ -2789,7 +2789,7 @@ Oh well, thanks for tuning in.
 Have you seen the latest on the website, sir?
 
 [02:38:58] Caller 8:  
-Oh, all right. I've- top to bottom.
+Oh, Art, I've- top to bottom.
 
 [02:39:00] Art Bell:  
 Top to bottom,
@@ -2798,7 +2798,13 @@ Top to bottom,
 Top to bottom, absolutely.
 
 [02:39:02] Art Bell:  
-Is it? Is it now? Did I misrepresent it, or are we presenting incontrovertible evidence?
+Is it?
+
+[02:39:03] Caller 8:  
+I mean-
+
+[02:39:03] Art Bell:  
+Is it now? Did I misrepresent it, or are we presenting incontrovertible evidence?
 
 [02:39:08] Caller 8:  
 Well, I mean, obviously to you and me and 75% of your listeners out there, it's incontrovertible. But mainstream science is always going to say, you know what?
@@ -4052,10 +4058,10 @@ Bingo. The energy. And another interesting thing, if it is indeed a structural s
 Yeah.
 
 [03:20:47] Caller 17 (Kim):  
-But if something like that were hollow and was and the membrane was thin enough, it would travel really slick through water. No doubt about it. But nonetheless, it just seems to me that maybe what we're seeing is a manifestation of energy, and it seems to tie into some other stuff you're mentioning about in the native Indian people going to places, and these places just happen to have a higher concentration. It may even tie into spirituality because it's actually not necessarily a-
+But if something like that were hollow and was and the membrane was thin enough, it would travel really slick through water. No doubt about it. But nonetheless, it just seems to me that maybe what we're seeing is a manifestation of energy, and it seems to tie into some other stuff you're mentioning about in the native Indian people going to places, and these places just happen to have a higher concentration. It may even tie into spirituality because it's actually the energy-
 
 [03:21:09] James A. Peters:  
-Higher concentration, just being more attuned into being able to see it, possibly.
+Well, not necessarily a higher concentration, just being more attuned into being able to see it, possibly.
 
 [03:21:13] Caller 17 (Kim):  
 Right, possibly, and maybe there's more energy there, and therefore, and the same thing about the cave, lots of humidity, and again, water is diamagnetic, so it may respond to that field. You know, so there might be different ways, like custom a custom frequency, a sound generator, and maybe sonic. I've heard some accounts of sonic frequencies being able to attract, and maybe some programmable sonic stuff would do you good. And some, but you know,

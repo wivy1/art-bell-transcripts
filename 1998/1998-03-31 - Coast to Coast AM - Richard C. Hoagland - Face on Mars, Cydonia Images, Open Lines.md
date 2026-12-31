@@ -1442,7 +1442,7 @@ And that is the provision you are obviously interested in.
 The only other state in the union which has this provision in its constitution is Oklahoma, and it is that state tonight that has convened two grand juries to investigate the Oklahoma City bombing, to investigate the potential suborning of perjury and the strangeness of the McVeigh trial in contravention of the state constitution. That is why we are here, and it is that power which the people of this state will confer upon us, not me myself alone. And if we ask for signatures, do you think it will take us more than 10 or 20 minutes to get enough signatures? Art?
 
 [02:16:39] Art Bell:  
-No, you'd probably get them. But suppose you got your grand jury, Richard. You would then have to prove to eight of those twelve that there was vision caused to believe that some nameless, faceless person.
+No, you'd probably get them. But suppose you got your grand jury, Richard. You would then have to prove to eight of those twelve that there was sufficient cause to believe that some nameless, faceless person.
 
 [02:16:54] Richard C. Hoagland:  
 Ah, but the power of a grand jury is that it can subpoena, it can order documentation, it can order witnesses under compunction of perjury. In other words, it has the legal authority of the Constitution of the United States of America to get at the truth. And I am guaranteeing you that if those pictures at the end of the process, do not conform to the protocols of accepted science. Meaning, we have some veracity that these. This is an honest process.
@@ -2102,10 +2102,10 @@ Yeah, I've been getting a lot of behind-the-scenes, quiet, "we can't talk about 
 There are some serious people who are looking into this as statistically aberrant. And again, it's when it gets to be enough of a stink that the society finally produces a correction. These things only work when no one's paying attention.
 
 [02:52:11] Art Bell:  
-All right. Well, we'll leave it there. One more, and then we'll go back to the phones. Art. Is there any scenario that Richard could give in less than an hour where he would admit that he was simply wrong about the face on Mars? It seems Richard is attempting to set up a win win pictures and his good motive. Richard's entire career may be before him this week. I hope he's right. However, I believe people are just not going to buy into a conspiracy theory if the pictures prove him wrong.
+All right. Well, we'll leave it there. One more, and then we'll go back to the phones. Art. Is there any scenario that Richard could give in less than an hour where he would admit that he was simply wrong about the face on Mars? It seems Richard is attempting to set up a win-win situation regarding pictures and his good motive. Richard's entire career may be before him this week. I hope he's right. However, I believe people are just not going to buy into a conspiracy theory if the pictures prove him wrong.
 
 [02:52:48] Richard C. Hoagland:  
-Well, let me ask this factual question: If everything is so cut and dried, if there are no conspiracies, why did William Jefferson Clinton, as almost his first act when he gained office, ask his best friends to find out what happened to JFK? We have the Warren Commission. We have 23 volumes.
+Well, let me ask this faxer a question: If everything is so cut and dried, if there are no conspiracies, why did William Jefferson Clinton, as almost his first act when he gained office, ask his best friends to find out what happened to JFK? We have the Warren Commission. We have 23 volumes, right?
 
 [02:53:06] Art Bell:  
 That really is a good point.
@@ -2671,14 +2671,32 @@ For the sake of the argument, I mean,
 [03:21:56] Richard C. Hoagland:  
 For the sake of what I'm saying is, if they were serious, they would have to consider what that is proposing, and they're being incredibly irresponsible. If they really plan to dump real data on us, it's the most cockamamie idiocy I've ever heard.
 
-[03:22:11] Caller 19:  
-Wow. Well, look, this is the first chink in the armor. I mean, frankly, if you look at the Brookings report and hence the Black Letter Law, that's part of NASA policy that talks about national security, allows them to bury anything. So you know, look, any military they really want to, and they have anything put on them, they can. Fobos not shut down forever. But the bottom line is, we have to pray that in seven days or six days now, the real images come out and that when we blow them up somebody didn't do a pixel by pixel smudge job on it.
+[03:22:10] Art Bell:  
+Wow.
+
+[03:22:12] Caller 19:  
+Well, look, this is the first chink in the armor. I mean, frankly, if you look at the Brookings report and hence the Black Letter Law, that's part of NASA policy that talks about national security, allows them to bury anything. So you know, look, any military-
+
+[03:22:23] Richard C. Hoagland:  
+NASA is a defense agency, yes.
+
+[03:22:24] Caller 19:  
+They really want to, and they have anything put on them, they can. Fobos got shut down forever.
+
+[03:22:27] Richard C. Hoagland:  
+Sir, sir.
+
+[03:22:29] Caller 19:  
+But the bottom line is, we have to pray that in seven days or six days now, the real images come out and that when we blow them up somebody didn't do a pixel by pixel smudge job on it.
 
 [03:22:38] Richard C. Hoagland:  
 I don't have to pray. I have a grand jury I can call.
 
+[03:22:42] Caller 19:  
+Okay.
+
 [03:22:44] Art Bell:  
-Okay. Well, but you are going to have to come up with a reasonable amount of suspicion.
+Well, but you are going to have to come up with a reasonable amount of suspicion.
 
 [03:22:53] Richard C. Hoagland:  
 You don't think we've got 35 years of reasonable suspicion? Just look at the.

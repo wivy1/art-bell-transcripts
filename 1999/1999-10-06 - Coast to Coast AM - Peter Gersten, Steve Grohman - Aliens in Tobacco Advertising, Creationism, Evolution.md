@@ -908,7 +908,13 @@ Yes, `creationseminar.com`. Excuse me, .net. We have .com and .net, but .net is 
 `creationseminar.net`
 
 [00:56:17] Steve Grohman:  
-Right, and there's pictures, and I believe we have put them on there. We've got them on there. Yes, sir, we do have them on there.
+Right.
+
+[00:56:19] Art Bell:  
+And there's pic-
+
+[00:56:19] Steve Grohman:  
+And I believe we have put them on there. We've got them on there. Yes, sir, we do have them on there.
 
 [00:56:25] Art Bell:  
 All right.

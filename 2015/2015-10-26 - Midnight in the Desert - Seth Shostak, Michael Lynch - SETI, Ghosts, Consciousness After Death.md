@@ -1024,10 +1024,10 @@ And your equipment is what?
 Infrared, high definition, black and white, set at the proper frequency to see this energy signature.
 
 [01:15:37] Art Bell:  
-Okay,
+All right.
 
-[01:15:38] Michael Lynch:  
-Now we go along. Now I see this entity again, so I get really curious, and so it seems to be around one particular individual. I go up to that individual and I said, "Did you have a relative that died recently?" and she said, "My father died." And I said, "I think he's with you right now."
+[01:15:37] Michael Lynch:  
+Okay. Now we go along. Now I see this entity again, so I get really curious, and so it seems to be around one particular individual. I go up to that individual and I said, "Did you have a relative that died recently?" and she said, "My father died." And I said, "I think he's with you right now."
 
 [01:16:01] Art Bell:  
 Really?

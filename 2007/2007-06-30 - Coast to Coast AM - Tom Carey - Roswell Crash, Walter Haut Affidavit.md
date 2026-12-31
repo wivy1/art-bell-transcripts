@@ -335,13 +335,13 @@ Huh? That's quite all right. An object in the air that is not identified is a UF
 Well, I don't know about the bodies, but the discs. The U.S. Air Force has had discs.
 
 [00:38:09] Art Bell:  
-In in nineteen, really not then.
+In nineteen- Really? Not then.
 
 [00:38:13] Caller 7:  
-Well, I don't know about. Well, how do you know? Really,
+Well, I don't know about- Well, how do you know, really? I mean-
 
 [00:38:15] Art Bell:  
-I mean, 60 years ago.
+60 years ago.
 
 [00:38:17] Caller 7:  
 Pardon?
@@ -398,16 +398,37 @@ Yes. Occasionally, he would, you know, say something additionally, like I believ
 How old was he when he passed?
 
 [00:45:57] Tom Carey:  
-I think he was like eighty, early eighties. I don't know exactly which, but he was in the ear is in early eighties. But when he crafted the sealed statement, he was in good health, and he thought it was he wanted to leave a legacy of truth. Now, also, we talked, you know, why why would he do this? Someone who was Blanchard's right hand man. How could he not know more than what he was saying? I mean, he had to know. He was Blanchard's right hand man. Blanchard knew everything, and for years and years, it was well. That's all I know. And and we would say, well, weren't you at the least bit curious? And that's when he would say, well, geez, I you know I can't remember now, but that's all that I know.
+I think he was like eighty, early eighties.
+
+[00:46:01] Art Bell:  
+Early eighties.
+
+[00:46:02] Tom Carey:  
+I don't know exactly which, but he was in the ear- is in early eighties.
+
+[00:46:05] Art Bell:  
+Okay.
+
+[00:46:07] Tom Carey:  
+But when he crafted the sealed statement, he was in good health, and he thought it was he wanted to leave a legacy of truth. Now, also, we talked, you know, why why would he do this? Someone who was Blanchard's right hand man. How could he not know more than what he was saying? I mean, he had to know. He was Blanchard's right hand man. Blanchard knew everything, and for years and years, it was well. That's all I know. And and we would say, well, weren't you at the least bit curious?
+
+[00:46:49] Art Bell:  
+Mm-hmm.
+
+[00:46:50] Tom Carey:  
+And that's when he would say, well, geez, I, you know, I can't remember now, but-
+
+[00:46:55] Art Bell:  
+Yeah.
+
+[00:46:55] Tom Carey:  
+That's all that I know.
 
 [00:46:56] Art Bell:  
 All right. So you knew him. Tell me about him. What kind of man was he? You said he was a fine man.
 
 [00:47:00] Tom Carey:  
-Well, he was he was just a fine gentleman. He was the type of person that if you organized a group of any sort, he was the one you would want to elect president. Everybody liked him. Smiled all the time, and he just had that demeanor. He was about six foot three, six foot four tall man that just had a presence about him.
-
-[00:47:22] Tom Carey:  
-And the other thing was that Blanchard really liked Walter Haut, and Haut could have followed Blanchard all the way to the Pentagon, and certainly at a minimum have be you know been a colonel. But you know, perhaps he could have got a star or two because Blanchard was earmarked for the chief of staff of the Air Force, and being the right-hand man of a potential chief of staff, you would just go right up the line yourself. So that was also curious to us as to why he would not follow Blanchard and choose to remain in Roswell.
+Well, he was he was just a fine gentleman. He was the type of person that if you organized a group of any sort, he was the one you would want to elect president. Everybody liked him. Smiled all the time, and he just had that demeanor. He was about six foot three, six foot four tall man that just had a presence about him. And the other thing was that Blanchard really liked Walter Haut, and Haut could have followed Blanchard all the way to the Pentagon, and certainly at a minimum have be you know been a colonel. But you know, perhaps he could have got a star or two because Blanchard was earmarked for the chief of staff of the Air Force, and being the right-hand man of a potential chief of staff, you would just go right up the line yourself. So that was also curious to us as to why he would not follow Blanchard and choose to remain in Roswell.
 
 [00:48:07] Art Bell:  
 How long was Walter Haut in the military service?
@@ -449,7 +470,13 @@ Not threatened. I don't think Walter Haut is the kind of person you threaten. I 
 Understood. Well, when the Air Force had their now infamous-it was dummies that were dropped and tried to, you know, the Mogul and then the whole Mogul business. If that had been the real cover story, certainly at that point he would have felt free to discuss any aspect of Roswell because the Air Force themselves were supposedly going public, saying, "Okay, finally, here is the real. We can finally now tell you the real truth about what happened at Roswell. It was a secret project."
 
 [00:52:00] Tom Carey:  
-That makes perfect sense. It reminds me of one of the pilots from Roswell in 1947, Pappy Henderson, when he was in the you know he was sworn to secrecy. He was in a supermarket in 1980 or '81, somewhere in there, and he saw on one of the tabloids a story about the Roswell incident, and he told his wife Sappho, "Well, I guess I can tell you the story now. I see that the that it's out." Yes. So if Mogul had been the explanation, like you say, I would have thought that you know he would feel that okay, it's okay to talk now.
+Yeah, that makes perfect sense. It reminds me of one of the pilots from Roswell in 1947, Pappy Henderson, when he was in the you know he was sworn to secrecy. He was in a supermarket in 1980 or '81, somewhere in there, and he saw on one of the tabloids a story about the Roswell incident, and he told his wife Sappho, "Well, I guess I can tell you the story now. I see that the that it's out."
+
+[00:52:34] Art Bell:  
+Yes.
+
+[00:52:35] Tom Carey:  
+So if Mogul had been the explanation, like you say, I would have thought that you know he would feel that okay, it's okay to talk now.
 
 [00:52:46] Art Bell:  
 Sure,
@@ -749,7 +776,10 @@ Tom, did I read the real thing?
 Exactly, word for word.
 
 [01:27:24] Art Bell:  
-There you got it, folks. That's it.
+There you got it, folks.
+
+[01:27:30] Tom Carey:  
+That's it.
 
 [01:27:31] Art Bell:  
 I'm glad for some personal reasons that I was able to air this. I guess I've been waiting for this for a long time, Tom. And I guess when you first saw it, you must have felt the same way.
@@ -791,7 +821,13 @@ Either at the Wright-Patterson or we, you know, perhaps it was loaned elsewhere.
 I'm sorry again. How many how many bodies total?
 
 [01:30:25] Tom Carey:  
-I believe there were seven. Seven one alive for at least a period of time.
+I believe there were seven.
+
+[01:30:27] Art Bell:  
+Seven.
+
+[01:30:27] Tom Carey:  
+One alive for at least a period of time.
 
 [01:30:30] Art Bell:  
 With the one being one of the seven.
@@ -1064,10 +1100,13 @@ All right, you're you're you you want to verify the crash itself?
 Yes, the crash recovery, cover-up, that sort of thing.
 
 [01:46:31] Art Bell:  
-Would you call this affidavit that I read a little while ago? Smoking gun.
+Would you call this affidavit that I read a little while ago-
 
-[01:46:37] Art Bell:  
-Well, smoking gun, holy grail, whatever.
+[01:46:36] Tom Carey:  
+Smoking gun?
+
+[01:46:36] Art Bell:  
+Would you- Well, smoking gun, holy grail, whatever.
 
 [01:46:41] Tom Carey:  
 Certainly a smoking gun. The holy grail for us is an actual piece of what we call the memory metal. This is that.
@@ -1601,7 +1640,16 @@ It certainly does. It seems to me, in fact, it's just me, but it cinched it for 
 They have to. There's no doubt about it.
 
 [02:17:12] Art Bell:  
-And if they don't, then. I don't know what we're to think of our own government, and exactly it's time. It's time and past time. So
+And if they don't, then I don't know what we're to think of our own government, and-
+
+[02:17:22] Caller 10 (Greg):  
+Exactly.
+
+[02:17:22] Art Bell:  
+It's time. It's time and past time. So-
+
+[02:17:25] Caller 10 (Greg):  
+Past time.
 
 [02:17:26] Art Bell:  
 All right, buddy. Thank you very, very much for the call. Take care. Tom, we're up at a break, so stand by and we'll be back. If you have a relevant question for Tom Carey, who's written a book called Unmasking the 60-Year Cover-Up, how timely can it get? Come on ahead. I'm Art Bell. This is Coast to Coast AM. What a ride, huh? If programs get bigger than this, I don't know how. Tom Carey is my guest. His book is Unmasking the 60-Year Cover-Up. We'll be right back.

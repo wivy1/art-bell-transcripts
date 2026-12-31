@@ -1214,7 +1214,13 @@ No, it's different than soulmates. We were once a soul, one soul, and then we sp
 Well, what about the old traditional hellfire and brimstone, and you know, all of that? I mean, that's a pretty rough, rough thing to face as a possibility after death.
 
 [01:47:10] Caller 17 (Josie):  
-Yeah, but I don't think I don't worry too much about that. I mean, if because I mean, hell is a mythical place, and as is heaven, and so how are you going to have that your ethereal soul or eirethel, whatever the word is, soul be tortured and punished for all eternity?
+Yeah, but I don't think I don't worry too much about that. I mean, if because I mean, hell is a mythical place, and as is heaven, and so how are you going to have that your ethereal soul or eirethel, whatever the word is, soul be tortured and punished
+
+[01:47:33] Art Bell:  
+Mmm.
+
+[01:47:34] Caller 17 (Josie):  
+for all eternity?
 
 [01:47:35] Art Bell:  
 No, no, but wait a minute. But you do believe in the devil, right?
@@ -1682,7 +1688,13 @@ Really, really. So you sort of snuck the soul in along with something or another
 Yes, I advertise it as a vial of air, and in the parenthesis, put soul.
 
 [02:03:23] Art Bell:  
-A vial of air with soul, and somebody actually bought your soul.
+A vial of air with soul,
+
+[02:03:25] Caller 20 (Eric):  
+Vial of air.
+
+[02:03:25] Art Bell:  
+and somebody actually bought your soul.
 
 [02:03:28] Caller 20 (Eric):  
 Yes, I mean, because I mean, let me start at that. I'm a spiritualist, so
@@ -1724,7 +1736,13 @@ Do you really? Have you used the $215 wisely?
 Oh, I made a car payment.
 
 [02:04:55] Art Bell:  
-You made a car payment with your soul. One car payment, man! You sold cheap. You really sold cheap. Was there a buy now price?
+You made a car payment with your soul. One car payment, man! You sold cheap.
+
+[02:05:01] Caller 20 (Eric):  
+I know, I know.
+
+[02:05:01] Art Bell:  
+You really sold cheap. Was there a buy now price?
 
 [02:05:04] Caller 20 (Eric):  
 I started the bid at $1 and a buyout for $5.

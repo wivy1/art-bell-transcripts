@@ -3378,7 +3378,7 @@ Hey, I had a comment about the other day.
 Again, sir, you're weak. I can barely hear you.
 
 [02:49:10] Caller 46:  
-Oh, okay. I had a comment about some of the terror acts that have been going on.
+Oh, okay. I had a comment about some of the terrorist acts that have been going on.
 
 [02:49:14] Art Bell:  
 Yes.

@@ -1385,10 +1385,16 @@ Okay.
 And it's a little spooky, and I'm not going to play the entire tape because it's far too lengthy. But I'll play an excerpt from it here, and you can hopefully hear it well enough to sort of get a grasp of what we dealt with.
 
 [02:03:44] Art Bell:  
-Okay, this was done as the man was collapsed on the-
+Okay, this was done as the man was collapsed on the bed?
 
 [02:03:46] Barry Taff:  
-This is as the man passed out, and he was laying face down on the desk and we kind of turned him over because he was you know we couldn't hear him and we put the mic up to his mouth and he was sort of in a trance.
+This is as the man passed out, and he was laying face down on the desk.
+
+[02:03:51] Art Bell:  
+Desk.
+
+[02:03:51] Barry Taff:  
+And we kind of turned him over because he was you know we couldn't hear him and we put the mic up to his mouth and he was sort of in a trance.
 
 [02:03:57] Art Bell:  
 Okay.
@@ -1654,8 +1660,8 @@ Colorado.
 [02:25:29] Art Bell:  
 Colorado. Okay.
 
-[02:25:31] Caller 10:  
-Yeah, I was calling because I had a question, Doctor. Do you really believe that these creatures or manifestations are interdimensional travelers?
+[02:25:29] Caller 10:  
+Mm-hmm. Yeah, I was calling because I had a question, Doctor. Do you really believe that these creatures or manifestations are interdimensional travelers?
 
 [02:25:42] Barry Taff:  
 I mean, regarding UFOs?

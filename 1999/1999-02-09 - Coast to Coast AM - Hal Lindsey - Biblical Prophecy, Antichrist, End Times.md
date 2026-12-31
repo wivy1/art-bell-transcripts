@@ -1652,13 +1652,19 @@ That's true. That's absolutely true.
 I don't know what's going to happen, but you know, and using my computer, I know that if you get a small virus from somewhere, that computer can become a multiplying piece of junk.
 
 [01:46:13] Art Bell:  
-Well, that's right.
+Well, that's right. Can take the whole thing.
 
-[01:46:13] Hal Lindsey:  
-It can take the whole thing and start multiplying false information, or it'll just break down.
+[01:46:14] Hal Lindsey:  
+I mean, it'll start multiplying false information, or it'll just break down.
 
 [01:46:18] Art Bell:  
-One last question before I go to the lines. They're all lined up here to talk to you, and it is near-death experiences. We talk about a lot about that on this program, and we have talked with a lot of people. Tomorrow night is a prime example with Dannion Brinkley of somebody who was struck by lightning. His body caught on fire. His vital signs all went away for 20 minutes. He was dead, in every way we understand death, and he came back. Such things happen. He came back with stories about where he was when he was gone. Very specific stories.
+One last question before I go to the lines. They're all lined up here to talk to you,
+
+[01:46:21] Hal Lindsey:  
+Mm-hmm.
+
+[01:46:22] Art Bell:  
+And it is near-death experiences. We talk about a lot about that on this program, and we have talked with a lot of people. Tomorrow night is a prime example with Dannion Brinkley of somebody who was struck by lightning. His body caught on fire. His vital signs all went away for 20 minutes. He was dead, in every way we understand death, and he came back. Such things happen. He came back with stories about where he was when he was gone. Very specific stories.
 
 [01:46:55] Hal Lindsey:  
 I've heard a lot of these.
@@ -2594,7 +2600,19 @@ Oh,
 You should read what this guy is saying. That asteroid that they said was going to hit the Earth, he's saying it's definitely going to hit. I believe it's October 16th at 1:30 p.m. in the year 2039. He says that the space missions are all designed to develop a way to extend man's life, but only for the elite people. He's got a lot of weird stuff. That's why I was wondering if either one of you were familiar with him.
 
 [02:33:58] Art Bell:  
-No, well, no, but it doesn't matter. I am familiar with many prophets, modern-day New Age prophets, who are saying that the Earth will be struck by a large, a rock, an asteroid, a bolide, whatever you want to call it. We will be hit, and indeed, Hal, you mentioned earlier, Hollywood is knocking them out one after another, disaster movies one after another.
+No, well, no, but it doesn't matter. I am familiar with many prophets, modern-day New Age prophets, who are saying that the Earth will be struck by a large, a rock, an asteroid, a bolide, whatever you want to call it. We will be hit, and indeed, Hal, you mentioned earlier,
+
+[02:34:20] Hal Lindsey:  
+Mm-hmm.
+
+[02:34:20] Art Bell:  
+Hollywood is knocking them out one after another,
+
+[02:34:23] Hal Lindsey:  
+One after another, right.
+
+[02:34:23] Art Bell:  
+Disaster movies one after another.
 
 [02:34:25] Hal Lindsey:  
 I really don't believe that's the way things are going to be brought to crisis. If we get hit by an asteroid, it'll have to be a small one because anything that's of significant size would wipe out all life on this earth.
@@ -2792,7 +2810,13 @@ One more,
 Because someone who is who loved him enough to die for him is certainly anxious to reveal himself to him.
 
 [02:42:39] Art Bell:  
-One more, yeah. Would you care to comment on the state of the church these days? Every time I try to get back among the flock, I'm disappointed. Seems they mostly rely on a cult of personality built around a charismatic individual, and there is a lot of that going around, isn't there?
+One more.
+
+[02:42:40] Hal Lindsey:  
+Yeah.
+
+[02:42:40] Art Bell:  
+Would you care to comment on the state of the church these days? Every time I try to get back among the flock, I'm disappointed. Seems they mostly rely on a cult of personality built around a charismatic individual, and there is a lot of that going around, isn't there?
 
 [02:42:57] Hal Lindsey:  
 Sorry to say, it is true. I'm sort of a Catholicical Babitarian myself. I don't know. I often am very embarrassed for Jesus because of the way some churches act. I mean, they drive people away. But there are some that you know they have the focus where it should be, and that's on the Lord. And they don't try to build it around some personality who's just trying to build himself an empire.
@@ -3251,7 +3275,7 @@ Well, there's one thing for sure. He's not going to come around pushing faith in
 Well, then that's more likely me. Wildcard line, you're on the air with Hal Lindsey. Hello there.
 
 [03:05:54] Hal Lindsey:  
-Oh, thanks a lot.
+I don't think so, Art.
 
 [03:05:56] Caller 20 (Denver):  
 Hello, Art.

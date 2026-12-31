@@ -376,7 +376,13 @@ Well, sure it is. I mean, why else would you make a gigantic public prediction a
 Actually, the gold project that we have, Art, I mentioned that if you have a little bit more patience, we're bringing you some gold from a treasure trove. That I think is more telling about the efficacy and the validity of remote viewing. People really perk up when they see gold, rather than events.
 
 [00:52:32] Art Bell:  
-I know, I perk up when I see gold. So, what do you mean you're bringing me gold? So you're going to bring gold to me, large amounts of it, and just leave it for me, right?
+I know, I perk up when I see gold.
+
+[00:52:35] Edward A. Dames:  
+Yeah.
+
+[00:52:35] Art Bell:  
+So, what do you mean you're bringing me gold? So you're going to bring gold to me, large amounts of it, and just leave it for me, right?
 
 [00:52:41] Edward A. Dames:  
 No, no, no, no. We're going to have a photo op with you, Art, and perhaps leave a little bit with you, but no, we're going to use it to good stead.
@@ -964,7 +970,13 @@ I tell you what we found in our work, because my sister science and remote viewi
 Yes.
 
 [01:24:08] Edward A. Dames:  
-What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock. So mind is definitely somehow- It isn't that- There is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster-than-light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We-
+What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock. So mind is definitely somehow- It isn't that- There is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster-than-light-
+
+[01:25:06] Art Bell:  
+No.
+
+[01:25:07] Edward A. Dames:  
+Speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We-
 
 [01:25:18] Art Bell:  
 Well, it has to be something.
@@ -1348,7 +1360,7 @@ Well, the sightings idea that that I used to lead scientific teams in the Southw
 Do you want to say where?
 
 [01:57:28] Edward A. Dames:  
-No, I cannot at this juncture. Perhaps on another show, I'll tell you privately, but I don't want to broadcast that. The last time I talked about the hot zone in America, that zone which was on a national park, got overrun with joy seekers.
+No, I cannot at this juncture. Perhaps on another show, I'll tell you privately, but I don't want to broadcast that. The last time I talked about the hot zone in America, that zone which was on a national park, got overrun with joy seekers, and-
 
 [01:57:48] Art Bell:  
 Oh, did it really?
@@ -1957,10 +1969,10 @@ And the book, The 12th Planet?
 I am.
 
 [02:36:21] Caller 18:  
-All right. Do you see any kind of cosmic coincidence or whatnot of the year 2012, the planet Nibiru, his year 3760, our year zero, all this combining into one big old thing?
+All right. Do you see any kind of cosmic coincidence or whatnot of the year 2012, the planet Nibiru, his year 3760, our year zero, all this combining into one big old thing in the-
 
-[02:36:36] Edward A. Dames:  
-Not to interrupt you too much, but I don't. I'm not wedded to the year of 2012, but I do. I do agree with Dr. Sitchin on the Nibiru, the existence of Nibiru, and the it does appear that there is a large passing space body, whether or not it's called Nibiru or not, that is going to have an extreme effect on this planet and has had at times in the past, depending on how close it's passed to Earth, coming and going.
+[02:36:35] Edward A. Dames:  
+I- Not to interrupt you too much, but I don't. I'm not wedded to the year of 2012, but I do. I do agree with Dr. Sitchin on the Nibiru, the existence of Nibiru, and the it does appear that there is a large passing space body, whether or not it's called Nibiru or not, that is going to have an extreme effect on this planet and has had at times in the past, depending on how close it's passed to Earth, coming and going.
 
 [02:37:08] Art Bell:  
 But no connection to 2012. All right, caller.

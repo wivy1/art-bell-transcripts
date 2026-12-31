@@ -384,7 +384,7 @@ Well, it's not the best I've heard. You might get good and close to it.
 Well, I'm close. I can try another phone.
 
 [00:45:14] Art Bell:  
-All right. If you want to do that, sure. I'm always willing to listen to another phone just to hear what.
+All right. If you want to do that, sure. I'm always willing to listen to another phone just to hear what it-
 
 [00:45:19] Stephan A. Schwartz:  
 Okay. Hold on.
@@ -393,10 +393,16 @@ Okay. Hold on.
 The difference.
 
 [00:45:20] Stephan A. Schwartz:  
-Let me go get one. Just a second.
+Let me, let me go get one. Just a second.
 
-[00:45:22] Art Bell:  
-This is always worth a try. And by the way, this applies to all the rest of you out there, folks. Try and a stay away from cell phones. God, I hate cell phones. Even though I must add, I own one and I'm contemplating the purchase of another. I wouldn't call a radio show with one. Let's.
+[00:45:21] Art Bell:  
+Okay. This is always worth a try.
+
+[00:45:24] Stephan A. Schwartz:  
+Sure.
+
+[00:45:24] Art Bell:  
+And by the way, this applies to all the rest of you out there, folks. Try and a stay away from cell phones. God, I hate cell phones. Even though I must add, I own one and I'm contemplating the purchase of another. I wouldn't call a radio show with one. Let's.
 
 [00:45:37] Stephan A. Schwartz:  
 How is this? Is this better?
@@ -735,16 +741,28 @@ Stephan, our oceans right now are in big trouble. We've got about 200 dead zones
 It's a very relevant question, and by the way, the thing that's really going to kill us is that the oceans are becoming more acidic as a result of the absorption of the water of the carbon that's in the atmosphere, which is making the water more acidic, the ocean water more acidic. At the same time, as the temperature of the water is rising as a result of global warming, and those two things are a real double whammy, which are now killing all of the coral reefs around the world. And if you think about that for a second, you realize that if the coral reefs go, the whole ecosystem goes. In the Permian, about 250 million years ago, apparently these exact same circumstances killed off 95% of the life in the oceans. So yes, this is a very serious problem. You want to talk about conspiracies? The water crisis that is coming down the line like a roaring train. Nobody talks about. It's just.
 
 [01:37:04] Art Bell:  
-No, they don't. We of course we take water for granted, Stephan. We you know we turn on the tap in America.
+No, they don't. We of course we take water for granted,
+
+[01:37:08] Stephan A. Schwartz:  
+Yeah.
+
+[01:37:08] Art Bell:  
+Stephan. We, you know, we turn on the tap in America.
 
 [01:37:12] Stephan A. Schwartz:  
 Exactly.
 
 [01:37:12] Art Bell:  
-And you can be sure you're going to get nice clean water. That's not necessarily the truth where I am, by the way.
+And you can be sure you're going to get nice clean water.
+
+[01:37:16] Stephan A. Schwartz:  
+I-
+
+[01:37:16] Art Bell:  
+That's not necessarily the truth where I am, by the way. But in America, that's true.
 
 [01:37:19] Stephan A. Schwartz:  
-But in America, that's true. I will give you that's a synchronicity, Art. I just wrote a column for Explore the Journal of Science and Healing. I write a regular column for them, and my first sentence was almost exactly word for word what you just said.
+I will give you, that's a synchronicity, Art. I just wrote a column for Explore the Journal of Science and Healing. I write a regular column for them, and my first sentence was almost exactly word for word what you just said.
 
 [01:37:33] Art Bell:  
 Really?
@@ -1194,7 +1212,19 @@ The book will be out in about, well, I think about five to six weeks. We're plan
 All right, west of the Rockies, you're on the air with Stephan Schwartz. Hello.
 
 [02:22:17] Caller 16 (Eric):  
-Hi, Art. Hi, Stephan. This is Eric calling from Hesperia, California. I had a quick comment I'd like to make about something he made much earlier in the show about consciousness being interconnected and interdependent.
+Hi, Art. Hi, Stephan. This is Eric
+
+[02:22:18] Stephan A. Schwartz:  
+Hi.
+
+[02:22:18] Caller 16 (Eric):  
+calling from Hesperia, California. I had a quick comment I'd like to make about something he made much earlier in the show
+
+[02:22:25] Art Bell:  
+Sure.
+
+[02:22:26] Caller 16 (Eric):  
+about consciousness being interconnected and interdependent.
 
 [02:22:31] Stephan A. Schwartz:  
 Yes.
@@ -1305,7 +1335,7 @@ Right.
 So what they found was that they took a sample of water before their blessing, and this was a group of people who gathered together, an international group actually, who got together and blessed the water at this dam, and they took a sample before the blessing and a sample after the blessing, and if you do a quick search for "message of water" or Masaru Emoto or whatever, you can find the pictures of those crystalline structures. And before the blessing, it was a I don't aqueous mass of nothingness, and after the blessing, it was this beautiful crystal that we would think that a snowflake would look like, or that purity of water would look like. So I just wanted to make that comment, and maybe you know, in your pursuit, you could follow up with perhaps what they're doing.
 
 [02:29:07] Art Bell:  
-No, I think he's infinite, very, very intimately familiar with that work, right?
+No, I think he's infinite, very, very intimately familiar with that work, right, Stephan?
 
 [02:29:12] Stephan A. Schwartz:  
 Yes, I'm quite familiar with that. The problem that the Emoto work has always had is that Emoto, not being a scientist in a traditional sense, his research didn't have the kind of careful controls. But Dean Radin, who's up at Noetics Institute in Petaluma, California, has done a replication of his work with Emoto's cooperation, in which they had 2,000 people focus what beautiful thoughts is the way it's described by Emoto, and then they looked at the difference between control crystals done with control water and the crystals that were produced from the water that was the focus of the treatment, and that water was in a sealed what's called a Faraday cage, a kind of structure that filters out all electromagnetic radiation, but extreme low frequency, and the water looked more beautiful, the crystals of the treated water than the control samples, and this is the really the first independent validation of the Emoto work. And Dean is going to be presenting the paper explaining this for the first time at the conference in November.

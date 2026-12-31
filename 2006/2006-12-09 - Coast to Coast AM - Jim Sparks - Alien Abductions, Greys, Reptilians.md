@@ -1704,10 +1704,7 @@ Just a hint on one of the things that can be done. Why are those people? This is
 Money.
 
 [03:09:54] Jim Sparks:  
-Okay. So, if if for example, silly, and you know what, and their business practices that were related to me seems so silly and stupid. Like I said, some of the things they talk about are so corny. But then I start thinking about it, and I over weeks and months and sometimes years, and I go, man, that's the answer. Because let's say I'm a landlord in Central or South America, so to speak. I'm a and I've got I control 500 million acres of rainforest. I'm just making something up, okay? Now this is my land, okay? I'm the government. I'm this. I'm that. I'm whatever. What would be the wildest hopes and dreams that I think that I money that I can get for this property, this resource?
-
-[03:10:39] Jim Sparks:  
-Simple, double what they want. Double it, buy it, double it.
+Okay. So, if if for example, silly, and you know what, and their business practices that were related to me seems so silly and stupid. Like I said, some of the things they talk about are so corny. But then I start thinking about it, and I over weeks and months and sometimes years, and I go, man, that's the answer. Because let's say I'm a landlord in Central or South America, so to speak. I'm a and I've got I control 500 million acres of rainforest. I'm just making something up, okay? Now this is my land, okay? I'm the government. I'm this. I'm that. I'm whatever. What would be the wildest hopes and dreams that I think that I money that I can get for this property, this resource? Simple, double what they want. Double it, buy it, double it.
 
 [03:10:45] Art Bell:  
 Maybe we better start doing that. I, you know, I don't know what it's going to take. It's going to take, probably, Jim, some kind of crisis. Our government, I don't know about other governments of the world, but the American government operates from crisis to crisis to crisis. The problem is that when this environmental crisis gets to that point, that tipping point that the scientists say we're close to, it'll be too damn late. East of the Rockies, Donna, you're on. I'm sorry, Donnie. You're on from Missouri with Jim.

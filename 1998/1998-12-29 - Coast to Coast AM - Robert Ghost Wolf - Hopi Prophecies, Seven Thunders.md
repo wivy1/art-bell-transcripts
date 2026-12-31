@@ -467,7 +467,13 @@ And then he cuts off the other arm.
 I do.
 
 [00:33:08] Caller 8 (Mike):  
-And the knight continues just starts kicking at him, so he cuts off one leg. So the knight tries to headbutt him. That black knight reminds me of Iraq.
+And the knight continues just starts kicking at him,
+
+[00:33:10] Art Bell:  
+Yep.
+
+[00:33:10] Caller 8 (Mike):  
+So he cuts off one leg. So the knight tries to headbutt him. That black knight reminds me of Iraq.
 
 [00:33:18] Art Bell:  
 Well, but you know, it's because we keep doing only a little bit of the job.
@@ -542,7 +548,7 @@ I have. I don't. I have no idea. None. My prediction is that I hope we get throu
 All right. Well, enjoy the concert, Art.
 
 [00:36:54] Art Bell:  
-Thank you very much. Don't have to go see him. Want to go see him? Have wanted to see Neil Diamond all my life, and we got tickets. I mean, boom, just like that, make you mad. And so that's what I'm going to be doing New Year's Day: see Neil Diamond. First-time caller line. You're on the air. Hi.
+All right. Thank you very much. Don't have to go see him. Want to go see him? Have wanted to see Neil Diamond all my life, and we got tickets. I mean, boom, just like that, make you mad. And so that's what I'm going to be doing New Year's Day: see Neil Diamond. First-time caller line. You're on the air. Hi.
 
 [00:37:14] Caller 10 (Alan):  
 Yeah. Hi, Art. It's great to listen to you. Actually, I usually listen to you on that weirdo Sliwa's station,
@@ -1401,7 +1407,13 @@ No, this is not a comet. But what the hell is it?
 Well, that's what I'm going to ask people out there to wonder what it might be.
 
 [01:45:58] Art Bell:  
-You know, when you look at the blown up image, which of course is beginning to get a little pixelated because it's so blown up, you could imagine that it's a large, ungainly rock.
+You know, when you look at the blown up image, which of course is beginning to get a little pixelated because it's so blown up,
+
+[01:46:04] Robert Ghost Wolf:  
+Right.
+
+[01:46:05] Art Bell:  
+You could imagine that it's a large, ungainly rock.
 
 [01:46:09] Robert Ghost Wolf:  
 A large, ungainly rock. Well, if you go to the next page, we have an animated GIF that shows it over a time period.

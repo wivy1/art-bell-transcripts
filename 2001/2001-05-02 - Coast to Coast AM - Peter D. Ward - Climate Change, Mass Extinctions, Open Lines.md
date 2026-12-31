@@ -2519,7 +2519,7 @@ Yeah. A lot of scientists thought that was hooey. You know, the hard part about 
 We're also going to dead bodies from the killer flu and trying to resurrect that, so we can mess with it.
 
 [03:13:48] Peter D. Ward:  
-You know, there's just a lot of people produce these projects and think it's a good idea at the time, and sometimes things aren't really thought through-
+Completely. You know, there's just a lot of people produce these projects and think it's a good idea at the time, and sometimes things aren't really thought through-
 
 [03:13:56] Art Bell:  
 All the way.

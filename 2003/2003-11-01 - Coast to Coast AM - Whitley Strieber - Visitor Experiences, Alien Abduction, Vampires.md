@@ -1793,7 +1793,13 @@ It's very, very much so.
 Yeah.
 
 [01:58:18] Whitley Strieber:  
-And the feelings I had recently when it hit me that this had to have been real because the description on the tape is so innocently a description of a medical procedure. It's totally, it's. I couldn't have. It's not something I could have dreamed up, and therefore, I had to have been describing under hypnosis something that really happened to me. And what was so appalling about this is that it's now been. There's a child out there. There are maybe more than one child. Maybe. How many? And where are they? And or maybe it was just some experiment, and it was used for something else. I don't know.
+And the feelings I had recently when it hit me that this had to have been real because the description on the tape is so innocently a description of a medical procedure. It's totally, it's. I couldn't have. It's not something I could have dreamed up, and therefore, I had to have been describing under hypnosis something that really happened to me. And what was so appalling about this is that it's now been. There's a child out there. There are maybe more than one child. God knows how many.
+
+[01:58:54] Art Bell:  
+Maybe.
+
+[01:58:56] Whitley Strieber:  
+And where are they? And or maybe it was just some experiment, and it was used for something else. I don't know.
 
 [01:59:03] Art Bell:  
 Well, Whitley, was it revealed through the hypnosis? Could a person from that make a judgment about how much actual linear time went by or occurred between the moment when you were abducted and the moment when you were returned? Was there any way that a person might listen-

@@ -188,10 +188,16 @@ Right.
 And you did that. And was there any effect? Did you get fewer? Because there's a great argument in the EVP world about this: whether tape is better than digital.
 
 [00:31:18] Brendan Cook:  
-And we did. We got better, much better voice
+And we did. We got better, much better voice-
 
 [00:31:24] Art Bell:  
-Audio? Better audio?
+Audio?
+
+[00:31:25] Brendan Cook:  
+When-
+
+[00:31:25] Art Bell:  
+Better audio?
 
 [00:31:26] Brendan Cook:  
 Yeah, when we switched to digital, when we. I mean, we completely went away from all the magnetic stuff,
@@ -779,10 +785,10 @@ Right.
 You guys are pretty sure. I mean, really, you're sure nobody said that.
 
 [01:02:42] Brendan Cook:  
-Oh yeah, we're
+Oh yeah, we're absolutely sure.
 
 [01:02:43] Jimmy Chunga:  
-Absolutely. You know, the hard the here's the hardest thing, Art. The only thing you have to go by with something like this is us and our credibility, and telling you that you know no, and in my opinion, again, it goes back to the spirit box. Spirit box is a little bit different because you will have, you know, you'll have. It's almost like a second stage recording where you'll hear the people in the room. You'll get the intelligent response. You can clearly tell that it's coming through the spirit box and isn't somebody else that's in the room. Again, I'm not a proponent one over the other. It's just two different means to an end. It's just two different tools in your toolbox. With this particular EVP, we were all there were two females that were in the kind of the entryway area of the mausoleum in the chapel area. Everyone else was at the very, very far end, which is thousands of square feet away, not within earshot, and there were no male voices around, and there were two females around. The only way to give you more context at that point is to play longer clips, so that you can hear the audio of the people walking up the stairs, walking into the room, having a conversation. You know what I mean?
+You know, here's the hardest thing, Art. The only thing you have to go by with something like this is us and our credibility, and telling you that you know no, and in my opinion, again, it goes back to the spirit box. Spirit box is a little bit different because you will have, you know, you'll have. It's almost like a second stage recording where you'll hear the people in the room. You'll get the intelligent response. You can clearly tell that it's coming through the spirit box and isn't somebody else that's in the room. Again, I'm not a proponent one over the other. It's just two different means to an end. It's just two different tools in your toolbox. With this particular EVP, we were all there were two females that were in the kind of the entryway area of the mausoleum in the chapel area. Everyone else was at the very, very far end, which is thousands of square feet away, not within earshot, and there were no male voices around, and there were two females around. The only way to give you more context at that point is to play longer clips, so that you can hear the audio of the people walking up the stairs, walking into the room, having a conversation. You know what I mean?
 
 [01:04:08] Art Bell:  
 Yes. This needs to be said. These EVPs, folks, are found by taking the recorder to the mausoleum or wherever you take it, and then going home and listening very carefully to hours of tape, hour upon hour upon hour of investigation, to find the EVPs. The spirit box, on the other hand, is designed to give you immediate feedback, which is scary as hell. I, you know, if you get a contemporary comment thrown back at you, you know, from having asked some sort of question, that's really frightening. So I well,
@@ -1061,13 +1067,19 @@ It's very disturbing. Yes, because that is what a child would say.
 Yeah,
 
 [01:16:45] Art Bell:  
-And you're sure, and you swear on a stack of Bibles. There was no child anywhere near this recording
+And you're sure, and you swear on a stack of Bibles. There was no child anywhere near this recording?
 
 [01:16:51] Brendan Cook:  
-In a funeral home
+In a funeral home.
 
 [01:16:53] Jimmy Chunga:  
-In the middle of the night in Boston.
+In the middle of the night.
+
+[01:16:54] Brendan Cook:  
+In Boston.
+
+[01:16:54] Art Bell:  
+Yeah.
 
 [01:16:55] Brendan Cook:  
 No, there was no.
@@ -2237,13 +2249,19 @@ It is. You know, I had a woman ask me just a couple of days ago, "What's the dif
 Good point.
 
 [02:13:16] Jimmy Chunga:  
-These other items, the entity will, as I was talking about at the beginning of the show, if you weren't here listening to us, we have video of light anomalies and orbs actually flying into the device or the flashlight or you know something in order to manipulate it in some way. And
+These other items, the entity will, as I was talking about at the beginning of the show, if you weren't here listening to us, we have video of light anomalies and orbs actually flying into the device or the flashlight or you know something in order to manipulate it in some way. And that-
 
 [02:13:36] Art Bell:  
-Would you promise to bring in the next time we do a program, right?
+And would you promise to bring in the next time we do a program, right?
 
 [02:13:39] Jimmy Chunga:  
-Yes, absolutely. Yeah, of course, of course.
+Yes, absolutely.
+
+[02:13:40] Brendan Cook:  
+Oh yeah, absolutely. Yes.
+
+[02:13:40] Jimmy Chunga:  
+Yeah, of course, of course.
 
 [02:13:42] Art Bell:  
 You know we'll have that on the website. All right, number thirteen, please.
@@ -2375,7 +2393,25 @@ You know, the quick answer, Art, is I don't know, and I don't know that anybody 
 It's an honest answer. You're right. How could you possibly know?
 
 [02:25:13] Jimmy Chunga:  
-You know, we have theories. People have theories. I try not to have. I try not to have theories. You know, the arrogance of humans. You know, we can use a fork. Therefore, we know everything. Well, we just don't. You know.
+You know, we have theories. People have theories. I try not to have. I try not to have theories. You know, the arrogance of humans. You know,
+
+[02:25:21] Art Bell:  
+Right. I'm with you.
+
+[02:25:21] Jimmy Chunga:  
+We can use a fork.
+
+[02:25:23] Art Bell:  
+Yeah.
+
+[02:25:23] Jimmy Chunga:  
+Therefore, we know everything. Well, we just don't.
+
+[02:25:25] Art Bell:  
+Right.
+
+[02:25:26] Jimmy Chunga:  
+You know.
 
 [02:25:27] Art Bell:  
 All right, number sixteen.
@@ -3040,10 +3076,10 @@ Here's the thing: when you're younger, and I've talked about this, I don't know 
 "You're not trained" is really the way to put it.
 
 [03:04:29] Brendan Cook:  
-Yeah, that's kind of it. I mean, when you get older, you get trained not to see certain things. You get trained. You're going to be crazy or judged as, you know, when you're younger, you're innocent. You don't know that that shouldn't exist. I mean, mind
+Yeah, that's kind of it. I mean, when you get older, you get trained not to see certain things. You get trained. You're going to be crazy or judged as, you know, when you're younger, you're innocent. You don't know that that shouldn't exist. I mean, my-
 
 [03:04:45] Art Bell:  
-The world trains you not to hear these things and not to believe these things, and so your mind does what it's been trained to do and rejects them. You know, and that's why, you know, the wormhole, for example. I'm getting these messages as we go on. There are some people who just come on and say it's baloney. I don't believe one word of it.
+Well, that's right. The world trains you not to hear these things and not to believe these things, and so your mind does what it's been trained to do and rejects them. You know, and that's why, you know, the wormhole, for example. I'm getting these messages as we go on. There are some people who just come on and say it's baloney. I don't believe one word of it.
 
 [03:05:06] Brendan Cook:  
 Well, of course.

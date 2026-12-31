@@ -317,7 +317,7 @@ No, I think it's a very bad bet, and I will tell you why. Because the physics is
 Mm-hmm.
 
 [00:36:12] Richard C. Hoagland:  
-I have seen a series of faxes and communications coming in that are very affirming to my point of view, which is that people do care. They have a longer vision. Remember, this is a society that was built on the idea of a frontier. The only frontier left is space, the final frontier. And people in there got, even if it isn't spelled out, they know that our destiny is somehow inextricably connected to figuring out what's really out there and making it work for us here. And the fact that we've had our space programs stolen by a handful of people over the last 30 years, and they've been making decisions without any by your leave, and now, of course, we come to the most extraordinary, most amazing possibility.
+I have seen a series of faxes and communications coming in that are very affirming to my point of view, which is that people do care. They have a longer vision. Remember, this is a society that was built on the idea of a frontier. The only frontier left is space, the final frontier. And people in their gut, even if it isn't spelled out, they know that our destiny is somehow inextricably connected to figuring out what's really out there and making it work for us here. And the fact that we've had our space programs stolen by a handful of people over the last 30 years, and they've been making decisions without any by your leave, and now, of course, we come to the most extraordinary, most amazing possibility.
 
 [00:36:55] Art Bell:  
 Yes.

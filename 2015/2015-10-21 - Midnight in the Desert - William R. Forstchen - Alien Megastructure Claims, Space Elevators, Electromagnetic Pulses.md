@@ -170,7 +170,13 @@ Whatever! Give us a positive vision of the future again.
 Are you hearing all the talk about M drives, professor?
 
 [00:33:12] William R. Forstchen:  
-Oh yes, yeah, yeah. There's so much fascinating stuff going on, and I know we're going to be talking a bit later about the book I wrote about the threat of EMP. And what I'm thinking about at this moment is there was a critic of the book that I wrote called Pillar to the Sky, which is about building a space elevator.
+Oh yes, yeah.
+
+[00:33:14] Art Bell:  
+Yeah.
+
+[00:33:14] William R. Forstchen:  
+Yeah. There's so much fascinating stuff going on, and I know we're going to be talking a bit later about the book I wrote about the threat of EMP. And what I'm thinking about at this moment is there was a critic of the book that I wrote called Pillar to the Sky, which is about building a space elevator.
 
 [00:33:33] Art Bell:  
 And that's actually, you know what? That's actually what I want to talk about.
@@ -740,7 +746,13 @@ Yes.
 God, that's exciting. All of this is so exciting. What happened to us, anyway?
 
 [01:05:24] William R. Forstchen:  
-We seem to have lost our will in the last 30 to 40 years. This belief that Jack Kennedy-remember his challenge was, "Why are we going to do it? Because we're Americans and we can do it. That's all we need. That's all we need to go.
+We seem to have lost our will in the last 30 to 40 years. This belief that Jack Kennedy-remember his challenge was, "Why are we going to do it? Because we're Americans and we can do it."
+
+[01:05:36] Art Bell:  
+Uh-huh.
+
+[01:05:37] William R. Forstchen:  
+That's all we need. That's all we need to go.
 
 [01:05:39] Art Bell:  
 Oh, we're still Americans. Yeah, we're still Americans, but we just don't have that. I don't know. We don't have that will, and I hate to say it, but maybe we need Trump, somebody just a wild man up there,
@@ -935,7 +947,13 @@ Absolutely yes.
 Okay, when we left in the break, we were talking about Iran and North Korea. Indeed, North Korea has developed. You know, I don't want to say ICBMs, but they put stuff into orbit, and that's definitely halfway to anywhere, including orbit, right?
 
 [01:17:45] William R. Forstchen:  
-When we're looking at an EMP strike versus the silo busting and city busting methods of the cold of the potential nuclear war of the '60s, '70s, and '80s, MIRV multiple reentry vehicle weapons of the '70s and the '80s-they had to target down to within a couple hundred meters of their target. You don't need to do that with an EMP launch. It kind of a sick analogy. It's like horseshoes and hand grenades. All you got to do is get it close. In other words, you don't need sophisticated guidance systems, nor do you need heat shielding for reentry, which reduces the weight load significantly. All you got to do is loft the warhead towards where you want it to go, and detonate it when it's somewhere near where you want it to be.
+When we're looking at an EMP strike versus the silo busting and city busting methods of the cold of the potential nuclear war of the '60s, '70s, and '80s, MIRV multiple reentry vehicle weapons of the '70s and the '80s-they had to target down to within a couple hundred meters of their target. You don't need to do that with an EMP launch. It kind of a sick analogy. It's like horseshoes and hand grenades. All you got to do is get it close.
+
+[01:18:19] Art Bell:  
+Right.
+
+[01:18:19] William R. Forstchen:  
+In other words, you don't need sophisticated guidance systems, nor do you need heat shielding for reentry, which reduces the weight load significantly. All you got to do is loft the warhead towards where you want it to go, and detonate it when it's somewhere near where you want it to be.
 
 [01:18:39] Art Bell:  
 Mm-hmm. Can I ask you to hold on for a moment, please?
@@ -1292,7 +1310,13 @@ Yes,
 That's what they want. And then we have North Korea, and we don't know what the hell they want, but they're crazy, and they're crazy enough to probably do something like you have described, and of course, if we didn't get into some full-scale war, we would obliterate North Korea. I mean, you know, if we would know who did it. I'm pretty sure, and we would absolutely obliterate that nation. There would be nothing living.
 
 [01:43:04] William R. Forstchen:  
-And yet, as I wrote in the novel One Second After, towards the end, the word comes in from the outside. Well, looks like it might have been North Korea or Iran, and maybe about a thousand years from now to be able to sell souvenirs made of glass once the radioactivity level drops. To which a character says back, "Does that change anything? We're all dead. Does that change anything? And regarding North Korea or even hitting Iran." Who are we killing? The slaves that are on the surface of North Korea, while the monsters who created the madness are in bunkers two to three thousand feet deep. So there's no deterrence to them as mutual assured destruction, as we had with the Russians. And very quickly, let me throw one other thing in. Have you read the article in Atlantic Monthly in March titled "What Does ISIS Want"?
+And yet, as I wrote in the novel One Second After, towards the end, the word comes in from the outside. Well, looks like it might have been North Korea or Iran, and maybe about a thousand years from now to be able to sell souvenirs made of glass once the radioactivity level drops. To which a character says back, "Does that change anything?"
+
+[01:43:24] Art Bell:  
+Mm-hmm.
+
+[01:43:25] William R. Forstchen:  
+"We're all dead. Does that change anything?" And regarding North Korea or even hitting Iran, who are we killing? The slaves that are on the surface of North Korea, while the monsters who created the madness are in bunkers two to three thousand feet deep. So there's no deterrence to them as mutual assured destruction, as we had with the Russians. And very quickly, let me throw one other thing in. Have you read the article in Atlantic Monthly in March titled "What Does ISIS Want"?
 
 [01:43:57] Art Bell:  
 I am I'm aware of the contents of it, and it's pretty much as I described to you.
@@ -1415,7 +1439,13 @@ Yes,
 Hello. I'm actually in Topock, but I first time I ever spoke to you was when you were interviewing now the senatorial candidate. I've lost my notes, but it was Charles something.
 
 [01:48:43] Art Bell:  
-All right. Well, right now we've got Professor Forstchen here. So, do you have a question for him?
+All right. Well-
+
+[01:48:44] Caller 2:  
+And his-
+
+[01:48:45] Art Bell:  
+Right now we've got Professor Forstchen here. So, do you have a question for him?
 
 [01:48:48] Caller 2:  
 I understand that, but he was-he was. His premise was our biggest threat was biological. And between my call and your probing, we got him to admit that either by hacking, sabotage, EMP, or a natural disaster, that we could-the grid would go down. And he pointed out the fact that our transformers, there's like 12 critical ones, and they're not made in this country. I spoke to Professor Forstchen on his EMP show and mentioned the San Jose

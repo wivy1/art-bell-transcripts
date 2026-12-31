@@ -367,7 +367,13 @@ And we saw. I've witnessed firsthand what happens on the freeway when someone dr
 Well, we had a little preview with the hurricane recently in the southeast, and what happened was massive millions of people began to move, and you couldn't get a hotel, and you couldn't get a place to stay, and it was horrible. Moving west, people were literally filling everything up. Never had that many people moved, and if we ever did have a really large event, do you think we are prepared to handle it? I mean, if something threatened, for example, a large portion of the East Coast, and people had to really move out suddenly, I don't think it could be done, Chris. I think
 
 [00:31:41] Chris Carter:  
-We're prepared for something like that. No, I witnessed the 50th anniversary of Sturgis, South Dakota, and they couldn't handle that.
+We're prepared for something like that.
+
+[00:31:43] Art Bell:  
+No.
+
+[00:31:44] Chris Carter:  
+I witnessed the 50th anniversary of Sturgis, South Dakota, and they couldn't handle that.
 
 [00:31:51] Art Bell:  
 That's right. That's exactly right. So, you are personally somewhat hopeful, but professionally, I don't know how would you describe yourself professionally as?
@@ -925,10 +931,16 @@ Good for you. That's the same thing I did.
 Good for you too, then.
 
 [01:14:14] Art Bell:  
-That's all you can do. Your name is very important, especially
+That's all you can do. Your name is very important, and-
 
-[01:14:20] Uri Geller:  
-You know, Art. Especially when you have children. Remember, you your kids go to school, and sometimes these newspapers and some of the stories that are out there by skeptics can really influence your children.
+[01:14:19] Uri Geller:  
+Especially. You know, Art, especially when you have children. Remember, your kids go to school,
+
+[01:14:25] Art Bell:  
+I know.
+
+[01:14:26] Uri Geller:  
+And sometimes these newspapers and some of the stories that are out there by skeptics can really influence your children.
 
 [01:14:36] Art Bell:  
 I know.

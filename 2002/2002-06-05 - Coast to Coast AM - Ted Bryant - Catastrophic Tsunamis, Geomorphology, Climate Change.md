@@ -514,10 +514,10 @@ Well, it probably started on a day in May, about 13 years ago, there was, and we
 What evidence were you seeing?
 
 [00:45:29] Ted Bryant:  
-We were seeing in a sheltered location some angular bits of rock jammed into a crevice at the back of a rock platform, only about 2 meters above sea level. But usual waves would round boulders and over time, so we knew that the boulders hadn't been subject to wave action much because they were angular, and they were just jammed tight into this crevice, and that was disturbing because waves can
+We were seeing in a sheltered location some angular bits of rock jammed into a crevice at the back of a rock platform, only about 2 meters above sea level. But usual waves would round boulders and over time, so we knew that the boulders hadn't been subject to wave action much because they were angular, and they were just jammed tight into this crevice, and that was disturbing because you- waves can-
 
 [00:45:58] Art Bell:  
-As in slammed there?
+As- as in slammed there?
 
 [00:46:01] Ted Bryant:  
 As in, yeah, well, you- yeah, slammed. Yeah, they were rock tight and we couldn't move them, and so we needed a storm wave, but yet if we had storm waves up there, they would have rounded the boulders, and then we started looking at where the boulders came from and realized they'd fallen off a cliff, and it was quite a sheltered location, and so we just couldn't put it down to ordinary processes that we saw along the coast, and I thought ah just a small tsunami about a meter and high meter in height, and about one of them, just one would do. And as soon as we then realized that the coastline, an Australian coastline, nothing really happens in the way of tsunami. As soon as we twigged that, maybe tsunami were important or could move things or do things. Then we visited some other sites, and tsunami was the easiest explanation for what we were seeing. And it was it just got bigger and bigger this tsunami event. And then we twigged that there was more than one, which was disturbing. And we went chasing dates and looking at more and more coastline. A good excuse to get out and look at coastline around Australia. And everywhere we went, we kept on seeing the evidence, and it just got bigger and bigger and bigger.
@@ -757,7 +757,7 @@ Really?
 And by a big object, an object that would be big enough to perturb the atmosphere, dropped in the ocean would set up a tsunami that would affect most of the coastline around an ocean. Over geological time, they're not that rare. When we come up to modern times, people thought, well, they're very rare. The sky is perfectly clear, and what I know is the sky is not clear. We've had debris that's fallen in, well and truly, in the last 2,000 years, but not on the big level that you're talking about with this Nemesis star, Planet X.
 
 [01:12:58] Art Bell:  
-Well, there's Nemesis. There you go. So you didn't know about it. There's even this, Ted. You know, Mars is so interesting. Mars, the recent satellite data. I'm sure you've heard about this. If the there's so much water on Mars, they just found out that if it were to melt, it would cover the surface of Mars all the way around to a distance of 1,500 feet. Now that's a lot of water, frozen water. So Mars once had an atmosphere, probably, and a lot of water above it, and all the rest of it. And there could have been life there. And if an event of the kind you're talking about that occurs even once a million years, or one of the even worse than that occurred, you know, a lot of people figure that Martians, if they were at all advanced, would have figured out a way to get the hell off Mars. And the most logical, simple place to come and bring the seeds that some people believe are us would be here, you know, to Earth. It'd be the easiest place from Mars and most logical too, because you know we're seem to have an atmosphere.
+Well, there's Nemesis. There you go. So you didn't know about it. There's even this, Ted. You know, Mars is so interesting. Mars, the recent satellite data. I'm sure you've heard about this. If the there's so much water on Mars, they just found out that if it were to melt, it would cover the surface of Mars all the way around to a distance of 1,500 feet. Now that's a lot of water, frozen water. So Mars once had an atmosphere, probably, and a lot of water above it, and all the rest of it. And there could have been life there. And if an event of the kind you're talking about that occurs even once a million years, or one of the even worse than that occurred, you know, a lot of people figure that Martians, if they were at all advanced, would have figured out a way to get the hell off Mars. And the most logical, simple place to come and bring the seeds that some people believe are us would be here, you know, to Earth. It'd be the easiest place from Mars and most logical too, because you know we're- we seem to have an atmosphere.
 
 [01:14:06] Ted Bryant:  
 Yeah, and hopefully they had developed. If that happened, they had developed a civilization to a stage where they could have got off the planet, and it would be more technically advanced than ours because we haven't managed that capability yet. On Earth, we can get to the moon, but we can't get beyond it. And I don't think we could, if we put a you know a world effort into trying getting a segment, a small sampling, a few hundred people off planet Earth, because we knew that a comet was going to hit that was going to be large enough to wipe out civilization. I don't think we could do it in our present civilization.
@@ -1003,7 +1003,7 @@ Yeah.
 And that sort of kept both USA and USSR in line. Now India and Pakistan don't have that mentality. They have a few bombs, and now they've got more. And do they think that they could wipe out India? Think they could wipe out all of Pakistan, or Pakistan think they could wipe out all of India? And there is probably in the rationale that there is possibility of a first strike that would have a very good effect-
 
 [01:47:33] Art Bell:  
-Decapitating effect.
+A decapitating effect.
 
 [01:47:36] Ted Bryant:  
 It wouldn't decapitate. There's simply too many Indians. Probably there aren't enough Pakistanis. There are about 200 million Pakistanis, from memory, and about 1 billion Indians. You're not going to wipe them all out, but you're certainly going to disturb the infrastructure, the transport, the communications, the social structure, the agriculture. In to what extent that affects those societies? If both of them start lobbing bombs around, that's you know, no one I don't think has thought too much about that. We've always thought in terms, you know, war, nuclear war. If it happens, it's global; everybody gets mutually destructed. But what happens if you have two regional areas, very close to each other, by the way, start lobbing things back and forth? I mean, it'll be like the USA trying to go to war with Canada. Canada had nuclear arms and lobbing bombs in the U.S., and the U.S. was lobbing them back into Canada.
@@ -1327,7 +1327,7 @@ Your Y2K bunker.
 Do you have any? Do you have any shell under your house?
 
 [02:15:02] Caller 7:  
-It's where I am. It's mostly bedrock, but below me is all sand.
+It's- where I am, it's mostly base rock, but below me is all sand.
 
 [02:15:07] Art Bell:  
 Sand.

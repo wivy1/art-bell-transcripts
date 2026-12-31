@@ -200,7 +200,7 @@ Absolutely, and I can't see any way out. You know, for us in the short term, unf
 I certainly also do not see the exit strategy. And you know, that was supposed to be the big lesson of Vietnam: that before you, you know, engage in any military adventure, you manage to see the end of it as well as the beginning of it.
 
 [00:27:37] Caller 4:  
-That's true, but you know, those of us that don't pay attention to our history lessons are doomed to repeat them.
+That's true, but you know, those of us that don't pay attention to our history lessons are doomed to repeat them, eh?
 
 [00:27:41] Art Bell:  
 But so quickly.
@@ -801,7 +801,7 @@ Oh, it's fabulous. You're talking about 10 to the 19 billion electron volts, whi
 Really?
 
 [01:17:42] Michio Kaku:  
-Yeah. In the last chapters, I give detailed blueprints of the temperature, the size, the energies necessary to boil space, to create a microwave oven with enough temperature, enough pressures and temperatures and densities and energies so that space itself begins to boil. Wormholes begin to form. Bubbles begin to form. Each bubble being a gateway to one of these neighboring universes.
+Yeah. In the last chapters, I give detailed blueprints of the temperature, the size, the energies necessary to boil space, to create a microwave oven with enough temperature, enough pressures and temperatures and densities and energies so that space itself begins to boil. Wormholes begin to form. Bubbles begin to form. Each bubble being a gateway, a gateway to one of these neighboring universes.
 
 [01:18:08] Art Bell:  
 And an escape.

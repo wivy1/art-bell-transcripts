@@ -480,7 +480,7 @@ Dayton, seven seven five three five.
 No, no, no, no. I need actual longitude and latitude coordinates.
 
 [00:40:21] Caller 9 (David):  
-Oh, I'll have to look.
+Oh, I'll have to look that up.
 
 [00:40:23] Art Bell:  
 We need them for the launch.
@@ -1052,10 +1052,10 @@ There you are.
 So, so then, why could we not, in modern science, keep the blood flow going if necessary by a machine? After all, we can keep it going to a heart, right?
 
 [01:13:35] Tess Gerritsen:  
-You know, that to me, that is just a nightmare scenario. Where do you come up with this stuff?
+You know, that to me, that is just a nightmare scenario. Where do you come up with this stuff, Art?
 
 [01:13:40] Art Bell:  
-Well, it's an obvious extension of some of what we've talked about. I mean, how fast?
+Well, it's an obvious extension of some of what we've talked about. I mean, how fast you-
 
 [01:13:44] Tess Gerritsen:  
 I'm just imagining huge nursing homes with nothing but brains sitting in big vats.
@@ -1145,7 +1145,13 @@ Sounds like a song title. I'm just a lonely brain. I suppose certain types of st
 Well, I think that's the whole point. That's why people are going to cryogenics. That's why they're letting their bodies be frozen. They keep thinking they can be reanimated.
 
 [01:17:11] Art Bell:  
-Is there any possibility? Well, no, any possibility that those people could be right-that those people, being cryogenically stiffened, might someday actually have a chance of becoming winners from their point of view and returning to life-
+Is there any possibility-
+
+[01:17:13] Tess Gerritsen:  
+Evidence?
+
+[01:17:14] Art Bell:  
+Well, no, any possibility that those people could be right-that those people, being cryogenically stiffened, might someday actually have a chance of becoming winners from their point of view and returning to life-
 
 [01:17:29] Tess Gerritsen:  
 I think it would be pretty, pretty small. I just don't think we have the technology yet to properly freeze a body-

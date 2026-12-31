@@ -175,7 +175,19 @@ A white rug,
 Yeah, yeah, and they seemed very impressed that if there had been all this blood, where was the blood on the white rug?
 
 [00:19:09] Vincent Bugliosi:  
-Well, why should there be any blood at all? Why should there be any blood at all? The night of the murders, this guy has blood in his Bronco, his car, and his home. When they interviewed him at 1:35 p.m. the day after the murders, this is before now. This is before they withdrew any blood from his arm and would have had any opportunity to plant or sprinkle it. They said, "OJ, we got a problem here. You got blood in your Bronco, the driveway in your home. How come?" And like I told you, he said he admits. He says, "I cut myself last night. I was bleeding. How did you cut yourself, OJ?" These are his exact words. I don't know. Okay, we're not talking about a little nick or scratch here. We're talking about a deep cut to the knuckle of his left middle finger, and in fact, it was bandaged at the time they were interrogating him. And he says he has no idea how he got that cut. So what I'm saying is that right, he admits he admits that around the very same time, well, around the very same time of these murders, we'd have to believe that Simpson innocently cut himself very badly on his left middle finger. And I think our we're talking about DNA numbers here. The astronomical probability against something like that happening are 1 out of 5 million, 1 out of 1 million, and when you cut yourself, unless you're in a frantic, frenzied state, as he must have been in, you stop the bleeding with your hand or your handkerchief, and you put on a bandage. You don't bleed all over the place. So there was blood. 25 swatches of blood were taken from the Bronco. There was another 20 stains that were not even taken because they were representative. There was nine blood drops on the driveway. There were five in the foyer, one in the bathroom, and if the jurors said, "Why wasn't there more? Why should there have been even one blood drop on the night of these murders?"
+Well, why should there be any blood at all? Why should there be any blood at all? The night of the murders, this guy has blood in his Bronco, his car, and his home. When they interviewed him at 1:35 p.m. the day after the murders, this is before now. This is before they withdrew any blood from his arm and would have had any opportunity to plant or sprinkle it. They said, "OJ, we got a problem here. You got blood in your Bronco, the driveway in your home. How come?" And like I told you, he said he admits. He says, "I cut myself last night. I was bleeding. How did you cut yourself, OJ?" These are his exact words. I don't know. Okay, we're not talking about a little nick or scratch here. We're talking about a deep cut to the knuckle of his left middle finger, and in fact, it was bandaged at the time they were interrogating him. And he says he has no idea how he got that cut. So what I'm saying is that right, he admits he admits that around the very same time, well, around the very same time of these murders, we'd have to believe that Simpson innocently cut himself very badly on his left middle finger. And I think our we're talking about DNA numbers here. The astronomical probability against something like that happening are 1 out of 5 million, 1 out of 1 million, and when you cut yourself, unless you're in a frantic, frenzied state, as he must have been in, you stop the bleeding with your hand or your handkerchief.
+
+[00:20:27] Art Bell:  
+Sure.
+
+[00:20:27] Vincent Bugliosi:  
+And you put on a bandage. You don't bleed all over the place.
+
+[00:20:29] Art Bell:  
+Sure.
+
+[00:20:29] Vincent Bugliosi:  
+So there was blood. 25 swatches of blood were taken from the Bronco. There was another 20 stains that were not even taken because they were representative. There was nine blood drops on the driveway. There were five in the foyer, one in the bathroom, and if the jurors said, "Why wasn't there more? Why should there have been even one blood drop on the night of these murders?"
 
 [00:20:51] Art Bell:  
 I recall some comment about going out to his bronco to fetch the cellular phone or something like that, and he thought he got cut when he did that.
@@ -298,7 +310,7 @@ All right. How much general blame do you lay on the LAPD?
 Not that much. They did an adequate job. They could have been better, no question about it. But the media, they somehow thought that the LAPD lost this case before it came to trial. I don't believe that for a moment. You put any case under a high-powered microscope, particularly when you have all of this scientific evidence, all the blood, all the physical evidence, and so many people involved. You're going to inevitably have a few discrepancies here and there, incompetence, slip-ups, unanswered questions, but they don't add up to a hill of beans.
 
 [00:36:05] Art Bell:  
-Fine. If you pull Fuhrman out of the case altogether, is there a conviction?
+All right. If you pull Fuhrman out of the case altogether, is there a conviction?
 
 [00:36:10] Vincent Bugliosi:  
 Ah, if Fuhrman were not involved at all in this case, they would have had the defense would have had a more difficult time arguing the conspiracy theory and injecting race into the case. But they would have found some way to do it. Although it would have been more anemic, the prosecution would have had a greater likelihood of a conviction without Fuhrman.
@@ -1390,7 +1402,13 @@ Yeah, with bite marks on it or whatever.
 Bite marks.
 
 [01:55:31] Caller 14:  
-Yeah. But see now, the scratches were deep in metal, yeah, but they didn't penetrate the metal. They didn't go through. I mean, it's not, you know, I think they overstated it a little bit.
+Yeah. But see now, the scratches were deep in the metal.
+
+[01:55:38] Art Bell:  
+Yeah.
+
+[01:55:38] Caller 14:  
+But they didn't penetrate the metal. They didn't go through. I mean, it's not, you know, I think they overstated it a little bit.
 
 [01:55:45] Art Bell:  
 Well, maybe that's comforting. Maybe not. If they could get deep into metal, I don't want to meet up with. Yeah, I don't know. So, are people taking extra precaution down there right now, or?
@@ -1624,10 +1642,16 @@ Most likely being Delta Force.
 Okay.
 
 [02:02:03] Caller 17:  
-They'd have a squadron of about 24 Marine aircraft there, flying around. Everybody without squadron insignia or rank or ID, you issue the FBI card. In case there be an accident, or in case you get picked up by the police, you just hand that card. You say nothing else. Also, the Grumman test facility out there, that was there before they sold. You had Harrier tests in the '70s with Harrier jets flying over roads, and people, of course, didn't know what a Harrier was, and were you know thought they were UFOs. Then you had the USS Guam prior to the.
+They'd have a squadron of about 24 Marine aircraft there, flying around. Everybody without squadron insignia or rank or ID, you issue the FBI card. In case there be an accident, or in case you get picked up by the police, you just hand that card. You say nothing else. Also, the Grumman test facility out there, that was there before they sold. You had Harrier tests in the '70s with Harrier jets flying over roads, and people, of course, didn't know what a Harrier was, and were you know thought they were UFOs. Then you had the USS Guam prior to the -
 
 [02:02:46] Art Bell:  
-No, these are a lot of facts. What do you? These are a lot of facts. So what are you saying that we shot down our own plane?
+All right, these are a lot of facts. What do you -
+
+[02:02:48] Caller 17:  
+These are a lot of facts, but -
+
+[02:02:50] Art Bell:  
+So what are you saying that we shot down our own plane?
 
 [02:02:52] Caller 17:  
 I'm saying that it's not beyond the possibility that there was some kind of exercise up in that area that ended up firing a missile accident going astray. Because I don't believe that USS Guam incident was ever reported where they an LPD, and in between the LPD and our ship, the Guam, there was a drone ship.
@@ -2805,7 +2829,7 @@ Weak.
 Yeah, that's right. That the weak get stomped on. Look at Tiananmen Square. Look at. Oh, geez! Look anywhere you want. Look in Bosnia. Look in Bosnia. Okay. Look anywhere you want to look where people don't have the ability to protect themselves. The lesson is true again and again and again. Can you deny it?
 
 [02:56:03] Caller 30:  
-You say that that's.
+You say that that's a - you know -
 
 [02:56:04] Art Bell:  
 Ma'am, ma'am, stop before you go on. Can you deny that's a truth?

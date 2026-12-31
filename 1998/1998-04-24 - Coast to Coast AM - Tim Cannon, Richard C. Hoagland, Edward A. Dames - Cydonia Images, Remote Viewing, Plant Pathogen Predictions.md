@@ -164,13 +164,13 @@ Well, I really, really would like to have good. I mean, these late, for example,
 Are getting better?
 
 [00:23:40] Art Bell:  
-Wonderful exposure. Everything that picture number one did not have and
+Wonderful exposure. Everything that picture number one did not have
 
 [00:23:45] Richard C. Hoagland:  
-Should have been
+And should have been.
 
 [00:23:45] Art Bell:  
-And should have been this is and so if we could just now go back and get a photograph of the face from up above, I would really be a happy camper.
+And should have been, this is. And so if we could just now go back and get a photograph of the face from up above, I would really be a happy camper.
 
 [00:23:55] Richard C. Hoagland:  
 Well, there's that. There's the cliff, which is remarkable. There's the tholus, which is key part of the geometry. There's the rest of the city. There's the areas to the south of town. If you'll notice on the web, the strip that he got today, which actually he got yesterday, and they downloaded today, is a bit to the north of the city because of the timing of the orbit. They did a kind of a predict, and they basically opened the shutter a little early and closed it early so that it just got to the south edge of town and then the picture stops. So with this spacecraft in this orbit, every nine days crossing Cydonia, it really is not much of an impact on the overall mission because he's obviously going to be taking other targets of science opportunity.
@@ -1742,7 +1742,13 @@ I don't remember what Courtney got on against the target of God, but the Galacti
 There was a very serious incident with regard to Hale-Bopp that I know you know as much about as I do, or maybe you don't actually. But I know you know the rough story, and you know that there was a photograph promised not delivered, a photograph proven to be a fraud, and all the rest of it. Did you ever go back and do any work on the source of that photograph?
 
 [02:26:58] Edward A. Dames:  
-And no, we've never looked at the source of that. I've instructed many, many of my students how easy and how easy it is to target something like that. And if Courtney would have known the right protocols, it would have been easy for him to know that he was dealing with a fake. For instance, what we do at PSI TECH is we just simply take the photograph, and if we're interested in a specific object in it, a point of light. Now remember, just a point of light. We circle that object and use it as a target, a remote viewing target. If it turns out to be a star, we're going to know that. A planet, we're going to know that. An object, we're going to know that. If it turns out to be a fabrication, we find ourselves sketching and describing the inside of a room wherein which someone is working and fabricating film and embellishing film directly. So, but Courtney didn't know that he assumed that this was an object behind Hale-Bopp and targeted that idea and ended up with a bunch of nonsense and spurious data, which he tried to pigeonhole into a preconceived notion. So it was a doomed project from the start. Prudence Calabrese went right along with it. In fact, she was the primary endorser of that. Unfortunately, his lieutenant at the time.
+And no, we've never looked at the source of that. I've instructed many, many of my students how easy and how easy it is to target something like that. And if Courtney would have known the right protocols, it would have been easy for him to know that he was dealing with a fake. For instance, what we do at PSI TECH is we just simply take the photograph, and if we're interested in a specific object in it, a point of light. Now remember, just a point of light. We circle that object and use it as a target, a remote viewing target. If it turns out to be a star, we're going to know that. A planet, we're going to know that. An object, we're going to know that. If it turns out to be a fabrication, we find ourselves sketching and describing the inside of a room wherein which someone is working and fabricating film and embellishing film directly. So, but Courtney didn't know that he assumed that this was an object behind Hale-Bopp and targeted that idea and ended up with a bunch of nonsense and spurious data, which he tried to pigeonhole into a preconceived notion. So it was a doomed project from the start.
+
+[02:28:12] Art Bell:  
+All right.
+
+[02:28:12] Edward A. Dames:  
+Prudence Calabrese went right along with it. In fact, she was the primary endorser of that. Unfortunately, his lieutenant at the time.
 
 [02:28:20] Art Bell:  
 Actually, Prudence Calabrese and Professor Courtney Brown, I understand now, are on the outs, and I don't know much more about it than that. But that's the source of many, many internet messages now. A first-time caller line, you're on the air with Major Ed Dames.

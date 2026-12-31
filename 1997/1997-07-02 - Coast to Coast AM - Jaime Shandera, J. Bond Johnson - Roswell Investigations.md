@@ -788,7 +788,7 @@ You're now 71 years old, right?
 That's correct.
 
 [01:27:20] Art Bell:  
-All right. Here's somebody who's written a very nasty little fax, and it reads as follows, and I'm going to read it to you just so you can respond to it, Art. How's this for a conspiracy? People in their 70s realize, in their aged wisdom, that Social Security will not support them for much longer. So, the his words, old codgers, confessing secrets of Roswell, knowing full well the youngsters will glom on to such hoaxes and will offer them spots on TV, radio talk shows, probably with lucrative results. Charlie in Houston. Now, let me say you're not getting one penny for appearing on my program.
+All right. Here's somebody who's written a very nasty little fax, and it reads as follows, and I'm going to read it to you just so you can respond to it, Art. How's this for a conspiracy? People in their 70s realize, in their aged wisdom, that Social Security will not support them for much longer. So the - his words - old codgers start confessing secrets of Roswell, knowing full well the youngsters will glom on to such hoaxes and will offer them spots on TV, radio talk shows, probably with lucrative results. Charlie in Houston. Now, let me say you're not getting one penny for appearing on my program.
 
 [01:28:05] J. Bond Johnson:  
 Nor have I from anybody else. To this moment, I have made a dime out of this beyond my regular salary on the Star Telegram. So that was all, you know. Whatever has happened, I've not made a nickel out of it.
@@ -1163,7 +1163,13 @@ I think they were coming out of White Sands.
 White Sands.
 
 [01:55:22] Jaime Shandera:  
-Now, so what he's saying is this, and here, follow this, and you'll see the fallacy in what the statement says. He says because the balloons were already They couldn't keep the balloons. You can't, you know, reinflate them. You can't reuse them. So they went ahead and launched the balloons. Now I can accept that as far as that goes. The problem is he's indicating then they would have sent up all the hardware also. No, I'm sorry. Makes no sense at all. Everybody had to deal with very tight budget. At that point we were dealing.
+Now, so what he's saying is this, and here, follow this, and you'll see the fallacy in what the statement says. He says because the balloons were already They couldn't keep the balloons. You can't, you know, reinflate them. You can't reuse them. So they went ahead and launched the balloons. Now I can accept that as far as that goes. The problem is he's indicating then they would have sent up all the hardware also. No, I'm sorry. Makes no sense at all. Everybody had to deal with very tight budget.
+
+[01:55:50] Art Bell:  
+At that point you were dealing-
+
+[01:55:50] Jaime Shandera:  
+Would never-
 
 [01:55:51] Art Bell:  
 So you were dealing with an aborted mission.
@@ -1172,16 +1178,25 @@ So you were dealing with an aborted mission.
 An aborted mission.
 
 [01:55:54] Art Bell:  
-And you were just going to cut all the gear off of those balloons. I understand. I understand.
+And you were just going to-
+
+[01:55:55] Jaime Shandera:  
+But they would have cut all the gear off of those balloons and let the balloons go.
+
+[01:55:57] Art Bell:  
+I understand. I understand.
 
 [01:56:00] Jaime Shandera:  
-So it would have been
+So, again, it makes-
 
-[01:56:01] Art Bell:  
-Only the balloons.
+[01:56:00] Art Bell:  
+So it would have been only the balloons.
 
-[01:56:02] Jaime Shandera:  
-That's right. And the thing is, in those photographs, there's no inflatable material. There's no neoprene. There's no nothing there.
+[01:56:02] J. Bond Johnson:  
+That's right.
+
+[01:56:03] Jaime Shandera:  
+See, and the thing is, in those photographs, there's no inflatable material. There's no neoprene. There's no nothing there.
 
 [01:56:14] Art Bell:  
 Doctor, reflecting back now after all these years since you were there, is there anything else you can tell us? Is there anything else you remember that would be helpful, or that when you recall hearing today's explanations angers you, or you want to say?
@@ -2105,7 +2120,7 @@ This is Paul in Cameron Park, California.
 Yes, sir.
 
 [02:58:21] Caller 9 (Paul):  
-Yeah, I've been listening to the show for quite some time, and what especially interests me is the you know the extraterrestrials and the aliens and My wife has given up on me. She's thrown my pillow out in the garage. So, you know. But you know, I think that the United States government has known about this for many, many years. If you look at the technology from the 1900s to the 1950s, and then from the '50s to now to present, we've come a long ways. I think we've had some help.
+Yeah, I've been listening to the show for quite some time, and what especially interests me is the you know the extraterrestrials and the aliens and everything else. My wife has given up on me. She's thrown my pillow out in the garage. So, you know. But you know, I think that the United States government has known about this for many, many years. If you look at the technology from the 1900s to the 1950s, and then from the '50s to now to present, we've come a long ways. I think we've had some help.
 
 [02:58:53] Jaime Shandera:  
 Well, there's no question. There's been a reverse engineering projects going on all along the way.

@@ -496,9 +496,27 @@ You wouldn't want to remind him of that, would you?
 No, I don't want to remind him of it, but I want to ask him.
 
 [00:42:40] Art Bell:  
-Well, listen, you'll have to call Art tomorrow night. There's no.
+Well, listen.
+
+[00:42:41] Caller 5:  
+I want to ask him.
+
+[00:42:42] Art Bell:  
+You'll have to call Art tomorrow night.
 
 [00:42:43] Caller 5:  
+Where did-
+
+[00:42:44] Art Bell:  
+There's no more-
+
+[00:42:44] Caller 5:  
+Where did-
+
+[00:42:45] Art Bell:  
+There-
+
+[00:42:45] Caller 5:  
 I want to ask him.
 
 [00:42:45] Art Bell:  
@@ -925,7 +943,13 @@ And these are recent photographs. These are 2001. In fact, most of them within t
 Well, if what we're seeing is what you have suggested it might be-an attempt at weather modification-then I suppose our discussing it wouldn't change it, I suppose. Any revelation that anybody might have, or even anything in the press, wouldn't change it. They'd be doing what they're- they're not going to stop doing what they're doing, no matter what.
 
 [01:36:19] William Thomas:  
-All right. If you remember back to our first show, I told you and your listeners that my feeling was that this was an act of desperation, and I am more than ever convinced that this is a desperate operation to avert an economic catastrophe. Let's remember that the biggest environmental lobby on this planet is not Greenpeace; it's the insurance companies that are bigger than big oil, bigger even than the international trade in arms, insurance companies that are losing $92 billion a year. That's a documented figure. A lot of money. Three times the dollar cost of the Vietnam War because of extreme weather events.
+All right. If you remember back to our first show, I told you and your listeners that my feeling was that this was an act of desperation.
+
+[01:36:31] Art Bell:  
+Yes.
+
+[01:36:31] William Thomas:  
+And I am more than ever convinced that this is a desperate operation to avert an economic catastrophe. Let's remember that the biggest environmental lobby on this planet is not Greenpeace; it's the insurance companies that are bigger than big oil, bigger even than the international trade in arms, insurance companies that are losing $92 billion a year. That's a documented figure. A lot of money. Three times the dollar cost of the Vietnam War because of extreme weather events.
 
 [01:37:03] Art Bell:  
 That's right.

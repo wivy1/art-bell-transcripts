@@ -665,7 +665,7 @@ How is the U.S. doing compared to the rest of the world? If it's that big a deal
 We're doing well, but the Europeans aren't stupid. They're very good scientists. For example, this past week or two, out of the Max Planck Research Laboratories in Germany, the Germans created the first not carbon, nitrogen diamond. They were able to take the nitrogen gas that's in your lungs right now, N2 gas, where the bonds are so strong because they're triple bonds. The only way you can break those naturally is through lightning flashes, or volcanic eruptions, or some plant enzymes. You know, those in those nitrogen-fixing plants like clover, so under great temperatures and heat, they were able to create a structure like a diamond in terms of its cubical arrangement of single-bonded nitrogen and possibly a whole new way of fiddling with matter. So the Europeans are doing well, as I said. The first nanotube was discovered by a Japanese researcher at NEC. The Japanese have really been aggressive in filing patents. They're pretty good about patent filing, anyway. And if you look at the roster of people in Nano Letters, the Journal of Nanotechnology, it's a lot of scientists from Korea, from China, from India, as well as from the U.S. So it's a big game.
 
 [01:14:11] Art Bell:  
-Ah, and we're squarely at least right up there with the top contenders, with the Japanese?
+Ah, and we're squarely at least right up there with the top contenders, with the Japanese, with the Germans?
 
 [01:14:16] Bart Kosko:  
 We lead in general with the university. This is largely university-driven work. Although there's lots of companies, I'm sure there won't be the same companies in existence. A larger number of them will be gone five years, being more coming out. But it still is largely an academic game, and we have-I know this is bias-USC, but we do have the best universities in the world. And but those universities and research centers depend heavily upon foreign talent, and everyone sees this. And some countries, like Japan, have invested quite heavily in nanotech. The other thing we have, Art, that no other country really has. We have a venture capital system. I mean, you just don't have that sort of thing in Europe, let alone in other parts of the world.
@@ -1703,10 +1703,10 @@ You're not allowed directly, under the at least the popular versions put forth, 
 Even if you could grow those parts independently,
 
 [02:44:49] Bart Kosko:  
-Now maybe very small amounts of it, but something as substantial as a limb or an organ, I don't believe so. I think that's
+Now maybe very small amounts of it, but something as substantial as a limb or an organ, I don't believe so. I think that's- that's why-
 
 [02:44:58] Art Bell:  
-That's really- that seems wrong. We should be allowed to do that. I mean, I can understand not cloning a full human being from a religious point of view.
+Really, that- that seems wrong. We should be allowed to do that. I mean, I can understand not cloning a full human being from a religious point of view.
 
 [02:45:07] Bart Kosko:  
 There's it's fuzzy here. There's what's called a therapeutic cloning, which on some accounts would allow you to have some parts cloning. On the other hand, there's the so-called reproductive cloning, which is the bigger issue, which is what I was arguing for.
@@ -1754,10 +1754,10 @@ Hello, John.
 Great show. And do you mind if I just ask the professor a question that doesn't have to do with religion?
 
 [02:46:39] Art Bell:  
-No, not at all, Professor.
+No, not at all.
 
-[02:46:42] Caller 14 (John):  
-About the nanotechnology and its possible effects on soft body armor. We're issued. I'm a police officer. We're issued threat level two armor, which will purportedly stop up to a 9-millimeter full metal jacket. Now, I wear a trauma plate as well to cover my great vessels in case a rifle round or something comes in. Do you think nanotechnology is going to add a lot of weight? And I'll tell you why. Because even up here, a lot of people may not understand it, but it can get up to 100 degrees in the shade and be very humid. And body armor is quite heavy.
+[02:46:41] Caller 14 (John):  
+Professor, about the nanotechnology and its possible effects on soft body armor. We're issued. I'm a police officer. We're issued threat level two armor, which will purportedly stop up to a 9-millimeter full metal jacket. Now, I wear a trauma plate as well to cover my great vessels in case a rifle round or something comes in. Do you think nanotechnology is going to add a lot of weight? And I'll tell you why. Because even up here, a lot of people may not understand it, but it can get up to 100 degrees in the shade and be very humid. And body armor is quite heavy.
 
 [02:47:13] Bart Kosko:  
 That's a good question, and the usual answer is it will add some weight, but hopefully not a prohibitive amount of weight.

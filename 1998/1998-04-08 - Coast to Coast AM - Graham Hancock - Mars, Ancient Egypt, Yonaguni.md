@@ -368,10 +368,16 @@ You do.
 It's a very interesting book.
 
 [00:51:56] Caller 2 (Marshall):  
-It is very interesting because he makes references to the tunnels, in page 73 and page 74, of their of the tunnels. He makes-
+It is very interesting because he makes references to the tunnels, in page 73 and page 74-
+
+[00:52:03] Graham Hancock:  
+Mm-hmm.
+
+[00:52:04] Caller 2 (Marshall):  
+Of their- of the tunnels. He makes-
 
 [00:52:07] Graham Hancock:  
-I've always felt that in this respect and in other respects of his analysis of Giza, that James Hurtak, by some means which I don't fully understand, managed to be very far ahead of the game back there in the early '70s when he wrote that book.
+I've always- I've always felt that in this respect and in other respects of his analysis of Giza, that James Hurtak, by some means which I don't fully understand, managed to be very far ahead of the game back there in the early '70s when he wrote that book.
 
 [00:52:22] Caller 2 (Marshall):  
 Yes, in '73 actually when he published this book.
@@ -561,7 +567,25 @@ Oh yes, I would agree. I have quite a temper myself, although I'm trying to keep
 Well, I believe at one-
 
 [01:11:44] Graham Hancock:  
-He was willing to set that aside and sit down and discuss with me, and we got into quite a hot discussion about the antiquity of the Sphinx and about the meaning of the pyramids.
+But he was willing- he was willing to set that aside and sit down and discuss with me, and we-
+
+[01:11:49] Art Bell:  
+Yeah.
+
+[01:11:49] Graham Hancock:  
+Got into quite a hot discussion-
+
+[01:11:51] Art Bell:  
+Uh-huh.
+
+[01:11:51] Graham Hancock:  
+About the antiquity of the Sphinx and-
+
+[01:11:53] Art Bell:  
+Sure.
+
+[01:11:53] Graham Hancock:  
+About the meaning of the pyramids.
 
 [01:11:55] Art Bell:  
 At one time, I believe that he responded to something you said by suggesting that he would have you thrown in a very deep pit and sever your head.

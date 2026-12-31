@@ -558,7 +558,7 @@ And so now we need to bring these people out of the background and let them know
 A lot of people, Joyce, simply are not going to believe us. They listen to what I said about my friend John. They listen to what you said about this new parasite thing, and they're going to go, "Baloney. It's not true. It can't be true. Our country cannot have done this to its own."
 
 [01:12:35] Joyce Riley:  
-Well, I wish it wasn't true, but I'm sorry it is, and we will have videos. We will have documented evidence to prove that it is real, because we're going to have to do that because the burden of proof herein, is on the victim. The burden of proof is on the military person who's been inflicted with this dastardly biological experiment to have to come forward and say what is wrong with them. But then look at what happened at Waco. I mean, it's the same kind of thing of what our government has done to its own, and now we're in a position of knowing more about that. And I will tell you that what I am saying right now in your program regarding Waco, Art, has never been released anywhere. Is going to.
+Well, I wish it wasn't true, but I'm sorry it is, and we will have videos. We will have documented evidence to prove that it is real, because we're going to have to do that because the burden of proof herein, is on the victim. The burden of proof is on the military person who's been inflicted with this dastardly biological experiment to have to come forward and say what is wrong with them. But then look at what happened at Waco. I mean, it's the same kind of thing of what our government has done to its own, and now we're in a position of knowing more about that. And I will tell you that what I am saying right now in your program regarding Waco, Art, has never been released anywhere, is going to be released.
 
 [01:13:15] Art Bell:  
 I know we're going to get to that in a moment. I want to just cover one more thing with you very quickly. You might find this curious. I did. I did an episode of Millennium. You know that TV show Millennium?
@@ -1776,7 +1776,7 @@ Hello.
 Hello.
 
 [02:51:39] Caller 19:  
-Hi, Art.
+Oh, I don't believe it. Hi, Art.
 
 [02:51:40] Art Bell:  
 Hi there.

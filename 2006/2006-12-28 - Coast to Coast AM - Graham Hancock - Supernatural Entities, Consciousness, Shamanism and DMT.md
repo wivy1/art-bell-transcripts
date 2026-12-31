@@ -406,7 +406,7 @@ I mean, I cannot officially record one, but unofficially, if you've got one, let
 No, I've got for 2006. You have earned the gotcha of the year with tonight's broadcast.
 
 [00:40:08] Art Bell:  
-I see. All right, thank you very much. Yes, I suppose we did achieve surprise. Had it been a war, I think we would have won. Definite surprise. All right, Graham Hancock is coming up after the break from the high desert, the great American Southwest. I'm Art Bell. You heard correctly from the high desert, from the great American Southwest. I'm back, folks. Sneaked back in. Well, I didn't sneak back into the country, but it certainly was a surprise. All right, coming up in a moment, Graham Hancock. Graham, an old friend, has become recognized as an unconventional thinker. He always has been, who raises legitimate questions about humanity's history and prehistory, and offers an increasingly popular challenge to the entrenched views of orthodox scholars. He graduated from Durham University with first-class honors in sociology. He went on then to pursue a career in quality journalism, writing for many of Britain's leading newspapers. He is certainly an expert on the pyramids and everything in Egyptology, and it's interesting that we had a caller on the pyramids in the first hour. Now, that's not necessarily where we're going with tonight's program, but since the caller raised a question, since there are recent scientific findings indicating that the Egyptians may have actually poured the higher stones on the pyramids, we'll ask we'll ask about that. We'll ask Graham about that in a moment. If you ask Zahi Hawass about that, he would probably poke your eye out. Coming up in a moment, Graham Hancock.
+I see. All right, thank you very much. Yes, I suppose we did achieve surprise. Had it been a war, I think we would have won. Definite surprise. All right, Graham Hancock is coming up after the break from the high desert, the great American Southwest. I'm Art Bell. You heard correctly from the high desert, from the great American Southwest. I'm back, folks. Snuck back in. Well, I didn't sneak back into the country, but it certainly was a surprise. All right, coming up in a moment, Graham Hancock. Graham, an old friend, has become recognized as an unconventional thinker. He always has been, who raises legitimate questions about humanity's history and prehistory, and offers an increasingly popular challenge to the entrenched views of orthodox scholars. He graduated from Durham University with first-class honors in sociology. He went on then to pursue a career in quality journalism, writing for many of Britain's leading newspapers. He is certainly an expert on the pyramids and everything in Egyptology, and it's interesting that we had a caller on the pyramids in the first hour. Now, that's not necessarily where we're going with tonight's program, but since the caller raised a question, since there are recent scientific findings indicating that the Egyptians may have actually poured the higher stones on the pyramids, we'll ask we'll ask about that. We'll ask Graham about that in a moment. If you ask Zahi Hawass about that, he would probably poke your eye out. Coming up in a moment, Graham Hancock.
 
 [00:42:18] Art Bell:  
 All the way to Europe, to Great Britain, and Zahi. Zahi, I've got Zahi on the mind. Graham Hancock, welcome.
@@ -1014,7 +1014,7 @@ I actually kind of had two things. I'm going to make it quick here. The first on
 Yes, absolutely. I think that potential is there in all of us. I think that the process of evolution has been awaiting the appearance of a being intelligent enough to make use of this level of consciousness, and we are that being. And there are huge forces in our society that are struggling to suppress our potential, and other forces that are at work that are allowing us to release that potential. I do actually believe that there is a message from our maker written in our DNA. I do go into this at great length in my book Supernatural. We don't have time to cover it here, unfortunately. But thank you for that question. It raises a very important point. And yes, the other point we are emerging from an ice age, and there have been extremes of climate in the past. I think what's new is the massive scale of industrial pollution that we have added to the world, and we just don't know where that's going to take us. But it looks like it's taking us to a bad place.
 
 [02:34:27] Art Bell:  
-It looks like we're about to find out. Wildcard card line two. Stewart in Vernon, BC, Canada. You're on with Graham.
+It looks like we're about to find out. Wildcard line two. Stewart in Vernon, BC, Canada. You're on with Graham.
 
 [02:34:35] Caller 18 (Stewart):  
 Hello.
@@ -1041,7 +1041,19 @@ Not much. Not much about the Hollow Earth. I must confess, I have. I have heard 
 Yeah, I, I, I really don't. I think science is pretty well. You know what? I don't. I don't. I don't want to say much about it either. I just. I don't know. A first-time caller line, David in Highland, New York. You're on with Graham.
 
 [02:35:15] Caller 19 (David):  
-Hi, Art. You rock. You started a really good thing here, and yeah, on Graham, I loved your book on the pre-diluvian or antediluvian civilizations. That was a very good book. My question is, have you heard of the religion religious practices that go on in the pyramid, where you go through a very long, prolonged process to build yourself up, and then you actually lay down in the King's Chamber, and actually the forces or energies come down and the pineal gland and expand it?
+Hi, Art. You rock. You started a really good thing here, and yeah, on Graham, I loved your book on the pre-diluvian or antediluvian civilizations. That was a very good book.
+
+[02:35:24] Graham Hancock:  
+Mm-hmm.
+
+[02:35:25] Caller 19 (David):  
+My question is, have you heard of the religion religious practices that go on in the pyramid, where you go through a very long, prolonged process to build yourself up, and then you actually lay down in the King's Chamber,
+
+[02:35:39] Graham Hancock:  
+Mm-hmm.
+
+[02:35:39] Caller 19 (David):  
+And actually the forces or energies come down and the pineal gland and expand it?
 
 [02:35:44] Graham Hancock:  
 I myself have done that, and I have experienced consciousness expansion would be the best way to call it. Lying in the sarcophagus in the King's Chamber in the Great Pyramid, and I do believe that the pyramid is a gigantic influ a gigantic instrument that is designed to affect and alter human consciousness and to make us think the unthinkable, to widen our horizons. And it's an amazing tribute to the astonishing skills of those who created the pyramid. That even today, thousands of years later and separated from its cultural background, it still continues to work this magic on almost everyone who approaches it. Very powerful spiritual instrument.

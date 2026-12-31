@@ -60,7 +60,13 @@ Well, my dad was slung steel at Ford Motor Company's Rouge plant in Dearborn, Mi
 A good job.
 
 [00:07:10] Emmanuel McLittle:  
-Yeah, pretty good job. He was not around psychologically. Provided little support in terms of growing, wondering, and developing young men. Six of my brothers, and as I said earlier, I found frequent and comfortable escape watching things like Bonanza on TV that took me to another place, and I think that was the genesis of my later years finding particular enjoyment, not doing some of the things that some of my friends would do. I enjoyed a ride 80 miles away into the country, and I enjoyed the hills and the quiet and the cow poop and the sense of serenity that I found, and it never left me. And when I was able to decide what I was going to do in terms of where I was going to live, I found a place called Selma, Oregon, that provides a similar scenery and a similar feel to what I found very comfortable at six years old.
+Yeah, pretty good job. He was not around psychologically. Provided little support in terms of growing, wondering, and developing young men. Six of my brothers, and as I said earlier, I found frequent and comfortable escape watching things like Bonanza on TV
+
+[00:07:34] Art Bell:  
+Mm.
+
+[00:07:34] Emmanuel McLittle:  
+That took me to another place, and I think that was the genesis of my later years finding particular enjoyment, not doing some of the things that some of my friends would do. I enjoyed a ride 80 miles away into the country, and I enjoyed the hills and the quiet and the cow poop and the sense of serenity that I found, and it never left me. And when I was able to decide what I was going to do in terms of where I was going to live, I found a place called Selma, Oregon, that provides a similar scenery and a similar feel to what I found very comfortable at six years old.
 
 [00:08:19] Art Bell:  
 When when you were watching Bonanza?
@@ -2086,7 +2092,7 @@ No.
 No, you don't.
 
 [01:58:59] Emmanuel McLittle:  
-I think there is a bigger difference between us. And I don't. I'm not a religious person at all. I attend no church. I worship no way except in a small room in my home, sitting still. But I think underneath all of the issues that we fight about is is those of us who accept a false, bogus notion that we climbed out of some pool of smut, rather than the fact that there is an intelligence in the universe that created us. I think that that difference is the greatest difference between us. That we love or hate each other on this earth. That underneath all of the wars, where we seem to be fighting about things like economy and borders and territories, the truth, and I believe I've seen this in history, The truth is that there's always a side that has a view of our origin different than the other. That, to me, is a greater difference underneath our consciousness. Because we talk enough about what we all know in our conscious mind, but there's so much stuff underneath there that we frequently don't say anything about. And I think that is there something bigger than us in the universe, and are we different than animals? And each of us have decided that on our own individually, and we cling to or divide from each other, in many instances, based on that unconscious question.
+I think there is a bigger difference between us. And I don't. I'm not a religious person at all. I attend no church. I worship no way except in a small room in my home, sitting still. But I think underneath all of the issues that we fight about is is those of us who accept a false, bogus notion that we climbed out of some pool of snot, rather than the fact that there is an intelligence in the universe that created us. I think that that difference is the greatest difference between us. That we love or hate each other on this earth. That underneath all of the wars, where we seem to be fighting about things like economy and borders and territories, the truth, and I believe I've seen this in history, The truth is that there's always a side that has a view of our origin different than the other. That, to me, is a greater difference underneath our consciousness. Because we talk enough about what we all know in our conscious mind, but there's so much stuff underneath there that we frequently don't say anything about. And I think that is there something bigger than us in the universe, and are we different than animals? And each of us have decided that on our own individually, and we cling to or divide from each other, in many instances, based on that unconscious question.
 
 [02:00:49] Art Bell:  
 All right, Emmanuel. Back to the phones. You're on the air with Emmanuel McLittle. Hello. Where are you calling from, please?

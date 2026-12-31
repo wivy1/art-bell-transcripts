@@ -1019,7 +1019,7 @@ Hi, John.
 Hi, John.
 
 [01:15:52] Caller 3 (John):  
-Good morning, Barbara. May I try a simple test with you, Barbara, that requires a yes or no answer?
+Hi. Good morning, Barbara. May I try a simple test with you, Barbara, that requires a yes or no answer?
 
 [01:15:58] Barbara Marx Hubbard:  
 Sure.
