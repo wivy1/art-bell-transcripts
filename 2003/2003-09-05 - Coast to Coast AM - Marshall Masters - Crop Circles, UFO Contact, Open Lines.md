@@ -2771,7 +2771,7 @@ What historical artwork?
 Gosh, well, there's stuff hanging in the Louvre. I mean, so many things from both the Renaissance and gosh, going back 30,000 years ago, cave paintings. You know, Matthew Hurley is a man that you've had on in the past.
 
 [02:31:16] Art Bell:  
-So you're referring to all of this old artwork that you believe depicts alien presence.
+So you're referring to all of this old artwork that you believe depicts alien presence?
 
 [02:31:21] Caller 30 (Ryan):  
 I mean, these are hat shaped crafts with beams of light shining down on people with people and their animals looking up in the backgrounds.
