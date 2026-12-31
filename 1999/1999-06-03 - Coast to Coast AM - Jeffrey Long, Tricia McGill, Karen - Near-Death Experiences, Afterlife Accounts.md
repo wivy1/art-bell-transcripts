@@ -557,7 +557,13 @@ Indeed, oh boy, is that fascinating!
 That is interesting.
 
 [00:25:15] Art Bell:  
-So in this lifetime, no connection whatsoever. But in a prior lifetime-
+So in this lifetime,
+
+[00:25:17] Tricia McGill:  
+Mm-hmm.
+
+[00:25:17] Art Bell:  
+No connection whatsoever. But in a prior lifetime-
 
 [00:25:21] Tricia McGill:  
 Right. She was a-
@@ -677,13 +683,25 @@ You know that actually is. In fact, one of the great researchers in near-death e
 But I've heard that they actually come back with discernibly different traits to their personality, and that's not the NDEs. That's just the people who've had heart attacks and very serious things occur to them.
 
 [00:31:55] Jeffrey Long:  
-You know, I think you're right, and I know what you're getting at. You know, it's certainly possible that they had a near-death experience that they did not remember, or some other event that would have shaped their personality or their-
+You know, I think you're right, and I know what you're getting at. You know, it's certainly possible that they had a near-death experience that they did not remember,
+
+[00:32:01] Tricia McGill:  
+Mm-hmm.
+
+[00:32:01] Jeffrey Long:  
+Or some other event that would have shaped their personality or their perspective.
 
 [00:32:04] Art Bell:  
 That was going to be my question.
 
 [00:32:06] Jeffrey Long:  
-Absolutely possible. No question about that. Time and time again, Art, we have near-death experiencers that come back and say they had knowledge of the experience taken away that it wasn't for them to know here, and I'm sure that a significant proportion of people that die that don't remember an event actually did have an experience, and the memory was taken away.
+Absolutely possible.
+
+[00:32:07] Tricia McGill:  
+Absolutely.
+
+[00:32:08] Jeffrey Long:  
+No question about that. Time and time again, Art, we have near-death experiencers that come back and say they had knowledge of the experience taken away that it wasn't for them to know here, and I'm sure that a significant proportion of people that die that don't remember an event actually did have an experience, and the memory was taken away.
 
 [00:32:24] Tricia McGill:  
 I think, Art, sometimes it's really, and this is going to sound really funky, but I don't believe it's really meant for us to, some people to know about the NDE because they could not ever adjust back to normal life. They are of the temperament that it would be very difficult for them. They would be full of rage and resentment if they had to come back. It might actually be a negative thing in their life instead of a positive. So those memories were taken away.
@@ -1971,6 +1989,9 @@ She was trying to keep you here.
 
 [01:40:45] Karen:  
 Yes.
+
+[01:40:45] Art Bell:  
+Mm-hmm.
 
 [01:40:45] Tricia McGill:  
 Tell him about the airbags.

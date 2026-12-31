@@ -504,7 +504,13 @@ That's correct.
 Now, what would you say that you switched to digital? What percentage of the new recordings we're getting are digitally recorded instead of on tape?
 
 [00:54:33] Brendan Cook:  
-Well, just the clips that we're going to play tonight. Yes, one is from an analog tape.
+Well, just the clips that we're going to play tonight?
+
+[00:54:38] Art Bell:  
+Yes.
+
+[00:54:38] Brendan Cook:  
+One is from an analog tape.
 
 [00:54:40] Art Bell:  
 One.
@@ -633,7 +639,7 @@ Good. So there you have it. That's what you do in real life, and these jobs supp
 Correct. Everybody has their own job, but -
 
 [00:58:49] Brendan Cook:  
-I mean we've you know we've talked about this, and we basically we work to support this.
+I mean we've you know we've talked about this, and we basically we work to support this. I mean -
 
 [00:58:54] Art Bell:  
 All right. Here's another sort of thing that a caller threw up, and I want to address it with you, and that is, do you have a religious bias? In other words, everybody's looking for. Well, why might Brendan and Barbara do this? Maybe they've got some sort of religious bias, and they're trying to convince the world that heaven and God await on the other side.
@@ -867,7 +873,7 @@ Ghostpix, indicating there's pictures as well up there, right?
 That's true.
 
 [01:14:26] Art Bell:  
-All right.
+All right. Ghost -
 
 [01:14:26] Barbara McBeath:  
 And videos and stories.

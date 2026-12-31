@@ -1750,10 +1750,10 @@ I'm sure I could. I almost am.
 No, please do it because the laws need to be changed. You've already said it, and by doing this, maybe you can do some mobilization. It would be a great good that you would do by doing a program like this.
 
 [02:46:57] Art Bell:  
-Well, that's why I aired it all, sir, to get some butts moving. I mean, it's just it's insane. You know, we pride ourselves on being a fair and reasonable people. In fact, in the so-called justice system, The word reasonable is used a lot. Reasonable attorneys' fees. What a reasonable person would conclude. Well, in this situation, obviously yes, there has to be some protection of patients' privacy. But if the issue is that somebody's about to get murdered by a patient that's about to get released, who ought not be, then where should the scales tip? Well, a reasonable person would suggest that the person who is about to be assaulted be warned, right? Just a simple warning. Either yes, this person is still in custody and will not be a threat to you, or sorry, a or whatever occurred, and the person is loose and they're headed your way. You better duck. But when you know when your whole family's life is at stake, do not tell them this is insanity, complete, absolute, unadulterated insanity. Plus, to the Rockies, you're on the air.
+Well, that's why I aired it all, sir, to get some butts moving. I mean, it's just it's insane. You know, we pride ourselves on being a fair and reasonable people. In fact, in the so-called justice system, The word reasonable is used a lot. Reasonable attorneys' fees. What a reasonable person would conclude. Well, in this situation, obviously yes, there has to be some protection of patients' privacy. But if the issue is that somebody's about to get murdered by a patient that's about to get released, who ought not be, then where should the scales tip? Well, a reasonable person would suggest that the person who is about to be assaulted be warned, right? Just a simple warning. Either yes, this person is still in custody and will not be a threat to you, or sorry, a or whatever occurred, and the person is loose and they're headed your way. You better duck. But when you know when your whole family's life is at stake, do not tell them this is insanity, complete, absolute, unadulterated insanity. West of the Rockies, you're on the air.
 
 [02:48:22] Caller 14 (Brian):  
-Wow, I don't believe it. Adulterated.
+Wow, I don't believe it. Made it on.
 
 [02:48:25] Art Bell:  
 Well, turn turn off your radio.
@@ -2088,7 +2088,7 @@ Hi. My name is Lyotta, and I'm calling from Eugene, Oregon.
 Yes.
 
 [03:04:59] Caller 19 (Lyotta):  
-Yes. My comment is concerning the WTO and what happened this evening.
+Yes. My comment is concerning the YTO and what happened this evening.
 
 [03:05:04] Art Bell:  
 You mean the WTO?

@@ -263,10 +263,10 @@ All right. You gave your presentation on the bismuth magnesium, did you not?
 Tomorrow at 2 o'clock.
 
 [00:27:44] Art Bell:  
-Tomorrow too.
+Tomorrow, 2.
 
 [00:27:44] Linda Moulton Howe:  
-The same auditorium that Paul did the presentation this morning, I will be doing a presentation of looking at what we have done the last 15 months. And today, I'm hoping that some of the same people who were there on this one, and they appear to be interested, will be coming because we have two completely separate issues here. We're dealing with completely different elements, and the structural anomalies of our bismuth magnesium continue to baffle science. What they've got is that smoking gun that when I went to Carnegie Institute, we were looking to see if we could come up with a some sort of an anomaly in isotope ratios. We couldn't find an anomaly in isotope ratios, which really is not surprising to most scientists you talk to, because most scientists are assuming that even extraterrestrials are dealing with the same elements that we see in spectrometers throughout the universe.
+In the same auditorium that Paul did the presentation this morning, I will be doing a presentation of looking at what we have done the last 15 months. And today, I'm hoping that some of the same people who were there on this one, and they appear to be interested, will be coming because we have two completely separate issues here. We're dealing with completely different elements, and the structural anomalies of our bismuth magnesium continue to baffle science. What they've got is that smoking gun that when I went to Carnegie Institute, we were looking to see if we could come up with a some sort of an anomaly in isotope ratios. We couldn't find an anomaly in isotope ratios, which really is not surprising to most scientists you talk to, because most scientists are assuming that even extraterrestrials are dealing with the same elements that we see in spectrometers throughout the universe.
 
 [00:28:45] Art Bell:  
 Sure.
@@ -380,7 +380,19 @@ Michael, you met with Ray Santilli very early after the release of the Alien aut
 Actually, long before,
 
 [00:51:01] Art Bell:  
-Before or yeah, that's right. Before the U.S. release, certainly. Right, right. And you saw it. What were your first impressions?
+Before, or-
+
+[00:51:02] Michael Hesemann:  
+I-
+
+[00:51:02] Art Bell:  
+Yeah, that's right. Before the U.S. release, certainly.
+
+[00:51:04] Michael Hesemann:  
+Right, right.
+
+[00:51:06] Art Bell:  
+And you saw it. What were your first impressions?
 
 [00:51:08] Michael Hesemann:  
 I was not sure at all. I believed either it is a very good hoax or it is the real thing. I have to find the truth. The truth is go is out there, so go for it. And you know, the only way to do any kind of research in the beginning, before I had a copy of the tape of the video, was to check the story of the cameraman. And fortunately, Ray Santilli gave me the cameraman's story, written down from you know the notes he made, and I was able to you go here to New Mexico and try to check it out. Try to find out if the details, then if the geography, if the crash site, all these things fit. And this was the first step of my research before I had a copy of the film. And I got from the cameraman, through Ray Santilli, a very detailed description where it all happened.
@@ -1016,7 +1028,7 @@ Yeah, that's.
 If they did want you to see them, and everybody saw it and reacted, then they should have said, okay, it was us.
 
 [01:43:55] Art Bell:  
-All right. Well, that's fairly.
+All right. Well, that's fairly com-
 
 [01:43:56] Richard C. Hoagland:  
 And the fact that they haven't, that no one has come forward and taken credit for this misidentification, if that's what it is, is to me another part of the mystery. But my point was.
@@ -1106,10 +1118,10 @@ Richard and I have watched the same events during the day, and I and I've come t
 The honest truth, Art, is I don't know, and that's what bothers the hell out of me. Because in an earlier era, I would have been at the front row cheering with everybody else, completely oblivious to the larger issues. Remember what this investigation has been claiming for the last several years-that this government, this space agency, in part, has been carefully and systematically and meticulously lying. Let me underscore that: lying to its own people, to the American people, and to the rest of the world about the larger realities in the solar system, and that we have put together a team of people, a broad cross section of very competent talent, that now meticulously, step by step, has found out the lies regarding the lunar missions, what is really on the moon, the Mars missions, what is really there, some of the earliest, you know, data now coming back from the outer solar system, Europa, et cetera. In other words, there is a pattern of deception by some involved with our vain endeavors to explore the larger solar system, home of the human family that borders on, you know an historical magnitude and historical event of such magnitude as to boggle the imagination.
 
 [01:55:45] Art Bell:  
-And
+And it-
 
 [01:55:46] Richard C. Hoagland:  
-And please let me finish. Against that backdrop, for me to even raise the possibility that what we are seeing is not what we think we're seeing, I know is going to make some people very angry. And what they want me to do is to basically sit here on radio and say, okay, I was wrong. The problem is there is compelling evidence to indicate that there is some other agenda, and I don't understand the immiscibility between those two realities. Yes, I've seen the television. Yes, I've seen the events of the day. I followed it meticulously from early this morning until just a few minutes ago.
+And let- Please let me finish. Against that backdrop, for me to even raise the possibility that what we are seeing is not what we think we're seeing, I know is going to make some people very angry. And what they want me to do is to basically sit here on radio and say, okay, I was wrong. The problem is there is compelling evidence to indicate that there is some other agenda, and I don't understand the immiscibility between those two realities. Yes, I've seen the television. Yes, I've seen the events of the day. I followed it meticulously from early this morning until just a few minutes ago.
 
 [01:56:24] Art Bell:  
 Sure.
@@ -1340,10 +1352,10 @@ Possibly. You have an AP story there?
 No, it's not Associated Press. It's several people who have faxed, and I do seem to vaguely recall, with regard to Shaw, it may have been his son.
 
 [02:14:35] Richard C. Hoagland:  
-Okay. The facts I have said it was
+Okay. The facts I have said it was Shaw hims-
 
 [02:14:39] Art Bell:  
-Shime. Shaw, right? Okay. Stand by. I believe that I will let that stand as a correction. I think that was Shaw's son. There, nevertheless, everybody will have to admit there are there have been anomalous deaths lately associated with NASA that really are very, very difficult to account for. There is no question about that. And even if it was Shaw's son, the string of a violent deaths associated with NASA lately have been hard to account for. I think everybody can agree on that.
+Shaw, right? Okay. Stand by. I believe that I will let that stand as a correction. I think that was Shaw's son. There, nevertheless, everybody will have to admit there are there have been anomalous deaths lately associated with NASA that really are very, very difficult to account for. There is no question about that. And even if it was Shaw's son, the string of a violent deaths associated with NASA lately have been hard to account for. I think everybody can agree on that.
 
 [02:16:42] Art Bell:  
 All right, Richard, are you there?
@@ -1499,13 +1511,13 @@ I listened to you on the AM dial, 630. CHED.
 Yes, CHED.
 
 [02:22:03] Caller 1 (Jim):  
-Right. Sorry to disagree with you, Art. I'm favoring Mr. Hoagland's.
+Right. Sorry to disagree with you, Art. I'm favoring Mr. Hoagland's opinion.
 
 [02:22:09] Art Bell:  
 Oh, that's fine. That's fine.
 
 [02:22:11] Caller 1 (Jim):  
-Richard C. Hoagland, your knowledge is enviable. I tend to agree with you with regard to NASA. Possibly, today's the day. Today, these days, we virtual reality is reality, and it's quite possible.
+Richard Hoagland, your knowledge is enviable. I tend to agree with you with regard to NASA. Possibly, today's the day. Today, these days, we virtual reality is reality, and it's quite possible.
 
 [02:22:32] Richard C. Hoagland:  
 When I look at these pictures, and I'm thinking to myself, "Okay, if I had the budget, how would I go about faking what we're seeing? Not only for the American people,
@@ -1868,7 +1880,13 @@ Yeah.
 And what I'm going to do is, as we recorded everything, I'm going to send the tapes to David Oates of that entire, you know, panoply. And I would like to know what those gentlemen really are thinking, including Dan Goldin and Wes Huntress and Al Gore, not the project people, the people who honestly believe they're looking at stunning data from Mars, but the people who, in the press conference, came off. I mean, Wes Huntress actually had to read his statement. This is the guy who's the head of space science for all of NASA. He's just pulled off a stunning coup, and his emotions are limited to reading a prepared statement from a piece of paper on the desk in front of him.
 
 [02:39:54] Art Bell:  
-Well, the whole thing was very staged. Stilted in stage.
+Well, the whole thing was very s-
+
+[02:39:57] Richard C. Hoagland:  
+Staged.
+
+[02:39:57] Art Bell:  
+Stilted and staged.
 
 [02:39:58] Richard C. Hoagland:  
 Yeah, use the word staged.
@@ -2261,10 +2279,34 @@ Give it again.
 I'm sorry, 899-9641.
 
 [02:54:16] Art Bell:  
-Wait a minute. Area code what? 505. 505, and then the number, please.
+Wait a minute. Area code what?
+
+[02:54:19] Richard C. Hoagland:  
+505\.
+
+[02:54:20] Art Bell:  
+505, and then the number, please.
 
 [02:54:21] Richard C. Hoagland:  
 899\.
 
 [02:54:22] Art Bell:  
-899-9641. 9641. All right, Richard. Thank you. I'm sure there'll be more to talk about next week, and I'm sure you'll be happy to know Stan Tenen's coming back. I'm delighted. All right, take care, Richard. You too, Ed. Stay tuned. Yeah, stay tuned. No kidding, folks. Well, that's it. What a week it has been! Don't forget Colonel Corso coming this Sunday on Dreamland and a big week next week. I'm Art Bell.
+899\.
+
+[02:54:23] Richard C. Hoagland:  
+9641\.
+
+[02:54:24] Art Bell:  
+9641. All right, Richard. Thank you. I'm sure there'll be more to talk about next week, and I'm sure you'll be happy to know Stan Tenen's coming back.
+
+[02:54:34] Richard C. Hoagland:  
+I'm delighted.
+
+[02:54:35] Art Bell:  
+All right. Take care, Richard.
+
+[02:54:37] Richard C. Hoagland:  
+You too, and stay tuned.
+
+[02:54:39] Art Bell:  
+Yeah, stay tuned. No kidding, folks. Well, that's it. What a week it has been! Don't forget Colonel Corso coming this Sunday on Dreamland and a big week next week. I'm Art Bell.

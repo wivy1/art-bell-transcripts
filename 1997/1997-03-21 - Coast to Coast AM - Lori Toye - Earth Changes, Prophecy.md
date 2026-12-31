@@ -725,10 +725,10 @@ The water, the water level, literally is lapping somewhere up in the middle of t
 Phoenix. Yeah, and it was interesting because I guess that matches one of Edgar Cayce's prophecies too. He spoke about that that whole area becoming like a new Riviera.
 
 [00:56:43] Art Bell:  
-When did you begin to study Edgar Cayce? Prior to or after?
+When did you begin to study Edgar Cayce? Prior to or af- af-
 
-[00:56:48] Lori Toye:  
-Way after. In fact, I haven't even really studied all of his prophecies thoroughly because I've mostly been busy studying my work. But a lot of these correlations that I've drawn have been after the fact. I was not interested in prophecy at all prior prior to publishing the I AM America Map.
+[00:56:47] Lori Toye:  
+After. Way after. In fact, I haven't even really studied all of his prophecies thoroughly because I've mostly been busy studying my work. But a lot of these correlations that I've drawn have been after the fact. I was not interested in prophecy at all prior prior to publishing the I AM America Map.
 
 [00:57:09] Art Bell:  
 That's quite a jump, actually. You were a newspaper sales ad ad salesperson.
@@ -1259,7 +1259,7 @@ You'll see the northern slope gone. Oh, gosh. At least one eighth of it is gone.
 One eighth gone.
 
 [01:29:01] Caller 2:  
-So I-
+So I should move there and-
 
 [01:29:01] Lori Toye:  
 You can see in the I AM America Map. You get a really clear idea, or go to my website. I have a map downloaded there. You'll be able to see quite clearly
@@ -1338,6 +1338,9 @@ So it's a name we glued on.
 
 [01:33:00] Lori Toye:  
 I think so. I think so.
+
+[01:33:01] Art Bell:  
+All right.
 
 [01:33:02] Lori Toye:  
 You know, probably like how we invented Pope and all those other names.
@@ -1948,11 +1951,8 @@ California towns that do remain after the times of changes. The Baja Peninsula d
 [02:00:42] Art Bell:  
 Did you hear that, sir?
 
-[02:00:43] Lori Toye:  
-Yes, I did.
-
-[02:00:44] Caller 12:  
-Yes, I did.
+[02:00:43] Caller 12:  
+Yes, I did. Yes, I did.
 
 [02:00:44] Art Bell:  
 So in other words, you're going to stick around.
@@ -1960,8 +1960,14 @@ So in other words, you're going to stick around.
 [02:00:47] Caller 12:  
 Oh, that's good.
 
+[02:00:48] Art Bell:  
+All right, good.
+
+[02:00:49] Caller 12:  
+That-
+
 [02:00:49] Art Bell:  
-Ah good. All right everybody, hang tight. Lori, hold on. We'll be back to you in a moment. The phones are going crazy. The website is jammed. Her 800 number, jot it down in case you can't get ahold of it for a while. It too is jammed, is 1-800-930-1341. I'm Art Bell, and this is the independent CBC Radio Network.
+All right everybody, hang tight. Lori, hold on. We'll be back to you in a moment. The phones are going crazy. The website is jammed. Her 800 number, jot it down in case you can't get ahold of it for a while. It too is jammed, is 1-800-930-1341. I'm Art Bell, and this is the independent CBC Radio Network.
 
 [02:02:25] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.

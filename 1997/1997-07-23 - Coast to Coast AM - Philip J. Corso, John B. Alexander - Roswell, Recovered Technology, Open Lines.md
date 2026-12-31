@@ -143,16 +143,40 @@ All right. Who was responsible, do you think, for bringing General Trudeau back?
 Yes, because we were close until the old gentleman died. We were close friends.
 
 [00:23:13] Art Bell:  
-No, I understand that, but what I'm asking, Colonel, is who was?
+No, I understand that, but what I'm asking, Colonel, is who was-
 
-[00:23:15] Philip J. Corso:  
-Strom Thurmond. What was that? Who brought him back?
+[00:23:15] John B. Alexander:  
+Strom Thurmond.
+
+[00:23:16] Art Bell:  
+S-
+
+[00:23:16] Philip J. Corso:  
+What was that? Who brought him back?
 
 [00:23:18] Art Bell:  
 Yeah, who brought back General Trudeau?
 
 [00:23:20] Philip J. Corso:  
-Well, Secretary of the Army Brucker, and a couple of generals, chief of staff, was at the time I forget his name, but he was a friend of the generals, and they brought him back, and he became chief of research and development. But it was because of Strom Thurmond and the support from the Hill. Yes. So Congress is integrally involved in this. That's right. They were. There were strong senators: Senator Eastland, Senator Dirksen, Senator McClellan, and Senator Thurmond, and Nolan, and people like that were involved on General Trudeau's side. And I know because I talked to everyone on personally.
+Well, Secretary of the Army Brucker, and a couple of generals, chief of staff, was at the time I forget his name, but he was a friend of the generals, and they brought him back, and he became chief of research and development.
+
+[00:23:35] John B. Alexander:  
+But it was because of Strom Thurmond and the support from the Hill.
+
+[00:23:39] Philip J. Corso:  
+Yes.
+
+[00:23:39] John B. Alexander:  
+So Congress is integrally involved in this.
+
+[00:23:41] Philip J. Corso:  
+That's right. They were.
+
+[00:23:42] Art Bell:  
+Uh-huh.
+
+[00:23:42] Philip J. Corso:  
+There were strong senators: Senator Eastland, Senator Dirksen, Senator McClellan, and Senator Thurmond, and Nolan, and people like that were involved on General Trudeau's side. And I know because I talked to every one of them personally. And-
 
 [00:23:57] Art Bell:  
 So they wanted him then as chief of R and D, and I take it, despite all the political intrigue earlier, they knew him to be a patriot. They knew him to be a good man, and they trusted him. And I presume that's why they brought him back.
@@ -1208,7 +1232,7 @@ Yeah, I have one.
 You have one?
 
 [01:26:16] Philip J. Corso:  
-I gave it to Senator Glenn when I had, but I have another one.
+I gave it to Senator Glenn, the one I had, but I have another one.
 
 [01:26:19] Art Bell:  
 And what did Senator Glenn do with it?
@@ -1754,7 +1778,7 @@ I can't understand that, Art.
 We are at the top of the hour. I have more time. If you can stay, fine. If you feel like you've got to get to bed, fine. It's up to you.
 
 [02:00:24] John B. Alexander:  
-I think we have a Phil has a plane in the morning.
+I think we ought to- Phil has a plane in the morning.
 
 [02:00:27] Art Bell:  
 Oh, well then, Colonel Corso, I want to thank you for being here. As I told you when you were on Dreamland, you're a very patriotic person, and you've given us a lot to think about, Colonel. Thank you, John Alexander, Doctor. Thank you,

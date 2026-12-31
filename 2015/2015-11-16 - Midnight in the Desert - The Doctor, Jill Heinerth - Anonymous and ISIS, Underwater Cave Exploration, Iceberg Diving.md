@@ -491,7 +491,13 @@ Okay, so you do what she does only
 Underwater.
 
 [00:38:46] Art Bell:  
-Only underwater. Are caves underwater? This would be a silly question, I guess. Are they markedly different than caves above water?
+Only underwater.
+
+[00:38:46] Jill Heinerth:  
+Yeah.
+
+[00:38:50] Art Bell:  
+Are caves underwater? This would be a silly question, I guess. Are they markedly different than caves above water?
 
 [00:38:58] Jill Heinerth:  
 Well, you know, a little bit. You'll kind of laugh at this, but I'm actually more comfortable underwater in a cave than dry in a cave, because in a way, when a cave is filled with water, it's likely to be more stable than one that's just air-filled. So, less likely to collapse.
@@ -679,8 +685,8 @@ There were 18 of us on a little boat, just over 100 feet long. And I kept thinki
 [00:46:38] Art Bell:  
 Yeah. Oh, good. Great.
 
-[00:46:44] Jill Heinerth:  
-Yeah.
+[00:46:40] Jill Heinerth:  
+Yeah. Yeah.
 
 [00:46:45] Art Bell:  
 Actually, getting down to Ice Island, how long did that take from New Zealand?
@@ -920,7 +926,7 @@ Yeah.
 I needed that picture in my head, and it's not a good one. So, if you can't grab on and you can't pull yourself up,
 
 [01:00:30] Jill Heinerth:  
-Right?
+Right, right.
 
 [01:00:30] Art Bell:  
 Is there a way to add buoyancy? And well, you can't come up quickly. So.
@@ -1417,10 +1423,16 @@ Yes.
 In Lanzarote, it's the longest submerged lava tube cave on Earth that has been so far explored by divers. So it's literally part of the Monte Corona volcano on Lanzarote. And we went there again to look at the unique biology within these cave systems, and hoping to find something that hadn't been recorded by science before, and indeed did find several new species there.
 
 [01:28:42] Art Bell:  
-Wow! And this is- you think most of the new species that you find are particular cave dwellers, that is to say, they've got no sight ability,
+Wow! And this is- you think most of the new species that you find are particular cave dwellers, that is to say, they've got no sight ability.
 
 [01:28:53] Jill Heinerth:  
-Right? So they live, yeah, their entire life cycle in the darkness, never coming out to the light. No, no eyes, no pigment, just white.
+Yeah.
+
+[01:28:54] Art Bell:  
+Right?
+
+[01:28:54] Jill Heinerth:  
+Mm-hmm. So they live, yeah, their entire life cycle in the darkness, never coming out to the light. No, no eyes, no pigment, just white.
 
 [01:29:04] Art Bell:  
 So if we eventually find living things on other planets, they probably will have adapted to whatever conditions are present. Would it be your view that life is virtually everywhere under all conditions? I mean, you've seen most everything.
@@ -1987,13 +1999,13 @@ Right, hey, Art, good show, good topic. Thanks a lot, bud. 73.
 Okay, take care. 73 is a ham radio term. Are you by chance a licensed ham?
 
 [02:02:41] Jill Heinerth:  
-I'm not, but you know my brother was when I was growing up. So VE3ILZ. I even remember his
+I'm not, but you know my brother was when I was growing up. So VE3ILZ. I even remember his number.
 
-[02:02:47] Art Bell:  
+[02:02:48] Art Bell:  
 Wow.
 
-[02:02:48] Jill Heinerth:  
-Number. Yeah.
+[02:02:49] Jill Heinerth:  
+Yeah.
 
 [02:02:50] Art Bell:  
 The reason I asked is because you said that you were in communication with a ham in New Zealand.
@@ -2139,7 +2151,7 @@ That's right.
 You know, and so it's with love and respect that he tolerates and you know embraces and supports everything that I do.
 
 [02:14:52] Art Bell:  
-Must be a good guy.
+Must be a good guy. Teaneck-
 
 [02:14:54] Jill Heinerth:  
 He is.

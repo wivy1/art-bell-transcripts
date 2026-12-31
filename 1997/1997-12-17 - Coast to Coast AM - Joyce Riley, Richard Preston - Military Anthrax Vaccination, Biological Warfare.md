@@ -302,7 +302,13 @@ Against rotavirus, which causes diarrhea.
 I see.
 
 [00:29:52] Joyce Riley:  
-Now, if we're going to vaccinate against sniffles, diarrhea, a rash, I mean, my goodness, we're going to have ourselves so full of live or dead viral agents, that we are going to be sick, and we have unexplained high cancer rates and high disease rates. Now it's time we take a look at these things.
+Now, if we're going to vaccinate against sniffles, diarrhea, a rash, I mean, my goodness, we're going to have ourselves so full of live or dead viral agents, that we are going to be sick, and we have unexplained high cancer rates.
+
+[00:30:09] Art Bell:  
+Oh, I know.
+
+[00:30:10] Joyce Riley:  
+And high disease rates. Now it's time we take a look at these things.
 
 [00:30:12] Art Bell:  
 All right. Well, I think the important part of what you've said to us tonight is to cite Senate Report 103-97 and the Journal of the American Medical Association, August '97, both of which say that there is questionable - and that's being kind - efficacy regarding any protection at all in this series for aerosol anthrax. So I don't see, based on their own information, how they could possibly go forward with this.
@@ -1006,10 +1012,10 @@ Well, if you know that,
 Yeah,
 
 [01:53:51] Art Bell:  
-Then other people know that.
+Then other people know that. And now a lot of people know that.
 
-[01:53:52] Richard Preston:  
-And now, the thing is that everybody knows it. It's known to world leaders who are being briefed by this about this stuff. This bio warfare stuff is a dirty secret known to a number of world leaders, but being concealed from the general public because world leaders don't know how to talk about it, and they don't want to have to tell their people about these kinds of things.
+[01:53:54] Richard Preston:  
+Yeah, the thing is that everybody knows it. It's known to world leaders who are being briefed by this about this stuff. This bio warfare stuff is a dirty secret known to a number of world leaders, but being concealed from the general public because world leaders don't know how to talk about it, and they don't want to have to tell their people about these kinds of things.
 
 [01:54:11] Art Bell:  
 Well, we're great on treaties. I think we're just going into this global warming treaty now. Treaties would seem appropriate for biological warfare development, but in fact, they are totally useless, aren't they? In other words, we would gladly sign on the dotted line because it would look politically horribly, just horrible, not to. But then we would go right on ahead and develop anyway.
@@ -1234,7 +1240,7 @@ Good evening, or morning, I guess.
 Morning, probably. Where are you?
 
 [02:11:38] Caller 5 (Dustin):  
-This is Dustin in Omaha, Nebraska.
+I'm in- this is Dustin in Omaha, Nebraska.
 
 [02:11:40] Art Bell:  
 All right.
@@ -1642,7 +1648,25 @@ Yeah. There is that. Does that sound more like a myth to you than it does realit
 Well, they're not tested that I know of. They haven't been subjected to any kind of, you know, any kind of scientific testing. So I guess we don't know. But my inclination would be to say that viruses are very clever little creatures. They're very good, extremely good at evading the human immune system. And if they work at that level, I'm not sure that any oil could work on them.
 
 [02:36:39] Art Bell:  
-Yeah. And the only thing that's really bugging me, Richard, is it's bad enough how they're emerging on their own right now, and here we have labs helping them out, turning them into more efficient, transmissible human-to-human bugs. That really gets to me.
+Only thing-
+
+[02:36:39] Richard Preston:  
+Prayer could work.
+
+[02:36:41] Art Bell:  
+Yeah. And the only thing that's really bugging me, Richard, is-
+
+[02:36:43] Richard Preston:  
+Uh-huh.
+
+[02:36:43] Art Bell:  
+It's bad enough how they're emerging on their own right now,
+
+[02:36:47] Richard Preston:  
+Uh-huh.
+
+[02:36:47] Art Bell:  
+And here we have labs helping them out, turning them into more efficient, transmissible human-to-human bugs. That really gets to me.
 
 [02:36:56] Richard Preston:  
 Well, it gets to me. It outrages me in a moral sense. How these people could do this is beyond me. That's why I do believe that there ought to be some kind of international standard, with a sense, a kind of declaration, an international declaration that people who do this are committing a crime against humanity. I mean, when you develop these superbugs that are infectious and can explode through a human population, can run out of control, you're not really developing a weapon that you can use. You're really just developing something that can scare the daylights out of people, and maybe you know create a hell of a lot of havoc somewhere.

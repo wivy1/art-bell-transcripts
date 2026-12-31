@@ -303,7 +303,7 @@ Yeah. So the comet was not visible.
 Nor could it have been taken from Western North or South America, because the comet was very low in the sky. Is that correct?
 
 [00:32:19] Olivier Hainaut:  
-That's it. The comet was extremely low. That means that even if it had been visible, the image quality would have been very bad because of the turbulence. And the image that you published is excellent. So that means that it has been taken in good conditions.
+That's it. That's it. The comet was extremely low. That means that even if it had been visible, the image quality would have been very bad because of the turbulence. And the image that you published is excellent. So that means that it has been taken in good conditions.
 
 [00:32:35] Art Bell:  
 All right. "The images of stars on both show the same amount of sharpness." Is that correct?
@@ -665,7 +665,7 @@ Okay,
 it's essential that we know who that is. I don't think-
 
 [00:54:10] Courtney Brown:  
-Let me, let me speak.
+Whitley, let me speak.
 
 [00:54:10] Whitley Strieber:  
 there's any way of getting around that.
@@ -778,10 +778,10 @@ She spent a long time on the phone with the man.
 That's right. So misunderstanding on your part? I don't think it was.
 
 [00:58:00] Courtney Brown:  
-I tell you, from the- from the beginning, from the beginning, it really did look totally genuine. It really did look from our perspective. We did not. It's you know it's. I guess it's not very hard to fool us with regards to slipping out the photograph. But the point is, I'm sort of glad the way it turned out. We kept our word to the very end and it and didn't want it released and urged it against it. But on the other hand, it was released against our desires and we found out in fact it was a fraud, and so now we actually, we both kept our words, and now we know what we're dealing with. We found out that in fact we were being slipped information that, in fact, was not true. Fortunately, it has, that photograph has no bearing on any of our remote viewing sessions. But I hope you do get to the idea of motive, because the real question is motive.
+I tell you, from the- from the beginning, from the beginning, it really did look totally genuine. It really did look from our perspective. We did not. It's you know it's. I guess it's not very hard to fool us with regards to slipping out the photograph. But the point is, I'm sort of glad the way it turned out. We kept our word to the very end and it and didn't want it released and urged it against it. But on the other hand, it was released against our desires and we found out in fact it was a fraud, and so now we actually, we both kept our words, and now we know what we're dealing with. We found out that in fact we were being slipped information that, in fact, was not true. Fortunately, it has, that photograph has no bearing on any of our remote viewing sessions. But I hope you do get to the idea of motive, because the real question is-
 
 [00:58:50] Art Bell:  
-Before we get to the idea of motive,
+Motive. Before we get to the idea of motive,
 
 [00:58:53] Courtney Brown:  
 Yeah,
@@ -792,14 +792,23 @@ We seem to be losing, kind of losing the photograph.
 [00:58:56] Courtney Brown:  
 Well, I'm not going to give you the astronomer's name for the two reasons. How many times you want me to say it?
 
+[00:59:00] Art Bell:  
+What rea-
+
 [00:59:01] Whitley Strieber:  
-What inadequate reasons?
+They're inadequate reasons.
 
 [00:59:01] Art Bell:  
 What reasons?
 
 [00:59:02] Courtney Brown:  
-Well, that's tough, Whitley. If you don't agree with me, that's fine. We have to agree to disagree.
+Well, that's tough, Whitley. If you don't agree with me, that's fine.
+
+[00:59:05] Art Bell:  
+What-
+
+[00:59:05] Courtney Brown:  
+We have to agree to disagree.
 
 [00:59:07] Art Bell:  
 What are the reasons?
@@ -951,19 +960,28 @@ And only six of the pictures came out.
 Six of the-
 
 [01:06:06] Whitley Strieber:  
-Release them all.
+Why don't you release them all?
 
 [01:06:07] Art Bell:  
 Yeah, release them all.
 
+[01:06:08] Whitley Strieber:  
+Right now.
+
 [01:06:09] Courtney Brown:  
-Right now. No, they're apparently fraudulent pictures. We're not going to do anything.
+No, they're apparently fraudulent pictures. We're not going to do anything.
 
 [01:06:12] Art Bell:  
 All of them fraudulent?
 
 [01:06:13] Courtney Brown:  
-I don't know. You found out this one is. If we release the other ones, I'm assuming you'd find out the other ones were released.
+I don't know. You found out this one is.
+
+[01:06:14] Whitley Strieber:  
+So you're not going to release any of the other-
+
+[01:06:15] Courtney Brown:  
+If we release the other ones, I'm assuming you'd find out the other ones were released.
 
 [01:06:18] Art Bell:  
 Oh, Whitley, Whitley, go ahead, say something.
@@ -1068,13 +1086,25 @@ At this point, look. First of all, you guys are not. You guys are- you guys are 
 Now, at this point, we have evidence about one photograph.
 
 [01:08:32] Courtney Brown:  
-And we are assuming that the rest, at least myself, I am assuming that that makes the other photographs, you know, suspect as well. They're very similar to that one, but the point is that makes them very suspect as well. Similarly, it also brings into question if this thing was passed to us quickly without looking at it very. Just assume that it was done innocently in the beginning, and these astronomers found it difficult to assume. They adversely. You can criticize me afterwards, but-
+And we are assuming that the rest, at least myself, I am assuming that that makes the other photographs, you know, suspect as well. They're very similar to that one, but the point is that makes them very suspect as well. Similarly, it also brings into question if this thing was passed to us quickly without looking at it very- Just assume that it was done innocently in the beginning, and the astronomer found out-
+
+[01:08:53] Whitley Strieber:  
+I think that's very difficult to assume.
+
+[01:08:55] Courtney Brown:  
+Let me say it, Whitley. You can criticize me afterwards, but-
 
 [01:08:59] Art Bell:  
 Well, yes. How can you? How can you?
 
-[01:09:01] Whitley Strieber:  
-It's just that the assumption that it was done innocently when you're talking about a bald-faced fraud is a real hard mistake.
+[01:08:59] Whitley Strieber:  
+I'm not criticizing you in any way, Courtney. It's just that the assumption that it was done innocently
+
+[01:09:04] Courtney Brown:  
+I am not-
+
+[01:09:04] Whitley Strieber:  
+when you're talking about a bald-faced fraud is real hard to take.
 
 [01:09:07] Courtney Brown:  
 I am not an astronomer. I am saying that Nobel Prize winners have been known to make mistakes. There was a case just the other day, you both know about it, where there was a Nobel Prize winner and a- and his research companion, and they had- there had been some fraud in the research or some accusation of fraud in the research, and this Nobel Prize winner had made a mistake and actually signed his name onto something. Well, I don't know the details with regard to this, and we may have actually misunderstood him with regard to whether he actually was claiming that those pictures were from him or part of the group of stuff that was being collected.
@@ -1326,7 +1356,7 @@ But well, and yes, and then and by the same token, it wasn't one of his own phot
 Plus, Courtney, the-
 
 [01:20:36] Courtney Brown:  
-I'm with you, and I'm as confused about that as you could.
+I agree with you, and I'm as confused about that as you could. But-
 
 [01:20:40] Art Bell:  
 Plus, Courtney, the story changed. I mean, clearly, the impression from listening to Prudence was that the astronomer had taken this photograph and that a colleague-
@@ -1595,10 +1625,16 @@ I understand
 because I know the value and the truth of remote viewing, and I don't want to see that harmed.
 
 [01:34:10] Courtney Brown:  
-I have to make some decisions myself, with the.
+I have to make some decisions myself, Whitley, and-
 
 [01:34:13] Whitley Strieber:  
-I agree, but I think that you should think about doing this and doing this quite soon.
+I agree, but I think
+
+[01:34:14] Courtney Brown:  
+Listen to the fax I just got in.
+
+[01:34:14] Whitley Strieber:  
+that you should think about doing this and doing this quite soon.
 
 [01:34:17] Courtney Brown:  
 Listen to the fax, and listen to the fax I just got in. "I am listening real time to the Art Bell show. Call me immediately," he says. "I am an attorney specializing in liability law." In liability law, he is correct. Litigation would be inevitable.

@@ -11,10 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:10:00] Art Bell:  
-That's it. All right. Now comes Linda Godfrey. We originally were going to have her on on Skype, but our Skype connection was bad, bad, bad. So here we are on the phone, and she sounds great anyway.
-
-[00:10:16] Art Bell:  
-Linda Godfrey, hello.
+That's it. All right. Now comes Linda Godfrey. We originally were going to have her on on Skype, but our Skype connection was bad, bad, bad. And so here we are on the phone, and she sounds great anyway. Linda Godfrey, hello.
 
 [00:10:18] Linda S. Godfrey:  
 Hello. Thanks so much for having me.
@@ -173,13 +170,19 @@ Exactly. Yeah. And the other thing was, if you're a hoaxer, you don't usually ca
 No, and I- you know, I've interviewed Bigfoot investigators, and I've always thought the dumbest thing that anybody could ever do would be to put on a Bigfoot costume and go roaming around to freak out the local populace. You know, like I've described little gray aliens who would land. They'd be so full of lead by the time, you know.
 
 [00:25:03] Linda S. Godfrey:  
-Yeah, and that's really true. And well, I think it was the year before last there was some guy in ghillie suit out in Montana who I think got hit by two vehicles when he ran out onto the road. Now there have been hoaxes on Bray Road. I know of a few of them. Where one was a farmer who wore a bear suit because he wanted to stop parking kids from coming on his land.
+Yeah, and that's really true. And well, I think it was the year before last there was some guy in ghillie suit out in Montana who I think got hit by two vehicles when he ran out onto the road. Now there have been hoaxes on Bray Road. I know of a few of them. Where one was a farmer who wore a bear suit because he wanted to stop parking kids from
+
+[00:25:25] Art Bell:  
+Really?
+
+[00:25:26] Linda S. Godfrey:  
+Coming out on his land.
 
 [00:25:26] Art Bell:  
 Dumb.
 
 [00:25:27] Linda S. Godfrey:  
-And yep. And I know another guy who was a county official who, but to see this was after these things had occurred, and I've never been able to hook up the time frame with one of these known hoaxers with any of the known sightings. But yeah, this was a guy who was a government official, and he thought that it would be funny to put on a gorilla suit and run across the road. But he only did it once, and it's very dangerous. And I've often thought, really, they're not thinking about they could cause a car to go off the road for all they know, you know. But there are people who do it. I know that, and
+And yep. And I know another guy who was a county official who- but see, this was after these things had occurred, and I've never been able to hook up the time frame with one of these known hoaxers with any of the known sightings. But yeah, this was a guy who was a government official, and he thought that it would be funny to put on a gorilla suit and run across the road. But he only did it once, and it's very dangerous. And I've often thought, really, they're not thinking about they could cause a car to go off the road for all they know, you know. But there are people who do it. I know that, and
 
 [00:26:08] Art Bell:  
 There are many, many county officials, Linda, that act like gorillas. We'll be back. Linda Godfrey is my guest. She knows about these creatures, for real, the real ones, the real beast types of Bray Road. This is Midnight in the Desert. I'm Art Bell.
@@ -590,10 +593,7 @@ Well, maybe, maybe, maybe. That, that. Hold on, Linda. I've got a break. I get s
 From the part of the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. Now here's Art.
 
 [01:08:20] Art Bell:  
-Here I am, and Linda Godfrey is here. We're talking about, frankly, all manner of creatures that are just not normal. And if anybody out there has that 9/11 picture or knows the one I'm talking about, boy, I sure would love to get a copy of that. It showed one of the buildings. I can't remember who took it, where it was, but I went, oh my God. Actually, you know, I think I said something on the air about it. I believe I did. And I haven't seen that picture in a long time. But you could tell by the scale of the distance in the building that whatever it was was absolutely gigantic.
-
-[01:09:04] Art Bell:  
-Well, okay, Linda, we're back on one quick question from Mark in Huntsville, Alabama, and it's a good one too. Please ask her if anybody has reported any sort of smell emanating from these biped dog-like animals, and it really goes for all these animals. They generally have odors associated with them, right?
+Here I am, and Linda Godfrey is here. We're talking about, frankly, all manner of creatures that are just not normal. And if anybody out there has that 9/11 picture or knows the one I'm talking about, boy, I sure would love to get a copy of that. It showed one of the buildings. I can't remember who took it, where it was, but I went, oh my God. Actually, you know, I think I said something on the air about it. I believe I did. And I haven't seen that picture in a long time. But you could tell by the scale of the distance in the building that whatever it was was absolutely gigantic. Well, okay, Linda, we're back on one quick question from Mark in Huntsville, Alabama, and it's a good one too. Please ask her if anybody has reported any sort of smell emanating from these biped dog-like animals, and it really goes for all these animals. They generally have odors associated with them, right?
 
 [01:09:27] Linda S. Godfrey:  
 Yeah, yeah, that's something that it's one of my standard questions when I interview someone, and oftentimes they'll just volunteer that I won't even have to ask it. But they vary slightly. For the dog man, they'll say it smelled like the one one. example is they'll say it smells like the worst wet, filthy dog smell that like if your dog needed
@@ -641,10 +641,7 @@ I'm Art Bell. Calls when we come back.
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:13:03] Art Bell:  
-That may be my favorite. Hi everybody, welcome back. Linda Godfrey's here. She's talking about things that walk on two legs, and you probably don't want to meet. Call them werewolves. Call them what you will. And I let me give my quick speech. I'm sorry, I have to do it every night. It's a mission of mine. You can call us on our public number at area code 952-225-5278. It's 952-225-5278. Or you can call us by Skype worldwide. And here's the way it works. If you've got a smartphone, listen very very carefully. You simply install Skype. It's free. Go to your toy store, Android or Apple doesn't matter. Go to your toy store, get Skype. You'll love it anyway. When you get Skype, you go in there not to where you dial a number. I get a lot of people making that mistake. You go to where you add a contact. That's an actual thing. Add a contact. It'll say that. And there's a little plus sign, and when you press the plus sign, you add a contact. That would be us. And the only thing you've got to type in there is M I. If you're in North America, M I T D five one. That's M I T D five one. In the rest of the wide world, you dial. You don't dial. You put in or add contact M I T D five five. That's M I T D five five. And I know that this is getting old for a lot of you, but it results in way better connections with those who call in, and it gives you command. If you sound better on the air, you command much more attention. So there's my little lecture out of the way. And by the way, after you do all that, it we will then appear on your contact list. So when you want to call us, you just go bloop, hit it, and it will dial us. And no matter where in the world you are, you call for free. That's the new digital world.
-
-[01:15:16] Art Bell:  
-Linda, welcome back.
+That may be my favorite. Hi everybody, welcome back. Linda Godfrey's here. She's talking about things that walk on two legs, and you probably don't want to meet. Call them werewolves. Call them what you will. And I let me give my quick speech. I'm sorry, I have to do it every night. It's a mission of mine. You can call us on our public number at area code 952-225-5278. It's 952-225-5278. Or you can call us by Skype worldwide. And here's the way it works. If you've got a smartphone, listen very very carefully. You simply install Skype. It's free. Go to your toy store, Android or Apple doesn't matter. Go to your toy store, get Skype. You'll love it anyway. When you get Skype, you go in there not to where you dial a number. I get a lot of people making that mistake. You go to where you add a contact. That's an actual thing. Add a contact. It'll say that. And there's a little plus sign, and when you press the plus sign, you add a contact. That would be us. And the only thing you've got to type in there is M I. If you're in North America, M I T D five one. That's M I T D five one. In the rest of the wide world, you dial. You don't dial. You put in or add contact M I T D five five. That's M I T D five five. And I know that this is getting old for a lot of you, but it results in way better connections with those who call in, and it gives you command. If you sound better on the air, you command much more attention. So there's my little lecture out of the way. And by the way, after you do all that, it we will then appear on your contact list. So when you want to call us, you just go bloop, hit it, and it will dial us. And no matter where in the world you are, you call for free. That's the new digital world. Linda, welcome back.
 
 [01:15:18] Linda S. Godfrey:  
 Glad to be back.
@@ -743,13 +740,16 @@ Yeah. Also known as Skinwalkers, I just wondered if you had studied that at all.
 Yeah, quite a bit. Yeah, the yee naaldlooshii is the Navajo name is. I think it actually means something like it goes fast or it goes on four feet, and it's considered. I mean, I know Native American people who will not even say that term out loud for fear of drawing its attention to them, but it's supposed to be something that is considered sorcery by the other people, and it does really bad things when it goes out. Normally, that's what it's supposedly sent out on bad errands by those who create it. And every tribe seems to have its own version. For instance, the Canadian Cree have what they call the Bear Walker, and in this instance, there will be a bear that goes forth. And there was even there was a Bear Walker curse put on one of the Michigan colleges not too long ago when there was some argument over some remains that needed to be repatriated to that particular tribe. And I've got this in my Strange Michigan book that I wrote. Just you know, you'd think that these things are from another century, or that nobody's practicing them anymore. But from what I understand, you know, they are out there. And people who feel that they've been visited by this will describe something that looks different than the usual dogman canine type of thing. It's what we were talking about earlier with the red glowing eyes, the supersized height. It often does things like stare in windows at people, track them around. It usually it's a very dark in color, has shoulders. It will show hands, and sometimes seems to go to sort of take pains to show that it has hands, laying them right on the windowsill or where the person can see them. So it does have some humanistic features compared to the normal canines that we see.
 
 [01:20:31] Caller 1 (Ty):  
-Very interesting, and we're really glad to have you back, Art.
+Very interesting, and we're
+
+[01:20:34] Linda S. Godfrey:  
+Well, I don't-
+
+[01:20:34] Caller 1 (Ty):  
+Really glad to have you back, Art.
 
 [01:20:36] Art Bell:  
-Thank you, thank you so much, and take care. That's on Skype.
-
-[01:20:40] Art Bell:  
-Let's go to the phone, and I think Seattle, Washington. Hello there.
+Thank you, thank you so much, and take care. That's on Skype. Let's go to the phone, and I think Seattle, Washington. Hello there.
 
 [01:20:44] Caller 2:  
 Hi there, Art. Listen, I've been. I don't know too much about werewolves, but what I've been listening is very interesting, and it brings to mind a theory of mine. I'd like to ask Linda what she thinks of it. Is it possible that what some people might be thinking they're seeing as werewolves are maybe just drunk Italians?
@@ -1025,7 +1025,19 @@ No blood, no hair. I checked for blood because I was afraid that I'd hurt somebo
 Obviously,
 
 [01:34:01] Caller 4 (Abby):  
-No blood at all. And the dent, there's a- you can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't as big as I thought it was going to be. It was, you know, just a slight- well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything. But you can see where it went.
+No blood at all. And the dent, there's a- you can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't as big as I thought it was going to be. It was, you know, just a slight- well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything.
+
+[01:34:25] Linda S. Godfrey:  
+Sure.
+
+[01:34:25] Caller 4 (Abby):  
+But you can see it
+
+[01:34:26] Linda S. Godfrey:  
+I have had people-
+
+[01:34:26] Caller 4 (Abby):  
+Where it hit.
 
 [01:34:27] Linda S. Godfrey:  
 I have had people send me a package of hair. I just have. I have a package of hair sitting right and a few feet away from me that I just haven't been able to get it identified anywhere. But it was taken off the bumper. It was taken off the bumper of a similar incident.
@@ -1088,10 +1100,7 @@ Duncan in New Zealand says, "Art," no, that's a wrong one. Gary in Czechoslovaki
 I don't disagree with that. You know, I'm. I mean, whether you take it from a certain religious view or from the many physicists that are coming up with actual plausible scientific explanations for the idea of other worlds. It's just not the everyday reality we perceive with our five senses.
 
 [01:38:20] Art Bell:  
-No, it isn't. And there are psychological explanations for a caller we had earlier.
-
-[01:38:27] Art Bell:  
-On Skype, Trey, you're on the air.
+No, it isn't. And there are psychological explanations for a caller we had earlier. On Skype, Trey, you're on the air.
 
 [01:38:30] Caller 6 (Trey):  
 Hey, Art.
@@ -1421,13 +1430,31 @@ Hey, I'm sorry. Let me just turn this off.
 Yes, always do that, please.
 
 [01:56:38] Caller 9 (Nathan):  
-Yeah, you have. You have. I was on hold on the. The infamous turn down your device. I'm a huge fan, Art. Thank you so much for taking the call.
+Yeah, you have. You have. I was on hold on the phone.
+
+[01:56:41] Art Bell:  
+The infamous "turn down your device."
+
+[01:56:43] Caller 9 (Nathan):  
+Sorry. I'm a huge fan, Art.
+
+[01:56:46] Art Bell:  
+Thank you.
+
+[01:56:46] Caller 9 (Nathan):  
+Thank you so much for taking the call.
 
 [01:56:47] Art Bell:  
 Sure.
 
 [01:56:49] Caller 9 (Nathan):  
-I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll make this short, Linda. I was just curious what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And-
+I grew up, Art, and Linda. Hello, too.
+
+[01:56:53] Linda S. Godfrey:  
+Hi.
+
+[01:56:53] Caller 9 (Nathan):  
+It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll make this short, Linda. I was just curious what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And-
 
 [01:57:54] Art Bell:  
 All right, we have this real quick break we have to do. So what we'll do is do it, and we'll come back and we'll talk about the Jersey Devil a little bit. You know, it seems like everybody, or everywhere, I should say, has some kind of devil or monster connected to it.

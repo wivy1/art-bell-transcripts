@@ -1366,13 +1366,16 @@ I may be. No, a lieutenant general called me. It was a colonel with me, and he t
 Colonel, we're about out of time. It has been an honor for me to speak with you, and I think you're a patriotic person.
 
 [02:49:10] Philip J. Corso:  
-Well, thank you,
+Well, thank you.
 
 [02:49:11] Art Bell:  
-Colonel. Thank you, and if you'll hand this on back to Linda.
+Colonel, thank you, and if you'll hand this on back to Linda.
+
+[02:49:14] Philip J. Corso:  
+Mm-hmm.
 
 [02:49:17] Linda Moulton Howe:  
-I sense you feel that for the first time that we are hearing honest voices from inside a portion of this government that is beginning to explain all the questions we've been asking for the last five years.
+Art, don't you feel that for the first time that we are hearing honest voices from inside a portion of this government that is beginning to explain all the questions we've been asking for the last five years?
 
 [02:49:28] Art Bell:  
 Yes, Linda, I do. I just don't know what to say after hearing all of this. I don't know what to say. I'm
@@ -1404,5 +1407,5 @@ Thank you, Colonel, and please thank Mr. Birnes as well.
 [02:50:56] Linda Moulton Howe:  
 Yes.
 
-[02:51:01] Art Bell:  
-All right, folks, that's it. That's a lot to think about, isn't it? I'm Art Bell from an area near Dreamland. This is Dreamland. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
+[02:50:58] Art Bell:  
+Good night. Wow. All right, folks, that's it. That's a lot to think about, isn't it? I'm Art Bell from an area near Dreamland. This is Dreamland. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.

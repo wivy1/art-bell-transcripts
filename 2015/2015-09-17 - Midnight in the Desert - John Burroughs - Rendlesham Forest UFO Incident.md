@@ -89,7 +89,13 @@ So went ahead and Sergeant Penniston came down to the gate. When he got down to 
 Can you describe, John, what, you know, from that distance what they looked like? I mean was it a soft glow you were seeing? Could you see distinct lights or was it just sort of a blur? I mean what were your eyes seeing?
 
 [00:14:03] John Burroughs:  
-It was like sometimes it was a soft glow. Sometimes it was more- the white light would get brighter and at one point while we're standing at the gate the white light itself seemed to almost come to the edge of the forest to where the road was, and within the white light, and it even looked a little like orangish or hue-ish. There was different colored lighting in it, which would have been red, blue, and green. And I always tried early on describe it. It looked like some kind of Christmas light display. It was strange.
+It was like sometimes it was a soft glow. Sometimes it was more- the white light would get brighter and at one point while we're standing at the gate the white light itself seemed to almost come to the edge of the forest to where the road was.
+
+[00:14:17] Art Bell:  
+Hmm.
+
+[00:14:17] John Burroughs:  
+And within the white light, and it even looked a little like orangish or hue-ish. There was different colored lighting in it, which would have been red, blue, and green. And I always tried early on describe it. It looked like some kind of Christmas light display. It was strange.
 
 [00:14:35] Art Bell:  
 You said when you were close to it that you felt something like an electrostatic charge.
@@ -128,10 +134,16 @@ Out of radar range.
 Yes.
 
 [00:16:49] Art Bell:  
-Right, right. Got it.
+Yeah.
+
+[00:16:49] John Burroughs:  
+Right, right.
+
+[00:16:49] Art Bell:  
+Got it.
 
 [00:16:50] John Burroughs:  
-So, and that's what people need to understand. And it's kind of a bit of mispoint. There was no reason for us to go off base. Okay, it wasn't an immediate threat to the base. We could see it in the forest. There was no hostile threat. But here was the catch-all: because they did notify the British police, they did notify the British fire department. But because it was close to the base, the fact that there had been radar contact, they felt that maybe something had crashed. Now it wasn't being labeled as aliens or UFOs at that point, but there was some kind of object that may have went down and crashed into the forest area.
+So, and that's what people need to understand. And it's kind of a- been a missed point. There was no reason for us to go off base. Okay, it wasn't an immediate threat to the base. We could see it in the forest. There was no hostile threat. But here was the catch-all: because they did notify the British police, they did notify the British fire department. But because it was close to the base, the fact that there had been radar contact, they felt that maybe something had crashed. Now it wasn't being labeled as aliens or UFOs at that point, but there was some kind of object that may have went down and crashed into the forest area.
 
 [00:17:27] Art Bell:  
 Well, look, it seems to me that if something came down that close to the base, it was observed on radar. Then you almost, it seems to me, had a duty to find out what the hell it was.

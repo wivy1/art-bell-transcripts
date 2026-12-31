@@ -1516,10 +1516,10 @@ Well, yep. Okay, I can I guess I can buy all of that. I think the surprise would
 And the value of technical remote viewing is to be able to qualify how a ghost arises, what how it moves and what it is, and to be either set up the conditions that attract this phenomenon, or to go to a place as we did in terms of the UFO events, to go to a hot zone where they find it using technical remote viewing, where we can always go and see ghosts, and they are set up equipment.
 
 [02:02:35] Art Bell:  
-Maybe almost everywhere is a hot zone for these things. That's I guess what I was saying that they're so common that maybe they're virtually all around us, kind of like Mr. Escamilla's rods, which you did reading on, and in a lot of ways, you said rods were real. Rods were virtually beings or life sharing the planet with us.
+Maybe almost everywhere is a hot zone for these things. That's I guess what I was saying that they're so common that maybe they're virtually all around us, kind of like Mr. Escamilla's rods, which you did reading on, and in a lot of ways, you said rods were real. Rods were virtually beings or life sharing the planet with us. Yes?
 
-[02:03:00] Ed Dames:  
-Yes, correct. There are some type of life form that we haven't detected. Then,
+[02:03:01] Ed Dames:  
+Correct. There are some type of life form that we haven't detected, and they're-
 
 [02:03:06] Art Bell:  
 But there are similarities to the way rods are detected or seen, and the way shadow people are detected and or seen. There are some similarities, aren't there?

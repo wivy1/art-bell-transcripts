@@ -5,7 +5,7 @@
 **Topics:** Predictions, Cosmology, Theoretical Physics  
 
 [00:00:25] Art Bell:  
-From the high desert and the great American Southwest, how do you do, all? Good evening, good morning, good afternoon, wherever you may be in all the world's time zones. From the darkness of the high desert, this is Coast to Coast AM. I'm Art Bell, glad to be here. It's going to be a very busy, busy, busy night tonight. Sean David Morton coming in a moment. Predictions, he's got them, and we're going to go through them tonight. So that's what you. Oh, by the way, if you don't get all of Coast to Coast, and that means the Saturday portion of Coast and the Sunday, I'm certainly assuming you get the weekday portion of Coast. But if you don't get the Saturday and Sunday portion of Coast, you're going to want to call up your radio station, make a little note, call them up in the morning, say was up, and tone hey Saturday and Sunday night Coast is there all night long. Where are you? In a moment, Sean David Morton, and I'll tell you more about Sean in a moment. He's a very special person, followed by one of the greatest minds in contemporary America, in the contemporary world, actually, a Dr. Michio Kaku. So if everybody will stay right there, it's going to be a busy night. Well, all right. I had a really cool picture of my antenna up there on the webcam. Someone said, "Change it, change it." All right. Well, I did. I just took one second ago, so a current photograph will within seconds reside on the web page. In the meantime, we're going to Hawaii, where Sean is no doubt suffering in Kauai. God, it's a paradise. I—eternal paradise, actually. He's in Kauai working on with, I guess, Pacific Light and Magic on two major documentary projects. Oh, that's interesting. He Sean David Morton is a psychic, as I've enjoyed saying in the past, with more hits than a mafia hitman. He studied Buddhism. He's in motion pictures and television, and we'll keep it real short. Hey, Sean.
+From the high desert and the great American Southwest, how do you do, all? Good evening, good morning, good afternoon, wherever you may be in all the world's time zones. From the darkness of the high desert, this is Coast to Coast AM. I'm Art Bell, glad to be here. It's going to be a very busy, busy, busy night tonight. Sean David Morton coming in a moment. Predictions, he's got them, and we're going to go through them tonight. So that's what you. Oh, by the way, if you don't get all of Coast to Coast, and that means the Saturday portion of Coast and the Sunday, I'm certainly assuming you get the weekday portion of Coast. But if you don't get the Saturday and Sunday portion of Coast, you're going to want to call up your radio station, make a little note, call them up in the morning, say, "What's up?" And tell 'em, "Hey, Saturday and Sunday night Coast is there all night long. Where are you?" In a moment, Sean David Morton, and I'll tell you more about Sean in a moment. He's a very special person, followed by one of the greatest minds in contemporary America, in the contemporary world, actually, a Dr. Michio Kaku. So if everybody will stay right there, it's going to be a busy night. Well, all right. I had a really cool picture of my antenna up there on the webcam. Someone said, "Change it, change it." All right. Well, I did. I just took one second ago, so a current photograph will within seconds reside on the web page. In the meantime, we're going to Hawaii, where Sean is no doubt suffering in Kauai. God, it's a paradise. I—eternal paradise, actually. He's in Kauai working on with, I guess, Pacific Light and Magic on two major documentary projects. Oh, that's interesting. He Sean David Morton is a psychic, as I've enjoyed saying in the past, with more hits than a mafia hitman. He studied Buddhism. He's in motion pictures and television, and we'll keep it real short. Hey, Sean.
 
 [00:02:22] Sean David Morton:  
 Hey, Art. It is just such a joy to be back with you, my friend. What a great delight. Thank you so much for having me on the show.
@@ -388,14 +388,26 @@ And will the Nasdaq track with it?
 [00:41:02] Sean David Morton:  
 Yes, as a matter of fact, the Nasdaq is going to be because it's going to be genetic technologies. It's going to be computers. I said back in January that the two biggest buys were to buy Apple Computer and Pixar, and now we've got Finding Nemo making, however, you know, almost $1 billion. You've got the introduction of the G5 supercomputer, which I predicted back in January. You know, with these stocks going up, and a lot of the technical stocks, specifically for gene sequencing and DNA, and a lot of the things that they're finding now, for everything from you know from tanning to sexuality to appetite control, everything that they're doing with genetics now is just now starting to filter down into the markets.
 
-[00:41:42] Art Bell:  
-All right, listen, buddy, you do real well when grabbed by the scruff of the neck. That was great. Thank you very, very much for being here. We'll do an entire show together in the near future. Okay, buddy.
+[00:41:40] Art Bell:  
+All right, listen, buddy, you do real well when grabbed by the scruff of the neck.
 
-[00:41:51] Sean David Morton:  
+[00:41:43] Sean David Morton:  
 Thank you.
 
-[00:41:52] Art Bell:  
-Take care. That was all right. Now there's probably I don't know 10 or 12 different things that you can write down that he just said, and we'll hold him to them. But in the past, Sean's been pretty good. Listen, we're going to take a break, and when we come back on the other side, prepare yourself for one of the greatest minds in the world, that of Dr. Michio Kaku. In the middle of the night, you're listening to Coast to Coast AM.
+[00:41:43] Art Bell:  
+That was great. Thank you very, very much for being here. We'll do an entire show together in the near future. Okay?
+
+[00:41:48] Sean David Morton:  
+All right, buddy. Thank you.
+
+[00:41:49] Art Bell:  
+Take care.
+
+[00:41:50] Sean David Morton:  
+Bless-
+
+[00:41:54] Art Bell:  
+That was all right. Now there's probably I don't know 10 or 12 different things that you can write down that he just said, and we'll hold him to them. But in the past, Sean's been pretty good. Listen, we're going to take a break, and when we come back on the other side, prepare yourself for one of the greatest minds in the world, that of Dr. Michio Kaku. In the middle of the night, you're listening to Coast to Coast AM.
 
 [00:43:51] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -866,7 +878,13 @@ So life could come and go in instants, creation and destruction that quickly.
 Yeah, it's conceivable, and you wouldn't have much warning. Unfortunately, you know, if Betelgeuse were to explode tomorrow, for example,
 
 [01:22:09] Art Bell:  
-That was going to be one of my questions. Would we have any warning? I mean, obviously, it's going to travel to us at the speed of light. Would that work? Okay, at the speed of light. So, would the first indication be some fellow with a telescope would go, "Ah, damn, look at that," and that would be it?
+That was going to be one of my questions. Would we have any warning? I mean, obviously, it's going to travel to us at the speed of light. Would that work?
+
+[01:22:16] Michio Kaku:  
+That's right.
+
+[01:22:17] Art Bell:  
+Okay, at the speed of light. So, would the first indication be some fellow with a telescope would go, "Ah, damn, look at that," and that would be it?
 
 [01:22:27] Michio Kaku:  
 Yeah, you have enough time to say, "Look at that," and then you'd be incinerated by the power of this thing.
@@ -1085,13 +1103,19 @@ In Jack and the Beanstalk, you had this highway to heaven, you had this long cab
 Although, and I must admit, I laughed at it. I'm telling you right now, there was somebody in NASA who did a formal paper on this idea.
 
 [01:38:17] Michio Kaku:  
-That's right. This is now getting funded by NASA.
+That's right. This is now getting funded by NASA. This is now-
 
 [01:38:19] Art Bell:  
-What is it really?
+What? What? What? Is it really?
 
 [01:38:22] Michio Kaku:  
-That's right. This is potentially the next big thing in outer space, and we are talking about a 15-year horizon.
+That's right. This is potentially the next big thing in outer space,
+
+[01:38:25] Art Bell:  
+Can you ex-
+
+[01:38:26] Michio Kaku:  
+And we are talking about a 15-year horizon.
 
 [01:38:28] Art Bell:  
 Yes. Can you explain how this would be built and how it would work? Because it seems so impossible. An elevator to space, come on.
@@ -1535,7 +1559,13 @@ Well, if the North Koreans were to invade first,
 Yes,
 
 [02:03:42] Michio Kaku:  
-I don't think they're going to do. Right, it would be suicide.
+I don't think they're going to do.
+
+[02:03:43] Art Bell:  
+Right.
+
+[02:03:43] Michio Kaku:  
+It would be suicide.
 
 [02:03:44] Art Bell:  
 Yes,
@@ -1802,7 +1832,7 @@ Although they are cranking up.
 They're cranking up. So in the future, China will be a problem. But President Bush is pointing at the Chinese today, stating that that's the reason why we're not going to do it. And the Chinese look at us and say, "Well, you're a bunch of hypocrites. You've been polluting the atmosphere for 200 years, and then you blame the Chinese for a future production of carbon dioxide. It doesn't add up.
 
 [02:21:40] Art Bell:  
-All right, on to a more cheerful subject. I do want to take some calls here shortly. Really have been a few extremely recent breakthroughs in the world of genes and the study of genes and aging,
+All right, on to a more cheerful subject. I do want to take some calls here shortly. There really have been a few extremely recent breakthroughs in the world of genes and the study of genes and aging,
 
 [02:21:57] Michio Kaku:  
 Right?
@@ -1925,7 +1955,7 @@ How do they do that? Stem cells.
 I don't know.
 
 [02:29:02] Michio Kaku:  
-How lizards do it.
+That's how lizards do it.
 
 [02:29:03] Art Bell:  
 It is true. I mean, my cat keeps eating those tails, and they just sort of shake it off, shake it away, and wiggle away another one.

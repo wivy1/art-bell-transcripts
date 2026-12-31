@@ -125,7 +125,13 @@ Actually, the beginnings of that report were really started years ago when the R
 Right.
 
 [00:08:02] Edward A. Dames:  
-It entered Martian orbit in 1989. You might remember that there are photos floating around of a female cosmonaut holding a picture what was allegedly the last photograph that Phobos Phobos 2 snapped in orbit around Mars, and this was in an elongated bright object. Our work, we spent a lot of professional technical remote viewing time on this, and what you see in that report is a representative of our best our best job.
+It entered Martian orbit in 1989. You might remember that there are
+
+[00:08:07] Art Bell:  
+I do.
+
+[00:08:07] Edward A. Dames:  
+Photos floating around of a female cosmonaut holding a picture of what was allegedly the last photograph that Phobos Phobos 2 snapped in orbit around Mars, and this was in an elongated bright object. Our work, we spent a lot of professional technical remote viewing time on this, and what you see in that report is a representative of our best our best job.
 
 [00:08:40] Art Bell:  
 So you were commissioned by the Russians.
@@ -545,10 +551,10 @@ Great.
 After years of experimentation.
 
 [00:46:30] Art Bell:  
-Well, I know this. Without plankton, the entire food chain begins to collapse,
+Well, I know this. Without plankton, the entire food chain begins to collapse, doesn't it?
 
 [00:46:36] Edward A. Dames:  
-Doesn't it? But that-that's the very bottom of the food chain, and in the oceans. And but that plankton will come later. The problems with plankton will come later. Plankton has a diurnal ebb and flow that's vertical. Rises up to the top, gets hit by UV. There's a certain amount of die off there, and then sinks down to the bottom. You'll see the results first in shallow water, a shallow fresh water.
+But that-that's the very bottom of the food chain, and in the oceans. And but that plankton will come later. The problems with plankton will come later. Plankton has a diurnal ebb and flow that's vertical. Rises up to the top, gets hit by UV. There's a certain amount of die off there, and then sinks down to the bottom. You'll see the results first in shallow water, a shallow fresh water.
 
 [00:47:01] Art Bell:  
 For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a very serious environmental crisis ahead. Avertible?
@@ -608,10 +614,10 @@ I find this very interesting. But what makes me wonder, if you care to comment o
 All right. Well, I think a lot of the questions are fairly obvious. We can get to Mars. I think they said in about a year and a half. Is that about right, Major?
 
 [00:48:59] Edward A. Dames:  
-That's about
+That's about right.
 
 [00:49:01] Art Bell:  
-Right. So we could get there. Presumably, if we really devoted ourselves to it, we could send men to Mars. Would you think, under the circumstances, that would not be advisable?
+So we could get there. Presumably, if we really devoted ourselves to it, we could send men to Mars. Would you think, under the circumstances, that would not be advisable?
 
 [00:49:11] Edward A. Dames:  
 I don't think it would be prudent under the without studying the problem some more.
@@ -728,7 +734,13 @@ Gentlemen.
 Where are you, sir?
 
 [01:00:03] Caller 5:  
-Paradise, California. All right. Let's say you had a top secret government project, and you had maybe a Eastern Bloc country or something that was trying to use remote viewing to discover it. Is there any psychic or remote viewing technique you can use to block the discovery of what you're working on?
+Paradise, California.
+
+[01:00:04] Art Bell:  
+All right.
+
+[01:00:07] Caller 5:  
+Let's say you had a top secret government project, and you had maybe a Eastern Bloc country or something that was trying to use remote viewing to discover it. Is there any psychic or remote viewing technique you can use to block the discovery of what you're working on?
 
 [01:00:28] Art Bell:  
 Ah, interesting question.
@@ -770,10 +782,10 @@ Okay, this is really very compelling material, and I think if somebody wanted to
 No, yes.
 
 [01:02:52] Caller 6 (Mike):  
-Major, you delineated your reasons for not investigating something like the Flight 800 incident, would be very grateful if you would consider giving just a background comment based on your own general experience in the area and your core
+Major, you delineated your reasons for not investigating something like the Flight 800 incident, would be very grateful if you would consider giving just a background comment based on your own general experience in the area and your core knowledge.
 
 [01:03:11] Edward A. Dames:  
-Knowledge. Could you could you restate that for me, please?
+Could you restate that for me, please?
 
 [01:03:14] Caller 6 (Mike):  
 Ah, what do you think happened with Flight 800? In view of the fact that 200 people, four of whom I heard say that they saw something that looked like a missile heading toward it right before it blew up.
@@ -980,10 +992,10 @@ Yeah, but suppose they're stealing your work.
 I, I'm not. Well, they wouldn't be stealing my work. They could go if they were professional remote viewers. They could go to the same collective unconscious from whence we derive our data to get the same data because this is a replicable a tool. That's why the scientific community has supported it. At least the DoD scientific community.
 
 [01:20:56] Art Bell:  
-So
+Mm-hmm.
 
-[01:20:58] Edward A. Dames:  
-Remote viewers go to the same of information, the collective unconscious, to download the same information the same way we do on the internet or any other library database.
+[01:20:57] Edward A. Dames:  
+So remote viewers go to the same source of information, the collective unconscious, to download the same information the same way we do on the internet or any other library database.
 
 [01:21:08] Art Bell:  
 All right, with regard to the tainting that he mentioned,
@@ -1058,7 +1070,7 @@ Sure they are.
 And what I wanted to know is, did he have some kind of a mechanism, a physical mechanism, some physics we don't understand yet, by which this remote viewing or other paranormal things might happen?
 
 [01:25:55] Edward A. Dames:  
-We use no equipment.
+We use no equipment, other-
 
 [01:25:58] Caller 10:  
 No, I don't mean that. I mean, what physics, or how is it that these you're able to remote view by means that we don't understand right now? What physics do we need to understand in order to understand what you're doing?
@@ -1226,7 +1238,13 @@ Would you care to tell us?
 Ah, I think I'd, I'd rather not. Ah, not only am I a simple man, but I'm a chicken.
 
 [01:36:35] Art Bell:  
-Well, I'm not a remote viewer, but I think I know what's going to happen. East of the Rockies, you're on the air with Major Ed Dames. Hi. Hello. Hi, where are you?
+Well, I'm not a remote viewer, but I think I know what's going to happen. East of the Rockies, you're on the air with Major Ed Dames. Hi.
+
+[01:36:42] Caller 12:  
+Hello.
+
+[01:36:43] Art Bell:  
+Hi, where are you?
 
 [01:36:44] Caller 12:  
 North Carolina.
@@ -1259,10 +1277,16 @@ It's extremely disturbing for me. It reminds me of the situation vis-a-vis clair
 What was Nostradamus doing?
 
 [01:39:40] Edward A. Dames:  
-I don't know what Nostradamus was doing in terms of Clairvoyant activity in terms of his mind, but we, my company is going to publish a series of reports, and I think you'll be very interested in that. Where we are, we're going to call that series of reports through his eyes, where we use modern technical remote viewing methods to take a look at the most controversial quatrains that Nostradamus put out cryptically to protect his own hide, of course. Sure, and put those in twenty first century terms and see what he was really looking at. We can do this fairly
+I don't know what Nostradamus was doing in terms of Clairvoyant activity in terms of his mind, but we, my company is going to publish a series of reports, and I think you'll be very interested in that. Where we are, we're going to call that series of reports through his eyes, where we use modern technical remote viewing methods to take a look at the most controversial quatrains that Nostradamus put out cryptically to protect his own hide, of course.
+
+[01:40:13] Art Bell:  
+Sure.
+
+[01:40:14] Edward A. Dames:  
+And put those in twenty first century terms and see what he was really looking at. We can do this fairly easily.
 
 [01:40:22] Art Bell:  
-Easily. Is there? We do live in a very different age, and you don't have to couch your results as he did in quatrains. However, are there dangers for you in this modern day and age? If not being burned at the stake physically, you can certainly be burned at the stake in the media.
+Uh-huh. Is there- We do live in a very different age, and you don't have to couch your results as he did in quatrains. However, are there dangers for you in this modern day and age? If not being burned at the stake physically, you can certainly be burned at the stake in the media.
 
 [01:40:43] Edward A. Dames:  
 Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the next year, of course, on things like the work that we're doing now will help to support that. Yes, we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
@@ -1316,7 +1340,7 @@ No, not as far as we're concerned. What we know to be true is this. The MJ12, th
 Wow. One last comment, too. You were talking earlier about the event beyond which you can't see, where you know the people's consciousness tends to change. If I remember correctly,
 
 [01:44:27] Art Bell:  
-That was a little more serious than that. It
+That was a little more serious than that.
 
 [01:44:28] Edward A. Dames:  
 It seems like more than their consciousness changes.
@@ -1436,10 +1460,10 @@ So, if I not being a virologist, for instance, I could be guided the same way th
 I take it the AMA has not embraced this method just yet.
 
 [01:54:28] Edward A. Dames:  
-No, I don't deal with the
+No, I don't deal with the AMA.
 
 [01:54:30] Art Bell:  
-AMA. I'm sure not. First-time caller line, you're on the air with Major Ed Dames. Hi.
+I'm sure not. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [01:54:35] Caller 14:  
 Hi.
@@ -1619,13 +1643,19 @@ Good question. How do you go about applying to take your course?
 We will send out. People can either write us, email us, or write to P.O. Box three seven six two, Beverly Hills, California nine zero two one two. They can write us a letter stating that they would like information about training. We'll send them a training packet to describe what training is and application procedures.
 
 [02:06:27] Art Bell:  
-All right, that's
+All right, that's PSI-
 
 [02:06:28] Edward A. Dames:  
-Okay. That's that.
+Okay. That's that. Now, time-
 
 [02:06:29] Art Bell:  
-Now wait, wait, wait, wait, wait, wait. No, that's not that. You did it too fast. They can't write that. Everybody's grabbing for a pencil. You know, half asleep. It's PSI TECH. That's P S I Tech, T E C H, P.O. Box three seven six two Beverly Hills, California. What a prestigious address, Beverly Hills, California. But you'll only be there for a few more years.
+Wait, wait, wait, wait, wait, wait.
+
+[02:06:31] Edward A. Dames:  
+Uh-huh.
+
+[02:06:31] Art Bell:  
+No, that's not that. You did it too fast. They can't write that. Everybody's grabbing for a pencil. You know, half asleep. It's PSI TECH. That's P S I Tech, T E C H, P.O. Box three seven six two Beverly Hills, California. What a prestigious address, Beverly Hills, California. But you'll only be there for a few more years.
 
 [02:06:52] Edward A. Dames:  
 A couple more years.

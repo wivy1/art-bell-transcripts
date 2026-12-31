@@ -260,10 +260,10 @@ I expect that computer systems will begin to break down in both those countries.
 Sure.
 
 [00:25:42] Gary North:  
-And the difficulty is, is that when enough people do this, and as the lines get longer, people will say, "Maybe I ought to get even a little extra out of the bank, more than I'd planned." And by the time they're at the front of the line, it's giving it all. And of course, they can't do this.
+And the difficulty is, is that when enough people do this, and as the lines get longer, people will say, "Maybe I ought to get even a little extra out of the bank, more than I'd planned." And by the time they're at the front of the line, it's "Gimme it all." And of course, they can't do this.
 
 [00:26:01] Art Bell:  
-No.
+No, of course not.
 
 [00:26:02] Gary North:  
 So there will be a shutdown of the banking system. They will simply say, "You cannot get your money out. That cannot be done. It will not be done." And they will impose emergency banking orders. At that point, you have the rationing of money. They've never done it before, but they're going to have to do it then.
@@ -1439,7 +1439,7 @@ In most cases, if you go out and start looking at the new date routines, they do
 Okay, I'm not qualified to answer this, Gary. Is-
 
 [01:52:57] Caller 7:  
-Well, there's another thing. Gary made a comment about the criminal justice system and our.
+And, well, there's another thing. Gary made a comment about the criminal justice system and our-
 
 [01:53:00] Art Bell:  
 Okay, but one thing at a time.

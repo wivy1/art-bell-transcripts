@@ -1295,7 +1295,13 @@ And I don't know if anybody's ever compiled any statistics to see who has the mo
 Well-
 
 [02:15:30] Pat Fregia:  
-I think they differ, Art. Women tend to have more romantic type of dreams, where men tend to have more physically descriptive type of dreams. Can we put it that way?
+I think they differ, Art. Women tend to have more romantic type of dreams-
+
+[02:15:35] Jim Fregia:  
+Yes.
+
+[02:15:36] Pat Fregia:  
+Where men tend to have more physically descriptive type of dreams. Can we put it that way?
 
 [02:15:41] Art Bell:  
 Yes, we may. In fact, if we look at the popular marketplaces of the media, movies, books. Most frequently, women are sold romantic novels, and men go for the penthouse. That's exactly right. By the way, I'm going to have Bob Guccione on my show on Tuesday. Now that you mention it, Wildcard Line, you're on the air with the Dream Team. Hello.
@@ -1625,7 +1631,13 @@ That's correct. You have to resolve the problem.
 All right, first-time caller line. You're on the air with the Dream Team. Hi.
 
 [02:38:34] Caller 10:  
-Okay. Hello. Hello. Hello. I'll tell you what. I wanted to find out about a dream that I had quite some time ago. Now, I normally don't dream, as I know about it. I don't know anything about it. But I had this cute dream. I went into a theater and they were having a stage show, and I sat down in the front row seat, and on the apron, out from the came a goldfish about 2 feet tall, on his tail, and he had his black silk top hat and a little black cane, and he did a tap dance in the spotlight and went off.
+Okay. Hello.
+
+[02:38:35] Art Bell:  
+Hello.
+
+[02:38:36] Caller 10:  
+Hello. I'll tell you what. I wanted to find out about a dream that I had quite some time ago. Now, I normally don't dream, as I know about it. I don't know anything about it. But I had this cute dream. I went into a theater and they were having a stage show, and I sat down in the front row seat, and on the apron, out from the came a goldfish about 2 feet tall, on his tail, and he had his black silk top hat and a little black cane, and he did a tap dance in the spotlight and went off.
 
 [02:39:12] Art Bell:  
 Where are you calling from?

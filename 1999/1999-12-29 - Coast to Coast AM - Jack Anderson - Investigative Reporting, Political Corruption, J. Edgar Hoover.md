@@ -396,7 +396,7 @@ He very foolishly responded to it. It was he would have been wiser to keep his m
 What year was that?
 
 [00:47:15] Jack Anderson:  
-Oh, boy, I'm bad on years, but this was. I don't remember. It was in. It was near the end of his term. It was the beginning of the end for him because I when I got away with criticizing, with condemning, with denouncing J. Edgar Hoover, and I found out a number of other things. Following him around, I discovered that he had, for example, five bulletproof limousines, and that he would, in spite of the fact that he was riding in a bulletproof limousine, he would duck down and prop his hand up at the other end, and I concluded that he was also like the Wizard of Oz.
+Oh, boy, I'm bad on years, but this was. I don't remember. It was in. It was near the end of his term. It was the beginning of the end for him because I when I got away with criticizing, with condemning, with denouncing J. Edgar Hoover, and I found out a number of other things. Following him around, I discovered that he had, for example, five bulletproof limousines, and that he would, in spite of the fact that he was riding in a bulletproof limousine, he would duck down and prop his hand up at the other end, and I concluded that he was also like the Wizard of Oz. He- he was-
 
 [00:48:04] Art Bell:  
 Oh, maybe he had reason to be doing that. In other words, maybe he knew that he'd be killed given the first real opportunity.

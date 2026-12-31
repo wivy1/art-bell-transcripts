@@ -234,14 +234,20 @@ Okay, I've got a friend, Doctor Albert Taylor. You probably know that name, don'
 [00:32:41] Nicole Sebastian:  
 No, actually, I don't.
 
+[00:32:42] Art Bell:  
+Oh, you don't?
+
 [00:32:43] Michael Sebastian:  
 No, I'm not. No, not familiar.
+
+[00:32:44] Nicole Sebastian:  
+Okay.
 
 [00:32:45] Art Bell:  
 Well, he wrote a book called Soul Traveler.
 
 [00:32:48] Michael Sebastian:  
-Hello.
+Oh, okay.
 
 [00:32:48] Art Bell:  
 And it is instruction on how to actually leave your body, go and visit the location of your choice, obtain, I don't know visual or audio proof of where you were. Come back and prove to yourself that you actually were in this place you flew to. Do you think that's possible to leave your body and to actually go where you want?
@@ -517,10 +523,10 @@ That's right. Ignorance is bliss. At some point.
 Boy. Okay. So all of that can happen, and it can happen unintentionally, and that brings us to an astral entity. Now, and to me, an astral entity sounds different than somebody unintentionally doing something to you, somebody's soul traveling, or any of the rest of that. An astral entity, or the name, to me, would imply an entity that is not, or was not, or never has been a human being, and lives in another dimension and is not, not, not at all human. Would that be right or wrong?
 
 [00:56:48] Michael Sebastian:  
-Yeah.
+It-
 
 [00:56:48] Nicole Sebastian:  
-Go ahead, Michael.
+Yeah, go ahead, Michael.
 
 [00:56:50] Michael Sebastian:  
 Yeah, it would be. It's yes and no. It would be. It would be right in the sense that, in this case, talking about it, it would be an entity that does not have a physical body here, and we call that an astral entity. Although we all have astral bodies when we're physically incarnated, we also have an astral body, and we need one. We all need one, or we couldn't be here. But at the same time, an astral entity is usually someone who was here before and died, or as we say, translated, because you just translate the energy, and they're living in the astral plane and they're wanting to get back. And I think Nicole's got a good story.
@@ -528,19 +534,22 @@ Yeah, it would be. It's yes and no. It would be. It would be right in the sense 
 [00:57:30] Nicole Sebastian:  
 Oh, do I ever! Oh my my! And this is like present-oriented story I'm going to share with you and your listeners right now.
 
-[00:57:36] Michael Sebastian:  
-Well, it was the night before-
+[00:57:36] Art Bell:  
+Well, it's the night before Halloween, right?
 
-[00:57:38] Art Bell:  
-Halloween, right?
+[00:57:37] Nicole Sebastian:  
+Which-
 
 [00:57:39] Michael Sebastian:  
 That's right.
 
 [00:57:40] Nicole Sebastian:  
-Yeah. Devils.
+Yeah.
 
-[00:57:41] Michael Sebastian:  
+[00:57:40] Michael Sebastian:  
+Devil's-
+
+[00:57:41] Art Bell:  
 So go ahead.
 
 [00:57:42] Nicole Sebastian:  
@@ -1331,16 +1340,22 @@ All right. Anything else we should cover before beginning to speak with the peop
 I think we're ready for the peoples, aren't we?
 
 [02:11:51] Michael Sebastian:  
-Yeah, sure. Bring on the peoples.
+Yeah, sure.
+
+[02:11:51] Nicole Sebastian:  
+Yeah.
+
+[02:11:52] Michael Sebastian:  
+Bring on the peoples.
 
 [02:11:53] Art Bell:  
-Here comes.
+Here come-
 
 [02:11:53] Nicole Sebastian:  
-Have their say.
+Let them have their say.
 
 [02:11:55] Art Bell:  
-Here, okay, good. Here they come, and we'll begin in Oklahoma with Daniel. You're on with the Dream Team, Daniel.
+Here- Yeah, okay, good. Here they come, and we'll begin in Oklahoma with Daniel. You're on with the Dream Team, Daniel.
 
 [02:12:03] Caller 1 (Daniel):  
 Roswells to you, and many more Area 51s.
@@ -1727,25 +1742,40 @@ There's a mechanism that shuts us down, and that mechanism is still on because y
 Now, when I get this, my heart gets really, really fast. I keep thinking that I'm diabetic. Could I have any physical problems from being so scared from this?
 
 [02:39:12] Art Bell:  
-No,
+Sure.
 
 [02:39:12] Michael Sebastian:  
-You shouldn't. Really,
+No, you shouldn't. In terms of-
 
 [02:39:14] Art Bell:  
-I just said sure.
+Really? I'd have said sure.
 
-[02:39:16] Caller 8 (Tammy):  
-Well, I was saying,
+[02:39:16] Nicole Sebastian:  
+Well, I was gonna ask,
+
+[02:39:16] Art Bell:  
+I thought-
 
 [02:39:17] Nicole Sebastian:  
 Are you diabetic?
 
 [02:39:20] Caller 8 (Tammy):  
-Yes, I am diabetic, but I mean that doesn't really have a lot to do with it. But
+Yes, I am diabetic, but I mean that-
+
+[02:39:22] Nicole Sebastian:  
+Oh, well-
+
+[02:39:22] Caller 8 (Tammy):  
+That doesn't really have a lot to do with it. But-
 
 [02:39:24] Nicole Sebastian:  
-Well, I know what I was going to say. What I was going to say, though, is is definitely. I mean, everything's connected, so you should certainly be monitoring your blood sugar. You know.
+Well-
+
+[02:39:25] Caller 8 (Tammy):  
+Higher risk for strokes and heart attacks.
+
+[02:39:25] Nicole Sebastian:  
+Well, no, what I was going to say- What I was going to say, though, is is definitely. I mean, everything's connected, so you should certainly be monitoring your blood sugar. You know.
 
 [02:39:36] Caller 8 (Tammy):  
 Yeah, I do.
@@ -1759,8 +1789,11 @@ Right? That's what I was wondering. Yeah, it's really scary. I've tried to talk 
 [02:39:59] Michael Sebastian:  
 Yeah, the thing is to relax. If you can remember to relax, Tammy, when this occurs, even if you can't remember to HU, if you'll just relax and go, "Oh, okay, surrender to it," you'll come right out of it. And it's because you're not fully back in your body as an energy form yet. So,
 
+[02:40:17] Caller 8 (Tammy):  
+Right.
+
 [02:40:18] Art Bell:  
-Tammy, Tammy, try the HU. Let me know how that works for you.
+Tammy, Tammy, try it, try the HU. Let me know how that works for you.
 
 [02:40:21] Caller 8 (Tammy):  
 I sure will. I just I hope to God I prayed to him and told him never let that happen to me again. But at night time when I go to bed, it's something that really scares me.
@@ -1898,7 +1931,7 @@ Yeah, it sounds like remote viewing to me.
 Remote viewing is very closely parallel.
 
 [02:49:25] Art Bell:  
-I'm looking around right now very carefully, and I want to remind everybody I'm armed. Yeah, yeah, yeah, yeah. Some of this stuff, like I said earlier, you can't unhear. Let's go to Kentucky and Jason.
+I'm looking around right now very carefully, and I want to remind everybody I'm armed. Ay yi yi yi yi. Some of this stuff, like I said earlier, you can't unhear. Let's go to Kentucky and Jason.
 
 [02:49:44] Caller 13 (Jason):  
 Yeah, well, it's me here. I am a long haul truck driver.

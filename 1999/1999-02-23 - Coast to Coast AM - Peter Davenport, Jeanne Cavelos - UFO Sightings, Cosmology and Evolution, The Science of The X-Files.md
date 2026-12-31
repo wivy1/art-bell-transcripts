@@ -190,13 +190,28 @@ Wonderful little town. Those mountains are very, very steep, and this object app
 Then you've got his wife on tape.
 
 [00:18:46] Peter Davenport:  
-Yeah, I have his wife who reports about the same thing. Let me play it. I think
+Yeah, I have his wife who-
+
+[00:18:48] Art Bell:  
+That's good.
+
+[00:18:48] Peter Davenport:  
+Reports about the same thing. Let me play it. I think it's about a-
 
 [00:18:50] Art Bell:  
 Yeah. Please go right ahead.
 
 [00:18:51] Peter Davenport:  
-Back to back. Here we go. Here's the wife.
+Minute-long cut.
+
+[00:18:51] Art Bell:  
+Back to back.
+
+[00:18:52] Peter Davenport:  
+Here we go.
+
+[00:18:53] Art Bell:  
+Here's the wife.
 
 [00:18:56] Unknown Speaker 4 (recording):  
 It was maybe a star dying because it was kind of blinking from a distance. Then I looked and I waited a little bit and then I saw like lightning. So we got out of bed and looked at that. Then we saw these like two headlights coming through the. It was kind of foggy around it, and then they kept coming over, like you said, across two daughters' houses and then over by us. And we went out. There was nope, and it was big, very colorful, but the lights were really bright. And the blue and the red, especially the two like the headlights. They were quite bright, real bright.
@@ -365,7 +380,10 @@ Pardon me.
 Rolling Stones junkie.
 
 [00:43:42] Caller 1 (Paula):  
-Yeah, I love them. They're great. They're great. Anyways, what was your question? Ask him if you think that the millennium is going to be the world's end, and how is it going to if it is? How?
+Yeah, I love them. They're great. They're great. Anyways, what was your question?
+
+[00:43:46] Unknown Speaker 7:  
+Ask him if he thinks that the millennium is going to be the world's end, and how is it going to- if it is, how?
 
 [00:43:52] Art Bell:  
 No, the millennium is not going to be the world's end.
@@ -953,7 +971,13 @@ Great.
 And I think as long as we remain human beings and we don't, you know, evolve into something else. That we're going to have this danger because human beings, by nature, you know, are hunters. We're violent people. We're competitors, and so that danger, I think, is never going to go away as long as we are who we are.
 
 [02:08:31] Art Bell:  
-And will get greater as technology. So then, what chance? Being brutally honest, intellectually, then what chance do we have, or is it just a matter of when?
+And will get greater as technology-
+
+[02:08:33] Jeanne Cavelos:  
+Yeah.
+
+[02:08:35] Art Bell:  
+So then, what chance? Being brutally honest, intellectually, then what chance do we have, or is it just a matter of when?
 
 [02:08:46] Jeanne Cavelos:  
 Well, the other thing that humans have besides all this negative, destructive stuff is we have the desire to survive.
@@ -1085,13 +1109,13 @@ From so then, really, from a purely scientific point of view, pure science would
 Yes, yes, that the strongest would survive. You know, I have to tell you that I was thinking about your earlier question on whether there might have been intervention in evolution.
 
 [02:20:44] Art Bell:  
-Still weighing on you, is it?
+Still weighing on you, is it? Yes?
 
 [02:20:46] Jeanne Cavelos:  
-Yes, still weighing on me, and I realize there actually is evidence that you could look at in that light.
+It's still weighing on me, and I realize there actually is evidence that you could look at in that light.
 
 [02:20:51] Art Bell:  
-Yeah, there is. Yeah,
+Yes, there is. Yeah, there is, yeah.
 
 [02:20:53] Jeanne Cavelos:  
 Yeah. In the '70s, two scientists, Stephen Jay Gould and Niles Eldredge were very troubled by the fact that in the fossil record, what they would find is not the slow, gradual evolution from one species to another over tens of thousands of years, which is what the standard theory of Darwin tells us. Instead, they would find a species whose bones seem to remain the same for a long, long period of time, and then in a very short period of time, maybe about 1,000 years, would suddenly evolve into a new species.
@@ -1546,10 +1570,10 @@ Directly back now to Jeanne Cavelos, and Jeanne, somebody writes about punctuate
 Well, I have to say that the creators of punctuated equilibrium would be very unhappy with that.
 
 [03:32:03] Art Bell:  
-They would like that
+They wouldn't like that, huh?
 
-[03:32:05] Jeanne Cavelos:  
-Because they feel that you know, while that that would be a miracle, that their theory is actually Practical and can occur without any sort of miraculous mutations. Just random mutations occurring very often. I think what their theory reflects really is that mutations occur much more often than we think and much more radically than we think. And so, if the new environment is favorable to those mutations, that those organisms will survive and reproduce.
+[03:32:04] Jeanne Cavelos:  
+Comparison, because they feel that you know, while that that would be a miracle, that their theory is actually Practical and can occur without any sort of miraculous mutations. Just random mutations occurring very often. I think what their theory reflects really is that mutations occur much more often than we think and much more radically than we think. And so, if the new environment is favorable to those mutations, that those organisms will survive and reproduce.
 
 [03:32:47] Art Bell:  
 Try and imagine socially, just for the fun of it, what would occur if- I mean, right now on Earth, we kill each other because of differences in religion, skin color, ethnicity, whatever-we kill each other for all these reasons. Because my God's better than your God, or whatever. If humans were to begin to mutate, wouldn't we surely kill each other off in the process?

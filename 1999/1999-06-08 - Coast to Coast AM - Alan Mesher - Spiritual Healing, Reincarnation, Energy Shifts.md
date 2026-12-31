@@ -1582,7 +1582,7 @@ She's a healer. You remember out in the desert?
 You're welcome.
 
 [02:15:01] Art Bell:  
-I was hoping that you-
+I was hoping that you had seen-
 
 [02:15:02] Alan Mesher:  
 You owe me dinner for that one, Art.
@@ -2157,7 +2157,13 @@ Anyway, there's a song that you're playing when you're coming in and out. It's t
 Yes.
 
 [03:05:54] Caller 16 (Zach):  
-I've been dying to get the CD. Can you let me know what that is?
+I've been dying to get the CD.
+
+[03:05:56] Art Bell:  
+Hmm?
+
+[03:05:57] Caller 16 (Zach):  
+Can you let me know what that is?
 
 [03:05:58] Art Bell:  
 No, it's a secret. No, it's Loreena McKennitt.
@@ -2356,7 +2362,7 @@ Never leave your radio on. Never, never, never. Makes you sound very confused on
 Okay, that's better.
 
 [03:24:21] Art Bell:  
-Wrestler was-
+Wrestler was going to die.
 
 [03:24:21] Caller 20:  
 Anyways, it really scared me, and a little bit before that, and then after that. Hello?
@@ -2524,7 +2530,13 @@ Yep.
 The same type of thing, puncture wounds, and you know, not blood detected.
 
 [03:28:01] Art Bell:  
-That's right. Well, that's what they're getting in North Carolina. Dogs dead with puncture wounds in their necks. Now, I wonder what would do that?
+That's right. Well, that's what they're getting in North Carolina. Dogs dead with puncture wounds in their necks.
+
+[03:28:06] Caller 21:  
+Mm-hmm.
+
+[03:28:07] Art Bell:  
+Now, I wonder what would do that?
 
 [03:28:08] Caller 21:  
 Ah, who knows?

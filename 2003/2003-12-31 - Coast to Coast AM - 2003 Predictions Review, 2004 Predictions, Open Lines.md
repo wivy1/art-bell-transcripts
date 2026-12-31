@@ -1753,7 +1753,7 @@ No. What? What? Is something a little more clandestine than that?
 What? What?
 
 [01:09:45] Caller 25:  
-Well, actually, this will be for one of the three banks that I'm talking about. This will be the third time in the last 15 years that this has been done, and it's not an accident. Basically, it's a
+Well, actually, this will be for one of the three banks that I'm talking about. This will be the third time in the last 15 years that this has been done, and it's not an accident. Basically, it's a... it is a
 
 [01:09:59] Art Bell:  
 Spill it, sir. Spill it.
@@ -2491,16 +2491,16 @@ Yes,
 It is.
 
 [01:39:53] Caller 33 (Colleen):  
-It was amazing the effect it had on like these coasts of Canada or central Canada. Huge impact on the small towns.
+It was amazing the effect it had on like the East Coast of Canada or central Canada. Huge impact on the small towns.
 
 [01:39:59] Art Bell:  
-It was
+It wasn't
 
 [01:40:00] Caller 33 (Colleen):  
 All the clinics even here in British Columbia.
 
 [01:40:02] Art Bell:  
-And it was not well. Of course, that's where it really impacted. But even here in the United States, it was big, big news. I mean, nobody knew what it was going to do, and it could have been obviously could have been an epidemic. So if there were to be a change in the strain, the world could be in dire straits and danger, indeed.
+Hon, it was not... Well, of course, that's where it really impacted. But even here in the United States, it was big, big news. I mean, nobody knew what it was going to do, and it could have been obviously could have been an epidemic. So if there were to be a change in the strain, the world could be in dire straits and danger, indeed.
 
 [01:40:23] Caller 33 (Colleen):  
 And that is what sort of came to me. If you're wondering like what my prediction is, is that it's not something I would hope in any stretch of the imagination, and it's almost scary to say, but you wonder if that is what's coming.
@@ -2833,10 +2833,16 @@ An agent that works for the CIA.
 Yes. How was that accepted?
 
 [01:56:46] Caller 40 (Jordan):  
-Well, they're actually close friends of mine, so they accepted it pretty well, and they wrote, they sent a memo to the agency, and they said they know it is a psychic phenomenon, but the CIA has worked with that a lot in the past. So they actually
+Well, they're actually close friends of mine, so they accepted it pretty well, and they wrote, they sent a memo to the agency, and they said they know it is a psychic phenomenon, but the CIA has worked with that a lot in the past.
+
+[01:57:00] Art Bell:  
+Yeah.
+
+[01:57:00] Caller 40 (Jordan):  
+So they actually take it pretty seriously.
 
 [01:57:01] Art Bell:  
-Maybe, yeah, they may be doing officially even a lot more of it than they're admitting right now, because they did admit they had the 20-year remote viewers program. They did admit that, you know, all the millions spent on that. So yeah, I'm sure they've never given up on pursuing intuitives.
+Maybe, maybe, yeah, they may be doing officially even a lot more of it than they're admitting right now, because they did admit they had the 20-year remote viewers program. They did admit that, you know, all the millions spent on that. So yeah, I'm sure they've never given up on pursuing intuitives.
 
 [01:57:22] Caller 40 (Jordan):  
 And there's something else I wanted to add about that, that convinced me to call you, and I can't believe I got through, so it must be synchronicity, but
@@ -3193,7 +3199,13 @@ Hi, how are you tonight?
 I'm very well. What is your first name?
 
 [02:15:56] Caller 46 (Gretchen):  
-Gretchen. I'm calling from San Bernardino.
+Gretchen.
+
+[02:15:57] Art Bell:  
+And?
+
+[02:15:58] Caller 46 (Gretchen):  
+I'm calling from San Bernardino.
 
 [02:15:59] Art Bell:  
 Thank you.
@@ -3592,13 +3604,19 @@ Yeah.
 Ah, well, first let me ask: Do you know exactly on a year where in a term, a presidential term, a president or vice president has to serve into to be considered, you know, for his pension for that year?
 
 [02:31:13] Art Bell:  
-No, I really don't. I would think that maybe
+No, I really don't. I would think that
 
 [02:31:18] Caller 56 (John):  
-Like the two-year point, or
+Maybe like the two-year point or something?
 
 [02:31:20] Art Bell:  
-You know, I really, I mean, officially, I would have no way of knowing. A president is either usually going to serve out a term; it's always been the case, or they die unexpectedly, or they're assassinated, or you know, all kinds of things happen. But I don't think there's ever been an issue of tenure.
+You know, I really, I mean, officially, I would have no way of knowing.
+
+[02:31:24] Caller 56 (John):  
+Okay. Well,
+
+[02:31:25] Art Bell:  
+A president is either usually going to serve out a term; it's always been the case, or they die unexpectedly, or they're assassinated, or you know, all kinds of things happen. But I don't think there's ever been an issue of tenure.
 
 [02:31:38] Caller 56 (John):  
 Yeah, I thought there was like some kind of point cutoff point where you had to be.

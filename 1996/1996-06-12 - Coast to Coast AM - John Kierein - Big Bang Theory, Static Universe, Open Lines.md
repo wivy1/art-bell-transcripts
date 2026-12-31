@@ -110,7 +110,7 @@ And the data didn't agree with it. And so he says, I think there's some unknown 
 Did-
 
 [00:15:11] John Kierein:  
-Even though he wrote the book and and paid the discovery and his credit with discovering the Big Bang he didn't believe in it himself.
+Even though he wrote the book and and paid the discovery and is credited with discovering the Big Bang, he didn't believe in it himself.
 
 [00:15:18] Art Bell:  
 All right, this is going to be a dumb question, but does the Big Bang theory embrace the concept that there was this dense ball of something or another and nothing then other than total empty space prior to the Big Bang, just space?
@@ -185,13 +185,13 @@ Back now to John Kierein. John, welcome back. And where were we?
 Well, I was describing Grote Reber's remarkable measurements that he made at these extremely long wavelengths, longer than anybody else had ever made. And he had built this very large antenna farm down in Tasmania to make these measurements, and he discovered that the night sky was extremely bright, except along the Milky Way and at the center of the galaxy, where there were dim spots. So obviously, this bright radiation that he was measuring was coming from outside the galaxy, and the galaxy was absorbing this radiation.
 
 [00:25:40] John Kierein:  
-And this really puzzled him because this radiation was really very bright, much brighter than the so-called three-degree Kelvin background that people measure at microwave frequencies or wavelengths. It was, if you wanted to consider it to be a black body like these guys like to think of as being the remnants of the Big Bang, this temperature would have been like 50 million degrees instead of just three degrees above absolute zero. So
+And this really puzzled him because this radiation was really very bright, much brighter than the so-called three-degree Kelvin background that people measure at microwave frequencies or wavelengths. It was, if you wanted to consider it to be a black body like these guys like to think of as being the remnants of the Big Bang, this temperature would have been like 50 million degrees instead of just three degrees above absolute zero.
 
 [00:26:03] Art Bell:  
-He
+Hmm.
 
 [00:26:05] John Kierein:  
-He had some tough explaining to do to explain where this came from. And then he finally came to the conclusion that there had to be electrons between the galaxies that were giving off this radiation, and somehow or other they were picking up this radiation from someplace and picking up this energy in order to do this radiation from someplace, and he came to the conclusion, the same as I had done, from an entirely different aspect, that it must be the Compton effect that was causing this. That that light from distant galaxies was losing energy to these electrons, and the electrons were then sort of heated up a little bit, and were radiating at these low frequencies and causing his radiation. So I wasn't the only one who was saying that the Compton effect was causing the red shift, and we came about it from entirely two different problems that we were trying to solve.
+So he had some tough explaining to do to explain where this came from. And then he finally came to the conclusion that there had to be electrons between the galaxies that were giving off this radiation, and somehow or other they were picking up this radiation from someplace and picking up this energy in order to do this radiation from someplace, and he came to the conclusion, the same as I had done, from an entirely different aspect, that it must be the Compton effect that was causing this. That that light from distant galaxies was losing energy to these electrons, and the electrons were then sort of heated up a little bit, and were radiating at these low frequencies and causing his radiation. So I wasn't the only one who was saying that the Compton effect was causing the red shift, and we came about it from entirely two different problems that we were trying to solve.
 
 [00:26:57] Art Bell:  
 Would a static universe embrace the theory that things go on forever?
@@ -275,10 +275,10 @@ Well, no, I think it does because you know what this really says is that there's
 All right, John. I've been reading over the internet and haven't been talking about it too much about the results, some rather surprising and shocking and unexpected from the tethered satellite experiment. And I would think that that experiment would have some value in underscoring what you're telling us this morning. Would that be true?
 
 [00:39:44] John Kierein:  
-Well, it might. As a matter of fact, it turns out that one of the aerospace programs I worked on was a program that was called CRRES. I was the system engineering manager on that. CRRES stood for the Combined Release and Radiation Effects Satellite. We had some very long booms on that, about 100 meters from tip to tip, not anywhere near as long as the tethered satellite was, which was 19 kilometers or so long. And we experienced some discharges on our spacecraft that were sort of unexplained, and it may be that they were picking up some of this. You know, they were acting like antennas for this long wavelength radiation.
+Well, it might. As a matter of fact, it turns out that one of the aerospace programs I worked on was a program that was called CRRES. I was the system engineering manager on that. CRRES stood for the Combined Release and Radiation Effects Satellite. We had some very long booms on that, about 100 meters from tip to tip, not anywhere near as long as the tethered satellite was, which was 19 kilometers or so long. And we experienced some discharges on our spacecraft that were sort of unexplained, and it may be that they were picking up some of this. You know, they were acting like antennas for this long wavelength radiation or something.
 
 [00:40:21] Art Bell:  
-Exactly,
+Exactly.
 
 [00:40:22] John Kierein:  
 Could very well have been. And the tether. Some of our scientists on the CRRES program got interested in this upward shooting lightning, the so-called red sprites and blue jets.
@@ -596,7 +596,7 @@ Well, there could be some associated with it, but most of these electron clouds 
 [01:04:31] Art Bell:  
 All right, we've got to hold it there, caller. Thank you.
 
-[01:04:34] John Kierein:  
+[01:04:34] Caller 6 (Mark):  
 Thank you.
 
 [01:04:34] Art Bell:  
@@ -1059,10 +1059,10 @@ Oh God, I wish I could. I have to go down to the library here. I'm not one of yo
 Well, listen, compu—oh, well, listen, uh, thank you for the call. Computers are coming way down, way down in cost, and I think you'll find, if you look around, even if you're not buying something new, that you can get a computer at an extremely, a reasonable rate these days. Even if you've got to buy a secondhand one, it'll work fine. And the latest stats show that one third of all U.S. homes now have computers. Can you imagine that? A third of all U.S. homes now have computers. That is remarkable. So once again, if you want to see a full scientific preliminary report, electron scanning photographs of the material, the spectrography charts, the scientific explanation for what was examined, how it was done, how the science was done, it's all up there on my web page now. The very, very interesting material is the bismuth magnesium layered materials that some scientists are now speculating could indeed have been actual energy gathering devices on the skin of a spacecraft, and the physicist that I just had on agreed that indeed that is in the realm. Very, very, very interesting. And by the way, though we are still checking, nobody that we have been able to find manufactures or has manufactured the a particular combination of bismuth magnesium that is claimed to be the skin of this spacecraft. Anyway, you go up to the web page, take a look, decide for yourself. East of the Rockies, you're on the air. Hi.
 
 [01:51:20] Caller 18:  
-Hi, Art. First-time caller, but too cheap for the-
+Hi, Art. First-time caller, but too cheap for the first-time caller line.
 
 [01:51:25] Art Bell:  
-Where are you?
+That's fine. Where are you?
 
 [01:51:26] Caller 18:  
 I'm in Winchester, Tennessee. It's a little town about 45 north, 45 miles north of Huntsville, Alabama.

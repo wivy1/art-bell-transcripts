@@ -1474,7 +1474,19 @@ You know the part of the ad that kills me when they run ads for that is only cer
 I got news for you. I can send you all the information on the training that they give, and of course, the training is on $4 a minute, and keep them on for as long as you can, not more than 45 minutes because it runs. And let them do the talking.
 
 [01:41:18] Art Bell:  
-So, in other words, they give away all the clues the psychic, in quotes, uses to. I see.
+So, in other words, they give away all the clues
+
+[01:41:22] Joseph DeLouise:  
+Right, right.
+
+[01:41:22] Art Bell:  
+The psychic, in quotes, uses
+
+[01:41:24] Joseph DeLouise:  
+Right.
+
+[01:41:24] Art Bell:  
+To- Yeah, I see.
 
 [01:41:25] Joseph DeLouise:  
 And how many times do you hear the girl says, "Oh my God," she says, "I was going to get married."
@@ -2766,6 +2778,9 @@ Yeah, that's true.
 [02:38:08] Joseph DeLouise:  
 Why don't you try playing dice?
 
+[02:38:12] Caller 16:  
+Probably go broke.
+
 [02:38:13] Art Bell:  
 He's got a good point. Give it a shot.
 
@@ -3193,19 +3208,16 @@ Right. Now what happens is when they fall asleep, they can't intellectualize tha
 Oh yeah.
 
 [02:53:48] Joseph DeLouise:  
-Sure, because they believe it.
-
-[02:53:50] Art Bell:  
-It's there.
+Sure, because they believe it. It's there.
 
 [02:53:52] Art Bell:  
 So, I guess that's where we'll leave it. You know, we're out of time, but Joseph, it really has been a giant pleasure having you on the program. And is there any way for people to contact you?
 
 [02:54:03] Joseph DeLouise:  
-Yeah, I'm looking. Well, let me put it this way, because I really don't like to give personal readings, but I do have a little pamphlet put together. It's called "It's All in Your Mind," and I can make a couple of hundred copies or whatever, and I can mail them out. If they send me a self, what is it, a self-addressed stamped envelope.
+Yeah, I'm looking. Well, let me put it this way, because I really don't like to give personal readings, but I do have a little pamphlet put together. It's called "It's All in Your Mind," and I can make a couple of hundred copies or whatever, and I can mail them out. If they send me a self, what is it, a self-addressed envelope?
 
 [02:54:22] Art Bell:  
-So, in other words, you're not asking for any money. Just send a self-addressed stamped envelope.
+Self-addressed stamped envelope. So, in other words, you're not asking for any money. Just send a self-addressed stamped envelope.
 
 [02:54:26] Joseph DeLouise:  
 Right. And make sure they put the new stamp on.

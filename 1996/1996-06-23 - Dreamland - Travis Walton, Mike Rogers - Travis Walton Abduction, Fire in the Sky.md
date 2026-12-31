@@ -179,7 +179,13 @@ Well, we don't know what it was that came from it. We know what it looked like.
 Okay.
 
 [00:08:18] Mike Rogers:  
-For myself personally, all I saw was a blinding light because I turned away just at that moment, just the second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was, it was, it was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and the sound that it made got more powerful to the extent that it was shaking the truck and and you know you just created a building of apprehension to that. Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turned my head back around, and Travis was flying through the air. The other guys that were there have all described. Everybody saw it except for me. The thing that hit him, actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame, or a bolt of lightning, or-
+For myself personally, all I saw was a blinding light because I turned away just at that moment, just the second before that, I turned away to start the truck back up because I was feeling great apprehension. This thing was moving. It was, it was, it was. Its momentum was gaining speed, so to speak. Even though it didn't leave the spot it was in, it kind of it made slight motions within the same space it was in, and the sound that it made got more powerful to the extent that it was shaking the truck, and you know, you just created building apprehension.
+
+[00:08:49] Travis Walton:  
+Yeah, there was a tremendous sound to that.
+
+[00:08:52] Mike Rogers:  
+Yes, and I turned the truck back on, and just as I turned the key on, I see this blinding flash of light in front of the truck, and I turned my head back around, and Travis was flying through the air. The other guys that were there have all described. Everybody saw it except for me. The thing that hit him, actually, and they've described it in various ways. For lack of better words, it's been called like a long blue flame, or a bolt of lightning, or-
 
 [00:09:17] Travis Walton:  
 Yeah, Dwayne Smith described it as a bolt of lightning.
@@ -455,10 +461,16 @@ All right. Well, that's a small. How big was the town? How many people?
 At that time, about 3,000, I think.
 
 [00:31:19] Art Bell:  
-Three less.
+3,000.
+
+[00:31:19] Travis Walton:  
+Or less, yeah.
+
+[00:31:20] Art Bell:  
+Yeah.
 
 [00:31:20] Mike Rogers:  
-Yeah. Fewer less.
+Yeah, or less.
 
 [00:31:21] Art Bell:  
 So everybody knows everybody's business. Pretty much. Yeah. Anyway, yeah.
@@ -506,10 +518,10 @@ And the light was not very far above me, and the ceiling was just beyond that. T
 Right?
 
 [00:33:05] Travis Walton:  
-And you know, I don't know really what it was that made me conclude that I was in a hospital at first, because I, you know, at first I couldn't even focus my eyes all that well, and you know, this light was even though it wasn't all that bright, my eyes couldn't take it. And but for some reason, I thought that at first. And no,
+And you know, I don't know really what it was that made me conclude that I was in a hospital at first, because I, you know, at first I couldn't even focus my eyes all that well, and you know, this light was even though it wasn't all that bright, my eyes couldn't take it. And but for some reason, I thought that at first. And, uh, maybe-
 
 [00:33:23] Art Bell:  
-That that would be a natural conclusion. The brain would jump to if you were in a place where there was a light right above you. You knew you had been injured somehow. You'd figure in a hospital, sure.
+No, that would be a natural conclusion the brain would jump to if you were in a place where there was a light right above you. You knew you had been injured somehow. You'd figure in a hospital, sure.
 
 [00:33:32] Travis Walton:  
 Yeah, you know, maybe there was some odor that I didn't register consciously. But anyway, you know, when I finally got clear enough to where I could see, I saw these creatures standing over me, and I just, I just went nuts. I just went hysterical immediately.
@@ -560,10 +572,10 @@ I was trying to stay facing to them, and they started towards me. And when I bum
 Sure.
 
 [00:36:00] Travis Walton:  
-There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of escaping.
+There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of escaping. So-
 
 [00:36:46] Art Bell:  
-Were these short, Travis, or were they tall, or a combination? There.
+Were these short, Travis, or were they tall, or a combination there?
 
 [00:36:51] Travis Walton:  
 Well, they were they were small. They were very small. All of them were about the same size, around 4 foot.
@@ -620,10 +632,10 @@ Because I felt like I was in pretty bad shape. I was struggling to catch my brea
 So you went down a hall.
 
 [00:38:44] Travis Walton:  
-Yeah, and you know, this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them, may be getting me into something worse, and it was just kind of this panic. I was torn in many ways, you know. But I just kind of lost it there for a minute and took off running. And I went even went past an open doorway. I don't know what was in there. And oh,
+Yeah, and you know, this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them, may be getting me into something worse, and it was just kind of this panic. I was torn in many ways, you know. But I just kind of lost it there for a minute and took off running. And I even went past an open doorway. I don't know what was in there. And, uh-
 
 [00:39:20] Art Bell:  
-All right, you two hold on right there. We'll pick it up right at that point. We're headed to the bottom of the hour. My guests, Mike Rogers, Travis Walton. Their movie was Fire in the Sky, but more to the point, they've got a book, and we'll tell you how to get it. Their book is called Fire in the Sky: The Walton Experience. It's almost 400 pages, and it's very, very well documented, as this entire case is.
+Oh. All right, you two hold on right there. We'll pick it up right at that point. We're headed to the bottom of the hour. My guests, Mike Rogers, Travis Walton. Their movie was Fire in the Sky, but more to the point, they've got a book, and we'll tell you how to get it. Their book is called Fire in the Sky: The Walton Experience. It's almost 400 pages, and it's very, very well documented, as this entire case is.
 
 [00:41:43] Art Bell:  
 Back to my guests Travis Walton, Mike Rogers. Before we resume the story in the corridor of the ship or whatever it was, I would like you all to know a couple of things. One, there is a web page up for Travis and Mike, and the whole Fire in the Sky experience. Now I contacted my Quick Draw web page master, Keith Rowland, and he has put in a link. So guess what, folks? You can go to my web page, and just jump over to the Fire in the Sky web page. I suggest you go take a look. It is incredible. So it's `www.artbell.com`. That's `www.artbell.com`, and you will see a link there to be able to jump right over to the Fire in the Sky web page. In addition, the book, a comprehensive book with a lot of new information, which we are yet to get to, by the way, new information on the whole Fire in the Sky business, is now available nationwide in your favorite bookstore. How do they get it, Mike?
@@ -962,10 +974,16 @@ Yeah, absolutely.
 So both of you must have been really, really hesitant. I know I would have been.
 
 [01:02:08] Travis Walton:  
-Well, I was hesitant, you know, because you know the imperfections in the science of polygraph. I'd heard enough about that. But once once I you know realized that this guy was the top in the field, and using the best equipment with the most modern methods, you know I felt fairly fairly secure that you know there wouldn't be anything you know it would have to be some sort of a fluke you know for anything to go wrong. But
+Well, I was hesitant, you know, because you know the imperfections in the science of polygraph. I'd heard enough about that. But once once I you know realized that this guy was the top in the field, and using the best equipment with the most modern methods, you know I felt fairly fairly secure that you know there wouldn't be anything you know it would have to be some sort of a fluke, you know,
+
+[01:02:34] Art Bell:  
+Mm-hmm.
+
+[01:02:34] Travis Walton:  
+for anything to go wrong. But-
 
 [01:02:36] Art Bell:  
-You weren't you were not worried. It was a some kind of a setup.
+You weren't- you were not worried it was some kind of a setup?
 
 [01:02:40] Travis Walton:  
 No, you know this guy is impeccable credentials wise. He was the state police polygraph expert for many years, and now that he's in private practice, police departments and judges and lawyers still come to him. That's almost his entire clientele.
@@ -1226,13 +1244,19 @@ Yeah, and the change is just abrupt. You can just see it. You know, here's the g
 All right. Well, both of you have been working in timber, sort of the timber industry, cutting trees down. I take it that you've talked to some people, experts, about how this could be.
 
 [01:14:14] Mike Rogers:  
-Well, I actually I've tried. For instance, Stanton Friedman. I asked him specifically if he'd come and help conduct an investigation on this, and he declined. He said that he was too busy, and I haven't. There's other people that I've talked to that gave me various excuses. I haven't been able to find anybody yet of the right type of people. I already know what we would hear from Forest Service personnel because they know that thinning and logging produces increased growth. Of course, now their figures and what they know isn't anything like this. Not anywhere near this drastic. But I'm certain that anybody who didn't particularly believe in UFOs would definitely come up with a natural answer for this.
+Well, I actually I've tried. For instance, Stanton Friedman. I asked him specifically if he'd come and help conduct an investigation on this, and he declined. He said that he was too busy, and I haven't. There's other people that I've talked to that gave me various excuses. I haven't been able to find anybody yet of the right type of people. I already know what we would hear from Forest Service personnel because they know that thinning and logging produces increased growth. Of course, now their figures and what they know isn't anything like this. Not anywhere near this drastic. But I'm certain that anybody who didn't particularly believe in UFOs would definitely come up with a natural answer for this. And I have to say, you know-
 
-[01:14:56] Travis Walton:  
-And I have to say, I don't know what that would be, Mike, because you know it only happened to the trees right where the exactly close to where the trees were sampled
+[01:14:57] Travis Walton:  
+Well, I don't know what that would be, Mike, because you know it only happened to the trees right where the-
+
+[01:15:02] Mike Rogers:  
+Exactly, yeah.
+
+[01:15:03] Travis Walton:  
+Close to where the craft hovered.
 
 [01:15:04] Mike Rogers:  
-Back in in the in the in the thickets where the trees had actually been thinned. That's another thing. See, if this was natural in any way, it would either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when the logging actually occurred. Not in you know, but they were never thinned. These trees in this opening were never thinned. There you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water draining off from the areas that were thinned because these trees were almost exactly on top of a ridge, and there's just no explanation for it.
+Trees were sampled back in the thickets where the trees had actually been thinned. That's another thing. See, if this was natural in any way, it would either occur because of the logging, which means that it would the growth rings would be wider for three to four years prior to 1975 when the logging actually occurred. Not in you know, but they were never thinned. These trees in this opening were never thinned. There you know, there's no there was no stumps there to show that anything had been cut from away from it. There's no way that that they could have gotten any extra water draining off from the areas that were thinned because these trees were almost exactly on top of a ridge, and there's just no explanation for it.
 
 [01:15:39] Travis Walton:  
 And you go out into the surrounding areas and take other trees, and they don't show this.

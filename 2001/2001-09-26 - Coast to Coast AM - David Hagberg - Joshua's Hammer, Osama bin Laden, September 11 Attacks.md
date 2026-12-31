@@ -391,16 +391,22 @@ Right, and they just that's where they perceive it from, and their ideas, and so
 Yes.
 
 [00:32:44] Caller 3:  
-Yes, I wrote you a letter. Probably the only one who ever wrote you a letter. But anyway, I something just doesn't make sense to me. This madman, who is arrogant and probably too smart for his own good.
+Yes, I wrote you a letter. Probably the only one who ever wrote you a letter. But anyway, I something just doesn't make sense to me. This madman, who is arrogant and probably too smart for his own good, okay?
 
-[00:32:57] Art Bell:  
-Okay, I wonder if he is a madman. That's a good question for me.
+[00:32:58] Art Bell:  
+I wonder if he is a madman. That's a good question for me.
 
 [00:33:00] Caller 3:  
 Well, I can't. After dealing with some of them in this country, I see it just a madness from a country that their culture is not humane.
 
 [00:33:10] Art Bell:  
-Well, from our perspective, certainly he's a madman. It's easy to sit here and call him that, but I don't I really don't know a whole lot about Osama bin Laden. I want to know more, and so I guess that's what I'll try and do tonight.
+Well, from our perspective, certainly he's a madman. It's easy to sit here and call him that, but I don't I really don't know a whole lot about Osama bin Laden. I want to know more.
+
+[00:33:19] Caller 3:  
+Mm-hmm.
+
+[00:33:20] Art Bell:  
+And so I guess that's what I'll try and do tonight.
 
 [00:33:22] Caller 3:  
 Well, then we're probably on the same page about him because what I'm going to say to you is it doesn't make any sense to me when he did this that afterwards this country would be on such alert and looking in every corner and every day I hear about more you know being arrested and all these false IDs that doesn't make any sense to me that he would know that this would happen so why do what he did, and then have this happen? So maybe all these rats from a whole bunch of things are coming out. Do you know what I'm saying?
@@ -825,10 +831,10 @@ Sure.
 But it isn't you. It's just a mirror image. Well, that's what a Muslim believes that your our bodies, our selves, our lives here on earth are nothing more than a mirror image of our real selves, which dwell in paradise with Allah, and when it's time we will you know show polite and we'll go the mirror image will be gone and we'll be where we're supposed to be. Now that's pretty. That's not violence. That's not suicide bombers or killing innocent women and children.
 
 [01:12:36] Art Bell:  
-Well, you may not have an answer for this, but I have concluded myself. After all, there's been no since this occurred, no credit taken essentially for it.
+Well, you may not have an answer for this, but I have concluded myself. After all, there's been no since this occurred, no credit taken essentially for it. No-
 
-[01:12:45] David Hagberg:  
-No, he usually never does.
+[01:12:46] David Hagberg:  
+He usually never does.
 
 [01:12:47] Art Bell:  
 No demands made for change in U.S. policy, it's just kind of like they want us dead.
@@ -1277,7 +1283,13 @@ Yeah, sometimes it is very weird. It's as you used the word surreal earlier.
 That's right.
 
 [01:52:26] David Hagberg:  
-And it is surreal. And it's I hate to say it's not surprising, but I've been as we talked about earlier too. I've been reading about this stuff for so long, the Foreign Affairs Journal, just magazines and newspapers, New York Times, the Jane's Defence Weekly, and it doesn't take very long. It doesn't take a genius. I'm anything but, which is proof in the pudding. It doesn't take a genius to see trends. Now I see things maybe a little differently than let's say somebody in government, somebody with their button, their finger on a military button. I see things through the eyes of a storyteller, novels. I want to tell you a story. I want you to put your feet up, grab a glass of beer, glass of wine, or whatever, and suspend your disbelief and come along with me for a few hours. There's good guys, there's bad guys, and the good guys will always win. The only difference between my books and what's the other books is I'm using real world situations, the real McCoy out there. And so what if you got a thousand monkeys in a room with a thousand typewriters? Sooner or later, a given time, they'll write the Encyclopedia Britannica.
+And it is surreal. And it's I hate to say it's not surprising, but I've been as we talked about earlier too. I've been reading about this stuff for so long, the Foreign Affairs Journal, just magazines and newspapers, New York Times, the Jane's Defence Weekly, and it doesn't take very long. It doesn't take a genius. I'm anything but, which is proof in the pudding. It doesn't take a genius to see trends. Now I see things maybe a little differently than let's say somebody in government, somebody with their button, their finger on a military button. I see things through the eyes of a storyteller, novels. I want to tell you a story. I want you to put your feet up, grab a glass of beer, glass of wine, or whatever, and suspend your disbelief and come along with me for a few hours. There's good guys, there's bad guys, and the good guys will always win. The only difference between my books and what's the other books is I'm using real world situations.
+
+[01:53:29] Art Bell:  
+That's right.
+
+[01:53:29] David Hagberg:  
+The real McCoy out there. And so what if you got a thousand monkeys in a room with a thousand typewriters? Sooner or later, given time, they'll write the Encyclopedia Britannica.
 
 [01:53:38] Art Bell:  
 I know, but they rarely will do it twice in a row.

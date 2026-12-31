@@ -37,10 +37,16 @@ Wow. I want to talk a little bit. You said we might break it up even more about 
 Well, it's kind of scary to a lot of us. I mean, you're putting in some really heavy-duty stuff to break oil up like that. You've got to have some major chemicals, and because organisms in many cases are made up of hydrocarbons, not that dissimilar from oil. I mean, look, every single cell of any organism on this planet, its outer cell wall is made up of something called a lipid. It's very close to what you're finding in a lot of these oils. So, yeah, we're breaking up the oil, but what are we doing to the plankton? I mean, we're ripping the heck out of the interior of really the base of the food chain out there. And this is where people are out there right now. They're strained. Well, not right now. They're off the water, but a lot of science, a lot of mainline science, is being conducted now to find out exactly it could be the dispersants are actually going to do way worse damage ecologically than the oil, if that's possible.
 
 [00:16:24] Art Bell:  
+Mm-hmm.
+
+[00:16:24] Peter Ward:  
+It is possible.
+
+[00:16:24] Art Bell:  
 That's what I'm hearing.
 
 [00:16:26] Peter Ward:  
-Yeah, it's just such a loose, loose proposition. Everything about this-it's just heartbreaking.
+Yeah, it's just such a lose-lose proposition. Everything about this-it's just heartbreaking.
 
 [00:16:33] Art Bell:  
 Yes, it is. Well, when you-actually, all of the networks have been sending out their correspondents, those that don't get stopped by BP guards or you know whoever it is stopping the media. And I know they're not very media-friendly out there. When they do get out, they don't-I mean, they see a little oil. You see strips of oil and stuff like that. But frankly, if what they're saying is true-about 100 million, 200 million, somewhere in that range-gallons of oil have gone into the Gulf. You would expect to see large, gigantic areas of oil floating on the surface, and we're not seeing that at all, or very little of it. Sort of more like strips floating on the surface, and most of us, including me, have the feeling that the majority of this oil is underwater because of the dispersants. Now, if it had been above water, that great big super skimmer that they brought along would have been able to skim it up. But they used the super skimmer for what, several days or a week or something, and all they got was water. They didn't skim any oil because basically it wasn't there. So it has to be somewhere. 100 million gallons or more has to go somewhere, right?
@@ -501,7 +507,7 @@ Well, we've been pretty grim, Art. I was going to ask you a question that still 
 Yes, yes, yes, yes. I have it.
 
 [01:35:00] Peter Ward:  
-It's peculiar.
+This is peculiar.
 
 [01:35:02] Art Bell:  
 It is strange. And what was the story just a day or two ago about the jellyfish? It was actually dead.
@@ -549,7 +555,13 @@ Indeed, so here I am. My guest is Professor Peter Ward. We're talking about the 
 Well, okay, you ready, comrade?
 
 [01:40:53] Peter Ward:  
-Yeah, I'm ready. I'm ready. I'm going to grab the right phone, though. I have to do the phone. All right, I'm back. Now I'm ready, ready, ready.
+Yeah, I'm ready.
+
+[01:40:53] Art Bell:  
+Peter?
+
+[01:40:53] Peter Ward:  
+I'm ready. Let me grab the right phone, though. I have to do the phone. All right, I'm back. Now I'm ready, ready, ready.
 
 [01:41:01] Art Bell:  
 All right, I have no idea what lies ahead, but there's only one way to find out, and I guess this would be East of the Rockies. East of the Rockies. If it's you, you're on the air.
@@ -711,7 +723,7 @@ Oh, I know the easiest way. Just put $5 a gallon tax on gasoline. You're going t
 Mm-hmm.
 
 [01:56:21] Peter Ward:  
-Nevertheless, look what the Europeans do. I mean, they have most of their fiscal money comes from gasoline tax. They spend at least two to three times more per gallon equivalent gallon than we do. You put 5 bucks a gallon on it, and all those trips to the store all by yourself you didn't do anyway they're gone. Right? You're going to start doing rapid transit. We're going to stop sucking so much oil out of the ground. That's going to be a big change.
+Nevertheless, look what the Europeans do. I mean, they have most of their fiscal money comes from gasoline tax. They spend at least two to three times more per gallon equivalent gallon than we do. You put 5 bucks a gallon on it, and all those trips to the store all by yourself you didn't do anyway they're gone. Right? You're going to start doing rapid transit. We're going to stop sucking so much oil out of the ground. That's going to be a big change. I-
 
 [01:56:48] Art Bell:  
 You know what? I think you're right. I mean, you actually hit on something. If you were to make add 5 bucks a gallon to gas,
@@ -1058,11 +1070,20 @@ No, he said that you were the voice of reason and that you should be there more,
 [02:24:37] Art Bell:  
 You think that's what it is?
 
+[02:24:38] Caller 12:  
+What's that?
+
 [02:24:38] Peter Ward:  
 Art, you need better screeners, Art.
 
 [02:24:41] Art Bell:  
-No, no, no, no. I told the screener to let him through. No, I don't want the old program back. I enjoy being here on a very irregular basis, and that was a decision I made some time ago. And I'm very pleased with that decision. I wouldn't change it for a moment. Look, I said it earlier, and I'll say it again. George and I disagree on this topic, and that's fine. This program, for years and years and years, even back when I ran it full time, allowed generously allowed all points of view, and I don't claim to have the only valid point of view. So, I think that the fact that we do have both points of view on this program, unlike some other networks, is a positive thing, not a negative thing. And again, you didn't say a word about George Noory. He interpreted what you said about me to be some sort of attack on him, which is could not be further from the truth.
+No, no, no, no. I told the screener to let him through.
+
+[02:24:44] Peter Ward:  
+Right.
+
+[02:24:45] Art Bell:  
+No, I don't want the old program back. I enjoy being here on a very irregular basis, and that was a decision I made some time ago. And I'm very pleased with that decision. I wouldn't change it for a moment. Look, I said it earlier, and I'll say it again. George and I disagree on this topic, and that's fine. This program, for years and years and years, even back when I ran it full time, allowed generously allowed all points of view, and I don't claim to have the only valid point of view. So, I think that the fact that we do have both points of view on this program, unlike some other networks, is a positive thing, not a negative thing. And again, you didn't say a word about George Noory. He interpreted what you said about me to be some sort of attack on him, which is could not be further from the truth.
 
 [02:25:42] Art Bell:  
 Let's go to the international line. You're on the air. Good morning.
@@ -1116,7 +1137,13 @@ Hi, I'm Anna, and I'm calling from Wilkes-Barre, Pennsylvania. I'm on the east o
 You're right. East of the Rockies.
 
 [02:30:32] Caller 15 (Anna):  
-Thank you. A few days ago, I was paging through a compendium of great scientific advances of the 20th century, and this subject tonight just ties right in with it. In that book, it's stated that in 1974, NASA was working on these projects. They had the whole idea of how to do it. They wanted to set up colonies in space at the points where the colonies would be held in a stable orbit by the gravity of the sun, the moon, and the Earth. That they would hold that special place.
+Thank you. A few days ago, I was paging through a compendium of great scientific advances of the 20th century, and this subject tonight just ties right in with it. In that book, it's stated that in 1974, NASA was working on these projects. They had the whole idea of how to do it. They wanted to set up colonies in space at the points where the colonies would be held in a stable orbit by the gravity of the sun, the moon, and the Earth. That they would-
+
+[02:31:11] Peter Ward:  
+Oh, Lagr-
+
+[02:31:12] Caller 15 (Anna):  
+Hold that special place.
 
 [02:31:14] Peter Ward:  
 Lagrange points, they're called.
@@ -1149,7 +1176,7 @@ Fine.
 I'm good. Thanks, Michael.
 
 [02:34:25] Caller 16 (Michael):  
-Good grief! What a beautiful evening for back and forth. I have a comment, a question. I know it's quick and a challenge for the doctor. A comment is: Were we not in the first instance when we had vehicles using water, such as the Stanley Steamer? My question is: I have another comment. Really, in order to get rid of K Street, we have to get rid of C Street, Jeff Sharlet, The Family. Secondly, if we have the ability and the technology to do all that we say that we do or that we can do, such as your last comment about microwaves, which is a great one, can we not just run vehicles off of water like the military is doing currently right now with their Humvees, and the challenge is, if you want to be a stellar doctor, why not bring that to the forefront, bring the technology, brainstorm, and put together something that the American public can afford, which is water through desalination plants and other things where there's a plenty of abundance. See, that's my call.
+Good grief! What a beautiful evening for back and forth. I have a comment, a question. I know it's quick and a challenge for the doctor. A comment is: Were we not in the first instance when we had vehicles using water, such as the Stanley Steamer? My question is: I have another comment. Really, in order to get rid of K Street, we have to get rid of C Street, Jeff Sharlet, The Family. Secondly, if we have the ability and the technology to do all that we say that we do or that we can do, such as your last comment about microwaves, which is a great one, can we not just run vehicles off of water like the military is doing currently right now with their Humvees, and the challenge is, if you want to be a stellar doctor, why not bring that to the forefront, bring the technology, brainstorm, and put together something that the American public can afford, which is water through desalination plants and other things where there's a plenty of abundancy. That's my call.
 
 [02:35:36] Art Bell:  
 All right, caller, we are just out of time. Simply, simply out of time. So, professor, if you have a quick comment on that, running on water.
@@ -1161,7 +1188,13 @@ Well, the Stanley Steamer, I'm not quite sure. What made it steam? Isn't it coal
 I'm not aware of that either. I mean, you've got to heat the water, as you point out, to make the steam.
 
 [02:35:59] Peter Ward:  
-Exactly, and you're back to square one. But hydrogen technology-I mean, hopefully it'll work. I just-I don't know enough about it.
+Exactly, and then-
+
+[02:36:00] Art Bell:  
+Yeah.
+
+[02:36:00] Peter Ward:  
+You're back to square one. But hydrogen technology-I mean, hopefully it'll work. I just-I don't know enough about it.
 
 [02:36:07] Art Bell:  
 Cross fingers, knock on wood. Something better come along. Till then, I guess we keep drilling, drill baby, drill, huh? Professor, thank you so very much for being here. Once again, it will not be the last. If we can dig up somebody of your stature, we'll see if we can arrange a debate. Otherwise, it's been a great night. I thank you, sir.

@@ -773,7 +773,13 @@ Yeah, I saw four flares over Potosi at different positions over Potosi, and you 
 This was over by Red Rock.
 
 [00:40:10] Art Bell:  
-Well, you would have seen it from that direction, but I saw it from this direction. It was actually over Potosi, and you could see it was clearly flares. And if you think about it, how they went up, they went up. You could see them going up, then they flared up at the top, and then they faded away. Those were flares.
+Well, you would have seen it from that direction, but I saw it from this direction. It was actually over Potosi, and you could see it was clearly flares. And if you think about it, how they went up, they went up. You could see them going up, then they flared up at the top, and then they
+
+[00:40:25] Caller 10:  
+Uh-huh.
+
+[00:40:26] Art Bell:  
+Faded away. Those were flares.
 
 [00:40:28] Caller 10:  
 Okay. Well, you know what? I never seen anything like that before. It was pretty intriguing.
@@ -806,7 +812,13 @@ I understand.
 Well, you know,
 
 [00:44:36] Art Bell:  
-I do know, and I hate them too, and I just I refuse almost all of them. Every now and then I'll do one. I don't know why, but I hate them, and I especially hate television. No, I agree. However, your story is really important. It's so important. They're now going to finally do a movie about it. How do you feel about them doing a movie about you?
+I do know, and I hate them too, and I just I refuse almost all of them. Every now and then I'll do one. I don't know why, but I hate them, and I especially hate television.
+
+[00:44:48] Bob Lazar:  
+No, I agree.
+
+[00:44:50] Art Bell:  
+However, your story is really important. It's so important. They're now going to finally do a movie about it. How do you feel about them doing a movie about you?
 
 [00:45:01] Bob Lazar:  
 Well, you know, this is the third try. Initially, Columbia Pictures wanted to do a movie some years back, and they hired a writer and spent somewhere around $400,000 to pay this guy to write the story.
@@ -986,7 +998,19 @@ Really?
 Yeah, race cars, and I even built a little Honda passenger car that had a jet engine in it.
 
 [00:52:02] Art Bell:  
-A jet engine, yeah, in a car. How does that work, Bob? How does a jet engine in a car work? I mean, there's this famous myth of the guy who plowed himself into a mountain with jets. I mean, how does a jet
+A jet engine?
+
+[00:52:03] Bob Lazar:  
+Yeah.
+
+[00:52:03] Art Bell:  
+In a car?
+
+[00:52:04] Bob Lazar:  
+It was-
+
+[00:52:05] Art Bell:  
+How does that work, Bob? How does a jet engine in a car work? I mean, there's this famous myth of the guy who plowed himself into a mountain with jets. I mean, how does a jet
 
 [00:52:16] Bob Lazar:  
 That was a JATO rocket?
@@ -1766,7 +1790,25 @@ And as it turned out, there were nine there.
 Nine, right? And we'll get to that. But these, this portion of the propulsion system, or the main portion of the propulsion system. Do you remember what your initial impression? Listen, by the way, I don't know if we're going to. I'm going to press you to talk about things that you are unable. How much are you unable to talk about, or unwilling to talk about, or we'll get in trouble for talking about? Is there anything that you hold back that you have to hold back?
 
 [01:28:52] Bob Lazar:  
-Well, the only things that I there are a couple things that I haven't said, and for a reason. It's not that oh there's a new news flash or something. I just want to say that's new. The only reason there are some things I've held back was so I can recognize somebody from the area. Yeah, you know how all the chats and whatnot that go on on the internet, they're full of just nutcases.
+Well, the only things that I there are a couple things that I haven't said, and for a reason. It's not that oh there's a new news flash or something. I just want to say that's new. The only reason there are some things I've held back was so I can recognize somebody from the area. Yeah.
+
+[01:29:15] Art Bell:  
+In other words, they-
+
+[01:29:15] Bob Lazar:  
+You know how all the chats and whatnot that
+
+[01:29:17] Art Bell:  
+Yep.
+
+[01:29:17] Bob Lazar:  
+Go on on the internet, they are-
+
+[01:29:19] Art Bell:  
+Yep.
+
+[01:29:19] Bob Lazar:  
+They're full of just nutcases.
 
 [01:29:21] Art Bell:  
 I know.
@@ -2267,10 +2309,10 @@ Yeah.
 Now, little did we know that the security guys had snuck up on us, and they were no more than 6 feet from our noses.
 
 [01:53:43] Art Bell:  
-Listening to you say things like, right,
+Listening to you say things like, "Hey, let's go take it by force."
 
 [01:53:45] Bob Lazar:  
-And they had no idea what was going on. So we're sitting there talking, and out of the out of nowhere, a sniper, not a sniper scope, a night vision scope, falls on the ground. We see this little green light fall down and roll, and it came out of nowhere. We had no idea. Anyway, the guy had dropped it, so you know they walked forward and you know made everyone go back up to the road. They called in the sheriff and-
+Right, and they had no idea what was going on. So we're sitting there talking, and out of the out of nowhere, a sniper, not a sniper scope, a night vision scope, falls on the ground. We see this little green light fall down and roll, and it came out of nowhere. We had no idea. Anyway, the guy had dropped it, so you know they walked forward and you know made everyone go back up to the road. They called in the sheriff and-
 
 [01:54:13] Art Bell:  
 Would these have been the Wackenhut security people?
@@ -2582,13 +2624,19 @@ And it and actually, it everything looked like it was a setup for a child. So ma
 Bob, how far since you have left, which is a lot of years now, do you think? Well, for example, when you were there, how much progress had actually been made in either duplicating or beginning to get a handle on how these generators operated, and the beginnings of duplication, or trying to duplicate what they were doing?
 
 [02:12:05] Bob Lazar:  
-Well, I don't think they got very far. You know, I use this analogy. I probably the last time I was on your show, and you know, if you took an ordinary modern day motorcycle and just transported it back in time to the 1800s, to the wagon train days, and just left it out front, in the morning everybody woke up and discovered it there, with the keys in it. Now they can poke around and prod with it and play with it, you know, and eventually they're going to figure out how to start it just out of sheer luck, and it's going to start and it's going to run, and they'll be proficient at driving it as long as they keep playing with it. And when it runs out
+Well, I don't think they got very far. You know, I use this analogy. I probably the last time I was on your show, and you know, if you took an ordinary modern day motorcycle and just transported it back in time to the 1800s, to the wagon train days, and just left it out front, in the morning everybody woke up and discovered it there, with the keys in it. Now they can poke around and prod with it and play with it, you know, and eventually they're going to figure out how to start it just out of sheer luck, and it's going to start and it's going to run, and they'll be proficient at driving it as long as they keep playing with it. And when it runs out of gas-
 
 [02:12:45] Art Bell:  
-Runs out of gas, after crashing quite a few times.
+After crashing quite a few times, probably.
 
 [02:12:47] Bob Lazar:  
-Well, yeah, but they'll pick it up and they're pretty tough, and you know, go on. And when it runs out of gas, it'll never work again. It'll sit there.
+Well, yeah, but they'll pick it up and they're pretty tough, and
+
+[02:12:49] Art Bell:  
+Yeah.
+
+[02:12:49] Bob Lazar:  
+You know, go on. And when it runs out of gas, it'll never work again. It'll sit there.
 
 [02:12:54] Art Bell:  
 Yeah.
@@ -2660,10 +2708,10 @@ Well, you know that's changed over the years. About the only thing I would like 
 You would think maybe by now some of them would have gone through a thought process that would bring them to the point where they'd be ready to be in contact with you and maybe others.
 
 [02:20:15] Bob Lazar:  
-There's obviously a reason they haven't, because it's been 12 years. And yeah,
+Yeah, and there's obviously a reason they haven't, because it- yeah, it's been 12 years. And-
 
 [02:20:21] Art Bell:  
-There is, and they haven't, and you're still alive. You wonder about that?
+Yeah, there is, and they haven't, and you're still alive. You wonder about that?
 
 [02:20:27] Bob Lazar:  
 Not really, because the way things progressed, it would have been really detrimental to the program and to them if all of a sudden I disappeared. And probably the only reason for that was that John Lear's suggestion and insistence of going to George Knapp at the time. And-

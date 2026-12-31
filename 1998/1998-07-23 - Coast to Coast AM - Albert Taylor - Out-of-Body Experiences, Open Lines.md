@@ -302,16 +302,22 @@ And I talked about cloning, and I mentioned the Philadelphia experiment, which I
 What is the upshot of all this?
 
 [00:27:35] Caller 5 (Greg):  
-I was wondering if yes, anyone would be interested in knowing the details of this plan, I gave to Senator Goldwater when I went to Washington in '74.
+I was wondering if-
+
+[00:27:39] Art Bell:  
+Yes?
+
+[00:27:40] Caller 5 (Greg):  
+Anyone would be interested in knowing the details of this plan I gave to Senator Goldwater when I went to Washington in '74.
 
 [00:27:49] Art Bell:  
-No, no, depends on what the plan is.
+No, no, no. Depends on what the plan is. You haven't told us.
 
 [00:27:51] Caller 5 (Greg):  
-Yeah, I called it Project Grand Slam, and it was designed.
+Well, I called it Project Grand Slam, and it was designed-
 
-[00:27:55] Art Bell:  
-Oh, Project what?
+[00:27:54] Art Bell:  
+Project wh- wait a m- whoa, whoa, whoa, whoa, whoa, whoa, whoa. Project what?
 
 [00:27:58] Caller 5 (Greg):  
 Project Grand Slam.
@@ -872,10 +878,16 @@ It was nothing slow about this. It was like that. I was just, I was gone. I was 
 Right. And that's another indication because generally when you just have an astral projection, because not all out-of-body experiences are astral projection. There's some beyond the astral plane. So generally, when you have an astral projection, you don't necessarily get that wonderful feeling that you got. The wonderful feeling comes when you get closer back to where we originated, back to our natural self. So that's what it sounds like you experienced, which I think is fantastic. It's wonderful. You can't believe how happy that makes me.
 
 [01:04:05] Art Bell:  
-Well, it made me happy too. I mean, that-that is the right word. It made me more than happy. Happy is insufficient, and I wish that I could come up with the right words to impart to my audience how absolutely amazing this was. Right. The words won't come. There are simply not words for this.
+Well, it made me happy too. I mean, that-that is the right word. It made me more than happy. Happy is insufficient, and I wish that I could come up with the right words to impart to my audience how absolutely amazing this was.
+
+[01:04:26] Albert Taylor:  
+Right.
+
+[01:04:26] Art Bell:  
+The words won't come. There are simply not words for this.
 
 [01:04:30] Albert Taylor:  
-Now let me ask you this, Art. Now a lot of people listen to you. I think you have 12 million tech listeners.
+Now let me ask you this, Art. Now a lot of people listen to you. I think you have 12 million-plus listeners.
 
 [01:04:35] Art Bell:  
 Oh yeah, bunch of people.
@@ -1558,8 +1570,17 @@ Hi. Good morning. My name is Jerry, and I'm listening to you on KSRO in Santa Ro
 [01:43:45] Art Bell:  
 Hi, Jerry.
 
+[01:43:46] Albert Taylor:  
+Hi, Jerry.
+
 [01:43:47] Caller 17 (Jerry):  
-Doctor Taylor. I haven't read your book, but I was just wondering if the circumstance, the process that you're discussing here, could be precipitated by a chemical like some of the Native Americans use in their rituals, like mescaline or something along that line.
+Doctor Taylor.
+
+[01:43:48] Albert Taylor:  
+Mm-hmm?
+
+[01:43:50] Caller 17 (Jerry):  
+I haven't read your book, but I was just wondering if the circumstance, the process that you're discussing here, could be precipitated by a chemical like some of the Native Americans use in their rituals, like mescaline or something along that line.
 
 [01:44:10] Albert Taylor:  
 I would say yes. There are some chemicals that will probably induce an out-of-body experience. I don't know what they are, and I don't try them myself. But I would say it is possible because you know I think the Native Americans have done a lot of experiments with peyote things like that, and you know what I find is that a lot of indigenous people have experimented with different natural substances which have caused them or helped them to achieve the state. But I always say you don't need any of that stuff. True key is relaxation.
@@ -3326,7 +3347,13 @@ Yeah.
 And what other things you use mirrors for? That you can use. Remember the movie?
 
 [03:07:41] Art Bell:  
-Well, I. You know what I think. I think that we could use some of our Star Wars technology that I know damn well we have developed and break them and give the Russians seven years of bad luck for each one we knock down.
+Well, I. You know what I think. I think that we could use some of our Star Wars technology that I know damn well we have developed-
+
+[03:07:52] Caller 41 (Leonard):  
+Exactly.
+
+[03:07:53] Art Bell:  
+And break them and give the Russians seven years of bad luck for each one we knock down.
 
 [03:08:01] Caller 41 (Leonard):  
 But you know they can use those also to direct laser beams, and they're doing it right over the Arctic to shine light on the on Siberia.

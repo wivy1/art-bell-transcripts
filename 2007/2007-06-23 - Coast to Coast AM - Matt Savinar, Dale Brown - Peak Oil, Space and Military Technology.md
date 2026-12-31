@@ -176,7 +176,7 @@ Let me give you, Art. The Vikings. They there was a whole book about this by Jar
 Yeah, that's the argument I've heard against ethanol is that you would virtually have to cut back so far on food you'd be starving. Is that realistic?
 
 [00:17:05] Matt Savinar:  
-Yes, that is accurate. If we were to put the amount of ethanol, the amount of corn it takes to put enough ethanol for the average SUV is gassing, you could feed a person for a year on that amount of corn.
+Yes, that is accurate. If we were to put the amount of ethanol, the amount of corn it takes to put enough ethanol for the average SUV's gas tank, you could feed a person for a year on that amount of corn.
 
 [00:17:18] Art Bell:  
 Well, what about importing ethanol?

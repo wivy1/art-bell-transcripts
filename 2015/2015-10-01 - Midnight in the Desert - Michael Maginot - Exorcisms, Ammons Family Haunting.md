@@ -95,7 +95,13 @@ Father. Father, you know,
 To do a ritual that way.
 
 [00:16:56] Art Bell:  
-Right? What you have described, particularly involving the personal object or maybe a lock of hair or whatever, and then a ritual. This sounds- I have interviewed witches on the air, Father. Probably not to my credit, but I do interview witches, and frankly, that is exactly what they say that they need to do their job of some kind of spiritual warfare, they call it. Sounds about right?
+Right? What you have described, particularly involving the personal object or maybe a lock of hair or whatever, and then a ritual. This sounds- I have interviewed witches on the air, Father. Probably not to my credit, but I do interview witches, and frankly, that is exactly what they say that they need to do their job of some kind of spiritual warfare, they call it.
+
+[00:17:27] Michael Maginot:  
+Mm-hmm.
+
+[00:17:28] Art Bell:  
+Sound about right?
 
 [00:17:29] Michael Maginot:  
 Yes. So it is the sending of some demon to them. Now it's a demon that's already they are tied with, and that demon will bother them, you know, until they would have it be sent to someone else.

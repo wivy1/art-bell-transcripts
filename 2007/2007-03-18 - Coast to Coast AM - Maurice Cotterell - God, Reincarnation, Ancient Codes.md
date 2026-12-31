@@ -552,10 +552,16 @@ Something beyond that. When I was standing at the coffin, looking at the body, s
 Yes, it'll be interesting, indeed. All right, you've explained why we live. You believe in reincarnation. I kind of join you in that. You can. Why do we die, Maurice?
 
 [01:15:58] Maurice Cotterell:  
-Well, we die because the body becomes sick and is no longer able to retain the soul voltage. But
+Well, we die because the body becomes sick and is no longer able to retain the soul voltage. But the-
 
 [01:16:05] Art Bell:  
-Yeah, no, I guess what I meant by that is, of course, why did the original design include physical death?
+Yeah, no, I guess what I meant by that is-
+
+[01:16:07] Maurice Cotterell:  
+Of course.
+
+[01:16:08] Art Bell:  
+Why did the original design include physical death?
 
 [01:16:12] Maurice Cotterell:  
 Because if you didn't, what happens is with reincarnation, the first will be last, and the last will be first. So rich people come back as poor people, and poor people come back as rich people, and this is the way it works. Now, it's the only way to purify the soul. Jesus says, when a rich man gives away all of his treasures, he'll go to heaven. It is easier for a camel to pass through the eye of the needle than for a rich man to enter the kingdom of heaven. We're told this, and that's because when we're born, if you like a rich man, then we have servants, and we kick the servants and tell them to clean the floor better, and so on. And so our soul voltage goes down. The servant, on the other hand, questions what's going on. The servant says, "Why are you kicking me? Why? What have I done wrong? Why are you making me suffer?" The voltage of the servant starts to go up. So it's like being in an elevator in a tall building. From lifetime to lifetime, we start on the first floor. We go up to the tenth floor. Then we, as a rich person, then we go down to the second floor as a poor person. Then we go up to the fifteenth floor as a rich person. Then we go down to the third floor as a poor person. But we can't get to the roof. We can't get to where the helicopter is to take us to heaven. We can't get to that 1,000 volts until we give all of our money away and get to heaven. Now, if we didn't die, this wouldn't happen. If we didn't die, the wrong people would be going to heaven, and God wouldn't grow. The idea is that God grows through the acquisition of purified energy, which comes from people who have suffered on Earth.

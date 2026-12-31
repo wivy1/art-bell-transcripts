@@ -614,16 +614,19 @@ But they don't do it when reporters are standing in the room.
 Okay,
 
 [01:07:33] Paul F. Eno:  
-And that-that was the real problem. Later on, I understand that a priest did come in, and Father Charbonneau at that time did bless the house, and things kind of quieted down for a few hours. But then they started up again. But to make a long story short, we-I did witness all these things that I mentioned. I was standing in the kitchen at one time, and my job in this case was pretty much to keep an eye on the little girl to make sure that she was not doing any of these things. Okay, now there were one or two things that she was doing. Now she'd be in her 40s today. She had a cat, and the man, Mister Goodin, her father, adopted father, swore that this cat would come to the top of the stairs and demand, in a voice to be let out. Okay, all right. And this story got out to the press, and with all the bizarre things I've seen in my life, Art, I'll never forget the sight of reporters from ABC, NBC, and CBS standing in front of this cat, holding microphones out to it, asking to say something. Right, because we're close to New York here, so up they came.
-
-[01:08:36] Paul F. Eno:  
-Well, it seemed very clear to me that the girl was making these noises, but other than that, I mean, a girl picking up a 300-pound refrigerator?
+And that-that was the real problem. Later on, I understand that a priest did come in, and Father Charbonneau at that time did bless the house, and things kind of quieted down for a few hours. But then they started up again. But to make a long story short, we-I did witness all these things that I mentioned. I was standing in the kitchen at one time, and my job in this case was pretty much to keep an eye on the little girl to make sure that she was not doing any of these things. Okay, now there were one or two things that she was doing. Now she'd be in her 40s today. She had a cat, and the man, Mister Goodin, her father, adopted father, swore that this cat would come to the top of the stairs and demand, in a voice to be let out. Okay, all right. And this story got out to the press, and with all the bizarre things I've seen in my life, Art, I'll never forget the sight of reporters from ABC, NBC, and CBS standing in front of this cat, holding microphones out to it, asking to say something. Right, because we're close to New York here, so up they came. Well, it seemed very clear to me that the girl was making these noises, but other than that, I mean, a girl picking up a 300-pound refrigerator?
 
 [01:08:43] Art Bell:  
-No way.
+No way. Nor a TV.
 
 [01:08:44] Paul F. Eno:  
-Nor a 200-pound bureau across her own room. She wasn't even in the room. Right. At one point, among the many things that happened, it was our. We'd been in the house for at least two days, and the Warrens had gone off to be on a television program, and I was in the house myself. There was a Bridgeport Post reporter, a neighbor, and the family. Something began arriving, and this was my first real experience with what I today call parasites. I got the very strong impression, and I say impression-you want to call it psychic, whatever. I mean, I wouldn't dare mention it. It was bad enough I was doing this in the eyes of my church authorities, but if I'd mentioned anything about psychic or mediumistic, I would have been out the door like a shot. So I kept quiet about this, but I felt very clearly four entities arriving. They did not feel human to me, but they did not feel evil either. They felt sterile, lifeless, but yet they were alive. That's the best way I can describe it. They arrived in her room, and I could see four. They're very, you know, dimly, of course, gauzy kind of figures. The air was full of electricity, and these are all things that I would experience many times in the future. You know, I got to know how these things were acting and everything else. And in they came. I put the little girl instinctively. I put her behind me, and one of them stood right in front of me, got around me, and threw her across the room. The family, the mother began to cry. I began to read a prayer, but the thing-and here's the mistake that I made and that I learned you never do again-and that I became angry. And the thing fed upon it again. It got stronger and stronger and stronger. So I pulled the family out of the house, and we went and stood on the sidewalk. Fortunately, the police had cordoned off the street at either end, and there was nobody. We wouldn't go into the middle of a crowd. But I find that when you are these things, they feed upon fear, anger, enmity of any kind, hatred, and I can't put a scientific finger on that, but that's what happened.
+You know, throwing a 200-pound bureau across her own room, and she wasn't even in the room.
+
+[01:08:49] Art Bell:  
+Right.
+
+[01:08:49] Paul F. Eno:  
+At one point, among the many things that happened, it was our. We'd been in the house for at least two days, and the Warrens had gone off to be on a television program, and I was in the house myself. There was a Bridgeport Post reporter, a neighbor, and the family. Something began arriving, and this was my first real experience with what I today call parasites. I got the very strong impression, and I say impression-you want to call it psychic, whatever. I mean, I wouldn't dare mention it. It was bad enough I was doing this in the eyes of my church authorities, but if I'd mentioned anything about psychic or mediumistic, I would have been out the door like a shot. So I kept quiet about this, but I felt very clearly four entities arriving. They did not feel human to me, but they did not feel evil either. They felt sterile, lifeless, but yet they were alive. That's the best way I can describe it. They arrived in her room, and I could see four. They're very, you know, dimly, of course, gauzy kind of figures. The air was full of electricity, and these are all things that I would experience many times in the future. You know, I got to know how these things were acting and everything else. And in they came. I put the little girl instinctively. I put her behind me, and one of them stood right in front of me, got around me, and threw her across the room. The family, the mother began to cry. I began to read a prayer, but the thing-and here's the mistake that I made and that I learned you never do again-and that I became angry. And the thing fed upon it again. It got stronger and stronger and stronger. So I pulled the family out of the house, and we went and stood on the sidewalk. Fortunately, the police had cordoned off the street at either end, and there was nobody. We wouldn't go into the middle of a crowd. But I find that when you are these things, they feed upon fear, anger, enmity of any kind, hatred, and I can't put a scientific finger on that, but that's what happened.
 
 [01:10:37] Art Bell:  
 You know, in a number of other ghost encounters that I believe were true. The person also got angry, and it really escalated the whole thing.
@@ -751,8 +754,8 @@ Children appear more sensitive to all of this sort of thing than adults do, and 
 [01:27:11] Paul F. Eno:  
 Well, I agree with that. You know, we certainly start out as very pure as our ancestors did. I think our ancestors knew all this stuff, and they put it in their own terms. But children, you know, it's educated "quote unquote" out of us. You know, and that's very much to our detriment. And we're the only societies where that's occurred. We're the philosophical freaks of human history. You know, every other society before us pretty much you know knew this stuff was true. Yeah, but so we're the ones with a belief problem.
 
-[01:27:42] Art Bell:  
-Well, it is to our detriment, and I here's why I believe it. Not going all the way to the idea of parasites or ghosts or anything else, life is nothing but a constant choice. In other words, you come to forks in the road every most every day, some more important than others, and you've got to make decisions. Now, if you have learned to trust your intuition, you make good decisions. If you have trained yourself away from that, and you don't listen to your feelings, you make a lot of bad decisions.
+[01:27:40] Art Bell:  
+Hmm. Well, it is to our detriment, and I here's why I believe it. Not going all the way to the idea of parasites or ghosts or anything else, life is nothing but a constant choice. In other words, you come to forks in the road every most every day, some more important than others, and you've got to make decisions. Now, if you have learned to trust your intuition, you make good decisions. If you have trained yourself away from that, and you don't listen to your feelings, you make a lot of bad decisions.
 
 [01:28:21] Paul F. Eno:  
 That's very true. You second guess yourself. I always tell my son, as you as other people who are listening may tell their children, don't second guess yourself on a test.
@@ -809,10 +812,10 @@ Yes.
 Is used up. It's no more serious than a flake of skin falling off your finger. Because what happens, you're already present in millions, maybe infinite numbers of other lives, other bodies, and what's subconscious simply seems to come forward and become conscious. Again, this isn't something I made up. These are things that appear to be happening in cases where I, which I've been involved. One of the most notable was really occurring in my own house. We had a miscarriage, my wife and I. We've been married for 26 years. We had a miscarriage in our first 2 years of marriage. People will meet us. We have two sons. People will meet us and say, "You have three children, don't you?" And I'll say, "Well, no, but it turns out that we do, because this child who was never born in our time stream, in our bubble, if you will, was in many others, and he has become a guardian for us." Now, this is the opposite of parasites. When you finish talking about parasites, I always like to reassure people that it's really there are far more good things that can happen to us in the multiverse than bad things, and one of them is the incredible experience of having someone who it was an unborn child of yours who is a tremendously powerful protector. It began when Ben, who was very sensitive, my youngest son, who's fifteen, helps me in this. I began to say, "Dad, there's somebody standing by my bed at night." I went in, and we felt him. And there was-I don't put a lot of stock in psychics, but there are a couple who really stand out.
 
 [01:36:54] Paul F. Eno:  
-You know, it's amazing how there are some. One of them said his name is Gregory, and that's exactly what we had planned to name him. And then, pardon me if I get emotional here because this is very close to us. No,
+You know, it's amazing how there are some. One of them said his name is Gregory, and that's exactly what we had planned to name him. And then, pardon me if I get emotional here because this is very close to us.
 
 [01:37:05] Art Bell:  
-I understand.
+No, I understand.
 
 [01:37:06] Paul F. Eno:  
 And this-it is the most beautiful, incredible, holy experience. And it's just again, multiple universes, some of which-and when we, if we realize that we are-that it's not about us, that it's not about me or you. It is about us. That we can, when we are finished with this or this life, this body, pass into one that's just as physical, but in which we are far more aware. In which, according to the bubble theory, the laws of physics may be somewhat different. And I have seen helping ancestors, including those who people never knew, in their own lives, do incredibly beautiful things to protect people, sometimes to help fight parasites, and sort of complete the circle of goodness that I think surrounds us far more than the negativity does.
@@ -847,7 +850,19 @@ Okay. What is all this? Is part of nature. What do things in nature do? They tak
 Yeah, yeah.
 
 [01:42:39] Paul F. Eno:  
-You know, and when he passed, he immediately became a tremendously powerful guardian for his family. This child was advanced spiritually. He's what people might call an old soul. And what is an old soul? In my opinion, it's someone who is already in touch with where they already are in many, many different worlds and lives. And they are wise because of this. I think they become giants when they pass. One thing that's always annoyed me, going to the other side of the coin, is you know you've got a lot of mediums who will say, you know, sort of this sappy kind of approach that well everybody kind of goes to the light and you have all this stuff when when you know everyone is welcomed by their ancestors and all this sort of thing. I said, well, you know, what about people who who are who are predators who who are so self centered that they just harm others almost by their very existence. Yes, you know they molest children, that they abuse their families.
+You know, and when he passed, he immediately became a tremendously powerful guardian for his family. This child was advanced spiritually. He's what people might call an old soul. And what is an old soul? In my opinion, it's someone who is already in touch with where they already are in many, many different worlds and lives. And they are wise because of this.
+
+[01:43:05] Art Bell:  
+Hmm.
+
+[01:43:05] Paul F. Eno:  
+I think they become giants when they pass. One thing that's always annoyed me, going to the other side of the coin, is you know you've got a lot of mediums who will say, you know, sort of this sappy kind of approach that well everybody kind of goes to the light and you have all this stuff when when you know everyone is welcomed by their ancestors and all this sort of thing. I said, well, you know, what about people who who are who are predators who who are so self centered that they just harm others almost by their very existence.
+
+[01:43:36] Art Bell:  
+Yes.
+
+[01:43:36] Paul F. Eno:  
+You know, they molest children, they abuse their families.
 
 [01:43:40] Art Bell:  
 Yes,
@@ -1024,7 +1039,13 @@ Well, again, circling back, I refuse to believe that somebody who has hurt a chi
 It doesn't seem just. Now, when you look at some of the teachings of the early church, hell was defined as separation from God, because that's we're precisely made, theologically speaking, precisely made to be united with God. As to be united with God, and that is heaven, because that's a total fulfillment. Right? Excuse me. On the other hand, hell is self-imposed separation from God, according to the ancient doctrines of the Church, at least the fathers who were accepted as quote unquote orthodox. And so the whole notion of eternal fire and punishment is one of self-imposed punishment. God is a consuming fire. It's one of the analogies used in the Old Testament, certainly for God. And so these are things that you have to look at and separate them from the mythology, in my opinion. Is the fact is that the ancient Jews and the early Christians did not believe in hell as a place of eternal torment, in the sense that it is thought of today. And but that does not mean there is no justice. I have problems with as you do people who are complete predators and complete, completely selfish, in the sense that so much so that it destroys others. Simply walking into some kind of heaven.
 
 [01:58:15] Art Bell:  
-Yes. So yeah, I just can't buy it. I just can't buy it. Paul, hold tight. Top of another hour, incredible stuff with Paul Eno from the High Desert. I'm Art Bell. We are going to open the lines for Paul Eno. So, if you have a question, by all means, grab a phone, come through a portal, and join us. We're talking about the paranormal, sort of generally about the paranormal, but this man does have a deeper understanding than most people I've talked to of it. There's simply no question about it. So, the first question that we had on our little sheet was dead on the money. A very deep understanding of what this is all about. In my opinion, it coincides very much with what I believe, and so maybe that's why I think that. But it certainly is true. All these years of looking into it, and this sounds just about right. Paul Eno, back in a moment.
+Yes.
+
+[01:58:16] Paul F. Eno:  
+So-
+
+[01:58:16] Art Bell:  
+Yeah, I just can't buy it. I just can't buy it. Paul, hold tight. Top of another hour, incredible stuff with Paul Eno from the High Desert. I'm Art Bell. We are going to open the lines for Paul Eno. So, if you have a question, by all means, grab a phone, come through a portal, and join us. We're talking about the paranormal, sort of generally about the paranormal, but this man does have a deeper understanding than most people I've talked to of it. There's simply no question about it. So, the first question that we had on our little sheet was dead on the money. A very deep understanding of what this is all about. In my opinion, it coincides very much with what I believe, and so maybe that's why I think that. But it certainly is true. All these years of looking into it, and this sounds just about right. Paul Eno, back in a moment.
 
 [01:59:12] Art Bell:  
 Once again, Paul Eno. Paul, welcome back.
@@ -1203,10 +1224,28 @@ Yes, it is a great pleasure to finally get to speak to you, Art Bell, and Mister
 Thank you.
 
 [02:13:13] Caller 2 (Jason):  
-I was going to ask more in reference to what you were discussing earlier with hell. The last caller basically took that part of my question away. One thing that I kind of wanted to touch base on and maybe clarify, particularly for you, Art Bell, you spoke about how you have a hard time believing that if someone does something terribly bad like child molestation or yes, murder or something like that, that they can just simply say, "Please forgive me," and then they're forgiven.
+I was going to ask more in reference to what you were discussing earlier with hell. The last caller basically took that part of my question away. One thing that I kind of wanted to touch base on and maybe clarify, particularly for you, Art Bell, you spoke about how you have a hard time believing that if someone does something terribly bad like child molestation or-
+
+[02:13:38] Art Bell:  
+Yes.
+
+[02:13:39] Caller 2 (Jason):  
+Murder or something like that, that they can just simply say, "Please forgive me," and then they're forgiven, and all-
 
 [02:13:43] Art Bell:  
-And that's right. That's right. Even even caller, even if it's genuine. In other words, even if they feel genuine regret for what they did. Right. I mean, somehow the universe, it seems to me, equals things out, and something as horrible as child molestation is not just taken away by saying, "Gee, I'm sorry, I did it."
+That's right. That's right. Even-
+
+[02:13:45] Caller 2 (Jason):  
+And-
+
+[02:13:46] Art Bell:  
+Even, caller, even if it's genuine. In other words, even if they feel genuine regret for what they did.
+
+[02:13:53] Caller 2 (Jason):  
+Right.
+
+[02:13:53] Art Bell:  
+I mean, somehow the universe, it seems to me, equals things out, and something as horrible as child molestation is not just taken away by saying, "Gee, I'm sorry, I did it."
 
 [02:14:08] Caller 2 (Jason):  
 And you're exactly right. You're exactly right. And from listening, you speak, Mr. Eno. I don't want to put words in your mouth, so I'll pose this more as a question. But it sounds like you don't put much faith in the English translation of the Bible. So I won't. I won't use this as a Bible reference, but as my own personal experience, and it's something that I know to be a fact because I used to not have any faith at all. I you know I didn't. I just I hadn't. I hadn't felt anything. Didn't say any. You know I'd spoken words before, but still didn't feel anything. And you're exactly right when you say you don't believe that you can merely ask for forgiveness and all is well. What makes it all well? You know the. You're basically your ticket into heaven is not only ask for forgiveness, but you put your full faith in Jesus Christ and then repent. A lot of people, even Christians, miss this when I say the word repent, that means to physically and spiritually repent of your sin, turn away, turn to Christ, put your full faith and trust and heart into Him, and He will make you a new person as He did me. I mean, I'm telling my, and it was almost overnight, I became a totally different person. My I didn't have the same interests. I no longer wanted to do things that hurt my family, that hurt me. And I mean, it's just a miraculous thing that.

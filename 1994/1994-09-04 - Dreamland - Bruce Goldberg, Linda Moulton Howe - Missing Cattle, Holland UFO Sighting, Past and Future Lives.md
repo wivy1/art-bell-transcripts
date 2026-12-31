@@ -695,7 +695,7 @@ What I said on the news. Now this is a three-minute clip that went nationwide. I
 Yes.
 
 [01:05:00] Bruce Goldberg:  
-The- what happened was I discussed if you can recall the news clip. I discussed accessing the higher self, the superconscious mind level, perceiving the soul's awareness, perceiving its past and future lives, being able to change your future by empowerment, and what people responded to, as lovely as they were, and was so appreciative. This is one of the reasons why I did it, was that they said, you know, doctor, I've never in my entire life ever watched the eleven o'clock news and talk and had somebody talk about the superconscious mind on the eleven o'clock news, and they just never got it before. I mean, you know, it just never never came, especially from a credible source. And therefore, that was one of the main effects people got. Even those that, of course, many of them had their experiences and came to see me. I'm still getting lots of referrals from that. But what what they said was that we really appreciate you having the guts to go to say that, having that aired, and being willing to take that stand, fearing, you know, knowing that of the potential response. The response was all positive. I mean, and I knew it would be, but the point was that I have a certain cosmic purpose or sub cycle in this life of education, and I do not believe in education by, by shall we say, by eggshellness. I believe in education by confrontation and by doing whatever has to be done.
+The- what happened was I discussed if you can recall the news clip. I discussed accessing the higher self, the superconscious mind level, perceiving the soul's awareness, perceiving its past and future lives, being able to change your future by empowerment, and what people responded to, as lovely as they were, and was so appreciative. This is one of the reasons why I did it, was that they said, you know, doctor, I've never in my entire life ever watched the eleven o'clock news and talk and had somebody talk about the superconscious mind on the eleven o'clock news, and they just never got it before. I mean, you know, it just never never came, especially from a credible source. And therefore, that was one of the main effects people got. Even those that, of course, many of them had their experiences and came to see me. I'm still getting lots of referrals from that. But what what they said was that we really appreciate you having the guts to go to say that, having that aired, and being willing to take that stand, fearing, you know, knowing that of the potential response. The response was all positive. I mean, and I knew it would be, but the point was that I have a certain karmic purpose or subcycle in this life of education, and I do not believe in education by, by shall we say, by eggshellness. I believe in education by confrontation and by doing whatever has to be done.
 
 And the network was kind enough to they edited, of course, it down, but they left the sound bites in and the key points. So it was a very nice response and very appreciated. Even people who didn't come to see me just called in. I had calls from all over the country. People said, you know, I can't come to Los Angeles to see you, but you know, doctor, keep up the good work, and I'm really glad to hear what you did.
 
@@ -766,7 +766,13 @@ Well, now see, interestingly, this is this is a the answer is yes but no. I am n
 Now what this shows is that let's say to keep it simple, from experience of doing for 17 years, you and I and everybody out there has at least five major groupings of different futures. We call them frequencies. Let's say frequencies one through five, and let's say that you are on frequency one right now, but your best frequency is number four. If you were then to perceive all five frequencies, which is what I do in my Los Angeles office, and by the way, your listeners can do that via tapes, which I'll talk about later, then then you can switch tracks and go to number four. So if I were to give you some scenario and say, well, you know, 1999, this is going to happen, that will happen on a certain frequency, but not necessarily the one in which you are on.
 
 [01:18:47] Art Bell:  
-No, that's fascinating. Let me tell you why that's fascinating. I've had a lot of people who do prophecy, and most of them say, Doctor, this is a future. It does not have to be this way, or there are alternatives to it. And almost to the person, they always say that, and that kind of coincides with what you're saying about about the way it.
+No, that's fascinating. Let me tell you why that's fascinating. I've had a lot of people who do prophecy, and most of them say, Doctor, this is a future. It does not have to be this way, or there are alternatives to it. And almost to the person, they always say that, and that kind of coincides with what you're saying about-
+
+[01:19:07] Bruce Goldberg:  
+Right.
+
+[01:19:07] Art Bell:  
+About the way it-
 
 [01:19:08] Bruce Goldberg:  
 What they're doing is they're reading books like mine and books by Richard Kupper and books by Fred Alan Wolf and books on quantum mechanics. And what they're doing is being very educated. I'm glad you had that experience because I don't. Most of the people that I have known and I have checked out, I feel like the reincarnation of Houdini half the time. But most of the psychics and channelers and mediums that I've checked out, especially in Southern California, have, shall we say, not weathered well with the test, and they have tried to become very well. This is the future I see it, and that's it, and everything, and you know, and they don't really get it. So I'm glad to see there's another end of the spectrum.
@@ -794,8 +800,20 @@ Years ago, I had a encounter with a ghost. What are those exactly?
 [01:20:35] Bruce Goldberg:  
 Well, the ghosts, the poltergeists, are actually astral bodies. There, when you die or clinically cross into spirit, as the term that we use, you now become a less material form of body that we call an astral body. So what you're getting are the different plane in that astral dimension or astral plane. There are no physical as we know. So now what you see is a body that actually represents the space-time continuum. That's what people call ghosts.
 
-[01:20:58] Art Bell:  
-Doctor, while we're on the subject of ghosts, I've got some pictures of ghosts, the doggonedest thing I've ever seen. I consider them to be legitimate. One partially materialized, and another of a group of people in period dress, taken recently, mostly materialized. They'll stand the hair on the back of your head up. Do you think that's possible?
+[01:20:57] Art Bell:  
+All right. Doctor, while we're on the subject of ghosts, I've got some pictures of ghosts, the doggonedest thing I've ever seen. I consider them to be legitimate.
+
+[01:21:08] Bruce Goldberg:  
+Hmm?
+
+[01:21:08] Art Bell:  
+One partially materialized,
+
+[01:21:10] Bruce Goldberg:  
+Uh-huh.
+
+[01:21:10] Art Bell:  
+And another of a group of people in period dress, taken recently, mostly materialized. They'll stand the hair on the back of your head up. Do you think that's possible?
 
 [01:21:22] Bruce Goldberg:  
 Oh yes. Matter of fact, ghost ghost photography was actually developed by such people as Hans Holzer about 30 years ago, and I've known some people on the East Coast who do that.

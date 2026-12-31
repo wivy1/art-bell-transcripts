@@ -46,7 +46,7 @@ And I'll follow up with him on the grass samples, not only from this mutilation 
 Yeah, I'm sure they love dealing with things like that.
 
 [00:06:38] Linda Moulton Howe:  
-Yeah, I know. They never have an answer. Both cows had their rectums and vagina cut out. The left ears were taken. One cow had all four teats removed smoothly from the udder, leaving a brown residue as if burned off. The other cow's entire udder had been removed in a smooth oval cut, only hide deep. The tongue was removed from deep within the throat of one cow, and its lower jaw flesh was completely stripped down to clean bone.
+Yeah, I know. They never have an answer. Both cows had their rectums and vagina cored out. The left ears were taken. One cow had all four teats removed smoothly from the udder, leaving a brown residue as if burned off. The other cow's entire udder had been removed in a smooth oval cut, only hide deep. The tongue was removed from deep within the throat of one cow, and its lower jaw flesh was completely stripped down to clean bone.
 
 [00:07:08] Art Bell:  
 Holy mackerel!

@@ -26,12 +26,18 @@ Richard, can I come in a minute?
 Absolutely.
 
 [00:07:48] Robert Bauval:  
-Now that, and I must say that I'm very pleased that we teamed up in April and May in England, because I've begun to realize that we, as people who are investigating this from the outside now, have looked upon the situation myself, with being in Egypt and trying to find out from Doctor Hawass himself and the Egyptian authorities, what is going on? And thank goodness, with your contact that you've made with Doctor Schor and the Boris Said, at least to know from this end what is the score. I have a feeling now that you're far more informed than us concerning the Schor Foundation work there and their collaboration with the Boris Said and the Florida State. But I mean, what are they hoping to find? I mean, can we tell this to our listeners?
+Now that, and I must say that I'm very pleased that we teamed up in April and May in England, because I've begun to realize that we, as people who are investigating this from the outside now, have looked upon the situation myself, with being in Egypt and trying to find out from Doctor Hawass himself and the Egyptian authorities, what is going on? And thank goodness, with your contact that you've made with Doctor Schor and the Boris Said, at least to know from this end what is the score. I have a feeling now that you're far more informed than us concerning the Schor Foundation work there and their collaboration with the Boris Said and the Florida State. But I mean, what are they hoping to find? I mean, can we tell this to our listeners? I mean, you- the Schor... at this stage.
+
+[00:08:49] Graham Hancock:  
+Presumably they-
 
 [00:08:51] Richard C. Hoagland:  
-I mean, at this stage, this is what I asked tonight. I specifically asked Boris and through him, Joe Schor, what it is that I can say regarding our conversations, and they basically gave me carte blanche to say anything I want. So let me try to, you know, work through this and bring everyone up to speed at the same time.
+This is what I asked tonight. I specifically asked Boris and through him, Joe Schor, what it is that I can say regarding our conversations, and they basically gave me carte blanche to say anything I want. So let me try to, you know, work through this and bring everyone up to speed at the same time.
 
-[00:09:06] Robert Bauval:  
+[00:09:06] Graham Hancock:  
+Very good.
+
+[00:09:07] Robert Bauval:  
 Yes. We've been all ears here, Richard.
 
 [00:09:07] Richard C. Hoagland:  
@@ -43,8 +49,8 @@ Excuse me, Richard. Can you, for the sake of the audience, lay that evidence out
 [00:10:28] Richard C. Hoagland:  
 Not without a great deal of background and digression, so for the time being, the audience will just have to believe that we're all in agreement that it's pretty important. In fact, it was so interesting that I believe-and correct me if I'm wrong, gentlemen-that you, Robert and Graham, decided to write the three-section article for the Daily Mail, based in part on the evidence we provided.
 
-[00:10:51] Graham Hancock:  
-The article in the Daily Mail was the issue of possible signs of life in the meteorite from Mars.
+[00:10:49] Graham Hancock:  
+Well, actually, what prompted the article in the Daily Mail was the issue of possible signs of life in the meteorite from Mars.
 
 [00:10:59] Robert Bauval:  
 Indeed, and following the conferences that we had with you in the UK in England, Richard, I must admit that although we were rather novices on the subject at the time, I have been very, very convinced that there is a lot to investigate here, and that you've done a great service in bringing this to the attention of the public. We're referring to your work on Mars now. But could you please carry on with this meeting with Doctor Schor that you've had?
@@ -290,7 +296,10 @@ I think you should insist on the media of the world being present.
 Well, I think the media are going to be present. I mean, I would tell people on the phone here that
 
 [00:31:56] Robert Bauval:  
-This contradicts a statement that of another interview that was given by Zahi Hawass to an American network, an American TV independent company. He was interviewed by. by what name? Dave. Oh yeah, they're Dave Bell. Kind of ours. Dave Bell interviewed the BBC, yeah. And he actually said, I mean, he, Doctor Hawass, actually said that he will not allow journalists at the Giza Plateau. In fact, he said he won't allow journalists even into the pyramids. Never mind under the Sphinx. So what's going on, Richard? I mean, I tend to believe that what Joseph Schor is saying is utterly correct. I'm very pleased that he has come out and has expounded to you his intentions, and he's decided to be totally open about this matter. We commend this, and we're fully behind it. What we are still puzzled is the contradiction of information at the most stunning and extraordinary level, coming from Dr. Zahi Hawass himself on this matter. But can I return to this meeting that you've had with Dr. Schor? Okay.
+This contradicts a statement that of another interview that was given by Zahi Hawass to an American network, an American TV independent company. He was interviewed by. by what name? Dave. Oh yeah, they're Dave Bell. Kind of ours. Dave Bell interviewed the BBC, yeah. And he actually said, I mean, he, Doctor Hawass, actually said that he will not allow journalists at the Giza Plateau. In fact, he said he won't allow journalists even into the pyramids. Never mind under the Sphinx. So what's going on, Richard? I mean, I tend to believe that what Joseph Schor is saying is utterly correct. I'm very pleased that he has come out and has expounded to you his intentions, and he's decided to be totally open about this matter. We commend this, and we're fully behind it. What we are still puzzled is the contradiction of information at the most stunning and extraordinary level, coming from Dr. Zahi Hawass himself on this matter. But can I return to this meeting that you've had with Dr. Schor?
+
+[00:33:12] Richard C. Hoagland:  
+Okay.
 
 [00:33:13] Graham Hancock:  
 Sorry, there's one. I have to say this. It's very important that people understand this, and I want to say this very, very strongly. This cannot be a private party at the Sphinx. This is a public affair, and it must involve the world media to the fullest extent possible. Richard C. Hoagland alone cannot represent the world public on this issue.
@@ -308,10 +317,16 @@ All right, let's find out how much media is invited. Richard, you alluded to me 
 Well, there are several networks which are, how should I say, in negotiation.
 
 [00:34:06] Art Bell:  
-Okay, so
+Okay, so-
 
 [00:34:06] Richard C. Hoagland:  
-I can represent that. Let me let let me say very specifically, that Boris Said asked me tonight to have you call him. All right, at home to discuss your presence, Art Art Bell, on the plateau, representing the audience that's listening to us across America tonight.
+I can represent that.
+
+[00:34:07] Art Bell:  
+So-
+
+[00:34:07] Richard C. Hoagland:  
+Let me say very specifically, that Boris Said asked me tonight to have you call him. All right, at home to discuss your presence, Art Art Bell, on the plateau, representing the audience that's listening to us across America tonight.
 
 [00:34:28] Art Bell:  
 All right, so I'm some...

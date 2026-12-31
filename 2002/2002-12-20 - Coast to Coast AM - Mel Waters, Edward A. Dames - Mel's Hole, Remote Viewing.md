@@ -1858,7 +1858,13 @@ It's been a bugbear for us for a long time because the tech, the technologies in
 You know the famous picture, right, of the general kneeling down and the little sort of aluminum foil and junk on the floor. They had this thing on Fox. I hope you saw it, Ed.
 
 [01:41:33] Edward A. Dames:  
-No, I don't watch television. I'll be on television a special about missing children this year, but I don't watch it.
+No, I don't watch television.
+
+[01:41:35] Art Bell:  
+You didn't see it. All right.
+
+[01:41:35] Edward A. Dames:  
+I'll be on television, a special with- about missing children this year, but I don't watch it.
 
 [01:41:43] Art Bell:  
 Okay, but here's my point. They decoded what the general was holding in his hand. That was a you know a sort of a disinformation photo op. However, they digitally enhanced the message that the general was holding in his hand, and guess what, Ed? It confirmed what we have all thought about Roswell. It used the word victims, some kind of bodies. It had in it this message he was holding in his hand, the word disc and recovered and victims and stuff like that. All kinds of things that they found in this message, the general was holding.

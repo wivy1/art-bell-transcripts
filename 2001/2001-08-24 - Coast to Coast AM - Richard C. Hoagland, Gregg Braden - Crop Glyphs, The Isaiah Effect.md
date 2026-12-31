@@ -617,7 +617,7 @@ Just across the fence.
 Is that-
 
 [00:28:32] Richard C. Hoagland:  
-A stone's throw.
+A stone's throw. Literally.
 
 [00:28:33] Art Bell:  
 Yeah, is that dish manned 24 hours?
@@ -953,7 +953,13 @@ Which, of course, Steve Greer and I are total agreement that it's the stupidest 
 Yes.
 
 [00:39:33] Richard C. Hoagland:  
-You know, it's kind of those you don't do tooth things. You don't piss into the wind. You don't tug on Superman's cape. Which I would add, number three, you don't put our stupid, dumb weapons in orbit to maybe tick off somebody who's trying to be really, really, really, really delicate about. Hey guys, this is what you used to be, and I see this now as a major power play, and I want to bring it down to the-
+You know, it's kind of those you don't do two things. You don't piss into the wind. You don't tug on Superman's cape.
+
+[00:39:39] Art Bell:  
+Yes, right.
+
+[00:39:39] Richard C. Hoagland:  
+Which I would add, number three, you don't put our stupid, dumb weapons in orbit to maybe tick off somebody who's trying to be really, really, really, really delicate about. Hey guys, this is what you used to be, and I see this now as a major power play, and I want to bring it down to the real world.
 
 [00:39:55] Art Bell:  
 But how else would you expect our military to react, Richard? Their job is to prepare,
@@ -1508,7 +1514,13 @@ Oh my!
 It is a photograph of an energetic imprint in London from a woman in the states that is derived from a droplet of blood.
 
 [01:42:04] Art Bell:  
-Oh my God! Tell me about this machine. What was this machine?
+Oh my God! What-
+
+[01:42:05] Gregg Braden:  
+Now, one of-
+
+[01:42:05] Art Bell:  
+Tell me about this machine a little bit. What was this machine?
 
 [01:42:08] Gregg Braden:  
 Well, this is-it's all based on very, very fundamental principles that we know as radionics, psychotronics, that are tuning into what we call the quantum hologram. Now, one of the things when we show this on the big screen in our workshops, one of the things that is conspicuously absent in this image, and it's upside down the way it was scanned. And I apologize.

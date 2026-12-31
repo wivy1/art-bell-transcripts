@@ -1575,10 +1575,16 @@ Right.
 It was the pilots when they got close enough, they were able to lock on with it with their AIM-9 missiles. Now, an AIM-9 is an infrared missile, and so that triggered me to think, well, if that AIM-9 can detect it, then that's a low-intensity target. We could probably see it with our spy satellite. So I did some calculations, and sure enough, with that type of a signal, we could detect that. So then I started trying to find out just precisely what we had at the time that could see it. And so several Freedom Information Act requests later, I got what is called an individual target event database, or an itty bitty, as we call it.
 
 [01:21:24] Art Bell:  
-Itty bitty.
+An itty bitty?
 
 [01:21:25] Ron Regehr:  
-An itty bitty, and in the itty bitty, there was at the precise time of the Iranian UFO, there was a sighting, and in the itty bitty, where we recorded the sighting,
+An itty bitty. And-
+
+[01:21:31] Art Bell:  
+Okay.
+
+[01:21:32] Ron Regehr:  
+In the itty bitty, there was at the precise time of the Iranian UFO, there was a sighting, and in the itty bitty, where we recorded the sighting,
 
 [01:21:46] Art Bell:  
 Right.

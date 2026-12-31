@@ -492,10 +492,10 @@ Well, yes. Some of the fastest chips right now are a little over four gigahertz.
 Well, it's still nothing more than yes, no, yes, no, yes, no, all the way through, right?
 
 [01:03:42] Charles Shults III:  
-Well, that's correct, and some systems have been suggested that would use more than binary, that would use multiple state logic, and they would move faster. But it makes the design far more complicated. So binary seems to be the rule for now, and probably will be for quite a long time. Yes and no, all the way from top to bottom. But the ability to make them smaller and faster, and even you know more powerful by putting more in parallel, is what we're going to gain. After all, the human brain doesn't use very fast units; they switch in the scale, you know, on the scale of milliseconds, thousandths of a second. Whereas processors are generally running in the billionths of a second, and yet we don't see processors running around shaking your hand and ordering things on you know online and eating lunch with you. And then probably -
+Well, that's correct, and some systems have been suggested that would use more than binary, that would use multiple state logic, and they would move faster. But it makes the design far more complicated. So binary seems to be the rule for now, and probably will be for quite a long time. Yes and no, all the way from top to bottom. But the ability to make them smaller and faster, and even you know more powerful by putting more in parallel, is what we're going to gain. After all, the human brain doesn't use very fast units; they switch in the scale, you know, on the scale of milliseconds, thousandths of a second. Whereas processors are generally running in the billionths of a second, and yet we don't see processors running around shaking your hand and ordering things on you know online and eating lunch with you. And the problem is-
 
 [01:04:23] Art Bell:  
-Will we someday? Is a very important question.
+Will we- Will we someday? Is a very important question.
 
 [01:04:26] Charles Shults III:  
 Well, we probably will. I certainly do expect that we will. And the reason is, we're going to be doing things differently-not just switching things on and off, but doing it in a massively parallel fashion. And so, nanotechnology gives you the ability to create thousands or millions or billions of processors that work in parallel, and each of them would be very simple, but altogether, as an aggregate, they can outperform the human brain certainly.
@@ -1122,10 +1122,19 @@ All right. Sounds great. I'm a long-time listener. Love the show. One thing, a q
 I saw it many years ago.
 
 [02:06:26] Caller 6 (Justin):  
-Yes, that's kind of like a way that you said if somebody had that kind of power, that it could possibly be abused that way as well. But I just wanted to know your take on that. Does that - It may be religious and then scientific, but does that mean that we would no longer have a soul?
+Yes, that's kind of like a way that you said if somebody had that kind of power, that it could possibly be abused that way as well. But I just wanted to know your take on that. Does that - It may be religious and then scientific, but does that mean that we would no longer have a soul? Or-
+
+[02:06:44] Art Bell:  
+Okay.
 
 [02:06:44] Charles Shults III:  
-Okay, that's a very good question. I guess I could counter with another question. First of all, I don't think that we would lose our humanity just because we had used nanotech to repair any damage. I mean, presently we use a lot of medical technologies that never existed, you know, in the wild, to perform treatment and to help us through our lives. But we don't consider ourselves less than human. If you, however, used nanotechnology to make an exact duplicate of yourself that had all of your memories and everything, would the duplicate have no soul? If you could tell, if you couldn't tell the two apart, how could you tell who did and did not have a soul? It raises some very interesting theological questions because it comes right down to what is a soul and where does it come from. As far as resurrection of the dead, it's all going to depend on how well your nanotech works and how much damage has been inflicted on the dead. You know, it may be very possible to repair the body no matter what's been done to it, but if you can't get the brain to work properly, I don't think you'd want an immortal maniac on your hands.
+Well, that's a very good question.
+
+[02:06:46] Art Bell:  
+Yeah.
+
+[02:06:46] Charles Shults III:  
+I guess I could counter with another question. First of all, I don't think that we would lose our humanity just because we had used nanotech to repair any damage. I mean, presently we use a lot of medical technologies that never existed, you know, in the wild, to perform treatment and to help us through our lives. But we don't consider ourselves less than human. If you, however, used nanotechnology to make an exact duplicate of yourself that had all of your memories and everything, would the duplicate have no soul? If you could tell, if you couldn't tell the two apart, how could you tell who did and did not have a soul? It raises some very interesting theological questions because it comes right down to what is a soul and where does it come from. As far as resurrection of the dead, it's all going to depend on how well your nanotech works and how much damage has been inflicted on the dead. You know, it may be very possible to repair the body no matter what's been done to it, but if you can't get the brain to work properly, I don't think you'd want an immortal maniac on your hands.
 
 [02:07:45] Art Bell:  
 That's right. That's correct. But there are people currently cryogenically freezing themselves on the promise of exactly this kind of technology coming along. What do you think about that?
@@ -1412,8 +1421,11 @@ Hi, Art Bell. Hi, Charles. I'm Tim from Medford, Oregon. I was curious: could na
 [02:31:03] Charles Shults III:  
 Well, it very well could. There are a lot of things that we could do with nanotech that we couldn't do any other way, and a lot of the things that people see in the Star Trek series and movies could actually be duplicated using nanotechnology. So, yes, I could see where we could have new materials, you know, foods, the ability to replicate materials that we haven't even thought of. Everything you ever need would essentially be a blueprint in the computer, and you just order it and have it made right away. So, sure. Again we could have the holodeck technology that you mentioned. You know that was mentioned. That could easily be done. We've got, in fact, a new material, a metamaterial, that's coming out very shortly, that will allow for something called a negative index of refraction. This is an optical term, and it means that the material would work counterintuitively with light. That you could project a scene into the material, and it would materialize above the material. So you could actually make those floating in midair holographic displays quite likely. And we're going to be seeing some tests of those materials in the next year or two.
 
+[02:32:05] Caller 16 (Tim):  
+Hmm-
+
 [02:32:05] Art Bell:  
-Isn't there, yeah? Isn't there some danger, Sir Charles, that with a holodeck type of technology, I don't know that we'd all sort of disappear into a video game like play world, and our arms literally would be hanging by our sides?
+Isn't there- Yeah. Isn't there some danger, Sir Charles, that with a holodeck type of technology, I don't know that we'd all sort of disappear into a video game like play world, and our arms literally would be hanging by our sides?
 
 [02:32:23] Charles Shults III:  
 Well, we're seeing the beginnings of that right now with the video games we've got as they become better and more engaging. So, yes, absolutely, we're going to see a lot of people who will just drop out of reality.
@@ -1457,8 +1469,17 @@ Materials, maybe in a very controlled environment, you try to put them out there
 [02:36:57] Charles Shults III:  
 Well, you know, if it turns out that nanotech is not a viable technology, we'll find out real fast. And if it's something that doesn't survive in the world as a whole and in the environment, that might actually be to our advantage because it could prevent the gray goo scenario.
 
+[02:37:11] Caller 17:  
+Well, yeah.
+
 [02:37:12] Art Bell:  
-How much of a - caller, hold on a sec. How much of a possibility, Sir Charles, is it that nanotech is just flat gonna fail? I mean, obviously, this caller's a doubter. How much of a possibility is there?
+How much-
+
+[02:37:12] Charles Shults III:  
+And there is prob-
+
+[02:37:13] Art Bell:  
+How much of a po- Well, caller, hold on a sec. How much of a possibility, Sir Charles, is it that nanotech is just flat gonna fail? I mean, obviously, this caller's a doubter. How much of a possibility is there?
 
 [02:37:25] Charles Shults III:  
 Well, consider that we can make machines using metals and ceramics that can survive conditions that organic molecules will not. If we convert that sort of information and structure down to the nanoscale, we could make microscopic robots that are far more durable than cells. And you know, the bottom line is we're going to find out what's going to work best. And I do believe that nanotech will work because it works at the very fundamental level. Consider that to split a boulder in half, you don't have to take a three-centimeter-wide strip out of it. You only need to take a few molecule-wide strip right out of the middle. And nano is very suited for that.

@@ -667,7 +667,13 @@ Oh yes.
 And you know, there's a lot of discussion about why that is. And without going into my whole dissertation on that, I really believe that we are. That we are. We are spiritual beings. The force that gives us life is very mysterious.
 
 [00:52:21] Art Bell:  
-Well, there's two ways to look at it. Either the human mind once used a lot more of its brain, and now is actually using less. Kind of depressing, or the other way around-that we are progressing, that evolution continues with the hand of God. Thank you, and that we will eventually use more and more of our brain. That's a more pleasant one to believe.
+Well, there's two ways to look at it. Either the human mind once used a lot more of its brain, and now is actually using less. Kind of depressing.
+
+[00:52:29] Caller 7 (Jerry):  
+Mm-hmm.
+
+[00:52:30] Art Bell:  
+Or the other way around-that we are progressing, that evolution continues with the hand of God. Thank you, and that we will eventually use more and more of our brain. That's a more pleasant one to believe.
 
 [00:52:41] Caller 7 (Jerry):  
 That's maybe the more pleasant, but I tend to agree with the first-that that at one time, you know, if you believe in a literal translation, that at one time man did have that full use and capacity of his brain.
@@ -2218,13 +2224,13 @@ Maybe I chose this, see?
 Either that, or then there's another possibility, and that is that there is such a thing as reincarnation, and you're serving out what you're meant to be serving out, or try to conquer or fight in this life.
 
 [02:01:06] Caller 25 (Ron):  
-Yeah, but for some reason, I can't get my conscious mind to accept that, even though I, I, I, I.
+Yeah, but for some reason, I can't get my conscious mind to accept that, even though I-
 
 [02:01:12] Art Bell:  
-Well, I'm with you, and if I
+Well, I'm with you, and if-
 
 [02:01:14] Caller 25 (Ron):  
-Entertain it as a theory, and you know, I can say, okay, that's a possibility, but I still can't get my conscious mind to say, okay.
+I entertain it as a theory, and you know, I can say, okay, that's a possibility, but I still can't get my conscious mind to say, okay.
 
 [02:01:20] Art Bell:  
 And I wouldn't, I wouldn't, if I were you, if I were in your wheelchair, so to speak, I'd be fighting right to the end, trying to do something about it.
@@ -2400,10 +2406,10 @@ I got the strong impression from the gentleman that he, although he agreed with 
 Yes.
 
 [02:13:49] Caller 27:  
-That right away Linda would not. I mean, she'd freeze up. You know, she would accuse these people of being CIA plants or being government sympathizers. People people all the way up to like Bo Gritz, who has, I guess, applauded her work. But whenever he. Yeah,
+That right away Linda would not. I mean, she'd freeze up. You know, she would accuse these people of being CIA plants or being government sympathizers. People people all the way up to like Bo Gritz, who has, I guess, applauded her work. But whenever he-
 
 [02:14:08] Art Bell:  
-They've had a feud going for a while now.
+Yeah, they've had a feud going for a while now.
 
 [02:14:10] Caller 27:  
 I was wondering if you had ever carried. I very rarely get an opportunity to listen to you at length, and I was wondering if you ever had anybody along those lines that would have honest, legitimate criticism, maybe about technical aspects of her work, not necessarily antagonistic towards her perspective. But
@@ -3669,7 +3675,19 @@ Well, that's exactly what it is.
 Without question. But I guess the point I'm saying is with property rights, and I think the civil rights have gone too far, which says we exalt the victim to a certain point where every personal slight becomes only way to remedy that.
 
 [03:13:00] Art Bell:  
-Yeah, but I don't read that. Yeah, I know, sir. I know, sir. I know, sir. But I don't care. I think that it was justified in this case.
+Yeah, but I don't read that-
+
+[03:13:01] Caller 40 (Bob):  
+Is by-
+
+[03:13:01] Art Bell:  
+Yeah, I know, sir.
+
+[03:13:02] Caller 40 (Bob):  
+Is by multimillion-dollar da-
+
+[03:13:02] Art Bell:  
+I know, sir. I know, sir. But I don't care. I think that it was justified in this case.
 
 [03:13:07] Caller 40 (Bob):  
 Okay, let me just wrap it up with this. At what point do you just ask a waiter, a waitress, or a manager? "I am looking for service. Do you want my business or not?" And say, "With that, I will take my business elsewhere."

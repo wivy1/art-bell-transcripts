@@ -342,7 +342,7 @@ Thank you so much, Art Bell.
 It is honestly, it's a pleasure to have you here. I have just been dying to do this, and I'm-I don't know where to begin. Yes, I do. I'd kind of like to know if you wouldn't mind how the very beginning of this manifested. In other words-
 
 [00:41:18] Amelia Kinkade:  
-It's a funny feline, you were going to ask me that.
+I had a funny feline you were going to ask me that.
 
 [00:41:22] Art Bell:  
 Funny feline.
@@ -674,7 +674,13 @@ Nonsense, human nonsense. And one of the things that I teach, and it's so counte
 Well, I agree with you, and I too serve up apologies to the dog lovers. There are many out there, and I'm sure they have their own fan club. But for me, it's cats, and they're just such special animals, but so in other words, like many other disciplines, like remote viewing and many other things, you quiet your mind, but you say and you say then just go down, let your-
 
 [01:14:31] Amelia Kinkade:  
-Into what we're talking about. I mean, it seemed like a segue, but it wasn't.
+Into what we're talking about.
+
+[01:14:31] Art Bell:  
+What's the right word-
+
+[01:14:33] Amelia Kinkade:  
+I mean, it seemed like a segue, but it wasn't. If you're so-
 
 [01:14:36] Art Bell:  
 No, I'm going to try this, so I want to really understand it. You let your consciousness go down. You said-
@@ -815,10 +821,10 @@ How do you delineate between what the cat's feeling, and same problem remote vie
 Because you check your instrument first. If you are a completely clear instrument, let's say that you don't have a bad knee, or let's say that you do, and you're aware of that, so you log that information. Then we ask the donkey on the stage. This really happened in London. Incredible story. I had 150 people in a room, and we had a donkey on the stage, and the owner said to me - the guardian, excuse me - "Is the donkey in any pain?" I look out and I ask the question. I look out into the audience, and dozens of people had one hand over their left jaw, and they were all kind of going ow. It was really obvious. Then I started walking around, and three people in the audience had drawn something that looked like a little lightning bolt. Now this is getting to the dun dun dun dun dun stage.
 
 [01:31:04] Art Bell:  
-Yeah, yeah,
+Yeah, yeah. Sure is.
 
 [01:31:05] Amelia Kinkade:  
-You know where they're making mud mountains in their living room. You know that scene from Closing.
+You know where they're making mud mountains in their living room. You know that scene from Close Encounters?
 
 [01:31:09] Art Bell:  
 Yes, of course.
@@ -857,16 +863,22 @@ Well, another one. I went into her pen, and I said, "Who's your favorite person?
 Well, one of the things that happens a lot is that the people will argue with you. All the keepers said we don't know who you're talking about. There's no one here named Bob. But the black and white dog was a sheep dog that she had grown up with, and was actually on the property. And they would put the dog in her pen, and the cheetah would play with the dog. And I was on the way out of the sanctuary, and a guy walked in, and was introduced to me, and it was Bob, and he was a new volunteer, and he only took care of Zaza, this one particular cheetah. Now I'm talking about the cats at Cheetah Outreach in Cape Town. So you ask me what does a cat think about? Well, they think about the same things humans think about.
 
 [01:36:52] Art Bell:  
-Well, and in
+Mm, well.
 
 [01:36:53] Amelia Kinkade:  
-Not, I mean, they don't build rocket ships and fly to the moon.
+And in- not, I mean, they don't build rocket ships and fly to the moon.
 
 [01:36:57] Art Bell:  
 And they don't file tax returns.
 
 [01:36:58] Amelia Kinkade:  
-They don't file tax returns, but they think about their relationships. The one cheetah was telling me how much he missed his mate, how much he missed his children, and was worried about them. They were getting relocated. They were getting sent to another sanctuary. He knew that. They're aware of their health problems. They're thinking about that. They're aware of the games and the toys and the things that they play with.
+They don't file tax returns, but they think about their relationships.
+
+[01:37:00] Art Bell:  
+I mean, you said it yourself there. We're-
+
+[01:37:03] Amelia Kinkade:  
+The one cheetah was telling me how much he missed his mate, how much he missed his children, and was worried about them. They were getting relocated. They were getting sent to another sanctuary. He knew that. They're aware of their health problems. They're thinking about that. They're aware of the games and the toys and the things that they play with.
 
 [01:37:25] Art Bell:  
 Huh.
@@ -1558,16 +1570,16 @@ Oh, good morning. Good morning. Good morning. I have a question. I tend to bring
 Right.
 
 [02:31:55] Caller 17 (Billy):  
-And all seven of my cats that I've had for a couple years now have been exposed to that. So I'm scared to death that it is a death sentence for all of them. And the one, you know, I took the cat and they put her down. And it's like the vet said that I should just have them all put down to avoid.
+And all seven of my cats that I've had for a couple years now have been exposed to that. So I'm scared to death that it is a death sentence for all of them. And the one, you know, I took the cat and they put her down. And it's like the vet said that I should just have them all put down to avoid them being-
 
 [02:32:18] Amelia Kinkade:  
 Oh gosh, no, absolutely not.
 
 [02:32:20] Caller 17 (Billy):  
-Okay, that's and it's like it's been absolutely okay.
+Okay, that's- and it's like it's been breaking my heart.
 
-[02:32:24] Amelia Kinkade:  
-They develop immunities more than we give them credit for. Now they're out being exposed to cats that have leukemia and cats that have AIDS. Now this is no different from a human virus. You're not going to catch every virus you're exposed to. If you were, we'd all be dead.
+[02:32:22] Amelia Kinkade:  
+Absolu- okay. They develop immunities more than we give them credit for. Now they're out being exposed to cats that have leukemia and cats that have AIDS. Now this is no different from a human virus. You're not going to catch every virus you're exposed to. If you were, we'd all be dead.
 
 [02:32:42] Art Bell:  
 Right.

@@ -986,10 +986,16 @@ Oh, consider going out and buying a the best luxury Mercedes you could get, $40,
 Well, that's what I had to spend about fifty, and the average person right now is not prepared to spend that kind of money.
 
 [01:00:19] Richard Perez:  
-They don't have to. If we were to take that average home and do what we do with every solar electric system, we start with a load. We start with a on the consumption side, and we go through and we point out just like you mentioned earlier, compact fluorescents. That's a good place to start. We go and we make war on those 100- and 60-watt light bulbs. I mean, they're really better heaters than they are light lighters.
+They don't have to. If we were to take that average home and do what we do with every solar electric system, we start with a load. We start with a on the consumption side, and we go through and we point out just like you mentioned earlier, compact fluorescents. That's a good place to start. We go and we make war on those 100- and 60-watt light bulbs.
+
+[01:00:42] Art Bell:  
+Yeah.
+
+[01:00:42] Richard Perez:  
+I mean, they're really better heaters than they are lighting.
 
 [01:00:46] Art Bell:  
-Oh, you're absolutely right.
+Light providers. Oh, you're absolutely right.
 
 [01:00:48] Richard Perez:  
 I mean, about 95% of the energy you shove into that light bulb comes out as heat.

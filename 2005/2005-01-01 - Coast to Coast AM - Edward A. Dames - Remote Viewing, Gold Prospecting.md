@@ -5,7 +5,7 @@
 **Topics:** Remote Viewing, Gold Prospecting  
 
 [00:00:31] Art Bell:  
-From the High Desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the entire world. This, of course, is Coast to Coast AM, and I'm Art Bell here to escort you through the remainder of the weekend. Long one it is, Ross, from a broadcast point of view, and what a pleasure to have escorted you into the new year. Here it is, 2005. It's here. We're already in it. The tsunami now was in the last year, albeit not very far. That's the head of the news. Of course, it continues to be. A day after President Bush upped the U.S. pledge to $350 million, after certain people accused us of being cheap, the Japanese Prime Minister announced Saturday his country would contribute up to $500 million to relief efforts. The increased aid came as a deluge from the skies deepened the misery for tsunami-stricken areas. What are they getting? Flash floods in Sri Lanka. Deadly disease ahead. A magnitude 5.9 aftershock. A total of about $2 billion now pledged. So they're going to get help, and they sure do need it. What an incredible, as I said last night, biblical event, and it is. I mean, if this had happened, then it would be in the Bible. I'm sure of it. Al Qaeda's- In other news. There is other news. Al Qaeda's arm in Iraq has released a video Saturday showing its militants lining up five captured Iraqi security officers and executing them in cold blood right in the street. Part of a thing, you know, a whole campaign to turn people against the possibility of any elections. And I don't know. I'd say it's even money on the elections. What do you think?
+From the High Desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the entire world. This, of course, is Coast to Coast AM, and I'm Art Bell here to escort you through the remainder of the weekend. Long one it is for us from a broadcast point of view, and what a pleasure to have escorted you into the new year. Here it is, 2005. It's here. We're already in it. The tsunami now was in the last year, albeit not very far. That's the head of the news. Of course, it continues to be. A day after President Bush upped the U.S. pledge to $350 million, after certain people accused us of being cheap, the Japanese Prime Minister announced Saturday his country would contribute up to $500 million to relief efforts. The increased aid came as a deluge from the skies deepened the misery for tsunami-stricken areas. What are they getting? Flash floods in Sri Lanka. Deadly disease ahead. A magnitude 5.9 aftershock. A total of about $2 billion now pledged. So they're going to get help, and they sure do need it. What an incredible, as I said last night, biblical event, and it is. I mean, if this had happened, then it would be in the Bible. I'm sure of it. Al Qaeda's- In other news. There is other news. Al Qaeda's arm in Iraq has released a video Saturday showing its militants lining up five captured Iraqi security officers and executing them in cold blood right in the street. Part of a thing, you know, a whole campaign to turn people against the possibility of any elections. And I don't know. I'd say it's even money on the elections. What do you think?
 
 Weird story. Authorities investigating two incidents. I'm sure you've heard about it if you keep up on the news. If you're news junkie like I am. Laser beams. People aiming laser beams at pilots and airplanes in the New Jersey near Teterboro Airport. People - they don't know who - aiming green lasers at jets. And then they had some of their own aircraft up looking for it all, and they got hit with them too. So somebody's screwing around with lasers on the East Coast. Stupid, stupid, stupid people. Let's shine a laser at that jet and see what happens.
 
@@ -151,7 +151,7 @@ Yeah. Listen, we're off in unknown territory. We don't know.
 Absolutely, and if we think about the things in more of the Hindu aspect of the 4-billion-year life cycle. You know, everything has to regenerate, including the earth. That's why I'm at ease with what's going on. But as far as surviving, well, we got to take up to the woods.
 
 [00:20:33] Art Bell:  
-All right, sir. I appreciate your call. I'm bottom of the hour, and I got to go.
+All right, sir. I appreciate your call. I'm bottom of the hour, and I got to go. You have a-
 
 [00:20:36] Caller 4:  
 Thanks, Art.
@@ -610,9 +610,15 @@ No, I don't have any follow-up, nor do I have any evidence, not even a little bi
 I have doubts myself. That's an awful big thing to happen. It had to be take an awful lot of explosives to do that.
 
 [00:41:43] Art Bell:  
-Yeah, no, I don't think man had anything to do with this. But you never know. Yeah, you're very welcome.
+Yeah, no, I don't think man had anything to do with this. But you never know.
 
-[00:41:50] Caller 13 (Robert):  
+[00:41:48] Caller 13 (Robert):  
+I thank you very much.
+
+[00:41:49] Art Bell:  
+Yeah, you're very welcome. I-
+
+[00:41:51] Caller 13 (Robert):  
 I praise you being on the air and stay alive and stay above ground.
 
 [00:41:54] Art Bell:  
@@ -1608,8 +1614,8 @@ Yeah, I've heard this before too, and I get all-
 [01:45:51] Art Bell:  
 Well, I'm sure you have.
 
-[01:45:54] Edward A. Dames:  
-Well, you're never the same. Every day you wake up, you're not the same. You recreate your world and things like that. You try to be the same, but for the people in Sri Lanka, life's not going to be the same as it was two weeks ago. So things change. Yeah, information can change you, but it didn't change who I am. It didn't change me spiritually. Scared the crap out of me, but it didn't change me in terms of my personality.
+[01:45:53] Edward A. Dames:  
+Yeah. Well, you're never the same. Every day you wake up, you're not the same. You recreate your world and things like that. You try to be the same, but for the people in Sri Lanka, life's not going to be the same as it was two weeks ago. So things change. Yeah, information can change you, but it didn't change who I am. It didn't change me spiritually. Scared the crap out of me, but it didn't change me in terms of my personality.
 
 [01:46:17] Art Bell:  
 Yeah, well, that's a chilling thing just to think that Satan is a real entity.
@@ -2350,9 +2356,9 @@ Right.
 And, Mister Ed Dames, I love you. I think you're amazing, and Art Bell, I love you too. I think you're great, and the question I have is, I would like to know if Maitreya is the Antichrist, and I'd like to know what the scariest thing that you remote viewed on the devil, and if there's any way possible I could write you a letter. I really want to write you a letter.
 
 [02:35:34] Art Bell:  
-All right, hold it there. All right, so Ed,
+All right, hold it there. All right, so Ed, you want- One-
 
-[02:35:40] Edward A. Dames:  
+[02:35:41] Edward A. Dames:  
 I'm not going to cast aspersions on anybody, so I'm not going to answer that question. Okay, if you can't say anything good about somebody, don't say anything at all. Right?
 
 [02:35:50] Art Bell:  
@@ -2683,10 +2689,10 @@ No, no, I have a job to do there, and that's not one of them. That is not one of
 Have you thought about running any seminars out in this part of the world?
 
 [02:48:53] Edward A. Dames:  
-No, no, I'm going there for one reason.
+No, no, I'm going there for one reason, one-
 
 [02:48:55] Art Bell:  
-No, you know what Wichita is, and it's that kind of business. So, thank you, caller, but the answer is, and I understand why, it's a no. Wildcard line, you're on the air with Major Ed Dames.
+No, Wichi- you know what Wichita is, and it's that kind of business. So, thank you, caller, but the answer is, and I understand why, it's a no. Wildcard line, you're on the air with Major Ed Dames.
 
 [02:49:06] Caller 28:  
 Yes, thank you very much, Ed. I appreciate you being on the show. I appreciate the intellect that you bring. It's always a joy to hear you on the program. I'd like to ask you a question, please. I received a rather disturbing phone call from an elderly aunt of mine one week ago, who lives in Washington State. Her husband recently passed away, and two of his nephews called her to wish her goodbye as they were leaving Washington State and moving to Canada, and the reason they stated for doing so is because they believe that there are these prison camps that are being built throughout the U.S., including there in Washington State, and supposedly these prison camps are being targeted towards Christian Americans who live here in the country.
@@ -2739,8 +2745,8 @@ Yes.
 [02:50:45] Caller 29 (Jeff):  
 Coordinates.
 
-[02:50:46] Edward A. Dames:  
-Yes, as I'm- We can use the position if we use an orrery program. An orrery is an old English word. An orrery was a device that showed the relative positions of the sun as it moved around the Earth, because you know that that's the way things work. It was a clockwork that really did display, albeit the wrong, the wrong mech- the wrong model, the relative positions of the heavenly bodies. Nowadays, there's software orreries. So if we get and if we average out, let's say we get a team of six viewers, and we're looking at an event in the future, let's say an earthquake, for instance, in a specific area of the world, and we want to know when that happens, we can turn our attention to the relative positions of the inner or the outer planets, something like that. Average them out, and then stick that into a software program orrery and look at that and get a general description of where we are in time. That's one way. There may be others, but we haven't discovered them yet.
+[02:50:45] Edward A. Dames:  
+Yes. Yes, as I'm- We can use the position if we use an orrery program. An orrery is an old English word. An orrery was a device that showed the relative positions of the sun as it moved around the Earth, because you know that that's the way things work. It was a clockwork that really did display, albeit the wrong, the wrong mech- the wrong model, the relative positions of the heavenly bodies. Nowadays, there's software orreries. So if we get and if we average out, let's say we get a team of six viewers, and we're looking at an event in the future, let's say an earthquake, for instance, in a specific area of the world, and we want to know when that happens, we can turn our attention to the relative positions of the inner or the outer planets, something like that. Average them out, and then stick that into a software program orrery and look at that and get a general description of where we are in time. That's one way. There may be others, but we haven't discovered them yet.
 
 [02:51:43] Caller 29 (Jeff):  
 That's really interesting. Maybe you could invent your own coordinate system. You could use-

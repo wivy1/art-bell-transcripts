@@ -322,11 +322,11 @@ No, that one should have been colored. What that is is a drawing of, you know, w
 [00:28:06] Art Bell:  
 Okay.
 
-[00:28:08] Charles Cagle:  
-And completely. Okay, what?
+[00:28:07] Charles Cagle:  
+And basically-
 
-[00:28:10] Art Bell:  
-Tell me what I'm looking for here.
+[00:28:09] Art Bell:  
+Okay, what- Tell me what I'm looking for here.
 
 [00:28:11] Charles Cagle:  
 Okay, it's it looks like a donut with a section cut out of it, and it's down closer to the bottom.
@@ -527,12 +527,24 @@ From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 Worldwide, the Russians are saying they have an answer. Americans may soon be back inspecting Iraqi chemical and biological sites, and so we'll see how that works out. Meantime, we're still sending a lot of hardware that direction. Militants, Islamic ones in Egypt, are taking credit for the killing of 62 near an ancient temple in Egypt. And of course, the FBI has ended the investigation of the TWA flight, declaring it was not a criminal act, but rather some sort of mechanical problem. And that's basically what's going on in the world. Otherwise, we are speaking tonight with Charles Cagle, a self-educated physicist, and we've been talking about ball lightning for the last hour. And basically, to summarize, ball lightning is a really, really weird thing, which has all kinds of interesting currents: a toroidal current that goes around the outside, and sometimes a poloidal current on the inside. Now, all of this may be a little difficult for you to grasp, and so we have put on my website, thanks to Charles, very good descriptions, pictorial descriptions of exactly what we're talking about. In other words, what is ball lightning? And if you want to know, go up there and take a look. It's at `www.artbell.com`. Now, other than the interest side of it, why have we been discussing ball lightning? We're about to get to that, but first, this for you, Charles. Art, a very tangential thought. In the days when the seas were navigated by sailing vessels, I think those sailors would sometimes see something called Saint Elmo's fire. Was this ball lightning, and if so, why did it happen? In other words, was there something in the configuration or composition of the ship's rigging that was conducive to the phenomena?
 
 [00:43:48] Charles Cagle:  
-Well, yeah. Typically, it's there's a charge buildup. There's a principle that there's a about 100 volts per meter is the average electric field gradient across the surface of the Earth, and when there's thunderclouds and storms, this can naturally build up and to much greater values. Typically, you'll find that if there's any points on an otherwise flat surface that all the field all concentrates at that point. So a ship on the surface of the sea represents points sticking up, and a very large electric field.
+Well, yeah. Typically, it's there's a charge buildup. There's a principle that there's a about 100 volts per meter is the average electric field gradient across the surface of the Earth, and when there's thunderclouds and storms, this can naturally build up and to much greater values. Typically, you'll find that if there's any points on an otherwise flat surface that all the field all concentrates at that point. So a ship on the surface of the sea represents points sticking up,
+
+[00:44:23] Art Bell:  
+Yeah.
+
+[00:44:24] Charles Cagle:  
+And a very large electric field.
 
 [00:44:25] Art Bell:  
-Well, the Chinese are famous, I think, for saying that the nail that gets pounded down is the one that sticks up. Yeah, sort of like that, huh?
+Well, the Chinese are famous, I think, for saying that the nail that gets pounded down is the one that sticks up.
 
-[00:44:34] Charles Cagle:  
+[00:44:33] Charles Cagle:  
+Yeah.
+
+[00:44:33] Art Bell:  
+Sort of like that, huh?
+
+[00:44:35] Charles Cagle:  
 Yeah. Well, this the ship is sticking up, and it's and all the electric field for the region typically is concentrated on the mast and the spars, and so you get what's called ionic discharge, which is just a strong electric field is is built up around the mast and the spars and the you know the rigging, and any air molecules that come within close to that they basically have their electrons stripped off, and they then will recombine, and that emits light. And so you end up seeing this thing that looks like a light. It's very much, and the same thing. If you go back, even in the Bible, there was a the burning bush.
 
 [00:45:16] Art Bell:  
@@ -1229,10 +1241,16 @@ Yeah.
 And if we were at a peak solar cycle and we got hit with an ejecta, well, you've described rather graphically already what would occur. East of the Rockies, you're on the air with Charles Cagle. Hello.
 
 [01:32:45] Caller 2 (Steve):  
-Hi, hi, Charles.
+Hi, Art. Hi, Charles.
+
+[01:32:47] Charles Cagle:  
+Hello.
+
+[01:32:47] Caller 2 (Steve):  
+This- Hi?
 
 [01:32:48] Charles Cagle:  
-Hi.
+Hello.
 
 [01:32:48] Art Bell:  
 Yes, hi. Where are you, sir?
@@ -1265,10 +1283,16 @@ Yeah, exactly. West of the Rockies, you're on the air with Charles Cagle. Good m
 This is Dell. I'm in Waikiki. This is KHVH. 830 on the dial.
 
 [01:35:01] Art Bell:  
-Waikiki. Yeah. The active hotspot Hawaiian Islands.
+Waikiki.
+
+[01:35:03] Caller 3 (Dell):  
+Yep.
+
+[01:35:03] Art Bell:  
+The active hotspot Hawaiian Islands. Yes.
 
 [01:35:06] Caller 3 (Dell):  
-Yes. That's it. Hotspot of the planet.
+That's it. Hotspot of the planet.
 
 [01:35:08] Art Bell:  
 Yes, sir.

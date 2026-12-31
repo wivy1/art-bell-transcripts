@@ -944,11 +944,14 @@ There were they cleaned all contact surfaces and closed the places. But my secon
 [02:03:55] John Jay Harper:  
 Well, yes. If you start, you know, loading yourself up too early, for example, with Tamiflu, there's some data that suggests that's not the ideal thing. You want to wait right where there's an outbreak, and then you want to take it, you know, every day until that outbreak period passes. Remember what I said. It's going to come in three waves from statistical work that we've done. You're going to see the first wave, which will be relatively mild, probably in a spring of a year. Then about six to nine months later, you're going to see the second wave, that historically has been that has taken the most lives. Then there'll be a third light dusting to kind of mop up the people that you know it didn't get the first time. If you'll pardon my straightforwardness, but you know these things are going to come like that, and I would say that you wait until you know you're really dealing with something before you load your system up.
 
+[02:04:40] Art Bell:  
+Mm-hmm.
+
 [02:04:40] Caller 9 (John):  
 Okay, thanks, Art. I hope you're staying warm.
 
 [02:04:42] John Jay Harper:  
-Thank you.
+Thank you now.
 
 [02:04:43] Art Bell:  
 Okay. All right. Take care. Yes, it sure is a cold blast we're going through. West of the Rockies. Christina in New Mexico, you're on with John.
@@ -1208,10 +1211,13 @@ Okay, Karen in Spokane, Washington, you're on with John Jay Harper.
 Hi, man. My question has to do with stress. In 2001, I survived a brain aneurysm, and the kind I survived-only 1 in 3,000 people survive it, and then eight months before that, I had an alien encounter in my own home in the mountains of Idaho. So my stress level has just been way out. It's really hard for me to work around the stress. Plus, I take care of dying people.
 
 [02:26:36] John Jay Harper:  
-You got a full load on your plate, don't you?
+Hmm. You got a full load on your plate, don't you?
 
 [02:26:38] Caller 18 (Karen):  
 Yeah, and I've always been aware since I was five years old that I came in to help humanity.
+
+[02:26:44] John Jay Harper:  
+Mm-hmm.
 
 [02:26:44] Art Bell:  
 Well, stress is something that you have to either learn to deal with or get away from.

@@ -1331,7 +1331,7 @@ No, I'm saying what we should do is remove the troops.
 What we should do, but in fact, what we will have to do is to keep them there for what years and years.
 
 [02:01:45] James Bamford:  
-Well, that's the only alternative I see. Yeah, is to keep them there for years and years because it's certainly not going to get any better over there. It's since the handover, it's gotten worse. There's been more Americans died, and there's been 100 more Iraqis died this month than died the previous month. So no, things are not getting better, and the more we're over there, the more the haters. I mean, anybody just wants to look at it. The problem with occupation. Take a look at Israel. Israel has occupied the West Bank and Gaza for decades and decades and decades, and has it gotten any better?
+Well, that's the only alternative I see. Yeah, is to keep them there for years and years because it's certainly not going to get any better over there. It's since the handover, it's gotten worse. There's been more Americans died, and there's been 100 more Iraqis died this month than died the previous month. So no, things are not getting better, and the more we're over there, the- the more they hate us. I mean, anybody just wants to look at it. The problem with occupation. Take a look at Israel. Israel has occupied the West Bank and Gaza for decades and decades and decades, and has it gotten any better?
 
 [02:02:29] Art Bell:  
 When you listen to Bush administration spokespeople, they talk about all the gains that are made and how much water and electricity is now flowing and how many children are in school, and they claim that the picture being painted at home is a false picture of how incredibly dangerous it is. Then, on the other hand, we see the UN pulling out and others, many in fact, are pulling out because it is so damn dangerous. So you're saying the truth is
@@ -1697,13 +1697,19 @@ Well, I think the media was part of the problem. During the lead up to the war, 
 All right. Well, you know, it seems to me that again, the supreme sacrifice of our young people demands two things: one, that we know why we're getting into a war, and two, how we're going to get out, win and get out. Did we know either one of those things when we launched ourselves into Iraq?
 
 [02:37:45] James Bamford:  
-Well, there was such a rush to get into this war. It was-I was one of those people that never thought we should have gotten in the first place-and I was astonished at how little the news organizations were, or actually, I was astonished at how much the news organizations were jumping on the bandwagon. I mean, you had a situation where we had all these inspectors on the ground, and virtually everybody else in the world, except for the United States and the leadership in the United States and the leadership in Britain were saying, "Wait a minute, hold on. Let's see what the inspectors come up with." The UN inspectors finally are in there, and we put many of them in there. There were quite a few people. Plus, we were using U-2 aircraft to fly back and forth over the country. The whole idea was they weren't immediate. There was no way that they were an immediate threat because, in order to be an immediate threat, they would have had to not only have whatever you know they had in a warhead, they would have had to have a delivery system, and a delivery system would have required a three-stage intercontinental ballistic missile, which is something that's very easily observable from satellites and aircraft and above Iraq.
+Well, there was such a rush to get into this war. It was-I was one of those people that never thought we should have gotten in the first place-and I was astonished at how little the news organizations were, or actually, I was astonished at how much the news organizations were jumping on the bandwagon. I mean, you had a situation where we had all these inspectors on the ground, and virtually everybody else in the world, except for the United States and the leadership in the United States and the leadership in Britain were saying, "Wait a minute, hold on. Let's see what the inspectors come up with." The UN inspectors finally are in there, and we put many of them in there. There were quite a few people. Plus, we were using U-2 aircraft to fly back and forth over the country. The whole idea was they weren't immediate. There was no way that they were an immediate threat because, in order to be an immediate threat, they would have had to not only have whatever you know they had in a warhead, they would have had to have a delivery system, and a delivery system would have required a three-stage intercontinental ballistic missile, which is something that's very easily observable from satellites and aircraft and above Iraq, and there was-
 
-[02:39:00] Art Bell:  
-All right, was ever any indication of that? Got it. All right, Wildcard line, you're on the air with James Bamford. Hello.
+[02:39:01] Art Bell:  
+All right. Hol- hol-
+
+[02:39:02] James Bamford:  
+Never any indication of that.
+
+[02:39:03] Art Bell:  
+Got it. All right, Wildcard line, you're on the air with James Bamford. Hello.
 
 [02:39:07] Caller 15:  
-Oh, all right. Thank you for keeping the Fourth Estate alive and well.
+Oh, Art, thank you for keeping the Fourth Estate alive and well.
 
 [02:39:11] Art Bell:  
 You're welcome.

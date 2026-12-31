@@ -1590,16 +1590,34 @@ Well, I don't know. I guess the verdict is in, actually, isn't it?
 The verdict is in.
 
 [01:52:58] Art Bell:  
-Yeah, that's right. Okay, well, yep. So there are indeed. I'm buying into this. It's so easy to buy in. As I was saying, you know, the guilt part of the brain, sure. The love part of the brain, heck, yeah. The sex part of the brain, well, sure. And now let's leap on to the drug part of the brain. Now, in the world, we have a deep and serious-I don't know-problem or need to escape reality with drugs, and then many people.
+Yeah, that's right. Okay, well, yep. So there are indeed. I'm buying into this. It's so easy to buy in. As I was saying, you know, the guilt part of the brain, sure. The love part of the brain, heck, yeah. The sex part of the brain, well, sure. And now let's leap on to the drug part of the brain. Now, in the world, we have a deep and serious-I don't know-problem or need-
+
+[01:53:26] Matthew Alper:  
+Mm-hmm.
+
+[01:53:26] Art Bell:  
+To escape reality with drugs, and then many people-
 
 [01:53:29] Matthew Alper:  
-It's an epidemic. We could call it a world epidemic, and it has been since the dawn of man.
+Mm-hmm. It's an epi- We could call it a world epidemic,
+
+[01:53:31] Art Bell:  
+We could.
+
+[01:53:31] Matthew Alper:  
+And it has been since the dawn of man.
 
 [01:53:33] Art Bell:  
+We could.
+
+[01:53:34] Matthew Alper:  
+Mm-hmm.
+
+[01:53:34] Art Bell:  
 We could. So there must be a drug part of the brain. It would make sense. I'm sure you're going to say there is, right?
 
 [01:53:43] Matthew Alper:  
-Well, first of all, we could take the mere fact that alcoholism they're finding has a genetic component.
+Mm-hmm. Well, first of all, we could take the mere fact that alcoholism they're finding has a genetic component.
 
 [01:53:50] Art Bell:  
 Oh yes.
@@ -2126,10 +2144,13 @@ Unless right or wrong only exists when it applies.
 Treat them, treat them with a hot poker, if you will.
 
 [02:29:08] Art Bell:  
-Oh, see, you're hearing the very human part of Matthew come out now. Yes,
+Oh, see, you're hearing the very human part of Matthew come out now.
 
 [02:29:13] Matthew Alper:  
-I'm more than just an android.
+Yes, I'm more than just an android.
+
+[02:29:16] Art Bell:  
+You wouldn't-
 
 [02:29:16] Caller 9 (McKay):  
 So, is what they did right or wrong, or is it just bad wiring?

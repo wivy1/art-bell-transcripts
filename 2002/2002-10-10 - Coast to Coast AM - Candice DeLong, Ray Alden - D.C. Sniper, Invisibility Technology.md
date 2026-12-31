@@ -47,7 +47,19 @@ Yeah.
 If this turns out to be a woman, I'll eat my book on your show. This is we've never had a woman do anything like this.
 
 [00:06:00] Art Bell:  
-That would be very entertaining. You really would. Yeah, I would. All right. Well, okay. That's pretty good beginning to assure you pretty sure statements, but that might be the last sure statement. You, I want to ask a little bit about serial killers. I mean, usually when the police are going to look for somebody and they have no suspects and no motive, and that's what they just said on the news: no suspects, no motive. It's not like every other murder, is it? In other words, in a murder, usually it's somebody close to the person murdered. There's passion, or there's money, or there's-
+That would be very entertaining.
+
+[00:06:02] Candice DeLong:  
+Yeah.
+
+[00:06:03] Art Bell:  
+You really would, huh?
+
+[00:06:04] Candice DeLong:  
+Yeah, I would.
+
+[00:06:05] Art Bell:  
+All right. Well, okay. That's pretty good beginning to assure you pretty sure statements, but that might be the last sure statement. You, I want to ask a little bit about serial killers. I mean, usually when the police are going to look for somebody and they have no suspects and no motive, and that's what they just said on the news: no suspects, no motive. It's not like every other murder, is it? In other words, in a murder, usually it's somebody close to the person murdered. There's passion, or there's money, or there's-
 
 [00:06:35] Candice DeLong:  
 Right.

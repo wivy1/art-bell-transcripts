@@ -290,7 +290,19 @@ Oh.
 And kind of
 
 [00:24:49] Art Bell:  
-Kind of like what happened on Mars. I mean, here they were getting these wonderful strips of resolution, and then all of a sudden they get Cydonia.
+Kind of like what happened on Mars. I mean,
+
+[00:24:53] Jim Berkland:  
+I know!
+
+[00:24:53] Art Bell:  
+here they were getting these wonderful
+
+[00:24:55] Jim Berkland:  
+Eighteen-minute-
+
+[00:24:55] Art Bell:  
+strips of resolution, and then all of a sudden they get Cydonia.
 
 [00:24:58] Jim Berkland:  
 Yep. Eighteen-minute gaps. What happened to all the Roswell records from the 1947 to 1960? Oh, we've trashed them.
@@ -686,7 +698,13 @@ Okay.
 The streaks are like fingerprints. You can literally tell the camera anywhere on Earth if you get a picture from it because it will only have that pattern of streaks.
 
 [00:47:37] Art Bell:  
-I'm so just like fingerprint. Okay, Richard, I'm with you so far.
+I'm- So just like fingerprint. Okay, Richard.
+
+[00:47:41] Richard C. Hoagland:  
+Yep.
+
+[00:47:41] Art Bell:  
+I'm with you so far, and-
 
 [00:47:42] Richard C. Hoagland:  
 It is absolutely unique.
@@ -856,8 +874,8 @@ On that first fax I sent you on the first day, I called this technological fraud
 [00:52:54] Richard C. Hoagland:  
 Yeah, I think the term that Clarence Thomas used was a high tech lynching.
 
-[00:52:58] Jim Berkland:  
-I don't.
+[00:52:59] Jim Berkland:  
+Yeah.
 
 [00:52:59] Richard C. Hoagland:  
 Basically, we have all been lynched. We are being had, and it's time the American people, you know, put a stop to it because it's obvious that certain people in the media do not care. And I must say that I was quite shocked to hear that tonight. Let me make a recommendation.
@@ -1220,10 +1238,10 @@ And so I just I came back the following day, determined not to do that again for
 Yes.
 
 [01:26:04] Art Bell:  
-Well, there's.
+I-
 
 [01:26:05] Jim Berkland:  
-I'm sure there are lots of mind clicking, and lots of backing and filling will be going on with midnight meetings.
+Well, there's a- I'm sure there are lots of minds clicking, and lots of backing and filling will be going on with midnight meetings.
 
 [01:26:14] Art Bell:  
 I'm sure that is so. Let us take a few calls, Jim, from the on-the-air person. Hello there. Oh, I did not push the right button. I am sorry. Wildcard line, you're on the air with Jim Berkland and Art Bell. Hi.
@@ -1349,25 +1367,49 @@ Yep, and it should be a business-sized envelope.
 Like number ten, I think they do.
 
 [01:31:50] Jim Berkland:  
-Yeah, and 32¢ stamp on it, and that'll just make it. Send it to PO Box nineteen twenty. See, I won't forget my own P.O. Box 1926. I just moved here to Glen Ellen, San Jose. P.O. Box 1926, California 95442. Berkland. Jim Berkland. B-E-R-K-L-A-N-D, and all that information is on the website. If they get to that.
+Yeah, and 32¢ stamp on it, and that'll just make it. Send it to P.O. Box nineteen twenty- Gee, I almost forget my own P.O. Box. 1926. I just moved here to Glen Ellen
+
+[01:32:08] Art Bell:  
+All right.
+
+[01:32:08] Jim Berkland:  
+from San Jose. P.O. Box 1926, California 95442.
+
+[01:32:16] Art Bell:  
+Jim Berkland.
+
+[01:32:17] Jim Berkland:  
+Jim Berkland. B-E-R-K-L-A-N-D, and all that information is on the website. If they get to that.
 
 [01:32:22] Art Bell:  
-All right, but a lot of people correspond. P.O. Box 1926, Glen Ellen. That's where the wine.
+All right, but a lot of people, of course, won't. P.O. Box 1926.
+
+[01:32:27] Jim Berkland:  
+Yeah.
+
+[01:32:28] Art Bell:  
+Glen Ellen. That's G-L-
 
 [01:32:29] Jim Berkland:  
-G l e n,
+That's where they make wine.
 
-[01:32:31] Art Bell:  
-E l l e n.
+[01:32:30] Art Bell:  
+G-L-E-N E-L-L-E-N.
 
 [01:32:32] Jim Berkland:  
 Yep, the home of Jack London, and where a very nice wine is being produced these days.
 
 [01:32:36] Art Bell:  
-Number two. Right. And also, earthquake country.
+Number two.
+
+[01:32:38] Jim Berkland:  
+Right.
+
+[01:32:38] Art Bell:  
+And also, earthquake country.
 
 [01:32:40] Jim Berkland:  
-Oh yes, but not too bad up here. I'll be suffered in 1906, and but.
+Oh yes, but not too bad up here. We suffered in 1906, and, but-
 
 [01:32:46] Art Bell:  
 All right, west of the Rockies, you are on the air with Jim Berkland.
@@ -1652,7 +1694,7 @@ Okay.
 Thank you, and take care.
 
 [01:48:00] Caller 5 (Howard):  
-Hi, Jim Berkland. This is Howard calling from Honolulu. Yeah, are you familiar with Nick Begich?
+Hi, Jim Berkland. This is Howard calling from Honolulu, yeah? Are you familiar with Nick Begich's book?
 
 [01:48:07] Jim Berkland:  
 Yeah, I got that book right off, and I called him on one occasion when our power went off.
@@ -1754,7 +1796,7 @@ And so, suddenly, an interesting all kinds of thoughts came to me. Well, want th
 I also believe I'm one of the fortunate few, and I think I'm doing what I'm supposed to be doing, Jim.
 
 [01:53:59] Jim Berkland:  
-Mm-hmm. It's
+Mm-hmm. Mm-hmm. It's very gratifying.
 
 [01:54:01] Art Bell:  
 Ah, it really is gratifying. All right, it's Jim Berkland, just in Glen Ellen. That's G-L-E-N E-L-L-E-N, California, zip code 95442. A self-addressed stamped envelope, business size or number ten, however you want to look at it, and it's free.

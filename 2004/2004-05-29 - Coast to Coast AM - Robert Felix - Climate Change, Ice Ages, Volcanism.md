@@ -2159,13 +2159,37 @@ Yes.
 I believe in everything that you're saying. I believe that you've got a good focus, and I believe there's a lot of things going on in our world right now that are affecting our condition as far as whether or not this Earth is going to end within our lifetimes, and I personally believe it is, but it's going to come by the hand of man, by the by intercontinental ballistic missiles fired upon the Antarctic, causing the melting of the ice down there.
 
 [02:37:26] Art Bell:  
-Well, that would do it. I believe that would do it. Why do you believe that we would fire missiles intentionally, nuclear devices at the Arctic? Why would we do that, sir?
+Well, that would do it.
+
+[02:37:28] Caller 13:  
+And, uh-
+
+[02:37:28] Art Bell:  
+I believe that would do it. Why do you believe that we would fire missiles intentionally, nuclear devices
+
+[02:37:36] Caller 13:  
+Well, Art-
+
+[02:37:36] Art Bell:  
+At the Antarctic? Why would we do that, sir?
 
 [02:37:39] Caller 13:  
-I'll lead into this real quick. I was in the bookstore years ago looking for The Quickening, your book, and I loved it.
+I'll lead into this real quick. I was in the bookstore years ago looking for The Quickening, your book,
+
+[02:37:44] Art Bell:  
+Yes.
+
+[02:37:44] Caller 13:  
+And I loved it.
 
 [02:37:45] Art Bell:  
-Okay, I appreciate all that, but I want the answer to that. Why? Why?
+Okay.
+
+[02:37:46] Caller 13:  
+And at the time-
+
+[02:37:46] Art Bell:  
+I appreciate all that, but I want the answer to that. Why? Why?
 
 [02:37:48] Caller 13:  
 Well, I found Zecharia Sitchin, and I read him, and that's when everything started to make sense. Well, the secret societies that are in control of Earth right now, they have a time schedule, and they will circle the Earth just as the Anunnaki did in the previous flood after Utnapishtim was warned by Enki.

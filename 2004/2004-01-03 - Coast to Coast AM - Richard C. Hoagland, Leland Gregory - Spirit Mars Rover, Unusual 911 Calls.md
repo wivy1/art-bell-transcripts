@@ -404,7 +404,7 @@ No, because at best we're going to get environmental data. You know, I mean, if 
 All right, look,
 
 [00:19:07] Richard C. Hoagland:  
-This is not a high probability.
+But this is not a high probability.
 
 [00:19:08] Art Bell:  
 All right, Richard, we're going to wrap it here. If anything occurs, I mean, anything over the top occurs during the you know the continuation of the program here, you call me, I'll get you on the air.
@@ -1460,10 +1460,10 @@ Yeah,
 You've got people that call. I had a 14-year-old boy call. He was complaining that there was stuff coming out of his stomach. So they sent paramedics out with a anti evisceration uniforms with the you know the face shields and the gloves and all that.
 
 [00:58:29] Art Bell:  
-They thought his guts were. Yeah,
+They thought his guts were coming out.
 
 [00:58:31] Leland Gregory:  
-And he had belly button lint.
+Yeah, and he had belly button lint.
 
 [00:58:34] Art Bell:  
 What?
@@ -1664,7 +1664,25 @@ Right?
 And that's really awful. And I don't remember how we had. I think we just sort of nursed those people along.
 
 [01:07:42] Leland Gregory:  
-Yeah, and they and I've heard several. They'll start saying, "Well, hey Cheryl, how you doing? You know, you can't keep calling, sweetie. You know." And they're very kind because they know the person is usually old, addled, or lonely. Well, so they're and they're not trying to be mean.
+Yeah, and they and I've heard several. They'll start saying, "Well, hey Cheryl, how you doing? You know, you can't keep calling, sweetie."
+
+[01:07:49] Art Bell:  
+Yeah.
+
+[01:07:49] Leland Gregory:  
+You know, and they're very kind
+
+[01:07:51] Art Bell:  
+Yeah.
+
+[01:07:51] Leland Gregory:  
+Because they know the person is usually old, addled, or lonely.
+
+[01:07:55] Art Bell:  
+Well,
+
+[01:07:55] Leland Gregory:  
+You know, so they're and they're not trying to be mean.
 
 [01:07:58] Art Bell:  
 A lot of patience is going to have to go with that job description.
@@ -4712,8 +4730,8 @@ Go to the website and go to `realwacky.com`. Send me your stories.
 [02:37:16] Art Bell:  
 All right, give us one to go out with here. Pick one to go out with here.
 
-[02:37:19] Leland Gregory:  
-Let's see what would be a fun one. Okay, either number twelve, a beer opening, or number twenty-five. I'm crazy.
+[02:37:18] Leland Gregory:  
+Sure. Let's see what would be a fun one. Okay, either number twelve, a beer opening, or number twenty-five. I'm crazy.
 
 [02:37:36] Art Bell:  
 It's twelve or twenty-five.

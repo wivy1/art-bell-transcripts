@@ -236,7 +236,13 @@ Well, you know, I think that if you take a look at the MK Ultra program, or espe
 So we did it by mind control.
 
 [00:32:31] Caller 3:  
-Yeah, you know, you can definitely mind control people into doing that. I mean, look at the suicide bombers.
+Yeah, you know, you can definitely mind control people into doing that.
+
+[00:32:34] Art Bell:  
+Ah, yes.
+
+[00:32:34] Caller 3:  
+I mean, look at the suicide bombers.
 
 [00:32:36] Art Bell:  
 Uh-huh.
@@ -248,7 +254,7 @@ There are techniques,
 And what as now again,
 
 [00:32:41] Caller 3:  
-Kamikazes too.
+Kamikazes too were the same thing.
 
 [00:32:42] Art Bell:  
 There's a very strong accusation. So hit me with some proof.
@@ -1475,10 +1481,10 @@ Well, I know this is a thing of motion pictures, but it does-I mean, doesn't it 
 I know what I'm doing, Art.
 
 [02:01:28] Art Bell:  
-Well, I don't what I'm doing.
+Well, I don't question-
 
-[02:01:30] Edward A. Dames:  
-My team, my team is armed.
+[02:01:29] Edward A. Dames:  
+I mean, I know what I'm doing in terms of my team. My team is armed.
 
 [02:01:33] Art Bell:  
 Yes,
@@ -1604,7 +1610,13 @@ Well, I've been mentioning for years, Art, that there, again, beginning back whe
 Yes.
 
 [02:11:12] Edward A. Dames:  
-Looking over the horizon, we saw two big things, and none of those two big things were a nuclear war. By the way, okay, that's good. One of them was what we're talking about tonight. Turns out that one of those was what we're talking about tonight-the kill shot. And at some juncture, I'd like at some juncture I'd like to give your listeners the order number for that DVD we just produced.
+Looking over the horizon, we saw two big things, and none of those two big things were a nuclear war, by the way. Okay?
+
+[02:11:20] Art Bell:  
+Right.
+
+[02:11:20] Edward A. Dames:  
+That's good. One of them was what we're talking about tonight. Turns out that one of those was what we're talking about tonight-the kill shot. And at some juncture, I'd like at some juncture I'd like to give your listeners the order number for that DVD we just produced.
 
 [02:11:36] Art Bell:  
 Of course, now's a good juncture as any. Go ahead.
@@ -1730,7 +1742,13 @@ I'm in Salt Lake City, and my name is Mike.
 Okay, Mike, pepper Major Dames with a question.
 
 [02:19:12] Caller 9 (Mike):  
-Major Dames, I'm here. Can you hear me?
+Major Dames? Weren't there-
+
+[02:19:13] Edward A. Dames:  
+I'm here.
+
+[02:19:14] Caller 9 (Mike):  
+Can you hear me?
 
 [02:19:16] Edward A. Dames:  
 I certainly can.
@@ -2312,7 +2330,7 @@ Yeah, one more time, real quick.
 All right. Listen, my friend. That's it. We're out of time. We've done it again. Thanks a million. As always, look for you next time, Ed. And thank you so very much.
 
 [02:51:00] Edward A. Dames:  
-Aloha.
+Aloha, Art.
 
 [02:51:01] Art Bell:  
-Aloha indeed. That's it. Right back to the cave now. We sort of joke about that. He's got a cave. He really does have a cave. So he's man who believes what he says. From the high desert in the middle of the night. That's it for tonight. See you tomorrow night. Till then, ciao.
+Aloha indeed. That's Ed. Right back to the cave now. We sort of joke about that. He's got a cave. He really does have a cave. So he's man who believes what he says. From the high desert in the middle of the night. That's it for tonight. See you tomorrow night. Till then, ciao.

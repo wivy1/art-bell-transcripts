@@ -33,13 +33,13 @@ Thank you.
 Knowing that it is a little girl, it's great to hear.
 
 [00:18:37] Art Bell:  
-That's amazing. It's amazing, Dale. Have you seen recently?
+Isn't that something? It's amazing, Dale. Have you ever- have you seen recently?
 
 [00:18:41] Caller 1 (Dale):  
 No, I haven't.
 
 [00:18:42] Art Bell:  
-Oh man, it's amazing.
+The new- oh man, it's amazing.
 
 [00:18:45] Caller 1 (Dale):  
 The new visions must be something else. Your book, The Coming Global Superstorm, it seems like it's very coming much to pass.
@@ -570,10 +570,22 @@ And they these are primordial viruses, and we produce proteins for these HERVs, 
 How much bidding? In other words, how much control?
 
 [01:03:18] Charles Seife:  
-It can be huge. I mean, if you think about it, from a classical biological point of view, if an ant, most ants are useless genetically. These are sterile female workers. As you know, an ant is a colony where you have one queen who is laying all the eggs, and the rest are slaves that are busy toiling and doing work and dying without ever reproducing. So, from a Darwinian point of view, how are these ants successful if they don't pass their genetic information on to the next generation? They're not. However, the reason they do that is because their genetic code tells them that that is the thing to do, and their genetic code tells them that that is the thing to do because the genetic code is also operating in the queen. And so the genetic code has made the queen genetically successful and basically left all the workers in the dust because it doesn't matter to the gene whether it gets propagated through the individual ants or through the queen. It went.
+It can be huge. I mean, if you think about it, from a classical biological point of view, if an ant, most ants are useless genetically. These are sterile female workers. As you know, an ant is a colony where you have one queen who is laying all the eggs, and the rest are slaves that are busy toiling and doing work and dying without ever reproducing. So, from a Darwinian point of view, how are these ants successful if they don't pass their genetic information on to the next generation? They're not.
+
+[01:03:54] Art Bell:  
+They're not, right.
+
+[01:03:54] Charles Seife:  
+However, the reason they do that is because their genetic code tells them that that is the thing to do, and their genetic code tells them that that is the thing to do because the genetic code is also operating in the queen. And so the genetic code has made the queen genetically successful and basically left all the workers in the dust because it doesn't matter to the gene whether it gets propagated through the individual ants or through the queen. It wins.
 
 [01:04:23] Art Bell:  
-But still, they had a purpose. The workers have to be there, so they did accomplish, in a sense, their purpose. Or are you saying the only valid purpose is to genetically multiply?
+Yeah, but still, they had a purpose. The workers have to be there, so they did accomplish, in a sense, their purpose. Or are you saying
+
+[01:04:30] Charles Seife:  
+They accomplish-
+
+[01:04:30] Art Bell:  
+The only valid purpose is to genetically multiply?
 
 [01:04:34] Charles Seife:  
 Yeah, they accomplish not the purpose that's in their best interest. They don't reproduce. They don't do anything other than slave away. They accomplish the queen's purpose, and the queen's purpose and their purpose is dictated by the genes. The genes want to reproduce, and this is of course personifying genes. They don't have will, but you can think of it as the genes have this great desire to reproduce, and they will use any means that they can to reproduce. And the ant genes have chosen to reproduce by having one organism that passes on the information, and the rest helping that along. And but from an individual organism's point of view, those ants are unsuccessful. They are not doing anything other than helping someone else reproduce,
@@ -983,10 +995,34 @@ Absolutely, absolutely, there is. And I absolutely believe that you're telling t
 Oh, I am. But I mean, what does it mean? What does it mean? What does it mean about the nature of time and about the nature of our brains? And is there some answer, perhaps, in the world that you've been talking about this quantum world?
 
 [01:44:35] Charles Seife:  
-It's hard to link that because the nature of information there is this one-way valve to the universe, where which allows information to flow from the past to the future, but not from the future to the past. It's this thermodynamic element, the entropy, the idea that the universe is slouching towards disorder, and this is the same thing that makes the universe dissipate information, and it is an arrow that prevents things from moving backwards. So, from a the information theoretic point of view, there is no way - at least I could see - to get information from the future, collecting in your brain, even theoretically. Of course, the skeptic.
+It's hard to link that because the nature of information there is this one-way valve to the universe, where which allows information to flow from the past to the future, but not from the future to the past. It's this thermodynamic element, the entropy, the idea that the universe is slouching towards disorder, and this is the same thing that makes the universe dissipate information, and it is an arrow that prevents things from moving backwards. So, from a the information theoretic point of view, there is no way - at least I could see - to get information from the future, collecting in your brain, even theoretically. Of course,
+
+[01:45:24] Art Bell:  
+Huh.
+
+[01:45:24] Charles Seife:  
+The skeptic in me-
 
 [01:45:25] Art Bell:  
-Wait a minute! Wait a minute! Go to Princeton now. Go to Princeton, where 30 minutes before 9/11 things go bonkers, and 30 minutes before a lot of other events things go bonkers. Now I know that you question some of the methods they're using, but again, put together with what I told you is true, and it really is true. Was true. It really happened, Charles. So that, if it's true, that does mean that information somehow mixes in with our consciousness and does flow from the future into well, I guess for me, what would have been the present or the really the past.
+Now wait a minute! Wait a minute!
+
+[01:45:26] Charles Seife:  
+Hmm?
+
+[01:45:26] Art Bell:  
+Go to Princeton
+
+[01:45:28] Charles Seife:  
+Mm-hmm.
+
+[01:45:28] Art Bell:  
+Now. Go to Princeton, where 30 minutes before 9/11 things go bonkers,
+
+[01:45:34] Charles Seife:  
+Mm-hmm.
+
+[01:45:34] Art Bell:  
+And 30 minutes before a lot of other events things go bonkers. Now I know that you question some of the methods they're using, but again, put together with what I told you is true, and it really is true. Was true. It really happened, Charles. So that, if it's true, that does mean that information somehow mixes in with our consciousness and does flow from the future into well, I guess for me, what would have been the present or the really the past.
 
 [01:46:12] Charles Seife:  
 I mean, that's absolutely right. And if it were replicable and could be shown to happen in a controlled situation, then it would turn physics on its head. And I think that the PEAR lab. I'm. It's been a long time since I've looked at the PEAR papers, but my recollection is that there were some German laboratories that were trying to replicate the results and failed. I wouldn't want to.
@@ -1121,13 +1157,13 @@ Hello, Art. Thank you so much for bringing Charles Seife on for two weeks in a r
 Me too.
 
 [01:59:37] Caller 7 (Mike):  
-For part two, now, Doctor Seife, there are two things I wanted to ask you about. First, I wanted to take you to task slightly about the ant example because it's a little bit more interesting than as you paint it. The ants are essentially reproducing themselves, the workers, and they don't care how they do it. If they had a Xerox machine that could copy them, and it did it more efficiently than reproducing with their reproductive systems, they'd prefer it. So one way of looking at it is they're using their mother as a brood mare to make more copies of themselves, albeit fragmented in their relatives, namely the flying ants that are produced in a batch once a year in every ant colony. And you can test this against the view which you presented because if the queen had her way and the workers were slaves, the sex weight ratio, that is the weight of females in the swarm as opposed to males, would be half that of the swarm. But if the workers had their way, the females would be three quarters by weight instead of one quarter because ants are related to their sisters three times more than they are to their brothers because the males come from unfertilized eggs, so they're sort of like half twins. And as a result of that, if the ants are manipulating the queen successfully, we can see this by measuring the sex weight ratio. And it turns out in ants that don't make slaves of other ant species, but they do all the grunt work-they dig tunnels, they feed the babies, they go out and hunt for insect meat, they get nectar, things like that-they milk aphids. All those ants have a sex weight ratio that indicates the workers run the show, and they are using the queen against her interest by making her produce a ratio that the kind they want. But in those species,
+For part two, now, Doctor Seife, there are two things I wanted to ask you about. First, I wanted to take you to task slightly about the ant example because it's a little bit more interesting than as you paint it. The ants are essentially reproducing themselves, the workers, and they don't care how they do it. If they had a Xerox machine that could copy them, and it did it more efficiently than reproducing with their reproductive systems, they'd prefer it. So one way of looking at it is they're using their mother as a brood mare to make more copies of themselves, albeit fragmented in their relatives, namely the flying ants that are produced in a batch once a year in every ant colony. And you can test this against the view which you presented because if the queen had her way and the workers were slaves, the sex weight ratio, that is the weight of females in the swarm as opposed to males, would be half that of the swarm. But if the workers had their way, the females would be three quarters by weight instead of one quarter because ants are related to their sisters three times more than they are to their brothers because the males come from unfertilized eggs, so they're sort of like half twins. And as a result of that, if the ants are manipulating the queen successfully, we can see this by measuring the sex weight ratio. And it turns out in ants that don't make slaves of other ant species, but they do all the grunt work-they dig tunnels, they feed the babies, they go out and hunt for insect meat, they get nectar, things like that-they milk aphids. All those ants have a sex weight ratio that indicates the workers run the show, and they are using the queen against her interest by making her produce a ratio that the kind they want. But in those species that-
 
 [02:01:20] Art Bell:  
 Okay, well let them respond.
 
 [02:01:22] Caller 7 (Mike):  
-And the slave species, it's the other way around. The ones that keep slaves, the queen wins.
+In the slave species, it's the other way around. The ones that keep slaves, the queen wins.
 
 [02:01:26] Charles Seife:  
 Okay, that's really, really interesting, and I was unaware of that actually, but I have to say that ants as you have different lifestyles for different sorts of ants and in any I mean the reason I used it, my version was actually obviously oversimplified and part of the reason I brought it up was to show that the individual the organism is not necessarily what you should expect to be competing and surviving. It's really the information.

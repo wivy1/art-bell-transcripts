@@ -44,7 +44,7 @@ Well, I heard those stories, Art, and I don't buy into them too much. I spent en
 You're trying to send a fax to somebody, aren't you?
 
 [00:02:59] Robert O. Dean:  
-Well, Cecilia's over there trying to send it.
+Well, Cecilia's over there trying to send it, yeah.
 
 [00:03:01] Art Bell:  
 Tells you how often I hear that tone.
@@ -53,10 +53,16 @@ Tells you how often I hear that tone.
 Yeah.
 
 [00:03:05] Art Bell:  
-Anyway, so there you were in FEMA.
+Anyway, so-
+
+[00:03:05] Robert O. Dean:  
+Anyhow, I'm-
+
+[00:03:06] Art Bell:  
+So there you were in FEMA. I mean-
 
 [00:03:07] Robert O. Dean:  
-I mean, most of the guys in FEMA are pretty decent people. They're just like us. I mean, they're human. They make mistakes. Some of them are not too bright. Some of them are sharp as a tack. But what we did over the years is we put together a plan called COG.
+Most of the guys in FEMA, Art, are pretty decent people. They're just like us. I mean, they're human. They make mistakes. Some of them are not too bright. Some of them are sharp as a tack. But what we did over the years is we put together a plan called COG.
 
 [00:03:23] Art Bell:  
 COG?
@@ -526,7 +532,13 @@ He tried very hard to get some of this information out before he left office, an
 Yeah, you're president of Stargate International. What is that?
 
 [00:20:55] Robert O. Dean:  
-Well, it's an information and educational organization that Cecilia and I have put together over the last several years. We conduct classes. We send out material. We conduct briefings. We are preparing curriculum for elementary and secondary kids in school. And Stargate is an organization that I would simply like ask everybody out there who's interested enough to contact us. We would like to hear from people. We also would appreciate a little bit of support because I'll be honest with you, Art. We are almost at death's door here, trying to keep this thing going. But it's an organization that is worldwide. We've got groups in Europe and all over the Far East, and organizational connections all over the United States, and we're part of a coalition, as you've probably heard from Stephen Bassett. We're a part of a coalition with Steven Greer and CSETI, right?
+Well, it's an information and educational organization that Cecilia and I have put together over the last several years. We conduct classes. We send out material. We conduct briefings. We are preparing curriculum for elementary and secondary kids in school. And Stargate is an organization that I would simply like ask everybody out there who's interested enough to contact us. We would like to hear from people. We also would appreciate a little bit of support because I'll be honest with you, Art. We are almost at death's door here, trying to keep this thing going. But it's an organization that is worldwide. We've got groups in Europe and all over the Far East, and organizational connections all over the United States, and we're part of a coalition, as you've probably heard from Stephen Bassett. We're a part of a coalition
+
+[00:21:51] Art Bell:  
+Right.
+
+[00:21:51] Robert O. Dean:  
+With Steven Greer and CSETI.
 
 [00:21:53] Art Bell:  
 Right.
@@ -1131,13 +1143,25 @@ Of this last year, and they shared with him some things that there's something b
 The other night when I had Ed on, he I'll tell you this: it occurred during a break because we alluded to it when we came back from one of the breaks. He was having a serious conversation with Dr. Greer and the others we had on the line at the time, saying, "You know, should we be giving out the names we're giving out? You know, we could really piss off the wrong person here." I mean, he was really serious about it. This was during the break, and they were having this serious conversation. So I sort of made him talk about it a little bit when he came back.
 
 [00:54:02] Robert O. Dean:  
-Very thoughtful man.
+He's a very thoughtful man.
 
 [00:54:03] Art Bell:  
-Very thoughtful man. Yes, he is. And you're saying that he has information that he didn't even give us the other night. That came has come from generals and admiral. And how specific can you be about what it is? I mean, something going on. What does that mean?
+Very thoughtful man. Yes, he is. And you're saying that he has information that he didn't even give us the other night that came- has come from generals.
+
+[00:54:13] Robert O. Dean:  
+And admirals.
+
+[00:54:14] Art Bell:  
+And how specific can you be about what it is? I mean, something going on. What does that mean?
 
 [00:54:19] Robert O. Dean:  
-Something big is going on, and they know it's an extraterrestrial matter, and yet they're not in the loop. And this is rather shocking.
+Something big is going on.
+
+[00:54:20] Art Bell:  
+Something big.
+
+[00:54:20] Robert O. Dean:  
+And they know it's an extraterrestrial matter, and yet they're not in the loop. And this is rather shocking.
 
 [00:54:27] Art Bell:  
 If I were to ask Ed Mitchell about that now, do you think he would admit it or deny it?
@@ -1611,7 +1635,19 @@ We've bounced back and forth, Bob, with Iraq and Iran.
 I know.
 
 [01:19:49] Art Bell:  
-We have sold Iraq biological stuff that we're now is probably going to be used against us. Now Iraq's the enemy. We're spoiling for a fight again with Saddam, and we're cozying up to Iran again. It's like an endless cycle, and I wish that I could be as optimistic as you. I'm not. I want to read you something, and this will just take a second. Then you can react to it. Here comes.
+We have sold Iraq biological stuff
+
+[01:19:52] Robert O. Dean:  
+Mm-hmm.
+
+[01:19:53] Art Bell:  
+That we're now- is probably going to be used against us. Now Iraq's the enemy. We're spoiling for a fight again with Saddam.
+
+[01:20:00] Robert O. Dean:  
+Yeah.
+
+[01:20:00] Art Bell:  
+And we're cozying up to Iran again. It's like an endless cycle, and I wish that I could be as optimistic as you. I'm not. I want to read you something, and this will just take a second. Then you can react to it. Here comes.
 
 It's from Ken in Oregon. Art, I really enjoyed your guest last night, as I do tonight's. But I must take issue. First, when you asked the creationist last night if his faith would be shaken if UFOs were revealed to him as fact, though he was evasive, and you had to ask him twice. I don't recall him saying yes to his faith being shaken. Well, later in the program, I came back to that, Ken, and he did finally give a bottom line yes. He goes on. Tonight's guest is even more skewed in some respects, in my opinion. I am very interested in his experiences. That is until he begins twisting the different world religions into his UFO experiences. When Jesus said, "I have other flocks," he could have been referring to the Gentiles, the American Indians, the Mayans, or life on other planets. But he did not state, "quote I have flocks on other planets." The theme of the Bible is love of God and man's redemption through Christ. Not proof that UFOs are visiting us now. Admittedly, some of those Old Testament things are absolutely described as UFOs, and I, of course, quoted Ezekiel to him, and he said he was stuck on that one. So he goes on. Although many of the world's religions have common themes, in other words, differing but similar worldwide flood stories, the need for love for each other, and so forth. The paths are different. The Jews await the coming of the Messiah for the first time. Christians, the second time. Hindus look forward to reincarnation. Buddhists seek Nirvana. One would have to look very hard to find evidence of a common belief in UFOs in the different theologies. There you go. You want to tackle that one?
 
@@ -1712,10 +1748,10 @@ Yeah. So how do you separate real security needs, so that we can tell the story 
 Well, in my opinion, and that's all I can share with you, Art, is that if this matter, this entire issue, would be placed back into the halls of Congress, within our elected representatives who represent the people, that determination of what can be brought out and what should not be brought out could be made. At the moment, those decisions are being made by a select elite group of bureaucrats who are not elected. They're not responsible. They're not. They don't in any way report to either the American people or to Congress, and I think that is the problem we're dealing with here. I believe that the congressional system, the constitutional system, if it's used properly, could make the determination that there are some things that we should not let out. But damn it, I guess I'm old-fashioned. I believe that this government of this country is of and by and for the people, and I've lived long enough that I can see that there are people who have misused this system, and the people just are not being considered anymore.
 
 [01:28:00] Art Bell:  
-All right,
+All right. Try-
 
 [01:28:00] Robert O. Dean:  
-And our elected representatives don't even know what the hell they are.
+And our elected representatives don't even know what the hell's going on.
 
 [01:28:04] Art Bell:  
 Okay, try this one out for size. We've been discussing the U.S. If they are real and they are here and they have been visiting for, well, maybe since we were created, then governments all over the world, the Russian government, the Chinese government, the British government, the French government, the even the African government, a lot of governments I could think of, the Canadian government, all of these governments would have to be to some degree aware of this as well. So now you're talking, just not about the U.S., right? But about a good portion of the world.
@@ -2264,13 +2300,13 @@ Hello.
 Hi, Robert. My question is, if these beings are fourth dimensional or tenth dimensional or whatever they are, it seems to me that aligning yourself with a, oh, a primitive fundamentalist religious group here on Earth and trying to change them, or trying to change a power-driven government, or a world government, or a secret group, or whatever, is kind of foolish. Wouldn't you rather align yourself with a more advanced spiritual alien being for betterment of the Earth?
 
 [02:01:28] Robert O. Dean:  
-Well, your point is very well made, and
+Well, your point is very well made, and I'll give you an answer. I-
 
 [02:01:30] Caller 7:  
-I would choose the alien.
+I would choose the alien, frankly.
 
 [02:01:32] Robert O. Dean:  
-Frankly, I agree with you. That is my whole point. That is my purpose, and that is the direction I've been trying to take. I was asked at a conference here not too many months ago because of some of the things I had said. A church-going gentleman with a Bible under his arm asked me, "Who the hell am I?" He says, "Are you a Christian?"
+I agree with you. That is my whole point. That is my purpose, and that is the direction I've been trying to take. I was asked at a conference here not too many months ago because of some of the things I had said. A church-going gentleman with a Bible under his arm asked me, "Who the hell am I?" He says, "Are you a Christian?"
 
 [02:01:53] Art Bell:  
 Yeah.

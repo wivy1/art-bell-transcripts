@@ -940,7 +940,13 @@ After all this, I remember-
 His promise to tell us all if he became elected?
 
 [01:14:58] Caller 2 (Jeff):  
-Yes. Yes. I'm wondering what ever happened to that. Why did he not open the files like he told people?
+Yes. And-
+
+[01:14:59] Art Bell:  
+Yes.
+
+[01:14:59] Caller 2 (Jeff):  
+I'm wondering what ever happened to that. Why did he not open the files like he told people he-
 
 [01:15:04] Art Bell:  
 All right, Kevin. What do you know about that, if anything?
@@ -1279,7 +1285,13 @@ With any luck at all.
 All right. Here's a question for you. When talking with someone who has worked at a place like Area 51 or other highly sensitive sites, there seems to be one common thread. The first thing the person says is, "Look, I signed a National Security Act, and I could go to prison for even talking about what I did or saw." Is Kevin aware of anybody, anybody who has ever been put in prison or claims to have been put in prison because they violated that act in relation to UFOs?
 
 [01:39:42] Kevin Randle:  
-No. And I think most of the time there's a limit on how long you have to remain silent, and the longest I've heard is is 15 years that after they've been released from whatever service they were in, whatever they were doing, 15 years is longest, and it's for people that dealt with extremely sensitive materials. Which is not to say that there aren't people who, in special circumstances, aren't obligated to keep the secret for a much longer period of time. But standard, it's 7 years or 10 years or 12 years is pretty standard, especially with dealing with classified top secret material, because the stuff, frankly, is perishable. I mean, after the argument against, for example, an experimental aircraft crashing at Roswell. What could we possibly be experimenting with in 1947 that is not going to be seriously outclassed by the latest generation of military aircraft?
+No. And I think most of the time there's a limit on how long you have to remain silent, and the longest I've heard is is 15 years that after they've been released from whatever service they were in, whatever they were doing, 15 years is longest, and it's for people that dealt with extremely sensitive materials. Which is not to say that there aren't people who, in special circumstances, aren't obligated to keep the secret for a much longer period of time. But standard, it's 7 years or 10 years or 12 years-
+
+[01:40:18] Art Bell:  
+Mm-hmm.
+
+[01:40:19] Kevin Randle:  
+Is pretty standard, especially with dealing with classified top secret material, because the stuff, frankly, is perishable. I mean, after the argument against, for example, an experimental aircraft crashing at Roswell. What could we possibly be experimenting with in 1947 that is not going to be seriously outclassed by the latest generation of military aircraft?
 
 [01:40:40] Art Bell:  
 Well, they claimed it was a balloon train designed to look for Russian nuclear testing.
@@ -1675,10 +1687,10 @@ I think we are developing the next generation of military aircraft, and I'm not 
 I never liked that name Grudge.
 
 [01:54:57] Kevin Randle:  
-I think it was just they just picked on a list. They have a list of code names that they can use, and it was the next one up. But
+I think it was just they just picked it on a list. They have a list of code names that they can use, and it was the next one up. But, but I guess-
 
 [01:55:05] Art Bell:  
-But ah, but they're a political group too. I mean, they've got to know that Grudge sounds bad.
+Ah, but they're a political group too. I mean, they've got to know that Grudge sounds bad.
 
 [01:55:12] Kevin Randle:  
 And then Blue Book was closed down, and they said we don't investigate UFOs anymore. And this is an absolutely ridiculous thing. And we can prove Project Moon Dust, for example, had as part of its mission an investigation of UFOs. We can prove that through the documentation.
