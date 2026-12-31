@@ -1567,10 +1567,10 @@ Kaboom! You might change the vacuum state in the universe,
 Right?
 
 [01:45:48] J. Richard Gott III:  
-And this could either be a higher density vacuum state, which would cause one of these doorknobs would cause a baby universe to be born, or it could cause a lowering in the vacuum energy density state, which would cause a lower density bubble, which would expand at nearly the speed of light, and
+And this could either be a higher density vacuum state, which would cause one of these doorknobs would cause a baby universe to be born, or it could cause a lowering in the vacuum energy density state, which would cause a lower density bubble, which would expand at nearly the speed of light and engulf the Earth.
 
 [01:46:09] Art Bell:  
-Bring it down to where we can understand. What are the possible consequences for us if somebody should achieve that?
+And what are the- Bring it down to where we can understand. What are the possible consequences for us if somebody should achieve that?
 
 [01:46:17] J. Richard Gott III:  
 Well, it could be catastrophic because if you had a lowering of the vacuum energy density, we know today that the universe is showing us an acceleration; it's expanding faster and faster, and we think that this is due to a very small, low energy vacuum state. This is a very low energy density, and it has a negative pressure throughout, which is a negative gravitational effect and causes the universe to expansion to accelerate.
@@ -2261,11 +2261,14 @@ My well, actually, a couple comments. The one theory about traveling back in tim
 [02:32:16] Art Bell:  
 Possibly.
 
-[02:32:17] J. Richard Gott III:  
-Yes, that certainly would be true in the many worlds theory of quantum mechanics.
+[02:32:17] Caller 16:  
+It i-
 
-[02:32:22] Caller 16:  
-Yes, because that's like that would be like so incredible because that's all that mass, all that energy, just recreated, and it's on its separate course.
+[02:32:17] J. Richard Gott III:  
+Yes, that certainly would be true in the many worlds theory of quantum mechanics, yes.
+
+[02:32:23] Caller 16:  
+Because that's like that would be like so incredible because that's all that mass, all that energy, just recreated, and it's on its separate course.
 
 [02:32:33] Art Bell:  
 Well, maybe that is the manner of creation.
@@ -2412,10 +2415,16 @@ Okay,
 Out of time. All right. So, Time Travel in Einstein's Universe is your book, and it's available generally around everywhere, right? At `amazon.com` and so forth.
 
 [02:38:46] J. Richard Gott III:  
-Yes,
+Yes, thank you.
 
 [02:38:47] Art Bell:  
-Professor, we've got to go. Well, we'll have you back. We only have just begun.
+Professor, we've got to go.
+
+[02:38:48] J. Richard Gott III:  
+Thank you.
+
+[02:38:48] Art Bell:  
+Well, we'll have you back. We only have just begun.
 
 [02:38:51] J. Richard Gott III:  
 Thank you for having me.

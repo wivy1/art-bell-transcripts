@@ -50,10 +50,16 @@ Well, I at that time I was working for a large hospital in the Dayton, Ohio area
 Well, that's a long way from comets crashing. So, how did you get?
 
 [00:11:10] Larry Wilson:  
-Well, I have been a serious Bible student for several years, and in my spare time, I've just been a curious investigator of the prophecies, particularly. I know that a lot of people have examined the prophecies of Revelation and thrown up their hands in despair. But I like puzzles and I like mysteries, and so I just you know hung in there. And one day the lights sort of all came on, and the picture seemed to come together.
+Well, I have been a serious Bible student for several years, and in my spare time, I've just been a curious investigator of the prophecies, particularly. I know that a lot of people have examined the prophecies of Revelation and thrown up their hands in despair. But I like puzzles and I like mysteries, and so
+
+[00:11:38] Art Bell:  
+I do too.
+
+[00:11:39] Larry Wilson:  
+I just, you know, hung in there. And one day the lights sort of all came on, and the picture seemed to come together.
 
 [00:11:48] Art Bell:  
-What do have you written a book? Do you have a newsletter? What are you? How are you disseminating information other than perhaps through a program like this?
+Mm-hmm. What do you- Have you written a book? Do you have a newsletter? What are you? How are you disseminating information other than perhaps through a program like this?
 
 [00:11:57] Larry Wilson:  
 Yes, I've written several books.
@@ -1078,7 +1084,13 @@ All right. There will be rumblings, thunders, flashes of lightning, and a global
 Sounds great.
 
 [01:10:15] Larry Wilson:  
-Now, Art.
+Now,
+
+[01:10:15] Caller 6 (Dave):  
+Okay.
+
+[01:10:16] Larry Wilson:  
+Art?
 
 [01:10:17] Art Bell:  
 Yes,
@@ -1222,10 +1234,16 @@ But then I listen to Scallion. You study Edgar Cayce, or you listen to Larry Wil
 I agree, and I think what's eerie about it is that with Scallion and all these other people, there is no, how should I say it? There is no consequence to the decision and the faith you put in it. If Scallion, if everybody's right, the only person that has a consequence to it is this man's belief and Christian's belief, because in that sense there is a heaven and a hell. If Scallion's right and we die and we just turn into some goo, who cares? But if the Bible is right,
 
 [01:17:24] Art Bell:  
-Wait a minute! Scallion never said we die and turn into goo.
+No, wait a min- Whoa, wait a minute! Scallion never said we die and turn into goo.
 
 [01:17:28] Caller 8:  
-Well, no, you know I know he didn't say that, but what I'm saying is that the Christians believe that there's a heaven and a hell,
+Well, no, you know I know he didn't say that,
+
+[01:17:29] Art Bell:  
+That's unfair.
+
+[01:17:30] Caller 8:  
+But what I'm saying is that the Christians believe that there's a heaven and a hell,
 
 [01:17:34] Art Bell:  
 Yes,
@@ -2119,10 +2137,10 @@ Yes, I enjoyed listening to your guest. I thought he was very interesting and ve
 Well, he was. He was very sincere. There is no question about it.
 
 [02:37:37] Caller 21:  
-Okay. Now, about all the horrible stories that you've been mentioning on the show, you know, the Book of Revelation is very deep, but it's very prophetic, and people fail to mention about the ten kings. Ten kings will come to power, seven and then ten, and they'll give their strength to the beast, and they'll give authority to the beast, and there'll be one mind. And then the Bible also says about people having the nature of brute beast. And I think, and I hope I'm wrong, but I think that a lot of times those kings and queens are in NATO countries, Western Europe, and they team up with the United Nations and the United States. And now it's becoming more very militaristic. It's becoming like, and I hate to use this expression, gang warfare, like when it happened in the Persian Gulf in Iraq, and I certainly wasn't Saddam Hussein. I think he deliberately set his people up. But still, in all, when you think of fifteen, and the whole war was the war against Saddam Hussein. That's all you heard, but nothing happened to Saddam Hussein. But well, I've got
+Okay. Now, about all the horrible stories that you've been mentioning on the show, you know, the Book of Revelation is very deep, but it's very prophetic, and people fail to mention about the ten kings. Ten kings will come to power, seven and then ten, and they'll give their strength to the beast, and they'll give authority to the beast, and there'll be one mind. And then the Bible also says about people having the nature of brute beast. And I think, and I hope I'm wrong, but I think that a lot of times those kings and queens are in NATO countries, Western Europe, and they team up with the United Nations and the United States. And now it's becoming more very militaristic. It's becoming like, and I hate to use this expression, gang warfare, like when it happened in the Persian Gulf in Iraq, and I certainly wasn't Saddam Hussein. I think he deliberately set his people up. But still, in all, when you think of fifteen, and the whole war was the war against Saddam Hussein. That's all you heard, but nothing happened to Saddam Hussein. But-
 
-[02:38:45] Art Bell:  
-All right.
+[02:38:44] Art Bell:  
+Well, I've got- All right.
 
 [02:38:45] Caller 21:  
 But the people were devastated.
@@ -2170,7 +2188,13 @@ What story out of L.A.? No, I didn't hear a story out of L.A.
 Really?
 
 [02:42:11] Caller 22 (Charlie Liberal):  
-But whatever. Here's the bottom line. You know, we could go either way in the next century, but the next century is not going to be for us. It's going to be for our children. And the thing about it is, man has one great weakness, and that is he tends to give in to fear and ignorance. Just like some island guy, he'll see it snowing on the island and an earthquake on the island, and rather than deal with the problem, he hides and says the gods are coming to get me. We need to be. We need to put aside our fears and realize that if it's going to be the end of the world, there's nothing. And there's nothing we can do about it. Fine, but we ought to start thinking, thinking forward for our children. That's moving forward and doing the things that we need to do. And I think these Bible thumpers. toward the end of the world, and you listen to these people. What do they talk about? They don't talk about the things that we can do to make the future better. They don't talk about where we can go with science. They talk about who's going to be saved, who's not going to be saved, where you need to go to be saved.
+But whatever. Here's the bottom line. You know, we could go either way in the next century, but the next century is not going to be for us. It's going to be for our children. And the thing about it is, man has one great weakness, and that is he tends to give in to fear and ignorance. Just like some island guy, he'll see it snowing on the island and an earthquake on the island, and rather than deal with the problem, he hides and says the gods are coming to get me. We need to be. We need to put aside our fears and realize that if it's going to be the end of the world, there's nothing. And there's nothing we can do about it. Fine, but we ought to start thinking, thinking forward for our children. That's moving forward and doing the things that we need to do. And I think these Bible thumpers look toward the end of the world, and you listen to these people. What do they talk about? They don't talk about the things that we can do to make the future better. They don't talk about where we can go with science. They talk about who's going to be saved, who's not going to be saved,
+
+[02:43:11] Art Bell:  
+Charlie.
+
+[02:43:12] Caller 22 (Charlie Liberal):  
+Where you need to go to at the end of the world.
 
 [02:43:13] Art Bell:  
 Charlie, Charlie, I don't think that science is necessarily going to make the world socially better. Nor do I necessarily accuse science, as many do, the Unabomber, for example, for being responsible for the world's ills right now.
@@ -2470,13 +2494,13 @@ Yeah.
 And we'll get them to get. All they have to do is get the leader of the gang.
 
 [03:07:09] Art Bell:  
-Huh.
+Uh-huh.
 
 [03:07:09] Caller 26:  
 The gang, the leader of the gang, will turn over the person that did it.
 
 [03:07:14] Art Bell:  
-Huh.
+Uh-huh.
 
 [03:07:14] Caller 26:  
 And then we'll hang them at the nearest shopping mall. We need to bring back the rope, Art.

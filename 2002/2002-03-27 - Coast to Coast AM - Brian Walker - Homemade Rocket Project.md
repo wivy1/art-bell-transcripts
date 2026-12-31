@@ -2360,13 +2360,19 @@ Right, and that's going to take quite some time. So when I reach,
 Like, how long will you? That's let me stop you. How long will you be falling before you can deploy even a drogue?
 
 [02:27:40] Brian Walker:  
-Well, what I'm going to do at the moment the rocket reaches apogee before it begins descending, the nose cone comes off, and I'm going to inflate a large. It's not really a balloon, but it's kind of like a balloon. It's an inflatable nylon type bag that, in effect, triples the volume or the surface area of the craft. And so, as I begin descending, more
+Well, what I'm going to do at the moment the rocket reaches apogee before it begins descending, the nose cone comes off, and I'm going to inflate a large. It's not really a balloon, but it's kind of like a balloon. It's an inflatable nylon type bag that, in effect, triples the volume or the surface area of the craft. And so, as I begin descending-
 
 [02:28:03] Art Bell:  
-Drag
+More drag.
 
 [02:28:04] Brian Walker:  
-It creates more drag without the potential of it causing me to tangle. Then, at around 50,000 feet, that will separate, and as it separates, that will pull out the drogue chute.
+It creates more drag without the potential of it causing me to tangle. Then, at around 50,000 feet, that will separate, and as it separates, that will pull out-
+
+[02:28:14] Art Bell:  
+The drogue.
+
+[02:28:15] Brian Walker:  
+Drogue chute.
 
 [02:28:16] Art Bell:  
 Gotcha.

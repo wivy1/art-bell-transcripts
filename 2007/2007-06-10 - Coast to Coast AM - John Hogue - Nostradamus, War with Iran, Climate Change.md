@@ -566,7 +566,7 @@ It all yes, and the strange irony about this situation with Iran is that a circl
 Well, it wouldn't surprise me.
 
 [01:10:42] John Hogue:  
-And it's another fascinating thing about this for me is that we have in predictive astrology a Saturn return taking place. Now, to make that in layman's terms, it's like Saturn is the ruler of reality and karma. It's like action reaction. Israel was born and forged in war. It was in the exact same aspects that we are having now. With Saturn and Leo have returned again to the natal position, as we speak, and with Mars, the planet that is the god of war in the astrological language, is now trine that Saturn conjunction or that Saturn transit. And what that means in layman's terms is, if you look at that through history and the map of time, these aspects almost like clockwork are there when major wars happen.
+And it's another fascinating thing about this for me is that we have in predictive astrology a Saturn return taking place. Now, to make that in layman's terms, it's like Saturn is the ruler of reality and karma. It's like action reaction. Israel was born and forged in war. It was in the exact same aspects that we are having now. With Saturn and Leo have returned again to the natal position, as we speak, and with Mars, the planet that is the god of war in the astrological language, is now trined that Saturn conjunction or that Saturn transit. And what that means in layman's terms is, if you look at that through history and the map of time, these aspects almost like clockwork are there when major wars happen.
 
 [01:11:40] Art Bell:  
 All right, so, John, you see this unfolding beginning with an attack by Israel on the nuclear facilities of Iran. Is that correct?

@@ -1367,7 +1367,13 @@ Well, all I can say is God help Baker and Barstow. That's incredible. That's inc
 Gray goo comes from a machine thinking that carbon-based life forms are food.
 
 [01:55:40] Art Bell:  
-Well, or now, now, well, maybe not. It comes from creating a machine, doesn't it? For example, a little nano machine with a very simple, very simple instruction, and that is to replicate yourself using whatever material you encounter. Now, that's what I heard about gray goo. Now, if that was true, Douglas, this somebody would drop something in a lab somewhere. Oops, and this stuff would begin to spread. And maybe I've got this wrong. And if I do, you knock me right down. But as it spread, it would eat everything. It would eat dirt, rocks, carpeting, houses, people, animals, trees. Every single thing it encountered, it would turn into this damned gray goo. That's the way it was once explained to me, and it would spread at an alarming rate. Now, if I've got it wrong, lay it on me.
+Well-
+
+[01:55:40] Douglas Mulhall:  
+And it's that simple.
+
+[01:55:41] Art Bell:  
+Or now, now, well, maybe not. It comes from creating a machine, doesn't it? For example, a little nano machine with a very simple, very simple instruction, and that is to replicate yourself using whatever material you encounter. Now, that's what I heard about gray goo. Now, if that was true, Douglas, this somebody would drop something in a lab somewhere. Oops, and this stuff would begin to spread. And maybe I've got this wrong. And if I do, you knock me right down. But as it spread, it would eat everything. It would eat dirt, rocks, carpeting, houses, people, animals, trees. Every single thing it encountered, it would turn into this damned gray goo. That's the way it was once explained to me, and it would spread at an alarming rate. Now, if I've got it wrong, lay it on me.
 
 [01:56:36] Douglas Mulhall:  
 No, that's generally the idea. And as I said before, Art, the thing behind that, the food for this self-replicating monster, would be carbon, carbon-based life forms that that provide the energy and the materials for these things to grow. But there's a couple of cranks in this idea.
@@ -1544,10 +1550,22 @@ Can I just add one thing about the diamonds?
 Oh, I want to add something about the diamonds too.
 
 [02:17:11] Douglas Mulhall:  
-Okay, because I just looked it up at the break, and the company there are two companies. One is Gemesis in Florida, and the other is Apollo on the Northeast coast, as I mentioned. And they are cranking out this stuff right now. This summer, they started manufacturing these diamonds, and it is a process where you have intense heat and energy put around a sliver of diamond, and then they throw in carbon, and you end up with a much larger diamond. And what the Russians did was to make the process low energy consumption and therefore very cheap. And they brought the stuff, the machines from Russia, over to Florida, and they computerized them, and they're now cranking these things out. So
+Okay, because I just looked it up at the break, and the company there are two companies. One is Gemesis in Florida, and the other is Apollo on the Northeast coast, as I mentioned. And they are cranking out this stuff right now. This summer, they started manufacturing these diamonds, and it is a process where you have intense heat and energy put around a sliver of diamond, and then they throw in carbon, and you end up with a much larger diamond. And what the Russians did was to make the process low energy consumption and therefore very cheap. And they brought the stuff, the machines from Russia, over to Florida, and they computerized them,
+
+[02:17:51] Art Bell:  
+Hmm.
+
+[02:17:51] Douglas Mulhall:  
+And they're now cranking these things out.
 
 [02:17:54] Art Bell:  
-It's happening right now. That's some news. Let me tell you, I've got a fast blast from Bob Donahue in Indianapolis, Indiana, and you know what he says? "I'm a funeral director, Art, and I just heard about a company that creates diamonds out of family members of cremains, ashes. At this year's funeral directors convention, it's a new thing to market cremation and memorialize your loved one. You turn them into a diamond."
+Man, that's some news.
+
+[02:17:54] Douglas Mulhall:  
+So it's happening right now.
+
+[02:17:55] Art Bell:  
+That's some news. Let me tell you, I've got a fast blast from Bob Donahue in Indianapolis, Indiana, and you know what he says? "I'm a funeral director, Art, and I just heard about a company that creates diamonds out of family members of cremains, ashes. At this year's funeral directors convention, it's a new thing to market cremation and memorialize your loved one. You turn them into a diamond."
 
 [02:18:23] Douglas Mulhall:  
 I don't know whether to laugh or cry.

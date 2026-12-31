@@ -1141,7 +1141,7 @@ Ah, all right, we'll go for it. All right,
 All right, hang in there. We'll be right back. Richard Preston is my guest, The Hot Zone, and now he's got a brand new one, The Cobra Event. We'll be right back. Stay right there.
 
 [02:03:26] Art Bell:  
-Here I am, and my guest is Richard Preston, and we have pressed him for one more hour. Hey, listen, if you'll go to my website right now, which is up instantly, you will find if you scroll down to Richard Preston's name a link that will take you directly over to a page showing you an explosive and terrifying news story from the best-selling author of The Hot Zone, Richard Preston, and you will see The Cobra Event. So if you want to know more, head up to my website. Here once again is Richard Preston. Richard, is your book now available generally nationwide?
+Here I am, and my guest is Richard Preston, and we have pressed him for one more hour. Hey, listen, if you'll go to my website right now, which is up, incidentally, you will find if you scroll down to Richard Preston's name a link that will take you directly over to a page showing you an explosive and terrifying news story from the best-selling author of The Hot Zone, Richard Preston, and you will see The Cobra Event. So if you want to know more, head up to my website. Here once again is Richard Preston. Richard, is your book now available generally nationwide?
 
 [02:04:26] Richard Preston:  
 Yes, The Cobra Event is available in all bookstores.

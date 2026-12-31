@@ -110,10 +110,16 @@ Art,
 Yes, sir. All right.
 
 [00:21:49] Courtney Brown:  
-You know, I- I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our own modernized version of that. I'm an academic, and all academics improve and change things. My graduate students, if they're any good, and if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
+You know, I- I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our own modernized version of that. I'm an academic, and all academics improve and change things. My graduate students, if they're any good, and if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for people who want to know about that original project, it's best to talk directly to various other people,
+
+[00:23:12] Art Bell:  
+Mm.
+
+[00:23:12] Courtney Brown:  
+not just one but many people who were involved in that project.
 
 [00:23:13] Art Bell:  
-How how far how far, Professor, have you modified the protocols from the original military protocols?
+How far, Professor, have you modified the protocols from the original military protocols?
 
 [00:23:19] Courtney Brown:  
 Well, there was more than one set of protocols. There was a couple. Actually, there were like three. And what we have done is taken all of those aspects of those and synthesized them. Used the good parts of them. There was a couple parts that didn't work well. We don't use those. There was a few parts that worked well, but were rarely used, and we expanded those into a full course. We've simplified the language tremendously, so it can be taught more easily to larger numbers of people. Nothing was wrong with the original language, but some of it was arcane, unusual verbiage that people normally would not use. And so we've streamlined the process quite a bit. In addition, we've added new procedures and tested the new procedures. We have a full, complete medical diagnostic course. It's now being used actively in clinical settings, and we're going to be teaching that first time in 1997. May
@@ -308,10 +314,10 @@ Because you're using the soul for a parlor trick, you're using the soul to do so
 Well, all right, let me give you an example. If you use remote viewing, for example, to detect the presence of, for example, chemical weapons canisters that would be used against our troops, yes, that's in the physical.
 
 [00:38:54] Courtney Brown:  
-That's right, and
+That's right, and there's nothing-
 
 [00:38:54] Art Bell:  
-There's nothing. And go ahead.
+Uh, and- go ahead.
 
 [00:38:57] Courtney Brown:  
 There's nothing wrong with that application. There's nothing wrong with what that person is trying to do. What I'm saying is that the program of growth in consciousness should have been supplementing the person's training, so that they were going, moving toward complete self-realization in a structured way, so that they knew. Look, you learn how to remote view. You remote view in the middle of the afternoon. You're in the Pentagon. You're looking at something that's on the other side of the planet.
@@ -805,14 +811,17 @@ I know I may be asking you to interpret things that you cannot interpret.
 [01:09:42] Courtney Brown:  
 Yeah, well, I'm assuming what this is doing. You know, we have been asleep for a very long time. We're dominated by our physical, by our five physical senses: taste, touch, sight, hearing, smell. And I'm assuming that the machine is is actually our remote viewers have been picking up a machine along this lines for a long time, and we've been wondering what it's all about.
 
-[01:10:01] Art Bell:  
-But
+[01:10:00] Art Bell:  
+Uh-huh.
 
 [01:10:01] Courtney Brown:  
-That the machine slash device is acting to awaken us to who we actually are. Most people don't even know they have a soul. They walk around in the street eating hamburgers and things like that, and they don't even know that they're more than physical bodies because the sounds, actually, the five senses are so loud, like a boombox in their ear. They don't even know the residual flavor of the soul until they die, and then they pop out of the body and the sort of the Whoopi Goldberg sense of the ghost movie. Remember, remember, a ghost with Whoopi Goldberg and Patrick Swayze,
+But that the machine slash device is acting to awaken us to who we actually are. Most people don't even know they have a soul. They walk around in the street eating hamburgers and things like that, and they don't even know that they're more than physical bodies because the sounds, actually, the five senses are so loud, like a boombox in their ear. They don't even know the residual flavor of the soul until they die, and then they pop out of the body and the sort of the Whoopi Goldberg sense of the ghost movie. Remember, remember, a ghost with Whoopi Goldberg and Patrick Swayze?
+
+[01:10:30] Art Bell:  
+Yes, of course, yes, yes.
 
 [01:10:31] Courtney Brown:  
-Yes, of course, yes, yes. It takes the death experience to say, "Oh my lord, what was that? You mean I was a physical being for a while?" Our DNA is structured to dominate the five senses, so that we have to use specialized procedures like remote viewing, TM, the TM Cities program, stuff at the Monroe Institute, in order to gather information from the other side. And there's a purpose for that. But at some point in our evolution, we need to awaken, so that we can combine, recombine our two selves. And apparently, this machine has some purpose in recalibrating us, in awakening us of who we are. It's definitely not a weapon. Now, let me. Should I go on?
+It takes the death experience to say, "Oh my lord, what was that? You mean I was a physical being for a while?" Our DNA is structured to dominate the five senses, so that we have to use specialized procedures like remote viewing, TM, the TM Cities program, stuff at the Monroe Institute, in order to gather information from the other side. And there's a purpose for that. But at some point in our evolution, we need to awaken, so that we can combine, recombine our two selves. And apparently, this machine has some purpose in recalibrating us, in awakening us of who we are. It's definitely not a weapon. Now, let me. Should I go on?
 
 [01:11:09] Art Bell:  
 Yes, by all means.
@@ -1046,7 +1055,13 @@ This professor of astronomy confirms that the object is there. Many astronomers 
 Doctor, how does he explain it?
 
 [01:29:16] Courtney Brown:  
-Well, they, this astronomer said that it's that it's quite clear that the thing seems to be moving under artificial control, and that it is emitting light, and it's completely uniform in its in its in its in in terms of the light. There's no dark spots or light spots. Exactly what Mr. Shramek said, and-
+Well, they, this astronomer said that it's that it's quite clear that the thing seems to be moving under artificial control, and that it is emitting light, and it's completely uniform in its in its in its in in terms of the light. There's no dark spots or light spots. Exactly what Mr. Shramek said.
+
+[01:29:38] Art Bell:  
+Hmm.
+
+[01:29:38] Courtney Brown:  
+And-
 
 [01:29:40] Art Bell:  
 All right.
@@ -1169,10 +1184,7 @@ All right. The target, the object, the target object. When the viewer went on an
 Mm-hmm.
 
 [01:42:20] Courtney Brown:  
-Okay,
-
-[01:42:21] Courtney Brown:  
-They, meaning the government and astronomers and so on, have been given the thought balls of the matrix, but will not awaken and listen. Now the idea is that the object is both a subspace object and a physical object, and it is as deeply involved with the concept of thought, subspace life, which is as I described in the early part of the program. All all of that that is beyond the physical, from the realm of the spirit, planet. There are subspace planets, subspace everything. Everything that's in the physical is also in subspace, plus more, and including our own souls.
+Okay. They, meaning the government and astronomers and so on, have been given the thought balls of the matrix, but will not awaken and listen. Now the idea is that the object is both a subspace object and a physical object, and it is as deeply involved with the concept of thought, subspace life, which is as I described in the early part of the program. All all of that that is beyond the physical, from the realm of the spirit, planet. There are subspace planets, subspace everything. Everything that's in the physical is also in subspace, plus more, and including our own souls.
 
 [01:42:56] Art Bell:  
 And yet, this is a gigantic, humongous physical object, isn't it?
@@ -1412,7 +1424,7 @@ Of course, they're not invading or in any sense. They're trying to wake us up, a
 It's a point. It's a point. It's a point. They did wait. It's right after the election.
 
 [02:11:47] Courtney Brown:  
-They could, if they were, if they came before it, the message would have been, ah, these silly humans having their political process. It doesn't matter. Let's let's do it anyway. But they waited. That means they have respect for us. That means that they want something from us. They don't want to consume-
+They could, if they were, if they came before it, the message would have been, ah, these silly humans having their political process. It doesn't matter. Let's let's do it anyway. But they waited. That means they have respect for us. That means that they want something from us. They don't want to consume or destroy us.
 
 [02:12:02] Art Bell:  
 Well, they have more respect. They have more respect for our political process than I do. Doc-
@@ -1541,10 +1553,10 @@ No, meaning the object, the viewer correctly perceives that the object, that the
 Well, it'll do that, all right.
 
 [02:23:07] Courtney Brown:  
-Yeah, and it's trying to cause something something new here. Now it's involved with some change, some new information, the new paradigm being formed, incorporating the best of the old one with the new. Okay, there's coming, picking up. He, he. Oh, and then oh my goodness, this is a specialized procedure. I've realized he's done, and what he did is he he is a specialized scientific remote viewing procedure where he went after, in a special symbolic type of way, the technical procedure where he went after the object, not the object, but the destination point, the place, the people that it's targeted for.
+Yeah, and it's trying to cause something something new here. Now it's involved with some change, some new information, the new paradigm being formed, incorporating the best of the old one with the new. Okay, there's coming, picking up. He, he. Oh, and then oh my goodness, this is a specialized procedure. I've realized he's done, and what he did is he he is a specialized scientific remote viewing procedure where he went after, in a special symbolic type of way, the technical procedure where he went after the object, not the object, but the destination point, the place, the people that it's targeted for. And he picked up-
 
 [02:23:52] Art Bell:  
-Doctor, doctor, may I ask you again? The people under need to understand the significance of the independent data they're hearing, this is the second remote viewer, who was given a target, only a number, and is returning information, cooperating with the first viewer said, cooperating what we've got photographic evidence of, headed our way. People need to understand what they're hearing right now. This is independently gathered information,
+Doctor, doctor, may I ask you again? The people under- need to understand the significance of the independent data they're hearing, this is the second remote viewer, who was given a target, only a number, and is returning information, cooperating with the first viewer said, cooperating what we've got photographic evidence of, headed our way. People need to understand what they're hearing right now. This is independently gathered information,
 
 [02:24:23] Courtney Brown:  
 With absolutely no leading cues, done under strictest of laboratory controls.
@@ -1820,7 +1832,13 @@ Doctor, if you would stay close to your phone, please.
 Oh yeah, this is just a perception that he had. I'm sorry, Art.
 
 [02:48:30] Art Bell:  
-That's quite all right. I understand you're reading this report and you're sort of trying to interpret as you go here.
+That's quite all right. I understand you're reading this report,
+
+[02:48:33] Courtney Brown:  
+Yeah, that's exactly right.
+
+[02:48:33] Art Bell:  
+and you're sort of trying to interpret as you go here.
 
 [02:48:35] Courtney Brown:  
 He has another picture, and again, he's deducting it's a vehicle, something like a building. It's dome-like.
@@ -2097,11 +2115,20 @@ This tribe, all right. West of the Rockies, you're on the air with Dr. Courtney 
 [03:03:33] Caller 4:  
 Hi. I have actually two questions. If I were to look in a telescope, where would the object be?
 
-[03:03:42] Courtney Brown:  
-All right, I'm not an astronomer. No, in fact, you'd have to ask the astronomer that was here earlier how to do that.
+[03:03:42] Art Bell:  
+All right, I'm not an astronomer.
 
-[03:03:47] Caller 4:  
-I don't know that either. Okay, and also I heard something about photon belt. Would this, you know, if anything this year might be related with that?
+[03:03:43] Courtney Brown:  
+No, in fact, you'd have to ask the astronomer that was here earlier how to do that.
+
+[03:03:48] Caller 4:  
+Okay.
+
+[03:03:48] Courtney Brown:  
+I don't know that either.
+
+[03:03:50] Caller 4:  
+Okay, and also I heard something about photon belt. Would this, you know, if anything this year might be related with that?
 
 [03:03:57] Art Bell:  
 Related to the photon belt?
@@ -2203,7 +2230,13 @@ What is your first name?
 El Nora.
 
 [03:07:31] Art Bell:  
-Oh, El Nora. All right. I'm sorry. Go right ahead.
+Oh, El Nora. All right.
+
+[03:07:33] Caller 7 (El Nora):  
+Uh huh.
+
+[03:07:33] Art Bell:  
+I'm sorry. Go right ahead.
 
 [03:07:34] Caller 7 (El Nora):  
 Okay. I've been listening to you for quite a while. I listen to Art Bell quite, you know, a lot at night.
@@ -2239,7 +2272,7 @@ Yes.
 That will be cross-cutting all ethnicities and nationalities and languages, and with luck, with a little bit of education thrown in, that human response can be a positive one with the new changes that are involved. Remember, we have the rest of the galaxy to help us along. We're not out there by ourselves.
 
 [03:09:18] Art Bell:  
-West of the Rockies, you're on the air with Professor Courtney Brown. Hello.
+Hmm? West of the Rockies, you're on the air with Professor Courtney Brown. Hello.
 
 [03:09:22] Caller 8:  
 Hi.

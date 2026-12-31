@@ -242,7 +242,7 @@ Exactly. So they're putting the pressure on the little people, as we call us peo
 What about the automobile companies? I know that there's a big brouhaha going on now. Senate didn't vote. White House almost seems as though they stopped it by suggesting they would use TARP money. That's another subject we've got to cover. But they'd use TARP money for the automobile companies. What do you think will happen there?
 
 [00:32:52] Gerald Celente:  
-It's a waste of money. It's throwing good money after bad, or cheaper money after bad. I should say. I mean, and I love it. I mean, the language that they use. They're going to come up with a car czar. I mean, what is this a cartoon? You know, or like the drug czar or the education czar. Look at the people that are the players. And again, as I said, I'm a political atheist. You have on the Democrats, you have Harry Reid, you have Nancy Pelosi, you have Boehner and Bond, and you have Christopher Dodd. I mean, how about Laurel and Hardy, Abbott and Costello? I mean, what have these people have ever done? Any of these politicians, any of these parties, that they could say, look at the greatness that we've created. Aren't we proud to put our name on this? Everything that they do is of Katrina rescue quality. They're not going to bail us out. They're not going to bail the car companies out. It's throwing money away, and they're forestalling the inevitable.
+It's a waste of money. It's throwing good money after bad, or cheaper money after bad. I should say. I mean, and I love it. I mean, the language that they use. They're going to come up with a car czar. I mean, what is this a cartoon? You know, or like the drug czar or the education czar. Look at the people that are the players. And again, as I said, I'm a political atheist. You have on the Democrats, you have Harry Reid, you have Nancy Pelosi, you have Boehner and Bond, and you have Christopher Dodd. I mean, how about Laurel and Hardy, Abbott and Costello? I mean, what have these people have ever done? Any of these politicians, any of these parties, that they could say, look at the greatness that we've created. Aren't we proud to put our name on this? Everything that they do is of Katrina rescue quality. They're not going to bail us out. They're not going to bail the car companies out. It's throwing money away, and they're forestalling the inevitable. It's going to collapse.
 
 [00:33:50] Art Bell:  
 Okay, is that actually a prediction? You say they're not going to bail them out, or you're just going to be upset if they do?
@@ -575,7 +575,13 @@ So I said to the other 99, "Why would you not push the button?" And they said, "
 And these were the evolved?
 
 [01:15:42] Catherine Austin Fitts:  
-These were the evolved people. Believe it or not, that was 2000. In 2007, I was up talking to the Bioneers Conference in Alaska, and asked a group of 200 people dedicated to sustainable economies and localizing and lots of good stuff. The same question, and, Art, 50% would push the red button. And for the first time in my life, I was just doing a conference in Hohenwald, Tennessee, where we were talking about reengineering the economy in a community was called financial permaculture. 100% of the audience would push the red button, but that was the first time that I was with a group of people where there was more than an 80% consensus. Now, remember, in politics in America, traditionally, it takes about an 80% consensus to bring about a real shift.
+These were the evolved people. Believe it or not, that was 2000. In 2007, I was up talking to the Bioneers Conference in Alaska, and asked a group of 200 people dedicated to sustainable economies and localizing and lots of good stuff. The same question, and, Art, 50% would push the red button. And for the first time in my life, I was just doing a conference in Hohenwald, Tennessee, where we were talking about reengineering the economy in a community was called financial permaculture. 100% of the audience would push the red button, but that was the first time that I was with a group of people where there was more than an 80% consensus. Now, remember, in politics in America, traditionally, it takes about an 80% consensus -
+
+[01:16:32] Art Bell:  
+Mm-hmm.
+
+[01:16:32] Catherine Austin Fitts:  
+To bring about a real shift.
 
 [01:16:34] Art Bell:  
 Right.

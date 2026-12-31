@@ -61,7 +61,7 @@ I'll tell you why not, Art. Jeff and I looked into it thoroughly and interviewed
 Originally.
 
 [00:06:52] Tricia McGill:  
-Some people, you know, try to make it sound like it's perfectly safe. So I figured, since I had never touched a drug in my life, that it might be just a bit on the smart, conservative side for me just to stay away from it until we learned quite a bit more about it. And I did run into one gentleman who said that after taking this drug, he went to his freezer and pulled out a frozen chicken and decided he was in love and danced around the room with the frozen chicken. And that's all
+Some people, you know, try to make it sound like it's perfectly safe. So I figured, since I had never touched a drug in my life, that it might be just a bit on the smart, conservative side for me just to stay away from it until we learned quite a bit more about it. And I did run into one gentleman who said that after taking this drug, he went to his freezer and pulled out a frozen chicken and decided he was in love and danced around the room with the frozen chicken. And that's all it took.
 
 [00:07:22] Art Bell:  
 He danced with the frozen chicken?
@@ -1042,7 +1042,7 @@ Yes, and that's what I think too. I think so, definitely, from the experience th
 All right. So
 
 [00:56:51] Tricia McGill:  
-That's what I've gotten from all of my research, also.
+That's what I've gotten from all of my research, also, Art.
 
 [00:56:54] Sarah:  
 Yeah.
@@ -1050,8 +1050,8 @@ Yeah.
 [00:56:55] Art Bell:  
 So you left there on your own. You got out.
 
-[00:56:59] Sarah:  
-I felt really lucky too because I was afraid that I wasn't going to be able to get out, because that sucking sensation had been so strong coming in. And you know, even as I was leaving, I could sort of feel the energy kind of pouring back in. Sort of, if anything else unwary kind of came along, it was also going to get sucked in. You know. So it was pretty interesting in that respect. And then I was back in the tunnel.
+[00:56:58] Sarah:  
+Oh. I felt really lucky too because I was afraid that I wasn't going to be able to get out, because that sucking sensation had been so strong coming in. And you know, even as I was leaving, I could sort of feel the energy kind of pouring back in. Sort of, if anything else unwary kind of came along, it was also going to get sucked in. You know. So it was pretty interesting in that respect. And then I was back in the tunnel.
 
 [00:57:25] Art Bell:  
 Back in the tunnel of clouds and doors.
@@ -1312,7 +1312,7 @@ You know, there was nothing but that. There was no other emotion expressed. It w
 So the light-
 
 [01:09:57] Sarah:  
-Very wonderful.
+It was very wonderful.
 
 [01:09:58] Art Bell:  
 The light said, "Great."
@@ -2016,8 +2016,11 @@ Okay, you're there.
 [02:02:10] Tricia McGill:  
 I'm here. Jeff's just coming back from another bathroom break.
 
+[02:02:12] Jeffrey Long:  
+No, I'm here too.
+
 [02:02:13] Art Bell:  
-Okay, Jeff.
+Okay, Jeff?
 
 [02:02:14] Jeffrey Long:  
 Yes.
@@ -2372,7 +2375,19 @@ It's okay.
 Take your time.
 
 [02:28:56] Caller 5:  
-Anyways, this man and this woman that walked up to me and told me not to be afraid, walk through the gate because you must go beyond, you know, beyond that right there, so you can hear the words that you need to hear. And next thing I know, I was like being beckoned. It was like being pulled in, you know what I'm saying there? And you hear a voice, like you know, I heard this voice, and I said, "Sir, here I am." You know what I mean. I faced the opening, and it's like my fear left me, and I walked through it. And the minute that I walked through it, I seen these giant columns that I couldn't even see the tops of, and it had writing all over it and everything like that. And each column on each side of the walkway had like giant squares. I mean, big, humongous, giant squares. And I knew that in my heart that was where people would stand or whatever it was. And down this long hallway or this corridor, because the building didn't have no roof on it or nothing like that, I seen these steps and I seen a big chair up there, and I was still being beckoned toward it, so I started walking down these cobble these not stones but they're like they were stones but they were put in certain positions. It was almost like a winding type thing, okay?
+Anyways, this man and this woman that walked up to me and told me not to be afraid.
+
+[02:29:00] Tricia McGill:  
+Mhm.
+
+[02:29:00] Caller 5:  
+Walk through the gate because you must go beyond, you know, beyond that right there, so you can hear the words that you need to hear. And next thing I know, I was like being beckoned.
+
+[02:29:09] Tricia McGill:  
+Mhm.
+
+[02:29:10] Caller 5:  
+It was like being pulled in, you know what I'm saying there? And you hear a voice, like you know, I heard this voice, and I said, "Sir, here I am." You know what I mean. I faced the opening, and it's like my fear left me, and I walked through it. And the minute that I walked through it, I seen these giant columns that I couldn't even see the tops of, and it had writing all over it and everything like that. And each column on each side of the walkway had like giant squares. I mean, big, humongous, giant squares. And I knew that in my heart that was where people would stand or whatever it was. And down this long hallway or this corridor, because the building didn't have no roof on it or nothing like that, I seen these steps and I seen a big chair up there, and I was still being beckoned toward it, so I started walking down these cobble these not stones but they're like they were stones but they were put in certain positions. It was almost like a winding type thing, okay?
 
 [02:30:03] Tricia McGill:  
 Uh huh.
@@ -2458,8 +2473,17 @@ We would love to have that on our website. Is there any way you can get that to 
 [02:33:08] Art Bell:  
 Yeah. Can you get the story in detail? We're so short on time here. Can you get the story in detail to them in writing?
 
+[02:33:14] Tricia McGill:  
+Mhm.
+
 [02:33:14] Caller 5:  
-Ah, sure. That would be perfect. I could do that.
+Ah, sure.
+
+[02:33:15] Tricia McGill:  
+That would be perfect.
+
+[02:33:16] Caller 5:  
+I could do that.
 
 [02:33:17] Art Bell:  
 All right. Listen, we're going to be giving the address here in a moment. I have never ever heard a battlefield description of the kind that he gave. That was incredible.
@@ -2660,7 +2684,7 @@ And there was the pain.
 The pain comes back, yeah.
 
 [02:38:21] Art Bell:  
-I appreciate it, and
+All right. I appreciate it, and if-
 
 [02:38:23] Tricia McGill:  
 Well, I certainly would appreciate getting your report too for our web.

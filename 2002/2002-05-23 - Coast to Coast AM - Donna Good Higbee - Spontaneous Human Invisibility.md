@@ -308,9 +308,15 @@ That's all right.
 So let-
 
 [00:36:57] Caller 4:  
-I just wanted to welcome two new listeners up in Port Angeles, on your new affiliate.
+I just wanted to welcome two new listeners up in Port Angeles.
 
 [00:37:01] Art Bell:  
+Oh, you have friends?
+
+[00:37:01] Caller 4:  
+On your new affiliate station.
+
+[00:37:02] Art Bell:  
 You have friends in Port Angeles?
 
 [00:37:03] Caller 4:  
@@ -1580,13 +1586,13 @@ Not anything that we haven't at least covered. I still have some interesting let
 Actually, Donna, I would be rather interested in any example you've got involving multiple witnesses.
 
 [02:09:50] Donna Good Higbee:  
-Okay, let me find a good one that I like. Well, there's a whole bunch. This is
+Okay, let me find a good one that I like. Well, there's a whole bunch. This is the first-
 
 [02:09:56] Art Bell:  
-You know for obvious reasons.
+You know, for obvious reasons. I mean, there's-
 
-[02:09:57] Donna Good Higbee:  
-I mean, first one I grabbed. Yeah, this is from a woman named Kay. She says, "Even at work, I've had these experiences." She's proceeded to stay in restaurants and places like that, and then she says, "Even at work, all my staff walk by my office constantly, especially when they arrive for work in the morning. I have the largest office with huge panes of glass from floor to ceiling. One morning, everyone thought I wasn't there. I was sitting in my usual place in front of the PC against the glass," and nobody could see her. And here's a gentleman. Well, I liked it. He said, 'I just saw your website, and I'm so happy to hear that other people are having similar experiences.' He said, 'I in the early 1980s, I was the manager of a large tax department in my company. My office was the corner office in an office building. My secretary sat at a desk right outside in a position where she could always see me come and go. People frequently stood outside my door waiting to talk with me or talk with my secretary. One day, I left my office for a short meeting. Told my secretary I'd be back in a little bit. She said okay, and I left. Several minutes later, I came back to my office, walking slowly as I looked some material over from the meeting. As I entered the anteroom entrance to my office, there was a group of four people who were standing in front of my office door talking. I stood for a few moments, looking at the material in my hand, thinking that perhaps the group was waiting for me. No one said anything or acknowledged me, so I assumed they were just having a discussion about an issue and were not waiting for me.
+[02:09:58] Donna Good Higbee:  
+First one I grabbed. Yeah, this is from a woman named Kay. She says, "Even at work, I've had these experiences." She's proceeded to stay in restaurants and places like that, and then she says, "Even at work, all my staff walk by my office constantly, especially when they arrive for work in the morning. I have the largest office with huge panes of glass from floor to ceiling. One morning, everyone thought I wasn't there. I was sitting in my usual place in front of the PC against the glass," and nobody could see her. And here's a gentleman. Well, I liked it. He said, 'I just saw your website, and I'm so happy to hear that other people are having similar experiences.' He said, 'I in the early 1980s, I was the manager of a large tax department in my company. My office was the corner office in an office building. My secretary sat at a desk right outside in a position where she could always see me come and go. People frequently stood outside my door waiting to talk with me or talk with my secretary. One day, I left my office for a short meeting. Told my secretary I'd be back in a little bit. She said okay, and I left. Several minutes later, I came back to my office, walking slowly as I looked some material over from the meeting. As I entered the anteroom entrance to my office, there was a group of four people who were standing in front of my office door talking. I stood for a few moments, looking at the material in my hand, thinking that perhaps the group was waiting for me. No one said anything or acknowledged me, so I assumed they were just having a discussion about an issue and were not waiting for me.
 
 [02:11:27] Art Bell:  
 Right.
@@ -2120,10 +2126,16 @@ That's right.
 Okay, he actually-I've got his original correspondence, and then I've talked with him since then. And while he was in the bathroom, he says, "While I stood, well, I'll read it as it says here. While I stood at the toilet, I looked up and caught sight of my face looking back at me from the mirror of the bathroom cabinet. I was shocked by my appearance and appeared to have aged twenty years. My eyes, in particular, seemed odd and sunken." And then he proceeds to say how he walked out, and the woman couldn't see him. He went downstairs, tried to get a cigarette from his friends, they couldn't see him. He went back upstairs again, trying to catch somebody else to find a cigarette, and only then did the woman, who was still waiting outside the bathroom, not knowing he ever came out, saw him come up behind her and was absolutely shocked because she thought he was still in the restroom. Now I don't know what happened there because people have said, "Why didn't she see the door open and shut?" Now maybe he went-I don't know. You're saying that woman walked into a wall? Maybe he went through it.
 
 [02:43:10] Art Bell:  
-Well, there's a hint there with respect to the way he looked to himself. See,
+Well, there's a hint there with respect to the way he looked-
+
+[02:43:14] Donna Good Higbee:  
+Yeah.
+
+[02:43:14] Art Bell:  
+To himself.
 
 [02:43:15] Donna Good Higbee:  
-The time was different somehow, and this comes up and up. They're just people can't put their finger on it, but they say there was just something.
+See, the time was different somehow, and this comes up and up. They're just people can't put their finger on it, but they say there was just something.
 
 [02:43:25] Art Bell:  
 These are some kind of openings. There's some kind of rip or opening. You know, you can get very science fictiony about it, but it's something like this: some kind of rip or opening or tear or flux, magnetic, electronic flux of some sort, some dimensional portal, perhaps. I mean, these you stab around in the dark, but it's going on. The question is, what the hell is it?

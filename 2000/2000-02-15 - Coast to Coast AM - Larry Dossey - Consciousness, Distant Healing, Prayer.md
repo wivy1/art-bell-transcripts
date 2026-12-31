@@ -892,13 +892,25 @@ You can put the recipient or the sender in a Faraday cage, a lead-lined box that
 Did you know that one of our astronauts? one of our Apollo 14 astronauts conducted experiments like that halfway to the moon. I'm sure, much to the chagrin of NASA, secretly conducted experiments which he declared to be successful.
 
 [01:26:28] Larry Dossey:  
-Yes, I did.
+Yes, I did. And-
 
-[01:26:30] Art Bell:  
-And so there you are, wildcard line. You're on the air with Dr. Larry Dossey. Hi.
+[01:26:33] Art Bell:  
+So there you are.
+
+[01:26:34] Larry Dossey:  
+Yeah.
+
+[01:26:35] Art Bell:  
+Wildcard line. You're on the air with Dr. Larry Dossey. Hi.
 
 [01:26:38] Caller 2:  
-Hi. Yes. Good evening to both of you and to the good Dr. Larry Dossey. Hi. And by the way, Art, it's hormones, not hormones. I keep hearing you advertise hormones. H A R. Anyhow, I'm calling. I'm going to make a quick comment about Matthew Alper, who you talk about a lot. I don't give him two figs for what he says about having to protect ourselves, and we have to invent a god, and so on. You would not have small children, pets going around, ghost figures, and you would just not have people who would be responding in the way that Larry Dossey's experiments that he talks about, people who are semi-conscious, don't even know they're being prayed about, prayed for, having these healings.
+Hi. Yes. Good evening to both of you and to the good Dr. Larry Dossey.
+
+[01:26:43] Larry Dossey:  
+Hi.
+
+[01:26:44] Caller 2:  
+And by the way, Art, it's hormones, not "harmones." I keep hearing you advertise "harmones." H A R. Anyhow, I'm calling. I'm going to make a quick comment about Matthew Alper, who you talk about a lot. I don't give him two figs for what he says about having to protect ourselves, and we have to invent a god, and so on. You would not have small children, pets going around, ghost figures, and you would just not have people who would be responding in the way that Larry Dossey's experiments that he talks about, people who are semi-conscious, don't even know they're being prayed about, prayed for, having these healings.
 
 [01:27:25] Art Bell:  
 Well, dear lady, that's why I'm having the good doctor on after, after Matt Alper.
@@ -2409,7 +2421,16 @@ Well, it would be repeating what you and I are saying six seconds later, and it 
 No feedback loops or anything like that?
 
 [02:39:24] Art Bell:  
-There can't be feedback unless it's unless the delay system is not on. You see, I have a built-in delay system here, so if you say something terrible, I can push a button and it gets erased.
+There can't be feedback unless it's unless the delay system is not on. You see, I have a built-in delay system here.
+
+[02:39:31] Caller 25 (Larry):  
+Uh-huh.
+
+[02:39:32] Art Bell:  
+So if you say something terrible, I can push a button and it gets erased.
+
+[02:39:36] Caller 25 (Larry):  
+Yes.
 
 [02:39:37] Art Bell:  
 You understand?
@@ -2418,7 +2439,13 @@ You understand?
 Okay.
 
 [02:39:39] Art Bell:  
-So the only way the only way you can have feedback is without a delay system. Without a delay system, you'd hear a big scream.
+So the only way you can-
+
+[02:39:39] Caller 25 (Larry):  
+I was just wondering-
+
+[02:39:40] Art Bell:  
+The only way you can have feedback is without a delay system. Without a delay system, you'd hear a big scream.
 
 [02:39:46] Caller 25 (Larry):  
 Yes.

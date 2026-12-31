@@ -520,10 +520,22 @@ Once again, I'm Art Bell from Manila in the Philippines, Southeast Asia. My gues
 Well, well, that's a multi-part question. I think that it's foolish for a person to say they don't believe in God, where God is, where we know that God is an experience that takes place in consciousness. If someone says, when I quiet my mind, God comes to me, fills me with love, and gives me the experiences of the divine, I would be stupid to tell them they're not having that experience. So I think that as a scientist, I have to agree that if somebody says that they are experiencing the divine presence, that their life is filled with this flow of loving awareness, that they experience God personally, I have to believe that they experience them that because it is something that occurs to them.
 
 [01:16:33] Art Bell:  
-Well, but as a scientist, why do you have to believe that?
+Well, but as a scientist, why do you have to believe that? In other words-
 
 [01:16:36] Russell Targ:  
-People are telling me they're having the experience, and that experience. Okay. In fact, Peirce once wrote a paper. C. S. Peirce wrote a paper called "The Neglected Proof for the Existence of God," and his argument is that for thousands of years, intelligent people, including mystics and scientists and others, have the experience of God, and they all describe they have the same experience. And he felt that this commonality among all countries, all people, and all times that people have the experience of the divine makes it obvious that something like that is going on.
+Because people are telling me they're-
+
+[01:16:37] Art Bell:  
+As a scientist-
+
+[01:16:38] Russell Targ:  
+People are telling me they're having the experience, and that experience-
+
+[01:16:42] Art Bell:  
+Okay, well, that's-
+
+[01:16:43] Russell Targ:  
+In fact, Peirce once wrote a paper. C. S. Peirce wrote a paper called "The Neglected Proof for the Existence of God," and his argument is that for thousands of years, intelligent people, including mystics and scientists and others, have the experience of God, and they all describe they have the same experience. And he felt that this commonality among all countries, all people, and all times that people have the experience of the divine makes it obvious that something like that is going on.
 
 [01:17:19] Art Bell:  
 All right.
@@ -715,7 +727,13 @@ And all this stuff is published in archive journals. So, the things that we did 
 All right, modern physics. Modern physics. I'm very interested, Russell. What modern physics? I think is kind of drifting toward this whole non-local aspect of things.
 
 [01:45:51] Russell Targ:  
-Absolutely, modern physics has given a kind of credibility to what we're doing because the Buddha said 2,500 years ago that there's no separation in consciousness. When you quiet your mind, your soul, your awareness, your atman is one with all of physical and non-physical space. It's a 3,000-year-old idea that modern physics has finally caught up with. And I mentioned at the very start of the show that what excites me is a conference put on by the American Association for the Advancement of Science in San Diego, University of San Diego, dealing with how the future affects the past deals with retrocausality. That allows, for example, if you have a dream that comes true the next day. I mentioned the elephant. You have a dream about an elephant in the garden, and then an elephant shows up the next day. For most of us, this is Saturday night. So I would say that the elephant that shows up in the garden Sunday morning is the cause of your dream the previous night. So what this scientific conference is about is how the future affects the past, the extent to which we're in a spider web in which where the future is tugging on the present to actualize the future.
+Absolutely, modern physics has given a kind of credibility to what we're doing because the Buddha said 2,500 years ago that there's no separation in consciousness.
+
+[01:46:03] Art Bell:  
+Right.
+
+[01:46:03] Russell Targ:  
+When you quiet your mind, your soul, your awareness, your atman is one with all of physical and non-physical space. It's a 3,000-year-old idea that modern physics has finally caught up with. And I mentioned at the very start of the show that what excites me is a conference put on by the American Association for the Advancement of Science in San Diego, University of San Diego, dealing with how the future affects the past deals with retrocausality. That allows, for example, if you have a dream that comes true the next day. I mentioned the elephant. You have a dream about an elephant in the garden, and then an elephant shows up the next day. For most of us, this is Saturday night. So I would say that the elephant that shows up in the garden Sunday morning is the cause of your dream the previous night. So what this scientific conference is about is how the future affects the past, the extent to which we're in a spider web in which where the future is tugging on the present to actualize the future.
 
 [01:47:20] Art Bell:  
 Is it possible to remote view one's own death, Russell? And if it is, is it possible to either prevent it or, in some way, change the inevitable outcome?
@@ -1087,7 +1105,7 @@ You can quickly learn to do that.
 Wildcard line, you're on the air with Russell Targ. Good morning.
 
 [02:23:47] Caller 16 (Eric):  
-Hey, how are you doing?
+Hey, Art, how you doing?
 
 [02:23:49] Art Bell:  
 I'm doing all right, sir.

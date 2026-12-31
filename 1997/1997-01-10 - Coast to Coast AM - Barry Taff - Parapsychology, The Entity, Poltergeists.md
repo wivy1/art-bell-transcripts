@@ -720,10 +720,10 @@ Apparently, they were talking amongst themselves, and they actually came into he
 I see.
 
 [01:07:16] Barry Taff:  
-So I mean, you're living a nice, peaceful, peaceful life. Everything was normal, down to earth.
+So I mean, you're living a nice, peaceful, peaceful life. Everything was normal, down to earth, and then-
 
 [01:07:20] Art Bell:  
-And then all of a sudden-
+Then all of a sudden-
 
 [01:07:20] Barry Taff:  
 Suddenly, all hell breaks loose.
@@ -1663,10 +1663,16 @@ Sure,
 Coming into play there.
 
 [02:11:08] Art Bell:  
-All right, that's an excellent question.
+All right.
 
 [02:11:09] Caller 4 (Dan):  
-I'll listen on the air.
+And I'll-
+
+[02:11:09] Barry Taff:  
+That's an excellent question.
+
+[02:11:10] Caller 4 (Dan):  
+I'll listen on the air. Thank-
 
 [02:11:11] Barry Taff:  
 That's an excellent question, and I thank you for asking it. We assumed that the manifestation might have been caused by an interplay, psychokinetic interplay between Mrs. B. and her three male children. As I implied, the implications of having three children and the volatile relationship and whatever incestuous, you know, libido, all of that involved at a psychokinetic level theoretically could have produced such a manifestation. But again, that's almost as weird as saying an alien did it. So I mean, but that's- it's intriguing because you're one of the first people that's ever asked me that in any talk show. I'm impressed by that question.

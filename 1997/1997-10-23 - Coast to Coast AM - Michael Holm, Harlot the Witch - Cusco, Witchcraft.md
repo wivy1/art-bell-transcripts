@@ -1271,13 +1271,13 @@ We practice a sort of nature worship, sir.
 Oh boy.
 
 [01:57:16] Caller 11:  
-Where she all she did was throw in some stuff from some Hollywood movies.
+All she did was throw in some stuff from some Hollywood movies.
 
 [01:57:20] Harlot the Witch:  
 Oh please.
 
 [01:57:20] Caller 11:  
-Just trying to get some propaganda out there.
+She's just trying to get some propaganda out there.
 
 [01:57:23] Harlot the Witch:  
 Oh please.

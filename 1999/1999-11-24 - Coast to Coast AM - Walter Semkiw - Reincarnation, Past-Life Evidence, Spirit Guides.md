@@ -310,22 +310,19 @@ Later.
 On the international line, you're on the air. Good morning.
 
 [00:32:05] Caller 4 (Eric):  
-Hi, Art, Eric, calling from Winnipeg, Manitoba.
+Hi, Art, it's Eric calling from Winnipeg, Manitoba.
 
 [00:32:07] Art Bell:  
-How you doing, Eric?
+How you doing, Eric? Oh, wait,
 
-[00:32:08] Art Bell:  
-Oh, wait,
+[00:32:08] Caller 4 (Eric):  
+We have-
 
 [00:32:09] Art Bell:  
 Echo. Wait a minute. Hold on. I always have to correct that. All right, now it's better.
 
 [00:32:13] Caller 4 (Eric):  
-Okay.
-
-[00:32:14] Caller 4 (Eric):  
-I just wanted to comment on the EgyptAir disaster. It's quite interesting how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
+Okay. I just wanted to comment on the Air Egypt disaster. It's quite interesting how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
 
 [00:32:27] Art Bell:  
 Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't want to antagonize the Egyptians, so we're soft pedaling everything.
@@ -1535,6 +1532,9 @@ Um-
 [02:02:13] Walter Semkiw:  
 Well, you know, in both movies, whoever wrote the screenplays, they certainly know a lot spiritually. And what I was going to say is, you know, everybody's responsible for what they create. And again, for producers, I would go back again to that idea: Are you thinking in ego consciousness or web consciousness?
 
+[02:02:35] Art Bell:  
+Mm-hmm.
+
 [02:02:35] Walter Semkiw:  
 When you make movies like What Dreams May Come, you're encouraging web consciousness.
 
@@ -1725,7 +1725,7 @@ Well, I can say this, and I don't know if it means anything, but I have, I'm a c
 And so there may be a kind of a progression, and that would suggest the possibility that though we don't go back as animals, they may come forward as humans.
 
 [02:16:37] Walter Semkiw:  
-I think that's how it works, and again, I have no way to prove it, but intuitively, I feel that's true. And like I've always had a real connection with birds, and even as I'm talking to you now, I've got two cockatiels on my shoulders. And
+I think that's how it works, and again, I have no way to prove it, but intuitively, I feel that's true. And like I've always had a real connection with birds, and even as I'm talking to you now, I've got two cockatiels on my shoulders. And interesting-
 
 [02:16:52] Art Bell:  
 My cats would like them.

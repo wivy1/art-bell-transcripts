@@ -1891,7 +1891,7 @@ No, no. The night vision laboratories and all the and Air Force sources, things 
 I suppose. Is there any way you can look at what's going on right now and find out more?
 
 [02:04:02] Edward A. Dames:  
-Oh, of course, but we'd have to take it incident by incident, and I think all you've got is just either some kids, you know, with a let's say a 1-watt laser or smaller if they're closer to the airport, scaring the heck out of the pilots, you know. And but yes, we could incident by incident. We could same thing I'm doing with Mr. BTK. We could take a particular lasering incident and trace it back to the actual individual, the primary residence of the individual, those kinds of things.
+Oh, of course, but we'd have to take it incident by incident, and I think all you've got is just either some kids, you know, with a let's say a 1-watt laser or smaller if they're closer to the airport, scaring the heck out of the pilots, you know. And but yes, we could incident by incident. We could same thing I'm doing with Mr. BTK. We could take a particular lasing incident and trace it back to the actual individual, the primary residence of the individual, those kinds of things.
 
 [02:04:32] Art Bell:  
 This Mr. BTK, he's the serial killer, right?
@@ -2509,7 +2509,13 @@ Yes, the answer to that is yes. I have remote viewed enough religious figures to
 Okay.
 
 [02:43:06] Edward A. Dames:  
-I'm a Christian. I am. I'm a very patient man. I'm a Christian, but I'm telling you.
+I'm a Christian. I am. I'm a very patient man.
+
+[02:43:09] Art Bell:  
+Okay, but-
+
+[02:43:10] Edward A. Dames:  
+I'm a Christian, but I'm telling you.
 
 [02:43:11] Art Bell:  
 But given the mistakes in the way it's laid out, is there any mistake in the larger message?
@@ -2617,7 +2623,13 @@ No, no. Satan is. When I perceived that entity, was in just a dark space. That's
 Yep, I remember all that from when— I remember that you were really shook up about that too.
 
 [02:45:30] Edward A. Dames:  
-The only other time I felt like that was with a group of about five or seven monks in present day Bhutan that are very, very different. It's almost like they're not human beings. And when I remote viewed them, they I felt the same way. That oh, I don't want these people's attention on me. Don't draw their attention. Because in terms of advanced yoga siddhis or advanced, let's say, spiritual dynamics, these folks were much farther along than me. They could actually do things that I didn't want done to me.
+The only other time I felt like that was with a group of about five or seven monks in present day Bhutan that are very, very different. It's almost like they're not human beings. And when I remote viewed them, they I felt the same way. That oh, I don't want these people's attention on me. Don't draw their attention.
+
+[02:45:53] Art Bell:  
+Mm-hmm.
+
+[02:45:54] Edward A. Dames:  
+Because in terms of advanced yoga siddhis or advanced, let's say, spiritual dynamics, these folks were much farther along than me. They could actually do things that I didn't want done to me.
 
 [02:46:09] Art Bell:  
 Got it. All right, east of the Rockies, you're on the air with Major Ed Dames.

@@ -362,7 +362,13 @@ Right,
 And this little joke headline that they put together, people in 911 centers. I used to do it myself. At the right time, they've got a lot of time on their hands, and then of course get frantic. But you do have moments, and so they pasted this thing together out of headlines, which came with a tape that says what, Kenny?
 
 [00:25:02] Kenny Young:  
-Well, the one I received, I don't think it was the same one they had there because the one that they had had a date that was they were able to look at the date on the newspaper that they lifted out from. The one I have, and I think I sent it to Keith there. Therefore, if he posted it, I don't know, on your site because I didn't have any way to do that here. But it's a page that says, for the record, get ready for hot stuff. Be prepared for an alien star watch coming to our area as Trumbull County Police attempts high-speed chase of a UFO, and you have the 911 tape,
+Well, the one I received, I don't think it was the same one they had there because the one that they had had a date that was they were able to look at the date on the newspaper that they-
+
+[00:25:13] Art Bell:  
+Okay.
+
+[00:25:13] Kenny Young:  
+Lifted out from. The one I have, and I think I sent it to Keith there for, if he posted it, I don't know, on your site because I didn't have any way to do that here. But it's a page that says, for the record, get ready for hot stuff. Be prepared for an alien star watch coming to our area as Trumbull County Police attempts high-speed chase of a UFO, and you have the 911 tape,
 
 [00:25:35] Art Bell:  
 And you have the 911 tape. So this is no doubt some little goody they prepared for you when they sent the tape.

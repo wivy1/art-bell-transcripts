@@ -342,7 +342,7 @@ Yeah. Well, I heard the show a few nights back, and I wanted to call in, but I d
 Okay.
 
 [00:30:51] Caller 7 (Earl):  
-But yeah, my cousin he had an interesting start with it. We were talking about it because I had seen something in the past, and he was telling me that whenever he was actually messed up on drugs for a little bit, and whenever he got off of it, he was on it real bad, and he saw shadow people, and so what happened was he noticed that they started noticing him, and they were coming after him, or they noticed that he was noticing them.
+But yeah, my cousin he had an interesting story with it. We were talking about it because I had seen something in the past, and he was telling me that whenever he was actually messed up on drugs for a little bit, and whenever he got off of it, he was on it real bad, and he saw shadow people, and so what happened was he noticed that they started noticing him, and they were coming after him, or they noticed that he was noticing them. And then -
 
 [00:31:25] Art Bell:  
 How do you know all this was not an artifact of the drugs he was taking? What was he doing?

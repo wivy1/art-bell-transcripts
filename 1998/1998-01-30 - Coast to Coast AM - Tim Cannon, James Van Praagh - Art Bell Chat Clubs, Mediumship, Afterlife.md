@@ -1259,7 +1259,13 @@ Exactly. For instance, I read with Audrey Meadows when she was, and I said to he
 Well, once you've said that to somebody, if you don't stop smoking, you're going to pass. If you don't stop eating the way you're eating, you're going to have a heart attack and pass.
 
 [01:12:48] James Van Praagh:  
-This is Gary's way of trying to help these people, but they have the free will. Was it going to stop or not?
+Right.
+
+[01:12:48] Art Bell:  
+If the per-
+
+[01:12:48] James Van Praagh:  
+This is spirit's way of trying to help these people, but they have the free will whether they're going to stop or not.
 
 [01:12:53] Art Bell:  
 And if they don't, does that constitute suicide?
@@ -2159,7 +2165,7 @@ Sure, you just sit in a development circle. What that is, it's like a meditation
 Yeah.
 
 [01:43:12] James Van Praagh:  
-And you need to sit at the same time every week for about an hour if you can work your way up to an hour. And what that does is, and you let the spirit people, you say like an opening prayer, and you let the spirit people work on you because they're working the sensitivity of your body, of your astral bodies, see, and they're okay. They work in your centers.
+And you need to sit at the same time every week for about an hour if you can work your way up to an hour. And what that does is, and you let the spirit people, you say like an opening prayer, and you let the spirit people work on you because they're working the sensitivity of your body, of your astral body, you see, and they're okay. They work in your centers.
 
 [01:43:33] Caller 8 (Judy):  
 Is that why, like, when I go to people's, you know, gatherings and stuff like that, where I know there's a lot of psychics and a lot of people around who are gifted?

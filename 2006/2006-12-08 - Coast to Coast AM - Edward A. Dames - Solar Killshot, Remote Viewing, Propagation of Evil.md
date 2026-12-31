@@ -833,10 +833,10 @@ I've already chose that, and that's my salvation through Jesus Christ as Lord an
 So you didn't much like Ed's description of people getting vacuumed up, but not necessarily what's called the rapture.
 
 [01:32:12] Caller 10 (John):  
-That goes yeah. That ties back into the statement that I made, where all things work together for the good of them who are in the call, who are the call of Christ Jesus. He simply, you know, through he's an enhanced human being, and what he's simply doing is he's lending credibility to something that's going to actually occur. And folks like,
+That goes yeah. That ties back into the statement that I made, where all things work together for the good of them who are in the call, who are the call of Christ Jesus. He simply, you know, through he's an enhanced human being, and what he's simply doing is he's lending credibility to something that's going to actually occur. And folks like-
 
-[01:32:35] Art Bell:  
-All right, John, I appreciate your call. I've got to scoot. Ed is an enhanced human being, huh? Well, perhaps so. It may be that the ability to remote view would certainly be considered an enhancement, right? But it's not exactly a biological enhancement because it's something that, according to Ed and many others, can be learned by virtually anybody. So perhaps enhancement is in our own hands, so to speak. Wildcard line three, Ray in Florida, you're on the air.
+[01:32:33] Art Bell:  
+Okay. All right, John, I appreciate your call. I've got to scoot. Ed is an enhanced human being, huh? Well, perhaps so. It may be that the ability to remote view would certainly be considered an enhancement, right? But it's not exactly a biological enhancement because it's something that, according to Ed and many others, can be learned by virtually anybody. So perhaps enhancement is in our own hands, so to speak. Wildcard line three, Ray in Florida, you're on the air.
 
 [01:33:11] Caller 11 (Ray):  
 Merry Christmas, Art.

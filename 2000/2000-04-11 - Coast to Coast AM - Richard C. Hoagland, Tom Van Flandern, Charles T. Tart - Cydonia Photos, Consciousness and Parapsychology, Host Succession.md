@@ -680,7 +680,13 @@ Well, I wouldn't be spitting in the eyes of any gods if I were you. Professor, t
 Pleasure, Art.
 
 [00:38:47] Art Bell:  
-And Richard, as always, more to come, folks. Good night.
+And Richard, as always, more to come, folks.
+
+[00:38:49] Richard C. Hoagland:  
+Yes, my friend.
+
+[00:38:50] Art Bell:  
+Good night.
 
 [00:38:51] Richard C. Hoagland:  
 Good night, Art.

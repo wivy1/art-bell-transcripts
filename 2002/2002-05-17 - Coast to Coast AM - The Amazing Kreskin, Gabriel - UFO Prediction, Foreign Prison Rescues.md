@@ -707,10 +707,10 @@ Oh, absolutely. I mean, I have all of my-
 They claim to be some police authority of some kind.
 
 [00:50:54] Gabriel:  
-Yes, there was some sort of United States law enforcement. Now there, I'm sure there was a conglomeration of, and
+Yes, there was some sort of United States law enforcement. Now there, I'm sure there was a conglomeration of-
 
 [00:51:01] Art Bell:  
-They didn't identify themselves.
+And they didn't identify themselves?
 
 [00:51:04] Gabriel:  
 Well, when you have large semi-automatic weapons pointed at your head, you don't hear those sorts of things.
@@ -3656,10 +3656,10 @@ No, I wish I had one.
 Why don't you tell me instantly? You just were down in South America or Central America taking pot shots at bad guys. What was your hold at 400 yards or 400 meters?
 
 [02:46:00] Gabriel:  
-I zeroed out and
+I zeroed out and then-
 
 [02:46:02] Caller 7 (Derek):  
-Not zeroed. What was your hold? You're going to obviously. Well, why don't you tell me what your normal zero is, and you can tell me what your hold is.
+No, not zeroed. What was your hold? You're going to obviously- Well, why don't you tell me what your normal zero is, and you can tell me what your hold is.
 
 [02:46:08] Gabriel:  
 My normal zero, what yardage, sir?
@@ -3812,13 +3812,16 @@ Good answer.
 Yeah,
 
 [02:49:34] Caller 8:  
-That's about where I wanted to put you, Gabe.
+That's about where I wanted to put you, Gabe. Have a good night.
 
 [02:49:36] Gabriel:  
 Yeah, I know. They speak- Yeah. Have a good night, sir.
 
-[02:49:40] Art Bell:  
-Yep. Hi, East of the Rockies. You're on the air with Gabriel. Hello.
+[02:49:39] Caller 8:  
+Yep.
+
+[02:49:41] Art Bell:  
+Hi, East of the Rockies. You're on the air with Gabriel. Hello.
 
 [02:49:46] Caller 9:  
 Yes, Art. I just want to say to Gabriel.

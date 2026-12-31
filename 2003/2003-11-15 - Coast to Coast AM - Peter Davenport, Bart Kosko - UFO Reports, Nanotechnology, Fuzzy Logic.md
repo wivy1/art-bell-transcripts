@@ -182,10 +182,7 @@ You're welcome.
 Take care. All right, Peter. There's Jeffrey, and what I picked from that was completely unbiased person, not anybody even into ufology, just a straight-on report.
 
 [00:18:51] Peter Davenport:  
-Yep.
-
-[00:18:52] Peter Davenport:  
-The most noteworthy thing, in my book, is that he did not come to a conclusion. Clearly, that is difficult or even impossible to do based on the data he has. But you'll note that he called the press. That's a good sign from the vantage point of a UFO investigator.
+Yep. The most noteworthy thing, in my book, is that he did not come to a conclusion. Clearly, that is difficult or even impossible to do based on the data he has. But you'll note that he called the press. That's a good sign from the vantage point of a UFO investigator.
 
 [00:19:08] Art Bell:  
 How did he get to you?

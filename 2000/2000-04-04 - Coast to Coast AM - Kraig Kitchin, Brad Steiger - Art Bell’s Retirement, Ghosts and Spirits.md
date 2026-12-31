@@ -353,10 +353,16 @@ Okay.
 I think that you are going to come into a long and prosperous and healthy and restful retirement, and I think one day you're going to look up and the clouds over Nevada are going to part and the sun is going to come out, and you and Ramona are going to be able to do that. Things will be better. You, I think you have a lot of good things to look forward to, and never forget us, and just tell me that you'll be one of the listeners just like myself in the month of May.
 
 [00:29:12] Art Bell:  
-Oh, absolutely. Depend on it. Absolutely, I'm as stuck on talk radio one way as I am the other.
+Oh, absolutely. Depend on it.
+
+[00:29:14] Kraig Kitchin:  
+Yeah.
+
+[00:29:15] Art Bell:  
+Absolutely, I'm stuck on talk radio one way as I am the other.
 
 [00:29:19] Kraig Kitchin:  
-Terrific.
+Yeah, terrific.
 
 [00:29:19] Art Bell:  
 Kraig, thank you.
@@ -815,13 +821,7 @@ Right.
 So the fascinating thing is that those messages from Mary or whomever are happening more to unchurched than churched people, according to this survey, and I found that fascinating.
 
 [01:14:20] Art Bell:  
-All right, let's say hello to a few people. First-time caller line, you're on the air with Brad Steiger. Good morning.
-
-[01:14:26] Brad Steiger:  
-Hello?
-
-[01:14:27] Art Bell:  
-Oh, I didn't push the button. First-time caller line. Now you're on the air. Hi.
+All right, let's say hello to a few people. First-time caller line, you're on the air with Brad Steiger. Good morning. Hello? Oh, I didn't push the button. First-time caller line. Now you're on the air. Hi.
 
 [01:14:30] Caller 1 (John):  
 Hi, Art. Hi, Brad.
@@ -830,7 +830,13 @@ Hi, Art. Hi, Brad.
 Hi.
 
 [01:14:32] Caller 1 (John):  
-I'm John. I'm a police officer in Montana, and unfortunately, I don't have any job-related stories, but I do have a unique one, which is just as interesting.
+I'm John. I'm a police officer in Montana.
+
+[01:14:36] Brad Steiger:  
+Mm-hmm.
+
+[01:14:37] Caller 1 (John):  
+And unfortunately, I don't have any job-related stories, but I do have a unique one, which is just as interesting.
 
 [01:14:42] Brad Steiger:  
 Okay.
@@ -908,10 +914,10 @@ Hello.
 Yes, you are there. Go ahead.
 
 [01:18:15] Caller 2 (Bill):  
-This is Bill from West Palm.
+Yes. This is Bill from West Palm.
 
 [01:18:18] Art Bell:  
-A West Palm Beach, Florida.
+West Palm Beach, Florida?
 
 [01:18:19] Caller 2 (Bill):  
 Yes, sir.
@@ -1934,10 +1940,10 @@ Hot feet! First-time caller line, you're on the air with Brad Steiger and Art Be
 Hello, Art and Brad. How are y'all tonight?
 
 [02:10:15] Art Bell:  
-Just fine.
+Just fine. Where are-
 
 [02:10:16] Brad Steiger:  
-Where are you?
+Fine.
 
 [02:10:16] Art Bell:  
 Where are you?
@@ -2179,11 +2185,8 @@ Oh, hi.
 [02:29:49] Art Bell:  
 Hi.
 
-[02:29:50] Brad Steiger:  
-Hi.
-
 [02:29:50] Caller 13 (Deb):  
-Oh, Art, it's such an honor to talk to both you gentlemen.
+Hi. Oh, Art, it's such an honor to talk to both you gentlemen.
 
 [02:29:53] Brad Steiger:  
 Thank you.
@@ -2315,16 +2318,22 @@ They're angels, and the first story is that there was a revival. I believe, yeah
 Right.
 
 [02:38:46] Caller 15 (Gerard):  
-And they were having a revival with the people of the area, and also in a gang of let's call them thugs because it sort of describes them, come and just set the platform on fire. Well, some of the preachers they managed to hop off the platform. Others never did get off. But before the fire just died down and disappeared, it just went, and they were sort of blinking and looking around. And the missionaries didn't see anything, but all the people in the audience were wondering, where did all those firefighters come in the white uniforms? And they just disappeared, and that was it. And the other one's a couple missionaries, and they went to a tribe in Africa, and they were going to try to pave new ground. And they were put into a shed and they were or a shack in the and which was pretty secure. They couldn't get out, and the tribe was meeting outside, and they were wondering what was going to happen to them. And then they were called out, and when they were called out, all of a sudden the whole tribe just bowed down and moaned, and I mean their knees were on the ground, their faces were in the dirt, and the whole thing. And after a while, not that day, but in time, they got to know the tribe, and they were talking with them a lot, and whether they converted them or not, I don't know. But they were wondering why was it that first day suddenly you bowed down to us, and you seemed so afraid, so we weren't afraid of you. Was those two big giants they were standing on both sides of you? Of course, they didn't see it.
+And they were having a revival with the people of the area, and also in a gang of let's call them thugs because it sort of describes them, come and just set the platform on fire. Well, some of the preachers they managed to hop off the platform. Others never did get off. But before the fire just died down and disappeared, it just went, and they were sort of blinking and looking around. And the missionaries didn't see anything, but all the people in the audience were wondering, where did all those firefighters come in the white uniforms? And they just disappeared, and that was it. And the other one's a couple missionaries, and they went to a tribe in Africa, and they were going to try to pave new ground. And they were put into a shed and they were or a shack in the and which was pretty secure. They couldn't get out, and the tribe was meeting outside, and they were wondering what was going to happen to them. And then they were called out, and when they were called out, all of a sudden the whole tribe just bowed down and moaned, and I mean their knees were on the ground, their faces were in the dirt, and the whole thing. And after a while, not that day, but in time, they got to know the tribe, and they were talking with them a lot, and whether they converted them or not, I don't know. But-
+
+[02:40:09] Brad Steiger:  
+Mm-hmm.
+
+[02:40:09] Caller 15 (Gerard):  
+They were wondering why was it that first day suddenly you bowed down to us, and you seemed so afraid, so we weren't afraid of you. Was those two big giants they were standing on both sides of you? Of course, they didn't see it.
 
 [02:40:21] Brad Steiger:  
 No, no.
 
 [02:40:22] Caller 15 (Gerard):  
-So I just thought it might be a good idea.
+So I just thought you might be interested in a couple more.
 
 [02:40:23] Brad Steiger:  
-There's good stories in my Guardian Angels and Spirit Guides book. I have some missionaries that shared some excellent stories, and by the way, Sherry and I have a column on angels and spirit guides on `www.beliefnet.com`.
+Those are good stories. In my Guardian Angels and Spirit Guides book. I have some missionaries that shared some excellent stories, and by the way, Sherry and I have a column on angels and spirit guides on `www.beliefnet.com`.
 
 [02:40:41] Art Bell:  
 Really?
@@ -2411,10 +2420,10 @@ And there's fortunately I haven't gotten it apart, so there's no parts left over
 Sure.
 
 [02:48:50] Caller 16 (Mike):  
-When I go through, I'm still terrified. Like I don't want to see what's out there, and yet my life has changed in a wonderful way.
+And yet when I go through, I'm still terrified. Like I don't want to see what's out there, and yet my life has changed in a wonderful way. So-
 
 [02:48:58] Art Bell:  
-So there you are, Brad.
+There you are, Brad.
 
 [02:49:00] Brad Steiger:  
 Well, we use the word awful, and we forget what it originally means. I mean, awe. We are filled with awe, and I think rather than fear, this is one of those awesome places. I'm familiar with that area. I'm an adopted Seneca, and there's a lot of power in that region, and I think again this epiphany that you had, the voice, you were in the silence, the voice spoke to you, and just look at the practical aspects, as we said earlier. You know, Sun Bear says, you know, if my if your medicine doesn't grow corn, I don't want to hear about it. You had an epiphany that proved to be one of the most practical and beneficial aspects of your life, and I think the I don't think it's fear. I think it's the awesome power that you sense that's in that region.
@@ -2531,10 +2540,16 @@ Well, it was funny. Well, I mean, this was all like in a matter. The window here
 Boy, that's asking a lot, Brad, for people who are-
 
 [02:53:34] Brad Steiger:  
-Yeah, I know, I know, I know,
+Yeah, I know, I know, I know.
 
 [02:53:36] Art Bell:  
-Totally freaked out and not ready for it. I appreciate your call, sir.
+Totally freaked out and-
+
+[02:53:37] Brad Steiger:  
+Yeah.
+
+[02:53:37] Art Bell:  
+Not ready for it. I appreciate your call, sir.
 
 [02:53:40] Brad Steiger:  
 Yeah, it's an interesting story. Thank you.
@@ -2630,19 +2645,19 @@ Good.
 It did scare me. I didn't know how to react, and at the age of three, it was something totally uncalled for.
 
 [02:57:14] Art Bell:  
-Well, I hear that.
+Boy, I hear that. All right.
 
 [02:57:15] Brad Steiger:  
-All right, but I think you reacted in a proper way. I'm sure you were loving, and.
+Well, but I think you reacted in a proper way. I'm sure you were loving, and-
 
 [02:57:20] Caller 18 (Jamie):  
-My mouth.
+My mouth hit the floor.
 
 [02:57:20] Brad Steiger:  
 And you didn't make her feel odd or peculiar.
 
 [02:57:24] Caller 18 (Jamie):  
-Oh no.
+Oh no. No, uh-uh.
 
 [02:57:24] Art Bell:  
 Just stunned, not with the retort of the researcher, but sort of stunned. I understand that.
@@ -2756,13 +2771,16 @@ Right.
 And that was it. You know, and then I-
 
 [03:02:13] Art Bell:  
-That'd be enough.
+Right. Well, that'd be enough.
 
 [03:02:14] Caller 19 (Robert):  
 Yeah, and then I ended up leaving because I just was freaking me out.
 
 [03:02:18] Art Bell:  
 And end of that summer job, huh?
+
+[03:02:20] Brad Steiger:  
+Yeah.
 
 [03:02:20] Caller 19 (Robert):  
 Yeah, yeah, exactly.

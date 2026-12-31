@@ -1380,7 +1380,13 @@ You're very welcome. But actually, there is compelling evidence. I mean, statist
 I agree. I mean, that's what we see in the laboratory. That's what people have been looking at for over 100 years. The notion of not seeing the evidence or not feeling compelled by the evidence is an interesting one, because we know that a priori decisions or a priori beliefs about data strongly determines what you can see, and it's in both directions. It's a sword that cuts both ways. If you start out thinking this stuff probably isn't real, then you just you can't see it very well. You can't evaluate it very well. The other side, of course, is if you completely believe everything, then even the evidence which isn't very good, you'll see it in a very positive light. So this is not just true in this field, but every area of science is always dealing with the notion of how do we get beyond our a priori biases, and ultimately we do the best that we can to provide the best evidence that we can, and the future will let us know who's right.
 
 [01:44:23] Art Bell:  
-All right. Let's see. This is Karen, on my wormhole, which sends me messages during the show, and she says that Twitter is asking Doctor Radin to please review the time frame of the 9/11 random generator results, and that that is worth talking about for just a moment. Indeed, 9/11 registered big time on the random number generators. However, it, if I recall correctly, registered about 30 minutes, or began registering about 30 minutes prior to the event itself. You've had a lot of time to think about that, Doctor. Any thought? Any thoughts? Why? Why before the event?
+All right. Let's see. This is Karen, on my wormhole, which sends me messages during the show, and she says that Twitter is asking Doctor Radin to please review the time frame of the 9/11 random generator results, and that that is worth talking about for just a moment. Indeed, 9/11 registered big time on the random number generators. However, it, if I recall correctly, registered about 30 minutes, or began registering about 30 minutes prior to the event itself. You've had a lot of time to think about that, Doctor. Any thought?
+
+[01:45:11] Dean Radin:  
+Mm-hmm.
+
+[01:45:12] Art Bell:  
+Any thoughts? Why? Why before the event?
 
 [01:45:16] Dean Radin:  
 Well, this unfortunately is- There's no easy answer to this. The standard analysis that we put that we use for all of the events for 9/11 did show a significant effect, but not wildly significant. It was only on exploratory analyses where we began to see much stranger things happening, like the event of 9/11 was preceded by about three hours of a trend, which turned into a highly significant trend. But we didn't predict that in advance. I mean, we didn't even know about the event in advance, obviously. But the standard analysis is usually about an hour before something happens to several hours afterwards. Exploratory research went back days before to days after, and there you see the very long-term strange trends where 9/11 is happening in the middle. So maybe there was some kind of a mass-scale precognition that something was about to unfold. Certainly, after the event, it took the world several days before it calmed back down into randomness. But again, I don't want to push it too much in terms of the what we found because those weren't analyses that were predicted in advance.
@@ -1714,8 +1720,11 @@ So, Doctor Radin, when you were talking about these supernormal powers and psych
 [02:10:36] Art Bell:  
 That is so interesting, caller. I've got some of the very same memories. That is so weird. I actually sort of, kind of remember being able to levitate. Doctor Radin?
 
-[02:10:50] Dean Radin:  
-Oh, yeah. So my first inclination in such a thing is to assume that the story is real. How would we go about testing it? Well, it's possible, of course. I mean, we need to find cohorts of four-year-olds who have the ability, or at least claim to have the ability, and just start by taking videos. That's not so easy to do. However, doing studies with children, especially children who are sleeping and claiming special abilities, it is possible to do. But so far, I don't know anyone who's actually done it.
+[02:10:50] Caller 11 (Marcus):  
+Oh.
+
+[02:10:51] Dean Radin:  
+Yeah. So my first inclination in such a thing is to assume that the story is real. How would we go about testing it? Well, it's possible, of course. I mean, we need to find cohorts of four-year-olds who have the ability, or at least claim to have the ability, and just start by taking videos. That's not so easy to do. However, doing studies with children, especially children who are sleeping and claiming special abilities, it is possible to do. But so far, I don't know anyone who's actually done it.
 
 [02:11:27] Art Bell:  
 It's up to the moms out there. When you go in and little Johnny's 4 feet in the air.

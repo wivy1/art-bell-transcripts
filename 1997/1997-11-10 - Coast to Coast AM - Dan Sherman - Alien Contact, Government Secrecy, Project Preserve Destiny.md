@@ -2585,7 +2585,13 @@ Morning, Dan.
 Hi.
 
 [02:51:46] Caller 16:  
-My question is, this school could it? Oh man, could it be? The aliens are basically trying to teach us how to use our minds properly. Meaning our God source.
+My question is, this school could it? Oh man, could it be? The aliens are basically trying to teach us how to use our minds properly?
+
+[02:52:00] Dan Sherman:  
+Mm.
+
+[02:52:00] Caller 16:  
+Meaning our God source.
 
 [02:52:03] Dan Sherman:  
 You mean using our minds to the fullest extent?

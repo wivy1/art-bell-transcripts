@@ -43,7 +43,13 @@ Aha, the source of the story.
 Yes. I guess my comment is that I don't think a politician is going to go out on the line like that unless he has something to validate it.
 
 [00:22:18] Art Bell:  
-I'm with you. I agree. This is what we see here. This Yahoo story. I assume it appeared in many places, but it's a gigantic, it's a monstrous story, and it wouldn't have happened unless it was something real behind it. So we're on the same page there.
+I'm with you.
+
+[00:22:20] Caller 1:  
+And-
+
+[00:22:20] Art Bell:  
+I agree. This is what we see here. This Yahoo story. I assume it appeared in many places, but it's a gigantic, it's a monstrous story, and it wouldn't have happened unless it was something real behind it. So we're on the same page there.
 
 [00:22:34] Caller 1:  
 Yeah, I do. As far as not having weapons in space until you know the motives of your enemy, I think the fact if they wanted to harm us, don't you think they would have done it by now?
@@ -148,10 +154,16 @@ Over 50 years ago. But I'm just saying, don't you think in 50 years we would kno
 I don't know.
 
 [00:26:07] Caller 1:  
-I just can't see us working with someone for 50 years and not knowing what their intentions are. And if
+I just can't see us working with someone for 50 years and not knowing what their intentions are. And if we-
 
 [00:26:13] Art Bell:  
-Yes, if you assume that substantial contact occurred in Roswell, and we do know what their intentions are. Then, why are we proceeding to build weapons in space?
+Yes, if you assume that substantial contact occurred in Roswell,
+
+[00:26:20] Caller 1:  
+Mm-hmm.
+
+[00:26:21] Art Bell:  
+And we do know what their intentions are, then why are we proceeding to build weapons in space?
 
 [00:26:31] Caller 1:  
 Well, I guess the theory was that for other countries to fight other countries. I don't know on Earth, because other countries are. I.
@@ -2223,10 +2235,10 @@ Huh. Okay, and then I'm wondering: is there any connection, or is it just parall
 All right, let's hold it there. That's I've got the very heart of the question. She is concerned about the Japanese bringing back a sample, and there probably is some risk involved in that. Ed,
 
 [02:07:03] Edward A. Dames:  
-I never thought about anything like that. I would that's not anything that would ever occur to me. But anything's possible, I guess. I mean, this thing's
+I never thought about anything like that. I would that's not anything that would ever occur to me. But anything's possible, I guess. I mean, this thing's Andromeda strain.
 
 [02:07:13] Art Bell:  
-Andromeda strain. You have talked so much about the possibility of an Andromeda strain-like result that you've seen with that many people sick. So, it what if it's not the bird flu? What if it is something the Japanese cart back from something in space?
+Well, you have talked so much about the possibility of an Andromeda strain-like result that you've seen with that many people sick. So, it what if it's not the bird flu? What if it is something the Japanese cart back from something in space?
 
 [02:07:30] Edward A. Dames:  
 It's something that I've looked at. That's all I can say.
@@ -2376,16 +2388,16 @@ Hello there.
 Yes, sir.
 
 [02:11:58] Caller 10:  
-Major Ed Dames. I noticed you said that you're moving to the Ukraine.
-
-[02:12:03] Art Bell:  
-Ukraine.
+Major Ed Dames. I noticed you said that you're moving to the Ukraine. Now-
 
 [02:12:04] Edward A. Dames:  
-Not "the." There's no article.
+Ukraine, not "the." There's no article.
 
 [02:12:06] Art Bell:  
 Just Ukraine.
+
+[02:12:07] Caller 10:  
+Huh?
 
 [02:12:07] Edward A. Dames:  
 Just Ukraine.
@@ -2394,7 +2406,7 @@ Just Ukraine.
 He's sensitive about that now that he has a -
 
 [02:12:11] Caller 10:  
-Sorry.
+Terribly sorry.
 
 [02:12:11] Art Bell:  
 Fiancée.

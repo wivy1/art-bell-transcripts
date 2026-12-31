@@ -1262,7 +1262,13 @@ Gordon, this is consistent with your future map, is it not?
 That has not changed in the 20 years since I released the first one, or 22 years now since I released my first one. I haven't seen any changes. I've seen some details that allowed me to be a little more specific, but it still remains the same. I, you know, I've had literally hundreds, if not thousands, of visions relating to that. So you know that's where we will end up. And as your previous caller had said, you know, sometime in our lifetimes.
 
 [01:51:45] Art Bell:  
-So you think that it can be nailed down at least that, if not this summer, then within our lifetimes? What would suggest that to you? Why wouldn't you imagine that when you were plopped down as you were in this vision that it wasn't 2300, summer of?
+So you think that it can be nailed down at least that, if not this summer, then within our lifetimes? What would suggest that to you?
+
+[01:51:54] Gordon-Michael Scallion:  
+Well, I-
+
+[01:51:54] Art Bell:  
+Why wouldn't you imagine that when you were plopped down as you were in this vision that it wasn't 2300, summer of?
 
 [01:52:02] Gordon-Michael Scallion:  
 Well, when I've done- I did a series of shows on time travel for different projects and networks, and in combination with my own database of different visions I've had, the interesting thing always has been from the very beginning was that I would take, for example, even in a group, I would take groups of- you know, my typical group now, I don't do that many seminars anymore. I just don't have the time or the energy anymore. But they typically are around 1,000 people or so, and I'll take them all ahead in time, a decade at a time. So you know, we would start at 2000, and the next time we would look at it would be 2010.

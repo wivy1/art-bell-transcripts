@@ -2366,10 +2366,10 @@ I start to have a hard time with that one. I can't see it. There are dogs that h
 You can see that same behavior in any wild canine predator when it comes to defending pack territory, pack possessions, or the pack itself.
 
 [02:23:57] Caller 13 (Anna):  
-Then explain
+Then explain how cats defend their masters.
 
 [02:23:58] Don Zaidle:  
-How that the same behavior A hyena, the matriarch of a hyena troop, will you know attempt to face down a 400-pound African lion that is attacking the hyena pack, and but she's not doing it out of any sense of loyalty or anything like that. It is a instinctive protection of the pack, its food or its territory.
+See the same type behavior. I mean, a hyena, the matriarch of a hyena troop, will you know attempt to face down a 400-pound African lion that is attacking the hyena pack, and but she's not doing it out of any sense of loyalty or anything like that. It is a instinctive protection of the pack, its food or its territory.
 
 [02:24:25] Art Bell:  
 All right, young - I've got it. All right, young lady, you said explain what now?

@@ -293,7 +293,13 @@ Well, they're going to be better than Viking and a little bit worse than Global 
 Oh, really?
 
 [00:22:36] Richard C. Hoagland:  
-Oh yeah. In terms of resolution, they're somewhat better than Viking. They're about thirty twenty meters something like that, and Global Surveyor is 1.5. But to make up for that, they are in multispectral color. And remember what I said a few days ago: if you take a picture of Cydonia and you get metal and you get anomalous composition of stuff down there from the multispectral,
+Oh yeah. In terms of resolution, they're somewhat better than Viking. They're about thirty twenty meters something like that, and Global Surveyor is 1.5. But to make up for that, they are in multispectral color. And remember what I said a few days ago: if you take a picture of Cydonia and you get metal and you get anomalous composition of stuff down there
+
+[00:22:57] Art Bell:  
+Yeah.
+
+[00:22:58] Richard C. Hoagland:  
+From the multispectral,
 
 [00:22:59] Art Bell:  
 Yeah.
@@ -305,7 +311,13 @@ That you can't explain by means of weird rock types.
 All right. Well, you probably are going to be-
 
 [00:23:03] Richard C. Hoagland:  
-I'd love to see real color shots of Cydonia to see what's down there.
+I'd love to see real color shots of Cydonia
+
+[00:23:06] Art Bell:  
+Yeah, I know.
+
+[00:23:06] Richard C. Hoagland:  
+To see what's down there.
 
 [00:23:07] Art Bell:  
 You don't really think they'd announce that, do you, Richard?
@@ -341,7 +353,19 @@ Anyway, be there for at least another year.
 Yeah,
 
 [00:31:13] Richard C. Hoagland:  
-You know they've got what almost 300,000 tons of debris now removed, and they're talking about another year of this, day and night, 24/7.
+You know they've got what almost 300,000 tons of debris now removed, and they're talking about another year of this,
+
+[00:31:19] Art Bell:  
+Yes.
+
+[00:31:19] Richard C. Hoagland:  
+Day and night,
+
+[00:31:20] Art Bell:  
+Right.
+
+[00:31:20] Richard C. Hoagland:  
+24/7.
 
 [00:31:21] Art Bell:  
 That's right.
@@ -1792,10 +1816,16 @@ Well, it's just not one bit different, in my opinion, than the way every army ha
 Well, these things are not only common to all of human history. I would suspect that some of this degree of cleverness. We know that some of this degree of cleverness is involved in bacterial warfare. It's involved in viral warfare. Look at how viruses are overcoming us right now. AIDS is our major virus. Why is AIDS such a threat to us? Because it can change hour by hour by hour and trick the automatic mechanisms-the defense of the cells within us.
 
 [02:17:18] Art Bell:  
-That's right. I know you know a lot about the immune system, right?
+That's right. I know-
+
+[02:17:19] Howard Bloom:  
+Well-
+
+[02:17:20] Art Bell:  
+You know a lot about the immune system.
 
 [02:17:22] Howard Bloom:  
-And we have to be as clever as a retrovirus. The time has come for cleverness.
+Right. And we have to be as clever as a retrovirus. The time has come for cleverness.
 
 [02:17:27] Art Bell:  
 Well, I'm hopeful about how clever we are. But what is it you really think? Are we that clever? Are have we so modified our method of warfare that we have a chance for its success, or are we so far so conventional that we don't? Which do you believe to be true?
@@ -2499,7 +2529,13 @@ How you doing, Art?
 Okay, sir. Where are you?
 
 [03:03:41] Caller 6:  
-I don't know. My wife might divorce me. I'm in the next bedroom, laying with you. Well, listen to the radio.
+I don't know. My wife might divorce me. I'm in the next bedroom, laying with you.
+
+[03:03:47] Art Bell:  
+Well-
+
+[03:03:47] Caller 6:  
+Listen to the radio.
 
 [03:03:49] Art Bell:  
 All right.
@@ -2565,7 +2601,13 @@ Hi, John, St. Louis, Missouri.
 Hey, John.
 
 [03:06:30] Caller 7 (John):  
-Thanks so much, Art. Howard, I loved your anthem, and I honor your commitment to your research. In spiritual disciplines, they say that a master is someone who refuses to change his mind, and I just want to say that to you. I believe the spike on the Princeton computers before the attack on September 11th was a prayer of the followers of Bin Laden.
+Thanks so much, Art.
+
+[03:06:31] Art Bell:  
+Mm.
+
+[03:06:32] Caller 7 (John):  
+Howard, I loved your anthem, and I honor your commitment to your research. In spiritual disciplines, they say that a master is someone who refuses to change his mind, and I just want to say that to you. I believe the spike on the Princeton computers before the attack on September 11th was a prayer of the followers of Bin Laden.
 
 [03:07:00] Art Bell:  
 Well, that's right. It could as easily be believed as an anticipatory spike that came from us. I mean, there's just not enough research in all of this yet to understand any of it, which is what causes me pause. We have to proceed. We have to full speed ahead figure out what it is. Yeah, I do agree with that. It is a fascinating thing, I suppose, for somebody like you, Howard, to contemplate that this really all might be true-that the powers of the mind and of many minds, millions even, might be the biggest power we have. It at least, Howard, it's a possibility.

@@ -2284,7 +2284,7 @@ those are prophecy made by the Prophet Muhammad that there would be numerous ear
 Really?
 
 [02:18:42] Caller 5 (Desmond):  
-Yes, exactly.
+Yes, there is.
 
 [02:18:42] Stewart Best:  
 Same thing.
@@ -2605,7 +2605,7 @@ The pole axis of rotation shifted. Those scientists who did that-they said that 
 Well, there is, of course, some controversy about how long it took.
 
 [02:35:22] Caller 8 (John):  
-Yeah,
+Yeah, but-
 
 [02:35:22] Art Bell:  
 But yes, but you're right. The mainstream folks believe that.
@@ -2665,13 +2665,19 @@ Yeah, but the in the scientific literature, the stomachs of these animals over t
 Well, it keeps coming up because scientists keep finding it.
 
 [02:38:01] Caller 8 (John):  
-Yeah, but
+Yeah, but they don't-
 
 [02:38:02] Art Bell:  
-And they don't say Arctic plants; they say what were tropic plants, tropical plants.
+And they don't say Arctic plants;
 
-[02:38:07] Caller 8 (John):  
-There, there's like there is no papers that say that.
+[02:38:04] Caller 8 (John):  
+Yeah.
+
+[02:38:04] Art Bell:  
+they say what were tropic plants, tropical plants.
+
+[02:38:06] Caller 8 (John):  
+Well- there, there's like there is no papers that say that.
 
 [02:38:11] Art Bell:  
 Well, yes-
@@ -2858,6 +2864,9 @@ I'm calling from Lake Geneva, Wisconsin.
 
 [02:51:38] Art Bell:  
 All right.
+
+[02:51:39] Stewart Best:  
+Oh.
 
 [02:51:41] Caller 9:  
 Number one for your guest, I need to know. You keep referring to the scriptures, and I need to know. Do you have any actual scripture to back all the stuff that you're saying?
@@ -3177,7 +3186,13 @@ Yes.
 Can you tell me where you got that?
 
 [03:10:52] Stewart Best:  
-Well, you'll find that in Isaiah chapter 47, Jeremiah chapter 50, 51, Revelation chapter 17, and Revelation 18. The code word is Babylon.
+Well, you'll find that in Isaiah chapter 47, Jeremiah chapter 50, 51, Revelation chapter 17, and Revelation 18.
+
+[03:11:06] Art Bell:  
+Is that-
+
+[03:11:06] Stewart Best:  
+The code word is Babylon.
 
 [03:11:08] Art Bell:  
 Is that clear enough, caller?

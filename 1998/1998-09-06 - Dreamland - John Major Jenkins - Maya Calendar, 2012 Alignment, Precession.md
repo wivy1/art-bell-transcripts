@@ -140,7 +140,19 @@ Did the Maya believe in what we call creation? Did they have a view?
 Yes, yes, but like I was sketching earlier, their idea is very alien and strange to us in many ways because they believe that creation or birth happens at the end of a process.
 
 [00:17:14] Art Bell:  
-Oh, that's not really so alien. Everything is a cycle of life and death. Everything is that, and so why not truly everything, and including everything that we regard around us? Sure, I can understand that. It's not so alien.
+Oh, that's not really so alien. Everything is a cycle of life and death. Everything-
+
+[00:17:20] John Major Jenkins:  
+Uh-huh.
+
+[00:17:20] Art Bell:  
+Is that.
+
+[00:17:21] John Major Jenkins:  
+Mm-hmm.
+
+[00:17:22] Art Bell:  
+And so why not truly everything, and including everything that we regard around us? Sure, I can understand that. It's not so alien.
 
 [00:17:32] John Major Jenkins:  
 Yeah, and if we look at our times, and in your book, The Quickening, I know you were pointing out many examples of this. It seems like you know our culture and our civilization, and the rate of change and the way that things are happening, it seems to be accelerating and converging on some point in the near future, at which some profound event is bound to happen.
@@ -389,7 +401,13 @@ Oh, me too.
 What is life on Earth? What is our purpose? Is George Bush a human being? You know, these profound questions. And so I try to interpret this galactic alignment.
 
 [00:40:50] Art Bell:  
-I've wondered the same thing about George Bush, actually. All right, I see getting more serious for a second. I could run through which I will not bore my audience with this long litany of environmental degradation that's going on right now, that seems to be accelerating at a pace. I'm not one of those who thinks the Earth will go away because the Earth will keep spinning. But at present rates of deterioration in the environment, I would say that our chance of continuing to spin upon it is getting slimmer by the day. You know, big chunks of the Antarctic breaking off, ice caps melting, glaciers retreating, global warming, and all the rest of it. All the problems in the ocean right now, the dying of the fish, the waters where there's virtually well, scientists are saying devoid of life. Things are occurring at a rate now that would seem to indicate that the oh moment is not very far away.
+I've wondered the same thing about George Bush, actually. All right, I see getting more serious for a second. I could run through which I will not bore my audience with this long litany of environmental degradation that's going on right now, that seems to be accelerating at a pace. I'm not one of those who thinks the Earth will go away because the Earth will keep spinning. But at present rates of deterioration in the environment, I would say that our chance of continuing to spin upon it is getting slimmer by the day. You know, big chunks of the Antarctic breaking off, ice caps melting, glaciers retreating, global warming, and all the rest of it. All the problems in the ocean right now, the dying of the fish, the waters where there's virtually well, scientists are saying devoid of life. Things are occurring at a rate now that would seem to indicate that the uh-oh moment is not very far away.
+
+[00:42:01] John Major Jenkins:  
+Mm-hmm.
+
+[00:42:03] Art Bell:  
+Comments?
 
 [00:42:04] John Major Jenkins:  
 Yeah, that's a scary thing to consider. This might, in fact, be a situation in which the Earth has to go through a dying, and whatever survives after that is where the long journey to spiritual unfolding picks up the game again. That's a little daunting.
@@ -536,7 +554,13 @@ And I think that the model with the alignment, if there is some kind of new ener
 Yeah, Amen.
 
 [00:53:05] John Major Jenkins:  
-Or whatever, however you want to term it, okay. That could be heaven coming down to Earth and creating the new millennium.
+Or whatever, however you want to term it.
+
+[00:53:08] Caller 1 (Laura):  
+Okay.
+
+[00:53:08] John Major Jenkins:  
+That could be heaven coming down to Earth and creating the new millennium.
 
 [00:53:13] Caller 1 (Laura):  
 All right, that would be great.

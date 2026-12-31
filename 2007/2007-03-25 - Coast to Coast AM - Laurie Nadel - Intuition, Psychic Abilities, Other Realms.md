@@ -1147,10 +1147,22 @@ All right. Well, that's something we'll pick up on other side of this break. But
 Amazon or Amazon UK. You can request it in stores, and it is available through the distributor. But I think you'll find it faster on Amazon. And if you go to `www.unlockyoursixthsense.com/one-time-offer.html`, you'll see the list of 16 bonuses that we have that add value to the book. No extra charge after you order the book on Amazon, just go back to that page and you'll sign up and you'll receive your downloadable free bonuses that add value to the book.
 
 [02:18:55] Art Bell:  
-Okay. Somebody said that crashed a little bit earlier that the website crashed. It wouldn't surprise me. So if it did, folks, just keep trying. Nigel, I'm sorry.
+Okay. Somebody said that crashed a little bit earlier that the website crashed. It wouldn't surprise me. So if it did, folks, just keep trying. Nigel, I'm sorry. Doctor?
 
 [02:19:07] Laurie Nadel:  
-Oh, I was going to say that we will be leaving this bonus up for a while because the great demand and the technical problems have kind of overwhelmed the site a little bit. But just keep trying.
+Oh, I was going to say that we will be leaving this bonus up for a while because
+
+[02:19:10] Art Bell:  
+Okay.
+
+[02:19:11] Laurie Nadel:  
+the great demand and the technical problems have kind of overwhelmed the site a little bit. But
+
+[02:19:17] Art Bell:  
+Okay.
+
+[02:19:17] Laurie Nadel:  
+just keep trying.
 
 [02:19:18] Art Bell:  
 Nigel in Toronto, Canada. You're on with Doctor Nadel.

@@ -191,7 +191,7 @@ All right. I remember when you were like, oh, maybe a little better than halfway
 Yes, and Bob, K5SAV, a man I used - I talked to daily on the radio, on 20 meters. He recognized that I was really getting depressed, and he took me off frequency, and we talked quite a bit. And he always buoyed me up and made me feel better. And then I had email also, and I would email my children, and they would email back. So -
 
 [00:10:53] Art Bell:  
-So it was sort of a mid depression, a midway depression kind of dealing.
+So it was sort of a mid depression, a midway depression kind of deal, and -
 
 [00:10:59] Susan Meckley:  
 Mid-Pacific depression. Well, it's something. It's - there's no way that you can prepare for this.
