@@ -77,7 +77,13 @@ Ooh, that's a very good question.
 Mm-hmm.
 
 [00:10:25] Charles Maxwell:  
-And what it boils down to is it's literally this simple. Jeff Wilson is an American researcher with the ICCRA, that's the International Crop Circle Research Association, and he says it's this simple, folks. All you need is a ruler and 35 samples from in the circle, 35 from without the circle, which we call our control, and then you measure the length of something called the apical node of the plant. Now, whether it's barley or wheat, these freestanding stalks they have knuckles just like your finger, and what happens is when we measure them statistically, these knuckles in certain formations there is a significant difference between the controls. They have elongated, and in certain instances, we're getting a bit ahead of ourselves here. We have something called an expulsion cavity in that apical node in the plants, where it literally explodes from the inside out, rather like a chest.
+And what it boils down to is it's literally this simple. Jeff Wilson is an American researcher with the ICCRA, that's the International Crop Circle Research Association, and he says it's this simple, folks. All you need is a ruler and 35 samples from in the circle, 35 from without the circle, which we call our control, and then you measure the length of something called the apical node of the plant. Now, whether it's barley or wheat, these freestanding stalks they have knuckles just like your finger, and what happens is when we measure them statistically, these knuckles in certain formations there is a significant difference between the controls. They have elongated, and in certain instances, we're getting a bit ahead of ourselves here. We have something called an expulsion cavity in that apical node in the plants, where it literally explodes from-
+
+[00:11:21] Art Bell:  
+Right.
+
+[00:11:21] Charles Maxwell:  
+The inside out, rather like a chestnut.
 
 [00:11:22] Art Bell:  
 Right, and the conventional thinking is that probably it indicates some sort of microwave has been at work. Hold on one second. I didn't do my break, and so I better do it. They insist on this stuff. Charles Maxwell is my guest.
@@ -158,7 +164,13 @@ Right. Well, we have to look at the environment, the landscape, and in particula
 Well, how about this, Charles? If I were the government, thank God I'm not. But if I were and highly placed in the government, somewhere in as a science advisor, perhaps I don't know to the prime minister. You know what I'd do if I found that crop circles, some of them were real and they had real messages in them for humanity, and they really did come from out there somewhere. I would start making fake crop circles, and I'd try to debunk the whole damn thing.
 
 [00:17:07] Charles Maxwell:  
-Yeah, you'd run some disinfo. Some yeah, yeah. I think that's what's happening, Art, as well. You see it a lot. You see, some teams, if I can be honest, that are not just out there for fun. They're extremely professional. They're extremely coordinated. To give you an idea, some of these circles, they cover the length of a football field.
+Yeah, you'd run some disinfo. Some, yeah.
+
+[00:17:11] Art Bell:  
+Yeah.
+
+[00:17:11] Charles Maxwell:  
+I think that's what's happening, Art, as well. You see it a lot. You see, some teams, if I can be honest, that are not just out there for fun. They're extremely professional. They're extremely coordinated. To give you an idea, some of these circles, they cover the length of a football field.
 
 [00:17:27] Art Bell:  
 I know.
@@ -332,7 +344,7 @@ I actually don't make that claim. Art. I claim that I found something. We defini
 Yes. I understand you ran your work by him, and with a couple of modifications, he showed you how this ship could be or drive could be made to work.
 
 [00:39:59] Charles Maxwell:  
-Yeah, his is not a ship. It's a yeah. It's a it's an energy drive. And yes. So we took. I actually flew out to Kauai where he's based because at that stage our project was ramping down. We hit some major major roadblocks, and we were running out of money. And I'd come to the conclusion: look, we were the only people to try this in the world. We had to try, but it looks like it's going to.
+Yeah, his is not a ship, Art. It's a yeah. It's a it's an energy drive. And yes. So we took. I actually flew out to Kauai where he's based because at that stage our project was ramping down. We hit some major major roadblocks, and we were running out of money. And I'd come to the conclusion: look, we were the only people to try this in the world. We had to try, but it looks like it's going to.
 
 [00:40:25] Art Bell:  
 All right. Well, I want to know what you did first of all. How did you? When did it come to you that what you had designed could be a drive or part of a ship? That it was a that it was essentially a schematic on how to build this drive. I mean, how did that come to you?
@@ -413,13 +425,19 @@ Okay.
 So, for instance, Nikola said, "Look, I really think that this is a boundary condition in this crop circle." I said, "Well, you can't use; it has to be all there. So, let's take what we know is real. Let's make sure the nodes are all blown in these designs because I'm not interested in hoax circles. Right, and then let's see how they fit together. And to be honest, that was a problem because they didn't come with labels or this part goes there. It was very much like I said. There were certain elements you'd see a klystron and you think, wow, maybe there's microwave energy being modulated here. But then how exactly we pulled that off? It had never been done before. You see, so every step of the way we had to come up with our own solution. And I'll give you a simple example. How do you mount this thing with all these magnets and spinning pieces? What's your mounting technique? I mean, we ended up with just sticking stuff together with glue, which I thought was you know was guaranteed to fail under stress. So so we had some problems. I'm not going to say went.
 
 [00:45:47] Art Bell:  
-Yeah, glue is probably not top of the line for interstellar possible drives. I think
+Yeah, glue is probably not top of the line for interstellar possible drives.
 
 [00:45:52] Charles Maxwell:  
-No, it's extremely dangerous. While we're doing this,
+I think- no, it's extremely dangerous. But while we're doing this-
 
 [00:45:55] Art Bell:  
-Charles, you're going to have to hold on. When we come back, we'll try and get a better mental picture, if not a picture of what you put together. I want to picture it in my head, and I don't quite yet.
+Charles, you're going to have to hold on. When we come back-
+
+[00:45:58] Charles Maxwell:  
+Sure.
+
+[00:45:58] Art Bell:  
+We'll try and get a better mental picture, if not a picture of what you put together. I want to picture it in my head, and I don't quite yet.
 
 [00:46:02] Art Bell:  
 He attempted to build a drive from crop circles, and I'm trying to get a sense in my mind, mechanically, of what this was like. Obviously, he built a disc, and interior to that disc were the magnets.
@@ -1025,7 +1043,7 @@ Hi.
 Go ahead, sir.
 
 [01:27:04] Caller 7:  
-Oh, this is. Alright, Bill. My gosh, I can't believe it.
+Oh, this is Art Bell. My gosh, I can't believe it.
 
 [01:27:09] Art Bell:  
 Try to believe it.
@@ -1094,10 +1112,16 @@ Yes, yes.
 Actually, it's available on Netflix right now. It's also on iTunes, Amazon Instant, Hulu, Vudu, on various of those pay systems. And I think that's the easiest way to find it if you do want to give it a try and see what we got up to.
 
 [01:31:55] Art Bell:  
-All right. Well, I hope they do. I think that we pretty well wound through your story, Charles. So I'm going to thank you, tell you that it was a wonderful night. I wish you all the luck in the world, one of these is going to work out, buddy. One of these days, somebody's going to come up with it, and if they don't, we're stuck on this planet.
+All right. Well, I hope they do. I think that we pretty well wound through your story, Charles. So I'm going to thank you, tell you that it was a wonderful night. I wish you all the luck in the world, one of these is going to work out, buddy. One of these days-
+
+[01:32:10] Charles Maxwell:  
+Yeah.
+
+[01:32:10] Art Bell:  
+Somebody's going to come up with it, and if they don't, we're stuck on this planet. So-
 
 [01:32:16] Charles Maxwell:  
-So, thank you very much. Oh, it's been a pleasure,
+Thank you very much, Art. It's been a pleasure.
 
 [01:32:17] Art Bell:  
 Charles Maxwell. Thank you. So, what we will do is take a break, and when we come back, we'll do open lines, absolute open lines. I'm not even going to suggest a topic. I'm just I'm going to take one hour of solid open lines on the phone or from Skype. Either way.
@@ -1929,7 +1953,13 @@ Ah, anyway, I wanted to talk a second about ham radio and HAARP because I really
 I could not agree with you more. I absolutely agree with you. Conditions, if you want to call them that.
 
 [02:16:00] Art Bell:  
-Okay, I'm hearing that in the background very strongly. All right, I'm going to have to terminate because of that. But anyway, he's right. That man is absolutely right. Conditions have changed in a way that is kind of suspicious, frankly, of HAARP. I have never quite seen anything like it. For those of you who are not ham operators, this will not mean much to you. But 75 meters was an old, dependable amateur radio band, one in which you could go back night after night after night and talk to friends reliably in, you know, a 1,500 mile or less range, and that has changed. It is now true that 75 meters is no longer reliable in that regard. It does what's called going long, and the people that you generally associate and be able to normally you're able to talk to them reliably are no longer there. In other words, you can no longer receive them.
+Okay, I'm-
+
+[02:16:00] Caller 22 (Marvin):  
+Well, in the-
+
+[02:16:01] Art Bell:  
+I'm hearing that in the background very strongly. All right, I'm going to have to terminate because of that. But anyway, he's right. That man is absolutely right. Conditions have changed in a way that is kind of suspicious, frankly, of HAARP. I have never quite seen anything like it. For those of you who are not ham operators, this will not mean much to you. But 75 meters was an old, dependable amateur radio band, one in which you could go back night after night after night and talk to friends reliably in, you know, a 1,500 mile or less range, and that has changed. It is now true that 75 meters is no longer reliable in that regard. It does what's called going long, and the people that you generally associate and be able to normally you're able to talk to them reliably are no longer there. In other words, you can no longer receive them.
 
 So I want to, even though he had that going in the background, I had to cut the call. The fact of the matter is that he's right. Something profound has changed about the lower frequencies of the amateur radio band. I don't know what that something is. I just know that it has changed. It began a few years ago, it could be associated with the sunspot cycle, I suppose, or it could be associated with HAARP, and a lot of ham operators blame it on HAARP. HAARP, by the way, has now been turned over from the military to a university, and what they're going to do with it, I'll have to wait to find out.
 
