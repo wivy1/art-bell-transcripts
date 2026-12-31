@@ -1369,10 +1369,10 @@ It's a unique theory.
 It is.
 
 [01:19:03] Caller 3:  
-I just want to throw it in for a moment.
+I just kind of want to throw it in.
 
-[01:19:06] Art Bell:  
-That's very interesting, actually, in a lot of ways.
+[01:19:05] Art Bell:  
+For a moment. That's very interesting, actually, in a lot of ways.
 
 [01:19:10] Gregory Little:  
 So are you saying the top

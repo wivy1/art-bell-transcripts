@@ -2731,10 +2731,22 @@ No, they're not. They're not remote viewers.
 Not remote viewers.
 
 [02:20:30] Art Bell:  
-No. They were psychics.
+No. They were-
+
+[02:20:32] Caller 31 (Steve):  
+Are those, those people-
+
+[02:20:33] Art Bell:  
+Psychics. Psychics.
 
 [02:20:34] Caller 31 (Steve):  
-Psychic people care about the weather, you know, in Florida, because it's getting really cold down here.
+Psychic people-
+
+[02:20:35] Art Bell:  
+Yeah.
+
+[02:20:35] Caller 31 (Steve):  
+Yeah, about the weather, you know, in Florida, because it's getting really cold down here.
 
 [02:20:43] Art Bell:  
 Cold?

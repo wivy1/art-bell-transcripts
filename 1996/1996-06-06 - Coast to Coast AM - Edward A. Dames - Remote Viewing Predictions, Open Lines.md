@@ -2132,13 +2132,13 @@ Okay. Have you heard anything from Australia on that? You know, they had this pr
 How did they resolve it?
 
 [01:58:58] Caller 26 (Dave):  
-I don't know what they did or not. They government just clamp a censorship on it. Nobody's heard anything about it since then. That's why you made that statement about going down under.
+I don't know whether they did or not. The government just clamped a censorship on it. Nobody's heard anything about it since then. That's why you made that statement about going down under.
 
 [01:59:07] Art Bell:  
-Yeah.
+Yeah. Well, n-
 
 [01:59:08] Caller 26 (Dave):  
-Well. You did it, then you did it again. I said maybe Art does know about that.
+Down- You did it and then you did it again. I said maybe Art does know about that.
 
 [01:59:11] Art Bell:  
 That was Major Dames now who said that.

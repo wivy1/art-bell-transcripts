@@ -1364,7 +1364,19 @@ you will not do mind control, and that's what they saw it as.
 And well, yeah, you mean they believed enough in it to actually say, don't do it.
 
 [01:27:01] Lyn Buchanan:  
-Oh yeah. Oh yeah. We were. Yeah, we were sort of told. I was told the first day that I got there that under no circumstances would I ever do anything like that, and that-
+Oh yeah.
+
+[01:27:01] Art Bell:  
+Oh-
+
+[01:27:01] Lyn Buchanan:  
+Yeah, we were-
+
+[01:27:02] Art Bell:  
+Oh, really?
+
+[01:27:03] Lyn Buchanan:  
+Yeah, we were sort of told. I was told the first day that I got there that under no circumstances would I ever do anything like that, and that-
 
 [01:27:13] Art Bell:  
 Huh.

@@ -1705,10 +1705,16 @@ I'm very upset.
 Please check the number or try your call again.
 
 [02:42:32] Art Bell:  
-Do you hear me, sir? I'm upset. Try my number again. We're sorry. You're very sorry. That is
+Do you hear me, sir? I'm upset. Try my number again.
 
-[02:42:38] Unknown Speaker 1 (recording):  
-Being disconnected.
+[02:42:35] Unknown Speaker 1 (recording):  
+We're sorry.
+
+[02:42:36] Art Bell:  
+As- You're very sorry.
+
+[02:42:36] Unknown Speaker 1 (recording):  
+You have reached a number that has been disconnected or-
 
 [02:42:38] Art Bell:  
 Yeah. All right. All right. All right. All right. Well, that's not going to work. But you know, all we've got to do is get about five more minutes from Budd on his other phone, the one that does work, and we're home free. I must say though, maybe it's the telephone, but the way that this has been occurring has been a rather odd indeed. It's obviously a very sensitive subject. At any rate, you certainly might want to check out Budd's latest book. And while he is not prolific in terms of how you know just knocking out one book after another, Sight Unseen is his latest, and it's a good one. So I urge you to check it out. All right, we'll give Budd one more try here. Here we go. Disconnected. That's really weird. I'll tell you, that's a strange one. Okay, we'll go back to the original phone here and see if we can get him for just another moment or so. Let's see here, Budd, are you there? Okay, the other phone, believe it or not, came up as a disconnected telephone, Budd.

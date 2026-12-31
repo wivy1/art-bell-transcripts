@@ -1276,7 +1276,13 @@ Single individual.
 You know, this would have seemed so preposterous not long ago, but we all know they just caught a cell. I think in Buffalo, wasn't it?
 
 [01:35:26] Edward A. Dames:  
-That's not the cell we're looking at. An Al Qaeda cell.
+That's not the cell we're looking at.
+
+[01:35:28] Art Bell:  
+An Al Qaeda cell.
+
+[01:35:29] Edward A. Dames:  
+This is a highly-
 
 [01:35:29] Art Bell:  
 No, I understand. I'm just saying that even the concept of cells being out there with snipers that are going to do these terrible things would have seemed somewhat preposterous some time ago, and now not. Now, I think we mostly believe it's true.

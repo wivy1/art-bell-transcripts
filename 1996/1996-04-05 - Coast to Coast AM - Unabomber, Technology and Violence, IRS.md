@@ -3121,13 +3121,19 @@ My question is, who would play the Unabomber? As far as in the college setting a
 Charles Bronson.
 
 [02:54:07] Caller 50 (Matt):  
-Charles Bronson. Okay. I was kind of thinking maybe somebody like. And
+Charles Bronson. Okay. I was kind of thinking maybe somebody like-
 
 [02:54:11] Art Bell:  
-If you look at the FBI's photograph of the Unabomber,
+And if you look at the FBI's photograph
+
+[02:54:14] Caller 50 (Matt):  
+Yeah.
+
+[02:54:14] Art Bell:  
+Of the Unabomber,
 
 [02:54:15] Caller 50 (Matt):  
-Yeah,
+Yeah.
 
 [02:54:15] Art Bell:  
 It even looks a little like Charles Bronson.

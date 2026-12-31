@@ -337,7 +337,13 @@ Right. Now this happened- This has happened with Washington Mutual. It's happene
 Well, you know, I'm not going to disagree with that because I can't. But the bigger question now is, where do you think we're headed?
 
 [00:33:33] Caller 5 (David):  
-Where are we headed? Well, I think we're what in the sewer headed for the cesspool. Myself, I'm frightened. I'm really concerned about where the country is going.
+Where are we headed? Well, I think we're what in the sewer headed for the cesspool. Myself, I'm frightened. I'm, uh-
+
+[00:33:44] Art Bell:  
+Yeah.
+
+[00:33:44] Caller 5 (David):  
+Really concerned about where the country is going.
 
 [00:33:47] Art Bell:  
 Well, it is. Listen, I agree with you. It is absolutely frightening. This whole thing is truly frightening. For the first time in my life, I look at my own country and the and what's going on, and I am frightened. I'm really frightened. And I'm what I'm trying to do, and what I suggest all of you do, is focus that toward what you can do for your family and your loved ones, and those around you. And I don't know what those things are. It's going to be very individual. I have my own specific plans now, which I won't share because they are personal. But you know, it's not going to a good place. And trust me, as I say these words, I pray that it is not going to be so. I really do. And we should all do that. If you believe in a higher power, and now's the time for an appeal. Believe me. West of the Rockies, you're on the air. Good morning.

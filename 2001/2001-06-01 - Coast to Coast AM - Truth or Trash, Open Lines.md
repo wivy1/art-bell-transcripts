@@ -1414,10 +1414,16 @@ Well, my pop, he just falls back on the ground, halfway knocked out. Looks like 
 Yeah.
 
 [01:03:31] Caller 23 (Clifford):  
-Well, Mama said- well, Mom makes some- me and my two little- me and my brother, we kind of nervous and scared. We don't know what to think. But my mama said- makes this kind of comment like, "Well, heck, if Everett ain't got him, ain't nothing I can do to get him." So she walks on over there, and that's the big old black object, eating it, dying, and saying nothing, and everything. She leans over, look at Daddy, and Daddy, he's coming. She coming to thought couldn't come in too, and he looks up at Mama, and his first words come out of his mouth is, "Did we get him?" Well, you know what he hit, Art? It was a stump. It was about a six or seven foot stump. It was knocked him out just about cold. And my Mama and Daddy, we, my Mama hit him on the ground.
+Well, Mama said- well, Mom makes some- me and my two little- me and my brother, we kind of nervous and scared. We don't know what to think. But my mama said- makes this kind of comment like, "Well, heck, if Everett ain't got him, ain't nothing I can do to get him." So she walks on over there, and that's the big old black object, eating it, dying, and saying nothing, and everything. She leans over, look at Daddy, and Daddy, he's coming. She coming to thought couldn't come in too, and he looks up at Mama, and his first words come out of his mouth is, "Did we get him?" Well, you know what he hit, Art? It was a stump. It was about a six or seven foot stump. It was knocked him out just about cold. And my Mama and Daddy, as we-
 
-[01:04:22] Art Bell:  
-Hold on, just hold on, please. Without submitting that to a jury, I'm just going to guess, and I'm going to say, I'm going to say, truth.
+[01:04:20] Art Bell:  
+Listen, listen, sir.
+
+[01:04:20] Caller 23 (Clifford):  
+As my Mama helps him up off the ground-
+
+[01:04:21] Art Bell:  
+Sir. Hold on, just hold on, please. Without submitting that to a jury, I'm just going to guess, and I'm going to say, I'm going to say, truth.
 
 [01:04:33] Caller 23 (Clifford):  
 Definitely the truth. It is the truth. Definitely the truth, and a little more too. My dad, my mom and daddy walked through those woods the rest of the way through the woods about another 1,000 yards. My mom and daddy were just laughing. You could hear them all the way through the woods laughing at that thing. Laughing. The next day, my next day, my daddy went going back down in that where that tree trunk was, and he believe me, he cut it down.

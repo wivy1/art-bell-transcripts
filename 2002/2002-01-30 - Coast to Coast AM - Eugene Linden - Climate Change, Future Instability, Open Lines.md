@@ -1270,7 +1270,13 @@ Earlier in the year, and it was I remember being at a meeting with a bunch of gu
 So was I, and I thought, "What's happened to them is karma."
 
 [01:26:04] Eugene Linden:  
-Well, that's right, but they left a signal about what they were going to do and the type of regime they were in doing that. And I remember buttonholing guys and a bunch of officials at the UN who dealt with cultural artifacts, and I said, "Do any of you think that the Taliban will be in power in five years?" Not a single one did, and yet no one, because of this notion of sovereignty, was willing to even imagine a way in which of trying to stop them from destroying probably one of the wonders of the world, one of the great Buddhist artifacts, 1,500 years old, and that was a signal of the degree of rashness and radicalism of that regime, and which we you know and which we encountered a few months later, not that much later, because they provided a bed and a safe house for Osama bin Laden. I also remember I mentioned earlier I gave a couple of talks to the intelligence community, and at the end of one of these talks, they said, "Do you have any questions for us?" And I said- well, this is about a year and a half ago, and I had predicted in the book that something like this would happen. It's in the scenario on finance later in the book, but I said, you know, in the book I say I think there's about a 100% chance that there is going to be an attack on the U.S., a massive destructive attack.
+Well, that's right, but they left a signal about what they were going to do and the type of regime they were in doing that. And I remember buttonholing guys and a bunch of officials at the UN who dealt with cultural artifacts, and I said, "Do any of you think that the Taliban will be in power in five years?" Not a single one did, and yet no one, because of this notion of sovereignty, was willing to even imagine a way in which of trying to stop them from destroying probably one of the wonders of the world, one of the great Buddhist artifacts, 1,500 years old, and that was a signal of the degree of rashness and-
+
+[01:26:46] Art Bell:  
+Radi- radicalism.
+
+[01:26:47] Eugene Linden:  
+Radicalism of that regime, and which we you know and which we encountered a few months later, not that much later, because they provided a bed and a safe house for Osama bin Laden. I also remember I mentioned earlier I gave a couple of talks to the intelligence community, and at the end of one of these talks, they said, "Do you have any questions for us?" And I said- well, this is about a year and a half ago, and I had predicted in the book that something like this would happen. It's in the scenario on finance later in the book, but I said, you know, in the book I say I think there's about a 100% chance that there is going to be an attack on the U.S., a massive destructive attack.
 
 [01:27:35] Art Bell:  
 Did you really?

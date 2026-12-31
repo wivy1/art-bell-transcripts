@@ -1487,10 +1487,10 @@ Yeah.
 The otherwise unembraceable. Yeah, I agree with you, Robert.
 
 [01:19:37] Robert O. Dean:  
-They listen to your program, and you have some pretty stimulating, mind-boggling things.
+Art, they listen to your program, and you have some pretty stimulating, mind-boggling things on.
 
-[01:19:41] Art Bell:  
-So, how do you? I try to explain this to my audience all the time, Robert. That they're one thing, and then the larger world is something else altogether.
+[01:19:40] Art Bell:  
+I do. So, how do you- I try to explain this to my audience all the time, Robert. That they're one thing, and then the larger world is something else altogether.
 
 [01:19:52] Robert O. Dean:  
 That's the thing that bothers me. Yeah, I was surfing on the tube the other night. It's almost impossible to find anything decent to watch anymore on television. But I was surfing on the tube, and I surfed across a religious station, and, Art, so help me God, there was a fundamentalist preacher on there that was literally frothing at the mouth. I mean, he was so excited, and he was banging his fist and thumping his Bible, and he was literally screaming into the camera. And do you know what he was all about? Dan Brown's book, The Da Vinci Code.

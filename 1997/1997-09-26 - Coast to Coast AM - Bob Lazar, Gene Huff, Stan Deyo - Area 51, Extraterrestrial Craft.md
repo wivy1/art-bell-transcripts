@@ -2105,7 +2105,13 @@ But even the judge thought it was very strange that the FBI was at the trial, an
 Yeah, he. The judge said on camera in court that he didn't understand why the madam of this brothel got off with a misdemeanor, and considering that Bob Lazar was certainly not a pander in the classic sense of the term and had no prior criminal record, why in the world he would have pled guilty to pandering? Yeah, it was some bad legal advice, and
 
 [03:14:00] Art Bell:  
-Well, we can all turn our imaginations loose on that one. Yeah, it's not real.
+Well, we can all turn our imaginations loose on that one.
+
+[03:14:03] Gene Huff:  
+Yeah.
+
+[03:14:03] Art Bell:  
+It's not real hard.
 
 [03:14:04] Gene Huff:  
 And actually, the they gave him probation, and the people of the probation department used to fight to try and get to come do the checks on Bob, so they could speak to Bob Lazar, the UFO man.

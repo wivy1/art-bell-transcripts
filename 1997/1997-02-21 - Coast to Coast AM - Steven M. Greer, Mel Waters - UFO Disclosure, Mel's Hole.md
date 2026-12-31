@@ -1139,7 +1139,7 @@ But he was- When I- when this tape comes out, it'll be good enough. But you know
 That's true.
 
 [01:54:52] Caller 8 (Mike):  
-Even on the-
+Even on the digital tape that I have.
 
 [01:54:53] Art Bell:  
 If you have a computer, I think they've got a sound clip of that up on the website.

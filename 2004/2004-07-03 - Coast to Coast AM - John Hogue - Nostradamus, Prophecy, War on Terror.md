@@ -1330,10 +1330,16 @@ Yes, but the reason being that people perceived an evil of that reptilian brain 
 Yeah.
 
 [02:08:25] John Hogue:  
-Of the previous century, the future is global. The future, sooner or later, has to be sorted out by a global government, better or worse.
+Of the previous century, the future is global. The future, sooner or later, has to be sorted out by a global government.
+
+[02:08:32] Art Bell:  
+Ooh.
+
+[02:08:33] John Hogue:  
+Better or worse. It could be a bad one, or a good-
 
 [02:08:34] Art Bell:  
-Now you got a bad one. You got a lot worse than groans out of that one.
+Now you- you got a lot worse than groans out of that one.
 
 [02:08:37] John Hogue:  
 I know.

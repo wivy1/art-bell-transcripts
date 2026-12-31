@@ -719,10 +719,16 @@ Mm-hmm. Where are you?
 I'm in Ohio.
 
 [00:31:08] Art Bell:  
-Ohio, right?
+Ohio.
+
+[00:31:08] Caller 7:  
+In Columbus.
+
+[00:31:09] Art Bell:  
+Right, and-
 
 [00:31:09] Caller 7:  
-And I was asking about John Keel.
+I was asking about John Keel.
 
 [00:31:15] Art Bell:  
 Hmm.

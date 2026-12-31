@@ -2461,10 +2461,10 @@ Yes.
 Which is being marketed outside, you know, by mail order.
 
 [03:09:52] Art Bell:  
-Oh, yeah, that's what he's talking about.
+Oh.
 
 [03:09:53] Ronald Klatz:  
-He's not talking about the prescription drug being.
+Yeah, that's what he's talking about. He's not talking about the prescription drug being.
 
 [03:09:55] Art Bell:  
 I see. So, well, that's what we're supposed to have the FDA for-to do testing and to determine something is safe to be consumed.

@@ -389,7 +389,13 @@ You know, I think would even be better than sort of regrowing something in a you
 So somewhere there is a genetic switch that, if thrown, says grow lung.
 
 [00:48:14] Kevin FitzGerald:  
-Well, I mean there'd be a common. We wouldn't be that simple, but there'd be a lot of switches. But yes, if switches were thrown, and if this were, if we were able to do that in a specific pattern, we may be able to stimulate the organ to regenerate part of itself. In fact, even at present in human beings, part liver can regenerate itself from some damage, or if part of it is cut out.
+Well, I mean there'd be a common. We wouldn't be that simple, but there'd be a lot of switches.
+
+[00:48:17] Art Bell:  
+Right.
+
+[00:48:18] Kevin FitzGerald:  
+But yes, if switches were thrown, and if this were, if we were able to do that in a specific pattern, we may be able to stimulate the organ to regenerate part of itself. In fact, even at present in human beings, part liver can regenerate itself from some damage, or if part of it is cut out.
 
 [00:48:42] Art Bell:  
 All right, Brad in Nashville, Tennessee, faxes: How much of intelligence is genetic, and how much is environment? That retrenches a little of what we've done, but again, it's a good question. How much of intelligence is genetic? How much environment?

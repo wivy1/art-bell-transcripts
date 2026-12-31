@@ -3400,10 +3400,10 @@ Oh my God, how are you?
 I'm fine. Turn your radio off.
 
 [03:05:29] Caller 16:  
-I will do that right now. Whoops. Art, I would like to kind of go on your guest side a little bit because it seems everybody who's calling in basically is anti his viewpoint. And well,
+I will do that right now. Whoops. Art, I would like to kind of go on your guest side a little bit because it seems everybody who's calling in basically is anti his viewpoint. And he-
 
 [03:05:45] Art Bell:  
-but there's a reason for that. Is because America is a pretty moderate place.
+Well, I- but there's a reason for that. Is because America is a pretty moderate place.
 
 [03:05:49] Caller 16:  
 No, we aren't. We overeat. We overdrink. We overdo cosmetics. Americans overdo many things.

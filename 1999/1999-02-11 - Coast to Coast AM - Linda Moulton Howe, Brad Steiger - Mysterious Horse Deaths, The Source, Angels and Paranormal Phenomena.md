@@ -2310,10 +2310,10 @@ I'm in Fresno, calling from KFRE 940.
 KFRE, yes, sir.
 
 [02:55:35] Caller 5:  
-Right. These I don't know these people in the paper at the Y2K deal.
+Right. These pe- I don't know these people in the paper at the Y2K deal, if they don't-
 
 [02:55:39] Art Bell:  
-Oh, that's right. That was from Fresno.
+Oh, now that's right. That was from Fresno. Do you s-
 
 [02:55:42] Caller 5:  
 Yeah.

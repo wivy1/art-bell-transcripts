@@ -2586,7 +2586,13 @@ You do?
 Yes.
 
 [01:50:41] Art Bell:  
-And just. I would hate people having fun. Well, because I'm not saying it's exactly a well. Yes, it is because some fun is inherently dangerous. I mean, seeing if you can do 130 miles an hour is fun on the one hand, but potentially and possibly dangerous. Certainly on the other.
+And just ex-
+
+[01:50:41] Ron Fink:  
+Why would it hate people having fun?
+
+[01:50:43] Art Bell:  
+Well, because I'm not saying it's exactly a well. Yes, it is because some fun is inherently dangerous. I mean, seeing if you can do 130 miles an hour is fun on the one hand, but potentially and possibly dangerous. Certainly on the other.
 
 [01:51:04] Ron Fink:  
 Well, that's why we need something that can process at racing speeds because it can understand whether or not you're in control, and in fact, help you stay in control if you hit that curve.

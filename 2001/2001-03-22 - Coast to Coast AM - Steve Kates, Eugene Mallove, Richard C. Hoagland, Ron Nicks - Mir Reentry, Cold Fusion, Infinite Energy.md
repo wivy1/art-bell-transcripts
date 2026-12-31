@@ -1436,7 +1436,19 @@ I might believe, yeah, the goalposts keep moving. I might believe that the data 
 It is one of the things that has to happen before you can go and buy your gadget at Kmart. You know, you have to understand how the whole social dynamic of this process works. Let's go back to what I said before. This is the pioneering of a totally new physics to this generation of physicists. Exactly. It was a known physics beginning to be explored 100 years ago, and then we took a right-hand turn. We wound up down the end of this box canyon with enormous amounts of oil, spanned enormous numbers of generators, pursuing enormous numbers of consumers with failing power and grid systems and rolling blackouts. We did something wrong. You know, I have a task to do now.
 
 [02:01:51] Art Bell:  
-I mean, do the two of you understand what I'm saying? When we've got the blackouts now, they're real as the darkness that falls on the switchboard. And what they will do, they will create. Richard, if we can't get solar or wind power introduced, how do we get something as exotic?
+I mean, do the two of you understand what I'm saying? When I- We've got the blackouts now, they're real as the darkness that falls on the switchboard.
+
+[02:01:58] Richard C. Hoagland:  
+And what they will do, Art-
+
+[02:01:59] Art Bell:  
+And we can't-
+
+[02:01:59] Richard C. Hoagland:  
+They will create-
+
+[02:02:00] Art Bell:  
+If we- Richard, if we can't get solar or wind power introduced, how do we get something as exotic?
 
 [02:02:06] Richard C. Hoagland:  
 But that will happen when you have consumers angry and mad and furious.

@@ -853,10 +853,22 @@ Well, the same day that cover story came out via our government, Sikorsky helico
 Right.
 
 [00:39:29] Caller 7:  
-But it says Sikorsky engineers thoroughly puzzled by alleged desert breakdown, sand and intake, you know, and so on. Right, right, right. And in fact, that is not what happened. The very testing that is done here on that type of hardware is done under those exact desert conditions.
+But it says Sikorsky engineers thoroughly puzzled by alleged desert breakdown, sand and intake, you know, and so on, so on.
+
+[00:39:37] Art Bell:  
+Right, right, right.
+
+[00:39:40] Caller 7:  
+And in fact, that is not what happened. The very testing that is done here on that type of hardware is done under those exact desert conditions.
 
 [00:39:48] Art Bell:  
-I hear you. All right. In the interest of time, we've got to get to it. What really did happen?
+I hear you. All right. In the interest of time, we've got to get to it.
+
+[00:39:51] Caller 7:  
+Certainly, certainly.
+
+[00:39:51] Art Bell:  
+What really did happen?
 
 [00:39:52] Caller 7:  
 Certainly, there was no busload of Iranian tourists. What happened was the insertion was discovered by a full battalion of Iranian regulars, and

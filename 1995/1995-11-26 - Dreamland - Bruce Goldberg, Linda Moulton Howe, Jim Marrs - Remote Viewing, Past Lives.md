@@ -1005,11 +1005,17 @@ Well, Bonnie, I appreciate your response, but again, everybody's entitled to the
 [01:10:10] Caller 6 (Bonnie):  
 Yeah, but you're taking the voice of some patients.
 
+[01:10:13] Bruce Goldberg:  
+No, I'm taking the voice-
+
+[01:10:13] Caller 6 (Bonnie):  
+You know, over somebody who's blessed
+
 [01:10:15] Bruce Goldberg:  
-I'm taking the voice. I'm taking the corroboration of thousands of patients since 1977.
+I'm taking the corroboration of thousands of patients since 1977.
 
 [01:10:17] Caller 6 (Bonnie):  
-Man was born again.
+And was born again.
 
 [01:10:19] Bruce Goldberg:  
 We'll find out. Just, just be patient. I'm a very patient man. I waited. Well, I started doing this in 1977. That was 23 years before the year 2000. So I can wait another 5 years.
