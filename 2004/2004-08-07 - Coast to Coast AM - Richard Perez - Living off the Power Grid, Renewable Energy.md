@@ -1053,7 +1053,7 @@ Yeah, well, there are times when we'll get two-week and three-week cloudy period
 All right. Well, you're a pretty good example because I live, for example, in a solar paradise where clouds are the rare exception. We have almost all sunny, windy days, so it's ideal for this kind of thing. But you're a better example because you live in Oregon, where, well, frankly, there's a lot of rain and a lot of cloudy days, and yet you're doing it anyway. So people can't really say, Ah, you know, I live in Oregon. I can't do it. Wrong.
 
 [01:01:12] Richard Perez:  
-Oh, people just don't live where there isn't enough sunshine to run solar heating for their home and their hot water, and also solar power for their appliances, solar electricity. We, Home Power, has many readers in the Western Washington area around Seattle, and you know I'm in Southern Oregon where it's pretty much kind of like Northern California. We get quite a bit of sun, but if you can run it in Western Washington around the Seattle area, you can run it just about anywhere.
+Oh, people just don't live where there isn't enough sunshine to run solar heating for their home and their hot water, and also solar power for their appliances, solar electricity. We - Home Power has many readers in the Western Washington area around Seattle, and you know I'm in Southern Oregon where it's pretty much kind of like Northern California. We get quite a bit of sun, but if you can run it in Western Washington around the Seattle area, you can run it just about anywhere.
 
 [01:01:43] Art Bell:  
 Indeed. So, you know these people who put it off because they think they live in areas that won't support it are basically wrong.
