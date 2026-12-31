@@ -652,11 +652,17 @@ Huh.
 [00:53:39] Unknown Speaker 1 (recording):  
 And then suddenly the light it slowed down. The light then come back on again, got real real bright, and then it left.
 
-[00:53:49] Peter Davenport (recording):  
+[00:53:50] Art Bell:  
 Wow.
 
 [00:53:50] Unknown Speaker 1 (recording):  
-It was until it slowed down, and then the light got dim, and then when it picked back up, the light come back on again. Accelerate. That's correct, yeah.
+It was until it slowed down, and then the light got dim.
+
+[00:53:55] Peter Davenport (recording):  
+Mm-hmm.
+
+[00:53:55] Unknown Speaker 1 (recording):  
+And then when it picked back up, the light come back on again. Accelerate. That's correct, yeah.
 
 [00:54:02] Peter Davenport (recording):  
 Uh-huh. Okay.
@@ -665,16 +671,10 @@ Uh-huh. Okay.
 It accelerated, Art.
 
 [00:54:05] Art Bell:  
-Accelerated.
-
-[00:54:06] Art Bell:  
-Not behavior of a meteor.
+Accelerated. Not behavior of a meteor.
 
 [00:54:08] Peter Davenport:  
-Not at all, not at all.
-
-[00:54:10] Peter Davenport:  
-And we're getting this report from a number of repeat, a number of people, number of witnesses.
+Not at all, not at all. And we're getting this report from a number of repeat, a number of people, number of witnesses.
 
 [00:54:13] Art Bell:  
 What could it be?
@@ -1037,7 +1037,13 @@ You refer, of course, to the Heaven's Gate thing, right?
 Yeah.
 
 [01:23:38] Art Bell:  
-Okay, and they indeed thought they were going to. It had some. The marker they said was the comet, but they expected to end up on an alien ship. Yeah, I believe is what's correct.
+Okay, and they indeed thought they were going to. It had some. The marker they said was the comet, but they expected to end up on an alien ship.
+
+[01:23:55] John Milor:  
+Yeah.
+
+[01:23:55] Art Bell:  
+I believe is what's correct.
 
 [01:23:57] John Milor:  
 Hiding behind the comet or something.
@@ -2099,13 +2105,13 @@ What? I was just going to use that for an example, just to tell her to freak her
 Yeah.
 
 [02:31:42] Caller 6:  
-And at that same moment, this thing exploded in my hand. And let me just tell you this: it exploded in my hand, and it was like when someone draws from a cigarette and blows out the smoke. There was no glass nowhere, nothing, and this thing just popped like something shot out of my hand. Like I'm very religious, and let me just say this to you: that, like you guys are saying, well, signing, calling this and that. Well, I got my sign, and let me just tell you: there's certain things you do not fool around with, and this has got nothing to do with not mucking what you don't understand.
+And at that same moment, this thing exploded in my hand. And let me just tell you this: it exploded in my hand, and it was like when someone draws from a cigarette and blows out the smoke. There was no glass nowhere, nothing, and this thing just popped like something shot out of my hand. Like I'm very religious, and let me just say this to you: that, like you guys are saying, well, signing, calling this and that. Well, I got my sign, and let me just tell you: there's certain things you do not fool around with, and this has got nothing to do with not mocking what you don't understand.
 
 [02:32:10] Art Bell:  
-I understand. All right. Well,
+I understand. All right. Well, all right.
 
 [02:32:12] John Milor:  
-all right. And that it may have well come from the Lord, too, if you think about it. Revenge is mine, saith the Lord, and He may have just been very upset. Here you were thinking to, you know, convince this woman that you were involved in black magic.
+Yeah, and that it may have well come from the Lord, too, if you think about it. Revenge is mine, saith the Lord, and He may have just been very upset. Here you were thinking to, you know, convince this woman that you were involved in black magic.
 
 [02:32:26] Art Bell:  
 Well, again, see, this is the part I don't get. This is what he his problem was a microcosm compared, say, to what Hitler did at Auschwitz and elsewhere. So minor. Why would God intervene in such a minor manner, while others were going to the ovens by the millions?
@@ -2206,13 +2212,19 @@ Yeah, they can go there and read it for free.
 [02:34:56] Art Bell:  
 What made you do that?
 
-[02:34:57] John Milor:  
-God,
+[02:34:58] John Milor:  
+Um, God.
 
-[02:35:00] Art Bell:  
-John, good answer.
+[02:35:01] Art Bell:  
+God?
 
-[02:35:02] John Milor:  
+[02:35:01] John Milor:  
+And, you know,
+
+[02:35:02] Art Bell:  
+Good answer, I guess.
+
+[02:35:03] John Milor:  
 People are going to say that I'm nuts, and I get people telling me I'm nuts because I believe God communicates things to me. But I think if they're going to say that, they're going to have to categorize every Christian into that same boat because God speaks to me, and God speaks to anybody that says they have a relationship with Jesus.
 
 [02:35:23] Art Bell:  
@@ -3032,10 +3044,16 @@ Thank you, dear.
 Okay.
 
 [03:09:41] Art Bell:  
-Take care. Well, I don't know. First-time caller line, you're on the air. Hello.
+Take care.
+
+[03:09:43] Caller 14 (Susan):  
+Mm-hmm.
+
+[03:09:44] Art Bell:  
+Well, I don't know. First-time caller line, you're on the air. Hello.
 
 [03:09:46] Caller 15:  
-How are we doing, right?
+How we doing, Art?
 
 [03:09:47] Art Bell:  
 We are, as the doctor would say, we are fine.

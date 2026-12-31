@@ -250,13 +250,19 @@ I doubt he'd care. Anybody with the egotistical fortitude to do something like t
 But you know the thing about it that really gets me is that if they do this, and I am not convinced that they have the ability to do, but if they do it, who's going to complain? Everybody's going to go, "Oh, geez, this is a really bad idea," and do nothing about it.
 
 [00:24:19] Art Bell:  
-I'm going to raise hell. I'm going to raise hell. As a matter of fact, if we have appropriate Star Wars weapons, we had to shoot the damn thing out of the sky.
+I'm going to raise hell. I'm going to raise hell. As a matter of fact, if we have appropriate Star Wars weapons, we ought to shoot the damn thing out of the sky.
 
 [00:24:26] Caller 4 (Jessie):  
 Actually, I was just thinking about that. Do we have a shotgun big enough to blow a hole in the middle of the damn thing?
 
 [00:24:31] Art Bell:  
-I don't know. Thank you very much. I'm sure we've got something that would do the trick. I wonder if that would be considered to be an act of war. Probably shooting somebody else's satellite out of the sky is generally considered to be bad form. But I mean, what right do they have? What right do they have? This would affect northern latitudes. So I mean, what about Canada? Huh? Alaska, which already suffers-well, they suffer actually both a lot of light at one point and a lot of darkness at another. But the middle upper latitudes, Canada, Seattle, and so forth across-you kind of draw a line across there. And that's going to be it. Nighttime will be gone. And every time you look up at that bright shiny object in the sky, you can thank the Russians. Well, there are other implications I'm just beginning to think about. Kevin down in Tampa, Florida, says, "Gee, not that I'm paranoid or anything, but if nighttime ended, wouldn't that remove most, if not all, of nighttime UFO sightings?" Good point, Kevin. Very good point. Yes, it would. Here's an here's another. Art, just a quick weather report. We had quite a lightning show. It looked like a strobe light for about 30 minutes here in Ohio. So Ohio continuing to experience. I I just this thing about the Russians. Ending nighttime. How dare they? I mean, I do a nighttime radio program. I'm going to do something about this. I don't know what just yet, but something. First-time caller line. You're on the air. Hey, how's it going? Well, I you know it was all right until I read this story.
+I don't know. Thank you very much. I'm sure we've got something that would do the trick. I wonder if that would be considered to be an act of war. Probably shooting somebody else's satellite out of the sky is generally considered to be bad form. But I mean, what right do they have? What right do they have? This would affect northern latitudes. So I mean, what about Canada? Huh? Alaska, which already suffers-well, they suffer actually both a lot of light at one point and a lot of darkness at another. But the middle upper latitudes, Canada, Seattle, and so forth across-you kind of draw a line across there. And that's going to be it. Nighttime will be gone. And every time you look up at that bright shiny object in the sky, you can thank the Russians. Well, there are other implications I'm just beginning to think about. Kevin down in Tampa, Florida, says, "Gee, not that I'm paranoid or anything, but if nighttime ended, wouldn't that remove most, if not all, of nighttime UFO sightings?" Good point, Kevin. Very good point. Yes, it would. Here's an here's another. Art, just a quick weather report. We had quite a lightning show. It looked like a strobe light for about 30 minutes here in Ohio. So Ohio continuing to experience. I I just this thing about the Russians. Ending nighttime. How dare they? I mean, I do a nighttime radio program. I'm going to do something about this. I don't know what just yet, but something. First-time caller line. You're on the air.
+
+[00:26:32] Caller 5:  
+Hey, how's it going?
+
+[00:26:33] Art Bell:  
+Well, I-you know, it was all right until I read this story.
 
 [00:26:37] Caller 5:  
 Oh, I guess so.
@@ -427,10 +433,10 @@ Well, I guess this is their attempt to kind of. Try to restore order, maybe or p
 Well, you mean by making it light?
 
 [00:31:09] Caller 7 (Jed):  
-Yeah, yeah. I mean, if the power goes out,
+Yeah, yeah. I mean, if the power goes on-
 
-[00:31:12] Art Bell:  
-they want to see massive unrest. I'll show them massive unrest. I'm feeling massively unrested. This whole thing is really ticks me off.
+[00:31:13] Art Bell:  
+They want to see massive unrest. I'll show them massive unrest. I'm feeling massively unrested. This whole thing is really ticks me off.
 
 [00:31:22] Caller 7 (Jed):  
 Yeah, this it is kind of strange. I'll have to agree. Well, thanks.
@@ -811,10 +817,10 @@ Are you sure? Now, now, here's a question that I really have to ask. You're out 
 Yeah.
 
 [01:03:37] Art Bell:  
-Are you sure that you didn't take a serious fall and whack your head like Dorothy in the Wizard of Oz? And you know, I've got to ask. Oh.
+Are you sure that you didn't take a serious fall and whack your head like Dorothy in the Wizard of Oz? And you know, I've got to ask.
 
-[01:03:47] Alex Collier:  
-And click my heels three times.
+[01:03:46] Alex Collier:  
+Oh, and click my heels three times?
 
 [01:03:49] Art Bell:  
 Yeah, yeah, something like that.
@@ -853,7 +859,13 @@ What's it been like lately?
 I've not had a contact in six weeks.
 
 [01:05:39] Art Bell:  
-Six weeks. Yeah. Not that long ago. All right. If I were to ask, what is the reason or reasons for their contact with you? How would you respond?
+Six weeks.
+
+[01:05:41] Alex Collier:  
+Yeah.
+
+[01:05:41] Art Bell:  
+Not that long ago. All right. If I were to ask, what is the reason or reasons for their contact with you? How would you respond?
 
 [01:05:56] Alex Collier:  
 Well, I would say I'm not the only one. There are at least four others, three others that I know of. I'm being the fourth.
@@ -2293,7 +2305,7 @@ I'll stay. No, but there's. I want to read some of their words.
 All right. Well, I'm happy to have you do that. We can sneak that in somewhere. We'll do it in the next hour. Stay right where you are. This is Coast to Coast AM.
 
 [02:43:20] Art Bell:  
-James, James, I did have a James call you on, but this is not James. It's Alex, and he'll be right back.
+James, James, I did have a James Collier on, but this is not James. It's Alex, and he'll be right back.
 
 [02:44:24] Art Bell:  
 Okay, back now to my guest, Alex Collier. And Alex, you wanted to read something. I've got a lot of people who want to talk to you, and we've been short on phones here, so we've got to get there. But go right ahead.
@@ -2701,13 +2713,31 @@ Hello.
 Hello.
 
 [03:07:37] Caller 20 (Josh):  
-My name is. I already told you, Mr. Bell. It's Josh from Saint Charles. Mr. Collier, have you? I first of all, I would like to know if you've heard, if they've even talked about, and me, for example, because I have. I'm not sure either. I'm getting the information from aliens, or it's always been there, which I figured out things that I don't even understand. Is there, Mr. Bell?
+My name is. I already told you, Mr. Bell. It's Josh from Saint Charles. Mr. Collier, have you? I first of all, I would like to know if you've heard, if they've even talked about, and me, for example, because I have. I'm not sure either. I'm getting the information from aliens, or it's always been there, which I figured out things that I don't even understand. You there, Mr. Bell?
 
 [03:08:10] Art Bell:  
-Anything you want, Josh?
+Anything you want.
 
 [03:08:13] Alex Collier:  
-I think the best person to answer that question would be you. I'm. I. I don't know anything about you, sir. Well, you know I can say is I would just say to you is continue to cultivate your own intuition. Well, most men do not trust it.
+Josh, I think the best person to answer that question would be you. I'm-
+
+[03:08:18] Caller 20 (Josh):  
+I sh-
+
+[03:08:19] Alex Collier:  
+I don't know anything about you, sir.
+
+[03:08:23] Caller 20 (Josh):  
+It's-well, it's-
+
+[03:08:24] Alex Collier:  
+But, you know, I can say is-I would just say to you is continue to cultivate your own intuition. It's imperative.
+
+[03:08:32] Caller 20 (Josh):  
+Well-
+
+[03:08:33] Alex Collier:  
+Most men do not trust it.
 
 [03:08:35] Caller 20 (Josh):  
 Well, the problem is I'm having a hard time because I've I figured out this stuff way I am only 20 years old and I know things that scientists have studied. I don't know where it's come from, but I've known things that scientists take years on end of study, and I don't even I haven't even read the information in books. I just figure it out, and it's. I've. It's real tough because, well, it's like you. You say they and before that they're looking for intelligent life. Well, if I'm not getting messages from aliens, then I could be the intelligent life they're searching for.
@@ -2874,8 +2904,23 @@ I said, in what way? I asked, in what way?
 [03:16:31] Alex Collier:  
 Through historical references, such as the New Test-excuse me-the Old Testament is historically accurate. The New Testament, however, is not. And you know, interesting-that's a debate I don't even want to get into. You know, because it's a very sensitive subject, and I'm not here to, you know, I'm not here to condemn anybody's belief in anything. The question was asked.
 
+[03:17:09] Caller 23 (Rich):  
+Right.
+
 [03:17:09] Art Bell:  
-Nobody, but the allies. Hold on, everybody, hold on. In a way, you're here to challenge it, though. Your words challenge it.
+No, but-
+
+[03:17:10] Caller 23 (Rich):  
+I understand. I kind of-
+
+[03:17:10] Art Bell:  
+No, but Alex, hold on, everybody, hold on. In a way, you're here to challenge it, though.
+
+[03:17:15] Alex Collier:  
+Yeah, I am.
+
+[03:17:15] Art Bell:  
+Your words challenge it.
 
 [03:17:17] Alex Collier:  
 Yes, I am. I definitely am. But you know, Art, I would be more comfortable dealing with that in another show.
@@ -2884,7 +2929,19 @@ Yes, I am. I definitely am. But you know, Art, I would be more comfortable deali
 Okay.
 
 [03:17:27] Alex Collier:  
-Okay. We can do that. I will definitely address it. You know, it's a very, very for this other show. It's a very sensitive area.
+Okay.
+
+[03:17:28] Art Bell:  
+We can do that.
+
+[03:17:28] Alex Collier:  
+I will definitely address it. You know, it's a very, very sensitive-
+
+[03:17:32] Caller 23 (Rich):  
+May I make a suggestion for this other show?
+
+[03:17:34] Alex Collier:  
+It's a very sensitive area.
 
 [03:17:36] Art Bell:  
 All right. Well, I'm not scared of sensitive areas, so yeah, sure. We'll do another show. First-time caller line. You're on the air with Alex Collier. Hi.

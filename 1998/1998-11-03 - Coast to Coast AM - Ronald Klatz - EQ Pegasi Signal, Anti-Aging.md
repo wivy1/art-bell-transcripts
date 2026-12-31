@@ -652,7 +652,19 @@ And no. And if I had 65 billion good reasons to want to live a long and healthy 
 Well, you just named one aspect of it. I think clearly when this technology becomes available, there'll be the haves and the have-nots, as there always are with everything else.
 
 [00:49:37] Ronald Klatz:  
-Well, not necessarily, Art. It doesn't have to be that way. Certainly there is a-
+Well, not necessarily, Art.
+
+[00:49:39] Art Bell:  
+Mm-hmm.
+
+[00:49:39] Ronald Klatz:  
+It doesn't have to be that way.
+
+[00:49:41] Art Bell:  
+Ah, well-
+
+[00:49:41] Ronald Klatz:  
+Certainly there is a-
 
 [00:49:42] Art Bell:  
 In other words, you expect a great upturn in human nature?

@@ -986,7 +986,7 @@ Yeah, but their world is so horrible that if we had suffered a nuclear holocaust
 Listen to me now. We're almost out of time. Okay, Mel. Anything critical to get out?
 
 [00:40:53] Mel Waters:  
-Just that they are looking at our conditions, and they are saying, hey, the world that is the Earth that we know is on a collision course to disaster, and a lot of them think this is good, that then when we're gone, they can come here, and they think they're smart enough to use the ice that's here. That's the word I'm getting. Okay, I'm not a prophet. I'm not anything. I'm just
+Just that they are looking at our conditions, and they are saying, hey, the world that is the Earth that we know is on a collision course to disaster, and a lot of them think this is good, that then when we're gone, they can come here, and they think they're smart enough to use the ice that's here. That's the word I'm getting. Okay, I'm not a prophet. I'm not anything. I'm just reporting.
 
 [00:41:16] Art Bell:  
 Was the implication in that that the ice was rare even to them?
@@ -2650,13 +2650,19 @@ Or at the top of the food chain.
 Well, granted, yes, this is true. But
 
 [02:36:29] Edward A. Dames:  
-Some of the I mean orcas, for instance,
+Some of the- I mean, orcas, for instance.
 
 [02:36:31] Caller 8:  
-Heard me? Orcas,
+Pardon me?
 
 [02:36:32] Edward A. Dames:  
-Killer whales, for fun. You know, they take bites out of other creatures just for fun. They'll take a sea lion and play ball with it. So I mean, top of the food chain. Amusement.
+Orca- orcas? Killer whales?
+
+[02:36:33] Caller 8:  
+Oh, yes.
+
+[02:36:34] Edward A. Dames:  
+For fun. You know, they take bites out of other creatures just for fun. They'll take a sea lion and play ball with it. So I mean, top of the food chain. Amusement.
 
 [02:36:47] Caller 8:  
 Well, we do that. We do that with the food we eat too, right?

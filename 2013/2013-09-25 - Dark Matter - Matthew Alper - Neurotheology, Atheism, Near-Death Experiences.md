@@ -1558,11 +1558,29 @@ You did.
 [02:15:26] Matthew Alper:  
 No, we're not. But there's something called the pioneer effect, which is another way that life evolves. And when you have migrations of small communities, like when like Darwin studied the finches, he found that on all these islands, you had a slight variation of finches, and that's because the pioneer Effect. Let's say five finches fly to another island, start reproducing, based on let's say the genetics of the alpha male. Let's say it is slightly longer tail.
 
-[02:15:56] Caller 2:  
-So, so in the last 200 years, we don't read a lot, we don't read enough. But the Europeans read more, so they have more atheism.
+[02:15:54] Caller 2:  
+Okay. Okay. So in the last 200 years-
 
-[02:16:05] Matthew Alper:  
-No, no, no. Right? I didn't say that at all. What I'm saying is, genetically speaking, you end up with a you ended up with a community of hyper religious people founding this nation.
+[02:15:58] Matthew Alper:  
+In the last-
+
+[02:15:58] Caller 2:  
+We don't read a lot, we don't read enough. But the Europeans read more, so they have more atheism.
+
+[02:16:03] Matthew Alper:  
+No, no, no. That's not-
+
+[02:16:06] Caller 2:  
+Right?
+
+[02:16:06] Matthew Alper:  
+I didn't say that at all. What I'm saying is-
+
+[02:16:08] Caller 2:  
+Sort of.
+
+[02:16:09] Matthew Alper:  
+Genetically speaking, you end up with a you ended up with a community of hyper religious people founding this nation.
 
 [02:16:17] Caller 2:  
 Quakers.
@@ -1604,7 +1622,13 @@ Because of the genetic nature of religiosity, it can actually be passed through 
 Okay, but what about all the religious stuff that happened in Europe? They had the Crusades and all the rest of it. That was- I mean, they shouldn't be atheists now.
 
 [02:17:17] Matthew Alper:  
-We were a community. We were a community. No country in Europe was created the way America was by foundation by founding fathers. Of every American community was made up of zealots escaping persecution, people who were hyperreligious. Imagine that all. Let's say music was condemned.
+We were a communi-
+
+[02:17:17] Caller 2:  
+But they are, apparently at a higher rate.
+
+[02:17:18] Matthew Alper:  
+We were a communi- No country in Europe was created the way America was by foundation by founding fathers. Of every American community was made up of zealots escaping persecution, people who were hyperreligious. Imagine that all. Let's say music was condemned.
 
 [02:17:34] Caller 2:  
 All of Europe was governed by class.
@@ -1613,19 +1637,31 @@ All of Europe was governed by class.
 Can I finish? Let's say music was condemned by the world, and the most musical people, musical geniuses, people who would not let go of their musical heritage, and decided they're willing to cross the seas in the most dangerous conditions to preserve their sense of musicality. So all of the musical savants and geniuses of the world all settled on an island. Do you believe that 300 years later?
 
 [02:18:03] Caller 2:  
-I kind of see what you are saying, but still, there is plenty of religion in Europe. There always has been. The Pope ruled that place for like when founded it and all.
+I kind of see what you are saying, but still, there is plenty of religion in Europe. There always has been. The Pope ruled that place for like when founded it and all the rest of it.
 
 [02:18:11] Matthew Alper:  
-Absolutely, that's the premise of my book, The God Part of the Brain. You, as an animal, are hardwired for religion. It will never go away. We will always be religion on Earth.
+Absolutely, that's the premise of my book, The God Part of the Brain. Humans,
+
+[02:18:15] Caller 2:  
+No, but you're saying that-
+
+[02:18:16] Matthew Alper:  
+as an animal, are hardwired for religion. It will never go away.
+
+[02:18:19] Caller 2:  
+But you said-
+
+[02:18:20] Matthew Alper:  
+We will always be religion on Earth.
 
 [02:18:23] Caller 2:  
 But there is a difference between Europe and America for some weird reason. You said 30% in Europe, 8% here. Our brains shouldn't be all that much different in 200 years of genetics, like especially while you say that we're done evolving. You just conceded that.
 
 [02:18:36] Matthew Alper:  
-No, there are instances of genetic isolation. So, like for instance, among certain groups of Ashkenazi Jews, because they have isolated themselves, they can get something called Tay-Sachs disease. The Amish can get something Cotard syndrome, where they have polydactyly, where they can get extra toes and fingers.
+No, there are instances of genetic isolation. So, like for instance, among certain groups of Ashkenazi Jews, because they have isolated themselves, they can get something called Tay-Sachs disease. The Amish can get something Cotard syndrome, where they have polydactyly, where they can get extra toes and fingers, because they are-
 
 [02:18:58] Caller 2:  
-Because you know what, though, that doesn't really follow, because there's like plenty of genetic mix here in America. We haven't all descended from Quakers. I've got about six different strains running in me.
+You know what, though? That doesn't really follow, because there's like plenty of genetic mix here in America. We haven't all descended from Quakers. I've got about six different strains running in me.
 
 [02:19:09] Matthew Alper:  
 Absolutely, absolutely. But initially, the foundation of this country was made up of fanatics, people who were hyperreligious, who had religiosity in their genetic code.
@@ -1646,10 +1682,25 @@ No, but how much influence do the natives have on present day politics in Americ
 Well, you're not talking politics though. You were talking about genetics and religiosity. I'm saying I've got some Native in me. Like, it's that's not Quaker blood that makes me religious. Like, I don't really, I don't-
 
 [02:19:45] Matthew Alper:  
-Because you're trying to simplify the point. These are statistical mechanics. You can't apply them to any one individual. When you do scientific studies that involve statistical mechanics, you're talking about like 83% of a population. Now you could have one person say, "That's absurd. I don't like vanilla, and yet this study says 83% of my- I don't like vanilla. Neither do my friends. So this study's dumb." You can't point in statistical mechanics. You can't point to your experience. Your friends' experience, Joey's experience up the block.
+Because you're trying to simplify the point. These are statistical mechanics. You can't apply them to any one individual. When you do scientific studies that involve statistical mechanics, you're talking about like 83% of a population. Now you could have one person say, "That's absurd. I don't like vanilla, and yet this study says 83% of my- I don't like vanilla. Neither do my friends. So this study's dumb." You can't point in statistical mechanics. You can't point to your experience. Your friends' experience, Joey's experience up the block. These are-
+
+[02:20:19] Caller 2:  
+With religious-
 
 [02:20:19] Art Bell:  
-These are religious experiences. You know that's what you said about that. Hold on, that's what you said about the prayer study.
+But you know that's what you said about that.
+
+[02:20:21] Caller 2:  
+Religious experience, you can.
+
+[02:20:23] Art Bell:  
+Hold on.
+
+[02:20:23] Caller 2:  
+Religious experience, you can.
+
+[02:20:24] Art Bell:  
+That's what you said about the prayer study.
 
 [02:20:29] Matthew Alper:  
 That what?

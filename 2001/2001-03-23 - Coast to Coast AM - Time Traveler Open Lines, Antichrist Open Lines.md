@@ -232,10 +232,22 @@ For how long? Can you tell me this? For how long a period of time will I think t
 Well, I'll tell you what, and this is really strange. You are going to refer to this conversation at some point in the future and say to hell with it. You're going to go ahead and have the beef.
 
 [00:31:42] Art Bell:  
-Yeah. All right. All right. Anyway, proceed with the rest of us. Anything else you can think of? Bush. That was important. Mad Cow. That's perhaps important. You'll understand though if I doubt you and probably act on what I think at the time, which is what you just told me I would do. So I guess I did that. You did. Yeah. What else should we know? Are they turbulent times ahead, or is it going to be a cakewalk in the park?
+Yeah. All right. All right. Anyway, proceed with the rest of us. Anything else you can think of? Bush. That was important. Mad Cow. That's perhaps important. You'll understand though if I doubt you and probably act on what I think at the time, which is what you just told me I would do. So I guess I did that.
+
+[00:32:01] Caller 2:  
+You did.
+
+[00:32:02] Art Bell:  
+Yeah. What else should we know? Are they turbulent times ahead, or is it going to be a cakewalk in the park?
 
 [00:32:09] Caller 2:  
-You know, I wish I had some big news about some terrible things that were going to happen or terrible disasters that were going to happen. Yes, I really don't have anything of that kind. It's going to be much different.
+You know, I wish I had some big news about some terrible things that were going to happen or terrible disasters that were going to happen.
+
+[00:32:14] Art Bell:  
+Oh, I'm glad if you don't. Yes.
+
+[00:32:17] Caller 2:  
+But I really don't have anything of that kind. It's going to be much different.
 
 [00:32:26] Art Bell:  
 He's gone. He's gone. Now that you can hear what's left there, that was okay. I'm going to terminate the call. That was freaky. That was freaky. That really was freaky, wasn't it? That was freaky. How could he do that? I'm trying to think of how he possibly could have achieved fooled us in some way with what he just did. It sounded like he did a digital fade, or it was the real thing. 2008, Bush for a second time. You know what I'm most suspicious about? No bad news. There's always bad news. I mean, look at today, right? Look at day. Look at all the bad news we have today. I don't even want to run through it all. You know what it is, right? But here it is. What the 23rd going into the 24th of March, and we have an awful lot of bad news. So unless the news gets good and gets good fast, I would say that that one's a hard one to believe. All right, up into the east of the Rockies line. You're on the air. Hello.
@@ -1138,25 +1150,43 @@ Yes, we're sons of Lucifer. We're sons and daughters of Lucifer. We're all over 
 Yeah, but being one of the Antichrists, wouldn't you naturally be more of a negative force than you would positive?
 
 [00:58:43] Caller 8:  
-Well, negative is a moot point with us. Oh, I don't know. Well, we would maybe.
+Well, negative is a moot point with us.
 
-[00:58:52] Art Bell:  
-Yeah, I can understand. In other words,
+[00:58:48] Art Bell:  
+Oh, I don't know.
 
-[00:58:54] Caller 8:  
-The beauty, the beauty.
+[00:58:50] Caller 8:  
+What we would-
+
+[00:58:51] Art Bell:  
+Maybe, may- Yeah, I can understand. In other words,
+
+[00:58:52] Caller 8:  
+Like to do is contribute to the beauty, to the beauty of-
 
 [00:58:55] Art Bell:  
 To you, it might be a moot point, but to the people who experience your workings, it doesn't feel that way at all.
 
 [00:59:02] Caller 8:  
-Oh, those are the people in the lower hell realms. Yeah, that would be all of us. A lot of shenanigans and disassociated spirits.
+Oh, those are the people in the lower hell realms.
+
+[00:59:06] Art Bell:  
+Yeah, that would be all of us.
+
+[00:59:07] Caller 8:  
+A lot of shenanigans and disassociated spirits.
 
 [00:59:13] Art Bell:  
-You're trying to suggest you're above. You're above all that.
+You're trying to suggest-
+
+[00:59:13] Caller 8:  
+We have a mission.
+
+[00:59:14] Art Bell:  
+You're above. You're above all that.
 
 [00:59:15] Caller 8:  
-We have a mission.
+We have a mission, and-
 
 [00:59:18] Art Bell:  
 And what is it?
@@ -1447,7 +1477,7 @@ You mean it's a pill you can take?
 It's a pill you can take to get back.
 
 [01:11:47] Art Bell:  
-Well, obvious, son of a gun. That certainly is one possible way that time travel could occur. You would take a pill, nanotechnology would go to work and do whatever it does. It would allow you to shift in time. Brilliant, absolutely brilliant. I never thought of that one. Well, anyway, it's important for people to know what might happen in the fairly near future. We've got a lot of worrisome headlines in this time right now.
+Well, I'll be a son of a gun. That certainly is one possible way that time travel could occur. You would take a pill, nanotechnology would go to work and do whatever it does. It would allow you to shift in time. Brilliant, absolutely brilliant. I never thought of that one. Well, anyway, it's important for people to know what might happen in the fairly near future. We've got a lot of worrisome headlines in this time right now.
 
 [01:12:14] Caller 10 (Jason):  
 Oh yes, you do.
@@ -2404,7 +2434,31 @@ I'm honest, Art.
 I knew it. Well, I appreciate your honesty.
 
 [01:42:16] Caller 15:  
-And I did come back four to five days later and check this out. I figure, what happened? I mean, I looked everywhere. This was close. I had landmarks, and I go down the road, and then, sure enough, I stop and I say, "Here's the landmarks. There's the bush, the big bush. There's the bent twig that I bent. There's the rock. I look down. There's the bottle sticking up. There's the big rock. There's the second rock. Then there's the third rock. I kick over the third rock. There's my stash. I got you." It must have been about three quarters to half a mile. I was in a different location.
+And I did come back four to five days later and check this out. I figure, what happened? I mean, I looked everywhere. This was close. I had landmarks, and I go down the road, and then, sure enough, I stop and I say, "Here's the landmarks. There's the bush, the big bush. There's the bent twig that I bent."
+
+[01:42:35] Art Bell:  
+Yeah.
+
+[01:42:36] Caller 15:  
+"There's the rock."
+
+[01:42:36] Art Bell:  
+Yeah.
+
+[01:42:37] Caller 15:  
+I look down. "There's the bottle sticking up. There's the big rock. There's the second rock."
+
+[01:42:40] Art Bell:  
+Yep.
+
+[01:42:41] Caller 15:  
+Then there's the third rock. I kick over the third rock. "There's my stash."
+
+[01:42:43] Art Bell:  
+I got you.
+
+[01:42:44] Caller 15:  
+Art, it must have been about three quarters to half a mile. I was in a different location.
 
 [01:42:51] Art Bell:  
 Well, you realize that for a lot of the audience, your story is tainted by your admission of dipping into the stash.
@@ -3589,7 +3643,19 @@ Did you screw with the last election? I sense you did.
 You mean with the counting?
 
 [02:24:07] Art Bell:  
-Yeah, the chads, the hanging chads, all of that. No, you didn't.
+Yeah, the-
+
+[02:24:08] Caller 23:  
+No.
+
+[02:24:08] Art Bell:  
+Chads, the hanging chads, all of that.
+
+[02:24:10] Caller 23:  
+No.
+
+[02:24:11] Art Bell:  
+No, you didn't?
 
 [02:24:12] Caller 23:  
 No, I didn't mess with that.
@@ -4069,10 +4135,16 @@ Well, to know the outcome and to know where a team is going and to then be able 
 No, I tell them who's going to win, but they don't believe me anyway.
 
 [02:38:58] Art Bell:  
-Well, I guess that's a problem for any time traveler, and that is the locals here in town don't believe I'm from the future.
+Well, I-
 
-[02:39:04] Caller 27:  
-They said in the training, don't even bother telling them because they won't believe you.
+[02:38:58] Caller 27:  
+Local-
+
+[02:38:59] Art Bell:  
+I guess that's a problem for any time traveler, and that is credibility.
+
+[02:39:01] Caller 27:  
+The locals here in town don't believe I'm from the future. They said in the training, don't even bother telling them because they won't believe you.
 
 [02:39:09] Art Bell:  
 You know, maybe that's why we haven't embraced time traveling yet because we just don't believe.
@@ -4414,16 +4486,28 @@ It would pit man against himself. I mean, yes. And if you think about certain th
 Thank God that's not happening today. Thank God we're not fighting with each other.
 
 [02:48:42] Caller 29:  
-Well, yeah, right. And global warming. Now, see, if you were a computer, wouldn't you? I mean, you could do all kinds of things genetically. I mean, after all, you can compile trillions of bits of data instantaneously. So maybe you could come up with things like, I don't know, mad cow disease, hoof and mouth disease, global warming. Why look for alternatives? But first, you don't need oxygen anyway. So why not?
+Well, yeah, right. And global warming. Now, see, if you were a computer, wouldn't you? I mean, you could do all kinds of things genetically. I mean, after all, you can compile trillions of bits of data instantaneously. So maybe you could come up with things like, I don't know, mad cow disease, hoof and mouth disease, global warming.
 
-[02:49:00] Art Bell:  
-First, I would bring the blue screen of death.
+[02:48:55] Art Bell:  
+But-
+
+[02:48:55] Caller 29:  
+Why look for alternative energy?
+
+[02:48:56] Art Bell:  
+But first-
+
+[02:48:56] Caller 29:  
+You don't need oxygen anyway. So why not just-
+
+[02:48:58] Art Bell:  
+But first, first I would bring the blue screen of death.
 
 [02:49:02] Caller 29:  
-Would you? I gotta go, sir.
+Would you?
 
-[02:49:05] Art Bell:  
-Always call people like that, sir.
+[02:49:03] Art Bell:  
+I gotta go, sir. Always call people like that, sir.
 
 [02:49:29] Art Bell:  
 This a cheery little song to invite the Antichrist to call? It is a beautiful song, actually. Good morning. All right. The rules are as follows. Follow the rules, please. First-time caller line is converted to the Antichrist line. The wildcard line is converted to the Time Traveler line. All other lines are open lines for whatever you've got in mind, which this morning obviously includes everything. We'll be right back. And with the crash, we return. Where to go? I think here we have a time traveler of the gentler sex. Is that true?
@@ -4996,7 +5080,13 @@ There is, yes, there is that type of travel. It's a kind of an astral travel. It
 Well, you know what? I'm going to practice up, and I'll give you a call back when I can get it into the physical for you.
 
 [03:05:04] Art Bell:  
-I'll look forward to that. How's that? That's fine.
+I'll look forward to that.
+
+[03:05:05] Caller 35:  
+How's that?
+
+[03:05:05] Art Bell:  
+Yeah, it's fine.
 
 [03:05:06] Caller 35:  
 Thanks.
@@ -5767,7 +5857,7 @@ Not anymore. Okay, so this guy walks around or walked around the United States, 
 On a donated testis?
 
 [03:29:44] Caller 40:  
-Yes, sir. I, I'm the Aryan testicle.
+Yes, sir. I, I'm the Aryan testicle, by the way.
 
 [03:29:47] Art Bell:  
 I really, Aryan, Aryan. I didn't think that you could do that, but-
