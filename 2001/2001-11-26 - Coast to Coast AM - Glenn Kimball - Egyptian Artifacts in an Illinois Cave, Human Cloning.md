@@ -198,13 +198,13 @@ Okay.
 I'm relatively new to your show.
 
 [00:18:34] Art Bell:  
-All right. Well, that's all right. Anyway, that's the giveaway. Click here to subscribe.
+All right. Well, that's all right. Anyway, that's the giveaway. Click here to subscribe. All right?
 
-[00:18:38] Caller 2:  
-All right.
+[00:18:39] Caller 2:  
+Okay.
 
-[00:18:39] Art Bell:  
-Okay. Anything else?
+[00:18:40] Art Bell:  
+Anything else?
 
 [00:18:41] Caller 2:  
 That's it.

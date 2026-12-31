@@ -263,10 +263,10 @@ You do.
 You grin and bear it. You don't say anything because to say something would be intemperate, impolite, or maybe I'm wrong, and maybe what you should be doing is speaking out and saying something. I don't know.
 
 [00:25:04] Caller 2 (Jeff):  
-And what you know what I find is with the women is there are a lot of people who are really decent people. They're really, as far as other aspects are concerned, they're really decent people that have got a good head on their shoulders.
+And what you know what I find is a dilemma is there are a lot of people who are really decent people. They're really, as far as other aspects are concerned, they're really decent people that have got a good head on their shoulders.
 
 [00:25:14] Art Bell:  
-Right.
+Right. It's just this-
 
 [00:25:15] Caller 2 (Jeff):  
 It's just they were raised that way.
@@ -274,8 +274,8 @@ It's just they were raised that way.
 [00:25:16] Art Bell:  
 Yeah. It's just this one blank spot in their mind.
 
-[00:25:19] Caller 2 (Jeff):  
-And that's a very large blemish, and then that's one that a lot of people can't overlook.
+[00:25:18] Caller 2 (Jeff):  
+Right. And that's a very large blemish, and then that's one that a lot of people can't overlook.
 
 [00:25:25] Art Bell:  
 I agree.

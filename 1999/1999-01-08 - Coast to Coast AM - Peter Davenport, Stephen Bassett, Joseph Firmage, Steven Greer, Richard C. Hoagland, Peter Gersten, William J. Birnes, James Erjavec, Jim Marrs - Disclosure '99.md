@@ -824,10 +824,16 @@ Well, don't punish yourself too hard. At least, Peter, you were involved in the 
 And he was also a message. He was given to us for a reason. That reason was he was a mirror for us, and he reflected back what we lacked the ability to verify the information, the background. We were so eager to accept at least some of the people. I got a lot of emails saying, "Who's this we, Peter? It was you that that was fooled. We weren't fooled. We knew all about Stephens." But in any event, he was a mirror, at least for me, to see what has to be done in the future.
 
 [01:46:09] Art Bell:  
-Well, it is an important issue insofar as the UFO community, the science community, the alternative science community, and I think I could put Richard there, taking these shots, constantly taking these shots. It's kind of like asking who killed Kennedy? Was Stephens a lone gunman, or is he part of something bigger? I think that's probably an important question, Richard. Or is that an admission?
+Well, it is an important issue insofar as the UFO community, the science community, the alternative science community, and I think I could put Richard there, taking these shots, constantly taking these shots. It's kind of like asking who killed Kennedy? Was Stephens a lone gunman, or is he part of something bigger? I think that's probably an important question, Richard or Peter?
 
 [01:46:40] Richard C. Hoagland:  
-Is and again, it's based on the trend curve. Stephens came with two carrots and one very big hammer. The carrots were he claimed to be inside NASA. He claimed to have connections to NORAD fence data, whatever that is, it makes you think of a prairie in Montana. He claimed to basically corroborate abductions, that there are black ops going on, that NASA is honest, but there might be some funny things at the edges. In other words, he provided all the right carrots, but then he took out after Enterprise in a absolutely vicious and underhanded and totally deceitful manner, starting with the accusation that we have faked this radar data, which of course we have not. It is in the Unisys computers, it's in the Nav of Navy Mill site, it's in the CONUS data, it's standard archival material of systems that we couldn't possibly get access to, and can be checked by anybody who wants to check.
+Well,
+
+[01:46:40] Peter Gersten:  
+He's not-
+
+[01:46:41] Richard C. Hoagland:  
+my suspicion is, and again, it's based on the trend curve. Stephens came with two carrots and one very big hammer. The carrots were he claimed to be inside NASA. He claimed to have connections to NORAD fence data, whatever that is, it makes you think of a prairie in Montana. He claimed to basically corroborate abductions, that there are black ops going on, that NASA is honest, but there might be some funny things at the edges. In other words, he provided all the right carrots, but then he took out after Enterprise in a absolutely vicious and underhanded and totally deceitful manner, starting with the accusation that we have faked this radar data, which of course we have not. It is in the Unisys computers, it's in the Nav of Navy Mill site, it's in the CONUS data, it's standard archival material of systems that we couldn't possibly get access to, and can be checked by anybody who wants to check.
 
 So then the question was, well, why is he on a tear about us and the radar and Turret Peak and E.U. Pegasi and what was going on in central Arizona? And that indicated that it was an agency effort to disinform, because we're so close on this radar to something very big.
 

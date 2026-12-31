@@ -1828,10 +1828,16 @@ Do you think it's possible that in our lifetimes, or perhaps future generations'
 Well, it's possible. I don't. I don't foresee it happening in the near future. Certainly not the creator that we imagined-an almighty, sentient being. Okay, I don't know how you're going to prove that. And th-
 
 [02:06:21] Art Bell:  
-Well, there was this unaccountable Big Bang, and truly unaccountable. Well, it seemed like creation.
+Well, there was this unaccountable Big Bang, and truly unaccountable.
+
+[02:06:27] Tess Gerritsen:  
+Well, you know what?
+
+[02:06:28] Art Bell:  
+It seemed like creation, you know.
 
 [02:06:29] Tess Gerritsen:  
-You know, as we wouldn't have thought of that. You know, Einstein wouldn't have thought of his theorem 200 years before. Who would have thought of that? So every year we make new discoveries. We discover smaller and smaller particles, and it still doesn't lead us back to the creator. And that's that is something that's just going to have to be taken as a matter of faith. It's that's the definition of faith.
+As we wouldn't have thought of that. You know, Einstein wouldn't have thought of his theorem 200 years before. Who would have thought of that? So every year we make new discoveries. We discover smaller and smaller particles, and it still doesn't lead us back to the creator. And that's that is something that's just going to have to be taken as a matter of faith. It's that's the definition of faith.
 
 [02:06:50] Art Bell:  
 Until the right discovery is made. I mean, one never knows. Wildcard, no, wildcard line. You're on the air with Doctor Gerritsen. Hi.
