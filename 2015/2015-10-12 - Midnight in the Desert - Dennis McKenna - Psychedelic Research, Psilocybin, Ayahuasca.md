@@ -36,7 +36,19 @@ I had it muted. Good to be here, Art. Thank you for having me back.
 Well, I'm glad to have you back. Very thankful to have you back. And let us begin with your book. I absolutely love the title *Brotherhood of the Screaming Abyss: My Life with Terence McKenna*. Tell me about your book and why you decided to write it.
 
 [00:11:27] Dennis McKenna:  
-Well, it's a complex question. I felt that the time had come in my life to write this book. I had a side of the story, our story, that I wanted to tell, and I just thought the time was right. Especially since it was written in 2012, toward the end of 2012 is when it appeared, and as you know, that was a very important date for my brother and his timewave theory. So it was just it was partly a personal thing. It was a desire to tell my story. I mean that's what it boiled down to, and I was able to do a successful Kickstarter campaign, so I could create the time and the resources to write the book, and so it appeared. Okay, 18 months later.
+Well, it's a complex question. I felt that the time had come in my life to write this book. I had a side of the story, our story, that I wanted to tell, and I just thought the time was right. Especially since it was written in 2012, toward the end of 2012 is when it appeared, and as you know, that was a very important date for my brother and his timewave theory. So it was just it was partly a personal thing. It was a desire to tell my story. I mean that's what it boiled down to, and I was able to do a successful Kickstarter campaign, so I could create the time and the resources to write the book.
+
+[00:12:18] Art Bell:  
+Mm.
+
+[00:12:18] Dennis McKenna:  
+And so it appeared.
+
+[00:12:20] Art Bell:  
+Okay.
+
+[00:12:21] Dennis McKenna:  
+18 months later.
 
 [00:12:22] Art Bell:  
 Okay, and I did not do the break that I had promised I was going to do, which probably accounts for your not coming back in a timely way.
@@ -374,7 +386,13 @@ Sure.
 And they were trying to, they wanted to be sure it was safe, and they also wanted to persuade the Brazilian government that it was safe and it was okay and not a drug abuse problem and all that so they asked us to do this investigation. One of the interesting things we found from that was that in long-term users of ayahuasca, there was an elevation in the brain, a long-term elevation of a very important key protein in the neurotransmitters. I mentioned that psychedelics work on serotonin. Well, the another important serotonin thing is so called the serotonin transporters. Those are the molecules that, or the proteins that SSRIs work on, right? And they block the reuptake, the SSRI selective serotonin reuptake inhibitors. Right, that tells us what they do. They suck the serotonin back up.
 
 [00:43:42] Art Bell:  
-Okay, so that's getting a little technical for me. Would it be fair? Would it be fair to say that it's like the train that takes the good stuff to its destination?
+Okay, so that's getting a little technical for me. Would it be fair-
+
+[00:43:45] Dennis McKenna:  
+It's getting a little technical. Sorry.
+
+[00:43:47] Art Bell:  
+Would it be fair to say that it's like the train that takes the good stuff to its destination?
 
 [00:43:52] Dennis McKenna:  
 That's a or a vacuum cleaner is a better analogy in the presynaptic membrane that sucks everything back up and reuses it.
@@ -521,10 +539,16 @@ Oh, she's something else.
 She's wonderful.
 
 [00:57:31] Art Bell:  
-Great, yes, Heather.
+She's great, yes, Heather.
 
 [00:57:33] Dennis McKenna:  
-Very smart young woman. She is. She gave me a list of questions. I added two. The question: If DMT is tangled up with the soul. Well, it certainly occurs naturally in the human body, right? So it is a naturally occurring psychedelic.
+Very smart young woman.
+
+[00:57:36] Art Bell:  
+She is.
+
+[00:57:37] Dennis McKenna:  
+She gave me a list of questions. I added two. The question: If DMT is tangled up with the soul. Well, it certainly occurs naturally in the human body, right? So it is a naturally occurring psychedelic.
 
 [00:57:56] Art Bell:  
 Yes.
@@ -590,13 +614,25 @@ What's accepted as established dogma.
 Yeah.
 
 [01:04:01] Dennis McKenna:  
-Turns out a few years later, no, we're completely wrong about all that.
+Turns out a few years later-
 
-[01:04:06] Art Bell:  
-That's right.
+[01:04:03] Art Bell:  
+It's the opposite.
+
+[01:04:04] Dennis McKenna:  
+No, we're completely wrong about all that.
+
+[01:04:05] Art Bell:  
+That's right. That's right.
 
 [01:04:06] Dennis McKenna:  
-Right. You think they? You think that they would get it, and that this would be a cause for humility and a cause for you know keeping our minds open. This is the thing. Just keep your mind open. You can accept what's known, but you have to remember it may all be turned over next week. You know, or overturned. This is the way. This is the way discovery works. Ideally, you know, I mean, our picture of cosmology, due to you know relativity and quantum mechanics, is quite a bit different than somebody 1,000 years ago, or even 200 years ago.
+Right.
+
+[01:04:07] Art Bell:  
+That's right.
+
+[01:04:08] Dennis McKenna:  
+You'd think they- you'd think that they would get it, and that this would be a cause for humility and a cause for you know keeping our minds open. This is the thing. Just keep your mind open. You can accept what's known, but you have to remember it may all be turned over next week. You know, or overturned. This is the way. This is the way discovery works. Ideally, you know, I mean, our picture of cosmology, due to you know relativity and quantum mechanics, is quite a bit different than somebody 1,000 years ago, or even 200 years ago.
 
 [01:04:46] Art Bell:  
 Quite a bit different.
@@ -873,10 +909,28 @@ And maybe they do tap into some extra-dimensional realm. I mean, this is where, 
 Right?
 
 [01:28:35] Dennis McKenna:  
-You know, for them, this reality is just-it's just accepted. Unless, well, you know, of course, this is the way it is. You see how it is. This is how we experience it. They don't really get into these, you know, debates about whether it's real or whether it's not. These are, you know, the in some ways these notions are the product of Cartesian dualism and the whole, you know, scientific philosophical tradition of the Western mind. To indigenous people, these things are not separate. There really is no in or out. You know, the self is not separate from the nature that they're surrounded in. They experience the world quite differently, I think, than we do. For one thing, they don't have a point of view. You know, and in indigenous cultures, and the point of view is what is, you know, what separates us from nature. And this is a problem. I think that you know, one thing the psychedelics are doing, as we see things like ayahuasca suddenly go global, in a sense, there, everybody's excited about ayahuasca. It's all over the world. People are using it. You know, I think it's trying to reconnect us with nature. If you could, you know, say that.
+You know, for them, this reality is just-it's just accepted. Unless, well, you know, of course, this is the way it is. You see how it is. This is how we experience it. They don't really get into these, you know, debates about whether it's real or whether it's not. These are, you know, the in some ways these notions are the product of Cartesian dualism and the whole, you know, scientific philosophical tradition of the Western mind. To indigenous people, these things are not separate. There really is no in or out. You know, the self is not separate from the nature that they're surrounded in. They experience the world quite differently, I think, than we do. For one thing, they don't have a point of view. You know, and in indigenous cultures, and the point of view is what is, you know, what separates us from nature. And this is a problem. I think that you know, one thing the psychedelics are doing, as we see things like ayahuasca suddenly go global, in a sense, there, everybody's excited about ayahuasca. It's all over the world.
+
+[01:29:50] Art Bell:  
+Oh, yeah.
+
+[01:29:50] Dennis McKenna:  
+People are using it. You know, I think it's trying to reconnect us with nature. If you could, you know-
 
 [01:30:00] Art Bell:  
-You can say that you can put it that way. Let's go to Skype, Michelle. You're on the air.
+No, you can put it-
+
+[01:30:00] Dennis McKenna:  
+Say that.
+
+[01:30:01] Art Bell:  
+You can say that. You can put it that way.
+
+[01:30:02] Dennis McKenna:  
+Yeah.
+
+[01:30:03] Art Bell:  
+Let's go to Skype, Michelle. You're on the air.
 
 [01:30:06] Caller 2 (Michelle):  
 Oh hi, Art.
@@ -1304,7 +1358,13 @@ How unusual!
 It's by a gentleman named Graham St. John, and it's called Mystery School in Hyperspace: A Cultural History of DMT. And I read it. I he asked me to write the foreword for it, and I did. And it's a very interesting book. I suggest he get it. It talks about all of these that the kind of movements in art and music and the way that DMT has really influenced our culture. You know, and there's more than you might think. I mean, that's what surprised me. It actually has been around since the '50s, and in the culture, in some ways, and it's having an effect. And now, of course, its effect is accelerating because people are more aware of it. Then there's a lot of interest in it. So it's a great book. Mystery School in Hyperspace. I think it's just about to come out, if not already out.
 
 [01:55:28] Art Bell:  
-All right. Well, consider it plugged. Yeah. Hi there. You're on the air with Dennis.
+All right. Well, consider it plugged.
+
+[01:55:30] Dennis McKenna:  
+Yeah.
+
+[01:55:31] Art Bell:  
+Hi there. You're on the air with Dennis.
 
 [01:55:35] Caller 8:  
 Hello.
@@ -1447,16 +1507,22 @@ Hi. How you doing?
 Doing great.
 
 [02:10:52] Caller 11:  
-Hey. Hey. Listen, I kind of just broke into your show a minute or two ago, and I hear you talking about the psychedelics. I'm 42 years old. Back in my early 20s, I used to partake in some psychedelics. I used to take a thing called mescaline.
+Hey. Hey. Listen, I kind of just broke into your show a minute or two ago, and I hear you talking about the psychedelics. I'm 42 years old. Back in my early 20s, I used to partake in some psychedelics. I used to take a thing called mescaline. Does that make any sense to you?
 
 [02:11:20] Art Bell:  
-Oh yeah. Mushrooms, yes.
+Oh yes. Yes. Mushrooms, yes.
 
 [02:11:23] Dennis McKenna:  
-Peyote.
+Peyote cactus, yeah.
 
 [02:11:23] Caller 11:  
-No, it was a little. It was a little tiny pill. Some people called it a microdot, and other people called it mescaline. I don't know what the difference is.
+No, it was a little. It was a little tiny pill. Some people called it a microdot, and other-
+
+[02:11:29] Art Bell:  
+Yes.
+
+[02:11:29] Caller 11:  
+People called it mescaline. I don't know what the difference is.
 
 [02:11:31] Art Bell:  
 Okay.

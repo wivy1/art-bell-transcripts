@@ -144,7 +144,19 @@ I forgot how far away it is, but
 Pretty close, way out there. So every radio telescope now pointed in that direction, and I don't think we're going to get a discrete signal. You know, nothing in Morse code, nothing like that. But
 
 [00:20:42] Neil deGrasse Tyson:  
-Well, keep in mind that the signal that was obtained. What Kepler telescope does, in case people hadn't read up on it, it was a telescope. It's run its useful life now, by the way. It was conceived and designed for one purpose, to discover Earth-like planets around Sun-like stars, and so it had a target list and it focused in one direction in the sky. And because planets are so dim relative to their host stars, the way this was going to measure it was to look for what we call transits of the planet across the surface of the sun, and which would require, of course, that the star system you're observing is edge on to you. Because if we were face on, then the planets wouldn't go in front of the star, and then you would see nothing, nothing to notice.
+Well, keep in mind that the signal that was obtained. What Kepler telescope does, in case people hadn't read up on it, it was a telescope. It's run its useful life now, by the way. It was conceived and designed for one purpose, to discover Earth-like planets
+
+[00:21:01] Art Bell:  
+Right.
+
+[00:21:01] Neil deGrasse Tyson:  
+Around Sun-like stars,
+
+[00:21:03] Art Bell:  
+Right.
+
+[00:21:03] Neil deGrasse Tyson:  
+And so it had a target list and it focused in one direction in the sky. And because planets are so dim relative to their host stars, the way this was going to measure it was to look for what we call transits of the planet across the surface of the sun, and which would require, of course, that the star system you're observing is edge on to you. Because if we were face on, then the planets wouldn't go in front of the star, and then you would see nothing, nothing to notice.
 
 [00:21:30] Art Bell:  
 Sure.
@@ -374,7 +386,13 @@ You mean if it just decided to eat everything?
 Yeah, starting with the collider, I'm sure.
 
 [00:40:58] Neil deGrasse Tyson:  
-Yeah, back when they first flicked this on the switch of the collider, there was a YouTube clip of like the security camera of the parking lot outside of the CERN facility, and it had a countdown clock near it. Seconds till turn on, so it turns it on, and then this hole opens up in the parking lot. All the cars fall in. You know, people creative videographers, you know, especially when inspired by science catastrophe, makes for some entertaining viewing. So there is no risk of that. And by the way, your concern is healthy, but unfounded. What I mean by healthy is one should always ask, what is the risk? Could this happen? Could this possibly be? And if you look at the history of these kinds of experiments, everybody's worst nightmare was never realized, and because the worst nightmares that people came up with were not based on the reality of the calculations that were actually done, and so yeah, we'll just look for more discoveries of things, and I don't even know what next particle they're looking for. Maybe next time we talk, I can come in with a portfolio of what remains to be discovered.
+Yeah, back when they first flicked this on the switch of the collider, there was a YouTube clip of like the security camera of the parking lot outside of the CERN facility, and it had a countdown clock near it. Seconds till turn on, so it turns it on, and then this hole opens up in the parking lot. All the cars fall in.
+
+[00:41:22] Art Bell:  
+Really?
+
+[00:41:23] Neil deGrasse Tyson:  
+You know, people creative videographers, you know, especially when inspired by science catastrophe, makes for some entertaining viewing. So there is no risk of that. And by the way, your concern is healthy, but unfounded. What I mean by healthy is one should always ask, what is the risk? Could this happen? Could this possibly be? And if you look at the history of these kinds of experiments, everybody's worst nightmare was never realized, and because the worst nightmares that people came up with were not based on the reality of the calculations that were actually done, and so yeah, we'll just look for more discoveries of things, and I don't even know what next particle they're looking for. Maybe next time we talk, I can come in with a portfolio of what remains to be discovered.
 
 [00:42:15] Art Bell:  
 Something smaller than Higgs, I know. I know that's smaller than Higgs.
@@ -1079,13 +1097,28 @@ The tomorrow that never came. That's what we'd be living in.
 Indeed. All right, Barry, Ohio. I guess you're on the air.
 
 [01:54:24] Caller 3 (Barry):  
-Hey, hey, can you hear me?
+Hey.
 
 [01:54:25] Art Bell:  
-Yes, I can. Hello, hello, Ohio.
+Hey.
+
+[01:54:25] Caller 3 (Barry):  
+Can you hear me?
+
+[01:54:25] Art Bell:  
+Yes, I-
+
+[01:54:26] Caller 3 (Barry):  
+Hello? Oh.
+
+[01:54:26] Neil deGrasse Tyson:  
+Hello.
+
+[01:54:27] Art Bell:  
+Hello.
 
 [01:54:27] Caller 3 (Barry):  
-Yeah, no. Hi, Neil, Art. This is yeah, this is legendary. Okay, I remember watching an episode of Cosmos that you did a while ago, and you talked about Venus, how it's very similar to Earth, and how like if all the volcanoes went off and everything, like if we exhaust all our resources, Earth would be a lot like Venus, and it really kind of shifted my paradigm a bit. And I, you know, I'm hearing all this talk about Mars, and you know, how there's life on Mars, and I guess my question is, could maybe Mars not have had like old life on it, but maybe Venus did?
+Ohio, yeah, no. Oh, hi, Neil, Art. This is yeah, this is legendary. Okay, I remember watching an episode of Cosmos that you did a while ago, and you talked about Venus, how it's very similar to Earth, and how like if all the volcanoes went off and everything, like if we exhaust all our resources, Earth would be a lot like Venus, and it really kind of shifted my paradigm a bit. And I, you know, I'm hearing all this talk about Mars, and you know, how there's life on Mars, and I guess my question is, could maybe Mars not have had like old life on it, but maybe Venus did?
 
 [01:55:06] Art Bell:  
 Well, I haven't heard about life on Mars, really.
@@ -1313,10 +1346,22 @@ Yes, sir.
 Because now it's just there in the darkness.
 
 [02:12:15] Art Bell:  
-Not all sense of scale. I mean, we had the moon and we had the stars.
+Not all sense of scale. I mean, we had the moon and we had the stars to go by-
 
 [02:12:19] Neil deGrasse Tyson:  
-No, no, no, no. My point is, if this is an object that you've never seen before, right, and there's nothing else adjacent to it that is familiar to you, right, then to assess its size becomes essentially impossible. You saw surely yesterday the images of the military blimp. Okay.
+No, no, no, no. My point is, if this is an object that you've never seen before,
+
+[02:12:24] Art Bell:  
+Right.
+
+[02:12:25] Neil deGrasse Tyson:  
+And there's nothing else adjacent to it that is familiar to you,
+
+[02:12:29] Art Bell:  
+Right.
+
+[02:12:30] Neil deGrasse Tyson:  
+Then to assess its size becomes essentially impossible. You saw surely yesterday the images of the military blimp. Okay.
 
 [02:12:39] Art Bell:  
 Yes.

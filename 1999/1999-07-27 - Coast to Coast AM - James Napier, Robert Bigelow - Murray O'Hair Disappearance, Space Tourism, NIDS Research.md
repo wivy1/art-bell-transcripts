@@ -300,7 +300,13 @@ Yes, she looked at me and said, "You got me."
 All right, then that's it. I mean, I'll read it again. Quote, "And that she was sure that an organizing intelligence beyond the scope of our knowing exists and is our source." End quote.
 
 [00:26:43] James Napier:  
-It was in the 1920s, I believe, that physicist Sir James Jeans said the universe begins to look more like a living thought than just a thing. And I believe that this might encapsulate what she was saying to me that day, and you ask, why has this story never been told?
+It was in the 1920s, I believe, that physicist Sir James Jeans said the universe begins to look more like a living thought than just a thing.
+
+[00:26:56] Art Bell:  
+Mm-hmm.
+
+[00:26:57] James Napier:  
+And I believe that this might capsulize what she was saying to me that day, and you ask, why has this story never been told?
 
 [00:27:05] Art Bell:  
 That's right.

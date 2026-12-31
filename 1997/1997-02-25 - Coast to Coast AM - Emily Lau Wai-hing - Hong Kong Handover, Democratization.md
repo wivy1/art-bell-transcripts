@@ -1103,7 +1103,7 @@ Is that digitally encrypted?
 Yes.
 
 [01:57:09] Caller 11:  
-Okay.
+Okay, because-
 
 [01:57:09] Art Bell:  
 Well, is that no? In other words, the process of breaking your voice down into digital components, transmitting it, and then reassembling it is in itself encryption.

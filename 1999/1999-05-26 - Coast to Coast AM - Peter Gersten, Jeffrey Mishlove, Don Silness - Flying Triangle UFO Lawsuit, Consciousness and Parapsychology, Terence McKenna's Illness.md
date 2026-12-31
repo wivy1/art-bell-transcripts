@@ -1406,7 +1406,7 @@ Well said, as well as anybody could say that. Wildcard line, you're on the air w
 [01:47:35] Caller 2:  
 Hi, Art. Hi, Doctor Mishlove.
 
-[01:47:37] Art Bell:  
+[01:47:37] Jeffrey Mishlove:  
 Hello.
 
 [01:47:38] Caller 2:  
@@ -1440,10 +1440,10 @@ Yes.
 Well, I think it's easy to imagine that there are civilizations in this universe that could be billions of years ahead of us.
 
 [01:48:16] Caller 2:  
-Okay.
+Okay. And you think-
 
-[01:48:16] Jeffrey Mishlove:  
-And universe we know is at least- is the most recent estimate. It's 12 billion years old, but this planet is only about 4 or 5 billion years. So there could have been advanced civilizations before our planet was ever formed.
+[01:48:17] Jeffrey Mishlove:  
+Universe we know is at least- is the most recent estimate. It's 12 billion years old, but this planet is only about 4 or 5 billion years. So there could have been advanced civilizations before our planet was ever formed.
 
 [01:48:31] Caller 2:  
 And do you think they, they being the extraterrestrials, are working in tandem with us, and if so, to what degree?
@@ -2124,13 +2124,13 @@ God, I hate that idea.
 It's a terrible idea, but it's something that you should each very carefully consider.
 
 [02:47:16] Art Bell:  
-Well, Doctor, what do you think?
+Well, Doctor, what do you think? That they've been-
 
 [02:47:19] Jeffrey Mishlove:  
-I'm afraid I'm not aware of any evidence that we've been used as
+I'm afraid I'm not aware of any evidence that we've been used as food.
 
 [02:47:24] Art Bell:  
-alien tostadas or whatever.
+Alien tostadas or whatever.
 
 [02:47:25] Jeffrey Mishlove:  
 I do know that people have many dreams along these lines, and I think it's interesting when you look at the dreams and mental images that we have of that sort. But I'm not aware of any physical evidence along those lines in terms of genetic engineering and genetic experiments. One of the most interesting hypotheses of which I'm aware is the work of Zecharia Sitchin, who suggests that maybe about two three hundred thousand years ago, aliens created the human race by mixing their own genes with those of some of the local primates on the planet, so they may even be our ancestors.
@@ -2214,19 +2214,37 @@ You're talking about Ed Dames.
 Yes. If he was, I want to remind you of a person you had on your program. I'm trying to think of too many things at once here.
 
 [02:53:16] Art Bell:  
-Yeah, you are, sir. You're going to drift. Do you have a specific?
+Yeah, you are, sir. You're-
+
+[02:53:17] Caller 8:  
+But-
+
+[02:53:17] Art Bell:  
+You're going to drift. Do you have a specific ques-
 
 [02:53:19] Caller 8:  
-Listen to this.
+But listen to this-
 
 [02:53:19] Art Bell:  
-Do you have it, sir?
+Do you have-
 
-[02:53:21] Caller 8:  
-The question.
+[02:53:19] Caller 8:  
+Listen-
+
+[02:53:20] Art Bell:  
+Sir?
+
+[02:53:20] Caller 8:  
+Yeah.
 
 [02:53:21] Art Bell:  
-Hold it, slow up, take a breath. Do you have a specific question for me?
+Sir?
+
+[02:53:21] Caller 8:  
+The question-
+
+[02:53:21] Art Bell:  
+Hold it, slow up, take a breath. Do you have a specific question for my guest?
 
 [02:53:26] Caller 8:  
 I have a specific answer and a question. I think the answer would be for all of us to offer up our not meditation but our prayers to someone of power for the health of Ed. But now, I mean, Terence,
@@ -2240,11 +2258,23 @@ But now I want to mention Lorraine Day to you because there is an excellent exam
 [02:53:51] Art Bell:  
 Well, there's no absolutely no question about that. Thank you very much for the call. Dr. Lorraine Day had a tumor. Dr. Mishlove, I don't know if you ever saw it. I actually posted photographs of Dr. Day's tumor.
 
-[02:54:03] Caller 8:  
-Oh.
+[02:54:03] Jeffrey Mishlove:  
+No.
 
 [02:54:04] Art Bell:  
-On my website, it looked like something from out of Alien. I mean, even she said that her skin was about to burst, and she went on a specific diet, and she got rid of this tumor. I mean, she cured herself. There is absolutely no question about it. She can be done. It can be done, and she did that. Let me read this from the Associated Press science writer: "Genetic warning signs that Dolly the cloned sheep is aging prematurely raise questions not only about the safety of cloning entire animals, but about using cloned cells to help fight diseases." A new study suggests that animals copied from the DNA of adults show signs of wear on a molecular level equal to that of their older parents. In other words, in Dolly's case, she is three, but her genetic material is aging at the rate of the six-year-old sheep from which she was cloned. She may be susceptible to premature aging and disease. Actually, her creators have now determined that the caps on Dolly's DNA that regulate a cell's lifespan, called telomeres, are shorter than average. Isn't that interesting? That's almost like before the digital age arrived and we were able to copy music without loss that we can detect. It's kind of like, you know, copying from tape to tape, and you get a second generation or a second generation of video. And what this would appear to be saying is, well, what what what do you think it's saying?
+On my website, it looked like something from out of Alien.
+
+[02:54:08] Jeffrey Mishlove:  
+Mm.
+
+[02:54:08] Art Bell:  
+I mean, even she said that her skin was about to burst, and she went on a specific diet, and she got rid of this tumor. I mean, she cured herself. There is absolutely no question about it. She did.
+
+[02:54:22] Jeffrey Mishlove:  
+Can be done.
+
+[02:54:23] Art Bell:  
+It can be done, and she did that. Let me read this from the Associated Press science writer: "Genetic warning signs that Dolly the cloned sheep is aging prematurely raise questions not only about the safety of cloning entire animals, but about using cloned cells to help fight diseases." A new study suggests that animals copied from the DNA of adults show signs of wear on a molecular level equal to that of their older parents. In other words, in Dolly's case, she is three, but her genetic material is aging at the rate of the six-year-old sheep from which she was cloned. She may be susceptible to premature aging and disease. Actually, her creators have now determined that the caps on Dolly's DNA that regulate a cell's lifespan, called telomeres, are shorter than average. Isn't that interesting? That's almost like before the digital age arrived and we were able to copy music without loss that we can detect. It's kind of like, you know, copying from tape to tape, and you get a second generation or a second generation of video. And what this would appear to be saying is, well, what what what do you think it's saying?
 
 [02:56:02] Jeffrey Mishlove:  
 Well, it suggests to me that as we move forward in terms of our technological scientific development, particularly in the biological sciences, we're going to be making many mistakes along the way. It's a trial and error process, and probably there will be hundreds of false starts and mistakes made for every real gain that that has useful value.
@@ -2499,7 +2529,7 @@ Mm-hmm. Seems very reasonable. Then there better be time travelers, or how much 
 There are a number of paradoxes when it comes to time travel, and it sometimes has occurred to me that they're coming from the future because and they're coming to this point right now because we're at a very crucial juncture right now. We might care through carelessness or through lack of attention, lack of focus. We might destroy ourselves, and if we do that, then they won't even exist in the future.
 
 [03:11:00] Art Bell:  
-Maybe that's why we're not finding time travelers for proof positive. Isn't that a little worries?
+Maybe that's why we're not finding time travelers for proof positive. Isn't that a little worrisome?
 
 [03:11:07] Jeffrey Mishlove:  
 Well, or perhaps perhaps they're coming from a sort of alternate possible reality, and they need to come back here to help us to make sure that they get to exist and have a future.

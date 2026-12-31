@@ -3020,7 +3020,13 @@ They all started, James. They all started with just a dream.
 Yes.
 
 [02:12:52] Art Bell:  
-Like somebody sitting in traffic, you know, in LA. They started with a dream, just that way, you know. Somebody way back when said, "You know, I bet we could navigate through the air somehow."
+Like somebody sitting in traffic, you know, in LA.
+
+[02:12:55] James Cox:  
+Yeah.
+
+[02:12:55] Art Bell:  
+They started with a dream, just that way, you know. Somebody way back when said, "You know, I bet we could navigate through the air somehow."
 
 [02:13:04] James Cox:  
 But there is a resistance today that these pioneers did not have competition. The competition was the horse and buggy. Today I face a very heavily powerful forces that do not want me to succeed.

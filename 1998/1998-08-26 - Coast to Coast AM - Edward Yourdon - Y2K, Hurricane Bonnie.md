@@ -86,7 +86,25 @@ But in those days, I was teaching some advanced programming classes and trying t
 Yeah. Bad mistake. The next most important thing to ask you is one of the first questions that I ask Gary North, and think this is critical. If everybody gets really freaked out and concerned and scared, and they apply all of the resources they can muster, beginning now, will we finish in time?
 
 [00:16:50] Edward Yourdon:  
-According to the best software engineering so-called metrics gurus, the answer is no. No. There's a fellow by the name of Capers Jones, who's one of three or four people in the computer field whose entire career is keeping track of statistics about software and so on. And according to his work, and he's written a whole book on this, we went past the point of no return, so to speak, basically the beginning of this year. If at that point we had assigned roughly 80% to 85% of all the computer programmers available, yes, to work nonstop full time on this problem, right? We might have had a chance of finishing.
+According to the best software engineering so-called metrics gurus, the answer is no.
+
+[00:16:55] Art Bell:  
+No.
+
+[00:16:57] Edward Yourdon:  
+There's a fellow by the name of Capers Jones, who's one of three or four people in the computer field whose entire career is keeping track of statistics about software and so on. And according to his work, and he's written a whole book on this, we went past the point of no return, so to speak, basically the beginning of this year. If at that point we had assigned roughly 80% to 85% of all the computer programmers available,
+
+[00:17:25] Art Bell:  
+Yes.
+
+[00:17:25] Edward Yourdon:  
+To work nonstop full time on this problem,
+
+[00:17:28] Art Bell:  
+Right.
+
+[00:17:29] Edward Yourdon:  
+We might have had a chance of finishing.
 
 [00:17:31] Art Bell:  
 We didn't do that, though.
@@ -194,7 +212,13 @@ Telecommunication.
 That's right, phones. All right, one at a time. Power.
 
 [00:29:21] Edward Yourdon:  
-Well, the problem with power, and really most everything else, you start looking at, is that we're not talking about just one power company. Where again, you might imagine the Hollywood miracle through you know the combination of genius and extremely hard work and so on. Maybe they'd fix it. In the case of power, we're dealing with roughly 7,300 utility companies in the United States, right? Of which 108 are nuclear power plants, and of which zero, none whatsoever, are year 2000 compliant at the moment.
+Well, the problem with power, and really most everything else, you start looking at, is that we're not talking about just one power company. Where again, you might imagine the Hollywood miracle through you know the combination of genius and extremely hard work and so on. Maybe they'd fix it. In the case of power, we're dealing with roughly 7,300 utility companies in the United States,
+
+[00:29:45] Art Bell:  
+Right.
+
+[00:29:46] Edward Yourdon:  
+Of which 108 are nuclear power plants, and of which zero, none whatsoever, are year 2000 compliant at the moment.
 
 [00:29:52] Art Bell:  
 What? Now, how about the now? Surely you would think the Atomic Energy Commission would have had the nuclear plants definitely Y2K compliant. Well, above and beyond all else.
@@ -338,7 +362,7 @@ Power spikes.
 Yep. Yep.
 
 [00:41:49] Edward Yourdon:  
-So I mean, it's something we've already had experience with. And again, if you have that kind of instability in the power grid of regional There's bound to be some aftereffects as things start coming back online again.
+So I mean, it's something we've already had experience with. And again, if you have that kind of instability in the power grid of regional blackouts, there's bound to be some aftereffects as things start coming back online again.
 
 [00:42:06] Art Bell:  
 It's going to be a big celebration, you know, that night going into January 1st, and big celebration. And it sounds to me like people are going to wake up with more than one headache.
@@ -797,7 +821,13 @@ Add all that up, you've got somewhere between 1,000 and 8,000 different specific
 Right.
 
 [01:21:56] Edward Yourdon:  
-So, for any one person to say with one sweeping answer, yes, all 8,000 different kinds of cars on the road are going to work, you either got to be very very smart or pretty glib. So the serious point here is that's a question that ought to be aimed at your auto company, not at a guy who happens to have read a book, written a book, and you all you want to get it in writing. You don't want it from your salesman. You want it from a vice president or officer of the company. Then you want to think about what kind of a priori assumptions you're going to make about the truthfulness of the answer you get. Another very interesting thing about American culture is that we automatically assume that people are innocent until proven guilty. I know, and maybe we're going to have to rethink that assumption for year 2000. You know, frankly, you probably don't want to trust the car salesman because he's got a vested interest in giving you the answer that you want to hear.
+So, for any one person to say with one sweeping answer, yes, all 8,000 different kinds of cars on the road are going to work, you either got to be very very smart or pretty glib. So the serious point here is that's a question that ought to be aimed at your auto company, not at a guy who happens to have read a book, written a book, and you all you want to get it in writing. You don't want it from your salesman. You want it from a vice president or officer of the company. Then you want to think about what kind of a priori assumptions you're going to make about the truthfulness of the answer you get. Another very interesting thing about American culture is that we automatically assume that people are innocent until proven guilty.
+
+[01:22:36] Art Bell:  
+Yeah, I know.
+
+[01:22:37] Edward Yourdon:  
+And maybe we're going to have to rethink that assumption for year 2000. You know, frankly, you probably don't want to trust the car salesman because he's got a vested interest in giving you the answer that you want to hear.
 
 [01:22:49] Art Bell:  
 I don't even trust him when I'm buying a car.
@@ -974,7 +1004,13 @@ Well, I think if there are problems, they're going to predate November 2000. I m
 That was my next question.
 
 [01:38:48] Edward Yourdon:  
-But in back to the election thing, you know, we haven't been running computerized tabulating and so on all that long, and I think if there were serious problems during the first six months or so of 2000, and we were still going to have a normal election, I have a feeling we could go back to the old manual clunkers that we've been using for a long time. You might not have the TV studios being able to make their predictions as easily as they can now, but if they're on the air, if they're on the air, right?
+But in back to the election thing, you know, we haven't been running computerized tabulating and so on all that long, and I think if there were serious problems during the first six months or so of 2000, and we were still going to have a normal election, I have a feeling we could go back to the old manual clunkers that we've been using for a long time. You might not have the TV studios being able to make their predictions as easily as they can now, but-
+
+[01:39:22] Art Bell:  
+If they're on the air.
+
+[01:39:23] Edward Yourdon:  
+If they're on the air, right.
 
 [01:39:26] Art Bell:  
 You know. Okay. Now, sort of an ultimate government question. You mentioned that President Clinton did indeed make a pretty much unnoticed speech or comments, a set of comments about Y2K. Is there a time? Do you think? And this is speculative, of course, but is there a time when the government, surely the NSA and you know agencies like that, they're aware of what could happen and was probably going to happen, and they're going to at some point push on the politicians, and at some point there's going to have to be a more dramatic speech or announcement by whoever's in charge, President Clinton, whoever, to the nation about this, isn't there? And when is that likely to come? Do you think?
@@ -1535,7 +1571,13 @@ With billions of lines of code to be scrubbed.
 One other question: Southwestern Bell and its subsidiaries, including Nevada Bell, Art, are using the 60/40 approach to their correction. Their system will begin recognizing the digits zero through 59 as belonging year 2000 and 60 through 99 is belonging to the year 1900.
 
 [02:21:52] Edward Yourdon:  
-Oh. Well, that's a common strategy. I mean, the particular choice of numbers varies a lot, but the fundamental strategy is known as windowing. The whole point is that if you've only got two digits, then you can only deal with 100 years. But you can think of it as a window that looks into some arbitrary period between 1900 and 2099. The problem is not so much what Southwest Bell is doing with its own computer systems. You know that might work perfectly fine. The real problem is that if they have to exchange data with anybody else, you have to have compatible windows or some reasonably intelligent so-called bridge programs that can translate your windows into my windows without causing any trouble. That's where the problem is. The reason we're doing this windowing approach, by the way, is that in addition to fixing all the computer programs, which is hard enough, you've also got to make fixes in some cases to the database information. Right. You know, a phone company's got billing records going back umpti-umpti years, and if you decide to expand the dates to a full four digits, then you have to go and expand all the dates in your database records, which is logistically impossible for most of these big companies. They just can't do it. It's too late.
+Oh. Well, that's a common strategy. I mean, the particular choice of numbers varies a lot, but the fundamental strategy is known as windowing. The whole point is that if you've only got two digits, then you can only deal with 100 years. But you can think of it as a window that looks into some arbitrary period between 1900 and 2099. The problem is not so much what Southwest Bell is doing with its own computer systems. You know that might work perfectly fine. The real problem is that if they have to exchange data with anybody else, you have to have compatible windows or some reasonably intelligent so-called bridge programs that can translate your windows into my windows without causing any trouble. That's where the problem is. The reason we're doing this windowing approach, by the way, is that in addition to fixing all the computer programs, which is hard enough, you've also got to make fixes in some cases to the database information.
+
+[02:22:53] Caller 5 (Marcia):  
+Right.
+
+[02:22:53] Edward Yourdon:  
+You know, a phone company's got billing records going back umpti-umpti years, and if you decide to expand the dates to a full four digits, then you have to go and expand all the dates in your database records, which is logistically impossible for most of these big companies. They just can't do it. It's too late.
 
 [02:23:10] Art Bell:  
 Okay, Marcia.
@@ -1595,7 +1637,13 @@ Oh, it's something I didn't know. See?
 No, they lousy. They come out black, and you can't really see them. So send me a picture in the mail.
 
 [02:25:21] Caller 7 (Joe):  
-Well, God bless you, and I hope you call because you're the only one of the few less decent man. Oh, one thing, Ed, I spoke to my Radio Shack. Oh, sorry, I spoke to a Radio Shack owner, and she says, "I don't care about Y2K. I'll just go in the woods. I'll drink out of my pool. I'm serious. These people are sick up here. We have sick society. They don't care one bit."
+Well, God bless you, and I hope you call because you're the only one of the few less decent man. Oh, one thing, Ed, I spoke to my Radio Shack. Oh, sorry, I spoke to a
+
+[02:25:30] Art Bell:  
+That's all right.
+
+[02:25:31] Caller 7 (Joe):  
+Radio Shack owner, and she says, "I don't care about Y2K. I'll just go in the woods. I'll drink out of my pool." I'm serious. These people are sick up here. We have sick society. They don't care one bit.
 
 [02:25:42] Art Bell:  
 Yeah. Thank you. We're we are kind of a strange. Americans are kind of a strange breed. And in that, it's like we've always been people who say there is nothing that we can't do. No emergency, no crisis, we can't meet if we apply ourselves to it. Except apparently this one.

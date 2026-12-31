@@ -59,13 +59,19 @@ You say you were in the Navy?
 Yes, sir.
 
 [00:16:07] Art Bell:  
-Huh. I'm not sure how it applies to being out at sea, but I can tell you from the time I had the Far East, Vietnam, Okinawa, the Philippines, that when you're in a war zone, buddy, and they tell you you're going home on a certain date, you're counting the hours.
+Huh. I'm not sure how it applies to being out at sea, but I can tell you from the time I had the Far East, Vietnam, Okinawa, the Philippines -
+
+[00:16:18] Caller 2 (Jason):  
+Yes, sir.
+
+[00:16:18] Art Bell:  
+That when you're in a war zone, buddy, and they tell you you're going home on a certain date, you're counting the hours.
 
 [00:16:24] Caller 2 (Jason):  
-No, I have no doubt. So that they're definitely counting down to the time that they get to come home and see their families. But I don't think it's in a negative way if they get asked to stay, especially with the grad.
+No, I have no doubt, sir, that they're definitely counting down to the time that they get to come home and see their families. But I don't think it's in a negative way if they get asked to stay, especially with the gravity -
 
 [00:16:35] Art Bell:  
-It sucks. It completely sucks. Any response?
+Oh, hogwash! It sucks. It completely sucks. Any response?
 
 [00:16:45] Caller 2 (Jason):  
 Well, I don't disagree with the premise. You know that you say that it's not a definitely not a happy thing or not a positive thing. But I mean, they know that they're in the military, and they also know that they signed up in the very beginning for a certain reason.
@@ -236,7 +242,7 @@ Who said that?
 Well, an American who had joined up with Al Qaeda recently said that in something that Al Jazeera broadcast, and then went worldwide. So I'm sorry you missed it, but it's actually in the Quran, or they claim it's in the Quran.
 
 [00:25:11] Caller 5 (Brenda):  
-Well, now there's two Korans. I mean, there's the original, and there's a something that somebody else wrote.
+Well, now there's two Korans. I mean, there's the original, and there's a something that somebody else wrote. I mean -
 
 [00:25:18] Art Bell:  
 Something that somebody else wrote.
@@ -245,7 +251,19 @@ Something that somebody else wrote.
 Yeah, somebody had redone it, and the real Koran. They even had this on the Christian radio station or TV station that they said the original Koran said it's a peaceful religion, and this other one that this other guy was supposed to have redone it. This is the one that's radical.
 
 [00:25:36] Art Bell:  
-Okay, well, at any rate, it is indeed the radicals that interpret it that way, and they really do believe we should convert or die, Brenda. That's not much of a choice.
+Okay, well, at any rate, it is indeed the radicals that interpret it -
+
+[00:25:40] Caller 5 (Brenda):  
+Yeah.
+
+[00:25:40] Art Bell:  
+That way, and they -
+
+[00:25:42] Caller 5 (Brenda):  
+Yeah.
+
+[00:25:42] Art Bell:  
+Really do believe we should convert or die, Brenda. That's not much of a choice.
 
 [00:25:45] Caller 5 (Brenda):  
 Yeah. Well, the thing is, I mean, how many really are there of the radicals?
@@ -254,7 +272,7 @@ Yeah. Well, the thing is, I mean, how many really are there of the radicals?
 Fewer and fewer every day. The way it looks.
 
 [00:25:54] Caller 5 (Brenda):  
-Oh well, I wish they're coming into all of this. It's really sickening that you know this world can't have love and peace on this earth instead of all this fighting.
+Oh well, I wish there could come an end to all of this. It's really sickening that you know this world can't have love and peace on this earth instead of all this fighting.
 
 [00:26:03] Art Bell:  
 I couldn't agree with you more, Brenda. It's such a waste of everything.
@@ -326,16 +344,22 @@ I know it was. It was spellbinding.
 It was, and so yes, I'm sure I'll have him on again. I mean, we really did hear the story in wonderful detail. I'm not sure what else could be said, but I'll look into it.
 
 [00:28:26] Caller 6 (Jerry):  
-Okay, yeah, there were some things you were going to ask him, but the time went so fast. You know you didn't even get a chance to.
+Okay, yeah, there were some things you were going to ask him, but the time went so fast. You know you didn't even get a chance to -
 
 [00:28:33] Art Bell:  
-You know, if you recall, I went -
+Well, if you recall, I went -
 
-[00:28:35] Caller 6 (Jerry):  
-Yeah.
+[00:28:33] Caller 6 (Jerry):  
+You know, ask him everything you wanted to.
 
 [00:28:35] Art Bell:  
-If you recall, I went an extra hour with that interview. So let me see what I can do, buddy.
+Yeah, if you recall, I went an extra hour with that interview.
+
+[00:28:37] Caller 6 (Jerry):  
+Right.
+
+[00:28:38] Art Bell:  
+So let me see what I can do, buddy.
 
 [00:28:41] Caller 6 (Jerry):  
 Okay, well, thanks a lot.
@@ -347,7 +371,7 @@ All right, see you later. He was one heck of an interview. There's no question a
 Hi, Art.
 
 [00:28:54] Art Bell:  
-Hi.
+Hi. Yes.
 
 [00:28:54] Caller 7 (Pete):  
 Good to talk to you again. Welcome back.

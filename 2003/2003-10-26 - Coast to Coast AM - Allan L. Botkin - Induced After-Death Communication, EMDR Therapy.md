@@ -506,7 +506,13 @@ Moody, you're an honorary police chief there, aren't you?
 I am on the police commission.
 
 [00:38:32] Art Bell:  
-On the police commission there, uh huh. Right. You said you had some theories. You want to air any of them?
+On the police commission there, uh huh.
+
+[00:38:34] Caller 7 (Moody):  
+Right.
+
+[00:38:35] Art Bell:  
+You said you had some theories. You want to air any of them?
 
 [00:38:39] Caller 7 (Moody):  
 I don't mind. I did an overlay. I looked. I played with the computer and just started to list and look at sites.
@@ -611,7 +617,13 @@ It certainly isn't. I didn't intend to end up where I'm at with it today. I real
 Sure.
 
 [00:46:56] Allan L. Botkin:  
-And these guys are were all combat veterans who suffered severe and traumatic losses. And for years, I worked for about 20 years on the PTSD unit. And for the first 10 or so, we really struggled, and life was difficult because once these guys got in touch with their traumatic memories, which we encouraged them to do, that really brought back their experiences in full. Yes, and it was a very long, painful kind of work we were doing.
+And these guys are were all combat veterans who suffered severe and traumatic losses. And for years, I worked for about 20 years on the PTSD unit. And for the first 10 or so, we really struggled, and life was difficult because once these guys got in touch with their traumatic memories, which we encouraged them to do, that really brought back their experiences in full.
+
+[00:47:25] Art Bell:  
+Yes.
+
+[00:47:25] Allan L. Botkin:  
+And it was a very long, painful kind of work we were doing.
 
 [00:47:30] Art Bell:  
 With regard to the human mind, Doctor, I too was in Vietnam.
@@ -920,10 +932,10 @@ They're wide awake.
 We're using that part of the brain. I believe that operates when we're dreaming, but we're using it while they're wide awake.
 
 [01:09:59] Art Bell:  
-And you're having you're instructing them how you're saying I want you to start looking left and right rapidly. Or yeah,
+And you're having you're instructing them how you're saying I want you to start looking left and right rapidly. Or-
 
 [01:10:04] Allan L. Botkin:  
-I well, there are different ways of doing it. I have them either follow my hand or something I move in front of their face, and so their eyes are shifting rhythmically.
+Yeah, I, well, there are different ways of doing it. I have them either follow my hand or something I move in front of their face, and so their eyes are shifting rhythmically.
 
 [01:10:16] Art Bell:  
 This is then
@@ -1232,7 +1244,13 @@ Yes.
 Yeah.
 
 [01:32:40] Caller 9 (Jimmy):  
-Okay. Mila. And I was having the nightmares every night. You wake up in a cold sweat, and
+Okay. My Lai.
+
+[01:32:42] Art Bell:  
+Yeah.
+
+[01:32:42] Caller 9 (Jimmy):  
+And I was having the nightmares every night. You wake up in a cold sweat, and
 
 [01:32:51] Art Bell:  
 Yeah,
@@ -1262,7 +1280,7 @@ It's just that clear.
 But so you went to Doctor Botkin, and obviously something happened you didn't expect.
 
 [01:33:21] Caller 9 (Jimmy):  
-Yes, it did. The incident that happened when I was in Vietnam in Mila, I was standing on a berm, and there were some choppers flew in. Now outside the berm and outside our wire and claymores was a place called Booby Trap City. We knew booby traps was everywhere, just everywhere, and evidently there was wrong coordinates given to these Marines. They got helicoptered in. Four of them jumped out of the helicopter and hit mines. Okay, I stood there. I was waving. Everybody was waving to them. Don't jump! Don't jump! Don't jump! But there was nothing we could do. That lives in my mind every night. Every night, I could see it. I could see the explosion. You could see the body parts fly everywhere. Okay, and Doctor Botkin gave me eye movement.
+Yes, it did. The incident that happened when I was in Vietnam in My Lai, I was standing on a berm, and there were some choppers flew in. Now outside the berm and outside our wire and claymores was a place called Booby Trap City. We knew booby traps was everywhere, just everywhere, and evidently there was wrong coordinates given to these Marines. They got helicoptered in. Four of them jumped out of the helicopter and hit mines. Okay, I stood there. I was waving. Everybody was waving to them. Don't jump! Don't jump! Don't jump! But there was nothing we could do. That lives in my mind every night. Every night, I could see it. I could see the explosion. You could see the body parts fly everywhere. Okay, and Doctor Botkin gave me eye movement.
 
 [01:34:20] Art Bell:  
 Yes,
@@ -1979,7 +1997,13 @@ The ADC itself, like I say, they're always positive, at least so far. Out of the
 I'm trying to get a grasp on that. On the one hand, the experience itself is virtually never bad. You said, but misguided, the procedure could take a person into a very apparently bad place.
 
 [02:21:55] Allan L. Botkin:  
-Well, not a bad. It wouldn't be a bad ADC, I believe, but it would take you to a place of maybe like past childhood trauma or something that you never resolved and just kind of put away. Yeah, it wouldn't be a bad ADC, but it could lead to a bad experience in other ways. And it would, you know, my first as a psychologist.
+Well, not a bad. It wouldn't be a bad ADC, I believe, but it would take you to a place of maybe like past childhood trauma or something that you never resolved and just kind of put away.
+
+[02:22:09] Art Bell:  
+Yes.
+
+[02:22:09] Allan L. Botkin:  
+It wouldn't be a bad ADC, but it could lead to a bad experience in other ways. And it would, you know, my first as a psychologist.
 
 [02:22:17] Art Bell:  
 In what other ways?
@@ -1987,8 +2011,8 @@ In what other ways?
 [02:22:18] Allan L. Botkin:  
 My first, you know, ethical responsibility is don't cause harm.
 
-[02:22:23] Art Bell:  
-Yes, I understand. In what ways might it turn out poorly? Give me one to imagine, so I can understand.
+[02:22:22] Art Bell:  
+Yes. Yes, I understand. In what ways might it turn out poorly? Give me one to imagine, so I can understand.
 
 [02:22:29] Allan L. Botkin:  
 Okay. Let's say I have a patient, or there's a person who was physically abused as a child.

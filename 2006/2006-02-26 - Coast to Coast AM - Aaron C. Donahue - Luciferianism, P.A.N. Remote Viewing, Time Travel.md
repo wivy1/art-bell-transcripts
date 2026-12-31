@@ -1112,7 +1112,13 @@ There'll be many born. So many that they will eventually be the status quo for t
 Wow. All right. Again, I'm still not grasping. I understand how you look at a past event historically with remote viewing. I don't understand the real difference. For example, with this machine, would you be able to manipulate anything at all that happened in the past?
 
 [01:21:44] Aaron C. Donahue:  
-Only in another universe. There are multiple universes that occur simultaneously. The universe that you're in now, you're stuck in this timeline. You've got to deal with the choices that you make now. That's why profit in this timeline is so important. In other words, these multiple universes become aligned finally, not perfectly, but we'll be able to communicate them with stability. We can't do that now because everything is different. Yet at the same time, everything is the same. There are multiple universes happening all at the same time. Physics is about ready to answer that very question. I'm not a physics expert, but I do know enough about physics.
+Only in another universe. There are multiple universes that occur simultaneously. The universe that you're in now, you're stuck in this timeline. You've got to deal with the choices that you make now. That's why a prophet in this timeline is so important. In other words, these multiple universes become aligned finally.
+
+[01:22:02] Art Bell:  
+Oh.
+
+[01:22:02] Aaron C. Donahue:  
+Not perfectly, but we'll be able to communicate them with stability. We can't do that now because everything is different. Yet at the same time, everything is the same. There are multiple universes happening all at the same time. Physics is about ready to answer that very question. I'm not a physics expert, but I do know enough about physics.
 
 [01:22:18] Art Bell:  
 They are indeed getting close, and I had a world-class physicist on last night, and she indicated that it may be true that gravity waves penetrate as though they were not there, the various universes, and so that our final detection or our first detection of another universe may come from detection of gravity waves.

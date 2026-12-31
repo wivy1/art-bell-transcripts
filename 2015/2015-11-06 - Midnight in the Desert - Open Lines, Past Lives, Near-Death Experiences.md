@@ -510,7 +510,7 @@ And of course, she was the only cow in the village, so I gave her her milk and h
 There's tragedy, and then there's this call. I mean, my God, that's awful.
 
 [00:34:43] Caller 6 (Undead Quake Guy):  
-It just cacked right on the barnyard floor. So that that witch, I just don't know. I really think you should give her a pass. But onto something a little more extraterrestrial.
+It just cacked right on the barnyard floor. So that that witch, I just don't know, Art. I really think you should give her a pass. But onto something a little more extraterrestrial.
 
 [00:34:53] Art Bell:  
 Yes.

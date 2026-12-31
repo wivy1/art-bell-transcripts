@@ -364,10 +364,22 @@ Right.
 But anything that he had before he married her, she's not entitled to. Only money's gained after they were married.
 
 [00:38:34] Art Bell:  
-Bearing in mind he's a billionaire, was a billionaire. That could still be a lot.
+Bearing in mind he's a billionaire, was a billionaire. That could still be a lot of money.
 
 [00:38:38] Caller 6:  
-You can imagine the money that's been a you know that's just in interest in investments that he gained since he's been married to her. So she is entitled to half of that.
+You can imagine the money that's been, you know, that's just in interest-
+
+[00:38:42] Art Bell:  
+Absolutely.
+
+[00:38:42] Caller 6:  
+In investments that he gained-
+
+[00:38:43] Art Bell:  
+Absolutely. Sure.
+
+[00:38:44] Caller 6:  
+Since he's been married to her. So she is entitled to half of that.
 
 [00:38:49] Art Bell:  
 Where are you in Texas?
@@ -1179,7 +1191,7 @@ Well, looking at daytime TV, it's possible.
 That's just one thought to ponder.
 
 [01:28:20] Art Bell:  
-Thank you, sir. Maybe, maybe the whole O.J. trial is not of this earth. Advice to a new father. Advice to a - no, I don't have any. I really don't have any. I'm no Doctor Spock. Maybe closer to the one with the pointed ears and the one that used to tell you how to raise children. I don't have any advice, except follow your heart. That's all you can do. So I'm sorry. I hope that doesn't disappoint you. I really don't have any advice.
+Thank you, sir. Maybe, maybe the whole O.J. trial is not of this earth. Advice to a new father. Hmm. No. No, I don't have any. I really don't have any. I'm no Doctor Spock. Maybe closer to the one with the pointed ears and the one that used to tell you how to raise children. I don't have any advice, except follow your heart. That's all you can do. So I'm sorry. I hope that doesn't disappoint you. I really don't have any advice.
 
 Somebody writes to me here and says I live with this Seattle Space Needle only a half mile from my front window. It has not been painted to look like the Wheel of Fortune. At night, the Space Needle looks like just like the flying saucer in the movie Close Encounters of the Third Kind, boy, it does. It's incredible.
 
@@ -1289,8 +1301,14 @@ Yeah, but I think
 [01:34:44] Art Bell:  
 And people like you would be the Mad Maxes.
 
-[01:34:46] Caller 15 (Charlie):  
-Yeah, that's something to think about, isn't it?
+[01:34:48] Caller 15 (Charlie):  
+Yeah.
+
+[01:34:48] Art Bell:  
+Yeah.
+
+[01:34:49] Caller 15 (Charlie):  
+That's something to think about, isn't it?
 
 [01:34:50] Art Bell:  
 Yes, it is. Good morning. East of the Rockies, you're on the air.
@@ -3068,7 +3086,7 @@ Well, I do. I do. It could be.
 Why waste your time with such silliness and such superstition?
 
 [03:03:47] Art Bell:  
-Well, that's fine say until you get meet a leprechaun.
+Well, that's fine to say until you get a- meet a leprechaun.
 
 [03:03:51] Caller 41 (Aaron):  
 I cannot disprove the existence of any god, but as Bertrand Russell once said, neither can I disprove the existence of Zeus or any of the other myriad of deities in ancient Greece or in ancient Rome.

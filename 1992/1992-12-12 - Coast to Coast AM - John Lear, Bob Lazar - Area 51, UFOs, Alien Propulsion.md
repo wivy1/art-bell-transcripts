@@ -914,7 +914,13 @@ KDWN Las Vegas.
 [01:29:25] Art Bell:  
 Good morning again from Las Vegas. You're listening to the CBC and BRN networks. I'm Art Bell with John Lear, and we're going to continue through the night with some pretty strange stuff. If you're frightened by all this sort of thing, turn your radio off. Don't expose yourself to something that would be harmful to you personally. For the rest of you with strong constitutions, let's continue.
 
-Good morning again, John. Let's cover what we were going to. We'll get to the naval aviators. Okay. But the lasting effects, and I was telling you about the fellow with the returning red marks that I think was on Sightings-a very convincing case. How many people have physical effects that endure?
+Good morning again, John. Let's cover what we were going to. We'll get to the naval aviators.
+
+[01:29:58] John Lear:  
+Okay.
+
+[01:29:59] Art Bell:  
+But the lasting effects, and I was telling you about the fellow with the returning red marks that I think was on Sightings-a very convincing case. How many people have physical effects that endure?
 
 [01:30:11] John Lear:  
 Well, I don't know. What you mean in percentage-wise?
@@ -1068,7 +1074,13 @@ There's a lot of questions. People aren't sure whether they're going to turn up 
 The wedding itself is taking place in Scotland because the Church of England forbids divorced people remarrying in the church. This is 42-year-old Princess Anne's second marriage. The groom is 37-year-old Navy Commander Timothy Laurence. Also, rumor has it the recently separated Princess of Wales has decided to skip her sister.
 
 [01:39:45] Art Bell:  
-1-800-638-1066. Or Good Times Travel. The agent here for Princess Cruise Lines. Love boat, it is. You know, can be reached at 878-8900, 878-8900. And back we go to John Lear. John, good morning again. All right, how you doing? Yup, for a few phone calls.
+1-800-638-1066. Or Good Times Travel. The agent here for Princess Cruise Lines. Love boat, it is. You know, can be reached at 878-8900, 878-8900. And back we go to John Lear. John, good morning again.
+
+[01:40:08] John Lear:  
+Hey, Art, how you doing?
+
+[01:40:09] Art Bell:  
+You up for a few phone calls?
 
 [01:40:11] John Lear:  
 Ah, you bet.
@@ -2954,16 +2966,25 @@ From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 Good morning, and welcome back to the show-the one you waited for and have certainly received this morning. If you want a copy of this show, you want a copy of this show. I really know already that I'm about to save myself a whole lot of trouble because everybody will be calling up saying my tape recorder wouldn't work. If you want a copy of this show or any other show that we do here, are you ready to write? You have your pencil. Oh, I hope so. Please write this number down. Please don't call all over the place asking for this number, because this is the only place you can get it. If you want a copy of this show, you can get it by calling right now or anytime. Area code 702-873-3821, 3821. Let me give that again. For a copy of this show or any other that we've done, you can call right now. Area code 702-873-3821. Having done that carefully, I know a lot of you still missed it, and we'll want that number. Oh well. Good morning again, John.
 
 [03:42:41] John Lear:  
-All right, how you doing?
+Art, how you doing?
 
 [03:42:42] Art Bell:  
 Fine. Let us now continue. Wildcard line three, you're on the air, Coast to Coast AM with John Lear and Art Bell. Good morning.
 
 [03:42:50] Caller 33:  
-Yes, I'm sorry. Good morning, Art. Good morning, Mr. Lear. Sure. May I communicate with you, Mr. Lear? I'll write to you through Art Bell.
+Yes, I'm sorry. Good morning, Art. Good morning, Mr. Lear.
 
-[03:43:00] John Lear:  
-Sure. Sure, absolutely.
+[03:42:54] John Lear:  
+Good morning.
+
+[03:42:55] Caller 33:  
+May I communicate with you, Mr. Lear? I'll write to you through Art Bell.
+
+[03:42:59] John Lear:  
+Sure.
+
+[03:43:00] Art Bell:  
+Sure, absolutely.
 
 [03:43:02] Caller 33:  
 All right. I will ask you, rather than take up time. Something happened with a recurrence that I was not into ufology, totally out of context and convincing enough that it left all of us an irreparable memory with me. Was there at any time a colony of aliens on Earth, who later found the atmosphere to be hostile and minimal to them. But would they ever come back and say there were remaining descendants of that colony? They could no longer stay. The atmosphere was said being hostile.
@@ -3446,18 +3467,22 @@ Thank you, John. We're out of time, so look.
 Okay.
 
 [04:07:04] Art Bell:  
-Do you have one last comment?
+My friend, I-
 
-[04:07:06] John Lear:  
+[04:07:04] John Lear:  
+Do I get one last comment?
+
+[04:07:06] Art Bell:  
 Yeah, one last comment.
 
+[04:07:07] John Lear:  
 Okay. Even if you planted rye for the winter, be sure and fertilize every six weeks, about 5 pounds per thousand, and be sure and water early so that the lawn has a chance to dry in case there's a freeze at night.
 
 [04:07:18] Art Bell:  
 And please don't forget my suggestion about the disc lighted on your lawn. John, it's as always. It's been a great pleasure. Thank you for attracting, like magnetism or gravity or something. You brought Bob Lazar to us, and that was something else.
 
 [04:07:36] John Lear:  
-Okay, thanks, Larry.
+Okay, thanks, Art.
 
 [04:07:37] Art Bell:  
 It was a pleasure. We'll do it again, John.

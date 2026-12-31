@@ -2464,7 +2464,25 @@ And he asked me what my handle was, and I was sitting there trying to think of a
 Yeah,
 
 [03:05:47] Caller 31 (Nate):  
-He asked the question, and the only thing I blurted out my mouth was Ghost Rider. I'm sitting, banging my head on the walkie-talkie, going, "Gee, that was original." But anyways, he was kind of had this weird. Oh yeah, he bought it. He had a weird look on his face the next morning, and everybody at the truck stop has pretty much heard the song Phantom 309. And they, you know, truck drivers talk, so we just kind of ran with it. Well, that was the whole bit there. The odd thing I saw was ironically in Utah. Yes, right turn right here, and he. Mile marker 56 on Interstate 80. It wasn't exactly dark, but it wasn't light out. It was good dusk, and I saw it was on the southbound side of the interstate, and there was an orb that lit up. It's about a mile off of the road, probably about 200, 300 feet above the ground, and you could see around the orb. You can see behind it.
+He asked the question, and the only thing I blurted out my mouth was Ghost Rider. I'm sitting, banging my head on the walkie-talkie, going, "Gee, that was original." But anyways, he was kind of had this weird-
+
+[03:05:58] Art Bell:  
+He bought it?
+
+[03:06:00] Caller 31 (Nate):  
+Oh yeah, he bought it.
+
+[03:06:01] Art Bell:  
+Yeah.
+
+[03:06:01] Caller 31 (Nate):  
+He had a weird look on his face the next morning, and everybody at the truck stop has pretty much heard the song Phantom 309. And they, you know, truck drivers talk, so we just kind of ran with it. Well, that was the whole bit there. The odd thing I saw was ironically in Utah. Yes, right turn. Turn right here. And he- at mile marker 56 on Interstate 80. It wasn't exactly dark, but it wasn't light out. It was good dusk.
+
+[03:06:32] Art Bell:  
+Gotcha.
+
+[03:06:32] Caller 31 (Nate):  
+And I saw it was on the southbound side of the interstate, and there was an orb that lit up. It's about a mile off of the road, probably about 200, 300 feet above the ground, and you could see around the orb. You can see behind it, all around it.
 
 [03:06:46] Art Bell:  
 Okay, you got to hurry. We're running out of time.

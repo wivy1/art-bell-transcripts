@@ -467,7 +467,13 @@ That's correct.
 So we're going to see as the ice is melting, and it is, and they've shown that in satellite photos.
 
 [00:42:52] Art Bell:  
-Have you seen the satellite photographs, Chip, of the North Pole, for example?
+Have you seen the satellite photographs -
+
+[00:42:54] Charles Proser:  
+Yeah.
+
+[00:42:55] Art Bell:  
+Chip, of the North Pole, for example?
 
 [00:42:57] Charles Proser:  
 North Pole and the South Pole.
@@ -2063,7 +2069,7 @@ I think that we are hearing a lot about some of the oil finds that they're makin
 Yeah, but I don't know that that necessarily relates or is a good analogy for oil at all. You know, I hope there is more gold there, and there may be more in Alaska, but I have not heard about many new ANWRs or many new discoveries. All of you ask yourself the same question: Do you remember when you were young and you were hearing about all the new discoveries? We're not hearing about new discoveries at the same rate that we once were, are we? Mm. Wildcard line. You're on the air with Chip Proser. Hi.
 
 [02:24:05] Caller 15:  
-Hey. Hi, Eric. How you doing?
+Hey. Hi, Art. How you doing?
 
 [02:24:07] Art Bell:  
 Okay.
@@ -2084,7 +2090,13 @@ Well, I think we would have heard about that too.
 Well, I can imagine, for example, nano drills, but that's not the question at all. The question is whether the resource will continue to be there in abundance to drill for economically, and I think there's an awful lot of evidence to indicate that the answer is no. East of the Rockies, you're on the air with Chip Proser. Hi.
 
 [02:25:39] Caller 16:  
-Yes. Hi, Art. Hi, Chip. Hi. Hello. Anyway, I was wondering. Maybe this question has already been answered, but the cost of oxygen because it would take quite a bit of oxygen, I imagine.
+Yes. Hi, Art. Hi, Chip. Hi.
+
+[02:25:42] Art Bell:  
+Hello.
+
+[02:25:44] Caller 16:  
+Anyway, I was wondering. Maybe this question has already been answered, but the cost of oxygen because it would take quite a bit of oxygen, I imagine.
 
 [02:25:56] Art Bell:  
 Are you talking about to go to the moon, sir?
@@ -2140,8 +2152,8 @@ Work in the mirror?
 [02:27:13] Caller 17:  
 The area M3 is quadrant lot number 187. Okay, it's approximately 1,777.58 acres.
 
-[02:27:24] Art Bell:  
-Yes, I shouldn't laugh. I -
+[02:27:21] Art Bell:  
+Sorry. I'm sorry. Yes, I shouldn't laugh. I -
 
 [02:27:25] Caller 17:  
 It's a Sercas, S-E-R-C-A-S.
@@ -2150,7 +2162,19 @@ It's a Sercas, S-E-R-C-A-S.
 Yes, what did you pay for this five?
 
 [02:27:31] Caller 17:  
-Oh, it was like 40 bucks. The weirdest thing was that he was in Rio Vista when he was doing this. When I saw him, I was on my way to take my instrument rating, and I lost a mag on the plane I was flying. And Rio Vista was like right there. It's like, I guess I'm landing at Rio Vista today.
+Oh, it was like 40 bucks. The weirdest thing was that -
+
+[02:27:34] Art Bell:  
+40 bucks.
+
+[02:27:34] Caller 17:  
+He was in Rio Vista when he was doing this.
+
+[02:27:37] Art Bell:  
+Uh-huh.
+
+[02:27:37] Caller 17:  
+When I saw him, I was on my way to take my instrument rating, and I lost a mag on the plane I was flying. And Rio Vista was like right there. It's like, I guess I'm landing at Rio Vista today.
 
 [02:27:48] Art Bell:  
 I see. All right. Well, and there you met the salesman and acquired your Moon real estate. Incredible. East of the Rockies, you're on the air with Chip Proser. Hi.

@@ -1412,7 +1412,13 @@ Because your website is down for the count.
 I could be overwhelmed.
 
 [01:49:15] Art Bell:  
-Overwhelmed, yes. We've killed more than our share, so it looks like we put another notch on the keyboard. Okay, very good. Let's move and take a few calls. East of the Rockies, you're on the air with Major Ed Dames. Good morning.
+Overwhelmed, yes. We've killed more than our share.
+
+[01:49:18] Edward A. Dames:  
+Uh-huh.
+
+[01:49:19] Art Bell:  
+So it looks like we put another notch on the keyboard. Okay, very good. Let's move and take a few calls. East of the Rockies, you're on the air with Major Ed Dames. Good morning.
 
 [01:49:30] Caller 11 (Odessa):  
 Good morning.
@@ -1580,10 +1586,10 @@ All right. Wildcard line. You're on the air with Major Ed Dames. Good morning.
 Yes, I had a question about the wreckage of the WTC. I don't know if you've even talked about this, but the part of the building that was left standing looks very, very much like the Roman Colosseum.
 
 [01:55:03] Art Bell:  
-It does
+It does, actually.
 
 [01:55:04] Caller 14:  
-Actually, and I wonder if there's any kind of if that makes you think of why is that? Is that possibly because I mean, America's always been compared to Rome. The Colosseum in Rome was where Rome gladiators fought. The World Trade Center is where our financial gladiators fought.
+And I wonder if there's any kind of if that makes you think of why is that? Is that possibly because I mean, America's always been compared to Rome. The Colosseum in Rome was where Rome gladiators fought. The World Trade Center is where our financial gladiators fought.
 
 [01:55:25] Art Bell:  
 Actually, now, sir, that that has been removed and will be a part, I understand, of a memorial to the-
@@ -1925,7 +1931,13 @@ At this point, I don't know what I'm expecting out of my government. In all hone
 Skeptical. Oh, it's probably closer to 40%.
 
 [02:10:12] Caller 18:  
-Okay. Yep. Well, I hope you're not taking offense to that. I just a little curious and a little, I guess, concerned. I hope you're wrong, and I'm not.
+Okay.
+
+[02:10:12] Art Bell:  
+Yep.
+
+[02:10:12] Caller 18:  
+Well, I hope you're not taking offense to that. I just a little curious and a little, I guess, concerned. I hope you're wrong, and I'm not.
 
 [02:10:19] Edward A. Dames:  
 I appreciate you being concerned, and I appreciate you being skeptical. Those are very healthy attitudes, and that will keep you alive. And I hope more people are like you.
@@ -2102,7 +2114,13 @@ Thank you. Thank you. I have to say something, Art. I am not suggesting to anyon
 Good. And you have looked.
 
 [02:23:52] Edward A. Dames:  
-We have looked, yes. Okay. And when, if we do, we'll be the first ones to tell you.
+We have looked, yes.
+
+[02:23:53] Art Bell:  
+Okay.
+
+[02:23:54] Edward A. Dames:  
+And when, if we do, we'll be the first ones to tell you.
 
 [02:23:57] Art Bell:  
 Yes.
@@ -2333,9 +2351,21 @@ Whatever it is.
 That's right.
 
 [02:34:51] Art Bell:  
-All right. East of the Rockies, you're on the air with Major Ed Dames and Art Bell. Hello. Turn this down. Yes. Where are you, please?
+All right. East of the Rockies, you're on the air with Major Ed Dames and Art Bell.
 
-[02:34:57] Caller 28:  
+[02:34:54] Caller 28:  
+Howdy.
+
+[02:34:55] Art Bell:  
+Hello there.
+
+[02:34:55] Caller 28:  
+Turn this down.
+
+[02:34:56] Art Bell:  
+Yes. Where are you, please?
+
+[02:34:59] Caller 28:  
 Quakertown, Pennsylvania.
 
 [02:35:01] Art Bell:  
@@ -2360,10 +2390,10 @@ Our sense is, our sense is yes. Our sense is that after this terrible period tha
 Yeah, that's a very good point. All right, we're coming toward the end of it here, Ed. So let's one more time. I'm going to let you plug Mindazzle, and I'm as you know very appreciative of your coming on the air, particularly when you have critical information. Mindazzle is a simple little kit that you'll have a lot of fun with. It's got how many sealed envelopes in it?
 
 [02:36:42] Edward A. Dames:  
-180\. 180,
+180.
 
-[02:36:45] Art Bell:  
-With specific targets that you can test your own skills on, and it's really it's kind of neat. If you want to order it, it's in America. You call 1-866- it's a toll-free number, 866-800-6463. If you're in Canada, you call area code 626-577-5742. And operators are, as they say, standing by now. And I assume generally during the day. Is that right, Ed?
+[02:36:43] Art Bell:  
+180, with specific targets that you can test your own skills on, and it's really it's kind of neat. If you want to order it, it's in America. You call 1-866- it's a toll-free number, 866-800-6463. If you're in Canada, you call area code 626-577-5742. And operators are, as they say, standing by now. And I assume generally during the day. Is that right, Ed?
 
 [02:37:24] Edward A. Dames:  
 That's correct. And you can go to the Mindazzle website via your own, or go to `mindazzle.com`.

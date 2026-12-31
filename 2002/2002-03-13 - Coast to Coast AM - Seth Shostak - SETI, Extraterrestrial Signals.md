@@ -443,16 +443,28 @@ Pretty neat.
 About the thirty-foot wingspan though, it horned and osprey have a wing loading capacity that allows them to carry off three times their weight. So you know you don't need a thirty-foot wingspan for a human. You just need a better mechanic.
 
 [00:39:55] Art Bell:  
-What about flying squirrels? Now, in the classic sense of the word, in the classic sense of the word, they don't fly, but they do a hell of a job of gliding.
+What about flying squirrels? Now, in the classic sense of the word-
+
+[00:39:58] Caller 7 (Monteen):  
+They glide.
+
+[00:39:59] Art Bell:  
+In the classic sense of the word, they don't fly, but-
+
+[00:40:01] Caller 7 (Monteen):  
+Right.
+
+[00:40:01] Art Bell:  
+They do a hell of a job of gliding.
 
 [00:40:03] Caller 7 (Monteen):  
 Yeah, they do.
 
 [00:40:04] Art Bell:  
-And and so they're
+And so I wonder-
 
-[00:40:06] Caller 7 (Monteen):  
-Great hawk bait too.
+[00:40:05] Caller 7 (Monteen):  
+They're great hawk bait too.
 
 [00:40:07] Art Bell:  
 I wonder how much you would need to get to say that point where you could glide.
@@ -575,7 +587,7 @@ Well, all I can tell you, Art, is that it has appeal. But in fact, it was a pres
 Seth,
 
 [00:51:28] Seth Shostak:  
-It was not.
+Which it was not.
 
 [00:51:28] Art Bell:  
 You have not yet explained to me what an electrical banana is.
@@ -617,13 +629,13 @@ And Jill fits the model of the character Ellie Arroway rather closely. That's no
 Yeah. In other words, let me see. Let me look at the links here. Book website. Where should I go?
 
 [00:54:00] Seth Shostak:  
-You can always go to `www.seti.org`.
+Well, you can always go to `www.seti.org`.
 
 [00:54:03] Art Bell:  
-Okay, I'm on the way.
+Okay, I'm on the way. Down there?
 
 [00:54:05] Seth Shostak:  
-Down there. And if you see somewhere there, it'll say SETI.
+And if you see somewhere there, it'll say SETIcam.
 
 [00:54:09] Art Bell:  
 Oh, right at the top, it says SETIcam online. Okay, so from a link, folks, on my site, what you do is go to `artbell.com` tonight's guest info, and the first link there is the `www.seti.org`, and then you click on SETIcam live, and then you wait.
@@ -659,7 +671,7 @@ Yes. Well, I'm on SETI Cam A, which you are being spared, fortunately.
 Why am I forbidden that?
 
 [00:57:04] Seth Shostak:  
-I don't know it. It must be something in your past life. It worked. We tried it here; it worked. But maybe I'll have the operator, the tele the telescope operator, Willie, is sitting behind me, and he might be able to try the SETI cams and see if they work. He's on the web.
+I don't know. It must be something in your past life. It worked. We tried it here; it worked. But maybe I'll have the operator, the tele the telescope operator, Willie, is sitting behind me, and he might be able to try the SETI cams and see if they work. He's on the web.
 
 [00:57:21] Art Bell:  
 Well, actually, I am. I am getting one good photograph at about an inch an hour here, so I'll eventually get it. All right. You obviously are down there looking for extra terrestrial intelligence, a signal of some kind, and you do this in the spring and you do it in the fall. And why why would that be? Why not go down in the summer or the winter or, In other words, what's special about spring and fall?
@@ -1343,10 +1355,10 @@ At least once.
 Looking up telephone numbers is real close.
 
 [01:45:38] Seth Shostak:  
-It is real close.
+It is real close. We were-
 
 [01:45:39] Art Bell:  
-We were, and that was what?
+And that was what?
 
 [01:45:41] Seth Shostak:  
 As it turned out, that was the SOHO satellite, which is a European solar research satellite. You know, it's 1 million miles away and only 10 watts, but that's a strong enough signal for us to cause us to think that it might be real. That was another case where we had only one telescope. By the way, our second telescope was not working that particular day, too. Otherwise, we probably wouldn't have been fooled. But it was very interesting because we found out what it might be like if we really got that signal.
@@ -1843,13 +1855,19 @@ I mean, you guys are slick. I've met a lot of you guys. You guys are very, very 
 Well, there's not a lot of his guys around. I mean, there's only what do you say, Seth? Two dozen people in SETI, something like that. So there's not a lot of them, sir.
 
 [02:24:34] Caller 9 (Gordon):  
-Well, I got to tell you, Mister Shostak.
+Well, I gotta tell you, Mister Showpack, that-
 
 [02:24:37] Art Bell:  
-Show stack. Show stack.
+Show- Show-stack.
 
-[02:24:39] Caller 9 (Gordon):  
-Excuse me. Number one, on the moon itself, there's a large contingency of ET presence that are waiting for this event in two zero zero three, and they have been.
+[02:24:38] Caller 9 (Gordon):  
+Show-stack. Excuse me.
+
+[02:24:39] Art Bell:  
+Yes. Mm-hmm.
+
+[02:24:40] Caller 9 (Gordon):  
+Number one, on the moon itself, there's a large contingency of ET presence that are waiting for this event in two zero zero three, and they have been.
 
 [02:24:52] Art Bell:  
 What what event?
@@ -2101,7 +2119,13 @@ Here's my question. Didn't you have a response? You're going to have to help me 
 There was one in Great Britain at Chilbolton.
 
 [02:40:18] Caller 12 (Joe):  
-Chilbolton Observatory. And it had like a little man.
+Chilbolton Observatory.
+
+[02:40:19] Seth Shostak:  
+Yeah.
+
+[02:40:19] Caller 12 (Joe):  
+And it had like a little man.
 
 [02:40:22] Art Bell:  
 Oh, it was. It was. Hey, listen. It was the- it was allegedly the signal that SETI once sent sent out, it was allegedly the answer to that, and there were very clear photographs at Chilbolton, Doctor.
@@ -2223,7 +2247,13 @@ Yep, could happen before the show is over.
 East of the Rockies, you're on the air with Dr. Shostak. Hello.
 
 [02:47:27] Caller 15:  
-Yes. Hello, Dr. Shostak. Hello. I was curious. You were a couple of things. One, I've been participating in the SETI@home situation. Is that related at all to your project, or is that a totally separate operation?
+Yes. Hello, Dr. Shostak.
+
+[02:47:30] Seth Shostak:  
+Hello.
+
+[02:47:30] Caller 15:  
+I was curious. You were a couple of things. One, I've been participating in the SETI@home situation. Is that related at all to your project, or is that a totally separate operation?
 
 [02:47:48] Seth Shostak:  
 Yeah. Well, in fact, it is. It is a separate project. Although we have supported the guys at the University of California, Berkeley, who are doing the SETI@home project, we have supported their data gathering. And as a matter of fact, the equipment that gathers the data that you process there on that screensaver at home is located, you know, like 15 feet away from me on the other side of the wall here. It's a big relay rack full of electronics, and it's collecting some data off this telescope. Most of the time, those data are then sent back to Berkeley and then distributed. Some fraction of it is distributed via the web to people who are doing those data processing. And although the data aren't terribly sensitive because of the way they've been gathered, because millions of people are processing those data, it's very carefully looked at. I mean, that's you know that's a fine tooth comb extraordinaire. So it's a very interesting experiment. It's not our experiment. It's one of the other dozen guys.

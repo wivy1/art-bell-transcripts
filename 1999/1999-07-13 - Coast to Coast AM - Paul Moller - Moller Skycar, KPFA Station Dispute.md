@@ -1675,7 +1675,7 @@ It'll have to be at 25,000 feet, absolutely.
 Okay, gotcha. And the last question: Do you still use the small rotary engines placed back-to-back to counteract the torque?
 
 [01:29:00] Paul Moller:  
-That's exactly what we do. Yes, we develop the Rotapower engine, which is based on the Wankel principle, and get an engine that you can hold in your lap that puts out 100 horsepower.
+That's exactly what we do. Yes, we developed the Rotapower engine, which is based on the Wankel principle, and get an engine that you can hold in your lap that puts out 100 horsepower.
 
 [01:29:11] Caller 11 (Michael):  
 Exactly. Well, just for the record, Art, I'm calling from Virginia City. This is Michael.

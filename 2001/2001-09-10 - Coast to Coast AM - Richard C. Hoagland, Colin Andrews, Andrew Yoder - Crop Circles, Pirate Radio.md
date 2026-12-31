@@ -1864,10 +1864,10 @@ They're still around.
 Yeah, and that clip that you aired was from 1985.
 
 [02:11:33] Art Bell:  
-Now, again, we're not breaking any laws by telling people they can listen, for example, on 6955, right? A very popular current frequency for this kind of
+Now, again, we're not breaking any laws by telling people they can listen, for example, on 6955, right? A very popular current frequency for this kind of thing.
 
 [02:11:42] Andrew Yoder:  
-Right in that area, 6950, 6955.
+Yep. Right in that area, 6950, 6955.
 
 [02:11:45] Art Bell:  
 How far up and down from that?
@@ -1891,10 +1891,10 @@ Yeah, for the most part, there isn't. There's just an understanding that if you 
 And he's more likely to find you than the FCC.
 
 [02:12:38] Andrew Yoder:  
-But this is also shortwave, and it's not always. You might not be able to hear the other station. They might be skipping over top of where you know.
+But this is also shortwave, and it's not always. You might not be able to hear the other station. They might be skipping over top of where, you know, that station's broadcasting from.
 
 [02:12:51] Art Bell:  
-Oh, so they might not even know. They might not even know they're interfering.
+Oh, so they might not even know. They might not even know they're interfering with each other.
 
 [02:12:54] Andrew Yoder:  
 Yeah, they might try to listen to make sure that they aren't causing interference, and then cause interference anyway. That's happened. So, yeah, there has to be some understanding, and but it's sometimes it usually works out pretty well. Although sometimes people have gotten a little bit upset with each other.
@@ -2445,16 +2445,22 @@ And what did you say, Judy?
 I felt that, well, several months back, there was a lady on your show from England that said they had tested some of the grain in the crop circles.
 
 [02:33:13] Art Bell:  
-Oh yes, and
+Oh yes, uh-huh.
 
 [02:33:14] Caller 4 (Judy):  
-It was supercharged.
+And it was supercharged.
 
 [02:33:16] Art Bell:  
 Well, yeah, Dr. Levengood is doing most of that work, Judy, and they're able to determine sometimes that the grain has had its molecules actually at the molecular level. It's been changed, kind of like microwave. Now, what we heard tonight, if you were listening earlier tonight, about the electrostatic charge, this is brand new. This is first time I've ever heard anything like this. So, never have we heard, as we heard tonight, that there's a gigantic electrostatic charge two weeks after a crop circle's been laid down. Never.
 
 [02:33:55] Caller 4 (Judy):  
-Well, do you think there's any chance that maybe they're giving us something that we're we haven't become aware of yet that maybe obviously countries that are starving.
+Well, do you think there's any chance that maybe they're giving us something that we're we haven't become aware of yet that maybe-
+
+[02:34:05] Art Bell:  
+Obviously.
+
+[02:34:05] Caller 4 (Judy):  
+These countries that are starving-
 
 [02:34:08] Art Bell:  
 Well, I don't know about that. Now you're really jumping to a conclusion. I wouldn't jump to that conclusion that they're trying to help out the starving of the world or anything. But I suppose anything is a possibility. You really can't rule out anything. Yes, I think there's a message. Of course, I think there's a message. We simply have not grasped it fully yet. We don't know what it all means. However, these particular glyphs, these latest glyphs that appear to be done in a different way by different hands, I'll leave it at that, obviously have turned a big corner. Something to wonder about. Wildcard line, you're on the air. Hi.
@@ -2526,10 +2532,16 @@ Couple things. First I'll go on the ham radio thing.
 Okay. Or do you mean pirate?
 
 [02:36:43] Caller 6:  
-Or pirate radio? Sorry. Excuse me. Yeah,
+Or pirate radio? Sorry.
+
+[02:36:44] Art Bell:  
+Okay.
+
+[02:36:44] Caller 6:  
+Excuse me. Yeah.
 
 [02:36:45] Art Bell:  
-All right.
+It's all right.
 
 [02:36:46] Caller 6:  
 That's okay. My fault. I've heard a few of them over the years, and some are okay, you know. But I've heard a couple very crude ones, you know, especially the offshore ones.

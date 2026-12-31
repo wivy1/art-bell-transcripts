@@ -487,7 +487,7 @@ What did he say?
 He said no. That that wasn't permitted. He would take me to a rendering plant where they were rendering for human use, but not one of these rendering plants.
 
 [00:32:08] Art Bell:  
-Well, that's.
+Well, that's a little telling.
 
 [00:32:08] Ann N. Martin:  
 I mean, it's so undercover that it's unbelievable. Everything is done in the dead of night. These places are surrounded by huge fences. The trucks that are dumping off this stuff are more or less inside to dump off the stuff. Nobody sees what's happening.
@@ -789,17 +789,20 @@ And it doesn't. Is it true or is it not true, sir, that that is not always or ev
 [00:50:39] Caller 1 (Ruel):  
 No, no, it's not true at all. I mean, it's very expensive to incinerate.
 
+[00:50:44] Ann N. Martin:  
+Mm-hmm.
+
 [00:50:44] Art Bell:  
-So in other words,
+So in other words, that cat -
 
 [00:50:45] Caller 1 (Ruel):  
 There are some veterinarians that have incinerators on their premises.
 
 [00:50:49] Art Bell:  
-Yes, but not
+Yes, but not, not -
 
-[00:50:50] Caller 1 (Ruel):  
-Not. But if they don't have an incinerator on that premise, you can almost guarantee they're going to be rendered. I mean, it's just simply, you know. And it's not that they're doing it clandestine. If you've ever been by a renderer? It stinks.
+[00:50:51] Caller 1 (Ruel):  
+But if they don't have an incinerator on that premise, you can almost guarantee they're going to be rendered. I mean, it's just simply, you know. And it's not that they're doing it clandestine. If you've ever been by a renderer? It stinks.
 
 [00:51:04] Art Bell:  
 Does it bother you, sir, that we are feeding dogs and cats to dogs and cats?
@@ -970,7 +973,13 @@ Yes.
 I never heard about it before.
 
 [00:56:46] Caller 3:  
-Yeah. It's sickening. We have raised animals and raised children. I've had animals for years and years and years. Never had ill animals. And then a situation was such that instead of being able to cook food for them, being disabled, I had to start buying dog food. From that point on, we have had animals, cats and dogs, with cancer, with all kinds of terrible things, and I am sure that it came from that because we have never had a problem like that.
+Yeah. It's sickening. We have raised animals and raised children. I've had animals for years and years and years. Never had ill animals. And then a situation was such that instead of being able to cook food for them, being disabled, I had to start buying dog food. From that point on, we have had animals, cats and dogs, with cancer,
+
+[00:57:10] Ann N. Martin:  
+Mm-hmm.
+
+[00:57:10] Caller 3:  
+With all kinds of terrible things, and I am sure that it came from that because we have never had a problem like that.
 
 [00:57:15] Ann N. Martin:  
 Exactly.
@@ -1246,16 +1255,16 @@ Yes, we do.
 Are you certain that's what's occurring?
 
 [01:09:21] Caller 7 (Kathy):  
-That's that. How do I find that out? Can I go directly to the cremation service?
+That's - that - how do I find that out? Can I go directly to the cremation service to find out?
 
-[01:09:25] Ann N. Martin:  
-You should be able to.
+[01:09:26] Ann N. Martin:  
+You should be able to. Yes.
 
-[01:09:26] Caller 7 (Kathy):  
-Yes, I should.
+[01:09:28] Caller 7 (Kathy):  
+I should. Okay.
 
-[01:09:27] Ann N. Martin:  
-Okay. If that's what they're doing, you should have no problem at all.
+[01:09:28] Ann N. Martin:  
+Yes. If that's what they're doing, you should have no problem at all.
 
 [01:09:31] Art Bell:  
 Maybe you could even, if you have the fortitude for it, just follow the truck.
@@ -1351,7 +1360,13 @@ That it was either coming from the meat or it was purposely injected into the an
 Right? Right, it does. That does happen quite often, and I think Doctor Belfield in California knew of an incident like that too.
 
 [01:12:13] Art Bell:  
-He was the man I just referenced a moment ago. All right, first-time caller line, you're on the air with Ann Martin. Hello.
+He was the man I just referenced a moment ago.
+
+[01:12:15] Ann N. Martin:  
+Right. Right. Mm-hmm.
+
+[01:12:17] Art Bell:  
+All right, first-time caller line, you're on the air with Ann Martin. Hello.
 
 [01:12:21] Caller 8 (Gail):  
 Hi.

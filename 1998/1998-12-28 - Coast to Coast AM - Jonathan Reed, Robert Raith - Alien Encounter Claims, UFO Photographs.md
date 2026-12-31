@@ -304,10 +304,25 @@ At that point, I took a hard look at what was laying on the ground and determine
 Yes.
 
 [00:18:38] Jonathan Reed:  
-Was this some other kind of human? Was this an experiment? Was this some bioengineering event? You know, a lot of different criteria went through my mind at that time. But I was violently ill. Also, I'm throwing up, and
+Was this some other kind of human? Was this an experiment? Was this some bioengineering event? You know, a lot of different criteria went through my mind at that time. But I was violently ill. I w-
+
+[00:18:56] Robert Raith:  
+Also, the-
+
+[00:18:56] Jonathan Reed:  
+I'm throwing up, and-
 
 [00:18:58] Art Bell:  
-Yeah. As a matter of fact, we played the tape of that earlier. It's on your videotape. Of course, we pulled the audio from it. You were violently ill. There was no question about that. Robert, you were about to say something.
+Yeah. As a matter of fact, we played the tape of that earlier. It's on your videotape. Of course, we pulled the audio from it. You were violently ill. There was no question about that.
+
+[00:19:07] Robert Raith:  
+Al-
+
+[00:19:07] Jonathan Reed:  
+Right.
+
+[00:19:07] Art Bell:  
+Robert, you were about to say something?
 
 [00:19:08] Robert Raith:  
 Yes. Also, the atmosphere surrounding the whole situation was different. The air became very dense, and it was at first very hard for Jonathan to even move. The other thing was the creature let out a screech, which you could see. Again, you could see the air bubbling around it as it did this
@@ -391,7 +406,7 @@ Hovering in the air,
 Some three to three and a half feet above the air.
 
 [00:24:49] Art Bell:  
-That scale would be about right.
+That scale would be about right. Mm-hmm.
 
 [00:24:50] Jonathan Reed:  
 It was not moving. It was stationary, as if it was anchored to the air. I walked around it. I looked under it. I looked over it. It had no appendages. It had no wheels. It had no anything to hold it down.
@@ -607,13 +622,19 @@ Okay.
 Where would you put it?
 
 [00:37:19] Art Bell:  
-Yeah. Yeah. I guess if you want to preserve something that's dead, you put it in a freezer. I guess that's right.
+Yeah. Yeah. I guess if you want to preserve something that's dead, you put it in a freezer. I guess that's where I'd put-
 
 [00:37:26] Jonathan Reed:  
 And I don't mean that sarcastically. It's just
 
 [00:37:28] Art Bell:  
-No, no, no. It's a fair question. Really, where would you put it? It's going to deteriorate.
+No, no, no. It's a fair question.
+
+[00:37:30] Jonathan Reed:  
+No.
+
+[00:37:31] Art Bell:  
+Really, where would you put it? It's going to deteriorate.
 
 [00:37:34] Jonathan Reed:  
 I didn't want to bring it in the house. I didn't want to look at it.
@@ -1480,7 +1501,13 @@ Yeah, once though, once this whole thing is public, the way it is, I mean, pictu
 And that's exactly what we want to do.
 
 [01:17:51] Robert Raith:  
-This is the point I brought up earlier. Because I've been on Art Bell. The fact is, if the government wanted me right now, they could get me. They've obviously followed me. I've made that statement. Right now is just fear-based tactics, and you know what? I'm not going to back down. I'm not going to back down.
+This is the point I brought up earlier.
+
+[01:17:55] Caller 7 (John):  
+Yeah, but still, he-
+
+[01:17:55] Robert Raith:  
+Because I've been on Art Bell. The fact is, if the government wanted me right now, they could get me. They've obviously followed me. I've made that statement. Right now is just fear-based tactics, and you know what? I'm not going to back down. I'm not going to back down.
 
 [01:18:12] Art Bell:  
 What would you do, caller?
@@ -2362,7 +2389,13 @@ Thank you.
 All right, thank you very much for the call.
 
 [01:53:22] Robert Raith:  
-You know, Art, if people want to like go to your website or they, you know, want to see the pictures or whatnot, most libraries now have computers. You can always go down to a local library.
+You know, Art, if people want to like go to your website or they, you know, want to see the pictures or whatnot, most libraries now have computers. You can always
+
+[01:53:35] Art Bell:  
+That's-
+
+[01:53:35] Robert Raith:  
+Go down to a local library.
 
 [01:53:36] Art Bell:  
 That's right.

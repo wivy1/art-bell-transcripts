@@ -832,11 +832,8 @@ I live in Oshkosh, Wisconsin.
 [01:04:58] Art Bell:  
 All right.
 
-[01:04:59] Jordan Maxwell:  
-Well-
-
-[01:05:00] Caller 7 (Renzo):  
-This is the worst guest you've ever had on.
+[01:04:59] Caller 7 (Renzo):  
+Well, Art, this is the worst guest you've ever had on.
 
 [01:05:02] Art Bell:  
 Why do you say that?
@@ -1031,10 +1028,16 @@ I think they do, though I'm not a Mormon, so I can't say for sure. But I do know
 And some very formidable historians and writers, such as James Billington, in the Fire in the Minds of Men - he's a very good historian, along with many others who have commented on Joseph Smith and Brigham Young's connections with the secret societies of Freemasonry. And
 
 [01:17:58] Art Bell:  
-All right, we have-
+All right, we have covered-
 
 [01:17:59] Jordan Maxwell:  
-So I'm sure that there is a lot of Masonic stuff going on.
+So I'm sure that there is a lot of Masonic-
+
+[01:18:02] Art Bell:  
+I see.
+
+[01:18:02] Jordan Maxwell:  
+Stuff going on.
 
 [01:18:02] Art Bell:  
 All right, so we have covered a lot of Western religions. What about the Eastern religions? Hinduism, the Muslims, the Buddhists. What about the other big religions around the world?
@@ -1183,13 +1186,16 @@ Well, that's the thing. There's nothing but the absence of rumor, and you know, 
 Well, my answer to that is that I also have experience in Masonry, though I am not one. But members of my family were. I understand what you're saying. I am not in any way imputing anything bad to Freemasons as people. But I will tell you that there is something to be looked at into the history of the Scottish and York Rite as it is connected to the Grand Lodge in England. And there's a lot of very important information I have on that. If you'd like to write me, I'll send you all of this material and be happy to send it to you.
 
 [01:25:48] Art Bell:  
-Aha!
-
-[01:25:49] Art Bell:  
-So, Jordan, you are genetically a Mason.
+Aha! So, Jordan, you are genetically a Mason.
 
 [01:25:52] Jordan Maxwell:  
-Yeah. Well, I've been connected to it for a long time. I've been connecting- I have been connected to it in that many members of my family have been Masons. I have ministers or priests in my family. I'm Italian background, so my like I said, my mother's uncle worked in the Vatican.
+Yeah. Well, I've been connected to it for a long time.
+
+[01:25:55] Art Bell:  
+Mm-hmm.
+
+[01:25:56] Jordan Maxwell:  
+I've been connecting- I have been connected to it in that many members of my family have been Masons. I have ministers or priests in my family. I'm Italian background, so my like I said, my mother's uncle worked in the Vatican.
 
 So I'm not impugning badness to anyone. I'm just saying that there are some very important things we need to know about how big government and big theology and big money operate, and we need to look at this. And there could very possibly be some information concerning these orders that we need to know as Americans.
 

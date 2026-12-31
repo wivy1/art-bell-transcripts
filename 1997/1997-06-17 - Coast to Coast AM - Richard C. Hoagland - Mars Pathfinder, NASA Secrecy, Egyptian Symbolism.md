@@ -2562,10 +2562,10 @@ Yes,
 Like in Oliver, what me, sir? I mean, what's happened to this woman for simply wanting to know what was flitting over Phoenix, a mile across with all those lights photographed by God knows how many people, and she's got videos now and eyewitness testimony and all that, the cover-up that is going on in Phoenix over something that should be so intriguing to officialdom, given the responsibilities that they've been elected to carry out, in itself is telling us something interesting. The next thing is, it turns out in the last several weeks, George Bush and Dan Quayle have been in Phoenix four or five times on various reasons, and that I find interesting, given the politics and background of their involvement with this so-called hidden agenda vis-a-vis NASA.
 
 [03:01:20] Art Bell:  
-All right,
+All right. What-
 
 [03:01:21] Richard C. Hoagland:  
-Which we don't have time to go into.
+Which we don't have time to go into tonight.
 
 [03:01:22] Art Bell:  
 What do the lights have to do with any of this?

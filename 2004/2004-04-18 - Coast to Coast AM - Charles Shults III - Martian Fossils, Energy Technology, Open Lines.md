@@ -59,13 +59,19 @@ And by learning all these things, you always have another option, another way of
 Mm-hmm. While we're on that subject, since you have studied Mars, what is it that you believe? There's a million theories out there, you know, that perhaps Mars was had a close brush by with some other large planetary body that stripped its atmosphere. There's exploding planet theories. There's all kinds of things out there about what happened to Mars. What do you think happened?
 
 [00:07:50] Charles Shults III:  
-Well, actually, it's much, much simpler than that. Mars and the Earth, as well as all the planets, were formed from the same material at the same time, and the only difference is their distance from the sun. Mars is a much smaller world than the Earth, and because of its weaker gravity, it cannot hold onto an atmosphere as well. But it also had another blow dealt to it, and that was that while Earth has a very large core and can drive volcanoes for billions of years, Mars has a very small core, and its volcanoes burned out, and so it can't replenish its atmosphere as well.
+Well, actually, it's much, much simpler than that. Mars and the Earth, as well as all the planets, were formed from the same material at the same time, and the only difference is their distance from the sun. Mars is a much smaller world than the Earth, and because of its weaker gravity, it cannot hold onto an atmosphere as well. But it also had another blow dealt to it, and that was that while Earth has a very large core and can drive volcanoes for billions of years, Mars has a very small core, and its volcanoes burned out,
 
-[00:08:21] Art Bell:  
-That's dependent on volcanic action. Right.
+[00:08:17] Art Bell:  
+Hmm.
+
+[00:08:18] Charles Shults III:  
+And so it can't replenish its atmosphere as well.
+
+[00:08:20] Art Bell:  
+Hmm. That's dependent on volcanic action to some degree.
 
 [00:08:23] Charles Shults III:  
-A lot of our atmosphere is replenished by volcanic activity.
+Right. A lot of our atmosphere is replenished by volcanic activity.
 
 [00:08:28] Art Bell:  
 Fascinating. There are those who discuss, and I don't know how I'm going off, drifting in this direction. Don't worry, we'll get back where we ought to be. But a lot of people discuss the possibility of someday in the far future terraforming Mars. Does it have enough atmosphere, or excuse me, enough gravity to support something that we would artificially generate there, do you think?
@@ -1205,13 +1211,13 @@ Yes, but I, but this world in its present condition, and I could really go on ab
 Well, and I think a lot of it comes from the fact that there's a great deal of fear associated with things. You have to admit that many people today don't have even half the understanding that their parents or their grandparents had of how things work.
 
 [01:41:43] Art Bell:  
-Well, I'll tell you.
+Well, I'll tell you-
 
-[01:41:44] Charles Shults III:  
-Add to that,
+[01:41:43] Charles Shults III:  
+And add to that-
 
 [01:41:44] Art Bell:  
-I'll tell you what'll give you the doctor. Oh, I'm sorry, Doctor Sir Charles. I'll tell you something that'll give you that perspective. Go take. There's this young lady who rides through Chernobyl and the adjoining towns and takes photographs. This tour of you know this death zone, and when you're done looking at all those photographs, maybe a couple hundred of them, you sit down and you think real hard for a while.
+I'll tell you what'll give you- Doctor- oh, I'm sorry, Doctor- Sir Charles. I'll tell you something that'll give you that perspective. Go take. There's this young lady who rides through Chernobyl and the adjoining towns and takes photographs. This tour of you know this death zone, and when you're done looking at all those photographs, maybe a couple hundred of them, you sit down and you think real hard for a while.
 
 [01:42:10] Charles Shults III:  
 Yes, you do. Yes, I do, and it's something that never should have happened, and you know obviously that sort of a reactor would never have been built here, and it never has been. There's a huge difference. And on the upside, we have better designs now that have not been put into practice, but they could be. And one of them is called the pebble bed reactor. In one of the tests on a pilot model, they literally pulled the control rods out and walked away to see what would happen.
@@ -1550,7 +1556,19 @@ I was really hoping you would.
 But, well, he was saying that there were safeguards, and you can always put safeguards in something, but you know, as we found out with you know, our experience on Earth with nuclear power so far, despite even maybe what we thought were the best safeguards, really tragic things can happen or almost happen, like Three Mile Island. Oh, we were close, really close, and that's with our good technology.
 
 [02:01:16] Caller 4:  
-Well, even just with birds flying through, I guess would be incinerated and concerned with pilots and humans and planes. But I guess there was someone that was talking about water boiling very quickly, shallow depth, and how people would have to wear special helmets or something to protect themselves. I guess that's what the author was saying. A sunstroke. I think you'd interview.
+Well, even just with birds flying through, I guess would be incinerated and concerned with pilots and humans and planes. But I guess there was someone that was talking about water boiling very quickly,
+
+[02:01:30] Art Bell:  
+Yeah.
+
+[02:01:30] Caller 4:  
+Shallow depth,
+
+[02:01:31] Art Bell:  
+Yeah.
+
+[02:01:31] Caller 4:  
+And how people would have to wear special helmets or something to protect themselves. I guess that's what the author was saying. A sunstroke. I think you'd interview.
 
 [02:01:37] Art Bell:  
 As you know, I've interviewed that author. Yes, Sunstroke is about the concept of exactly what Sir Charles was talking about-a satellite that would collect energy in orbit, large amounts of energy, because when you don't have the atmosphere, obviously, in orbit to contend with, the efficiency of gathering sunlight is incredible, and so you could gather an incredible amount of power, and you could send it by some sort of microwave device to Earth in a pattern of a few miles. Now, one possible flaw in this plan, as was outlined in the science fiction book called *Sunstroke*, is that the satellite would become unstable and the protection systems wouldn't hold, which, you know, as we know, is said to be safe and unsinkable and all the rest of that. But if the satellite were to wander while the beam continued toward Earth, it would obviously sort of fry things as it went. That was what was contended in Sunstroke. International Line, you're on the air. Hello.
@@ -1634,7 +1652,13 @@ Yeah.
 Well, you've got to understand when you use a Ouija board, Magaris could have just been an evil entity masquerading as, you know, an alien.
 
 [02:04:58] Caller 5 (Jean):  
-Well, he's feeding you a bunch of points. He said he was a being of light.
+Well, he's-
+
+[02:04:59] Art Bell:  
+Feeding you a bunch of baloney.
+
+[02:05:00] Caller 5 (Jean):  
+He was- he said he was a being of light.
 
 [02:05:03] Art Bell:  
 Now he's being of light.
@@ -1916,13 +1940,19 @@ Really?
 Now, I know you're probably not aware of this, but Nevada has the highest ratio of autistic people than any other state.
 
 [02:17:01] Art Bell:  
-No, I was not aware.
+No, I was not aware of that.
 
 [02:17:02] Caller 8:  
 We're like 7 out of 450 people.
 
 [02:17:05] Art Bell:  
-Although, if you're relating that to the nuclear testing, yeah. Then wait now, wait for me. I think there would be a higher likelihood of it in Utah because actually the testing in Nevada affected the people in Utah more than Nevada.
+Although, if you're relating that to the nuclear testing-
+
+[02:17:09] Caller 8:  
+Yeah, and then-
+
+[02:17:09] Art Bell:  
+Then wait now, wait for me. I think there would be a higher likelihood of it in Utah because actually the testing in Nevada affected the people in Utah more than Nevada.
 
 [02:17:20] Caller 8:  
 Well, most of my family is from Utah and Colorado.
@@ -1988,10 +2018,28 @@ Yes, but if we don't attain our original objective, and we have not done so unti
 I'll bet you lunch we will never get we won't get bin Laden because Bush could have gotten him.
 
 [02:20:22] Art Bell:  
-That's Afghanistan. Yeah. Now you're jumping from Iraq to Afghanistan. Well, let's stay with Iraq for a moment.
+Well, that's Afghanistan.
+
+[02:20:23] Caller 9 (Joe):  
+Yeah, well-
+
+[02:20:24] Art Bell:  
+Now you're jumping from Iraq to Afghanistan.
+
+[02:20:26] Caller 9 (Joe):  
+Well, it's all-
+
+[02:20:27] Art Bell:  
+Let's stay with Iraq for a moment.
+
+[02:20:28] Caller 9 (Joe):  
+Okay.
+
+[02:20:28] Art Bell:  
+All right?
 
 [02:20:29] Caller 9 (Joe):  
-Okay. All right. It's all related, but okay.
+It's all related, but okay.
 
 [02:20:30] Art Bell:  
 Well, I'm not sure it is.
@@ -2102,13 +2150,7 @@ I thought we had, and I thought they actually had seen something. Look, I don't 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:17] Art Bell:  
-It is, and we're engaged in outright open lines. You name it, we'll talk about it. We're from Taram Talk Radio. That's what it is. Anyway, it's great to be here, and I can see the program is elapsing ever too quickly. So we'll get right to it. Here we go. Open lines. Rock and roll. First-time caller line. You're on the air.
-
-[02:33:48] Caller 12:  
-Hey.
-
-[02:33:50] Art Bell:  
-Well, now you are. You're on the air. Hello. Hello.
+It is, and we're engaged in outright open lines. You name it, we'll talk about it. Rip 'em, tear 'em talk radio. That's what it is. Anyway, it's great to be here, and I can see the program is elapsing ever too quickly. So we'll get right to it. Here we go. Open lines. Rock and roll. First-time caller line. You're on the air. Hey. Well, now you are. You're on the air. Hello. Hello.
 
 [02:33:55] Caller 12:  
 Yes, Art. It's the first time I'm calling. First time I'm listening. Also, it's a fascinating program.
@@ -2441,13 +2483,19 @@ Yeah. What causes that phenomenon? Anything that maybe Tesla has done, and maybe
 Well, it's just it's the nature of RF energy and electromagnetic fields, and how it works, and there just becomes enough coupling to fire it. And believe me, near you know a fairly high power transmitter, kilowatt or so, you just go near the lead wire with a fluorescent tube, and she'll light right up. And it's just coupling enough power to achieve that. That's all. East of the Rockies, you're on the air. Good morning.
 
 [02:50:12] Caller 17:  
-Good morning, Art. I wanted to tell you about this craft that I saw. It was like I was looking through it. It was like mirrored image of the sky or something. It was really bizarre.
+Good morning, Art.
+
+[02:50:13] Art Bell:  
+Hi.
+
+[02:50:14] Caller 17:  
+I wanted to tell you about this craft that I saw. It was like I was looking through it. It was like mirrored image of the sky or something. It was really bizarre.
 
 [02:50:26] Art Bell:  
 That you saw where?
 
 [02:50:30] Caller 17:  
-Well, this was in Fort Worth. And another thing that happened.
+Well, this was in Fort Worth. And another thing that happened to me-
 
 [02:50:34] Art Bell:  
 No, no, no! I don't understand the first thing that happened to you. You saw a something like a crack. Where a crack in what?

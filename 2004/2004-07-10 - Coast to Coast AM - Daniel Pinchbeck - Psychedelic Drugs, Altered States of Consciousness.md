@@ -449,10 +449,10 @@ Oh, it's good to have you. Listen, you know, a lot of the audience, I'm sure, co
 Right. Well, I mean, I, you know, the way I looked at psychedelics in my book was in Breaking Open the Head, or the way I looked in the '60s was that it was kind of like the first stage in a kind of a voyage of shamanic initiation, and you know, it was a very new experience for people at that time. I mean, it was really only in the sort of '50s that we discovered the mushrooms in Mexico. LSD was discovered in the 1940s, didn't start getting used until the '50s and '60s, and it kind of opened this incredible Pandora's box of psychic effects and visions and confusions, and the society couldn't really deal with it at the time, so the whole thing was radically shut down. You know, and I mean, it's pretty tragic. I mean, in the early '60s, psychedelics were considered to be, you know, the most fascinating subject for psychology and philosophy. I mean, Aldous Huxley and Alan Watts.
 
 [00:48:30] Art Bell:  
-College went berserk with them for a while, didn't it?
+Oh, psychology went berserk with them for a while, didn't it?
 
 [00:48:32] Daniel Pinchbeck:  
-And then '66, the drugs were made illegal, and then by the end of the '60s, the mid-'70s, I guess people had really just. I think it was almost sort of like psychic exhaustion, kind of a hangover from the '60s. People couldn't really deal with it. And you know, as you mentioned in your introduction, sort of Terence McKenna then sort of came around and carried the torch after Timothy Leary.
+Yeah. And then '66, the drugs were made illegal, and then by the end of the '60s, the mid-'70s, I guess people had really just. I think it was almost sort of like psychic exhaustion, kind of a hangover from the '60s. People couldn't really deal with it. And you know, as you mentioned in your introduction, sort of Terence McKenna then sort of came around and carried the torch after Timothy Leary.
 
 [00:48:54] Art Bell:  
 Oh yes,
@@ -497,7 +497,7 @@ Is it a uniform effect?
 It seems to be. I mean, it seems to be very much across the board. You know that. I mean, and it's. I mean, it's interesting because now they're. You know, even though psychedelics are illegal, there is a kind of you know room, certain kind of university environments where people go through a tripping phase or whatever, and there's sort of a you know little culture around that, and you know, even when people are just doing it hedonistically, they still often open themselves to all sorts of channels of information and ideas that you know maybe they have to spend the rest of their lives trying to then suppress.
 
 [00:53:49] Art Bell:  
-Well, well, that's a fairly serious effect, I would say. If it's something that will affect you for the rest of your life, that's a very serious fact indeed, and so you think that's the prime reason that our government has this giant war on drugs? We have so many people in prison. It's a war between the government and the people's. I almost said right to use drugs. You don't have a right. There's laws against it. I guess I'm you know I'm a libertarian.
+Well, well, that's a fairly serious effect, I would say. If it's something that will affect you for the rest of your life, that's a very serious effect indeed, and so you think that's the prime reason that our government has this giant war on drugs? We have so many people in prison. It's a war between the government and the people's. I almost said right to use drugs. You don't have a right. There's laws against it. I guess I'm you know I'm a libertarian.
 
 [00:54:21] Daniel Pinchbeck:  
 I actually do think that people have the right.
@@ -2060,7 +2060,7 @@ Okay, Daniel?
 Hi.
 
 [02:42:08] Caller 12:  
-Yeah, how are you? I kind of down here in a Dana Point area, good old Timothy Leary days, and I had a exact same experience as you did, and you know, like you said, it was the most terrifying thing in my life. And I think at that time I took some MDA or LSD. I don't remember, but it was definitely a present, shaking doors and the whole thing, and it manifested itself, and it basically took over me for a while, and it was a very, very, very shaky thing. Thank God I didn't have to get that exorcism. I was going to wonder what you thought about like a belladonna. That's more of an Indian with the seeds.
+Yeah, how are you? I kind of down here in a Dana Point area, good old Timothy Leary days, and I had a exact same experience as you did, and you know, like you said, it was the most terrifying thing in my life. And I think at that time I took some MDA or LSD. I don't remember, but it was definitely a present, shaky doors and the whole thing, and it manifested itself, and it basically took over me for a while, and it was a very, very, very shaky thing. Thank God I didn't have to get exorcised. I was going to wonder what you thought about like a belladonna. That's more of an Indian with the seeds.
 
 [02:42:59] Daniel Pinchbeck:  
 Huh. Yeah, I mean, there's the whole family of. Well, I mean, there's Datura. Belladonna was used in European witchcraft a lot. The problem is that I mean, I've never tried them. They sound they're kind of dissociative. I mean, they send people into trips that last like three days where they really don't even know who they are for most of the time, and they have all these intense you know crazy visions. It's kind of like really like being in a psychotic state. So I would be very cautious about exploring those substances.

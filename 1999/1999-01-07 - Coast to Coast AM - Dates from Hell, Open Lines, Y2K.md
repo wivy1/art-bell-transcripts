@@ -529,7 +529,13 @@ Yeah.
 One tooth and three fingers.
 
 [00:34:49] Art Bell:  
-No, you lie. You lie.
+No, you lie.
+
+[00:34:50] Caller 6 (Tommy):  
+Yeah.
+
+[00:34:51] Art Bell:  
+You lie.
 
 [00:34:51] Caller 6 (Tommy):  
 I'm not lying. They told me she was gorgeous, man. I planned the great night. We were going out to play miniature golf.
@@ -538,7 +544,7 @@ I'm not lying. They told me she was gorgeous, man. I planned the great night. We
 Yeah.
 
 [00:34:57] Caller 6 (Tommy):  
-How do you do it? You know, she had three fingers.
+How do you do it? You know, she had three fingers. I'm serious!
 
 [00:35:01] Art Bell:  
 Are you serious?
@@ -4537,7 +4543,13 @@ And the guy jumped out in front of us, and we ran him over.
 You ran him over.
 
 [03:15:12] Caller 46 (Cindy Lou):  
-Well, I did not. I was passenger, but yeah, my driver did, and he freaked out when he did that. Which you know, of course, I did too. And
+Well, I didn't. I was passenger, but yeah, my driver did, and
+
+[03:15:18] Art Bell:  
+God!
+
+[03:15:18] Caller 46 (Cindy Lou):  
+He freaked out when he did that. Which you know, of course, I did too. And
 
 [03:15:23] Art Bell:  
 Who freaked out? Your date, right?

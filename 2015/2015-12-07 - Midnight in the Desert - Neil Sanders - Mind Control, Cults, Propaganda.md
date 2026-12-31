@@ -313,7 +313,7 @@ And does that apply to male homosexuals as well?
 I don't entirely know, but I've heard yes. But again, I'll be working on received wisdom. I've heard it's not as bad as in some places.
 
 [00:33:47] Art Bell:  
-That is.
+That is quite, quite different.
 
 [00:33:47] Neil Sanders:  
 I mean, what's interesting as well is that basically the again, if you look at the mechanisms that if you take it as read that this was an attempt to coup. That you know, first off, we try destabilising through sort of public opinion. Then we start financing the Free Syrian Army. Then we use the media to sort of put out the idea that there is a popular uprising against Assad. All of which is proven to be false. Later, what's strange about that is it's identical to the failed coup that the CIA attempted in Venezuela in 2002. Exactly the same techniques were used and were later exposed and admitted to. So it's certainly strange. So this is the thing about something like ISIS. Well, I think that's the utilization of the fear. It makes you think of it in a vacuum, and you can't think of it in a vacuum, because now here's another thing. Why would anybody join something straight- as crazy as ISIS?
@@ -508,7 +508,19 @@ Absolutely. It's very effective, and it based, but it uses the same techniques a
 I do interview people about the edge of the earth where you fall off too, Neil. That's a whole other story. Hold on, please, Neil. We're at a short break. It's two minutes. We'll be right back. This is Midnight in the Desert. I'm Art Bell. Somebody writes in the Wormhole, "Thought this was going to be about mind control tonight." Really? You mean you don't consider what ISIS is doing to the people that it somehow controls from the other side of the earth. Well, not quite, but pretty nearly the other side of the earth, right? With messages on the internet that take them from being a moderate Muslim to being an extremist Muslim who will go out and kill randomly because they believe that's what's wanted and that's what God wants. That's what they're doing. And if that's not mind control, then I would hate to see real mind control. I mean, that's serious stuff. I have no idea how you convert somebody like that, but apparently, if you've got enough millions of people, some of them on edge, some of them ready to grasp the kind of stuff that ISIS sends. I don't know. Earlier on CNN, see, I do watch CNN. They were saying, "Well, look, the media, you know, refers to these in quotes here, young masterminds, young masterminds. You know, like the knife attack there in London. They call them a young mastermind." Well, that phrase has an effect on young men who might not feel they're the masterminds of the world. You know, with the highest IQs, they might decide, well, to be a mastermind, all I need to do is just stab somebody with a knife. What about that, Neil?
 
 [00:48:02] Neil Sanders:  
-I think you've nailed it there. I think because that's obviously a very grievous mischaracterisation. Also, you know, the gentleman-it was just a nutter. He wasn't in any way connected by, for the looks of it, to any cell or anything. He might have sort of, you know, took up the ideology. But again, that-that just to sort of appease that gentleman as well, and to sort of tie back to my previous point, what I was saying about pictures-if you can paint the pictures, you can control perceptions. So, for example, in an area like the Middle East, you can explain the to certainly to somebody whose only knowledge of America is what's coming to him from his peers and from what he might have viewed, you can paint them as evil. You can paint the world in the way that you want, and then people will react in the way. It's true. The other thing is just that basically that the most effective propaganda is how do you get people to kill for you? You say that that other person is going to kill you, right? And so, and to be quite honest, in again in certain areas of the Middle East, that would not be a particularly difficult argument thing to sell to a young gentleman.
+I think you've nailed it there. I think because that's obviously a very grievous mischaracterisation. Also, you know, the gentleman-it was just a nutter. He wasn't in any way connected by, for the looks of it, to any cell or anything. He might have sort of, you know, took up the ideology. But again, that-that just to sort of appease that gentleman as well, and to sort of tie back to my previous point, what I was saying about pictures-if you can paint the pictures, you can control perceptions. So, for example, in an area like the Middle East, you can explain the to certainly to somebody whose only knowledge of America is what's coming to him from his peers and from what he might have viewed, you can paint them as evil. You can paint the world in the way that you want, and then people will react in the way. It's true. The other thing is just that basically that the most effective propaganda is how do you get people to kill for you? You say that that other person is going to kill you, right? And so, and to be quite honest, in again in certain areas of the Middle East, that would not be a particularly difficult
+
+[00:49:12] Art Bell:  
+Argument.
+
+[00:49:12] Neil Sanders:  
+Thing
+
+[00:49:13] Art Bell:  
+Yeah.
+
+[00:49:13] Neil Sanders:  
+To sell to a young gentleman.
 
 [00:49:14] Art Bell:  
 Yeah, but how do you sell it to some guy and some girl in San Bernardino or Redlands,
@@ -520,7 +532,7 @@ Well.
 Wherever it was?
 
 [00:49:20] Neil Sanders:  
-It comes to the next point. There's a certain thing whereby you get a certain psychological comfort, and as you said before. A certain amount of self credit you get a certain amount of power by associating yourself with this broader group, this huge group. What happens then is a process called deindividuation, whereby basically you sort of hypnotically almost take on the attributes of the group. It's like to take it to a sort of micro level. That's why perfectly sensible people get caught up in like hockey riots or whatever. Do you know what I mean? Because you go along with the masses and you get swept up with it. The problem is when you get into a group like that, you feel you take on responsibility. So you take you would feel guilty, or you would feel if you did not act, then you are not helping in the situation. Basically, you're proliferating the situation. I'm not saying again that that is correct. But what I'm saying is that you would put somebody in a position where they feel that this other ideological point wishes to kill them, and the only way that they can stop that is to get in first. As to draw it back to my previous point, I don't think these people they obviously were, but I don't think they think of themselves as bad. I think that they think of themselves as soldiers.
+Then it comes to the next point. There's a certain thing whereby you get a certain psychological comfort, and as you said before. A certain amount of self credit you get a certain amount of power by associating yourself with this broader group, this huge group. What happens then is a process called deindividuation, whereby basically you sort of hypnotically almost take on the attributes of the group. It's like to take it to a sort of micro level. That's why perfectly sensible people get caught up in like hockey riots or whatever. Do you know what I mean? Because you go along with the masses and you get swept up with it. The problem is when you get into a group like that, you feel you take on responsibility. So you take you would feel guilty, or you would feel if you did not act, then you are not helping in the situation. Basically, you're proliferating the situation. I'm not saying again that that is correct. But what I'm saying is that you would put somebody in a position where they feel that this other ideological point wishes to kill them, and the only way that they can stop that is to get in first. As to draw it back to my previous point, I don't think these people they obviously were, but I don't think they think of themselves as bad. I think that they think of themselves as soldiers.
 
 [00:50:38] Art Bell:  
 Oh, I agree.
@@ -784,7 +796,19 @@ Yeah,
 It is. Yes. Okay. So you have, I think the audience can tell from listening to you, you have a view of America that would probably not consistent with most Americans who have been propagandized by their own government for a long time. Fair to say?
 
 [01:12:03] Neil Sanders:  
-No, not at all. I have a view of American and English foreign policy. I happen to think America is a fabulous place, and on a few times I've been lucky enough to be there, I've found it to be nothing but wonderfully courteous and fantastic. And it makes England look a bit poor, to be quite honest. So no, I really, really like America. I'm suspicious of its foreign policy, but I'm suspicious of Russia's foreign policy. I'm suspicious of France's foreign policy. I'm suspicious of Israel's foreign policy and the UK's foreign policy. What I would go back to when you're saying about Assad being bad and stuff like that, you're absolutely right. I'm sure you could make a case that painting him was terrible. You could make that same case in Bahrain. You could make that same case in Saudi Arabia.
+No, not at all. I have a view of American and English foreign policy. I happen to think America is a fabulous place, and on a few
+
+[01:12:10] Art Bell:  
+It is.
+
+[01:12:11] Neil Sanders:  
+Times I've been lucky enough to be there,
+
+[01:12:13] Art Bell:  
+It is.
+
+[01:12:13] Neil Sanders:  
+I've found it to be nothing but wonderfully courteous and fantastic. And it makes England look a bit poor, to be quite honest. So no, I really, really like America. I'm suspicious of its foreign policy, but I'm suspicious of Russia's foreign policy. I'm suspicious of France's foreign policy. I'm suspicious of Israel's foreign policy and the UK's foreign policy. What I would go back to when you're saying about Assad being bad and stuff like that, you're absolutely right. I'm sure you could make a case that painting him was terrible. You could make that same case in Bahrain. You could make that same case in Saudi Arabia.
 
 [01:12:52] Art Bell:  
 Sure.

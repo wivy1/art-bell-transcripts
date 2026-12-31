@@ -918,10 +918,22 @@ It was not a congressman.
 But for legal reasons, we're going to not go into who it is.
 
 [01:04:36] Edward A. Dames:  
-It was not obvious. It was not a public official.
+It was not a pub-
+
+[01:04:36] Art Bell:  
+Obvious-
+
+[01:04:37] Edward A. Dames:  
+It was not a public official, Art.
 
 [01:04:38] Art Bell:  
-I got you. All right. Well,
+I got you.
+
+[01:04:40] Edward A. Dames:  
+Mm-hmm.
+
+[01:04:40] Art Bell:  
+All right. Well, time-
 
 [01:04:42] Edward A. Dames:  
 She was. She was. She knew her assailant. She was sleeping with her assailant, and she was suffocated by her assailant.
@@ -1142,7 +1154,7 @@ It's an incredible thing, Art. I have never, I in my short life, I have never co
 Well, since you said that, do you know offhand if in fact it was engineered or was it engineered by nature?
 
 [01:26:50] Edward A. Dames:  
-It appears that it what in remote viewing work I've done in the past, it looks like it was originally a canine virus about 10,000 years ago nominally, that jumped ship into the simian community, monkeys, and then from monkeys to man only recently. So it appears like it was availing itself of natural conditions, although it may have gotten a booster shot by something else, and may have there may have been maybe it isn't just an ordinary virus. There's something very unique about this, as far as I'm concerned. Yeah, it's almost tailor made to take us down.
+It appears that it what in remote viewing work I've done in the past, it looks like it was originally a canine virus about 10,000 years ago nominally, that jumped ship into the simian community, monkeys, and then from monkeys to man only recently. So it appears like it was availing itself of natural conditions, although it may have gotten a booster shot by something else, and may have- there may have been- it may be- it isn't just an ordinary virus. There's something very unique about this, as far as I'm concerned. Yeah, it's almost tailor made to take us down.
 
 [01:27:34] Art Bell:  
 Mm-hmm. Although I suppose it seems that way for almost every new virus that comes along at the time until somebody discovers something about it, but AIDS really does seem over all these years to have remained as you have outlined.
@@ -1340,7 +1352,7 @@ I agree. So there's something that you were doing that was affecting the program
 Absolutely.
 
 [01:41:50] Edward A. Dames:  
-Now, as a remote viewer, I can see something, and I have. I've looked at ShapeChanger before, and you know that your body is undergoing some type of change? Your brain is, your body is. Your brain is affecting your body in some way, or your brain itself is having an effect on something that, in turn, affects that machine.
+Now, as a remote viewer, I can see something, and I have. I've looked at ShapeChanger before, and you know that your body is undergoing some type of change? Your brain is, your body is. Your brain is affecting your body in some way, or your brain itself is having an effect on something that, in turn, affects that machine, correct?
 
 [01:42:10] Art Bell:  
 Yeah, you're shifting into another gear of some kind, but it's almost automatic with the concentration.
@@ -1787,7 +1799,13 @@ Yes, and but how old is she?
 I'm sorry, she's gone.
 
 [02:08:46] Edward A. Dames:  
-Okay. Well, epileptic girls, as I mentioned before, once they hit, once they near puberty, an epileptic prepubescent girl will really evoke poltergeist activity in the house, stronger than anything known in the paranormal world.
+Okay.
+
+[02:08:47] Art Bell:  
+He's gone.
+
+[02:08:47] Edward A. Dames:  
+Well, epileptic girls, as I mentioned before, once they hit, once they near puberty, an epileptic prepubescent girl will really evoke poltergeist activity in the house, stronger than anything known in the paranormal world.
 
 [02:09:04] Art Bell:  
 All right. Well, he might watch for that. All right. West of the Rockies, you're on the air with Major Ed Dames. Good morning.
@@ -1922,10 +1940,28 @@ Yes, that's what they were-
 I just started telling everybody in TV Guide.
 
 [02:14:24] Edward A. Dames:  
-That's what I know. That's what they were seeing 2,500 years ago. Is this idea has so much power? So much power for good or for evil? It can turn anyway. It has such a great power. It is influence so many people.
+That's what I know. That's what they were seeing 2,500 years ago, is this idea has so much power.
 
-[02:14:42] Art Bell:  
-Hey, do me a favor. Oh, when you get the time, I know you can do use remote viewing for medical reasons. Take a look at my spine. I'm serious. Take a look at my spine and see what sort of weird S's and odd bone spur shapes I have in there.
+[02:14:31] Art Bell:  
+Oh.
+
+[02:14:32] Edward A. Dames:  
+So much power for good or for evil? It can turn anyway. It has such a great power-
+
+[02:14:37] Art Bell:  
+It is a powerful idea.
+
+[02:14:38] Edward A. Dames:  
+Influence so many people.
+
+[02:14:39] Art Bell:  
+Yes, it is. Uh-huh. Hey, do me a favor.
+
+[02:14:46] Edward A. Dames:  
+Uh-huh.
+
+[02:14:46] Art Bell:  
+Oh, when you get the time, I know you can do use remote viewing for medical reasons. Take a look at my spine. I'm serious. Take a look at my spine and see what sort of weird S's and odd bone spur shapes I have in there.
 
 [02:15:05] Edward A. Dames:  
 Well, I wouldn't waste my time on that. I would spend my time on looking at a treatment effective, available treatment or a cure. Because remember, we have to constrain the search term with available, presently available. Because if we're looking at a cure or a treatment, mind is outside of time.

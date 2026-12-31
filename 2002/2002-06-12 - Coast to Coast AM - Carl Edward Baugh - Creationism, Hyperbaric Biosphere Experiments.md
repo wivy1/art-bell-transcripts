@@ -755,10 +755,10 @@ All right. When did man, in your estimation, and/or with the best scientific evi
 If we're speaking scientifically, not with a preconceived idea in mind, in the past, as I've been on your program before, you know that I was an evolutionist, believed and taught the theory of evolution, but that is absolute speculation. If we go to actual scientific data, we must include the data regarding the decay of Earth's magnetic field. In my opinion, man appeared full blown on planet Earth approximately 6,000 years ago, along with all the other systems.
 
 [01:06:35] Art Bell:  
-Ah, yeah,
+Ay yi yi.
 
 [01:06:36] Carl Edward Baugh:  
-Yeah, yes,
+Yes.
 
 [01:06:36] Art Bell:  
 6,000 years ago.
@@ -932,10 +932,16 @@ Well, yes. Take the number given to these fruit flies, and that's the equivalent
 Right?
 
 [01:15:59] Carl Edward Baugh:  
-Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be 200 years of age under these conditions, even with our damaged DNA. I'm not sure I want to live 200 years, but I'd like the potential to live a little longer and with better health than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so, even though we have a number of medical scholars.
+Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be 200 years of age under these conditions, even with our damaged DNA. I'm not sure I want to live 200 years, but I'd like the potential to live a little longer and with better health than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so.
+
+[01:16:31] Art Bell:  
+I understand.
+
+[01:16:31] Carl Edward Baugh:  
+Even though we have a number of medical scholars who are-
 
 [01:16:33] Art Bell:  
-What it is, nevertheless, your belief that if you could, that would be the result,
+But it is, nevertheless, your belief that if you could, that would be the result?
 
 [01:16:38] Carl Edward Baugh:  
 Definitely. And you ask about dinosaurs. Dinosaurs are a vital part of the creation. We may never be able to retrieve a living pterodactyl or Mokele-mbembe from the third world countries, but we can run experiments with a tuatara lizard. Now, that lizard is technically a dinosaur. Reptiles today have two foramen, two holes.
@@ -1314,7 +1320,19 @@ We have a very serious creationist on our hands here, Dr. Carl Edward Baugh. Eve
 In the movie Contact, one of my favorite of all time, of course, one of the lines toward the end of the movie was, you know, as you look up at the night sky, if all that is up there, all those suns, all those planets, and they are there, whether you believe Dr. Baugh's explanation of you know the length of time they've been there, or evolutionists or Big Bang people or whatever, they are. The fact of the matter is they are there. So, a really good question for Doctor Baugh would be, I think the line was, if there is not life out there, then boy, what an incredible waste of space. Now, it's required of me, Doctor, to ask you, is it? I mean, we just got news about Mars. Oh my God, the water on Mars. There's tons of water on Mars. NASA just found out. And where you have water and where you have volcanic action, you probably have some form of a very small life, at least. Now, as you look out to all the stars, which are actually suns, and all the planets that must be going around them, we're finding more and more planets. Isn't it almost inevitable that there are other life forms out there on other planets elsewhere?
 
 [01:49:39] Carl Edward Baugh:  
-Let's address that question. Yes, I like it. First of all, good. The space and the star bodies are not useless. Dr. Michael Denton, the world-class scholar, published recently, stating that astrophysicists have found that all of the motion, galactic motion in deep space, on all sides of us, is absolutely necessary for the gravitational attraction and the inertial motion. All of that is necessary for us to move a little finger or bat an eyelash. If those things were not number one in motion, number two in balance, and in deep space, then it would require the horsepower of a farm tractor to move a finger. Not only that, to stop it would require the same horsepower.
+Let's address that question.
+
+[01:49:41] Art Bell:  
+Yes, let's.
+
+[01:49:42] Carl Edward Baugh:  
+I like it. First of all-
+
+[01:49:43] Art Bell:  
+Oh, good. Good.
+
+[01:49:44] Carl Edward Baugh:  
+The space and the star bodies are not useless. Dr. Michael Denton, the world-class scholar, published recently, stating that astrophysicists have found that all of the motion, galactic motion in deep space, on all sides of us, is absolutely necessary for the gravitational attraction and the inertial motion. All of that is necessary for us to move a little finger or bat an eyelash. If those things were not number one in motion, number two in balance, and in deep space, then it would require the horsepower of a farm tractor to move a finger. Not only that, to stop it would require the same horsepower.
 
 [01:50:31] Art Bell:  
 All right, but the same case could be made for lizard intelligence on Zeta Reticuli.
@@ -1323,7 +1341,13 @@ All right, but the same case could be made for lizard intelligence on Zeta Retic
 However, we have no evidence that lizard intelligence is there. In fact,
 
 [01:50:42] Art Bell:  
-I'm not saying it is. I'm just saying that if there's intelligence elsewhere, you could say the same combination of things in the universe must be true for us to be crawling around on all fours and having a great time of it here on whatever planet we're talking about, yes, right.
+I'm not saying it is. I'm just saying that if there's intelligence elsewhere, you could say the same combination of things in the universe must be true for us to be crawling around on all fours and having a great time of it here on whatever planet we're talking about.
+
+[01:50:57] Carl Edward Baugh:  
+Yes.
+
+[01:50:57] Art Bell:  
+Right?
 
 [01:50:58] Carl Edward Baugh:  
 If it were possible for life to evolve, then you have stated a probability against all odds. A probability, but the fact is, it is not possible for life to evolve. That's the key. That's the reason I...
@@ -1527,10 +1551,10 @@ Can malfunction.
 Can malfunction and begins to have these experiences, which explain away the majority of this sort of thing.
 
 [02:04:16] Carl Edward Baugh:  
-Possibly that's true. The human brain is an incredible machine. In fact, it is the most complicated structure. Technical research admits it's the most complicated structure in the entire universe. 100 billion brain cells, each having an average of 50,000 neuron connections to other brain cells. In fact, evolutionary theory really runs amuck here because if we learn something new every second and assimilated that with what we already know, it would take over 3 million years to use up our brain capacity. Now, according to evolutionary theory, we evolve what we need. Well, if we're only going to live to be a hundred five or ten, why would we evolve a brain that could go on for a minimum of 3 million years? Well,
+Possibly that's true. The human brain is an incredible machine. In fact, it is the most complicated structure. Technical research admits it's the most complicated structure in the entire universe. 100 billion brain cells, each having an average of 50,000 neuron connections to other brain cells. In fact, evolutionary theory really runs amuck here because if we learn something new every second and assimilated that with what we already know, it would take over 3 million years to use up our brain capacity. Now, according to evolutionary theory, we evolve what we need. Well, if we're only going to live to be a hundred five or ten, why would we evolve a brain that could go on for a minimum of 3 million years?
 
 [02:05:07] Art Bell:  
-They say we only use what 10%.
+Well, they say we only use, what, 10%, something like-
 
 [02:05:09] Carl Edward Baugh:  
 Oh, 8%.
@@ -1599,10 +1623,10 @@ The closer to creation we get, the better is the genetic information of humankin
 Okay.
 
 [02:11:49] Carl Edward Baugh:  
-Now, in those days, only the head of a clan or the head of the family was mentioned because of space factor or lack of space in the text. The girls were, in general, not mentioned at all, and only the primary boys were mentioned at birth. In fact, even Abraham married his half sister Sarai. He was Abram then married Sarai. No problem. In the United States, you can still marry a first cousin. You ultimately will get into difficulty if you continue to practice that as a clan. But the closer to creation we were, no problem in marrying a sister or a niece. In fact, Cain simply took his wife with him, either a sister or his niece, and there would have been no genetic problem whatsoever. But
+Now, in those days, only the head of a clan or the head of the family was mentioned because of space factor or lack of space in the text. The girls were, in general, not mentioned at all, and only the primary boys were mentioned at birth. In fact, even Abraham married his half sister Sarai. He was Abram then married Sarai. No problem. In the United States, you can still marry a first cousin. You ultimately will get into difficulty if you continue to practice that as a clan. But the closer to creation we were, no problem in marrying a sister or a niece. In fact, Cain simply took his wife with him, either a sister or his niece, and there would have been no genetic problem whatsoever.
 
 [02:12:44] Art Bell:  
-You're not explaining how we got all the different races.
+But you're not explaining how we got all the different races.
 
 [02:12:47] Carl Edward Baugh:  
 Well, the races came later, and the races are all essentially identical. Dr. Gary Parker, a publishing biologist, has found that there are primarily 16 categories in relation to melanin, and you can have various combinations. You actually, because of the genetic potential within any individual and any clan, can get all of the 16 variations of color. And if you limit the marrying capability-that is, you limit the gene pool by marrying only those that you're basically like-you will get basic characteristics. And the biblical record indicates that the three sons of Noah had the basic potentials that have now colonized all of planet Earth after the global flood, and there's tremendous scientific evidence supporting a biblical flood. So we have the Japhetic races that involves those with philosophy and scientific achievement.
@@ -2087,10 +2111,10 @@ Yes, on a dinosaur. Yes, on a rock.
 On a rock
 
 [02:46:48] Carl Edward Baugh:  
-Depicting species-specific dinosaurs.
+Depicting species-specific dinosaurs. Yes.
 
 [02:46:52] Caller 16:  
-And about eight, it was about the eighth century B.C.
+And about eighth- it was about the eighth century B.C.?
 
 [02:46:55] Carl Edward Baugh:  
 Not not that old. The

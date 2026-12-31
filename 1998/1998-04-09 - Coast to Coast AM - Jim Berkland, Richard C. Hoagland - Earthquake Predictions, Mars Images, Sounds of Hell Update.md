@@ -152,7 +152,7 @@ That's true.
 And it's most interesting that when you look at this so-called the face with this first photograph, I couldn't even believe it was the same part of Mars.
 
 [00:13:09] Art Bell:  
-And it looked like one of two things happened: either an atom bomb went off, completely destroying the whole damn thing, or my analogy. When I first saw it, I said, "Man, it looks like cat box to me. I got to clean up the cat box." It looks like cat box.
+And it looked like one of two things happened: either an atom bomb went off, completely destroying the whole damn thing, or my analogy. When I first saw it, I said, "Man, it looks like cat box to me. I got to clean up the cat box every day, and it looks like cat box."
 
 [00:13:23] Jim Berkland:  
 That's about it. It also it has just a vague resemblance to an Egyptian cartouche.
@@ -581,7 +581,7 @@ Is Jim with us?
 I can arrange for that to occur.
 
 [00:44:27] Richard C. Hoagland:  
-Wave your magic wand.
+If you can wave your magic wand.
 
 [00:44:28] Art Bell:  
 And poof! Here is Jim Berkland. Jim?
@@ -869,7 +869,7 @@ Well, at first, both of you, you will recall, NASA. I was saying these were very
 Art, let me stop you there. On his website, Malin insists that the Cydonia region was clear. He has put it in writing. He said we were very lucky; it was very clear. So the man is contradicting himself in many different directions.
 
 [00:53:51] Art Bell:  
-Well, I, God, you know, Richard, in what I believe, and you know, when it comes to this level of conspiracy,
+Well, I- Oh my God. You know, Richard, in what I believe, and you know, when it comes to this level of conspiracy,
 
 [00:54:01] Richard C. Hoagland:  
 But you see, it doesn't take a level.
@@ -1151,7 +1151,7 @@ Yeah. Back, I was asked to give a talk at the annual meeting of the Foundation f
 I have experienced similar.
 
 [01:18:29] Jim Berkland:  
-I saw your frontal lobe emanations.
+Uh-huh. I saw your frontal lobe emanations.
 
 [01:18:34] Art Bell:  
 Yeah, Jim, you predicted the World Series earthquake. Not only did you predict it, but you predicted it in the newspaper. What exactly did you write in the paper? What did you say?
@@ -1661,7 +1661,7 @@ Yeah, I got that book right off, and I called him on one occasion when our power
 Yeah, yeah, and then he talks about this Professor Gordon MacDonald from the Institute of Geophysics at UCLA, and then this Professor MacDonald talks about using the environment as a weapon system and weather manipulation, climate modifications, polar ice cap melting, ozone depletion, and earthquake engineering.
 
 [01:48:35] Jim Berkland:  
-Well, Doctor McDonald, professor of philosophy at Sonoma State University, that's the name that I. It's about the HAARP, and I'm very, very suspicious about what the government tells me, tells us their plans are about HAARP. I do know when they first tried it, about a quarter the possible it's going to go to 2 billion watts, some incredible number. It when they did it, like a quarter, the power went off in about seven western states and parts of Alaska, and a an AWACS plane that was checking what happened to radar over the horizon, it crashed. And that's.
+Well, Doctor McDonald, professor of philosophy at Sonoma State University, that's the name that I. It's certainly knowledgeable about the HAARP, and I'm very, very suspicious about what the government tells me, tells us their plans are about HAARP. I do know when they first tried it, about a quarter the possible it's going to go to 2 billion watts, some incredible number. It when they did it, like a quarter, the power went off in about seven western states and parts of Alaska, and a an AWACS plane that was checking what happened to radar over the horizon, it crashed. And that's.
 
 [01:49:15] Caller 5 (Howard):  
 Are you familiar with anything regarding the creation of earthquakes?

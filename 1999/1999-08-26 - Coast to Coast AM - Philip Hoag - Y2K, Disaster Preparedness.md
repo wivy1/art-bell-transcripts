@@ -1804,7 +1804,7 @@ You don't think so?
 I think that except these days are shortened, there'll be no flesh saved.
 
 [01:39:19] Art Bell:  
-No, that's so it is written.
+No. So it is written.
 
 [01:39:20] Caller 7:  
 So it is written.

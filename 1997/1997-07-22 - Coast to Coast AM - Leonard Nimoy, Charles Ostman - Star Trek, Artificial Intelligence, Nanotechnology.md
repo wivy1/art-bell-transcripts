@@ -1637,16 +1637,16 @@ And each test is larger, has a larger risk gain ratio amplitude than the test pr
 With, like the internet.
 
 [01:41:52] Charles Ostman:  
-Like the internet. Therefore, if we can survive the test by being judged on the quality of who we are, then we, in a sense, deserve to graduate to the next level beyond. And if not, then we may then suffer our demise accordingly, and perhaps even different deservedly.
+Like the internet. Therefore, if we can survive the test by being judged on the quality of who we are, then we, in a sense, deserve to graduate to the next level beyond. And if not, then we may in fact suffer our demise accordingly, and perhaps even different- deservedly so.
 
 [01:42:09] Art Bell:  
-Well, if there was a sentient born on the internet, and I know that you have postulated that.
+Well, if there was a sentience born on the internet, and I know that you have postulated that.
 
 [01:42:14] Charles Ostman:  
 Yes.
 
 [01:42:15] Art Bell:  
-As the internet continues to grow, I can only imagine, or maybe I can't imagine, in five years what it's going to be like. But a sentient on the internet, truly, would have access to just about everything
+As the internet continues to grow, I can only imagine, or maybe I can't imagine, in five years what it's going to be like. But a sentience on the internet, truly, would have access to just about everything
 
 [01:42:31] Charles Ostman:  
 Everything, that's right.

@@ -1868,13 +1868,19 @@ For the most part, I think that's us. I've had access to certain studies, and I'
 You know, I can go along with that, but why?
 
 [02:16:43] William McDonald:  
-We are doing it back.
+And we are doing it back.
 
 [02:16:44] Art Bell:  
 They don't need our cows.
 
 [02:16:46] William McDonald:  
-No, no, you don't understand. We don't need them. You want to wipe out our armies? Just eliminate the food, and our populations will be down in a month. If you go after our grain, our corn, our cattle, and our pigs and our chickens, the grocery stores are going to be awful bare, awful quick.
+No, no, you don't understand.
+
+[02:16:47] Art Bell:  
+We don't even need our cows.
+
+[02:16:47] William McDonald:  
+You want to wipe out our armies? Just eliminate the food, and our populations will be down in a month. If you go after our grain, our corn, our cattle, and our pigs and our chickens, the grocery stores are going to be awful bare, awful quick.
 
 [02:17:00] Art Bell:  
 That's for sure.

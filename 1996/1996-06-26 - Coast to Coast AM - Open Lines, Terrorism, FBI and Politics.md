@@ -749,7 +749,13 @@ Oh, be sure to watch it. Bob Dole's on.
 And so maybe they turn off the blink eraser when Bob Dole's on.
 
 [00:57:10] Caller 11 (Jack):  
-Anyway, according to the testimony, they can get in between constantly being interrupted by the Republicans. I think that William Kennedy testified that originally Mr. Livingstone worked for the inauguration for security. Yes, but then later volunteered to work in the personnel.
+Anyway, according to the testimony, they can get in between constantly being interrupted by the Republicans. I think that William Kennedy testified that originally Mr. Livingstone worked for the inauguration for security.
+
+[00:57:27] Art Bell:  
+Yes, but then-
+
+[00:57:28] Caller 11 (Jack):  
+And then later volunteered to work in the personnel.
 
 [00:57:33] Art Bell:  
 Who accepted that volunteer of Mr. Livingstone's?
@@ -895,10 +901,10 @@ Well, that's not Nixon's strategy, sir. That's all time presidential politics st
 Well, that's what Nixon wrote to him.
 
 [01:07:07] Art Bell:  
-That's what Clinton's doing. He's going to the center. In fact, if Bob Dole's not careful, he'll be run over by Bill Clinton. Don't laugh. Well,
+That's what Clinton's doing. He's going to the center. In fact, if Bob Dole's not careful, he'll be run over by Bill Clinton. Don't laugh.
 
 [01:07:21] Caller 14 (Ron):  
-I just I just feel that you know if you remember when 1994 when the Republicans took over the House and Senate,
+Well, I just feel that you know if you remember when 1994 when the Republicans took over the House and Senate,
 
 [01:07:29] Art Bell:  
 Yes,
@@ -1081,7 +1087,7 @@ Mm.
 And his figures were-
 
 [01:15:48] Art Bell:  
-Well, all right, sir. Let me-
+Well, all right, sir. Let me ask-
 
 [01:15:49] Caller 16 (Don):  
 His figures had Clinton ahead by about 6 points.
@@ -1468,10 +1474,10 @@ All righty. Well. Have a good one then, sir.
 All right. You too. And chupacabra. You know, now that he mentioned chupacabra, somebody sent me another chupacabra song. It's a very short one too. Wonder if I could play it. I've got it right here. I'm trying to get it out for you right now. I was waiting for someone to mention chupacabra. Let me see if I can play this. Let's see what happens. No, that's the one we had before. I've got a new somewhere. I've got a new Chupacabra song. Oh, gee, what have I done with it? I had it out too. Well, I'll have to find it. I've got so much stuff around here. East of the Rockies, you're on the air. Hello.
 
 [01:40:11] Caller 21:  
-Good morning, Art. Good morning.
+Good morning, Art. How are you today?
 
 [01:40:12] Art Bell:  
-I'm fine.
+Good morning. I'm fine.
 
 [01:40:13] Caller 21:  
 Art, are you ever going to have Major Ed Dames on live again?
@@ -2601,10 +2607,10 @@ Yeah, I just thought I'd throw a little interesting story into this.
 Sounds kind of like a suburban myth.
 
 [02:37:53] Caller 37 (Mark):  
-Yep.
+Yep. It could be.
 
 [02:37:55] Art Bell:  
-But but I like it. A chupacabra blowing up into a foul smelling mass of gas. First-time caller line, you're on the air.
+But it- but I like it. A chupacabra blowing up into a foul smelling mass of gas. First-time caller line, you're on the air.
 
 [02:38:23] Caller 38 (Terrence):  
 Hello, Art.
@@ -2745,16 +2751,22 @@ And I went through it to get his name and address. There's no money in it, but h
 How many of the credit cards did you use?
 
 [02:42:36] Caller 39 (Bryant):  
-None, nada. Because when I saw that, I just put it away and left it alone. Well. And I called him just to make sure that he knew that I had it. I gave him my name.
+None, nada. Because when I saw that, I just put it away and left it alone.
+
+[02:42:42] Art Bell:  
+Well-
+
+[02:42:42] Caller 39 (Bryant):  
+And I called him just to make sure that he knew that I had it. I gave him my name.
 
 [02:42:45] Art Bell:  
-That's a very, very honorable thing for you to have done.
+Well, that's a very, very honorable thing for you to have done.
 
 [02:42:48] Caller 39 (Bryant):  
-Now,
+Now, I gotta go, Art. I'll talk to you later. Bye.
 
 [02:42:48] Art Bell:  
-Me, me, I got. All right, goodbye. I kept it. I admit it once anyway. I kept some change, and once I, once I kept everything that came out of a telephone too. So almost, it was like seven and a half bucks, something like that. Just cascaded out of the phone. God, what a great time that was! And then I emptied the- you know how you pull open those little phone things, and there's a little well in there, and I emptied that out, and I put it back in, and filled it up again, and it just kept filling up. It was so cool. And I know I remember buying a hamburger and a candy bar. So I have sinned. West of the Rockies, you're on the air.
+Me, me, I got- All right, goodbye. I kept it. I admit it once anyway. I kept some change, and once I, once I kept everything that came out of a telephone too. So almost, it was like seven and a half bucks, something like that. Just cascaded out of the phone. God, what a great time that was! And then I emptied the- you know how you pull open those little phone things, and there's a little well in there, and I emptied that out, and I put it back in, and filled it up again, and it just kept filling up. It was so cool. And I know I remember buying a hamburger and a candy bar. So I have sinned. West of the Rockies, you're on the air.
 
 [02:43:34] Caller 40 (Mitch, the Magic Christian):  
 King Arthur.

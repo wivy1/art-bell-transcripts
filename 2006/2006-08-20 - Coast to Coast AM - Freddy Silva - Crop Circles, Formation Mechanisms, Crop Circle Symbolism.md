@@ -697,8 +697,8 @@ Why do you suspect that?
 [01:54:28] Freddy Silva:  
 Because it goes up and down. Historically, when I look at all the information that we've culled from the last two decades, it seems to follow a natural wave, just like you find in nature. It goes up and down, and up and down. And I think we're into that sort of down cycle. And another reason behind this is that the real crop circles also rely on water; they require water as a prerequisite for making the circles. And we had a major drought in Britain this year, so back in February I was saying we are not going to see any crop circles this year because there's no water there. They need it to counterbalance the heating effect of the energy that they're working with, and this is also historically proved throughout the history of the phenomenon. Whenever we've had a drought in England, the crop circles retreat as well. And thirdly, because there's so much information still to be deciphered from the amount of information that they've given us, simply giving us even more information is just adding to the plate that we already have that was already overflowing, and we simply do not have the people, the means, or the money to keep investigating more circles that keep popping up. We need to go back to what's already been culled from the information that's already been gathered, and go back to what was happening in the '80s and the '90s because there's so much information there. So that's just three reasons as to why it's sort of it's a little bit on the air at the moment. But they are beautiful to look at anyway, despite the vandalism to the crops. But then again, as I always point out to people, a Gothic cathedral and Stonehenge are also man-made, and they also have exactly the same technology that goes into the crop circles. So appreciate them for what they are and enjoy them.
 
-[01:56:05] Art Bell:  
-How in the world? I mean, it is the eternal question. Some of these very large ones that just seem absolutely impossible for humans to have done in the dark of night, you know they are so very precise. I mean, a lot of people want to know, Freddy, how in the world are these - how's it done?
+[01:56:04] Art Bell:  
+Uh-huh. How in the world? I mean, it is the eternal question. Some of these very large ones that just seem absolutely impossible for humans to have done in the dark of night, you know they are so very precise. I mean, a lot of people want to know, Freddy, how in the world are these - how's it done?
 
 [01:56:25] Freddy Silva:  
 Well, nothing is done.
@@ -1051,10 +1051,19 @@ That seems like an opinion to me.
 Well, it's not an opinion. It's a fact based on facts gathered by myself at the actual location. So you'll just have to take my word for it, rightly or wrong.
 
 [02:37:19] Art Bell:  
-Okay, well I can well imagine they wouldn't want to be assaulted. West of the Rockies. You're on the air with Freddy Silva. Hello. Hello. Hello.
+Okay, well I can well imagine they wouldn't want to be assaulted. West of the Rockies. You're on the air with Freddy Silva. Hello.
+
+[02:37:24] Caller 18:  
+Hello?
+
+[02:37:25] Art Bell:  
+Hello.
+
+[02:37:26] Freddy Silva:  
+Good morning.
 
 [02:37:26] Caller 18:  
-Good morning. Hello, Freddy.
+Hello, Freddy.
 
 [02:37:28] Freddy Silva:  
 Good morning.

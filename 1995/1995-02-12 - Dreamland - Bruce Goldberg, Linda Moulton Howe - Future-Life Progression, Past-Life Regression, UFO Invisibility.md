@@ -624,10 +624,10 @@ We had somebody who came on the air and troubled me greatly and said the light i
 And then let's see. When your guests talked about parallel dimensions, are we each on a different dimension as individuals, or are we all on in the same dimension?
 
 [00:57:01] Bruce Goldberg:  
-Well, there are there's an infinite number of universes as we call it out there. But you and your family and the people that you're are that we're talking to right now are on a certain parallel universe. So we are on the same one. However, there are plenty of others out there too. And if you're able to see those, which you could do with progression techniques, then you can be programmed and switched to twist your ideal path.
+Well, there are there's an infinite number of universes as we call it out there. But you and your family and the people that you're are that we're talking to right now are on a certain parallel universe. So we are on the same one. However, there are plenty of others out there too. And if you're able to see those, which you could do with progression techniques, then you can be programmed and switched to your ideal path.
 
 [00:57:24] Art Bell:  
-Art, the soul only leaves the body at what is called death. When we project out of body, we are extending our consciousness to a point or place that a point or place, and the soul stays in the body.
+Mm-hmm. Art, the soul only leaves the body at what is called death. When we project out of body, we are extending our consciousness to a point or place that a point or place, and the soul stays in the body.
 
 [00:57:39] Bruce Goldberg:  
 Well, that's really not true. Your soul leaves the body a lot. Actually, it leaves it during the dream levels. That's three hours a night. It leaves it through the four hours that you spend in daydreams or hypnotic levels during the waking day. So the soul is out of the body for seven hours out of every 24-hour cycle.
@@ -1007,10 +1007,22 @@ That shaman image could have been either a master or a guide, or his own higher 
 This is beautiful. In fact, I have a headache tape that I that my corporation markets, which helps people use these simple techniques to help project that positive energy, and he did it naturally by himself, and I think that is great. That is absolutely perfect. And what he just did was show the principle of empowerment. It's a great fax. So I'm glad he got the results. And what he did just there, anyone can do.
 
 [01:18:14] Art Bell:  
-Wow. All right. Before we get back to the lines, which we're going to do, I don't want to leave the light people. I want to understand the light people one more time, please. Okay.
+Wow. All right. Before we get back to the lines, which we're going to do, I don't want to leave the light people. I want to understand-
+
+[01:18:22] Bruce Goldberg:  
+Sure.
+
+[01:18:22] Art Bell:  
+The light people one more time, please.
 
 [01:18:24] Bruce Goldberg:  
-Now the light people. Remember, evolutionary-wise, the ultimate evolution of our species or of our being is really pure energy. The physical body is gorky on its best day. So you know, they say in a couple of hundred years we won't have fingers and toes because of the clothes that we wear and things like that.
+Okay. Now the light people. Remember, evolutionary-wise, the ultimate evolution of our species or of our being is really pure energy. The physical body is gorky on its best day. So, you know-
+
+[01:18:36] Art Bell:  
+True.
+
+[01:18:36] Bruce Goldberg:  
+They say in a couple of hundred years we won't have fingers and toes because of the clothes that we wear and things like that.
 
 Well, the light people represent going back literally a couple of million years ago, in regressions that I've done, I've had these light people come up over various periods of time from places like Alpha Centauri and other systems of the galaxies. And what these people were, they were pure energy beings, extraterrestrials, if you will, who had no physical body. They came to the Earth and have been coming many, many times apparently. And what they did was they decided to play and say, you know, it would be kind of nice to occupy that nice physical body of a human being just to see what it's like to feel the emotions, to almost like just like just like anything else.
 
@@ -1466,10 +1478,16 @@ There was a recent psychological study that showed that people who did not read 
 I believe it. I believe it. Well, unfortunately, positive things really are not news. With rare exceptions, positive things are not news.
 
 [01:44:25] Bruce Goldberg:  
-Well, basically nobody wants to read about how somebody had a good day or somebody didn't kill themselves on the way home from work.
+Well, basically nobody wants to read about how somebody had a good day or somebody didn't kill-
+
+[01:44:29] Art Bell:  
+That's right.
+
+[01:44:29] Bruce Goldberg:  
+Themselves on the way home from work. You're right.
 
 [01:44:30] Art Bell:  
-You're right. So then we crave the negative.
+That's right. So then we crave the negative.
 
 [01:44:33] Bruce Goldberg:  
 Right, but then again, I guess what I'm saying is that we do crave the negative, and that of course represents television ratings and newspaper sales and things like that.
@@ -1606,7 +1624,19 @@ Okay. 1-800-527-6248. If you call that number, I'll send you information about b
 But also, there's an out-of-body experience tape, which will help you not only to facilitate your own out-of-body experiences, but this, along with the superconscious mind tape, can help you to access and to communicate on a two-way level with this probably departed spirit. I mean, this is a woman who actually clinically died a few years ago, or back in the '70s, I think you said. That you can actually communicate. I think this has got a lot of positivity for you here. I don't want you to be afraid of this at all.
 
 [01:50:13] Art Bell:  
-All right, look, we're about out of time. Let me just ask you this, Bruce. What's next? What are you going to do? You're going to write another book, do more television, another movie?
+All right, look, we're about out of time. Let me just ask you this.
+
+[01:50:16] Bruce Goldberg:  
+Sure.
+
+[01:50:16] Art Bell:  
+Bruce, what's next? What are you going to do? You're going to write another book, do more-
+
+[01:50:20] Bruce Goldberg:  
+Well-
+
+[01:50:20] Art Bell:  
+Television, another movie? What's going on?
 
 [01:50:21] Bruce Goldberg:  
 I'm actually developing a television series right now.

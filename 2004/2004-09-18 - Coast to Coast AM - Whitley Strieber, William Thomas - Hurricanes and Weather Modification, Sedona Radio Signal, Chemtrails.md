@@ -301,10 +301,16 @@ And hear it.
 Yeah, and you can well, what will happen is the last four Dreamlands will come up, and at the very bottom there is a tab that says, and I am looking at mystery signal. Click on the "Click here to listen" just below mystery signal, and you will hear me babbling about it for a few minutes, and then you will hear the signal itself.
 
 [00:33:09] Art Bell:  
-All right. Well, many many hams, including myself, raised hell about it. It didn't belong there, of course. It doesn't belong right in the middle of the ham band. Nobody knew what it was. It was mysterious, and apparently in the American Southwest, it was heard all across the American West, and in fact, up into Western Canada.
+All right. Well, many many hams, including myself, raised hell about it. It didn't belong there, of course. It doesn't belong right in the middle of the ham band. Nobody knew what it was. It was mysterious, and apparently in the American Southwest, it was heard all across the American West, and in fact, up into Western Canada, Whitley.
 
 [00:33:25] Whitley Strieber:  
-In Canada, yes. Yeah. Well, we'll we're going to do whatever we can with it, and whatever more can be done with it. I mean, goodness knows. My suspicion is that it has been pretty darn thoroughly analyzed already by you guys.
+In Canada, yes.
+
+[00:33:26] Art Bell:  
+Yeah.
+
+[00:33:27] Whitley Strieber:  
+Well, we'll- we're going to do whatever we can with it, and whatever more can be done with it. I mean, goodness knows. My suspicion is that it has been pretty darn thoroughly analyzed already by you guys, and-
 
 [00:33:39] Art Bell:  
 Well, when yeah, when you look at it on an analyzer, you go, "Wow, this is not just some noisemaker. This is a very complex operation. Doing this for whatever reason.
@@ -667,10 +673,10 @@ Oh,
 Atomic experiments. I mean, it goes on. So the I mean, this could be a close hold project that people aren't informed about. We've seen it again and again in the U.S. military.
 
 [01:16:05] Art Bell:  
-Do you believe that some?
+Do you believe that some of these-
 
-[01:16:06] William Thomas:  
-Oh, you simply don't know.
+[01:16:05] William Thomas:  
+You don't need to know, you simply don't know.
 
 [01:16:07] Art Bell:  
 Do you believe that some of these things being sprayed, Will, are perhaps related to HAARP? Do you think that there is been a suggestion that HAARP, with what it bounces off the ionosphere, might interact with some of these particles being sprayed from planes? Do you think that might be? There could be something to that weather control connected.
@@ -970,7 +976,13 @@ The CBS affiliate in Palm Beach.
 Pompano Beach.
 
 [01:46:53] Art Bell:  
-Pompano Beach. All right. Yep. Well, between chemtrails and now looking into the possible manipulation of hurricanes, you're almost typecast, aren't you, as an investigative reporter? It looks like the rest of your career is going to be looking into this kind of thing, doesn't it?
+Pompano Beach. All right.
+
+[01:46:54] William Thomas:  
+Yep.
+
+[01:46:56] Art Bell:  
+Well, between chemtrails and now looking into the possible manipulation of hurricanes, you're almost typecast, aren't you, as an investigative reporter? It looks like the rest of your career is going to be looking into this kind of thing, doesn't it?
 
 [01:47:13] William Thomas:  
 Oh dear, I hope not. But I think you're right. And typecast is one word. I would use the word radioactive. It's very hard to get published in the mainstream media now. They don't want to go near stories like this.
@@ -1162,7 +1174,7 @@ Yeah, that was amazing. That was amazing. As was the fact that New Orleans would
 Ah, yes. My question is, do you think that HAARP could possibly have anything to do with mind control? And if I could just explain why I ask that.
 
 [02:04:22] Art Bell:  
-All right. Well, William is not an expert on HAARP, as it were. I know he's looked at it with reference to weather control, but I don't know if he's looked into the other aspects of HAARP. But all right, mind.
+All right. Well, William is not an expert on HAARP, as it were. I know he's looked at it with reference to weather control, but I don't know if he's looked into the other aspects of HAARP. But all right, mind control.
 
 [02:04:33] Caller 4:  
 The reason I ask is when Art played the HAARP sound earlier, the first thought that came into my mind as I was listening to it was kill him. Kill who? I don't know.
@@ -1255,13 +1267,13 @@ Thanks, Art.
 Is there anything tonight so far? Before I return to the phones, you know that we should be getting to that we have missed, or that you want to add.
 
 [02:13:38] William Thomas:  
-A couple of things. That Operation Popeye I referred to earlier was 1967. We talked about ENMOD 1975. Now this is interesting, Art. After the ENMOD was ratified in '76, this is the treaty banning weather modification for military purposes or any modification having long-lasting effects to the weather. The UN has now come back. My researcher Sheila Farrington informs me she was a former legal secretary and really keeps my feet to the fire in terms of documentation. And she says UN documents now show that the UN is in favor and is encouraging governments to practice weather modification to ameliorate human loss of life and property damage. So they seem to have turned right around on this weather mod.
+A couple of things. That Operation Popeye I referred to earlier was 1967. We talked about ENMOD 1975. Now this is interesting, Art. After the ENMOD was ratified in '76, this is the treaty banning weather modification for military purposes or any modification having long-lasting effects to the weather. The UN has now come back. My researcher Sheila Farrington informs me she was a former legal secretary and really keeps my feet to the fire in terms of documentation. And she says UN documents now show that the UN is in favor and is encouraging governments to practice weather modification to ameliorate human loss of life and property damage. So they seem to have turned right around on this weather mod thing.
 
 [02:14:27] Art Bell:  
-I'll say
+Yeah, I'll say.
 
 [02:14:29] William Thomas:  
-That's also quickly. I went and checked Mr. Eastlund's latest plans for all of us, and he listen to this. He says his company ESSEC has signed a contract with the European Space Agency to review the weather modification potential of his HAARP instrument up in Alaska. He said now he wants to hit tornadoes with HAARP and turn them off. Of course, he says that will take an awful lot of power because tornadoes have power equivalent to atomic bombs going off, but he said, "No worries, we're going to use high-power electromagnetic radiation beam down from satellites." So, how would you like to be beamed with high-power electromagnetic radiation?
+That's- also, quickly, I went and checked Mr. Eastlund's latest plans for all of us, and he listen to this. He says his company ESSEC has signed a contract with the European Space Agency to review the weather modification potential of his HAARP instrument up in Alaska. He said now he wants to hit tornadoes with HAARP and turn them off. Of course, he says that will take an awful lot of power because tornadoes have power equivalent to atomic bombs going off, but he said, "No worries, we're going to use high-power electromagnetic radiation beam down from satellites." So, how would you like to be beamed with high-power electromagnetic radiation?
 
 [02:15:12] Art Bell:  
 Holy, holy, holy cow feces! Are you serious now? Are you quoting Eastlund?
@@ -1360,7 +1372,13 @@ Do they?
 If you'd like to get into chapter and verse, you know, we can do that when I have a chance.
 
 [02:18:30] Art Bell:  
-Well, that's a statement. You mean not one showing they're safe. How many showing they're harmful? Actually, documenting harm. That's fair question.
+Well, that's a statement you made.
+
+[02:18:32] William Thomas:  
+Yes.
+
+[02:18:32] Art Bell:  
+Not one showing they're safe. How many showing they're harmful? Actually, documenting harm. That's fair question.
 
 [02:18:40] William Thomas:  
 I guess the quick answer is stacks, and the other answer is I can send you documentation of dozens dozens actually documented you can go through them.

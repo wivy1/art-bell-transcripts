@@ -146,13 +146,25 @@ Good Lord! Now, which one of you is holding on to this now?
 It's back with the owner.
 
 [00:11:57] Art Bell:  
-It's back with the owner. Right. You sure he's still alive?
+It's back with the owner.
+
+[00:11:58] Roger Leir:  
+Right.
+
+[00:11:59] Art Bell:  
+You sure he's still alive?
 
 [00:12:00] Roger Leir:  
-Yes, I just saw him today.
+Yes, I just saw him today, as a matter of fact.
 
 [00:12:03] Art Bell:  
-All right, now, why are we excited about this object? Aside from the trail we understand going back to Roswell or going back to a UFO crash. Aside from that, what's exciting about this? What is the object?
+All right, now, why are we excited about this object?
+
+[00:12:06] Roger Leir:  
+Well-
+
+[00:12:06] Art Bell:  
+Aside from the trail we understand going back to Roswell or going back to a UFO crash. Aside from that, what's exciting about this? What is the object?
 
 [00:12:18] Roger Leir:  
 Well, I'm sort of, as you probably know, a scientific snoop, and I don't get excited very easily. But when I see something that's this exciting, and what it's involved with, there's actually two things. On May the 12th, we're going to have the world's first international UFO teleconference worldwide, and this will occur through a website, which the URL is `ufoxfiles.com`. And there's going to be five researchers involved in the conference, and I'm sure you know each and every one of- Stanton Friedman, Jaime Maussan, of course, from Mexico, Clifford Stone, Sergeant- retired Sergeant Major Robert O. Dean, and myself. And we're going to announce the full results of the analysis that we just had done.
@@ -533,7 +545,7 @@ Oh, you have? Boy, you're really up on stuff, Whitley. This just broke.
 Well, no, it didn't just break. It's been- I've been up on this for about 24 hours, and I've just been-
 
 [00:36:28] Art Bell:  
-Well, that's called just-
+Well, that's called "just broke."
 
 [00:36:29] Whitley Strieber:  
 Struggling to confirm it before the show, but I was unable to do so.
@@ -743,15 +755,21 @@ Yeah.
 So, in what sense are we the same?
 
 [00:53:31] Scott Mandelker:  
-The Earth's rock is the body of its consciousness. The human fleshy body is the form of our consciousness. The sun's radiant, luminous sphere is the body of its consciousness. It's not so different from sort of high-level animism, which is not so different from the mystics' view all around the world that it's all alive.
+The Earth's rock is the body of its consciousness. The human fleshy body is the form of our consciousness. The sun's radiant, luminous sphere is the body of its consciousness. It's not so different from sort of high-level animism, which is not so different from the mystics' view all around the world that it's all alive, or-
 
 [00:53:55] Art Bell:  
-Or, well, that would be the Native American view, certainly, wouldn't it?
+Well, that would be the Native American view, certainly, wouldn't it?
 
 [00:53:58] Scott Mandelker:  
 Yeah, sure. They talk about that.
 
-[00:53:58] Art Bell:  
+[00:53:59] Art Bell:  
+Mother Earth.
+
+[00:53:59] Scott Mandelker:  
+Yeah.
+
+[00:54:00] Art Bell:  
 The living Earth.
 
 [00:54:01] Scott Mandelker:  
@@ -929,15 +947,27 @@ Oh. And now we're getting into, you know, sort of a-
 A bottom-line type.
 
 [01:01:05] Scott Mandelker:  
-Fear type. Well, it isn't the bottom. It's not.
+Fear type. Well, it isn't the bottom-
 
-[01:01:07] Art Bell:  
-Look, I will let- I will give you lots of time to tell us how wonderful it's going to be.
+[01:01:06] Art Bell:  
+Well, it's not- Look, I will let-
+
+[01:01:08] Scott Mandelker:  
+It isn't the bottom line, actually.
+
+[01:01:09] Art Bell:  
+I will give you lots of time to tell us how wonderful it's going to be.
 
 [01:01:13] Scott Mandelker:  
 No, no, no, I won't.
 
 [01:01:13] Art Bell:  
+Just-
+
+[01:01:14] Scott Mandelker:  
+I won't.
+
+[01:01:14] Art Bell:  
 Just- no, it's fine. You can. You can. It's your job. But I want to know, physically, how many people are not likely to see the other side of the change, should it occur, say, next week?
 
 [01:01:26] Scott Mandelker:  
@@ -1129,16 +1159,22 @@ Absolutely not.
 [01:13:56] Art Bell:  
 All right, David. You know Scott is kind of handling most of the metaphysical side of this. Maybe you better do a little rehash of- you know, he talked about the Earth and the Sun as virtual living beings. Now maybe you can give us a little bit of the science side as you did on the last program regarding the Earth and the Sun and the interaction between the planetary bodies. Can you give us a little of the science side of this?
 
-[01:14:23] David Wilcock:  
-Why don't I use the discussion that I've started? Because I was getting to a point-
+[01:14:22] David Wilcock:  
+Mm-hmm. Why don't I use the discussion that I've started? Because I was getting to a point-
 
 [01:14:28] Art Bell:  
 Absolutely, go ahead.
 
 [01:14:29] David Wilcock:  
-Directly into that discussion of science.
+Segue directly into that
 
 [01:14:30] Art Bell:  
+Yes.
+
+[01:14:31] David Wilcock:  
+Discussion of science.
+
+[01:14:31] Art Bell:  
 By all means.
 
 [01:14:32] David Wilcock:  
@@ -1238,7 +1274,13 @@ Okay, fine. But we also must note here that the Bermuda Triangle is famous for w
 Right. However, there are other cases where, for example, a Miami Airlines 727 jet goes through the vortex. They disappear completely from the radar screen for 10 minutes. Okay, they were gone.
 
 [01:21:11] Art Bell:  
-I have never heard this. When did this-
+I had never heard this.
+
+[01:21:11] David Wilcock:  
+And-
+
+[01:21:12] Art Bell:  
+When did this occur?
 
 [01:21:14] David Wilcock:  
 This is also in Charles Berlitz's 1974 book, The Bermuda Triangle.

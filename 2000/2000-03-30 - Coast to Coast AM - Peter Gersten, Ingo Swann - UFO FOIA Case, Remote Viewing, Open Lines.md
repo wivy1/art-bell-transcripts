@@ -356,10 +356,16 @@ You would not get a single thing. Exactly. And people have done this on the inte
 So in other words, Peter, that's how they screwed you.
 
 [00:24:55] Peter Gersten:  
-Well, they're not saying they didn't surface any documents with red or corner or a large a football field in it. What they're saying is that none of the responses were consistent with what I was looking for. So that's why I'm going to ask for the responses. But that's based on their opinion,
+Well, they're not saying they didn't surface any documents with red or corner or a large a football field in it. What they're saying is that none of the responses were consistent with what I was looking for. So that's why I'm going to ask for the responses.
 
-[00:25:14] Keith Rowland:  
-And you have no documents to prove otherwise, right?
+[00:25:12] Keith Rowland:  
+But that's-
+
+[00:25:13] Art Bell:  
+Yeah.
+
+[00:25:13] Keith Rowland:  
+That's based on their opinion, and you have no documents to prove otherwise, right?
 
 [00:25:16] Peter Gersten:  
 Right. That's why I'm putting in either voluntarily having them supply me with the responses pursuant to the search vis-a-vis the emails and the keywords, or I'll just put in another FOIA request for those responses.
@@ -3068,10 +3074,16 @@ Well, I never discussed it with anyone, but I know that I've got one in my neck.
 In your neck?
 
 [03:08:31] Caller 9:  
-In my neck. I was asleep one night.
+In my neck. Um.
 
-[03:08:37] Art Bell:  
-Okay. No, go ahead.
+[03:08:34] Art Bell:  
+Hmm.
+
+[03:08:35] Caller 9:  
+I was asleep one night. Okay.
+
+[03:08:40] Art Bell:  
+No, go ahead.
 
 [03:08:41] Caller 9:  
 All right. I was in. I live in Sacramento, and I was in North Sac at a boyfriend's house, and we used to sleep out in the backyard during the summertime, but this is more toward fall. Anyway, I said I'll be right in. I'm gonna get some warm on.

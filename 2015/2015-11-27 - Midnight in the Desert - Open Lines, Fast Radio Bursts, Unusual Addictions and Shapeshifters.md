@@ -351,11 +351,20 @@ I, you know, I thought about it, and then I just thought that's just insane.
 [00:22:51] Art Bell:  
 Insane. Okay, so here's the one that's got to be for you. I mean, surely you are addicted to something.
 
-[00:23:03] Art Bell:  
+[00:23:03] Caller 3:  
 Ooh, that's scary.
 
+[00:23:03] Art Bell:  
+He's thinking there.
+
 [00:23:05] Caller 3:  
-Yeah, you know what I'm addicted to?
+Yeah.
+
+[00:23:05] Art Bell:  
+Yeah.
+
+[00:23:06] Caller 3:  
+I'm addic- You know what I'm addicted to?
 
 [00:23:07] Art Bell:  
 What?
@@ -577,7 +586,13 @@ And this just happened?
 It was about two years after the possession.
 
 [00:35:27] Art Bell:  
-I'm saying spontaneously, a hole developed, and yeah, that's pretty weird. Maybe you are possessed.
+I'm saying spontaneously, a hole developed, and-
+
+[00:35:30] Caller 5 (Phantom):  
+Yeah.
+
+[00:35:31] Art Bell:  
+Yeah, that's pretty weird. Maybe you are possessed.
 
 [00:35:36] Caller 5 (Phantom):  
 No, I apologize for all the noise in the background. I have a 24-year-old cat that wants to get on your show.
@@ -913,13 +928,31 @@ And remember the name. The Squatty Potty.
 Yes, we've actually advertised it on this program.
 
 [00:49:32] Caller 9:  
-Yes, yes, and I will be ordering that. It'll make it a lot more convenient because from hemorrhoids and I found out it's because of the toilet. Ah well. And squatting was recommended to me. You can call it a weird addiction. Ah, oh,
+Yes, yes, and I will be ordering that. It'll make it a lot more convenient because from hemorrhoids and I found out it's because of the toilet.
+
+[00:49:45] Art Bell:  
+Ah, well.
+
+[00:49:45] Caller 9:  
+And squatting was recommended to me.
+
+[00:49:49] Art Bell:  
+Ah-
+
+[00:49:49] Caller 9:  
+And you can call it a weird addiction.
+
+[00:49:51] Art Bell:  
+Ah, oh.
+
+[00:49:52] Caller 9:  
+Because-
 
 [00:49:52] Art Bell:  
-No, it's not that weird. I mean, you know, your alternative certainly is, but I had to bleep that out. What?
+No, it's not that weird. I mean, you know, your alternative certainly is, but I had to bleep that out.
 
-[00:50:01] Caller 9:  
-Okay, no, I'm fine with that.
+[00:50:00] Caller 9:  
+What? Okay, no, I'm fine with that.
 
 [00:50:03] Art Bell:  
 Yeah, thanks. I mean, you know, the visual is just too much. All right, thank you very much for the call. Somebody once said to me, "Gentlemen, don't do that in the shower." And so that could give you some clue as to why I bleeped him. Hey, hello there, Brandon. You're on the air.
@@ -2520,7 +2553,13 @@ About now,
 Still breaking up a little, but go try it.
 
 [01:55:38] Caller 27 (Bill):  
-All that guy wanted was for people to say "you." I hate the fact that people called up and disrespected him so much. There's we have all the proof that we're going to get.
+All that guy wanted was for people to say "you." I-
+
+[01:55:44] Art Bell:  
+I know.
+
+[01:55:44] Caller 27 (Bill):  
+I hate the fact that people called up and disrespected him so much. There's we have all the proof that we're going to get.
 
 [01:55:52] Art Bell:  
 Well, I look. I don't think that asking for proof is disrespect.
@@ -2837,7 +2876,7 @@ Okay.
 So when I was a child, I was fishing with my dad, and he was doing a project for Public Works Canada on Lake Erie. This is on the Canadian side, right?
 
 [02:11:04] Art Bell:  
-Okay, real quick because we have to go to.
+Okay, real quick because we have to go to Fast Blast.
 
 [02:11:05] Caller 31 (Doctor Strange):  
 Okay. Anyways, we saw this thing, and it looked like it was spiraling. Like I thought it was dolphins jumping, but I was 11 years old.

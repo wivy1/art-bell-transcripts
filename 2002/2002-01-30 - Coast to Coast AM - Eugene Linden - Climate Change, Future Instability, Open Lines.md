@@ -1081,7 +1081,13 @@ By these chemicals was far worse-
 Mm.
 
 [01:11:00] Eugene Linden:  
-Than what these guys had imagined. It was much more rapid, and then the ozone hole was discovered in '87, and we took action-
+Than what these guys had imagined. It was-
+
+[01:11:01] Art Bell:  
+Is-
+
+[01:11:02] Eugene Linden:  
+Much more rapid, and then the ozone hole was discovered in '87, and we took action-
 
 [01:11:06] Art Bell:  
 Yes.

@@ -1102,7 +1102,13 @@ The technology that you're using and the quality of the signal is just amazing.
 It is amazing. You're right about that, Will. It is astounding. Anyway, do you have a question?
 
 [01:30:30] Caller 1 (Will):  
-I was listening to a replay a few weeks ago of your interview with Bugs, and I will say that is the most convincing story I've ever heard of anyone out any Bigfoot story I've ever heard.
+I was listening to a replay a few weeks ago of your interview with Bugs, and I will say that is the most convincing story I've ever heard
+
+[01:30:40] Art Bell:  
+Oh yeah.
+
+[01:30:40] Caller 1 (Will):  
+Of anyone out- any Bigfoot story I've ever heard.
 
 [01:30:44] Art Bell:  
 Oh yeah.
@@ -1363,7 +1369,13 @@ True.
 That's because the tops of the trees provide an awful lot of cover, and so you're going to have to be looking down at areas that are open and uncovered. Uncovered, and of course you could go over an area and with a thermal imager or something in the middle of the night and a stealthy blimp catch a glimpse of a sasquatch under the trees. But I just don't think it's all.
 
 [01:42:00] Caller 5:  
-Some drones that are out there nowadays, especially using FLIR, you know, forward-looking infrared. I mean, you can pick up a heat signature of a missing child.
+There's some drones that are out there nowadays, especially using FLIR,
+
+[01:42:06] Michael Rugg:  
+Mm-hmm.
+
+[01:42:06] Caller 5:  
+You know, forward-looking infrared. I mean, you can pick up a heat signature of a missing child.
 
 [01:42:12] Art Bell:  
 You can, but you know, when they're in dense forests, I understand even with FLIR they have a lot of difficulty.
@@ -1462,10 +1474,7 @@ Wow.
 Now these tapes have been around for almost 50 years, and so he took on the project, started listening to these tapes, and then he published a couple of papers for peer review, stating that the Bigfoot have language. And so we heard about this, and I mentioned it to a few of my science friends, and they, of course, made their inimitable remark about, well, just because the guy teaches language doesn't mean he's not a flake. So I said, okay, well then let's invite him out here in person so we can see if he's a flake or not. So we had a conference, and I invited Scott Nelson here, and he struck me as anything but a flake. He's a very nice man, easy to get to know. He's very open about his work, very skilled as a linguist, and he said that the Sasquatch tapes that he has been studying indicate that the Sasquatch speak with a basic Native American, combined with a bit of Spanish, a little bit of pidgin English, a very small amount of just a dab of Chinese, and a lot of animal mimicry.
 
 [01:50:31] Art Bell:  
-I guess that would actually make sense. They don't mingle really, and so they would pick up only little bits and pieces of different things, which is just what you said.
-
-[01:50:41] Art Bell:  
-All right, Claire on Skype, you're on the air with Mike.
+I guess that would actually make sense. They don't mingle really, and so they would pick up only little bits and pieces of different things, which is just what you said. All right, Claire on Skype, you're on the air with Mike.
 
 [01:50:46] Caller 8 (Claire):  
 Oh my God, Art, I love you, Art.
@@ -1747,10 +1756,10 @@ Oh yes.
 So, and he had a witness with him in the car, and she claimed that she saw the Bigfoot kneeling at the side of the road before it went in front of the headlights, and she could see it and it just looked like a normal flesh and blood Bigfoot.
 
 [02:00:10] Art Bell:  
-All right, all right, hold it right there. We're gonna.
+All right, all right, hold it right there. We're gonna-
 
-[02:00:13] Michael Rugg:  
-In the car, it was invisible.
+[02:00:11] Michael Rugg:  
+By the time it got in front of the car, it was invisible.
 
 [02:00:14] Art Bell:  
 All right, we've got a break here, Mike. So hold tight. Bigfoot is the subject. Michael Rugg is my guest. This, of course, is Midnight in the Desert in the Night.
@@ -2072,7 +2081,13 @@ That we can make our life long. Like I would be dead now if it wasn't for Wester
 I do too. Any indication of lifespan of a Bigfoot?
 
 [02:22:54] Michael Rugg:  
-Some people claim there's a woman in Tennessee who claims she spent the better part of 50 years watching a Bigfoot grow up. He was kind of a next door neighbor. He lived there for that time. She used to teach him words, English words. He used to teach her Bigfoot words. And it's a pretty elaborate claim. She backs it up with recordings, a dictionary of words, and host McGiggy.
+Some people claim there's a woman in Tennessee who claims she spent the better part of 50 years watching a Bigfoot grow up. He was kind of a next door neighbor. He lived there for that time. She used to teach him words, English words. He used to teach her Bigfoot words. And it's
+
+[02:23:10] Art Bell:  
+Wow.
+
+[02:23:10] Michael Rugg:  
+A pretty elaborate claim. She backs it up with recordings, a dictionary of words, and host McGiggy.
 
 [02:23:16] Art Bell:  
 Boy, I would sure love to interview somebody with a claim like that. I really would. Contact by the way, folks. Any Bigfoot real stuff? Contact me at `artbell@artbell.com`. That's `artbell@artbell.com`. And of course, if you know who is out there, contact me as well. You know who I'm referring to? Skinny Bob. That's a name for you, Skinny Bob. You're on the air.
@@ -2159,7 +2174,13 @@ Nothing to do with the Patterson film.
 No, Mike. But what I'm saying is that you're using an expert.
 
 [02:27:04] Michael Rugg:  
-No, no, no, no. Just because some men said that this is that and that's that, that doesn't prove anything.
+No, no, no, no.
+
+[02:27:05] Caller 18 (Duke):  
+You're using an expert.
+
+[02:27:06] Michael Rugg:  
+Just because some men said that this is that and that's that, that doesn't prove anything.
 
 [02:27:12] Caller 18 (Duke):  
 You're right. In fact, exactly. You just proved my point. That's what I'm telling you. You've got a guy who you say is an expert who came out and you're quoting him and citing him as the expert who says this could not have been done. And I'm telling you that 20 years later, 30 years later, the exact same thing happened and they were proven wrong.
@@ -2251,8 +2272,8 @@ Happened 30 years later with what the autopsy film that has nothing to do with t
 [02:29:47] Art Bell:  
 Right. He when he made that circle.
 
-[02:29:50] Michael Rugg:  
-All over the map here.
+[02:29:49] Michael Rugg:  
+You're all over the map here.
 
 [02:29:51] Art Bell:  
 Yeah, I know. I know.

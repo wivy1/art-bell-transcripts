@@ -938,10 +938,10 @@ Did this report conclude anything about the incident? Did it conclude in some wa
 Well, they concluded, Art, that apparently the planet and the human race had been under some kind of an observation, a survey of some kind.
 
 [00:54:56] Art Bell:  
-They actually concluded that?
+They actually included that?
 
 [00:54:58] Robert O. Dean:  
-They concluded that.
+They concluded that, yeah.
 
 [00:54:59] Art Bell:  
 Oh my goodness.
@@ -1490,7 +1490,19 @@ Oh yes.
 And you know they simply don't know what the hell they're talking about. They've not done their homework. They really haven't.
 
 [01:22:07] Art Bell:  
-Well, but they see they have done their homework in the sense that they've been educated all their lives about what such a thing would be, and it's not their fault that that's their belief system. It's how they've been educated, literally, Robert. So I mean, they believe that these are devils, and there's a lot of people who believe this, Robert. Not just a few, but-
+Well, but they- You see, they have done their homework in the sense-
+
+[01:22:10] Robert O. Dean:  
+Well, yeah-
+
+[01:22:10] Art Bell:  
+In the sense that they've been educated all their lives about what such a thing would be, and it's not their fault that that's their belief system. It's how they've been educated, literally, Robert.
+
+[01:22:24] Robert O. Dean:  
+Well-
+
+[01:22:25] Art Bell:  
+So I mean, they believe that these are devils, and there's a lot of people who believe this, Robert. Not just a few, but-
 
 [01:22:33] Robert O. Dean:  
 Oh, I know.
@@ -2705,7 +2717,13 @@ Some of them have gotten pretty sophisticated over the years, I they're probably
 You have personally seen them.
 
 [02:27:14] Robert O. Dean:  
-Yeah, some of those underground facilities are unbelievable. They're like five-star hotels.
+Yeah, some of those underground facilities, Art, are unbelievable.
+
+[02:27:18] Art Bell:  
+Well-
+
+[02:27:18] Robert O. Dean:  
+They're like five-star hotels.
 
 [02:27:19] Art Bell:  
 Well, Robert, look, I understand that we logically have to have a continuance of government capability in the case of a war.

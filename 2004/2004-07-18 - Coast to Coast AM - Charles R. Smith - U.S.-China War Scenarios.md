@@ -26,7 +26,7 @@ The porch on- well, the patio, I suppose, on this one restaurant floating down t
 Yeah. Well, what I'm trying to point out to the audience, sir, is that although, for example, what happened in your neighborhood definitely was reported here, that's about as far as it goes, and we don't hear about the rest of the world. And I'm trying to point out the weather is going bananas everywhere, not just where you are and where I am.
 
 [00:12:03] Caller 1 (Tom):  
-Oh yeah, it's insane. Well, anyways, I'm pretty interested in politics. I guess I don't know. I'm we stand election up here in Canada. I know if there's a loss, you kind of get into that on the show.
+Oh yeah, it's insane. Well, anyways, I'm pretty interested in politics. I guess. I don't know. We just had an election up here in Canada. I notice every so often you kind of get into that on the show. Now-
 
 [00:12:17] Art Bell:  
 Oh, sure, sure. Before I did this program, sir, I did nothing but politics.
@@ -1055,13 +1055,7 @@ Those guys actually oversee much of the nuclear weapons technology. In fact, tha
 Okay, so this then answers the question: Why you believe this chop off the head scenario is probably the right one to use with the Chinese?
 
 [01:21:43] Charles R. Smith:  
-Yeah, you have to- One of the things that Americans have a hard time dealing with is a problematic understanding of how to fight other nations based on their social structure. And again, that's something that we had to factor in. We've always had this question: Why, for example, when the Israelis come up to combat with extremely numerically superior forces on the other side, where they were able to prevail so handily? Well, the reason for that is they can find a fight essentially what they call a combined warfare doctrine. Their air force, their army operates and trains together all the time. It's a classic democracy setup. In a third world or totalitarian regime, you can't do that. If you're a brutal dictator, you don't want your air force generals sitting down and talking with your army generals because one day they might decide to stage
-
-[01:22:40] Art Bell:  
-An election.
-
-[01:22:40] Charles R. Smith:  
-And that's something that we found out, and this is, you know, the case in point of the Iraqi wars. The Iraqis had a tremendous armed forces with some very advanced equipment, but instead of fighting in a combined arms doctrine, it was just a bunch of guys driving tanks and a bunch of guys flying planes and sort of independently doing so.
+Yeah, you have to- One of the things that Americans have a hard time dealing with is a problematic understanding of how to fight other nations based on their social structure. And again, that's something that we had to factor in. We've always had this question: Why, for example, when the Israelis come up to combat with extremely numerically superior forces on the other side, where they were able to prevail so handily? Well, the reason for that is they can find a fight essentially what they call a combined warfare doctrine. Their air force, their army operates and trains together all the time. It's a classic democracy setup. In a third world or totalitarian regime, you can't do that. If you're a brutal dictator, you don't want your air force generals sitting down and talking with your army generals because one day they might decide to stage an election. And that's something that we found out, and this is, you know, the case in point of the Iraqi wars. The Iraqis had a tremendous armed forces with some very advanced equipment, but instead of fighting in a combined arms doctrine, it was just a bunch of guys driving tanks and a bunch of guys flying planes and sort of independently doing so.
 
 [01:23:01] Art Bell:  
 Have you read Tom Clancy's latest on General Franks and how he commanded the Desert Storm War?
@@ -1088,6 +1082,12 @@ Yes, but what I'm saying is, George Bush would have no choice but to retaliate e
 It certainly would, but you know, again, as I pointed out, there's the knee-jerk reaction, and then there's the winning combination, and you have to- it's a bloody cold business warfare in this case.
 
 [01:24:36] Art Bell:  
+Yes, but once they take out Los A-
+
+[01:24:36] Charles R. Smith:  
+And just one of many scenarios.
+
+[01:24:39] Art Bell:  
 Yes, but once they take out Los Angeles, you couldn't for one second imagine they're not prepared. In fact, if probably in progress and ready to take out many more cities, so you would just hit them with all you had, and you'd probably want them to know that as doctrine. Hold on, Charles, we're coming toward the top of the hour. Well, this is rough stuff indeed. So I guess I'll serve out my usual warning. This is rough stuff. If you can't handle it, turn the radio off. I'm Art Bell.
 
 [01:26:43] Ross Mitchell:  
@@ -1241,7 +1241,7 @@ Well, keep in mind when we came up against the Soviet Union, we opted not to go 
 Well, it's already happening though to some degree.
 
 [01:37:16] Charles R. Smith:  
-Actually, if you examine this, what we've done is we've taken China from the agrarian communist society, and what we're looking at now is actually a national socialist regime, better known as a fascist regime. They believe in personal ownership, but it's only in the hands of a limited few. So now we're looking at a fascist state, a modern, capable, very technically as well as militarily savvy, with extremely good technology, but still a very brutal totalitarian regime. Now, if you're a regime leader and you're given the alternative, I'll be in power tomorrow, or I won't be in power tomorrow, you'll very soon start echoing the return the motherland.
+Actually, if you examine this, what we've done is we've taken China from the agrarian communist society, and what we're looking at now is actually a national socialist regime, better known as a fascist regime. They believe in personal ownership, but it's only in the hands of a limited few. So now we're looking at a fascist state, a modern, capable, very technically as well as militarily savvy, with extremely good technology, but still a very brutal totalitarian regime. Now, if you're a regime leader and you're given the alternative, I'll be in power tomorrow, or I won't be in power tomorrow, you'll very soon start echoing the return to the motherland.
 
 [01:38:16] Art Bell:  
 Granted, if that if there is that sort of threat to the Chinese government,
@@ -1304,7 +1304,7 @@ Can you really show that there's a person in place who would be equivalent to Hi
 We don't necessarily have to have one. Remember, Galtieri in Argentina was you can't call him anything brilliant like Adolf Hitler.
 
 [01:45:03] Art Bell:  
-Even a total mindset among those who control the switches, whatever.
+Even a total mindset among those who control the switches, whatever. You know, something.
 
 [01:45:09] Charles R. Smith:  
 An example: in 1979, China went to war with North with Vietnam. They did not go to war with Vietnam because there was a border dispute between Vietnam and China. They went to war with Vietnam because the Vietnamese were in the process of overthrowing the Khmer Rouge in Cambodia, who were backed by the Chinese.
@@ -1430,7 +1430,13 @@ Yeah, they've got their problems. All right. So, but sometimes desperate times, 
 Well, this is true, but we again see differences in deployment and capability. The Russian nuclear submarine force is a hollow shell of what it used to be. The main Russian weapons development seems to be more oriented towards foreign sales than for domestic consumption.
 
 [02:01:20] Art Bell:  
-Well, we you may have heard me at the bottom of the hour as I listen to all of this, and then of course we haven't even touched on terrorism yet, but it almost is enough to make one long for the Cold War days. Maybe we remember them a little better than they were. And I went through the Cuban Missile Crisis and everything, but somehow today's situation, when you describe it as you have been doing, seems worse than the Cold War. Well, more dangerous.
+Well, we you may have heard me at the bottom of the hour as I listen to all of this, and then of course we haven't even touched on terrorism yet, but it almost is enough to make one long for the Cold War days. Maybe we remember them a little better than they were. And I went through the Cuban Missile Crisis and everything, but somehow today's situation, when you describe it as you have been doing, seems worse than the Cold War.
+
+[02:01:51] Charles R. Smith:  
+Well-
+
+[02:01:52] Art Bell:  
+More dangerous.
 
 [02:01:54] Charles R. Smith:  
 Being a Cold War baby myself and having hidden under the desk.
@@ -1496,10 +1502,19 @@ All right, hold it right there. When we get back, we're going to open the phone 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:48] Art Bell:  
-My guest is Charles Smith, and he's talking about doctrine in which a war can be fought, maybe even a nuclear war in a limited way. And I'll tell you, man, that gives me the heebie jeebies. Except for the Steves out there, Steve fast-blasts me from a location he refuses to admit, and says I'd thank anybody who takes out L.A. What a well, I can't say that in the air. Anyway, he says it's not a nice place. He thinks people would agree with him. No, that's just not true, Steve. Most people disagree with you, and most people would turn China into glass. That's the majority of them. I'm getting. We'll be right back. Well, I always want to give a you know, guests are not paid to come on here, so I always want to give them a chance to plug their book, and it's not a book not yet born, right, Charles? Charles?
+My guest is Charles Smith, and he's talking about doctrine in which a war can be fought, maybe even a nuclear war in a limited way. And I'll tell you, man, that gives me the heebie jeebies. Except for the Steves out there, Steve fast-blasts me from a location he refuses to admit, and says I'd thank anybody who takes out L.A. What a well, I can't say that in the air. Anyway, he says it's not a nice place. He thinks people would agree with him. No, that's just not true, Steve. Most people disagree with you, and most people would turn China into glass. That's the majority of them I'm getting. We'll be right back.
+
+[02:11:39] Art Bell:  
+Well, I always want to give a- you know, guests are not paid to come on here, so I always want to give them a chance to plug their book, and it's not a book not yet born, right, Charles? Charles?
 
 [02:11:51] Charles R. Smith:  
-Yes, that is correct. I'm sorry, I had my switch on mute so you wouldn't hear me coughing, hacking, and wheezing.
+Yes.
+
+[02:11:52] Art Bell:  
+Oh.
+
+[02:11:52] Charles R. Smith:  
+That is correct. I'm sorry, I had my switch on mute so you wouldn't hear me coughing, hacking, and wheezing.
 
 [02:11:57] Art Bell:  
 I wasn't listening anyway.

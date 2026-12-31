@@ -117,7 +117,7 @@ We have eyewitnesses who were there, who were on the site. Said, this is, "I was
 But we have others, for example, Master Sergeant Louis Rickett, who was the NCOIC of the Counterintelligence Corps, the sergeant in charge, if you will,
 
 [00:11:17] Art Bell:  
-It'd be good.
+He'd be good.
 
 [00:11:18] Kevin Randle:  
 He came forward, corroborated some of that testimony for it. We have Major Edwin Easley, the Provost Marshal, who talked about the creatures, who talked about the site north of Roswell, who gave us good ideas of what was going on on the site. So we have a wide range of individuals that can provide us with eyewitness testimony that leads us to the conclusion that what was found was extraterrestrial. Edwin Easley, as I said, told me specifically that it was extraterrestrial in origin.
@@ -249,10 +249,22 @@ Because meteorites are not picked up on radar, and B, if we track this thing bas
 Oh, they definitely don't do that, right?
 
 [00:21:00] Kevin Randle:  
-And see, what's interesting is they say the case from Nevada is dated using the Greenwich Mean Time,
+And see, what's interesting is they say the case from Nevada is dated using the
+
+[00:21:07] Art Bell:  
+Yes.
+
+[00:21:07] Kevin Randle:  
+Greenwich Mean Time,
 
 [00:21:08] Art Bell:  
-Local time. Do we have any craft on the ground, bodies, evidence, physical evidence of that?
+Yes, do-
+
+[00:21:08] Kevin Randle:  
+Zulu time.
+
+[00:21:09] Art Bell:  
+Do we have any craft on the ground, bodies, evidence, physical evidence of that?
 
 [00:21:12] Kevin Randle:  
 Not not from that at this point.
@@ -261,7 +273,7 @@ Not not from that at this point.
 All right, so then...
 
 [00:21:15] Kevin Randle:  
-We're going to research.
+We've just begun our research.
 
 There's another case from Ubatuba, Brazil, in 1957 where bits of metal were picked up and analyzed by the Brazilian government, who said it was magnesium of a purity unobtainable at Earth at the time. Those, that metal was analyzed again by Condon, who said, "Well, the sample we looked at wasn't that pure. Therefore, the whole, all the samples were not that pure," which is a conclusion that scientifically they couldn't draw.
 
@@ -1113,7 +1125,7 @@ It's absolutely true, and so photographic evidence or the value of it is diminis
 Yeah, right.
 
 [01:14:41] Art Bell:  
-All right. On our toll-free line, you're on the air with Kevin Randle. Hello. Hello there.
+On our toll-free line, you're on the air with Kevin Randle. Hello. Hello there.
 
 [01:14:46] Caller 13:  
 Hello.
@@ -1749,10 +1761,10 @@ Well, I thought a lot of what the president had to say yesterday was very chilli
 Uh-huh. Well, you know what is amazing to me? Him being the president of the United States, if anybody has the ability to get his word and his message out, it's this man. And you know, I mean, who is he to start going off and putting down on talk show hosts? This is a free country - where it used to be. I'm not so sure if my generation is going to have much of a free country in the next 10 to 20 years, or even in the next couple.
 
 [02:03:12] Art Bell:  
-Yeah,
+Yeah.
 
 [02:03:13] Caller 22 (Otis):  
-Who is he?
+But who is he? You know.
 
 [02:03:14] Art Bell:  
 I kind of wonder. I kind of wonder about the same thing, my friend. Thank you.
@@ -2355,7 +2367,13 @@ Oh boy.
 disintegrated.
 
 [02:32:31] Art Bell:  
-Oh boy. I over in the Far East, I was near a B-52 that went down, and it's like the world's ending. I'm really sorry to hear that. I take it all the crew and so forth was killed.
+Oh boy.
+
+[02:32:32] Caller 32 (Bill):  
+Yeah.
+
+[02:32:32] Art Bell:  
+I over in the Far East, I was near a B-52 that went down, and it's like the world's ending. I'm really sorry to hear that. I take it all the crew and so forth was killed.
 
 [02:32:44] Caller 32 (Bill):  
 Yeah, nobody on the ground, fortunately, even though it happened right on the base.
@@ -2944,7 +2962,13 @@ Right.
 And I feel that that video documents cronyism in the Clinton administration beyond any shadow of a doubt. It documents a lot of cronyism in Arkansas, but a lot of the charges it makes, unfortunately, I think, don't stand.
 
 [03:00:22] Caller 39:  
-It's got executive producer of 60 Minutes on it.
+It's got
+
+[03:00:23] Art Bell:  
+It-
+
+[03:00:23] Caller 39:  
+executive producer of 60 Minutes on it.
 
 [03:00:25] Art Bell:  
 Yeah, I know.
@@ -3484,7 +3508,7 @@ Let's see. I was listening to your commercial.
 Yeah.
 
 [03:18:45] Caller 45:  
-Off guard. I'm calling about the crime bill, which is not much has happened on it in the last...
+Caught me off guard. I'm calling about the crime bill, which is not much has happened on it in the last...
 
 [03:18:58] Art Bell:  
 It's in trouble.

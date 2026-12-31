@@ -816,16 +816,22 @@ Oh.
 Oh, I don't think they could as easy. So many parts of the world that we could do. If you had a list of you know, for example, you have a top ten list of terrorist countries or big cells, and we're not waging in effect a small war. Should we get hit of a certain magnitude, we'll run a random number generator and pick two of them and obliterate them. Now, if you just if that were done with reasonable certainty among terrorists, they would have an interesting incentive among themselves, not just not to hit us.
 
 [01:12:53] Art Bell:  
-Okay. Well, let me get this straight. You're saying we issue a sort of a general proclamation that if we get hit hard biologically with nuclear weapons, whatever, that our response would be to spin a bottle and pick two terror organizations' names and just wipe them off the face.
+Okay. Well, let me get this straight. You're saying we issue a sort of a general proclamation that if we get hit hard biologically with nuclear weapons, whatever, that our response would be to spin a bottle and pick two terror organizations' names and just wipe them off the face of the earth.
 
 [01:13:13] Bart Kosko:  
-Right, in addition-
+Right, in addition to the culpr-
 
 [01:13:14] Art Bell:  
-Whether they were responsible or not?
+Whether they were responsible-
 
 [01:13:16] Bart Kosko:  
-Well, here's the point. In all likelihood, you're never going to catch the culprits here.
+Right. Well, here's the point, Art. In all likelihood-
+
+[01:13:17] Art Bell:  
+Or not?
+
+[01:13:17] Bart Kosko:  
+You're never going to catch the culprits here.
 
 [01:13:20] Art Bell:  
 Yeah, that's right.
@@ -987,7 +993,7 @@ The real question is who files first, and if somebody comes up in order to file 
 And you're saying it could be a really big deal.
 
 [01:26:14] Bart Kosko:  
-It be a big deal.
+Could be a big deal.
 
 [01:26:15] Art Bell:  
 All right, all right, Professor, hold tight. We're at the top of the hour. Yes, we have all these laws. We prohibit so much in research in these areas, and the Chinese are not so prohibited. What happens if they get it all together first? Maybe that'd be a good question for the professor. What would we face if they filed all the patents?
@@ -1182,13 +1188,13 @@ Provided some of those molecules hit the shirt, I think absolutely. And so, and 
 Before the bullet could get there, the sh-
 
 [01:40:52] Bart Kosko:  
-No, no, no, no. But some of the devices for smart vests or armor are such that when the bullet impacts, it triggers lots of chemical, electrochemical reactions.
+No, no, no, no. But when they- some of the devices for smart vests or armor are such that when the bullet impacts, it triggers lots of chemical, electrochemical reactions.
 
 [01:41:05] Art Bell:  
 Wow!
 
 [01:41:05] Bart Kosko:  
-Brief moment tighten up. There's something called shear thickening fluid.
+That brief moment, tighten up. There's something called shear thickening fluid.
 
 [01:41:09] Art Bell:  
 Wait a minute. So you're telling me the shirt or the whatever it is I'm wearing would react as the bullet made its impact.
@@ -1461,7 +1467,13 @@ Well, that's true. And then there's electric lines. Now, there's been a big cont
 There has been, and IEEE Spectrum recently summarized several of the major studies on that. And so far, on that, that appears to not cause any problem. And also, you can kind of move away from that, and the energy falls off with inverse square distance. It's very different, Art, than holding a device directly to your skull, your ear. I mean, that potentially is asking for trouble.
 
 [02:02:15] Art Bell:  
-Well, I suppose you could put it on a belt clip and use a, you know, a headphone microphone setup, right?
+Well, I suppose you could put it on a belt clip and use a, you know, a headphone microphone setup.
+
+[02:02:22] Bart Kosko:  
+Right.
+
+[02:02:23] Art Bell:  
+Right?
 
 [02:02:23] Bart Kosko:  
 I'm sure this-

@@ -401,10 +401,10 @@ Yay!
 Yay! Yeah! And-
 
 [00:34:33] Art Bell:  
-Well, you were immortal a long time before the you know that appears, but
+Well, you were immortal a long time before the you know that appears, but that's-
 
-[00:34:38] Nancy Sinatra:  
-That's sweet. It's going to be fun two days because Tom Jones is working that night, May 9th, at the spa in Palm Springs, and then the next night we do our show at the same venue. So it's a nice hotel casino. So it'll be fun. I'm looking forward to that.
+[00:34:39] Nancy Sinatra:  
+Well, that's sweet. But it's going to be fun two days because Tom Jones is working that night, May 9th, at the spa in Palm Springs, and then the next night we do our show at the same venue. So it's a nice hotel casino. So it'll be fun. I'm looking forward to that.
 
 [00:34:58] Art Bell:  
 I live out here in the desert, so not very far away. We're kind of like Palm Springs here. It's a beautiful place. So how was it being the daughter of Frank Sinatra? I mean, is there? Can you see the parallel? What I wanted to ask is, can you see the parallels now in your children, With your experience, you know, being the daughter of Frank.
@@ -1931,10 +1931,10 @@ Thank you very much. Eric in Edmonton, Canada, simply says, "What would make me 
 Yeah.
 
 [03:21:24] Art Bell:  
-You know, how long would it take you to accept the chip if it was it took you absolutely
+You know, how long would it take you to accept the chip if it was- it took you-
 
-[03:21:28] Hal Lindsey:  
-Couldn't make any, you couldn't work, you couldn't hold a job, you couldn't buy anything, you couldn't sell anything. I think that'd be a pretty strong economic reason.
+[03:21:27] Hal Lindsey:  
+If you absolutely couldn't make any- you couldn't work, you couldn't hold a job, you couldn't buy anything, you couldn't sell anything. I think that'd be a pretty strong economic reason.
 
 [03:21:37] Art Bell:  
 I wonder how far from that we could be. I mean, as I watch the headlines every day, it seems like not very far at all.

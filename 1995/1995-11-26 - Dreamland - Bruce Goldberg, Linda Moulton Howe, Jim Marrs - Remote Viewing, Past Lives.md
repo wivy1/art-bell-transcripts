@@ -296,10 +296,10 @@ Okay. Well, first, one of the keys that I use is naturally the history of you ha
 And he found out silver futures results. He won $100,000 and made $100,000 on silver futures on a way very different than the way Hillary Clinton did with other with ticker.
 
 [00:23:54] Art Bell:  
-Now you're talking. But
+Now you're talking.
 
 [00:23:55] Bruce Goldberg:  
-He did. He did it. It was reported about 1986 or '87 in the Wall Street Journal of all places, which fully documented.
+But he did. He did it. It was reported about 1986 or '87 in the Wall Street Journal of all places, which fully documented.
 
 [00:24:01] Art Bell:  
 Really?
@@ -317,10 +317,10 @@ Of course.
 Remote viewing.
 
 [00:24:20] Bruce Goldberg:  
-Well, see, remote viewing, I call it progression. See, it's really the same thing. Oh well,
+Well, see, remote viewing, I call it progression. See, it's really the same thing.
 
 [00:24:25] Art Bell:  
-Rose by any other name. My question was, are you able to do it?
+Oh, well, a rose by any other name. My question was, are you able to do it?
 
 [00:24:28] Bruce Goldberg:  
 Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of it that I did in 1990. It was around Christmas time of 1990, and I did one of my age progressions going into the future of this current life on my current frequency, which we'll discuss later.
@@ -614,10 +614,10 @@ All right, Dr. Goldberg, stand by. Just a moment. We'll be right back to you. I'
 Okay. Well, first, one of the keys that I use is naturally the history of you having these. If you have a dream, or let's just say a content dream that is repetitive, that you're getting over and over again, that is by all definition, even my harshest antagonists and critics will admit that's the subconscious mind trying to tell you something. Now you're looking at the accuracy of it. Obviously, if you have a history of these that are repeated and they come true, well, you've got a good ratio. If it's just a one-shot deal, then I wouldn't worry too much about it. Let me show you a scientist who actually did this to show you how we talk about remote viewing. One of the biggest names in remote viewing is Russell Targ. He used to be at SRI. Russell Targ, in the early '80s, he wrote a book called The Mind Race with Keith Harary about his work up there. What he did was when he left SRI because he didn't like the government getting their grubby little hands on, Department of Defense mostly, and controlling the projects, mostly for negative uses. Of course, they were trying to train CIA agents to go into remote view into Moscow and pick up secrets from the behind closed doors there. Well, what he found out was that after he left there, he used this technique himself, and this was written up in the Wall Street Journal of all places. He did the remote viewing to get to go into the future. This is a time concept again, and he found out silver futures results. He won $100,000 and made $100,000 on silver futures on a way very different than the way Hillary Clinton did with other with ticker.
 
 [00:57:17] Art Bell:  
-Now you're talking. But
+Now you're talking.
 
 [00:57:18] Bruce Goldberg:  
-He did he did it. It was reported about 1986 or '87 in the Wall Street Journal of all places, which is fully documented.
+But he did. He did it. It was reported about 1986 or '87 in the Wall Street Journal of all places, which is fully documented.
 
 [00:57:24] Art Bell:  
 Really?
@@ -635,10 +635,10 @@ Of course,
 Remote viewing.
 
 [00:57:43] Bruce Goldberg:  
-Well, see, remote viewing, I call it progression. You see, it's really the same thing. Oh well,
+Well, see, remote viewing, I call it progression. You see, it's really the same thing.
 
 [00:57:48] Art Bell:  
-Rose by any other name. My question was, are you able to do it?
+Oh, well, a rose by any other name. My question was, are you able to do it?
 
 [00:57:52] Bruce Goldberg:  
 Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of it that I did in 1990. It was around Christmas time of 1990, and I did one of my age progressions, going into the future of this current life on my current frequency, which we'll discuss later.
@@ -701,10 +701,10 @@ And I'm that kind of madman. I keep going at it until I get it. That's impossibl
 What Thomas Edison did. There's an old story about Thomas Edison that's been corroborated many times. What he did was he knew right before falling asleep he had his greatest insights, but of course he could fall asleep and not remember them. So what he would do, he would lie on his couch in his house in New York somewhere, and he would have these metal balls like beauty on the bounty gear in his hand, and he would have a metal plate placed right just under where his hands were. When he was just about to fall asleep, he dropped the metal balls into the pan, wake himself up, take that brilliant idea and invent the light bulb. That's a true story. He did that too. Motion picture camera and projector. He did it with light bulb. He did it with dozens, dozens of other inventions. So right before going to sleep, into your dreamland level, so to speak, you have your most profound intuitiveness, your most profound scientific predictors, this really progress? What you're doing is actually-
 
 [01:02:17] Art Bell:  
-Well, if he had known Dr. Goldberg, then could you have put him in an alpha state during wakefulness, and maybe today we'd have a better light bulb. And
+Well, if he had known Dr. Goldberg, then could you have put him in an alpha state during wakefulness, and maybe today we'd have a better light bulb.
 
 [01:02:26] Bruce Goldberg:  
-We have the exact the exact rate to kill JFK.
+And we'd have the exact the exact rate of who killed JFK.
 
 [01:02:31] Art Bell:  
 All right, Dr. Goldberg, stay right where you are. Nine one. The faxes are just pouring in on this earthquake business. Yes, I know, folks. We all heard it from various sources, and it is odd. Here's here's just I'll give you a sample. Art regarding the mystery earthquake the other night. I too was very curious. I too heard the report of a magnitude 8.5. So got into the internet to the usual Art Bell listener websites, and gave me, and here is the following from USGS, and he, and it is not recorded here. And he goes on. Either there is a strange cover-up going on, can't figure out why, or possibly Reuters and everyone relying on them, like ABC, made a typo of the magnitude, and/or are trying to ignore it, and hoping nobody notices. So yet we don't know whether it was misreported, or reported accurately, and is simply being shut up right now. We have no idea, and this is not normally the case with earthquakes. So who knows? Back to Dr. Goldberg. Are you there, Doctor?
@@ -1118,6 +1118,9 @@ Um, we we kind of left off at the top of the hour, in the middle of this. In oth
 
 [01:16:34] Bruce Goldberg:  
 Well, I can, I can speak for myself, and in fact, you know, when I tape, I do a lot of, as you know, television interviews and radio interviews where I do live regressions on the air and live on tape as well on television. And what I do is, and I love doing that because it shows that it's like you know, it's like being in court. The way I do not ask leading questions. In fact, I will say, where are you? What do you perceive? I don't say you're in 1820 in an English carriage right now, aren't you? See, that's leading. What I I simply say, where are you? What's going on? What do you see? What do you perceive? What's what's happening? And I just ask them the questions, and they give me the answers. So in reality, now, am I thinking? Am I tuning into them psychically? I'll tell you right now, no, because I never get any visions or any intonations what a patient is going to tell me. Patients very often will read my mind. In fact, that telepathy is one of the characteristics of a medium level hypnotic trance.
+
+[01:17:23] Art Bell:  
+Really?
 
 [01:17:23] Bruce Goldberg:  
 But I can say right now, I do not see auras. I don't have a silver veil over my eyes. I don't have any experience other than strictly clinical, just asking the questions and of course doing the what we call the superconscious mind tap, where I'm training them to access their own higher self. Because the purpose of what I'm doing here is really empowerment. That's why I dislike a lot of the other approaches that are very codependently oriented. Here, what I'm doing is training the patient to be totally independent of me in the shortest amount of time and to go on with their lives and actually to create and maximize their own destiny in the shortest period of time.
@@ -1572,7 +1575,22 @@ What he means, what, doctor, what he means is he doesn't remember dreams.
 You don't remember them, but you go into REM for three hours a night.
 
 [01:47:44] Caller 11:  
-Well, as a child, I can remember dreams, but I have not remembered dreams in probably 30 years. Okay, Dad, I have a hard time going to sleep, also. Right.
+Well, as a child, I can remember dreams.
+
+[01:47:46] Bruce Goldberg:  
+Okay.
+
+[01:47:46] Caller 11:  
+But I have not remembered dreams in probably 30 years.
+
+[01:47:50] Art Bell:  
+Okay, that-
+
+[01:47:50] Caller 11:  
+And then I have a hard time going to sleep, also.
+
+[01:47:52] Art Bell:  
+Right.
 
 [01:47:52] Bruce Goldberg:  
 Okay, now insomnia is a big issue, and there is a tape I have, which is also on how to very simply, very naturally guide you into very natural sleep, because you have to deal with these. If you have insomnia, you automatically are very compromised in your emotional and energy cleansing of your day-to-day life. Insomnia is a real no-no. So it's very simple to get rid of. I mean, it is absolutely one of the easiest things I deal with.

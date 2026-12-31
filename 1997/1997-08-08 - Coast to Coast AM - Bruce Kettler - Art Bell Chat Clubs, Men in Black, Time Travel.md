@@ -843,13 +843,13 @@ Oh no! Absolutely not.
 So you really couldn't have.
 
 [00:50:51] Caller 5:  
-No, you can turn it down the first time. Then you have one cuton to.
+No, you can turn it down the first time. Then you have one katun to-
 
 [00:50:58] Art Bell:  
 That obviously is a measure of time.
 
 [00:51:00] Caller 5:  
-Yes, it's like the Mayan calendar, but the scientists that translate the Mayan calendar really have it all wrong. A kton is not 20 years like they say. It's really 5.4223 years. That's roughly rounding it off.
+Yes, it's like the Mayan calendar, but the scientists that translate the Mayan calendar really have it all wrong. A katun is not 20 years like they say. It's really 5.4223 years. That's roughly rounding it off.
 
 [00:51:13] Art Bell:  
 Well, I must say you've got your act together. I would like to expose you to some of my audience.

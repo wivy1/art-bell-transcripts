@@ -910,10 +910,10 @@ But that means the UN has to have teeth, and the members of the UN are Chamberla
 Well, I think we've allowed it to atrophy in that direction. I think we sort of like washed our hands of it. We think that it's anti-U.S. and therefore we don't need it. And then when we need it, then when we want to have this grand coalition, okay, then we realize how much it's decayed. Okay. See, George Bush needs the United Nations because so many people say that we need to have international consensus.
 
 [01:24:07] Art Bell:  
-Oh, he needs a rubber stamp from the.
+Oh, he needs a rubber stamp from the United Nations.
 
 [01:24:08] Michio Kaku:  
-He needs a rubber stamp, but I see that rubber stamp.
+Well, he needs a rubber stamp, but I see that rubber stamp.
 
 [01:24:10] Art Bell:  
 Professor, hold on. We'll pick up on this when we get back from the high desert. I'm Art Bell.

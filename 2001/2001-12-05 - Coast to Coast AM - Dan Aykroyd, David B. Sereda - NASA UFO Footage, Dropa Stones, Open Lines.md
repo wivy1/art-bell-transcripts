@@ -694,10 +694,10 @@ Who's brilliant, brilliant. You know, he's into Velikovsky and those guys, and y
 I mean, I know it's work, it's work, but at the same time, it really did look like you must have had a lot of fun doing it.
 
 [00:51:04] Dan Aykroyd:  
-I always have fun when I work with those guys and Murray and Ramis. It was really great. We you know took over New York or a good part of it for that, and then we built on the Columbia Soundstage in the Valley there for perhaps one of the biggest sets that have ever been constructed. We had the whole, the full, full soundstage for the top of the building in the first movie, and it was great to have their resources behind us and to you know just to come to work and see that anything you write can be created if you have enough labor, time, and money. You know, see the Terror Dogs there, and you know the Slimer model and Mr. Stay Puft. There was a they had a small person walking down Broadway. He was about four foot tall, and they had a scale model of Broadway there. You know, these were just wonderful days.
+I always have fun when I work with those guys and Murray and Ramis. It was really great. We you know took over New York or a good part of it for that, and then we built on the Columbia Soundstage in the Valley there for perhaps one of the biggest sets that have ever been constructed. We had the whole, the full, full soundstage for the top of the building in the first movie, and it was great to have their resources behind us and to you know just to come to work and see that anything you write can be created if you have enough labor, time, and money. You know, see the Terror Dogs there, and you know the Slimer model and Mr. Stay Puft. There was a they had a small person walking down Broadway. He was about four foot tall, and they had a scale model of Broadway there. You know, these were just wonderful days, and-
 
 [00:51:55] Art Bell:  
-And when you were, you know, it must be hard. And here's the other thing I wanted to always ask about: when you were firing your weapons, and you did that many times at various apparitions, obviously when you made the movie, you had to sit there firing the weapon without anything really coming out of it. How do you learn to do that?
+When you were, you know, it must be hard. And here's the other thing I wanted to always ask about: when you were firing your weapons, and you did that many times at various apparitions, obviously when you made the movie, you had to sit there firing the weapon without anything really coming out of it. How do you learn to do that?
 
 [00:52:16] Dan Aykroyd:  
 Well, I you know actors can act. They can pretend and believe that there's you know some kind of an entrapment particle beam coming out of the instrument, but for most of it, Ivan would just you know, if there was an apparition we were pointing at, he would he'd be up on a stepladder way up high with a grip spotting him, and he'd be waving a pie plate at us.
@@ -1144,7 +1144,19 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Well, I'll tell you, this song describes Osama bin Laden, right down the line. Dan Aykroyd and David B. Sereda are here, and they'll be right back. Once again, Dan Aykroyd and David Sereda, and just one last question, Dan, before we blast into NASA for a second: Do you believe, flat out question, blunt question, do you believe we're being visited by extraterrestrials?
 
 [01:25:54] Dan Aykroyd:  
-I do. I believe that why extra dimensionals, extraterrestrials. I believe that we are being visited by beings in possession of a superior, advanced, futuristic technology that enables them to wink in and out of beyond the fourth dimension that we perceive every day, and possibly bend gravity to skip through time. And David's book has an extraordinary theory about how this would be technically and scientifically possible. There was a British Defense Ministry spokesman, I forget his name. I know Nick Pope would know about him, but he was a guy in the 50 Lord something from the you know from the Ministry of Defense. He said, postulated that we are being visited by as many as 23 different species, and that it's been going on since the beginning of recorded time. And certainly, people say, "Where's the proof, Dan? Where's the evidence?" Well, you know, there's paintings, there's now photos, there's extraordinary amount of videotape now that you can get, and you know those things on videotape. That's not helicopters. It's not Venus. Not the moon. It's these machines. Now, is it us in the future coming back to reengineer our DNA to make us in the future stronger?
+I do. I believe that why extra dimensionals, extraterrestrials. I believe that we are being visited by beings in possession of a superior, advanced, futuristic technology that enables them to wink in and out of beyond the fourth dimension that we perceive every day, and possibly bend gravity to skip through time. And David's book has an extraordinary theory about how this would be technically and scientifically possible. There was a British Defense Ministry spokesman, I forget his name. I know Nick Pope would know about him, but he was a guy in the 50 Lord something from the you know from the Ministry of Defense. He said, postulated that we are being visited by as many as 23 different species, and that it's been going on since the beginning of recorded time. And certainly, people say, "Where's the proof, Dan? Where's the evidence?" Well, you know, there's paintings, there's now photos, there's extraordinary amount of videotape now that you can get, and you know those things on videotape. That's not helicopters. It's not Venus.
+
+[01:27:12] Art Bell:  
+No.
+
+[01:27:12] Dan Aykroyd:  
+Not the moon. It's-
+
+[01:27:13] Art Bell:  
+No.
+
+[01:27:14] Dan Aykroyd:  
+It's these machines. Now, is it us in the future coming back to reengineer our DNA to make us in the future stronger?
 
 [01:27:22] Art Bell:  
 Possible.

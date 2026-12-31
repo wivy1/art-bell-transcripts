@@ -1042,13 +1042,19 @@ Even though they're sleeping attack dogs, I'm still no fool. They both sat down 
 Still there,
 
 [00:45:46] K. T. Frankovich:  
-Somewhere here. I was just very quiet, and suddenly it stepped out from behind a tree. Now, the creature was also gone, but this time, when this being stepped out from behind the tree, he had a bag in his arms. If you think of like a burlap bag, sure, but it was made out of this metallic substance, this white, shiny metal substance. It had a tie on it like a rope, and you, I knew this creature was in it because it was big. It was the size of what the creature would have been, and he was holding it.
+Somewhere here. I was just very quiet, and suddenly it stepped out from behind a tree. Now, the creature was also gone, but this time, when this being stepped out from behind the tree, he had a bag in his arms. If you think of like a burlap bag-
+
+[00:46:11] Art Bell:  
+Sure.
+
+[00:46:12] K. T. Frankovich:  
+But it was made out of this metallic substance, this white, shiny metal substance. It had a tie on it like a rope, and you, I knew this creature was in it because it was big. It was the size of what the creature would have been, and he was holding it.
 
 [00:46:32] Art Bell:  
 Ah, yes.
 
 [00:46:32] K. T. Frankovich:  
-And I had a very clear shot of those six digits holding that bag. Very, very good visual point of view. He began to run, and it was the most incredible thing I have ever think of. An Olympic athlete runner, the muscles actually bulge when he began to run. He ran like a gazelle. Do you know what a Thomson gazelle is?
+And I had a very clear shot of those six digits holding that bag. Very, very good visual point of view. He began to run, and it was the most incredible thing I have ever... Think of an Olympic athlete runner, the muscles actually bulge when he began to run. He ran like a gazelle. Do you know what a Thomson gazelle is?
 
 [00:47:15] Art Bell:  
 I do.

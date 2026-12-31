@@ -290,7 +290,13 @@ I just heard you're about, and you're either in New England or in Canada. More l
 No, sir. I'm in District Heights, Maryland. I do have a slight accent.
 
 [00:27:05] Art Bell:  
-You do. I mean, you must be from Canada or somehow.
+You do. I mean, you must-
+
+[00:27:06] Caller 2:  
+My mother was-
+
+[00:27:07] Art Bell:  
+You must be from Canada or somehow.
 
 [00:27:09] Caller 2:  
 No, my mother was born in England.
@@ -299,10 +305,10 @@ No, my mother was born in England.
 In England, well, you said "a boot".
 
 [00:27:13] Caller 2:  
-Well, whatever.
+Well, whatever, but-
 
 [00:27:13] Art Bell:  
-But anyway, come on now, hit me square on with an honest answer to my question. There's significant, even perhaps overwhelming evidence. They're brewing bugs to kill us all over here, and they will use them. And I'm asking you honestly, what you would do about that? Now, can you give me an answer to that or not?
+Anyway, come on now, hit me square on with an honest answer to my question. There's significant, even perhaps overwhelming evidence. They're brewing bugs to kill us all over here, and they will use them. And I'm asking you honestly, what you would do about that? Now, can you give me an answer to that or not?
 
 [00:27:33] Caller 2:  
 What I would do is apologize to the Iraqi people for what we did to them during the Gulf War, because hundreds of thousands of Iraqis were murdered, civilians.
@@ -1277,13 +1283,19 @@ Okay, it has to do with my Kahuna. I lived in Hawaii. Actually, my family's been
 Oh, so pretty well off.
 
 [01:06:40] Dallas Thompson:  
-Yeah, he actually had amazing artifacts.
+Yeah, he actually had amazing artifacts, Art. I mean-
 
 [01:06:43] Art Bell:  
 Hawaiian real estate is very-
 
 [01:06:45] Dallas Thompson:  
-Yeah, and that's where I'm getting at. The actually, there was some people interested in buying some of his land, and he didn't want to sell his tribe's land.
+Yeah, and that's where I'm getting at. The actually, there was some people interested in buying some of his land, and he didn't want to sell-
+
+[01:06:51] Art Bell:  
+Yeah.
+
+[01:06:52] Dallas Thompson:  
+His tribe's land.
 
 [01:06:53] Art Bell:  
 Yeah.
@@ -3701,10 +3713,10 @@ How old are you?
 He's 31 and he's done everything.
 
 [02:14:14] Caller 11 (Madeline):  
-I'm 31 and I've done everything too.
+I'm 31 and I've done everything too, but-
 
 [02:14:16] Dallas Thompson:  
-But we ought to meet sometime for coffee.
+Exactly. Well, we ought to meet sometime for coffee.
 
 [02:14:18] Caller 11 (Madeline):  
 No, that's okay. I don't think my husband would like that too much.
@@ -3743,16 +3755,22 @@ So well, all shamans and meditators.
 I understand, but I mean, isn't it possible that pharmaceutical prolonged experience?
 
 [02:14:53] Dallas Thompson:  
-I'm actually considered a star child or an indigo. Someone said I'm a walk-in. I don't know. Looking into it. I'm just awake. I have a got 4.0 grade average psychology in college.
+I'm actually considered a star child or an indigo.
+
+[02:14:55] Art Bell:  
+Yeah.
+
+[02:14:55] Dallas Thompson:  
+Someone said I'm a walk-in. I don't know. Looking into it. I'm just awake. I have a got 4.0 grade average psychology in college. I've-
 
 [02:15:02] Art Bell:  
 You know what? I believe that.
 
 [02:15:04] Dallas Thompson:  
-Yeah, and my dad's a genius. He's a mathematic wizard. I'm just a really smart guy.
+Yeah, and my dad's a genius. He's a mathematic wizard. I'm just a really smart guy that-
 
 [02:15:08] Art Bell:  
-That I actually do believe that. You got you came you 4.0.
+I actually do believe that. You got you came you 4.0.
 
 [02:15:12] Dallas Thompson:  
 Yeah, that's when I actually all my tapes are on audio tape. By the way, all my books were.
@@ -4531,7 +4549,7 @@ So I feel I would be invited to visit. That's it.
 [02:35:00] Art Bell:  
 Well, there you are.
 
-[02:35:01] Dallas Thompson:  
+[02:35:01] Caller 17 (Darlene):  
 Okay.
 
 [02:35:02] Art Bell:  
@@ -4790,16 +4808,28 @@ Well, we do, Dallas says we do, and he's got the photograph.
 I do, and actually, the commercial satellites have blockers in them, so when they get to a certain part, they're not allowed to.
 
 [02:40:23] Art Bell:  
-You know what? Actually, that's true. They do block some things out in satellite photos.
+You know what? Actually, that's true.
+
+[02:40:24] Dallas Thompson:  
+It is true.
+
+[02:40:24] Art Bell:  
+They do block some things out in satellite photos.
 
 [02:40:27] Dallas Thompson:  
-I actually have some photos that made it through.
+But I actually have some photos that made it through.
 
 [02:40:29] Art Bell:  
 Really?
 
 [02:40:30] Dallas Thompson:  
-I would like to share them with you. You can clearly see the hole, and on different planets too.
+I would like to share them with you. Maybe I'll email them to you, Art.
+
+[02:40:31] Art Bell:  
+You can clearly see the hole?
+
+[02:40:33] Dallas Thompson:  
+You ca- and on different planets too.
 
 [02:40:35] Caller 20 (Todd):  
 Okay, okay. One other question: If we're going to be able to go to safe places, you're going to help us know where to go?

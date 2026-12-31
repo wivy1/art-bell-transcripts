@@ -1298,7 +1298,7 @@ All the way over in Maui.
 Yes, that's the first time I ever heard you.
 
 [01:20:42] Art Bell:  
-That would have been age v age, and now you're in Northwest Connecticut.
+That would have been KHVH, and now you're in Northwest Connecticut.
 
 [01:20:46] Caller 15:  
 Yes.
@@ -2518,22 +2518,22 @@ That's too bad. That's too bad because there was a lot of noise. You know, a big
 Okay, well, just that I can remember when you had the man from Oklahoma City on.
 
 [02:34:37] Art Bell:  
-The man from Oklahoma City was a very reputable man.
+The man from Oklahoma City was...
 
-[02:34:40] Caller 25 (Don):  
-He, he made a heck of a story.
+[02:34:39] Caller 25 (Don):  
+The reporter. A very reputable man. He made a heck of a case, and I was waiting for...
 
 [02:34:41] Art Bell:  
-No, no, no, no, no, no. You're wrong again. See, your memory is very selective. He was an investigator for the television station, KFOR Television, in Oklahoma City.
+No, no, no, no, no, no. No, you're wrong again. See, your memory is very selective. He was an investigator for the television station, KFOR Television, in Oklahoma City.
 
 [02:34:50] Caller 25 (Don):  
 Oh, okay. I did. I remember that. I thought he was an investigative reporter, but he's just an investigator.
 
 [02:34:54] Art Bell:  
-An investigator,
+An investi... A PI.
 
 [02:34:56] Caller 25 (Don):  
-PI. But anyway, I just remember him. I was just waiting for the story to break, and it just... it never did, or at least it hasn't yet.
+But anyway, I just remember him. I was just waiting for the story to break, and it just... it never did, or at least it hasn't yet.
 
 [02:35:00] Art Bell:  
 And nor has it changed.
@@ -2695,16 +2695,16 @@ I'm not beyond believing there is a conditioning process underway.
 I believe that too because I know that there was things that they knew about Pegasus 51 a couple years ago.
 
 [02:39:08] Art Bell:  
-Boy, and
+Boy...
 
 [02:39:08] Caller 26:  
-For it to be released now.
+And for it to be released now.
 
 [02:39:10] Art Bell:  
 There sure have been a lot of recent discoveries, haven't there?
 
 [02:39:13] Caller 26:  
-It makes you stop and say, "Well, it's like the guy last night from Australia. You stop and evaluate your personal life, and you live your life according to what you can.
+Makes you stop and say, well, it's like the guy last night from Australia. You stop and evaluate your personal life, and you live your life according to what you can.
 
 [02:39:22] Art Bell:  
 That's right.
@@ -3222,7 +3222,7 @@ He says, I don't... He says in the article, I'm reading it here, it says, I don'
 It is not... Yeah, but it is not for an individual grand juror to get up proclaiming conspiracies and blah, blah, blah. It is for the grand juror to sit there and receive evidence and decide whether indictments are justified based on that evidence.
 
 [03:08:19] Caller 32:  
-They refuse to show the evidence. He says there's considerable, considerable evidence that there were more than two people involved, and that should have been presented. And the families of the
+They refuse to show the evidence. He says there's considerable, considerable evidence that there were more than two people involved, and that should have been presented. And the families of the victims themselves-
 
 [03:08:29] Art Bell:  
 Well, if the evidence was so strong, then why didn't the rest of the grand jury walk out?

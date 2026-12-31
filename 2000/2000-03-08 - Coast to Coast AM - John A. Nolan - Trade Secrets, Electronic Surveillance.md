@@ -173,7 +173,13 @@ No kidding.
 Yeah.
 
 [00:26:31] Caller 2:  
-The one that. The one that I was thinking about. Oh shoot! I was going. I tried to call in last night a bunch of times and tell it to you.
+Uh-
+
+[00:26:31] Art Bell:  
+I-
+
+[00:26:31] Caller 2:  
+The one that- The one that I was thinking about. Oh shoot! I was going. I tried to call in last night a bunch of times and tell it to you.
 
 [00:26:42] Art Bell:  
 Now now you've lost it, haven't you?
@@ -724,8 +730,8 @@ No way in hell.
 [00:49:33] John A. Nolan:  
 The Official Secrets Act would have had both our hearts cut out.
 
-[00:49:36] Art Bell:  
-They'd have us both in jail.
+[00:49:35] Art Bell:  
+They'd have both- They'd have us in- both in jail.
 
 [00:49:38] John A. Nolan:  
 Yep, absolutely.
@@ -978,15 +984,34 @@ That's, that's true. So the, so what you're saying-
 They, they didn't ask- Well, what I'm saying is they didn't ask us.
 
 [01:02:53] John A. Nolan:  
-They didn't ask you. Well, as a matter of fact, this has all been part of a very mystical and serpentine process by which I'm actually on your show tonight because Bill Casey asked me or assigned me to ask you tonight if you're willing to surrender in the interest of your personal safety. You know, Bill Casey now, of course, the former CIA director who's been dead for eight or nine years. It was a very long-distance call, but he asked me to ask you if you're willing tonight. So, are you willing? So, obviously, you're not. But you know, it's you know,
+They didn't ask you. Well, as a matter of fact, this has all been part of a very mystical and serpentine process by which I'm actually on your show tonight because Bill Casey asked me or assigned me to ask you tonight if you're willing to surrender in the interest of your personal safety. You know, Bill Casey now, of course, the former CIA director who's been dead for eight or nine years. It was a very long-distance call, but he asked me to ask you if you're willing tonight. So, are you willing? So, obviously, you're not.
+
+[01:03:33] Art Bell:  
+Um.
+
+[01:03:34] John A. Nolan:  
+But you know, it's-
+
+[01:03:35] Art Bell:  
+I, you know, I-
+
+[01:03:36] John A. Nolan:  
+I guess the real question-
 
 [01:03:36] Art Bell:  
-John,
+John, John, John, John, John, John.
 
-[01:03:37] Art Bell:  
-John,
+[01:03:38] John A. Nolan:  
+Oh, I'm sorry.
 
-John, John. Oh, I'm sorry. I don't know. The answer is I'll give you my answer right now. I don't know. I'm thinking about it. I'm thinking about it. That's my honest answer. I really don't know. I'm not prepared to give you an answer.
+[01:03:38] Art Bell:  
+I don't know. The answer is- I'll give you my answer right now. I don't know.
+
+[01:03:42] John A. Nolan:  
+Yeah.
+
+[01:03:42] Art Bell:  
+I'm thinking about it. I'm thinking about it. That's my honest answer. I really don't know. I'm not prepared to give you an answer.
 
 [01:03:51] John A. Nolan:  
 Well, how about this? Let me ask you the question. Now, I,
@@ -1379,7 +1404,10 @@ Now, you know that in the early '90s, their economy started to go toes up.
 Oh yes, indeed.
 
 [01:16:14] John A. Nolan:  
-And as a result, they had to re withdraw, not retrench and withdraw, all of their forces from the group of Soviet forces in Eastern Europe and a massive amount of the aid that they had been going that had been going to Cuba and other places. Got cut off.
+And as a result, they had to re withdraw, not retrench and withdraw, all of their forces from the group of Soviet forces in Eastern Europe and a massive amount of the aid that they had been going that had been going to Cuba and other places
+
+[01:16:30] Art Bell:  
+Got cut off.
 
 [01:16:31] John A. Nolan:  
 Got cut off.
@@ -2932,6 +2960,9 @@ Hi, William.
 Great show tonight.
 
 [02:16:17] Art Bell:  
+Thank you.
+
+[02:16:17] John A. Nolan:  
 Thank you.
 
 [02:16:17] Caller 14 (William):  

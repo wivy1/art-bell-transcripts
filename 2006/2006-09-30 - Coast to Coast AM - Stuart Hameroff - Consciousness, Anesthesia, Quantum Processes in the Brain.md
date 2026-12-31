@@ -49,10 +49,22 @@ Yes, I did.
 Awesome. How you doing, Art?
 
 [00:25:05] Art Bell:  
-Well, I'm all right. As I mentioned, we're into our fourth day with no power here, but otherwise.
+Well, I'm all right.
 
-[00:25:11] Caller 1:  
-Well, I just wanted to call you and tell you that I'm so glad that you're all right. Well, George was worrying us last night, saying that they couldn't get a hold of you, and you know, was a little worried about you, but it's good to hear that you're all right.
+[00:25:05] Caller 1:  
+Glad th-
+
+[00:25:06] Art Bell:  
+As I mentioned, we're into our fourth day
+
+[00:25:07] Caller 1:  
+Yeah.
+
+[00:25:08] Art Bell:  
+With no power here, but otherwise-
+
+[00:25:09] Caller 1:  
+Yeah. Well, I just wanted to call you and tell you that I'm so glad that you're all right. Well, George was worrying us last night, saying that they couldn't get a hold of you, and you know, was a little worried about you, but it's good to hear that you're all right.
 
 [00:25:24] Art Bell:  
 Well, thank you. Yeah, lines are down everywhere. Big steel structures. You know, not the little ones, but the big steel power structures that hold the lines - they're down and they look like you know just a mess. So that gives you some idea what it's like here. When we walk to a restaurant or something, we have to step over downed trees. So it's pretty serious.
@@ -286,7 +298,13 @@ Art?
 That's me.
 
 [00:38:44] Caller 9:  
-Well, this is someone from Mississippi, and I wanted to tell you what happened to us. I'm sorry you were in that typhoon. I have never been in a typhoon, but I've been through many hurricanes, but this last storm, Katrina, we stayed home. The roof blew off to begin with. The ceiling fell in on me, so I went to another room and got in the bed. And all of a sudden, water was over the top of the bed.
+Well, this is someone from Mississippi.
+
+[00:38:50] Art Bell:  
+Okay.
+
+[00:38:50] Caller 9:  
+And I wanted to tell you what happened to us. I'm sorry you were in that typhoon. I have never been in a typhoon, but I've been through many hurricanes, but this last storm, Katrina, we stayed home. The roof blew off to begin with. The ceiling fell in on me, so I went to another room and got in the bed. And all of a sudden, water was over the top of the bed.
 
 [00:39:28] Art Bell:  
 Oh my God.
@@ -352,10 +370,22 @@ No, it's very, very rare. In fact, what you describe when you go to the dentist 
 Okay, well let me clarify. When I had my wisdom teeth removed, they gave me a shot of Sodium Pentothal.
 
 [00:48:20] Stuart Hameroff:  
-Okay, well then that's different. So you,
+Okay, well then that's different.
+
+[00:48:21] Art Bell:  
+And-
+
+[00:48:21] Stuart Hameroff:  
+So you-
 
 [00:48:22] Art Bell:  
-I remember the doctor put the needle in and just moved it a little bit, and I went, "wow. Can you do that again?" And he said, "sure." And then put the rest of it in, and I went, and I was gone. But no, I was definitely completely out of it during that experience, and boy, did I dream.
+I remember the doctor put the needle in and just moved it a little bit, and I went, "wow. Can you do that again?" And he said, "sure." And then put the rest of it in, and I went, and I was gone. But no, I was definitely completely out of it
+
+[00:48:40] Stuart Hameroff:  
+Hmm.
+
+[00:48:40] Art Bell:  
+During that experience, and boy, did I dream.
 
 [00:48:43] Stuart Hameroff:  
 Well, that's still. And a. First of all, you might have dreamt at the beginning and at the end coming out, and not in the middle, because it's kind of like you know diving a submarine. You go, you take it deep, and then you level off near the ocean floor. That's deep anesthesia. Then you come back up to the surface. So on the way down and the way up, you may dream, but in a deep anesthetic, you generally don't.
@@ -1117,7 +1147,13 @@ Right. Right.
 That happens in a biological system because in many ways it can happen in two ways. Well, they can be together. That's one way. The other way is to be driven by a coherent system like a laser. In other words, if you had two particles that were never entangled together previously, were never physically together, and they were separated, but you drove both of them with a particular laser, you could entangle them that way, so you can drive the system with some coherent source, which we think happens in the brain and in these microtubules, for example.
 
 [02:24:55] Caller 15 (Robert):  
-Again, from the psychic angle, is since they're not physically connected, they're separated. This runs in the family, like with my family. Basically, when somebody's hurt or something else, they know it. They'll a phone call will take place. And when I was a child, I used to scare my teachers really bad because I'd tell them things they're thinking and so on. But like I said, you mother and child situation that the mother on a you know the brain oscilloscope, the EEG will actually read she's feeling the pain when the child is the one getting administering the pain, she's really.
+Again, from the psychic angle, is since they're not physically connected, they're separated. This runs in the family, like with my family. Basically, when somebody's hurt or something else, they know it. They'll a phone call will take place. And when I was a child, I used to scare my teachers really bad because I'd tell them things they're thinking and so on. But like I said, you mother and child situation that the mother on a you know the brain oscilloscope, the EEG will actually read
+
+[02:25:25] Art Bell:  
+Mm-hmm.
+
+[02:25:25] Caller 15 (Robert):  
+She's feeling the pain when the child is the one getting administering the pain. She's reading it in her mind.
 
 [02:25:31] Art Bell:  
 Yes, but between mother and child, there is that original connection that we just spoke of a moment ago, right, Doctor?
@@ -1258,7 +1294,13 @@ I think so.
 I think so too. And I'm going to ask you the question where you did just before the last break, where you referred to consciousness continuing on in the form of shadow people, and I wanted to ask you both if -
 
 [02:36:36] Art Bell:  
-Now that - No, wait, that is not exactly at all what I said. I'm separating what people see in different vibrational states, from necessarily a soul or what once was a human carrying on. I'm not saying that, but go ahead.
+Now that - No, wait, that is not exactly at all what I said. I'm separating what people see in different vibrational states, from necessarily a soul or what once was a human carrying on. I'm not saying that.
+
+[02:36:53] Caller 20 (Greg):  
+Okay.
+
+[02:36:54] Art Bell:  
+But go ahead.
 
 [02:36:55] Caller 20 (Greg):  
 Okay, then I'll put it to in that hypothesis that if it continues on, and they indeed show up that way, I wanted to know if either one of you had happened to see the what I consider proof on that show, Ghost Hunters on the Sci Fi Channel, that has gotten two or three really good video clips of shadow people. So they must be something.
@@ -1282,13 +1324,13 @@ A few years ago, I had the pleasure of seeing the Dalai Lama speak at a conferen
 Okay.
 
 [02:37:56] Caller 21 (Chris):  
-And he studied quantum mechanics with a physicist, and he talked about that. And he said that there was no conflict at all between modern science and his Buddhist faith.
+And he studied quantum mechanics with a physicist, and he talked about that. And he said that there was no conflict at all between modern science and his Buddhist faith. And he said-
 
 [02:38:14] Stuart Hameroff:  
 Right.
 
 [02:38:15] Caller 21 (Chris):  
-And he said...
+And he says-
 
 [02:38:15] Art Bell:  
 Okay, I tell you what - we're so short on time. Go ahead and comment on that because I think it's profound, Doctor.

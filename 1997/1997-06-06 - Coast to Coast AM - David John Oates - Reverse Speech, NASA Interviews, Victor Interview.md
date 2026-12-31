@@ -1763,7 +1763,7 @@ They warned you-
 They warned you first. Get me to get McAdnall.
 
 [01:55:17] David John Oates:  
-Okay, that got me angry. And the next one's just as bad. Says, seal it, thirst the old way, purse in it, eliminate it. And actually, it doesn't actually say eliminate it because the e's not there. It just eliminate it. But the whole. Let me play it, then I'll explain what I think it means. See a surf yonder way, Earth, then it, no, no, no, this. See a surf yonder way, Earth, then it, no, no, no, this. Hearing that one, okay?
+Okay, that got me angry. And the next one's just as bad. Says, seal it, thirst the old way, hearse in it, eliminate it. And actually, it doesn't actually say eliminate it because the e's not there. Just says "'liminate it." But the whole. Let me play it, then I'll explain what I think it means. See a surf yonder way, Earth, then it, no, no, no, this. See a surf yonder way, Earth, then it, no, no, no, this. Hearing that one, okay?
 
 [01:55:44] Art Bell:  
 I hear it, but not as clearly.

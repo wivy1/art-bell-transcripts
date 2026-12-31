@@ -2053,7 +2053,13 @@ Hi, Art. This story starts when I'm about four years old. My father had taken me
 Sure.
 
 [03:12:58] Caller 22:  
-And so they got very quiet and let it go. And I can remember as I was growing, as I grew older, I would come into the house and always go to that closet. At 13 years of age, I was upstairs. This had all gone by. My dad was going through his cedar chest, pulled out an old army picture, and I was eating the ice cream. Oh, I can remember it. I just about dropped it. He opened it up, and this there he was in his army uniform, World War II, and he had his hands standing up behind this man and this woman. Well, I recognized him. I recognized my grandpa.
+And so they got very quiet and let it go. And I can remember as I was growing, as I grew older, I would come into the house and always go to that closet. At 13 years of age, I was upstairs. This had all gone by. My dad was going through his cedar chest, pulled out an old army picture.
+
+[03:13:16] Art Bell:  
+Mm.
+
+[03:13:16] Caller 22:  
+And I was eating the ice cream cone, I can remember, and I just about dropped it. He opened it up, and this there he was in his army uniform, World War II, and he had his hands standing up behind this man and this woman. Well, I recognized him. I recognized my grandpa.
 
 [03:13:29] Art Bell:  
 Oh boy.
@@ -2314,7 +2320,13 @@ And I observed the sheep standing in the corner of the fenced-in area, still as 
 Sure.
 
 [03:34:46] Caller 25:  
-A couple of days later, I saw same thing. Flock together munching, strange statue-like sheep on the other side of field not eating. So the next week, the same thing, but this time that rancher was there. So I asked him, you know, why the statue-like sheep was so weird? Did someone clock in the head or something? It's the darnest sheep, he said. That sheep won't eat in the daytime, only at night. I said, bizarre. He said, you can say that again. It's so scared of other. It's also scared other sheep, but product is product, and that's what counts. I said that's for sure. So that one night I was coming back from the party, and I was walking by, and I could see a lone sheep that the lone sheep eating or chewing in the moonlight. All the other sheep, needless to say, were sleeping. But I couldn't see the sheep put its head down to pull up grass or hay. You know what's going on here? I was kind of really was weird.
+A couple of days later, I saw same thing. Flock together munching, strange statue-like sheep on the other side of field not eating. So the next week, the same thing, but this time that rancher was there. So I asked him, you know, why the statue-like sheep was so weird? Did someone clock in the head or something?
+
+[03:35:04] Art Bell:  
+Hmm.
+
+[03:35:04] Caller 25:  
+It's the darndest sheep, he said. That sheep won't eat in the daytime, only at night. I said, bizarre. He said, you can say that again. It's also scared other sheep, but product is product, and that's what counts. I said that's for sure. So that one night I was coming back from the party, and I was walking by, and I could see the lone sheep eating or chewing in the moonlight. All the other sheep, needless to say, were sleeping. But I couldn't see the sheep put its head down to pull up grass or hay. You know what's going on here? I was kind of really was weird.
 
 [03:35:39] Art Bell:  
 You mean it was eating in midair?
@@ -2470,7 +2482,7 @@ Well, I come home from work every day, and I go to lie down on my day bed here, 
 Right.
 
 [03:43:09] Caller 27:  
-Well, one day I was talking to a fellow about this over the air as it happened, and I said, I told him about it, and he said, "Oh, you know, it's a psychanalytical thing. You think you're losing your identity, or you feel threatened, somebody's going to beat you, or something like that."
+Well, one day I was talking to a fellow about this over the air as it happened, and I said, I told him about it, and he said, "Oh, you know, it's a psychoanalytical thing. You think you're losing your identity, or you feel threatened, somebody's going to be you, or something like that."
 
 [03:43:27] Art Bell:  
 Yes.
@@ -2755,13 +2767,19 @@ And when I finally realized it was really something at the foot of my bed, it wa
 Yes.
 
 [04:10:57] Caller 29:  
-And well, it didn't scare me a bit. I thought, well, how about that? And I laid back down, and I got up next morning. I was trying to tell my grandfather about it, and he got mad. "The boy, you try and tell me my house is haunted," and left the breakfast table. Well, I went down to my aunt, and I told her she's very religious woman, and she said, "Lola, if you ever see anything like that again, say in the name of the Father, Son, and Holy Ghost, be gone."
+And well, it didn't scare me a bit. I thought, well, how about that? And I laid back down, and I got up next morning. I was trying to tell my grandfather about it, and he got mad. "The boy, you try and tell me my house is haunted," and left the breakfast table. Well, I went down to my aunt's, and I told her. She's very religious woman.
 
-[04:11:27] Art Bell:  
-Yes.
+[04:11:18] Art Bell:  
+Mm.
+
+[04:11:19] Caller 29:  
+And she said, "Lowell, if you ever see anything like that again, say in the name of the Father, Son, and Holy Ghost-"
+
+[04:11:26] Art Bell:  
+Be gone. Yes.
 
 [04:11:27] Caller 29:  
-What do you want? And they will talk to you.
+"What do you want? And they will talk to you."
 
 [04:11:30] Art Bell:  
 Well, look, I hate to cast the shadow of skepticism on your story, but I refuse to believe that anybody, anybody would see a ghost, a spirit, a presence at the foot of their bed, and then would turn around and go to sleep. I refuse to believe that. Now, that may be my own prejudice. I fully admit. But in my case, to see such a thing, to go to sleep, to go to sleep, give me a break. The thing I would more likely do to the bed is to wet it. I mean, I just that would just scare the heck out of me. At the minimum, and I sure as heck wouldn't go to sleep. Now, I have talked to no less than three or four people tonight who have had their ankles pulled, have had presences on the bed with them, and in each case, they have said, "I went to sleep. I just can't buy it." Now, you think about it, you people who have had some even little thing happen to you, like the big bang on my door the other night. It's still bothering me, and at the time that it occurred, I had an adrenaline rush that could only be compared with, you know, perhaps in encountering a burglar, or coming to blows with somebody who was breaking in your house, something like that. And so I find it just totally beyond the realm that anybody would have their ankle yanked on or some apparition at the foot of their bed and go, just sort of slide off to sleep. I have a really hard time with that. First-time caller line, you're on the air.

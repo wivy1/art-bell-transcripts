@@ -581,7 +581,7 @@ Some are worse, some aren't. Some- the most rapid, of course, is 10 years, and s
 Well, we worry a little bit about our children and hardly at all about their children.
 
 [00:57:06] Peter D. Ward:  
-Well, that-
+Well, that's-
 
 [00:57:06] Art Bell:  
 We don't think that far ahead.
@@ -1187,7 +1187,7 @@ Well-
 Would you go that far?
 
 [01:45:25] Peter D. Ward:  
-I was- here's a fly on the wall. I got to see-
+I was- here's a fly on the wall. I got to stand-
 
 [01:45:28] Art Bell:  
 Now Jill Tarter listens to me down at Arecibo, so-
@@ -1199,7 +1199,13 @@ I got to see Jill Tarter and Paul Allen side by side, and I handed Paul Allen a 
 Like the stare of death.
 
 [01:45:46] Peter D. Ward:  
-Oh, oh, and in actually a public forum, about a month later, she stood up in front of 200 astronomers and just completely lost it, castigating me in front of these scientists, really, not knowing what the hell I was doing. So I obviously touched a nerve.
+Oh, oh, and in actually a public forum, about a month later, she stood up in front of 200 astronomers and just completely lost it, castigating me in front of these scientists as-
+
+[01:45:59] Art Bell:  
+Really?
+
+[01:45:59] Peter D. Ward:  
+Not knowing what the hell I was doing. So I obviously touched a nerve.
 
 [01:46:03] Art Bell:  
 Well, I mean, the fact of the matter is, hopeful as they are, they have not yet found anything. And they have been looking for a while. Now, of course, they claim, as you know, that the new computer equipment will enable them to look exponentially at greater numbers of possible areas for life. I mean, just tremendous listening capability compared to what they have had. What about that?
@@ -2051,7 +2057,7 @@ Oh, he is indeed. Bill Calvin's tremendous.
 And, uh, he’s—he wrote a book called The Ascent of Mind, all about humans expanding their brain power after the ice ages.
 
 [02:46:04] Peter D. Ward:  
-Yep. No, he's just-
+Yep. No, he's tremendous.
 
 [02:46:05] Art Bell:  
 All right, uh, perhaps you can put a word in for me, Professor.
@@ -2174,10 +2180,10 @@ Back now to Professor Ward. Welcome back, Professor.
 Thank you, Art.
 
 [02:55:56] Art Bell:  
-I just- there are so many questions, but I'm going to try and stick with the phones in this last segment if we can. East of the Rockies, you're on the air with Professor Ward.
+I just- there are so many questions, but I'm going to try and stick with the phones in this last segment if we can. East of the Rockies, you're on the air with Professor Ward. Hello.
 
 [02:56:07] Caller 11:  
-Hello. Yes, thanks for taking my call.
+Uh, yes, thanks for taking my call.
 
 [02:56:09] Art Bell:  
 Boy, I can barely hear you, sir.
@@ -2267,13 +2273,25 @@ It really looks as if the moon is our flywheel that keeps us from flopping aroun
 Indeed. All right.
 
 [03:00:16] Peter D. Ward:  
-Goodness for the moon.
+Thank goodness for the moon.
 
 [03:00:17] Art Bell:  
 Wildcard line, you're on the air with Professor Ward. Good morning.
 
 [03:00:20] Caller 13 (Will):  
-Good morning. Hello, gentlemen. Another great show. This is Will, Madison, Wisconsin, listening to WIBA, 1310 AM.
+Good morning. Hello, gentlemen. Another great show.
+
+[03:00:23] Art Bell:  
+Ah, thank you.
+
+[03:00:23] Caller 13 (Will):  
+This is Will, Madison, Wisconsin, listening to WIBA-
+
+[03:00:27] Peter D. Ward:  
+Hi, Will.
+
+[03:00:27] Caller 13 (Will):  
+1310 AM.
 
 [03:00:28] Art Bell:  
 Thank you, Will.
@@ -2654,16 +2672,10 @@ It could be. I thought these craters died.
 Yeah, that's right. East of the Rockies, you're on the air with Professor Ward. Hello.
 
 [03:26:29] Caller 18 (Glenn):  
-Professor Ward, great show.
-
-[03:26:31] Peter D. Ward:  
-I appreciate it.
-
-[03:26:31] Caller 18 (Glenn):  
-Thank you.
+Professor Ward, great show. I appreciate it.
 
 [03:26:32] Art Bell:  
-Where are you?
+Thank you. Where are you?
 
 [03:26:33] Caller 18 (Glenn):  
 This is Glenn calling from South Texas.

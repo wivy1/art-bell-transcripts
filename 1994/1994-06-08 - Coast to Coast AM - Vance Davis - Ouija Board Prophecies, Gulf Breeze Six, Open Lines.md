@@ -94,7 +94,7 @@ Well, we three of us went to school together in 1983 in Pensacola, Florida. Then
 Parapsychology research.
 
 [00:05:42] Vance Davis:  
-Yes. Trying.
+Yes. Trying to-
 
 [00:05:42] Art Bell:  
 What in the world were you doing in a field like that in the military?
@@ -229,10 +229,16 @@ Okay.
 And never once an interesting side of this. When we've had Catholic Church officials, we've had them talk to us and everything else. Not one word was misspelled during the whole time.
 
 [00:10:18] Art Bell:  
-Not one word.
+Not one misspelling?
 
 [00:10:19] Vance Davis:  
-Out of eight sessions, not one misspelled word.
+Out of eight sessions-
+
+[00:10:20] Art Bell:  
+Really?
+
+[00:10:20] Vance Davis:  
+Not one misspelled word.
 
 [00:10:22] Art Bell:  
 Are you much at spelling?
@@ -268,7 +274,13 @@ You know that's a good question. I've never been asked that, but there could be.
 That's right.
 
 [00:11:30] Vance Davis:  
-You know, it's like someone saying, "Well, a gun kills." No, a gun doesn't kill. The person behind the gun kills.
+You know, it's like someone saying, "Well, a gun kills." No, a gun doesn't kill.
+
+[00:11:33] Art Bell:  
+That's right.
+
+[00:11:33] Vance Davis:  
+The person behind the gun kills.
 
 [00:11:35] Art Bell:  
 That's right. All right, so
@@ -934,10 +946,10 @@ Severe gun laws. Well, gun laws, anyway, of some significance.
 Yeah, the crime bill's a little worse, and then they'll probably get a little worse.
 
 [00:36:40] Art Bell:  
-Yeah, they're becoming more severe all the time.
+Yeah, they're becoming more severe all the time. That is true.
 
 [00:36:42] Vance Davis:  
-You open a floodgate, people come in. You that's the way I look at it. But I do agree with some control, but not the control that may end up at. Not that it's going to end up at that.
+You open a floodgate, people come in, you know. That's the way I look at it. But I do agree with some control, but not the control that may end up at. Not that it's going to end up at that.
 
 [00:36:54] Art Bell:  
 Vance, I want you to hold on. All right.

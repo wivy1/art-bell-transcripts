@@ -303,16 +303,16 @@ Oh, in Phoenix.
 In Scottsdale, actually.
 
 [00:39:13] Art Bell:  
-In Scott. Oh, in Scottsdale.
+In Scott- Oh, in Scottsdale. Okay.
 
 [00:39:14] Whitley Strieber:  
-It's Scottsdale and Phoenix are close together.
+But Scottsdale and Phoenix are close together.
 
 [00:39:16] Art Bell:  
 Right. It's all sort of a metroplex these days.
 
 [00:39:19] Whitley Strieber:  
-Yeah.
+Right. Yeah.
 
 [00:39:20] Art Bell:  
 All right. Well, I absolutely appreciate your coming on, my friend. And as I told Jaime, we'll try and do something later this week when time allows.
@@ -405,16 +405,16 @@ Well, we thought that you know that the first thought that comes to your mind is
 Yeah. Okay. Well, Derrel, you're here. You saw it. You're a witness too. Is that an accurate description?
 
 [00:48:50] Derrel Sims:  
-It is not only accurate. It is put as good as I've ever heard it put. The windshield was so lit up when I looked out and saw this, what it appeared to be a meteorite, but it didn't. It really didn't quite make any sense to me because it had. I've never seen a meteorite enter like that, and I've seen over 50 UFOs in my life since childhood, and I've never seen a UFO like that. So I never. It never came across my thinking that it was UFOs, but well, when you
+It is not only accurate. It is put as good as I've ever heard it put. The windshield was so lit up when I looked out and saw this, what it appeared to be a meteorite, but it didn't. It really didn't quite make any sense to me because it had. I've never seen a meteorite enter like that, and I've seen over 50 UFOs in my life since childhood, and I've never seen a UFO like that. So I never. It never came across my thinking that it was UFOs, but that it's probably meteoric.
 
-[00:49:25] Art Bell:  
-Derrel, when you said reenter like that, exactly how did it go? Was this a horizontally moving object or what?
+[00:49:24] Art Bell:  
+Well, when you- Derrel, when you said reenter like that, exactly how did it go? Was this a horizontally moving object or what?
 
 [00:49:32] Derrel Sims:  
-Well, it was. It did have a decline, but it was so brilliant in the sky and so quick, so quickly how it lit up, which didn't make sense to me. I mean, the meteorite should have lit up from a distance and then gone out or got a little brighter and then gone out. But this thing lit the entire sky. It started very quickly, and it was close. It was so close that I told Roger, says, "Well, that if that's meteorite, I said as soon as it hits the side of that hill out there, there's going to be a fire because the brush there is so dry in Southern California that time of the year that it was. There'd be no question; it'd be a fire. I mean, more-
+Well, it was. It did have a decline, but it was so brilliant in the sky and so quick, so quickly how it lit up, which didn't make sense to me. I mean, the meteorite should have lit up from a distance and then gone out or got a little brighter and then gone out. But this thing lit the entire sky. It started very quickly, and it was close. It was so close that I told Roger, says, "Well, that if that's meteorite, I said as soon as it hits the side of that hill out there, there's going to be a fire because the brush there is so dry in Southern California that time of the year that it was. There'd be no question; it'd be a fire. I mean-
 
 [00:50:11] Art Bell:  
-Moreover, 20 to 25 seconds is a very, very long time. You concur with that time?
+More- moreover, 20 to 25 seconds is a very, very long time. You concur with that time?
 
 [00:50:17] Derrel Sims:  
 Yes, and it just makes no sense why it would be a meteorite. Of course, as you'll find later in the story here, when the general begins to make his statement, as well as Roger telling the rest of the story, you'll see that there in fact was no meteorite.
@@ -1134,7 +1134,13 @@ We've discussed some of the details. You know how it is when you rehash things, 
 No,
 
 [02:01:09] Roger Leir:  
-But the general did. I was in front of it at that point. So perhaps you know, maybe some of whatever the energy system is in this thing was either leaking fuel, and that was burning as it was going through the atmosphere.
+But the general did.
+
+[02:01:11] General A:  
+'Cause I was in front of it, that's why.
+
+[02:01:13] Roger Leir:  
+So perhaps you know, maybe some of whatever the energy system is in this thing was either leaking fuel, and that was burning as it was going through the atmosphere.
 
 [02:01:27] Art Bell:  
 So the powers that be, for lack of a better phrase, are allowing all of this to be said because, in their view, the public isn't going to believe it anyway. However,
@@ -1146,7 +1152,7 @@ They're not prepared to accept it. Let's put it that way.
 They're not prepared to accept it. And yet, there's got to be some underlying motive beyond that to allow somebody like yourself to come on the air, general, and say these things. And I can only imagine that it's some sort of slow information channeling.
 
 [02:02:02] General A:  
-It's not myself. I'm definitely not the first. I'm way, way in the back. There are many, many other episodes and other men who have come forth. It's and if they want to, but they can't leak the housing out all at one shot.
+It's not myself. I'm definitely not the first. I'm way, way in the back. There are many, many other episodes and other men who have come forth. It's a slow education, and if they want to, but they can't, they can't leak the whole thing out all at one shot.
 
 [02:02:22] Art Bell:  
 All at one shot.
@@ -1212,10 +1218,16 @@ Now, however, however, Doctor Leir has known him for 30 years.
 Yeah, well, he's ex-CIA.
 
 [02:07:06] Art Bell:  
-No, he is not. Derrel Sims is ex-CIA. Doctor Leir. Excuse me,
+No, he is not. Derrel Sims is ex-CIA.
 
-[02:07:11] Caller 2 (Ken):  
-I'm sorry I said that.
+[02:07:09] Caller 2 (Ken):  
+Oh, okay. Excuse me.
+
+[02:07:09] Art Bell:  
+Doctor Leir is a-
+
+[02:07:10] Caller 2 (Ken):  
+Excuse me. I'm sorry I said that.
 
 [02:07:12] Art Bell:  
 Doctor Leir is a regular physician. He's a regular doctor.
@@ -1875,10 +1887,10 @@ So you buy it?
 Oh yeah, and I just want to hear more, and I want to hear more people's, you know.
 
 [02:37:50] Art Bell:  
-All right. Well, look,
+All right. Well, look, I-
 
 [02:37:51] Caller 8 (Ed):  
-Because the more that comes out,
+Story, because the more that comes out, you know.
 
 [02:37:52] Art Bell:  
 Obviously, I appreciate your input, sir.

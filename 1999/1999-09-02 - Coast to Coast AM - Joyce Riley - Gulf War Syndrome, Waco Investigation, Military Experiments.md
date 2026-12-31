@@ -1680,7 +1680,7 @@ Exactly, and it's funny if you read the Second Amendment, you know, the last par
 Well, I think if ultimately tested, sir, that a very great number of the laws that involve guns in the U.S. now constitutionally would be struck down. But you know what it takes to fight those laws? It takes money, it takes connections, it takes power, it takes politics, it takes all of the things that move America. As I told that caller, or that caller told me, that is what moves America. Have no doubt about it. Public interest, public pressure, money, politics, fear - all of those things. First-time caller line, you're on the air.
 
 [02:44:14] Caller 16:  
-Oh my God! I can't believe I actually got through. Can you hear me okay on the phone?
+Oh my God! I can't believe I actually got through. Can you hear me okay on this phone line?
 
 [02:44:17] Art Bell:  
 I can, sir. Yes.

@@ -919,7 +919,13 @@ Scientifically.
 Scientifically. Right, just hang on a minute. I'll - what happens is that this was a position formulated by Hoyle, the late Fred Hoyle, and Narlikar and Gold, and their idea was that there was a continuous creation of matter. In other words, hydrogen atoms, and this continuous creation of matter went to make up stars and went to make up galaxies.
 
 [01:23:38] Art Bell:  
-All right, hold that. Hold that. No, we have to. We have a continuous occurrence of the need to take a break. So we'll come right back to this. We're talking about the steady state universe theory that everything has always been and always will be. It's all the same, and it's always been that way forever.
+All right.
+
+[01:23:39] Adair Butchins:  
+And that -
+
+[01:23:39] Art Bell:  
+Hold that. Hold that. No, we have to. We have a continuous occurrence of the need to take a break. So we'll come right back to this. We're talking about the steady state universe theory that everything has always been and always will be. It's all the same, and it's always been that way forever.
 
 [01:25:14] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.

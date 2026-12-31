@@ -111,7 +111,19 @@ I would imagine. Yes, I would imagine at that temperature the snow is very dry o
 Yes.
 
 [00:15:41] Art Bell:  
-Like powder. It's going. You're going to have a lot of powder, partner. All right, thank you.
+Yeah.
+
+[00:15:41] Caller 1 (Sam):  
+It's like powder.
+
+[00:15:42] Art Bell:  
+It's going - you're going to have a lot of powder,
+
+[00:15:44] Caller 1 (Sam):  
+Yes.
+
+[00:15:45] Art Bell:  
+Partner. All right, thank you.
 
 [00:15:46] Caller 1 (Sam):  
 Thank you very much, Art.
@@ -2168,10 +2180,10 @@ Hey there.
 I'm noticing you were concerned a little bit about the weapons in space and about amateurs.
 
 [02:19:45] Art Bell:  
-I'm. Well, I don't know that the two are related. I hope the two aren't related, actually. But yes, I'm concerned about weapons in space. Yeah,
+I'm. Well, I don't know that the two are related. I hope the two aren't related, actually. But yes, I'm concerned about weapons in space.
 
 [02:19:53] Caller 11:  
-Because well, I guess I'm kind of invulnerable in the action. But I launched a satellite illegally just a few years ago.
+Yeah, because, well, I guess I'm kind of invulnerable in the action. But I launched a satellite illegally just a few years ago.
 
 [02:19:59] Art Bell:  
 You did what?
@@ -2186,7 +2198,13 @@ You did what now? You launched a satellite.
 Yeah, it's got a telescope on it and a digital camera.
 
 [02:20:05] Art Bell:  
-And it went. Well, it went out of the Earth's.
+And it went - well, it went -
+
+[02:20:07] Caller 11:  
+Yeah, it's -
+
+[02:20:08] Art Bell:  
+Out of the Earth's -
 
 [02:20:09] Caller 11:  
 Oh, you're on. You got ham, don't you? You work on the ham, right?
@@ -2225,7 +2243,7 @@ Yeah, pretty much. Well, just to show you how vulnerable it is, you know, for an
 Oh, I can tell.
 
 [02:21:18] Caller 11:  
-I believe I'm prediction number 86 or five. I can't remember. I did the prediction about cats.
+By the way, I believe I'm prediction number 86 or five. I can't remember. I did the prediction about cats.
 
 [02:21:22] Art Bell:  
 Yes, sir. You and who else did this? I mean, you couldn't have done it.

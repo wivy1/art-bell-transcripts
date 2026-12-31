@@ -2444,10 +2444,10 @@ Interesting show.
 Thank you.
 
 [02:19:42] Caller 7:  
-I have a theory, a question about a theory that I have about his red tape situation. Then I have a suggestion for payload. My first question is: Do you think that with all the red tape and nonsense you've had to go through to try to launch this personal rocket into space? Do you think that maybe the government is afraid that if you're successful in doing this, that you may be approached, or maybe even yourself or your crews kidnapped by foreign entities, and forced you to hand over the technology? I'm not ready for that
+I have a theory, a question about a theory that I have about his red tape situation. Then I have a suggestion for payload. My first question is: Do you think that with all the red tape and nonsense you've had to go through to try to launch this personal rocket into space? Do you think that maybe the government is afraid that if you're successful in doing this, that you may be approached, or maybe even yourself or your crews kidnapped by foreign entities, and forced you to hand over the technology?
 
-[02:20:13] Ky Michaelson:  
-One, but you know, I mean, I'm here to protect our hobby and our sport. And if somebody from another country was to say something to me, I definitely would. I mean, I would turn that over to the proper authorities because I mean, we want to protect what we've done. But who knows what's out there? I mean, you know, this day and age, anything is possible.
+[02:20:12] Ky Michaelson:  
+I'm not ready for that one, but I'll, you know, I mean, I'm here to protect our hobby and our sport. And if somebody from another country was to say something to me, I definitely would. I mean, I would turn that over to the proper authorities because I mean, we want to protect what we've done. But who knows what's out there? I mean, you know, this day and age, anything is possible.
 
 [02:20:33] Caller 7:  
 Now about the payload. When you plan on launching something into orbit, I guess in a future mission?

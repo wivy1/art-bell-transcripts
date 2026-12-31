@@ -85,7 +85,7 @@ I would say it was at least six foot and-
 Wow.
 
 [00:18:20] Caller 1 (Tim):  
-Long legs, long long body structure. Like it was really muscular. We fled in terror. Didn't mess with the beers. Got in the car and just got the heck out of there.
+Long legs, long body structure. Looked like it was really muscular. We fled in terror. Didn't mess with the beers. Got in the car and just got the heck out of there.
 
 [00:18:32] Art Bell:  
 Oh yeah, something like that could have absolutely prevented you from reaching full adulthood.
@@ -418,7 +418,7 @@ Actually, I do, don't I? And even maybe a little better because the audio is muc
 Yes.
 
 [00:31:40] Art Bell:  
-Okay. Well, anyway, what's up?
+Mm-hmm. Okay. Well, anyway, what's up?
 
 [00:31:42] Caller 4 (Marie):  
 Oh, not too much. Well, I had a strange experience when I was younger. I don't know if it had to do with UFOs or whatnot, but when I was nine years old, I had an encounter with an alien. I thought it was all a dream until I woke up and there was blood on my arm.
@@ -1195,7 +1195,13 @@ Victims.
 Uh-huh.
 
 [01:07:08] Caller 12:  
-And here's my take. When you look at child support, child protective services, divorce court, bunkered down bureaucratic institutions, which we're now seeing, it could be the Taliban realized that there's so much discontent and unhappy Americans and trouble. When you look at those institutions the IRS and parking meter, they may be looking to tap new recruits by attacking those things, and the foundation for that reasoning would be we get very little news out of what they actually do over there when they take over. But I heard somewhere they take out the government employees first; they convert them. So does this make you see where I'm coming from here? How could you be angry if you had to pay child support for 20 years, or your wife took your house, or the IRS took your? If you never engaged these people, then you're living in an alternate awareness. But those people who've had engagements, they're very bitter. I'm talking very bitter, and I just wonder because they chose such a specific crowd. In my opinion, it was a terrorist act.
+And here's my take. When you look at child support, child protective services, divorce court, bunkered down bureaucratic institutions, which we're now seeing, it could be the Taliban realized that there's so much discontent and unhappy Americans and trouble. When you look at those institutions the IRS and parking meter, they may be looking to tap new recruits by attacking those things, and the foundation for that reasoning would be we get very little news out of what they actually do over there when they take over. But I heard somewhere they take out the government employees first; they convert them.
+
+[01:07:52] Art Bell:  
+Mm-hmm.
+
+[01:07:53] Caller 12:  
+So does this make you see where I'm coming from here? How could you be angry if you had to pay child support for 20 years, or your wife took your house, or the IRS took your? If you never engaged these people, then you're living in an alternate awareness. But those people who've had engagements, they're very bitter. I'm talking very bitter, and I just wonder because they chose such a specific crowd. In my opinion, it was a terrorist act.
 
 [01:08:20] Art Bell:  
 Oh, clearly, yes. At this point, I think yes, it was. ISIS inspired is my best guess. That's what I said Wednesday, and it would appear as though that certainly is what it was. Everybody wrote to me and said, "Oh, no, no, no, no, Art, this was nothing but a workplace thing." We've had so many of. No, I said, probably ISIS inspired, if not directed, but inspired. And I'm scared to death. There will be more of it. I'm sorry to say, there will be people who are so disenfranchised, one way or the other, as that caller said, it's coming. No, correction, it's here. Outside the country, you're on the air, Larry. Hello.
@@ -1291,7 +1297,13 @@ Oh, really?
 Yes.
 
 [01:10:55] Caller 13 (Larry):  
-Wow, that's an incredible story. I can't believe it. I don't know what you would call that.
+Wow, that's an incredible story.
+
+[01:10:57] Art Bell:  
+It is.
+
+[01:10:57] Caller 13 (Larry):  
+I can't believe it. I don't know what you would call that.
 
 [01:11:02] Art Bell:  
 I'm not sure either, and so I don't call it anything except really strange.
@@ -1672,7 +1684,7 @@ Yeah, similar. Okay, I get it,
 And that's exactly what she was saying. It wasn't this broad. You can't say anything bad about Muslims. You can't say anything bad about Christians. It was, you know, very specific and very narrow. And I think that it's just a mischaracterization to present it as this broad, general thing, which is, like you said, you know, it's that's an opposition to the person. It's an opposition to free speech.
 
 [01:33:21] Art Bell:  
-Well, I think that there should be laws then against disparagement or with any religion. That kind of, I mean, why make it just Muslim?
+Right. Well, I think that there should be laws then against disparagement or with any religion. That kind of, I mean, why make it just Muslim?
 
 [01:33:36] Caller 16:  
 Yeah, I know. And if somebody was to make an incitement to kill Christians, then that would be prosecuted. You know, you could prosecute that also. There would be an action against that as well.
@@ -2005,7 +2017,13 @@ I said, like light bulbs, eating light bulbs.
 Yeah, like light bulbs, and you had me going the whole time. I was like flinching, going, "Oh, no, no, no, no!" But anyway,
 
 [01:46:20] Art Bell:  
-That first bite was pretty good, huh? Sounded good.
+That first bite was pretty good, huh?
+
+[01:46:21] Caller 20 (Fontaine):  
+Okay.
+
+[01:46:22] Art Bell:  
+Sounded good.
 
 [01:46:23] Caller 20 (Fontaine):  
 It was really. Hey, I was in it on the second and third bite.

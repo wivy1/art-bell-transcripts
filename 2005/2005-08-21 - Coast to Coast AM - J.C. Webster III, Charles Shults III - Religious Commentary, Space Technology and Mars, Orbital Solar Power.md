@@ -102,7 +102,13 @@ No, I have, I am angry at Edna.
 For?
 
 [00:13:06] J.C. Webster III:  
-Because I'm not going to get into the details, but she seems to think that she wants to go off and find another man, and she has been questioning me.
+Because I'm not going to get into the details, but she seems to think that she wants to go off and find another man.
+
+[00:13:13] Art Bell:  
+Aha.
+
+[00:13:13] J.C. Webster III:  
+And she has been questioning me.
 
 [00:13:14] Art Bell:  
 What in heaven's name could have brought her to a decision like that?
@@ -155,20 +161,20 @@ Boiling pits of sewage. Because that is where all the media pornographers are go
 [00:14:19] Art Bell:  
 Yes, yes. Look, global warming. G L O N A L warming.
 
-[00:14:25] J.C. Webster III:  
-Global warming.
+[00:14:24] J.C. Webster III:  
+Global warming, Mister Bell.
 
 [00:14:25] Art Bell:  
 Global warming. Well, Edna wrote this.
 
 [00:14:28] J.C. Webster III:  
-Well, that's right because I do not encourage my followers or anybody.
+Well, that's right because I do not encourage my followers or anybody
 
 [00:14:32] Art Bell:  
 Or perhaps you wrote it.
 
-[00:14:33] J.C. Webster III:  
-Into book learning, book learning is evil.
+[00:14:32] J.C. Webster III:  
+To get into book learning. Book learning is evil.
 
 [00:14:35] Art Bell:  
 Perhaps you wrote this.
@@ -582,28 +588,40 @@ Yes.
 What's food porn?
 
 [00:24:53] J.C. Webster III:  
-Food porn. The cooking shows where they make food look so delicious and make you want to eat. Gluttony is also a sin, Mr. Bell.
+Food porn. The cooking shows where they make food look so delicious and make you want to eat. Gluttony is also a sin, Mr. Bell. And I'll tell you what.
 
 [00:25:01] Art Bell:  
-Isn't this a basic human?
+Isn't this a basic
+
+[00:25:02] J.C. Webster III:  
+People - listen.
+
+[00:25:03] Art Bell:  
+Human
 
 [00:25:03] J.C. Webster III:  
 This is the same thing.
 
 [00:25:04] Art Bell:  
-Need.
+Need?
 
 [00:25:05] J.C. Webster III:  
-People need to eat, but they don't need to be fatsoes.
+People need to eat, but
+
+[00:25:06] Art Bell:  
+Bas-
+
+[00:25:06] J.C. Webster III:  
+They don't need to be fatsoes. And listen.
 
 [00:25:07] Caller 1 (Adam):  
-And listen, am I still on the air?
+Am I still on the air?
 
 [00:25:09] Art Bell:  
 Yeah, you're on.
 
 [00:25:10] J.C. Webster III:  
-Why don't you get him off the air?
+Well, why don't you get him off the air so I can make my point?
 
 [00:25:11] Caller 1 (Adam):  
 Well, I'm going to get off the air, and I appreciate it.
@@ -930,22 +948,40 @@ I don't need a degenerate, filthy European, decadent Canadian to tell me how God
 All right, well, you're not going anywhere further with that caller. Thank you very much. And why would you call me? Why, J.C., would you call me the devil's mouthpiece?
 
 [00:30:26] J.C. Webster III:  
-You are the devil's mouthpiece, Bell. No, listen to him. He's revealing his true voice.
+You are the devil's mouthpiece, Bell.
+
+[00:30:28] Art Bell:  
+No.
+
+[00:30:29] J.C. Webster III:  
+Listen to him. He's revealing his true voice.
 
 [00:30:30] Art Bell:  
 You've heard this sound many times, haven't you?
 
-[00:30:33] J.C. Webster III:  
-Revealing his voice.
+[00:30:32] J.C. Webster III:  
+He is revealing his voice.
 
-[00:30:34] Art Bell:  
-In your bed, J.C.
+[00:30:33] Art Bell:  
+Late at night in your bed, J.C.
 
 [00:30:34] J.C. Webster III:  
-Better listen good.
+This is the true voice of Art Bell, everybody.
+
+[00:30:35] Art Bell:  
+You've heard this sound.
+
+[00:30:36] J.C. Webster III:  
+You better listen good.
 
 [00:30:37] Art Bell:  
-You've heard this sound before, J.C. In your bed, late at night.
+You've heard this sound before, J.C.
+
+[00:30:39] J.C. Webster III:  
+I have heard this before.
+
+[00:30:39] Art Bell:  
+In your bed, late at night.
 
 [00:30:41] J.C. Webster III:  
 And no, when you're in my bushes, that's why you're taking more time off so you can spend more Sundays out in the bushes. I don't have time to spend every other Sunday chasing you around.
@@ -1091,8 +1127,8 @@ She's laughing.
 [00:33:13] J.C. Webster III:  
 I rebuke you, demon. Demon laughter.
 
-[00:33:15] Art Bell:  
-At you.
+[00:33:14] Art Bell:  
+She's laughing at you.
 
 [00:33:15] J.C. Webster III:  
 It's the laughter of Satan.
@@ -1269,7 +1305,13 @@ Now listen, Mr. Bell, I have not been allowed to make my point.
 Make your damn point.
 
 [00:36:44] J.C. Webster III:  
-My point is that we need to save this nation from degenerates.
+My point is that we need to save this nation
+
+[00:36:47] Art Bell:  
+Yes.
+
+[00:36:47] J.C. Webster III:  
+From degenerates.
 
 [00:36:49] Art Bell:  
 You like the people that have been calling you?
@@ -2903,7 +2945,13 @@ Well, that's a possibility. All you'd need to do is put some small sort of an an
 Exactly,
 
 [02:03:51] Charles Shults III:  
-And then it could be used to charge batteries. Yes, that can be done. But the largest push is to actually get that electrical power into the grid as baseline electrical.
+And then it could be used to charge batteries. Yes, that can be done. But the largest push is to actually get that electrical power into the grid
+
+[02:03:57] Art Bell:  
+Sir Charles.
+
+[02:03:58] Charles Shults III:  
+As baseline electrical.
 
 [02:03:59] Art Bell:  
 Sir Charles, out of curiosity, though it seemed like an interesting scheme you talked about to supply-I don't know-you know, cell phones and small devices. Wouldn't it be equally possible and a big problem that this power would be pirated?
@@ -3074,7 +3122,7 @@ Creation is much easier than destruction.
 Sir Charles,
 
 [02:14:28] Charles Shults III:  
-Much harder than destruction.
+I mean, it's much harder than destruction.
 
 [02:14:29] Art Bell:  
 There may be one question you could attempt to answer for me. If there were nuclear weapons in place in the U.S., as some suggest, or there would be one en route to us, do we have sufficient detection equipment in place to know about that?

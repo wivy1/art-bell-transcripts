@@ -173,7 +173,7 @@ Yes, you see, every month in the old system, it's changed now at the Jesuits, bu
 Yes.
 
 [00:18:34] Malachi Martin:  
-So they graded you according to your talents, and they found I had a capacious memory. I was hardly the hair, no problems with help ever. I could sleep on the floor. I could labor all day. I could live a little sleep. I didn't require much more than the normal intake of food, and I was dead keen on my work. And they could use those talents.
+So they graded you according to your talents, and they found I had a capacious memory. I was hardly the hair, no problems with health ever. I could sleep on the floor. I could labor all day. I could live on little sleep. I didn't require much more than the normal intake of food, and I was dead keen on my work. And they could use those talents.
 
 [00:18:58] Art Bell:  
 But somebody had to see that.
@@ -698,7 +698,7 @@ We had to. We couldn't do it because we knew it was a long-term thing. This was 
 And you determined that very quickly, I suppose.
 
 [00:57:39] Malachi Martin:  
-Oh yes, very quickly after the third or fourth session, you knew that you were up against one of the boys, one of the real backbone boys, and you know it. And besides that, then after this peculiar thing that happens, you look. You and I are talking at the present moment. I've never seen your face except on television. I thought once, but we've been talking, all right, and we've been communicating. And my voice strikes your ear, and your voice strikes my ear,
+Oh yes, very quickly after the third or fourth session, you knew that you were up against one of the boys, one of the real backbone boys, and you know it. And besides that, then after this peculiar thing that happens, you look. You and I are talking at the present moment. I've never seen your face except on television. I saw it once, but we've been talking, all right, and we've been communicating. And my voice strikes your ear, and your voice strikes my ear,
 
 [00:58:03] Art Bell:  
 Yes.
@@ -2471,7 +2471,7 @@ Because first of all, he is now a prisoner of God. Secondly, he only knows what 
 So, so then Lucifer is a tool of God.
 
 [02:55:50] Malachi Martin:  
-Yep. Listen, when you have a moment, Art, open the Book of Job, the first page, first chapter. God is talking with his children, and Lucifer, Satan, as it's called there, passes by, and God says, "How goes it?" And he says, "Fine." And Satan says, "Well, you know, test yourself on Job. Oh, he serves you well because he's got bees and cattle and pigs and farms and children and he's prosperous. But you let me just touch him, and I'll show you how faithless he will be." And God says, "Okay, he's yours if you can take him." And it's a. By the way, most people don't know it. The Book of Job is a play. It was written as a play in South Semitic language, and it's and the Job's name, Job, the name itself means God loves him, Yahab, as they say in the South Semitic. Now, but that's the way God uses him. Does God use him as a tool? Yes, he does. He does. He does, because that's God's peculiar world. He wanted a world in which he could exercise mercy, and which he would be loved for himself, freely, by people who weren't robots and weren't slaves.
+Yep. Listen, when you have a moment, Art, open the Book of Job, the first page, first chapter. God is talking with his children, and Lucifer, Satan, as it's called there, passes by, and God says, "How goes it?" And he says, "Fine." And Satan says, "Well, you know, there's your servant Job. Oh, he serves you well because he's got beeves and cattle and pigs and farms and children and he's prosperous. But you let me just touch him, and I'll show you how faithless he will be." And God says, "Okay, he's yours if you can take him." And it's a. By the way, most people don't know it. The Book of Job is a play. It was written as a play in South Semitic language, and it's and the Job's name, Job, the name itself means God loves him, Yahab, as they say in the South Semitic. Now, but that's the way God uses him. Does God use him as a tool? Yes, he does. He does. He does, because that's God's peculiar world. He wanted a world in which he could exercise mercy, and which he would be loved for himself, freely, by people who weren't robots and weren't slaves.
 
 [02:57:16] Art Bell:  
 All right, here's something I want to ask you. I've always wanted to ask a priest this, and-

@@ -723,10 +723,16 @@ That's because it's not a general release movie.
 I see.
 
 [00:55:51] David Aikman:  
-It's a TV miniseries, which. Well,
+It's a TV miniseries, which is-
 
 [00:55:53] Caller 7 (Brian):  
-I know that. Yes, I'm aware of that. So I had to offer a reward here locally to get a copy of it. That someone had an extra copy. That's the only way I could get it.
+Well, I know that. Yes.
+
+[00:55:54] David Aikman:  
+Yeah.
+
+[00:55:54] Caller 7 (Brian):  
+I'm aware of that. So I had to offer a reward here locally to get a copy of it. That someone had an extra copy. That's the only way I could get it.
 
 [00:56:01] David Aikman:  
 Well, maybe you should set up in business. I think you'd be very wealthy.
@@ -921,7 +927,13 @@ Yes, Radio Free America.
 Yes, sir.
 
 [01:03:37] Caller 11:  
-I'm calling to ask you a couple of questions, David. Well, the Waco story is so huge to me, and obviously, a lot of people in this country. It is amazing to me that the press has still gotten away without any kind of a correction with making the statement in the media about Koresh saying that he was saying he was God.
+I'm calling to ask you a couple of questions, David. Well, the Waco story is so huge to me, and-
+
+[01:03:45] David Aikman:  
+Right.
+
+[01:03:45] Caller 11:  
+Obviously, a lot of people in this country. It is amazing to me that the press has still gotten away without any kind of a correction with making the statement in the media about Koresh saying that he was saying he was God.
 
 [01:04:01] David Aikman:  
 Yeah,
@@ -1417,17 +1429,23 @@ Yes, we got that. Go ahead.
 [01:33:03] Caller 18:  
 Oh, I wanted to ask about your guest. How do you spell his last name?
 
-[01:33:08] Art Bell:  
+[01:33:08] David Aikman:  
 It's A I K M A N.
 
 [01:33:11] Caller 18:  
-A I K M A
+A I K M A N.
 
 [01:33:12] Art Bell:  
 M A N. Yes.
 
+[01:33:13] David Aikman:  
+Right.
+
 [01:33:13] Caller 18:  
 M A N.
+
+[01:33:14] David Aikman:  
+Right.
 
 [01:33:14] Art Bell:  
 Yes.
@@ -1436,7 +1454,7 @@ Yes.
 Okay. Oh, I also wanted to ask you what kind of scenario could you foresee if something like in your book happened?
 
 [01:33:27] Art Bell:  
-All right, that's a good question. What is that? What you wrote the most likely scenario, David, or what is the most likely scenario, unlikely as it may be, for a civil war?
+All right, that's a good question. What is- Is that what you wrote the most likely scenario, David, or what is the most likely scenario, unlikely as it may be, for a civil war?
 
 [01:33:37] David Aikman:  
 Well, I think there are many potential scenarios, and I said earlier on in the program, Art, that my book is not so much a prophecy as a warning, and I still think that the United States has tremendous political resiliency and stability at the grassroots. But I think one scenario-I think almost all scenarios of a genuine civil war would derive initially, or at least mainly, from an economic collapse, something like a stock market collapse followed by a great depression, which would totally unhinge the certainties of life that we generally rely upon.
@@ -2889,7 +2907,13 @@ Well, it's a lot higher than 17.
 But it's nowhere near 50.
 
 [02:50:30] Caller 38 (Doctor Democrat):  
-Well, that's okay. Clinton's winning the game, and you guys.
+Well, that's okay. Clinton's winning-
+
+[02:50:31] Art Bell:  
+But-
+
+[02:50:31] Caller 38 (Doctor Democrat):  
+The game, and you guys are frustrated.
 
 [02:50:32] Art Bell:  
 Well, I don't know. I don't know. He may be winning the skirmish with Paula Jones, but see, Doc, what he's not winning is the game, the overall game. If the game is re-election, I don't think he's winning because there is a kind of thing that's building about Bill Clinton and his adventures.
@@ -3344,7 +3368,7 @@ Then why? Why is it okay for him? This is what I'm saying. I'm tired of the cont
 No, I'm on the same side you are. If you'll stop and think about it,
 
 [03:05:51] Caller 48:  
-How can that be? I thought you were- I thought I was debating someone who was not on my side.
+How could that be? I thought you were- I thought I was debating someone who was not on my side.
 
 [03:05:56] Caller 47 (Nick the Radical):  
 Well, I was- If I had been president, I would not have pardoned Nixon.
@@ -3551,7 +3575,7 @@ That man has taken on public office. He knows darn well that he had better have 
 So you would kick out an elected official because he gets a parking ticket?
 
 [03:11:38] Caller 48:  
-That's right. I sure would. I don't want nobody in there who's got any bad record, any skeletons.
+That's right. I sure would. I don't want nobody in there who's got any bad records, any skeletons.
 
 [03:11:42] Caller 47 (Nick the Radical):  
 Well-
@@ -3849,7 +3873,7 @@ Did you?
 And they're very cheap. The SKS.
 
 [03:20:55] Art Bell:  
-So what are you going to do? You going to hunker down now and wait for the?
+So what are you going to do? You going to hunker down now and wait for them?
 
 [03:20:58] Caller 52 (Mike):  
 No, I. They're put away, and I had mentioned though to the clerks at two of the gun stores I went to about the Linda Thompson thing to see if they had even heard of her, and apparently many people have. And from what they were telling me, there she has a whole lot of support.

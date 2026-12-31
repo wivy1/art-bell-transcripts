@@ -827,16 +827,22 @@ Okay, fine. I love your show, by the way, Art.
 Thank you.
 
 [01:25:39] Caller 7 (Randy):  
-And I have a question for Mister Morning Star. Sky.
+And I have a question for Mister Morning Star.
 
-[01:25:43] Art Bell:  
-Morning Sky.
+[01:25:42] Art Bell:  
+Sky. Morning Sky.
 
 [01:25:44] Caller 7 (Randy):  
 Morning Sky. I'm sorry. I have two questions. Do you believe in angels? And also, I believe you spoke of changing into something coming up here in the next few years. Do you believe that this may be a change into a different spiritual body?
 
 [01:26:01] Robert Morning Sky:  
-Okay. In response to the first question, I do believe in angels, but I don't believe in the concept that is generally portrayed now as a glowing being with a halo and wings. I believe that there is a basis for this figure. Again, in *The Terra Papers* that we wrote, we present an explanation of what the angels really are. So, my answer: yes, I do, but not in the commonly accepted.
+Okay.
+
+[01:26:01] Art Bell:  
+All right.
+
+[01:26:02] Robert Morning Sky:  
+In response to the first question, I do believe in angels, but I don't believe in the concept that is generally portrayed now as a glowing being with a halo and wings. I believe that there is a basis for this figure. Again, in *The Terra Papers* that we wrote, we present an explanation of what the angels really are. So, my answer: yes, I do, but not in the commonly accepted.
 
 [01:26:28] Art Bell:  
 Can you give me the short version of what Robert Morning Sky believes an angel is? What is an angel?
@@ -1116,10 +1122,10 @@ Robert, I have a question concerning Panahha, and in the past we have heard that
 I have had several people indicate indicate that they believed it was either the Tibetan people, the Aborigines, or possibly even the Dogon in Africa. I've also been exposed to at least one gentleman who claims that the Hopi have declared him as Bahana. Again, I simply don't believe that we are talking about a physical being. I think that we are talking about the phenomena Hale-Bopp, its brother. Certainly, the possibility is that the translation speaks of a physical being, but the actual ancient Hopi, I do not believe, says that.
 
 [01:41:08] Art Bell:  
-All right. So little time, so much to do. West of the Rockies, you're on the air with Robert Morning Sky.
+All right. So little time, so much to do. West of the Rockies, you're on the air with Robert Morning Sky. Hi.
 
-[01:41:16] Caller 14:  
-Were both talking about Mother Earth, and I just have to say that it's my feeling, actually my opinion, that there is no Mother Earth, that there is just a planet which is a thing, and it is more or less a creation, but it should never be worshipped because we should worship the creator, God, not the creation or the creation process.
+[01:41:15] Caller 14:  
+Hi. Yeah, earlier you guys were both talking about Mother Earth, and I just have to say that it's my feeling, actually my opinion, that there is no Mother Earth, that there is just a planet which is a thing, and it is more or less a creation, but it should never be worshipped because we should worship the creator, God, not the creation or the creation process.
 
 [01:41:40] Art Bell:  
 All right. Let us find out if that is in fact what is worshipped. Robert, is the Earth itself worshipped by the Hopi, by the Apache?

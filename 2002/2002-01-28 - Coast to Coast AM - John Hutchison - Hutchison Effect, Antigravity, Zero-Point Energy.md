@@ -92,10 +92,16 @@ That's a lot.
 A lot of stuff there. And then the Tesla coil itself only was up to 1 million volts.
 
 [00:05:03] Art Bell:  
-A Tesla coil at 1 million volts. Yeah,
+A Tesla coil at 1 million volts.
 
 [00:05:05] John Hutchison:  
-Right, baby one.
+Yeah, that's-
+
+[00:05:06] Art Bell:  
+All right.
+
+[00:05:06] John Hutchison:  
+Baby one.
 
 [00:05:07] Art Bell:  
 When did you begin to observe, as you experimented, anything anomalous that you just you know you didn't understand why?
@@ -377,7 +383,13 @@ At this particular time, I went very big with the lab. Instead of only 4,000 wat
 Okay.
 
 [00:15:18] John Hutchison:  
-The 2 million volt electrostatic unit I made running at that time, along with a half a million volt electrostatic unit with Van de Graaff generators. Okay. I had a unit called which helped a lot. Called simply, it's Army surplus. Called Device 17 by 15. It's a radar, programmable radar system for counterintelligence and countermeasures radar systems.
+The 2 million volt electrostatic unit I made running at that time, along with a half a million volt electrostatic unit with Van de Graaff generators.
+
+[00:15:27] Art Bell:  
+Okay.
+
+[00:15:28] John Hutchison:  
+I had a unit called which helped a lot. Called simply, it's Army surplus. Called Device 17 by 15. It's a radar, programmable radar system for counterintelligence and countermeasures radar systems.
 
 [00:15:42] Art Bell:  
 Yes.
@@ -559,22 +571,31 @@ Oh, back in '65. Yes, I was sending up hydrogen balloons coated with tin foil.
 Uh-oh.
 
 [00:23:44] John Hutchison:  
-And I wasn't. I was just doing this because it was fascinating thing to do, and the neighbors, basically called the Vancouver Sun newspaper and the Province newspaper, and the Canadian Broadcasting Corporation, and they all came around into the backyard, and I was caught basically. But in those days, it was kind of a fun thing, and even the military people were.
+And I wasn't. I was just doing this because it was fascinating thing to do, and the neighbors, basically called the Vancouver Sun newspaper and the Province newspaper, and the Canadian Broadcasting Corporation, and they all came around into the backyard, and I was caught basically. But in those days, it was kind of a fun thing, and even the military people were-
 
 [00:24:09] Art Bell:  
-They were humorous.
+They were humored?
 
 [00:24:10] John Hutchison:  
-Oh, they're highly humorous, and they wondered because there are all these UFO blips on radar.
+Oh, they're highly humored, and they wondered because there are all these UFO blips on radar.
 
-[00:24:16] John Hutchison:  
-Huh. So, and made their own comments in the newspaper.
+[00:24:15] Art Bell:  
+Uh-huh.
+
+[00:24:17] John Hutchison:  
+So-
+
+[00:24:18] Art Bell:  
+And-
+
+[00:24:18] John Hutchison:  
+Made their own comments in the newspaper.
 
 [00:24:19] Art Bell:  
-So it was you, and they no doubt used that. Yeah, I see.
+So it was you, and they no doubt used that. Yeah, I see. Okay.
 
-[00:24:22] John Hutchison:  
-Okay, that was kind of an interesting adventure.
+[00:24:23] John Hutchison:  
+Yeah, it was kind of an interesting adventure.
 
 [00:24:26] Art Bell:  
 It just it it's not logical for things to. Would you say they are? Defying gravity, in other words, how would you phrase what's happening to these metal objects and solid objects?
@@ -616,16 +637,19 @@ Ah, yeah. I guess the first adventure was '78 to '79. The end of almost the end 
 Yes.
 
 [00:26:56] John Hutchison:  
-So that was my first, I guess, major encounter out in the media, but the other one prior to that in 1965 was rather an adventure for me. And you know, just all these different kind of feelings that you have at that time, and that was gone. That was like, you know, a newspaper article, a CBC report, and that disappears. I don't even have a copy of that. Unfortunately, the CBC report. I got the newspaper clipping. Oh
+So that was my first, I guess, major encounter out in the media, but the other one prior to that in 1965 was rather an adventure for me. And you know, just all these different kind of feelings that you have at that time, and that was gone. That was like, you know, a newspaper article, a CBC report, and that disappears. I don't even have a copy of that. Unfortunately, the CBC report. I got the newspaper clippings.
 
-[00:27:24] Art Bell:  
-Well, somebody I'm sure will help you out.
+[00:27:25] Art Bell:  
+Oh, well, somebody I'm sure will help you out.
 
 [00:27:27] John Hutchison:  
-But you know, it's when I was first into the scientific community. I thought to myself, well, you know, I don't have any education. You know, I'm still using my fingers to count and all this kind of stuff. But why did they think it's so important? So they kept convincing me and suggesting things and bringing scientific visitors to the Lynn Valley location
+But you know, it's when I was first into the scientific community. I thought to myself, well, you know, I don't have any education. You know, I'm still using my fingers to count and all this kind of stuff. But why did they think it's so important? So they kept convincing me and suggesting things and bringing scientific visitors to the Lynn Valley location.
 
-[00:27:49] John Hutchison:  
-Until this happened for a couple of years. Until and rolling Super 8 film, the old film.
+[00:27:49] Art Bell:  
+Uh-huh.
+
+[00:27:50] John Hutchison:  
+Until- this happened for a couple of years. Until- and rolling Super 8 film, the old film.
 
 [00:27:58] Art Bell:  
 Sure.
@@ -967,18 +991,24 @@ In the very early days?
 Yes.
 
 [00:44:11] John Hutchison:  
-Just basically having fun with these machines. Right. Turn off all the lights in the lab, and I'd see all these magical sparks and little balls of light flying around, and then which intrigued me. And I like creating things all the time and building these Tesla coils to the old standards of Tesla himself, and would go and search scrapyards for the old wires, gauges, and wire coverings of the time period. And I'd even go right down on building the ornate little fences around these things.
+Just basically having fun with these machines.
+
+[00:44:13] Art Bell:  
+Right.
+
+[00:44:14] John Hutchison:  
+Turn off all the lights in the lab, and I'd see all these magical sparks and little balls of light flying around, and then which intrigued me. And I like creating things all the time and building these Tesla coils to the old standards of Tesla himself, and would go and search scrapyards for the old wires, gauges, and wire coverings of the time period. And I'd even go right down on building the ornate little fences around these things.
 
 So basically, I enjoyed doing that. And then, of course, these effects started to happen. And one time, we had a sheet of aluminum foil actually floating across the basement of this house that I was in, and Mark Murphy, the landlord's son there, and I were having fun, and sometimes we'd throw a round ball of foil into the field and it tosses toss it back to us. Was another thing we were doing. But when this sheet was floating up, all six feet off the ground, my landlady, Mrs Murphy, came down and said, "What are you guys doing?"
 
 [00:45:27] Art Bell:  
-A sheet,
+A sheet?
 
-[00:45:28] John Hutchison:  
-Sheet of aluminum foil. Oh
+[00:45:29] John Hutchison:  
+Sheet of aluminum foil.
 
 [00:45:30] Art Bell:  
-Yes, huh?
+Oh yes, huh?
 
 [00:45:31] John Hutchison:  
 Must have been about two and a half feet long, maybe by foot or so wide. It was just floating there.
@@ -1466,8 +1496,18 @@ They did give it back to me, and I was so ticked off. And
 So it was all BS in the first place. They wanted access to the parts of the equipment they wanted,
 
 [01:06:52] John Hutchison:  
-And then they got it too. Because I tried through my dad's ideas of trying to contact the different government officials. I got one person who said, "Well, it costs ten, sorry, $20,000 to move it." I said, "Okay, but where is it?" And they just said, "Well, we don't know." We don't know. Yeah. And to this very day, that part of the equipment is gone.
+And then they got it too. Because I tried through my dad's ideas of trying to contact the different government officials. I got one person who said, "Well, it costs ten, sorry, $20,000 to move it." I said, "Okay, but where is it?" And they just said, "Well, we don't know."
 
+[01:07:11] Art Bell:  
+We don't know.
+
+[01:07:12] John Hutchison:  
+Yeah.
+
+[01:07:13] Art Bell:  
+And to this very day, that part of the equipment is gone?
+
+[01:07:17] John Hutchison:  
 To this very day, it's gone. Something surfaced a couple of years ago that the location of the lab was put under what they call the Alex Fraser Bridge. It's a huge suspension bridge in Vancouver.
 
 [01:07:29] Art Bell:  
@@ -2353,10 +2393,10 @@ Oh yeah, I got some of that stuff.
 Yeah, spinning RF fields actually.
 
 [01:41:52] Caller 10 (Clark):  
-Yeah. Yeah. So what we have to do for the average layman that's looking, I think, for a little bit of background into this area is to look into the actual things that Einstein talked about, which is the space matrix, and we have to kind of lean towards a non-conventional way of looking at the system. And if we recall what John had just said a moment ago about the geometric arrangement of the Tesla coils, which is quite crucial to harmonizing with the very fabric of nature. And I guess that would kind of lead you into a lot of Buckminster Fuller's work with spatial or what he called the Omni Interaccommodational, which is a type of way of tapping into and expressing the knowledge which Hoagland has briefly mentioned upon the tetrahedron, which is only one of the Platonic or dimensional levels, and I guess I'm trying to allude to a unified field theory or a theory of everything that has been mainly quite elusive because of our Cartesian slash cubical ways of thinking about nature and space and how this might interrelate into some of the Russian pyramids that they're doing in. Yeah, well,
+Yeah. Yeah. So what we have to do for the average layman that's looking, I think, for a little bit of background into this area is to look into the actual things that Einstein talked about, which is the space matrix, and we have to kind of lean towards a non-conventional way of looking at the system. And if we recall what John had just said a moment ago about the geometric arrangement of the Tesla coils, which is quite crucial to harmonizing with the very fabric of nature. And I guess that would kind of lead you into a lot of Buckminster Fuller's work with spatial or what he called the Omni Interaccommodational, which is a type of way of tapping into and expressing the knowledge which Hoagland has briefly mentioned upon the tetrahedron, which is only one of the Platonic or dimensional levels, and I guess I'm trying to allude to a unified field theory or a theory of everything that has been mainly quite elusive because of our Cartesian slash cubical ways of thinking about nature and space and how this might interrelate into some of the Russian pyramids that they're doing in-
 
 [01:43:20] Art Bell:  
-Let's hold it there and with pyramids because I want to ask John something. John, obviously, this is a source of power, a very large source of power. I mean, you moved something as massive as a 1,500-pound transformer, right?
+Okay, well, let's hold it there and with pyramids because I want to ask John something. John, obviously, this is a source of power, a very large source of power. I mean, you moved something as massive as a 1,500-pound transformer, right?
 
 [01:43:36] John Hutchison:  
 That's right.

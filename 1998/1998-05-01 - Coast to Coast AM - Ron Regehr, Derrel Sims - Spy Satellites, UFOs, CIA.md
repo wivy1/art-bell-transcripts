@@ -334,19 +334,25 @@ Sure.
 And then John Mack. It's really well done. It like Bassett was saying, I think he wants to go, you know, take it to the media and have it done. Well, he should watch how NOVA does it. I mean, the presentation is just it's perfect. It's not like a UPN thing. It's very scientific and very well done. But it's just interesting to see those three back to back tonight.
 
 [00:23:57] Art Bell:  
-Well, what's really bugging me more than anything else is that movies have followed reality, or reality have followed movies an awful lot lately. You know,
+Well, what's really bugging me more than anything else is that movies have followed reality, or reality have followed movies an awful lot
+
+[00:24:07] Caller 4:  
+An awful lot.
+
+[00:24:07] Art Bell:  
+Lately, you know?
 
 [00:24:08] Caller 4:  
-very yeah, too close.
+Very- Yeah, too close.
 
 [00:24:09] Art Bell:  
 Now the release of Deep Impact, and I believe it's being released this weekend or Monday. I'm not sure.
 
 [00:24:15] Caller 4:  
-Yeah, I'm not
+Yeah, I'm not sure.
 
 [00:24:16] Art Bell:  
-this weekend. That bothers me.
+This weekend. That bothers me.
 
 [00:24:19] Caller 4:  
 Yeah, and you know what? And a weird, maybe Hoaglandish conspiracy thing. I kind of wonder about Shoemaker's early demise in all this too.
@@ -1207,10 +1213,10 @@ I mean, you know,
 Anybody.
 
 [00:54:50] Caller 14:  
-I give you credit. I may sometimes I learn a little bit from listening to your show,
+I give you credit. I may- Sometimes I learn a little bit from listening to your show, and-
 
 [00:54:55] Art Bell:  
-And sometimes you don't.
+Sometimes you don't.
 
 [00:54:56] Caller 14:  
 It's very entertaining.
@@ -1616,11 +1622,11 @@ It is such a terribly sensitive subject that I'm frankly surprised you can find 
 [01:24:16] Ron Regehr:  
 Well, yeah, I got called in one time by security. It was interesting. A UFO researcher back east sent me a TWX, excuse me, a fax, and the fax showed an event that came in from deep space that our satellite had detected. And what he sent me was a page out of a classified report. I happened to know the report because I'd written the report, and so I took it to security, explaining to them that we had a leak somewhere in the system. If I could get this fax of a secret page, then the secret page was getting out somewhere. So I was. I talked with. They assigned an investigator, and we talked for several hours. And I finally said, "Carl, what are you doing?" He says, "Well, I'm filling out your security violation."
 
-[01:25:13] Art Bell:  
-Your security violation.
+[01:25:14] Art Bell:  
+You're a security violation.
 
-[01:25:14] Ron Regehr:  
-Excuse me, I come and tell you about a leak, and you're going to write me up for a security violation.
+[01:25:16] Ron Regehr:  
+I said, "Excuse me, I come and tell you about a leak, and you're going to write me up for a security violation?"
 
 [01:25:21] Art Bell:  
 No, no, no, good turn going unpunished.
@@ -3288,7 +3294,7 @@ They're not even close.
 Really?
 
 [03:10:19] Derrel Sims:  
-Which was a rather interesting. And anyway, she describes a rather strange curtain-like light that he mentioned. And she says, like it was a tear in the sky, and it was there for a while, and then it was gone. And she said, then something hit me, and I fell over. She said, I think it's lightning. And she said, but then I went back to the my husband and I and the dog all go back and get in the little mobile home and sleep till ten o'clock next morning in the desert out there. With and the kids wouldn't wake up either. She says, we don't know what happened. So this was her story concerning the light. Maybe
+Which was a rather interesting. And anyway, she describes a rather strange curtain-like light that he mentioned. And she says, like it was a tear in the sky, and it was there for a while, and then it was gone. And she said, then something hit me, and I fell over. She said, I think it's lightning. And she said, but then I went back to the my husband and I and the dog all go back and get in the little mobile home and sleep till ten o'clock next morning in the desert out there. With and the kids wouldn't wake up either. She says, we don't know what happened. So this was her story concerning the light. Maybe that will help him.
 
 [03:10:56] Art Bell:  
 Interesting. That is the way they describe northern lights. I used to live in Alaska, and they do kind of look like a curtain. All right, west of the Rockies, you're on the air with Ronald Regehr, Derrel Sims, and Art Bell. Hi.

@@ -98,7 +98,7 @@ Yeah, it was actually you know losing my sister. We were prepared for that. Comi
 Like why? Why would she? Why would she do that?
 
 [00:24:57] Caller 2 (Anna):  
-Well, she wouldn't take her dog because her dog would be keeping her husband company. They had no children, but she figures, hey, you know, she's got Stephen. Stephen has her. I can take.
+Well, she wouldn't take her dog because her dog would be keeping her husband company. They had no children, but she figures, hey, you know, she's got Stephen. Stephen has her. I can take this dog.
 
 [00:25:09] Art Bell:  
 Was your dog old and infirm, or what? What?

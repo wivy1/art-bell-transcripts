@@ -630,7 +630,19 @@ Because-
 Any idea how the street cops are being instructed right now?
 
 [01:04:50] Chris Conrad:  
-I don't know statewide. Actually, I do know the state police. One of the things that the attorney general has said is that when they apprehend people with marijuana, that they have to make inquiries about medical conditions, and that they also, when they are monitoring buyers clubs, which is are locally sanctioned sources or outlets of marijuana operations, that one of the things they're supposed to keep track of is if there's people under the age of 18 who are going in and getting cannabis, that they should take may consider taking action against those clubs rather than ones where they're 18 and above clientele. And there's also getting to be more and more clubs that are getting local recognition in order to identify the patients. But that's not going to totally work because the law doesn't say you have to belong to a buyers club.
+I don't know statewide. Actually, I do know the state police. One of the things that the attorney general has said is that when they apprehend people with marijuana, that they have to make inquiries about medical conditions, and that they also, when they are monitoring buyers clubs, which is- are locally sanctioned sources or outlets of marijuana for patients,
+
+[01:05:14] Art Bell:  
+Right. Right.
+
+[01:05:15] Chris Conrad:  
+That one of the things they're supposed to keep track of is if there's people under the age of 18 who are going in and getting cannabis,
+
+[01:05:22] Art Bell:  
+Mm-hmm.
+
+[01:05:23] Chris Conrad:  
+That they should take- may consider taking action against those clubs rather than ones where they're 18 and above clientele. And there's also getting to be more and more clubs that are getting local recognition in order to identify the patients. But that's not going to totally work because the law doesn't say you have to belong to a buyers club.
 
 [01:05:41] Art Bell:  
 All right. Yeah, I wanted to ask if you're standing behind the counter in one of these buyers club clubs, and somebody comes in, obviously of legal age, what do they have to produce to be able to buy anything at all?
@@ -891,10 +903,16 @@ Is there any place around New Orleans locally that that is trying to legalize ma
 It's a good group. That's a really good point, Chris. You're talking to literally every state in the union, not just Louisiana, but all of them, and a lot of them are looking at California and Arizona, and they're asking, I'm sure, what can we do in our state? What can they do?
 
 [01:24:36] Chris Conrad:  
-Well, as far as I know, Vermont, excuse me, New Hampshire is the only state that's actually got legalization, or actually, legalization is a tricky word. Tricky word. We're talking about age of consent, okay? So please understand, I'm not talking about adolescence again. That's the only state that I know of that's moving ahead with decriminalization for adults of marijuana. At the same time, we've got about 10 or 11 states that have decriminalization, which includes California, meaning that it's a ticket offense, it's not a prison offense. There, as I said, four states that introduced hemp legislation last year. We're expecting about 10 to do it this year. The medical marijuana issue seems to be breaking out all over. As we said, Massachusetts. It's going to be debated in Virginia because they have a medical marijuana bill that some politicians are trying to rescind. Similarly, with Ohio. All right.
+Well, as far as I know, Vermont, excuse me, New Hampshire is the only state that's actually got legalization, or actually, legalization is a tricky word. We're talking about age of consent, okay?
+
+[01:24:47] Art Bell:  
+Well-
+
+[01:24:48] Chris Conrad:  
+So please understand, I'm not talking about adolescence again. That's the only state that I know of that's moving ahead with decriminalization for adults of marijuana. At the same time, we've got about 10 or 11 states that have decriminalization, which includes California, meaning that it's a ticket offense, it's not a prison offense. There, as I said, four states that introduced hemp legislation last year. We're expecting about 10 to do it this year. The medical marijuana issue seems to be breaking out all over. As we said, Massachusetts. It's going to be debated in Virginia because they have a medical marijuana bill that some politicians are trying to rescind. Similarly, with Ohio.
 
 [01:25:27] Art Bell:  
-So, what do you advise us on Louisiana?
+All right, so what do you advise this fellow in Louisiana?
 
 [01:25:30] Chris Conrad:  
 Well, what I would advise is that you need to be starting to going through your state legislature yourself and talking to the legislatures, finding out who it is that would be interested and from what angle. You can't. We haven't found a wild card, if you don't mind my using your word, Art. A wild card that everybody agrees with. In certain parts of the country, the agricultural issue, the pesticides issue, stuff like that, makes hemp very compelling. Other parts of the country, medical marijuana is. You know, it took me by surprise personally that in Arizona, the big question was violent crime versus non-violent crime. I mean, non-violent offenses, should I say?
@@ -903,7 +921,7 @@ Well, what I would advise is that you need to be starting to going through your 
 Well, that's one big issue. What about the farming issue? We're being heard through a lot of the farm country. If hemp was legal to grow, how much of a benefit for farmers would there be?
 
 [01:26:19] Chris Conrad:  
-It would be staggering. In fact, during World War II, the federal government had about 1 million acres of hemp grown by farmers. It produced and distributed a film called "Hemp for Victory" that was shown all over the country to farmers to encourage them to grow hemp. It even had a program where 4-H club members were encouraged to grow one or two acres of hemp as a project, which was then shifted and sent over to the mostly military applications. There was about 50 mills that were set up around the country. The federal government prepared and gave people loans for equipment to process the hemp. The mills that were run, in addition to producing jobs and textiles and so forth at the local community level, they also were able to power themselves up with the leftover bits of wood, or as they call it, the inner part of the hemp stalk away from the fiber, in order to run it and then sell energy back to the utility companies. And hemp doesn't require pesticides or herbicides or very much of the or nearly as much, should I say, chemical fertilizers.
+It would be staggering. In fact, during World War II, the federal government had about 1 million acres of hemp grown by farmers. It produced and distributed a film called "Hemp for Victory" that was shown all over the country to farmers to encourage them to grow hemp. It even had a program where 4-H club members were encouraged to grow one or two acres of hemp as a project, which was then shifted and sent over to the mostly military applications. There was about 50 mills that were set up around the country. The federal government prepared and gave people loans for equipment to process the hemp. The mills that were run, in addition to producing jobs and textiles and so forth at the local community level, they also were able to power themselves up with the leftover bits of wood, or as they call it, the inner part of the hemp stalk away from the fiber, in order to run it and then sell energy back to the utility companies. And hemp doesn't require pesticides or herbicides or very much of the- or nearly as much, should I say, of chemical fertilizers.
 
 [01:27:32] Art Bell:  
 Why not?
@@ -1095,7 +1113,13 @@ Yeah, and I was trying to work it in a couple of times myself. Here is this is S
 Yes, this is she who Remembers.
 
 [01:46:07] Chris Conrad:  
-I thought I recognized your voice. And in fact, the hemp seed contains the essential fatty acids that help with the immunological system in this ratio that's closest to our human anatomy of any other seed out there. So it's in a proportion that works the best for people, and it also has something in it called edestin that helps the digestion process. Plus, it lubricates the bowels, improves you know bowel movements, etc. So it's you can't even make this stuff up. You know, it's like the more we have researched it, the more amazing it becomes. In fact, jumping away from the hemp seed for a moment, Mercedes-Benz, the company that owns that, is now planning on using hemp fiber for their cars because they found it's better than fiberglass. You know, I mean, the things that we're coming up with about hemp are things that at one point I would have written off as being jokes, but now as time goes by, the scientific data comes in and it's more and more impressive.
+I thought I recognized your voice. And in fact, the hemp seed contains the essential fatty acids that help with the immunological system in this ratio that's closest to our human anatomy of any other seed out there.
+
+[01:46:24] Art Bell:  
+Right.
+
+[01:46:24] Chris Conrad:  
+So it's in a proportion that works the best for people, and it also has something in it called edestin that helps the digestion process. Plus, it lubricates the bowels, improves you know bowel movements, etc. So it's you can't even make this stuff up. You know, it's like the more we have researched it, the more amazing it becomes. In fact, jumping away from the hemp seed for a moment, Mercedes-Benz, the company that owns that, is now planning on using hemp fiber for their cars because they found it's better than fiberglass. You know, I mean, the things that we're coming up with about hemp are things that at one point I would have written off as being jokes, but now as time goes by, the scientific data comes in and it's more and more impressive.
 
 [01:47:06] Art Bell:  
 All right, if I'm a scientist and I want to study, I want to get a grant and I want to study hemp somehow or another, and I want to come up with a. I'm sort of predetermining that I'm going to get a negative result. Something the government can depend on to continue this war on drugs, war on marijuana. Am I likely to get funded?

@@ -1847,7 +1847,13 @@ I don't want that either, but I do have a website. And what I want, sir, is I wa
 You want your life back?
 
 [03:08:34] Red Elk:  
-Yeah, yeah. Gee, I was an obscure nobody, and now I'm an unobscure nobody. So, oh gee, well, a world of change here, and everybody thinks I'm making money hand over fist. Holy mackerel!
+Yeah, yeah. Gee, I was an obscure nobody, and now I'm an unobscure nobody. So, oh gee.
+
+[03:08:43] Art Bell:  
+Well-
+
+[03:08:44] Red Elk:  
+But a world of change here, and everybody thinks I'm making money hand over fist. Holy mackerel!
 
 [03:08:50] Art Bell:  
 Well, I don't know how you're making money.

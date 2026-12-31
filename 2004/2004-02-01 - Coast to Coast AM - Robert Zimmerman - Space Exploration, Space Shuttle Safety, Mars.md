@@ -2717,7 +2717,13 @@ You've now caused a much bigger problem.
 Much.
 
 [02:43:07] Robert Zimmerman:  
-So this is not an unreasonable down the road possible idea, but once again, we Americans love to really think far into the future. Yeah, when we get to about, I tend to like to think really near future.
+So this is not an unreasonable down the road possible idea, but once again, we Americans love to really think far into the future.
+
+[02:43:17] Art Bell:  
+Yeah, when we get to about -
+
+[02:43:18] Robert Zimmerman:  
+And I tend to like to think really near future.
 
 [02:43:20] Art Bell:  
 When we get to about 50¢ a pound, maybe.

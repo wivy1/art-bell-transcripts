@@ -218,13 +218,7 @@ No, no, that's basically right.
 Correct.
 
 [00:26:31] John Major Jenkins:  
-The Olmecs were fading in the first century BC, and the Maya were on the rise. In my research into the academic literature on this question of who invented the Long Count calendar and where was it invented and when, I identified the first century BC. What I would more specifically call the Izapan culture. The Izapans were related to the Olmecs.
-
-[00:26:58] Art Bell:  
-And where?
-
-[00:27:02] John Major Jenkins:  
-Yeah, the region of southern Mesoamerica that the Izapan culture occupied.
+The Olmecs were fading in the first century BC, and the Maya were on the rise. In my research into the academic literature on this question of who invented the Long Count calendar and where was it invented and when, I identified the first century BC. What I would more specifically call the Izapan culture. The Izapans were related to the Olmecs. And, um, where? Uh, yeah, the region of southern Mesoamerica that the Izapan culture occupied.
 
 [00:27:12] Art Bell:  
 All right. Again, now let's go back to where we were before the top of the hour, and that is, most people listening tonight are going to want to know what the Mayan calendar means for them.
@@ -446,10 +440,22 @@ They point to it. Sagittarius, the archer, that arrow in the Sagittarius constel
 Now, trying to unravel all of this is a little like intelligence work. You grab little pieces from here and there, and I guess try to put them all together into one picture that tells you what you want to know.
 
 [00:47:12] John Major Jenkins:  
-Oh yeah, yeah. My reconstruction work in the Mayan cosmology stretched over 4 years. When I was first seized with this realization in '93, that yes, indeed, this galactic alignment seems to be the reason why the Maya chose 2012, and you know, I didn't want to assume that it was coincidence, and I was forced to look really deeply into the academic literature. And what I found was basically a lost galactic cosmology, what I call galactic cosmology. The Maya had taken this profound event and they had woven it into their basic institutions, such as the ball game. The Mayan ball game is a symbolic metaphor for the movement of the December solstice sun into conjunction with the goal ring, all moving into the goal ring.
+Oh yeah, yeah. My reconstruction work in the Mayan cosmology stretched over 4 years. When I was first seized with this realization in '93, that yes, indeed, this galactic alignment seems to be the reason why the Maya chose 2012, and you know, I didn't want to assume that it was coincidence, and I was forced to look really deeply into the academic literature. And what I found was basically a lost galactic cosmology, what I call galactic cosmology. The Maya had taken this profound event and they had woven it into their basic institutions, such as the ball game. The Mayan ball game is a symbolic metaphor for the movement of the December solstice sun into conjunction with the goal ring.
+
+[00:48:01] Art Bell:  
+All right, then-
+
+[00:48:01] John Major Jenkins:  
+Ball moving into the goal ring.
 
 [00:48:03] Art Bell:  
-Then the ending of their calendar in 2012 may, and I know I'm simplifying this, but it may mean that there is an ending there or a beginning, depending on how you want to look at it. And they have no idea what comes next.
+Then the ending of their calendar in 2012-
+
+[00:48:06] John Major Jenkins:  
+Mm.
+
+[00:48:07] Art Bell:  
+May, and I know I'm simplifying this, but it may mean that there is an ending there or a beginning, depending on how you want to look at it. And they have no idea what comes next.
 
 [00:48:20] John Major Jenkins:  
 Growth. This is what I wanted to address earlier. And if we're at a loss as to how to understand this, I think that we need to cast back to what the Maya have said about this and what remains for us to interpret in the Mayan mythology and the corpus of hieroglyphic texts and so on. I mean, there are many hieroglyphic texts that Mayan scholars have been digging up and are being deciphered. The most profound legacy to us about this end date phenomenon is the Maya creation story, the Popol Vuh, the hero twin myth, and basically mythology and astronomy go together. So this astronomical event has a mythological correlate. Now, as I mentioned before, the Milky Way is the Great Mother, and the galactic center would be the womb of the Great Mother. Now, the December solstice sun was mythologized by the Maya as the first solar lord, the cosmic father deity. The December solstice being you know the beginning point of the solar year, the first sun of the year. So the Maya interpreted this mythologically as the union of cosmic father with cosmic mother, and if this is what they really were seeing when they were looking at this, and if we give them credit for having a solid understanding of what this is about, then that to me means that this era is going to be about some kind of cosmic insemination of new life into the Earth sphere.
@@ -578,10 +584,10 @@ I am. I am hearing from everybody on this. Last night, Linda Moulton Howe, the g
 Okay,
 
 [00:56:17] Art Bell:  
-He woke up in the middle of the night because one of his children woke him up and said, "Dad, we can't sleep because of the voices." And this is a technical man, a ham operator, as I am, and so he went into the other room and he listened. And when he got to the spot in the room the children were talking about, he could hear voices, not threatening voices, just voices in some kind of conversation. He described it as if you were listening to voices through a fan, you know, a type thing. And strangely, at first he thought, "Well, it's some radio station resonating on something here in the room, causing this." But guess what? Over a period of days, weeks, and even months, the voices began to move, literally an inch or two a day. In other words, the spot you had to stand to hear the voices would move an inch or two. And now it's a year later, and the voices. He's actually got to go out into his yard to a certain spot to hear the voices. Now, that clearly suggests that there might be some sort of rift between this and another dimension, allowing this sort of thing to occur, and I'll tell you some of our best minds, theoretical physicists, now proclaim there are indeed at least 10, perhaps 12, different dimensions.
+He woke up in the middle of the night because one of his children woke him up and said, "Dad, we can't sleep because of the voices." And this is a technical man, a ham operator, as I am, and so he went into the other room and he listened. And when he got to the spot in the room the children were talking about, he could hear voices, not threatening voices, just voices in some kind of conversation. He described it as if you were listening to voices through a fan, you know, a type thing. And strangely, at first he thought, "Well, it's some radio station resonating on something here in the room, causing this." But guess what? Over a period of days, weeks, and even months, the voices began to move, literally an inch or two a day. In other words, the spot you had to stand to hear the voices would move an inch or two. And now it's a year later, and the voices. He's actually got to go out into his yard to a certain spot to hear the voices. Now, that clearly suggests that there might be some sort of rift between this and another dimension, allowing this sort of thing to occur, and I'll tell you some of our best minds, theoretical physicists, now proclaim there are indeed at least 10, perhaps 12, different dimensions. So-
 
-[00:58:01] John Major Jenkins:  
-So. Yeah, that's fascinating.
+[00:58:02] John Major Jenkins:  
+Yeah, that's fascinating.
 
 [00:58:04] Art Bell:  
 Isn't that interesting?
@@ -680,7 +686,7 @@ All right. So pretty much anywhere, or they can pick up the phone, or probably `
 As well, yes.
 
 [01:04:28] Art Bell:  
-All right. The caller that I saw on the line, I'm going to bring him back for part two, but I really want to expand on part one. He said, "Well, you're kind of sugar coating, kind of sugar coating what's going to happen." And frankly, I've interviewed a lot of people like yourself, and you try to stay on the positive side of things, and you talk about growth, spiritual change, evolution, but the reality of the physical change from our current today perspective could be horrible.
+All right. The caller that I still have on the line, I'm going to bring him back for part two, but I really want to expand on part one. He said, "Well, you're kind of sugar coating, kind of sugar coating what's going to happen." And frankly, I've interviewed a lot of people like yourself, and you try to stay on the positive side of things, and you talk about growth, spiritual change, evolution, but the reality of the physical change from our current today perspective could be horrible.
 
 [01:05:02] John Major Jenkins:  
 Mm-hmm.
@@ -857,7 +863,22 @@ What makes you think that we have the power to change anything at all with respe
 Well, it's how we. I don't know if we have any power to change what's going to occur, but it's perhaps how we relate to it that can further the spiritual growth of humanity on this planet. It's that whole thing of our relationship to death.
 
 [01:20:43] Art Bell:  
-Okay. Well, I sense a little more sugar falling here. John, hold on, just a second. We'll be right back. John Major Jenkins is my guest. We're talking about the Mayan calendar. His book, Maya Cosmogenesis 2012. I'm Art Bell from an area near Dreamland. And welcome back. Hi, hi there. Yeah, I kind of like the more I think about a cosmic orgasm at that moment, the more I like that. It's a, it's sugar I can handle.
+Okay. Well, I sense a little more sugar falling here. John, hold on, just a second. We'll be right back. John Major Jenkins is my guest. We're talking about the Mayan calendar. His book, Maya Cosmogenesis 2012. I'm Art Bell from an area near Dreamland. This is-
+
+[01:21:02] Art Bell:  
+Welcome back.
+
+[01:21:03] John Major Jenkins:  
+Hi.
+
+[01:21:04] Art Bell:  
+Hi there.
+
+[01:21:05] John Major Jenkins:  
+How you-
+
+[01:21:05] Art Bell:  
+You know, I kind of like the more I think about a cosmic orgasm at that moment, the more I like that. It's a, it's sugar I can handle.
 
 [01:21:16] John Major Jenkins:  
 Well, the alternative, and I think that this is a very important question to address, and it's not one that I've resolved. My sense is that this, you know, sense that we're heading towards hell is maybe the deepest fear that's implanted in our civilization's assumptions, and that's the biggest shadow that we need to re-embrace. You know, again, it boils down to that question of whether the universe is basically a really bad place or a really good place, and that the divine will has our best interest in store with all things that happen.
@@ -1052,7 +1073,13 @@ Well, whatever it is that's coming, I tend I would tend to believe that it canno
 Yeah, right. It is strange that our own calendar is fomenting this millennial fever, at a time that the Maya predicted would be a time of incredible ambiguity and change and uncertainty for the planet.
 
 [01:33:21] Art Bell:  
-Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the majority of us, are going to get to see 2012. Right. We may look at it through dimmed eyes, some of us, but nevertheless, we're going to get to see 2012 if we're lucky, and we're going to get to live through this. So the old curse of living in interesting times may be dead on.
+Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the majority of us, are going to get to see 2012.
+
+[01:33:31] John Major Jenkins:  
+Right.
+
+[01:33:33] Art Bell:  
+We may look at it through dimmed eyes, some of us, but nevertheless, we're going to get to see 2012 if we're lucky, and we're going to get to live through this. So the old curse of living in interesting times may be dead on.
 
 [01:33:50] John Major Jenkins:  
 That is very true. That is very, very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, 50 years on either side of 2012 might apply. But nevertheless, you know, a 100-year period in the life of the Earth is just a nanosecond, and the for the Earth to transform itself over a period of 100 years into something completely different is a-

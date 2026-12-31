@@ -874,7 +874,13 @@ You see what I mean?
 Yes.
 
 [00:45:57] Fred Bell:  
-So you go down in line and you get a whole series of readings, but the things were highly instrumented, so they were reading practically every square inch of it. So then, what they did is they decided, well, you know, we got this freak field here, this field here, this field here. Why don't we put coils? Why don't we now go ahead and put coils on the board and make these coils behave in the same way as these readings we were getting during the trial?
+So you go down in line and you get a whole series of readings, but the things were highly instrumented, so they were reading practically every square inch of it. So then, what they did is they decided, well, you know, we got this freak field here, this field here, this field here. Why don't we put coils? Why don't we now go ahead and put coils on the board...
+
+[00:46:14] Art Bell:  
+Right.
+
+[00:46:15] Fred Bell:  
+And make these coils behave in the same way as these readings we were getting during the Bermuda Triangle?
 
 [00:46:19] Art Bell:  
 Yes. Well, I had Al Bielek on, and he talked to us about the coils.
@@ -1342,10 +1348,16 @@ Yes.
 Well, it's a higher intensity, so as more energy, more souls, more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it diagrams a path of actual fourth dimensional consciousness or time travel.
 
 [01:08:31] Art Bell:  
-Did you know Dr. Timothy Leary?
+Doctor... Did you know Dr. Timothy Leary?
 
 [01:08:33] Fred Bell:  
-Yeah, I knew Timmy. Yeah, he was used to live here in Laguna. Yeah, I didn't know him the very early days, but I met him in the '70s, who I did a lot of lectures with the Whole Life Expo, and he'd always be there. You know, he also traveled with the Moody Blues too in the very beginning days. knew him knew him quite well.
+Yeah, I knew Timmy. Yeah, he was used to live here in Laguna. Yeah, I didn't know him the very early days, but I met him in the '70s.
+
+[01:08:40] Art Bell:  
+Uh-huh.
+
+[01:08:41] Fred Bell:  
+Who I did a lot of lectures with the Whole Life Expo, and he'd always be there. You know, he also traveled with the Moody Blues too in the very beginning days. knew him knew him quite well.
 
 [01:08:51] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Bell. Good morning.
@@ -1927,7 +1939,13 @@ Well, you know what? I saw that movie. I was babysitting, alone. You know, the k
 Right.
 
 [01:36:24] Caller 8:  
-And so of course I was frozen in horror. I could have gotten up at any time and shut the TV off, but I mean I couldn't. I was like, oh my god. I was so scared of that movie, you wouldn't believe it. So 2 o'clock in the morning, these people come home, and they are so drunk they can't drive me home.
+And so of course I was frozen in horror. I could have gotten up at any time and shut the TV off, but I mean I couldn't. I was like, oh my god. I was so...
+
+[01:36:34] Art Bell:  
+I know.
+
+[01:36:34] Caller 8:  
+Scared of that movie, you wouldn't believe it. So 2 o'clock in the morning, these people come home, and they are so drunk they can't drive me home.
 
 [01:36:43] Art Bell:  
 Really?
@@ -2080,7 +2098,13 @@ Last last meeting we had standing room only, and we by the end of the month we'l
 All right, well if you've really got t-shirts, I'm expecting one.
 
 [01:41:02] Caller 9 (Tim):  
-You it's on it's on its way. Actually, there's two on the way.
+You... It's on its way. Actually...
+
+[01:41:03] Art Bell:  
+Is it?
+
+[01:41:03] Caller 9 (Tim):  
+There's two on the way.
 
 [01:41:05] Art Bell:  
 Oh, really?
@@ -2110,7 +2134,10 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 Ha ha ha. Good morning. Well, what did you think of Dr. Fred Bell? I'm getting all manner of reactions. Messing around with music, it definitely, definitely puts you in an altered state. Doesn't? That's one of the places this man was coming from.
 
 [01:43:11] Art Bell:  
-We may do more. Daryl in Rancho Mirage nails it. I think. He says you can almost refer into Dr. Bell. You could almost hear his frontal lobe processing at the level of a partially controlled fusion reaction. I'll bet his IQ is off scale. This is the kind of genius that makes the breakthroughs. And then he gives me good marks on the interview. Thank you. You know that that is that is correct. I think that's right. There are a lot of people you listen to, and they're right off on the edge. And sometimes it's a little difficult to tell. But Daryl is right. You could hear the man's brain racing along, and sometimes so quickly that it was difficult to keep up with. And so I kept trying to slow him down a little bit so that you could grasp what he was saying. But I recognized an awful lot of what he was saying as in concert with the kind of technology that was described in the Philadelphia Experiment, the kind of technology that was described by Bob Lazar, who is said to have engineered or back engineered alien craft at an area near me called Dreamland. So, a very, very interesting interview. East of the Rockies, you're on the air. Hi.
+We may do more.
+
+[01:43:24] Art Bell:  
+Daryl in Rancho Mirage nails it, I think. He says, you can almost... Referring to Dr. Bell. You could almost hear his frontal lobe processing at the level of a partially controlled fusion reaction. I'll bet his IQ is off scale. This is the kind of genius that makes the breakthroughs. And then he gives me good marks on the interview. Thank you. You know that that is that is correct. I think that's right. There are a lot of people you listen to, and they're right off on the edge. And sometimes it's a little difficult to tell. But Daryl is right. You could hear the man's brain racing along, and sometimes so quickly that it was difficult to keep up with. And so I kept trying to slow him down a little bit so that you could grasp what he was saying. But I recognized an awful lot of what he was saying as in concert with the kind of technology that was described in the Philadelphia Experiment, the kind of technology that was described by Bob Lazar, who is said to have engineered or back engineered alien craft at an area near me called Dreamland. So, a very, very interesting interview. East of the Rockies, you're on the air. Hi.
 
 [01:44:46] Caller 10:  
 Hey, good morning, Art.

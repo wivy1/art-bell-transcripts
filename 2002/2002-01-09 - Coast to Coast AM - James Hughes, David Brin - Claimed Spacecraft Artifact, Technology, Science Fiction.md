@@ -259,7 +259,7 @@ What? Wait a minute. What is EMSL?
 EMSL. that's a laboratory services company.
 
 [00:17:20] Art Bell:  
-All right, and and they said it was.
+All right, and they said it was?
 
 [00:17:22] James Hughes:  
 They said it was pure antimony, whereas Lehigh University said it was indium antimonide, and the two of them were in vehement disagreement with each other, as to you know like.
@@ -268,7 +268,7 @@ They said it was pure antimony, whereas Lehigh University said it was indium ant
 As what it was, made of.
 
 [00:17:37] James Hughes:  
-As to what it was, yeah, and the thing is, how could it be two different things? Well, I never figured that out. It's until somebody over the phone, in the conversation, told me that he asked me if I had ever. Let me go He asked me over the phone if I had ever considered a layered structure, and immediately I was-I almost passed out because yes, I had figured on a layered structure, but I hadn't connected with the piece. And indeed, I think that.
+As to what it was, yeah, and the thing is, how could it be two different things? Well, I never figured that out until somebody over the phone, in the conversation, told me that-asked me if I had ever. Let me go He asked me over the phone if I had ever considered a layered structure, and immediately I was-I almost passed out because yes, I had figured on a layered structure, but I hadn't connected with the piece. And indeed, I think that.
 
 [00:18:20] Art Bell:  
 But how does that mean it morphs from one kind of metal to another?

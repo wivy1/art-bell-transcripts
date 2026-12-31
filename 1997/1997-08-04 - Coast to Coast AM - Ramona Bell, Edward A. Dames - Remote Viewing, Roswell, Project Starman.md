@@ -631,6 +631,12 @@ Which I doubt they do.
 [00:56:01] Ed Dames:  
 I don't think they do either. Many of them are professionals, but there's about 20% of them that are that do have a natural ability. And what I notice, what natural means, is a very balanced person: balanced intuitively, balanced physically, balanced emotionally, and balanced intellectually. When that kind of balance is there, you get really high performances out of people right off the bat.
 
+[00:56:26] Art Bell:  
+Hmm.
+
+[00:56:28] Ed Dames:  
+And I think that- pardon me.
+
 [00:56:28] Art Bell:  
 In the general population, in the general population, though, the figure I betcha is much lower because naturals would gravitate toward you.
 
@@ -1073,7 +1079,7 @@ I will. I will. The problem that that is inherent in that movie is inherent in t
 They travel at just below the speed of light, right?
 
 [01:47:17] Ed Dames:  
-It's not just that, but they're subject to scintillation, to fading. You're a ham radio operator, so you're painfully familiar with the effect.
+It's not just that, but they're subject to scintillation, to fading. You're a ham radio operator, so you're patently familiar with the effect.
 
 [01:47:25] Art Bell:  
 Sure.

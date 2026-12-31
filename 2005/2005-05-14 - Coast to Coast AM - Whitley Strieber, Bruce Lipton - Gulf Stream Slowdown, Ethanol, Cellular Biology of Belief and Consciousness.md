@@ -183,6 +183,9 @@ Yes, but that wouldn't include us.
 That would not include us. No, we would go the way of the big animals. We're too big and we're too exposed. There was even a scientist who calculated the likelihood of extinction, based on the amount of skin exposed to the atmosphere on the part of a given animal, and proved that the larger the animal, the more vulnerable it was to changes. And we are no exception to that. To climate changes.
 
 [00:28:50] Art Bell:  
+All right.
+
+[00:28:50] Whitley Strieber:  
 We're no exception to that.
 
 [00:28:51] Art Bell:  
@@ -194,8 +197,8 @@ Well, it's really remarkably clear video.
 [00:29:39] Art Bell:  
 Oh yes, yes.
 
-[00:29:41] Whitley Strieber:  
-Points out that he's already talked to. He's a researcher, in other words, he does a lot of this. He pointed out that he has already talked to Luke Air Force Base. The lights are over the mountains west of Phoenix again, and they are telling him that there was no activity at that time at all, and the way these lights move is unusual. But you know, it's actually not too surprising to me because it's part of a very large phenomenon that's going on right now. That is another thing that the press has dropped. If this was 1975, the world would know about the amazing UFO wave that is taking place right now. But it's not. It's 2005, and that is kind of officially non-news anymore. But in fact, the truth is that we're getting more reports specifically of triangular UFOs.
+[00:29:39] Whitley Strieber:  
+And he points out that he's already talked to- He's a researcher, in other words, he does a lot of this. He pointed out that he has already talked to Luke Air Force Base. The lights are over the mountains west of Phoenix again, and they are telling him that there was no activity at that time at all, and the way these lights move is unusual. But you know, it's actually not too surprising to me because it's part of a very large phenomenon that's going on right now. That is another thing that the press has dropped. If this was 1975, the world would know about the amazing UFO wave that is taking place right now. But it's not. It's 2005, and that is kind of officially non-news anymore. But in fact, the truth is that we're getting more reports specifically of triangular UFOs.
 
 [00:30:37] Art Bell:  
 That's right.
@@ -309,7 +312,13 @@ Of course. And we're the truth of the matter is that anything is possible to do.
 Well, it does not seem as though the regulatory agencies, whoever might regulate what these scientists are doing, are moving along at anywhere near the same speed that scientific advances are.
 
 [00:39:38] Whitley Strieber:  
-Not anywhere near. And in certain places like China, there are no such the what regulatory work is done is all done in the direction of doing more of this, because they would love to. You know, we react in horror when we think of growing human bodies without heads, so that the cloning human beings cloning themselves with bodies that don't develop heads, so that they won't be fully human, and then they can harvest the organs. When but Chinese are working on that on in overdrive.
+Not anywhere near. And in certain places like China, there are no such the what regulatory work is done is all done in the direction of doing more of this, because they would love to. You know, we react in horror when we think of growing human bodies without heads, so that the cloning human beings cloning themselves with bodies that don't develop heads, so that they won't be fully human,
+
+[00:40:07] Art Bell:  
+Yes.
+
+[00:40:07] Whitley Strieber:  
+And then they can harvest the organs when it- But Chinese are working on that in overdrive.
 
 [00:40:14] Art Bell:  
 Yes, they have no restrictions. If they need a human volunteer, they simply volunteer somebody or plenty of somebody. So-
@@ -739,7 +748,13 @@ That would be me, all right. A creature of the night, no doubt about it. My gues
 [01:31:17] Bruce Lipton:  
 Well, it's an emergent property in the sense that every cell has a is sentient. It's very, very much observing its world. But when you put the 50 trillion together, there's an energy of an awareness among all 50 trillion cells are all like listening to the same station, and as a result, they're all this energy of awareness is circulating through the system. There's more to it as well, though, because there's an identity factor that comes in that distinguishes each human from being a separate, you know, for being a separate entity. And I mean that in the sense that if I try to take my cells and put it into you, Art, your immune system is going to say these aren't mine. And the question is, well, whose or who, and how do you know whose whose is? And the answer is that on the surface of the cell, this membrane we talked about, there are a set of antennas, and these are receptors, and in fact, a community of them are called self receptors, receivers of self. And the significance about that is that each of us is a unique identity, as distinguished by these protein antennas. If I take my antennas off my cell, my cells are generic. If I and I can plant implant them into any human, they won't be rejected. If I take my antennas off and put yours on my cell, I would reject that cell if it was put back in my own body. You would accept that cell as yours, and so the point is, you can transfer the ownership by attaching, you know, your personal set of antennas on them.
 
-Well, the interesting part about that is that the signal isn't from the antennas. The antennas are downloading a signal, and so this is the thing that freaked me out because I didn't believe in spirituality until I realized that my identity is an environmental signal that comes through these antennas. If the antennas are on my cell, then the cell will respond to me. If I take the antennas off, then the cell is generic and will not have that same response. I put yours on; they respond to your signal. And when I realized it, it's sort of like a PIN code to get into the operation of the cell. That this is an outside identity. And when I realized that, I mean, the first moment was oh my gosh that my identity is playing through this cell. And what really hit me at the first moment of this instant of this epiphany was yeah, but if the cell dies, did that change? Did the identity die in the you know the broadcast, so to speak? Boy, that's another big question.
+Well, the interesting part about that is that the signal isn't from the antennas. The antennas are downloading a signal, and so this is the thing that freaked me out because I didn't believe in spirituality until I realized that my identity is an environmental signal that comes through these antennas. If the antennas are on my cell, then the cell will respond to me. If I take the antennas off, then the cell is generic and will not have that same response. I put yours on; they respond to your signal. And when I realized it, it's sort of like a PIN code to get into the operation of the cell. That this is an outside identity. And when I realized that, I mean, the first moment was oh my gosh that my identity is playing through this cell. And what really hit me at the first moment of this instant of this epiphany was yeah, but if the cell dies, did that change? Did the identity die in the you know the broadcast, so to speak?
+
+[01:33:46] Art Bell:  
+Boy, is that a big question.
+
+[01:33:46] Bruce Lipton:  
+It's out there in the field.
 
 [01:33:48] Art Bell:  
 It's out there in the field. All right.
@@ -1090,7 +1105,13 @@ Mm-hmm.
 And I don't know how to deal with this.
 
 [02:19:02] Art Bell:  
-All right, something. In other words, she blocked out seven years, doctor, of an extremely bad experience. It sounds like.
+All right, something. In other words, she blocked out seven years, doctor,
+
+[02:19:06] Bruce Lipton:  
+Yes.
+
+[02:19:06] Art Bell:  
+Of an extremely bad experience, it sounds like.
 
 [02:19:10] Bruce Lipton:  
 And a lot of it wasn't even she wasn't even conscious through most of it anyway. So a lot of the programs got in there even without any consciousness, and so it may seem like a blackout, and it wasn't even there in the first place.

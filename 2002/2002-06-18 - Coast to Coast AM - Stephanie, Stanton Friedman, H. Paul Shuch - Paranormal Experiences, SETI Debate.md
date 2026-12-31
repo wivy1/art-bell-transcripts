@@ -793,7 +793,7 @@ Okay, first, you know I'm on the level. I know the terminology. I've got the sam
 Okay, proceed, sir. What is the cure?
 
 [00:34:43] Caller 6:  
-Yeah, it's there's a back machine that certain physical therapists and chiropractors have, and it increases the muscle mass in your low back. And my goodness,
+Yeah, it's there's a back machine that certain physical therapists and chiropractors have, and it increases the muscle mass in your low back. And as God's my witness-
 
 [00:34:56] Art Bell:  
 A back machine.

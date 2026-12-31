@@ -19,14 +19,17 @@ Hey,
 [00:16:50] Art Bell:  
 It's midnight and you're on. Go ahead.
 
-[00:16:58] Art Bell:  
+[00:16:58] Caller 1 (Michael):  
 How are you, Mike?
 
+[00:16:59] Art Bell:  
+I'm Art.
+
 [00:16:59] Caller 1 (Michael):  
-I'm Michael.
+This is Michael.
 
 [00:17:00] Art Bell:  
-Yes, Michael, I've got that.
+Yes, Michael, I've got that. I'm Art. You're Michael.
 
 [00:17:02] Caller 1 (Michael):  
 I can barely hear you. It's getting better.
@@ -74,7 +77,7 @@ When was it? How long ago? I'm sorry. How long ago?
 It was two years ago.
 
 [00:17:49] Art Bell:  
-Two years ago. Okay. Way before.
+Two years ago. Okay. Way before the candidacy.
 
 [00:17:50] Caller 1 (Michael):  
 And there was some discussion at that point while we were in New York about him running for president, and they were also talking about Alec Baldwin running for president.
@@ -455,7 +458,13 @@ Sure.
 So we end up with a middle course of action, and that middle course of action is not recommended by military experts or anybody else. Says this is how the best way to fight these guys.
 
 [00:48:47] Art Bell:  
-Okay, well I understand your political decision, right? Yeah, I understand you're retired CIA, but if shouldn't there be some analyst from your old organization who would sit down with the president and say, "Mr. President, I understand your political difficulty. However, if we continue on the present course, we're going to end up with a nation-state dedicated to our destruction in the Middle East." Something like that?
+Okay, well I understand you're-
+
+[00:48:49] Charles Faddis:  
+It's a political decision.
+
+[00:48:51] Art Bell:  
+Right. Yeah, I understand you're retired CIA, but if- shouldn't there be some analyst from your old organization who would sit down with the president and say, "Mr. President, I understand your political difficulty. However, if we continue on the present course, we're going to end up with a nation-state dedicated to our destruction in the Middle East." Something like that?
 
 [00:49:14] Charles Faddis:  
 Should be and are people who tell presidents all the time the reality of world situations, and then presidents make their own decisions as to whether they feel like listening or whether they don't. You know, we've been doing that in regard to Iraq for some time, long before this president was up there. People back home who decide what intel reports they will pay attention to and which ones they won't.

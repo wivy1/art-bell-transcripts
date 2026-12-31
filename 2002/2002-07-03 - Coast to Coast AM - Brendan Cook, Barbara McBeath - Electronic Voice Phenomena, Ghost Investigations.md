@@ -719,7 +719,7 @@ All right, so-
 I don't know if I have the state of mind to be one. I think most of them are quite miserable, and I'm not, so I don't know if I'll be able to.
 
 [00:54:13] Art Bell:  
-Nevertheless, you've decided to go for the six foot foot under thing. Now, now I'm curious, Brendan, have you decided to be cremated for the very reason that we're talking about right now?
+Nevertheless, you've decided to go for the six foot under thing. Now, now I'm curious, Brendan, have you decided to be cremated for the very reason that we're talking about right now?
 
 [00:54:24] Brendan Cook:  
 Yeah, pretty much. That that pretty much covers it.

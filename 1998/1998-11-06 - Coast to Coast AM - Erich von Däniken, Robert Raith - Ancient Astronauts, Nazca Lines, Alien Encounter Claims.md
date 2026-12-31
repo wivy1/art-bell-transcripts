@@ -330,13 +330,25 @@ That's the idea. Now, of course, I was always aware that an extraterrestrial spa
 Indeed.
 
 [00:06:30] Erich von Däniken:  
-I mean, if I drive with my car in Jeep, then my wheels would leave traces behind. So these extraterrestrials, they left traces. They did their job. They did their digging and whatever, and they were observed by the natives, and the natives at that time, they did not understand what was going on. So they believed that these extraterrestrials must be some gods. Now, of course, we all know that there are no gods, but they believed that these must be some gods. And after the gods have left the plain of Nazca again, now the cult starts, and only now, not before. Now the natives start to imitate, to copy what they saw, what the gods did, and now they construct gigantic lines to the east, north, west, and south, long lines, small lines, airstrip-looking lines, and also figures and geometrical patterns, so that the gods should return again. They wish to have their visit again on Earth.
+I mean, if I drive with my car in Jeep, then my wheels would leave traces behind.
+
+[00:06:36] Art Bell:  
+Mm-hmm.
+
+[00:06:36] Erich von Däniken:  
+So these extraterrestrials, they left traces. They did their job. They did their digging and whatever, and they were observed by the natives, and the natives at that time, they did not understand what was going on. So they believed that these extraterrestrials must be some gods. Now, of course, we all know that there are no gods, but they believed that these must be some gods. And after the gods have left the plain of Nazca again, now the cult starts, and only now, not before. Now the natives start to imitate, to copy what they saw, what the gods did, and now they construct gigantic lines to the east, north, west, and south, long lines, small lines, airstrip-looking lines, and also figures and geometrical patterns, so that the gods should return again. They wish to have their visit again on Earth.
 
 [00:07:33] Art Bell:  
 So you believe all of this occurred at least 6,000 years before Christ?
 
 [00:07:39] Erich von Däniken:  
-Yes and no. The 6,000 years figure stems from the old Indian literature, but it has occurred to me during my research in the past 40 years that we must have been visited from outer space at least two times, if not three times. Now the dating in Nazca itself is very controversial. The oldest datings which we have found so far goes back 1400 BC, but the youngest is 800 DC. So between 1400 BC and 800 DC, there's quite a big lap of time.
+Yes and no. The 6,000 years figure stems from the old Indian literature, but it has occurred to me during my research in the past 40 years that we must have been visited from outer space at least two times, if not three times. Now the dating in Nazca itself is very controversial. The oldest datings which we have found so far goes back 1400 BC, but the youngest is 800 DC.
+
+[00:08:11] Art Bell:  
+Mm-hmm.
+
+[00:08:11] Erich von Däniken:  
+So between 1400 BC and 800 DC, there's quite a big lap of time.
 
 [00:08:18] Art Bell:  
 In one of your older books, "Gold of the Gods," you described going to an area in South America where there was a giant ancient cave. This cave or tunnel, you seem to say, was carved out of the earth by some device that used great heat to melt and fuse the surface of the walls. One of the rooms was said to be about the size of a football stadium, I believe. And it's been a long time, but one question that comes to mind is, what happened there, and why has nothing more been said about that? Have you done any further research?
@@ -615,10 +627,10 @@ California. All right.
 Yes, indeed. Well, Erich, I heard you talk about Ezekiel, and well, many of the, in fact, all of the prophets in the Bible, when they speak of the visions they had, they're talking about things they saw in the spirit, the Holy Spirit, under the influence of the Holy Spirit, rather than things they walked outside their front door and saw. And your comment about the technical devices under that context is kind of moot to me. Can you comment?
 
 [00:44:57] Erich von Däniken:  
-Well, the story of Ezekiel, I really have studied very thoroughly, and this in many languages. And also, as I said before, I'm a deep believer in God. I think that Ezekiel described something technical and not just a spiritual experience, because his descriptions are too precise. Not only what he says about the wings and the legs and the wheels and the noise he hears, not only this, but starting with chapter 42 in the book of Ezekiel, he gives exact descriptions and exact measurements of what he calls a temple.
+Well, the story of Ezekiel, I really have studied very thoroughly, and this in many languages. And also, as I said before, I'm a deep believer in God. I think that Ezekiel described something technical and not just a spiritual experience, because his descriptions are too precise. Not only what he says about the wings and the legs and the wheels and the noise he hears, not only this, but starting with chapter 42 in the book of Ezekiel, he gives exact descriptions and exact measurements of what he calls a temple. Just read it in the Bible.
 
-[00:45:45] Caller 1 (Dan):  
-Well, that's true, Erich. But if you look back, Moses received very, very, very, very detailed instructions for God on things he was to do in terms of preparing the law and all that. And you also have situations where many of the prophets were given very detailed instructions on what to do in these visions of the Holy Spirit. And you know, Ezekiel is one of the most illustrious and visionary of prophets. He presents some of the most beautiful and interesting visions in the Bible. But again, you know, all throughout the Bible, if you look, all these things were motivations of the Holy Spirit of God, and not necessarily something any of these people walked out and looked at. Look at Noah. Noah didn't go out and look outside of his front door and find, you know, a letter in the mailbox telling him how to build the ark. God told him in a vision that was motivated by the Holy Spirit.
+[00:45:39] Caller 1 (Dan):  
+Well, that's true. That's true, Erich. But if you look back, Moses received very, very, very, very detailed instructions for God on things he was to do in terms of preparing the law and all that. And you also have situations where many of the prophets were given very detailed instructions on what to do in these visions of the Holy Spirit. And you know, Ezekiel is one of the most illustrious and visionary of prophets. He presents some of the most beautiful and interesting visions in the Bible. But again, you know, all throughout the Bible, if you look, all these things were motivations of the Holy Spirit of God, and not necessarily something any of these people walked out and looked at. Look at Noah. Noah didn't go out and look outside of his front door and find, you know, a letter in the mailbox telling him how to build the ark. God told him in a vision that was motivated by the Holy Spirit.
 
 [00:46:43] Art Bell:  
 All right. Well, he keeps using the phrase "the Holy Spirit," and you would maintain that today, if a civilization that advanced came down, we would regard them now as gods, would we not, if they were sufficiently far ahead of us?
@@ -657,12 +669,12 @@ That's a very good point. Have you ever officially heard from the church?
 Well, officially, not now, but unofficially, a lot, especially in the newspapers and the magazines which belong to a certain church. Or we had books on the world market against my books in controversy of my books. Well, this is very normal. I have to accept this, and sometimes the publicity said, "Well, finally, this professor, doctor in archaeology, had the courage to attack Erich von Däniken." And later, some years later, I met the certain author in person, and it always turned out that he was not a professor in archaeology or whatever. He was always a minister or a priest.
 
 [00:49:58] Art Bell:  
-You, of course, are familiar with Zecharia Sitchin.
+You, of course, are familiar with Zecharia Sitchin. I have in-
 
 [00:50:01] Erich von Däniken:  
 Of course, but I know him very well.
 
-[00:50:02] Art Bell:  
+[00:50:03] Art Bell:  
 I've interviewed him several times, and will again soon. How much of his belief in his work do you share?
 
 [00:50:09] Erich von Däniken:  
@@ -783,7 +795,13 @@ I am in Boise, Idaho.
 Boise. All right. Turn your radio off, please.
 
 [00:56:25] Caller 5 (Pete):  
-Okay. Turn that off, please.
+Okay.
+
+[00:56:26] Art Bell:  
+Yes.
+
+[00:56:26] Caller 5 (Pete):  
+Turn that off, please.
 
 [00:56:27] Art Bell:  
 Off. All the way off.
@@ -1116,7 +1134,7 @@ And Mr. von Däniken, it's an honor to speak to you.
 Thank you.
 
 [01:09:18] Caller 8 (Dan):  
-Ever since before I could read, I was looking at your books and all the interesting pictures in there. But my question is, in doing a research for a college project, I had studied some Sumerian legends and several pre-Columbian legends, and even in biblical legends, I noticed that there are giants mentioned throughout all these different religions and legends spread throughout the world, and I was kind of wondering if there are any other archaeological finds that might indicate who these beings were. In other words, are there any other commonalities-
+Ever since before I could read, I was looking at your books and all the interesting pictures in there. But my question is, in doing a research for a college project, I had studied some Sumerian legends and several pre-Columbian legends, and even in biblical legends, I noticed that there are giants mentioned throughout all these different religions and legends spread throughout the world, and I was kind of wondering if there are any other archaeological finds that might indicate who these beings were. In other words, are there any other commonalities in-
 
 [01:09:57] Art Bell:  
 Or anything about the nature of the petroglyphs, whatever you found down there, archaeological finds that would give us hints of what these beings were like? Were they giants?

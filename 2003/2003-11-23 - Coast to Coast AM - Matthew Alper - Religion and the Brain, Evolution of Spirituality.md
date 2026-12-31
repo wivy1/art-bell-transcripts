@@ -1975,10 +1975,10 @@ with that
 All right.
 
 [02:35:56] Matthew Alper:  
-conclusion, but I've yet to see again the American Medical Association's take on it. I get to see them.
+conclusion, but I've yet to see again the American Medical Association's take on it. I have yet to see them.
 
-[02:36:02] Art Bell:  
-All right, the AMA hasn't, you know, endorsed that.
+[02:36:01] Art Bell:  
+Okay, ma'am? All right, the AMA hasn't, you know, endorsed that.
 
 [02:36:05] Matthew Alper:  
 No, they have not. They have not verified that notion. So, if they ask me to accept it, I'm going to tell you I can't.

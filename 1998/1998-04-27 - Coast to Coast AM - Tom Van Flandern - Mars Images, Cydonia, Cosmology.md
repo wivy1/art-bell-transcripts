@@ -119,7 +119,13 @@ Yes, well, each of the three photos that we have has some very interesting featu
 So it does the same thing to you?
 
 [00:16:51] Tom Van Flandern:  
-It does to me, yes, very much so. I have the same kind of reaction as you do. But let me just put it in perspective for you, if I may. Looking at these photos, for someone, many of the astronomers have seen thousands or even tens of thousands of photos of different features on surfaces all over the solar system that have been photographed by spacecraft. Now our moon, Mercury, yes, Mars, the outer Galilean satellites, planets and satellites all through the solar system. And I have to tell you that though we've seen a lot of different and strange things, what's interesting about Cydonia is that almost everything in this region is anomalous in some way and is unlike anything we've seen, even on the rest of Mars, let alone anywhere else in the solar system. These features are quite unique, and they have the characteristics that we associate with artificiality. That is, instead of being fractal as natural things are, which basically means irregular and continuously irregular the closer you look at it, the Cydonia things tend to be regular, symmetric, and angular. Lots of right angles and sharp turns on- and corners on things, and-
+It does to me, yes, very much so. I have the same kind of reaction as you do. But let me just put it in perspective for you, if I may. Looking at these photos, for someone, many of the astronomers have seen thousands or even tens of thousands of photos of different features on surfaces all over the solar system that have been photographed by spacecraft. Now our moon, Mercury,
+
+[00:17:22] Art Bell:  
+Yes.
+
+[00:17:22] Tom Van Flandern:  
+Mars, the outer Galilean satellites, planets and satellites all through the solar system. And I have to tell you that though we've seen a lot of different and strange things, what's interesting about Cydonia is that almost everything in this region is anomalous in some way and is unlike anything we've seen, even on the rest of Mars, let alone anywhere else in the solar system. These features are quite unique, and they have the characteristics that we associate with artificiality. That is, instead of being fractal as natural things are, which basically means irregular and continuously irregular the closer you look at it, the Cydonia things tend to be regular, symmetric, and angular. Lots of right angles and sharp turns on- and corners on things, and-
 
 [00:18:23] Art Bell:  
 Yes. Yeah, exactly. Some- exactly. I mean, I- I know people come after me for this, but there in the ruins photograph, for example, I can quite clearly see what seems to me to be a building missing a roof and part of one wall. Otherwise, to me, it looks like a building with straight edges. How could that possibly be?
@@ -127,11 +133,17 @@ Yes. Yeah, exactly. Some- exactly. I mean, I- I know people come after me for th
 [00:18:45] Tom Van Flandern:  
 Yes, quite so, and I agree with that impression. And there's another one that looks like a building with huge windows in it.
 
-[00:18:59] Art Bell:  
-Yes, three or four.
+[00:18:58] Art Bell:  
+Yes.
 
-[00:18:59] Tom Van Flandern:  
-Yes, and there are lots of things like that around here. But I have to, because your listeners are not seeing these photographs in front of them right now. I want to say with some regret that as far as looking at them goes, I've noticed that colleagues who approach the photographs with a skeptical mindset can look at the same things we're looking at and reason to well, that's unusual, but it could have risen in a natural way, and they do that item by item by item, kind of ignoring the big picture that everything here is anomalous, and you're starting to multiply your improbabilities. But nonetheless, the things that we've seen in the second and third photos, although I think there are some things that where it's really hard to argue natural origin, I know that some of my colleagues do nonetheless argue that natural origin is still a possibility.
+[00:18:58] Tom Van Flandern:  
+Three or four.
+
+[00:18:59] Art Bell:  
+Yes.
+
+[00:19:01] Tom Van Flandern:  
+And there are lots of things like that around here. But I have to, because your listeners are not seeing these photographs in front of them right now. I want to say with some regret that as far as looking at them goes, I've noticed that colleagues who approach the photographs with a skeptical mindset can look at the same things we're looking at and reason to well, that's unusual, but it could have risen in a natural way, and they do that item by item by item, kind of ignoring the big picture that everything here is anomalous, and you're starting to multiply your improbabilities. But nonetheless, the things that we've seen in the second and third photos, although I think there are some things that where it's really hard to argue natural origin, I know that some of my colleagues do nonetheless argue that natural origin is still a possibility.
 
 [00:20:03] Art Bell:  
 Still a possibility. All right. On that note, we'll break and be right back. My guest is Professor Tom Van Flandern. We're talking about Mars and what's on Mars in the region of Cydonia, and we'll bore in on that more in a moment. Now, once again, folks, bear with us. We're working with the website. I know a lot of you are trying to hit it, and it's like a wounded animal at the moment, taking all it can take. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -151,7 +163,13 @@ Well, good morning, everybody. My guest is Professor Tom Van Flandern. He is an 
 Now back to Professor Van Flandern. Professor, I suppose any one of these, taken by itself, you could try and make a fairly strong debunking argument that it's some sort of natural formation. But when you look at the Cydonia region as a whole, and you begin looking at all of these different things, which apparently are found nowhere else on Mars, nor any other planet that we have yet examined, in total, if you take them in total, the odds of them being natural must be astronomical.
 
 [00:23:55] Tom Van Flandern:  
-Yes, that's right. Actually, the strongest evidence for artificiality of the complex comes from the face object that we imaged in the first strip. That's because whenever you discover something that wasn't predicted, there's always a possibility that it arose by chance because there are so many possible forms that could arise by chance on something as big as a planet. Sure, but in the case of the face, although the original discovery on the Viking photographs 20 years ago was of that nature, you saw something that looked like a face that could have been chance. Once you knew that you were looking for something that appeared to be a face and you were testing the idea that that particular thing was built. And then you look at it in very high detail, 10 times better resolution than before. If you find things that are random, then that means it was natural, and it was just an accidental that it looked like a face. But if you find more details that look like secondary characteristics of a face, that would prove that it was built. That's the kind of thing that scientists must pay attention to, and cannot be deceiving you and happening by chance. And that is what we found in those photographs.
+Yes, that's right. Actually, the strongest evidence for artificiality of the complex comes from the face object that we imaged in the first strip. That's because whenever you discover something that wasn't predicted, there's always a possibility that it arose by chance because there are so many possible forms that could arise by chance on something as big as a planet.
+
+[00:24:28] Art Bell:  
+Sure.
+
+[00:24:29] Tom Van Flandern:  
+But in the case of the face, although the original discovery on the Viking photographs 20 years ago was of that nature, you saw something that looked like a face that could have been chance. Once you knew that you were looking for something that appeared to be a face and you were testing the idea that that particular thing was built. And then you look at it in very high detail, 10 times better resolution than before. If you find things that are random, then that means it was natural, and it was just an accidental that it looked like a face. But if you find more details that look like secondary characteristics of a face, that would prove that it was built. That's the kind of thing that scientists must pay attention to, and cannot be deceiving you and happening by chance. And that is what we found in those photographs.
 
 [00:25:24] Art Bell:  
 All right. Well, NASA's attitude has been one of cooperation. In other words, they have taken the photos of Cydonia, and they've done so because mainly, I think, of pressure on from this program and from maybe some others, but mainly this program. And so they agreed to take photographs. A good PR move, but they kind of chuckle at the same time, and they've gone silent. They have made no comment on the photographs they've released, none whatsoever. And we are now past the third set of photographs, of presumably, unless they're rescheduling something, the last photographs that are going to be taken of Cydonia. And so it's an obvious question: what next? In other words, from what we've got now, do we have enough scientific evidence to compel further photographs of the Cydonia region, or are there other areas of more interest on Mars that they will move on to? In other words, what should we do now?
