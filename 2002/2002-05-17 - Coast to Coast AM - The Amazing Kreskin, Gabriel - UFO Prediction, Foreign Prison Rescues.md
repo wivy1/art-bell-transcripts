@@ -398,7 +398,25 @@ Absolutely.
 Gosh, if God forbid, if five angels sent by God landed on Earth, and it wasn't simply The Day the Earth Stood Still, you know as well as I do a fair amount of population would attack them. What is what has always fascinated me, and I have been privy to people in the intelligence field as I suspect you have as well, is that during the Second World War, and I knew a man who was one of the key heads of it, one of the great fears in the Second World War, and this fascinates me, when there was beginning to become awareness of whether they call them UFOs or not, possibly other sources of intelligence in the universe revealing itself. Listen to this, all right. One of the great fears, and it was discussed, I am told on hundreds of occasions in meetings in the Pentagon. Would modern society, or how would they handle something if they became absolutely certain that another source of intelligence was higher, much higher than yours and I?
 
 [00:29:32] Art Bell:  
-The Brookings Institution, Kreskin, did that study. Yes, I know they did that study. They were commissioned to do the study, and the answers were incredible.
+The Brookings Institution, Kreskin, did that study.
+
+[00:29:35] The Amazing Kreskin:  
+Yes. That's-
+
+[00:29:36] Art Bell:  
+I know they did that study.
+
+[00:29:36] The Amazing Kreskin:  
+That's right.
+
+[00:29:37] Art Bell:  
+They were commissioned to do the study,
+
+[00:29:38] The Amazing Kreskin:  
+Yes, and-
+
+[00:29:39] Art Bell:  
+And the answers were incredible.
 
 [00:29:41] The Amazing Kreskin:  
 And speculate, we may say, we will accept it easily. I am not so sure. I am not so sure.
@@ -620,7 +638,13 @@ That's what I thought. I had a feeling.
 Gabriel's a cross between the angel of death, the messenger of God, the bringer of truth. I kind of like to be all those things in one.
 
 [00:49:17] Art Bell:  
-So you think, yeah, yeah. So it's really an accurate description of you.
+So you think, yeah, yeah. So it's really an accurate-
+
+[00:49:21] Gabriel:  
+An accurate description.
+
+[00:49:22] Art Bell:  
+Of you.
 
 [00:49:23] Gabriel:  
 Mm-hmm. I got to tell you, I am a true fan of yours.
@@ -848,7 +872,13 @@ All right. I guess this is one way of advertising. But since you're just using a
 Usually, because of the areas, other places in the world that I would be working in, things like this have happened in the past to other people. And when they happen like that, there sort of becomes a phone chain, if you want to say people that know that this has happened to some people, and then they can put you in contact with other people.
 
 [00:56:37] Art Bell:  
-Yeah, they start reaching out. Yeah, and eventually they your name gets mentioned somewhere there, huh?
+Yeah, they start reaching out.
+
+[00:56:38] Gabriel:  
+Yeah, and-
+
+[00:56:39] Art Bell:  
+And eventually they- your name gets mentioned somewhere there, huh?
 
 [00:56:43] Gabriel:  
 Well, the idea of me gets mentioned. The idea of somebody like that existing, and then they find out who might be who might exist like that, and then that's how they find me.
@@ -1238,7 +1268,13 @@ Oh-
 Ballpark figure.
 
 [01:10:25] Art Bell:  
-You know, I probably most of them.
+You know, I-
+
+[01:10:28] Gabriel:  
+Out of a hundred percent.
+
+[01:10:28] Art Bell:  
+Probably, probably, probably most of them.
 
 [01:10:30] Gabriel:  
 Okay.
@@ -2051,7 +2087,13 @@ Yes.
 Let's define threat elimination.
 
 [01:40:15] Gabriel:  
-Okay. Threat elimination is particular individuals, may they be businessmen, or anybody of that sort of nature, who comes in contact with a threat that is provoked towards them, their family, or the property, whether it be abroad or in the domestic United States, and what you do is you map it out. You see exactly where that threat is coming from. Yes, you do your analysis of how you think it would turn out if your assistance wasn't provided, and then you try and intercept in the appropriate amount of time to produce a positive outcome.
+Okay. Threat elimination is particular individuals, may they be businessmen, or anybody of that sort of nature, who comes in contact with a threat that is provoked towards them, their family, or the property, whether it be abroad or in the domestic United States, and what you do is you map it out. You see exactly where that threat is coming from.
+
+[01:40:46] Art Bell:  
+Yes.
+
+[01:40:46] Gabriel:  
+You do your analysis of how you think it would turn out if your assistance wasn't provided, and then you try and intercept in the appropriate amount of time to produce a positive outcome.
 
 [01:41:00] Art Bell:  
 You try to intercept the-
@@ -2855,16 +2897,16 @@ Sure, then eat me afterwards.
 All right, I promise to go to the lines. I got to do that. So let's rock. First-time caller line, you are on the air with a man who calls himself Gabriel.
 
 [02:16:55] Caller 1 (Rob):  
-My God, this has got to be the most interesting guest I ever on talk radio.
+My God, this has got to be the most interesting guest ever on talk radio.
 
 [02:17:00] Art Bell:  
-Well, I've got to admit, yeah,
+Well-
 
-[02:17:02] Caller 1 (Rob):  
-Did you so far this time?
+[02:17:01] Caller 1 (Rob):  
+I've got to admit, you outdid yourself, Art, this time.
 
 [02:17:03] Art Bell:  
-I well, sir.
+Um, I- well, sir?
 
 [02:17:06] Caller 1 (Rob):  
 Hey, it's Rob from North Hollywood. I just said it's great. So you know, it's really hard to prove either way. But I've been around some military personnel, some you know people who like to talk about stuff. He's used a lot of keywords that I've heard. I don't know if anything, but really, Art, you might laugh at this. You might think, well, I'll get sued, or I mean, you know, you'll get sued if you take up my proposition here.

@@ -231,10 +231,10 @@ Yes, you did. And I watched the show tonight as you recommended, and I thought t
 You're very welcome. Have a good, good evening, a good future. I don't know how many of you took my advice and watched that, but if you're not ticked off, then I don't know. I guess you didn't take my advice. Wildcard line, you're on the air. Hello.
 
 [00:14:07] Caller 6:  
-Hey there, right? How are you tonight?
+Hey there, Art. How are you tonight?
 
 [00:14:08] Art Bell:  
-I'm okay, sir.
+I'm okay, sir. And yourself?
 
 [00:14:09] Caller 6:  
 Calling from Toronto. I just wanted to let you know that it wasn't on here, and we get our feed from Buffalo.
@@ -908,10 +908,16 @@ On a comet nucleus. And
 Isn't that embarrassing?
 
 [00:48:22] James McCanney:  
-Well, they found it in the tail, so they keep saying, "Well, it's got to be coming from the nucleus." And what I keep saying is, "No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well,
+Well, they found it in the tail, so they keep saying, "Well, it's got to be coming from the nucleus." And what I keep saying is, "No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well, it wasn't-
 
 [00:49:17] Art Bell:  
-Let me ask you a question, James. Sorry to interrupt. Oh, that's fine. I'm just curious. They advertised this ahead of time as a big July Fourth. You might even see it with your own eyes, kind of deal. I guess they figured they were going to crash into the snowball and split it into fifty million pieces, and there was going to be this incredible sky show that people on Earth could see. Well, that didn't seem to happen. So, does that give credence to what you're saying? I mean, they didn't.
+Let me ask you a question, James. Sorry to interrupt.
+
+[00:49:20] James McCanney:  
+Oh, that's fine.
+
+[00:49:20] Art Bell:  
+I'm just curious. They advertised this ahead of time as a big July Fourth. You might even see it with your own eyes, kind of deal. I guess they figured they were going to crash into the snowball and split it into fifty million pieces, and there was going to be this incredible sky show that people on Earth could see. Well, that didn't seem to happen. So, does that give credence to what you're saying? I mean, they didn't.
 
 [00:49:45] James McCanney:  
 Well, that part it was just a bit harder than they thought. They did have a pretty good plume of material coming out of the crater.
@@ -1970,10 +1976,10 @@ Oh, thank you.
 Naturally.
 
 [01:53:11] James McCanney:  
-And that's the best way to get to my site. So you get to the correct location. Yeah,
+And that's the best way to get to my site. So you get to the correct location, and-
 
 [01:53:16] Art Bell:  
-But see, there's people like out on the road and stuff like that, and they might go there after the link. So, that said, if they wanted to get to you and they went to Google and wanted to have you come up, what would they put in?
+Yeah, but there- see, there's people like out on the road and stuff like that, and they might go there after the link. So, that said, if they wanted to get to you and they went to Google and wanted to have you come up, what would they put in?
 
 [01:53:28] James McCanney:  
 Put J M McCanney, M C C A N N E Y, and I'm the top one that comes up, and all those misinformation sites of bad mouthing me come up right underneath me. So pick the top one.
@@ -2033,10 +2039,10 @@ Who's talking about the drill bit?
 The drill bit for tunnel drilling, and they put a big rotary machine behind this, and they just tunneled through the ground, so they make long tunnels, and this one was an extra large one.
 
 [01:56:21] Caller 9 (Mick):  
-Okay, I understand that, and that reminded me of a movie I saw called Armageddon. Oh
+Okay, I understand that, and that reminded me of a movie I saw called Armageddon.
 
 [01:56:27] James McCanney:  
-Yes.
+Oh yes.
 
 [01:56:28] Caller 9 (Mick):  
 Where a comet was coming, and they had this idea of sending these guys out to drill big holes in the meteor, and then like put some nukes in there and blow it up. And I was just wondering, is that even possible? Like if they had a big enough spaceship to get that bit out there.
@@ -2090,7 +2096,13 @@ So therein lies the tail,
 And you induce the tail, the discharge of the solar capacitor, which then creates the tail, which is drawn in and ultimately changes the orbit.
 
 [01:58:42] Art Bell:  
-Got it. First-time caller line, your turn with James McCanney. Hello. This Wildcard line. First-time caller line, sir.
+Got it. First-time caller line, your turn with James McCanney. Hello.
+
+[01:58:47] Caller 10 (Ken):  
+Is this Wildcard line?
+
+[01:58:48] Art Bell:  
+First-time caller line, sir.
 
 [01:58:50] Caller 10 (Ken):  
 Oh, am I on?
@@ -2153,7 +2165,13 @@ Right, and not only that, it might be keeping -
 Well, no, wait a minute, wait a minute. That's a good one. Stop right there while you're ahead. What about that, James?
 
 [01:59:50] James McCanney:  
-Well, that's a good question. I don't believe the lake is very deep, but certainly water is heavy. Yeah, the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the ah like maybe engineering of this.
+Well, that's a good question. I don't believe the lake is very deep, but certainly-
+
+[01:59:58] Art Bell:  
+Water is heavy.
+
+[01:59:59] James McCanney:  
+Yeah, the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the ah like maybe engineering of this.
 
 [02:00:15] Caller 10 (Ken):  
 Cause it to blow sooner.
@@ -2255,7 +2273,13 @@ Hello, Jean.
 I have a couple quick questions. One of them is: Have we ever got a manned vehicle through the Van Allen radiation belt? Do you know?
 
 [02:04:57] James McCanney:  
-Well, I don't personally know. I have my doubts. Right. The that's a problem. It's a very serious problem, and NASA's one of their major two programs. They have two programs that are cover all programs within NASA. One is called Living with a Star, and that program. The other one is called Sun-Earth Connection. But the Living with the Star program is to learn how to deal with space radiation. And one of their they have hundreds of scientists right now trying to figure out how to safely maneuver through the Earth near Earth radiation belts, which are the Van Allen belts. So that is a huge ongoing issue, and a lot of people are working on it. But to answer your question, I don't. I can't personally say yes or no to that.
+Well, I don't personally know. I have my doubts.
+
+[02:05:01] Caller 12 (Jean):  
+Right.
+
+[02:05:01] James McCanney:  
+But the- that's a problem. It's a very serious problem, and NASA's one of their major two programs. They have two programs that are cover all programs within NASA. One is called Living with a Star, and that program. The other one is called Sun-Earth Connection. But the Living with the Star program is to learn how to deal with space radiation. And one of their they have hundreds of scientists right now trying to figure out how to safely maneuver through the Earth near Earth radiation belts, which are the Van Allen belts. So that is a huge ongoing issue, and a lot of people are working on it. But to answer your question, I don't. I can't personally say yes or no to that.
 
 [02:05:49] Art Bell:  
 Wow.
@@ -2447,7 +2471,13 @@ Yeah.
 Yeah, the Earth is structured. We have the magnetic, what we call the magnetic north pole, which is somewhat loosely coupled with the Earth. But the crust and mantle of the Earth ride over a viscous layer, which has actually been measured. It's not hypothetical. And then beneath that is the core. In this surface can slide over the lower layers, and that actually happens a lot of times during major earthquakes and plate shifting, etc. But the bottom line is, you have a large object coming by; it sets up a gravitational wave, which then can shift this whole surface kind of shell over the core, and then it redistributes. During this process, the core continues to spin at the same rate and direction that it was spinning before. So, and all of this then kind of locks back together after the event, and it's very clear that our old North Pole used to be somewhere in the state of Ontario. That's why the magnetic North Pole is trying to migrate up to where the real North Pole is right now. So this really takes Earth takes a very good jar, jarring and so to answer your question, both the magnetic pole and the celestial pole, which is the rotational pole, can change dramatically during one of these events.
 
 [02:15:59] Art Bell:  
-All right. So that was a yes. Yes. East of the Rockies, you're on the air with James McCanney.
+All right. So that was a yes.
+
+[02:16:02] James McCanney:  
+Yes.
+
+[02:16:02] Art Bell:  
+East of the Rockies, you're on the air with James McCanney.
 
 [02:16:05] Caller 16 (Paula):  
 Good morning. Is that me?

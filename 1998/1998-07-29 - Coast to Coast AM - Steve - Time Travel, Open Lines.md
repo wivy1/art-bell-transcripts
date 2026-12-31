@@ -608,7 +608,13 @@ Well, it's interesting that you would say that. In fact, the name itself does ha
 Well, how did you get here from 3050?
 
 [00:49:36] Caller 7 (Nightcloud):  
-Well, in 3050, it's really a relatively simple matter. The things that are being discovered and have recently been discovered in current Earth history 1990s and really we can go back even further to the 1930s. However, various discoveries that have taken place in your time that you are currently living in the dimension that what we would refer to as the third dimension. Yes, I'm using so much energy now. Just being here on the third. I'm much more familiar with the with what you would and.
+Well, in 3050, it's really a relatively simple matter. The things that are being discovered and have recently been discovered in current Earth history 1990s and really we can go back even further to the 1930s. However, various discoveries that have taken place in your time that you are currently living in the dimension that what we would refer to as the third dimension.
+
+[00:50:11] Art Bell:  
+Yes.
+
+[00:50:11] Caller 7 (Nightcloud):  
+I'm using so much energy now. Just being here on the third. I'm much more familiar with the with what you would and.
 
 [00:50:21] Art Bell:  
 You're saying it requires a great deal of energy to remain here.
@@ -665,10 +671,16 @@ Well, I had to press you here, but we really would like to know some details of 
 Well, let's put it this way, Art. Not everybody's going to make it through the Earth changes. Those who do make it through the Earth changes will go through a transformation.
 
 [00:53:58] Art Bell:  
-When do the Earth changes begin in.
+When do the Earth changes begin in earnest?
 
 [00:54:01] Caller 7 (Nightcloud):  
-Well, you know that they're happening currently. Well, in fact, the AP recently put out a report about tsunami possibilities in the Great Northwest, in the Greater Northwest.
+Well, you know that they're happening currently.
+
+[00:54:03] Art Bell:  
+Well, I-
+
+[00:54:03] Caller 7 (Nightcloud):  
+In fact, the AP recently put out a report about tsunami possibilities in the Great Northwest, in the Greater Northwest.
 
 [00:54:12] Art Bell:  
 Yes.
@@ -1427,13 +1439,22 @@ I'm talking about the Area 51 thing.
 That has Area 51. I don't think he's even mentioned it.
 
 [01:37:42] Caller 12:  
-I thought he did it, like in the first part of his conversation. He did.
+I thought-
+
+[01:37:43] Caller 11 (Steve):  
+Yep.
+
+[01:37:43] Caller 12:  
+That he did it, like in the first part of his conversation. He did.
 
 [01:37:46] Art Bell:  
-Steve.
+Steve?
+
+[01:37:47] Caller 12:  
+Yeah.
 
 [01:37:47] Caller 11 (Steve):  
-Yeah. Yeah. That's where the supercomputer that's going to rescue everything, if everything goes very bad at Y2K. But yeah, there was an original time strip out there, but it was illegally constructed. It was the RPM Roswell Proton Module.
+Yeah. That's where the supercomputer that's going to rescue everything, if everything goes very bad at Y2K. But yeah, there was an original time strip out there, but it was illegally constructed. It was the RPM Roswell Proton Module.
 
 [01:38:03] Art Bell:  
 Mm-hmm.
@@ -2195,7 +2216,7 @@ I'm sorry. I'm still getting used to this change. It's a little bit different fr
 Where and when are you from?
 
 [02:13:16] Caller 20 (Krista):  
-It's. I'm trying to think of how to describe it in your terms. It's well, we don't really keep a time system anymore, as you refer to it. So it's a little bit difficult to describe. But probably about 4,000 years from.
+It's. I'm trying to think of how to describe it in your terms. It's well, we don't really keep a time system anymore, as you refer to it. So it's a little bit difficult to describe. But probably about 4,000, your time.
 
 [02:13:31] Art Bell:  
 You're thinking you are from a. For our reference, you're 4,000 years after the. After Christ.
@@ -2294,10 +2315,10 @@ Much better.
 Yes.
 
 [02:18:40] Art Bell:  
-So there is
+So-
 
-[02:18:41] Caller 20 (Krista):  
-Then well, there is a little bit of disturbance and disturbance. But nothing like this.
+[02:18:40] Caller 20 (Krista):  
+There is none. Well, there is a little bit of disturbance and disturbance. But nothing like this.
 
 [02:18:49] Art Bell:  
 So you're really agreeing with many, many others who have called tonight. We're headed toward a one-world control, one-world order.
@@ -3206,7 +3227,13 @@ I don't think I'm going towards the light.
 They meet their mommy and daddy.
 
 [02:50:30] Caller 29 (Tony):  
-Mhm. Well, that's all I wanted to call about.
+Mhm.
+
+[02:50:31] Art Bell:  
+Mm-hmm.
+
+[02:50:31] Caller 29 (Tony):  
+Well, that's all I wanted to call about.
 
 [02:50:33] Art Bell:  
 Right. Take care. In other words, the bugs see the light. They go toward the light, and they meet their relatives, and they have many of them because bugs are particularly prolific. A long time ago, I've said this on the air many times. I was interviewing John Lear, and he was quoting somebody else, and he said, "Do not go to the light. Go to the darkness. The light is a trick," and that has bugged me ever since. West of the Rockies, you're on air.

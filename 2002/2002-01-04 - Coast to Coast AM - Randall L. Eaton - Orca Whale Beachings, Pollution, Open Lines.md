@@ -130,10 +130,10 @@ Well, the female up there was estimated at 3 to 4 tons.
 Wow.
 
 [00:14:15] Randall L. Eaton:  
-The male that they've been pulling off and trying to get out into the sound, and apparently now they've had some success in getting him reoriented. But at first he just kept
+The male that they've been pulling off and trying to get out into the sound, and apparently now they've had some success in getting him reoriented again.
 
-[00:14:24] Art Bell:  
-What, rebeaching himself?
+[00:14:23] Art Bell:  
+But at first he just kept, what, rebeaching himself?
 
 [00:14:26] Randall L. Eaton:  
 Yep, he just kept rebeaching himself, and the thing is that you know over the years people have done their best, and they have the highest of intentions, certainly, believing that these creatures don't know what they're doing, and they haul them off, they'll pull them off, even using big ships. They'll take sperm whales and pull them off beaches in places like New Zealand or wherever, even in India, and the whales will go back on the beach, and in some cases it's pathetic, and but in a way also comical that one sperm whale in India was pulled off the same beach five times, and he finally moved further up the coast, and then beached himself there and died. And so we don't know if this male orca that they now have back out in the deep water will simply go someplace else.
@@ -1429,10 +1429,10 @@ Can you hear me?
 Quite well, thank you.
 
 [01:40:59] Caller 16:  
-Okay. The heater's blowing in here. Kind of makes it hard to hear. Anyway,
+Okay. The heater's blowing in here. Kind of makes it hard to hear. Anyway, Art-
 
-[01:41:05] Art Bell:  
-You're in a car.
+[01:41:04] Art Bell:  
+Well, you're in a car?
 
 [01:41:06] Caller 16:  
 No, I'm in a mobile home.
@@ -2116,10 +2116,10 @@ A little bit. What are you on?
 A cell phone.
 
 [02:04:50] Art Bell:  
-Cell phone, yeah, naturally. Okay. Okay.
+Cell phone, yeah, naturally. Okay.
 
 [02:04:53] Caller 27 (Steve):  
-Anyways, I just disagree. Well, with some of the stuff that you guys been saying.
+Okay, anyways, I just disagree. Well, with some of the stuff that you guys been saying.
 
 [02:04:58] Art Bell:  
 Like what?
@@ -2632,7 +2632,13 @@ With your man farm.
 Yeah, I'd have like strapping road workers and stuff that you know I kind of party with, but then you know also the rest of the world I like have them ruled by fundamentalists, whether Christian or Muslim or whatever, and I take away all music and art, and I would just have it all down in hell.
 
 [02:23:20] Art Bell:  
-All music would go, and the only place you could get music would be hell.
+All music would go, and the only place-
+
+[02:23:22] Caller 33 (Elena):  
+Yeah.
+
+[02:23:22] Art Bell:  
+You could get music would be hell?
 
 [02:23:24] Caller 33 (Elena):  
 Yeah, because I'd be enjoying it with my man farm.
