@@ -2066,7 +2066,7 @@ No.
 So you're all by yourself?
 
 [01:08:33] Unknown Speaker 35 (recording):  
-I was. Can I say something?
+I was. Is that a bad thing?
 
 [01:08:36] Unknown Speaker 34 (recording):  
 No, but it is when you call 911 and we're trying to help you.
@@ -2081,7 +2081,43 @@ You don't want that.
 No.
 
 [01:08:44] 911 Call (recording):  
-911 was the emergency. Well then, why did you call 911? Just. You didn't call 911. You didn't call 911? Did I? Okay, so if I hang up, you're going to be okay. Oh man, I'm fine. You're gonna be fine if I hang up. I will be. You have to dial the number. Fine.
+911, what's your emergency?
+
+[01:08:46] Unknown Speaker 34 (recording):  
+Well then, why did you call 911?
+
+[01:08:49] Unknown Speaker 35 (recording):  
+Just-
+
+[01:08:50] Unknown Speaker 34 (recording):  
+You didn't-
+
+[01:08:50] Unknown Speaker 35 (recording):  
+Call 911.
+
+[01:08:52] Unknown Speaker 34 (recording):  
+You didn't call 911?
+
+[01:08:54] Unknown Speaker 35 (recording):  
+Did I?
+
+[01:08:56] Unknown Speaker 34 (recording):  
+Okay, so if I hang up, you're going to be okay?
+
+[01:08:59] Unknown Speaker 35 (recording):  
+Oh man, I'm fine.
+
+[01:09:02] Unknown Speaker 34 (recording):  
+You're gonna be fine if I hang up?
+
+[01:09:04] Unknown Speaker 35 (recording):  
+I will be-
+
+[01:09:05] 911 Call (recording):  
+You have to dial the number.
+
+[01:09:07] Unknown Speaker 35 (recording):  
+Fine.
 
 [01:09:09] Unknown Speaker 34 (recording):  
 Okay, now if you have an emergency, you know you can call us.
