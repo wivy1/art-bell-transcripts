@@ -1256,7 +1256,13 @@ And we perceive motion as we zip through them, and that motion operates accordin
 All right, then in what manner are people able to do (I don't know) things like remote viewers do, things like the lady down in New Orleans we talked about? How are they able to learn to manipulate their and navigate their way through these universes to obtain or to reach their goal?
 
 [01:37:50] M. R. Franks:  
-Because their consciousnesses are better developed. We all have it in us. Even the Lord himself said, if your faith is strong enough, you can move the mountain. Not if your faith is strong enough, I'll move it for you. He said, if your faith is strong enough, you can move the mountain. They have an unusual amount of confidence and faith in their ability to move that mountain.
+Because their consciousnesses are better developed. We all have it in us. Even the Lord himself said, if your faith is strong enough, you can move the mountain. Not if your faith is strong enough, I'll move it for you. He said, if your faith is strong enough, you can move the mountain.
+
+[01:38:06] Art Bell:  
+Uh-huh.
+
+[01:38:08] M. R. Franks:  
+They have an unusual amount of confidence and faith in their ability to move that mountain.
 
 [01:38:16] Art Bell:  
 Can an individual consciousness do as much as mass consciousness? I really asked you about this earlier, but that's something I really want to know. Is as a single consciousness in its manipulative ability as great as many?
@@ -1304,10 +1310,10 @@ So I would assume either by imagining that our Earth is safe, that would be the 
 So in that sense, we're masters of our own destiny.
 
 [01:41:44] M. R. Franks:  
-Oh, absolutely, absolutely.
+Oh, absolutely, absolutely. And-
 
-[01:41:45] Art Bell:  
-All right. How about the other side of the coin, Professor? Currently, many would make arguments that we are destroying ourselves, that we're poisoning the planet, that we're causing the ice caps to begin to melt. That the gases that we're releasing are warming the atmosphere, and a lot of people believe that. So, is the converse true? That you could, let's say, you could think yourself into a catastrophe.
+[01:41:44] Art Bell:  
+To that degree. Well, all right. How about the other side of the coin, Professor? Currently, many would make arguments that we are destroying ourselves, that we're poisoning the planet, that we're causing the ice caps to begin to melt. That the gases that we're releasing are warming the atmosphere, and a lot of people believe that. So, is the converse true? That you could, let's say, you could think yourself into a catastrophe.
 
 [01:42:19] M. R. Franks:  
 Oh yes, I think so.
@@ -2075,7 +2081,19 @@ I'm sure enough, uh, for- well, first of all, for an in- uh-
 And it did what? It described the manner of his death, in- in fact, the way it occurred?
 
 [02:40:36] M. R. Franks:  
-Apparently so. Now, this comes out of the movie JFK. But I've got to tell you right now that Oliver Stone. I was present at the trial of Clay Shaw for conspiracy to assassinate President Kennedy. I was in the courtroom at that trial. I'm 61 years old, and I was I had just graduated from law school. I was down in New Orleans. They had only a few seats open for the public. I applied for one of them and I got it. And I can tell you that Oliver Stone's movie on that subject is so accurate it is uncanny. Okay, and because of those accuracies, I tend to believe the representation of the newspaper article. It's based on Garrison's book, and I worked for Garrison.
+Apparently so. Now, this comes out of the movie JFK. But I've got to tell you right now that Oliver Stone. I was present at the trial of Clay Shaw for conspiracy
+
+[02:40:52] Art Bell:  
+Yes.
+
+[02:40:52] M. R. Franks:  
+To assassinate President Kennedy. I was in the courtroom at that trial. I'm
+
+[02:40:59] Art Bell:  
+Okay.
+
+[02:40:59] M. R. Franks:  
+61 years old, and I was I had just graduated from law school. I was down in New Orleans. They had only a few seats open for the public. I applied for one of them and I got it. And I can tell you that Oliver Stone's movie on that subject is so accurate it is uncanny. Okay, and because of those accuracies, I tend to believe the representation of the newspaper article. It's based on Garrison's book, and I worked for Garrison.
 
 [02:41:36] Art Bell:  
 No kidding.

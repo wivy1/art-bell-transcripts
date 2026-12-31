@@ -896,10 +896,10 @@ It's time to worry in the sense that there could be extremes of weather. You kno
 Okay. So swings and radical weather, and we're certainly getting a lot of that. All right, Professor. When I saw that you actually wanted to come on the air tonight and talk about SETI, I went, "Wow, really?" Because I had always thought that your attitude about SETI was kind of, ah, well, you know, okay, if we have extra money, maybe, but it might be a waste, and kind of like that.
 
 [01:24:02] Michio Kaku:  
-Well, I like to look at the big picture, and there's no point piddling with equipment that is too primitive and too cheap not to pick up anything. And
+Well, I like to look at the big picture, and there's no point piddling with equipment that is too primitive and too cheap not to pick up anything. And the-
 
 [01:24:13] Art Bell:  
-I mean, like Arecibo.
+You mean like Arecibo?
 
 [01:24:15] Michio Kaku:  
 The equipment that we have today is old; it's out of date, and we only use it part time. Now, last month, and this hit the newspapers. Last month, the Allen Telescope Array went online. Paul Allen is the co-founder of Microsoft. He's a billionaire, and he has funded to the tune of $25 million the Allen Telescope Array to jumpstart the SETI project to create the Manhattan Project of SETI. We're talking about up to 350. Count them, 350 radio telescope dishes, exclusively designed to look for extraterrestrial intelligence in outer space. 42 went online just last month, and eventually 350 will go online, and that should increase the sensitivity and search scans by about a factor of 1,000. So we're talking about 1,000 times more than all the accumulated SETI searches of the past.
@@ -1118,7 +1118,13 @@ The government is putting up a lot, and other private donors are putting up a lo
 Dialogue is a little difficult considering the distances probably involved.
 
 [01:44:36] Michio Kaku:  
-Well, you never know if they come if they want to come visit us if they know where we are. Oh, by the way, the other thing is, I don't think that we should advertise our presence to them until we know their intentions.
+Well, you never know if they come-
+
+[01:44:39] Art Bell:  
+Oh?
+
+[01:44:39] Michio Kaku:  
+If they want to come visit us if they know where we are. Oh, by the way, the other thing is, I don't think that we should advertise our presence to them until we know their intentions.
 
 [01:44:48] Art Bell:  
 Oh, excellent.
@@ -1406,10 +1412,10 @@ It was Andre Sakharov who asked that question, "Where did the antimatter go?" An
 Somewhere there's a positron, right? Somewhere
 
 [02:11:36] Michio Kaku:  
-The positron would be an anti-electron,
+The positron would be an anti-electron, right.
 
 [02:11:38] Art Bell:  
-Right?
+Mm-hmm.
 
 [02:11:38] Michio Kaku:  
 And so the, in fact, when I was in high school, I played with positrons and went to the National Science Fair, taking pictures of antimatter. But that's another story. The point here,

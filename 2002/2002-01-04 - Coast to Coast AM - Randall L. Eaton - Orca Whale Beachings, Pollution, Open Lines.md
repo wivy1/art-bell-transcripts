@@ -289,7 +289,13 @@ You know, I wonder really how important whales are. Do you remember a Star Trek 
 Yes.
 
 [00:30:53] Art Bell:  
-And it kept looking for this whale sound. Minus the whale sound, this alien race had decided that there was no further reason for Earth to exist; that it had failed.
+And it kept looking for this whale sound. Minus the whale sound,
+
+[00:30:57] Randall L. Eaton:  
+Right.
+
+[00:30:58] Art Bell:  
+This alien race had decided that there was no further reason for Earth to exist; that it had failed.
 
 [00:31:03] Randall L. Eaton:  
 Right,
@@ -340,7 +346,7 @@ And I had a similar kind of experience there. Really, there was probably 100 peo
 Sure.
 
 [00:35:45] Randall L. Eaton:  
-And I was in a state of bliss just to be near an orca whale. I didn't say anything. I didn't do anything different than anybody else. But that orca broke out of his performance, swam straight across the pool, came up out of the water, held himself up out of water with his fluke, and squirted a fine spray of water over my face. The only person he squirted in the audience. Now, afterwards, the trainer came up to me. Then he went back and completed his show. And afterwards, a trainer came to me and said, "Why did he do that to you?" I mean, he knew that orca very, very well. And we started a wonderful friendship at that point. And eventually, did a lot of work with him and with Haida too. And I simply told him, I said, "You know, I had these experiences with orca whales. Somehow, he was sensitive to my awareness of him, and he responded accordingly." And I've had those kinds of experiences with other creatures. What I'm telling you here is that a lot of what we get back from the world has to do with our expectations. I've had elephants, you know, put their whether it was in Asia, in Nepal, or whether it was at the Portland Zoo, I've had elephants put their trunks over my nose and breathe with me in synchrony for five minutes while we held eye to eye contact. I call it conspiracy. It means breathing together, conspiring with elephants. But that's what it is. And why does it happen? I've seen other people walk right up to all the same things I did, and it never happened to them. When I was in Asia helping this woman study elephant behavior, she wanted to become the Jane Goodall of elephants, and I didn't. I had no particular ambitions. I had great admiration for the elephants and great love for them, but my ego wasn't involved in that work. And when an elephant would bow to me, literally bow to me, it would get down and do what the-
+And I was in a state of bliss just to be near an orca whale. I didn't say anything. I didn't do anything different than anybody else. But that orca broke out of his performance, swam straight across the pool, came up out of the water, held himself up out of water with his fluke, and squirted a fine spray of water over my face. The only person he squirted in the audience. Now, afterwards, the trainer came up to me. Then he went back and completed his show. And afterwards, a trainer came to me and said, "Why did he do that to you?" I mean, he knew that orca very, very well. And we started a wonderful friendship at that point. And eventually, did a lot of work with him and with Haida too. And I simply told him, I said, "You know, I had these experiences with orca whales. Somehow, he was sensitive to my awareness of him, and he responded accordingly." And I've had those kinds of experiences with other creatures. What I'm telling you here is that a lot of what we get back from the world has to do with our expectations. I've had elephants, you know, put their whether it was in Asia, in Nepal, or whether it was at the Portland Zoo, I've had elephants put their trunks over my nose and breathe with me in synchrony for five minutes while we held eye to eye contact. I call it conspiracy. It means breathing together, conspiring with elephants. But that's what it is. And why does it happen? I've seen other people walk right up, do all the same things I did, and it never happened to them. When I was in Asia helping this woman study elephant behavior, she wanted to become the Jane Goodall of elephants, and I didn't. I had no particular ambitions. I had great admiration for the elephants and great love for them, but my ego wasn't involved in that work. And when an elephant would bow to me, literally bow to me, it would get down and do what the-
 
 [00:37:44] Art Bell:  
 I think you're doing very important work, Doctor. We are out of time.
@@ -856,7 +862,7 @@ Thank you. Your question: What would I do if I was the devil?
 Yes.
 
 [01:12:07] Caller 7:  
-Art, I would teach in Jesus' name. It seems like these fundamentalists.
+Art, I would teach in Jesus' name. It seems like these fundamental-
 
 [01:12:12] Art Bell:  
 You would teach in Jesus' name if you were the devil?
@@ -892,10 +898,10 @@ But then he was breathed in the breath of life, and then he became a living soul
 Yeah, well, that's-that's part of what religion. How they do what they do.
 
 [01:13:43] Caller 7:  
-Well, we've got one world economic system almost with the advent of the euro, and it just seems-I follow the teachings of the 17th century Swedish theologian.
+Well, we've got one world economic system almost with the advent of the euro, and it just seems-I follow the teachings of the 17th century Swedish theologian-
 
 [01:13:57] Art Bell:  
-All right, sir. I'm sorry, we're out of time. Yeah, I know about the euro. You know, the euro isn't doing too well. It was supposed to be a match for the dollar, right? But I don't think it's up to a dollar. It'd be interesting to see how the euro does. I'm not worried about it taking over the world. Can't even catch up to the dollar right now. Anyway, even though I was hesitant to do it, I'm warming up to the idea. What would you do if you were the devil? And don't say a word until you think about it, until you really put yourself in the devil's shoes. Remember, the devil is angry. The devil likes his job. The devil enjoys what he does. So you think about it. You tell me. There's going to be burning copies of my show along with I really thought hard before I decided I would ask you this question. I received this thing from Paul Harvey, who has a very different intent, and I thought, you know, what an interesting question. What would happen if you asked people what they would do if they were the devil? These topics, you know, always get me in trouble. In fact, I've lost two radio, two affiliates over the years. Just two affiliates over the years. One up in Utah, very religious affiliate up there, totally freaked out because of some of my topics. Even though, interestingly, a lot of them are very religious. On the other hand, but in a certain way, but they thought not, and another station immediately picked it up. And here last week, we lost another affiliate in some town in Colorado somewhere because of the same thing. He talks about the devil and stuff. We can't have it. Well, you know, like 24 hours later, the rumor got out that some station was going to drop us because of I don't know the Harry Potter syndrome. We'll call it right. And exactly 24 hours, you know, the competitor in town said we heard a rumor that that station is going to drop you. Can we have you? And so that's exactly where all the ratings are going to go over there. Sort of a moronic move. Somebody who doesn't, in my opinion, listen to the station. You know, they take a few calls from people, probably the fundamentalists during the day, saying, "He's the devil! He's the devil!" You know, and they react to that. They don't. They don't actually listen. It's so interesting the kind of responses you get to a question like this, and you know it leads all over the place. It's just an interesting study in human nature. Some people don't believe in the devil. Those who do might want to consider, even those who don't, what they would do if they were the big horned one. This also, before we go back to calls here, this is from Tim. This is kind of interesting, and I haven't read it yet. But if you have knowledge, email me. Let me know. Kim says, "Art, I'm listening to Dean Koontz's new book. You know, Dean Koontz, very famous author, right? Called 'One Door Away from Heaven.' One door away from heaven. One door away from heaven. Interesting title. Which came out December 26th on audiobook. And I was floored when I heard your name and your show, not the title of the show, were part of the story. Have you thought of having Mr. Koontz as a guest on the program? In a previous book, 'False Memory,' there was a character which was interested in the topics talked about on your show." So apparently, it may be true. He says, "Take a look at getting his new book. It has an alien in it and it is a very good book." So Dean Koontz may have mentioned me in a book. If anybody knows specifically what he said, I would be interested. And yes, Dean Koontz probably would be a pretty interesting person to have on the show. I would imagine. He's kind of a dark thinker. If you've read a lot of Koontz, he's a dark thinker. Just my kind of guy. All right, now we can safely return to the dark of the night. A wild card line, you're on the air. Hello.
+All right, all right, sir. I'm sorry, we're out of time. Yeah, I know about the euro. You know, the euro isn't doing too well. It was supposed to be a match for the dollar, right? But I don't think it's up to a dollar. It'd be interesting to see how the euro does. I'm not worried about it taking over the world. Can't even catch up to the dollar right now. Anyway, even though I was hesitant to do it, I'm warming up to the idea. What would you do if you were the devil? And don't say a word until you think about it, until you really put yourself in the devil's shoes. Remember, the devil is angry. The devil likes his job. The devil enjoys what he does. So you think about it. You tell me. There's going to be burning copies of my show along with I really thought hard before I decided I would ask you this question. I received this thing from Paul Harvey, who has a very different intent, and I thought, you know, what an interesting question. What would happen if you asked people what they would do if they were the devil? These topics, you know, always get me in trouble. In fact, I've lost two radio, two affiliates over the years. Just two affiliates over the years. One up in Utah, very religious affiliate up there, totally freaked out because of some of my topics. Even though, interestingly, a lot of them are very religious. On the other hand, but in a certain way, but they thought not, and another station immediately picked it up. And here last week, we lost another affiliate in some town in Colorado somewhere because of the same thing. He talks about the devil and stuff. We can't have it. Well, you know, like 24 hours later, the rumor got out that some station was going to drop us because of I don't know the Harry Potter syndrome. We'll call it right. And exactly 24 hours, you know, the competitor in town said we heard a rumor that that station is going to drop you. Can we have you? And so that's exactly where all the ratings are going to go over there. Sort of a moronic move. Somebody who doesn't, in my opinion, listen to the station. You know, they take a few calls from people, probably the fundamentalists during the day, saying, "He's the devil! He's the devil!" You know, and they react to that. They don't. They don't actually listen. It's so interesting the kind of responses you get to a question like this, and you know it leads all over the place. It's just an interesting study in human nature. Some people don't believe in the devil. Those who do might want to consider, even those who don't, what they would do if they were the big horned one. This also, before we go back to calls here, this is from Tim. This is kind of interesting, and I haven't read it yet. But if you have knowledge, email me. Let me know. Kim says, "Art, I'm listening to Dean Koontz's new book. You know, Dean Koontz, very famous author, right? Called 'One Door Away from Heaven.' One door away from heaven. One door away from heaven. Interesting title. Which came out December 26th on audiobook. And I was floored when I heard your name and your show, not the title of the show, were part of the story. Have you thought of having Mr. Koontz as a guest on the program? In a previous book, 'False Memory,' there was a character which was interested in the topics talked about on your show." So apparently, it may be true. He says, "Take a look at getting his new book. It has an alien in it and it is a very good book." So Dean Koontz may have mentioned me in a book. If anybody knows specifically what he said, I would be interested. And yes, Dean Koontz probably would be a pretty interesting person to have on the show. I would imagine. He's kind of a dark thinker. If you've read a lot of Koontz, he's a dark thinker. Just my kind of guy. All right, now we can safely return to the dark of the night. A wild card line, you're on the air. Hello.
 
 [01:22:06] Caller 8:  
 Hello, Art.
@@ -1582,10 +1588,16 @@ Hi, Mary.
 Hi, if I was the devil, I think I would work on children and families, trying to split them up and confuse them, and I would also work on segregating the country, or every country.
 
 [01:44:29] Art Bell:  
-In other words, you would work on any kind of division you could.
+In other words, you would work on any kind of division you could get.
 
 [01:44:33] Caller 17 (Mary):  
-Right, create division and mayhem and hate, and that's what, to me, that's what he's all about. And I have one other comment. As far as, I consider myself a Christian, and I am one of, I guess, one of the few who like your shows and feel that they're very good. Especially, I liked the guy who was, who did the book on the Shroud of Turin.
+Right, create division and mayhem and hate, and that's what, to me, that's what he's all about. And I have one other comment. As far as-
+
+[01:44:42] Art Bell:  
+Yes.
+
+[01:44:44] Caller 17 (Mary):  
+I consider myself a Christian, and I am one of, I guess, one of the few who like your shows and feel that they're very good. Especially, I liked the guy who was, who did the book on the Shroud of Turin.
 
 [01:44:58] Art Bell:  
 Oh yes.
@@ -1771,13 +1783,25 @@ Yeah, he did.
 Well, all right, we all imagine that anyway, but it's the one thing I've never been able to get. Actually, never, and really, I've pounded at him on that subject, and he doesn't move. So,
 
 [01:52:57] Caller 21:  
-Huh. Well, I also called in and told you I was going to have that analyzed that stuff on the windshields of the cars at that time.
+Uh-huh. Well, you- I also called in and told you I was going to have that analyzed that stuff on the windshields of the cars at that time.
 
 [01:53:04] Art Bell:  
-I remember that.
+I remember that, yes.
 
-[01:53:05] Caller 21:  
-Yeah, yeah, and I did send it to a lab, and they called you back, and I said, well, they said it was conifer pollen, and you hung up on me, and you said, oh, it was just the jet stream brought in some dirt over from dust over from Singapore or somewhere.
+[01:53:06] Caller 21:  
+Yeah.
+
+[01:53:06] Art Bell:  
+And?
+
+[01:53:06] Caller 21:  
+And I did send it to a lab,
+
+[01:53:08] Art Bell:  
+And?
+
+[01:53:08] Caller 21:  
+And they called you back, and I said, well, they said it was conifer pollen, and you hung up on me, and you said, oh, it was just the jet stream brought in some dirt over from dust over from Singapore or somewhere.
 
 [01:53:18] Art Bell:  
 Oh well, there was a gigantic instance of dust coming in. Yes, out all the way across the Pacific from Mongolia.
@@ -2014,7 +2038,19 @@ Mm-hmm.
 I think if I was the devil, I would take great pleasure in punishing all the people who are evil here on Earth, and then end up visiting me in the afterlife in Hell.
 
 [02:02:49] Art Bell:  
-Well, that part of it, you know, it doesn't exactly make sense. Maybe you can help me out with this just a little bit. The devil is ticked off at God because he got the big boot, and you know there's been war ever since, right? Pretty much, and so the devil's been doing all this bad stuff. We're taught and God does the good stuff, or tries to, you know, it's good influence. Devil's bad influence, right? So if somebody has been particularly bad here on Earth, I mean, really bad, evil, in fact, you would think that when he would get down there, and that, you know, the devil would have work for him, not torture, because he would have been virtually doing the devil's work while he was here. So-
+Well, that part of it, you know, it doesn't exactly make sense. Maybe you can help me out with this just a little bit. The devil is ticked off at God because he got the big boot, and you know there's been war ever since, right? Pretty much,
+
+[02:03:07] Caller 26:  
+Mm.
+
+[02:03:07] Art Bell:  
+And so the devil's been doing all this bad stuff. We're taught and God does the good stuff, or tries to, you know, it's good influence. Devil's bad influence, right?
+
+[02:03:17] Caller 26:  
+Mm-hmm.
+
+[02:03:17] Art Bell:  
+So if somebody has been particularly bad here on Earth, I mean, really bad, evil, in fact, you would think that when he would get down there, and that, you know, the devil would have work for him, not torture, because he would have been virtually doing the devil's work while he was here. So-
 
 [02:03:41] Caller 26:  
 So perhaps I might want to reward him.
@@ -2290,7 +2326,7 @@ Mm-hmm. Okay.
 I feel that. I mean, if you look, I think like a lot of people have a tendency to think that intelligence is an endpoint in evolution. But if you look at most creatures on the Earth, the ones that have succeeded the most in evolution are insects, things like cockroaches, and I don't think that there's going to be this vast amount of extraterrestrial intelligence out there in the universe.
 
 [02:14:29] Art Bell:  
-Okay, I appreciate the call, and I understand the way you feel. And there are many, many people who would certainly agree with you. Not by the way, Sam Donaldson, though, who thinks we're going to get contact this year. I may get Sam Donaldson on the air. There's some indication Sam might want to come on the program. He likes radio, and he made a pretty wild statement about what's going to come up this year. You know, ET contact. Maybe we'll get him on. Yes, indeed it is. If you were his darkness, the man himself, what would you do? You were the devil. What would you do?  A what? Would you preach love? Hmm? Would it all be a lie, or would it be the truth? What a sound that is, huh? Haven't you ever wondered why I Maybe I like this sound so much? First-time caller line, you're on the air. Hello.
+Okay, I appreciate the call, and I understand the way you feel. And there are many, many people who would certainly agree with you. Not by the way, Sam Donaldson, though, who thinks we're going to get contact this year. I may get Sam Donaldson on the air. There's some indication Sam might want to come on the program. He likes radio, and he made a pretty wild statement about what's going to come up this year. You know, ET contact. Maybe we'll get him on. Yes, indeed it is. If you were his darkness, the man himself, what would you do? You were the devil. What would you do?  A what? Would you preach love? Hmm? Would it all be a lie, or would it be the truth? What a sound that is, huh? Haven't you ever wondered why I like this sound so much? First-time caller line, you're on the air. Hello.
 
 [02:15:42] Caller 31:  
 Hello.
@@ -2308,7 +2344,13 @@ Hi. How are you?
 I'm just fine.
 
 [02:15:46] Art Bell:  
-And where are you?
+And where-
+
+[02:15:46] Caller 31:  
+I'm call-
+
+[02:15:46] Art Bell:  
+Where are you?
 
 [02:15:47] Caller 31:  
 I'm calling from Lincoln, Nebraska, and I'm listening to you, KFAB.
@@ -2605,13 +2647,19 @@ Oh, it's hysterical. But it talks about well, it talks about the apocalypse, all
 So then, really, his work here is very, very easy because our proclivities, our natural proclivities, lean in his direction anyway.
 
 [02:24:53] Caller 34:  
-I think yeah, I think that we every day we face a battle between whether or not we're going to do, we're going to, you know, be good people and cheerful people and be nice to each other, or if we're going to be snooty and just bad tempered and foul minded.
+I think yeah, I think that we every day we face a battle between whether or not we're going to do, we're going to, you know, be good people and cheerful people and be nice to each other, or if we're going to be snooty and just bad tempered and-
+
+[02:25:10] Art Bell:  
+Mm.
+
+[02:25:10] Caller 34:  
+And foul minded.
 
 [02:25:12] Art Bell:  
 Yes.
 
 [02:25:13] Caller 34:  
-That's my opinion. I got open escape. Nice talking to you.
+And that's my opinion. I got to open this gate. Nice talking to you.
 
 [02:25:16] Art Bell:  
 Nice talking to you, and have a non-snooty day. First-time caller line, you're on the air. Hello.
@@ -2877,8 +2925,8 @@ And what kind of books would these be?
 [02:33:12] Caller 39:  
 Oh, actually, one would be the Koran. The other one would be the Bible.
 
-[02:33:19] Art Bell:  
-You raise an actually a very good point because with these various books, there has been more killing in the name of all that is written and believed in these various books than any other books ever published anywhere ever in the history of the world.
+[02:33:18] Art Bell:  
+Yeah, yeah. You raise an actually a very good point because with these various books, there has been more killing in the name of all that is written and believed in these various books than any other books ever published anywhere ever in the history of the world.
 
 [02:33:37] Caller 39:  
 Yeah, I'm the best devil.

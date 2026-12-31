@@ -278,7 +278,7 @@ Hi, right. It's great to hear you again.
 Thank you.
 
 [00:38:18] Caller 5 (Max):  
-It's great to be hearing Ramona laughing in the background once again.
+It's great to be hearing Ramona laughing in the background once again. You know-
 
 [00:38:23] Art Bell:  
 Well, you know, she really can't help herself. We have a pretty good wall that separates us, but if I say something that really hits her, she gets going and it comes right through.
@@ -1625,7 +1625,7 @@ James, I am a regular listener of your Thursday night shows.
 Oh, thank you.
 
 [02:12:36] Caller 6 (Mel):  
-By the way,
+Very informative, by the way.
 
 [02:12:37] James McCanney:  
 Thank you.
@@ -2167,10 +2167,16 @@ Gotcha.
 Actually, that area and Area 51 and Roswell and all those areas have regular power outages. Although there have been some unusual ones. In fact, the one that covered what the about the 10 state region. Remember, it started in Roswell. This was about 1996.
 
 [02:39:36] Art Bell:  
-I of course remember. I was
+I of course remember. I was-
 
 [02:39:39] James McCanney:  
-Extended up into up all the way to Vancouver.
+It extended
+
+[02:39:39] Art Bell:  
+Yes.
+
+[02:39:40] James McCanney:  
+Up into- up all the way to Vancouver.
 
 [02:39:42] Art Bell:  
 Yeah,

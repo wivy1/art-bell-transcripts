@@ -1151,7 +1151,7 @@ Thank you.
 Take care. And I fear that could be correct too. That's that is the other shoe ahead of us. One of the shoes. Unfortunately, there's several shoes, but the big one. There's a big one in commercial real estate. I understand they're already looking to tap funds. I don't know how many more shoes we can take. Let's see. Let's go to a wild card line. You're on the air. Hello.
 
 [01:15:45] Caller 20 (John):  
-Good evening, Art. This is John calling from Chicago, Illinois, epicenter of all things politically paranormal. I wish to predict that core inflation plus food and energy will rise to between 12 and 15%, precipitating federal price fixing and food shortages. Massive.
+Good evening, Art. This is John calling from Chicago, Illinois, epicenter of all things politically paranormal. I wish to predict that core inflation plus food and energy will rise to between 12 and 15%, precipitating federal price fixing and food shortages. Massive food shortages.
 
 [01:16:05] Art Bell:  
 Back up, back up just a little bit. You're giving me a lot.
@@ -1160,7 +1160,7 @@ Back up, back up just a little bit. You're giving me a lot.
 Yeah.
 
 [01:16:08] Art Bell:  
-You think inflation will go up to 15%? You said.
+You think inflation will go, what, up to 15%, you said?
 
 [01:16:12] Caller 20 (John):  
 Yeah.
@@ -1601,7 +1601,13 @@ So it's going to get sucked down.
 Sucked down from the gravity change. I believe our star is coming close to another star, and it's like ducks lined magnetic ducks lined up in a bathtub. They, you know, they turn to each other and you know that kind of thing.
 
 [01:31:21] Art Bell:  
-So it'll come closer to Earth, be brighter, and then go back.
+So it'll come closer to Earth, be brighter-
+
+[01:31:23] Caller 26:  
+Uh-huh.
+
+[01:31:23] Art Bell:  
+And then go back.
 
 [01:31:25] Caller 26:  
 Yeah.
@@ -2102,10 +2108,16 @@ I don't know. It ran in the West Coast or not?
 You haven't seen that?
 
 [01:54:58] Caller 36 (Greg):  
-It doesn't sound familiar.
+Doesn't sound familiar.
 
 [01:55:00] Art Bell:  
-Oh, but then he gets back in the plane and keeps landing.
+Oh.
+
+[01:55:00] Caller 36 (Greg):  
+But, uh-
+
+[01:55:01] Art Bell:  
+Then he gets back in the plane and keeps landing.
 
 [01:55:03] Caller 36 (Greg):  
 Oh,
@@ -2350,7 +2362,13 @@ Of Australia.
 Okay.
 
 [02:10:26] Caller 41 (Paul):  
-And wow, yeah, that this would have. It's not really going to be any type of a huge magnitude, which is the surprising thing I think. But when it occurs, it's going to cause a collapse of like a canyon or cliff or some undersea type of geological thing, and it won't really be terribly surprising, I don't think, after it occurs. But you know, because I think that there are probably geologists who would look back on it and would say, yes, that's something that's very likely going to happen, you know, or they could you know picture that it could happen.
+And-
+
+[02:10:26] Art Bell:  
+Wow.
+
+[02:10:27] Caller 41 (Paul):  
+Yeah, that this would have- it's not really going to be any type of a huge magnitude, which is the surprising thing I think. But when it occurs, it's going to cause a collapse of like a canyon or cliff or some undersea type of geological thing, and it won't really be terribly surprising, I don't think, after it occurs. But you know, because I think that there are probably geologists who would look back on it and would say, yes, that's something that's very likely going to happen, you know, or they could you know picture that it could happen.
 
 [02:11:05] Art Bell:  
 Well, do you believe there would be a tsunami associated with it?
@@ -2365,7 +2383,7 @@ See, that's almost a positive. That's almost a positive prediction. Almost. It's
 It's not a giant one. It's not going. It's not going to. It will create some damage, and I don't really get a specific sense about how much or to what extent or anything like that. But you know, that would be my prediction is that there's going to be. I keep thinking sometime around February, but I suck when it comes to.
 
 [02:11:49] Art Bell:  
-Okay. Listen, just during 2009's good enough. We'll put down Earth movement southwest coast of Australia number 35.
+That's okay. Listen, just during 2009's good enough. We'll put down Earth movement southwest coast of Australia number 35.
 
 [02:11:59] Caller 41 (Paul):  
 All right.
@@ -2584,16 +2602,10 @@ Well, maybe that's the plan.
 Mm-hmm. All right, number 39. It is, and we'll see.
 
 [02:22:34] Caller 45 (Kevin):  
-All right. Have a good night.
+All right. Have a good night, Art. Happy New Year.
 
 [02:22:35] Art Bell:  
-Or have a good year.
-
-[02:22:36] Caller 45 (Kevin):  
-You too.
-
-[02:22:39] Art Bell:  
-I don't know about that. Let's see. Wildcard line. You're on the air. Hello.
+Oh, yeah, you too. I don't know about that. Let's see. Wildcard line. You're on the air. Hello.
 
 [02:22:45] Caller 46 (Valerie):  
 Hi.

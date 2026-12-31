@@ -86,10 +86,22 @@ Yeah.
 So you would maybe use a virus, but then the virus could mutate on you, and you may not have the possibility of vaccinating everybody. The environment may be totally inhabitable. So you're kind of left with a massive scale invasion, right? You maximize the infrastructure that you have, and you can kill off all the people, and not kill off all the wildlife, plants, animals, and stuff.
 
 [00:25:39] Art Bell:  
-A massive invasion.
+A massive invasion?
 
 [00:25:41] Caller 2 (Dave):  
-Yeah. Of it with robots with military technology and video game consoles. You couldn't. You obviously couldn't get any force that's I don't know of any kind of straight mind to invade.
+Yeah.
+
+[00:25:43] Art Bell:  
+Of?
+
+[00:25:43] Caller 2 (Dave):  
+It- it- with robots. With military technology and video game consoles.
+
+[00:25:47] Art Bell:  
+Oh, robots. Hmm.
+
+[00:25:50] Caller 2 (Dave):  
+You couldn't. You obviously couldn't get any force that's I don't know of any kind of straight mind to invade.
 
 [00:26:01] Art Bell:  
 I don't think I - look. I don't think robots are ready to fight, Dave. I don't think. In fact, robots can barely walk. Robots can barely remain vertical. Robots have not made the kind of progress that was promised. Now, when I was small, and when many of you were small, and if you're not that old, then let me tell you: when we were small, it was promised to us in science fiction. By the time we were, well, hell, not even my age, robots would be doing it all for us. I think I said it yesterday that our arms would be hanging slack by our sides because robots would be fulfilling every little dirty duty that we don't want to do, and even the easier stuff, robots would be taking care of it all. So, in terms of robots fighting or invading or thinning the population in any way at all, I can only imagine that it would be by the frustration of the makers trying to get them to actually work. Let's go to Oceanside, California, and Brian, you're on the air.
@@ -116,10 +128,10 @@ Yeah, and so many dead. It's just all very depressing. That's all. Well, you kno
 But did you hear what Bush said about learning a lesson from Vietnam, not to quit?
 
 [00:28:31] Art Bell:  
-That would be a fair comment. Yeah, yeah.
+That would be a fair comment. Yeah. Don't, don't-
 
 [00:28:35] Caller 3 (Brian):  
-But you don't think the Saigon would have fallen like the Berlin Wall would have fallen without or without our intervention, eventually? I mean, it just seems like we're so spinning our wheels. I mean, that figure is roughly $195 billion we're talking about for fiscal 2007.
+Yeah, but do you think- you don't think the Saigon would have fallen like the Berlin Wall would have fallen without or without our intervention, eventually? I mean, it just seems like we're so spinning our wheels. I mean, that figure is roughly $195 billion we're talking about for fiscal 2007.
 
 [00:28:50] Art Bell:  
 Do you know, sir, that there are a number of North Vietnamese generals who already were at the time we got ready to pull out, admitting that they were defeated militarily? We had in our power the ability to defeat the North Vietnamese, North Vietnam. Period. That's all there is to it. I don't care. Draw pictures and talk to me about China or anything else you want. We could have beat their butts, and we chose not to. And I mean that. We chose not to win that war.
@@ -139,7 +151,7 @@ I really don't. I think that it's winnable. I think that we could end up with so
 I'm certain that one of the reasons we went to war was oil. One of the reasons we continue to be at war there is oil. Otherwise, we you know if it was really to remove a brutal dictator, what he was doing to his people, then we'd have been at war. Down, we'd have been cleaning up the warlords in Somalia. We would have cleaned up Cambodia. We would have stopped the slaughter in Africa. We would have gone into so many other places. So let's be honest with ourselves. That's not the reason that we went in. That's not the reason we're there now. It's much more oil than anything else. On the fourth wild card line in Phoenix, Arizona, Dell, you are on the air. Hello.
 
 [00:32:41] Caller 4 (Dell):  
-All right, I have a question about time travel. You were talking about bringing data back, and let me throw out a couple ifs and see if we could agree.
+All right, I have a question about time travel. You were talking about bringing data back, and let me throw out a couple ifs and see if we could agree. So-
 
 [00:32:52] Art Bell:  
 Okay, I had - to be fair, I had a guest who was talking about data being the first kind of time travel. Yes,
@@ -424,13 +436,13 @@ Oh, hi, Art. Thanks for taking my call.
 Sure.
 
 [01:02:09] Caller 10 (Maria):  
-Well, I wanted to talk tonight about Essiac. It really
+Well, I wanted to talk tonight about Essiac. It really breaks my heart to hear-
 
 [01:02:13] Art Bell:  
-About what?
+About- about what?
 
 [01:02:14] Caller 10 (Maria):  
-Have you heard about that?
+Have you heard about that? It really breaks my heart to hear-
 
 [01:02:17] Art Bell:  
 About what?
@@ -725,10 +737,10 @@ Well, as you sort of mentioned, I was without going into too much detail. I was 
 Yeah.
 
 [01:22:22] Caller 15 (Chris):  
-Well, now I said, what the hell? And I really I'd rather not say the entire thing verbatim again, if you don't mind, because really wasn't too pleasant the first time. But so
+Well, now I said, what the hell? And I really I'd rather not say the entire thing verbatim again, if you don't mind, because really wasn't too pleasant the first time. But, so I say this-
 
 [01:22:39] Art Bell:  
-I say it. Well, look, listen to me now. Just your repeating it does not constitute doing the deal again, so you don't have to worry about that. You can tell us what you said.
+Well, look, listen to me now. Just your repeating it does not constitute doing the deal again, so you don't have to worry about that. You can tell us what you said.
 
 [01:22:49] Caller 15 (Chris):  
 Well, that's a good point. All right, Art. I said, if just you know, if life would pick up, if the misery would stop, I will sell my soul. And I don't, I didn't, like I said, I didn't think anything would really happen, but as the days went on and I started to notice things. Things were little things to start that would just suddenly go my way. Like I would - I'm a pretty compulsive gambler, and all of a sudden, started winning very large sums of money, very large sums of money, and I couldn't explain it. I'd never been, I'd never had any sort of luck, and all of a sudden, you know,
@@ -857,7 +869,7 @@ I bumped into her. My wife.
 Bumped into her. Okay, so by now she's awake, right?
 
 [01:32:10] Caller 16 (Dan):  
-Right. She's awake, and the head is.
+Right. She's awake, and the head's gone.
 
 [01:32:11] Art Bell:  
 Is she seeing the green head?
@@ -1553,10 +1565,16 @@ In return for what, Ray?
 Well, the thing is, is that I am a firm believer in the Creator and stuff, and you know, and in return for, I'm thinking here, it wasn't for anything in particular except for improvement of life.
 
 [01:58:06] Art Bell:  
-Oh my God! Well, you don't you know you don't lightly sell your soul. You want to lay out the conditions. You want something.
+Oh my God!
+
+[01:58:06] Caller 19 (Ray):  
+And-
+
+[01:58:07] Art Bell:  
+Well, you don't- you know, you don't lightly sell your soul. You want to lay out the conditions. You want something real in return.
 
 [01:58:12] Caller 19 (Ray):  
-I didn't. I didn't do it. We were making jokes. My friends are agnostics.
+But I didn't. I didn't do it. We were making jokes. My friend's an agnostic, see?
 
 [01:58:16] Art Bell:  
 You don't joke about this kind of. Hey, Ray, can you hold on through the break?

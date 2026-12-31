@@ -610,12 +610,12 @@ I like the idea myself.
 I do too. It would be interesting and fun if anyone were able to pull it off. But what I found out when you read about the past history, these people who are libertarians tend to start arguing with each other a lot.
 
 [00:28:05] Art Bell:  
-Now I'm a libertarian. You'd be careful here.
+Now I'm a libertarian. You be careful here.
 
 [00:28:07] Alex Heard:  
-Right. Well, there's nothing wrong with arguing.
+Right. Well, no, there's nothing wrong with arguing. But-
 
-[00:28:09] Art Bell:  
+[00:28:11] Art Bell:  
 Of course, Americans. Every look, Republicans, Democrats, they argue. Libertarians argue. Everybody argues.
 
 [00:28:18] Alex Heard:  
@@ -1778,13 +1778,16 @@ So, I don't know. Maybe in the future they're going to get a little liberalized,
 Hi, this is Michelle in Washington State.
 
 [01:27:55] Art Bell:  
-Michelle, you're going to have to yell at us, but
+Michelle, you're going to have to yell at us, but you're-
 
 [01:27:57] Caller 2 (Michelle):  
 Oh, sorry, is that better?
 
 [01:27:58] Art Bell:  
 Oh boy, is that better?
+
+[01:27:59] Alex Heard:  
+Better.
 
 [01:27:59] Caller 2 (Michelle):  
 Oh, okay. I have, yeah, I do have a. Have to say, I love your show, Art. I'm ever so slightly addicted, and Alex, I really enjoy your magazine. And I was wondering regarding the oceans. This is one thing I learned ages ago when I was taking oceanography and marine biology, that most of the air we in fact breathe comes from the ocean, and
@@ -2357,7 +2360,13 @@ So I'm saying it in such a way that the U.S. government people that are monitori
 Don't give me two names. Just give me one.
 
 [01:55:22] Caller 5 (Robin):  
-Okay. I. Robin.
+Okay. I-
+
+[01:55:25] Art Bell:  
+One.
+
+[01:55:25] Caller 5 (Robin):  
+Robin.
 
 [01:55:26] Art Bell:  
 Robin. That's all.
@@ -2366,7 +2375,7 @@ Robin. That's all.
 Okay. The U.S. government people monitoring your show will recognize who and what I am.
 
 [01:55:34] Art Bell:  
-Oh.
+Uh-oh.
 
 [01:55:35] Caller 5 (Robin):  
 And I have returned, and I know about my first four years southeast of Alamogordo, New Mexico. Now, your the gentleman on your show with you.
@@ -2585,7 +2594,13 @@ Yep.
 Okay. All right. West of the Rockies, you're on the air with Alex Heard. Hi.
 
 [02:05:20] Caller 7:  
-Yes, Mr. Heard. I'll just let up another question here. Now, you know, for the Freemasons, you know, the Albert Pike, you know, Lucifer worshiping Freemasons, they have a certain symbology.
+Yes, Mr. Heard. I'll just let up another question here. Now, you know, for the Freemasons, you know, the Albert Pike, you know, Lucifer worshiping Freemasons-
+
+[02:05:29] Art Bell:  
+Yeah.
+
+[02:05:30] Caller 7:  
+They have a certain symbology.
 
 [02:05:31] Art Bell:  
 Well, no. First of all, turn the radio off. Number two, I don't know what you mean by Lucifer worshiping Freemasons.
@@ -2819,7 +2834,7 @@ It was over NORAD when it was intercepted by the aircraft. It was. It stayed ano
 Did they get gun camera footage?
 
 [02:12:10] Caller 9:  
-I don't know. That's definitely not my end.
+I don't know. That's definitely not my end. But-
 
 [02:12:15] Art Bell:  
 Holy smokes!
@@ -3269,7 +3284,7 @@ Ah, no, I didn't.
 Do me a favor.
 
 [02:27:24] Caller 11 (Gina):  
-And
+And the credit union that I go to-
 
 [02:27:25] Art Bell:  
 Do me a favor. Hold it, hold it. No, caller. Caller. Caller. Take a breath. Do me a favor, all right?
@@ -3536,10 +3551,13 @@ Yeah, I don't either. I appreciate the call, but if it drives up my driveway, I'
 Yep.
 
 [02:37:50] Art Bell:  
-The exact things. It's like it's made to order or something. East of the Rockies, you're on the air with Alex Heard and Art Bell.
+The exact things. It's like it's made to order or something.
 
-[02:37:57] Alex Heard:  
-Hi.
+[02:37:53] Alex Heard:  
+Right.
+
+[02:37:54] Art Bell:  
+East of the Rockies, you're on the air with Alex Heard and Art Bell. Hi.
 
 [02:37:57] Caller 14 (Dave):  
 Yeah, Art. My name is Dave. Calling you from Central Illinois. The first I've listened to you for a couple of years. This is the first time I've ever been able to get through to you.

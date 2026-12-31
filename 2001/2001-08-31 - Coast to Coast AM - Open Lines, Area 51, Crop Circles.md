@@ -91,13 +91,19 @@ So it has to be a government level. So either way, you got to figure it's a grea
 And if they are trying to set you guys up, this it should be absolutely shameless.
 
 [00:18:18] Art Bell:  
-You can't set me up. Well, it's impossible to set me up because all I do is follow stories. If it turns out to be a hoax, then we'll be telling you right here it's a hoax. But as of tonight, it isn't yet.
+You can't set me up.
+
+[00:18:21] Caller 2:  
+Well, you know-
+
+[00:18:22] Art Bell:  
+It's impossible to set me up because all I do is follow stories. If it turns out to be a hoax, then we'll be telling you right here it's a hoax. But as of tonight, it isn't yet.
 
 [00:18:30] Caller 2:  
-Who could be so heartless to make to do this? Oh, there's a lot of people could be that heartless.
+Who could be so heartless to make- to do this? I mean-
 
-[00:18:36] Art Bell:  
-Believe me, there's a lot of people.
+[00:18:34] Art Bell:  
+Oh, there's a lot of people could be that heartless. Believe me, there's a lot of people.
 
 [00:18:38] Caller 2:  
 Yeah, you know, it's just got to be. In my opinion, I think it's somebody from the future.
@@ -1180,7 +1186,13 @@ Yes. Once we understand the principles, then we are getting the prototype out, a
 How are you able to make this call to me?
 
 [01:09:08] Caller 16 (Dark Eagle):  
-Well, I mean, obviously you can just pick it up. I would like someone beside me to know this, and you're the perfect conduit. I said, as I said, I've been listening to you for years.
+Well-
+
+[01:09:10] Art Bell:  
+I mean, obviously you can just pick up a telephone.
+
+[01:09:11] Caller 16 (Dark Eagle):  
+I would like someone beside me to know this, and you're the perfect conduit. I said, as I said, I've been listening to you for years.
 
 [01:09:23] Art Bell:  
 Are you an active member of the military or a civilian?
@@ -1477,7 +1489,13 @@ Just pick a first name you like.
 Rose.
 
 [01:18:08] Art Bell:  
-Rose. Yeah. That's a nice name, Rose. And you've been abducted since you were how old?
+Rose.
+
+[01:18:09] Caller 21 (Rose):  
+Yeah.
+
+[01:18:09] Art Bell:  
+That's a nice name, Rose. And you've been abducted since you were how old?
 
 [01:18:13] Caller 21 (Rose):  
 My earliest experience was 11, and I was awake through the whole abduction.
@@ -2125,10 +2143,10 @@ Los Angeles.
 Okay, extinguish your LA radio.
 
 [01:38:56] Caller 28:  
-It's not on.
+It's not on. It's-
 
-[01:38:58] Art Bell:  
-It's. Yeah. Yes, it is.
+[01:38:59] Art Bell:  
+Yeah. Yes, it is.
 
 [01:39:00] Caller 28:  
 Oh, it's just on a little bit. Sorry about that.
@@ -2878,7 +2896,7 @@ I really appreciate the call.
 Okay.
 
 [02:17:04] Art Bell:  
-You take care. All right, from Taipei to on. That's neat. You can call toll free. It's completely free. Tell you again how to do it wherever you are in the world. You can go to our website. Let me see here if I can get us to the website. Yes, go down to you go to `artbell.com`. See if I can follow it. You go down to interact on the left-hand side. Just hold your cursor over interact and then go to call in phone numbers. And you will find a list of country codes, USA AT&T access codes. You dial that number, whatever number is for your country. Then you dial the 800 number. You dial 800-893-0903. That's 800-893-0903, and it will be toll free from wherever in the world you are to us. On my Area 51 line, you're on the air. Hello.
+You take care. All right, from Taipei, Taiwan. That's neat. You can call toll free. It's completely free. Tell you again how to do it wherever you are in the world. You can go to our website. Let me see here if I can get us to the website. Yes, go down to you go to `artbell.com`. See if I can follow it. You go down to interact on the left-hand side. Just hold your cursor over interact and then go to call in phone numbers. And you will find a list of country codes, USA AT&T access codes. You dial that number, whatever number is for your country. Then you dial the 800 number. You dial 800-893-0903. That's 800-893-0903, and it will be toll free from wherever in the world you are to us. On my Area 51 line, you're on the air. Hello.
 
 [02:18:06] Caller 40:  
 Hello, Art.
@@ -3400,7 +3418,13 @@ No, I've got it. Actually, I've tried to write you a couple times this last week
 All right. Well, I might have missed it.
 
 [02:44:29] Caller 44 (Bond):  
-Okay. My name is Bond, and it's Super Bond. Okay. Getting a letter from Super Bond, and I will enclose some pictures of that drug blimp for you too.
+Okay. My name is Bond, and it's Super Bond.
+
+[02:44:32] Art Bell:  
+Okay.
+
+[02:44:32] Caller 44 (Bond):  
+You'll be getting a letter from Super Bond, and I will enclose some pictures of that drug blimp for you too.
 
 [02:44:37] Art Bell:  
 All right. I'll look for it.

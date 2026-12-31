@@ -644,7 +644,13 @@ Yes.
 Almost every week or two weeks, I see a new story about. Well, this is we've found a way to do this or that with AIDS, and we think we've got a vaccine. And then, of course, a little while later, they say, well, oops, we don't have a vaccine. We thought we did. Sorry, we don't. And various cures. There has been some progress in keeping AIDS patients alive longer with these protease inhibitors and this soup they give them. And tonight, even tonight, I've got another one. HIV killing proteins found in tears. Seems that tears, and the urine of pregnant women, even saliva, tends to kill the AIDS virus in test tubes.
 
 [00:51:07] Lorraine Day:  
-That's right. Anything that works in a test tube is really useless unless you have many, many more years of studies in animals and then human beings. I mean, it is ridiculous to make for the government or organized medicine or the pharmaceutical company that is doing this research to have a lot of hoopla surrounding this. What this does is it makes a big stampede for the stock market to invest in this particular company.
+That's right. Anything that works in a test tube is really useless unless you have many, many more years of studies in animals and then human beings. I mean, it is ridiculous to make for the government or organized medicine or the pharmaceutical company that is doing this research to have a lot of hoopla surrounding this. What this does is it makes a big stampede for the stock market to invest in
+
+[00:51:35] Art Bell:  
+Money.
+
+[00:51:35] Lorraine Day:  
+This particular company.
 
 [00:51:37] Art Bell:  
 Sure, pharmaceutical company.
@@ -1963,7 +1969,19 @@ Hello, doctor. I don't know if you've. This may be a silly question, but instead
 All right.
 
 [02:24:21] Lorraine Day:  
-Okay. First of all, orange juice. You don't want to drink more than one glass of orange juice a day, because that does not have the same antioxidant effect that the carrot juice has. Okay. Apple juice, yes, apple is very good, and I mix the apple in with the carrot and the apple in with the green leafy vegetable juice, which you'll see on the plan, and that is very beneficial. But you need carrots are one of the best antioxidants, and you need all of the vitamins that are in the green leafy vegetable juice. Now, when you talk about olive oil and vinegar,
+Okay. First of all, orange juice. You don't want to drink more than one glass of orange juice a day.
+
+[02:24:28] Caller 18:  
+Mm-hmm.
+
+[02:24:28] Lorraine Day:  
+Because that does not have the same antioxidant effect that the carrot juice has.
+
+[02:24:35] Caller 18:  
+Okay.
+
+[02:24:36] Lorraine Day:  
+Apple juice, yes, apple is very good, and I mix the apple in with the carrot and the apple in with the green leafy vegetable juice, which you'll see on the plan, and that is very beneficial. But you need carrots are one of the best antioxidants, and you need all of the vitamins that are in the green leafy vegetable juice. Now, when you talk about olive oil and vinegar,
 
 [02:24:57] Caller 18:  
 No, no, I mean olive oil and garlic. I mean, are the claims that-

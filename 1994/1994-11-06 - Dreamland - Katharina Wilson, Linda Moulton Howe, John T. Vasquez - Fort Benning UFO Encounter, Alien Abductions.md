@@ -245,7 +245,19 @@ That's kind of how it started for me, and then I had throughout my childhood and
 And I think for me, what happened was I had so many conscious memories that after a certain amount of time, there was nowhere else to go with it. I could, you know, you can only bury so much in your life, and pretty soon it just starts to bubble up, and that started happening.
 
 [00:23:46] Art Bell:  
-Kind of like the Vasquez story that Linda told about. Yes, at some point in your life, even though it's perfectly hidden, it seems to start bubbling up many times with kind of dire consequences psychologically.
+Kind of like the Vasquez story that Linda told about.
+
+[00:23:48] Katharina Wilson:  
+Yeah. Mm-hmm.
+
+[00:23:49] Art Bell:  
+Yes.
+
+[00:23:49] Katharina Wilson:  
+Yeah, exactly. Mm-hmm.
+
+[00:23:50] Art Bell:  
+At some point in your life, even though it's perfectly hidden, it seems to start bubbling up many times with kind of dire consequences psychologically.
 
 [00:23:58] Katharina Wilson:  
 Right. Whether, whether, whether it's a spontaneous memory or it comes through nightmares or recurring dreams, eventually the information comes out. I think with most people, if it happens enough, you only have so much space in your mind, and you eventually have to release it.
@@ -959,10 +971,10 @@ Well, it's called an open mind, Katharina.
 Yeah, well, I guess
 
 [01:14:44] Art Bell:  
-On the wild card. But right,
+On the wild card-
 
 [01:14:45] Katharina Wilson:  
-I really you know I believe that this is a real phenomenon affecting us worldwide.
+But right, I really you know I believe that this is a real phenomenon affecting us worldwide.
 
 [01:14:50] Art Bell:  
 Good enough. On the wild card line, you're on the air with Katharina Wilson. Hi.
@@ -1673,7 +1685,19 @@ During all of these examinations, probes, pregnancies, or just removal of ovum, 
 [01:57:07] Katharina Wilson:  
 Physically, they hurt me physically, and they hurt me mentally. The physical pain, as any woman who's born a child will tell you, passes, and it does. You know, I don't enjoy physical pain. I have gotten out of bed and fallen to the floor because I couldn't walk. I've had blood on my sheet. I've had puncture wounds in my body. You know, that that doesn't feel good, but it heals.
 
-I think the hardest thing is the mental wounds. You know, the anxiety, the constant anxiety of, "Okay, I know they're going to come back. When is it going to be?" And you, but you know, you cannot focus on that. You cannot keep focusing on the what-ifs. You know, "What if? What if? I'm scared. I'm frightened." Yeah, but you have to. You have to get beyond that, or you're never going to have a life. I mean, we have a life here. We have a right to live our life.
+I think the hardest thing is the mental wounds. You know, the anxiety,
+
+[01:57:37] Art Bell:  
+Sure.
+
+[01:57:37] Katharina Wilson:  
+The constant anxiety of,
+
+[01:57:38] Art Bell:  
+Sure.
+
+[01:57:39] Katharina Wilson:  
+"Okay, I know they're going to come back. When is it going to be?" And you, but you know, you cannot focus on that. You cannot keep focusing on the what-ifs. You know, "What if? What if? I'm scared. I'm frightened." Yeah, but you have to. You have to get beyond that, or you're never going to have a life. I mean, we have a life here. We have a right to live our life.
 
 [01:58:01] Art Bell:  
 Yes.

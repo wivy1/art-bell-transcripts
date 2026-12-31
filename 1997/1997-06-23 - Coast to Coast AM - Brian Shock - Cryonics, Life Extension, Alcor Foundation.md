@@ -1452,13 +1452,25 @@ No, they drained all the blood from her body. You see, she had an aneurysm that,
 Right.
 
 [02:02:01] Art Bell:  
-They could not operate; it would have killed her. So they had to drain all the blood from her body to operate on the aneurysm.
+They could not operate; it would have killed her.
+
+[02:02:02] Caller 8:  
+Mm-hmm.
+
+[02:02:02] Art Bell:  
+So they had to drain all the blood from her body to operate on the aneurysm.
+
+[02:02:09] Brian Shock:  
+Yeah, it's a-
 
 [02:02:09] Caller 8:  
-Yeah, and they don't replace the blood that they take out with any type of fluid, which cause the veins to collapse or something.
+And they don't replace the blood that they take out with any type of fluid, which cause the veins to collapse or something.
 
 [02:02:15] Art Bell:  
 They did not.
+
+[02:02:16] Caller 8:  
+Hmm.
 
 [02:02:17] Brian Shock:  
 No, it's a mistake to try and equate the brain too closely with the computer. The brain is not really a computer, and it certainly doesn't operate on the same principles. Obviously, when you turn off the computer, everything that's in the RAM disappears.
@@ -1506,7 +1518,7 @@ This is. You were mentioning earlier about the human head having awareness after
 Yes.
 
 [02:03:10] Caller 9 (Greg):  
-Well, this is information I've kept in my brain, useless knowledge for 30 years, just to answer your question. But and it just be hearsay because I don't even remember where I read the article. It was the Scientific American, I believe. But a French doctor who had the same capacity as I suppose an American doctor with the stethoscopic, after electrocution, was following the people that are executed by the guillotine.
+Well, this is information I've kept in my brain, useless knowledge for 30 years, just to answer your question. But and it just be hearsay because I don't even remember where I read the article. It was the Scientific American, I believe. But a French doctor who had the same capacity as I suppose an American doctor with the stethoscope, you know, after electrocution, was following the people that are executed by the guillotine.
 
 [02:03:36] Art Bell:  
 Yes.

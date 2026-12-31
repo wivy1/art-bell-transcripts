@@ -608,10 +608,16 @@ We probably had like 15 or 20 of them.
 And you gave these.
 
 [00:41:15] Caller 7 (Grids):  
-It was a novelty, like you know, and bucks.
+It was a novelty, like, you know,
 
 [00:41:17] Art Bell:  
-You know, you're lucky. The yeah, you're lucky that the laws on this have probably expired.
+A novelty.
+
+[00:41:17] Caller 7 (Grids):  
+Usually they're like ten bucks.
+
+[00:41:18] Art Bell:  
+Yeah. You know, you're lucky. The yeah, you're lucky that the laws on this have probably expired.
 
 [00:41:26] Caller 7 (Grids):  
 Yeah, so that's it.
@@ -794,7 +800,13 @@ And I think what saved me is I was in the Mojave Desert in the 2001 whatever the
 Right.
 
 [00:52:41] Caller 9:  
-And I put out. Two pounds. I put out a jar. Yeah, and I put out a jar. I was about 2,500 feet up.
+And I put out-
+
+[00:52:42] Art Bell:  
+Two thousand.
+
+[00:52:42] Caller 9:  
+I put out a jar. Yeah, and I put out a jar. I was about 2,500 feet up.
 
 [00:52:47] Art Bell:  
 All right, listen, sir, we're out of time for this call. All I can say is be safe. Huh? I think he was assimilated personally, and I mean, I can't know that absolutely, but it sounds a lot to me like he was assimilated. And you are on the air. Hello.
@@ -1193,19 +1205,25 @@ Well.
 Or false.
 
 [01:09:44] Caller 16:  
-Whether he said it or not, I have no idea.
+Whether he said it or not,
+
+[01:09:46] Art Bell:  
+That's right.
+
+[01:09:46] Caller 16:  
+I have no idea.
 
 [01:09:47] Art Bell:  
 All right.
 
 [01:09:47] Caller 16:  
-Well,
+Um-
 
 [01:09:48] Art Bell:  
-Then you're with.
+Well, then you're with me.
 
 [01:09:48] Caller 16:  
-And it's very ambiguous what he said. Any what he supposedly said, anyway.
+And it's very ambiguous what he said, any- what he supposedly said, anyway.
 
 [01:09:52] Art Bell:  
 It's not ambiguous at all. The American people couldn't take it. What's ambiguous about that?
@@ -1469,7 +1487,13 @@ Well, I discovered that I could do this, and I telepathically called them down, 
 Okay, teach me how to do it. How do you do it?
 
 [01:21:51] Caller 19 (Robert):  
-Well, what I do is I look up in the sky and I telepathically call. Mine. I tell them, "Yeah, I do."
+Well, what I do is I look up in the sky and I telepathically-
+
+[01:21:56] Art Bell:  
+Call them.
+
+[01:21:56] Caller 19 (Robert):  
+In my mind, I tell them. Yeah, I do.
 
 [01:21:58] Art Bell:  
 I see.
@@ -1757,13 +1781,25 @@ We went in on a snowy night, and thought we could slip in and slip out, and we g
 Were you running?
 
 [01:32:20] Caller 22 (Paul):  
-Youthful, we were jogging, and snow about 8 inches deep. We got our little dumb young heads together and said, somehow they know where we're at, and maybe it's body heat. And there was a small building that was actually how we got on was through this private property, this farm, just a stupid farm gate, and that's that was the hole in their security. And we got in this building because there were animals in the building, and I'm sitting there, and I mean, we figured we're done, we figured we're toast. I mean, you know, they're going to take us out and shoot us. We're going to spend the rest of our life in Leavenworth. I mean, we had to give up because everywhere we moved, I mean, we even let the snow drift over us, and they got on us again.
+Youthful, we were jogging.
+
+[01:32:23] Art Bell:  
+Okay.
+
+[01:32:23] Caller 22 (Paul):  
+And snow about 8 inches deep. We got our little dumb young heads together and said, somehow they know where we're at, and maybe it's body heat. And there was a small building that was actually how we got on was through this private property, this farm, just a stupid farm gate, and that's that was the hole in their security. And we got in this building because there were animals in the building, and I'm sitting there, and I mean, we figured we're done, we figured we're toast. I mean, you know, they're going to take us out and shoot us. We're going to spend the rest of our life in Leavenworth. I mean, we had to give up because everywhere we moved, I mean, we even let the snow drift over us, and they got on us again.
 
 [01:33:13] Art Bell:  
 So somehow you got inside, you hid among the cows, and your body heat was the same as theirs.
 
 [01:33:20] Caller 22 (Paul):  
-Well, that's what we thought at the time, and I think now saved our bacon. But the funny part of this story is, I mean, I'm scared. I mean, we went out looking for a cheap thrill, buddy. We got our nickel and our dime's worth. I'd rather rebuild an old Swan, every resistor and capacitor and tube at a time, and it was tough. Yeah, see, you've been there. All right. Okay, so I felt funny, and I reached back behind me, and I got a handful of snotty cow nose, and I about did my pants. I mean, I did not know what this thing was.
+Well, that's what we thought at the time, and I think now saved our bacon. But the funny part of this story is, I mean, I'm scared. I mean, we went out looking for a cheap thrill, buddy. We got our nickel and our dime's worth. I'd rather rebuild an old Swan, every resistor and capacitor and tube at a time, and it was tough. Yeah, see, you've been there.
+
+[01:33:45] Art Bell:  
+All right, buddy.
+
+[01:33:45] Caller 22 (Paul):  
+Okay, so I felt funny, and I reached back behind me, and I got a handful of snotty cow nose, and I about did my pants. I mean, I did not know what this thing was.
 
 [01:34:01] Art Bell:  
 Well,
@@ -1967,7 +2003,7 @@ Who? I'm sorry. Who? I'm not sure. Oh, the woman who stole $10,000 of the Lord's
 So you are now you're now wedded to Kim? Is that right?
 
 [01:43:38] J.C. Webster:  
-Not give me a minute here, Mister Bell. If you'll let me just have a minute to talk, I would like to get here upon my knees and say to you, this is to you, Kim Davis. Will you marry me?
+Not we- Give me a minute here, Mister Bell. If you'll let me just have a minute to talk, I would like to get here upon my knees and say to you, this is to you, Kim Davis. Will you marry me?
 
 [01:43:55] Art Bell:  
 Oh! Oh! Oh!

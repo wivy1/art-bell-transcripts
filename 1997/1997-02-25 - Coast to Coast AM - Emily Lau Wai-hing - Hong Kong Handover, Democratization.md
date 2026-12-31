@@ -356,7 +356,13 @@ No big surprise, huh? The American people have been said to have been very lazy,
 You're absolutely right.
 
 [00:42:46] Art Bell:  
-Well, the American people then should watch very closely what happens in Hong Kong in the coming months. All right, Emily, we are going to open the phone lines and let you talk to the American people in the next hour if you can stay. All right? All right. Good. Emily Lau is my guest, a member of the Hong Kong Legislative Council. If it can happen there, it can happen here.
+Well, the American people then should watch very closely what happens in Hong Kong in the coming months. All right, Emily, we are going to open the phone lines and let you talk to the American people in the next hour if you can stay. All right?
+
+[00:43:00] Emily Lau Wai-hing:  
+Okay.
+
+[00:43:01] Art Bell:  
+All right. Good. Emily Lau is my guest, a member of the Hong Kong Legislative Council. If it can happen there, it can happen here.
 
 [00:43:40] Unknown Speaker 1:  
 For worldwide humiliation.
@@ -746,7 +752,13 @@ No, I think you can only moderate or try to moderate China by persuasion, by pre
 Well, Emily-
 
 [01:21:57] Emily Lau Wai-hing:  
-You can write to your congressman, write to your president.
+You can write to your congressman,
+
+[01:21:58] Art Bell:  
+Yes, Emily.
+
+[01:21:58] Emily Lau Wai-hing:  
+Write to your president.
 
 [01:21:59] Art Bell:  
 Emily, but what he was saying was that traditionally with China, forward public pressure has never worked. They do exactly what they want to do. That was the point that he was making, and he was saying then he was surprised you were asking us to write to our congresspeople because that would create very public pressure. But that is what you want, isn't it?
@@ -899,7 +911,19 @@ Yes.
 They had a special apparatus that could pick up AM stations in the lower 48, and he was not sure what the name of it was. He thought the name of it was called the Eliminator, like you want to assassinate somebody.
 
 [01:51:35] Art Bell:  
-Yeah, he was. Yeah, well, that's G. Gordon Liddy thinking for you. No, it's a Select-A-Tenna, I'm sure. And they also put up big sky hooks up there. They listen to us up there on the North Slope a lot.
+Yeah, he was. Yeah, well,
+
+[01:51:37] Caller 9 (Steve):  
+And he said-
+
+[01:51:38] Art Bell:  
+That's G. Gordon Liddy thinking for you.
+
+[01:51:40] Caller 9 (Steve):  
+But he-
+
+[01:51:40] Art Bell:  
+No, it's a Select-A-Tenna, I'm sure. And they also put up big sky hooks up there. They listen to us up there on the North Slope a lot.
 
 [01:51:47] Caller 9 (Steve):  
 But the way he was explaining it, they told him that the people in the oil industry can amplify a signal 75 times what it is. You know, like something you put on the frequency and you turn the volume, and you don't hear nothing, right?
@@ -1127,7 +1151,7 @@ Oh no, and I know you do. That means not you, because I know you don't have the 
 That's true, but without his permi- I'm not just going to willy-nilly give his phone number out. That's what I said. I've got a message into him now, requesting permission to give his phone number to the press. Now, if he refuses to allow that, I would say that would increase the suspicion of many that his story is a whale of a tale. I do not put Mel's story into the same class as the Hale-Bopp business because with the Hale-Bopp business, we had a tenured professor at a major U.S. university giving us physical evidence that turned out to be fraudulent. Mel is giving us a whale of a tale, and so far has supplied no physical evidence for examination.
 
 [02:00:11] Caller 11:  
-Can he send you photos? Can he? Can he get some kind of?
+Can he send you photos? Can he? Can he get some kind of document-
 
 [02:00:14] Art Bell:  
 I've asked for. I've asked for photos, and he obviously at this point cannot get back on the property. He's going to try to find some old photos, and short of that, he will supply a photo or a picture.
@@ -1139,7 +1163,7 @@ Is it possible that this is a cavern?
 Look, you heard on the air everything that I heard, so your guess is as good as mine.
 
 [02:00:38] Caller 11:  
-I mean, but a cavern would meet these requisites, wouldn't it? If you had an underground.
+I mean, but a cavern would meet these requisites, wouldn't it? If you had an underground cavern.
 
 [02:00:42] Art Bell:  
 No, a cavern, as I understand it, is something that runs either at an angle down or even up or horizontally, but not a vertical precise vertical hole in the ground.
@@ -1643,7 +1667,7 @@ Yep, he did pause quite a bit.
 So sure.
 
 [02:27:28] Caller 19:  
-Well, I just thought I'd mention it. Love yourself.
+Well, I just thought I'd mention it. Love your show.
 
 [02:27:30] Art Bell:  
 Thank you. By the way, would you accept a clone to be your slave? Tell the tell the truth now. The truth.
@@ -1844,7 +1868,7 @@ Oh, I'm sure that'd be a winner.
 Yeah.
 
 [02:40:25] Art Bell:  
-I appreciate the call, sir. Thank you. I'm thinking of wearing my ABC mask. You know, I bet they wouldn't. You know, she said, "Oh, we wouldn't think anything." My airline stewardess the other night, we wouldn't think anything about it. But if you went in there with an ABC mask, I guarantee they pin your butt up against the wall, and they'd figure you had something horrible with you that you were all set to set loose on an airplane. I know they would, and you know they would too. Or I suppose you could try and make your case through the mask. Well, I don't want to get sick. I don't want to get sick. I want to wait up against the wall. You know I'm right. Wildcard line, you're on the air. Hello.
+I appreciate the call, sir. Thank you. I'm thinking of wearing my ABC mask. You know, I bet they wouldn't. You know, she said, "Oh, we wouldn't think anything." My airline stewardess the other night, we wouldn't think anything about it. But if you went in there with an ABC mask, I guarantee they pin your butt up against the wall, and they'd figure you had something horrible with you that you were all set to set loose on an airplane. I know they would, and you know they would too. Or I suppose you could try and make your case through the mask. Well, I don't want to get sick. I don't want to get sick. That's why I wear it. Up against the wall! You know I'm right. Wildcard line, you're on the air. Hello.
 
 [02:41:04] Caller 22:  
 Let me get my radio real quick.

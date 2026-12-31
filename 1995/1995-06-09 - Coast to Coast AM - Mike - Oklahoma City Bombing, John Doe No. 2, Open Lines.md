@@ -1939,7 +1939,7 @@ How can I? You be when you're not talking on the.
 Listen, ma'am, I don't have much time here, so-
 
 [02:09:40] Caller 17:  
-Well, I want to tell you that this private detective is telling the truth.
+Oh, well, I want to tell you that this private detective is telling the truth.
 
 [02:09:45] Art Bell:  
 Oh, I'm quite certain he is, ma'am.
@@ -3297,7 +3297,7 @@ I can imagine you wear a lot of camouflage clothing as you walk the streets of S
 No, but I don't broadcast it anyway.
 
 [03:20:51] Art Bell:  
-Well, except now.
+Yeah, yeah. Well, except now.
 
 [03:20:54] Caller 41 (Joe):  
 Yes, that's right. I'm broadcasting, but listen, he's going to run. There's no doubt about- But he's at least going to- he's going to find out. He's- this is brilliant. The strategy to try to get him side by side with Clinton because he'll see right away how he's going to play nationally and see how his polls go when he's side by side.

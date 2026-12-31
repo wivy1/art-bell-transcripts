@@ -1145,7 +1145,13 @@ Well, you said you have said now a number of times that my transmitter, as in sh
 Yeah, I think you will. HF will be up worldwide. Satellites will be gone. That satellite will be gone. There is one other thing to worry about too.
 
 [01:35:19] Art Bell:  
-BPL. I'm sorry. Couldn't resist. I mean, once the satellites are out, there is this thing proposed called broadband over power lines, and they're going to screw up shortwave with it big time. That's another whole story. So I was just sort of pausing.
+BPL. I'm sorry. Couldn't resist. I mean, once the satellites are out, there is this thing proposed called broadband over power lines, and they're going to screw up shortwave with it big time. That's another whole story.
+
+[01:35:34] Edward A. Dames:  
+Oh.
+
+[01:35:34] Art Bell:  
+So I was just sort of tossing that in.
 
 [01:35:36] Edward A. Dames:  
 No, I mean this stuff will all come back eventually, but when you know we're going to have to rebuild, and I have a sneaking suspicion that this is not the first time this has happened on Terra Firma. It just it's very, very suspicious. But the nations that will really be eminently survivable will be the ones that do not count on high technology, and just have guns. You know, so China is really, really poised. You know, even now as our factory to become the top of the heap.

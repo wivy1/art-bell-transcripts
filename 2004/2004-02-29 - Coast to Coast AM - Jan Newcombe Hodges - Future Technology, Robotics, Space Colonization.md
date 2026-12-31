@@ -468,10 +468,7 @@ I don't feel any gray areas. There are gray areas for a lot of people in this.
 Well, I hear from your voice. It's not going to hurt anybody. So why not? But you don't really have any reason to do it.
 
 [00:37:46] Art Bell:  
-No, that's true. I'm not gay.
-
-[00:37:47] Caller 11 (Trinity):  
-You aren't.
+No, that's true. I'm not gay. You aren't.
 
 [00:37:49] Caller 11 (Trinity):  
 Right, but you're a human being.
@@ -1237,13 +1234,16 @@ One one particle at a time. Each particle has its own resonant frequency, its ow
 Right.
 
 [01:11:34] Jan Newcombe Hodges:  
-What you are then doing is transporting that data, no different than transporting a GIF or a JPEG over the internet. It goes into the receiver unit, and with the duplicate generator, then recreates that image, that material.
-
-[01:11:51] Art Bell:  
-All right?
+What you are then doing is transporting that data, no different than transporting a GIF or a JPEG over the internet. It goes into the receiver unit, and with the duplicate generator, then recreates that image, that material. All right?
 
 [01:11:53] Art Bell:  
-Okay. I think. I in other words, I understand the concept of scanning something.
+Okay. I think. I-
+
+[01:11:56] Jan Newcombe Hodges:  
+I have a-
+
+[01:11:56] Art Bell:  
+In other words, I understand the concept of scanning something.
 
 [01:11:59] Jan Newcombe Hodges:  
 Right.
@@ -1919,10 +1919,7 @@ But when we get to biocomputers, we're going to have a problem there. Who in the
 Maybe at some point, the computers begin to write for themselves.
 
 [01:44:00] Jan Newcombe Hodges:  
-Ha!
-
-[01:44:01] Jan Newcombe Hodges:  
-Now we're starting to get into colonization of Mars.
+Aha! Now we're starting to get into colonization of Mars.
 
 [01:44:05] Art Bell:  
 How so?
@@ -2364,8 +2361,8 @@ That's right. So the key is to find a vehicle, an instrument of which to control
 [02:04:57] Art Bell:  
 When you say we, are there more involved in this research than yourself?
 
-[02:05:06] Jan Newcombe Hodges:  
-Yes. I am the primary.
+[02:05:02] Jan Newcombe Hodges:  
+Yes. Yes. I am the primary.
 
 [02:05:07] Art Bell:  
 Yes.
@@ -3088,7 +3085,19 @@ That's correct.
 And personally, I'm looking for a position, but I'm looking to prove what I'm talking about. And some of the things I would like to prove, and they could be very quick and not that expensive, is how the blocks were moved for the pyramids. Two, three people could move a 10,000-pound block up a 45-degree incline.
 
 [02:39:05] Art Bell:  
-By the way, both of you, what about the man down in Florida who moved these incredible rocks? I mean, it was almost like Egypt. Yeah, the Coral Castle. What about him?
+By the way, both of you, what about the man down in Florida who moved these incredible rocks?
+
+[02:39:10] Jan Newcombe Hodges:  
+Coral Castle.
+
+[02:39:11] Art Bell:  
+I mean, it was almost like Egypt.
+
+[02:39:11] Caller 19:  
+Coral Castle.
+
+[02:39:12] Art Bell:  
+Yeah, the Coral Castle. What about him?
 
 [02:39:14] Caller 19:  
 I believe I understand what it was he was doing. I ordered his book. The library I deal through had to special order. It's like an 18-page pamphlet. I couldn't understand the end of the book that he was writing, the gibberish part. I've wanted to go down to Florida. I'm disabled now, and I'm getting almost 50 years old. And I'm looking at that: if I pass away, what I know passes away with me, because I won't put it in writing and leave it that way for any length of time. I write things, I make my drawings, and I destroy them because it's just too much for. Well, something the government should be involved in, and I can't see how the government doesn't already know what I know.
@@ -3111,8 +3120,11 @@ Yep. And the other thing I would like to-I believe I can do-is I believe I can p
 [02:40:13] Jan Newcombe Hodges:  
 Yep.
 
-[02:40:14] Jan Newcombe Hodges:  
-And that's basically the only way we're going to get to Mars.
+[02:40:14] Caller 19:  
+And that's basically the same-
+
+[02:40:15] Jan Newcombe Hodges:  
+That's the only way we're going to get to Mars.
 
 [02:40:17] Caller 19:  
 Well, Mars-I don't really want to go to Mars. I would rather see colonies with 1 million people or so cruising the asteroid belt for raw materials, and that way, put a refinery in space, pull out the asteroids.

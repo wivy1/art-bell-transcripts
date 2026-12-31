@@ -270,7 +270,7 @@ Governor Murkowski went to the village and declared disaster immediately as the 
 People of Alaska, Rose, are wonderful. I want to ask you a question, Rose. You sound like you're a native Alaskan. Is that -
 
 [00:33:53] Caller 8 (Rose):  
-Yes, I am a Yup'ik Eskimo.
+Yes, I am. I'm a Yup'ik Eskimo.
 
 [00:33:55] Art Bell:  
 Yup, an Eskimo. Okay, I saw a movie the other night, Rose, that I bet you've seen called Snow Walker. Have you seen that?
@@ -700,10 +700,16 @@ Yeah, it's like giving it an electronic voice box to work with.
 That's right. That's right. Exactly.
 
 [01:34:49] Joshua P. Warren:  
-But you see, that is only the first step. As you were suggesting, the next step is now to figure out how do we change the frequency of this realm and that realm so that our frequencies converge closer together, so that that voice box, so to speak, will become more useful. And that's why we have to look at wide scale manipulation of the frequency, it almost reminds you of something like the Philadelphia Experiment or some of these Tesla-type experiments where you create something that resonates the entire piece of property itself, so that that chunk of space-time is able to shift in a similar fashion to what may happen naturally at these places such as Point Pleasant, West Virginia, before some big event occurs. And the problem is, if we ever are able to create the technology to do that, and you know, we may already have, frankly, well, then we don't really know how detrimental this could be altogether to our well-being by resonating by, you know -
+But you see, that is only the first step. As you were suggesting, the next step is now to figure out how do we change the frequency of this realm and that realm so that our frequencies converge closer together, so that that voice box, so to speak, will become more useful. And that's why we have to look at wide scale manipulation of the frequency, it almost reminds you of something like the Philadelphia Experiment or some of these Tesla-type experiments where you create something that resonates the entire piece of property itself, so that that chunk of space-time is able to shift in a similar fashion to what may happen naturally at these places such as Point Pleasant, West Virginia, before some big event occurs. And the problem is, if we ever are able to create the technology to do that, and you know, we may already have, frankly, well, then we don't really know how detrimental this could be altogether-
+
+[01:35:58] Art Bell:  
+That's right.
+
+[01:35:59] Joshua P. Warren:  
+To our well-being by resonating our environ-
 
 [01:36:01] Art Bell:  
-No, we don't. You know, it's opening a door is what it's doing, Joshua. It's opening - swinging it wide open. In fact, and so right, I have no idea whether that would be a good or a bad thing. I think the possibilities are probably about equal.
+No, we don't. We don't. You know, it's opening a door is what it's doing, Joshua. It's opening - swinging it wide open. In fact, and so right, I have no idea whether that would be a good or a bad thing. I think the possibilities are probably about equal.
 
 [01:36:14] Joshua P. Warren:  
 Yeah, I would say so because you know the Earth itself is such a dynamic, complex machine with so many variables. Few people seem to realize that we have this false perception of how huge and complex the Earth is because of modern technology. We can go instantly to a reporter anywhere or see all these satellite images, and it makes the Earth seem very small. But in fact, the Earth is so huge and complex. I think that these things do happen all the time on the Earth naturally, but when you're you know you're talking about producing a machine that allows us to manipulate the Earth's environment, frankly, in order to cause that convergence between our realm and another dimension, it's going to warp time, it's going to change gravity, and in a way, time itself is the core of this whole situation because what more perfectly captures the mystery of ghostly phenomena than time itself? If you see a ghost, you have this sense that you're looking at the past, or in some cases you're looking into the future, depending on the situation, and so it makes you feel like that if we you know if we had a machine that was able to withstand certain forces and travel at certain speeds and so on, well, we have this idea we could travel through time physically. Well, we don't have a machine like that so far, but mentally, we may have that ability. I mean, we don't understand the power of the mind, and so it may very well be that the mind is at this point sometimes able to achieve these states that we still cannot achieve with our physical technology. And if we were able to achieve it, might be so reckless with it that we would either destroy ourselves or make ourselves insane. If you are the experimenter who was there in the midst of it, and I think I've seen that happen to people.
@@ -1014,7 +1020,7 @@ Okay.
 Great. Well, first I want to say I'm a longtime listener, first-time caller, so it's great to finally get through. I have just two quick things to say, and then a question. One is, I wanted to say, as far as when we were talking, you were talking about the animal ghosts. I firmly, you know, have had experiences with a dog from my childhood that had passed away, and actually, the dog was very sick while I was out of town attending a summer program at a college when I was 16, and I truly believe the dog waited to die until I got home because the dog was very old and sick, and it was about three years after that, I literally saw a dent in my bed where the dog used to lay, and could just feel the presence of the dog. That's the only time I've ever felt the presence of that particular dog. But -
 
 [02:20:26] Art Bell:  
-You had thousands of emails like that, huh?
+Had thousands of emails like that, hon.
 
 [02:20:28] Caller 17 (Amy):  
 Yeah, I mean, and since then, never felt the presence of her. But it was about a year or two after she passed away. You know, firmly believe that she was there that night. But -
@@ -1212,7 +1218,13 @@ All right, first-time caller line. I've got a feeling you're going to be the las
 Hi. Well, I've got two questions for him. I would love to know where I could take maybe online a paranormal type investigation course to be certified. And I'm wondering where do you get cost effectively good paranormal investigation equipment?
 
 [02:39:22] Art Bell:  
-Okay. Okay. Let's tackle both. Is there any such thing as a certification, Joshua?
+Okay.
+
+[02:39:22] Joshua P. Warren:  
+Well-
+
+[02:39:24] Art Bell:  
+Okay. Let's tackle both. Is there any such thing as a certification, Joshua?
 
 [02:39:30] Joshua P. Warren:  
 Well, you know, certification is somewhat wishy-washy because you're talking about being certified to study something that is unexplained. So it's almost paradoxical in some ways. But the first thing I would do is go to `paranormalcollege.com`. If you go to `paranormalcollege.com`, that's a good place to start. And I myself have a website because I get contacted all the time by people asking me where can I find instrumentation and equipment to research the paranormal. Go to `howtohuntghosts.com`. One of my books is called "How to Hunt Ghosts." If you go to `howtohuntghosts.com`, you will find not only a selection of equipment, but also a kit that I have personally put together that I have researched. And aside from that, the best thing that any listener can do who wants to know about the work that I'm conducting and the events that I have coming up is to go to either `howtohuntghosts.com` or `lemurteam.com`. L-E-M-U-R-T-E-A-M dot com. Put your email address into my spam-free email database, and I will send you my e-newsletter, and you can personally find out what I have to offer.

@@ -116,7 +116,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Now that's Ross Mitchell, and you can't really ask him a question. I was joking. I said if you could ask God or Ross Mitchell a question, what would it be? He just sounds like God. And you know something? I've talked to Ross a million times on the phone, and he never-that is his voice. That's not a put-on or deepened voice. When you talk to him on the phone, and you hear that voice, you go, "Oh my God, that really is your voice." Anyway, open lines all night long tonight, and I've got a couple of items for you here in a moment. Right now, back to my caller. You're back on the air, sir.
 
 [00:21:01] Caller 2:  
-Well, hi. One thing I wanted to there are two little quick things here. One was on our television, our ABC affiliate here, a couple days ago, they asked a question on a talkback type thing.
+Well, hi. One thing I wanted to there are two little quick things here. One was on our television, our ABC affiliate here-
+
+[00:21:08] Art Bell:  
+Yes.
+
+[00:21:08] Caller 2:  
+A couple days ago, they asked a question on a talkback type thing.
 
 [00:21:12] Art Bell:  
 Right.
@@ -2139,10 +2145,10 @@ What happened to my faxes?
 I don't know.
 
 [02:05:51] Art Bell:  
-Well, anyway. But
+Well, anyway.
 
 [02:05:52] Caller 29:  
-I live in Coral Springs, which borders, you know, against Parkland. It's just two, you know, rural communities out here, and we're right up against the Everglades.
+But I live in Coral Springs, which borders, you know, against Parkland. It's just two, you know, rural communities out here, and we're right up against the Everglades.
 
 [02:05:58] Art Bell:  
 Oh, you're right there in Creature Country.
@@ -3303,7 +3309,7 @@ And I listened to an interview with the new Israeli prime minister a couple week
 I agree.
 
 [02:49:34] Caller 46:  
-And I think that, regarding Oklahoma City, if McVeigh was the triggerman, somebody had to back him.
+And I think that, regarding Oklahoma City, if McVeigh was the triggerman, somebody had to back him. And I believe-
 
 [02:49:42] Art Bell:  
 That may or may not be. I don't know, but I do know this: you're right about one thing. Our President Bill Clinton would do well to take some counsel from Benjamin Netanyahu.
@@ -4053,10 +4059,10 @@ You mean that... Huh? Excuse me, I'm sorry.
 It means they're. I mean, was it distributed to them or did they earn it?
 
 [03:11:24] Caller 55:  
-Oh, they've got. They've acquired it
+Oh, they've got- They've acquired it, and-
 
 [03:11:27] Art Bell:  
-Through what me? Through what means?
+Through what mea- Through what means?
 
 [03:11:29] Caller 55:  
 Oh, you know, keeping labor, the cost of wages down. One, that's one big strong means.

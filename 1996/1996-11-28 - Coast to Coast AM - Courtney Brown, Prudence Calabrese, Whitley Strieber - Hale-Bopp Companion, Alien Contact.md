@@ -341,7 +341,7 @@ The evidence is very clear on this. Wherever there are beings, they organize the
 Doctor, do you have any idea what this vessel, this ship, that we're getting light and radio signals from, and have verified on photographic film here, what this ship is going to do when it gets near Earth? Comet Hale-Bopp will pass within 123 million miles of Earth in around April 1st.
 
 [00:38:00] Courtney Brown:  
-Well, you can rest assured that if they wanted to get to Earth in the next minute, they could. Anybody who can move a spaceship around that's bigger than the size of a planet could easily get that. It has easy abilities. That spaceship did not come from Earth. It did not come from our solar system. In order to cover those distances, in order to get here, and to go through this level of theater to slowly approach us, if they wanted to be here, they could be here tomorrow. But they're not doing that. So the real reason that what we can say is that that those beings are probably holding their cards. They play poker very well, and they're probably holding their cards very close to themselves. And there's probably going to be a spectacular, theatrical demonstration in the very near future.
+Well, you can rest assured that if they wanted to get to Earth in the next minute, they could. Anybody who can move a spaceship around that's bigger than the size of a planet could easily get that. It has easy abilities to ge- That spaceship did not come from Earth. It did not come from our solar system. In order to cover those distances, in order to get here, and to go through this level of theater to slowly approach us, if they wanted to be here, they could be here tomorrow. But they're not doing that. So the real reason that what we can say is that that those beings are probably holding their cards. They play poker very well, and they're probably holding their cards very close to themselves. And there's probably going to be a spectacular, theatrical demonstration in the very near future.
 
 [00:38:44] Art Bell:  
 Any idea how soon?
@@ -404,7 +404,13 @@ Yes.
 We targeted Hale-Bopp and found out through the remote viewing sessions that there apparently was some large object as a companion to Hale-Bopp, but we didn't stop there. We decided, as we always do with any professional session at the Farsight Institute, that we need to find cooperating- corroborating evidence. And as far as a large companion to Hale-Bopp, if it's there, someone somewhere must have seen it.
 
 [00:47:35] Art Bell:  
-All right, this is where it begins to get very serious because a lot of people in the audience will say, "Okay, remote viewing. Yes, the government did it. Yes, it's very interesting, but it's still off into the land in the publics from a lot of the public's point of view of psychic research." Now, when you begin to talk about corroborating evidence, then you're talking about a very very serious revelation. Tell us, please, what you can about this professor.
+All right, this is where it begins to get very serious-
+
+[00:47:38] Prudence Calabrese:  
+Exactly.
+
+[00:47:39] Art Bell:  
+Because a lot of people in the audience will say, "Okay, remote viewing. Yes, the government did it. Yes, it's very interesting, but it's still off into the land in the publics from a lot of the public's point of view of psychic research." Now, when you begin to talk about corroborating evidence, then you're talking about a very very serious revelation. Tell us, please, what you can about this professor.
 
 [00:48:05] Prudence Calabrese:  
 Okay, this astronomer-he's an astrophysicist, actually-and he is one of just impeccable credentials. He has taught at more than one of the top ten universities in the United States in the areas of physics, astrophysics, and astronomy. Now, his specialty is in planetary science, which is the formation and the life of planets and planet-like material, of which comets is included in that. So, he has the ideal specialty for an expert involved in this kind of discovery.
@@ -563,10 +569,10 @@ Exactly, and if you look closely, you'll notice that this object is emitting lig
 Correct.
 
 [00:55:54] Prudence Calabrese:  
-It actually kind of outshines Hale-Bopp.
+It actually kind of outshines Hale-Bopp in these photographs.
 
-[00:56:00] Art Bell:  
-In these photographs, if this object is physically behind Hale-Bopp, what have you been able to determine with regard to its size?
+[00:56:01] Art Bell:  
+If this object is physically behind Hale-Bopp, what have you been able to determine with regard to its size?
 
 [00:56:12] Prudence Calabrese:  
 Just from some preliminary calculations, and now I don't have all the data on these this particular series of photographs, but just some preliminary calculations that I've done show that this object is clearly larger than the Earth. I do not know how much larger, but it is clearly larger than the Earth.

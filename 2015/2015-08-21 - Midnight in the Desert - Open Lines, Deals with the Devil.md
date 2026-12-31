@@ -271,7 +271,13 @@ Yeah, that was my experience.
 So when you get down to the big fire, well, how old are you now?
 
 [00:16:58] Caller 3:  
-I'm 40, 41 now. I was probably around 17 at that time.
+I'm 40, 41 now.
+
+[00:17:01] Art Bell:  
+41.
+
+[00:17:01] Caller 3:  
+I was probably around 17 at that time.
 
 [00:17:03] Art Bell:  
 I see. So let's see, another 30 or 40 years, easily as yours, maybe even 50, and then, well,
@@ -745,7 +751,25 @@ No, I.
 What kind of kid are you? If you get a shadow person in front of you, an unknown being, you always go under the covers. Everybody knows that.
 
 [00:37:07] Caller 7 (Tom):  
-I thought it was my dad. I wasn't scared. I expected it to be my dad, but it wasn't. It was like wasn't there to begin with. All right. Anyway, we went away for the summer, and when we got back, the neighbors they wanted to tell us something, and their little daughter. I remember her pointing up. Just you know, their parents. Her parents, said, "Tell them what you saw," and she pointed up at my bedroom window. It happened to be my window of our house, and said, "I saw an angel looking out at me."
+I thought it was my dad. I wasn't scared. I expected it to be my dad,
+
+[00:37:12] Art Bell:  
+Yes.
+
+[00:37:12] Caller 7 (Tom):  
+But it wasn't.
+
+[00:37:13] Art Bell:  
+Okay.
+
+[00:37:13] Caller 7 (Tom):  
+It was like he wasn't there to begin with.
+
+[00:37:15] Art Bell:  
+All right.
+
+[00:37:15] Caller 7 (Tom):  
+Anyway, we went away for the summer, and when we got back, the neighbors they wanted to tell us something, and their little daughter. I remember her pointing up. Just you know, their parents. Her parents, said, "Tell them what you saw," and she pointed up at my bedroom window. It happened to be my window of our house, and said, "I saw an angel looking out at me."
 
 [00:37:40] Art Bell:  
 An angel, huh?
@@ -1426,7 +1450,13 @@ Yeah, well, that figures.
 And I have no ability to sustain a relationship anymore. You know what I mean? It's not.
 
 [00:58:58] Art Bell:  
-I do. I mean, look, this could be right out of the Twilight Zone. I mean, this is the way deals with that guy go down. I know. You said you wanted her, you got her, and you know that nobody said for how long. Nobody said how your life would be afterward.
+I do. I mean, look, this could be right out of the Twilight Zone. I mean, this is the way deals with that guy go down.
+
+[00:59:05] Caller 15 (Jared):  
+I know.
+
+[00:59:05] Art Bell:  
+There- you said you wanted her, you got her, and you know that nobody said for how long. Nobody said how your life would be afterward.
 
 [00:59:13] Caller 15 (Jared):  
 I know, and that's why I think if people are making deals with the devil,
@@ -1453,7 +1483,13 @@ Right.
 All right.
 
 [00:59:39] Caller 15 (Jared):  
-And I wanted her. Oh, I think until I.
+And I wanted her.
+
+[00:59:42] Art Bell:  
+Oh yeah, I get that.
+
+[00:59:42] Caller 15 (Jared):  
+I think until I-
 
 [00:59:45] Art Bell:  
 Yeah, but you needed to say that.
@@ -2381,7 +2417,25 @@ And she started grilling me about religion as a whole, and then she strangely sa
 In what sense? I mean, were you with her that night?
 
 [01:33:31] Caller 26:  
-No, no, no, sir, not at all. Okay, she just threw that one out there, and the shift ended. And it was one of those nights where my parents were off on vacation. They asked me to house sit for them, so I was in my old home, in my old room, and somewhere between like 1 in the morning and 4 in the morning,
+No, no, no, sir, not at all.
+
+[01:33:33] Art Bell:  
+Okay.
+
+[01:33:34] Caller 26:  
+She just threw that one out there,
+
+[01:33:37] Art Bell:  
+Right, right.
+
+[01:33:37] Caller 26:  
+And the shift ended.
+
+[01:33:39] Art Bell:  
+Uh-huh.
+
+[01:33:39] Caller 26:  
+And it was one of those nights where my parents were off on vacation. They asked me to house sit for them, so I was in my old home, in my old room, and somewhere between like 1 in the morning and 4 in the morning,
 
 [01:33:53] Art Bell:  
 Yes.
@@ -2723,10 +2777,16 @@ And also, you know, it just-it's a total sea change from when I was 22 after the
 Well,
 
 [01:45:15] Caller 29 (James):  
-Well,
+And, uh-
 
 [01:45:16] Art Bell:  
-Yes, but you made a deal. That's the worm. Yeah, that's the worm turning.
+Well, yes, but you made a deal. That's the worm turn-
+
+[01:45:18] Caller 29 (James):  
+Yeah.
+
+[01:45:18] Art Bell:  
+That's the worm turning.
 
 [01:45:20] Caller 29 (James):  
 I agree with that, but I'm saying that I did it as a minor who did not have full cognizance.
@@ -2960,7 +3020,13 @@ All right. Well, you know, you don't make a deal for nothing. So, I mean, what d
 Well, I wanted my dad back. Well, that didn't exactly happen.
 
 [01:51:39] Caller 30 (Michelle):  
-Oh. There's a show that's really popular in Japan about a bunch of alchemists, a couple kids that are alchemists that try to bring their mom back to life using alchemy, and which is the one thing you're absolutely prohibited from doing is trying to bring someone back to life. And it ends up, you know, ruining their life and putting them on a journey to try and fix everything. His actually, his brother gets turned into a suit of armor because his soul gets disconnected from his body, and they really messed up their lives trying to do that. And so, it just kind of reminded me of that. But that's scary stuff. That's the one thing trying to bring someone back from the dead, man.
+Oh. There's a-
+
+[01:51:43] Caller 31:  
+Yeah.
+
+[01:51:43] Caller 30 (Michelle):  
+There's a show that's really popular in Japan about a bunch of alchemists, a couple kids that are alchemists that try to bring their mom back to life using alchemy, and which is the one thing you're absolutely prohibited from doing is trying to bring someone back to life. And it ends up, you know, ruining their life and putting them on a journey to try and fix everything. His actually, his brother gets turned into a suit of armor because his soul gets disconnected from his body, and they really messed up their lives trying to do that. And so, it just kind of reminded me of that. But that's scary stuff. That's the one thing trying to bring someone back from the dead, man.
 
 [01:52:25] Art Bell:  
 Yeah.

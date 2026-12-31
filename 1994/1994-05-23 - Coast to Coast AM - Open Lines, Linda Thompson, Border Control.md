@@ -610,10 +610,10 @@ Well, anybody that says yes is a fool.
 Well, that's another subject.
 
 [00:32:03] Caller 9 (Denise):  
-Yeah, it is. Okay, I've heard people talking about Linda Thompson in the March in September, and I have a document in front of me, and in fact I faxed it to you a little bit ago, and this is from the Committee of 1776. Yes,
+Yeah, it is. Okay, I've heard people talking about Linda Thompson in the March in September, and I have a document in front of me, and in fact I faxed it to you a little bit ago, and this is from the Committee of 1776. They're call-
 
 [00:32:17] Art Bell:  
-I have it. Yes.
+Yes, I have it. Yes.
 
 [00:32:19] Caller 9 (Denise):  
 Okay, and they're calling for a demonstration on July 2nd at each state capital, right? And this is being organized state by state, and I did talk to Linda Thompson about this, and she said that if this was successful, i.e., getting the message across to our government, that her march in September would not really have a purpose to serve their purpose to call it off.
@@ -1155,7 +1155,7 @@ Well, do the big chemical companies have anything to do with it?
 Well, I don't think so. Not that I know of.
 
 [00:55:31] Caller 16:  
-I don't know. It just seems like
+No, I don't know. It just seems like
 
 [00:55:35] Art Bell:  
 Second. All right, listen on the air, please. Secondhand smoking, secondhand smoke is a very important issue because only with secondhand smoke can they pass the kind of restrictive smoking legislation that they're now passing. Only with the issue of secondhand smoke, and this is what the tobacco companies wisely have decided to attack. Now you may choose not to believe it, but the tobacco companies are releasing studies Reynolds just did, showing that if you live with somebody who is a smoker and you are not, you take in through secondhand smoke the equivalent of a cigarette or a cigarette and a half in a month. In one month, and I say again, to put it in perspective, imagine this: to live in Los Angeles every day and breathe the air is equivalent to a pack or two of cigarettes per day. So what are they doing with secondhand smoke? They're using it as a way to launch restrictive legislation against smoking. Period.
@@ -1243,7 +1243,7 @@ Well, I don't know because how can military people kill vets, their own vets?
 Well, I think
 
 [00:59:49] Caller 17:  
-How old were one vet?
+World War I vets.
 
 [00:59:50] Art Bell:  
 I think that it would be very difficult, and for that matter, if Linda marching Linda Thompson goes marching off as to war with a bunch of women and maybe even children, it's also going to be very damn difficult, and it's going to be a tragedy.
@@ -1970,7 +1970,7 @@ Do you know what the picture is?
 Well, it's a. It's a-
 
 [01:26:09] Caller 25 (Mike):  
-Are they just space?
+Are they just space scenes?
 
 [01:26:10] Art Bell:  
 Yeah, it is. It's space scenes, but I mean they're utterly beautiful.
@@ -2585,16 +2585,22 @@ Yeah.
 You know, one person, two persons, three persons. They're trying to make more money. You know, they want to be the prosecutor or something like that, and they overreact. You know, they're trying to make a name. There's no government-wide conspiracy to take people's guns away. You know, that's like Waco. I think that was an overreaction. That they knew those people were heavily armed, and they knew that they were breaking the law.
 
 [01:53:03] Art Bell:  
-Just a little mistake burned 80 something people to death. A little mistake.
+Just a little mistake burned 80 something people to death.
+
+[01:53:05] Caller 33:  
+Well-
+
+[01:53:06] Art Bell:  
+A little mistake. A small mistake.
 
 [01:53:07] Caller 33:  
-It got out of hand, but Koresh, you know, he takes some responsibility. Probably eighty thirty, eighty twenty, or seventy thirty. You know,
+Koresh- it got out of hand, but Koresh, you know, he takes some responsibility. Probably eighty thir- eighty twenty, or seventy thirty. You know.
 
 [01:53:14] Art Bell:  
-Really,
+Really?
 
 [01:53:15] Caller 33:  
-First rate.
+The first raid was-
 
 Listen, Mister, I called. I hope you don't mind me changing over here, but this something's been bothering me. I want to talk to you about. I don't really understand how this, how our Federal Reserve system works. You know, the independence of the Fed, but I do know that our economy was starting to pick up, and people were starting to get jobs again. And now they've shut this economy down with these
 
@@ -2806,7 +2812,13 @@ But I was just calling to say hello. And you know, Jeremiah, you know, there's e
 But what about our creativity being evidence of our creator?
 
 [02:03:15] Caller 37 (Bronx Brother):  
-Well, you know, right. You know, okay, right. The art with the artist. There is no work of art without an artist behind it.
+Well, you know, right. You know, okay, right. The art with the artist. There is
+
+[02:03:20] Art Bell:  
+Yes.
+
+[02:03:21] Caller 37 (Bronx Brother):  
+No work of art without an artist behind it.
 
 [02:03:22] Art Bell:  
 Yes, Darren Isaacs. Why is he not evidence of a creator?
@@ -4101,7 +4113,7 @@ Yes.
 The next morning, I came into my store. When I opened up my store, my first customer was a Hawaiian lady, and we started to talk story about their Hawaiian gods and the gods of India, and then I mentioned your show, and I'm telling about the life after. And she stood there and looked at me. She touched my arm and she says, "It's true, Greta. I've been there. I died when I was 23."
 
 [02:43:55] Art Bell:  
-Many
+Many people-
 
 [02:43:55] Caller 51 (Greta):  
 I had chills up my spine.
@@ -4346,7 +4358,13 @@ Correct.
 I see.
 
 [02:53:20] Caller 54 (Joellen):  
-That's what we did with Nixon. Huh. And under those conditions, if just to get him out of office and to get him away from the health care plan, I'm for it.
+That's what we did with Nixon.
+
+[02:53:22] Art Bell:  
+Uh-huh.
+
+[02:53:23] Caller 54 (Joellen):  
+And under those conditions, if just to get him out of office and to get him away from the health care plan, I'm for it.
 
 [02:53:29] Art Bell:  
 What about his pension?
@@ -4364,7 +4382,13 @@ Thank you.
 Take care, Albany, Georgia. And on the wild card line, you're on the air without a whole lot of time.
 
 [02:53:57] Caller 55 (Val):  
-Hi, Art. This is Val in Albuquerque. Hi. I just wanted to briefly respond to the people that have been calling about this new disease in Great Britain.
+Hi, Art. This is Val in Albuquerque.
+
+[02:53:58] Art Bell:  
+Hi.
+
+[02:53:59] Caller 55 (Val):  
+I just wanted to briefly respond to the people that have been calling about this new disease in Great Britain.
 
 [02:54:03] Art Bell:  
 Oh yes, I.

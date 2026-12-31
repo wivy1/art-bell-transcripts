@@ -338,7 +338,7 @@ Below the ground, several hundred feet below the ground. And so, while the Great
 I know you do.
 
 [00:41:02] Gordon-Michael Scallion:  
-And so you know when I look at you know things, I look at from an engineering point of view to see how. And when you go in there and you look at it, I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility.
+And so you know when I look at you know things, I look at it from an engineering point of view to see how they would- And when you go in there and you look at it, I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility.
 
 [00:41:21] Art Bell:  
 It is.
@@ -797,10 +797,10 @@ Perception. I'll say you watch it go, Bing, Bing, Bing, and then and then the la
 Right.
 
 [01:32:22] Gordon-Michael Scallion:  
-You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than the earthquakes, and it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is is what
+You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than the earthquakes, and it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is what I see for 2000.
 
 [01:32:48] Art Bell:  
-I see for 2000. Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
+Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
 
 [01:33:00] Gordon-Michael Scallion:  
 Yeah, as we get as you get closer to an event, you can get a roomful of intuitives, and you can talk about it, and they may, you know, unanimously agree on a particular event. And then when you start to look for the date of that event, it can vary from you know months, weeks, years, decades. But as you get closer to an event, it seems like the psychic strength of the event gets stronger, and more people begin to see it. So you know somebody might see something 20 years out, you know a visionary like H. G. Wells or somebody see something, and everybody else says you know you're crazy, and then all of a sudden, as you get closer to that event, other people start getting the same idea. So it's depends on the training of the intuitive, of how far off they can see that event.
@@ -925,10 +925,10 @@ It's there's several companies. PowerPlug is one of the largest ones. They're in
 Why not? Otherwise, it goes to waste. So
 
 [01:51:49] Gordon-Michael Scallion:  
-By the time you know they roll out the first units, and they're claiming delivery in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
+By the time you know they roll out the first units, and they're claiming delivery in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame.
 
 [01:52:27] Art Bell:  
-All say?
+Oh, I'll say.
 
 [01:52:28] Gordon-Michael Scallion:  
 But as long as it's cheap, internal combustion engine will continue. We'll make it more efficient. We'll reduce some of the pollutants from it. We'll accomplish all of those things. We'll make vehicles lighter. Therefore, we'll increase the miles per gallon. But soon as oil changes, soon as something upsets the oil pipeline, that's when you start to see alternative technologies coming forward.
@@ -1066,7 +1066,7 @@ I see, I see some some major problems. There's a couple of things that are just,
 Did you see-
 
 [02:01:36] Gordon-Michael Scallion:  
-The internet with all of its wonderfulness? Also, it's like anything; it has both both sides of the coin. And you know, it's very possible that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of things. That the family unit is in trouble has been in trouble. Socially, I see the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very, very fast.
+The internet with all of its wonderfulness is also- it's like anything; it has both sides of the coin. And you know, it's very possible that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of things. That the family unit is in trouble has been in trouble. Socially, I see the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very, very fast.
 
 [02:02:38] Art Bell:  
 Everybody's on the internet. Ham radio is dying. As a matter of fact, by the way, they just restructured ham radio. The big announcement from the FCC, and they've reduced the code speed for any class of license down to five words per minute. Gordon, did you know that?
@@ -1360,7 +1360,7 @@ Three, two, one...
 Here on Chicago's lakefront, almost as big a crowd as the one that's here for the Fourth of July fireworks. It's a lot colder. A few blocks away, and Mayor Daley is playing host to two people from almost every country on Earth. And here, fireworks are going off in many, many different directions as the laser light show continues here in Chicago. I'm Steve Miller, CBS News, live in Chicago. Now to CBS reporter Rob Milford in Fort Worth, Texas.
 
 [02:27:34] Rob Milford:  
-This is Fort Worth where the West begins. We now start the new millennium. We got clear skies. The stars are big and bright... a laser light show and 20 minutes of fireworks, all hotter than chili pepper. Across North Texas, no Y2K problems so far. People are welcoming 2000 Texas style with lots of hooting and hollering. I'm Rob Milford, live in Fort Worth. Now to the Crescent City of New Orleans, and reporter Dave Collins, CBS News, WWL.
+This is Fort Worth where the West begins. We now start the new millennium. Celebration in downtown with 20,000 people. We got clear skies. The stars are big and bright... a laser light show and 20 minutes of fireworks, all hotter than chili pepper. Across North Texas, no Y2K problems so far. People are welcoming 2000 Texas style with lots of hooting and hollering. I'm Rob Milford, live in Fort Worth. Now to the Crescent City of New Orleans, and reporter Dave Collins, CBS News, WWL.
 
 [02:28:01] Dave Collins:  
 Confetti cannons have just showered the hundreds of thousands of people gathered here in the French Quarter in confetti. We're waiting for a huge fireworks display. And there it goes. Happy New Year from New Orleans. Residents are absolutely wild. A massive crowd, shoulder to shoulder, packed into the French Quarter, having a wonderful time. Now it's time to Dan Raviv in Times Square.
@@ -6015,10 +6015,28 @@ Oh well. You produce a show that is right on, and really makes people think and 
 It does do that. I hear a little tutoring in the background there.
 
 [05:20:01] Caller 45 (Bill):  
-Yes, yes. We have a friend of ours in New Year's Eve with us, and she has all your books, and even the newest one. Even the newest one. Matter of fact, that's what she gave me for Christmas this year and last year she gave me the BayGen and gave my wife the light. All right, sponsors provide.
+Yes, yes. We have a friend of ours in New Year's Eve with us, and she has all your books, and-
+
+[05:20:10] Art Bell:  
+Even the newest one?
+
+[05:20:12] Caller 45 (Bill):  
+Even the newest one. Matter of fact, that's what she gave me for Christmas this year and last year she gave me the BayGen and gave my wife the light that-
+
+[05:20:24] Art Bell:  
+All right.
+
+[05:20:24] Caller 45 (Bill):  
+Sponsors provide.
 
 [05:20:25] Art Bell:  
-Well, I thank you for the call and all that obvious support. Thanks so much. Thank you, sir. Take care. All right, that's Anchorage, Alaska. Well, I guess then they did have a bomb threat. Shame. So many cities down here in what they call the Lower 48. They say they call it other things down here too. We went through it without being scathed, basically. Keith tells me the Naval Observatory clock screwed up. Now that would be something. That, apparently a report on a website about the Naval Observatory clock. So there's you know there's going to be a lot that's going to happen over the next few days. East of the Rockies, you're on the air. Hi.
+Well, I thank you for the call and all that obvious support. Thanks so much.
+
+[05:20:29] Caller 45 (Bill):  
+Thank you, sir.
+
+[05:20:30] Art Bell:  
+Take care. All right, that's Anchorage, Alaska. Well, I guess then they did have a bomb threat. Shame. So many cities down here in what they call the Lower 48. They say they call it other things down here too. We went through it without being scathed, basically. Keith tells me the Naval Observatory clock screwed up. Now that would be something. That, apparently a report on a website about the Naval Observatory clock. So there's you know there's going to be a lot that's going to happen over the next few days. East of the Rockies, you're on the air. Hi.
 
 [05:21:09] Caller 46 (Tom):  
 Hello, Art. How are you?

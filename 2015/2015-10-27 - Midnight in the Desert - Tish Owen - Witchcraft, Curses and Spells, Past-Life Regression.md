@@ -1176,7 +1176,13 @@ Reference to karma, or reference to patterns that you didn't know were there.
 Wow!
 
 [01:03:43] Tish Owen:  
-And so to send them back and to and then to watch them when they come back and go, "Oh my gosh, that- oh my gosh!" And so one of my absolute favorites was a girl and I sent her back to the lifetime she needed to see and so she's describing to me that oh she's a little girl and she's skipping down the road and her hair's in pigtails and she has on Sunday clothes and her parents are walking behind her probably in the twenties maybe and they're on their way to church. It's a beautiful sunny day and a car comes up from behind them and like scoots around or not scoots around but swerves around the parents and hit the child and killed the child.
+And so to send them back and to and then to watch them when they come back and go, "Oh my gosh, that- oh my gosh!" And so one of my absolute favorites was a girl and I sent her back to the lifetime she needed to see and so she's describing to me that oh she's a little girl and she's skipping down the road and her hair's in pigtails and she has on Sunday clothes and her parents are walking behind her probably in the twenties maybe.
+
+[01:04:11] Art Bell:  
+Yes.
+
+[01:04:11] Tish Owen:  
+And they're on their way to church. It's a beautiful sunny day and a car comes up from behind them and like scoots around or not scoots around but swerves around the parents and hit the child and killed the child.
 
 [01:04:27] Art Bell:  
 Oh my.

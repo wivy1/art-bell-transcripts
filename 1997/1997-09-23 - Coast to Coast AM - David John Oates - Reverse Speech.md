@@ -485,7 +485,7 @@ I for one believe there are lessons to be drawn from her life and from the extra
 So sincere. Yeah, so sincere, huh?
 
 [00:18:52] David John Oates:  
-Extremely, just to be sarcastic. And let me run this whole track back.
+Extremely much so, just to be sarcastic. And let me run this whole track back.
 
 [00:18:58] Art Bell:  
 No, no, no. Hold, hold on. We're at the bottom of the hour, David.
@@ -2142,7 +2142,7 @@ Talk about reverse speech, and he says backwards. The rotten schmuck, and I'll r
 Yes.
 
 [01:30:55] David John Oates:  
-The rotten schmuck, as I remember it, yes. And we'll do it once more. The rotten schmuck, as I remember it, yes. Okay. And Steve was on the phone for an awfully long time, so we did get a lot of reversals on him. We just want to do. Well, actually, I'd like to do the remaining of, and they're really quite funny. He's here. Is one he's saying he tells the men in black what to do, and here it is.
+The rotten schmuck, as I remember it, yes. And we'll do it once more. The rotten schmuck, as I remember it, yes. Okay. And Steve was on the phone for an awfully long time, so we did get a lot of reversals on him. We just want to do. Well, actually, I'd like to do the remaining of, and they're really quite funny. He's- here is one. He's saying he tells the men in black what to do, and here it is.
 
 [01:31:21] Steve (recording):  
 Tell you.
@@ -2409,7 +2409,13 @@ And reversal simply says, feel the heat or feel the pressure. Is the way I would
 Yep. He will see. Feel the heat.
 
 [01:46:26] David John Oates:  
-Yeah. And they're the three reversals I'm totally convinced about. I'm going to play another one as well. I don't want to stake my reputation on this one, but I want to play it because of the significance of it. And this is right at the very end. He's crying. His voice is choked. Just choked. And then the satellite goes down, and we got a little bit right on the end. I still don't get it. And when I first heard this reversal, I heard it as going to get shot, and but my staff tell me it says going to get a job. So we've been arguing about it, but I want to play it because the significance is difficult to call it because he's crying. Going to get shot or going to get a job? Get a job. Get shot. I think it's shot at the end.
+Yeah. And they're the three reversals I'm totally convinced about. I'm going to play another one as well. I don't want to stake my reputation on this one, but I want to play it because of the significance of it. And this is right at the very end. He's crying. His voice is choked. Just choked. And then the satellite goes down, and we got a little bit right on the end. I still don't get it. And when I first heard this reversal, I heard it as going to get shot, and but my staff tell me it says going to get a job. So we've been arguing about it, but I want to play it because the significance is difficult to call it because he's crying.
+
+[01:47:08] Art Bell:  
+All right.
+
+[01:47:09] David John Oates:  
+Going to get shot or going to get a job? Get a job. Get shot. I think it's shot at the end.
 
 [01:47:19] Art Bell:  
 Oh, it's shot.
@@ -3057,7 +3063,7 @@ Well, that other one was awfully clear. We faked it.
 Yeah,
 
 [02:16:41] Art Bell:  
-They don't come any better than.
+They don't come any better than that.
 
 [02:16:43] David John Oates:  
 No, they really don't. And let's look at the- well, what we'll do is we'll look at the famous Mars NASA broadcast. That was. I. It still stands in my mind as the best broadcast that I've ever done on your program, and talking about the Mars missions.
@@ -3117,13 +3123,22 @@ Right. Okay. We just do a couple more on here. This about the face on Mars. I me
 Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing.
 
 [02:19:57] David John Oates:  
-The scientists were downplaying their tie interest in the face on Mars, involved in the Cydonia region.
+The scientists were downplaying their entire interest in the face on Mars, involved in the Cydonia region.
 
 [02:20:04] Art Bell:  
 Right.
 
 [02:20:04] David John Oates:  
-Backwards, he says, we're involved with Cydonia. Very modest, aren't you? Very modest, aren't you? And again. Very modest, aren't you?
+Backwards, he says, we're involved with Cydonia.
+
+[02:20:07] Don Savage (reversed recording):  
+Very modest, aren't you? Very modest, aren't you?
+
+[02:20:10] David John Oates:  
+And again.
+
+[02:20:11] Don Savage (reversed recording):  
+Very modest, aren't you?
 
 [02:20:13] Art Bell:  
 Oh, that is so clear, so unambiguous.
@@ -3563,11 +3578,17 @@ And there it is backwards. You're fired. And again. Let me run that again. I've 
 [02:38:27] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration.
 
-[02:38:37] David John Oates:  
-And backwards. The old tyrant.
+[02:38:34] David John Oates:  
+And backwards.
 
-[02:38:39] Art Bell:  
-The old tyrant. The old tyrant. Very true. That could not be more incongruent. Forwards, a gracious goodbye. Oh God.
+[02:38:35] Wendell Ford (reversed recording):  
+The old tyrant. The old tyrant. The old tyrant.
+
+[02:38:41] David John Oates:  
+Very true.
+
+[02:38:42] Art Bell:  
+That could not be more incongruent. Forwards, a gracious goodbye. Oh God.
 
 [02:38:48] David John Oates:  
 And let me play the week time here. Let me play reversal on my house fire.

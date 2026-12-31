@@ -1075,28 +1075,43 @@ Would that be Santa Barbara in Florida?
 No, California.
 
 [01:04:48] Art Bell:  
-No, he wouldn't know about that, my friend. He's here talking about Florida.
+No, he wouldn't know about that, my friend.
 
-[01:04:54] Art Bell:  
+[01:04:52] Caller 6 (Tony):  
+Oh, well, I-
+
+[01:04:52] Art Bell:  
+He's here talking about Florida.
+
+[01:04:54] Caller 6 (Tony):  
 Hello?
 
-[01:04:55] Caller 6 (Tony):  
-Hello, hello. Oh yeah, my phone's cutting out.
+[01:04:55] Art Bell:  
+Hello? Hello?
+
+[01:04:56] Caller 6 (Tony):  
+Oh yeah, my phone's cutting out.
 
 [01:04:57] Art Bell:  
-Oh, is it? Well, we're talking about Florida, and you're talking about.
+Oh, is it? Well, we're talking about Florida, and you're talking about Santa-
 
 [01:05:00] Caller 6 (Tony):  
-Okay, I do have a question about Florida. If he thinks that there's a time rift associated with the cloud that the Gulf Breeze sightings were sighted from.
+Okay, I do have a question about Florida.
+
+[01:05:03] Art Bell:  
+Okay.
+
+[01:05:03] Caller 6 (Tony):  
+If he thinks that there's a time rift associated with the cloud that the Gulf Breeze sightings were sighted from.
 
 [01:05:09] Art Bell:  
 Uh huh. Okay, that's worth asking about. You, of course, know about Gulf Breeze.
 
 [01:05:13] Bill Miller:  
-Oh sure. And what an exciting place that is too right now!
+Oh sure. And what an exciting place that is too right now! An exciting place to be.
 
-[01:05:17] Art Bell:  
-An exciting place to be. Do you? Where is Gulf Breeze, with reference to Tampa, or is it just all of Florida that's weird?
+[01:05:19] Art Bell:  
+Do you- where is Gulf Breeze, with reference to Tampa, or is it just all of Florida that's weird?
 
 [01:05:27] Bill Miller:  
 Well, when you look at Florida, Gulf Breeze is up in the curve as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.

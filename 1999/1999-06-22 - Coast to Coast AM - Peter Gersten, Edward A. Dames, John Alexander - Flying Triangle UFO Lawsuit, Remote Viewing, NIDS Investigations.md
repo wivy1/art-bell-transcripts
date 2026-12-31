@@ -2318,7 +2318,7 @@ Sorry.
 Ed?
 
 [02:33:23] Edward A. Dames:  
-I mentioned that in the last hour. I think I'm speculating, but I think that we need to demonstrate that we're worth saving. That's in terms of survival. That's why I think that this ET UFO question may be of survival value to us, and that we may need to demonstrate that we're worth saving.
+I mentioned that in the last hour. I think I'm speculating, but I think that we need to demonstrate that we're worth saving. That's my- in terms of survival. That's why I think that this ET UFO question may be of survival value to us, and that we may need to demonstrate that we're worth saving.
 
 [02:33:41] Art Bell:  
 All right, I-
@@ -2543,7 +2543,7 @@ Bye. Wildcard line, your turn with Major Ed Dames. You're on the air. Hi.
 Yes, I'm very glad to talk to you. When Ed suggested that the bond of love between mother and child might be what they want to see, I'm wondering if perhaps maybe the purity of our soul would be equal or perhaps superior to that just love. Now to express the purity of our soul and put it in the tent would be difficult, and so this will only be a good thought to some parts of your listening audience. But I'm thinking that perhaps the unbloody sacrifice of bread and wine, which is the real presence of the body and blood of Jesus Christ, put in that tent with a human being willing to kneel before it, worshiping Jesus Christ in the form of bread and wine consecrated by a priest might not then be as close as one could get to the purity of souls. Soul is not concrete and can't be put in there. But our worshiping of Jesus in the presence of the body and blood of Christ in communion might very well then be something they would understand as our attempt to be pure.
 
 [02:49:12] Art Bell:  
-No, I think that's what Ed said in a more-
+No, I think that's what Ed said in a more pedestrian-
 
 [02:49:13] Edward A. Dames:  
 No, I disagree.
@@ -2852,13 +2852,19 @@ Hi. Yeah. My name's Claudia, and I'm calling from South Lake Tahoe.
 Hello, Claudia. You're going to have to yell a little bit. You're not used to that.
 
 [03:07:27] Caller 10 (Claudia):  
-Alrighty. I have a couple questions for Ed Dames. I believe that we have an etheric spirit body, an actual body that lives in the unconscious, and he's the one flying around looking for you when you name the target to show you the information that you seek, that you go look. I mean, that you seek. What's your opinion on that? Do you think that that's close?
+Oh. Alrighty. I have a couple questions for Ed Dames. I believe that we have an etheric spirit body, an actual body that lives in the unconscious, and he's the one flying around looking for you when you name the target to show you the information that you seek.
+
+[03:07:45] Art Bell:  
+Mm-hmm.
+
+[03:07:46] Caller 10 (Claudia):  
+That you go look. I mean, that you seek. What's your opinion on that? Do you think that that's close?
 
 [03:07:52] Edward A. Dames:  
 I disagree.
 
 [03:07:52] Caller 10 (Claudia):  
-That it's actually an etheric spirit body?
+That it's actually an etheric spirit body that goes and looks?
 
 [03:07:55] Edward A. Dames:  
 No, I disagree. I think I disagree in terms of remote viewing. In the old days, and in the military unit prior to the development of this tool, this focused high attention management technique that we use, we did use altered states, and in those days, where you lay down in a darkened room, you go into an altered state in a very controlled way. Then it was something like what you're suggesting.
@@ -2975,7 +2981,7 @@ Very, very confusing, and will not allow you to conduct a coherent conversation.
 Is it decent there?
 
 [03:11:31] Art Bell:  
-Yeah, there we go. All right, go ahead.
+Yeah, there you go. All right, go ahead.
 
 [03:11:33] Caller 11 (Rob):  
 All right, now I hear this Doctor Doom stuff, and it's like, all right. Now my question to you guys is: you guys talk about the 2000 thing and how these solar flares and all this is going to happen, or like you know something's going to happen of great magnitude, right?
@@ -3143,7 +3149,7 @@ Oh, good.
 I ordered the-
 
 [03:16:44] Edward A. Dames:  
-That will help me hollow out my volcano here.
+Good, that'll help me hollow out my volcano here.
 
 [03:16:49] Caller 13 (Jeff):  
 I sure hope so. I got the intro tape a long time ago, and then I ordered the- real easy on your website. Ordered the full set, and I got that not too long ago. I haven't really had time to spend. I guess I will now.

@@ -233,7 +233,13 @@ Well, there is a website that has some of my artwork on it that I can give you t
 Please, yeah, we'll get a link up right away. Go ahead.
 
 [00:33:31] Mark McCandlish:  
-Well, the address for that is the company is called Air Art Northwest. They sell aviation art, right? You know, aviation prints. I do private commissions, all that kind of stuff.
+Well, the address for that is the company is called Air Art Northwest. They sell aviation art.
+
+[00:33:39] Art Bell:  
+Right.
+
+[00:33:41] Mark McCandlish:  
+You know, aviation prints. I do private commissions, all that kind of stuff.
 
 [00:33:44] Art Bell:  
 Right.
@@ -449,7 +455,13 @@ and that has been referred to as a curvature or a compression of space time. Now
 Yes.
 
 [00:49:37] Mark McCandlish:  
-Well, imagine then that if you could stretch that same chunk of space time and you could pull it way over to another spot on the same surface and make it touch down. Essentially, the tube or the inside of this material that you have then diagrammatically pulled over and made contact with the same grid that is representative of what would be called a wormhole. Now, in this case, what you're doing is you're taking a type of energy that is being broadcast in the form of a focused beam, right? You are, and it can be focused, uni- or omnidirectional in all directions at the same time. But it is wherever the interference pattern of those two independent beams come together that it actually unleashes the full amount of the force that was pumped into the two individual broadcasters.
+Well, imagine then that if you could stretch that same chunk of space time and you could pull it way over to another spot on the same surface and make it touch down. Essentially, the tube or the inside of this material that you have then diagrammatically pulled over and made contact with the same grid that is representative of what would be called a wormhole. Now, in this case, what you're doing is you're taking a type of energy that is being broadcast in the form of a focused beam.
+
+[00:50:17] Art Bell:  
+Right.
+
+[00:50:17] Mark McCandlish:  
+You are, and it can be focused, uni- or omnidirectional in all directions at the same time. But it is wherever the interference pattern of those two independent beams come together that it actually unleashes the full amount of the force that was pumped into the two individual broadcasters.
 
 [00:50:37] Art Bell:  
 Have you ever seen, Mark, the video from STS-50?
@@ -542,7 +554,19 @@ Mark, there have been several Western power failures where the entire grid went 
 I would say so. I would say that it is, and you're right. You're absolutely right. In fact, the only difference between the more recent power failures and the one that occurred back in, I think it was 1967, the power plant from Niagara was that the grid system wasn't quite as effective on the Eastern Seaboard, and what happened was that many of the systems that did remain online became overloaded, and as a consequence, shut down and you know redirected the power requirements to other members in the grid, and they in turn became overloaded. So the whole system began to collapse upon itself like a house of cards. But the system, the failures. I believe there was a major power failure about two years ago that ran right through our general area here, and I don't think that it was power weather related.
 
 [01:01:02] Art Bell:  
-Let me remind you of what went on because I was on the air during that power failure, Mark, and I'll tell you what occurred. There were two reports of what people thought to be large meteorites. Exactly at the moment the power failed. Two, yeah, two of them, and they were seen along the west coast.
+Let me remind you of what went on because I was on the air during that power failure, Mark, and I'll tell you what occurred. There were two reports of what people thought to be large meteorites.
+
+[01:01:16] Mark McCandlish:  
+Mm-hmm.
+
+[01:01:17] Art Bell:  
+Exactly at the moment the power failed.
+
+[01:01:20] Mark McCandlish:  
+Two?
+
+[01:01:20] Art Bell:  
+Yeah, two of them, and they were seen along the west coast.
 
 [01:01:22] Mark McCandlish:  
 Well, that's the key right there. Two independent surges of power that are basically in the process of coming out of hyperspace and joining into what would be called a vector wave, and unleashing that electromagnetic pulse on the local environment.
@@ -731,13 +755,25 @@ And the added pressure of these high heavy duty valve springs would keep the pre
 That's right.
 
 [01:20:49] Mark McCandlish:  
-Onto the material, and because the material, the substrate material, is colder, it basically condenses onto the surface of that material.
+Onto the material, and because the material, the substrate material, is colder, it basically condenses onto the surface of that material. It's, um-
 
 [01:20:57] Art Bell:  
-It's all right. You're gonna begin to lose people. Okay, little bit because you're almost losing me.
+All right. You're gonna begin to lose people a little-
+
+[01:20:59] Mark McCandlish:  
+Okay.
+
+[01:21:00] Art Bell:  
+Little bit because you're almost losing me.
 
 [01:21:02] Mark McCandlish:  
-Well, so anyway, you construct essentially the plates of the capacitor. The different capacitor plates are constructed out of the same kind of magnesium zinc lamination.
+Well-
+
+[01:21:02] Art Bell:  
+So anyway, you construct essentially-
+
+[01:21:06] Mark McCandlish:  
+The plates of the capacitor. The different capacitor plates are constructed out of the same kind of magnesium zinc lamination.
 
 [01:21:15] Art Bell:  
 Let's say you got it all put together. Bottom line here, right? What would you expect to be able to do with regard to when you say out anti gravity? I mean, would you have a small device that would rise into the air magically? Would you have something that you could install into, for better lack of a better word, a saucer type vehicle and actually lift off? What do you practically imagine could be done?
@@ -794,7 +830,13 @@ How much money and time do you need to do it?
 I believe I could do it in less than a year, and I initially felt that I could do it for less than $10,000. But one of the things about the system is that you, and this goes back to the whole Roswell story. Do you remember the story about how they found fiber optics?
 
 [01:25:18] Art Bell:  
-Of course I do. You're going to have to hold on. We're at a break point here. Sorry. Yeah, that's right. Hold on. Mark McCandlish is my guest. We're talking actually about anti-gravity, about building an anti-gravity device soon, on the cheap.
+Of course I do. You're going to have to hold on. We're at a break point here. Sorry.
+
+[01:25:20] Mark McCandlish:  
+Oh, we're already at the top of the hour.
+
+[01:25:22] Art Bell:  
+Yeah, that's right. Hold on. Mark McCandlish is my guest. We're talking actually about anti-gravity, about building an anti-gravity device soon, on the cheap.
 
 [01:26:12] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -869,7 +911,7 @@ Well, it keeps a lot of people employed. All right. What was it, Richard Hoaglan
 Well, of course it is. First-time caller line. You're on the air with Mark McCandlish. Hello.
 
 [01:35:35] Caller 1:  
-Hello.
+Hello, Art.
 
 [01:35:35] Art Bell:  
 Yes, sir. Where are you?
@@ -911,7 +953,13 @@ Yeah, I do. Absolutely.
 Okay, well, that there's no weaseling there.
 
 [01:37:10] Mark McCandlish:  
-If I could kind of elaborate, one of the ways that I tried to test the idea of the U.S. military having acquired so-called alien technology was that once I had been told in 1988 from a personal friend who had actually seen this technology in a hangar at Norton Air Force Base during the course of an air show in which he was in the presence of Senator Alan Cranston and Congressman George E. Brown Jr. Yes, that you know I knew then that obviously we had something that was fairly unique was he was even referred to as an alien reproduction vehicle. So my next step was to try and find people who claimed to be victims of the so-called abduction phenomenon, and without previously telling them what the technology looked like, as far as I was aware,
+If I could kind of elaborate, one of the ways that I tried to test the idea of the U.S. military having acquired so-called alien technology was that once I had been told in 1988 from a personal friend who had actually seen this technology in a hangar at Norton Air Force Base during the course of an air show in which he was in the presence of Senator Alan Cranston and Congressman George E. Brown Jr.
+
+[01:37:37] Art Bell:  
+Yes.
+
+[01:37:38] Mark McCandlish:  
+That, you know, I knew then that obviously we had something that was fairly unique was he was even referred to as an alien reproduction vehicle. So my next step was to try and find people who claimed to be victims of the so-called abduction phenomenon, and without previously telling them what the technology looked like, as far as I was aware,
 
 [01:38:01] Art Bell:  
 Right,
@@ -926,7 +974,13 @@ Indeed.
 It turns out that the military version of this vehicle is a lot more sophisticated than what I'm proposing. I mean, it goes far beyond using a Van de Graaff generator and a couple electric motors and batteries. The military version uses a plutonium dioxide 238 power source, which when you have just enough material below critical mass, the radioactive decay of the material will actually cause a ball, say 11.5 or 12 pounds of this material, to glow red hot, and you can generate steam with that. And when you generate steam, you can drive a turbine, which goes through a transmission, turns the flywheel to stabilize the vehicle, but it also drives a high voltage electrical generator that you then power the Tesla coil with, etc.
 
 [01:39:43] Art Bell:  
-Which again is exactly what you described earlier as what will be anti-gravity. All right, I interviewed Doctor Fred Bell, and I found him to be a fascinating individual. Yes, his claim is that he has built a time machine. Now, his claim further is that he took this machine probably 30 seconds into the future and operated it one time. And I said, Doctor, what was there? What was 30 seconds in the future? And his answer was absolutely nothing. Blackness, a void. Are you familiar with that aspect of Doctor Bell?
+Which again is exactly what you described earlier as what will be anti-gravity. All right, I interviewed Doctor Fred Bell, and I found him to be a fascinating individual.
+
+[01:39:51] Mark McCandlish:  
+He is.
+
+[01:39:52] Art Bell:  
+His claim is that he has built a time machine. Now, his claim further is that he took this machine probably 30 seconds into the future and operated it one time. And I said, Doctor, what was there? What was 30 seconds in the future? And his answer was absolutely nothing. Blackness, a void. Are you familiar with that aspect of Doctor Bell?
 
 [01:40:22] Mark McCandlish:  
 Yes, I. In fact, I listened very intently to that program. In fact, he is in the process of putting the finishing touches on the publication of a new book, and forgive me that I don't know what the title of it will be. But I have seen some of his illustrations depicting the system that he created and described on your program, and there were some remarkable similarities between that and the system that I'm proposing as a flying vehicle. In then,
@@ -1136,7 +1190,13 @@ Ah.
 But let me just tell you this: the most recent issue of NASA technical briefs that has been published describes a system that was developed for the Pasadena Jet Propulsion Laboratory by some scientists working out of Caltech or the California Institute of Technology, and it describes exactly this kind of a system that allows you to use fiber optics and lasers to control other systems, to have sensors that send you data back to your computer or whatever it is you have within the system. And the reason you want to do that is because photons, the very substance of laser light, have no mass. And so when you kill the mass of the vehicle, they're affected, and the control information that you send out when you move your control stick, the information that comes back from the various subsystems in the vehicle, none of that is affected as long as you use laser light or photons as your medium of transferring information from one part of the vehicle to the other.
 
 [02:05:56] Art Bell:  
-There is an absolute relationship between the kind of propulsion system that you're talking about, anti-gravity propulsion, and time travel, they're that's right. They are virtually the same thing, aren't they?
+There is an absolute relationship between the kind of propulsion system that you're talking about, anti-gravity propulsion, and time travel. They're-
+
+[02:06:07] Mark McCandlish:  
+That's right.
+
+[02:06:07] Art Bell:  
+They are virtually the same thing, aren't they?
 
 [02:06:10] Mark McCandlish:  
 Well, in a sense, they are. For anybody who's technically oriented and want wants to track this down, a document that was prepared by a gentleman by the name of Miguel Alcubierre in 1994 was published in Classical Quantum Gravitation, Volume 11, and it basically describes the concept of a warp drive and doing that within the confines of general relativity without violating it. It talks about creating a spacetime bubble around your vehicle where spacetime is expanded behind and compressed ahead of you.
@@ -1718,12 +1778,18 @@ In 1908, in Tunguska, there was a explosion that destroyed 1,000 square miles. I
 Well, as it turns out, there is actually a there was an episode of the program called Sightings, which dealt with that particular subject, and I think they made a pretty good argument for the idea that Tesla had began to lose funding for this power transmission system that he was building at Wardenclyffe, and although it didn't look as though he was going to be able to build it, he was hoping to find investors by making a demonstration of the system. And it is believed that he was trying to transmit a pulse of energy to, I believe it was Admiral Byrd, who was journeying to the North Pole at the time, hoping that this would somehow be witnessed by the expedition. But that the speculation in the article that I've read concerning this and the program that was aired on television suggests that Tesla had his coordinates off, and that this pulse of energy actually came out of hyperspace over Tunguska and basically unleashed all the electrical energy that he'd pumped into it. Now, I have no idea whether it's true or not. I'm not even sure whether it would have been possible. But if you look at this in the same way as that earthquake machine that I described earlier, where you send out a pulse in this case of electricity, and you find that resonant frequency of the earth itself, and then you pick a nodal point somewhere on it, like plucking a particular part of a guitar string, and you hit a particular frequency, you may in fact be able to get physical results at a distant location, and that may have been what happened. But I honestly couldn't tell you. I don't know.
 
 [02:38:55] Art Bell:  
-All right, traffic has eased a little bit, folks, and if you'll go up to my website and go down to the photograph of Mark McCandlish, and click on his name. It will take you to his website, and now you can make it in, or at least until enough of you hear this announcement and go up there and crash it again. East of the Rockies, you're on the air with Mark McCandlish. Hello. Hello. Hello.
+All right, traffic has eased a little bit, folks, and if you'll go up to my website and go down to the photograph of Mark McCandlish, and click on his name. It will take you to his website, and now you can make it in, or at least until enough of you hear this announcement and go up there and crash it again. East of the Rockies, you're on the air with Mark McCandlish. Hello.
 
 [02:39:17] Caller 13 (Carlos):  
-Hello, Mr. Bell.
+Hello?
 
-[02:39:21] Mark McCandlish:  
+[02:39:17] Art Bell:  
+Hello.
+
+[02:39:18] Caller 13 (Carlos):  
+Hello. Mr. Bell?
+
+[02:39:20] Art Bell:  
 Yes.
 
 [02:39:21] Caller 13 (Carlos):  

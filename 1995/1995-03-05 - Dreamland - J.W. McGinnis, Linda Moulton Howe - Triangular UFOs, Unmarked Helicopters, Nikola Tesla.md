@@ -568,7 +568,13 @@ Well, it's the information that isn't normally given out, and it's withheld. I g
 Tell us.
 
 [00:46:05] J.W. McGinnis:  
-Well, I really don't care. I just- I don't have them written down before me, but what I could do is fax them to you, and I'll do that tomorrow.
+Well.
+
+[00:46:06] Art Bell:  
+I really don't care. I'd just soon hear it.
+
+[00:46:07] J.W. McGinnis:  
+I don't have them written down before me, but what I could do is fax them to you, and I'll do that tomorrow.
 
 [00:46:13] Art Bell:  
 Will you please?
@@ -1183,13 +1189,7 @@ Oh, no kidding.
 [01:20:25] J.W. McGinnis:  
 They- they- they will be exciting it. Following that that Project Argus, we had Project Starfish that happened in '62. Again, these experiments and these are American scientists. These people should be concerned about what is going on out there. The Van Allen belt. We're not really sure of everything that it is doing and how it is benefiting us. But to be just unleashing these tremendous bolts of energy in those areas leads you to believe that somebody in the Defense Department or the Energy Department or the government itself is intent at somehow making some grand play where they will somehow be in charge of the communication systems and other systems worldwide that are very reliant. We're talking about energy systems that can be shut down through the magnification of this project. It's a very, very complicated project. It shouldn't be dealt on without, you know, having ample time to get into all of these specifics.
 
-But I am going to tell you that at our conference that will be held in July, we will have a staff of experts here that will be making a presentation about
-
-[01:21:40] Art Bell:  
-HAARP,
-
-[01:21:41] J.W. McGinnis:  
-As well as we are on the forefront of publishing anything about it in our Extraordinary Science magazine, which I said will be out later this month.
+But I am going to tell you that at our conference that will be held in July, we will have a staff of experts here that will be making a presentation about HAARP, as well as we are on the forefront of publishing anything about it in our Extraordinary Science magazine, which I said will be out later this month.
 
 [01:21:49] Art Bell:  
 Okay, does that magazine come to you when you become a member of the Tesla Society, or can you get it without becoming a member?
@@ -1637,7 +1637,7 @@ Yes, all right. Well, that's- in other words, people who are diagnosed as parano
 [01:46:12] J.W. McGinnis:  
 They could very well be a victim of somebody who, you know, through some benign reason would do that. But also, they could be affected by the electrical fields that they're living in on a day-to-day basis could be exacerbating a poor situation. You know, we are electric from stem to toe, and you know we are going to respond to these electrical and magnetic charges.
 
-And I think the first place that ought to be examined is first of all the environment. Are they living in an area where there is an unusual amount of electrical activity? Because that could be affecting them as well as themselves.
+And I think the first place that ought to be examined is first of all the environment. Are they living in an area where there is an unusual amount of electrical activity? Because that could be affecting them as well as anything else.
 
 [01:46:49] Art Bell:  
 That'd be a very interesting study, as a matter of fact. On the wild card line, you're on the air with J.W. McGinnis. Good evening.

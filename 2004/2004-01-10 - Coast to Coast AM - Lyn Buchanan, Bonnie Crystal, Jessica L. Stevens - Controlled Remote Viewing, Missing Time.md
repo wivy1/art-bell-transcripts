@@ -242,16 +242,40 @@ I can tell you how to go there.
 Well, send me an email.
 
 [00:23:20] Caller 1:  
-Okay, I sent you one of the fast things anyway.
+Okay.
+
+[00:23:21] Art Bell:  
+All right.
+
+[00:23:21] Caller 1:  
+I sent you one of the fast things anyway.
 
 [00:23:24] Art Bell:  
-A Fast Blast. Yeah. All right. Well, is it in there? Is the URL in there?
+A Fast Blast.
+
+[00:23:25] Caller 1:  
+Yeah.
+
+[00:23:26] Art Bell:  
+All right. Well, is it in there? Is the URL in there?
 
 [00:23:28] Caller 1:  
-No, I don't know how to do that on my computer.
+No, I don't know how to do that on my computer. But, um-
 
 [00:23:32] Art Bell:  
-Oh. Okay. Well, all you have to do is right click and hit copy, and then go to Fast Blast or anywhere else and right click again and hit paste, and boom, it'll appear.
+Oh.
+
+[00:23:34] Caller 1:  
+Anyway-
+
+[00:23:34] Art Bell:  
+Okay.
+
+[00:23:35] Caller 1:  
+But I-
+
+[00:23:35] Art Bell:  
+Well, all you have to do is right click and hit copy, and then go to Fast Blast or anywhere else and right click again and hit paste, and boom, it'll appear.
 
 [00:23:46] Caller 1:  
 Okay.
@@ -2189,10 +2213,10 @@ Oh, no kidding!
 It's really a valid question, but you can tell her that
 
 [02:26:32] Art Bell:  
-This will bring many to the program.
+This will bring many to the program, Lyn.
 
-[02:26:35] Lyn Buchanan:  
-Lead, I might say, darn it at this point. But you know, like I said before, we tended not to get anything we weren't tasked with. Somehow, they never saw fit to task us with things like that. You know?
+[02:26:38] Lyn Buchanan:  
+I might say, darn it at this point. But you know, like I said before, we tended not to get anything we weren't tasked with. Somehow, they never saw fit to task us with things like that. You know?
 
 [02:26:52] Art Bell:  
 Yeah, I know. But if you were making up the list, I mean, now knowing, I guess, hearing your laugh, that that certainly is indeed possible. Wow.
@@ -2213,7 +2237,19 @@ Yes.
 And if that's the way you want to spend your time, then I guess you could say you know, for entertainment purposes only. Yours.
 
 [02:28:06] Art Bell:  
-Well, you could. This will bring many. Well, you can stop right there. I mean,
+Well, you could.
+
+[02:28:08] Lyn Buchanan:  
+But, uh-
+
+[02:28:09] Art Bell:  
+This will bring many.
+
+[02:28:09] Lyn Buchanan:  
+You know.
+
+[02:28:11] Art Bell:  
+Well, you can stop right there. I mean,
 
 [02:28:13] Lyn Buchanan:  
 Sure.
@@ -2234,7 +2270,19 @@ Hello.
 Hello.
 
 [02:28:38] Caller 11 (James):  
-Hey, Mr. Art. This is James. I do a line run from Colton to State Line, Nevada, and back every night, and I get a chance to listen to you. All right. The weekends, yes, sir. Mr. Noory on the weekdays,
+Hey, Mr. Art. This is James. I do a line run from Colton to State Line, Nevada, and back every night, and I get a chance to listen to you-
+
+[02:28:46] Art Bell:  
+All right.
+
+[02:28:46] Caller 11 (James):  
+The weekends and-
+
+[02:28:47] Art Bell:  
+Yes, sir.
+
+[02:28:48] Caller 11 (James):  
+Mr. Noory on the weekdays.
 
 [02:28:49] Art Bell:  
 Yes, sir.
@@ -2357,7 +2405,13 @@ Oh, you do?
 Sure. I see nothing wrong with it. I mean, it provides a good living for my family, and sure, why not?
 
 [02:33:56] Art Bell:  
-Oh, so then is one? They're really going to love this in town? I'm telling. So you're telling me a person could stand in front of, let's say, a machine. Don't care poker machine, one-armed bandit. Yeah, the lemons and the cherries and stuff.
+Oh, so then is one? They're really going to love this in town? I'm telling. So you're telling me a person could stand in front of, let's say, a machine. Don't care poker machine, one-armed bandit.
+
+[02:34:11] Lyn Buchanan:  
+Yeah, let me-
+
+[02:34:12] Art Bell:  
+You know, the lemons and the cherries and stuff?
 
 [02:34:14] Lyn Buchanan:  
 Let me also explain that it's not as easy as it sounds. It's
@@ -2444,10 +2498,28 @@ Automatically it disappeared.
 Yeah, and it will. The more you try to capture it, the further away it seems to get. Second, the experience you had there is could be what Ingo Swann calls spontaneous remote viewing. It happens to you. Once you get good at spontaneous remote viewing, it will happen even when you're not totally in a meditative state. Oh, and so practicing this meditation is a fantastic way to get in touch with yourself, with your inner self, and it's a good practice.
 
 [02:38:13] Art Bell:  
-But isn't it a sort of a general thing, where you're opening your consciousness damn near randomly, sure, as opposed to any direction which would be supplied by a remote viewing or.
+But isn't it a sort of a general thing, where you're opening your consciousness damn near randomly-
+
+[02:38:24] Lyn Buchanan:  
+Sure.
+
+[02:38:24] Art Bell:  
+As opposed to any direction which would be supplied by a-
+
+[02:38:27] Lyn Buchanan:  
+Right.
+
+[02:38:27] Art Bell:  
+Remote viewing or-
 
 [02:38:28] Lyn Buchanan:  
-And he has no control over where he goes. Generally, he will go to familiar places and familiar people, and this happens quite a bit with the spontaneous remote viewing. You have to add controls to this process in order to target some specific place and have control over it. The third thing I wanted to say was that in controlled remote viewing, especially, we sort of build a mini virtual reality, with stress on the reality, and it becomes real to us. And yet, unlike say out-of-body experiences where a part of you goes to the site, and people have actually been witnessed at the site. In the controlled remote viewing, you're building a mini virtual reality where your subconscious supplies you with all the information in visuals, smells, tastes, textures, and all that. And this is one of the reasons why, in controlled remote viewing, you can never be picked up at the site. You can never be noticed there, or even sensed there by dogs or animals or anything, is because you're not going there. This site is coming to you, and so this is the experiences you're having are all very well in line with the process.
+And he has no control over where he goes. Generally, he will go to familiar places and familiar people, and this happens quite a bit with the spontaneous remote viewing. You have to add controls to this process in order to target some specific place and have control over it. The third thing I wanted to say was that in controlled remote viewing, especially, we sort of build a mini virtual reality, with stress on the reality, and it becomes real to us. And yet, unlike say out-of-body experiences where a part of you goes to the site-
+
+[02:39:16] Art Bell:  
+Mm-hmm.
+
+[02:39:16] Lyn Buchanan:  
+And people have actually been witnessed at the site. In the controlled remote viewing, you're building a mini virtual reality where your subconscious supplies you with all the information in visuals, smells, tastes, textures, and all that. And this is one of the reasons why, in controlled remote viewing, you can never be picked up at the site. You can never be noticed there, or even sensed there by dogs or animals or anything, is because you're not going there. This site is coming to you, and so this is the experiences you're having are all very well in line with the process.
 
 [02:40:03] Art Bell:  
 Lyn, I've had a really clear, unmistakable case of precognition in my life. One.

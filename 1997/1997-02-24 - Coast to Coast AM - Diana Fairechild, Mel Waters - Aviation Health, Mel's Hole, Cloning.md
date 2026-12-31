@@ -993,7 +993,19 @@ Naturally.
 And so I got a letter from one pilot, kind of like that. What did he call me? I forget. Anyway, I posted it on the internet. I can read you what I wrote. In spite of the angry tone of your letter to me, I've decided to answer you. I took the liberty of forwarding your letter to another commercial airline pilot. Here's his reply. Mind you, some of my best friends are Delta guys. Still, there are some. Every company has them who should have stayed in the military. If he isn't simply having a bad day, Tom might be one of these. A kinder, gentler soul would have pointed out. And then he goes into how everything I'm saying is true-that the air circulation and blah blah blah-and where the switches are and you know, he just said he backs me up. So I don't know what to say. I'm sorry that the man feels captain feels that way.
 
 [01:07:36] Art Bell:  
-Well, what does he care? He's sitting up there with good air, smoking a cigarette when he wants to. I can't get over that part. Here's somebody who wrote, I have flown to Lagos, Nigeria, twice in the last two years. Both times, without notification, I was sprayed upon arrival. You were talking about pesticide spraying.
+Well, what does he care? He's sitting up there with good air, smoking a cigarette when he wants to. I can't get over that part. Here's somebody who wrote, I have flown to Lagos, Nigeria-
+
+[01:07:49] Diana Fairechild:  
+Yes.
+
+[01:07:49] Art Bell:  
+Twice in the last two years. Both times, without notification, I was sprayed upon arrival.
+
+[01:07:56] Diana Fairechild:  
+Yes.
+
+[01:07:56] Art Bell:  
+You were talking about pesticide spraying?
 
 [01:07:58] Diana Fairechild:  
 Yes.
@@ -1078,17 +1090,23 @@ Yeah. Absolutely. Absolutely.
 [01:10:42] Diana Fairechild:  
 And a lot of them now. A lot of the airlines. You see, before they used to have, really prepare the cabin. You know, have the auxiliary power unit, the ground air conditioning on for hours before passengers would load. And now that's another cutback where they just kind of put it on at the last minute, so the plane really isn't all that fresh when you get on. And then they don't use all the air conditioning because they're using all the engine power for takeoff. So during that time, from the time that the plane disengages the umbilical of the air conditioning, the auxiliary power unit, which is usually either a private truck or inside the terminal itself in the newer airport. From once it disengages from that until you're up in the air, there's really not much fresh air.
 
-[01:11:35] Art Bell:  
-Wildcard line, you're on the air with Diana Fairechild on Kauai. Hello.
+[01:11:36] Art Bell:  
+Mm-hmm. Wildcard line, you're on the air with Diana Fairechild on Kauai. Hello.
 
 [01:11:42] Caller 5 (Charlotte):  
-Yes, this is Charlotte, and she answered most of the question that was on my mind.
+Yes, this is Charlotte.
+
+[01:11:45] Diana Fairechild:  
+Hi, Charlotte.
+
+[01:11:45] Caller 5 (Charlotte):  
+And she answered most of the question that was on my mind.
 
 [01:11:48] Art Bell:  
-All right, where are you?
+All right, where are you, hon?
 
 [01:11:48] Caller 5 (Charlotte):  
-Also, I have another question.
+But I also, I have one other question.
 
 [01:11:50] Art Bell:  
 All right, where are you located?
@@ -2144,7 +2162,7 @@ Just that. You know, just after beginning to explore this thing here, you know, 
 Well, I would say a resurrected dog would be pretty good.
 
 [02:09:15] Mel Waters:  
-Yeah, I would. It- the- it, you know, it just becomes more and more mysterious. I have no way of understanding it.
+Yeah, I would. It- the- it, you know, it just becomes more and more mysterious. I have no way of understanding any of-
 
 [02:09:25] Art Bell:  
 I would say a darker than dark beam that seems to go straight up into the sky would be pretty strange.
@@ -2696,7 +2714,7 @@ And so there's one in Revelation that talks about there's- they were looking all
 All right, Mel, are you a religious person?
 
 [02:30:51] Mel Waters:  
-I wouldn't categorize myself as a religious person, you know.
+I wouldn't categorize myself as a religious person, you know, I'm-
 
 [02:30:56] Art Bell:  
 So then, you don't necessarily feel there's any religious significance to the hole?
@@ -2978,7 +2996,13 @@ And I guess you don't know.
 I'm going to think about it. I'm going to, you know, I'm going to think about it. I'm going to call the realtor tomorrow for one and ask him. I would prefer not to talk to him, but talk to someone. You know.
 
 [02:46:41] Art Bell:  
-I would ask him too. Who is making the offer? You have- you- they have to tell you who's making the offer.
+I would ask him too. Who is making the offer? You have- you- they have-
+
+[02:46:45] Mel Waters:  
+Yeah.
+
+[02:46:45] Art Bell:  
+To tell you who's making the offer.
 
 [02:46:45] Mel Waters:  
 Sure. Well, you see, this property is not for sale. I mean, I don't have a listing out there.

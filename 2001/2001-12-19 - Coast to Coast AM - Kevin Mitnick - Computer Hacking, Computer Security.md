@@ -206,13 +206,31 @@ They're public in the sense that there's a new book on the market that he has wr
 Okay, so say the name. I don't care.
 
 [00:26:29] Caller 3:  
-Okay, his name's Dr. Daniel G. Amen, and he wrote at Amen Clinic over in Sacramento. And he wrote a book about what? Images into the Mind.
+Okay, his name's Dr. Daniel G. Amen-
+
+[00:26:33] Art Bell:  
+And he wrote, he wrote-
+
+[00:26:33] Caller 3:  
+Of Amen Clinic over in Sacramento.
+
+[00:26:36] Art Bell:  
+And he wrote a book about what?
+
+[00:26:37] Caller 3:  
+Images into the Mind. Have you heard-
 
 [00:26:39] Art Bell:  
 Images what?
 
 [00:26:42] Caller 3:  
-Images into the Mind. Okay. And I know for at least a decade, probably 15 years, he's been researching a lot of this sort of thing by using what's called a single photon emitted computed tomography machine, and it literally tracks the electrical waves that travel through the brain, cell by cell, synapse by synapse, in real time, like moving pictures, as opposed to MRIs that take still pictures. Okay, and he's applied this in a lot of different unique ways, and he was for a long time, I think, considered experimental. But-
+Images into the Mind.
+
+[00:26:43] Art Bell:  
+Okay.
+
+[00:26:44] Caller 3:  
+And I know for at least a decade, probably 15 years, he's been researching a lot of this sort of thing by using what's called a single photon emitted computed tomography machine, and it literally tracks the electrical waves that travel through the brain, cell by cell, synapse by synapse, in real time, like moving pictures, as opposed to MRIs that take still pictures. Okay, and he's applied this in a lot of different unique ways, and he was for a long time, I think, considered experimental. But-
 
 [00:27:21] Art Bell:  
 What's- Yeah, but what's the bottom line? I mean,
@@ -230,10 +248,22 @@ But I'll mention one last thing. I noticed, and this goes back to May 21st. On t
 Yes.
 
 [00:27:53] Caller 3:  
-And the cover story said "Evil: What Makes People Go Wrong." Yeah. And they quoted this Dr. Amen in this book. Obviously, Newsweek considered him probably one of the best minds on the subject.
+And the cover story said "Evil: What Makes People Go Wrong."
+
+[00:27:58] Art Bell:  
+Yeah.
+
+[00:27:58] Caller 3:  
+And they quoted this Dr. Amen in this book. Obviously, Newsweek considered him probably one of the best minds on the subject.
 
 [00:28:07] Art Bell:  
-Okay. Sold. Sold. Absolutely sold. I mean, get me some information on the fellow. The best way I know a lot of people want guests on who think are going to be very good on one subject or another. He sounds very good. Well, get us some info we can track. Publishers, names of books-that's good. Any phone numbers you might have, even in the beginning contact, that's good. Any leads you can give us, that's good. And then happy to track somebody down, particularly on this subject. But as far as I know, in one of the best medical surgical facilities in the United States, this woman's brain was dead. No firing of their neurons. We were just talking about no communication between from cell to cell. Nothing, zero, flatline. Just like when you turn off the power on your computer, gone, history. No electrons moving. Now, if that doesn't go a hell of a long way toward proving that there is some sort of consciousness continuation after physical death, and then I don't know what does. East of the Rockies, you're on the air. Hello. Hello. Hello. Yes, sir. You're on the air.
+Okay. Sold. Sold. Absolutely sold. I mean, get me some information on the fellow. The best way I know a lot of people want guests on who think are going to be very good on one subject or another. He sounds very good. Well, get us some info we can track. Publishers, names of books-that's good. Any phone numbers you might have, even in the beginning contact, that's good. Any leads you can give us, that's good. And then happy to track somebody down, particularly on this subject. But as far as I know, in one of the best medical surgical facilities in the United States, this woman's brain was dead. No firing of their neurons. We were just talking about no communication between from cell to cell. Nothing, zero, flatline. Just like when you turn off the power on your computer, gone, history. No electrons moving. Now, if that doesn't go a hell of a long way toward proving that there is some sort of consciousness continuation after physical death, and then I don't know what does. East of the Rockies, you're on the air. Hello. Hello?
+
+[00:29:23] Caller 4:  
+Hello?
+
+[00:29:24] Art Bell:  
+Yes, sir. You're on the air.
 
 [00:29:25] Caller 4:  
 Yeah. Okay. Well, first off, I wanted to say I've been listening to you since September 11th, and I've had friends tell me I need to listen. And ever since then, if there's a radio around and I can control it, it's you.
@@ -548,7 +578,13 @@ Yeah, it was strange because as soon as I agreed to some of the government's dem
 Solitary confinement. We'll get to that in a moment. How many times were you actually arrested?
 
 [00:52:49] Kevin Mitnick:  
-I would say I think about four to five. I was arrested when it was yes. I was arrested when I was, you know, I kind of made a career out of computer hacking, if you will.
+I would say I think about four to five. I was arrested when I was-
+
+[00:52:53] Art Bell:  
+Four- really?
+
+[00:52:54] Kevin Mitnick:  
+Yes. I was arrested when I was, you know, I kind of made a career out of computer hacking, if you will.
 
 [00:52:59] Art Bell:  
 Well, what was your first arrest?
@@ -599,7 +635,13 @@ Oh yes.
 And they so I was like their I was their number one suspect and also there was another person that was involved in our group if you will that knew about this and I believe they called up Pacific Bell Security and told them.
 
 [00:55:25] Art Bell:  
-I've interviewed Captain Crunch, you know, I. John Draper. Yeah, John's friend and. You know there is a sort of a little bit of truth to the whistle thing as he proved there is a tone or there was a tone
+Now I've interviewed Captain Crunch, you know, I've-
+
+[00:55:28] Kevin Mitnick:  
+John Draper, yeah.
+
+[00:55:29] Art Bell:  
+Yeah, John's friend, and you know there is a sort of a little bit of truth to the whistle thing as he proved there is a tone or there was a tone
 
 [00:55:42] Kevin Mitnick:  
 2600 hertz
@@ -677,10 +719,28 @@ And you didn't.
 And I didn't. And I never.
 
 [01:00:57] Art Bell:  
-How long were you in jail? Five years. Five years. Five years.
+How long were you in jail? Five years?
+
+[01:00:58] Kevin Mitnick:  
+Five years.
+
+[01:00:58] Art Bell:  
+Five years.
 
 [01:00:59] Kevin Mitnick:  
-Yeah, the government never alleged that I intended to profit, that I intentionally tried to cause harm by crashing computer systems or erasing data. Right. Right. Right. My and that's not to say that what I did do was you know okay, but I was treated as you know. There's been a lot of other malicious type hacking.
+Yeah, the government never alleged that I intended to profit, that I intentionally tried to cause harm by crashing computer systems
+
+[01:01:07] Art Bell:  
+Right, right, right.
+
+[01:01:08] Kevin Mitnick:  
+Or erasing data.
+
+[01:01:09] Art Bell:  
+Right.
+
+[01:01:09] Kevin Mitnick:  
+My- and that's not to say that what I did do was you know okay, but I was treated as you know. There's been a lot of other malicious type hacking.
 
 [01:01:20] Art Bell:  
 Yeah, but they claimed you did $80 million in damage. Well, $80 million.
@@ -839,10 +899,16 @@ I certainly wasn't. All right, you were a hacker. A lot of people argue about wh
 Well, to me, a hacker is not really a person. It's really a skill set. It's a way of thinking, like out of the box thinking, and the term originally, I guess, was coined back in the '60s era with MIT people that were computer enthusiasts. That you have a back then, you know, computers were much more expensive. You didn't have as much memory, or and all the technical innovations we have today. So, computer programs, you know, one of the things like a hacker would do is try to write a program that would be more efficient than another, or do things that the hardware wasn't intended to do. I guess a good analogy would be is if you're if you like tinkering with cars and you're a car enthusiast and you're able to rebuild the engine or get more performance out of that engine by some, you know, by doing something that wasn't meant to be done, that's what I call hacking. That's my definition, and I think it's an accepted definition by others. And then I also include in hacking is thinking and getting around obstacles, you know, circumventing computer security measures, not to cause harm or to profit, but it's kind of like you know, a lot of hackers that I know,
 
 [01:14:46] Art Bell:  
-Kevin, yes, for fun,
+Kevin?
+
+[01:14:46] Kevin Mitnick:  
+Are also- yes?
+
+[01:14:47] Art Bell:  
+For fun?
 
 [01:14:48] Kevin Mitnick:  
-Yes,
+Yes.
 
 [01:14:49] Art Bell:  
 Yeah, for fun, and for the feeling of accomplishment and fun of and beating them, right?
@@ -2414,13 +2480,13 @@ Well, I'd say basically, look, you know, my hacking careers in the past. I want 
 Kevin is going to the light.
 
 [02:43:30] Kevin Mitnick:  
-Exactly. All right.
+Exactly.
 
-[02:43:32] Art Bell:  
-East of the Rockies, you're on the air with Kevin Mitnick. Hi.
+[02:43:30] Art Bell:  
+Yeah, all right. East of the Rockies, you're on the air with Kevin Mitnick. Hi.
 
 [02:43:34] Caller 15 (Joe):  
-Hi, Art. To talk to you in a long time. Glad to have you back. Hi, Kevin. How are you?
+Hi, Art. Haven't talked to you in a long time. Glad to have you back. Hi, Kevin. How are you?
 
 [02:43:37] Kevin Mitnick:  
 Hi. Good. Good morning.

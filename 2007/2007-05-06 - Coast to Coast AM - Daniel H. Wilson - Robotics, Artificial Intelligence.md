@@ -568,13 +568,37 @@ Well, so artificial intelligence is just a field of research. If you're gonna, i
 It is the crudest form, I suppose, of the beginning of AI. And in future years, they expect to get to the point where cars will drive themselves, and you'll be nothing but a passenger, right?
 
 [00:52:13] Daniel H. Wilson:  
-Yeah. Well, you know, we're first of all, I wouldn't say that's that it's the crudest form of AI because it gets much cruder. But we've already got unmanned ground vehicles, so these are called UGVs, and I don't know if you remember, yeah, out in Nevada, I think it was in 2005. They had the DARPA Grand Challenge.
+Yeah. Well, you know, we're first of all, I wouldn't say that's that it's the crudest form of AI, because-
+
+[00:52:19] Art Bell:  
+Oh, it's not?
+
+[00:52:19] Daniel H. Wilson:  
+It gets much cruder.
+
+[00:52:21] Art Bell:  
+Okay.
+
+[00:52:22] Daniel H. Wilson:  
+But we've already got unmanned ground vehicles, so these are called UGVs, and I don't know if you remember, yeah, out in Nevada, I think it was in 2005. They had the DARPA Grand Challenge.
 
 [00:52:35] Art Bell:  
 Yes, and it didn't go that well, did it?
 
 [00:52:37] Daniel H. Wilson:  
-The first one did not go that well. The top car was actually from Carnegie Mellon, and it made it about 7 miles before it high ended on a rock and broke an axle. The next year, after 12 months, I think at least five cars finished. They were actually passing each other. They, I think the head car, the winner was from Stanford. I should mention that the guys behind the head car had just left Carnegie Mellon to go to Stanford, so a little pride there. Okay. But anyway, Stanford beat us out. It was humiliating, and their car it was just a modified Volkswagen Touareg, and cars these days are so drive-by-wire, which they're just controlled by a computer that's sitting inside the car that can actually brake and accelerate and do all these other things as different as part of different safety features. The car could actually they just tapped right into that. They just tapped right into the computer and then they put a bunch of sensors on the car, and it went 130 miles in something I forget, you know, like 10 hours or something like that, and had an average speed of 30 or 40. But this is over just rough terrain. There were cliffs, really amazing. And next year, or actually later this year, they're kicking up the stakes, and now they're not going to be racing out in the empty desert where there you know no humans were allowed anywhere near these cars, right?
+The first one did not go that well. The top car was actually from Carnegie Mellon, and it made it about 7 miles before it high ended on a rock and broke an axle.
+
+[00:52:47] Art Bell:  
+Ah.
+
+[00:52:47] Daniel H. Wilson:  
+The next year, after 12 months, I think at least five cars finished. They were actually passing each other. They, I think the head car, the winner was from Stanford. I should mention that the guys behind the head car had just left Carnegie Mellon to go to Stanford, so a little pride there.
+
+[00:53:06] Art Bell:  
+Okay.
+
+[00:53:06] Daniel H. Wilson:  
+But anyway, Stanford beat us out. It was humiliating, and their car it was just a modified Volkswagen Touareg, and cars these days are so drive-by-wire, which they're just controlled by a computer that's sitting inside the car that can actually brake and accelerate and do all these other things as different as part of different safety features. The car could actually they just tapped right into that. They just tapped right into the computer and then they put a bunch of sensors on the car, and it went 130 miles in something I forget, you know, like 10 hours or something like that, and had an average speed of 30 or 40. But this is over just rough terrain. There were cliffs, really amazing. And next year, or actually later this year, they're kicking up the stakes, and now they're not going to be racing out in the empty desert where there you know no humans were allowed anywhere near these cars, right?
 
 [00:54:01] Art Bell:  
 Sure, sure.
@@ -674,7 +698,13 @@ Yeah, well, those are questions that are being asked right now by a lot of peopl
 Yes.
 
 [01:01:42] Daniel H. Wilson:  
-And so, what the latest is, what I've just read, is that one way to get around this, because you cannot, basically, it's agreed that you cannot have a machine that's going to not have a human in the loop. There always has to be a person welded to the machine that to give it the go-ahead to actually use any lethal force, because actually discrimination is really that's a key part of law of armed conflict. Any weapon has to be able to discriminate. You have to be able to target what you're after. You can't just drop something that's going to, you know, kill everybody and have all this collateral damage. You know, right? That's a huge strike against it. So instead of, but what they're trying to get away from is actually having to have a person there all the time because these things are obviously much more efficient if there's nobody, you know, watching the trigger.
+And so, what the latest is, what I've just read, is that one way to get around this, because you cannot, basically, it's agreed that you cannot have a machine that's going to not have a human in the loop. There always has to be a person welded to the machine that to give it the go-ahead to actually use any lethal force, because actually discrimination is really that's a key part of law of armed conflict. Any weapon has to be able to discriminate. You have to be able to target what you're after. You can't just drop something that's going to, you know, kill everybody and have all this collateral damage, you know.
+
+[01:02:20] Art Bell:  
+Right.
+
+[01:02:21] Daniel H. Wilson:  
+That's a huge strike against it. So instead of, but what they're trying to get away from is actually having to have a person there all the time because these things are obviously much more efficient if there's nobody, you know, watching the trigger.
 
 [01:02:34] Art Bell:  
 There you go.
@@ -934,10 +964,16 @@ Well-
 They've got. I've seen them. I've seen them.
 
 [01:23:11] Daniel H. Wilson:  
-Yeah, you've seen it.
+Yes, you've seen Honda ASIMO.
 
 [01:23:12] Art Bell:  
-The most amazing. Yeah, that's it. Yeah, Japanese are doing it, and I just, I do, I really do wonder why. And if you move over to the American side now, why are we so much against the idea of humanoids?
+The most amazing. Yeah, that's it.
+
+[01:23:14] Daniel H. Wilson:  
+Yeah.
+
+[01:23:15] Art Bell:  
+Japanese are doing it, and I just, I do, I really do wonder why. And if you move over to the American side now, why are we so much against the idea of humanoids?
 
 [01:23:29] Daniel H. Wilson:  
 Well, yes, it's because there's no. Basically, it's because there's no bottom line. We're really driven by robotics research. Is driven a lot by healthcare. You know, how are we going to deal with the baby boomer crisis? So that's where I got all my money, for instance, to do my research. It's driven a lot by DARPA, which that does not necessarily, by the way, mean that whatever you create, if you produce it on DARPA money, that it's going to have a gun attached to it. I mean, these are the- this is the agency that funded the development of the internet, you know, and a lot of other really basic fundamental research.
@@ -1232,10 +1268,22 @@ The problem is again. Well, actually, the problem is that Wendell Moore passed a
 Half an hour is a long time. Half an hour, 30 minutes, long time.
 
 [01:47:22] Daniel H. Wilson:  
-Yeah, I think if you want to see it, it appeared in an Ovaltine commercial. So that was the era for that.
+Yeah, I think if you want to see it, it appeared in an Ovaltine commercial.
+
+[01:47:27] Art Bell:  
+Hmm.
+
+[01:47:28] Daniel H. Wilson:  
+So that was the era for that.
 
 [01:47:31] Art Bell:  
-I see. Now, well, what? Look, how's back when we did all this, and we thought it was coming because we had the science fiction telling us it was. It wasn't moving quickly. We thought it was, but it wasn't. Is it now?
+I see.
+
+[01:47:32] Daniel H. Wilson:  
+Now, you know-
+
+[01:47:32] Art Bell:  
+Well, what? Look, how's- Back when we did all this, and we thought it was coming because we had the science fiction telling us it was. It wasn't moving quickly. We thought it was, but it wasn't. Is it now?
 
 [01:47:48] Daniel H. Wilson:  
 Science is moving faster than ever. Yeah, and I think you know what I look at really is how optimistic are we about science, right? It seemed like in the '50s everything was great. You know, I mean, technology is going to solve every problem you can think of.
@@ -1400,7 +1448,13 @@ Great movie.
 Of course.
 
 [01:57:34] Daniel H. Wilson:  
-It looks like a gremlin, and what it can do that's interesting is it can reliably manipulate a human's position in a room. And the way it does it is, it looks really cute, and if you're standing too far away, it'll kind of squint its eyes and lean forward, and you just naturally, completely naturally, yes, go to it. You step forward because it can't see you, right? But it can. It's manipulating you. Some programmer said, "Let's see that this works." You know, if you step too close, it opens its eyes and it jerks its head back, and you step away. And it's amazing to watch videos of this thing manipulating where people stand, and it's doing it completely through very natural human social interaction.
+It looks like a gremlin, and what it can do that's interesting is it can reliably manipulate a human's position in a room. And the way it does it is, it looks really cute, and if you're standing too far away, it'll kind of squint its eyes and lean forward, and you just naturally, completely naturally-
+
+[01:57:49] Art Bell:  
+Yes, go to it.
+
+[01:57:50] Daniel H. Wilson:  
+You step forward because it can't see you, right? But it can. It's manipulating you. Some programmer said, "Let's see that this works." You know, if you step too close, it opens its eyes and it jerks its head back, and you step away. And it's amazing to watch videos of this thing manipulating where people stand, and it's doing it completely through very natural human social interaction.
 
 [01:58:13] Art Bell:  
 And so, if you take that and you project what could be done, and look at the next 20 years or so, I would imagine you could just about totally manipulate a person.
@@ -1413,7 +1467,13 @@ Hopefully so. All right, we're going to turn this over to the audience. Let them
 
 Here I am. My guest is Dr. Daniel H. Wilson. Now he is an expert in artificial intelligence and robotics. So if you have a question in these areas about what can be done now, what's going to be done shortly, and how you'll handle it, and oh, by the way, I'd love to know how you feel about robot intelligence being outsourced. That one just hit me right between the eyes. I'd love to hear it. So, any questions for Doctor Wilson? Coming up next.
 
-Interesting. I was thinking about unconditional love, Doctor. Just before we go to the phones, I truly believe my cats unconditionally love me. I really do believe that. Now, some of that may be me projecting what I think, based on I don't know their instinctual reactions. So, a lot of it may be me projecting. But I truly believe they love me. So, it couldn't be that hard down the road to produce an artificial intelligence that probably can go past what my cats-the emotion my cats are able to produce-or my, what would be the right word, my projection of that. Yes, so that wouldn't be so hard, would it?
+Interesting. I was thinking about unconditional love, Doctor. Just before we go to the phones, I truly believe my cats unconditionally love me. I really do believe that. Now, some of that may be me projecting what I think, based on I don't know their instinctual reactions. So, a lot of it may be me projecting. But I truly believe they love me. So, it couldn't be that hard down the road to produce an artificial intelligence that probably can go past what my cats-the emotion my cats are able to produce-or my, what would be the right word, my projection of that.
+
+[02:00:10] Daniel H. Wilson:  
+Yes.
+
+[02:00:11] Art Bell:  
+Yes, so that wouldn't be so hard, would it?
 
 [02:00:16] Daniel H. Wilson:  
 Yeah, you know, I think that it's there. You could do it, but I wouldn't over-I wouldn't underestimate how easy it is for the cat to do that. Cats are pretty complicated.
@@ -1605,7 +1665,7 @@ Pardon me.
 I have this feeling that science is going to terribly disappoint you.
 
 [02:13:56] Caller 13 (Harry):  
-Well, you know, and I understand. I respect everybody's opinion, and I'm not a deeply religious man, but I do believe in a God, and I do. I had a mind out of body experience. I died one time, or was I'd had a severe motorcycle accident, and I did experience what I believe is a higher power, and there were things that happened, and I saw and witnessed and repeated that I couldn't have known unless I was out of mind.
+Well, you know, and I understand. I respect everybody's opinion, and I'm not a deeply religious man, but I do believe in a God, and I do. I had a mind out of body experience. I died one time, or was I'd had a severe motorcycle accident, and I did experience what I believe is a higher power, and there were things that happened, and I saw and witnessed and repeated that I couldn't have known unless I was out of my body.
 
 [02:14:19] Art Bell:  
 Well, I don't. I don't think the fact that science will one day equal the human mind.
@@ -1617,7 +1677,13 @@ Oh, okay.
 I don't think that takes anything away from your belief in a higher power at all.
 
 [02:14:28] Caller 13 (Harry):  
-I understand that now. Yeah, nor do I. The comment I wanted to make about a propulsion system: if you were to robotics has a problem with movement, you know, climbing stairs and freedom of movement. Has a propulsion system been developed where you use magnets within the robot, and you work on a grid that is you know able to repel the magnet? If you understand what I'm saying, how you can take a magnet, turn it one way, it attracts; the other way, it repels. And you could have a series of magnets within the robot such that it would provide lift and propulsion just by tilting these magnets. And in the floor, the work area of this robot would be-in the space would have a metallic floor, either a subfloor or a metallic tile, and then there would be a grid within there for coordinates. Is that something-that way you could have a very lightweight robot, it could climb stairs because it would never touch them.
+I understand that now. I misunderstood.
+
+[02:14:29] Daniel H. Wilson:  
+Yeah, nor do I.
+
+[02:14:30] Caller 13 (Harry):  
+The comment I wanted to make about a propulsion system: if you were to robotics has a problem with movement, you know, climbing stairs and freedom of movement. Has a propulsion system been developed where you use magnets within the robot, and you work on a grid that is you know able to repel the magnet? If you understand what I'm saying, how you can take a magnet, turn it one way, it attracts; the other way, it repels. And you could have a series of magnets within the robot such that it would provide lift and propulsion just by tilting these magnets. And in the floor, the work area of this robot would be-in the space would have a metallic floor, either a subfloor or a metallic tile, and then there would be a grid within there for coordinates. Is that something-that way you could have a very lightweight robot, it could climb stairs because it would never touch them.
 
 [02:15:24] Daniel H. Wilson:  
 And you'd have to structure the environment so that you have metal floors.

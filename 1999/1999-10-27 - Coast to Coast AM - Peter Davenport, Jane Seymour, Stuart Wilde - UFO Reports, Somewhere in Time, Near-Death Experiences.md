@@ -650,10 +650,10 @@ Yes.
 And like it withdrew, and the whole energy of the room changed. But in the morning, when I woke up, which is about five, six hours later, I had these two snake bites on my arm.
 
 [01:11:41] Art Bell:  
-Snake bites. Yeah,
+Snake bites.
 
 [01:11:42] Stuart Wilde:  
-They're like two pinpricks, and they were bleeding, and the blood would not coagulate. And I rubbed it off, and it carried on bleeding-not bleeding profusely, but just minutely, you know.
+Yeah, they're like two pinpricks, and they were bleeding, and the blood would not coagulate. And I rubbed it off, and it carried on bleeding-not bleeding profusely, but just minutely, you know.
 
 [01:11:53] Art Bell:  
 Yes.
@@ -2108,7 +2108,7 @@ That hole is right at the center of creation, and if you can stand the spookines
 I have gone all the way through just once. This one time I ended up...
 
 [02:48:20] Stuart Wilde:  
-What was on the other side?
+And what was on the other side?
 
 [02:48:22] Caller 8:  
 It may sound weird, but it was a bar. I landed right in a bar room.
@@ -2117,7 +2117,7 @@ It may sound weird, but it was a bar. I landed right in a bar room.
 A bar room?
 
 [02:48:27] Caller 8:  
-A bar room?
+A bar room.
 
 [02:48:28] Stuart Wilde:  
 Like a pub?
@@ -2222,7 +2222,13 @@ For example, that experience of yours, sir, right?
 Excuse me.
 
 [02:51:01] Stuart Wilde:  
-You know, next time it happens, go with it, because something somewhere is trying to show you that you have a transdimensional personality. You know, a being. You're more than you think you are, and that's really the nature of all of my writings, is to tell people, hey, okay, it's a bit spooky and scary, maybe, but then sometimes sitting still in the same spot, you know, watching a ball game gets spooky and scary as well, because hey, there's a light out there that's trying to get us to learn more about ourselves.
+You know, next time it happens, go with it, because something somewhere is trying to show you-
+
+[02:51:05] Art Bell:  
+Yep.
+
+[02:51:05] Stuart Wilde:  
+That you have a transdimensional personality. You know, a being. You're more than you think you are, and that's really the nature of all of my writings, is to tell people, hey, okay, it's a bit spooky and scary, maybe, but then sometimes sitting still in the same spot, you know, watching a ball game gets spooky and scary as well, because hey, there's a light out there that's trying to get us to learn more about ourselves.
 
 [02:51:29] Caller 9:  
 Right.
@@ -2233,8 +2239,20 @@ But going out that way sometimes is heck scary, but somebody has to go, so might
 [02:51:35] Art Bell:  
 So in other words, go and then come back and talk to us.
 
-[02:51:38] Caller 9:  
-Yep. All right. When it was happening, though, I feel like somebody was standing on my chest and I couldn't breathe.
+[02:51:38] Stuart Wilde:  
+Yep.
+
+[02:51:38] Art Bell:  
+All right.
+
+[02:51:39] Caller 9:  
+When it was happening, though, I feel like somebody was standing on my chest-
+
+[02:51:42] Art Bell:  
+Uh-huh.
+
+[02:51:42] Caller 9:  
+And I couldn't breathe.
 
 [02:51:43] Art Bell:  
 Right. That's it. That's a typical description, frankly. First-time caller line, you're on the air with Stuart Wilde. Hi.

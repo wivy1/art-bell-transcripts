@@ -1316,10 +1316,22 @@ Hello, Art. Can you hear me?
 You sound like you're in a tunnel. So if you're on a computer, get real close to that little spot that is the microphone, and talk into that.
 
 [01:20:20] Caller 5 (Maple):  
-Okay, sorry. I'm actually on a computer setup. Is this looking better?
+Okay, sorry. I'm actually on a computer setup. Is this any better?
 
 [01:20:24] Art Bell:  
-No, it's awful. So, do you have a camera? Are you? Wait a minute. Wait a minute. I'm going to help you out here. Do you have a camera?
+No, it's awful. So,
+
+[01:20:25] Caller 5 (Maple):  
+Right.
+
+[01:20:25] Art Bell:  
+Do you have a camera? Are you- Wait a minute. Wait a minute.
+
+[01:20:28] Caller 5 (Maple):  
+Oh.
+
+[01:20:29] Art Bell:  
+I'm going to help you out here. Do you have a camera?
 
 [01:20:32] Caller 5 (Maple):  
 I do.
@@ -1331,13 +1343,19 @@ You do, and that's the mic you're talking through. So, grab your camera right no
 I'm talking through a Rode NT1, so it actually does sound great when I'm using Adobe Audition, but Skype probably isn't the best. Let me change my input settings here.
 
 [01:20:45] Art Bell:  
-All right. Yes, I'll look forward to that. I'm pretty anal about this, folks. If you can imagine,
+All right. Yes, I'll look forward to that. I'm pretty anal about this, folks. If you-
 
-[01:20:52] Caller 5 (Maple):  
-I'll just try calling you back. Or it's okay.
+[01:20:51] Caller 5 (Maple):  
+I can imagine. I'll just try calling you back, Art. It's okay.
 
 [01:20:54] Art Bell:  
-All right. Yeah. Good. Thank you. I am bad about that. I want to hear good audio. That's the whole point of Skype. And if you're yelling 5 feet away from your computer, or talking 5 feet away from your computer, it sounds just like he sounded. Not good.
+All right. Yeah.
+
+[01:20:55] Caller 5 (Maple):  
+'Kay.
+
+[01:20:55] Art Bell:  
+Good. Thank you. I am bad about that. I want to hear good audio. That's the whole point of Skype. And if you're yelling 5 feet away from your computer, or talking 5 feet away from your computer, it sounds just like he sounded. Not good.
 
 [01:21:12] Debbie Anderson:  
 I will say I have not used Skype until this opportunity presented itself, and it's just amazing.
@@ -2681,13 +2699,19 @@ With what?
 Skype. I have trouble. Never mind. I tried the white light.
 
 [02:16:36] Caller 20 (Marlene):  
-Okay,
+Okay, well-
 
 [02:16:36] Art Bell:  
-It was it was a joke. It fell flat. I'm sorry.
+It was a joke. It fell flat. I'm sorry.
 
 [02:16:39] Caller 20 (Marlene):  
-I don't think I got that one, but yeah, that's right. Debbie, I have a question for you. You had brought up exactly what I was calling about. Is there something that I can do as far as lighting up a white candle, or how can I work with? I feel good about you. I didn't like Blanche when she was on the show, Art. You know?
+I don't think I got that one, but-
+
+[02:16:41] Art Bell:  
+Yeah, that's right.
+
+[02:16:43] Caller 20 (Marlene):  
+Debbie, I have a question for you. You had brought up exactly what I was calling about. Is there something that I can do as far as lighting up a white candle, or how can I work with? I feel good about you. I didn't like Blanche when she was on the show, Art. You know?
 
 [02:17:03] Art Bell:  
 Yeah.
@@ -2732,16 +2756,22 @@ Give out your email address. No, first tell us where are you going to be after t
 I will be right here at my. I can certainly be available by email.
 
 [02:19:11] Art Bell:  
-No, the place, the place you're going. The place
+No, the place, the place. You're going to an after show.
 
 [02:19:13] Debbie Anderson:  
-Washington D.C.
+Oh, the place. Washington D.C.
 
 [02:19:15] Art Bell:  
 No, no, no, no. You're going on an after show show, right?
 
 [02:19:18] Debbie Anderson:  
-Oh, the after show show. Yes, where is that?
+Oh, the after show show.
+
+[02:19:20] Art Bell:  
+Yes.
+
+[02:19:20] Debbie Anderson:  
+Yes, where is that?
 
 [02:19:23] Art Bell:  
 I was asking you.

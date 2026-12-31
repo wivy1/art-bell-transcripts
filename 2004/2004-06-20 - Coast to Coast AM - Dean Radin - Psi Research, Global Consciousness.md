@@ -230,7 +230,7 @@ The year was 1973. This happened 31 years ago. So the trucker that was out there
 
 And way in front of me was this eighteen-wheeler truck. So, and that was in the center lane. So I pulled up, I nailed it, and I just went wham right up to this truck. And I was remembering what my science teacher said in school. He said, if you go up close enough to a truck, you'll find out there's no, there's absolutely no air in behind the back of it, there's no air disturbance. There's a void back there. So I figured I would try it out. So I got directly behind the truck, and sure enough, I was right up to the back of the truck, and there was absolutely no wind back there at all. It was nice and calm. I just heard the sound of the truck, the sound of my motor, and it's a good thing I knew enough about physics to not just pull, you know, right out alongside, you know, get back into the wind. Otherwise, the wind would have knocked me right down, you know, because I was going around 65 miles an hour.
 
-So I slowly backed up from the truck and had all the air pressure get back on me, you know, and then I moved over to the left-hand lane and started to pass the truck. As I get up to the cab of the truck, Art, the truck driver sees my bike and it was so hot, you know, he just leans out and he gives me the arm up. You know, like all right, you know, hot bike and stuff. So I, you know, I gave it back and just at that point, I heard like a shotgun sound go off and I hear boom and then I hear. I look to the back and I my rear wheel is locked and I started to slow up.
+So I slowly backed up from the truck and had all the air pressure get back on me, you know, and then I moved over to the left-hand lane and started to pass the truck. As I get up to the cab of the truck, Art, the truck driver sees my bike and it was so hot, you know, he just leans out and he gives me the arm up. You know, like all right, you know, hot bike and stuff. So I, you know, I gave it back and just at that point, I heard like a shotgun sound go off and I hear boom and then I hear. I look to the back and I- my rear wheel is locked and I started to slow up. And-
 
 [00:19:51] Art Bell:  
 You had what a blowout?
@@ -447,7 +447,13 @@ No, hogwash.
 Monster. A monster plan.
 
 [00:33:03] Art Bell:  
-Oh, oh, oh, give me a break. Come on, give me a break. If the president of the United, come on now. If the president of the United States knew that two buildings in New York and the Pentagon were going to be destroyed or in part destroyed, you think that he would just sit back and do nothing? Do you honestly believe that?
+Oh, oh, oh, give me a break. Come on, give me a break.
+
+[00:33:08] Caller 4:  
+Well-
+
+[00:33:09] Art Bell:  
+If the president of the United- come on now. If the president of the United States knew that two buildings in New York and the Pentagon were going to be destroyed or in part destroyed, you think that he would just sit back and do nothing? Do you honestly believe that?
 
 [00:33:23] Caller 4:  
 I believe that paranoia is reality on a finer scale, Art.
@@ -1606,13 +1612,13 @@ What would happen if you found, I don't know, the, I don't know, the Einstein of
 We would jump for joy.
 
 [01:42:06] Art Bell:  
-Well, yes,
+Well, yes.
 
 [01:42:07] Dean Radin:  
-But the thing is
+But the thing is-
 
-[01:42:09] Art Bell:  
-After you finish jumping.
+[01:42:08] Art Bell:  
+And after you finish jumping.
 
 [01:42:10] Dean Radin:  
 The thing is that the- by the way, PSI only means pounds per square inch.
@@ -2555,7 +2561,13 @@ Right, maybe.
 So let's separate two people and stimulate one, look at their brain, and see whether something happens in the other person's brain.
 
 [02:44:08] Art Bell:  
-Oh, so twins would be ideal. Right. Okay.
+Oh, so twins would be ideal.
+
+[02:44:10] Dean Radin:  
+Right.
+
+[02:44:11] Art Bell:  
+Okay.
 
 [02:44:11] Dean Radin:  
 And then someone's going to look in the literature, and they're going to find that in 1965, in science, a paper came out in which pairs of identical twins were in fact tested to see if their brains were entangled. And the way they would do it is, they would have the two twins separated. They'd have one of the twins close their eyes, which would create increased alpha rhythm in that person's brain.
@@ -2593,7 +2605,13 @@ My guess is that what it would feel like is that at times I would lose my sense 
 When somebody is under crisis, the amount of information that transfers is incredible. It's like veridical information. You feel what the other person's feeling, and you see what they're seeing, and the whole thing. So, I think at some point we might figure out ways of entangling people. Or actually, it's not so much that we entangle them. It's that people are already entangled. We are already entangled with everything.
 
 [02:47:51] Art Bell:  
-Yes, but if you could produce, as is being done now at I guess quantum level, if you could really produce entangled brains, boy, talk about tickling the tail. I yeah yeah. Well, that's incredible to think about.
+Yes, but if you could produce, as is being done now at I guess quantum level, if you could really produce entangled brains, boy, talk about tickling the tail. Ay yi yi.
+
+[02:48:05] Dean Radin:  
+Well-
+
+[02:48:05] Art Bell:  
+That's incredible to think about.
 
 [02:48:07] Dean Radin:  
 Yeah, I think it is not only going to happen. I think it's inevitable, and there will be a whole new set of questions that arise. But no different than I mean, there are questions now about should we use stem cells?

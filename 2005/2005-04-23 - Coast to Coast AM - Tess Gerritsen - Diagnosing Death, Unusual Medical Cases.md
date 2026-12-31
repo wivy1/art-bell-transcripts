@@ -393,7 +393,7 @@ Yes, Noory.
 Yes, and Oscar calls in and says that she's possessed and she does different voices. I've never heard it. I was just inviting Oscar on the air to call in and just give us an example. I'm dying to hear this.
 
 [00:38:40] Art Bell:  
-I see. All right.
+I see. All right. Well-
 
 [00:38:41] Caller 8:  
 They say it's real.
@@ -504,7 +504,7 @@ And you know, to make a long story short, here I've busted in there a couple of 
 What do you mean you busted in there?
 
 [00:41:03] Caller 9 (David):  
-I mean, it's been secluded. This is it's a very interesting story. I'm making it as fast as I can here.
+Well, I mean, it's been secluded. See, this is- it's a very interesting story. I'm making it as fast as I can here.
 
 [00:41:09] Art Bell:  
 You didn't break in, did you? I mean, it sounds like you broke in.
@@ -528,7 +528,13 @@ Yeah, that's what's happened. Well,
 I see.
 
 [00:41:25] Caller 9 (David):  
-My question is simply with what's going on, you know, in present days with terrorism and all. Do you think that bomb shelters, fallout shelters? You know, I've done a lot of research on the internet, and there are a lot of ones that have, you know, in contrast to this one, have been restored to their historic value, which is just amazing. I appreciate that very much. But do you think that we would ever go back to a situation where you know it was just a couple or three years ago where we were being asked to buy duct tape and tarp, you know, or whatever drop cloth to.
+My question is simply with what's going on, you know, in present days with terrorism and all. Do you think that bomb shelters, fallout shelters? You know, I've done a lot of research on the internet, and there are a lot of ones that have, you know, in contrast to this one, have been restored to their historic value, which is just amazing. I appreciate that very much. But do you think that we would ever go back to a situation where you know it was just a couple or three years ago where we were being asked to buy duct tape and-
+
+[00:42:02] Art Bell:  
+Oh, yes.
+
+[00:42:03] Caller 9 (David):  
+Tarp, you know, or whatever drop cloth to-
 
 [00:42:06] Art Bell:  
 Well, all right. Let me say this: I think that yesterday's bomb shelter, designed to withstand not, of course, not a direct nuclear strike, but something fairly regional, that that bomb shelter could reasonably be converted into some sort of biological shelter now, and would be more effective as such. Which is another way of telling you that I think the attack upon us will come, and when it comes, it will be biological in nature, not nuclear. As a matter of fact, that's something we're going to talk about with our guest coming up shortly. She's Doctor Tess Gerritsen, and I'm telling you right now, if you've never heard Tess, you're in for a real treat. There's nobody like Tess Gerritsen on the planet, really. She's a doctor, but it's a big but. But she's into the weird, the strange, the unusual. She's written any number of books. It comes to her. In fact, as you listen to the interview, you will understand clearly and quickly how she's able to write these kinds of books.
@@ -740,7 +746,13 @@ Oh, I don't think you have to worry too much about that because as soon as your 
 How fast?
 
 [00:56:42] Tess Gerritsen:  
-Well, you know what? If you were to interrupt circulation to your brain, you would probably faint within 15 to 20 seconds. So, stopping the heart is the same thing. You're not getting any circulation into the brain. The brain is a big, big consumer of energy of the body's energy, and it really requires constant blood flow to stay conscious.
+Well, you know what? If you were to interrupt circulation to your brain-
+
+[00:56:47] Art Bell:  
+Yes.
+
+[00:56:47] Tess Gerritsen:  
+You would probably faint within 15 to 20 seconds. So, stopping the heart is the same thing. You're not getting any circulation into the brain. The brain is a big, big consumer of energy of the body's energy, and it really requires constant blood flow to stay conscious.
 
 [00:57:03] Art Bell:  
 So we're really, really, really sure that people who have just died aren't hearing some few little things around them and have some final flashes of consciousness. We know that, huh?
@@ -821,7 +833,13 @@ Oh, I wonder if ever at a wake -
 They wake up.
 
 [01:00:11] Art Bell:  
-Yes, exactly. It did happen.
+Yes, exactly.
+
+[01:00:12] Tess Gerritsen:  
+It happen-
+
+[01:00:13] Art Bell:  
+It did happen.
 
 [01:00:14] Tess Gerritsen:  
 It has happened. I mean, I can just recite case after cases. There was first of all, nursing homes are notorious for not being sure their patients are dead. I have a literary agent. When I told her that this was sort of the plot of my next story, she said, "Oh," she says, "in my town this happens all the time."
@@ -1070,7 +1088,7 @@ There'd be no strokes. I imagine that if you have the gene, for instance, for Al
 Right, but if not,
 
 [01:15:01] Tess Gerritsen:  
-But if not, see that that is something that we haven't tried, and you know somebody ought to do that with mice brains. That would be interesting, wouldn't it?
+But if not? Gee, that is something that we haven't tried, and you know somebody ought to do that with mice brains. That would be interesting, wouldn't it?
 
 [01:15:08] Art Bell:  
 Well, sure. I wonder if they have, and if they haven't, why haven't they? Because after all, all we are really is our brains, I think, and it may be that once we know enough about the brain, we could even give it artificial eyes, artificial ears, artificial stimuli of varying sorts.
@@ -1272,6 +1290,9 @@ Sometimes they can.
 
 [01:24:25] Art Bell:  
 Because sometimes they can, and - but at times when they're in deep anesthetic anesthesia, you know, really deep, how can that happen? How - what explains that?
+
+[01:24:39] Tess Gerritsen:  
+Um-
 
 [01:24:39] Art Bell:  
 With it perhaps even so deep as to have their heart stopped and to be able to explain what was said or done.
@@ -1724,7 +1745,13 @@ I note that you have noted that they've got Tyrannosaurus rex soft tissue, which
 Right, amazing that the corpse had been encased in some kind of rock, and when they dug it up, they couldn't fit it onto the helicopter, and so they had to cut the thigh bone, you know, in half to get it onto the helicopter. And when they got it to its destination, one of the archaeologists there noticed that there seemed to be some kind of soft tissue in there, and she took it out, and you could actually see blood vessels. You could see blood cells.
 
 [01:54:47] Art Bell:  
-God, that means DNA. But that means DNA.
+God, that means DN-
+
+[01:54:48] Tess Gerritsen:  
+Which is amazing.
+
+[01:54:49] Art Bell:  
+But that means DNA, right?
 
 [01:54:52] Tess Gerritsen:  
 Well, they're hoping. They're hoping they can get DNA. I'm not sure they have yet. But one thing they did say was that there was something about the blood cells that reminded them very much of blood cells from birds.
@@ -1775,10 +1802,10 @@ Free will. So that's what caused the dinosaurs to die.
 Well, if you can think of a rock having a free will, no. Well, I don't know that that says anything about that. I mean, free will allows what seem like mistakes. When you say mistakes, what do you mean?
 
 [01:56:50] Tess Gerritsen:  
-I mean, so many species that have gone extinct that clearly were created and then were dead ends and died. And the other question that comes up is why are there so why do we have vestigial organs that we don't need? Isn't that kind of strange that we have an appendix that appears to serve no purpose? It's a little bit like an engineer designing a car with.
+I mean, so many species that have gone extinct that clearly were created and then were dead ends and died. And the other question that comes up is why are there so why do we have vestigial organs that we don't need? Isn't that kind of strange that we have an appendix that appears to serve no purpose? It's a little bit like an engineer designing a car with a rudder.
 
 [01:57:11] Art Bell:  
-Well, yes, yes, that's a very good point. Why I throw it back on you? Why do we have an appendix?
+Well, yes, yes, that's a very good point. Why- I throw it back on you. Why do we have an appendix?
 
 [01:57:18] Tess Gerritsen:  
 It clearly must have had a function sometime, you know, in the past, but it no longer does. It's for the same reason that an ostrich no longer needs its wings.
@@ -2132,7 +2159,13 @@ It would certainly encompass the world quickly, wouldn't it?
 Yes, in one day, right around the world, and that you know that's the other thing that we have to worry about. Even though we have these antibiotics for bacterial infections, everything moves much faster now, so it could move much faster. I know that the UN has really has devoted quite a lot of attention to just paying to just watching for outbreaks in Southeast Asia, which is where we think it will happen. But we have to remember that the Spanish flu, the outbreak started in Kansas, so that was a domestic case of.
 
 [02:20:01] Art Bell:  
-You see, I didn't know that it started in Kansas. Then why didn't they call it the Kansas flu?
+You see, I didn't know that. It started in Kan-
+
+[02:20:03] Tess Gerritsen:  
+Yeah.
+
+[02:20:03] Art Bell:  
+Then why didn't they call it the Kansas flu?
 
 [02:20:05] Tess Gerritsen:  
 Okay, well here is another part of the story that made 1918 a very strange era, because we were at war. There was censorship, and we should. This is a lesson we should learn always: is that the government told the media that you are not to say anything bad about the war, you are not to print anything that will affect the morale of the American public. So that we were not told about these huge numbers of soldiers who were dying. Britain was at war; they were under the same kind of restrictions on their press. The only country that was still neutral that was able to talk about it was a newspaper in Spain. So it was first. It was first reported in the Spanish newspapers, even though it had not started in Spain, and so it got the nickname the Spanish flu.
@@ -2225,10 +2258,10 @@ I wish I could comment, but I didn't read the book.
 Right, but the technology itself, nanotechnology, is something you can comment on if you know anything at all about it. It's kind of I don't know the molecular genes side of the you know of what's being done in medicine.
 
 [02:23:47] Tess Gerritsen:  
-Yeah, I don't know enough about it to say anything about it.
+Yeah, I don't know enough about it to say anything about it. So I-
 
-[02:23:50] Art Bell:  
-Working down it well, maybe you can answer this then. I know you wrote Gravity, and you studied the space program pretty extensively in order to do that, right? Have they? Have astronauts had sex yet in space?
+[02:23:51] Art Bell:  
+Working down- Well, maybe you can answer this then. I know you wrote Gravity, and you studied the space program pretty extensively in order to do that, right? Have they? Have astronauts had sex yet in space?
 
 [02:24:07] Tess Gerritsen:  
 You asked me this question last time, and then you know what? They're not going to tell me. They're not going to tell.
@@ -2675,10 +2708,16 @@ Yeah.
 And the computer box would send messages to his lower legs, and of course, his legs would supposedly move, but I saw that on a documentary on a cable channel. But my question is, if a stealth pilot was to encircle the Earth for like 10 or 20 years beyond the speed of sound, and of course being refueled every so many thousand miles, and he was to circle the Earth for 10 or 20 years, would he age, Doctor?
 
 [02:46:53] Tess Gerritsen:  
-At the speed of light.
+At the speed of light?
 
-[02:46:54] Art Bell:  
-At the speed of sound, beyond I don't think that would be measurable in terms of the aging difference.
+[02:46:55] Art Bell:  
+At the speed of sound.
+
+[02:46:56] Caller 16:  
+Beyond the-
+
+[02:46:57] Art Bell:  
+I don't think that would be measurable in terms of the aging difference.
 
 [02:47:00] Tess Gerritsen:  
 Yeah, not the speed of sound.

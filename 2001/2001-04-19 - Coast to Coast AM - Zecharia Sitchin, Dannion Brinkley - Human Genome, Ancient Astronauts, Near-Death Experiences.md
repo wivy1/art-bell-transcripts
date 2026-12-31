@@ -968,7 +968,13 @@ No, my-
 You're right.
 
 [01:05:27] Dannion Brinkley:  
-My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out whether C4 plastique, what kind of weapons-grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a shock grenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't- I'm just in that blue-gray place, the place that now after the third near-death experience, I know a ton of more things about it now.
+My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out whether C4 plastique, what kind of weapons-grade material it was, because I never. My mindset was that. That's how I thought things.
+
+[01:05:42] Art Bell:  
+Yeah.
+
+[01:05:42] Dannion Brinkley:  
+I couldn't move. I couldn't see. You know, it's like hitting a bunker with a shock grenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't- I'm just in that blue-gray place, the place that now after the third near-death experience, I know a ton of more things about it now.
 
 [01:06:09] Art Bell:  
 So then you weren't viewing your own body. You weren't-
@@ -1658,7 +1664,13 @@ No, never.
 All right. So here we are at this. You're part of the Crystal City, and this being is not going in with you.
 
 [01:46:54] Dannion Brinkley:  
-Yeah, I'm expanding, Art. The Dannion that is, is not anymore. It's- I'm different. I'm like lost. I don't really know who I am, but I am so comfortable and I feel so safe because my job had been done, and what I had to go through to get to this next phase of growing and expanding, and this being staying with me, I believe that the being merged with me, Art. I can never get this to be true to know this, but it disappeared because that I had taken a deep breath and when I took the breath, the entrance lit up as though it was- the energy was colors. You know, it was red and I mean the color of it, the violet, then a hue of red.
+Yeah, I'm expanding, Art. The Dannion that is, is not anymore. It's- I'm different. I'm like lost. I don't really know who I am, but I am so comfortable and I feel so safe because my job had been done, and what I had to go through to get to this next phase of growing and expanding, and this being staying with me, I believe that the being merged with me, Art. I can never get this to be true to know this.
+
+[01:47:23] Art Bell:  
+Yeah.
+
+[01:47:23] Dannion Brinkley:  
+But it disappeared because that I had taken a deep breath and when I took the breath, the entrance lit up as though it was- the energy was colors. You know, it was red and I mean the color of it, the violet, then a hue of red.
 
 [01:47:41] Art Bell:  
 Okay.

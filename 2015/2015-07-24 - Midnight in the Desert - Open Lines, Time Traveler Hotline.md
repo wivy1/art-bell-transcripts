@@ -747,8 +747,8 @@ Sure.
 [00:47:38] Caller 5 (John):  
 Sure. Art Bell, Mister Art Bell, is a legend in all of these years, and nobody in the future, everybody has forgotten about that other show, and they worship you as the king of late-night radio. So, from the future, take care, my friend.
 
-[00:47:58] Art Bell:  
-Thank you very much. Yeah, well, you know, I do have one thing to say. Apparently, some of you have been going over to the other's website and writing things and getting banned. Don't do that. It's not necessary. I thank you for the feelings that, you know, I began to see on my Facebook today that people were saying they were getting banned from that other place. So, you know, it's not worth it. That's all right. Let's go somewhere. I think outside the country. Say hello. You are on midnight.
+[00:47:57] Art Bell:  
+All right. All right. Thank you very much. Yeah, well, you know, I do have one thing to say. Apparently, some of you have been going over to the other's website and writing things and getting banned. Don't do that. It's not necessary. I thank you for the feelings that, you know, I began to see on my Facebook today that people were saying they were getting banned from that other place. So, you know, it's not worth it. That's all right. Let's go somewhere. I think outside the country. Say hello. You are on midnight.
 
 [00:48:37] Caller 6 (Jazmunda):  
 Hi, Art. How are you?

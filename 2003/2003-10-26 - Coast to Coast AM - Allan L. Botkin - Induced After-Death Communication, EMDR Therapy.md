@@ -692,7 +692,7 @@ Yes, so I've had some nightmares about Vietnam, and I wake up in the middle of t
 Right.
 
 [00:52:18] Art Bell:  
-I've got a million questions, but I'll go with a few of yours. I mean, John Edward, James Van Praagh. I know James; he's very good friend. George Anderson. All of these people claim to be able to bring us information from dead relatives.
+I've got a million questions, but I'll go with a few of yours. I mean, Jonathan Edwards, James Van Praagh. I know James; he's very good friend. George Anderson. All of these people claim to be able to bring us information from dead relatives.
 
 [00:52:36] Allan L. Botkin:  
 Yeah.
@@ -827,7 +827,13 @@ Eye movement desensitization and reprocessing.
 I don't know what that means.
 
 [00:59:33] Allan L. Botkin:  
-Okay, EMDR was discovered by Francine Shapiro, and essentially her theory on it is it increases brain processing, information processing in the brain. When we dream at night, our eyes shift back and forth. That's why we call it REM, rapid eye movement sleep. And when we dream, it appears that our brain is actually processing more than when we're awake or at a higher speed. It seems like that increased processing causes our eyes to shift when we dream. Now, the discovery of eye movement seems to be that if you take a fully awake person and get his or her eyes shifting back and forth, we cause the brain to go into that high processing mode. And at first, I really didn't buy that when it first came out, but that fits all clinical experience.
+Okay, EMDR was discovered by Francine Shapiro, and essentially her theory on it is it increases brain processing, information processing in the brain. When we dream at night, our eyes shift back and forth. That's why we call it REM, or rapid eye movement
+
+[00:59:51] Art Bell:  
+Rapid eye movement, yes.
+
+[00:59:53] Allan L. Botkin:  
+Sleep. And when we dream, it appears that our brain is actually processing more than when we're awake or at a higher speed. It seems like that increased processing causes our eyes to shift when we dream. Now, the discovery of eye movement seems to be that if you take a fully awake person and get his or her eyes shifting back and forth, we cause the brain to go into that high processing mode. And at first, I really didn't buy that when it first came out, but that fits all clinical experience.
 
 [01:00:27] Art Bell:  
 But it doesn't fit with the process of sleep, does it? In other words, I thought the human body, when we're asleep, is supposed to be resting, recuperating, regenerating, etc.
@@ -1493,7 +1499,7 @@ I tended to attract people that already had beliefs that something like this was
 Huh.
 
 [01:50:09] Allan L. Botkin:  
-And the reason is is that those beliefs and expectations and so on interfere with the establishment of that receptive mode. I was.
+And the reason is is that those beliefs and expectations and so on interfere with the establishment of that receptive mode I was talking-
 
 [01:50:20] Art Bell:  
 It seems so counterintuitive because
@@ -2102,7 +2108,13 @@ I'm familiar with it, but I'm not well versed in it.
 It seems to me that the
 
 [02:25:42] Allan L. Botkin:  
-I know he's into the left-right hemisphere kind of concept.
+I know he's into the left-right hemisphere kind of-
+
+[02:25:44] Art Bell:  
+Uh-huh.
+
+[02:25:45] Allan L. Botkin:  
+Kind of concept.
 
 [02:25:46] Art Bell:  
 It just seems like some of his research would bear on some of the method and the result that you're achieving in your work.
@@ -2210,7 +2222,13 @@ Right, right. Now, sometimes ADCs that occur spontaneously are not complete. In 
 All right, doctor, let's continue on the phones here and see what we get. Wildcard line, you're on the air with Doctor Botkin. Hello.
 
 [02:35:26] Caller 13:  
-Hello, thank you. I'll be brief. We're running out of time. Great show, Art. I have been studied from a very early age because I happen to have been gifted with all of the clairvoyant, telepathic, psychokinesis, you name it, gifts. But I've also had an extremely traumatic life, and in fact, without my name in the records, I've been documented. I was severely sexually abused and tortured for double-digit years, which I have survived, and I will tell you just a few things. It can be physically proven. These the there are things that happen. I mean, the trance state you mentioned, whereby they put me on a treadmill, and immediately I left my body. I mean, I find it hard to stay in my body, but I left my body. My heart rate stopped. Everything stopped. It was like I was dead, but I wasn't dead. And, Art, I remember calling you oh ages ago and talking about how I would put my hands under the taps that were supposed to feel that there was a human hand underneath it, and then they would turn on, but they wouldn't turn on. I could stand in front of electric doors; they wouldn't turn on if I wasn't in my body. And I just also wanted to say that there's some fantastic work coming out of Britain. I don't know if you know about the late Sir Oliver Lodge and the work that's carrying on there, using basically the concept that radio waves and television, well, the radio waves and the speed of light are similar, and that using a medium, the two, the sort of technological world can meet the spiritual world. And I have.
+Hello, thank you. I'll be brief. We're running out of time. Great show, Art.
+
+[02:35:31] Art Bell:  
+Thank you.
+
+[02:35:32] Caller 13:  
+I have been studied from a very early age because I happen to have been gifted with all of the clairvoyant, telepathic, psychokinesis, you name it, gifts. But I've also had an extremely traumatic life, and in fact, without my name in the records, I've been documented. I was severely sexually abused and tortured for double-digit years, which I have survived, and I will tell you just a few things. It can be physically proven. These the there are things that happen. I mean, the trance state you mentioned, whereby they put me on a treadmill, and immediately I left my body. I mean, I find it hard to stay in my body, but I left my body. My heart rate stopped. Everything stopped. It was like I was dead, but I wasn't dead. And, Art, I remember calling you oh ages ago and talking about how I would put my hands under the taps that were supposed to feel that there was a human hand underneath it, and then they would turn on, but they wouldn't turn on. I could stand in front of electric doors; they wouldn't turn on if I wasn't in my body. And I just also wanted to say that there's some fantastic work coming out of Britain. I don't know if you know about the late Sir Oliver Lodge and the work that's carrying on there, using basically the concept that radio waves and television, well, the radio waves and the speed of light are similar, and that using a medium, the two, the sort of technological world can meet the spiritual world. And I have.
 
 [02:37:17] Art Bell:  
 Well, that's a good takeoff point right there, Doctor. That the technological world can meet the spiritual world. Now, it seems to me that with what you're doing with ADCs, you have the opportunity to create that meeting.

@@ -472,7 +472,13 @@ It's not doing it right at this time. But last night I was listening. I've been 
 Okay. Well, let me pass this on to you. Usually, it's on your end. Usually, a hum, not always, but 90% of the time at least, it's something local. It's some sort of AC hum being picked up by your radio by some device operating somewhere there.
 
 [00:41:19] Caller 8 (Mike):  
-Okay. Well, I just I had talked with one other friend of mine that listens to you too that I introduced you to, or introduced him to your show, and he said the same thing. And he lives up in a little town called La Vergne, not far from Nashville where I live.
+Okay. Well, I just I had talked with one other friend of mine that listens to you too that I introduced you to, or introduced him to your show.
+
+[00:41:26] Art Bell:  
+And they had hum too?
+
+[00:41:27] Caller 8 (Mike):  
+And he said the same thing. And he lives up in a little town called La Vergne, not far from Nashville where I live.
 
 [00:41:33] Art Bell:  
 All right. Well, my suggestion is begin turning off devices one at a time. If the hum finally doesn't go away when you get everything off, then it's probably on the station. I'm Art Bell. This is Coast.
@@ -884,10 +890,16 @@ So that field was much more powerful. It is today 0.5 gauss, one half gauss. It 
 Wow.
 
 [01:14:15] Carl Edward Baugh:  
-Under those conditions, communication between cells and the fabric necessary-the energy fabric necessary for living systems-was superior, and we have found that in our experimentation. For instance, fruit flies, and if you have academics in the audience, they'll recognize Drosophila melanogaster, standard fruit fly experiments that Harvard runs. And
+Under those conditions, communication between cells and the fabric necessary-the energy fabric necessary for living systems-was superior, and we have found that in our experimentation. For instance, fruit flies, and if you have academicians in the audience, they'll recognize Drosophila melanogaster, standard fruit fly experiments that Harvard runs. And the-
 
 [01:14:37] Art Bell:  
-They do fruit fly experiments because they multiply quickly. The generations come and go by our standards very, very quickly, so you can see changes very, very quickly. That's the idea, right?
+And then they do fruit fly experiments because they multiply quickly. The generations come and go by our standards very, very quickly, so you can see changes
+
+[01:14:47] Carl Edward Baugh:  
+Yes.
+
+[01:14:47] Art Bell:  
+Very, very quickly. That's the idea, right?
 
 [01:14:49] Carl Edward Baugh:  
 Right. Egg to larva to pupa, 14 days.

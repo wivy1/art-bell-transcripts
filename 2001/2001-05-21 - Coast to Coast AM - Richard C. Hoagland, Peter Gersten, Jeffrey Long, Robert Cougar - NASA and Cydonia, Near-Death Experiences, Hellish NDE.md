@@ -128,7 +128,13 @@ So,
 And it goes on to say that it has posted these images on the internet.
 
 [00:11:07] Art Bell:  
-Wait, wait, Peter, are they saying that they have already done what you asked, or did they do it after you asked, let me be clear on that.
+Wait, wait, Peter, are they saying that they have already done what you asked, or did they do it after you asked?
+
+[00:11:16] Peter Gersten:  
+No!
+
+[00:11:16] Art Bell:  
+Let me be clear on that.
 
 [00:11:18] Peter Gersten:  
 In three different places, they indicated thus, and this is another quote: "On the basis of the requests made in the March 16th letter, these actions were taken."
@@ -395,10 +401,22 @@ Well, the problem that we had over the weekend is that even though the letter lo
 Well, there have. But I mean, you wrote a letter to them, and this was ostensibly a response to that letter. What are the odds?
 
 [00:24:41] Peter Gersten:  
-Well, the letter was circulated on the internet, so somebody could have got a hold of NASA stationery and contrived the response.
+Well, the letter was circulated on the internet, so somebody could
+
+[00:24:46] Art Bell:  
+Oh.
+
+[00:24:46] Peter Gersten:  
+Have got a hold of NASA stationery and
+
+[00:24:49] Art Bell:  
+I see.
+
+[00:24:49] Peter Gersten:  
+You know, contrived the response.
 
 [00:24:50] Art Bell:  
-Okay, I see. I see.
+Of course. Okay, I see. I see.
 
 [00:24:52] Peter Gersten:  
 So I called NASA today and I asked for Dr. Weiler and he's out of town for a couple days. So I made some further inquiry as to whether in fact this letter was authentic. And they go into their computer and they have a database of letters that they send the addressees. And sure enough, my name was there. But they also indicated that Dr. Weiler did not write the letter because Dr. Weiler does not write letters. He has action offices write the letters.
@@ -835,11 +853,11 @@ Yes.
 [00:56:03] Art Bell:  
 Sarah was a church volunteer. On her way home from church volunteering.
 
-[00:56:09] Jeffrey Long:  
-Yes, she was
+[00:56:10] Jeffrey Long:  
+Yeah, she was riding her bicycle.
 
-[00:56:09] Art Bell:  
-Riding her bicycle. Bam, and so Sarah should have gone straight to heaven without passing go, right?
+[00:56:11] Art Bell:  
+Smack! Bam, and so Sarah should have gone straight to heaven without passing go, right?
 
 [00:56:16] Jeffrey Long:  
 Absolutely.
@@ -1021,10 +1039,10 @@ Okay.
 [01:14:28] Robert Cougar:  
 And so, what he wanted me to do was go out to a medicine circle, and deal with it out there. He knew it was going to be a big ordeal, and he didn't say much else other than this. This wasn't good for me, but he said that this you're probably going to a place where very few people come back, and those that do are have gone crazy.
 
-[01:14:48] Art Bell:  
-Oh,
+[01:14:49] Art Bell:  
+Oh, gee- That's a-
 
-[01:14:48] Robert Cougar:  
+[01:14:50] Robert Cougar:  
 And others die with this experience.
 
 [01:14:50] Art Bell:  
@@ -2713,7 +2731,7 @@ Right.
 Tossed out and all that.
 
 [03:10:44] Caller 16 (Dana):  
-Right. Now, oddly-
+Right. Now, oddly enough-
 
 [03:10:45] Art Bell:  
 Seems like an insidious plan for mankind,

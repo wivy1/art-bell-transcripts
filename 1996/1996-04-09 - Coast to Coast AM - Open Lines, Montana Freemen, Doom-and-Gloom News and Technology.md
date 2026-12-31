@@ -27,6 +27,9 @@ You do sound different on the telephone.
 [00:22:37] Art Bell:  
 No one ever says that.
 
+[00:22:40] Caller 1 (Amos):  
+Um.
+
 [00:22:42] Art Bell:  
 Turn your radio off, Amos.
 
@@ -166,7 +169,13 @@ So early.
 I got you fired up last night.
 
 [00:27:26] Art Bell:  
-You did, yes. I got. Is that? Is it truly your mission in life to get your message across, or just to poke at me?
+You did, yes.
+
+[00:27:28] Caller 4:  
+I got-
+
+[00:27:28] Art Bell:  
+Is that- is it truly your mission in life to get your message across, or just to poke at me?
 
 [00:27:35] Caller 4:  
 Oh, poke at you, of course.
@@ -640,7 +649,10 @@ What do you think? I-I thought I was asking a rather good question. If women are
 Well, I think these guys are just sleazeballs, so they'll have the conversion.
 
 [00:50:54] Art Bell:  
-All right, sir. Thank you very much for the call. We'll be right A wild card line. You're on the air. Hello.
+All right, sir. Thank you very much for the call. We'll be right-
+
+[00:51:16] Art Bell:  
+A wild card line, you're on the air. Hello.
 
 [00:51:18] Caller 10 (Don):  
 I'm Don the Immortal.
@@ -1139,16 +1151,16 @@ All right.
 That's true.
 
 [01:09:18] Caller 15 (Elizabeth):  
-23% of Americans approve of the Gingrich Republican Congress. Thank God, America. We're not going to be right wing anyway.
-
-[01:09:26] Art Bell:  
-Well,
-
-[01:09:27] Caller 15 (Elizabeth):  
-We're not.
+23% of Americans approve of the Gingrich Republican Congress. Thank God, America. We're not going to be right wing anyway. Well, we're not!
 
 [01:09:28] Art Bell:  
-I wish. Twenty three. I wish Newt Gingrich were my daddy.
+I wish Newt Gi-
+
+[01:09:29] Caller 15 (Elizabeth):  
+Twenty-three per-
+
+[01:09:30] Art Bell:  
+I wish Newt Gingrich were my daddy.
 
 [01:09:34] Caller 15 (Elizabeth):  
 You wish Newt Gingrich were your daddy?
@@ -1499,10 +1511,10 @@ Okay, because I know there was wasn't there three lungs and two stomachs and
 Yep.
 
 [01:26:05] Caller 20 (Mike):  
-I guess I guess my concern was is if if one of the and I don't want to this sounds sort of morbid but if one of the heads were to pass on was the other one passed on too? Because they share some organs and they have their own organs. Well,
+I guess I guess my concern was is if if one of the and I don't want to this sounds sort of morbid but if one of the heads were to pass on was the other one pass on too? Because they share some organs and they have their own organs.
 
-[01:26:18] Art Bell:  
-All right. Wow, what an awful question. I would presume that if there was some traumatic damage to the brain of one, that one could possibly even go into a coma, while the other remained completely conscious. That could occur. But I believe if there was an affliction that would affect one of the common organs, then obviously both would die. And again, I want to thank the lady that sent me the tape on these two little girls. The Oprah Show. I saw it. Remarkable, absolutely astounding. As a matter of fact, and they're nice little girls. Very nice little girls, and they may grow up and lead. You can't say a perfectly normal life, but right now the doctors really don't know. I mean, they've never seen this occur really. Never tracked it. They're not exactly sure, even from X-rays about the internal organs, but they think they've got it right. And these are just two absolutely remarkable little girls. Remarkable. A first-time caller line. You're on the air. Hi.
+[01:26:19] Art Bell:  
+Well, I- all right. Wow, what an awful question. I would presume that if there was some traumatic damage to the brain of one, that one could possibly even go into a coma, while the other remained completely conscious. That could occur. But I believe if there was an affliction that would affect one of the common organs, then obviously both would die. And again, I want to thank the lady that sent me the tape on these two little girls. The Oprah Show. I saw it. Remarkable, absolutely astounding. As a matter of fact, and they're nice little girls. Very nice little girls, and they may grow up and lead. You can't say a perfectly normal life, but right now the doctors really don't know. I mean, they've never seen this occur really. Never tracked it. They're not exactly sure, even from X-rays about the internal organs, but they think they've got it right. And these are just two absolutely remarkable little girls. Remarkable. A first-time caller line. You're on the air. Hi.
 
 [01:27:30] Caller 21 (Tom):  
 Hi. This is Tom calling from Montana.
@@ -1577,7 +1589,7 @@ I'm sure he will be. Although, if he truly thinks he is, then a message to Leona
 All right.
 
 [01:33:21] Caller 22:  
-Pulled over the.
+That pulled over the-
 
 [01:33:22] Art Bell:  
 Yes.
@@ -2734,10 +2746,10 @@ Yeah.
 Or
 
 [02:35:22] Art Bell:  
-I wouldn't like that at all. Well,
+I wouldn't like that at all.
 
 [02:35:24] Caller 42:  
-It was really strange. The whole house. I remember, you know, a lot of things about that house that just to this day, it's. I wanted to show on sightings. It just I had to turn it off because of that house.
+Well, it was really strange. The whole house. I remember, you know, a lot of things about that house that just to this day, it's- I watched the show on Sightings. It just- I had to turn it off because of that house thing.
 
 [02:35:36] Art Bell:  
 All right, sir. Well, listen, I've got to run. I appreciate your call and your story. I wouldn't like that at all. Showers are very important private places where you do a lot of very where I do a lot of very important thinking. I've done some of my better thinking in a shower, and I would want to be there by myself. And if I found that somebody else was sloshing about in my shower, I'd be very upset.

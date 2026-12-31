@@ -497,7 +497,7 @@ Okay.
 And what I was hoping is that you might be able to give me some ideas, or that your listeners might be able to help me, because I'm still suffering from this. My muscle is totally pulled.
 
 [00:30:17] Art Bell:  
-Well, you need a dream interpreter.
+Well, you need a dream interpreter, which I'm not.
 
 [00:30:21] Caller 7:  
 Well, I didn't even have a dream. I don't remember the dream.
@@ -890,10 +890,10 @@ No, I don't want to think about it. But I always, I'll be.
 Well, I'll tell you this: it's big, and it's got a mouth about the size of Milwaukee, with teeth like you've seen on the worst shark shows you've ever seen, and that's what can come through your mirror, even if it's a fairly small mirror.
 
 [00:40:50] Caller 11:  
-No,
+No, this is very large.
 
 [00:40:50] Art Bell:  
-This is very large. Oh, that's very bad. I would definitely keep the lights on. In fact, I'd go get myself another light.
+So if I were you- Oh, that's very bad. I would definitely keep the lights on. In fact, I'd go get myself another light.
 
 [00:40:59] Caller 11:  
 Is there anything I could do?
@@ -1727,7 +1727,19 @@ Sure, it was written in straight C.
 Yeah, and if you were able to, how similar an approach were you able to discern they were taking with regard to what you do?
 
 [01:36:36] Clif High:  
-They were. That was what was so shocking was that to a certain extent they were operating off of some of the same design patterns that I had also discovered. So I recognized almost instantly, as soon as I saw the few function templates that I had captured, I recognized them as being that same algorithm. And so I went looking for within that chunk of code. I tracked it down within my input from my bot and went and read the entire 2,048 bytes. That's all that I bring back is 2,048. Excuse me, 2,048-word chunks. And I was actually looking at their code, and it was remarkably similar. Mine is more efficient because I'm poor and don't have the resources that they're putting towards it. So whereas their whole lexicon is based around phonetic groupings, I've distilled everything down to integers, just because it's easier for machines to deal with integers than it is word groups.
+They were. That was what was so shocking was that to a certain extent they were operating off of some of the same design patterns that I had also discovered. So I recognized
+
+[01:36:45] Art Bell:  
+Really?
+
+[01:36:46] Clif High:  
+Almost instantly, as soon as I saw the few function templates that I had captured,
+
+[01:36:52] Art Bell:  
+Yes.
+
+[01:36:53] Clif High:  
+I recognized them as being that same algorithm. And so I went looking for within that chunk of code. I tracked it down within my input from my bot and went and read the entire 2,048 bytes. That's all that I bring back is 2,048. Excuse me, 2,048-word chunks. And I was actually looking at their code, and it was remarkably similar. Mine is more efficient because I'm poor and don't have the resources that they're putting towards it. So whereas their whole lexicon is based around phonetic groupings, I've distilled everything down to integers, just because it's easier for machines to deal with integers than it is word groups.
 
 [01:37:34] Art Bell:  
 It must have been an awful shock, suddenly realizing,

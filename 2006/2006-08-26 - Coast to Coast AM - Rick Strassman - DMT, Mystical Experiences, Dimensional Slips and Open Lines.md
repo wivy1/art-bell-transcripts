@@ -185,13 +185,19 @@ I know. Actually, what I get, sir, because I have for a very long time now said 
 Well, you know, I don't understand. The only thing I can come close to is the Pearl Harbor deal, where it did strike me funny that the carriers were out.
 
 [00:29:45] Art Bell:  
-Well -
+Well, look.
 
 [00:29:46] Caller 4 (Ken):  
 You know what I mean. They were out on
 
 [00:29:47] Art Bell:  
-Pearl Harbor is a bit of a different situation. I don't know how much knowledge there was or was not about what happened at Pearl Harbor prior to the attack, but with regard to 9/11, I think it is in Occam's razor. I saw the airplanes go into the building.
+Pearl Harbor is a bit of a different situation.
+
+[00:29:50] Caller 4 (Ken):  
+Right.
+
+[00:29:50] Art Bell:  
+I don't know how much knowledge there was or was not about what happened at Pearl Harbor prior to the attack, but with regard to 9/11, I think it is, you know, Occam's razor. I saw the airplanes go into the building.
 
 [00:30:08] Caller 4 (Ken):  
 Oh, they say that they were remote controlled, or you know, all this garbage. I mean,
@@ -242,7 +248,7 @@ And, Art, I've been listening to you since '94 for sure. And I almost got throug
 Thank you.
 
 [00:33:26] Caller 5 (Jackie):  
-Felt like it was such an important blessing for you at that time. I was just so happy for you.
+And I just felt like it was such an important blessing for you at that time. I was just so happy for you.
 
 [00:33:33] Art Bell:  
 You have no idea.
@@ -792,7 +798,7 @@ Maybe several minutes. You know, I was kind of anxious about what I was seeing b
 Right.
 
 [01:16:51] Caller 11 (Steve):  
-You know, it was just fantastic. And
+Yeah, you know, it was just fantastic. And
 
 [01:16:54] Art Bell:  
 No, I think pastels would do the trick. It sort of describes it to me. All right, thank you very. That's exactly what I was talking about. I wonder how many of you have had experiences like that in some way or another, like that, or even very different than that. I really am convinced that the scientists who believe there are all of these dimensions are absolutely correct. They are there. I have no idea what you know, what the makeup of them is, for that matter. What the physics of these different dimensions might be like, but I think you really just did hear a legitimate description of something like that that's occurred. And what I want to know, I've had a lot of emails like this. So what I want to know is how many of you out there have had an experience like that gentleman just described? I think that he may have, in fact, for a moment, for some reason, and it would be interesting to discern what brings something like this on. It may be way outside our knowledge base, but it sure would be interesting to know. Let's try again. Wildcard line, you're on the air. Hi.
@@ -1736,7 +1742,13 @@ Yes. You had someone on earlier that described that things got muted for them or
 Well, those who have had psychedelic-induced experiences describe it almost exactly the same way.
 
 [02:34:32] Caller 32 (Nancy):  
-Exactly, yes, and that's the thing of it. It's like I whether you do it with drugs, you don't do it with drugs. I would think that experience would be the same. It's just that some people maybe need or that other opportunity in order to break a barrier and really believe that this is possible.
+Exactly, yes, and that's the thing of it. It's like I whether you do it with drugs, you don't do it with drugs. I would think that experience would be the same. It's just that some people maybe need or that other opportunity in order to break a barrier and really
+
+[02:34:50] Art Bell:  
+Yeah.
+
+[02:34:50] Caller 32 (Nancy):  
+Believe that this is possible.
 
 [02:34:52] Art Bell:  
 Could easily be,
@@ -1745,7 +1757,7 @@ Could easily be,
 You know. And I think probably the richest one that I had is a place that I've been back to twice, and I hope that I go back again. The place is a I'm the same me, and the people around me are people that I've known before in this lifetime, physical people, but they are - they're not close friends. They're not people that I know well. They're just acquaintances or people I've met before, and it's almost like a meeting place for people to go to. And there's a hot tub there, and when you're sitting in the hot tub, one direction is very volcanic, a very almost Vulcan, you know, type looking thing from something you might have seen on Star Trek, and then on the other side, it's a very common street that you might see in any northern city.
 
 [02:35:49] Art Bell:  
-Well, that's wild.
+Boy, that's wild.
 
 [02:35:50] Caller 32 (Nancy):  
 And that's where the homes are.
@@ -1754,13 +1766,13 @@ And that's where the homes are.
 Yeah.
 
 [02:35:52] Caller 32 (Nancy):  
-And it's very -
+And it's very natural.
 
 [02:35:52] Art Bell:  
 All right. We're running out of time.
 
 [02:35:54] Caller 32 (Nancy):  
-Out of the different rooms, and -
+In and out of the different rooms, and I -
 
 [02:35:56] Art Bell:  
 Listen, listen to me. Hold, hold on, hold on, hold on, hold on. We're running out of time. The show is ending, so I'm going to have to go. What brings you out of this very quickly?

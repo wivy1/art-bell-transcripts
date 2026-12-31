@@ -109,10 +109,10 @@ Here is Gerry Fox. Gerry, welcome back.
 Thank you, Art.
 
 [00:20:00] Art Bell:  
-All right. So we are talking about the Gunderson-Hinkson business and the broadcast on WWCR, and perhaps other broadcast outlets as well that dubbed me as a child molester, somebody who had paid off to have an indictment squashed here, where I live in Pahrump in Nye County, and we filed a lawsuit. You, on my behalf, filed a lawsuit.
+All right. So we are talking about the Gunderson-Hinkson business and the broadcast on WWCR, and perhaps other broadcast outlets as well that dubbed me as a child molester, somebody who had paid off to have an indictment squashed here, where I live in Pahrump in Nye County, and we filed a lawsuit. You, on my behalf, filed a lawsuit, correct?
 
 [00:20:27] Gerard Fox:  
-Correct. Correct.
+Correct.
 
 [00:20:28] Art Bell:  
 Where does that lawsuit stand? What have we done, and where are we going?
@@ -1092,8 +1092,8 @@ Well, see, I trust Art implicitly, and I listen to his program all the time, and
 [01:43:30] Art Bell:  
 Oh hell no.
 
-[01:43:32] Gerard Fox:  
-Ma'am, with all due respect-
+[01:43:30] Gerard Fox:  
+Well, ma'am, with all due respect-
 
 [01:43:33] Caller 12 (Carrie):  
 Yeah. Who would bring up something like this as a publicity stunt?

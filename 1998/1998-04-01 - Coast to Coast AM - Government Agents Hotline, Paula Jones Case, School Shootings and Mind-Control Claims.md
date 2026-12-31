@@ -49,7 +49,19 @@ And so you're suggesting the animals that are attacking the children that are ki
 Might be picking up on the same thing.
 
 [00:00:54] Art Bell:  
-What a horrid little theory! Yeah. Yikes! I appreciate it, sir. Well, thank you. I'm going to think a lot about that. Thank you. Now, you know, the man really does have something when you think about it. They're close to being in the same category. Animals have instinctual reactions to things that we don't even know about. That's been proven a million times. Children probably have those same sort of instinctual sense until we condition them out of it, and you've got to think a little bit about what that man said. That it could be true. The Baygen radio. Here come more storms. I am so fed up with rain. I'm so fed up with it. We have had I don't know how many power failures this year. A lot. We finally out here installed a great big 11.5-kilowatt generator, so that I'm not affected by power failures anymore. You know, but the average person obviously can't do that. They want me to be able to continued broadcast, right? Makes sense. There's a couple things you want right away, and I know you want light. If it occurs at night, all of a sudden you're in darkness. So you want light, and you want information. Want to know what the hell's going on? The Baygen radio can deliver both to you. AM, FM, shortwave, seven shortwave bands. It's got a crank on the side. You turn it for 30 seconds. The radio plays at full room volume for 30 minutes. Now, that's the A model, and it's $119.95. The B model is the Baygen with a light. It's the one you ought to be ordering. It comes with a mag light, an LED array of mag light. These LEDs will last 100,000 hours. They produce enough light to read by, light a room, and you plug it into the back of the Baygen radio. It's incredible. You wind it up, and the radio plays, and you get light for 25 to 30 minutes. The LEDs light-emitting diode displays will last 100,000 hours. This has got to be the product of the millennium, or maybe better said, it's the product for the millennium. $139.95. The Baygen with a light that's delivered to you, by the way, and the number is 1-800-522-8863. Call it 7:30 in the morning. 7:30 a.m. Pacific, 10:30 a.m. Eastern. 1-800-522-8863.        On my government agent line, you're on the air. Hello.
+What a horrid little theory!
+
+[00:00:56] Caller 1:  
+Yeah.
+
+[00:00:58] Art Bell:  
+Yikes! I appreciate it, sir.
+
+[00:01:01] Caller 1:  
+Well, thank you.
+
+[00:01:02] Art Bell:  
+I'm going to think a lot about that. Thank you. Now, you know, the man really does have something when you think about it. They're close to being in the same category. Animals have instinctual reactions to things that we don't even know about. That's been proven a million times. Children probably have those same sort of instinctual sense until we condition them out of it, and you've got to think a little bit about what that man said. That it could be true. The Baygen radio. Here come more storms. I am so fed up with rain. I'm so fed up with it. We have had I don't know how many power failures this year. A lot. We finally out here installed a great big 11.5-kilowatt generator, so that I'm not affected by power failures anymore. You know, but the average person obviously can't do that. They want me to be able to continued broadcast, right? Makes sense. There's a couple things you want right away, and I know you want light. If it occurs at night, all of a sudden you're in darkness. So you want light, and you want information. Want to know what the hell's going on? The Baygen radio can deliver both to you. AM, FM, shortwave, seven shortwave bands. It's got a crank on the side. You turn it for 30 seconds. The radio plays at full room volume for 30 minutes. Now, that's the A model, and it's $119.95. The B model is the Baygen with a light. It's the one you ought to be ordering. It comes with a mag light, an LED array of mag light. These LEDs will last 100,000 hours. They produce enough light to read by, light a room, and you plug it into the back of the Baygen radio. It's incredible. You wind it up, and the radio plays, and you get light for 25 to 30 minutes. The LEDs light-emitting diode displays will last 100,000 hours. This has got to be the product of the millennium, or maybe better said, it's the product for the millennium. $139.95. The Baygen with a light that's delivered to you, by the way, and the number is 1-800-522-8863. Call it 7:30 in the morning. 7:30 a.m. Pacific, 10:30 a.m. Eastern. 1-800-522-8863.        On my government agent line, you're on the air. Hello.
 
 [00:04:49] Caller 2:  
 Hey, Art.
@@ -637,15 +649,21 @@ Oh yeah, yeah.
 Yeah.
 
 [00:32:09] Caller 5:  
-With them being 50 years ahead of actually what they're telling us now, for sure they're going to, you know, they're using this stuff to their advantage, or they're trying to, or thinking it's their advantage. Well, we'll find out.
+With them being 50 years ahead of actually what they're telling us now, for sure they're going to, you know, they're using this stuff to their advantage, or they're trying to, or thinking it's their advantage.
 
 [00:32:19] Art Bell:  
-I'm an interesting case. It'll be interesting to see how long they leave me on the air. Yep. Yeah. All right, sir. All right.
+Well, we'll find out. I'm an interesting case. It'll be interesting to see how long they leave me on the air.
+
+[00:32:23] Caller 5:  
+Yep. Yeah.
+
+[00:32:25] Art Bell:  
+All right, sir.
 
 [00:32:26] Caller 5:  
-Thank you.
+All right. Thank you.
 
-[00:32:27] Art Bell:  
+[00:32:26] Art Bell:  
 Thank you. I really believe that. I'm curious. A forum where you have a full, a gigantic national forum, millions of people, and I really, I'm increasingly personally curious about how long they'll let this go on. I don't know. I suppose you could suggest that I'm serving a purpose, but then maybe when it goes too far, that purpose gets in their way, or I get in their way. That one isn't life strange. On my government agent line, you're on here. Hello.
 
 [00:33:07] Caller 6 (Ray):  
@@ -811,7 +829,13 @@ Yeah. Now, secondly, and ironically, he brought up working for the Carter admini
 Yes, sir.
 
 [00:38:30] Caller 7:  
-And he related to me regarding the first rescue attempt when Carter was president of the Iranian hostages. Desert One, I think it was. Right, and if you recall, the official story when they had to abort that mission was that upon insertion, they encountered the busload of Iranian tourists.
+And he related to me regarding the first rescue attempt when Carter was president of the Iranian hostages.
+
+[00:38:40] Art Bell:  
+Desert One, I think it was.
+
+[00:38:42] Caller 7:  
+Right, and if you recall, the official story when they had to abort that mission was that upon insertion, they encountered the busload of Iranian tourists.
 
 [00:38:52] Art Bell:  
 Yeah, I seem to recall that. There was a couple of helicopters ran into each other. I think I'm digging back to this.
@@ -823,7 +847,13 @@ Right, that's exactly the cover story I'm talking about, and that was complete m
 What really happened?
 
 [00:39:09] Caller 7:  
-Well, the same day that cover story came out via our government, Sikorsky helicopter company that had built these craft did a press release, an AP or UPI or somebody picked up on it. I personally saw it here in our Union-Tribune newspaper and said, "Hey, right." But it says Sikorsky engineers thoroughly puzzled by alleged desert breakdown, sand and intake, you know, and so on. Right, right, right. And in fact, that is not what happened. The very testing that is done here on that type of hardware is done under those exact desert conditions.
+Well, the same day that cover story came out via our government, Sikorsky helicopter company that had built these craft did a press release, an AP or UPI or somebody picked up on it. I personally saw it here in our Union-Tribune newspaper and said, "Here you go."
+
+[00:39:28] Art Bell:  
+Right.
+
+[00:39:29] Caller 7:  
+But it says Sikorsky engineers thoroughly puzzled by alleged desert breakdown, sand and intake, you know, and so on. Right, right, right. And in fact, that is not what happened. The very testing that is done here on that type of hardware is done under those exact desert conditions.
 
 [00:39:48] Art Bell:  
 I hear you. All right. In the interest of time, we've got to get to it. What really did happen?
@@ -1186,10 +1216,16 @@ Mm-hmm.
 What'd you find?
 
 [01:04:29] Caller 9 (Jim):  
-Basically, kind of little paradise out in the middle of the desert, like an oasis. Yeah, palm trees and everything. Palm trees and everything.
+Basically, it's kind of a little paradise out in the middle of the desert.
 
-[01:04:41] Art Bell:  
-Yeah, you know what? They wouldn't even be able to find that now. So much of this damn desert has turned green that it would just all mix together.
+[01:04:34] Art Bell:  
+Like an oasis.
+
+[01:04:36] Caller 9 (Jim):  
+Yeah. Palm trees and everything.
+
+[01:04:39] Art Bell:  
+Palm trees and everything. Yeah, you know what? They wouldn't even be able to find that now. So much of this damn desert has turned green that it would just all mix together.
 
 [01:04:48] Caller 9 (Jim):  
 I know. I know what it's like to live out in the desert.
@@ -1258,10 +1294,22 @@ Because it's not something you're supposed to do. Because that's a form of decep
 Fine, fine. All right, thank you. Thanks a lot. Like there isn't already enough on me, he's going to lay the rain on me. Well, I'm not taking that one. East of the Rockies, you're on the air. Hello.
 
 [01:06:26] Caller 10:  
-Yes, I didn't get to hear the whole show last night with Richard. Yes, I was wanting to know if you or him elaborated on Robert Ghost Wolf, what he found in the Rockies, or
+Yeah, I didn't get to hear the whole show last night with Richard.
+
+[01:06:30] Art Bell:  
+Yes.
+
+[01:06:30] Caller 10:  
+I was wanting to know if you or him elaborated on Robert Ghost Wolf, what he found in the Rockies, or-
 
 [01:06:37] Art Bell:  
-All right. Here's the deal. Here's the deal on Ghost Wolf. By the way, where are you?
+All right.
+
+[01:06:38] Caller 10:  
+Anything new on it?
+
+[01:06:38] Art Bell:  
+Here's the deal on Ghost Wolf. By the way, where are you?
 
 [01:06:42] Caller 10:  
 I'm in Tennessee.
@@ -1585,10 +1633,16 @@ The reason why the first mission failed was because the Marines were gung ho and
 That was the conventional explanation, but he said they ran into an active unit of Iranian regulars.
 
 [01:28:59] Caller 13 (Gary):  
-We never heard that, and we had meetings in the. We were stationed in Hurlburt Field, and what we were set up to do is be mobile. Right, they were with the HH-53 helicopters, and we had meetings where we had to hold up our line badges, and they
+We never heard that, and we had meetings in the. We were stationed in Hurlburt Field, and what we were set up to do is be mobile.
 
-[01:29:14] Art Bell:  
-Excuse me, but let me ask the obvious. All right?
+[01:29:08] Art Bell:  
+Right.
+
+[01:29:08] Caller 13 (Gary):  
+And they were with the HH-53 helicopters, and we had meetings where we had to hold up our line badges, and they-
+
+[01:29:15] Art Bell:  
+Okay, excuse me, but let me ask the obvious. All right?
 
 [01:29:17] Caller 13 (Gary):  
 Sure.
@@ -2143,10 +2197,16 @@ All right, we'll leave it at that. And I guess that's an attitude, you know. I u
 Good evening, Mister Bell.
 
 [02:00:44] Art Bell:  
-Good evening to you, sir.
+Good evening to you.
 
-[02:00:46] Caller 19 (Steve):  
-My name is Steve. I'm calling from Alaska. Yes, Anchorage.
+[02:00:45] Caller 19 (Steve):  
+Sir, I- My name is Steve. I'm calling from Alaska.
+
+[02:00:48] Art Bell:  
+Yes, Steve.
+
+[02:00:48] Caller 19 (Steve):  
+I'm in Anchorage.
 
 [02:00:49] Art Bell:  
 Hi, Steve.
@@ -2224,7 +2284,13 @@ Died of a heart attack.
 Yeah.
 
 [02:02:27] Caller 19 (Steve):  
-Okay. Then they started investigating this guy, and they found all this information. They started taking him serious. You'd have to read the book to read all to understand all of the evidence that they presented there, which was so and overwhelmingly credible. Yeah. Yeah. And then it comes down to push comes to shove, and they're standing. There's only two places on the earth that are going to be unaffected, relatively unaffected. And those places were. Well, one of them was in Africa. And at the very end of the book, let's say the Earth started to shake.
+Okay. Then they started investigating this guy, and they found all this information. They started taking him serious. You'd have to read the book to read all to understand all of the evidence that they presented there, which was so and overwhelmingly credible. Okay?
+
+[02:02:43] Art Bell:  
+Yeah. Yeah.
+
+[02:02:44] Caller 19 (Steve):  
+And then it comes down to push comes to shove, and they're standing. There's only two places on the earth that are going to be unaffected, relatively unaffected. And those places were. Well, one of them was in Africa. And at the very end of the book, let's say the Earth started to shake.
 
 [02:02:59] Art Bell:  
 Yeah.
@@ -2428,7 +2494,13 @@ Ah, I fully agree. The but it's amazing how they can just go over a huge amount 
 Yeah, we probably spent billions of taxpayer dollars on that technology trying to detect marijuana.
 
 [02:09:53] Caller 22 (Scott):  
-I'm sure. One other quick thing. This is the most important thing I wanted to mention. There's an article in the January 22nd issue of Nature titled "Advances in Neuroscience May Threaten Human Rights." There was a conference in France recently held by the French National Bioethics Committee. Right. And a fellow named Jean-Pierre Changeux, chairman of the committee and neuroscientist at the Institut Pasteur in Paris, told the meeting that understanding the working of the human brain is likely to become one of the most ambitious and rich disciplines of the future. But neuroscience also poses potential risks, he said, arguing that advances in cerebral imaging make the scope for invasion of privacy immense. Although the equipment needed is still highly specialized,
+I'm sure. One other quick thing. This is the most important thing I wanted to mention. There's an article in the January 22nd issue of Nature titled "Advances in Neuroscience May Threaten Human Rights." There was a conference in France recently held by the French National Bioethics Committee.
+
+[02:10:11] Art Bell:  
+Right.
+
+[02:10:12] Caller 22 (Scott):  
+And a fellow named Jean-Pierre Changeux, chairman of the committee and neuroscientist at the Institut Pasteur in Paris, told the meeting that understanding the working of the human brain is likely to become one of the most ambitious and rich disciplines of the future. But neuroscience also poses potential risks, he said, arguing that advances in cerebral imaging make the scope for invasion of privacy immense. Although the equipment needed is still highly specialized,
 
 [02:10:37] Art Bell:  
 Look, just stop and think for a second. If I could get inside your mind and pull out any bit of information or any secret that you had, without you volunteering in any way other than to sit in a chair and have neural connections made, imagine what I could get from you.

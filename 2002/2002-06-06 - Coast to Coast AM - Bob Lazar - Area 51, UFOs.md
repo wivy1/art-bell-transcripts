@@ -1238,13 +1238,25 @@ Well, there's a website about me. That's not mine. My website is my is `unitednu
 Somebody was hoping you'd post the process for the creation of hydrogen on some website somewhere or something. Well, they'll have to dig back in the archives and listen. All right, so now, how did you get involved? If you can remember the first moment or the first contact that anybody made with you regarding Area 51 and S-4 and all that stuff over here?
 
 [01:01:36] Bob Lazar:  
-Well, this is the reason why I brought up the jet car initially. That day, on June '82, the front page of the Los Alamos Monitor newspaper had a picture of me and the jet car on it. And on the flip side of the front page, there's an announcement there that Edward Teller, father of the hydrogen bomb, was going to be giving a lecture down at one of the lecture halls at the lab. And I was anxious to hear the lecture, so thinking there were going to be lots of people there, I got there really early because at the time I was still working for the lab. Right, I wasn't. Now I'm trying to remember.
+Well, this is the reason why I brought up the jet car initially. That day, on June '82, the front page of the Los Alamos Monitor newspaper had a picture of me and the jet car on it. And on the flip side of the front page, there's an announcement there that Edward Teller, father of the hydrogen bomb, was going to be giving a lecture down at one of the lecture halls at the lab. And I was anxious to hear the lecture, so thinking there were going to be lots of people there, I got there really early.
+
+[01:02:20] Art Bell:  
+Uh-huh.
+
+[01:02:21] Bob Lazar:  
+Because at the time I was still working for the lab.
+
+[01:02:24] Art Bell:  
+Right.
+
+[01:02:25] Bob Lazar:  
+Or was it? Now I'm trying to remember.
 
 [01:02:26] Art Bell:  
-Or
+Boy, that-
 
 [01:02:26] Bob Lazar:  
-That was still working for it. But in either case, I got to the lecture hall real early, and as it turned out, there was nobody there. And now I'm kind of waiting around. About 15 minutes goes by, and I see Ed Teller sitting on a little wall outside the hall, reading the front page of the newspaper, which I thought was a perfect segue for me to introduce myself because you know he's sitting there reading about me, and I always wanted to meet the guy.
+I was still working for the- But in either case, I got to the lecture hall real early, and as it turned out, there was nobody there. And now I'm kind of waiting around. About 15 minutes goes by, and I see Ed Teller sitting on a little wall outside the hall, reading the front page of the newspaper, which I thought was a perfect segue for me to introduce myself because you know he's sitting there reading about me, and I always wanted to meet the guy.
 
 [01:02:53] Art Bell:  
 Of course.
@@ -2411,7 +2423,7 @@ Yeah, they're getting very close.
 They're getting close, and the half-lives are getting longer.
 
 [02:02:35] Art Bell:  
-Yeah, I know people back then, pooh-poohed at this, but now they're not pooh-poohing so hard anymore because we're getting pretty close.
+Yeah, I know people back then hoo-hawed at this, but now they're not hoo-hawing so hard anymore because we're getting pretty close.
 
 [02:02:42] Bob Lazar:  
 Right, and I'm sure eventually they'll synthesize it somehow. They use instead of bombarding it with neutrons. Now they use this new fusion technique where they fuse the nuclei of two other elements together, which is kind of a an odd way to do it. But it's got, I think, the heavy ion, the lab for heavy ion research in Darmstadt, Germany, has pioneered most of the new heavy elements. And you know, mark my words, they're going to be the guys that synthesize 115.
@@ -2555,7 +2567,13 @@ Were there between you and your buddy or anybody else that you ever talked to up
 Well, there was about who piloted the craft, and they called them the kids. That was the term they coined. The kids, the kids, and that's probably because of their size, or who knows what. But that's it.
 
 [02:11:27] Art Bell:  
-Oh, that's pretty interesting, though. They called them the kids. Stated.
+Oh, that's pretty interesting, though. They called them the kids.
+
+[02:11:29] Bob Lazar:  
+The kids.
+
+[02:11:30] Art Bell:  
+Stated.
 
 [02:11:31] Bob Lazar:  
 And it and actually, it everything looked like it was a setup for a child. So maybe that's where it came from.

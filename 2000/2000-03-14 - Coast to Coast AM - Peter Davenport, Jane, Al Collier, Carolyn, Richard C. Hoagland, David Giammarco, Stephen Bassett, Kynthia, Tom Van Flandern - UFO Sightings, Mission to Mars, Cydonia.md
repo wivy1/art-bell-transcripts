@@ -296,7 +296,7 @@ Okay, Richard, I saw the movie Sunday, and we've had my take is that it was not 
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:17:36] Art Bell:  
-Richard C. Hoagland is here in a moment. Mister David Giammarco will be here. He's been well, actually, he's in Hollywood right now trying to follow the De Palma trail, I guess. So we'll get a report from him and discuss this movie in a little more detail. But just flashing back now to the incident in Arkansas. I got this fax. Art, the crash and cover-up of the object in Arkansas sounds like a repeat of what happened in forty-seven. Al's description of the field being clouded up sounds like what happened after the object at Roswell was recovered. Like the rancher in Roswell, the farmer who owned the field intimidated into silence. The presence of magnesium at the large burn site sounds like a component of what was found in parts and parts that came from the Roswell craft. The breakup of an electrogravitic craft would be the only logical explanation for the magnesium-ringed craters the size of basketballs, the weird lightning seen by Jane, and the bizarre burn marks among the trees. I'll put a question mark there, is obviously another confirmation supporting the existence of electrogravitic craft based on hyperdimensional technology. The same technology that has been described all these years on your show by Richard C. Hoagland. Yours truly, Daniel Perez, Jackson, Michigan. And I thought that fit in quite well. Something for you all to think about. We'll be right back.
+Richard C. Hoagland is here in a moment. Mister David Giammarco will be here. He's been well, actually, he's in Hollywood right now trying to follow the De Palma trail, I guess. So we'll get a report from him and discuss this movie in a little more detail. But just flashing back now to the incident in Arkansas. I got this fax. Art, the crash and cover-up of the object in Arkansas sounds like a repeat of what happened in forty-seven. Al's description of the field being plowed up sounds like what happened after the object at Roswell was recovered. Like the rancher in Roswell, the farmer who owned the field intimidated into silence. The presence of magnesium at the large burn site sounds like a component of what was found in parts and parts that came from the Roswell craft. The breakup of an electrogravitic craft would be the only logical explanation for the magnesium-ringed craters the size of basketballs, the weird lightning seen by Jane, and the bizarre burn marks among the trees. I'll put a question mark there, is obviously another confirmation supporting the existence of electrogravitic craft based on hyperdimensional technology. The same technology that has been described all these years on your show by Richard C. Hoagland. Yours truly, Daniel Perez, Jackson, Michigan. And I thought that fit in quite well. Something for you all to think about. We'll be right back.
 
 [00:19:21] Art Bell:  
 By the way, folks, the current issue of Time Magazine hitting the newsstands right now. And in case you don't get Time, you can go to Richard C. Hoagland's website and it reviews the movie. And let me read you one key paragraph in Time Magazine. Quote: "This solemn, often silly, sometimes beautiful space drama, surely the least fictitious film of director Brian De Palma's career, echoes" (listen now) "Richard C. Hoagland's 1987 book, The Monuments of Mars. Hoagland postulates that the planet was once inhabited by superior beings who left their seed on Earth." So that's what Time Magazine said.
@@ -344,7 +344,13 @@ But if you look at a film, I don't know how many films you've seen in script for
 Yes.
 
 [00:24:05] Richard C. Hoagland:  
-There are a lot of people that don't know, particularly if they're coming from a technical agency, how to read a script and understand how it's going to hit people on the screen. I'll give you an example. One of the things to me, and remember, folks, we warned you. We said go see this movie over the weekend, right? Because next week, Tuesday, we're going to talk about it. So if you haven't seen it, this is a reason to keep eyes here that are going to be blown. There's that touching scene in the barbecue scene up near the front.
+There are a lot of people that don't know, particularly if they're coming from a technical agency, how to read a script and understand how it's going to hit people on the screen. I'll give you an example. One of the things to me, and remember, folks, we warned you. We said go see this movie over the weekend.
+
+[00:24:19] Art Bell:  
+Right.
+
+[00:24:20] Richard C. Hoagland:  
+Because next week, Tuesday, we're going to talk about it. So if you haven't seen it, this is a reason to keep eyes here that are going to be blown. There's that touching scene in the barbecue scene up near the front.
 
 [00:24:29] Art Bell:  
 Yes,
@@ -1130,9 +1136,18 @@ And we know that that trailer was aired on X-Files on the evening of the 27th of
 Let me tell you why I disagree with all this. I'll tell you why I disagree with all this. Because Brian De Palma doesn't have to take NASA's calls. If NASA wanted to show that they were angry, they would call up Touchstone Disney at a higher level and say, "You guys have just burned your bridge to NASA." They wouldn't have to call De Palma. That's what I think.
 
 [01:10:52] Richard C. Hoagland:  
-Yeah, but you don't know what kind of personal relationships were established. I mean, a director who's like a general or an admiral to do this, you have to have a lot of personal English. You got to move people with persuasion and all the other things. There must have been a lot of personal people at NASA that he worked with that maybe feeling really ripped off that they that their worst nightmare has come true, particularly after what appears time.
+Yeah, but you don't know what kind of personal relationships were established. I mean, a director who's like a general or an admiral to do this, you have to have a lot of personal English. You got to move people with persuasion and all the other things. There must have been a lot of personal people at NASA that he worked with that maybe feeling really ripped off that they that their worst nightmare has come true.
 
-[01:11:15] Stephen Bassett:  
+[01:11:14] Art Bell:  
+Yeah.
+
+[01:11:14] Richard C. Hoagland:  
+Particularly after what appeared in Time.
+
+[01:11:16] Art Bell:  
+Yeah.
+
+[01:11:16] Stephen Bassett:  
 Well, we could speculate, but the other point I wanted to make was that besides NASA, which would be a huge beneficiary of final validation of this extraterrestrial reality, whether it's current or ancient,
 
 [01:11:28] Richard C. Hoagland:  
@@ -1181,10 +1196,10 @@ It's a crack. It's a crack in the facade. Look, there have been a lot of people 
 Well, actually, there has been some action in Hollywood, and there are discussions of having me do everything from Oprah to Larry King now, basically to connect the dots to show people most of Americans do not know there is an actual set of images of Cydonia showing a face and structures. Paul Davids, Art, of course, is a name that you recognize.
 
 [01:20:45] Art Bell:  
-Of course,
+Of course.
 
 [01:20:46] Richard C. Hoagland:  
-Unknown Hollywood producer did the Roswell incident for Showtime. He went to see it the other afternoon, and in the break in the intermission between showings, because he actually stayed and saw it twice, he ran into a young man who was really enthralled with the movie, but had no idea that there was a real Cydonia and a real face on Mars and a real controversy. So the question then is, how many people are there like that in the country that need to see it on Larry King? That in fact their tax dollars turned up 30 years ago an extraordinary set of images, and there has been an extraordinary level of independent scientific investigation for the last generation and a half or so around the real issues that De Palma is trying to communicate and code in this film.
+Well-known Hollywood producer did the Roswell incident for Showtime. He went to see it the other afternoon, and in the break in the intermission between showings, because he actually stayed and saw it twice, he ran into a young man who was really enthralled with the movie, but had no idea that there was a real Cydonia and a real face on Mars and a real controversy. So the question then is, how many people are there like that in the country that need to see it on Larry King? That in fact their tax dollars turned up 30 years ago an extraordinary set of images, and there has been an extraordinary level of independent scientific investigation for the last generation and a half or so around the real issues that De Palma is trying to communicate and code in this film.
 
 [01:21:29] Stephen Bassett:  
 Well, there's another important thing. These shows need content. They're desperate for content, and the movie in Cydonia, as it's represented, the movie is it's a modest show. The real Cydonia and the real story is a dozen programs, and so they're not stupid. They're going to seize on this. The public needs to take advantage of it, and we can get rolling. Now, we also need to not forget that all of this is happening right in the middle of a presidential election, an important presidential election, in my opinion. One, it's pits an incredibly ironic one. One, it one, in my opinion, and this is my opinion. Let me make this very clear: that pits the son of the president, who, in my view, was supposed to be the disclosure president in his second term, against the vice president of the president, who beat that man and came into the office with clear interest in UFOs. So, the UFO fan, I believe, is all is back in the context, back in the background, all over the place, and this election is underway. And interestingly enough, in the last month or two, some very interesting things have happened, and one of the most important one is the emergence of John McCain. John McCain has left the campaign, but I can assure you he's going back to the Senate, more powerful than he ever was, and that's the buzz.

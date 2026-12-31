@@ -441,7 +441,13 @@ Okay.
 Okay.
 
 [00:46:46] Matthew Alper:  
-The next part is the neurophysiological argument, and this is now connecting. So here I am suggest- just building up to suggest that maybe this is in our heads. That maybe the fact that it's so universal would suggest that it's coming from part of the brain. So in the last 20-odd years or so, people have started putting people in the midst of prayer in MRIs. Right. They've done it with Franciscan nuns, Buddhist monks, and basically at this point, the hyper-religious of every belief system out there, and what they find is the same thing happens if you meditate or pray or you are in the midst of what you might call a religious or mystical experience.
+The next part is the neurophysiological argument, and this is now connecting. So here I am suggest- just building up to suggest that maybe this is in our heads. That maybe the fact that it's so universal would suggest that it's coming from part of the brain. So in the last 20-odd years or so, people have started putting people in the midst of prayer in MRIs.
+
+[00:47:09] Art Bell:  
+Right.
+
+[00:47:09] Matthew Alper:  
+They've done it with Franciscan nuns, Buddhist monks, and basically at this point, the hyper-religious of every belief system out there, and what they find is the same thing happens if you meditate or pray or you are in the midst of what you might call a religious or mystical experience.
 
 Okay, what happens if you're having one of these experiences, based on the findings of MRIs, is that a couple things happen. One, for instance, your brain's amygdala, part of the limbic system, which is responsible for generating fear and anxiety, gets a decreased blood flow. One of the universal descriptors of a spiritual experience is a sense of euphoria, bliss, tranquility. Normal fears and anxieties are dissipated. It relaxes us, so we kind of have like a built-in drug in our heads if we think about God.
 
@@ -1297,10 +1303,16 @@ And this country suddenly became atheist coast to coast. Aren't you at all worri
 No, because-
 
 [01:58:49] Art Bell:  
-Without the control of the belief in God and some sort of ultimate punishment for doing wrong, you might have to start carrying a gun. Well, you might carry a gun anyway.
+Without the control of the belief in God and some sort of ultimate punishment for doing wrong, you might have to start carrying a gun. Well, you might carry a gun anyway, actually.
 
 [01:59:01] Matthew Alper:  
-Actually, I don't. Well, first of all, they'd be minions, slaves of my cult, and they would do as I tell them.
+I don't. Well, first of all, they'd be minions, slaves of my cult-
+
+[01:59:04] Art Bell:  
+That's right, you're in New York.
+
+[01:59:06] Matthew Alper:  
+And they would do as I tell them.
 
 [01:59:07] Art Bell:  
 Oh.
@@ -1865,7 +1877,7 @@ Okay. As a fellow 8%er, I guess I just came up with something that would actuall
 Okay.
 
 [02:31:46] Caller 4:  
-If I had a near-death experience, and the Great Big Bird showed me a machine that would fold space or whatever, do time travel, and show me how to build it, and then I came back and I built that machine and it worked, as so I would believe in the-
+If I had a near-death experience, and the Great Big Bird showed me a machine that would fold space or whatever, do time travel, and show me how to build it, and then I came back and I built that machine and it worked, as so I would believe in the Great Big Bird.
 
 [02:32:05] Matthew Alper:  
 Well, let me. Haven't you heard many instances of people saying like, "Well, where'd you come up with that idea?" In a dream, people come up with inventions in dreams. The imagination, subconscious and otherwise, is a very powerful force. So if I woke up from a dream and I actually I've done it several times, or my dreams kind of gave me a good idea and I used it in my writing, or I used it in my life, or I, you know, maybe made something up, and I hear it all the time. Inventors like, yeah, I had this crazy dream where I saw myself, blah blah, and they said I decided to try and see if you could actually make it, and that's where their technology came from or their scientific discovery. So again, for me, that wouldn't cut it.
@@ -1889,10 +1901,10 @@ It was a good try.
 Tried a new angle to wiggle in there, but-
 
 [02:33:01] Art Bell:  
-You know it's it was a good try. And Matthew, really, you are so closed-minded that you've been. I mean, some of the examples you've been given really would turn anybody's head. I mean, and change anybody. But-
+You know it's it was a good try. And Matthew, really, you are so closed-minded that you've been. I mean, some of the examples you've been given really would turn anybody's head. I mean, and change anybody's mind.
 
-[02:33:17] Matthew Alper:  
-Okay, listen. You say I'm closed-minded, but anyone who's religious is an atheist for a million other religions. So, like, if you're a sworn Christian, and you might say, look at that guy. At least he's not closed-minded. He believes, but when it comes to all the other religions, he's as hard-lined as I am. But you wouldn't criticize him for that just because he believes in his one thing.
+[02:33:16] Matthew Alper:  
+But you- Okay, listen. You say I'm closed-minded, but anyone who's religious is an atheist for a million other religions. So, like, if you're a sworn Christian, and you might say, look at that guy. At least he's not closed-minded. He believes, but when it comes to all the other religions, he's as hard-lined as I am. But you wouldn't criticize him for that just because he believes in his one thing.
 
 [02:33:39] Art Bell:  
 I might. I might. I'm more open-minded than you think. You're on the air with Matthew Alper. Hello.
@@ -2668,13 +2680,13 @@ Why do you still carry an ancient Jewish name if you're so anti-religious? No ma
 Well, A, I didn't name myself.
 
 [03:20:18] Caller 13:  
-Well, yeah, but you can change it legally. Anybody can. But beyond that, when you were talking about the-
+Well, yeah, but you can change it legally. Anybody can. But beyond that, when you were talking about the system-
 
 [03:20:24] Matthew Alper:  
 Alright, call me Ezekiel instead.
 
-[03:20:25] Caller 13:  
-What?
+[03:20:26] Caller 13:  
+Say what?
 
 [03:20:27] Matthew Alper:  
 Or Big Bird.

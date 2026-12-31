@@ -1296,7 +1296,7 @@ Yes, we're on the air.
 [02:27:28] Caller 2 (Rick Maisel):  
 Oh great!
 
-[02:27:28] Russell Targ:  
+[02:27:28] Art Bell:  
 Sure.
 
 [02:27:29] Caller 2 (Rick Maisel):  
@@ -1339,10 +1339,10 @@ Well, it opens the doors. You know, my problem, thank you, caller, is it opens t
 Well, we're not proving the existence of God. We're saying that the experience of God is available. That the people have described from the beginning of recorded spiritual history what that experience is.
 
 [02:31:06] Art Bell:  
-Well, yes, but one-
+Well, yes, but one might-
 
 [02:31:07] Russell Targ:  
-And it's a very scientific approach.
+And it's very- and it's a very scientific approach.
 
 [02:31:10] Art Bell:  
 Okay, but one might go into the woods or a prairie or a beautiful place and observe the mountains and observe every little beautiful aspect of the intricate, the very intricate nature that's all around us, and say that they see God in that. And in that sense, I understand if that's what you mean by-
@@ -1585,7 +1585,7 @@ Right?
 And people's little brains don't like to be starved for stimulus,
 
 [02:52:06] Caller 3 (Dave):  
-Right.
+Right. Right.
 
 [02:52:06] Art Bell:  
 Yes, but what he did say was interesting, and that was that these people would begin to develop ways of retaining their sanity, kind of like the pilots at the Hanoi Hilton did, playing little mind games and all the rest of it, and developing this and that within the mind to remain sane.
@@ -1851,14 +1851,14 @@ Hi. Hi, Russell.
 [03:14:21] Russell Targ:  
 You're almost a neighbor.
 
-[03:14:23] Caller 6:  
-Pardon?
+[03:14:22] Caller 6:  
+I- Pardon?
 
 [03:14:23] Russell Targ:  
 You're almost a neighbor.
 
 [03:14:25] Caller 6:  
-Oh.
+Oh. Well-
 
 [03:14:25] Russell Targ:  
 I'm in Palo Alto.
@@ -2113,13 +2113,13 @@ But I have not read the AA material. I've never had the AA material in my hands.
 No, but one can imagine the process is the same in conquering.
 
 [03:26:22] Caller 10 (Mike):  
-It is, and I just, I mean, it's probably coincidence, and you're probably right, Art. But the catchphrases are almost identical. I just wanted to.
+It is, and I just, I mean, it's probably coincidence, and you're probably right, Art. But the catchphrases are almost identical, and I just wanted to-
 
 [03:26:30] Russell Targ:  
 Which of the phrases you're talking about?
 
 [03:26:31] Caller 10 (Mike):  
-Well, you mentioned the steps, the fear and resentment, the path to gratitude. There were several, and you know, I haven't written them down, and I'm kind of it's kind of late at night, but I just thought I'd ask if you'd read that chapter. And-
+Well, you mentioned the steps, the fear and resentment, the path to gratitude. There were several, and you know, I haven't written them down, and I've- I'm kind of- it's kind of late at night, but I just thought I'd ask if you'd read that chapter. And-
 
 [03:26:45] Art Bell:  
 Oh, I don't find that surprising at all.

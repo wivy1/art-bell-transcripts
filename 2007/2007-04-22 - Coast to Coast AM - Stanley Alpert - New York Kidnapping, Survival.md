@@ -17,10 +17,34 @@ Engineers at the University of Glasgow in Scotland are designing a new breed of 
 Yeah, Art. Yeah. Great to be on. If I was alien civilization, I would probably look at the planet and assume that the dolphins are the intelligent life because they just play in the water all day, and I would wonder who in the heck these humans are.
 
 [00:13:17] Art Bell:  
-Well, and look, I don't really think that's the case. I mean, you know, an alien species would look at our cities. Why because our machines, cars, rockets, they would see we have things in orbit. No, they would look at us. They would look at humans as, you know, the rulers of the planet. But they might not like what they see.
+Well-
+
+[00:13:18] Caller 1:  
+And, uh-
+
+[00:13:18] Art Bell:  
+Look, I don't really think that's the case. I mean, you know, an alien species would look at our cities.
+
+[00:13:24] Caller 1:  
+Well, I'm being kind of-
+
+[00:13:24] Art Bell:  
+They would look at our machines, cars, rockets, they would see we have things in orbit. No, they would look at us. They would look at humans as, you know, the rulers of the planet. But-
+
+[00:13:36] Caller 1:  
+Well, I-
+
+[00:13:36] Art Bell:  
+They might not like what they see.
 
 [00:13:39] Caller 1:  
-Yeah, I am being a little facetious. I would probably just sit back and wait. It looks like between the energy issues and climate issues and the space debris catastrophe that we seem to be rapidly heading towards, you know, we're on a real path to hurting ourselves. And I would probably just sit back and watch the fireworks.
+Yeah, I am being a little facetious.
+
+[00:13:41] Art Bell:  
+Right.
+
+[00:13:41] Caller 1:  
+I would probably just sit back and wait. It looks like between the energy issues and climate issues and the space debris catastrophe that we seem to be rapidly heading towards, you know, we're on a real path to hurting ourselves. And I would probably just sit back and watch the fireworks.
 
 [00:14:01] Art Bell:  
 Yeah, if they looked at our planet and said, "What a beautiful, blue, wonderful planet! Look at all the water and the natural resources." But we don't have to invade. We just have to wait a little longer, and it'll all be ours.
@@ -300,8 +324,8 @@ Oh, they were there.
 [00:28:28] Caller 6 (Tom):  
 They were there. They still live in denial over this. They don't. I mean, we brought me and my sister just recently after talking to my sister. Me and my sister, we both brought it up to my parents, and my parents are like, "What are you talking about?"
 
-[00:28:44] Art Bell:  
-Well, you know, I guess that's the way it goes sometimes. Older people just don't want to admit that they saw something that they simply can't explain. It's kind of like the military. Military doesn't want to really admit there's something out there they cannot control. Wildcard line, you're on the air. Hello.
+[00:28:42] Art Bell:  
+Mm-hmm. Well, you know, I guess that's the way it goes sometimes. Older people just don't want to admit that they saw something that they simply can't explain. It's kind of like the military. Military doesn't want to really admit there's something out there they cannot control. Wildcard line, you're on the air. Hello.
 
 [00:29:00] Caller 7 (Mike):  
 Hello, Art. This is Mike calling from Auburn, Washington. How are you?
@@ -388,7 +412,7 @@ Well, so that we can- Remember that guy you had years ago? I bought his book, Do
 Oh, yes.
 
 [00:32:59] Caller 8:  
-Okay, his book. I've only bought two books off your people there, but you know those crop circles. He shows you. So you want to get some people together who can build a craft, and those who have the instructions and have the money for it. You see, now you can afford, Art, to go up there and ride around the spaceships. You know, average Joe here make 50 grand or less. We can't actually afford that. But you have all these experts coming out here talking about that they know the secrets of anti-gravity and can and they write these books on it. And we want to find out who's got the truth. And with enough money, you know, I'd be more than happy to give you $1 a month. You know, considering if most of your listeners did that, you orchestrated so that somebody with some property would come out there and maybe take shifts. I'd be happy to work on a project like that, and try to find out what works and what doesn't work before the big rock comes and gets us, or you know, the new the thirteenth planet. Whatever happens, if Uncle Sam is doing this stuff already, which you seem to you know is good, pretty good chance there is, we can do the same thing too. And if it costs money, I'll bet you if you ask, a lot of people would send you a buck a month so to be able to afford something like that. And you got all those Art’s Parts and everything that you don't use. And I think you know you should do that. Be our leader and make something happen.
+Okay, his book. I've only bought two books off your people there, but you know those crop circles. He shows you. So you want to get some people together who can build a craft, and those who have the instructions and have the money for it. You see, now you can afford, Art, to go up there and ride around the spaceships. You know, well, us average Joe here make 50 grand or less. We can't actually afford that. But you have all these experts coming out here talking about that they know the secrets of anti-gravity and can and they write these books on it. And we want to find out who's got the truth. And with enough money, you know, I'd be more than happy to give you $1 a month. You know, considering if most of your listeners did that, you orchestrated so that somebody with some property would come out there and maybe take shifts. I'd be happy to work on a project like that, and try to find out what works and what doesn't work before the big rock comes and gets us, or you know, the new the thirteenth planet. Whatever happens, if Uncle Sam is doing this stuff already, which you seem to you know is good, pretty good chance there is, we can do the same thing too. And if it costs money, I'll bet you if you ask, a lot of people would send you a buck a month so to be able to afford something like that. And you got all those Art’s Parts and everything that you don't use. And I think you know you should do that. Be our leader and make something happen.
 
 [00:34:17] Art Bell:  
 All right. Well, first of all, I am certainly not rich enough, nor do I know anybody who is to go be riding around in rocket ships. Save those who have booked a passage on the space shuttle for a short period of time. I guess you can pay for that around $20 million is what I hear the going rate is. But I'm certainly nowhere near that category. Thank you. East of the Rockies, you're on the air.
@@ -586,10 +610,10 @@ Yeah, in the government, I did a case with them, and now that I'm in private pra
 Were they forced to put it in, or is this something they voluntarily went ahead with?
 
 [00:43:41] Stanley Alpert:  
-Yeah, they were not forced to put it in. That's the story that they want people to believe, but the real story is totally different than that. They started putting it in years in advance of any kind of a legal requirement to put it in. They did it at the time. You know, lead had to come out of gasoline. They needed something to make cars run better, so they needed something, and there were several alternatives they could have used. They picked MTBE because it was cheaper than the alternatives. It's made out of a byproduct of the refining process, so they were able to do it cheaper, and in fact there was some evidence that it helped gasoline burn better and might help with the air pollution problem. The problem is in house as we learned from the documents that were discovered in these cases, their hydrogeologists were telling them, "You better not do this, guys. You're going to pollute the groundwater all across the country. It's going to get in drinking water supplies."
+Yeah, they were not forced to put it in. That's the story that they want people to believe, but the real story is totally different than that. They started putting it in years in advance of any kind of a legal requirement to put it in. They did it at the time. You know, lead had to come out of gasoline. They needed something to make cars run better, so they needed something, and there were several alternatives they could have used. They picked MTBE because it was cheaper than the alternatives. It's made out of a byproduct of the refining process, so they were able to do it cheaper, and in fact there was some evidence that it helped gasoline burn better and might help with the air pollution problem. The problem is in house as we learned from the documents that were discovered in these cases, their hydrogeologists were telling them, "You better not do this, guys. You're going to pollute the groundwater all across the country. It's going to get in drinking water supplies." And they said, "Well, keep-"
 
 [00:44:36] Art Bell:  
-And they, I'm pretty sure that in Northern California, in parts of California, there were some really severe cases of that.
+Matter of fact, I'm pretty sure that in Northern California, in parts of California, there were some really severe cases of that.
 
 [00:44:43] Stanley Alpert:  
 Yeah. Well, the two cases that are very famous are the Lake Tahoe case.
@@ -850,10 +874,16 @@ That's right. That's right. So I purposely looked down in a way so that they wou
 Did they say anything initially?
 
 [01:16:56] Stanley Alpert:  
-Yeah. Well, I can't use the words on national radio, but you know, get in the f in car, m f. You know, we'll blow your f in head off.
+Yeah. Well, I can't use the words on national radio, but you know, get in the effing car, M-F-er.
+
+[01:17:03] Art Bell:  
+Uh-huh.
+
+[01:17:03] Stanley Alpert:  
+You know, we'll blow your effing head off.
 
 [01:17:06] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:17:06] Stanley Alpert:  
 Yeah, and then once they had me in the back seat, like I said, I'm looking down. The leader actually was a very well spoken guy who starts explaining to me that I need to give him his my wallet and he wants my PIN number and that you know I better cooperate or his henchmen will murder me and that they're going to take me to the bank and take out some money.
@@ -862,7 +892,13 @@ Yeah, and then once they had me in the back seat, like I said, I'm looking down.
 Huh. Um, this seems like an awfully well-equipped mugging to me. I mean, they didn't really know who you were, did they?
 
 [01:17:42] Stanley Alpert:  
-No, they didn't. And it was only about 15 minutes into it before they asked me what I did for a living because you know they took me to the bank, they drove me over there, got my PIN number out. The leader of the gang goes in to get the money, and you know there's a $1,000 daily limit, and so they're trying to figure out, well, how can I get more money? And they're asking me how much money I have in my savings account. Well, I had to fess up that you know my life savings that I you know it sweated over you know working at a law firm before I went in the government was sitting there, and you know, and they're like, whoa, what do you do for a living? And I couldn't lie about it because my business card was in my wallet.
+No, they didn't. And it was only about 15 minutes into it before they asked me what I did for a living because you know they took me to the bank, they drove me over there, got my PIN number out. The leader of the gang goes in to get the money, and you know there's a $1,000 daily limit.
+
+[01:18:02] Art Bell:  
+Right.
+
+[01:18:02] Stanley Alpert:  
+And so they're trying to figure out, well, how can I get more money? And they're asking me how much money I have in my savings account. Well, I had to fess up that you know my life savings that I'd, you know, sweated over you know working at a law firm before I went in the government was sitting there, and you know, and they're like, whoa, what do you do for a living? And I couldn't lie about it because my business card was in my wallet.
 
 [01:18:24] Art Bell:  
 Right.
@@ -936,8 +972,14 @@ All right. Well, were you nevertheless putting together in your mind a mental pi
 [01:23:42] Stanley Alpert:  
 I mean, one of the things that's real interesting. I think I don't want anybody who's driving right now to do this, but anybody who's at home in a safe place, if you close your eyes for a few minutes, you'll see that you can see a lot with only your ears. It's amazing what your what you can pick up through your other senses besides sight, and so you know. Once I was blindfolded, I just went into that mode, and I. The one thing that's really interesting, also, is that you know I think none of us really knows how we're going to perform when we're challenged in this way, but you have extraordinary strength in you when you're when you have an emergency like this happening, and I was very focused, so I was listening to everything that was happening. I, anytime I had the chance to sort of negotiate for my life by being polite or giving a decent answer that wouldn't make them angry, I would do it, and I also started gathering clues from the minute I was in there.
 
-[01:24:45] Art Bell:  
-What kind of stuff were they asking you anyway? Obviously about the money, but what other stuff? I mean, one of the things. I mean, obviously they asked, "What do you do for a living?" I'm a federal prosecutor. Okay, boom.
+[01:24:44] Art Bell:  
+Uh-huh. What kind of stuff were they asking you anyway? Obviously about the money, but what other stuff?
+
+[01:24:51] Stanley Alpert:  
+I mean, one of the things-
+
+[01:24:51] Art Bell:  
+I mean, obviously they asked, "What do you do for a living?" I'm a federal prosecutor. Okay, boom.
 
 [01:24:57] Stanley Alpert:  
 Yeah, yeah. Well, I'm an assistant U.S. attorney. One of the things that's really that I like about my own book is that it's both incredibly scary and also really funny. I mean, these guys are actually trying to relate to me and figure out what was going on. So you know, they're like, you know, you got a wife? No. You got a car? No, I live in Manhattan. Who has a car?
