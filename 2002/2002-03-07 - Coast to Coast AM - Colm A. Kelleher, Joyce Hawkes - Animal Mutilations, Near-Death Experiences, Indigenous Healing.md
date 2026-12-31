@@ -2179,16 +2179,16 @@ Okay, sir.
 [02:33:37] Caller 7 (Joe):  
 Hi, Joyce. It's Joe from Boston.
 
-[02:33:42] Joyce Hawkes:  
+[02:33:39] Joyce Hawkes:  
 Hi.
 
-[02:33:43] Caller 7 (Joe):  
+[02:33:39] Caller 7 (Joe):  
 Hi, Joyce. Art, a comment and a question. Joyce, I am blind and I cannot get to your website. So if you'd be kind to give your contact information, I appreciate it. Do you help cats and animals with cancer and people that have suffered years of mental abuse and have memory problems and fear and can't do much and have been estranged from their family? Because a lot of people don't believe in these healers because some of them are outrageous in their prices. The ones-
 
-[02:34:04] Joyce Hawkes:  
+[02:34:01] Joyce Hawkes:  
 Yeah.
 
-[02:34:04] Caller 7 (Joe):  
+[02:34:01] Caller 7 (Joe):  
 that are really true don't charge for people that don't have it and charge for the people that have it. You know that's the way it should be.
 
 [02:34:07] Art Bell:  

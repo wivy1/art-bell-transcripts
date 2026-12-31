@@ -207,10 +207,10 @@ Once again, here I am, and I want to tell you everybody. Back to Don McAlvany in
 
 Back now to Don McAlvany. Hi, Don.
 
-[00:23:28] Don McAlvany:  
+[00:23:21] Don McAlvany:  
 How you doing, Art?
 
-[00:23:29] Art Bell:  
+[00:23:22] Art Bell:  
 Okay, we were talking about the downsizing that's going on, and that's a polite word that might not do justice to the amount of it that's going on right now with Haiti and Cuba. We've got 50 ships and 10,000 GIs absorbed. They tell me we are strained to the limit right now with- regarding, regarding what we've got, sea power in the Caribbean. So I guess that goes toward backing up what you're saying about how far we're downsizing.
 
 [00:23:55] Don McAlvany:  
@@ -220,10 +220,10 @@ So they rapidly are disarming. I think it's interesting to note little wars like
 
 When you read George Orwell's "Nineteen Eighty-Four," which is certainly being imposed on America today, a very comparable type type situation. Yeah, that Big Brother constantly had to have his little regional wars that he would send the people out and he would entertain-
 
-[00:25:26] Art Bell:  
+[00:25:19] Art Bell:  
 Right.
 
-[00:25:27] Don McAlvany:  
+[00:25:20] Don McAlvany:  
 The people with and keep their- keep them busy. You know, it was kind of like having a Super Bowl game. You know, three times a year, you have a regional war or whatever. And I'm reminded of that. I mean, it is bizarre. I-
 
 [00:25:32] Art Bell:  
@@ -232,13 +232,25 @@ Well, isn't the measure, Don, of anything we do like this: where is our national
 [00:25:54] Don McAlvany:  
 It is, it is beyond bizarre that we're doing this, and I think you know it's partly to occupy the military. You've got to give the military, what's left of the military, an excuse to exist. It's partly to show the strength of the new world order because before it's all over, this will be a United Nations operation, and you got to have these little periodic United Nations wars to build up the credibility of the UN and its so-called New World Army. I think there are probably some hidden things that we don't see.
 
-But the point is, do you, do our listeners, do you, or do I want to have our sons and daughters give their blood and spill their blood on the shores of Haiti to install a Marxist dictatorship in a country that that we have no business, we have no national security interest there? It is a downtrodden, probably the poorest country in the world with AIDS and everything else. What in the world are we invading Haiti for?
+But the point is, do you, do our listeners, do you, or do I want to have our sons and daughters give their blood and spill their blood on the shores of Haiti to install a Marxist dictatorship in a country that that we have no business, we have no national security interest there? It is a downtrodden, probably the poorest country in the world with AIDS and everything else. What in the world are we invading Haiti for? But-
 
 [00:26:48] Art Bell:  
 I don't know. And Don, I've thought about this. If I were Sadrists and I looked at Clinton and I looked at what Clinton's done so far, and I looked at Somalia and how he behaved when he got hurt in Somalia, I would dispense a bunch of people with automatic weapons throughout Port-au-Prince and up into the hills, and I would start a war of attrition and terrorism against USGIs once they hit the island.
 
 [00:27:13] Don McAlvany:  
-And I think that's exactly what he will do. And I think it's going to be like Somalia, where we find out there's a lot more resistance than we think, and they're going to start drawing our blood. Exactly, and then eventually we'll move the United Nations in to try to operate the island and the country and so forth.
+And I think that's exactly what he will do. And I think it's going to be like Somalia, where we find out there's a lot more resistance than we think, and-
+
+[00:27:20] Art Bell:  
+Mm-hmm.
+
+[00:27:20] Don McAlvany:  
+We're going to- they're going to start drawing our blood.
+
+[00:27:22] Art Bell:  
+Exactly.
+
+[00:27:23] Don McAlvany:  
+And then eventually we'll move the United Nations in to try to operate the island and the country and so forth.
 
 It's bizarre, but you can't separate these things from the whole concept of the New World Order. An awful lot of things that you see him doing that don't seem to make sense make sense if you put them within the context of the New World Order, the buildup of the United Nations, the move of the U.S. military into the United Nations, and this whole strategy for world government over the next five, six, seven years that the establishment folks in America and Europe and elsewhere are pushing. A lot of things that we look at and say this just makes absolutely no sense. What in the world are these guys? You know, the gods will destroy, they first make mad. I mean, my gosh, these guys are crazy. No, they're not crazy. There is a plan. There is a strategy behind an awful lot of these things, and that's where you come to the New World Order and what they're doing to try to put it together.
 
@@ -250,13 +262,13 @@ Yes and no. I think what you have said is essentially true. From about 1945 unti
 
 The United Nations was geared to be a vehicle for world government. They set up an agreement, a side agreement, that every commander of every military operation, the UN would always be always be a Russian general officer, and that's why the ChiComs, the North Koreans, always knew what MacArthur was going to do in Korea before our troops did because it was being fed back through Russia. And so this thing has stirred the pot, and it's been kind of a Trojan horse. But as you say, a very ineffectual Trojan horse.
 
-[00:30:04] Art Bell:  
+[00:29:57] Art Bell:  
 Well, look at- look at-
 
-[00:30:05] Don McAlvany:  
+[00:29:58] Don McAlvany:  
 On the East River.
 
-[00:30:06] Art Bell:  
+[00:29:59] Art Bell:  
 Yeah, look at Somalia. I mean, the UN finally got themselves in big trouble in Somalia. They were doing the whole wrong approach. They were with the way they were trying to get things done. Finally, we had a big incident. Clinton had to back away, and even appeared for a time to be angry at what the UN was doing, and sort of threatened to do everything unilaterally.
 
 [00:30:22] Don McAlvany:  
