@@ -3370,7 +3370,7 @@ Oh, there you go.
 Cloaking device, Klingons. Don't you remember? Didn't you watch Star Trek?
 
 [02:12:52] Caller 38 (Chris):  
-I'm not a Trekker. I don't like that.
+I'm not a Trekkie. I don't like that.
 
 [02:12:54] Art Bell:  
 All right. Well, that's a cloaking device.
@@ -4544,7 +4544,13 @@ Yes.
 Well, since when in Washington are you not allowed to have a gun in your home?
 
 [02:52:23] Caller 54 (Valerie):  
-You could have a gun in your home, but if there are in your home and they're counting weapons, and you have your pistol laid out and you're cleaning it.
+You could have a gun in your home, but if there are in your home and they're counting weapons.
+
+[02:52:28] Art Bell:  
+Oh, so, so in other words-
+
+[02:52:28] Caller 54 (Valerie):  
+And you have your pistol laid out and you're cleaning it.
 
 [02:52:31] Art Bell:  
 Yes.

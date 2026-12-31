@@ -1655,7 +1655,7 @@ Once again, my guests, and welcome back you two.
 Thank you.
 
 [01:41:43] Art Bell:  
-I get a lot of questions by computer with something called Fast Blast, which people can do from my website. And Joe in Providence, Rhode Island, would like to know if you have ever had a voice respond to your thoughts, in other words, something unspoken that that would indicate that perhaps they can read thoughts as well as allow voices.
+I get a lot of questions by computer with something called Fast Blast, which people can do from my website. And Joe in Providence, Rhode Island, would like to know if you have ever had a voice respond to your thoughts, in other words, something unspoken that that would indicate that perhaps they can read thoughts as well as aloud voices.
 
 [01:42:11] Barbara McBeath:  
 We have had a ghost voice come in and say a word prior to one of us saying that word.

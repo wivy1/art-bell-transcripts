@@ -1769,7 +1769,13 @@ Okay.
 All right.
 
 [02:27:42] Art Bell:  
-All right. Thank you very much. Wild Card Line, you're on the air with Alan Mesher and Art Bell. Good morning.
+All right. Thank you very much. Wild Card Line, you're on the air-
+
+[02:27:44] Caller 11:  
+Hello?
+
+[02:27:45] Art Bell:  
+With Alan Mesher and Art Bell. Good morning.
 
 [02:27:46] Caller 11:  
 Yes. Good morning. Can you hear me?

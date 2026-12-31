@@ -2149,13 +2149,31 @@ Yeah.
 I'm wondering if that's a way to get around that problem.
 
 [01:57:10] Art Bell:  
-Well, I don't know. I I don't know about look. India and Pakistan are the ones, the combatants, and it would be hard enough for me to imagine unconditional love their direction. Although I could imagine that, but at Kashmir right now, I more or less have unconditional hate and hope that the present occupants that perpetrated this awful thing on the U.S. die. Check this out.
+Well, I don't know. I I don't know about look. India and Pakistan are the ones, the combatants, and it would be hard enough for me to imagine unconditional love their direction. Although I could imagine that, but at Kashmir right now, I more or less have unconditional hate and-
+
+[01:57:31] Caller 16:  
+Yeah.
+
+[01:57:31] Art Bell:  
+And hope that the present occupants that perpetrated this awful thing on the U.S. die.
+
+[01:57:39] Caller 16:  
+Check this out.
+
+[01:57:39] Art Bell:  
+So-
 
 [01:57:40] Caller 16:  
 All right, check this out.
 
 [01:57:41] Art Bell:  
-Yes, I'm sure you're right. By the way,
+Yes.
+
+[01:57:42] Caller 16:  
+Um-
+
+[01:57:44] Art Bell:  
+I'm sure you're right, by the way.
 
 [01:57:45] Caller 16:  
 Yeah, yeah. No, and and I I really you know I really like the way your honesty about wanting that that feeling of you know righteous revenge or whatever. I mean, I think we all feel it to some degree, and so and sort of wrestling with the other side of it and stuff.

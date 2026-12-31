@@ -52,11 +52,11 @@ Okay, well, my terminology might have been a little off, but I meant the same th
 [00:16:45] Art Bell:  
 Yeah, mass mind control is something the U.S. government would like to do.
 
-[00:16:51] Caller 1 (Kenny):  
-Or mass telepathy, possibly.
+[00:16:49] Caller 1 (Kenny):  
+Mm-hmm. Or mass telepathy, possibly.
 
 [00:16:54] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:16:54] Caller 1 (Kenny):  
 Anyway, what I'd like to say is, I remember that great experiment you did with all the people where you all changed the weather, and you had all the Art Bell listeners.
@@ -572,13 +572,13 @@ And I think that's one of the issues that's confusing people. For instance, let 
 Confusing, it's confusing me, Stephen. So, what's your answer? Do you have one?
 
 [00:52:08] Stephen Quayle:  
-Yeah, I do have one. First of all, the bottom line is you can take specific solvents like DMSO, and you can actually put anthrax spores into the DMSO and rub it on the skin. It you can have it absorbed into the skin that way. Also, in about 1986, the American Stamp Collecting Society-I think it's called the American Philatelic or-
+Yeah, I do have one. First of all, the bottom line is you can take specific solvents like DMSO, and you can actually put anthrax spores into the DMSO and rub it on the skin. It you can have it absorbed into the skin that way. Also, in about 1986, the American Stamp Collecting Society-I think it's called the American Philatelistic or-
 
 [00:52:29] Art Bell:  
 Oh my God!
 
-[00:52:31] Stephen Quayle:  
-Said that they could even insert the anthrax spores into the stamps, Art, and that the glue would provide a medium for the growth. This was written up in a publication of theirs in 1986.
+[00:52:30] Stephen Quayle:  
+Society, said that they could even insert the anthrax spores into the stamps, Art, and that the glue would provide a medium for the growth. This was written up in a publication of theirs in 1986.
 
 [00:52:44] Art Bell:  
 Oh my God, I never even thought of that.
@@ -947,7 +947,13 @@ Mm-hmm.
 He then goes on to say, and I've got his quote in my book. He then goes on to say that, and if they wanted to forego the remote airplanes, they could do it as long as they're willing to crash the airplanes themselves. Now I think that's kind of interesting. That was said obviously pretty much six years, about six and a half years before the event. But Dark Winter, what you just brought up, and Sam Nunn, these are people in the know. Obviously, Sam Nunn was on the Senate Intelligence Committee. So you know what's amazing to me is we spend trillions, not even billions, but trillions on defense, trillions on intelligence gathering capabilities. We've got every spy satellite in the world. You know they can read whatever they can read. And the bottom line is, they tell me they didn't know this was coming. I don't buy it, Art.
 
 [01:28:43] Art Bell:  
-Yeah, I know. I don't buy it either. Again, you look at two things. You look at intent and capability. We already know about intent. That was settled on September 11th. And as far as capability is concerned, I am afraid that I do believe that they possess these things or can get them easily, and probably already have them. And even worse yet, probably already have them in this country. So I would say we're looking at the probability of a wider and bigger attack, not the possibility, not the scary science fiction scenario of what might happen, but even the probability of it. Is that going too far?
+Yeah, I know.
+
+[01:28:43] Stephen Quayle:  
+I don't buy it at all.
+
+[01:28:44] Art Bell:  
+I don't buy it either. Again, you look at two things. You look at intent and capability. We already know about intent. That was settled on September 11th. And as far as capability is concerned, I am afraid that I do believe that they possess these things or can get them easily, and probably already have them. And even worse yet, probably already have them in this country. So I would say we're looking at the probability of a wider and bigger attack, not the possibility, not the scary science fiction scenario of what might happen, but even the probability of it. Is that going too far?
 
 [01:29:26] Stephen Quayle:  
 No, I think that's being very honest. And see, well, we can tell people that the probability is very high, and that the-and I would even go one step further. I would say these individuals have these weapons in their hands. They're waiting for the go. You know, this is something people lose track of in terrorism. Terrorism is always got somebody controlling the money behind the scenes. Terrorism is foreign policy with plausible denial attached to it. It doesn't matter if it's Russia or China or Cuba or Syria, Iran, Iraq, you know, all the different countries that the United States has identified as being state sponsors of terrorism, and isn't it interesting now that our president is trying to get, you know, Russia's help and China's help in the war on terrorism?
@@ -1403,7 +1409,19 @@ Well, you know, I am aware of that, but I can share this with you. Where the fac
 That's correct. In the news, it was on the news. Art, you sort of just missed it because they were talking about. There's a guy reporting in the background. He's going. You hear explosions in the background. He was saying, and they tried to quiet that up.
 
 [02:13:24] Art Bell:  
-Yeah, I saw. No, I saw that. All right, I appreciate the call, sir. Yeah, I saw that. I think though, what I did not see was this Ebola outbreak. I guess it hit the news, but it seems to me all the talking heads ought to be talking about this and asking. It seems like it's tailor made for them. Is this a message? What do we know about this outbreak, if anything? It just it does seem like a clear message. What a strange place for Ebola to break out. East of the Rockies, you're on the air with Steve Quayle. Hello.
+Yeah, I saw it.
+
+[02:13:25] Caller 10 (Robert):  
+But we did attack.
+
+[02:13:26] Art Bell:  
+No, I saw that.
+
+[02:13:26] Caller 10 (Robert):  
+Yeah.
+
+[02:13:27] Art Bell:  
+All right, I appreciate the call, sir. Yeah, I saw that. I think though, what I did not see was this Ebola outbreak. I guess it hit the news, but it seems to me all the talking heads ought to be talking about this and asking. It seems like it's tailor made for them. Is this a message? What do we know about this outbreak, if anything? It just it does seem like a clear message. What a strange place for Ebola to break out. East of the Rockies, you're on the air with Steve Quayle. Hello.
 
 [02:14:02] Caller 11:  
 Oh yes, Art. Hello, Art.
@@ -1529,7 +1547,7 @@ That's perfectly fine. What I was wondering if your guest is aware of that.
 All right. Let's find out. Are you aware of this so-called nano bomb? This thing that they-it's not futuristic. It's not on the planning boards. It's real. It's available now, and it's some sort of nanotechnological bomb that will literally destroy these evil viruses.
 
 [02:19:44] Stephen Quayle:  
-Right. I saw it on Richard C. Hoagland's website last night, Art.
+Right. I saw it on Richard Hoagland's website last night, Art.
 
 [02:19:47] Art Bell:  
 Yes.

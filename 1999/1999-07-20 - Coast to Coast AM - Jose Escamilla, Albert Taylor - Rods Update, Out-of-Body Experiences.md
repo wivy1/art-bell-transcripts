@@ -2146,10 +2146,16 @@ Right. Right. It- it'll keep you rooted.
 So what- that's a good question. Yeah. So, what do you say to those people?
 
 [02:19:01] Albert Taylor:  
-Well, pain is a very dominant force when we feel it, but- and this is- you've probably seen this many, many times on different shows and read about this. Something interesting about some particular yogis, and even if you've seen some practices in India where they do body piercing and hang things from the nipples and all kinds of things that would make us cringe over here, but they have trained their minds to ignore the pain and are very, very successful at it. I'm not saying that everybody who has an abnormality going on in their physical body can do this, but you know what? It's a great start because I do believe that the mind, the consciousness, soul consciousness dictates to the physical body when it's well trained and not the other way around. So practicing to control your thoughts and your body and in simple experiments like the heart rate. Practice on slowing that down, things like that. The further you train your body, your mind, the more you're going to be able to ignore your five senses and what they're telling you. And I do believe that it still is possible to escape that.
+Well, pain is a very dominant force when we feel it, but- and this is- you've probably seen this many, many times on different shows and read about this. Something interesting about some particular yogis, and even if you've seen some practices in India where they do body piercing and hang things from the nipples and all kinds of things that would make us cringe over here, but they have trained their minds to ignore the pain and are very, very successful at it. I'm not saying that everybody who has an abnormality going on in their physical body can do this.
+
+[02:19:39] Art Bell:  
+Right.
+
+[02:19:39] Albert Taylor:  
+But you know what? It's a great start because I do believe that the mind, the consciousness, soul consciousness dictates to the physical body when it's well trained and not the other way around. So practicing to control your thoughts and your body and in simple experiments like the heart rate. Practice on slowing that down, things like that. The further you train your body, your mind, the more you're going to be able to ignore your five senses and what they're telling you. And I do believe that it still is possible to escape that physical reality.
 
 [02:20:10] Art Bell:  
-So in other words, intractable pain is not an intractable problem.
+Gotcha. So in other words, intractable pain is not an intractable problem.
 
 [02:20:14] Albert Taylor:  
 Right. I don't- I believe, and it's not easy, but it's definitely possible.
@@ -2329,10 +2335,13 @@ Right. Raymond has done it. I've talked to Raymond about it, and a lot of other 
 Yeah, because I was staring in the mirror for a long time, and I could really put on a show, but of course nobody else would see it.
 
 [02:30:31] Albert Taylor:  
-Right.
+Right. Right.
 
 [02:30:32] Caller 8:  
 Well, listen, thanks a lot, and, Art, keep up the good work. Enjoy my radio.
+
+[02:30:35] Albert Taylor:  
+You're welcome.
 
 [02:30:36] Art Bell:  
 All right, my friend, thank you very much.
@@ -2800,7 +2809,13 @@ Hi. I have a question and a comment.
 All right.
 
 [02:50:30] Caller 13:  
-Okay, my question concerns the vibrational state that people describe at the beginning of an out-of-body experience. Is it possible that that can feel like being violently tossed to the left and right, even though you're aware that your body isn't physically moving?
+Okay, my question concerns the vibrational state that people describe at the beginning of an out-of-body experience.
+
+[02:50:36] Albert Taylor:  
+Mm-hmm.
+
+[02:50:37] Caller 13:  
+Is it possible that that can feel like being violently tossed to the left and right, even though you're aware that your body isn't physically moving?
 
 [02:50:44] Albert Taylor:  
 Well, that's a little different. What that is, in a lot of cases, is that's the astral body rocking, trying to get free. You've gone past the vibrational stage. That's actual like borderline disconnection.
@@ -2869,7 +2884,7 @@ Oh, I'm gonna have to yell.
 Yeah.
 
 [02:52:19] Caller 14:  
-I have a sleeping house, of course.
+I got a sleeping house, of course.
 
 [02:52:20] Art Bell:  
 That's better. Go ahead.
@@ -2926,7 +2941,7 @@ Excellent.
 Which was about a year ago. We had martinis together. Well, he taught me how to drink martinis. He- and I told my mom about it because he gave her a massage in my- in the visitation.
 
 [02:53:30] Albert Taylor:  
-Fascinating.
+That's amazing.
 
 [02:53:31] Caller 14:  
 Which comforted her, but it seems that I don't know if I'm just not remembering.
@@ -2950,13 +2965,19 @@ Right.
 When I was like on the ceiling trying to re-enter.
 
 [02:53:56] Albert Taylor:  
-Right. So, and you didn't-
+Right. So, and you didn't will this experience, right?
 
 [02:53:57] Caller 14:  
-And I could feel myself trying to fight it when I would be leaving. When I was about 15.
+And I could feel myself trying to fight it when I would be leaving.
+
+[02:54:01] Albert Taylor:  
+Mm-hmm.
+
+[02:54:01] Caller 14:  
+When I was about 15.
 
 [02:54:03] Albert Taylor:  
-Were you trying to have an out-of-body experience, or it just happened?
+Mm. Were you trying to have an out-of-body experience, or it just happened?
 
 [02:54:06] Caller 14:  
 That was when I was younger.
@@ -3256,9 +3277,24 @@ Okay, and of course, it's mental travel too.
 Right. Well, that's a different vibrational level.
 
 [02:59:42] Caller 16:  
-I do want you to kind of like talk a little bit about how you can raise your vibration so you can avoid many of the negative things, because sometimes people do experience. I would like to talk about one experience very quickly. It'll take a minute. In the beginning, when I tried to move out of the body, this was in '73, and I was living with a young lady, and I was out of the body. She went to the bathroom, and when she came back, she saw me in two places at the same time, in bed and you know out of the body, and she saw that, and I did concur. I did have the experience of seeing her trying to communicate to tell her not to scream.
+I do want you to kind of like talk a little bit about how you can raise your vibration so you can avoid many of the negative things, because sometimes people do experience.
+
+[02:59:52] Albert Taylor:  
+Right. Right.
+
+[02:59:52] Caller 16:  
+I would like to talk about one experience very quickly. It'll take a minute.
+
+[02:59:57] Albert Taylor:  
+Mm-hmm.
+
+[02:59:58] Caller 16:  
+In the beginning, when I tried to move out of the body, this was in '73, and I was living with a young lady, and I was out of the body. She went to the bathroom, and when she came back, she saw me in two places at the same time, in bed and you know out of the body, and she saw that, and I did concur. I did have the experience of seeing her trying to communicate to tell her not to scream.
 
 [03:00:18] Albert Taylor:  
+Wow.
+
+[03:00:19] Art Bell:  
 Wow.
 
 [03:00:19] Caller 16:  

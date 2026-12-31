@@ -1389,7 +1389,19 @@ Well, wait, but once you're past that, and you're, you know, you're getting freq
 Oh, once you get there, you'll never- My mother is 80 years old, and she's been having these experiences since she was a little girl. It wasn't up until her about maybe six or seven years ago that I shared with her what this really is. And since her first full-blown out-of-body experience without fear, she has never gone back to not wanting them. And she's 80, so it's changed her life after seven and a half decades, and she has never been the same. So that's how wonderful this thing is. She dreaded it all this time, but now it's the most incredible thing in her whole life at this late- at late stage in her life.
 
 [01:17:54] Art Bell:  
-Well, Albert, for somebody who is in jail, and I have a lot of people in the hoosegow that listen to me because I get- I know, I get the letters, I get the letters. Yeah, so for somebody in jail, this would be a really good thing, for somebody who can't otherwise travel. Maybe they're confined to bed, maybe they've got a spinal injury, they can't move, whatever the cause would be. This is a way to still move independent of the body.
+Well, Albert, for somebody who is in jail,
+
+[01:17:57] Albert Taylor:  
+Mm-hmm.
+
+[01:17:58] Art Bell:  
+And I have a lot of people in the hoosegow that listen to me because I get thousands of letters.
+
+[01:18:02] Albert Taylor:  
+I know, I get the letters, I get the letters, Art.
+
+[01:18:03] Art Bell:  
+You do too, yeah. So for somebody in jail, this would be a really good thing, for somebody who can't otherwise travel. Maybe they're confined to bed, maybe they've got a spinal injury, they can't move, whatever the cause would be. This is a way to still move independent of the body, isn't it?
 
 [01:18:21] Albert Taylor:  
 Oh, definitely.
@@ -2490,10 +2502,16 @@ Mm-hmm.
 And they actually will sometimes mention to me first, or I'll mention to them, you know, a specific place that we remember being in, and often it seems like we've actually traveled rather than having it there in some kind of like a mental experience or dream experience, and so that's kind of like when I first started realizing that there was some sort of somewhat physical reality to what was happening, rather than it being like all in my mind.
 
 [02:02:28] Albert Taylor:  
-So you have the experience, and then after you come back, you see the personal and the physical, and they can remember the experience also.
+So you have the experience, and then after you come back, you see the person in the physical, and they can remember the experience also.
 
 [02:02:35] Caller 13 (Kelly):  
-Oh yeah, that can happen. And I also will have experiences where I will see something. Like I'll go to a different place. I'll see an object in a room that I didn't know was there.
+Oh yeah.
+
+[02:02:36] Albert Taylor:  
+Uh-huh. That can happen.
+
+[02:02:37] Caller 13 (Kelly):  
+Yeah. And I also will have experiences where I will see something. Like I'll go to a different place. I'll see an object in a room that I didn't know was there.
 
 [02:02:46] Art Bell:  
 Young lady, we've got a break. Can you hold on?

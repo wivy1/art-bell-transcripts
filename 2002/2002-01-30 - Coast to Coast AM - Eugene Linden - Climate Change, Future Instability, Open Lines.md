@@ -2041,10 +2041,10 @@ All right.
 The thing that fascinates me about bin Laden is not his deviousness as much as that he is a man who is completely devout, or I'm sorry, devout the nation state. He has no country. I find that interesting. And now this leads to my second part of it, which is what does your guest? This may sound kind of weird, but I'd like to hear his opinion on the probability of something maybe somewhat similar happening here among disenfranchised blue collar workers and Christian fundamentalism. Thank you.
 
 [02:34:16] Art Bell:  
-All right, it's not an out of line question.
+Mm-hmm. All right, it's not an out of line question at all.
 
 [02:34:18] Eugene Linden:  
-Yeah, it's not an out of line question.
+Yeah, it's not an out of line question at all.
 
 [02:34:19] Art Bell:  
 That we would breed our own bin Laden from some part of our own society. What's the likelihood?
@@ -2053,7 +2053,7 @@ That we would breed our own bin Laden from some part of our own society. What's 
 Well, some would already say we have.
 
 [02:34:25] Art Bell:  
-Yeah.
+Yeah, yeah.
 
 [02:34:26] Eugene Linden:  
 I mean, that's the that's I mean the disenfranchisement, feeling of alienation, a powerful feeling that you have God on your side, and that all you're surrounded by evil. That is a combustible brew. It's a and certainly there are any number of you know Americans who have tried to disenfranchise the state one way or another and tried to go it alone. Fortunately, you know none has had that combination of wealth, patience, and technological prowess and understanding of how to manipulate others that bin Laden has.

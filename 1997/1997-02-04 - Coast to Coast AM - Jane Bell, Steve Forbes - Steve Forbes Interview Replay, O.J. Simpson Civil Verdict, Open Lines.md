@@ -2044,7 +2044,7 @@ So it's just you-you followed in his footsteps.
 Well, I guess so. I guess that's right.
 
 [01:35:43] Caller 29 (Dave):  
-And then Ma Bell, did you ever think that he would attain the celebrity status that he did today?
+And then Ma Bell, did you ever think that he would obtain the celebrity status that he did today?
 
 [01:35:48] Art Bell:  
 Oh, that's a good question.

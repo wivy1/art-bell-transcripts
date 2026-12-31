@@ -317,13 +317,13 @@ I think this old boy's gonna head up here for me.
 I wouldn't be surprised.
 
 [00:31:39] Caller 3 (Jimmy Joe) (recording):  
-Oh, he's gonna be up here right directly because he's in F-16. Sure as hell, he's coming to hold on here.
+Oh, he's gonna be up here right directly because he's in F-16. Sure as hell, he's coming- Hold on here.
 
 [00:31:46] Art Bell (recording):  
 I would advise you to turn your-
 
-[00:31:49] Caller 3 (Jimmy Joe) (recording):  
-Wait, we can do this.
+[00:31:48] Caller 3 (Jimmy Joe) (recording):  
+Hold on in here. Wait, we can do this.
 
 [00:31:50] Art Bell (recording):  
 I would advise you to turn on your radio.
@@ -506,10 +506,10 @@ Not at all.
 Yeah, that means there is warm air where it ought not be at this time of year.
 
 [00:54:42] Whitley Strieber:  
-That's right, and we have well, like you look around the world at Australia, right now in Australia, Western Australia, which is where Perth and so forth are, is enduring a spectacular storms from the remains of Typhoon Isabel that are just really hitting them hard. Meanwhile, Eastern Australia, Sydney and so forth, have got the worst drought they've maybe ever had, and those are the kinds of extremes that are just epidemic throughout the world. I mean, you saw when you were in Manila, you saw one of those typhoons coming. That's a country that takes 20 typhoons a year; they're used to it. But these were beyond. they were outside of the envelope, which is why. Widely,
+That's right, and we have well, like you look around the world at Australia, right now in Australia, Western Australia, which is where Perth and so forth are, is enduring a spectacular storms from the remains of Typhoon Isabel that are just really hitting them hard. Meanwhile, Eastern Australia, Sydney and so forth, have got the worst drought they've maybe ever had, and those are the kinds of extremes that are just epidemic throughout the world. I mean, you saw when you were in Manila, you saw one of those typhoons coming. That's a country that takes 20 typhoons a year; they're used to it. But these were beyond. they were outside of the envelope, which is why-
 
 [00:55:33] Art Bell:  
-I watch things happen. I watch typhoons that were tropical storms one day, and super typhoons the next day. No joke.
+Whitley, I watch things happen. I watch typhoons that were tropical storms one day, and super typhoons the next day. No joke.
 
 [00:55:46] Whitley Strieber:  
 That's not unusual. That is that sort of thing is happening all over the world. Well, I'll give you an example. The the there's an El Niño taking place in the Pacific right now. That is supposed to be something that will cause it to get a lot drier in the Pacific Northwest. They are saying that this is the weirdest El Niño they have ever seen

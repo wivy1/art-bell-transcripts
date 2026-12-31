@@ -1138,7 +1138,7 @@ We have been saying for 20 years, folks, that there are huge secrets on Mars at 
 Wanting, we've been certainly slamming them with faxes and emails, trying to get more photographs of Cydonia, and here, out of absolutely nowhere, gets released. How many photographs?
 
 [00:54:10] Richard C. Hoagland:  
-There appear to be eight new ones.
+There appear to be eight new ones, and-
 
 [00:54:13] Art Bell:  
 Eight new ones.

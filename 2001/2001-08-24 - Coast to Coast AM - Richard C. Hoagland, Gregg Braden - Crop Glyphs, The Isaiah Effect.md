@@ -824,7 +824,13 @@ Boy,
 Cool.
 
 [00:34:43] Art Bell:  
-Yeah, too cool, too cool. And are we to believe that some hoaxster thought all of this up, giving all of this that much thought, and then had some incredibly precise team go out and do all of this in the middle of the night? I don't think so.
+Yeah.
+
+[00:34:44] Richard C. Hoagland:  
+Really cool.
+
+[00:34:44] Art Bell:  
+Too cool, too cool. And are we to believe that some hoaxster thought all of this up, giving all of this that much thought, and then had some incredibly precise team go out and do all of this in the middle of the night? I don't think so.
 
 [00:35:01] Richard C. Hoagland:  
 No, and if people can go and look on this page and slide up a couple of glyphs, you'll see we've got ground truth images of the crop lay in the Arecibo duplicate, and it's as intricate and as, I really think, non-hoaxable as the lay in the face glyph,

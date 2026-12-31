@@ -148,7 +148,7 @@ Recently you had a show on about the fence. Do you remember that?
 Of course, yes, with Peter Davenport. Yes.
 
 [00:38:59] Caller 3 (Kurt):  
-Right, exactly. Well, anyway, I did a little experiment. I hooked up my Icom radio, and I also do a little satellite imagery as well. And this is hobby stuff, of course. And loaded up my satellite tracking program with the, you know, the newest Kepler elements. And sure enough, as they were passing over, you would hear just a little beep. Pretty strange.
+Right, exactly. Well, anyway, I did a little experiment. I hooked up my Icom radio, and I also do a little satellite imagery as well. And this is hobby stuff, of course. And loaded up my satellite tracking program with the, you know, the newest Kepler elements. And sure enough, as they were passing over, you would hear just a little bleep. Pretty strange.
 
 [00:39:27] Art Bell:  
 Well, I thought what Peter proposed was dead on the money and absolutely could be done, and was so disturbing to those powers that be that I sort of awaited a knock on my door, saying, you know, saying, "What the hell are you doing, broadcasting something like that?"

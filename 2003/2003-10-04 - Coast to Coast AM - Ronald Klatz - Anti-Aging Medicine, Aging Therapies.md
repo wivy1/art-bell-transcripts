@@ -392,16 +392,28 @@ But but I mean for the layman, doctor, do cells cells I guess begin to go that a
 Oh, you start losing cells in utero.
 
 [00:47:35] Art Bell:  
-In utero,
+In utero?
 
 [00:47:36] Ronald Klatz:  
-Your brain, for example, the brain cells. You have probably almost twice as many brain cells in utero before birth as you do after birth.
+Mm-hmm. Your brain-
+
+[00:47:36] Art Bell:  
+I thought you were just making-
+
+[00:47:37] Ronald Klatz:  
+For example, the brain cells. You have probably almost twice as many brain cells in utero before birth as you do after birth.
 
 [00:47:44] Art Bell:  
 Or put another way, you're smarter before you're born than.
 
 [00:47:49] Ronald Klatz:  
-Well, smartness is an interesting concept, but you certainly have more potential cells capacity before you're born and after you're born.
+Well, smartness is an interesting concept, but you certainly have more potential cells-
+
+[00:47:54] Art Bell:  
+Capacity, yeah.
+
+[00:47:54] Ronald Klatz:  
+To grow before you're born and after you're born.
 
 [00:47:57] Art Bell:  
 I wonder why that is.
@@ -1723,7 +1735,7 @@ If it's out there, they've done a fantastic job of keeping the science wrapped u
 Oh, but then again, they would have, right?
 
 [02:01:40] Ronald Klatz:  
-You bet they would have.
+You bet they would have. You bet they-
 
 [02:01:42] Art Bell:  
 So it's in the realm of possible things. I mean, there's science going on all over the place, all the time, and so something could have broken somewhere that you know that we just haven't heard about yet.

@@ -317,10 +317,22 @@ I have, haven't I, David? Is there any doubt in your mind whatsoever that whethe
 There's no doubt in my mind. I think the challenge is to convince other people how much we can benefit from this contact that we're having, some on a very intrusive level and some on a very subtle, nonintrusive level. And when I say nonintrusive, I mean like you know through the experience of contact, the effect of transference of knowledge into the subconscious mind, and maybe even extraterrestrials are affecting our scientists and our next generation of children to the point that we may have a massive quantum leap in technology that may propel us out of this disaster, this imminent disaster that that faces us.
 
 [00:42:56] Art Bell:  
-Well, clearly something is going on. I did a what I consider to be an incredibly important program yesterday on autism. I don't know if you caught any of it.
+Well, clearly something is going on. I did a what I consider to be an incredibly important program yesterday,
+
+[00:43:02] David B. Sereda:  
+Mm-hmm.
+
+[00:43:03] Art Bell:  
+On autism. I don't know if you caught any of it, but-
 
 [00:43:05] David B. Sereda:  
-No, I didn't because I'm up here in the Sierra Nevada. I kind of secluded at my mother's house for Christmas, and we don't we we tried to check, and we don't get the radio stations up here.
+No, I didn't because I'm up here in the Sierra Nevada. I kind of secluded,
+
+[00:43:08] Art Bell:  
+Sorry to hear-
+
+[00:43:09] David B. Sereda:  
+At my mother's house for Christmas, and we don't we we tried to check, and we don't get the radio stations up here.
 
 [00:43:14] Art Bell:  
 All right. Well, in a nutshell, David, autism has gone from in 1996, I believe it was one in 10,000 births to. to four years later, one in 5,000 births. To in in two thousand and six, one in 166 births.

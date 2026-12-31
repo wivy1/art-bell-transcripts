@@ -946,7 +946,7 @@ No, of course it doesn't.
 Yeah.
 
 [01:08:28] Richard C. Hoagland:  
-Anyway, so Graham is going to be participating in the press conference. Now, ideally, in our first take on it, I wanted to have him fly with Samantha to New York to Washington and stand up there with us, and he was willing to do that. He had a conflict because he and Robert Bauval on the 21st have already planned to be at Giza at the Great Pyramid on the plateau to do some critical astronomical measurements on the equinox to test part of their model, their theory.
+Anyway, so Graham is going to be participating in the press conference. Now, ideally, in our first take on it, I wanted to have him fly with Santha to New York to Washington and stand up there with us, and he was willing to do that. He had a conflict because he and Robert Bauval on the 21st have already planned to be at Giza at the Great Pyramid on the plateau to do some critical astronomical measurements on the equinox to test part of their model, their theory.
 
 [01:08:58] Art Bell:  
 Your press conference is on...

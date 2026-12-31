@@ -1075,7 +1075,7 @@ Well, that's possible, but you know the thing of it is
 We need to get you on a table and slice and dice a bit.
 
 [01:05:45] Caller 9:  
-Do you remember a movie? I mean, a television series back in the say early '70s, late sixties, maybe even mid '70s, regarding a person that had an extremely rare blood type that government agents were chasing this person all over the place, and he would donate blood.
+Have you- Do you remember a movie? I mean, a television series back in the say early '70s, late sixties, maybe even mid '70s, regarding a person that had an extremely rare blood type that government agents were chasing this person all over the place, and he would donate blood.
 
 [01:06:04] Art Bell:  
 You know, I vaguely do recall that. Yes.
@@ -1501,9 +1501,15 @@ A little piece of masking tape to identify them. Ones some of them are just kind
 Give me a name or two famous toenails that you have.
 
 [01:20:04] Caller 13 (Teddy):  
-Well, I've got the hold on a second let me see I've got a list here someone I did buy a set that someone told me came from Madonna's toes. From -
+Well, I've got the- Hold on a second. Let me see. I've got a list here. Someone- I did buy a set that someone told me came from Madonna's toes. Now, I can't verify-
 
 [01:20:16] Art Bell:  
+From who? From-
+
+[01:20:17] Caller 13 (Teddy):  
+Madonna.
+
+[01:20:18] Art Bell:  
 Did you say Madonna?
 
 [01:20:18] Caller 13 (Teddy):  
@@ -4444,10 +4450,10 @@ There is one little test I'd like to try, if you wouldn't mind.
 Well, sure, and see, but I want you to tell everybody that I found your watch.
 
 [03:08:56] Art Bell:  
-You did. My,
+You did.
 
 [03:08:57] Caller 34 (Ten):  
-I did.
+My- I did.
 
 [03:08:57] Art Bell:  
 Yeah, you did find my watch.

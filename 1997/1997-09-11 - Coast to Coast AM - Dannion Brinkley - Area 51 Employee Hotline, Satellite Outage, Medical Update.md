@@ -32,7 +32,7 @@ Yeah, and I take enormous amounts of it. And if it gets slightly, slightest thin
 So what happened? What happened is you got your regimen sort of out of order.
 
 [00:07:08] Dannion Brinkley:  
-Well, yeah, it went from the place where I go when we talked the last time when we were on the phone. It had just dropped to like into twelves and the thirteens, which means my heart valve clogs, and I'm dead. From the my body coagulating the blood, and then when I got to adjust it, and as it was adjusted, it adjusted way too high, and it went to forty-four, which means literally passing out, and I was bleeding in my brain, and I didn't go through this except that I couldn't stand up, and I started blacking out, and I never had-it's been a long time since I've had those kinds of pains and headaches and stuff. And I call my doctor, and he says, "Look, you're at over forty-five. That means you know you're at you're right there. Get here." And by the time I got to the emergency room, I was-I didn't know where I was. I was drifting in that place, and then I'd started bleeding in my brain, and
+Well, yeah, it went from the place where I go when we talked the last time when we were on the phone. It had just dropped to like into twelves and the thirteens, which means my heart valve clogs, and I'm dead. From the my body coagulating the blood, and then when I got to adjust it, and as it was adjusted, it adjusted way too high, and it went to forty-four, which means literally passing out, and I was bleeding in my brain, and I didn't go through this except that I couldn't stand up, and I started blacking out, and I never had-it's been a long time since I've had those kinds of pains and headaches and stuff. And I call my doctor, and he says, "Look, you're at over forty-five. That means you know you're at you're right there. Get here." And by the time I got to the emergency room, I was-I didn't know where I was. I was drifting in that place, and then I'd started bleeding in my brain, and they-
 
 [00:08:09] Art Bell:  
 They found three aneurysms, didn't they?
@@ -41,10 +41,10 @@ They found three aneurysms, didn't they?
 Yeah,
 
 [00:08:13] Art Bell:  
-Three areas where you were. What had happened?
+Three areas where you were bleeding.
 
 [00:08:14] Dannion Brinkley:  
-Three, one, two big, one, two small ones, and a large one, and it just started pouring blood into my brain, and the pressure started to where I was losing I lost movement on my left side, and they got me here and they started to work on it. I mean, brain scans and all that kind of stuff, and they were looking to see because of so much Coumadin, so much anticoagulant that this stuff was pouring out of my brain, and that they were going to have to crack my skull open and the third of my skull and go in and try to stop them, but they couldn't do that because it would create 15 to 20 more clots when they closed that up, which would have to pass through the heart valve, and then they started looking at what would recind and how they were going to drill holes in my skull and then worry about how to break the clots up moving through my heart, so it didn't damage the heart valve.
+What had happened, three, one, two big, one, two small ones, and a large one, and it just started pouring blood into my brain, and the pressure started to where I was losing I lost movement on my left side, and they got me here and they started to work on it. I mean, brain scans and all that kind of stuff, and they were looking to see because of so much Coumadin, so much anticoagulant that this stuff was pouring out of my brain, and that they were going to have to crack my skull open and the third of my skull and go in and try to stop them, but they couldn't do that because it would create 15 to 20 more clots when they closed that up, which would have to pass through the heart valve, and then they started looking at what would recind and how they were going to drill holes in my skull and then worry about how to break the clots up moving through my heart, so it didn't damage the heart valve.
 
 [00:09:06] Art Bell:  
 Well, I remember you're saying when things were really rough that they wanted to drill holes in your head and they wanted to open up your chest, so that when the clots passed, they would have immediate access to your heart. In other words, they'd already have you opened up.
@@ -2968,41 +2968,47 @@ No, I'm not. But I've got some valid points.
 [02:09:56] Art Bell:  
 Well, then you're going to have to make your valid points on another line. Now it's a special line. Only Area 51 employees call this line. So contact me on one of the other lines. All right. All right. Thank you. See, you can't cheat. The rules are the rules. East of the Rockies. You're on the air. Hi.
 
-[02:10:13] Caller 20 (Andy):  
-Hello, Art. I'm your tonight's show's cast. Andy, of course. I'd like to suggest a possible open line for NASA employees for the secret NASA.
+[02:10:13] Caller 20:  
+Hello, Art. Your tonight's show's fascinating, of course. I'd like to suggest a possible open line for NASA employees for the secret NASA.
 
 [02:10:21] Art Bell:  
 NASA employees.
 
-[02:10:23] Caller 20 (Andy):  
+[02:10:23] Caller 20:  
 For the secret NASA.
 
 [02:10:23] Art Bell:  
 A NASA line, you mean?
 
-[02:10:25] Caller 20 (Andy):  
+[02:10:25] Caller 20:  
 Right. For the you know, for the secret NASA that Richard speaks of, as opposed to the one that we all know about.
 
 [02:10:30] Art Bell:  
 You're absolutely right. That's a wonderful idea. A NASA secret mission line.
 
-[02:10:35] Caller 20 (Andy):  
-Right. I was not a question. You've given us some great movie reviews in the past. And what do you use your real talk for? You said you use yours every day.
+[02:10:35] Caller 20:  
+Right. I also had a question. You've given us some great movie reviews in the past. And what do you use your real talk for? You said you use yours every day.
 
 [02:10:43] Art Bell:  
 I use it for recording other talk shows that are on the air when I'm on the air.
 
-[02:10:47] Caller 20 (Andy):  
+[02:10:47] Caller 20:  
 Okay.
 
 [02:10:48] Art Bell:  
 So I can listen to my competition. Competition.
 
-[02:10:49] Caller 20 (Andy):  
-Right. Okay. One suggestion for NASA, I love.
+[02:10:49] Caller 20:  
+Right. Okay. I wanted to suggest that for the NASA line, though.
 
 [02:10:53] Art Bell:  
-All right. Take care. Right. Bye. That's what I use it for. I generally run it when I'm on the air. West of the Rockies. You're on the air. Hi.
+All right. Take care.
+
+[02:10:54] Caller 20:  
+You-
+
+[02:10:55] Art Bell:  
+Right. Bye. That's what I use it for. I generally run it when I'm on the air. West of the Rockies. You're on the air. Hi.
 
 [02:11:01] Caller 21 (Nick):  
 Art.
@@ -4532,10 +4538,16 @@ No, you heard an interesting show tonight for sure.
 Oh, definitely.
 
 [03:08:32] Art Bell:  
-All right,
+All right.
 
 [03:08:33] Caller 36 (Mike):  
-Your show is great. Thank you. Keep up the good work.
+Your show is great.
+
+[03:08:34] Art Bell:  
+Thank you.
+
+[03:08:35] Caller 36 (Mike):  
+Keep up the good work.
 
 [03:08:35] Art Bell:  
 Take care. All right, without a lot of time, west of the Rockies, you're on the air. Hi.

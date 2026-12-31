@@ -715,7 +715,7 @@ Yeah. Let me make a remark about that. Perfect possession is consequent on a ver
 Yeah, Hollywood,
 
 [00:40:47] Malachi Martin:  
-That's right, and Goethe's Faust. It's not that. It's a gradual thing that the person slowly but surely cedes, concedes, surrenders their will, every fiber of their will, and therefore their being, and acquiesces closely in it, and are rewarded by their master. And utterly conscious. There's no- nothing implicit about it. There's nothing. Nothing. It isn't slid by them.
+That's right, and Goethe's Faust. It's not that. It's a gradual thing that the person slowly but surely cedes, concedes, surrenders their will, every fiber of their will, and therefore their being, and acquiesce closely in it, and are rewarded by their master. And utterly conscious. There's no- nothing implicit about it. There's nothing. Nothing. It isn't slid by them.
 
 [00:41:26] Art Bell:  
 You're saying I would know it if that was-
@@ -1984,10 +1984,22 @@ I would try and organize the clerical reaction to possession and obsession, beca
 So we should not be offering less to people like that man who called, but more.
 
 [01:42:17] Malachi Martin:  
-No, no. On the contrary, he should be aided immediately. There should be a mechanism in each diocese that aids such a thing, takes it in, studies it, gets to the boy, gets to the father. But there isn't, and that's the triumph of Luciferianism. The clergy themselves, as the grainest descends. And the terrible thing is that you won't find a belief in this all amongst many bishops and many priests.
+No, no. On the contrary, he should be aided immediately. There should be a mechanism in each diocese that aids such a thing, takes it in, studies it, gets to the boy, gets to the father. But there isn't, and that's the triumph of Luciferianism. The Church themselves are neglect-
 
-[01:42:55] Art Bell:  
-Does that does the fact that you just said that make it less likely that you would become a bishop?
+[01:42:41] Art Bell:  
+As the greyness descends.
+
+[01:42:45] Malachi Martin:  
+Yep. And the terrible thing is that you won't find a belief in this all amongst many bishops and many priests.
+
+[01:42:54] Art Bell:  
+Mm-hmm. Does that- does the fact that you just said that-
+
+[01:42:59] Malachi Martin:  
+Yeah.
+
+[01:42:59] Art Bell:  
+Make it less likely that you would become a bishop?
 
 [01:43:03] Malachi Martin:  
 No, no, it doesn't. It depends on the will of those who make bishops. But anyway, but it is pathetic, Art. It really is pathetic. Even in this archdiocese of New York, there are people who need attention, but they don't get it.

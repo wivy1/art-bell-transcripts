@@ -1157,10 +1157,28 @@ It has to.
 No, I said. I said, would it?
 
 [01:26:09] Howard Bloom:  
-Yes, I think that the society can be sold. It has to reinvent its conception of itself. We've been making the mistake of calling ourselves a consumerist society. We've been making the mistake of calling ourselves a capitalist society. We are not those things. We are a society of new empowerments. We are a society that presents new empowerments to us two or three times in our lifetime. In my father's lifetime, they went from the horse drawn carriage to the automobile. In my father's lifetime, they went from magazines to in 1922 to radio. They went in his lifetime from radio to television. These are new forms of empowerment that change the entire human condition and human possibilities. They are as those changes are as great as the changes that would come from an evolutionary change in which we gain new forms of eyes, new forms of hands, new forms of legs. But we don't have to do that. Our society continually closes us with new forms of virtual reality. It's done it in our lifetime, yours and mine, with things like cyberspace.
+Yes, I think that the society can be sold. It has to reinvent its conception of itself. We've been making the mistake of calling ourselves a consumerist society. We've been making the mistake of calling ourselves a capitalist society. We are not those things. We are a society of new empowerments. We are a society that presents new empowerments to us two or three times in our lifetime. In my father's lifetime, they went from the horse drawn carriage to the automobile. In my father's lifetime, they went from magazines to in 1922 to radio. They went in his lifetime from radio to television. These are new forms of empowerment that change the entire human condition and human possibilities. They are as those changes are as great as the changes that would come from an evolutionary change in which we gain new forms of eyes, new forms of hands, new forms of legs. But we don't have to do that. Our society continually clothes us with new forms of virtual reality. It's done it in our lifetime, yours and mine, with things like cyberspace.
 
 [01:27:20] Art Bell:  
-All right, all right, all right. Let me try this on you. This message may be needed. Let's find out where you think we're going now. The attack on New York, right? The Pentagon. Subsequently, the whole anthrax stuff,
+All right, all right, all right. Let me try this on you.
+
+[01:27:23] Howard Bloom:  
+Okay.
+
+[01:27:24] Art Bell:  
+This message may be needed. Let's find out where you think we're going now. The attack on New York.
+
+[01:27:30] Howard Bloom:  
+Right.
+
+[01:27:30] Art Bell:  
+The Pentagon.
+
+[01:27:32] Howard Bloom:  
+Yes.
+
+[01:27:32] Art Bell:  
+Subsequently, the whole anthrax stuff,
 
 [01:27:35] Howard Bloom:  
 Right?
@@ -1181,7 +1199,13 @@ We look at. We're looking at a much wider war, and it's going to be a war betwee
 That's right.
 
 [01:28:41] Howard Bloom:  
-Still couldn't have had antibiotics. Right. You could have paid any price. You could have offered all of India with all of its elephants and all of its rubies and riches, and you still couldn't have bought these things. So a society that produces these new possibilities constantly and constantly redefines human potential needs to recognize that that's what it does, and needs to believe passionately, as passionately as Osama's followers believe in him, and believe in the fact that Allah has given us. They say in Pakistan, Allah has given us the bomb. Anything that Allah gives us must be used. Allah gives it to us for a reason. That's the Islamic bomb. Now, whether Osama gets his hands on it or not depends on another circle between subcultures.
+Still couldn't have had antibiotics.
+
+[01:28:43] Art Bell:  
+Right.
+
+[01:28:44] Howard Bloom:  
+You could have paid any price. You could have offered all of India with all of its elephants and all of its rubies and riches, and you still couldn't have bought these things. So a society that produces these new possibilities constantly and constantly redefines human potential needs to recognize that that's what it does, and needs to believe passionately, as passionately as Osama's followers believe in him, and believe in the fact that Allah has given us. They say in Pakistan, Allah has given us the bomb. Anything that Allah gives us must be used. Allah gives it to us for a reason. That's the Islamic bomb. Now, whether Osama gets his hands on it or not depends on another circle between subcultures.
 
 [01:29:30] Art Bell:  
 There are those who believe he may already have it.

@@ -1784,7 +1784,13 @@ That's my point. So, and you also have the oddest thing of all, which is that th
 And an interesting thing on the killings, Art and Whitley, is-
 
 [02:49:01] Art Bell:  
-Listen, I want to be very careful there. These killings, I reported them as they occurred. One was obviously, or seems to be, a murder. Maybe random act of violence. Maybe, maybe. And the other is being reported as an accident. However, in Maryland, I'm not trying to suggest there is some great conspiracy, but it is worth noting that both of these men were in very specific, sensitive positions, exactly, and it that has to be noted. I mean, it has to be noted.
+Listen, I want to be very careful there. These killings, I reported them as they occurred. One was obviously, or seems to be, a murder. Maybe random act of violence. Maybe, maybe. And the other is being reported as an accident. However, in Maryland, I'm not trying to suggest there is some great conspiracy, but it is worth noting that both of these men were in very specific, sensitive positions.
+
+[02:49:30] Caller 3 (James):  
+Exactly.
+
+[02:49:32] Art Bell:  
+And it- that has to be noted. I mean, it has to be noted.
 
 [02:49:35] Caller 3 (James):  
 But now you didn't start reporting these deaths until today, right?

@@ -1631,7 +1631,13 @@ Astral projection is very, very limited.
 Okay, Al. What do you think, based on as limited a description as I was able to give you? What do you think I had?
 
 [01:45:37] Albert Taylor:  
-Well, because you said that you looked down and you didn't see a physical, now the first thing you would have noticed is your as it were your astral body. Your hands would have been transparent and glowing, and little lights going through them. It would have been something that you definitely would have remembered. The fact that you didn't remember that, and the fact that you had this euphoric kind of experience, shows me that you may have had something. You may have had an experience in the etheric body, but not necessarily on the etheric plane.
+Well, because you said that you looked down and you didn't see a physical, now the first thing you would have noticed is your as it were your astral body. Your hands would have been transparent and glowing, and little lights going through them. It would have been something that you definitely would have remembered. The fact that you didn't remember that, and the fact that you had this euphoric kind of experience-
+
+[01:45:57] Art Bell:  
+Absolutely.
+
+[01:45:58] Albert Taylor:  
+Tells me that you may have had something. You may have had an experience in the etheric body, but not necessarily on the etheric plane.
 
 [01:46:07] Art Bell:  
 Okay. First-time caller line, you're on the air with Albert Taylor. Hi.
@@ -3386,7 +3392,7 @@ Exactly.
 And break them and give the Russians seven years of bad luck for each one we knock down.
 
 [03:08:01] Caller 41 (Leonard):  
-But you know they can use those also to direct laser beams, and they're doing it right over the Arctic to shine light on the on Siberia.
+But you know they can use those also to direct laser beams, and they're doing it right over the Antarctic to shine light on the- on Siberia.
 
 [03:08:14] Art Bell:  
 Great idea. Let's do that and just melt them and raise sea levels 20 feet. Great idea. By the way, John writes the following to me: Art, with regard to our being run by a machine, we all are already. It is called government. Wildcard line, you're on air. Hi.
@@ -3557,7 +3563,7 @@ Yeah, I've never felt any that was over there, and I'm wanting to ask that fello
 If that was evil, I'll take some more.
 
 [03:13:27] Caller 44:  
-Yeah, damn right. Well, he answered one of my questions when he said that he always felt there was somebody with him, like a guide or something like that. You know.
+Yeah, dang right. Well, he answered one of my questions when he said that he always felt there was somebody with him, like a guide or something like that. You know.
 
 [03:13:37] Art Bell:  
 I didn't feel that.

@@ -134,10 +134,22 @@ They go back over the previous cases, and this was a lecture series that Cogswel
 Right. I've seen everybody who's been in a doctor's office has seen that light box with X-rays hanging on it.
 
 [00:12:39] Christopher Ruddy:  
-Right. So the photographer that's doing the photography work there at Dover Air Force Base takes pictures of the X-rays. So now you have the X-rays, and you have a photograph of the X-rays. Well, when they destroyed that first X-ray with the lead snowstorm, they forgot that they had already taken a picture of it. And so Cogswell asked the photography unit for a copy of the photo. Why? And then
+Right. So the photographer that's doing the photography work there at Dover Air Force Base takes pictures of the X-rays. So now you have the X-rays, and you have a photograph of the X-rays. Well, when they destroyed that first X-ray with the lead snowstorm, they forgot that they had already taken a picture of it. And so Cogswell asked the photography unit for a copy of the photo. And-
+
+[00:13:05] Art Bell:  
+Why? And then-
+
+[00:13:05] Christopher Ruddy:  
+Been showing that.
 
 [00:13:06] Art Bell:  
-Can I back up and ask why the X-ray was destroyed?
+Can I back up and ask-
+
+[00:13:07] Christopher Ruddy:  
+Sure.
+
+[00:13:07] Art Bell:  
+Why the X-ray was destroyed?
 
 [00:13:10] Christopher Ruddy:  
 Well, according to one of the people at Dover, it wasn't Cogswell, but I did speak to someone there that there was a discussion and that they noted that there was a lead snowstorm. So they decided that they were going to destroy it, recalibrate the X-ray machine with a lower density to hide those materials.
@@ -1472,13 +1484,19 @@ And this is exactly what scientists did back in the '50s. Now, if you go to your
 Got you.
 
 [01:38:26] Neil Slade:  
-People who click their amygdala backwards become paranoid. They experience fear. They experience the full range of negative emotions and exhibit reptilian fight or flight
+People who click their amygdala backwards become paranoid. They experience fear. They experience the full range of negative emotions and exhibit reptilian fight or flight-
 
 [01:38:42] Art Bell:  
-Kind of sure. I've got you.
+Kind of- Sure. I've got you.
 
 [01:38:43] Neil Slade:  
-Types of behaviors. Right. When the amygdala is clicked forward and it sends electrical chemical energy forward into the frontal lobes, they feel peace of mind, and many people have reported cosmic connectedness. As you said it, they see God, okay, and they exhibit attendant frontal lobes behaviors.
+Types of behaviors.
+
+[01:38:45] Art Bell:  
+Right.
+
+[01:38:45] Neil Slade:  
+When the amygdala is clicked forward and it sends electrical chemical energy forward into the frontal lobes, they feel peace of mind, and many people have reported cosmic connectedness. As you said it, they see God, okay, and they exhibit attendant frontal lobes behaviors.
 
 [01:39:14] Art Bell:  
 Got-
@@ -2795,10 +2813,16 @@ Hi, Art. How are you?
 Fine.
 
 [02:56:50] Caller 16:  
-Listen, I've been listening to you for the past oh couple months or so. I was privileged to find you. I put together what I think is going on, including discontinuity, UFOs, government cover-up, the big secret, genetic altering.
+Listen, I've been listening to you for the past oh couple months or so. I was privileged to find you. I put together what I think is going on, including discontinuity, UFOs, government cover-up, the big secret,
+
+[02:57:06] Art Bell:  
+You can fit all-
+
+[02:57:06] Caller 16:  
+Genetic altering.
 
 [02:57:07] Art Bell:  
-You can fit all. You can fit all that into one-
+You can fit all that into one-
 
 [02:57:08] Caller 16:  
 I figured it out.

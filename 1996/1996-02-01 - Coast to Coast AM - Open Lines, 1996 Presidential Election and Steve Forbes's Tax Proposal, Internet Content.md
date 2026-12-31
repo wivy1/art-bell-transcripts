@@ -122,7 +122,7 @@ Cool. Okay. I had. Well, first of all, before I ask my question, I just want to 
 Oh, isn't it? I love it. You know, not enough people understand it. I advertise it, and I try and tell them what it is, but they don't quite get it. You know, a lot of people don't get it. It is an FM transmitter, and you can put anything into it. I mean, you can make it into your own little radio station. What are you doing with yours?
 
 [00:24:50] Caller 2 (Frigid Jimmy):  
-What I do basically is, for example, you know, I have to admit, I sound like a total geek saying this, but the first night I got it, a bunch of my friends came over and we played radio. We just find a bunch of old records and CDs.
+What I do basically is, for example, you know, I have to admit, I sound like a total geek saying this, but the first night I got it, a bunch of my friends came over and we played radio. We just spun a bunch of old records and CDs and stuff.
 
 [00:25:04] Art Bell:  
 No, that's cool. That's one of the things to get it for. In my case, I hook it up to my audio output here on the board, so my mother, in this case, in her bedroom, my wife, in hers, can listen to the program throughout the house. But there's a million uses. For example, people in metal buildings, you know, they can't receive AM radio; gets blocked out by the metal. So what you do is you go over to a window and you hook up an AM radio to the FX Wave, and it transmits it throughout the metal building on beautiful FM.

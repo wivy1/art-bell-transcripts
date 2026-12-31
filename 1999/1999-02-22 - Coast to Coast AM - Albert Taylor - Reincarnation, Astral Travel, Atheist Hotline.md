@@ -409,7 +409,13 @@ Yeah.
 I would love to see that.
 
 [00:23:23] Art Bell:  
-I don't know. I doubt they still show it, but it was my only exposure to it, and you know, it was such an unusual. Waylon Jennings, Willie Nelson, Johnny Cash, and Kris Kristofferson sang.
+I don't know. I doubt they still show it, but it was my only exposure to it, and you know, it was such an unusual. Waylon Jennings,
+
+[00:23:32] Albert Taylor:  
+Mm-hmm.
+
+[00:23:33] Art Bell:  
+Willie Nelson, Johnny Cash, and Kris Kristofferson sang.
 
 [00:23:36] Albert Taylor:  
 Right.
@@ -688,7 +694,7 @@ Well, seven years ago, I didn't. I wouldn't. I would have never thought I'd be e
 See, I can't say I believe that.
 
 [00:37:24] Albert Taylor:  
-Well,
+Well, whatever happened to you-
 
 [00:37:25] Art Bell:  
 Isn't that a terrible isn't that a terrible thing?
@@ -697,7 +703,13 @@ Isn't that a terrible isn't that a terrible thing?
 You had you saw it above Paris.
 
 [00:37:29] Art Bell:  
-I hope- Yes, I did, but I hope it's true. But I told you then and I'm telling you now that I still don't know that that experience in Paris was not an artifact of a living human brain. And nobody has ever come back from real death, not real.
+I hope- Yes, I did, but I hope it's true.
+
+[00:37:31] Albert Taylor:  
+Mm-hmm.
+
+[00:37:32] Art Bell:  
+But I told you then and I'm telling you now that I still don't know that that experience in Paris was not an artifact of a living human brain. And nobody has ever come back from real death, not real.
 
 [00:37:47] Albert Taylor:  
 Right. Right.
@@ -730,7 +742,7 @@ Well, most of the time, the atheist talks about instead of saying I saw Christ o
 Okay, well that's right there. Their atheism is down the tube.
 
 [00:39:19] Albert Taylor:  
-Well, after a near-death experience, I don't know any people who've had near-death experiences and been an atheist prior to and still remain that. Almost everyone I've known or talked to who had either little or zero beliefs had some kind of very solid understanding of who they were and what was going on after the experience changed them forever.
+Well, after a near-death experience, I don't know any people who've had near-death experiences and been an atheist prior to and still remain that. Almost everyone I've known or talked to who had either little or zero beliefs had some kind of very solid understanding of who they were and what was going on after the experience. Changed them forever. Forever.
 
 [00:39:43] Art Bell:  
 So they're not atheists anymore.
@@ -1024,7 +1036,13 @@ Oh, you want me to answer and then you go on, Art?
 Yeah, go ahead.
 
 [00:52:02] Albert Taylor:  
-Okay, I'm not trying to prove anything to anybody. I had some weird things happen to me that I put down in diary form that I never planned on showing to anyone, and I was shocked that so many people all over the world are having the same experiences. It's only because other people started coming forth because I decided to do the same that it started slowly changing my understanding of what's going on. But I never ever, and I still don't, try to prove it to anybody.
+Okay, I'm not trying to prove anything to anybody.
+
+[00:52:05] Caller 1:  
+No-
+
+[00:52:05] Albert Taylor:  
+I've had some weird things happen to me that I put down in diary form that I never planned on showing to anyone, and I was shocked that so many people all over the world are having the same experiences. It's only because other people started coming forth because I decided to do the same that it started slowly changing my understanding of what's going on. But I never ever, and I still don't, try to prove it to anybody.
 
 [00:52:30] Caller 1:  
 Okay? But so, in other words, you're willing to make a statement, but you're not going to back it up.
@@ -2412,6 +2430,9 @@ How you doing?
 [02:01:39] Albert Taylor:  
 Pretty good.
 
+[02:01:39] Art Bell:  
+Okay.
+
 [02:01:39] Caller 10:  
 I just wanted to make a comment about the soul, like a Christian perspective on it. That we're like built like maybe if you take a soccer ball, and your the outside of the soccer ball is like your body, and the inside, the part that blows up, the rubber part is like your soul. That's like your body. So your body and your soul are kind of the same. And then the inside part, which would be the air, would be your spirit. And that was my way of always thinking of it. And, Art, I just wanted to say I love your program and all the guests you have on. They're very interesting.
 
@@ -2755,13 +2776,25 @@ Right.
 And well, you have answered my question, but you know that kind of puts a damper in that you know that little theory with the weight thing on the soul, you know, when it doesn't happen in animals, there's a little something about that.
 
 [02:20:41] Albert Taylor:  
-But you know, we don't know what all it takes to measure the spirit of the soul.
+But you know, we don't know what all-
 
-[02:20:45] Caller 12 (Dave):  
-But it is still quite interesting.
+[02:20:42] Caller 12 (Dave):  
+What we're weighing, sure.
+
+[02:20:43] Albert Taylor:  
+It takes to measure the spirit of the soul.
+
+[02:20:44] Caller 12 (Dave):  
+Uh-huh. But it is still quite interesting, isn't it?
 
 [02:20:47] Albert Taylor:  
-It is. I think it's fascinating.
+It is.
+
+[02:20:47] Caller 12 (Dave):  
+That it-
+
+[02:20:48] Albert Taylor:  
+I think it's fascinating.
 
 [02:20:49] Caller 12 (Dave):  
 On people, this would happen. On animals,
@@ -3133,7 +3166,7 @@ Right. Right.
 All of a sudden, I had this feeling that my consciousness was opened up, and everything you could possibly want to know about anything was poured in briefly. That was it. So for a short period of time, I had absolutely no questions. I understood everything.
 
 [02:34:58] Caller 15 (Scott):  
-Yeah. Didn't have to ask
+Yeah. Didn't have to ask because it was there.
 
 [02:34:59] Albert Taylor:  
 Right, I understood everything. It was, and one of the things that I understood primarily was that was my natural state of existence.
