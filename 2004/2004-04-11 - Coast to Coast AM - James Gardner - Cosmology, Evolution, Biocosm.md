@@ -1925,7 +1925,7 @@ Yep.
 And of course the Bible. I mean, you really do have to look into that and other religions and where they might or might not fit in. I mean, there might already be a religion out there, for all you know, that virtually believes as you do.
 
 [02:19:06] James Gardner:  
-Well, and it's you know, again, I as I my project has been to push the envelope on speculative science, and you know, I.
+Well, and it's you know, again, I - as I - my project has been to push the envelope on speculative science, and you know, I -
 
 [02:19:20] Art Bell:  
 But the very process of science itself almost demands that you take at least a spin down some of these roads.
