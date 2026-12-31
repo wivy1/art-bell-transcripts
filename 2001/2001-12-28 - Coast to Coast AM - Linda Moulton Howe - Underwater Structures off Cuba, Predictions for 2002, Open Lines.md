@@ -317,7 +317,7 @@ Yes, they say dead is. To our surprise, dead was not dead. I was there still. So
 But isn't that why people are in church to survive death and go to heaven?
 
 [00:36:14] Pim van Lommel (recording):  
-I think perhaps to believe but not to know. But I know. But you know, if you ever talk to people with an NDE, and you always, wherever you talk to them, also I know Ken Ring as well, and then he talked to people, and we have it here. I talked to hundreds of Indians. You always have the same problem that the people know by size it is not proof that it's something possible else or beyond the body. So they neglect it, ignore it. I say it's not proven, but it is not what you can prove as a medical doctor. I don't know, but what they say, exactly what you say. That's what they know. They always say, "I don't believe in, let's say, life after death." But I know there is some continuity of me, which survives my body.
+I think perhaps to believe but not to know. But I know. But you know, if you ever talk to people with an NDE, and you always, wherever you talk to them, also I know Ken Ring as well, and then he talked to people, and we have it here. I talked to hundreds of Indians. You always have the same problem that the people know by science it is not proven that it's something possible else or beyond the body. So they neglect it, ignore it. I say it's not proven, but it is not what you can prove as a medical doctor. I don't know, but what they say, exactly what you say. That's what they know. They always say, "I don't believe in, let's say, life after death." But I know there is some continuity of me, which survives my body.
 
 [00:37:16] Linda Moulton Howe (recording):  
 And why is that memory only in 18% of the patients that you studied?
@@ -613,10 +613,22 @@ Yeah, the dead will return to life.
 You mean getting out of graves?
 
 [00:59:32] Caller 2:  
-Yes, devouring living. And I'm not the only one that believes this. I'm not on the research end. I'm more on the prophetic vibration end.
+Yes, devouring living. And I'm not the only one that believes this. I'm not on the research end. I'm more on the preparation end there.
 
 [00:59:40] Art Bell:  
-Excuse me. Did I hear you say they would devour the living?
+Excuse me. Did I hear you say-
+
+[00:59:43] Caller 2:  
+Yeah.
+
+[00:59:43] Art Bell:  
+They would devour-
+
+[00:59:44] Caller 2:  
+Yeah.
+
+[00:59:44] Art Bell:  
+The living?
 
 [00:59:45] Caller 2:  
 Like
@@ -625,7 +637,7 @@ Like
 Like eat the living?
 
 [00:59:46] Caller 2:  
-Yes.
+Yes. Like-
 
 [00:59:47] Art Bell:  
 That's definitely you know that's Night of the Living Dead. You're talking about.
@@ -742,19 +754,19 @@ All these ghosts and many people?
 How many people are going to think that you are a bloodthirsty monster for thinking for predicting such a thing? Which, frankly, in the way you presented it, sound sounded as much like a wish as a prediction.
 
 [01:09:59] Caller 3:  
-You know something? Personally, I don't give a damn.
+You know something?
+
+[01:10:01] Art Bell:  
+Hmm?
+
+[01:10:01] Caller 3:  
+Personally, I don't give a damn.
 
 [01:10:03] Art Bell:  
-Well, I sense that, ma'am.
-
-[01:10:05] Caller 3:  
-All right, all right.
-
-[01:10:06] Art Bell:  
-Thank you very much.
+Well, I sense that, ma'am. All right, all right. Thank you very much.
 
 [01:10:07] Caller 3:  
-All righty, bud.
+All righty, bye.
 
 [01:10:08] Art Bell:  
 And just go bask in the sun or something. Waikiki. We've got to get back to the islands. It's been so many years, and I would really like to go back. I'd like to go back to Maui. I lived there for a while, and Maui is astounding, you know. And unless it has changed now, and there's fast food joints all the way down these desolate areas of Maui that they're not desolate. Desolate is the wrong word. Tropical paradise roads. Oh, I had some good times on Maui. Wildcard line, you're on the air. Hello.

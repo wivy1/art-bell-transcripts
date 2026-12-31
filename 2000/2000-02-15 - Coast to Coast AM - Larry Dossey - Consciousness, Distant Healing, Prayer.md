@@ -78,10 +78,16 @@ Yes,
 I think that it may well mediate those kinds of experiences, but there's much more to this than just simply what those receptor sites and chemicals in the brain happen to be doing.
 
 [00:09:35] Art Bell:  
-Are you familiar? You say you say you are with the research they're doing now on that part of the brain, which would seem I've heard rumors that with the proper stimulation of that part of the brain, people have what they describe as an out-of-body experience, an epiphany, a near-death experience, whatever. How much have they really done? Is that really true? That
+Are you familiar? You say you say you are with the research they're doing now on that part of the brain, which would seem I've heard rumors that with the proper stimulation of that part of the brain, people have what they describe as an out-of-body experience, an epiphany, a near-death experience, whatever. How much have they really done? Is that really true?
 
 [00:09:56] Larry Dossey:  
-Very is true. One of the key players, Art, in this field is Doctor Michael Persinger, who is at Laurentian University in Canada, and he has developed gadgets that you can put on the head, and they deliver a little microburst of electromagnetic stimulation to an area in the temporal lobe of the brain. Right. Looking at your brain from the outside, that would be just sort of above one of your ears. So they can stimulate this area of the brain, and people can have wonderful experiences. They can feel as if they're out of the body. That they sometimes have ecstatic experiences of union with the Almighty, and so on. And so these researchers take this information and they say, "Aha! That proves, therefore, that all of this is just inside your head."
+That really is true. One of the key players, Art, in this field is Doctor Michael Persinger, who is at Laurentian University in Canada, and he has developed gadgets that you can put on the head, and they deliver a little microburst of electromagnetic stimulation to an area in the temporal lobe of the brain.
+
+[00:10:16] Art Bell:  
+Right.
+
+[00:10:16] Larry Dossey:  
+Looking at your brain from the outside, that would be just sort of above one of your ears. So they can stimulate this area of the brain, and people can have wonderful experiences. They can feel as if they're out of the body. That they sometimes have ecstatic experiences of union with the Almighty, and so on. And so these researchers take this information and they say, "Aha! That proves, therefore, that all of this is just inside your head."
 
 [00:10:44] Art Bell:  
 But aha! It does not necessarily. In other words, suppose let's say it's given. They can do this in the lab. They can stimulate this and make it happen. How do they know the experience is not real?
@@ -165,7 +171,7 @@ Let me give you an example of what this looks like, if I may.
 You may.
 
 [00:25:06] Larry Dossey:  
-There's a one of the most high-profile studies going on in the country now, looking at these non-local activities of consciousness to make a difference in terms of health outcomes for sick folks, is taking place at Duke Medical Center in Durham, North Carolina. Duke is one of the great medical centers, not just in our country but the world. So, if you went through Duke heart catheterization or an angioplasty procedure, some invasive heart procedure or operation, let's say.
+There's a one of the most high-profile studies going on in the country now, looking at these non-local activities of consciousness to make a difference in terms of health outcomes for sick folks, is taking place at Duke Medical Center in Durham, North Carolina. Duke is one of the great medical centers, not just in our country but the world. So, if you went through Duke for a heart catheterization or an angioplasty procedure, some invasive heart procedure or operation, let's say.
 
 [00:25:39] Art Bell:  
 Right.
@@ -227,7 +233,7 @@ And my contention in that book was that even though we're ignorant and we should
 Then of course, it begs this question too, and that is, while I've seen these things happen, I have no question about it. I know they happen. I know it can be done. I don't know how it's being done. In other words, is this Message or prayer, if you want to call it that, being received by a creator who is answering in some affirmative manner, or is it simply millions of minds and and as you have pointed out, the a power of consciousness that we have that doesn't have anything to do with God other than the fact that it might be God given that we can utilize, or is it intervention, divine intervention, the answering of prayers?
 
 [00:33:29] Larry Dossey:  
-This is one of the most hotly debated questions in the area of prayer and intentionality in medicine. There are some researchers who are willing to say that this is just a direct mind over matter sort of effect. You know what refer to as psychokinesis.
+This is one of the most hotly debated questions in the area of prayer and intentionality in medicine. There are some researchers who are willing to say that this is just a direct mind over matter sort of effect. You know, what parapsychologists refer to as psychokinesis.
 
 [00:33:47] Art Bell:  
 Right.
@@ -455,7 +461,7 @@ to their doctor, in every case, and there was no exception to this. In every cas
 Boy, that's a thought.
 
 [00:50:39] Larry Dossey:  
-Well, I think that there's a real ethical dimension here that we haven't come to terms with. What do you give up when you ignore this? If you're a physician, how do you put your patients at risk and their children, as in this instance, by ignoring this sort of thing? So we see here this ability of consciousness to reach out non locally and bring back information that does have value for us and for those we love. So I think you're right to use this term protection.
+Well, I think that there's a real ethical dimension here that we haven't come to terms with. What do you give up when you ignore this? If you're a physician, how do you put your patients at risk and their children, as in this instance, by ignoring this sort of thing? So we see here this ability of consciousness to reach out non locally and bring back information that does have protective value for us and for those we love. So I think you're right to use this term protection.
 
 [00:51:07] Art Bell:  
 Then, what does that say about the nature of time? If there could be intervention, in other words, if somebody had a premonition and they, who knows, put some kind of medical guard began to monitor the baby's vitals and had alarms set up and all the rest of it because of this premonition, and you could save that baby's life, then what have you? What does that say about the nature of time itself? Is it? Does that mean that events in the time stream are malleable and we can change them?
@@ -1002,7 +1008,7 @@ Yep.
 [01:32:42] Larry Dossey:  
 Well, I think that where we get into real trouble where we try to simplify and trivialize the origins of illness. I think that without question, there are psychological causes. There are certainly physical causes. There are environmental causes. There are certainly genetic causes. Now, in any given illness, I defy anyone to be able to define those explicitly. I think that in most diseases, the origin of the disease is pretty much a mystery, and we're stuck trying to do the best we can as far as understanding where it came from. I think a lot of metaphysical mischief is done by making people feel guilty for getting sick. I think that this begins as a tremendous insight, namely that the mind does make a difference in health, but it's often carried to ridiculous extremes, and so you heap a lot of sense of guilt on families and so on for perpetrating illness. I think we need to take a deep breath and back off and look at this again.
 
-I have made a study of the diseases killed the great saints and mystics throughout history, let me tell you, that's not a pretty sight. Some of those people die from horrible diseases, including cancer and brain tumors. These people are highly spiritual. They're God-realized. They pray enough. They pray right. And if these people die of brain tumors and worse, then that ought to say something about the rest of us. You can be highly spiritual and have it all going for you psychologically, and still die of some pretty awful diseases.
+I have made a study of the diseases that have killed the great saints and mystics throughout history, let me tell you, that's not a pretty sight. Some of those people die from horrible diseases, including cancer and brain tumors. These people are highly spiritual. They're God-realized. They pray enough. They pray right. And if these people die of brain tumors and worse, then that ought to say something about the rest of us. You can be highly spiritual and have it all going for you psychologically, and still die of some pretty awful diseases.
 
 [01:34:14] Art Bell:  
 Sure.
@@ -1939,10 +1945,16 @@ Wants to mess with, but your last caller about healing. I'm not a healer or anyt
 And well, it may come to that someday, but we're still pretty far away from that because, despite all the discussion, for example, on this show and other open-minded forums, we're still a long ways away.
 
 [02:26:22] Caller 19 (Christopher):  
-Oh, I don't think so. I think I think that's I think it's getting pretty clear, pretty quick with the diseases we're getting. That
+Oh, I don't think so. I think that's - I think it's getting pretty clear, pretty quick with the diseases we're getting, that -
 
 [02:26:31] Art Bell:  
-For a lot of people it is, but I'm talking about the medical scientific establishment that would have to be responsible for implementing this.
+For a lot of people it is, but I'm talking about the medical scientific establishment -
+
+[02:26:37] Caller 19 (Christopher):  
+Oh, I think -
+
+[02:26:37] Art Bell:  
+That would have to be responsible for implementing this.
 
 [02:26:39] Caller 19 (Christopher):  
 I think the mainstream is going more spiritual now.

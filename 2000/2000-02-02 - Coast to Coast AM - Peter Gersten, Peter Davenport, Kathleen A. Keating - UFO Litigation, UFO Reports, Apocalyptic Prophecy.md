@@ -489,10 +489,22 @@ Not only is she credible, I've known this young woman for 25 years,
 Personal friend.
 
 [00:32:31] Peter Davenport:  
-Personal friend. She is as solid a person as you can imagine. We don't know what those objects were. May very well have been some kind of aircraft. I at first, after the first call, assumed that they were helicopters. Sand Point has some Coast Guard helicopters based there, and I presumed that that was what she was looking at. But she said no, she didn't think so. Then we started getting other calls, and people said no way were those helicopters. What, if they're aircraft, Art, what are they doing? And these, all of these people, emphasize just how closely positioned these two objects were, and how bizarre they were in appearance. What are two aircraft doing at apparently extremely low altitude, flying slowly in very close proximity, almost frighteningly close? One person described them as flying over a populated, densely populated area of Seattle, Washington.
+Personal friend. She is as solid a person as you can imagine. We don't know what those objects were. May very well have been some kind of aircraft. I at first, after the first call, assumed that they were helicopters. Sand Point has some Coast Guard helicopters based there, and I presumed that that was what she was looking at. But she said no, she didn't think so. Then we started getting other calls, and people said no way were those helicopters. What, if they're aircraft, Art, what are they doing? And these, all of these people, emphasize just how closely positioned these two objects were, and how bizarre they were in appearance. What are two aircraft doing at apparently extremely low altitude, flying slowly in very close proximity, almost frighteningly close? One person described them as
+
+[00:33:21] Art Bell:  
+Mm.
+
+[00:33:22] Peter Davenport:  
+Flying over a populated, densely populated area of Seattle, Washington. I have no idea.
 
 [00:33:27] Art Bell:  
-No, unless there's an emergency of some kind, military aircraft don't do that over civilians. They don't do it.
+No, unless there's an emergency of some kind, military aircraft don't do that over
+
+[00:33:33] Peter Davenport:  
+Right.
+
+[00:33:33] Art Bell:  
+Civilians. They don't do it.
 
 [00:33:35] Peter Davenport:  
 Perhaps in wartime, perhaps during an emergency, as you say. But I have no idea what this formation was caused by.

@@ -158,7 +158,7 @@ Yes.
 Light slows down by the index of refraction. But the velocity of light in a vacuum is the same. Einstein showed that the velocity of light in a vacuum is the same no matter what. Well, what happens is when light hits a material, when it goes between the atoms of the material, it goes at the speed of light. But when it hits the material, it's absorbed, and the absorption process takes time. You see? It takes time. So there's a time delay. Okay?
 
 [00:18:46] Art Bell:  
-Really.
+Really? Really.
 
 [00:18:47] Michio Kaku:  
 So think of the Pony Express. The horse in the Pony Express would go the same velocity between post offices, but when the horse hit the post office, it would rest. So the average velocity of the horse on the Pony Express was slow, even though between post offices the horse went very fast. That's how they were able to slow down the speed of light to I think it was something like 20 miles per hour.
@@ -1019,7 +1019,13 @@ But there is a web page address of a group in Florida, the Florida Coalition for
 Florida Coalition for-
 
 [01:04:02] Michio Kaku:  
-For Peace and Justice in Gainesville, Florida. They have a web page. In fact, you can even dial Cassini in `yahoo.com` and get their web page.
+For Peace and Justice.
+
+[01:04:04] Art Bell:  
+Peace-
+
+[01:04:04] Michio Kaku:  
+In Gainesville, Florida. They have a web page. In fact, you can even dial Cassini in `yahoo.com` and get their web page.
 
 [01:04:13] Art Bell:  
 Okay, are you listening, Keith?

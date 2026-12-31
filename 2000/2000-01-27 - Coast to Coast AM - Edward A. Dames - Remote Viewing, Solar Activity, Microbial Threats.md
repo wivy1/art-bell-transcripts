@@ -701,10 +701,16 @@ It would be, Art, but we have not succeeded in remote viewing and in maintaining
 In other words, I got you. In other words, you don't really see anything for them when they're gone. That's it. You don't see anything.
 
 [00:49:00] Edward A. Dames:  
-Well, there's something, but it's not there. It isn't anything that really registers in terms of a plethora of descriptive information. It's just kind of a an amorphous arena where a person's soul is. We know there's something else going on, but we can't fathom it, and so we don't have chain of custody when after a person dies. So, if Jesus of Nazareth was resurrected, I, as an observer, as a remote viewer, as a professional, would not be able to determine because of the aforesaid, if that was the same essence that was that died three days prior.
+Well, there's something, but it's not there. It isn't anything that really registers in terms of a plethora of descriptive information. It's just kind of a an amorphous arena where a person's soul is. We know there's something else going on, but we can't fathom it, and so we don't have chain of custody when after a person dies. So, if Jesus of Nazareth was resurrected, I, as an observer, as a remote viewer, as a professional, would not be able to determine because of the aforementioned, if that was the same essence that was that died three days prior. So we-
 
 [00:49:45] Art Bell:  
-Very interesting. We have some limitations. In other words, actually, and you have no reference for trying to do that because there's been no other occurrence of it. I see
+Very interesting. Now-
+
+[00:49:46] Edward A. Dames:  
+We have some limitations.
+
+[00:49:47] Art Bell:  
+In other words, actually, and you have no reference for trying to do that because there's been no other occurrence of it. I see
 
 [00:49:55] Edward A. Dames:  
 Nothing that I have looked at. Art, 10 years of experience in PSI TECH, and then another five in remote viewing unit. We've run up against things like this. That's why I'm able to say we can't maintain chain of custody. But I don't have a lot of experience in looking at something like that.
@@ -941,10 +947,10 @@ I know, I know. You told us squarely again and again Y2K was not going to be the
 That it's already started. That that biological warfare attack has already started. It's there now. It's almost as if I noticed that President Clinton a couple weeks ago has asked for something like $340 million to resurrect this nation's defensive biological warfare.
 
 [01:12:00] Art Bell:  
-He did,
+Yes, he did.
 
 [01:12:01] Edward A. Dames:  
-And it's almost at the unconscious level. He knows that something is that this is going to be needed. But in fact, the Centers for Disease Control and any defense establishment P4 facility, high high containment facility, will not be able to keep up with the rapidity with which microbes take off and begin their attack. We're not going to be able to keep up with that. So that's it's starting now, right now, and in a natural logarithmic curve, you know, you have that little dogleg, and then you have this curve that goes straight up. We're hitting straight up right now. We're past the little bend in the turn in the road. So,
+And it's almost at the unconscious level. He knows that something is that this is going to be needed. But in fact, there w- the Centers for Disease Control and any defense establishment P4 facility, high high containment facility, will not be able to keep up with the rapidity with which microbes take off and begin their attack. We're not going to be able to keep up with that. So that's it's starting now, right now, and in a natural logarithmic curve, you know, you have that little dogleg, and then you have this curve that goes straight up. We're hitting straight up right now. We're past the little bend in the turn in the road. So,
 
 [01:12:47] Art Bell:  
 Is there? And everybody would ask this: Is there anything that will prevent or, in some way, mitigate what's going to happen? Don't don't don't sugarcoat this.
@@ -1063,7 +1069,13 @@ It's not a company. It is an institute, and it's the Technical Remote Viewing In
 Wow, so you're taking applications for personal training?
 
 [01:22:44] Edward A. Dames:  
-Yes, for professionals in the hard sciences and medical sciences only.
+Yes, for professionals in the hard sciences-
+
+[01:22:47] Art Bell:  
+All right.
+
+[01:22:47] Edward A. Dames:  
+And medical sciences only.
 
 [01:22:49] Art Bell:  
 All right. Let's talk a little bit about medicine then. I have a very good friend, or we have a mutual friend, I guess would be a better way to put it, John Alexander, who works for NIDS for Bob Bigelow.
@@ -1764,7 +1776,13 @@ I guess one one other question, and this might be a little more philosophical or
 All right, all right. No, that's really a very, very good question, Ed. Have you looked at how we got here? Did we come crawling out of the muck after an appropriate lightning strike with proteins, or...?
 
 [02:10:02] Edward A. Dames:  
-Cursorily, yes, I have, and it looks like both. The answer is both. There was evolution, and in the Darwinian sense, roughly, and there was intervention. Let's say an injection of new information at one point, at least one point, possibly more along the way. Sort of like an experimenter would come in and manipulate the experiment here and there. So it looks like both things occurred, and again we have the control system doing that, a la Stanley Kubrick's 2001. You know that kind of idea.
+Cursorily, yes, I have, and it looks like both. The answer is both. There was evolution, and in the Darwinian sense, roughly, and there was intervention. Let's say an injection of new information at one point, at least one point, possibly more along the way. Sort of like an experimenter would come in and manipulate the experiment here and there. So it looks like both things occurred, and again we have the control system doing that, a la Arthur C.- Stanley Kubrick's 2001. You know, that-
+
+[02:10:40] Art Bell:  
+Uh-huh.
+
+[02:10:40] Edward A. Dames:  
+Kind of idea.
 
 [02:10:41] Art Bell:  
 Yep. All right. East of the Rockies, you're on the air with Ed Dames. Hi.

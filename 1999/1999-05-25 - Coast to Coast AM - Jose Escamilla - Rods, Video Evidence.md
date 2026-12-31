@@ -352,7 +352,7 @@ Exactly.
 All right, they can email you there now. Hopefully, everybody's rushing up and watching the streaming video because I really want to get the comments of some of the people who are seeing all of this. It's one of those things that you've got to see. But again, to describe it for the rest of the audience, these are creatures that are here now, all around us. How many rods would a person, for example, expect to see in any general area? In other words, I'm trying to get a sense or give the audience a sense of how many of these creatures are around us and how close?
 
 [00:23:19] Jose Escamilla:  
-There are hundreds of them. I can estimate right now that there are -
+There are hundreds of them. I can estimate right now that there are hundreds.
 
 [00:23:24] Art Bell:  
 Within what kind of area?
@@ -655,7 +655,7 @@ Well, I don't know. I mean -
 In other words, have you ever caught a video or a frame of a rod apparently merging with another rod?
 
 [00:44:06] Jose Escamilla:  
-We do. We have rods that seem to connect and then disconnect. I mean, this happened in Mexico. I was there. I was filming these things, and it looked like they -
+We do. We have rods that seem to connect and then disconnect. I mean, this happened in Mexicali. I was there. I was filming these things, and it looked like they joined.
 
 [00:44:16] Art Bell:  
 But that could be a rod sexual interlude.
@@ -742,7 +742,7 @@ No. Now here's kind of a negative fax. It's from Minnesota. Let's deal with it. 
 Well, they have. You know, a lot of people have to realize that. I mean, I was looking at a golf tournament, for example. There was rods flying all over the balls that were in the skies. Okay, and I mean, they're there. It's just that people don't think about it. I mean, how can I explain this? Also, streaming video. You know, when you're doing your live video cam, you're not really getting real-time 30 frames per second.
 
 [00:49:59] Art Bell:  
-No, and I'm not using - well, that's absolutely correct. I'm not.
+No, of cour- and I'm not using - well, that's absolutely correct. I'm not.
 
 [00:50:02] Jose Escamilla:  
 Yeah, so you know these things travel in one to two to five frames out of 30 frames per second.
@@ -976,7 +976,7 @@ Okay.
 Look, folks, you know on a long trip you end up with a gazillion bugs smashed on your window, but you also end up with tiny, tiny little streaks of something. And how do you know that all those little teeny ones are bugs? Maybe they're rods.
 
 [01:04:11] Jose Escamilla:  
-Yeah. I'll tell you something that happened to us last year. We were - me and Jim Peters and Ken Swartz, who's a biologist. We were going to an X-Files premiere, the first X-Files episode in Colorado. It had been snowing. It was really cold outside. We were driving, and something hit the windshield. I thought it was a bat or a bird. Okay. And it left a trace, you know, water trace, whatever. Something else. We pulled over, and all of a sudden, the trace of something hit in the windshield, and it was a dark looking thing. And it was cold outside, so we ruled out an insect. We thought it was a bird. It left a trace, something had hit the windshield, but then it vanished. I mean, it dissipated. So, you know, we breathed air on the windshield, and we could see traces of something that hit it, but there was no blood.
+Yeah. I'll tell you something that happened to us last year. We were - me and Jim Peters and Ken Swartz, who's the biologist. We were going to an X-Files premiere, the first X-Files episode in Colorado. It had been snowing. It was really cold outside. We were driving, and something hit the windshield. I thought it was a bat or a bird. Okay. And it left a trace, you know, water trace, whatever. Something else. We pulled over, and all of a sudden, the trace of something hit in the windshield, and it was a dark looking thing. And it was cold outside, so we ruled out an insect. We thought it was a bird. It left a trace, something had hit the windshield, but then it vanished. I mean, it dissipated. So, you know, we breathed air on the windshield, and we could see traces of something that hit it, but there was no blood.
 
 [01:04:57] Art Bell:  
 Uh-huh.
@@ -1153,13 +1153,22 @@ Yeah, so I was in New Mexico in Placitas, New Mexico, back in '97, and I was thi
 Jose, they sought you out, so work with them. Maybe we're going to see more of that stuff.
 
 [01:12:54] Jose Escamilla:  
-Maybe so. I mean, you know, I'm doing my best, man. I'm keeping up.
+Maybe so. I mean, you know, I'm doing my best, man. I'm doing -
+
+[01:12:56] Caller 4 (Fritz):  
+Keep up.
 
 [01:12:57] Jose Escamilla:  
 I want to go all the way with it.
 
 [01:12:58] Art Bell:  
-All right, Fritz. Thanks. All the way really means -
+All right, Fritz. Thanks.
+
+[01:13:00] Jose Escamilla:  
+Thanks.
+
+[01:13:01] Art Bell:  
+All the way really means -
 
 [01:13:04] Jose Escamilla:  
 Let's get to the bottom of it.
@@ -1735,7 +1744,7 @@ Yes, I've seen the video, and you know, I'd noticed the two different types of r
 Right?
 
 [01:39:32] Caller 11 (Bobby):  
-And so I was looking for this one, so I saw this thing, and it looks very - Mine looks more like a six-inch white firefly just streaking across, you know, during this loop-the-loop.
+And so I was looking for this, and so I saw this thing, and it looks very - Mine looks more like a six-inch white firefly just streaking across, you know, during this loop-the-loop.
 
 [01:39:46] Art Bell:  
 All right, well, let's stop here and ask. Let's talk about fireflies and bugs for a second. Do you have video of fireflies and bugs and stuff like that that you're able to present as a control to what you're showing us in this video? In other words, it would be interesting to see what a bug looks like traveling across the path of a video camera or a - something with very fast, very fast speed.

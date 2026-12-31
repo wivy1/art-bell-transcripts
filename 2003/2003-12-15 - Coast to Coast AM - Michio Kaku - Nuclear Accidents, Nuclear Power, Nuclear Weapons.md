@@ -17,10 +17,10 @@ It certainly is. Filling in for the big guy George, who'll be back tomorrow nigh
 This is Nick of L.A.
 
 [00:25:51] Art Bell:  
-Hello, Nick of L.A. Yell at your phone. I can't hear you too well, there, buddy.
+Hello, Nick of L.A. Yell at your phone. I kinda can't hear you too well there, buddy. So-
 
-[00:25:54] Caller 1 (Nick):  
-So, hear me now?
+[00:25:55] Caller 1 (Nick):  
+Can you hear me now?
 
 [00:25:56] Art Bell:  
 It would help if you just get right up there and really talk it up.
@@ -43,11 +43,17 @@ Yes, and he talked at length about the bet of the, if you could eat 30 quail a d
 [00:26:16] Art Bell:  
 Yeah, quail a day. I've never quite understood what it is about quail that you could not continue to consume, but apparently it's-
 
-[00:26:24] Caller 1 (Nick):  
-I have a little background. I just happened to remember it in the back of my head that there was someone else who made that challenge, and it was God Himself in the Book of Numbers, chapter 11.
+[00:26:23] Caller 1 (Nick):  
+Well, I have a little background. I just happened to remember it in the back of my head that there was someone else who made that challenge, and it was God Himself in the Book of Numbers, chapter 11.
 
 [00:26:35] Art Bell:  
-Well, I know, but he wasn't betting money. I mean, God. No, he wasn't betting money, but
+Well, I know, but he wasn't betting money. I mean, God, you know.
+
+[00:26:39] Caller 1 (Nick):  
+No, he wasn't betting money, but
+
+[00:26:40] Art Bell:  
+Doggone.
 
 [00:26:41] Caller 1 (Nick):  
 He said you will have meat to eat.
@@ -110,7 +116,7 @@ Yeah, at the top of the hour, would you ask your guest about the speed of the Ea
 Well, I don't. You know what? I don't think they actually know the speed of the Earth's core. But I will ask.
 
 [00:28:37] Caller 2:  
-Okay, good. Now, now the question I ask you are: in your many interviews with the good Father Martin,
+Okay, good. Now, I- now the question I have for you, Art: in your many interviews with the good Father Martin,
 
 [00:28:45] Art Bell:  
 Yes,
@@ -458,7 +464,7 @@ I've always had this theory that the stars are a lot closer than scientists thin
 Really?
 
 [00:40:46] Caller 6:  
-Yeah, maybe we could. I don't know. Have you ever asked Richard C. Hoagland what our sun looks like from the orbit of Pluto?
+Yeah, maybe we could. I don't know. Have you ever asked Richard Hoagland what our sun looks like from the orbit of Pluto?
 
 [00:40:54] Art Bell:  
 No, I don't think I have.
@@ -701,15 +707,15 @@ Well, believe it or not, in order to reconstruct the dose, they put a donkey in 
 Huh.
 
 [01:01:45] Michio Kaku:  
-This is how careless. You'd be shocked when you read the files.
+This is how careless. You'd be shocked when you read the files
 
-[01:01:49] Art Bell:  
-But
+[01:01:50] Art Bell:  
+But again, they weren't-
 
 [01:01:50] Michio Kaku:  
-But again, they weren't.
+On criticality accidents.
 
-[01:01:51] Art Bell:  
+[01:01:52] Art Bell:  
 They weren't wearing dosimeters.
 
 [01:01:54] Michio Kaku:  

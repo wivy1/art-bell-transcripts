@@ -1190,10 +1190,10 @@ Well, why don't we look at Europe? Europe hit $3 long, long ago, and they haven'
 Well, but Europe's a special case too, Art, as you know, that they make most of their governments make the majority of their tax money out of gasoline, and they don't have the income tax systems that we do, so they're taxed hugely, taxed out of gas taxes, and those cars already are getting twice the mileage as most of ours are. I mean, they drive those little bitty roller skates in France and Spain. There are some big cars, but an awful lot of really efficient cars too. But those people have been dealing with that for 20 or 30 years. I mean, they're pretty indoctrinated into that. Whereas we've subsidized a little gasoline for so long that it will be a gigantic political shock to our system when this comes to pass.
 
 [01:21:21] Art Bell:  
-Well, see, all right, you're preaching a gigantic economic change that's probably unrealistic. I'm not - I don't want to be mean to you here, Peter.
+Well, see, all right, you're preaching a gigantic economic change that's probably unrealistic. I'm not - I don't want to be mean to you here, Peter, but it's-
 
 [01:21:29] Peter Ward:  
-No, that's okay. At what point, you had, Professor?
+No, that's okay. I'm a pointy-head professor.
 
 [01:21:31] Art Bell:  
 Yeah, it's probably not realistic. I too probably do wish that we could do that, but it's not going to happen. So, given the fact that probably in our hearts we agree that it's not going to happen, what will?

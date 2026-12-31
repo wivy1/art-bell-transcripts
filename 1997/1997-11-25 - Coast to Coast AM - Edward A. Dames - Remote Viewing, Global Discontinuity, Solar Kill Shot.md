@@ -848,7 +848,13 @@ We qualified it with North America, and it actually took us a while to do this b
 Sure.
 
 [01:05:53] Edward A. Dames:  
-But other times it's very singular, as in the case of the next use of a nuclear weapon in anger, and there that's not a that's not entirely predictable. It's a singular event that could not be predicted. So we use the same methods to find whether it's to find some of these lost dog or stolen nuclear weapon or in a predictive sense to look at the next event. And because next and present, in terms of ideas or vectors in the matrix, are the only temporal cues that we know we can trust. The idea of present time, target where is a present a target in present time or what or describe the next event. Any other point in time is very difficult for us. It's lose takes a lot of work.
+But other times it's very singular, as in the case of the next use of a nuclear weapon in anger, and there that's not a that's not entirely predictable. It's a singular event that could not be predicted. So we use the same methods to find whether it's to find some of these lost dog or stolen nuclear weapon or in a predictive sense to look at the next event. And because next and present, in terms of ideas or vectors in the matrix, are the only temporal cues that we know we can trust. The idea of present time, target where is a present a target in present time or what or describe the next event.
+
+[01:06:41] Art Bell:  
+Mm-hmm.
+
+[01:06:42] Edward A. Dames:  
+Any other point in time is very difficult for us. It's loose. Takes a lot of work.
 
 [01:06:47] Art Bell:  
 Would you please qualify things? Last time you said the same thing. Just sort of as a reference point, you said lost dogs, and I got a million emails asking you to look for people's dogs. You don't do dogs now, right?
@@ -1334,7 +1340,19 @@ So that's the kind of thing I'm talking about. And I had to give a heads-up to t
 All right, I've got, by the way, late news tonight. I don't know if you happened to catch the first hour of the show tonight, but researchers in Duluth have now linked UV radiation to the frog deformities that you predicted long ago. And for a while, the scientists huffed and puffed and said, "Nah, it's not UV. It's some sort of spore or some sort of something or another from snakes. Something, you know, maybe pollution." But they've nailed it down, and in Duluth, they have proven, and by duplication, which is science, that exposure to UV radiation produces precisely the deformities that they're now seeing, unfortunately, all over the place.
 
 [01:38:43] Edward A. Dames:  
-Which is what I remote viewed a year ago, and I told you that it was a UV. And anything exposed to that degree of UV from an ever thinning ozone layer in its developing stages will be mutated or killed. We're seeing in oceans as well, is in a limnological sense in fresh water.
+Which is what I remote viewed a year ago, and I-
+
+[01:38:46] Art Bell:  
+I know.
+
+[01:38:46] Edward A. Dames:  
+Told you that it was-
+
+[01:38:47] Art Bell:  
+I know.
+
+[01:38:47] Edward A. Dames:  
+UV. And anything exposed to that degree of UV from an ever thinning ozone layer in its developing stages will be mutated or killed. We're seeing it in the oceans as well as in a limnological sense in fresh water.
 
 [01:39:05] Art Bell:  
 Well, Pfiesteria in the oceans now the North Sea. Now there was a big, big story about a sperm decline. Now that would get us right there. If sperm counts ever went to zero, it's all academic, isn't it?

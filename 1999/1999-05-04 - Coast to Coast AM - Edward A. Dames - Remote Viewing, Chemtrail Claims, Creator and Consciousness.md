@@ -1190,7 +1190,7 @@ Also with great- that one I've seen too.
 Yeah.
 
 [01:50:23] Art Bell:  
-By the way,
+By the way, an absolutely awesome-
 
 [01:50:24] Edward A. Dames:  
 These are the courses, the whole courses we're sending the high schools now as donations.
@@ -1439,10 +1439,10 @@ In a way, yes. Yes, Starman. We have- There's an array of devices that are in a 
 All right.
 
 [02:06:24] Edward A. Dames:  
-Starman.
+Starman staging area.
 
 [02:06:25] Art Bell:  
-We're at the top of the hour. We're at the top of the hour. But the word for 1999 is all bets are off. Right?
+Look, we're at the top of the hour. We're at the top of the hour. But the word for 1999 is all bets are off. Right?
 
 [02:06:32] Edward A. Dames:  
 Look for a way out and hunker down if you can't find it.
@@ -1625,10 +1625,10 @@ I could only give you my opinion. I- the action that I've taken in this Operatio
 That's when we begin to lose them.
 
 [02:27:04] Edward A. Dames:  
-Yeah, everything. Yeah, I remember, when-
+Yeah, everything. Yeah, Art, I remember, when-
 
 [02:27:08] Art Bell:  
-And I know you want to be.
+And I know you want to be optimistic.
 
 [02:27:09] Edward A. Dames:  
 When college fraternities, the guys would bring their shotguns to the fraternity and put them up there above the mantelpiece. And if they had time on the weekends, they go out bird hunting. That- there was no conceivable idea of pointing that at a human being.
@@ -2051,7 +2051,7 @@ Standing waves.
 Yeah, and they- these in turn will form your string theory. Everything in the universe is made from these.
 
 [02:42:55] Art Bell:  
-All-in-all, okay. Now even I get it. So, is he generally on the right track?
+All-in-all, okay. Now even I get it. So, is he generally on the right track, Ed?
 
 [02:43:00] Edward A. Dames:  
 These concepts have been known throughout the ages, but they've just been- depending upon the culture and societies, they've been given different names. That's all. And in these days and times, not only do we need a technological description of them because we're a very specialized society, but we've reached a point where we're actually building devices, you know, to utilize them. That's not to say that devices didn't exist in the past that used entirely different technology based upon an entirely different mindset slash science. That's not to say that wasn't the case. It's just that we've redefined what visionaries in the past, who we would have called scientists or natural scientists ages ago, have seen. So it's sort of a cyclic thing.

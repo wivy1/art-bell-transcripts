@@ -152,7 +152,19 @@ Involuntarily, and I don't know if I'm going back in time, and I have no memory.
 Well, wait, wait, back up. Let's let's get to this manipulation of matter. What do you think you have done, voluntarily or involuntarily?
 
 [00:33:18] Caller 3:  
-I think, well, I've been looking for things lately. I have a habit of losing things, and I look and look, and if I think very hard about something being in a certain place, even if I've looked there, it is. And.
+I think, well, I've been looking for things lately. I have a habit of losing things, and I look and look, and if I think very hard about something being in a certain place-
+
+[00:33:30] Art Bell:  
+Yes.
+
+[00:33:31] Caller 3:  
+Even if I've looked there-
+
+[00:33:32] Art Bell:  
+Yeah.
+
+[00:33:32] Caller 3:  
+It is. And-
 
 [00:33:35] Art Bell:  
 Well, yeah, I know, but how do you know this isn't the? I know I looked there, and yet the second time I went back, it was there. You're thinking you manifested it back in that place, right?
@@ -299,13 +311,7 @@ Highway fifteen. I got to run, sir. Thanks.
 All right, have a good one.
 
 [00:41:48] Art Bell:  
-Right, take care. Be right back. What do you think? Could we? Have you ever done that? Have you ever? Have you ever flown? Have you ever suspended yourself in midair in any way at all? There might be a couple times when I was much, much younger when I might remember I don't know a little something like that, a little extra suspension than one would expect. Coming up in a moment, boy, do we have a show for you! Ronald Klatz, Doctor Ronald Klatz is here. He's the physician founder and president of the American Academy of Anti-Aging Medicine. It's real McCoy, science-wise. Anybody out there want to live to
-
-[00:42:44] Art Bell:  
-Whether you're
-
-[00:42:45] Art Bell:  
-Be a hundred, maybe a thousand, stay right there.
+Right, take care. Be right back. What do you think? Could we? Have you ever done that? Have you ever? Have you ever flown? Have you ever suspended yourself in midair in any way at all? There might be a couple times when I was much, much younger when I might remember I don't know a little something like that, a little extra suspension than one would expect. Coming up in a moment, boy, do we have a show for you! Ronald Klatz, Doctor Ronald Klatz is here. He's the physician founder and president of the American Academy of Anti-Aging Medicine. It's real McCoy, science-wise. Anybody out there want to live to be a hundred, maybe a thousand? Stay right there.
 
 [00:43:17] Unknown Speaker 1:  
 We'll see you next week.
@@ -380,10 +386,7 @@ Is there any actual scientific evidence to back that up?
 Not a lot, at least not in the-
 
 [00:49:47] Art Bell:  
-How about anecdotal?
-
-[00:49:49] Art Bell:  
-I mean, do we have anything at all?
+How about anecdotal? I mean, do we have anything at all?
 
 [00:49:50] Ronald Klatz:  
 No. About the oldest living people that we can put our fingers on right now, that are well documented, are in their hundred, hundred and fifteen, hundred and twenty, maybe a couple that are over one hundred and you know twenty one, twenty two. There are reports, not well documented, of people in their hundred and thirties, and there was one interesting report of a fellow who lived to be almost 150. But the reports that are well documented and well accepted don't really go past 120. But you know that's interesting too because after the flood, the patriarchs were only living to 120.
@@ -532,22 +535,22 @@ Telomeres are like those little plastic things on the ends of shoelaces to keep 
 Yes.
 
 [00:58:22] Ronald Klatz:  
-Well, that-if you think of the DNA helix at the ends of the DNA helix, there's these things called telomeres, and what they are is they're the end pieces, the end caps of the DNA. And every time the DNA reproduces itself, because our cells are constantly dividing within our body, the DNA, the telomeres become shorter and shorter and shorter and shorter, and eventually they hit a point where they just they don't want to reproduce as rapidly.
-
-[00:58:51] Ronald Klatz:  
-Also,
+Well, that-if you think of the DNA helix at the ends of the DNA helix, there's these things called telomeres, and what they are is they're the end pieces, the end caps of the DNA. And every time the DNA reproduces itself, because our cells are constantly dividing within our body, the DNA, the telomeres become shorter and shorter and shorter and shorter, and eventually they hit a point where they just they don't want to reproduce as rapidly. Also-
 
 [00:58:52] Art Bell:  
 And then your DNA unravels.
 
 [00:58:54] Ronald Klatz:  
-Also, as your DNA unravels, as your DNA starts to reproduce and the telomeres shorten, and they start to open up little sites on the genes, which are you know these kind of like shoelaces that are intertwined, and these genes code for the production of proteins that do nasty things. That do things that we commonly regard as aging, like putting hair in your nose.
+Yeah. Also, as your DNA unravels, as your DNA starts to reproduce and the telomeres shorten, and they start to open up little sites on the genes, which are you know these kind of like shoelaces that are intertwined, and these genes code for the production of proteins that do nasty things. That do things that we commonly regard as aging, like putting hair in your nose.
 
 [00:59:20] Art Bell:  
-Okay.
+Ah.
+
+[00:59:20] Ronald Klatz:  
+Okay, or releasing-
 
 [00:59:21] Art Bell:  
-Or in other words, you start coming apart like grandma's sweater, one thread being. What a horrible vision! And so, but so telomeres and they're an important part of this, but they're not the only part of it.
+In other words, you start coming apart like grandma's sweater, one thread being. What a horrible vision! And so, but so telomeres and they're an important part of this, but they're not the only part of it.
 
 [00:59:36] Ronald Klatz:  
 They're not the only part. But there are drugs, by the way, that we are working on that can actually lengthen telomeres.
@@ -743,7 +746,19 @@ Let me finish a second, Art.
 Yeah.
 
 [01:09:12] Ronald Klatz:  
-The drug that he's using to block ACE has been in clinical practice for the last 25 years. It's been commonly used as an antihypertensive medication, and so it's out there. It's been tried. We know it's safe, and now he's applying this drug that is commonly used to a new purpose for a new purpose. And that's what most of the anti-aging drugs are all about, including human growth hormone, including DHEA. I'm giving you some examples of commonly used anti-aging drugs: melatonin, pregnenolone, progesterone. All these different drugs that are being used in anti-aging medicine have basically been out there for quite some time. This is kind of interesting because this is a new one, but again, it's been out there for a long time. But if he's right, what he has found is a death hormone or a death drug that our bodies produce that lead to this inevitable spiral of aging.
+The drug that he's using to block ACE has been in clinical practice for the last 25 years. It's been commonly used as an antihypertensive medication.
+
+[01:09:20] Art Bell:  
+Uh-huh.
+
+[01:09:21] Ronald Klatz:  
+And so it's out there. It's been tried. We know it's safe, and now he's applying this drug that is commonly used-
+
+[01:09:29] Art Bell:  
+To a new purpose.
+
+[01:09:30] Ronald Klatz:  
+For a new purpose. And that's what most of the anti-aging drugs are all about, including human growth hormone, including DHEA. I'm giving you some examples of commonly used anti-aging drugs: melatonin, pregnenolone, progesterone. All these different drugs that are being used in anti-aging medicine have basically been out there for quite some time. This is kind of interesting because this is a new one, but again, it's been out there for a long time. But if he's right, what he has found is a death hormone or a death drug that our bodies produce that lead to this inevitable spiral of aging.
 
 [01:10:07] Art Bell:  
 And so then, what he has produced is an anti-death drug.
@@ -1185,7 +1200,10 @@ I'll say
 Certainly you don't want to grow another human body and decapitate its head, and you know that's kind of cruel and unusual and unethical, I'm sure, and not really in the tradition of humanitarian medicine. So we wouldn't want to support that. But you could grow a body that was essentially headless, or you certainly could grow the organs.
 
 [01:34:16] Art Bell:  
-You really think it would be possible to grow a body essentially headless? In other words, with the spine terminating there, and with probably just a little bud on that's the brainstem.
+You really think it would be possible to grow a body essentially headless? In other words, with the spine terminating there, and waiting to-
+
+[01:34:24] Ronald Klatz:  
+With probably just a little bud on, that's the brainstem.
 
 [01:34:28] Art Bell:  
 Yeah,
@@ -1355,7 +1373,10 @@ Wow. Okay. Why?
 The rest of the money is going into issues of social issues of aging, into old people, some research into Alzheimer's disease, but most of it is administrative and social issues of aging, like why old people in nursing homes are depressed.
 
 [01:45:08] Art Bell:  
-Okay.
+Huh.
+
+[01:45:08] Ronald Klatz:  
+Okay?
 
 [01:45:09] Art Bell:  
 Why so little? I mean, why? It would seem such a natural thing to strive for, you know, the quality of life and then living a long time.
@@ -1992,8 +2013,11 @@ Yeah,
 [02:19:56] Ronald Klatz:  
 But they're afraid to go public.
 
+[02:19:59] Art Bell:  
+We are-
+
 [02:19:59] Ronald Klatz:  
-We are kind of like the stigma associated with plastic surgery of 20 years ago.
+Kind of like the stigma associated with plastic surgery of 20 years ago.
 
 [02:20:03] Art Bell:  
 Huh.

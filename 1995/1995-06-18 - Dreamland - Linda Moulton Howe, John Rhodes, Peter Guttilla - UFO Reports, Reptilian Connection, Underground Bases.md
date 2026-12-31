@@ -172,7 +172,7 @@ Thanks, Art. See you next week on the air.
 [00:15:21] Art Bell:  
 Thank you, Linda Moulton Howe. And boy, I'll tell you that was maybe it just got to me. I don't know, but I didn't like that sound. We'll be right back. 
 
-Now, I got a letter from John Rhodes, and I'll read to you in part what he said. "Art, in recent years, I have been researching and lecturing about UFOs, underground bases, and occulted archaeology. I've also placed the emphasis in my research on the connection between the ancient and intelligent bipedal race of serpent beings called reptilians and human beings. These investigations have yielded numerous religious, cultural, and genetic links that provide extremely compelling evidence to the fact that we are genetic descendants of a highly technologically advanced race of alien reptilian beings living on our planet." Now that ought to be keys enough for you. And I'll add a little something to that.
+Now, I got a letter from John Rhodes, and I'll read to you in part what he said. "Art, in recent years, I have been researching and lecturing about UFOs, underground bases, and occulted archaeology. I've also placed the emphasis in my research on the connection between the ancient and intelligent bipedal race of serpent beings called reptilians and human beings. These investigations have yielded numerous religious, cultural, and genetic links that provide extremely compelling evidence to the fact that we are genetic descendants of a highly technologically advanced race of alien reptilian beings living on our planet." Now that ought to be a tease enough for you. And I'll add a little something to that.
 
 I've received information from a number of guests that we are going to book in the future that also maintain that if not reptilian, certainly there has been a very advanced and there is evidence of a very advanced civilization that has lived here on Earth previously. And that's always interesting since we're here now, and I assume we would not- we'd prefer not being relics of some future civilization's examination. So we'll get all into that in a moment.
 
@@ -1322,13 +1322,13 @@ Absolutely not.
 All right, east of the Rockies, you're on the air with John Rhodes. Hi.
 
 [01:49:42] Caller 7:  
-I'm calling from St. Louis.
+Yes, I'm calling from St. Louis.
 
 [01:49:43] Art Bell:  
 St. Louis, yes, sir.
 
 [01:49:44] Caller 7:  
-Yes, I have a friend of mine. I read a book once about underground caverns and stuff. And this one guy I was talking to here at work, he grew up in an area, I believe it's Creve Coeur, but there's a lot of caves out in that area. And he said that twice he's seen some odd-looking creatures out there around these particular caves, and he's offered many times to take me out there to the area where it was at. But he says he knows exactly where they were coming from, and he said the one night that he got the best look at them, he said that he had pulled off the side of off side of road in his car. You know, he was changing a flat tire.
+Yes, I have a friend of mine. I read a book once about underground caverns and stuff. And this one guy I was talking to here at work, he grew up in an area, I believe it's Creve Coeur, but there's a lot of caves out in that area. And he said that twice he's seen some odd-looking creatures out there around these particular caves, and he's offered many times to take me out there to the area where it was at. But he says he knows exactly where they were coming from, and he said the one night that he got the best look at them, he said that he had pulled off the side of a road in his car, you know, 'cause he was changing a flat tire.
 
 [01:50:21] Art Bell:  
 Right.

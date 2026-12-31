@@ -758,7 +758,13 @@ That's right.
 And they haven't allowed it, and it's actually tried to happen a few times already.
 
 [01:07:17] R. Scott Lemriel:  
-Yep. So I'm basically here to do something bright and cheerful about the future because of what I know now that they've decided to do with this planet recently, which hadn't been done before in galactic history. That has to do with transforming this place that goes back to something that the Seres when they are by the way our genomes on DNA our double stranded DNA are patterned after the Seres.
+Yep.
+
+[01:07:19] Art Bell:  
+Oh-
+
+[01:07:19] R. Scott Lemriel:  
+So I'm basically here to do something bright and cheerful about the future because of what I know now that they've decided to do with this planet recently, which hadn't been done before in galactic history. That has to do with transforming this place that goes back to something that the Seres when they are by the way our genomes on DNA our double stranded DNA are patterned after the Seres.
 
 [01:07:42] Art Bell:  
 Right.
@@ -1295,7 +1301,7 @@ It's a spiritual. Let's use the word spiritual. Hope people don't take it psychi
 And that word is?
 
 [01:44:07] R. Scott Lemriel:  
-HU, H-U.
+HU, H-U. A human being-
 
 [01:44:09] Art Bell:  
 Oh, I've heard that before.
@@ -1388,16 +1394,22 @@ I am an older guy. I've been involved in these things for about 60 years, and I'
 Really.
 
 [01:47:23] Caller 2 (Jerry):  
-And most recently, let's go back three years or so ago. My first contact was with Senla Seyray. She's about 18 feet tall, and she in turn introduced me to ones they call Silent Ones. They're very special workers, and then I eventually met Torellian. And to confirm, Scott
+And most recently, let's go back three years or so ago. My first contact was with Senla Seyray. She's about 18 feet tall, and she in turn introduced me to ones they call Silent Ones. They're very special workers, and then I eventually met Torellian. And to confirm-
 
 [01:47:48] Art Bell:  
-Or any? Excuse me, are Scotts Scott? Are any of these names familiar to you?
+Scott, are any- Excuse me, are- Scott, Scott, are any of these names familiar to you?
 
 [01:47:54] R. Scott Lemriel:  
-Yes,
+Yes.
 
 [01:47:55] Art Bell:  
-They are. Okay. See now, I never heard of Seres until tonight, and here's a caller who knows all about it.
+They are. Okay.
+
+[01:47:56] R. Scott Lemriel:  
+Mm-hmm.
+
+[01:47:57] Art Bell:  
+See now, I never heard of Seres until tonight, and here's a caller who knows all about it.
 
 [01:48:03] Caller 2 (Jerry):  
 Well, yes, and other things as well, Art. If I may,
@@ -1466,10 +1478,16 @@ For sure.
 Freedom of thinking, and it's because of the implantation process and how those work and what how they how they're put into people without their awareness or consent. This is old technology in the universe. It's misused technology for sure, and the process is underway now to get that reversed. That's very important.
 
 [01:52:19] Art Bell:  
-Okay, on Skype, you're on the air with Scott. Hello,
+Okay, on Skype, you're on the air with Scott. Hello.
 
 [01:52:25] Caller 4:  
-Good evening, Art. Hello, Scott. Hi. Yeah, I'm calling up from a little hamlet in Canada, where my girlfriend, bride to be, does a little bit of sort of past life regression and dream searing and the like and she's actually been interested in this topic of extraterrestrial contact for some time and she's been probing the minds of all sorts of people from all walks of life being in Canada very diverse place we get people from the mountains and the volcanoes of Hawaii all the way to the Caucasus and the Ural Mountains and going through all of their dreams they've never been able to she's never been able to find anything about these aliens so I have to ask you Scott do you have a single fact to back any of this up like where's the proof, my friend? Where is the proof?
+Good evening, Art. Hello, Scott.
+
+[01:52:27] R. Scott Lemriel:  
+Hi.
+
+[01:52:28] Caller 4:  
+Yeah, I'm calling up from a little hamlet in Canada, where my girlfriend, bride to be, does a little bit of sort of past life regression and dream searing and the like and she's actually been interested in this topic of extraterrestrial contact for some time and she's been probing the minds of all sorts of people from all walks of life being in Canada very diverse place we get people from the mountains and the volcanoes of Hawaii all the way to the Caucasus and the Ural Mountains and going through all of their dreams they've never been able to she's never been able to find anything about these aliens so I have to ask you Scott do you have a single fact to back any of this up like where's the proof, my friend? Where is the proof?
 
 [01:53:17] R. Scott Lemriel:  
 Yeah, here's what I say to that, and it's a very good question. And I know how to deal with that because I'm very honest about it. The book I wrote, The Seres Agenda, has this final fourth edition has a very special, extensive technique section in the back that is designed so that when you read the story, you go through the book of the adventures of Car to go through to wake up on Earth to who they were and once they what they once knew that they were suppressed from knowing and how that was done, which is done off world. You find out that their journey. Well, let's see. I guess the best way to put it is what I'm going to share a little later on the program. If you stay listening, I will share with Art and everybody what I use and how I do it.
@@ -1826,10 +1844,10 @@ I get, I get that. Yep. I get that.
 No, I wouldn't claim that. I mean, I'm in touch with such people. If they're going to make that decision, they're extremely careful, from my experience with them, in dealing with the sanctity of an individual, not to imbalance their life here, which means people need to be a little prepared for such experiences, or it will really shock them and imbalance their life because of what's in their subconscious. Still, they know how this stuff works, and they know how to neutralize it. For instance, if one was to come to you, say out where you live, they have a little device that can shut down the effect of implants on a person, so your true nature can make the right decision in say going further to learn more about this.
 
 [02:11:07] Art Bell:  
-All right.
+All right. All right.
 
 [02:11:07] R. Scott Lemriel:  
-All right. Because I've been through it.
+I know because I've been through it.
 
 [02:11:09] Art Bell:  
 All right, Scott's on Skype. Do you have a question, Scott?
@@ -2096,10 +2114,10 @@ I'm willing to accept stuff, but nothing like he's talking about.
 Listen to me for a second. I am willing to accept the fantastic. That's what this show is all about: examining the possibility of the fantastic, and I'm willing to accept it. I just want some kind of proof, something that says, "Hey, look, this is real."
 
 [02:19:39] R. Scott Lemriel:  
-If you begin to send out the HU under your own efforts, of your own will, you'll get that proof. There isn't any other way I know.
+If you begin to send out the HU under your own efforts, of your own will, you'll get that proof. There isn't any other way I know of.
 
-[02:19:49] Caller 8 (Steve):  
-I don't buy it.
+[02:19:48] Caller 8 (Steve):  
+I just- I don't buy it.
 
 [02:19:50] R. Scott Lemriel:  
 I can't command these guys to come down and pick you up because you're what you are, the way you are. It's not my prerogative.

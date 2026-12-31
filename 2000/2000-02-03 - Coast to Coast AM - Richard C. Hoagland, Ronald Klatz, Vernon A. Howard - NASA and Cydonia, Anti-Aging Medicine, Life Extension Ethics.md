@@ -2494,10 +2494,22 @@ Such is the power of the media, Art.
 Yeah, I guess so, huh? Hello there, West of the Rockies. Are you there?
 
 [03:13:10] Caller 8:  
-Hi, Art. Hi. I just one comment. Well, a comment and a question. When Doctor Vernon was talking about we wouldn't be in such a rush and we'd have more time, and that's all relative. Being human beings, we'd be doing the same thing we're doing now. But I wanted to ask Doctor Vernon, and I'm assuming this is the Doctor Vernon that's written a number of books.
+Hi, Art.
+
+[03:13:11] Art Bell:  
+Hi.
+
+[03:13:12] Caller 8:  
+Uh, I- just one comment. Well, a comment and a question. When Doctor Vernon was talking about we wouldn't be in such a rush and we'd have more time, and that's all relative. Being human beings, we'd be doing the same thing we're doing now. But I wanted to ask Doctor Vernon, and I'm assuming this is the Doctor Vernon that's written a number of books.
 
 [03:13:34] Art Bell:  
-Doctor Vernon Howard, I think you do have a number of books, don't you, Doctor?
+Doctor Vernon Howard, I think you do-
+
+[03:13:36] Caller 8:  
+I mean-
+
+[03:13:36] Art Bell:  
+Have a number of books, don't you, Doctor?
 
 [03:13:38] Vernon A. Howard:  
 I do have a number of books, but there's a danger of confusing me with another Vernon Howard, who some years ago used to write self-help pamphlets.
@@ -2575,7 +2587,7 @@ All right.
 Thank you.
 
 [03:15:51] Ronald Klatz:  
-You know, it's interesting. A lot of callers are interested in these anti-aging drugs.
+You know, it's interesting. A lot of callers are interested in these anti-aging drugs, and-
 
 [03:15:56] Art Bell:  
 Obviously.
@@ -2593,16 +2605,22 @@ Yes, yes, we're planning on adding those topics and those issues too to our site
 Well, that'll make quite a forum, I'll tell you. East of the Rockies, you're on the air.
 
 [03:17:07] Ronald Klatz:  
-Actually, a discussion board on immortality already.
+There's actually a-
+
+[03:17:08] Caller 10:  
+Yes.
+
+[03:17:08] Ronald Klatz:  
+Discussion board on immortality already.
 
 [03:17:11] Art Bell:  
-All right, east of the Rockies. Hold on one second.
+All right, east of the Rockies. Hold on one second. There is?
 
-[03:17:13] Ronald Klatz:  
-There is. Yes, there is at WorldHealthNet under Monument. Dot net.
+[03:17:14] Ronald Klatz:  
+Yes, there is at WorldHealthNet under Monument. Dot net.
 
-[03:17:20] Art Bell:  
-That ought to be quite a discussion. All right, east of the Rockies, you're on the air with Dr. Klatz and Howard. Hi.
+[03:17:19] Art Bell:  
+Mm-hmm. That ought to be quite a discussion. All right, east of the Rockies, you're on the air with Dr. Klatz and Howard. Hi.
 
 [03:17:25] Caller 10:  
 Yes, I do have a question over the fact that aging in society will, I think, really will cause a lot of problems in our society.

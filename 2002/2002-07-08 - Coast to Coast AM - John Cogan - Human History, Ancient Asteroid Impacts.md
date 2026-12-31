@@ -137,7 +137,10 @@ With the canary in their hand, the canary drops dead and goes up on all fours in
 Yeah. Well, speaking of yeah, speaking of strange things from the earth, I think if you were to put out the question, has anybody seen recently the sudden appearance of very strange, unidentifiable insects? I think you'll get a lot of responses.
 
 [00:30:01] Art Bell:  
-Let's see if we do. All right. Thank you. Yeah. Things are changing, dear Mr. Bell. This is an example from Neil in Escondido. I was listening to your Sunday show, and near the end, a caller asked about dead birds in Southern California. That's right. I think that was actually Saturday. I live in Escondido. I think you know the San Diego area, indeed. I do. My neighbors and I have found several dead birds around our homes. The birds have been of different types and sizes. All were found with strange eyes. How's that? The area around the eyes was blue. Here in San Diego, we have had radio and TV stations carry community service messages warning of the West Nile virus. In these messages, they warn about dead birds. They also ask if you find one, you should call the county health department and save the bird for testing, which I have done. I called them, but have not yet received a response. The reports were on NBC San Diego and KOGO, K O G O, our affiliate there. So you see, dead birds. Well, if dead birds are falling from the sky, that probably has meaning, doesn't it? Again, I'm going to say, as we go along, and more and more signs of the reality of what this federation has said are true. We can choose to close our eyes, and if we do, I don't blame us. I really don't, because we're just-we're not going to change. We are going to continue to want to live the lifestyle we are. We're not going back to live in caves. This is a stark reality discussion we're having here. We're killing the planet. I think that's probably true, and we're not going to do anything about it. And I actually may support that position because you can't go back. You just absolutely can't go back. That's all there is to it. We're not gonna. It's obvious. Oh, west of the Rockies, you're on the air. Good morning. Hello. Going once. Hello.
+Let's see if we do. All right. Thank you. Yeah. Things are changing, dear Mr. Bell. This is an example from Neil in Escondido. I was listening to your Sunday show, and near the end, a caller asked about dead birds in Southern California. That's right. I think that was actually Saturday. I live in Escondido. I think you know the San Diego area, indeed. I do. My neighbors and I have found several dead birds around our homes. The birds have been of different types and sizes. All were found with strange eyes. How's that? The area around the eyes was blue. Here in San Diego, we have had radio and TV stations carry community service messages warning of the West Nile virus. In these messages, they warn about dead birds. They also ask if you find one, you should call the county health department and save the bird for testing, which I have done. I called them, but have not yet received a response. The reports were on NBC San Diego and KOGO, K O G O, our affiliate there. So you see, dead birds. Well, if dead birds are falling from the sky, that probably has meaning, doesn't it? Again, I'm going to say, as we go along, and more and more signs of the reality of what this federation has said are true. We can choose to close our eyes, and if we do, I don't blame us. I really don't, because we're just-we're not going to change. We are going to continue to want to live the lifestyle we are. We're not going back to live in caves. This is a stark reality discussion we're having here. We're killing the planet. I think that's probably true, and we're not going to do anything about it. And I actually may support that position because you can't go back. You just absolutely can't go back. That's all there is to it. We're not gonna. It's obvious. Oh, west of the Rockies, you're on the air. Good morning. Hello. Going once.
+
+[00:32:07] Caller 3:  
+Hello?
 
 [00:32:07] Art Bell:  
 Yes, you are there.
@@ -431,10 +434,16 @@ Right in the middle of the North Atlantic Ocean. It crossed over Charleston, Sou
 Let's see.
 
 [00:50:06] John Cogan:  
-I mean, southeast.
+I mean, southeast. I'm sorry.
 
 [00:50:07] Art Bell:  
-If that actually occurred, southeast course. So right out there in the middle of the Atlantic. All right, that would have created, would have put enormous amounts of water. How big was this asteroid? Do you have any estimate?
+If, if, if that actually occurred, southeast course.
+
+[00:50:10] John Cogan:  
+Ye-
+
+[00:50:10] Art Bell:  
+So right out there in the middle of the Atlantic. All right, that would have created, would have put enormous amounts of water. How big was this asteroid? Do you have any estimate?
 
 [00:50:19] John Cogan:  
 Yeah, it was probably very close to six and a quarter miles in diameter.
@@ -605,7 +614,19 @@ Yeah, we got smaller and dumber, and our lifespan shortened. We're poorer eyesig
 Describe man prior to the-
 
 [01:02:05] John Cogan:  
-Oh, he was a great big guy, like the Cro-Magnons. He was over 6 feet tall on the average, and had a bigger head, bigger brain. Probably was smarter than we are.
+Oh, he was a great big guy, like the Cro-Magnons. He was over 6 feet tall
+
+[01:02:08] Art Bell:  
+Over 6 feet.
+
+[01:02:08] John Cogan:  
+on the average,
+
+[01:02:09] Art Bell:  
+Uh-huh.
+
+[01:02:10] John Cogan:  
+and had a bigger head, bigger brain. Probably was smarter than we are.
 
 [01:02:15] Art Bell:  
 Better IQ, better IQ, right?
@@ -1016,7 +1037,13 @@ Take a look at these coordinates: 24 degrees north latitude, 61 degrees west lon
 All right. When we look at 24 North and 61 West, what's there?
 
 [01:35:35] John Cogan:  
-You'll see a crater. It's it it's not the round circular type you like, but the asteroid broke in two just as it hit, and you'll see two half moons side by side right there. Okay. Great big buggers, 24,000 feet deep.
+You'll see a crater. It's it it's not the round circular type you like, but the asteroid broke in two just as it hit, and you'll see two half moons side by side right there.
+
+[01:35:48] Art Bell:  
+Okay.
+
+[01:35:49] John Cogan:  
+Great big buggers, 24,000 feet deep.
 
 [01:35:52] Art Bell:  
 Really?
@@ -1208,13 +1235,13 @@ Yes.
 What do you know about the Mayan calendar?
 
 [01:43:58] John Cogan:  
-Oh boy! Starts with the asteroid. And several people have figured that out. Otto Muck, the fellow that talks about the asteroid impact, brings that out very well. He was quite a mathematician, very expert at that sort of thing. And yes, they saw it coming, and they have a legend about it. It's called the feathered serpent. They saw the feathered serpent taken from the sky, and that, of course, was the asteroid. They saw it; it looked like that. They'd never seen a contrail before, and here comes this contrail with stuff falling from it that are makes more little contrails, and that, of course, were the boulders that fell around Charleston, South Carolina. So they saw all that, and it smacks the earth. And then the catastrophe happens when the great death cloud comes over them. It kills everybody, rips them apart, kills all the animals, tears down the trees, everything else. It was such a catastrophe that they started their calendar at that time, and their calendar is very much like ours in its comprehension. It has we have weeks, months, years. They have other things.
+Oh boy! Starts with the asteroid. And several people have figured that out. Otto Muck, the fellow that talks about the asteroid impact, brings that out very well. He was quite a mathematician, very expert at that sort of thing. And yes, they saw it coming, and they have a legend about it. It's called the feathered serpent. They saw the feathered serpent taken from the sky, and that, of course, was the asteroid. They saw it; it looked like that. They'd never seen a contrail before, and here comes this contrail with stuff falling from it that are makes more little contrails, and that, of course, were the boulders that fell around Charleston, South Carolina. So they saw all that, and it smacks the earth. And then the catastrophe happens when the great death cloud comes over them. It kills everybody, rips them apart, kills all the animals, tears down the trees, everything else. It was such a catastrophe that they started their calendar at that time, and their calendar is very much like ours in its comprehension. It has we have weeks, months, years. They have other things. And-
 
 [01:45:11] Art Bell:  
-No, but the Mayan calendar ends in 2012.
+You know, but, but the Mayan calendar ends in 2012.
 
 [01:45:15] John Cogan:  
-That's right. What it is? That's its anniversary. Every 5,000 something years, a little more, it comes around, and the three dates that make up the their computation come together. The first time they started 8,498 years ago, and then it came together about 3,113 BC, and now it's going to come together again about every 5,000 years, and so this is the second anniversary of the Mayan calendar coming up.
+That's right. What it is, that's its anniversary. Yeah, every 5,000 something years, a little more, it comes around, and the three dates that make up the their computation come together. The first time they started 8,498 years ago, and then it came together about 3,113 BC, and now it's going to come together again about every 5,000 years, and so this is the second anniversary of the Mayan calendar coming up.
 
 [01:45:46] Art Bell:  
 Okay, so you don't necessarily see anything catastrophic coming with the end of the Mayan calendar. You just see it as a place where they stopped.
@@ -1358,7 +1385,7 @@ Hi. Turn your radio off, please.
 Oh, I'm sorry, sir.
 
 [01:55:58] Art Bell:  
-Sorry.
+All right.
 
 [01:55:58] Caller 8:  
 Thank you, Art. I'd like to ask John, what is more destructive to the planet overall? You know, animals and plant life: a midcontinental strike or a mid-ocean strike?

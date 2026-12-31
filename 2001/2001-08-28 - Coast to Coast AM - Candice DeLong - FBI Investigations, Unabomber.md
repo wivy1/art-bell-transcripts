@@ -1457,7 +1457,7 @@ I was an FBI agent 20 years. I worked with DEA agents. I worked with periodicall
 Is it?
 
 [01:21:19] Candice DeLong:  
-I never saw anyone do anything. Well, first of all,
+I never saw anyone do anything. Well, first of all, you realize th-
 
 [01:21:21] Art Bell:  
 So in New York City homicide, you don't think a suspect could get slapped around?
@@ -1466,10 +1466,10 @@ So in New York City homicide, you don't think a suspect could get slapped around
 Oh no, I think they could.
 
 [01:21:26] Art Bell:  
-Yeah,
+Yeah.
 
 [01:21:27] Candice DeLong:  
-And I think they. You know, I work with Chicago homicide cops too, and yeah, I think that probably does happen. I never witnessed it because you do know that the FBI has jurisdiction for investigating police brutality. It's a federal violation, a civil rights violation. So most cops would be, rather well, not too very smart to slap a suspect around in front of an FBI agent.
+Yeah. And I think they d- You know, I work with Chicago homicide cops too, and yeah, I think that probably does happen. I never witnessed it because you do know that the FBI has jurisdiction for investigating police brutality. It's a federal violation, a civil rights violation. So most cops would be, rather well, not too very smart to slap a suspect around in front of an FBI agent.
 
 [01:21:51] Art Bell:  
 Oh, absolutely, in front of an FBI agent. Sure.
@@ -1643,7 +1643,13 @@ Absolutely not.
 I see.
 
 [01:29:52] Candice DeLong:  
-Which also told me that we were dealing with someone pretty young and unsophisticated. And over the course of the next six hours, you know, I got, I had 10 female agents that we gave them all handy talkies. Actually, they were sitting at their desks in the FBI office, and I was at the switchboard, radio switchboard, and I'm calling out, you know, Candy Mama to Deidre.
+Which also told me that we were dealing with someone pretty young and unsophisticated.
+
+[01:29:55] Art Bell:  
+Right.
+
+[01:29:57] Candice DeLong:  
+And over the course of the next six hours, you know, I got, I had 10 female agents that we gave them all handy talkies. Actually, they were sitting at their desks in the FBI office, and I was at the switchboard, radio switchboard, and I'm calling out, you know, Candy Mama to Deidre.
 
 [01:30:12] Art Bell:  
 Oh my God!
@@ -3128,7 +3134,19 @@ That's right.
 Yeah, and look at us now. You know, I mean, you know, our children face things. I mean,
 
 [02:47:56] Art Bell:  
-Candice, the show is coming to an end because I've got a horrible back and I'm doing four hours. I want to have you back, and I want to do this again because we have just begun into an area that needs a lot more explanation. So, can we do this again?
+Candice, the show is coming to an end-
+
+[02:47:58] Candice DeLong:  
+Okay.
+
+[02:47:58] Art Bell:  
+Because I've got a horrible back and I'm doing four hours. I want to have you back, and I want to do this again because we have just begun into an area that needs a lot more explanation. So-
+
+[02:48:07] Candice DeLong:  
+Okay.
+
+[02:48:08] Art Bell:  
+Can we do this again?
 
 [02:48:09] Candice DeLong:  
 Absolutely.

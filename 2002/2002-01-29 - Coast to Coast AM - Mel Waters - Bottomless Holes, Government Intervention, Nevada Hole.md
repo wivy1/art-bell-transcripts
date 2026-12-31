@@ -1757,7 +1757,13 @@ Just go there, but whoever controls the satellite and releasing it to the TerraS
 Oh, isn't that something?
 
 [01:22:59] Mel Waters:  
-Okay, so I mean, every listener can do this. I mean, you know, I've had, you know, people want to, you know, want to go out there, and the only thing I tell them is, don't go there. I mean, I don't know what's going to happen to you. I don't know what people do to you.
+Okay?
+
+[01:23:00] Art Bell:  
+So-
+
+[01:23:00] Mel Waters:  
+I mean, every listener can do this. I mean, you know, I've had, you know, people want to, you know, want to go out there, and the only thing I tell them is, don't go there. I mean, I don't know what's going to happen to you. I don't know what people do to you.
 
 [01:23:13] Art Bell:  
 Going to be nothing but grief of one sort or another.
@@ -2501,7 +2507,13 @@ We had ice cubes. I reach in the bucket of ice cube. I pick one up there.
 So in other words, nothing else-dirt, water, anything else?
 
 [01:51:25] Mel Waters:  
-No, the stuff appeared pretty much the way we had sent it down, with the exception of when I put my hand in the ice. The ice wasn't cold. It felt like ice.
+No.
+
+[01:51:25] Art Bell:  
+Nothing else coming-
+
+[01:51:25] Mel Waters:  
+The stuff appeared pretty much the way we had sent it down, with the exception of when I put my hand in the ice. The ice wasn't cold. It felt like ice.
 
 [01:51:36] Art Bell:  
 What?
@@ -2900,16 +2912,22 @@ Not happy.
 It was not happy, and I, you know, I have a lot of respect for animals, and it's amazing what animals really know and what they sense.
 
 [02:09:41] Art Bell:  
-Well, you're right about that, and so if it was terrified-
+Well, you're right about that, and so if it was terrified of-
 
 [02:09:44] Mel Waters:  
-It was terrified. So the Basque got the sheep away from the hole, and again, a lot of what I'm going to say now, I am thoroughly ashamed of.
+It was terrified. So the Basque got the sheep away from the hole, and again, a lot of what I'm going to say now, I am thoroughly ashamed of, and-
 
 [02:09:56] Art Bell:  
 And that's all right. Just give us the raw truth.
 
 [02:09:59] Mel Waters:  
-He basically stunned sheep by knocking it between the eyes, got into the crate. You know, got the cable and line hooked up to it, so you know it was all securely attached. And
+He basically stunned the sheep by knocking it between the eyes.
+
+[02:10:04] Art Bell:  
+Mm.
+
+[02:10:05] Mel Waters:  
+Got into the crate. You know, got the cable and line hooked up to it, so you know it was all securely attached. And
 
 [02:10:17] Art Bell:  
 Right,
@@ -3140,7 +3158,7 @@ Taking up the entire inside of the-
 Yeah.
 
 [02:18:16] Art Bell:  
-Oh.
+Oh. Ugh.
 
 [02:18:17] Mel Waters:  
 Okay, so you got this tumor, and we could detect, we could see that the tumor had some movement to it.

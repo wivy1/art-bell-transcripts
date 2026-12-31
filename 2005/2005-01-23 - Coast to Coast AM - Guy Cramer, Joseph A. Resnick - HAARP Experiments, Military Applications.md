@@ -1282,13 +1282,19 @@ With regard to another positive aspect of HAARP, yeah, there are positive aspect
 I'd like to have them all blown to smithereens. Yeah, that's my personal opinion.
 
 [01:32:36] Joseph A. Resnick:  
-How would you like to be able to just drop two wires into the ground and pay a one-time fee for a telephone and talk to anybody anytime, never pay any more money?
+How would you like to be able to just drop two wires into the ground and pay a one-time fee for a telephone and talk to anybody anytime, never pay any more money? Wouldn't that be nice?
 
 [01:32:46] Art Bell:  
-Wouldn't that be nice?
+Sounds -
 
 [01:32:47] Joseph A. Resnick:  
-Throw away the telephones. That's being looked at.
+Throw away the telephones.
+
+[01:32:49] Art Bell:  
+Hmm.
+
+[01:32:50] Joseph A. Resnick:  
+That's a - that's being looked at.
 
 [01:32:52] Art Bell:  
 Sounds kind of like I don't know, like a man who lived long ago invented you know electricity through the air, and you know.
@@ -1867,13 +1873,25 @@ I think that what happened was, if I can draw back to Fort Greely and up there, 
 Now, several times, Doctor, you have suggested that perhaps there was an accidental lighting up of HAARP at a otherwise controversial moment.
 
 [01:59:51] Joseph A. Resnick:  
-No, no, no, no. You misinterpreted what I said. There may have been a switch left on somewhere.
+No, no, no, no. You misinterpreted what I said.
+
+[01:59:53] Art Bell:  
+Oh. Oh.
+
+[01:59:54] Joseph A. Resnick:  
+There may have been a switch left on somewhere.
 
 [01:59:56] Art Bell:  
-I see. I see
+I see. I see. A switch, yeah.
 
 [01:59:57] Joseph A. Resnick:  
-A switch that caused a spike in an energy grid or a gradient, that someone may have misinterpreted as a an activation of a potential HAARP system.
+That caused a spike in an energy grid or a gradient -
+
+[02:00:00] Art Bell:  
+Uh-huh.
+
+[02:00:01] Joseph A. Resnick:  
+That someone may have misinterpreted as an activation of a potential HAARP system.
 
 [02:00:08] Art Bell:  
 I see. I promised, I think it was a young lady that I would ask this, so it bears asking. Could HAARP possibly affect tectonic plates?
@@ -2467,13 +2485,13 @@ You've heard it.
 Yeah, I pick it up on shortwave all the time.
 
 [02:27:34] Art Bell:  
-Uh huh. Yeah, that's because it's up there all the time. Is the current schedule of HAARP transmissions published?
+Uh huh. Yeah, that's because it's up there all the time. Do you - is the current schedule of HAARP transmissions published?
 
 [02:27:43] Guy Cramer:  
 The current schedule doesn't mean anything. With -
 
 [02:27:46] Joseph A. Resnick:  
-You can go to the website and -
+You can go to the website and, you know -
 
 [02:27:49] Art Bell:  
 Wait a minute. I want to follow up on what Guy said. The current schedule you just said doesn't mean anything. Isn't that what you said?

@@ -229,16 +229,22 @@ Oh yeah. Oh yeah. Yeah. I don't know whether we'll get to talk to him again or n
 Really,
 
 [00:30:18] Stan Deyo:  
-He was telling me about the Stargate that wasn't really to other stars, but to parallel dimensions that they had back in the old days. You know, the Sumerian gods' days, that kind of stuff. I mean, things that you know, you and I, Linda Moulton Howe, few of them. We know about this kind of stuff, and he was rolling off things.
+He was telling me about the Stargate that wasn't really to other stars, but to parallel dimensions that they had back in the old days. You know, the Sumerian gods' days, that kind of stuff. I mean, things that you know, you and I, Linda Moulton Howe, few of them. We know about this kind of stuff, and he was rolling off things like-
 
 [00:30:34] Art Bell:  
-Well, we know about it theoretically. We I could not direct you to the nearest Stargate. You know, I so there.
+Well, we know about it theoretically. We-
+
+[00:30:37] Stan Deyo:  
+Well, all right.
+
+[00:30:37] Art Bell:  
+I could not direct you to the nearest Stargate. You know, I- so there.
 
 [00:30:42] Stan Deyo:  
-Well,
+Well, well.
 
 [00:30:42] Art Bell:  
-Well, we know about it theoretically.
+We know about it theoretically. You're-
 
 [00:30:44] Stan Deyo:  
 I've seen a pic. I've seen a stone carving of what we think is the Stargate. It was around 640 B.C., 600 B.C., something like that. I'd have to look at my notes, but it was on a stone carving made in the time of Nebuchadnezzar, and it showed the Tower of Babel. And there's enough left on the stone. We enhanced the photos to look at it. You can see a circular, glowing ring on top of it, and then a smaller ring or globe in the center of it, and had long steps where the gods walked out of the ring and down to the ground, and that was the Tower of Babel. Now that was the oldest contemporary drawing or illustration of the tower we could find. But you know, I looked at that a long time, and I understand from my own research the kind of equipment that we would probably have to build would be toroidal coils and pulse them with a lot of energy and build up a field that we could walk through to the parallel, like the parallel universe, which is like shells of energy around the earth.
@@ -277,10 +283,28 @@ Yeah, yeah. Except I'd say there's probably at least seven layers of existences,
 You think we're that close to heaven, do you?
 
 [00:33:47] Stan Deyo:  
-There's five above us. That's a lot.
+There's five above us. That's a long-
 
 [00:33:49] Art Bell:  
-Oh, five above us. Yeah, I'm sorry. I thought there was just one above us. I was going to say. No, no, no. Just don't feel that close, you know.
+Oh, five above us.
+
+[00:33:51] Stan Deyo:  
+Yeah.
+
+[00:33:51] Art Bell:  
+Okay, I'm sorry. I thought
+
+[00:33:52] Stan Deyo:  
+Yeah.
+
+[00:33:52] Art Bell:  
+There was just one above us. I was going to say-
+
+[00:33:53] Stan Deyo:  
+No, no, no, no.
+
+[00:33:54] Art Bell:  
+Just doesn't feel that close, you know.
 
 [00:33:56] Stan Deyo:  
 Oh, look, it's exciting stuff. And this guy was telling us things about the South Pole and the aerial or satellite photography they have over the South Pole, where they have large circular ring structures that are now showing as the pole cap is melting, and some of the advanced technology they found in digging the ice there.
@@ -382,7 +406,13 @@ What, what, what asteroid?
 Oh, yeah. Well, from a number of other people who are having dreams and visions from across the spectrum, we get quite a bit of that. And I asked him about what we had heard, and he would neither confirm or deny. He, I said, well, would they officially tell us? And he says, well, I'm not sure. And they're apparently from all the data that's been collected. It's going to hit in the North Atlantic and make a tsunami all the way up into the Appalachians, about 1,200 feet altitude above sea level, and wipe the whole East Coast. And if you look at the USGS maps, the zones they've marked are right where they talked about this flash occurring.
 
 [00:42:19] Art Bell:  
-All right, brother. Listen, we're out of time. Okay. I really appreciate your coming on and telling everybody about this, including me tonight.
+All right, brother. Listen, we're out of time.
+
+[00:42:21] Stan Deyo:  
+Okay.
+
+[00:42:21] Art Bell:  
+I really appreciate your coming on and telling everybody about this, including me tonight.
 
 [00:42:25] Stan Deyo:  
 Hey, no problem. Tell Ed I said hi.
@@ -760,13 +790,19 @@ No,
 It's that's not what we get paid to do. We get paid to find. We were an experimental unit. Secretary of the Army at the time, General Marsh had blessed us with some monies and some time to prove and to develop the protocol so that we had a standard operating procedure eventually to be able to work out the bugs so that we could find hostages and terrorists and get inside of erstwhile Soviet missile fabrication facilities, things like that.
 
 [01:18:10] Art Bell:  
-Well, I know this. The CIA is a thankless profession, indeed. You know, you never hear about their successes because they are successes, and the bomb didn't explode or the gas didn't get dispersed or whatever horrible thing might happen didn't happen, so you never hear about it. And on the other hand, screw one thing up, and of course the press is all over the CIA for screw-ups. That's all you ever hear about. It sort of puts bad, I don't know, bad taste in people.
+Well, I know this. The CIA is a thankless profession, indeed. You know, you never hear about their successes because they are successes, and the bomb didn't explode or the gas didn't get dispersed or whatever horrible thing might happen didn't happen, so you never hear about it. And on the other hand, screw one thing up, and of course the press is all over the CIA for screw-ups. That's all you ever hear about. It sort of puts bad, I don't know, bad taste in people's mouths.
 
 [01:18:41] Edward A. Dames:  
-They coveted our program. They coveted our program.
+Oh, actually, the CIA coveted our program. They coveted our program.
 
 [01:18:42] Art Bell:  
-Yes, I am simple. But what I'm saying is, put the bad taste in people's mouths when it goes bad. That's all you ever hear about. I'm assuming that even remote viewing was responsible for some of the CIA successes that we never heard about, and you probably can't talk about now.
+Yes, I understand.
+
+[01:18:42] Edward A. Dames:  
+One of the- and-
+
+[01:18:43] Art Bell:  
+But what I'm saying is, puts a bad taste in people's mouths when it goes bad. That's all you ever hear about. I'm assuming that even remote viewing was responsible for some of the CIA successes that we never heard about, and you probably can't talk about now.
 
 [01:18:58] Edward A. Dames:  
 Those I can't. There weren't that many. There were a couple, though. But one of them really, really made me angry, very, very angry, as a personally, because we was at the height of the military unit's success rate, when morale was high, everything was going right, and CIA came to us and tasked us with finding a mole within their ranks.
@@ -973,10 +1009,10 @@ There's there is that yes. So I suppose, but there's a song says, "Tell me lies,
 I've seen it even with some of the most educated people I've met on the planet.
 
 [01:31:46] Art Bell:  
-You bet. It's a natural human reaction. If you don't understand something, or it's beyond your ability to compute and to even think about and digest, then you reject it, and you do so with anger. Elijah.
+You bet. It's a natural human reaction. If you don't understand something, or it's beyond your ability to compute and to even think about and digest, then you reject it, and you do so with anger. You lash out.
 
 [01:31:59] Edward A. Dames:  
-Suppose something lands that's more intel, a higher intelligence, and it does not look. It looks like the Ferengi or something worse. Now, if we approach these entities with this kind of attitude, that's not an attitude that's going to get us anywhere out there in the galaxy.
+But Art, suppose something lands that's more intel, a higher intelligence, and it does not look. It looks like the Ferengi or something worse. Now, if we approach these entities with this kind of attitude, that's not an attitude that's going to get us anywhere out there in the galaxy.
 
 [01:32:20] Art Bell:  
 Well, I'm not convinced yet that we're headed to the galaxy.
@@ -1843,19 +1879,19 @@ Oh well, yeah, hot time in the old times.
 Maybe literally.
 
 [02:26:44] Edward A. Dames:  
-Yeah, hot time in the old towns.
+Yeah, hot time in the old town tonight.
 
 [02:26:46] Art Bell:  
-Yeah, not pretty, not pretty.
+Yeah.
 
-[02:26:50] Edward A. Dames:  
-But you know, it's what are we? We focus on who we are a lot, our mind, what we think.
+[02:26:48] Edward A. Dames:  
+Not pretty. Not pretty. But you know, it's what are we? We focus on who we are a lot, our mind, what we think.
 
 [02:26:57] Art Bell:  
-We do, yes, like that.
+We do, yes.
 
 [02:26:58] Edward A. Dames:  
-But we don't know what we are. purchase a little time of what we are, and if we were to address the what at that level, you can't talk about it, and because we can't talk about it, we're so vocally expressive, left-brain creatures, we don't really get down to the essence of what we are. We spend most of the time on who we are, because the what stays and the who goes, and we don't nurture the what, and if we did, then the world would change pretty much, pretty much pretty fast.
+And things like that. But we don't know what we are. Precious little time of what we are, and if we were to address the what at that level, you can't talk about it, and because we can't talk about it, we're so vocally expressive, left-brain creatures, we don't really get down to the essence of what we are. We spend most of the time on who we are, because the what stays and the who goes, and we don't nurture the what, and if we did, then the world would change pretty much, pretty much pretty fast.
 
 [02:27:31] Art Bell:  
 Well,
@@ -2073,13 +2109,19 @@ Art. This is Connor. I was at your Portland class.
 Oh yes.
 
 [02:39:03] Caller 3 (Connor):  
-I want to ask a question about Lucifer. I noticed it a long time ago. Remember, Ed mentioning that he remote viewed Lucifer. And did you dismiss your former student Aaron Donahue because of his views on Lucifer, contradicting your views on Christianity?
+I want to ask a question about Lucifer. I noticed a long time ago.
+
+[02:39:06] Art Bell:  
+Hmm.
+
+[02:39:06] Caller 3 (Connor):  
+Remember Ed mentioning that he remote viewed Lucifer. And did you dismiss your former student Aaron Donahue because of his views on Lucifer, contradicting your views on Christianity?
 
 [02:39:18] Edward A. Dames:  
 He had to deal with and fix in his life, and it was causing it's causing problems in the field.
 
 [02:39:31] Art Bell:  
-The viewing of Lucifer itself, I have long maintained, Ed, and I still do now, that. That it affected you, that you did not come out the same Ed Dames that went into remote view Lucifer. I noted a change in your personality. I heard it. I felt it. I heard in the intonation of your voice and the way you put things and said things and everything...
+Okay. The viewing of Lucifer itself, I have long maintained, Ed, and I still do now, that. That it affected you, that you did not come out the same Ed Dames that went into remote view Lucifer. I noted a change in your personality. I heard it. I felt it. I heard in the intonation of your voice and the way you put things and said things and everything...
 
 [02:40:05] Edward A. Dames:  
 The thing was coldly and it is cold and beautiful as ice, crystalline beauty, but ice cold. Like it could absorb your soul if you were near it, just like a vacuum cleaner, right into it. That's the only metaphor I could use to describe this thing. And it's like you know, I do not want to be around that beautiful, just beautiful, crystalline type of entity in the mind's eye, but that if you were near it, it would suck the soul right out from you, and you'd become part of it.

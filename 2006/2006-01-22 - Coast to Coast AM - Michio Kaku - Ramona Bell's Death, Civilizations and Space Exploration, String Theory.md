@@ -411,10 +411,16 @@ That's when the aliens realized that yes, humans have arrived. They're type one.
 That's very depressing that it's going to be that long until we get a base on the moon. I was-
 
 [01:09:41] Michio Kaku:  
-100 years, I think, before we have an operating base capable of detecting anomalies like that on the moon, like in the movie, and that means that we are now interesting, worthy of some kind of contact. By the way, those civilizations are probably dime a dozen, and they just destruct.
+About a hundred years, I think, before we have an operating base capable of detecting anomalies like that on the moon, like in the movie, and that means that we are now interesting, worthy of some kind of contact.
 
-[01:09:57] Art Bell:  
-By the way, just for fun, how likely is it? How good a scenario is it that there would be something like that, perhaps buried on our moon?
+[01:09:53] Art Bell:  
+By the way -
+
+[01:09:54] Michio Kaku:  
+Type Zero civilizations are probably dime a dozen, and they self-destruct.
+
+[01:09:56] Art Bell:  
+By - yes. By the way, just for fun, how likely is it? How good a scenario is it that there would be something like that, perhaps buried on our moon?
 
 [01:10:09] Michio Kaku:  
 Well, I personally think that if there is concrete presence of extraterrestrial visitation, it will probably in the presence, probably be as an artifact left on the moon. If I was a passing Type Three civilization scanning thousands and thousands of planets, I'm not going to send Captain Kirk to visit each one. It would take him thousands of years to do that. I would send robotic probes, self-replicating von Neumann probes, like a virus. A virus lands on a cell and hijacks the cell and makes copies of itself. So the probe would land on the moon, build a factory, which would then send thousands of other probes to other moons. Moons are stable; they don't have erosion or wind or water, and so they're quite stable. And then these probes simply sit there, do nothing, and just wait for the presence of a Type Zero civilization to become Type One. Type Zero civilizations are probably dime a dozen, and they self-destruct rather frequently, so they're not really worth monitoring that much because they're not permanent. By the time you're type one, you become interesting. You're planetary. You have planetary music, planetary culture, planetary art, planetary mathematics. You become interesting, and so.
@@ -435,10 +441,16 @@ That's right. I think the detonation of atomic bomb would signal the fact that a
 But we're looking back at Earth, I'm sure, right?
 
 [01:12:19] Michio Kaku:  
-We're looking back at Earth, and you know it's found several nuke flashes in the past. The Israelis
+We're looking back at Earth -
 
-[01:12:25] Art Bell:  
-Couldn't find those. Quick question, quick question. Wouldn't it be useful to have a satellite out there pointed the other way looking for this double flash?
+[01:12:20] Art Bell:  
+Yeah.
+
+[01:12:21] Michio Kaku:  
+And you know it's found several nuke flashes in the past. We think the Israelis detonated those.
+
+[01:12:24] Art Bell:  
+Well, we're - quick question, quick question. Wouldn't it be useful to have a satellite out there pointed the other way looking for this double flash?
 
 [01:12:34] Michio Kaku:  
 Well, a double flash on a distant star or a distant planet would be too faint to pick up. Our satellites, like the Vela, can definitely pick up double flashes on the Earth, and it has picked up, you know, signals of an unauthorized detonation of a nuclear device on the Earth. But in outer space, they're just too far away. We can just barely make out the presence of Jupiter-sized planets in outer space. But the point is that as a Type Zero civilization begins to make the transition to Type One, that would be very one noticeable signal that it is nearing Type One status.
@@ -1098,13 +1110,25 @@ Hold it right there.
 Amazing interview, amazing, amazing subject, isn't it? Doctor Michio Kaku is my guest, and here he is once again. And you know, I just realized, Professor, that I have not yet asked you one question from the list of questions that they sent, you know, set up for the show. We got off onto so many other topics. But before I do ask at least a couple of those, I want to talk about this machine. I really like machines, Professor, and a machine to escape to another universe because ours is failing and getting cold and no longer livable, is really intriguing. What would the nature of such a machine be?
 
 [01:55:12] Michio Kaku:  
-Well, first of all, if you take a look at Norse mythology for some inspiration, they have the Twilight of the Gods or Götterdämmerung or Ragnarok, where there's a gigantic battle in the heavens and Odin and Thor die and the whole universe becomes cold and dies as a consequence, but then an island forms, a tiny island, and seeds begin to sprout, and then the human race starts up again in this island, and that's how this whole Götterdämmerung myth ends, this Norse mythology. Well, the universe is dying. The latest data indicates that it's accelerating out of control. It's going in exponential expansion called a de Sitter expansion, and it's going to get awfully cold in the future. So cold that intelligent life will necessarily die when temperatures reach absolute zero.
+Well, first of all, if you take a look at Norse mythology for some inspiration, they have the Twilight of the Gods or Götterdämmerung or Ragnarok, where there's a gigantic battle in the heavens and Odin and Thor die and the whole universe becomes cold and dies as a consequence, but then an island forms, a tiny island, and seeds begin to sprout, and then the human race starts up again in this island, and that's how this whole Götterdämmerung myth ends, this Norse mythology. Well, the universe is dying. The latest data indicates that it's accelerating out of control. It's going in exponential expansion called a de Sitter expansion, and it's going to get awfully cold in the future. So cold that intelligent life will necessarily die -
+
+[01:56:00] Art Bell:  
+Mm-hmm.
+
+[01:56:01] Michio Kaku:  
+When temperatures reach absolute zero.
 
 [01:56:03] Art Bell:  
 The machine.
 
 [01:56:05] Michio Kaku:  
-Now the machine is designed to reach the Planck energy. The Planck energy is the ultimate energy. It's the energy at which space and time become unstable. Bubbles begin to form, and the so-called space-time foam becomes visible. We think that at very small distances, space becomes foamy, like soap bubbles. But at the Planck energy, these bubbles can become large. And so, I advocate at the end of the book: an advanced civilization facing death will build a gigantic accelerator, like the one that's opening up next year in Geneva, Switzerland, to concentrate enough firepower at a single point to reach the Planck energy. They may have to use super laser beams and atom smashers the size of the asteroid belt of the solar system. I even give you some of the details of how big it would have to be.
+Now the machine is designed to reach the Planck energy. The Planck energy is the ultimate energy. It's the energy at which space and time become unstable. Bubbles begin to form, and the so-called space-time foam becomes visible. We think that at very small distances, space becomes foamy, like soap bubbles.
+
+[01:56:24] Art Bell:  
+Hmm.
+
+[01:56:24] Michio Kaku:  
+But at the Planck energy, these bubbles can become large. And so, I advocate at the end of the book: an advanced civilization facing death will build a gigantic accelerator, like the one that's opening up next year in Geneva, Switzerland, to concentrate enough firepower at a single point to reach the Planck energy. They may have to use super laser beams and atom smashers the size of the asteroid belt of the solar system. I even give you some of the details of how big it would have to be.
 
 [01:56:58] Art Bell:  
 How big?

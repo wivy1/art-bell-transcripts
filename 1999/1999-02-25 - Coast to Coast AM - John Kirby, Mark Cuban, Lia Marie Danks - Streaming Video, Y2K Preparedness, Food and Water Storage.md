@@ -208,13 +208,19 @@ Let me ask you the standard question. According to all that you have researched,
 Yes.
 
 [00:15:43] Art Bell:  
-So that puts you way ahead of most of us in what you know. Are we going to have power? Are we going to have phones? Are we going to have the internet? Are we going to have radio stations? Is Art Bell going to be on the air? You know, answer all of that.
+So that puts you way ahead of most of us in what you know.
+
+[00:15:47] Lia Marie Danks:  
+Mm-hmm.
+
+[00:15:50] Art Bell:  
+Are we going to have power? Are we going to have phones? Are we going to have the internet? Are we going to have radio stations? Is Art Bell going to be on the air? You know, answer all of that.
 
 [00:16:01] Lia Marie Danks:  
-Well, I would hope I could answer it, but you know, all I could give you is an opinion again, and
+Well, I would hope I could answer it, but you know, all I could give you is an opinion again, and that's what's frustrating.
 
 [00:16:06] Art Bell:  
-That's all I'm asking for. That's all I'm asking for. Now, again, we'll give the caveat. You've done hundreds of hours of research. That puts you way ahead of me, and I've done some.
+That's all I'm asking. That's all I'm asking for. Now, again, we'll give the caveat. You've done hundreds of hours of research. That puts you way ahead of me, and I've done some.
 
 [00:16:15] Lia Marie Danks:  
 Let's just say I'm not real optimistic because we are talking about an incredibly complex system, and I read something fascinating off the internet. I have a friend who spends a lot of time cruising the net and emailing me pertinent information, and he sent me a fascinating piece of information the other day, and it was about systems tolerance. And it said basically that a complex system can usually operate and continue functioning with a fault tolerance of about 1%, which isn't very high.
@@ -667,7 +673,13 @@ To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-80
 This is the best phasing I've ever heard done, ever by anybody anywhere anytime. Robert Sampler, thank you. You're a guy who really knows what he's doing. My guest is Lia Danks. We're talking about Y2K and what you can do to get ready for it, and I've got a pretty provocative fax that I'm going to try and answer, and I'm going to get Lia to answer when we get back in just a moment. Stay right where you are. Back to Lia Danks, who has written a book which you might well get hold of called "Building Your Ark: Your Personal Survival Guide to the Year 2000 Crisis." All right, this is actually addressed to me, Lia, but I'm going to let you tackle it too. It says, "Art, what are you going to say to your listeners when the substitute brown stuff here doesn't hit the fan on January 1st, 2000?" You know, I'm open-minded to this situation, but suppose everything's okay. You got people listening to you and might spend their last dime on MREs and such for nothing. I would think your guest book better make its million by the first of January because if everything turns out okay, the book is just wasted pulp. Dave in Houston, Texas. What do you say to that?
 
 [00:41:34] Lia Marie Danks:  
-Oh, I hope he's right. My fondest hope is that nothing at all happens. I wouldn't be happier.
+Oh, I hope he's right.
+
+[00:41:36] Art Bell:  
+I hope he's right too.
+
+[00:41:37] Lia Marie Danks:  
+My fondest hope is that nothing at all happens. I wouldn't be happier.
 
 [00:41:40] Art Bell:  
 I couldn't agree with you more, and I'll tell my audience this right now, I'm no expert in this. I only know what I know from having talked to the people I've talked to. I am preparing. I suggest that you, if I if you are my personal friend, this is the advice I'm giving my personal friends and my family, and so I've debated heavily with myself about what my presence on the air should be about this, Lia. And I'm giving the advice on the air that I give to my friends and my own family. And I don't know what else I can say if nothing happens. You know, good. Now here's just one other fax, and then we'll dive back into it. This says, this is from Charles Ostman, who's been a guest on the show. He says, "Hi, Art. Thought you might be interested to know I was a featured guest speaker at the eighth biannual futurist conference on telecommunications in Los Angeles, October 14th and 15th, specifically on the subject of Y2K implications. It was an invitation only RSVP event. I sat on the International Policy Review and Imperatives Board along with a number of individuals, including a senior member of the World Bank. This event was attended by two U.S. congressmen and a number of CEOs and policymakers from the U.S. and abroad. What was most interesting here at the event was that the entire focus over eight hours of presentations was in the arenas of risk modeling, risk containment, and liability exposure. Many of the attendees and some of the speakers were from major insurance providers and banks. If anything, I was mildly chastised after my presentation for being too conservative in my calculations and projections on the interaction of economic and strategic implications of Y2K." So, when they get behind closed doors, Lia, the big guys seem like they're concerned, and if they're concerned, I think I'm concerned.
@@ -1129,7 +1141,13 @@ Well, suppose you go into your doctor today and you say, and you just level with
 Well, I haven't had any personal experience with that because I don't need any medication, and I honestly don't know. I think it would depend on the individual physician, and I think if he won't do it, you need to shop around.
 
 [01:04:30] Art Bell:  
-But Lia, you just mentioned a staph infection. There are all kinds of infections that, without antibiotic care, will kill you dead.
+Okay, but Lia, you just mentioned a staph infection.
+
+[01:04:33] Lia Marie Danks:  
+Mm-hmm.
+
+[01:04:34] Art Bell:  
+There are all kinds of infections that, without antibiotic care, will kill you dead.
 
 [01:04:40] Lia Marie Danks:  
 Well, I'm not trying to advocate any particular healing method, but I have recently discovered colloidal silver, and it apparently does destroy over 650 pathogens, and it's harmless to the body.
@@ -1291,16 +1309,22 @@ Lia, I'm going to ask you a very provocative question, which you can decline to 
 I'm in the process.
 
 [01:09:13] Art Bell:  
-Basics. You're in the process. So by the time something happens, if it does, and I'm not saying Y2K is going to happen. Maybe it'll be a big nothing. But let's operate under the assumption that something will happen. And you have food, and you have water, and you have all the things you need to stay alive. But what happens when people come and knock on your door?
+Basics. You're in the process. So by the time something happens, if it does, and I'm not saying Y2K is going to happen. Maybe it'll be a big nothing. But let's operate under the assumption that something will happen. And you have food, and you have water, and you have all the things you need to stay alive. But what happens when people come a-knocking on your door?
 
 [01:09:40] Lia Marie Danks:  
 I knew you were going to ask that.
 
 [01:09:42] Art Bell:  
-Well, look, I can't not.
+Well, look, I can't not ask it.
 
 [01:09:44] Lia Marie Danks:  
-No, I know. I don't even have the answer for myself. It's a big unanswered question in everybody's head, and this is the biggest fear. One of the things I am suggesting is, if there's any way that you can possibly afford it, and God knows beans and rice are cheap, stock up enough for one more family, just in case. Because if somebody comes to your door with hungry kids, what are you going to do?
+No, I know.
+
+[01:09:45] Art Bell:  
+And I don't even have the answer for myself.
+
+[01:09:47] Lia Marie Danks:  
+It's the big unanswered question in everybody's head, and this is the biggest fear. One of the things I am suggesting is, if there's any way that you can possibly afford it, and God knows beans and rice are cheap, stock up enough for one more family, just in case. Because if somebody comes to your door with hungry kids, what are you going to do?
 
 [01:10:08] Art Bell:  
 That's right.
@@ -2922,10 +2946,22 @@ Okay.
 And I wanted to let you know that you're correct, and that banks do are concerned about runs, and we're not so much concerned about 1/1/2000 because we know, as do people who are informed, that our industry is probably the most prepared of any industry in the country. However, October, November, and December are the times when we're concerned that others won't believe that. And some of the things we're talking about are really what are you going to do with cash after January 1 if there is a problem? You can't eat it. It's a lousy heat source for burning. And you know, really, if you're really that concerned about a problem, then perhaps you should be using your cash to buy what you think you might need after 1/1/2000. Before that, and that way you'll keep the money circulating in the banking system, and we don't really we wouldn't have to worry so much about runs.
 
 [02:23:30] Lia Marie Danks:  
-I'll have to agree with you. I think investing in a lifestyle is very wise at this point, in hard goods and things you can eat and use, and trade or barter,
+I'll have to agree with you. I think
 
-[02:23:39] Caller 13:  
-Yeah,
+[02:23:32] Art Bell:  
+Makes sense.
+
+[02:23:32] Lia Marie Danks:  
+Investing in a lifestyle is very wise at this point, in hard goods and things you can eat and use,
+
+[02:23:38] Art Bell:  
+And trade.
+
+[02:23:38] Lia Marie Danks:  
+Maybe sell or barter,
+
+[02:23:39] Art Bell:  
+Yeah.
 
 [02:23:40] Lia Marie Danks:  
 Or help others with.
@@ -3041,14 +3077,26 @@ And not put any, you know, put just a little Clorox or something in it to help k
 [02:26:37] Caller 14 (Cindy):  
 Yeah, it could be done like a water bladder.
 
-[02:26:39] Lia Marie Danks:  
-Oh,
+[02:26:38] Lia Marie Danks:  
+And I would filter it. Hmm?
 
 [02:26:39] Caller 14 (Cindy):  
 It would be like a water bladder.
 
 [02:26:41] Lia Marie Danks:  
-Yeah, sure would. And I would filter it anyway before I drank it. You could probably wash and bathe in it, but I'd still filter most of my drinking water because, like Art says, you cannot afford to get sick.
+Yeah.
+
+[02:26:41] Art Bell:  
+Sure would.
+
+[02:26:42] Lia Marie Danks:  
+And I would filter it anyway before I drank it.
+
+[02:26:45] Caller 14 (Cindy):  
+Yeah.
+
+[02:26:45] Lia Marie Danks:  
+You could probably wash and bathe in it, but I'd still filter most of my drinking water because, like Art says, you cannot afford to get sick.
 
 [02:26:51] Caller 14 (Cindy):  
 Well, I'm glad you came out with this book because it's so important.

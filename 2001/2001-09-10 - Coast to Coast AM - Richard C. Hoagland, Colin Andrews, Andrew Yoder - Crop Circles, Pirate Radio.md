@@ -15,7 +15,7 @@ Now tonight, I think that most people would render the opinion right now of Coli
 Good evening, Art.
 
 [00:04:50] Art Bell:  
-Great to have you back again, Richard. This story has laid dormant whilst I was away, and I think it's the biggest story of the year, if not decade or millennium or whatever. You want to catch everybody up on what happened, please?
+Great to have you back again, Richard. This story has laid dormant whilst I was away, and I think it's the biggest story of the year, if not decade or millennium or whatever. You want to catch everybody up on what happened, please? Very quickly.
 
 [00:05:06] Richard C. Hoagland:  
 Well, I think it could be potentially the biggest story. It's a sleeper in terms of mainstream media, but as you all know, you know, Art is first on these things, and then they follow. Remember the USA Today breaking of the Phoenix Lights right after we did one show?
@@ -135,7 +135,7 @@ Right, and describe for those who don't have computers, top to bottom, what it i
 Well, SETI didn't sit down. SETI didn't exist at that time. This was Frank Drake, Carl Sagan, and a bunch of guys and gals at Arecibo. Basically, it was Drake's idea.
 
 [00:11:08] Art Bell:  
-Yeah, the predecessors to
+Yeah, the predecessors to SETI.
 
 [00:11:09] Richard C. Hoagland:  
 Yeah, it was the predecessor of what we now know as SETI, the search for extraterrestrial intelligence. But this was just an ad hoc effort, coming off, by the way, the interesting idea that Eric Burgess and I gave to Carl back in '71, which was put a message on Pioneer 10. So we kind of created this growth industry. And when the ceremonies to resurface the Arecibo 1,000-foot telescope came to the fore in November of '74, Frank Drake and Carl got their heads together, a meeting in Hawaii, it turns out, and said, "Wouldn't it be a neat idea if we sent something somewhere that basically kicked off the idea that we could talk to ET by telephone?"
@@ -430,11 +430,8 @@ That's right.
 [00:31:26] Art Bell:  
 And you touch a hunk of metal, and there's a spark that flies. That's electrostatic.
 
-[00:31:30] Colin Andrews:  
-You go to pet your cat,
-
-[00:31:31] Richard C. Hoagland:  
-And he leaps 4 feet in the air.
+[00:31:30] Richard C. Hoagland:  
+Or you go to pet your cat, and he leaps 4 feet in the air.
 
 [00:31:33] Art Bell:  
 Yeah, yeah,
@@ -542,7 +539,13 @@ Absolutely, just like a dartboard with a small concentric ring in the center, ri
 Have you ever measured a high electrostatic repeating charge in another crop formation?
 
 [00:35:53] Colin Andrews:  
-Never, never, never.
+Never.
+
+[00:35:53] Art Bell:  
+Never?
+
+[00:35:53] Colin Andrews:  
+Never, never.
 
 [00:35:54] Richard C. Hoagland:  
 Have you actually tried?
@@ -823,13 +826,25 @@ All right, you did tell me you did not find stake holes, which means you obvious
 No stake holes, no compression marks where one would expect to find them. There is a different hand here. I mean, there is positively something different about these last three designs.
 
 [00:55:19] Richard C. Hoagland:  
-Well, the electrostatic signature is just extraordinary. Art is absolutely right. There is no way that I know, unless you were to plant a grid of wires and have a huge power source, which you as an engineer could have easily found, right? No, I mean that we throw that out. I was kind of being tongue in cheek about that.
+Well, the electrostatic signature is just extraordinary. Art is absolutely right. There is no way that I know, unless you were to plant a grid of wires and have a-
+
+[00:55:29] Colin Andrews:  
+Right.
+
+[00:55:29] Richard C. Hoagland:  
+Huge power source, which you as an engineer could have easily found.
+
+[00:55:32] Colin Andrews:  
+Right.
+
+[00:55:33] Richard C. Hoagland:  
+No, I mean that we throw that out. I was kind of being tongue in cheek about that.
 
 [00:55:37] Colin Andrews:  
-Yeah, but
+Yeah, but I mean, we-
 
 [00:55:37] Richard C. Hoagland:  
-I mean, which leaves us with inexplicable technology wielded by persons unknown.
+Which leaves us with inexplicable technology wielded by persons unknown.
 
 [00:55:43] Art Bell:  
 New technology, whatever it is, it's certainly new technology.
@@ -2067,7 +2082,13 @@ Okay. How they gonna? You know, let's talk to the primitive natives of Earth, ri
 Well, that's intriguing. All right, I'll take that into consideration. Looking where it hasn't happened, people tend to look at things that do happen as opposed to where they don't happen. You know, like for example, a field of wheat that has not been touched in any way. I suppose you could look there. That would be where it didn't happen. But to what end? I don't know. East of the Rockies, you're on the air. Hi.
 
 [02:27:07] Caller 2:  
-Hey. Hey. I'm going to tell you a story. It started with a Mr. Microphone that we got at Walmart.
+Hey.
+
+[02:27:08] Art Bell:  
+Hey.
+
+[02:27:08] Caller 2:  
+I'm going to tell you a story. It started with a Mr. Microphone that we got at Walmart.
 
 [02:27:13] Art Bell:  
 Mr. Microphone is kind of the way all of this pirate broadcasting began. Mr. Microphone is something that I don't know if you can still buy it or not.

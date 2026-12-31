@@ -987,10 +987,10 @@ That's incredible.
 So when it... This thing, this thing just continues to exist. It did whatever it did. It killed John Bell, but still. Well,
 
 [01:19:45] Neal Sibley:  
-Yeah, it demonstrated incredible power during the original haunting. It would sort of what am I trying to say? It would
+Yeah, it demonstrated incredible power during the original haunting. It would mani- sort of, what am I trying to say? It would-
 
 [01:19:55] Art Bell:  
-Manifest
+Manifest?
 
 [01:19:55] Neal Sibley:  
 Manifest what I'm trying to say manifest fruits that they could eat. Some of these fruits they had never seen before. They were from the tropics.
@@ -1332,7 +1332,13 @@ Really?
 And of course, we haven't got to the things that I encountered. I encountered enough myself to know this thing is real. Forget the history books. What I encountered, it. It really, really is going to start getting weird here.
 
 [01:39:03] Art Bell:  
-All right, that's fine. I know that's. Well, we are the home of weird. You know, I'll tell you something though, Neal and I believe this is true, of Ouija boards, which I do not discuss, of other artifacts of the paranormal, even discussion of the paranormal and the kind of things we're talking about right now, and the and and therefore in the listening audience, the consideration of these things, and I want to scare the hell out of my listeners, but I believe the consideration of these things, the mental processes that you go through as you're listening to the kind of story you're telling us right now, or even being in the area and being involved directly in some way in this story, as in writing a screenplay, what it does, Neal, is it opens doors, like Ouija boards, like other things.
+All right, that's fine. This is-
+
+[01:39:06] Neal Sibley:  
+I know that's-
+
+[01:39:07] Art Bell:  
+Well, we are the home of weird. You know, I'll tell you something though, Neal and I believe this is true, of Ouija boards, which I do not discuss, of other artifacts of the paranormal, even discussion of the paranormal and the kind of things we're talking about right now, and the and and therefore in the listening audience, the consideration of these things, and I want to scare the hell out of my listeners, but I believe the consideration of these things, the mental processes that you go through as you're listening to the kind of story you're telling us right now, or even being in the area and being involved directly in some way in this story, as in writing a screenplay, what it does, Neal, is it opens doors, like Ouija boards, like other things.
 
 [01:39:58] Neal Sibley:  
 I'm gonna close that door for you.
@@ -2220,7 +2226,7 @@ And God's real,
 You fear offending God. You don't want to offend God because you want all the protection you can get, and you obviously don't want to go to hell after you die. But if you, if God, you see, if you were God, you really wanted to intimidate this generation, He could have used one of His angels. But if you were God, wouldn't you use a demon? It'd be more intimidating, right?
 
 [02:35:49] Art Bell:  
-Far.
+Far. Far-
 
 [02:35:50] Neal Sibley:  
 It certainly worked on me.

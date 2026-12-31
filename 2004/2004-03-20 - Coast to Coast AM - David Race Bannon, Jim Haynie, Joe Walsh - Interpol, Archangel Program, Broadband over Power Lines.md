@@ -533,7 +533,7 @@ The stuff you see on the 5 o'clock evening news just seems to me like propaganda
 No, well, here's the thing: all countries.
 
 [00:59:46] Caller 4:  
-Shortwave is gone. Well, go ahead.
+And when shortwave is gone- Well, go ahead.
 
 [00:59:48] Art Bell:  
 Yeah, all countries propagandize, sir. Even we propagandize our own people to a degree. And the only way to really get the news straight, as you pointed out, is to be able to listen to the BBC, listen to other countries, and when that's gone-
@@ -563,7 +563,7 @@ Yes, my name is Dieter, K3DK.
 Okay, Dieter, you're going to have to speak up good and loud. You're not too loud, so yell at us here.
 
 [01:01:00] Caller 5 (Dieter):  
-How about now? Is this better?
+Okay. How about now? Is this better?
 
 [01:01:01] Art Bell:  
 That's good. But yes, sir.
@@ -761,7 +761,13 @@ Ah, you know, the average American cringes, but you know, if we have people who 
 Yes.
 
 [01:18:02] Art Bell:  
-They're trying to kill us. They want us dead. They don't want to bargain with us. They don't want to change our national policy. They want us dead. Right, and they're proving that again, again, and again. And when you're into that kind of situation, then torture or assassination, it just never goes down well. But maybe there are times. I mean, if you're talking about airplanes crashing into buildings of the Pentagon or whatever might be coming our way, that's a hard world, but it's a real world, isn't it?
+They're trying to kill us. They want us dead. They don't want to bargain with us. They don't want to change our national policy. They want us dead.
+
+[01:18:09] David Race Bannon:  
+Right.
+
+[01:18:09] Art Bell:  
+And they're proving that again, again, and again. And when you're into that kind of situation, then torture or assassination, it just never goes down well. But maybe there are times. I mean, if you're talking about airplanes crashing into buildings of the Pentagon or whatever might be coming our way, that's a hard world, but it's a real world, isn't it?
 
 [01:18:37] David Race Bannon:  
 Very much so, and because we dealt specifically with the child sex slavery rings, children as young as 18 months and on occasion even younger infants, that were kidnapped, tortured, and abused. Frequently, the material was photographed and sold across these international networks. When you see that type of material with these eyes, I've witnessed it. Although I feel a dull horror and guilt at having taken the lives of other human beings, I also have a strong sense, especially when I was working for Archangel, that these types of individuals have crossed the line into human barbarity and have earned their punishment.
@@ -956,7 +962,13 @@ Then, short of the kind of answer that Archangel provided, what else do we do?
 Well, first and foremost, I think there just needs to be an awareness of the severity of this problem. When aware of that problem as it exists and the huge numbers involved, parents can then be much more proactive in protecting their own children. Although that's no guarantee either, which then brings us to the final payoff of awareness, which is much stiffer punishment, much more aggressive support of law officers as they track these individuals and stop them before they victimize another child.
 
 [01:40:45] Art Bell:  
-Well, there have been some states, Doctor, I believe that have recognized the fact that pedophilia-that it goes on and on and on-it doesn't stop, and you can't seem to do anything to stop it. And based on that, they go to jail once convicted, and then out of jail, they go into some sort of a psychiatric facility where they don't get out. Right? They just don't get out. Now, it's probably in the end going to be said to be unconstitutional or something or another, but maybe that's sort of society's last attempt within the law to be able to deal with this, recognizing that it never stops.
+Well, there have been some states, Doctor, I believe that have recognized the fact that pedophilia-that it goes on and on and on-it doesn't stop, and you can't seem to do anything to stop it. And based on that, they go to jail once convicted, and then out of jail, they go into some sort of a psychiatric facility where they don't get out.
+
+[01:41:10] David Race Bannon:  
+Right.
+
+[01:41:10] Art Bell:  
+They just don't get out. Now, it's probably in the end going to be said to be unconstitutional or something or another, but maybe that's sort of society's last attempt within the law to be able to deal with this, recognizing that it never stops.
 
 [01:41:27] David Race Bannon:  
 Right, and well said, Art. Within the law, and there are certainly states that still have capital punishment within due process. The nature of Archangel is that there was a total lack of due process; that we were indeed above the law. And as Interpol President Jolly Bugarin said, when he used an assassin for some of his own work, quote, "In the fight against crime, we also use criminals," which completely eliminates any accountability of these organizations. If within due process we can identify these individuals, either give them long-term psychiatric help where they're incarcerated and never get out, or if it's decided by a jury to use capital punishment, that type of mechanism, I think, gives much more just punishment to these individuals.
@@ -1615,7 +1627,7 @@ Well, within Archangel, there was definitely no coming back for any of us. We al
 That's what I would have expected. West of the Rockies, you're on the air with Doctor David Race Bannon. Hi.
 
 [02:39:39] Caller 9:  
-Yeah. Hi. Maybe we should all do a group prayer for the doctors. Thank the doctor and his family. You know, just to send some good energy his way because I, you know, I really believe that he's doing the right thing. You know, I talked to you once before, and you mentioned an FBI unit that could be reached for if you know someone who's an offender, like in the United States, and also, you know, would they go? You know, could they?
+Yeah. Hi. Maybe we should all do a group prayer for the doctor's- sake of the doctor and his family. You know, just to send some good energy his way because I, you know, I really believe that he's doing the right thing. You know, I talked to you once before, and you mentioned an FBI unit that could be reached for if you know someone who's an offender, like in the United States, and also, you know, would they go? You know, could they?
 
 [02:40:10] Art Bell:  
 You wanted to ask, I believe, if the FBI and Interpol are-
@@ -1771,7 +1783,7 @@ I'll give a quick question and let you guys answer while I'm off the air.
 Sure.
 
 [02:49:25] Caller 14 (Phil):  
-Earlier, you mentioned that some countries forms of child pornography illegal, or child sex labor is legal? Can you name some of the countries that that's legal in? And thank you. I'll hang up and listen.
+Earlier, you mentioned that some countries forms of child pornography are legal, or child sex labor is legal? Can you name some of the countries that that's legal in? And thank you. I'll hang up and listen.
 
 [02:49:40] Art Bell:  
 Well, I think you did. I think, Doctor, you mentioned Thailand, and I don't know where all else.

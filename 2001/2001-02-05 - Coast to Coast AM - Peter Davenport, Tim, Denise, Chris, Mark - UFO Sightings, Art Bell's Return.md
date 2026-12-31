@@ -437,10 +437,10 @@ I'll bet they did too, Art.
 So, you know that's been going on for a long time. But I think all of this is completely, absolutely, undeniable, and that's just sort of an older case. I mean, somebody diving in a snowbank, and as you point out, you know, that's what you would think then that something was going to crash and hurt you, and you'd protect yourself from it. You wouldn't think in today's modern society with all the information flow we have. This show, notwithstanding, yeah, you'd think I'm going to be abducted or it's from somewhere else. Well, that's just as like likely. But back then, that's what you'd say.
 
 [00:59:08] Peter Davenport:  
-Yeah, exactly. And he said the lights were blue or green; they weren't yellow. Of course, most vehicles had a six-volt electrical system back then, so the headlights weren't very bright. They were more yellow than white, I presume. And this was an extraordinarily bizarre thing. He said it looked like a flat iron from the back end, very similar to the case that you and I talked about, covered, did a program on last January with Officer Ed Barton and Craig Stevens in Western Illinois. A remarkable case, but this is an interesting one, and I am terribly grateful to Mr. Berg for having come forward with that story.
+Yeah, exactly. And he said the lights were blue or green; they weren't yellow. Of course, most vehicles had a six-volt electrical system back then, so the headlights weren't very bright. They were more yellow than white, I presume. And this was an extraordinarily bizarre thing. He said it looked like a flat iron from the back end, very similar to the case that you and I talked about, covered, did a program on last January with Officer Ed Barton and Craig Stevens in Western Illinois. A remarkable case, but this is an interesting one, and I am terribly grateful to Mr. Berg for having come forward with that story. They went-
 
 [00:59:46] Art Bell:  
-You know what? You're right. Those descriptions are very similar, aren't they?
+And you know what? You're right. Those descriptions are very similar, aren't they?
 
 [00:59:51] Peter Davenport:  
 Yeah, they sure are.
@@ -500,13 +500,13 @@ Okay, then let's rock. Let's see if they are there. Tim, are you there?
 Good evening.
 
 [01:05:41] Art Bell:  
-Good evening to you. How are you guys doing tonight?
+Good evening to you. And-
 
-[01:05:44] Tim:  
-Just fine.
+[01:05:43] Tim:  
+How are you guys doing tonight?
 
 [01:05:44] Art Bell:  
-And Denise?
+Just fine. And Denise?
 
 [01:05:45] Denise:  
 Yes, I'm here.
@@ -935,7 +935,13 @@ That's what I said. Yeah, right.
 So, so we're left with nothing, but you know to validate something that some people are listening. This was on the front page of the paper. Granted, it was January 8th. There must not have been too much news or something, but they did do a very good article.
 
 [01:31:47] Art Bell:  
-Well, that's great, but because of Mr. Tim, this may give the two of you a little. This may give the two of you a little bit of comfort. There was a congressman in New Mexico who did an extensive investigation into Roswell, and what was the bottom line at the end? Well, the records were all destroyed.
+Well, that's great, but because of Mr. Tim, this may give the two of you a little. This may give the two of you a little bit of comfort. There was a congressman in New Mexico who did an extensive investigation into Roswell, and what was the bottom line at the end? Well, the records were all-
+
+[01:32:02] Denise:  
+Correct.
+
+[01:32:02] Art Bell:  
+Destroyed.
 
 [01:32:03] Denise:  
 Correct.
@@ -943,8 +949,8 @@ Correct.
 [01:32:03] Art Bell:  
 They were all destroyed.
 
-[01:32:04] Denise:  
-That's what we're dealing with now.
+[01:32:03] Denise:  
+And that's what we're dealing with now.
 
 [01:32:05] Art Bell:  
 Yeah, that's right. Peter, anything else?

@@ -64,10 +64,10 @@ The way I look at it, it's the price you pay for living in paradise. I mean, it 
 Well, maybe she figures you've been having too much fun.
 
 [00:25:57] Caller 1:  
-That's possible. That's possible. So so
+That's possible. That's possible.
 
 [00:26:00] Art Bell:  
-Another. How far away is this sucker from you now?
+So, so another- How far away is this sucker from you now?
 
 [00:26:03] Caller 1:  
 Well, they're predicting it's about 100 miles, a little over 100 miles. It's over St. Martin, from what I've heard last.
@@ -253,7 +253,7 @@ You mean masons can be
 Yes. For instance, we pay dues to our lodge. If you don't pay your dues, then basically they just suspend your membership. You're no longer a member, and that's happened to a couple people in our lodge.
 
 [00:30:19] Art Bell:  
-Yeah, but you know, you're once a marine, always a marine. Simple, right?
+Yeah, but you know, you're once a Marine, always a Marine. Semper Fi, right?
 
 [00:30:23] Caller 2:  
 Yeah, but as for
@@ -265,7 +265,7 @@ So, so you couldn't really be a poverty-stricken mason.
 Well, yeah, you could be.
 
 [00:30:32] Art Bell:  
-Why? But you couldn't pay your dues.
+Well, I mean, you couldn't pay your dues.
 
 [00:30:34] Caller 2:  
 Well, that's not always true because for people we find a lot of masons who are older don't have the money to do that, and the lodge will go through and pay the dues
@@ -1202,7 +1202,13 @@ In our societies, we take an obligation, which is basically giving our word that
 Certain things
 
 [01:04:28] Caller 7:  
-Secrets. Now, first of all, the Library of Congress has a complete listing of everything that we do, and it's
+Secrets. Now, first of all, the Library of Congress has a complete listing of everything-
+
+[01:04:33] Art Bell:  
+Hmm.
+
+[01:04:34] Caller 7:  
+That we do, and it's
 
 [01:04:36] Art Bell:  
 Everything.
@@ -1280,10 +1286,16 @@ Well, you're asking these gentlemen to break their word.
 Well, no, no, I'm just giving them the opportunity. I'm giving, and that applies to you as well. I mean, if you want to blab away about the Eastern Star stuff, which you just told me is in the Library of Congress anyway, I'd love to hear it.
 
 [01:05:57] Caller 7:  
-And the gentleman has said there's a good deal of it of the secrets that have come out in books and that he's quite correct, inadvertent or advertently, a lot of books have come out by people that have been disgruntled and have basically blown the whistle, if you will.
+And the gentleman has said there's a good deal of it of the secrets that have come out in books and that he's quite correct, inadvertent or advertently, a lot of books have come out by people that have been disgruntled and have basically-
 
-[01:06:17] Art Bell:  
-But is there anything? Let me ask you this. All right, here's something you can probably answer. Is there anything that, if we were aware of it, regarding the Masons or regarding the highest part of the order of the Eastern Star, it is that would worry us if we knew about it or concern us?
+[01:06:14] Art Bell:  
+Blabbed.
+
+[01:06:15] Caller 7:  
+Blown the whistle, if you will. But-
+
+[01:06:18] Art Bell:  
+Is there anything? Let me ask you this. All right, here's something you can probably answer. Is there anything that, if we were aware of it, regarding the Masons or regarding the highest part of the order of the Eastern Star, it is that would worry us if we knew about it or concern us?
 
 [01:06:37] Caller 7:  
 No, sir.
@@ -2546,7 +2558,13 @@ Do you think that? No, I don't mean to demean the Eastern Star in any way, but d
 It's possible, but masons also join the Eastern Star. They, the main person, of course, is a woman.
 
 [01:44:58] Art Bell:  
-But they're pretty much just token Masons, because it's well, it's mostly women, right?
+But they're pretty much just token Masons. Because it's mo-
+
+[01:45:02] Caller 18:  
+I wouldn't say that.
+
+[01:45:03] Art Bell:  
+Well, it's mostly women, right?
 
 [01:45:05] Caller 18:  
 Mostly women, yes.
@@ -2986,8 +3004,8 @@ Yes. Remember the Templars that in 1995 were found supposedly committing, suppos
 [02:01:45] Art Bell:  
 Yes. Yes, and then in Canada
 
-[02:01:47] Caller 21:  
-And Switzerland.
+[02:01:46] Caller 21:  
+Canada and Switzerland.
 
 [02:01:48] Art Bell:  
 Yes.
@@ -4574,13 +4592,19 @@ He was involved in a child sexual abuse scandal at the Presidio Army Base in San
 Really?
 
 [02:54:45] Caller 29:  
-And for those of you who are not in the know, the Freedom Train is parlance for the national network of government mind control slaves. The national network of government mind control slaves. Yes, the people. I will not say any names because I don't want to get you in trouble. But
+And for those of you who are not in the know, the Freedom Train is parlance for the national network of government mind control slaves.
+
+[02:54:55] Art Bell:  
+The national network of government mind control slaves.
+
+[02:55:00] Caller 29:  
+Yes, the people- I will not say any names because I don't want to get you in trouble. But
 
 [02:55:04] Art Bell:  
 No, don't do that.
 
 [02:55:05] Caller 29:  
-I'm not going to do that. But just so you know, people names that your audience are very familiar.
+I'm not going to do that. But just so you know, people names that your audience are very familiar with.
 
 [02:55:09] Art Bell:  
 Are there a lot of government control slaves out there?

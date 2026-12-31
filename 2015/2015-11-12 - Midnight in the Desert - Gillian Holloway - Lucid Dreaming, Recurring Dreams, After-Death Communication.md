@@ -67,7 +67,7 @@ I do at this point. Yeah.
 I'm very heavily leaning that way myself, and I've done interviews with a number of guests lately, and it just seems logical, you know. An awful lot of the world does believe in reincarnation. We're sort of in an area where it's not heavily favored, but gosh, more and more points to it.
 
 [00:08:30] Gillian Holloway:  
-Yeah.
+Mm-hmm. Yeah.
 
 [00:08:31] Art Bell:  
 Anyway, back to dreams. So there must be some good reason that we dream. Well, maybe for our health. Maybe because our brains have to be active when we're sleeping, or what?
@@ -666,10 +666,10 @@ Moving picture form, and then there is one more step from there that might be a 
 Maybe so, yeah,
 
 [00:44:43] Art Bell:  
-Yeah,
+That's-
 
 [00:44:44] Gillian Holloway:  
-We're getting there.
+Yeah, we're getting there.
 
 [00:44:44] Art Bell:  
 Yeah, that's a little frightening. Well, yeah, sure. Once you can record one, then I would imagine you could classify it like you would a movie, put it away, and then hook up to somebody else's brain and play it back. I wonder if science is probably moving in these directions.
@@ -1454,7 +1454,7 @@ Yeah, that's a wild one. That I love it, though. I love it.
 The sun, by the way, doctor goes in 11-year cycles.
 
 [01:32:30] Gillian Holloway:  
-Wow!
+Wow! Wow.
 
 [01:32:31] Art Bell:  
 Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in 11-year cycles. A full year, a full cycle being 22 years, actually, but it'll be very active for 11 years and then not so active for 11 years.
@@ -2331,7 +2331,7 @@ Well, now I see why you have the nervous laugh. That's serious. That probably re
 [02:13:47] Caller 16 (Andrew):  
 Yeah.
 
-[02:13:47] Art Bell:  
+[02:13:47] Gillian Holloway:  
 Well,
 
 [02:13:47] Caller 16 (Andrew):  
@@ -2433,7 +2433,7 @@ Right.
 [02:19:45] Caller 18 (Ren):  
 He separated from the family, and moved to someplace else. And there was a certain yearning to have him back.
 
-[02:19:53] Gillian Holloway:  
+[02:19:53] Art Bell:  
 Of course.
 
 [02:19:55] Caller 18 (Ren):  

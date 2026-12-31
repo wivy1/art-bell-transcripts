@@ -2045,7 +2045,7 @@ Yes.
 And then one of his advanced students, there was 30 advanced- 30 students, beginner, intermediate, and advanced, and only one of them showed this pattern. I didn't know what it meant.
 
 [01:45:35] Art Bell:  
-You keep saying this pattern.
+You keep saying this pattern. How-
 
 [01:45:37] James V. Hardt:  
 Oh, it's a bimodal coherence pattern.
@@ -2831,10 +2831,10 @@ I think if you go into somebody who's cynical, you will find anger. We deal with
 All right, and the west of the Rockies line as well. Hi there.
 
 [02:25:38] Caller 20:  
-Thanks for having me on, Art. I wanted to ask, basically, bring up there was a book written in 1970 by one of the translators of the Dead Sea Scrolls. His name was John M. Allegro. He wrote two books. One was the Dead Sea Scrolls and the Christian Myth, and the other one was the Sacred Mushroom and the Cross. And he goes on to show that the ancient Hebrews and the ancient Christians all participated in using the Amanita muscaria mushroom in order to get altered states, in order to you know have the visions that they had. And he also shows that very much in the Bible in several different places, and he does this through a philological argument. Basically, he gives this etymological argument that shows that the Sumerians were actually the culture from which the Indo-European languages and also the Semitic languages came out of. But anyways, people were using you know the Amanita muscaria mushroom in order to achieve these states, and I just think it's hard to believe that you're going to.
+Thanks for having me on, Art. I wanted to ask, basically, bring up there was a book written in 1970 by one of the translators of the Dead Sea Scrolls. His name was John M. Allegro. He wrote two books. One was the Dead Sea Scrolls and the Christian Myth, and the other one was the Sacred Mushroom and the Cross. And he goes on to show that the ancient Hebrews and the ancient Christians all participated in using the Amanita muscaria mushroom in order to get altered states, in order to you know have the visions that they had. And he also shows that very much in the Bible in several different places, and he does this through a philological argument. Basically, he gives this etymological argument that shows that the Sumerians were actually the culture from which the Indo-European languages and also the Semitic languages came out of. But anyways, people were using you know the Amanita muscaria mushroom in order to achieve these states, and I just think it's hard to believe that you're going to-
 
-[02:26:46] Art Bell:  
-Sir, hold it. I've been down this road pretty hard with the doctor. Do you have a different avenue you're going down? I mean, sure.
+[02:26:44] Art Bell:  
+Well, I've been down this road. I've been down this- Sir, hold it. I've been down this road pretty hard with the doctor. Do you have a different avenue you're going down? I mean, sure.
 
 [02:26:52] Caller 20:  
 Well, to me, it just seems that you know it's just like one of the earlier callers said that we know the real way at which to get at these altered states, but they've been made illegal in our culture, and I think that it's something that down the line has been you know one of the reasons why Christianity was probably originally made illegal was because you know these were essentially people that we know now from the Dead Sea Scrolls were probably the ancient Essenes and were communists you know living in different parts of the Roman Empire helping you know probably people you know get away from their slave masters and so forth.

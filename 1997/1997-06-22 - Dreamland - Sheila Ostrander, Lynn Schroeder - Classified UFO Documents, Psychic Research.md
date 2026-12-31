@@ -119,7 +119,7 @@ I really would like to get my hands on some of that. Now, as you know, we've got
 I don't know. I like to be an optimist, but I suspect maybe something will go wrong.
 
 [00:10:33] Art Bell:  
-All right, ladies, hold on. We'll get back to you in a moment. From behind the Iron Curtain, we now learn. I'm Art Bell. This is Dreamland. Very secret for so many years from the Soviet Union. It's called Psychic Discoveries. The Iron Curtain Lifted by Sheila Ostrander and Lynn Schroeder, who are my guests. And we'll get back to them, and we will let you know how to get this book. I believe there is an operative eight hundred number, as there always seems to be for this sort of thing. And Psychic Discoveries lifted from beyond the Iron Curtain. Ladies, I was in Moscow, as I mentioned to you earlier, and my sense of the country was yes, it's not the old Soviet Union, but you know I had lunch in the Kremlin and all that sort of thing, and my sense was that even though they welcome tourists and they love hard currency, money, they still watch you like a hawk. And so I wonder how was your experience as you were over there doing all this investigation? What was your sense of the current state of Russia?
+Uh-huh. All right, ladies, hold on. We'll get back to you in a moment. From behind the Iron Curtain, we now learn. I'm Art Bell. This is Dreamland. Very secret for so many years from the Soviet Union. It's called Psychic Discoveries. The Iron Curtain Lifted by Sheila Ostrander and Lynn Schroeder, who are my guests. And we'll get back to them, and we will let you know how to get this book. I believe there is an operative eight hundred number, as there always seems to be for this sort of thing. And Psychic Discoveries lifted from beyond the Iron Curtain. Ladies, I was in Moscow, as I mentioned to you earlier, and my sense of the country was yes, it's not the old Soviet Union, but you know I had lunch in the Kremlin and all that sort of thing, and my sense was that even though they welcome tourists and they love hard currency, money, they still watch you like a hawk. And so I wonder how was your experience as you were over there doing all this investigation? What was your sense of the current state of Russia?
 
 [00:11:47] Sheila Ostrander:  
 Well, I mean it was most incredible because we were there through the Cold War, and that was well, they had spies everywhere, and there were people located everywhere, watching everything. It was a really, it was a pretty scary, actually.
@@ -319,11 +319,29 @@ And then what? Our friend there, who worked with us so closely, Edward Naumov, h
 [00:26:57] Art Bell:  
 Well, again, I argue, ladies, it's not really gone. They have pulled in their fleet. Their budgets are not what they used to be. But trust me when I tell you, this is not the open country they would have you believe that it is.
 
-[00:27:14] Lynn Schroeder:  
-That I believe, but I think it's just different guys or different thugs are at the head.
+[00:27:14] Sheila Ostrander:  
+Mm-hmm.
+
+[00:27:15] Lynn Schroeder:  
+That I believe, but I think it's-
+
+[00:27:16] Sheila Ostrander:  
+Yeah.
+
+[00:27:16] Lynn Schroeder:  
+Just different guys or different thugs are at the head.
 
 [00:27:19] Art Bell:  
-You've got it. If you want to put it that way, they're doing better PR and all of that. But believe me, it is still basically a closed society, and I'm talking now about the government.
+You've got it.
+
+[00:27:20] Lynn Schroeder:  
+If you want to put it that way.
+
+[00:27:20] Sheila Ostrander:  
+Yeah.
+
+[00:27:21] Art Bell:  
+They're doing better PR and all of that. But believe me, it is still basically a closed society, and I'm talking now about the government.
 
 [00:27:30] Lynn Schroeder:  
 Yeah, great. It was interesting that I think it was Dr. Gottlieb, who was head of some of this sort of stuff for the CIA, came out in front of a Senate committee, I think back in the '80s or late '70s, saying that microwaves were sent to the embassy, and when Nixon's party went over there, they all had very strange reactions.
@@ -341,7 +359,19 @@ I have almost interviewed everybody that was in Stargate. Stargate, of course, w
 I think that's true. But when you talked about Hussein, I thought of that because I think it was Ed Dames or one of them that Hussein supposedly thought was trying to influence him and make him sick. Whether that's true, I have no idea.
 
 [00:28:27] Art Bell:  
-Huh. Well, there are many kinds of influencing, and even if you could not make somebody sick or kill them, if you could make them influence a certain political decision, let's put it that way, that would be of great national security value to us or to the Russians. Yes. Yes. Yes.
+Huh. Well, there are many kinds of influencing, and even if you could not make somebody sick or kill them, if you could make them influence a certain political decision, let's put it that way, that would be of great, great national security value-
+
+[00:28:47] Sheila Ostrander:  
+Yes.
+
+[00:28:47] Art Bell:  
+To us or to the Russians. Yes?
+
+[00:28:49] Lynn Schroeder:  
+Yes.
+
+[00:28:49] Sheila Ostrander:  
+Yes.
 
 [00:28:50] Lynn Schroeder:  
 For sure.

@@ -686,10 +686,28 @@ I see.
 And that was nice, and that's what I did: is I let them lay me off, and I tell you, Art, it was probably the scariest thing I've ever done in my life because in aerospace, you know, there every Friday, whether you do work or not, you pull a little handle and the check pops out. You really don't have to worry about it. And now all of a sudden, I really didn't know if the book was going to sell. I'd never written anything before like that, only technical manuals. So it probably was the scariest thing I've ever done in my life.
 
 [00:46:00] Art Bell:  
-All right. Again, going back to why I sent you that email, I started getting all these calls about people having various states of paralysis. People who would call up and say things like, you know, I felt like I was falling down through my bed, and or rising up above my body, and it scared the you know what out of me, and I snapped awake. So after a number of those calls, I truly began to want to know what's going on. It was obvious. The number of emails I was getting. This was a real -
+All right. Again, going back to why I sent you that email, I started getting all these calls about people having various states of paralysis.
+
+[00:46:10] Albert Taylor:  
+Mm-hmm.
+
+[00:46:10] Art Bell:  
+People who would call up and say things like, you know, I felt like I was falling down through my bed, and or rising up above my body, and it scared the you know what out of me -
+
+[00:46:22] Albert Taylor:  
+Right.
+
+[00:46:22] Art Bell:  
+And I snapped awake. So after a number of those calls, I truly began to want to know what's going on.
+
+[00:46:29] Albert Taylor:  
+Right.
+
+[00:46:29] Art Bell:  
+It was obvious, the number of emails I was getting. This was a real -
 
 [00:46:34] Albert Taylor:  
-Phenomenon.
+Phenomena.
 
 [00:46:35] Art Bell:  
 Absolutely a real phenomenon.
@@ -2122,10 +2140,16 @@ I'd say definitely. I've gone further. I've seen things that I hadn't seen befor
 All right, finish this sentence for me. The difference between soul travel and a near-death experience is
 
 [01:56:32] Albert Taylor:  
-Near-death experience. You're pretty much a passenger. You're not very much in control of where you go. You are you go into the light or through the tunnel, and then you're told you have to come back. In an out-of-body experience, you're 100%. Well, not 100%. I say 95% in control of the actual experience and where you go, how long you stay there, and when you come back. One is you're a passenger. The other you're a driver.
+Near-death experience. You're pretty much a passenger. You're not very much in control of where you go. You are you go into the light or through the tunnel, and then you're told you have to come back. In an out-of-body experience, you're 100%. Well, not 100%. I say 95% in control of the actual experience and where you go, how long you stay there, and when you come back.
 
-[01:56:57] Art Bell:  
-Okay, but you're traveling many of the same highways.
+[01:56:54] Art Bell:  
+Huh.
+
+[01:56:55] Albert Taylor:  
+One is you're a passenger. The other you're a driver.
+
+[01:56:56] Art Bell:  
+But - okay, okay, but you're traveling many of the same highways.
 
 [01:57:00] Albert Taylor:  
 Yes, definitely, definitely. But one is you're a passenger, and one is you're the driver.
@@ -2845,16 +2869,25 @@ Oh, thank you.
 I'm a regular projector, a conscious and willing projector. And I haven't read your book, but I've read part of the Monroe trilogy, and I'm discovering more about what's been happening to me.
 
 [02:24:34] Albert Taylor:  
-Awesome.
+Awesome. Awesome.
 
-[02:24:34] Caller 9:  
-Awesome. My question was, do you think that anything, or have you experienced anything in your adventures so far that kind of give rise to maybe a thought about a change in human consciousness? Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
+[02:24:35] Caller 9:  
+My question was, do you think that anything, or have you experienced anything in your adventures so far that kind of give rise to maybe a thought about a change in human consciousness? Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
+
+[02:25:07] Albert Taylor:  
+Well, I can't -
 
 [02:25:07] Art Bell:  
 That's a very good question.
 
 [02:25:08] Albert Taylor:  
-Yeah, it is a good question. I can't say there's going to be like an abrupt change, like you know a shift, but it's already in progress. There's a lot of people thinking or looking beyond the religious beliefs that they've grew up in and found things a peaceful realization in a more spiritual way. I eventually when we begin, we become to dominate the planet with that kind of belief system. Then things are going to change. They have to change because you cannot behave the way you used to. You have a new understanding. Even in my own personal life, my life has changed. That there's certain behaviors and ideals that I that no longer serve me. So definitely there is a change. It may not happen in our lifetime because there's still a lot going on in other areas. But eventually, I do see something this planet changing and becoming truly like heaven on earth.
+Yeah, it is a good question. I can't say there's going to be like an abrupt change, like you know a shift, but it's already in progress. There's a lot of people thinking or looking beyond the religious beliefs that they've grew up in and found things a peaceful realization in a more spiritual way.
+
+[02:25:28] Art Bell:  
+Mm-hmm.
+
+[02:25:28] Albert Taylor:  
+I eventually when we begin, we become to dominate the planet with that kind of belief system. Then things are going to change. They have to change because you cannot behave the way you used to. You have a new understanding. Even in my own personal life, my life has changed. That there's certain behaviors and ideals that I that no longer serve me. So definitely there is a change. It may not happen in our lifetime because there's still a lot going on in other areas. But eventually, I do see something this planet changing and becoming truly like heaven on earth.
 
 [02:26:05] Art Bell:  
 Albert, have you ever considered going into the future, not to view your own personal future? I have a sort of a personal concern about doing that.

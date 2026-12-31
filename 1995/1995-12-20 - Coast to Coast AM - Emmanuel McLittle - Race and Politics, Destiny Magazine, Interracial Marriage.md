@@ -807,7 +807,7 @@ This is why Islam breaks down this barrier. I know Muslims who are married to Ca
 [01:01:36] Art Bell:  
 Yeah, let me jump-
 
-[01:01:37] Emmanuel McLittle:  
+[01:01:36] Caller 1:  
 Farrakhan is not-
 
 [01:01:37] Art Bell:  
@@ -847,13 +847,40 @@ We definitely disagree on where we ought to look for truth. But we, you are from
 Who is enemy?
 
 [01:03:24] Art Bell:  
-No, no, you're wrong. I'm not. I'm not. We disagree. Yeah, we're not enemies.
+No, no, you're wrong. I'm not. I'm no-
+
+[01:03:26] Caller 1:  
+Because we disagree-
+
+[01:03:27] Art Bell:  
+Yeah.
+
+[01:03:27] Caller 1:  
+We're not enemies.
 
 [01:03:28] Art Bell:  
 That's right.
 
-[01:03:30] Caller 1:  
-But I don't see you as one. You did contradict yourself. You did contradict yourself, Mister McLittle. You said you said human beings because you yourself said that you don't look to yourself as race, and you use your intellect and the ability that you have as an individual. But at the same time, you say that in mixed marriages it won't work. How can we say that? How can we make a blanket statement like that if two individuals really care about each other and they're not they love each other because you have to look at behavior also.
+[01:03:29] Caller 1:  
+But-
+
+[01:03:29] Emmanuel McLittle:  
+I don't see you as one.
+
+[01:03:32] Caller 1:  
+You did contradict yourself.
+
+[01:03:32] Emmanuel McLittle:  
+I don't see you as one.
+
+[01:03:34] Caller 1:  
+But you did contradict yourself.
+
+[01:03:34] Emmanuel McLittle:  
+And I don't-
+
+[01:03:35] Caller 1:  
+You did contradict yourself, Mister McLittle. You said you said human beings because you yourself said that you don't look to yourself as race, and you use your intellect and the ability that you have as an individual. But at the same time, you say that in mixed marriages it won't work. How can we say that? How can we make a blanket statement like that if two individuals really care about each other and they're not they love each other because you have to look at behavior also.
 
 [01:04:06] Art Bell:  
 All right,
@@ -1993,7 +2020,13 @@ Hello, sir. How are you?
 I correctly perceive that you have no, no desire for mixed marriages or see a good reason for them, but you do not condone the breakup of people who are, you know, trying to respect each other and make the best of whatever their situation is.
 
 [01:57:14] Emmanuel McLittle:  
-Not in the least. In fact, exactly. I think I have to reveal something to you, quite personal. There is mixed marriages in my own family, and once I'm talking about marriage now, quite a sacred institution for me. Once the marriage has taken place, you never give it up.
+Not in the least. In fact-
+
+[01:57:16] Caller 9 (Pete):  
+Exactly.
+
+[01:57:17] Emmanuel McLittle:  
+I think I have to reveal something to you, quite personal. There is mixed marriages in my own family, and once I'm talking about marriage now, quite a sacred institution for me. Once the marriage has taken place, you never give it up.
 
 [01:57:35] Caller 9 (Pete):  
 Exactly.

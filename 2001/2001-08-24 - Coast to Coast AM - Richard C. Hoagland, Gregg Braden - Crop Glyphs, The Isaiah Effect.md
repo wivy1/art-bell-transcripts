@@ -206,7 +206,19 @@ No question.
 How you've got the light coming in. Notice the prominent nose, with the wide nostrils. This is what we used to be, everybody.
 
 [00:09:17] Art Bell:  
-Yeah, and if you look at the, it's obvious where the sun is. The sun is in the same place as the Viking photo, exactly the same place. Right, right, right. And even that shows in the blurring. In fact, if anything, that's enhanced, Richard. That's incredible.
+Yeah, and if you look at the, it's obvious where the sun is. The sun is in the same place as the Viking photo.
+
+[00:09:25] Richard C. Hoagland:  
+Yep.
+
+[00:09:26] Art Bell:  
+Exactly the same place.
+
+[00:09:26] Richard C. Hoagland:  
+Right, right.
+
+[00:09:27] Art Bell:  
+And even that shows in the blurring. In fact, if anything, that's enhanced, Richard. That's incredible.
 
 [00:09:32] Richard C. Hoagland:  
 Isn't that cool?
@@ -494,9 +506,21 @@ Right.
 Well, what we've done now tonight is below the wide angle, we've got a comparison done by a guy named Bruce Otter, who's another Brit who has done a really good job. And what he did was to take the color version of the Sagan Drake Arecibo message, which was original little graphic they prepared out of the digital.
 
 [00:20:13] Art Bell:  
-Richard, we're not going to be able to get this in. We'll have to do it after the bottom of the hour. It's coming rapidly. All right, maybe by then we'll upload it. That's what I'm doing. All right, stay right there. I'm Art Bell from the High Desert. Have we been answered? You decide. You go take a look. This is Coast to Coast AM from the High Desert.
+Richard, we're not going to be able to get this in. We'll have to do it after the bottom of the hour.
 
-[00:22:34] Art Bell:  
+[00:20:17] Richard C. Hoagland:  
+Okay.
+
+[00:20:17] Art Bell:  
+It's coming rapidly. All right, maybe by then I'll have it loaded.
+
+[00:20:19] Richard C. Hoagland:  
+Everybody keep loading.
+
+[00:20:21] Art Bell:  
+That's what I'm doing. All right, stay right there. I'm Art Bell from the High Desert. Have we been answered? You decide. You go take a look. This is Coast to Coast AM from the High Desert.
+
+[00:22:39] Art Bell:  
 All right, see here. Premiere Radio Networks built the web serverville land that could not sink like the Titanic. Unfortunately, the Titanic has gone down. We've broken our own website, so we're going to have to revert to radio. In other words, in describing all of this to you, at least until our technicians can get on the spot, we're going to revert to radio, and we're going to try to, as sad as it may be, we're going to have to try and do all of this with words. For those of you who have not yet seen the pictures, the website is in fact locked up tighter than a drum. So stand by, and we'll try and do this with words and get pictures, perhaps before the half hour is out. Right now, rest your keyboard.
 
 [00:23:56] Art Bell:  
@@ -521,7 +545,13 @@ It creates a picture, and I can just read you what the picture was supposed to t
 Please do that.
 
 [00:25:19] Richard C. Hoagland:  
-At the top there were numbers one to ten, basically told people we were base ten, and then there were number labels on the second line. Then they had the atomic numbers for the elements: phosphorus, oxygen, nitrogen, carbon, and hydrogen. And why do they pick those elements? Because those are the elements we're made of. That's the elements of life. All right. Right. On the next line, well, next several lines, they had the formulas in this one zero code for sugars and bases of the nucleotides of DNA. Presuming that any intelligent guys out there would be made of the same stuff, DNA, and would be able to interpret and compare their DNA to our DNA and learn something about it. Then, as you went down, there was a column of numbers in the middle that, again, in the cartoon, looked like black and white little squares.
+At the top there were numbers one to ten, basically told people we were base ten, and then there were number labels on the second line. Then they had the atomic numbers for the elements: phosphorus, oxygen, nitrogen, carbon, and hydrogen. And why do they pick those elements? Because those are the elements we're made of. That's the elements of life. All right.
+
+[00:25:42] Art Bell:  
+Right.
+
+[00:25:42] Richard C. Hoagland:  
+On the next line, well, next several lines, they had the formulas in this one zero code for sugars and bases of the nucleotides of DNA. Presuming that any intelligent guys out there would be made of the same stuff, DNA, and would be able to interpret and compare their DNA to our DNA and learn something about it. Then, as you went down, there was a column of numbers in the middle that, again, in the cartoon, looked like black and white little squares.
 
 [00:26:11] Art Bell:  
 That's right. I'm looking at it.
@@ -599,16 +629,16 @@ Yes, yes. And I talked with Michael, and they are trying to call in to find out 
 Yes,
 
 [00:28:42] Richard C. Hoagland:  
-Because it's a defense establishment, and because the British are kind of sensitive about the whole crop glyph circle business for the last 20 years, it would be inconceivable that you had an army of radio telescope workers with nothing better to do out there making crop glyphs in their lunch hour. So I don't think that's a reasonable model. All right.
+Because it's a defense establishment, and because the British are kind of sensitive about the whole crop glyph circle business for the last 20 years, it would be inconceivable that you had an army of radio telescope workers with nothing better to do out there making crop glyphs in their lunch hour. So I don't think that's a reasonable model. All right. So-
 
 [00:29:00] Art Bell:  
 However, you would imagine they would have lots of security cameras pointed all over the place.
 
 [00:29:05] Richard C. Hoagland:  
-That's right.
+That's right, and we-
 
 [00:29:05] Art Bell:  
-Night vision stuff.
+Night vision stuff, and-
 
 [00:29:06] Richard C. Hoagland:  
 We're trying to get access to that. I'm going to send some emails, and Glickman and others are actually phoning and trying to get people to talk, and in the next few days we'll know more. You know, after the weekend, as to what anybody saw, if anything. But usually nobody sees anything. You know, sun goes down, there's nothing in the field. Sun comes up, there's a thing.
@@ -875,13 +905,19 @@ I put in a call to our favorite Washington.
 Well, we didn't tell the audience, just in case they don't know, the nomination is Air Force General Richard Myers, an expert on what? Space, military issues.
 
 [00:38:15] Richard C. Hoagland:  
-Military systems
+Space military systems.
 
 [00:38:16] Art Bell:  
 Going to be the next-
 
 [00:38:17] Richard C. Hoagland:  
-Head of the Space Command from 1998 to 2000.
+He was head of the Space Command from
+
+[00:38:19] Art Bell:  
+Right.
+
+[00:38:19] Richard C. Hoagland:  
+1998 to 2000.
 
 [00:38:20] Art Bell:  
 Going to be chairman of the U.S. Joint Chiefs. Now, what does that tell you about the direction we're headed, folks?
@@ -1640,7 +1676,7 @@ No, this is just good proof for the hardware kind of people that we are right no
 Well, sure, sure. That's precisely what these images are showing. Now, before we go to the other images on the website, I'd like to share three experiments, at least begin them before the top of the hour, and then maybe
 
 [01:56:00] Art Bell:  
-No, but right ahead,
+No, go right ahead.
 
 [01:56:01] Gregg Braden:  
 We'll go through them on the other side of the hour. And there are certainly other experiments that have been done, but these are three that very poignantly describe this field of energy. The first one was done by a Russian physicist in 1991. His name is Vladimir Poponin, and on the website I've put both his unpublished lab notes as well as the link to the replicated experiments, so people can see what he did. And essentially, what he did was he took a glass tube, took all the air out of it, and created what we call a vacuum. Although we know even in a vacuum there's still something there.

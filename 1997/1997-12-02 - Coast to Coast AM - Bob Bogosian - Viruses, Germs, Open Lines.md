@@ -638,7 +638,7 @@ Yes, hi, Art. I'm surprised I got through.
 Why? Somebody has to.
 
 [00:36:41] Caller 9 (Cathy):  
-Yeah, I'm surprised that I got through so quickly. This is Cathy in Oklahoma City, and I was checking to see if you got the fax a friend of mine transmitted for me today.
+Yeah, I'm surprised that I got through so quickly. Anyway, this is Cathy in Oklahoma City, and I was checking to see if you got the fax a friend of mine transmitted for me today.
 
 [00:36:53] Art Bell:  
 I don't know.

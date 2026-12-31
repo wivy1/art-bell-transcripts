@@ -1063,19 +1063,19 @@ Part of the process. We're talking boxes and boxes and boxes of stuff.
 Sure.
 
 [02:01:11] Stephen Bassett:  
-The archive is only able to sample one or two documents in a batch. It is not their job. They just shred them.
+The archive is only able to sample one or two documents in a batch. It is not their job to look through everything.
 
-[02:01:17] Art Bell:  
-How do they destroy?
+[02:01:16] Art Bell:  
+They just shred them. How do they destroy them? Burn them? Shred them?
 
 [02:01:18] Stephen Bassett:  
-Burn them. Let me finish this.
+Well, let me just finish this, Art.
 
-[02:01:18] Art Bell:  
-I know, I know.
+[02:01:20] Art Bell:  
+I know, I know. Get them in there, and they're destroyed along with everything else.
 
-[02:01:20] Stephen Bassett:  
-Get them in there, and they're destroyed along with everything else. And then you see, but then if in fact anybody squawks, if some UFO searcher turns up, says, "Oh no, you destroyed the absolute evidence of the Roswell crash," or if you, or if anybody else turns up and says you've done something terrible, they can then say, "Oh, we never got the letter," and blame the archives. Possible deniability. As we move to this, you know the timeline that we're on, which I've told you several times, March '99 is, I believe, the target date for disclosure by the government. As this timeline winds down, and as people start to get a little worried about where they fall in all this, or whatever their agenda is, there is a potential for a scorch earth policy to develop. And the way this process is set up, they can utilize the system, utilize the archives, and then use the archives as a scapegoat if anything is raised or a question is raised. This is a bad deal for the archives. It is a bad deal for the UFO community. Is a bad deal for the American public. Now, one of the things I was about to get to was that is that I know that you know Richard. I know Richard right now knows people that would back those trucks up tomorrow and would have for these documents.
+[02:01:23] Stephen Bassett:  
+And then you see, but then if in fact anybody squawks, if some UFO searcher turns up, says, "Oh no, you destroyed the absolute evidence of the Roswell crash," or if you, or if anybody else turns up and says you've done something terrible, they can then say, "Oh, we never got the letter," and blame the archives. Possible deniability. As we move to this, you know the timeline that we're on, which I've told you several times, March '99 is, I believe, the target date for disclosure by the government. As this timeline winds down, and as people start to get a little worried about where they fall in all this, or whatever their agenda is, there is a potential for a scorch earth policy to develop. And the way this process is set up, they can utilize the system, utilize the archives, and then use the archives as a scapegoat if anything is raised or a question is raised. This is a bad deal for the archives. It is a bad deal for the UFO community. Is a bad deal for the American public. Now, one of the things I was about to get to was that is that I know that you know Richard. I know Richard right now knows people that would back those trucks up tomorrow and would have for these documents.
 
 [02:02:27] Art Bell:  
 Richard would personally go up there.

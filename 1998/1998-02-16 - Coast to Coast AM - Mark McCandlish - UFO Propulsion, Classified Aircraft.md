@@ -887,7 +887,7 @@ Now, when these things are at altitude, the pulse may last for about five second
 All right, I've got a million people who want to ask questions, so we've got to do that. But I just have one more question for you-very short one. Mark, if you do virtually invent anti-gravity, what will you do with it?
 
 [01:34:01] Mark McCandlish:  
-Well, as it turns out, there is something called the X Prize. There is a foundation that has established a prize of $10 million, and it's even being sponsored by some of the people that are in NASA, like Buzz Aldrin, and there's another astronaut. I think his name is Lichtenberg, and they are basically going to put a prize up for anyone who can assemble a team and demonstrate a technology, even if it's a spinoff of an older existing technology, that will make commercialization of space a viable business venture.
+Well, as it turns out, there is something called the X Prize. There is a foundation that has established a prize of $10 million, and it's even being sponsored by some of the people that are in NASA, like Buzz Aldrin, and there's another astronaut. I think his name is Lichtenberg, and they are basically going to put a prize up for anyone who can assemble a team and demonstrate a technology, even if it's a spinoff of the older existing technology, that will make commercialization of space a viable business venture. Now-
 
 [01:34:39] Art Bell:  
 So, in other words, you'll collect your $10 million prize and virtually give it to the world.
@@ -1916,10 +1916,13 @@ I'm Dallas, Texas.
 All right.
 
 [02:45:00] Caller 15:  
-And I wanted to mention. I called earlier when David Adair was on, and I wanted to mention to this researcher here that these two articles that were in the Mechanix Illustrated June and July, they were in two months together, 1957. And the first one was titled "Anti-Gravity Power of the Future" by G. Harry Stine, and it mentions several researchers: Bell and Crooks, William Crooks, and Townsend T. Brown. Mentioned several universities that were working on it, major universities, major aircraft aerospace companies, and they were talking about using a condenser. Condenser is the same as a capacitor.
+And I wanted to mention. I called earlier when David Adair was on, and I wanted to mention to this researcher here that these two articles that were in the Mechanix Illustrated June and July, they were in two months together, 1957. And the first one was titled "Anti-Gravity Power of the Future" by G. Harry Stine, and it mentions several researchers: Bell and Crooks, William Crooks, and Townsend T. Brown. Mentioned several universities that were working on it, major universities, major aircraft aerospace companies, and they were talking about using a condenser in connection with this.
 
-[02:45:45] Mark McCandlish:  
-Yeah,
+[02:45:43] Mark McCandlish:  
+A condenser is the same as a capacitor.
+
+[02:45:45] Art Bell:  
+Yeah.
 
 [02:45:45] Caller 15:  
 And it just seems to me like they were. This was basically they had just stumbled upon it maybe at this time in 1957, and then later on they decided to cover it up. Is that a possibility?

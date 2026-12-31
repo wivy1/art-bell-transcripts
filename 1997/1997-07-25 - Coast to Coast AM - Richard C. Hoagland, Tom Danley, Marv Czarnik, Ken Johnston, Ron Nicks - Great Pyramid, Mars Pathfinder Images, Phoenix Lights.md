@@ -2428,8 +2428,14 @@ Yes.
 [02:37:05] Richard C. Hoagland:  
 Lineations, little cubical rooms, the shadows falling, all that regularity,
 
-[02:37:09] Ron Nicks:  
-Scoured off of the right side of that. You know, it just it would be gone if that was older. So that really doesn't fly.
+[02:37:08] Ron Nicks:  
+And the stepped nature, the stepped nature of the-
+
+[02:37:10] Richard C. Hoagland:  
+Would be scoured off.
+
+[02:37:11] Ron Nicks:  
+Of the right side of that. You know, it just it would be gone if that was older. So that really doesn't fly.
 
 [02:37:18] Art Bell:  
 All right, and again, all of this is visible in the raw data.

@@ -170,7 +170,13 @@ Should I fax it to you? I don't have a fax.
 Oh no, I believe you. Sort of.
 
 [00:18:44] Caller 3:  
-I swear to God. Okay. It used to be $14, but it's gone up 6 bucks.
+I swear to God.
+
+[00:18:46] Art Bell:  
+Okay.
+
+[00:18:47] Caller 3:  
+It used to be $14, but it's gone up 6 bucks.
 
 [00:18:52] Art Bell:  
 Well, all right, there you are. So that's your percentage of increase, even though.
@@ -590,10 +596,10 @@ The oil is being extracted from OPEC for a reason.
 Oh yes, we need it.
 
 [00:36:18] Caller 9:  
-No, no, we need it. But yeah, I know we're kind of smart.
+No, no, we need it, but we have our own oil.
 
-[00:36:21] Art Bell:  
-In other words, let's use OPEC's oil up first, and then use our reserves. That right?
+[00:36:20] Art Bell:  
+Yeah, I know. We're doing the smart thing. In other words, let's use OPEC's oil up first, and then use our reserves. That right?
 
 [00:36:26] Caller 9:  
 Well, that's true, but it has a lot to do with other things. I talked to you a couple years ago about secret societies.
@@ -1169,10 +1175,10 @@ Why not?
 Because any, well, first of all, anything that you inflict on anyone is coming back to you. So, why not send love or send something that's positive? Because whatever you send out, it's an absolute law.
 
 [01:05:13] Art Bell:  
-Because there's some very rotten people in the world who deserve probably.
+Because there's some very rotten people in the world who deserve probably mo-
 
-[01:05:18] Ginny Porter:  
-But who are we to play God with anyone?
+[01:05:16] Ginny Porter:  
+Well- But who are we to play God with anyone?
 
 [01:05:22] Art Bell:  
 Well, if we have the power.
@@ -1207,8 +1213,11 @@ Well, a lot of those people are possessed.
 [01:06:33] Art Bell:  
 You think so?
 
-[01:06:33] Ginny Porter:  
-Well, yeah. Oh, definitely. That's the point I'm trying to make. It's not that I'm acknowledging or accepting or any of their behavior at all, or even denying that things should be done as far as putting them in prison or whatever. But the thing is, what I'm saying is there are so many other reasons. Just because the energies are unseen, people just don't understand what's going on in their lives.
+[01:06:33] Diana Burney:  
+Well, yeah.
+
+[01:06:34] Ginny Porter:  
+Oh, definitely. That's the point I'm trying to make. It's not that I'm acknowledging or accepting or any of their behavior at all, or even denying that things should be done as far as putting them in prison or whatever. But the thing is, what I'm saying is there are so many other reasons. Just because the energies are unseen, people just don't understand what's going on in their lives.
 
 [01:06:57] Art Bell:  
 Well, I'm sure there are some possessed people, but there are also there's a group of rotten people. I mean, just bad people. We are not a planet full of warm and fuzzy little creatures.
@@ -1277,7 +1286,7 @@ Uh-huh.
 You know, huge quantity.
 
 [01:09:21] Ginny Porter:  
-We also found that were there were portals there, Art, and a portal for us is like, and for anybody is like, there's a hole that where negative energies can come into the earth plane.
+We also found that there were portals there, Art, and a portal for us is like, and for anybody is like, there's a hole that where negative energies can come into the earth plane.
 
 [01:09:35] Art Bell:  
 Yes.
@@ -1355,10 +1364,10 @@ Well, you know, our perspective is, Art, that people are calling and they're tel
 How do you know that you two are not psychic placebos?
 
 [01:12:18] Diana Burney:  
-What would that be? What's the definition of one of those psychic placebo?
+What would that be? What's the definition of one of those?
 
-[01:12:22] Art Bell:  
-Well, a placebo in medicine is when you give somebody, let's say they've got arthritis. All right, they've got arthritis, and so you give them this arthritis pill, but it's really nothing but a sugar pill or whatever. You know, it doesn't actively do anything. But you know, in a high percentage of the cases, when the people take those pills, oh my God, my arthritis is so much better. I can move my hand now. That sort of thing. There's a high percentage of cure rate, and it's the placebo factor. And so I was wondering how much of what you do is sort of a psychic placebo for people. They think you tell them you've gotten rid of whatever it is, and so by golly they feel that it's gone.
+[01:12:21] Art Bell:  
+A psychic placebo? Well, a placebo in medicine is when you give somebody, let's say they've got arthritis. All right, they've got arthritis, and so you give them this arthritis pill, but it's really nothing but a sugar pill or whatever. You know, it doesn't actively do anything. But you know, in a high percentage of the cases, when the people take those pills, oh my God, my arthritis is so much better. I can move my hand now. That sort of thing. There's a high percentage of cure rate, and it's the placebo factor. And so I was wondering how much of what you do is sort of a psychic placebo for people. They think you tell them you've gotten rid of whatever it is, and so by golly they feel that it's gone.
 
 [01:13:08] Diana Burney:  
 That's an interesting question. I don't think we've ever explored that. But in the thousands of clearings that I've done, I found that I've been able to tell people things that they didn't tell me that were very specific that changed their life. That had nothing to do with their thinking. It was gone because they never shared that information with me in the first place.
@@ -1733,7 +1742,7 @@ No, that's why people seem to be more stressed, like they don't have enough time
 Well, let's see. Then I'm not even doing a five-hour show, am I? It shaves 15 minutes off each hour.
 
 [01:36:56] Diana Burney:  
-Well, it might not be 15 minutes, but it really has shortened because of the increase in the Earth's axis and the in the vibrations.
+Well, it might not be 15 minutes, but it really has shortened because of the increase in the Earth's axis and in the vibrations.
 
 [01:37:08] Art Bell:  
 Is there a difference between your I don't know if I can say this average kind of entity presence and possession, and I'm talking about demonic possession?
@@ -1955,7 +1964,7 @@ I went to Greece, and I got married in Greece. And during the ceremony, someone 
 Well, you found it in Greece.
 
 [01:49:16] Diana Burney:  
-It was an American person, but we were in Greece when I heard about it.
+It was an American person, but we were in Greece when I heard about it. Mm-hmm.
 
 [01:49:22] Art Bell:  
 Found some interesting pizza sauce in France. I mean, that's quite a find in Greece.
@@ -2033,7 +2042,7 @@ And when I got home to the states, I had a lot of gastrointestinal problems, whi
 Really?
 
 [01:51:13] Diana Burney:  
-And I was the boss, and so they started asking me some questions, and then I realized I had an entity, so I had to do a depossession. But I didn't learn this technique till nine months later.
+And I was the boss, and so they started asking me some questions, and then I realized I had an entity, so I had to do a depossession. But I didn't learn this technique till nine months later, so-
 
 [01:51:26] Art Bell:  
 Oh, I know. I've worked for some possessed bosses. I know I have. I mean, it's just like the evil comes out in them all of a sudden, out of nowhere.
@@ -2329,8 +2338,14 @@ Well, thank you.
 [02:04:52] Art Bell:  
 You both have a good night.
 
+[02:04:52] Ginny Porter:  
+Pleasure.
+
+[02:04:53] Art Bell:  
+Take care.
+
 [02:04:53] Diana Burney:  
-Thank you. We've enjoyed it.
+Thank you. We've enjoyed it. Bye.
 
 [02:04:54] Art Bell:  
 Good night. The haunted way. I figures the West Coast would have more, huh? Probably in the grid somewhere. Haunted grid.
@@ -2345,10 +2360,10 @@ Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1
 Morning, everybody. I'm Art Bell, and we're about to head into open lines. Did you hear the news? Top of the hour. More rolling blackouts later today for California. It just continues. The warm weather continues. It's getting warmer. In fact, soon it'll be summertime, and it'll be hot. And you've got to really got to wonder what's going to happen then. All right, we're going to open lines here in a moment. Just a couple of things that I wanted to run by you. Somebody sent this to me, and I thought it was really cute. These are ads that actually have run in newspapers, but ads that should have been proofread. For example, dinner special: turkey $2.35, chicken or beef $2.25, children $2. Dog for sale eats anything and is fond of children. Dog for sale eats anything and is fond of children. We do not tear your clothing with machinery. We do it carefully by hand. Mount Kilimanjaro, the breathtaking backdrop for the Serena Lodge. Swim in the lovely pool while you drink it all in. So simple. Stock up and save, limit one. Used cars. Why go elsewhere to be cheated? Come here first. Wanted. Preparer of food. Must be dependable, like the food business, and be willing to get hands dirty. Semi-annual Christmas sale. Semi-annual Christmas sale. Scientists have now discovered that the purring of cats. This is new, folks. Is a natural healing mechanism that has helped inspire the myth that they have nine lives. Wounded cats, wild and domestic, purr because it helps their bones and organs to heal and grow stronger. Say researchers who have now analyzed the purring of different feline species. This, they say, explains why cats survive falls from high buildings, why they are said to have nine lives. Exposure to similar sound frequencies is known to improve bone density in humans. So, the old myth about cats having nine lives has a foundation to it. The scientists from the Fauna (F-A-U-N-A) Communications Research Institute, North Carolina, found that between 27 and 44 hertz, aha, a measure of the number of cycles per second, was the dominant frequency for a house cat, and 20 to 50 hertz for the puma, ocelot, cheetah, and others. This reinforces studies confirming that exposure to frequencies of 20 to 50 hertz strengthens human bones and helps them to grow. So there's an old wives' tale with an obvious grain of truth in it. Interesting, huh? I thought so. I've always wondered. It still doesn't exactly tell us where the purr comes from. I don't think that science knows about that. Oh, and by the way, for any hams out there, I know a lot of hams listening. I'm a ham, W6OBB. Here's something I thought I'd heard of everything under the sun, but in Green Bay, Wisconsin, the Live Wire Group, an amateur radio organization, recorded the first liquid antenna to liquid antenna contact today. Liquid antennas are a new concept developed on the Live Wire Group and are currently being experimented with by the group's members. A liquid antenna. Some of them are liquid pumpable to resonant lengths. That's really interesting. And by the way, the liquid contains salt, so it's conductive, and I suppose the more salt, the more conductive. But this really is a new thing under the sun. I had never heard of liquid antennas before, but I have now. Makes a person want to try one. Conductive liquid antennas. That is really wild. All right. Anyway, open lines. Whatever you want to talk about is fair game. And let's go east of the Rockies first. You're on the air. Good morning.
 
 [02:11:47] Caller 12 (Rick):  
-Hello, Mr. Bell. Hello.
+Hello, Mr. Bell.
 
-[02:11:49] Art Bell:  
-Where are you?
+[02:11:48] Art Bell:  
+Hello. Where are you?
 
 [02:11:49] Caller 12 (Rick):  
 This is Rick in Lexington, Kentucky.
@@ -2581,8 +2596,8 @@ Well, I guess they could, but still, that there would be a danger.
 [02:18:49] Caller 15:  
 Do you have to fully discharge them before you charge them?
 
-[02:18:51] Art Bell:  
-Yeah. No, these are not that type.
+[02:18:50] Art Bell:  
+Yeah. Yeah. No, these are not that type.
 
 [02:18:54] Caller 15:  
 Oh, then they're lead-acid.
@@ -2591,7 +2606,7 @@ Oh, then they're lead-acid.
 Yeah.
 
 [02:18:55] Caller 15:  
-The L is now available in every chemistry, including your cell phones. Is there a good cell phone or not, lithium ion?
+The L is now available in every chemistry, including your cell phones, if they're a good cell phone or not, lithium ion.
 
 [02:19:03] Art Bell:  
 Oh yeah, lithium ions can drive good and bad cell phones.
@@ -2879,10 +2894,16 @@ Well, yeah, but see, there you are. It's not healthy at all. It's not like eatin
 No, I think they can probably try and use some alternative fuel out of that.
 
 [02:32:58] Art Bell:  
-Try and imagine a raw lima bean covered with chocolate. That's hideous. That's hideous, is right. Doctor Lorraine Day sent me a whole box full of chocolate covered lima beans.
+Try and imagine a raw lima bean covered with chocolate.
+
+[02:33:04] Caller 18:  
+That's hideous.
+
+[02:33:05] Art Bell:  
+That's hideous, is right. Doctor Lorraine Day sent me a whole box full of chocolate covered lima beans.
 
 [02:33:11] Caller 18:  
-Thank you, thoughtful. That girl loves you.
+Ain't she thoughtful? That girl loves you.
 
 [02:33:15] Art Bell:  
 Yeah, I know. All right, sir. Thank you.
@@ -2990,7 +3011,7 @@ Well,
 And June or July, sir. I wasn't on the air in June or July.
 
 [02:35:48] Caller 20:  
-No, no. I think I hit your back.
+No, no. I- thank God you're back.
 
 [02:35:51] Art Bell:  
 I couldn't remember it. Now I know why, because it wasn't me.
@@ -3059,7 +3080,13 @@ Thank you. So few have regard for the rules these days.
 Yeah. Well, I'm a fellow ham, and of course I enjoy that with you sometime when that might be feasible.
 
 [02:39:29] Art Bell:  
-Ten-meter FM, 29.6. Okay. That's where I go.
+Ten-meter FM, 29.6.
+
+[02:39:30] Caller 21 (Dave):  
+Okay.
+
+[02:39:31] Art Bell:  
+That's where I go.
 
 [02:39:32] Caller 21 (Dave):  
 Very great. We'll try to work you sometime. Also, I'm a retired airline pilot.
@@ -3242,13 +3269,13 @@ Yeah, because the things he said. I mean, he didn't even stop to think about the
 Yeah. I agree with you. So either, you know, either on the one hand, he really was giving us information he knew about and was just able to give it. Either that, or he rehearsed like crazy.
 
 [02:46:27] Caller 22 (Don):  
-Right.
+Right. Right.
 
 [02:46:27] Art Bell:  
 One of the two.
 
-[02:46:30] Caller 22 (Don):  
-Just one other quick thing. I know you probably got to go now for-
+[02:46:29] Caller 22 (Don):  
+Okay. Just one other quick thing. I know you probably got to go now for a break.
 
 [02:46:32] Art Bell:  
 Yeah, we've got a break coming.

@@ -1247,10 +1247,22 @@ But, Doctor, the entire contents of a human brain-if that were-and I understand 
 The answer is yes, and there's several reasons why. But there's a mathematical one. Of course, I'm not going to prove theorems on the air, but it's a theorem, it's a fact in mathematics, that both neural systems and fuzzy systems are what we call universal approximators. That is, any curve you could draw that wiggles in any imaginable way, in ways that human beings cannot imagine, these systems can, in theory, always approximate if they have enough neurons or rules. So, in principle, your brain is like a surface with trillions of bumps in it. It's a real complicated mathematical surface. And we can do a real good job of approximating it. Maybe not getting all the bumps in there at first, but eventually we can. So we know in theory we can do that, and we're creeping up on it. First, we do simple surfaces with just a few bumps, but we're getting more bumps all the time as the computer power gets cheaper and cheaper. That's the first question.
 
 [01:01:27] Art Bell:  
-Well, now if you did the all right,
+Well, now if you did the- All right. Doctor-
 
-[01:01:28] Bart Kosko:  
-Here's the real answer. The real answer to your question is your knowledge of self, as the classical philosophers and other thinkers have known for years, is an illusion, and we can sustain that illusion of all those signals flowing into you from your skin and from outside of you.
+[01:01:29] Bart Kosko:  
+But here's the real answer, Art.
+
+[01:01:30] Art Bell:  
+Oh-
+
+[01:01:30] Bart Kosko:  
+The real answer to your question-
+
+[01:01:32] Art Bell:  
+Yes.
+
+[01:01:32] Bart Kosko:  
+is your knowledge of self, as the classical philosophers and other thinkers have known for years, is an illusion, and we can sustain that illusion of all those signals flowing into you from your skin and from outside of you.
 
 [01:01:44] Art Bell:  
 Doctor, doctor, we're at the bottom of the hour. Hold on, we'll be right back. Professor Kosko is my guest. I'm Art Bell.
@@ -1382,10 +1394,10 @@ If you create something of that sort, why would it not imagine us as simply a bu
 This is a classic concern. If we have the big mega supercomputer chewing away, and we're nothing like a dog with some speeded up thoughts that doesn't have anything really intelligent to say to them, I guess that's possible.
 
 [01:14:40] Art Bell:  
-Well, according to what you're saying,
+Precisely. Well, according to what you're saying, it is.
 
 [01:14:42] Bart Kosko:  
-It is. I think you will be that power. You will have that expansion of thought, and we'll get there a step at a time, a chip at a time. But you did touch on something else, though-the idea that we are watching more TV. We are. What is that really? That's just signal processing. We love to bombard our sense receptors, our skin and our eyes and other things, with as much and as rich a stimuli as we can get. I think that trend is going to continue in ways that we really can't anticipate. This is truly the tip of the iceberg. I think it'll be a lot of fun.
+But I think that you will be that power. You will have that expansion of thought, and we'll get there a step at a time, a chip at a time. But you did touch on something else, though-the idea that we are watching more TV. We are. What is that really? That's just signal processing. We love to bombard our sense receptors, our skin and our eyes and other things, with as much and as rich a stimuli as we can get. I think that trend is going to continue in ways that we really can't anticipate. This is truly the tip of the iceberg. I think it'll be a lot of fun.
 
 [01:15:11] Art Bell:  
 Well, one can imagine living all kinds of scenarios underground, tapes going around, or chips, or whatever they would be. I mean, I'm sure you can imagine all the permutations that would be possible, right?
@@ -1865,13 +1877,19 @@ It's a good question, but and it brings up the real problem with uploading to a 
 Yes.
 
 [01:49:28] Bart Kosko:  
-But the energy costs as chips get smaller and more efficient are smaller and smaller themselves. If we play this out, how could we be in a chip and have indefinite time spans? Well, first point, time in a chip is thousands, millions of times, maybe billions of times faster than what we call neural time, this slow time. Your sense of time is very subjective. Again, one minute of our time right now can easily be 100 years plus on chip time, even with nano processors that are under design. So you can get a lot of that. Ultimately, you could always get energy sucked out of a star or black hole somewhere. But it does raise the more serious question with our system of government evolved out of tribal warfare and such that one of the real problems with anything like this, of not just a full upload but even a partial implant, is the control of the government? Do you want the Supreme Court finding a quote compelling governmental interest and having access to your chip? What about evil thoughts? Or they'll give new meaning to the notion of a hate crime if they can simply get a subpoena and downplay your replay your thoughts.
+But the energy costs as chips get smaller and more efficient are smaller and smaller themselves. If we play this out, how could we be in a chip and have indefinite time spans? Well, first point, time in a chip is thousands, millions of times, maybe billions of times faster than what we call neural time, this slow time. Your sense of time is very subjective. Again, one minute of our time right now can easily be 100 years plus on chip time, even with nano processors that are under design. So you can get a lot of that. Ultimately, you could always get energy sucked out of a star or black hole somewhere. But it does raise the more serious question with our system of government evolved out of tribal warfare and such that one of the real problems with anything like this, of not just a full upload but even a partial implant, is the control of the government? Do you want the Supreme Court finding a quote compelling governmental interest and having access to your chip? What about evil thoughts? Or they'll give new meaning to the notion of a hate crime if they can simply-
+
+[01:50:27] Art Bell:  
+Well-
+
+[01:50:27] Bart Kosko:  
+get a subpoena and downplay your- replay your thoughts.
 
 [01:50:30] Art Bell:  
-Yeah, but information ultimately is power, and you know our government will be first in line doing all this because the super mind can sure create the super weapon, can't it?
+Well, yeah, but information ultimately is power, and you know our government will be first in line doing all this because the super mind can sure create the super weapon, can't it?
 
 [01:50:41] Bart Kosko:  
-It can do that, and this really raises the deeper question: Art, if we start all going to our own little heaven in a chip, each man or woman or saying a king unto his own castle or bubble, we don't really need governments anymore. This is something a government.
+It can do that, and this really raises the deeper question: Art, if we start all going to our own little heaven in a chip, each man or woman or thing a king unto his own castle or bubble, we don't really need governments anymore. This is something a government.
 
 [01:50:55] Art Bell:  
 Oh, see, now that will really bother them. I guarantee you.
@@ -1946,7 +1964,19 @@ So in other words, we're-
 Adaptable.
 
 [01:56:55] Art Bell:  
-Now we sit at a computer. Oops, there is the blue screen of death. Oh, we try to reboot. Oh, it won't boot. Oh, it says there's not even a hard drive there. You put your head in your hands. That's death. All right, and you're imagining that before that moment we simply copied the hard drive, and so we- the software, yes.
+Now we sit at a computer. Oops, there is the blue screen of death. Oh, we try to reboot. Oh, it won't boot. Oh, it says there's not even a hard drive there. You put your head in your hands. That's death. All right, and you're imagining that before that moment we simply copied the hard drive, and so we-
+
+[01:57:15] Bart Kosko:  
+Software. The software.
+
+[01:57:16] Art Bell:  
+The software.
+
+[01:57:17] Bart Kosko:  
+Ideally.
+
+[01:57:17] Art Bell:  
+The software, yes. The-
 
 [01:57:19] Bart Kosko:  
 We're freezing the hard drive that has the software.
@@ -2405,7 +2435,13 @@ So you think there would be a lot of foxhole Buddhists?
 Absolutely,
 
 [02:25:51] Art Bell:  
-Professor. Hold on. We're at the bottom of the hour, so we'll be right back. My guest is Professor Bart Kosko. His book is Heaven in a Chip. And before I forget about it, as we come back from the break, we're going to tell you exactly how to get this book and any others that he has written, but particularly Heaven in a Chip. Sounds to me like you ought to be doing some reading on this subject because, well, because it sounds inevitable, doesn't it? This is Coast to Coast AM.
+Professor, hold on. We're at the-
+
+[02:25:53] Bart Kosko:  
+There are now.
+
+[02:25:54] Art Bell:  
+We're at the bottom of the hour, so we'll be right back. My guest is Professor Bart Kosko. His book is Heaven in a Chip. And before I forget about it, as we come back from the break, we're going to tell you exactly how to get this book and any others that he has written, but particularly Heaven in a Chip. Sounds to me like you ought to be doing some reading on this subject because, well, because it sounds inevitable, doesn't it? This is Coast to Coast AM.
 
 [02:28:04] Art Bell:  
 My guest is Professor Bart Kosko, and we're talking about his book Heaven in a Chip. That's right, Heaven in a Chip. Whether or not it's heaven depends, I guess, on your perspective. Though none of us have yet tried it, we know it's coming. We'll be right back.

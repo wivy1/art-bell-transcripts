@@ -1043,7 +1043,7 @@ Well, there were medical side effects. The child teleportees in adulthood have d
 All right.
 
 [02:04:35] Andrew D. Basiago:  
-Others have not been so lucky. Adults who were teleporting in that era, including my father, developed heart valve defects because their tissues were denser, and the vibrational effects within the vortical tunnel. It was believed fused their-
+Others have not been so lucky. Adults who were teleporting in that era, including my father, developed heart valve defects because their tissues were denser, and the vibrational effects within the vortal tunnel, it was believed, fused their-
 
 [02:04:51] Art Bell:  
 So there are dangers. There are dangers.

@@ -998,7 +998,7 @@ It's ready to fall in half. So,
 Okay. Well, let me answer your question for you.
 
 [01:20:15] Art Bell:  
-We showed a lot of websites. All right, yes, please.
+We've killed a lot of websites. All right, yes, please.
 
 [01:20:17] Michael Horn:  
 And this is what, as I mentioned earlier, what first really caught my attention, that was clear in those contact notes, despite the fact that the Swiss German to English translations were difficult, was that they were very specific about things. So I'll lay out a few specific things.

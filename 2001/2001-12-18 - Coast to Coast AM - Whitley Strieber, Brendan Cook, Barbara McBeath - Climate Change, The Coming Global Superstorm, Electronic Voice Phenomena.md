@@ -624,10 +624,16 @@ And that's to me what some of your recordings have sort of shown.
 Mm-hmm. I don't see why death would alter our personalities when our consciousness continues.
 
 [00:53:39] Art Bell:  
-So there's you know all manner of spirit on the other side. I guess angry people, greedy people, people with avarice. Is there avarice on the other side? There's jealousy on the other side. There's hatred. Probably guys looking at their wives getting remarried, going nuts over the yes,
+So there's you know all manner of spirit on the other side. I guess angry people, greedy people, people with avarice. Is there avarice on the other side? There's jealousy on the other side. There's-
+
+[00:53:56] Barbara McBeath:  
+Hatred.
+
+[00:53:56] Art Bell:  
+Probably guys looking at their wives getting remarried, going nuts over on the other side.
 
 [00:54:01] Barbara McBeath:  
-It just continues on.
+Yes. It just continues on.
 
 [00:54:04] Art Bell:  
 You know, on and on, yes, on and on, indeed. Have you ever had before we get into these? Have you ever had communication from a spirit which you thought was at a different or in a different place, a different realm? There are many who feel that only one level above us can communicate back to us, but that not other higher levels.
@@ -816,7 +822,13 @@ Oh, no. I'm afraid what happened is I clicked on it, and I got something that sa
 Yeah, our- ever since we were scheduled to come on your show, our site's been going a little weird.
 
 [01:06:21] Art Bell:  
-Yeah, we've done that. We probably do that to a lot of sites. Hundreds of sites over the years. This and this is no exception. This page must have been abducted by aliens. God. All right, let's go to the EVP. Anyway, here you were in the cemetery.
+Yeah, we've done that. We probably do that to a lot of sites. Hundreds of sites over the years. This page-
+
+[01:06:31] Barbara McBeath:  
+And this is no exception.
+
+[01:06:33] Art Bell:  
+This page must have been abducted by aliens. God. All right, let's go to the EVP. Anyway, here you were in the cemetery.
 
 [01:06:39] Brendan Cook:  
 All right. Well, what had happened? We had just witnessed this ghost light, and it was starting to move away from the group, and Barbara says, "Parker, don't leave." This was our little nickname for this light was Parker because of a.
@@ -831,7 +843,16 @@ Oh, wait a minute! The gravestone said Parker.
 Yes.
 
 [01:07:07] Art Bell:  
-And so you obviously then called it obviously Parker. Right. Yeah. What kind of light was this, please? I mean, was it a like an orb? Was it a softer light? And how did it manifest?
+And so you obviously then called it obviously Parker.
+
+[01:07:11] Barbara McBeath:  
+Right.
+
+[01:07:11] Brendan Cook:  
+Yes.
+
+[01:07:11] Art Bell:  
+What kind of light was this, please? I mean, was it a like an orb? Was it a softer light? And how did it manifest?
 
 [01:07:19] Brendan Cook:  
 Yeah, it was almost kind of a fluorescent globular light.
@@ -840,13 +861,19 @@ Yeah, it was almost kind of a fluorescent globular light.
 It started out quite large, and as it had come down the road closer to us, it got about the size of your thumbnail. It stayed that size. It was very intense when it came between me and Brendan. It was very bright, bright white. With I also noticed it would almost have like an electrical charge where it had orange and blue in it. It would blink out and come back on.
 
 [01:07:50] Art Bell:  
-Sounds electromagnetic to me. Okay. Does so. You said Parker, don't leave.
+Sounds electromagnetic to me. Okay.
+
+[01:07:53] Brendan Cook:  
+It does.
+
+[01:07:53] Art Bell:  
+So you said, "Parker, don't leave"?
 
 [01:07:55] Brendan Cook:  
-Yeah, on this clip, you're going to hear Barbara say, "Parker, don't leave," and then directly after, you'll hear a voice say, "I'm not far. I'm not far."
+Yeah, on this clip, you're going to hear Barbara say, "Parker, don't leave," and then directly after, you'll hear a voice say, "I'm not far."
 
-[01:08:04] Art Bell:  
-All right, here we go. Take a listen to this, folks.
+[01:08:03] Art Bell:  
+"I'm not far." All right, here we go. Take a listen to this, folks.
 
 [01:08:07] Barbara McBeath (recording):  
 Parker, don't leave.
@@ -858,10 +885,13 @@ You know, all right. It does say I'm not far, but the way it says it would lead 
 Exactly. That's one of the first things I told Barbara when we were thinking about using this voice for the show that I believed it either had an accent or it was nasally congested.
 
 [01:08:39] Art Bell:  
-Yeah, I'm not far.
+Yeah, "I'm not far." That definitely says "I'm not far." Listen, folks.
 
-[01:08:40] Art Bell:  
-That definitely says I'm not far. Listen for us. That is too weird, really too weird, and in a cemetery at that. Aren't you guys even a little bit creeped out going to cemeteries, particularly at night? I mean, I did that a few times. Probably most kids have done it, you know, sort of gone into a cemetery at night and creep yourself out. But going in, knowing what you guys know, having received what you've received in the past, knowing what you were there for, isn't that creepy?
+[01:08:42] Barbara McBeath (recording):  
+Parker, don't leave.
+
+[01:08:51] Art Bell:  
+That is too weird, really too weird, and in a cemetery at that. Aren't you guys even a little bit creeped out going to cemeteries, particularly at night? I mean, I did that a few times. Probably most kids have done it, you know, sort of gone into a cemetery at night and creep yourself out. But going in, knowing what you guys know, having received what you've received in the past, knowing what you were there for, isn't that creepy?
 
 [01:09:21] Barbara McBeath:  
 The only thing that creeps me out is if there might be an actual person in there that I'm not aware of.
@@ -894,13 +924,25 @@ Came out of nowhere.
 Here it is. Really, really, really, really, indeed. All right, now I've got to ask this again. You've said to me many times that cemeteries are not necessarily the best places to get voices, you know, that they can occur anywhere.
 
 [01:10:32] Barbara McBeath:  
-That's correct, and not every cemetery yields voices.
+That's correct.
+
+[01:10:33] Art Bell:  
+But-
+
+[01:10:33] Barbara McBeath:  
+And not every cemetery-
+
+[01:10:36] Art Bell:  
+Yields EVP.
+
+[01:10:37] Barbara McBeath:  
+Yields voices.
 
 [01:10:38] Art Bell:  
-Fine, all fine.
+Fine, all fine. Nevertheless, I would say-
 
-[01:10:40] Barbara McBeath:  
-Nevertheless, I would say there are some that are real active.
+[01:10:42] Barbara McBeath:  
+But there are some that are real active.
 
 [01:10:43] Art Bell:  
 I would say though that the majority of the EVPs you've submitted, short the ones in the prison which were incredible, have come from cemeteries. How come?
@@ -1164,7 +1206,10 @@ Right.
 And it was one of the first times that we had used it, and she recorded this voice. It's a kind of a gruff man's voice, and it says, it sounds like it says, that's weird as hell.
 
 [01:26:51] Art Bell:  
-That's weird as hell, huh? All right, let's find out. Is weird as hell. That's weird as hell. Now let's think about that statement for a moment. If that came from the other side, you would think that problems and things to wonder about, you know, once you're dead, those questions would all be answered. And over on the other side, you wouldn't. On this side, there's lots of reason all the time to say that's weird as hell. But over on the other side, you think they've got the same dilemmas going on on a day-to-day basis?
+That's weird as hell, huh? All right, let's find out.
+
+[01:27:03] Art Bell:  
+That is weird as hell. That's weird as hell. Now let's think about that statement for a moment. If that came from the other side, you would think that problems and things to wonder about, you know, once you're dead, those questions would all be answered. And over on the other side, you wouldn't. On this side, there's lots of reason all the time to say that's weird as hell. But over on the other side, you think they've got the same dilemmas going on on a day-to-day basis?
 
 [01:27:38] Brendan Cook:  
 Well, you know, really, I think he could have been referring to us. Maybe at the fact we were even looking for them.
@@ -1731,10 +1776,16 @@ And how they sound like this, and how they appear to be responsive more times th
 That's true. And you know, we get emails like this all the time, just because of the nature of what we're doing. And really, all we can tell people is if they question it, to try it for themselves. I mean, that's really the only thing we can say.
 
 [01:58:12] Art Bell:  
-How many people write you guys and are angry and don't like what you're doing and think you're tampering, you know, in areas that will bring you misfortune or a haunting or bad will of some sort. In other words, they're very unhappy with your doing this, you know.
+How many people write you guys and are angry and don't like what you're doing and think you're tampering, you know, in areas that will bring you misfortune or a haunting or bad will of some sort. In other words, they're very unhappy with your doing this.
 
 [01:58:31] Brendan Cook:  
-Surprisingly, very few. Really, really. I can come to remember probably four emails that were like that. Other than that, everything's been pretty much positive. I mean, we do get the emails of people saying, "Oh, this is bull," and this is you know not true, and you guys are faking this. And we tell them, you know, for one, what reason do we have to fake this? I mean, what do we actually gain by faking anything?
+You know, surprisingly, very few.
+
+[01:58:34] Art Bell:  
+Really? Really?
+
+[01:58:35] Brendan Cook:  
+I can come to remember probably four emails that were like that. Other than that, everything's been pretty much positive. I mean, we do get the emails of people saying, "Oh, this is bull," and this is you know not true, and you guys are faking this. And we tell them, you know, for one, what reason do we have to fake this? I mean, what do we actually gain by faking anything?
 
 [01:59:00] Art Bell:  
 Actually, I don't think you have anything to gain by anything you're doing.

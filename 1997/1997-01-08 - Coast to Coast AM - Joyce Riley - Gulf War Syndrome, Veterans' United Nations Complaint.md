@@ -5,7 +5,7 @@
 **Topics:** Gulf War Syndrome, Veterans' United Nations Complaint  
 
 [00:00:28] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening, good morning, as the case may be, across this great land and beyond. Really, from the Hawaiian and East Asian island chains eastward to the U.S. Virgin Islands in the Caribbean, South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Great to be here.
+From the high desert and the Great American Southwest, I bid you all good evening, good morning, as the case may be, across this great land and beyond. Really, from the Hawaiian and Tahitian island chains eastward to the U.S. Virgin Islands in the Caribbean, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Great to be here.
 
 And again, this morning, we're going to take a look, along with a couple of other things, at what's going on with the Gulf War Syndrome. One day, there's justification for all the complaints. The next day, the government says it's all in their head, stress. So Joyce Riley is back with new information. She'll tell you all about it. All of that coming up.
 
@@ -81,7 +81,7 @@ Well, when you see a rash over their entire body with welts with open sores, it'
 Yes.
 
 [00:15:14] Joyce Riley:  
-You know, we're talking about, and let's be honest, I'm talking about a confidential, not for release study from the Veterans Administration that shows there's been a 600% increase in the tumor rates in the active duty military from '91 to '94. Now, those people didn't think up those brain tumors. We're talking about brain cancer now that is found at such a high percentage in the U.S. pop in the military population. In fact, the figures show that about four to six per hundred thousand would be the norm. Four to six cases per hundred thousand of brain cancer in the active duty military. Men from ages 24 to 30, we're finding 30 to 40 cases of brain cancer. Now we're talking about real problems. But you see, this information, which was presented to the Congress, you didn't hear about in that survey. You're not hearing the information. This is nothing but an absolute whitewash.
+You know, we're talking about, Art, and let's be honest, I'm talking about a confidential, not for release study from the Veterans Administration that shows there's been a 600% increase in the tumor rates in the active duty military from '91 to '94. Now, those people didn't think up those brain tumors. We're talking about brain cancer now that is found at such a high percentage in the U.S. pop in the military population. In fact, the figures show that about four to six per hundred thousand would be the norm. Four to six cases per hundred thousand of brain cancer in the active duty military. Men from ages 24 to 30, we're finding 30 to 40 cases of brain cancer. Now we're talking about real problems. But you see, this information, which was presented to the Congress, you didn't hear about in that survey. You're not hearing the information. This is nothing but an absolute whitewash.
 
 [00:16:12] Art Bell:  
 Well, that's very solid statistical medical information. Why is it not being dealt with?
@@ -121,10 +121,10 @@ Sure, sure.
 [00:18:19] Joyce Riley:  
 I was willing to die for this country, and they wanted me to make life and death decisions over there. And when I come back here and tell them my lymph nodes are swollen and I have this horrible pain in my back or my my whatever, they don't believe me on that. Why would they ask me to do things that required levels of national security, but they won't even believe me when I tell they I tell them I can't walk, and they give them some weak excuse. This is what I've actually heard: is that this one young man was told we did a psych eval on you and we found out you're really a latent homosexual. And if you would just admit it, you could walk. Well, the wife of that man went for the doctor's jugular. She was so mad, and she said, "How dare you say that to my husband, who was willing to die for this country?"
 
-Now, this is where we get into the kind of most demoralizing treatment that we could ever give our military. I've heard from SEAL teams, Navy SEAL teams, and we're talking about some guys that are upset. First of all, they weren't told the risks and where they were going. Secondly, they weren't told afterwards what they'd been exposed to. Thirdly, they bring them back here, tell them their problem is really they need Prozac, and you've got some of the finest of the finest here, who are being labeled mental cases. How we can do this in this country, and how they can get away with it, is the real problem. Let me tell.
+Now, this is where we get into the kind of most demoralizing treatment that we could ever give our military. I've heard from SEAL teams, Navy SEAL teams, and we're talking about some guys that are upset. First of all, they weren't told the risks and where they were going. Secondly, they weren't told afterwards what they'd been exposed to. Thirdly, they bring them back here, tell them their problem is really they need Prozac, and you've got some of the finest of the finest here, who are being labeled mental cases. How we can do this in this country, and how they can get away with it, is the real problem. We-
 
 [00:19:46] Art Bell:  
-All right, Joyce, we're going to pause here at the bottom of the hour, and we'll be right back. I was a medic in the Air Force. I worked with Air Force doctors. They're a weird bunch, but it brings up a pretty good question. In other words, I can understand the possibility of cover-up at the top, and I mean the top of the military, the top of our political system. All of that might make sense. Not hard to believe in, but military doctors-how could they be part of it? And wouldn't they have to be? We'll be right back.
+Let me tell- All right, Joyce, we're going to pause here at the bottom of the hour, and we'll be right back. I was a medic in the Air Force. I worked with Air Force doctors. They're a weird bunch, but it brings up a pretty good question. In other words, I can understand the possibility of cover-up at the top, and I mean the top of the military, the top of our political system. All of that might make sense. Not hard to believe in, but military doctors-how could they be part of it? And wouldn't they have to be? We'll be right back.
 
 [00:21:47] Art Bell:  
 All right, Joyce Riley is my guest, and we have new information for you, and we're going to get to that shortly. Rather than just rehashing what we have already done, important as that may be.
@@ -204,7 +204,7 @@ By itself, Mycoplasma incognitus, what does it do? What does it produce? And I g
 Well, it is a good transfer mechanism, and by that I mean you can add other things to it. Now, what it does to you or I, if we get it, is primarily you may have heard of Mycoplasma pneumonia. That's probably the thing that we hear most about, and that's treated with erythromycin or doxycycline. So the pneumonia is, and I had that when I came back from the Gulf War. Many of the Gulf War veterans have had Mycoplasma pneumonia. It's not that common, but a lot of people do get it. We're seeing, of course, huge numbers in the Gulf War veterans.
 
 [00:34:28] Art Bell:  
-All right. Now, said then that they found 40% of the AIDS virus or the genetic structure of the AIDS virus.
+All right. Now, you said then that they found 40% of the AIDS virus or the genetic structure of the AIDS virus.
 
 [00:34:41] Joyce Riley:  
 Well, it is the HIV envelope gene, the envelope gene surrounding the AIDS virus. So it does not give you AIDS. Obviously, it is not the complete AIDS virus. And to be any more specific than that, I'd have to refer you to them because it's really not my area of expertise.
@@ -343,7 +343,7 @@ Well, then there only can be one word: liability. That's it. I mean, they've got
 [00:51:01] Joyce Riley:  
 Well, we're talking now in the realm of war crimes. We are talking about intentional neglect and criminal intent here, and one of the things that we are interested in pursuing right now is getting evidence and information regarding those that were ordered to destruct the medical records, to destroy the medical records. Those that were ordered to do so or that participated in it. We need that information.
 
-We know it's gone on. We know attorneys were arrested for it. But this is forgery of records. Gets into a whole criminal violation in and of itself. Whether you consider failure to treat or not, that's one issue. But destroying medical records, and we know that about 60% of the medical records have either been are either missing or they have been sanitized. So now you've destroyed people's health, you've denied them treatment, you've destroyed their medical records. There is a lot of criminal involvement in this. I'm sorry.
+We know it's gone on. We know attorneys were arrested for it. But this is forgery of records. Gets into a whole criminal violation in and of itself. Whether you consider failure to treat or not, that's one issue. But destroying medical records, and we know that about 60% of the medical records have either been are either missing or they have been sanitized. So now you've destroyed people's health, you've denied them treatment, you've destroyed their medical records. There is a lot of criminal involvement in this. I'm sorry, but there is.
 
 [00:52:00] Art Bell:  
 In the theater of war, on the battlefield, how would microplasma incognitus be dispersed?
@@ -554,6 +554,9 @@ Hi. Yeah, I was just wanting to bring up there. I was in the Marine Corps back i
 [01:15:45] Art Bell:  
 Sounds to me like Joyce should be interviewing you.
 
+[01:15:49] Caller 1:  
+Yeah.
+
 [01:15:49] Joyce Riley:  
 I'd sure like to talk to you, please.
 
@@ -564,7 +567,7 @@ Yeah, well, I'm here in Houston by coincidence.
 Oh, wonderful, wonderful.
 
 [01:15:54] Caller 1:  
-If you got a number, if you could put it out at the end of the show or something.
+Yeah. If you got a number, if you could put it out at the end of the show or something.
 
 [01:15:57] Joyce Riley:  
 Sure, let me give it right now.
@@ -963,7 +966,7 @@ I think it's the greatest thing there is, really.
 It is different.
 
 [01:38:23] Caller 9:  
-Yeah, and it covers so many things. What I'd like to talk about right now is I was watching the show on CNN, and Janet Reno and all her lackeys was there, and they were talking real bad about the government crackdown on California and Arizona.
+Yeah, and it covers so many things. What I'd like to talk about right now is I was watching the show on CNN, and Janet Reno and all her lackeys was there, and they were talking real bad about the government breakdown on California and Arizona.
 
 [01:38:45] Art Bell:  
 Oh yes.
@@ -993,10 +996,22 @@ I wanted to make some comments. Is this Art Bell?
 Yes.
 
 [01:40:28] Caller 10:  
-Okay, Art. And first of all, there is a very big difference between Bush and Clinton. First of all, I want to take everybody back to about 1989, 1990. First of all, we realized metaphysically and spiritually. Now, I need everyone to get up on a little bit higher level that there was this unequilibrium balance in the life universe. We realized the line no longer ran through the earth through the 12 and the 6; it had backslid. Then, because of man's pollution, and I just felt like personally, my self-defense mechanisms went off as an international spiritual visionary. All right, fine. That-
+Okay, Art. And first of all, there is a very big difference between Bush and Clinton. First of all, I want to take everybody back to about 1989, 1990. First of all, we realized metaphysically and spiritually. Now, I need everyone to get up on a little bit higher level that there was this unequilibrium balance in the life universe. We realized the line no longer ran through the earth through the 12 and the 6; it had backslid. Then, because of man's pollution, and I just felt like personally, my self-defense mechanisms went off as an international spiritual visionary.
+
+[01:41:06] Art Bell:  
+All right, fine.
+
+[01:41:06] Caller 10:  
+That-
 
 [01:41:07] Art Bell:  
-Sir, hold it. What? What are the differences between George Bush and Bill Clinton?
+Sir, hold it.
+
+[01:41:08] Caller 10:  
+What?
+
+[01:41:09] Art Bell:  
+What are the differences between George Bush and Bill Clinton?
 
 [01:41:12] Caller 10:  
 Well, we were going too fast. We were overlooking one of the most important things of all existence of life, that there was this crack in the earth, this unequilibrium balance.
@@ -1043,11 +1058,20 @@ I just received a call, and I'm thrilled you're on the air out here now. I've be
 [01:44:53] Art Bell:  
 That's right. And I reviewed that with Joyce earlier in the day.
 
+[01:44:58] Caller 11 (Ann):  
+Uh-huh.
+
 [01:44:58] Art Bell:  
-Huh. This is information being developed by an attorney, not by Joyce. And I am in the process of- as I made some calls today, instead of having Joyce present the material, I think the attorney filing the case would be the appropriate presentation. So that's what I am proceeding with.
+This is information being developed by an attorney, not by Joyce. And I am in the process of- as I made some calls today, instead of having Joyce present the material, I think the attorney filing the case would be the appropriate presentation. So that's what I am proceeding with.
 
 [01:45:19] Caller 11 (Ann):  
-Okay. Well, thanks, love. Stay on the air. We need you. Okay. Okay.
+Okay. Well, thanks, love. Stay on the air. We need you.
+
+[01:45:21] Art Bell:  
+Okay.
+
+[01:45:21] Caller 11 (Ann):  
+Okay.
 
 [01:45:22] Art Bell:  
 Thank you, Chicago. West of the Rockies, you're on the air. Hi.
@@ -1116,7 +1140,7 @@ I'd like to just comment that if you look around the military, the only people y
 I'm not sure.
 
 [01:49:23] Caller 13 (Tom):  
-That's the scary thing. It's the same people that they're stepping on are the people that they're going to expect to, you know cover them when the shooting starts if it does start I hate to see an armed revolution in this country
+That's the scary thing. It's the same people that they're stepping on are the people that they're going to expect to, you know cover them when the shooting starts if it does start I hate to see an armed revolution in this country, but-
 
 [01:49:35] Art Bell:  
 I would hate to see that myself and I don't rule out that possibility it unfortunately does not take that many revolutions don't take many very, very small percentage of the people so it could happen it would be an awful thing truly it would be an awful thing and the militia problems have for a time now been relatively quiet and I hope it stays that way because that is the one thing sure to rip us apart very, very quickly. First-time caller line, you're on the air.
@@ -1571,7 +1595,7 @@ I just got it. I'll tell you what they say: seven days ground. I had it three da
 Three days.
 
 [02:08:30] Caller 20 (Brian):  
-I want to thank C. Crane for that. Pretty powerful stuff you got on the radio tonight. Disturbing, torment. I mean, just you know, I mean, it's earth-shaking.
+I want to thank C. Crane for that. Pretty powerful stuff you got on the radio tonight. Disturbing, tremen- I mean, just you know, I mean, it's earth-shaking.
 
 [02:08:44] Art Bell:  
 Yes.
@@ -2276,7 +2300,13 @@ And they also said they did it on the subways of the bigger cities too.
 Wouldn't surprise me.
 
 [02:40:38] Caller 32:  
-My cat's here, climbing all over me. He also sent me something here from the Congressional Library. It's called "Clouds of Secrecy." Yes, the Army germ warfare tests,
+My cat's here, climbing all over me. He also sent me something here from the Congressional Library. It's called "Clouds of Secrecy."
+
+[02:40:47] Art Bell:  
+Yes.
+
+[02:40:47] Caller 32:  
+The Army germ warfare tests,
 
 [02:40:49] Art Bell:  
 Right,

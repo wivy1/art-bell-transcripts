@@ -350,7 +350,7 @@ Oh, okay. You want that one?
 Yes, I do.
 
 [00:34:54] David John Oates:  
-Yeah, sure. Okay, we'll just get that up. And yeah, the deal was I was chasing her around the room with the tape player, and she suddenly reached out for it and she saw it and reached out to grab it. Classic baby sound backwards. She says, "What's that?" Very clear.
+Yeah. Yep, sure. Okay, we'll just get that up. And yeah, the deal was I was chasing her around the room with the tape player, and she suddenly reached out for it and she saw it and reached out to grab it. Classic baby sound backwards. She says, "What's that?" Very clear.
 
 [00:35:20] Art Bell:  
 What's that?
@@ -1010,7 +1010,13 @@ These are harder for the audience, right?
 And I don't play those ones on the air usually. Victor's got a few of those that actually do make sense. I'm going to play a couple of those when I get to him. And those ones I tend not to play because they get a bit obscure, but it's really the convincer for me about this whole technology. Quite frankly, is that the reversals relate directly to what's being spoken forward, and that is so in practically every case. There are the exceptions, as I said, but they are rare exceptions.
 
 [01:15:23] Art Bell:  
-All right, if you don't mind, key up the last one you did again. It's so significant, David. There is life. Oh, okay. Give it to me forward and reverse, please.
+All right, if you don't mind, key up the last one you did again. It's so significant, David. There is life.
+
+[01:15:31] David John Oates:  
+Oh, okay.
+
+[01:15:32] Art Bell:  
+Give it to me forward and reverse, please.
 
 [01:15:34] David John Oates:  
 Okay, I just need to pull it up again.
@@ -1022,10 +1028,10 @@ I know, I'm throwing you for a loop.
 No, that's fine. No, that's fine.
 
 [01:15:39] Art Bell:  
-But I realize how important that one is. Yeah.
+But I realize how important that one is.
 
-[01:15:42] David John Oates:  
-Okay, here's the reversal. Life, and again, there is. And do you actually hear the one after? The one I play after this one. Mysterious life. Okay.
+[01:15:41] David John Oates:  
+Yeah. Okay, here's the reversal. Life, and again, there is. And do you actually hear the one after? The one I play after this one. Mysterious life. Okay.
 
 [01:15:53] Art Bell:  
 Ah, that one is so important, David.

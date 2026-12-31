@@ -203,13 +203,19 @@ You know, let me think about that. Do I believe that? You know, I wouldn't make 
 Oh yeah, I think it's really building the undercurrents and you know the media, the television. It's really in our collective unconscious now. I think.
 
 [00:17:37] Art Bell:  
-That's true. I so I don't know anything else to say. I'm sorry. That's it. I can't give you a prediction. I'm not a prophet. Would I like it? I would love it. I really would love it if we could contact. Even if we could just contact another civilization. Forget the spaceships landing for a moment and aliens here, whether that is or is not. Simply contact with another civilization would be really cool to know about while I'm still on this Earth. How do you feel about that? Even if it was light years away, Jodie Foster like received. You know, the radio telescopes suddenly begin getting a signal from somewhere out there. Wildcard line, you're on the air.
+That's true. I so I don't know anything else to say. I'm sorry. That's it. I can't give you a prediction. I'm not a prophet. Would I like it? I would love it. I really would love it if we could contact. Even if we could just contact another civilization. Forget the spaceships landing for a moment and aliens here, whether that is or is not. Simply contact with another civilization would be really cool to know about while I'm still on this Earth. How do you feel about that? Even if it was light years away, Jodie Foster like received. You know, the radio telescopes suddenly begin getting a signal from somewhere out there. Wildcard line, you're on the air. Hi.
 
-[00:18:25] Caller 5:  
-Hi. Right now.
+[00:18:26] Caller 5:  
+Right now?
 
 [00:18:27] Art Bell:  
-Yes, on the air now. Turn your radio off first. Off. Okay, fire away.
+Yes, on the air now. Turn your radio off first.
+
+[00:18:29] Caller 5:  
+Off.
+
+[00:18:30] Art Bell:  
+Okay, fire away.
 
 [00:18:32] Caller 5:  
 I was just wondering. You keep lately you've been mentioning about the pictures from Mars.
@@ -344,16 +350,16 @@ You didn't bet anything?
 No, no. Actually, I'm not even a football fan, so I-
 
 [00:24:52] Art Bell:  
-You're not.
+You're not?
 
 [00:24:52] Caller 6:  
-I watch bits and pieces of it because there wasn't much else on, and I missed the unveiling of Janet's-
+I just- I watch bits and pieces of it because there wasn't much else on, and I missed the unveiling of Janet's breast.
 
 [00:25:02] Art Bell:  
-Yes,
+Ah, yes.
 
 [00:25:04] Caller 6:  
-But I did.
+But I did get-
 
 [00:25:04] Art Bell:  
 You missed that altogether?
@@ -671,7 +677,7 @@ He said, "Man, you better keep your mouth shut."
 And so, here you are on a national talk radio program.
 
 [00:37:00] Caller 10 (Jack):  
-I know that. I didn't say the right state either.
+I know that. I didn't tell you the right state either.
 
 [00:37:02] Art Bell:  
 Oh, I see. You lied about the state you're in.
@@ -683,7 +689,13 @@ Yes.
 I didn't think you sounded like a proper Texan to me.
 
 [00:37:09] Caller 10 (Jack):  
-I'm from West Virginia. I've been through there, but I wouldn't live there.
+I'm from West Virginia. I've been through there-
+
+[00:37:11] Art Bell:  
+So, well-
+
+[00:37:12] Caller 10 (Jack):  
+I've been through there, but I wouldn't live there.
 
 [00:37:15] Art Bell:  
 So what are you going to do with this little jewel of a briefcase of documents? Are you going to whisk them off to me?
@@ -1826,10 +1838,7 @@ Part of it, well, it's not tomatoes. It's whatever. But it comes down to once ag
 And you never know what a Russian might eat, right?
 
 [01:44:48] Robert Zimmerman:  
-Which is silliness. It's absolute silliness. And I know for a fact, I know that the astronauts don't say this publicly, and of course they will always deny it. But you don't think the Russians are kind? They'll let them have some of those leaves and salad. Why not?
-
-[01:45:03] Robert Zimmerman:  
-It's good relations.
+Which is silliness. It's absolute silliness. And I know for a fact, I know that the astronauts don't say this publicly, and of course they will always deny it. But you don't think the Russians are kind? They'll let them have some of those leaves and salad. Why not? It's good relations.
 
 [01:45:06] Art Bell:  
 I don't know what to say. I had no idea this was going on up there, and God knows what it could lead to. I mean, eventually some grumpy astronaut or cosmonaut drawing a chalk line right down the middle, forbidding the other side to step across.
@@ -2417,7 +2426,7 @@ Yes.
 And he's speculating that a planet once may have exploded. The Van Flandern theory that a planet once exploded there. Is that correct, caller?
 
 [02:24:40] Robert Zimmerman:  
-Between Mars and Jupiter.
+It's between Mars and Jupiter.
 
 [02:24:41] Art Bell:  
 Is that correct, caller?
@@ -2426,7 +2435,13 @@ Is that correct, caller?
 The asteroid belt.
 
 [02:24:44] Art Bell:  
-The asteroid belt, Mars and Jupiter. Is that what you're talking about, caller?
+The asteroid belt,
+
+[02:24:44] Caller 15 (David):  
+That's correct.
+
+[02:24:45] Art Bell:  
+Mars and Jupiter. Is that what you're talking about, caller?
 
 [02:24:47] Caller 15 (David):  
 Yes, that's correct.
@@ -2726,13 +2741,22 @@ Yeah, how you doing, Robert? Art?
 Fine.
 
 [02:43:33] Caller 19 (Paul):  
-Howdy. This is Paul from Yakima, Washington, KIT. I've got a question concerning gravitational wave detection, and are you familiar with the LISA project?
+Glad to talk to you.
+
+[02:43:33] Robert Zimmerman:  
+Howdy.
+
+[02:43:34] Caller 19 (Paul):  
+This is Paul from Yakima, Washington, KIT. I've got a question concerning gravitational wave detection, and are you familiar with the LISA project?
 
 [02:43:43] Robert Zimmerman:  
-I'm sorry, it's very faint.
+I'm sorry, it's
 
-[02:43:44] Caller 19 (Paul):  
-I'm glad to hear you.
+[02:43:43] Art Bell:  
+The what?
+
+[02:43:44] Robert Zimmerman:  
+very faint. It's hard to hear you.
 
 [02:43:45] Art Bell:  
 The what? The LISA project?

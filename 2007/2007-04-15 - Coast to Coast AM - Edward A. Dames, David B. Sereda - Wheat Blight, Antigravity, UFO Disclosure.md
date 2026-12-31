@@ -64,10 +64,16 @@ Many scientists are specialists. Many, many people in science are specialists, a
 Yeah, you know, I'd like to say. I mean, a lot of people, of course, get very angry when they listen to over the years as they've listened to your predictions, Ed. But those who can't see the coming truth of a lot of what you've said just are not looking. Now, I would still hold out hope that you know this really isn't going to happen. That all of this really isn't happening. But I get I can't honestly tell my audience or even myself that I can't feel it, that I can't see it happening all around me. I do.
 
 [00:12:44] Edward A. Dames:  
-Well, let me give you just one example. Since the subject tonight is plant pathogens, without fungicides here in our country too, a lot of my work is focused on my own country. I mean, Africa is beyond any hell that anyone could imagine right now. But my focus is on our homies here. Without fungicides, soybeans we wouldn't have any soybeans, or soybean was infected with a plant pathogen, a fungi, several years ago. It spread like wildfire, and without fungicide, we wouldn't have soybeans. But there isn't enough fungicide to go around for any infection, any epidemic on the part of corn or the grasses.
+Well, let me give you just one example. Since the subject tonight is plant pathogens, without fungicides here in our country too, a lot of my work is focused on my own country. I mean, Africa is beyond any hell that anyone could imagine right now. But my focus is on our homies here. Without fungicides, soybeans, we wouldn't have any soybeans, Art. Soybean was infected with a plant pathogen, a fungi, several years ago. It spread like wildfire, and without fungicide, we wouldn't have soybeans. But there isn't enough fungicide to go around for any infection, any epidemic on the part of corn or the grasses. So-
 
 [00:13:28] Art Bell:  
-So how fast? If that stuff you said it's in the Caribbean already? Yes, I didn't mention that. But should it get to the mainland, how quick does this stuff spread?
+How fast? If that stuff-you said it's in the Caribbean already?
+
+[00:13:32] Edward A. Dames:  
+Yes.
+
+[00:13:33] Art Bell:  
+They didn't mention that. But should it get to the mainland, how quick does this stuff spread?
 
 [00:13:38] Edward A. Dames:  
 Oh, like wildfire, like wildfire! In fact, we won't be able to put out all the fires. Which, why I'm saying with a great sense of urgency, we have to be able to start looking at growing these crops either in an underground controlled environment or an above ground dome. We don't have the money and the time to get into space and then put it somewhere else. And we've got to start now. Biosphere 1 and 2 were pretty good templates for this kind of thing, but the technology hasn't matured to the point where we can make it sustainable for a large group of people.

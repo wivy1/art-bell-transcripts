@@ -1771,7 +1771,7 @@ They thought I was completely nuts. Well, they wouldn't take it at all.
 Well, of course they wouldn't take it. Why would they take it? I mean, this is something that was remote viewed, and the police-you know-police departments everywhere don't pay a lot of attention to what psychics or prophecies say. They just-they don't pay attention.
 
 [01:17:50] Caller 20:  
-Right. Well, I got the watch, the duty officer, and he just dissed me. So what I did is I sat down and I wrote a letter to the.
+Right. Well, I got the watch comman- uh, the duty officer, and he just dissed me. So what I did is I sat down and I wrote a letter to the threat assess-
 
 [01:17:59] Art Bell:  
 Tell. Look, here's what you do. Tell him to call Curtis. Curtis Sliwa. He'll vouch for me.
@@ -1783,13 +1783,31 @@ Right. Oh, it's not you. It's the legitimacy of what a remote viewer is. It's ha
 I wouldn't try it,
 
 [01:18:14] Caller 20:  
-And that's what I did when I tried to explain what a remote viewer is, and that they're going to blow something up possibly at Shea Stadium. He says, you know, basically you're nuts. So I wrote a letter to the commanding officer of the intelligence division.
+And that's what I did.
+
+[01:18:15] Art Bell:  
+There you go.
+
+[01:18:15] Caller 20:  
+And when I tried to explain what a remote viewer is, and that they're going to blow something up possibly at Shea Stadium. He says, you know, basically you're nuts. So I wrote a letter to the commanding officer of the intelligence division.
 
 [01:18:27] Art Bell:  
-What to say?
+What'd you say?
 
 [01:18:27] Caller 20:  
-Explaining what a threat, what a remote viewer is, and it warrants at least some investigation. I'd hate to see something happen out at Shea, of course, in July because I live in a vicinity. But anyhow, I just thought that I wanted to let you know that I'm not even sure what a remote viewer is or if it's legitimate. But if the guy has credentials and he did work for NSA and this and that, it warrants further study.
+Explaining what a threat, what a remote viewer is, and-
+
+[01:18:31] Art Bell:  
+Right.
+
+[01:18:32] Caller 20:  
+It warrants at least some investigation. I'd hate to see something happen out at Shea-
+
+[01:18:37] Art Bell:  
+Of course.
+
+[01:18:38] Caller 20:  
+In July because I live in a vicinity. But anyhow, I just thought that I wanted to let you know that I'm not even sure what a remote viewer is or if it's legitimate. But if the guy has credentials and he did work for NSA and this and that, it warrants further study.
 
 [01:18:55] Art Bell:  
 Well, he did work for the government remote viewing program. He did.
@@ -3766,22 +3784,22 @@ Yeah.
 And then I turned and I kicked her.
 
 [02:37:31] Art Bell:  
-You.
+You-
 
 [02:37:31] Caller 38 (Ray):  
-I said, well, let me get myself out of this bank because before you know it, she'll be screaming that you know I caused the incident when she actually caused it.
+And I said, well, let me get myself out of this bank because before you know it, she'll be screaming that you know I caused the incident when she actually caused it.
 
 [02:37:39] Art Bell:  
 When she kicked first.
 
 [02:37:40] Caller 38 (Ray):  
-She did.
+She did, yeah. Oh-
 
 [02:37:41] Art Bell:  
-Yeah, but you kicked her back.
+But you kicked her back.
 
 [02:37:42] Caller 38 (Ray):  
-Well, I kicked her back.
+Well, I kicked her back, yeah.
 
 [02:37:43] Art Bell:  
 Listen, can you hold on?
@@ -4555,7 +4573,13 @@ So then he realized I was right, and so he put it in reverse and backed over the
 Again. Are you? Are you?
 
 [03:16:04] Caller 46 (Cindy Lou):  
-I'm not kidding now. And we backed over, and we heard this thump, and in my mind, I just saw the visual of the guy's head popping like a grape, and I freaked. So I got out, and I had worked at the trauma center there in Amarillo, so I kind of knew what to do. So I got out and ran over to the guy, and believe it or not, he was trying to get up, and there was no visible blood.
+I'm not kidding now. And when we backed over, and we heard this thump, and in my mind, I just saw the visual of the guy's head popping like a grape, and I freaked, and-
+
+[03:16:13] Art Bell:  
+Oh!
+
+[03:16:15] Caller 46 (Cindy Lou):  
+So I got out, and I had worked at the trauma center there in Amarillo, so I kind of knew what to do. So I got out and ran over to the guy, and believe it or not, he was trying to get up, and there was no visible blood.
 
 [03:16:25] Art Bell:  
 What? What? What? What?

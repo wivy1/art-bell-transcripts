@@ -265,7 +265,25 @@ Yeah.
 As the result of this.
 
 [00:26:02] Art Bell:  
-Totally, there could totally be that kind of repercussion. And so our prisoners could suddenly face God knows what. I mean, yeah. This whole thing, it should never have gotten out. No, it should never have gone on. It should never have gotten out. It just shouldn't be happening. Period.
+Totally, there could totally be that kind of repercussion.
+
+[00:26:04] Caller 4 (Sheila):  
+Like a backlash.
+
+[00:26:06] Art Bell:  
+And so our prisoners could suddenly face God knows what. I mean, yeah. This whole thing, it should never have gotten out.
+
+[00:26:15] Caller 4 (Sheila):  
+No.
+
+[00:26:15] Art Bell:  
+It should never have gone on. It should never have gotten out.
+
+[00:26:17] Caller 4 (Sheila):  
+No.
+
+[00:26:18] Art Bell:  
+It just shouldn't be happening. Period.
 
 [00:26:20] Caller 4 (Sheila):  
 No, it shouldn't. And I just I wanted to let you know that you have a supporter here in Canada. And I just I agree with you, and I think the whole thing is just a real shame. And I really feel for the families that are.
@@ -1402,7 +1420,13 @@ Very good. Any rate, no, I just think that the numbers are extreme. But now here
 Transgenic beings.
 
 [02:14:50] Budd Hopkins:  
-One of the things, one of the cases, which is extremely interesting, involves a woman who, as a young girl, was approached in a pizza parlor with some of her friends and asked by this man who seemed to be a normal-looking human, "Would she like a summer job?" And she said, "Yes, she would." And he said, "Fine. He would like to. He will pick her up at her home the next day at two o'clock and take her for a job interview." She's not sure that she ever told him her name or where he she lived. And when she told her mother this man was going to come and pick her up, her mother said, "Wonderful. Fine." There was no sense that the mother, who was ordinarily very protective, would have ever, under any normal circumstances, allowed this child to get in the car with somebody, who she didn't know anything about. But the man showed up. She got in the car, and the minute she got in the car with him, she felt extremely, extremely strange. She said, "I felt tiny," and she had trouble explaining this to me.
+One of the things, one of the cases, which is extremely interesting, involves a woman who, as a young girl, was approached in a pizza parlor with some of her friends and asked by this man who seemed to be a normal-looking human, "Would she like a summer job?" And she said, "Yes, she would." And he said, "Fine. He would like to. He will pick her up at her home the next day at two o'clock and take her for a job interview." She's not sure that she ever told him her name or where he she lived. And when she told her mother this man was going to come and pick her up, her mother said, "Wonderful. Fine." There was no sense that the mother, who was ordinarily very protective-
+
+[02:15:39] Art Bell:  
+Mm-hmm.
+
+[02:15:40] Budd Hopkins:  
+Would have ever, under any normal circumstances, allowed this child to get in the car with somebody, who she didn't know anything about. But the man showed up. She got in the car, and the minute she got in the car with him, she felt extremely, extremely strange. She said, "I felt tiny," and she had trouble explaining this to me.
 
 [02:16:01] Art Bell:  
 Did you say tiny?

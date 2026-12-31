@@ -2512,10 +2512,16 @@ Lady, you're not even going to make the dress code. They have a dress code in a 
 I don't have to make the dress code. I make the dress code.
 
 [02:42:19] Caller 19:  
-You do now, but you had to leave your company to do it. You can't. But I would never have made-
+You do now, but you had to leave your company to do it. You can't-
 
-[02:42:24] Rosalie Osias:  
-Sure, we can. We have a lot of money. Sure, we have a lot of money. Don't you understand?
+[02:42:23] Rosalie Osias:  
+But I would never have made-
+
+[02:42:23] Caller 19:  
+You're saying you can't get loans. Sure we can. We've got a lot of loans out here.
+
+[02:42:25] Rosalie Osias:  
+I would never have made the millions I make in any company. Don't you understand?
 
 [02:42:29] Caller 19:  
 We have a lot of support system out here for women. People can get small business loans-

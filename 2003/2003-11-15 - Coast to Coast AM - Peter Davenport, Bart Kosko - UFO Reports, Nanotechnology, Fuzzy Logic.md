@@ -158,7 +158,13 @@ Yeah, but it took a while because it was just drifting away over the trees in th
 Okay, sir. Thank you for the report.
 
 [00:18:03] Caller 1 (Jeffrey):  
-Yeah, it was kind of like that. So one of the things that's been interesting to me, as I ask people about this, and I've actually done a little research, talking to people in the FAA, and all of that. Actually, no one out there actually listens much. So it's been interesting to find anyone to actually listen and try to make sense of it.
+Yeah, it was kind of like that.
+
+[00:18:04] Art Bell:  
+Yeah.
+
+[00:18:05] Caller 1 (Jeffrey):  
+So one of the things that's been interesting to me, as I ask people about this, and I've actually done a little research, talking to people in the FAA, and all of that. Actually, no one out there actually listens much. So it's been interesting to find anyone to actually listen and try to make sense of it.
 
 [00:18:23] Art Bell:  
 What do you think you saw, Jeffrey?
@@ -257,13 +263,19 @@ Great question. I went home that night and I was thinking about it. I couldn't f
 What is your attitude, otherwise, Jeff, about UFOs?
 
 [00:32:09] Caller 2 (Jeff):  
-Well, I would describe myself as someone who's you know skeptical, but open-minded at the same time. Up until I saw what I saw that night, I had never seen anything myself that I would describe as something that I couldn't explain. I've always been interested in this kind of thing. I've always been fascinated by astronomy. But I would say, you know, if I was flipping through the radio and I heard people talking about these kind of events, I don't know that I would just dismiss it outright. But I just would have no nothing to compare them to because I'd never seen that myself. So obviously, when you're hearing someone describing seeing strange lights in the sky, and you've never seen them before, it's difficult to judge credibility. But it was a really very strange experience for me to be standing there and saying, you know, what I'm seeing these things, and you I need to find out what it is.
+Well, I would describe myself as someone who's you know skeptical, but open-minded at the same time. Up until I saw what I saw that night, I had never seen anything myself that I would describe as something that I couldn't explain. I've always been interested in this kind of thing. I've always been fascinated by astronomy. But I would say, you know, if I was flipping through the radio and I heard people talking about these kind of events, I don't know that I would just dismiss it outright. But I just would have no nothing to compare them to because I'd never seen that myself. So obviously, when you're hearing someone describing seeing strange lights in the sky, and you've never seen them before, it's difficult to judge credibility. But it was a really very strange experience for me to be standing there and saying, you know what? I'm seeing these things,
+
+[00:32:57] Art Bell:  
+Uh-huh.
+
+[00:32:58] Caller 2 (Jeff):  
+and, you know, I need to find out what it is. So-
 
 [00:33:01] Art Bell:  
 You sound credible to me, and I want to thank you for coming on the radio program.
 
 [00:33:06] Caller 2 (Jeff):  
-Thank you for having me. I appreciate it. And you know, I've got to say, up until this event, I'd never seen anything like it before. But it was happening. It did happen, and you know, we need to figure it out.
+Thank you for having me. I appreciate it. And you know, I've got to say, up until this event, I'd never seen anything like it before. But it was happening. It did happen, and you know, we need to figure it out, and thank you.
 
 [00:33:17] Art Bell:  
 You'll have a new attitude now, Jeff. Welcome to the club.
@@ -272,7 +284,16 @@ You'll have a new attitude now, Jeff. Welcome to the club.
 Well, thank you very much.
 
 [00:33:21] Art Bell:  
-See you. See you later. All right, that was very nice. And so there you go. So again, Peter, if people went out every night or every other night or so, because CNN was saying, oh, something incredible is happening in the heavens, then it's my real honest gosh, Peter. It's my impression we'd get almost daily UFO sightings by mass numbers of witnesses, and so that might mean that they really are visiting a whole lot more frequently than we believe them to be. But gee, you'd think the military would have radar reports and chase planes would be dispatched, and they're pretty sensitive about stuff, you know, over New England and certainly over New York. They really take a dim view of unidentified things in our skies these days. One would think
+See you. See you later.
+
+[00:33:22] Peter Davenport:  
+Thanks, Jeff.
+
+[00:33:23] Caller 2 (Jeff):  
+Take care.
+
+[00:33:23] Art Bell:  
+All right, that was very nice. And so there you go. So again, Peter, if people went out every night or every other night or so, because CNN was saying, oh, something incredible is happening in the heavens, then it's my real honest gosh, Peter. It's my impression we'd get almost daily UFO sightings by mass numbers of witnesses, and so that might mean that they really are visiting a whole lot more frequently than we believe them to be. But gee, you'd think the military would have radar reports and chase planes would be dispatched, and they're pretty sensitive about stuff, you know, over New England and certainly over New York. They really take a dim view of unidentified things in our skies these days. One would think
 
 [00:34:16] Peter Davenport:  
 They certainly do, and certainly would, and I think they did in July of last year. Art, there was a dramatic sighting over the Washington D.C. area, and they scrambled four, at least four F-16 fighters out of Andrews Air Force Base, which is just about 20 miles southeast of Washington D.C. Celebrated case. I think it was July 16th or 17th. I'm going on memory now of 2002. People can see the reports on our website. But the people in the vicinity of Andrews Air Force Base were awakened in the wee hours of the morning by the F-16s going out of Andrews on afterburner. It wakes everybody up for counties around, of course. And people went outside, standing in their robes, and they saw F-16s chasing a little ball of red light across the sky that was making the F-16s look like they were standing still by comparison. I think our government does get concerned about these. And last December, I was talking to a senior gentleman in the Federal Aviation Administration back in Washington. He admitted to me that their offices were aware of that event over Washington just over a year ago, and they were intrigued by it. That was the term he used.
@@ -515,7 +536,13 @@ In theory, absolutely. It breaks no law of physics. It's just not practical to d
 Well, we are rather attached, some of us, to these physical decaying meat-like bodies.
 
 [01:18:42] Bart Kosko:  
-Yeah, alternatives, which is nothing whatsoever.
+Yeah. Given the alternatives,
+
+[01:18:43] Art Bell:  
+And-
+
+[01:18:43] Bart Kosko:  
+which is nothing whatsoever.
 
 [01:18:44] Art Bell:  
 Well, let's just imagine for a second that it would be possible to download what is the essence of a person, their consciousness, and all the rest of it into a machine. You're telling me you would go for that as opposed to experiencing physical death, whatever that may or may not hold.
@@ -569,7 +596,7 @@ Yeah, processing power-the sheer power of 100 billion neurons doing their messy,
 No.
 
 [01:21:38] Bart Kosko:  
-So we're talking about is orders of magnitude. It's beyond that in terms of what really seems to characterize most of our thought, which is pattern recognition. Today's computers are getting better, but they still largely fail. Recognizing a face in a crowd, looking for that terrorist at the airport, it's hard to do with humans. We're not quite there yet with computers, and the reason hard is pretty much.
+So we're talking about is orders of magnitude. It's beyond that in terms of what really seems to characterize most of our thought, which is pattern recognition. Today's computers are getting better, but they still largely fail. Recognizing a face in a crowd, looking for that terrorist at the airport, it's hard to do with humans. We're not quite there yet with computers, and the reason, Art, is pretty much-
 
 [01:21:57] Art Bell:  
 But we're almost there.
@@ -929,7 +956,13 @@ I don't think it'll be mandatory, but I do think something like that will help i
 Well, they're already wounded. They have a lot of scars around them right now. So, yeah, I don't disagree. You just said nano weapon. What kind of because if the big corporations are working on nanotechnology for soon applications, you know, in televisions or whatever, well then our government, what are they doing in their labs? Let's see. Gee, I bet they're working on nano weapons. What kind of application might there be? Imagine a nano weapon for me.
 
 [01:52:31] Bart Kosko:  
-I did. In fact, it's in my book Nanotime, and that was a book where some folks went to get rid of oil in favor of hydrogen. So they produced a version of what we today have, called super acids, things that are billions of times more corrosive, say, than sulfuric acid. And it's released, for example, on an oil tanker. It is a chain reaction, and within five minutes, you got a 5 million gallon puddle of oil off the coast of Florida or Los Angeles or where the case may be, because it eats certain things and doesn't eat others. In this case, didn't eat the oil, ate everything around it. And the real trouble with this, Art, and so unfortunate, is that it's so much easier to destroy than build. And that's really the heart of the second law of thermodynamics, the increase in entropy, and so yes, we can assemble molecules in theory with a lot of effort, but it's very clear I think that it's going to be a lot easier to take them apart if we don't care about the order. We just want to disassemble things, use them to goo, as it's often called.
+I did. In fact, it's in my book Nanotime, and that was a book where some folks went to get rid of oil in favor of hydrogen. So they produced a version of what we today have, called super acids, things that are billions of times more corrosive, say, than sulfuric acid. And it's released, for example, on an oil tanker. It is a chain reaction, and within five minutes, you got a 5 million gallon puddle of oil off the coast of Florida or Los Angeles or where the case may be, because it eats certain things and doesn't eat others. In this case, didn't eat the oil, ate everything around it. And the real trouble with this, Art, and so unfortunate, is that it's so much easier to destroy than build. And that's really the heart of the second law of thermodynamics, the increase in entropy, and so yes, we can assemble molecules in theory with a lot of effort, but it's very clear I think that it's going to be a lot easier to take them apart if we don't care about the order. We just want to disassemble things,
+
+[01:53:26] Art Bell:  
+Yeah.
+
+[01:53:26] Bart Kosko:  
+reduce them to goo, as it's often called.
 
 [01:53:28] Art Bell:  
 Goo, yes.
@@ -947,7 +980,13 @@ Like a nuclear reaction,
 Right?
 
 [01:53:37] Bart Kosko:  
-A nano reaction that could do that, and I'm almost hesitant to say more. It's just not the sort of thing you want a lot of smart people around the world thinking about, but unfortunately.
+A nano reaction that could do that, and I'm almost hesitant to say more. You know, it's just
+
+[01:53:42] Art Bell:  
+Oh, okay.
+
+[01:53:43] Bart Kosko:  
+not the sort of thing you want a lot of smart people around the world thinking about, but unfortunately.
 
 [01:53:47] Art Bell:  
 Well, then all right. Consider this: if the government came to you as the expert you are and said, "We want you to work on such a weapon for us," would you?

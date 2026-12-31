@@ -152,7 +152,7 @@ Well, I'm sure. There's too much bureaucracy up here, though. I can't keep it al
 What is it that you have? We have these various, you know, like the FBI and CIA.
 
 [00:12:35] Caller 1:  
-Well, we have the RCMP, obviously the mounted police, but we also have like CSIS, which is kind of like CIA. I don't know. They're always up to something. I don't know.
+I think ours is-well, we have the RCMP, obviously the mounted police, but we also have like CSIS, which is kind of like CIA. I don't know. They're always up to something. I don't know.
 
 [00:12:46] Art Bell:  
 You know you've been on here long enough. They could have traced your call.

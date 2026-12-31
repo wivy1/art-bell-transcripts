@@ -221,7 +221,25 @@ Yes.
 Flag Day, throw the flag up. July Fourth, we'll you know throw the flag up. And now and it's like until it's something like this really wake us up and say, hey, we're patriotic. And it's kind of like I feel like I've fallen into that whole thing. It's like not quite being like a hypocrite, but it's just that why you know why did you know we shouldn't have taken something like this for us to all you know be together and be patriotic? You know, we all should have just been, you know, together in the first place and united. But yeah, it kind of takes something like this to wake us up.
 
 [00:16:35] Art Bell:  
-Well, I guess that having it too good for a while did that to us. In other words, it's been a while since we've had a war, right? Yeah, it's been actually not in our memory that the U.S. has been attacked so massively. You know, right here on our shores.
+Well, I guess that having it too good for a while did that to us.
+
+[00:16:42] Caller 3 (Chris):  
+Mm-hmm.
+
+[00:16:42] Art Bell:  
+In other words, it's been a while since we've had a war.
+
+[00:16:45] Caller 3 (Chris):  
+Right.
+
+[00:16:45] Art Bell:  
+Right?
+
+[00:16:46] Caller 3 (Chris):  
+Yeah.
+
+[00:16:46] Art Bell:  
+It's been actually not in our memory that the U.S. has been attacked so massively. You know, right here on our shores.
 
 [00:16:54] Caller 3 (Chris):  
 Right.
@@ -1184,7 +1202,13 @@ It could be a yes. I would agree. As a symbol, it's pretty meaningful if we're s
 If we're seeing what we're seeing, that's what I want to know. Okay, I thought I'd just put that on your assignment desk. Ed, what else would you like to get out tonight before we get phones?
 
 [01:30:46] Edward A. Dames:  
-I just want to make I would like to make clear to people you know what I am who I am and what I'm doing because that may not be apparent to folks. There are some fun things that we can still do, but this act of terrorism has taken away a lot of the liberties to have fun. My responsibility no longer can be to look at. Although I would like to talk later about the sunken city off the Cuban, some revelations we had about what that's connected to, those kinds of things. I think they're interesting. But as a psi spymaster, my responsibility now is totally in support of the Matrix Intelligence Agency, a commercial intelligence collection agency, to make sure that we at least inform the public about when, where another major attack in the continental United States is planned, and where the attacking elements are. That's number one. My role as the director of the Technical Remote Viewing Institute is as an educator. To maintain a center for excellence and to teach people these skills as a profession. The Mindazzle, the kit that we commercially produce, is also as a extending this education to the public to demonstrate to individuals that that what human potential really means.
+I just want to make I would like to make clear to people you know what I am who I am and what I'm doing because that may not be apparent to folks. There are some fun things that we can still do, but this act of terrorism has taken away a lot of the liberties to have fun. My responsibility no longer-
+
+[01:31:05] Art Bell:  
+Sure has.
+
+[01:31:06] Edward A. Dames:  
+Can be to look at- Although I would like to talk later about the sunken city off of Cuba and some revelations we had about what that's connected to, those kinds of things. I think they're interesting. But as a psi spymaster, my responsibility now is totally in support of the Matrix Intelligence Agency, a commercial intelligence collection agency, to make sure that we at least inform the public about when, where another major attack in the continental United States is planned, and where the attacking elements are. That's number one. My role as the director of the Technical Remote Viewing Institute is as an educator. To maintain a center for excellence and to teach people these skills as a profession. The Mindazzle, the kit that we commercially produce, is also as a extending this education to the public to demonstrate to individuals that that what human potential really means.
 
 [01:32:03] Art Bell:  
 Yeah, let's go ahead and plug that. Tell them about Mindazzle, what it is, and how to get it.
@@ -1589,10 +1613,16 @@ Correct.
 Okay. East of the Rockies, you're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [01:55:47] Caller 15:  
-Art, have you seen The Ghetto?
+Art, have you seen Megiddo?
 
 [01:55:50] Art Bell:  
-No, not yet. No. Has he seen it? Ed?
+No, not yet. No.
+
+[01:55:51] Caller 15:  
+Has he seen it?
+
+[01:55:53] Art Bell:  
+Ed?
 
 [01:55:53] Caller 15:  
 Yes.
@@ -1820,7 +1850,7 @@ It was CIA first, and then the Army. But all that's cited in all the papers and 
 Yeah, as a matter of fact, this was the news was broken about remote viewing on Ted Koppel's Nightline several years ago, sir.
 
 [02:07:30] Caller 18:  
-I did see that. I was just kind of curious of where the stance is of now, as far as being is it still being practiced? Is it still being looked into by the government?
+I did see that. I was just kind of curious of where this stands as of now, as far as being-is it still being practiced? Is it still being looked into by the government?
 
 [02:07:39] Edward A. Dames:  
 No, it is not. Not by this government, but by the Chinese government, it is.
@@ -2021,7 +2051,13 @@ Okay, well, I'm terribly sorry. You'll have to do the best you can. Public libra
 And we'll inquire of Ed Dames in a moment the status of his site, which does appear to have been hacked into. Why am I not surprised? All it says is "FUBAR," and for any of you who have been in the armed services, you probably know what that means. Remember, folks, this is information. The information you're hearing tonight is information that you can either choose to absorb and say to yourself, "Well, we'll see if this comes true," or you can reject it as nonsense. If you're of a mind to do that, there are a number of approaches you can take to it. But again, for reasons that should be obvious to most people listening to this kind of radio program, since this is so. What's the right word? Concerning, since it's a, since it's such very serious information, I choose not to air it on the radio program. However, it will be on Ed's site. That is when Ed's site is back up again. Ed, any word from your webmaster on the site?
 
 [02:20:42] Edward A. Dames:  
-Not yet. I think the important thing is the information's already on the streets. The authorities already have it. Art that the site will be back up. That's right. That's right. In the meantime, I can have the Matrix Intelligence Agency folks pick up the ball over there.
+Not yet. I think the important thing is the information's already on the streets. The authorities already have it, Art. That the site will be back up.
+
+[02:20:51] Art Bell:  
+That's right. That's right.
+
+[02:20:52] Edward A. Dames:  
+In the meantime, I can have the Matrix Intelligence Agency folks pick up the ball over there.
 
 [02:21:00] Art Bell:  
 This might also help, since you did add a qualifier to it earlier. Surely, if this target was destroyed, it would be catastrophic. However, you said earlier that it was your view that the target would not be destroyed. Is that correct?

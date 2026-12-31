@@ -302,7 +302,13 @@ But I would say that any war is possible. The fact that we have launch-ready nuc
 Well, I want to give the preppers a small reason to continue to prep. This is a small reason, relatively now. If there was an exchange between India and Pakistan, things would be bad. But if you're prepared, would survivable? I take it in North America.
 
 [00:41:09] Steven Starr:  
-Well, you know, if you want to look at a scenario like that, there's and historically, famine has been caused. Not just by lack of food, but also by scarcity, rising prices, and the inability to purchase, and then the restriction of exports. I think that if there was a war in India and Pakistan that where nuclear weapons were detonated, and this global stratospheric smoke layer was produced, and it was quite clear that the you know, like for example, you wouldn't be able to grow wheat in Canada for a few years, then the exporting countries that grow grain would probably say, "Okay, that's it. We're not sending anything overseas. We got to keep this for ourselves." So all the populations that are dependent on imported foods, especially grains, are going to just be SOL. You know, so that's first of all, there's about 1 billion people right now that live on the edge of starvation, and Dr. Ira Helfand from Physicians for Social Responsibility, I'm actually a senior scientist with them too. He wrote a couple of papers that shows that you know if you reduce the caloric intake of somebody who's already starving by just even 10 or 15% over the course of a year, they're going to starve to death.
+Well, you know, if you want to look at a scenario like that, there's and historically, famine has been caused. Not just by lack of food, but also by scarce- you know, the rising prices, and the inability to purchase, and then the restriction of exports.
+
+[00:41:24] Art Bell:  
+Mm-hmm.
+
+[00:41:25] Steven Starr:  
+I think that if there was a war in India and Pakistan that where nuclear weapons were detonated, and this global stratospheric smoke layer was produced, and it was quite clear that the you know, like for example, you wouldn't be able to grow wheat in Canada for a few years, then the exporting countries that grow grain would probably say, "Okay, that's it. We're not sending anything overseas. We got to keep this for ourselves." So all the populations that are dependent on imported foods, especially grains, are going to just be SOL. You know, so that's first of all, there's about 1 billion people right now that live on the edge of starvation, and Dr. Ira Helfand from Physicians for Social Responsibility, I'm actually a senior scientist with them too. He wrote a couple of papers that shows that you know if you reduce the caloric intake of somebody who's already starving by just even 10 or 15% over the course of a year, they're going to starve to death.
 
 [00:42:19] Art Bell:  
 Right.
@@ -1016,7 +1022,13 @@ Anyway, I'm curious if you know of a Nebraskan that used to teach down there by 
 Well, I know exactly you're talking about. I never had the privilege of meeting him, but I've actually listened to some of his recorded lectures.
 
 [01:49:26] Caller 1:  
-Yeah, he was recorded the vision of Black Elk, and but those are two of the most peace loving, peace seeking men that I knew. And but you know, just with the supreme terror of the earth and stuff. But just one last thing: I think that Pope's comments recently could be. He made reference in one of the talks often to we need to enter into conversation.
+Yeah, he was recorded the vision of Black Elk, and but those are two of the most peace loving, peace seeking men that I knew. And but you know, just with the supreme terror of the earth and stuff. But just one last thing.
+
+[01:49:44] Art Bell:  
+Yes.
+
+[01:49:44] Caller 1:  
+I think that Pope's comments recently could be. He made reference in one of the talks often to we need to enter into conversation.
 
 [01:49:56] Art Bell:  
 Yeah, we need to enter into a conversation. All right. Again,

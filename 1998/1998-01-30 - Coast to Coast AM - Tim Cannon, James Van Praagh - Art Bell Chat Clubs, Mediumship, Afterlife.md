@@ -518,7 +518,7 @@ I see. Yes, I do see auras. I see auras, and I will tell you, it's stronger with
 Green means pain.
 
 [00:31:50] James Van Praagh:  
-Healing. Well, green is healing.
+Healing. Well, green is healing, you see.
 
 [00:31:52] Art Bell:  
 Oh, I see.
@@ -587,7 +587,7 @@ There is nature there as there is here.
 There is nature there. There are animals over there. Animals. And they are not fierce animals. You can talk to the animals. You can by telepathy. Everything's done with telepathy over there. You don't have to speak. It's all done by the mind. You see. And there's no reason for them to fear over there. There's no fear. And people are revealed for who they are. It's almost like with no clothes on. You see who the person is for their true being. See, everything is uncovered. You are completely naked. In that you are who you are, and people see you for your character of who you are. Isn't that scary?
 
 [00:36:01] Art Bell:  
-That's exactly what I was sitting here thinking. Isn't that scary? I want to talk a little bit more about animals because there's some pretty weird things going on right now in our world with animals, and I'll tell you about that, and you can comment on it when we come back. My guest is James Van Praagh. He's the nation's, I think, premier spiritual medium. He also has the nation's number one bestseller right now, a book called Talking to Heaven. So obviously, an awful lot of people believe what James Van Praagh does is absolutely right on the money. From the High Desert, the place that will answer. This is Coast to Coast AM.
+It i- That's exactly what I was sitting here thinking. Isn't that scary? I want to talk a little bit more about animals because there's some pretty weird things going on right now in our world with animals, and I'll tell you about that, and you can comment on it when we come back. My guest is James Van Praagh. He's the nation's, I think, premier spiritual medium. He also has the nation's number one bestseller right now, a book called Talking to Heaven. So obviously, an awful lot of people believe what James Van Praagh does is absolutely right on the money. From the High Desert, the place that will answer. This is Coast to Coast AM.
 
 [00:36:49] Art Bell:  
 Is James Van Praagh. James, welcome back.
@@ -682,8 +682,20 @@ And he was showing me himself looking down, and he was so upset at what he did. 
 [00:39:47] Art Bell:  
 He had to live that, in other words, what they felt.
 
+[00:39:48] James Van Praagh:  
+He had to live what they-
+
+[00:39:49] Art Bell:  
+Oh, my.
+
 [00:39:49] James Van Praagh:  
-What they were feeling, and see what he caused. So what he did. That to me is hell.
+Yeah, feel what they were feeling.
+
+[00:39:51] Art Bell:  
+Mm.
+
+[00:39:51] James Van Praagh:  
+And see what he caused. So what he did. That to me is hell.
 
 [00:39:55] Art Bell:  
 All right. What about a suicide of a different sort of nature? For example, somebody in the final, wasted, painful, horrible stages of AIDS or cancer. One would think that under those conditions, a suicide would be different in my heaven anyway, or my hell. That the relatives of that person might be relieved to know that person is no longer in a horrible, racked pain.
@@ -1046,7 +1058,13 @@ This is going to sound really strange to you, I suppose, and to a lot of people 
 Sure.
 
 [00:59:01] Art Bell:  
-I think, and I know I can. In fact, that's all there is to it. I can telepathically talk to my wild cat, and he will suddenly just melt down and let me pet him, and is suddenly very calm, and this is normally a wild animal. And so somebody here, Irene in Montana, writes, "Art, please ask James if we will again see pets who have died and to whom we have been very, very attached."
+I think, and I know I can. In fact,
+
+[00:59:03] James Van Praagh:  
+Sure you can.
+
+[00:59:04] Art Bell:  
+That's all there is to it. I can telepathically talk to my wild cat, and he will suddenly just melt down and let me pet him, and is suddenly very calm, and this is normally a wild animal. And so somebody here, Irene in Montana, writes, "Art, please ask James if we will again see pets who have died and to whom we have been very, very attached."
 
 [00:59:29] James Van Praagh:  
 Yes, I mean, again, again, there's a chapter in my book about animals, and I can't tell you. I mean, it's so incredible the love bonds that are there between the living and their pets. I mean, it's just incredible this bond.
@@ -1766,25 +1784,40 @@ Yes, I love that. That's great.
 All right, back to those who await. First-time caller line, you're on the air with James Van Praagh. Good morning.
 
 [01:31:55] Caller 5:  
-Hi, I have James' book and I just want to say it's great and I love your show.
+Hi, I have James' book and I just want to say it's great.
 
-[01:31:59] Art Bell:  
+[01:31:58] James Van Praagh:  
+Ah, thank you.
+
+[01:31:59] Caller 5:  
+And I love your show.
+
+[01:32:00] James Van Praagh:  
+Thank you very much.
+
+[01:32:00] Art Bell:  
 Did you have a hard time finding his book?
 
 [01:32:02] Caller 5:  
 No, not really.
 
-[01:32:03] Art Bell:  
-Oh good. Where are you from?
+[01:32:04] James Van Praagh:  
+Oh good. Where are you call-
 
 [01:32:05] Caller 5:  
-Wisconsin.
+From Wisconsin.
 
-[01:32:06] Art Bell:  
+[01:32:06] James Van Praagh:  
 Oh, great.
 
 [01:32:07] Caller 5:  
-Okay, my question is, I'm wondering what effect the collective consciousness and negativity have on weather. For example, are tornadoes a big ball of negative energy?
+Okay, my quest-
+
+[01:32:07] Art Bell:  
+Good.
+
+[01:32:08] Caller 5:  
+My question is, I'm wondering what effect the collective consciousness and negativity have on weather. For example, are tornadoes a big ball of negative energy?
 
 [01:32:16] James Van Praagh:  
 Well, as I pointed out there in the book, I wrote about the consciousness of humankind affects many, many things, and I you know I can't say it affects weather or not. I think there are many, many factors involved. It certainly could. I think a lot of the events that on our Earth are affected by the consciousness of human beings,
@@ -2155,8 +2188,23 @@ You really are, and you're very good at it as well.
 [01:44:15] Caller 8 (Judy):  
 Oh, good.
 
+[01:44:16] James Van Praagh:  
+Yeah.
+
 [01:44:16] Art Bell:  
-Well, there you are, ma'am. James, that brings to mind a question. She said when she was young that she would see unicorns or see, or and there's a lot of children that have imaginary, so-called imaginary friends. Now, does this mean that when we're born and early in our life, we're open, we're spiritually attuned and able to see these things, and they're as real as real can be then, and we slowly sort of tune them out as we get older?
+Well, there you are, ma'am. James, that brings to mind a question. She said when she was young
+
+[01:44:21] James Van Praagh:  
+Mm-hmm.
+
+[01:44:22] Art Bell:  
+That she would see unicorns or see,
+
+[01:44:25] James Van Praagh:  
+Right.
+
+[01:44:25] Art Bell:  
+Or- and there's a lot of children that have imaginary, so-called imaginary friends. Now, does this mean that when we're born and early in our life, we're open, we're spiritually attuned and able to see these things, and they're as real as real can be then, and we slowly sort of tune them out as we get older?
 
 [01:44:45] James Van Praagh:  
 This is correct. And I put again, I reference my book. It's right in there. I write all about this in the book. In that, children when they're you know they're born, they're closer to the other side than we are as adults, and they are very open because babies, what do they rely on? You know, yet they cry, they feel things. They rely on their sensitivity. And as an actual, I have heard that there is an actual physical mechanism that happens in the brain. It's a shift around the age of six or seven that closes down.
@@ -2692,14 +2740,17 @@ Hi.
 [02:05:05] Caller 15 (Bob):  
 I'm Bob from Denver, and a couple of times when my cousin died when I was quite young, my cousin essentially came back to me and said that things were wonderful, and I wasn't really sure whether I, you know, whether I was really going nuts or whether that, you know, really was happening.
 
+[02:05:22] James Van Praagh:  
+Mm-hmm.
+
 [02:05:23] Art Bell:  
 I'm sure that's the case many times, James, that people receive a message or hear something from somebody who has passed, and they think they're losing their mind.
 
 [02:05:32] James Van Praagh:  
 Because they rely so heavily on this earth, they rely so heavily on the rational mind and rational conditions, you know, the conditioned mind, black and white. Yet they don't, they're not aware of these other sensations that they get. See, which is really the truth, which is really the essence of the spirit.
 
-[02:05:50] Art Bell:  
-So you would counsel people who receive such a message, don't worry, you're not losing your mind.
+[02:05:49] Art Bell:  
+Hmm. So you would counsel people who receive such a message, don't worry, you're not losing your mind.
 
 [02:05:56] James Van Praagh:  
 Encourage them. I would encourage them to get more in touch with it and more in touch with the inner self, become more sensitized.

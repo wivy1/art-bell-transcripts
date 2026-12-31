@@ -2486,16 +2486,22 @@ Yes.
 And you know, just because something lifts off the ground does not make it gravity propulsion, but gravity propulsion I define as something that's acting directly against gravity, and I don't mean being lifted by electrostatic forces, something like that. Something that's actually counteracting.
 
 [02:38:28] Art Bell:  
-Your skepticism everywhere else just is so strange in light of what you say to the rest of us.
+Your skepticism everywhere else just is so strange in light of what you say to the rest of us. East- East-
 
 [02:38:34] Bob Lazar:  
-Look, I barely believe my own story. It happens to me. That's how big of a skeptic I am.
+Look, I barely believe my own story. It happens to me.
+
+[02:38:37] Art Bell:  
+East-
+
+[02:38:38] Bob Lazar:  
+That's how big of a skeptic I am.
 
 [02:38:39] Art Bell:  
 East of the Rockies, you're on the air with Bob Lazar.
 
 [02:38:43] Caller 4:  
-Hello, Bob.
+Hello, Bob. Art.
 
 [02:38:43] Bob Lazar:  
 Hi there.
@@ -2636,7 +2642,7 @@ Wow, that's really interesting.
 Yes.
 
 [02:44:12] Bob Lazar:  
-I- Now, this isn't Encarta. We're not talking about something that's on the internet.
+I- Now, this is in- is in Encarta. We're not talking about something that's on the internet.
 
 [02:44:17] Caller 6 (Ken):  
 Yeah, we're talking about Encarta that you'd buy for your computer, which is a encyclopedia from Microsoft.

@@ -616,10 +616,16 @@ Well, you see, they don't exactly know. They've only categorized 1 out of roughl
 Mm-hmm.
 
 [00:38:32] Art Bell:  
-And the others, well, well, they're you might not even see them if they're coming from one certain direction. You might not even see them coming. So,
+And the others, well-
+
+[00:38:34] Caller 11 (Don):  
+Well, they're-
+
+[00:38:34] Art Bell:  
+You might not even see them if they're coming from one certain direction. You might not even see them coming. So,
 
 [00:38:42] Caller 11 (Don):  
-Like, because the sun's blocking our view or something.
+Yeah. Like, because the sun's blocking our view or something.
 
 [00:38:45] Art Bell:  
 Yeah, something like that. So, so it could just suddenly happen because most times when they report on it, you know, the report starts out something like this: the so-and-so news service reports that yesterday Earth had a very close call.
@@ -672,7 +678,13 @@ Wow!
 And that caught my attention and imagination. And by the time I graduated from eighth grade, I pretty much knew I wanted to be an astronomer. When I was in high school, I was in a summer science program, and I was at a college in the east, where not only were high school students in a special program for students interested in science, but some grammar school teachers were in parallel programs at the same school. And I wormed my way into the good graces of a graduate student who was a teaching assistant for the teachers' program and asked to see some of their exams, which probably he shouldn't have allowed me to see, but he did. And I discovered to my surprise that some very good teachers, one of whom was from my old grammar school and my younger brother had as a teacher, and I knew was absolutely excellent, did not know as much astronomy as I did and didn't do as good a job on writing tests as I did. And I didn't think I was such a hot shot in any of that, just very interested, and I was really rather surprised. And at that point, decided that really someone should take on the job of making sure that the people who weren't going into the sciences had some real grasp on what the sciences were about.
 
 [00:43:44] Art Bell:  
-All right, all right, got me. Yeah, very interesting. It seems as though those who succeed in any area of professional endeavor, almost always-not always, but almost always-know where they're headed at a very early age and almost are consumed by it. And those seem to be the people that succeed in their various areas of endeavor. I have noticed.
+All right, all right.
+
+[00:43:45] William R. Alschuler:  
+Got me.
+
+[00:43:46] Art Bell:  
+Yeah, very interesting. It seems as though those who succeed in any area of professional endeavor, almost always-not always, but almost always-know where they're headed at a very early age and almost are consumed by it. And those seem to be the people that succeed in their various areas of endeavor. I have noticed.
 
 [00:44:09] William R. Alschuler:  
 I agree with you
@@ -1419,7 +1431,13 @@ And in fact, they are shifting their efforts toward light. It is my understandin
 I've heard that also. I know that one of the people who is associated with them wrote an article about light detection more than a decade ago, and actually advocated amateur look programs for this a long time ago.
 
 [01:23:23] Art Bell:  
-If we were to err on the side of believing there is life out there, probably life more advanced than our own. That's not too hard to believe if you start with the premise there is life. Right. There would be some more primitive, no doubt, but lots more advanced.
+If we were to err on the side of believing there is life out there, probably life more advanced than our own. That's not too hard to believe if you start with the premise there is life.
+
+[01:23:32] William R. Alschuler:  
+Right.
+
+[01:23:33] Art Bell:  
+There would be some more primitive, no doubt, but lots more advanced.
 
 [01:23:38] William R. Alschuler:  
 Right.

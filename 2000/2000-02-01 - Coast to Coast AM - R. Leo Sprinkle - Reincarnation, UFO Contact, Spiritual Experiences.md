@@ -533,11 +533,18 @@ And then people get discouraged and confused, and rather than sift through it, w
 So, if the real thing comes along, they just automatically reject it.
 
 [00:53:34] R. Leo Sprinkle:  
-I think so. So many people I've talked with, they said, "Well, the government said there is no such thing as flying saucer." I said, "Where did you hear that?" Well, you know, everybody who has these sightings gets ridiculed. I said, "Right, ridicule is the way to kill the messenger these days. Instead of well, although there are some people who've been killed, I think because of their investigations, but but still, in general, the best way that those in power have decided to deal with it is to ridicule those of us who describe our experiences, and that way, destroying the credibility.
+I think so. So many people I've talked with, they said, "Well, the government said there is no such thing as flying saucer." I said, "Where did you hear that?" Well, you know, everybody who has these sightings gets ridiculed. I said, "Right, ridicule is the way to kill the messenger these days. Instead of well, although there are some people who've been killed, I think because of their investigations, but but still, in general, the best way that those in power have decided to deal with it is to ridicule those of us who describe our experiences, and that way, other people-
 
-Yeah, right.
+[00:54:10] Art Bell:  
+Destroying the credibility.
 
 [00:54:12] R. Leo Sprinkle:  
+Yeah, right.
+
+[00:54:13] Art Bell:  
+Mm-hmm.
+
+[00:54:14] R. Leo Sprinkle:  
 And of course, credibility can be dealt with that way very easily. But integrity, to me, that's stronger. There's a marvelous book by David Hawkins. He's an MD, PhD, psychiatrist. He's written a book called Power versus Force, and he has used muscle testing as a means of gathering information about levels of consciousness.
 
 [00:54:35] Art Bell:  
@@ -748,11 +755,9 @@ Well, there's a book called "Children Remember Birth" by Chamberlain, and there'
 I can remember wearing diapers. Now, that's an ugly thought. It is an ugly thought. I hated diapers. I hated diapers, and that's about as early as I can remember. You remember that?
 
 [01:21:58] R. Leo Sprinkle:  
-I can't remember back that far. No, my earliest
+I can't remember back that far. No, my earliest memory-
 
 [01:22:01] Art Bell:  
-Memory.
-
 Maybe you progress straight to something else.
 
 [01:22:03] R. Leo Sprinkle:  
@@ -882,10 +887,10 @@ Well, that's asking a lot for the average person, though, isn't it?
 Oh yeah.
 
 [01:27:26] Art Bell:  
-You know, if the average person is thrust into this kind of situation, they probably question their sanity and a lot of other really nasty things. Oh,
+You know, if the average person is thrust into this kind of situation, they probably question their sanity and a lot of other really nasty things.
 
 [01:27:35] R. Leo Sprinkle:  
-I've had so many people say to me, "Do you think these experiences happen?" And I said, "Well, I don't know whether it's true for you, but other people have these kind of experiences." Oh, they said, "I wish you'd tell me I'm crazy, 'cause it'd be easier to deal with it than to have to learn how to be responsible and be more mature in dealing with it." So, yeah, the choice to go crazy is a difficult one for many people, and some people choose to go crazy.
+Oh, I've had so many people say to me, "Do you think these experiences happen?" And I said, "Well, I don't know whether it's true for you, but other people have these kind of experiences." Oh, they said, "I wish you'd tell me I'm crazy, 'cause it'd be easier to deal with it than to have to learn how to be responsible and be more mature in dealing with it." So, yeah, the choice to go crazy is a difficult one for many people, and some people choose to go crazy.
 
 [01:28:07] Art Bell:  
 Our wild card line, you're on the air with Professor Sprinkle. I'm Art Bell. Hi.
@@ -939,16 +944,22 @@ Oh, he probably doesn't even know about that.
 I've heard about it. I've read about it, and I don't have any personal acquaintance with either Doctor Reed or people who know him. So, the only thing I can add is that from what I've read from people, it sounds like some interesting things going on, and I wish that I could read an article or a book or whatever that would give more details. So,
 
 [01:29:17] Art Bell:  
-Thanks. I'll tell you this about it. It's an incredible case with incredibly clear photography. And what I've noticed about evidence, photographic evidence, Doctor, is that people are happy when they can say, "Oh, look at that fuzzy at the edge of your imagination thing." But if it's extremely clear and it's an obviously crystal clear photograph of an alien or a craft or whatever it is, then people get angry and they say, "Oh, what a fraud!" And they really get angry.
+Thanks. I'll tell you this about it. It's an incredible case with incredibly clear photography. And what I've noticed about evidence, photographic evidence, Doctor, is that people are happy when they can say, "Oh, look at that fuzzy at the edge of your imagination thing." But if it's extremely clear and it's an obviously crystal clear photograph of an alien or a craft or whatever it is, then people get angry.
+
+[01:29:52] R. Leo Sprinkle:  
+Yeah.
+
+[01:29:52] Art Bell:  
+And they say, "Oh, what a fraud!" And they really get angry.
 
 [01:29:55] R. Leo Sprinkle:  
-Yes,
+Yes. Uh-huh.
 
 [01:29:55] Art Bell:  
-And that's the case in the Doctor Reed case. Ah,
+And that's the case in the Doctor Reed case.
 
 [01:29:58] R. Leo Sprinkle:  
-Interesting.
+Ah. Interesting.
 
 [01:29:59] Art Bell:  
 East of the Rockies, you're on the air with Professor Sprinkle. Hi. Hello.
@@ -990,22 +1001,16 @@ Man!
 Isn't that kind of interesting?
 
 [01:33:02] Art Bell:  
-Yes, it's really interesting. We, I think, most of us now firmly believe Blue Book was a total disinformation,
+Yes, it's really interesting. We, I think, most of us now firmly believe Blue Book was a total disinformation program.
 
 [01:33:13] Caller 3 (Jeff Waller):  
-Public
-
-[01:33:13] Art Bell:  
-Informational
-
-[01:33:14] Caller 3 (Jeff Waller):  
-Type of thing.
+Public informational type of thing.
 
 [01:33:15] Art Bell:  
-Yeah,
+Yeah. Yeah.
 
 [01:33:16] Caller 3 (Jeff Waller):  
-Yeah. But they were a civilian informational gathering group, and they did investigate those.
+But they were a civilian informational gathering group, and they did investigate those.
 
 [01:33:23] Art Bell:  
 Yeah, again, Doctor, there you are. What you can hear privately over a few drinks, and what you can get someone to say on the air, they're really vastly different things.
@@ -1647,10 +1652,10 @@ Does it seem like a random number to you, an amazing random number?
 Oh yeah, definitely.
 
 [02:12:42] Art Bell:  
-Yeah, well, you gotta see it. You know, when I shave my forehead, There it is, six, six, six. I puzzle about same things, sir. I appreciate your call. Thank you. I just, you know, said, look at that, three sixes. What a coincidence! Then I let my hair grow back. Most of the Rockies are on the air, huh?
+Yeah, well, you gotta see it. You know, when I shave my forehead, There it is, six, six, six. I puzzle about same things, sir. I appreciate your call. Thank you. I just, you know, said, look at that, three sixes. What a coincidence! Then I let my hair grow back. West of the Rockies, you're on the air. Hi.
 
 [02:13:01] Caller 13:  
-Hi, this is.
+Hi, this is-
 
 [02:13:04] Art Bell:  
 Yes.
@@ -2118,10 +2123,10 @@ I don't know. I don't know about that.
 Really?
 
 [02:31:28] Caller 20:  
-Yeah, because it's either you get it or you don't. How do we know there's a? I
+Yeah, because it's either you get it or you don't. How do they know there's a gatekeeper?
 
 [02:31:32] Art Bell:  
-I actually think there. Well, that seems reasonable to me, because there's a gatekeeper everywhere.
+I actually think there- Well, that seems reasonable to me, because there's a gatekeeper everywhere.
 
 [02:31:40] Caller 20:  
 Well, it seems to me that if there's a gatekeeper, why wouldn't you be able to remote view the winner of the Super Bowl right now? I mean, if there's a gatekeeper to prevent you from gambling, obviously you couldn't gamble on the Super Bowl right now. So could you remote view the winner of the Super Bowl right now?
@@ -2138,8 +2143,11 @@ Yes,
 [02:32:36] Caller 20:  
 Well then you should be able to remote view the winner of the Super Bowl right now because there's no way you can make any money on it. That would be a very good question for Ingo Swann.
 
-[02:32:45] Caller 20:  
-Remote view the Super Bowl, the winner of the Super Bowl, like right now.
+[02:32:45] Art Bell:  
+Remote view-
+
+[02:32:47] Caller 20:  
+The Super Bowl, the winner of the Super Bowl, like right now.
 
 [02:32:50] Art Bell:  
 Which one for next year?
@@ -2205,13 +2213,13 @@ No.
 You don't.
 
 [02:34:16] Art Bell:  
-Well,
+Well, no, I mean, I... you know, no.
 
-[02:34:16] Caller 21 (Stan):  
-No. I mean, I.
+[02:34:20] Caller 21 (Stan):  
+'Cause I've been seeing a lot of-
 
-[02:34:19] Art Bell:  
-You know. No, I've been no. Actually, I don't. It was really dusty and camels-they're smelly and they spit at you. Did you know that?
+[02:34:21] Art Bell:  
+No, actually, I don't. It was really dusty and camels-they're smelly and they spit at you. Did you know that?
 
 [02:34:28] Caller 21 (Stan):  
 Yeah, I know. I've rode them before.

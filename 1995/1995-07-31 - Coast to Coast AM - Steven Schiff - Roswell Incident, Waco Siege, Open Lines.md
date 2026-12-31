@@ -99,10 +99,16 @@ Can you describe it?
 Certainly. The - I got a response back from the Air Force, and I have no problem with that, that the Secretary of Defense sends something to the Air Force that's also routine. The Air Force sent back about a one sentence letter that said, "We sent your request about Roswell to the National Archives." Period. And what I would - to say the least, I was taken back by this, and I was taken back because, first of all, I didn't write to the National Archives. I wrote to the Department of Defense.
 
 [00:09:47] Art Bell:  
-You expected an answer from that?
+You expected an answer from them.
 
-[00:09:48] Steven Schiff:  
-An answer from the Department of Defense. Second of all, there's normally a certain protocol of offer to help when there's a congressional inquiry, and this one basically said, "You know, why is this on my desk? We sent it over the National Archives." And one column, columnist described me as offended by that. I wasn't offended; I was surprised. So I wrote again to the Secretary of Defense, and I said, "Is this the answer you really intend to stand from? You know, from the inquiry I made?"
+[00:09:49] Steven Schiff:  
+Expected an answer from the Department of Defense.
+
+[00:09:50] Art Bell:  
+Sure.
+
+[00:09:50] Steven Schiff:  
+Second of all, there's normally a certain protocol of offer to help when there's a congressional inquiry, and this one basically said, "You know, why is this on my desk? We sent it over the National Archives." And one column, columnist described me as offended by that. I wasn't offended; I was surprised. So I wrote again to the Secretary of Defense, and I said, "Is this the answer you really intend to stand from? You know, from the inquiry I made?"
 
 And I got back another letter from a special assistant to Secretary Aspin that you might say was written in more diplomatic language, but essentially said the same thing: "Go check with the National Archives." So okay, I can get a hint. So I contacted the National Archives. National Archives responded that they don't have any information about Roswell.
 
@@ -747,7 +753,7 @@ Webb Hubbell testified that he called the White House, not didn't talk to the pr
 And the point is, we may all be talking about the same thing. And I don't find anything in the president asking to be kept informed - let's just start there - that by itself causes me any concern. And if the president was more involved, I don't know why that would be a negative in and of itself.
 
 [00:53:54] Art Bell:  
-It's almost like-
+It's almost like Ros-
 
 [00:53:55] Steven Schiff:  
 Might be negative the other way.
@@ -1227,7 +1233,13 @@ How you doing?
 Okay.
 
 [01:49:26] Caller 5 (Ray):  
-Hey, I love your show. Listen to it every night. Something I've been thinking about this Waco thing,
+Hey, I love your show. Listen to it every night.
+
+[01:49:27] Art Bell:  
+Thank you.
+
+[01:49:29] Caller 5 (Ray):  
+Something I've been thinking about this Waco thing,
 
 [01:49:30] Art Bell:  
 Yes, sir.
@@ -1611,7 +1623,13 @@ Are they? Do they carry the whole show, or do they just?
 Well, I believe that there you'll get four hours of the show. Okay. From 2 to 6 in the morning, your time.
 
 [02:05:40] Caller 12:  
-Oh well, I'll certainly try to listen. I I I goodness gracious, I don't know what to say. Well, but I am I are you you're nationwide, take it, of course? And
+Oh well, I'll certainly try to listen. Goodness gracious, I don't know what to say.
+
+[02:05:48] Art Bell:  
+Well-
+
+[02:05:49] Caller 12:  
+But I- am I- are you- you're nationwide, I take it, of course, and-
 
 [02:05:52] Art Bell:  
 Oh yes.
@@ -2423,10 +2441,16 @@ And this: "Art, of course, we're all wondering of what religious belief you adhe
 
 I, Kate, I have no structured religion to answer your question. I don't mind answering it straight out. I believe in a Maker, believe in our God. I believe in Jesus. I guess that makes me a Christian, eh? But I am a privately religious person, Kate. I was baptized a Lutheran. I went to Sunday school when I was kid. I have doubts and concerns and worries and hopes and dreams and curiosities about our Maker and about religion. But I have no specific religion, Kate. I spent a lot of my life searching, investigating many religions. Some of them odd, some of them mainstream, and I never settled on any, Kate, so I don't know what that makes me. You imagine the mirror if you wish.
 
-East of the Rockies, you're on the air. Hi,
+East of the Rockies, you're on the air. Hi.
 
 [02:49:37] Caller 24:  
-Mr. Bell. Hi. It's a pleasure to talk to you.
+Mr. Bell.
+
+[02:49:38] Art Bell:  
+Hi.
+
+[02:49:38] Caller 24:  
+It's a pleasure to talk to you.
 
 [02:49:39] Art Bell:  
 And to you, sir.
@@ -2821,7 +2845,7 @@ And I think a lot of us get vengeance in our minds when we start thinking of how
 Yeah, I know.
 
 [03:12:23] Caller 29 (Brett):  
-Or we should make her live with this the rest of her life with pictures of her kids plastered.
+Or we should make her live with this the rest of her life with pictures of her kids plastered on the wall.
 
 [03:12:27] Art Bell:  
 I know, I know, I know.
@@ -2873,13 +2897,19 @@ T, 650?
 Yes, sir.
 
 [03:15:59] Caller 30 (Greg):  
-First of all, Susan Smith, you know, she got 30 years, obviously, and she's under what a 30-day suicide watch right now. And so, evidently, going to Sacramento Bee today, she'll be able to thirty days, she'll be able to get a cafeteria job or something. And I just can't imagine what the African American women are going to do to her. Number one, in any prison, male or female, crime against children,
+First of all, Susan Smith, you know, she got 30 years, obviously, and she's under what a 30-day suicide watch right now. And so, evidently, going to Sacramento Bee today, she'll be able to thirty days, she'll be able to get a cafeteria job or something. And I just can't imagine what the African American women are going to do to her. Number one, in any prison, male or female-
+
+[03:16:24] Art Bell:  
+Well, she-
+
+[03:16:25] Caller 30 (Greg):  
+Crime against children-
 
 [03:16:26] Art Bell:  
-Sir,
+Sir-
 
 [03:16:26] Caller 30 (Greg):  
-Won't last long.
+You don't last long.
 
 [03:16:27] Art Bell:  
 Sir, she will be held in isolation. She's not going to be out in the cafeteria. They will understand that somebody would go after her.
@@ -2955,7 +2985,13 @@ Well, I got some bad news for you, Art.
 Really?
 
 [03:20:38] Caller 32 (Pete):  
-And that's that. The result at Waco didn't really have to happen. We had 52 days where we could have gotten together 20,000 people who believe in the right to free speech, the right to practice religion, the right to keep and bear arms. Pack them onto buses, get them down there, run them, run them through the lines all at the same time, and have them stand there waiting for the tanks, just like Tiananmen Square. Sir, it was our Tiananmen Square, and we blew it.
+And that's that. The result at Waco didn't really have to happen. We had 52 days where we could have gotten together 20,000 people who believe in the right to free speech, the right to practice religion, the right to keep and bear arms. Pack them onto buses, get them down there, run them, run them through the lines all at the same time, and have them stand there waiting for the tanks, just like Tiananmen Square.
+
+[03:21:03] Art Bell:  
+Sir, what-
+
+[03:21:03] Caller 32 (Pete):  
+It was our Tiananmen Square, and we blew it.
 
 [03:21:05] Art Bell:  
 What a shock! All right, thank you. To tell me that, I never thought of that, sir. You mean that Waco actually didn't have to happen? God, what a revolutionary thought! Yeah, try and picture Ted Koppel with Mickey Mouse ears. In fact, a good cartoonist. I'll leave it at that. Hey, Benson, there's one for you. Draw us Ted Koppel with Mickey Mouse ears. See, I just gave you a great idea, just in case you've got cartooner's cramp. First-time caller line, you're on the air.

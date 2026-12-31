@@ -906,8 +906,20 @@ Yeah, it's insanely high.
 [01:36:49] Art Bell:  
 Way up there, and we think it's going to keep. A lot of us think it's going to keep going, and that the good old days of cheap energy are at an end now. So that's going to mean we need another energy source, really badly.
 
+[01:37:04] Charles Shults III:  
+Okay.
+
+[01:37:05] Art Bell:  
+Really badly.
+
 [01:37:06] Charles Shults III:  
-Understand, though that antimatter isn't an energy source. It's more like a battery. You still have to come up with the energy to make it in the first place. And at present, we can only get a tiny fraction of a percent of the energy we put into the process as antimatter. It's horribly wasteful at this point.
+Understand, though that antimatter isn't an energy source. It's more like a battery. You still have to come up with the energy to make it in the first place.
+
+[01:37:13] Art Bell:  
+Ah.
+
+[01:37:14] Charles Shults III:  
+And at present, we can only get a tiny fraction of a percent of the energy we put into the process as antimatter. It's horribly wasteful at this point.
 
 [01:37:24] Art Bell:  
 Okay.
@@ -1216,19 +1228,31 @@ That's right.
 However, what is it to go to Mars now? 18 months.
 
 [02:00:19] Charles Shults III:  
-18 months is pretty typical. But if you had, let's say, one g of thrust-the same amount of force you feel standing on the ground-yes, you could do it in just about five days or so.
+18 months is pretty typical. But if you had, let's say, one g of thrust-the same amount of force you feel standing on the ground-
+
+[02:00:25] Art Bell:  
+Yes.
+
+[02:00:26] Charles Shults III:  
+You could do it in just about five days or so.
 
 [02:00:28] Art Bell:  
-Five days. Yes, but isn't there a thing here where about halfway through the trip you are accelerating like crazy, but then you've got to begin to slow down?
+Five days.
+
+[02:00:30] Charles Shults III:  
+Yes.
+
+[02:00:30] Art Bell:  
+Yeah, but isn't there a thing here where about halfway through the trip you are accelerating like crazy, but then you've got to begin to slow down, and so-
 
 [02:00:38] Charles Shults III:  
 That's exactly correct, and it's called a midpoint turnaround.
 
 [02:00:41] Art Bell:  
-Midpoint turnaround.
+Midpoint turnaround. Yeah.
 
 [02:00:42] Charles Shults III:  
-I tell you've read your physics about it.
+I can tell you've read your physics about it.
 
 [02:00:44] Art Bell:  
 So, in other words, the you're still even including that aspect of it. You're saying five days.

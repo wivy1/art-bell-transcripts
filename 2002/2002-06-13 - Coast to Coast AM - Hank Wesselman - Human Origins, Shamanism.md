@@ -66,10 +66,16 @@ Where are you actually?
 I'm in Mason, Ohio, like 22 miles from Cincinnati.
 
 [00:21:20] Art Bell:  
-All right. Well, they just man, they would just bang it.
+All right. Well, they just- Man, they would just bang in.
 
 [00:21:24] Caller 1:  
-Well, you know, you come through here like gangbusters. Everybody loves you here.
+Well, you know, you come through here like gangbusters.
+
+[00:21:27] Art Bell:  
+All right.
+
+[00:21:27] Caller 1:  
+Everybody loves you here.
 
 [00:21:27] Art Bell:  
 Good. Anyway, what's up?
@@ -545,10 +551,10 @@ That's good. That's wonderful to hear you.
 Thank you.
 
 [00:34:10] Caller 6 (Jerry):  
-I wanted to ask about you know the Dr. Carl Edwards. We're on there
+I wanted to ask about you know the Dr. Carl Edwards were on there?
 
 [00:34:15] Art Bell:  
-Last night.
+Last night?
 
 [00:34:17] Caller 6 (Jerry):  
 Yeah.
@@ -932,6 +938,9 @@ Gee, that'd be about let's say, one day to equal one million dollar one million 
 
 [00:51:08] Hank Wesselman:  
 I guess you could say that.
+
+[00:51:10] Art Bell:  
+I just did.
 
 [00:51:10] Hank Wesselman:  
 Of course, it all goes back to around a billion and a half now in terms of the life record.
@@ -1426,7 +1435,13 @@ Yeah, you're very welcome. All right, what is an evolutionary sleeper? That's so
 Well, you know, this all ties in with the strange books that I've written, Art. Back in the 1970s, when I was out there in Ethiopia in the desert, 1972 to be exact, I began to have these spontaneous altered state experiences, which were classic out of the body experiences. But I had no idea what those things were in those days. I you know.
 
 [01:23:15] Art Bell:  
-Why were you having those? Were you spontaneously? Were you spontaneously having these, or were you ingesting local indigenous growing things recommended by the peoples you were staying with?
+Why were you having those? Were you-
+
+[01:23:17] Hank Wesselman:  
+Good question.
+
+[01:23:17] Art Bell:  
+Spontaneously- Were you spontaneously having these, or were you ingesting local indigenous growing things recommended by the peoples you were staying with?
 
 [01:23:29] Hank Wesselman:  
 Now this may sound really square, but believe it or not, I have never taken the big hallucinogens or the plant teachers. Unlike my colleague Terence McKenna, who was an old friend of yours.
@@ -1483,10 +1498,22 @@ So we had a lot of canned food. Now I don't know if you like canned food. I'm no
 No.
 
 [01:25:39] Hank Wesselman:  
-You know, like corned beef doesn't really yank my chain. In fact, I had curried corned beef, roast corned beef, corned beef hash, corned beef sandwiches, bladed corned beef.
+You know, like corned beef doesn't really yank my chain.
+
+[01:25:43] Art Bell:  
+Mm.
+
+[01:25:43] Hank Wesselman:  
+In fact, I had curried corned beef, roast corned beef, corned beef hash, corned beef sandwiches, bladed corned beef.
 
 [01:25:50] Art Bell:  
-Oh, it's okay once or twice, you know, every now and then. But-
+Oh, it's okay once or twice, you know, every now
+
+[01:25:52] Hank Wesselman:  
+Right.
+
+[01:25:53] Art Bell:  
+And then, but-
 
 [01:25:54] Hank Wesselman:  
 So what would happen is I'd get very tired of the food we were eating, and I'd begin to specialize in things like rice and beans, something that's very, very simple.
@@ -2606,7 +2633,13 @@ He brought his portable field unit with him, set up a lab in his hotel room here
 I got you.
 
 [02:30:40] Hank Wesselman:  
-And he's watching the screen, and the first words out of his mouth were, "Wow! You can really do it, can't you?" And I thought to myself, why would I say I could do it if- and waste his time and mine? You know what I mean? I was piqued.
+And he's watching the screen, and the first words out of his mouth were, "Wow! You can really do it, can't you?" And I thought to myself, why would I say I could do it if-
+
+[02:30:50] Art Bell:  
+If you-
+
+[02:30:51] Hank Wesselman:  
+And waste his time and mine? You know what I mean? I was piqued.
 
 [02:30:53] Art Bell:  
 If you couldn't. And so what was he registering?
@@ -2657,7 +2690,13 @@ I can imagine that. Yes,
 It was. It was. It was classic shamanic initiation crisis. Well, he looked at me and he said, "You know, I've only been able to find thirteen other people who can do this, and I have a theory that those of you who can achieve these very high frequency brainwave states could very well be prototypes for a new species."
 
 [02:32:22] Art Bell:  
-I it's entirely within reason.
+I-
+
+[02:32:22] Hank Wesselman:  
+That-
+
+[02:32:22] Art Bell:  
+It's entirely within reason. I-
 
 [02:32:26] Hank Wesselman:  
 This is- this sort of draws us back to the evolutionary sleepers. As I said, you know, for people who are interested in this story, I've just told you, there's a whole chapter in *Visionseeker* completely complete with footnotes and subtitles and references for this stuff. You know, it's real science. I suspect that this evolutionary program, this evolutionary program, is part of some kind of imperative or probability which is drawing us toward it like a magnet. Now, this statement does not throw me into the political sphere of the religious creationists and their rather limited concept of a fatherly mono god. Rather, it implies that evolution is a co-creative process in which everything, everywhere, is in relationship. See, there's the relationship united by this grid, united by this biological program on our hard drive, in which everything is being both driven by evolutionary impulses from the past and drawn towards evolutionary probabilities that exist in the future. And I suspect that this push-pull dynamic has been going on for truly immense amounts of time.

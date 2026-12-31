@@ -1040,10 +1040,31 @@ I have a question. It seems like every time I get on a plane, I- my main problem
 Methane? Methane as a problem, Diana?
 
 [01:08:35] Diana Fairechild:  
-I don't know about methane. I know that there's a lot of toxic chemicals. In particular, there's chemicals from fuel exhaust and off-gassing of cabin furnishings and things like that. But not methane. I don't know. Okay. All right. I have a report in my files that somebody- it's on the internet and somebody showed me where it was, and I downloaded it. I don't have it in front of me, but it names all the gases and chemicals and things that were found in the air.
+I don't know about methane. I know that there's a lot of toxic chemicals. In particular, there's chemicals from fuel exhaust and off-gassing of cabin furnishings and things like that.
+
+[01:08:53] Caller 4:  
+But not methane?
+
+[01:08:53] Diana Fairechild:  
+There- I don't know.
+
+[01:08:56] Caller 4:  
+Okay.
+
+[01:08:56] Art Bell:  
+All right, I-
+
+[01:08:57] Diana Fairechild:  
+I have a report in my files that somebody- it's on the internet and somebody showed me where it was, and I downloaded it. I don't have it in front of me, but it names all the gases and chemicals and things that were found in the air.
 
 [01:09:12] Art Bell:  
-All right. I was on recently going to Mexico. 757. I got really lucky or unlucky, I guess, Diana. And I was just you know looking into the back of the engine. Yeah, that's where I was sitting, right, a window seat. At literally looking at the back of the engine, and I almost choked to death before we took off on the smell of kerosene. I mean, it was really strong, really, really strong.
+All right. I was on recently going to Mexico. 757. I got really lucky or unlucky, I guess, Diana. And I was just you know looking into the back of the engine. Yeah, that's where I was sitting, right, a
+
+[01:09:28] Diana Fairechild:  
+Mm-hmm.
+
+[01:09:28] Art Bell:  
+window seat. At literally looking at the back of the engine, and I almost choked to death before we took off on the smell of kerosene. I mean, it was really strong, really, really strong.
 
 [01:09:38] Diana Fairechild:  
 Yes, jet fuel smell.
@@ -1133,13 +1154,19 @@ Boy, I'm sure hearing a lot of it tonight. Believe me.
 Well, there is, you know, there is animosity from day one.
 
 [01:12:55] Art Bell:  
-There really.
+There- really?
 
 [01:12:57] Diana Fairechild:  
 Yeah.
 
-[01:12:57] Art Bell:  
-I would think you'd all be part of a team. I mean, I always heard that you folks ended up on the laps of pilots and stuff. Not true, huh?
+[01:12:58] Art Bell:  
+I would think
+
+[01:12:58] Diana Fairechild:  
+Every-
+
+[01:12:59] Art Bell:  
+you'd all be part of a team. I mean, I always heard that you folks ended up on the laps of pilots and stuff. Not true, huh?
 
 [01:13:06] Diana Fairechild:  
 Once the 747 came in, in the early '70s, that was the end of that. But before that, when we had the smaller planes, we were a little bit closer.
@@ -2654,7 +2681,13 @@ It's 9 3/4 feet.
 9 feet 9 in diameter. 9 feet 9 inches in diameter, he said.
 
 [02:29:06] Caller 17:  
-Okay, Mel. Through the library, why don't you go tomorrow and they can network books all over the United States. And there's one called The Phantom of the Poles by William Reed. And there's one called The Hollow Earth by Dr. Raymond Bernard. Okay. And I'll guarantee you that'll open your eyes because the Earth is hollow. They've never proved the Earth is solid, and at the poles, it's totally a hole, and it's about 1,400 miles wide, and people can't see across it, and they don't realize they're going into the Earth. But Admiral Byrd flew 1,700 miles inside the Earth, and they shut it up. So the government's up to something here.
+Okay, Mel. Through the library, why don't you go tomorrow and they can network books all over the United States. And there's one called The Phantom of the Poles by William Reed. And there's one called The Hollow Earth by Dr. Raymond Bernard.
+
+[02:29:25] Mel Waters:  
+Okay.
+
+[02:29:26] Caller 17:  
+And I'll guarantee you that'll open your eyes because the Earth is hollow. They've never proved the Earth is solid, and at the poles, it's totally a hole, and it's about 1,400 miles wide, and people can't see across it, and they don't realize they're going into the Earth. But Admiral Byrd flew 1,700 miles inside the Earth, and they shut it up. So the government's up to something here.
 
 [02:29:44] Art Bell:  
 All right. As a matter of fact, here's a fax, Mel, saying, "Regarding the hole, it sounds to me like the government's going to take the hole and give Mel the shaft."
@@ -3122,10 +3155,16 @@ They caught them. They caught them red-handed.
 I take it they take their ice fishing real seriously up there, huh?
 
 [02:52:18] Caller 25:  
-You better believe it. There were 6,000 people out there, and they each paid 40 bucks a ticket.
+You better believe it. There were 6,000 people out there, and they each paid 40 bucks a ticket to fish.
 
 [02:52:24] Art Bell:  
-Thank you. All right, we'll send it. Send it. Okay. Thanks. See you later. West of the Rockies, you're on the air. Hi.
+Thank you. All right, we'll send it. Send it.
+
+[02:52:27] Caller 25:  
+Okay.
+
+[02:52:28] Art Bell:  
+Thanks. See you later. West of the Rockies, you're on the air. Hi.
 
 [02:52:32] Caller 26 (Frog):  
 Hey, Art. This is Frog in Boise, Idaho.
@@ -3409,7 +3448,7 @@ And that this is a hard call. I'll ask the audience about that. All right?
 Thank you, sir.
 
 [03:06:09] Art Bell:  
-All right. I would think it would be an individual who goes in the same direction, probably. By the way, the Sunday cat, Tinnerly, turns out that the lady had recently repotted house plants with soil from a garden. A neighbor's cat apparently had used that soil as a restroom. So every Sunday, when she watered the plants, it brought that scent out, and her cat attacked Weird, huh? That's the case of the hissy fitting kitty. We'll be back. This—
+All right. I would think it would be an individual who goes in the same direction, probably. By the way, the Sunday cat, Tinnerly, turns out that the lady had recently repotted house plants with soil from a garden. A neighbor's cat apparently had used that soil as a restroom. So every Sunday, when she watered the plants, it brought that scent out, and her cat attacked. Weird, huh? That's the case of the hissy fitting kitty. We'll be back. This is CBC.
 
 [03:07:46] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -3607,7 +3646,13 @@ There's a lot of scientific mainstream thinking now that backs that up. By the w
 Yeah, and what I've heard is that they use this they use this force. I won't get into what they use it for, but there also there are several of these holes across the Earth. There's supposedly one in the Andes, one in Tibet, one in the southwest. The Native Americans talk about these.
 
 [03:15:37] Art Bell:  
-Well, let me let me tell you something, sir, and everybody else at the same time. I've done over the years a number of shows on cloning, and I have said that it will be possible to clone people in our lifetime, and people have told me that I'm out of my mind. Well, guess what? Science fiction just became science reality. I think it really has not dawned on people yet what has just happened, the seriousness of what has just occurred. No more science fiction. Yesterday became science reality. Don't kid yourself; we can do it now. Don't kid yourself; we have done it. First-time caller line, you're on the air. Hello. All right. Yes, turn your radio off, please.
+Well, let me let me tell you something, sir, and everybody else at the same time. I've done over the years a number of shows on cloning, and I have said that it will be possible to clone people in our lifetime, and people have told me that I'm out of my mind. Well, guess what? Science fiction just became science reality. I think it really has not dawned on people yet what has just happened, the seriousness of what has just occurred. No more science fiction. Yesterday became science reality. Don't kid yourself; we can do it now. Don't kid yourself; we have done it. First-time caller line, you're on the air. Hello.
+
+[03:16:35] Caller 35:  
+Art?
+
+[03:16:36] Art Bell:  
+Yes, turn your radio off, please.
 
 [03:16:37] Caller 35:  
 I did. Hey, Art, where's all your callers from around Las Vegas area that know how this stuff goes on down here?
@@ -3772,7 +3817,7 @@ Exactly.
 However,
 
 [03:20:43] Caller 38:  
-an immunity.
+You don't build up an immunity.
 
 [03:20:44] Art Bell:  
 However, I think that building up immunity stuff is bunk. You've got an immune system. If it's in generally good condition, you're resistant. If not, you get colds. But on an airliner, sir, when you're dealing with recirculated sneezes and coughs, you've got a different situation than just casual contact in the store, you know, or downtown.

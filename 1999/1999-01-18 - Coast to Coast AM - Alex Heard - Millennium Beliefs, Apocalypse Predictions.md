@@ -2186,10 +2186,10 @@ Okay.
 Is that where you are?
 
 [01:46:15] Caller 4 (Jay):  
-Yeah, pretty close. Anyway,
+Yeah, pretty close. Right around there.
 
 [01:46:16] Alex Heard:  
-I don't know about cemeteries. I don't know the neighborhood that well.
+Okay. Anyway, I don't know about cemeteries. I don't know the neighborhood that well.
 
 [01:46:20] Caller 4 (Jay):  
 Oh yeah, you only been here a month, huh?
@@ -2918,7 +2918,7 @@ That seemed to be what he was saying.
 That's what I was getting out of it, anyway. East of the Rockies, you're on the air with Alex Heard. Hi.
 
 [02:14:08] Caller 10 (John):  
-Yeah, it's John in Houston.
+Yeah, hi. It's John in Houston.
 
 [02:14:10] Art Bell:  
 Hello, John.

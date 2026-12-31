@@ -497,7 +497,13 @@ And so they came to me, and I was talking to them, and behind them is this huge 
 Right.
 
 [00:38:27] Caller 7 (Marcella):  
-And so you know, they. I asked them. I said, "Is it time for me to go?" And I've lost my sisters when I was twenty, when they were twenty-one, and I'm the youngest of the family, twenty-one, and I'm thirty-two, and I'm thirty-eight right now, and I've lost my grandmother a year after each one died, and they said it's not your time yet. Now, the question I have is, you know, this the same field. I would have the same. It would be the similar dream. You know, I had another dream similar to this dream, but it was I was in a house, and I would look out in this huge field again. It's a wheat field with this huge tree behind it, and it was this lady, and she told me to come into this room. I was in a house, and
+And so you know, they. I asked them. I said, "Is it time for me to go?" And I've lost my sisters when I was twenty, when they were twenty-one, and I'm the youngest of the family, twenty-one, and I'm thirty-two, and I'm thirty-eight right now, and I've lost my grandmother a year after each one died, and they said it's not your time yet.
+
+[00:38:49] Art Bell:  
+Mm-hmm.
+
+[00:38:49] Caller 7 (Marcella):  
+Now, the question I have is, you know, this the same field. I would have the same. It would be the similar dream. You know, I had another dream similar to this dream, but it was I was in a house, and I would look out in this huge field again. It's a wheat field with this huge tree behind it, and it was this lady, and she told me to come into this room. I was in a house, and
 
 [00:39:17] Art Bell:  
 We have very little time.
@@ -1020,7 +1026,13 @@ It wouldn't be like that if that's not how the hoaxes work. They don't work like
 That's what I thought.
 
 [01:35:22] Whitley Strieber:  
-Well, yeah. And but look at it this way: we just talked about people disappearing, right? Maybe they maybe there is another world in this universe that is peopled by human beings. Now, we've had the visitors around here for 60 years, and so far, about the best science and the media have been able to do is to say that maybe there's something to this. But no, no, we couldn't dare talk about them actually being involved with us. They're heavily involved with us. We're why they're here. Almost certainly. So, and goodness knows what they may be doing, or what they may have accomplished in 60 years. Anything could be true at this point. So we could the drones could be human from another world, but from another human world, there could be anything going on like that. I mean, I just think that, you know, we've gone really around the corner with this thing by ignoring.
+Well, yeah. And but look at it this way: we just talked about people disappearing, right?
+
+[01:35:28] Art Bell:  
+Mm-hmm.
+
+[01:35:28] Whitley Strieber:  
+Maybe they maybe there is another world in this universe that is peopled by human beings. Now, we've had the visitors around here for 60 years, and so far, about the best science and the media have been able to do is to say that maybe there's something to this. But no, no, we couldn't dare talk about them actually being involved with us. They're heavily involved with us. We're why they're here. Almost certainly. So, and goodness knows what they may be doing, or what they may have accomplished in 60 years. Anything could be true at this point. So we could the drones could be human from another world, but from another human world, there could be anything going on like that. I mean, I just think that, you know, we've gone really around the corner with this thing by ignoring.
 
 [01:36:30] Art Bell:  
 All right, well, how about this, Whitley? Could a drone be a reconnaissance craft from a parallel universe?
@@ -1122,7 +1134,13 @@ Oh my God!
 And then I entered my body, and I had no idea of what had just transpired. And so I said, "Well, good night," walked back upstairs, and went back to bed, and thought to lay there, thinking, "What in the world has happened?" Because I couldn't dismiss it. You know, what I like to do with these things is to say, "Well, it's got to be some kind of a dream," and then I can keep on going on with my life. But this one was pretty hard, and so I figured, okay, I'm just going to say that this didn't happen. The next morning, I told Anne about it. I felt like I, when morning came, and I said, you know, this weird thing, and then we go down. We're making breakfast, and suddenly the boys' room of the boys' door opens. They're awake now, and they come rushing out. They say, yelling about me saying seeing Whitley, Whitley came down through the ceiling last night.
 
 [01:42:50] Art Bell:  
-The two boys. The two boys said you came down through the ceiling.
+The two boys?
+
+[01:42:51] Whitley Strieber:  
+The two boys both-
+
+[01:42:51] Art Bell:  
+The two boys said you came down through the ceiling?
 
 [01:42:54] Whitley Strieber:  
 They both saw this.
@@ -1233,10 +1251,10 @@ Can't close, and that would be an incredibly compelling reason that would explai
 Whitley, is it your opinion that they, in quotes, want the door open?
 
 [01:54:55] Whitley Strieber:  
-Well, I think they're here. I could never speculate about what their motives may be. I can't even speculate about that. All I can say is they're around, and they seem to be, especially in the past couple of years, really around a lot, and in a lot of unusual, new ways. Like that thing that's up on your website, up on Coast's website, of that strange sort of smoke trail that was taped over Canada, that's an example of the kind of odd sort of phenomenon that keeps being reported from all around the world. All kinds of not that particular phenomenon, but other weird things seem to be happening. That like there are constantly now. I get photographs of holes in clouds where there'll be a cloud cover with a big round hole in it.
+Well, I think they're here. I could never speculate about what their motives may be. I can't even speculate about that. All I can say is they're around, and they seem to be, especially in the past couple of years, really around a lot, and in a lot of unusual, new ways. Like that thing that's up on your website, up on Coast's website, of that strange sort of smoke trail that was taped over Canada, that's an example of the kind of odd sort of phenomenon that keeps being reported from all around the world. All kinds of not that particular phenomenon, but other weird things seem to be happening. That like there are constantly now. I get photographs of holes in clouds where there'll be a cloud cover with a big round hole in it. What is that about?
 
 [01:55:56] Art Bell:  
-What is that about? Maybe, Whitley, they're concerned about that door opening as well, and maybe that's why they don't. As so many people have said, it that's why they don't land on the White House lawn.
+Maybe, maybe, Whitley, they're concerned about that door opening as well, and maybe that's why they don't. As so many people have said, it that's why they don't land on the White House lawn.
 
 [01:56:07] Whitley Strieber:  
 Maybe it's true. Maybe that maybe they realize that if the door did open, it would ruin us in a particular sense.
