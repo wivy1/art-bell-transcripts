@@ -11,7 +11,13 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Well, this comes under the category of one of the dumbest things I've ever seen, but funny. One of my listeners sent this to me in the upper left-hand corner of, I don't know, some kind of mail. This listener points out, circles the area which is in large bold print in the upper left-hand corner. It says, "$2,000 fine or five years imprisonment or both. If any person, or both, if any person who interferes or obstructs delivery of this letter, or otherwise violates 18 United States Code 1702, ETS EQ, whatever that is, then below that it says C Title 18 Section 1708 U.S. Code, theft of U.S. mail is punishable by fines of up to $2,000, five years in prison or both, and then in bold below that it says, to be opened by addressee only. And then, then you look at who it sent it. It's sent to Occupant, Route 4, Parsons, Kansas. That kind of warning, I've got this. I wish I could, I wish I could show it to you. Actually, I should, I should scan this and put it up on the website. Can you imagine that? A warning that this, this, I mean, this puts the warning under a mattress, makes it pale in comparison. And then the damn thing is addressed to occupant, not even a person by name. But you're going to jail forever if you disturb it. To be opened by addressee only, occupant. Who the hell's occupant? Well, all right. I've got a lot more here, and we'll hold this and kind of sprinkle it in as we move along tonight. Occupant. As you well know, there was some mindless violence that went on, just went on in Hawaii as well, and looks like they've got that under control. The shooting suspect in Hawaii, the Xerox so-called copier killer, who shot and killed seven coworkers, has surrendered, and we'll just have to figure out what was wrong here. If you can ever figure these out, and usually you can, it's a disgruntled employee they think who snapped suddenly for some reason, but you never really know. There, I call them headshakers. Over the years, I've never really understood. While you know, it's insufficient to say that somebody was a disgruntled worker. I mean, that's not enough. You don't go and kill seven coworkers because you are disgruntled, or at least a normal person does not. So to me, it is a headshaker, a sign, if you will, of the quickening. I heard them say, you know, we usually don't have this kind of violence in Hawaii, but I guess the mindless violence even can get to paradise. They said earlier. I guess so. West of the Rockies, you're on the air. Good morning.
 
 [00:19:23] Caller 1 (Andy):  
-Hello. Andy from Clackamas, Oregon.
+Hi, Art.
+
+[00:19:23] Art Bell:  
+Hello.
+
+[00:19:23] Caller 1 (Andy):  
+Andy from Clackamas, Oregon.
 
 [00:19:24] Art Bell:  
 Hello.
@@ -281,13 +287,19 @@ Well, you've seen, of course, the end of the Majestic 12 document.
 Yes, I have,
 
 [00:34:03] Caller 4 (Ron):  
-And it's in there. And what's scary is it was written in 1989,
+And it's in there. And what's scary is it was written in 1989.
 
 [00:34:07] Art Bell:  
-And
+Mm-hmm.
 
 [00:34:07] Caller 4 (Ron):  
-It said that in fact they would have people going into schoolyards and killing innocent children. That's 10 years ago.
+And it said that in fact they would have people going into schoolyards and killing innocent children.
+
+[00:34:14] Art Bell:  
+Mm-hmm.
+
+[00:34:14] Caller 4 (Ron):  
+That's 10 years ago.
 
 [00:34:16] Art Bell:  
 Yeah, that's a good point.
@@ -1028,13 +1040,13 @@ It complicates things. I would think so.
 Huh.
 
 [01:16:07] Unknown Speaker 2:  
-Actually, the spirits actually once they pass into the astral realm don't really want that much to do with earthly beings.
+Actually, the spirits actually once they pass into the astral realm don't really want that much to do with earthly beings. And, uh-
 
 [01:16:15] Art Bell:  
-Now isn't that something? The most
+Now isn't that something? Most-
 
 [01:16:16] Unknown Speaker 2:  
-Surprising.
+It's a little surprising.
 
 [01:16:17] Art Bell:  
 Yeah. Most of the recent movies I've seen have actually indicated that is the case that they really want release from the ties to this world.
@@ -1172,16 +1184,25 @@ Nichiren Shoshu Soka Gakkai.
 That's correct.
 
 [01:22:52] Art Bell:  
-Nam-myoho-renge-kyo. Yes. Yes. Well, I lived in Japan for a decade.
+Nam-myoho-renge-kyo.
+
+[01:22:53] Unknown Speaker 11:  
+You're familiar.
+
+[01:22:54] Unknown Speaker 2:  
+Yes.
+
+[01:22:55] Art Bell:  
+Yes. Well, I lived in Japan for a decade.
 
 [01:22:56] Unknown Speaker 11:  
-Oh,
+Oh.
 
 [01:22:56] Unknown Speaker 2:  
-About that.
+Oh, how about that.
 
-[01:22:58] Art Bell:  
-Huh.
+[01:22:57] Unknown Speaker 11:  
+Oh, that's interesting. Uh-huh.
 
 [01:23:00] Unknown Speaker 2:  
 Then you're very familiar with this, yeah.
@@ -2338,7 +2359,19 @@ Yeah. Can you hear me now?
 A little bit better.
 
 [02:06:11] Caller 27 (Marty):  
-Okay. I'm a visionary astrologer. I look at a chart and I see things, right? And by the way, Art, I want to tell you, you're right on target being a Gemini and interviewing the psychic twins. Right. Right. And I did foresee you leaving the air last October.
+Okay. I'm a visionary astrologer. I look at a chart and I see things, right? And by the way, Art, I want to tell you, you're right on target being a Gemini and interviewing the psychic twins.
+
+[02:06:22] Art Bell:  
+Right.
+
+[02:06:22] Caller 27 (Marty):  
+Good for you.
+
+[02:06:23] Art Bell:  
+Right.
+
+[02:06:24] Caller 27 (Marty):  
+And I did foresee you leaving the air last October.
 
 [02:06:27] Art Bell:  
 Yes.
@@ -2605,13 +2638,13 @@ Yeah, and they, I don't know that that could be. What was the gentleman that pre
 Well, there are many. Jim Berkland is a geologist. Gordon-Michael Scallion is a prophet. So I'm not sure who you mean.
 
 [02:19:12] Caller 30:  
-I was really referring to Jim. Jim Berkland. Okay. Yeah, they found a new fault line under Orange County that's bigger than Northridge, and they're kind of worried about that right now. But he uses the magnetite in animals and and
+I was really referring to Jim. Jim Berkland. Okay. Yeah, they found a new fault line under Orange County that's bigger than Northridge, and they're kind of worried about that right now. But he uses the magnetite in animals and, uh-
 
 [02:19:28] Art Bell:  
 Humans too. We have magnetite as well.
 
-[02:19:30] Caller 30:  
-Yeah, in the pituitary, and I wonder if it would not be statistically better to use bacteria in a petri dish.
+[02:19:31] Caller 30:  
+Yeah, in the pineal gland, and I wonder if it would not be statistically better to use bacteria in a petri dish.
 
 [02:19:40] Art Bell:  
 In a petri dish. Well, that's something I guess they could work on. In other words, to watch the behavior of bacteria. Although I would think the magnetite would be more apparent or more influenced in the larger developed mammals, wouldn't you? East of the Rockies, you're on the air.

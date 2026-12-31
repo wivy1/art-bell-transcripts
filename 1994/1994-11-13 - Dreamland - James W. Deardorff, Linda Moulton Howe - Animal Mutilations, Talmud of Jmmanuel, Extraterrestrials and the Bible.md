@@ -1687,7 +1687,7 @@ All right. Well, let's hold it there. Well, I don't even know that we're still t
 [01:54:07] James W. Deardorff:  
 Well, according to the Talmud of Jmmanuel, this spear thrust did occur. That has a verse about that in the Gospel of John. Evidently, the writer of John and Luke also had a brief glimpse at this Talmud of Jmmanuel, and couldn't do much with it because it was so full of heresies. But that got into the Gospel of John.
 
-And it would appear that when he was in his out-of-body state, I read up on this, and they say you don't feel any pain at all to your body when you're in the out-of-body state, and that such a thing needn't drive you back into the body. And so, in that condition, if he didn't sense any physical flinching or anything? Only natural that the Roman guard would have considered him to be dead. Although he might have wondered when he saw blood come out that a corpse isn't supposed to bleed, so he was sort of remiss in that respect, probably.
+And it would appear that when he was in his out-of-body state, I read up on this, and they say you don't feel any pain at all to your body when you're in the out-of-body state, and that such a thing needn't drive you back into the body. And so, in that condition, if he didn't evince any physical flinching or anything, only natural that the Roman guard would have considered him to be dead. Although he might have wondered when he saw blood come out that a corpse isn't supposed to bleed, so he was sort of remiss in that respect, probably.
 
 [01:55:05] Art Bell:  
 Mm-hmm. What about the removal of the stone?

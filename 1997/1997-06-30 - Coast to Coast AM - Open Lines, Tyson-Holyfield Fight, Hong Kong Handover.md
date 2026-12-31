@@ -14,7 +14,7 @@ Now, I got a fax from somebody named Dan who said they just had a snowstorm in M
 
 And now a little bit of news that you're not going to hear anywhere else, or have not heard anywhere else. Following comes from the International Mars Watch Electronic Newsletter, and was faxed to me. Dear Art, I hope all is well with family. Richard said Richard Hoagland that the Mars probe would have problems. Now there is a storm. How do we know this information is real? Well, this information comes from Jim Bell at Cornell University Department of Astronomy, and listen to this. Friends of Mars, HST, Hubble, Hubble imaging from a few nights ago has detected an enormous dust storm within Valles Marineris. The dust is filling the canyon and is beginning to spill out of the eastern end rather, heading downhill, straight for guess what, the Pathfinder landing site. We have requested additional HST time prior to the landing this Friday, but any supporting ground-based red and blue observations, so as to distinguish dust from the extensive water ice clouds now present of this phenomenon, would be extremely valuable and appreciated. And that is from Jim Bell At Cornell University. So I'm not saying this will cause a delay in landing or a shifting of the landing spot, but if true, it might. It certainly might. So we'll just have to wait and see on this one. But a big storm going right into the area where Pathfinder is due to arrive on the fourth of July.
 
-Now, those of you who have WebTV might go up to my website and notice a number of things tonight. Linda Moulton Howe, we bugged her for a long time. She is a reporter on Dreamland. I was once we discovered one day Miss Idaho in the Miss USA beauty pageant, and so for weeks I bugged her, and finally she came through with photographs, sent them to me, and so I scanned them, and they're up there on the net right now. So if you want to see Linda Moulton Howe in her younger days, what a beauty she was, and still is, by the way. Those are on the website, or you might go up to my website and click on the studio cams. We have five, not five. Three cameras taking photographs of me as I do the program. I think you will particularly enjoy the shirt I'm wearing. One that every U.S. citizen should wear in any confrontation with the government anywhere. You know how they always have those jackets and shirts that say whatever they are. B.A.T.F. F.B.I. D.E.A. Somebody has sent me a T-shirt that I think says it all. It's designed to keep you alive in any domestic difficulty whatsoever. It is a black T-shirt with bright orange lettering that simply says "Civilian." And so you can see me sitting here doing the program. Also, the photographs from Egypt of the secret dig going on between the King and Queen's Chamber have now been annotated by Richard Hoagland. So now you will know what you are looking at. K R C. That's eight eight eight G O L D K R C.
+Now, those of you who have WebTV might go up to my website and notice a number of things tonight. Linda Moulton Howe, we bugged her for a long time. She is a reporter on Dreamland, uh, was once, we discovered one day, Miss Idaho in the Miss USA beauty pageant, and so for weeks I bugged her, and finally she came through with photographs, sent them to me, and so I scanned them, and they're up there on the net right now. So if you want to see Linda Moulton Howe in her younger days, what a beauty she was, and still is, by the way. Those are on the website, or you might go up to my website and click on the studio cams. We have five, not five. Three cameras taking photographs of me as I do the program. I think you will particularly enjoy the shirt I'm wearing. One that every U.S. citizen should wear in any confrontation with the government anywhere. You know how they always have those jackets and shirts that say whatever they are. B.A.T.F. F.B.I. D.E.A. Somebody has sent me a T-shirt that I think says it all. It's designed to keep you alive in any domestic difficulty whatsoever. It is a black T-shirt with bright orange lettering that simply says "Civilian." And so you can see me sitting here doing the program. Also, the photographs from Egypt of the secret dig going on between the King and Queen's Chamber have now been annotated by Richard Hoagland. So now you will know what you are looking at. K R C. That's eight eight eight G O L D K R C.
 
 [00:20:43] Ross Mitchell (recording):  
 Call toll free west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. This is the CBC Radio Network.
@@ -260,10 +260,16 @@ You remember the movie The Wild One?
 Yes, I do.
 
 [00:27:45] Caller 3 (Jeff):  
-Okay, well that's the fiftieth anniversary of
+Okay, well that's the fiftieth anniversary-
+
+[00:27:49] Art Bell:  
+Well?
+
+[00:27:49] Caller 3 (Jeff):  
+Of that happening.
 
 [00:27:51] Art Bell:  
-Of that happening. Of what happening?
+Of what happening?
 
 [00:27:52] Caller 3 (Jeff):  
 Of the Battle of Hollister.
@@ -272,7 +278,7 @@ Of the Battle of Hollister.
 The Battle of Hollister.
 
 [00:27:56] Caller 3 (Jeff):  
-Yeah, the motor.
+Yeah, the, uh, motorcy-
 
 [00:27:57] Art Bell:  
 Maybe I don't remember the Wild One.
@@ -326,7 +332,7 @@ This is Ron in Sioux Falls.
 Sioux Falls, yes, sir.
 
 [00:29:51] Caller 4 (Ron):  
-I was listening last week, and you were saying something about one of the guys who featured the call. One thing had been proven true already, and you were checking into another one.
+I was listening last week, and you were saying something about one of the guys from future that called. One thing had been proven true already, and you were checking into another one.
 
 [00:30:03] Art Bell:  
 Actually, I think both came true.
@@ -449,10 +455,16 @@ Including me.
 Yeah, in Nevada, and he also informed me recently that there were so darn many people with cameras and sneaking around some of these sites that they moved the whole thing down to Arizona.
 
 [00:34:49] Art Bell:  
-I heard it went to Utah. Well, frankly, I think it's still right where it always was.
+I heard it went to Utah.
+
+[00:34:51] Caller 5:  
+Well, I-
+
+[00:34:52] Art Bell:  
+Frankly, I think it's still right where it always was, at Groom Lake.
 
 [00:34:54] Caller 5:  
-Well, like he indicated that one of the reasons is stuff being seen around Phoenix and all that. It's not far from, I think, where I'm.
+Well, he indicated that one of the reasons is stuff being seen around Phoenix and all that. It's not far from, I think, where I'm.
 
 [00:35:04] Art Bell:  
 Now wait a minute. Now hold on. Wouldn't it be a little brainless of anybody testing a secret craft to do it over a city of 2 million plus people?
@@ -527,4 +539,4 @@ There is no way. They really are there. Case closed. See, I can do it just like 
 Okay. Did you notice the day that you saw the sightings of a lot of airplanes flying, which usually doesn't happen? You know, like people know they are there, but the airplanes don't look like from the government. But there are airplanes flying the area, which usually normally doesn't. There's not such a aircraft in the area, but once there's a sighting, you see a lot of them. Have you noticed that?
 
 [00:39:55] Art Bell:  
-No, no, I did notice. Thank you. There was a jet aircraft in the sighting that my wife and I had this last Memorial Day. It was discernible through a good high-powered pair of binoculars as a jet aircraft. I could resolve that. That thing was really trucking. But then, looking back along the double contrail that this jet was laying out, here was this round object glowing like the sun, just about like the sun, actually, and it followed the jet aircraft for a period of time, stopped dead. I sat there for about two or three minutes, hovering, and then took off in altitude and to the south, like about out of hell, until it finally disappeared from view, even with a pair of binoculars. Now you tell me what that was. I certainly have no idea what it was. Was a UFO? So I take a position somewhat different than our governments. As far as I'm concerned, UFOs are real. Case closed. Now that does not mean that UFOs are alien craft. Case closed. It means there are unidentified flying objects. No question about it. Case closed. Now, what they are, we're going to have to wait find out. I suspect one of these days we will. But I'm, you know, I'm with the 8 out of 10 American people who think the government knows a whole lot more about this than they're telling us. And anybody who bought the explanation laid out by Colonel Haynes the other day, well, they're a bunch of crash dummies, as I'm concerned. Anyway, lots on Roswell in the next week. I'm Art Bell, and this is CBC.
+No, no, I did notice. Thank you. There was a jet aircraft in the sighting that my wife and I had this last Memorial Day. It was discernible through a good high-powered pair of binoculars as a jet aircraft. I could resolve that. That thing was really trucking. But then, looking back along the double contrail that this jet was laying out, here was this round object glowing like the sun, just about like the sun, actually, and it followed the jet aircraft for a period of time, stopped dead. I sat there for about two or three minutes, hovering, and then took off in altitude and to the south, like a bat out of hell, until it finally disappeared from view, even with a pair of binoculars. Now you tell me what that was. I certainly have no idea. What it was, uh, was a UFO. So I take a position somewhat different than our governments. As far as I'm concerned, UFOs are real. Case closed. Now that does not mean that UFOs are alien craft. Case closed. It means there are unidentified flying objects. No question about it. Case closed. Now, what they are, we're going to have to wait find out. I suspect one of these days we will. But I'm, you know, I'm with the 8 out of 10 American people who think the government knows a whole lot more about this than they're telling us. And anybody who bought the explanation laid out by Colonel Haynes the other day, well, they're a bunch of crash dummies, far as I'm concerned. Anyway, lots on Roswell in the next week. I'm Art Bell, and this is CBC.

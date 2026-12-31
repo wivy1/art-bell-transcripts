@@ -700,7 +700,13 @@ Good news about a.
 John, as I do the program, I have a computer next to me, and the listeners are able to fire in questions as they listen. And Dan in Flagstaff, Arizona says, "Wouldn't these archons then be angels, unable to exist in our form? You know, that's kind of an angel, right? A spirit or a being down from heaven, but not existing in our form, and yet there since the creative moment, just about, John."
 
 [01:08:40] John Lash:  
-Well, well, sure. You could, in a way, equate archons with angels, but the real issue there is what kind of angels are they, and what are they up to? What are these angels doing?
+Well, well, sure. You could, in a way, equate archons with angels, but the real issue there is what kind of angels are they, and what are they up to?
+
+[01:08:51] Art Bell:  
+That's - well -
+
+[01:08:52] John Lash:  
+What are these angels doing?
 
 [01:08:53] Art Bell:  
 All right. Of all these texts that were produced, I guess let's see, written texts produced 600 BC and 400 AD.
@@ -2140,7 +2146,7 @@ Right. The texts are very specific that they do have mental powers and that they
 Now, when the Bible said that David had slain Goliath and came on to be king, that there were giants in the earth in those days, and that he made sort of a crusade of trying to hunt them down, and I was wondering if you had considered the fact that some of these abilities that pop up in humanity here and there may not be a lingering effect of interbreeding with humans and alien forces, because it seems to me that if it were just a human trait, it would come along more frequently, such as people with good reflexes or a knack for math or some such thing.
 
 [02:49:48] John Lash:  
-Well, I would respond to that first of all by saying that we don't even know what our human potential is, and it may be far greater than we imagine, and that we have as yet realized. Secondly, I would say that I am certain that Gnostic seers and shamans and masters in the mystery schools, which were pre-Christian spiritual centers, had these kinds of powers. They developed them as yogis in the Orient did, and that there is no need to go to an interbreeding theory in order to explain the great powers that are present in the human species. Gnostics certainly, as I quoted earlier, they describe how the archons attempt to interbreed with our species, but they actually aren't able to do so. So they really ruled that out, and that's a very important point. To -
+Well, I would respond to that first of all by saying that we don't even know what our human potential is, and it may be far greater than we imagine, and that we have as yet realized. Secondly, I would say that I am certain that Gnostic seers and shamans and masters in the mystery schools, which were pre-Christian spiritual centers, had these kinds of powers. They developed them as yogis in the Orient did, and that there is no need to go to an interbreeding theory in order to explain the great powers that are present in the human species. Gnostics certainly, as I quoted earlier, they describe how the archons attempt to interbreed with our species, but they actually aren't able to do so. So they really ruled that out, and that's a very important point to take -
 
 [02:50:40] Art Bell:  
 Well, John, do they ever come to the conclusion then that they cannot do it, or are they eternally stuck in the same place of trying to achieve that which they cannot?

@@ -307,7 +307,13 @@ All right.
 it's like, you know, after all, they had John von Neumann and Albert Einstein working on this thing, and I'm, you know, just, you know, a researcher who, you know-
 
 [00:26:41] Art Bell:  
-Okay, how do how do you know that? How do you know they had those people working on this?
+Okay, how do you know that?
+
+[00:26:44] Marshall Barnes:  
+I'm sorry?
+
+[00:26:44] Art Bell:  
+How do you know they had those people working on this?
 
 [00:26:45] Marshall Barnes:  
 Well, because for example, it's some people claim that there are records that show Einstein worked for them for the Navy, but I found in two separate articles from Time Magazine, one was July 5, 1943, the other one was August, I believe, 9th, 1943, mentioning that Einstein was working for the Navy and he was working on quote "mathematical problems" unquote. Also, there's all kinds of records about John von Neumann's involvement with various branches of the military and intelligence community, both during World War II and after. So I mean, we know those guys are around. There's no question about that. So you know, when you talk about people of that caliber, I mean, it seems to me they would have been able to figure out at least how to get to the point where they could try to do that with a boat. Now there was problems that happened when they tried to do it because of the crew, but with in terms of the the you know the idea, the idea it worked. It just wasn't safe to do it around human beings.
@@ -511,19 +517,19 @@ I got a question for your guest.
 All right.
 
 [00:44:27] Caller 1 (Mike):  
-How does magnetics work in space? There's no
+How does magnetics work in space? If he knows anything about that.
 
-[00:44:31] Art Bell:  
-Magnetics
-
-[00:44:31] Caller 1 (Mike):  
-Without that.
+[00:44:32] Marshall Barnes:  
+How does magnetics work-
 
 [00:44:33] Art Bell:  
 How do magnetics work in space?
 
-[00:44:35] Marshall Barnes:  
-Yeah. Yeah, there's nothing to do with the Philadelphia Experiment, so
+[00:44:36] Caller 1 (Mike):  
+Yeah.
+
+[00:44:36] Marshall Barnes:  
+Yeah. Has nothing to do with the Philadelphia Experiment, so why don't you go ahead and tell him?
 
 [00:44:38] Caller 1 (Mike):  
 No, but I was wondering if you knew anything about that.
@@ -531,7 +537,10 @@ No, but I was wondering if you knew anything about that.
 [00:44:41] Art Bell:  
 Well, I would imagine they work just fine.
 
-[00:44:43] Caller 1 (Mike):  
+[00:44:44] Marshall Barnes:  
+Yeah, I mean, like-
+
+[00:44:44] Caller 1 (Mike):  
 No, I mean, did you possibly tap into another planet's magnetic field and travel at the speed?
 
 [00:44:51] Marshall Barnes:  
@@ -556,7 +565,7 @@ Business.
 You know what happens to everything that's in the bend? It doesn't make any sense, you know.
 
 [00:45:25] Art Bell:  
-All right,
+All right. All right. So-
 
 [00:45:25] Marshall Barnes:  
 You know it just doesn't, and I don't buy it. It just no, and no one, no one's been able to address that particular fact.
@@ -655,7 +664,7 @@ Hi. Hey, I'm calling from St. Paul, Minnesota, KSTP area.
 Yes, sir.
 
 [00:48:55] Caller 3:  
-Yes, you previously mentioned Dr. Hawking, in A Brief History of Time, he talks about no such thing as absolute space. So then, from that particular premise, we can conclude that if the ship disappears, that it is only relatively disappearing. That is to say, that it is still there, yet it is not there. You can't visually see it. Optic. Enhance the term optic as you've been using all night long. Now, knowing that all it is creating is an illusion, would it still create a depression in the water? Would it still be visible as an anomaly in the horizon?
+Yes, you previously mentioned Dr. Hawking, in A Brief History of Time, he talks about no such thing as absolute space. So then, from that particular premise, we can conclude that if the ship disappears, that it is only relatively disappearing. That is to say, that it is still there, yet it is not there. You can't visually see it. Optic, to enhance the term optic as you've been using all night long. Now, knowing that all it is creating is an illusion, would it still create a depression in the water? Would it still be visible as an anomaly in the horizon?
 
 [00:49:33] Marshall Barnes:  
 Yeah. Okay. Now, the depression of water. Yes. In fact, all the witness accounts say that you could still see the outline of where the boat was in the water, but you couldn't see the boat. And in terms of like what you were talking about, like you know, disappearing but was still really there. That's what the optical invisibility thing was about. The teleportation aspect of it, which has been some people say it was a mistake, some people say it was done on purpose. That's a whole other part of the story where that's more extreme, where that something something happened and the ship actually teleported. In other words, it was no longer in the water at all, and it went to some other location and then came back again. That's another part of the story. But the initial invisibility factor-yeah, it was still in the water. You could see the depression in the water, but you couldn't see the boat. Excellent.
@@ -2356,7 +2365,7 @@ Mutilation, mutilation. I'm very-
 Right.
 
 [02:13:39] Art Bell:  
-Well aware of it, and they're-
+Well aware of it, and they're call-
 
 [02:13:41] Caller 29 (Andreas):  
 As an excuse.
@@ -3643,10 +3652,10 @@ Point of interest, and they are so exciting. You gotta see them sometime. And th
 Ho!
 
 [03:02:52] Art Bell:  
-There's a little piece of piano in the middle of this. It drives me absolutely nuts. "Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell." Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this song.
+There's a little piece of piano in the middle of this. It drives me absolutely nuts. "Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell." Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this stuff.
 
-[03:03:27] Art Bell:  
-Hello, Mr. Bishop. Coming right up. Piece of piano work that goes down in the annals of all piano work, as far as I'm concerned. I know it's coming up. About now. Oh, that do something to your spine. Let's go lay down on the thing. Anyway, back to business. Talk radio it is on the first-time caller line. You're on the air. Hello.
+[03:03:32] Art Bell:  
+Now listen to this. Coming right up. Piece of piano work that goes down in the annals of all piano work, as far as I'm concerned. Listen. I know it's coming up. About now. Oh! That do something to your spine? Listen to 'em lay down on this thing. Anyway, back to business. Talk radio it is on the first-time caller line. You're on the air. Hello.
 
 [03:04:17] Caller 49 (Jeff):  
 Hi, Art. Jeff calling from Ellensburg, Washington.
@@ -4111,7 +4120,7 @@ I mean, it-
 You know, not knowing-
 
 [03:14:42] Caller 53:  
-You know, we are, we are spiritual beings, and there is no limitation. And you know, if we care to go along with the crowd, things are getting worse. Things will get worse.
+You know, we are, we are spiritual beings, and there is no limitation. And you know, if we care to go along with the crowd that things are getting worse, things will get worse.
 
 [03:14:56] Art Bell:  
 What have you done to make them better?

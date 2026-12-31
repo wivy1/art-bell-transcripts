@@ -972,13 +972,13 @@ Thank you.
 I'm calling you from Hawk Point, Missouri. I'm listening to you on 550, KTRS, and my prediction is that here in Missouri, that New Madrid Fault, we're going to have problems with that New Madrid Fault. There's going to be some type of an earthquake. I believe here. I think we're long overdue here.
 
 [00:55:02] Art Bell:  
-Well, I do. You know, I guess you know there have been people who say, look, it happened at a full moon, and there's some reason to believe these kind of events frequently do more than not. Two, I personally wonder if an event the size of the one we've just had, which I said was biblical in proportion, and it was, how an event of that size could not affect other major fault lines the world.
+Well, I do. You know, I guess you know there have been people who say, look, it happened at a full moon, and there's some reason to believe these kind of events frequently do more than not. Two, I personally wonder if an event the size of the one we've just had, which I said was biblical in proportion, and it was, how an event of that size could not affect other major fault lines in the world.
 
 [00:55:31] Caller 13:  
 Absolutely.
 
 [00:55:31] Art Bell:  
-Including the New Madrid, which of course accounts for what Missouri going backwards when it let loose and other horrible things. So-
+Including the New Madrid, which of course accounts for, what, the Missouri going backwards when it let loose and other horrible things. So-
 
 [00:55:39] Caller 13:  
 Right.
@@ -3114,7 +3114,13 @@ Believe I got through.
 Oh, you have, and you'll be number 103.
 
 [02:40:45] Caller 48 (Laura):  
-Wow. Okay, I like that number. This is Laura in San Diego.
+Wow. Okay, I like that number.
+
+[02:40:47] Art Bell:  
+Okay.
+
+[02:40:47] Caller 48 (Laura):  
+This is Laura in San Diego.
 
 [02:40:49] Art Bell:  
 Right.
@@ -3186,10 +3192,22 @@ Where is Roger Hedgecock?
 Well, you'll have to look up the name. Anyway, all this comes from a gray, and-
 
 [02:42:17] Caller 48 (Laura):  
-Comes from a gray, and he said it was around the area of Las Vegas, July 13th. I asked him, "What is it?" He said, "I can't tell you." I said, "Is it an asteroid?" I'm assuming it's a natural event. I got a message right before that from God saying there were going to be earth changes, so I'm assuming it's a natural something that - beyond our imagination.
+Comes from a gray, and he said it was around the area of Las Vegas, July 13th. I asked him, "What is it?" He said, "I can't tell you." I said, "Is it an asteroid?" I'm assuming it's a natural event. I got a message right before that from God saying there were going to be earth changes, so I'm assuming it's a natural-
+
+[02:42:43] Art Bell:  
+Okay.
+
+[02:42:43] Caller 48 (Laura):  
+Something that-
 
 [02:42:44] Art Bell:  
-All right. Well, I'm going with the planet doomed. I mean, that's going to be-
+All right. Well, I'm going-
+
+[02:42:45] Caller 48 (Laura):  
+Beyond our imagination.
+
+[02:42:46] Art Bell:  
+I'm going with the planet doomed. I mean, that's going to be-
 
 [02:42:49] Caller 48 (Laura):  
 That's bad.

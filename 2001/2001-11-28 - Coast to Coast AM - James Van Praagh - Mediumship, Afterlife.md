@@ -1115,9 +1115,9 @@ Certainly have.
 It works. It's effective. It heals, and they've proven it with control groups scientifically. It works. Nobody knows how. Now I asked Dean Radin last night, Dean, if we had two groups, one very religious with a great deal of faith, praying to God for somebody's return to health, and we had a second control group of atheists, complete atheists, but people who went into deep contemplative, concentrating states, and projected, you know, white light or projected whatever they wanted to project to heal a person. What difference would you expect? A totally honest answer. And he said, "Well, I might expect that the atheists would do just as well or better." How would you answer that?
 
 [01:04:46] James Van Praagh:  
-I agree with him to a point. I would say yes, they would do well. They would heal. They would have similar results. Except, I think those who have more of an awareness or consciousness with their prayers or with their thoughts, the quality of the healing would be better and perhaps faster. That's what I would say. It's the content. The content of the thought. You see, every single person, like I said, and I can't get away from this, but it's true. Everything is energy, and our thoughts-we're constantly creating. My belief system is that every single individual is made of that God spark, the creative spark, and that we are constantly creating with our thoughts. And we are really responsible for what we create in our lives, and we can choose how we want to create with that thought.
+I agree with him to a point. I would say yes, they would do well. They would heal. They would have similar results. Except, I think those who have more of an awareness or consciousness with their prayers or with their thoughts, the quality of the healing would be better and perhaps faster. That's what I would say. It's the content. The content of the thought. You see, every single person, like I said, and I can't get away from this, but it's true. Everything is energy, and our thoughts-we're constantly creating. My belief system is that every single individual is made of that God spark, the creative spark, and that we are constantly creating with our thoughts. And we are really responsible for what we create in our lives, and we can choose how we want to create with that thought. Good, bad.
 
-[01:05:39] Art Bell:  
+[01:05:40] Art Bell:  
 Do you think we are all, in one sense, connected?
 
 [01:05:43] James Van Praagh:  
@@ -1412,10 +1412,10 @@ Wow,
 Interesting, isn't it? So there is a
 
 [01:31:15] Art Bell:  
-No, it's frightening.
+No, it's frightening, actually.
 
 [01:31:16] James Van Praagh:  
-Yeah, and Beth, thank you. And there is, there's no God that sits in judgment. So you go here, there, you go there, you go there. You judge yourself, and we could be our harshest judges.
+Yeah. Thank you. And there is, there's no God that sits in judgment. So you go here, there, you go there, you go there. You judge yourself, and we could be our harshest judges.
 
 [01:31:26] Art Bell:  
 I'm already harsh on myself.
@@ -1844,10 +1844,10 @@ And one of the questions was a premonition. And the editor wrote in some answers
 Wow.
 
 [01:52:26] James Van Praagh:  
-That afternoon, that night, I was cleaning off my dining room table. My wallet fell onto the floor. A $5 bill came out with Lincoln's head standing. Okay. Now the next week, I was doing a mini. They're doing this miniseries with Ted Danson, and I went up to Vancouver to watch them film it. They hand us as we check into the hotel room a cast sheet, a call sheet, and the times and so forth. At the very bottom of that sheet, there is a quote, and it said, "Man makes what he creates." Abraham Lincoln.
+That afternoon, that night, I was cleaning off my dining room table. My wallet fell onto the floor. A $5 bill came out with Lincoln's head standing. Okay. Now the next week, I was doing a mini. They're doing this miniseries with Ted Danson, and I went up to Vancouver to watch them film it. They hand us as we check into the hotel room a cast sheet, a call sheet, and the times and so forth. At the very bottom of that sheet, there is a quote, and it said, "Man makes what he creates." Abraham Lincoln. Okay, four times within-
 
-[01:52:54] Art Bell:  
-Four times. That would be enough.
+[01:52:56] Art Bell:  
+That would be enough.
 
 [01:52:57] James Van Praagh:  
 Three weeks.

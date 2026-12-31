@@ -207,17 +207,17 @@ July of 2006, myself and some friends were walking along Zuma Beach in Malibu. F
 [00:34:40] Art Bell:  
 What is all that?
 
-[00:34:43] Caller 6 (Joe):  
-Excuse me.
+[00:34:41] Caller 6 (Joe):  
+I'm, uh- Excuse me?
 
 [00:34:44] Art Bell:  
 What is all that?
 
 [00:34:45] Caller 6 (Joe):  
-I have a radio. Hold on one second. Okay.
+I have a radio. Hold on one second.
 
 [00:34:48] Art Bell:  
-Turn it down for just the time you're on the air here.
+Okay. Turn it down for just the time you're on the air here.
 
 [00:34:53] Caller 6 (Joe):  
 And I apologize for that, Art. And anyway, I'm highly allergic to bees. I was walking along Zuma Beach, and I walked the whole distance of this beach, and I see all of these bees just washing out of the water. All of them on their backs, all of the ears, legs up in the air, flailing. And I'm being conscious of the bees since I'm allergic, and I'll be damned if I wasn't all the way at the end, and I stepped dead on one of the bees on my right big toe, and for a moment I just started cussing, and because I knew what the impending reaction was going to be,
@@ -301,10 +301,22 @@ All right. Even if something can be authenticated as having been produced or cop
 Well, yeah, I mean, can you unequivocally say that none of this is faked? I mean, could the CIA, KGB, et cetera, fake this stuff? And the answer is, yeah, they could. They'd have to spend a lot of time and money, and effort, and sophistication. But then you realize, well, why do this program of fakery for, you know, close to thirty years, thirty two or three years, with so many mixed purposes and messages, all to sort of say to the Soviets or the Red Chinese, "Don't mess with us. We got ET technology, and or we'll fry your tail." It seems you know when I interview experts in psychological warfare, graduates of the JFK Special Warfare Center down by Fort Bragg, who spent their whole life in military psyops, and they look at this stuff and say, "Wow, this is like really rotten stuff for psychological warfare." There's so many different messages.
 
 [00:48:44] Art Bell:  
-Actually, though, you did just lay down a fairly decent motive. If the Soviets actually thought we had extraterrestrial technology, something really far beyond any-I mean, look what happened when they thought we were deploying Star Wars-scared the hell out of them. Virtually caused them to throw up their hands. So, yeah, and
+Actually, though, you did just lay down a fairly decent motive.
+
+[00:48:49] Ryan S. Wood:  
+Yeah.
+
+[00:48:49] Art Bell:  
+If the Soviets actually thought we had extraterrestrial technology, something really far beyond any-I mean, look what happened when they thought we were deploying Star Wars-scared the hell out of them. Virtually
+
+[00:49:01] Ryan S. Wood:  
+Right.
+
+[00:49:03] Art Bell:  
+Caused them to throw up their hands. So-
 
 [00:49:06] Ryan S. Wood:  
-I agree that is a very good point, Art, and it definitely could be a motive. But the question in my mind is, how would they do it? Would they bother to create a ruckus in the public arena rather than simply slip it to one of their agents to, you know, get it in?
+Yeah, and I agree that is a very good point, Art, and it definitely could be a motive. But the question in my mind is, how would they do it? Would they bother to create a ruckus in the public arena rather than simply slip it to one of their agents to, you know, get it in?
 
 [00:49:26] Art Bell:  
 Well, they might. They actually might create a public ruckus. Why not? In fact, for example, Roswell. Why not create a Roswell, get it going, and then produce some secret documents, leak them somehow to the Soviet Union, and just scare the you know what out of them?
@@ -1197,11 +1209,11 @@ Yeah, that's right.
 [02:10:52] Art Bell:  
 All right, do you have that passage?
 
-[02:10:54] Ryan S. Wood:  
-Yeah,
+[02:10:52] Caller 9 (John):  
+Yeah, could- Yeah, could you still hear me?
 
-[02:10:55] Caller 9 (John):  
-Could you still hear me?
+[02:10:55] Art Bell:  
+Yes.
 
 [02:10:56] Ryan S. Wood:  
 Yeah, I do have that passage.
@@ -1328,13 +1340,19 @@ I have a question regarding the Master MJ-12 list from Ryan's website, and I hav
 Well, the master list I think has multiple tabs on it, and if you go to scientists, you'll find Van Bush's name.
 
 [02:26:01] Caller 13 (Frank):  
-Yeah, but he should be on the master list in a sense, you know, for this because it's directly connected to military. And I have a question also to ask. I've also heard that there's another designation called Majesty 12. What is the difference between Magic 12, Majestic 12, and Majesty 12? And I'll hang up. Okay, thanks a lot.
+Yeah, but he should be on the master list in a sense, you know, for this because it's directly connected to military. And I have a question also to ask. I've also heard that there's another designation called Majesty 12. What is the difference between Magic 12, Majestic 12, and Majesty 12? And I'll hang up.
 
-[02:26:25] Art Bell:  
-Well,
+[02:26:23] Art Bell:  
+Okay.
 
-[02:26:27] Ryan S. Wood:  
-I guess I don't have any documents about Majesty 12, and that's the real reason why I haven't really gone there or any witness statements about that. Been Majestic 12. I'm sure the name has changed to Zodiac or something else. But that's really why I don't have the Majesty thing. And then the linkages of Clay Shaw was. I believe, he was one of the intelligence officers that was interviewed some people in the Maury Island crash case. So that's why his name was on the list. And as far as Lee Harvey Oswald goes, I have to go look at it again. It's a big name; it attracts people's attention. And if it's not a clear linkage, I have to take it off. But most of it was created from copiously going through all the documents I have and seeing all the to's and froms and all the names that were in the documents.
+[02:26:24] Caller 13 (Frank):  
+Thanks a lot.
+
+[02:26:24] Art Bell:  
+All right. Mm-hmm.
+
+[02:26:26] Ryan S. Wood:  
+Well, I guess I don't have any documents about Majesty 12, and that's the real reason why I haven't really gone there or any witness statements about that. Been Majestic 12. I'm sure the name has changed to Zodiac or something else. But that's really why I don't have the Majesty thing. And then the linkages of Clay Shaw was. I believe, he was one of the intelligence officers that was interviewed some people in the Maury Island crash case. So that's why his name was on the list. And as far as Lee Harvey Oswald goes, I have to go look at it again. It's a big name; it attracts people's attention. And if it's not a clear linkage, I have to take it off. But most of it was created from copiously going through all the documents I have and seeing all the to's and froms and all the names that were in the documents.
 
 [02:27:45] Art Bell:  
 Okay, Ryan, out of the country to Mexico, Jim, you're on the air with Ryan Wood.
@@ -1420,7 +1438,7 @@ Yeah. Well, the MUFON Mutual UFO Network would love to hear a report, and somebo
 Yeah, particularly in a multiple witness situation like that, or a multiple encounter situation like that. I would say, as Ryan just suggested, go to MUFON, report it. Jot in Texas, you're on the air with Ryan Wood. Hi.
 
 [02:34:27] Caller 16 (Jot):  
-Hi, hi, Art. I've got an encounter with the space baby thrown in that I'd like to share with you. About 13 years ago, I lived in Dallas, Texas, and my wife and I were asleep one night, and I heard an oscillating low decibel noise getting closer, sounding like it getting closer. We were asleep, and that's what woke me up. I'm kind of a light sleeper, and I remember a blue light filled the room. It was a thick light, almost like being in a fog. And then that's all I remember about that part. And then I remember being in my. I've got two boys; they were three and five at the time. I'm 50 years old now, and I remember being with my wife, playing with a child that wasn't really. It wasn't either of them. In one of them's bed, in their bedroom, and then I remember hearing that low-frequency oscillating sound coming, and I remember shaking uncontrollably with fear. The next thing I remember was lying in my bed, and all of a sudden I don't know what woke me up, but I sat straight up in my bed. My wife was laying asleep next to me, and bounding up on the bed was a child. That and I said, "Oh Nathan, it's you." And I laid back down again, went to sleep. But I remember it wasn't Nathan. That the child had a bigger head, kind of an almond shaped head, but he looked real similar to my two-year-old who was -
+Hi, hi, Art. I've got an encounter with the space baby thrown in that I'd like to share with you. About 13 years ago, I lived in Dallas, Texas, and my wife and I were asleep one night, and I heard an oscillating low decibel noise getting closer, sounding like it getting closer. We were asleep, and that's what woke me up. I'm kind of a light sleeper, and I remember a blue light filled the room. It was a thick light, almost like being in a fog. And then that's all I remember about that part. And then I remember being in my. I've got two boys; they were three and five at the time. I'm 50 years old now, and I remember being with my wife, playing with a child that wasn't really. It wasn't either of them. In one of them's bed, in their bedroom, and then I remember hearing that low-frequency oscillating sound coming, and I remember shaking uncontrollably with fear. The next thing I remember was lying in my bed, and all of a sudden I don't know what woke me up, but I sat straight up in my bed. My wife was laying asleep next to me, and bounding up on the bed was a child. That and I said, "Oh Nathan, it's you." And I laid back down again, went to sleep. But I remember it wasn't Nathan. That the child had a bigger head, kind of an almond shaped head, but he looked real similar to my two-year-old who was born-
 
 [02:36:01] Art Bell:  
 That's really an odd story, Jot. Listen, I'm going to have to cut you off. I'm terribly sorry. We're out of time. Ryan, again, the odds of anybody getting through-we had several very, very interesting calls, but in terms of getting a military person, somebody who's been on a crash retrieval, for example, which is-I know exactly what you want-are pretty slim in any given show. So

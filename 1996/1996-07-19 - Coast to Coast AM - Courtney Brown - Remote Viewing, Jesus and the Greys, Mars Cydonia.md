@@ -687,10 +687,28 @@ Right.
 I'm sure.
 
 [01:19:02] Courtney Brown:  
-We we the point is that we truly live in a free will universe, and the remote viewing procedures are mechanical; they are not belief oriented. So anything is possible, including what you just suggested. With that said, however, I want to state that at the Farsight Institute, we take particular efforts, very great efforts, to explain remote viewing in the realm of larger growth unconsciousness. For example, we now know that it is literally the subspace component of all of us, the subspace side of us, of our composite nature. Two things put together, our soul that actually does the perception. And if you look back at it, what did the military use it for? Now this is not a criticism. This is just this was their business and they had to do it this way. But what did they do it for,
+We we the point is that we truly live in a free will universe, and the remote viewing procedures are mechanical; they are not belief oriented. So anything is possible, including what you just suggested. With that said, however, I want to state that at the Farsight Institute, we take particular efforts, very great efforts, to explain remote viewing in the realm of larger growth in consciousness. For example, we now know that it is literally the subspace component of all of us, the subspace side of us, of our composite nature. Two things put together, our soul that actually does the perception. And if you look back at it, what did the military use it for? Now this is not a criticism. This is just this was their business and they had to do it this way. But-
+
+[01:19:55] Art Bell:  
+Same-
+
+[01:19:55] Courtney Brown:  
+But what did they do it for?
 
 [01:19:56] Art Bell:  
-Doctor? The same. Wait, Doctor. The same sort of thing that I'm going to ask you about right now, bringing it back down to ground level. I go through your course. I go to work for some microchip company.
+Doctor, the same-
+
+[01:19:57] Courtney Brown:  
+They used the soul.
+
+[01:19:58] Art Bell:  
+Wait, Doctor. The same sort of thing that I'm going to ask you about right now, bringing it back down to ground level. I go through your course.
+
+[01:20:03] Courtney Brown:  
+Right.
+
+[01:20:03] Art Bell:  
+I go to work for some microchip company.
 
 [01:20:07] Courtney Brown:  
 Right.
@@ -813,7 +831,7 @@ and they have no secrets.
 Yes. Are you sure they are? Well, there are no in your world there are no secrets. Any there are no longer any secrets. That's a frightening prospect. Are you sure they are ETs? I know many have seen beings of light, different beings. How can you be sure these are really extraterrestrials in the very purest form of the meaning? They are living on or have been on other planets in other systems.
 
 [01:33:29] Courtney Brown:  
-Good question. Mark, there's no ambiguity about this. With the exact same procedures that are used to put men and women's lives at stake on the battlefield, and the military had a minimum 85% accuracy, 85% of the time. That was better, by the way, than some of their normal spy stuff. Because you know, when you get physical spies out there, a lot of the physical spies are given disinformation. Not everything you get is correct.
+Good question. Art, there's no ambiguity about this. With the exact same procedures that are used to put men and women's lives at stake on the battlefield, and the military had a minimum 85% accuracy, 85% of the time. That was better, by the way, than some of their normal spy stuff. Because you know, when you get physical spies out there, a lot of the physical spies are given disinformation. Not everything you get is correct.
 
 [01:33:53] Art Bell:  
 Yes.
@@ -1939,10 +1957,19 @@ I'm in Toronto, Canada.
 Toronto, Canada. Okay, go ahead.
 
 [03:14:21] Caller 2:  
-Dr. Brown, you were talking about Roswell, and I was wondering if the army has possession of the bodies, if there were bodies that were found, and if they were Martian or they were gray, or do you have any description on that?
+Dr. Brown, you were talking about Roswell, and-
+
+[03:14:25] Courtney Brown:  
+Yes.
+
+[03:14:26] Caller 2:  
+I was wondering if the army has possession of the bodies, if there were bodies that were found, and if they were Martian or they were gray, or do you have any description on that?
+
+[03:14:38] Art Bell:  
+Good question.
 
 [03:14:38] Courtney Brown:  
-Good question. They were they were gray. They were not Martians. You know the odd thing about that Roswell event. By the way, yes, the wreckage is still around. We even send some remote viewers from time to time to the current location of the wreckage. It's sort of when you get to the point where you can do things like this, you have to think of new targets that will keep the
+They were Greys. They were not Martians. You know the odd thing about that Roswell event. By the way, yes, the wreckage is still around. We even send some remote viewers from time to time to the current location of the wreckage. It's sort of when you get to the point where you can do things like this, you have to think of new targets that will keep the
 
 [03:14:55] Art Bell:  
 Yeah. I understand. Where is the current record?
@@ -1969,10 +1996,10 @@ Good question.
 Oh, they know they know all about what I do, but I do I do different things at Emory than I do at the Farsight Institute. I've clearly separated them out, and also they have a very great respect for academic freedom here at Emory. So at the Farsight Institute, which is a private institute, we teach the remote viewing and we talk about these things. And at Emory University, I teach my courses in nonlinear mathematical applications to social scientific phenomena and other things like that. I keep those things basically separated, and Emory has a very, very strong tradition of intellectual freedom. It's one of the most prestigious universities in the country. But I must say that it started out as a Methodist university long long ago. So it was founded on the basic idea that there is something real to the unseen.
 
 [03:16:29] Caller 3 (Bill):  
-I mean, are they generally supportive? They don't consider you sort of an oddball or something like that.
+I mean, are they generally supportive? They don't consider you sort of an oddball or something like that, or-
 
 [03:16:35] Courtney Brown:  
-Well, you know, it's more benign neglect than anything else, and that's the way it should be because that's the way I've asked it be that way.
+Well, you know, it's more benign neglect than anything else, and that's the way it should be because that's the way I've asked it to be that way.
 
 [03:16:42] Art Bell:  
 All right, fair enough. West of the Rockies, you're on the air with Dr. Brown. Hi.
@@ -2023,7 +2050,13 @@ I'd like to ask Courtney Brown a question.
 Sure.
 
 [03:18:53] Caller 5:  
-My question is: I know Joe McMoneagle. I was at Monroe Institute for two two different weeks, I'd like to find out phone numbers on how to get hold of his Farsight Institute.
+My question is: I know Joe McMoneagle. I was at Monroe Institute for two different weeks.
+
+[03:19:01] Courtney Brown:  
+Great.
+
+[03:19:01] Caller 5:  
+I'd like to find out phone numbers on how to get hold of his Farsight Institute.
 
 [03:19:06] Art Bell:  
 Do you want to give that out, Doctor?

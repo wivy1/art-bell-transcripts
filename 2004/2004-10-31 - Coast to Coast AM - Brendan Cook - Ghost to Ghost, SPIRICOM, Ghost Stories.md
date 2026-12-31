@@ -121,6 +121,9 @@ Play that back, William.
 [00:36:40] William O'Neil (recording):  
 All right, doctor. I'm sorry. I was lighting a cigarette.
 
+[00:36:46] Dr. Mueller (recording):  
+Did you change it, William?
+
 [00:36:48] William O'Neil (recording):  
 Yes, I did, Doctor.
 
@@ -228,6 +231,9 @@ Oh, boy. And I thought maybe you were in your 20s.
 
 [00:41:24] William O'Neil (recording):  
 Well, mentally, I feel like I'm in my 20s, but when I shave, my mirror says, "Who are you fooling, old man?"
+
+[00:41:35] Fred Ingstrom (recording):  
+Yeah, I know what you mean. ... Well, I'll tell you what ... okay?
 
 [00:41:46] William O'Neil (recording):  
 Yeah, it's okay, Fred. Good night.
@@ -593,7 +599,7 @@ Yes, sir. And there is no screaming. You cannot scream. You cannot do anything. 
 I understand many reports, so that you might know, include you know, sex or attempted sex. Yes,
 
 [01:15:04] Caller 3 (Ricky):  
-It felt on your private. It felt like, again, I was paralyzed. I couldn't move. I couldn't do anything. It felt like someone was, something was trying to tickle me with feathers, or just, and that they couldn't. I guess they couldn't figure out what to do. I don't know, but it was terrifying.
+It felt- on your privates, it felt like- and again, I was paralyzed. I couldn't move. I couldn't do anything. It felt like someone was, something was trying to tickle me with feathers, or just, and that they couldn't. I guess they couldn't figure out what to do. I don't know, but it was terrifying.
 
 [01:15:23] Art Bell:  
 God,
@@ -1058,7 +1064,13 @@ Yes, eight witnesses. All right. Well, listen. Thank you very much. Eight witnes
 Vancouver, British Columbia.
 
 [01:40:36] Art Bell:  
-All right. What I'm going to do is just remove your last name. Okay, or I know. You're not supposed to give that. So let's try it again. Your first name is what?
+All right. What I'm going to do is just remove your last name.
+
+[01:40:42] Caller 10 (Valya):  
+Okay, or I know, I-
+
+[01:40:42] Art Bell:  
+You're not supposed to give that. So let's try it again. Your first name is what?
 
 [01:40:46] Caller 10 (Valya):  
 My first name is Valya, and I'm calling from Vancouver, British Columbia.
@@ -1568,7 +1580,13 @@ Hi, Sandy. Welcome to the program.
 Thank you. I've been listening to you for the last few weeks, and I didn't realize you were even on the air. And I just-it's just been a great place to listen.
 
 [02:08:36] Art Bell:  
-Thank you. It's some-it's something a little different right now. I suspect all over the dial, bottom to top, it's nothing but election, election, election. Right. So we're sort of an oasis in the night.
+Thank you. It's some-it's something a little different right now. I suspect all over the dial, bottom to top, it's nothing but election, election, election.
+
+[02:08:46] Caller 19 (Sandy):  
+Right.
+
+[02:08:46] Art Bell:  
+So we're sort of an oasis in the night.
 
 [02:08:49] Caller 19 (Sandy):  
 Right. Well, I have a ghost story to share, and I quite frankly have been so terrified of it that I've not even told anyone about it.
@@ -2041,8 +2059,8 @@ Yes.
 [02:39:08] Caller 25 (Clint):  
 So I knew then which way to run. So I ran the other way towards the city. And I ran and I ran and it was about half a mile from the city actually at this point. So I got to the city. The very edge of the town was a skating rink and my friends were in the car going around in circles yelling my name. So I ran up and I jumped in the car and I said, "Go, go, go!" And so they just started driving quickly down the road. And I told them what I had seen and I thought maybe it was them yelling my name that I had heard, but it was different in my head. And I said, "Why did you guys turn around and come back?" And they were looking scared at this point and they said, "Well, we were driving." And suddenly they turned and looked at each other and said, "Do you feel that?" And he said, "Yeah, Clint's in trouble." So they turned their car around to come back and get me.
 
-[02:39:52] Art Bell:  
-Wow,
+[02:39:51] Art Bell:  
+Huh. Wow.
 
 [02:39:52] Caller 25 (Clint):  
 That's my backstory.

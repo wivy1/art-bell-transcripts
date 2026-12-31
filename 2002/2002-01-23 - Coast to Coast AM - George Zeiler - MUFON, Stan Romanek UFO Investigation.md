@@ -802,13 +802,13 @@ Well, you know, one of the things that we do, we always have concern for our wit
 Yes, right.
 
 [01:06:04] George Zeiler:  
-The psychological effects, looking at the video, are apparent. I mean, initially everybody's stunned. I mean, it's like they're in
+The psychological effects, looking at the video, are apparent. I mean, initially everybody's stunned. I mean, it's like they're in shock.
 
-[01:06:11] Art Bell:  
-Shock.
+[01:06:12] Art Bell:  
+It is shock.
 
 [01:06:13] George Zeiler:  
-It is shock, and because it's sort of surreal, you're kind of going into this slow motion thing. Now, Stan, having had these experiences, Stan is really the enigma of this case.
+And because it's sort of surreal, you're kind of going into this slow motion thing. Now, Stan, having had these experiences, Stan is really the enigma of this case.
 
 [01:06:29] Art Bell:  
 In what sense?
@@ -964,7 +964,13 @@ Sure, and we're in the process of doing those calculations of timing. You time t
 In the atmosphere.
 
 [01:17:20] George Zeiler:  
-Sure, you know, and we're a heavy oxygenated atmosphere, so you bet. That makes it. They just do things that I've never seen craft do. And having come from an Air Force background and an interest in flying and you know air type structure, it's just amazing the things that these things do.
+Sure, you know, and we're a heavy oxygenated atmosphere, so-
+
+[01:17:24] Art Bell:  
+You bet.
+
+[01:17:26] George Zeiler:  
+That makes it- They just do things that I've never seen craft do. And having come from an Air Force background and an interest in flying and you know air type structure, it's just amazing the things that these things do.
 
 [01:17:46] Art Bell:  
 Have you come to a personal conclusion, George, about what we're dealing with? In other words, you certainly said earlier you thought it was extraterrestrial versus some sort of government experiment. Have you come to a fairly firm conclusion in your own mind, after all of these investigations, that we are dealing with some sort of alien or dimensional life form?
@@ -1074,7 +1080,13 @@ Having looked at that, and you know, that's a major question that we at MUFON fa
 Well, we saw the First Amendment, or I wouldn't be here.
 
 [01:28:12] George Zeiler:  
-Well, the First Amendment is one thing. It's another thing when you work in classified projects and you're forced to sign secrecy and oath agreements that commit you to long prison terms or other sanctions that are pretty severe.
+Well, the First Amendment is one thing. It's another thing when you work in classified projects and you're forced to sign secrecy and oath agreements that commit you to long prison terms-
+
+[01:28:29] Art Bell:  
+Mm-hmm.
+
+[01:28:29] George Zeiler:  
+Or other sanctions that are pretty severe.
 
 [01:28:33] Art Bell:  
 Well, there are lots and lots of people listening to you right now who have signed such agreements and have information that would no doubt be of great value to you. I mean, what do you say to these people? They did sign the agreements.

@@ -19,7 +19,13 @@ Yes, sir. Where were you when all of this occurred, Kraig?
 I was in a building just above the very popular Radio City Music Hall marquee, like so many other people in New York City, just starting what we would call just a normal business day. When we first heard the news of the what really was the first what we described as accident, and certainly thought that you know after all this time and all that heavy traffic over New York City that maybe one of those small consumer airplanes, you know, the small civilian airplanes might have accidentally flown into a tall building.
 
 [00:03:50] Art Bell:  
-Oh my! I can imagine though that would be the first thought, of course, that there had been some tragic accident. Sure, yeah,
+Oh my! I can imagine though that would be the first thought, of course, that there had been some tragic accident. Sure.
+
+[00:03:57] Kraig Kitchin:  
+Mm-hmm.
+
+[00:03:57] Art Bell:  
+Yeah.
 
 [00:03:57] Kraig Kitchin:  
 Absolutely. Certainly, the electronic news in New York City and the availability of television newscast and even the radio broadcast, you know, very quickly informed us that it was something much more than that. Which is why I think so many people in New York City and probably to a lesser extent around the country had their televisions on. You know, when we witnessed that just horrific picture that we'll always have in our minds of a commercial airliner just literally going right smack dab into the World Trade Center Tower Number Two.
@@ -741,7 +747,13 @@ Is Mexican television and media? Since you're bilingual, you can certainly tell 
 Oh, they're reporting it exactly the way it's happening, and English and Spanish television is right to the second. And the expression is like I just said: total shock, dismay. They can't believe that such a horrendous thing would happen, you know, in this modern day and age.
 
 [00:56:18] Art Bell:  
-Now I know that you are an American living there. No, you said Canadian. Canadian, that's right. When you hear though that the Mexican border with the U.S. has been closed, and the Canadian border with the U.S., I'm not sure what the status of that is. I imagine it's very-
+Now I know that you are an American living there. No, you said Canadian.
+
+[00:56:24] Caller 10 (Eli):  
+Canadian, yes, that's right.
+
+[00:56:24] Art Bell:  
+But when you hear though that the Mexican border with the U.S. has been closed, and the Canadian border with the U.S., I'm not sure what the status of that is. I imagine it's very-
 
 [00:56:35] Caller 10 (Eli):  
 Closed too.
@@ -1501,7 +1513,13 @@ Yeah, as I reported just before you got on the air, CNN's running a little thing
 Okay, do you think he was acting alone?
 
 [01:56:37] Art Bell:  
-I there's no way to know that, sir. Right, right. Listen, I appreciate your call. Thank you. There's no way to know that, of course. Ah, now I have seen other statements, as I said earlier, indicating that those who harbor those who perpetrated this act will be treated as those who perpetrated the act. You know, America is down but not out, shocked but not defeated. And so those who think that they may have America on its knees had best reconsider. Something like this does, of course, shock us and sadden us. And a state of shock is what I think we're all in right now. I know I am. But we are not defeated, and they cannot imagine, as they watch the coverage of this, that we are defeated. In fact, they should be worried about where they're going to hide, because there will be no place to hide. Rest assured, we'll get them. Wildcard line, you're on the air.
+I there's no way to know that, sir.
+
+[01:56:41] Caller 22:  
+Right, right.
+
+[01:56:43] Art Bell:  
+Listen, I appreciate your call. Thank you. There's no way to know that, of course. Ah, now I have seen other statements, as I said earlier, indicating that those who harbor those who perpetrated this act will be treated as those who perpetrated the act. You know, America is down but not out, shocked but not defeated. And so those who think that they may have America on its knees had best reconsider. Something like this does, of course, shock us and sadden us. And a state of shock is what I think we're all in right now. I know I am. But we are not defeated, and they cannot imagine, as they watch the coverage of this, that we are defeated. In fact, they should be worried about where they're going to hide, because there will be no place to hide. Rest assured, we'll get them. Wildcard line, you're on the air.
 
 [01:57:44] Caller 23 (Brandi):  
 Hello, Mr. Bell.
@@ -1525,7 +1543,13 @@ Right.
 I had a couple of things I wanted to talk about, but first I heard you and another caller talking about how it is that the towers collapsed.
 
 [01:58:04] Art Bell:  
-I haven't heard much discussion about. Oh, you did, all right.
+I haven't heard much discussion about-
+
+[01:58:06] Caller 23 (Brandi):  
+I did.
+
+[01:58:07] Art Bell:  
+Oh, you did, all right.
 
 [01:58:08] Caller 23 (Brandi):  
 On MSNBC earlier today, they said when they built them, they were tested to withstand the largest aircraft at the time.
@@ -2027,14 +2051,20 @@ Not if I was a terrorist. Just of what could happen because of the armaments tha
 [02:31:08] Art Bell:  
 So do I. I think any American president very nearly would retaliate. Any American president would. Some to a greater degree than others. I think that you're probably correct. When the people who did this are identified, it's going to be very swift indeed, and I imagine pretty terrible coming from this president. Yes, I think that.
 
-[02:31:32] Caller 33:  
-Well, my sister called me tonight. I haven't. I had a my child was killed a couple of years ago. I had one child, and so I don't react as hard as most people do. I mean, most people are taking. You know, my sister called me late, and she very seldom calls, and she was really upset. And she, you know, and I just told her that I don't feel there will be any more coming. Like you had an earlier caller. I don't. I believe the same way he does. I don't think there's going to be more at this present time. But I think that, like you know, like I was just saying before, that there will be a very violent retaliation to what's happened. Again to make my point is I feel that if I were in other countries, you know, close to Afghanistan or close to where this could happen, I would just be concerned that something may start going up, you know, and you would just go up. I'd be worried about it because America, I mean, they are extremely angered. It's a Pearl Harbor type of thing,
+[02:31:31] Caller 33:  
+Mm-hmm. Well, my sister called me tonight. I haven't. I had a my child was killed a couple of years ago. I had one child, and so I don't react as hard as most people do. I mean, most people are taking. You know, my sister called me late, and she very seldom calls, and she was really upset. And she, you know, and I just told her that I don't feel there will be any more coming. Like you had an earlier caller. I don't. I believe the same way he does. I don't think there's going to be more at this present time. But I think that, like you know, like I was just saying before, that there will be a very violent retaliation to what's happened. Again to make my point is I feel that if I were in other countries, you know, close to Afghanistan or close to where this could happen, I would just be concerned that something may start going up, you know, and you would just go up. I'd be worried about it because America, I mean, they are extremely angered. It's a Pearl Harbor type of thing,
 
 [02:32:39] Art Bell:  
-And it is. But you know, I just I'm trying to imagine a scenario in my head that would have the United States retaliating in some massive way against foreign capitals and cities, and I just don't see. No, I don't believe that.
+And it is. But you know, I just I'm trying to imagine a scenario in my head that would have the United States retaliating in some massive way against foreign capitals and cities,
 
-[02:32:59] Caller 33:  
-I don't think that would be caused by America focusing or aiming at the wrong places. What I believe could happen is somehow, who knows what other governments could be behind Bin Laden.
+[02:32:55] Caller 33:  
+Mm-hmm.
+
+[02:32:56] Art Bell:  
+And I just don't see that.
+
+[02:32:57] Caller 33:  
+No, no, I don't believe that. I don't think that would be caused by America focusing or aiming at the wrong places. What I believe could happen is somehow, who knows what other governments could be behind Bin Laden.
 
 [02:33:10] Art Bell:  
 Well, you're right about that. I'm going to take off. Your point is well made, sir.

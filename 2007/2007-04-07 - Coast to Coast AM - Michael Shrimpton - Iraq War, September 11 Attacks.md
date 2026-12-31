@@ -700,14 +700,35 @@ No, with respect, that's a conspiracy theory that just won't wash. Wreckage was 
 [02:06:46] Art Bell:  
 All right, this is interesting. On the international line from Kiev in Ukraine, here is Chris for Michael Shrimpton.
 
+[02:06:53] Michael Shrimpton:  
+Good afternoon.
+
 [02:06:53] Caller 11 (Chris):  
-Good afternoon, Art. Thank God for the C. Crane Wi-Fi radio. You'll remember me. We've spoken about the Philippines before. I hope your wife is doing well. I have a question for the guest. There, you know, the Ukrainian parliament has been disbanded, and for the last couple days, I've been trying to get to the consular office at the embassy and have not been able to because of all the demonstrations and the Russians. There's a strong Russian presence here. Do you have any idea? I mean, it's not really on topic, but we're talking about Russians and stuff. What's going on here? And thank you for taking my call, Art. Because my gosh, I'm just trying to get paperwork done and get out of here.
+Hey, Art.
+
+[02:06:54] Michael Shrimpton:  
+Or good morning.
+
+[02:06:54] Caller 11 (Chris):  
+Thank God for the C. Crane Wi-Fi radio. You'll remember me. We've spoken about the Philippines before. I hope your wife is doing well. I have a question for the guest. There, you know, the Ukrainian parliament has been disbanded, and for the last couple days, I've been trying to get to the consular office at the embassy and have not been able to because of all the demonstrations and the Russians. There's a strong Russian presence here. Do you have any idea? I mean, it's not really on topic, but we're talking about Russians and stuff. What's going on here?
+
+[02:07:28] Michael Shrimpton:  
+Well-
+
+[02:07:28] Caller 11 (Chris):  
+And thank you for taking my call, Art. Because my gosh, I'm just trying to get paperwork done and get out of here.
 
 [02:07:33] Michael Shrimpton:  
-It's all the pressure. I've never been to Kiev. I've been to Minsk. That's about the closest I've been to Kiev. We must be slightly careful about Ukraine. The Germans want the Germans and the Russians are strategic competitors, and Ukraine is very much a political battleground. I think the Russians are particularly concerned about some German influence with the current president. There's a lot of politics behind the Ukraine. It's not just what it appears on the surface. And I have a little bit of sympathy for President Putin. I share President Bush's view of President Putin. I think he's a man we can do business with. I think he's basically a good man. And I see Russia as more of a strategic partner with the United States and the UK as she was in World War Two, we could not have won World War Two without the Russians.
+It's always a pleasure to hear f- I've never been to Kiev. I've been to Minsk. That's about the closest I've been to Kiev. We must be slightly careful about Ukraine. The Germans want the Germans and the Russians are strategic competitors, and Ukraine is very much a political battleground. I think the Russians are particularly concerned about some German influence with the current president. There's a lot of politics behind the Ukraine. It's not just what it appears on the surface. And I have a little bit of sympathy for President Putin. I share President Bush's view of President Putin. I think he's a man we can do business with. I think he's basically a good man. And I see Russia as more of a strategic partner with the United States and the UK as she was in World War Two, we could not have won World War Two without the Russians.
 
 [02:08:18] Caller 11 (Chris):  
-But is this going to blow up? Because right now you can feel the tension in this city, and my friend is from Lviv. I don't know how to pronounce it. It's Lviv, which is on the western side of Ukraine. There, it's peaceful, but over here, we're it's getting pretty crazy here.
+But is this going to blow up? Because right now you can feel the tension in this city, and my friend is from Lviv. I don't know how to pronounce it. It's L-V-I-V, which is on the western side of Ukraine.
+
+[02:08:29] Michael Shrimpton:  
+Lvov, yeah.
+
+[02:08:29] Caller 11 (Chris):  
+And over there it's peaceful, but over here, we're- it's getting pretty crazy here.
 
 [02:08:33] Michael Shrimpton:  
 Oh yeah, I believe that. There's a lot of tension in Kiev at the moment. I don't think it'll blow up. I think that what we find, what we're seeing in the Ukraine, is a political battle. I doubt very much it's going to hit the streets, but I may be wrong. I think your plan of getting out of town, get out of Dodge, would be my advice.

@@ -165,7 +165,13 @@ Just as an aside, I really enjoyed the fidget guy.
 Yeah, yeah, that was unusual radio. I mean, that's what I like doing. If I wanted to sit here and do what everybody else did, I could do that. I don't. Too boring.
 
 [00:29:33] Caller 2 (Paul):  
-Yeah, he really has some nonstop patter that is pretty incredible. Yeah. Okay. So getting on to my other point, which is millennialism.
+Yeah, he really has some nonstop patter that is pretty incredible.
+
+[00:29:37] Art Bell:  
+Yeah.
+
+[00:29:38] Caller 2 (Paul):  
+Okay. So getting on to my other point, which is millennialism.
 
 [00:29:42] Art Bell:  
 Yes.

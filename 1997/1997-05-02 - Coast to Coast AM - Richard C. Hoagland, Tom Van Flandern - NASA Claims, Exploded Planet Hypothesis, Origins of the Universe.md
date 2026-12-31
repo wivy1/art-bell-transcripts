@@ -291,13 +291,25 @@ Did they operate by committee in the beginning?
 [00:25:06] Richard C. Hoagland:  
 No, they operated by individual, courageous administrators or top level management pushing a point, pushing a cause, pushing an idea, and basically, many times, saying, "Damn the torpedoes, full speed ahead." 
 
-And I'll give you a classic example, which put something on the line far more precious than a $2 billion telescope and NASA's reputation. put human lives on the line, and NASA bet on their lives, and they and the nation won. And the example was August of 1968, after Wally Schirra and his compatriots successfully flew in Apollo 7. I remember the absolute shock that went through the technical community, the NASA community, when NASA decided to simply switch around all of the following Apollo missions to take the what they called the full up stack, which was the Saturn V that had never been tested with human beings before, to take the command and service module, which had never been tested beyond low Earth orbit. That had been done in it was going to be done in October, all right. Of you know, hadn't even been flown yet, and the absence of the lunar module, they had no way to get home. Allow the lifeboat mode that came into the fore in Apollo 13, and the upper level management decided gutsy decision. George Low was the guy who did it that they would commit Borman, Lovell, and Anders to go on Christmas Eve to the moon, Alice, to the moon with no way without a prayer of getting home if one critical piece of equipment didn't work, which was the Aerojet General Service Module engine, the 20,000 pound thrust Service Module engine. It had to get them out of lunar orbit to get them back to Earth. And if that engine failed, a single point failure, three men would have died on global television in lunar orbit before the horrified gaze of the entire world.
+And I'll give you a classic example, which put something on the line far more precious than a $2 billion telescope and NASA's reputation. It put human lives on the line.
+
+[00:25:33] Art Bell:  
+Yep.
+
+[00:25:34] Richard C. Hoagland:  
+And NASA bet on their lives, and they and the nation won. And the example was August of 1968, after Wally Shepard and his compatriots successfully flew in Apollo 7. I remember the absolute shock that went through the technical community, the NASA community, when NASA decided to simply switch around all of the following Apollo missions to take the what they called the full up stack, which was the Saturn V that had never been tested with human beings before, to take the command and service module, which had never been tested beyond low Earth orbit. That had been done in it was going to be done in October, all right. Of you know, hadn't even been flown yet, and the absence of the lunar module, they had no way to get home. Allow the lifeboat mode that came into the fore in Apollo 13, and the upper level management decided gutsy decision. George Low was the guy who did it that they would commit Borman, Lovell, and Anders to go on Christmas Eve to the moon, Alice, to the moon with no way without a prayer of getting home if one critical piece of equipment didn't work, which was the Aerojet General Service Module engine, the 20,000 pound thrust Service Module engine. It had to get them out of lunar orbit to get them back to Earth. And if that engine failed, a single point failure, three men would have died on global television in lunar orbit before the horrified gaze of the entire world.
 
 [00:27:15] Art Bell:  
 What pushed that decision?
 
 [00:27:16] Richard C. Hoagland:  
-Well, it's a very good question, and it may have been, you know, the feeling of the Russians breathing down our back. The point is that it wasn't science; it wasn't just to know. It was for God and country and national pride, and it was human beings on the line. And if you don't think the entire agency was risking everything,
+Well, it's a very good question, and it may have been, you know, the feeling of the Russians breathing down our back.
+
+[00:27:25] Art Bell:  
+Exactly.
+
+[00:27:25] Richard C. Hoagland:  
+The point is that it wasn't science; it wasn't just to know. It was for God and country and national pride, and it was human beings on the line. And if you don't think the entire agency was risking everything,
 
 [00:27:38] Art Bell:  
 Sure,
@@ -1135,9 +1147,13 @@ Well, because you haven't followed the work on electrogravitics for the last 30 
 Well, that's probably true. I'm anyway. Everybody, hold on. We'll be right back to this, and when we come back, we're going to move from that to Cydonia, that region of Mars that Richard is very familiar with. You know, the face, the artifacts, those things. From the High Desert, you're listening
 
 [01:32:26] Art Bell:  
-Good morning, everybody. Dr. Van Flandern, Tom Van Flandern is my guest, along with Richard C. Hoagland, and we're discussing a few differences here. I think Dr. Van Flandern is going to have to plan on staying around a little bit because I've got a couple of questions that are probably going to absorb this half hour before we properly get to Cydonia, which is a very very very serious subject all by itself. So in a moment, a couple of pretty serious questions. All right, gentlemen, I want you both to listen to a fax I got, which blasts you both in a way, and then I want your answer, okay? Okay. 
+Good morning, everybody. Dr. Van Flandern, Tom Van Flandern is my guest, along with Richard C. Hoagland, and we're discussing a few differences here. I think Dr. Van Flandern is going to have to plan on staying around a little bit because I've got a couple of questions that are probably going to absorb this half hour before we properly get to Cydonia, which is a very very very serious subject all by itself. So in a moment, a couple of pretty serious questions. All right, gentlemen, I want you both to listen to a fax I got, which blasts you both in a way, and then I want your answer, okay?
 
-It is as follows. Your guests are being deceptive. If these clowns, Baxter's words, don't want to mention Comet Halley, I will. In March of 1986, three spacecraft swung by Comet Halley, Vega One, Vega Two, and Giotto or something, G I O T T O must have been Italian. All took many images of Comet Halley's nucleus from both long range and close in. and close in. As a matter of fact, Giotto was able to resolve features on Comet Halley's nucleus down to the 200 meter level, and not one, repeat not one of the many hundreds of images taken both near and far revealed anything other than one solitary nucleus, 16 kilometers by 7.5 kilometers by 8 kilometers. I can understand Richard not wanting to mention this hard data, but your astronomer should be ashamed of himself for withholding this information from your listeners. Don't take my word for it though. In depth articles on Comet Halley flybys can be found in March 1987 issue of Sky and Telescope and the June '87 issue of Astronomy Magazine. Would you have both of these gentlemen comment on this?
+[01:33:16] Richard C. Hoagland:  
+Okay.
+
+[01:33:17] Art Bell:  
+It is as follows. Your guests are being deceptive. If these clowns, faxer's words, don't want to mention Comet Halley, I will. In March of 1986, three spacecraft swung by Comet Halley, Vega One, Vega Two, and Giotto or something, G I O T T O must have been Italian. All took many images of Comet Halley's nucleus from both long range and close in. As a matter of fact, Giotto was able to resolve features on Comet Halley's nucleus down to the 200 meter level, and not one, repeat not one of the many hundreds of images taken both near and far revealed anything other than one solitary nucleus, 16 kilometers by 7.5 kilometers by 8 kilometers. I can understand Richard not wanting to mention this hard data, but your astronomer should be ashamed of himself for withholding this information from your listeners. Don't take my word for it though. In depth articles on Comet Halley flybys can be found in March 1987 issue of Sky and Telescope and the June '87 issue of Astronomy Magazine. Would you have both of these gentlemen comment on this?
 
 [01:34:37] Richard C. Hoagland:  
 Well, first of all, let me say that I appreciate this faxer. He makes an extremely important point, and it's only because we have so much to cover, and the clock is ticking, and you wanted to cover several different subjects in moderate depth as opposed to great detail.
@@ -2026,12 +2042,18 @@ I understand.
 You have two representatives on your program that didn't know simple things that I know is evidence of the compartmentalization and the bureaucratization of an agency which is in its middle years.
 
 [02:19:55] Art Bell:  
-All right, Richard, I just got a fax and you got a copy of it too, and I'm going to read it. And I want you to react to it. It's from Bob in Morgantown, West Virginia. It says, "Newsflash: STS-82 audio. What did they see? As I was watching live downlink from STS-82 at the end of the fifth EVA, the crew got back into the and the camera changed to Mission Control Center (MCC). Suddenly, the following broke through on the soundtrack: crew voices. What was that flash? That light that flashed by me. There it is again. I thought I must be seeing things. What? I just thought it was my imagination. I saw it too, so it's not. There were two of them. There's another one. What are they? I just saw lights flashing in here. I wonder if they're question mark taking pictures. What is that? There. There's this thing. It just passed in front of us. What are the lights? Which ones? I missed, and then it it it it misses for a second, but I had that one the whole time. Yeah, I had that one too. 
+All right, Richard, I just got a fax and you got a copy of it too, and I'm going to read it. And I want you to react to it. It's from Bob in Morgantown, West Virginia. It says, "Newsflash: STS-82 audio. What did they see? As I was watching live downlink from STS-82 at the end of the fifth EVA, the crew got back into the airlock and the camera changed to Mission Control Center (MCC). Suddenly, the following broke through on the soundtrack: crew voices. What was that flash? That light that flashed by me. There it is again. I thought I must be seeing things. What? I just thought it was my imagination. I saw it too, so it's not. There were two of them. There's another one. What are they? I just saw lights flashing in here. I wonder if they're question mark taking pictures. What is that? There. There's this thing. It just passed in front of us. What are the lights? Which ones? I missed, and then it it it it misses for a second, but I had that one the whole time. Yeah, I had that one too. 
 
 At this point, what may have been the com controller left his desk on the left of the screen and moved to a colleague at the back of mission control to talk to him. The latter leaned forward toward the console as if to operate a switch, and the video cut out." Are you aware of that, Richard?
 
 [02:21:25] Richard C. Hoagland:  
-No, but it should be easy to track down. If this faxer recorded the mission elapsed time, we should be able to go to Houston, pull the tapes, and see exactly what happened. It sounds done with STS-80.
+No, but it should be easy to track down. If this faxer recorded the mission elapsed time, we should be able to go to Houston, pull the tapes, and-
+
+[02:21:35] Art Bell:  
+Yeah.
+
+[02:21:35] Richard C. Hoagland:  
+See exactly what happened. It sounds done with STS-80.
 
 [02:21:38] Art Bell:  
 Exactly, it sounds exactly like the kind of object movement that you were discussing earlier.
@@ -2404,7 +2426,7 @@ Hoagland, it's truly an honor to speak to you. I have a question or suggestion, 
 Go ahead.
 
 [02:39:52] Caller 3 (Kathy):  
-Even though it's an unproven method, has anybody thought of the utilization of Kirlian photography in trying to locate the possible energy residue in the asteroid belt of the planet that merits demise?
+Even though it's an unproven method, has anybody thought of the utilization of Kirlian photography in trying to locate the possible energy residue in the asteroid belt of the planet that met its demise?
 
 [02:40:11] Art Bell:  
 Let me convert that question. Kirlian photography is interesting. I wonder if it might have any any any application, Richard, toward looking toward the energy that you talk about, this this energy that you speak of.

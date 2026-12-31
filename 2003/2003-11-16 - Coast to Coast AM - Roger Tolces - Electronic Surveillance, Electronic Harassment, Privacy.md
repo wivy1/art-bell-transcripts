@@ -224,7 +224,13 @@ Yeah. Have a good day, sir.
 Thank you, Art.
 
 [00:27:25] Art Bell:  
-Right. Take care. West of the Rockies, you're on the air. Hello. Hello. Hello.
+Right. Take care. West of the Rockies, you're on the air. Hello.
+
+[00:27:27] Caller 4:  
+Hello?
+
+[00:27:28] Art Bell:  
+Hello.
 
 [00:27:28] Caller 4:  
 Thanks for having me on, Art.
@@ -233,10 +239,16 @@ Thanks for having me on, Art.
 Ah, yes.
 
 [00:27:31] Caller 4:  
-I'd just like to say, you know, in regards, you know, to this so-called terror war, I really do believe that we're just being lied to wholesale by the government. I really do believe that we are in the quagmire in the desert now,
+I'd just like to say, you know, in regards, you know, to this so-called terror war, I really do believe that we're just being lied to wholesale by the government. I really do believe that we are in the quagmire in the desert now.
 
 [00:27:46] Art Bell:  
-So it would seem. I mean, what do you think U.S. motivation is for what we're doing in Iraq right now? The actual motivation, not the stated stuff, unless you agree with that. But the actual motive. Why are we doing it?
+Yeah.
+
+[00:27:46] Caller 4:  
+So it would seem. I mean,
+
+[00:27:47] Art Bell:  
+What do you think U.S. motivation is for what we're doing in Iraq right now? The actual motivation, not the stated stuff, unless you agree with that. But the actual motive. Why are we doing it?
 
 [00:27:59] Caller 4:  
 I think for the past 30 years that we've been wanting to basically control those natural resources that are in the Persian Gulf area. Because if you control the energy that people have access to, you can also control the development of other countries, you know, in that region. You can remember we have India.
@@ -856,10 +868,10 @@ But it goes on. I mean, I know plenty of instances where I've been able to detec
 Well, here's something I always wondered about. Do you remember the lady who recorded Newt Gingrich's phone call?
 
 [01:03:06] Roger Tolces:  
-Yes, that was yeah,
+Yes, that was, yeah, that was a cell-
 
 [01:03:06] Art Bell:  
-That was still ha ha about that.
+And a brouhaha about that?
 
 [01:03:08] Roger Tolces:  
 Right.
@@ -1911,7 +1923,7 @@ And I said, "Well, who's your girlfriend?" He says, "Well, she's this famous mov
 Sure,
 
 [02:12:48] Roger Tolces:  
-We swept the place out. We figured it was a dropped recorder. I took the tape back to Hollywood to give to my friend Norm Pearl, who at that time was a tape expert. He was you know analyzed tapes. He actually worked on Watergate tapes as well. He since passed on to the spirit world. He's a wonderful guy. Anyway, to make a long story short, I get this phone call about four hours later. He called this. The client calls me up. He says, "Oh my God, she called the president. The FBI is on its way to your house, you know, over there where you are to pick up the tape." Sure enough, doorbell rings about two hours later. Great looking FBI agent lady in the in a suit puts her identification through the door, and I said okay. And she gave me a receipt for the tape, and that's the last I saw of it. She did. Star called the president, and things happened.
+We swept the place out. We figured it was a dropped recorder. I took the tape back to Hollywood to give to my friend Norm Pearl, who at that time was a tape expert. He was you know analyzed tapes. He actually worked on Watergate tapes as well. He since passed on to the spirit world. He's a wonderful guy. Anyway, to make a long story short, I get this phone call about four hours later. He called this. The client calls me up. He says, "Oh my God, she called the president. The FBI is on its way to your house, you know, over there where you are to pick up the tape." Sure enough, doorbell rings about two hours later. Great looking FBI agent lady in the in a suit puts her identification through the door, and I said okay. And she gave me a receipt for the tape, and that's the last I saw of it. She did. The star called the president, and things happened.
 
 [02:13:38] Art Bell:  
 No kidding. Well, that is how the world works, isn't it?
@@ -2328,7 +2340,7 @@ Oh yeah.
 But he does it night after night because he's not-he's-he's got that kind of spirit that's not intimidated.
 
 [02:36:04] Art Bell:  
-Well, you're right.
+Well, you're right. Yeah.
 
 [02:36:07] Roger Tolces:  
 Well, you know, you and I are on the same page, buddy. We're not that far off.
@@ -2349,13 +2361,13 @@ Good morning, Art.
 Speak up, good and loud for us. You're not too loud.
 
 [02:36:21] Caller 14:  
-Okay. Roger, I was an ECM man in the service. The kind of flew around those bombers, and I know about the microwave antennas. I was cooked by it myself while I was in the service, and it's no-it's no fun. Anyhow, and I'm suffering today from internal cooking. And there's no, I have a Simpson wand that I use around, make sure that I'm not in direct contact with any microwave. You know what I'm talking about, since
+Okay. Roger, I was an ECM man in the service. The kind of flew around those bombers, and I know about the microwave antennas. I was cooked by it myself while I was in the service, and it's no-it's no fun. Anyhow, and I'm suffering today from internal cooking. And there's no, I have a Simpson wand that I use around, make sure that I'm not in direct contact with any microwave. You know what I'm talking about, a Simpson-
 
 [02:37:06] Roger Tolces:  
 Yeah, yeah, that's kind of a field strength meter, though. So you're going to have some sensitivity problems with getting accurate measurements.
 
 [02:37:12] Art Bell:  
-But still, what he said, he said he's been cooked, and in fact, it's crude, but that is in fact what happens to you. For example, the example of microwave that you gave earlier, that cooks meat when it's cooking meat and heats coffee, and if it's aimed at you, it slowly cooks you. That's crude, but it's accurate, isn't it?
+Mm-hmm. But still, what he said, he said he's been cooked, and in fact, it's crude, but that is in fact what happens to you. For example, the example of microwave that you gave earlier, that cooks meat when it's cooking meat and heats coffee, and if it's aimed at you, it slowly cooks you. That's crude, but it's accurate, isn't it?
 
 [02:37:35] Roger Tolces:  
 Yeah, yeah, that's accurate.
@@ -2631,10 +2643,10 @@ Haha. Yes, you can. It would be very interesting-thank you-to get somebody like 
 You know, I'm not. I don't have expertise in that area, but I can tell you technically that if you're going to bury gold, you better put it 12 feet down.
 
 [02:48:17] Art Bell:  
-I'm now saying I didn't know that.
+Um, now see, I didn't know that!
 
 [02:48:18] Roger Tolces:  
-Yeah,
+Yeah. Yeah.
 
 [02:48:19] Art Bell:  
 12 feet, huh?
@@ -2697,10 +2709,16 @@ Well, I think people understand you're going to be overloaded, and I can imagine
 It's great, Art,
 
 [02:50:06] Art Bell:  
-And we will have you back again to be sure. Terrific. Roger Tolces, thank you.
+And we will have you back again to be sure.
+
+[02:50:10] Roger Tolces:  
+Terrific.
+
+[02:50:11] Art Bell:  
+Roger Tolces, thank you.
 
 [02:50:12] Roger Tolces:  
-Thank you. And good night.
+Thank you.
 
-[02:50:14] Art Bell:  
-Well, wasn't that something? In case you were wondering about what can be done, you don't have to wonder anymore because we just laid an awful lot out for you. That'll do it for me this weekend. See you again when once again the weekend appears. Until then, Crystal has the words to take us out from the high desert. Good night, all.
+[02:50:13] Art Bell:  
+And good night. Well, wasn't that something? In case you were wondering about what can be done, you don't have to wonder anymore because we just laid an awful lot out for you. That'll do it for me this weekend. See you again when once again the weekend appears. Until then, Crystal has the words to take us out from the high desert. Good night, all.

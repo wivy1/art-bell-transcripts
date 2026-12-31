@@ -390,10 +390,16 @@ I will.
 Okay. Send it to KNY. Well, let's see. How do I want to do this? Art Bell at KNYE. Can you do that?
 
 [00:29:24] Caller 4 (Julie):  
-KNYE.
+KNYE?
 
 [00:29:25] Art Bell:  
-Yes. People get it all messed up. They get dyslexic with it. It's KNYE. I don't know why people want to do it the other way. I won't even say it or it'll stick. But send me that photograph. I'd love to see it.
+Yes.
+
+[00:29:25] Caller 4 (Julie):  
+Yes, I can.
+
+[00:29:26] Art Bell:  
+People get it all messed up. They get dyslexic with it. It's KNYE. I don't know why people want to do it the other way. I won't even say it or it'll stick. But send me that photograph. I'd love to see it.
 
 [00:29:40] Caller 4 (Julie):  
 I well, it'll be me drawing it. I will draw it and send it to you. And it was huge. And I just wanted to let you know that somebody has seen it.
@@ -414,28 +420,40 @@ Oh, hey, Mister Bell. Well, this is an honor. Hey, I just wanted to tell you, I'
 That's the way to do it.
 
 [00:30:24] Caller 5:  
-Yeah, yeah. All right. Yeah, put in a good plug. Anyhow, I only get you for an hour on this, and then I switch over to your antithesis, and that's George Noory, who actually bashed you last night about the whole megastructure thing.
+Yeah, yeah. All right. Yeah, put in a good plug. Anyhow, I only get you for an hour on this, and then I switch over to your antithesis, and that's George Noory, who actually bashed you last night about the whole
+
+[00:30:38] Art Bell:  
+No.
+
+[00:30:38] Caller 5:  
+Megastructure thing.
 
 [00:30:39] Art Bell:  
-No,
-
-[00:30:40] Caller 5:  
-Yes, he-
-
-[00:30:40] Art Bell:  
 No!
 
+[00:30:40] Caller 5:  
+Yeah, yes, he-
+
+[00:30:40] Art Bell:  
+No, he-
+
 [00:30:41] Caller 5:  
-He's just-
+Yeah, he's just-
 
 [00:30:41] Art Bell:  
 He bashed me?
 
 [00:30:44] Caller 5:  
-No, but anyhow,
+No, but anyhow, reason I call is-
 
 [00:30:46] Art Bell:  
-Well, no, wait, no wait but don't just leave it at that. Hold it, hold it, hold it. What did he say?
+Well, no, wait, no wait but don't just leave it at that. Hold it, hold it, hold it.
+
+[00:30:50] Caller 5:  
+Yeah.
+
+[00:30:50] Art Bell:  
+What did he say?
 
 [00:30:52] Caller 5:  
 Oh well, well, this is after he was justifying that the Earth produces oil abiotically. I mean, the guy's out of his mind. He's not, but anyhow, he was saying that you know some people exaggerate what they find or they exaggerate the finds of scientists, which I don't think you were doing at all. I mean, you know, take it for what it's worth. But the reason I call is, I wonder, I listened to you 20 years ago. Do you ever feel like you were set up by Richard Hoagland? And I'll just go off the phone. Thank you so much, Art.
@@ -1888,10 +1906,7 @@ Mm-hmm.
 Okay. And the other night, I don't know if this was a dream or what, but I got woke up, and Wyatt Earp was standing by my bed.
 
 [01:38:22] Art Bell:  
-Oh well, that's yeah, that's not a prior life experience. That's a ghost. Wyatt Earp would be a ghost. So if Wyatt Earp was standing by your bed, that's a ghost. Sorry. I would be more than a little concerned about that. I wonder what would trigger something like that. That-just pure delusion, or it doesn't sound like any sort of prior life experience to me. It sounds like the ghost of Wyatt Earp, right?
-
-[01:38:59] Art Bell:  
-Let's go to Cynthia on Skype.
+Oh well, that's yeah, that's not a prior life experience. That's a ghost. Wyatt Earp would be a ghost. So if Wyatt Earp was standing by your bed, that's a ghost. Sorry. I would be more than a little concerned about that. I wonder what would trigger something like that. That-just pure delusion, or it doesn't sound like any sort of prior life experience to me. It sounds like the ghost of Wyatt Earp, right? Let's go to Cynthia on Skype.
 
 [01:39:02] Caller 26 (Cynthia):  
 Hi.
@@ -1900,7 +1915,7 @@ Hi.
 Hi.
 
 [01:39:05] Caller 26 (Cynthia):  
-My craziest past life experience has been that I was having flashbacks and with of somebody else and with my flashbacks in my current life.
+My craziest past life experience has been that I was having flashbacks and with of somebody else and with my flashbacks for my current life, and, uh-
 
 [01:39:18] Art Bell:  
 You're kind of breaking up on us a little bit here.

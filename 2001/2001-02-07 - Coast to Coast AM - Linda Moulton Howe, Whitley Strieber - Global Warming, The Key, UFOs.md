@@ -446,13 +446,13 @@ Oh, we're well on the way toward doing that.
 Well on the way.
 
 [00:37:46] Art Bell:  
-He said something that I find really intriguing, and some people will find annoying. That God wants companions, supplicants.
+He said something that I find really intriguing, and some people will find annoying. That God wants companions, not supplicants.
 
 [00:37:54] Whitley Strieber:  
-Now I had a someone wrote me an email about that, saying, "Oh, thank you. You said I don't have to serve God." And I thought to myself, "This is a guy who needs to understand the English language. A supplicant is someone who's always begging for favors." Yeah.
+Now I had a someone wrote me an email about that, saying, "Oh, thank you. You said I don't have to serve God." And I thought to myself, "This is a guy who needs to understand the English language. A supplicant is someone who's always begging for favors."
 
-[00:38:10] Art Bell:  
-Well, that's very interesting. That God wants companions. I talked to—I forget, it was some theoretical physicist in the past, Whitley, who said that his concept of the Big Bang, his thoughts about the Big Bang, were that there was one, there was God, and there was only God in the beginning, and that God was a lonely God, and that in effect, he blew himself up, and that all that sprang from that is what we are now, and what the rest of everything we can see and beyond what we can see is, and that he did it out of loneliness. Now that doesn't mean God is no longer there, but he created all that is as companionship.
+[00:38:09] Art Bell:  
+Yeah. Well, that's very interesting, though. God wants companions. I talked to—I forget, it was some theoretical physicist in the past, Whitley, who said that his concept of the Big Bang, his thoughts about the Big Bang, were that there was one, there was God, and there was only God in the beginning, and that God was a lonely God, and that in effect, he blew himself up, and that all that sprang from that is what we are now, and what the rest of everything we can see and beyond what we can see is, and that he did it out of loneliness. Now that doesn't mean God is no longer there, but he created all that is as companionship.
 
 [00:39:02] Whitley Strieber:  
 That's interesting that he would say that. He's right, it is interesting, isn't it? I mean, I sure will, I will tell you that on that night, I did feel, at times, very close to a conscious, aware God. It was awesome at times when I had this conversation with this man. I was fascinated by who he might have been. After it was over, the first thing I did the next morning was I rushed into the bathroom and I realized my extraordinary stupidity and the ease with which I had been manipulated.
@@ -1028,10 +1028,22 @@ Hi, this is Gemini from Oakland.
 Hi there.
 
 [01:36:05] Caller 4 (Gemini):  
-Hi. By the way, that garbage can down the steps reminds me of the group Stomp. Yeah. Anyway, hi, Whitley. All right. I recently read The Key, and I have a comment and then a burning question. Well, first the burning question. I was kind of disturbed by this, and then I started. Like you said, it brings you to question, and that's very good. When he was talking about souls and energetic bodies, and how they could be destroyed by atomic bombs, how they could be captured by unscrupulous entities and be captured forever, and I was starting to think, I was starting to freak out, but then I started thinking, well, but the energetic body is like the astral body, then there's supposed to be the causal body, the super causal body, the spirit. Isn't it sort of like on a computer where you have backup systems and then backup systems for those? I can't think that the whole essence of that person, you know, all those people that were vaporized and you know by those hydrogen bombs or that are captured by these soul catchers that it's forever. I can't.
+Hi. By the way, that garbage can down the steps reminds me of the group Stomp.
 
-[01:37:11] Whitley Strieber:  
-I can't. I don't know either. I don't know the answer to that question. It was one of the most disturbing things that he said. He said the soul is part of nature. That means to me that science can understand it and can include it in the meaning of the world in some way. I don't think that his pronouncements along these lines are necessarily literal truth. I think they're meant to be provocative, to be difficult to swallow, and above all to make us think about who and what we are and what we are doing in the world. That's what I think is the answer to that question.
+[01:36:10] Art Bell:  
+Yeah.
+
+[01:36:11] Caller 4 (Gemini):  
+Anyway, hi, Whitley.
+
+[01:36:12] Whitley Strieber:  
+Hi.
+
+[01:36:13] Caller 4 (Gemini):  
+I recently read The Key, and I have a comment and then a burning question. Well, first the burning question. I was kind of disturbed by this, and then I started. Like you said, it brings you to question, and that's very good. When he was talking about souls and energetic bodies, and how they could be destroyed by atomic bombs, how they could be captured by unscrupulous entities and be captured forever, and I was starting to think, I was starting to freak out, but then I started thinking, well, but the energetic body is like the astral body, then there's supposed to be the causal body, the super causal body, the spirit. Isn't it sort of like on a computer where you have backup systems and then backup systems for those? I can't think that the whole essence of that person, you know, all those people that were vaporized and you know by those hydrogen bombs or that are captured by these soul catchers that it's forever. I can't. I can't.
+
+[01:37:12] Whitley Strieber:  
+I don't know either. I don't know the answer to that question. It was one of the most disturbing things that he said. He said the soul is part of nature. That means to me that science can understand it and can include it in the meaning of the world in some way. I don't think that his pronouncements along these lines are necessarily literal truth. I think they're meant to be provocative, to be difficult to swallow, and above all to make us think about who and what we are and what we are doing in the world. That's what I think is the answer to that question.
 
 [01:37:55] Art Bell:  
 Young lady, might I ask you your overall opinion of the book?
@@ -1094,7 +1106,13 @@ My name is Cheryl in Bakersfield.
 All right, Cheryl in Bakersfield.
 
 [01:41:00] Caller 5 (Cheryl):  
-Hi, Whitley. Hi. I was just listening to your conversation tonight, and the part about Michael really got to me. I mean, it got my attention because in Revelation 12:7, it talks about Michael and his angels, you know, battling the Satan, and Michael wins. And it just... Have you ever considered that... You know, I know Michael was an archangel, just like Gabriel, but I was wondering, have you ever thought about maybe in heaven, Jesus is known as Michael up there, or in heaven...
+Hi, Whitley.
+
+[01:41:01] Whitley Strieber:  
+Hi.
+
+[01:41:02] Caller 5 (Cheryl):  
+I was just listening to your conversation tonight, and the part about Michael really got to me. I mean, it got my attention because in Revelation 12:7, it talks about Michael and his angels, you know, battling with Satan, and Michael wins. And it just... Have you ever considered that... You know, I know Michael was an archangel, just like Gabriel, but I was wondering, have you ever thought about maybe in heaven, Jesus is known as Michael up there, or in heaven...
 
 [01:41:37] Whitley Strieber:  
 I have no idea how to answer that question.
@@ -1103,7 +1121,7 @@ I have no idea how to answer that question.
 Yeah, I just was wondering.
 
 [01:41:42] Whitley Strieber:  
-All I can say, my reaction to this, I thought I'd better win, because we've worked awfully hard down here for that to happen.
+All I can say, my reaction to this, Michael had better win, because we've worked awfully hard down here for that to happen.
 
 [01:41:52] Art Bell:  
 Yeah, I suppose that's true. I'm very interested and always have been very interested in the whole concept of angels. And of course a lot of people think that angels are all fluttery little beings with wings and they go around doing nothing but good.

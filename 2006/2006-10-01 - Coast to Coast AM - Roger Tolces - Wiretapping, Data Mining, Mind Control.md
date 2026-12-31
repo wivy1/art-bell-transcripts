@@ -980,22 +980,28 @@ Yeah, I'm in agreement with that. I don't think that you're going to have mind c
 Okay. Well, you mentioned cell phone radiation. I'm not sure how that controls our minds. How does that work?
 
 [01:45:20] Roger Tolces:  
-Well, as an example, it was interesting. One of the shows that I did with George Noory after we were had talked about some of the clients that we have that have had mental problems relating to being hit with directed energy. He was talking about his young daughter, which was this young lady about eight or nine, who had pressed the parent to buy her a cell phone, and she was a well behaved young lady and had good grades and was cooperative at school. And so the father buys her this cell phone because all her friends have one, and she said, you know, as a safety issue. So she gets the cell phone, and within about a week or two, because she's on at night with her friends because it's after nine o'clock at night, you can talk as much as you want. She's got the cell phone up to her head. Her behavior starts deteriorating at school, where she's becoming rowdy, attention deficit. She's fighting with people. Her grades plummet over the next few weeks, and she becomes this. Her whole demeanor, rather than being a conscientious young person, ends up being this rowdy, disruptive kind of person.
+Well, as an example, it was interesting. One of the shows that I did with George Noory after we were had talked about some of the clients that we have that have had mental problems relating to being hit with directed energy. He was talking about his young daughter, which was this young lady about eight or nine, who had pressed the parent to buy her a cell phone, and she was a well behaved young lady and had good grades and was cooperative at school. And so the father buys her this cell phone because all her friends have one, and she said, you know, as a safety issue. So she gets the cell phone, and within about a week or two, because she's on at night with her friends because it's after nine o'clock at night, you can talk as much as you want. She's got the cell phone up to her head. Her behavior starts deteriorating at school, where she's becoming rowdy, attention deficit. She's fighting with people. Her grades plummet over the next few weeks, and she becomes this. Her whole demeanor, rather than being a conscientious young person, ends up being this rowdy, disruptive kind of person. So the father-
 
 [01:46:28] Art Bell:  
-Cell phone madness.
+Cell phone madness, huh?
 
 [01:46:29] Roger Tolces:  
-A punishment, takes the cell phone away, and in a matter of a couple weeks, her personality goes back to this rather calm, fastidious, serious about her work, able to concentrate, no longer aggressive. And he, when he wrote me the email, he said, "You know, this follows directly what you were saying about how brain functions can be interfered with by microwaves in terms of the electrical operation." So that's just one example, and that came from your radio show. It was a listener that contacted me with this story.
+So the father, as a punishment, takes the cell phone away.
+
+[01:46:33] Art Bell:  
+Uh-huh.
+
+[01:46:33] Roger Tolces:  
+And in a matter of a couple weeks, her personality goes back to this rather calm, fastidious, serious about her work, able to concentrate, no longer aggressive. And he, when he wrote me the email, he said, "You know, this follows directly what you were saying about how brain functions can be interfered with by microwaves in terms of the electrical operation." So that's just one example, and that came from your radio show. It was a listener that contacted me with this story.
 
 [01:47:05] Art Bell:  
 Well, I don't buy it.
 
 [01:47:07] Roger Tolces:  
-You don't?
+You don't think-
 
 [01:47:08] Art Bell:  
-No. I would. Well, it's anecdotal at best, Roger, and secondly, there's no real evidence to show yet that there's harmful radiation that comes from cell phones, particularly that would do that. I'd be more inclined to believe that the nature of her conversations or whatever it was she was talking about on the cell phone was bothering her, as opposed to the actual radiation from the cell phone.
+Now, I would- Well, it's anecdotal at best, Roger, and secondly, there's no real evidence to show yet that there's harmful radiation that comes from cell phones, particularly that would do that. I'd be more inclined to believe that the nature of her conversations or whatever it was she was talking about on the cell phone was bothering her, as opposed to the actual radiation from the cell phone.
 
 [01:47:31] Roger Tolces:  
 Well, this was a behavioral change, and I do have a research paper that I would have to pull out for you that where they had done studies about the safe levels of microwave radiation, and originally those levels were set by the military relating the thermal heating. In other words, if you if the power levels were such that it heated up portions of the body to unacceptable levels, or if it affected your eyes relating to the cataract problems,

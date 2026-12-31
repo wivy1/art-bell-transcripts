@@ -161,7 +161,7 @@ Yeah, I'll buy some of that. You think China really is behind this, huh?
 I think ultimately, in the long run, China's behind this. I think I view it as a proxy war.
 
 [00:19:41] Art Bell:  
-They probably got something to do with it, but I don't think you could pin a big pin on China and say, "Let's go."
+They probably got something to do with it, but I don't think you could pin a big pin on China and say, "Let's go about it," you know.
 
 [00:19:48] Caller 4 (Mike):  
 No, it's not. It's not clear. It's not evident at this point. But I think down the road, in the long run, you know, the Middle East is does provide a large share of petroleum for.
@@ -356,6 +356,12 @@ There's some very, very bad creatures that are just generally termed bad aliens.
 And you're a good alien.
 
 [00:28:38] Caller 7:  
+Yeah.
+
+[00:28:39] Art Bell:  
+Uh-huh.
+
+[00:28:39] Caller 7:  
 Yeah.
 
 [00:28:39] Art Bell:  
@@ -614,7 +620,7 @@ Yeah, there are very short periods in the geological past when large numbers of 
 All right, just for a moment, let's stick with the dinosaurs. I apparently had this misguided belief that they are now much of the oil we're pumping from the ground. Apparently not.
 
 [00:46:20] Peter Ward:  
-Well, that beautiful Sinclair oil sign, all those years as you drive
+Well, that beautiful Sinclair oil sign, all those years as you drive through the Midwest.
 
 [00:46:24] Art Bell:  
 Did it to me, I guess. So, could you describe, Peter, essentially what happened when that hit? In other words, here we've got a world. I don't know how the continents were then. I have no way of knowing. But essentially, breathable air. The dinosaurs were breathing air, right? So, breathable air, and these great big monsters, for the most part, suddenly dropped dead. Now, what actually happened in the world to cause that?
@@ -1823,7 +1829,13 @@ Pardon me.
 Did you tell all this to the screener?
 
 [02:34:50] Caller 30 (John):  
-No. This is leading into my point. I've completed that part. Now I'm going to hit.
+No. This is leading into my point. I've completed that part.
+
+[02:34:52] Art Bell:  
+Yep.
+
+[02:34:52] Caller 30 (John):  
+Now I'm going to hit.
 
 [02:34:53] Art Bell:  
 Very quickly, we're out of time.

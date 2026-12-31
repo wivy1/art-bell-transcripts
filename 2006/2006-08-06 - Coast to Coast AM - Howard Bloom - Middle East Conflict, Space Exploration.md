@@ -1884,7 +1884,7 @@ Well, thanks for those words of support. They mean a lot.
 Okay, take care. West of the Rockies. You're on the air with Howard Bloom. Hi.
 
 [02:36:33] Caller 18:  
-Yeah. Hi, Art. It's a pleasure to speak to you, Howard. Right to the point of where I was going. Corporations that are sponsoring this energy from space. Can you name some of the corporations that are?
+Yeah. Hi, Art. It's a pleasure to speak to you, Howard. Right to the point of where I was going. Corporations that are sponsoring this energy from space. Can you name some of the corporations that are involved in that?
 
 [02:36:51] Howard Bloom:  
 None of them are yet. None of them are yet.
@@ -1893,7 +1893,7 @@ None of them are yet. None of them are yet.
 No corporations?
 
 [02:36:56] Howard Bloom:  
-So no, no corporations at all. And so we have to start from the get-go with this, even though the idea has been around for over 30 years. We're starting from a cold start. Well, there's a lot of technology.
+And so no, no corporations at all. And so we have to start from the get-go with this, even though the idea has been around for over 30 years. We're starting from a cold start. Well, there's a lot of technology.
 
 [02:37:09] Art Bell:  
 That's a fact. There really is nobody sponsoring all of this yet, and that, of course, is one of the problems.

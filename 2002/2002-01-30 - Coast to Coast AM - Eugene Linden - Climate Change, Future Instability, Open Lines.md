@@ -83,13 +83,25 @@ Oh, Brandy, Brandy, you should look at my webcam photo. I mean, I'm here in the 
 Yeah, I heard, and it's you know critters are coming out, and if we don't get another hard freeze, we're going to be so overwhelmed by mosquitoes. And two summers ago, my daughter got encephalitis from a mosquito bite.
 
 [00:22:37] Art Bell:  
-I wonder if anybody, anymore, is doubting the beginning of rapid climate change. Hey,
+I wonder if anybody, anymore, is doubting the beginning of rapid climate change.
 
 [00:22:43] Caller 1 (Brandy):  
-I saw a thing on MSNBC today. They were talking about it. And you know what he said? Brian Williams said, "If we didn't know better, we would think there was something dangerously wrong with the weather."
+Hey, I saw a thing on MSNBC today. They were talking about it. And you know what he said? Brian Williams said, "If we didn't know better, we would think there was something dangerously wrong with the weather."
 
 [00:22:51] Art Bell:  
-Well, if we didn't know better. Yeah, that's right. If we were not soothed every day by those who say, yeah.
+Well, if we didn't know better.
+
+[00:22:52] Caller 1 (Brandy):  
+If we didn't know better.
+
+[00:22:53] Art Bell:  
+Yeah, that's right. If we were not soothed every day by those who say-
+
+[00:22:56] Caller 1 (Brandy):  
+Yeah, if we didn't-
+
+[00:22:57] Art Bell:  
+Yeah.
 
 [00:22:58] Caller 1 (Brandy):  
 Anyway, I called to tell you when you were talking about your ears and your army of bacteria.
@@ -602,7 +614,13 @@ Yes.
 Within the last week, and they don't know anything about last night's show or you or Mel or anything. But she came home and called me and said, "We saw the strangest thing in Laughlin on the way home." She said that she looked over somewhere in the sky, and there was a perfectly vertical black line. And she had, and her husband was driving, and he pulled the car over and stopped so that he could look at it safely.
 
 [00:36:58] Art Bell:  
-Now, do you mean like the black line that one might imagine came up out of the hole that Mel described?
+Now, do you mean like the black line that one might imagine came up out of the hole that
+
+[00:37:02] Caller 8:  
+That's what-
+
+[00:37:02] Art Bell:  
+Mel described?
 
 [00:37:04] Caller 8:  
 That's what occurred to me last night as I was listening to the show, and she had already told me this, and she said it was the strangest thing she'd ever seen in her life, and she just kept saying, "What the hell is that?" And it was in the vicinity of Laughlin.
@@ -614,7 +632,19 @@ Well,
 So there could be another hole.
 
 [00:37:26] Art Bell:  
-There could be another hole. It could be the hole here comes out there. Who knows? I mean, it could be all kinds of things. Could be.
+There could be another hole. It could be the hole here comes out there.
+
+[00:37:31] Caller 8:  
+Oh.
+
+[00:37:31] Art Bell:  
+Who knows? I mean, it could be all kinds of things.
+
+[00:37:33] Caller 8:  
+Could-
+
+[00:37:33] Art Bell:  
+Could be.
 
 [00:37:34] Caller 8:  
 Could be.
@@ -682,7 +712,7 @@ Yeah.
 Oh, it's really late there or early, actually.
 
 [00:42:34] Eugene Linden:  
-Right, right and early.
+Right. Bright and early.
 
 [00:42:36] Art Bell:  
 Well, glad to have you. I hope you're coffeed up and ready to go.
@@ -733,7 +763,13 @@ Right. We went to a budget surplus. It was amazing.
 That's right. And so we and we thought it was the norm. Baby boomers like myself thought this is normal. This is the way it is. But this is not the way it is.
 
 [00:47:44] Art Bell:  
-Well, it's the way it is. It's the way it is. It's the way it is. Sometimes.
+Well, it's the way it is.
+
+[00:47:45] Eugene Linden:  
+Yes. Again, think about how it could unwind.
+
+[00:47:46] Art Bell:  
+It's the way it is. It's the way it is sometimes.
 
 [00:47:49] Eugene Linden:  
 That's right. But it's dangerous to think it's the norm because you make decisions about the future based on that. And if you go back to the '90s, everybody you'll remember was talking about a new era, a new paradigm of economic growth without recessions, no more wars, and we predicated the future based on that. And I think we were missing these gathering forces just beneath the surface. Just that's why I call it The Future in Plain Sight.
@@ -754,13 +790,25 @@ You're right. I remember I've given a I've done a lot of speaking since this boo
 At least they admit it. Yeah,
 
 [00:49:00] Eugene Linden:  
-They admit it because their customer's the government, the U.S. government. That's what they're concerned with.
+They admit it because their customer's the government, the U.S. government.
+
+[00:49:04] Art Bell:  
+Sure.
+
+[00:49:04] Eugene Linden:  
+That's what they're concerned with.
 
 [00:49:05] Art Bell:  
 Sure.
 
 [00:49:05] Eugene Linden:  
-You know, and you're concerned with the next political period. You're concerned with the next quarter for quarterly earnings, and so the short term always beggars the long term. But these changes are happening, and you mentioned that the signals are getting very strong, and I couldn't agree more.
+You know, and you're concerned with the next political period.
+
+[00:49:09] Art Bell:  
+Yep.
+
+[00:49:09] Eugene Linden:  
+You're concerned with the next quarter for quarterly earnings, and so the short term always beggars the long term. But these changes are happening, and you mentioned that the signals are getting very strong, and I couldn't agree more.
 
 [00:49:20] Art Bell:  
 Well, I'm at the point of that because I deal in this kind of material, and the rest of the media won't or doesn't, or doesn't want to. I don't know what the story is, but generally they don't. We're beginning to see now some pretty important science articles being written in prestigious journals, just very, very, very lately, talking about oh, gee, the possibility of rapid climate change. There's...
@@ -1222,7 +1270,13 @@ Well, that's right, but they left a signal about what they were going to do and 
 Did you really?
 
 [01:27:36] Eugene Linden:  
-And what do you think? And they said, we do too. All right. And then I said, well, why hasn't it happened? And they came back and said, "Well, we can't really figure it out, but the best we can figure is that the expertise to mount such an attack does not coincide with the motivations of those who would do it." In other words, you have suicide bombers who don't have the technical expertise, and as we've learned subsequently, to our horror, Osama bin Laden or whoever did these attacks figured that one out.
+And what do you think? And they said, we do too.
+
+[01:27:41] Art Bell:  
+All right.
+
+[01:27:41] Eugene Linden:  
+And then I said, well, why hasn't it happened? And they came back and said, "Well, we can't really figure it out, but the best we can figure is that the expertise to mount such an attack does not coincide with the motivations of those who would do it." In other words, you have suicide bombers who don't have the technical expertise, and as we've learned subsequently, to our horror, Osama bin Laden or whoever did these attacks figured that one out.
 
 [01:28:10] Art Bell:  
 Well, all right, I've got a straight-on question for you. Okay, here it is: President Bush has properly tried to downplay the aspect of Western religion or government versus Islam. Understandably, played it down. Osama's understandably, when he could speak, played it up. It looks like we've got the Taliban sort of, you know, like a fire partially under control, on our way toward control. But the fact of the matter is that eventually, some people believe there may be a war between Islam and the West, and it that's simple between Islam and the West. Islam is radicalizing all over the place. You point out Indonesia, gee, the Philippines, what a mess there! All over the world, really. Are we headed for an ultimate war with Islam?
@@ -1369,10 +1423,22 @@ And then, I mean, look at it now. I mean, what we see is a convergence of enviro
 But whether it's a normal cyclical change and there's rapid climate change that occurs, and geologically there's evidence for it when there was not an industrialized civilization anyway. So, whether it's by the hand of man or a normal cyclical change, fact of the matter is it's probably underway right now, and we are not going to stop it.
 
 [01:42:17] Eugene Linden:  
-That could be. It could be that we're. It is natural, and we're not going to stop it. And I'm not one of those people who says it's 100% certain that it's human cause,
+That could be.
+
+[01:42:18] Art Bell:  
+Yeah, it certainly could.
+
+[01:42:18] Eugene Linden:  
+It could be that we're- it is natural, and we're not going to stop it. And I'm not one of those people who says it's 100% certain that it's human-caused.
 
 [01:42:25] Art Bell:  
-Or even if it is human cause, we're not going to stop it. Either way, we're not going to stop it.
+Or even if it-
+
+[01:42:26] Eugene Linden:  
+But the thing is-
+
+[01:42:26] Art Bell:  
+Even if it is human-caused, we're not going to stop it. Either way, we're not going to stop it.
 
 [01:42:30] Eugene Linden:  
 Well, if it is human cause and it's because of- we can lessen the probability of a flip, and because we don't know what the threshold is, and certainly, we can mitigate things, and so that I mean that's the argument. We talked earlier. It's an argument. Catastrophe that could happen.
@@ -2014,10 +2080,10 @@ Okay. Now, when you talk about the natural patterns of atmosphere and how we cou
 And you know, I think there are many natural cycles in climate that have to do with things as big as changes in the orbit of the Earth and the precession of the axis, and there are various types of ringing, as they call it. You know, also the slow expansion and contraction in the ice sheets, the reactions of the oceans to these changes, and they set up a regular pattern. There is every 1,450 years, for instance, there is a little ice age. We're just coming out of, probably coming out of the last one, as I mentioned earlier, and that's called natural variation. It has a very real effect on climate.
 
 [02:36:46] Art Bell:  
-Are you aware of a NASA plan, Eugene? Wasn't widely circulated, but they're contemplating it because of global warming. They have this idea that they could take a large comet or a large body, direct it toward the Earth, causing it to have a near miss with the Earth, throwing the Earth into a different orbit, further away from the Sun, which would cut down on global warming, and of course, this is go and laugh. It's a serious.
+Are you aware of a NASA plan, Eugene? Wasn't widely circulated, but they're contemplating it because of global warming. They have this idea that they could take a large comet or a large body, direct it toward the Earth, causing it to have a near miss with the Earth, throwing the Earth into a different orbit, further away from the Sun, which would cut down on global warming, and of course, this is- go ahead and laugh. It's a serious idea.
 
 [02:37:19] Eugene Linden:  
-I'm laughing because if I mean you know whoever comes up with that plan ought to be put away. I mean, I just the idea that anyone would be so arrogant. I mean, I can't imagine it, frankly. But that I mean, things happen, even though I can't imagine it. That someone would be so arrogant is to think that they could actually control something like that. It's just beyond my ability to actually to even think about. But people come up with all sorts of weird plans, and you know, I'm not going to say it's impossible that somebody's thinking along those lines. I just hope not.
+Well, I'm laughing because if I mean you know whoever comes up with that plan ought to be put away. I mean, I just the idea that anyone would be so arrogant. I mean, I can't imagine it, frankly. But that I mean, things happen, even though I can't imagine it. That someone would be so arrogant is to think that they could actually control something like that. It's just beyond my ability to actually to even think about. But people come up with all sorts of weird plans, and you know, I'm not going to say it's impossible that somebody's thinking along those lines. I just hope not.
 
 [02:37:54] Art Bell:  
 Oops, decimal point in the wrong place.
@@ -2050,7 +2116,7 @@ Oh well, I'll run through about 10 of them very quickly. I mean, spring coming e
 Right.
 
 [02:39:20] Eugene Linden:  
-These freezers are melting, and these guys have the Inuit have used these things since time immemorial, so I think there are countless indicators. Thermal expansion in the ocean, the rise in sea level, is a very long term.
+These freezers are melting, and these guys have the Inuit have used these things since time immemorial, so I think there are countless indicators. Thermal expansion in the ocean, the rise in sea level, is a very long-term effect.
 
 [02:39:35] Art Bell:  
 Really interesting times we live in, Eugene. Listen.

@@ -386,10 +386,22 @@ You lie, Ed. You I'll see what I can do.
 Okay.
 
 [00:37:35] Art Bell:  
-You shouldn't mention those because there aren't any more of them now that you ask. Now I'm going to get a million requests. I'm going to have to get.
+You shouldn't mention those because there aren't any more of them now that you ask.
 
-[00:37:43] Edward A. Dames:  
-Can I have yours? At any rate,
+[00:37:38] Edward A. Dames:  
+I know.
+
+[00:37:39] Art Bell:  
+Now I'm going to get a million requests.
+
+[00:37:40] Edward A. Dames:  
+I'm going to have to get- Can I have yours? No.
+
+[00:37:44] Art Bell:  
+I ha-
+
+[00:37:44] Edward A. Dames:  
+At any rate,
 
 [00:37:44] Art Bell:  
 I'm sure I have one extra.
@@ -803,7 +815,7 @@ Actually, I got it at the White House. I used to go over to the old Executive Of
 We've got them. STS-50, as a matter of fact. If you look at the footage from STS-50, you can see one of these weapons being used.
 
 [01:20:58] Edward A. Dames:  
-Well, I can't comment on those things, as you but you know, railguns and all that kind of sexy stuff. But not ours. The other guys, and because of the various ways and some of the things that I would brief at the White House were very scary and to the staffers. For instance, how nations might consider using gangrene toxin and incorporated into benign bacteria that like tiny time capsules could be turned on at a distant time, and you would or as I mentioned before. In fact, you know, there was a program that we did here on, and I mentioned that cobra venom be incorporated genetically into certain benign bacteria that are found in the human gut. Oh, somebody used that to write a book. I thought it was very interesting. Oh, great! A lot of line directors out there-they're getting some good info out here. So you'll see lots of substance here in Hollywood. All right, that's how I got Doctor Doom.
+Well, I can't comment on those things, as you might guess, but you know, railguns and all that kind of sexy stuff. But not ours. The other guys, and because of the various ways and some of the things that I would brief at the White House were very scary and to the staffers. For instance, how nations might consider using gangrene toxin and incorporated into benign bacteria that like tiny time capsules could be turned on at a distant time, and you would or as I mentioned before. In fact, you know, there was a program that we did here on, and I mentioned that cobra venom be incorporated genetically into certain benign bacteria that are found in the human gut. Oh, somebody used that to write a book. I thought it was very interesting. Oh, great! A lot of line directors out there-they're getting some good info out here. So you'll see lots of substance here in Hollywood. All right, that's how I got Doctor Doom.
 
 [01:22:10] Art Bell:  
 That's how you were. So actually, it was a White House staffer that conferred that upon you.
@@ -2011,6 +2023,9 @@ No, no, they could have been of earthly origin, but if they were, they were in t
 [02:52:50] Caller 8 (Pete):  
 Wow, a time travel related incident.
 
+[02:52:52] Art Bell:  
+Yep.
+
 [02:52:53] Edward A. Dames:  
 Yes, that's correct.
 
@@ -2227,11 +2242,14 @@ Okay. First one is safe area for people live in France. This is where my parents
 [03:05:18] Edward A. Dames:  
 Okay, Switzerland. Switzerland. Yep, Switzerland, particularly because of the engineered caves and the deep caves, caverns have been engineered, and the glaciers and the water and the rest, the community, those kinds of things.
 
-[03:05:34] Caller 11 (Chris):  
-All right, but France not so good, huh?
+[03:05:34] Art Bell:  
+All right.
+
+[03:05:35] Caller 11 (Chris):  
+But France not too good, huh?
 
 [03:05:37] Edward A. Dames:  
-No, France, no, Liechtenstein and Switzerland.
+No, Fra- no, Liechtenstein and Switzerland.
 
 [03:05:41] Caller 11 (Chris):  
 Okay, what about Okay, personally, I have incurred a lot of debts, mostly trying to heal myself from a condition called chronic fatigue syndrome. Do you have something to say about whether it's good to have debts right now, and also do you have something to say about chronic fatigue syndrome? Have you ever looked at that as a particular condition?
@@ -2255,7 +2273,19 @@ Those are personal decisions. I don't have any recommendations.
 Okay. Fourth question. Have you ever used remote viewing to see if there were secret sites in the U.S. for biological, chemical, and warfare research?
 
 [03:06:40] Edward A. Dames:  
-No, and I don't. I've considered it, but I don't want to look.
+No, and I don't want to look.
+
+[03:06:44] Art Bell:  
+All right. Straight answer.
+
+[03:06:46] Edward A. Dames:  
+Yeah.
+
+[03:06:47] Art Bell:  
+East of the Rock-
+
+[03:06:47] Edward A. Dames:  
+I've considered it, but I don't want to look.
 
 [03:06:49] Art Bell:  
 All right, east of the Rockies. You're on the air with Major Ed Dames. Hi.

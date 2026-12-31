@@ -1483,7 +1483,13 @@ It sure does, Art, and let me, if you wouldn't mind if I kind of dropped a bombs
 They love bombshells.
 
 [02:08:08] Dr. Rod Lewis:  
-Okay, well this is going to be a first that anybody's heard. We were going to publish it in our next issue of the CE Chronicles, but I'll go ahead and throw out a teaser. All these things we're hearing about aliens, especially the alien autopsy film, we have the inside information on what that's all about. But there is a concerted effort going on right now to convince the general public that extraterrestrials exist; that they're real; that they're here. The Alien Autopsy film was a production. Unfortunately, the body is not human. That's correct, but it is not extraterrestrial and has nothing to do with Roswell. But it was designed by Ray Santilli and his Merlin Group specifically to introduce to the people, the general public, the idea that aliens do exist.
+Okay, well this is going to be a first that anybody's heard. We were going to publish it in our next issue of the CE Chronicles, but I'll go ahead and throw out a teaser. All these things we're hearing about aliens, especially the alien autopsy film, we have the inside information on what that's all about. But there is a concerted effort going on right now to convince the general public that extraterrestrials exist; that they're real; that they're here. The Alien Autopsy film was a production.
+
+[02:08:44] Art Bell:  
+Oh.
+
+[02:08:45] Dr. Rod Lewis:  
+Unfortunately, the body is not human. That's correct, but it is not extraterrestrial and has nothing to do with Roswell. But it was designed by Ray Santilli and his Merlin Group specifically to introduce to the people, the general public, the idea that aliens do exist.
 
 [02:09:04] Art Bell:  
 Ray Santilli is not a filmmaker.

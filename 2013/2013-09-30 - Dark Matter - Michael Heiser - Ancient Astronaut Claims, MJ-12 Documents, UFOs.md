@@ -158,7 +158,25 @@ Yeah, I think evolution is a reality. The question in my mind. There are questio
 Right? Isn't it easily said, Mike, that you know God may have started the process of evolution, and that sort of cleans it all up right there?
 
 [00:33:36] Michael Heiser:  
-Yeah, and that's where most of these guys were. I mean, I think there may have been one or two that would be willing to say, it was sort of you know random. In other words, when you take that position that you just articulated that God started the process that involves a deliberate decision. You're speaking of God as a person making intelligent decisions and whatnot. And that's the common view for people who are in the sciences who happen to be Christians who accept evolution. There might have been one or two of these people that I knew that would have taken a step back even from that and made it a little more random, closer to what you would think of as a secular Darwin position. They were somewhere in between there. But I agree with you. I think that that idea, and then that the sub question is, tell me why God couldn't make that decision, you know. Tell me, right? Exactly. You know, how on what basis would you say that God is limited and kept from making that decision? And to me, that just kills the conversation. But you know, again, that that's me. So I'm not troubled by the idea that if there is this thing, this force of nature, you know, and in God's hand, you know, some providential thing that we call evolution, you know, maybe life evolved somewhere else, and then the discussion changes to well, you know, would God have a purpose in that? What would the point be? What's the relationship between that and us? And you know, you get into a whole a number of layers of other questions. But I don't think the discussion needs to stop with the first question, you know, about probability of evolution.
+Yeah, and that's where most of these guys were. I mean, I think there may have been one or two that would be willing to say, it was sort of you know random. In other words, when you take that position that you just articulated that God started the process that involves a deliberate decision. You're speaking of God as a person making intelligent decisions and whatnot. And that's the common view for people who are in the sciences who happen to be Christians who accept evolution. There might have been one or two of these people that I knew that would have taken a step back even from that and made it a little more random, closer to what you would think of as a secular Darwin position. They were somewhere in between there. But I agree with you. I think that that idea, and then that the sub question is, tell me why God couldn't make that decision, you know.
+
+[00:34:32] Art Bell:  
+Well, he could.
+
+[00:34:32] Michael Heiser:  
+Tell me-
+
+[00:34:33] Art Bell:  
+He-
+
+[00:34:33] Michael Heiser:  
+Right. Exactly.
+
+[00:34:34] Art Bell:  
+He could.
+
+[00:34:34] Michael Heiser:  
+You know, how- on what basis would you say that God is limited and kept from making that decision? And to me, that just kills the conversation. But you know, again, that that's me. So I'm not troubled by the idea that if there is this thing, this force of nature, you know, and in God's hand, you know, some providential thing that we call evolution, you know, maybe life evolved somewhere else, and then the discussion changes to well, you know, would God have a purpose in that? What would the point be? What's the relationship between that and us? And you know, you get into a whole a number of layers of other questions. But I don't think the discussion needs to stop with the first question, you know, about probability of evolution.
 
 [00:35:17] Art Bell:  
 Or we simply could have evolved from stardust. I mean, basically, stardust, mud puddles, lightning strikes, you name it, right?
@@ -230,10 +248,7 @@ They're all the same elements.
 I'm going to have- I'm going to have to interrupt you there, Mike. Hold tight, please. We're going to do a break, and I do want to talk to you about the Majestic documents because I know that you had them tested, and you got findings back on the Majestic documents. So we'll talk to you about that, and I want to talk to you now about a new product. The C. Crane Company has a new product, and you are going to love it. You're absolutely going to love it. Nobody makes anything like this. They're called the Senta-40 Wooden Headphones. Now, I know that sounds strange, doesn't it? Wooden headphones. Why would you have wooden headphones? I've got the answer. It's because you get the most incredible response. I mean, when I say a full-bodied bass response, nothing in the world does it like wood. Nobody ever thought of putting wood in headphones before, but you know Bob Crane was a high-end wood craftsman. That's why he has wooden radios, and now it's why he's got wooden headphones. But oh my God, the difference, folks! The sound coming out of these headphones is awesome. Nobody's ever thought of it before, as far as I know. So I want you to try them, and it's not going to cost you $59.95. Now you can see them at `ccrane.com`. Trust this guy to come up with products that are different. Why do these headphones sound better than anybody else's? Well, it's simple. The wood. Think about it. Bass response, and wood, make sense? You want to ask about the Senta-40 wooden headphones? Full range stereo response, of course. Long lasting, built like tanks. Come with a carrying case. And on and on and on. This should just be a duh, you know. Just order them. Call C. Crane. You can call right now. $59.95. The Senta-40 wooden headphones. 1-800-522-8863. Operators are sitting there right now, waiting for you to call. 800-522-8863. The C. Crane Company and the new Senta-40 wooden headphones.
 
 [00:43:59] Art Bell:  
-Yeah.
-
-[00:44:00] Art Bell:  
-Michael Heiser is my guest. So stay right where you are because it's going to be quite a night, ladies and gentlemen.
+Yeah. Mike Heiser is my guest. So stay right where you are because it's going to be quite a night, ladies and gentlemen.
 
 [00:46:18] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-
@@ -296,10 +311,22 @@ Oh, she- Yeah.
 You know, this, what kind of science we've got here.
 
 [00:54:34] Michael Heiser:  
-Yeah, she's going to be well into the nineties because her work is regularly tested in court, like under oath and things like that. So anyone who's interested in her, you know, again, again, could go to her website. She describes different court cases that she's been part of, and you know what she did, what she was.
+Yeah, she's going to be well into the nineties because her work is regularly tested in court, like under oath and things like that. So anyone who's interested in her, you know, again, again, could go to her website. She describes different court cases that she's been part of, and you know what she did, what she was asked.
 
 [00:54:52] Art Bell:  
-No, it's just fine. If it's in the 90s, that's fine. I just wanted to understand the science that we were hearing about. So, you know, I mean, I think genetics is like in the billions, right? Only one chance in 5 billion. That's not your child. So, okay, 90% or better.
+No, it's just fine. If it's in the 90s, that's fine. I just wanted to understand the science that we were hearing about. So, you know, I mean,
+
+[00:55:00] Michael Heiser:  
+It has limitations.
+
+[00:55:01] Art Bell:  
+I think genetics is like in the billions, right? Only one chance in 5 billion. That's not your child. So, okay,
+
+[00:55:08] Michael Heiser:  
+Right, right.
+
+[00:55:09] Art Bell:  
+90% or better.
 
 [00:55:12] Michael Heiser:  
 Right. The so what the end result was of the 17 documents that were tested. Again, it's a limited pool, and only the ones that have an authorship attribution.
@@ -530,13 +557,31 @@ So you believe you do believe, to boil it down, in intelligent design that there
 I think that any creator would have to be a creator like is described in the Bible, and that is totally distinct from creation, and again, characteristics of omn, you know, omnipotence and that sort of thing. I don't believe, however, that creation had to be perfect. In fact, I actually think, and this gets me in trouble again with the Christian camp. I don't think that the Bible describes a perfect creation. That opens all kind of you know worms for that audience. But when you start to say things like, well, the creator would have done this or that, or would not have done this or that, and evolutionists who want to be materialists, you know, who are atheistic, they say these things all the time. Well, you can't have intelligent design because God wouldn't have done this, would he? Well, you're making a theological argument. I hope you realize that, Mister Scientist. That's a theological argument. You're telling me what the deity that you don't believe in would or would not have done. That's not a science-based argument. That is a theological argument. So again, just to get that off the table, I don't believe that that imperfection argues against intelligent design. Let's just put it that way.
 
 [01:29:42] Art Bell:  
-Okay. I accept imperfection. Do you think that the process of evolution is ongoing, as in still?
+Okay.
+
+[01:29:42] Michael Heiser:  
+I accept imperfection.
+
+[01:29:43] Art Bell:  
+Do you think that the process of evolution is ongoing, as in still?
 
 [01:29:49] Michael Heiser:  
-Yeah, I don't see if we accept the idea of evolution, I don't think that there would be any way to coherently demonstrate that it's all stopped. I don't. I don't know how you'd demonstrate that. I don't see any reason to conclude that.
+Yeah, I don't see if we accept the idea of evolution, I don't think that there would be any way to coherently demonstrate that it's all stopped. I don't. I don't know how you'd demonstrate that.
+
+[01:30:02] Art Bell:  
+Nor do I.
+
+[01:30:02] Michael Heiser:  
+I don't see any reason to conclude that.
 
 [01:30:04] Art Bell:  
-Where do you think we're going, Mike, with quantum physics? It is a real mystery, spooky action at a distance, or whatever it was that Einstein said about it. It is pretty weird stuff to try and wrap your mind around. What do you think?
+Mm-hmm. Where do you think we're going, Mike, with quantum physics? It is a real mystery, spooky action at a distance, or whatever it was that
+
+[01:30:19] Michael Heiser:  
+Mm.
+
+[01:30:19] Art Bell:  
+Einstein said about it. It is pretty weird stuff to try and wrap your mind around. What do you think?
 
 [01:30:25] Michael Heiser:  
 I'm fascinated with. I'm not a physicist. I don't have the mechanical mind to really grasp a lot of this stuff. But I think that stuff is just fascinating. I also think it's the friend of theology. And again, this is going to get me in trouble with that part of your audience, but whatever. Think of it this way: most Christians, many Christians, whether they could tell you where the idea comes from, you know, are really disturbed by the idea that you know God doesn't have everything predestined. If I walk into a room full of Christians to speak on something, I say, "Hey, look, I don't believe that everything is nailed down. I don't believe that foreknowledge, God's foreknowledge, necessitates his predestining of all things." That freaks people out, okay? But that's exactly what quantum physics, you know, has demonstrated. There's this certain random quality to it, and I can show you passages in the New Testament that talk about how creation mirrors the character of the Creator. I can take you to passages that very clearly show that God foreknows things that do not come to pass, and that tells you immediately, point blank, that God knew something that didn't come to pass. Therefore, that thing was not predestinated. But I hate to say it this way: a lot of Christians are not very familiar with their Bible. They aren't aware of a lot of these things in it. Again, the academics, you know, this stuff gets thrown around all the time. But when you try to you know do stuff on the internet, when you try to do stuff on radio, you try to get people interested in the discussion. It, people don't like it. I don't know how else to put it.
@@ -1328,10 +1373,22 @@ It's XM, baby, and we're very serious. To call Art Bell, please manipulate your 
 Isn't it fascinating? We do. We live in an incredible information age, and maybe we're beginning to morph into a situation where all beliefs sort of get mixed up and I don't know, mixed together and ingested, and then somehow or another settled on, and it all comes through the internet. What do you think, Mike?
 
 [02:55:36] Michael Heiser:  
-That's the scariest thing you said all night, Art. Man, it's really scary. It really is because there's just no there's no filter, you know. There and you marry that to the real suspicion of authority, you know, that this generation, you know, has that's growing up with the internet has. Oh my God!
+That's the scariest thing you said all night, Art. Man, it's really scary. It really is because there's just no there's no filter, you know. There and you marry that to the real suspicion of authority, you know, that this generation, you know, has that's growing up with the internet has.
+
+[02:56:00] Art Bell:  
+Oh, I don't know if-
+
+[02:56:00] Michael Heiser:  
+And I- I'm-
 
 [02:56:01] Art Bell:  
-It's not all their fault. It's not all the internet's fault. You know, authority began to go out the window with Richard Nixon.
+It's not all their fault. It's not all the internet's fault.
+
+[02:56:03] Michael Heiser:  
+It's n- I know.
+
+[02:56:04] Art Bell:  
+You know, authority began to go out the window with Richard Nixon.
 
 [02:56:08] Michael Heiser:  
 That's true. That's true. You know, and we are living. Unfortunately, we're living on the very bad capital of a lack of leadership, a lack, a lack of ethics, a lack of trustworthiness, and it. You marry that to access to lots of information, and I don't really care to have you help me sift it. I'm going to do it myself, and it's just a free-for-all. You know, it really is.

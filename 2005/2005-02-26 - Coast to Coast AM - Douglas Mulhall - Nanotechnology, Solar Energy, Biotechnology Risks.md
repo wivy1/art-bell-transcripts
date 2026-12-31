@@ -1472,7 +1472,13 @@ Well, I think actually that's not the short-term risk. The short-term risk is th
 I understand that you are a cheerleader and you're going to come back to the positive side every time you can do it. But I'm really wanting to hold you on line here.
 
 [01:57:28] Douglas Mulhall:  
-Oh no, I'm agreeing with you here, Art. I'm just saying the problem is we have these nanoparticles out there in the environment, but we have not determined their medical impacts, and that's why, for example, the EPA put a huge amount of $9 million, yippee do, into examining the potential medical impacts. Well, it was clear from the conference that I attended last year at the invitation of the Institute of Medicine at the Academy of Sciences that we are way behind on examining the short-term medical risks that are posed by nanoparticles, engineered nanoparticles.
+Oh no, I'm agreeing with you here, Art.
+
+[01:57:30] Art Bell:  
+The whoops-
+
+[01:57:31] Douglas Mulhall:  
+I'm just saying the problem is we have these nanoparticles out there in the environment, but we have not determined their medical impacts, and that's why, for example, the EPA put a huge amount of $9 million, yippee do, into examining the potential medical impacts. Well, it was clear from the conference that I attended last year at the invitation of the Institute of Medicine at the Academy of Sciences that we are way behind on examining the short-term medical risks that are posed by nanoparticles, engineered nanoparticles.
 
 [01:58:11] Art Bell:  
 Well, Douglas, isn't the EPA going to get into the same kind of trouble as the Patent Office?
@@ -1616,7 +1622,19 @@ It may be a risk. It may be a risk, and but actually, Drexler, who first talked 
 Does he explain why?
 
 [02:02:50] Douglas Mulhall:  
-Well, basically, I think he does a very good job of saying, for the same reason that it hasn't happened in nature, because you always get these counterbalancing forces that come up as a sort of environmental immunity to these things before they get totally out of control. But before they get totally out of control, they can still do a lot of damage, and there is no understating the risk from that type of thing. And in the short term, that risk is translated into another kind of gray goo, and that kind of gray goo is what Ray Kurzweil has been talking about as the main risk, and that is engineered viruses.
+Well, basically, I think he does a very good job of saying, for the same reason that it hasn't happened in nature, because you always get these countervailing forces that come up as a sort of environmental immunity to these things before they get totally out of control. But before they get totally out of control,
+
+[02:03:09] Art Bell:  
+Mm.
+
+[02:03:09] Douglas Mulhall:  
+They can still do a lot of damage.
+
+[02:03:11] Art Bell:  
+Mm.
+
+[02:03:12] Douglas Mulhall:  
+And there is no understating the risk from that type of thing. And in the short term, that risk is translated into another kind of gray goo, and that kind of gray goo is what Ray Kurzweil has been talking about as the main risk, and that is engineered viruses.
 
 [02:03:29] Art Bell:  
 Yeah.

@@ -236,7 +236,13 @@ Suburban DC.
 Right.
 
 [00:19:16] Caller 4:  
-Just a really, you know, I'm so thrilled to talk to you, but I've got a mundane question.
+Just a really, you know, I'm so thrilled to talk to you, but I've got-
+
+[00:19:20] Art Bell:  
+Thank you.
+
+[00:19:20] Caller 4:  
+A mundane question.
 
 [00:19:21] Art Bell:  
 Go right ahead.
@@ -1901,7 +1907,7 @@ I'm afraid. I'm afraid. Try and picture that in my mind as I can.
 I know. Unless it was like a big thing,
 
 [01:15:56] Art Bell:  
-That one just visually doesn't work. However, it sounds horrendously dangerous because if you were to connect with the electrical socket,
+Oh, God. That one just visually doesn't work. However, it sounds horrendously dangerous because if you were to connect with the electrical socket,
 
 [01:16:05] Leland Gregory:  
 Yes.
@@ -2389,8 +2395,8 @@ All right. I have not intentionally, folks. I have not listened to these. I've h
 [01:28:36] Leland Gregory:  
 September 12th.
 
-[01:28:37] Art Bell:  
-That's right. That's exactly right. Since September 12th. All right, here we go.
+[01:28:36] Art Bell:  
+Well, since- That's right. That's exactly right. Since September 12th. All right, here we go.
 
 [01:28:42] 911 Call (recording):  
 Yes, I have a problem. Are you on, man? What are you reporting and where are you? Oh, my \*\*\* is too small. Hello?

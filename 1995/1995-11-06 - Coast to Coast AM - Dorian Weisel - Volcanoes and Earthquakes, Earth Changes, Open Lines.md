@@ -387,8 +387,23 @@ Did he have a little briefcase with a contract?
 [00:20:06] Caller 4 (Jeff):  
 No, not yet.
 
-[00:20:07] Caller 4 (Jeff):  
-He he started talking to me, but as he spoke to me, his lips didn't move, I only remember it was thinking in my head, and I only remember basically that he
+[00:20:07] Art Bell:  
+Okay.
+
+[00:20:08] Caller 4 (Jeff):  
+He started talking to me, but as he spoke to me, his lips didn't move. And I only remember-
+
+[00:20:15] Art Bell:  
+Bad sign. Bad, bad sign.
+
+[00:20:16] Caller 4 (Jeff):  
+It was thinking in my head.
+
+[00:20:18] Art Bell:  
+Mm-hmm.
+
+[00:20:18] Caller 4 (Jeff):  
+And I only remember basically that he-
 
 [00:20:24] Art Bell:  
 Did he make you an offer?
@@ -482,10 +497,10 @@ Where'd you go? He got cut off in mid-sentence. Just when we were getting, you g
 
 Now several good faxes here. I feel that you are correct in saying the people are not excited about Bob Dole. I also feel that the reason that we're not excited about Bob Dole is that we are waiting for Newt Gingrich to announce his candidacy. Well, I could get excited about Newt Gingrich. I really, I really like Newt Gingrich. That's it. Whether he's going to get in, I don't know. He goes on. Do I believe in God? Yes. Do I believe in the devil? Hell yes. Says Ray from Bellingham, California. P.S. Love your book. 
 
-And then this is the couch story of all couch stories. It just cleared my fax machine, Art. I mailed this to town so it could be faxed to you. You said go look in my couch to see how much. See, I found 78¢ in my couch last week, and I thought I would ask everybody what they found. Anyway, Art, you said go look in your couch, see how much you could find, report back to you. Well, I have a place many miles deep in the woods for trapping. I lent it out for a couple of years to a hip couple. Now you must promise not to tell any one of my whereabouts, but you may read my finding. First, the couch is a deep seven-foot couch. It's good to sleep on, as many have. I have had it for 20 years. When I went digging, I first found a Smith & Wesson .44 Mag. Next, halfway to middle, I found a double plastic bag full with five kilos of pot. Seeing that I am not a user, I deplore youth getting the stuff. I buried it in my wood stove. Oh, 'I burned it in my wood stove.' Huh? At the other end of the couch, I found no change. But again, in a plastic bag, much smaller. As I counted it, the bills inside came to $10,100. If I put it into a CD, the feds would snoop. The owners hope the owners hope they're not listening. I've had it for eight years, so that is what I found in my couch. P.S. I have no electricity. I listen to your talk show on a battery operated radio. And though he did include where he is, I will not. Now, what does that do to the average? $10,100, a Smith and Wesson, and a couple kilos of pot that he burned in his stove, probably stoning birds for miles around. First-time caller line, you're on the air.
+And then this is the couch story of all couch stories. It just cleared my fax machine, Art. I mailed this to town so it could be faxed to you. You said go look in my couch to see how much. See, I found 78¢ in my couch last week, and I thought I would ask everybody what they found. Anyway, Art, you said go look in your couch, see how much you could find, report back to you. Well, I have a place many miles deep in the woods for trapping. I lent it out for a couple of years to a hip couple. Now you must promise not to tell any one of my whereabouts, but you may read my finding. First, the couch is a deep seven-foot couch. It's good to sleep on, as many have. I have had it for 20 years. When I went digging, I first found a Smith & Wesson .44 Mag. Next, halfway to middle, I found a double plastic bag full with five kilos of pot. Seeing that I am not a user, I deplore youth getting the stuff. I buried it in my wood stove. Oh, 'I burned it in my wood stove.' Huh? At the other end of the couch, I found no change. But again, in a plastic bag, much smaller. As I counted it, the bills inside came to $10,100. If I put it into a CD, the feds would snoop. The owners hope the owners hope they're not listening. I've had it for eight years, so that is what I found in my couch. P.S. I have no electricity. I listen to your talk show on a battery operated radio. And though he did include where he is, I will not. Now, what does that do to the average? $10,100, a Smith and Wesson, and a couple kilos of pot that he burned in his stove, probably stoning birds for miles around. First-time caller line, you're on the air. Hi.
 
 [00:28:02] Caller 4 (Jeff):  
-Hi, Art.
+Ar- Art?
 
 [00:28:04] Art Bell:  
 Yes.
@@ -1029,10 +1044,10 @@ But but his presentation, his lack of speaking the lingo, if you will,
 Yes,
 
 [01:09:49] Dorian Weisel:  
-Makes people count him.
+Makes people discount him.
 
-[01:09:51] Art Bell:  
-Yes, I know that. But see, he does not even pretend to speak the lingo.
+[01:09:49] Art Bell:  
+Well, but he doesn't- Yes. Yes, I know that. But see, he does not even pretend to speak the lingo.
 
 [01:09:56] Dorian Weisel:  
 And more power to him. That keeps him clean.
@@ -1430,10 +1445,16 @@ Oh, I'm in shock. Thank you.
 You're welcome. Where are you?
 
 [01:44:38] Caller 10 (Milani):  
-Aloha from Hawaii. This is Milani.
+Aloha from Kauai. This is Milani.
 
 [01:44:41] Art Bell:  
-Milani. Aloha, sister. Gee, from
+Milani.
+
+[01:44:41] Dorian Weisel:  
+Aloha, sister.
+
+[01:44:42] Art Bell:  
+Gee, from-
 
 [01:44:43] Caller 10 (Milani):  
 It's very interesting that I have to hook up with somebody from the Big Island by satellite.
@@ -2489,10 +2510,13 @@ And you'd get it.
 You bet.
 
 [02:44:05] Art Bell:  
+Mm-hmm.
+
+[02:44:05] Dorian Weisel:  
 In soft cover or hard cover.
 
 [02:44:07] Art Bell:  
-Really.
+Really?
 
 [02:44:07] Dorian Weisel:  
 You bet.
@@ -2547,6 +2571,9 @@ Right.
 
 [02:45:26] Dorian Weisel:  
 And the result is the water level goes up and down.
+
+[02:45:26] Art Bell:  
+Well-
 
 [02:45:30] Caller 22 (Mitch):  
 Dorian, the question I really wanted to ask you was: Do you believe that there's a faction within the USGS that believes that more ought to be done to warn the public about the coming Earth changes?

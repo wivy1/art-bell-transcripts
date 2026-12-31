@@ -194,7 +194,13 @@ That has not generated the kind of thing you're talking about. All of them do in
 Right. I mean, I know you probably haven't had Alex Jones on. I heard the call last night, but we-
 
 [00:17:10] Art Bell:  
-No, I have never had Alex Jones on.
+No, I have never had Alex
+
+[00:17:11] Caller 2 (Matthew):  
+Right.
+
+[00:17:11] Art Bell:  
+Jones on, to be clear.
 
 [00:17:12] Caller 2 (Matthew):  
 I'm not taking his side or your side or anyone's side because there's even anti Alex Jones websites that are kind of scary, and I'm not even going to go into those. But you should have Alex Jones on, Tex Mars, Whitley Strieber, David Icke, and
@@ -1253,6 +1259,9 @@ Art and Lynne, it's a pleasure to speak with you both.
 
 [02:30:29] Art Bell:  
 Thank you.
+
+[02:30:29] Lynne McTaggart:  
+Thanks.
 
 [02:30:30] Caller 16 (Seth):  
 My name is Seth Inway, and what interests me is the notion that this a kind of thing is possible. Of course, this is intriguing to many of us who want to affect our world for the better, but my question is this: If this is possible, and indeed it is, based on the evidence that has been researched and evidenced, is God the one who is the usurper of all these powers? And of course, in my view, he is-you know-the one who created all things. Are we those who should use this kind of power, or should we completely rely on him for those things that change our world and indeed ourselves?

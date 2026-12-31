@@ -50,7 +50,13 @@ Yeah, we've got a lot of space between here and there.
 Can you tell me how you and I guess your brothers, you climbed that corporate ladder pretty quickly, huh? Or family ladder in this case?
 
 [00:05:21] Sally Vander Veer:  
-Yeah, a lot of hard work. It doesn't hurt to be related to someone in my family.
+Yeah, a lot of hard work. Doesn't hurt to be related to
+
+[00:05:26] Art Bell:  
+No.
+
+[00:05:26] Sally Vander Veer:  
+Someone in my family.
 
 [00:05:27] Art Bell:  
 No, it doesn't.
@@ -2051,7 +2057,13 @@ Yeah, I get it. All right. Let's see. Where do we go? Back to New Jersey. You're
 Hi, Art. I love you, Sally. The question I have is related to Monsanto. Monsanto is growing marijuana with glyphosate in South America, and they're interested in obviously infiltrating the American market. So when you're doing your biodiverse, you know, you're doing biodiversity where you are now with the kinds of products you have, that's going to be overtaken by this corporation eventually. And the other thing about it is, it's going to kill people in multiple ways. Now, in the sense that it's going to make more disease, just like glyphosate is with the GMO, and what Monsanto.
 
 [02:01:46] Art Bell:  
-All right. Well, you're off into a whole other thing there, sir, and you're obviously not happy with Monsanto. Have at it, but to say that they're going to take over the marijuana growing and then it's going to be killing people is just outrageous, Sally.
+All right. Well, you're off into a whole other thing there, sir.
+
+[02:01:49] Caller 13:  
+No, I-
+
+[02:01:49] Art Bell:  
+And you're obviously not happy with Monsanto. Have at it, but to say that they're going to take over the marijuana growing and then it's going to be killing people is just outrageous, Sally.
 
 [02:02:01] Sally Vander Veer:  
 I think it's related to GMOs and that type of pushback from that.

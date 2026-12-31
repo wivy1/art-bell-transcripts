@@ -4369,7 +4369,13 @@ You're trying to dispel-
 A lot of people think that.
 
 [02:38:57] Caller 41:  
-You're trying to dispel it because you don't want the your pub the public to believe what I'm saying right now.
+You're trying to dispel it because-
+
+[02:39:03] Art Bell:  
+Because I'm a-
+
+[02:39:03] Caller 41:  
+You don't want the- your pub- the public to believe what I'm saying right now.
 
 [02:39:06] Art Bell:  
 Because I'm a deceiver would have to be the-
@@ -5548,7 +5554,7 @@ I know who the Antichrist is in the form of a female. In this case, it's a group
 The Spice Girls.
 
 [03:19:54] Caller 54:  
-Yes. If you look at their-
+Yes. If you look at their names-
 
 [03:19:57] Art Bell:  
 Well, the Spice Girls are no longer whole.

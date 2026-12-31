@@ -1353,12 +1353,12 @@ Right.
 [01:57:16] Linda Moulton Howe:  
 Yeah, KIDO is a big station. I grew up in Boise, and I'm glad Dreamland is broadcasting there.
 
-About his question, why would anyone put these gigantic formations in the middle of crop fields like wheat, barley, rice paddies in Japan, rapeseed, and almost every cereal crop now known, and grasses? Well, that's what a whole bunch of people now, for it's going on 12 years, have been trying to find out, because the phenomena actually started back around 1978 in terms of circles that evolved into circles with rings that evolved into what are called Celtic crosses that evolved into Celtic crosses that seemed to be in a corridor. And the corridors and the Celtic crosses and the circles kept evolving by the year 1990 and '91, especially '89 to '90. And '90 was the year that Time magazine, Newsweek, all of the major publications, the New York Times, were showing dozens of these formations, some 460 feet long, and the entire world was reporting them in 20-some countries in the year 1990.
+About his question, why would anyone put these gigantic formations in the middle of crop fields like wheat, barley, rice paddies in Japan, rapeseed, and in almost every cereal crop now known, and grasses? Well, that's what a whole bunch of people now, for it's going on 12 years, have been trying to find out, because the phenomena actually started back around 1978 in terms of circles that evolved into circles with rings that evolved into what are called Celtic crosses that evolved into Celtic crosses that seemed to be in a corridor. And the corridors and the Celtic crosses and the circles kept evolving by the year 1990 and '91, especially '89 to '90. And '90 was the year that Time magazine, Newsweek, all of the major publications, the New York Times, were showing dozens of these formations, some 460 feet long, and the entire world was reporting them in 20-some countries in the year 1990.
 
 And in the fall of 1991, for reasons that are still not clear and never have been clear, two old men from a county in southern England were trotted out by a tabloid videotape thing to say that they were responsible for this phenomenon, and all of the world's mainstream media bought that and ran with that as the story. Now, they said that they did it for fun, but that didn't explain at all the same formations in rice paddies in Japan and Australia, the United States and Canada and France and Germany and Russia and all over. And to date, the ones that are truly anomalous, there's never been any explanation from any place why these are there.
 
 [01:59:28] Art Bell:  
-And for that man, it is KIDO 630 on the dial in Boise. And on the toll-free line, you're on the air with Linda Moulton Howe.
+All right. And for that man, it is KIDO 630 on the dial in Boise. And on the toll-free line, you're on the air with Linda Moulton Howe.
 
 [01:59:37] Caller 19:  
 Yes, I'm calling from San Diego.

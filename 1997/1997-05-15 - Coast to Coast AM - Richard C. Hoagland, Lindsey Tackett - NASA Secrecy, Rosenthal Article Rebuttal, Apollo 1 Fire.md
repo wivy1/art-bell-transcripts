@@ -380,13 +380,10 @@ Sure.
 And and what I feel is that not only does Santa Claus exist, but he's really not such a nice guy, and doesn't really care about the boys and girls, and he's got like this little group of shadow elves that are ready to ruin your life if you try to say that he really doesn't exist. But I certainly appreciate the work that both of you are doing and causing us to think and use our minds, and it's just really a pleasure to hear you every night and run these ideas around in our heads. It can get so tedious with the working with the sleepers and the normals that we all work around every day and that we live around, and it's just really a pleasure to have.
 
 [00:41:51] Richard C. Hoagland:  
-Well, remember what my motto is.
-
-[00:41:53] Richard C. Hoagland:  
-Remember what I've been saying on our show for some time. If this physics that we've been looking at is real, you can project and predict that as the months and years unfold, people are going to wake up. There's going to be more and more questioning. The Rosenthals of the world cannot just write whatever they want and have people just roll over and accept it. And we're seeing that in all kinds of other so-called real-world examples. Not the least of which is the events going on around the trial in Oklahoma and Denver regarding Oklahoma City. I was struck today by something so incongruous that it really is making me look at this in a different light. It turns out that the FBI, the lab that of course is going to be vilified by the defense, reported today, if I'm remembering correctly, it's been a busy day on our front. That there are no fingerprints of McVeigh on any of the documents or the key or the truck. That's
+Well, remember what my motto is. Remember what I've been saying on our show for some time. If this physics that we've been looking at is real, you can project and predict that as the months and years unfold, people are going to wake up. There's going to be more and more questioning. The Rosenthals of the world cannot just write whatever they want and have people just roll over and accept it. And we're seeing that in all kinds of other so-called real-world examples. Not the least of which is the events going on around the trial in Oklahoma and Denver regarding Oklahoma City. I was struck today by something so incongruous that it really is making me look at this in a different light. It turns out that the FBI, the lab that of course is going to be vilified by the defense, reported today, if I'm remembering correctly, it's been a busy day on our front. That there are no fingerprints of McVeigh on any of the documents or the key or the truck.
 
 [00:42:54] Art Bell:  
-Correct.
+That's correct.
 
 [00:42:54] Richard C. Hoagland:  
 Now this is astonishing news. This is absolutely you know front page. Stop the presses kind of news.
@@ -2044,15 +2041,37 @@ I know this is a very controversial discussion we're having regarding the Apollo
 It is, yes.
 
 [02:21:58] Richard C. Hoagland:  
-But what I what we need to do is to back up and look at the big picture. What is it that our 15 years has uncovered? It's uncovered elements, bits and pieces, circumstantial data indicating an extraordinary reality out there. The space program that the American taxpayers have bought and paid for have taken to their heart, their bosom, have cherished as the most remarkable example of government gone somehow has gone radically wrong. That to a first order, when we found the remarkable things that we thought that NASA was being formed to find, namely evidence of the human race is not alone. Yes, they hit it, and they hit it according to the timid dictates of a document we've now uncovered, the Brookings Report, which basically prophesized that if you find it, you should probably not tell them. They're not grown up enough to handle it. Now, if you really take that seriously, if you really consider that as a model of reality, with the evidence we put forth, the people that have come forward, the people on your show, and all that, as a building layer of credible evidence that something is really rotten in Denmark here, then you have to ask yourself what would be the response of those inside this agency, or maybe in other parts of government, that knows that this is true, and is desperately afraid that a critical mass of Americans will get the message and begin to ask hard questions. At what point do you have to kill the messenger, and how desperate will you be? This is not just about a comet, Art. You know, come on, let's be grownups here. This kind of response, this hatchet propagandistic attitude, exemplified in Rosenthal's article, for whatever his own personal biases was egged on was instigated by people who are really determined to stop this investigation dead in the water.
+But what I what we need to do is to back up and look at the big picture. What is it that our 15 years has uncovered? It's uncovered elements, bits and pieces, circumstantial data indicating an extraordinary reality out there. The space program that the American taxpayers have bought and paid for have taken to their heart, their bosom, have cherished as the most remarkable example of government gone right somehow has gone radically wrong. That to a first order, when we found the remarkable things that we thought that NASA was being formed to find, namely evidence of the human race is not alone.
+
+[02:22:44] Art Bell:  
+Yes.
+
+[02:22:46] Richard C. Hoagland:  
+They hid it. And they hid it according to the timid dictates of a document we've now uncovered, the Brookings Report, which basically prophesized that if you find it,
+
+[02:22:56] Art Bell:  
+Mm-hmm.
+
+[02:22:56] Richard C. Hoagland:  
+You should probably not tell them. They're not grown up enough to handle it. Now, if you really take that seriously, if you really consider that as a model of reality, with the evidence we put forth,
+
+[02:23:08] Art Bell:  
+Right.
+
+[02:23:08] Richard C. Hoagland:  
+The people that have come forward, the people on your show, and all that, as a building layer of credible evidence that something is really rotten in Denmark here, then you have to ask yourself what would be the response of those inside this agency, or maybe in other parts of government, that knows that this is true, and is desperately afraid that a critical mass of Americans will get the message and begin to ask hard questions. At what point do you have to kill the messenger, and how desperate will you be? This is not just about a comet, Art. You know, come on, let's be grownups here. This kind of response, this hatchet propagandistic attitude, exemplified in Rosenthal's article, for whatever his own personal biases was egged on was instigated by people who are really determined to stop this investigation dead in the water, to make it
 
 [02:24:09] Art Bell:  
-No, I think that's clear. No one will pay attention to what we find out in future.
+No, I think that's clear.
 
+[02:24:10] Richard C. Hoagland:  
+That no one will pay attention to what we find out in future.
+
+[02:24:14] Art Bell:  
 Yeah, I think that's clear. I think that's very clear.
 
 [02:24:16] Richard C. Hoagland:  
-So what is it? They're afraid we're going to find out. Maybe Betty Grissom has given us another window as to what someone might be hiding. And notice, I keep using the provisionals. I am not sitting here categorically and saying I know for a fact that these men were murdered. I've not said that. I said the circumstantial evidence got me to quietly begin to look at the bits and pieces, and I was stunned when Betty Grissom came out completely independent and said flatly, "There has been a cover-up for 30 years. That demands now a follow-up investigation." Mr. Rosenthal, are you listening?
+So what is it they're afraid we're going to find out? Maybe Betty Grissom has given us another window as to what someone might be hiding. And notice, I keep using the provisionals. I am not sitting here categorically and saying I know for a fact that these men were murdered. I've not said that. I said the circumstantial evidence got me to quietly begin to look at the bits and pieces, and I was stunned when Betty Grissom came out completely independent and said flatly, "There has been a cover-up for 30 years. That demands now a follow-up investigation." Mr. Rosenthal, are you listening?
 
 [02:24:59] Art Bell:  
 Wildcard line, you're on the air with Richard C. Hoagland. Hi, hi.

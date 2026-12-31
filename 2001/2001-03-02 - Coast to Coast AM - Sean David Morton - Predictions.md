@@ -1061,10 +1061,10 @@ Oh, we got. We have a long way to go. I mean, I think the reason I'm one of the 
 That's not too far down the line.
 
 [01:43:54] Sean David Morton:  
-40 years, but it's not once again it's not the end of the world. We're not even now at the beginning of, I guess, what you would call the true biblical millennium.
+40 years, but it's not once again it's not the end of the world. We're not even now at the beginning of, I guess, what you would call the true biblical millennium. We're actually-
 
 [01:44:02] Art Bell:  
-But if it really is Christ coming back, that will certainly set in place a chain of events.
+Yeah, but if it really is Christ coming back, that will certainly set in place a chain of events.
 
 [01:44:09] Sean David Morton:  
 It sets in place the messianic age that we go through another 500 years of a series of messiahs, and when I say the Christ, I say an embodiment of the Christos energy.
@@ -1118,13 +1118,19 @@ I remember.
 Yeah, and we had all the calls, all the people calling in about those. These black triangles are being seen now, after I predicted them several months ago, all across the United States in major ways, and a renewal of the same UFO activity that we saw in '97 and '98 in Arizona. Salt Lake City, Utah, is just going to get plastered again with very high winds running through the valley, and what appears to be a series once again to be a series once again, of picking up all of these creepy crawly quakes running through that area, and many new fissures or fault lines will be found in Salt Lake City and the Utah Valley areas. Another interesting thing about Utah, in the Uinta Basin area, Vernal, Roosevelt, and Duchesne, will see an increase of UFO activity, unexplained lights, noises, and cattle mutilations, and this is a return of the 1970s when unexplained lights and animal mutilations were seen in that same area. And one interesting thing I noticed while looking at the maps is that Salt Lake City and Phoenix are on the same latitude. Now Flagstaff and Sedona are just slightly off that line, and there is an abundance of UFO activity along this line. This line also reaches up towards Ogden, Utah, where Hill Air Force Base is located, as well as Brigham City, with numerous military installations, and also on the same line as Cache Valley near Logan, Utah, where many crop circles and cattle mutilations have occurred. It is my strong feeling that interdimensional craft target in on these major electromagnetic ley lines, which may account for certain areas having increased UFO sightings, and watch for this whole area to make the news for more cattle mutilations, UFOs, and other mysterious phenomenon.
 
 [01:51:44] Art Bell:  
-Well, as you know, that's where the ranch is.
+Well, as you know, that's where the ranch is. That area.
 
 [01:51:47] Sean David Morton:  
 Yeah, in the new Area 6413, where they moved a bunch of the shuttle programs out of Area 51, and then up to that area. That's the northward.
 
 [01:51:57] Art Bell:  
-Well, that wasn't exactly the ranch I was talking about, but there have been a lot of unusual occurrences around there. Just we'll leave it at that. Listen, we're going to go to phone lines at the top of the hour or after the top of the hour. So between now and then, I guess we better cover everything you consider really important. I consider the weather and what's coming very important. Are there safe areas? People always ask about that, Sean. Are there areas that are going to be safer than others as the weather worsens?
+Well, that wasn't exactly the ranch I was talking about, but-
+
+[01:51:59] Sean David Morton:  
+Oh, I'm sorry.
+
+[01:52:00] Art Bell:  
+There have been a lot of unusual occurrences around there. Just we'll leave it at that. Listen, we're going to go to phone lines at the top of the hour or after the top of the hour. So between now and then, I guess we better cover everything you consider really important. I consider the weather and what's coming very important. Are there safe areas? People always ask about that, Sean. Are there areas that are going to be safer than others as the weather worsens?
 
 [01:52:24] Sean David Morton:  
 Well, it I mean, if you just want to get through this winter, you know, the areas that are being slammed now are going to be the you know the western coast of the United States, the eastern coast of the United States. You know, as far as the weather goes, as far as safe areas, I mean,

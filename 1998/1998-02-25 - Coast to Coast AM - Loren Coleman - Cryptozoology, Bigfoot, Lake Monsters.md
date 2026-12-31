@@ -625,10 +625,28 @@ And there are no animals that drain the blood.
 All right, how sure are we that all of these bodies that have been put on display by Mexican television, Puerto Rican television, even some U.S. TV, actually have had all the blood taken from them?
 
 [00:41:53] Loren Coleman:  
-We're not very sure. What happens after a livestock sits there for a while, is the blood coagulates. It appears to be drained of blood. There's all kinds of different things. I think that, you know, Linda Moulton Howe obviously knows from investigating the cattle mutilation phenomena all through the '70s that there's natural predators like coyotes, you know, different hawks and other things that are killing some of these animals, leaving them dead, you know, for 24 hours, 48 hours until their owners find them, and sometimes it's not related to anything mysterious. It's just a natural predator, and I think all of those natural predator deaths are being grouped under chupacabra. So even though I sense that there's some real reality behind chupacabra. I think that this whole grouping of every mutilation, every blood draining, every animal that's being killed by something is a chupacabra is just the usual thing that happens at the beginning of any wave like this.
+We're not very sure. What happens after a livestock sits there for a while, is the blood coagulates. It appears to be drained of blood. There's all kinds of different things. I think that, you know, Linda Howe obviously knows from investigating the cattle mutilation phenomena
+
+[00:42:13] Art Bell:  
+Yep.
+
+[00:42:13] Loren Coleman:  
+All through the '70s that there's natural predators like coyotes, you know, different hawks and other things that are killing some of these animals, leaving them dead, you know, for 24 hours, 48 hours until their owners find them, and sometimes it's not related to anything mysterious. It's just a natural predator, and I think all of those natural predator deaths are being grouped under chupacabra. So even though I sense that there's some real reality behind chupacabra,
+
+[00:42:45] Art Bell:  
+Mm.
+
+[00:42:45] Loren Coleman:  
+I think that this whole grouping of every mutilation, every blood draining, every animal that's being killed by something is a chupacabra is just the usual thing that happens at the beginning of any wave like this.
 
 [00:42:59] Art Bell:  
-All right, even Florida. Here's one for you. Please ask Loren if he's heard about a in quotes Bigfoot-like creature that lives and travels around the Florida Everglades. According to eyewitnesses, this thing, this creature, is so bad and stinks so badly it literally drives people away from it with the smell.
+All right, even Florida. Here's one for you.
+
+[00:43:01] Loren Coleman:  
+Sure.
+
+[00:43:01] Art Bell:  
+Please ask Loren if he's heard about a in quotes Bigfoot-like creature that lives and travels around the Florida Everglades. According to eyewitnesses, this thing, this creature, is so bad and stinks so badly it literally drives people away from it with the smell.
 
 [00:43:23] Loren Coleman:  
 Well, that's an interesting interpretation. It's called the skunk ape, and people who see it are scared of it, and it says it stinks, and they go away from it. But it's not driving people away from it because of the stink. It's just that's part of its natural you know odor.

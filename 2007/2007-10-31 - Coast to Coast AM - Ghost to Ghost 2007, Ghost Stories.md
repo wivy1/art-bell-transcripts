@@ -733,13 +733,13 @@ Hi. How are you? Happy Halloween.
 I'm just fine.
 
 [00:50:02] Caller 12 (Rebecca):  
-Okay, this is my-
+Okay, this is my story.
 
 [00:50:03] Art Bell:  
 Okay, turn your radio off first, dear.
 
 [00:50:05] Caller 12 (Rebecca):  
-Oh, I'm sorry.
+Oh, I'm sorry. I was-
 
 [00:50:06] Art Bell:  
 It's going to be very confusing for you otherwise, because we're putting you directly on the air.
@@ -913,7 +913,7 @@ Okay. We were down in one of the graveyards down there, and so we were there for
 Go home. And I assume you kept going home.
 
 [01:07:32] Caller 16 (Cindy):  
-Yeah,
+Yeah. Yeah, we did.
 
 [01:07:34] Art Bell:  
 That's because EVPs work. Now, what they are, of course, we don't know, but we know they're real. That's why I continue to have my EVP guests on the air because they're real. And if you doubt it, get a recorder. If you've got the cojones for it, take it to a graveyard or somewhere else where there might be spirits about. Do a few hours of recording. Come home, and well, then send me an email or let me know what was said. The fact of the matter is, EVP works. What it really is, we have no way of knowing, but it's not a joke. And those who take the time and trouble to really go out and try it inevitably get something they cannot explain. First-time caller line, you're on the air.
@@ -985,10 +985,10 @@ Well, I mean, I honestly, when I the one when the one that I when I heard someth
 Okay, well, if that had happened to me, I'm sure it would have worked. I doubt that I would have slept the rest of the night. Whether or not I would have got, you know, awakened and tried to help somebody, I don't know. East of the Rockies, you're on the air.
 
 [01:12:13] Caller 19 (Mike):  
-Hi, Art.
+Hi, Art. This is-
 
 [01:12:14] Art Bell:  
-Hello,
+Hello.
 
 [01:12:15] Caller 19 (Mike):  
 Mike from Indianapolis.

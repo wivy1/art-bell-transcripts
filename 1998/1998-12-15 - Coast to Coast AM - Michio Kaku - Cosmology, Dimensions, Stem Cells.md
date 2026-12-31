@@ -273,7 +273,13 @@ You're virtually saying that everything is vibration.
 That's right. Everything is vibration. This is a theory of everything.
 
 [00:25:25] Art Bell:  
-Oh, you mean so I actually just nailed it? Everything is vibration.
+Oh, you mean so I actually just nailed it?
+
+[00:25:28] Michio Kaku:  
+That's right.
+
+[00:25:28] Art Bell:  
+Everything is vibration.
 
 [00:25:29] Michio Kaku:  
 That's right. And it's vibrations of what? What is vibrating? The little tiny strings. Now, if this is so simple, then how come Nobel Prizes aren't awarded for this theory? How come we don't get telephone calls from Stockholm? And the reason is because the theory predicts that these strings vibrate in ten-dimensional hyperspace. Now, when that result came out, we physicists, our minds were boggled. We thought that this was science fiction. This is not physics. We believe that our universe is three dimensions in space and one dimension in time. So, string theory for many years was laughed at by many physicists.
@@ -522,7 +528,13 @@ Yeah, it's a very tiny force. The force is called the cosmological constant, and
 Simply everything expanding away from everything else-
 
 [00:51:22] Michio Kaku:  
-Until it reaches absolute zero, near absolute zero, and that's pretty depressing. I mean, sometimes I sit in my- Why should I wake up tomorrow morning knowing that eventually the universe itself is going to wind down, that the stars will blink out, that eventually the galaxies will collapse into black holes, and everything is going to become dark and cold, and intelligent life is going to huddle next to the embers of dying neutron stars? It's pretty pathetic. We're going to have cosmic homelessness.
+Until it reaches absolute zero, near absolute zero, and that's pretty depressing. I mean, sometimes I say to myself,
+
+[00:51:29] Art Bell:  
+Is depressing, yeah.
+
+[00:51:30] Michio Kaku:  
+Why should I wake up tomorrow morning knowing that eventually the universe itself is going to wind down, that the stars will blink out, that eventually the galaxies will collapse into black holes, and everything is going to become dark and cold, and intelligent life is going to huddle next to the embers of dying neutron stars? It's pretty pathetic. We're going to have cosmic homelessness.
 
 [00:51:51] Art Bell:  
 Perhaps so, but is it not also possible that, like the phoenix, there would be another bang?
@@ -753,10 +765,10 @@ Satellites.
 All of it.
 
 [01:08:55] Michio Kaku:  
-Relays.
+Relays. Fiber optics.
 
 [01:08:56] Art Bell:  
-Oh. On and on.
+Oh. On and on and on and on.
 
 [01:08:58] Michio Kaku:  
 Right. The Internet.
@@ -1343,7 +1355,13 @@ But it is most probable.
 It is fairly probable because we have so many emergencies that we have to negotiate. Each one successively, we have to negotiate correctly. Each one requires scaring the pants off people as we head toward an ozone problem.
 
 [01:49:55] Art Bell:  
-I think that's my purpose in life. I think that's my purpose in life is scaring people. Listen, Endeavour just came back to Earth after attaching our part of the brand-new, spanking-new, $100 billion space station, our part to the Russian part, and I'd like to get your thoughts on the efficacy of the 100 billion - or no doubt by the time it's done, much more - dollar space station.
+I think that's my purpose in life.
+
+[01:49:56] Michio Kaku:  
+As we head toward a global warming problem.
+
+[01:49:58] Art Bell:  
+I think that's my purpose in life is scaring people. Listen, Endeavour just came back to Earth after attaching our part of the brand-new, spanking-new, $100 billion space station, our part to the Russian part, and I'd like to get your thoughts on the efficacy of the 100 billion - or no doubt by the time it's done, much more - dollar space station.
 
 [01:50:27] Michio Kaku:  
 Well, this may come as a surprise to many of your listeners, but every scientist who's looked at the science versus the cost has realized that it costs too much for the little science that we're going to get from the space station. Microgravity is what we call weightlessness, but even President George Bush's science advisor, Dr. Allan Bromley of Yale, once said that microgravity is of micro importance. The space station, all its duties can be done by single rockets. We don't need $100 billion bathtub in outer space. The money, this $100 billion, could be transferred to a project to go to Mars instead. You know, Columbus did not need a refueling station. He did not need a space station in the middle of the Atlantic to reach the New World. Columbus just did it in one big jump.

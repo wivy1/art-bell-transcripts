@@ -485,10 +485,16 @@ How do you know you weren't having delusions?
 No, that's a very fair question, and I had to as an investigator had to pose that to myself for years. The entity was still standing there. I was able to move. It was winter time, and it was quite cold. Had plenty of covers on, and I lifted up enough to look at it. To wonder what I wasn't afraid or anything. I just couldn't understand what it was. And one of the things that was curious to me is I couldn't see its knees and I couldn't see its feet. The reason is because I was lying down. Now, if I'm hallucinating, I should be able to see anything and everything.
 
 [00:43:57] Art Bell:  
-That's a good point. I suppose. Yeah, you're going to have a full hallucination, not just-
+Sure. That's a good point. I suppose. Yeah, you're going to have a full hallucination, not just-
 
 [00:44:01] Derrel Sims:  
-Sure. I mean, why would it be selective?
+For sure.
+
+[00:44:01] Art Bell:  
+Sure.
+
+[00:44:02] Derrel Sims:  
+I mean, why would it be selective?
 
 [00:44:04] Art Bell:  
 Well, I okay, maybe, but the brain might eliminate the legs and feet because the brain would know I you can't see through the bed or should know in normal everyday life, you wouldn't see through the bed. So why not concoct an illusion that's realistic?
@@ -1253,7 +1259,13 @@ Huh?
 She said, "I don't know how to describe this any other way." I said, "Just tell me in your own words." She said, "My son looked like a human grasshopper when he was born."
 
 [01:24:46] Art Bell:  
-Huh? Sorry. A human grasshopper?
+Huh? Sorry.
+
+[01:24:48] Derrel Sims:  
+She said, I don't-
+
+[01:24:48] Art Bell:  
+A human grasshopper?
 
 [01:24:50] Derrel Sims:  
 She said he was the strangest looking child. She said he's normal now. She said, but he was not normal when he was born. He was so odd looking.
@@ -1592,13 +1604,19 @@ Well, it wouldn't be her child. That's what I think we may find.
 You think that's going to turn out to be the case with Baby Grasshopper?
 
 [01:41:16] Derrel Sims:  
-I don't know it- don't- I don't know it with her, but I'm pretty sure we're going to find out that daddy's the husband's not the daddy. I think that's going to be real clear. But in some cases, I think because we've got actually three of these cases, not one. Art, I have three cases like this,
+I don't know it- don't- I don't know it with her, but I'm pretty sure we're going to find out that daddy's the husband's not the daddy. I think that's going to be real clear.
+
+[01:41:23] Art Bell:  
+Hmm.
+
+[01:41:23] Derrel Sims:  
+But in some cases, I think because we've got actually three of these cases, not one. Art, I have three cases like this,
 
 [01:41:30] Art Bell:  
 Right. And I've heard-
 
 [01:41:30] Derrel Sims:  
-Where the children-
+Where the children came-
 
 [01:41:31] Art Bell:  
 I must say, Derrel, I've heard of many others. This is not exactly unique. This whole genetic artificial insemination, sexual aspect to abduction. I, when you really get to know somebody, you really get to know them. Like Whitley Strieber, for example. Maybe sometimes years later, even though we've known each other very well, it came out one night spontaneously on the air that there was in fact a sexual aspect to it. And to most abductions, when you dig deep enough, you find out something like that's in there.
@@ -2099,10 +2117,10 @@ That could have been a simple yes or no. You can-
 Yes. The answer is yes, and the doctor was sitting there freaking out. He said, "I can't believe I'm cutting on this woman with no anesthesia. This has got to be killing me, killing her." And she told me later. She said, "Tell that doctor keep his big mouth shut. I'm not asleep. I heard every word he said."
 
 [02:07:51] Art Bell:  
-That's incredible.
+That's incredible. I'm-
 
 [02:07:53] Derrel Sims:  
-So she emails me. I'll be glad to give her the information.
+So she emails me. I'll be glad to give her the information she requires.
 
 [02:07:55] Art Bell:  
 All right, okay, all right. East of the Rockies, you're on the air with Derrel Sims. Good morning. Hello.
@@ -2258,7 +2276,13 @@ A case in point. Yes, I do.
 Okay.
 
 [02:16:21] Derrel Sims:  
-And because in one case the lady here's a perfect example of how people get sued in the multi-million-dollar suits using hypnosis, a lady I worked with, the whole family had gone through a horrific event. It split the family. They later divorced over the series of events of abduction events. They couldn't deal with it as a family. They split up and went in all directions.
+And because in one case the lady here's a perfect example of how people get sued in the multi-million-dollar suits using hypnosis, a lady I worked with, the whole family had gone through a horrific event. It split the family. They later divorced over the series of events of abduction events.
+
+[02:16:39] Art Bell:  
+Right.
+
+[02:16:40] Derrel Sims:  
+They couldn't deal with it as a family. They split up and went in all directions.
 
 [02:16:43] Art Bell:  
 Right.

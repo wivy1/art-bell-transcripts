@@ -209,13 +209,13 @@ Jimmy Webb wrote that song.
 And what got all of you? I mean, that's quite quite a collection of the big names: Waylon Jennings, you, Johnny Cash, Kris Kristofferson. What got you all together?
 
 [00:15:32] Willie Nelson:  
-Well, it started out that John was doing a Christmas show in Switzerland, and he had asked Waylon and me and Kris to come over and be on the show, and in fact, we were having our pictures made, the photo session, and the photographer asked Waylon, said, "What are y'all going to Switzerland for to do a Christmas show?" And Wayland said, "Because that's where Jesus was born." And the guy said, "Okay."
+Well, it started out that John was doing a Christmas show in Switzerland, and he had asked Waylon and me and Kris to come over and be on the show, and in fact, we were having our pictures made, the photo session, and the photographer asked Waylon, said, "What are y'all going to Switzerland for to do a Christmas show?" And Waylon said, "Because that's where Jesus was born." And the guy said, "Okay."
 
 [00:16:05] Art Bell:  
 Okay.
 
 [00:16:05] Willie Nelson:  
-And went on. You know, he never thought it, but anyway, we went over there to do this Christmas show with John and June, and we had a lot of fun. And we decided maybe when John came back, he was going to do an album, so he wanted me to go in and sing some songs with him. So then we got in there, and Waylon and Kris showed up, Johnny Rodriguez, and we started recording.
+And went on. You know, he never caught it, but anyway, we went over there to do this Christmas show with John and June, and we had a lot of fun. And we decided maybe when John came back, he was going to do an album, so he wanted me to go in and sing some songs with him. So then we got in there, and Waylon and Kris showed up, Johnny Rodriguez, and we started recording.
 
 [00:16:29] Art Bell:  
 The Highwayman, the lead song. That's about reincarnation.

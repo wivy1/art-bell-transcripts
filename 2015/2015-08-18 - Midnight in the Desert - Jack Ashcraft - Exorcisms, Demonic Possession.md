@@ -514,13 +514,19 @@ Not at all.
 I mean, no. There's nothing financial in it for you.
 
 [00:58:52] Art Bell:  
-Well, no,
+No. Well, no, there is.
 
 [00:58:53] Jack Ashcraft:  
 I'm sure you have a comfortable life at this point.
 
 [00:58:55] Art Bell:  
-I do. You're absolutely right. I'm doing this only for the love of radio. Now, I hope. I hope that's not a sin.
+I do. I do. You're absolutely right. I'm doing this only for the love of radio. Now, I hope-
+
+[00:59:00] Jack Ashcraft:  
+Exactly.
+
+[00:59:01] Art Bell:  
+I hope that's not a sin.
 
 [00:59:02] Jack Ashcraft:  
 No, not at all. And the thing is that because you do it because you love it, you enjoy it. That comes through, and the product is better, I think, than if it was merely done with a view to generating money.
@@ -1007,13 +1013,10 @@ Go ahead.
 Why haven't you, if you've experienced these demonic oppressions, recorded them?
 
 [01:40:20] Art Bell:  
-Well, he probably has. Father, have you recorded or what's the right word? I guess evidenced in some way what you've been through. Okay, we've lost him unfortunately on Skype. Sorry about that. This is a problem that we normally never experience when doing these kinds of shows. I mean, when he is there, this is kind of odd. He's absolutely there, and the audio is absolutely perfect, just like he was in the room. And then suddenly it cuts out, and it automatically reestablish.
-
-[01:41:04] Art Bell:  
-Here he is.
+Well, he probably has. Father, have you recorded or what's the right word? I guess evidenced in some way what you've been through. Okay, we've lost him unfortunately on Skype. Sorry about that. This is a problem that we normally never experience when doing these kinds of shows. I mean, when he is there, this is kind of odd. He's absolutely there, and the audio is absolutely perfect, just like he was in the room. And then suddenly it cuts out, and it automatically reestablish- Here he is.
 
 [01:41:05] Jack Ashcraft:  
-Yeah, I to answer that question.
+Yeah, I- to answer that question, I want to say-
 
 [01:41:07] Art Bell:  
 Oh, good, you got it.
@@ -1554,10 +1557,7 @@ Good night. All right. So he is no Father Malachi. He says he doesn't say he is 
 Nope.
 
 [02:08:13] Art Bell:  
-And what you're getting is an honest opinion, whether you like it or not, and I do understand that. Look, we live in a different world these days. I do disagree with you on gays, Father, and that's okay. I have to live with that disagreement, I guess. But you do understand that in this day and age, you're going to take and you're gone, so this isn't fair. I was going to say in this day and age, and I'll say it anyway, you're going to take an awful lot of heat for taking that position. But I also understand that that position is, I guess, backed up by what is written in the Bible. So when you do come back, I think I'm going to ask if everything written in the Bible is to be taken literally. That and so I'm going to ask that.
-
-[02:09:11] Art Bell:  
-Did you hear my question, Father?
+And what you're getting is an honest opinion, whether you like it or not, and I do understand that. Look, we live in a different world these days. I do disagree with you on gays, Father, and that's okay. I have to live with that disagreement, I guess. But you do understand that in this day and age, you're going to take and you're gone, so this isn't fair. I was going to say in this day and age, and I'll say it anyway, you're going to take an awful lot of heat for taking that position. But I also understand that that position is, I guess, backed up by what is written in the Bible. So when you do come back, I think I'm going to ask if everything written in the Bible is to be taken literally. That- and so I'm going to ask that. Did you hear my question, Father?
 
 [02:09:13] Jack Ashcraft:  
 No, I'm sorry.
@@ -1596,13 +1596,19 @@ Mr. Bell.
 Oh, there you are. Okay.
 
 [02:12:05] Caller 11:  
-Yes, sir. Yes, sir, Mr. Bell. I just wanted to say it's an honor. I used to listen to you when I was very young in 1997 through 1999. I heard your interview with Father Malachi, and I was barely graduating from high school. I am now 34 years old, and you are a legend.
+Yes, sir. Yes, sir, Mr. Bell. I just wanted to say it's an honor. I used to listen to you when I was very young in 1997 through 1999. I heard your interview with Father Malachi,
+
+[02:12:19] Art Bell:  
+Right.
+
+[02:12:19] Caller 11:  
+And I was barely graduating from high school. I am now 34 years old, and you are a legend.
 
 [02:12:26] Art Bell:  
 Thank you.
 
 [02:12:26] Caller 11:  
-My mother's been listening to you for.
+My mother's been listening to you for years.
 
 [02:12:28] Art Bell:  
 Okay, sir. Please, I appreciate the greetings, but we have little time. And if you have a question for the father, I'd appreciate it.

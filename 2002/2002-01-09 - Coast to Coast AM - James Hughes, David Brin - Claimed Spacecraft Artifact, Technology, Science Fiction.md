@@ -703,13 +703,25 @@ Well, you say in the ad bringing you know to bring America back to its greatness
 I think that we should invent it. We represent all of mankind. We have always done that, and I think that
 
 [00:31:58] Art Bell:  
-America represents all of mankind.
+America represents all of mankind?
 
 [00:32:00] James Hughes:  
-Sure, you have all people moving coming here from overseas and
+Sure, you have all people moving coming here from
 
-[00:32:05] Art Bell:  
-Well, you know, yeah, we're a great country, still a very great country, and having anti gravity. That, of course, there's always one other thing to think about, James, and that is that there are some people who think that we already have anti-gravity. You know that the military has met with the people who fly the kinds of things that dump this in the dump.
+[00:32:04] Art Bell:  
+Oh.
+
+[00:32:05] James Hughes:  
+Overseas and
+
+[00:32:06] Art Bell:  
+Well, sure.
+
+[00:32:06] James Hughes:  
+And, you know.
+
+[00:32:08] Art Bell:  
+Yeah, we're a great country, still a very great country, and having anti gravity. That, of course, there's always one other thing to think about, James, and that is that there are some people who think that we already have anti-gravity. You know that the military has met with the people who fly the kinds of things that dump this in the dump.
 
 [00:32:28] James Hughes:  
 Yes, I understand. But the thing is, I decided years ago that nobody was going to provide the secret for me. I was going to have to discover it myself.
@@ -766,7 +778,7 @@ Yeah. They, but the electrons of which those things are composed, the electrons 
 And they're all eating, eating something.
 
 [00:34:26] James Hughes:  
-Well, kinets actually eat something. They eat a thing. They eat a thing called MAS, but their activity is for soul growth.
+Well, kinets actually eat something. They eat a thing. They eat a thing called MAS, but their activity is for soul growth. They, uh-
 
 [00:34:36] Art Bell:  
 Soul growth.
@@ -1036,10 +1048,10 @@ Yeah. Well, of course.
 You know, a cokehead Hollywood screenwriter can write what happens next.
 
 [00:49:57] Art Bell:  
-Yes. Oh,
+Yes. Oh, of course.
 
 [00:49:58] David Brin:  
-Of course. You don't need to have any imagination.
+You don't need to have any imagination.
 
 [00:50:00] Art Bell:  
 Well, yes, the large busted young teenager goes to the basement, of course.
@@ -1123,7 +1135,13 @@ That's right. For instance, Dr. Strangelove and On the Beach, scaring people int
 You know, I just saw On the Beach. They're running it now. I think is it Showtime. I'm not sure. Whoever it is running it is running it now, and I just happened to catch it the other day. That end scene, you may recall, when they give the baby the injection, they take two pills, and they all go away right at the very end.
 
 [00:53:06] David Brin:  
-That that scary, horrifying view of a possible future, or Soylent Green, or the best of all the self-preventing prophecies, George Orwell's 1984, which armed us all with not only the vocabulary "Big Brother" and you know watch out for telescreens that only look one way, which I think we'll talk about later when we talk about transparency. The but also just basically girding us ourselves as citizens to never let that particular failure mode happen, and we won't.
+That that scary, horrifying view of a possible future, or Soylent Green,
+
+[00:53:14] Art Bell:  
+Mm.
+
+[00:53:15] David Brin:  
+Or the best of all the self-preventing prophecies, George Orwell's 1984, which armed us all with not only the vocabulary "Big Brother" and you know watch out for telescreens that only look one way, which I think we'll talk about later when we talk about transparency. The but also just basically girding us ourselves as citizens to never let that particular failure mode happen, and we won't.
 
 [00:53:48] Art Bell:  
 Ah, you know I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting 1,000 miles away, watching everything you do.
@@ -1273,7 +1291,13 @@ And that's what these people did. And the interesting thing is, you keep running
 But you do understand the need, at least right now, for increased security at airports, that kind of thing.
 
 [01:05:30] David Brin:  
-Oh, I totally agree with that. I just don't agree with the panic over it and the incredible excesses that we're seeing. You know, shutting down whole the whole eastern seaboard when somebody makes a threat, that sort of thing. We've got to, as the president said, live our lives. While asking our skilled professionals to come up with new solutions, but let me make a point about that. The 20th century was one long increase, year after year after year, in the degree to which the average American relied on professionals to handle things, from the growing of food to transportation to protecting us, to raising our kids, and so on and so on and so on.
+Oh, I totally agree with that. I just don't agree with the panic over it and the incredible excesses that we're seeing. You know, shutting down whole the whole eastern seaboard when somebody makes a threat, that sort of thing. We've got to, as the president said, live our lives. While asking our skilled professionals to come up with new solutions, but let me make a point about that. The 20th century was one long increase, year after year after year, in the degree to which the average American relied on professionals to handle things,
+
+[01:06:13] Art Bell:  
+I'll say.
+
+[01:06:14] David Brin:  
+From the growing of food to transportation to protecting us, to raising our kids, and so on and so on and so on.
 
 [01:06:22] Art Bell:  
 Natural product of an increasingly technological society.
@@ -1812,13 +1836,31 @@ Well, of course it was a UFO in the classic sense of being unidentified and bein
 Well, floating.
 
 [01:40:15] David Brin:  
-Floating. I am perfectly willing to concede that the government can keep some secrets temporarily. We saw this with stealth, with stealth fighters, with stealth bombers. But as I talk about in The Transparent Society, we're entering into a civilization in which it's going to be more and more difficult to keep secrets that anyone has a strong reason to blow the whistle on. One of the things that I predict in the next few years is, for instance, the henchmen's law that will draw henchmen from all over the world to blow the whistle on their masters. Let me take the extreme example, and then we'll get to the business of governments keeping technology secret. The extreme example is UFOs, Roswell, in particular. Okay. 50 years ago, a spacecraft crashed, and since then, at Wright-Patterson Air Force Base in Hangar 18, they have been analyzing this thing for, I guess now it is 52 years, 53 years.
+Floating. I am perfectly willing to concede that the government can keep some secrets temporarily. We saw this with stealth, with stealth fighters,
+
+[01:40:25] Art Bell:  
+Mm.
+
+[01:40:25] David Brin:  
+With stealth bombers.
+
+[01:40:26] Art Bell:  
+Mm.
+
+[01:40:27] David Brin:  
+But as I talk about in The Transparent Society, we're entering into a civilization in which it's going to be more and more difficult to keep secrets that anyone has a strong reason to blow the whistle on. One of the things that I predict in the next few years is, for instance, the henchmen's law that will draw henchmen from all over the world to blow the whistle on their masters. Let me take the extreme example, and then we'll get to the business of governments keeping technology secret. The extreme example is UFOs, Roswell, in particular. Okay. 50 years ago, a spacecraft crashed, and since then, at Wright-Patterson Air Force Base in Hangar 18, they have been analyzing this thing for, I guess now it is 52 years, 53 years.
 
 [01:41:22] Art Bell:  
 Yeah, the story goes back engineering, technology, and it so forth.
 
 [01:41:26] David Brin:  
-Yeah, 53 years-that is three generations. Now, if you are going to study this stuff, you put a high priority to it, right? You assign your best people, as many as it took. Now, I know a guy who works at Wright-Patterson, and he says that no part of the base has been black for that entire time. It's all shifted around, but that's beside the point.
+Yeah, 53 years-that is three generations. Now, if you are going to study this stuff, you put a high priority to it, right? You'd assign your best people,
+
+[01:41:37] Art Bell:  
+Mm-hmm.
+
+[01:41:38] David Brin:  
+As many as it took. Now, I know a guy who works at Wright-Patterson, and he says that no part of the base has been black for that entire time. It's all shifted around, but that's beside the point.
 
 [01:41:47] Art Bell:  
 It is because he might not know.

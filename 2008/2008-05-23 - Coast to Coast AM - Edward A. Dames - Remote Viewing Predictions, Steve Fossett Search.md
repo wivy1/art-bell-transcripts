@@ -810,13 +810,25 @@ Collapsing with enough time to allow mass to come down. And because of a quick s
 Not one, but a succession.
 
 [01:36:21] Edward A. Dames:  
-Oh yes, yeah. This solar cycle 24 will be a doozy. Scientists or solar scientists, or I've already said, be prepared. We, I mean, Art, actually, I told you the shot across the bow.
+Oh yes, yeah. This solar cycle 24 will be a doozy. Scientists are- solar scientists are- have already said, "Be prepared." We, I mean, Art-
 
-[01:36:36] Art Bell:  
-I'm sorry to interrupt you, but they're kind of at odds right now. There's one group of scientists that think this coming cycle is going to be gigantic. Others that think it'll be minimal.
+[01:36:33] Art Bell:  
+Actually, Ed, they're-
+
+[01:36:34] Edward A. Dames:  
+I told you the shot across the bow.
+
+[01:36:35] Art Bell:  
+Actually, I'm sorry to interrupt you, but they're kind of at odds right now. There's one group of scientists that think this coming cycle is going to be gigantic. Others that think it'll be minimal.
 
 [01:36:48] Edward A. Dames:  
-I understand. I understand. But in the solar, in this last solar minimum, so called, it produced two mega flares for which they had to create a new scale. And I, and you remember, I said they were coming.
+I understand. I understand. But in the solar, in this last solar minimum, so called, it produced two mega flares for which they had to create a new scale. And I, and you remember-
+
+[01:37:00] Art Bell:  
+I do.
+
+[01:37:00] Edward A. Dames:  
+I said they were coming.
 
 [01:37:02] Art Bell:  
 I do. There was one solar flare, thank God, not directed toward Earth, that went directly off any scale they have to measure by. I'm Art Bell.
@@ -1121,13 +1133,19 @@ Good, thank you.
 Yeah, I called a I called you a couple of years ago, Art. That's when Ed's cell phone went dead. He said it's never happened before, and he said something happened to Ed. And I was never able to talk with him. And then he came on a call later. But how are you doing, Ed?
 
 [02:03:11] Edward A. Dames:  
-I'm good. My cell phone went dead.
+I'm good.
 
-[02:03:12] Caller 6 (Gerald):  
-Is when I got turned around. Are you going to find my brother's body?
+[02:03:11] Caller 6 (Gerald):  
+I just had a question for you, Ed.
+
+[02:03:12] Edward A. Dames:  
+And when my cell phone went dead is when I got turned around-
+
+[02:03:13] Caller 6 (Gerald):  
+Are you going to find my brother's body or not?
 
 [02:03:14] Art Bell:  
-Oh, hold it. You're both talking. Caller, the question.
+Ho, ho, ho! One at a- Hold it. You're both talking. Caller, the question?
 
 [02:03:19] Caller 6 (Gerald):  
 Ed Dames, are you going to find my brother's body in Alabama or not?

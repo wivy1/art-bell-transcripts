@@ -427,7 +427,7 @@ Yeah, and I think this whole mega trip against tobacco right now is a big cover-
 You betcha.
 
 [00:37:21] Art Bell:  
-That's the way I view it. It's getting it's breaking big in the news.
+That's the way I view it. It's getting- it's breaking big in the news. The-
 
 [00:37:24] Caller 5:  
 Oh yeah, he gets all sorts of flash from the media there that really looks good as far as he's concerned. I'm kind of laughing this time though, because he's shooting himself in the foot. All the smokers are mad at him.
@@ -655,13 +655,13 @@ Hi, Jim.
 I was calling about the whole drug thing.
 
 [01:04:22] Art Bell:  
-Okay, turn your radio off for us.
+Okay, turn your radio off for us, please.
 
 [01:04:24] Caller 9 (Jim):  
 All right, one sec.
 
 [01:04:26] Art Bell:  
-Always do that when you call when you can get it off right away. Otherwise,
+Always do that when you call. When you connect, get it off right away. Otherwise, it's very confusing.
 
 [01:04:29] Caller 9 (Jim):  
 Sorry about that.
@@ -751,16 +751,22 @@ Next week.
 Do you know what day?
 
 [01:08:14] Art Bell:  
-Going to call him Sunday, and we will decide what day. Now the Democrats are going to have their riveting convention beginning next week, so I'll try and pick an appropriate day, and we'll have on next week.
+No, I'm going to call him Sunday, and we will decide what day. Now the Democrats are going to have their riveting convention
 
-[01:08:30] Caller 10 (Morning Star):  
-Thank you for bringing this guy, and thank you for all your wonderful programming.
+[01:08:23] Caller 10 (Morning Star):  
+Oh, please!
+
+[01:08:24] Art Bell:  
+beginning next week, so I'll try and pick an appropriate day, and we'll have him on next week.
+
+[01:08:29] Caller 10 (Morning Star):  
+Oh, thank you. Thank you for bringing this guy, and thank you for all your wonderful programming.
 
 [01:08:34] Art Bell:  
-Well, thank you.
+Well, thank you for-
 
 [01:08:34] Caller 10 (Morning Star):  
-You really you've really uplifted all of the United States.
+You've really uplifted all of the United States.
 
 [01:08:38] Art Bell:  
 Thank you.
@@ -1375,16 +1381,16 @@ Well, I'm glad that you feel that way, but I'm going to ask you just like last t
 Personally, I would not have signed it.
 
 [01:48:41] Art Bell:  
-Okay.
+Uh-huh.
 
 [01:48:42] Caller 19 (Charlie):  
-Having having said that, I understand this is something. Let me politically enlighten you.
+Okay. Having said that, I understand this is something. Let me politically enlighten you.
 
 [01:48:47] Art Bell:  
-Politically enlighten.
+Politically enlighten me.
 
-[01:48:48] Caller 19 (Charlie):  
-Politics. Politics is about pragmatism, and sometimes you can't get everything that you want in politics. Bill Clinton understood that it came down to one fact: if he did not sign this, he was probably going to get thrown out of office. Get Bob Dole in there, who was going to sign one that was even tougher than that.
+[01:48:47] Caller 19 (Charlie):  
+Okay. Politics. Politics is about pragmatism, and sometimes you can't get everything that you want in politics. Bill Clinton understood that it came down to one fact: if he did not sign this, he was probably going to get thrown out of office. Get Bob Dole in there, who was going to sign one that was even tougher than that.
 
 [01:49:05] Art Bell:  
 So-
@@ -1651,7 +1657,13 @@ I mean, when you've got a guy-
 I don't know that Ronald Reagan was the replacement for prayer in school, though.
 
 [02:02:46] Caller 22 (Russell):  
-No, that I mean that too, and kids and parents teaching their kids the basics and and and yeah, abdicating responsibility. I agree with that also. It is a number of factors, but I still say the key factor is spiritual because I was a total pothead in high school. I mean, I smoked. I was in half. Half of high school was a cloud for me. But one day I said yes to Jesus Christ. I never smoked another joint in my life. Have no desire to. Never wanted to. So I mean, you know, we can sit here and talk about all these things. I'm telling you what worked for me, and I, you know, God just does something for you that I can't explain. But He can help you through all kinds of things. You, you may. It doesn't matter what the temptation is. If you just, we just sometimes you just got to, even if you don't know God, just ask God for help, and it's amazing what can happen.
+No, that I mean that too, and kids and parents teaching their kids the basics and and and yeah, abdicating responsibility. I agree with that also. It is a number of factors, but I still say the key factor is spiritual because I was a total pothead in high school.
+
+[02:03:01] Art Bell:  
+Mm.
+
+[02:03:02] Caller 22 (Russell):  
+I mean, I smoked po- I was in- half of high school was a cloud for me. But one day I said yes to Jesus Christ. I never smoked another joint in my life. Have no desire to. Never wanted to. So I mean, you know, we can sit here and talk about all these things. I'm telling you what worked for me, and I, you know, God just does something for you that I can't explain. But He can help you through all kinds of things. You, you may. It doesn't matter what the temptation is. If you just, we just sometimes you just got to, even if you don't know God, just ask God for help, and it's amazing what can happen.
 
 [02:03:38] Art Bell:  
 All right, sir. I appreciate the perspective, and I am absolutely certain that for many of the faith, it does work. However, again, I would argue that even after the prayer came out of the schools, just with the school of hard knocks, just with the reality of what drugs were doing, a lot of people could see it. They went through it. They saw it. They said, "The hell with this." They stopped doing it. Demand dropped. Demand dropped. And for a long time, people weren't doing drugs this way. And now, all of a sudden, just like then, we're right back where we started from. Like Maxine said, we are. We're right back where we started from. I mean, here it is, 30 years ago. Again, there's no genetic memory. This is maybe this is something that has to be learned and relearned and relearned and relearned again and again and again. Forget the law business for a minute. Forget the laws. You know what drugs do to people. Do we have to see it again and again and again and go through this cycle forever? First-time caller line, you're on the air. Hi.
@@ -1972,7 +1984,7 @@ Well, he might get blamed during a convention speech or something.
 Okay. Well, describe to me how, based on what we now know, you would blame this on Clinton.
 
 [02:23:53] Caller 27:  
-Well, maybe all of they know hasn't come out yet.
+Well, maybe all of they know hasn't come out yet. Maybe they're still-
 
 [02:23:56] Art Bell:  
 Maybe, but that that that isn't my point, sir. You you said. so that because it would damage Clinton. So let's say we know that it was a bomb or a missile, which we seem to now. How would that damage Clinton?

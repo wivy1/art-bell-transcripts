@@ -140,10 +140,13 @@ Yes, sir.
 Do you have any idea? I know it's a question you really can't answer, but Gulf Breeze seems to be the hot spot. Any thoughts on why?
 
 [00:12:30] Don Rash:  
-Well, I think it might be an exit on an interterrestrial highway. You know, Gulf Breeze to the left. Yeah,
+Well, I think it might be an exit on an interterrestrial highway. You know, Gulf Breeze to the left.
 
-[00:12:36] Linda Moulton Howe:  
-Very impressive. So I know, I know, being here that we are in a watery area that is just surrounded by all kinds of navy and military operations in this entire Pensacola Gulf Breeze area, and it seems that military areas have always drawn this phenomena for whatever the reason.
+[00:12:36] Art Bell:  
+Yeah. Very interesting speculation, actually.
+
+[00:12:40] Linda Moulton Howe:  
+So I know, I know, being here, Art, that we are in a watery area that is just surrounded by all kinds of navy and military operations in this entire Pensacola Gulf Breeze area, and it seems that military areas have always drawn this phenomena for whatever the reason.
 
 [00:12:58] Art Bell:  
 Well, actually, even if you want to imagine, Linda, that it might be some sort of dimensional vehicle, his point is well taken that there could be natural entry and exit points for such things. It's within reason.
@@ -317,7 +320,19 @@ I don't want to rain on anybody's parade, but when you see a photograph of someb
 That's not an aura.
 
 [00:24:44] Mark Smith:  
-It really isn't, and all you have to do is once you learn how to see the aura with your own unaided eyes. This is not third eyesight. You know the third eye. There's supposed to be between the you know the two eyes and the forehead. Right. This is two eyesight. This is not metaphysics. Physics.
+It really isn't, and all you have to do is once you learn how to see the aura with your own unaided eyes. This is not third eyesight. You know the third eye. There's supposed to be between the you know the two eyes and the forehead.
+
+[00:24:58] Art Bell:  
+Right.
+
+[00:24:58] Mark Smith:  
+This is two eyesight. This is not metaphysics.
+
+[00:25:01] Art Bell:  
+Hmm.
+
+[00:25:01] Mark Smith:  
+It's physics.
 
 [00:25:02] Art Bell:  
 Physics.
@@ -539,7 +554,13 @@ Okay. Not this metal thing that you put you know at the psychic fairs and everyt
 Sure.
 
 [00:38:36] Mark Smith:  
-And you just you touch the photographic plate. They zap you with I think it's 37,000 volts. No amps, obviously, or you wouldn't be sitting around. Right. There's this kind of tingle that you get like a static shock.
+And you just you touch the photographic plate. They zap you with I think it's 37,000 volts. No amps, obviously, or you wouldn't be sitting around.
+
+[00:38:48] Art Bell:  
+Right.
+
+[00:38:48] Mark Smith:  
+There's this kind of tingle that you get like a static shock.
 
 [00:38:51] Art Bell:  
 Sure.
@@ -1097,10 +1118,10 @@ I have a I would like to have a comment of your guest, Mr. Smith.
 Yes, sir.
 
 [01:36:35] Caller 1 (John):  
-Back in my teens, I was in martial arts training, and my instructor taught us how to see auras. And I just wanted to comment that you know we were in white gis at the time, and you know the colors were rainbow and silver colored and blue and everything else. So color of clothing had nothing to do with it,
+Back in my teens, I was in martial arts training, and my instructor taught us how to see auras. And I just wanted to comment that you know we were in white gis at the time, and you know the colors were rainbow and silver colored and blue and everything else. So the color of the clothing had nothing to do with it.
 
-[01:36:50] Art Bell:  
-Right?
+[01:36:50] Mark Smith:  
+Right.
 
 [01:36:51] Caller 1 (John):  
 The thing was, I was quite surprised a couple years ago when I read in a scientific magazine that there was actual legitimate science behind this.
@@ -1109,7 +1130,13 @@ The thing was, I was quite surprised a couple years ago when I read in a scienti
 Oh yes,
 
 [01:36:58] Caller 1 (John):  
-And that is that there's it deals with an orbit of the electron around the proton of atoms. Right. It actually extends out from 21 centimeters.
+And that is that there's it deals with an orbit of the electron around the proton of atoms.
+
+[01:37:06] Mark Smith:  
+Right.
+
+[01:37:06] Caller 1 (John):  
+It actually extends out some 21 centimeters.
 
 [01:37:08] Mark Smith:  
 Yes.
