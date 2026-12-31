@@ -528,7 +528,7 @@ We're on our way. There's a hurricane party in Hobe Sound.
 You're going to have. You're a hurricane party. In other words, you're actually traveling to the hurricane to have a party.
 
 [00:31:06] Caller 11:  
-Yes, sir. I'm also in the on-croag band, and we're going to film a video while the hurricane is going on.
+Yes, sir. I'm also in a punk rock band, and we're going to film a video while the hurricane is going on.
 
 [00:31:12] Art Bell:  
 You are, huh?

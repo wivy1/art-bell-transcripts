@@ -2252,7 +2252,7 @@ Hi.
 Hi.
 
 [02:30:58] Caller 26:  
-I'm in Houston, which is probably not a real. I don't feel real safe here right now. It's kind of scary. This is probably not be the on the end on the last part of a target list. But about 15 years ago, maybe longer, I had I was washing dishes in my kitchen. I stopped, just froze, had and I just saw a fiery plane accident, and it wasn't in the ground. And then I saw people falling, and it was so significant to me that I wrote it down. And like I said, this is like 15 years ago or so.
+I'm in Houston, which is probably not a real. I don't feel real safe here right now. It's kind of scary. This is probably not be the on the end on the last part of a target list. But about 15 years ago, maybe longer, I had a-I was washing dishes in my kitchen. I stopped, just froze, had-and I just saw a fiery plane accident, and it wasn't in the ground. And then I saw people falling, and it was so significant to me that I wrote it down. And like I said, this is like 15 years ago or so.
 
 [02:31:29] Art Bell:  
 That is significant. Yeah, when you're moved to write it down, it's
@@ -2270,16 +2270,16 @@ It's actually all of us, except the signal strength, so to speak, is number one.
 To some degree or another. A lot of people actually put up barriers against it, don't they? In other words, they find it extremely disconcerting, and they and subconsciously they throw up barriers.
 
 [02:32:53] Edward A. Dames:  
-Oh, not only that, even if even when it's demonstrated in your face, we the a very high official in the U.S. government was briefed on the existence of what was a top secret program, this psychic intelligence program that we had. And this man literally went sheet white and said, "Man should not know this until he dies." And he was a Gus scientist, Nobel laureate.
+Oh, not only that, even if even when it's demonstrated in your face, we the a very high official in the U.S. government was briefed on the existence of what was a top secret program, this psychic intelligence program that we had. And this man literally went sheet white and said, "Man should not know this until he dies." And he was an august scientist, Nobel laureate.
 
 [02:33:20] Art Bell:  
-Okay. Oh.
+Okay. Uh-
 
 [02:33:21] Edward A. Dames:  
-Scared the heck out of me.
+Scared the heck out of him.
 
 [02:33:22] Art Bell:  
-I understand. Wildcard line, you're on the air with Major Dames and Art Bell. Good morning.
+I understand. Wildcard line, you're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [02:33:27] Caller 27 (Dietrich):  
 Good morning. This is Dietrich from Orlando, Florida.

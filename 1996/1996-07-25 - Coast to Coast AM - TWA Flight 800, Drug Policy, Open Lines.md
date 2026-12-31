@@ -127,19 +127,19 @@ But I mean, I guess they're a necessary evil.
 Yeah, they seem to be. They seem to come along with our Republican system.
 
 [00:27:05] Art Bell:  
-Now, now, now,
-
-[00:27:06] Caller 1 (American Observer):  
-Now,
-
-[00:27:07] Art Bell:  
-Now,
+Now, now, now, now, now, now, now.
 
 [00:27:07] Caller 1 (American Observer):  
-Now. Hey, no, no. Let us, let us, presidential senator from Kansas is really. Wait a minute.
+Hey, you know-
+
+[00:27:08] Art Bell:  
+Let us, let us-
+
+[00:27:08] Caller 1 (American Observer):  
+Your candidate for president, the senator from Kansas, is really incompetent.
 
 [00:27:12] Art Bell:  
-Wait a minute. Before you get going here,
+Wait a minute. Let-wait a minute. Before you get going here,
 
 [00:27:14] Caller 1 (American Observer):  
 Yeah.
@@ -1161,7 +1161,7 @@ Those people are a separate category, and those drugs, brother, are a separate c
 Well, how about this? We tax it, and we take the money from that taxation. We put it into treatment. We put it into education, rather than taking that money and put it in into a dealer's pocket.
 
 [01:00:14] Art Bell:  
-Okay. Well, you have not convinced me that we would not end up with two or three times the addicts that we have now. Alcohol alone counts for about $100 billion in lost to the economy every year. Multiply that by many times, many times, and you've got the situation you'd end up with if you had all drugs legalized. You ask me why don't I vote for Harry Browne. My answer was drugs. It remains drugs. I'm considering and thinking about this whole thing, but every time I go into a deep thought pattern about it, I come up with this answer and I can't get past it. First-time caller line, you're on the air. Hi.
+Okay. Well, you have not convinced me that we would not end up with two or three times the addicts that we have now. Alcohol alone counts for about $100 billion in loss to the economy every year. Multiply that by many times, many times, and you've got the situation you'd end up with if you had all drugs legalized. You ask me why don't I vote for Harry Browne. My answer was drugs. It remains drugs. I'm considering and thinking about this whole thing, but every time I go into a deep thought pattern about it, I come up with this answer and I can't get past it. First-time caller line, you're on the air. Hi.
 
 [01:01:01] Caller 13 (Ron):  
 Hi, Art. I just wanted to call you and ask you. This is Ron from Stockton, Art.
@@ -1753,7 +1753,7 @@ Yes, sir.
 It seems to me that what a lot of people are missing is the fact that there'd be a higher amount of murders. I mean, as a society as we are now, I mean, things are crazy as it is. Could you imagine if this was legal? I mean, come on, they'd be people being murdered, robbery would be up. Basically, we're at a state now where things are bad as it is.
 
 [01:29:25] Art Bell:  
-That's my view. I think the people who are selling drugs would not suddenly turn legal. I think they'd keep using them. I think that because of additional addiction, there would be less productivity, more crimes in other categories. Yeah, sure, there'd be fewer people arrested for being on drugs or using drugs or possessing or selling drugs because there'd be no laws. But there'd be people committing drugs who are hired in committing crimes who are hired in a kite.
+That's my view. I think the people who are selling drugs would not suddenly turn legal. I think they'd keep using them. I think that because of additional addiction, there would be less productivity, more crimes in other categories. Yeah, sure, there'd be fewer people arrested for being on drugs or using drugs or possessing or selling drugs because there'd be no laws. But there'd be people committing drugs who are higher than a kite-committing crimes who are higher than a kite.
 
 [01:29:56] Caller 19 (Tom):  
 Yeah, it's true. I mean, the simple fact of matter is that people who are, you know, that drink, how many car accidents or whatever happens, especially these people who are saying, that they're for legalizing it. I mean, if their families were killed by someone who was, you know, psyched up on drugs or whatever, I mean, they would change their minds. And I think it's a much bigger issue than just, you know, saying, okay, let's legalize it. Let's just give up, you know, on something and just-

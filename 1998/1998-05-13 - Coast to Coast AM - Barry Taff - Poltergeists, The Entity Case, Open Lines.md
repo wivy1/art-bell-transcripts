@@ -844,11 +844,29 @@ And I want to tell my audience again. Listen to me, folks. All the photographs y
 [01:17:52] Barry Taff:  
 So we, you know, the case that particular night, there was some strange viscous liquid dripping inside the cupboard and near, I guess, near the kitchen, and it smelled horrible. Was a horrible stench. So we put some of the sample back, thinking, you know, we don't know what it was. We had it analyzed, and it came back as human blood plasma.
 
-[01:18:13] Art Bell:  
-Human blood plasma coming from a cupboard,
+[01:18:14] Art Bell:  
+Human blood plasma-
+
+[01:18:15] Barry Taff:  
+Human blood plasma.
+
+[01:18:16] Art Bell:  
+Coming from a cabinet.
 
 [01:18:17] Barry Taff:  
-Coming out of a cupboard. So we obviously tore the cupboard, some planks out of the cupboard, looking for at least anything stuffed behind there, as we always try to rationally, you know, reduce prosaic explanations so we can rule them out.
+From a- coming out of a cupboard.
+
+[01:18:19] Art Bell:  
+Cupboard.
+
+[01:18:19] Barry Taff:  
+So we, you know, obviously tore the cupboard, some planks out of the cupboard, looking for-
+
+[01:18:23] Art Bell:  
+At least.
+
+[01:18:23] Barry Taff:  
+Anything stuffed behind there, as we always try to rationally, you know, reduce prosaic explanations so we can rule them out.
 
 [01:18:30] Art Bell:  
 Yes.
@@ -2018,13 +2036,31 @@ The other phenomena gets much more difficult to deal with. But the most common c
 Well, there's a pretty good question.
 
 [02:53:03] Barry Taff:  
-That is one of the most common calls we used to get in the lab.
+That is one of the most common calls we used to get in the lab at UCLA.
 
-[02:53:07] Art Bell:  
-Okay, but how does one discern? There really is no way to discern, is there? In other words, if you preconceive something and it occurs, you then have no way of knowing whether you knew about it ahead of time or whether you, in some way, actually precipitated the event.
+[02:53:08] Art Bell:  
+Okay, but how does one discern? There really is no way to discern, is there?
+
+[02:53:12] Barry Taff:  
+Well-
+
+[02:53:12] Art Bell:  
+In other words, if you preconceive something and it occurs, you then have no way of knowing whether you knew about it ahead of time or whether you, in some way, actually precipitated the event.
 
 [02:53:24] Barry Taff:  
-Well, that's an interesting thought. Except that, generally speaking, there's no evidence that humans that we are essentially God and that we can produce an event simply with a thought of it. It's one thing to imagine stuff and then end up creating it, or you know, fantasize stuff and end up creating it because we evolved to that point. But just to say we think of it and it is, if that were the case, there'd be a lot more millionaires and billionaires on this planet. I go with the thing of Occam's razor. You go with the explanation that most easily and realistically and practically explains the phenomena based on what you know about it.
+Well, that's an interesting thought. Except that, generally speaking, there's no evidence that humans that we are essentially God and that we can produce an event simply with a thought of it. It's one thing to imagine stuff and then end up creating it, or you know, fantasize stuff and end up creating it because we evolved to that point. But just to say we think of it and it is, if that were the case, there'd be a lot more millionaires and billionaires on this planet. I, for one-
+
+[02:53:53] Art Bell:  
+Well, that's true.
+
+[02:53:54] Barry Taff:  
+Go with the thing of Occam's razor. You go with the explanation that most easily and realistically and practically-
+
+[02:54:00] Art Bell:  
+Acceptable.
+
+[02:54:00] Barry Taff:  
+Explains the phenomena based on what you know about it.
 
 [02:54:02] Art Bell:  
 Is probably the answer.
@@ -2969,22 +3005,40 @@ Hi. I think everybody needs to read Dr. Jacobs' book, The Threat. I really think
 Well, I, that's right. I think that, um, anybody who buys into this warm, fuzzy little creature thing is naive beyond reason.
 
 [03:28:33] Caller 29 (Mike):  
-Yeah, the altruistic thing of a total alien race that, according to his book, are using us. They're raping our women, impregnating them, taking the fetuses. That cannot be good. And the government is either powerless to stop them
+Yeah, the altruistic thing of a total alien race that, according to his book, are using us. They're raping our women,
+
+[03:28:41] Art Bell:  
+Yep.
+
+[03:28:41] Caller 29 (Mike):  
+Impregnating them,
+
+[03:28:42] Art Bell:  
+Yep.
+
+[03:28:42] Caller 29 (Mike):  
+Taking the fetuses. That cannot be good. And the government is either powerless to stop them
 
 [03:28:48] Art Bell:  
 or in cooperation with them.
 
 [03:28:49] Caller 29 (Mike):  
-Or in cooperation with them, and I think that it's up to the citizens of this country to do what we can to dissuade these people. Either something primitive, like a homemade fletchit rocket, unguided, with fins, sharp pointed, armor piercing, to get in there to that bismuth magnesium layers and short them out. You know, something.
+Or in cooperation with them, and I think that it's up to-
+
+[03:28:52] Art Bell:  
+Yep.
+
+[03:28:52] Caller 29 (Mike):  
+The citizens of this country to do what we can to dissuade these people. Either something primitive, like a homemade fletchit rocket, unguided, with fins, sharp pointed, armor piercing, to get in there to that bismuth magnesium layers and short them out. You know, something.
 
 [03:29:12] Art Bell:  
 Now, now I'm not sure that shooting at them is the answer.
 
 [03:29:16] Caller 29 (Mike):  
-Well,
+Well, how else you gonna dissuade them?
 
-[03:29:16] Art Bell:  
-whether they're extra, well, whether they're extra dimensional or extraterrestrial, shooting at them has got to be probably a poor bet.
+[03:29:17] Art Bell:  
+Whether they're extra-dim- well, whether they're extra dimensional or extraterrestrial, shooting at them has got to be probably a poor bet.
 
 [03:29:29] Caller 29 (Mike):  
 Well, when you look at the Zulu tribes against the British, other tribes that took on a more powerful force, it was the very basic, primitive technology that that really worried that particular aggressor. When you look at the Afghans against the Soviet Union or Vietnamese against us, we were terrified of punji sticks and everything else. It made us more leery, more cautious. Made them Russians more cautious. I think unless we do something, it's going to continue. I mean, what they're doing to our women and men in this country is unconscionable. We do need to get the word out. Obviously, people don't want to listen. Of course, you know how can it be illegal to shoot a rocket at a UFO? I mean, who's going to believe you? You know.

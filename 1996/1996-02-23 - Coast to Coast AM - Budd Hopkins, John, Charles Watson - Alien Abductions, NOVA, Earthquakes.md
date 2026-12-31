@@ -363,7 +363,7 @@ Sounds like a messy crime.
 Nuts.
 
 [00:41:34] Art Bell:  
-Tally ho, across this great nation, I am Art Bell. I have guests, Budd Hopkins, national bestsellers to include intruders and 10 birds of intruders in missing time. And a ducky. There is a NOVA piece being done coming up February 27th. And you just wouldn't believe what's going on.
+Tally ho, across this great nation, I am Art Bell. I have guests, Budd Hopkins, national bestsellers to include intruders and 10 birds of Intruders and Missing Time. John, an abductee. There is a NOVA piece being done coming up February 27th. And you just wouldn't believe what's going on.
 
 [00:41:57] Art Bell:  
 NOVA piece being done coming up February 27th. And you just wouldn't believe what cleared my fax machine. It's a statement on the internet from, I believe, the producers of this program. And that'll kind of set it up for you, even those of you who are joining this hour in just a moment, continuing with Budd Hopkins and John. You hear this music on my show just about every night. It is Cusco. C-U-S-C-O, they're a German group and no matter how many times you hear it, it does nothing but blow on you. It's actually incredible music and I'd like to offer you the opportunity to have it for your own. You can get the Cusco 2000 album, plus Cusco 2002 and the best-selling Mystic Island. That's three CDs for the discount price. "So, we brought the lens of science journalism to one of the strangest stories of our time. One of the trickiest decisions for the film has been how to deal with the alleged physical evidence surrounding abduction. Abduction proponents frequently point to such physical evidence, photographs of ground traces left by UFOs, or most commonly, reports of strange scars or scoop marks on the body of an abductee. When examined more closely, so-called ground traces are usually just a commonly occurring fungus. Scars, scoop marks, appear to be quite ordinary, likely the result from everyday injuries or traumas, but still we at NOVA were curious and open-minded. Abduction proponent Budd Hopkins, for one, claimed to have more compelling evidence, even an x-ray of an alien nasal implant. In interviews and in writing, and specifically in a letter sent October 17th of 95, we offered several abduction proponents the opportunity to have NOVA hire independent scientists to examine any physical evidence from the current case. We went so far as to offer to perform an MRI or other radiological test with the approval of a physician in cases of alleged nasal implants, we were not taken up on the offer, and it was further suggested that the aliens are too smart to let such evidence fall into our hands. One MIT physicist, a fervent proponent in alien abductions, in the process of scientific inquiries, confirmed there is not one single independently confirmed piece of scientific evidence for alien abduction. Not one. In fact, when pressed further, most proponents themselves back off the importance of such conventional data and point instead to what they refer to as the real evidence for abductions, that is, the similarity in the stories themselves and the sincerity and emotionality with which they are told. This, then, is the true heart of the alien abduction phenomenon and the focus of our documentary."
@@ -918,9 +918,19 @@ I'm not sure. I really don't know. But it's kind of silly that when you get a qu
 Indeed, they did.
 
 [01:23:38] Charles Watson:  
-Yeah, and it lasted for about two hours or three hours on, and then just went away.
+Yeah, and it lasted for about two hours or three hours on-
 
-Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would affect them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an 8.2. To me, I feel the 8.2 gets more more votes.
+[01:23:41] Art Bell:  
+And then just went away.
+
+[01:23:42] Charles Watson:  
+Yeah, and it was a quick little blurb. But it happened in Russia on this little island, and there might be some damage. And oh, it was felt in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would affect them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know-
+
+[01:24:08] Art Bell:  
+Yes.
+
+[01:24:08] Charles Watson:  
+Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an 8.2. To me, I feel the 8.2 gets more more votes.
 
 [01:24:25] Art Bell:  
 Well, I know it would from you. It ought to get at least some votes. And because there's a big controversy going on about New Hampshire, Buchanan, not all other news of importance ought to be swamped and swept under the rug. And that's essentially what they did. The Indonesia earthquake, for example,
@@ -1615,7 +1625,7 @@ Yeah,
 Down between legs and tuck tucker up because it's goodbye time. So, but but that that is just of course that's you know that's safe. But a lot of people will be affected by lesser degrees, and then you're talking about water and food.
 
 [02:07:51] Charles Watson:  
-Oh yeah, but you know if you're in the mechanical area, like in downtown Los Angeles or something like that, or Salt Lake City or something, those sort of you know if you're in a building, that's a whole different story, and you just have to hang on for the ride. Outside, I would say open your eyes, look around, because there's nothing that's going to hurt you unless you're standing right close.
+Oh yeah, but you know if you're in the mechanical area, like in downtown Los Angeles or something like that, or Salt Lake City or something, those sort of you know if you're in a building, that's a whole different story, and you just have to hang on for the ride. Outside, I would say open your eyes, look around, because there's nothing that's going to hurt you unless you're standing by a cliff.
 
 [02:08:15] Art Bell:  
 One of my deepest, darkest fears is something we'll talk a little bit about when we come back. I always have this horrible, horrible fear of the earth opening up and swallowing me up. I mean, that's in the movies, but of course, nothing like that in real life can happen.
@@ -2058,7 +2068,13 @@ That's correct.
 Right when you run out of water.
 
 [02:37:01] Charles Watson:  
-Yeah, yeah. And so what's been concerning scientists at the Napa quake is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this recent surge that we had is it's a good thing to see. It relieves some stress, but more needs to be relieved.
+Yeah, yeah. And-
+
+[02:37:04] Art Bell:  
+Mm-hmm.
+
+[02:37:04] Charles Watson:  
+And so what's been concerning scientists at the Mammoth Lakes area is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this recent surge that we had is it's a good thing to see. It relieves some stress, but more needs to be relieved.
 
 [02:37:36] Art Bell:  
 So, all right, here's another one for you, and then back to Tom. To your guest: Do you have any information on the Hayward Fault in Northern California? It's supposedly overdue for a big one. This comes from Mark listening to KSFO, which happens to be in San Francisco, so you see the reason for the concern.
@@ -2070,7 +2086,13 @@ Oh well, I'm from the San Francisco area originally. I'm from a little town call
 Hmm.
 
 [02:37:56] Charles Watson:  
-For all the KSFO people down there. I attended a conference down there last February, February '95, on the implications of a 7.2 earthquake on the Northern Hayward Fault, which is from Richmond down to Hayward. Yes, and it was devastating. I mean, they were. I mean, there was a guy that that just captured my attention when he went from slide to slide to slide. That said, this building will come down. This building will come down. This building will come down, and on and on and on it went. The landslides, the liquefaction, which is when the ground shakes, like it turns to like quicksand, and it drops. It loses its supporting strength, and things sink into it. The Oakland Bayfront is full of that. They saw that in the Embarcadero Freeway that that collapsed. That was the main reason. It was poorly founded in Baynes, and a lot of there'll be a lot of damage if that quake happens. Now, hopefully, they'll get some designer quakes, and that's what we call as magnitude five, five and a half, you know, upper five that will get people alert and ready, you know, before the big one hits.
+For all the KSFO people down there. I attended a conference down there last February, February '95, on the implications of a 7.2 earthquake on the Northern Hayward Fault, which is from Richmond down to Hayward. Yes, and it was devastating. I mean, they were. I mean, there was a guy that that just captured my attention when he went from slide to slide to slide. That said, this building will come down. This building will come down. This building will come down, and on and on and on it went. The landslides, the liquefaction, which is when the ground shakes, like it turns to like quicksand, and it drops. It loses its supporting strength, and things sink into it.
+
+[02:38:38] Art Bell:  
+Mmm.
+
+[02:38:39] Charles Watson:  
+The Oakland Bayfront is full of that. They saw that in the Embarcadero Freeway that that collapsed. That was the main reason. It was poorly founded in bay muds, and a lot of there'll be a lot of damage if that quake happens. Now, hopefully, they'll get some designer quakes, and that's what we call as magnitude five, five and a half, you know, upper five that will get people alert and ready, you know, before the big one hits.
 
 [02:39:10] Art Bell:  
 What's the state of the art? Aside from people like Gordon, I know there are a lot of ongoing experiments in California in trying to predict earthquakes. And every now and then, you will hear a prediction made by a scientist or somebody of your caliber that has been made as a result of measurements that have been taken. And probably their hit rate is about as good as Gordon's. It seems like, but they're doing it from a scientific, purely scientific point of view. What's the state of the art? Are we going to eventually be able to predict earthquakes?

@@ -1144,10 +1144,7 @@ All right.
 He spoke of the Antichrist in the beginning of the show, and I believe, and my adrenaline is really pumping. I believe that he will come from the 11th nation to join the European Union, and can you elaborate on this? And my prediction is that China will form the biggest army we've ever seen and absorb North Korea, take over all of Asia, that Japan will be broken in half by an earthquake.
 
 [01:40:33] Art Bell:  
-All right,
-
-[01:40:33] Caller 3:  
-All right.
+All right. All right.
 
 [01:40:34] Sean David Morton:  
 Okay, I can comment on that. Let me take the Antichrist first. It is when you're talking about the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, "Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about Japan being broken in half by an earthquake, I believe, is absolutely correct.
@@ -1961,7 +1958,10 @@ Ditto here, sure.
 [02:20:40] Sean David Morton:  
 Yeah, and in Las Vegas as well, they're artificial environments which are very, very easily controlled, where you can control the entire population. I mean, if you don't have food to eat, you don't have water. A gun's not going to do you any good unless unless you're going to take on unless you're going to take somebody on with it. Everybody talks about the fact that the entire United States is going to be under martial law for an extended period of time, and it's going to be like 1984. And I'm telling you, it's impossible. It's just not going to happen.
 
-[02:21:05] Sean David Morton:  
+[02:21:04] Art Bell:  
+All right. All right.
+
+[02:21:04] Sean David Morton:  
 We've got 25 million guns here.
 
 [02:21:06] Art Bell:  
@@ -2567,7 +2567,7 @@ Yes.
 [03:00:31] Caller 23 (Bob):  
 I respect this guy tremendously, but you know, I have to say that you know I study the pyramids, and you can read anything in that thing you want to. The definitive definitive work on the pyramid was done by Adam Rutherford out of England, and it was a four-volume work. And it was based on the- it's based on Jesus. It's the Bible cut in stone.
 
-And now, the United States is yeah our country is being invaded by Eastern religions, and I'm afraid your friend there is influenced by Eastern religions because the Christian Bible doesn't talk about.
+And now, the United States is yeah our country is being invaded by Eastern religions, and I'm afraid your friend there is influenced by Eastern religions because the Christian Bible doesn't talk about reincarnation.
 
 [03:01:16] Art Bell:  
 Well, I think there is absolutely no question about the fact that there is that influence. We've been listening to it all night.
@@ -2576,10 +2576,16 @@ Well, I think there is absolutely no question about the fact that there is that 
 Well, you know, when you play with the Ouija board, you're not gonna you're not gonna get the.
 
 [03:01:26] Sean David Morton:  
-Or I don't play with the Ouija board. That's not me.
+Sir, I don't play with the Ouija board. That's not me.
 
 [03:01:28] Caller 23 (Bob):  
-Well, this other fellow did. all it did. Well, the soldiers, and I don't think Jesus deals through the Ouija board.
+Well, this other fellow did.
+
+[03:01:30] Sean David Morton:  
+Well-
+
+[03:01:30] Caller 23 (Bob):  
+The soldiers, and I don't think Jesus deals through the Ouija board.
 
 [03:01:35] Art Bell:  
 All right. Well, again, sir Sean.

@@ -1616,10 +1616,10 @@ I'm a native here, and I go to the Native hospital, and I've had this flu sympto
 That's right.
 
 [02:24:38] Caller 11 (Lori):  
-And the scent that I was smelling around in our area was like an intense alcohol mixed with like burning plastic. Is that about the same that you've experienced? Or
+And the scent that I was smelling around in our area was like an intense alcohol mixed with like burning plastic. Is that about the same that you've experienced?
 
 [02:24:53] William Thomas:  
-How about this, Art? Did it smell like a mill town? One person described it as a mill town or oil refinery.
+Or how about this, Art? Did it smell like a mill town? One person described it as a mill town or oil refinery.
 
 [02:24:59] Caller 11 (Lori):  
 Yeah.

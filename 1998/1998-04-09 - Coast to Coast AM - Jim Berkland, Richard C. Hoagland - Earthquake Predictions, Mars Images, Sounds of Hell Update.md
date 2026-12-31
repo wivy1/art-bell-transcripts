@@ -239,7 +239,7 @@ I think was absolutely deliberate. Now, at a meeting of NASA people in the fall 
 Yes, sir.
 
 [00:18:01] Jim Berkland:  
-How they were going to bounce the rubber ball and how this little crawler was going to go out and take pictures of the rocks and all that. It was most exciting. I hadn't heard of all the details. And then they had input from the audience, and I got up and waited to get to the microphone, and I asked about the face on Mars, and it produced general laughter amongst the experts on the stage, and of course there was a ripple effect in the audience. The laughter curtain continues, and the what's being called by some the government media complex -
+Saw how they were going to bounce the rubber ball and how this little crawler was going to go out and take pictures of the rocks and all that. It was most exciting. I hadn't heard of all the details. And then they had input from the audience, and I got up and waited to get to the microphone, and I asked about the face on Mars, and it produced general laughter amongst the experts on the stage, and of course there was a ripple effect in the audience. The laughter curtain continues, and the what's being called by some the government media complex -
 
 [00:18:34] Art Bell:  
 Mm-hmm.
@@ -397,8 +397,8 @@ Yeah. The problem with that is they did that at about two o'clock in the morning
 [00:30:48] Jim Berkland:  
 Yes, yes.
 
-[00:30:48] Art Bell:  
-What's wrong with that? Now they've got two more imaging opportunities coming.
+[00:30:49] Art Bell:  
+That's the problem with that. Now they've got two more imaging opportunities coming.
 
 [00:30:55] Jim Berkland:  
 And I think that may explain why we haven't seen huge arguments from McDaniel and Carlotto. I think they're hoping to work with NASA and have them at least look at these other features, which are extremely interesting.
@@ -1283,7 +1283,13 @@ I was yes. I was out of work for two and a half months. Cost me thousands of dol
 Right.
 
 [01:28:27] Jim Berkland:  
-So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about 5 years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
+So I was doing what I could with what I had.
+
+[01:28:29] Art Bell:  
+Right.
+
+[01:28:30] Jim Berkland:  
+And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about 5 years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
 
 [01:29:04] Art Bell:  
 Ah, oh my! What was your USGS when you were suspended?
@@ -1421,10 +1427,16 @@ Now you're saying they're going kind of crackers up there where this caller is i
 Not so in San Francisco. There's only three missing animals and ordinary numbers in San Jose. I understand that a week ago there were very high numbers over 30 again in the Oakland Tribune, but I'm not monitoring that on a daily basis.
 
 [01:34:55] Art Bell:  
-All right, there you go, caller. Animals, Seattle Times. Batten down the hatches.
+All right, there you go, caller.
+
+[01:34:57] Jim Berkland:  
+Missing animals, Seattle Times. Batten down the hatches.
 
 [01:35:01] Caller 2 (Nick):  
 Okay, thank you, gentlemen.
+
+[01:35:03] Jim Berkland:  
+Uh-huh.
 
 [01:35:03] Art Bell:  
 Thank you. Shoot. Mark in Brooklyn, hello.

@@ -1520,7 +1520,7 @@ My name is Casey, and I'm calling from WGOW, Talk Monster in Chattanooga, Tennes
 Yes, sir.
 
 [01:40:33] Caller 11 (Casey):  
-Well, I just had a quick question for Ed, and it relates to you as well, Mr. Bell. Okay. I think the mass consciousness experiments - that not really experiments, but somewhat the feeling out of the mass consciousness experiments that have been conducted somewhat through your program have are rather powerful, and I think that possibly that's tapping onto something. But my question is to Ed: Is does he know of any kind of organization that is currently investigating the promise and potential of using the mass consciousness, say, national radio broadcast, getting people on? And I know some people compare it to praying, but I mean, I'm not trying to say it's praying or if it is or isn't. But I'm just saying, is there any organizations investigating this actively? And Mr. Bell, if you are able to broadcast directly to me whenever you go over there, instead of going through the web, if you will, then that would be great too. But anyway, that's all I have.
+Well, I just had a quick question for Ed, and it relates to you as well, Mr. Bell. Okay. I think the mass consciousness experiments - that not really experiments, but somewhat the feeling out of the mass consciousness experiments that have been conducted somewhat through your program have are rather powerful, and I think that possibly that's tapping onto something. But my question is to Ed: Is does he know of any kind of organization that is currently investigating the promise and potential of using the mass consciousness, say, national radio broadcast, getting people on? And I know some people compare it to praying, but I mean, I'm not trying to say it's praying or if it is or isn't. But I'm just saying, is there any organizations investigating this actively? And Mr. Bell, if you are able to broadcast directly to me whenever you go over there, instead of going through the web, if you will, then that would be great too. But anyway, that's all I had to say.
 
 [01:41:31] Art Bell:  
 All right. All right. So yes, Ed, the mass consciousness thing is to me fascinating. It worked. I have no doubt in my mind it worked to the point where it scared me because I didn't know what I was toying with. And of course, Princeton is pursuing it. I don't know of any other mass experiments that are going on presently, nationally, media wise. But what do you think about it all, Ed?
@@ -2084,7 +2084,13 @@ I'd have to study exactly the species and what's going on there to match it with
 Okay. Do you keep records, careful records of hits versus now known misses or what?
 
 [02:03:46] Edward A. Dames:  
-No, I keep archives of all the projects, and then we we my team and I, especially my partner Brent Brent Miller, sit down and brainstorm and go over what we did right, what we did wrong, and how to improve things. That's why we do that.
+No, I keep archives of all the projects, and then we we my team and I, especially my partner Brent Brent Miller, sit down and brainstorm and go over what we did right, what we did wrong, and how to improve things.
+
+[02:03:59] Art Bell:  
+Mm-hmm.
+
+[02:04:00] Edward A. Dames:  
+That's why we do that.
 
 [02:04:01] Art Bell:  
 All right, first-time caller line, you're on the air with Major Ed Dames. Good morning.

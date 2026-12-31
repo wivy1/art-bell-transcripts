@@ -605,10 +605,10 @@ Well, another small step for Pahrump.
 We've tried to pull 720 out of Vegas several times, and it's
 
 [00:35:16] Art Bell:  
-I know it's a far
+I know, it's rough.
 
 [00:35:17] Caller 7 (Roger):  
-Over the hill.
+It's a tough haul over the hill.
 
 [00:35:18] Art Bell:  
 You can actually hear them another 100 miles out, and they're clear as can be. It's just this strange 65-mile distance and the way AM propagates.
@@ -836,13 +836,13 @@ Thank you. Good to be here. Everything's holding up just wonderfully.
 Good. We gave out. He's hosting the website KNYE dot com. We gave that out and worried a little about the amount of hits we'd take.
 
 [00:42:33] Caller 11 (Paul):  
-We survived. We survived.
+We survived.
 
-[00:42:36] Art Bell:  
-All right.
+[00:42:34] Art Bell:  
+We survived. All right, good.
 
 [00:42:36] Caller 11 (Paul):  
-Good. That's often kudos to Keith for surviving all the other stuff.
+Hats off and kudos to Keith for surviving all the other stuff.
 
 [00:42:39] Art Bell:  
 Oh yes.
@@ -1220,7 +1220,13 @@ Yeah, the vertical stabilizer just it they lost it.
 Right. Well, this was because remember that plane broke up in three sections. You had the tail land in the water. You then had the engine fall off the plane and land on a gas station.
 
 [01:09:37] Art Bell:  
-Well, let me say this to you. Look, what they're saying is that it was wake turbulence. You know that the 747 that was ahead of it shook it up. Man, that's going on every day. I don't think that I buy that as the reason that plane came down. Well, here's all they have. I could be wrong, but I just sort of don't buy it.
+Well, let me say this to you. Look, what they're saying is that it was wake turbulence. You know that the 747 that was ahead of it shook it up. Man, that's going on every day. I don't think that I buy that as the reason that plane came down.
+
+[01:09:51] Sean David Morton:  
+Well, here's all they have to do.
+
+[01:09:51] Art Bell:  
+Right? I could be wrong, but I just sort of don't buy it.
 
 [01:09:53] Sean David Morton:  
 All they have to do. Well, then your instincts are right. If it smells funny and it looks funny, it is funny. And I think that they don't want people to know that on the one hand you have to be an American citizen now, and of course they're talking about now federalizing security employees, but they're not talking about anybody that has to do with actually maintaining these aircraft. You know, do they have to be an American citizen? Do they have to pass what kind of security checks are they passing? And who has access to the planes actually on the ground? Because what I think happened is that there were things that were loosened in the craft, and of course all they would have to do as investigators is look at the tail fin of the ship and see if the actual bolts that literally hold the tail of the plane on are elongated, from the tail actually beginning to shake and shimmy, which would look exactly like some sort of jet wash turbulence, with the tail then sort of popping off this plane. You know, then again, these are Airbuses and they're you know they're primarily assembled.
@@ -1298,10 +1304,16 @@ I know,
 And we're still looking at.
 
 [01:18:17] Art Bell:  
-Is that the beginning of a propaganda wash across the states to get us ready for an attack on Iraq?
+Is that the beginning of a propaganda wash across the states
+
+[01:18:23] Sean David Morton:  
+Absolutely.
+
+[01:18:23] Art Bell:  
+To get us ready for an attack on Iraq?
 
 [01:18:26] Sean David Morton:  
-It's revenge. It's you know, it's T W B going after the guy that his daddy didn't beat. So they got to get Saddam now, and unfortunately, the problem is is that once you take out Saddam, people don't realize that he is a moderate Bas Sunni in a sea of these kind of crazy Shiites, and you know, and this whole feud goes back to like 600 AD, when Muhammad dies, and you have, and Muhammad then says, I don't want to be worshipped. I don't want a mosque. I don't want anybody to worship me. And then you have this guy Shia who comes along who says, No, I'm the prophet now, and I'm his replacement, and you know, follow me. And he's the more radical aspect of Islam. Then you have this guy Sun, who then says, If you are to worship Muhammad, you're worshiping a man who is dead in the ground. If you are to worship Allah, he's the true living God. And he was the more moderate voice in Islam, which became the Sunnis. Well, the Sunnis got together and they murdered the Shia guy, and the Shiites are like still pissed off, like 1,400 years later. The Shiites, to them, it happened like yesterday.
+It's revenge. It's you know, it's G W B going after the guy that his daddy didn't beat. So they got to get Saddam now, and unfortunately, the problem is is that once you take out Saddam, people don't realize that he is a moderate Bas Sunni in a sea of these kind of crazy Shiites, and you know, and this whole feud goes back to like 600 AD, when Muhammad dies, and you have, and Muhammad then says, I don't want to be worshipped. I don't want a mosque. I don't want anybody to worship me. And then you have this guy Shia who comes along who says, No, I'm the prophet now, and I'm his replacement, and you know, follow me. And he's the more radical aspect of Islam. Then you have this guy Sun, who then says, If you are to worship Muhammad, you're worshiping a man who is dead in the ground. If you are to worship Allah, he's the true living God. And he was the more moderate voice in Islam, which became the Sunnis. Well, the Sunnis got together and they murdered the Shia guy, and the Shiites are like still pissed off, like 1,400 years later. The Shiites, to them, it happened like yesterday.
 
 [01:19:30] Art Bell:  
 Sure.
@@ -1789,9 +1801,16 @@ And you come out into the pit, standing against the wall. That right there is ap
 [01:58:39] Art Bell:  
 All right, on that note, hold it, we're at the top of the hour. We'll be back with more. My guest is Sean David Morton, a very accurate, well, we shouldn't call him a psychic, should we? Intuitive, how's that? Nicer word. I'm Art.
 
-Once again, Sean David Morton. Welcome back, Sean.
+[01:59:20] Art Bell:  
+Once again, Sean David Morton.
 
 [01:59:22] Sean David Morton:  
+Thank you, sir.
+
+[01:59:22] Art Bell:  
+Welcome back, Sean.
+
+[01:59:23] Sean David Morton:  
 Thank you.
 
 [01:59:24] Art Bell:  
@@ -2077,7 +2096,13 @@ Two of my favorite people.
 Thank you.
 
 [02:29:28] Caller 15 (Irene):  
-And I have a chemtrail voice. Thank you. Two and a half years already. With all the experimentation which has been taking place for many years now, could it be that the people at the top, the people in charge, are somewhat brain damaged by now?
+And I have a chemtrail voice.
+
+[02:29:30] Sean David Morton:  
+Thank you very much.
+
+[02:29:30] Caller 15 (Irene):  
+Two and a half years already. With all the experimentation which has been taking place for many years now, could it be that the people at the top, the people in charge, are somewhat brain damaged by now?
 
 [02:29:47] Sean David Morton:  
 Well, certainly George Bush is. I think. If you're a politician, I think you're pretty brain damaged. It's I don't really know how to answer that question. All I can tell you is that.

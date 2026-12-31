@@ -867,8 +867,11 @@ Okay, thank you.
 [01:08:20] Linda Moulton Howe:  
 Thanks, Chuck.
 
+[01:08:20] Charles Warren:  
+Thank you, Linda.
+
 [01:08:20] Art Bell:  
-Thank you, Linda. Thanks, Chuck.
+Thanks, thanks, Chuck.
 
 [01:08:21] Charles Warren:  
 Bye, bye.
@@ -961,7 +964,13 @@ Well, we've got a lot of-
 How do they shield for that?
 
 [01:19:22] Art Bell:  
-Yeah, we've got a lot of them, Linda, that are a lot higher than that. They're in geosynchronous orbit in the Clarke Belt. Listen, while though we're on the subject and using the term "planet buster," which is pretty scary, astronomers lately have been seeing these stars that, for no discernible reason, suddenly brighten tremendously. And they suggest that if a planet like ours were around a sun that brightened in the way they are now observing, we'd be toast.
+Yeah, we've got a lot of them, Linda, that are a lot higher than that. They're in geosynchronous
+
+[01:19:25] Linda Moulton Howe:  
+Yeah.
+
+[01:19:25] Art Bell:  
+Orbit in the Clarke Belt. Listen, while though we're on the subject and using the term "planet buster," which is pretty scary, astronomers lately have been seeing these stars that, for no discernible reason, suddenly brighten tremendously. And they suggest that if a planet like ours were around a sun that brightened in the way they are now observing, we'd be toast.
 
 [01:19:56] Linda Moulton Howe:  
 Yes, that has come up many times, and there is this recent story. I think the star is Eta Carinae that has been going through these really wild and inexplicable fluctuations. And I did a couple of reports last year about the gigantic gamma ray influx that, thank God, it was so, so far away in the universe. What would happen to our own sun? I guess that's the question mark. Do we have a stable sun? It certainly seems to be, but-

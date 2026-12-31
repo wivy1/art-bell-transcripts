@@ -206,7 +206,7 @@ All right. It is for me. So have at it.
 Well, there's a lot of material to cover, and we can't do it all tonight. But we'll try to cover some things that are interesting.
 
 [00:17:47] Art Bell:  
-We'll cover that.
+We'll cover that part of it, if you will.
 
 [00:17:48] David Wilcock:  
 If you look at the peaks of the sunspot cycle,
@@ -371,7 +371,13 @@ Absolutely.
 So I am getting that right, then.
 
 [00:28:56] David Wilcock:  
-Yes. Now, what I'd like to say is that first of all, most people who talk about these things- and this is not to dismiss them or anything- but they only really focus on the Earth and the sun. So one of the correlations that we need to just say right out is that look, this is happening all throughout the heliosphere, and it has to do with the conductive properties, and it also has to do with the energetic properties. We've had recent times where the solar wind in the year 2000, the solar wind abruptly stopped.
+Yes.
+
+[00:28:57] Art Bell:  
+Hmm.
+
+[00:28:58] David Wilcock:  
+Now, what I'd like to say is that first of all, most people who talk about these things- and this is not to dismiss them or anything- but they only really focus on the Earth and the sun. So one of the correlations that we need to just say right out is that look, this is happening all throughout the heliosphere, and it has to do with the conductive properties, and it also has to do with the energetic properties. We've had recent times where the solar wind in the year 2000, the solar wind abruptly stopped.
 
 [00:29:27] Art Bell:  
 That's true. It did, and it puzzled the scientists, the astronomers. They couldn't understand it. It just plain stopped. Nothing like that ever happened before.
@@ -1163,7 +1169,19 @@ Well, I don't know what they might do. You might not know about. I mean, but the
 Well, my concern would be, you know, you're right. What you know the IRS or any other thing you know that we all-
 
 [01:08:06] Art Bell:  
-There are endless agencies that could have to do with you if they wanted to.
+Oh, there are endless agencies
+
+[01:08:07] Harold Ort:  
+Right.
+
+[01:08:08] Art Bell:  
+That could have to do with you
+
+[01:08:09] Harold Ort:  
+Right.
+
+[01:08:09] Art Bell:  
+If they wanted to.
 
 [01:08:10] Harold Ort:  
 Sure.
@@ -1400,7 +1418,13 @@ So you know, yeah, I understand that the danger with that, but we do have to do 
 Yes, we do.
 
 [01:19:05] Harold Ort:  
-And elsewhere, yes, we do. It isn't going to last forever. And I really don't understand the digging, if I may say, in the wilderness. I, you're right though. Short term, gotta have it.
+And elsewhere. But-
+
+[01:19:06] Art Bell:  
+Yes, we do, and-
+
+[01:19:06] Harold Ort:  
+It isn't going to last forever. And I really don't understand the digging, if I may say, in the wilderness. I, you're right though. Short term, gotta have it.
 
 [01:19:16] Art Bell:  
 Need to do it.
@@ -2111,10 +2135,16 @@ Yeah, yeah, good stuff. It gets a little bit highbrow, but you know, you interes
 Well, the spies are still using shortwave. I mean, you can go up and you can hear. I've heard these number-counting stations. It's cheap.
 
 [01:54:06] Harold Ort:  
-That's what I said.
+That's what I said earlier.
 
 [01:54:07] Art Bell:  
-That's what I call them. You can hear these young ladies reading 5, 7, 4, 3, pause, 6, 7, 9, 4. It's all spy stuff.
+That's what I call them. You can hear these young ladies reading 5, 7,
+
+[01:54:10] Harold Ort:  
+Yes.
+
+[01:54:10] Art Bell:  
+4, 3, pause, 6, 7, 9, 4. It's all spy stuff.
 
 [01:54:16] Harold Ort:  
 It is. It is all messages to the agents in the field, and we notice too that the increase of messages like that they very much increase when there's a major world event. Incredible increase this past couple of weeks, and now that Israel has done this Syrian bombing that they just did yesterday today, you're going to notice more Israeli number stations.
@@ -3593,13 +3623,25 @@ Yes, I'm so glad that you have brought this up. And that feed, of course, has go
 Right, it's gone now.
 
 [03:03:02] Art Bell:  
-Let me inform you what we're doing. Okay, listen very carefully. We are trying everything within our power, right now, to get our own C-band out in the open transponder, so you can just listen to it. We're- oh, analog. The whole idea is so that you people with satellite dishes, who are out in the middle of nowhere, can receive the signal. Here's the problem.
+Let me inform you what we're doing. Okay, listen very carefully. We are trying everything within our power, right now, to get our own C-band out in the open transponder, so you can just listen to it. We're- oh, analog. The whole idea is so that you people with satellite dishes, who are out in the middle of nowhere,
+
+[03:03:24] Caller 14 (Gary):  
+Right.
+
+[03:03:24] Art Bell:  
+Can receive the signal. Here's the problem.
 
 [03:03:27] Caller 14 (Gary):  
 No AM feed.
 
 [03:03:28] Art Bell:  
-No, here's- yeah. I understand. Here's the problem, sir. Most of these have converted to digital, and there are so few analog channels available that we're having a devil of a time. I mean, we're ready to pay for a channel, and if somebody out there knows where we can get an analog channel, where we can rent an analog channel on C band, we want to do it. Not because we're going to make any money on it, just because we want for you to be able to hear the show that way. And we know there are many of you out there who listen that way. So if anybody out there knows of an analog channel, we're searching desperately. And when we get one, sir, we'll be up there, and I'll tell you all about it.
+No, here's- yeah. I understand. Here's the problem, sir. Most of these have converted to digital,
+
+[03:03:35] Caller 14 (Gary):  
+Right.
+
+[03:03:35] Art Bell:  
+And there are so few analog channels available that we're having a devil of a time. I mean, we're ready to pay for a channel, and if somebody out there knows where we can get an analog channel, where we can rent an analog channel on C band, we want to do it. Not because we're going to make any money on it, just because we want for you to be able to hear the show that way. And we know there are many of you out there who listen that way. So if anybody out there knows of an analog channel, we're searching desperately. And when we get one, sir, we'll be up there, and I'll tell you all about it.
 
 [03:04:09] Caller 14 (Gary):  
 On your web page.

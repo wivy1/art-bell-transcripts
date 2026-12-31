@@ -188,7 +188,19 @@ I'm paraphrasing slightly, but not much.
 No, I think that's right on the money. I and that's what's going to have to happen.
 
 [00:14:05] Richard C. Hoagland:  
-Let me go back to this big gamma ray thing because if when you look at the let's assume for a minute that the gamma ray event and the galaxy in which Hubble said it happened are in fact one and the same. Okay. Then you take the 12 billion light years.
+Well, let me go back to this big gamma ray thing because-
+
+[00:14:07] Art Bell:  
+Yes.
+
+[00:14:08] Richard C. Hoagland:  
+If, when you look at the ga- Let's assume for a minute that the gamma ray event and the galaxy in which Hubble said it happened are in fact one and the same.
+
+[00:14:16] Art Bell:  
+Okay.
+
+[00:14:17] Richard C. Hoagland:  
+Then you take the 12 billion light years.
 
 [00:14:20] Art Bell:  
 Yes.
@@ -941,16 +953,34 @@ I see. Well, for whatever reason, he said it.
 He ultimately wound up saying it, yes, and he said it so well. I mean, I kind of miss Carl.
 
 [00:55:21] Art Bell:  
+Yeah.
+
+[00:55:21] Richard C. Hoagland:  
 He should have stuck around for the fun.
 
-[00:55:24] Richard C. Hoagland:  
-I know it's going to get to be a lot of fun.
+[00:55:23] Art Bell:  
+I know.
 
-[00:55:27] Art Bell:  
-Well, it's you know, it's like you. You'll be appreciated later, and maybe in 500 years there'll be a statue erected to Richard C. Hoagland, who the discoverer of hyperdimensional physics, the misunderstood scientist of
+[00:55:23] Richard C. Hoagland:  
+It's going to get to be a lot of fun. Anyway-
 
-[00:55:40] Richard C. Hoagland:  
-Rediscovered. Remember, it was Maxwell and Kelvin and those guys that really discovered it. So, dark matter-the way dark matter is proposed to exist-and this all has a point. We're going to get to the interesting point here: is that you observe distant galaxies and you see 100 billion stars orbiting, you know, a common center, and the model of gravity says that gravity decreases as the square of the distance.
+[00:55:25] Art Bell:  
+Well, it's, you know, it's like you. You'll be appreciated later, and maybe in 500 years there'll be a statue erected to Richard C. Hoagland, who the discoverer of hyperdimensional physics, the misunderstood scientist of-
+
+[00:55:38] Richard C. Hoagland:  
+Oh, not the discoverer. The rediscoverer.
+
+[00:55:41] Art Bell:  
+Okay, well-
+
+[00:55:41] Richard C. Hoagland:  
+Remember, it was Maxwell and Kelvin and those guys
+
+[00:55:43] Art Bell:  
+All right.
+
+[00:55:44] Richard C. Hoagland:  
+That really discovered it. So, dark matter-the way dark matter is proposed to exist-and this all has a point. We're going to get to the interesting point here: is that you observe distant galaxies and you see 100 billion stars orbiting, you know, a common center, and the model of gravity says that gravity decreases as the square of the distance.
 
 [00:56:06] Art Bell:  
 Sure.
@@ -1898,7 +1928,7 @@ Sure.
 So if we apply this to the planet on which we live and the solar system in which it resides, and we get a handle on these forces, this physics, which allows us to modulate gravity and make things go weightless and zip around, you know, at phenomenal speeds on these videos, my thinking is the military, because their mandate, their mission, is not to move planets, is to move troops. Wouldn't begin to conceive that this technology might have applicability to some of the problems that you've discussed on your show.
 
 [01:51:00] Art Bell:  
-So then, are you suggesting that we could, with that technology or what it would produce, for example, control the weather, control volcanism, control, in fact, on Earth. By in essence, this is going to simplify it. But by doing acupressure on Earth, is that?
+So then, are you suggesting that we could, with that technology or what it would produce, for example, control the weather, control volcanism, control, in fact, gravity here on Earth by, in essence, this is going to simplify it, but by doing acupressure on Earth, is that-
 
 [01:51:21] Richard C. Hoagland:  
 That's a very good metaphor. My God, Art Bell used a metaphor.
@@ -2678,7 +2708,7 @@ Give me a break. He wasn't talking about microbes-the only kind of life you can 
 Does that answer your question, caller?
 
 [02:34:42] Caller 3 (Brad):  
-Answers part of it, but not all. For instance, Richard, isn't it true that many of the equations that address this problem are available in Maxwell? I mean, like recently, I've been perusing A Treatise on Electricity and Magnetism by him, and there are well nine chapters from 3 to 12 that seem to cover almost everything you've covered tonight.
+Well, it answers part of it, but not all. For instance, Richard, isn't it true that many of the equations that address this problem are available in Maxwell? I mean, like recently, I've been perusing A Treatise on Electricity and Magnetism by him, and there are well nine chapters from 3 to 12 that seem to cover almost everything you've covered tonight.
 
 [02:35:15] Richard C. Hoagland:  
 And the short answer is yes. Now, for people who are not interested in reading equations or may not understand them, Maxwell also wrote a exquisite series of hyper-dimensional poems, Art, and I'm going to call my source and put them on the web because they are crystal clear tetrahedral hyperdimensional statements in very literate and metaphorical poetry.

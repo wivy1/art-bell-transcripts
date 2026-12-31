@@ -447,8 +447,11 @@ In a lot of ways, Sheriff, you've got more resources with your posses than most 
 [00:24:39] Joe Arpaio:  
 Well, first of all, I'm about the fourth largest sheriff's office in the country.
 
+[00:24:44] Art Bell:  
+Uh-huh.
+
 [00:24:44] Joe Arpaio:  
-Huh. We have the fourth largest jail system, over 5,200 people in jail. So we are a large law enforcement agency. We have large budget cuts. I may have to sue the Board of Supervisors. They cut me $18 million tentatively, but I can't survive. But at least I have a volunteer force. They can still assist my deputies, and still hope that we can get the job done.
+We have the fourth largest jail system, over 5,200 people in jail. So we are a large law enforcement agency. We have large budget cuts. I may have to sue the Board of Supervisors. They cut me $18 million tentatively, but I can't survive. But at least I have a volunteer force. They can still assist my deputies, and still hope that we can get the job done.
 
 [00:25:12] Art Bell:  
 Well, do you think that the supervisors might have looked at what you're doing and said, "Well, the sheriff's got it under control. He's going to do it for almost no money. So here's a place we can cut."
@@ -956,6 +959,9 @@ Does the sheriff want to be governor?
 [00:51:15] Joe Arpaio:  
 The sheriff does not want to be governor. People have accused me of wanting to be governor. If I want to be governor, I don't have much time left. I have to get my petitions in, 5,000 in the next five days.
 
+[00:51:27] Art Bell:  
+I see.
+
 [00:51:27] Joe Arpaio:  
 I support the governor, Symington. I support him. All I want to do is be the sheriff and do the job.
 
@@ -1145,7 +1151,13 @@ If you stop somebody, sheriff, and they've got a joint or they've got a small am
 Well, he'd have to be charged, and it'd be up to the judge to decide what to do with that small amount of possession. But I would charge him because he violated the law.
 
 [00:59:39] Art Bell:  
-All right, Wild Card line, you're on the air with Sheriff Arpaio. Hello. Hello. Hi, where are you, sir?
+All right, Wild Card line, you're on the air with Sheriff Arpaio. Hello.
+
+[00:59:43] Caller 16:  
+Hello.
+
+[00:59:44] Art Bell:  
+Hi, where are you, sir?
 
 [00:59:45] Caller 16:  
 Springfield, Illinois.
@@ -1613,7 +1625,7 @@ Thanks for the call. It'll be a contest and it'll be close, but it's been that b
 
 I too would very much like to hear a copy of that tape. And it would not be very hard to do, as this person who faxed me said, and filter out the other audio frequencies and sharpen up what O.J. was saying so we could understand it.
 
-[01:41:33] Art Bell:  
+[01:41:46] Art Bell:  
 Wild card line, you're on the air.
 
 [01:41:48] Caller 23 (Charlie):  
@@ -1860,7 +1872,7 @@ To be real honest, I probably have. I mean, I just- but then again, I'm a victim
 Well-
 
 [01:53:01] Caller 25 (Tim):  
-Have one side of-
+I only have one side of it.
 
 [01:53:02] Art Bell:  
 Yeah. See, free media. That's what we have. We really do. No matter what people say, the media is still very free, and it is slanted in every direction imaginable.
@@ -1953,10 +1965,10 @@ I mean, they would be convicted, ha ha, in the minds of the public of convicting
 Yeah, yeah. That- they shouldn't have done that.
 
 [01:56:09] Art Bell:  
-I don't think so either. They shouldn't have done-
+I don't think so either.
 
 [01:56:10] Caller 26:  
-It either.
+They shouldn't have done it either.
 
 [01:56:11] Art Bell:  
 Thank you, sir. I agree. They should not have done that. Toll-free line, you're on the air. Hello.
@@ -2228,13 +2240,19 @@ Yeah, and maybe, maybe people will stop worshiping these sports heroes so much.
 Well, I guess it would have that effect. Don't you think, though, that that that's harmful, or do you think that'd be really helpful?
 
 [02:04:49] Caller 30 (John):  
-I think it would be helpful because people place just too-
+I think it would be helpful because people place just-
 
 [02:04:55] Art Bell:  
-Much stock,
+Too much stock in-
 
 [02:04:56] Caller 30 (John):  
-Far too much attention on sports. It's ridiculous.
+Far too much attention-
+
+[02:04:56] Art Bell:  
+I see.
+
+[02:04:57] Caller 30 (John):  
+On sports. It's ridiculous.
 
 [02:04:59] Art Bell:  
 I see. That's a wild reason to hope for a conviction, but I appreciate your call, sir. Gonna take him down a peg or two. Hope he's convicted. Does it matter whether he actually did it or not? No. It's just that people idolize these sports people too much. Glad to see him go.
@@ -2615,6 +2633,9 @@ Well, look, look, look. The answer is if you don't like what you got, buy someth
 
 [02:21:39] Caller 35:  
 You have to get something else, right? But for, say, I have forearm crutches that are now costing $150-some apiece.
+
+[02:21:50] Art Bell:  
+Mm.
 
 [02:21:51] Caller 35:  
 You know they're called forearm canes.

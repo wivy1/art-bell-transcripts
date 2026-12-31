@@ -2419,13 +2419,25 @@ Yeah.
 I just think that there's going to be a definite uprising before you know it. The kids are going to realize that this is just not for them.
 
 [02:18:20] Art Bell:  
-That would be so cool. I mean, if people are out there demonstrating for music that they could, for one thing, understand the lyrics of, for another, sing along with, absolutely, for another, that actually carried a tune that you can hum.
+That would be so cool. I mean, if people are out there demonstrating for music that they could, for one thing, understand the lyrics of, for another, sing along with-
+
+[02:18:30] Caller 31:  
+Absolutely.
+
+[02:18:30] Art Bell:  
+For another, that actually carried a tune that you can hum.
 
 [02:18:33] Caller 31:  
 Right, like a nice cadence.
 
 [02:18:35] Art Bell:  
-Something, yeah, anything. All right, very good, sir.
+Something, yeah, anything.
+
+[02:18:37] Caller 31:  
+Right.
+
+[02:18:37] Art Bell:  
+All right, very good, sir.
 
 [02:18:38] Caller 31:  
 That's prediction, and
@@ -2743,10 +2755,7 @@ Oh goodbye!
 All right.
 
 [02:35:09] Art Bell:  
-All right.
-
-[02:35:11] Art Bell:  
-The whole thing is pretty disgusting. I think cloning is kind of disgusting. I'm not a fan of cloning. Having sex with your own clone, yeah, that's really, really, really bad. So you've obviously thought a lot about it. West of the Rockies, you're on the air. Hello.
+All right. The whole thing is pretty disgusting. I think cloning is kind of disgusting. I'm not a fan of cloning. Having sex with your own clone, yeah, that's really, really, really bad. So you've obviously thought a lot about it. West of the Rockies, you're on the air. Hello.
 
 [02:35:29] Caller 37 (Illy):  
 Hi, Art.

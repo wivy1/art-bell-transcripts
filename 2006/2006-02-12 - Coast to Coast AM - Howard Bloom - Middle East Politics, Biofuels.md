@@ -264,7 +264,13 @@ That's all right.
 It's like in, you know-
 
 [00:26:44] Art Bell:  
-Yeah, but we don't allow it. So anyway, so this man,
+Yeah, but we don't allow it. So anyway,
+
+[00:26:45] Caller 4:  
+Oh, okay. Okay, well-
+
+[00:26:46] Art Bell:  
+So this man, this man-
 
 [00:26:48] Caller 4:  
 He was killed when ball lightning came down the chimney and hit him in the head. And he lived for a while, and but was not quite the same, and would get into bar fights. He had a huge apparently schism in his personality, shall we say? And my mother, who is his direct descendant, and they're also descendants of a first a guy who signed himself on as an indentured servant on the Mayflower, and was a scoundrel and fought sword fights, et cetera. But he-
@@ -669,7 +675,7 @@ Go ahead.
 To which I responded, "Well, Father, that would be our perception, even if it's not creation but evolution. It certainly would be our perception because, sure enough, we wouldn't be here unless everything was perfect."
 
 [00:47:55] Howard Bloom:  
-Right? Now here's the difficulty, and this is a big one, and this is why The Lucifer Principle, my first book, is called The Lucifer Principle. Things are not perfect. You and I have both, and I hate to get into personal things, but you and I have both been through things so hideous,
+Right? Now here's the difficulty, and this is a big one, and this is why The Lucifer Principle, my first book, is called The Lucifer Principle. Things are not perfect. You and I have both, and I hate to get into personal things, but you and I have both been through things so hideous, Art,
 
 [00:48:12] Art Bell:  
 Yes.
@@ -1660,7 +1666,7 @@ Okay, good. I'll lay the scenario on you. Well, of course, what you're talking a
 Right, or a light-to-light laser is the other -
 
 [01:46:00] Art Bell:  
-The ground. But probably microwave. It would probably be the most efficient right now.
+To the ground. But probably microwave. It would probably be the most efficient right now.
 
 [01:46:05] Howard Bloom:  
 Right.
@@ -2392,7 +2398,7 @@ Yeah, well, is there any truth to that, Howard? Have you?
 Well, I frankly have to tell you that I wouldn't know. I've heard stories like that for a long time.
 
 [02:18:12] Art Bell:  
-We all have.
+We all have. Yeah.
 
 [02:18:13] Howard Bloom:  
 And it's very hard to tell. We do know that British Petroleum has a very active alternative energy department, but whether they're sitting on things and hiding them from us instead of getting them to us, it's hard to say.
@@ -2455,7 +2461,7 @@ And that's nature's norm. You know that the carbon dioxide level in the atmosphe
 West of the Rockies, you're on the air with Howard Bloom. Hello.
 
 [02:21:11] Caller 16:  
-Hello. How are you?
+Hello. How are you doing?
 
 [02:21:12] Art Bell:  
 Very well, sir. Go ahead.

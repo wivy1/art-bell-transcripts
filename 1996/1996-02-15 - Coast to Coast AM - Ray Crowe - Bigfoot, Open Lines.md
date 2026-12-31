@@ -1272,19 +1272,25 @@ It's under the Dangerous Dog Act, pit bulls and Rottweilers actually.
 Do you hold with the view, and we've discussed this over the last couple of nights? Do you hold with the view that there are no mean dogs born?
 
 [01:59:43] Caller 11 (Tony):  
-It's possible for a mean dog to be born due to the fact of too much inbreeding.
+It's possible for a mean dog to be born due to the fact of-
+
+[01:59:48] Art Bell:  
+Sure it is.
+
+[01:59:48] Caller 11 (Tony):  
+Too much inbreeding.
 
 [01:59:50] Art Bell:  
-Sure it is.
+Sure it is, sir.
 
 [01:59:50] Caller 11 (Tony):  
 Because I actually I raise pit bulls myself.
 
 [01:59:53] Art Bell:  
-I see.
+I see. I-
 
 [01:59:53] Caller 11 (Tony):  
-I'm not a fighting man like a that breeds them to fight each other.
+And I'm not a fighting man like a that breeds them to fight each other.
 
 [01:59:59] Art Bell:  
 Yeah.
@@ -2393,10 +2399,22 @@ That doesn't say that citizen groups or militia groups are among those who are r
 Nor, sir, did I did I say that? I didn't say that.
 
 [02:49:50] Caller 25 (Vern):  
-I'm not charging you. I'm just saying I'm recalling some of the things.
+I'm not charging you. I'm just saying I'm recalling some of the things that came up.
 
 [02:49:53] Art Bell:  
-In the end, sir. In the end, in the end, sir, it doesn't matter who the hell it is. Whether it's it really doesn't. Whether it's a nutball, right wing, left wing, middle wing groups, nutball groups doing this, or it's wild card people in agencies, BATF or whoever, it doesn't matter. If this is the direction we're headed, the collision is inevitable, and the result is inevitable.
+In the end, sir. In the end.
+
+[02:49:55] Caller 25 (Vern):  
+But-
+
+[02:49:55] Art Bell:  
+In the end, sir, it doesn't matter who the hell it is. Whether it's-
+
+[02:49:59] Caller 25 (Vern):  
+Well-
+
+[02:49:59] Art Bell:  
+It really doesn't. Whether it's a nutball, right wing, left wing, middle wing groups, nutball groups doing this, or it's wild card people in agencies, BATF or whoever, it doesn't matter. If this is the direction we're headed, the collision is inevitable, and the result is inevitable.
 
 [02:50:17] Caller 25 (Vern):  
 Yes, and the moral fiber of a people is at stake. I mean, is a factor here.

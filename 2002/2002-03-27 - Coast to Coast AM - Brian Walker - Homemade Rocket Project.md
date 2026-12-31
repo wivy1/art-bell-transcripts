@@ -2138,10 +2138,22 @@ Good idea.
 Are you riding it all the way down? Are you going to get out at some point?
 
 [02:16:00] Brian Walker:  
-No, no, no. I'm going to stay in. I'm going to stay in the capsule. The capsule. I'm staying. I have to come out. Snug inside the capsule, unless there again, unless it's the worst case scenario, and I have to leave it. But the capsule will fall, and when it reaches a point of, for instance, the landing gear or the landing system consists of a drogue chute that will come out at about 50,000 feet and will slow my descent and stabilize. And then I have a landing paraglide similar to what a skydiver uses, which has a three to one glide ratio. So when I reach a certain point, let's say when I get to about 15,000 feet, if I am more than so many miles off the mark, then I can open at a high enough altitude to glide back to that landing point.
+No, no, no. I'm going to stay in. I'm going to stay in the capsule. The capsule's, uh, I'm staying-
+
+[02:16:05] Caller 8:  
+I'd have to jump out.
+
+[02:16:06] Brian Walker:  
+Snug inside the capsule, unless there again, unless it's the worst case scenario, and I have to leave it. But the capsule will fall, and when it reaches a point of, for instance, the landing gear or the landing system consists of a drogue chute that will come out at about 50,000 feet and will slow my descent and stabilize. And then I have a landing parafoil similar to what a skydiver uses, which has a three to one glide ratio. So when I reach a certain point, let's say when I get to about 15,000 feet, if I am more than so many miles off the mark, then I can open at a high enough altitude to glide back to that landing point.
+
+[02:16:45] Art Bell:  
+Hmm.
 
 [02:16:45] Caller 8:  
 That leads into my second question.
+
+[02:16:47] Art Bell:  
+Hmm.
 
 [02:16:47] Brian Walker:  
 So if I get but then if I get down if I'm at ten fifteen thousand feet and I'm only 2 miles to the west of the landing site, I will continue to fall to a lower altitude. Minimum opening altitude though would probably be oh probably around 8 to 10 thousand feet because that way if the primary parachute system failed, there'd be plenty of time for the backup.

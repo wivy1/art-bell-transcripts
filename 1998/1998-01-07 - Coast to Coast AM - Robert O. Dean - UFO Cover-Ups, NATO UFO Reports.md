@@ -817,7 +817,13 @@ It became very clear to me that this is earth-shaking, literally, and it's an in
 What are the tapes about? I mean, what are you educating people about? What are you saying to them?
 
 [00:35:33] Robert O. Dean:  
-For the idea that we're not alone, that we've never been alone, and that we are apparently members of an infinite community of intelligent life in the universe. And within a few short years, and I'm afraid time is running out on us, we're going to be confronted with that reality to such a point that it's going to turn the old world upside down. Well, we're not have got to get ready for it.
+For the idea that we're not alone, that we've never been alone, and that we are apparently members of an infinite community of intelligent life in the universe. And within a few short years, and I'm afraid time is running out on us, we're going to be confronted with that reality to such a point that it's going to turn the old world upside down.
+
+[00:35:54] Art Bell:  
+Well, we're not-
+
+[00:35:54] Robert O. Dean:  
+And people have got to get ready for it. They've got to be-
 
 [00:35:56] Art Bell:  
 Yeah, but we're not full members yet by any means.
@@ -976,7 +982,13 @@ All right, let's talk for a second about the state of us, the Earth, and now I'v
 Yeah,
 
 [00:44:05] Art Bell:  
-And if you look around the Earth right now, I read a story. I bet you heard it about 100 dolphins just tonight beaching themselves north of Caracas. You know, swimmers went out, tried to haul them back out to sea. They beat themselves and died, committed suicide. From our point of view, the environment is deteriorating all around us. There's no question about it. All kinds of things are going on that are not good. New viruses. Hey, I've got a fax here from somebody. I don't know. You know, there is a terrible virus going around in Southern California. Our Channel Four NBC News just reported that 500 people have died from the flu in L.A. They say it's spreading to San Diego, where elective surgery has now been canceled. Now, I don't know if this is true, but I can tell you this. This person goes on many many years who's very sick with what my private doctor is calling an unknown virus. They're calling it flu-like symptoms, and they're being very non-specific about it. We've got chicken flu, which takes about 25% of those that get sick and kills them. In China, all of this stuff going on. It's you know if you think about our type zero ness, it doesn't sound to me like we've got a real good shot right now at making type one. If you go along with Michio Kaku, and I kind of do.
+And if you look around the Earth right now, I read a story. I bet you heard it about 100 dolphins just tonight beaching themselves north of Caracas. You know, swimmers went out, tried to haul them back out to sea. They beached themselves and died.
+
+[00:44:20] Robert O. Dean:  
+Yeah.
+
+[00:44:20] Art Bell:  
+Committed suicide, from our point of view. The environment is deteriorating all around us. There's no question about it. All kinds of things are going on that are not good. New viruses. Hey, I've got a fax here from somebody. I don't know. You know, there is a terrible virus going around in Southern California. Our Channel Four NBC News just reported that 500 people have died from the flu in L.A. They say it's spreading to San Diego, where elective surgery has now been canceled. Now, I don't know if this is true, but I can tell you this. This person goes on many many years who's very sick with what my private doctor is calling an unknown virus. They're calling it flu-like symptoms, and they're being very non-specific about it. We've got chicken flu, which takes about 25% of those that get sick and kills them. In China, all of this stuff going on. It's you know if you think about our type zero ness, it doesn't sound to me like we've got a real good shot right now at making type one. If you go along with Michio Kaku, and I kind of do.
 
 [00:45:35] Robert O. Dean:  
 Well, I see Michio's point, and he's a brilliant young man. But, Art, I do believe we're going to make it. I think that we are at a crucial point in our evolution. I think we've reached that moment where we're either going to make it or we're not.

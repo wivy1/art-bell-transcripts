@@ -938,7 +938,7 @@ Hard decision to make.
 It was. It's the hardest decision. I mean, it crossed my mind, and I made it. You know, I was trying to get direction first. You know, calling to the command post that wasn't there, asking for direction. They weren't there.
 
 [01:15:23] Art Bell:  
-Of course.
+Yeah, of course.
 
 [01:15:24] Richard Picciotto:  
 And the decision fell to me because I'm a chief, and I was there, and I had to make the call.
@@ -1004,10 +1004,16 @@ That's unbelievable.
 Yeah, he's one of the guys I would love to meet.
 
 [01:19:31] Art Bell:  
-Yeah, I tell you, you haven't since?
+Yeah, I take it you haven't since?
 
 [01:19:32] Richard Picciotto:  
-No, because we came across a few things. I mean, I came across firemen that were reluctant to leave because some of them were slow going on their way up, and their companies, like you know, were going a little faster than them. You know, they were taking a break, and they want they wanted to wait till their company got down, and you know,
+No.
+
+[01:19:33] Art Bell:  
+Uh-huh.
+
+[01:19:34] Richard Picciotto:  
+Because we came across a few things. I mean, I came across firemen that were reluctant to leave because some of them were slow going on their way up, and their companies, like you know, were going a little faster than them. You know, they were taking a break, and they want they wanted to wait till their company got down, and you know,
 
 [01:19:55] Art Bell:  
 People not wanting to go down without their
@@ -1643,13 +1649,13 @@ And then it opened up, and then it was like almost on like a balcony almost on t
 So then it wasn't the siren at all?
 
 [01:59:15] Richard Picciotto:  
-No. Just no one could get anywhere near us. It was you
+No. Just no one could get anywhere near us. They-
 
-[01:59:18] Art Bell:  
-Climbing out, crawling out, right?
+[01:59:17] Art Bell:  
+It was you climbing out, crawling out.
 
-[01:59:21] Richard Picciotto:  
-Well, the siren. After I got out, I still didn't see any of the rescue workers. Now this is hours later.
+[01:59:20] Richard Picciotto:  
+Yeah. Right. Well, the siren. After I got out, I still didn't see any of the rescue workers. Now this is hours later.
 
 [01:59:27] Art Bell:  
 Yeah,

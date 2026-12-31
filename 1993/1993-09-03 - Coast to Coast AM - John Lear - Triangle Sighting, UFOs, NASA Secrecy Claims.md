@@ -90,7 +90,7 @@ It was so close. That was the thing about it, John. I could see all the substanc
 [00:13:26] John Lear:  
 Oh, well, that's one thing that doesn't make sense is they don't like to fly those things on any night when there's any kind of a moon because it does let people see what they are. Also, the engines that we have, even though our technology base is about 30 years ahead of where the public thinks it is, we're kind of strapped to turbine and fan jet engines, and they do make some sound. So being that low and that close, it would seem that they would make a noise.
 
-But I'm going to have to stick with that it's a craft of ours. There's a lot of things they have. There's probably five or six airplanes that they have that the public doesn't know anything about. For instance, the F-19, which was built right along on the same assembly line as the F-117A, has been flying around for almost 12 years now. It's an av fighter with a delta wing planform, very, very strange looking aircraft, and the public doesn't know anything about that.
+But I'm going to have to stick with that it's a craft of ours. There's a lot of things they have. There's probably five or six airplanes that they have that the public doesn't know anything about. For instance, the F-19, which was built right along on the same assembly line as the F-117A, has been flying around for almost 12 years now. It's a Navy fighter with a delta wing planform, very, very strange looking aircraft, and the public doesn't know anything about that.
 
 [00:14:31] Art Bell:  
 Frankly, John, I had not heard that many reports of triangular UFOs. I thought mine was unique, and I came on the air and reported it, and all of a sudden people started sending me newspaper articles and reports of triangular objects sighted up in the state of Washington, and on and on and on. My fax machine lit up, and so apparently there have been, and so did my telephone. So there have been quite a few sightings of that sort, and you would attribute most of them, do you think, John, to experimental U.S. aircraft?
@@ -157,6 +157,7 @@ Great.
 [00:18:48] Art Bell:  
 Okay. You're listening to Coast to Coast AM from Las Vegas. My guest is John Lear. Subject: UFOs. More in a moment.
 
+[00:19:03] Art Bell:  
 Here is my guest. Standard warning: If this kind of program disturbs you, by all means take a hike, turn your radio off, and come back another day. And this does disturb and upset some people. It's a very sensitive topic. It's about UFOs, unidentified flying objects, or as some people call them, identified flying objects. And I think John is one of those.
 
 Just had an interesting call, John. I just had a call off the air from a source that I trust, who said, Art, Area 22, and I don't have any idea what that is, and the old Area S-4 or the area up right up around S-4 or above S-4 is now occupied by the Navy.
@@ -252,7 +253,7 @@ Well, it was the same thing as the Hubble telescope failure. Neither event ever 
 
 Same thing with the Mars Observer. They had some problems with the Mars Observer in that it was going to show some very high-resolution pictures of Mars, which we wanted to see, particularly the Cydonia region in which the so-called face on Mars exists, which NASA says is just a trick of light and shadows, but in fact it is a huge face over a kilometer long, for some reason carved in the surface of Mars, and according to Richard C. Hoagland, located quite near a city. It's my understanding from several good sources that yes, in fact that city does exist. It's not occupied now, but there was obviously an intelligent race on Mars, far in advance to us, at one time.
 
-But anyway, the bottom line was this Mars Observer was going to give us some very good pictures, and Michael Malin was in charge of the private kind of companies selected by NASA to oversee these pictures and to categorize them and all that. Michael Malin said in the first six months that he was going to not going to release any pictures. That after that he would release a selected dozen pictures, and that after that all the pictures would go into computer and would not be available for the public and no to the public and no hard copies would be made.
+But anyway, the bottom line was this Mars Observer was going to give us some very good pictures, and Michael Malin was in charge of the private kind of company selected by NASA to oversee these pictures and to categorize them and all that. Michael Malin said in the first six months that he was going to not going to release any pictures. That after that he would release a selected dozen pictures, and that after that all the pictures would go into computer and would not be available for the public and no- to the public, and no hard copies would be made. Well-
 
 [00:33:40] Art Bell:  
 How can they dare do that, John, or even suggest they're going to do that when it is taxpayer money that puts it up there? How can they do that?

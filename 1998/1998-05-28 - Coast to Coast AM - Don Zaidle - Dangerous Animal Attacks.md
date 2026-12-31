@@ -149,7 +149,7 @@ Absolutely. I have dozens of cases here in my files of exactly that.
 Okay. And here is a question for you, and this applies to mountain lions and bears and everything else we're going to talk about. Once they have eaten man or a woman, mankind. Then they are likely to be man killers. In other words, to regard us as a future and consistent food source.
 
 [00:13:01] Don Zaidle:  
-Well, yes. First of all, the reason that any of these animals might well there are many attack classes depending upon which type of predator we're talking about. In the case of a mountain lion regards as prey anything within its habitat that it that can be caught and killed with reasonable safety. And when I say safety, I'm talking about safety to the mountain lion that it will not be injured the process of you know killing its prey. When these animals become so accustomed to human presence and suffer no harmful effect, no no that there is no negative encounter, they learn very quickly that man is nothing more than another source of protein. It just happens to be by cattle. A cougar considers anything within its habitat that can be caught and killed with reasonable expectancy of success as just food, and whether it's upholstered in fur, feather, or polyester is not a consideration. Now that's first and foremost.
+Well, yes. First of all, the reason that any of these animals might well there are many attack classes depending upon which type of predator we're talking about. In the case of a mountain lion regards as prey anything within its habitat that it that can be caught and killed with reasonable safety. And when I say safety, I'm talking about safety to the mountain lion that it will not be injured the process of you know killing its prey. When these animals become so accustomed to human presence and suffer no harmful effect, no no that there is no negative encounter, they learn very quickly that man is nothing more than another source of protein. It just happens to be bipedal. A cougar considers anything within its habitat that can be caught and killed with reasonable expectancy of success as just food, and whether it's upholstered in fur, feather, or polyester is not a consideration. Now that's first and foremost.
 
 [00:14:10] Art Bell:  
 Now I-
@@ -359,7 +359,7 @@ Yeah. Artificially created ones.
 Oh, what? What are you talking about?
 
 [00:26:07] Don Zaidle:  
-Give you an example. In fall of 1990, police in Central Texas were dispatched to investigate the report of a pickup that had been parked beside the road for two days with the driver's side door open, and on arrival, the police saw a large white-tailed buck deer standing in the brush about 10 yards from the vehicle, thrashing and snapping with its antlers. It charged the officers when they tried to approach the vehicle. It backed off when they did, but it would come for them again each time they moved near that truck. At some point in the festivities, they figured out it wasn't the pickup the buck was guarding, but the body lying in the ditch near the open driver's side door.
+Give you an example. In fall of 1990, police in Central Texas were dispatched to investigate the report of a pickup that had been parked beside the road for two days with the driver's side door open, and on arrival, the police saw a large white-tailed buck deer standing in the brush about 10 yards from the vehicle, thrashing a sapling with its antlers. It charged the officers when they tried to approach the vehicle. It backed off when they did, but it would come for them again each time they moved near that truck. At some point in the festivities, they figured out it wasn't the pickup the buck was guarding, but the body lying in the ditch near the open driver's side door.
 
 [00:26:44] Art Bell:  
 What?
@@ -383,7 +383,13 @@ I tell you what: when you get a chance, read the deer chapter in American Man-Ki
 Well, is it? You mean to say that a deer is regarding us as prey?
 
 [00:27:28] Don Zaidle:  
-No, the deer is regarding you as either a interloper on its territory, and or a rival, whether it be a rival for his territory, a rival for the attentions of the ladies fair among the does during rutting season, most attacks do occur during the rutting season. By the way, but by no means all of them. In a nearly identical case in the June of 1995, excuse me, 1994. It's the same year, buddy. It was four years after Buddy Cohen was killed, and it was just a couple hundred miles away. A woman was nearly killed in her own driveway. She lives in a lives or lived rather in a community not too far from me, around Possum Kingdom Lake, and a lot of deer that people have in their backyards. They come and eat handouts in the backyard and all this kind of thing. Anyway, she was walking down her driveway to collect her mail out of her mailbox when velvet antlered deer, which is one that's you know still growing its antlers, they're not fully developed. They still have the velvet sheathing on them and all this. And as I said, this was in June of the year, which is a long ways from rutting season.
+No, the deer is regarding you as either a interloper on its territory, and or a rival, whether it be a rival for his territory, a rival for the attentions of the ladies fair among the does during rutting season, most attacks do occur during the rutting season. By the way, but by no means all of them. In a nearly identical case in-
+
+[00:27:54] Art Bell:  
+Wow.
+
+[00:27:54] Don Zaidle:  
+In the June of 1995, excuse me, 1994. It's the same year Buddy- it was four years after Buddy Coleman was killed, and it was just a couple hundred miles away. A woman was nearly killed in her own driveway. She lives in a lives or lived rather in a community not too far from me, around Possum Kingdom Lake, and a lot of deer that people have in their backyards. They come and eat handouts in the backyard and all this kind of thing. Anyway, she was walking down her driveway to collect her mail out of her mailbox when velvet antlered deer, which is one that's you know still growing its antlers, they're not fully developed. They still have the velvet sheathing on them and all this. And as I said, this was in June of the year, which is a long ways from rutting season.
 
 [00:28:43] Art Bell:  
 Right.
@@ -1505,10 +1511,22 @@ Joe, yes.
 Joe, let me ask you this: If two parents had lived in a neighborhood all their life, and tens of thousands of cars had passed on the street without one of them ever hitting their child and injuring them, would it be safe for them then to neglect to teach their child that look, cars are dangerous? There's certain things that you don't do, and one of the things you don't do is step out in front of a moving car in the street or chase ball in the street. You got a. Wouldn't that be highly irresponsible of them?
 
 [01:33:47] Caller 5 (Joe):  
-Yes, by the same token, those same 100,000 objects could appear that cars are going to come off the street and come crashing through the front window and into that child's bed at night. And yet, you could find a stone where that has happened.
+Yes.
+
+[01:33:48] Don Zaidle:  
+By the same token, those same 100,000 bears-
+
+[01:33:48] Caller 5 (Joe):  
+And it would be irresponsible to have their children-
+
+[01:33:51] Art Bell:  
+Hold on, Joe. Joe.
+
+[01:33:52] Caller 5 (Joe):  
+Fear that cars are going to come off the street and come careening through the front window and into that child's bed at night. And yet, you could find a stone where that has happened.
 
 [01:34:02] Don Zaidle:  
-Yes, that has happened, but it has also happened. The children walk out in front of cars, and the point is, people in the past 50 to 60 years have been indoctrinated with the idea that animals are just slightly dimwitted people in fur coats who just need a big warm hug. I am trying to reinstate the realities that animals are animals. They are biological machines operating under a program called instinct, and sometimes that instinct leads them to do very unsociable things to people. Therefore, you don't try to walk up and pet the animals. You don't feed the animals. You don't assume the animal is going to act like the animals do on TV. You must assume that that animal can and will hurt you if you violate its space, if you invade its territory without taking the appropriate precautions, etc., etc., etc. I'm trying to introduce a dose of reality, and the hell of it is, Joe, like in most things, reality sucks. We want to have these warm, fuzzy, feel-good things about animals, but the sad fact of the matter is, whenever we do that and develop those attitudes, that's when these tragedies occur. So you can eliminate much of the shotgun toting bear killing maniacs that you alluded to by the simple act of education. Educate people that about what can happen if they have the wrong idea about animal behavior, and they are then they will be less likely to insert themselves into situations where the tragedy can occur. The tragedies will not occur. Therefore, the desire to go out and start killing the animals will diminish.
+Yes, that has happened, but it has also happened that children walk out in front of cars, and the point is, people in the past 50 to 60 years have been indoctrinated with the idea that animals are just slightly demented people in fur coats who just need a big warm hug. I am trying to reinstill the realities that animals are animals. They are biological machines operating under a program called instinct, and sometimes that instinct leads them to do very unsociable things to people. Therefore, you don't try to walk up and pet the animals. You don't feed the animals. You don't assume the animal is going to act like the animals do on TV. You must assume that that animal can and will hurt you if you violate its space, if you invade its territory without taking the appropriate precautions, etc., etc., etc. I'm trying to introduce a dose of reality, and the hell of it is, Joe, like in most things, reality sucks. We want to have these warm, fuzzy, feel-good things about animals, but the sad fact of the matter is, whenever we do that and develop those attitudes, that's when these tragedies occur. So you can eliminate much of the shotgun toting bear killing maniacs that you alluded to by the simple act of education. Educate people that about what can happen if they have the wrong idea about animal behavior, and they are then they will be less likely to insert themselves into situations where the tragedy can occur. The tragedies will not occur. Therefore, the desire to go out and start killing the animals will diminish.
 
 [01:35:47] Caller 5 (Joe):  
 Well, I can agree with you on that point. I simply think that most of these people, and I will hang myself by using my own quotes, are you know apartment bred Discovery Channel watching people who don't have a connection to wildlife or nature, and as a society, I believe we have lost this.

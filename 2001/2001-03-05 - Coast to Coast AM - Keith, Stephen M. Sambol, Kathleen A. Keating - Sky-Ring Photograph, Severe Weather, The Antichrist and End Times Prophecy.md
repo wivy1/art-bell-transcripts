@@ -2828,7 +2828,7 @@ No, nobody else has found Jesus. God is a no- to my conception, is a no thing. H
 He named himself. He called himself I am.
 
 [02:20:31] Caller 9 (Barry):  
-I am the am. I am. I am. What I am. That's what Moses says. You know, it says in the Bible. We don't. We call him a he. A he. It's to me the conception of God is beyond our comprehension. There is a God is no thing. End of var. He's something which has no name. Only man and only we name things. So I don't. So-
+I am the am. I am. I am. What I am. That's what Moses says. You know, it says in the Bible. We don't. We call him a he. A he. It's to me the conception of God is beyond our comprehension. There is a- God is no thing. Ein davar. He's something which has no name. Only man and only we name things. So I don't. So-
 
 [02:20:56] Art Bell:  
 So then God is our invention? Is that your position?

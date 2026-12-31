@@ -257,7 +257,13 @@ I mean, I had to. I dug out some old albums that I haven't listened to in years,
 Well, there you are. I agree with you completely, and I think that it almost contributed to a little clinical depression for me. I mean, you can only watch so much of it. I'm drawn to it as a fly to a you know some sort of light, but as you continue to take it in, it's just so heartbreaking, and there's just so much of it. As if one hurricane wasn't enough, then another follows on and destroys the western part of Louisiana. Yikes! The damage in some areas is so comprehensive. They indeed, some people dodged a bullet, but the bullet still hit, and from what I can see. There are some areas that just virtually got erased, just about erased. East of the Rockies, you're on the air.
 
 [00:30:08] Caller 4 (Marnie):  
-Hey, Art. Hi. This is Marnie in Pittsburg, Kansas.
+Hey, Art.
+
+[00:30:09] Art Bell:  
+Hi.
+
+[00:30:09] Caller 4 (Marnie):  
+This is Marnie in Pittsburg, Kansas.
 
 [00:30:11] Art Bell:  
 Yes.
@@ -1097,7 +1103,7 @@ Okay.
 It has begun.
 
 [01:26:26] Art Bell:  
-All right.
+All right. I'll set -
 
 [01:26:26] Charles Proser:  
 There are serious people working on it.
@@ -1169,7 +1175,7 @@ Actually, you know, I think that NASA had the original idea. If I recall this or
 Well, actually, it was the Russians who came up with the original idea way back when. But that was Tsiolkovsky was a visionary Russian who came up with a lot of the ideas that we now have, and then Artsutanov in the '30s and '40s brought it into the modern age, and then Arthur C. Clarke wrote a book, a fictional book, and then NASA apparently, as happens sometimes in science fiction, takes it seriously, and started developing it. And I believe it was the NASA Advanced Concepts.
 
 [01:28:49] Art Bell:  
-Yeah, just a very few years ago, it was one of those articles that they use as a tag to a newscast or something for a good laugh at the end. Ha ha ha! Right, space elevator. Well, that was a very few years ago, and now all of a sudden we're getting very serious about it.
+Yeah, just a very few years ago, it was one of those articles that they use as a tag to a newscast or something for a good laugh at the end. Ha ha ha! Right, space elevator. Well, that was a very few years ago, and now all of a sudden we're getting very serious about it. Now -
 
 [01:29:04] Charles Proser:  
 Right. Well, Brad Edwards started out at I think less Sandia Labs, or and then went to got a grant from the NASA NIAC special projects develop it there, and now he's taking it into the commercial area.
@@ -1648,8 +1654,11 @@ Thank you. I hope we're doing something. Making people think is, I think, what o
 [01:57:53] Caller 9:  
 Yes, indeed. But I wanted to address a couple of things that you had mentioned earlier about the energy increase to everyone, and as we all know, the Earth's population is doubling at about what is it every 32 years now? What are we at? About 6 billion, 7 billion now.
 
+[01:58:15] Charles Proser:  
+Yes -
+
 [01:58:15] Art Bell:  
-Yes, we're in the six range.
+We're in the six range.
 
 [01:58:17] Caller 9:  
 Okay, so let's say it's 6 billion, and at the same time, all of the people on Earth are actually getting more and more energy at their disposal, and we're starting to see some of the preliminary effects because energy translates quite often into heat. I mean, there's no free lunch, and with greenhouse effect, we're actually starting to see a rise in global temperature.
@@ -1775,10 +1784,10 @@ No, it sounds utterly doable to me, and the whole concept of the space elevator 
 Well, I guess that's a bad review, huh?
 
 [02:11:39] Art Bell:  
-Yeah.
+Yeah. Well -
 
 [02:11:43] Charles Proser:  
-Well, I'll mark that down on the bad side. Okay.
+I'll mark that down on the bad side. Okay.
 
 [02:11:45] Art Bell:  
 Ah, well, I guess. And if you examine this a little bit, let's see what he's saying here. Your sick analysis, in other words, I guess he's saying the number of people on Earth, and the fact that you're saying perhaps, oh, I don't know, we're what three times what we ought to be, two or three times what's sustainable on Earth right now, in terms of the number of people, is that a sick analysis?

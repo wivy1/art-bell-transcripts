@@ -74,7 +74,13 @@ A guy named Wheeler, professor at Kansas, years ago, now dead.
 Yes.
 
 [00:23:55] Caller 1 (Burl):  
-Discovered that wariness behavior occurs in regular cycles. War occurs in regular cycles. It has been so for 2,500 years.
+Discovered that wariness behavior occurs in regular cycles.
+
+[00:24:01] Art Bell:  
+War occurs in regular cycles.
+
+[00:24:03] Caller 1 (Burl):  
+And has been so for 2,500 years.
 
 [00:24:05] Art Bell:  
 Yes, so it seems. Yes.
@@ -1091,13 +1097,31 @@ Yeah.
 Mix genes from different animals. We're doing it. We're not de novo creating our own specific sequences for these individuals. But in fact, I don't think that's what, in fact, Venter is talking about. What they're talking about is trying to understand what are the minimal number of genes that an organism needs in order to survive on its own.
 
 [01:54:31] Art Bell:  
-Yes,
+Yes, that-
 
 [01:54:31] Jon Beckwith:  
-And they want.
+And they want to-
 
-[01:54:31] Art Bell:  
-Well, they're talking about creating that organism, right? In order to find out, and that does seem like the creation business to me.
+[01:54:32] Art Bell:  
+Well, they're talking about creating that organism.
+
+[01:54:34] Jon Beckwith:  
+Right.
+
+[01:54:34] Art Bell:  
+In order
+
+[01:54:35] Jon Beckwith:  
+Right.
+
+[01:54:35] Art Bell:  
+To find-
+
+[01:54:36] Jon Beckwith:  
+Right.
+
+[01:54:36] Art Bell:  
+Find out, and that does seem like the creation business to me.
 
 [01:54:40] Jon Beckwith:  
 Ah, I don't know. It doesn't bother me.
@@ -1133,13 +1157,25 @@ Yes,
 Which really is to me one of the best. You know, although I've raised many problems about genetics, it's one of the best examples of how sort of the rapid progress in knowledge has allowed one to develop drugs that one couldn't have imagined, say 20 years ago or so. That one couldn't imagine ways of developing them.
 
 [01:58:18] Art Bell:  
-But that actually isn't curing AIDS, is it?
+But that actually isn't curing AIDS, though, is it?
 
 [01:58:20] Jon Beckwith:  
 No, it isn't curing it.
 
 [01:58:21] Art Bell:  
-Keeping it beaten down for a period of time,
+Keeping it beaten
+
+[01:58:22] Jon Beckwith:  
+Right.
+
+[01:58:22] Art Bell:  
+Down
+
+[01:58:23] Jon Beckwith:  
+Right.
+
+[01:58:23] Art Bell:  
+For a period of time.
 
 [01:58:23] Jon Beckwith:  
 But it has the quality of life for people who've developed the disease that are now as you know, are able to live much longer and have a higher quality of life.
@@ -1319,10 +1355,16 @@ Let's just assume that it is true. What would you imagine it might be used for, 
 Well, I can imagine things it might be used for. How realistic they are is another question. I don't know about cyborgs. The thing I would worry about is, and I can imagine scientists who would consider this as something to do is to look at the DNA to see if they can detect mutations that might be some contributing factor to how these people ended up on death row. Although, one would assume given the you know the selectivity and who ends up on death row and who doesn't among those who commit capital crimes, I'm not sure what they're going to find.
 
 [02:18:10] Art Bell:  
-Well, true. It's a safe assumption. There's been some misbehavior, though. And sure. Okay, you had a question, ma'am.
+Well, true. It's a safe assumption there's been some misbehavior, though, and so-
+
+[02:18:14] Jon Beckwith:  
+Sure.
+
+[02:18:14] Art Bell:  
+Yeah. Okay, you had a question, ma'am?
 
 [02:18:15] Caller 7:  
-Right. Well, I would like to ask the professor what his knowledge is and what his reaction is, what his thinking is about experiments that are being conducted on our own population, testing non-lethal weapons like electromagnetic pulse radiation and lasers.
+Yes. Right. Well, I would like to ask the professor what his knowledge is and what his reaction is, what his thinking is about experiments that are being conducted on our own population, testing non-lethal weapons like electromagnetic pulse radiation and lasers.
 
 [02:18:40] Art Bell:  
 Well, you're probably out of his field a little bit here.
@@ -1502,10 +1544,22 @@ Yeah.
 Um, but that's, uh, that's only the beginning of the use of this technology. I mean, it's almost blunderbuss, isn't it? Even though it's fantastic that we're able to do that, it's blunderbuss stuff compared to what we're going to be able to do when we really decode how it all works, not just the genome itself, but the combinations.
 
 [02:28:15] Jon Beckwith:  
-Right. Well, you know, there are in some case there are supposedly safeguards. I mean, people have really been very concerned about taking the DNA of everyone who's in the military or taking DNA of people such as people on death row or other places and the military and the police argue that it's only going to be used for yes those identification purposes
+Right. Well, you know, there are in some case there are supposedly safeguards. I mean, people have really been very concerned about taking the DNA of everyone who's in the military or taking DNA of people such as people on death row or other places and the military and the police argue that it's only going to be used for
 
-[02:28:42] Art Bell:  
-Those would be safeguards in America, but you know, the Chinese, they just, they don't work things the same way. In fact, the Chinese line people up and shoot them for the organs. We'll be right back. Professor Jon Beckwith is my guest. Yes, do we have those kind of safeguards?
+[02:28:39] Art Bell:  
+Yes.
+
+[02:28:41] Jon Beckwith:  
+Those identification purposes.
+
+[02:28:41] Art Bell:  
+Those- those- those would be safeguards in America, but
+
+[02:28:46] Jon Beckwith:  
+Right.
+
+[02:28:46] Art Bell:  
+You know, the Chinese, they just, they don't work things the same way. In fact, the Chinese line people up and shoot them for the organs. We'll be right back. Professor Jon Beckwith is my guest. Yes, do we have those kind of safeguards?
 
 [02:29:59] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1625,16 +1679,22 @@ You mean with the genome science itself?
 Yes, yes.
 
 [02:37:26] Jon Beckwith:  
-No, I don't. No, huh? I think it's I you know I have as I said I have these very mixed feelings. On the one hand, I think the information that's coming out is fascinating. I pointed, I point to things like understanding historical migrations of people throughout the world and our origins, and I think that's fascinating as well as all the basic scientific information. But the information is coming out very fast, and you know, I there's one of my scientific colleagues over at Harvard who has publicly repeatedly stated that eventually all of us will be able to carry around a compact disc in our purses or in our wallets or whatever, which will have our complete genome sequence on it.
+No, I don't.
+
+[02:37:28] Art Bell:  
+No, huh?
+
+[02:37:29] Jon Beckwith:  
+I think it's- I, you know, I have, as I said I have these very mixed feelings. On the one hand, I think the information that's coming out is fascinating. I pointed, I point to things like understanding historical migrations of people throughout the world and our origins, and I think that's fascinating as well as all the basic scientific information. But the information is coming out very fast, and you know, I there's one of my scientific colleagues over at Harvard who has publicly repeatedly stated that eventually all of us will be able to carry around a compact disc in our purses or in our wallets or whatever, which will have our complete genome sequence on it.
 
 [02:38:16] Art Bell:  
 Wonderful.
 
 [02:38:16] Jon Beckwith:  
-And with a list of all the potential diseases that we might have one or another degree of risk to, and who knows what other kind of information? And that's maybe that's at least for a while could be the beastly part of it because it's kind of information overload.
+And with a list of all the potential diseases that we might have one or another degree of risk to, and who knows what other kind of information? And that's maybe that's at least for a while could be the beastly part of it because it's kind of information overload. It's-
 
-[02:38:34] Art Bell:  
-It's how long will the beastly part of it be with us before? I mean, there's this big gap between the unraveling the human genome, and that brings with it, of course, tests for example for all of these diseases or many diseases. More and more you hear about every day. It's in the news, and then, but this big gap between that and when we can begin to genetically treat these diseases, such a big gap. That's going to be a big beast, isn't it?
+[02:38:35] Art Bell:  
+Yeah, how long will the beastly part of it be with us before? I mean, there's this big gap between the unraveling the human genome, and that brings with it, of course, tests for example for all of these diseases or many diseases. More and more you hear about every day. It's in the news, and then, but this big gap between that and when we can begin to genetically treat these diseases, such a big gap. That's going to be a big beast, isn't it?
 
 [02:39:03] Jon Beckwith:  
 Yeah, it's a pretty serious problem, and I think that it's not that we're not discussing it, and the genome people aren't aware of this. But one of the issues, first of all, is that these are one of the few kinds of products of the genome that really are potentially marketable by companies, and a lot of companies are developing these genetic tests for the market and pushing them, which is you know they want to make money on this new technology. But who's going to help the people understand what that knowledge means, and how much will it be misrepresented? People are confronted today with, for example, take excuse me, take the case of Huntington's disease, which is a relatively predictable disease from a genetic test. That at some stage in your life you're going to come down with this, and it's going to be a rather unpleasant degenerative disease. So you could take a test when you're five years old, 10 years old, 15 years old, that will tell you that perhaps around the age of 40 or so you're going to start to develop this disease. Do you really want to know that? How do you handle that information?

@@ -260,7 +260,19 @@ I really don't believe that they would send a fax to you, Mister Bell.
 You did.
 
 [00:13:42] Single Seven:  
-Yes, I did. But I like I said, they're pretty autonomous. They don't interact with the species. They pretty much don't listen to your radio broadcasts. I was off by myself, interacting with people. Some friends of mine told me about your show, and I did fax you. But I doubt that they would. Okay. They could, but I've never heard of any Hunter Twelve. All right. Single Seven is just a rank.
+Yes, I did. But I like I said, they're pretty autonomous. They don't interact with the species. They pretty much don't listen to your radio broadcasts. I was off by myself, interacting with people. Some friends of mine told me about your show, and I did fax you. But I doubt that they would.
+
+[00:14:05] Art Bell:  
+Okay.
+
+[00:14:05] Single Seven:  
+They could, but I've never heard of any Hunter Twelve.
+
+[00:14:09] Art Bell:  
+All right.
+
+[00:14:09] Single Seven:  
+Single Seven is just a rank.
 
 [00:14:11] Art Bell:  
 Single Seven is a rank.
@@ -311,7 +323,13 @@ Kind of like an underground railroad sort of deal.
 Underground railroad.
 
 [00:15:32] Art Bell:  
-Well, it's an old phrase, yeah. What? Obviously, somebody in your position, telling us this story about this war that is going on, and it virtually is a war, I guess.
+Well, it's an old-
+
+[00:15:32] Single Seven:  
+Like a subway?
+
+[00:15:33] Art Bell:  
+Phrase, yeah. What? Obviously, somebody in your position, telling us this story about this war that is going on, and it virtually is a war, I guess.
 
 [00:15:47] Single Seven:  
 Yes, it's for the existence of humans.
@@ -590,10 +608,10 @@ But there are. There's a lot of acronyms that we use in the future, but I'm tryi
 But basically, the language, after all, it's only 65 years or so.
 
 [00:29:35] Single Seven:  
-Right.
+Right, but it has-
 
 [00:29:35] Art Bell:  
-But now, so it's basically remained intact
+From now. So it's basically remained intact.
 
 [00:29:40] Single Seven:  
 Fairly well. But it has a lot acronyms have just taking over that I can hear when I'm speaking to you. You don't use as many acronyms as we do in the future. They're everywhere. They're for almost everything.
@@ -1225,7 +1243,7 @@ Yes.
 Yes.
 
 [00:56:43] Single Seven:  
-I'm from South Dakota, actually.
+Yes, I'm from South Dakota, actually.
 
 [00:56:45] Caller 8 (Kevin):  
 Well, cool.

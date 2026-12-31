@@ -496,8 +496,8 @@ On July 17th, 1997, I started thinking about this.
 [00:48:42] Art Bell:  
 About Planet X?
 
-[00:48:45] Caller 8 (Ookie):  
-Not necessarily a Planet X.
+[00:48:43] Caller 8 (Ookie):  
+Mm-hmm. Not necessarily a Planet X.
 
 [00:48:45] Art Bell:  
 Well, what do you mean? You began thinking about it. You began thinking about something that would essentially end the world, or something big coming our way, or what?
@@ -2251,13 +2251,13 @@ Ah, it's like you know, nocturnal thing.
 Yeah, it is.
 
 [01:56:36] Caller 26:  
-Oh, you're talking about.
+Oh, you're talking about, you know, what-
 
 [01:56:37] Art Bell:  
-We're like a bunch of bats. Human bats. Oh,
+We're like a bunch of bats. Human bats.
 
-[01:56:41] Caller 26:  
-That's about my eyesight too. Wish I had you know. Well, sometimes my voice does bounce off the walls.
+[01:56:42] Caller 26:  
+Oh, that's about my eyesight too. Wish I had you know. Well, sometimes my voice does bounce off the walls.
 
 [01:56:50] Art Bell:  
 Anyway, what about Planet X?

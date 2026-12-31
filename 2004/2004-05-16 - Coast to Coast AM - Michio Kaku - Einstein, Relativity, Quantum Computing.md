@@ -98,7 +98,13 @@ What a fantastic show last night. This has got to be. I'm telling you, between l
 Yes.
 
 [00:28:49] Caller 2:  
-But when you get that the doctor on, ask him about what they talked about as far as using the pyramids as a surge protector. He thinks that's possible, and also ask him about the planetary increased luminescence that they were talking about.
+But when you get that the doctor on, ask him about what they talked about as far as using the pyramids as a surge protector.
+
+[00:28:57] Art Bell:  
+Mm.
+
+[00:28:57] Caller 2:  
+He thinks that's possible, and also ask him about the planetary increased luminescence that they were talking about.
 
 [00:29:03] Art Bell:  
 Actually, it was decreased luminescence. In other words, dimmer.
@@ -107,7 +113,19 @@ Actually, it was decreased luminescence. In other words, dimmer.
 I thought they said that like Venus had increased by like.
 
 [00:29:11] Art Bell:  
-Oh no, you mean my guest? That was my guest last night, and they were talking about energy manifestations on other planets, and I will ask him about that. It's a good idea.
+Oh no, you mean my guest? That was my guest last night,
+
+[00:29:13] Caller 2:  
+Yeah.
+
+[00:29:13] Art Bell:  
+and they were talking about energy manifestations on other planets, and I will ask him
+
+[00:29:17] Caller 2:  
+Right.
+
+[00:29:17] Art Bell:  
+about that. It's a good idea.
 
 [00:29:18] Caller 2:  
 Yeah, Art, just man, keep trucking. This is like the best yet.
@@ -188,7 +206,7 @@ This is Olan in Culver City, California.
 Howdy, Olan.
 
 [00:32:09] Caller 4 (Olan):  
-Hi there. Last night, Richard C. Hoagland was griping again about NASA inaction and obstruction of scientific advancement. I think that the owls are the liberals watching and stalling American scientific, economic, and military development for world peace. First, the representative forms of government must be suppressed and destroyed from within.
+Hi there. Last night, Richard Hoagland was griping again about NASA inaction and obstruction of scientific advancement. I think that the owls are the liberals watching and stalling American scientific, economic, and military development for world peace. First, the representative forms of government must be suppressed and destroyed from within.
 
 [00:32:32] Art Bell:  
 What are you reading?
@@ -197,7 +215,13 @@ What are you reading?
 Some notes that I've been scratching real quick.
 
 [00:32:36] Art Bell:  
-Okay, well, it sounds much better if you just say it.
+Okay, well, soun-
+
+[00:32:37] Caller 4 (Olan):  
+And-
+
+[00:32:37] Art Bell:  
+It sounds much better if you just say it.
 
 [00:32:40] Caller 4 (Olan):  
 Right. Well, the Russian infiltrated United Nations is going to take over and start the new world order. And-
@@ -320,7 +344,13 @@ Well, I don't want to ruin the book for you, but-
 Well, don't ruin the book for me. Just tell me about your experience. What happened to you?
 
 [00:37:15] Caller 6 (Paul):  
-Well, I was sleeping on my couch one night, and I had this really amazing dream, and when I woke up from the dream, I saw something. Come away from me, and go into the corner of the room. And it was really kind of like a it was a frightening experience for me.
+Well, I was sleeping on my couch one night, and I had this really amazing dream, and when I woke up from the dream, I saw something come away from me and go into the corner of the room.
+
+[00:37:35] Art Bell:  
+Hmm.
+
+[00:37:37] Caller 6 (Paul):  
+And it was really kind of like a- it was a frightening experience for me.
 
 [00:37:43] Art Bell:  
 And you're sure you were awake at that point.
@@ -329,7 +359,13 @@ And you're sure you were awake at that point.
 Yes, sir.
 
 [00:37:48] Art Bell:  
-Well, perhaps it was a shadow being.
+Well,
+
+[00:37:49] Caller 6 (Paul):  
+But-
+
+[00:37:51] Art Bell:  
+perhaps it was a shadow being.
 
 [00:37:54] Caller 6 (Paul):  
 I think it was. It seemed like it was more like several kinds of different kinds of beings. Like I remember hearing all kinds of different voices, like thousands of different kind of languages and things. And it didn't. You know, I was frightened, but it didn't seem like it was threatening. It was the funny part because it was, it just kind of moved towards the corner of the room, and then it was gone. And then I heard this hum outside of my apartment building because I live on the third floor.
@@ -362,10 +398,10 @@ Yeah. You know, I did. I do remember when I was a kid that the sun was more yell
 I've had many people say that to me, but you would think, if the scientists here are right about the dimming, that it would appear more yellow than it would white. I understand if you're in space and look at the sun, it'd be pure white. You'd also then be blind, so you shouldn't do that. But generally, it's whiter, and the more diffused it would be, it would be a lighter color, right?
 
 [00:39:28] Caller 7 (Louis):  
-Well, now that is true. You know, you do have a point there, although, well, it could be like corn. You know, some corns are lighter than the other corns, and the atmosphere and the air pollution and la da da. But anyway, hey, let me run this one by you. What if people like Nostradamus, who like look into a brass bowl and see the future, that if in fact they weren't picking up like television programs, and they may have been watching Armageddon or 10.5.
+Well, now that is true. You know, you do have a point there, although, well, it could be like corn. You know, some corns are lighter than the other corns, and the atmosphere and the air pollution and la da da. But anyway, hey, let me run this one by you. What if people like Nostradamus, who like look into a brass bowl and see the future, that if in fact they weren't picking up like television programs, and they may have been watching Armageddon or 10.5, and-
 
 [00:40:05] Art Bell:  
-And yes, you think, and then devised some of what they did based on the observed technology.
+Yes, you think, and then devised some of what they did based on the observed technology.
 
 [00:40:12] Caller 7 (Louis):  
 Well, to them it looked real, so that must have been to them how things were going to be. But then also too, you could maybe even surmise that when those movies come out, and Nostradamus says in the year 2000-something that you know the world's going to end. Well, that movie came out then, and maybe perhaps it does end, even though maybe not like in the movies, but in another way.
@@ -935,7 +971,13 @@ The infamous gray goo.
 Yeah, and this is natural. Now we're not talking about artificial.
 
 [01:21:41] Art Bell:  
-Again, I wasn't thinking so much of that aspect of it. Scary as the gray goo thing is, I was thinking about you know it. It's the blueprint of life, isn't it? And so, when you put together a computational machine based upon that, or even a variant of it, then you're toying with being a god, as it seems like.
+But you know, I- again, I wasn't thinking so much of that aspect of it. Scary as the gray goo thing is, I was thinking about, you know, it- it's the blueprint of life, isn't it?
+
+[01:21:52] Michio Kaku:  
+That's correct.
+
+[01:21:53] Art Bell:  
+And so, when you put together a computational machine based upon that, or even a variant of it, then you're toying with being a god, as it seems like.
 
 [01:22:06] Michio Kaku:  
 Yeah, well, you would be playing a god if you could make itself replicate, that is, reproduce itself any number of times. In a DNA computer, it does self-replicate, but then it stops. Okay, so at the end of the process, you simply have a flask of liquid, and then you simply read the DNA in the liquid. It's not replicating anymore. The danger is if you create artificial life, and it simply keeps on going; it doesn't stop. That could be very dangerous. And remember, you know, Greek gods often lost control of their own creations. Greek mythology is full of folly and jealousy and all sorts of the whims of Greek gods who were not very moral.
@@ -947,7 +989,7 @@ I interviewed a scientist, and I can't recall his name, oh, in the last six mont
 Well, in principle, but remember, the Greek gods were full of folly and full of mischief,
 
 [01:23:11] Art Bell:  
-And were not.
+And we're not?
 
 [01:23:13] Michio Kaku:  
 And they-they were not very wise at all. If you read Greek mythology, Zeus and Mars and those gods create all sorts of mischief. So I would hope that when we become Homo superior, when we make the next leap in our evolution, that we also take with us a dose of wisdom as well, so that we don't get carried away with our own arrogance.
@@ -1143,10 +1185,22 @@ It is, and my guest, of course, Professor Michio Kaku. The magic years. How abou
 Okay, I think there are two basic ingredients that create these supernovas, like Albert Einstein. They just light up the universe. The first is during these magic years, 10, 11, 12, 13, before they get- before they enter puberty in junior high school and the conformity that we see in junior high school. There is an existential shock that they feel seeing that there is a universe beyond mommy and daddy. With Einstein, it was a compass needle, realizing that there was unseen forces that were invisible that was guiding the compass needle. For Enrico Fermi, Nobel laureate, it was a gyroscope, realizing the gyroscopes did not fall the way that they normally should fall, for Nobel laureate Steve Weinberg, it was a chemistry kit. Learning that there are all these laws of chemistry that you could master right in your own backyard. With Nobel laureate Isidor Rabi, it was an astronomy book. Realizing that there are whole worlds out there beyond mommy and daddy, whole worlds out there. So that's the shock. The first ingredient is the shock they feel, realizing that it's a whole new universe beyond the home and the family.
 
 [01:51:30] Art Bell:  
-All right. Let's. Second, Dennis, just before you go on, Dennis in Dallas, Texas, writes: If there is a trigger, it has to do with relationships. Einstein understood that the fabric of family would limit his theoretical horizons. He was not held down by family ties. His genius was allowed to fly. Much of our energy is tied into family ties. Agreed.
+All right. Let's-
+
+[01:51:30] Michio Kaku:  
+The second- Yeah.
+
+[01:51:31] Art Bell:  
+Dennis, just before you go on, Dennis in Dallas, Texas, writes: If there is a trigger, it has to do with relationships. Einstein understood that the fabric of family would limit his theoretical horizons. He was not held down by family ties. His genius was allowed to fly. Much of our energy is tied into family ties. Agreed.
 
 [01:51:54] Michio Kaku:  
-Well, that was a little bit later, because in the early days, of course, Einstein was very much tied to his family. His father was an electrical engineer, a failed businessman. It was only later that he just burst forth and went on his own, and you know became a pioneer all by himself. But I think the second ingredient is you need a role model, you need a mentor, somebody who guides you along. Sometimes that's mommy or daddy, but for Einstein, it was actually a medical student who came by and you know tutored him a bit and gave him textbooks. And every week they would do a different textbook, and it kept getting more and more advanced, and pretty soon Einstein was devouring material that even he didn't understand. So it requires a guiding light, a mentor, a role model. The role model, of course, doesn't have to be a family member. For me, it was Einstein himself. Reading books about Einstein-that was my role model. For other people, it's a family, a relative, perhaps an engineer or a scientist or a teacher in the family who gives you books to read, and that is a second thing. The second booster rocket, which then launches you into a realm of thought and a realm of mathematics and a realm of physics, and this means that children that you know we see around us could become another Einstein if they have the right temperament and the right opportunity, but unfortunately, most of us don't have the temperament, and most of us don't have the opportunity to launch off into these abstract directions. But I firmly believe that genius is made, not born. There's nothing in Einstein's brain that makes us believe that there is a genius brain.
+Well, that was a little bit later, because in the early days, of course, Einstein was very much tied to his family. His father was an electrical engineer, a failed businessman. It was only later that he just burst forth and went on his own, and you know became a pioneer all by himself. But I think the second ingredient is you need a role model, you need a mentor, somebody who guides you along.
+
+[01:52:17] Art Bell:  
+Mm-hmm.
+
+[01:52:17] Michio Kaku:  
+Sometimes that's mommy or daddy, but for Einstein, it was actually a medical student who came by and you know tutored him a bit and gave him textbooks. And every week they would do a different textbook, and it kept getting more and more advanced, and pretty soon Einstein was devouring material that even he didn't understand. So it requires a guiding light, a mentor, a role model. The role model, of course, doesn't have to be a family member. For me, it was Einstein himself. Reading books about Einstein-that was my role model. For other people, it's a family, a relative, perhaps an engineer or a scientist or a teacher in the family who gives you books to read, and that is a second thing. The second booster rocket, which then launches you into a realm of thought and a realm of mathematics and a realm of physics, and this means that children that you know we see around us could become another Einstein if they have the right temperament and the right opportunity, but unfortunately, most of us don't have the temperament, and most of us don't have the opportunity to launch off into these abstract directions. But I firmly believe that genius is made, not born. There's nothing in Einstein's brain that makes us believe that there is a genius brain.
 
 [01:53:36] Art Bell:  
 But if it's not developed during the magic years, then it's probably not going to happen. If it has developed, it's going to stay with you. So, for example, Professor, do you still feel as though you have the ability to move in the realm of such abstract thought that you might stumble across that equation or some other great discovery yet in your life?

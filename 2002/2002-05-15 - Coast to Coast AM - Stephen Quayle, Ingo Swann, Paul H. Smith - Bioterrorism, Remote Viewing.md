@@ -38,7 +38,7 @@ And they, and the last report I've gotten, they have, they say there is upwards 
 Yes, correct.
 
 [00:18:22] Stephen Quayle:  
-And we went to you know, Keith, your webmaster, put the story up, and I mean
+And when we went to- you know, Keith, your webmaster, put the story up, and I mean
 
 [00:18:27] Art Bell:  
 Nobody believed it. We had to.
@@ -170,10 +170,10 @@ Two of them are. Let's face it; they've been given their, you know, "they're get
 It kind of sounds that way.
 
 [00:34:41] Stephen Quayle:  
-Yeah, but so 16 are still alive, okay, and the 16 are in different shape. I can only say this: it's the body's immune system, and I think that the best defense. And please, we can only do what we can do, and you do more than most. But the thing that we've got to do is remember that each person's system responds differently, and by building up your immune system, and you know, you probably had people on your show that are experts in that. You know, the bottom line is people can begin to take. That's a very proactive measure. You know, in other words, stay healthy.
+Yeah, but so 16 are still alive, okay, and the 16 are in different shape. I can only say this: it's the body's immune system, and I think that the best defense. And please, we can only do what we can do, and you do more than most. But the thing that we've got to do is remember that each person's system responds differently, and by building up your immune system, and you know, you probably had people on your show that are experts in that. You know, the bottom line is people can begin to take. That's a very proactive measure. You know, in other words, stay healthy. But so when-
 
 [00:35:12] Art Bell:  
-But so I'm all for that. But I mean, if you were you said yourself a little while ago, Stephen, that they've been developing for years and years. Russians have been developing all kinds of nasty little bugs, and they're probably loose and in all kinds of hands right now.
+I'm all for that. But I mean, if you were you said yourself a little while ago, Stephen, that they've been developing for years and years. Russians have been developing all kinds of nasty little bugs, and they're probably loose and in all kinds of hands right now.
 
 [00:35:28] Stephen Quayle:  
 Right.
@@ -482,10 +482,16 @@ My guests are Ingo Swann, the father of remote viewing, and Paul H. Smith in tha
 Well, don't mistake the word channel for channelers.
 
 [01:04:38] Art Bell:  
-Right.
+Right. No, I-
 
-[01:04:38] Ingo Swann:  
-No, I am not. In information theory doesn't refer to meaning of anything. It refers to the clarity of a channel that carries the information. So you have noisy channels and you have not noisy channels. And our discovery process during the SRI period was to deal with the channels and the noise in them, so we could get more signal, clear signal. There are two kinds of signals, it turns out, and one is the first kind is based in physicality, like you can remote view a building and say, okay, this is- there's a building there, and it has some stuff in it and things like that, and you can see how you- this is functioning. If you went to this place, you could see there was a building, right?
+[01:04:39] Ingo Swann:  
+Number one.
+
+[01:04:39] Art Bell:  
+I am not.
+
+[01:04:42] Ingo Swann:  
+In information theory- information theory doesn't refer to meaning of anything. It refers to the clarity of a channel that carries the information. So you have noisy channels and you have not noisy channels. And our discovery process during the SRI period was to deal with the channels and the noise in them, so we could get more signal, clear signal. There are two kinds of signals, it turns out, and one is the first kind is based in physicality, like you can remote view a building and say, okay, this is- there's a building there, and it has some stuff in it and things like that, and you can see how you- this is functioning. If you went to this place, you could see there was a building, right?
 
 [01:05:27] Art Bell:  
 Sure.
@@ -788,7 +794,7 @@ That might, you know, Hella Hammid was one of the natural psychics that worked a
 Mm-hmm.
 
 [01:30:52] Ingo Swann:  
-So one day, but often target came to my office and said, "Hella's really bored with these experiments, and she says she already knows what the target's going to be."
+So one day, Puthoff and Targ came to my office and said, "Hella's really bored with these experiments, and she says she already knows what the target's going to be."
 
 [01:31:03] Art Bell:  
 Oh, really?
@@ -1097,7 +1103,13 @@ Mainstream science. I'm going to talk about this in my lecture. My two lectures.
 Go right ahead.
 
 [02:03:36] Ingo Swann:  
-But they got together a bunch of guys of various social standing and everything. They made him wear a T-shirt for a couple weeks, and then they got together a group of women who were in the ovulating period of their menstrual cycle and things. And they asked them to sniff these T-shirts.
+But they got together a bunch of guys of various social standing and everything. They made him wear a T-shirt for a couple weeks, and then they got together a group of women who were in the ovulating period of their menstrual cycle and things.
+
+[02:03:53] Art Bell:  
+Mm-hmm.
+
+[02:03:53] Ingo Swann:  
+And they asked them to sniff these T-shirts.
 
 [02:03:56] Art Bell:  
 Y'all?
@@ -1313,13 +1325,19 @@ Well, there's a category of genome factors. I think geneticists, anybody can cor
 Ah, right.
 
 [02:23:32] Ingo Swann:  
-Oh,
+Uh-
 
 [02:23:32] Paul H. Smith:  
-Junk DNA.
+Called junk DNA.
 
 [02:23:33] Ingo Swann:  
-So maybe it's not that the genome has been decoded. They may be able to count the number of genes now, but a lot of them they don't know what they're doing, what they're there for. So there's things yet to be discovered. When you say the genome is mapped, so we have all these potentials, all these things that you brought up tonight, and so forth and so on, and everybody should try everything in order to fulfill and identify these potentials, I think.
+So-
+
+[02:23:34] Art Bell:  
+Maybe.
+
+[02:23:34] Ingo Swann:  
+It's not that the genome has been decoded. They may be able to count the number of genes now, but a lot of them they don't know what they're doing, what they're there for. So there's things yet to be discovered. When you say the genome is mapped, so we have all these potentials, all these things that you brought up tonight, and so forth and so on, and everybody should try everything in order to fulfill and identify these potentials, I think.
 
 [02:24:04] Art Bell:  
 So you're not- Neither one of you really has any great cautions about plunging ahead, either with the human-machine connection or perhaps with modification of-
@@ -1577,10 +1595,10 @@ So do I.
 Terrific, and but down here, it's just too much incoherency going on, and if we can't correct incoherency into something coherent, then we just have to trudge along in this dreadful, dreadful social situations that we're trapped in right now. You know, God certainly means no boundaries and no bull. I have a match cover here that says that, and no boundaries means that there's great coherency amongst everyone, all beings, and no bull means there are no lies, at least.
 
 [02:42:33] Art Bell:  
-Well, I'm not sure
+Well, I'm not sure my-
 
 [02:42:34] Ingo Swann:  
-We're far from that in a way.
+So we're far from that in a way.
 
 [02:42:37] Art Bell:  
 Well, I'm not sure that that was that was well said, but I'm not sure it was answered my question. My question was a hot potato, really. It was it said. If we want this entire concept accepted, aren't we going to have to continue in the U.S. being the nation we are and believing as we believe that it's associated with God, and that's much more likely to get this work accepted in the current social religious climate in this country, isn't it?

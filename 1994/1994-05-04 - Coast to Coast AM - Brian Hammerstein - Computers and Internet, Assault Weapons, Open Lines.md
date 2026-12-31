@@ -82,9 +82,21 @@ They're great games on both.
 Great games on both. Well, what's a mother to do? Is there a difference in price or quality?
 
 [00:11:14] Brian Hammerstein:  
-Well, they've gotten pretty close. There's a lot of competition now between Apple and the other companies that make the PCs that use Windows. Apple used to be more expensive, but now the Apple computers have come down. There's a particular Apple computer, a Color Classic, that they're now selling a complete system for around $700, which wow, seems
+Well, they've gotten pretty close. There's a lot of competition now between Apple and the other companies that make the PCs that use Windows. Apple used to be more expensive, but now the Apple computers have come down. There's a particular Apple computer, a Color Classic, that they're now selling a complete system for around $700, which-
+
+[00:11:36] Art Bell:  
+Wow.
+
+[00:11:37] Brian Hammerstein:  
+Seems-
 
 [00:11:38] Art Bell:  
+Is that a-
+
+[00:11:38] Brian Hammerstein:  
+Quite delightful.
+
+[00:11:39] Art Bell:  
 Is that a basic system, Brian? In other words, do you get a modem with that, for example?
 
 [00:11:43] Brian Hammerstein:  
@@ -1010,10 +1022,16 @@ One more item, if I may.
 Sure.
 
 [01:11:01] Caller 11:  
-Concerning Bosnia and Somalia and so forth, the first questions that should always be asked before there is any foreign policy involvement: Do we have a legitimate security interest, right? And were we asked for our aid,
+Concerning Bosnia and Somalia and so forth, the first questions that should always be asked before there is any foreign policy involvement: Do we have a legitimate security interest?
+
+[01:11:16] Art Bell:  
+Right.
+
+[01:11:17] Caller 11:  
+And were we asked for our aid?
 
 [01:11:22] Art Bell:  
-Right?
+Right.
 
 [01:11:22] Caller 11:  
 And what is your call sign? And can I reach you on Packet?
@@ -1169,7 +1187,13 @@ Well, I don't need Christiane Amanpour of CNN to convince me that he has flip fl
 Oh, absolutely, absolutely. I mean, well, you know, you had Ted Turner and Jane there in the room with him, and
 
 [01:17:36] Art Bell:  
-You mark my words. And if I if I bet man, and under some circumstances I might be, I would bet money, perhaps a pretty good chunk, that this man will get us involved in a terrible war before it's over. If he stays in office long enough, he will stumble and bumble away our way into a war. You mark my words.
+You mark my words. And if I was a betting man, and under some circumstances I might be-
+
+[01:17:41] Caller 13 (Pagan Plinton):  
+Mm-hmm.
+
+[01:17:42] Art Bell:  
+I would bet money, perhaps a pretty good chunk, that this man will get us involved in a terrible war before it's over. If he stays in office long enough, he will stumble and bumble away our way into a war. You mark my words.
 
 [01:17:55] Caller 13 (Pagan Plinton):  
 Yeah, I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and these other issues, he's he can't put his foot down anywhere and state his case on anything. But the issue on
@@ -1193,13 +1217,13 @@ What the hell does that mean?
 Well, you tell me.
 
 [01:18:53] Art Bell:  
-Natural
+Natural fumes of death?
 
-[01:18:53] Caller 13 (Pagan Plinton):  
+[01:18:54] Caller 13 (Pagan Plinton):  
 Fumes of death.
 
-[01:18:56] Art Bell:  
-Give me a break.
+[01:18:55] Art Bell:  
+Oh, give me a break.
 
 [01:18:57] Caller 13 (Pagan Plinton):  
 You know, and then after you get through watching the special on 48 Hours, where you see things like Ebola and stuff like that.
@@ -1361,7 +1385,13 @@ And others. You know, the thing that I really called about it, I'll keep it real
 Yes.
 
 [01:24:27] Caller 15:  
-I'm involved in financial services. He's done. They're not issuing 30-year Treasury bonds right now. They're running all of our debt on short-term paper. Right. Basically, they've taken out a adjustable rate mortgage on our national debt, and we're going to see higher interest rates.
+I'm involved in financial services. He's done. They're not issuing 30-year Treasury bonds right now. They're running all of our debt on short-term paper.
+
+[01:24:37] Art Bell:  
+Right.
+
+[01:24:37] Caller 15:  
+Basically, they've taken out a adjustable rate mortgage on our national debt, and we're going to see higher interest rates.
 
 [01:24:45] Art Bell:  
 Well, that's why every time Greenspan nudges it a notch, the market goes kaboom.
@@ -2334,7 +2364,7 @@ Well, listen-
 I mean, if criminals all liked .30-06s with oak finish and hand engraved and tooled exteriors with leather butt plates, does that mean we're now going to have a ban on .30-06s because the criminals think that's their weapon of choice?
 
 [02:03:08] Caller 29:  
-Well, if the
+Well, if the criminal-
 
 [02:03:08] Caller 30:  
 How about we have some scum control instead of gun control?
@@ -3083,6 +3113,9 @@ Pelt. Anyway, let's see. One thing I was calling about is, let's see. Yeah, I've
 
 [02:31:37] Art Bell:  
 It concentrates on two areas. It concentrates on UFOs and proof of or exploration of the possibility of life after death.
+
+[02:31:48] Caller 38 (Paul):  
+Mm.
 
 [02:31:49] Art Bell:  
 And it's so it's into some pretty weird areas. But I think you'll find it fascinating material. And I just had a little bit of encouragement. Somebody called and said they're about to begin carrying Dreamland on KPNW as well. So

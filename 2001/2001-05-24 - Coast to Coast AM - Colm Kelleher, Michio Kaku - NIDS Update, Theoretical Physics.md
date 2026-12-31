@@ -59,19 +59,25 @@ Well, with that, sir, I'm going to hang up and then just listen to your answer. 
 All right, we appreciate the call all the way from South Korea. Thank you. Professor, here's a interesting question. There are a lot of really interesting, pretty far out experiments going on in some labs around the world. And what are the chances that, and I'm sure you've thought a lot about this, that somebody in some lab somewhere is going to, I don't know, create a black hole or do something in some way, maybe with a newly discovered power or a way to tap into energies that you talk a lot about? In other words, suddenly, I guess I'm just saying, push the wrong button.
 
 [00:04:59] Michio Kaku:  
-Okay. Well, if you had what we physicists call negative matter, and again, we've never seen it. It may be consistent with the laws of string theory. We're not sure, but if you have what is called negative matter, okay, it would fall up. It wouldn't fall down, and it would be very difficult to capture because it would leave the Earth immediately.
+Okay. Well, if you had what we physicists call negative matter, and again, we've never seen it. It may be consistent with the laws of string theory. We're not sure, but if you have what is called negative matter, okay, it would fall up. It wouldn't fall down, and it would be very difficult to capture because it would leave the Earth immediately. It would fall up.
 
 [00:05:21] Art Bell:  
-It would fall up?
+Huh. Right.
 
 [00:05:22] Michio Kaku:  
 However, if you had negative matter, it would open up a wormhole. If you built a ring out of this negative matter, you would have a stargate. Okay.
 
 [00:05:33] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:05:33] Michio Kaku:  
-You would have the ability to go between universes. Now, again, we have atom smashers. We have an atom smasher not that far from where I'm standing in Long Island, New York. Right. Some people thought that would open up a black hole. Well, that's not going to happen because you can calculate that cosmic rays from outer space have much more energy than the energy by our most fantastic atom smashers. And you know, these cosmic rays don't open up black holes. They're too weak to do that. But if you could perhaps take a short circuit around it, you don't have to necessarily have the energy of a star. You could have the energy of negative matter. Now we've looked for it. You know we've looked in the oceans for it. We've looked in the sky. But so far our detectors have not picked up any evidence of negative matter. If however we did pick up negative matter, it would fall up. It would not fall down. It would have antigravity, and it would open up wormholes, gateways to other universes.
+You would have the ability to go between universes. Now, again, we have atom smashers. We have an atom smasher not that far from where I'm standing in Long Island, New York.
+
+[00:05:45] Art Bell:  
+Right.
+
+[00:05:45] Michio Kaku:  
+Some people thought that would open up a black hole. Well, that's not going to happen because you can calculate that cosmic rays from outer space have much more energy than the energy by our most fantastic atom smashers. And you know, these cosmic rays don't open up black holes. They're too weak to do that. But if you could perhaps take a short circuit around it, you don't have to necessarily have the energy of a star. You could have the energy of negative matter. Now we've looked for it. You know we've looked in the oceans for it. We've looked in the sky. But so far our detectors have not picked up any evidence of negative matter. If however we did pick up negative matter, it would fall up. It would not fall down. It would have antigravity, and it would open up wormholes, gateways to other universes.
 
 [00:06:29] Art Bell:  
 If, oh, I don't know, Brookhaven or whatever, got hold of some of this somehow, what do you think they'd do with it?
@@ -155,7 +161,7 @@ In which case, you would only have a few minutes' warning during the boost phase
 But his supposition-
 
 [00:10:41] Michio Kaku:  
-At least you got minutes.
+In outer space you got minutes.
 
 [00:10:42] Art Bell:  
 Yes, but his supposition was, if we gave that to Israel, then what have we got?
@@ -197,7 +203,13 @@ I mean, the Chinese will say, "Well, gee, balloons are cheap. They're very cheap
 And if you pick up the newspaper of the Times, I don't know, six months from now, and we've suddenly had success, I'm sure you will sit back and be sad.
 
 [00:12:29] Michio Kaku:  
-Well, I'll say that, see, there must be a misprint because in a real war, in a real war with the enemy having an unknown number of decoys, an unknown number of warheads firing at an unknown amount of time, that's different from a very controlled test from Kwajalein in the Pacific. We scientists call this the strap-down rabbit test. Get a rabbit, strap it down, okay. Then get a shotgun, shoot the rabbit, and now claim that you're a big game hunter. In real life, it's very difficult to shoot rabbits. They move. They're unpredictable. They jump out. They jump back in the bush.
+Well, I'll say that, gee, there must be a misprint because-
+
+[00:12:32] Art Bell:  
+Really?
+
+[00:12:33] Michio Kaku:  
+In a real war, in a real war with the enemy having an unknown number of decoys, an unknown number of warheads firing at an unknown amount of time, that's different from a very controlled test from Kwajalein in the Pacific. We scientists call this the strap-down rabbit test. Get a rabbit, strap it down, okay. Then get a shotgun, shoot the rabbit, and now claim that you're a big game hunter. In real life, it's very difficult to shoot rabbits. They move. They're unpredictable. They jump out. They jump back in the bush.
 
 [00:13:06] Art Bell:  
 Oh, yeah.
@@ -299,10 +311,16 @@ Possibly, but well, let's hope our sensors are delicate enough to pick up the ga
 Well, it's the perfect- It's something we would go to work real hard on. I mean, to get one up there, or to get a bunch of them up there, I'm sure we'd work real hard to make them undetectable. Maybe we can't do that, but I bet we're working on it.
 
 [00:15:55] Michio Kaku:  
-Well, yeah, you know, the original Excalibur program, which was proposed by Edward Teller, you know, my former mentor when I was in school, would require 1,000 or so hydrogen bombs orbiting the Earth, and they were. It's called the Excalibur, and it would detonate as a hydrogen bomb and released X-ray lasers. An X-ray pulse would emerge from the satellite to shoot down any warheads.
+Well, yeah, you know, the original Excalibur program, which was proposed by Edward Teller, you know, my former mentor when I was in school, would require 1,000 or so hydrogen bombs orbiting the Earth, and they were- It's called the Excalibur, and it would detonate as a hydrogen bomb and released X-ray lasers. An X-ray pulse would emerge from the satellite to shoot down any warheads.
 
 [00:16:21] Art Bell:  
-I talked to somebody recently, and I just won't say in what field, who had the chance to have dinner with Dr. Teller and a conversation with Dr. Teller, and I asked him about Dr. Teller because I'm curious, and the only thing he said to me was the man is frightening. That's what he said. Scary, frightening.
+I talked to somebody recently, and I just won't say in what field, who had the chance to have dinner with Dr. Teller and a conversation with Dr. Teller, and I asked him about Dr. Teller because I'm curious, and the only thing he said to me was the man is frightening.
+
+[00:16:46] Michio Kaku:  
+Mm-hmm.
+
+[00:16:47] Art Bell:  
+That's what he said. Scary, frightening.
 
 [00:16:49] Michio Kaku:  
 Yeah. Well, I used to meet him twice a year when I was in college. He arranged for me to get a scholarship to Harvard, and I got to know him quite well.

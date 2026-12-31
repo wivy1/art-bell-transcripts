@@ -193,7 +193,7 @@ I'll keep you posted, but-
 All right.
 
 [00:31:55] Caller 2:  
-You know, it's been interesting.
+You know, it's been interesting, but-
 
 [00:31:57] Art Bell:  
 All right, all right. Well, thank you very much. Yes, I had a feeling that there were people out there like this. They, for the most part, of course, under normal circumstances, would not admit it. And I would advise you. By the way, if somebody came to me and said, "Art, you know," and they have, this is my condition, and I am virtually unbreakable, and/or immortal. Whatever, however you want to look at it. And I've received some very serious private inquiries about this sort of thing, as you can imagine. That's another reason I'm talking about it tonight. And I have advised these people not to seek publicity, not to make themselves public for a lot of what I consider very obvious reasons. West of the Rockies, you're on the air. Good morning.
@@ -1759,7 +1759,7 @@ Big fan of yours. I've been listening to you for about three years now.
 Thank you.
 
 [01:40:28] Caller 21 (Doug):  
-And I just wanted to call about the invincibility and unbreakable subject that we're talking about.
+And I just wanted to call about the invincibility and unbreakable subject that we're talking about tonight.
 
 [01:40:33] Art Bell:  
 Yes, yes, sir.
@@ -1846,7 +1846,7 @@ Right.
 And I got this feeling that I ought to move, and I just kind of ignored it. And about that time, a slab of coal-it was probably 20 feet long, 8 feet high, and 2 feet deep-came crashing on me. Something literally pushed me out of the way.
 
 [01:42:49] Art Bell:  
-My-
+My, my, my.
 
 [01:42:50] Caller 21 (Doug):  
 Or else I would have been dust.

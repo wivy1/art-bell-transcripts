@@ -486,13 +486,25 @@ Only it would show up either on the wall screen. I called it wall screens. Now t
 Oh, that's what I was going to ask. If you could make out what was on the monitors,
 
 [00:53:12] Jim Sparks:  
-That was the that's That's how they started me off. As a matter of fact, see, there was no there's no social skills with these guys, and they're completely telepathic. They use screen imaging to create things in your mind to make you think you're somewhere else or you're doing something else. That all their technology is thought activated. They travel dimensions, they travel time, and it's all technology. And I hung on to that that these aren't devils, these aren't this. You know, I kept a logical and frame of reference as I possibly could. But right at the beginning, it wasn't. Would you like to be here or where this or where that? As a matter of fact, my peripheral vision for many months at the beginning was almost completely gone, so I couldn't see who my captors were or my you know.
+That was the that's That's how they started me off. As a matter of fact, see, there was no there's no social skills with these guys, and they're completely telepathic. They use screen imaging to create things in your mind to make you think you're somewhere else or you're doing something else. That all their technology is thought activated. They travel dimensions, they travel time, and it's all technology. And I hung on to that that these aren't devils, these aren't this. You know, I kept a logical and frame of reference as I possibly could. But right at the beginning, it wasn't. Would you like to be here or where this or where that? As a matter of fact, my peripheral vision for many months at the beginning was almost completely gone, so I couldn't see who my captives were, or my, you know.
 
 [00:53:57] Art Bell:  
-Jim, I would like to ask how you even kept your sanity, and the reason I ask that is going your analogy going back to Air Force boot camp in San Antonio. There were a lot of people after you know three or four days of this, they were screaming, me included. Mommy, I want to go home. What the hell have I done to myself? That was you know with a good Earth like though harsh frame of reference. You had no frame of reference. How did you keep from going bananas?
+Jim, I would like to ask how you even kept your sanity, and the reason I ask that is going your analogy going back to Air Force boot camp in San Antone. There were a lot of people after you know three or four days of this, they were screaming, me included. Mommy, I want to go home. What the hell have I done to myself? That was you know with a good Earth like though harsh frame of reference. You had no frame of reference.
+
+[00:54:23] Jim Sparks:  
+None.
+
+[00:54:23] Art Bell:  
+How did you keep from going bananas?
 
 [00:54:26] Jim Sparks:  
-Hate and anger, and and I think it's what kept ninety at that point 90%. It got up to 90% of retaining everything in my face that went on. Total hate, and well, I should say total anger and total hate, intense hate and intense anger. I screamed, you know. Well, some of the words I use, naturally, I can't use on the air. Where the am I and who are you and why am I here? And and I had couldn't even figure out for a second what this why. But I
+Hate and anger.
+
+[00:54:29] Art Bell:  
+Huh.
+
+[00:54:29] Jim Sparks:  
+And I think it's what kept ninety at that point 90%. It got up to 90% of retaining everything in my face that went on. Total hate, and well, I should say total anger and total hate, intense hate and intense anger. I screamed, you know. Well, some of the words I use, naturally, I can't use on the air. Where the am I and who are you and why am I here? And and I had couldn't even figure out for a second what this why. But I
 
 [00:55:02] Art Bell:  
 Were you able to vocalize all of this? In other words, if you shouted invectives or whatever, you could actually make a sound, and you could hear that you were making a sound.
@@ -1069,7 +1081,13 @@ Yeah, you got it.
 [02:12:41] Jim Sparks:  
 Lead them. I mean, the words I remember specifically: lead them. And what am I leading them to slaughter? You know, a lot of things go come through your mind, of course.
 
-But I wasn't sensing that kind of danger, and the people were were were could stand up, but they were staring straight out like zombies, so they didn't even know they were there. Ah, the guy that was standing to my right, he was still scared, so I took his hand and I laid it on top of my right hand, and I started to take a step. And when I took a step, the whole group took a step. When I took another step, the whole group took a step. So, and I just picked up the pace, and I could see a light where we were walking to, and when we got to the light, it opened up into this huge huge auditorium-the best way I could put it, like the size of a basketball stadium, and you know, a professional or college basketball stadium. Huge, and all this scurrying was going on towards the back of the room, but with humans, and I could see more extraterrestrials, but I could see quite a bit of humans, and they were not in military attire; they were in civilian attire, lab coaty-like attire, though, towards the back, and there were nothing but rows and rows and rows and rows of monitors with like like a seat in front of them, and the my instructions from that point was to seat them. Okay, so I take the first guy that was with me. Well lit room, noise going on. You can hear people talking, whatever they were doing. Mass abduction, man. And what they did was really a surprise. But so I took the first guy, which was the one that I had was I said I was had his arm on me, and I walked all the way to the end of the row, and I sat him on a chair in front of this thing that looks akin to a monitor, and sat him there. I walked back, and as I was walking halfway back, this was me. I go, I got to check this out. I got to see. so I started looking around. I started looking at the monitors. I started looking, trying to figure out what the people were doing in the back. And that telepathic voice went no.
+But I wasn't sensing that kind of danger, and the people were were were could stand up, but they were staring straight out like zombies, so they didn't even know they were there. Ah, the guy that was standing to my right, he was still scared, so I took his hand and I laid it on top of my right hand, and I started to take a step. And when I took a step, the whole group took a step. When I took another step, the whole group took a step. So, and I just picked up the pace, and I could see a light where we were walking to, and when we got to the light, it opened up into this huge huge auditorium-the best way I could put it, like the size of a basketball stadium, and you know, a professional or college basketball stadium. Huge, and all this scurrying was going on towards the back of the room, but with humans, and I could see more extraterrestrials, but I could see quite a bit of humans, and they were not in military attire; they were in civilian attire, lab coaty-like attire, though, towards the back, and there were nothing but rows and rows and rows and rows of monitors with like like a seat in front of them, and the my instructions from that point was to seat them. Okay, so I take the first guy that was with me. Well lit room, noise going on. You can hear people talking, whatever they were doing. Mass abduction, man. And what they did was really a surprise. But so I took the first guy, which was the one that I had was I said I was had his arm on me, and I walked all the way to the end of the row, and I sat him on a chair in front of this thing that looks akin to a monitor, and-
+
+[02:14:52] Art Bell:  
+Mm-hmm.
+
+[02:14:52] Jim Sparks:  
+Sat him there. I walked back, and as I was walking halfway back, this was me. I go, I got to check this out. I got to see. so I started looking around. I started looking at the monitors. I started looking, trying to figure out what the people were doing in the back. And that telepathic voice went no.
 
 [02:15:09] Art Bell:  
 Huh.
@@ -1419,7 +1437,7 @@ Hi, Annie.
 I was wondering, have you had any family members abducted, parents, or any relatives? And I did have two questions. The second one was, why do they say tell no one? They threaten family members. They threaten people not to say anything, but yet they've told you that your voice will be heard.
 
 [02:47:41] Jim Sparks:  
-Addressing the first question regarding family members, Annie, in in the in the early years, they couldn't have been any more reverse of accepting anything like that could be possible. As the years went on, and my, particularly my mother, started opening up about experiences that she had had, and she only opened up. Now my mom passed away a couple of years ago, but a couple of years before she passed away, she finally opened up to. And this is just human nature. It's like people need backup before because they're afraid to say anything. They don't want people think they're crazy or or and things of that nature. But she opened up and started describing things that had happened to her, and I knew what they were because she was describing gurnies, and she didn't quite know. My mom was the old Italian, old-fashioned type. She never learned how to drive, and she was just pleased just being in the house and taking care of the family, and that was
+Addressing the first question regarding family members, Annie, in in the in the early years, they couldn't have been any more reverse of accepting anything like that could be possible. As the years went on, and my, particularly my mother, started opening up about experiences that she had had, and she only opened up. Now my mom passed away a couple of years ago, but a couple of years before she passed away, she finally opened up to. And this is just human nature. It's like people need backup before because they're afraid to say anything. They don't want people think they're crazy or or and things of that nature. But she opened up and started describing things that had happened to her, and I knew what they were because she was describing gurneys, and she didn't quite know. My mom was the old Italian, old-fashioned type. She never learned how to drive, and she was just pleased just being in the house and taking care of the family, and that was just Mom.
 
 [02:48:57] Art Bell:  
 Okay. So she had been abducted.

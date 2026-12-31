@@ -139,7 +139,7 @@ Howdy, it's Mark DM Shark out of Aurora, Colorado. How you doing, Mister Bell?
 You, buddy.
 
 [00:20:00] Caller 3 (Mark DM Shark):  
-All-night radio. Hey, congratulations for getting them back on the air. All we're so happy to have you here in Denver, KLZ, and Kilowatt, Nancy Yokohama Easy. I dig that, Mister Art Bell. You are very good, sir. Thanks for that, and the guy who, yeah, as long as he keeps you on the other side of the pillow, I'd hate to have you come between him and his wife.
+All-night radio. Hey, congratulations for getting them back on the air. Oh, we're so happy to have you here in Denver, KLZ, and Kilowatt, Nancy Yokohama Easy. I dig that, Mister Art Bell. You are very good, sir. Thanks for that, and the guy who, yeah, as long as he keeps you on the other side of the pillow, I'd hate to have you come between him and his wife.
 
 [00:20:22] Art Bell:  
 Well, I was feeling the same way. I mean, I had already just about destroyed his education, his marriage life. Well, that's a little much.
@@ -676,7 +676,7 @@ Well, that was the first time that I, you know.
 Yes, I understand. First alien, right?
 
 [00:49:31] Caller 12:  
-So since then, it's become more, more. I don't know how to say. It's like
+So since then, it's become more, more of- I don't know how to say. It's like-
 
 [00:49:43] Art Bell:  
 Frequent?

@@ -1368,7 +1368,13 @@ Okay. Yeah, they would be what 22,300 miles or something up there.
 That's correct.
 
 [01:06:43] Art Bell:  
-But the polar orbiters, of course, are much lower orbits, and they really can get that kind of resolution.
+But the polar orbiters, of course, are much lower orbits, and they really can get that kind of resolution,
+
+[01:06:49] Ron Regehr:  
+Yeah.
+
+[01:06:49] Art Bell:  
+Huh?
 
 [01:06:49] Ron Regehr:  
 Well, let me define some of the terms here, so the listeners will really know what we're talking about.
@@ -2715,10 +2721,16 @@ I beg your pardon?
 Yeah.
 
 [02:38:33] Art Bell:  
-This is who is this saying this?
+This is- who is this saying this?
 
 [02:38:35] Ron Regehr:  
-Ron.
+This is Ron.
+
+[02:38:35] Art Bell:  
+Ron?
+
+[02:38:36] Ron Regehr:  
+Mm-hmm.
 
 [02:38:36] Art Bell:  
 We went to DEFCON 2?

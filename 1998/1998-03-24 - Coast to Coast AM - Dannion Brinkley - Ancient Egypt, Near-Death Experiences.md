@@ -68,7 +68,13 @@ Yes.
 And showed that at the National Institutes of Health.
 
 [00:01:58] Dannion Brinkley:  
-Well, I showed. I've shown it in programs that I'm doing to help develop the fact that alternative and compatible medicines really do work. And aromas, I mean, Ramona's aromatherapy really helped me. And I'm talking about that because that's part of what I'm doing in the CIA, which is Compassion in Action, which is the foundation I have for hospice work, and dealing with how the Veterans Administration, you know, are what everybody should take a really good look at is the healthcare issues that are about and how the Congress is dealing with it. And one of the really most important things that is coming up is the Veterans Administration's National Strategy Summit for improving care at the end of life. Found I'm really proud of what the VA is attempting to do to help veterans and what they're doing, and I think that things like therapeutics that are non-invasive, what we call alternative, what the modern science calls alternative, which are really complementary medicines, can really work and help the quality of care in palliative care. Knows. I'm. I think they do. I'm a hospice volunteer, of course. And what I try to do is look at the best innovative ways to help veterans in the VA in long-term end-of-time care and help families deal with closure and those kinds of issues. And for the first time, I really feel proud of the VA. They are reaching out to every method, every way that they can find to improve the quality and improve the cost-effectiveness of the VAs. And I'm not saying it's time that should happen, but sitting here and watching it and watching the policy and looking at the directives and the mandates, these people are really trying, and they need our support in doing that.
+Well, I showed. I've shown it in programs that I'm doing to help develop the fact that alternative and compatible medicines really do work. And aromas, I mean, Ramona's aromatherapy really helped me. And I'm talking about that because that's part of what I'm doing in the CIA, which is Compassion in Action, which is the foundation I have for hospice work, and dealing with how the Veterans Administration, you know, are what everybody should take a really good look at is the healthcare issues that are about and how the Congress is dealing with it. And one of the really most important things that is coming up is the Veterans Administration's National Strategy Summit for improving care at the end of life. Found I'm really proud of what the VA is attempting to do to help veterans and what they're doing, and I think that things like therapeutics that are non-invasive, what we call alternative, what the modern science calls alternative, which are really complementary medicines, can really work and help the quality of care in palliative care. Everybody knows I'm-I think they do-I'm a hospice volunteer.
+
+[00:03:04] Art Bell:  
+Of course.
+
+[00:03:05] Dannion Brinkley:  
+And what I try to do is look at the best innovative ways to help veterans in the VA in long-term end-of-time care and help families deal with closure and those kinds of issues. And for the first time, I really feel proud of the VA. They are reaching out to every method, every way that they can find to improve the quality and improve the cost-effectiveness of the VAs. And I'm not saying it's time that should happen, but sitting here and watching it and watching the policy and looking at the directives and the mandates, these people are really trying, and they need our support in doing that.
 
 [00:03:40] Art Bell:  
 All right. You were just in Egypt, and there's been a new discovery in Egypt, hasn't there?
@@ -158,7 +164,7 @@ It's going to be wonderful.
 I know, but I see a very, very direct confrontation building here.
 
 [00:08:49] Dannion Brinkley:  
-Well, a good confrontation, moderated by you, Arthur, always good because there has to be a cleansing of the air and a run and we do it two parts. You know, I'm very proud to be a part of this and what Visions is doing, and to set up two programs. This first one to lay the groundwork and to watch it and to fight it out, and then a major conference next year as we prepare for the millennium in Cairo, where once and for all, in a time pattern where the Cayce predictions would talk about discovery of this secret chamber.
+Well, a good confrontation, moderated by you, Art, are always good because there has to be a cleansing of the air and a run and we do it two parts. You know, I'm very proud to be a part of this and what Visions is doing, and to set up two programs. This first one to lay the groundwork and to watch it and to fight it out, and then a major conference next year as we prepare for the millennium in Cairo, where once and for all, in a time pattern where the Cayce predictions would talk about discovery of this secret chamber.
 
 [00:09:21] Art Bell:  
 Now here we go again.
@@ -332,10 +338,10 @@ At peace. Yeah, but I'm not my person in the company of Betty Eadie. She's a gre
 You know why I put that down? Because you and I were talking about Betty Eadie earlier today.
 
 [00:29:37] Dannion Brinkley:  
-Yeah, she's wonderful.
+Yeah, she's wonderful. Yeah.
 
 [00:29:38] Art Bell:  
-Remember that? That's why you didn't meet.
+You remember that? That's why it hit me.
 
 [00:29:40] Dannion Brinkley:  
 Well, it's easy because there are a lot of people who, I mean, who see us as in the forefront of this and really pushing what we think and really trying to help people understand it so that they can better care about the quality of life.
@@ -931,10 +937,22 @@ You have quite a lot of assistance. I was able to see your aura, and I normally 
 Dan, you're like the fifth person who told me about that same magenta light.
 
 [01:10:06] Caller 7 (Dan):  
-Is that right? I don't really know what that means.
+Is that right?
 
-[01:10:07] Dannion Brinkley:  
-It's the Christ consciousness. Well, it's a connection to the Christ. Well, you're like the fifth person who told me about that in Baltimore.
+[01:10:06] Dannion Brinkley:  
+I don't really know what that means.
+
+[01:10:08] Caller 7 (Dan):  
+It's the Christ consciousness.
+
+[01:10:09] Dannion Brinkley:  
+Whoa.
+
+[01:10:10] Caller 7 (Dan):  
+It's a connection to the Christ.
+
+[01:10:12] Dannion Brinkley:  
+Well, you're like the fifth person who told me about that in Baltimore.
 
 [01:10:16] Art Bell:  
 That is remarkable.

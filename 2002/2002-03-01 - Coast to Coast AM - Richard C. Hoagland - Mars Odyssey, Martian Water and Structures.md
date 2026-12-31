@@ -128,7 +128,13 @@ Well, I would have expected that, but let's see. Let's see, Charlie Sheen. Is he
 I think he's busy.
 
 [00:35:59] Art Bell:  
-He's busy. All right. Well, anyway, look. There's a lot of important stuff to talk about.
+He's busy. All right. Well, anyway, look.
+
+[00:36:02] Richard C. Hoagland:  
+Anyway, yes.
+
+[00:36:02] Art Bell:  
+There's a lot of important stuff to talk about here, Richard.
 
 [00:36:03] Richard C. Hoagland:  
 You will definitely get a copy, and I will look forward to your comments and feedback and all that.

@@ -206,16 +206,40 @@ But the claim here is that it extracted essentially zero point energy and turned
 It wasn't quite kilowatts, maybe about half a kilowatt. And this is the machine that we were able to pick up, take outside, plug things into it, inspect it. There was no hidden source of power. It was one of the most extraordinary things I have personally ever seen. Now that's the good news. The good news is that I'm quite sure that this is can be done. Now there's another category of and I will say that our group, the Disclosure Project, working with SEAS and the `disclosureproject.org`, people can look at sort of what we're doing with this and also `seaspower.com`, our website. But what we have found is that there are about three dozen inventors who have devices in more immature stages or less ripe stages of development, and we think that with probably around $10 million in research and development funds, that at least a dozen of those could be brought to commercial viability within a year or two. Unfortunately, they do need that kind of support, and that's something we're looking at doing. And the next thing that we're doing, by the way, which what we think is a complementary to this, and we're going to have information on this on our website soon. And in fact, I would say this is the first time I've ever called for this publicly. Is on this show tonight, is that we are going to do with the energy issue what we did with the UFO issue, and we are calling for exactly what you sort of brought up earlier: people who have been in either laboratories, corporations, government entities, or who are civilians with high credibility and high scientific credibility who have been either present during the suppression of these energy technologies, or have seen them intercepted and cast aside or put into a black box, and who are willing to come forward and be identified. Now, we do know some people, some scientists, who have been involved in those projects, but they're terrified to come forward. What we're suggesting is that let's get about a dozen of them who are highly credentialed, who have been at the patent office or have been in with an intelligence agency or corporation, and have suppressed, for example, an 80 mile per gallon carburetor, or who have suppressed a zero point energy device, and who may have documentation to back this up or corroborating colleagues to back it up. And we will do next year, in the middle of this election cycle, a disclosure event, disclosure two, that will present to the world the fact that we do have a solution to the oil and biosphere and environmental problems, and that we have assembled people who are ready to testify and will testify quite independently. Again, here in Washington at the National Press Club, that in fact this has happened over the last 50 or 60 years. So anyone who is like that, meets that criteria I just outlined, can write to me personally at `disclosureproject.org`, and we will get back in touch with them. However, I will tell you, you know, Art, I'm very careful. We're not going to go forward with anything like this, until we have multiple corroborating people with who are highly credentialed and highly credible, who are ready to put that information out to the public. The reason we think this has to happen very soon is because the public is being terribly misled about not only why the world is run the way it is, but what has to be done to correct it. You know, we're looking at a thirty-some billion dollar energy bill coming out of the Senate that doesn't address any of these issues, and with a fraction of a percent of that, this whole problem could be solved. So the public needs to know that there are seriously positive solutions to these energy problems that have been ruthlessly suppressed, not out of national security, but in point of fact out of a ruthless sort of greed and a lust for power.
 
 [00:36:54] Art Bell:  
-Well, when you brought people forward, Doctor, credible people, and did the disclosure, you did do that. Wall did not come crashing down, or at least it hasn't yet. Now, well, we never.
+Well, when you brought people forward, Doctor, credible people, and did the disclosure, you did do that. Wall did not come crashing down, or at least it hasn't yet. Now-
 
 [00:37:06] Steven M. Greer:  
-But see, that's a misinterpretation. So that was never the intention that it would all crash down at once. This is a process. You know, this thing has been building for not 50 or 60 years. Or it's been building. The secrecy has been building for nearly 100 years.
+Well, we never expec-
+
+[00:37:06] Art Bell:  
+If-
+
+[00:37:07] Steven M. Greer:  
+But see, that's a misinterpretation.
+
+[00:37:09] Art Bell:  
+So I'm asking you-
+
+[00:37:09] Steven M. Greer:  
+That was never the intention that it would all crash down at once.
+
+[00:37:12] Art Bell:  
+Okay.
+
+[00:37:12] Steven M. Greer:  
+This is a process. You know, this thing has been building for not 50 or 60 years, Art. It's been building. The secrecy has been building for nearly 100 years.
 
 [00:37:20] Art Bell:  
-Well, all right, this is a second wall we're talking about. If you were to do
+Well, all right, this is a second wall we're talking about. If you were to do disclosure-
 
 [00:37:23] Steven M. Greer:  
-Well, it's a brick in the same wall. You see, this is what you. This is let me correct you here. This is part of the foundation of the secret apparatus, and but this is one of the chief cornerstones. The raison d'être, the reason, the very purpose for much of the secrecy surrounding the UFO issue, isn't because you know they're here to eat us for lunch. If they wanted to eat us for lunch, we'd be eaten already. It's because the energy and propulsion systems that explain the phenomenon of a UFO would make obsolete the need for oil and fossil fuels and these other very primitive, almost atavistic technologies that we're using.
+Well, it's a brick in the same wall. You see, this is what you- This is-
+
+[00:37:27] Art Bell:  
+Ah.
+
+[00:37:28] Steven M. Greer:  
+Let me correct you here. This is part of the foundation of the secret apparatus, and but this is one of the chief cornerstones. The raison d'être, the reason, the very purpose for much of the secrecy surrounding the UFO issue, isn't because you know they're here to eat us for lunch. If they wanted to eat us for lunch, we'd be eaten already. It's because the energy and propulsion systems that explain the phenomenon of a UFO would make obsolete the need for oil and fossil fuels and these other very primitive, almost atavistic technologies that we're using.
 
 [00:38:02] Art Bell:  
 Well, then, Doctor, explain then how you can disclose one without disclosing the other.
@@ -581,10 +605,13 @@ Once again, the pictures. We have a man here who has drawn them, and who, accord
 Well, let's see if I can sketch the whole situation out for you. I've interviewed probably over 400 people where I actually put some time and effort into it. Out of those, 38 were people that I found credible and who I found to not be either mentally ill or victims of childhood sexual abuse or any one of a plethora of other options that would lead them into a fantasy life.
 
 [01:08:28] Art Bell:  
-Okay. And with those 38 individuals,
+Okay.
+
+[01:08:28] William Louis McDonald:  
+And with those 38 individuals,
 
 [01:08:31] Art Bell:  
-right, a composite of what they said. What can you tell me about these beings?
+Right, a composite of what they said. What can you tell me about these beings?
 
 [01:08:36] William Louis McDonald:  
 And cross-reference to these surveys from other people's research, I came across approximately 17 species of xenomorph or non-terrestrial organisms that were vaguely humanoid in shape.
@@ -992,16 +1019,34 @@ And so, what happened when they hit the atmosphere?
 Well, what my hypothesis on that is based on all the testimonies is that it hit Stuart Bogle's ranch first, and then it ended up on the McKnight Ridgeway land later on.
 
 [01:42:00] Art Bell:  
-Well, no, I meant biologically with what you just described. Oh, when let me put it a different way. When our atmosphere hit them,
+Well, no, I meant biologically with what you just described.
+
+[01:42:04] William Louis McDonald:  
+Oh!
+
+[01:42:04] Art Bell:  
+When- Let me put it a different way. When our atmosphere hit them,
 
 [01:42:09] William Louis McDonald:  
 What happened was the a portion of the upper portside fuselage and wing shattered by incredible energies from a lightning bolt, an upstroke that came from the ground and hit it on the magnetic grid portion of the belly of the ship, and an overload occurred in the upper hull, and it sheared away. And at least two of the flight crew, there was seven seats, were probably sucked out immediately along with a portion of the fluid. That fluid was the ballast. The thing was able to recover its energy fields, and then it skipped and tobogganed after carving a gouge in the ground at the Foster Ranch, which is now owned by Stuart Bogle. It then skipped and tobogganed over the hilltops, and there were glassified scuffs found in different locations between the Foster Ranch and what became the McKnight Ridgeway grazing lands in those days.
 
 [01:43:08] Art Bell:  
-Okay, well, you know what? That still wasn't the answer to the question I really was asking. However, I was a hell of an answer anyway.
+Okay, well, you know what? That still wasn't the answer to the question
+
+[01:43:12] William Louis McDonald:  
+Right, the fluid-
+
+[01:43:12] Art Bell:  
+I really was asking. However,
+
+[01:43:14] William Louis McDonald:  
+The fluid-
+
+[01:43:14] Art Bell:  
+It was a hell of an answer anyway. I-
 
 [01:43:16] William Louis McDonald:  
-Well, the fluid, what happened was the fluid was like an oxygenated fluorocarbon, and it evaporated completely, so that the inside of the ship was bone dry once it was sticking in the side of the arroyo like a dart in a dart.
+Well, the fluid, what happened, Art, was the fluid was like an oxygenated fluorocarbon, and it evaporated completely, so that the inside of the ship was bone dry once it was sticking in the side of the arroyo like a dart in a dart.
 
 [01:43:28] Art Bell:  
 Right,
@@ -1439,7 +1484,13 @@ Hi, Art. Hi, Bill.
 Hi.
 
 [02:20:20] Caller 3:  
-Great show tonight. Thank you. I was wanting to know, Bill, a few things. I was wanting to know if you could expound on the 1.25 trillion per year that the government hides in the black budget, and if you could expound a little bit more on the average depth of the mile deep underground military bases that are around the country. There's approximately 129 of them. And the third was, if you could tell the people a little about if you knew about Phil Schneider. Thank you.
+Great show tonight.
+
+[02:20:21] Art Bell:  
+Thank you.
+
+[02:20:21] Caller 3:  
+I was wanting to know, Bill, a few things. I was wanting to know if you could expound on the 1.25 trillion per year that the government hides in the black budget, and if you could expound a little bit more on the average depth of the mile deep underground military bases that are around the country. There's approximately 129 of them. And the third was, if you could tell the people a little about if you knew about Phil Schneider. Thank you.
 
 [02:20:56] William Louis McDonald:  
 Okay, first of all, I don't know Phil Schneider. I don't know a thing about him.
@@ -1472,10 +1523,16 @@ Can you believe that? I'm beating my head against the wall as we speak.
 By the way, for the sake going back to caller or so, he had asked about an attack. You know whether they had the power to attack us. One would presume that you know, considering who they are, they have the power to whisk us off as a fly would from its, a horse would fly from its butt, just like that, wouldn't they?
 
 [02:22:40] William Louis McDonald:  
-The answer, Art, is quite simple. Yes, absolutely. If they wanted to destroy us, they could do it in a day. The problem is, they need us. They need us for our epithelial cells that are in the linings of our skin and our stomach.
+The answer, Art, is quite simple. Yes, absolutely. If they wanted to destroy us, they could do it in a day. The problem is, they need us. They need us for our epithelial cells
+
+[02:22:55] Art Bell:  
+Got that.
+
+[02:22:55] William Louis McDonald:  
+That are in the linings of our skin and our stomach.
 
 [02:22:57] Art Bell:  
-Yep, that.
+Yep, got that.
 
 [02:22:58] William Louis McDonald:  
 They need us for our unfertilized sex cells, which are our gametes. You know, which are in our testes and in our ova.
@@ -1541,7 +1598,13 @@ They did.
 Oh yeah, I'd heard that, and I was wondering what the size of these things are.
 
 [02:24:52] Art Bell:  
-All right, size not something Bill can answer.
+All right.
+
+[02:24:53] Caller 4 (Mary):  
+And-
+
+[02:24:53] Art Bell:  
+Size, not something Bill can answer.
 
 [02:24:56] Caller 4 (Mary):  
 And I'd also know wondered if they're kept like at Area 51. If he knows that, and if he's been there.
@@ -1643,13 +1706,19 @@ He certainly speaks with a great deal of self assurance about the information ob
 Oh boy, do I! Not only did he attend my first lecture in '93, Art. It was May of '93, but I also attended his wedding. And I got to tell you,
 
 [02:33:10] Caller 6 (Dan):  
-Yeah, you remember Bill?
+Yeah, you do remember, Bill.
 
 [02:33:11] William Louis McDonald:  
-I do remember the only wedding that I had almost as much fun at as I did at my own was his.
+I do remember. The only wedding that I had almost as much fun at as I did at my own was his.
 
 [02:33:19] Art Bell:  
-That aside, though, do you remember his reference to lightning hitting the craft? And do you remember sort of a negative reaction from yourself?
+That aside, though, do you remember his reference to lightning
+
+[02:33:25] William Louis McDonald:  
+Yes, I-
+
+[02:33:25] Art Bell:  
+Hitting the craft? And do you remember sort of a negative reaction from yourself?
 
 [02:33:29] William Louis McDonald:  
 It's possible because my father and I had had a protracted argument about lightning radar and the firing of certain types of ammunition, which was available in 1947, versus the kind of ammunition that was not, and also it was my first lecture, and Paul Davidson introduced me, and it was really a rough day for me because it was my first time in the limelight.
@@ -1775,7 +1844,13 @@ Hello?
 Yes, hello.
 
 [02:40:37] Caller 7:  
-Hi. I just want to say, as far as the debate that just went on, that's a perfect example. But just put that to a bigger, universal level of the different points of view. If you could get two people who are heads in their fields who have different points and perspectives of view, yes, imagine what it would be universally to a race that's billions of years and more intelligent than us. Now, number two, I just wanted to say, I noticed that he, Mr. McDonald, you underlined and listed. You said there were 17 species, but you only really sort of approached and sort of spoke about four different types and maybe different races of that type. As far as the human ones, or the Anunnaki, as some people would term it, or the Nordic, the ones that look like us and they're supposed to be sort of friendly, and or the reptilian. What role would you say, if you believe they are within your 17 species, would they play in this whole, you know, big scenario?
+Hi. I just want to say, as far as the debate that just went on, that's a perfect example. But just put that to a bigger, universal level of the different points of view. If you could get two people who are heads in their fields who have different points and perspectives of view,
+
+[02:40:58] Art Bell:  
+Yes.
+
+[02:40:58] Caller 7:  
+Imagine what it would be universally to a race that's billions of years and more intelligent than us. Now, number two, I just wanted to say, I noticed that he, Mr. McDonald, you underlined and listed. You said there were 17 species, but you only really sort of approached and sort of spoke about four different types and maybe different races of that type. As far as the human ones, or the Anunnaki, as some people would term it, or the Nordic, the ones that look like us and they're supposed to be sort of friendly, and or the reptilian. What role would you say, if you believe they are within your 17 species, would they play in this whole, you know, big scenario?
 
 [02:41:49] William Louis McDonald:  
 Well, we have a lot of guests on Coast to Coast who have done a lot of research, especially regarding Anunnaki and reptilians, and I have also found in my research that whatever this phenomena is, and no matter how many species are involved, it's been going on for a very long time. I maintain a timeline of human history on a Microsoft Word document, and you know, I there are UFO events that happened in the 13th century, UFO events in the 14th century, UFO events in the 15th and 16th centuries in feudal Japan and in Europe, like over Sweden and Switzerland and Germany, and it just keeps going back. And then you have all of the mythologies and all of the histories, you know, in Roman times and in Egyptian times and going back to the ancient Greeks and the Persians. And then you have the vimanas, and you have what's recorded in the Vedas, going as far back as the written language of Sanskrit and the oral traditions that go back another 1,500 years beyond that, and phenomena in the sky and the appearances of persons. It's going back. I mean, you can make-

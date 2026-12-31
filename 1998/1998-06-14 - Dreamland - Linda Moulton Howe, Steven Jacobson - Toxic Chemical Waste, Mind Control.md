@@ -264,13 +264,25 @@ Right, oh, absolutely correct. But then it was my understanding there was a spec
 Not true. And in fact, at that same time, there was a big brouhaha over this whole issue. Congress got involved, yes, and state legislatures because people were upset, and rightly so, because their minds were being tampered with. Here was research being done and applied, and I refer to Vance Packard's famous book back then in 1957, The Hidden Persuaders, in which he revealed that American industry was researching the technology of subliminal perception, so that they could motivate people to buy their products. Well, the implications of that are very far-reaching because the ultimate control over people is to control them without their conscious awareness, of course. And here is subliminal technology being used, and messages being used to do exactly that. And people got upset, and that's why there were laws, legislation considered by Congress, considered by several state legislatures. But as things died down, nothing happened.
 
 [00:33:36] Art Bell:  
-All right, let me ask you. Let me stop you again and ask you a specific question: Are there laws concerning the broadcast, and I, when I say broadcast, I mean public airwaves. The broadcast of subliminal messaging by or regulation by the Federal Communication Commission is
+All right, let me ask you. Let me stop you again and ask you a specific question: Are there laws concerning the broadcast, and I, when I say broadcast, I mean public airwaves. The broadcast of subliminal messaging by or regulation by the Federal Communication Commission?
 
 [00:33:55] Steven Jacobson:  
-Nothing. Nothing. Nothing protected. Nothing. And even if there were, it would be well near impossible to police because, by its very nature, a subliminal message, we are not supposed to be able to consciously see or hear a subliminal message. And unless it's on film, you can physically examine a piece of film. But on videotape, you got a problem. You're going to have to go through it frame for frame, and it's going to be very time consuming to try to locate all
+There's nothing.
+
+[00:33:56] Art Bell:  
+Nothing?
+
+[00:33:57] Steven Jacobson:  
+There's nothing protecting-
+
+[00:33:58] Art Bell:  
+Nothing?
+
+[00:33:59] Steven Jacobson:  
+And even if there were, it would be well near impossible to police because, by its very nature, a subliminal message, we are not supposed to be able to consciously see or hear a subliminal message. And unless it's on film, you can physically examine a piece of film. But on videotape, you got a problem. You're going to have to go through it frame for frame, and it's going to be very time consuming to try to locate all of the-
 
 [00:34:30] Art Bell:  
-You're really blowing my mind. I was absolutely certain about this law or at least regulation business, and you're saying there's nothing.
+Well, you're really blowing my mind. I was absolutely certain about this law or at least regulation business, and you're saying there's nothing.
 
 [00:34:37] Steven Jacobson:  
 No, no, there's not. There's nothing.

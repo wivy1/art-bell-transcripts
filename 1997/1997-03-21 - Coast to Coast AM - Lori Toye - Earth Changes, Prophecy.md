@@ -191,13 +191,16 @@ All right.
 That's what I understand, at least from the teachings that I've been given.
 
 [00:22:01] Art Bell:  
-Well, that okay, that sounds right. And but you chuckled, and you said we're pretty far from that. I just have written a book myself after about 13 years of doing this program, Lori. It's called The Quickening, and in a very brief moment, I will explain to you what I have observed, just you know, watching the news every day, day in and day out, socially, economically, politically, with respect to earth changes, the weather that we're having right now-it's intense.
+Well, that okay, that sounds right. And but you chuckled, and you said we're pretty far from that. I just have written a book myself after about 13 years of doing this program, Lori. It's called The Quickening, and in a very brief moment, I will explain to you what I have observed, just you know, watching the news every day, day in and day out, socially, economically, politically, with respect to earth changes, the weather that we're having right now-
+
+[00:22:31] Lori Toye:  
+It's intense.
 
 [00:22:32] Art Bell:  
-Oh, it's really. And
+Oh, it's really-
 
 [00:22:33] Lori Toye:  
-The times are changing.
+And the times are changing.
 
 [00:22:34] Art Bell:  
 Not only is it intense, but it's increasing at an exponential rate.
@@ -260,10 +263,10 @@ May I stop you there and ask a question? To hit Southern Nevada, if you had to p
 I think it'd be beyond a warning. I think that by that time, I mean you've got to understand that if we even just are just grazed by an asteroid, that their impact is like a nuclear explosion.
 
 [00:25:45] Art Bell:  
-Do you know any of the details of? I've learned a lot about asteroids. You know, movies. Yeah,
+Do you know any of the details of? I've learned a lot about asteroids. You know, movies.
 
 [00:25:52] Lori Toye:  
-There's been a lot out lately.
+Yeah, there's been a lot out lately.
 
 [00:25:53] Art Bell:  
 There sure has. So, do you know anything about the size of this asteroid?
@@ -277,8 +280,11 @@ Okay.
 [00:26:01] Lori Toye:  
 What I was shown in the prophecies is is where it was prophesied to hit. They did say it was. It's a smaller, smaller piece. I don't know, you know, how far across in diameter or anything like that.
 
-[00:26:16] Lori Toye:  
-Okay, but they did explain. Now this might give some explanation. They talked about the seven days of light, and they said that what that was, as they showed it, that small pieces of this asteroid meteor impact would hit the atmosphere of the Earth, and then they would fall randomly, kind of across the whole planet.
+[00:26:16] Art Bell:  
+Okay.
+
+[00:26:17] Lori Toye:  
+But they did explain. Now this might give some explanation. They talked about the seven days of light, and they said that what that was, as they showed it, that small pieces of this asteroid meteor impact would hit the atmosphere of the Earth, and then they would fall randomly, kind of across the whole planet.
 
 [00:26:37] Art Bell:  
 Makes sense.
@@ -338,16 +344,19 @@ You're absolutely right.
 I understand the timelines are difficult to call.
 
 [00:29:37] Lori Toye:  
-Yeah, and they are. And I've never, of course, I always hesitate to get into timelines because I think at one time we all felt well, 92 was going to be the year that we would see, you know, the tremendous changes, and then it's kind of backed up to 94, kind of goes into 2-year periods, and then 96. But when you're studying changes like this, and you begin to understand prophecy and how prophecy works, change is something that always starts from the inside out, and I think that we're already experiencing, as you have already commented, we're already experiencing a lot of the prelude to the more catastrophic change. And I think that that us observing that and awakening to that and understanding that is part of how maybe we can be part of a solution to not see this go so so so severely catastrophic.
+Yeah, and they are. And I've never, of course, I always hesitate to get into timelines because I think at one time we all felt well, 92 was going to be the year that we would see, you know, the tremendous changes, and then it's kind of backed up to 94, kind of goes into 2-year periods, and then 96. But when you're studying changes like this, and you begin to understand prophecy and how prophecy works, change is something that always starts from the inside out, and I think that we're already experiencing, as you have already commented, we're already experiencing a lot of the prelude to the more catastrophic change. And I think that that us observing that and awakening to that and understanding that is part of how maybe we can be part of a solution to not see this go so so so severely catastrophic. But it is very true. I mean, look at the crime.
 
-[00:30:28] Lori Toye:  
-But it is very true. I mean, look at the crime. That's incredible.
+[00:30:34] Art Bell:  
+Well.
+
+[00:30:35] Lori Toye:  
+That's incredible.
 
 [00:30:36] Art Bell:  
-Look at every aspect of Jim. It's awful.
+Look at every aspect of human life.
 
-[00:30:38] Lori Toye:  
-I mean, it's hard even to keep a spiritual loving focus. You know, when you understand what is going on.
+[00:30:37] Lori Toye:  
+It's awful. I mean, it's hard even to keep a spiritual loving focus. You know, when you understand what is going on.
 
 [00:30:45] Art Bell:  
 I know that people like yourself like to be positive in nearly every aspect of what's going to occur. In other words, it will be in the end a good thing.
@@ -391,6 +400,9 @@ I have come to the conclude it might, but I must tell you, I've come to the conc
 [00:35:30] Lori Toye:  
 I don't remember it.
 
+[00:35:32] Art Bell:  
+Okay.
+
 [00:35:32] Lori Toye:  
 But I love John Wayne.
 
@@ -419,7 +431,10 @@ If you don't say what's going to happen, what's going to go wrong, then you don'
 That's right. That's right. And people, people, you know, they have to have the opportunity to make an intelligent decision, and they're not going to be able to make that decision until they have all the information. But I think it's as obvious, you know, to me as it is to you that you know all the prophets are coming forward right now with their message.
 
 [00:38:01] Art Bell:  
-I know. And I mean, and when you look at it, it's sort of undeniable. There is an undeniable truth. Everyone knows the undeniable truth of this time.
+I know.
+
+[00:38:02] Lori Toye:  
+And I mean, and when you look at it, it's sort of undeniable. There is an undeniable truth. Everyone knows the undeniable truth of this time.
 
 [00:38:10] Art Bell:  
 This is one of the reasons, Lori, that I came back to you now, because to me it is becoming undeniable. Stand by. We're at the top of the hour. We'll be right back, and I want to expand on that a little bit. I interviewed Lori Toye years ago, and since that time, I have interviewed many, many prophets, from Native American prophets to people who have had various visions for various reasons. And while any single one of them might be rather easily dismissed, it gets tougher and tougher to dismiss them all. As a matter of fact, it becomes impossible. Okay, we're going to break here at the top of the hour. Lori Toye and Art Bell will be right back.
@@ -716,10 +731,10 @@ When did you begin to study Edgar Cayce? Prior to or after?
 Way after. In fact, I haven't even really studied all of his prophecies thoroughly because I've mostly been busy studying my work. But a lot of these correlations that I've drawn have been after the fact. I was not interested in prophecy at all prior prior to publishing the I AM America Map.
 
 [00:57:09] Art Bell:  
-That's quite a jump, actually. You were a newspaper sales ad ad salesperson. Yeah,
+That's quite a jump, actually. You were a newspaper sales ad ad salesperson.
 
 [00:57:14] Lori Toye:  
-I had been in newspaper work and advertising most of my life.
+Yeah, I had been in newspaper work and advertising most of my life.
 
 [00:57:19] Art Bell:  
 Mother of three, single mother of three. You have all this information that comes to you. Sell your house, produce a map. What was your family? What were all your friends saying to you when you said, "Look, I'm going to sell my house. I'm. I've got to get the information out, so I'm going to make the map."
@@ -1841,7 +1856,10 @@ Well, for some people it is. For some people it is. I mean, they'll say, Oh my G
 Of course, of course. But also, also, it speaks to, you know, to the spiritual nature too, and you got to take it all together, all at once, in order to really comprehend it. That's not to sugarcoat the prophecies.
 
 [01:57:04] Art Bell:  
-I'm really quite serious, Lori, When I tell you, and I've joked about this on the air for a few years now, but it's not really a joke. If an asteroid were to be coming my way, and I were to be able to get a good look at it, I'd go on. I'd go on the air. I'd talk that baby in until it landed.
+I'm really quite serious, Lori, When I tell you, and I've joked about this on the air for a few years now, but it's not really a joke. If an asteroid were to be coming my way, and I were to be able to get a good look at it, I'd go on. I'd go on the air. I'd talk that baby in.
+
+[01:57:22] Lori Toye:  
+Until it landed.
 
 [01:57:24] Art Bell:  
 Yeah, until it landed. I mean, it's like it's my job. That's what I would do.
@@ -1865,10 +1883,10 @@ My name is Steve. Art, you got a great show.
 Thank you, Steve.
 
 [01:57:51] Caller 11 (Steve):  
-Just wanted to say, you mentioned a while ago about people sometimes say that you think of things or see things, and they might consider you weird. Yeah, yeah,
+Just wanted to say, you mentioned a while ago about people sometimes say that you think of things or see things, and they might consider you weird.
 
-[01:58:01] Art Bell:  
-Sure.
+[01:58:00] Art Bell:  
+Yeah, oh yeah, sure.
 
 [01:58:02] Caller 11 (Steve):  
 Well, I know about 20 years ago, I started going to church. I'm not going to get religious on here or anything like that, but talk about prophecy and things like that. And when I was about 13, 14 years old, I got to noticing things that I'd never been taught before. We moved here from Louisville, Kentucky.
@@ -2060,7 +2078,13 @@ Hi, my name is Elaine, and I'm in Sacramento.
 Okay.
 
 [02:10:38] Caller 13 (Elaine):  
-Hi, Lori. Hi. You know, I also want to say too, thank God for redial. It was next to impossible to get through, but I'm glad I did. You know, Lori, I have seen you before on television, and even before that, you know, it's like I have had a feeling of not. I've been transient, moved around a lot, and not feeling like I need to be in California. Don't know why, and when I saw what you had presented, I mean it absolutely told me that for myself I need to go.
+Hi, Lori.
+
+[02:10:39] Lori Toye:  
+Hi.
+
+[02:10:39] Caller 13 (Elaine):  
+Oh, you know, I also want to say too, thank God for redial. It was next to impossible to get through, but I'm glad I did. You know, Lori, I have seen you before on television, and even before that, you know, it's like I have had a feeling of not. I've been transient, moved around a lot, and not feeling like I need to be in California. Don't know why, and when I saw what you had presented, I mean it absolutely told me that for myself I need to go.
 
 [02:11:18] Lori Toye:  
 It all came together just like tumblers in a lock, click, click, click, and you knew, didn't you?

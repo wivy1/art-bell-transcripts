@@ -821,13 +821,19 @@ Images of the past. That's interesting.
 Yeah, you know, the whole idea. We separate the different. We make a difference between hauntings and ghosts, or apparitions and hauntings. And a haunting is related to a place, sometimes to an object, and it has to do with a replay. People experience a replay of- Think of it as a tape loop of a video loop of an event that happened in the past, which is not necessarily of dead people. It can be of living people as well, and it can be also very historical, like the battlefield at Gettysburg, where you have a running loop for some people picking up. Many people pick up the battle itself, but it's not about ghosts. There aren't actual conscious beings there. It is a recording that people are tapping into, and people can get a feeling. In fact, probably the most common type of haunting or this type of experience that people have. You walk into a house,
 
 [01:08:05] Art Bell:  
-Okay.
+Okay, and in-
 
 [01:08:05] Loyd Auerbach:  
-And you're house hunting, and you feel weird vibes.
+You're house hunting, and you feel weird vibes.
 
 [01:08:08] Art Bell:  
-In what vibe? In what medium is this recording or whatever it is maintained? In other words, where does it?
+In what-
+
+[01:08:09] Loyd Auerbach:  
+Bad vibes.
+
+[01:08:09] Art Bell:  
+In what medium is this recording or whatever it is maintained? In other words, where does it?
 
 [01:08:17] Loyd Auerbach:  
 Well, we're trying to figure that out. This is something that it would be great to have some funding in parapsychology to be able to look more further into this from a physics perspective. It seems to be partly geophysical. We do find a connection to the geo- the local geomagnetic field of the Earth, which may or may not be holding the information, or may just be triggering us being psychic and picking that information up. This is why when you see ghost hunters running around on TV using electromagnetic field detectors,
@@ -914,13 +920,19 @@ Okay.
 And fun thing is, I was listening your radio shows on, and I was also you said something about the end of the world. How people have been raving about that.
 
 [01:17:26] Art Bell:  
-Well, I read-
+Well, I read an-
 
 [01:17:28] Caller 1 (Josh):  
-An thing like that's the September, like what's going to happen in September.
+Like the September thing, like this September, like-
 
-[01:17:32] Art Bell:  
-Yeah, yeah.
+[01:17:31] Art Bell:  
+Yeah.
+
+[01:17:31] Caller 1 (Josh):  
+What's going to happen in September.
+
+[01:17:33] Art Bell:  
+Yeah, yeah, yeah.
 
 [01:17:34] Caller 1 (Josh):  
 Yeah. I ended up having a dream this actually this morning was about like an apocalyptic like storm, like tornado. Like I don't dream that often, right? I want to know also. I mean, because I've personally had dreams that actually happen later in the future, but I mean apocalyptic. That's kind of got my attention, kind of thing.
@@ -1448,7 +1460,7 @@ Well, that falls. That would fall into the idea of bilocation and out-of-body ex
 Okay, I guess. I mean, we think we know that, right? There aren't so few absolutes.
 
 [02:02:10] Loyd Auerbach:  
-Certainly, is the experience of remote viewers. There are instances where people we did out-of-body experience research with a guy named Alex Tanous, a very talented psychic and researcher and teacher back at the American Society for Psychical Research. I was marginally on the outside of that research when I was working there. I actually put up a video about that experiment. In fact, on my YouTube channel, if you just go to YouTube and look for ASPR OBE experiment, you can find it. And Alex had experiences where he had an out-of-body experience, traveled in his out-of-body state. He reported and was seen at the other end. Kind of.
+Well, that certainly is the experience of remote viewers. There are instances where people we did out-of-body experience research with a guy named Alex Tanous, a very talented psychic and researcher and teacher back at the American Society for Psychical Research. I was marginally on the outside of that research when I was working there. I actually put up a video about that experiment. In fact, on my YouTube channel, if you just go to YouTube and look for ASPR OBE experiment, you can find it. And Alex had experiences where he had an out-of-body experience, traveled in his out-of-body state. He reported and was seen at the other end. Kind of.
 
 [02:02:53] Art Bell:  
 Oh boy!
@@ -1471,14 +1483,14 @@ It's one of those phenomena that we're not really sure, and frankly, in parapsyc
 [02:03:58] Art Bell:  
 Of all the things that I would have, shadow prison, your shadow prison, Wheeling, Illinois. I think it is. Hello.
 
-[02:04:06] Caller 9:  
-All right.
+[02:04:07] Caller 9:  
+There, Art.
 
-[02:04:09] Art Bell:  
-Yes.
+[02:04:08] Art Bell:  
+Sounds- Yes.
 
 [02:04:09] Caller 9:  
-Finally, get on. I have a question about near-death experiences.
+Good to finally get on. I have a question about near-death experiences.
 
 [02:04:13] Art Bell:  
 Yes.
@@ -1640,10 +1652,22 @@ Wow!
 And I'm floating, and the screen was white. Everything else around me was kind of a gray, and I could hear them talking. The physician was my uncle, and I know they were concerned, and I was telling him, "I'm right here. Everything's okay. I'm fine." And next thing I know, I woke up in the bed, but I had no bed in the hospital. Back in my room after the operation.
 
 [02:12:43] Art Bell:  
-Boy, this sounds like a very, very strongly imprinted memory.
+Boy, this sounds like a-
+
+[02:12:43] Caller 12 (George):  
+And-
+
+[02:12:44] Art Bell:  
+Very, very strongly imprinted memory.
 
 [02:12:47] Caller 12 (George):  
-Yes, very strong. I'll never forget this. It's just like it was yesterday, and I'm 65, so that was 60 years ago.
+Yes.
+
+[02:12:47] Loyd Auerbach:  
+Yeah.
+
+[02:12:48] Caller 12 (George):  
+Very strong. I'll never forget this. It's just like it was yesterday, and I'm 65, so that was 60 years ago.
 
 [02:12:56] Art Bell:  
 Right. The effects, actually, of the gas they used back then very weird. I had some too. Nothing like you had, and I certainly died on nobody's table. But that's really something. NDEs absolutely fascinate me, George. I can't tell you enough how much I appreciate your call. Any comment, Loyd?
@@ -1709,16 +1733,16 @@ Okay, I can see on that. I just love that you know Randi when he was on Carson a
 Yeah.
 
 [02:17:26] Caller 13 (Matt):  
-Yuli, you know Uri Geller or Geller and Peter Popoff were on there, and he didn't expect them to be on there, and he kind of showed them how the spoon bending worked. And you even said-
+He had Yuli, you know, Uri Greller or Geller and Peter Popoff were on there, and he didn't expect them to be on there, and he kind of showed them how the spoon bending worked. And you even said-
 
 [02:17:36] Loyd Auerbach:  
 Oh, you can fake it.
 
 [02:17:36] Caller 13 (Matt):  
-You can fake-
+That most people will do a little cheat-
 
-[02:17:37] Loyd Auerbach:  
-Any of this. You kidding? You know, and the spoon bending. I have to say the spoon bending has not been done under control conditions, but there have been analyses of the spoons after they've been bent, and there's some interesting things that are going on there. The fact is that you can fake any of this stuff.
+[02:17:36] Loyd Auerbach:  
+You can fake any of this stuff. You kidding? You know, and the spoon bending. I have to say the spoon bending has not been done under control conditions, but there have been analyses of the spoons after they've been bent, and there's some interesting things that are going on there. The fact is that you can fake any of this stuff.
 
 [02:17:51] Art Bell:  
 All right, Matt, I'm gonna have to go. Show is ending.

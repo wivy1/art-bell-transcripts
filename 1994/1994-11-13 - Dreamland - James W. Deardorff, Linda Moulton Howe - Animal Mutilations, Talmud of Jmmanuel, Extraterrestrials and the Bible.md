@@ -37,7 +37,7 @@ Right, and it also leads to one of the most interesting contacts that I have had
 All right.
 
 [00:07:33] Mike Harris (recording):  
-I heard this helicopter. It was way off to one side. I heard another helicopter, way, way, way far off to the other side. And then this thing flew over the house. It was almost clear. It was like it made no noise. I mean, I got- I jumped up and ran outside. It was gone already. But I definitely saw it. It, like, like, blocked the sky for a while. It went over. It was very big. It very low altitude. It made no noise.
+I heard this helicopter. It was way off to one side. I heard another helicopter, way, way, way far off to the other side. And then this thing flew over the house. It was almost clear. It was like it made no noise. I mean, I got- I jumped up and ran outside. It was gone already. But I definitely saw it. It, like, like, blocked the sky for a while as it went over. It was very big, at very low altitude. It made no noise.
 
 [00:07:57] Linda Moulton Howe (recording):  
 Now, would you pause and explain to me what you meant by "it was clear"?
@@ -260,10 +260,7 @@ Right. Mm-hmm. All right. So you came upon this document written mostly in Germa
 Yeah, it's written in- it's been translated from the original Aramaic, with the help of this priest who learned and understood some Aramaic into Meier's language, which is German or Swiss German.
 
 [00:24:11] Art Bell:  
-Mm-hmm.
-
-[00:24:13] Art Bell:  
-And then you what? You had it translated into English, Jim?
+Mm-hmm. And then you what? You had it translated into English, Jim?
 
 [00:24:17] James W. Deardorff:  
 Well, I had to go by a crude translation that had a lot of mistakes in it that came out in 1984, I believe it was.
@@ -681,7 +678,13 @@ Now, when you did your research, Jim, were you, I, you know, there are various w
 No, I was mostly on the positive side because you'd have to be fully interested in it and pretty well convinced in advance that it couldn't be a hoax before you'd want to retire early from a successful career and then spend years looking into this.
 
 [00:51:28] Art Bell:  
-That certainly would be true. Yes. Yes. Absolutely, devoting the rest of your life to it, in effect.
+That certainly would be true. Yes.
+
+[00:51:29] James W. Deardorff:  
+Yeah. So-
+
+[00:51:30] Art Bell:  
+Yes. Absolutely, devoting the rest of your life to it, in effect.
 
 [00:51:33] James W. Deardorff:  
 That's the way it worked. Although I keep trying to look at the other side of the argument as I go along here, and it indicates over and over, scholars have taken the wrong route, especially where it ever, in any case, where there was something embarrassing for the early church, they picked a solution that was as least unsatisfactory as possible that they could get.
@@ -964,7 +967,7 @@ Oregon.
 Oregon. Okay. What is your question?
 
 [01:06:57] Caller 4:  
-I have five points: Joseph of Arimathea and Glastonbury, and karma is in conflict with the teachings of Christ, and I can say why. And Dead Sea Scrolls and the life force easily the physical.
+I have five points: Joseph of Arimathea and Glastonbury, and karma is in conflict with the teachings of Christ, and I can say why. And Dead Sea Scrolls and the life force vis-à-vis the physical.
 
 [01:07:16] James W. Deardorff:  
 Okay. Well, I've caught at least three of those five. The Talmud of Jmmanuel indicates that Joseph of Arimathea was the key figure in recognizing that he wasn't dead at the crucifixion, and therefore getting permission to take him off the cross and take him to his own tomb, and then rushing to get some help from actually a couple of fellow friends he knew from India that were in that Jerusalem area. They were the most skilled, being Hindus, in the use of herbs and such. And so Joseph of Arimathea enters in there, but we don't hear anything more about him after entombment period. And so if he went on to Glastonbury or wherever, the Talmud of Jmmanuel has nothing to say about that.
@@ -1265,13 +1268,13 @@ Yes, and I wanted to answer some questions that were asked about this Talmud of 
 Yes.
 
 [01:25:28] Caller 9 (Fernando):  
-First of all, yes, it is legitimate, and that this event that everyone's waiting for to occur in 1995 has to do with a photon belt. I don't know if you have heard about that?
+First of all, yes, it is legitimate, and that this event that everyone's waiting for to occur in 1995 has to do with a photon belt. I don't know if you have heard about that. And-
 
 [01:25:46] James W. Deardorff:  
-Yes, actually.
+I have, actually.
 
 [01:25:48] Caller 9 (Fernando):  
-Excuse me.
+Excuse me?
 
 [01:25:49] James W. Deardorff:  
 I have heard of it.
@@ -1565,7 +1568,7 @@ Well, the Talmud of Jmmanuel doesn't say anything definite about how Mary was im
 Well, this was just what what as I'm remembering, of course, this was back in 1980, which was several years ago that I read it.
 
 [01:47:19] James W. Deardorff:  
-This was an automatic writing with it.
+This was through an automatic writing, was it?
 
 [01:47:21] Caller 17:  
 Yes, as I understood, someone was channeling through him, and he did this at a typewriter. Yeah, there were other subjects that were covered, but that's what's coming to my memory tonight.
@@ -1669,11 +1672,14 @@ Right. And another thing too, I'm not trying to be an unfriendly caller or nothi
 [01:53:00] James W. Deardorff:  
 I'm not all that good a speaker. That's why I concentrate on writing a few books or two. It's easier for me to try to put across ideas that way.
 
-[01:53:11] Art Bell:  
-Right. Right. That it, caller?
+[01:53:08] Caller 20:  
+Right. Right.
 
-[01:53:13] Caller 20:  
-Yeah. It's about it.
+[01:53:11] Art Bell:  
+That it, caller?
+
+[01:53:11] Caller 20:  
+Yeah. Yeah. It's about it.
 
 [01:53:14] Art Bell:  
 All right. Thank you. On the first-time caller line, you're on the air with Professor Deardorff. Hello.

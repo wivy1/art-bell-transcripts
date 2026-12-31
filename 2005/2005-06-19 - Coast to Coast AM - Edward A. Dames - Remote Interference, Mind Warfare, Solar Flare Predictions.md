@@ -229,7 +229,13 @@ Like losing a child.
 Oh yeah, I just lost a little 16-year-old dog that I've had since I was 11 years old, not long ago.
 
 [00:22:40] Art Bell:  
-Only pet owners can understand this, and others scoff. But you know, it is. It's like losing a child. It's part one. You know, Abby was one of our family. End of story. Anyway, what's up?
+Only pet owners can understand this, and others scoff. But you know, it is. It's like losing a child. It's part- one-
+
+[00:22:47] Caller 4:  
+Oh yeah.
+
+[00:22:47] Art Bell:  
+You know, Abby was one of our family. End of story. Anyway, what's up?
 
 [00:22:52] Caller 4:  
 Well, I was watching Meet the Press this morning, and I heard something on there that I actually heard from you first. Is about the guy that doctored all the documents for President Bush about the global warming.
@@ -814,10 +820,16 @@ And they've still got them, don't they?
 No, they don't.
 
 [00:49:52] Art Bell:  
-Oh, they crunched them.
+Oh, re-
 
-[00:49:54] Edward A. Dames:  
-That was a MIRV that had up to 10 multiple independently targeted reentry vehicles. That means up to 10 U.S. cities. Bye-bye.
+[00:49:52] Edward A. Dames:  
+No, they don't.
+
+[00:49:52] Art Bell:  
+Oh, they crunched them?
+
+[00:49:53] Edward A. Dames:  
+We- That was a MIRV that had up to 10 multiple independently targeted reentry vehicles. That means up to 10 U.S. cities. Bye-bye.
 
 [00:50:04] Art Bell:  
 Right.
@@ -1483,7 +1495,7 @@ I think it's still relatively small. I know there's only one major officer, in t
 Well,
 
 [01:30:54] Edward A. Dames:  
-Yeah, but they are using children as well, young children. They're training.
+Yeah, but they are using children as well, young children. They're training them.
 
 [01:30:57] Art Bell:  
 They're using children?
@@ -1705,10 +1717,10 @@ People change.
 Usually not, but so we'll see if it works. So, increasing the quality of life, then even the extension of life is that you envision that?
 
 [01:41:34] Edward A. Dames:  
-Yeah, I want to see if because we it's just all been hitting this. Remember when you and I grew up with the food pyramid with all that stuff on it, and we just accepted that because people said that's what you have to eat to stay healthy. We don't know what we have to eat to stay healthy. I mean, nobody really does. It's all been trial and error, whatever's out there to eat. But are there factors that natural factors enhancers that-
+Yeah, I want to see if because we it's just all been hitting this. Remember when you and I grew up with the food pyramid with all that stuff on it, and we just accepted that because people said that's what you have to eat to stay healthy. We don't know what we have to eat to stay healthy. I mean, nobody really does. It's all been trial and error, whatever's out there to eat. But are there factors that natural factors enhancers that can-
 
 [01:41:59] Art Bell:  
-I would think yes, Ed, but
+I would think yes, Ed, but I-
 
 [01:42:01] Edward A. Dames:  
 I would think yes too.
@@ -2275,10 +2287,16 @@ Great. And then for personal, I guess, experiences or personal training or whate
 No, no, no, no. It's all rigorous and disciplined and standardized, and those techniques are. You can download those right now. I've got them on my website. You can see exactly, and you can download the manual, the guide to the Learn RV DVDs, and you'll see how we acquire a target.
 
 [02:05:26] Art Bell:  
-Ed, how about the occasional savant in this area? The natural psychics, the very natural psychics,
+Ed, how about the occasional savant in this area? The-
+
+[02:05:31] Edward A. Dames:  
+Natural psychics.
+
+[02:05:31] Art Bell:  
+The very natural psychics, yes.
 
 [02:05:33] Edward A. Dames:  
-Yes. Well, it was the natural psychics that we used in the Department of Defense to model this and turn it into a teachable skill. So when I teach them, as I mentioned before on past shows, when I teach a natural, then they can produce and for a given period of time, let's say an hour, twice as much detail as someone like me could produce, who is not a natural. I'd have to do twice. I could still solve a problem in an hour, but I would not have as much detail as somebody who's naturally talented.
+Well, it was the natural psychics that we used in the Department of Defense to model this and turn it into a teachable skill. So when I teach them, as I mentioned before on past shows, when I teach a natural, then they can produce and for a given period of time, let's say an hour, twice as much detail as someone like me could produce, who is not a natural. I'd have to do twice. I could still solve a problem in an hour, but I would not have as much detail as somebody who's naturally talented.
 
 [02:06:08] Art Bell:  
 I would suppose that part of your job would be sort of a indescribable attempt or ability to manage gifted people, and that's not an easy job. I mean, to keep them focused and to sort of get into their mind.
@@ -2377,7 +2395,7 @@ Certain that I'm not going to look.
 And for the reasons that you and I are just talking about right now, we're unselling your product.
 
 [02:10:26] Edward A. Dames:  
-That's okay. That's okay. I'd rather go with the truth than the products. You know, of course, my marketing agents are going to go through the roof on that one. But they know who I am. They know what.
+That's okay. That's okay. I'd rather go with the truth than the products. You know, of course, my marketing agents are going to go through the roof on that one. But they know who I am. They know what I'm about.
 
 [02:10:35] Art Bell:  
 On the other hand, lottery numbers are good.
