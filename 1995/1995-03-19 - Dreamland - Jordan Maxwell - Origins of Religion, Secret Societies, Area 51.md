@@ -204,10 +204,10 @@ Well, I think it was because the mystery schools of the ancient world were desig
 
 There were priesthoods, and those priesthoods were the holders of wisdom and knowledge. And that kind of wisdom was not given to the common people. And I believe, and I was able to deduce that from hearing the kind of conversation, that that was still going on today, that there is much knowledge that is readily available to those who are in a position to obtain it, but that there is much that has been hidden from us, and I don't think that that is, that that is in keeping with the American system, where certain societies and groups would keep knowledge from the people.
 
-And consequently, I decided to, on my own, try to get to the bottom of where all of this stuff you might say comes from. Where did all of these religious concepts and belief systems originate? I'm born in December 28th, so I'm told I'm Capricorn, which is the searcher out to the ends of all things, and that's really true for me because I have always been interested to go to the back and go to the bottom line to see where did things originate? And I'm, I'm-
+And consequently, I decided to, on my own, try to get to the bottom of where all of this stuff you might say comes from. Where did all of these religious concepts and belief systems originate? I'm born in December 28th, so I'm told I'm Capricorn, which is the searcher out to the ends of all things, and that's really true for me because I have always been interested to go to the back and go to the bottom line to see where did things originate? How did we get-
 
 [00:18:49] Art Bell:  
-Still trying to understand, though. Did you hear a conversation when you were young? Did you hear somebody say something that led you to believe there was great- there were great secrets that mankind somehow, or a few of mankind, possessed that we didn't know about?
+And I'm still trying to understand, though. Did you hear a conversation when you were young? Did you hear somebody say something that led you to believe there was great- there were great secrets that mankind somehow, or a few of mankind, possessed that we didn't know about?
 
 [00:19:05] Jordan Maxwell:  
 Yes, and not exactly in those words, but the general tenor of the conversation was that, you know, I remember my mother saying, "Don't repeat these things that you hear, you know, the men talking about."
@@ -312,10 +312,10 @@ Yes, by secret societies, fraternal orders, even those societies which are semi-
 You know, Jordan, let me say something, and maybe you can come back at me in some way. I am not a great believer in conspiracy theory, and if you look at the world today, to imagine that a single entity of any sort, or a single secret society, or even a group of them, are in charge is is to me ludicrous. Because, Jordan, there is so much disorder in the world, and I mean disorder, that it's hard to imagine there's any central control. How do you refute that?
 
 [00:29:59] Jordan Maxwell:  
-Well, I don't. I'm not saying that there is one all-encompassing or or
+Well, I don't. I'm not saying that there is one all-encompassing society.
 
 [00:30:04] Art Bell:  
-Even many.
+Or even many.
 
 [00:30:05] Jordan Maxwell:  
 Well, even many, but I do. If you will recall, Freemasonry, the Grand Lodge Freemasonry, that which we call the Scottish Rite Freemasonry, has a symbol on their lodges, Ordo ab Chao, Order Out of Chaos, and the idea is that with the influence of powerful forces behind the scenes, you can bring order out of the chaos that we see.
@@ -556,7 +556,7 @@ And you- you agree with her.
 Yes.
 
 [00:46:38] Art Bell:  
-In other words, it is not that the symbols of themselves-
+In other words, it is not the- the symbols of themselves-
 
 [00:46:41] Jordan Maxwell:  
 Are not evil.
@@ -567,16 +567,32 @@ Are not evil.
 [00:46:43] Jordan Maxwell:  
 It's how they're used and by who they're used.
 
+[00:46:45] Art Bell:  
+Mm-hmm.
+
+[00:46:45] Jordan Maxwell:  
 And but the point is is that there are societies and organizations and organized societies and some good and some bad. And I'm saying that we know that there are societies which are dedicated to overthrows of governments. We- even the Freemasons will admit that the Illuminati did in fact operate within Freemasonry at a time, and that's even in their own literature.
 
 [00:47:07] Art Bell:  
-All right. East of the Rockies, you're on the air with Jordan Maxwell. Hello. Hello. Hello.
+All right. East of the Rockies, you're on the air with Jordan Maxwell. Hello.
+
+[00:47:11] Caller 2:  
+Hello.
+
+[00:47:12] Art Bell:  
+Hello.
 
 [00:47:14] Caller 2:  
-Did I hit? Do you know who Texe Marrs is?
+Um, do you know who Texe Marrs is?
 
 [00:47:17] Jordan Maxwell:  
-Yes, I do. I don't know that much about him, but I know who you mean.
+Yes, I do.
+
+[00:47:18] Caller 2:  
+And-
+
+[00:47:18] Jordan Maxwell:  
+I don't know that much about him, but I know who you mean.
 
 [00:47:21] Caller 2:  
 But he, basically, he's saying the same thing you are. But the Illuminati is like Satan worshippers.
@@ -759,13 +775,16 @@ Well, I- I couldn't agree more.
 [00:58:31] Art Bell:  
 And I do. I agree too. I mean, it is a nonsensical policy. There's no question about it.
 
-Jordan, we are again at the top of the hour, so we've got to pause here. All right, pause we shall. If you must leave us at this hour, I'm sorry. There is one more hour to go, but it will not be carried by all stations. Hopefully, KDWN, which just picked up the show, will indeed begin carrying the third hour soon. Just wanted to mention that, and we'll be right back in all other time zones. Is the CBC Radio Network.
+Jordan, we are again at the top of the hour, so we've got to pause here. All right, pause we shall. If you must leave us at this hour, I'm sorry. There is one more hour to go, but it will not be carried by all stations. Hopefully, KDWN, which just picked up the show, will indeed begin carrying the third hour soon. Just wanted to mention that, and we'll be right back in all other time zones.
+
+[00:59:12] Ross Mitchell (recording):  
+Is the CBC Radio Network.
 
 [00:59:14] Art Bell:  
 Back now to Jordan Maxwell. Are you there, Jordan?
 
 [00:59:17] Jordan Maxwell:  
-Yes, I am.
+Yes, I am, Art.
 
 [00:59:18] Art Bell:  
 All right.
@@ -860,10 +879,16 @@ I guess is that the extent of it, or is there going to be?
 I think- You, you, you, you just say these things that make no sense.
 
 [01:05:19] Art Bell:  
-All right, caller, like- Wait a minute, hold on, Jordan. Caller. Hold on. Caller, like what?
+All right, caller, like- Wait a minute, hold on, Jordan. Caller, hold on.
+
+[01:05:21] Caller 7 (Renzo):  
+Say, "I believe-"
+
+[01:05:22] Art Bell:  
+Caller, like what?
 
 [01:05:24] Caller 7 (Renzo):  
-Like he says, I believe, I think he has nothing to support this. It's so full of it. Aliens affecting society? How chaos happens? There's too many people here.
+Like he says, "I believe, I think." He has nothing to support this. It's so full of it. Aliens affecting society? How chaos happens? There's too many people here.
 
 [01:05:41] Art Bell:  
 Okay, is that it?
@@ -1020,7 +1045,7 @@ Well, I know, and I'm not attributing anything bad to the Catholic people today,
 How did the Catholic Church get to be as powerful as it is? It got to be that way because history says it was a very despotic and powerful movement in Europe, and if you didn't join, you're dead.
 
 [01:15:54] Art Bell:  
-I didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another 30 minutes. You're listening to Dreamland on the CBC Radio Network.
+I didn't mean to set you off again, Jordan. Stand by. We'll be right back to you for another 30 minutes. You're listening to Dreamland on the CBC Radio Network.
 
 [01:16:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
