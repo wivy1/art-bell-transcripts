@@ -68,13 +68,25 @@ The government.
 Oh well, that's a business. Yeah.
 
 [00:27:44] Caller 1 (Mike):  
-Well, there was a bunch of people, and it was wasn't just one thing. It was, you know, Army, Air Force, and whole lot.
+Well, there was a bunch of people, and it was wasn't just one thing. It was, you know, Army, Air Force, and-
+
+[00:27:51] Art Bell:  
+All right.
+
+[00:27:51] Caller 1 (Mike):  
+Whole lot.
 
 [00:27:52] Art Bell:  
 I think I get the picture. And so, out on coffee breaks, you overheard things.
 
 [00:27:58] Caller 1 (Mike):  
-Well, that's you know, you start talking, you're smoking cigarettes, you know, one thing leads to another, and you know, you're talking.
+Well, that's you know, you start talking, you're smoking cigarettes-
+
+[00:28:02] Art Bell:  
+Mm.
+
+[00:28:02] Caller 1 (Mike):  
+You know, one thing leads to another, and you know, you're talking.
 
 [00:28:06] Art Bell:  
 Yes.

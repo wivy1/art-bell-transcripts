@@ -68,7 +68,7 @@ Well, the final destination of Cassini is Saturn, and its moons, particularly Ti
 But for us, it would be our point of concern, our date of concern. If the slingshot is successful, then bye bye Cassini. We wouldn't have to worry about it again. The big if is, but if it isn't successful, should it re-enter the atmosphere with 72 pounds of plutonium? Karl, what do you imagine will occur?
 
 [00:09:33] Karl Grossman:  
-Well, it isn't even imagination. That what I was working on when Jim called was a new report that is just obtained. It's a safety evaluation report done by the Interagency Nuclear Safety Review Panel. This is a government panel. This is a report to the White House before the launch, July 1997. The launch was in October, and what this was obtained, this document, by Dr. Earl Budin of UCLA. He's a radiology professor.
+Well, it isn't even imagination. Fact, what I was working on when Jim called was a new report that is just obtained. It's a safety evaluation report done by the Interagency Nuclear Safety Review Panel. This is a government panel. This is a report to the White House before the launch, July 1997. The launch was in October, and what this was obtained, this document, by Dr. Earl Budin of UCLA. He's a radiology professor.
 
 [00:10:06] Art Bell:  
 Yes,
@@ -1244,13 +1244,31 @@ Well, she actually remained in the Catholic Church. She started out in the Catho
 Do you reject the people who came back and said they were in hell?
 
 [01:36:25] Jeffrey Long:  
-Yeah, I'm sorry, reject them?
+Yeah, I'm sorry, what was- reject them? Well-
 
 [01:36:28] Art Bell:  
 Yeah, do you reject those stories?
 
 [01:36:30] Jeffrey Long:  
-No, not at all. I think that's not because probably 1% to 2% of people have frightening near-death experiences, and I think that's probably just part of the spectrum of what we're running into with near-death experiences. With regard to the earlier story, all right, this individual stayed in the Catholic Church, just with a more liberal denomination, or if you will.
+No, not at all. I think that-
+
+[01:36:31] Art Bell:  
+Not, not at all.
+
+[01:36:32] Jeffrey Long:  
+Because of tha- probably 1% to 2% of people have frightening near-death experiences, and I think that's probably just part of the spectrum of what we're running into with near-death experiences.
+
+[01:36:41] Art Bell:  
+I-
+
+[01:36:41] Jeffrey Long:  
+With regard to the earlier story-
+
+[01:36:43] Art Bell:  
+All right. Hold on.
+
+[01:36:43] Jeffrey Long:  
+This individual stayed in the Catholic Church, just with a more liberal denomination, or if you will.
 
 [01:36:48] Art Bell:  
 I got you. Hold on. Hold on, Doctor. We'll be right back.
@@ -2936,7 +2954,13 @@ This is Kathy. I'm listening on KFYI Phoenix, Arizona.
 Hi, Kathy.
 
 [02:53:06] Caller 4 (Kathy):  
-Two things. Number one, something just clicked with what you've been saying here. Many years ago, 41 years ago, I had an experience that I am suddenly coming to believe might have been an out-of-body experience, and it had nothing to do with sleep, but it had to do with the fact that I had drunk two shot glasses of whiskey. And the problem that happened then was that all of a sudden they put me down on a bed because I guess I bunked out or something. And when I was lying there on that bed, I could see everyone. I could see people walking around. I could hear voices. I was in another room, and yet everything was in black and white check. I couldn't tell who was who until I spoke? Because everything, the tables, the chairs, the people, everything was in black and white checks.
+Two things. Number one, something just clicked with what you've been saying here. Many years ago, 41 years ago, I had an experience that I am suddenly coming to believe might have been an out-of-body experience, and it had nothing to do with sleep, but it had to do with the fact that I had drunk two shot glasses of whiskey.
+
+[02:53:31] Art Bell:  
+Mm.
+
+[02:53:32] Caller 4 (Kathy):  
+And the problem that happened then was that all of a sudden they put me down on a bed because I guess I bunked out or something. And when I was lying there on that bed, I could see everyone. I could see people walking around. I could hear voices. I was in another room, and yet everything was in black and white check. I couldn't tell who was who until I spoke? Because everything, the tables, the chairs, the people, everything was in black and white checks.
 
 [02:54:07] Art Bell:  
 Okay. Well, actually, you're just describing another chemical, another drug. That's what alcohol is. Is a drug. Doctor Long, could conceivably you imagine that somebody would have some kind of valid experience not associated just with being drunk, but as a result of ingesting alcohol?

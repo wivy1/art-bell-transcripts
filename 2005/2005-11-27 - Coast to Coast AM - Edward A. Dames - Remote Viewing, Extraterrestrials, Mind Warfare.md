@@ -370,13 +370,19 @@ Well, I think that's just common sense.
 Yeah, but could you make that kind of common sense to a general who's in charge of defending?
 
 [00:33:21] Caller 3 (Mark):  
-No, because they like to kill people. That's their, I mean, job. Yeah, of course they're going to want to put weapons in space because hey, what if China gets out of hand? I mean, you know, we got to kill them before they try to touch in our ponds.
+Well, no, because they like to kill people and break things.
+
+[00:33:23] Art Bell:  
+That's their job!
+
+[00:33:24] Caller 3 (Mark):  
+I mean, yeah, of course they're going to want to put weapons in space because hey, what if China gets out of hand? I mean, you know, we got to kill them before they try to cash in all our bonds.
 
 [00:33:33] Art Bell:  
-There is a big one. Forget the aliens. Just with the Chinese, yeah. I mean,
+Well, there's a big one. Forget the aliens. Just with the Chinese, it's-
 
 [00:33:38] Caller 3 (Mark):  
-It's nice to have them for the aliens, but hey, if you know, if we have some more problems in Afghanistan, why send over troops we don't have when we can just hit them with our big gun.
+Yeah, I mean, it's nice to have them for the aliens, but hey, if you know, if we have some more problems in Afghanistan, why send over troops we don't have when we can just hit them with our big gun.
 
 [00:33:47] Art Bell:  
 Having said all that, you're still against it.

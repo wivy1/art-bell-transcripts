@@ -47,7 +47,13 @@ Well, I understand three dimensions because I can see them.
 Right.
 
 [00:08:55] Art Bell:  
-They're here in front of me. I don't. What is the fourth dimension?
+They're here in front of me.
+
+[00:08:56] Wendy Lockwood:  
+Mm-hmm.
+
+[00:08:57] Art Bell:  
+I don't- What is the fourth dimension?
 
 [00:09:00] Wendy Lockwood:  
 The fourth dimension is the plane. Well, you might. This is the way I explain dimensions to my students. You consider that we have molecules in the material cosmos, and as the molecules increase in their speed in their rapidity, they raise an octave, and when they reach a certain octave, they move into another dimension.
@@ -145,8 +151,8 @@ Okay, Atlantis sank 50,000 years ago.
 [00:14:24] Art Bell:  
 50,000 years ago.
 
-[00:14:27] Wendy Lockwood:  
-And when it sank, some of the great beings who were the leaders of Atlantis fled Atlantis in their great cigar ships to Egypt.
+[00:14:26] Wendy Lockwood:  
+Mm-hmm. And when it sank, some of the great beings who were the leaders of Atlantis fled Atlantis in their great cigar ships to Egypt.
 
 [00:14:39] Art Bell:  
 So, in other words, Atlantis was a highly civilized,
@@ -2253,13 +2259,7 @@ Scout's honor. Scout first law of Boy Scout law is the scout is trustworthy. I'm
 Somehow, I feel like Rod Serling ought to be coming on next. You know, I mean, here's a guy out of it's a telephone booth or a couple of telephones on the side of a store, right?
 
 [01:59:53] Caller 13 (Todd):  
-There is, yeah. We're in front of. I think it's the Nada's. It's two phone booths here and right downtown
-
-[02:00:02] Art Bell:  
-Santa Cruz. Seriously?
-
-[02:00:04] Caller 13 (Todd):  
-Yeah, it's dark. Okay, the lights are turned out. There's like four cars here in the parking lot. And I can't believe I found him. As soon as I walked up, he gave me a fidget.
+There is, yeah. We're in front of. I think it's the Nada's. It's two phone booths here and right downtown Santa Cruz. Seriously. Yeah, it's dark. Okay, the lights are turned out. There's like four cars here in the parking lot. And I can't believe I found him. As soon as I walked up, he gave me a fidget.
 
 [02:00:13] Art Bell:  
 He did?
@@ -3576,13 +3576,25 @@ Yep, Dr. Moody.
 Has put together, that seems to be a key, and in all of their traveling, unstress seems to be a secret, an element of it. It could be.
 
 [02:41:45] Mr. Fidget:  
-I've been distributing them for six years, and who it is that has them and what they've done with them, I really don't have any idea. Another fellow just showed up here. Drove 30 miles to come. They're traveling.
+I've been distributing them for six years, and who it is that has them and what they've done with them, I really don't have any idea.
+
+[02:41:52] Caller 21 (Karen):  
+Uh-huh. And another thing-
+
+[02:41:52] Mr. Fidget:  
+Another fellow just showed up here, Art. Drove 30 miles to come.
+
+[02:41:57] Caller 21 (Karen):  
+They're traveling.
+
+[02:41:58] Mr. Fidget:  
+What's your name?
 
 [02:41:58] Art Bell:  
-Yeah, out of fidgets too.
+Yeah, and you're out of fidgets too.
 
-[02:41:59] Mr. Fidget:  
-Terry just showed up after 30 minutes.
+[02:42:00] Mr. Fidget:  
+Perry. Perry just showed up after 30 minutes.
 
 [02:42:02] Art Bell:  
 Hello, Terry. All right, so.
@@ -4230,7 +4242,13 @@ Well, I hope that you don't get in a tussle with the bank people. Anyway.
 Oh well, for MBN.
 
 [03:05:30] Art Bell:  
-Yeah. Well, I mean, in other words, you're going to take something in there, MBN. Well, well, what the hell's MBN? Look, it's your problem.
+Yeah. Well, I mean, in other words, you're going to take something in there, MBN. Well, well, what the hell's MBN?
+
+[03:05:36] Mr. Fidget:  
+Hmm.
+
+[03:05:36] Art Bell:  
+I- Look, it's your problem.
 
 [03:05:37] Mr. Fidget:  
 No, we got a company set up. It's okay.
@@ -4593,10 +4611,10 @@ Seed.
 You know, the plant has many, many, many uses.
 
 [03:14:32] Mr. Fidget:  
-Yeah, I'd like to give a plug for that too. It's maybe the only thing that'll save our planet. It creates much more oxygen per square acre than trees do. You can use it for food and fuel and fiber, and it's an absolute ludicrous heresy that it's illegal, and it's strictly a ploy by the oil companies to keep us using these petroleum products. And I, Art,
+Yeah, I'd like to give a plug for that too. It's maybe the only thing that'll save our planet. It creates much more oxygen per square acre than trees do. You can use it for food and fuel and fiber, and it's an absolute ludicrous heresy that it's illegal, and it's strictly a ploy by the oil companies to keep us using these petroleum products. And I'm- Art-
 
 [03:14:51] Art Bell:  
-Gotta agree with you.
+I've got to agree with you.
 
 [03:14:52] Mr. Fidget:  
 And I, yeah, and I mean, I'm not one to, I don't like to go out on the political limb, you know, I like to kind of keep it safe. But in reality, okay, I want to, and I know you never allow biblical quotes at all, Art, but I want to say Genesis 1:30 says, "I give you every green herb to use as meat," meaning food, fuel, ingestions, and it was used throughout the centuries. And for some reason, some guys back in 1935 thought that they knew better, and I'm really amazed.
@@ -4794,10 +4812,22 @@ Thanks.
 And this is one of the most enjoyable shows. I've been laughing so hard, and he is just so entertaining, and I'm amazed at some of the wisdom, for 29 years old.
 
 [03:19:47] Art Bell:  
-There you are. Thank you very much. Well, you can age quickly when you're bouncing around a lot. East of the Rockies, you're on the air with Mr. Fidget.
+There you are. Thank you very much. Well,
+
+[03:19:50] Mr. Fidget:  
+Thank you, ma'am.
+
+[03:19:50] Art Bell:  
+You can age quickly when you're bouncing around a lot. East of the Rockies, you're on the air with Mr. Fidget.
 
 [03:19:55] Caller 32:  
-Good morning, Art. Good morning, Mr. Fidget. My fantastic show tonight. I love this.
+Good morning, Art, and good morning, Mr. Fidget.
+
+[03:19:58] Mr. Fidget:  
+Good morning.
+
+[03:19:58] Caller 32:  
+Fantastic show tonight. I love this.
 
 [03:19:59] Art Bell:  
 Where are you? Where are you?

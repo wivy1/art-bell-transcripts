@@ -944,7 +944,7 @@ And when I say build, that is almost an overstatement. All you have to do is con
 Yes.
 
 [01:46:02] Peter Davenport:  
-From anything that might be up above, that might penetrate that fan of electromagnet.
+From anything that might be up above, that might penetrate that fan of electromagnetic energy.
 
 [01:46:09] Art Bell:  
 Yes, exactly. Do you have any idea, Peter? What frequencies are in use?

@@ -273,16 +273,28 @@ Solar flare hit.
 I know, but you're still you've got to be able to explain that logic to me.
 
 [00:22:24] Caller 2 (Eric):  
-Well, but before
+Well-
 
 [00:22:25] Art Bell:  
-Hey we can disconnect in two seconds. Well, maybe two seconds isn't enough.
+But before-
+
+[00:22:26] Caller 2 (Eric):  
+Yeah.
+
+[00:22:26] Art Bell:  
+Hey, we can disconnect in two seconds. Well, maybe two seconds isn't enough.
 
 [00:22:30] Caller 2 (Eric):  
-Well, I'm pretty sure Manitoba was tied in there somewhere,
+Well, I'm pretty sure Manitoba was tied in there somewhere, and-
 
 [00:22:33] Art Bell:  
-And in other words, otherwise, power companies in the West would have disconnected, and we would have had power at least here and there.
+In other words, otherwise, power companies
+
+[00:22:37] Caller 2 (Eric):  
+Yeah.
+
+[00:22:37] Art Bell:  
+In the West would have disconnected, and we would have had power at least here and there.
 
 [00:22:43] Caller 2 (Eric):  
 Oh, that's true. I mean, for them, I don't know why they didn't do it or why they didn't have it set to do that. But
@@ -2624,13 +2636,13 @@ And he's been working for the power company for about 23 years, and he also has 
 How do you feel when you listen to power company employees calling up as we had last hour?
 
 [02:18:37] Caller 14 (Sean):  
-Well, it's rather disconcerting. I really don't think there's going to be much of a problem I think it's mostly going to be the problem is going to be known for the hysteria that it creates. But I have to look at what my father has done, and I listen to my father. He's a wise man, and it concerns me quite a bit. What can I do? I know I plan on spending next year. I'm 30 years old. I plan on spending next year up there with him and spend the New Year's with my family, and we'll see what happens as it passes.
+Well, it's rather discerning. I really don't think there's going to be much of a problem myself. I think it's mostly going to be the problem is going to be known for the hysteria that it creates. But I have to look at what my father has done, and I listen to my father. He's a wise man, and it concerns me quite a bit. What can I do? I know I plan on spending next year. I'm 30 years old. I plan on spending next year up there with him and spend the New Year's with my family, and we'll see what happens as it passes.
 
 [02:19:20] Art Bell:  
 Yeah, indeed, we'll all see what happens at once, I guess. You know what I'm going to do? I'm going to continue to try to bring you an array of guests on Y2K, and on all sides of it, not just those who think something is, you know, something evil this way comes, but people on all sides of the question. We've had quite a few, and I'm going to get quite a few more, and I'm open to having just about anybody on. East of the Rockies, you're on the air. Hi.
 
 [02:19:54] Caller 15 (Dave):  
-Hi, this is Dave in Westmoreland.
+Hi, this is Dave in West Des Moines.
 
 [02:19:56] Art Bell:  
 Hello, Dave.

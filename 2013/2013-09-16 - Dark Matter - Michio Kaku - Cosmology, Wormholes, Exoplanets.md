@@ -317,10 +317,22 @@ While we are learning machines, and that's why at Fukushima, we have robots that
 So they're no good. So are people going to lose their lives trying to get Fukushima under control eventually? Is that what it comes to?
 
 [00:55:28] Michio Kaku:  
-I hope it doesn't happen that way. But you know, if they do what the Russians did, they'll order you know hundreds of thousands of people to go in just for a few minutes a piece and turn the screws and open the valves and begin the cleanup operation. You realize they keep dumping cold water on the reactor and it flows out because the loop is not closed. It's an open loop, and until they close the loop, they're going to dump more water and create more radioactive water. The concept.
+I hope it doesn't happen that way. But you know, if they do what the Russians did, they'll order you know hundreds of thousands of people to go in just for a few minutes a piece and turn the screws and open the valves and begin the cleanup operation. You realize they keep dumping cold water on the reactor and it flows out because the loop is not closed.
+
+[00:55:51] Art Bell:  
+I know.
+
+[00:55:51] Michio Kaku:  
+It's an open loop.
+
+[00:55:52] Art Bell:  
+I-
+
+[00:55:53] Michio Kaku:  
+And until they close the loop, they're going to dump more water and create more radioactive water as a consequence.
 
 [00:55:58] Art Bell:  
-All right. What about the fish? What about the sea life? What about the ocean? You're an environmentalist as well as everything else. So how bad is it?
+All right. All right. What about the fish? What about the sea life? What about the ocean? You're an environmentalist as well as everything else. So how bad is it?
 
 [00:56:06] Michio Kaku:  
 Well, that's what we're fearful of. You know, cesium, strontium, and iodine occur in water soluble form, and they will eventually wind up in into the food chain. In fact, even in Tokyo, some housewives bring Geiger counters when they go shopping. There are hotspots,

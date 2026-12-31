@@ -335,10 +335,10 @@ Pun intended. Yeah.
 And so I used to, when I lived in California, I used to do a lot of shark fishing, and so I had some of those big old, you know, reel type fishing poles, and so you know, the first thing I did was empty. Oh, it must have been about oh, it could have been about 1,200 yards of fishing line down there. Because this.
 
 [00:12:27] Art Bell:  
-What did you do? Did you take a rod, or I mean, how did you lower?
+What did you do? Did you take a rod, or I mean, how did you lower-
 
 [00:12:30] Mel Waters:  
-Yeah, the first adventure that I had with this, and this was kind of you know before the obsession began with finding out more about this, is that I basically sent down into the hole from you know just my big you know shark fishing pole,
+Well, yeah, the first adventure that I had with this, and this was kind of you know before the obsession began with finding out more about this, is that I basically sent down into the hole from you know just my big you know shark fishing pole,
 
 [00:12:49] Art Bell:  
 Yeah.

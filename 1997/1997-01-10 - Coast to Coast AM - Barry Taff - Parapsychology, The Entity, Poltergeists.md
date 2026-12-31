@@ -1347,9 +1347,15 @@ Well, I mean, on the more prosaic level, you could say it could be a very elabor
 It's working.
 
 [01:51:07] Barry Taff:  
-It could be that I mean, it could be something as some type of a, I mean, one of my friends who has a chupacabra site up, saying it's a hybridized alien, you know, Earth animal that's going around doing its thing, and again, probably to scare people, or it's some type of you know, cryptozoological creature that we're unfamiliar with, or it's mesomete terrestrial.
+It could be that I mean, it could be something as some type of a, I mean, one of my friends who has a chupacabra site up, said it's a hybridized alien, you know, Earth animal that's going around doing its thing, and again, possibly to scare people, or it's some type of you know, cryptozoological creature that we're unfamiliar with, or it's mesomete terrestrial.
 
-But they did a, I think they did a. There was an article in the LA Times about this, and there was some articles on some, I think, some of the cable channels, and they said a lot of the experiences, in terms of people sighting it, were pretty much explained away when they really researched it. They invested. A lot of people broke down, and they didn't see what they claimed they saw. But there have been legitimate, sober people who did see things
+But they did a, I think they did a. There was an article in the LA Times about this, and there was some
+
+[01:51:35] Art Bell:  
+Oh yes.
+
+[01:51:35] Barry Taff:  
+articles on some, I think, some of the cable channels, and they said a lot of the experiences, in terms of people sighting it, were pretty much explained away when they really researched it. They invested. A lot of people broke down, and they didn't see what they claimed they saw. But there have been legitimate, sober people who did see things
 
 [01:51:52] Art Bell:  
 That's right.
@@ -1618,7 +1624,7 @@ Boston. All right.
 A Kirlian photography camera would be very helpful for your work because it shows the energy, the spirits, and also like as well as for haunted places, you can bring it to slaughterhouses where animals are slaughtered and show spirits, and you can bring it to places where unwanted animals are slaughtered during the time of slaughter and show spirits. And if you bring it to a hospital where someone is going to die soon, and when the flat line gets on the machine and the beep stops, that that signifies death. You can turn the camera on and show the spirit leave the body. Do you plan to try that?
 
 [02:08:49] Barry Taff:  
-Well, I- when I worked at UCLA, there was- we were doing a lot of work with paranormal photography, and I personally, based on the research that's come out, I don't- I think that Kirlian photography is basically corona discharge and what mediates or modulates the image is moisture or the lack of it. So I don't subscribe to the notion that it's a way to monitor nonphysical energies. I mean that's my personal opinion.
+Well, I- when I worked at UCLA, there was- we were doing a lot of work with Kirlian photography, and I personally, based on the research that's come out, I don't- I think that Kirlian photography is basically corona discharge and what mediates or modulates the image is moisture or the lack of it. So I don't subscribe to the notion that it's a way to monitor nonphysical energies. I mean that's my personal opinion.
 
 [02:09:14] Art Bell:  
 So you think that what is picked up by Kirlian photography is what?
@@ -1900,7 +1906,19 @@ Where are you?
 I'm in Denver, Colorado.
 
 [02:18:59] Art Bell:  
-Denver. All right. Thank you very much. Everybody has experienced that, what you called overpressure, but going up and down hills, but not too much just sitting at home.
+Denver. All right.
+
+[02:19:00] Caller 9:  
+Mm-hmm.
+
+[02:19:00] Art Bell:  
+Thank you very much. Everybody has experienced that, what you called overpressure.
+
+[02:19:06] Barry Taff:  
+Mm-hmm.
+
+[02:19:07] Art Bell:  
+But going up and down hills, but not too much just sitting at home.
 
 [02:19:11] Barry Taff:  
 Right.

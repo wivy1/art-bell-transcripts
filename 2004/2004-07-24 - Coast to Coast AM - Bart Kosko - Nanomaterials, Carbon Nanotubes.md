@@ -62,7 +62,13 @@ Day After Tomorrow, and I called in about the storm that I was in when I was on 
 Yes.
 
 [00:29:06] Caller 2:  
-And anyway, I made the comment that in the trough of the wave, the whole ship was swallowed up. In other words, our ship was over three the size of a football field, over 300 feet long, and I climbed up to the metal mast that we had, where we had a conning tower, and I still had to look up at the waves, so I know the waves were at least 150 feet high. And I think if you went back to that ship's history, you could find out more information about it.
+And anyway, I made the comment that in the trough of the wave, the whole ship was swallowed up. In other words, our ship was over three hun- the size of a football field, over-
+
+[00:29:19] Art Bell:  
+Mm.
+
+[00:29:19] Caller 2:  
+300 feet long, and I climbed up to the metal mast that we had, where we had a conning tower, and I still had to look up at the waves, so I know the waves were at least 150 feet high. And I think if you went back to that ship's history, you could find out more information about it.
 
 [00:29:41] Art Bell:  
 Well, apparently this discovery, sir, by the ESA satellites, first of all, is indisputable. Second of all, it now probably accounts for the majority of losses of these large super tankers and ships at sea. Why is it thought to be myth? Well, because once a 100-foot wave has consumed a ship, there are none to tell the tale. That's one. Another is if there are any witnesses at all to this kind of incredible event, I'm sure they're regarded like people who tell ghost stories and other things that are sort of relegated to the category of myth. But this is not myth. First-time caller line, you're on the air. Hi. Hello.
@@ -740,7 +746,7 @@ It's that good old time religion. And you know, religion, love it or hate it, ha
 I had a manager of a radio station I worked for in Las Vegas, a wild lady. She used to say, "Life begins with 'Hiya, babe,' with a twinkle in the eye." Yeah, but so all of that is going to clash, and how do you see that clash going right now-the religious faith versus scientific? I guess for us, stagnation in some areas, eh?
 
 [01:19:41] Bart Kosko:  
-I think it's very bad, Art. I mean, when Congress is going out of its way to ban all types of cloning, and now there's some argument about that. Some not wanting to go that far. It's passed the House. It's right now sitting in the Senate. It's likely to pass now, maybe not before the presidential election. But both the Democrats and Republicans, I think, are terrified to oppose this again because we're a very religious country, and for whatever reason, our religion says something about who created what, when, and that's tied into stem cells. And even, you know, Mrs. Reagan has come out now in favor of stem cell research in direct opposition to President Bush.
+I think it's very bad, Art. I mean, when Congress is going out of its way to ban all types of cloning, and now there's some argument about that. Some not willing to go that far. It's passed the House. It's right now sitting in the Senate. It's likely to pass now, maybe not before the presidential election. But both the Democrats and Republicans, I think, are terrified to oppose this again because we're a very religious country, and for whatever reason, our religion says something about who created what, when, and that's tied into stem cells. And even, you know, Mrs. Reagan has come out now in favor of stem cell research in direct opposition to President Bush.
 
 [01:20:18] Art Bell:  
 Yes, I'm well aware. I'm well aware. Do you think that President Bush will give on this issue or not a chance?

@@ -524,7 +524,7 @@ Really?
 And mirroring in many ways the early chupacabra reports. So I have used the collective name mystery kangaroos or phantom kangaroos because that's what the witnesses were calling them.
 
 [00:35:07] Art Bell:  
-Is that what you call it, chupacabra, or do you?
+Is that what you call it, chupacabra, or do you delineate it?
 
 [00:35:10] Loren Coleman:  
 No, I think chupacabras are something entirely else. You know, chupacabras are chupacabras, but I think that there's a merging line between some of these things that people are calling kangaroos, which I think may be more primate related. And my book that's coming out in a whole year and a half, which is already written and with the publisher, but sometimes publishers sit on books.
@@ -1573,7 +1573,13 @@ You're sure of all this?
 Absolutely.
 
 [01:37:58] Art Bell:  
-It wasn't the imagination of a 10-year-old who had been locked up.
+It wasn't the imagination of a-
+
+[01:37:59] Caller 12 (Martha):  
+No.
+
+[01:38:00] Art Bell:  
+10-year-old who had been locked up.
 
 [01:38:01] Caller 12 (Martha):  
 Absolutely no, absolutely not. My son thinks that too. And I also have something I want to say to Linda Moulton Howe about how this silver thing is made.

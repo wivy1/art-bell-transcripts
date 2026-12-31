@@ -671,7 +671,13 @@ We're looking at something backed by an official letter from the second in comma
 All right, Richard, incredible news. I guess tomorrow will tell. I hope it'll tell.
 
 [00:37:16] Richard C. Hoagland:  
-Well, it will tell us something. Peter has promised to get up at the crack of dawn, go to his public defender's office, and make his calls to Washington at 7 a.m. So that we will have some confirmation by a person to a person of what's going to happen before the you know what hits the you know what?
+Well, it will tell us something.
+
+[00:37:18] Art Bell:  
+If they say-
+
+[00:37:18] Richard C. Hoagland:  
+And Peter has promised to get up at the crack of dawn, go to his public defender's office, and make his calls to Washington at 7 a.m. So that we will have some confirmation by a person to a person of what's going to happen before the you know what hits the you know what?
 
 [00:37:33] Art Bell:  
 Yeah, you would think they would let FACETS, the instigator of all this, know a little ahead of time, wouldn't you?

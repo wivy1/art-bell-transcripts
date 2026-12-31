@@ -1993,7 +1993,13 @@ Mm-hmm.
 How do you react to that?
 
 [02:25:03] Edgar Mitchell:  
-Well, this was-I grew up in a fundamentalist tradition. I tell the story in my book about my mother, who was healed amazingly in one of these powerful things, healing moments, very much the way Jesus is supposed to have healed people. Only the interesting part was this fellow was a Buddhist shaman, and he did a pretty marvelous job of healing my mother. And she subsequently started thinking about it. What did she write this in the book, by the way?
+Well, this was-I grew up in a fundamentalist tradition. I tell the story in my book about my mother, who was healed amazingly in one of these powerful things, healing moments, very much the way Jesus is supposed to have healed people. Only the interesting part was this fellow was a Buddhist shaman, and he did a pretty marvelous job of healing my mother. And she subsequently started thinking about it.
+
+[02:25:36] Art Bell:  
+What di-
+
+[02:25:36] Edgar Mitchell:  
+And I describe this in the book, by the way.
 
 [02:25:37] Art Bell:  
 What did she suffer?

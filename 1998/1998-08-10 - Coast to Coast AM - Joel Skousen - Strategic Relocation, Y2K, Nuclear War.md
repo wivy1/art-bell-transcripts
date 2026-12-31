@@ -110,10 +110,10 @@ They don't make them anymore?
 No. Obviously, you know, everybody's going to computerize switches. So for backup, they go to multiple computerized switches rather than having any manual capability. Aye, aye, aye. And so it looks as if you look at that evidence right on its face, you say, Oh, there's no chance then Gary North is right. It's going to go down. And I said, But wait a minute. Let's suppose that you don't have anything but those automatic switches in there, and they go down, and people are freezing to death, and you've got to get them back on. What can you do? And he thought for a minute. He says, "Well, we can open up the switch box and actuate them manually." I said, "Well, explain to me how you do that." He says, "Well, every computerized switch has a manual solenoid relay in there, right? And every technician in the world knows how to put a screwdriver to that thing and actuate it manually. And may void the warranty, but if somebody wants us to do it, and someone absolves us of liability, we can get that power back on."
 
 [00:11:02] Art Bell:  
-Well, if a community's out of power, to hell with the warranty. See, that's the key.
+Well, if a community's out of power, to hell with the warranty. Who cares?
 
-[00:11:08] Joel Skousen:  
-What I'm saying, Art, is that there are workarounds, but most of these Y2K problems have to do with safety software, with maintenance software, with regulatory software, and it's all tied in with liability and government regulation. And all the bureaucrats in the power industry and the railroads are paralyzed by the regulatory fever that compounds everything. And when push comes to shove, I think because I think the establishment in government has decided that they don't want Y2K to destabilize their power base, they're pouring out all the stops now, showing signs of pulling out all the stops to get this thing fixed.
+[00:11:07] Joel Skousen:  
+See, that's the key. What I'm saying, Art, is that there are workarounds, but most of these Y2K problems have to do with safety software, with maintenance software, with regulatory software, and it's all tied in with liability and government regulation. And all the bureaucrats in the power industry and the railroads are paralyzed by the regulatory fever that compounds everything. And when push comes to shove, I think because I think the establishment in government has decided that they don't want Y2K to destabilize their power base, they're pouring out all the stops now, showing signs of pulling out all the stops to get this thing fixed.
 
 [00:11:49] Art Bell:  
 Well, you know, when I had Gary North on, a lot of people went, "Boy, what a bunch of scary BS!" But now suddenly, boy, there's been programs on it. C-SPAN has done a big program on it. Suddenly, everybody's on Y2K, and frankly, a lot of people are agreeing with Gary North. Now, you're partially disagreeing with him. In what areas do you agree with him? What do you think is going to happen on that horrid little day?
@@ -1721,7 +1721,7 @@ In other words, Rodney King's, why can't we all just get along? Joel, how do you
 Well, really, that's shared by most people, and that's why there is a desire for people not to impose. Most people just want to be left alone. But you see, what we have to understand, and what our friend from Canada has to understand, Canada, your own government there is imposing an international agenda not only upon your own people, but also willing to participate to impose that international agenda on the rest of the world. Canada is at the forefront of being yes men to the new world order.
 
 [02:05:32] Caller 13 (Stacey):  
-Well, I will be saying yes man when you all come up to take our water in a few years, but that's another story.
+Well, I won't be saying yes man when you all come up to take our water in a few years, but that's another story.
 
 [02:05:38] Joel Skousen:  
 But it isn't, you know, there isn't any maliciousness of America towards Canada or Canada towards America, but there is a maliciousness of certain government leaders, and that's what I'm talking about, to take away your national sovereignty and my national sovereignty, so that we have nothing to say about whose water is what. It will be controlled by international organizations and courts.

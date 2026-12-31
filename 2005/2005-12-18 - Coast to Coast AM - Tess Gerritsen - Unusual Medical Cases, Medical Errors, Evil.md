@@ -1783,7 +1783,7 @@ And I'm a retired physics teacher and also a radio ham operator. I understand yo
 Yes.
 
 [02:03:47] Caller 7 (Chuck):  
-The thing I wanted to bring up was your doctor friend there wasn't quite sure about a creator, and some time ago I got thinking about Einstein's law, which says that a small amount of mass times the speed of light squared is a tremendous amount of energy, and of course 60 years ago, as you know, we took a small amount of energy or mass, whether converted it to energy and destroyed two cities in Japan. So when you realize that light is a big part of this equation, and your radio, which we're not talking on, in your ham radio and my ham radio is made up of three fields, which you probably know, they are the electric field, the magnetic field, and a gravitational field.
+The thing I wanted to bring up was your doctor friend there wasn't quite sure about a creator, and some time ago I got thinking about Einstein's law, which says that a small amount of mass times the speed of light squared is a tremendous amount of energy, and of course 60 years ago, as you know, we took a small amount of energy or mass, rather, converted it to energy and destroyed two cities in Japan. So when you realize that light is a big part of this equation, and your radio, which we're not talking on, in your ham radio and my ham radio is made up of three fields, which you probably know, they are the electric field, the magnetic field, and a gravitational field.
 
 [02:04:29] Art Bell:  
 Yes, and now your point being because we don't have a lot of time.

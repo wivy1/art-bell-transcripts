@@ -206,7 +206,7 @@ Okay, and this doesn't mean you can do them at will or every time you want it, b
 Okay.
 
 [00:14:42] Charles T. Tart:  
-You ask somebody, "Tell me what the stack of cards will be like after I shuffle it fifty times." You precognition-you're predicting the future.
+You ask somebody, "Tell me what this deck of cards will be like after I shuffle it fifty times." You precognition-you're predicting the future.
 
 [00:14:50] Art Bell:  
 Right.

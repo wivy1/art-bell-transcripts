@@ -1210,10 +1210,10 @@ Well,
 But then you have some other questions.
 
 [03:11:34] Caller 5:  
-Well, here's why I ask. Up until last summer, I never tried any sort of mind altering drug. But at that point, I tried marijuana for the first time. My experiences seemed to be quite different than what everyone else, you know, typically told me about, and I found that very odd. Then, you know, I listened to your first interview you had back last year with Art, and a lot, although not completely, but a lot of the elements you spoke about seems frighteningly familiar. Like you spoke about, like glistening orbs. Or all right, the art caller to kind of the jace.
+Well, here's why I ask. Up until last summer, I never tried any sort of mind altering drug. But at that point, I tried marijuana for the first time. My experiences seemed to be quite different than what everyone else, you know, typically told me about, and I found that very odd. Then, you know, I listened to your first interview you had back last year with Art, and a lot, although not completely, but a lot of the elements you spoke about seems frighteningly familiar. Like you spoke about, like glistening orbs. Or-
 
-[03:12:20] Art Bell:  
-Is that what you experienced or not?
+[03:12:18] Art Bell:  
+All right, caller, to kind of the jace. Is that what you experienced or not?
 
 [03:12:23] Caller 5:  
 Yeah, that's one of them. Also, the experience of going to another place.

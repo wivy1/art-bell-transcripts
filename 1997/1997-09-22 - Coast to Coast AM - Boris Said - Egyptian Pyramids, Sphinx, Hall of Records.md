@@ -518,10 +518,10 @@ And it shows this immense. Is that the well?
 No.
 
 [00:59:08] Art Bell:  
-I mean, it's an immense cavern.
+I mean, it's an immense cavern of some kind.
 
 [00:59:10] Boris Said:  
-So what we did at the time, in order to basically conceal the location, because everything was all secret. You know, we were sworn to all the secrecy.
+No, what we did at the time, in order to basically conceal the location, because everything was all secret. You know, we were sworn to all the secrecy.
 
 [00:59:20] Art Bell:  
 Sure.
@@ -632,10 +632,16 @@ Now, when we got to the bottom, there was quite a lot of ground. There was a lot
 Yes.
 
 [01:05:55] Boris Said:  
-So when I got back, I said to Doctor Schor, "Look, I think we should take the radar down there and see what's down there." And this now we're at the end of 1996, at the end of the November expedition. And this is where the whole thing started to come apart. Now,
+So when I got back, I said to Doctor Schor, "Look, I think we should take the radar down there and see what's down there." And this now we're at the end of 1996, at the end of the November expedition. And this is where the whole thing started to come apart. Now, again-
 
-[01:06:15] Art Bell:  
-Well, all right, but if I might, let's finish up with the photographs. There is now a third photograph of several gentlemen. One with a laptop computer, but you're in this.
+[01:06:16] Art Bell:  
+All right. Well, all right, but if I might, let's finish up with the photographs. There is-
+
+[01:06:20] Boris Said:  
+Okay.
+
+[01:06:21] Art Bell:  
+Now a third photograph of several gentlemen. One with a laptop computer, but you're in this.
 
 [01:06:28] Boris Said:  
 That's Tom Dobecki. That's our seismic expert.
@@ -1241,7 +1247,7 @@ And Zahi was quite receptive to that idea.
 All right.
 
 [01:56:25] Boris Said:  
-Now you know if I come out to Nevada and I'm a delegation from the sovereign nation of Turkey, for instance, and I walk in and say I'm going to dig here and you guys just stand back out of the way, you know. I think we find it ours. I wonder how it would be received.
+Now you know if I come out to Nevada and I'm a delegation from the sovereign nation of Turkey, for instance, and I walk in and say I'm going to dig here and you guys just stand back out of the way, you know. Anything we find is ours. I wonder how it would be received.
 
 [01:56:42] Art Bell:  
 Not real well.
@@ -1346,10 +1352,16 @@ Yes.
 And that that is my business, and you know we'll be able to incorporate video and audio. Ironically, I've been building a 3D multi-user virtual reality model of Giza, and it'll be interesting. We'll be able to have people, you know, explore, walk up, meet each other, and discuss the issues together, you know, simultaneously.
 
 [02:04:55] Boris Said:  
-Well, it's an area I know nothing about.
+Well, it's an area I know nothing about. I'm sorry, I didn't get your name.
 
 [02:04:58] Caller 2:  
-Well, I'll introduce you to perhaps, and we'll get going with that. Okay, just a brief sarcophagus story, perhaps. When I was 15, I went to Israel, and when I was there, we played a game of hide and seek. They sent me down into this deep cave in this coastal city. Lo and behold, I found myself surrounded by these sterling white sarcophagi, and I climbed into one, and strangely enough, it seemed to be a perfect fit, and after a few moments, I seemed to slip into some kind of altered state of consciousness that I came out of several minutes later when they came and found me. But you know that story that you told about the you know the sarcophagus and laying inside of it, you know, definitely rings true, and I think there's something you know very solid about that, and I think people can maybe look for those sorts of experiences in their own lives and see what they get out of that. But I certainly hope you know we can correspond, and you know any video and other audio that we do you do have, we can send that out streaming over the internet, and you know we'll be able to get it in front of a lot of people, and maybe we'll you know we won't spam, but we'll maybe target some senators and some people that you'd like to get it in front of.
+Well, I'll introduce you to it perhaps, and we'll get going with that.
+
+[02:05:02] Boris Said:  
+Okay.
+
+[02:05:03] Caller 2:  
+Just a brief sarcophagus story, perhaps. When I was 15, I went to Israel, and when I was there, we played a game of hide and seek. They sent me down into this deep cave in this coastal city. Lo and behold, I found myself surrounded by these sterling white sarcophagi, and I climbed into one, and strangely enough, it seemed to be a perfect fit, and after a few moments, I seemed to slip into some kind of altered state of consciousness that I came out of several minutes later when they came and found me. But you know that story that you told about the you know the sarcophagus and laying inside of it, you know, definitely rings true, and I think there's something you know very solid about that, and I think people can maybe look for those sorts of experiences in their own lives and see what they get out of that. But I certainly hope you know we can correspond, and you know any video and other audio that we do you do have, we can send that out streaming over the internet, and you know we'll be able to get it in front of a lot of people, and maybe we'll you know we won't spam, but we'll maybe target some senators and some people that you'd like to get it in front of.
 
 [02:06:10] Boris Said:  
 Fantastic. Now, did you get my address? Can you send me the information and then

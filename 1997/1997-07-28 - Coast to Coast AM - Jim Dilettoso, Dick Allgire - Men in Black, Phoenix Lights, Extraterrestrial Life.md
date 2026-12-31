@@ -1526,7 +1526,7 @@ Okay, I'm calling from St. Louis, Missouri.
 Yes, sir.
 
 [01:19:26] Caller 25 (Johnny):  
-They don't carry your show out here very often. I have to pick it up out of San Antonio, Texas, Alpha, some kind of skip that rolls.
+They don't carry your show out here very often. I have to pick it up out of San Antonio, Texas, off of some kind of skip that rolls.
 
 [01:19:32] Art Bell:  
 Well, that's one way to get it.

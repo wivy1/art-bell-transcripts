@@ -437,7 +437,7 @@ Northern California, just south of Mount Shasta. At 9:30, I was looking up outsi
 Pretty big.
 
 [00:30:54] Peter Davenport:  
-Probably about 6 to 8 diameters of a full moon. So the cluster was smeared out across the sky.
+Probably about 6 to 8 diameters of a full moon. So the cluster was smeared out across the sky, according to that individual.
 
 [00:31:01] Art Bell:  
 Ooh, that's well, that's big.

@@ -173,7 +173,19 @@ That's right.
 Now you're saying HAARP can do that without a nuclear detonation.
 
 [00:35:18] Nicholas J. Begich:  
-That's right, and it's spoken to right in the patents. The beauty of it, from a military perspective, is you don't have the radioactive fallout. But from a practical standpoint, and people remember these reports, you know, numbers of years ago, where they were saying, you know, one thermal nuclear blast above the United States just would knock out all our communications and then find electronic equipment, and making you know the nuclear war just sort of end on us. And you know, this technology advances that whole idea much, much further. Now, granted, this particular HAARP transmitter at its current stage couldn't do it over a very, very large area, like was envisioned in those early reports of thermonuclear detonation. But where they're headed with this technology, what our information shows, and it's not just ours; we just collected it. It's their records. It's their it's their statement, and it shows that the power levels that they desire this system to go up to at some juncture is 100 billion watts of effective radiated power.
+That's right, and it's spoken to right in the patents. The beauty of it, from a military perspective, is you don't have the radioactive fallout. But from a practical standpoint, and people remember these reports, you know, numbers of years ago, where they were saying, you know, one thermal nuclear blast above the United States just-
+
+[00:35:36] Art Bell:  
+Right.
+
+[00:35:36] Nicholas J. Begich:  
+Would knock out all our communications and then-
+
+[00:35:39] Art Bell:  
+Precisely.
+
+[00:35:39] Nicholas J. Begich:  
+Fine electronic equipment, and making you know the nuclear war just sort of end on us. And you know, this technology advances that whole idea much, much further. Now, granted, this particular HAARP transmitter at its current stage couldn't do it over a very, very large area, like was envisioned in those early reports of thermonuclear detonation. But where they're headed with this technology, what our information shows, and it's not just ours; we just collected it. It's their records. It's their it's their statement, and it shows that the power levels that they desire this system to go up to at some juncture is 100 billion watts of effective radiated power.
 
 [00:36:20] Art Bell:  
 100 billion watts.

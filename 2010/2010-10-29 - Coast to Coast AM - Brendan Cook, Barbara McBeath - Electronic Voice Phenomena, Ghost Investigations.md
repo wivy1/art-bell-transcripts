@@ -1730,8 +1730,8 @@ Ghostpix, P-I-X, dot com. That's easy. And up there you have recordings that can
 [02:01:40] Brendan Cook:  
 Yeah, actually a decade. In fact, I'm glad you brought that up. I just now updated the site with the audio played from tonight, so that's on the homepage right now.
 
-[02:01:53] Art Bell:  
-Okay. All right. There will be questions, and here they come. Let's go first to Pennsylvania, Lynn in Pennsylvania. You're on the air with the GIS. Good morning.
+[02:01:52] Art Bell:  
+Mm-hmm. Okay. All right. There will be questions, and here they come. Let's go first to Pennsylvania, Lynn in Pennsylvania. You're on the air with the GIS. Good morning.
 
 [02:02:04] Caller 1 (Lynn):  
 Hi, Art. How are you?
@@ -2102,8 +2102,8 @@ And I would listen to it with headphones because a lot of times the voice is so 
 [02:21:47] Brendan Cook:  
 Right, and that goes back to what I was saying earlier that these clips that we're playing on the show tonight. I mean, they're almost kind of spoiling you in a way. You're listening for clips that are that loud. That's not the case. I mean, most of the time they are very whispery and quiet and in the background, and you know they're normally not this loud at all.
 
-[02:22:09] Art Bell:  
-Okay, go try it yourself, folks. That's my advice.
+[02:22:08] Art Bell:  
+Mm-hmm. Okay, go try it yourself, folks. That's my advice.
 
 [02:22:12] Barbara McBeath:  
 And invite them to talk with you. You know, just we found that the majority of times when we get EVP, they it's when we are talking among each other or with the homeowner, or very rarely do we get a voice when there is nobody talking.

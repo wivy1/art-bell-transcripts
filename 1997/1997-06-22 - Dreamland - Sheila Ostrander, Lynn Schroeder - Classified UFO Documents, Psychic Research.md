@@ -98,7 +98,13 @@ All right. There are so many areas for us to touch on. I want to ask you a littl
 Well, here's where the most exciting stuff and some of the most explosive material has been uncovered, thanks to the collapse of the Soviet regime. The KGB files are now starting filter out, and we've got access to quite a number of these reports, and it's just it's a knockout. First of all, as early as 1989, the Russians reported that aliens had actually landed in the Russian city of Voronezh. That seven UFOs landed almost simultaneously. One right downtown, and a UFOnaut came out of the UFO and walked around downtown in the city, and then went back into the vehicle, and then flew off again. Well, the whole city was in a state of just total panic. It went on for about 10 days, and it was like War of the Worlds, Oscar Orson Welles show. I mean, the people were just absolutely terrified. So then they brought in top level scientists from all over the country, whole teams, to start investigating and trying to find out what was going on. And they brought the geologists, they brought everybody, and they compiled one really fascinating report on exactly what was happening here.
 
 [00:07:08] Art Bell:  
-No, I admit that's a gigantic event. A UFO lands, creatures get out and walk around the town. There have got to be photographs.
+Now wait a minute, that's a gigantic event. A UFO lands,
+
+[00:07:11] Sheila Ostrander:  
+It certainly is.
+
+[00:07:12] Art Bell:  
+creatures get out and walk around the town. There have got to be photographs.
 
 [00:07:16] Lynn Schroeder:  
 Well, I don't know, but it was on the front page of the New York Times. Strangely enough, they picked up a TASS official report of this, so it went out over the news wires. But pretty much everybody seemed to ignore it over here.

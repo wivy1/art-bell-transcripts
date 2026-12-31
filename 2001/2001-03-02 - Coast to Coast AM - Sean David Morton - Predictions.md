@@ -1487,10 +1487,22 @@ So it is said.
 And well, you know, he was locked up in prison. The government confiscated his equipment, and they've had possession of it ever since. I'm wondering if they've been experimenting with it all this time, and it got out of their control. They lost control of it somewhere in the '70s or so, and they're desperately trying to reestablish control over a system that they were experimenting with this thing for so long, and now they're trying desperately to undo what they've done.
 
 [02:19:40] Art Bell:  
-Now there is an interesting that's an interesting theory actually, because there's not much. You just can't close your eyes and imagine a reason why they'd screw with our weather to this degree.
+Now there is an interesting-
+
+[02:19:40] Caller 2 (Christopher):  
+And they're making it worse.
+
+[02:19:42] Art Bell:  
+That's an interesting theory actually, because there's not much. You just can't close your eyes and imagine a reason why they'd screw with our weather to this degree.
 
 [02:19:51] Sean David Morton:  
-Well, that's actually a better theory than you might think, because now we've got we've gone through El Niño and La Niña, and now we're moving into the you know the phase they're calling La Nada, which is actually a rebalancing of the weather and energy patterns. Even though I know with these severe storms and the you know the savage things that are going on, but at the same time later on this year I you know the whole hurricane season seems to even out. So you know we've got all these storms and tornadoes, but we don't have the hurricanes that I see we having. And he's right; there may be a possibility that there's that you have to overcompensate to rebalance something because it does seem as though, you know, at least for the end of this year, the weather patterns begin to rebalance themselves.
+Well, that's actually-
+
+[02:19:51] Art Bell:  
+You know.
+
+[02:19:52] Sean David Morton:  
+That's actually a better theory than you might think, because now we've got we've gone through El Niño and La Niña, and now we're moving into the you know the phase they're calling La Nada, which is actually a rebalancing of the weather and energy patterns. Even though I know with these severe storms and the you know the savage things that are going on, but at the same time later on this year I you know the whole hurricane season seems to even out. So you know we've got all these storms and tornadoes, but we don't have the hurricanes that I see we having. And he's right; there may be a possibility that there's that you have to overcompensate to rebalance something because it does seem as though, you know, at least for the end of this year, the weather patterns begin to rebalance themselves.
 
 [02:20:33] Art Bell:  
 All right, caller.

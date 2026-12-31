@@ -297,7 +297,13 @@ And what you got to do is simply follow the dots and don't jump to conclusions. 
 Well, then you've also got to imagine the possibility that you're calling out exactly where this is going to occur, assuming that you're correct, could cause alternative plans to be put in place, and then it might not happen.
 
 [00:17:32] Richard C. Hoagland:  
-That's exactly the possibility, and that's the risk that we run. But look at this: we know the New River shed thing has been going on for a year and a half. They let the guy out of jail, but they're not going to talk to him until January. They have confiscated his property. He can't get in, but he's out now, on the loose. They won't talk to him until January. It's the longest occupation by the feds of any compound privately seized in the history of this republic. What are they looking for?
+That's exactly the possibility.
+
+[00:17:33] Art Bell:  
+Sure.
+
+[00:17:33] Richard C. Hoagland:  
+And that's the risk that we run. But look at this: we know the New River shed thing has been going on for a year and a half. They let the guy out of jail, but they're not going to talk to him until January. They have confiscated his property. He can't get in, but he's out now, on the loose. They won't talk to him until January. It's the longest occupation by the feds of any compound privately seized in the history of this republic. What are they looking for?
 
 [00:18:01] Art Bell:  
 I want to know too. And Monday night, I will have an hour available at the beginning of the program. It's going to be a big program Monday. But trust me, Richard, if something happens, you'll be here. Route 17, right?

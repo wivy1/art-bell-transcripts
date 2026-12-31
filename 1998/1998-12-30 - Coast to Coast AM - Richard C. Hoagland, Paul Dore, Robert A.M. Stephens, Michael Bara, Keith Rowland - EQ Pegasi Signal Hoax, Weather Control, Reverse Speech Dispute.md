@@ -674,7 +674,7 @@ And Richard, Richard, do you acknowledge that Paul Dore may not be the hoaxer as
 Absolutely. My whole point is that when we're dealing in this electronic virtual reality nonsense, nobody can be sure of anything anymore unless you sit down face to face.
 
 [00:27:52] Art Bell:  
-All right. I think, Paul, one second. That Richard's contention was, although he did say at one point that he was certain that you were the hoaxer, and that you should sue him if that's untrue. So both of you have made definitive statements that you have now backed away from. Richard says, "Well, maybe you're not the hoaxer," and Paul, you're now saying, "Richard may not be the hoaxer."
+All right. I think, Paul, one second. That Richard's contention was, although he did say at one point that he was certain that you were the hoaxer, and that you should sue him if that's untrue. So both of you have made definitive statements that you have now backed away from. Richard says, "Well, maybe you're not the hoaxer," and Paul, you're now saying, "Richard may not be the hoaxer." And I think-
 
 [00:28:18] Paul Dore:  
 Yeah, I don't believe he's the hoaxer, but I believe he's been in contact with the hoaxer, as I stated. The hoaxer, as I've said, who the hoaxer was, has got an email on his website says that is why I stated December the seventh. Now Richard has not answered.
@@ -1831,14 +1831,14 @@ Keith is too burdened. He's running two ships simultaneously. Let's make Mike Ba
 [01:10:56] Art Bell:  
 Okay, it doesn't matter who does it.
 
-[01:10:57] Richard C. Hoagland:  
+[01:10:57] Paul Dore:  
 Well, no one.
 
 [01:10:58] Art Bell:  
-I don't want to do it on the air.
+I don't want to do it on the air, obviously.
 
 [01:11:00] Paul Dore:  
-Obviously, I want an email address for Richard so I can send it direct. I don't want to go through second parties.
+I want an email address for Richard so I can send it direct. I don't want to go through second parties.
 
 [01:11:05] Art Bell:  
 No, that's fair enough. That's fair enough.
@@ -2763,7 +2763,7 @@ Yeah, I'm here.
 Hi, Michael. Have you been listening to all this?
 
 [01:58:23] Michael Bara:  
-Yeah, I have, and I have several thoughts.
+Yeah, I have, and I have several thoughts. The first of which-
 
 [01:58:26] Richard C. Hoagland:  
 Mike, before you get to that,
@@ -2772,7 +2772,7 @@ Mike, before you get to that,
 No, no, no. I'd really love to hear what he has to say.
 
 [01:58:29] Richard C. Hoagland:  
-No, but I'd like to have to give Michael a proper setup.
+No, but I'd like to give Michael a proper setup.
 
 [01:58:31] Art Bell:  
 Okay, who is Michael Bara?
