@@ -593,7 +593,25 @@ Same as one I saw.
 Yeah, you saw one similar to that, then?
 
 [01:03:17] Art Bell:  
-Oh, yes, indeed. And I would describe it as defying gravity. Flight requires a speed that would sustain something of that size in the air, right? You know, with enough air going over it. Right, the airlifter on the wing, 30 miles an hour or so. And anyway, Jim, listen, I want to thank you for the report.
+Oh, yes, indeed. And I would describe it as defying gravity. Flight requires a speed that would sustain something of that size in the air.
+
+[01:03:27] Caller 10 (Jim):  
+Right.
+
+[01:03:27] Art Bell:  
+You know, with enough air going over it.
+
+[01:03:28] Caller 10 (Jim):  
+Right, some air lift around the wings.
+
+[01:03:29] Art Bell:  
+This thing was floa- About 30 miles an hour or so. And-
+
+[01:03:31] Caller 10 (Jim):  
+Yeah.
+
+[01:03:32] Art Bell:  
+Anyway, Jim, listen, I want to thank you for the report.
 
 [01:03:35] Caller 10 (Jim):  
 Oh, you bet.

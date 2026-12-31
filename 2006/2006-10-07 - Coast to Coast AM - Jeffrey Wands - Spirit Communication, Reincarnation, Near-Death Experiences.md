@@ -218,7 +218,7 @@ I'm sorry.
 That's all right. I was just going to add that the rotten, rotten, stinking letter that somebody wrote that Filipino hate letter, of course, has made things a little difficult for me here. They tend to murder journalists a lot over here, and so it's a little uncomfortable from that perspective. Otherwise, I love it here.
 
 [00:26:30] Caller 4:  
-But what I was going to try, I was really worried about once you know they've got the family coming, the baby. That want to be more swayed towards more moving back to America now after this.
+But what I was going to try, I was really worried about once you know they've got the family coming, the baby. That- wouldn't it be more swayed towards more moving back to America now, after this?
 
 [00:26:41] Art Bell:  
 I don't know. It's a consideration. It's on the table. It's something I'm thinking about, and we shall see. You know, who knows what the future holds? I've had a strange life, full of many ups and downs, and mountains and valleys, and it's been a wild one. That's all I can say.

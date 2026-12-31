@@ -2788,7 +2788,7 @@ Did you ever get any fluid samples from Freddy, like a blood or excrement or any
 Yes, we did, and as I explained earlier, I did take that into a medical facility and was told within a day that they had never received it and they had no idea what I was talking about.
 
 [02:03:44] Caller 22:  
-Do you yourself know, by chance? Could you compare it to, like, our blood, or you know, human?
+Do you yourself know, by chance? Could you compare it to, like, our blood, or, you know, human blood, or-
 
 [02:03:52] Jonathan Reed:  
 Very, very. The material that I took was cranial fluid, which is a combination of, if it was a human, it's a combination of water, you know, and also blood, and that's what it looked like to me. Now the color was a little bit lighter than the color of human blood, a little bit more transparent, but very similar. So I believe that it had an oxygen-based blood.
@@ -2916,8 +2916,8 @@ That's the way to do it. All right.
 [02:07:13] Caller 24 (Larry):  
 I have a couple of questions. One for Mister Raith and a couple for Doctor Reed. Mister Raith, what was your prior relationship with Doctor Reed, and what do you do for living?
 
-[02:07:26] Robert Raith:  
-Right now, I'm mainly just doing this. I'm writing, working with other people, and I want to be working on some other cases involving other things. As far as prior, I didn't know Jonathan prior to any of this. He called me. He contacted me.
+[02:07:25] Robert Raith:  
+Mm-hmm. Right now, I'm mainly just doing this. I'm writing, working with other people, and I want to be working on some other cases involving other things. As far as prior, I didn't know Jonathan prior to any of this. He called me. He contacted me.
 
 [02:07:48] Art Bell:  
 Why? Why did he contact you?

@@ -2991,10 +2991,16 @@ And then one day, they set me into a country station. I was starving to death, y
 Right.
 
 [03:10:02] Art Bell:  
-And it slowly started to grow on me.
+And it slowly started to grow on me. And it-
 
 [03:10:05] Caller 30 (Robert):  
-Me too. It grew on you. It grew on me. Can I tell you two other things this morning?
+Me too. It grew on you.
+
+[03:10:08] Art Bell:  
+It grew on me.
+
+[03:10:09] Caller 30 (Robert):  
+Can I tell you two other things this morning?
 
 [03:10:10] Art Bell:  
 Yes, sure.

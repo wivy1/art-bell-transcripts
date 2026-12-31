@@ -979,7 +979,13 @@ So yeah, you've talked in past years about subterranean Mars. You've said that t
 Yeah, there's something else under there that we can't quite fathom. But I said something is waking up under there, and
 
 [01:17:54] Art Bell:  
-Not only that's what you said. Something is waking up. You said that something is waking up. That's what it was. I'm sorry. Yes. And do you have any update to that? I mean,
+Not only that's what you said. Something is waking up. You said that something is waking up. That's what it was. I'm sorry.
+
+[01:18:00] Edward A. Dames:  
+Yes.
+
+[01:18:01] Art Bell:  
+And do you have any update to that? I mean,
 
 [01:18:05] Edward A. Dames:  
 No. We are. My team is more interested because we're capacity constrained in terms of our resources. We're much more interested in actually establishing contact with this intelligence to see if it is even allowed. We think that it is because we honestly believe that all of this Wizard of Oz, phantasmagorical stuff that is being projected onto this planet is meant to be looked at as a puzzle to be solved.

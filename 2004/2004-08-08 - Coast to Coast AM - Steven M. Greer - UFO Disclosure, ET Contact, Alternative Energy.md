@@ -1397,10 +1397,16 @@ I know, but if you believe what you just told me, then
 Not believe. I know it's true.
 
 [01:10:40] Art Bell:  
-I mean, I know it's if you know to be true what you just told me, then that means they will kill to prevent any really serious damage. They will kill to stop any really serious damage. Therefore, if they can get away with it,
+Okay.
 
-[01:10:54] Steven M. Greer:  
-Remember those were the early days. We didn't have the systems we have in place.
+[01:10:40] Steven M. Greer:  
+I mean, I know it's- I know exactly-
+
+[01:10:41] Art Bell:  
+If you know to be true what you just told me, then that means they will kill to prevent any really serious damage. They will kill to stop any really serious damage. Therefore-
+
+[01:10:53] Steven M. Greer:  
+If they can get away with it. Remember those were the early days. We didn't have the systems we have in place.
 
 [01:10:57] Art Bell:  
 Doctor, if they can get away with killing a former CIA director, they can sure get away with killing an emergency room doctor.

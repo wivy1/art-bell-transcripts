@@ -1556,6 +1556,9 @@ Mm-hmm.
 [00:38:14] Art Bell:  
 He wants that known. All right?
 
+[00:38:15] Morgan:  
+Mm-hmm.
+
 [00:38:16] Art Bell:  
 All right, there you are. First-time caller line. You are on the air with Morgan.
 
@@ -1564,6 +1567,9 @@ Hey, Art. How you doing?
 
 [00:38:21] Art Bell:  
 I'm all right. How are you?
+
+[00:38:22] Morgan:  
+Mm-hmm.
 
 [00:38:23] Caller 9:  
 Good. I have a question for Morgan. How you doing, Morgan?

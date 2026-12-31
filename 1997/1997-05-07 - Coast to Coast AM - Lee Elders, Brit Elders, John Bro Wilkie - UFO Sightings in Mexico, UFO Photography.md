@@ -1640,9 +1640,12 @@ Yes.
 All of them take a nice refreshing Mentos first, and that'll work. At least if you buy the ads, that is.
 
 [01:51:31] Art Bell:  
-Appreciate the call, sir. Thanks, Mike.
+Appreciate the call, sir.
 
-[01:51:33] Caller 10 (Larry):  
+[01:51:32] Caller 10 (Larry):  
+Thanks, bye.
+
+[01:51:33] Art Bell:  
 Thank you. Bye.
 
 [01:51:36] Art Bell:  

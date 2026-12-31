@@ -1847,7 +1847,13 @@ My vice president in tape number four of module two has a lecture about why it's
 No reference.
 
 [02:44:38] Ed Dames:  
-We don't have any common denominator to perceive that that existence. We so we can't translate that to this effectively. At least we can't using technical remote viewing. Okay, that's part of a theoretical lecture that we have in tape four.
+We don't have any common denominator to perceive that that existence. We so we can't translate that to this effectively. At least we can't using technical remote viewing.
+
+[02:44:51] Caller 15:  
+Okay.
+
+[02:44:51] Ed Dames:  
+That's part of a theoretical lecture that we have in tape four.
 
 [02:44:54] Art Bell:  
 Continuity of consciousness. Very interesting. Caller?

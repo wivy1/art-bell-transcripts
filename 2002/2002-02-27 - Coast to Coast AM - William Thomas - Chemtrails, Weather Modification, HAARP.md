@@ -2622,12 +2622,30 @@ Listen, listen to me, sir. There are cracks beginning to form. Fox News apparent
 Hello. This is Sherry from Southfield, Michigan. Art, many times I tried to get through. I had so many things I had to talk to you about in the future. And your guest, I'd like to know if you've ever heard of a book called *The Taking of America, 1-2-3*. The author, Richard Sprague, says that when George Bush, the president, was in office a long time ago, you put 25 CIA representatives at the head of the media, and that they would be controlling what we find out. And this, Richard Sprague, was working with Jimmy Carter when he was president. Now he wasn't just a fly-by-night person. I've never heard of him since. I don't know if he died or if they tried to get rid of him. But I think we need to know more about this because I think this is why we get things only certain things at a time. Like we were focusing so much about O.J. and Monica Lewinsky, and we didn't find out about all these important things that are going on. Do you agree?
 
 [02:45:03] William Thomas:  
-You're right on the mark. In my latest book, *All Fall Down: The Politics of Terror and Mass Persuasion*, emphasize the mass persuasion. I go into the media. I've been in media for 30 years now. I talk about the CIA in the media. I name names and I give full references. You are absolutely on the mark, and of course now, Art, we have this disinformation agency that's been in the news recently. Yeah, we are going to lie to the American. But no, we're not going to lie. Actually, they admit it.
+You're right on the mark. In my latest book, *All Fall Down: The Politics of Terror and Mass Persuasion*, emphasize the mass persuasion. I go into the media. I've been in media for 30 years now. I talk about the CIA in the media. I name names and I give full references. You are absolutely on the mark, and of course now, Art, we have this disinformation agency that's been in the news recently.
 
-[02:45:31] Art Bell:  
-Finally, they really admit it. This is disinformation.
+[02:45:28] Art Bell:  
+Yeah, they-
 
-[02:45:35] William Thomas:  
+[02:45:28] William Thomas:  
+Saying, "We are going to lie to the American pub- No, we're not going to lie to the American public after all."
+
+[02:45:30] Art Bell:  
+Actually, they admit it finally.
+
+[02:45:33] William Thomas:  
+Yeah.
+
+[02:45:33] Art Bell:  
+They really admit it.
+
+[02:45:34] William Thomas:  
+Yep.
+
+[02:45:34] Art Bell:  
+This is disinformation.
+
+[02:45:36] William Thomas:  
 Yeah, but check out that book for the actual names of the people in these news organizations. It's absolutely true what you're saying.
 
 [02:45:42] Art Bell:  

@@ -1298,7 +1298,7 @@ Sounds like Weber. Does that really sound like the money?
 Well,
 
 [01:41:14] Caller 3:  
-That a confession, or is that just him? Is that a confession by Weber that he was in on the hoax, or is it a him just wanting money and pretending there was a hoax?
+Is that- so is that a confession, or is that just him? Is that a confession by Weber that he was in on the hoax, or is it a- him just wanting money and pretending he- there was a hoax?
 
 [01:41:24] Joel Martin:  
 No, no, no, no. There was a hoax, but he wanted the money. There's nothing you couldn't want the money from a hoax. I mean, why does a woman sue a husband who's very, very wealthy, as opposed to one who doesn't sue the husband because he has no money? I mean, it's the same thing. You know, hey, listen, you just made a million dollars. I think I'll sue you for some of it. That's all. He admits he admitted it. I was surprised myself when I read the transcript because I never heard the interview. But when I read the transcript, it was very interesting to hear him say he didn't have any money then. What was I going to sue?

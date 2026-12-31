@@ -218,7 +218,13 @@ I'm sure you've heard about that, and-
 Oh no, I have it.
 
 [00:19:56] Chet Snow:  
-Yeah. Okay. Anyway,
+Yeah. Okay.
+
+[00:19:57] Art Bell:  
+I-
+
+[00:19:57] Chet Snow:  
+Anyway-
 
 [00:19:58] Art Bell:  
 I fell off a pole and L4 and L5 got compacted, and I've been sort of a back problem ever since.

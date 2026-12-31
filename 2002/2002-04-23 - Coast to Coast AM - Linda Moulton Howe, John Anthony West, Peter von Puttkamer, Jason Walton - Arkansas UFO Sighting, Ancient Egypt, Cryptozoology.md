@@ -65,7 +65,10 @@ Holy shit!
 Look, look, right up here. A triangle, there.
 
 [00:08:51] Unknown Speaker 3 (recording):  
-Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle, it must be miles.
+Yeah. Yeah. It's huge and it's just creeping.
+
+[00:08:52] Unknown Speaker 2 (recording):  
+Yeah. If that's a triangle, it must be miles across.
 
 [00:08:57] Unknown Speaker 3 (recording):  
 They have to be in formation. It cannot be one thing, can it?

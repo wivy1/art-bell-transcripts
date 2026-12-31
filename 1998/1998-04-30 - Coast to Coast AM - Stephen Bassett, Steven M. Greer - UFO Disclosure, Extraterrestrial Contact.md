@@ -2000,7 +2000,13 @@ that Jim lied about his credentials back when he dated the U.S. ambassador.
 That's a big lie! That's not a bad day. That's a big fat lie!
 
 [02:59:59] Art Bell:  
-Well, there was more. There was more than that established. You'll recall Jim also was pushed into a corner and finally admitted that he also falsified documents.
+Well, there was more. There was more than that established. You'll recall Jim also
+
+[03:00:05] Stephen Bassett:  
+The letterhead.
+
+[03:00:05] Art Bell:  
+was pushed into a corner and finally admitted that he also falsified documents.
 
 [03:00:10] Caller 5 (Galana):  
 Yes, and then Kal Korff came up with the documents.

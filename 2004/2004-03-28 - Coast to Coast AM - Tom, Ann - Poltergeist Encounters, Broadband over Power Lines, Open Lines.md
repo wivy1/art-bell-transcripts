@@ -164,19 +164,31 @@ Yes, I took one of my notepads with a pen, I placed it on my bed,
 Mm-hmm.
 
 [00:10:03] Tom:  
-left the room for a long period of time. I came back, and actually the first thing she wrote was "Boo" in the paper or in the notebook. I said, "Boo, boo."
+left the room for a long period of time. I came back, and actually the first thing she wrote was "Boo" in the paper.
+
+[00:10:09] Art Bell:  
+Ha!
+
+[00:10:10] Tom:  
+Or in the notebook. And I said, well-
+
+[00:10:11] Art Bell:  
+Boo?
+
+[00:10:12] Tom:  
+Boo. I said,
 
 [00:10:12] Art Bell:  
 Now you're sure?
 
 [00:10:13] Tom:  
-I'm not afraid of that.
+"Well, you know, I'm not afraid of that."
 
 [00:10:14] Art Bell:  
 You're sure this is not your wife or your son screwing around with you?
 
-[00:10:18] Tom:  
-It's all under controlled circumstances, and that's all been ruled out.
+[00:10:16] Tom:  
+Oh, positive. Yeah, this is- it's all under controlled circumstances, and that's all been ruled out.
 
 [00:10:21] Art Bell:  
 Okay, all right.

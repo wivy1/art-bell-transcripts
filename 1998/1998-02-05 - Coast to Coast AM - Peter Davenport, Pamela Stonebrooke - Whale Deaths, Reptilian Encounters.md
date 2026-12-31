@@ -1160,7 +1160,7 @@ Right.
 And then halfway through the act, he became what we see here, roughly. Now, why do you think that the lizard guy would think that you could handle that, particularly at a sensitive moment like that?
 
 [01:25:40] Pamela Stonebrooke:  
-Well, the thing is, I had two other interactions with the reptilians after that. The first time was the only time that I was introduced to a human-like being before he shapeshifted. The other times he just showed up.
+Well, the thing is, I had two other interactions with the reptilians after that. The first time was the only time that I was introduced to a human-like being before he shapeshifted. The other times he just showed up as reptilian.
 
 [01:25:53] Art Bell:  
 Yeah, but the question is why he revealed himself to you at that moment. Why he thought you could mentally handle that?

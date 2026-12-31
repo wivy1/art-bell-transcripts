@@ -220,11 +220,17 @@ Oh, I think that is beautiful.
 [00:24:58] Art Bell:  
 Oh, it is. It's-
 
-[00:24:59] Caller 3 (Sue):  
-Oh, that one, right?
+[00:25:00] Caller 3 (Sue):  
+Oh.
 
 [00:25:01] Art Bell:  
-Yes. You have no idea. I played that and I have like I bet I have 100 emails over time saying that song's driving me out of my mind. What is it? It's so neat. Cradle will. Goodbye, baby. Cradle will rock. I think is the name of it.
+That one, right?
+
+[00:25:02] Caller 3 (Sue):  
+Yes!
+
+[00:25:10] Art Bell:  
+You have no idea. I played that and I have like I bet I have 100 emails over time saying that song's driving me out of my mind. What is it? It's so neat. Cradle will. Goodbye, baby. Cradle will rock. I think is the name of it.
 
 [00:25:27] Caller 3 (Sue):  
 Cradle will rock.
