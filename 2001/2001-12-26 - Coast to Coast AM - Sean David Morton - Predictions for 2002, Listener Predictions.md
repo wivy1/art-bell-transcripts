@@ -880,7 +880,13 @@ Yes.
 If the future of our planet is being determined by those upon it, what they're thinking, the mass consciousness. Now I grant you that I only began taking predictions from the public an hour before you came on. You didn't happen to hear it, did you?
 
 [00:55:14] Sean David Morton:  
-I couldn't. I couldn't get it on the radio here.
+No, I couldn't.
+
+[00:55:15] Art Bell:  
+That's, uh, well, uh-
+
+[00:55:15] Sean David Morton:  
+I couldn't get it on the radio here.
 
 [00:55:17] Art Bell:  
 Okay, go. Well, that's fine. Well, of course you can get it there. 720. It'll eat you up alive.

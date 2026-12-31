@@ -1355,7 +1355,7 @@ Yeah, and I was behind in my work. Well, I'd taken a month, and I came back afte
 Oh, really?
 
 [01:31:05] Jim Berkland:  
-Look, I've got landslides and I've got earthquakes as main geologic hazards we deal with here, and there's no way I can deal with that. So he said, "Okay, you can talk about them, but you can't predict them." So that's when I started my newsletter. And by the way, as in past times on your show, to anyone that sends me a self-addressed, stamped envelope,
+Said, "Look, I've got landslides and I've got earthquakes as main geologic hazards we deal with here, and there's no way I can deal with that." So he said, "Okay, you can talk about them, but you can't predict them." So that's when I started my newsletter. And by the way, as in past times on your show, to anyone that sends me a self-addressed, stamped envelope,
 
 [01:31:25] Art Bell:  
 Brace yourself.

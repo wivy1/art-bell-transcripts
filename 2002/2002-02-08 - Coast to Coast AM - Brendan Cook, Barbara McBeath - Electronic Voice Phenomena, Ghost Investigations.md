@@ -391,7 +391,19 @@ I wouldn't say, "So what?" I wouldn't say that.
 Yeah. Especially since Paul Bern just happened to be a little bit dead at the time.
 
 [00:36:43] Art Bell:  
-Right. I would never say so what to that. I would say get me the hell out of here. Anyway, go ahead.
+Right. I would never-
+
+[00:36:44] Caller 5:  
+Uh-
+
+[00:36:44] Art Bell:  
+Say, "So what?" to that. I would say,
+
+[00:36:46] Caller 5:  
+Yeah, really.
+
+[00:36:46] Art Bell:  
+"Get me the hell out of here." Anyway, go ahead.
 
 [00:36:49] Caller 5:  
 Well, that's what she did. But when she left the room and got to the second floor landing to go downstairs,

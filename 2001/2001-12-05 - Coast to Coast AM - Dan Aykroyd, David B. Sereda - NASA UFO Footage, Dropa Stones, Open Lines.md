@@ -1144,7 +1144,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Well, I'll tell you, this song describes Osama bin Laden, right down the line. Dan Aykroyd and David B. Sereda are here, and they'll be right back. Once again, Dan Aykroyd and David Sereda, and just one last question, Dan, before we blast into NASA for a second: Do you believe, flat out question, blunt question, do you believe we're being visited by extraterrestrials?
 
 [01:25:54] Dan Aykroyd:  
-I do. I believe that why extra dimensionals, extraterrestrials. I believe that we are being visited by beings in possession of a superior, advanced, futuristic technology that enables them to wink in and out of beyond the fourth dimension that we perceive every day, and possibly bend gravity to skip through time. And David's book has an extraordinary theory about how this would be technically and scientifically possible. There was a British Defense Ministry spokesman, I forget his name. I know Nick Pope would know about him, but he was a guy in the 50 Lord something from the you know from the Ministry of Defense. He said, postulated that we are being visited by as many as 23 different species, and that it's been going on since the beginning of recorded time. And certainly, people say, "Where's the proof, Dan? Where's the evidence?" Well, you know, there's paintings, there's now photos, there's extraordinary amount of videotape now that you can get, and you know those things on videotape. That's not helicopters. It's not Venus.
+I do. I believe that why extra dimensionals, extraterrestrials. I believe that we are being visited by beings in possession of a superior, advanced, futuristic technology that enables them to wink in and out of beyond the fourth dimension that we perceive every day, and possibly bend gravity to skip through time. And David's book has an extraordinary theory about how this would be technically and scientifically possible. There was a British Defense Ministry spokesman, I forget his name. I know Nick Pope would know about him, but he was a guy in the 50 Lord something from the you know from the Ministry of Defense. He said, postulated that we are being visited by as many as 23 different species, and that it's been going on since the beginning of recorded time. And certainly, people say, "Where's the proof, Dan? Where's the evidence?"
+
+[01:26:58] Art Bell:  
+Mm-hmm.
+
+[01:26:58] Dan Aykroyd:  
+Well, you know, there's paintings, there's now photos, there's extraordinary amount of videotape now that you can get, and you know those things on videotape. That's not helicopters. It's not Venus.
 
 [01:27:12] Art Bell:  
 No.

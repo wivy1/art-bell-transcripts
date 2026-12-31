@@ -1231,8 +1231,17 @@ I appreciate your call. Yeah, there was a day when you could flirt. It didn't me
 [01:36:37] Caller 15 (Radio Free Oklahoma):  
 Radio Free Oklahoma.
 
+[01:36:38] Art Bell:  
+Wha-
+
 [01:36:38] Caller 15 (Radio Free Oklahoma):  
-Actually, originally from Texas, but we're all the same to pretentious intellectuals. Say, Art. Now you were saying last night that you didn't think had a chance against Clinton. I disagree.
+Actually, originally from Texas, but we're all the same to pretentious intellectuals.
+
+[01:36:44] Art Bell:  
+Mm-hmm.
+
+[01:36:45] Caller 15 (Radio Free Oklahoma):  
+Say, Art. Now you were saying last night that you didn't think Buchanan had a chance against Clinton. I disagree.
 
 [01:36:52] Art Bell:  
 I know.

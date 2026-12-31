@@ -485,13 +485,19 @@ Oh, absolutely.
 Where you were celebrated. You got into my computer. You did me in. By God, you get an A.
 
 [00:52:29] Kevin Mitnick:  
-Oh yeah, like if you came up with clever, innovative stuff like back in the '70s, you're actually rewarded for this stuff,
+Oh yeah, like if you came up with clever, innovative stuff like back in the '70s,
+
+[00:52:33] Art Bell:  
+Uh-huh.
+
+[00:52:34] Kevin Mitnick:  
+You're actually rewarded for this stuff,
 
 [00:52:35] Art Bell:  
-And
+Uh-huh.
 
 [00:52:36] Kevin Mitnick:  
-You're given a lot of attaboys. Unlike you do this today, you probably end up you know expelled from school. So in any event, in fact, most of the security professionals today are 90, 95% of them were you know hackers in the past. But in any event, what had happened is to make a long story short, is I was really interested in becoming the best at circumventing security vulnerabilities, and I made some regrettable and stupid decisions, and I targeted the source code of and source code is like the original programming instructions
+And you're given a lot of attaboys. Unlike you do this today, you probably end up you know expelled from school. So in any event, in fact, most of the security professionals today are 90, 95% of them were you know hackers in the past. But in any event, what had happened is to make a long story short, is I was really interested in becoming the best at circumventing security vulnerabilities, and I made some regrettable and stupid decisions, and I targeted the source code of and source code is like the original programming instructions
 
 [00:53:08] Art Bell:  
 Of what

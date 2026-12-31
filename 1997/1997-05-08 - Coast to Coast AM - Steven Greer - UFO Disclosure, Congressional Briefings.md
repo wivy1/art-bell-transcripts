@@ -200,7 +200,13 @@ I have witnesses who were there. I have witnesses who will name these members of
 All right.
 
 [00:25:42] Steven Greer:  
-All right. So yes, I know there are some that do know, and I know who they are, but not all of them. But I know some of them. And the question then becomes, what is the agenda that's making this thing still remain silent and off the radar scope of most of the senators and most of the congressmen? For example, I met with a member of the Senate Intelligence Committee who, and I feel genuinely without any prevarication, said, "Look, I've been on this committee for ten years" or however long it was. It's was quite a long time, and he said I have never had this issue come up, and I've never been briefed on it. I've never gone into a tank, and I said, well, sir, I just had a meeting with a guy with E Systems, a very senior executive. He said that the tank that you go into is the wrong tank.
+All right. So yes, I know there are some that do know, and I know who they are, but not all of them. But I know some of them. And the question then becomes, what is the agenda that's making this thing still remain silent and off the radar scope of most of the senators and most of the congressmen? For example, I met with a member of the Senate Intelligence Committee who, and I feel genuinely without any prevarication, said, "Look, I've been on this committee for ten years" or however long it was.
+
+[00:26:15] Art Bell:  
+Mm-hmm.
+
+[00:26:15] Steven Greer:  
+It was quite a long time, and he said I have never had this issue come up, and I've never been briefed on it. I've never gone into a tank, and I said, well, sir, I just had a meeting with a guy with E Systems, a very senior executive. He said that the tank that you go into is the wrong tank.
 
 [00:26:31] Art Bell:  
 Mm-hmm.

@@ -754,7 +754,7 @@ Instead of looking at the sort of thing they looked at and were trained to look 
 Because if they become tainted with those kinds of very controversial things, you can't be a conservative scientist or a technician or a writer, and or a radio announcer and talk about UFOs and talk about the Grays and talk about crop circles and agriglyphs. You cannot do that and maintain your credibility. That's why I don't need to be politically correct, and I am not. And but I get but my life is very interesting. Getting more interesting all the time.
 
 [01:15:02] Art Bell:  
-I bet it was really interesting in the military. I was there in the Air Force, and I know the military mentality. And you must had a hard row to hoe, I'll tell you, with an awful lot of the military.
+I bet it was really interesting in the military. I was there in the Air Force, and I know the military mentality. And you must've had a hard row to hoe, I'll tell you, with an awful lot of the military.
 
 [01:15:15] Edward A. Dames:  
 Only in the arena. As a training officer, I could get away with quite a bit. But remember, my primary job was not to use taxpayers' money to look at UFOs and things like that. We did that after hours.

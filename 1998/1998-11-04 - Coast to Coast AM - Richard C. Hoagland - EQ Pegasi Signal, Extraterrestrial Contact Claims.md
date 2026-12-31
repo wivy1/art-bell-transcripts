@@ -1112,8 +1112,8 @@ Friends can disagree, at least agreeably disagree. So it can't be a distant prob
 [01:06:27] Art Bell:  
 Coming toward us. It has a blue shift, and that means it's coming toward us, right?
 
-[01:06:32] Richard C. Hoagland:  
-Yeah, assuming, of course, that the frequency is 1,420. That's the rest frequency, and the 1,450 plus is an indication of the signal rising in frequency because it's headed toward us like a bat out of hell.
+[01:06:31] Richard C. Hoagland:  
+It's coming- Yeah, assuming, of course, that the frequency is 1,420. That's the rest frequency, and the 1,450 plus is an indication of the signal rising in frequency because it's headed toward us like a bat out of hell.
 
 [01:06:44] Art Bell:  
 Dumb question: Would this, whatever it is, be too far away to be optically observed?
@@ -1998,7 +1998,13 @@ Yep, I checked that earlier myself. I forgot to mention it. He's right.
 Why would that be?
 
 [01:58:13] Richard C. Hoagland:  
-Because they're looking and they don't want anyone to know they're looking. Look, we have to follow two roads here. Either we're looking at PhDs who spend a great deal of time and money getting doctorates and getting tenure and doing very cutting-edge things the rest of us would like to do and get paid for, and they turn out to be the dumbest turkeys on the planet- they miss it, all right- or they're a little bit deceptive. They're not being honest with us on the planet, and while they're telling us one thing, they're actually looking and doing what the science demands they do, which is when you see a "wow" signal, you go wow and you go chase it. I mean, go back to what I said several hours ago. If you look at what I posted last night in the wee hours of the morning, they spent all of 10 seconds, Art, downloading that signal, 10 seconds, and then they did nothing more. They didn't go check the NORAD index. They didn't go check what satellites were available. They didn't go check. They didn't check anything.
+Because they're looking and they don't want anyone to know they're looking. Look, we have to follow two roads here. Either we're looking at PhDs who spend a great deal of time and money getting doctorates and getting tenure and doing very cutting-edge things the rest of us would like to do and get paid for.
+
+[01:58:28] Art Bell:  
+Right.
+
+[01:58:28] Richard C. Hoagland:  
+And they turn out to be the dumbest turkeys on the planet- they miss it, all right- or they're a little bit deceptive. They're not being honest with us on the planet, and while they're telling us one thing, they're actually looking and doing what the science demands they do, which is when you see a "wow" signal, you go wow and you go chase it. I mean, go back to what I said several hours ago. If you look at what I posted last night in the wee hours of the morning, they spent all of 10 seconds, Art, downloading that signal, 10 seconds, and then they did nothing more. They didn't go check the NORAD index. They didn't go check what satellites were available. They didn't go check. They didn't check anything.
 
 [01:59:15] Art Bell:  
 I agree. It doesn't make any sense.

@@ -989,7 +989,13 @@ I know.
 It's going to get to be a lot of fun. Anyway-
 
 [00:55:25] Art Bell:  
-Well, it's, you know, it's like you. You'll be appreciated later, and maybe in 500 years there'll be a statue erected to Richard C. Hoagland, who the discoverer of hyperdimensional physics, the misunderstood scientist of-
+Well, it's, you know, it's like you. You'll be appreciated later, and maybe in 500 years there'll be a statue
+
+[00:55:32] Richard C. Hoagland:  
+Oh.
+
+[00:55:32] Art Bell:  
+Erected to Richard Hoagland, who- the discoverer of hyperdimensional physics, the misunderstood scientist of-
 
 [00:55:38] Richard C. Hoagland:  
 Oh, not the discoverer. The rediscoverer.

@@ -47,16 +47,22 @@ During your military duty, did you ever know for a fact or see documentation of 
 [00:08:18] Clifford Stone (recording):  
 Oh, I'm pretty sure we had several situations where that happened. I even have documentation on cases that go back into the '60s, but to this day, the military, the intelligence community, will not talk about. We have a case in Pittsburgh. I was at Laughlin Air Force Base when they brought that in. I didn't get to see the object. It was covered with canvas.
 
-[00:08:44] Linda Moulton Howe (recording):  
-This is the one from Pittsburgh, Pennsylvania. In Pennsylvania.
+[00:08:45] Linda Moulton Howe (recording):  
+This is the one from Pittsburgh, Pennsylvania.
 
-[00:08:48] Clifford Stone (recording):  
-Happened December 9, 1965.
+[00:08:46] Clifford Stone (recording):  
+Pittsburgh. I was there.
 
-[00:08:51] Linda Moulton Howe (recording):  
+[00:08:48] Linda Moulton Howe (recording):  
+In Pennsylvania.
+
+[00:08:49] Clifford Stone (recording):  
+In Pennsylvania. Happened December 9, 1965.
+
+[00:08:54] Linda Moulton Howe (recording):  
 And it was shaped a little bit like an acorn.
 
-[00:08:53] Clifford Stone (recording):  
+[00:08:57] Clifford Stone (recording):  
 It was shaped like an acorn. Everyone laughs the way I try to explain it. But to me, if you see these old-fashioned contactographs with these centers, that's the best way I can identify it, seeing it under the car because they had it tied down tightly.
 
 [00:09:14] Linda Moulton Howe (recording):  

@@ -1225,7 +1225,19 @@ And everybody should bear in mind timelines are tough.
 Yeah, and it's close or in Houston. I know it's right around the Gulf Coast, and other than that, I can't pin it down any further.
 
 [02:14:05] Art Bell:  
-It sure was shocking to see one in Fort Worth. I mean, to see it hit a city. There were two tornadoes actually in Fort Worth, and to see one smash into a high-rise building was absolutely unbelievable. I don't think that I've ever seen that before. Remember the Miami film, Miami footage last year. Oh my God, yes I do.
+It sure was shocking to see one in Fort Worth. I mean, to see it hit a city. There were two tornadoes actually in Fort Worth, and to see one smash into a high-rise building was absolutely unbelievable. I don't think that I've ever seen that before.
+
+[02:14:19] Ed Dames:  
+Remember the Miami film?
+
+[02:14:20] Art Bell:  
+Oh-
+
+[02:14:21] Ed Dames:  
+Miami footage last year?
+
+[02:14:22] Art Bell:  
+Oh my God, yes I do.
 
 [02:14:23] Ed Dames:  
 Right going down, right through downtown.

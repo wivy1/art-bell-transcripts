@@ -208,7 +208,7 @@ All right. Okay, thanks.
 All right, well, take care then. See, you know I just I'll tell you something I that was digital communications what you just heard was a very poorly I almost asked him you know I should start asking what companies what kind of cell phones they're using and then you can judge for yourself the quality of audio that these various companies are dispensing you know that's what I had to do I had to start asking in my opinion cell phones have been a step into reverse for mankind yes they're portable yes they may save lives so there's an upside to them you know you can report terrible things but aside from that in terms of replacement for the average phone they're total caca. And the digital world has not yet reached prime time. Digital voice has not yet reached prime time. I just did an interview for what's called Ham Radio Newsline, Amateur Radio Newsline. You can go to Google and you can listen to it, but it involves a Federal Communications Commission proposal with reference to the concept of let's say setting up a new set of rules for ham radio based on bandwidth. And the whole concept is to push ham radio toward the digital world, and if that's what it's going to sound like, like that last call. Then it's just not yet ready for prime time. So in that interview, you can hear my comments on the proposal that has been put up. It's called Ham Radio Newsline or Amateur Radio Newsline. If you go to Google and put that in Ham Radio Newsline, you will find it, and you will then find the interview. Wildcard Line, you're on the air. Hello.
 
 [00:34:55] Caller 5 (Ben):  
-Yes. Good evening, there, Rafa. This is Ben from Oregon.
+Yes. Good evening there, Arthur. This is Ben from Oregon.
 
 [00:34:59] Art Bell:  
 Hey.

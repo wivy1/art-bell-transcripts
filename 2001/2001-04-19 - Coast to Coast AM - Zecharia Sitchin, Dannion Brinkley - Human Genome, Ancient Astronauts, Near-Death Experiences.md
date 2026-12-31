@@ -2407,11 +2407,17 @@ You told him he was going to get married?
 [02:32:31] Dannion Brinkley:  
 I told him when and who it would be, and all that.
 
-[02:32:34] Art Bell:  
-Oh, no kidding!
+[02:32:33] Art Bell:  
+Oh, did you really? Oh, no kidding!
 
 [02:32:35] Dannion Brinkley:  
-All of that. Well, who it was, what they were like,
+Yeah, ask him!
+
+[02:32:36] Art Bell:  
+All of that? Well, I can't ask him.
+
+[02:32:37] Dannion Brinkley:  
+Well, who it was, what they were like,
 
 [02:32:39] Art Bell:  
 He's in Ireland.

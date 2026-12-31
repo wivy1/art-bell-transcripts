@@ -1850,7 +1850,7 @@ Went down the first flight of steps. We turned around, and there's like this guy
 Yes.
 
 [02:32:45] Caller 10 (Brandy):  
-Like Mister Hyde. And he was yeah he was dressed up in all black in the all black and white suit with this white with this black with the black hat with a little white band going around, and he was holding the basketball in his hand, he had the other hand. And he had the other hand was just like, and it was like telling me to come in.
+Like Mister Hyde. And he was yeah he was dressed up in all black in the all black and white suit with this white with this black with the black hat with a little white band going around, and he was holding the basketball in his hand, he had the other hand. And he had the other hand was just like, and it was like telling me to come here, come here.
 
 [02:33:06] Art Bell:  
 And you were how old then?

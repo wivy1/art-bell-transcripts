@@ -508,7 +508,13 @@ Could you actually describe what it looked?
 Oh, absolutely.
 
 [00:49:35] Art Bell:  
-What absolutely? And then do it.
+What did-
+
+[00:49:35] Caller 3:  
+Absolutely.
+
+[00:49:36] Art Bell:  
+And then do it. Tell me-
 
 [00:49:36] Caller 3:  
 What had happened was it stepped in my door.

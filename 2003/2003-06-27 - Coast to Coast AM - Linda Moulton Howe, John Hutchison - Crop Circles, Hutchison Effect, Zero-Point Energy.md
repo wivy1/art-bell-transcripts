@@ -1742,7 +1742,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 You see, I've already been around long enough to see a lot of what I wrote about some number of years ago begin to come true. You know, and people say, "Hey, you wrote about that." Well, you know, someday I think the world is going to look at the kind of thing that you're hearing about tonight and reflect on the fact that you did hear about it tonight. That somebody had done this someday when the oil runs out and we're having to turn to some other energy source, and miraculously it appears just like something's you know stealthy out of the night, and it cures the world's energy problems. Then you'll hear about people reflecting on the fact that programs like this did one time talk about this kind of thing on the air. More of it in moments. John says that he can tell us how to produce a dirt cheap, he calls it shake-and-bake method of producing zero-point energy batteries. Now, why don't you give that to us, John, in an instructive way? If it's dirty and cheap, then the average person at home could try this themselves, couldn't they? As long as it's not some sort of proprietary thing for you, could you sit here right now and tell us how to put one of these batteries together and how to measure the effect?
 
 [01:50:21] John Hutchison:  
-I could indeed do that already. Do
+I could indeed do that, Art.
 
 [01:50:24] Art Bell:  
 Do it indeed.

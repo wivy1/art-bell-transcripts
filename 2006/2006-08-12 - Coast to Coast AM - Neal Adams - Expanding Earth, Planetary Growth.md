@@ -1320,7 +1320,7 @@ Hi.
 Howdy.
 
 [02:33:38] Caller 14:  
-You expatriate, you. Good to talk to you. Listen to me.
+You expatriate, you. Good to talk to you. Listen to you-
 
 [02:33:42] Art Bell:  
 Good to talk to you, sir. What's up?

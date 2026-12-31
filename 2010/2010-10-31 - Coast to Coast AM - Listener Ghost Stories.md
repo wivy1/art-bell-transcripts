@@ -472,10 +472,28 @@ This is what's creepy. It lasted for. I mean, I lost count of time, but I mean, 
 Well, remember, ask and you shall receive. You asked for a sign, right?
 
 [00:58:18] Caller 9 (Brian):  
-Right, and I absolutely got something. But I would think if it was something of God, it would have been something that would have been less frightening. This was definitely
+Right, and I absolutely got something. But I would think if it was something of God, it would have been something that would have been less frightening. This-
+
+[00:58:27] Art Bell:  
+Uh-huh.
+
+[00:58:27] Caller 9 (Brian):  
+Was definitely-
 
 [00:58:29] Art Bell:  
-Apparition of Mary or something like that, but what you got was not necessarily from our Lord.
+Apparition of Mary
+
+[00:58:29] Caller 9 (Brian):  
+I got a really bad feeling.
+
+[00:58:30] Art Bell:  
+Or something like that, but-
+
+[00:58:32] Caller 9 (Brian):  
+Yes.
+
+[00:58:32] Art Bell:  
+What you got was not necessarily from our Lord.
 
 [00:58:35] Caller 9 (Brian):  
 No, and that's the thing is it got weirder because I woke up my mother. I told her the situation, and she's like, "Oh, did you bring a demon into the house?" I'm like, "I have no idea." I'm like, so I go to sleep, and I've got every light on in the house, and my parents' door is wide open, and I fall asleep. I wake up in my dream, I'm in my house, exactly where I slept. I got up, walked to my front door, and it kind of goes straight, and then there's like a hallway and the living room I was in.
