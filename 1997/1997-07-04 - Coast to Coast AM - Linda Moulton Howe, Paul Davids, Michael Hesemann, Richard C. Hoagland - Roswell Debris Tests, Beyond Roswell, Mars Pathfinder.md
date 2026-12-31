@@ -29,7 +29,19 @@ In terms of the lightness, the color, and remember when he and his father had ta
 Yes.
 
 [00:12:49] Linda Moulton Howe:  
-Felt like plastic. No, this was a fake one. Okay, now I'm going to turn this over to Paul Davids.
+Felt like plastic.
+
+[00:12:51] Unknown Speaker 1:  
+No, this was a fake one.
+
+[00:12:52] Linda Moulton Howe:  
+Okay, now I'm going to turn this over
+
+[00:12:52] Art Bell:  
+All right, all right, all right. Good.
+
+[00:12:54] Linda Moulton Howe:  
+To Paul Davids, Art.
 
 [00:12:55] Art Bell:  
 All right.
@@ -44,7 +56,7 @@ All right.
 Art, good evening.
 
 [00:12:58] Art Bell:  
-Hi, good to talk to you again, Paul.
+Hi, good to talk to you again, Paul. How are you?
 
 [00:13:00] Paul Davids:  
 How are you, Art? And I'm sorry we've had trouble catching up with each other, but the schedule here has been madness.
@@ -1541,7 +1553,13 @@ Right?
 More important for the project people,
 
 [02:22:43] Caller 1 (Jim):  
-Right? And well, with so much disinformation, it's hard to trust any image, really.
+Right.
+
+[02:22:44] Richard C. Hoagland:  
+And-
+
+[02:22:44] Caller 1 (Jim):  
+Well, with so much disinformation, it's hard to trust any image, really.
 
 [02:22:47] Richard C. Hoagland:  
 Well, it's to me, it's scary how easy it would be to create the illusion that what we're seeing is from Mars.
@@ -1787,10 +1805,13 @@ Yes, we've solved it.
 I think. I think you know who I mean. When they can stand in front of you and lie, boldface, many many people of the government, I wouldn't find this a reason except for wishful thinking to believe them. Now, I think that they are more inclined to lie to us than they are to tell us the truth. Therefore, with all these deaths happening, also, I'm more inclined to believe that this is more or less some kind of political, highly political motive. And this show, Art Bell and Richard C. Hoagland, you guys have got everybody talking.
 
 [02:32:48] Art Bell:  
-All right, thank you, ma'am.
+All right.
+
+[02:32:48] Caller 3:  
+And you know-
 
 [02:32:49] Art Bell:  
-Hold on, hold on. We've got a break. Richard, hold on.
+Thank you, ma'am. Hold on, hold on. We've got a break. Richard, hold on.
 
 [02:34:13] Art Bell:  
 Good morning, Richard C. Hoagland is here, and we'll get back to him and our caller in a moment.
@@ -1991,10 +2012,16 @@ So years ago. Technically, there's no question about their ability to do it. Is 
 Not from my point of view, of course not.
 
 [02:41:21] Art Bell:  
-Okay, straight answer. First-time caller line. You're on the air with Richard C. Hoagland.
+Okay, straight answer. First-time caller line. You're on the air with Richard Hoagland. Hi.
 
-[02:41:25] Caller 5:  
-Hi. Yes. Good evening, Art. Good evening, Richard. Evening. Just wanted to make a comment and want you both of you to think about this. And Richard, good idea on the reversals, by the way. Remind yourselves of the reversals of the NASA people and Haynes. Richard, what you said about Egypt, Phoenix, and Cydonia, Ty, and Larry Hunter, and that ceremony, which he did not go into when you were talking about it. That ceremony is a key, gentlemen. Good evening.
+[02:41:26] Caller 5:  
+Yes. Good evening, Art. Good evening, Richard.
+
+[02:41:28] Richard C. Hoagland:  
+Evening.
+
+[02:41:29] Caller 5:  
+Just wanted to make a comment and want you both of you to think about this. And Richard, good idea on the reversals, by the way. Remind yourselves of the reversals of the NASA people and Haynes. Richard, what you said about Egypt, Phoenix, and Cydonia, Ty, and Larry Hunter, and that ceremony, which he did not go into when you were talking about it. That ceremony is a key, gentlemen. Good evening.
 
 [02:41:57] Art Bell:  
 All right.

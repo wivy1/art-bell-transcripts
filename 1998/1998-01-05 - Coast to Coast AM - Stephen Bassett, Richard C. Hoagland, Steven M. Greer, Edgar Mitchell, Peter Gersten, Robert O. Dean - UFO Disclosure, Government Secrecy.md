@@ -1534,13 +1534,25 @@ Of course the government might cash the check.
 Very well said. You know, perfect. You just sum the whole thing up. And I'm by the way, I'm a double Pisces. I can go from one one dimension to the other, back and forth.
 
 [03:15:43] Stephen Bassett:  
-You're an interdimensional being. Unfortunately, I'm a one-dimensional being, which explains why I could never get a date in high school.
+You're an interdimensional being.
+
+[03:15:44] Peter Gersten:  
+Right.
+
+[03:15:44] Stephen Bassett:  
+Unfortunately, I'm a one-dimensional being, which explains why I could never get a date in high school.
 
 [03:15:48] Peter Gersten:  
-You have that. What was that that the astrologist said? What kind of energy did you have?
+You have that. What was that that the astrologer said? What kind of energy did you have?
 
 [03:15:53] Stephen Bassett:  
-Don't say that on the air, Peter. That's going to cause me a lot of grief. Do not say that. Do not say that. It's late. Can you tell it's pretty late, Art?
+Don't say that on the air, Peter.
+
+[03:15:54] Peter Gersten:  
+Okay, I won't say it on the air.
+
+[03:15:54] Stephen Bassett:  
+That's going to cause me a lot of grief. Do not say that. Do not say that. It's late. Can you tell it's pretty late, Art?
 
 [03:16:02] Art Bell:  
 Yes. Yes. For you guys, I mean, I'm listening to this thing go south very quickly now. So you know, you can tell the program is almost over.

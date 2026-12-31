@@ -974,10 +974,10 @@ It's titled "Creating a Sustainable Economy and Future on Our Planet."
 And it's -
 
 [01:04:45] Jim Bell:  
-And the subtitle -
+And the subtitle is -
 
 [01:04:46] Art Bell:  
-And it's free.
+Wait a minute. And it's free.
 
 [01:04:47] Jim Bell:  
 Yeah, and the subtitle is "The San Diego-Tijuana Region: A Case Study."
@@ -1208,7 +1208,7 @@ It is. Well, I'll talk with my server in the morning.
 At least that's what people are saying here. So we'll see. Maybe it's just stunned temporarily.
 
 [01:12:09] Jim Bell:  
-Have some -
+Have some - yeah.
 
 [01:12:09] Art Bell:  
 Yeah.
@@ -1295,7 +1295,7 @@ Your plan?
 The plan, you know, the plan that I presented in the book -
 
 [01:14:46] Art Bell:  
-Yes, but-
+Yes. Yes, but-
 
 [01:14:47] Jim Bell:  
 Because it basically makes a free market argument that if you see initially when you know say you were going to do float a municipal bond or something like that to fund this for your city or for your region,
@@ -2504,10 +2504,16 @@ Well, it was kind of a funny thing because I think the last time I heard you had
 That's wrong.
 
 [02:19:12] Jim Bell:  
-But -
+But I -
 
 [02:19:13] Art Bell:  
-No, no, no, no. I've had two sightings.
+I - no, no, no, no. I've had -
+
+[02:19:14] Jim Bell:  
+Oh.
+
+[02:19:14] Art Bell:  
+Two sightings.
 
 [02:19:15] Jim Bell:  
 Oh, you have?

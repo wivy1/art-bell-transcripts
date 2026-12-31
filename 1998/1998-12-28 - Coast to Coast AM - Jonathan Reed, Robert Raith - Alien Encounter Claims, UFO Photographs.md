@@ -784,7 +784,7 @@ Yes,
 But he was scared off. I mean, he was fascinated. He wanted to be involved with it. He didn't know exactly what it was all about, but he knew Jonathan. He was friends with Jonathan, and when the day came for him to show up, he called and just said, "I can't be there."
 
 [00:43:51] Jonathan Reed:  
-Basically, backed out without any reason, which is something that has happened many, many times, including with a publisher currently. But I back to the story where we were. This the pictures that you now have, Art, are of the examination that Gary and I performed the close-up topical examination. During that, I opened the eyes. I took close-up pictures of the eye, the eyelid, the mouth, as close as I could get in the mouth. I didn't have the kind of equipment necessary to do a fabulous interior capture.
+Basically, backed out without any reason, which is something that has happened many, many times, including with a publisher currently. But I back to the story where we were. This the pictures that you now have, Art, are of the examination that Gary and I performed the close-up topical examination. During that, I opened the eyes. I took close-up pictures of the eye, the eyelid, the mouth, as close as I could get in the mouth. I didn't have the kind of equipment necessary to do a fabulous interior job of-
 
 [00:44:39] Art Bell:  
 I recall you saying that you actually had to kind of prop the 35-millimeter camera up to be able to take these.

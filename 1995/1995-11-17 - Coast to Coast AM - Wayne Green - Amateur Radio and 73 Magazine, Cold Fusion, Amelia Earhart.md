@@ -764,10 +764,16 @@ There are a lot of people who think the entire educational system, school system
 Well, it certainly needs that. But then we have a lot of things. We our health system is just as bad. Where health-that's the wrong word for it. Our sickness care system. Well, we'll get into that. It's also the most expensive in the world and one of the least effective.
 
 [00:46:09] Art Bell:  
-I want to lead you into one other area. I know that you've done a lot of research into cold fusion, and published a lot on cold fusion. And what I'll let me tell you what I remember about cold fusion. And now, and you update me from there. There were a couple of guys from Utah, from some university in Utah, said we've got it. We've got cold fusion, and then there was a long pause, and the world scientific community basically said, "No, you don't. We can't duplicate this. Cold fusion is not a reality. It's a bunch of baloney." Dead silent since.
+I want to lead you into one other area. I know that you've done a lot of research into cold fusion, and published a lot on cold fusion. And what I'll let me tell you what I remember about cold fusion. And now, and you update me from there. There were a couple of guys from Utah, from some university in Utah, said we've got it. We've got cold fusion, and then there was a long pause, and the world scientific community basically said, "No, you don't. We can't duplicate this. Cold fusion is not a reality. It's a bunch of baloney." Dead silence since.
 
 [00:46:45] Wayne Green:  
-Well, here we are six years later, and those two chaps, professors Pons and Fleischmann, who were at the University of Utah, are now working for Toyota.
+Well, here we are six years later, and those two chaps, professors Pons and Fleischmann, who were at the University of Utah,
+
+[00:46:54] Art Bell:  
+Mm-hmm.
+
+[00:46:54] Wayne Green:  
+are now working for Toyota.
 
 [00:46:57] Art Bell:  
 Oh.

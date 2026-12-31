@@ -671,7 +671,7 @@ A beginner prophet. All right. What is your prophecy?
 Pakistan and Sri Lanka will be the first nations to send off nuclear weapons.
 
 [00:35:31] Art Bell:  
-Well, that's not exactly sticking your neck too far out, sir. Well, I guess the Sri Lanka part is. Gosh, that was true. Arthur, better get out of there, huh? By the way, there's a lot of news on Arthur C. Clarke. A lot of news, and I'm kind of holding some of it back. You'll be hearing about it next week. Boy, is there a lot of news about Arthur C. Clarke? West of the Rockies, you're on the air.
+Well, that's not exactly sticking your neck too far out, sir. Well, I guess the Sri Lanka part is. God, if that was true, Arthur better get out of there, huh? By the way, there's a lot of news on Arthur C. Clarke. A lot of news, and I'm kind of holding some of it back. You'll be hearing about it next week. Boy, is there a lot of news about Arthur C. Clarke? West of the Rockies, you're on the air.
 
 [00:35:59] Caller 9:  
 Hi, Art.

@@ -1184,7 +1184,13 @@ Of course.
 So that's the only reason I called.
 
 [01:02:44] Art Bell:  
-Oh, that's plenty. That's plenty of reason to call, my friend.
+Oh, that's plenty.
+
+[01:02:44] Caller 11 (James):  
+I listened to you.
+
+[01:02:45] Art Bell:  
+That's plenty of reason to call, my friend.
 
 [01:02:48] Caller 11 (James):  
 I listened to you, since my son's now 17, on 610 AM in Columbus, Ohio, is where I listened to you from back in the day.

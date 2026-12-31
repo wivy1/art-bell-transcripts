@@ -413,7 +413,7 @@ You know, and people will say, well, if it's God's power, well, now wait a minut
 Well, you must have a lot of work because I'm sorry to keep referring to Father Malachi, the late Father Malachi Martin, but he taught me so much. And one of the things he told me was he took care of the Manhattan area in New York.
 
 [00:34:52] Bob Larson:  
-Oh, a lot of them there, I imagine.
+Oh, a lot of them there, I can imagine.
 
 [00:34:54] Art Bell:  
 And he said, "Art, in the last year or two, the need for exorcism in my area is up by 800%." Now, if we are to imagine a war between heaven and hell, between God and the devil, and we have numbers like this appearing before us. What does that mean, Reverend?

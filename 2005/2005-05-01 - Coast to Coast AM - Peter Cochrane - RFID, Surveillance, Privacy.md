@@ -750,7 +750,13 @@ I have an awful feeling it's going to be absolutely different for every society,
 I'd heard that.
 
 [01:03:53] Peter Cochrane:  
-Yep, they're all over the place. It's difficult not to be on camera. The British population, in general, to my great surprise, don't seem to take any notice. Don't bother. No one's worried. The American population, on the other hand, are kind of alarmed by this Big Brother view. But it has had a phenomenal effect on clamping down on petty crime, shoplifting, and violent crimes in the UK. The sort of thing that people really object to over here are things like speed cameras on the freeways, which start off as being a safety feature of the road system, and then rapidly turn into being a money-making enterprise. Where fining drivers for going over the speed limit seems to have become some kind of sport, which is, I think, very detrimental to the whole scheme.
+Yep, they're all over the place. It's difficult not to be on camera. The British population, in general, to my great surprise, don't seem to take any notice. Don't bother. No one's worried. The American population, on the other hand, are kind of alarmed by this Big Brother view. But it has had a phenomenal effect on clamping down on petty crime, shoplifting, and violent crimes in the UK. The sort of thing that people really object to over here are things like speed cameras on the freeways, which start off as being a safety feature of the road system, and then rapidly turn into being a money-making enterprise where...
+
+[01:04:42] Art Bell:  
+Yes.
+
+[01:04:43] Peter Cochrane:  
+Fining drivers for going over the speed limit seems to have become some kind of sport, which is, I think, very detrimental to the whole scheme.
 
 [01:04:52] Art Bell:  
 Peter, hold on, we're here at the bottom of the hour. Well, yes, and I can certainly agree with that, Peter. We'll talk about that. I mean, facial identification and cameras everywhere. Peter says in Great Britain they do now have cameras everywhere, and it's hard not to be on camera. I wonder if that's where we're headed, and I wonder if the American psyche can handle that, you know. Being identified wherever you are, having your picture taken wherever you are, could you all handle that? We'll be right back.
@@ -1332,7 +1338,13 @@ Oh yeah. Well-
 Oh yeah.
 
 [02:09:33] Peter Cochrane:  
-Yeah, and why, why, why? The reason is that the scan rate in Europe is 50 hertz. This is another interesting standard story, and in the United States, it's 100 hertz. That is, the wave generating, bringing the power to you, the rotation of machinery down in the generation centre, the power station, if you will. In the United States, it's going faster by 10 cycles, if you like, compared to Europe. And that was again about market protection. Europe went principally for 220 volts, 50 hertz. The United States went for 110 volts, 60 hertz. And immediately, you can protect your market because goods in Europe won't go to the US, and vice versa. You can't export, and those kinds of things give subtle differences. And so, what has happened in Europe is that they've doubled the scan to 100 hertz, you know, the if you like the second harmonic of the 50, and therefore you get rid of the flicker. But yeah, absolutely right. You know, these are really sort of just subtle changes. And of course, when you go onto the internet, what do you get? You don't get 50 frames. You get 35 or 25 or something, and it's really bad.
+Yeah, and why, why, why? The reason is that the scan rate in Europe is 50 hertz. This is another interesting standard story, and in the United States, it's 100 hertz. That is, the wave generating, bringing the power to you, the rotation of machinery down in the generation centre, the power station, if you will. In the United States, it's going faster by 10 cycles, if you like, compared to Europe. And that was again about market protection. Europe went principally for 220 volts, 50 hertz. The United States went for 110 volts, 60 hertz. And immediately, you can protect your market because goods in Europe won't go to the US, and vice versa. You can't export.
+
+[02:10:21] Art Bell:  
+Right.
+
+[02:10:22] Peter Cochrane:  
+And those kinds of things give subtle differences. And so, what has happened in Europe is that they've doubled the scan to 100 hertz, you know, the if you like the second harmonic of the 50, and therefore you get rid of the flicker. But yeah, absolutely right. You know, these are really sort of just subtle changes. And of course, when you go onto the internet, what do you get? You don't get 50 frames. You get 35 or 25 or something, and it's really bad.
 
 [02:10:53] Art Bell:  
 Well, there you are. Hold tight. We're at the top of the hour. We'll be right back. I'm Art Bell.

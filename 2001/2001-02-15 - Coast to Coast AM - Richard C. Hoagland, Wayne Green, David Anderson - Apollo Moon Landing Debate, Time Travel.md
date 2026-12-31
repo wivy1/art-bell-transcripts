@@ -386,13 +386,13 @@ Do you both agree the chap from NASA, as you put it, didn't do such a hot job?
 Well, he didn't have editing time. In other words, you don't know what was on the cutting room floor, what kind of evidence, what kind of specific refutation. Absolutely. The way this was edited was definitely overwhelmingly one-sided.
 
 [00:16:41] Art Bell:  
-Okay, here's a point I thought was very well made, and that was the radiation. That in fact, during one of the missions, we had one of the largest sun eruptions we would ever have, and it would have excited the Van Allen belt to the point that they would have been cinders virtually. And there's been nothing. They haven't no ill health, no problems.
+Okay, here's a point I thought was very well made, and that was the radiation. That in fact, during one of the missions, we had one of the largest sun eruptions we would ever have, and it would have excited the Van Allen belt to the point that they would have been cinders virtually. And there's been nothing. They haven't- no ill health, no problems.
 
 [00:17:06] Wayne Green:  
 How did the film get through that?
 
 [00:17:09] Art Bell:  
-These are good questions. It was a wafer-thin covering, and they showed it almost aluminum foil. Certainly not you know inches of lead or anything like that or 3 feet of lead, Richard.
+Yeah, these are good questions. It was a wafer-thin covering, and they showed it almost aluminum foil. Certainly not you know inches of lead or anything like that or 3 feet of lead, Richard.
 
 [00:17:21] Richard C. Hoagland:  
 Okay, on the Enterprise website, as part of our discussion of this, we have a technical document from NASA called Technical Note TN D-7080, Apollo Experience Report: Protection Against Radiation, by Robert English, Richard Benson, J. Bailey, C. Brown from the Manned Spacecraft Center in March of 1973.
@@ -553,14 +553,17 @@ Right.
 [00:23:41] Richard C. Hoagland:  
 I was able to then, at CBS expense, get a chopper to go from New York to Boston to the lab, get the film developed, bring it back so we could put it on the air for Cronkite, and we could see the details of the nitrogen shock diamonds in the middle of the flame plume while we also could see the crystal clear landscape of the Cape and the Saturn V and the blue sky and the seagulls and all that.
 
-[00:24:07] Wayne Green:  
-Well, all of that, but no stars.
+[00:24:07] Art Bell:  
+Well, all of that- okay.
+
+[00:24:08] Wayne Green:  
+But no stars.
 
 [00:24:09] Art Bell:  
 All of that's great.
 
 [00:24:10] Richard C. Hoagland:  
-No stars because there does happen to be scattering of the sky over the Cape during the time they launch these missions.
+Well, no stars because there does happen to be scattering of the sky over the Cape during the time they launch these missions.
 
 [00:24:16] Art Bell:  
 Wayne, what was the most important piece of evidence that we didn't go to the Moon in your view that they didn't put on the show?
@@ -1346,7 +1349,13 @@ We all know we've all held as children. We've held magnets in our hands.
 Sure.
 
 [01:17:18] David Anderson:  
-And we know that if you put two poles together, sometimes they'll push away. Sometimes they will attract each other. Now, if you hold them very close in your hands, it works fine. Well, what happens if you stand on one side of the room and you put the magnet on the other side and you rotate it around? They'll have no effect on the magnet on the other side. What happens if you take one magnet and put it in Los Angeles and one in New York? Obviously, it's not going to have any effect. Now, if you could build magnets that were you know extremely powerful, is it possible? Yes, it's possible within the laws of physics, but it's very impractical. Then you take the same time. So that's magnetism. Well, what about electricity or electric fields? When the first radio came, it was a simple spark that would transmit energy only a few feet. Could you do the same thing and use just an electric field to send a signal from Los Angeles to New York? The answer is yes, but it would take a massive amount of energy. But what we know today,
+And we know that if you put two poles together, sometimes they'll push away. Sometimes they will attract each other. Now, if you hold them very close in your hands, it works fine. Well, what happens if you stand on one side of the room and you put the magnet on the other side and you rotate it around? They'll have no effect on the magnet on the other side. What happens if you take one magnet and put it in Los Angeles and one in New York? Obviously, it's not going to have any effect. Now, if you could build magnets that were you know extremely powerful, is it possible? Yes, it's possible within the laws of physics, but it's very impractical. Then you take the same time. So that's magnetism.
+
+[01:17:56] Art Bell:  
+Yeah.
+
+[01:17:56] David Anderson:  
+Well, what about electricity or electric fields? When the first radio came, it was a simple spark that would transmit energy only a few feet. Could you do the same thing and use just an electric field to send a signal from Los Angeles to New York? The answer is yes, but it would take a massive amount of energy. But what we know today,
 
 [01:18:13] Art Bell:  
 You mean an electric field? You mean an, for example, the old spark generator?
@@ -1768,10 +1777,10 @@ All right, Richard. As always, thank you, my friend. We'll do a whole show soon.
 Excellent.
 
 [01:47:31] Art Bell:  
-All right, Richard.
+All right. Later.
 
 [01:47:31] David Anderson:  
-It was nice speaking with you.
+Richard, it was nice speaking with you.
 
 [01:47:32] Art Bell:  
 All right. Well, so some of that does kind of sound like some of what you have done, although using a different plan.

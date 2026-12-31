@@ -330,7 +330,13 @@ Hi. Turn your radio off, please.
 Sure. Hold on one second.
 
 [00:37:44] Art Bell:  
-All right. Holding for that. Always the moment you get on the air, you have to turn off the radio, or you'll sound all confused.
+All right. Holding for that.
+
+[00:37:46] Caller 8:  
+Can you turn the radio off?
+
+[00:37:47] Art Bell:  
+Always the moment you get on the air, you have to turn off the radio, or you'll sound all confused.
 
 [00:37:52] Caller 8:  
 Okay.
@@ -923,7 +929,7 @@ You can.
 Yes, you can. Just in case. I mean, this is carrying the paranoia a little bit too far.
 
 [01:08:56] Art Bell:  
-No, I don't know.
+Well, I don't know.
 
 [01:08:58] Tess Gerritsen:  
 Yeah.
@@ -1781,7 +1787,7 @@ You see something in the evolution creationism battle here?
 I do. You know, I have to admit that I don't. I have a lot of problems with intelligent design, and I know, Art, I'm going to get in trouble because every time I talk about this, I get lots of emails.
 
 [01:55:36] Art Bell:  
-I know, but you know, don't let it worry you. Really, don't let it worry you. It's much better that you just lay out what you really feel and say what you really want to say. And
+I know, but you know, don't let it worry you. Really, don't let it worry you. It's much better that you just lay out what you really feel and say what you really want to say. And just -
 
 [01:55:46] Tess Gerritsen:  
 Okay, well, I you know, I'm not an evolutionary biologist, but I'm looking at it from just the point of view of somebody who's looking at it logically. And if you are to believe in intelligent design, in other words, you believe that there is some kind of a of an intelligence that created us. You still have that same problem of who created the designer?
@@ -2408,7 +2414,13 @@ I worked for 20 odd years or so with a guy who was a LRRP team radio man in Nam.
 Yes.
 
 [02:29:49] Caller 12:  
-And they asked him to go out one more time. He was getting very short; was due to come home in less than a week. But they said, you know, we really got just a two day mission. Come, go ahead for it, and. They got the information they needed, and they headed for the LZ, and were letting let them you know the chopper know that they were on the way, and the guy in front of him stepped on a bouncing Betty, and dodged it, which of course is almost unheard of, but with you know with the radio on him, he couldn't dodge it. He was right behind the guy, and it just shredded him, and the guys just picked him up and started running, and they said you know they got the handset on the radio, and they're saying you know to the chopper, get in quick because everybody in the neighborhood's going to have heard that, and they're going to be looking for us. They said we're at the LZ, it's already too hot, get to the backup. They said we can't get there, we're carrying this guy, and they said you got to get to the backup because we can't get in here, and so they got to the backup LZ and was some clicks away, so it took them a lot of time to get there. The corpsman jumped out before the chopper even hit the ground, put his fingers on his throat, put his fingers on his wrist, said he's dead, grabbed his tags, and realized he was looking down the barrels of seven M16s, and they were saying he's going, he's not staying. He said we're overloaded already, you're going to kill us. They said then you can stay, and they put him on the chopper, and of course corpsman came with him. But during the entire 45 minutes or an hour of flight, they never found one sign of life. They got him to the MASH unit, triage doc looked at him and said dead, and again looking at seven barrels of M16s, they said doc, we're not expecting
+And they asked him to go out one more time. He was getting very short; was due to come home in less than a week. But they said, you know, we really got just a two day mission. Come, go ahead for it, and. They got the information they needed, and they headed for the LZ, and were letting let them you know the chopper know that they were on the way, and the guy in front of him stepped on a bouncing Betty, and dodged it, which of course is almost unheard of, but with you know with the radio on him, he couldn't dodge it. He was right behind the guy, and it just shredded him, and the guys just picked him up and started running, and they said you know they got the handset on the radio, and they're saying you know to the chopper, get in quick because everybody in the neighborhood's going to have heard that, and they're going to be looking for us. They said we're at the LZ, it's already too hot, get to the backup. They said we can't get there, we're carrying this guy, and they said you got to get to the backup because we can't get in here, and so they got to the backup LZ and was some clicks away, so it took them a lot of time to get there. The corpsman jumped out before the chopper even hit the ground, put his fingers on his throat, put his fingers on his wrist, said he's dead, grabbed his tags, and realized he was looking down the barrels of seven M16s, and they were saying he's going, he's not staying. He said we're overloaded already, you're going to kill us. They said then you can stay, and they put him on the chopper, and of course corpsman came with him. But during the entire 45 minutes or an hour of flight, they never found one sign of life. They got him to the MASH unit, triage doc looked at him and said, "Dead."
+
+[02:31:26] Art Bell:  
+Uh-huh.
+
+[02:31:26] Caller 12:  
+And again looking at seven barrels of M16s, they said doc, we're not expecting
 
 [02:31:31] Art Bell:  
 About thirty-
@@ -2420,7 +2432,7 @@ Miracles.
 About 30 seconds, caller.
 
 [02:31:33] Caller 12:  
-Okay, okay, we've got to expect miracles, but you got to do what you can. They opened him up. They said, "There's nothing we can do." They put a toe tag, body bag, sent into the morgue. So he's now at about an hour and a half, two hours, maybe three already since there's been any sign of life. Three hours later, he woke up in the body bag, and they took him back. Took out about 15 or 20 feet of intestine, and he lost down from 185 to about 70 pounds.
+Okay, okay, we're not expecting miracles, but you got to do what you can. They opened him up. They said, "There's nothing we can do." They put a toe tag, body bag, sent into the morgue. So he's now at about an hour and a half, two hours, maybe three already since there's been any sign of life. Three hours later, he woke up in the body bag, and they took him back. Took out about 15 or 20 feet of intestine, and he lost down from 185 to about 70 pounds.
 
 [02:31:59] Art Bell:  
 But the point is, he was alive.

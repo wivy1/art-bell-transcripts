@@ -200,7 +200,13 @@ What I wanted to say was this: I had lived in New York for 10 years in Manhattan
 Some guy called me the other night and said they were an eyesore.
 
 [00:10:55] Caller 3 (Francis):  
-Oh, yeah, really? No, actually, I sort of thought they reminded me of big, expensive stereo speakers.
+Oh.
+
+[00:10:56] Art Bell:  
+Yeah, really.
+
+[00:10:56] Caller 3 (Francis):  
+No, actually, I sort of thought they reminded me of big, expensive stereo speakers.
 
 [00:11:01] Art Bell:  
 Well, however you felt about them, now they're gone, and it doesn't feel good when you look at the skyline of New York City, does it?

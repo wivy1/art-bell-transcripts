@@ -938,7 +938,13 @@ Oh, the big one up there. Yes, Cindy.
 Yeah, I wanted to know when's the next time you're going to have Mr. Scallion on, and in your opinion, do you think that the scenario, the latest one he predicted, has began since the earthquake in Russia happened?
 
 [01:09:23] Art Bell:  
-All right, thank you. Let's see. Next time I'm going to have Mr. Scallion on. Well, I don't know. We just we did a gigantic show with him, as you know, not long ago, four hours, four hours. It's the longest interview ever given to anybody by Gordon Scallion. So we'll wait a little while. I mean, Gordon will come back on if I ask him to.
+All right.
+
+[01:09:24] Caller 15 (Cindy):  
+Thanks.
+
+[01:09:24] Art Bell:  
+Thank you. Let's see. Next time I'm going to have Mr. Scallion on. Well, I don't know. We just we did a gigantic show with him, as you know, not long ago, four hours, four hours. It's the longest interview ever given to anybody by Gordon Scallion. So we'll wait a little while. I mean, Gordon will come back on if I ask him to.
 
 And now that may be influenced by what happens with this cycle. Now, the earthquake in Russia, about 30 miles from the Japanese coast, may well be, and according to Gordon Scallion, may well be the beginning of the cycle of the larger quakes. If it is, and if I see this cycle progress as we all fear that it might, then let me put it to you this way: before the cycle gets past South America, I will have Gordon-Michael Scallion back on. Depend on it. So I'm watching the present cycle very carefully, and we will see. How's that for an answer? Best I can do. East of the Rockies, you're on the air.
 
@@ -992,7 +998,7 @@ I appreciate your call, sir. Thank you. Yeah, I remember that. I remember that s
 
 I voted for Ross Perot. I agonized about that. I mean, I got so angry at Ross Perot when he dropped out, I could almost not go on the air. I was red faced, and then the campaign went on and on and on. I'm looking at George Bush and I'm looking at Bill Clinton. I'm going, I just can't do it. Got to sleep at night, and so I went for Ross Perot. And I can see a scenario building this time when I would go for a third-party candidate. Maybe. It depends on who the Republican nominee is. If it's Bob Dole, I may have a problem. Yeah, we'll see.
 
-I tell you, Newt Gingrich and Bill Clinton. Now there you'd have an election. There you'd have something worth the price of admission. There you'd have something that would be a ripum terum election of the century. If the O.J. Simpson trial is the trial of the century, this would be the election of the century, no doubt about it.
+I tell you, Newt Gingrich and Bill Clinton. Now there you'd have an election. There you'd have something worth the price of admission. There you'd have something that would be a rip-'em, tear-'em election of the century. If the O.J. Simpson trial is the trial of the century, this would be the election of the century, no doubt about it.
 
 First-time caller line, you're on the air.
 

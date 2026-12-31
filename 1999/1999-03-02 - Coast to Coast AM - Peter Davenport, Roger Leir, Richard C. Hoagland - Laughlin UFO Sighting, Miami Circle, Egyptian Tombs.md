@@ -45,7 +45,13 @@ We certainly did, Art, and it was more than just an ordinary UFO sighting to me.
 You mean what you saw in Laughlin?
 
 [00:07:34] Roger Leir:  
-No, what we saw, what I've seen previous, like the fireball that we saw over the freeway and the disc over Rocketdyne.
+No, what we saw, what I've seen previous, like the fireball that we saw over the freeway and-
+
+[00:07:40] Art Bell:  
+Well-
+
+[00:07:40] Roger Leir:  
+The disc over Rocketdyne.
 
 [00:07:41] Art Bell:  
 It's entirely possible that may have been our stuff. Who knows? I know that a sighting that we had that Peter reported on, I think last week, did in fact turn out to be a launch from Vandenberg. I was able to confirm that much. But I thought what was interesting was the people that called and described what they saw described accurately the launch of a rocket. I mean that is in fact what they described. So it was very interesting to find out after the fact that what we had described was in fact what it turned out to be, and it could have been not ours, but it turned out to be ours, and it also turned out that the descriptions that people gave were roughly accurate. Peter?

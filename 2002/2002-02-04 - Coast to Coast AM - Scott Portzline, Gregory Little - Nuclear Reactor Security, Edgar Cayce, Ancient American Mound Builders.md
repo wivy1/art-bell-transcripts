@@ -1792,7 +1792,13 @@ Last night on Discovery, they had again a replay of the program on spontaneous h
 Oh yeah, yeah.
 
 [01:38:52] Caller 7:  
-And I have a tremendous amount of electrical, static electrical energy in me, but much more than the normal person. You know, a friend who's the same way.
+And I have a tremendous amount of electrical, static electrical energy in me, but much more than the normal person.
+
+[01:39:01] Art Bell:  
+You know, you-
+
+[01:39:01] Caller 7:  
+And I have a friend who's the same way.
 
 [01:39:02] Art Bell:  
 You don't think you're a candidate, do you?

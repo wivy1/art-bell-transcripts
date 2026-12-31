@@ -611,10 +611,16 @@ Yeah.
 You know, running-
 
 [00:55:55] Kevin Mitnick:  
-You know, fortunately that, fortunately that that that portion of my life's over. And-
+You know, fortunately that portion of my life's over. And-
 
 [00:55:59] Art Bell:  
-Okay, let's be clear though you never you never actually compromised the security of the United States government. You never went into CIA, if I-
+Okay, let's be-
+
+[00:56:00] Kevin Mitnick:  
+Yeah.
+
+[00:56:00] Art Bell:  
+Clear, though. You never actually compromised the security of the United States government. You never went into CIA, if I-
 
 [00:56:08] Kevin Mitnick:  
 No, no, no, no.
@@ -1067,7 +1073,7 @@ Yeah.
 Using technical-
 
 [01:23:15] Art Bell:  
-It's grifting.
+It's grifting. That's what it's called.
 
 [01:23:17] Kevin Mitnick:  
 Well, grifting is more- No, grifting. When you look at grifting, Art, it's more of you're grifting for cash. You're basically conning people out of money.
@@ -2339,13 +2345,10 @@ Okay.
 I mean, basically,
 
 [02:24:55] Caller 10:  
-I mean, it's just not something where you go www. Say Coronado Public Library.
+I mean, it's just not something where you go www dot, say, Coronado Public Library dot com.
 
 [02:24:58] Kevin Mitnick:  
-No, no, no, no, no.
-
-[02:24:59] Kevin Mitnick:  
-It's basically analyzing the target system, analyzing the company, analyzing the people, analyzing the technology they use.
+No, no, no, no, no. It's basically analyzing the target system, analyzing the company, analyzing the people, analyzing the technology they use.
 
 [02:25:07] Caller 10:  
 Okay.

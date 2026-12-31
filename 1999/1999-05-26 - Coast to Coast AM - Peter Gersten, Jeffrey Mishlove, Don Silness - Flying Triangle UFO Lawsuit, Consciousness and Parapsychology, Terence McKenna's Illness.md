@@ -1302,7 +1302,13 @@ Or that the coral reefs worldwide are dying.
 That's right. These things, because they happen slowly and gradually, very often, they don't get our attention the way these dramatic events do.
 
 [01:33:55] Art Bell:  
-So these little things, relatively, as compared to something that would threaten the existence of mankind, hard as Columbine was, it's not in the category of threatening all of mankind. Or maybe it is. I don't know. Anyway, those things are capturing our attention. The O.J.s, the big, the trials, is sensational stuff, is keeping our attention while Rome burns.
+So these little things, relatively, as compared to something that would threaten the existence of mankind-
+
+[01:34:02] Jeffrey Mishlove:  
+Mm-hmm.
+
+[01:34:03] Art Bell:  
+Horrid as Columbine was, it's not in the category of threatening all of mankind. Or maybe it is. I don't know. Anyway, those things are capturing our attention. The O.J.s, the big, the trials, is sensational stuff, is keeping our attention while Rome burns.
 
 [01:34:20] Jeffrey Mishlove:  
 I think it has to do in part with the way the brain is wired. That you know, we grew up in the jungles and the savannas of Africa, and we had to be concerned that a tiger might jump out from behind a bush at us.

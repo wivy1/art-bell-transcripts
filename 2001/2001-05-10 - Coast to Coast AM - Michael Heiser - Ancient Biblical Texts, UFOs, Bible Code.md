@@ -2372,10 +2372,10 @@ I was just kidding you. I can't tell a Wiccan from a Catholic.
 Okay,
 
 [03:06:11] Art Bell:  
-Is there really a way now that most people can?
+Is there really a way, now that we're on the subject?
 
-[03:06:14] Caller 18:  
-You can sort of tell sometimes about by jewelry. A lot of times you see really understated stuff, a little Celtic knotwork pattern, a lot of silver jewelry, things like that.
+[03:06:13] Caller 18:  
+Oh, some of us can. You can sort of tell sometimes about by jewelry. A lot of times you see really understated stuff, a little Celtic knotwork pattern, a lot of silver jewelry, things like that.
 
 [03:06:24] Art Bell:  
 I'll have to be watching for it now.

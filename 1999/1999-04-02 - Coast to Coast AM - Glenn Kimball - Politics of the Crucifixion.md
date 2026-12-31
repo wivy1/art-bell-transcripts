@@ -511,10 +511,10 @@ However, he didn't say anything about the year.
 That's true. That's true. I think it probably violates the spirit of what was said, but it is true.
 
 [00:54:16] Glenn Kimball:  
-It is violating the spirit of what was said, without doubt. And pardon me for being that blasphemous and suggesting that.
+It is violating the spirit of what was said, without doubt. And pardon me for being that blasphemous and suggesting that. Except-
 
 [00:54:24] Art Bell:  
-Except, all right, that's the Art Bell show.
+That's all right, that's the Art Bell show.
 
 [00:54:26] Glenn Kimball:  
 Except to suggest that the alignment of the stars was not; they could not predict accurately in history the movements of the stars. They only had prophecies of their positions. But today, in our day, we can predict the movement of the stars. We can. They couldn't predict, for example, the emergence of the Star of Bethlehem. They did not know when it would occur, which was the merger of Jupiter and Saturn in the constellation of Pisces. But we can predict the alignment of the planets that in the cosmogenesis of the Mayan and Inca structure. We can predict when that alignment of stars will occur, and that'll occur in the spring of 2012.
@@ -1023,7 +1023,7 @@ Yeah, well-
 You know, it's been great talking to you guys. Thank you so much.
 
 [01:42:04] Art Bell:  
-Thank you very much.
+Thank you very much for the-
 
 [01:42:04] Caller 3:  
 And Art, congratulations again on being a big shot.

@@ -1516,7 +1516,7 @@ First-time caller to you.
 Yes, ma'am.
 
 [01:37:40] Caller 24:  
-Through.
+I got through.
 
 [01:37:41] Art Bell:  
 You did. Where are you?

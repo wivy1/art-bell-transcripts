@@ -982,10 +982,16 @@ Hey, Art, hey Dave. He kind of answered the question, and my question was why is
 Okay, so you're telling us about a sighting you had. Do you have any questions, Ray, for David?
 
 [01:55:09] Caller 3 (Ray):  
-Yeah, why that technology is not being used if it's out there? You know, if it's I saw it myself, and why?
+Yeah, why that technology is not being used if it's out there? You know, if it's I saw it myself, and why isn't it, you know, out in the air?
 
 [01:55:17] Art Bell:  
-Okay, well, it's out in the air, and millions and millions of Americans have had similar sightings, and it is a very good question, David. If you have the answer to it, well, if really if all of this technology exists, where is it in our moment of need, and certainly the moment of need arrived some time ago.
+Okay, well, it's- Yeah, and millions and millions of Americans have had similar sightings, and it is a very good question, David. If you have the answer to it-
+
+[01:55:26] David B. Sereda:  
+Well, I-
+
+[01:55:27] Art Bell:  
+If really if all of this technology exists, where is it in our moment of need, and certainly the moment of need arrived some time ago.
 
 [01:55:36] David B. Sereda:  
 Well, like I said before, I don't think we have a need to be flying around anti-gravity craft as civilians, but I think we have. There are certain uses to anti-gravity, as I mentioned before. If you can reduce the weight of a vehicle in relation to gravity, it takes way less energy to move it around, and we can get off foreign oil and a steady curve towards sustainability. So-

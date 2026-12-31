@@ -1852,7 +1852,7 @@ Oh, yeah.
 I'd have heard that too.
 
 [02:46:27] Caller 15:  
-And Darwin was known for his theory on survival of the fittest or survival of the most adaptable, as it were. So, if this theory is true, and well, how would wouldn't the longevity of the human race species rely on becoming or becoming more adaptable to the world or environment around him? And what would what's your opinion on that?
+And Darwin was known for his theory on survival of the fittest or survival of the most adaptable, as it were. So, if this theory is true, and well, how would wouldn't the longevity of the human male species rely on becoming or becoming more adaptable to the world or environment around him? And what would what's your opinion on that?
 
 [02:46:49] Bryan Sykes:  
 Yeah, that's right. I mean, well, not all species manage to adapt, though. So that's the problem that when the environment changes, some species and we've seen extinctions. Most species become extinct, of course. That it's not necessary that we or any other species will be able to adapt to changes. And the faster they happen, the more the less likely we are to adapt. Actually, interestingly, the average life expectancy of a species when it starts or when it becomes extinct is only 100,000 years. So extinctions are happening all the time.
