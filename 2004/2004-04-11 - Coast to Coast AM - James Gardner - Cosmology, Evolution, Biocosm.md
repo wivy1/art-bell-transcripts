@@ -1769,7 +1769,7 @@ We only have a short time here, so.
 Oh, sorry, and just with respect to like you know the beginning of God, like Saint Anselm's definition that anything that you can conceive of more than is ultimately goes back to what God is. So I was wondering if, in keeping with the Pope, connecting the Big Bang with Genesis, if perhaps your guest's information connects with what's prophesied in Revelation. James.
 
 [02:05:31] James Gardner:  
-Oh boy, I don't know the answer to that question because I'm. I guess I'm not as familiar with the specific author that made the connections that he was describing. But I think that you see a lot of the themes of creation and destruction echoed in science and religion, and the connection is often accidental or fortuitous, but in some cases, as I said at the very beginning, the very irrational faith in the rationality of nature-that connection is what made science possible, and it was religion that made science possible.
+Oh boy, I don't know the answer to that question because I'm - I guess I'm not as familiar with the specific author that made the connections that he was describing. But I think that you see a lot of the themes of creation and destruction echoed in science and religion, and the connection is often accidental or fortuitous, but in some cases, as I said at the very beginning, the very irrational faith in the rationality of nature-that connection is what made science possible, and it was religion that made science possible.
 
 [02:06:19] Art Bell:  
 And that's as much of a tip of the hat to religion as you're really going to be making, right?

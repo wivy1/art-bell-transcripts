@@ -999,7 +999,7 @@ Oh, our home is a passive solar home. It's also an active solar home. By that I 
 Right.
 
 [00:58:14] Richard Perez:  
-That's the passive angle. The building is super insulated. It's about R30 in the walls and R60 in the ceilings, and it also has an active solar heating system with four flat panels on the roof that drive a thermal slab on the ground level of the building, and this slab is concrete, and it has and it's faced with beautiful Spanish tiles, and it has tubing embedded in the slab. So when the sun comes up, the differential thermostat says, "Hey, the collectors are hotter than the floor. Let's pump heat," and it runs all day long.
+That's the passive angle. The building is super insulated. It's about R30 in the walls and R60 in the ceilings, and it also has an active solar heating system with four flat panels on the roof that drive a thermal slab on the ground level of the building, and this slab is concrete, and it has - and it's faced with beautiful Spanish tiles, and it has tubing embedded in the slab. So when the sun comes up, the differential thermostat says, "Hey, the collectors are hotter than the floor. Let's pump heat," and it runs all day long.
 
 [00:58:59] Art Bell:  
 So I want to get this straight. These tubes are embedded. You put them in and then pour concrete over them. Is that correct?
