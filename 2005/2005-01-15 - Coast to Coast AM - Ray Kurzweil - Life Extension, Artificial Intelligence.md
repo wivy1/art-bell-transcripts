@@ -1608,7 +1608,7 @@ Yeah, I mean the Protestant ethic supports the idea of work, creative work, bett
 Well, I guess what some would say, Ray, is that we are, in the sense that we understood a god, about to become gods. That is, creators, and that's - it's an interesting argument. I mean, the technological advances that you're describing do lead to the point where many would say we would be able to do god-like things, right?
 
 [02:20:55] Ray Kurzweil:  
-Well, you know, we are our technology and our reach as humans through our technology is expanding exponentially. It may seem from today's perspective, or what will be feasible many decades from now, may seem from today's perspective to be infinite. But actually, you know, when we get there, it won't be infinite. It'll just be you know a lot more capable than today.
+Well, you know, we are - our technology and our reach as humans through our technology is expanding exponentially. It may seem from today's perspective - or what will be feasible many decades from now, may seem from today's perspective to be infinite. But actually, you know, when we get there, it won't be infinite. It'll just be you know a lot more capable than today.
 
 [02:21:23] Art Bell:  
 Well, creation.
