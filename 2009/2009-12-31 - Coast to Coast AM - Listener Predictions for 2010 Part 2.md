@@ -460,7 +460,13 @@ I've been keeping track. I get these emails every day. Your email entered in a l
 Yeah, I wish.
 
 [00:33:33] Art Bell:  
-All right. All right. Thank you for watching and take care. I've got your prediction. More of the fraud type emails about global warming and leading to some sort of action. I'm not kidding about my email address. It may be because I'm very public person. I don't know, but my email address is just unreasonably lucky. I mean, every day, every day, I win millions and millions of dollars. And if that's not, if of course, it's no wonder that Nigeria is relatively broke. They keep giving away all their money. Hey, amazing! Well, wild card line, you're on the air. Good morning.
+All right. All right.
+
+[00:33:34] Caller 9:  
+Right now, right-
+
+[00:33:34] Art Bell:  
+Thank you very much and take care. I've got your prediction. More of the fraud type emails about global warming and leading to some sort of action. I'm not kidding about my email address. It may be because I'm very public person. I don't know, but my email address is just unreasonably lucky. I mean, every day, every day, I win millions and millions of dollars. And if that's not, if of course, it's no wonder that Nigeria is relatively broke. They keep giving away all their money. Hey, amazing! Well, wild card line, you're on the air. Good morning.
 
 [00:34:17] Caller 10 (Jennifer):  
 Hi, Art.

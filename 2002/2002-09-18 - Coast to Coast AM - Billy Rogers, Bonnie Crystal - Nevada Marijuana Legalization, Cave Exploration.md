@@ -58,7 +58,13 @@ Nevertheless, he said he was against it. And I read in the newspaper this mornin
 Wow!
 
 [00:08:44] Billy Rogers:  
-Now we will put him on economy class, so you know we're not going to spend a lot of money to get him out here. Yeah. And I don't think they'll take us up on his offer. But the fact of the matter is, what the federal government
+Now we will put him on economy class, so you know we're not going to spend a lot of money to get him out here.
+
+[00:08:49] Art Bell:  
+Yeah.
+
+[00:08:49] Billy Rogers:  
+And I don't think they'll take us up on his offer. But the fact of the matter is, what the federal government
 
 [00:08:54] Art Bell:  
 Very unlikely, very unlikely, Billy.
@@ -1735,7 +1741,7 @@ So in other words, you had to have medical knowledge, right?
 Yeah, that makes sense. And that made me kind of get beyond it, but still, there's that little twinge back inside me, you know, that says, "Ooh, don't."
 
 [02:03:04] Art Bell:  
-What are the hardships when you descend really far into the earth? We hear a lot about you know the glamorous side of it. What about the hardship side of it?
+What are the hardships when you descend really far into the earth? We hear a lot about you know the glamour side of it. What about the hardship side of it?
 
 [02:03:16] Bonnie Crystal:  
 Well, I think to a certain extent, the caving is the dirty science. A lot of scientists don't want to do it because you get muddy, sometimes covered in mud or bat guano from head to toe.

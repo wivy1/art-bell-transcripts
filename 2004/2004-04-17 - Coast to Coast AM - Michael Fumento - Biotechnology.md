@@ -671,10 +671,10 @@ That's remarkable.
 That's remarkable. It is now, mind you, the old three standbys can still be used.
 
 [01:01:08] Art Bell:  
-Now, what kind of success rate has this met with thus far?
+Now, what kind of success rate has this met with thus far? Do you know?
 
-[01:01:15] Michael Fumento:  
-You know, Neovastat appears to be fairly marginal, and it's the study that got it approved by the FDA. It only extended the lives of people with colorectal cancers by an average of about five months. Doesn't sound like much, but these were all people who were on death's door, or they wouldn't have been in the trial.
+[01:01:16] Michael Fumento:  
+Neovastat appears to be fairly marginal, and it's the study that got it approved by the FDA. It only extended the lives of people with colorectal cancers by an average of about five months. Doesn't sound like much, but these were all people who were on death's door, or they wouldn't have been in the trial.
 
 [01:01:36] Art Bell:  
 Gotcha.
@@ -956,7 +956,13 @@ So they put in a properly working gene.
 They put in a properly working gene.
 
 [01:23:50] Michael Fumento:  
-Right. That's basically what gene therapy- Gene therapy is either you're exchanging genes or you're fixing a gene that's already there.
+Right.
+
+[01:23:50] Art Bell:  
+Now-
+
+[01:23:50] Michael Fumento:  
+That's basically what gene therapy- Gene therapy is either you're exchanging genes or you're fixing a gene that's already there.
 
 [01:23:56] Art Bell:  
 Now, how do they get it in there? Do they vector in this gene on some on the back of some kind of virus, or how do they get it into you?

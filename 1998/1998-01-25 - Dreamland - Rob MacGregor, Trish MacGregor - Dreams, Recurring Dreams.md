@@ -307,20 +307,32 @@ Yeah, that's true.
 [00:17:41] Art Bell:  
 All right, wildcard line. You're on the air with the MacGregors. Hello.
 
-[00:17:44] Caller 3:  
-Good evening. How you doing, Art? I hear you're moving to FM over here in Las Vegas. Is that true?
+[00:17:44] Caller 3 (Tony):  
+Good evening. How you doing, Art?
+
+[00:17:46] Art Bell:  
+Okay.
+
+[00:17:46] Caller 3 (Tony):  
+I hear you're moving to FM over here in Las Vegas. This is Tony.
 
 [00:17:49] Art Bell:  
 That's true.
 
-[00:17:50] Caller 3:  
-And I think I'm really glad to hear that because FM's more popular, and there's so many more listeners. What station is it?
+[00:17:50] Caller 3 (Tony):  
+And I think I'm really glad to hear that because FM's more popular, and there's so many more listeners. And which station is it?
 
 [00:17:59] Art Bell:  
 Well, we'll announce that in about a week.
 
-[00:18:02] Caller 3:  
-Okay. All righty. I have a one question for your guests, MacGregors. Do you think people that are schizophrenic, bipolar, or suffering from attention deficit hyperactive disorders or other abnormalities like retardation, et cetera, et cetera, that have extremely realistic dreams and do so consecutively every night, can in effect make predictions about future events more accurately than your average normal working brain person? And I'll listen off the air.
+[00:18:02] Caller 3 (Tony):  
+Okay. All righty. I have one question for your guests,
+
+[00:18:06] Art Bell:  
+Sure.
+
+[00:18:06] Caller 3 (Tony):  
+MacGregors. Do you think people that are schizophrenic, bipolar, or suffering from attention deficit hyperactive disorders or other abnormalities like retardation, et cetera, et cetera, that have extremely realistic dreams and do so consecutively every night, can in effect make predictions about future events more accurately than your average normal working brain person? And I'll listen off the air.
 
 [00:18:30] Art Bell:  
 All right.
@@ -457,8 +469,17 @@ Yeah. And well, I had another dream. Well, I had-I kind of wanted to have a litt
 [00:27:15] Art Bell:  
 Well, that sounds like you were out of body.
 
-[00:27:16] Caller 5 (Joey):  
-Yeah, it does. I really was like I felt like I was out of body, and I never heard about it until I started listening to you know.
+[00:27:16] Trish MacGregor:  
+Yeah, sure does.
+
+[00:27:17] Caller 5 (Joey):  
+Right.
+
+[00:27:17] Rob MacGregor:  
+Definitely.
+
+[00:27:18] Caller 5 (Joey):  
+I really was like I felt like I was out of body, and I never heard about it until I started listening to, you know, some of the topics.
 
 [00:27:26] Art Bell:  
 Okay, well, you may well have been out of body.
@@ -935,7 +956,13 @@ I mean, that could be... that could be part of it, you know.
 Uh huh.
 
 [00:45:00] Trish MacGregor:  
-The window. Quite often in dreams, windows tend to symbolize, you know, the things we were talking about before about a portal, doorway to something, something, some larger picture.
+The window. Quite often in dreams, windows tend to symbolize, you know, the things we were talking about before about a portal,
+
+[00:45:10] Caller 11:  
+Uh-huh.
+
+[00:45:11] Trish MacGregor:  
+Doorway to something, something, some larger picture.
 
 [00:45:15] Caller 11:  
 Yeah.

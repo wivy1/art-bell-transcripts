@@ -1252,10 +1252,16 @@ Yeah, I personally, it's strange.
 Do you actually get out and stalk the Jersey nights?
 
 [01:10:05] Caller 11:  
-No, I wouldn't call it stalking. I like to help people. You know that
+No, I wouldn't call it stalking. I like to help people. You know that-
 
 [01:10:09] Art Bell:  
-You like to help people. You would call it helping them.
+You like to help people. You would-
+
+[01:10:10] Caller 11:  
+Yeah.
+
+[01:10:10] Art Bell:  
+Call it helping them.
 
 [01:10:14] Caller 11:  
 Well, you know, some people have problems. You know, and you know, I like to help them.
@@ -1348,10 +1354,22 @@ Mm-hmm.
 And here we've got the Russians who claim they've got a satellite in orbit that can create cyclones. Now, what's wrong with this picture? Go ahead. I'm done. I mean, what's wrong with that picture? I mean, we're putting up a satellite to try to improve forecasting, and the Russians are saying they've got one that can create cyclones.
 
 [01:14:13] Caller 12 (Steve):  
-My mind is working on something else. I think Ed knows something that we don't know. I mean, obviously he may know something here, and he probably does. But
+My mind is working on something else. I think Ed knows something that we don't know. I mean, obviously-
+
+[01:14:18] Art Bell:  
+Well, he may know something else.
+
+[01:14:18] Caller 12 (Steve):  
+He may know something here, and he probably does. But-
 
 [01:14:21] Art Bell:  
-He may have. He may know something else. That's why he's going to the islands. All right. Well, I don't know. That could be. It may be that Ed is not telling us everything. That could be. On my combo line, you're on the air. Hello.
+He may have. He may-
+
+[01:14:22] Caller 12 (Steve):  
+I think he knows something else. That's why he's going to the islands.
+
+[01:14:26] Art Bell:  
+All right. Well, I don't know. That could be. It may be that Ed is not telling us everything. That could be. On my combo line, you're on the air. Hello.
 
 [01:14:37] Caller 13 (Felix):  
 Hello.
@@ -3135,11 +3153,23 @@ Yeah.
 [02:17:01] Art Bell:  
 Why are you there?
 
-[02:17:05] Caller 21:  
-I'm.
+[02:17:03] Caller 21:  
+Um, I'm, uh-
 
 [02:17:06] Art Bell:  
-I mean, when I last talked to you were free. You were telling us things. You were telling us things about what's coming for mankind. In fact, I played the tape a little while ago.
+I mean, when I last talked to you, you were free.
+
+[02:17:10] Caller 21:  
+Yes.
+
+[02:17:10] Art Bell:  
+You were telling us things. You were telling us things about what's coming for-
+
+[02:17:14] Caller 21:  
+Yeah.
+
+[02:17:14] Art Bell:  
+Mankind. In fact, I played the tape a little while ago.
 
 [02:17:17] Caller 21:  
 I know. I heard it. I heard that the doctors-they were-they were laughing. I'm much better now. Well, I don't want to give you the wrong impression.

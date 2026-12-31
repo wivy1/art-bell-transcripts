@@ -660,10 +660,10 @@ No, but I can't believe I got through. Is this the one and only Mr. Art Bell?
 It is. You're not Jack W., huh?
 
 [00:41:53] Caller 6 (Jack):  
-No, unfortunately, I wish I was.
+No, unfortunately, I wish I was, apparently.
 
 [00:41:56] Art Bell:  
-Apparently, you're another Jack.
+You're another Jack.
 
 [00:41:57] Caller 6 (Jack):  
 I'm a Jack. I am Jack from Miami, Florida.

@@ -410,7 +410,7 @@ They were picking up what was termed fast walkers, something that was coming in 
 25,000 miles an hour.
 
 [00:49:28] Ed Dames:  
-Yes, they did not appear to be bolides or meteors, that rocks. They appeared to be something else, and one of these photos eventually made it to my unit under the table through a defense science network, and I used this as a target. And what I did was prepare a report for NORAD, and we went back to NORAD, and I said this: I said, "Okay, we did take a look at this, and these objects are machines, and they're and the reply was, well, are they Russian? I said, no, they're not Russian. In fact, they're not from around here, and the question was, where are they from? And I said, they're originating from just below the surface of the planet Mars. And that was all they wanted to hear. Thank you very much, and goodbye.
+Yes, they did not appear to be bolides or meteors, that rocks. They appeared to be something else, and one of these photos eventually made it to my unit under the table through a defense science network, and I used this as a target. And what I did was prepare a report for NORAD, and we went back to NORAD, and I said this: I said, "Okay, we did take a look at this, and these objects are machines, and they're and the reply was, well, are they Russian? I said, no, they're not Russian. In fact, they're not from around here, and the question was, where are they from? And I said, they're originating from just below the surface of the planet Mars. And that was all they wanted to hear. Thank you very much, and goodbye. Because-
 
 [00:50:27] Art Bell:  
 Really?
@@ -506,10 +506,10 @@ Let me tell you what PSI TECH stands by. There is a in the Cydonia region. There
 Do you really intend to say man-made?
 
 [00:57:48] Ed Dames:  
-Yes, yes. It was there was a race on Mars that we've done a lot of work looking back in time through time and putting together using the same technologies that we use to support military operations. We can move back in time and look at that. There was a race there that built that structure.
+Yes, yes. It was there was a race on Mars that we've done a lot of work looking back in time through time and putting together using the same technologies that we use to support military operations. We can move back in time and look at that. There was a race there that built that structure, yes.
 
 [00:58:10] Art Bell:  
-Yes, a race of earlier man or a race of other beings is what I'm asking.
+A race? A race of earlier man or a race of other beings is what I'm asking.
 
 [00:58:19] Ed Dames:  
 They were very much human, humanoid, very much the gas requirement, the gases that they breathed were different, but they were not too unlike us in their features, I call them Phoenician mestizo. They are they had sort of olive skin and sort of a an Andean homo type of a body, and they their race disappeared in a very catastrophic event.
@@ -2051,7 +2051,7 @@ Hook up with like-minded people because that's the only way that life is going t
 All right, East of the Rockies, you're on the air with Major Ed Dames. Where are you, please?
 
 [02:53:24] Caller 21 (John):  
-Hi, I'm. This is John in Philadelphia.
+Hi, I'm in- This is John in Philadelphia.
 
 [02:53:26] Art Bell:  
 Yes, John.

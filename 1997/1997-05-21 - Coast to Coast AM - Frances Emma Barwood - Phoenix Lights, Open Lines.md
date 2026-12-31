@@ -509,10 +509,10 @@ I think that it's you know the old how do we sell newspapers type thing, and you
 Yeah, that's another good question. A lot of people in Phoenix called me and asked about that.
 
 [00:38:48] Frances Emma Barwood:  
-Yeah, that I still don't understand till this day, but. Maybe
+Yeah, that I still don't understand till this day, but-
 
 [00:38:52] Art Bell:  
-They were waiting for Benson to finish his cartoon.
+Maybe they were waiting for Benson to finish his cartoon.
 
 [00:38:54] Frances Emma Barwood:  
 I guess, but you know it's real curious to me. It's just real curious. I figure, hey, why not? Let's look at the whole darn thing and you know do process of elimination. And if it is you know some military thing, well then the military should say, hey, listen, it was one of ours. We're doing some secret stuff. And I'd say, "Okay."
@@ -1272,7 +1272,7 @@ Through your senator.
 [01:17:59] Frances Emma Barwood:  
 We have a senator who's sort of interested in this, and I'm going to call him and ask, you know, if he could ask the Air Force to investigate this, I was hoping that the city would initiate that. As because I mean, I'm just a council person.
 
-[01:18:15] Caller 8:  
+[01:18:15] Art Bell:  
 Sure.
 
 [01:18:16] Frances Emma Barwood:  

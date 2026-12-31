@@ -50,16 +50,28 @@ I certainly am. And yet, so that you might know, Jim, I've interviewed probably 
 Right. Oh yeah, I know you have. I know that you've spoken to Dave Morehouse and many others. The but here's what's interesting: out of the seven remote viewers, five immediately knew that they were looking at UFOs.
 
 [00:13:37] Art Bell:  
-But you know, doesn't that Jim then say something about the nature of the aliens? That the remote viewers have encountered these beings again and again, even dating back to the military program, where the military didn't want them to encounter this kind of thing.
+But you know, doesn't that Jim then say something about the nature of the aliens? That the remote viewers have encountered these beings again and again, even dating back to the military program,
 
-[00:13:57] Jim Marrs:  
+[00:13:53] Jim Marrs:  
 Right.
 
-[00:13:57] Art Bell:  
-They were encountering it, according to Adams and others. They were encountering beings they just simply could not explain. In fact, some of them got so disturbed they got blown out of the program. Was it?
+[00:13:54] Art Bell:  
+where the military didn't want them to encounter this kind of thing.
 
-[00:14:08] Jim Marrs:  
-That's right. And some of their superiors said, "I don't want to hear about this." Yeah. It was very disturbing to them too. And again, there now we're bumping up against the mindset situation. And it's not in the book, Art, but I heard a great story just a week or two ago that to me defines mindset. It seems that back in the '50s, a plane load of army officers were flying along, and they encountered a huge, glowing orange, cylindrical UFO, which circled around their plane, flew alongside for a while, and finally shot straight up and went out of sight. And after they landed, one of these army officers, who happened to be a psychiatrist, was asked, "Did you see the UFO?" And his reply was, "Yes, but I turned my head because I don't believe in those things." Now that's mindset.
+[00:13:56] Jim Marrs:  
+That's right. Mm-hmm.
+
+[00:13:57] Art Bell:  
+They were encountering it, according to Ed Dames and others. They were encountering beings they just simply could not explain. In fact, some of them got so disturbed they got blown out of the program 'cause of it.
+
+[00:14:09] Jim Marrs:  
+That's right. And some of their superiors said, "I don't want to hear about this," you know.
+
+[00:14:12] Art Bell:  
+Yeah.
+
+[00:14:13] Jim Marrs:  
+It was very disturbing to them too. And again, there now we're bumping up against the mindset situation. And it's not in the book, Art, but I heard a great story just a week or two ago that to me defines mindset. It seems that back in the '50s, a plane load of army officers were flying along, and they encountered a huge, glowing orange, cylindrical UFO, which circled around their plane, flew alongside for a while, and finally shot straight up and went out of sight. And after they landed, one of these army officers, who happened to be a psychiatrist, was asked, "Did you see the UFO?" And his reply was, "Yes, but I turned my head because I don't believe in those things." Now that's mindset.
 
 [00:14:58] Art Bell:  
 Actually, it's kind of like my wife. I'm serious. We have seen two, Jim, and she does not want to see those things. She doesn't like to talk about them, and because of the nature of the material that I deal with in the last three years, we have four years. We've seen two, and I made her come on the air both times reluctantly to back me up.

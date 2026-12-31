@@ -706,7 +706,7 @@ No difference.
 And I just couldn't quite get up the energy to climb up through this. Well, for one thing, the passage was up above my head, and I had to climb up to this passage and then start to snake my body through with my hands above my head and pushing with my toes.
 
 [00:57:51] Art Bell:  
-Why?
+My God.
 
 [00:57:52] Bonnie Crystal:  
 And I couldn't quite do it, and I got really, really frustrated and felt claustrophobic.
@@ -724,7 +724,13 @@ How much in common? Out of curiosity, you know, I've done a number of shows rece
 There's a lot of similarities to it. In fact, cavers and mountaineers are cousins in the same sort of technical endeavor, and we use a lot of similar equipment, a lot of similar techniques. Yeah, like you say, the difference is that cavers go down before they go up, and it's just the opposite with mountaineers. So a lot of times, but the other thing that's basically different about caving from mountaineering is that we don't get to pick our route. Mother Nature has picked the route for us, and we, if we're going to pursue it, we have to take whatever Mother Nature has handed us.
 
 [00:59:26] Art Bell:  
-Bonnie, are there frequently many choices that you can make? I mean, when you get, for example, into a cave that not a human foot has traversed before, are there kind of, you know, forks in the road as you go down? Various- You're going to have to excuse me because the amount of caving I've done is restricted to Journey to the Center of the Earth with Pat Boone, and so I'm going to sit here and I'm going to remember a lot of that. But there were a lot of sort of forks in the road as they went down.
+Bonnie, are there frequently many choices that you can make? I mean, when you get, for example, into a cave that not a human foot has traversed before, are there kind of, you know, forks in the road as you go down? Various- You're going to have to excuse me because the amount of caving I've done is restricted to Journey to the Center of the Earth with Pat Boone.
+
+[00:59:52] Bonnie Crystal:  
+Right.
+
+[00:59:52] Art Bell:  
+And so I'm going to sit here and I'm going to remember a lot of that. But there were a lot of sort of forks in the road as they went down.
 
 [01:00:00] Bonnie Crystal:  
 There is a lot of forks in the road passages. You can decide to take the left passage or the right passage or the one above or the one below, and sometimes your choice of passage can lead to wonderful, beautiful places, and sometimes your choice of passage can lead to really slimy, muddy, guano-filled passages.
@@ -2656,10 +2662,10 @@ Good.
 So generally, the danger of caves, both rattlesnakes and also in some areas of the world, asps or cobra-like snakes, and one called a cave racer, which is a long black snake about 10 feet long.
 
 [02:48:36] Art Bell:  
-Oh, all right. Hold on, Bonnie. We're at the bottom of the hour. Caller, hold on. I'll let you ask question number two after the break. All right?
+Oh, all right. Listen, folks. Hold on, Bonnie. We're at the bottom of the hour. Caller, hold on. I'll let you ask question number two after the break. All right?
 
 [02:48:43] Caller 12:  
-All right.
+All right. Thank-
 
 [02:48:43] Art Bell:  
 All right. This is where we take a break. You're listening to Coast to Coast AM, where anything can happen.

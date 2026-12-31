@@ -98,7 +98,13 @@ Earlier. Yeah, that's actually been debunked several times. That the lead batch 
 Right.
 
 [00:17:09] Caller 2 (Mike):  
-To do that, they need the original firearm. I just - that science has been debunked several times, and there are some experts that do testify on behalf of defendants from time to time. I don't remember the name of the organization that has done that research, but it is very conclusive that you know just because a bullet came from batch A one, it doesn't mean it couldn't have come from batch C two.
+To do that, they need the original firearm. I just - that science has been debunked several times, and-
+
+[00:17:16] Art Bell:  
+Okay.
+
+[00:17:17] Caller 2 (Mike):  
+There are some experts that do testify on behalf of defendants from time to time. I don't remember the name of the organization that has done that research, but it is very conclusive that you know just because a bullet came from batch A one, it doesn't mean it couldn't have come from batch C two.
 
 [00:17:36] Art Bell:  
 I hear you. Yeah, I'm not an- I'm far from an expert on that, and I think long after you and I are long gone, sir, they're going to still be debating that assassination.
@@ -356,7 +362,7 @@ Uh huh. That's solid science. So you think there's a new ice age coming?
 I think that there, at least a mini ice age. Yes.
 
 [00:27:03] Art Bell:  
-And where are you located again?
+Uh-huh. And where are you located again?
 
 [00:27:05] Caller 6:  
 Right now I'm at Barstow, California. I'm a truck.
@@ -1074,7 +1080,13 @@ Yeah, well, that's what, that's what.
 But you're wandering beyond that. You're wondering beyond that, and quite clearly, you're flirting with the possibility that it is something else entirely that most Christians would dismiss as demons.
 
 [01:56:28] Tom Horn:  
-Well, even Keel and Vallée and other people have said that sometimes the behavior of these unknowns seems to be the same as what was defined by the early church as demonological. But I don't think that Keel or Vallée would say they are demons. Not in the traditional, you know, church.
+Well, even Keel and Vallée and other people have said that sometimes the behavior of these unknowns seems to be the same as what was defined by the early church as demonological.
+
+[01:56:45] Art Bell:  
+Mm-hmm.
+
+[01:56:48] Tom Horn:  
+But I don't think that Keel or Vallée would say they are demons. Not in the traditional, you know, church.
 
 [01:56:54] Art Bell:  
 No, they wouldn't.
@@ -1101,10 +1113,10 @@ All right, let's do it. Larry in Oregon, you're on with Tom Horn.
 Hey, Tom.
 
 [01:59:41] Tom Horn:  
-Yes, Larry.
+Yes?
 
 [01:59:42] Caller 13 (Larry):  
-How are you?
+Larry. How are you?
 
 [01:59:43] Tom Horn:  
 I'm fine. How are you?
@@ -1394,7 +1406,7 @@ And then they can remotely activate it to inject you with something. And I was w
 So the idea is to what, inject medicine when needed, that sort of thing?
 
 [02:31:37] Caller 22 (Lauren):  
-Well, that's what they say it's for. But the problem being is if they're medically testing it when they're not supposed to, on someone say that they took inside their Barcelona hospital and off the street in Barcelona, which they did, which happened.
+Well, that's what they say it's for. But the problem being is if they're medically testing it when they're not supposed to, on someone say that they took inside their Barcelona hospital and off a street in Barcelona, which they did, which happ-
 
 [02:31:49] Art Bell:  
 Okay. All right. Well, have you heard anything about that, Tom?

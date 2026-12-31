@@ -26,7 +26,7 @@ I did one last week. I don't know as I do so many. I do now and then.
 I barely know where to begin with you. You know, radio's wonderful. We have the luxury of time with radio, and we don't have to do anything too quickly, or nothing's really pre-planned. So I think what I'd like to do is to ask you everything you can remember about your father.
 
 [00:04:39] Edgar Evans Cayce:  
-I don't know whether I broke him long enough for that or not.
+I don't know whether I broke him long enough for that or not, Art.
 
 [00:04:43] Art Bell:  
 Were the two of you close, Edgar?
@@ -128,7 +128,7 @@ Sounded like it. Yeah.
 But did your father ever describe the precise way that he was able to discern this, or that it came to him, or was it a mystery to him?
 
 [00:11:10] Edgar Evans Cayce:  
-I think it was a mystery to him and to everybody else. Of course, he had. He was asked questions about it, and some of the answers sound as strange as the stuff. He said that this was an ability that he had inherited in a previous lifetime that he had done before. It sounded like an ability or talent that was developed. Now, this idea of reincarnation was something that came up much later in the early '20s. I was I had been born then, and it was while we were in Dayton, Ohio. Someone suggested wanted a I guess they call it an astrological reading. Wanted to know what effect the stars had on a person's life.
+I think it was a mystery to him and to everybody else. Of course, he had. He was asked questions about it, and some of the answers sound as strange as the stuff. He said that this was an ability that he had inherited in a previous lifetime that he had done before. It sounded like an ability or talent that was developed. Now, this idea of reincarnation was something that came up much later in the early '20s. I was I had been born then, and it was while we were in Dayton, Ohio. Someone suggested wanted a I guess they call it an astrological reading. Wanted to know what effect the stars had on a person's life. And he said,
 
 [00:11:53] Art Bell:  
 Right.
@@ -385,7 +385,7 @@ Right.
 Suppose you could move that at right angles to itself, a direction not contained in itself. We can't conceive of that.
 
 [00:33:03] Art Bell:  
-You would then be moving in another realm,
+You would then be moving in another realm or dimension.
 
 [00:33:05] Edgar Evans Cayce:  
 Another realm. Well, suppose we moved it in time and space. Suppose it existed yesterday, today, and tomorrow, and that we only conscious of the present. If Dad could somehow move into this other dimension, let me give you an example. Suppose we have a plane, a two-dimensional plane has no thickness, but it's infinitely long and wide, and we have a two-dimensional bug crawling in this plane in a little sine wave pattern, and he has a free will, he has a memory, he remembers where he was, he knows where he is, he knows nothing about the future. You sitting up here looking down on this plane, you see where he's been, you see where he is, you see everything that could possibly happen to him in the future, and you see it all at once. Now he could never understand how you could see his past and present and future all at once because he has no concept of this third dimension height. But if he has a free will, you could look at him and say, "Well, now if you continue in the way you're going at three o'clock tomorrow, you'll be right over there, and you'd be right." But since he has a free will, he could decide to go off in another direction, to change the sine wave pattern, and go somewhere else. You could see everything that could happen to him and what be most probable, but you couldn't be sure what he was going to do.

@@ -79,13 +79,19 @@ So I had to figure out how to tell the doctor, and she came in and she examined 
 Right.
 
 [00:16:57] Albert Taylor:  
-And she smiled and she looked at me and she patted me on the back and she says that happens to me all the time and I'm okay, so you must be okay. And that was the end of that was about the extent of it.
+And she smiled and she looked at me and she patted me on the back and she says that happens to me all the time and I'm okay, so you must be okay. And that was the end of that was about the extent of it. So-
 
 [00:17:07] Art Bell:  
 You mean she didn't offer up any actual medical explanation?
 
 [00:17:11] Albert Taylor:  
-None at all. None at all. All right. But I can say this: that I have heard a lot of medical explanations.
+None at all. None at all.
+
+[00:17:12] Art Bell:  
+All right, well-
+
+[00:17:13] Albert Taylor:  
+But I can say this: that I have heard a lot of medical explanations on it.
 
 [00:17:17] Art Bell:  
 What? What have you heard?
@@ -562,10 +568,22 @@ Yes, exactly, exactly. And it's happened. And I've done that numerous times. I'v
 Naturally,
 
 [00:42:26] Albert Taylor:  
-When I started doing it and proving it to myself, then and testing it out, because I'm a researcher.
+When I started doing it and proving it to myself, then and testing it out, because I'm a researcher. I-
 
 [00:42:31] Art Bell:  
-I understand you were in the hard sciences. I mean, here's a guy who was in NASA working with NASA and SDI and all the rest of that.
+I understand you were in the hard sciences.
+
+[00:42:33] Albert Taylor:  
+Exactly.
+
+[00:42:33] Art Bell:  
+I mean, here's a guy who was in NASA
+
+[00:42:35] Albert Taylor:  
+Exactly.
+
+[00:42:35] Art Bell:  
+working with NASA and SDI and all the rest of that. I mean, that's-
 
 [00:42:37] Albert Taylor:  
 Exactly, and I've had a secret clearance for the last 20 years.
@@ -1510,7 +1528,7 @@ And see, I've looked for mine. I have not seen it, but I kind of think of it as 
 That makes sense.
 
 [01:48:32] Albert Taylor:  
-Yeah.
+Yeah. And-
 
 [01:48:33] Art Bell:  
 Yeah, that makes sense. But you apparently don't need it.
@@ -3223,7 +3241,13 @@ See, you know, it's kind of like you're driving down the freeway, and a car cuts
 Yeah.
 
 [03:37:48] Albert Taylor:  
-When you if you thought about it, you still have control of the car. You still can do stuff, but you forgot that you had that control because of what happened visually or whatever your sensors your sense sensorycept your senses picked up. You still have control even when you think it's a horrifying dream. In the beginning, when I had lucid dreams, I would dream. You know, I'm afraid of ghosts. At least I have been up until recently, and I would have dreams of ghosts chasing me or haunted mansions, things like that, and all of a sudden I would be very aware. Oh yeah, I'm dreaming, and being very aware of that, I was dreaming. I would just change the dream, and I wouldn't forget because of the terrifying experience that I could, and I did. And you can always fly away. You can even change the situation. Another thing you mentioned that's very interesting is we haven't touched on is that when you get into the paralysis, there are so many forks in the road that you there's so many avenues that you can choose. One of them is creating a dream, and I've done that numerous times. And that's when you relax and let go, and instead of rising above, you start visualizing things, and you can create a dream to experience. But you got to remember, you are the actor and director of this play, you haven't lost control in any way, shape, or form. So don't forget that. Just because something happens that you haven't, you didn't expect.
+When you if you thought about it, you still have control of the car. You still can do stuff, but you forgot that you had that control because of what happened visually or whatever your sensors - your senses picked up.
+
+[03:38:03] Caller 11 (Christy):  
+Mm-hmm.
+
+[03:38:03] Albert Taylor:  
+You still have control even when you think it's a horrifying dream. In the beginning, when I had lucid dreams, I would dream. You know, I'm afraid of ghosts. At least I have been up until recently, and I would have dreams of ghosts chasing me or haunted mansions, things like that, and all of a sudden I would be very aware. Oh yeah, I'm dreaming, and being very aware of that, I was dreaming. I would just change the dream, and I wouldn't forget because of the terrifying experience that I could, and I did. And you can always fly away. You can even change the situation. Another thing you mentioned that's very interesting is we haven't touched on is that when you get into the paralysis, there are so many forks in the road that you there's so many avenues that you can choose. One of them is creating a dream, and I've done that numerous times. And that's when you relax and let go, and instead of rising above, you start visualizing things, and you can create a dream to experience. But you got to remember, you are the actor and director of this play, you haven't lost control in any way, shape, or form. So don't forget that. Just because something happens that you haven't, you didn't expect.
 
 [03:39:09] Caller 11 (Christy):  
 Okay, that's interesting.
@@ -3343,7 +3367,13 @@ Hi. My name is Hal, and I'm calling from Omaha, Nebraska.
 Hi, Hal.
 
 [03:42:49] Caller 13 (Hal):  
-Yeah. Well, it's more of a comment. But one time, I heard you know how you're talking about the voices calling your name. Well, I heard that and sounded awful lot like my grandfather, and he died about six years before this happened. And then you know, I just think I was hearing things. I was up for 36 hours before that, so I went to bed, and then I felt like something just grabbed me and pulled me from my body. Is what it felt like. And then it was more of a dream, per se. And then I saw a dark haired lady and a little blonde haired girl.
+Yeah. Well, it's more of a comment. But one time, I heard you know how you're talking about the voices calling your name.
+
+[03:42:56] Albert Taylor:  
+Mm-hmm.
+
+[03:42:57] Caller 13 (Hal):  
+Well, I heard that and sounded awful lot like my grandfather, and he died about six years before this happened. And then you know, I just think I was hearing things. I was up for 36 hours before that, so I went to bed, and then I felt like something just grabbed me and pulled me from my body. Is what it felt like. And then it was more of a dream, per se. And then I saw a dark haired lady and a little blonde haired girl.
 
 [03:43:24] Albert Taylor:  
 Mm-hmm.
@@ -3571,10 +3601,19 @@ Yeah, it's going to go on. But you're having something that your little girl is 
 All right, we're almost out of time, Al. But maybe one more wild card line. You're on the air with Al Taylor. Hi.
 
 [03:49:06] Caller 16 (Richard):  
-Hello, Art. Richard in Kelso. I was hoping Mr. Taylor could explain what happened to me. I was having a vivid dream one night a couple years ago. I was dreaming I was at my old house where I grew up, 10 miles away. I woke up. I was wide awake, and yet I was paralyzed. I couldn't move. I tried to yell into my wife. She couldn't. I mean, I couldn't get anything out. So I blinked my eyes, and suddenly I was back at my old house, 10 miles away. I was still conscious that I was paralyzed, and I blinked my eyes, and I was back in my bedroom. I still couldn't move. I blinked my eyes again. I was back at the old house, 10 miles away.
+Hello, Art. Richard in Kelso. I was hoping Mr. Taylor could explain what happened to me. I was having a vivid dream one night a couple years ago. I was dreaming I was at my old house where I grew up, 10 miles away. I woke up. I was wide awake, and yet I was paralyzed. I couldn't move. I tried to yell into my wife. She couldn't. I mean, I couldn't get anything out. So I blinked my eyes, and suddenly I was back at my old house, 10 miles away. I was still conscious that I was paralyzed, and I blinked my eyes, and I was back in my bedroom.
+
+[03:49:43] Art Bell:  
+Oh.
+
+[03:49:43] Caller 16 (Richard):  
+I still couldn't move. I blinked my eyes again. I was back at the old house, 10 miles away.
+
+[03:49:48] Art Bell:  
+Wow!
 
 [03:49:48] Albert Taylor:  
-Wow!
+Mm.
 
 [03:49:49] Caller 16 (Richard):  
 I blinked my eyes again. I was back in the bedroom. The whole time, this went on for several minutes. I just fought and fought and fought. And the first thing I got back was just a faint voice. Just you know, I was able to get out a squeak, and then finally I could yell.

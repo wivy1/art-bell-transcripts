@@ -248,7 +248,7 @@ No.
 You don't. Okay. Well, it was sent to me. Your vice president sent me your full military record, so I actually have that on file here. Didn't know that, Ed. How are you?
 
 [00:33:02] Edward A. Dames:  
-I'm rather shell shocked. It's good to hear you, boys. I'd be less than I'd be disingenuous if I didn't say I was a little demoralized and despondent, but shell shocked is probably a good overall term for five weeks of work in this case, research.
+I'm rather shell shocked. It's good to hear your voice. I'd be less than I'd be disingenuous if I didn't say I was a little demoralized and despondent, but shell shocked is probably a good overall term for five weeks of work in this case, research.
 
 [00:33:29] Art Bell:  
 Before we find out, I guess what you found out, I would you recall I was trying to prevent you from doing this. I was suggesting I thought it was very dangerous. If you were to endeavor to do it all over again today, knowing what you now know, whatever that is, would you do it?
@@ -374,7 +374,13 @@ Okay? So I pulled it. I unplugged it and-
 Rocket fuel.
 
 [00:37:52] Edward A. Dames:  
-Yeah. To my horror, nothing changed. There was the it had nothing to do with the electricity. This thing was ready to burn my house down. So I, risking mortal injury, I lifted the thing up off the counter, put it on the floor, doused it with water, and became very angry. And I took the toaster after it cooled off. My son's small arsenal that we had drove up to the mesa, and we executed the toaster with a firing squad.
+Yeah. To my horror, nothing changed. There was the it had nothing to do with the electricity. This thing was ready to burn my house down. So I, risking mortal injury, I lifted the thing up off the counter, put it on the floor, doused it with water, and became very angry. And I took the toaster after it cooled off, my sons, a small arsenal that we had,
+
+[00:38:16] Art Bell:  
+Mm.
+
+[00:38:17] Edward A. Dames:  
+drove up to the mesa, and we executed the toaster with a firing squad.
 
 [00:38:21] Art Bell:  
 Did you?

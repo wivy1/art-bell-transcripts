@@ -803,7 +803,19 @@ I don't know, but when I was in Sedona, we saw at least well, like I said, we sa
 Yes.
 
 [00:52:09] James Van Praagh:  
-And I said to the man who was heading toward the group here, "I said, you know, I have a sense that there are presences in the fields here." And he said, "Yes, there are." Now many times he said, "You'll see lights in the fields, or something that appears like someone's eyes," but they happen very quickly. And I had this sense come over me that they were there, and he said they are, and I said they want to communicate. Now I couldn't believe I was saying this, but that's the feeling I got-overwhelming sense that they want to communicate. So he said, "Well, go ahead." So I walked through the field, and I felt these presences very much around me. And when I say presences, I mean a change in the energy. You know, when you're standing in a room and someone walks behind you feel that someone's behind you-that sort of thing, right?
+And I said to the man who was heading toward the group here, "I said, you know, I have a sense that there are presences in the fields here." And he said, "Yes, there are." Now many times he said, "You'll see lights in the fields, or something that appears like someone's eyes," but they happen very quickly. And I had this sense come over me that they were there, and he said they are, and I said they want to communicate. Now I couldn't believe I was saying this, but that's the feeling I got-overwhelming sense that they want to communicate. So he said, "Well, go ahead." So I walked through the field, and I felt these presences very much around me. And when I say presences, I mean a change in the energy. You know, when you're standing in a room and someone walks behind you?
+
+[00:52:49] Art Bell:  
+Yes.
+
+[00:52:50] James Van Praagh:  
+And you feel that someone's behind you?
+
+[00:52:51] Art Bell:  
+You do.
+
+[00:52:51] James Van Praagh:  
+That sort of thing, right?
 
 [00:52:52] Art Bell:  
 Right.
@@ -3012,10 +3024,25 @@ Ah, that's correct.
 And who plays the piano? Did you ever learn how to play the piano, the keyboard?
 
 [02:08:48] Art Bell:  
-I tried. I've got piano hands. My mom said, but I've never followed through. First-time caller line. You're on the air with James Van Praagh. Hello. Hello. Hello.
+I tried. I've got piano hands. My mom said, but I've never followed through.
+
+[02:08:55] James Van Praagh:  
+Mm.
+
+[02:08:56] Art Bell:  
+First-time caller line. You're on the air with James Van Praagh. Hello.
+
+[02:08:59] Caller 10 (Oscar):  
+Hello?
+
+[02:09:00] Art Bell:  
+Hello.
 
 [02:09:00] Caller 10 (Oscar):  
 Hi, James. Hi, Art.
+
+[02:09:01] James Van Praagh:  
+Hi.
 
 [02:09:02] Art Bell:  
 Hi, where are you, sir?

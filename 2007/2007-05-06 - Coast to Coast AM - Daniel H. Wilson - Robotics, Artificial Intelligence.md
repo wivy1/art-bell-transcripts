@@ -59,13 +59,13 @@ All right, and we're urging them. Excuse me, we're urging them to do what?
 To not pass the Senate bill they're attempting to put through. For the exact number on the bill, I believe it's 1082, but I don't have that paper right in front of me. Just Google-
 
 [00:17:15] Art Bell:  
-Excuse me.
+Okay, the- Excuse me. Excuse me.
 
 [00:17:16] Caller 3 (Stephen):  
 For Robin Falkov, and you get the exact same thing.
 
 [00:17:18] Art Bell:  
-Exactly. The Senate bill which would do what?
+Excuse me. The Senate bill which would do what?
 
 [00:17:20] Caller 3 (Stephen):  
 This would cause dietary supplements to be. This is another.
@@ -107,7 +107,13 @@ Oh my God!
 It's terrible. I live in Colorado, not you know, in the Denver area, and just can't imagine the devastation out there.
 
 [00:18:34] Art Bell:  
-Well, the pictures, as I mentioned, are circulating on the internet, and the devastation is just about complete. I saw one building standing among the rubble. It was just it was awful. Absolutely, it was just a wipeout.
+Well, the pictures, as I mentioned, are circulating on the internet, and the devastation is just about complete. I saw one building standing among the rubble. It was just it was awful. Absolutely.
+
+[00:18:46] Caller 4:  
+Yeah.
+
+[00:18:46] Art Bell:  
+It was just a wipeout.
 
 [00:18:47] Caller 4:  
 Yeah, and we had a tornado here in Colorado, a small town called Holly, just a few weeks ago. Same thing, just terrible devastation with the storms that we're getting nowadays.

@@ -575,7 +575,13 @@ Yeah.
 How low was this thing?
 
 [00:27:57] Sean:  
-It was getting closer to us. So initially, I'd say it was about 30 degrees above the horizon, and it started to get closer and closer. It wasn't- but, I mean, we had plenty of time.
+It was getting closer to us. So initially, I'd say it was about 30 degrees above the horizon, and it started to get closer and closer. It wasn't traveling too fast.
+
+[00:28:08] Art Bell:  
+But I mean is-
+
+[00:28:08] Sean:  
+We had plenty of time.
 
 [00:28:09] Art Bell:  
 Right. What I mean is in altitude, how low do you think it was?
@@ -677,7 +683,7 @@ Yeah, yeah, 75 degrees out on the horizon.
 So, you saw a UFO. I mean that's the I guess that's all you can say if you're not willing to go further and you really can't based on what you saw. You saw an unidentified flying object.
 
 [00:32:05] Sean:  
-Oh yeah, yeah, unidentified. I don't know if it was I don't know what you would say military or something new of that sort, but or extraterrestrial, but yeah, it was definitely
+Oh yeah, yeah, unidentified. I don't know if it was I don't know what you would say military or something new of that sort, but or extraterrestrial, but yeah, it was definitely unidentified.
 
 [00:32:16] Art Bell:  
 One of the two.

@@ -259,7 +259,7 @@ Well, I thought you were going to say that quite a bit, but I wasn't delusional.
 Okay, so-
 
 [00:31:39] Caller 4 (Frank):  
-It scared the heck out of me.
+Yeah, it scared the heck out of me.
 
 [00:31:40] Art Bell:  
 You're really, really sure of what you saw?
@@ -787,10 +787,28 @@ I was never so impressed in all my life.
 She. How can I ask about this?
 
 [00:59:09] Caller 10 (John):  
-We had to help her out to get it back out. Oh, it was a long string. When got it, was it like, oh my God! It was a string.
+We had to help her out to get it back out.
+
+[00:59:11] Art Bell:  
+Oh, so you-
+
+[00:59:12] Caller 10 (John):  
+It was a long string when got it, but-
+
+[00:59:14] Art Bell:  
+Was it like- oh my God, it was a string?
+
+[00:59:18] Caller 10 (John):  
+Yeah, well-
 
 [00:59:18] Art Bell:  
-Yeah, well, did you? Oh, God! It must have come out forever.
+Ah!
+
+[00:59:19] Caller 10 (John):  
+She had chewed, she had chewed-
+
+[00:59:19] Art Bell:  
+God! It must have come out forever.
 
 [00:59:21] Caller 10 (John):  
 Yeah, and I hadn't noticed her doing it.
@@ -892,7 +910,13 @@ What song is that?
 The one where the guy prances out and says, "I'm going to get straight and come open up your gate." What do you think that means?
 
 [01:04:28] Art Bell:  
-I don't know what you. What do you think it means? What do you think it means?
+I don't know. What do you-
+
+[01:04:28] Caller 11 (J.C.):  
+When I get straight, I'm gonna open your gate.
+
+[01:04:29] Art Bell:  
+What do you think it means? What do you think it means?
 
 [01:04:33] Caller 11 (J.C.):  
 I think it's an ode to some kind of freaky homosexual who's going to go have sex with great goddesses. That's disgusting. How can you?
@@ -1048,10 +1072,10 @@ Are you a hairy guy?
 No. Listen to me. Do you agree that in order for there to be a lie, there has to be a truth?
 
 [01:07:26] Art Bell:  
-Yes, I agree with.
+Yes, I agree with that.
 
 [01:07:26] Caller 11 (J.C.):  
-Okay, okay, okay. Who is the father of truth?
+Okay, okay, okay. Aha! Who is the father of truth?
 
 [01:07:32] Art Bell:  
 Who's the father of truth?
@@ -2668,7 +2692,13 @@ Ah, Baygen, yes.
 And it's great.
 
 [02:02:19] Art Bell:  
-It's in good. They're incredible. They're also not available right now. I told people they were going to run out. They ran out, and I don't know when we're going to get them. They're hard to get now. Really hard.
+They're incredible.
+
+[02:02:21] Caller 25:  
+Um, well-
+
+[02:02:21] Art Bell:  
+They're also not available right now. I told people they were going to run out. They ran out, and I don't know when we're going to get them. They're hard to get now. Really hard.
 
 [02:02:29] Caller 25:  
 Well, I bought one from C. Crane.

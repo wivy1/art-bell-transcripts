@@ -155,7 +155,19 @@ In other words, there would have had to have been an agreement between the Russi
 Or not. Again, the secondary theory, because there are multiple models to explain these things. Again, the second model would be that we knew that they were faking their space walks, and if they thought we were faking our landings, we would expose each other simultaneously, which would be advantageous from neither side. So it's more of a stalemate in the PR war with their own people. It would have been again. This is another model.
 
 [00:36:43] Art Bell:  
-Okay, that model, though, should have collapsed along with the Berlin Wall. In other words, I'm saying that when communism fell, some somewhere in all the records retrieved after that happened, and there were many, even in ufology, in a lot of areas that we were able to suddenly read. You know, all of that would have, seems to me, it would have come to light. Well, maybe there are some secrets so secret that no matter what, you know, it's not.
+Okay, that model, though, should have collapsed along with the Berlin Wall. In other words, I'm saying that when communism fell, some somewhere in all the records retrieved after that happened, and there were many, even in ufology, in a lot of areas
+
+[00:37:01] Stephen Rorke:  
+Mm-hmm.
+
+[00:37:02] Art Bell:  
+That we were able to suddenly read. You know, all of that would have, seems to me, it would have come to light. Maybe not.
+
+[00:37:07] Stephen Rorke:  
+Well-
+
+[00:37:08] Art Bell:  
+Maybe there are some secrets so secret that no matter what, you know, it's not.
 
 [00:37:13] Stephen Rorke:  
 Well, if you look at the history of our own country, there are some secrets, let's say, related to MK Ultra previously mentioned. You know, the CIA's mind control program. We know that the bulk of those records were shredded, so we, you know, we're left with small bits and scraps, and this may very well be the case. And something tells me that's how other countries operate too. They have a big shredding party.
@@ -238,7 +250,7 @@ Yes, that's true. However, if you notice, the LCROSS and the SMART-1 were very n
 You know, Doctor Mitchell, Edgar Mitchell.
 
 [00:51:11] Stephen Rorke:  
-Yes.
+Yes. Mm-hmm.
 
 [00:51:13] Art Bell:  
 I've interviewed Doctor Mitchell. He walked on the moon. I've interviewed Doctor Mitchell many times. We became friends, and I know this is just going to feed the whole thing, but I'll say it anyway. During one of the I don't know more intimate interviews we did, I did with Doctor Mitchell, I asked him, I asked him, I'd like you to tell me what it felt like to walk on the moon, I'd like you to tell me your feelings as you walked on the moon, and you know your best emotional memories. I mean, it must have been must been something that in all your life you're never going to forget. Obviously, it's just going to impact your life as probably not much else ever would. And there was a long pause. I wish I had the audio to play for you. There was a long pause, and he said, "You know, Art, this is going to sound strange, but I don't remember much of it. I don't remember much of how I felt." Now that just blew me away. I was expecting this long explanation of you know the emotional freight train that went by as he walked where other humans, very few humans, have ever walked, and I didn't get that, and it just it always to this day it stuck with me as, what? What? You don't remember what you felt when you walked on the moon? What? So there you go. That's kind of a strange one, huh?
@@ -877,7 +889,13 @@ Well, that's just it. And people forget; they like to get in this dichotomy wher
 Yes. Well, Dr. Rorke, thank you very much. And Art, I think that I'm probably slightly closer to your time zone at the moment.
 
 [01:55:20] Art Bell:  
-Yeah, we're slightly closer. Very much closer. All right, thank you very much for the call from Australia, and take care. You know, to me, as I listen to all of this. I'm more intrigued, I think, by the radiation question than the photographs. I understand there are very many good questions about the photographs, but the radiation seems like simple hard science to me.
+Indeed. Slightly closer.
+
+[01:55:21] Caller 8 (Samuel):  
+Yeah, we're up pretty late.
+
+[01:55:22] Art Bell:  
+Very much closer. All right, thank you very much for the call from Australia, and take care. You know, to me, as I listen to all of this. I'm more intrigued, I think, by the radiation question than the photographs. I understand there are very many good questions about the photographs, but the radiation seems like simple hard science to me.
 
 [01:55:46] Stephen Rorke:  
 Well, there's a problem, though the complexity of the radiation argument is one that's difficult to grasp because the rad it's a calculation. You've got rads which vary by belt, by distance traveled. Then there's the issue of time traveled through the given areas. So ultimately, it takes a very complex analysis, which was done in chapter. It's in chapter 10 of Rene's book, but it is really it's a kind of nerdy analysis, and it wouldn't play well on radio. I'm afraid we'd have people careening off the road, snoring.
@@ -1138,7 +1156,7 @@ Art, it's great to hear you again. You might not remember this, but I was a news
 Well, come, come see me now.
 
 [02:22:03] Caller 15 (John):  
-Yeah, I'll go to Manila. I'll stop in. But I wanted to say, you know, I lived in Cincinnati at one time, and Neil Armstrong, of course, teach taught at University of Cincinnati, and the guy was like a hermit. He wouldn't talk about anything, and it always gave me pause a little bit. His unwillingness, of course, Aldrin will sign anything. I have actually, I did a story on him once, and he signed my hometown newspaper this picture of the footprint in the moon. You know, he'll sign anything, but Armstrong always gave me pause a little bit. He seemed like a stand-up guy, you know. And but he just won't talk about this, and it made me think that maybe he was hiding something. And just to make an addendum, one other comment quickly, you know, once people, even a person, makes it digs his heels in about a point, it's hard to get them off of it. And if the government did this, we will never know the truth about it. They'll do anything to keep it keep us from knowing about it because they can never admit it. It's almost like UFOs; it would change our religious structure, everything, you know, aliens. It would change every way we look at things. You know, going to work the next day wouldn't mean as much. They have too much involved in this to ever come off the with the truth. So when you say that search for the truth will eventually happen, I doubt it, even though I agree with a lot of your questions about this. But I mean, do you think the government would ever admit it under any circumstances? And also,
+Yeah, I'll go to Manila. I'll stop in. But I wanted to say, you know, I lived in Cincinnati at one time, and Neil Armstrong, of course, teach taught at University of Cincinnati, and the guy was like a hermit. He wouldn't talk about anything, and it always gave me pause a little bit. His unwillingness, of course, Aldrin will sign anything. I have actually, I did a story on him once, and he signed my hometown newspaper this picture of the footprint in the moon. You know, he'll sign anything, but Armstrong always gave me pause a little bit. He seemed like a stand-up guy, you know. And but he just won't talk about this, and it made me think that maybe he was hiding something. And just to make an addendum, one other comment quickly, you know, once people, even a person, makes it digs his heels in about a point, it's hard to get them off of it. And if the government did this, we will never know the truth about it. They'll do anything to keep it keep us from knowing about it because they can never admit it. It's almost like UFOs; it would change our religious structure, everything, you know, aliens. It would change every way we look at things. You know, going to work the next day wouldn't mean as much. They have too much involved in this to ever come off the with the truth. So when you say that search for the truth will eventually happen, I doubt it, even though I agree with a lot of your questions about this. But I mean, do you think the government would ever admit it under any circumstances? And also deal with Neil Armstrong-
 
 [02:23:17] Art Bell:  
 Not a chance. Not a chance is my answer.
