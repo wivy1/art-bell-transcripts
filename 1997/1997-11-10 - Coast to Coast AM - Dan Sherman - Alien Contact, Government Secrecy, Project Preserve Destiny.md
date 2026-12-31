@@ -998,16 +998,22 @@ That is what I mean. Yes.
 No, I never received any feedback from it. I was going to say something.
 
 [01:06:50] Art Bell:  
-Was your military career otherwise undisturbed when you left the military? You left as an
+Was your military career otherwise undisturbed when you left the military? You left as an E what?
 
 [01:07:00] Dan Sherman:  
-E one. E seven. E seven.
+E seven.
 
 [01:07:01] Art Bell:  
-Excuse me, E six.
+E seven?
+
+[01:07:01] Dan Sherman:  
+Or excuse me, E six. I'm sorry.
+
+[01:07:02] Art Bell:  
+E six.
 
 [01:07:04] Dan Sherman:  
-E six. I was shooting for sevens. I left it as an E six.
+I was shooting for sevens. I left it as an E six.
 
 [01:07:07] Art Bell:  
 Okay. That's what I meant. In other words, did your work in this area, oh, cross in any way to the other work you were doing? Did you advance at a faster rate? Did you get any special privilege?

@@ -998,10 +998,10 @@ That's absolutely amazing. All right, all right, that's three in a row who say t
 Yes, it is a true story.
 
 [00:47:30] Art Bell:  
-Well, finally, the panel get gets one. How about that? So they really, but did they ever actually drop bats on Japan?
+Well, finally, the panel get gets one. How about that? So they really dro- but did they ever actually drop bats on Japan?
 
 [00:47:39] Caller 20 (Bill):  
-No, they didn't. The atom bomb worked. That was just a contingency plan in case the atom bomb failed.
+No, they didn't. The atom bomb worked. That's all. That was just a contingency plan in case the atom bomb failed.
 
 [00:47:44] Art Bell:  
 Absolutely amazing. Thank you, my friend.
@@ -2133,7 +2133,7 @@ And this happened to Mickey Rooney. Okay. He found himself in basic training, an
 Oh, jeez.
 
 [01:31:50] Caller 56 (David):  
-So here comes the lieutenant and everybody, and he lifted the lid up, and the lieutenant looked down and said, "Private Rooney, what is this?" Mickey Rooney leaned down, stuck his finger in it, licked his lips. I think it's bleep, sir.
+So here comes the lieutenant and everybody, and he lifted the lid up, and the lieutenant looked down and said, "Private Rooney, what is this?" Mickey Rooney leaned down, stuck his finger in it, licked his lips and said, "I think it's bleep, sir."
 
 [01:32:08] Art Bell:  
 Oh no! All right, that is worthy. That's disgusting. God, that goes with the toothpaste, the toothbrush story, which those of you who just joined us this hour will be will have been lucky enough not to have heard. East of the Rockies, the Mickey Rooney story: Truth or Trash?
@@ -2802,7 +2802,13 @@ Well, Art, you live in Pahrump.
 I do.
 
 [01:51:47] Caller 75 (Rich):  
-Well, I took off in a sailplane out of Pahrump one time, and I headed north, and I was trying to go for a distance.
+Well, I took off in a sailplane out of Pahrump one time.
+
+[01:51:53] Art Bell:  
+A sailplane?
+
+[01:51:53] Caller 75 (Rich):  
+And I headed north, and I was trying to go for a distance record.
 
 [01:51:59] Art Bell:  
 Now it's one of those things where a prop plane, a little prop plane, takes you up and then releases you.
@@ -3876,7 +3882,7 @@ It's a big one. I mean, it's almost the size of a dog's leg. You know,
 A frog leg the size of a dog's leg stuck in the air intake.
 
 [02:32:16] Caller 97 (Ralph):  
-Stuck in it. You know what I'm saying is the frogmen are out there. Get your weapons now because they're coming.
+Stuck in the- You know what I'm saying is the frogmen are out there. Get your weapons now because they're coming.
 
 [02:32:25] Art Bell:  
 That was it, I guess. Obviously, not a panel-quality story. On our truth or trash line, you're on the air. Hello.
@@ -4854,7 +4860,7 @@ God bless America and happy birthday.
 First-time caller line, you're on the air.
 
 [03:03:23] Caller 184:  
-Yeah, they fired up HAARP the other day for 2.3 seconds, which caused the power failure and we lost all satellite feed.
+Yeah, they fired up HAARP yest- the other day for 2.3 seconds, which caused the power failure and we lost all satellite feed.
 
 [03:03:30] Art Bell:  
 Well, as a matter of fact, I have a fax from a pilot who lost his navigational system, as as did all of them. East of the Rockies, you're on the air.
@@ -5144,7 +5150,7 @@ I'm not going to answer that. First-time caller line, you're on the air.
 Hi. I can't help but wonder when it's over and done if we've forgotten that the Fourth of July is more than just parties and lights in the sky.
 
 [03:15:01] Art Bell:  
-I doubt that we have. Line, you're on the air.
+I doubt that we have. Wildcard line, you're on the air.
 
 [03:15:05] Caller 226:  
 Leave Lucky alone, or I'll put him in your toilet bowl.

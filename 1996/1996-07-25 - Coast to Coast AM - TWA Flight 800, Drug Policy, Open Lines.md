@@ -2239,13 +2239,25 @@ You got to have the computer power to figure it out.
 Yeah, I just recorded, recorded it directly to the computer, and a couple of little.
 
 [01:48:33] Art Bell:  
-Don't, don't, no, no, let people play with it. Don't tell people how to do it.
+Don't, don't, no, no.
+
+[01:48:34] Caller 25 (Kevin):  
+Let people play with it.
+
+[01:48:35] Art Bell:  
+Don't tell people how to do it.
 
 [01:48:37] Caller 25 (Kevin):  
 Okay, I won't.
 
 [01:48:37] Art Bell:  
-All right. So we got it figured out. Is that cool or what?
+All right.
+
+[01:48:38] Caller 25 (Kevin):  
+So it- we got it figured out.
+
+[01:48:40] Art Bell:  
+Is that cool or what?
 
 [01:48:42] Caller 25 (Kevin):  
 Yeah, it was pretty neat, actually.

@@ -479,7 +479,7 @@ Yeah.
 How disappointing.
 
 [00:25:36] Steven Gibbs:  
-Yeah. Well, she has an open mind. Otherwise, she probably wouldn't allow me to do research on this stuff. But she doesn't like to let people know.
+Yeah. Well, she has an open mind. Otherwise, she probably wouldn't allow me to do research on this stuff. But she doesn't like to let people know that she-
 
 [00:25:47] Art Bell:  
 In other words, she doesn't tell the neighbors over coffee. My son, the time machine maker and traveler.
@@ -1147,7 +1147,13 @@ Somewhat similar.
 Yes.
 
 [00:57:35] Steven Gibbs:  
-It was a huge aerial battle that I saw when I landed there, and then I saw a huge intercontinental ballistic missile being
+It was a huge aerial battle that I saw-
+
+[00:57:38] Art Bell:  
+Oh.
+
+[00:57:38] Steven Gibbs:  
+When I landed there, and then I saw a huge intercontinental ballistic missile being
 
 [00:57:42] Art Bell:  
 Launched. That's bad.
@@ -2430,10 +2436,22 @@ I'd like to give credit to a man named Tom Pearson in San Antonio, Texas. He tur
 Thank you, Tom.
 
 [02:02:23] Caller 11 (Mister Wee):  
-I've heard a lot of stuff on your show that I've never seen on television, never heard until later dates.
+I've heard a lot of stuff on your show that I've never seen on television-
+
+[02:02:28] Art Bell:  
+Uh-
+
+[02:02:28] Caller 11 (Mister Wee):  
+Never heard until later dates.
 
 [02:02:30] Art Bell:  
-Well, that's what I do here. I do- look, I could be like everybody else, but what fun would that be?
+Well, that's what I do here. I do- look, I could be like everybody else, but-
+
+[02:02:36] Caller 11 (Mister Wee):  
+Yeah.
+
+[02:02:36] Art Bell:  
+What fun would that be?
 
 [02:02:37] Caller 11 (Mister Wee):  
 Yeah. Why? Why do you do that?
