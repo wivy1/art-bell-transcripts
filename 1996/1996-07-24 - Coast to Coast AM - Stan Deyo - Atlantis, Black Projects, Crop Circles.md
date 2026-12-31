@@ -2760,7 +2760,7 @@ You know, I'm not sure. I'd love to go up and take a look at it myself, though.
 As a matter of fact, so would I. Now, you you're there. I mean, you could. How far away is that from you? we figured it out
 
 [02:31:06] Caller 40 (Brian):  
-Last night, and it's about a two-hour drive from Omaha to get up there. Are you tempted to make the drive? Tempted, but the guy they had the guy on a radio station the other night or yesterday morning, and he said that he couldn't wait anymore. That he had to harvest those crops.
+Last night, and it's about a two-hour drive from Omaha to get up there. Are you tempted to make the drive? Tempted, but the guy they had the guy on a radio station the other night or yesterday morning, and he said that he couldn't wait anymore, that he had to harvest those crops.
 
 [02:31:21] Art Bell:  
 Oh.
