@@ -914,7 +914,7 @@ Yeah, I know. But there is a certain, you know, the Bible says there's a fallen 
 If this is so, if all of these signs which seem so strong right now, and they are all occurring at once, maybe you know, maybe you can tell me and everybody else if it is the end, if it's the end of history as we know it. What's going to happen? How will this come down?
 
 [01:36:14] Hal Lindsey:  
-Well, the way it will really unfold, the event that will trigger this last great war will be a dispute over Jerusalem, and it's it was predicted by the prophet Zechariah, chapter 12, verses 2 and 3 of his prophecies, where he said, "I will make Jerusalem a burdensome stone to all nations," and that because of this dispute between the returned Israelites and the surrounding nations, who are all Muslim, he said, because of this, all nations would eventually gather for war, and that war would break out over this issue. And he even gives the battle plan. It talks about the fact that this leader from the extreme north of reborn Israel will lead a confederacy of all of the surrounding nations, which are all Muslim. So this, you go to the extreme north of Israel. There's only one nation there. It's Russia. It says that this great northern power, Russia, would arm all of these surrounding nations with lethal weapons, and then lead them great war, where they will come down on Israel, and then that will trigger the West to be brought in, and they will bring a great army in there to fight and decimate the Russian-led Muslim confederacy, and then there will be met by another power who will come into the Middle East, which is the Asians. Will bring 200 million soldiers into war there.
+Well, the way it will really unfold, the event that will trigger this last great war will be a dispute over Jerusalem, and it's it was predicted by the prophet Zechariah, chapter 12, verses 2 and 3 of his prophecies, where he said, "I will make Jerusalem a burdensome stone to all nations," and that because of this dispute between the returned Israelites and the surrounding nations, who are all Muslim, he said, because of this, all nations would eventually gather for war, and that war would break out over this issue. And he even gives the battle plan. It talks about the fact that this leader from the extreme north of reborn Israel will lead a confederacy of all of the surrounding nations, which are all Muslim. So this, you go to the extreme north of Israel. There's only one nation there. It's Russia. It says that this great northern power, Russia, would arm all of these surrounding nations with lethal weapons, and then lead them in this great war, where they will come down on Israel, and then that will trigger the West to be brought in, and they will bring a great army in there to fight and decimate the Russian-led Muslim confederacy, and then there will be met by another power who will come into the Middle East, which is the Asians. Will bring 200 million soldiers into war there.
 
 [01:37:56] Art Bell:  
 That would be the last great war, all right.
@@ -1535,7 +1535,13 @@ Yeah, about the timing.
 About all of this about even about all of the Christians suddenly being gone. I mean, is there biblical support for the rapture? Really?
 
 [02:45:45] Hal Lindsey:  
-Yes, yes, there is. I wrote a book called, in fact, it's relatively new. It's a book called "Vanished into Thin Air," and this book goes into all of the different views on it, and I go into why I believe that all Christians will suddenly and without warning be taken out of the world mysteriously, just before this Antichrist is unveiled.
+Yes, yes, there is. I wrote a book called, in fact, it's relatively new. It's a book called "Vanished into Thin Air."
+
+[02:45:54] Art Bell:  
+Mm-hmm.
+
+[02:45:55] Hal Lindsey:  
+And this book goes into all of the different views on it, and I go into why I believe that all Christians will suddenly and without warning be taken out of the world mysteriously, just before this Antichrist is unveiled.
 
 [02:46:15] Art Bell:  
 Well, why is this not, in its own way, as radical a view as the fundamentalists who destroyed the towers in New York and the Pentagon? And in its own way, it's a pretty radical view, isn't it?

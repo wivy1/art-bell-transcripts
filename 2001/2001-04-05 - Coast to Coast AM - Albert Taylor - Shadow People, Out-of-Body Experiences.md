@@ -765,7 +765,13 @@ Well, you're an expert on OBEs. When you are in the middle of an OBE, do you see
 Oh yes, you can. It's not- It's not something that happens a lot, but definitely because we're just- we're human souls now. We're in a human experience, but this is not the- we're- I'd say souls are kind of generic and spread all over creations. We are particular. Our particular experience here, we're human souls, but that doesn't mean that we're the only souls that exist. Period. Life force. The life force is basically what the soul is made of.
 
 [00:49:33] Art Bell:  
-I had a scientist on last night. I had a scientist on. I don't know if you heard him. A brilliant, brilliant guy. He's going to have his body frozen when he dies because he said otherwise. The only other two choices are cremation and burial. There ain't nothing else. Nothing.
+I had a scientist on last night. I had a scientist on. I don't know if you heard him. A brilliant, brilliant guy. He's going to have his body frozen when he dies because he said otherwise. The only other two choices are cremation and burial. There ain't nothing else.
+
+[00:49:51] Albert Taylor:  
+Mm-hmm.
+
+[00:49:53] Art Bell:  
+Nothing.
 
 [00:49:53] Albert Taylor:  
 So he feels that they're going to reanimate his body later, and the soul will come back into the body.
@@ -2823,7 +2829,13 @@ I was trying to find out what was wrong with me. If I- if- and in my book it's j
 So you're just relating your honest experience. You've never had a negative experience.
 
 [02:20:16] Albert Taylor:  
-I've never had any experience with demons or anything like that, and I don't know anybody who has been really able to travel at a high percentage of the time who has either. So I would report it if I had the information or I had personal experiences, but I don't.
+No. I've never had any experience with demons or anything like that.
+
+[02:20:19] Art Bell:  
+Hmm.
+
+[02:20:20] Albert Taylor:  
+And I don't know anybody who has been really able to travel at a high percentage of the time who has either. So I would report it if I had the information or I had personal experiences, but I don't.
 
 [02:20:35] Art Bell:  
 About that.

@@ -496,10 +496,13 @@ Okay, so far though, with regard to massive unrest or anything?
 Oh no, and I don't think that has anything to do with the OJ thing either. I think that's completely unrelated.
 
 [00:51:17] Art Bell:  
-Yeah, it could be totally unrelated. I'm sure it is unrelated.
+Yeah, could be totally unrelated.
+
+[00:51:19] Caller 6 (John):  
+And I'm sure it is unrelated.
 
 [00:51:19] Art Bell:  
-Well, reaction generally to the OJ thing?
+Sure. Well, reaction generally to the OJ thing?
 
 [00:51:22] Caller 6 (John):  
 My personal reaction?
@@ -1472,13 +1475,25 @@ You can't advocate the overthrow of the U.S. government. I mean, there are some 
 Yeah, you're right. Okay, well, also I wanted to put my two cents worth on, and I agree with you on the mitigation there. I mean, sure, we you know maybe OJ didn't win or the civil trial, but still, I think Ron and Nicole still got a bum deal. And I'm well, I'm glad that they he is held accountable financially. I don't think you know I think the criminal case would have been a lot more satisfying.
 
 [01:18:16] Art Bell:  
-Well, if you're talking about justice,
+Well, if you're talking about justice, yeah.
 
 [01:18:19] Caller 19 (Dave):  
-Exactly,
+Exactly.
 
 [01:18:20] Art Bell:  
-Exactly, yeah. But it mitigated a little bit. So yeah, you know, some people it was at least a day to be happy about something that they haven't had much happiness about so far.
+Yeah.
+
+[01:18:20] Caller 19 (Dave):  
+Exactly.
+
+[01:18:21] Art Bell:  
+Yeah. But it mitigated a little bit. So-
+
+[01:18:23] Caller 19 (Dave):  
+Yeah.
+
+[01:18:23] Art Bell:  
+For, you know, some people it was at least a day to be happy about something that they haven't had much happiness about so far.
 
 [01:18:28] Caller 19 (Dave):  
 Yeah, maybe we'll go away for a while. We can go on move on to something else.
@@ -1828,10 +1843,10 @@ Well, I think it goes back to blood. Blood being thicker than water, as they say
 Yeah, I absolutely agree. I mean, you certainly are disappointed with him, and
 
 [01:27:05] Jane Bell:  
-Of course,
+Yeah, of course. Of course.
 
 [01:27:06] Art Bell:  
-Of course, it's a tragedy and all the rest of that. But gee, you don't just unlove them all of a sudden, or if you do, I don't know how you do. Wildcard line, you're on the air with Art Bell and Ma Bell.
+It's a tragedy and all the rest of that. But gee, you don't just unlove them all of a sudden, or if you do, I don't know how you do. Wildcard line, you're on the air with Art Bell and Ma Bell.
 
 [01:27:15] Caller 25:  
 Hi, Mrs. Bell. It's really a pleasure to hear you on the radio.
@@ -3075,7 +3090,13 @@ Oh, this would mean I'd have to zap the clone, huh?
 You got it.
 
 [02:05:14] Caller 46 (Katie):  
-The Chinaman button. I don't know the clone button. Hard to say. Yeah, it's like, like at Thanksgiving, who eats the turkey that they know? You know? I don't know. Good question, Art. All right. Well, anyhow, do you think you're going to have somebody on in the future?
+The Chinaman button. I don't know the clone button. Hard to say. Yeah, it's like, like at Thanksgiving, who eats the turkey that they know? You know? I don't know. Good question, Art.
+
+[02:05:29] Art Bell:  
+All right.
+
+[02:05:29] Caller 46 (Katie):  
+Well, anyhow, do you think you're going to have somebody on in the future?
 
 [02:05:33] Art Bell:  
 Sure.
@@ -4427,11 +4448,14 @@ I know. I. Oh, I can't forget.
 [02:49:39] Art Bell:  
 Now you're blanking out, huh?
 
+[02:49:41] Caller 66 (Jim):  
+Uh, yeah.
+
 [02:49:41] Art Bell:  
 On *The Tonight Show*, Jim.
 
 [02:49:44] Caller 66 (Jim):  
-Yes, it was.
+Yes, it was on *The Tonight Show*.
 
 [02:49:44] Art Bell:  
 Several years. Several years ago.
@@ -5632,6 +5656,9 @@ Ah, yes.
 
 [03:31:46] Caller 85 (JT):  
 Yeah, I had to. Only got a couple hours' sleep. I had to stand in line for *Star Wars* the next day.
+
+[03:31:52] Art Bell:  
+Ah.
 
 [03:31:52] Caller 85 (JT):  
 By the way, did you get a chance to see that?

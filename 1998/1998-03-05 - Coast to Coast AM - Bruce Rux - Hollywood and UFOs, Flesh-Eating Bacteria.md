@@ -937,7 +937,13 @@ All right. So we'll do that when we get back. Stay right where you are. This is 
 Bruce, Mars Attacks. When that movie came out, my mailbox filled up immediately, and people were saying, "Oh my God, they have destroyed your town." I live, of course, in Pahrump, Nevada, and indeed they destroyed Pahrump, Nevada. Now, a lot of people out there saw a coincidence in that.
 
 [00:53:30] Bruce Rux:  
-Oh yes, no doubt. Not at all surprised that yes, it probably was on purpose. There is one other reason they would have set it in Nevada, yes. So they could do all the stuff that was going on in Las Vegas and have all the Egyptian settings and backgrounds during all of that. Did you notice all the Egyptian stuff that was there throughout?
+Oh yes, no doubt. Not at all surprised that yes, it probably was on purpose. There is one other reason they would have set it in Nevada.
+
+[00:53:39] Art Bell:  
+Ah, yes.
+
+[00:53:39] Bruce Rux:  
+And so they could do all the stuff that was going on in Las Vegas and have all the Egyptian settings and backgrounds during all of that. Did you notice all the Egyptian stuff that was there throughout?
 
 [00:53:48] Art Bell:  
 Of course I did. And Las Vegas seems to be some sort of connection as well.
@@ -1039,7 +1045,31 @@ Sure.
 Preserve humanity. Tell them about it.
 
 [00:58:36] Bruce Rux:  
-Well, in this particular episode, you have an alien called Kanamit. That's real hard to figure out, right? Kanamit comes down and tries to convince the human race that he's our friend, and he's showing us all these beneficial things we can do to increase the yield of our crops and improve our medicine and all this. And as an intelligence team, that's studying him and trying to determine whether he's legit or not, whether his race really wants to help us. Right. And he's looking for some people to go back with him to his planet. And they got this long waiting line of people that want to go, and this one intelligence guy is going to go with them. And the only thing they've been able to translate, he has this big book that he carries around, and they've been able to translate the cover, but they haven't been able to get the rest of it because the character is a little bit different, and the cover says to serve humanity, and of course we think yeah here they are they're here to elbizarre, and sure enough they seem to be, but then as this guy's the intelligence guy's getting on the saucer and getting ready to go, and this is a big bald alien the classic gray only he's large instead of small, it's Richard Kiel the guy who played Jaws in the James Bond movies, right, and as he's getting on board the saucer, his compatriot comes running out and says no no don't get on that saucer we've translated the rest of the book it's a cookbook, and he tries to get off the alien forcibly puts him on the very last thing you see in this episode they're on the saucer and the guy's sitting there he's refusing all food that they give him and Kanamit comes in and just kind of looks at him and says please eat. We don't want you to lose weight or anything like that.
+Well, in this particular episode, you have an alien called Kanamit. That's real hard to figure out, right? Kanamit comes down and tries to convince the human race that he's our friend, and he's showing us all these beneficial things we can do to increase the yield of our crops and improve our medicine and all this. And as an intelligence team, that's studying him and trying to determine whether he's legit or not, whether his race really wants to help us. Right. And he's looking for some people to go back with him to his planet. And they got this long waiting line of people that want to go, and this one intelligence guy is going to go with them. And the only thing they've been able to translate, he has this big book that he carries around, and they've been able to translate the cover, but they haven't been able to get the rest of it because the character is a little bit different.
+
+[00:59:15] Art Bell:  
+And the cover says, "To Serve Humanity," and of course we-
+
+[00:59:19] Bruce Rux:  
+To Serve Man.
+
+[00:59:20] Art Bell:  
+We think, yeah-
+
+[00:59:22] Bruce Rux:  
+Right.
+
+[00:59:22] Art Bell:  
+Here they are. They're here to help us all, right?
+
+[00:59:24] Bruce Rux:  
+And sure enough, they seem to be.
+
+[00:59:26] Art Bell:  
+Uh-huh.
+
+[00:59:26] Bruce Rux:  
+But then as this guy's the intelligence guy's getting on the saucer and getting ready to go, and this is a big bald alien the classic gray only he's large instead of small, it's Richard Kiel the guy who played Jaws in the James Bond movies, right, and as he's getting on board the saucer, his compatriot comes running out and says no no don't get on that saucer we've translated the rest of the book it's a cookbook, and he tries to get off the alien forcibly puts him on the very last thing you see in this episode they're on the saucer and the guy's sitting there he's refusing all food that they give him and Kanamit comes in and just kind of looks at him and says please eat. We don't want you to lose weight or anything like that.
 
 [01:00:03] Art Bell:  
 Can of meat.

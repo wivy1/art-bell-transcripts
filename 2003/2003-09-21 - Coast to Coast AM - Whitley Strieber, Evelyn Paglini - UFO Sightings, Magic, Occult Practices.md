@@ -319,7 +319,7 @@ But the military can't begin to control them, and I don't think they ought to be
 Well, I think that they found. I mean, this is now. This isn't anything that I've. I don't have any. I am not privy to any secret knowledge. Unfortunately, I wish I was. But I feel that what they have done over the years is that they've discovered two things, three things. One, this is happening at a very low kind of level; it smolders, it doesn't burn. Two, they can get the visitors to move off by like flying at them and stuff. And three, they really can't control them, and they don't know what they're doing. So that all adds up to: if you see a lot of them around, you put up a plane or two, and they'll go away. And you, above all, you don't tell the public about it because it's weird and it's scary, and they can't do anything about. So that's.
 
 [00:30:40] Art Bell:  
-But but again, if you're looking to motive, then, I guess, conclude we're being observed, we're being experimented on
+But again, if you're looking to motive, you would then, I guess, conclude we're being observed, we're being experimented on
 
 [00:30:55] Whitley Strieber:  
 In some way.
@@ -587,13 +587,13 @@ Well, I think the reason perhaps they say that is they just don't want. It has a
 [00:52:08] Evelyn Paglini:  
 And they won't be persecuted. So, in other words, if I keep telling you all I do is practice white magic, you're going to say, "Well, all right, she's safe." Okay, he's safe, so therefore there's no fear. They're only going to practice white magic, but there is no color in magic. Magic is neutral. So if I have knowledge and I have power, it is my responsibility where I direct that power or that action, and it's either going to be black or white, depending on my target.
 
-[00:52:43] Art Bell:  
-Well, the word
-
-[00:52:44] Evelyn Paglini:  
-What am I going to do with it?
-
 [00:52:45] Art Bell:  
+Huh. Well, the word tar-
+
+[00:52:46] Evelyn Paglini:  
+And what am I going to do with it?
+
+[00:52:47] Art Bell:  
 The word target alone implies sort of the negative.
 
 [00:52:49] Evelyn Paglini:  

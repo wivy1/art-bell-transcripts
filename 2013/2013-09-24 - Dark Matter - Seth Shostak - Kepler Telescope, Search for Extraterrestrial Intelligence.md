@@ -638,7 +638,7 @@ Yeah, well, there would be a Doppler shift. Yeah, but on the other hand, if it's
 Okay, then let me try this. Let's say the government found it. Do you have any confidence whatsoever that the government would tell you about it?
 
 [01:14:13] Seth Shostak:  
-Well, they probably wouldn't tell us. The only reason they have. I mean, if they have the equipment to find it, they probably don't need us, right? If they have better instruments than we do, why are they going to tell us? I mean, I don't know whether they tell us, but maybe what you're really asking is, do I have confidence that they would tell the public? Would they tell anybody, or would they just keep it quiet? And the answer to that is, I don't know the answer to that. I mean, I don't know if they felt that the military brass figured, you know, we've got to figure out whether this is a danger or not, then they might say, well, there's no point in getting everybody alarmed yet. Mind you, at a light year, you know, it's that's still pretty far away. Buffered.
+Well, they probably wouldn't tell us. The only reason they have. I mean, if they have the equipment to find it, they probably don't need us, right? If they have better instruments than we do, why are they going to tell us? I mean, I don't know whether they tell us, but maybe what you're really asking is, do I have confidence that they would tell the public? Would they tell anybody, or would they just keep it quiet? And the answer to that is, I don't know the answer to that. I mean, I don't know if they felt that the military brass figured, you know, we've got to figure out whether this is a danger or not, then they might say, well, there's no point in getting everybody alarmed yet. Mind you, at a light year, you know, it's- that's still pretty far away. We're buffered by-
 
 [01:14:54] Art Bell:  
 That means how far you can go at the speed of light in a year, right?
@@ -1569,7 +1569,19 @@ Yeah.
 I have a question for Seth. Why don't they concentrate a little bit on Sirius, the Dog Star, and look for a signal from there? Since the Egyptians seem to point their pyramids at it, and NASA lands their moonshot on the July 20th, which is the day they celebrate the Dog Star. You know, the Dog Star rising above the horizon in Egypt.
 
 [02:36:02] Seth Shostak:  
-Well, I tell you, it's you know an argument like that latter one. I don't think it's going to cut it with a scientist. You're asking him to spend who knows how much money, sweat, equity, and time to look at something because you know the Dog Star is in a certain part of the sky on July 20th, which by the way happens to be my birthday, so I like it. But so that's not a very good argument. The fact that it's been important in mythology or that the Egyptians found it interesting is also to me not an argument based on science. That's you know that's an argument based on folklore, which is not a good. I mean, you know, Newton could never have devised his principles of physics by looking at folklore. It just wasn't there. And the other thing is, I mean, the Egyptians, you know, the pyramids are lined up north south pretty accurately within I think it's three minutes of arc, the big pyramids at Giza. That's pretty good, especially when you consider that when these things were built you know like 5,000 years ago, the North Star Polaris that we know about today wasn't where it is now because the Earth you know wobbles and as a result they didn't have a North Star to line things up north-south, and they still did it. Well, it's not impossible. It's just an astronomy problem, but they did that. So should we be looking at the North Star? I mean you know I think if you're going to do a scientific experiment you got to you need a stronger rationale than that.
+Well, I tell you, it's you know an argument like that latter one. I don't think it's going to cut it with a scientist. You're asking him to spend who knows how much money, sweat, equity, and time to look at something because you know the Dog Star is in a certain part of the sky on July 20th, which by the way happens to be my birthday, so I like it. But so that's not a very good argument. The fact that it's been important in mythology or that the Egyptians found it interesting is also to me not an argument based on science. That's you know that's an argument based on folklore, which is not a good. I mean, you know, Newton could never have devised his principles of physics by looking at folklore. It just wasn't there. And the other thing is, I mean, the Egyptians, you know, the pyramids are lined up north south pretty accurately within I think it's three minutes of arc, the big pyramid at-
+
+[02:36:51] Art Bell:  
+Right.
+
+[02:36:51] Seth Shostak:  
+Cheops.
+
+[02:36:52] Art Bell:  
+Oh yes.
+
+[02:36:52] Seth Shostak:  
+That's pretty good, especially when you consider that when these things were built you know like 5,000 years ago, the North Star Polaris that we know about today wasn't where it is now because the Earth you know wobbles and as a result they didn't have a North Star to line things up north-south, and they still did it. Well, it's not impossible. It's just an astronomy problem, but they did that. So should we be looking at the North Star? I mean you know I think if you're going to do a scientific experiment you got to you need a stronger rationale than that.
 
 [02:37:21] Art Bell:  
 Okay, there's another SETI plan apparently to look for artifacts. Attention, Richard C. Hoagland! In other words, not search for radio signals, but to hunt for alien engineering. Now, I have been a very big skeptic, Seth, of you know looking at Mars faces and rocks and that sort of thing. However, I must say that Richard C. Hoagland was on the air with me about a week ago, and he presented me with a photograph, which is number nine. It may or may not still be on my website, but I looked at that thing, and I'm telling you right now, Seth, there's no way on God's green Earth or Mars, red Mars, that this thing is a natural formation. It's literally got a pipe sticking out of it, among other things. It's incredible. I looked at it, and for once, Richard stumped me. This number nine was not something natural. It was taken by our latest Mars mission, which is a very good one. And I don't know if you have had the opportunity to look at these at this photograph or not. There are lots of questionable things that Richard presents, but this one, I'm telling you, brother, it knocks you right in the eye. And you look at it and you go, "This is not natural." There's just no way this is not natural. Have you seen it?
@@ -1944,7 +1956,19 @@ You know, could you be bringing some sort of pathogen back here, so you know the
 Yes, I'm going to have some experts on that, and we're going to talk about it because I think that's what'll get us more than anything else. The little things. You're on the air with Seth on Dark Matter. Hello.
 
 [03:06:44] Caller 13:  
-Hi, Art. Roswell. Hi, Seth. How are you doing? It's a great program, and thanks for taking my call. I had a question for you, Seth. You know, given the size of the universe and the galaxies and all the planets outside of our solar system, what are your thoughts on the theory that some or all UFO sightings are actually humans from the future using time travel to check on or intervene with the present?
+Hi, Art. Roswell.
+
+[03:06:46] Art Bell:  
+Hi.
+
+[03:06:46] Caller 13:  
+And-
+
+[03:06:47] Art Bell:  
+Thank you.
+
+[03:06:47] Caller 13:  
+Hi, Seth. How are you doing? It's a great program, and thanks for taking my call. I had a question for you, Seth. You know, given the size of the universe and the galaxies and all the planets outside of our solar system, what are your thoughts on the theory that some or all UFO sightings are actually humans from the future using time travel to check on or intervene with the present?
 
 [03:07:15] Art Bell:  
 I bet Seth was just about to comment on that very thing, Seth.

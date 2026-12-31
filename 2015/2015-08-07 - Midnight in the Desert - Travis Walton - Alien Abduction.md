@@ -393,7 +393,7 @@ Well, it looked like they might try pretty hard for a while there. What they nev
 We get scratched up at work all the time, you know. And after I was returned, the doctor examining me found a puncture on my arm, and you know it was assumed that happened during my abduction, but it could have easily been you know being poked by a thorn in the course of a workday. You know.
 
 [00:37:47] Art Bell:  
-Well, the one on Dallis looked really in the movie looked really serious, like you know he touched a chainsaw or something. Did you have a fight with him? You know,
+Well, the one on Dalis looked really in the movie looked really serious, like you know he touched a chainsaw or something. Did you have a fight with him? You know,
 
 [00:37:57] Travis Walton:  
 Not with chainsaws. I mean, you know, he nearly dropped the tree on me, and I gave him a you know a dirty look and said some things under my breath if he could read lips. I, you know, it wasn't a friendly exchange there, but

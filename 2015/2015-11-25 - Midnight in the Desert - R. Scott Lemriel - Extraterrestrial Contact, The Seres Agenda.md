@@ -1109,10 +1109,10 @@ Yeah.
 If actually bought that there was a date that it was all going to change or end or whatever, you're right. It would stop people.
 
 [01:34:04] R. Scott Lemriel:  
-It never happens. Those dates never come true that way. Not
+It never happens. Those dates never come true that way. Not really.
 
 [01:34:08] Art Bell:  
-Really. So you're going public with all of this? Why?
+So you're going public with all of this? Why?
 
 [01:34:12] R. Scott Lemriel:  
 Because it's why I've been prepared to do what I'm doing in harmony with them.
@@ -2045,13 +2045,13 @@ So you know I can understand why there might be a connection, and you know I hav
 Right, I know, but without proof, it's hubris. Anyway, thank you for the call very much. And here's somebody named Steve. Hi, Steve on Skype.
 
 [02:18:34] Caller 8 (Steve):  
-Hey, Art. I'm calling in because I mean, this guy-he sounds very interesting. But why does he keep dancing around when you're asking him for proof? He just
+Hey, Art. I'm calling in because I mean, this guy-he sounds very interesting. But why does he keep dancing around when you're asking him for proof? He just-
 
 [02:18:42] Art Bell:  
-Because he doesn't have it.
+Well, because he doesn't have it.
 
-[02:18:42] Caller 8 (Steve):  
-He doesn't really answer the questions.
+[02:18:43] Caller 8 (Steve):  
+He dances around everything, doesn't really answer the questions.
 
 [02:18:48] Art Bell:  
 Well, because he doesn't have it, he doesn't have proof.

@@ -379,7 +379,7 @@ It's extremely common. I would say that the vast majority of abductees that I've
 I understand.
 
 [00:43:27] Budd Hopkins:  
-Sterile.
+It's very sterile.
 
 [00:43:28] Art Bell:  
 I understand.

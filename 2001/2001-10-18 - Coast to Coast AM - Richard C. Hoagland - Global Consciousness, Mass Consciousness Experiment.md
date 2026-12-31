@@ -778,7 +778,7 @@ Do you think it has anything to do with God, Richard?
 Well, if you think of God as the overall modality of existence. I mean, we're all here by the grace of that. If you think of God as having a long white beard and you know running around in some kind of robe, no, I don't think it's that metaphor. But I do think it is a larger concept of mind. You know, we are in the mind of God. The universe is in the mind of God. In other words, we are getting into extraordinary confirmation of extraordinary possibilities that other generations could only think and wonder about, and we've got real data to work with.
 
 [01:24:34] Art Bell:  
-But the Creator, you know, somebody called last hour and quoted a Bible passage in which God seemed to be saying in the Bible that man will have this ability. I couldn't even begin to, you know, I wouldn't even try to paraphrase.
+But the Creator, you know, somebody called last hour and quoted a Bible passage in which God seemed to be saying in the Bible that man will have this ability. I couldn't even begin to, you know, I wouldn't even try to paraphrase the Pope, but-
 
 [01:24:48] Richard C. Hoagland:  
 Well, that's a long discussion about who wrote what when, and I don't want to go down that path.
@@ -1305,13 +1305,13 @@ And 25,000 die of what? Car crashes.
 But look at the leverage they've achieved by sending this anthrax to the media giants.
 
 [02:06:55] Richard C. Hoagland:  
-You got it, man.
+You got it.
 
 [02:06:56] Art Bell:  
-It's been nothing but, and you just know the collective spike
+Man, it's been nothing but, and you just know the collective spike has been-
 
-[02:07:00] Richard C. Hoagland:  
-Has been. By the way, I'm glad you brought this up because before we get too far into the night, I want to make a very important statement. You had Linda on a few days ago, right? Describing the remarkable work going on at the University of Michigan,
+[02:06:59] Richard C. Hoagland:  
+Got it. And again, it has to do with lever- By the way, I'm glad you brought this up because before we get too far into the night, I want to make a very important statement. You had Linda on a few days ago, right? Describing the remarkable work going on at the University of Michigan,
 
 [02:07:13] Art Bell:  
 Yes.

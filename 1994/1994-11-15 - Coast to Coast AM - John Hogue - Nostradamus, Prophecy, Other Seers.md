@@ -1300,7 +1300,7 @@ Well, this is perhaps - is this concerning the Saint Malachy predictions?
 Well, this is a document that purports to have been from the diary of a pope. I can't recall just which one. I'm sorry, I've got it here somewhere.
 
 [02:00:31] John Hogue:  
-Oh, I'm aware of it. I'd love to see it.
+Oh, I'm not aware of it. I'd love to see it.
 
 [02:00:33] Art Bell:  
 That came from a Philippine newspaper, which predicts events in 1995. And if you have not seen it or heard of it, I'll try and get you a copy.

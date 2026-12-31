@@ -353,13 +353,13 @@ No, there were men, women. Most of them were Asian. Some were retarded, really d
 Oh.
 
 [00:35:42] Caller 5 (Eric):  
-About two minutes, and then it stopped, and it was me again.
+About two minutes, and then it stopped, and it was me again, and-
 
-[00:35:46] Art Bell:  
-And don't you remember thinking something like
+[00:35:47] Art Bell:  
+Don't you remember thinking something like-
 
 [00:35:51] Caller 5 (Eric):  
-After my past lives or something?
+I thought they were my past lives or something.
 
 [00:35:54] Art Bell:  
 I mean, yeah, but I know, but didn't it just scare the hell out of you? It would me.
@@ -443,7 +443,13 @@ Ah, I wasn't sure if it was me.
 That's you.
 
 [00:42:02] Caller 7 (Mary):  
-My name is Mary. I live outside of Chattanooga, Tennessee. Okay. And when I was a little girl, I remember several times my father would come looking for me, and I would wish in my mind that he couldn't see me.
+My name is Mary. I live outside of Chattanooga, Tennessee.
+
+[00:42:05] Art Bell:  
+Okay.
+
+[00:42:06] Caller 7 (Mary):  
+And when I was a little girl, I remember several times my father would come looking for me, and I would wish in my mind that he couldn't see me.
 
 [00:42:18] Art Bell:  
 Right.
@@ -509,13 +515,13 @@ Yeah.
 So you mean like they wouldn't? They wouldn't see you, or they wouldn't see the car.
 
 [00:43:31] Caller 7 (Mary):  
-Car, I've sped past cops. Just say, oh, I hope he doesn't see me, and he doesn't.
+The car. I've sped past cops. Just say, oh, I hope he doesn't see me, and he doesn't.
 
 [00:43:38] Art Bell:  
 You can go speeding past cops.
 
 [00:43:40] Caller 7 (Mary):  
-I've gone seventy and a fifty, and I didn't get pulled over.
+I've gone seventy in a fifty, and I didn't get pulled over.
 
 [00:43:43] Art Bell:  
 You've got to be kidding!
@@ -1004,10 +1010,10 @@ It is,
 But I've never tried to capture images and then look for things within. What if you want to hazard a guess about what you're seeing? I mean, if you see a craft or a face or a person or an image, what do you think you're seeing? Do you think you're seeing through time, space, dimensions? What
 
 [01:11:46] Caller 9 (Mike):  
-You know, probably all of the above. It's probably different for each person. Each person experiences their own reality, and they bring to it, you know, to bring to the table what whatever they have, you know, whatever's in them, whatever is around them, could be multidimensional. You know, it's up in the air, but it's definitely something. Definitely
+You know, probably all of the above. It's probably different for each person. Each person experiences their own reality, and they bring to it, you know, to bring to the table what whatever they have, you know, whatever's in them, whatever is around them, could be multidimensional. You know, it's up in the air, but it's definitely something. Definitely something.
 
-[01:12:07] Art Bell:  
-Something. Send me your best examples. I'll get them on my website quickly.
+[01:12:09] Art Bell:  
+Um, send me your best examples. I'll get them on my website quickly.
 
 [01:12:16] Caller 9 (Mike):  
 Okay, I sure will.
@@ -2378,7 +2384,13 @@ Volunteer really
 Take care of this problem.
 
 [02:21:49] Art Bell:  
-Okey dokey. All right. All right. Thank you.
+Okey dokey.
+
+[02:21:50] Caller 26:  
+Yes.
+
+[02:21:51] Art Bell:  
+All right. All right. Thank you.
 
 [02:21:52] Caller 26:  
 Okay.
@@ -3235,10 +3247,10 @@ And and how would you describe those markings?
 You know, and I've heard this before. People try to say hieroglyphics and and all of this. It it was not a it was not any language or marking which we would typically see Russian Arabic nothing we were trained or had seen previously,
 
 [03:03:44] Art Bell:  
-But well,
+But hieroglyphics-like.
 
 [03:03:45] Caller 31 (Mark):  
-I'll say hieroglyphic-like, but more geometric patterns. There weren't large walking individuals with bird heads, and you know, when I think of hieroglyphics, I think of individuals with a head like a bird or a wolf, and then human body. This didn't have those type of patterns. It was more geometric shapes, but you could tell some of the actual characters repeated. Quite a bit of it was in mud, and then there would be gaps were out of mud, but you could see some repeating of the character.
+And I'm not- and, well, I'll say hieroglyphic-like, but more geometric patterns. There weren't large walking individuals with bird heads, and you know, when I think of hieroglyphics, I think of individuals with a head like a bird or a wolf, and then human body. This didn't have those type of patterns. It was more geometric shapes, but you could tell some of the actual characters repeated. Quite a bit of it was in mud, and then there would be gaps were out of mud, but you could see some repeating of the character.
 
 [03:04:22] Art Bell:  
 At some point in this much observation, at some point here, somebody must have begun to think not of this earth.
@@ -3430,16 +3442,16 @@ It was aerodynamic in the sense that it was triangular and it was if the nose wa
 Wow!
 
 [03:18:14] Caller 31 (Mark):  
-That again, it's just. Did
+That's- that again, it's just, uh, it-
 
 [03:18:16] Art Bell:  
-You confirm its size when it came up as being roughly the size of, say, an F-14?
+Did you confirm its size when it came up as being roughly the size of, say, an F-14?
 
 [03:18:23] Caller 31 (Mark):  
-Right. It was a little bit actually a little bit longer. Longer than the aircraft would be probably eight six to eight feet. I would say in excess of what you would anticipate for F-14. Well,
+Right. It was a little bit actually a little bit longer. Longer than the aircraft would be probably eight six to eight feet. I would say in excess of what you would anticipate for F-14.
 
 [03:18:39] Art Bell:  
-Colonel, Colonel, a straight out question is: Do you believe that you recovered an alien craft?
+Well, Colonel, a straight- Colonel, a straight out question is: Do you believe that you recovered an alien craft?
 
 [03:18:46] Caller 31 (Mark):  
 I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I can't definitively say that it was. I can only say that it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.

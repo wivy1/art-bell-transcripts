@@ -104,7 +104,7 @@ I would have put it a little differently. I'd say that it's actually well underw
 Certainly laying the groundwork for it. No question about that.
 
 [00:20:02] Art Bell:  
-Yeah, it's well underway. I mean, permanent at least from a nothing's permanent. But I mean, as far as humans are concerned, you know, we come and go in a blink of an eye. Mortality is what it is, and we're here for a relatively short, you know, period of time, and so really, from our point of view, it's a permanent change.
+Yeah, it's well underway. I mean, permanent at least from a nothing's permanent. But I mean, as far as humans are concerned, you know, we come and go in a blink of an eye. Mortality is what it is, and we're here for a relatively short part- you know, period of time, and so really, from our point of view, it's a permanent change.
 
 [00:20:23] Stan Deyo:  
 Yes, even the Hopi have been warning about the sun causing great damage here.
@@ -1168,10 +1168,10 @@ They didn't have the expertise. They tackled something they could not solve. The
 Well, now I just bet you have, because I, you know, we've talked about that before. One thing shines through with you, Ed. You're not the shy, retiring type. You've got a pretty good-sized ego. How do you keep that out of your work?
 
 [01:44:47] Edward A. Dames:  
-You got to. You must. Once you put that pen on the paper and you start working the way that we start as remote viewers, as professionals, you better have that ego out of the picture, because you're not going to be able to control your imagination, and you're not going to be able to stop the judgment of the incoming data, and you're going to crash and burn. You can strap your ego back on.
+You got to. You must. Once you put that pen on the paper and you start working the way that we start as remote viewers, as professionals, you better have that ego out of the picture, because you're not going to be able to control your imagination, and you're not going to be able to stop the judgment of the incoming data, and you're going to crash and burn. You can strap your ego back on after the session's over.
 
 [01:45:07] Art Bell:  
-Well, then you've got to be Dr. Jekyll and Major Dames.
+Well, then you've got to be Dr. Jekyll and Major Ed Dames.
 
 [01:45:10] Edward A. Dames:  
 Essentially, yeah. Everybody works the same way in this. In this, it's just like being an airline pilot. A pilot can have a big ego, but when they're in the cockpit of a 747, responsible for all those passengers, better darn well toe the line, and you know, act the same degree of standards that every other pilot does. Once they get, you know, once the plane's landing, they're off. That's fine. Strap the ego back on. But there are standards here of performance.

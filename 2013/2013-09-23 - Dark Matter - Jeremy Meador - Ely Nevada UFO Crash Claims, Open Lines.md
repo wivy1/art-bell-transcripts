@@ -2018,7 +2018,13 @@ I know all about the town of Ely, the surrounding area of Ely, Cherry Creek. I'v
 You know about the crash?
 
 [02:43:09] Caller 14 (Bill):  
-No, I don't know about the crash. And I went up there for 25 years, and no one up there could ever tell me about. I've been to the railroad museum. I've gone through it a few dozen times. Have you heard about the crash? Anyone that can tell me about the crash? I'm sorry, but I wanted to let you know there are a lot of miners up there, so if anybody goes there to check things out, be very careful.
+No, I don't know about the crash. And I went up there for 25 years, and no one up there could ever tell me about. I've been to the railroad museum. I've gone through it a few dozen times.
+
+[02:43:23] Art Bell:  
+Have you heard about the crash?
+
+[02:43:23] Caller 14 (Bill):  
+But I have never found anyone that can tell me about the crash. I'm sorry, but I wanted to let you know there are a lot of miners up there, so if anybody goes there to check things out, be very careful.
 
 [02:43:35] Art Bell:  
 All right, this was in July of '52.

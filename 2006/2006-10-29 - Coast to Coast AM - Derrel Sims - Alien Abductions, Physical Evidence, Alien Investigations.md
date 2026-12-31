@@ -622,13 +622,31 @@ Yes.
 That they sort of outlined after the fact. I'm not sure what that proves. You've got a soil sample taken from, I guess, allegedly where this craft landed. Is that correct?
 
 [01:31:29] Derrel Sims:  
-The yes, the lady had mentioned that she heard a huge. This will really rattle some of your people out there in the audience. A helicopter come in in the middle of the night, and of course I'm sitting here listening. I know it's not a helicopter, and if the story is true, it is highly likely it's a ruse for a UFO. And she said, but I don't understand how could it come through those trees and that level and with the guy wires and things here. And but the next morning she sees where the grass is burnt out there in three places in her backyard, and at 33 feet apart in a triangular form. And she's absolutely sure that that was a helicopter. And this is a perfect screen memory. She was, I mean, she was so sure. She woke up, heard the helicopter, and she said it was just so loud I couldn't believe it. I said, "why did it not wake up any of your neighbors?" And she said, "I actually slapped my husband to wake him up to make him remember that I did this, so that I wasn't waking up, making -"
+The yes, the lady had mentioned that she heard a huge. This will really rattle some of your people out there in the audience. A helicopter come in in the middle of the night, and of course I'm sitting here listening. I know it's not a helicopter, and if the story is true, it is highly likely it's a ruse for a UFO. And she said, but I don't understand how could it come through those trees and that level and with the guy wires and things here. And but the next morning she sees where the grass is burnt out there in three places in her backyard, and at 33 feet apart in a triangular form. And she's absolutely sure that that was a helicopter. And this is a perfect screen memory. She was, I mean, she was so sure. She woke up, heard the helicopter, and she said it was just so loud I couldn't believe it. I said, "why did it not wake up any of your neighbors?" And she said, "I actually slapped my husband to wake him up to make him remember that I did this, so that I wasn't waking up-"
+
+[01:32:22] Art Bell:  
+Got it.
+
+[01:32:23] Derrel Sims:  
+"Making it up."
 
 [01:32:24] Art Bell:  
-All right. Well, you've got the soil samples. Have you analyzed?
+All right. Well, you've got the soil samples.
+
+[01:32:25] Derrel Sims:  
+No, we have not.
+
+[01:32:26] Art Bell:  
+Have you analyzed-
 
 [01:32:27] Derrel Sims:  
-No, we haven't. We just got back from with the samples and everything. And we one of our difficulties, and this is another reason I'm on your program tonight and to mention this. I have for the last 15 years spent the majority of my additional income investigating cases. We never charge abductees a penny. We perform 24 surgeries to date, or been responsible for 24 surgeries. And any portion of that that we did, we never charge them a penny. We just don't do that. We don't charge anything for any of these experiences, and I've never asked anybody for money, and don't want to ask anybody for money.
+No, we haven't.
+
+[01:32:27] Art Bell:  
+The soil samples?
+
+[01:32:27] Derrel Sims:  
+We just got back from with the samples and everything. And we one of our difficulties, and this is another reason I'm on your program tonight and to mention this. I have for the last 15 years spent the majority of my additional income investigating cases. We never charge abductees a penny. We perform 24 surgeries to date, or been responsible for 24 surgeries. And any portion of that that we did, we never charge them a penny. We just don't do that. We don't charge anything for any of these experiences, and I've never asked anybody for money, and don't want to ask anybody for money.
 
 [01:33:05] Art Bell:  
 Well, how do you pay for it?
@@ -996,7 +1014,7 @@ Hello. This is Stephen from Guadalajara.
 Yeah.
 
 [02:13:14] Caller 12 (Stephen):  
-I have a question for Derrel and an offer, I suppose. It seems to me that throughout the entire conversation, you never have been specific about anything regarding this investigation that you want to conduct and expose, and it seems that there's a money problem. What if? Well, not if, but what would you do, or would you consider if I were to write you a high six-figure check and insist upon only one thing-that I be allowed to accompany you on your investigation-and the reason that I'm willing to do this and curious is because at the age of 11, I was abducted in a little small town just outside of Guadalajara, and I have about two hours of lost time that slowly over the years has returned in memory form, and I have never been able to get anyone to believe me or assist me in understanding just what the heck these people or these entities are up to.
+I have a question for Derrel and an offer, I suppose. It seems to me that throughout the entire conversation, you never have been specific about anything regarding this investigation that you want to conduct and expose, and it seems that there's a money problem. What if? Well, not if, but what would you do, or would you consider if I were to write you a high six-figure check and insist upon only one thing-that I be allowed to accompany you on your investigation-and the reason that I am willing to do this and curious is because at the age of 11, I was abducted in a little small town just outside of Guadalajara, and I have about two hours of lost time that slowly over the years has returned in memory form, and I have never been able to get anyone to believe me or assist me in understanding just what the heck these people or these entities are up to.
 
 [02:14:51] Art Bell:  
 Well, here's the thing, caller. That's very interesting, and I'd love to talk with you further about that. But why would you be willing to write a six figure check, without high six-figure. I think you said, without having an awful lot of details, if not most of the details of what you would be investigating?

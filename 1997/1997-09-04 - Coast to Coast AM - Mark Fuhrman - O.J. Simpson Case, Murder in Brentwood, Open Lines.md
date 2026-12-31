@@ -902,7 +902,13 @@ Really, 0.23.
 That's what I read in the paper.
 
 [01:43:58] Art Bell:  
-By our standards here, what is that? Four times. Four times.
+By our standards here, what does that mean?
+
+[01:44:01] Mark Fuhrman:  
+Four times.
+
+[01:44:02] Art Bell:  
+Four times?
 
 [01:44:03] Mark Fuhrman:  
 Yeah, 0.06 in California is called presumptive limits of under the influence of alcohol. Now that blood alcohol level combined with your test that a traffic expert would give you, in other words, on your abilities at driving that vehicle. That that could be presumptive limits of driving under the influence.
@@ -1595,7 +1601,13 @@ Well, you know, it's great. I grew up in Western Washington, so this is like ret
 Are you among friends?
 
 [02:42:18] Mark Fuhrman:  
-Oh yeah, I'm among friends anyplace.
+Oh yeah. I've been among fr-
+
+[02:42:20] Art Bell:  
+Is it-
+
+[02:42:21] Mark Fuhrman:  
+I'm among friends anyplace I go.
 
 [02:42:22] Art Bell:  
 It's a big retirement community for police, isn't it?

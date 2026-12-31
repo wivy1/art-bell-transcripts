@@ -3245,13 +3245,19 @@ Could not mean what now?
 Could be red, you know, communism. The Reds, you know, the Red Horse was sent to take peace from the earth, and that's all they've done in their history.
 
 [03:07:18] Hal Lindsey:  
-Okay, let's tackle both of them.
+Okay, let's tackle both of them. That all right,
 
-[03:07:22] Art Bell:  
-All right,
+[03:07:22] Caller 20 (Denver):  
+Okay.
 
 [03:07:23] Hal Lindsey:  
-All right. Okay, first, the passage you quoted rather loosely is from John chapter 10, and in this passage, Jesus is appealing To the nation of Israel, and he said he has been sent to them. And then he warns that he has other sheep that are not of that flock. What he is saying is that he's warning them actually that if they do not receive him, he's going to turn to the other sheep, which are Gentiles. So it's not talking about something other than what's on this planet.
+Mar- Art?
+
+[03:07:24] Art Bell:  
+All right.
+
+[03:07:25] Hal Lindsey:  
+Okay, first, the passage you quoted rather loosely is from John chapter 10, and in this passage, Jesus is appealing To the nation of Israel, and he said he has been sent to them. And then he warns that he has other sheep that are not of that flock. What he is saying is that he's warning them actually that if they do not receive him, he's going to turn to the other sheep, which are Gentiles. So it's not talking about something other than what's on this planet.
 
 [03:08:07] Art Bell:  
 Right. And communism.

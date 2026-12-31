@@ -1721,7 +1721,7 @@ Mm-hmm.
 Anyway, they've discovered that Ascension Valley itself. These are people who write into me all the time.
 
 [01:53:52] Caller 8 (Albert):  
-I am wearing Dr. Fred Bell's Palladian necklace.
+I am wearing Dr. Fred Bell's Pleiadian necklace.
 
 [01:53:54] Lori Toye:  
 Anyway, they discovered that the same elements are contained there as the elements that David Hudson is doing his incredible research with right now.

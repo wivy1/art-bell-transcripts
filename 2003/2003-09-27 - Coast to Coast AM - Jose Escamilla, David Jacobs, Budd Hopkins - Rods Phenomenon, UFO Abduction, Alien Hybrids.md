@@ -521,19 +521,19 @@ Oh, it's Chris before that.
 Yeah.
 
 [01:01:21] Budd Hopkins:  
-Well, but Debbie was 83. Was when I got into that case. And
+Well, but Debbie was 83. Was when I got into that case. And-
 
-[01:01:27] David Jacobs:  
-This was the first one, though, I think that you.
+[01:01:26] David Jacobs:  
+This was the first one, though, I think that you-
 
-[01:01:29] Budd Hopkins:  
-Yeah,
+[01:01:28] Budd Hopkins:  
+Yeah.
 
 [01:01:29] David Jacobs:  
-Because
+Because I remember that call. That call was a turning point in my life.
 
-[01:01:29] Budd Hopkins:  
-I remember that call. It might have been. You might have. It might be true. But what what we were just what I began to pick up was there were several people who described to me that amongst the abduction experiences that they remembered partially or altogether, there was a strange physical situation where they remember having been pregnant, even though they might not have been sexually active or whatnot, and how they got pregnant. They were definitely pregnant, and they suddenly weren't pregnant anymore, and not getting pregnant. I mean, without any sense of a miscarriage or anything like that, the pregnancy disappearing was really upsetting. And then they told me separately, different people that they had these very vivid memories of being shown the tiny baby, and being told the baby was theirs, and they were being asked to hold the baby, to bond with it, or to take, put it to their breast. Even when they weren't lactating, they seemed to be able to lactate and feed the baby. And all of this seemed outrageous. And yet, I started getting case after case when I began asking people, asking women if you've ever had any unusual pregnancies. And out came one thing after another, and the idea that the baby was either it was actually partially human, partially alien in its appearance, that either it was a situation of artificial insemination or an already fertilized ovum was, which had been, let's say, genetically altered, had been inserted in them, as if the host of a female womb was essential to the development of this baby, and then was removed after a period of time. And very often these babies seem to be reared in some kind of tank of liquid. They're not brought to term in anyone's body. Well, the whole thing seemed outrageous, and yet when we looked back to the Betty and Barney Hill case, we knew that there was a sperm sample taken from Barney Hill, and that Betty Hill was given what she called a pregnancy test, and of course going back even further to the case in I forget the name in Brazil.
+[01:01:30] Budd Hopkins:  
+It might have been. You might have. It might be true. But what what we were just what I began to pick up was there were several people who described to me that amongst the abduction experiences that they remembered partially or altogether, there was a strange physical situation where they remember having been pregnant, even though they might not have been sexually active or whatnot, and how they got pregnant. They were definitely pregnant, and they suddenly weren't pregnant anymore, and not getting pregnant. I mean, without any sense of a miscarriage or anything like that, the pregnancy disappearing was really upsetting. And then they told me separately, different people that they had these very vivid memories of being shown the tiny baby, and being told the baby was theirs, and they were being asked to hold the baby, to bond with it, or to take, put it to their breast. Even when they weren't lactating, they seemed to be able to lactate and feed the baby. And all of this seemed outrageous. And yet, I started getting case after case when I began asking people, asking women if you've ever had any unusual pregnancies. And out came one thing after another, and the idea that the baby was either it was actually partially human, partially alien in its appearance, that either it was a situation of artificial insemination or an already fertilized ovum was, which had been, let's say, genetically altered, had been inserted in them, as if the host of a female womb was essential to the development of this baby, and then was removed after a period of time. And very often these babies seem to be reared in some kind of tank of liquid. They're not brought to term in anyone's body. Well, the whole thing seemed outrageous, and yet when we looked back to the Betty and Barney Hill case, we knew that there was a sperm sample taken from Barney Hill, and that Betty Hill was given what she called a pregnancy test, and of course going back even further to the case in I forget the name in Brazil.
 
 [01:03:54] Art Bell:  
 I tell you what, right? We're right at a break. You two, hold on, hold on a sec. We'll be right back. Two of the greats are here: Budd Hopkins, Doctor David Jacobs from the High Desert. In the nighttime, when you think about things like this, this is Coast to Coast AM.

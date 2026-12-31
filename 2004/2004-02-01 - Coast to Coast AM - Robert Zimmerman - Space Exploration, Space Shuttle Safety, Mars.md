@@ -47,10 +47,10 @@ Some kind of ad up there.
 Yeah, he's got a hot button up there on the lower left of your website.
 
 [00:13:17] Art Bell:  
-All right. Well, I'm sure he appreciates that plug. That's interesting. However, I guess I would put this in the same box with you know machines that get more output than input, machines that eternally move, whatever the claim is, always ready to listen to stuff like that. But I have yet to see anything deliver. And I'm always available, by the way, for a convincing demonstration that will allow inspection of what's actually supposedly being done. East of the Rockies, you're on the air.
+All right. Well, I'm sure he appreciates that plug. That's interesting. However, I guess I would put this in the same box with you know machines that get more output than input, machines that eternally move, whatever the claim is, always ready to listen to stuff like that. But I have yet to see anything deliver. And I'm always available, by the way, for a convincing demonstration that will allow inspection of what's actually supposedly being done. East of the Rockies, you're on the air. Hi.
 
 [00:13:57] Caller 2:  
-Hi, Art.
+Art?
 
 [00:13:57] Art Bell:  
 Yes.
@@ -59,10 +59,10 @@ Yes.
 How you doing?
 
 [00:13:58] Art Bell:  
-I'm doing well.
+I'm doing.
 
 [00:13:59] Caller 2:  
-I've got a cute little story about my cat.
+Well, I've got a cute little story about my cat.
 
 [00:14:02] Art Bell:  
 Your cat?
@@ -1748,7 +1748,13 @@ Yes, yes, yes. It's a salad bowl. The Gail Bingham out of the Utah State Univers
 What the hell are they worried about that something will mutate in the tomato grown?
 
 [01:42:40] Robert Zimmerman:  
-No, no, no, no, no. A lot of it is just power. You want to have the experiment controlled by NASA, and in this case, it's not. It's a Russian experiment. The deal is that the Russian cosmonauts, on their personal time, not their work time, tend the garden, and they get to eat half the plants. The other half gets sent back for the scientists to study. It's a greenhouse that's built by Americans, but it's not on the American half of the station. It's a deal with the Russian half because the Russians say, "Yo, let's make it happen." It's incredible. NASA Bingham told me that if he wanted to do this through NASA, it might take him 10 years to get one experiment approved with bureaucracy. With the Russians, he's already done almost a half a dozen experiments, and they've been eating these plants in orbit. In the Russian half, they eat the set. I have videotaped it. It's very funny. Your tastes get kind of bland when you're in space
+No, no, no, no, no. A lot of it is just power. You want to have the experiment controlled by NASA, and in this case, it's not. It's a Russian experiment. The deal is that the Russian cosmonauts, on their personal time, not their work time, tend the garden, and they get to eat half the plants. The other half gets sent back for the scientists to study.
+
+[01:42:59] Art Bell:  
+Seems fair.
+
+[01:42:59] Robert Zimmerman:  
+And it's a greenhouse that's built by Americans, but it's not on the American half of the station. It's a deal with the Russian half because the Russians say, "Yo, let's make it happen." It's incredible. NASA Bingham told me that if he wanted to do this through NASA, it might take him 10 years to get one experiment approved with bureaucracy. With the Russians, he's already done almost a half a dozen experiments, and they've been eating these plants in orbit. In the Russian half, they eat the set. I have videotaped it. It's very funny. Your tastes get kind of bland when you're in space
 
 [01:43:26] Art Bell:  
 Yes.

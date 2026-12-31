@@ -1118,7 +1118,7 @@ We haven't tried anything like that yet. I mean, we certainly plan to, and I thi
 Well, that's quite a you know, that's quite a rig you've got inside of you. Now, if at some point you feel that you have reaped as much benefit as you can from this particular experiment, is it removable?
 
 [01:13:06] Kevin Warwick:  
-Oh yeah, the planer. Well, we hope. I mean, as far as I'm aware, this particular array has been put into animals before, non-human animals before, not by me. I've not done anything like that. And when it's been removed, it's been terminal cases. So essentially, if a rabbit has had the array and then
+Oh yeah, the plan- well, we hope. I mean, as far as I'm aware, this particular array has been put into animals before, non-human animals before, not by me. I've not done anything like that. And when it's been removed, it's been terminal cases. So essentially, if a rabbit has had the array and then
 
 [01:13:28] Art Bell:  
 After it dies,

@@ -989,7 +989,7 @@ Yeah.
 And then he asked the question. He said, "Why Bosnia?" I'm paraphrasing him. I don't remember exactly. Part of it may be what went through my mind, and part of it, what he said.
 
 [01:00:46] Art Bell:  
-Well, just tell me what did he say that he used language.
+Well, just tell me, what did he say that hit you so hard?
 
 [01:00:48] Caller 4 (Michael):  
 Well, he said, why Bosnia, why Afghanistan, why Iraq, and why not Thailand, where our children are going as sex slaves.
@@ -1001,7 +1001,7 @@ I agree. I agree.
 Give me a minute here. This is rough. I we've got to nail the statistics down. We've got to do a program where you bring some. You can't have just one witness on this. We've got to nail these statistics down. Where does the 10% fall? Is it 10% of 268,000? Is it 10% of a lesser number? What is the number?
 
 [01:01:27] Art Bell:  
-Well, you know what? I wouldn't be so concerned with numbers are you? If it's one, it's too many. If it's one, it's too many, and we know it isn't. We know it's many, many, many, and the whole. I mean, what Dr. Bannon was saying was that in a case of that severity, the ends justify the means. The ends being the liquidation of people involved in that trafficking. And I must say that I was extremely conflicted, and I imagine many of you were out there, myself, about the whole thing. On the one hand, you don't ever really want to justify vigilante justice, but on the other hand, if anybody ever deserved such thing, and I'm not suggesting they do, then it would be a case of that sort. So whether it's one or many more than that, which of course we know it is, yeah, we've got to get to the bottom of it. We've got to get it stopped. You're on the air, West of the Rockies.
+Well, you know what? I wouldn't be so concerned with numbers if I were you. If it's one, it's too many. If it's one, it's too many, and we know it isn't. We know it's many, many, many, and the whole. I mean, what Dr. Bannon was saying was that in a case of that severity, the ends justify the means. The ends being the liquidation of people involved in that trafficking. And I must say that I was extremely conflicted, and I imagine many of you were out there, myself, about the whole thing. On the one hand, you don't ever really want to justify vigilante justice, but on the other hand, if anybody ever deserved such thing, and I'm not suggesting they do, then it would be a case of that sort. So whether it's one or many more than that, which of course we know it is, yeah, we've got to get to the bottom of it. We've got to get it stopped. You're on the air, West of the Rockies.
 
 [01:02:36] Caller 5:  
 Oh, hi, Art.
@@ -2352,11 +2352,17 @@ And the weird thing is, my wife.
 [02:03:19] Art Bell:  
 Oh, your wife? I bet she's upset.
 
-[02:03:22] Caller 18:  
-Well, no, she's fine. The thing is, she says you're crazy. You keep taking the sheets off the bed when you when you're sleeping. Yeah, right.
+[02:03:20] Caller 18:  
+Oh yeah, she's- Well, no, she's fine.
+
+[02:03:24] Art Bell:  
+She's-
+
+[02:03:24] Caller 18:  
+The thing is, she says, "You're crazy. You keep taking the sheets off the bed when you're sleeping." Yeah, right.
 
 [02:03:30] Art Bell:  
-Your wife is fine with all this.
+Your wife is fine with all this?
 
 [02:03:31] Caller 18:  
 Yeah, well, she says she goes to sleep and she wakes up and she yells at me or elbows me in the middle of the night, you know, saying, "You're taking the sheets." Well, it ain't me. It's the ghost hitting me, not you. That this is the thing. She's crazy. I honestly think there's something wrong here. It happens three times a week. I've talked to my doctor. My doctor says it's our REM. He goes, "This is happening during REM, right? Eye movement, something like that." No, he's wrong.
@@ -2398,13 +2404,19 @@ Yes.
 I'm going to tape this whole thing and I'm going to send it to you.
 
 [02:04:19] Art Bell:  
-I'm going to put this on the website and.
+I- Well.
 
-[02:04:20] Caller 18:  
-Yes.
+[02:04:19] Caller 18:  
+I'm going to put this on the website and-
 
 [02:04:21] Art Bell:  
-We're going to solve everything. All right, sir. I'll look for it. An old hag. He sounds really determined too. The part I don't get is that his wife's okay with all this. West of the Rockies, you're on the air. Hello.
+Yes.
+
+[02:04:22] Caller 18:  
+We're going to solve everything.
+
+[02:04:23] Art Bell:  
+All right, sir. I'll look for it. An old hag. He sounds really determined too. The part I don't get is that his wife's okay with all this. West of the Rockies, you're on the air. Hello.
 
 [02:04:40] Caller 19:  
 Hey, Big Art. Hey. Yeah, maybe the guy ought to mount like one of those bug zappers so he can keep the entities cornered, prowled away from his. Those things work, you know.
@@ -2536,7 +2548,13 @@ All right. All right. Right. Listen, we got to cut it off there. The little peop
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:54] Art Bell:  
-Well, now isn't this interesting? You always learn something from open line nights. You always learn something that you ought to know. And tonight's lesson would appear to be that I guess we should do a show or focus in on the sexual aspects of the paranormal. And I'm not sure how we do that on radio without appearing to be gratuitous. But evidently, I mean, very evidently, according to the fast blasts I'm getting, the emails I'm getting, and all of you on the phone, there is a definite, strong sexual content in the paranormal. People are, of course, you know, probably not going to want to talk about it, but enough of them are beginning to now that it's obvious there is a big component here. And I'm not sure how we go after this without appearing gratuitous and getting into areas we maybe ought not get into, but on the other hand, if this is real, then we have very little choice. We'll have to pursue it in some manner. Even the researchers, the serious scientists that you talk to in the paranormal area, all light up very temporarily when you mention or ask about sexual aspect of the paranormal, but they're loath to discuss it for obvious reasons. It's just that, gee, this does seem to be a big aspect of it, doesn't it? And for obvious reasons, it hasn't been publicly discussed a great deal. But maybe it's more than we thought it was, which means there is some sort of duty to explore in that area, I guess, ever so carefully. First-time caller line, you are on the air. Hi. Hello. Yes, hello.
+Well, now isn't this interesting? You always learn something from open line nights. You always learn something that you ought to know. And tonight's lesson would appear to be that I guess we should do a show or focus in on the sexual aspects of the paranormal. And I'm not sure how we do that on radio without appearing to be gratuitous. But evidently, I mean, very evidently, according to the fast blasts I'm getting, the emails I'm getting, and all of you on the phone, there is a definite, strong sexual content in the paranormal. People are, of course, you know, probably not going to want to talk about it, but enough of them are beginning to now that it's obvious there is a big component here. And I'm not sure how we go after this without appearing gratuitous and getting into areas we maybe ought not get into, but on the other hand, if this is real, then we have very little choice. We'll have to pursue it in some manner. Even the researchers, the serious scientists that you talk to in the paranormal area, all light up very temporarily when you mention or ask about sexual aspect of the paranormal, but they're loath to discuss it for obvious reasons. It's just that, gee, this does seem to be a big aspect of it, doesn't it? And for obvious reasons, it hasn't been publicly discussed a great deal. But maybe it's more than we thought it was, which means there is some sort of duty to explore in that area, I guess, ever so carefully. First-time caller line, you are on the air. Hi. Hello.
+
+[02:13:45] Caller 21:  
+Art?
+
+[02:13:46] Art Bell:  
+Yes, hello.
 
 [02:13:47] Caller 21:  
 Yes, have a story for you.

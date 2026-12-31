@@ -422,13 +422,19 @@ Yes, I wanted to get in touch with Richard Hoagland when he was down here and as
 Well, as you well know, Richard Hoagland had a heart attack and open heart surgery, and he's in the hospital.
 
 [00:35:54] Caller 8 (Paul):  
-Right, and that same day we had seen down by the beach with my daughter, we had seen the contrails crisscrossing and leaving large grid patterns in the sky, and wanted to talk to Richard Hoagland.
+Right, and that same day we had seen down by the beach with my daughter, we had seen the contrails crisscrossing and leaving large grid patterns in the sky, and wanted to talk to Richard Hoagland again.
 
 [00:36:08] Art Bell:  
 Well, if you'll just hang in there, Richard's in the hospital. He's not really up to it at the moment. William Thomas, the investigative journalist who brought the contrail story to us, is going to be here this Wednesday. So
 
 [00:36:23] Caller 8 (Paul):  
-On the show. On the show. Had you had any other reports from Miami from last Saturday about that?
+On the show.
+
+[00:36:24] Art Bell:  
+On the show.
+
+[00:36:26] Caller 8 (Paul):  
+Had you had any other reports from Miami from last Saturday about that?
 
 [00:36:30] Art Bell:  
 We have had report. I've got reports coming out my ears. I have hundreds of contrail photos.

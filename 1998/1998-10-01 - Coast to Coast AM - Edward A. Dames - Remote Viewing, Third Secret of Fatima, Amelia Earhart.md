@@ -407,7 +407,13 @@ Well, better yet, and more practically, you could do that, but you could also ma
 Sure.
 
 [00:20:25] Edward A. Dames:  
-There's a lot of applications here, but I think primarily just the idea that you have this noise. Now, listen, Art. Technical remote viewing. Who are my customers right now? They're not my old bosses.
+There's a lot of applications here.
+
+[00:20:27] Art Bell:  
+But, but, but, but-
+
+[00:20:27] Edward A. Dames:  
+But I think primarily just the idea that you have this noise. Now, listen, Art. Technical remote viewing. Who are my customers right now? They're not my old bosses.
 
 [00:20:49] Art Bell:  
 Oh, no, no. And there's a lot of private sector applications. No question about it. For a lot of what- for everything PSI TECH does a lot of private sector applications. That's why it's worked so well. I understand that, but this switch - your old bosses are going to be in there.

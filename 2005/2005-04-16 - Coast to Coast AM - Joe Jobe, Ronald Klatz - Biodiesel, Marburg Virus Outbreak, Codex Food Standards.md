@@ -2152,10 +2152,16 @@ We've just discovered it in the last oh 15 years or so,
 And we're sure that what we've discovered is only natural.
 
 [02:47:38] Ronald Klatz:  
-Oh yes, we believe it's natural. It almost certainly is because people have been having kidney stones and arth you know arthritis, sclerosis for forever.
+Oh yes, we believe it's natural. It almost certainly is because people have been having kidney stones and arth- you know, atherosclerosis for forever.
 
 [02:47:46] Art Bell:  
-Yeah, right. Okay, ma'am.
+Forever. Yeah.
+
+[02:47:47] Ronald Klatz:  
+Yeah.
+
+[02:47:47] Art Bell:  
+Right. Okay, ma'am.
 
 [02:47:48] Caller 7:  
 Well, thank you so much. And one of the things

@@ -461,13 +461,10 @@ I do. You're correct. I have other friends who, on a regular basis, see the auro
 I was so proud to see it. I've never seen anything that was even close to UFO. I saw that. It didn't for a second think it was from another world.
 
 [00:23:36] Art Bell:  
-Well, that wouldn't be a UFO. That would be an IFO. I
+Well, that wouldn't be a UFO. That would be an IFO.
 
 [00:23:40] Caller 1:  
-Yes, sir. Thank you. I saw this. I thought those military guys are some pretty sharp fellas. This thing, it'd go straight up. It'd go sideways. It'd hover.
-
-[00:23:49] Caller 1:  
-It was almost surreal to see something move this way.
+I- Yes, sir. Thank you. I saw this. I thought those military guys are some pretty sharp fellas. This thing, it'd go straight up. It'd go sideways. It'd hover. It was almost surreal to see something move this way.
 
 [00:23:52] Art Bell:  
 Well, it's good to know we're still cranking out the new stuff, huh?
@@ -650,10 +647,10 @@ And why were you digging these trenches?
 Well, we were told that they were going to place water pipes.
 
 [00:31:24] Art Bell:  
-Water pipes in? Okay, until you were digging.
+Water pipes in? Okay, and so you were digging trenches.
 
 [00:31:26] Caller 5:  
-This was a good 120 miles from any houses.
+And this was a good 120 miles from any houses.
 
 [00:31:29] Art Bell:  
 Okay.
@@ -958,11 +955,26 @@ Yeah, it seems, like I said, it seems like they're limiting themselves that way,
 [00:38:56] Art Bell:  
 Well, but that's just the way they are.
 
+[00:38:59] Caller 6:  
+That's right.
+
 [00:38:59] Art Bell:  
-They're very fundamentalist. They believe that they're earth centric and human centric, and there just can't be life anywhere else. We're special. We're the only ones, and you know who put us there, and didn't mention anything about putting anybody else anywhere else.
+They're very fundamentalist. They believe that they're earth centric and human centric, and there just-
+
+[00:39:05] Caller 6:  
+Right.
+
+[00:39:06] Art Bell:  
+Can't be life anywhere else. We're special. We're the only ones, and-
+
+[00:39:09] Caller 6:  
+Right.
+
+[00:39:09] Art Bell:  
+You know who put us there? And didn't mention anything about putting anybody else anywhere else.
 
 [00:39:14] Caller 6:  
-Hey, I was the other night when you were doing the predictions. I like got through and got cut off.
+Right. Hey, I was the other night when you were doing the predictions. I like got through and got cut off.
 
 [00:39:20] Art Bell:  
 Nah, won't work. They're already locked up and sealed. But if you want to mention what you would have said, you're welcome to. I simply cannot record it officially.
@@ -2141,13 +2153,13 @@ But he did say a lot of things that we probably couldn't air. Leland Gregory is 
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:23:31] Art Bell:  
-Top of the morning! We, as in the U.S., as in us, the United States, we're having a very good day. It's on the moon, folks. Rover is on the moon, taking photographs. We have, assuming everything goes well, months of high-resolution pictures of Mars to look forward to. So we're celebrating that with Leland Gregory, and we're talking. And I found something. Did you hear Leland talking just before the break about something he had not sent me tonight, but that was awfully funny? Well, he's right about that. It is right. There's this guy who gets busted for having I don't know like 6 pounds of dope marijuana in his trunk, and he's drunk on top of that, I guess. And the cops stop him, ask him if they can look in the trunk, and like an idiot, he says, "Yeah." And then they leave him alone. And what ensues is one of the funniest things you're ever going to hear. I mean I kept all of the things that Leland sent to me, even if we didn't air it. Well, tell you what, in a moment we'll air it. What I'm about to play, before even asking Leland, can put you on the floor, so be careful. I mean, it's really funny. This is really funny. 6 pounds of pot, of course, is a very great deal of pot. And what you're about to hear is this guy in the back of the police car. After he realizes the magnitude of what he had just done in telling the cops, no, go ahead and open the trunk. It sort of dawns on him a little late, but believe me, it definitely dawns. I guess the mic is in the patrol car. Here you go, sir.
+Top of the morning! We, as in the U.S., as in us, the United States, we're having a very good day. It's on the moon, folks. Rover is on the moon, taking photographs. We have, assuming everything goes well, months of high-resolution pictures of Mars to look forward to. So we're celebrating that with Leland Gregory, and we're talking. And I found something. Did you hear Leland talking just before the break about something he had not sent me tonight, but that was awfully funny? Well, he's right about that. It is right. There's this guy who gets busted for having I don't know like 6 pounds of dope marijuana in his trunk, and he's drunk on top of that, I guess. And the cops stop him, ask him if they can look in the trunk, and like an idiot, he says, "Yeah." And then they leave him alone. And what ensues is one of the funniest things you're ever going to hear. I mean I kept all of the things that Leland sent to me, even if we didn't air it. Well, tell you what, in a moment we'll air it. What I'm about to play, before even asking Leland, can put you on the floor, so be careful. I mean, it's really funny. This is really funny. 6 pounds of pot, of course, is a very great deal of pot. And what you're about to hear is this guy in the back of the police car. After he realizes the magnitude of what he had just done in telling the cops, no, go ahead and open the trunk. It sort of dawns on him a little late, but believe me, it definitely dawns. I guess the mic is in the patrol car. Here you go.
 
 [01:25:22] Unknown Speaker 8 (recording):  
-I have to inform you that you're under arrest for possession of a large quantity of marijuana. While I was down in the trunk, I'll need you to wait in the squad car while we search for the rest of your vehicle. Three-speed.
+Sir, I hate to inform you that you're under arrest for possession of a large quantity of marijuana. While I was down in the trunk, I'll need you to wait in the squad car while we search the rest of your vehicle.
 
-[01:25:36] Unknown Speaker 9 (recording):  
-God almighty! Oh, I can't believe it! Oh, no! No! No! No! God, I can't believe it! Oh, my God! Oh, my God! oh my god help me help me god help me oh my god
+[01:25:33] Unknown Speaker 9 (recording):  
+Are you serious? God almighty! Oh, I can't believe it! Oh, no! No! No! No! God, I can't believe it! Oh, my God! Oh, my God! oh my god help me help me god help me oh my god
 
 [01:26:14] Unknown Speaker 9 (recording):  
 Yeah, it sure not. I know it. Ha ha ha ha!
@@ -2243,13 +2255,13 @@ No.
 Where?
 
 [01:29:10] Unknown Speaker 10 (recording):  
-Read the instructions here. This says you have 20 days to respond to this summons. Read the back of this hard copy. This will explain how you can have a trial if you want one. On the back that will explain it. Attaches an envelope. Okay. Put a stamp on that. You mail that in. I'll tell you what to do.
+Read the instructions here. This says you have 20 days to respond to this summons. Read the back of this hard copy. This will explain how you can have a trial if you want one. On the back that will explain it. Attaches an envelope. Okay. Put a stamp on that. You mail that in. They'll tell you what to do.
 
-[01:29:26] Unknown Speaker 11 (recording):  
-I can forward the
+[01:29:23] Unknown Speaker 11 (recording):  
+I don't mind the stamp part. I can afford the stamp.
 
 [01:29:27] Unknown Speaker 10 (recording):  
-Stamp. The fine's right here, sir. It's $137.50.
+The fine's right here, sir. It's $137.50.
 
 [01:29:32] Unknown Speaker 11 (recording):  
 You're f**king crazy! I can't. You're crazy.
@@ -3422,10 +3434,16 @@ Technical support.
 Excuse me. Printer problem.
 
 [02:00:40] Unknown Speaker 22 (recording):  
-No, it's not part of the computer. Are you not sure what a paperclip is? No. This is the fifth time you know why you have the computer. Okay, it's not. It's not a part of your computer. It's just an office supply, a little metal rod, a little piece of metal that you use to hold two pieces of paper together.
+No, it's not part of the computer. Are you not sure what a paperclip is?
+
+[02:00:45] Caller 17 (recording):  
+No. This is the first time, you know, I use the computer.
+
+[02:00:49] Unknown Speaker 22 (recording):  
+Okay, it's not. It's not a part of your computer. It's just an office supply, a little metal rod, a little piece of metal that you use to hold two pieces of paper together.
 
 [02:00:59] Caller 17 (recording):  
-Let me see. Because it can eat a lot of paper.
+Let me see. Because it came with a lot of paper.
 
 [02:01:07] Unknown Speaker 22 (recording):  
 Okay. No, it's not part of the computer. No, it's just something that you would have laying around the house that you take a stack of papers and use a paperclip to hold three or four pieces of paper together.
@@ -4402,7 +4420,10 @@ The shower is a really good place to think,
 Because it's quiet and you have nothing else to do. Well, other than cleaning.
 
 [02:31:36] Art Bell:  
-The normal, yeah, I know, but there's no thinking about that. Right, yeah, that's kind of you got that down to a science.
+The normal, yeah, I know, but there's no thinking about that.
+
+[02:31:38] Leland Gregory:  
+Right, yeah, that's kind of a- you got that down to a science now.
 
 [02:31:41] Art Bell:  
 It's a time when you can consider other things. Yes,
@@ -4411,7 +4432,13 @@ It's a time when you can consider other things. Yes,
 Right.
 
 [02:31:44] Art Bell:  
-Yes, indeed, I agree. All right, well, we still have Wacky Nine One One here, and a few minutes for anything you like.
+Yes, indeed, I agree. All right, well, we still have Wacky Nine One One here, and-
+
+[02:31:48] Leland Gregory:  
+Sure.
+
+[02:31:48] Art Bell:  
+A few minutes for anything you like.
 
 [02:31:50] Leland Gregory:  
 Yeah, there's a funny one that took place in Nashville, Tennessee, and let me. I want to give out the toll-free number one more time, real fast.
@@ -4743,13 +4770,13 @@ Well, you know, that's not only nice on the part of the dispatcher, but the depa
 Right. Well, the thing is, you know, it's obvious the lady, you know, it's just not a prank.
 
 [02:40:39] Art Bell:  
-You know.
+Oh, no.
 
 [02:40:39] Leland Gregory:  
-You know, and it's obvious the lady's an elderly woman, and you know, what the heck? I guess. I mean, they only do it, of course, if they have, you know, nothing else. Yeah,
+You know, and it's obvious the lady's an elderly woman, and you know, what the heck? I guess. I mean, they only do it, of course, if they have, you know, nothing else to do.
 
 [02:40:48] Art Bell:  
-But you know what? That really does reflect really well on the 911 system, on the operators, on the police, on everybody concerned. I mean, that really reflects well on them to do that. That is crazy as it may sound. It's public service, right?
+Yeah, but you know what? That really does reflect really well on the 911 system, on the operators, on the police, on everybody concerned. I mean, that really reflects well on them to do that. That is crazy as it may sound. It's public service, right?
 
 [02:41:04] Leland Gregory:  
 Well, and actually, that particular dispatcher, I've spoken with her. She's just a nice lady, anyway. And you know, that's just there's several instances like the cop helping the kid with the math homework, and

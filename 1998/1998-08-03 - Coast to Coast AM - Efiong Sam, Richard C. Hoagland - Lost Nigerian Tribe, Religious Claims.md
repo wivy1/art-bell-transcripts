@@ -320,7 +320,7 @@ Yeah, extremely interesting. Very interesting.
 What the hell is it?
 
 [00:41:40] Caller 5 (Patrick):  
-I don't know. It looks like a really obese person.
+I don't know. It looks like a really obese person might have jumped-
 
 [00:41:45] Art Bell:  
 Yeah, but all right. Here's the thing. If that was an obese person, and that's the first thing I thought about, and that person fell from a building, you right?

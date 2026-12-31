@@ -461,10 +461,16 @@ Just intuit and just generally intuitive. That's all. And I think that's the gen
 Art. I just look at what I what's there. I don't filter things out. I mean, that's why in the earlier days I was saying there was a lot of good in the close encounter experience. It was possibly dangerous at times and very heavy, and there were things that I knew and that I talked about that had happened that were pretty scary. But basically, there was not too many people getting hurt. I can't say that anymore.
 
 [00:38:30] Art Bell:  
-When something is unknown, it tends to produce in the average human fear. Unknown equals fear, and so I'm not saying that it's definitely evil, but I'm saying it's a definite possibility, and even that's enough to get people upset. But based on, I've been
+When something is unknown, it tends to produce in the average human fear. Unknown equals fear, and so I'm not saying that it's definitely evil, but I'm saying it's a definite possibility, and even that's enough to get people upset. But based on, I've been hearing-
 
 [00:38:49] Whitley Strieber:  
-Not a possibility. There's evil in it. Well, you can see it.
+But it's not a possibility. There's evil in it.
+
+[00:38:52] Art Bell:  
+Yeah, well-
+
+[00:38:52] Whitley Strieber:  
+You can see it.
 
 [00:38:53] Art Bell:  
 Yes, I've been listening to these stories for years upon years upon years on the radio, and I didn't come to this conclusion slowly or easily, but rather through just listening to people. And I understand that sometimes people interpret what happens to them or others through their own religious filter. I don't have that handicap because I'm not particularly religious, so I look at it straight on. And I've seen as much or more evil or negative aspect of this whole thing than I have positive. So that's it, folks. I, you know, it's possible the whole thing is rather negative for humanity, and we might as well realize it. And to me, it's even negative if it's sort of benign in the sense that we would feel about an ant hill when we step on it. If it's just that benign, that's still possibly dangerous for mankind. Period.

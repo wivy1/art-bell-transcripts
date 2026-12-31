@@ -196,7 +196,13 @@ A S K. Ask.
 Well, the people where I was looking in to buy this thing, they had no idea who was on.
 
 [00:17:27] Art Bell:  
-Well, what would they know? They're just salespeople. The Ask channel. A S K. Okay. All right.
+Well, what would they know? They're just salespeople. The Ask channel. A S K.
+
+[00:17:32] Caller 2 (Stephen):  
+Okay.
+
+[00:17:32] Art Bell:  
+All right?
 
 [00:17:33] Caller 2 (Stephen):  
 Fantastic, sir.
@@ -616,7 +622,13 @@ Yes.
 And that I believe that what you see, what you've talked about in the past, that these aliens are actually us coming back from the future, under that principle.
 
 [00:34:05] Art Bell:  
-Well, you definitely can't rule it out, Nancy. Right. If you know if there ever is to be time travel, and assuming we don't blow ourselves off the face of the Earth, then we should be getting visitors from our future. And for all I know, we are.
+Well, you definitely can't rule it out, Nancy.
+
+[00:34:09] Caller 7 (Nancy):  
+Right.
+
+[00:34:10] Art Bell:  
+If, you know, if there ever is to be time travel, and assuming we don't blow ourselves off the face of the Earth, then we should be getting visitors from our future. And for all I know, we are.
 
 [00:34:22] Caller 7 (Nancy):  
 Right. And the other thing is, this past winter, I spent in a winter rental down in Sandwich by the Cape.
@@ -955,10 +967,16 @@ You would like it?
 Well, there's a certain weird side of me that well, I chase them, so yeah, I guess in a way.
 
 [00:49:36] Caller 11 (Jude):  
-Yeah, because they the sirens go off and some of my family get terrified, and it doesn't even faze me. And we've had some bad we've had some bad ones. A fellow got killed about 7 miles from here. A tree thawed on his.
+Yeah, because they the sirens go off and some of my family get terrified, and it doesn't even faze me. And we've had some bad we've had some bad ones. A fellow got killed about 7 miles from here. A tree fell on his-
 
 [00:49:50] Art Bell:  
-Well, I okay. Yeah. How can it not faze you if the sirens are going off? This means someone spotted a tornado.
+Well, I- okay.
+
+[00:49:51] Caller 11 (Jude):  
+Yeah.
+
+[00:49:52] Art Bell:  
+How can it not faze you if the sirens are going off? This means someone spotted a tornado.
 
 [00:49:58] Caller 11 (Jude):  
 I think I was at McDonald's.
@@ -1003,7 +1021,19 @@ First, I wanted to, before I give my end of the world scenario, pass on some sol
 Solar observation. You've been looking at the sun. You're not supposed to do that, you know.
 
 [00:51:17] Caller 12 (Jeff):  
-Well, I do have the telescope we're talking about in the radio and on my solar panels. Okay. I was doing some work on the solar panels, and I have a relatively small system. And I looked up, and I was reading over 500 watts more than I've ever seen before.
+Well, I do have the telescopes we're talking about in the radio and on my-
+
+[00:51:21] Art Bell:  
+Oh, I see.
+
+[00:51:22] Caller 12 (Jeff):  
+Solar panels.
+
+[00:51:23] Art Bell:  
+Okay.
+
+[00:51:23] Caller 12 (Jeff):  
+I was doing some work on the solar panels, and I have a relatively small system. And I looked up, and I was reading over 500 watts more than I've ever seen before.
 
 [00:51:30] Art Bell:  
 Oh, really?
@@ -1015,7 +1045,13 @@ And I was just like, "Wow, that's really high."
 Where's this? Where's this coming from?
 
 [00:51:36] Caller 12 (Jeff):  
-And I ran down, and I went and flipped on the Moonbounce array on 432, and wheeled it around across the sun because we use that to check sun noise in our system.
+And I ran down, and I went and flipped on the Moonbounce array on 432, and wheeled it around across the sun because we use that to check sun noise-
+
+[00:51:45] Art Bell:  
+Right.
+
+[00:51:45] Caller 12 (Jeff):  
+In our system.
 
 [00:51:46] Art Bell:  
 Sure.
@@ -1117,7 +1153,13 @@ Well, I would, as vexatious as you are, I would miss you very much, especially t
 She's in the very next room. Thank you very much, and take care. Yes, there were a number of rather outspoken women that called during that program that, frankly, found the professor's scenario not only pleasing but not happening quick enough for their taste. First-time caller line, you are on the air. Hello.
 
 [00:55:25] Caller 14 (Mike):  
-Hello. Mike, calling from Minneapolis. Hey. Hey, and I got some information. Some people might be interested in, excuse me, in here about the end of the world. Let's see. You're familiar with Michio Kaku?
+Hello. Mike, calling from Minneapolis.
+
+[00:55:28] Art Bell:  
+Hey!
+
+[00:55:28] Caller 14 (Mike):  
+Hey, and I got some information some people might be interested in, excuse me, in hearing about the end of the world. Let's see. You're familiar with Michio Kaku?
 
 [00:55:42] Art Bell:  
 Vaguely, yes, I've heard.
@@ -2203,7 +2245,13 @@ No, no, no, no, no. I'm not saying bless them.
 Well, I mean, you're sort of saying it. You're saying I'm happy things.
 
 [01:45:48] Caller 28:  
-No, no, no. I didn't say I was happy paying $4 a gallon. I just said in more along the lines of what we're talking about the end of the world. Yes. Happy, you know, with the end of the world coming because I can't do anything about it.
+No, no, no. I didn't say I was happy paying $4 a gallon. I just said in more along the lines of what we're talking about the end of the world.
+
+[01:45:55] Art Bell:  
+Yes.
+
+[01:45:55] Caller 28:  
+Happy, you know, with the end of the world coming because I can't do anything about it.
 
 [01:45:59] Art Bell:  
 Oh, okay.
@@ -3118,7 +3166,13 @@ Yes.
 And I had a question that came up, and I'd never thought of it before. And it's a very simple question: Why, if our government knows that there are aliens and they've investigated it, why is it such a big secret? What exactly? Why do they benefit from keeping it a secret?
 
 [02:19:25] Art Bell:  
-Well, I can try to give you an answer. Okay. And it's that it's the same thing that Brookings came up with when they studied this exact question, and it could be that if there has been contact with an alien race or alien races, some of the questions or answers to the questions that we ponder on this program may already be answered, and it may be that some of the answers are judged by those who judge these things high up in government as not being palatable to the American people. Things, for example, that might suggest that the creator that many of you believe is our creator isn't, that instead our creators look really weird and are from a planet like Zeta Reticuli, and that they, in fact, are our creators. News like that would tend to go down not well with the world's public, and so that would be one reason definitely to keep it secret. I can think of others. You're on the air on the international line. Hello.
+Well, I can try to give you an answer.
+
+[02:19:28] Caller 39 (Diane):  
+Okay.
+
+[02:19:29] Art Bell:  
+And it's that it's the same thing that Brookings came up with when they studied this exact question, and it could be that if there has been contact with an alien race or alien races, some of the questions or answers to the questions that we ponder on this program may already be answered, and it may be that some of the answers are judged by those who judge these things high up in government as not being palatable to the American people. Things, for example, that might suggest that the creator that many of you believe is our creator isn't, that instead our creators look really weird and are from a planet like Zeta Reticuli, and that they, in fact, are our creators. News like that would tend to go down not well with the world's public, and so that would be one reason definitely to keep it secret. I can think of others. You're on the air on the international line. Hello.
 
 [02:20:38] Caller 40:  
 Art?
@@ -3643,7 +3697,13 @@ And on board the ship, there was a hollow mast with a conning tower, sort of lik
 Okay, I've got all that.
 
 [02:39:44] Caller 47 (Douglas):  
-Anyway, these huge rolling waves. We were in this for like a day. Yes. I said, and anyway, in the movie itself, it only showed the one huge wave that hit New York City.
+Anyway, these huge rolling waves. We were in this for like a day.
+
+[02:39:50] Art Bell:  
+Yes.
+
+[02:39:50] Caller 47 (Douglas):  
+I said, and anyway, in the movie itself, it only showed the one huge wave that hit New York City.
 
 [02:39:58] Art Bell:  
 Oh, I see.

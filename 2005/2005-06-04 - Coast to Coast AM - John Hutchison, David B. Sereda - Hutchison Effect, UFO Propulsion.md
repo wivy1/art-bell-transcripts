@@ -830,7 +830,7 @@ No, no, no, not really. I had to go into other areas of research and speculation
 Yes.
 
 [01:04:20] John Hutchison:  
-There was an experiment done 30 years ago in a university somewhere back east, where they did this, and this thing caused major havoc, and they dismantled. So I went on the premise that okay this thing has to be powered by maybe electrostatics. We tried all the other ways with even some of my crystal material as a cement. We tried grapefruit, and then we tried the voltaic piles. That was quite a weighty voltaic pile, getting up to 100 volts. And then I thought, no, maybe something simple like electrostatics. So I supplied perhaps the conditions you'd find in Egypt: dry winds,
+And there was an experiment done 30 years ago in a university somewhere back east, where they did this, and this thing caused major havoc, and they dismantled. So I went on the premise that okay this thing has to be powered by maybe electrostatics. We tried all the other ways with even some of my crystal material as a cement. We tried grapefruit, and then we tried the voltaic piles. That was quite a weighty voltaic pile, getting up to 100 volts. And then I thought, no, maybe something simple like electrostatics. So I supplied perhaps the conditions you'd find in Egypt: dry winds,
 
 [01:04:58] Art Bell:  
 Yes.

@@ -3119,10 +3119,10 @@ Right. All right. What in the? It began, I guess, in Puerto Rico, or at least th
 Well, I mean, I think the most logical thing to assume is that this sort of thing has been going on already for a while, and it's only because of the exposure of the chupacabra or the name Chupacabra in Puerto Rico. Then people started to link the name to these sort of happenings that have been going on for a while.
 
 [02:18:07] Art Bell:  
-Well, now wait a minute. I'm not sure about that, Hector or Tito. I'm sorry, we'll call you Tito, because I watch the news very carefully for things like this, and we have not been getting reports other than an occasional cattle mutilation of chickens and goats with the blood drained from their bodies and two marks on the outside and four marks on the inside. It's we've not been getting those reports. This is fairly recent. Okay.
+Well, now wait a minute. I'm not sure about that, Hector or Tito. I'm sorry, we'll call you Tito, because I watch the news very carefully for things like this, and we have not been getting reports other than an occasional cattle mutilation of chickens and goats with the blood drained from their bodies and two marks on the outside and four marks on the inside. It's we've not been getting those reports. This is fairly recent.
 
 [02:18:35] Tito Armstrong:  
-Well, then that that means that that definitely something stranger is going on. I mean, my explanation would sound logical, but I guess that if we haven't been hearing about stuff like that, then this is even more mysterious than we previously had thought.
+Okay, well, then that means that definitely something stranger is going on. I mean, my explanation would sound logical, but I guess that if we haven't been hearing about stuff like that, then this is even more mysterious than we previously had thought.
 
 [02:18:52] Art Bell:  
 Right, which is very interesting indeed. It is, and it seems to be spreading quickly. If you had to make a guess, or maybe I had to ask you, Tito, what is the best guess about where this thing comes from?
@@ -3470,10 +3470,16 @@ Yes, I am.
 Okay, Robert, am I pronouncing your name correctly?
 
 [02:40:58] Robert Salas:  
-Yes, you are, Art. All right. Thank you for having me on your show.
+Yes, you are, Art.
+
+[02:41:00] Art Bell:  
+All right.
+
+[02:41:00] Robert Salas:  
+And thank you for having me on your show.
 
 [02:41:01] Art Bell:  
-I'm happy to have you, Robert. Are you? You were in what service? The Air Force.
+Happy to have you. Robert, are you- you were in what service? The Air Force?
 
 [02:41:07] Robert Salas:  
 I was in the Air Force up until 1971.
@@ -3503,7 +3509,13 @@ All right. What years were you stationed at Malmstrom?
 I was there from about August of 1966 until June of 1969.
 
 [02:41:47] Art Bell:  
-Okay, so you were there about three years. Right. What did you do there? What's at Malmstrom?
+Okay, so you were there about three years.
+
+[02:41:49] Robert Salas:  
+Right. Mm-hmm.
+
+[02:41:50] Art Bell:  
+What did you do there? What's at Malmstrom?
 
 [02:41:55] Robert Salas:  
 Well, Malmstrom has strategic missiles. Missiles-they they're responsible. Well, they did at that time. But I'm just not sure what.
@@ -3572,7 +3584,13 @@ Right, right. That's where it was then, and that's in the Minuteman system. The 
 All right. Is it the old picture? Is it like in the movies, Robert, where you wear a gun, the other guy wears a gun? You've got to put in keys simultaneously and turn them. I mean, is the movie depiction of the way it is roughly correct?
 
 [02:44:34] Robert Salas:  
-Again, we're talking back 1967 period time. Right. Yeah, we wore weapons down there, and we had keys, and you know all of this, I believe is public information.
+Again, we're talking back 1967 period time.
+
+[02:44:38] Art Bell:  
+Right.
+
+[02:44:40] Robert Salas:  
+Yeah, we wore weapons down there, and we had keys, and you know all of this, I believe is public information.
 
 [02:44:53] Art Bell:  
 Correct.
@@ -3650,7 +3668,13 @@ Fine. All right. The event that we're talking about now occurred where in that t
 Oh, it occurred in March. March 16th, actually, 1967.
 
 [02:48:00] Art Bell:  
-March 16th, 1967. Right. All right. What exactly happened? Were you in the middle of a shift, or where were you?
+March 16th, 1967.
+
+[02:48:03] Robert Salas:  
+Right.
+
+[02:48:03] Art Bell:  
+All right. What exactly happened? Were you in the middle of a shift, or where were you?
 
 [02:48:08] Robert Salas:  
 Right. This was toward the end of our shift in the morning, and I got one one call first from my topside guards that he'd seen UFOs or lights, very strange lights, up above the launch control facility there, and others had seen them, and they'd been watching them for a while.

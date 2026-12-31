@@ -56,7 +56,7 @@ Right. The Saturns were from the old Apollo program.
 Yeah, yeah, yeah. Of course you're right. Yes. Titan.
 
 [00:08:37] Karl Grossman:  
-Unfortunately, they're not building them. In fact, there's some thinking that if they had a bigger rocket like the old Saturn, they might be able to avoid. There's a flyby scheme, which is of the greatest concern on Cassini, but they're going to use a Titan IV, and the Titan IV doesn't have a 100% record of good launches. In fact, in 1993. Vandenberg Air Force Base, there was a launch of a Titan IV, which went haywire 101 seconds after launch, blew a spy satellite system to smithereens. 19 launches of Titan IVs. There's this one very serious accident, so it's about 1 out of 19. About a 5% failure rate. If the Titan IV carrying Cassini blows on October 6, if they go ahead with it with this launch, there is a possibility of some of the plutonium being released, particularly if a hard surface is struck by some of the modules containing the plutonium, and a possibility of a dispersal, thus in the neighboring communities.
+Unfortunately, they're not building them. In fact, there's some thinking that if they had a bigger rocket like the old Saturn, they might be able to avoid. There's a flyby scheme, which is of the greatest concern on Cassini, but they're going to use a Titan IV, and the Titan IV doesn't have a 100% record of good launches. In fact, in 1993 at the Vandenberg Air Force Base, there was a launch of a Titan IV, which went haywire 101 seconds after launch, blew a spy satellite system to smithereens. 19 launches of Titan IVs. There's this one very serious accident, so it's about 1 out of 19. About a 5% failure rate. If the Titan IV carrying Cassini blows on October 6, if they go ahead with it with this launch, there is a possibility of some of the plutonium being released, particularly if a hard surface is struck by some of the modules containing the plutonium, and a possibility of a dispersal, thus in the neighboring communities.
 
 [00:09:52] Art Bell:  
 How much plutonium oxide 238 will be on it?
@@ -1244,7 +1244,13 @@ Well, I sent several of them out, Art. But I don't believe that's the right one.
 Not the right one. That's the only one I got. Okay.
 
 [01:37:28] Caller 10 (Tim):  
-But anyway, yeah, we're real happy to announce the Phoenix chapter, and also we've got a fax from a gentleman in England who wants to start a club. England in Mitcham, Surrey, England. So we're truly going international real soon.
+But anyway, yeah, we're real happy to announce the Phoenix chapter, and also we've got a fax from a gentleman in England who wants to start a club. So we-
+
+[01:37:38] Art Bell:  
+England?
+
+[01:37:39] Caller 10 (Tim):  
+England, in Mitcham, Surrey, England. So we're truly going international real soon.
 
 [01:37:47] Art Bell:  
 I would presume that the way they are able to get the show over there is on the internet, right?
@@ -2408,10 +2414,10 @@ True form.
 Really.
 
 [02:21:59] Caller 20:  
-And the tradition carries down people in.
+And the tradition carries down people in this organization.
 
 [02:22:02] Art Bell:  
-But he did so many good things. Walt did that. It's hard to imagine him as a vampire.
+But he did so many good things, Walt did, that it's hard to imagine him as a vampire.
 
 [02:22:09] Caller 20:  
 I'm not saying vampires are evil. They live a different.

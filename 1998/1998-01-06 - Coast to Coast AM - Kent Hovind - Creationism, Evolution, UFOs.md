@@ -266,10 +266,10 @@ But if he used 100% of his brain, and he was so smart, what did he take the big 
 Well, he knew full well that Eve had been tricked, and he did that voluntarily to save Eve.
 
 [00:24:49] Art Bell:  
-Ah, his love for her,
+Ah.
 
-[00:24:51] Kent Hovind:  
-Just like Christ voluntarily became sin on the cross to
+[00:24:49] Kent Hovind:  
+Because of his love for her, just like Christ voluntarily became sin on the cross to
 
 [00:24:54] Art Bell:  
 Chivalry.
@@ -917,7 +917,7 @@ So this was due to the climate changes and probably numerous factors. Increased 
 Right.
 
 [01:08:36] Kent Hovind:  
-So they didn't call them dinosaurs; they called them dragons. They're mentioned all through history from every major culture, and the few small ones still alive today. I'll give you just Loch Ness monster for instance. 11,000 people now claim they have seen it. They all claim it is a Plesiosaurus, a swimming dinosaur. There have been about 1,000 people who claim they've seen one very similar to that in Lake Champlain, Vermont, called the Lake Champlain Monster. There's one in Lake Okanagan, Canada, called the Ogopogo, which is north of Washington State and British Columbia.
+So they didn't call them dinosaurs; they called them dragons. They're mentioned all through history from every major culture, and the few small ones still alive today. I'll give you just Loch Ness monster for instance. 11,000 people now claim they have seen it. They all claim it is a Plesiosaurus, a swimming dinosaur. There have been about 1,000 people who claim they've seen one very similar to that in Lake Champlain, Vermont, called the Lake Champlain Monster. There's one in Lake Okanagan, Canada, called the Ogopogo, which is north of Washington State in British Columbia. Hundreds of people-
 
 [01:09:09] Art Bell:  
 So Nessie is a dinosaur.

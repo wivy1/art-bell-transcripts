@@ -1672,7 +1672,13 @@ Yes. Hi. I want to ask a question regarding the UFO, and that Mr. Robbins is not
 What is he not forthcoming about?
 
 [02:09:06] Caller 6:  
-He's trying to cause problems in the community. It's very hard to understand.
+He's trying to cause problems in the community.
+
+[02:09:10] Art Bell:  
+Ah, please.
+
+[02:09:11] Caller 6:  
+It's very under- hard to understand.
 
 [02:09:13] Art Bell:  
 Okay, well, so are you though?

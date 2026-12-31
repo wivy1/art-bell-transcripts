@@ -76,10 +76,10 @@ Be honest with people.
 But then again, I won't have to stay up until 3 o'clock in the morning hand assembling them.
 
 [00:08:32] Art Bell:  
-Yeah. Oh, that's true. Oh, God, you do good work, man. You hand
+Yeah. Oh, that's true. Oh, God, you do good work, man. You hand assemble-
 
 [00:08:37] Robert Ghost Wolf:  
-Assembling those with the greatest of a hand.
+Each one of those was put together by hand.
 
 [00:08:39] Art Bell:  
 Oh man, it's just startlingly beautiful.
@@ -109,13 +109,13 @@ I mean, whole flocks of geese flying south. And what surprised me too, when I wa
 Great.
 
 [00:11:44] Robert Ghost Wolf:  
-And jackrabbits for three and four years.
+And jackrabbits with three and four ears.
 
 [00:11:47] Art Bell:  
 Really?
 
 [00:11:48] Robert Ghost Wolf:  
-Yeah. Jackrabbits for three and four years.
+Yeah. Jackrabbits with three and four ears.
 
 [00:11:50] Art Bell:  
 I've never seen that.
@@ -436,10 +436,10 @@ It's like it's hundreds. It's like every day you get on and you're hearing somet
 Let me ask you about the crop circles. We've done a lot on this program with regard to crop circles lately, Robert. As a matter of fact, as a matter of fact, there are some incredible crop circles out there. They're unbelievable, and we've only got a few. I mean, this season the crop circles ostensibly began in about 1989 or '90 with very simple formations, and every year they've become more complex and more frequent, and this year, you don't want to use the phrase "out of control," I guess, but it's almost out of control. They're occurring so quickly, and they are so complex that we cannot even keep up with them. On my website, where we try to chronicle these things, I would urge everybody to go up and take a look. They're astounding. Have you seen the most recent?
 
 [01:14:37] Robert Ghost Wolf:  
-Yes, yes, I have. They're absolutely amazing. I don't think that Ben and Jerry are doing this. Well, Ben and Jerry are
+Yes, yes, I have. They're absolutely amazing. I don't think that Ben and Jerry are doing this.
 
-[01:14:46] Art Bell:  
-Ice cream guys. I think it was whoever, and anyway, no, they're not.
+[01:14:44] Art Bell:  
+I think- Well, Ben and Jerry are ice cream guys. I think it was whoever, and anyway, no, they're not.
 
 [01:14:51] Robert Ghost Wolf:  
 They are. They're happening with such frequency in so many areas, all over. It's almost like it's become a game. It's like we turn around and we say, "Well, we know who did this, and this was done this way, and this oh well, there was this technology that was used this way, and they probably used some sort of computers here." And then it's like what happens is a few days later, whatever or whoever is causing these things to happen simply go well, okay, deal with this, and then all of a sudden we'll see twelve of them come on of the most incredible geometry that that you could conceive, and there's so many variations in this. I mean, some of those things that you had up there were like snowflakes.
@@ -993,10 +993,19 @@ Yes, I recall.
 Right. Well, there's a couple of things here I want to share, and one is in regards to that lawsuit. There's a scientific report that was turned in to the government just a few days ago on July 26. That was signed by over 170 scientists throughout the United States and the world, Zurich, Australia, everywhere, commenting that if the federal government goes ahead with these changes to the endangered species act, that it would cause mass species extinction. And it is on a website out of the University of Davis. I can give you that. And the media has not been covering this at all.
 
 [02:40:16] Art Bell:  
-Okay, I can't allow you to give that web address on the air only because I've had a bad experience. You know, occasionally people will slip them in. But if you'll get it to me by fax or some other way, we'll get a link on our website up to it. How's And not in the same online.
+Okay, I can't allow you to give that web address on the air only because I've had a bad experience. You know, occasionally-
 
-[02:40:31] Caller 3 (Leona):  
-And I don't have your fax number.
+[02:40:24] Caller 3 (Leona):  
+Right.
+
+[02:40:24] Art Bell:  
+People will slip them in. But if you'll get it to me by fax or some other way, we'll get a link on our website up to it. How's that?
+
+[02:40:30] Robert Ghost Wolf:  
+And I'll do the same on mine.
+
+[02:40:30] Caller 3 (Leona):  
+That's good. And I don't have your fax number.
 
 [02:40:33] Art Bell:  
 It's area code 702-727-8499.
@@ -1353,7 +1362,7 @@ Right. It's the book of truth.
 He will speak of a way which has always
 
 [03:19:20] Caller 8 (Kevin):  
-Right. The hope he calls it the book of truth.
+Right. The Hopi calls it the book of truth.
 
 [03:19:23] Robert Ghost Wolf:  
 It is the book of truth. It is the original teachings.
@@ -1508,16 +1517,34 @@ Hi, Art. Hi, Robert.
 Hi.
 
 [03:36:10] Caller 10:  
-I had a couple questions. I'm a student of Catholic prophecy, and when you were talking about some of these prophecies from the Hopi, yes, they seem to go right along with some of the Catholic prophecies that I've read, like the three days of darkness.
+I had a couple questions. I'm a student of Catholic prophecy, and when you were talking about some of these prophecies from the Hopi-
+
+[03:36:18] Art Bell:  
+Yes.
+
+[03:36:18] Caller 10:  
+They seem to go right along with some of the Catholic prophecies that I've read,
+
+[03:36:22] Art Bell:  
+Yes.
+
+[03:36:22] Caller 10:  
+Like the three days of darkness.
 
 [03:36:23] Art Bell:  
 That's right.
 
-[03:36:23] Caller 10:  
-And the bullshit. And the bullshit.
+[03:36:24] Caller 10:  
+And the pole shift.
 
-[03:36:28] Art Bell:  
-Yes. Well, Father Martin, you know, talked of three days of darkness coming, and it's fairly soon.
+[03:36:27] Art Bell:  
+And the pole shift. Yes.
+
+[03:36:28] Caller 10:  
+Mm-hmm.
+
+[03:36:29] Art Bell:  
+Well, Father Martin, you know, talked of three days of darkness coming, and it's fairly soon.
 
 [03:36:34] Caller 10:  
 Right. And here's one of my questions: Is there anything in Hopi prophecy about a comet hitting the Earth or a piece of it, a rain of boulders? And entities that come to the Earth, not specifically ETs, but evil entities on one side and great ones or angels on the other side.
@@ -1807,13 +1834,19 @@ Oh, well, I've got the coordinates as best I can. You know, from sitting here at
 Has it been stationary?
 
 [04:10:03] Caller 13 (Kathy):  
-Yes, it has. As a matter of fact, and there is no cloud cover tonight. Okay. Meaning,
+Yes, it has. As a matter of fact, and there is no cloud cover tonight. Okay. Looking-
 
 [04:10:09] Robert Ghost Wolf:  
-I say stationary. Are the other stars moving, and it's in the same place?
+Meaning, when I say stationary, are the other stars moving, and it's in the same place?
 
 [04:10:12] Caller 13 (Kathy):  
-Oh no, no, no. No, it's moving with them. Okay. It's moving along. Already here's the coordinates. I look straight east out my back window. You know the big W? That's off to an angle. Or here in my book it says Cassiopeia. Okay. Looks like a big giant W to the east, northeast. If you jog over just a few degrees, there's a series of three stars leading up to this, and you can't see this little glow unless you're looking through either binoculars or a telescope. But it is that is all that we can figure out that it is, and there's not supposed to be one sitting there. Currently, the Big W is sitting right at 10 o'clock, and it is just well, if you held a hand up maybe 3 to 4 inches to the right of the Big W, also sitting at 10 o'clock. It'd be kind of cool if some other people could get out there and see if they couldn't lock in on that, and
+Oh no, no, no. No, it's moving with them.
+
+[04:10:15] Robert Ghost Wolf:  
+Okay.
+
+[04:10:15] Caller 13 (Kathy):  
+It's moving along. All righty, here's the coordinates. I look straight east out my back window. You know the big W? That's off to an angle. Or here in my book it says Cassiopeia. Okay. Looks like a big giant W to the east, northeast. If you jog over just a few degrees, there's a series of three stars leading up to this, and you can't see this little glow unless you're looking through either binoculars or a telescope. But it is that is all that we can figure out that it is, and there's not supposed to be one sitting there. Currently, the Big W is sitting right at 10 o'clock, and it is just well, if you held a hand up maybe 3 to 4 inches to the right of the Big W, also sitting at 10 o'clock. It'd be kind of cool if some other people could get out there and see if they couldn't lock in on that, and
 
 [04:11:15] Art Bell:  
 Well, you know they will, and we'll get reports. So let's see what we get.
@@ -1840,7 +1873,13 @@ I think that you have to, you know, everyone who's on the path, so to speak, goe
 Oh, amazing! I find myself overwhelmingly full of love and peace, but somewhat frustrated with those who don't seem to hear it. I appreciate your time, and I appreciate Art Bell for having you on. Thank you very much.
 
 [04:14:07] Art Bell:  
-Very much. Thank you. Robert, I'm getting a lot of messages like the following. I called the number given to order Robert's manuscript. It is a voicemail number. Does not give the option of leaving a message, and is full. Is it simply because the line is busy and I can't get through, or what?
+Thank you very much. Take care.
+
+[04:14:08] Robert Ghost Wolf:  
+Thank you.
+
+[04:14:09] Art Bell:  
+Robert, I'm getting a lot of messages like the following. I called the number given to order Robert's manuscript. It is a voicemail number. Does not give the option of leaving a message, and is full. Is it simply because the line is busy and I can't get through, or what?
 
 [04:14:24] Robert Ghost Wolf:  
 Could possibly be because we're over inundated with phone calls. You know, again, try 509-465-1606.

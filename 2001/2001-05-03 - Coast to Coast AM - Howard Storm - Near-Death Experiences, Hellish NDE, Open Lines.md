@@ -2687,16 +2687,28 @@ And the bottom, probably, quarter of the state was green, was getting a green ra
 Yes.
 
 [03:04:58] Caller 26 (Dave):  
-I looked out the window, and of course the sun's shining bright. And the weather forecaster kind of chuckled, and she said, "Well, you know, it's not raining outside." She said, "That's Nellis Air Force Base doing something." Chaff.
+I looked out the window, and of course the sun's shining bright. And the weather forecaster kind of chuckled, and she said, "Well, you know, it's not raining outside." She said, "That's Nellis Air Force Base-"
+
+[03:05:10] Art Bell:  
+Doing something.
+
+[03:05:11] Caller 26 (Dave):  
+Chaff.
 
 [03:05:12] Art Bell:  
 Chaff, really?
 
 [03:05:13] Caller 26 (Dave):  
-Yeah. Chaff. She said so that they can test their airplanes without anybody else knowing it.
+Yeah. Chaff.
+
+[03:05:15] Art Bell:  
+Yeah.
+
+[03:05:15] Caller 26 (Dave):  
+She said so that they can test their airplanes without anybody else knowing it.
 
 [03:05:19] Art Bell:  
-I see.
+I see. Is it- did-
 
 [03:05:19] Caller 26 (Dave):  
 I thought that was something. I've never heard of that before.

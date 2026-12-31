@@ -82,10 +82,10 @@ Iraq.
 Actually, it's so sensitive. There are a couple topics that I don't want to mention specifics.
 
 [00:12:18] Art Bell:  
-And
+And we just found one.
 
 [00:12:18] Courtney Brown:  
-We just found. But they are they are countries that we have bombed, that we have that have long memories, that have grudges, and remote viewing will be around for a long time if for no other reason than for national security interest.
+But there- but they are countries that we have bombed, that we have that have long memories, that have grudges, and remote viewing will be around for a long time if for no other reason than for national security interest.
 
 [00:12:33] Art Bell:  
 Huh. What do you say to somebody who says baloney, new age claptrap? What a bunch of silliness! There is no way to document the kind of success rates that people like yourself claim, I'm throwing the worst at you here.
