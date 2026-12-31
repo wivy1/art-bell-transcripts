@@ -1405,6 +1405,9 @@ Now, Blasphemy, I put an angel on your left, on your right, behind you, and in f
 [01:46:41] Brent (recording):  
 Stronger than your angels are!
 
+[01:46:43] Unknown Speaker 1 (recording):  
+That's a lie! That's a lie!
+
 [01:46:46] Bob Larson (recording):  
 Blasphemy, what is the key to this curse? Tell me!
 
