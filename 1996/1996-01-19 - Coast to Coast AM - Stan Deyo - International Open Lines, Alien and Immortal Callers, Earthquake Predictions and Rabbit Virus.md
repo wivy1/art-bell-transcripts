@@ -373,15 +373,27 @@ Yes,
 Lovely liberal Portland, where Al Gore has just come to roost for our Senate race. You've heard about that?
 
 [00:39:42] Art Bell:  
-Up there supporting, yes. Yeah, Ron Wyden.
+Up there supporting, yes.
 
-[00:39:45] Caller 5 (Pete):  
-I'd like to say hello to all my notes and brethren. You know the Mazuma Hadine, the Chattanooga Chechens.
+[00:39:44] Caller 5 (Pete):  
+Yeah, Ron Wyden. I'd like to say hello to all my militant brethren. You know the Mazuma Hadine, the Chattanooga Chechens.
 
 [00:39:51] Art Bell:  
-The Mazuma Hadine. The Mazuma Hadine. Mazuma Hadine, not not the Mujahidin. No, right.
+The Mazuma Hadine?
+
+[00:39:55] Caller 5 (Pete):  
+The Missoula Hadine.
+
+[00:39:56] Art Bell:  
+Missoula Hadine, not the Mujahidin.
 
 [00:40:00] Caller 5 (Pete):  
+No, the-
+
+[00:40:00] Art Bell:  
+Just Hadine, right.
+
+[00:40:01] Caller 5 (Pete):  
 And the Chattanooga Chechens. The Santa Fe Deans, the Albuquerque Bijani, and of course the Baton Rouge Guards. Oh, brothers, keep your heads down.
 
 [00:40:15] Art Bell:  
@@ -551,13 +563,19 @@ And we don't have the militia. And the other thing we don't have up in Canada is
 No Arctic no Arctic Circle protection force.
 
 [00:54:28] Caller 6:  
-No, we don't have. Well, we're kind of actually hoping you guys would be supplying that.
+No, we don't have. Well, we're kind of actually hoping you guys would be supplying that up here, but-
 
-[00:54:33] Art Bell:  
-I see.
+[00:54:34] Art Bell:  
+I see. Well, we do for the rest of the world.
 
-[00:54:34] Caller 6:  
-Well, we do the rest of the world. We don't have the militia, and we don't have a massive loss of life or big cities shutting down or mass hysteria whenever we get a couple feet of snow or some cold weather and stuff like that. So the four of us here.
+[00:54:35] Caller 6:  
+At any rate, we don't have the militia,
+
+[00:54:37] Art Bell:  
+Mm-hmm.
+
+[00:54:37] Caller 6:  
+And we don't have a massive loss of life or big cities shutting down or mass hysteria whenever we get a couple feet of snow or some cold weather and stuff like that. So the four of us here decided-
 
 [00:54:51] Art Bell:  
 I'm beginning to this. I'm beginning to conclude this is a very anti-American call.
@@ -2392,8 +2410,8 @@ Okay, well, there's certainly no certainly because my brain could be mashed tomo
 [02:16:29] Art Bell:  
 Yeah, okay. Aside from you're being turned into mosh on the highway or something.
 
-[02:16:35] Caller 18:  
-Well, I'm signed up for cryonics, so I will be frozen before the information.
+[02:16:34] Caller 18:  
+Right. Well, I'm signed up for cryonics, so I will be frozen before the information goes away.
 
 [02:16:42] Art Bell:  
 Oh, but that doesn't mean you're immortal because they don't know for sure, and there's freezer burn.
@@ -3335,13 +3353,25 @@ I never did.
 Okay, I was...
 
 [02:43:34] Art Bell:  
-That was Ray. Ray Briem, I think, had a pretty good relationship with Mr. Pozner, and interviewed him ongoing for a number of years. And I never did get the opportunity, but I would I would I would enjoy that.
+That was Ray. Ray Briem, I think, had a pretty good relationship with Mr. Pozner, and-
+
+[02:43:41] Caller 27 (Tim):  
+Uh-huh.
+
+[02:43:42] Art Bell:  
+And interviewed him ongoing for a number of years. And I never did get the opportunity, but I would I would I would enjoy that.
 
 [02:43:48] Caller 27 (Tim):  
-Well, I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
+Well, I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've only listened to you for about a year that I know of.
+
+[02:44:00] Art Bell:  
+Pretty- Okay, pretty-
+
+[02:44:01] Caller 27 (Tim):  
+But I thought maybe I had heard you earlier.
 
 [02:44:03] Art Bell:  
-A pretty good chance that was Ray Briem, and for a short period of time, I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.
+No, uh, pretty good chance that was Ray Briem, and for a short period of time, I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.
 
 [02:44:16] Caller 27 (Tim):  
 Could have been. Well, I just thought well maybe I had stumbled across you earlier than a year ago, but I had just forgotten, and I remembered that interview.
@@ -3500,13 +3530,13 @@ She envisioned the car upside down on the side of the road, and you know the chi
 And and it didn't happen.
 
 [02:48:22] Caller 29 (Matt):  
-Of course.
+Well, of course.
 
 [02:48:23] Art Bell:  
-Well, that's
+Well, that's, uh, you know-
 
 [02:48:24] Caller 29 (Matt):  
-How would you prove it otherwise? You'd be dead, right?
+But how would you prove it otherwise? You'd be dead, right?
 
 [02:48:27] Art Bell:  
 That's correct. So you wouldn't be around to say see.
@@ -3623,13 +3653,7 @@ Right.
 And I don't know if you know a lot about cometary constituency, like I don't know really, but I'm learning. What it's called? It's a chondritic material that a comet will put out.
 
 [02:52:55] Art Bell:  
-Well, it's made up of many materials, is it not? Like a giant. Some describe it as a giant snowball,
-
-[02:53:00] Caller 31:  
-Ice.
-
-[02:53:01] Art Bell:  
-Some think it's constituted with a rock center.
+Well, it's made up of many materials, is it not? Like a giant. Some describe it as a giant snowball, ice. Some think it's constituted with a rock center.
 
 [02:53:05] Caller 31:  
 Mm-hmm.
@@ -3733,13 +3757,13 @@ Yes, and I'd rather not think about it, to be perfectly honest, but-
 I can understand.
 
 [02:56:57] Caller 32 (Gabriella):  
-I got up and I was had no wounds. I was covered in blood, and I just kind of wandered around the streets and days. I realized that something had happened, and it was quite significant. And I
+I got up and I was had no wounds. I was covered in blood, and I just kind of wandered around the streets and days. I realized that something had happened, and it was quite significant. And I, um-
 
 [02:57:14] Art Bell:  
 What is your earliest memory?
 
-[02:57:16] Caller 32 (Gabriella):  
-My earliest memory is just as being a child, as growing up, and I was raised in New York.
+[02:57:17] Caller 32 (Gabriella):  
+My earliest memory is just of being a child, as growing up, and I was raised in New York.
 
 [02:57:22] Art Bell:  
 Listen, listen, listen! I have a break coming. Can you afford to hold on?
@@ -3755,15 +3779,6 @@ I have plenty of money, actually. I'll tell you all about that, also.
 
 [02:57:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
-
-[02:57:45] Unknown Speaker 3:  
-Shadows
-
-[02:57:46] Unknown Speaker 1:  
-Painting our faces, traces of romance in our hair. Heaven holding a half
-
-[02:57:57] Unknown Speaker 4:  
-Moon,
 
 [02:58:54] Art Bell:  
 Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
