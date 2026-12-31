@@ -26,7 +26,13 @@ Not in terms of my analysis or my conclusions. Now, what will happen is often th
 They don't hire you, or they.
 
 [00:05:32] Alexander Jason:  
-Well, they hire me just for that time, but I don't testify. And they may find somebody else who will do what they want. I try to act as a scientist, as a forensic scientist, in terms of let's put that at basic level. If I were a serology lab, and you came to me with a blood sample and you want to know the alcohol content, now it may hurt your client, it may help your client, but I don't. I just tell you what the results are. I don't. I don't try to help you or hurt you. I just say this is what it is.
+Well, they hire me just for that time.
+
+[00:05:33] Art Bell:  
+I see.
+
+[00:05:34] Alexander Jason:  
+But I don't testify. And they may find somebody else who will do what they want. I try to act as a scientist, as a forensic scientist, in terms of let's put that at basic level. If I were a serology lab, and you came to me with a blood sample and you want to know the alcohol content, now it may hurt your client, it may help your client, but I don't. I just tell you what the results are. I don't. I don't try to help you or hurt you. I just say this is what it is.
 
 [00:05:58] Art Bell:  
 Is yeah, but your science is not quite as clear as, say, DNA work or blood work, is it? In other words, there's a little bit more wiggle room in trying to present a case for self-defense, or at least many times you would think there would be not quite as exact a science.
@@ -749,7 +755,13 @@ Well, it sounds like you did the right thing. You handled it correctly. I agree 
 All right, let's move away from the gun for a second.
 
 [01:06:54] Alexander Jason:  
-One other thing, Art. When people talk about training, they always say, "All you need training." You know, you can hurt yourself. Well, yeah, training in how to handle the gun, how to shoot it, and how to safeguard it is important. But the thing that's never mentioned is when you can use it and when you cannot use it. That's just a strangely taboo subject. But that's what I'm really interested in. But I think the other side is important, as the officer said.
+Well, just one other thing, Art, if I may.
+
+[01:06:56] Art Bell:  
+Yeah.
+
+[01:06:56] Alexander Jason:  
+When people talk about training, they always say, "Oh, you need training." You know, you can hurt yourself. Well, yeah, training in how to handle the gun, how to shoot it, and how to safeguard it is important. But the thing that's never mentioned is when you can use it and when you cannot use it. That's just a strangely taboo subject. But that's what I'm really interested in. But I think the other side is important, as the officer said.
 
 [01:07:18] Art Bell:  
 No, I think it's a very good point. Art, please ask your guest about using a baseball bat on an intruder in your home. Also, I once heard an expert on self defense recommend using an oven cleaner spray as on an intruder's face. In other words, I guess a baseball bat can be, if it kills, a deadly weapon as can a gun. But is there a distinction?
@@ -1019,7 +1031,7 @@ Yeah, that's what I was gonna say.
 And he's threatening you with a knife, says, "I want to kill you," and he's advancing towards you. You can take out a 12 gauge shotgun. That's not equal, but you can you can use that if that's the situation.
 
 [01:18:07] Caller 3:  
-If you have a protection trained German Shepherd, I know not everybody does, but you know, would you rather you could use that instead of taking somebody's?
+If you have a protection trained German Shepherd, I know not everybody does, but you know, would you rather you could use that instead of taking somebody's life?
 
 [01:18:14] Alexander Jason:  
 Oh yes, if you had another alternative method, that's what I mean. The central point of what I'm trying to convey to all your listeners is that you can only use deadly force if there's no other alternative. That's the way to keep safe. If you can say, look, I tried to get away, I tried to move over here, I tried to block him from coming in, whatever, and this is my last resort. If you can convey that effect that I didn't want to shoot him, and my dog wouldn't attack him when I told him to, or whatever, you try everything else, then you're going to be generally in very safe ground.
@@ -2072,13 +2084,19 @@ That's a reasonable expectation, generally, and you should check your local laws
 The reality is, is that is that I'm not going to be thinking. Gee, does he have a weapon in his hand?
 
 [02:19:52] Alexander Jason:  
-No, you don't have to.
+No, you-
+
+[02:19:52] Caller 13 (Rick):  
+Does he mean to hurt us?
+
+[02:19:53] Alexander Jason:  
+That's right. You don't have to-
 
 [02:19:54] Caller 13 (Rick):  
 Is he bigger than I am? Is he going to kick my butt?
 
 [02:19:57] Alexander Jason:  
-No, you don't.
+No, you don't have to worry about that.
 
 [02:19:57] Caller 13 (Rick):  
 I'm thinking he's not getting to my wife and daughter.

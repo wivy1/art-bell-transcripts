@@ -135,10 +135,10 @@ I, George, I had always thought of you as the heir apparent here in Las Vegas to
 [00:18:35] George Knapp:  
 Well, sure, because my mentor, in essence, was a guy named Ned Day, who, you know, he taught me a lot of what I know and taught me the basics about the ethics of journalism and I learned a lot from him and it was coincidental as that because Ned was not interested in UFOs is why I did get interested in 1980- no, yeah, '87, guy named John Lear came walking into the TV station, and John had been an important source of Ned's on a story about stealth technology Ned- who- Ned broke that story before any other reporter in the country had it and I think John was partially responsible for the information that led to the story.
 
-Well, John came into the station with the MJ-12 documents and a pile of other UFO-related material and was trying to sell Ned on getting interested in it. Ned was having no parts of it. I of course was eavesdropping as always and as John was heading out the door Said, "Just one moment."
+Well, John came into the station with the MJ-12 documents and a pile of other UFO-related material and was trying to sell Ned on getting interested in it. Ned was having no parts of it. I of course was eavesdropping as always and as John was heading out the door-
 
 [00:19:28] Art Bell:  
-Yeah. Yeah, I suppose that's how it happened. So you stopped him and said, "Wait a minute, I want to look at that stuff."
+Said, "Just one moment." Yeah, I suppose that's how it happened. So you stopped him and said, "Wait a minute, I want to look at that stuff."
 
 [00:19:36] George Knapp:  
 Exactly. Sure, let me take a look at this stuff. And I think you know, I have the same kind of attitude that most people have about UFOs in those days. I mean, it's interesting, but show me something. The MJ-12 documents were intriguing at that point. I didn't know if they were real or not. The other material that John opened up to me was even more interesting.
@@ -322,10 +322,10 @@ Maybe they saw that technology flying about and threw up their hands and said, "
 Oh, could be, but you know, Bob had suggested that the Russians were in on that program at one point, that some kind of a discovery was made at some point. At least that's what he's been told, and the Russians booted out.
 
 [00:36:47] Art Bell:  
-Wow!
+Wow! Wow!
 
 [00:36:48] George Knapp:  
-Wow! I thought it didn't.
+I thought it didn't.
 
 [00:36:49] Art Bell:  
 Well, of course we had Ronald Reagan back at that point, saying that we were going to share Star Wars technology with them. Do you recall?
@@ -508,7 +508,13 @@ Good evening. Welcome back to Area 2000. I'm Art Bell. My guest is George Knapp.
 
 Let me give you the relevant telephone numbers in the metropolitan area of Las Vegas, the magic number is 383-8255, 383-8255. Outside the state, toll free. It's 1-800-338-8255, 1-800-338-8255. Then we have the wild card lines at area code 702-385-7214, 7214. And then finally, first-time callers at area code 702-385-7213, 7213.
 
-And now back to George Knapp. George, good. One last area, and then we'll take phone calls. And the last area I want to cover with you is crop circles. How much connection? I asked Linda, of course, about this with respect to crop circles and the animal mutilations. We might as well try and cover both. There seems to be more of a connection to the UFOs than not. Is that an opinion you share, or what is your thinking in this area?
+And now back to George Knapp. George?
+
+[00:55:31] George Knapp:  
+Yes.
+
+[00:55:31] Art Bell:  
+Good. One last area, and then we'll take phone calls. And the last area I want to cover with you is crop circles. How much connection? I asked Linda, of course, about this with respect to crop circles and the animal mutilations. We might as well try and cover both. There seems to be more of a connection to the UFOs than not. Is that an opinion you share, or what is your thinking in this area?
 
 [00:55:58] George Knapp:  
 Yes, it is an opinion I share. I mean, there's far too many witnesses who have seen anomalous aerial phenomena in association with the formation of these things. In addition, the kinds of changes that are occurring in the plants and in the soil are things that I'm not quite sure we have the technology to do.
@@ -524,7 +530,13 @@ All right, it's been a long time since I think you've been directly in contact w
 Good.
 
 [00:57:11] Art Bell:  
-All right, let's do it. Lots of calls. Wildcard line three. Good evening. You're on the air with George Knapp. Yes. Hello.
+All right, let's do it. Lots of calls. Wildcard line three. Good evening. You're on the air with George Knapp.
+
+[00:57:16] Caller 1:  
+Yes.
+
+[00:57:17] Art Bell:  
+Hello.
 
 [00:57:18] Caller 1:  
 Hello.
@@ -844,7 +856,13 @@ All right. So a different kind of. It's not all that different, really, because 
 Oh, it's just a little out of my area. Like I said, I try to keep an open mind about all of it, but it's just not something I've delved into to any extent.
 
 [01:20:37] Art Bell:  
-All right. Out of line three. Good evening. You're on the air with George Knapp.
+All right.
+
+[01:20:38] George Knapp:  
+Out of-
+
+[01:20:38] Art Bell:  
+Line three. Good evening. You're on the air with George Knapp.
 
 [01:20:41] Caller 8:  
 Well.
@@ -1391,7 +1409,7 @@ Just something to think about.
 All right, thank you. I guess it would be, wouldn't it?
 
 [01:46:15] George Knapp:  
-I can't argue with that, and I don't think anything that we're talking about is inconsistent with religion. I think a lot of what the aliens or these visitors have communicated to abductees and others they've communicated with is that they- their own religious beliefs are not all that consistent. Inconsistent.
+I can't argue with that, and I don't think anything that we're talking about is inconsistent with religion. I think a lot of what the aliens or these visitors have communicated to abductees and others they've communicated with is that they- their own religious beliefs are not all that consist- inconsistent with-
 
 [01:46:32] Art Bell:  
 All right, George, we're out of time.

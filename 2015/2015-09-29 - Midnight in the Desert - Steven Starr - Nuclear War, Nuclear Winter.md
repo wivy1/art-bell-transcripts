@@ -140,10 +140,16 @@ Well, the people in charge don't. I think. I think they're so caught up in the m
 Right.
 
 [00:19:40] Steven Starr:  
-Well, the environmental consequences of that successful first strike would cause everybody in the United States to starve to death, along with everybody else in the world. So it's a self-destruct mechanism for the human race. The scientists wrote an article called "Self-Assured Destruction," which you would you know compare that to mutual assured. It's actually all along. It's been self-assured.
+Well, the environmental consequences of that successful first strike would cause everybody in the United States to starve to death, along with everybody else in the world. So it's a self-destruct mechanism for the human race. The scientists wrote an article called "Self-Assured Destruction," which you would you know compare that to mutual assured. It's actually-
+
+[00:19:59] Art Bell:  
+Let's slow down-
+
+[00:19:59] Steven Starr:  
+All along it's been self-assured destr-
 
 [00:20:00] Art Bell:  
-A little bit. Slow down a little bit. You said even if we had a successful first launch against Russia, that we would starve to death. How does that happen?
+Right. A little bit. Slow down a little bit. You said even if we had a successful first launch against Russia, that we would starve to death. How does that happen?
 
 [00:20:12] Steven Starr:  
 Well, the mechanism is that Nuclear weapons are really like a piece of the sun when they detonate, and this goes for the bomb that destroyed Hiroshima, which was 15,000 tons of TNT explosive equivalent, to average, say, Russian strategic warhead that has 800,000 tons of TNT. That's what's normal today. But both of those will, when the fireball they create, the surface of that fireball is hotter than the surface of the sun. So what happens then if that's detonated over or above a city? It will ignite everything within a radius. The 15 kiloton weapon sets 3 to 5 square miles on fire instantly. The 800 kiloton warhead will set 90 to 152 square miles on fire instantly, and all these. What happens is there's fire set over this whole area. It's a mass fire, and within 10 to 15 minutes, it coalesces. They all join together to form a single gigantic fire. In the center of the fire, there's like a chimney effect that rises up, and it creates hurricane force winds that blow towards the center of the fire. So it'll actually be strong enough to uproot trees and pull into the fire. You can't. And anyone in the fire zone, in a matter of minutes, the air temperature is going to be above the boiling temperature of water. And you know, we first saw a mass fire like this in Dresden and Hamburg and Stuttgart during World War II when the British firebombed the German cities.
@@ -566,10 +572,16 @@ You know, There's a lot of, but I you know I don't the thing that differs about 
 Professor, what do we know about North Korea's bombs? We have monitored any number of, and I've heard mixed things, you know, like it was a partial dud or, in other words, what do we think we know about where they are?
 
 [01:05:46] Steven Starr:  
-Well, any country that develops nuclear weapons begins by developing what we sort of like we did with an atomic bomb, a relatively simple bomb. You know, if you have highly enriched uranium, then you can slam two pieces together. That's the very simplest one. We didn't even test that before we dropped the first one in Hiroshima because we knew it would work. If you make it from plutonium, which is what the North Koreans have done, because they had a reactor and they irradiate the fuel rods, they produce the plutonium that way. They extract it. Then it's harder to make an atomic bomb from plutonium because you have to, because of the nature of plutonium, you have to implode it. It was that was a new that was an invention in the Manhattan Project. They actually had to create concentrically placed explosive charges on the exterior. They had something the size of say a grapefruit that they made into the size of a walnut by exploding everything on the outside, and then that creates fission. So that's why the North Koreans have to test their weapons to make sure they work. Do
+Well, any country that develops nuclear weapons begins by developing what we sort of like we did with an atomic bomb, a relatively simple bomb. You know, if you have highly enriched uranium, then you can slam two pieces together. That's the very simplest one. We didn't even test that before we dropped the first one in Hiroshima because we knew it would work. If you make it from plutonium, which is what the North Koreans have done, because they had a reactor and they irradiate the fuel rods, they produce the plutonium that way. They extract it. Then it's harder to make an atomic bomb from plutonium because you have to, because of the nature of plutonium, you have to implode it. It was that was a new that was an invention in the Manhattan Project. They actually had to create concentrically placed explosive charges on the exterior. They had something the size of say a grapefruit that they made into the size of a walnut by exploding everything on the outside, and then that creates fission. So that's why the North Koreans have to test their weapons to-
+
+[01:06:48] Art Bell:  
+Right.
+
+[01:06:48] Steven Starr:  
+Make sure they work.
 
 [01:06:51] Art Bell:  
-They do they work?
+Do they- do they work?
 
 [01:06:52] Steven Starr:  
 Go ahead. I'm sorry.

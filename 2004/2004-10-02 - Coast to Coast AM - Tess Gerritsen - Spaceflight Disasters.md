@@ -339,7 +339,7 @@ Hi, Mr. Bell. How you doing today?
 I'm doing all right. You're in a truck somewhere, right?
 
 [00:36:00] Caller 5:  
-Yes, I am. I'm in Jacksonville.
+Yes, I am. I'm in Shasta Lake.
 
 [00:36:02] Art Bell:  
 All right.
@@ -528,13 +528,10 @@ Oh, okay. All right. So this book, this book, I just, I've never, with all the b
 First of all, I have always been fascinated by space. I've always wanted to write a book about the space program. You know, when I was a kid, I grew up watching Star Trek. I wanted to be an astronaut, so I was just sort of waiting for the right story to hit me, and it really hit me hard. It happened at the time when there was an accident between Progress resupply module and the Mir space station. I don't know if you remember this.
 
 [00:49:47] Art Bell:  
-I do. I remember just about every detail of the space program.
+I do. I remember just about every detail of the space program, actually.
 
 [00:49:50] Tess Gerritsen:  
-Okay.
-
-[00:49:51] Tess Gerritsen:  
-Well, they had tried an experimental docking with the Progress rocket, and things sort of went wrong, and Progress collided with Mir, and there appeared to be some sort of a breach in the hull. The station was starting to decompress, and for some reason, the three-man crew of two Russians and one American aboard Mir did not evacuate. So Mir was beginning to tumble out of control, and this is all I was hearing on the news. I wasn't really clear what was going wrong.
+Okay. Well, they had tried an experimental docking with the Progress rocket, and things sort of went wrong, and Progress collided with Mir, and there appeared to be some sort of a breach in the hull. The station was starting to decompress, and for some reason, the three-man crew of two Russians and one American aboard Mir did not evacuate. So Mir was beginning to tumble out of control, and this is all I was hearing on the news. I wasn't really clear what was going wrong.
 
 [00:50:21] Art Bell:  
 Right.
@@ -1053,6 +1050,9 @@ I wonder what NASA does when they just get a call saying, "Look, we're overworke
 
 [01:19:05] Tess Gerritsen:  
 Well, in that particular case, they couldn't do anything about it. It was only for a day.
+
+[01:19:08] Art Bell:  
+Well, no. Yeah.
 
 [01:19:09] Tess Gerritsen:  
 It was only for a day of rest.

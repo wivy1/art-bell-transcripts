@@ -2029,7 +2029,7 @@ They, the kitties are just. Turn your radio off for me, if you would. The kittie
 Oh well, I love your show and everything. My prediction is the place you don't want to be is New Orleans for the NBA All Star Game. I know last year in Vegas they had a lot of street trouble, and the media sort of suppressed it. But I think this year, I don't know if it's going to be gang war or what, but it's going to be crazy for the NBA All Star Game in New Orleans. It will be anything but the Big Easy. I hope it's a bonk.
 
 [01:48:17] Art Bell:  
-Okay, I hope it's a bonk too. How is it you see this occurring? I mean, is it a dream? Is it a vision? Is it something that?
+Okay, I hope it's a bonk too. How is it you see this occurring? I mean, is it a dream? Is it a vision? Is it something that occurred-
 
 [01:48:24] Caller 36 (Simon):  
 It's just a feeling because I know a lot of times it seems like wherever the NBA All Star Game has gone, there's been trouble and stuff. As a matter of fact, there's been talk about putting it into a foreign country in the next few years. I don't think there's going to be any deaths, but it's going to be all over the place, and that'll be the big headline during that time in February.
@@ -2455,12 +2455,12 @@ Meaning?
 That a day of worship will be enacted by law.
 
 [02:03:06] Art Bell:  
-Boy, it would take quite a change. I mean, there used to be
+Boy, it would take quite a change. I mean, there used to be-
 
-[02:03:13] Art Bell:  
-Well, like a the what was the
+[02:03:13] Caller 45 (Mike):  
+Well, like a, uh, um, the, um, what was, what was the, um-
 
-[02:03:18] Art Bell:  
+[02:03:21] Art Bell:  
 In a lot of the early states, the New England states, we used to have a lot of Sunday laws. And you're saying that kind of thing will come back and be national as an act of Congress?
 
 [02:03:30] Caller 45 (Mike):  

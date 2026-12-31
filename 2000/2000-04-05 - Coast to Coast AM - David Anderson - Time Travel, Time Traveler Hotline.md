@@ -2189,7 +2189,7 @@ All right, Joshua, let it rip.
 Yeah, I inside the field. What effect does gravity have on anything inside the field?
 
 [02:08:31] David Anderson:  
-Actually, right now, in terms of gravity, we see no. If you're talking about physical, observed gravity with regards to weight and other issues, we don't see any effect, any change whatsoever. What we do see, though, Joshua, is I mentioned to you that, or I just mentioned just earlier that we saw there seems to be an unknown source of energy, and what we believe it might be possibly do is some type of quantum gravity that we don't understand, or some type of perhaps I'll use the word a little bit differently, microgravity. Obviously, the effects that we're producing within our time warp field are due to are more in line with the models of general relativity that talks about how mass and gravity can warp space and time, and that's what we're seeing more than anything else. And we believe that there is a gravity effect, but not anything that would be more of a weight issue. It's more of a boundary layer issue.
+Actually, right now, in terms of gravity, we see no. If you're talking about physical, observed gravity with regards to weight and other issues, we don't see any effect, any change whatsoever. What we do see, though, Joshua, is I mentioned to you that, or I just mentioned just earlier that we saw there seems to be an unknown source of energy, and what we believe it might be possibly due to is some type of quantum gravity that we don't understand, or some type of perhaps I'll use the word a little bit differently, microgravity. Obviously, the effects that we're producing within our time warp field are due to are more in line with the models of general relativity that talks about how mass and gravity can warp space and time, and that's what we're seeing more than anything else. And we believe that there is a gravity effect, but not anything that would be more of a weight issue. It's more of a boundary layer issue.
 
 [02:09:27] Caller 6 (Joshua):  
 Okay. One other question: Is there a connection to your research to torsion field research?
@@ -2200,10 +2200,13 @@ I'm sorry, I didn't see. Yeah, I didn't either.
 [02:09:35] Caller 6 (Joshua):  
 Is there a connection between your research and torsion field, spin field?
 
+[02:09:41] Art Bell:  
+Oh, s-
+
 [02:09:41] David Anderson:  
 Oh, torsion.
 
-[02:09:41] Art Bell:  
+[02:09:42] Art Bell:  
 Yes.
 
 [02:09:44] David Anderson:  

@@ -632,7 +632,13 @@ Yeah, I got scared.
 And then you got
 
 [00:54:53] Kevin Mitnick:  
-We were scared kids and we couldn't bring them back and we figured we didn't want to you know obviously get caught with them so we threw them away and but because of my reputation and because the phone company it kind of knew who I was because of my reputation as it was called phone phreaking at the time.
+We were scared kids and we couldn't bring them back and we figured we didn't want to you know obviously get caught with them so we threw them away, and, but-
+
+[00:55:01] Art Bell:  
+So somehow that-
+
+[00:55:01] Kevin Mitnick:  
+Because of my reputation and because the phone company it kind of knew who I was because of my reputation as it was called phone phreaking at the time.
 
 [00:55:11] Art Bell:  
 Oh yes.
@@ -1955,13 +1961,19 @@ I'm calling from well east. I don't want to say where because oh somebody told m
 Well, we did get your number through caller ID, right?
 
 [02:19:11] Caller 10:  
-Yeah, I heard you got my FBI office. That's the six five. That's my non. You know what? I'm not even saying that because geez, I don't know who's listening. But somewhere nobody's
+Yeah, I heard you got my FBI office. That's the six five. That's my non. You know what? I'm not even saying that because geez, I don't know who's listening. But-
+
+[02:19:19] Art Bell:  
+All right, so somewhere back East.
 
 [02:19:20] Kevin Mitnick:  
-Listening.
+Nobody's listening.
 
 [02:19:21] Caller 10:  
-Yeah, just us.
+Yeah, nobody's-
+
+[02:19:21] Kevin Mitnick:  
+Well, just us.
 
 [02:19:22] Art Bell:  
 You're right.
@@ -2252,10 +2264,10 @@ Well,
 Too much for me. Anyhow,
 
 [02:31:26] Kevin Mitnick:  
-I can't comment on that. There you go.
+I can't comment on that.
 
-[02:31:28] Caller 12 (Leo):  
-I'm curious if you have kids.
+[02:31:27] Caller 12 (Leo):  
+There you go. I'm curious if you have kids.
 
 [02:31:30] Kevin Mitnick:  
 No, I divorced and I never had children.

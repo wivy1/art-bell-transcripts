@@ -92,10 +92,16 @@ Thank you.
 But I'm not on the air.
 
 [00:28:11] Art Bell:  
-Well, that's your perspective, sir. But the reality is- Turn it down.
+Well, that's your perspective,
 
-[00:28:16] Caller 2 (Ross):  
-I turn it down.
+[00:28:12] Caller 2 (Ross):  
+Now I'm on the air.
+
+[00:28:13] Art Bell:  
+Sir. But the reality is-
+
+[00:28:14] Caller 2 (Ross):  
+I turned her down! I turned her down.
 
 [00:28:17] Art Bell:  
 See now, now you've just given the audience an ideal example of why I tell people to turn down the radio.
@@ -1226,7 +1232,7 @@ Courtney Brown's all of his.
 You know, wait a minute, wait a minute, wait a minute, wait, wait, wait, wait, wait. Your statements, first two, I go along with. Hale-Bopp is just a comet. It doesn't look-
 
 [01:14:42] Caller 16 (Jessie):  
-Oh, and then Hale-Bopp's companion.
+Well, I meant Hale-Bopp's companion.
 
 [01:14:44] Art Bell:  
 I see.
@@ -1447,10 +1453,10 @@ Well, maybe they're maybe they're anticipating an assault on Indiana.
 Well,
 
 [01:32:25] Art Bell:  
-Or your little town. Who knows?
+Or your little town. I don't know. Who knows?
 
 [01:32:28] Caller 18:  
-No, this is Fort Wayne.
+Well, no, this is Fort Wayne.
 
 [01:32:31] Art Bell:  
 Fort Wayne, Indiana.
@@ -1726,7 +1732,7 @@ You can't see it?
 Ah, not yet.
 
 [01:41:59] Caller 22:  
-You know, I've been looking.
+You know, I've been looking every morning since.
 
 [01:42:00] Art Bell:  
 But you know, it's well to the east. You see, I've got to look to the east.
@@ -1735,7 +1741,13 @@ But you know, it's well to the east. You see, I've got to look to the east.
 Yes.
 
 [01:42:04] Art Bell:  
-And I've got mountains to the east. So until it gets a certain percentage above that mountain range, or high enough in the sky, I don't think I'll see it.
+And I've got mountains to the east.
+
+[01:42:06] Caller 22:  
+Yes.
+
+[01:42:06] Art Bell:  
+So until it gets a certain percentage above that mountain range, or high enough in the sky, I don't think I'll see it.
 
 [01:42:12] Caller 22:  
 Right. Well, this is the only morning I've seen it, and it was a totally clear, just crisply clear morning.
@@ -3182,13 +3194,25 @@ Well, if he knows-
 He was really- he was really lying.
 
 [02:32:57] Art Bell:  
-If he knows a thousand times more than he said, I don't know about lying, but certainly not telling us all he knew.
+If he knows a thousand times more than he said, I don't know about lying, but-
+
+[02:33:06] Caller 44 (David):  
+Yeah.
+
+[02:33:06] Art Bell:  
+Certainly not telling us all he knew. And that's a fair statement.
 
 [02:33:10] Caller 44 (David):  
-I just put him on a moral pedestal because he wouldn't tell me. So yes, I mean, with this big thing about "Oh, I could never reveal my sources."
+Just putting himself up on a moral pedestal.
+
+[02:33:13] Art Bell:  
+Because he wouldn't tell me. So yes, I mean, it is a-
+
+[02:33:15] Caller 44 (David):  
+With this big thing about "Oh, I could never reveal my sources."
 
 [02:33:19] Art Bell:  
-Yeah, it is a-
+Yeah, it is a fair-
 
 [02:33:19] Caller 44 (David):  
 We learned it from childhood.
@@ -4079,7 +4103,7 @@ He has lots of- what he does is read at the beginning of his program. He reads t
 All right, good. Thank you. Keep us posted. First-time caller line, you're on the air. Hi.
 
 [03:10:34] Caller 54 (Craig):  
-Good morning, nurse. This is Craig, Carlsbad.
+Good morning, Art. This is Craig, Carlsbad.
 
 [03:10:36] Art Bell:  
 Hi, Craig. You're going to have to yell at us a little. You're not too strong here.
@@ -4505,7 +4529,7 @@ You know, we've been made to feel foolish. Is what it is.
 Right.
 
 [03:21:57] Caller 61:  
-Not just going to change the way that we go about things, but we just had to, you know, saying, oh, we got it in our face. We're admitting it. You know, that's the way it goes. The thing with remote viewing, is a what if for you, real, real quick on the remote viewing thing, is when we talk about remote viewing, we heard about it as a government project. Public heard about it, and it was stopped, and not going to pay our- use our tax money to pay for this kind of weird stuff, psychics, etc.
+Not just going to change the way that we go about things, but we just had to, you know, saying, oh, we got it in our face. We're admitting it. You know, that's the way it goes. The thing with remote viewing, is a what if for you, real, real quick on the remote viewing thing, is when we talk about remote viewing, we heard about it as a government project. Public heard about it, and it was stopped, and not going to pay our- use our tax money to pay for this kind of weird stuff, psychics, etc. Cut the program.
 
 [03:22:22] Art Bell:  
 You don't honestly think they're not still doing it, do you?

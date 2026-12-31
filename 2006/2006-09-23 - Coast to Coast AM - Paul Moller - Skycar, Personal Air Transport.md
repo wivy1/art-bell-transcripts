@@ -20,19 +20,19 @@ See, do I have time for this? I might have. I kind of like this. I don't know wh
 Somebody had sent me a really funny little MP3 file about tequila, and I sent it off. I think it was Ben. Ben, you sent it to me, or Kay out there? Kay, I sent it to you and said, "Would this be appropriate to play on the air?" It's a little iffy, but you know, I. And so, like an idiot, I just went to my email to check, and instead, I wiped out all of my incoming email. So, if one of you two has it there and can resend it to me at that same address, I would appreciate it. I'd really like to play it on the air. I think the thing is a riot. So, you know, when you're in a hurry and you're getting on the air and you're thinking about playing something, so instead of doing the right thing, I just erased all of the incoming mail that I've had for about the last two months, which is very upsetting because I was saving several things that I meant anyway. One of you will send it to me again, and if I get it, I'll play it. In the meantime, let's do what we do. Oh, coming up at the top of the hour is Paul Moller, Skycar. Paul Moller. Now, Paul Moller is building. I mean, haven't you all had flying dreams? This is next to time travel, my favorite topic of all. Paul Moller is building a Skycar. What do I mean by Skycar? Well, you'll learn in the next hour. But a private individual, just like you, park your car in the parking spot or your garage or wherever you put your car. But this car flies. It flies. It hovers. It, you know. This is way cool stuff. So there's been progress, finally, on the Skycar, and you will hear about it in the next hour. In the meantime, Wildcard Line, you are on the air. Hello.
 
 [00:22:44] Caller 1:  
-Hello, Art. It's my first caller, huh?
+Hello, Art. Say, I'm the first caller, huh?
 
 [00:22:47] Art Bell:  
 Yes, sir.
 
 [00:22:49] Caller 1:  
-Yeah, great guest, Paul Moller, Skycar. I've been following that for a long time. That's not my question. It's just he's been on Popular Mechanics a lot. I can't wait to listen to him tonight. Anyway, what I did call for, I'm sure you're aware of it too. Information from Saudi Arabia is leaked to the news press in France, and they're printing out information about that bin Laden died of typhoid. What do you think?
+Yeah, great guest, the Moller Skycar. I've been following that for a long time. That's not my question. It's just he's been on Popular Mechanics a lot. I can't wait to listen to him tonight. Anyway, what I did call for, I'm sure you're aware of it too. Information from Saudi Arabia is leaked to the news press in France, and they're printing out information about that bin Laden died of typhoid. What do you think?
 
 [00:23:09] Art Bell:  
 Yeah, yes, I read that in the opening. They're not giving it much credibility, so I think Jacques Chirac said no, he doesn't believe it, and I we can only hope.
 
 [00:23:24] Caller 1:  
-Yeah, yeah, you know, I was running through my mind. I was thinking, you know what? Almost everybody knows he's in Pakistan, so I was thinking, Bin Laden is getting a little nervous. That you know what's time to do a fake death and do a change of plastic surgery on old face.
+Yeah, yeah, you know, I was running through my mind. I was thinking, you know what? Almost everybody knows he's in Pakistan, so I was thinking, Bin Laden is getting a little nervous, said, you know what? It's time to do a fake death and do a change of plastic surgery on old face.
 
 [00:23:38] Art Bell:  
 Yeah,
@@ -164,7 +164,7 @@ But anyway, I have. I told you about six years ago that me and my friend 40 year
 Using - use - Excuse me. Using what?
 
 [00:30:45] Caller 4:  
-Using regular gasoline, we burned.
+Using regular gasoline. We're burning-
 
 [00:30:49] Art Bell:  
 Weren't you curious why you were getting so much per gallon?
@@ -182,7 +182,7 @@ It puts out zero pollution.
 No, no, no. What is your invention?
 
 [00:31:12] Caller 4:  
-It is what it does. It vaporizes the gas.
+It is- What it does is it vaporizes the gas.
 
 [00:31:21] Art Bell:  
 I've heard of this, and I guess I perhaps I recall getting an email from you or something. But instead of feeding in the normal way, it vaporizes the gasoline. Yeah, I remember that.
@@ -808,7 +808,7 @@ We're building it at a commercial complex, one of my real estate projects that k
 I see. Well, then you are making progress. Some of the places -
 
 [01:38:47] Paul Moller:  
-If anybody's interested, they could look up `milkfarm.net` on the - and they can read about the site where the lake is going to be and where we would be doing our test flying.
+Yeah, you could see- If anybody's interested, they could look up `milkfarm.net` on the - and they can read about the site where the lake is going to be and where we would be doing our test flying.
 
 [01:38:58] Art Bell:  
 People are very, Paul - people are very - what's the right word? Impatient, you know, and they hear about something like this, and then the next thing they want to hear is that they can go out and buy one. And of course, as you've pointed out, we're talking about hundreds of millions of dollars of investment here, and some not very forward-looking companies. And you're just doing this on your own. So, like many pioneers, it is possible, Paul, that you may not see this come to fruition in your lifetime. I guess that's occurred to you.
@@ -1390,7 +1390,7 @@ Hey, how are you doing, Art?
 Okay, sir.
 
 [02:27:28] Caller 30:  
-I'm sorry to hear about your trouble over there. I hope it all blows over soon. I wanted to ask you if you've gotten a chance to get out and listen to any live music over in the Philippines. I'm a guitar player. I was wondering if -
+I'm sorry to hear about your trouble over there. I hope it all blows over soon. I wanted to ask you if you've gotten a chance to get out and listen to any live music over in the Philippines. I'm a guitar player. I was wondering if there's a decent-
 
 [02:27:40] Art Bell:  
 Well, the answer is absolutely yes. We went to a concert here just, I don't know, three weeks ago, and we're going to the Bee Gees in November. So there's a lot of music here, buddy.
@@ -1516,7 +1516,7 @@ Yeah, I had a question just about a - it's more of an opinion question to ask of
 I do, yes.
 
 [02:34:01] Caller 33:  
-So, I mean, is it just people that are just being extremely narrow-minded about the possibility of? I mean, because -
+So, I mean, is it just people that are just being extremely narrow-minded about the possibility of? I mean, because there's so many different-
 
 [02:34:11] Art Bell:  
 I would say yes, it's people being very narrow-minded. Yes, I agree with you.

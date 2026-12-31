@@ -2338,10 +2338,10 @@ Just outside of Houston.
 Houston. All right.
 
 [02:48:39] Caller 20 (Morris):  
-I actually have memories of having a consciousness at birth, and it's kind of strange because it's something that I've kind of remembered little pieces that I've passed down through my life. I'm like, you know, 47 years old now, and I'll probably remember more now than I did 20 years ago. But it's but I've actually passed down this consciousness or this memory of this consciousness. Consciousness number one being that I remember that it was a decision of mine to enter this life, and I think it was more than likely my if there is a such thing as reincarnation, it was my first one because I remember the shock of being born, the actually excruciating pain, because of the sensation of actually having nerve endings or what have you, you know, and just feeling the excruciating pain and actually wanting to change my mind about my decision to do this.
+I actually have memories of having a consciousness at birth, and it's kind of strange because it's something that I've kind of remembered little pieces that I've passed down through my life. I'm like, you know, 47 years old now, and I'll probably remember more now than I did 20 years ago. But it's but I've actually passed down this consciousness or this memory of this consciousness. Consciousness number one being that I remember that it was a decision of mine to enter this life, and I think it was more than likely my if there is a such thing as reincarnation, it was my first one because I remember the shock of being born, the actually excruciating pain, because of the sensation of actually having nerve endings or what have you, you know, and just feeling the excruciating pain and actually wanting to change my mind about my decision to do this. And-
 
-[02:49:38] Art Bell:  
-And like, what have I done?
+[02:49:40] Art Bell:  
+Like, what have I done?
 
 [02:49:41] Caller 20 (Morris):  
 Exactly.

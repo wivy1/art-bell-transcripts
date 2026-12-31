@@ -945,7 +945,19 @@ Well, no, that's I'm interested in all kinds of things. Tell me your experience.
 [01:16:10] Caller 4:  
 Okay, out in the desert, 1959, we were on a motorcycle run. We was laying out a run, and there was two of us, and he went out. His chain broke, and I was pulling him, and it got dark, real dark, no moon, and he was lighting bushes afire so we could run from one bush to the next and I was riding him. We left his behind.
 
-And all of a sudden a light came down out of the sky and I saw him running and I looked up and I took off running and this round object lit on- it landed on the ground and we could hear clinking around on the ground. We were hiding in an outcropping of rocks and after this object left we stayed behind the rocks until it grew light and it was one cold night and it was about 30 miles away from Edwards Air Force Base.
+And all of a sudden a light came down out of the sky and I saw him running and I looked up and I took off running.
+
+[01:16:44] Budd Hopkins:  
+Mm-hmm.
+
+[01:16:45] Caller 4:  
+And this round object lit on- it landed on the ground and we could hear clinking around on the ground. We were hiding in an outcropping of rocks.
+
+[01:16:55] Budd Hopkins:  
+Mm-hmm.
+
+[01:16:56] Caller 4:  
+And after this object left we stayed behind the rocks until it grew light and it was one cold night and it was about 30 miles away from Edwards Air Force Base.
 
 Okay, we went over there to investigate and both our motorcycles were standing side by side with the clutch lever to brake lever, so they had picked his up and put it next to mine.
 

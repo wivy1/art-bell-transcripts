@@ -1280,7 +1280,19 @@ Yes. And then she removed it, and then when she was abducted again, all she reme
 Oh my! So she was actually able to effect an apparent, I say apparent concession from her.
 
 [02:06:31] David Jacobs:  
-Well, the concession was that she would stop doing it, and then they didn't live up to their bargain, and that was. But you see, the problem is that you can't live your life like that. You can't do this every night. She's got a life to live, and there's other ways where people have found where they can kind of stop it a little bit, but but it, but they all intrude so much on a person's life that your life effectively stops. So, but it gives us hope. That on an individual basis, this might be stopped in other ways, and which is why I say what we need is people who can think seriously about this subject.
+Well, the concession was that she would stop-
+
+[02:06:33] Art Bell:  
+From them.
+
+[02:06:33] David Jacobs:  
+Doing it, and then they didn't live up-
+
+[02:06:34] Art Bell:  
+Yeah.
+
+[02:06:35] David Jacobs:  
+To their bargain, and that was. But you see, the problem is that you can't live your life like that. She can't do this every night. She's got a life to live, and there's other ways where people have found where they can kind of stop it a little bit, but but it, but they all intrude so much on a person's life that your life effectively stops. So, but it gives us hope. That on an individual basis, this might be stopped in other ways, and which is why I say what we need is people who can think seriously about this subject.
 
 [02:07:02] Art Bell:  
 Okay, we're barely into it. We've got one more hour. Are you good to go?

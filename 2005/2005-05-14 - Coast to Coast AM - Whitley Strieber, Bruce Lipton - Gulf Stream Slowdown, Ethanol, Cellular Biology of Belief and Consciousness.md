@@ -210,7 +210,13 @@ Even one credible report that came in saying that the observer had seen writing 
 They may well be.
 
 [00:31:01] Whitley Strieber:  
-But they're all over the place. But things like you saw are being just seen in droves right now.
+But they're all over the place.
+
+[00:31:03] Art Bell:  
+Well-
+
+[00:31:03] Whitley Strieber:  
+But things like you saw are being just seen in droves right now.
 
 [00:31:07] Art Bell:  
 Yes, I saw one of the very early ones to be sure.
@@ -1005,13 +1011,19 @@ Self-fulfilling prophecies.
 It's exactly what it is, and I wasn't a religious person, and you go back to all the great prophets that came throughout time, and almost every one of them to a T said, "It's how you believe your life is."
 
 [02:03:23] Art Bell:  
-Yeah. Oh, yeah. That's what it's all about. Well, there is value in that, but I mean, you don't have to be of a specific religious-
+Yeah. Oh, yeah.
+
+[02:03:24] Bruce Lipton:  
+That's what it's all about.
+
+[02:03:25] Art Bell:  
+Well, there is value in that, but I mean, you don't have to be of a specific religious persuasion.
 
 [02:03:29] Bruce Lipton:  
 No, it has nothing to do with religion. It has to do with belief.
 
 [02:03:31] Art Bell:  
-Yes. Yes. Yes. Yes.
+Yes. Yes. Yes. Yes. Yes.
 
 [02:03:33] Bruce Lipton:  
 And it's a belief about whether you think you are a victim, whether you think you have any power, and then and it becomes important because and then all of a sudden because people then say this way, well, listen, Bruce, I listen to what you said, you know, and I have these positive thoughts, and I keep having these positive thoughts. These are my beliefs, and guess what? My life didn't change. And I'm going to say, yeah, I can understand why, because your positive thoughts come from your conscious mind, which processes presumably something on the order of 40 bits of data per second, and that's your conscious mind. And the subconscious mind, in the same time, is processing about 40 million bits of data. And the subconscious mind has all the programs in it. And here's the point: we didn't put most of those programs in without. I mean, we didn't have consciousness. Most of the programs were established before we were six years of age. We were in that mindset where the subconscious mind was downloading all the rules and requirements to fit into society, so that a child doesn't have to be coached by his parents. Just has to observe how its parents behave. It is a download, and it becomes that way.

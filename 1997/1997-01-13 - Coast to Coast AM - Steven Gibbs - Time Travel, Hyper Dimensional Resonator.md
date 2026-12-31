@@ -2920,7 +2920,13 @@ Yeah. I'm out driving on a cell phone, so I hope I can hang on. I've been trying
 That's a long time ago now.
 
 [02:30:11] Caller 19:  
-Yeah, I know. Off and on at night, I try when I drive, but some food for thought on that, or just to contemplate about, if you think about the description. Yes. That wormwood. They talk about wormwood, and then you take that over. And did you know that the word Chernobyl translated as wormwood?
+Yeah, I know. Off and on at night, I try when I drive, but some food for thought on that, or just to contemplate about, if you think about the description-
+
+[02:30:22] Art Bell:  
+Yes.
+
+[02:30:22] Caller 19:  
+That wormwood. They talk about wormwood, and then you take that over. And did you know that the word Chernobyl translated as wormwood?
 
 [02:30:31] Art Bell:  
 Yes, I did.
@@ -3472,7 +3478,7 @@ I can't do it. I can't lie very good.
 See, you can't do it.
 
 [02:45:37] Caller 26 (Curtis):  
-I was going to ask you-
+But- I was going to ask you-
 
 [02:45:39] Art Bell:  
 You can't do it. So-

@@ -100,7 +100,7 @@ Let us know. All right, couple of earthquakes.
 Thank you. Bye-bye.
 
 [00:29:21] Art Bell:  
-Thank you very much, and take care. I remember the prediction. Now, that was not made by the guest. I think the prediction was made by a caller regarding the first week in February. I could be wrong about that, but that's my recollection. Jason, like somebody testifying, that's my recollection. Yeah, I've been working for Enron now for about a year. Hi, west of the Rockies. You're on the air. Hello.
+Thank you very much, and take care. I remember the prediction. Now, that was not made by the guest. I think the prediction was made by a caller regarding the first week in February. I could be wrong about that, but that's my recollection. Gee, I sound like somebody testifying, that's my recollection. Yeah, I've been working for Enron now for about a year. Hi, west of the Rockies. You're on the air. Hello.
 
 [00:29:47] Caller 3 (Maurice):  
 Hi, Art.
@@ -1063,13 +1063,19 @@ Over 100 photos, 20 videos, a few stories. The only problem is, right now, our s
 I understand.
 
 [01:20:12] Brendan Cook:  
-Yeah.
+Yeah, so-
 
 [01:20:12] Art Bell:  
-So I apologize. I don't know. I've never known what to do about that. I try to warn guests ahead of time. "Are you prepared for what's going to happen?" And they always say, "oh yes, yes, yes. Oh, we have lots bandwidth. We can do it. We can." Boom, blows up in the first 15 minutes.
+And I apologize. I don't know. I've never known what to do about that. I try to warn guests ahead of time. "Are you prepared for what's going to happen?" And they always say, "oh yes, yes, yes. Oh, we have lots bandwidth. We can do it. We can." Boom, blows up in the first 15 minutes.
 
 [01:20:28] Brendan Cook:  
-So in our case today, it actually went off before we even came on the show.
+Well, in-
+
+[01:20:28] Art Bell:  
+So-
+
+[01:20:29] Brendan Cook:  
+In our case today, it actually went off before we even came on the show.
 
 [01:20:35] Art Bell:  
 Sorry. All right, next one.

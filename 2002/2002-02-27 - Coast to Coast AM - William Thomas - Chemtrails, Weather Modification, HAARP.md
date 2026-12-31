@@ -436,10 +436,16 @@ Yeah, listen, I just want to let you know I've listened to your show for quite a
 Oh, thank you.
 
 [00:35:13] Caller 4:  
-Thanks.
+Thanks, Art.
 
 [00:35:14] Art Bell:  
-Take care. I would never argue with anybody's faith, you know, never, never, never. It's foolish because people believe what they believe, and you're just going to annoy somebody. You're not going to get through to them. They're not going to change what they believe because it is an article of faith, after all. So you could argue until you're blue in the face, and it wouldn't make any difference. Therefore, it's better not to. Wildcard line, you're on the air. Hello.
+Take care.
+
+[00:35:14] Caller 4:  
+Bye.
+
+[00:35:16] Art Bell:  
+I would never argue with anybody's faith, you know, never, never, never. It's foolish because people believe what they believe, and you're just going to annoy somebody. You're not going to get through to them. They're not going to change what they believe because it is an article of faith, after all. So you could argue until you're blue in the face, and it wouldn't make any difference. Therefore, it's better not to. Wildcard line, you're on the air. Hello.
 
 [00:35:41] Caller 5 (Jack):  
 Hey, Art. Good talk to you. This is Jack. I'm in Nashville tonight.
@@ -687,7 +693,13 @@ At high altitude and super cold temperatures, NASA, NOAA, again tell us, 76 belo
 Now there can be some certain weather conditions that will cause contrail to linger longer than it would normally, right?
 
 [00:53:54] William Thomas:  
-That is correct. More importantly, if you have a heavy concentration of jet traffic over heavily trafficked airways, you will get a buildup of artificial cirrus clouds. But these clouds do not come from contrails; they come from the particulates, the dirt, in the engine exhaust. And these act as nuclei that attract water vapor that form artificial clouds. It is not correct to say that a concentration of contrails will lead to long-lasting cloud cover. It's the particulates that can lead to the cloud cover. Now, the Air Force and others would like us to believe that contrails can, you know, linger for many hours and cover large areas. And in fact, it's the particulates in the exhaust, in certain conditions, that can extend the clouds, but the experts, the scientists, the atmospheric scientists tell us that on average, condensation trails dissipate within a minute or less, and may sometimes last up to 30 minutes.
+That is correct. More importantly, if you have a heavy concentration of jet traffic over heavily trafficked airways, you will get a buildup of artificial cirrus clouds. But these clouds do not come from contrails; they come from the particulates, the dirt, in the engine exhaust. And these act as nuclei that attract water vapor that form artificial clouds. It is not correct to say that a concentration of contrails will lead to long-lasting cloud cover. It's the particulates that can lead to the cloud cover. Now, the Air Force and others would like us to believe that contrails can, you know, linger for many hours and cover large areas. And in fact, it's the particulates in the exhaust, in certain conditions, that can extend the clouds, but the experts, the scientists, the atmospheric scientists tell us that on average, condensation trails dissipate within a minute or less,
+
+[00:54:56] Art Bell:  
+Right.
+
+[00:54:56] William Thomas:  
+And may sometimes last up to 30 minutes.
 
 [00:55:00] Art Bell:  
 Right. That has been my experience all my life until just a few years ago, and then things in my mind, without question. I mean, just simply without question. And if you all think about this, you who are long in the tooth enough, and most of you are, it's not the way it used to be. It has changed. Hence, we have this new thing called chemtrails, and these are characterized by sometimes people will say kind of an oily substance, kind of an icky substance, and that the sky slowly begins to change until you've got kind of like in the song a hazy shade of winter. I don't know what else to call it. It's just an icky day, and the entire sky, and then pretty soon it's all cloud cover of this icky kind, and they're doing something. I mean, something has changed, and that's why we're here talking about it. What the hell are those things that we're calling now chemtrails? You know, somebody suggested to me that, William, that it could be our quote overactive imaginations end quote that we are essentially imagining all of this-that it's always been this way-and you know, this is just paranoia running deep.
@@ -1527,7 +1539,13 @@ I thought you might be interested in that story.
 I'm more than interested. Yes, and as we said earlier, the Air Force, the U.S. Air Force themselves admits that they use this for weather mod.
 
 [01:23:41] Art Bell:  
-And then I've got a couple of really weird stories brewing about the HAARP deal up in Alaska, which is on its way, I guess, to full power, and some indications that their antenna pattern may not be what they thought it was, which would mean that the effects that they thought they were producing might not at all be, in fact, what was produced with what has been done so far. So I'm on to several stories, in this area as well. At any rate, you have tonight, an update, from what we just heard, don't you, from S. T. Brendt?
+And then I've got a couple of really weird stories brewing about the HAARP deal up in Alaska, which is on its way, I guess, to full power, and some indications that their antenna pattern may not be what they thought it was, which would mean that the effects that they thought they were producing might not at all be, in fact, what was produced with what has been done so far. So I'm on to several stories, in this area as well. At any rate, you have tonight, an update, from what we just heard,
+
+[01:24:14] William Thomas:  
+Sure.
+
+[01:24:15] Art Bell:  
+Don't you, from S. T. Brendt?
 
 [01:24:17] William Thomas:  
 Yes, I do. And again, I commend her for this story, and for Deep Sky, who has been on this case for the last several months. Now, his family is still experiencing health problems, particularly his young ones. I don't want to go any further on identification.
@@ -1806,13 +1824,13 @@ From Mr. Kucinich: "The truth is, there's an entire program in the Department of
 Really?
 
 [01:41:40] William Thomas:  
-It turns out, Art, that all of Nikola Tesla's papers, his research papers, after his death in 1943, went to the Wright-Patterson Air Force Base. This comes from his biographer.
+It turns out, Art, that all of Nikola Tesla's papers, his research papers, after his death in 1943, went to the Wright-Patterson Air Force Base. This comes from his biographer, Margaret Cheney.
 
 [01:41:53] Art Bell:  
-Is that where they went?
+Is that where they went? Wright-Patt?
 
 [01:41:54] William Thomas:  
-Right. He went to Wright-Patterson, and if you call Wright-Patterson Air Force Base, the Aeronautic Systems Division will say, "Yep, we did get those papers, but they were destroyed."
+They went to Wright-Patterson, and if you call Wright-Patterson Air Force Base, the Aeronautic Systems Division will say, "Yep, we did get those papers, but they were destroyed."
 
 [01:42:05] Art Bell:  
 Oh yeah, right.
@@ -2532,7 +2550,19 @@ Hello.
 Yes, sir.
 
 [02:40:02] Caller 14:  
-Yeah, Mr. Bell and Mr. Thomas, fascinating show. I'm calling from Rapid City, South Dakota, home of Mount Rushmore. Yes, I was a former Nevadan. Mr. Thomas, let me ask you a question. Here in the state of South Dakota, we are really going through a terrible drought in the last two or three years. Wildfires spreading in the Black Hills.
+Yeah, Mr. Bell and Mr. Thomas, fascinating show. I'm calling from Rapid City, South Dakota,
+
+[02:40:08] Art Bell:  
+Okay.
+
+[02:40:08] Caller 14:  
+Home of Mount Rushmore.
+
+[02:40:09] Art Bell:  
+Yes.
+
+[02:40:10] Caller 14:  
+I was a former Nevadan. Mr. Thomas, let me ask you a question. Here in the state of South Dakota, we are really going through a terrible drought in the last two or three years. Wildfires spreading in the Black Hills.
 
 [02:40:21] William Thomas:  
 Yes,

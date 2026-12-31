@@ -1162,7 +1162,7 @@ If we lose two satellites, America goes dark.
 You know how-
 
 [01:07:01] Richard C. Hoagland:  
-You lose CNN.
+We lose CNN.
 
 [01:07:01] Art Bell:  
 Do you know?
@@ -1170,8 +1170,8 @@ Do you know?
 [01:07:02] Richard C. Hoagland:  
 And this is another point.
 
-[01:07:04] Art Bell:  
-Richard.
+[01:07:03] Art Bell:  
+Richard. Richard.
 
 [01:07:04] Richard C. Hoagland:  
 There's no transponder space, so you can't - CNN can't move to some other satellite.
@@ -1657,8 +1657,11 @@ Why? Where is the damn energy coming from? It's not in the little magnet.
 [01:40:03] Art Bell:  
 Look, that's easily a third level question. You don't ask me those. I ask you those.
 
-[01:40:07] Richard C. Hoagland:  
-There you go. No, no, these are not tricks. The idea is that we have been run by authority figures who've been telling us the world works a certain way. They've been lying to us. Most of them have been lying to themselves because they haven't gone back to Maxwell. They haven't been able to go back to Maxwell. But in fact, the world doesn't work the way the theoreticians have been telling us, and therefore, when you try to take a device to market to patent, if the theoreticians are the gatekeepers, oh, it can't work because the laws say it doesn't work. Forget reality. Forget the fact that the magnet is going to you know hold the paperclip up forever. So the energy's got to be coming from some other unknown source, non-dimensional source. The device can't work. You don't get the patent. You don't get the money. You don't get it to market. It doesn't get into the hands of people. Period. End of discussion. And that's why what Steve is going to present to you on Friday night is so mind-blowing because you got a bunch of people who want to basically give it away, so it gets into the hands of people, including one Art Bell.
+[01:40:09] Tom Bearden:  
+There you go.
+
+[01:40:10] Richard C. Hoagland:  
+No, no, Art, these are not trick- The idea is that we have been run by authority figures who've been telling us the world works a certain way. They've been lying to us. Most of them have been lying to themselves because they haven't gone back to Maxwell. They haven't been able to go back to Maxwell. But in fact, the world doesn't work the way the theoreticians have been telling us, and therefore, when you try to take a device to market to patent, if the theoreticians are the gatekeepers, oh, it can't work because the laws say it doesn't work. Forget reality. Forget the fact that the magnet is going to you know hold the paperclip up forever. So the energy's got to be coming from some other unknown source, non-dimensional source. The device can't work. You don't get the patent. You don't get the money. You don't get it to market. It doesn't get into the hands of people. Period. End of discussion. And that's why what Steve is going to present to you on Friday night is so mind-blowing because you got a bunch of people who want to basically give it away, so it gets into the hands of people, including one Art Bell.
 
 [01:41:10] Art Bell:  
 Well, that's nice. I'll believe it when I see it, Richard. They have these free energy symposiums and demonstrations all over the country. I hear about them all the time, but not one has turned into one. You know, they always have a little black box, and unfortunately, they don't want to give away their secret, so you can't look in there.
@@ -1694,7 +1697,13 @@ And they're going to certify that with state-of-the-art instruments and state-of
 Tom, this is one of the things that has always bothered me. We are a capitalistic country. We're basically greedy. Some said during the '80s, "Greed is good." I mean, that's the way we are. Whether we like it or not, we love to make a lot of money. And anybody who would come up with this would be a gazillionaire. And so-
 
 [01:45:00] Tom Bearden:  
-Of course, if you do it legitimately, you don't really have to worry about the money. Now, what you do have to worry about, I hate to mention the C-word, but there is a C-word to be mentioned in this area. Up until about 10, 15 years ago, you could get yourself killed real easy in this country.
+Of course.
+
+[01:45:00] Art Bell:  
+So-
+
+[01:45:00] Tom Bearden:  
+If you do it legitimately, you don't really have to worry about the money. Now, what you do have to worry about, I hate to mention the C-word, but there is a C-word to be mentioned in this area. Up until about 10, 15 years ago, you could get yourself killed real easy in this country.
 
 [01:45:14] Art Bell:  
 Well, and so you're going to send me a machine, huh?
@@ -2089,7 +2098,13 @@ When you make a statement that these machines do exist, you can't prove it.
 Caller, I'm kind of on your side, so I'm saying, do me a favor. Go download that, read it, and then come back and say-
 
 [02:14:05] Tom Bearden:  
-Let me answer that question. Let me give you some proof.
+Let me answer that question.
+
+[02:14:07] Art Bell:  
+And say-
+
+[02:14:07] Tom Bearden:  
+Can I prove it? Let me give you some proof.
 
 [02:14:08] Art Bell:  
 And say, "I still feel the same way." Would you do that for me?

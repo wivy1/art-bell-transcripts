@@ -530,10 +530,16 @@ Well, that's absolutely spot on. I mean, you know, there's no such thing as a ca
 Nick, it sounds an awful lot like you know more than you're willing or able to say about this.
 
 [01:11:49] Nick Pope:  
-Well, inevitably, having worked for the government for 21 years, I even if I didn't know for sure what's underneath these blacked-out sections, I know the game well enough because I played it to make a pretty good assessment. But it wouldn't be proper of me, and indeed, it would be illegal for me to do that. And I'm not a whistleblower, despite you know I may be a maverick, but I'm not a whistleblower.
+Well, inevitably, having worked for the government for 21 years, I even if I didn't know for sure what's underneath these blacked-out sections, I know the game well enough because I played it to make a pretty good assessment. But it wouldn't be proper of me, and indeed, it would be illegal for me to do that. And I'm not a whistleblower, despite you know I may be a maverick, but I'm not a whistleblower. And I-
 
 [01:12:17] Art Bell:  
-Yes. If I- Nick, if I were to ask you, for example, what knowledge you have of an ongoing or present program in Britain with regard to remote viewing, how would you have to answer?
+Yes.
+
+[01:12:18] Nick Pope:  
+I take my oath of secre-
+
+[01:12:19] Art Bell:  
+If I- Nick, if I were to ask you, for example, what knowledge you have of an ongoing or present program in Britain with regard to remote viewing, how would you have to answer?
 
 [01:12:34] Nick Pope:  
 No, I honestly could only speculate about that. But I couldn't really disagree with your own assessment. If there's even a chance that this works, I would find it inconceivable that this wasn't being used. I mean, we know, for example, let's give another example. We know, and I'm sure the same is the case in America. I know in Britain because I've worked with a lot of police that most police forces will use psychics.

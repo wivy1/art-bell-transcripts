@@ -1098,7 +1098,7 @@ Oh, that's a lot of fun.
 It's all it's hilarious, and you know, so I think he had it all kind of mixed up. That's all right.
 
 [01:07:49] Caller 14:  
-Well, maybe we need de testifying or something.
+Well, maybe we need de testifying or something. I don't know.
 
 [01:07:52] Art Bell:  
 What do you think about that business of only men on the jury?
@@ -2528,7 +2528,7 @@ That's ridiculous. We've spent hours on that this morning.
 Well, I've heard-
 
 [02:24:49] Art Bell:  
-You picked kind of an unusual, strange day to make that complaint.
+You picked kind of an unusual, strange day to make that complaint, because-
 
 [02:24:52] Caller 40:  
 You are a very worldly man, and you purport many ideologies of the underworld, including the UFOs, the fact of immortals. If they are immortals, they're vampires because they're sucking the life force out of people. Demons are masquerading in many forms, and you are their talking boy.

@@ -1724,13 +1724,13 @@ Yes, sir.
 Yeah, recently we've had a couple of girls, Miranda Gaddis and Ashley Pond. They've been kidnapped from Oregon City.
 
 [02:39:55] Art Bell:  
-Yes. And
+Yes.
 
 [02:39:55] Caller 14 (John):  
-I was wondering about remote viewing how that helps in finding people that have been kidnapped or missing children. What the success rate would be?
+And I was wondering about remote viewing how that helps in finding people that have been kidnapped or missing children. What the success rate would be?
 
 [02:40:06] Russell Targ:  
-Gerard Croiset, the famous Dutch psychic, was extremely good at finding missing children. He's world famous and worked with the police.
+Well, Gerard Croiset, the famous Dutch psychic, was extremely good at finding missing children. He's world famous and worked with the police.
 
 [02:40:15] Art Bell:  
 But again, we were talking about Osama bin Laden earlier. In other words, you might be able to locate the child, but all you might find out is, well, the child's in a room, and the room looks like this. And is there any way to say determine what happened to them?

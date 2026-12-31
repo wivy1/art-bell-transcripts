@@ -725,7 +725,13 @@ And incidentally, I had an MRI done last weekend, last week, last Friday, and I 
 So far, though, so good. No, no abnormalities.
 
 [00:59:52] Katharina Wilson:  
-No, and I'm the kind of person that I want to know the truth. I don't care what it is. You know, I don't care if the truth, one day, 20 years down the road, we find out that this was all chemically induced by the brain, and you had the scars because of stigmata. You know, I mean, I want the truth.
+No, and I'm the kind of person that I want to know the truth. I don't care what it is. You know, I don't care if the truth, one day, 20 years down the road, we find out that this was all chemically induced by the brain, and you had the scars because of stigmata. You know,
+
+[01:00:09] Art Bell:  
+Yeah.
+
+[01:00:09] Katharina Wilson:  
+I mean, I want the truth.
 
 And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data.
 
@@ -1519,7 +1525,13 @@ Mm-hmm.
 It's as though you're talking to us human beings, as though you are a, yourself, a third party. Have you noticed that's the way you present so many things, as though?
 
 [01:42:25] Katharina Wilson:  
-Well, that that is what I feel my role is, my involvement in all of this, and that's the one thing I'm pretty darn sure of is that, you know, I feel like I'm supposed to be some kind of spokesperson or an educator, and I try to remain neutral and I try to present both sides of you know whatever of the information that I have, and I try to do it in a neutral way.
+Well, that that is what I feel my role is, my involvement in all of this, and that's the one thing I'm pretty darn sure of is that, you know, I feel like I'm supposed to be some kind of spokesperson or an educator, and I try to remain neutral and I try to present both sides of you know whatever of the information that I have,
+
+[01:42:47] Art Bell:  
+Mm-hmm.
+
+[01:42:47] Katharina Wilson:  
+And I try to do it in a neutral way.
 
 You know I can get all upset and hate the aliens and you know instill a lot of fear and negativity in everybody, but I don't see that as being very productive.
 
@@ -1589,6 +1601,10 @@ All right. Well, again, I noticed, Katharina, that the way you're approaching al
 [01:47:56] Katharina Wilson:  
 I'm not saying it's all right, and don't, I don't mean to imply that I'm saying you know what's happening is okay. But I don't want people to expect me to be because I'm a woman and I'm an abductee. I am not going to view myself as a victim. And if people don't like my presentation or uncomfortable with the neutrality of that, that's because they're trying to place me in a category where oh it should be poor Katharina, all she's been through. Yeah, I went through that, and I'm really glad I'm not there anymore because it's not fun to wallow around in, you know, self-pity.
 
+[01:48:37] Art Bell:  
+Right.
+
+[01:48:37] Katharina Wilson:  
 I'm an abductee. I'm having experiences. You know, I know I have free will. I don't. I'm not a weak-willed person because I'm being abducted. You know, I'm trying to present the information. I'm not going to get emotional about it because that doesn't do anybody any good, and I don't want people to view me as a victim, and I don't want people to feel sorry for me. And that's my presentation. I've been there. I'm not going to go back.
 
 [01:49:04] Art Bell:  
@@ -1737,7 +1753,13 @@ Well, I think we're a logical resource for information. Now, with the kinds of e
 During all of these examinations, probes, pregnancies, or just removal of ovum, have they hurt you?
 
 [01:57:07] Katharina Wilson:  
-Physically, they hurt me physically, and they hurt me mentally. The physical pain, as any woman who's born a child will tell you, passes, and it does. You know, I don't enjoy physical pain. I have gotten out of bed and fallen to the floor because I couldn't walk. I've had blood on my sheet. I've had puncture wounds in my body. You know, that that doesn't feel good, but it heals.
+Physically?
+
+[01:57:08] Art Bell:  
+Yes.
+
+[01:57:08] Katharina Wilson:  
+They hurt me physically, and they hurt me mentally. The physical pain, as any woman who's born a child will tell you, passes, and it does. You know, I don't enjoy physical pain. I have gotten out of bed and fallen to the floor because I couldn't walk. I've had blood on my sheet. I've had puncture wounds in my body. You know, that that doesn't feel good, but it heals.
 
 I think the hardest thing is the mental wounds. You know, the anxiety,
 

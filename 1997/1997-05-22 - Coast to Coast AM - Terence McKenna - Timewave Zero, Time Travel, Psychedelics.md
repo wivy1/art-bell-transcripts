@@ -1615,7 +1615,13 @@ The devil stuff, right?
 Well, yeah, it's because I think that it's what it's called is pharm, and it's basically taking mind-altering drugs.
 
 [02:25:54] Art Bell:  
-That's what he's doing. I mean, there's no question about it. That's what he's doing.
+That's what he's doing. I mean, there's no-
+
+[02:25:56] Caller 13 (Don):  
+Right.
+
+[02:25:56] Art Bell:  
+There's no question about it. That's what he's doing.
 
 [02:25:57] Caller 13 (Don):  
 And you try to conjure up demonic forces, and

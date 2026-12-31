@@ -212,7 +212,7 @@ Yeah, it would go something like, "You say, 'Well, the line's on.' He says, 'Hel
 Yeah.
 
 [00:28:57] Caller 4 (Claudia):  
-Oh,
+"No, this is a recording."
 
 [00:28:58] Art Bell:  
 I know. There was a lot of that.

@@ -1698,7 +1698,7 @@ I was curious about what Sean might think of the prospect of a bridge that links
 All right, that's very interesting. Is there any way you can foresee whether there'll be a bridge from that'd be something, wouldn't it, Alaska to Siberia?
 
 [02:39:08] Sean David Morton:  
-I haven't, you know, I haven't. To be truthful, I haven't given it much thought. I usually try to focus on, usually get information about what I focus on. Although I see it as a, this is far in the future now, and hopefully a future that can be averted. I mean, I see that path through Alaska as an invasion route with a last, final war against Red China sometime around 2000, between 2000.
+I haven't, you know, I haven't. Tell you the truth, I haven't given it much thought. I usually try to focus on, usually get information about what I focus on. Although I see it as a, this is far in the future now, and hopefully a future that can be averted. I mean, I see that path through Alaska as an invasion route with a last, final war against Red China sometime around 2000, between 2000.
 
 [02:39:32] Art Bell:  
 You really think there could still be that kind of a war, Sean, where the Chinese send massive hundreds and hundreds of millions, even of soldiers, traipsing across land masses after us, you really think that could happen?

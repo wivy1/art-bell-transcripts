@@ -169,7 +169,7 @@ Yeah, and it was probably instant death. But it was in the area that I worked in
 Right. That's bad to start the story off. A vehicle starting by itself is not good at all.
 
 [00:18:29] Caller 1 (Osage):  
-Yeah. Well, it kind of spooked both of us out, and I decided to go because it was. I already I knew those vehicles to begin with, so he stayed in the guard shack that we had, and I went over there to the vehicle, and first of all, I was really creeped out because it was in the dark area, so I had to kind of walk in the dark, and I looked around the vehicle, and I didn't see anything at all. So I opened the cab up, and I cut the vehicle off, and then went about you know went on our way, and we just noted it in the log. Anyway, so that was the first time something had happened, and we had similar incidences with people where the lights had cut on. You know, people had noted in the logs about like similar incidents like us. Now I don't know if they took it serious or not because I don't think anybody, maybe nobody, read the logs, you know. Because I mean that place clearly had something going on, but later on, I guess it was maybe like a week or so, or maybe two weeks later, the horn on one of the HEMTTs and I mean almost I think it was the same one. It might not have been, but it was in the same area. Started just going off on its own, and this is like maybe like 2 o'clock in the morning, you know, in the middle of the night, and we're both in there, and it just it goes off, and we're just like nearly jump out of our seats and fall down because it was just it scared the crap out of both of us, you know.
+Yeah. Well, it kind of spooked both of us out, and I decided to go because it was- I had already- I knew those vehicles to begin with, so he stayed in the guard shack that we had, and I went over there to the vehicle, and first of all, I was really creeped out because it was in the dark area, so I had to kind of walk in the dark, and I looked around the vehicle, and I didn't see anything at all. So I opened the cab up, and I cut the vehicle off, and then went about you know went on our way, and we just noted it in the log. Anyway, so that was the first time something had happened, and we had similar incidences with people where the lights had cut on. You know, people had noted in the logs about like similar incidents like us. Now I don't know if they took it serious or not because I don't think anybody, maybe nobody, read the logs, you know. Because I mean that place clearly had something going on, but later on, I guess it was maybe like a week or so, or maybe two weeks later, the horn on one of the HEMTTs and I mean almost I think it was the same one. It might not have been, but it was in the same area. Started just going off on its own, and this is like maybe like 2 o'clock in the morning, you know, in the middle of the night, and we're both in there, and it just it goes off, and we're just like nearly jump out of our seats and fall down because it was just it scared the crap out of both of us, you know.
 
 [00:20:14] Art Bell:  
 By this time, you know I'd be worried that thing would start up and head toward me.
@@ -391,7 +391,13 @@ She's the bravest woman I know.
 Yeah, that's right. I would not have gone back. There's no way I would have gone back. So
 
 [00:30:55] Caller 3 (Jason):  
-It was. It was. She gave me goosebumps the first time. She is a tough cookie. I'm not afraid to go out in public. She's got my back.
+It was. It was. She gave me goosebumps the first time.
+
+[00:30:56] Art Bell:  
+She must be a tough one.
+
+[00:30:59] Caller 3 (Jason):  
+She is a tough cookie. I'm not afraid to go out in public. She's got my back.
 
 [00:31:04] Art Bell:  
 All right, my friend. Thank you for the story.
@@ -1041,13 +1047,13 @@ Yeah, it was like I said. You know, I was born and raised in the church, and you
 Sure.
 
 [01:18:20] Caller 11 (Francisco):  
-This certainly opened my eyes to it because seeing what I saw and sensed what I sensed, and just the atmosphere was heavy. That as walking in that house and just knowing that, you know, why would he? Why would my friend go to extremes to break a window in order to get out of his own home?
+This certainly opened my eyes to it because seeing what I saw and sensed what I sensed, and just the atmosphere was heavy. That as walking in that house and just knowing that, you know, why would he? Why would my friend go to extremes to break a window in order to get out of his own home? And, uh-
 
 [01:18:37] Art Bell:  
 Because he was terrified.
 
 [01:18:40] Caller 11 (Francisco):  
-Yeah, yeah, he truly was
+Yeah, yeah, he truly was. And, uh-
 
 [01:18:42] Art Bell:  
 Absolutely terrified. Did he say anything about how everything got broken?
@@ -2547,7 +2553,13 @@ Oh, wow. How are you, Art?
 I'm okay, sir.
 
 [03:20:35] Caller 36 (Mike):  
-I'm a little nervous, so please bear with me. Anyway, in Nova Scotia, Canada, and we live in a fairly old house, actually a very old house, 200 or so years old. I live in a town called Annapolis Royal, and it's actually one of the oldest towns in North America. It's actually the location of the most battles fought in North America, and all kinds of things like that. Check it out on Wikipedia if you have a minute, and you'll see what I mean. Anyway, I'll get to the point. So, basically, when I was a little kid, probably eight or so, I got this feeling, you know, kind of 2 in the morning, woke up in the middle of the night, and I saw this. Well, I guess to say it politically correctly, an African American gentleman standing over my bed. I live, like I said, the house is a very old house. We're the last house on the on a very old dirt road community of probably 50 people. So, yeah. Anyway, like I said, I saw this apparition, ran into my parents' room. They kind of just dismissed it as you know a bad dream, and sent me back to bed. And anyway, years later, you know, I had kind of you know asked around about it. Of course, told this story you know over the years and knew some older people in the community. And anyway, I got to talking to them, and they told me a story about how the people who built my house were actually African American, and they moved here to Canada after the expulsion of the Acadians. If you know your history. Anyway, so basically, we're the last house on this road. Like I said, far away from the actual community of Annapolis Royal. So they gave all the black settlers the furthest land from town. Of course, you know, like because they were black. Basically, you know, it was-
+I'm a little nervous, so please bear with me. Anyway, in Nova Scotia, Canada, and we live in a fairly old house, actually a very old house, 200 or so years old. I live in a town called Annapolis Royal, and it's actually one of the oldest towns in North America. It's actually the location of the most battles fought in North America, and all kinds of things like that. Check it out on Wikipedia if you have a minute, and you'll see what I mean. Anyway, I'll get to the point. So, basically, when I was a little kid, probably eight or so, I got this feeling, you know, kind of 2 in the morning, woke up in the middle of the night, and I saw this. Well, I guess to say it politically correctly, an African American gentleman standing over my bed. I live, like I said, the house is a very old house. We're the last house on the on a very old dirt road community of probably 50 people. So, yeah. Anyway, like I said, I saw this apparition, ran into my parents' room. They kind of just dismissed it as you know a bad dream, and sent me back to bed. And anyway, years later, you know, I had kind of you know asked around about it. Of course, told this story you know over the years and knew some older people in the community. And anyway, I got to talking to them, and they told me a story about how the people who built my house were actually African American, and they moved here to Canada after the expulsion of the Acadians. If you know your history. Anyway, so basically, we're the last house on this road. Like I said, far away from the actual community of Annapolis Royal. So they gave all the black settlers the furthest land from town. Of course, you know, like, because-
+
+[03:22:47] Art Bell:  
+Mm-hmm.
+
+[03:22:47] Caller 36 (Mike):  
+They were black. Basically, you know, it was-
 
 [03:22:49] Art Bell:  
 Different time.

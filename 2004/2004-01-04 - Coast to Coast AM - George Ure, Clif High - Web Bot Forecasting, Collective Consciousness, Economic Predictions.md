@@ -1748,10 +1748,7 @@ Yes.
 I recognized them as being that same algorithm. And so I went looking for within that chunk of code. I tracked it down within my input from my bot and went and read the entire 2,048 bytes. That's all that I bring back is 2,048. Excuse me, 2,048-word chunks. And I was actually looking at their code, and it was remarkably similar. Mine is more efficient because I'm poor and don't have the resources that they're putting towards it. So whereas their whole lexicon is based around phonetic groupings, I've distilled everything down to integers, just because it's easier for machines to deal with integers than it is word groups.
 
 [01:37:34] Art Bell:  
-It must have been an awful shock, suddenly realizing,
-
-[01:37:37] Clif High:  
-Oh.
+It must have been an awful shock, suddenly realizing, "Uh-oh."
 
 [01:37:38] Clif High:  
 I think George heard me in Florida when I discovered what I was looking at. Because first off, I saw it as validation. Bear in mind that for years, since like '97, I've been pretty much toiling in the little garage here, not even knowing if my basic premise was successful or would be successful.

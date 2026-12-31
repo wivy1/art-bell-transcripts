@@ -200,7 +200,13 @@ How high above? How big?
 It was really hard to say. It was in the evening. The sun had just gone below the horizon, still somewhat light, but you really couldn't see the horizon. There was no reference point. If it was low, it would have been a couple hundred feet in diameter. If it was a little bit higher, you know, say 6,000 or 7,000 feet, it would have been even bigger. But it was hard to judge. It looked to me a couple hundred feet in diameter.
 
 [00:30:14] Art Bell:  
-Oh my! The only thing that I know, and I'm just a civilian. I was in the Air Force, but I've been a civilian a long time now. That could knock out everything. It's funny. A friend of mine wrote a book about this. That could knock out all the communications on an aircraft carrier would be an EMP pulse.
+Oh my! The only thing that I know, and I'm just a civilian. I was in the Air Force, but I've been a civilian a long time now. That could knock out everything. It's funny. A friend of mine wrote a book about this.
+
+[00:30:27] Caller 1 (Jim):  
+Mm-hmm.
+
+[00:30:28] Art Bell:  
+That could knock out all the communications on an aircraft carrier would be an EMP pulse.
 
 [00:30:32] Caller 1 (Jim):  
 Yeah.
@@ -593,13 +599,13 @@ Mm-hmm.
 Okay, so you go to the grocery store and the bag boy is helping you out with the bags, and he suddenly gets cops and attitude and takes your shopping bag and throws it on the ground and says something awful to you. Now, could you give him a corn on his foot if you wanted to?
 
 [01:04:10] Caller 3:  
-I'm sure I could, but I would never do that. I would.
+I'm sure I could, but I would never do that. I would-
 
 [01:04:14] Art Bell:  
 Why not?
 
 [01:04:15] Caller 3:  
-Very compassionate. I would just kind of love him and make a joke or something and just change his mind.
+I'm very compassionate. I would just kind of love him and make a joke or something and just change his mind.
 
 [01:04:23] Art Bell:  
 Oh, really?
@@ -821,16 +827,16 @@ There's no question. Hawaii is a very mystical place. My wife is from, was born 
 I got a quick ghost story for you, if you'd like to hear it.
 
 [01:21:30] Art Bell:  
-Yeah, fire away. Is it a Hawaiian?
+Yeah, fire away. Is it a Hawaiian ghost story?
 
 [01:21:33] Caller 7 (Mike):  
-It's Hawaiian.
+It's Hawaiian. Oh yeah.
 
 [01:21:34] Art Bell:  
 Yeah, yeah, fire away.
 
 [01:21:35] Caller 7 (Mike):  
-A few years ago, my wife and I went to Kauai, and we stayed at a hotel which did not survive Iniki. That was the hurricane.
+Okay. A few years ago, my wife and I went to Kauai, and we stayed at a hotel which did not survive Iniki. That was the hurricane.
 
 [01:21:45] Art Bell:  
 Right.
@@ -2709,7 +2715,13 @@ You know, it's still. I mean, it's here. We can hear you, but it's just that it 
 Okay, Pictish, which means I practice some magic, but also there's nature worship involved, which means I have observances of the moon, the four festivals, things like that, and also I'm a kitchen witch because I'm married and I have a child. And basically, what I also practice solitary, which means that I don't belong to a coven.
 
 [02:28:41] Art Bell:  
-A kitchen witch. That's just sort of an expression that means you're married and you have a child.
+A kitchen witch.
+
+[02:28:43] Caller 22 (Janine):  
+Right.
+
+[02:28:43] Art Bell:  
+And that's just sort of an expression that means you're married and you have a child.
 
 [02:28:47] Caller 22 (Janine):  
 Oh no, it works well if you're married and have a child. Basically, I use herbs and things like that to keep my family healthy, and I have my own herb garden, and that really works out quite well because I'm able to use the rhythms of nature, things like that, to my advantage.

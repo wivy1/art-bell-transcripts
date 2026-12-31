@@ -1077,7 +1077,7 @@ That was-
 Did you have a child with this alien?
 
 [00:53:49] Caller 12:  
-No, it turned out I was shooting intergalactic blanks.
+No, it turned out I was shooting intergalactic blanks, but-
 
 [00:53:54] Art Bell:  
 Intergalactic blanks. All right, sir. You could not have done a better job. Thank you for that call. Married to an alien, and I don't even. I'm not going to repeat the rest of it. That was truly uber, wasn't it? Let's give Michael a try on Skype. Hello, Michael.
@@ -2418,7 +2418,13 @@ Thank you.
 Good one. On our first-time caller line, you are on the air. Hello.
 
 [01:48:24] Caller 28 (Sylvia):  
-Hi. Good evening. Good morning.
+Hi.
+
+[01:48:25] Art Bell:  
+Hi.
+
+[01:48:25] Caller 28 (Sylvia):  
+Good evening. Good morning.
 
 [01:48:27] Art Bell:  
 Yes. Yes. Whatever.

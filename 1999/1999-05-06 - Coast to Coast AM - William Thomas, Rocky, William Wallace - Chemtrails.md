@@ -1556,10 +1556,10 @@ Gotcha.
 They don't want to hinder the guy by going up where the air is even thinner.
 
 [02:20:08] Art Bell:  
-I got you. All right. Well, thank you very, very much for your input. So that validates what you said about the altitudes.
+I got you. All right. Well, thank you very, very much for your input. So that validates what you said about the altitudes at which they do-
 
 [02:20:14] William Thomas:  
-Question, if I may.
+A question, if I may.
 
 [02:20:15] Art Bell:  
 Sure. Oh, he's gone.
@@ -1712,7 +1712,13 @@ What do you mean?
 They told me exactly what they wanted me to hear, and then they just got in a position to where nothing could be done.
 
 [02:31:50] Art Bell:  
-I don't follow you. You had an analysis done, and they gave you a report, right?
+I don't follow you. You had an analysis done-
+
+[02:31:54] Caller 10 (David):  
+Yes, sir.
+
+[02:31:55] Art Bell:  
+And they gave you a report, right?
 
 [02:31:56] Caller 10 (David):  
 No, sir.

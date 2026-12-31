@@ -574,7 +574,7 @@ So supernatural has a connotation of the divine. This is a gift from God. It's s
 Right. Okay. Boy, that's a long list. I don't even know where to pick up. With this list that you just gave me, have you scientifically concluded that there really are people that can do this, these various things? I mean, levitation. I'm very interested in psychokinetic ability. Have you actually seen it demonstrated?
 
 [00:45:55] Dean Radin:  
-At the macro scale, no. We're talking about actual hovering of people, as in yoga flying. No, even the best yoga flyers in the world can't hover; they hop, but they can't hover, and nobody can fly, as far as I can tell. In terms of macroscopic psychokinetic effects,
+At the macro scale, no. So we're talking about actual hovering of people, as in yogic flying. No, even the best yogic flyers in the world can't hover; they hop, but they can't hover, and nobody can fly, as far as I can tell. In terms of macroscopic psychokinetic effects,
 
 [00:46:15] Art Bell:  
 Yes.

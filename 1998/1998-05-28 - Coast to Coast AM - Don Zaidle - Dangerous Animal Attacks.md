@@ -101,7 +101,19 @@ Yeah, unsolved missing persons case.
 I wonder how many of those we have in the U.S. that could possibly be, what, this.
 
 [00:10:05] Don Zaidle:  
-Well, they boy, trying to quantify anything related to this is next to impossible. I'll tell you why. There is no centralized record keeping of any kind as it pertains to animal attacks. One would think the U.S. Fish and Wildlife Service would keep centralized records on all this stuff. No, they do not. Very, very few states do keep records on very specific animals, but most of them only began keeping those records in the past 10 to 20 years.
+Well, they - boy, Art, trying to quantify anything related to this is next to impossible.
+
+[00:10:11] Art Bell:  
+Very hard.
+
+[00:10:11] Don Zaidle:  
+I'll tell you why.
+
+[00:10:12] Art Bell:  
+Mm-hmm.
+
+[00:10:13] Don Zaidle:  
+There is no centralized record keeping of any kind as it pertains to animal attacks. One would think the U.S. Fish and Wildlife Service would keep centralized records on all this stuff. No, they do not. Very, very few states do keep records on very specific animals, but most of them only began keeping those records in the past 10 to 20 years.
 
 [00:10:34] Art Bell:  
 Let me tell you a little story, and maybe you can tell me what I saw if what I saw was true. And I'm sure it was. I used to commute between Little Pahrump, Nevada, where I am now, and Las Vegas every day. That's like about 120 miles round trip, a lot long commute. And you go up a 5,500-foot mountain between here and Las Vegas, down the other side into Las Vegas. And one night I was making that commute, coming down the other side, just had come off the peak, going down the other side toward Las Vegas. Oh man, I was doing like 70 or so, and all of a sudden in my headlights, here's this incredible thing-it's a mountain lion, of course-and it's just crossing the road, and I had to slam on my brakes to miss it. But when I tell you, this cat covered both lanes as it was crossing. This was the longest, biggest animal I ever saw in my whole life. My God, it was a giant. I mean, it was just gigantic. Do they get that big?
@@ -699,7 +711,13 @@ And they did all of the things they were going to do, and charged me the appropr
 I can see this one coming.
 
 [00:46:58] Art Bell:  
-Well, this is the truth now. This is the utter truth. And we both sort of laid down on the floor by the cat bed and watched him until he woke up. And he woke up and he blinked three times and looked at us. And I tell you, this cat went five and a half feet straight up in the air. I mean, straight up in the air. Began running around the room, in a crazed manner. This was really. We're talking a cat still under the influence of the anesthetic. Ran into walls until it bloodied itself. I picked it up. Right? Huh? I picked it up, and sure enough, it purred, and it didn't get me. And I thought this is cool, and so it's going to be okay. It purred, but then I found out later, not then, that cats purr sometimes not because they're happy, but because they're scared. Anyway, I put the cat in the bathroom, and we let him sleep it off and left him alone for a long time. Next day I went back into the bathroom, I picked up the cat. By now the anesthetic's gone, right? This cat turned around and nailed me.
+Well, this is the truth now. This is the utter truth. And we both sort of laid down on the floor by the cat bed and watched him until he woke up. And he woke up and he blinked three times and looked at us. And I tell you, this cat went five and a half feet straight up in the air. I mean, straight up in the air.
+
+[00:47:18] Don Zaidle:  
+Mm-hmm.
+
+[00:47:19] Art Bell:  
+Began running around the room, in a crazed manner. This was really. We're talking a cat still under the influence of the anesthetic. Ran into walls until it bloodied itself. I picked it up. Right? Huh? I picked it up, and sure enough, it purred, and it didn't get me. And I thought this is cool, and so it's going to be okay. It purred, but then I found out later, not then, that cats purr sometimes not because they're happy, but because they're scared. Anyway, I put the cat in the bathroom, and we let him sleep it off and left him alone for a long time. Next day I went back into the bathroom, I picked up the cat. By now the anesthetic's gone, right? This cat turned around and nailed me.
 
 [00:48:12] Don Zaidle:  
 Bit the hell out of you.
@@ -1197,10 +1215,16 @@ I don't know if I can. Is that believable, Don?
 Well,
 
 [01:11:33] Caller 2:  
-True story.
+It's a true story. I was there.
 
 [01:11:34] Don Zaidle:  
-I don't want to cast any disparagement on anybody, but I have a little bit of a hard time with that one. I swear. Second, I have a little bit. I have a little bit of a hard time with the idea of the thing being shot both in the head and in the neck with a large caliber rifle with properly constructed bullets, and then walking off like that. Are you sure it wasn't a small rifle, like maybe a .270 or a .243?
+I don't want to cast any disparagement on anybody, but I have a little bit of a hard time with that one.
+
+[01:11:40] Caller 2:  
+I swear to God.
+
+[01:11:40] Don Zaidle:  
+And second, I have a little bit of a hard time with the idea of the thing being shot both in the head and in the neck with a large caliber rifle with properly constructed bullets, and then walking off like that. Are you sure it wasn't a small rifle, like maybe a .270 or a .243?
 
 [01:11:57] Caller 2:  
 No, it was either a 30-30 or a 30-06, and that whole his whole head was nothing but it just crunched. That all the bones were broken up in the head, and that thing went quite a ways.
@@ -2345,10 +2369,10 @@ You can see that same behavior in any wild canine predator when it comes to defe
 Then explain
 
 [02:23:58] Don Zaidle:  
-How that the same behavior A hyena, the matriarch of a hyena troop, will you know attempt to face down a 400-pound African lion that is attacking the hyena pack, and but she's not doing it out of any sense of loyalty or anything like that. It is a instinctive protection.
+How that the same behavior A hyena, the matriarch of a hyena troop, will you know attempt to face down a 400-pound African lion that is attacking the hyena pack, and but she's not doing it out of any sense of loyalty or anything like that. It is a instinctive protection of the pack, its food or its territory.
 
 [02:24:25] Art Bell:  
-All right, young lady. I've got it. All right, young lady, you said explain what now?
+All right, young - I've got it. All right, young lady, you said explain what now?
 
 [02:24:31] Caller 13 (Anna):  
 Explain why cats have been known to defend their masters.
@@ -2585,10 +2609,22 @@ Right.
 So your best defense against a black bear attack is to fight that son of a biscuit eater like there's no tomorrow. Because if you don't, there won't be.
 
 [02:33:14] Caller 15:  
-You bet, and I agree with that. But I've heard a lot of people, you know, say, "Oh, just lay down, cover up, curl up in a ball." No, no, no. The black bear, you don't want to do that.
+You bet, and I agree with that. But I've heard a lot of people, you know, say, "Oh, just lay down, cover up, curl up in a ball."
+
+[02:33:22] Don Zaidle:  
+No, no, no, no.
+
+[02:33:22] Caller 15:  
+Well, the black bear, you don't want to do that.
+
+[02:33:23] Art Bell:  
+No.
+
+[02:33:24] Caller 15:  
+Or a mountain lion.
 
 [02:33:24] Don Zaidle:  
-Play dead. And a black bear attack will get you that way for real.
+Playing dead in a black bear attack will get you that way for real.
 
 [02:33:27] Caller 15:  
 Right.

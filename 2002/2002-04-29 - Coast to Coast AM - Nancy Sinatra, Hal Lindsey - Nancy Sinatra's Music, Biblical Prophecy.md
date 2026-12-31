@@ -362,7 +362,13 @@ You mean lyrically?
 Yeah.
 
 [00:33:00] Nancy Sinatra:  
-Yeah, I guess. You know, there were two bass players on that session?
+Yeah, I guess.
+
+[00:33:01] Art Bell:  
+Yeah.
+
+[00:33:01] Nancy Sinatra:  
+You know, there were two bass players on that session?
 
 [00:33:05] Art Bell:  
 Really?
@@ -1274,10 +1280,22 @@ Yep. Well, Israel has over 400 missiles with nuclear tips on them, buried in the
 And they will launch. They have already warned. Anyone launches a weapon of mass destruction on us, we will launch on them.
 
 [02:17:48] Art Bell:  
-We're making similar noises. Our country is making similar noises. So is Britain. There have been a lot of changes, even nuclear policy changes.
+We're making similar noises. Our country is making similar noises. So is Britain. There have been a lot of changes,
+
+[02:17:54] Hal Lindsey:  
+Yeah.
+
+[02:17:54] Art Bell:  
+Even nuclear policy changes.
 
 [02:17:56] Hal Lindsey:  
-Oh yeah, we're talking about using tactical nuclear weapons. Send any gas or biological weapons on our troops over there,
+Oh yeah, we're talking about using tactical nuclear weapons
+
+[02:17:59] Art Bell:  
+That's right.
+
+[02:17:59] Hal Lindsey:  
+If they send any gas or biological weapons on our troops over there,
 
 [02:18:03] Art Bell:  
 That's right. It's all warming up. You can see it.
@@ -2251,8 +2269,8 @@ Sure. Where are you?
 [03:48:19] Caller 8:  
 I'm outside Chicago in a suburb.
 
-[03:48:22] Art Bell:  
-All right.
+[03:48:21] Art Bell:  
+Okay. All right.
 
 [03:48:24] Caller 8:  
 I have followed Mr. Lindsey's writings, and I greatly enjoy them. I also wanted to hark back to a comment that you made earlier about the Muslim martyrs who are promised 77 virgins in heaven to defile when they get there, and as a very fundamentalist Christian, I believe in the New and the Old Testament, and I think the Old Testament, the New Testament, and the Quran are the three books that represent the three basic or greatest faiths in the world. However, in the Old Testament and the New Testament, our heaven is not populated with men who are being allowed to defile women who have no role other than to be defiled. We are a faith that is equally loving and forgiving and worshipful of women as it is of men. But in the Quran, the women are objectified; they are treated as nothing more than a gift that the economy gives to you.

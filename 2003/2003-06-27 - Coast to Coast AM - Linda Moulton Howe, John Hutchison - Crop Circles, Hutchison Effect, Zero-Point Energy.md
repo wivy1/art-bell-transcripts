@@ -2621,7 +2621,13 @@ We were sort of sitting in the you know on our backs here, you know, working, bu
 And nobody ended up in the middle of the cement in your basement or something.
 
 [02:22:37] John Hutchison:  
-No, nothing of whereof.
+No.
+
+[02:22:39] Art Bell:  
+I mean-
+
+[02:22:39] John Hutchison:  
+Nothing I'm aware of.
 
 [02:22:41] Art Bell:  
 East of the Rockies, you're on the air with John Hutchison. Hello. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. Number one, I can't take your name on the air. Number two, your audio is so distorted, I could never understand a word you'd say. I have no idea what you were on there, but it was not a good phone.

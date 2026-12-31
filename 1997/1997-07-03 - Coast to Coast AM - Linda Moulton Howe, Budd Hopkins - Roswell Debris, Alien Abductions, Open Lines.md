@@ -902,7 +902,13 @@ Absolutely. I mean, there are unidentified flying objects without question all o
 Well, they were cute anyway.
 
 [01:40:08] Art Bell:  
-I appreciate the call. Hi, thank you. West of the Rockies, you're on the air. Good morning.
+I appreciate the call, sir.
+
+[01:40:09] Caller 3 (Andy):  
+All right. Thank you.
+
+[01:40:10] Art Bell:  
+Thank you. Mm-hmm. West of the Rockies, you're on the air. Good morning.
 
 [01:40:14] Caller 4 (Linda):  
 Good morning. I'm from Phoenix. My name is Linda. I wondered, do you ever delete email without looking at it?
@@ -914,7 +920,19 @@ Occasionally, I get probably. I'm going to guess now about three or four hundred
 Well, I thought that might be the case.
 
 [01:40:32] Art Bell:  
-So, as I look through it, for example, for example, I get people put me on these mailing lists. Why in God's name they do it, I don't know. Now, right now, there's one that's really annoying called Dalnet, and whenever I see a Dalnet message, I delete it automatically. If I see a message that I think is spam, I delete it. If I see a message that relates to something that's already over with, I generally delete it. In other words, you have to do a kind of a triage situation when you get that much email per day, or you're in big trouble.
+So, as I look through it, for example, for example, I get people put me on these mailing lists. Why in God's name they do it, I don't know. Now, right now, there's one that's really annoying called Dalnet, and whenever I see a Dalnet message, I delete it automatically.
+
+[01:40:49] Caller 4 (Linda):  
+Mm-hmm.
+
+[01:40:50] Art Bell:  
+If I see a message that I think is spam, I delete it.
+
+[01:40:54] Caller 4 (Linda):  
+Mm-hmm.
+
+[01:40:54] Art Bell:  
+If I see a message that relates to something that's already over with, I generally delete it. In other words, you have to do a kind of a triage situation when you get that much email per day, or you're in big trouble.
 
 [01:41:10] Caller 4 (Linda):  
 Right. Okay. Well, as I said, I'm from Phoenix, and week ago, last Friday, two weeks ago, tomorrow night, every time I tried to get on the web, I was told that my user ID was not recognized. I'm with AOL. They know who I am, and it just was very annoying. And I wondered if some of the things going on in Phoenix have to do with the internet at all.
@@ -1289,7 +1307,13 @@ Right. Well, let me just continue. I think there's a theme here,
 Okay.
 
 [02:01:47] Caller 11:  
-and in a way, they are preparing us. If indeed it doesn't make it, they'll say, "Oh, gremlins! It missed its mark." But you know, perhaps on the 20th it can hit again. I'm still expecting that to happen because there's this Associated Press article by Jane E. Allen. Mars isn't an easy destination, and she starts. The path is fraught with peril. Talks about all the missions that never made it, including one called Phobos One that received an inadvertent suicide command from Earth, and one that disappeared August 21st, 1993.
+and in a way, they are preparing us. If indeed it doesn't make it, they'll say, "Oh, gremlins! It missed its mark." But you know, perhaps on the 20th it can hit again. I'm still expecting that to happen because there's this Associated Press article by Jane E. Allen. Mars isn't an easy destination, and she starts. The path is fraught with peril. Talks about all the missions that never made it, including one called Phobos One that received an inadvertent suicide command from Earth,
+
+[02:02:13] Art Bell:  
+Right.
+
+[02:02:14] Caller 11:  
+and one that disappeared August 21st, 1993.
 
 [02:02:18] Art Bell:  
 Oh yes.
@@ -1466,7 +1490,7 @@ I see.
 That's all the reports are saying.
 
 [02:08:14] Art Bell:  
-All right. Well, thank you very much. I lay very little credibility in information that flows through a human being who, in effect, goes into some sort of trance. And you might ask why do I appear to be closed-minded about that? And my answer to you is a straight one. There's too much of an opportunity for fraud. I at one time tried to interview Sheldon Nidle, and found it was not, from my point of view, worthwhile experience. And since that time, I have begun to discount, and in fact, even begun to object to that material being sent to me. So if you are one of the ones who keeps sending me Sheldon Nidle, Ground Crew, material, please stop. And that's all I can say about that. East of the Rockies, you're on the air. Hello.
+I see. All right. Well, thank you very much. I lay very little credibility in information that flows through a human being who, in effect, goes into some sort of trance. And you might ask why do I appear to be closed-minded about that? And my answer to you is a straight one. There's too much of an opportunity for fraud. I at one time tried to interview Sheldon Nidle, and found it was not, from my point of view, worthwhile experience. And since that time, I have begun to discount, and in fact, even begun to object to that material being sent to me. So if you are one of the ones who keeps sending me Sheldon Nidle, Ground Crew, material, please stop. And that's all I can say about that. East of the Rockies, you're on the air. Hello.
 
 [02:09:16] Caller 14 (John, Eagle One):  
 Yeah, this is John from Wyoming, New York.
@@ -1553,10 +1577,28 @@ How far off do you think it is before everything comes out?
 I wish I knew. You know, in other words, maybe they've got the smoking gun or debris, as the case may be here, and maybe they don't. We'll find out.
 
 [02:17:07] Caller 15:  
-Well, and how does that relate to their little excuse about the initial Roswell incident Being weather balloon and dummies, I mean,
+Well, and how does that relate to their little excuse about the initial Roswell incident being weather balloon and dummies, I mean, are th-
 
 [02:17:18] Art Bell:  
-Well, I'll leave that one to you. I mean, if they can prove that something crashed, that it was not from Earth, where does that leave Colonel Haynes in the Air Force? Slowly twisting in the breeze, digging himself a dirt, a big hole in the dirt. It sounds like yeah. Thanks, sir. All right, sir. Thank you very much for the call. Let me again. I'll one more time. I'll read this news release, such as it is. A press conference scheduled for 9:00 a.m. July 4, 1997, at the Pearson Auditorium, on the New Mexico Military Institute campus in Roswell, New Mexico, will present the results of scientific tests performed on crash debris found near Roswell, New Mexico, 50 years ago. That once and for all will prove the downed vehicle was not of Earth origin. A research scientist from a major university involved in the testing will be on hand to discuss the methodology and results of the isotope ratio testing of the Roswell debris. Supporting conclusions and a battery of tests conducted by universities and national laboratories will be provided that conclude the Roswell debris is manufactured material of extraterrestrial origin. Paul Davids, the executive producer of the Showtime film Roswell, is sponsoring the presentation of this evidence during his program at the 50th anniversary. Along with images of the actual Roswell crash debris, the chain of evidence will also be presented, validating the Roswell incident as the recovery of a crashed extraterrestrial vehicle.
+Well, I'll leave that one to you. I mean, if they can prove that something crashed, that it was not from Earth, where does that leave Colonel Haynes in the Air Force?
+
+[02:17:27] Caller 15:  
+Mm-hmm.
+
+[02:17:29] Art Bell:  
+Slowly twisting in the breeze.
+
+[02:17:32] Caller 15:  
+He's digging himself a dirt- a big hole in the dirt, it sounds like.
+
+[02:17:35] Art Bell:  
+Yeah.
+
+[02:17:36] Caller 15:  
+Thanks, sir.
+
+[02:17:37] Art Bell:  
+All right, sir. Thank you very much for the call. Let me again. I'll one more time. I'll read this news release, such as it is. A press conference scheduled for 9:00 a.m. July 4, 1997, at the Pearson Auditorium, on the New Mexico Military Institute campus in Roswell, New Mexico, will present the results of scientific tests performed on crash debris found near Roswell, New Mexico, 50 years ago. That once and for all will prove the downed vehicle was not of Earth origin. A research scientist from a major university involved in the testing will be on hand to discuss the methodology and results of the isotope ratio testing of the Roswell debris. Supporting conclusions and a battery of tests conducted by universities and national laboratories will be provided that conclude the Roswell debris is manufactured material of extraterrestrial origin. Paul Davids, the executive producer of the Showtime film Roswell, is sponsoring the presentation of this evidence during his program at the 50th anniversary. Along with images of the actual Roswell crash debris, the chain of evidence will also be presented, validating the Roswell incident as the recovery of a crashed extraterrestrial vehicle.
 
 Now, the chain of evidence is going to be particularly important. In other words, if they have materials, manufactured materials. In other words, something that is manufactured, much like Art's Parts, obviously have been, and the isotope tests prove beyond a doubt it is not from Earth. That's one thing, and that's an important thing. If they can prove with a chain of evidence that it came from Roswell, and that's what you're going to want to look for very carefully, whether they can actually trace and bring forward the people who will say here, I got this piece of metal or this whatever it is they're going to present tomorrow, and I picked it up. Then you've got a chain of evidence, or better yet, photographs, or better yet, on the whatever it is that they're going to trace back chain of evidence to prove where this came from. That will be equally important, and they claim here they've got that. West of the Rockies, you're on the air. Hi.
 
@@ -2269,7 +2311,7 @@ Okay. This is Brian from East Hampton, Connecticut.
 Yes, sir.
 
 [02:49:48] Caller 26 (Brian):  
-A few times before, but I hope Richard Hoagland and Robert Bauval at all might be listening to this. I'm a member of the A.R.E. Have been for 20 years.
+I've talked a few times before, but I hope Richard Hoagland and Robert Bauval at all might be listening to this. I'm a member of the A.R.E. Have been for 20 years.
 
 [02:49:59] Art Bell:  
 Mm-hmm.

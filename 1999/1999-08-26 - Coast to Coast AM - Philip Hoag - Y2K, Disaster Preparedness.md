@@ -1147,7 +1147,7 @@ I've been listening to you for four years, and this is the night that I finally 
 Well, good.
 
 [01:07:46] Caller 1 (Greg):  
-This is exciting. I'm on the website right now of the Y2K Survival Food Storage, and it's quite interesting. A lot of interesting products.
+This is really exciting. I'm on the website right now of the Y2K Survival Food Storage, and it's quite interesting. A lot of interesting products.
 
 [01:07:55] Art Bell:  
 Right.
@@ -1665,7 +1665,7 @@ Hello, Philip.
 [01:30:54] Philip Hoag:  
 Hello.
 
-[01:30:54] Caller 5:  
+[01:30:55] Caller 5:  
 Hello, Art.
 
 [01:30:56] Art Bell:  

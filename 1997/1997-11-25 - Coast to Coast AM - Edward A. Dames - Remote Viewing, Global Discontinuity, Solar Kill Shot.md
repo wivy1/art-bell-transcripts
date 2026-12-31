@@ -506,7 +506,7 @@ And one more thing about the Pfiesteria, it's in the Northern Sea now.
 Yeah, that's right. They have detected Pfiesteria in the North Sea. Want something to worry about? Worry about that. On the international line, you're on the air. Good morning.
 
 [00:35:04] Caller 7 (Roman):  
-Yes, I'm Roman from Vancouver, British Columbia.
+Yes, Art, this is Roman from Vancouver, British Columbia.
 
 [00:35:07] Art Bell:  
 Hello there.
@@ -752,7 +752,7 @@ Yeah, TWA 800, and the topic of perhaps a missile attack.
 That's right, and I know that you, of course, disagree with that and have reached other conclusions. We'll get to that, Ed. But listen, we've got a lot of new listeners out there, and they have no idea what remote viewing is. And so, just the short version, if you would. You spent years in the military doing it. Now, years as a civilian, and so tell people what remote viewing really is.
 
 [00:50:08] Edward A. Dames:  
-It is a way that one train. We are trained psychics. That's what we were in the military in a top-secret unit. We were we are trained to gather as much general information, data and sketches, information and sketches about a target, a person, place, thing or an event, in a 45-minute period. As much data as possible. We are alert and attentive when we do this. It's not an altered state. And generally speaking, what we do is what we take advantage of, avail ourselves of a discovery. Discovery was discovered in a laboratory in 1983, and the discovery is in essence the way that the unconscious mind communicates information to conscious that it's sort of the syntax and the grammar for the way it does that, in a way that precludes imagination from entering into the process or interfering with that data stream.
+It is a way that one train. We are trained psychics. That's what we were in the military in a top-secret unit. We were we are trained to gather as much general information, data and sketches, information and sketches about a target, a person, place, thing or an event, in a 45-minute period. As much data as possible. We are alert and attentive when we do this. It's not an altered state. And generally speaking, what we do is what we take advantage of, avail ourselves of a discovery. Discovery was discovered in a laboratory in 1983, and the discovery is in essence the way that the unconscious mind communicates information to conscious awareness. With that, it's sort of the syntax and the grammar for the way it does that, in a way that precludes imagination from entering into the process or interfering with that data stream.
 
 [00:51:12] Art Bell:  
 Well, one thing I know you did was to locate some gas canisters in Iraq.
@@ -926,7 +926,7 @@ But let me qualify something. I was one of this country's biological warfare cas
 Are you? Oh, then maybe you can help me out with something here. They're saying that he's got VX, Victor X-ray, a lethal nerve agent. What is VX, Ed?
 
 [01:10:57] Edward A. Dames:  
-VX is just that, a very lethal nerve agent. It's it is a US variant. It's a US variant on a nerve agent. The former Soviet equivalent was VR-55. It stops your breathing. I won't go into all the biophysics and what happens at the molecular action site, but it simply it'll shut your breathing down.
+VX is just that, a very lethal nerve agent. It's it is a US variant. It's a US variant on a nerve agent. The former Soviet equivalent was VR-55. It stops your breathing. I won't go into all the biophysics and what happens at the molecular action site, but it is simply, it'll shut your breathing down.
 
 [01:11:20] Art Bell:  
 Well, that's sufficient.
@@ -1040,7 +1040,13 @@ Not really.
 I think I heard earlier that sixty countries now are working on the poor man's or have rather the poor man's atomic bomb. Yeah. And so I kind of wonder what lies ahead. I mean, maybe I've suddenly just hit on the discontinuity. But I might as well go ahead and ask what lies ahead in this arena. It seems to me we have there's every chance we could do away with ourselves very easily with something like this.
 
 [01:17:56] Edward A. Dames:  
-Well, I could say a number of things about that. Starting when you make a new organism, it isn't. Remember, it's alien. It's on alien turf. The moment you aerosolize it and disperse it, so it's in an alien environment. If it is very viable, then it's still. If it's a bi biological weapon, it's still susceptible to a lot of problems. Sunlight, for instance, will denature a biological weapon many times, or being exposed to sunlight for more than about 30 minutes or so, depending upon the nature of the weapon. However, if it's a spore, that may not be the case. So we can go on and on about this. The key is, and most civilians don't recognize this: the weaponization, the of a biological weapon is very, very difficult. It is a science. It is not an art. It's a science. It takes a lot of work and a lot of knowledge. That knowledge is out there, but not with sixty countries. About thirty.
+Well, I could say a number of things about that. Starting when you make a new organism, it isn't. Remember, it's alien. It's on alien turf. The moment you aerosolize it and disperse it, so it's in an alien environment. If it is very viable, then it's still. If it's a bi biological weapon, it's still susceptible to a lot of problems. Sunlight, for instance, will denature a biological weapon many times, or being exposed to sunlight for more than about 30 minutes or so, depending upon the nature of the weapon. However, if it's a spore, that may not be the case. So we can go on and on about this. The key is, and most civilians don't recognize this: the weaponization, the militarization of a biological weapon is very, very difficult. It is a science. It is not an art. It's a science.
+
+[01:18:52] Art Bell:  
+Mm.
+
+[01:18:53] Edward A. Dames:  
+It takes a lot of work and a lot of knowledge. That knowledge is out there, but not with sixty countries. About thirty.
 
 [01:19:01] Art Bell:  
 About thirty. How many does it take? Doesn't take much. You mentioned earlier the next use of a nuclear weapon in anger, so I'm going to ask: When is that going to be? Who's going to use it? What do you know?
@@ -1262,7 +1268,19 @@ No, it hasn't been that long.
 Seems like that long.
 
 [01:31:20] Edward A. Dames:  
-In fact, the predictive work that we've done began last year, and I said that in 1997 you'd have a few things happening: the weather frogs, mutations, jet streams dropping down, seabirds dying as harbingers of dying oceans-those kinds of things that could be predicted if one really had their finger on the pulse of global ecology.
+In fact, the predictive work that we've done began last year, and I said that in 1997 you'd have a few things happening: the weather, frogs, mutations.
+
+[01:31:32] Art Bell:  
+Oh yeah, you hit all those right on the money.
+
+[01:31:32] Edward A. Dames:  
+Jet streams dropping down.
+
+[01:31:34] Art Bell:  
+Yep.
+
+[01:31:34] Edward A. Dames:  
+Seabirds dying as harbingers of dying oceans-those kinds of things that could be predicted if one really had their finger on the pulse of global ecology.
 
 [01:31:44] Art Bell:  
 Yeah, if people went back to the first shows we did, there is no question about it. You predicted every one of those things, and they've all come true.
@@ -1883,7 +1901,7 @@ Oh, I'm from the great city of Las Vegas, Nevada.
 All right. Over the hill.
 
 [02:32:03] Caller 10:  
-Yeah. All right. I have a question. Like it was kind of like with the submarine thing. I'm going to go into the Navy soon, and I decided to join for benefits, but anyway, I've had some dreams though, that have told me that it's like great waves and great weather that are bound to come in my dreams. And I was wondering what Ed has to say about how close should he be to the sea, or how far away?
+Yeah. All right. I have a question. Like it was kind of like with the submarine thing. I'm going to go into the Navy soon, and I decided to join for, like, all the benefits, but anyway, I've had some dreams though, that have told me that it's like great waves and great weather that are bound to come in my dreams. And I was wondering what Ed has to say about how close should he be to the sea, or how far away?
 
 [02:32:39] Art Bell:  
 Well, he said sea level, and then we said below sea level, and he said even better. So I guess that's your answer to that. With respect to dreams, Ed, when would you suspect that people will begin to have these mass dreams of this event?

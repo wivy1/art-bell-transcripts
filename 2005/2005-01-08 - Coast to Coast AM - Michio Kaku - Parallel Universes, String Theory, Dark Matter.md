@@ -314,7 +314,13 @@ They said that there was an earth- because of the earthquake that the earth wobb
 On its axis, yes.
 
 [00:34:18] Caller 7:  
-Right, and I'm thinking that maybe that's because that's why we're having all the storms that we're having now. Because it seems like they came like right after that happened.
+Right, and I'm thinking that maybe that's because that's why we're having all the storms that we're having now.
+
+[00:34:24] Art Bell:  
+Hmm.
+
+[00:34:24] Caller 7:  
+Because it seems like they came like right after that happened.
 
 [00:34:28] Art Bell:  
 I listen. I don't think so, and I'll give you my reasoning. Yes, in fact, we changed time slightly. It was a millionth of a second, or you know, a thousandth of a second, or some portion of a second, which, if it were to continue, would eventually require the scientists. As by the way, they are required to do every now and then anyway, add a leap second to the year, and the Earth apparently or allegedly moved on its axis about an inch. But that's well within the confines of the normal wobble. There's a kind of a wobble to the Earth, and it's far more than an inch. But they were able to detect that. First-time caller line, you're on the air. Good morning.
@@ -2057,7 +2063,7 @@ Good morning. How are you today?
 Ah, fine, sir. Where are you?
 
 [02:50:32] Caller 19 (Dave):  
-My name is Dave. I'm calling from Toronto, Ontario, and I have to tell you, being able to get through and listen to your show today has been an amazing blessing for me. First of all, when you said Canada is going to be a great place to live, you know what? That kind of worked for me a little bit. I've been living here for 30 years and kind of sick of these winters, to tell you the truth. But on another note, I just wanted to ask Dr. Kaku if, well, to introduce the subject, I believe I was on the receiving end of light coming through a wormhole. That is to say that I saw what I ended up researching to be a galaxy. And it was about the size of a quarter at arm's reach. Kind of a long, complicated story, but to cut to the gist of it, if wormholes were something that are standard in our universe, swirling around us all the time, if we were looking down or looking, sorry, up into a wormhole, would we be able to recognize the space that we see through the wormhole as space as a local space?
+My name is Dave. I'm calling from Toronto, Ontario, and I have to tell you, being able to get through and listen to your show today has been an amazing blessing for me. First of all, when you said Canada is going to be a great place to live, you know what? That kind of works for me a little bit. I've been living here for 30 years and kind of sick of these winters, to tell you the truth. But on another note, I just wanted to ask Dr. Kaku if, well, to introduce the subject, I believe I was on the receiving end of light coming through a wormhole. That is to say that I saw what I ended up researching to be a galaxy. And it was about the size of a quarter at arm's reach. Kind of a long, complicated story, but to cut to the gist of it, if wormholes were something that are standard in our universe, swirling around us all the time, if we were looking down or looking, sorry, up into a wormhole, would we be able to recognize the space that we see through the wormhole as space as a local space?
 
 [02:51:36] Art Bell:  
 All right, but hold it right there, and let's get the answer. We're way short on time, Doctor.

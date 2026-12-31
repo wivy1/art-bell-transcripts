@@ -427,10 +427,22 @@ You trust the vet,
 And I mean, as I say, I'm not saying anything against the vets because knowing what I know from the vets here in London, they didn't know.
 
 [00:29:51] Art Bell:  
-Now, how many have you gone to vets, and have you said, "Look, here's what I know, here's what I can prove"? Did you know what was going on?
+Now, how many have you gone to vets, and have you said, "Look, here's what I know, here's what I can prove"?
+
+[00:29:58] Ann N. Martin:  
+Mm-hmm.
+
+[00:29:58] Art Bell:  
+Did you know what was going on?
 
 [00:29:59] Ann N. Martin:  
-Right, I have done that, and just by the vets here in London, they didn't know what was going on. When they found out, they immediately canceled their contracts with this company. All the vets in London and the surrounding area are now using the Humane Society, where they are incinerated.
+Right, I have done that.
+
+[00:30:02] Art Bell:  
+And?
+
+[00:30:03] Ann N. Martin:  
+And I- just by the vets here in London, they didn't know what was going on. When they found out, they immediately canceled their contracts with this company. All the vets in London and the surrounding area are now using the Humane Society, where they are incinerated.
 
 [00:30:22] Art Bell:  
 God, you know you're going to step on some really big money toes here.

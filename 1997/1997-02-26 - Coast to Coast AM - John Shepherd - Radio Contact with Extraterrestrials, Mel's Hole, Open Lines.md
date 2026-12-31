@@ -629,7 +629,13 @@ In my opinion, and I stress that it's circumstantial. I make no claims that I've
 Is there any difference between what you were sending then and what you're sending now?
 
 [00:57:16] John Shepherd:  
-Yes, quite a degree of difference. At that time, of course, the transmitter, the only transmitter on the air, was the 150-watt V L V M B, vertical marker beacon, and that was just basically I had an amplifier wired up that would feed back on itself and would pulse and modulate, make all kinds of racket. That was the best way to describe it. And then after I got that refined to the point where I could control that racket and actually get exact tones or pulses and given time sequences, and I had a tone pulse transmitter, and that signal was what I started with. And then we added about a year later, I added this song from a humpback whale, and then music from the group Soft Machine, which was a rather interesting kind of almost fusion electronic jazz group. And then things just kept going on from there, and I got more and more involved in creating even my own music and signals to send out. And Mike, by nature, was artistically inclined. He had a real strong interest in these areas, music and so forth. And we often played together and created our own music, and even in live settings, recorded it, then brought it back and aired it. So it was kind of like a real grassroots create your own radio program radio station thing.
+Yes, quite a degree of difference. At that time, of course, the transmitter, the only transmitter on the air, was the 150-watt V L V M B, vertical marker beacon, and that was just basically I had an amplifier wired up that would feed back on itself and would pulse and modulate, make all kinds of racket. That was the best way to describe it.
+
+[00:57:38] Art Bell:  
+Huh.
+
+[00:57:39] John Shepherd:  
+And then after I got that refined to the point where I could control that racket and actually get exact tones or pulses and given time sequences, and I had a tone pulse transmitter, and that signal was what I started with. And then we added about a year later, I added this song from a humpback whale, and then music from the group Soft Machine, which was a rather interesting kind of almost fusion electronic jazz group. And then things just kept going on from there, and I got more and more involved in creating even my own music and signals to send out. And Mike, by nature, was artistically inclined. He had a real strong interest in these areas, music and so forth. And we often played together and created our own music, and even in live settings, recorded it, then brought it back and aired it. So it was kind of like a real grassroots create your own radio program radio station thing.
 
 [00:58:35] Art Bell:  
 Yep. All right. I've got a couple of people who would like to say hello to you.
@@ -1226,7 +1232,7 @@ Well, my father is from India, and he's well. Their family is well enough to hav
 Oh, you mean just waiting until one of your organs failed?
 
 [01:43:16] Caller 9 (Lauren):  
-Yes, that I would do.
+Yeah, so that I would do.
 
 [01:43:18] Art Bell:  
 You would, huh? You'd have a clone without a brain, but you don't want one. You don't want a thinking clone.
@@ -1595,7 +1601,7 @@ And I get oh, really amazed. I don't know, you know, how many people appreciate 
 So do I. He works very, very, very hard at what he does, and the website is... every day there's something different there, and I think that's what has people coming back all the time. But that's a lot of work.
 
 [02:12:52] Caller 15:  
-Let your some of your callers get a chance to talk to you, and if possible, I'd like to see if they, if anybody else saw that thing on Discovery this evening on Bigfoot.
+Let your... some of your other callers get a chance to talk to you, and if possible, I'd like to see if they, if anybody else saw that thing on Discovery this evening on the Bigfoot.
 
 [02:13:00] Art Bell:  
 All right, I've got an article here entitled "Dark Dealings in the Vatican." Although it passed completely without notice in the U.S. press, a bombshell was dropped in Rome last November and continues to send shockwaves that are being felt in political and religious circles worldwide. Commenting on the growth of evil in the world and the need for the Church to appoint more, get this, more exorcists aid the many people who are possessed, obsessed, or disturbed by demonic activity, the Archbishop stated, "Now the third dimension of evil is the most dangerous. It is subtle and the most terrible. I could not believe when I discovered this third dimension of evil. The third dimension is people who follow instructions in satanic sects. Now with this third dimension, I'm sorry to say our church belongs to it. I'm very sorry. I could not understand it myself, and even now I don't understand. But the only solution that I have is together with Jesus." Three years, he never changed. Then I understand that the third dimension of evil existed, not only now, but it existed even then because nothing could change the heart of Judas. Nothing. The devil in the Catholic Church is so protected now that he is like an animal protected by the government. Wow. So apparently, the Vatican is trying to get more exorcists to deal with the increasing evil in the world. What do you make out of that?
@@ -2077,7 +2083,13 @@ Okay.
 Yeah. Just a thought.
 
 [02:38:14] Art Bell:  
-All right, thank you. Take care. First-time caller line, you're on the air. Hi.
+All right, thank you.
+
+[02:38:16] Caller 25:  
+'Kay.
+
+[02:38:16] Art Bell:  
+Take care. First-time caller line, you're on the air. Hi.
 
 [02:38:19] Caller 26 (J.J.):  
 Hi, Art. This is J.J. from Austin, Austin, Texas.
@@ -3016,7 +3028,13 @@ Well, we came to an agreement with KABC because of a program that comes on earli
 I know, and I'm very curious about why this man first calls himself Mr. KFI, and then after a while switches over, takes one hour from you.
 
 [03:17:18] Art Bell:  
-Well, I... Mr. KABC. Well, I think that KABC would be very upset if he continued to call himself Mr. KFI while he was on KABC.
+Well, I...
+
+[03:17:19] Caller 37:  
+And calls himself...
+
+[03:17:20] Art Bell:  
+Mr. KABC. Well, I think that KABC would be very upset if he continued to call himself Mr. KFI while he was on KABC.
 
 [03:17:29] Caller 37:  
 Doesn't the man have a name?

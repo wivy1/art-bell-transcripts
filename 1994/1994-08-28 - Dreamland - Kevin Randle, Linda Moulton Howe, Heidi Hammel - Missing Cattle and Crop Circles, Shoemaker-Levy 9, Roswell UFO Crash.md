@@ -1633,10 +1633,7 @@ But if one lands there tomorrow, they no longer have that cushion. Isn't it bett
 Okay, so in other words, you would question the studies that would show that disruption. Let me then try it one more way, and then I'll give up and we'll go on with calls. Okay, Mr. Randle, you have the smoking gun, but we're here to tell you that if you if you go anywhere with it, if you talk to the media, if you keep going the way you're going, you are going to end up in the desert, not to ever be heard from again.
 
 [01:53:43] Kevin Randle:  
-I think you've now convinced me.
-
-[01:53:47] Kevin Randle:  
-Or better yet, how about you give me $10 million, and I've never heard the term flying saucer.
+I think you've now convinced me. Or better yet, how about you give me $10 million, and I've never heard the term flying saucer.
 
 [01:53:53] Art Bell:  
 Oh, Kevin. All right.

@@ -1634,16 +1634,16 @@ Is not cheap. And to produce high quality video product from that to provide the
 Yeah, it all costs money.
 
 [01:57:00] Richard C. Hoagland:  
-So to defray this and to keep this investigation going in the face of some significant political opposition, and we won't mention that any further, but it's obvious that somebody doesn't want people to know this stuff. Requires an independent source of funds. Well, the simplest and most direct way of doing that is to basically let people pay the freight. If you think this is valuable, you know, buy a book, buy a video, make a gift to somebody, and let them in on what's going on. All right,
+So to defray this and to keep this investigation going in the face of some significant political opposition, and we won't mention that any further, but it's obvious that somebody doesn't want people to know this stuff. Requires an independent source of funds. Well, the simplest and most direct way of doing that is to basically let people pay the freight. If you think this is valuable, you know, buy a book, buy a video, make a gift to somebody, and let them in on what's going on.
 
 [01:57:27] Art Bell:  
-Let's.
+All right, let's-
 
 [01:57:28] Richard C. Hoagland:  
-If you don't think it's valuable, you won't support it. All right, let's. Simple,
+If you don't think it's valuable, you won't support it. It's that simple.
 
 [01:57:30] Art Bell:  
-Richard. Let's try this approach. If you're new to Richard C. Hoagland and all that's being said tonight, and you were to try to recommend a good starting point for somebody to order one of your books or tapes, what would you recommend they order?
+All right, let's- Richard. Let's try this approach. If you're new to Richard C. Hoagland and all that's being said tonight, and you were to try to recommend a good starting point for somebody to order one of your books or tapes, what would you recommend they order?
 
 [01:57:45] Richard C. Hoagland:  
 Well, if you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start it? 1983,

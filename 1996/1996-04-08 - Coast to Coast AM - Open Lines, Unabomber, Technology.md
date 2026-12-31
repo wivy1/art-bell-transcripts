@@ -154,7 +154,7 @@ Hi. A couple of things: earthquakes and the Unabomber.
 Yes.
 
 [00:35:14] Caller 3 (Pete):  
-Some. Sunday morning, about six in the morning, we had a couple of earthquakes. One was far off in the ocean, off of
+Sun- Easter Sunday morning, about six in the morning, we had a couple of earthquakes. One was far off in the ocean, off of
 
 [00:35:23] Art Bell:  
 Coos Bay.
@@ -1703,7 +1703,7 @@ Sure, if I can.
 All right, you can stay right there.
 
 [01:48:12] Art Bell:  
-Hey Art, remember the other night you asked something like, "What would you do if a spaceship landed and someone came out and said, 'Take us to your leader'? How would we respond? In other words, who would they be taken to?" Well, for me, I'd say it's your lucky day, guys. I was just out for a walk, and what can I help you with? I am the leader. However, I've had a little trouble keeping things together here on Earth. Could you help me out, Jerry in Hawaii? Oh, Jerry, it's people like you that are going to do us in. You're back on the air again. Hello.
+Hey Art, remember the other night you asked something like, "What would you do if a spaceship landed and someone came out and said, 'Take us to your leader'? How would we respond? In other words, who would they be taken to?" Well, for me, I'd say it's your lucky day, guys. I was just out for a walk, and what can I help you with? I am the leader. However, I've had a little trouble keeping things together here on Earth. Could you help me out? Jerry in Hawaii. Oh, Jerry, it's people like you that are going to do us in. You're back on the air again. Hello.
 
 [01:48:50] Caller 19:  
 Hey. What I was going to ask was, like I said, I listen to you when I go to work.
@@ -2652,7 +2652,7 @@ Well, people are not going to prove that it was just an accident. The weather wa
 Well, that's kind of what Louis Farrakhan says when he's asked about the burden of proof over the murder of Malcolm X. Now we know what
 
 [02:23:28] Art Bell:  
-In that case though. In that case, he's right. If you make an allegation of murder against Farrakhan or anybody else, the burden of proof is on the people making the allegation. For example, when the state makes an allegation, they are required through science, through investigative techniques, to go into court and, with a prosecutor, convince a jury that somebody is guilty. And so, sir, the burden of truth, truth, yeah, truth and proof remains squarely on your shoulders, and you offered up zip. West of the Rockies, you're on the air.
+Well, he's- in that case though, in that case, he's right. If you make an allegation of murder against Farrakhan or anybody else, the burden of proof is on the people making the allegation. For example, when the state makes an allegation, they are required through science, through investigative techniques, to go into court and, with a prosecutor, convince a jury that somebody is guilty. And so, sir, the burden of truth, truth, yeah, truth and proof remains squarely on your shoulders, and you offered up zip. West of the Rockies, you're on the air.
 
 [02:24:11] Caller 32 (Chris):  
 Hello.

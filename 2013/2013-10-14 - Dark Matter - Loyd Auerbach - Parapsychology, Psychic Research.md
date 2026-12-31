@@ -1729,7 +1729,7 @@ And that so you can-that's us affecting our own bodies. That's not somebody else
 So you actually can think yourself healthy or think yourself sick.
 
 [02:21:54] Loyd Auerbach:  
-Yeah, it's probably easier to think yourself sick than healthy.
+Yeah, it's probably easier to think yourself sick than healthy. 'Cause we-
 
 [02:21:57] Art Bell:  
 Why?
@@ -1891,7 +1891,13 @@ It's the big jump, and then figuring out what you're good at is the next step.
 All right, Ali in California, you're on the air with Professor Auerbach.
 
 [02:37:45] Caller 4 (Ali):  
-Hi, Art, major Roswells to you. I've been listening to you since I was 10 years old.
+Hi, Art, major Roswells to you.
+
+[02:37:49] Art Bell:  
+Thank you.
+
+[02:37:49] Caller 4 (Ali):  
+I've been listening to you since I was 10 years old.
 
 [02:37:51] Art Bell:  
 God.
@@ -2347,10 +2353,10 @@ Right.
 Every stage in theater has a ritual. We're working in the unimaginable, so we're already open. And as physical performers that you know do yoga, and we care for our body like instruments. We're already very intuitive because we're working in that realm. Whether you're painting or you're writing the script, and then you consider the script of Star Trek and are adopting that truth to our characters, and not everyone there was a crazy Trekkie fan. In fact, they really didn't want to cast that kind of personality. You know,
 
 [03:07:11] Art Bell:  
-All right, I'm going to almost have to call time on you here, hon. We don't have a lot of time.
+All right, well, I'm going to almost have to call time on you here, hon. We don't have a lot of time.
 
-[03:07:15] Caller 9 (Robin):  
-Okay, so there were times where three or four performers did see a female ghost way along in the back of the ride while they were doing renovation as a part of the hotel, and I do believe it was probably a recording. I myself, in between a show, was standing next to a fellow actor. I got a whiff under my nose. It smelled like a dog, and I glanced quickly and saw the outline and described the dog to her. And it was her dog that passed away that she grew up with. So I'm just curious, what components here I'm touching on? You know, that's participating in these experiences for us.
+[03:07:14] Caller 9 (Robin):  
+Okay. Okay, so there were times where three or four performers did see a female ghost way along in the back of the ride while they were doing renovation as a part of the hotel, and I do believe it was probably a recording. I myself, in between a show, was standing next to a fellow actor. I got a whiff under my nose. It smelled like a dog, and I glanced quickly and saw the outline and described the dog to her. And it was her dog that passed away that she grew up with. So I'm just curious, what components here I'm touching on? You know, that's participating in these experiences for us.
 
 [03:07:59] Art Bell:  
 Okay.

@@ -107,10 +107,10 @@ Oh yes.
 Sat in the laboratory for a long time. The Congress had stalled on the, you know, granting the money for NASA, and the money was stuck in Congress, and so they needed to find something. There was never any doubt that it was just an ordinary rock. There's not even any proof it came from Mars. If you do the mathematics on it, you'll find that the distance between Earth and Mars is incredibly great. Of course, but the closest they ever get would be the same as having. If you shrink the Earth and Mars down to the size of tomatoes, and Earth would be a four-inch tomato, and Mars would be a two-inch tomato, and you put them about a half a mile away from each other, that's the closest they ever get. Right. What's the probability of something hitting Mars hard enough to knock a piece over to Earth and not leave a dent on Mars?
 
 [00:15:11] Art Bell:  
-Well, there are astronomers who claim that they see impact points on Mars that would have been big enough to eject material from the surface of Mars out. And I don't, you know, I'm not a scientist, so I can't really substantiate that right now. But they claim that they see craters there that are big enough that would have ejected stuff out from the planet. So you know, I suppose it's possible.
+Well, there are astronomers who claim that they see impact points on Mars that would have been big enough to eject material from the surface of Mars out. And I don't, you know, I'm not a scientist, so I can't really substantiate that right now. But they claim that they see craters there that are big enough that would have ejected stuff out from the planet. So you know, I suppose it's possible that-
 
 [00:15:44] Kent Hovind:  
-Really seems to have a vendetta. Like it is one of its major purposes for existence is to try to prove or find evidence for the evolution theory.
+Really, NASA seems to have a vendetta. Like it is one of its major purposes for existence is to try to prove or find evidence for the evolution theory.
 
 [00:15:54] Art Bell:  
 Right.
@@ -218,7 +218,13 @@ Yeah. Well, the Bible says, you know, Eve is the mother of all living. So I gues
 All right, but still, my question stands: if there was concrete evidence of contact, how would you react? Would you react negatively? Would that shake your faith?
 
 [00:23:27] Kent Hovind:  
-Well, no. I would have to see some pretty good documentation. I would be in the skeptic category until there's some pretty good proof that it isn't indeed from here, i.e., demonic, what, satanic.
+Well, no. I would have to see some pretty good documentation. I would be in the skeptic category until there's some pretty good proof that it isn't indeed from here, i.e., demonic-
+
+[00:23:37] Art Bell:  
+What-
+
+[00:23:37] Kent Hovind:  
+Or satanic.
 
 [00:23:38] Art Bell:  
 Okay, but again, I come back to the question, and I hope I can get an answer. Would it shake your faith if it were absolutely proven to be so, or would you be able to accommodate that with your belief system?
@@ -551,7 +557,13 @@ If we convert this all to inches to make it easier, let's say Earth's orbit is 1
 Right.
 
 [00:50:07] Kent Hovind:  
-Talk to the star. The problem is there's over half a million, 526,000 minutes in one year. I told you to draw a triangle that is point A and B are 16 inches apart,
+Out to the star.
+
+[00:50:08] Art Bell:  
+Right.
+
+[00:50:08] Kent Hovind:  
+The problem is there's over half a million, 526,000 minutes in one year. I told you to draw a triangle that is point A and B are 16 inches apart,
 
 [00:50:21] Art Bell:  
 Right?
@@ -746,7 +758,7 @@ Okay, I understand. Here's another one for you. "Hi, Art. I beg to differ with y
 Okay, they discovered there was a wobble that was producing a light phenomena that was producing. As they looked at the star, it wasn't the Hubble either. It was a ground-based telescope, and it was a wobble that was producing this effect of a dark spot
 
 [01:00:18] Art Bell:  
-That they would say could only be accounted for by the presence of a mass of planet.
+That they would say could only be accounted for by the presence of a mass, a planet.
 
 [01:00:23] Kent Hovind:  
 Yeah, but then it was later discovered. No, sorry, that was a goof. It was not a planet. It was just a not a wobble in the star. It was a wobble in the telescope.
@@ -869,7 +881,7 @@ And since reptiles never stop growing, whereas mammals do, in the pre-flood worl
 Right.
 
 [01:06:08] Kent Hovind:  
-Still, like still excavating it.
+Still excavating it.
 
 [01:06:09] Art Bell:  
 Gigantosaurus or something.
@@ -1109,10 +1121,10 @@ Well, I mean, God didn't write the Bible; He wrote it through man, didn't He?
 Well, if I dictate a letter to my secretary and she types it out, it's my thoughts, it's my words. She just what was his typist?
 
 [01:17:01] Caller 1 (Matthew):  
-So you believe that man would be capable of almost understanding God's ideas?
+So you believe that man would be capable of almost understanding God's ideas, then?
 
 [01:17:06] Kent Hovind:  
-Then no, no. I think even some of the Bible says many of the prophets after they had written what they had written, they said, "God, what does this mean?" They didn't even understand it Daniel the last few chapters. You know, Daniel said, "God, what does this mean?" Daniel, God said, "Don't worry about it, Daniel. Not for you."
+No, no. I think even some of the Bible says many of the prophets after they had written what they had written, they said, "God, what does this mean?" They didn't even understand it Daniel the last few chapters. You know, Daniel said, "God, what does this mean?" Daniel, God said, "Don't worry about it, Daniel. Not for you."
 
 [01:17:21] Caller 1 (Matthew):  
 All right, have a good evening.

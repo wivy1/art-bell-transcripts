@@ -23,7 +23,13 @@ Well, Matt, if you and I can sit here and come to these conclusions, then surely
 Well, I think. Well, first of all, we have to be clear that that Dick Cheney is, for all intents and purposes, the president. And Dick Cheney is fully aware of this. He was talking about it, and that's not to say that Bush isn't. But you know, just to be completely real with everybody, Cheney was talking about this back in the late '90s when he was with Halliburton. The biggest piece of evidence, I think, I mean, besides the entire war in Iraq, is that the Department of Homeland Security just gave Kellogg Brown and Root four hundred million dollar contract to build massive new detention camps, quote for an emergency influx of immigrants. Now, why are they expecting an emergency influx of immigrants? It's because Mexico is a major oil producer. Their oil production has dropped by 7% in the last year, which is huge. Their entire government and security, everything, is dependent on revenues from oil. So, as their oil production crashes, their ability to maintain order is going to fall apart, and there will be an emergency influx of immigrants.
 
 [00:06:26] Art Bell:  
-My God, 7%. Now, Mexico has declined 7%.
+My God.
+
+[00:06:26] Matt Savinar:  
+So-
+
+[00:06:27] Art Bell:  
+7%. Now, Mexico has declined 7%?
 
 [00:06:30] Matt Savinar:  
 I've just got the story; it's on my breaking news page today, linked up at the top. PEMEX, which is their national oil company, has seen its production drop 6.6% since this time last year.
@@ -80,13 +86,25 @@ It's a theory that there's just this big a center of oil in the center of the ea
 Well, but let's clear it up, though. I mean, most reasonable. I've talked to a number of scientists, and I haven't found one yet in the oil field who thinks that there's a giant renewable nugget of oil in the center of the earth that will continue to fill the wells. I haven't talked to one, not one, real scientist who believes that.
 
 [00:09:42] Matt Savinar:  
-Art, if we had a trial today, abiotic oil versus peak oil. I could have a thousand geologists, independent from the oil companies, testify about peak oil.
+Art, if we had a trial today, abiotic oil versus peak oil. I could have a thousand geologists, independent from the oil companies-
+
+[00:09:50] Art Bell:  
+I know.
+
+[00:09:51] Matt Savinar:  
+Testify about peak oil.
 
 [00:09:53] Art Bell:  
-I know. I just want to make it clear to the audience so they understand the gravity of what we're talking about.
+I know.
+
+[00:09:53] Matt Savinar:  
+So- There's only one-
+
+[00:09:54] Art Bell:  
+I just want to make it clear to the audience so they understand the gravity of what we're talking about.
 
 [00:09:57] Matt Savinar:  
-There is only one person on this planet who is advocating abiotic oil, and that's Jerome Corsi. He may be an expert in other areas, in geopolitics or whatever. I don't know, but he has-he's not, to my knowledge, ever had to put food on his family's table by finding and discovering oil. And he's the only person I can find who is advocating-only prominent person who is advocating abiotic oil.
+There- There's only one person on this planet who is advocating abiotic oil, and that's Jerome Corsi. He may be an expert in other areas, in geopolitics or whatever. I don't know, but he has-he's not, to my knowledge, ever had to put food on his family's table by finding and discovering oil. And he's the only person I can find who is advocating-only prominent person who is advocating abiotic oil.
 
 [00:10:22] Art Bell:  
 All right, let's leave that one alone. I think it's just fantasy. But getting beyond that, let's move to another one. There's two more things we can talk about. One is how many giant undiscovered oil fields do you think remain in the world?

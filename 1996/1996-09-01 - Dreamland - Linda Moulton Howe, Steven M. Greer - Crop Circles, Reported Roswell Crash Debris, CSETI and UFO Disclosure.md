@@ -140,13 +140,13 @@ Yes, you can see that the heads of the wheat have been pushed over, and that the
 Could you compare what you're seeing in the color tape to the Steve Alexander and the two German students' videotapes of several years back?
 
 [00:10:30] Colin Andrews (recording):  
-Yes, they look very, very similar, very similar. The spheres that we see here on this film look much, much more like the Steven Alexander film, but they're not pulsating. These, I would say, they're probably self illuminated. They do have a certain shrewness brilliance to them that would certainly give me the impression that they are self illuminated.
+Yes, they look very, very similar, very similar. The spheres that we see here on this film look much, much more like the Steven Alexander film, but they're not pulsating. These, I would say, they're probably self illuminated. They do have a certain shrillness, brilliance to them that would certainly give me the impression that they are self illuminated.
 
 [00:10:55] Linda Moulton Howe (recording):  
-But not bright lights.
+Mm-hmm. But not bright lights. They're not-
 
-[00:10:57] Colin Andrews (recording):  
-They're not. No, they're not bright lights. They're absolutely not. They're, I would say, well, they're very. You can look at them very easily. They're not causing any flare on the camera at all.
+[00:10:58] Colin Andrews (recording):  
+No, they're not bright lights. They're absolutely not. They're, I would say, well, they're very. You can look at them very easily. They're not causing any flare on the camera at all.
 
 [00:11:09] Colin Andrews (recording):  
 But they're extremely clear, and I would guess that they're probably within about 150 feet of the camera itself. So, this is the best, the clearest material we've, I think, yet seen of these spheres, if they are real.
@@ -455,7 +455,25 @@ Sure.
 There have been restrictions, I understand, in certain aspects of how we can look into space, where we're looking into space, and how far we can go into space. Now, taken from a purely anthropocentric perspective, one in charge of such projects could say, "Oh well, you know, these lifeforms are very friendly to us." But I believe what's actually going on is that they view us as being still a bit immature because of our history of extraordinary genocidal violence. I mean, you look at this; we've killed almost 200 million people in this century alone. The warfare, and so that there is a sense that they perhaps do not believe that we're at that state of maturity that we may wish that we were in. And so I think there have been mis-you know-wars are made out of miscommunications and people misinterpreting the motives of various sides. And what CSETI has mapped out through our CE5 initiative is to go to people and say, "Look, we don't really know fully why they're here, but let's go out there and try to establish bilateral and eventually multilateral communication with these life forms without prejudice and without any assumptions about whether they're here for whatever reasons." I think people get way too speculative on this, but I think, on balance, I have a very hard time being convinced that they're here for an overtly hostile purpose, a la Independence Day and this terrible show that's coming up called Dark Skies that you referred to earlier. But my point here is that we have to be very careful when you're dealing with something here that's not science fiction, but something that's real. That we not go off half-cocked making all kinds of wild assumptions and conclusions. And it's my opinion that if we gave this a chance, a sort of a rational but somewhat visionary chance at trying to communicate with these life forms, that we would find that indeed there was some common ground, and that we do not need to get either worked up into fear or any kind of conflict-oriented mode. I'm afraid, however, that there have been a lot of misunderstandings that have happened in the past.
 
 [00:52:36] Art Bell:  
-All right, let me ask you about this. We've had several Mars probes, as have the Russians, that have come to suspicious, untimely ends. Yes, we are going to launch more Mars probes. Are you suspicious these probes were destroyed?
+All right, let me ask you about this. We've had several Mars probes, as have the Russians,
+
+[00:52:41] Steven M. Greer:  
+Yeah.
+
+[00:52:41] Art Bell:  
+that have come to suspicious, untimely ends.
+
+[00:52:45] Steven M. Greer:  
+Yes.
+
+[00:52:46] Art Bell:  
+We are going to launch more Mars probes.
+
+[00:52:49] Steven M. Greer:  
+Right.
+
+[00:52:49] Art Bell:  
+Are you suspicious these probes were destroyed?
 
 [00:52:54] Steven M. Greer:  
 Well, there are certainly people I'm working with here and in the Soviet Union who feel that. I don't personally have any direct evidence that that's the case. I could see the theoretical case why that would be the case. You have to understand that if we are viewed, I mean, if you came to our planet from somewhere outside our solar system and saw. 200 million people being killed by the likes of Stalin and Hitler and Saddam Hussein, et cetera, and so on. And also saw that the United States and the Soviet Union had 40,000 nuclear warheads aimed at each other in a stated policy of mutually assured destruction, where if one launched, everyone would launch everything they had, which would destroy the planet. You could be excused a little bit from viewing us as somewhat of a violent race whose technologies have evolved faster than our consciousness or our spirituality or our maturity has evolved. And so I think that that can explain some of the things that people have been concerned about.
@@ -467,10 +485,10 @@ Well, then, what makes you think we're ready? Look, if something came down, if i
 I think that'd be very protected, by the way.
 
 [00:54:05] Art Bell:  
-Well, yeah, right. If it came down, I am convinced, Doctor, that those religious people out there, for example, who think that all of this sort of thing represents the work of the devil, would fill these little guys full of so much lead so quickly that they would land. I mean, I just-
+Well, yeah, right. If it came down, I am convinced, Doctor, that those religious people out there, for example, who think that all of this sort of thing represents the work of the devil, would fill these little guys full of so much lead so quickly that they would land. I mean, I just know.
 
-[00:54:30] Steven M. Greer:  
-No, the problem is you're always going to have your lunatic fringe. You have to remember that 5% of Americans do not believe we went to the moon.
+[00:54:29] Steven M. Greer:  
+Well, Art, you know, the problem is you're always going to have your lunatic fringe. You have to remember that 5% of Americans do not believe we went to the moon.
 
 [00:54:36] Art Bell:  
 I know.

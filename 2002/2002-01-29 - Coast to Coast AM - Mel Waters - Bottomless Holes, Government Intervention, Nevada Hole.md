@@ -1028,7 +1028,13 @@ Well,
 Was the idea?
 
 [00:57:00] Mel Waters:  
-Now, now here's the thing. Here I said, well, did you call the dog back to you? And you know did it come back to you? He said it looked like it was hunting with somebody else. That's what he said.
+Now, now here's the thing. Here I said, well, did you call the dog back to you?
+
+[00:57:05] Art Bell:  
+Mm-hmm.
+
+[00:57:05] Mel Waters:  
+And you know did it come back to you? He said it looked like it was hunting with somebody else. That's what he said.
 
 [00:57:13] Art Bell:  
 At least it was happy.
@@ -2738,7 +2744,7 @@ That's right. You told me. Okay.
 And so it was. It was one of you know it's probably Richard Hoagland saying one of those synchronous moments there where oh you know I mean I'm talking to this guy and he's talking to Mel Waters and the truck and he and then I hear myself and then and it's like hey I mean so it was just too much and so I had to get in touch with you
 
 [01:58:19] Art Bell:  
-Okay. Well, again, what did these locals, what was the lore that they told you about the hole? What did-
+Okay. Well, again, what did these locals, what was the lore that they told you about the hole? What did they-
 
 [01:58:26] Mel Waters:  
 Well, again, one of the older Basque men that I talked to and this was practically as I was heading out of town and told me that was a very to him he felt it was a very spiritual place but he knew that the thing from his youth that it was there exactly the way it is and he was in his late 80s, so I'm assuming he's known it for 70 years. So he's known it at least from the '30s, and from what he tells me, it's been there as long as the Basque had been in that part of the country, and that goes well into the 1800s. It has existed like that. To be honest, the Native Americans that I talked to were aware of it, but they did not want to deal with it. They did not want to oh interact with it. Is that a good word? That's a word. All they would do is pick some of the various plants that I needed that were in the general vicinity of it because I wanted very specific ones that I had recommended and they knew of them.

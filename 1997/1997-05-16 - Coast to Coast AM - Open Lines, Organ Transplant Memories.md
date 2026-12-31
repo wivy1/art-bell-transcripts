@@ -1213,13 +1213,13 @@ Many different kinds of things. I have two comments about the heart and lung tra
 And your impressions were?
 
 [01:16:05] Caller 16 (Rebecca):  
-Well, I thought it was very well done, and they were objective about it. My the points that I want to make are metaphysical, more than physical.
+Well, I thought it was very well done, and they were objective about it. The points that I want to make are metaphysical, more than physical.
 
 [01:16:16] Art Bell:  
 That's fine.
 
 [01:16:17] Caller 16 (Rebecca):  
-That is, if the soul has to leave the body in order for the body to die, wouldn't it remain if a major part of that body was still alive, especially major organs like the heart and lungs?
+And that is, if the soul has to leave the body in order for the body to die, wouldn't it remain if a major part of that body was still alive, especially major organs like the heart and lungs?
 
 [01:16:31] Art Bell:  
 Well, that's of course the horrific question you would ask, but and and I'm asking it. I don't know. I don't have that answer. But if so, then we have a teenage boy trapped inside a 57-year-old woman.
@@ -1639,13 +1639,13 @@ Wow. Well, if anyone has experienced that out of body, or something that they co
 Beats the hell out of me, Randy. I've never done it. But we'll ask the audience. All right.
 
 [01:35:52] Caller 20 (Randy):  
-Thank you. And I didn't mean to give that fake name up front, but I just
+Thank you. And I didn't mean to give that fake name up front, but I just-
 
 [01:35:56] Art Bell:  
-No, it's
+No, it's cool.
 
 [01:35:57] Caller 20 (Randy):  
-Cool. Okay.
+Okay.
 
 [01:35:58] Art Bell:  
 All right. Thank you very much. Hey, listen, one one quick thing.
@@ -2119,7 +2119,7 @@ Right.
 And it took a little bit of a bend, and then it stopped. And when it stopped, the trailing intense bright white light, it was like it caught up to the initial object and collected into a bright white. And I thought, well, it's a shooting star, but it stopped.
 
 [02:04:28] Art Bell:  
-No shooting star.
+No, shoot- no.
 
 [02:04:28] Caller 26 (John):  
 Then I looked closer, and it had red, green, and blue lights in a triangular shape, and I thought, well, it's a twinkling star. But the longer that I drove, I was about 40 miles west of Nashville. How I drove, I got closer to it.
@@ -2434,13 +2434,19 @@ These people were gonna at the hearings of the partial birth abortion.
 And the five-and-a-half-year-old was going to testify to say what?
 
 [02:19:55] Caller 28:  
-Well, she wasn't allowed in. Barbara Boxer had fixed it in such a way they said, " Well, no, sir.”
+Well, she wasn't allowed in. Barbara Boxer had fixed it in such a way they said, "Well-"
+
+[02:20:00] Art Bell:  
+Well, no-
+
+[02:20:01] Caller 28:  
+The girl-
 
 [02:20:02] Art Bell:  
-Hello,
+Sir? Hello? Hello?
 
 [02:20:02] Caller 28:  
-Hello.
+Yeah?
 
 [02:20:03] Art Bell:  
 What was she going to say?
@@ -2715,13 +2721,25 @@ Somebody who worships idols?
 What's an idol?
 
 [02:30:01] Art Bell:  
-Oh, don't you remember idols? Don't you remember when Moses was up there getting the tablets, and they were down there worshiping the gold idols?
+Oh, don't you remember idols? Don't you remember-
+
+[02:30:03] Caller 30 (Ten):  
+A statue?
+
+[02:30:03] Art Bell:  
+When Moses was up there getting the tablets, and they were down there worshiping the golden idols?
+
+[02:30:07] Caller 30 (Ten):  
+Building the golden calf?
+
+[02:30:08] Art Bell:  
+Yeah.
 
 [02:30:09] Caller 30 (Ten):  
-Yeah. Could be,
+Um, could be. Uh-huh.
 
-[02:30:12] Art Bell:  
-Huh. So, do you worship a golden calf?
+[02:30:13] Art Bell:  
+So, do you worship a golden calf?
 
 [02:30:15] Caller 30 (Ten):  
 Nope.

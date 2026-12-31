@@ -278,7 +278,7 @@ Yes, sir.
 And I was on the operating table, and they say my heart stopped. I left my body. I come out through the back of my body, and I was above the operating table, and I could see the doctors working, and I could see the nurses, and I kept going up, and I went up through the ceiling, and I started going up above it, and the hospital started getting smaller and smaller, and I went up further in the sky, and the state started getting smaller and smaller, and pretty soon I could see the continent getting smaller.
 
 [00:36:48] Art Bell:  
-May I ask you a question? Were you fully conscious during this experience? In other words, were you saying to yourself, "My God, I probably just died, and I'm rising above the hospital, and here I am rising now above the earth." I mean, were you thinking those things as it was?
+May I ask you a question? Were you fully conscious during this experience? In other words, were you saying to yourself, "My God, I probably just died, and I'm rising above the hospital, and here I am rising now above the earth." I mean, were you thinking those things as it was occurring?
 
 [00:37:04] Caller 7:  
 Yes, sir. In fact, I was kind of scared at first, and then I could look at my body, and I had multicolored, like electrical charges all over me, and as I was floating, going up, I had a knowledge of everything. It seemed like I had some kind of a universal knowledge of everything, of creation, of electromagnetic - of anything that I could think of, I had an answer for.
@@ -373,16 +373,16 @@ That's right.
 All right, that's a radio frequency. That's so far above sound. That's a radio frequency. 20 hertz is extremely low. 20 hertz is not all that far from the Schumann resonance frequency. Just down below that, right?
 
 [00:52:13] Freddy Silva:  
-Exactly. And it's a very short wave. But it - the trick is when you actually couple atmospheric pressure with that wave, that's what creates the heating that takes place inside the stems, which is why in a genuine circles the plants are charred on the outside and also the liquids being expelled from the plant, and we can tell that from the little blowholes that appear in the nodes of the plants, where the water literally, when it's actually boiled, just like when you make -
+Exactly. And it's a very short wave. But it - the trick is when you actually couple atmospheric pressure with that wave, that's what creates the heating that takes place inside the stems, which is why in a genuine circles the plants are charred on the outside and also the liquids being expelled from the plant, and we can tell that from the little blowholes that appear in the nodes of the plants, where the water literally, when it's actually boiled, just like when you're making a cup of tea -
 
 [00:52:40] Art Bell:  
-Explodes.
+Explodes. Yeah, it virtually explodes,
 
-[00:52:41] Freddy Silva:  
-Yeah, it virtually explodes.
+[00:52:42] Freddy Silva:  
+Yeah, it expands.
 
 [00:52:43] Art Bell:  
-Right?
+Right? Yeah.
 
 [00:52:44] Freddy Silva:  
 Yeah, it expands, and it has to look for the weakest part of the plant, which is the node, and it blows a hole, just like in the film Alien, and the water comes out. And it also accounts for the fact that many of the farmers who see the crop circles at say at 5:30 in the morning in their fields, they report steam coming out of them, columns of steam coming out of the circles, and of course, infrasound at that range actually is able to create an atomization of the water molecule, so it will create steam.

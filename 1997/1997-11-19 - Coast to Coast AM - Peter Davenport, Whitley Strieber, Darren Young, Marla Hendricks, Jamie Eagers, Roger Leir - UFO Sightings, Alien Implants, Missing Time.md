@@ -1766,7 +1766,19 @@ Now I've seen these when they were relatively new, and when they're relatively n
 I think the light bulb just went on. Let me guess. I'm just going to guess. Could it be that they are taking that little scoop to be part of the mixture that they put together to coat their implant with?
 
 [02:41:41] Dr. Roger Leir:  
-I think you're right on, and when I give you this other little part of the puzzle, you'll have. Get ready for this. This is amazing. You'll be amazed. Today we've done seven cases, and in two of the cases that we did, we chose individuals who had something on the skin, a scoop mark. And adjacent to this or below it was a little round, grayish-white ball. Now, I sent the material out and had analysis done of the soft tissue, including the scoop mark. And I went to several different laboratories. All the tests are blinded; no one knows what they're getting or what it is. I just say tissue adjacent to foreign body.
+I think you're right on, and when I-
+
+[02:41:43] Whitley Strieber:  
+Absolutely.
+
+[02:41:43] Dr. Roger Leir:  
+Give you this other little part of the puzzle, you'll have-
+
+[02:41:46] Whitley Strieber:  
+Get ready for this. This is amazing.
+
+[02:41:48] Dr. Roger Leir:  
+You'll be amazed. To date we've done seven cases, and in two of the cases that we did, we chose individuals who had something on the skin, a scoop mark. And adjacent to this or below it was a little round, grayish-white ball. Now, I sent the material out and had analysis done of the soft tissue, including the scoop mark. And I went to several different laboratories. All the tests are blinded; no one knows what they're getting or what it is. I just say tissue adjacent to foreign body.
 
 [02:42:30] Art Bell:  
 Yes, sir.
@@ -2057,7 +2069,19 @@ Let me make this real quick. Last year, pretty close to this time, early Decembe
 Mm-hmm.
 
 [03:14:00] Caller 1:  
-Um, feeling no pain, just sitting around, just on an average night, and the strangest thing happened. I had just previously, about three weeks before, picked up a reel-to-reel tape recorder. Never ran through it, figured out how it worked and everything like that. But I had gone to various garage sales and picked up a bunch of old eight-track tapes because I figured the tape was about the size that would be close. So, in patching together all this tape work, I had two 10-inch reels, blank both sides out, and had an argument with the girl I was living with at the time as do you love this machine more than me kind of thing. Well, the oddest thing is I finally figured out how the controls worked, the simul sync and everything like that. Yes. Recorded a couple of songs, and late one night before I had even plugged it into the back of a quad receiver, I half jokingly sitting on a couch when she said, "Well, you're going to crash tonight or what?" I said, "Yeah, give me a minute." I set it to blank the tape out, and there's a little arm that you kick up to kick the motor and drive. Yes. And she yelled at me again and I just went off to bed. Was the next morning she said, you know, I know you got back up, you got off the couch and I heard you playing with your blankety blanket reel too. I said, no, I never touched it. Argued for about three days. Make long story short, about three and a half weeks later, after I blanked out the rest of the tape, flipped over a 10-inch reel, I came across these three sounds. And in reference to the internet message that I sent to you, did you? I have no idea where they came from. I thought at first maybe something was not hooked up.
+Um, feeling no pain, just sitting around, just on an average night, and the strangest thing happened. I had just previously, about three weeks before, picked up a reel-to-reel tape recorder. Never ran through it, figured out how it worked and everything like that. But I had gone to various garage sales and picked up a bunch of old eight-track tapes because I figured the tape was about the size that would be close. So, in patching together all this tape work, I had two 10-inch reels, blank both sides out, and had an argument with the girl I was living with at the time as do you love this machine more than me kind of thing. Well, the oddest thing is I finally figured out how the controls worked, the simul sync and everything like that.
+
+[03:14:43] Art Bell:  
+Yes.
+
+[03:14:43] Caller 1:  
+Recorded a couple of songs, and late one night before I had even plugged it into the back of a quad receiver, I half jokingly sitting on a couch when she said, "Well, you're going to crash tonight or what?" I said, "Yeah, give me a minute." I set it to blank the tape out, and there's a little arm that you kick up to kick the motor and drive.
+
+[03:15:02] Art Bell:  
+Yes.
+
+[03:15:02] Caller 1:  
+And she yelled at me again and I just went off to bed. Was the next morning she said, you know, I know you got back up, you got off the couch and I heard you playing with your blankety-blank reel too. I said, no, I never touched it. Argued for about three days. Make long story short, about three and a half weeks later, after I blanked out the rest of the tape, flipped over a 10-inch reel, I came across these three sounds. And in reference to the internet message that I sent to you, did you? I have no idea where they came from. I thought at first maybe something was not hooked up.
 
 [03:15:32] Art Bell:  
 Well, you might be surprised, caller, to know that your story is not unusual, and there are many, many people who have recorded things on electromagnetic tape that simply can't be accounted for. It's an into the realm of video, of course.

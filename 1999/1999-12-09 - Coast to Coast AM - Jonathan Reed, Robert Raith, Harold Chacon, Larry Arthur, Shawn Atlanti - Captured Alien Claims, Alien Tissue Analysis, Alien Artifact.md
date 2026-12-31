@@ -245,10 +245,10 @@ What?
 A weather balloon.
 
 [00:40:32] Art Bell:  
-You in the Air Force?
+Are you in the Air Force?
 
 [00:40:34] Caller 3:  
-No, sir. I was a soldier.
+No, sir. I was a soldier. I was in-
 
 [00:40:35] Art Bell:  
 Well, then you ought to be in the Air Force. Public relations.
@@ -1900,7 +1900,13 @@ So you've got a lot of photographs I don't even have yet.
 No, no, nine tenths of it came out. I don't still have them. A lot of that photographic evidence
 
 [02:24:14] Art Bell:  
-Was stolen from your house.
+Was stolen.
+
+[02:24:15] Jonathan Reed:  
+was stolen.
+
+[02:24:16] Art Bell:  
+From your house.
 
 [02:24:17] Jonathan Reed:  
 From my house, from when I gave it to some people to do some research, who I was told was some MUFON people, but they turned out not to be.
@@ -2053,7 +2059,13 @@ So I grabbed it. I went over to the hillside. I tried to dig out some rocks. I d
 Got you.
 
 [02:30:13] Jonathan Reed:  
-Up in the hillsides, right up to the snowline. And at that point, I couldn't do anything with it. And I thought, okay, well I'll drag it back down the path, you know, or carry it halfway down the path till I can find a place to put it. So I started walking. Well, all of a sudden I ended up at my car.
+Up in the hillsides,
+
+[02:30:14] Art Bell:  
+Right.
+
+[02:30:14] Jonathan Reed:  
+right up to the snowline. And at that point, I couldn't do anything with it. And I thought, okay, well I'll drag it back down the path, you know, or carry it halfway down the path till I can find a place to put it. So I started walking. Well, all of a sudden I ended up at my car.
 
 [02:30:33] Art Bell:  
 So you were back at your car. All right, doctor, hold it right there. We're at the bottom of the hour. Doctor Jonathan Reed and Robert Raith are my guests. I'm Art Bell. We'll be back. Every
@@ -3343,7 +3355,7 @@ Yes, he's a shell of a man.
 Gary's anything but all right. Gary is a mess.
 
 [03:27:28] Caller 8:  
-Oh man.
+Oh man. Well, I'm sorry to hear that.
 
 [03:27:30] Robert Raith:  
 He's been put through the most rigorous psychological hell you could imagine.

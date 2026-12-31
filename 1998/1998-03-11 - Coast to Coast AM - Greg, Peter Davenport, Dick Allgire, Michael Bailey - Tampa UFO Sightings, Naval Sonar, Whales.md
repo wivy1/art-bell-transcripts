@@ -236,7 +236,19 @@ Well, it was nevertheless a mystery. I mean, here you've got a Black Hawk helico
 That is my opinion too. I am still intrigued by the photo. I'm still intrigued by the fact that a number of military personnel were recruited to fly 150 miles out to sea, not in one but in three helicopters. By any measure, that's an unusual circumstance from my vantage point. But we'll put some more information out there, and we'll let the reader or the listeners take a look at it and make up their own minds.
 
 [00:25:16] Art Bell:  
-All right, good, good. What else seems to be going now? There's a gigantic flap going on down in Florida, just absolutely gigantic, and it's an interesting one too. All right, tell us, update us on Florida down in the Tampa area, what the heck went on? What is going on?
+All right, good, good. What else seems to be going... Now, there's a gigantic flap going on down in Florida.
+
+[00:25:23] Peter Davenport:  
+Yeah.
+
+[00:25:23] Art Bell:  
+Just absolutely gigantic, and...
+
+[00:25:25] Peter Davenport:  
+It's an interesting one too.
+
+[00:25:27] Art Bell:  
+All right, tell us, update us on Florida down in the Tampa area, what the heck went on? What is going on?
 
 [00:25:33] Peter Davenport:  
 Yeah, to give our listeners a little rundown on how it all started. Saturday night, our hotline in Seattle started lighting up from multiple points in the southern half of the Florida peninsula, from Lake Okeechobee, that big lake down in the southern tip, from Tampa, from Fort Myers, from Sarasota, from Winter Park, from Valrico, from Vero Beach, and so on and so forth. Callers from all over the state, from the east coast to the west coast, and they were all describing essentially the same thing: namely, two incredibly bizarre-looking lights, intensely bright. Some people described them as diamonds. They were so bizarre in their appearance, surrounded by big halos of condensation or some kind of something that made the lights a little bit indistinct or soft. They described them. Well, we took calls for about 24 hours. In fact, we're still taking calls on that one. Some of the eyewitnesses had them going to the southwest. Some had them coming from the southeast. Some people said they were distinctly going to the northwest. Our initial impression was that the state of Florida had been covered by a couple of very anomalous objects. We had no idea what they were at the time. Well, it was not until just yesterday afternoon.
@@ -1045,8 +1057,8 @@ You're aware, I'm sure, of the Pfiesteria problem coming out of the North Caroli
 [01:27:19] Michael Bailey:  
 Yes, indeed, and that Pfiesteria, which is of course pig offal, is also thought to cause red tides and dolphin deaths and fish dead fish die-offs along that coastline.
 
-[01:27:30] Art Bell:  
-Is it? You talk to me about Navy divers and SEALs with permanent damage from this. Now, when you do talk to authorities, I don't even know if they private don't even talk to you. But do you present them with this kind of information? Say, look, if this can happen to humans and it can do this to human brains, then why is it not reasonable to assume that this kind of sonic blasting is going to affect and damage or hurt whales?
+[01:27:29] Art Bell:  
+Mm-hmm. Is it? You talk to me about Navy divers and SEALs with permanent damage from this. Now, when you do talk to authorities, I don't even know if they... They probably don't even talk to you. But do you present them with this kind of information? Say, look, if this can happen to humans and it can do this to human brains, then why is it not reasonable to assume that this kind of sonic blasting is going to affect and damage or hurt whales?
 
 [01:28:02] Michael Bailey:  
 That's a very good question, Art. Why is it that people within authority don't listen to what seems to be common sense for everyone else?

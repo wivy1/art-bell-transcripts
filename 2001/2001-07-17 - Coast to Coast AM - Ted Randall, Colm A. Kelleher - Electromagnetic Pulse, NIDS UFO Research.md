@@ -374,13 +374,19 @@ Really?
 Really, and if you know, I mean, all of the you know, at first I mean we didn't know what to think. I mean, what do you think? I mean, you hear all these stories. I mean, you know, and I'm sitting back trying to piece it all together. So one afternoon, my son David and Matt, who are with me right here now, we took a ride out there. We just wanted to see what it would look like. I took a camera with me because there's a bunch of old army barracks-looking buildings, and they have an incubator going with supposedly with some businesses. And there are some businesses located out there that are on that property or adjacent to the property. And on the way out, there's a lot of hills. It's a very picturesque area. It would remind you of some pictures you might see of the countryside in Germany. I mean, it's really beautiful out through there. All of a sudden, here's the nose of a C-130 pop up over the top of a hill with its nose up in the air. And I turned to David. I said, "That thing just took off from someplace." I said, "Either that, or they were really low to the ground." Well, Fort Campbell, Kentucky, is not too far away from there, and we've been told that Fort Campbell will fly airplanes and helicopters to do maneuvers, you know, and turn around and come back. But there was just something really odd about this. When I saw it, it just looked to me as if it had just taken off. It had all the characteristics of an airplane taking off, you know,
 
 [00:28:01] Art Bell:  
-Sure, and climbing in power.
+Sure.
+
+[00:28:02] Ted Randall:  
+And-
+
+[00:28:02] Art Bell:  
+Climbing in power.
 
 [00:28:03] Ted Randall:  
-Right, and I mentioned that I mentioned it to the lady that's ahead of our Chamber of Commerce, and she said, "Well, as far as I know," she says, "there's no airstrip out there." So we drove all over looking. We couldn't see a thing that resembled an airstrip. We had heard rumors that there was one, but we never, you know. So when we put this up on the website, I've had several gentlemen that my son Matt had found some satellite photos of the place, and we put the satellite photos up, and I've gotten email back with arrows on it showing a 7,000-foot- what they're considering or saying is a runway that-
+Right, and I mentioned that I mentioned it to the lady that's ahead of our Chamber of Commerce, and she said, "Well, as far as I know," she says, "there's no airstrip out there." So we drove all over looking. We couldn't see a thing that resembled an airstrip. We had heard rumors that there was one, but we never, you know. So when we put this up on the website, I've had several gentlemen that my son Matt had found some satellite photos of the place, and we put the satellite photos up, and I've gotten email back with arrows on it showing a 7,000-foot- what they're considering or saying is a runway.
 
 [00:28:41] Art Bell:  
-Would do it.
+That would do it.
 
 [00:28:42] Ted Randall:  
 And they're saying there's several people. I mean, not just one. I mean, dozens of people sending email have said that there's a runway.

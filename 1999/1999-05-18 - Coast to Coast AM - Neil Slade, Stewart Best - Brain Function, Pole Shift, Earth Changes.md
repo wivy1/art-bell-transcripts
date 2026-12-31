@@ -934,7 +934,13 @@ For the first time, I understand this.
 And then air from the outer space comes down because it's super cold, and you have instant freeze of anything that happened to be there that would-
 
 [00:51:58] Art Bell:  
-I take it you mean actually upper atmosphere, the very thinner, very cold upper atmosphere.
+I take it you mean actually upper atmosphere,
+
+[00:52:01] Stewart Best:  
+Yes.
+
+[00:52:01] Art Bell:  
+The very thinner, very cold upper atmosphere.
 
 [00:52:04] Stewart Best:  
 Yes.
@@ -1687,13 +1693,13 @@ Well, I just want to thank you, sir, for having Stewart on tonight.
 Sure.
 
 [01:48:53] Caller 1 (Jim):  
-This is such an important message for the world and for our nation. I myself too am a Christian. I've been a missionary overseas for quite some time. I'm back in the States now, but it's appalling to me what's happening in America now. It's shocking to everyone, of course. But we must realize we're in troublous times, and I'm sure Stewart would agree with me too. As the dear book talks about, Satan himself has been cast down to this earth along with a third of the angels, which rebelled against God and His plan. So there's, I mean, we've got our cards stacked against us. We've got all hell breaking loose here. That's what, of course-
+This is such an important message for the world and for our nation. I myself too am a Christian. I've been a missionary overseas for quite some time. I'm back in the States now, but it's appalling to me what's happening in America now. It's shocking to everyone, of course. But we must realize we're in troublous times, and I'm sure Stewart would agree with me too. As the dear book talks about, Satan himself has been cast down to this earth along with a third of the angels, which rebelled against God and His plan. So there's, I mean, we've got our cards stacked against us. We've got all hell breaking loose here.
 
 [01:49:38] Art Bell:  
-All hell breaking loose.
+That's why we've got all hell breaking loose.
 
-[01:49:40] Caller 1 (Jim):  
-Satan's plan is to destroy God's creation, and the plan that he had. But of course, he will fail in the end. We just have to keep going.
+[01:49:38] Caller 1 (Jim):  
+And, of course, Satan's plan is to destroy God's creation, and the plan that he had. But of course, he will fail in the end. We just have to keep going.
 
 [01:49:49] Art Bell:  
 Not before a bunch of us go sailing off. All right, sir. Thank you very much. I take it you agree with that, certainly.
@@ -2893,7 +2899,7 @@ Hi. If that last caller wants to know about the giants, it's in Genesis 6, so sh
 All right.
 
 [02:54:11] Caller 10:  
-Anyway, a quick thing about the earthquakes and something about Jerusalem, if I may. I was poking around today, and I was reading some wire stories, and I went back to May 7th of, obviously, of this month. In the last 11 days, I came up with just out of news stories, I came up with 15 quakes of 6 or over. Now, when I went to a site, it was a geological site, and had the whole month- had all the earthquakes listed for the whole month. I counted 25 of 6 or better in the last 11 days with two 7s.
+That'll clear- Anyway, a quick thing about the earthquakes and something about Jerusalem, if I may. I was poking around today, and I was reading some wire stories, and I went back to May 7th of, obviously, of this month. In the last 11 days, I came up with just out of news stories, I came up with 15 quakes of 6 or over. Now, when I went to a site, it was a geological site, and had the whole month- had all the earthquakes listed for the whole month. I counted 25 of 6 or better in the last 11 days with two 7s.
 
 [02:54:46] Art Bell:  
 I know, and if you really want something that'll freak you out, unbelievable. Go take a look at what's occurring at Mammoth.

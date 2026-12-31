@@ -449,10 +449,16 @@ Yes.
 Okay.
 
 [00:36:45] Caller 7 (Fiona):  
-I was calling because I have a friend named Pilar, and it's kind of a long story, but I think it relates to David Icke. Though I'm not familiar with.
+I was calling because I have a friend named Pilar, and it's kind of a long story, but I think it relates to David Icke, though I'm not familiar with him, but-
 
 [00:36:55] Art Bell:  
-Well, you will have to keep it short for the purposes of broadcast. So, do your best.
+Well, you will have to keep it short for the purposes of broadcast. So-
+
+[00:36:59] Caller 7 (Fiona):  
+Okay.
+
+[00:36:59] Art Bell:  
+Do your best.
 
 [00:37:00] Caller 7 (Fiona):  
 Okay. He, my friend, went home for a vacation and thought that her father's eyes turned to eyes like a reptile.
@@ -670,7 +676,25 @@ Let me tell you a story. About 20 years ago, there was some Arabs, and this was 
 They got parallel,
 
 [00:51:49] Roger Tolces:  
-And when they went to bridge the new tap, they forgot to pull the bridge on the old location, going to their listening posts. So they crossed both locations. Now I went in there and we discovered that and we documented it. And those attorneys, famous civil rights attorney, went right back into federal court and filed a motion to discover a wiretap. And the result was is that the charges against these people were immediately dropped because they didn't want to be further embarrassed. So talk about you know how badly things can be bungled. There's a prime example.
+And when they went to bridge the new tap-
+
+[00:51:52] Art Bell:  
+Yeah.
+
+[00:51:53] Roger Tolces:  
+They forgot to pull the bridge-
+
+[00:51:55] Art Bell:  
+The old one.
+
+[00:51:55] Roger Tolces:  
+On the old location-
+
+[00:51:56] Art Bell:  
+Yeah.
+
+[00:51:57] Roger Tolces:  
+Going to their listening posts. So they crossed both locations. Now I went in there and we discovered that and we documented it. And those attorneys, famous civil rights attorney, went right back into federal court and filed a motion to discover a wiretap. And the result was is that the charges against these people were immediately dropped because they didn't want to be further embarrassed. So talk about you know how badly things can be bungled. There's a prime example.
 
 [00:52:25] Art Bell:  
 Okay, okay, but for the most part, if somebody does a professional tap on your phone, and unless that level of screw up occurs, you're not going to hear clicks and crunches and people breathing.

@@ -449,7 +449,7 @@ Really?
 Oh, gosh we walked for an hour and a half.
 
 [00:32:25] Caller 3 (Jeff):  
-I found it in about 10 minutes.
+I found it in about 10 minutes. You just-
 
 [00:32:28] Art Bell:  
 Well, you probably got straight-
@@ -2168,7 +2168,7 @@ Who is this?
 Ah, who were you expecting when you dialed?
 
 [02:25:15] Caller 23 (Jeff):  
-Was this ours?
+Is this Art?
 
 [02:25:16] Art Bell:  
 Bingo.
@@ -2501,10 +2501,10 @@ Really?
 Yeah, I am. Every house that I have ever been in, which has of course been three, at least the older ones have basements because it was the style. You know, the basement was the thing to do.
 
 [02:34:58] Art Bell:  
-Here we don't have them. They don't just go to the basement.
+Here we don't have them. They told us to go to the basement.
 
 [02:35:01] Caller 24 (Hans):  
-You go dig into clay. You know, you don't like the people out there. Don't like to do that.
+Well, I mean- you go dig into clay. You know, you don't like to- the people out there don't like to do that. Is the clay too hard?
 
 [02:35:06] Art Bell:  
 Well, we have clay on top, but then we have caliche. Do you know what caliche is?
@@ -3485,7 +3485,7 @@ He made the decision for the greater good.
 Yes, and what I pointed out to my libertarian friends, and I've been to libertarian parties, and they tried to recruit me. And actually, I have for you a gentleman who's a great future presidential candidate. I'd love to turn him over to you in college now. But in any event, that's a conversation for another time. That libertarian philosophy is very absolutist, and it would not allow for that greater good scenario.
 
 [03:13:17] Art Bell:  
-Okay, I appreciate the call. I'm not so sure about that. I'm not so sure that greater good wouldn't allow for the greater good. I'm not so sure about that. I think that would be within the philosophy. I think that libertarians would be very unlikely to get involved in any conflict that didn't come to their own shores, or that they weren't sure was going to. So it would be, from a military involvement point of view, there would be a military. Libertarian party certainly allows for national defense, but it would protect its own shores and would not be likely to be very adventurous. You know, protecting the world as we appear to be doing right now, the world's cops as we appear to be right now. West of the Rockies, you are on the air. Good morning.
+Okay, I appreciate the call. I'm not so sure about that. I'm not so sure that greater good wouldn't allow for the greater good. I'm not so sure about that. I think that would be within the philosophy. I think that libertarians would be very unlikely to get involved in any conflict that didn't come to their own shores, or that they weren't sure was going to. So it would be, from a military involvement point of view, there would be a military. Libertarian party certainly allows for national defense, but it would protect its own shores and would not be likely to be very adventuresome. You know, protecting the world as we appear to be doing right now, the world's cops as we appear to be right now. West of the Rockies, you are on the air. Good morning.
 
 [03:14:15] Caller 33 (Steve):  
 Morning. This is Steve from Eugene, Oregon.

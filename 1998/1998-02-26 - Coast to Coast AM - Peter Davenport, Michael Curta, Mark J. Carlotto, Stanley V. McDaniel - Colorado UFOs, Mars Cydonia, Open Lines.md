@@ -2168,13 +2168,25 @@ Yeah, like
 People around me falling like cordwood, but here I still stand.
 
 [02:34:36] Caller 15 (Michael Hemmingson):  
-Yeah, like David Oates's house. I guess he lives here in San Diego.
+Yeah, like David Oates's house, and-
+
+[02:34:39] Art Bell:  
+Mm-hmm.
+
+[02:34:39] Caller 15 (Michael Hemmingson):  
+I guess he lives here in San Diego.
 
 [02:34:41] Art Bell:  
-Very very does. Then there is Richard C. Hoagland.
+Very very does. Then there is Richard Hoagland.
 
 [02:34:43] Caller 15 (Michael Hemmingson):  
-Hoagland and the Steven Greer thing, and some guys in dark suits are going to break into my office right now.
+Hoagland and the Steven Greer thing, and-
+
+[02:34:47] Art Bell:  
+Mm-hmm.
+
+[02:34:48] Caller 15 (Michael Hemmingson):  
+And some guys in dark suits are going to break into my office right now.
 
 [02:34:52] Art Bell:  
 Well, you know, I mean, words, Michael, have consequences. Now, let's admit something to the audience.
@@ -3200,19 +3212,25 @@ Would that be a Detroit station?
 Yes.
 
 [03:11:30] Caller 21:  
-Okay, I.
+Okay, I heard you-
 
 [03:11:31] Art Bell:  
-I mean, it's on the obviously on the other side of the border. Just
+I mean, it's on the obviously on the other side of the border. Just-
 
 [03:11:34] Caller 21:  
-Flint is north and west of Detroit.
+Well, Flint is north and west of Detroit.
 
 [03:11:37] Art Bell:  
-Uh huh. Well, my guess would be you would hear us blasting away from Windsor. Well,
+Uh huh.
 
-[03:11:43] Caller 21:  
-great show, Art. I really, I really, you know, most nights I just can't. I turn down my radio, and the other guys come in the morning, but I listen to you until you go off at six.
+[03:11:38] Caller 21:  
+And that-
+
+[03:11:38] Art Bell:  
+Well, my guess would be you would hear us blasting away from Windsor.
+
+[03:11:45] Caller 21:  
+Well, great show, Art. I really, I really, you know, most nights I just can't. I turn down my radio, and the other guys come in the morning, but I listen to you until you go off at six.
 
 [03:11:52] Art Bell:  
 All right, my friend. Thank you.
@@ -3470,7 +3488,7 @@ Right. I don't think they're here to help. They don't want it to happen, but yet
 Well, look at the way we are now with our own government. We got FEMA, right? "I am here from Mars to help you." Now there would be a line to think about. East of the Rockies, you're on the air. Hello.
 
 [03:19:49] Caller 24:  
-Hello, Art. Years ago, I had an encounter with a Bigfoot, and I actually got a
+Hello, Art. Years ago, I had an encounter with a Bigfoot, and I actually got a lock-
 
 [03:19:58] Art Bell:  
 Turn your radio off.

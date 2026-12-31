@@ -206,7 +206,7 @@ Seven thirty in the morning was the launch. This is October twelfth. The satelli
 August twelfth.
 
 [00:22:20] Karl Grossman:  
-August twelfth.
+August twelfth, sorry.
 
 [00:22:20] Art Bell:  
 August twelfth.
@@ -1742,7 +1742,7 @@ Basically, the whole point of our existence, from what I can gather, yes, is lov
 Yeah, I agree with that.
 
 [02:01:20] Tricia McGill:  
-If you lead a good life, if you don't deliberately set out to hurt anybody, if you try to be considerate of other people, you treat them the way you'd like to be treated. If you have compassion, if you have all those good motives, it doesn't matter whether you set foot in a church or not. I'm sorry, I don't mean to tread on.
+If you lead a good life, if you don't deliberately set out to hurt anybody, if you try to be considerate of other people, you treat them the way you'd like to be treated. If you have compassion, if you have all those good motives, it doesn't matter whether you set foot in a church or not. I'm sorry, I don't mean to tread on anybody's religion.
 
 [02:01:38] Art Bell:  
 No, no, no, no, no. It's all right.

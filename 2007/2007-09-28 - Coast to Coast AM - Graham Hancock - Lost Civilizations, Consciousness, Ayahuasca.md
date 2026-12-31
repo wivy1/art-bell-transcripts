@@ -186,14 +186,17 @@ Born to be wild, J.C. Born to be wild.
 [00:28:19] Caller 3 (J.C.):  
 No, no. Listen, I also have to defend the honor of our Republican Senator Craig because he's been framed by the homosexual mafia to look like he's a homosexual, and we know he's not gay.
 
+[00:28:32] Art Bell:  
+Uh-
+
 [00:28:32] Caller 3 (J.C.):  
 We know that.
 
 [00:28:32] Art Bell:  
-We don't know much of anything except that he apparently signed a little piece of paper saying that he admitted...
+Well, we, you know, we don't know much of anything except that he apparently signed a little piece of paper saying that he admitted...
 
 [00:28:36] Caller 3 (J.C.):  
-That he works for faith and values in America and loves America and the gay mafia framed him.
+Except that he works for faith and values in America and loves America and the gay mafia framed him.
 
 [00:28:43] Art Bell:  
 Really?
@@ -541,10 +544,10 @@ Well, I'm suggesting that the nature of life on Earth may be more mysterious tha
 I believe that.
 
 [01:07:45] Graham Hancock:  
-Yeah, exactly. And if we on the other hand think good of others and try to act good towards others, then sooner or later that goodness will return to us too. And I can't help feeling that that on a cosmic level, this is also likely to be true, and that our civilization today is indeed bringing down disaster upon ourselves. And in a sense, we don't even need a long period comet coming back after twelve and a half thousand years in order to do it, because our civilization on its own is capable of destroying all life on this planet, and of wiping itself out in a frenzy of greed and stupidity and violence. So I must say, yes, I'm very worried when I look at this situation. Look at the story of Noah in the Bible. Again, it's the same thing that God had become angry with mankind. If you go back to the Sumerian civilization, the Epic of Gilgamesh and the story of the flood that is told there, you read that the gods had become infuriated by the behavior and in fact by the noise that mankind was making, and decided to shut us up and silence us and send a flood to wipe the earth clean and save only a few who survived in a great ark. So, I actually do think that our behavior is a big part of this story, and that the you know one need not feel helpless in the face of these events. It is possible for human beings to change their behavior, to stop being, to stop behaving in a wrong way. And I think in our hearts, all of us know that our society has gone grievously and badly wrong. And you know, it isn't too late to turn things around. And this is the other side of the Mayan prophecy. That that inherent in the Mayan prophecy is a notion not only of the end of a world age, but also of the beginning of another one, of a kind of rebirth of consciousness, and in a way, that sun sitting in the heart, the womb of the Milky Way, can also be taken as a symbol of rebirth. That there may be hope in this prophecy, as well as fear. That there may be light in this prophecy, as well as darkness. That that somehow, perhaps, if we can, if we can transform our own consciousness, then even if a disaster does afflict the Earth, we will be better placed to deal with it in some way.
+Yeah, exactly. And if we on the other hand think good of others and try to act good towards others, then sooner or later that goodness will return to us too. And I can't help feeling that that on a cosmic level, this is also likely to be true, and that our civilization today is indeed bringing down disaster upon ourselves. And in a sense, we don't even need a long period comet coming back after twelve and a half thousand years in order to do it, because our civilization on its own is capable of destroying all life on this planet, and of wiping itself out in a frenzy of greed and stupidity and violence. So I must say, yes, I'm very worried when I look at this situation. Look at the story of Noah in the Bible. Again, it's the same thing that God had become angry with mankind. If you go back to the Sumerian civilization, the Epic of Gilgamesh and the story of the flood that is told there, you read that the gods had become infuriated by the behavior and in fact by the noise that mankind was making, and decided to shut us up and silence us and send a flood to wipe the earth clean and save only a few who survived in a great ark. So, I actually do think that our behavior is a big part of this story, and that the you know one need not feel helpless in the face of these events. It is possible for human beings to change their behavior, to stop being, to stop behaving in a wrong way. And I think in our hearts, all of us know that our society has gone grievously and badly wrong. And you know, it isn't too late to turn things around. And this is the other side of the Mayan prophecy. That that inherent in the Mayan prophecy is a notion not only of the end of a world age, but also of the beginning of another one, of a kind of rebirth of consciousness, and in a way, that sun sitting in the heart, the womb of the Milky Way, can also be taken as a symbol of rebirth. That there may be hope in this prophecy, as well as fear. That there may be light in this prophecy, as well as darkness. That that somehow, perhaps, if we can, if we can transform our own consciousness, then even if a disaster does afflict the Earth, we will be better placed to deal with it in some way. So my-
 
 [01:10:14] Art Bell:  
-Do you believe, Graham? Do you believe it's possible? Certainly, at the fringes of science, there's beginning to be a recognition of the possible power of consciousness.
+And do you believe, Graham? Do you believe it's possible? Certainly, at the fringes of science, there's beginning to be a recognition of the possible power of consciousness.
 
 [01:10:23] Graham Hancock:  
 Yes.

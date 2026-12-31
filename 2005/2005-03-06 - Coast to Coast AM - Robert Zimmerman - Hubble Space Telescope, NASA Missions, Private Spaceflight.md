@@ -176,7 +176,7 @@ He closed off-
 The program. I know.
 
 [00:16:46] Caller 5:  
-He closed off by saying that this was an independent commission. Certainly, it was an independent commission. Everyone around a 9/11 Truth family, `911Truth.org` families, have completely protested the conflicts of interest of that handpicked panel by the Bush administration. The conflicts of interest of-
+He closed off by saying that this was an independent commission. Certainly, it was an independent commission. Everyone around a 9/11 Truth family, `911Truth.org` families, have completely protested the conflicts of interest of that handpicked panel by the Bush administration. The conflicts of interest of Philip Zelikow.
 
 [00:17:05] Art Bell:  
 Sir, Sir, hello? Hello? Pause. Take a breath. My guest last night hardly even referred to that report. He referred to the article in Popular Mechanics. That's why he was here, and that's what he was discussing for 3 hours.
@@ -440,16 +440,16 @@ Which is really has something to do with time.
 Yes, well it does.
 
 [00:31:22] Caller 9 (Tremein):  
-I mean, you know, I called about three times on that, and finally I got my answer. I read something in Scientific American was possible. That where you have some, you know, you have some solar, you know, batteries and solar power that you can get it up to that speed.
+I mean, you know, I called about three times on that, and finally I got my answer. I read something in Scientific American was possible. That where you have some, you know, you have some solar, you know, batteries and solar power that you can get it up to that speed, eh?
 
 [00:31:40] Art Bell:  
 Well -
 
 [00:31:41] Caller 9 (Tremein):  
-He confirmed it.
+He confirmed it, eh?
 
 [00:31:43] Art Bell:  
-Well, in a way, yes. In other words, any propulsive propulsion system in space, even an ion generator, right, is eventually going to get something up near the speed of sound. What, of course, is going to be most interesting is to see whether the speed of sound ultimately can be exceeded. But any sort of even fairly minor but constant propulsion system is going to continue to build the velocity of the craft that it's propelling. First-time caller line, you're on the air. Hi.
+It- Well, in a way, yes. In other words, any propulsive propulsion system in space, even an ion generator, right, is eventually going to get something up near the speed of sound. What, of course, is going to be most interesting is to see whether the speed of sound ultimately can be exceeded. But any sort of even fairly minor but constant propulsion system is going to continue to build the velocity of the craft that it's propelling. First-time caller line, you're on the air. Hi.
 
 [00:32:16] Caller 10 (Roger):  
 Hello, Art. This is Roger near Fort Wayne.
@@ -695,10 +695,10 @@ And Nancy Sinatra.
 Oh.
 
 [00:41:15] Art Bell:  
-Right.
+All right?
 
 [00:41:16] Caller 16 (Jesse):  
-I've heard it before.
+I've never heard it before.
 
 [00:41:17] Art Bell:  
 Well, obviously you have, or you couldn't have sung me a line from it. Thank you. West of the Rockies, you're on the air. Hello.
@@ -2426,7 +2426,13 @@ Not yet. No, they're not gone yet. It still could happen.
 Yes. West of the Rockies, you're on the air with Robert Zimmerman. Hi.
 
 [02:52:41] Caller 25:  
-Good morning, Art. Mr. Zimmerman, your enthusiasm for a return to the moon is certainly contagious.
+Good morning, Art. Mr. Zimmerman, your
+
+[02:52:44] Robert Zimmerman:  
+Morning.
+
+[02:52:44] Caller 25:  
+enthusiasm for a return to the moon is certainly contagious.
 
 [02:52:49] Robert Zimmerman:  
 Thank you.

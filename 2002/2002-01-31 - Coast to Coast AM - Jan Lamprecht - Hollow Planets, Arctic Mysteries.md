@@ -380,10 +380,10 @@ And if you look at these graphs, you will see that the only conclusion you can d
 Okay, may I interrupt you and ask you how you imagine? That's really, really interesting. That as you would descend into the earth, gravity as we know it would really be completely a different thing. How do you imagine it might be different if you were down two or three hundred miles? What then?
 
 [00:31:41] Jan Lamprecht:  
-Now you've got me with an interesting thing. It may be that you maybe you even enter a state of weightlessness at a depth much less than you think. And I'll tell you, as I look at when we get to the deeper stuff of seismology, you will see that I start pointing to the possibility that maybe density even decreases at a certain point, and that is, I mean, now we are out somewhere else. Okay, but wait until you see how that fits into the seismic model, and for the people who can get to my website, they can have a good visual look at that, and they'll be able to catch what I'm saying because it's
+Now you've got me with an interesting thing. It may be that you maybe you even enter a state of weightlessness at a depth much less than you think. And I'll tell you, as I look at when we get to the deeper stuff of seismology, you will see that I start pointing to the possibility that maybe density even decreases at a certain point, and that is, I mean, now we are out somewhere else. Okay, but wait until you see how that fits into the seismic model, and for the people who can get to my website, they can have a good visual look at that, and they'll be able to catch what I'm saying because it's frightening.
 
 [00:32:24] Art Bell:  
-Correct me. Well, it's interesting because when you get two or three hundred miles above the Earth, gravity goes away basically, and you are weightless as you circle at that distance, and we have things, plenty of things circling at that about that distance, as a matter of fact. So if you were that far into the Earth, and it wasn't the way they think that it is, then your theory could as easily be true as not, couldn't it? Oh, that's fascinating.
+Well, well, it's interesting because when you get two or three hundred miles above the Earth, gravity goes away basically, and you are weightless as you circle at that distance, and we have things, plenty of things circling at that about that distance, as a matter of fact. So if you were that far into the Earth, and it wasn't the way they think that it is, then your theory could as easily be true as not, couldn't it? Oh, that's fascinating.
 
 [00:32:53] Jan Lamprecht:  
 It's very different, and you see, this is why I was saying to you when I looked at this whole thing. I did it as a lateral thinking exercise.
@@ -865,6 +865,9 @@ Hi there.
 
 [01:30:59] Caller 1 (Kathleen):  
 I was wondering what would be the possibility that these mountains of Bradley Land and Crocker Land maybe form the rim of the hole that goes into the center of the Earth.
+
+[01:31:09] Art Bell:  
+Uh-huh.
 
 [01:31:09] Jan Lamprecht:  
 This is some of what I was wondering. I was wondering if this was possible. I mean, I know the polar hole idea sounds absolutely insane, and but the one thing I wondered was whether there would like a smaller polar hole, something much, much smaller than the original 2,000-mile thing, and I wondered if islands and things in the vicinity were all blocked out in an attempt to hide it off a map, because Crocker Land, I must tell you, used to exist on maps. And any of you who have a chance to look at old maps, maps from the 1920s and so forth, until the late 1920s, the coastline of Crocker Land was marked on all maps.

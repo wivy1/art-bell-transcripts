@@ -1052,13 +1052,22 @@ and when it was not generally recognized that we were going into Laos and Cambod
 Yes,
 
 [01:25:39] Caller 5 (Fred):  
-And several occasions, our troops on the ground, our mercenaries on the ground, and our special forces on the ground would get into a very sticky situation. And we'd go into an area, and you being in the Air Force, I think you might know about a substance. I don't know the technical name, but we used to call it
+And several occasions, our troops on the ground, our mercenaries on the ground, and our special forces on the ground would get into a very sticky situation. And we'd go into an area, and you being in the Air Force, I think you might know about a substance. I don't know the technical name, but we used to call it sawdust.
 
-[01:26:00] Art Bell:  
-Sawdust. No, I don't. I don't sawdust. What was it?
+[01:26:02] Art Bell:  
+No, I don't.
+
+[01:26:03] Caller 5 (Fred):  
+Okay.
+
+[01:26:03] Art Bell:  
+I don't. Sawdust. What was it?
 
 [01:26:05] Caller 5 (Fred):  
-It was a nerve agent. And when we couldn't go in and get our guys on the ground that were, you know, we had to get them We'd go into that area and dust it. They called it dusting an area. And have you heard of this, Joyce?
+It was a nerve agent. And when we couldn't go in and get our guys on the ground that were, you know, we had to get them out. We'd go into that area and dust it. They called it dusting an area. And-
+
+[01:26:21] Art Bell:  
+Have you heard of this, Joyce?
 
 [01:26:23] Joyce Riley:  
 Yes, I have. Yes, I have.

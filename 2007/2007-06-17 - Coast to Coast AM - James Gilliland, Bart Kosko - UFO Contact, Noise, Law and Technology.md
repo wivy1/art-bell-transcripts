@@ -400,6 +400,9 @@ What made you even decide to look into the subject of noise?
 [00:43:09] Bart Kosko:  
 That's a good question. It's a natural follow on to fuzz. It's looking at one of those garbage bin technologies that scientists and engineers have, I think, treated the wrong way and often in the past. There's been a long standing war on noise, and the other reason, Art, is in the course of researching fuzzy systems and especially neural networks, how brains work, how neurons work. A lot of us kept finding in the early to mid '80s that a little bit of noise helped the system. That was really an intriguing process. And meanwhile, while teaching at USC and places like that, I and others, you know, did the usual routine of how do we fight noise, how do we filter it, cancel it, which is an important thing to do. But there was a sense that we hadn't done enough of it. Another way to think about it is that so much of our mathematical view of the world is linear, and to compensate for the fact that we've got a nonlinear world, we add a noise term, and that really means the real structure of the world is in that noise term, at least in the way we model it. And so over the years, it took increasing work until I finally was able to make a contribution, and contrary to expectation, find that in some important cases noise really helped, all the way down to the nanotechnology level.
 
+[00:44:21] Art Bell:  
+Hmm. Um.
+
 [00:44:24] Bart Kosko:  
 But the other reason, Art, is I hate noise.
 
@@ -895,6 +898,9 @@ That what they're doing is they're simply going ahead and manufacturing a produc
 [01:32:58] Bart Kosko:  
 Here's the trouble with that, Art, and I understand the motivation and the frustration of the inventor in that case, because the average patent litigation case, again, I think it's $2 million now, but that's got to be on the downside. The cases I've been involved with, in different ways over the years, I've seen them up to $10 million, $15 million, $20 million in terms of litigation fees, and really warranted fees. The problem is, you go ahead and do that, Art, then you may be looking down the wrong side of the gun barrel because someone else has got a patent or is getting a patent, and you may have to defend anyway against that. You might have been much better off having gone in and gotten the patent yourself.
 
+[01:33:29] Art Bell:  
+Ay yi yi.
+
 [01:33:29] Bart Kosko:  
 I don't think there's any easy way out of this.
 
@@ -1136,7 +1142,7 @@ You light a match, you should go blind. And instead, it kind of goes up and then
 Do you think that eventually we're going to be able to download the contents of a human mind into perhaps a quantum computer, or perhaps even a computer that will come before a quantum computer?
 
 [01:52:45] Bart Kosko:  
-Yes, I do. I think we talk about the other direction, the upload. But if we can sample, if you could put a big nano comb through your brain, remember there's no bones in the brain, and think of those nanotubes or quantum wires or equivalent, there would be trillions of these things going through and detecting the local structure of the neural communications. We should be able to approximate it, not get it exactly, but a pretty good engineering approximation of your neural circuitry and replicate that, and in effect run that like a simulation, but run it at much faster speeds. In fact, it is one way of getting into a chip, and and having like things into a chip.
+Yes, I do. I think we talk about the other direction, the upload. But if we can sample, if you could put a big nano comb through your brain, remember there's no bones in the brain, and think of those nanotubes or quantum wires or equivalent, there would be trillions of these things going through and detecting the local structure of the neural communications. We should be able to approximate it, not get it exactly, but a pretty good engineering approximation of your neural circuitry and replicate that, and in effect run that like a simulation, but run it at much faster speeds. In fact, it is one way of getting into a chip, and the heaven-like things into a chip.
 
 [01:53:22] Art Bell:  
 And if you were able to do that, what would you have?
@@ -1145,10 +1151,10 @@ And if you were able to do that, what would you have?
 I think you would have an approximation of going to heaven or hell, depending on the case. But you would have a your stream of bits, your being, your pattern would exist in that form of the bits. So you'd have a soul, but it wouldn't have the problems of where the soul goes. Your consciousness wouldn't be limited by how fast or slow electrical pulses flow through neural wires. It would occur millions, billions, maybe trillions of times faster. Access, subject only to the speed of light, of all knowledge bases and databases. The ability to create worlds just by thinking them in it, and that I think is heaven in a chip.
 
 [01:54:02] Art Bell:  
-How do you know though that you would transfer the consciousness? That part you can't know, and surely can't know. You transfer the soul.
+How do you know though that you would transfer the consciousness? That part you can't know, and surely can't know you transfer the soul.
 
 [01:54:11] Bart Kosko:  
-Just a minute. I think the consciousness is like where we are in the movie right now. We're playing the movie. It's got a lot of energy and heat and light behind it, but there's the whole strip which is the brain. And if we can go in and really approximate what's going on your brain, not just its architecture, but its current functioning. So, well, these neurons are on, and these are firing. We have a pulse train over here, and not a pulse train here. Then, in theory, we should be able to take a snapshot of your brain, just like we can take a snapshot now of your computer when you back it up.
+But I- just a minute, Art. I think the consciousness is like where we are in the movie right now. We're playing the movie. It's got a lot of energy and heat and light behind it, but there's the whole strip which is the brain. And if we can go in and really approximate what's going on your brain, not just its architecture, but its current functioning. So, well, these neurons are on, and these are firing. We have a pulse train over here, and not a pulse train here. Then, in theory, we should be able to take a snapshot of your brain, just like we can take a snapshot now of your computer when you back it up.
 
 [01:54:36] Art Bell:  
 Right.
@@ -1361,7 +1367,13 @@ The answer is yes. You emit noise. We all emit thermal noise, and more deeply, t
 Huh. I've got to give that some thought. Shaheen in California, you're on with Bart Kosko. Hi.
 
 [02:20:23] Caller 5 (Shaheen):  
-Hey guys, I just wanted to say that I don't have any marijuana in my room. All right. Well, y'all, I was, I was, I was thinking about this today about how to create a machine that could visualize dreams, and just can't believe that y'all are talking about this tonight. I was thinking about Bluetooth technology and how I can send a photo or a video from my phone to my computer, and it's not attached to it. And I was just thinking if maybe you know if they do something like this, could they tap into the social consciousness and connect like people and like send voice thoughts or something into the social consciousness, and I was thinking: should scientists even invent something like this if they're not going to have control over who uses this technology?
+Hey guys, I just wanted to say that I don't have any marijuana in my room.
+
+[02:20:28] Art Bell:  
+All right.
+
+[02:20:30] Caller 5 (Shaheen):  
+Well, y'all, I was thinking about this today about how to create a machine that could visualize dreams, and just can't believe that y'all are talking about this tonight. I was thinking about Bluetooth technology and how I can send a photo or a video from my phone to my computer, and it's not attached to it. And I was just thinking if maybe you know if they do something like this, could they tap into the social consciousness and connect like people and like send voice thoughts or something into the social consciousness, and I was thinking: should scientists even invent something like this if they're not going to have control over who uses this technology?
 
 [02:21:12] Bart Kosko:  
 Two questions: the should is answered by can. If they can, they will. That's just how it'll be. And you know, I discuss this not in the book Noise, but in the book Heaven in a Chip. Once you do upload, as I think inevitably at some point, mankind will into a chip, you can then combine, just as you suggest, combine your mind with others if you choose into a true kind of global collective consciousness, very much like the internet, but a kind of mind net. And who knows what kind of collective thoughts you could have there? There's nothing to stop it, though. Technically,
@@ -1454,7 +1466,19 @@ Such a hard question for lawyers. How much hope? Of course, I want everyone to h
 Okay, David in Knoxville, Tennessee. On with Dr. Kosko. Hi.
 
 [02:29:20] Caller 9 (David):  
-Hi. How you doing, Art? Happy birthday to you! And pleasure to talk with Professor Kosko. My question has to do with general mathematics, and it comes from a friend of mine who's a Ph.D. in mathematics here in Knoxville, and I was looking at some of his equations, you know, his papers one day, and you know, it's just all symbols, and you know, it looks like Greek, right? You know, it's just all symbols, and so I said, "Well, what are these symbols?" And he said, "They're all theories." And I've always followed mathematics as a layman. I'm not. I don't have the IQ to understand it, but I got the feeling over the years that you know all this math that we understand is it all just theory upon theory upon theory? Do we really know what we know, or is it just you know a house of cards? Is that why we don't get anywhere? Or I mean, I know you've got the basic applications of like electronics, but as far as general math goes, I'd like you to comment on that, and I'll listen off the air. Thanks.
+Hi. How you doing, Art?
+
+[02:29:22] Art Bell:  
+Just great.
+
+[02:29:22] Caller 9 (David):  
+Happy birthday to you!
+
+[02:29:23] Art Bell:  
+Thank you.
+
+[02:29:24] Caller 9 (David):  
+And pleasure to talk with Professor Kosko. My question has to do with general mathematics, and it comes from a friend of mine who's a Ph.D. in mathematics here in Knoxville, and I was looking at some of his equations, you know, his papers one day, and you know, it's just all symbols, and you know, it looks like Greek, right? You know, it's just all symbols, and so I said, "Well, what are these symbols?" And he said, "They're all theories." And I've always followed mathematics as a layman. I'm not. I don't have the IQ to understand it, but I got the feeling over the years that you know all this math that we understand is it all just theory upon theory upon theory? Do we really know what we know, or is it just you know a house of cards? Is that why we don't get anywhere? Or I mean, I know you've got the basic applications of like electronics, but as far as general math goes, I'd like you to comment on that, and I'll listen off the air. Thanks.
 
 [02:30:20] Bart Kosko:  
 David, first off, let me say I have a lot of colleagues in Tennessee and Knoxville, including my first Ph.D. student, Seong-Gon Kong. Here's a very deep question there. The kind of thing you discussed in a course in the philosophy of mathematics is mathematics real? You know, if I hold two marbles in my hand, am I holding the number two in my hand? And where does math exist? You could take all the matter out of the universe, and math would still seem to be there. What math is, I think, is structure. It shows the pure relationships. It doesn't matter which two marbles I hold or any two things. It's just the twoness, and that's literally how we define math. And by the way, it's an interesting exercise, Art, to see the definition of the number one. It takes a full page, single space of symbolic logic to do that correctly. Why math matches fact so well is one of the great mysteries. Is it something we're creating, or as I suspect, as a kind of Platonist or Pythagorean, that this is like the voice of God? The world of mathematics consists of infinitely many truths, and we've just touched a little bit on them. The number of possible truths for a physical universe with a finite amount of energy has to be finite, and it's just hard to reconcile the infinity of knowledge and truth with mathematics, with the finiteness of the universe.

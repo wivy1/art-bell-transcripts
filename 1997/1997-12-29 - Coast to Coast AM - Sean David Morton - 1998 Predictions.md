@@ -1334,10 +1334,58 @@ Well, like I can already tell you, the feds have had they've been coming. The IR
 Well, all that's going to come to a head, and it's going to come to a head because of you know. There's I believe there's a question there as to whether or not tips are taxable income, or whether or not they're considered gifts, or you know. And nobody's really fought it yet. But you're going to see a very serious drive towards unionization of those workers, and the good possibility of a number of strikes, and maybe even some armed confrontation with police among various workers, and because it's going to happen right at a number of very high. There's going to be a big convention where this is going to happen, and it's going to close down a section of the strip. But Vegas is going to be very much in the news just in the next year or so, and of course we're just doing sort of general overall things as to what's going to happen.
 
 [01:50:20] Art Bell:  
-Well, that's bad news because, as you know, Las Vegas has one of, if not the best, going economy in the country right now. So that's quite a threat because of the people coming there.
+Well, that's bad news because, as you know, Las Vegas has one of, if not the best, going economy in the country
 
-[01:50:29] Sean David Morton:  
-Yeah. Okay. I'm picking up once again. This is as far as I got when I was working on the map. Big fire in Colorado, and it's going to be down by Oak Creek, Sulphur Hot Springs, Steamboat Springs. That area I'm picking up as a major fire, and strangely enough, I'm also picking up some earthquake activity in the northern part of Colorado and Wyoming. Not huge, but earthquake activity in late October in Colorado and Wyoming, running down the Rocky Mountains. You're looking at five, you know, a 5.1, possibly as high as a six. I don't think it's going to get that high because it's, you know, it's not jumping off the map at me. But a very substantial series of earthquakes activities, and I'm picking it up for October in that one particular area. All right. So there we go. That's those are your Earth Changes stuff for right now. So let's get into some other interesting things. All right. Okay. What about politics? We're gonna okay. First off, let me just do this because I know we're coming up on the top of the hour again.
+[01:50:26] Sean David Morton:  
+Mm-hmm.
+
+[01:50:26] Art Bell:  
+Right now. So that's quite a threat.
+
+[01:50:28] Sean David Morton:  
+Because of the people coming there.
+
+[01:50:29] Art Bell:  
+Yeah.
+
+[01:50:30] Sean David Morton:  
+Okay. I'm picking up once again. This is as far as I got when I was working on the map. Big fire in Colorado.
+
+[01:50:40] Art Bell:  
+Colorado.
+
+[01:50:40] Sean David Morton:  
+And it's going to be down by Oak Creek, Sulphur Hot Springs, Steamboat Springs. That area I'm picking up as a major fire, and strangely enough, I'm also picking up some earthquake activity in the northern part of Colorado and Wyoming. Not huge, but earthquake activity in late October in Colorado and Wyoming, running down the Rocky Mountains. You're looking at five, you know, a 5.1, possibly as high as a six. I don't think it's going to get that high because it's, you know, it's not jumping off the map at me.
+
+[01:51:14] Art Bell:  
+Right.
+
+[01:51:14] Sean David Morton:  
+But a very substantial series of earthquakes activities, and I'm picking it up for October in that one particular area.
+
+[01:51:22] Art Bell:  
+All right.
+
+[01:51:22] Sean David Morton:  
+So there we go. That's those are your Earth Changes stuff for right now.
+
+[01:51:27] Art Bell:  
+All right.
+
+[01:51:27] Sean David Morton:  
+So let's get into some other interesting things here.
+
+[01:51:29] Art Bell:  
+All right.
+
+[01:51:30] Sean David Morton:  
+Okay.
+
+[01:51:30] Art Bell:  
+What about politics?
+
+[01:51:32] Sean David Morton:  
+We're gonna- Okay. First off, let me just do this because I know we're coming up on the top of the hour again.
 
 [01:51:38] Art Bell:  
 Ah, we've got time.
@@ -1472,10 +1520,10 @@ Okay.
 Everything begins to conjunct and gang up on Clinton. I would not be surprised if exactly like in August of 1974, very much like they had the Whitewater hearings, that you'll be having the same sort of activity. Now, the interesting thing about Al Gore, and you know, once again, I want to thank Stacy Dean for faxing me these charts, is that the very specific thing about Al Gore is that he's got a lot of secret enemies. He's set up for blackmail. There's a huge amount of emotional tension, and sudden setbacks in life, adjustments to new conditions or circumstances, finding a new occupation, and this just you know, bing, bang, boom, all the way down the line. This adjustment to his new occupation through quarrels and disputes. Basically, it's saying he gets fired from his job, and I'm thinking that the candidate to replace him will be Ted Kennedy. Some people say, "Well, you know, there's no way that Ted Kennedy will get to become vice president." But at the same time, if the vice president is killed or resigns, I believe-and please correct me if I'm wrong-in this, the vice presidency is an appointed position.
 
 [02:01:10] Art Bell:  
-Right.
+That's right.
 
 [02:01:10] Sean David Morton:  
-It's been appointed by the president. It doesn't need the confirmation of Senate.
+It's then appointed by the president. It doesn't need the confirmation of the Senate.
 
 [02:01:13] Art Bell:  
 I know, but would he go that far left?
@@ -1976,10 +2024,10 @@ I'm in Indian Springs. This is Lapto.
 Yes, sir.
 
 [02:42:35] Caller 10 (Lapto):  
-Yes, I have a question for you, Art, and a two-part question for your guest. The question for you, Art, is whatever became of the meteor or proposed meteor that landed possibly over Greenland, and then I will.
+Yes, I have a question for you, Art, and a two-part question for your guest. The question for you, Art, is whatever became of the meteor or proposed meteor that landed possibly over Greenland? And then, for you-
 
 [02:42:51] Art Bell:  
-Okay, I will have an update for you on that soon. They believe they have found the impact point, and they're talking about an equivalent of tens of thousands of kilotons of impact. So I'm on that story.
+I will- Okay, I will have an update for you on that soon. They believe they have found the impact point, and they're talking about an equivalent of tens of thousands of kilotons of impact. So I'm on that story.
 
 [02:43:06] Caller 10 (Lapto):  
 Great. For you, Mr. Morton, I got a two-part question. Do you believe extraterrestrial civilizations come and go from bases underneath the Earth's crust, and do you believe the human race are the result of their imperfections?

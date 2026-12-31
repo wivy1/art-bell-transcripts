@@ -138,7 +138,13 @@ Yeah, so you have to really learn the technique behind it and learn how to be ho
 How many beginners get it wrong?
 
 [00:19:38] Todd Robbins:  
-Well, the sad fact is there are a number of people who have seen me on the internet do it, and along with the other things that I do, and they just decide, oh, I'm going to do it. And I get emails from people saying, okay, I want to hammer a nail into my nose. What should I? What should I do? And I say, you know, that you should stop because they don't know what they're doing, and they're going to end up hurting themselves. It's one of the reasons I started up a sideshow school in Coney Island many years ago to pass these techniques on so that people these traditions are carried on and they're carried on properly, so people don't hurt themselves.
+Well, the sad fact is there are a number of people who have seen me on the internet do it, and along with the other things that I do, and they just decide, oh, I'm going to do it. And I get emails from people saying, okay, I want to hammer a nail into my nose. What should I? What should I do? And I say, you know, that you should stop.
+
+[00:19:57] Art Bell:  
+Yeah.
+
+[00:19:58] Todd Robbins:  
+Because they don't know what they're doing, and they're going to end up hurting themselves. It's one of the reasons I started up a sideshow school in Coney Island many years ago to pass these techniques on so that people these traditions are carried on and they're carried on properly, so people don't hurt themselves.
 
 [00:20:16] Art Bell:  
 Well, you know, it shows how bad I am. There are some people I know that if they were about to try that, I'd say, "Yeah, cool, go ahead."
@@ -259,10 +265,10 @@ Okay. So you don't have a computer in front of you right now?
 No, I unfortunately I don't.
 
 [00:31:52] Art Bell:  
-Okay. Well, you're a very rare American. Almost everybody else.
+Okay. Well, you're a very rare American. Almost everybody has a computer.
 
 [00:31:56] Todd Robbins:  
-I do. I do have a computer. It's just not right in front of me. I'm here in the living room because I want to be nice and comfortable and enjoy this.
+Well, I do. I do. I do have a computer. It's just not right in front of me. I'm here in the living room because I want to be nice and comfortable and enjoy this.
 
 [00:32:03] Art Bell:  
 Good. Good. Good. Good. Good. All right. So this Magic Castle apparently there's a ghost.
@@ -986,7 +992,7 @@ And so he showed the card around, and he said, "Put it back in the deck." And he
 Got it.
 
 [01:19:55] Todd Robbins:  
-And I was like, "What the heck was going on? Who are these people?" And I'd like to say that he was unusual, but they were all like that. Later on in the evening, I was doing a little demonstration of an old street con called "Fast and Loose." It's the endless chain, and I preface it by starting off by saying this is a scam. It's a con. It's a game you can't win. And let me show you how it's done. And I would lay it out there, and I would throw money down and say give it a try, and they would lose. And I would let the money. I would throw down $20. I'd throw down another $20, and I'd show them and make it simpler for them to win, and they'd still lose and still lose and still lose and still lose until I get to the end and reiterate the theme of it, which is this is a scam. It's a con. It's a game you can't win. As soon as I finish the demonstration, a guy came up to me and said, "You know, I can beat you at that." No, I guess you didn't hear that it's a scam. It's a con. It's a game you can't win. And he goes, "Oh, you're chicken." Now again, he didn't say chicken. He used a stronger phrase.
+And I was like, "What the heck was going on? Who are these people?" And I'd like to say that he was unusual, but they were all like that. Later on in the evening, I was doing a little demonstration of an old street con called "Fast and Loose." It's the endless chain, and I preface it by starting off by saying this is a scam. It's a con. It's a game you can't win. And let me show you how it's done. And I would lay it out there, and I would throw money down and say give it a try, and they would lose. And I would let the money. I would throw down $20. I'd throw down another $20, and I'd show them and make it simpler for them to win, and they'd still lose and still lose and still lose and still lose until I get to the end and reiterate the theme of it, which is this is a scam. It's a con. It's a game you can't win. As soon as I finish the demonstration, a guy came up to me and said, "You know, I can beat you at that." And I said, "Well, no, I guess you didn't hear that it's a scam. It's a con. It's a game you can't win." And he goes, "Oh, you're chicken." Now again, he didn't say chicken. He used a stronger phrase.
 
 [01:21:00] Art Bell:  
 Okay,
@@ -1091,7 +1097,13 @@ Right? Well, a lot of these things are like you're eating a light bulb. You can'
 Yeah,
 
 [01:26:33] Art Bell:  
-I the range of comments is astounding. Astounding. "Worst thing you ever did, Art, turning off your show, first time ever. WTF?" Then "That's awesome, Radio Gold." "Oh my God, that's so not okay." And you know it goes on and on and on. It's either "Radio Gold, God, that was great," or, you know, "I'm going to turn you off," and too late, buddy. You can't unhear that, or if you go to the website, you can't unsee it once you've seen it. So,
+I the range of comments is astounding. Astounding. "Worst thing you ever did, Art, turning off your show, first time ever. WTF?" Then "That's awesome, Radio Gold." "Oh my God, that's so not okay." And you know it goes on and on and on. It's either
+
+[01:26:50] Todd Robbins:  
+Mm-hmm.
+
+[01:26:51] Art Bell:  
+"Radio Gold, God, that was great," or, you know, "I'm going to turn you off," and too late, buddy. You can't unhear that, or if you go to the website, you can't unsee it once you've seen it. So,
 
 [01:27:05] Todd Robbins:  
 Well, you know, it's what you said about pickles early on, you know, at the top of the show, it said, you know, if you know, tune in tomorrow night, and you know, there'll be something different. I guarantee it's an ever-changing landscape.

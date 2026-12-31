@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 All right. Also, a message here from Skip Frombach, and it says a team of seven researchers. This is Bigfoot related. A team of seven researchers, while investigating the site of my encounter of July 15th, 1989, Dreamland number so and so, Adamon discovered hair samples, which match the very description I gave in a report to Peter Byrne of the Bigfoot Research Project. These samples have been forwarded to labs in Canada. Dr. Henner Fahrenbach of the Oregon Regional Primate Research Center, and can also be made available to additional research labs for DNA analysis. Please pass this information to your listeners. So maybe, just maybe, we've got some hair from Bigfoot. West of the Rockies, you're on the air. Good morning.
 
 [00:15:38] Caller 1 (Mike):  
-Yeah, is this Art?
+Yeah, is this Art Bell?
 
 [00:15:39] Art Bell:  
 Yes, it is.
@@ -619,7 +619,7 @@ Okay.
 All right. I want you to go in there, and I want everybody in that chat room to demand that you prove that you are not perfectly possessed. All right?
 
 [00:41:42] Caller 11 (Professor Alien Storm):  
-They do that all the time.
+They do that all the time anyway.
 
 [00:41:43] Art Bell:  
 Well, I want them. I want them to demand that of you, and I want to know how it comes out. All right.
@@ -1783,7 +1783,13 @@ It's in all the bookstores. Yes, it's been out since May. I did a book tour of t
 There are some very, very profound issues raised by your case, and I want to know if I have got it straight. Finally, I guess the beeper went off, the helicopter ride, and you got a transplant.
 
 [01:29:38] Claire Sylvia:  
-No, no, no, actually, that's another incredible thing that happened. That didn't really happen that way. I never got called for the transplant into Johns Hopkins. I had heard that a young surgeon was coming from Stanford, California, to open up a center to do lung transplants in New England at Yale, they were never done in New England before. You always had to go out to Pittsburgh or Stanford or Johns Hopkins. I found out about him, and I got down for an evaluation Memorial Day weekend of 1988. They, I was told, I was yes, I was sick enough. I was one of four candidates at the time, but they hadn't gotten official permission to do the transplants yet. I was told to go home. It might be a long wait, as I knew it could be. It could be a couple of years. When they got official permission, they'd list me officially, and I'd be eventually put on a beeper system. Well, I went home that day. The next day, I was in my home telling my friend what had happened, and the phone rang, and it was the transplant coordinator I had seen the day before, and she said, “Claire, we got official permission to do the transplant 17 hours ago. We listed you last night, and we have a donor for you today.”
+No, no, no, actually, that's another incredible thing that happened. That didn't really happen that way. I never got called for the transplant into Johns Hopkins. I had heard that a young surgeon was coming from Stanford, California, to open up a center to do lung transplants in New England at Yale.
+
+[01:30:01] Art Bell:  
+Right.
+
+[01:30:01] Claire Sylvia:  
+They were never done in New England before. You always had to go out to Pittsburgh or Stanford or Johns Hopkins. I found out about him, and I got down for an evaluation Memorial Day weekend of 1988. They, I was told, I was yes, I was sick enough. I was one of four candidates at the time, but they hadn't gotten official permission to do the transplants yet. I was told to go home. It might be a long wait, as I knew it could be. It could be a couple of years. When they got official permission, they'd list me officially, and I'd be eventually put on a beeper system. Well, I went home that day. The next day, I was in my home telling my friend what had happened, and the phone rang, and it was the transplant coordinator I had seen the day before, and she said, “Claire, we got official permission to do the transplant 17 hours ago. We listed you last night, and we have a donor for you today.”
 
 [01:30:56] Art Bell:  
 Wow!
@@ -3100,13 +3106,13 @@ Well, when I was there in beginning at the border checkpoint, that you are you s
 Well, the truck checkpoint. Now, if you came on the train, the Kowloon-Canton Railway, then you come in a little bit further to the west. But I'm directly overlooking the truck route on the highway that cuts over the New Territories.
 
 [02:54:45] Art Bell:  
-Did you come by train or?
+Mm-hmm. Um-
 
-[02:54:48] Caller 36 (Betty Story):  
-I came.
+[02:54:47] Caller 36 (Betty Story):  
+Did you come by train or did you come by-
 
-[02:54:49] Art Bell:  
-No, I came by train.
+[02:54:48] Art Bell:  
+I came- I- no, I came by train.
 
 [02:54:50] Caller 36 (Betty Story):  
 If you came by train, then you would have come in about a mile west of where I'm sitting right now, where the trains come in. I'm talking right now about the eighteen wheelers that are nose to nose and toes to toes going across the New Territories road, and I have direct access to that right now, and I've been taping it almost all afternoon. I was so surprised.
@@ -3733,7 +3739,13 @@ Someone would die. And in reality, and this is the part we have to come to grips
 Yep.
 
 [03:26:32] Caller 44 (Carrie):  
-It's the one thing we don't escape is we will die. And if I had not been born a diabetic, if I had been healthy and my organs were available, I would rather have them provide life for someone else. I-I met twins this past-no, they weren't twins; they were brothers. Anyway, this past year, and one of them had received a kidney from the same donor that gave the liver to Mickey Mantle. That donor provided eyes, lungs, heart. There were so many people that were saved by that one donor's death, and it was a decision that that donor made before he died-that my organs can go to help people's lives.
+It's the one thing we don't escape is we will die. And if I had not been born a diabetic, if I had been healthy and my organs were available, I would rather have them provide life for someone else. I-I met twins this past-no, they weren't twins; they were brothers. Anyway, this past year, and one of them had received a kidney from the same donor that gave the liver to Mickey Mantle. That donor provided eyes, lungs, heart. There were so many people that were saved by that one donor's death.
+
+[03:27:09] Art Bell:  
+Yes.
+
+[03:27:09] Caller 44 (Carrie):  
+And it was a decision that that donor made before he died-that my organs can go to help people's lives.
 
 [03:27:17] Art Bell:  
 All right, the hard question then for you too-if it had really come down to it, and there had not been a human organ available, but had been an animal organ available,

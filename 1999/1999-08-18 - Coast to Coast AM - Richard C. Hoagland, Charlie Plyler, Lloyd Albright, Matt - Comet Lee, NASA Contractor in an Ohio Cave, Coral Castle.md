@@ -1309,10 +1309,13 @@ So somebody took what you did in terms of what you thought might be Doppler shif
 That's correct.
 
 [01:16:45] Art Bell:  
-And projected that.
+And projected that -
 
 [01:16:46] Charlie Plyler:  
 I believe so. Yes.
+
+[01:16:47] Art Bell:  
+change.
 
 [01:16:48] Richard C. Hoagland:  
 Charlie, let me try to get something straight here. You're saying that this low frequency is or ultra low frequency is like a standing wave, and the frequency is related to the wavelength, which is how you derive the distance to the hypothetical object in your model, right?
@@ -1831,7 +1834,7 @@ The Millennium Group knows Mike Bara, who knows Richard C. Hoagland, who has the
 So he won't be offended by my disclosure of whatever, if this is true or not. Basically, two days ago, the Millennium Group website, according to him, and I've never been to the website before, was the front end to a psychic 900 type of group where you pay. He was very distraught over the fact that in this Cassini question, the paper that information in that document has changed within the past two days, and he has proof of that, whatever that may be. So this all comes back to I think that this man is extremely hysterical, distraught over his divorce, and I in the conversation I have with him, I'm thoroughly convinced that we have nothing to worry about.
 
 [01:40:13] Art Bell:  
-All right, Matt.
+All right. Matt, I -
 
 [01:40:13] Richard C. Hoagland:  
 Let me raise one more question, Matt.
@@ -3127,8 +3130,8 @@ I know.
 [02:44:06] Caller 7 (Dave):  
 It really scares me.
 
-[02:44:08] Richard C. Hoagland:  
-Wait. What I find interesting, and it's really interesting, sir, is that we have three different sources now. We got the Jeffersonian, the Caldwell papers.
+[02:44:07] Richard C. Hoagland:  
+Well, now, wait, wait, wait. Wait. What I find interesting, and it's really interesting, sir, is that we have three different sources now. We got the Jeffersonian, the Caldwell papers.
 
 [02:44:16] Art Bell:  
 Oh yeah.

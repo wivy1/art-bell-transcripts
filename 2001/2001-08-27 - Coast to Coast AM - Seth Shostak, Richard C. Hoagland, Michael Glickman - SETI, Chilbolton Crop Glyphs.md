@@ -11,7 +11,7 @@ All right, let's rumble up toward the Bay Area and meet up with Seth Shostak. We
 It's a pleasure to be here, Art.
 
 [00:00:15] Art Bell:  
-All right, Seth. I know that you are by now very well aware of the incredible crop circle at Chilbolton, the ones in Great Britain that have been popping up in recent days, and there is this absolutely astounding one, which is more like a glyph, I would say, than a crop circle as we've come to understand crop circles, which would appear to be an answer to the SETI signal the Bigun sent out back in 1974. But before we get to your take on those, and I know you've got those on your screen, so we can talk about them as the hour wears on. And Richard joins us at the bottom of the hour. Before we get your actual take on all of this, tell everybody the technical details as you know them about the signal that was sent out.
+All right, Seth. I know that you are by now very well aware of the incredible crop circle at Chilbolton, the ones in Great Britain that have been popping up in recent days, and there is this absolutely astounding one, which is more like a glyph, I would say, than a crop circle as we've come to understand crop circles, which would appear to be an answer to the SETI signal, the big 'un sent out back in 1974. But before we get to your take on those, and I know you've got those on your screen, so we can talk about them as the hour wears on. And Richard joins us at the bottom of the hour. Before we get your actual take on all of this, tell everybody the technical details as you know them about the signal that was sent out.
 
 [00:01:04] Seth Shostak:  
 Well, Art, that was done as you just said in November 1974. So that's what something like 27 years ago now.

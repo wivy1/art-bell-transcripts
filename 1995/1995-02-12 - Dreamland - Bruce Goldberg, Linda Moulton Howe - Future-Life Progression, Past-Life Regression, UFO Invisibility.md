@@ -431,10 +431,10 @@ I have said that the random firing of synapses.
 [00:40:39] Bruce Goldberg:  
 Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out-of-body experiences, are when people are floating in the air and they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
 
-What about the sexual dreams? Does that mean that all these sexual dreams people have, they're trying to do have to county? I mean, you know, it's not quite. Some of them are just wishful thinking, sure. Some of them are actual reviews of real past and future experiences, and some of them are nothing but a big, you might say, antipasto of just things that are going on in different levels. So I wouldn't sell the farm, based on a dream.
+What about the sexual dreams? Does that mean that all these sexual dreams people have, they're trying to do half the county? I mean, you know, it's not quite. Some of them are just wishful thinking, sure. Some of them are actual reviews of real past and future experiences, and some of them are nothing but a big, you might say, antipasto of just things that are going on in different levels. So I wouldn't sell the farm, based on the-
 
 [00:41:20] Art Bell:  
-I talked to somebody the other day, doctor, who said we're talking about falling dreams. He said, “I actually have come to the point where I'll have a falling dream and I'll wake up- or, no, wrong. I'll realize midway down, actually realize that I'm dreaming. And in order to have the experience, I willed myself to go ahead and fall the rest of the way.” Yeah. And he said, “I landed or crashed more like it and laughed and got up and shook myself off and woke up.”
+A dream. I talked to somebody the other day, doctor, who said we're talking about falling dreams. He said, “I actually have come to the point where I'll have a falling dream and I'll wake up- or, no, wrong. I'll realize midway down, actually realize that I'm dreaming. And in order to have the experience, I willed myself to go ahead and fall the rest of the way.” Yeah. And he said, “I landed or crashed more like it and laughed and got up and shook myself off and woke up.”
 
 [00:41:52] Bruce Goldberg:  
 Well, he had- now, see, now that you you now change the terminology. Now he had a lucid dream, which means that you now know that you're dreaming, which really changes the rules now. The lucid dream is actually almost a somnambulistic or very deep level hypnotic trance. Is really what you're doing when you're doing that.
@@ -475,7 +475,7 @@ Now, the patients who will not be able to recall, where of course I will tape th
 What is the process that will prevent recall? Do you suppose?
 
 [00:45:14] Bruce Goldberg:  
-Well, of course there are a couple things. Number one, if a person is receiving anything that's traumatic and they don't want to recall it, just like a person will not remember, you know, if you ask most people to describe what they were like in junior high school and high school, they will probably tell you they were the captain of the football team and had 17 cheerleaders, when in fact they probably had, you know, pen holders in their pockets and very thick glasses. You know, I mean people have a tendency to exaggerate their background to avoid the negativity.
+Well, of course there are a couple things. Number one, if a person is perceiving anything that's traumatic and they don't want to recall it, just like a person will not remember, you know, if you ask most people to describe what they were like in junior high school and high school, they will probably tell you they were the captain of the football team and had 17 cheerleaders, when in fact they probably had, you know, pen holders in their pockets and very thick glasses. You know, I mean people have a tendency to exaggerate their background to avoid the negativity.
 
 [00:45:37] Art Bell:  
 Well, then what leads you to believe that they would not exaggerate the existence of a past life or a future life? In other words, two fantasies.

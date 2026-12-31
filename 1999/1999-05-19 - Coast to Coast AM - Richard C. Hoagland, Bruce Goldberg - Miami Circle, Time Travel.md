@@ -647,7 +647,13 @@ Los Angeles, here once again is Dr. Bruce Goldberg. Doctor, welcome back.
 Thank you. All right. One of the things about time travelers from our future is they tend to speak fast. So I don't know if that's another clue to who I am, but-
 
 [00:33:31] Art Bell:  
-Well, just try and move toward 45 from 78.
+Well, just try and move toward-
+
+[00:33:32] Bruce Goldberg:  
+Okay.
+
+[00:33:33] Art Bell:  
+45 from 78.
 
 [00:33:33] Bruce Goldberg:  
 Okay. By the way, I don't want to tease your audience here. We're talking about time travel, and I don't want to make this a theoretical paradigm. So, like I've done in the past, if your listeners out there want to experience this themselves, they can click on to your homepage and onto my website. The homepage they can click on to the fifth dimensional travel exercise. That's a real exercise that will actually allow you to go back or forward in time. If you've got a computer, that's all you need. You can just click on. If you don't have a computer, and if only if you don't, then you're welcome to call my 1-800-527-6248, which spells out 1-800-K-A-R-M-A, The number four and the letter U, and that will hook you up to my office, and you'll get the exercise sent to you with other background material. All that information, of course, is on the website. So if you do have a computer, please don't call. Just the people who don't have computers.
@@ -2048,7 +2054,19 @@ Okay, well, this is going to disappoint some people. The Earth changes. That the
 No Atlantis rising, Lemuria?
 
 [01:51:22] Bruce Goldberg:  
-That ain't going to happen. Okay, you're not going to have the geographical disturbances that are beyond the usual range of the weather problems that we always have in the last you know couple of thousand years. No major continents has gone down, has it? So the weather problems are not going to be anything out of the ordinary. Oh, there'll be the weather may get warmer and this and that. As far as so, as far as the geophysical, you're not going to have the real major calamities that people are worried about. And by the way, Y2K is not the problem. It's not going to be a problem. And you can see what's going to happen in about seven months or so. You will not see a major issue with Y2K. People have to buy computers, maybe, but it's not going to be the power failures and so anyway, the future for the next 25 years on the level of fulfillment of happiness of technology and just lifestyle because of geophysical disturbances is quite bright. And economically, it's unbelievably bright.
+That ain't going to happen. Okay, you're not going to have the geographical disturbances that are beyond the usual range of the weather problems that we always have.
+
+[01:51:31] Art Bell:  
+Mm.
+
+[01:51:31] Bruce Goldberg:  
+In the last, you know, couple of thousand years, no major continents has gone down, has it? So-
+
+[01:51:36] Art Bell:  
+No.
+
+[01:51:36] Bruce Goldberg:  
+The weather problems are not going to be anything out of the ordinary. Oh, there'll be the weather may get warmer and this and that. As far as so, as far as the geophysical, you're not going to have the real major calamities that people are worried about. And by the way, Y2K is not the problem. It's not going to be a problem. And you can see what's going to happen in about seven months or so. You will not see a major issue with Y2K. People have to buy computers, maybe, but it's not going to be the power failures and so anyway, the future for the next 25 years on the level of fulfillment of happiness of technology and just lifestyle because of geophysical disturbances is quite bright. And economically, it's unbelievably bright.
 
 [01:52:13] Art Bell:  
 Well, that's good to hear. That's really good to hear, especially economically. East of the Rockies, you're on the air with Doctor Goldberg. Hi.

@@ -686,10 +686,10 @@ Right. All right. Now here's my problem. Again, in my reading of Richard Preston
 That's right, and in fact, just a few years ago, two amateur astronomers in Colorado, two kids in college, picked up evidence of a meteor that was the size of a mountain, just coming by and coming grazing, you know, the area around the Earth.
 
 [00:50:38] Art Bell:  
-So they would see a very tiny amount of lateral movement that you could catch on a photographic plate. Right,
+So they would see a very tiny amount of lateral movement that you could catch on a photographic plate.
 
 [00:50:43] Michio Kaku:  
-And they did it with you know these are amateurs, and the United States Congress should pass a bill to make possible the systematic detection of these mountain-sized pieces of rock that just drift by the Earth, and come very close to creating havoc.
+Right, and they did it with you know these are amateurs, and the United States Congress should pass a bill to make possible the systematic detection of these mountain-sized pieces of rock that just drift by the Earth, and come very close to creating havoc.
 
 [00:51:03] Art Bell:  
 Because we're just playing the odds, right?
@@ -929,7 +929,7 @@ Like a coalition.
 This is inevitable. It's going to happen. You know, already the United States is dependent on Asia. It's dependent on Europe. They are dependent on us.
 
 [01:08:19] Art Bell:  
-Witness the crash in the Oriental stock.
+Witness the crash in the Orient, uh, stock-
 
 [01:08:22] Michio Kaku:  
 That's right. It's already beginning to affect the United States in terms of depressed prices for certain products, dumping and stuff. So, and the Internet is the beginning of a type one telephone system. That's what the Internet is. So we are already entering a the beginning of a type one. Again, it's going to take another 100 years, and in 100 years, Europe will be a European Union. Okay, and remember that the tribes of Europe have been killing each other for 10,000 years ever since the Ice Age ended. They've been slaughtering each other for 10,000 years, and in 100 years, we're going to see the emergence of a united Europe. Okay, it's already happening with the European Union. So what I'm saying is precisely how it happens. I don't know politically, but I know that just by looking at the laws of physics, it's inevitable. This is going to happen, and I'm seeing it happen. That's why I'm quite optimistic.
@@ -986,7 +986,7 @@ Well, it's possible. For example, H.G. Wells, in his one of his famous novels, h
 Okay.
 
 [01:12:29] Michio Kaku:  
-These are wormholes. Okay, in the sense that these glasses are nothing but openings, gateways to other points in space and time. Okay, and in that way, you can access different regions of space and time. However, the energy requirements are fabulous. Either you have negative matter, or you have enormous amounts of positive matter in the form of like a black hole, and they would allow you to open up regions of space and time that we consider impossible. Now, this also means that we physicists are looking at time machines very seriously now. Now, at this point, you may think that we physicists have gone off the deep end, but there are now about several hundred articles published in Physical Review and other journals, looking very seriously now at if negative matter exists, if we can access large amounts of positive matter, and you can bend space. Why not bend time as well? There was an article in Scientific American, just a few articles.
+These are wormholes. Okay, in the sense that these glasses are nothing but openings, gateways to other points in space and time. Okay, and in that way, you can access different regions of space and time. However, the energy requirements are fabulous. Either you have negative matter, or you have enormous amounts of positive matter in the form of like a black hole, and they would allow you to open up regions of space and time that we consider impossible. Now, this also means that we physicists are looking at time machines very seriously now. Now, at this point, you may think that we physicists have gone off the deep end, but there are now about several hundred articles published in Physical Review and other journals, looking very seriously now at if negative matter exists, if we can access large amounts of positive matter, and you can bend space. Why not bend time as well? There was an article in Scientific American, just a few artic-
 
 [01:13:31] Art Bell:  
 Right, you've laid all the foundation for that with regard to mass and the bending that goes on, and I understand all of that. That makes sense to me now. So you're saying, if we can find negative matter, somehow or another, then without having to have a black hole and a wormhole and all the rest of it, we may be able to travel in time.
@@ -1163,7 +1163,13 @@ Excellent. Well, go right ahead.
 Okay, I have actually a question for you. Initially, I'd like to know if there's any possibility that down the line you might start a series on discussing spirituality and its relationship to science.
 
 [01:23:35] Art Bell:  
-Well, I do that an awful lot on this program. So, okay. Yes.
+Well, I do that an awful lot on this program. So-
+
+[01:23:39] Caller 1 (Jack):  
+Okay.
+
+[01:23:40] Art Bell:  
+Yes.
 
 [01:23:40] Caller 1 (Jack):  
 Well, I mean, I've been listening to you for roughly about a month and a half, so I haven't come across it yet.
@@ -1247,7 +1253,7 @@ But if something got in its way, like airplane in flight, for example, what woul
 See, I don't know. You see, we have only the barest equations that allow for negative matter. How it interacts electromagnetically, we don't know. We don't know its electromagnetic properties, and that's what happened if you bumped into it. If you bumped into it, your electrons bump into its electrons, and then the electromagnetic force takes over. So we really don't know at that point. It's still quite hypothetical. However, the interesting thing is that this is the gasoline for a time machine. No, in the movie Back to the Future, they used plutonium in a DeLorean, and we now know that plutonium is not enough. You know, my mentors at Harvard were the ones who built the atomic bomb, and even that is not enough for an engine for a DeLorean to take you backwards in time, you really need either the power of a black hole or negative matter. One of the two.
 
 [01:29:22] Art Bell:  
-Well, I'm not even plutonium wasn't enough for a DeLorean. West of the Rockies, you're on the air with Dr. Michio Kaku. Hi.
+Well, I'm not- Even plutonium wasn't enough for a DeLorean. West of the Rockies, you're on the air with Dr. Michio Kaku. Hi.
 
 [01:29:30] Caller 2 (Jamie):  
 Hi. My name is Jamie.

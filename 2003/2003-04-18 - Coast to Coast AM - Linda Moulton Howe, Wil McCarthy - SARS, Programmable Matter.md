@@ -21,13 +21,7 @@ Then there's a one other big piece of news that's rolling around right now, and 
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:36] Art Bell:  
-Never thought I'd be a special guest host.
-
-[00:23:39] Art Bell:  
-Ha!
-
-[00:23:40] Art Bell:  
-Thank you, Ross. SARS, SARS and lies. There's a lot of organizations that, in my opinion, been lying their asses off about SARS. Chinese organizations. I'm sure. U.S. organizations, English organizations, all sorts of world health organizations of varying sorts, not be the one necessarily, although I don't exclude it either. I think a lot of people have been telling a lot of untruths about SARS. We'll try and get to the bottom of some of it coming up in a moment with Linda Moulton Howe. If you'll just stay right where you are. All right, Linda Moulton Howe has been a science reporter for this program for years and years and years. Continues to contribute. She has produced and authored many books on the strange, the unusual. She has produced award-winning documentaries on the environment and was once Miss Idaho. Matter of fact, she's looking into SARS for us, and here she is from Philadelphia, Pennsylvania. Hey, Linda.
+Never thought I'd be a special guest host. Ha! Thank you, Ross. SARS, SARS and lies. There's a lot of organizations that, in my opinion, been lying their asses off about SARS. Chinese organizations. I'm sure. U.S. organizations, English organizations, all sorts of world health organizations of varying sorts, not be the one necessarily, although I don't exclude it either. I think a lot of people have been telling a lot of untruths about SARS. We'll try and get to the bottom of some of it coming up in a moment with Linda Moulton Howe. If you'll just stay right where you are. All right, Linda Moulton Howe has been a science reporter for this program for years and years and years. Continues to contribute. She has produced and authored many books on the strange, the unusual. She has produced award-winning documentaries on the environment and was once Miss Idaho. Matter of fact, she's looking into SARS for us, and here she is from Philadelphia, Pennsylvania. Hey, Linda.
 
 [00:24:50] Linda Moulton Howe:  
 Oh, thanks, Art. It's great to hear you back in the saddle again.
@@ -405,7 +399,7 @@ Oh.
 If you don't add a proton, you can add electrons to an atom without adding a proton, but it takes a lot of energy to hold the electrons in.
 
 [00:54:07] Art Bell:  
-I've always wanted to ask this. I, when I was a youngster, and in Media, Pennsylvania, is where I got my first ham license. I had a physicist, a nuclear physicist, who was my mentor, my elder in ham radio, and you know what he was working on? He was working on ways to get atomic reactions from materials other than plutonium and materials other than we normally get atomic reactions from. Was that a blind alley, or is that still possible in the world?
+I've always wanted to ask this. I, when I was a youngster, and in Media, Pennsylvania, is where I got my first ham license. I had a physicist, a nuclear physicist, who was my mentor, my Elmer in ham radio, and you know what he was working on? He was working on ways to get atomic reactions from materials other than plutonium and materials other than we normally get atomic reactions from. Was that a blind alley, or is that still possible in the world?
 
 [00:54:43] Wil McCarthy:  
 I think that people are still looking into that, particularly in nuclear fusion, more than in nuclear fission. Fusion involves taking light atoms and sort of banging them together to make heavier elements and release energy in the process. And I think that a lot of physicists are looking into new ways to produce fusion with you know the hope of maybe producing cold fusion someday.
@@ -1889,10 +1883,10 @@ Okay, if I were to create one of these things to simply change the pigment in sa
 A man who thinks on the darker side of things, but he has a point. Sprinkle the dust and then turn it into plutonium.
 
 [02:34:47] Wil McCarthy:  
-First of all, if it were dust, you'd have a hard time communicating with it. You'd have a hard time getting energy to it to make it do anything. But also, it is not possible to make this radioactive. Radioactivity is a property of the atomic nucleus. When you make the nucleus more massive, when you make the nucleus unstable, that's when you get radioactivity. By moving electrons around, there isn't any way to affect the nucleus. So you're not going to.
+First of all, if it were dust, you'd have a hard time communicating with it. You'd have a hard time getting energy to it to make it do anything. But also, it is not possible to make this radioactive. Radioactivity is a property of the atomic nucleus. When you make the nucleus more massive, when you make the nucleus unstable, that's when you get radioactivity. By moving electrons around, there isn't any way to affect the nucleus. So you're not going to destabilize-
 
 [02:35:15] Art Bell:  
-You could certainly change the world by making all the brunettes out there blonde overnight.
+Although you could cer- You could certainly change the world by making all the brunettes out there blonde overnight.
 
 [02:35:21] Wil McCarthy:  
 Yeah, changing people's hair would be pretty difficult. I mean, you'd have to design almost like a little jacket that would fit around the outside of every hair, and then sort of change the color of that.

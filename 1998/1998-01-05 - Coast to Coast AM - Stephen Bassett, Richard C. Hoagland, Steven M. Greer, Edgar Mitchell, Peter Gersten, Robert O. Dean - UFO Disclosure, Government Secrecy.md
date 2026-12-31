@@ -199,7 +199,7 @@ Well, this is true. I mean, this has always been the case. A lot of people, beli
 Okay, Stephen.
 
 [00:32:33] Stephen Bassett:  
-Gone and made queries and basically told to, you know, go away.
+Have gone and made queries and basically told to, you know, go away. Don't bother.
 
 [00:32:35] Art Bell:  
 Stephen, you work with the government that we have elected. That's what you do. Do you agree or disagree that there is another government pulling strings, one that we have not elected?
@@ -857,10 +857,16 @@ I agree. That is definitely new. But is it a disclosure? We should have been. We
 Well, it sounds to me like you have given up on the government. You who have filed so many FOIA requests, and an FOIA request is something that our own government has allowed. That I take it you have no faith in. In other words, citizens can file a request for information that previously has been filed away as secret in one way or another, and they try and declassify as much of it as possible.
 
 [02:21:34] Robert O. Dean:  
-Can I slip in here, Fred?
+Art? Art, can I slip in here for a minute?
 
 [02:21:36] Art Bell:  
-Yeah, you absolutely may. I just wanted to clear up what an FOIA request was. Now, Robert O. Dean,
+Yeah, you absolutely may. I just wanted to clear up what an FOIA
+
+[02:21:40] Robert O. Dean:  
+Right. Okay.
+
+[02:21:40] Art Bell:  
+Request was. Now, Robert O. Dean,
 
 [02:21:42] Robert O. Dean:  
 I have a great respect for Peter's opinion and his legal opinion. I would have to turn to, but I will not give up on the constitutional system or the American people. And one of the things that I have believed for a long time is that if the American people can become informed of what the hell's going on, then they themselves can act through their elected representatives and put this in the back in the constitutional process where it should have been in the first place. And we might save the Constitution. As it is right now, the average American is totally unaware of the seriousness of this crisis, and the government, as we know it, are not the policy makers on this damn thing. Who is? Who's behind the deceit and deception? I believe that the system can be made to work, Peter, and I believe that if the people can become informed, that they themselves can bring the pressure upon the Congress to do something. And I do believe congressional hearings are called for. We're facing probably the most serious threat we've faced probably in the last 200 years, and the American people simply don't know. And we've got to do it. I've been trying this through what I call the grassroots process, and I've been speaking out quite continually here for now a couple of years. And I find that the people are respond well to what I've had to say. They're dying to know more about this. They really are hungry for the truth. So I will not give up on the system. I think it will work if we can make it work, and we've got to get the people involved.
@@ -1007,13 +1013,28 @@ We're talking about national security, and whose security are we talking about h
 Okay, national security. Let me tell you, Congress is not going to be allowed to talk about national security hearings issues in front of the press-they're not going to be able to do it.
 
 [02:29:16] Stephen Bassett:  
-Who won't be here if I could? Fellows, let me step in for a second. What intrigues me about this discussion? There's several things that intrigue me. The first one is this: the everyone brings into this field their own particular background, and they're going to have to deal with the field in the basis of where they're coming from. And of course, this is what paradigm is all about: reviewing the world and then rechanging it, always again from a single perspective. Peter, of course, comes from a background of law and particularly criminal law, which is a fundamentally an adversarial process in which you take on an adversary. And as a result, he's approaching it that way. He's using that kind of terminology. Some, Bob, on the other hand, has kind of worked with the government. He's been there. He's been in the military. He has a lot of affection for the military. He served well, and I think he enjoyed his service. So he wants to see a bridge occur in which we're really kind of partnering our way to this paradigm. So what you have are two different life approaches to the same issue. But what's more important, the point I'd like to make is this: what I these kinds of discussions are what I call pre-paradigm analysis, meaning that intelligent people, not a few but thousands, and even institutions and think tanks, sitting around and discussing these things, this pre-paradigm analysis of how we take this and what is going to work, what's not going to work, what may be going on, so that as we move through disclosure, we have a platform from which to build. Unfortunately, since the media is hard to describe, the media they're virtually it's a joke to them. Academia is frozen solid with silence, and the government, of course, is playing a game. There is no pre-paradigm analysis. We're building up to the big surprise. This is a big mistake. I love this kind of talk. I love to see it.
+Who won't be here if I could? Fellows, let me step in for a second. What intrigues me about this discussion? There's several things that intrigue me. The first one is this: the everyone brings into this field their own particular background, and they're going to have to deal with the field in the basis of where they're coming from. And of course, this is what paradigm is all about: reviewing the world and then rechanging it, always again from a single perspective. Peter, of course, comes from a background of law and particularly criminal law, which is a fundamentally an adversarial process in which you take on an adversary. And as a result, he's approaching it that way. He's using that kind of terminology. Some, Bob, on the other hand, has kind of worked with the government. He's been there. He's been in the military. He has a lot of affection for the military. He served well, and I think he enjoyed his service. So he wants to see a bridge occur in which we're really kind of partnering our way to this paradigm. So what you have are two different life approaches to the same issue. But what's more important, the point I'd like to make is this: what I these kinds of discussions are what I call pre-paradigm analysis, meaning that intelligent people, not a few but thousands, and even institutions and think tanks, sitting around and discussing these things, this pre-paradigm analysis of how we take this and what is going to work, what's not going to work, what may be going on, so that as we move through disclosure, we have a platform from which to build. Unfortunately, since the media is hard to describe, the media they're virtually it's a joke to them. Academia is frozen solid with silence, and the government, of course, is playing a game. There is no pre-paradigm analysis.
+
+[02:31:10] Robert O. Dean:  
+Stephen, let's face this-
+
+[02:31:11] Stephen Bassett:  
+We're building up to the big surprise. This is a big mistake. I love this kind of talk. I love to see it. We need to make-
 
 [02:31:16] Robert O. Dean:  
-We need to face the reality, Stephen, that the media is not a free media in this country any longer.
+Let's face the reality, Stephen, that the media is not a free media in this country any longer.
 
-[02:31:21] Stephen Bassett:  
-That's right. A certain amount of that too. But I mean, Art we know is free and wild and woolly.
+[02:31:21] Art Bell:  
+That's right.
+
+[02:31:22] Stephen Bassett:  
+A certain amount of that too. But-
+
+[02:31:24] Robert O. Dean:  
+I mean-
+
+[02:31:24] Stephen Bassett:  
+Art we know is free and wild and woolly.
 
 [02:31:28] Art Bell:  
 Yeah. Well, everybody should monitor carefully for a nuclear device going off in Pahrump. Listen, Peter, I'm not sure that I disagree with you. I may agree with you. I think that we are not going to know what they don't want us to know. Period.
@@ -1043,7 +1064,7 @@ How much? How much, Peter?
 Technically, he's absolutely right. Bill Gates could go to the moon.
 
 [02:33:20] Peter Gersten:  
-Exactly.
+Exactly. Let's go!
 
 [02:33:20] Stephen Bassett:  
 Of course, many people wish he would, but he could go to the moon just out of the money he spends on his utility bills.

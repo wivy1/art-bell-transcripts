@@ -53,7 +53,13 @@ See?
 Yeah, I've been listening to you for about eight months. My cousin put me onto you.
 
 [00:11:42] Art Bell:  
-Wait a minute, it's coming to me. It's coming to me. Something's coming to me. Ah? Oh, you're north, right? Oh oh, you're in Canada.
+Wait a minute, it's coming to me. It's coming to me. Something's coming to me. Ah? Oh, you're north, right? Oh, oh.
+
+[00:11:48] Caller 1:  
+Yeah.
+
+[00:11:48] Art Bell:  
+You're in Canada.
 
 [00:11:49] Caller 1:  
 That's right.
@@ -1280,13 +1286,19 @@ You see, so then things may be getting better. That's a bit of good news for ton
 Thanks, Art.
 
 [01:19:55] Art Bell:  
-I did. I took a picture, a webcam picture, with myself holding your book. I have it right here.
+I did. I took a picture, a webcam picture, with myself holding your book. It's-
 
-[01:20:00] James Van Praagh:  
+[01:19:59] James Van Praagh:  
+I have it right here.
+
+[01:20:00] Art Bell:  
 Oh, you do?
 
+[01:20:01] James Van Praagh:  
+I do.
+
 [01:20:01] Art Bell:  
-I do. Yeah, it's a really nice book.
+Yeah, it's a really nice book.
 
 [01:20:03] James Van Praagh:  
 Thank you very much.
@@ -1790,7 +1802,7 @@ How can they communicate?
 Yes, sir. Thank you.
 
 [01:47:55] James Van Praagh:  
-I knew you were going to ask that, from the psychic.
+I knew you were going to ask that because I'm psychic.
 
 [01:47:57] Art Bell:  
 Can't resist.

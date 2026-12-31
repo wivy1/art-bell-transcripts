@@ -2803,7 +2803,7 @@ Okay.
 All right. What is your prediction?
 
 [02:00:26] Caller 34 (Louis):  
-I believe- I believe we're going to see awakening with the spiritual reality. That, in other words, I believe that we're going to see people getting close to God because I believe that this year coming up, the United States will release a lot of stuff about UFOs or life after death or things we didn't know before, and I think, especially over there where the Pope lives, that I think the Pope is back on to make it this year. I think we're going to see giants across religious circles pass on.
+I believe- I believe we're going to see awakening with the spiritual reality. That, in other words, I believe that we're going to see people getting close to God because I believe that this year coming up, the United States will release a lot of stuff about UFOs or life after death or things we didn't know before, and I think, especially over there where the Pope lives, that I think the Pope is not going to make it this year. I think we're going to see giants, as far as religious circles, pass on.
 
 [02:01:04] Art Bell:  
 Well, how he's made it this far, I don't know.

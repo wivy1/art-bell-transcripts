@@ -2194,10 +2194,10 @@ Yeah, yeah.
 Which could land you in a mental institution.
 
 [01:50:45] Caller 17:  
-Right now, this is what all the prophets did, and they were considered that crazy too. I mean, if they came back today, any of the prophets, they would probably be put in an institution, as you say. Well,
+Right now, this is what all the prophets did, and they were considered that crazy too. I mean, if they came back today, any of the prophets, they would probably be put in an institution, as you say.
 
 [01:50:57] Art Bell:  
-I wonder when they put you in, and then did your examination, and tried to determine if you were sane or not. What does a psychiatrist would have to say about you?
+Well, I wonder when they put you in, and then did your examination, and tried to determine if you were sane or not, what a psychiatrist would have to say about you.
 
 [01:51:07] Caller 17:  
 I think he'd probably be under the old structure, which you know tries to put dysfunctional make people functional and put them back in a dysfunctional society, which

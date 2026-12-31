@@ -568,7 +568,13 @@ I'm sure I have. I've had just about everybody. So.
 Yeah, this particular individual is quite. He and I have clashed. I know him on a personal level, and I happen to know the man is. He's driven by money, and it's a shame.
 
 [01:00:07] Art Bell:  
-You would think that that would be so. Well, maybe not so obvious to the individual named. I let's not name him. All right, let's move on a little bit. I do want to talk about exorcism. You know, people have an image of exorcism, which most likely, almost certainly, has been formed by movies. I would say, right?
+You would think that that would be so. Well, maybe not so obvious to the individual named. I- let's not name him. All right.
+
+[01:00:17] Jack Ashcraft:  
+I'm not.
+
+[01:00:18] Art Bell:  
+Let's move on a little bit. I do want to talk about exorcism. You know, people have an image of exorcism, which most likely, almost certainly, has been formed by movies. I would say, right?
 
 [01:00:34] Jack Ashcraft:  
 Yes.
@@ -1638,7 +1644,7 @@ My mother's been listening to you for years.
 Okay, sir. Please, I appreciate the greetings, but we have little time. And if you have a question for the father, I'd appreciate it.
 
 [02:12:35] Caller 11:  
-Yes, sir, Father Ashcraft. What I have to ask is this one simple situation: God gave us the ability to have free will. He gave us the ability to think for ourselves and do what we want to do, and have the ability to be as good as we want to be, or as sinful as we want to be. And from what I was told by one very intelligent minister that I ran across in my lifetime, I was told that the only way that he can truly do that was to remove himself and remove all evidence of himself from - his existence to be able to give us the ability to have free will. Because if we were to look up in the sky, it would be like a police officer looking down and saying, "Yes, you've got to do what you have to do because I'm watching you." If he had the ability to do that, and if he truly removed himself from our lives so that we had the ability to have free will, then why are the Satanists and the very religious people trying to use the basis of a book and everything trying to scare us into doing the right thing when he alone gave us the ability to create our own decisions as we see fit and to leave it up to us to be a good person or not?
+Yes, sir, Father Ashcraft. What I have to ask is this one simple situation: God gave us the ability to have free will. He gave us the ability to think for ourselves and do what we want to do, and have the ability to be as good as we want to be, or as sinful as we want to be. And from what I was told by one very intelligent minister that I ran across in my lifetime, I was told that the only way that he can truly do that was to remove himself and remove all evidence of himself from- for- of his existence to be able to give us the ability to have free will. Because if we were to look up in the sky, it would be like a police officer looking down and saying, "Yes, you've got to do what you have to do because I'm watching you." If he had the ability to do that, and if he truly removed himself from our lives so that we had the ability to have free will, then why are the Satanists and the very religious people trying to use the basis of a book and everything trying to scare us into doing the right thing when he alone gave us the ability to create our own decisions as we see fit and to leave it up to us to be a good person or not?
 
 [02:14:03] Art Bell:  
 All right. Thank you. Father?
@@ -1704,13 +1710,31 @@ I apologize. I apologize for these drops. I don't know what's going on with this
 All right, that is going to take another show to properly digest. We could talk a great deal about this. Do you believe, Father, just sort of at the end of the program here, that God-and I'm sure you do-created the world as suggested in Genesis in a matter of days?
 
 [02:18:14] Jack Ashcraft:  
-I do. I take a very literal approach to the Genesis account of creation. I believe that God created everything that exists just as it says in Genesis. I am in complete agreement with the work of an organization called Answers in Genesis, which you might be familiar with. Ken Ham would be an excellent person to talk to sometime if you have the opportunity.
+I do. I take a very literal approach to the Genesis account of creation. I believe that God created everything that exists just as it says in Genesis. I am in complete agreement with the work of an organization called Answers in Genesis-
+
+[02:18:36] Art Bell:  
+Mm-hmm.
+
+[02:18:36] Jack Ashcraft:  
+Which you might be familiar with. Ken Ham would be an excellent person to talk to sometime-
+
+[02:18:40] Art Bell:  
+Uh-huh.
+
+[02:18:40] Jack Ashcraft:  
+If you have the opportunity.
 
 [02:18:41] Art Bell:  
 And so, all the evidence of evolution is what?
 
 [02:18:47] Jack Ashcraft:  
-Well, there is no evidence of macroevolution. I will, I would not argue microevolution, nor would any other creationist. But there is no evidence of macroevolution. That's where we have a contention.
+Well, there is no evidence of macroevolution.
+
+[02:18:50] Art Bell:  
+Uh-huh.
+
+[02:18:51] Jack Ashcraft:  
+I will, I would not argue microevolution, nor would any other creationist. But there is no evidence of macroevolution. That's where we have a contention.
 
 [02:19:01] Art Bell:  
 Well, despite that lack of evidence, if I concede that point, that still doesn't mean that the larger evolution that science talks of is not real.

@@ -1805,7 +1805,25 @@ Well, new wine is another metaphor for Phoenix, rebirth from the ashes of the ol
 Are you surprised, or were you surprised that, listening to the reversals, they were obviously aware of the larger agenda? I mean, after all, we're talking about a couple of PR guys here.
 
 [02:07:57] Richard C. Hoagland:  
-Yeah, I was not surprised. Let me tell you what I think we ought to caution everybody. Oates himself called them NASA scientists, and that's an honest mistake because David is not privy. I mean, he doesn't follow this stuff. So everybody thinks that when NASA's people open their mouth, they're scientists. No, they're not. They are PR flacks.
+Yeah, I was not surprised. Let me tell you what I think we ought to caution everybody. Oates himself called them NASA scientists, and that's an honest mistake because David is not privy. I mean, he doesn't follow this stuff. So-
+
+[02:08:07] Art Bell:  
+Right.
+
+[02:08:08] Richard C. Hoagland:  
+Everybody thinks that when NASA's people open their mouth, they're scientists. No-
+
+[02:08:10] Art Bell:  
+Right.
+
+[02:08:10] Richard C. Hoagland:  
+They're not. They are-
+
+[02:08:11] Art Bell:  
+Right.
+
+[02:08:11] Richard C. Hoagland:  
+They are PR flacks.
 
 [02:08:12] Art Bell:  
 Right.
@@ -2372,7 +2390,7 @@ So this is the pyramid inch, and the inch equivalent to a year, and all that, ri
 Well, that's part of it. Okay. It also has to do with the fact that the only way that the pyramid could be lined up, such as it is, true north, true south, and so forth, is for it to have had a as a reference point a polar star. There are only two times in the last 6,000 years when we've had a polar star exactly where it had to be to line up that pyramid, one was June 21st, 2144 BC, which is right around the commonly accepted time for the construction, beginning of construction of the pyramid. The other is June 21, 3434 BC, and there's a lot of evidence to support the pyramid being around at that time, having to do with Native American cultures. There's a stone type used in the pyramid, using the capstone, using used to build the capstone and the sarcophagus, which is only found in one other part of the world, and that happens to be just a few miles outside of Racine, Wisconsin.
 
 [02:46:34] Richard C. Hoagland:  
-Well, the problem is there is no capstone. There's a missing.
+Well, the problem is there is no capstone. There's a missing of several-
 
 [02:46:36] Caller 9:  
 Well, the capstone actually was found. It was found buried in a socket next to the Great Pyramid. It was. It was taken, and there's a, it's actually in the Museum of Cairo, but it's not on display. There's a mock-up of it on display. And-
@@ -2722,7 +2740,19 @@ Well, just knowing the president you're speaking of, he'll figure a way to turn 
 Well, it is a plus. That's my point. It's going to take. Look, we used to have a CBS when I was there. We used to say that NASA was the only agency that could snatch defeat from the jaws of victory. You know, you go to the moon and you make it seem boring and trivial and stupid, and no one ever goes back. Well, that's a cover, guys. It's really extraordinary, and our job, should we choose to accept it, Mr. Phelps, is to make sure they don't do it again this time.
 
 [03:10:07] Caller 12:  
-All right. Could Atlanta be some sort of maybe not Phoenix, but Atlanta? There's some sort of diversion. I mean, you were talking about fear. Phoenix, the last caller said that she didn't think people in Phoenix would, you know, that they're kind of take it well. Walking around, yeah, but in Atlanta, there's already the fear factor from the last three bombs.
+All right. Could Atlanta be some sort of maybe not Phoenix, but Atlanta? There's some sort of diversion. I mean, you were talking about fear. Phoenix, the last caller said that she didn't think people in Phoenix would, you know, that they're kind of-
+
+[03:10:22] Art Bell:  
+Take it well.
+
+[03:10:22] Caller 12:  
+Walking around.
+
+[03:10:23] Art Bell:  
+Yeah.
+
+[03:10:23] Caller 12:  
+Yeah, but in Atlanta, there's already the fear factor from the last three bombs.
 
 [03:10:27] Richard C. Hoagland:  
 But remember, Atlanta is not part of the celestial cartography, and Phoenix is, and we now can prove that going back to the first Apollo.

@@ -406,7 +406,13 @@ You just, you know, just today when I came back to Washington here to work with 
 Oh.
 
 [00:30:32] Robert Ghost Wolf:  
-So we are now down to a very few number of the original Hopi Sinom that are left. But you just don't go around and dig up sites like this. You don't do that kind of stuff, as grandfather Thomas would say, it's bad medicine, and it's going to unleash things that they might not consider.
+So
+
+[00:30:32] Art Bell:  
+So sorry.
+
+[00:30:32] Robert Ghost Wolf:  
+We are now down to a very few number of the original Hopi Sinom that are left. But you just don't go around and dig up sites like this. You don't do that kind of stuff, as grandfather Thomas would say, it's bad medicine, and it's going to unleash things that they might not consider.
 
 [00:30:53] Art Bell:  
 Well, I think though again
@@ -1729,13 +1735,25 @@ Oh yeah, and then think about it from the aspect if it's going to be the dead of
 Yeah, if you're living on the land completely, then you hardly notice it.
 
 [01:57:37] Dannion Brinkley:  
-But look at the countries that are like Eastern Europe,
+But look at the countries
+
+[01:57:38] Art Bell:  
+If you're li-
+
+[01:57:38] Dannion Brinkley:  
+That are like Eastern Europe,
 
 [01:57:40] Art Bell:  
-If you live in-
+If you live in a-
 
 [01:57:40] Dannion Brinkley:  
-That are emerging after 70 years of communist rule.
+That are emerging after
+
+[01:57:41] Art Bell:  
+That's right.
+
+[01:57:41] Dannion Brinkley:  
+70 years of communist rule.
 
 [01:57:43] Art Bell:  
 If you're in an apartment in L.A. or New York or Chicago, boy, do you notice?
@@ -1821,7 +1839,7 @@ That's pretty simple. And I'm willing to put out that plea for you.
 Thank you, sir.
 
 [02:07:39] Art Bell:  
-They do that by simply finding the local VA facility in their area, and there's a toll-free number to do that, or there's a website to do that, and send a valentine. They'll they'll they'll-
+They do that by simply finding the local VA facility in their area, and there's a toll-free number to do that, or there's a website to do that, and send a valentine. They'll-
 
 [02:07:51] Dannion Brinkley:  
 That's all.
@@ -2803,10 +2821,10 @@ If you had a life like Dannion's, it's like an eternity.
 Trust me, and listen. Three times I've had to go through the first 25 years. You know they don't like let me skip over a part, Barb. They I have to go back through that same stuff every time. So, and you know I would like to say something else. I would really like to have a near-death experience, not from being hit by a car, and what that young lady went through, but to be able to go and see these places and these levels, and then go to the light and know that she could stay there, and then to go back and check out hell again, and then to ease on back to the world sounds like pretty cool to me.
 
 [03:01:38] Art Bell:  
-Get to a computer and listen to that, Dan.
+Get to a computer and listen to that, Dan. I'm not kidding you.
 
 [03:01:40] Dannion Brinkley:  
-I'm going to.
+Oh, I'm going to.
 
 [03:01:41] Art Bell:  
 Young lady, did you hear that young lady the other morning explain that near-death?
@@ -2815,10 +2833,13 @@ Young lady, did you hear that young lady the other morning explain that near-dea
 No, uh-uh.
 
 [03:01:45] Art Bell:  
-I'm sorry.
+I'm sorry. You-
 
 [03:01:46] Dannion Brinkley:  
 You just like it when I'm on, huh, Barb?
+
+[03:01:46] Caller 7 (Barb):  
+But I have a computer.
 
 [03:01:48] Art Bell:  
 Well, then you've got to go listen to.
@@ -2941,10 +2962,10 @@ Wow!
 When you were getting ready to go through a, you like was changing jobs, and the insight that he gave you in that, I mean, showed. I mean, I can pick up things about that, Greg.
 
 [03:06:58] Caller 8 (Greg):  
-You know, Dannion, that scares me. You're right.
+You know, Dannion, that scares me. You're right. That-
 
 [03:07:01] Dannion Brinkley:  
-That's what gave you that strength, so that you two became bonded. And
+And that's what gave you that strength, so that you two became bonded. And-
 
 [03:07:04] Art Bell:  
 Dannion,
@@ -2962,7 +2983,7 @@ I, the thing that I called to ask you about was this. Shortly thereafter, he die
 Okay. Tell me.
 
 [03:07:32] Caller 8 (Greg):  
-In this dream, I was with him, and I've never had a near-death experience, but I was actually with him after he died, and it felt very real. And I-
+In this dream, I was with him, and I've never had a near-death experience, but I was actually with him after he died, and it felt very real. He and I were-
 
 [03:07:43] Dannion Brinkley:  
 This is the dream, or this is you with him?

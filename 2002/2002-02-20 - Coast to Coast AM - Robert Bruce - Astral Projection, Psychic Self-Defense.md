@@ -1688,13 +1688,25 @@ Who would I go to for help?
 Have a look in your local area and see if you can find a good practicing shaman or white witch or magician or somebody experienced with these things. If you can't, if you can get email access at all,
 
 [02:32:59] Caller 13 (Norma Jean):  
-I don't have a computer in my home, but I imagine I could go to the library or something.
+I don't have a computer in my home, but I imagine I could go to the library-
 
-[02:33:06] Robert Bruce:  
-Yes, you-
+[02:33:04] Art Bell:  
+Mm-hmm.
+
+[02:33:05] Caller 13 (Norma Jean):  
+Or someplace.
+
+[02:33:05] Robert Bruce:  
+Yes, she-
 
 [02:33:06] Art Bell:  
-All right, all right. Let's do that. Robert, I take it you have email access.
+All right, all right.
+
+[02:33:06] Robert Bruce:  
+Yes, she-
+
+[02:33:07] Art Bell:  
+Let's do that. Robert, I take it you have email access.
 
 [02:33:11] Robert Bruce:  
 Yes, yes. If you could email me at my website, go to `www.astraldynamics.com`, one word, lowercase.
