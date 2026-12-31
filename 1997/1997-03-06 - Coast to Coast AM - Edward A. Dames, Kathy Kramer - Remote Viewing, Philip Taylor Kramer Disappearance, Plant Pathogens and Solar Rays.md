@@ -1471,10 +1471,16 @@ Yes, calling from Anchorage.
 Yes, sir.
 
 [02:14:25] Caller 5:  
-I think this Ed Dames is is A phony.
+Yeah, I think this Ed Dames is a phony.
 
 [02:14:28] Art Bell:  
-Well, you're on the air with him, so what do you think is phony about?
+Well, you're on the air with him, so-
+
+[02:14:31] Caller 5:  
+Well, uh-
+
+[02:14:31] Art Bell:  
+What do you think is phony about?
 
 [02:14:32] Caller 5:  
 Well, for example, for example, that one gal asked a question, and you give well, it's a mix and match thing. She asked some definite things, but the type of things that you're coming up with.
@@ -1684,10 +1690,10 @@ All right. Where are you, sir?
 I'm the one from Washington D.C.
 
 [02:23:46] Art Bell:  
-Washington D.C. All right. Okay.
+Washington D.C. All right.
 
-[02:23:49] Caller 10:  
-Just as Dr. Len Horowitz contends, Ebola and AIDS are man-made, and that Joyce Riley contends the Gulf War was a big laboratory experiment.
+[02:23:48] Caller 10:  
+Okay. Just as Dr. Len Horowitz contends, Ebola and AIDS are man-made, and that Joyce Riley contends the Gulf War was a big laboratory experiment.
 
 [02:23:56] Art Bell:  
 Yes.
@@ -2040,10 +2046,10 @@ Hey, good morning, Art. Glad to talk to you. Listen, I had a question having to 
 All right, where are you?
 
 [02:47:06] Caller 14:  
-Oh, sorry, Kansas City,
+Oh, sorry, Kansas City, Missouri.
 
 [02:47:07] Art Bell:  
-Missouri. Kansas City, KCMO, the mighty, mighty 50,000 watts of attitude
+Kansas City, KCMO, the mighty, mighty 50,000 watts of attitude
 
 [02:47:13] Caller 14:  
 81 AM.
@@ -2184,10 +2190,10 @@ Yeah. Hi, Art.
 Yes, sir.
 
 [02:54:30] Caller 16 (Terry):  
-I'm. I was on a little bit ago. This is Terry in Reno.
+I'm, uh- I was on a little bit ago. This is Terry in Reno.
 
 [02:54:34] Art Bell:  
-Reno, you, Terry, you're not allowed to call back. Actually, you double broke rule: you get one call per night, and you especially only get one call on the first-time caller line. So we'll talk to you tomorrow. Wildcard line, you're on the air. Hi.
+Reno, you, Terry, you're not allowed to call back. Actually, you double broke a rule: you get one call per night, and you especially only get one call on the first-time caller line. So we'll talk to you tomorrow. Wildcard line, you're on the air. Hi.
 
 [02:54:51] Caller 17 (Dana):  
 Hi, Art. It's Dana in Tennessee.
@@ -2265,10 +2271,7 @@ Glad you got to see it. Glad you got to see it. It's a beaut, everybody. About a
 Well, all right. I'm going to do something a little different right now. So, if you want to call, call. You know the numbers, right? I don't have to give out the number number bumper all the time. The lines are all full anyway. I get requests to play this very special record, and I get request after request after request. And of course, I can't do it all the time. But those of you who want to get a tape machine ready, go get it ready. It is a song that I believe deals with reincarnation. And those of you who know what I'm talking about, run and get your tape machine. The Highwayman, and I'm going to play it here in a minute. I think it is one of the more moving, neat songs that I've ever heard, and I know a lot of you want to tape it, so I've been promising to do that. I'm going to do it in a moment, and I would like to urge the audience to do something too. You may recall earlier on in the Ed Dames interview of this night, I read an email that I received from the Amazing Randi, James Randi, who lives in Florida, and I, as requested, read the email to Ed. Ed responded that he would be more than happy to meet James Randi here on the air and make specific arrangements for a test in front of all of you. And I think that a very reasonable response to Mr. Randi's email. So, those of you who have been writing in newsgroups and such, Ed Dames, James Randi says Ed Dames lies through his teeth. Indeed, he did say that. However, James Randi declined to come on the air and talk to Ed Dames directly, and I would think that in order to have what everybody would consider to be a fair and reasonable test, James Randi should come on the air, and that those of you who are in touch with or can be in touch with James Randi should pass this on to him, and that he should accept the opportunity to come on the air where we can make arrangements for a very specific test and challenge. There's about $1,094,000, or you know, a lot of money at stake, if it can be passed. Ed Dames says he's ready to take the challenge. James Randi says Ed Dames is not ready, so the obvious thing to do, since Ed has agreed to come on the air with Randi, is to try and get Randi to come on the air and make those arrangements. Does that make sense to you? It does to me. Having said that, if you've got your recorders ready, so many have requested it out there. And for those of you that have never heard it, you're in for quite an experience. What I want you to do is listen very closely to the words. You will recognize many of the voices. Here it is.
 
 [03:03:34] Art Bell:  
-That's it. That song has a lot of meaning for me. It always has, and I'm glad that so many of you have enjoyed it and requested it so frequently. It is Waylon Jennings, Willie Nelson, Johnny Cash, and Kris Kristofferson. First-time caller line, you're on the air. Hi.
-
-[03:03:55] Art Bell:  
-Going once, going twice, gone. Wild card line, you're on the air. Hi.
+That's it. That song has a lot of meaning for me. It always has, and I'm glad that so many of you have enjoyed it and requested it so frequently. It is Waylon Jennings, Willie Nelson, Johnny Cash, and Kris Kristofferson. First-time caller line, you're on the air. Hi. Going once, going twice, gone. Wild card line, you're on the air. Hi.
 
 [03:04:00] Caller 18:  
 Art, hi.
