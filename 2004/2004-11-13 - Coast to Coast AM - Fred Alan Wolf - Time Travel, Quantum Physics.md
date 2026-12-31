@@ -1396,7 +1396,7 @@ Whatever. Anyway, they had or have computers scattered around the globe. They ca
 Well, there is certainly some indication that if you get something complex enough, it begins to exhibit some of the elements of what we would call conscious behavior. So that fits in very well with many of the current biodiversity type guys, the evolutionary biologists, that if things are complex enough, then they will begin to show intelligence. I'm saying there's something more that's still needed here. That's not enough. There's something else that's needed, and that is the ability to form pictures that we call selves. Like I see myself as Fred Alan Wolf talking to Art Bell. How does- why does the- why isn't it just one man, one voice, one person, one entity, including all the listeners on millions of them out there? Why aren't we just one mind? Well, if we are just one mind, how do we get these different separate egos, selves that arise? To me, that is an interesting question. It's not immediately obvious. It was taken to be immediately obvious until we began looking at quantum physics and began realizing that the assumption of there being separate minds is really fraught with a number of paradoxes that cannot be explained until you begin to look at the idea of one mind which projects itself as separate minds rather than separate minds which have no relationship with each other at all.
 
 [02:00:20] Art Bell:  
-Wait a minute! One mind that projects itself as many millions, even billions of separate minds.
+Wait a minute! One mind that projects itself as many millions, even billions of separate minds?
 
 [02:00:27] Fred Alan Wolf:  
 Yes, but they're all like reflections of the one mind.
