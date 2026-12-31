@@ -2394,19 +2394,43 @@ Yes. Good morning, Art. Good morning, Robert.
 Hi. Where are you, sir?
 
 [03:20:44] Caller 28:  
-I am calling you from Stargate Records here in Los Angeles. I'm the recording engineer.
+I am calling you from Stargate Records here in Los Angeles.
+
+[03:20:47] Art Bell:  
+Okay.
+
+[03:20:47] Caller 28:  
+I'm the recording engineer.
 
 [03:20:49] Art Bell:  
 All right.
 
 [03:20:49] Caller 28:  
-And I'm sitting here listening with my jaw on the floor because within the past few weeks, we just finished recording a CD by one of our artists called Oxygen. His CD is called Back to the Genesis, and this kid wrote 21 tracks that is talking about the same things that Mister Ghost Wolf has been talking about all night long concerning the Anunnaki and the flooding and all the different things that are happening around the Earth. And I wanted to ask him with all these references to these particular ancient prophecies and so forth. If I'm not mistaken, I remember hearing or reading something about the appearance of a false prophet that is supposed to try and deceive the Earth, et cetera, et cetera. And sure, people will go off running behind that.
+And I'm sitting here listening with my jaw on the floor because within the past few weeks, we just finished recording a CD by one of our artists called Oxygen. His CD is called Back to the Genesis, and this kid wrote 21 tracks that is talking about the same things that Mister Ghost Wolf has been talking about all night long.
+
+[03:21:09] Art Bell:  
+Mm-hmm.
+
+[03:21:09] Caller 28:  
+Concerning the Anunnaki and the flooding and all the different things that are happening around the Earth. And I wanted to ask him with all these references to these particular ancient prophecies and so forth. If I'm not mistaken, I remember hearing or reading something about the appearance of a false prophet that is supposed to try and deceive the Earth, et cetera, et cetera. And-
+
+[03:21:30] Art Bell:  
+Sure.
+
+[03:21:30] Caller 28:  
+People will go off running behind that.
 
 [03:21:32] Art Bell:  
 And the Christians would call him the Antichrist.
 
 [03:21:34] Caller 28:  
-Yes, that's one of the questions I wanted to ask him about, and I also wanted to find out if there are going to be any particular safe havens. Like right now, I'm in Los Angeles, and this is not going to be a pretty city to be in if things start to really happen in a major way, because there's just so many people concentrated in the city, and I wanted to know if you all were aware of any safe safer havens, I should say, where people could gravitate toward should the cities begin to shut down, in terms of getting food and water and things of that type, basic necessities.
+Mm-hmm.
+
+[03:21:35] Art Bell:  
+Yes.
+
+[03:21:35] Caller 28:  
+Mm-hmm. That's one of the questions I wanted to ask him about, and I also wanted to find out if there are going to be any particular safe havens. Like right now, I'm in Los Angeles, and this is not going to be a pretty city to be in if things start to really happen in a major way, because there's just so many people concentrated in the city, and I wanted to know if you all were aware of any safe safer havens, I should say, where people could gravitate toward should the cities begin to shut down, in terms of getting food and water and things of that type, basic necessities.
 
 [03:22:10] Art Bell:  
 Well, I will put it to you this way, sir: if something did come down, I wouldn't jump in my car and desperately try to get to L.A.

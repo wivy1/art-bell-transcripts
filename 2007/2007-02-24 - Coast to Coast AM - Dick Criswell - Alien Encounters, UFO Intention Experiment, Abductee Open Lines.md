@@ -246,7 +246,7 @@ Okay.
 Well, I was like three years old. I had three questions: Who am I? Where did I come from? And what is my purpose? And everybody, I-
 
 [00:26:52] Art Bell:  
-Good. At 48 years of age, you probably still have them.
+And I bet at 48 years of age, you probably still have them.
 
 [00:26:55] Caller 6 (Darren):  
 No, actually, I found the answer because I spent my whole life studying to answer those questions.
@@ -1295,13 +1295,19 @@ Which one would you rather hear?
 The more of the most exciting of the two.
 
 [01:32:53] Caller 17 (Lee):  
-Well, I won't say it's exciting, but I was going to EMT school last year and my wife was going to ride with me to school, and she got this feeling. She said, "I just," she just said, "You know, I just got this feeling. I got to stay home. I have to stay home." Well, she stayed home, and on my way to school, I got T-boned in the passenger side of my truck.
+Well, I won't say it's exciting, but I was going to EMT school last year and my wife was going to ride with me to school, and she got this feeling. She said, "I just," she just said, "You know, I just got this feeling. I got to stay home. I have to stay home."
+
+[01:33:08] Art Bell:  
+Mm-hmm.
+
+[01:33:08] Caller 17 (Lee):  
+Well, she stayed home, and on my way to school, I got T-boned in the passenger side of my truck.
 
 [01:33:15] Art Bell:  
 Brother,
 
 [01:33:16] Caller 17 (Lee):  
-Of my truck, and if anybody had been riding in the passenger seat, they would have been killed.
+Totaled my truck, and if anybody had been riding in the passenger seat, they would have been killed.
 
 [01:33:24] Art Bell:  
 Ah, okay. Well, that's certainly a hard little story. I'm glad it turned out well.
@@ -1859,7 +1865,7 @@ Is this Art?
 It is, yes.
 
 [02:07:08] Caller 28:  
-Hey, how you doing, man?
+Hey, how you doing tonight?
 
 [02:07:10] Art Bell:  
 I'm all right, sir. How about yourself?
@@ -1919,7 +1925,13 @@ You know what I mean? I can feel if someone is right there.
 Right.
 
 [02:09:26] Caller 29 (Jeff):  
-And I hear weird noises down in this lobby area. Well, morning. A couple hours goes by. I speak with this one woman that's been there for years. I told her what's been going on. She says to me that, well, it could be the guy that died three floors up. This building is about ten floors up, and she said, "Yes, three about a year ago, this guy had a heart attack, just died right on the spot, and he died right in his office building, right up on the third floor." He goes, 'It could, you know, could be him.' And she was laughing, you know, and it's just weird because since I started working here, every morning it's like somebody's there with me.
+And I hear weird noises down in this lobby area. Well, morning. A couple hours goes by. I speak with this one woman that's been there for years. I told her what's been going on. She says to me that, well, it could be the guy that died three floors up. This building is about ten floors up, and she said, "Yes, three about a year ago, this guy had a heart attack, just died right on the spot."
+
+[02:09:52] Art Bell:  
+Right.
+
+[02:09:52] Caller 29 (Jeff):  
+"And he died right in his office building, right up on the third floor." He goes, 'It could, you know, could be him.' And she was laughing, you know, and it's just weird because since I started working here, every morning it's like somebody's there with me.
 
 [02:10:07] Art Bell:  
 Well,
@@ -2186,7 +2198,13 @@ That was a bad idea, Art. You know what? I didn't really think anything about it
 Right?
 
 [02:27:06] Caller 34:  
-This thing heads toward me. It keeps getting bigger and bigger and bigger. It's a big white light, and I'm telling myself, "No, what's that? No, what's that?" You know, I'm a complete skeptic. Even I'm seeing something, and I'm completely going, "No, this can't be." And this thing is about two blocks from me. It's huge, white. Let me put it to you this way: this thing looked organic. It didn't look like anything like you hear of a craft. It was glowing white, and it had like underneath it legs. It's ridiculous. Looked like tentacles, like a jellyfish, and it was glowing. And this is ridiculous. I go, "No, I keep-" He was. He was like the size of a what do you call it, a softball at arm's length.
+This thing heads toward me. It keeps getting bigger and bigger and bigger. It's a big white light, and I'm telling myself, "No, what's that? No, what's that?" You know, I'm a complete skeptic. Even I'm seeing something, and I'm completely going, "No, this can't be."
+
+[02:27:23] Art Bell:  
+Right.
+
+[02:27:23] Caller 34:  
+And this thing is about two blocks from me. It's huge, white. Let me put it to you this way: this thing looked organic. It didn't look like anything like you hear of a craft. It was glowing white, and it had like underneath it legs. It's ridiculous. Looked like tentacles, like a jellyfish, and it was glowing. And this is ridiculous. I go, "No, I keep-" He was. He was like the size of a what do you call it, a softball at arm's length.
 
 [02:27:49] Art Bell:  
 Yeah.
@@ -2204,7 +2222,13 @@ Yeah.
 I, you know, I don't know if it was a good idea or a bad idea. I don't. Based on what we've seen so far, it's not a bad idea in the sense that I haven't heard of any negative encounters as a result of it. I've just heard of lots of things in our sky suddenly being seen, lots and lots of things suddenly being seen. Now, it could be the result of just asking people to look in the sky. I cannot dismiss that, or it could be that we really generated something that's still ongoing. First-time caller line, you're on the air.
 
 [02:28:57] Caller 35 (Chris):  
-Art Bell, this is Chris from Murfreesboro, Tennessee.
+Art Bell, this is
+
+[02:28:58] Art Bell:  
+Yes, sir.
+
+[02:28:58] Caller 35 (Chris):  
+Chris from Murfreesboro, Tennessee.
 
 [02:29:01] Art Bell:  
 Hi, Chris.

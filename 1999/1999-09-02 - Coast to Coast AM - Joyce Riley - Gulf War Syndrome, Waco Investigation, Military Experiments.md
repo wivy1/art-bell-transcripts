@@ -1638,7 +1638,13 @@ I was able to get a hold of the manufacturer's report on the CS gas that was use
 We think.
 
 [02:41:15] Caller 14:  
-Well, the report said that 1,384 gallons were pumped in there. They shipped down 27 drums, and what is interesting when I read the report is that a large part of it, better than half, the delivery agent is kerosene, and after a few hours it breaks down to something that's not quite as flammable as acetone, but very flammable. And when it burns, it turns to cyanide gas. And this is in the own manufacturer's report, which I have a copy of. So after saturating that place with about 1,300 gallons of that stuff, I imagine it was probably a tinder box waiting to go off.
+Well, the report said that 1,384 gallons were pumped in there. They shipped down 27 drums, and what is interesting when I read the report is that a large part of it, better than half, the delivery agent is kerosene, and after a few hours it breaks down to something that's not quite as flammable as acetone, but very flammable. And when it burns, it turns to cyanide gas. And this is in the own manufacturer's report, which I have a copy of.
+
+[02:41:51] Art Bell:  
+Mm-hmm.
+
+[02:41:52] Caller 14:  
+So after saturating that place with about 1,300 gallons of that stuff, I imagine it was probably a tinder box waiting to go off.
 
 [02:42:01] Art Bell:  
 I still don't understand why they didn't simply wait. Do you?

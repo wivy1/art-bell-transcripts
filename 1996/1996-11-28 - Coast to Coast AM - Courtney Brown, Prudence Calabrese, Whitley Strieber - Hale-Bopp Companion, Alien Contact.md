@@ -1280,7 +1280,7 @@ Well, okay. When I remote viewed Hale-Bopp and his companion, I came in from the
 All right, us meeting us. Does that make any sense to you, Prudence?
 
 [01:40:11] Prudence Calabrese:  
-It actually does follow along with some of the remote viewing data seems to suggest. What some of these remote viewers are walking away from this session is with the feeling that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with.
+It actually does follow along with some of the remote viewing data seems to suggest. What some of these remote viewers are walking away from this session is with the feeling that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with, um-
 
 [01:40:48] Art Bell:  
 All right. In the last program with Professor Brown, he suggested this object is sending us a very definitive signal. Now he wasn't then talking about a radio signal that we now have information about.
@@ -1469,15 +1469,28 @@ I'm calling from Kearney, Nebraska, and I listen to your program on KGFW.
 Yes, sir.
 
 [01:51:42] Caller 7:  
-I have two questions. If the gentleman or the astronomer that has the evidence decides to not come forward, which I won't, I can hardly blame the man. Will we be able to get a hard copy of the picture of the Hale-Bopp, which I've seen on your website, Art, through Art Show, or have somewhere where we can order it?
+I have two questions. If the gentleman there, or the astronomer that has the evidence decides to not come forward, which I won't, I can hardly blame the man. Will we be able to get a hard copy of the picture of the Hale-Bopp, which I've seen on your website, Art, through Art Show, or have somewhere where we can order it?
 
 [01:52:03] Art Bell:  
-Well, I'll be faced with my own decision. Each one of us that now possesses these photographs, I think, is morally bound not to release them until either this man decides he is going to come forward or makes a decision that he is not. At the moment he would make a decision that he would not come forward, I would be faced personally with that decision, as would the others in this group.
+Well, I'll be faced with my own decision. Each one of us that now possesses these photographs,
 
-Okay, Prudence.
+[01:52:08] Caller 7:  
+Mm-hmm.
+
+[01:52:09] Art Bell:  
+I think, is morally bound not to release them until either this man decides he is going to come forward or makes a decision that he is not. At the moment he would make a decision that he would not come forward, I would be faced personally with that decision, as would the others in this group.
+
+[01:52:28] Caller 7:  
+Okay. Prudence?
 
 [01:52:29] Prudence Calabrese:  
-Yeah, yeah, absolutely. At this point, we at the Farsight Institute have given our word that we would not release any of his information while he's in the process of collecting more data and analyzing it. And he thought that that would take around a week to do until he thought that that would be the point at which he would feel comfortable. Okay. And we'll be continuing to talk with him. And he may, if he decides to wait longer, he may decide to release the photograph. We're really not sure at this point.
+Yeah.
+
+[01:52:30] Caller 7:  
+Um-
+
+[01:52:30] Prudence Calabrese:  
+Yeah, um, absolutely. At this point, we at the Farsight Institute have given our word that we would not release any of his information while he's in the process of collecting more data and analyzing it. And he thought that that would take around a week to do until he thought that that would be the point at which he would feel comfortable. Okay. And we'll be continuing to talk with him. And he may, if he decides to wait longer, he may decide to release the photograph. We're really not sure at this point.
 
 [01:53:04] Caller 7:  
 Okay. And my second question is, calling. I'm calling from Nebraska, Kearney, we're in the middle of the United States. What part of the sky will we be able to see the comet in April?
@@ -1573,7 +1586,7 @@ Hello, Mark.
 Hi, Mark.
 
 [01:57:19] Caller 9 (Mark):  
-I'm kind of excited to be on here, Art. I kind of know you through AOL. I do Planet Earth magazine.
+Um, kind of exciting to be on here. Um, Art, I kind of know you through AOL. I do Planet Earth magazine.
 
 [01:57:26] Art Bell:  
 Yes, sir.
@@ -1690,10 +1703,22 @@ I've looked at them.
 Yeah, as do I, and everybody else involved tonight. All right, somebody just sent the following facts. Would it be possible for you to digitally manipulate the photos in order to bring down the resolution, in other words, blur them a bit, so as not to give any indications of which telescope imaged this, thus providing these images to the public while protecting the identity of the astronomer? We talked about this. I asked Prudence about this one day ago, prior to the show, and she said yes, that would be possible. But really, in the end, I think we all concluded it would be worse to do that than to hold on to the high-resolution pictures and allow the astronomer in a press conference to release them fully.
 
 [02:11:34] Whitley Strieber:  
-Well, there has to be a press conference. I think. I think he's morally obligated to do that at this point. All right. I think he's made his commitment really by agreeing to let let us go out on the air and see and to see this stuff and to confirm it privately, knowing that we would then go public with it.
+Well, there has to be a press conference. I think. I think he's morally obligated to do that at this point.
+
+[02:11:41] Art Bell:  
+All right.
+
+[02:11:41] Whitley Strieber:  
+And I think he's made his commitment really by agreeing to let let us go out on the air and see and to see this stuff and to confirm it privately, knowing that we would then go public with it.
 
 [02:11:55] Art Bell:  
-Well, all right. That's the question. Now, you and I had a conversation early in the day, Whitley. We've all got our necks out a little on this one, or a lot. And if a week goes by, or a week and a half, or two weeks, or whatever, and there's no news conference, and for whatever his reasons he's decided not to go public, will you?
+Well, all right. That's the question. Now, you and I had a conversation early in the day, Whitley. We've all got our necks out a little on this one.
+
+[02:12:00] Whitley Strieber:  
+Oh, yeah.
+
+[02:12:01] Art Bell:  
+Or a lot. And if a week goes by, or a week and a half, or two weeks, or whatever, and there's no news conference, and for whatever his reasons he's decided not to go public, will you?
 
 [02:12:12] Whitley Strieber:  
 Well, I think I'll cross that bridge when I come to it. My inclination would be that it would be, in a larger moral sense, necessary to do that.

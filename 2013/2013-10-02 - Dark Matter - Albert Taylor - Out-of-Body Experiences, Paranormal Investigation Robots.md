@@ -518,7 +518,13 @@ Okay. All right. You said you build these robots to some degree out of old VCRs,
 Mm-hmm.
 
 [01:41:34] Art Bell:  
-And I was wondering what you could do is give me your address here on the air, and then we could request that everybody out there with an old VCR. I'm telling you, yeah. You could make an army of robots.
+And I was wondering what you could do is give me your address here on the air, and then we could request that everybody out there with an old VCR. I'm telling you.
+
+[01:41:49] Albert Taylor:  
+Oh, that would- yeah.
+
+[01:41:50] Art Bell:  
+You could make an army of robots.
 
 [01:41:52] Albert Taylor:  
 Yeah, that would make me real popular in my neighborhood. I'm sure.
@@ -659,13 +665,31 @@ It's capable of doing things-
 Yeah, I thought people said loops were impossible. That it was a urban legend of some kind.
 
 [01:55:24] Albert Taylor:  
-Well, there are two helicopters that are capable of doing that right now. One of them is ours. One is foreign. The Apache Longbow is capable of doing rolls and loops. So we do have a helicopter that is capable of doing that. And how it works is that when it goes upside down, the prop blades invert. They change the pitch. So you're no longer pushing downward.
+Well, there are two helicopters that are capable of doing that right now. One of them is ours. One is foreign. The Apache Longbow is capable of doing rolls and loops. So we do have a helicopter that is capable of doing that. And how it works is that when it goes upside down, the prop blades invert. They change the pitch.
 
-[01:55:48] Art Bell:  
-I understand. So I've got it. All right. Right. But it can be done.
+[01:55:44] Art Bell:  
+Oh.
+
+[01:55:46] Albert Taylor:  
+So you're no longer pushing downward.
+
+[01:55:46] Art Bell:  
+Oh! I understand.
+
+[01:55:48] Albert Taylor:  
+Yep.
+
+[01:55:49] Art Bell:  
+So I've got it. All right.
+
+[01:55:51] Albert Taylor:  
+Right.
+
+[01:55:51] Art Bell:  
+But it can be done.
 
 [01:55:53] Albert Taylor:  
-Yes.
+Yes, definitely.
 
 [01:55:54] Art Bell:  
 Okay. It wouldn't make any sense otherwise. So thank you for explaining that.
@@ -851,7 +875,13 @@ Yeah, thank you. Yeah, I wondered about that because I haven't felt any coldness
 The thing about well, I just wanted to address one more thing. The thing about feeling cold, it doesn't. None of these little indicators or red flags happen all the time in every situation. You may have a situation where the feeling of cold exists, and then it may never happen again. So just it's just like if I'm coming into a room, I may not touch the same object every time. I may do different things, and that's what you got to think about. Happens in the paranormal. It's not general. A lot of times they're not going to be repeating the same things that they repeat over and over again.
 
 [02:18:00] Caller 2 (Bill):  
-Yeah, I understand. It doesn't have to be negative ions generating the cold. It could be other things too. Right. I really appreciate your show. I liked you before. I like you now, and I'm glad you're back on. Thank you very much.
+Yeah, I understand. It doesn't have to be negative ions generating the cold. It could be other things too.
+
+[02:18:06] Albert Taylor:  
+Right, exac-
+
+[02:18:06] Caller 2 (Bill):  
+I really appreciate your show. I liked you before. I like you now, and I'm glad you're back on. Thank you very much.
 
 [02:18:11] Art Bell:  
 Thank you, my friend. Take care. And when I say look, when I say cold, I mean the most profound kind of you can't get rid of it with hot water pouring over your head. Kind of cold. It was unbelievable. I've never felt anything like that in my whole life, and it didn't matter what I did. There was no way to get warm. It was paranormal. It was so overwhelming. Unless it can be explained in some kind of shock or something, I'm telling you, it was just astounding. All right, let's
@@ -1079,16 +1109,22 @@ Well, that's an awesome story, and it's I hate to say use the term atypical, but
 So, Doctor Taylor, after I pass, my back is going to be better.
 
 [02:39:22] Albert Taylor:  
-Yeah, you know what? Your back is going to be, I'd say, better than better. It's going to be non-existent. You're not going to have any back problems.
+Yeah, you know what? Your back is going to be, I'd say, better than better. It's going to be non-existent.
+
+[02:39:30] Art Bell:  
+Well-
+
+[02:39:30] Albert Taylor:  
+You're not going to have any back problems.
 
 [02:39:32] Art Bell:  
-I'm not sure. I was striving for non-existent.
+I'm not sure I was striving for non-existent.
 
 [02:39:35] Albert Taylor:  
-Well, you don't need.
+Well, you don't need-
 
 [02:39:36] Art Bell:  
-Well, it brings up a good point. When you die, like you're going to know the answer to all this, but you know, I want to ask at least we, as we're living now, we have a sense of our body, and I'm not speaking of my bad back now. But you know, we have a sense of ourselves, the physical sense of ourselves. So, is that gone right away, or does it sort of fade away after one passes, or do you immediately go to a mental existence only?
+And that brings up a good- Well, it brings up a good point. When you die, like you're going to know the answer to all this, but you know, I want to ask at least we, as we're living now, we have a sense of our body, and I'm not speaking of my bad back now. But you know, we have a sense of ourselves, the physical sense of ourselves. So, is that gone right away, or does it sort of fade away after one passes, or do you immediately go to a mental existence only?
 
 [02:40:12] Albert Taylor:  
 Well, one of the things that's interesting about that is that everyone I've ever spoken to, even the elderly that have had near-death experiences, and even the young, I've heard children talk about their near-death experiences. Is the one thing that it seems to be common is that there is a mid-state of aging, maybe around 30 to 40, where we always stay, no matter what your physical condition is. And what I mean by that is, if you let's say you had a physical abnormality that caused you to be very aware of it 100% of the time while you were awake. Well, when you're laying down in your bed and you're asleep or half asleep, all that seems to slip away, and that state of consciousness that you're aware of. I used to talk to my mom about this because she was like, she's a ninety. She said, "I'm 90, but I feel like I'm in my 40s." Well, one of the that state is permanent. This seems to be fairly permanent in paranormal experiences, given with out-of-body experiences and with the people who've transitioned and passed on. They and even when you have parting visions, where you see a deceased loved one, generally they're in the best health of their life. They look younger, and they may have been in a wheelchair or something like that, but they've appeared to you on how they perceive themselves. So you don't get so damaged in life where you perceive yourself to be this physically crippled person. You don't that doesn't stay with you. What stays with you is that around that 40-year-old kind of the best time of your life, where you were the best that you ever were in.
@@ -1121,7 +1157,7 @@ Yeah, you came on at a good time too because my Giants are 4-0, 0-4. So I couldn
 Okay, it's going to have to be because we don't have a very good connection here. You're kind of cutting out, but go ahead.
 
 [02:43:26] Caller 7:  
-Okay. My question is: Is it possible for Iron say a ghost or demonic energy enters your body when you're astral planing?
+Okay. My question is: Is it possible for, I don't know, I'm gonna say a ghost or demonic energy enters your body when you're astral planing?
 
 [02:43:41] Albert Taylor:  
 I got it. Yeah, I got it. He said, "Is it possible for something demonic to occupy your or affect your astral body or your body while you're out of body?"
@@ -1286,7 +1322,7 @@ Oh yeah, definitely. Matter of fact, I remember playing some EVPs on a show you 
 Right, right?
 
 [02:58:30] Albert Taylor:  
-Definitely.
+Definitely. And you know-
 
 [02:58:32] Art Bell:  
 But I mean, this has been an ongoing adventure with you.
@@ -1694,7 +1730,7 @@ Art?
 Yes, we have very little time, sir. Go ahead.
 
 [03:26:39] Caller 19:  
-Okay, I wanted to ask Dr. Taylor. I'm a Little Rock, Arkansas. I'm actually a paranormal investigator, and I was wondering about the odds that he what he said about the odds because there was a time when we were doing an investigation where we actually got temperature change while I was being touched, and there was a cold spot. So I was kind of wondering. I mean, has he had anything like that happen to him? Because you know, it's happened on more than one occasion. But at the same time, on our millimeter, we had a 10-degree drop, and a drop on our digital thermometer while I was being touched at the same time.
+Okay, I wanted to ask Dr. Taylor. I'm a Little Rock, Arkansas. I'm actually a paranormal investigator, and I was wondering about the ions that he- what he said about the ions because there was a time when we were doing an investigation where we actually got temperature change while I was being touched, and there was a cold spot. So I was kind of wondering. I mean, has he had anything like that happen to him? Because you know, it's happened on more than one occasion. But at the same time, on our millimeter, we had a 10-degree drop, and a drop on our digital thermometer while I was being touched at the same time.
 
 [03:27:22] Art Bell:  
 Okay. Have you detected anything like that yet, Doctor Taylor?

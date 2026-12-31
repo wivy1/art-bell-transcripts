@@ -531,10 +531,10 @@ And how did the transition occur from where you were to suddenly being in this w
 You mean coming out of my body?
 
 [00:58:19] Art Bell:  
-Well, yeah. As it, yeah, you came out of your body.
+Well, yeah. As it, yeah, you came out of your body, you said.
 
 [00:58:22] Betty Eadie:  
-You said I came out of my body from what I would say would be my chest. Some people describe when they've had their near-death experience coming out at the forehead or various places, but I actually felt myself coming out of my body from my chest.
+I came out of my body from what I would say would be my chest. Some people describe when they've had their near-death experience coming out at the forehead or various places, but I actually felt myself coming out of my body from my chest.
 
 [00:58:39] Art Bell:  
 Okay, and you rose and you saw your own body, but-
@@ -1007,7 +1007,19 @@ Right.
 And so, what I would like to see more than anything else, I think, on Earth, and that is that people come together and forget about their religious structure, their current religious structure, and start investigating these experiences. Let's find out. Let's compare. Let's weigh and measure these things, and find out what people are truly experiencing. I know that everyone comes from their own perception. That's the only place they can come from.
 
 [01:48:41] Art Bell:  
-Do you? So you're telling me that of those people that you do know of who have an experience like this, who did not believe in God,
+Do you-
+
+[01:48:41] Betty Eadie:  
+And their own-
+
+[01:48:42] Art Bell:  
+Do you- So you're telling me that of those people that you do know of,
+
+[01:48:46] Betty Eadie:  
+Mm-hmm.
+
+[01:48:46] Art Bell:  
+Who have an experience like this, who did not believe in God,
 
 [01:48:50] Betty Eadie:  
 Right.
@@ -1184,7 +1196,7 @@ Yes. And he said, "Let us show you what your mission is, and then after that, if
 Was going to do it.
 
 [01:59:43] Betty Eadie:  
-Would ever convince me, huh?
+Would ever convince me. Uh-uh.
 
 [01:59:44] Art Bell:  
 All right.
@@ -1570,7 +1582,7 @@ Okay. Thank you very much.
 [02:25:33] Art Bell:  
 All right. Thank you.
 
-[02:25:33] Caller 1 (Bob):  
+[02:25:33] Betty Eadie:  
 You're welcome.
 
 [02:25:36] Art Bell:  
@@ -1595,13 +1607,19 @@ Right, and so to say that hell absolutely does not exist, it does exist in the m
 Why do you think people like yourself are given an opportunity that the rest of us may not get, or most of us will not get? In other words, we don't clinically die; we don't begin the process of death and going wherever it is one goes, as you have described. The majority of us live our life, have a stroke or a heart attack or whatever awaits, and we just die once, and that's it, and we're gone, and we don't come back to tell stories or anything else.
 
 [02:28:52] Betty Eadie:  
-It took me many years to, with asking myself that same question, why me? I didn't know for sure if it was a punishment or if it was a blessing, because often I feel cursed by having had the experience, because it changed my entire life. It almost ruined my marriage. There are many things about this experience that a person just simply cannot understand.
+It took me many years to, with asking myself that same question, why me? I didn't know for sure if it was a punishment or if it was a blessing, because often I feel cursed by having had the experience, because it changed my entire life. It almost ruined my marriage. There are many things about this experience that a person just simply cannot understand how it is.
 
 [02:29:18] Art Bell:  
-How? I really meant to ask you about that. Yes, your marriage, your husband.
+Yeah, I really meant to ask you about that.
+
+[02:29:20] Betty Eadie:  
+Yes. It-
+
+[02:29:20] Art Bell:  
+Your marriage, your husband.
 
 [02:29:21] Betty Eadie:  
-Oh yes, it. I was not the same woman that came back, and this was very difficult in my life, and it still is in many aspects because I'm driven with this knowledge. I'm driven to teach it, and this is what I live. I get up and I live, breathe, and eat this. People that have this experience feel the same as I do, and I understood later that actually this is something. I would like to say we were chosen. We are special, but I actually learned that it has nothing to do with being chosen. We volunteered for this.
+Oh yes. It- I was not the same woman that came back, and this was very difficult in my life, and it still is in many aspects because I'm driven with this knowledge. I'm driven to teach it, and this is what I live. I get up and I live, breathe, and eat this. People that have this experience feel the same as I do, and I understood later that actually this is something. I would like to say we were chosen. We are special, but I actually learned that it has nothing to do with being chosen. We volunteered for this.
 
 [02:30:06] Art Bell:  
 All right, wildcard line. You're on the air with Betty Eadie. Hello.
@@ -1625,7 +1643,7 @@ How's this?
 That's much better.
 
 [02:30:20] Caller 2 (Jessica):  
-I can't get loud.
+I can get loud.
 
 [02:30:22] Art Bell:  
 Good.
@@ -1646,10 +1664,22 @@ All right, all right.
 Okay. First question is, I know in my soul that I believe in God, but I get so angry that actually I'm agnostic at this point. I want to believe. I do believe in reincarnation, or I think I do. However, it says in the Bible, you said you went to heaven or whatever place. It says in the Bible, the dead know nothing of the living. Like a lot of psychics say, oh, your grandfather's standing behind your mother, and the dead know nothing of the living. The second thing is, if this is so that we go to another realm and reincarnate and come back, why is it that Jesus says when He returns to planet Earth for after Armageddon for the 1,000 years of peace, there will be the first, second resurrections of the dead?
 
 [02:31:32] Betty Eadie:  
-You know, I really have to say I don't understand a lot of that. I mean, I was raised in Catholic boarding schools and Protestant boarding schools, and the Bible absolutely was something that I woke up to in the morning to and went to bed.
+You know, I really have to say I don't understand a lot of that. I mean, I was raised in Catholic boarding schools and Protestant boarding schools, and-
+
+[02:31:40] Caller 2 (Jessica):  
+Right.
+
+[02:31:41] Betty Eadie:  
+And the Bible absolutely was something that I woke up to in the morning to and went to bed with.
 
 [02:31:46] Art Bell:  
-All right, I'll tell you what. Let's tackle her first question. All right, and that is that the dead know nothing of the living. And that is very interesting. In other words, once you have passed all the barriers.
+All right, I'll tell you what. Let's tackle her first question. All right?
+
+[02:31:49] Betty Eadie:  
+Okay.
+
+[02:31:50] Art Bell:  
+And that is that the dead know nothing of the living. And that is very interesting. In other words, once you have passed all the barriers.
 
 [02:31:59] Betty Eadie:  
 Mm-hmm. I think that you know, my first thought on that is the dead know nothing of the living. There's another scripture that said, "Let the dead bury the dead." I think that what that is referring to is there are some people that just simply live life. They go out and they know how to live this life in its abundance and joyously. There are others that live upon this earth and they are dead in spirit. And I think that this is what this is referring to because of the other scripture that says, "Let the dead bury the dead." Now, how can that be possible that a dead person can bury another dead one?
@@ -1811,7 +1841,7 @@ Yes, sure was, because I'm 81 now.
 Okay.
 
 [02:45:00] Caller 4:  
-Yeah, and so I went out there and met this little girl, and we went to play hide-and-go-seek, and we played a long time. And I told her, I says, I supposed to go home before the sun goes down, and we both stopped and we looked up into the sky, and when we looked up there to see about the sun, there was the Lord, with a lamb in his arms, and sheep in front of him and sheep behind him. They were more behind him, and he had a long white gown on down to his feet. And we watched him till he went out of sight, and when he went out of sight, I looked at her and she looked at me and she took off for the right and I took for the left, going home, and I went home and told my mother. She was sitting in a rocking chair, and she just turned white. And there wasn't nothing said about it no more from then on. And I never did tell nobody, but I didn't tell nobody except my mother until after I'd got married and I told my sister-in-law. And then when I went to church and got saved, I told everybody. And I went to every church I could think of and went and told them. And I'm glad that I got into you because I think everybody in this world needs to know this because this is a within one of the gospels.
+Yeah, and so I went out there and met this little girl, and we went to play hide-and-go-seek, and we played a long time. And I told her, I says, I supposed to go home before the sun goes down, and we both stopped and we looked up into the sky, and when we looked up there to see about the sun, there was the Lord, with a lamb in his arms, and sheep in front of him and sheep behind him. They were more behind him, and he had a long white gown on down to his feet. And we watched him till he went out of sight, and when he went out of sight, I looked at her and she looked at me and she took off for the right and I took for the left, going home, and I went home and told my mother. She was sitting in a rocking chair, and she just turned white. And there wasn't nothing said about it no more from then on. And I never did tell nobody, but I didn't tell nobody except my mother until after I'd got married and I told my sister-in-law. And then when I went to church and got saved, I told everybody. And I went to every church I could think of and went and told them. And I'm glad that I got into you because I think everybody in this world needs to know this because this is- was in one of the gospels.
 
 [02:46:27] Art Bell:  
 All right, ma'am. Thank you. Do you think, Betty, that people are frequently shown visions like that?
@@ -2188,7 +2218,7 @@ Hi there. This is Walter from West Virginia.
 Yes, sir.
 
 [03:15:23] Caller 8 (Walter):  
-I have a question here. I'm a non-believer. Totally, yeah, doesn't exist for me.
+I have a question here. I'm a non-believer. Totally, yeah, doesn't exist for me. God does-
 
 [03:15:30] Art Bell:  
 God does not exist?

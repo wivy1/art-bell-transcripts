@@ -53,7 +53,13 @@ All right. What years were you stationed at Malmstrom?
 I was there from about August of 1966 until June of 1969.
 
 [00:02:24] Art Bell:  
-Okay, so you were there about three years, right? What did you do there? What's at Malmstrom?
+Okay, so you were there about three years.
+
+[00:02:26] Robert Salas:  
+Right. Mm-hmm.
+
+[00:02:27] Art Bell:  
+What did you do there? What's at Malmstrom?
 
 [00:02:32] Robert Salas:  
 Well, Malmstrom has strategic missiles. They're responsible. Well, they did at that time. I'm just not sure what.
@@ -664,7 +670,7 @@ Yes.
 What did they find?
 
 [00:36:17] Robert Salas:  
-They found nothing. They could not determine a definitive cause for these shutdowns. I talked to a couple of the Boeing engineers that that did investigate this incident, and they told me they did all kinds of electrical checks and tests and electromagnetic tests, and they checked out the guns. control computers at the launch control facilities, anything that might have had an impact in shutting these things down, or you know, in terms of connectivity, they checked out and they could not determine a definitive cause. So, as far as they're concerned, and they were the ones that were investigating this thing, they were at least part of the team that was investigating this. They could not determine a cause.
+They found nothing. They could not determine a definitive cause for these shutdowns. I talked to a couple of the Boeing engineers that that did investigate this incident, and they told me they did all kinds of electrical checks and tests and electromagnetic tests, and they checked out the guidance and control computers at the launch control facilities, anything that might have had an impact in shutting these things down, or you know, in terms of connectivity, they checked out and they could not determine a definitive cause. So, as far as they're concerned, and they were the ones that were investigating this thing, they were at least part of the team that was investigating this. They could not determine a cause.
 
 [00:37:19] Art Bell:  
 Well, anyway, the bottom line is clearly there was or is a threat to national security from UFOs, and it's time that we got the truth.
@@ -759,6 +765,9 @@ Impossible?
 [00:41:56] Robert Kaminski:  
 It's absolutely impossible. Even if the power leading to the sites go down. These sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities.
 
+[00:42:14] Art Bell:  
+Mm-hmm.
+
 [00:42:14] Robert Kaminski:  
 It's virtually impossible to shut down 10 sites.
 
@@ -766,7 +775,13 @@ It's virtually impossible to shut down 10 sites.
 That's what I would think. All right, so you were responsible then for dispatching a team to Echo Company to go and find out what the hell happened.
 
 [00:42:27] Robert Kaminski:  
-Exactly. I was hand at the time. I was handed it. I was not told that there was UFO involvement. I was just told, Hey, we have a strange occurrence. Ten missiles went down. It's your job to organize a team and send them out there immediately and have them investigate. call over the place, look at everything, check out every possibility, and come back and write a report.
+Exactly. I was hand- At the time I was handed it, I was not told that there was UFO involvement. I was just told,
+
+[00:42:35] Art Bell:  
+Trouble.
+
+[00:42:35] Robert Kaminski:  
+Hey, we have a strange occurrence. Ten missiles went down. It's your job to organize a team and send them out there immediately and have them investigate, crawl over the place, look at everything, check out every possibility, and come back and write a report.
 
 [00:42:50] Art Bell:  
 Hmm.

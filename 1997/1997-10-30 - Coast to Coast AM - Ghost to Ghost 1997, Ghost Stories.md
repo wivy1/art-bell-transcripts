@@ -1280,7 +1280,7 @@ Mm-hmm.
 And at this time, was I? For some reason, not you know, asking for something like that, you should be prepared for just about anything. But I wasn't. And it scared me. I mean, it really freaked me out.
 
 [02:17:11] Art Bell:  
-Well, and so what did you
+Well, and so what did you say?
 
 [02:17:17] Caller 13:  
 I said no. I was-I mean, I was so scared. I just-I said no.
@@ -1857,7 +1857,7 @@ I am in Elyria, Ohio.
 Good.
 
 [03:22:31] Caller 21 (Larry):  
-It was Larry.
+Name's Larry.
 
 [03:22:31] Art Bell:  
 Okay, Larry. Welcome. Do you have a good story?
@@ -2334,7 +2334,13 @@ Mold. And this little gray thing about I'd say four two, four foot two.
 Oh.
 
 [04:19:11] Caller 27:  
-Come running through, limping. Honestly, I never believed in ghosts. And I had a great day, and then he started growling, and he ran up the stairs. And I'm thinking my eyes are playing tricks on me. I'm tired. And that was that. The next night, my clock at ten after eleven chimes 13 times. If you go by army time, would be 1 o'clock.
+Come running through, limping. Honestly, I never believed in ghosts. And I had a Great Dane, and he started growling, and he ran up the stairs. And I'm thinking my eyes are playing tricks on me. I'm tired. And that was that. The next night, my clock at ten after eleven chimes 13 times.
+
+[04:19:31] Art Bell:  
+Hmm.
+
+[04:19:31] Caller 27:  
+If you go by army time, would be 1 o'clock.
 
 [04:19:34] Art Bell:  
 Right.
@@ -2556,7 +2562,13 @@ Yes.
 That any plane that received parts from that flight ended up with crew members of the down plane on it.
 
 [04:44:00] Art Bell:  
-Well, I don't have any comment on that, but I thank you for the story, and I can verify without giving details that crew members of that flight have indeed been showing up on current flights. The following comes from somebody who calls himself Bum in Sitka, Alaska. "Dear Art, I thought I'd fax you an experience my family had when my father passed away in 1992. The Alaska Native way is to have a 40-day party for the deceased. You prepare their favorite food, drinks, and so forth. My family was cooking turkey and seafood. Approximately, there were about 15 people present. When the root beer came down the stairs leading into the kitchen, looked as if someone was carrying a single six-pack. Just as suddenly as it occurred, it stopped on the bottom of the stairs." This, folks, is the root beer coming down by itself. "We still have things occurring, like kitchen cabinet doors opening, as if someone is getting a cup down. Doors opening, closing, footsteps. Just the feeling of being close to someone. We're not scared by it, but we believe and understand. My dad is still taking care of us. Enjoy listening to you." A true story. East of the Rockies, you're on the air. Hello. Hello. Hello. Yes.
+Well, I don't have any comment on that, but I thank you for the story, and I can verify without giving details that crew members of that flight have indeed been showing up on current flights. The following comes from somebody who calls himself Bum in Sitka, Alaska. "Dear Art, I thought I'd fax you an experience my family had when my father passed away in 1992. The Alaska Native way is to have a 40-day party for the deceased. You prepare their favorite food, drinks, and so forth. My family was cooking turkey and seafood. Approximately, there were about 15 people present. When the root beer came down the stairs leading into the kitchen, looked as if someone was carrying a single six-pack. Just as suddenly as it occurred, it stopped on the bottom of the stairs." This, folks, is the root beer coming down by itself. "We still have things occurring, like kitchen cabinet doors opening, as if someone is getting a cup down. Doors opening, closing, footsteps. Just the feeling of being close to someone. We're not scared by it, but we believe and understand. My dad is still taking care of us. Enjoy listening to you." A true story. East of the Rockies, you're on the air. Hello. Hello. Hello.
+
+[04:45:34] Caller 30:  
+Hello?
+
+[04:45:35] Art Bell:  
+Yes.
 
 [04:45:35] Caller 30:  
 Ah, you're talking to me now. I've been listening to you talk to the other people.

@@ -922,7 +922,7 @@ I am. All right. On the flip side of that, Art, it is really special to hear som
 Thank you.
 
 [01:06:31] Caller 3 (John):  
-Art, you have a great holiday season.
+Art, have a great holiday season.
 
 [01:06:32] Art Bell:  
 Okay, sir. Take care. I'm not sure there really is a distinction between spirituality and religion. I think that people who are religious are spiritual. Some are not. Some are hypocritical. But some who claim to be spiritual are hypocritical as well. So I think it's a great mix. I wouldn't say a Catholic is - because they believe in Catholicism - is not spiritual. Would you, Speaking Wind?
@@ -1472,8 +1472,14 @@ It's not enough. It's - somehow it's not enough. I've- Look, I- Let me turn to t
 [01:41:26] Patrick Quirk:  
 Yes. It's not just one. There's actually going to be several. But if people had been astute and listened to a lot of the newscasts, they would have seen within the last year there have been hundreds and thousands of explosions deep in space, and there are, gosh, so many of the meteors coming this way. Now we do say that there'll be a time when the stars at night will fall onto the Earth. The meteor that's coming this way - it's virtually anybody's guess because of our tracking systems currently are so limited. What can we actually look at in the night sky, deep in space? Less than one-tenth of 1% of the total sky?
 
-[01:42:15] Art Bell:  
-That's right. Nor have we categorized. Nor do we know, but about a tenth of those Earth-crossing rocks.
+[01:42:14] Art Bell:  
+That's right. That's right.
+
+[01:42:16] Patrick Quirk:  
+Mm-hmm. And-
+
+[01:42:16] Art Bell:  
+Nor have we categorized. Nor do we know, but about a tenth of those Earth-crossing rocks.
 
 [01:42:23] Patrick Quirk:  
 Precisely, and when we look at any single event, in this case the meteor, and we tend to face it with fear, or we tend to face it with anger or rage. How can this happen to me? This hasn't happened before, type of thing. Our attitudes aren't going to change it. What are we ready for in our life? I mean, if the world were to end today, this very second, would we be ready? And when it comes right down to it, we do this kind of self-assessment. We do one of two things: either we freak out, or we you know getting angry at the world and just striking out at anything and everything near and dear to our hearts, and - or we just understand that do the best you can because nobody knows how many minutes of breathing time they have on this planet. I mean, it can happen at any time. I mean, our world can end within a second. Look at all of the meteors. Look at all the debris. Look at all the things that hit this Earth. All of them.
@@ -2378,8 +2384,11 @@ I don't know.
 [02:39:49] Caller 20 (Dewey):  
 Lord help you.
 
-[02:39:50] Art Bell:  
-Okay. All right. Well, that's a Bible thump for you there, and
+[02:39:50] Patrick Quirk:  
+Okay.
+
+[02:39:51] Art Bell:  
+All right. Well, that's a Bible thump for you there, and
 
 [02:39:55] Patrick Quirk:  
 I couldn't hardly make him out.
@@ -2493,7 +2502,13 @@ You know what? No, I think - was she on the first-time caller line?
 Yeah.
 
 [02:43:38] Art Bell:  
-Oh no. Then that- Then I screwed up. I should have blown her up.
+Oh no.
+
+[02:43:39] Caller 22 (Diana):  
+Yeah.
+
+[02:43:39] Art Bell:  
+Then that- Then I screwed up. I should have blown her up.
 
 [02:43:42] Caller 22 (Diana):  
 And I thought, well, this is kind of right up there with traffic offenders on the freeway that don't read the signs.

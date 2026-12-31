@@ -315,11 +315,8 @@ Right, Nick Pope, who works for the Ministry of Defence in London, will be right
 [00:31:23] Art Bell:  
 Likely, then I'm sure Nick Pope is constantly fighting the accusation that he is providing what the inside wants provided. We'll talk a little more about that too.
 
-[00:31:36] Nick Pope:  
-Yes.
-
 [00:31:36] Art Bell:  
-Back to Nick Pope in Great Britain. Nick, welcome back.
+Yes. Back to Nick Pope in Great Britain. Nick, welcome back.
 
 [00:31:40] Nick Pope:  
 Thanks.
@@ -799,7 +796,7 @@ Yeah, little Pahrump, Nevada, and I think that they took a stab of humour at me,
 Hi.
 
 [01:17:19] Art Bell:  
-Oh, you're going to have to yell at us, son. I don't hear you too well.
+Oh, you're going to have to yell at us, hon. I don't hear you too well.
 
 [01:17:21] Caller 4:  
 I'm sorry. Is it better?
@@ -918,7 +915,13 @@ Nick?
 [01:25:18] Nick Pope:  
 Well, yeah, I think that's fascinating, and the thing which really made me, you know, stop and think that this could be an abduction case is that you said that you had had some psychological changes.
 
-[01:25:31] Caller 5:  
+[01:25:32] Caller 5:  
+I-
+
+[01:25:32] Nick Pope:  
+And-
+
+[01:25:33] Caller 5:  
 Let me interject here, if I may. These abduction cases tend to be where the same specimen is, in effect, taken several times, right?
 
 [01:25:41] Nick Pope:  
@@ -1150,7 +1153,13 @@ And oh, you know Ed.
 I've not met him, but I know his work.
 
 [01:36:43] Art Bell:  
-You know of his work. What he said was that he has determined that it would be possible for a very serious research group, NIDS, here in the U.S., sponsored by Bob Bigelow, who I'm going to have on the air next week for the first time ever on radio.
+You know of his work.
+
+[01:36:43] Nick Pope:  
+Yes.
+
+[01:36:44] Art Bell:  
+What he said was that he has determined that it would be possible for a very serious research group, NIDS, here in the U.S., sponsored by Bob Bigelow, who I'm going to have on the air next week for the first time ever on radio.
 
 [01:37:02] Nick Pope:  
 Excellent. Yes, I'm very familiar with NIDS, and I've spoken to Bob Bigelow and Colm Kelleher.

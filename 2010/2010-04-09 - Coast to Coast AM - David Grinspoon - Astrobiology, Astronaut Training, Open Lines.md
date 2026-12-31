@@ -622,13 +622,19 @@ All right, good to hear you. I'd like to ask a question. You mentioned, Doctor, 
 Yeah.
 
 [01:45:30] Caller 1:  
-Could we blow it up intentionally if we wanted to?
+Could we blow it up intentionally if we wanted to? Okay, there you go.
 
-[01:45:33] Art Bell:  
-Okay, there you go.
+[01:45:34] Art Bell:  
+Huh.
 
 [01:45:34] David Grinspoon:  
-No, it's a fair question. Titan is actually a moon of Saturn, and it's there's not a lot of oxygen out there is the same. So, I mean, what makes methane? You know, you're right. It's natural gas. It's explosive. Methane, you know, can be very dangerous on Earth because it ignites. But it ignites in oxygen. It's that chemical reaction between the methane and between the oxygen that's so explosive. So, if you actually have an environment like Titan that's all methane or very rich in methane, but there's no oxygen, then it's actually it can't explode. There has to be something for it to react with, and it's in its own weird kind of equilibrium there. Now, you know, so we couldn't spark it for the same reason. There's nothing for it to burn, you know, to react with. But if you know, if you could somehow crash a planet like Titan into a planet like Earth, you know, with the oxygen in its atmosphere, then look out, you know, you could cause a really big explosion. But by itself, it's not going to explode.
+No,
+
+[01:45:34] Art Bell:  
+Okay.
+
+[01:45:35] David Grinspoon:  
+it's a fair question. Titan is actually a moon of Saturn, and it's there's not a lot of oxygen out there is the same. So, I mean, what makes methane? You know, you're right. It's natural gas. It's explosive. Methane, you know, can be very dangerous on Earth because it ignites. But it ignites in oxygen. It's that chemical reaction between the methane and between the oxygen that's so explosive. So, if you actually have an environment like Titan that's all methane or very rich in methane, but there's no oxygen, then it's actually it can't explode. There has to be something for it to react with, and it's in its own weird kind of equilibrium there. Now, you know, so we couldn't spark it for the same reason. There's nothing for it to burn, you know, to react with. But if you know, if you could somehow crash a planet like Titan into a planet like Earth, you know, with the oxygen in its atmosphere, then look out, you know, you could cause a really big explosion. But by itself, it's not going to explode.
 
 [01:46:42] Art Bell:  
 Mm-hmm. Okay, so even if we wanted to, we couldn't do it.
@@ -688,10 +694,10 @@ Yes. Don't stop there.
 Okay, I will discuss the-
 
 [01:50:24] Art Bell:  
-Well.
+Well, anyway, for a long time.
 
 [01:50:24] Caller 3 (David):  
-Anyway, for a long time. Control of the atmosphere and the- oh, come on here. Ah,
+Control of the atmosphere and the- oh, come on here. Ah,
 
 [01:50:39] Art Bell:  
 That's my line.
@@ -706,10 +712,10 @@ Anyway, do you have a question?
 Control of the weather.
 
 [01:50:44] Art Bell:  
-Okay.
+Okay. All right.
 
 [01:50:45] Caller 3 (David):  
-All right. I think it's time we get back to that in relation to what's going on today.
+I think it's time we get back to that in relation to what's going on today.
 
 [01:50:52] Art Bell:  
 If we could control the weather, this would be a Jim Dandy time to begin. There's no question about that. So you're suggesting that we control the weather.
@@ -749,6 +755,9 @@ I wanted to ask for a long time. I've heard and read many times that people with
 
 [01:53:46] Art Bell:  
 That's interesting.
+
+[01:53:46] David Grinspoon:  
+Huh.
 
 [01:53:47] Caller 4:  
 They don't fit in with most of the population.
@@ -910,10 +919,10 @@ All right, thank you so very much, and good night. Yeah, I guess we all do go ba
 Hello.
 
 [02:05:16] Art Bell:  
-Yes.
+Yes. Hi.
 
 [02:05:18] Caller 7:  
-Hi. I'm sorry.
+I'm sorry.
 
 [02:05:21] Art Bell:  
 Don't be sorry. Just proceed.
@@ -1015,7 +1024,13 @@ Absolutely, absolutely. I'm really pleased to hear you again. I was talking to m
 Your only son. What's the issue?
 
 [02:10:04] Caller 8 (Diane):  
-Well, the issue is he's my only child. You know, he's from. I divorced his father, who was a Silver Star in Vietnam twice, and he was extremely combative with me when he came back from Vietnam, and that caused issues. And anyhow, he kidnapped my son when he was very young, six and a half, and ever since, you know. But my son is brilliant, and I put him through law school in Los Angeles, and he didn't pass the bar, but he's working in a big company here in San Diego. So, but he's we have one. I have one granddaughter by him now, and as she gets older, now she'll turn four in July. He's become extremely possessive of her, and wants to limit you know people seeing my granddaughter, and she looks so much like me and acts like me, and it's like. And then he had cancer last year. He turned up and had melanoma and fought cancer for six months. And I've helped him through everything. I've I raised him, put him through school, put him through UC Santa Barbara, and he's just-he's got these mood swings that are just horrible. I'm very-I'm concerned about it. That one can only do so much. He's 39. And
+Well, the issue is he's my only child. You know, he's from. I divorced his father, who was a Silver Star in Vietnam twice, and he was extremely combative with me when he came back from Vietnam, and that caused issues. And anyhow, he kidnapped my son when he was very young, six and a half, and ever since, you know. But my son is brilliant, and I put him through law school in Los Angeles, and he didn't pass the bar, but he's working in a big company here in San Diego. So, but he's we have one. I have one granddaughter by him now, and as she gets older, now she'll turn four in July. He's become extremely possessive of her, and wants to limit you know people seeing my granddaughter, and she looks so much like me and acts like me, and it's like. And then he had cancer last year. He turned up and had melanoma and fought cancer for six months. And I've helped him through everything. I've I raised him, put him through school, put him through UC Santa Barbara, and he's just-he's got these mood swings that are just horrible. I'm very-I'm concerned about it. That one can only do so much. He's 39.
+
+[02:11:30] Art Bell:  
+Mm-hmm.
+
+[02:11:31] Caller 8 (Diane):  
+And-
 
 [02:11:32] Art Bell:  
 Well, why don't you encourage him to see a doctor? You mentioned mood swings. He may be perhaps bipolar. There's a lot of that out there, and bipolar people, of course, go through intense mood swings-from extremely excited, extremely happy, and pleased about just virtually everything, to very serious depression. And that's something that, if it's that or something else, whatever it is, obviously you should see somebody about it. First-time caller line, you're on the air.

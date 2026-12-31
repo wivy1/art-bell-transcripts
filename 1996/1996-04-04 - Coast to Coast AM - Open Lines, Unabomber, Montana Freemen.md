@@ -41,7 +41,7 @@ Hi, Art. How are you doing today?
 I'm just fine.
 
 [00:26:43] Caller 1 (Dean):  
-My name is Dean, and I was calling to see if you'd be interested in appearing on.
+My name is Dean, and I was calling to see if you'd be interested in appearing on our-
 
 [00:26:51] Art Bell:  
 Dean, number one. Would you turn your radio off, please?
@@ -1417,7 +1417,7 @@ Ollie North was trading-
 No, that wasn't the main thing. The main thing at the time, the main complaint. Look, I lived through it, sir. I was there. The main complaint was we dealt with a terrorist nation. Come on, jog your memory.
 
 [02:00:03] Caller 23 (Jack):  
-And like I say, the main thing was weapons for Americans, endangering every American on the planet.
+And like I say, the main thing, it was weapons for Americans, endangering every American on the planet.
 
 [02:00:09] Art Bell:  
 And and and you mean, you mean sending arms for this reason to Iran doesn't endanger everybody on the planet?

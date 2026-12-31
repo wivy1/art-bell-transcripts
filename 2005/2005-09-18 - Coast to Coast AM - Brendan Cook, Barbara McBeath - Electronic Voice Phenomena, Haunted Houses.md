@@ -254,10 +254,22 @@ You have 21 cats.
 It's quite unthinkable, isn't it?
 
 [00:36:30] Caller 7:  
-It is, and it all, of course, happened with taken in strays. You know, my two oldest are like 16, and then they go down from there. But and then just recently, we find another one out there, and I thought it was a male. It had no claws. Now I don't know where it came from, but he's really friendly, and it turned out as a. I thought it was a she, and it's a he, and so. And we always say no more, no more, no more. I know. Just take another one in.
+It is, and it all, of course, happened with taken in strays. You know, my two oldest are like 16, and then they go down from there. But and then just recently, we find another one out there, and I thought it was a male. It had no claws. Now I don't know where it came from, but he's really friendly, and it turned out as a. I thought it was a she, and it's a he, and so. And we always say no more, no more, no more.
+
+[00:36:52] Art Bell:  
+I know.
+
+[00:36:52] Caller 7:  
+And then you just take another one in.
 
 [00:36:53] Art Bell:  
-Well, you know, it's really a problem. I mean, it's a very serious problem, as you obviously are well aware. You just, I mean, what can you do?
+Well, you know, it's really a problem. I mean, it's a very serious problem, as you obviously are well aware.
+
+[00:37:00] Caller 7:  
+Mm-hmm.
+
+[00:37:01] Art Bell:  
+You just, I mean, what can you do?
 
 [00:37:03] Caller 7:  
 You can't, especially when you love them, and you can't. They're not wild animals; they're, you know, tame animals. Like I have raccoons out there. I feed raccoons every night, and I go out. There's like 15 raccoons that come around. I give them dog food and what have you, and you feel sorry for them. There's one out there that has a poor guy. He's having trouble breathing, and his tongue is hanging out. And there's really nothing you can do about that. But I've had strays that I've had to take to the vet and have put to sleep that have been attacked by animals out there.
@@ -1334,7 +1346,13 @@ The scratching, for sure. I've never, never seen someone that has claimed to be 
 So you didn't get any of that here?
 
 [01:38:50] Brendan Cook:  
-No, no. In fact, you know that you go back to the first clip, and Barbara is asking to look at this lady's fingernail, just to check.
+No, no. In fact, you know that you go back to the first clip, and Barbara is asking to look at this lady's fingernails.
+
+[01:38:56] Art Bell:  
+Right.
+
+[01:38:56] Brendan Cook:  
+Just to check.
 
 [01:38:58] Art Bell:  
 Good point. All right, onward. Number nine, the last one in the Wiccan house, right?
@@ -1501,8 +1519,8 @@ And without and I didn't mean to make a comparison between the two, but what I'm
 [01:45:58] Art Bell:  
 Okay, but it is in no way satanic that I'm aware of. So it's important to make that distinction.
 
-[01:46:05] Barbara McBeath:  
-Inform themselves on what they're getting involved in.
+[01:46:04] Barbara McBeath:  
+They should, they should inform themselves on what they're getting involved in.
 
 [01:46:10] Art Bell:  
 It sounds very much like a warning, or were you telling them they didn't know what they were doing? Go back and read about early Wicca, or what?
@@ -1712,7 +1730,7 @@ I mean, it's you know, as any serious skeptic, and I go into these just looking 
 You have the luxury of knowing you didn't fake it.
 
 [01:58:30] Brendan Cook:  
-Well, well, yeah, that's definitely.
+Well, well, yeah, that's definitely true, but you have to -
 
 [01:58:32] Art Bell:  
 I mean, what do you say to somebody out there who says, "Okay, they're faked?" I mean -
@@ -2324,19 +2342,19 @@ Well, the first, you know, just a regular tape recorder would work fine. Even a 
 Can I ask this? Does it have to have the mic hooked up? In other words, if you do, I don't know, several hours on a hard drive with absolutely nothing, not even a mic, are you not going to get the EVPs?
 
 [02:22:56] Brendan Cook:  
-There has been cases where you get the EVP. We do the mics.
+There has been cases where you get the EVP. We do the mics. I mean -
 
 [02:23:00] Art Bell:  
-I mean, how much rarer is it if you don't use a mic, or how much more frequent is it if you do? I don't know which way.
+How much rarer is it if you don't use a mic, or how much more frequent is it if you do? I don't know which way to ask.
 
 [02:23:07] Brendan Cook:  
-Very rare if you don't use a mic.
+It's very rare if you don't use a mic.
 
 [02:23:09] Art Bell:  
 Very rare without a mic.
 
 [02:23:10] Brendan Cook:  
-And it leads me to believe that it is some acoustic deal, and a lot of that is because you hear echoes in certain places. If we're in a mausoleum, you can actually hear the voice echo.
+It is very rare. And it leads me to believe that it is some acoustic deal, and a lot of that is because you hear echoes in certain places. If we're in a mausoleum, you can actually hear the voice echo.
 
 [02:23:21] Art Bell:  
 I wonder if it could be that the sound that is produced is actually in the audible range, but that perhaps the entity can only get it. It's so weak that it can only get it right in front of that mic or right involved in that mic, some somehow or another. Does that seem reasonable?

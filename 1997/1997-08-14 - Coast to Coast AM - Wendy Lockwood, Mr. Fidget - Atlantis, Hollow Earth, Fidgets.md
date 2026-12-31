@@ -665,7 +665,7 @@ I'm sorry. What?
 It was a wonderful book.
 
 [00:46:43] Caller 2 (Bruce):  
-Oh, it was wonderful. It-
+Oh, it was wonderful. It ha-
 
 [00:46:46] Art Bell:  
 Okay, Bruce. Anything else?
@@ -2814,7 +2814,7 @@ Okay, you're-
 It's not just-
 
 [02:18:31] Caller 16 (Bill):  
-You're talking about Plato. That's basically what you're talking about.
+You're- you're talking about Plato. That's basically what you're talking about.
 
 [02:18:34] Mr. Fidget:  
 Really, I've never read any Plato. I'm a tenth grade dropout. That's experience for me.
@@ -3314,11 +3314,17 @@ Yes.
 [02:31:20] Caller 18 (Marcia):  
 One question.
 
-[02:31:21] Art Bell:  
-Okay. Okay,
+[02:31:21] Mr. Fidget:  
+Okay.
 
-[02:31:21] Caller 18 (Marcia):  
-I haven't seen your fidget. I don't have access to a computer. I am a smoker, and I sit around twiddling my cigarette lighter.
+[02:31:22] Caller 18 (Marcia):  
+Okay. I haven't seen your fidget. I don't have access to a computer.
+
+[02:31:26] Mr. Fidget:  
+Okay.
+
+[02:31:26] Caller 18 (Marcia):  
+I am a smoker, and I sit around twiddling my cigarette lighter all the time.
 
 [02:31:29] Mr. Fidget:  
 Let me describe to you how to get your own darn fidget, okay? Because there's 6 billion people in the world, and if everybody wants a fidget, that's too bad. Because I'm not going to work my fingers to a bloody stub making fidgets. Oh, I. We're going to work on a way to do it. All you got to do is go into the bike shop near you and say, Hey, look, bud, I need some bike chain. I want one speed bike chain. I want three links. I want two roller links and I want one pin link, please. Okay.
@@ -3663,7 +3669,13 @@ Again?
 Yeah, please.
 
 [02:49:41] Mr. Fidget:  
-309 Cedar, C-E-D-A-R, Street, number 4A, Santa Cruz, California, 95060.
+309 Cedar, C-E-D-A-R, Street, number 4A.
+
+[02:49:47] Art Bell:  
+Yeah.
+
+[02:49:47] Mr. Fidget:  
+Santa Cruz, California, 95060.
 
 [02:49:51] Art Bell:  
 95060.
@@ -4011,13 +4023,16 @@ That's what's going on.
 Really?
 
 [02:58:28] Caller 23:  
-Uh huh. Oh, it's some kind of plot. Well, you know, I.
+Uh huh. Oh, it's some kind of plot.
+
+[02:58:30] Mr. Fidget:  
+Hmm. Well, you know, Art, I mean-
 
 [02:58:33] Art Bell:  
 Anyway, look, he's here. So if you have a question, fire away.
 
 [02:58:37] Caller 23:  
-Okay. Yeah. Yeah. I was wondering how I could become a fidget producer.
+Okay, uh, yeah. I was wondering how I could become a, a fidget producer.
 
 [02:58:42] Art Bell:  
 Oh.
@@ -4095,10 +4110,10 @@ Hi.
 Hi. Okay. Yeah. My name is Zach. I'm calling y'all out of Dallas.
 
 [02:59:58] Art Bell:  
-Dallas?
+Dallas? Okay.
 
 [02:59:58] Caller 24 (Zach):  
-Okay. Yeah. Got a question for actually you, Mr. Art Bell.
+Yeah. Got a question for actually you, Mr. Art Bell.
 
 [03:00:03] Art Bell:  
 Okay.

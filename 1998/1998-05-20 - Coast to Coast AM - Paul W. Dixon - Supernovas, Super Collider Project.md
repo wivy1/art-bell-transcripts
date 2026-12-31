@@ -1385,13 +1385,13 @@ Well, the only problem with that is a 100-watt light bulb will burn 312 million 
 Okay, well, I'm not obviously the guy to answer that.
 
 [02:10:33] Caller 15:  
-Okay, I mean, I just bring that, and the other thing too is that you know our sun itself doesn't have enough mass to be able to have the capability of producing a supernova, and which would mean that there's no possible way that we could produce one on Earth just because there's just not enough energy to go around.
+Okay, I mean, I just bring that, and the other thing too is that you know our sun itself doesn't have enough mass to be able to have the capability of producing a supernova, and which would mean that there's no possible way that we could produce one on Earth just because there's just not enough energy to go around. I mean-
 
 [02:10:49] Art Bell:  
 Okay, well, he'd be the one, sir. I'm sorry.
 
 [02:10:52] Caller 15:  
-Okay, just tie it up.
+Okay, just thought I'd bring it up.
 
 [02:10:53] Art Bell:  
 All right, take care. East of the Rockies, you're on the air. Good morning.
@@ -2245,14 +2245,14 @@ One was Space Island.
 [02:40:19] Art Bell:  
 Yes.
 
-[02:40:20] Caller 27 (Dr. Singh):  
+[02:40:19] Caller 27 (Dr. Singh):  
+I'm-
+
+[02:40:20] Art Bell:  
 Gene Meyers.
 
-[02:40:21] Art Bell:  
-Yes.
-
-[02:40:22] Caller 27 (Dr. Singh):  
-I'm getting involved with it, and we're going to be promoting it as a science project, and a multiplayer internet game kind of scenario, to promote the idea worldwide.
+[02:40:21] Caller 27 (Dr. Singh):  
+Yes. I'm getting involved with it, and we're going to be promoting it as a science project, and a multiplayer internet game kind of scenario, to promote the idea worldwide.
 
 [02:40:39] Art Bell:  
 Good. It needs promotion.

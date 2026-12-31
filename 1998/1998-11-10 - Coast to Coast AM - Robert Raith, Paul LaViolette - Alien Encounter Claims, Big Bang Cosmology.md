@@ -454,7 +454,7 @@ Finally, after I worked with Jonathan for about a year, talking to him and just 
 Oh yeah.
 
 [00:36:16] Robert Raith:  
-A lot of people would have folded under that. He didn't fold. He -
+A lot of people would have folded under that. He didn't fold. He's-
 
 [00:36:20] Art Bell:  
 He at some point he obviously took this emergency whatever it is blanket back, wrapped the alien up, and did what? Dragged it home, or how did he get it home? I guess we'll find out all this.
@@ -822,7 +822,7 @@ Yeah, it's you could think of it. It's kind of like a substance, but in essence,
 May be wrong.
 
 [01:16:00] Paul LaViolette:  
-Right.
+Right. And-
 
 [01:16:02] Art Bell:  
 That light may not be a constant.
@@ -1238,8 +1238,8 @@ I mentioned once more my 800 number for ordering the books. It's 800-715-9993, a
 [02:17:31] Art Bell:  
 Okay, to the phones we go. First-time caller line, you're on the air with Dr. LaViolette. Hi.
 
-[02:17:40] Caller 1 (Mitch):  
-Hello, Art. This is Mitch in Reno, listening to 780 on K H.
+[02:17:38] Caller 1 (Mitch):  
+Hello, Art. This is Mitch in Reno, listening to 780 on KOH.
 
 [02:17:42] Art Bell:  
 Yes, sir.
@@ -1329,10 +1329,16 @@ I use the terms implicit and explicit order, different from his, because there's
 He mentioned that to understand the universe, we should study mysticism. And Stephen Hawking said that David Bohm's idea was a lot of junk. And junk is is my word, not not Stephen Hawking's. But anyway, that that was his opinion on it.
 
 [02:23:32] Paul LaViolette:  
-Well, I don't have very high opinion of Stephen Hawking's theories, as you might guess. He started to come around to closer to my views as he started to talk about multiple big bangs. I guess multiple creation events, almost like a continual creation.
+Well, I don't have very high opinion of Stephen Hawking's theories, as you might guess. He started to come around to closer to my views as he started to talk about multiple big bangs. I guess multiple creation events.
 
-[02:23:53] Art Bell:  
-But like, is mainstream science now beginning to move in that direction?
+[02:23:51] Art Bell:  
+Mm-hmm.
+
+[02:23:51] Paul LaViolette:  
+Almost like a continual creation. But, like-
+
+[02:23:56] Art Bell:  
+Is mainstream science now beginning to move in that direction?
 
 [02:24:03] Paul LaViolette:  
 I think that they are trying to get away from the big bang theory, so they come up with these alternatives. Yeah, it's if you look at one paper I wrote, it's in my book Beyond the Big Bang, summarized, you know, for a general audience. I've disproven the big bang theory in 1986, showing that the data fit closer the idea of light losing energy as it travels through space rather than expansion. You know, in other words, the redshift not being due to expansion-
@@ -1848,7 +1854,7 @@ I'm calling from Phoenix. My name is Mike.
 Yes, Mike.
 
 [02:49:08] Caller 10 (Mike):  
-Listening to KROX 87.3 FM.
+Listening to KROX 97.3 FM.
 
 [02:49:10] Art Bell:  
 Yes, sir.

@@ -203,13 +203,19 @@ How do you feel about Dr. White's experiments? Do you approve of them wholeheart
 Yeah, it's a good question. I can't give you an absolute answer. I think Dr. White's research was, for humanity it had value. He was trying to do work that would have benefited people like
 
 [00:18:52] Caller 2 (Kathy):  
-Paraplegics.
+Paraplegics?
 
 [00:18:53] Art Bell:  
-Yes, perhaps. Yes,
+Yes.
 
-[00:18:55] Caller 2 (Kathy):  
-Maybe what happened to me is I got my first taste of his work via something I shouldn't have done. I had there was an animal station on via cable, at least a year ago, and they were showing it for PETA. Well, as you know, if you've ever seen anything that's been shown by PETA, it's usually sometimes it's doctored. Maybe 80% of the time it's doctored. It's hidden. It's hidden photography, and they had his lab shown, and it wasn't just about him; it was about all animal experimentation. And boy, did it piss me off what I saw. I, you know, I saw this picture of the Pope in the background
+[00:18:53] Caller 2 (Kathy):  
+Perhaps.
+
+[00:18:54] Art Bell:  
+Yes.
+
+[00:18:54] Caller 2 (Kathy):  
+Okay. Maybe what happened to me is I got my first taste of his work via something I shouldn't have done. I had there was an animal station on via cable, at least a year ago, and they were showing it for PETA. Well, as you know, if you've ever seen anything that's been shown by PETA, it's usually sometimes it's doctored. Maybe 80% of the time it's doctored. It's hidden. It's hidden photography, and they had his lab shown, and it wasn't just about him; it was about all animal experimentation. And boy, did it piss me off what I saw. I, you know, I saw this picture of the Pope in the background
 
 [00:19:38] Art Bell:  
 I know.
@@ -2915,7 +2921,13 @@ Let's do that right away.
 Okay.
 
 [02:38:23] Art Bell:  
-Wait. Everybody, you should have your radio close to your phone so you can do it right away when we get on the air. All right. Is it off now? No, it's not. All right. Well, I've got to leave the line then. Thank you. West of the Rockies, you're on the air. Hello.
+Wait. Everybody, you should have your radio close to your phone so you can do it right away-
+
+[02:38:27] Caller 24:  
+Got it.
+
+[02:38:27] Art Bell:  
+When we get on the air. All right. Is it off now? No, it's not. All right. Well, I've got to leave the line then. Thank you. West of the Rockies, you're on the air. Hello.
 
 [02:38:35] Caller 25 (Victoria):  
 Hello.

@@ -2226,9 +2226,15 @@ Mm-hmm.
 You would think, wouldn't you, that that American babies would be the first, but maybe not.
 
 [02:43:18] Caller 24 (Tootie):  
-Oh, oh, because we're the first in everything.
+Oh, oh, because we're the first in everything?
 
 [02:43:20] Art Bell:  
+Mmm.
+
+[02:43:21] Caller 24 (Tootie):  
+Mmm.
+
+[02:43:22] Art Bell:  
 Well, because that kind of technology would be developed here.
 
 [02:43:26] Caller 24 (Tootie):  

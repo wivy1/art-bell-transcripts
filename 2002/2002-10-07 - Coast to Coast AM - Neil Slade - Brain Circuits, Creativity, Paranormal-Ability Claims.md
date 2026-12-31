@@ -11,10 +11,10 @@ Welcome back to Coast to Coast. I'm George Noory, and as promised, let's go to y
 Hi, George. How you doing?
 
 [00:00:29] George Noory:  
-Good.
+Good. Good.
 
 [00:00:30] Caller 1:  
-Good. Good. I'll tell you what's on my mind. I've been listening to your show and Art Bell's show for quite a while
+Good. I'll tell you what's on my mind. I've been listening to your show and Art Bell's show for quite a while
 
 [00:00:36] George Noory:  
 Okay.
@@ -47,10 +47,10 @@ Now, now, now, when you hear stuff like that, I could have said, "This guy's nut
 Well, I'll tell you something. I'm concerned about that. And what I mean by that is, I keep hearing about faith. I've been searching for about a year and a half. I even made a trip to Israel. I prayed everywhere. I even got to- I jumped the fence at Gethsemane and prayed where Christ prayed prior to the Roman soldiers taking him off for his crucifixion.
 
 [00:06:22] George Noory:  
-Okay.
+Mm-hmm. Mm-hmm.
 
 [00:06:23] Caller 1:  
-It caused an incident too. But I was destined to do this. I told my priest and as well as the pastor of a Pentecostal church that I was attending that, you know, see, everybody keeps talking about faith, but, you know, in your heart of hearts, if you have no more faith and, you know, and you're, you know, you just can't believe anymore. In addition to this, George, you know, the Muslims had enough faith to slam jets in the skyscrapers. The Buddhists have enough faith to, you know, light incense at the bottom of a rock and, you know, a rock called Buddha. The Hindus have faith. Faith can, you know, just doesn't. Faith doesn't mean truth. Where is the reality? Where is the truth in any of this? And you know, it's got to go on. It's got to go more than just faith. I mean, after if you pray 3,000, 5,000, 10,000 times, and you do biblical things, you never get any result or resolve from it. Are you supposed to fool yourself and lie to yourself? Do you see what I'm saying?
+Okay? It caused an incident too. But I was destined to do this. I told my priest and as well as the pastor of a Pentecostal church that I was attending that, you know, see, everybody keeps talking about faith, but, you know, in your heart of hearts, if you have no more faith and, you know, and you're, you know, you just can't believe anymore. In addition to this, George, you know, the Muslims had enough faith to slam jets in the skyscrapers. The Buddhists have enough faith to, you know, light incense at the bottom of a rock and, you know, a rock called Buddha. The Hindus have faith. Faith can, you know, just doesn't. Faith doesn't mean truth. Where is the reality? Where is the truth in any of this? And you know, it's got to go on. It's got to go more than just faith. I mean, after if you pray 3,000, 5,000, 10,000 times, and you do biblical things, you never get any result or resolve from it. Are you supposed to fool yourself and lie to yourself? Do you see what I'm saying?
 
 [00:07:22] George Noory:  
 Yeah, but let me ask you this: Do you believe in miracles at all?
@@ -97,8 +97,8 @@ Huh?
 [00:08:57] George Noory:  
 In your dream, you're saying you're flying in your dream.
 
-[00:08:59] Caller 2:  
-Yeah.
+[00:08:58] Caller 2:  
+In my- yes.
 
 [00:08:59] George Noory:  
 All right.

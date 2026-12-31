@@ -398,7 +398,13 @@ Yeah, yeah, and you don't want, as a journalist, to unduly scare people or to ra
 Well, I love it on some days.
 
 [00:50:59] Karl Grossman:  
-For some guy can take it, but my digital watch and my laptop, and so I'm not technophobic. In any case, there I was in January 28th of 1986, to be exact, on my way to the State University of New York to teach my investigative reporting class when I hear on the car radio that the Challenger had blown up, and I stop the car in front of an appliance store along the Long Island Expressway. I live out on Long Island, and there's that horrific image of the Challenger blowing up, and all I was thinking then was, wow, if it was the next mission which was slated for May with 25 pounds of plutonium, it wouldn't be seven brave astronauts dead. Wherever that plutonium might have spread, I mean, pieces of Challenger ended up all over the coast of Florida. In fact, just a few months ago, some pieces washed up. Still, you would have had many, many more people if it be. Who would know? It depends on how that plutonium would be released as dust, or if the particles would stay together, and so forth. And then I, from a pay phone, I called the Nation magazine, and asked the folks at the Nation, did they know that the next Challenger mission was to be a one of these plutonium space probe missions? And they didn't. Then they asked me to help them put together a piece quick, and I did. And then I also called the government. The Department of Energy had been made the sort of point agency to deal with me, and I called a guy. I remember his name, Dan Butler. It was Dan Butler. He was the person I was told to have my dealings with, and I said to Mr. Barber, I said, look, the chances, what, it wasn't one in a hundred thousand, Mr. Barber. I mean, this was the twenty-fifth launch, and look what happened. And he just didn't kind of absorb that. I went on and I said, well, are you still going to do these plutonium shots? And he said, absolutely. There might be a suspension or postponement in the shuttle schedule, but certainly we're going to do it. And I mean, we've done them before. You know, they did it before. But at that point, they had done twenty-two, and there was three mishaps. I mean, that I had picked up in the documents they had sent, including that when I had mentioned that SNAP-9A satellite, which came down, disintegrated, and the plutonium fell out all over the place.
+For some days, though, I can kick it, but my digital watch and my laptop, and so I'm not technophobic.
+
+[00:51:05] Art Bell:  
+Sure.
+
+[00:51:07] Karl Grossman:  
+In any case, there I was in January 28th of 1986, to be exact, on my way to the State University of New York to teach my investigative reporting class when I hear on the car radio that the Challenger had blown up, and I stop the car in front of an appliance store along the Long Island Expressway. I live out on Long Island, and there's that horrific image of the Challenger blowing up, and all I was thinking then was, wow, if it was the next mission which was slated for May with 25 pounds of plutonium, it wouldn't be seven brave astronauts dead. Wherever that plutonium might have spread, I mean, pieces of Challenger ended up all over the coast of Florida. In fact, just a few months ago, some pieces washed up. Still, you would have had many, many more people if it be. Who would know? It depends on how that plutonium would be released as dust, or if the particles would stay together, and so forth. And then I, from a pay phone, I called the Nation magazine, and asked the folks at the Nation, did they know that the next Challenger mission was to be a one of these plutonium space probe missions? And they didn't. Then they asked me to help them put together a piece quick, and I did. And then I also called the government. The Department of Energy had been made the sort of point agency to deal with me, and I called a guy. I remember his name, Dan Butler. It was Dan Butler. He was the person I was told to have my dealings with, and I said to Mr. Barber, I said, look, the chances, what, it wasn't one in a hundred thousand, Mr. Barber. I mean, this was the twenty-fifth launch, and look what happened. And he just didn't kind of absorb that. I went on and I said, well, are you still going to do these plutonium shots? And he said, absolutely. There might be a suspension or postponement in the shuttle schedule, but certainly we're going to do it. And I mean, we've done them before. You know, they did it before. But at that point, they had done twenty-two, and there was three mishaps. I mean, that I had picked up in the documents they had sent, including that when I had mentioned that SNAP-9A satellite, which came down, disintegrated, and the plutonium fell out all over the place.
 
 [00:53:16] Art Bell:  
 I seem to recall, wasn't there a Russian satellite that came down somewhere in Canada, Nova Scotia, or somewhere?
@@ -608,16 +614,16 @@ Really? And what did you observe?
 Well, it was kind of hard to see. It's kind of it's on a really slight incline. Easiest place to see it is right from the highway there.
 
 [01:08:11] Art Bell:  
-Actually, the easiest way to see a crop circle is from the air. Well,
+Actually, the easiest way to see a crop circle is from the air.
 
 [01:08:15] Caller 3 (Chris):  
-Yeah, yeah.
+Well, yeah, yeah.
 
 [01:08:16] Art Bell:  
 On the ground. Only
 
 [01:08:17] Caller 3 (Chris):  
-I'm not a pilot.
+I'm not a pilot, so-
 
 [01:08:18] Art Bell:  
 Right. I hear you.
@@ -1448,16 +1454,16 @@ Really? And what did you observe?
 Well, it was kind of hard to see. It's kind of it's on a really slight incline. Easiest place to see it is right from the highway there.
 
 [01:50:22] Art Bell:  
-Actually, the easiest way to see a crop circle is from the air. Well,
+Actually, the easiest way to see a crop circle is from the air.
 
 [01:50:26] Caller 13 (Chris):  
-Yeah, yeah.
+Well, yeah, yeah.
 
 [01:50:26] Art Bell:  
 On the ground. Only
 
 [01:50:27] Caller 13 (Chris):  
-I'm not a pilot.
+I'm not a pilot, so-
 
 [01:50:28] Art Bell:  
 Right, I hear you.
@@ -1880,7 +1886,7 @@ I'm calling from Portland.
 Yes, sir.
 
 [02:04:05] Caller 17:  
-Got a question about your previous call or your interview today for two hours? You know, who gives anybody permission to, you know, with the we're talking about?
+Got a question about your previous caller, or your interview today for two hours? You know, who gives anybody permission to, you know, with the- we're talking about the-
 
 [02:04:17] Art Bell:  
 Would you turn your radio off, please?
@@ -2183,10 +2189,10 @@ How do you, lovely? How do you go into a butcher shop and ask for blood reasonab
 You have to understand the city of New Orleans. City of New Orleans has been.
 
 [02:15:33] Art Bell:  
-I'm going down to New Orleans in September. You would imagine it. I'm going to go to New Orleans. By the Blue
+I'm going down to New Orleans in September. You would mention it. I'm going to go to New Orleans, uh, to this-
 
 [02:15:41] Caller 20:  
-Crystal on Decatur Street.
+Stop by the Blue Crystal on Decatur Street.
 
 [02:15:43] Art Bell:  
 Really?
@@ -2206,8 +2212,8 @@ Why?
 [02:15:50] Caller 20:  
 Because I did go public on cable access television in New Orleans, learning vampirism.
 
-[02:15:55] Art Bell:  
-In other words, they don't like the limelight as well as sunlight.
+[02:15:54] Art Bell:  
+Ah. Um, in other words, they don't like the limelight as well as sunlight.
 
 [02:16:00] Caller 20:  
 Pretty much, Mister Bell.
@@ -2609,10 +2615,10 @@ Well, he claims he found it about four days before I did, and that he wasn't goi
 Yeah, I you know I understand that. In other words, they're afraid people are going to go tromping across their field and ruin their crop.
 
 [02:31:04] Caller 21 (Marianne Koch):  
-Well, there are people who are disrespectful and have walked in the field, but proportionately, I mean, most people walk on the one little tiny path that has been put in there, and most people will just stay off this field. But there's a few people that have gone in the circle. I've not yet gone out there because I just don't feel right about doing that without permission. But the air photographs are cool. But what I want to really say is that after we examine these air photographs and saw the signature and a few things on here, I was talking to Charlotte King in Salem, and
+Well, there are people who are disrespectful and have walked in the field, but proportionately, I mean, most people walk on the one little tiny path that has been put in there, and most people will just stay off this field. But there's a few people that have gone in the circle. I've not yet gone out there because I just don't feel right about doing that without permission. But the air photographs are cool. But what I want to really say is that after we examine these air photographs and saw the signature and a few things on here, I was talking to Charlotte King in Salem, and she's-
 
 [02:31:37] Art Bell:  
-She's-I know Charlotte.
+I know Charlotte, yes.
 
 [02:31:38] Caller 21 (Marianne Koch):  
 Okay, and she and I discovered that on these photographs you can see some kind of energy pathways that makes a different pattern on the whole field, and it shows up in all the photographs, both the ones taken from 1,500 feet and the ones taken from 1,800 feet. And it makes-they come in from each corner, and then there's sort of a bar through the middle that connects them, and the crop circle isn't really on the exact grid of this other pattern, and it looks sort of like a 12 foot wide, sort of like brushing effect, and it has little swirl lines across it, and it's fairly subtle, and yet you can pick it out once you know what you're looking for. You can see it in all these photos. So I'm going to send you a whole set. I want you to see that.
@@ -2774,16 +2780,10 @@ Okay.
 And it talked about a bloke from Sacramento who's in the real estate business. And what is he selling? The moon.
 
 [02:37:26] Art Bell:  
-Oh yeah.
+Oh yeah. I believe he has also now begun to sell plots on Mars as well.
 
-[02:37:27] Caller 22 (Mark):  
-I believe he has also now begun to sell plots on Mars.
-
-[02:37:32] Art Bell:  
-As I would,
-
-[02:37:33] Caller 22 (Mark):  
-I wouldn't doubt it. You know, the guy's already making money off of it, and it's not illegal. And you know, some of them have got some little towns, some people named towns on the moon already.
+[02:37:32] Caller 22 (Mark):  
+I wouldn't- I wouldn't doubt it. You know, the guy's already making money off of it, and it's not illegal. And you know, some of them have got some little towns, some people named towns on the moon already.
 
 [02:37:43] Art Bell:  
 Well, I think that he has named himself Master of the Universe or something, strange like that. And as Master of the Universe, why he is also Realtor of the Universe, and that's a pretty good deal actually. When you think about it, there's also a company that will name a star after you for a certain amount of money. Not that it is official in any way, but they send you a little map of where your star is, and you got a star.

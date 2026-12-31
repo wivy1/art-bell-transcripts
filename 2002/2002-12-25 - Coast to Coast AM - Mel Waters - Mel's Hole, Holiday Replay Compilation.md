@@ -3848,7 +3848,7 @@ And there are scientists that actually believe that something like ice-nine can 
 Well, that's why I kept saying, what about a different set of laws of physics inside the Earth? Obviously, something about the deep Earth, Mel, is very different than what we have here.
 
 [02:31:59] Mel Waters:  
-The whole new set of laws down there that go on. But this ice has been this burning ice has been a great, huge source of concern for all the people that I talk to, you know, and the I'm not military. Whatever they worded down there, they went to all.
+The whole new set of laws down there that go on. But this ice has been this burning ice has been a great, huge source of concern for all the people that I talk to, you know, and the I'm not military. Whatever they were down there that went to the hole.
 
 [02:32:19] Art Bell:  
 So you have no idea who has it now.

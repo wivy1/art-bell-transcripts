@@ -179,7 +179,13 @@ Thank you.
 Oh, good luck. Have fun.
 
 [00:06:39] Art Bell:  
-Now let's talk for a second. You know, for some reason, Denny, I have a lot of witches that listen to me, and I don't mean just on this program. You would imagine that, but on my other as well. And I'm constantly getting faxes from them now. Is not witchcraft full of every sort of ritualism? It's rich in ritualism, is it not?
+Now let's talk for a second. You know, for some reason, Denny, I have a lot of witches that listen to me, and I don't mean just on this program. You would imagine that, but on my other as well. And I'm constantly getting faxes from them now. Is not witchcraft full of every sort of ritualism? It's rich in ritualism.
+
+[00:07:02] Denny Sargent:  
+Absolutely.
+
+[00:07:02] Art Bell:  
+Is it not?
 
 [00:07:03] Denny Sargent:  
 I've met a number of witches. I've been to a number of pagan and witchcraft circles in America and pagan circles in all different countries around the world. And what witchcraft is is, in spirit, it's a continuation of pre-Christian European paganism.

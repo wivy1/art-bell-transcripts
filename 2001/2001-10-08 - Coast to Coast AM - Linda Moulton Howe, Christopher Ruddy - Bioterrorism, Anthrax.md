@@ -926,7 +926,13 @@ Hi, this is Sandman A1A.
 Proceed.
 
 [01:47:36] Caller 3 (Sandman):  
-The CDC has narrowed down a strain of anthrax here locally in Lantana, Florida. Huh. And I was wondering if Chris had any information about it. They said that is they've narrowed it down to a synthetic strain, which I'm told is produced in a laboratory. It's not the naturally occurring kind. You.
+The CDC has narrowed down a strain of anthrax here locally in Lantana, Florida.
+
+[01:47:43] Christopher Ruddy:  
+Uh-huh.
+
+[01:47:44] Caller 3 (Sandman):  
+And I was wondering if Chris had any information about it. They said that is they've narrowed it down to a synthetic strain, which I'm told is produced in a laboratory. It's not the naturally occurring kind. You.
 
 [01:47:54] Art Bell:  
 Oh my! Where did you hear that, caller?
@@ -1037,10 +1043,10 @@ No, it doesn't.
 Strange times. Thank you, my friend.
 
 [01:55:40] Christopher Ruddy:  
-Okay.
+Okay. Thank you, Art. Good-
 
 [01:55:41] Art Bell:  
-Good night, Will. We'll have you back soon. Take care.
+Good night. We'll have you back soon. Take care.
 
 [01:55:43] Christopher Ruddy:  
 Take care.
@@ -1235,7 +1241,13 @@ That's right, but the Pakistani riots are a very small minority. It's a much lar
 All right. Well, listen. I really thank you for the call, and from all the way over there, you can call us internationally toll free if you wish. We've got some codes on my website at `artbell.com`, or you might mark this number down. The international toll-free number from anywhere in the world is 800-893-0903. You can get hold of the AT&T operator, and she will get you through if all else fails. That's 800-893-0903, from anywhere in the world. First-time caller line, you're on the air. Hello.
 
 [02:10:38] Caller 9 (Linda):  
-Hey, Art. Hello. This is Linda from Seattle.
+Hey, Art.
+
+[02:10:39] Art Bell:  
+Hello.
+
+[02:10:39] Caller 9 (Linda):  
+This is Linda from Seattle.
 
 [02:10:41] Art Bell:  
 Hi, Linda.
@@ -1316,7 +1328,13 @@ Hi, George.
 Yeah, I don't know if you heard this or not, but just a couple hours ago on the AM news report here, there was a report that the man who was sick in Florida with the anthrax had recalled opening a funny letter. It was just a white letter card that had Star of David on it.
 
 [02:12:05] Art Bell:  
-No, I know it. That news started breaking around 11 or midnight. Right. It's funny. I came on and talked about it with Linda, and I sort of speculated. God, mailroom sounds like something came in the mail, and then the news just broke. So I'm not surprised.
+No, I know it. That news started breaking around 11 or midnight.
+
+[02:12:08] Caller 10 (George):  
+Right.
+
+[02:12:08] Art Bell:  
+It's funny. I came on and talked about it with Linda, and I sort of speculated. God, mailroom sounds like something came in the mail, and then the news just broke. So I'm not surprised.
 
 [02:12:17] Caller 10 (George):  
 Yeah, and by the way, I was at the surplus store a couple days ago, unrelated reason, and there are boxes and boxes of gas masks.
@@ -1574,7 +1592,13 @@ All I'll say is this: I had a caller a little while ago that didn't stay on the 
 Yes.
 
 [02:23:13] Art Bell:  
-And no, sir, I'm just now between that caller and you. I'm just hearing about it. Where did you hear about this? Well, what did you hear?
+And no, sir, I'm just now between that caller and you. I'm just hearing about it. Where did you hear about this? And what-
+
+[02:23:19] Caller 15 (Tim):  
+Well-
+
+[02:23:20] Art Bell:  
+What did you hear?
 
 [02:23:21] Caller 15 (Tim):  
 Well, I've only heard it twice. There was breaking news, and the radio interrupted your program twice.

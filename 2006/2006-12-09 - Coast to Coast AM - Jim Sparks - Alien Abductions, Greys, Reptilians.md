@@ -435,16 +435,34 @@ Okay. Then let's go back and let's go back to the very beginning. The first time
 Well, in the beginning, it would it was around mid eighty eight, and my experiences were not too unlike what most abductees talk about, which were dream like. But with me, it started that way, and it was a reoccurring dream, and it was the same one around mid eighty eight that went on, happened the same way over and over again. I would be sleeping, something would wake me up, but as far as I was concerned, this was a dream. Something or some things would be waking me up, walking me from down from my bedroom down the hallway, into the guest room, and we had at the time a floor level window in the guest room, and I would they would walk me right through it. We'd go across the lawn into the woods, and then I had no memory at that time of what went on in the woods. And then in this so-called dream, I would be walked back through the window and back into the bedroom and put back in bed. This went on for a couple of months, few months, and then one evening,
 
 [00:44:50] Art Bell:  
-Jim, you thought you were having dreams. You thought at this point you thought they were dreams, right?
+Jim, you thought you were having dreams.
+
+[00:44:52] Jim Sparks:  
+Yeah.
+
+[00:44:52] Art Bell:  
+You thought at this point you thought they were dreams, right?
 
 [00:44:55] Jim Sparks:  
-Just dreams, and didn't think much more of it, except that I kept having the same one over and over again, which was not normal for me. Yeah, this is odd.
+Just dreams, and didn't think much more of it, except that I kept having the same one over and over again, which was not normal for me.
+
+[00:45:01] Art Bell:  
+Odd.
+
+[00:45:02] Jim Sparks:  
+Yeah.
+
+[00:45:02] Art Bell:  
+Yeah.
+
+[00:45:02] Jim Sparks:  
+This is odd, right?
 
 [00:45:03] Art Bell:  
-And
+Yeah.
 
-[00:45:05] Jim Sparks:  
-But the way it progressed was one night it jumped from one extreme to the other. So there was a night where it was extreme, meaning that I became as these things came and woke me up. I found myself standing, and I was dead awake, conscious, and then I would like black out for a second, then I would be conscious for a second, but just as conscious as you and I are talking. And it was very vivid, and it wasn't. It was more. It was more real than it was a dream to me. Walking down the hallway, I could feel my feet on the carpet. I could see the as we went into the guest bedroom and walked through the window. It was like I blacked out just as we came to the window. Then I came conscious again as we walked through it, and I was in the yard and I felt the cold grass on my feet. But what proved to me something was really going on is when we had came back through the window after the experience in the woods, which I at the time I had no idea what was going on. I had no memory of that. But coming back through, when I walked through the lawn or the coming back, we had these bushes in our yard, and they had these thousands of little flowers on them. I think they're called honeysuckle flowers, and they would stick to your feet.
+[00:45:04] Jim Sparks:  
+And, but the way it progressed was one night it jumped from one extreme to the other. So there was a night where it was extreme, meaning that I became as these things came and woke me up. I found myself standing, and I was dead awake, conscious, and then I would like black out for a second, then I would be conscious for a second, but just as conscious as you and I are talking. And it was very vivid, and it wasn't. It was more. It was more real than it was a dream to me. Walking down the hallway, I could feel my feet on the carpet. I could see the as we went into the guest bedroom and walked through the window. It was like I blacked out just as we came to the window. Then I came conscious again as we walked through it, and I was in the yard and I felt the cold grass on my feet. But what proved to me something was really going on is when we had came back through the window after the experience in the woods, which I at the time I had no idea what was going on. I had no memory of that. But coming back through, when I walked through the lawn or the coming back, we had these bushes in our yard, and they had these thousands of little flowers on them. I think they're called honeysuckle flowers, and they would stick to your feet.
 
 [00:46:22] Art Bell:  
 Right.
@@ -897,7 +915,7 @@ So, and I think you know, your every every brain. You know, I'm not again. I'm n
 Got it.
 
 [01:43:46] Jim Sparks:  
-And
+And time for-
 
 [01:43:47] Art Bell:  
 All right, all right, Jim. Look, you're Jim Sparks. You're a real estate guy, a developer, made condos, put together condos, that kind of thing. Why you? Why not? I mean, you're just an average citizen. Why pick on you? Why abduct you? Why not government official, for example?
@@ -1288,7 +1306,13 @@ Which is and you and and there's others who've mentioned this and I think tried 
 I would, yes.
 
 [02:34:36] Jim Sparks:  
-I had a few months after that, what I call earth-shattering change, and interaction with them. I was pulled another time, and this was the first time I ever laid eyes on. And there was other types of reptilians. I never got to those species too. If you remind me later, there's time because there's others that look like kind of like snakes or snake-like, thin faces and stuff. They're the ones that are cynical, cynical sense of humor, so to speak. But yeah, these things have personalities and emotions, other than the greys, which don't at all. They're just business. But I had gotten pulled, and the whole technology that they used to pull me. When I say pull me, I means you know the abduction to get you from the technology to get you from point A to point B. Yes, yes. Was much more gentle, meaning that I heard the whirling, whipping sound, but it was slower in RPM. It was gentler inside my head. I felt the acceleration, but the acceleration wasn't to the point of. I later think that the beginning stages of that acceleration would be like normal G-force, and you black out, and not realizing I didn't know anything about stuff like that. But now that I've seen things, I think that's the beginning part of it. You black out, and then man, you're really zipped fast. But the G forces were slower, more gentler, and I did black out. But there was something that happened that had never happened before. So now that I can say these things were flowering experiences, I actually regained consciousness prior to getting front to point B, which I was approximately a few hundred yards in a high in the sky, and I looked down to what looked like a field. It's the strangest place to pull somebody and then meet.
+I had a few months after that, what I call earth-shattering change, and interaction with them. I was pulled another time, and this was the first time I ever laid eyes on. And there was other types of reptilians. I never got to those species too. If you remind me later, there's time because there's others that look like kind of like snakes or snake-like, thin faces and stuff. They're the ones that are cynical, cynical sense of humor, so to speak. But yeah, these things have personalities and emotions, other than the greys, which don't at all. They're just business. But I had gotten pulled, and the whole technology that they used to pull me. When I say pull me, I means you know the abduction to get you from the technology to get you from point A to point B. Yes, yes. Was much more gentle, meaning that I heard the whirling, whipping sound, but it was slower in RPM. It was gentler inside my head. I felt the acceleration, but the acceleration wasn't to the point of. I later think that the beginning stages of that acceleration would be like normal G-force, and you black out.
+
+[02:35:53] Art Bell:  
+Mm-hmm.
+
+[02:35:54] Jim Sparks:  
+And not realizing I didn't know anything about stuff like that. But now that I've seen things, I think that's the beginning part of it. You black out, and then man, you're really zipped fast. But the G forces were slower, more gentler, and I did black out. But there was something that happened that had never happened before. So now that I can say these things were flowering experiences, I actually regained consciousness prior to getting front to point B, which I was approximately a few hundred yards in a high in the sky, and I looked down to what looked like a field. It's the strangest place to pull somebody and then meet.
 
 [02:36:38] Art Bell:  
 Was that the first time you had gained consciousness during transit?

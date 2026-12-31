@@ -31,8 +31,14 @@ Oh, in other words, you're listening to 840.
 [00:07:32] Caller 1:  
 That's right. I usually listen to 770. That's K Bob or something.
 
+[00:07:37] Art Bell:  
+Um-
+
+[00:07:37] Caller 1:  
+Well, anyway, I, uh, I've got-
+
 [00:07:38] Art Bell:  
-Well, anyway, I. KKOB in Albuquerque is what.
+KKOB in Albuquerque is what-
 
 [00:07:41] Caller 1:  
 Yeah, yeah, that's right. I get you all the time.
@@ -332,19 +338,43 @@ KOMO 1000 in Seattle.
 That's what I could pick up on.
 
 [00:14:13] Art Bell:  
-Ha ha ha ha. So you're hearing me in all those places. I'm trying to tell them about our wind. Not particularly enjoyable. I was home a little bit ago. This has been the wind from hell. It's been going on and on and on and on relentlessly.
+Ha ha ha ha. So you're hearing me in all those places.
+
+[00:14:16] Caller 3 (Mark):  
+Trying to.
+
+[00:14:17] Art Bell:  
+Tell 'em. Tell 'em about our wind.
+
+[00:14:20] Caller 3 (Mark):  
+Not particularly enjoyable.
+
+[00:14:22] Art Bell:  
+No, no, this-
+
+[00:14:22] Caller 3 (Mark):  
+I just got home a little bit ago.
+
+[00:14:23] Art Bell:  
+This has been the wind from hell. It's been going-
+
+[00:14:25] Caller 3 (Mark):  
+Yeah.
+
+[00:14:25] Art Bell:  
+On and on and on and on relentlessly. Yeah.
 
 [00:14:29] Caller 3 (Mark):  
-Yeah, I'll let you go. I just thought I'd let you know where I picked you up. One.
+But I'll let you go. I just thought I'd let you know where I picked you up on-
 
-[00:14:37] Art Bell:  
-I appreciate that, sir. All right. Take care. Have a good day.
+[00:14:33] Art Bell:  
+I appreciate that, sir. All right.
 
-[00:14:38] Caller 3 (Mark):  
-Yeah, you too.
+[00:14:35] Caller 3 (Mark):  
+Take care. Have a good day.
 
-[00:14:38] Art Bell:  
-Right now, Pahrumpians have really got the ability to get through, as they never have had before. So on whatever station you're listening to me on, if you're in Pahrump, give us a call because that's the only place that can get through to me right now. On my first-time caller line, you're on the air. Hi.
+[00:14:36] Art Bell:  
+Yeah, you too. Right now, Pahrumpians have really got the ability to get through, as they never have had before. So on whatever station you're listening to me on, if you're in Pahrump, give us a call because that's the only place that can get through to me right now. On my first-time caller line, you're on the air. Hi.
 
 [00:14:53] Caller 4:  
 Hi. How are you doing tonight?
@@ -371,7 +401,13 @@ Nope.
 You should be able. Gee, you ought to be able to get me on. Did you hear the last guy was on?
 
 [00:15:20] Caller 4:  
-Well, yeah. I was. I have a little tiny clock radio that I've had for 20 years, and I've just kept going up and down, and finally I picked you up. But I mean, I went over here to our little electronic store that we have here in Pahrump, and I got picked up a radio there tonight with a one of those loop antennas, and came over. I'm off a 372, just on the way to Shoshone, right? And I don't know if there's a difference in the area of Pahrump, but the CCRadio wouldn't pick you up out of 840, and all the I tried that loop antenna and everything else.
+Well, yeah. I was. I have a little tiny clock radio that I've had for 20 years, and I've just kept going up and down, and finally I picked you up. But I mean, I went over here to our little electronic store that we have here in Pahrump, and I got picked up a radio there tonight with a one of those loop antennas, and came over. I'm off a 372, just on the way to Shoshone.
+
+[00:15:46] Art Bell:  
+Right.
+
+[00:15:47] Caller 4:  
+And I don't know if there's a difference in the area of Pahrump, but the CCRadio wouldn't pick you up out of 840, and all the I tried that loop antenna and everything else.
 
 [00:16:01] Art Bell:  
 Even that wouldn't work, huh?
@@ -436,8 +472,14 @@ You're welcome.
 [00:17:36] Art Bell:  
 You take care. And you apparently you're hearing me well enough to call in to know to call in. So if you're here in Pahrump, feel free to give me a call right now because you're my only hope, actually. And there are two numbers that you can use here in Pahrump, and that's 727-1222, and 727-1295. Let me give those one more time. 727-1222, or 727-1295, Pahrump, Nevada, only. But I guess I don't really need to say that because you are the only ones that can hear me right now. Let's break at the bottom of the hour and come back and do I don't know what. This is really weird. A very old friend came by today, cause he was telling everyone about how the long distance phone had the reason name of the latest plane. He called in from
 
-[00:20:11] Ross Mitchell (recording):  
-This is Coast to Coast AM from the Kingdom of Nye. And you'll notice, once again, here's Art Bell.
+[00:20:09] Ross Mitchell (recording):  
+This is Coast to Coast AM from the Kingdom of Nye.
+
+[00:20:12] Art Bell:  
+And you'll notice-
+
+[00:20:13] Ross Mitchell (recording):  
+Now, once again, here's Art Bell.
 
 [00:20:16] Art Bell:  
 Thank you. That's Ross Mitchell. KOH is Ross Mitchell, my announcer, and you'll notice that we gave out no numbers in that break, because you can't call me. I'm talking to you in the blind. All long-distance service from the valley I live in to the outside world has been down since about 5:30 this afternoon, so nobody can call me except people here in Pahrump, Nevada. And we'll continue to talk to people here in Pahrump through the top of the hour, but if by then we don't have long-distance service restored, we're going to go ahead and go to tape. Is what we're going to do. It's really weird. It's a one way night, except for the people here in Pahrump. I've been through a lot in my career, but this one's new to me, a one-way talk show. Maybe we're getting- I'm getting a little taste. Pahrump's getting a little taste of Y2K. Who knows? We have no idea actually why the service is out right now. We are having extremely high winds here in the desert, and that may be the cause, or it may be something else. But you know, whether it's the weather or it's Y2K, having a little storeable food around is a really good idea. Now, if I wanted to call J. Michael Stevens right now, I couldn't do it, but you can, and I would advise it. They're saying, let's see, what is today's date? The 22nd. They're saying the- well, actually the 21st, going into the 22nd here, and they're saying that if you order before December 28th, a few days from now, they will get food to you before January 1st. If you have decided it's a good idea to prepare you and your family for whatever may be coming, so you call J. Michael Stevens because I can't. The number is 1-800-377-0700. We give that to you again. 1-800-377-0700. This season, why not send someone a truly unique? All right. How weird can it get, huh? The winds are howling out there. The telephone service is completely dead from our town, and whether it is a Y2K test or not, I think we're getting a little taste of what could happen. Now, I'm able to talk to people via ham radio, amateur radio, and I am able to communicate from here. But otherwise, we are cut off here in the valley, and have been since about 5:30 in the afternoon. So let me continue to take calls from Pahrump here for about another 20 minutes, and if we have not restored phone service to the outside world by then, I guess we'll go to tape. The Pahrump numbers. Done this, so it's kind of fun. The Pahrump number is 727-1222, and 727-1295, 727-1295, and so here we go. On the first-time caller line, you're on the air. Hi,
@@ -499,8 +541,14 @@ Have you?
 [00:24:30] Caller 5 (Dave):  
 Yeah, you know, I sure miss you guys. You supply Joe's pizza with that oil. Do you remember that olive oil?
 
+[00:24:36] Art Bell:  
+Ha ha.
+
+[00:24:37] Caller 5 (Dave):  
+That was good.
+
 [00:24:38] Art Bell:  
-That was good. No, this is a story that the rest of the country has not heard of. My wife and I went to France.
+Now, this is a story that the rest of the country has not heard of. My wife and I went to France.
 
 [00:24:45] Caller 5 (Dave):  
 Right.
@@ -575,10 +623,16 @@ Hi, how you doing, Art?
 Well, it's kind of weird tonight, sir.
 
 [00:27:17] Caller 6:  
-Yeah, we've come from just north of the dairy.
+Yeah.
+
+[00:27:17] Art Bell:  
+We've got-
+
+[00:27:17] Caller 6:  
+Calling from just north of the dairy.
 
 [00:27:20] Art Bell:  
-Just north of the dairy farm here in Brooklyn?
+Just north of the dairy farm here in Pahrump?
 
 [00:27:23] Caller 6:  
 Yes, sir.
@@ -896,7 +950,13 @@ Okay, then apparently the failure began earlier than I thought.
 Oh, all right.
 
 [00:37:12] Art Bell:  
-I thought it was about 5:30, but if you're saying it wasn't working at 4:30, uh huh. Then it's really been a long one.
+I thought it was about 5:30, but if you're saying it wasn't working at 4:30-
+
+[00:37:15] Caller 8:  
+Uh-huh.
+
+[00:37:16] Art Bell:  
+Then it's really been a long one.
 
 [00:37:18] Caller 8:  
 Yeah, it's been a long while, and it just kept saying all the circuits were busy, so she just kept trying.

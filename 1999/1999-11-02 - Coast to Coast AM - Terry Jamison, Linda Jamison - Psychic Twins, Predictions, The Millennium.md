@@ -3484,7 +3484,13 @@ Oh, this is what I was going to explain. When I first turned the TV on, it was a
 Huh.
 
 [02:52:54] Caller 43:  
-So, by the way, that cow I also had in the courtroom back in '74 as a character witness. The United States government tried to accuse me of having to do with a robbery. It did. Yes.
+So, by the way, that cow I also had in the courtroom back in '74 as a character witness. The United States government tried to accuse me of having to do with a robbery.
+
+[02:53:07] Art Bell:  
+It did?
+
+[02:53:08] Caller 43:  
+Yes.
 
 [02:53:09] Art Bell:  
 And you had nothing to do with it.

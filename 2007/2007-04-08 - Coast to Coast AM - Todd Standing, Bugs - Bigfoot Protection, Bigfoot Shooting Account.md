@@ -157,13 +157,19 @@ And what other psychedelics have you done beyond marijuana? LSD, huh? Drop some 
 I don't know. Why do you?
 
 [00:19:49] Art Bell:  
-And let's have your social security number. Come on, think about it for a moment. Think about it. Think about what you just did. You called me up on the air and asked me if I did something illegal. Now everybody knows who I am, right?
+And let's have your social security number.
+
+[00:19:52] Caller 2:  
+Well, I don't- I don't think-
+
+[00:19:52] Art Bell:  
+I mean, come on now, think about it for a moment. Think about it. Think about what you just did. You called me up on the air and asked me if I did something illegal. Now everybody knows who I am, right?
 
 [00:20:02] Caller 2:  
-Yeah.
+Yeah, I-
 
-[00:20:03] Art Bell:  
-So what kind of answer do you expect? Give me a break.
+[00:20:02] Art Bell:  
+So what- what kind of answer do you expect? Give me a break.
 
 [00:20:06] Caller 2:  
 Well, you don't have to get upset about it.
@@ -268,10 +274,10 @@ Because they know they can sense. I think just like if you approach a dog that y
 Well, that's true. In other words, you're claiming the bees know that you're a loving you. You love bees, and so they treat you accordingly.
 
 [00:25:27] Caller 5 (Donna):  
-I love bees so much that I would love to go to a beekeeper's farm and ask him if he could just put something over my eyes and my nose, and just so I don't inhale anything, you know, and have. And then
+I love bees so much that I would love to go to a beekeeper's farm and ask him if he could just put something over my eyes and my nose, and just so I don't inhale anything, you know, and have them walk-
 
 [00:25:40] Art Bell:  
-Allow yourself to be covered head to foot by bees.
+And then allow yourself to be covered head to foot by bees.
 
 [00:25:43] Caller 5 (Donna):  
 Yes, yes, head to toe.

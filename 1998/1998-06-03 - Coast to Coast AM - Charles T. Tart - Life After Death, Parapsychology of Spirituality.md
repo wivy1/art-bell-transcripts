@@ -326,10 +326,10 @@ I know what the electrical signals are like in a brain. I have my radio and engi
 Well, could it be that science, while it does, of course, receive impulses and electrically measurable impulses from the brain, with regarding telepathy, is simply not in effect, listening on the right frequency?
 
 [00:21:42] Charles T. Tart:  
-No, I don't think so. Art, think about it in terms of power. Think about it in terms. For instance, if telepathy is electromagnetic, you're going to find some kind of inverse square law, right? The further you get away from the brain that's transmitting, it, the worse your reception is going to get.
+No, I don't think so. Art, think about it in terms of power. Think about it in terms. For instance, if telepathy is electromagnetic, you're going to find some kind of inverse square law, right? The further you get away from the brain that's transmitting it, the worse your reception's going to get with the-
 
 [00:21:56] Art Bell:  
-With it should be true, yes.
+Should be true, yes.
 
 [00:21:58] Charles T. Tart:  
 But there's no indication of that. The only distance that matters is psychological distance in experiments.
@@ -338,19 +338,13 @@ But there's no indication of that. The only distance that matters is psychologic
 Did you know that Apollo 14 astronaut Edgar Mitchell did an experiment on the way to the moon?
 
 [00:22:09] Charles T. Tart:  
-Oh yes, I know Ed. I know about that experiment.
+Oh yes, I know Ed. I know about that experiment. Yeah.
 
-[00:22:11] Art Bell:  
-Yeah. So there would be no.
+[00:22:13] Art Bell:  
+So there would be no- it seems there is no- but particular, as you point out, it would become less as the distance would become greater.
 
-[00:22:14] Charles T. Tart:  
-It seems there is no.
-
-[00:22:17] Art Bell:  
-But particular as you point out, it would become less as the distance would become greater.
-
-[00:22:23] Charles T. Tart:  
-If you believe distance is going to hinder you, that'll probably make you do worse. But if you don't believe that, there's no effective distance. You don't get any effective shielding either. In fact, if anything, there's some suggestion that electrical shielding might make it work better, which makes no sense in terms of radio waves.
+[00:22:22] Charles T. Tart:  
+Right. If you believe distance is going to hinder you, that'll probably make you do worse. But if you don't believe that, there's no effective distance. You don't get any effective shielding either. In fact, if anything, there's some suggestion that electrical shielding might make it work better, which makes no sense in terms of radio waves.
 
 [00:22:37] Art Bell:  
 Really?
@@ -464,13 +458,19 @@ Yeah, this body temperature water. Now, it's still essential that you lie absolu
 Okay.
 
 [00:26:58] Charles T. Tart:  
-Any time you move, you break the whole thing, because the interesting thing about our body senses that tell us about muscle tension and position and all that, yes, is they're really designed to respond to change. And if you lay still, relaxed for a long period of time, the receptors that send that information to your brain literally stop firing. As far as your brain is concerned, your body can literally disappear. That goes a major source of stabilizing.
+Any time you move, you break the whole thing, because the interesting thing about our body senses that tell us about muscle tension and position and all that-
+
+[00:27:06] Art Bell:  
+Yes.
+
+[00:27:07] Charles T. Tart:  
+Is they're really designed to respond to change. And if you lay still, relaxed for a long period of time, the receptors that send that information to your brain literally stop firing. As far as your brain is concerned, your body can literally disappear. There goes a major source of stabilizing-
 
 [00:27:23] Art Bell:  
 You bet.
 
 [00:27:24] Charles T. Tart:  
-In relation, right? You can think of these as negative feedback loops, as an analogy with transmitters that normally keep the circuit stable in constructing your state of consciousness. So you get rid of the feedback. Then, assuming your mind is not, you know, generating ordinary fantasy at such a tremendous rate to stabilize itself, you have the possibility of going into an altered state of consciousness. Well, the sensory deprivation tanks can be real powerful when used the right way.
+Stimulation, right? You can think of these as negative feedback loops, as an analogy with transmitters that normally keep the circuit stable in constructing your state of consciousness. So you get rid of the feedback. Then, assuming your mind is not, you know, generating ordinary fantasy at such a tremendous rate to stabilize itself, you have the possibility of going into an altered state of consciousness. Well, the sensory deprivation tanks can be real powerful when used the right way.
 
 [00:27:49] Art Bell:  
 Does it take somebody very long? First of all, I've got all kinds of questions about this. Like for example, of those who volunteer for these kinds of experiments, how many are screaming and yelling, "Get me the hell out of here"?
@@ -509,10 +509,22 @@ Right.
 And he mentioned also there was a button on the wall they could push if they couldn't take it, but nobody pushed it. You know, and the interview showed that they were bored. But in the other condition, when people came in, he'd be wearing a suit and white lab coat and introduced himself as Doctor Scheibe, the psychiatrist.
 
 [00:29:57] Art Bell:  
-Right. See the plot thickening because we know what psychiatrists study.
+Right.
 
-[00:30:00] Charles T. Tart:  
-Oh yes. He then did a standard psychiatric interview intake form, the kind of things that says whether you need to be committed or not. Yes, there was a tray of hypodermic syringes labeled "emergency tray" in the background. He didn't say anything about it, but it was there. He told them it was an experiment in sensory deprivation, and he had him sign a three-page legal release form, releasing himself, his supervisors, the Massachusetts General Hospital, the state of Massachusetts, the National Institute of Mental Health, and the United States government from any and all consequences resulting from participating in this experiment.
+[00:29:57] Charles T. Tart:  
+Now see, the plot's thickening because we know what psychiatrists study.
+
+[00:30:00] Art Bell:  
+Oh yes.
+
+[00:30:01] Charles T. Tart:  
+He then did a standard psychiatric interview intake form, the kind of things that says whether you need to be committed or not.
+
+[00:30:08] Art Bell:  
+Yes.
+
+[00:30:09] Charles T. Tart:  
+There was a tray of hypodermic syringes labeled "emergency tray" in the background. He didn't say anything about it, but it was there. He told them it was an experiment in sensory deprivation, and he had him sign a three-page legal release form, releasing himself, his supervisors, the Massachusetts General Hospital, the state of Massachusetts, the National Institute of Mental Health, and the United States government from any and all consequences resulting from participating in this experiment.
 
 [00:30:33] Art Bell:  
 How many people got up and walked out at that point?
@@ -629,13 +641,13 @@ Yeah, that'd be the only ones intensely interested. And so we're at the top of t
 I'm up for it.
 
 [00:37:04] Art Bell:  
-All right. Actually, a scientist. We have a scientist here who's actually researched life after death. And as he said, it's only of interest to those of you out there who are going to die. The rest of you can tune out. I'm Art Bell from the High Desert. This is Coast to Coast AM. Doctor, welcome back.
+All right. Actually, a scientist. We have a scientist here who's actually researched life after death. And as he said, it's only of interest to those of you out there who are going to die. The rest of you can tune out. I'm Art Bell from the High Desert. This is Coast to Coast AM. Doctor, welcome back. If, um- are you there?
 
-[00:37:28] Charles T. Tart:  
-Art, are you there?
+[00:37:30] Charles T. Tart:  
+Yeah, I'm here, Art.
 
-[00:37:30] Art Bell:  
-Yeah, I'm here. Good, good, good. All right. I want to read you before we move on. I want to read you a fax I just got pretty interesting. Hey, Art, here's a story about sensory deprivation and telepathy in one paragraph. In 1976, I took part in a sensory deprivation lab study at UBC. In 1983, I was on the east coast in another city, and I had to call, quote, a guy with a van, end quote, out of the newspaper because I wanted to haul some furniture. So I called from the long list in the paper at random, and the guy who showed up loaded all my stuff into his truck, and we were driving to the destination. Within five minutes, the conversation with this total stranger went about like this. Quote: I did a sensory deprivation lab at UBC once. Oh, really? So did I. The point is, how on earth could we zero in on the fact that we both had this in common? We both did the same study 10 years earlier on the other side of the country. We brought this up and identified this within five minutes. I never mentioned this topic to people. It just isn't a common subject on the tip of one's tongue. Something happened there. Telepathy?
+[00:37:31] Art Bell:  
+Good, good, good. All right. I want to read you before we move on. I want to read you a fax I just got pretty interesting. Hey, Art, here's a story about sensory deprivation and telepathy in one paragraph. In 1976, I took part in a sensory deprivation lab study at UBC. In 1983, I was on the east coast in another city, and I had to call, quote, a guy with a van, end quote, out of the newspaper because I wanted to haul some furniture. So I called from the long list in the paper at random, and the guy who showed up loaded all my stuff into his truck, and we were driving to the destination. Within five minutes, the conversation with this total stranger went about like this. Quote: I did a sensory deprivation lab at UBC once. Oh, really? So did I. The point is, how on earth could we zero in on the fact that we both had this in common? We both did the same study 10 years earlier on the other side of the country. We brought this up and identified this within five minutes. I never mentioned this topic to people. It just isn't a common subject on the tip of one's tongue. Something happened there. Telepathy?
 
 [00:38:44] Charles T. Tart:  
 I think so. Now, look, Art. We have lots of evidence for telepathy when people deliberately try to use it in the laboratory. They're given a task of trying to use telepathy, but there's some very interesting experiments pioneered by people like Rex Stanford, for instance, that shows that probably we use telepathy unconsciously, whether we know we're doing it or not. The way these experiments are done is somebody comes in for an experiment and they're given a certain purpose and they don't know there's a hidden agenda. They would have to use telepathy or something like it to figure out the hidden agenda, and if they do, it changes the way the experiment goes. They get into a more desirable condition.

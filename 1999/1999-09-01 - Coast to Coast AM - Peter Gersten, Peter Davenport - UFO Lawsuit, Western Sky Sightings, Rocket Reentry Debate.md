@@ -1160,10 +1160,10 @@ Yeah. I started working about 9:30 tonight, and at 9:20, I was on my way to work
 11?
 
 [01:22:04] Caller 1 (Chad):  
-Yeah. And they've been launching and landing all night.
+Yeah. And they've been launching and landing all night. And-
 
 [01:22:09] Art Bell:  
-Now, isn't that interesting? That you say that was about 9:20?
+Now, isn't that interesting? Ni- that you say that was about 9:20?
 
 [01:22:13] Caller 1 (Chad):  
 Yeah.

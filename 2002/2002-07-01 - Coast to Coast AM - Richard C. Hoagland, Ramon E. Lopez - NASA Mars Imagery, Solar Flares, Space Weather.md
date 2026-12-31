@@ -1121,10 +1121,16 @@ And the moon is pulling on us all the time. We're also pulling on the moon. No, 
 Well, I didn't think much of the idea at the time myself. I thought you know just a little small miscalculation one way or the other. Anyway,
 
 [01:22:34] Ramon E. Lopez:  
-Yeah, that kind of that thing also. Yeah, you know, you just miss a little bit, and you're in deep trouble. We could have another moon because actually, the best theories for the creation of the moon is that early in Earth's history, an object about the size of Mars slammed into the Earth and threw off a bunch of material which coalesced into the moon.
+Yeah, that kind of that thing also. Yeah, you know, you just miss a little bit, and you're in deep trouble. We could have another moon because actually, the best theories for the creation of the moon is that early in Earth's history, an object about the size of Mars slammed into the Earth.
+
+[01:22:49] Art Bell:  
+Hmm.
+
+[01:22:50] Ramon E. Lopez:  
+And threw off a bunch of material which coalesced into the moon.
 
 [01:22:54] Art Bell:  
-Coalesced into the moon. Actually, aren't there people who say that the moon, if you fit it in a certain way, would fit right in that the moon was in fact blown off Earth? That somehow it fits into you know the hole?
+Coalesced into the moon. Actually, aren't there people who say that the moon, if you fit it in a certain way, would fit right in that the moon was in fact blown off Earth? That somehow it fits into you know the hole? What would've been-
 
 [01:23:09] Ramon E. Lopez:  
 Well, no, there's no hole. I mean, when this thing hit, when this Mars-like object hit the Earth, The Earth completely remelted, and so it was just totally molten again. And just threw off this huge cloud of material. So there's no hole left because it just, it recoalesced. I mean, that was very early in the history in the solar system when there were very large impacts.

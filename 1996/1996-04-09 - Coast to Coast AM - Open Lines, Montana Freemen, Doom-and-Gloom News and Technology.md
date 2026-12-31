@@ -2198,7 +2198,7 @@ And he proved some theorems that he actually didn't believe. Well, apparently Te
 He feels apparently that the agent is within, or the disease is within. That it is technology.
 
 [02:09:50] Caller 33:  
-Yeah, he does. And he, well, personally, I think he's not okay. But given his IQ and given the predilection of certain people who have been French people in mathematics before, they in many cases they've been right.
+Yeah, he does. And he, well, personally, I think he's a nut, okay? But given his IQ and given the predilection of certain people who have been French people in mathematics before, they in many cases they've been right.
 
 [02:10:07] Art Bell:  
 I realize that. Thank you. And we talked about this yesterday. That is there not a possibility that if you could visit 100 or 200 years into the future, that you would find history books praising the Unabomber, not for what he did, not for the manner of the message delivery, but for the accurate portrayal of exactly what was going on, that technology eventually will be the downfall of mankind, that there will be some sort of revolution akin to the one that Mao had, with a purging of intellectuals and those who forward the concept of a technology that it will that will crash and burn, and those who had anything to do with the technological age will be as the Chinese did in their revolution, purged, and there will be some sort of phoenix that will rise from the ashes of the technological civilization. Some sort of phoenix that will be a very different future for what is left of mankind after the catastrophic event. And I kind of took it from there and said, "What would you expect to rise from the ashes of that civilization?" Anybody else want to try that wild card line? You're on the air.
@@ -2456,7 +2456,13 @@ And also had another. You remember those country western songs you had last week
 I do indeed.
 
 [02:21:08] Caller 39 (Jim):  
-There was an article when I was a teenager in it called "The Cruellest Game Since Rome," and it was about pit bull fighting or dog fighting, which isn't limited to pit bulls. Actually, Shar-Peis are a fighting breed, and there's a lot of outlawed other breeds. But the whole article went on to describe this fight and describe this guy how he'd taken his dog to the fight, and incidentally, all the pit bulls were trained on cats, and some chickens too. But they usually use a treadmill with little kittens in a cage, and it's really horrible.
+There was an article when I was a teenager in it called "The Cruellest Game Since Rome," and it was about pit bull fighting or dog fighting, which isn't limited to pit bulls.
+
+[02:21:19] Art Bell:  
+Mm-hmm.
+
+[02:21:20] Caller 39 (Jim):  
+Actually, Shar-Peis are a fighting breed, and there's a lot of outlawed other breeds. But the whole article went on to describe this fight and describe this guy how he'd taken his dog to the fight, and incidentally, all the pit bulls were trained on cats, and some chickens too. But they usually use a treadmill with little kittens in a cage, and it's really horrible.
 
 [02:21:41] Art Bell:  
 Boy.
@@ -2931,10 +2937,10 @@ Oh, wasn't that something?
 Oh yeah, that messed up my whole train of thought. This Mike in Cheyenne.
 
 [02:42:08] Art Bell:  
-Yes, Mike. 180
+Yes, Mike.
 
 [02:42:09] Caller 47 (Mike):  
-KRAE Country.
+1480 KRAE Country.
 
 [02:42:10] Art Bell:  
 You bet.
@@ -2943,10 +2949,10 @@ You bet.
 Just wanted to send a message out if those guys up there in Justus Compound are listening up there, knock it off. You're giving those of us who like our guns a bad name.
 
 [02:42:24] Art Bell:  
-Well, they haven't used any yet. They've just carried them, and they can do that. But yeah,
+Well, they haven't used any yet. They've just carried them, and they can do that. But-
 
 [02:42:29] Caller 47 (Mike):  
-Fuels the fire for the Democrats.
+Yeah, fuels the fire for the Democrats.
 
 [02:42:32] Art Bell:  
 I just feel sorry for the people in Montana who haven't had this much negative publicity since you know Montana became a state.

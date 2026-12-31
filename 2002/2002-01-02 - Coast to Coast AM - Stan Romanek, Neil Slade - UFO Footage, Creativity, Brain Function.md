@@ -1988,7 +1988,19 @@ Well, the percentage of people reporting the paranormal or telepathic types of m
 Sure,
 
 [01:55:48] Neil Slade:  
-And the sensory information becomes irrelevant. You're not even aware of the environment you've turned in. And when that happens, when you've turned off the outside, then the inside information becomes most important. And that's when they started noticing incidentally that the subject was talking about stuff he shouldn't have known about, such as the tall man with the horn-rimmed glasses who just walked into the control room, completely unknown by the subject, who was in a totally different room.
+And the sensory information becomes irrelevant. You're not even aware of the environment you've turned in. And when that happens, when you've turned off the outside, then the inside information becomes most important. And that's when they started noticing incidentally that the subject was talking about stuff he shouldn't have known about, such as the tall man with the horn-rimmed glasses who just walked into the control room, completely-
+
+[01:56:19] Art Bell:  
+Oh. Oh.
+
+[01:56:20] Neil Slade:  
+Unknown by the subject,
+
+[01:56:22] Art Bell:  
+Oh.
+
+[01:56:22] Neil Slade:  
+Who was in a totally different room.
 
 [01:56:25] Art Bell:  
 Oh.

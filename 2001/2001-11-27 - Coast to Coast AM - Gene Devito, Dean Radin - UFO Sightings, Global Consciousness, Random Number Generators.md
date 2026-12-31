@@ -248,10 +248,16 @@ To the Muslim world, there's no question about it. And if we bring him back here
 That too. Also, real quick, I live in Temecula, and I did see those lights last night.
 
 [00:23:40] Art Bell:  
-You
+You what?
 
 [00:23:41] Caller 1 (Carla):  
-You what? I saw the lights at eight about eight o'clock. My husband has been seeing them over the last couple weeks. We've seen them twice.
+I saw the lights.
+
+[00:23:43] Art Bell:  
+You-
+
+[00:23:43] Caller 1 (Carla):  
+At eight- about eight o'clock. My husband has been seeing them over the last couple weeks. We've seen them twice.
 
 [00:23:50] Art Bell:  
 Do they approximate what this gentleman has captured?
@@ -317,13 +323,19 @@ Well, also we'd find movies on. Also, films would just burn for no reason, like 
 Do you mean burned ashes? I mean, what are you talking about?
 
 [00:26:20] Caller 2:  
-Not, you know, not literally burn, but you know how? I mean, you see like film disintegrate. You know, like when you're watching on a bed.
+Not, you know, not literally burn, but you know how? I mean, you see like film disintegrate. You know, like when you're watching on a bad-
 
 [00:26:27] Art Bell:  
 Well, I've certainly been in a theater where for some reason the projector got stuck, and you can see the frame it got stuck on melt.
 
 [00:26:35] Caller 2:  
-Oh, well, the film itself would melt. It wouldn't burn. Had the ashes burn, it would melt. That's what I mean. But it continues from there. The security guards in a mall are terrified to do overnighters. There's a shopping center that joins that one, that the people in the stores there, they're afraid to do overnighters. They've had occurrences in the bookstores. Everything like things will shelves will fall down. Everything.
+Oh, well, the film itself would melt. It wouldn't burn. Had the ashes burn, it would melt. That's what I mean.
+
+[00:26:43] Art Bell:  
+Huh.
+
+[00:26:43] Caller 2:  
+But it continues from there. The security guards in a mall are terrified to do overnighters. There's a shopping center that joins that one, that the people in the stores there, they're afraid to do overnighters. They've had occurrences in the bookstores. Everything like things will shelves will fall down. Everything.
 
 [00:27:00] Art Bell:  
 Really.
@@ -776,7 +788,13 @@ Not necessarily. I would imagine probably a higher percentage, but they're seen 
 Okay. Yeah, I hear a lot about the Phoenix Lights, but they never say it was over Vegas. I was just wondering why I never heard that.
 
 [00:38:53] Art Bell:  
-As a matter of fact, it was, sir. Right. Right. I appreciate your call. Thank you. Not a lot of time. West of the Rockies, you're on the air. Hello.
+As a matter of fact, it was, sir.
+
+[00:38:55] Caller 7:  
+Right. Right.
+
+[00:38:56] Art Bell:  
+I appreciate your call. Thank you. Not a lot of time. West of the Rockies, you're on the air. Hello.
 
 [00:39:01] Caller 8:  
 Hello, Mr. Bell.
@@ -824,7 +842,7 @@ All right.
 Thanks.
 
 [00:40:43] Art Bell:  
-Okay, thank you very much for your call and take care. Yeah, I have no evidence it's not true. There could be a connection, but on the other hand, I certainly have no evidence that it is true. However, both independently seem to be legitimate phenomena. If you want to see the picture of the triangle craft or whatever the hell it is, that was taken last night and just sent to us a couple of hours ago, now up on my website at `artbell.com`. It's under "What's New." It's the first item. Take a look and let me know what you think. We did several brand experiments. In the next hour, we'll talk about them with Dean Radin.
+Okay, thank you very much for your call and take care. Yeah, I have no evidence it's not true. There could be a connection, but on the other hand, I certainly have no evidence that it is true. However, both independently seem to be legitimate phenomena. If you want to see the picture of the triangle craft or whatever the hell it is, that was taken last night and just sent to us a couple of hours ago, now up on my website at `artbell.com`. It's under "What's New." It's the first item. Take a look and let me know what you think. We did several grand experiments. In the next hour, we'll talk about them with Dean Radin.
 
 [00:42:48] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2162,10 +2180,10 @@ It would cancel out. That seems to be what would happen. Yes. Either that, or in
 Are you aware of the experiment she discussed with regard to the seeds?
 
 [02:33:30] Dean Radin:  
-Not the one specifically on Oprah, but I am aware of a number of experiments involving seeds and bacteria and fungi and those kinds of targets.
+Not the one specifically on Oprah, but I am aware of a number of experiments involving seeds and bacteria and fungi and those kinds of targets. Yep.
 
 [02:33:39] Art Bell:  
-Yes. So at any level. So what we're talking about is really at apparently at all levels. Yes. Fascinating. East of the Rockies, you're on the air with Dr. Dean Radin. Good morning.
+So at any level. So what we're talking about is really at apparently at all levels. Yes. Fascinating. East of the Rockies, you're on the air with Dr. Dean Radin. Good morning.
 
 [02:33:54] Caller 11:  
 Oh, hello, am I on?

@@ -848,7 +848,7 @@ It's the government put it in. It's my neighbor. It's the army. It's foreign rel
 I know. I know.
 
 [01:27:13] Roger Leir:  
-On and on and on. And there's suspicions of this. And there's I saw you know a crash of a UFO in Wyoming that nobody knows about, and it's a secret, and I'm going to keep it a secret. And you know maybe if you give me $50 million, I'll tell you where it is.
+Go on and on and on. And there's suspicions of this. And there's I saw you know a crash of a UFO in Wyoming that nobody knows about, and it's a secret, and I'm going to keep it a secret. And you know maybe if you give me $50 million, I'll tell you where it is.
 
 [01:27:35] Art Bell:  
 Yeah, I've had a few of those too. Of all the people you would talk to, say you just don't know. Yes, I do know because I get the emails, doctor. So I do know.
@@ -1542,7 +1542,7 @@ Oh, thank you, Art. This is my first time getting to speak with you. For I've sp
 Well, the patients do have to sign a form which relinquishes the custody of the object to A&S Research. Now, at the same token, it's a two-way street because what we do is to guarantee that any data that's derived from looking at these objects in a scientific manner is to be shared with the individual that it came from and the rest of the world. So there is no ownership of it, so to speak. And no, I've not been asked by the government for anything in specific. The only thing I can say to that is I had a phone conversation once with Dr. Edgar Mitchell, the astronaut who I've never met before in my life, and I put in a call to him. Returned my call, and I was when I got on the phone. I said, "Oh, this is Doctor Leir. You probably don't know who I am." That's as far as I got. And he said, "Well, Doctor Leir, we all know who you are." So I don't. I don't. That sort of raised the hair on the back of my neck too.
 
 [02:34:05] Art Bell:  
-Well, I take it these people get a free operation, and in return, they sign this form.
+Well, I take it these people get a free operation, and in return, they sign this form relinquishing-
 
 [02:34:10] Roger Leir:  
 Oh yeah, we don't. There's no charge for anything that we do, except you know they have to get themselves to me. I would love to have enough funds to you know bring them from all over the world, but unfortunately we can't do that. But all of the treatment, the surgery, the aftercare, the laboratory, the analysis is all paid for by our 501(c)(3) nonprofit A&S Research.

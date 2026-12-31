@@ -744,7 +744,7 @@ Right.
 And so it's obvious what could occur. And you know, I put it out to several people. John Major once made the statement in Great Britain that overnight, trillions of dollars moved by satellite from banks to banks for rate purposes and all kinds of reason, just trillions of dollars. And we had a failure of one satellite, Galaxy IV, and it was catastrophic. Pagers went down, ATMs stopped working, and then
 
 [01:21:59] Gordon-Michael Scallion:  
-Gas stations. You couldn't get gas if you wanted to use.
+Gas stations. We couldn't get gas if you wanted to use the-
 
 [01:22:02] Art Bell:  
 That's right.
@@ -810,7 +810,7 @@ Sure.
 I do a similar thing where I say this is something that's very important that I found as a news item, and we research it out, and then we'll focus that on what's how it relates to today. And then there's another section I do that covers different things. We've had issues on the crop circles. We've had issues on the Great Pyramid of Egypt. Who built it? Why was it built? Today I receive something on the Miami site, which will.
 
 [01:24:57] Art Bell:  
-Oh wait a minute! Wait a minute! Wait a minute! I want you to tell them how to subscribe. So, is there a phone number?
+Oh wait a minute! Wait a minute! Wait a minute! I want you to tell them how to subscribe. So, is there a phone number or something?
 
 [01:25:04] Gordon-Michael Scallion:  
 Yes. There's two ways you can do it by calling area code 603.
@@ -1179,7 +1179,7 @@ And I do understand that quatrain. I'm not sure how. I in fact I understand just
 An asteroid.
 
 [01:57:46] Gordon-Michael Scallion:  
-I do not see an asteroid coming at us. I had a whole series of visions. I describe them in detail in Notes from the Cosmos. And but what I see was that when this, when the magnetic shift occurs, the magnetic fields in our whole solar system begin to kind of vibrate. You can't change one magnet. You can see the Earth is a magnet without affecting all the others.
+I do not see an asteroid coming at us. I had a whole series of visions. I describe them in detail in Notes from the Cosmos. And but what I see was that when this, when the magnetic shift occurs, the magnetic fields in our whole solar system begin to kind of vibrate. You can't change one magnet, if you can see the Earth as a magnet, without affecting all the others.
 
 [01:58:14] Art Bell:  
 Right.

@@ -112,7 +112,19 @@ Yeah. Okay, Art. Thank you.
 Thank you very. How's your weather?
 
 [00:24:30] Caller 1 (Arnie):  
-Oh, very good. Like we're it's raining right now, and we're about 36 degrees here, which is above freezing, quite abnormal for this part of the country. And then Toronto, of course, they've got all the snow right now, and there-
+Oh, very good. Like we're- it's raining right now, and
+
+[00:24:34] Art Bell:  
+Raining?
+
+[00:24:34] Caller 1 (Arnie):  
+We're about 36 degrees here.
+
+[00:24:37] Art Bell:  
+Wow.
+
+[00:24:37] Caller 1 (Arnie):  
+Which is above freezing, quite abnormal for this part of the country. And then Toronto, of course, they've got all the snow right now, and there-
 
 [00:24:45] Art Bell:  
 And the military.
@@ -133,10 +145,10 @@ Hello there.
 I'm going to run out and get the TV Guide. I haven't bought it in years, but I'm going to have to buy it now.
 
 [00:26:35] Art Bell:  
-Ah ha. Well, when you buy it, you will only see my name. But oh,
+Ah ha. Well, when you buy it, you will only see my name. But I mean, it's-
 
 [00:26:39] Caller 2 (Marianne):  
-I know, but it'll be exciting.
+Oh, I know, but it'll be exciting.
 
 [00:26:40] Art Bell:  
 It was for me, and I isn't that strange? I've been in the biggest publications in America, you know, Newsweek and Time, and all the major papers and all that. But somehow, for some idiotic reason, when it when I saw my name there in TV Guide, it freaked me out. I mean, I went wow, and I think that's because, I guess that's because I've been reading TV Guide since I was. Well, I was brought up with it.
@@ -265,16 +277,16 @@ I don't know. He had something until 2 a.m., like ten to two or something like t
 Okay,
 
 [00:34:48] Art Bell:  
-He's got ten to one now plus an earlier show. So, I don't know. You know, Curtis is-
+He's got ten to one now plus an earlier show. So, I don't know. You know, Curtis is just-
 
 [00:34:53] Caller 4 (Marty):  
 Why would he blame you for a programming schedule?
 
 [00:34:59] Art Bell:  
-I don't know. It's like blame the messenger or something like that. I guess.
+I don't know. It's like blame the messenger or something like that, I guess. I don't know.
 
 [00:35:02] Caller 4 (Marty):  
-Okay. Because I've heard you know allude to this, but I never heard the story about you know what was going on.
+Uh-huh. Because I've heard you, you know, allude to this, but I never heard the story about you know what was going on.
 
 [00:35:09] Art Bell:  
 Well, I don't really know. I mean, at one point Curtis said he and his clad friends, you know their little berets.
@@ -471,10 +483,22 @@ Sure,
 And they've treated me very well through my career. Yes, there's been lazy reporting and you know reporters who really don't do any homework, simply reword press releases and you know regurgitate. But generally, there are brilliant people who are struggling to perform a vital role in society, and when they really do perform it, then they can transform society.
 
 [00:55:29] Art Bell:  
-Having said that, though the minute three little letters enter the story UFO, it all changes, and it's
+Having said that, though, the minute three little letters enter the story, UFO,
+
+[00:55:34] Joe Firmage:  
+Right.
+
+[00:55:35] Art Bell:  
+It all changes, and-
 
 [00:55:37] Joe Firmage:  
-It's almost like it's a filter out of the inbox because it's become a tag to essentially discredit everything anomalous. You put UFO somewhere in the story, doesn't matter what the rest of the story says, you are therefore nuts.
+Right. It's almost like it's a filter out of the inbox
+
+[00:55:42] Art Bell:  
+That's right.
+
+[00:55:42] Joe Firmage:  
+Because it's become a tag to essentially discredit everything anomalous. You put UFO somewhere in the story, doesn't matter what the rest of the story says, you are therefore nuts.
 
 [00:55:52] Art Bell:  
 That's right.
@@ -498,7 +522,13 @@ Yes, I do. Well, I want to again point out a small, brief example using you for 
 Well, I just
 
 [00:59:53] Joe Firmage:  
-I also think it's I also think it is the greatest check. Yes, yes, you are absolutely correct there, and it's a new form of individual empowerment that the world has never seen before.
+I also think it's I also think it is the greatest check.
+
+[00:59:56] Art Bell:  
+Yes, yes.
+
+[00:59:56] Joe Firmage:  
+You are absolutely correct there, and it's a new form of individual empowerment that the world has never seen before.
 
 [01:00:02] Art Bell:  
 Right.

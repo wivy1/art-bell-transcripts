@@ -77,7 +77,13 @@ All right. Well, what I'm hunting for is things that are about to come true?
 Well, some okay recently. Okay, what's going to happen nearby? We have a problem in Iraq with Saddam, as you know. The people, as most people would think, that there would be against Saddam, but there's going to be a change at tables where Saddam is actually being supported by the people of Iraq again.
 
 [00:19:09] Art Bell:  
-You've got to be. What's going to make? You've got to be kidding. Now, I just, I can't imagine how that would happen. I mean, as bad as they may regard our butts over there right now, Saddam really tortured and killed a whole lot of people. I, that, how would that come to pass?
+You've got to be-
+
+[00:19:10] Caller 1:  
+What's going to make-
+
+[00:19:11] Art Bell:  
+You've got to be kidding. Now, I just, I can't imagine how that would happen. I mean, as bad as they may regard our butts over there right now, Saddam really tortured and killed a whole lot of people. I, that, how would that come to pass?
 
 [00:19:27] Caller 1:  
 Well, majority of the people, the economy of that country was incredible. People were doing very well there, and the majority of the people were in support of Saddam. And Saddam was a really, really cruel leader. He would-I mean, anybody who were to threaten his personal administration, he would-you know-he would kill them.
@@ -470,7 +476,7 @@ The short version of it is basically that the citizenry of Israel will not stand
 I see.
 
 [00:40:05] Caller 6 (Daniel):  
-It's been let.
+It's been led.
 
 [00:40:05] Art Bell:  
 All right. All right. Well, thank you very much. I'll put that down. But I don't know. That sounds more like a personal bias than a short-term prediction to me. First-time caller line. You're on the air. Hello.
@@ -958,7 +964,13 @@ Listen, the other thing that always comes on in the car.
 Yeah, that's right. I want to do a couple of very specific things because you've given them to me, you know. On the paper I get here prior to the show, there are very specific prophecies about the war we're involved in now. For so long, people were wondering, you know, when is terrorism coming? Well, boom, 9/11. Now they're cutting the heads off Americans and other nationalities. And man, are we involved in a war on terror? And there's a prediction, isn't there, that this is going to go on for what 27 years?
 
 [01:29:41] John Hogue:  
-27 years. The war of the third Antichrist, it's called in Nostradamus. It comes from quatrain 77 of Century 8, and it's tied into another famous quatrain that most interpreters think it alludes to this third Antichrist in the code name of Mabus, M-A-B-U-S, right, and in what makes a lot of interpreters think that there's a correlation is that the two quatrains tend to have in different words but a similar impact, and basically the impact, the import is that this figure, unlike the other two figures, which was called Hister for Hitler and Pau, Nay, Loron, which is a anagram Napoleon, Napoleon King. This third one, Mabus, is the first or to die in his war. That actually the real war begins when he's extinguished, not whatever fighting is happening before is just a preamble to the real war, which is caused because of his fall.
+27 years. The war of the third Antichrist, it's called in Nostradamus. It comes from quatrain 77 of Century 8, and it's tied into another famous quatrain that most interpreters think it alludes to this third Antichrist in the code name of Mabus, M-A-B-U-S.
+
+[01:30:00] Art Bell:  
+Right.
+
+[01:30:01] John Hogue:  
+And in what makes a lot of interpreters think that there's a correlation is that the two quatrains tend to have in different words but a similar impact, and basically the impact, the import is that this figure, unlike the other two figures, which was called Hister for Hitler and Pau, Nay, Loron, which is a anagram Napoleon, Napoleon King. This third one, Mabus, is the first or to die in his war. That actually the real war begins when he's extinguished, not whatever fighting is happening before is just a preamble to the real war, which is caused because of his fall.
 
 [01:30:51] Art Bell:  
 Huh? And who do you think this is?
@@ -1041,8 +1053,8 @@ Well, of course, in my books, I go into a lot more detail, and I- one will have 
 [01:40:46] Art Bell:  
 Right. I'd be happy.
 
-[01:40:47] John Hogue:  
-I just want to preface that before I just go into what sounds like pat, bing, bang, boom-
+[01:40:46] John Hogue:  
+Get into that. So I just want to preface that before I just go into what sounds like pat, bing, bang, boom-
 
 [01:40:51] Art Bell:  
 Okay.
@@ -1416,8 +1428,11 @@ Yeah, but it's not true anymore, and the Shah is gone. Is Iran next, John?
 [02:15:35] John Hogue:  
 Well, first off, before I say that, the in the long term, a sympathetic government. I mean, think it out, a little longer than just what you see in the last few months. In the long term, you will see what is perhaps the most rich oil fields in the world, even richer than Saudi Arabia, are under Iran. The reason why, I mean, Iraq. The reason why we don't see that in real petrol dollars yet is that it's going to take some time to upgrade what has been a 25 years of degrading a super an infrastructure of oil. In the long term investment, if you've got a situation where, in the by 2010, the extractable cheap oil is going to come harder and harder to come by.
 
-[02:16:28] John Hogue:  
-I believe that. It is an important thing for the United States to have a sympathetic government, hopefully a democratic government. But look, Hosni Mubarak, who is a president of Egypt, that is not a democracy either. So that is somewhat a dictatorship too. And we may have to, in our policy and long term, understand that a more heavier-handed government than we would prefer is there. Because would you like your oil to go up $50 a gallon if we did it otherwise?
+[02:16:28] Caller 8 (Dan):  
+Well, I believe that.
+
+[02:16:29] John Hogue:  
+It is an important thing for the United States to have a sympathetic government, hopefully a democratic government. But look, Hosni Mubarak, who is a president of Egypt, that is not a democracy either. So that is somewhat a dictatorship too. And we may have to, in our policy and long term, understand that a more heavier-handed government than we would prefer is there. Because would you like your oil to go up $50 a gallon if we did it otherwise?
 
 [02:17:10] Caller 8 (Dan):  
 No, well, John, I understand what you're saying. You know, and I do not dispute at all that we have an interest in what goes on with oil prices around the world. Of course we do, but when it comes to this particular, the reason for the war, okay, when we were attacked on 9/11, and what was the statement that our president made? First off, that we would hunt down these terrorists and anyone who harbors them.

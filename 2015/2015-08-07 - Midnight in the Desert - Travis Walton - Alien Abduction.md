@@ -1646,7 +1646,13 @@ Ah, I have a couple of questions.
 Real quick.
 
 [02:12:13] Caller 16 (Matthew):  
-Ah, please explain in very detail what the alien looks like, the Greys, in great detail, like their appendages, feet.
+Ah, please explain in very detail what the alien looks like, the Greys,
+
+[02:12:20] Art Bell:  
+Okay.
+
+[02:12:20] Caller 16 (Matthew):  
+In great detail, like their appendages, feet.
 
 [02:12:22] Art Bell:  
 Okay.
@@ -1741,7 +1747,13 @@ Well, the hands had a normal number of digits and were, you know, looked like fo
 Almond shape, as we see depicted?
 
 [02:25:12] Travis Walton:  
-No, there wasn't a huge slant to the eye, but you know, like I said, I really do think a lot of these descriptions are accurate. They just are different beings that just happen to look that way. I think it might be common that either the daytime radiation on the planet they're from is so intense that they're nocturnal, or the atmosphere is so thick that not a whole lot of light reaches during their daylight hours.
+No, there wasn't a huge slant to the eye, but you know, like I said, I really do think a lot of these descriptions are accurate. They just are different beings that just happen to look that way. I think it might be common that either the daytime radiation on the planet they're from is so intense that they're nocturnal, or the atmosphere is so thick that not a whole lot of
+
+[02:25:41] Art Bell:  
+Mm-hmm.
+
+[02:25:41] Travis Walton:  
+Light reaches during their daylight hours.
 
 [02:25:44] Art Bell:  
 You know, your story in totality to me sounds like you were the accidental abductee. In other words,

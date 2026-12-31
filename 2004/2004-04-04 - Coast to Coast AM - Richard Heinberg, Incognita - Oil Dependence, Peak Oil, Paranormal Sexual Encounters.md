@@ -74,10 +74,10 @@ Well, now that's a very interesting concept that I hadn't taken a look at until 
 All right. Well, you clearly seem to feel that weakened people are vulnerable, and you seem to, you know, sort of paint them as victims of an attack, but maybe that's only half the story. After all, I do interview a lot of people. Can I call you just Nita instead of Incognita?
 
 [00:13:44] Dr. Incognita:  
-Of course, Nita.
+Of course.
 
 [00:13:45] Art Bell:  
-All right, Nita. You know that there are people who endeavor to have these experiences who have learned how to travel out of body, and if you encourage them to talk about it, they really will start talking about a lot of sexual encounters as though it's a big part of what they do.
+Incognita. All right, Nita. You know that there are people who endeavor to have these experiences who have learned how to travel out of body, and if you encourage them to talk about it, they really will start talking about a lot of sexual encounters as though it's a big part of what they do.
 
 [00:14:05] Dr. Incognita:  
 Yes, well, as I say, they are enjoying recreating creation, the energy of creation.
@@ -1190,7 +1190,7 @@ Historically high energy prices have correlated very strongly with economic rece
 What do you think will actually? I mean, you allude to the fact that a population will level off and then begin to decline, and rather shortly, from your point of view, what's going to do all that?
 
 [01:43:58] Richard Heinberg:  
-Well, either we will undertake measures to flatten population increase, and then gradually over time reduce population levels, and I don't mean killing people off. I mean reducing reproduction. Either we will do it voluntarily, or nature will do it for us by the usual means of famine, war, and pestilence. We again, we've been living in an extraordinary period of time, historically speaking, in the last century or so. Particularly those of us in North America, we've never seen a real famine in North America. But you go back even three or four centuries in Europe, even the wealthiest and most privileged countries had famines quite regularly. This is a normal part of human experience, particularly in agricultural societies. We've been spared that by the regime of cheap energy with tractors replacing draft animals for agriculture, with ever increasing supplies of pesticides and herbicides and fertilizers, but all of that is about to change as we run out of topsoil, as we run out of fresh water, and as we run out of cheap energy to support it.
+Well, either we will undertake measures to flatten population increase, and then gradually over time reduce population levels, and I don't mean killing people off. I mean reducing reproduction. Either we will do it voluntarily, or nature will do it for us by the usual means of famine, war, and pestilence. We again, we've been living in an extraordinary period of time, historically speaking, in the last century or so. Particularly those of us in North America, we've never seen a real famine in North America. But you go back even three or four centuries in Europe, even the wealthiest and most privileged countries had famines quite regularly. This is a normal part of human experience, particularly in agricultural societies. We've been spared that by the regime of cheap energy with tractors replacing draft animals for agriculture, with ever increasing supplies of pesticides and herbicides and fertilizers, but all of that is about to change as we run out of topsoil, as we run out of fresh water, and as we run out of cheap energy to supply the energy.
 
 [01:45:18] Art Bell:  
 And by the way, I guess I should ask you about the other big controversial aspect of this whole thing. Of course, as we burn fossil fuels, we affect our atmosphere. Lots of controversy there too. But is that one of the things that you suspect Mother Nature might do if we don't change our ways to balance the scales?
@@ -2255,7 +2255,13 @@ It was sort of a, I guess, damned if we do and damned if we don't kind of thing.
 That in itself will require energy-
 
 [02:48:13] Art Bell:  
-So traumatic, so incredibly traumatic, and expensive, and energy consumptive. There, there's probably, well, you know, Richard, in the old days when we had piston aircraft, even now with jet aircraft, really, you have this point when you're crossing the ocean, for example, to Japan, when a little red light comes on in the cockpit and it says point of no return, or it means point of no return, and what that means is, come hell or high water, baby, you just used up over half your fuel. Now you're either you're going on to your destination or you're going into the water, but you're not going home.
+So traumatic, so incredibly traumatic, and expensive, and energy consumptive. There, there's probably, well, you know, Richard, in the old days when we had piston aircraft, even now with jet aircraft, really, you have this point when you're crossing the ocean, for example, to Japan, when a little red light comes on in the cockpit and it says point of no return, or it means point of no return, and what that means is, come hell or high water, baby, you just used up over half your fuel. Now you're either you're going on to your destination or you're going into the water.
+
+[02:48:50] Richard Heinberg:  
+Right.
+
+[02:48:50] Art Bell:  
+But you're not going home.
 
 [02:48:52] Richard Heinberg:  
 Right. Well, we have about half of the oil that nature originally gave us left.

@@ -29,10 +29,10 @@ How can that be?
 Well, you're going to hear more directly from the horse's mouth, so to speak, which is Kimball Lewis, the Oregon Humane Agent here in just a second, and I'm just sort of laying out for everybody that it goes from Saturday. They've got four divided in pairs, a quarter a mile apart, all skinned. The next day, Sunday, March 19th, eight more calves were found. Four of those had also been skinned the same way. So now we have eight calves that are all skinned the same way, but with no blood. Puzzling over the lack of trucks and tracks and no blood on the ground, Kimball Lewis decided to call in a veterinarian to do necropsies to see what the calves looked like inside. Lewis has worked for 16 years on animal abuse cases, first in Colorado, then in 1996, Lewis was appointed by Oregon's governor to be one of the state's four commissioned agents to specialize in large animal abuse and neglect. But he told me that he has never seen anything before like these skinned calves. It was only one year ago, in March of 1999, that 14 other dead calves and a pig with its legs cut off had been found only a couple of miles from this new batch of these dead calves in March 2000. And early last week, an Oregon judge did place a temporary gag order on this case.
 
 [00:05:57] Art Bell:  
-On meaning on Mr. Lewis or
+On, meaning on Mr. Lewis or on-
 
 [00:06:00] Linda Moulton Howe:  
-On yes, on everything. There was a temporary gag order. Exactly where it was ordered from, I don't know, but it affected my being able to do an interview with you last week.
+On- yes, on everything. There was a temporary gag order. Exactly where it was ordered from, I don't know, but it affected my being able to do an interview with you last week.
 
 [00:06:12] Art Bell:  
 Yeah, I understand, but everybody asked the same question: Why would a gag order be issued?
@@ -446,10 +446,10 @@ I know, he would rather take pictures of the happy face crater.
 Yeah, I thought that was kind of just a silly slam.
 
 [00:48:05] Monica Rix Paxson:  
-Well, it's a cynical, a tremendously cynical statement, and I understand. And I'm with you. I feel that there was some, definitely some irony with NASA's participation in a film that featured something that they have ridiculed and ignored and treated with disdain. So I find
+Well, it's a cynical, a tremendously cynical statement, and I understand. And I'm with you. I feel that there was some, definitely some irony with NASA's participation in a film that featured something that they have ridiculed and ignored and treated with disdain. So I find-
 
-[00:48:31] John Brandenburg:  
-There is one part of this, Art, that must be explored, and that is that the people at NASA headquarters were quite friendly to us and met with members of SPSR before they took the images at Cydonia.
+[00:48:30] John Brandenburg:  
+However, there is one part of this, Art, that must be explored, and that is that the people at NASA headquarters were quite friendly to us and met with members of SPSR before they took the images at Cydonia.
 
 [00:48:44] Monica Rix Paxson:  
 That's the Society for Planetary SETI Research, by the way, SPSR.
@@ -1126,8 +1126,8 @@ Also, the chief climatologist here in the U.S. and Britain issued an unprecedent
 [01:29:24] Monica Rix Paxson:  
 I understand.
 
-[01:29:26] John Brandenburg:  
-No wait, I think I did see that, and it's also it's very worrisome. These people are getting concerned, and things seem to be accelerating.
+[01:29:25] John Brandenburg:  
+No, I think- No, wait, I think I did see that, and it's also it's very worrisome. These people are getting concerned, and things seem to be accelerating.
 
 [01:29:35] Art Bell:  
 I interviewed a very nice gentleman down at McMurdo Station for an hour last week, and last week, a gigantic iceberg, twice the size of Delaware, broke off.
@@ -1799,16 +1799,19 @@ So as a scientist, then you have no problem with the concept of God and creation
 No, not whatsoever. I'm a I am a devout Episcopalian. I you know I could say that at one time in my life I was a very strong fundamentalist and thought I understood the Bible completely. And but as I've grown older and hopefully a little wiser, I realized that there's a lot of things we don't quite understand. And but that's okay.
 
 [01:59:07] Monica Rix Paxson:  
-You know,
+You know, Art-
 
 [01:59:08] John Brandenburg:  
-That's where faith comes in, where you don't understand things and still believe.
+That's where faith comes in, where you don't understand things and you still believe.
+
+[01:59:10] Monica Rix Paxson:  
+Well, and-
 
 [01:59:11] Art Bell:  
 And you, Monica?
 
 [01:59:13] Monica Rix Paxson:  
-Well, we I was just to address the fact that what John said is true. Things do change. It's predictable that things will change.
+Well, we- I was just going to address the fact that what John said is true. Things do change. It's predictable that things will change.
 
 [01:59:24] John Brandenburg:  
 Yes,
@@ -2006,10 +2009,10 @@ How much did we spend, John, on solving that problem?
 In this country, we spent $100 billion over five years. Worldwide, they spent $500 billion. And what they did is they constructed a giant steamroller and they found that Y2K bug crossing, crawling across a freeway someplace, and they rolled down on it and squashed it flat.
 
 [02:13:31] Art Bell:  
-They sure did. And
+They sure did. And-
 
 [02:13:32] John Brandenburg:  
-They and I'll tell you that bug had a bite too because they had old systems running power plants and various other systems.
+And they- and I'll tell you that bug had a bite too because they had old systems running power plants and various other systems.
 
 [02:13:40] Art Bell:  
 Oh yes.
@@ -2600,10 +2603,16 @@ Yeah, and the other thing about the ocean warming is that means that all of the 
 Another thing that you could see happen in the next couple of years, I will predict, is that a hurricane will form off Central America or Mexico somewhere, and start north, and suddenly take a turn. Instead of going west, it'll go east.
 
 [02:51:36] Monica Rix Paxson:  
-It'll go east. That is predictable. Yeah, we just
+It'll go east. That-
+
+[02:51:37] Steve Corrick:  
+Mm-hmm.
+
+[02:51:38] Monica Rix Paxson:  
+That is predictable. I think you're right.
 
 [02:51:39] Steve Corrick:  
-You know there's so much energy to be dissipated. It just starts churning everything in unpredictable patterns. The energy is so overwhelming that the standard forces of airflow on the planet are not able to stand up to that kind of pressure and intensity.
+Yeah, we just- You know there's so much energy to be dissipated. It just starts churning everything in unpredictable patterns. The energy is so overwhelming that the standard forces of airflow on the planet are not able to stand up to that kind of pressure and intensity.
 
 [02:51:56] Monica Rix Paxson:  
 You know, one of the things you may find interesting that we describe in Dead Mars, Dying Earth, is we describe a planetary storm that took place on Mars. This was observed here on Earth. It was during the Mariner. What mission was it, Stephen?

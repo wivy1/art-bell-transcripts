@@ -2345,7 +2345,13 @@ Well, actually, the first time I came across the dome idea was way back when I w
 Well, that's the originator, I suppose. So you just feel it's at least one personal defensive type thing that you can do is to live in a dome home in the right place.
 
 [02:31:07] Mark Hazlewood:  
-Absolutely. In fact, I was just on vacation in Arizona, and I walked to a girl up to a girl in Walmart. I was looking for another suitcase, and she was. I found out she was from Orlando. I'm in, you know, visiting Arizona, and I meet this girl from Atlanta. Her and her husband came to you know the upper parts of the winter wonderland of Arizona, and they said they were building a dome home for the up and coming Earth changes, and we were talking about the hydroponic farm they were putting in just underneath the dome home. And I just thought, geez, what a coincidence! This can't be a coincidence.
+Absolutely. In fact, I was just on vacation in Arizona, and I walked to a girl up to a girl in Walmart. I was looking for another suitcase, and she was. I found out she was from Orlando. I'm in, you know, visiting Arizona, and I meet this girl from Atlanta. Her and her husband came to you know the upper parts of the winter wonderland of Arizona.
+
+[02:31:30] Art Bell:  
+Hmm.
+
+[02:31:31] Mark Hazlewood:  
+And they said they were building a dome home for the up and coming Earth changes, and we were talking about the hydroponic farm they were putting in just underneath the dome home. And I just thought, geez, what a coincidence! This can't be a coincidence.
 
 [02:31:43] Art Bell:  
 There are- No, there are, there are people doing this. I am aware of it as well.

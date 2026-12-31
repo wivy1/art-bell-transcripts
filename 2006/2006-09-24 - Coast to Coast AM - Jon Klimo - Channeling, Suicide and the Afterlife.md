@@ -344,7 +344,7 @@ This is Jesse, Big Texas Howdy. I'm calling from the extreme southeast corner of
 Yes.
 
 [00:33:08] Caller 8 (Jesse):  
-I emailed y'all a picture the other day of a 45-foot sea creature that I had a close encounter with, and y'all put it up on your website. And I just wanted to call up and tell you that, and maybe tell you about another experience I had a few years ago.
+I emailed y'all a picture the other day of a 45-foot sea creature that I had a close encounter with, and y'all put it up on your website. And I just wanted to call up and tell you that, and maybe tell you about another experience I had a few years ago, of...
 
 [00:33:26] Art Bell:  
 Well, take no, I didn't see the 45-foot sea creature, unfortunately. How did what was the encounter? I mean, that's big.
@@ -589,7 +589,25 @@ But if you do kill yourself, it doesn't mean you fry in hell forever. There is y
 Well, I was going to go there. I mean, there are, in other words, there are in essence mitigating circumstances.
 
 [01:11:46] Jon Klimo:  
-Yes, yes, yes, and to really, truly, empathically dwell in another person's lived experience, to walk in their shoes, to look out through their eyes, to hold the pain that their heart holds, which is we're not psychic, unfortunately, as a species. Yet some of us are a little bit, but we can't really do that. So we can't get out of ourselves and into another to really know what it was like that they jumped off the Golden Gate Bridge. You know, the person to do it, because we weren't in their shoes. It's easy for us to say, "Oh, you shouldn't have done that. You should have just held on to your cross or your Jesus medal or whatever and stuck around and let faith see you through." Well, when you're in the throes of that experiential angst and dark night of the soul, it can be so awful in your bones, so awful that when you said that you thought you had those pills in your mouth, my question to you was going to be, was it that you were angry at God or life, or you wanted to join her?
+Yes, yes, yes, and to really, truly, empathically dwell in another person's lived experience, to walk in their shoes, to look out through their eyes, to hold the pain that their heart holds, which is we're not psychic, unfortunately, as a species. Yet some of us are a little bit, but we can't really do that. So we can't get out of ourselves and into another to really know what it was like that they jumped off the Golden Gate Bridge. You know, the person to do it, because we weren't in their shoes. It's easy for us to say, "Oh, you shouldn't have done that. You should have just held on to your cross or your Jesus medal or whatever and stuck around and let faith see you through." Well, when you're in the throes of that experiential angst and dark night of the soul, it can be so awful in your bones, so awful...
+
+[01:12:33] Art Bell:  
+Mm-hmm.
+
+[01:12:33] Jon Klimo:  
+That when you said that you thought you had those pills in your mouth, my question...
+
+[01:12:37] Art Bell:  
+Oh, yeah.
+
+[01:12:38] Jon Klimo:  
+To you was going to be, was it that you were angry at God or life...
+
+[01:12:42] Art Bell:  
+No. No.
+
+[01:12:42] Jon Klimo:  
+Or you wanted to join her?
 
 [01:12:44] Art Bell:  
 No, yes, to the latter. I wanted to join her. I saw no. I could not conceive of any reason to continue to live without her.
@@ -598,7 +616,7 @@ No, yes, to the latter. I wanted to join her. I saw no. I could not conceive of 
 Yes.
 
 [01:12:54] Art Bell:  
-It was as simple as that.
+It was as simple as that. I had no...
 
 [01:12:55] Jon Klimo:  
 I live every day with the thought experiment of losing my wife for 27 years, and I ache in my and my belly, and I actually can cry real tears, even though she's still here. But I'm already anticipating that one of us is going to have to go. We're going to lose each other. One of us is going to lose the other soon, and we're not getting any younger. And so I know that feeling already in myself. And would I want to live without her? I don't feel like I would, but I will. Yes, just like you will.
@@ -675,10 +693,28 @@ Absolutely, but this is with regard to ghosts and poltergeists and apparitions, 
 Okay, with respect to reincarnation, is there any way in your research to discern what percentage of people seem to reincarnate versus those who don't, whose soul never comes back again and goes to wherever souls go?
 
 [01:28:17] Jon Klimo:  
-Well, you know, if parapsychology and psychical research and consciousness studies and so on was given a bigger was given any kind of presence and funding and teaching and turning out students and researchers in higher education, I could answer that a hell of a lot better. But it's so marginalized and kept out of mainstream science and academia that you get kind of screwed there. And so people say, "Show me the evidence, Goddammit! Show me the evidence. Give me the proof. Give me your data. Give me the stats." And I say, "I'm sorry, but you keep us out in the garage like you know martyred, you know disenfranchised people, and it's very hard to do that, you know, kind of avocationally." But to answer your question, I would say that the research that we did with a suicide, for example, reincarnation didn't come up that much. In other words, when people are talking about being on the other side as a result of their suicide, and in the larger literature where they're talking about being spirits who survive physical death and they're no longer bodies and what's it like in the afterlife, which I've studied for decades before this book, that often you do not hear very much about reincarnation. They talk more about what you go on to do on the other side, further you know, further on down the line, and you've had your shot at physicality. But from my experience, and I guess it's a choice on my part, I choose to believe that reincarnation makes more sense because to come back here and have a chance to take the course again, so to speak, you know, and make different choices this time around, even though you're not going to be consciously remembering the earlier ones, you may be unconsciously or you know, being able to make connection with that earlier information from a previous life, that makes more sense to me. If you can say that,
+Well, you know, if parapsychology and psychical research and consciousness studies and so on was given a bigger was given any kind of presence and funding and teaching and turning out students and researchers in higher education, I could answer that a hell of a lot better. But it's so marginalized and kept out of mainstream science and academia that you get kind of screwed there. And so people say, "Show me the evidence, Goddammit! Show me the evidence. Give me the proof. Give me your data. Give me the stats." And I say, "I'm sorry, but you keep us out in the garage like you know martyred, you know disenfranchised people, and it's very hard to do that, you know, kind of avocationally." But to answer your question, I would say that the research that we did with a suicide, for example, reincarnation didn't come up that much. In other words, when people are talking about being on the other side...
+
+[01:29:15] Art Bell:  
+Mm-hmm.
+
+[01:29:15] Jon Klimo:  
+As a result of their suicide...
+
+[01:29:16] Art Bell:  
+Mm.
+
+[01:29:16] Jon Klimo:  
+And in the larger literature where they're talking about being spirits who survive physical death and they're no longer bodies and what's it like in the afterlife, which I've studied for decades before this book, that often you do not hear very much about reincarnation. They talk more about what you go on to do on the other side, further you know, further on down the line, and you've had your shot at physicality. But from my experience, and I guess it's a choice on my part, I choose to believe that reincarnation makes more sense because to come back here and have a chance to take the course again, so to speak, you know, and make different choices this time around, even though you're not going to be consciously remembering the earlier ones, you may be unconsciously or you know, being able to make connection with that earlier information from a previous life, that makes more sense to me. If you can say that,
 
 [01:30:03] Art Bell:  
-Okay, but you say that makes more sense to you, but that's not necessarily a product of your research.
+Okay, but you say that makes more sense to you...
+
+[01:30:05] Jon Klimo:  
+Yeah.
+
+[01:30:05] Art Bell:  
+But that's not necessarily a product of your research.
 
 [01:30:10] Jon Klimo:  
 No, if you're going to talk about a product of my research, it's that I'm surprised there isn't more evidence in channeled and mediumship material, more evidence, more references to reincarnation. If there's so much research on reincarnation, like Ian Stevenson's work at the University of Virginia, there's very fine research done about reincarnation to make you really believe it, you know. And I do, I do. So why isn't there more references to it, more talking about it from people in the afterlife, where you think you'd hear more about it? Like I'm about to go back for another lifetime or whatever.
@@ -712,13 +748,31 @@ But the suicide part in general, the reason for the book, and this is very quick
 And I mentioned that to Pam Heath, who was a doctoral student of mine at the time, and she kind of parked that in her thought. And about a couple of years later, she came to me. She said, "You know, remember that story you told me in class about that client that came to you?" She said, "Well, you know, I've done, I've already been gathering some information on that," and that became the beginning of the book. In other words, the book is sort of like a book-length bibliotherapy of readings from the other side. Like I did the little mini, you know, "Seat of the Pants" one for that psychologist. By the way, I don't know whether what I did helped her or not, or whether she killed herself or not, because after six months, her mother had serious cancer, and she had to go take care of her mother, which is kind of a cosmic joke or something. She had to turn her attention from her own doing herself in to take care of her mother. That's the universe, sort of at work. I would say.
 
 [01:35:44] Art Bell:  
-Maybe so, maybe so. This is absolutely fascinating stuff. You're the first researcher who's really gone into depth on this subject, doctor, and so I've got a million questions, a million questions for you, and I appreciate.
+Maybe so, maybe so. This is absolutely fascinating stuff. You're the first researcher who's really gone into depth on this subject, doctor, and so I've got a million questions, a million questions for you, and I...
+
+[01:35:59] Jon Klimo:  
+You called...
+
+[01:36:00] Art Bell:  
+I appreciate...
 
 [01:36:01] Jon Klimo:  
 Art, I'm sorry. You call me a deeply academic before or something?
 
 [01:36:05] Art Bell:  
-Well, I did. I read your bio. That's deeply academic.
+Well, I did.
+
+[01:36:05] Jon Klimo:  
+Okay.
+
+[01:36:05] Art Bell:  
+I read your bio.
+
+[01:36:06] Jon Klimo:  
+Okay.
+
+[01:36:07] Art Bell:  
+That's deeply academic.
 
 [01:36:08] Jon Klimo:  
 Oh yeah, but I just wanted to throw in there for your listeners and for you that my whole background, my whole fabric of my being, is as a creative person, as a poet and a painter. That's the way I began this life, and the reason that I got involved with channeling was I didn't know where the creative process came from, where the inspiration came from.
@@ -1092,7 +1146,19 @@ Not all of them are able to do that, but it's not unusual. What I've found is th
 Good point.
 
 [02:21:01] Caller 13:  
-And there's one particular instance where they seem to be mildly obsessive or very intensely focused on a particular child relative. Usually, that's my clue that this is the one that they're going to be coming back through. That this child will be either a parent or a grandparent to them, and so they, in a way, act as a spirit guide to that child and kind of guiding them into the through the their lifetime to the point where that child can be in the right place to produce a body or maybe the next generation that will produce a body for this individual. And in one case, this gentleman had committed suicide at 24. He left a four-year-old daughter behind, and I was talking, doing the reading for his sister and his mother. I knew nothing about any of this. It's just that you know he came through, and I thought it was interesting after the fact that it was mentioned to me that he had a four-year-old daughter left behind because he kept talking about the two nieces that he left. One in particular, he was very focused on. And you know, in this case, I got the sense that, you know, like I said, another thing about the confused people, you know, when they cross over, they're confused, Alzheimer's or dementia. I kind of disagree with you on that one because it's not unusual in my experience that those who've had a little bit of dementia or even severe Alzheimer's, when they cross over, they're still confused for some time. And I've had contact with, if you want to call it, other souls who work with these people to help them remember? They actually almost do therapy on the other side, talking with them, guiding them around to help them to remember about where they came from on that other side, because we all originate over there anyway. Help them to remember. They best thing.
+And there's one particular instance where they seem to be mildly obsessive or very intensely focused on a particular child relative. Usually, that's my clue that this is the one that they're going to be coming back through. That this child will be either a parent or a grandparent to them, and so they, in a way, act as a spirit guide to that child and kind of guiding them into the through the their lifetime to the point where that child can be in the right place to produce a body or maybe the next generation that will produce a body for this individual. And in one case, this gentleman had committed suicide at 24. He left a four-year-old daughter behind, and I was talking, doing the reading for his sister and his mother. I knew nothing about any of this. It's just that you know he came through, and I thought it was interesting after the fact that it was mentioned to me that he had a four-year-old daughter left behind because he kept talking about the two nieces that he left. One in particular, he was very focused on. And you know, in this case, I got the sense that, you know, like I said, another thing about the confused people, you know, when they cross over, they're confused, Alzheimer's or dementia. I kind of disagree with you on that one because it's not unusual in my experience that those who've had a little bit of dementia or even severe Alzheimer's, when they cross over, they're still confused for some time. And I've had contact with, if you want to call it, other souls who work with these people to help them remember? They actually almost do therapy on the other side...
+
+[02:22:34] Jon Klimo:  
+Mm-hmm.
+
+[02:22:34] Caller 13:  
+Talking with them, guiding them around to help them to remember about where they came from on that other side, because we all originate over there anyway.
+
+[02:22:41] Jon Klimo:  
+Mm-hmm.
+
+[02:22:41] Caller 13:  
+Help them to remember. They, um... Best I can say is like...
 
 [02:22:44] Art Bell:  
 Okay, well, yeah, but if in that contact that the doctor's had, they would then still appear confused at that point, right?

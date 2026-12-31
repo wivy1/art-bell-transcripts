@@ -820,7 +820,13 @@ Famines.
 Famines.
 
 [01:17:48] Patrick Heron:  
-Earthquakes. He said, nation shall rise against nation, and kingdom against kingdom. And the Greek word for kingdom there is ethnos.
+Earthquakes. He said, nation shall rise against nation, and kingdom against kingdom.
+
+[01:17:51] Art Bell:  
+Earthqu-
+
+[01:17:51] Patrick Heron:  
+And the Greek word for kingdom there is ethnos.
 
 [01:17:54] Art Bell:  
 War.
@@ -832,7 +838,13 @@ Ethnos.
 All right, so we've got all that.
 
 [01:17:57] Patrick Heron:  
-Oh yeah, well that's what I say. Now you could say that one of the- A lot of people would say, "Oh, we've always had wars and famines and earthquakes and diseases." It also says, by the way, the wind and the sea raging. But the main sign has to do with the fact that the Jews are back in Israel, Art. Scores of prophecies said that the children of Israel would be kicked out of Palestine in Egypt and Israel, that they would be scattered to the four corners of the world and that everywhere they'd go they would be despised and persecuted and hated of all nations. And in 70 AD a Roman general called Titus went into Jerusalem to put down an insurrection. He slaughtered about 1 million Jews. The rest were scattered to the four corners of the world, hence the wandering Jew. Everywhere they've gone they've been hated and persecuted, which culminated in the Holocaust in Germany in the last World War. But there are dozens of other prophecies that said in the last days and the last generations that Yahweh would gather His people together and establish them in Palestine in Israel again, and He would do this as a sign to the rest of the world that we were in the last throw of the dice as it were. And in 1948, Israel was recognized as a state for the first time in their 2,000-year worldwide scattering. So when people go home and switch on the television and look at the news and see trouble in Palestine between the Jews and the Palestinians and or about other Arab countries, we are watching that prophecy coming to pass. We are that generation. They're there since '48. That's what, 56 years ago?
+Oh yeah, well that's what I say. Now you could say that one of the- A lot of people would say, "Oh, we've always had wars and famines and earthquakes and diseases." It also says, by the way, the wind and the sea raging. But the main sign has to do with the fact that the Jews are back in Israel, Art.
+
+[01:18:15] Art Bell:  
+Mm-hmm.
+
+[01:18:16] Patrick Heron:  
+Scores of prophecies said that the children of Israel would be kicked out of Palestine in Egypt and Israel, that they would be scattered to the four corners of the world and that everywhere they'd go they would be despised and persecuted and hated of all nations. And in 70 AD a Roman general called Titus went into Jerusalem to put down an insurrection. He slaughtered about 1 million Jews. The rest were scattered to the four corners of the world, hence the wandering Jew. Everywhere they've gone they've been hated and persecuted, which culminated in the Holocaust in Germany in the last World War. But there are dozens of other prophecies that said in the last days and the last generations that Yahweh would gather His people together and establish them in Palestine in Israel again, and He would do this as a sign to the rest of the world that we were in the last throw of the dice as it were. And in 1948, Israel was recognized as a state for the first time in their 2,000-year worldwide scattering. So when people go home and switch on the television and look at the news and see trouble in Palestine between the Jews and the Palestinians and or about other Arab countries, we are watching that prophecy coming to pass. We are that generation. They're there since '48. That's what, 56 years ago?
 
 [01:19:29] Art Bell:  
 Yes.
@@ -934,7 +946,7 @@ That's right, and that comes from the word ankh and Hor, H-O-R. And Graham Hanco
 Is there any appearance associated with them?
 
 [01:26:18] Patrick Heron:  
-Well, I have some stories about appearances of these guys. For instance, I spoke a couple of years ago with a young man who works in a publishing house in Belfast, a Christian man. He's married to a Christian girl from Indonesia or somewhere out there near where the tsunami was.
+Well, I have some stories about appearances of these guys. For instance, I spoke a couple of years ago with a young man who works in a publishing house in Belfast, a Christian man. He's married to a Christian girl from Indonesia or somewhere out there near where the tsunami was. And her father-
 
 [01:26:35] Art Bell:  
 I'll tell you what. I'll tell you what, Patrick. We're at the top of the hour here, where we have to take a break. So we'll get right back to their appearance. I'm particularly interested in that because, well, because we have these reports of things seen in forests around the U.S. from the southeast, actually the area of Florida and the southeast, the marshes, the those kinds of areas to the American Northwest, and we do have descriptions of these creatures, and they're big, and they're hairy. I wonder if there's any connection. Patrick Heron from Dublin, Ireland. We'll be right back.
@@ -1553,7 +1565,7 @@ Go ahead.
 Don't you see the impossibility, though, of what you're saying?
 
 [02:30:59] Caller 15 (Bruce):  
-No.
+No, not-
 
 [02:30:59] Art Bell:  
 As you listen to Patrick tonight, you understand how much faith he has in the exact word, the literal word as it's written, right?
@@ -1754,7 +1766,7 @@ I agree with your caller, Art, and I agree with you.
 How could you possibly? You just a little while ago you said that no, there is no life, there can be no life. We're it.
 
 [02:44:22] Patrick Heron:  
-No, what I said was is that there is life, intelligent life on other places, and the place is called heaven, and this is where these.
+No, what I said was is that there is life, intelligent life on other places, and the place is called heaven, and this is where these guys reside.
 
 [02:44:29] Art Bell:  
 Yes, but not. But then I said, but not okay, heaven, but not on other planets. And you -

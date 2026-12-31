@@ -668,7 +668,19 @@ And equal-
 Between a man and a woman!
 
 [00:17:46] Caller 3:  
-Why don't you read the New Testament? It talks about being equal, sharing burden together. Man, you've just lost it. You're blinded by your own right- You're a self-righteous person.
+Why don't you read the New Testament? It talks about being equal, sharing burden together.
+
+[00:17:50] J.C.:  
+Mm, sharing.
+
+[00:17:51] Caller 3:  
+Man, you've just lost it. You're blinded by your own right-
+
+[00:17:54] J.C.:  
+You're not making any sense, buddy.
+
+[00:17:55] Caller 3:  
+You're a self-righteous person.
 
 [00:17:56] J.C.:  
 You're not making any sense at all.
@@ -731,7 +743,13 @@ No, no.
 Yes, they do.
 
 [00:19:27] Caller 4:  
-They don't get on the radio and sit there and hoot and holler like a wild man.
+They don't get on the radio
+
+[00:19:28] J.C.:  
+Yes, they do!
+
+[00:19:29] Caller 4:  
+And sit there and hoot and holler like a wild man.
 
 [00:19:32] J.C.:  
 Oh, because you're not familiar with revival preaching and preaching fire. You're not familiar with it. If you're afraid, turn off your radio. If you can't take the heat, then don't sin because you're going to go to hell.
@@ -740,7 +758,13 @@ Oh, because you're not familiar with revival preaching and preaching fire. You'r
 Well, I've always heard honey draws more flies.
 
 [00:19:46] J.C.:  
-Huh? Don't call me honey. I'm not your honey. How dare you? I knew that there was something wrong with you.
+Huh? Don't call me honey.
+
+[00:19:47] Caller 4:  
+Honey draws more flies.
+
+[00:19:48] J.C.:  
+I'm not your honey. How dare you? I knew that there was something wrong with you.
 
 [00:19:53] Art Bell:  
 J.C.?

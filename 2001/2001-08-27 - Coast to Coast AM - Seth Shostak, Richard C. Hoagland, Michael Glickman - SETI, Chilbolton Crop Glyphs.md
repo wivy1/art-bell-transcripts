@@ -86,13 +86,19 @@ Well, it turns out to be that number is 2 trillion.
 Oh my God!
 
 [00:03:56] Seth Shostak:  
-In other words, in the beam, if you were you know looking at the power coming out that beam, it was equivalent to broadcasting all the energy produced by every electrical generating plant on the planet in all directions.
+In other words, in the beam, if you were you know looking at the power coming out that beam, it was equivalent to broadcasting all the energy produced by every electrical generating plant on the planet in all directions. Okay, so it-
 
-[00:04:12] Art Bell:  
-Okay. Okay, so that's a really big signal.
+[00:04:13] Art Bell:  
+Okay, so that's a really big signal.
 
 [00:04:15] Seth Shostak:  
-That's maybe at the time and maybe even today was the strongest single signal ever deliberately broadcast. Now, wow! You know, radars, some radars. In fact, the Arecibo radar is a little more powerful now, but that was one honking signal, you might say.
+That's maybe at the time and maybe even today was the strongest single signal ever deliberately broadcast. Now-
+
+[00:04:22] Art Bell:  
+Wow!
+
+[00:04:23] Seth Shostak:  
+You know, radars, some radars. In fact, the Arecibo radar is a little more powerful now, but that was one honking signal, you might say.
 
 [00:04:31] Art Bell:  
 It sure was, and sent out. It was only a three-minute-long signal, right?
@@ -358,13 +364,7 @@ Well, why would you do it with really simple graphics? Why not just leave the En
 Oh, I see. You mean actually deliver it as opposed to putting it in wheat?
 
 [00:18:32] Seth Shostak:  
-Yeah, I mean, if they've come here to
-
-[00:18:33] Art Bell:  
-Exactly. If they've come here to...
-
-[00:18:35] Seth Shostak:  
-You know why go for grain graffiti? I guess when you could just drop a CD or something equivalent, which would have enormously more information. Part of the problem is that these crop circles or crop glyphs or whatever you want to call them have very little information. Okay, the amount of information in a glyph like that is kind of the information you would have in less than a paragraph of text.
+Yeah, I mean, if they've come here to- Exactly. If they've come here to... You know, why go for grain graffiti? I guess when you could just drop a CD or something equivalent, which would have enormously more information. Part of the problem is that these crop circles or crop glyphs or whatever you want to call them have very little information. Okay, the amount of information in a glyph like that is kind of the information you would have in less than a paragraph of text.
 
 [00:18:59] Art Bell:  
 Kind of like we sent to them.
@@ -652,7 +652,7 @@ Well, it certainly seems to be a social experiment, indeed.
 Let me point out something else. I mean, you kind of cavalierly dismissed the idea that the information contained in this is relevant. I would like to point out that Dr. Volcani's work was not even apparently known to Frank and to Carl when they composed the original signal that silicon is important as a biochemistry of current life systems here on Earth.
 
 [00:33:47] Seth Shostak:  
-Well, but there are a lot of other. You've got aluminum in your body. You've got lots of elements in your body that are not the C, N, O, H, and P that are represented here. They're all in trace amounts, unless you're a diatom.
+Well, but so are a lot of other- You've got aluminum in your body. You've got lots of elements in your body that are not the C, N, O, H, and P that are represented here. They're all in trace amounts, unless you're a diatom.
 
 [00:33:59] Richard C. Hoagland:  
 But silicon is not down at that trace level. It turns out it's a very important element, and it was not apparently appreciated when the signal was composed.
@@ -711,7 +711,13 @@ All right. Well, let me just throw out a few things here. I mean, we're into des
 That is why they put it there, though.
 
 [00:37:36] Seth Shostak:  
-It may be. It saves the city perhaps some paint jobs, but, you know, if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this grain graphics are very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
+It may be. It saves the city perhaps some paint jobs, but, you know, if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this-
+
+[00:37:51] Art Bell:  
+Good point.
+
+[00:37:52] Seth Shostak:  
+This grain graphics are very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
 
 [00:38:42] Richard C. Hoagland:  
 Let me pick up on that. Seth has made a very interesting point, Art. In fact, Linda discussed this with O'Reilly on Fox tonight-

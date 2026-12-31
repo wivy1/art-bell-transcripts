@@ -495,7 +495,7 @@ Their Black Sea forces.
 Ah, yeah, that's where these ships are coming from.
 
 [00:35:05] Art Bell:  
-Ah, Jeffrey, hold on. We're at the top of the hour. Give you a little perspective. Electronic Telegraph, dateline, Sunday, June 20th, 1998. In other words, almost a year ago, Alan Philps filed the following from Moscow: The Russian military issued a warning yesterday that NATO would provoke a new cold war if it intervened in the Yugoslav province of Kosovo in the face of opposition from the Kremlin. A senior general responsible for cooperation with the Western alliance, Leonid Ivashov, said, quote, "Europe does not want to go back to where we were a few years ago, but someone is trying to push it there, and it is not Russia." End quote. That was their attitude about a year ago, Jeffrey.
+Ah, Jeffrey, hold on. We're at the top of the hour. Give you a little perspective. Electronic Telegraph, dateline, Saturday, June 20th, 1998. In other words, almost a year ago, Alan Philps filed the following from Moscow: The Russian military issued a warning yesterday that NATO would provoke a new cold war if it intervened in the Yugoslav province of Kosovo in the face of opposition from the Kremlin. A senior general responsible for cooperation with the Western alliance, Leonid Ivashov, said, quote, "Europe does not want to go back to where we were a few years ago, but someone is trying to push it there, and it is not Russia." End quote. That was their attitude about a year ago, Jeffrey.
 
 [00:36:05] Jeffrey Nyquist:  
 Yeah, you know what's interesting is, as a matter of good strategy, you don't want to strengthen your opposition. And the communists in the Duma have been incredibly strengthened by the bombing in Serbia. They did a poll last week in Russia, and this was in the Dow Jones Newswire, April 8th, and it said that the Russian communists would sweep aside all opponents in both parliamentary and presidential elections now since the bombing in Serbia.
@@ -888,7 +888,19 @@ Well, even Russian intelligence aside,
 Yeah.
 
 [01:09:24] Art Bell:  
-Our president's past record of saying one thing and then later doing another - that alone doesn't require KGB credentials to discern. All right, Jeffrey, hold on. We are at the top of the hour, and we will continue with Jeffrey Nyquist. If you want to understand, discard what you refuse to believe. We will nevertheless present it, because this is Coast to Coast AM. As I said in my statement, April 1st, the world is not a nice place. It is not a safe place, and our bombs will not make it so. From the very beginning, in fact, the genesis of this whole thing, I have been doggedly opposed to it, rabidly opposed to it, and you can expect me to remain so for as long as they let me do it. Once again, Jeffrey Nyquist. Jeffrey, are you there?
+Our president's past record of saying one thing and then later-
+
+[01:09:28] Jeffrey Nyquist:  
+Right.
+
+[01:09:28] Art Bell:  
+Doing another - that alone doesn't require KGB credentials-
+
+[01:09:34] Jeffrey Nyquist:  
+No.
+
+[01:09:34] Art Bell:  
+To discern. All right, Jeffrey, hold on. We are at the top of the hour, and we will continue with Jeffrey Nyquist. If you want to understand, discard what you refuse to believe. We will nevertheless present it, because this is Coast to Coast AM. As I said in my statement, April 1st, the world is not a nice place. It is not a safe place, and our bombs will not make it so. From the very beginning, in fact, the genesis of this whole thing, I have been doggedly opposed to it, rabidly opposed to it, and you can expect me to remain so for as long as they let me do it. Once again, Jeffrey Nyquist. Jeffrey, are you there?
 
 [01:10:31] Jeffrey Nyquist:  
 Yes, I'm right here.

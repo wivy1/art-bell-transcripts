@@ -503,7 +503,7 @@ Correct.
 You got to say the whole thing, and they never did complete.
 
 [01:01:44] Caller 2:  
-And they never did complete. You know, so, so, you know, I have to say that I have no problem believing that we may be in for radical changes both globally and politically. However, the skeptic side of me, you know, wants to see that kind of proof and guests that claim to have their methods down to a science. Yeah, I guess I just want to.
+And they never did complete. You know, so, so, you know, I have to say that I have no problem believing that we may be in for radical changes both globally and politically. However, the skeptic side of me, you know, wants to see that kind of proof and guests that claim to have their methods down to a science. Yeah, I guess I just want to see that kind-
 
 [01:02:10] Art Bell:  
 All right, all right then. All right then. The question might be, what proof would either one of you offer that this process is ongoing? Is it faith, or is it science, or is it both?

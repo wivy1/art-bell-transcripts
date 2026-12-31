@@ -473,10 +473,22 @@ Really? Oh, that'd be worth seeing. That's `vortex.com`.
 Right. And I had a real, real pleasant time there, and we talked about all these kinds of internet issues. And I tried to make the point that it's not enough to not do evil. Google has a saying that don't be evil. And I think they really try to do that. But the problem is that once you start getting the business concerns tied in there, it can be very difficult to determine what's evil and what's not. Their argument is well, giving people access to information in China, at least to a certain extent, is better than them not having any at all.
 
 [00:33:48] Art Bell:  
-I - and that's kind of the way the U.S. government also looks at China in many different contexts. And I sort of agree with that. I mean, we're going to slide China slowly in the direction of democracy, and I think that certainly is happening on the capitalist side of things, if not politically yet. There's even movement politically, really.
+I - and that's kind of the way the U.S. government also looks at China in many different contexts. And I sort of agree with that. I mean, we're going to slide China slowly in the direction of democracy, and I think that certainly is happening on the capitalist side of things, if not politically yet. There's even movement politically, really. So-
 
 [00:34:09] Lauren Weinstein:  
-So it's a valid argument. On the other hand, at some point, many observers say you have to take an ethical stand because in a lot of cases, what's happened with China is people have been jailed for long periods of time because they say things that to most of the Western world would be completely reasonable things to say. So there is concern when companies get too far into bed in these situations. Like I said, it's not black and white. These are complicated situations. I personally think that Google went too far in this case with actually setting up a Chinese Google that obeys what the Chinese say.
+It's a valid argument. On the other hand, at some point, many observers say you have to take an ethical stand because in a lot of cases, what's happened with China is people have been jailed
+
+[00:34:22] Art Bell:  
+Oh, yeah.
+
+[00:34:22] Lauren Weinstein:  
+For long periods of time
+
+[00:34:24] Art Bell:  
+Sure.
+
+[00:34:24] Lauren Weinstein:  
+Because they say things that to most of the Western world would be completely reasonable things to say. So there is concern when companies get too far into bed in these situations. Like I said, it's not black and white. These are complicated situations. I personally think that Google went too far in this case with actually setting up a Chinese Google that obeys what the Chinese say.
 
 [00:34:49] Art Bell:  
 Yeah.
@@ -488,13 +500,19 @@ On the other hand -
 It was probably that or Google gone.
 
 [00:34:54] Lauren Weinstein:  
-Well, or Google blocked. It would have been a situation where Google blocked.
+Well, or Google blocked. It would have been a situation where they-
+
+[00:34:56] Art Bell:  
+Or Google blocked.
+
+[00:34:57] Lauren Weinstein:  
+They still would have had-
 
 [00:34:57] Art Bell:  
 Either way, gone.
 
 [00:34:59] Lauren Weinstein:  
-Right. They would have had the ability to still run standard Google, but the Chinese would have done the blocking. Now the question is, from a moral standpoint, is it different to say, okay, I'm just presenting the information. If you block it, you're going to block it. Is that different than saying,
+Yeah, they- Right. They would have had the ability to still run standard Google, but the Chinese would have done the blocking. Now the question is, from a moral standpoint, is it different to say, okay, I'm just presenting the information. If you block it, you're going to block it. Is that different than saying,
 
 [00:35:14] Art Bell:  
 I'll help you block it.
@@ -860,7 +878,13 @@ Sure, break down the wall, get the money. Well, Charles said, Yeah, I can't do s
 Stay good and close to the phone for me. Okay. So, yeah, this is impressive stuff. Something that only the person who had passed away could possibly know, and a secret they held, like where money's stored or stashed or something. Yeah.
 
 [01:01:04] Dianne Arcangel:  
-Right, and I mean, and, Art, I had probably I don't know, maybe 200 cases in my files with money hidden in the rafters, hidden in the basement, hidden in jars. But what attracted me to this account was number one, Murphy. I mean, he wore old overalls that were holey and shirts that were just-you would never dream he had a dime. So I went over and talked to Charles, interviewed him and his wife. Now Jean, his wife, said Charles would not have ever told anybody about this. Never.
+Right, and I mean, and, Art, I had probably I don't know, maybe 200 cases in my files with money hidden in the rafters, hidden in the basement, hidden in jars. But what attracted me to this account was number one, Murphy. I mean, he wore old overalls that were holey and shirts that were just-
+
+[01:01:27] Art Bell:  
+Yeah.
+
+[01:01:27] Dianne Arcangel:  
+You would never dream he had a dime. So I went over and talked to Charles, interviewed him and his wife. Now Jean, his wife, said Charles would not have ever told anybody about this. Never.
 
 [01:01:41] Art Bell:  
 I can believe that, sure.
@@ -1104,10 +1128,16 @@ Picking up Ramona. This happens. They drop in. They talk to whomever they need t
 All right.
 
 [01:27:42] Dianne Arcangel:  
-Now my guess.
+Now my guess is-
 
 [01:27:43] Art Bell:  
-All right. It's not just me. I mean, obviously, I'm going to attach meaning to things very easily in my state. Now, Evelyn Paglini was very close to Ramona. Evelyn Paglini is a witch. Ramona was a practitioner of the craft, as well as a Catholic, as well as that mixes. Anyway, I read this to Evelyn, and she said, "Oh my God, Art!" And she knew Ramona very, very well. I'll have Evelyn on. She'll confirm this later. She said, "Oh my God, Art! That's the real McCoy."
+It's in- All right. It's not just me. I mean, obviously,
+
+[01:27:45] Dianne Arcangel:  
+No.
+
+[01:27:45] Art Bell:  
+I'm going to attach meaning to things very easily in my state. Now, Evelyn Paglini was very close to Ramona. Evelyn Paglini is a witch. Ramona was a practitioner of the craft, as well as a Catholic, as well as that mixes. Anyway, I read this to Evelyn, and she said, "Oh my God, Art!" And she knew Ramona very, very well. I'll have Evelyn on. She'll confirm this later. She said, "Oh my God, Art! That's the real McCoy."
 
 [01:28:18] Dianne Arcangel:  
 Yeah.
@@ -1248,7 +1278,13 @@ And I really am just so glad that you did take something to kind of take the edg
 The funny -
 
 [01:39:57] Dianne Arcangel:  
-I believe that. I mean, if we can make it beyond that point, great.
+I believe that.
+
+[01:39:58] Art Bell:  
+Yeah, but- yeah.
+
+[01:39:58] Dianne Arcangel:  
+I mean, if we can make it beyond that point, great.
 
 [01:40:01] Art Bell:  
 I did that, but you know, Dianne, I knew when I did it. You know, I've been doing these shows for years, so I knew that a narcotic would make any contact very difficult, and that any altered state makes contact very difficult. So I knew that, but it was so serious and so strong that if I didn't have a break from it, I'd have broken. So I did that, and I had to do it, and in a way, I'm sorry I did it because I know that it would slow down contact. But according to what you're saying, that may not matter because it can occur at a later date.
@@ -1467,7 +1503,13 @@ All right. It's... We brought in some... We meaning Dean Radin was there at the 
 I know Dean very well.
 
 [01:53:21] Dianne Arcangel:  
-All right, Dean was there. Janine Redman and I, and Dean brought in some very, very expensive equipment from Stanford. In fact, my understanding is it was $250,000 to rent just for the weekend.
+All right, Dean was there. Janine Redman and I, and Dean brought in some very, very expensive equipment
+
+[01:53:29] Art Bell:  
+Yeah.
+
+[01:53:29] Dianne Arcangel:  
+From Stanford. In fact, my understanding is it was $250,000 to rent just for the weekend.
 
 [01:53:38] Art Bell:  
 I believe that could be true. Yes,

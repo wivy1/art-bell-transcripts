@@ -245,12 +245,18 @@ Hello, Art Bell.
 Hi.
 
 [00:29:49] Caller 8 (Kathy):  
-Yes, it's Kathy from Woodbridge. I haven't called you in -
+Yes, it's Kathy from Woodbridge. I haven't called you in years.
 
 [00:29:51] Art Bell:  
-Oh my God, Kathy! How are you doing?
+Oh my God, Kathy!
 
-[00:29:55] Caller 8 (Kathy):  
+[00:29:53] Caller 8 (Kathy):  
+Yeah.
+
+[00:29:53] Art Bell:  
+How you doing?
+
+[00:29:54] Caller 8 (Kathy):  
 I'm still alive. I'm okay, Art. You and I get along about 99% of the time, but on one of the worst things that happened to this country, that's changed it. That's made it the most important topic to talk about almost 24/7. Nine eleven. Even though you don't like politics, Art, politics is what has made this world a dangerous place. And 9/11 is all politics. And even though you don't want to talk about it,
 
 [00:30:21] Art Bell:  
@@ -484,13 +490,19 @@ All right, I had a, I've had, of course, a series of scientists on the program. 
 Well, there's physical evidence. There's ample physical evidence at the ranch, in particular, that NIDS examined over a period of several years. Vibrational frequencies don't carve up cattle. Vibrational frequencies don't dig giant chunks of soil, hundreds of pounds out of the ground. They don't leave tracks on the ground. They don't cause odors. That's a nice theory, but it doesn't explain what happened at the ranch. Not even close.
 
 [00:47:47] Colm Kelleher:  
-I mean, one of the famous cases on the ranch happened in March of 1997, when we were called up to the ranch to investigate this 84-pound calf that had been found on the property, and we had a veterinarian with us. He went through all of the pathological findings, did a full necropsy on the animal, and the first thing that he found was this sharp instruments had been used on this animal. It was subsequently verified through two forensic labs. So, you know, vibrational frequencies, I think, are all very well for the you know for the observer who has nothing except observation. But you know, when you start getting physical evidence, as George has just said, I think that vibrational theory begins to, you know -
+I mean, one of the famous cases on the ranch happened in March of 1997, when we were called up to the ranch to investigate this 84-pound calf that had been found on the property, and we had a veterinarian with us. He went through all of the pathological findings, did a full necropsy on the animal, and the first thing that he found was this sharp instruments had been used on this animal. It was subsequently verified through two forensic labs. So, you know, vibrational frequencies, I think, are all very well for the you know for the observer who has nothing except observation. But you know, when you start getting physical evidence, as George has just said, I think that vibrational theory begins to, you know, crumble.
 
 [00:48:40] Art Bell:  
 Vibrate away.
 
-[00:48:41] George Knapp:  
-Yeah, that particular case, Art, was pretty weird. It was one of the most dramatic of all the mutilation cases that NIDS ever investigated. It was 10 o'clock on a Sunday morning, and the rancher and his wife were out tagging the ears of newborn calves. They were maybe 50 yards from their ranch house. I mean, it's flat ground. If you've ever seen video of what the property looks like, and they tag the ear of this calf, they go another 100 yards or so, and after maybe half an hour, they hear this noise. The dog makes a noise, looking back in the direction where this calf had been tagged. They see the mother cow sort of dragging its leg, walking around in a circle, obviously upset. They go running back there, and this calf had been completely stripped of flesh. I mean, all basically that was left was bone and hide, in broad daylight, right there in clear sight of where they were. No sound, no tracks, no anything. Very strange.
+[00:48:41] Colm Kelleher:  
+Yeah.
+
+[00:48:41] Art Bell:  
+Mm-hmm.
+
+[00:48:42] George Knapp:  
+That particular case, Art, was pretty weird. It was one of the most dramatic of all the mutilation cases that NIDS ever investigated. It was 10 o'clock on a Sunday morning, and the rancher and his wife were out tagging the ears of newborn calves. They were maybe 50 yards from their ranch house. I mean, it's flat ground. If you've ever seen video of what the property looks like, and they tag the ear of this calf, they go another 100 yards or so, and after maybe half an hour, they hear this noise. The dog makes a noise, looking back in the direction where this calf had been tagged. They see the mother cow sort of dragging its leg, walking around in a circle, obviously upset. They go running back there, and this calf had been completely stripped of flesh. I mean, all basically that was left was bone and hide, in broad daylight, right there in clear sight of where they were. No sound, no tracks, no anything. Very strange.
 
 [00:49:38] Colm Kelleher:  
 Yeah,

@@ -1352,18 +1352,30 @@ Oh, about it's been about 12 years.
 Oh my gosh. Well, anyway, I've enjoyed your music for so long, and another thing you said caught my attention. I sing and play guitar as well, and something about your cayenne pepper recipe really caught my attention. I was wondering what the recipe for that was.
 
 [02:00:20] Art Bell:  
-Ah. For the fasting, you mean?
+Ah.
+
+[02:00:20] Caller 1 (Melissa):  
+The cayenne fast.
+
+[02:00:21] Art Bell:  
+For the fasting, you mean?
 
 [02:00:23] Caller 1 (Melissa):  
-Yeah.
+Yes.
 
-[02:00:28] Merle Haggard:  
-It's like a tablespoonful of cayenne pepper, and a like a drinking glass.
+[02:00:23] Merle Haggard:  
+It's... Well, it's like a tablespoonful of cayenne pepper.
 
-[02:00:32] Caller 1 (Melissa):  
-Uh huh.
+[02:00:31] Caller 1 (Melissa):  
+Mm-hmm.
 
 [02:00:32] Merle Haggard:  
+And a, like a regular drinking glass.
+
+[02:00:35] Caller 1 (Melissa):  
+Uh huh.
+
+[02:00:36] Merle Haggard:  
 And say a one lemon, which will be about like a quarter inch lemon in the bottom, same amount. Same amount of pure maple syrup.
 
 [02:00:50] Caller 1 (Melissa):  
@@ -1601,7 +1613,7 @@ That's right. So consult your doctor, tell him what you're going to do, and see 
 I think there's a lot of doctors that are, they're trying to update themselves on the health kick of America. The sudden need for an alternative medicine. It's really, it's really big.
 
 [02:08:56] Art Bell:  
-So you're more likely to find one that would be sympathetic to it
+So you're more likely to find one that would be sympathetic to it today.
 
 [02:09:00] Merle Haggard:  
 I think doctors are becoming educated as well as we are.

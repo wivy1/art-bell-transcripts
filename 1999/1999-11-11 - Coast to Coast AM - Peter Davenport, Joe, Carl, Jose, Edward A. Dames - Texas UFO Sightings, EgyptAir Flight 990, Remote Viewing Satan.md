@@ -364,10 +364,10 @@ Yes.
 Yes. I've heard of too many reports from general aviation pilots, or I guess last year there was a couple of air carrier pilots saw something also, and then this morning, as we you talked about earlier, Kansas City Center had the executive jet pilots.
 
 [00:26:59] Art Bell:  
-Exactly. and
+Exactly.
 
 [00:27:00] Joe:  
-Those are you know fairly high-time jet pilots. They you know they've seen a lot, and it obviously shook them up. So,
+And those are you know fairly high-time jet pilots. They you know they've seen a lot, and it obviously shook them up. So,
 
 [00:27:08] Art Bell:  
 Joe,
@@ -675,7 +675,7 @@ So nice, as a matter of fact. Loaded with all kinds of goodies.
 In that, in what we just heard, Captain, you said at altitude, but you didn't say what altitude. What altitude, roughly, were you at?
 
 [00:46:10] Captain Carl:  
-We were at 37,000 feet that night, and the three lights that we saw appear to be at least at our altitude and perhaps higher. It's very difficult to tell even where the tops of storms are at altitude, and storms are any distance from you, because of the curvature of the Earth and the speeds we fly, it's sometimes difficult to estimate whether or not you'll clear the top of a storm at altitude. So it's even more difficult to estimate altitude at night, certainly.
+We were at 37,000 feet that night, and the three lights that we saw appear to be at least at our altitude and perhaps higher. It's very difficult to tell even where the tops of storms are at altitude, and if the storms are any distance from you, because of the curvature of the Earth and the speeds we fly, it's sometimes difficult to estimate whether or not you'll clear the top of a storm at altitude. So it's even more difficult to estimate altitude at night, certainly.
 
 [00:46:49] Art Bell:  
 Sure. Are you convinced, Captain, that what you saw were three separate aircraft, or is it possible you were seeing one craft of some type?
@@ -1404,10 +1404,10 @@ Actually, that's an interesting question. My fiance asked me that yesterday, and
 Of course,
 
 [01:43:57] Edward A. Dames:  
-If something is wrong with a crew member, then in this case, I know a little about the crew member. This individual was not balanced, felt very offended at something, and that's as much as I know. I did not go into the individual's mind or backtrack to his home life. It was a male. I think that
+If something is wrong with a crew member, then in this case, I know a little about the crew member. This individual was not balanced, felt very offended at something, and that's as much as I know. I did not go into the individual's mind or backtrack to his home life. It was a male. I think that it is-
 
 [01:44:18] Art Bell:  
-It was a it was a male.
+It was a- it was a male?
 
 [01:44:19] Edward A. Dames:  
 It was a male that attacked the pilot from behind. Yes, either either a crew member or possibly a flight attendant. It was not one of the passengers. The passengers were oblivious to this until the plane descended.

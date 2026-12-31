@@ -481,7 +481,13 @@ Well, I just thought maybe they could be government-operated craft, and they're 
 Well, they certainly don't need triangles to do that. And if they were secret government craft, you would think the last place they would fly them would be directly over the interstates of our country, wouldn't you? I mean, secret and flying over the major interstates of the country-it just doesn't make sense. You might fly over the deserted areas of Nevada and some of the western states, but you certainly wouldn't fly over the major interstates, or would you? First-time caller line, you're on the air. Hi.
 
 [00:31:23] Caller 9:  
-Hi. Yeah, I'm calling from Kentucky, and I wanted to ask Art about his personal beliefs as regards extraterrestrial life, and also ask him about an image on his website that I saw today.
+Hi. Yeah, I'm calling from Kentucky, and I wanted to ask Art about his personal beliefs as regards extraterrestrial life.
+
+[00:31:31] Art Bell:  
+Hmm.
+
+[00:31:32] Caller 9:  
+And also ask him about an image on his website that I saw today.
 
 [00:31:35] Art Bell:  
 Okay, what was the image?
@@ -1453,10 +1459,10 @@ And things like that-
 Are you serious?
 
 [02:25:56] Lynne McTaggart:  
-No, yeah, this is. I mean, Ed Mitchell telling me this. You know, he's absolutely serious.
+No, yeah, this is. I mean, Ed Mitchell telling me this. You know, he's absolutely serious. And it-
 
 [02:26:01] Art Bell:  
-Wow!
+Wow! I- I've interviewed-
 
 [02:26:02] Lynne McTaggart:  
 And he said those kinds of things happened all the time with Geller.

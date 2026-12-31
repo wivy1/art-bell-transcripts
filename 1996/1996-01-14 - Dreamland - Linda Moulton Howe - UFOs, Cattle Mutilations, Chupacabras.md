@@ -56,7 +56,7 @@ That, Linda, is because a lot of times we get these very exciting reports-
 Right.
 
 [00:03:31] Art Bell:  
-About a sample or a photograph that is undeniable or something or another, and then then you never hear anything else about it.
+About a sample or a photograph that is undeniable or something or another, and then, and then you never hear anything else about it.
 
 [00:03:38] Linda Moulton Howe:  
 Right.
@@ -92,7 +92,13 @@ Right.
 And this bright light was sitting there, you know, just moving in the westerly direction, and it just continued to move. And people around that block saw this or heard the noise. They didn't see the light, but they heard the noise in their house. And my nieces went running in the house, you know, real fast. They were just terrified, and it took them about oh gosh, I don't know, three or four hours to calm down. And my sister said that she said that the dogs were barking, and you know, this weird sound was just really all over the house. And then and then all of a sudden, the bright light left them alone, and you know, it just went on.
 
 [00:05:07] Art Bell:  
-All right, thank you very much. There's another one. I just, I have no idea what to do with stories like that.
+All right, thank you very much. There's another one. I just, I have-
+
+[00:05:11] Linda Moulton Howe:  
+Yes.
+
+[00:05:11] Art Bell:  
+No idea what to do with stories like that.
 
 [00:05:13] Linda Moulton Howe:  
 Well, Animal react... Art, animal reactions are so fascinating because in a lot of these cases, around lights, sometimes dogs will go crazy. There was a case in Colorado where the people on the inside of the house east of Colorado Springs were not aware of anything until two large Labrador dogs literally attacked the wall next to the door, left great big claw marks, were barking. The people were totally disoriented about what could possibly be happening when they opened up the door. Outside was this gigantic round light above their house. Now, when people have aggressive animals like that, the larger majority seem to have animals that go the other way, that put their tails between their legs and cower, cower under furniture, cower under bed, just simply don't respond the way you would think.
@@ -230,7 +236,7 @@ You know, Linda, I heard you talking about a biological machine earlier tonight.
 Android.
 
 [00:12:08] Caller 5:  
-Oh, android, yeah. And you know what? When I was a very small, small kid, I've seen one of those things. I saw it two different times.
+Oh, andro- a droid, yeah. And you know what? When I was a very small, small kid, I've seen one of those things. I saw it two different times.
 
 [00:12:15] Linda Moulton Howe:  
 Which type?

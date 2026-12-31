@@ -783,9 +783,13 @@ Of course, we have also measured all different frequencies of radiation. There h
 
 There have been other cases where people have been subjected to extreme heat. There were a couple of centuries of type of force in I believe it was Brazil back in the '50s. stripped their clothes off and screaming because they were on fire. They were so hot, which could either be large doses of either infrared or microwave. There have been many cases where radio waves have been detected. When one of these things is near, you can have a radio, and throughout all bands of the radio, there's nothing but static.
 
-There have been cases where even gamma rays currently have been detected. Some of the gun camera film aboard the Air Force planes that chased these things, even though they never opened the shutters on those gun cameras, all the film was fogged inside. Wow.
+There have been cases where even gamma rays apparently have been detected. Some of the gun camera film aboard the Air Force planes that chased these things, even though they never opened the shutters on those gun cameras, all the film was fogged inside.
 
-So all frequencies of radiation have been detected. Now, how do they do that? Do they have some kind of transmitter in there that transmits all frequencies, and if so, why? So I think this is probably what we're seeing: some kind of a Doppler effect coming through that field.
+[01:13:23] Art Bell:  
+Wow.
+
+[01:13:23] Marc Davenport:  
+And so all frequencies of radiation have been detected. Now, how do they do that? Do they have some kind of transmitter in there that transmits all frequencies, and if so, why? So I think this is probably what we're seeing: some kind of a Doppler effect coming through that field.
 
 [01:13:40] Art Bell:  
 Well, a large magnetic field, a very large and powerful magnetic field, would probably radiate on most frequencies, wouldn't it?

@@ -3615,7 +3615,13 @@ Oh, you do, huh? Well, apparently, apparently Seattle thought so too, because of
 Yeah, and I'm from the San Francisco Bay Area originally, and I'm kind of glad I'm not there as well.
 
 [04:11:55] Art Bell:  
-San Francisco. Yeah. The thing about terrorism is, thank God we haven't had it yet, but it can happen anywhere. You know, the last place that anybody thought that a building would blow up would be in Oklahoma, and that's where it happened. So I don't know. I wouldn't say anywhere is safe.
+San Francisco?
+
+[04:11:55] Caller 24:  
+...feeling. Yeah.
+
+[04:11:57] Art Bell:  
+The thing about terrorism is, thank God we haven't had it yet, but it can happen anywhere. You know, the last place that anybody thought that a building would blow up would be in Oklahoma, and that's where it happened. So I don't know. I wouldn't say anywhere is safe.
 
 [04:12:15] Caller 24:  
 Well, I I was
@@ -5271,13 +5277,13 @@ It had Lou Vega playing.
 Yes.
 
 [04:47:55] Caller 39:  
-I just thought I'd tell you he did really terribly. He
+I just thought I'd tell you he, uh, he did really terribly.
 
 [04:47:59] Art Bell:  
-He did.
+He, he did?
 
 [04:48:00] Caller 39:  
-He was the worst singer ever.
+Yeah, he, uh, he was the worst singer ever.
 
 [04:48:02] Art Bell:  
 Why?

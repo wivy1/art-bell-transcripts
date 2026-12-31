@@ -11,7 +11,7 @@ After receiving the photograph independently, I then got a call, correct that, e
 Hi, Art. How are you going?
 
 [00:07:53] Art Bell:  
-I'm well. I'm going constantly going like the Eveready battery.
+I'm- well, I'm going. Constantly going like the Eveready battery.
 
 [00:08:00] Stan Deyo:  
 Are you looking over your shoulder?
@@ -32,7 +32,7 @@ On my site, we're linked into there, but also into the Lockheed missile data for
 May I ask you, Stan? Is this? You said you used the word flare, and I'm not sure that I understand the distinction between a flare and ejecta. Is this a flare or is this ejecta, and what is the difference?
 
 [00:10:18] Stan Deyo:  
-Well, the ejecta is when material comes from the coronal area and breaks free of the magnetic field loops that are binding it to the surface of the sun, and it throws it out away and just ejects it off the sun completely. Now, this doesn't always occur when you have a very bright flare, but in this case, the flare is the polarity of it is more one way than the other, and it's probably tumbling, and it produced a very bright X-ray output, which is what you see on that solar photograph on your site from Rocky there, and this usually is a precursor to some sort of coronal mass ejection, something this bright, because it's not yet pointed at us; it hadn't passed us or anything. We probably, if it ejected right now, or if it has ejected, we will not get anything except the light, an X-ray from- If it waits another three or four days and does it like we had one in first week of November, then yes, we could see debris hitting us, small high-speed dust particles or protons or whatever, four or five days after the event. But what we're looking at is that whole side of the sun coming around now has been very active in this solar cycle, and it's it already promises that in the next month or two we're probably going to see some really spectacular flares and ejections. Try to understand that the sun is kind of round, and when it shoots bullets off, you know, or magnetic loops break free and take debris with them out of the coronal shell, it has to be pointed somewhat in your direction or you know nearby in the magnetic field for it to actually bother Earth. So there's a little hit and miss in this. Even though you see it, it may not do anything except shoot X-ray and various other light frequencies at you. So I don't know that I'd go panic just yet, but it certainly looks like we're leading up to some sort of a precursive event to an Earth-based kind of drama, you know, a disaster. Perhaps like what Dames and some of these others have said. Not that I, you know, can testify to their accuracy, but
+Well, the ejecta is when material comes from the coronal area and breaks free of the magnetic field loops that are binding it to the surface of the sun, and it throws it out away and just ejects it off the sun completely. Now, this doesn't always occur when you have a very bright flare, but in this case, the flare is the polarity of it is more one way than the other, and it's probably tumbling, and it produced a very bright X-ray output, which is what you see on that SOHO photograph on your site from Rocky there, and this usually is a precursor to some sort of coronal mass ejection, something this bright, because it's not yet pointed at us; it hadn't passed us or anything. We probably, if it ejected right now, or if it has ejected, we will not get anything except the light, an X-ray from- If it waits another three or four days and does it like we had one in first week of November, then yes, we could see debris hitting us, small high-speed dust particles or protons or whatever, four or five days after the event. But what we're looking at is that whole side of the sun coming around now has been very active in this solar cycle, and it's it already promises that in the next month or two we're probably going to see some really spectacular flares and ejections. Try to understand that the sun is kind of round, and when it shoots bullets off, you know, or magnetic loops break free and take debris with them out of the coronal shell, it has to be pointed somewhat in your direction or you know nearby in the magnetic field for it to actually bother Earth. So there's a little hit and miss in this. Even though you see it, it may not do anything except shoot X-ray and various other light frequencies at you. So I don't know that I'd go panic just yet, but it certainly looks like we're leading up to some sort of a precursive event to an Earth-based kind of drama, you know, a disaster. Perhaps like what Dames and some of these others have said. Not that I, you know, can testify to their accuracy, but
 
 [00:12:36] Art Bell:  
 Nor can I, Stan. I you know I listen to my guests, and Ed Dames' predictions are unnervingly, it seems, accurate to me. So when I heard about this giant event on the sun, I said, "Wow! I know a guy who said something like that was going to happen, and what he said about it was that it would be a precursor."
@@ -200,13 +200,25 @@ And going through LA and everything. Well, I don't know if you've heard on, list
 Oh, listen, I'm afraid I'm tough to get anything on. Let me read you. Strong winds blow through California. Dateline Los Angeles. Cold, strong winds swept through Southern California on Monday, toppling trucks on their sides, sending the wind chill to sub-zero levels in the mountains. Six cars crashed on an icy highway. Temperatures in the 30s, high winds, wind chills dipping in some mountain areas to as much as 10 degrees to 20 degrees below zero, according to the National Weather Service, gusts to 67 miles per hour blew over at least six trucks along highways in San Bernardino and Riverside counties, causing minor injuries, closing two highways for up to four hours. Is that what you're talking about?
 
 [00:25:44] Caller 2 (Kitty):  
-Exactly what I'm talking about. And now I'm wondering if these cold winds are going to change to the warm winds that we're being talked about. You know about Nostradamus' prophecies.
+Exactly what I'm talking about.
+
+[00:25:46] Art Bell:  
+Uh-huh.
+
+[00:25:47] Caller 2 (Kitty):  
+And now I'm wondering if these cold winds are going to change to the warm winds that were being talked about. You know about Nostradamus' prophecies.
 
 [00:25:56] Art Bell:  
 I don't know, but I can tell you that when we get winds here in Southern Nevada, strong winds which we're having now, we've had now for two days, winds 30, 40 miles an hour constantly. It means that you guys are getting slammed, and we're still getting those winds here. So you guys in Southern California are going to continue to get slammed.
 
 [00:26:18] Caller 2 (Kitty):  
-Now I'm in the middle of the valley, about say 70 miles southwest of Fresno, and we don't normally get them here, but by golly, we've got them today. All right, and we had them yesterday, and they're terrible.
+Now I'm in the middle of the valley, about say 70 miles southwest of Fresno, and we don't normally get them here, but by golly, we've got them today.
+
+[00:26:31] Art Bell:  
+All right. Well, I-
+
+[00:26:32] Caller 2 (Kitty):  
+And we had them yesterday, and they're terrible.
 
 [00:26:34] Art Bell:  
 I know. All right, ma'am. I appreciate your call. Thank you. Yes, I know about the winds. We've been having them here in the desert now for two, or is it going on three days? As they do in the desert, they came up from 0 to 40 miles an hour. That's the way it happens. One moment, one second, you're at 0, and the next, you're at 40 miles an hour, and it's been blowing that way for two days, and of course, it rips into Southern California, and that continues to go on at this hour. East of the Rockies, you're on the air. Hi.
@@ -254,7 +266,13 @@ Hi, Art. This is Kelly in Whidbey Island, Washington.
 Hi, Kelly.
 
 [00:28:08] Caller 4 (Kelly):  
-A couple things I wanted to run by real quick. You had Ms. Ocean on Dreamland a couple weeks ago, right? Lee Shargel, Doctor Lee Shargel. When you had him on a year or so ago, whatever it was, he also talked about dolphins being aliens.
+A couple things I wanted to run by real quick. You had Ms. Ocean on Dreamland a couple weeks ago?
+
+[00:28:16] Art Bell:  
+Right.
+
+[00:28:19] Caller 4 (Kelly):  
+Lee Shargel, Doctor Lee Shargel. When you had him on a year or so ago, whatever it was, he also talked about dolphins being aliens.
 
 [00:28:27] Art Bell:  
 I don't think Ms. Ocean said dolphins are aliens.
@@ -407,7 +425,7 @@ If it leads in- Yeah, and if it leads in that direction, so be it. That's correc
 All right. Well, I'm a huge fan of yours. I've been listening for about three months, and think you have the best show on AM radio.
 
 [00:33:17] Art Bell:  
-Very kind of you. Thank you very much. I know it seems a contradiction, doesn't it? Kind of like, well, if I had the smoking gun in my hand, if I believe, you know, I would weigh it. Whatever it was. Yes, our government has a right to national security. Bet your butt they do. Of course they do. And if you think that our enemies have laid down and have gone away, then man, if I got a bridge for you because they haven't. So, do we have a right to develop weapons, use intelligence services like the CIA? Of course we do. Now, there are some things that are classified as under the great, all encompassing umbrella of national security that damn well don't belong there. So it would depend on what it was. I can't give you a blanket answer, but I can tell you that I will continue to pursue for as long as I am able the truth here, wherever it is that leads. East of the Rockies, you're on the air. Hello.
+Very kind of you. Thank you very much. I know it seems a contradiction, doesn't it? Kind of like, well, if I had the smoking gun in my hand, if I believe, you know, I would weigh it. Whatever it was. Yes, our government has a right to national security. Bet your butt they do. Of course they do. And if you think that our enemies have laid down and have gone away, then man, have I got a bridge for you because they haven't. So, do we have a right to develop weapons, use intelligence services like the CIA? Of course we do. Now, there are some things that are classified as under the great, all encompassing umbrella of national security that damn well don't belong there. So it would depend on what it was. I can't give you a blanket answer, but I can tell you that I will continue to pursue for as long as I am able the truth here, wherever it is that leads. East of the Rockies, you're on the air. Hello.
 
 [00:34:29] Caller 7:  
 Hi, Art. I missed the first part of your show, and I wonder if you could tell me in a nutshell what Stan Deyo said about the solar activity.
@@ -449,7 +467,13 @@ Hello.
 I'd like to address the issue of the Guatemalans. First of all, what as Christians make us think? Not us. I'm not Christian myself, but why do we have the feeling that we need to go in and change people because they're not like us? And haven't Christians learned yet that they need to actually practice the humility, the mercifulness of the God they preach?
 
 [00:36:41] Art Bell:  
-But does the quality of mercy include allowing what Christians understand to be mortal sin to continue? That's not an easy question to answer. I'm not all that Christian myself. I'm generally Christian. I generally certainly believe in a creator, but you know I'm kind of like you. I'm out at the edge, and I look at this and I'm not really sure. Part of me says, part of me says they ought to be left alone, and part of me says somehow we ought to help. And I-
+But does the quality of mercy include allowing what Christians understand to be mortal sin to continue? That's not an easy question to answer.
+
+[00:36:54] Caller 8 (Carrie):  
+Yeah.
+
+[00:36:54] Art Bell:  
+I'm not all that Christian myself. I'm generally Christian. I generally certainly believe in a creator, but you know I'm kind of like you. I'm out at the edge, and I look at this and I'm not really sure. Part of me says, part of me says they ought to be left alone, and part of me says somehow we ought to help. And I-
 
 [00:37:17] Caller 8 (Carrie):  
 Right.

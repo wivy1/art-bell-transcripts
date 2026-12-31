@@ -541,7 +541,13 @@ Wow!
 And his only conclusion was that the hair had to have been inside the block, the piece of-
 
 [00:36:07] Art Bell:  
-Right. And the only way that it could get inside the block-
+Right.
+
+[00:36:09] Caller 7 (Scott):  
+And he-
+
+[00:36:09] Art Bell:  
+And the only way that it could get inside the block-
 
 [00:36:12] Caller 7 (Scott):  
 Is that it-
@@ -1137,10 +1143,10 @@ What?
 Just as it happens, as I was walking past there, there was some flowers for sale, and I thought, you know, on the off chance that I get into, you know, actually, you know, talk to her or something like that, I just bought one, and I got in there and wound up. The place wasn't terribly packed. They did the show, which they were very good, by the way. And so afterwards, I'm about ready to walk out, and there's this huge commotion, and she's over there on the stage signing autographs. So I walk up there and quietly queue up, you know, and there's all these people. And anyways, I give her this flower, and she just oh, she went nuts. She loved it.
 
 [01:15:30] Art Bell:  
-Well, there you are.
+Well, there you are. I mean, you-
 
 [01:15:32] Caller 16:  
-These females just love them flowers.
+Hey, these females just love them flowers.
 
 [01:15:34] Art Bell:  
 I know. Boy, Deborah Harry. She's a cutie.
@@ -1830,10 +1836,16 @@ Ah, they probably. Ah, they probably all drink coffee.
 Yes, and on the other hand, you shouldn't have to defend your views in that respect. But that's not why I called.
 
 [01:38:37] Art Bell:  
-Well, now that is a famous line. See, now that's not why I called. There is a classic line. All right. Well, of course. If we're going to find out why you did, you're going to have to hold on because we're at the bottom of the hour. That also.
+Well, now that is a famous line. See, now that's not why I called. There is a classic line. All right. Well, I-
+
+[01:38:43] Caller 23:  
+Of course.
+
+[01:38:44] Art Bell:  
+If we're going to find out why you did, you're going to have to hold on because we're at the bottom of the hour. That also is a classic line.
 
 [01:38:50] Caller 23:  
-Oh, I can do that.
+Well, I can do that.
 
 [01:38:51] Art Bell:  
 All right then, sit tight in Carson City.

@@ -248,7 +248,13 @@ There's no question about it. It is real. I agree with that. Wildcard line, you'
 Hi, Michael in Riverside. I was thinking that perhaps most of our investment in space travel and exploration has been towards the bottom line, as unfavor- unlikable as it is that we're really just there prospecting for wealth, and that's another reason why we wouldn't be they NASA wouldn't be particularly interested in drawing attention towards anomalies which might interfere with a greater Sutter's Fort type operation.
 
 [00:27:55] Art Bell:  
-That's interesting. In other words, you're suggesting the goal of the space program was instead prospecting for gold or diamonds or uranium or whatever might be worth a lot of money.
+That's interesting. In other words,
+
+[00:27:57] Caller 2 (Michael):  
+Mm-hmm.
+
+[00:27:58] Art Bell:  
+You're suggesting the goal of the space program was instead prospecting for gold or diamonds or uranium or whatever might be worth a lot of money.
 
 [00:28:06] Caller 2 (Michael):  
 On the tail of your guest last night, yeah.
@@ -2360,16 +2366,22 @@ Oh well, I think he's kind of spoofing this, don't you? I mean, he can't. He's n
 Well, I would say yes. I'd be tempted to say yes, but J.C. has been pretty consistent over a period of just about a year now. I haven't heard from J.C. in two or three months. It's been that long, but over a year, every time he's called, he's been consistent.
 
 [02:57:03] Caller 32:  
-Well, I thought at first maybe he was first sincere, but then when he mentioned the Canadian uprising, that kind of threw me because I guess we live too far south. But I haven't thought of Canadian in a long time.
+Well, I thought at first maybe he was first sincere, but then when he mentioned the Canadian uprising, that kind of threw me because I guess we live too far south. But I haven't fought a Canadian in a long time.
 
 [02:57:15] Art Bell:  
 The Canadian invasion plan is what he's referring to.
 
 [02:57:18] Caller 32:  
-Invasion plan. Okay.
+Invasion plan. Okay. Anyway-
 
 [02:57:19] Art Bell:  
-That was something that I made up to have fun with, and J.C. has picked it up.
+That was something that I made up to have fun with, and-
+
+[02:57:22] Caller 32:  
+Oh, I-
+
+[02:57:22] Art Bell:  
+J.C. has picked it up.
 
 [02:57:24] Caller 32:  
 Okay. Well, I guess I missed a lot. I don't know. Maybe I missed that.

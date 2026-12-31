@@ -661,11 +661,26 @@ I don't think anything, Brendan.
 [01:12:46] Brendan Cook (recording):  
 You don't think anything?
 
+[01:13:03] Art Bell:  
+Once-
+
+[01:13:03] Brendan Cook (recording):  
+What's in front of me, Barb?
+
+[01:13:05] Barbara McBeath (recording):  
+I don't think anything, Brendan.
+
 [01:13:06] Art Bell:  
 No, no, no! Wait a minute! Remember, folks, this is in the dark. In the dark, in a mortician's basement.
 
 [01:13:12] Brendan Cook (recording):  
-What's in front of me, Barb? You don't think anything.
+What's in front of me, Barb?
+
+[01:13:14] Barbara McBeath (recording):  
+I don't think anything, Brendan.
+
+[01:13:17] Brendan Cook (recording):  
+You don't think anything?
 
 [01:13:29] Art Bell:  
 That's clear. That's very clear. Leave us out there. Leave us out there. You know, is it always your impression these remarks are actually directed at you two, or could they be remarks directed at another?
@@ -700,11 +715,11 @@ And I say, take a picture of that towards the mirror, but also at that. And I'm 
 [01:15:14] Art Bell:  
 Okay, let's take a listen.
 
-[01:15:16] EVP recording:  
-Yeah,
+[01:15:18] Brendan Cook (recording):  
+Take a picture of that towards the mirror, but also all that.
 
-[01:15:17] Art Bell:  
-I think that's quite clear. You're right. The first part of it goes quite quickly. It's okay. Come on, it's a camera, hon. I know there was no female present at all.
+[01:15:42] Art Bell:  
+Yeah, I think that's quite, quite clear. You're right. The first part of it goes quite quickly. It's okay. Come on, it's a camera, hon. I- Now, there was no female present at all.
 
 [01:15:56] Brendan Cook:  
 No, not at this time. There wasn't.
@@ -869,7 +884,13 @@ And he was pointing over towards his sofa in the basement, and he was saying the
 Yeah.
 
 [01:21:49] Brendan Cook:  
-This cut always makes me laugh when I hear this because the response is so off the wall. Nobody had said anything. And when this happened, and you're just going to hear a man's voice go,
+This cut always makes me laugh when I hear this because the response is so off the wall. Nobody had said anything.
+
+[01:21:57] Art Bell:  
+And?
+
+[01:21:57] Brendan Cook:  
+When this happened, and you're just going to hear a man's voice go, "Mmm."
 
 [01:22:02] Art Bell:  
 Really? All right, here we go.
@@ -1147,6 +1168,9 @@ He really said that. I don't believe that I did this, but if I did, I should die
 [01:37:13] Brendan Cook:  
 Yeah, he said I don't remember doing.
 
+[01:37:14] Barbara McBeath:  
+Yes.
+
 [01:37:15] Art Bell:  
 I don't remember doing.
 
@@ -1328,19 +1352,49 @@ And that was their custom of what they would do to every prisoner that they brou
 Okay.
 
 [01:43:52] Barbara McBeath:  
-And you'll hear Brendan ask the prison director, "So they would actually whip people here?" And this voice was recorded that says, "Yeah, they would. Our prisoners." Cool. And then the prison director, you'll hear her say, "There's one in the Peace Officers Museum too."
+And you'll hear Brendan ask the prison director, "So they would actually whip people here?" And this voice was recorded that says, "Yeah, they would. Our prisoners."
+
+[01:44:07] Art Bell:  
+Cool.
+
+[01:44:07] Barbara McBeath:  
+And then the prison director, you'll hear her say, "There's one in the Peace Officers Museum too."
 
 [01:44:14] Art Bell:  
 Here it is.
 
-[01:44:15] EVP recording:  
-So they would actually whip people there. Our prisoners. There's one of the key factors in being two. Our prisoners. Our prisoners.
+[01:44:15] Brendan Cook (recording):  
+So they would actually whip people there?
 
-[01:44:30] Art Bell:  
+[01:44:17] EVP recording:  
+Our prisoners.
+
+[01:44:21] Prison director (recording):  
+There's one in the Peace Officers Museum too.
+
+[01:44:24] EVP recording:  
+Our prisoners.
+
+[01:44:28] Art Bell:  
+Huh.
+
+[01:44:28] EVP recording:  
+Our prisoners.
+
+[01:44:32] Art Bell:  
 Well, the way he said that as though he was the warden. Who else would say our prisoners? Well, maybe a guard.
 
-[01:44:39] EVP recording:  
-So they would actually whip people there. Our prisoners. There's one of the key factors in being two. Our prisoners. Our prisoners.
+[01:44:39] Brendan Cook (recording):  
+So they would actually whip people there?
+
+[01:44:41] EVP recording:  
+Our prisoners.
+
+[01:44:45] Prison director (recording):  
+There's one in the Peace Officers Museum too.
+
+[01:44:48] EVP recording:  
+Our prisoners. Our prisoners.
 
 [01:44:56] Art Bell:  
 So do you see what I'm saying? That sounds as though it's coming from a figure of authority, our prisoners, as in the warden, or maybe even another, you know, a guard or something.
@@ -1565,15 +1619,27 @@ My cup is always half full.
 Whereas Brendan is perhaps a little darker about it all in the way he views these responses. I guess the audience probably split a million different ways on them. All right, number fourteen.
 
 [01:58:27] Barbara McBeath:  
-All right, in this one, Brendan and Barry were together in an area of the prison, and they could hear Roger talking. And you're going to hear Brendan say, "Who's Roger with?" Then he was talking to somebody, and Barry answers and says he could be talking to somebody and have nobody with him. And this voice, we're uncertain for sure what it says. It almost sounds like it says Porter lose again, and then but definitely the last word is coward.
+All right, in this one, Brendan and Barry were together in an area of the prison, and they could hear Roger talking. And you're going to hear Brendan say, "Who's Roger with then? He was talking to somebody," and Barry answers and says he could be talking to somebody and have nobody with him. And this voice, we're uncertain for sure what it says. It almost sounds like it says Porter lose again, and then but definitely the last word is coward.
 
 [01:59:00] Art Bell:  
 Coward. All right. Well, let's see what we can get out of this.
 
-[01:59:03] EVP recording:  
-Who's Roger with? Who's talking to somebody? He could be talking to somebody. Nobody with. Porter lose again.
+[01:59:03] Brendan Cook (recording):  
+Who's Roger with then? He was talking to somebody.
 
-[01:59:22] Art Bell:  
+[01:59:07] Barry (recording):  
+He could be talking to somebody and have nobody with him.
+
+[01:59:11] EVP recording:  
+Porter lose again. Coward.
+
+[01:59:13] Art Bell:  
+Huh.
+
+[01:59:17] EVP recording:  
+Coward. Coward.
+
+[01:59:26] Art Bell:  
 All right. Well, clearly you can hear the word at the end, coward, and it sounds like a woman's voice. Do you all agree?
 
 [01:59:34] Barbara McBeath:  
@@ -1582,11 +1648,17 @@ Yes.
 [01:59:34] Art Bell:  
 All right. One more time. Listen, you can certainly hear coward at the end.
 
-[01:59:39] EVP recording:  
-Who's after what? Who's talking to somebody? He could be talking to somebody. Nobody will.
+[01:59:39] Brendan Cook (recording):  
+Who's Roger with then? He was talking to somebody.
 
-[01:59:46] Art Bell:  
-All twice and clearly for your consideration. All right. Again, in her voice, interesting thing. I noted a kind of a, I don't know, emotional attitude in the way she said whatever it was she said. It ended with coward, but there was emotional inflection in what she said. Agreed?
+[01:59:43] Barry (recording):  
+He could be talking to somebody and have nobody with him.
+
+[01:59:47] EVP recording:  
+Coward. Coward. Coward.
+
+[02:00:02] Art Bell:  
+Presented twice and clearly for your consideration. All right. Again, in her voice, interesting thing. I noted a kind of a, I don't know, emotional attitude in the way she said whatever it was she said. It ended with coward, but there was emotional inflection in what she said. Agreed?
 
 [02:00:24] Brendan Cook:  
 Yes.

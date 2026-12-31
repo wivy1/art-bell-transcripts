@@ -347,7 +347,7 @@ I mean, these people instead of doing the scientific thing, turning their member
 Scientific. Right. The scientific way, of course, is to listen and see if anything is there, and then screech that it ain't there.
 
 [00:25:33] Richard C. Hoagland:  
-No.
+No. I know it's hard-
 
 [00:25:34] Art Bell:  
 Now, I have one other caution. That is, you know, the person who sent me this email about the inbound asteroid, could that be correct, Richard? Could we be irradiating some incoming something or another and getting a reflection from that?
@@ -428,7 +428,13 @@ That's right.
 The implications piece lays out the fact that it could be ours, only not ours.
 
 [00:29:48] Art Bell:  
-Well, now when I asked you last week, you said "theirs", and I asked you for that specific reason. Now you're saying it might be ours with a C.
+Well, now when I asked you last week, you said "theirs", and-
+
+[00:29:53] Richard C. Hoagland:  
+Well-
+
+[00:29:54] Art Bell:  
+And I asked you for that specific reason. Now you're saying it might be ours with a C.
 
 [00:29:59] Richard C. Hoagland:  
 Well, when I say ours, I don't mean the official government. I don't mean the stuff you and I are paying for.

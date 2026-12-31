@@ -499,7 +499,7 @@ There was a day in America where we always had something out in front of us. You
 Wouldn't it be great to create a goal where people actually flourished in peace? Wouldn't that be an incredible goal?
 
 [01:20:39] Art Bell:  
-Yeah, that that would be.
+Yeah, that that would be some goal.
 
 [01:20:40] Robert Ghost Wolf:  
 I mean, it seems like somehow the human animal has lost the ability to live in peace. The only time that we feel confident that something is happening is if we're creating something under pressure, under stress, or for war. If we're a country, we try to create a war and we create a justification for why we're moving, and it shoots the blood back to industry. If there's if we're just living in peace, people don't know how to live in peace anymore. Is it?
@@ -1603,8 +1603,8 @@ Yes.
 [03:42:47] Caller 11 (John):  
 Okay. Now, my next question is: If you say, for example, in your magnetic water conditioning, if you change the properties of the minerals, won't that, in effect, change the properties in us?
 
-[03:43:01] Art Bell:  
-No, absolutely not. The minerals remain minerals. All that the magnetics do, you change the properties or even remove the minerals when you use machines and moving parts. I don't want to turn this into a commercial, but the magnetics only affect the minerals with regard to how they stick to pipes and appliances and metal and that sort of thing. They still do you the same good in your body when they get into your body.
+[03:43:00] Art Bell:  
+No. No, absolutely not. The minerals remain minerals. All that the magnetics do, you change the properties or even remove the minerals when you use machines and moving parts. I don't want to turn this into a commercial, but the magnetics only affect the minerals with regard to how they stick to pipes and appliances and metal and that sort of thing. They still do you the same good in your body when they get into your body.
 
 [03:43:28] Caller 11 (John):  
 Okay. Well, if they don't stick to say copper or iron, for our bodies are composed of copper and iron. So, won't those minerals not stick to us?
@@ -2188,6 +2188,9 @@ Hi, and I'm just too excited to finally get through. But I wanted to ask a pract
 
 [04:43:00] Art Bell:  
 Oh, that's a hard question.
+
+[04:43:02] Caller 20 (Gale):  
+Mm.
 
 [04:43:03] Robert Ghost Wolf:  
 Well, why can't you sing and dance?

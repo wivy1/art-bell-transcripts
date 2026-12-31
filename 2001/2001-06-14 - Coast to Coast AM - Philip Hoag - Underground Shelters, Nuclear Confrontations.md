@@ -197,7 +197,7 @@ You have to do it just right. You have to run it directly between the moon and t
 Yeah, but they're already saying-
 
 [00:29:09] Caller 3 (Dan):  
-You get it instability.
+Otherwise you get it unstability.
 
 [00:29:11] Art Bell:  
 Yeah, but they're already saying, sir, that if they don't do it just right, the consequence is everything dives down to a microbiological level.
@@ -2273,10 +2273,22 @@ So that's exactly where we're going. With people like Cheney and his wife on the
 I'm not necessarily against that.
 
 [02:36:09] Caller 17:  
-Well, I'm saying if it happened on the other part of other countries, I think people would be very much against that. And I think it begins to show that people like the people you have on as guests again and again and again are peddling the same scare tactics that are actually funneling our national treasure into the pockets of more countries.
+Well, I'm saying if it happened on the other part of other countries, I think people would be very much against that. And I think it begins to show that people like the people you have on as guests again and again and again are peddling the same scare tactics that are actually funneling our national treasure-
 
-[02:36:31] Art Bell:  
-Sir, sir, it's scary either way. If what you are what you're laying out is no less frightening than what he laid out.
+[02:36:29] Art Bell:  
+Sir, sir.
+
+[02:36:30] Caller 17:  
+In the pockets of these warmongers.
+
+[02:36:30] Art Bell:  
+Sir, sir, sir.
+
+[02:36:32] Caller 17:  
+Go ahead.
+
+[02:36:32] Art Bell:  
+It's scary either way. If what you are what you're laying out is no less frightening than what he laid out.
 
 [02:36:39] Caller 17:  
 Well, I think that what I'm laying out is the exactly the opposite of anything we're hearing on this media that he says is controlled. The media he's talking about, like General Electric owning NBC, is one of the biggest military contractors. They're not going to tell us this.
