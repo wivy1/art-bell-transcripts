@@ -2257,7 +2257,13 @@ That's an impossible question for me, unfortunately.
 Okay.
 
 [02:09:40] Ronald Klatz:  
-Because, again, it comes down to you know there's a million different anti-aging creams out there. Some of them are beneficial. Some of them are not, and a lot of it depends on the individual. I wish I had an easy answer for you, but I don't. Except to say that there are things that do work.
+Because, again, it comes down to you know there's a million different anti-aging creams out there. Some of them are beneficial. Some of them are not, and a lot of it depends on the individual. I wish I had an easy answer for you, but I don't.
+
+[02:09:51] Art Bell:  
+Okay.
+
+[02:09:52] Ronald Klatz:  
+Except to say that there are things that do work.
 
 [02:09:54] Art Bell:  
 All right. Hello. You're on the air with Dr. Klatz.

@@ -1487,10 +1487,13 @@ Yeah.
 Yeah.
 
 [01:27:12] Art Bell:  
-Okay, here we go. Really?
+Okay, here we go.
+
+[01:27:14] Unknown Speaker 7 (recording):  
+Really?
 
 [01:27:15] Tina Hill (recording):  
-We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
+We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:27:20] Brendan Cook (recording):  
 No.
@@ -1541,13 +1544,13 @@ Yikes!
 Yeah, it just goes back to the mystery of EVP. Why, you know, when these things take on the same, you know, the same atmosphere at the location you're recording, why don't you hear it?
 
 [01:28:18] Art Bell:  
-I mean, a scream like that would have stopped everybody cold. Here,
+I mean, a scream like that would have stopped everybody cold. Here it is once again.
 
 [01:28:22] Barbara McBeath:  
-Here it is once again.
+I agree. Be running to see-
 
-[01:28:23] Unknown Speaker 7:  
-Be running to see Roy.
+[01:28:23] Unknown Speaker 7 (recording):  
+Really?
 
 [01:28:24] Tina Hill (recording):  
 We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?

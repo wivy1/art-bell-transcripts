@@ -1315,7 +1315,13 @@ Right.
 Okay, I'm sorry. I just shouldn't have laughed, Paul. Why can't we nuke it?
 
 [02:44:09] Paul Gunter:  
-Well, I mean, we're trying to contain it. That is, you know, we've lost containment. To vaporize, you know, thousands of tons of nuclear waste, you know, is a little like killing the patient to save it.
+Well, I mean, we're trying to-
+
+[02:44:13] Art Bell:  
+To contain it.
+
+[02:44:14] Paul Gunter:  
+Contain it. That is, you know, we've lost containment. To vaporize, you know, thousands of tons of nuclear waste, you know, is a little like killing the patient to save it.
 
 [02:44:31] Caller 8 (Mike):  
 No, not really, because it's going to go on for long, long, long. This is a disaster. We've had 500 open-air atomic explosions.
