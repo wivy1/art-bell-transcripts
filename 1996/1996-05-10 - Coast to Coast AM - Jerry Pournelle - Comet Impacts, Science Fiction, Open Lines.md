@@ -491,7 +491,7 @@ All right.
 Glad to.
 
 [00:39:53] Art Bell:  
-One thing that I would like you to think about during the break.
+One thing that I would like you to think about during the break-
 
 [00:39:56] Jerry Pournelle:  
 All right.
