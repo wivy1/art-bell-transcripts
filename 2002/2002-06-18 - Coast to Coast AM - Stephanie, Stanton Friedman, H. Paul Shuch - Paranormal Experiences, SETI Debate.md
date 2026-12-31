@@ -1285,10 +1285,16 @@ People, when they use the term binary, mean two stars that are revolving around 
 Around a common center of mass.
 
 [01:11:03] Stanton Friedman:  
-Well, okay, that's true, but still, it's much more difficult to have stationary planetary orbits around that kind of a system than when you've got two separate stars that are close, Zeta One and Zeta Two, are close enough to be useful, but far enough apart to be sort of independent. So it's not too close to your in-laws.
+Well, okay, that's true, but still, it's much more difficult to have stationary planetary orbits around that kind of a system than when you've got two separate stars that are close, Zeta One and Zeta Two, are close enough to be useful, but far enough apart to be sort of independent. So it's not too close to your in-laws kind of thing.
 
 [01:11:24] Art Bell:  
-Yeah, Stan, are you you are convinced? Are you not that there's a gigantic cover-up that our government is damn well aware of? Of contact?
+Yeah, all right, Stan, are you- you are convinced, are you not, that there's a gigantic cover-up, that our government is damn well
+
+[01:11:32] Stanton Friedman:  
+Yes.
+
+[01:11:32] Art Bell:  
+Aware of, of contact, has-
 
 [01:11:34] Stanton Friedman:  
 Yeah, let me give you a specific example because it gets back to something that would appeal to Paul's people. I have twice heard completely independently, and I don't discuss what I this kind of thing in my other lecture. And the situation arises of military people being at a government facility where they've got a saucer on radar close by, sitting still, and where their radio antennas, and they don't have Arecibos all over the place either, are picking up signals, and then the military people come in, take the reel of tape. These are old stories. Leave and say it didn't happen, fellas. Forget. Even though all these people in this facility have a high-level security clearance, or they wouldn't be there. I've heard that story twice, and I'll bet there are people listening to us right now who have been in that situation and who have, on occasion, intercepted signals from alien craft within our atmosphere. Because it's not only the business of set up a beacon and hope somebody out there is listening, but how do you communicate between each other? And those are two different situations.
@@ -1665,7 +1671,7 @@ Very well.
 Well, that leads us into an important question, Stan. Do you believe in a supreme being?
 
 [01:35:04] Stanton Friedman:  
-Depends on how you define it. If you want the astronaut, the chief astronaut for the local neighborhood, I suppose I do.
+Depends on how you define it. If you want the astronaut, the chief astronaut for the local neighborhood, I suppose I do, because I don't know what that means.
 
 [01:35:12] H. Paul Shuch:  
 Okay, does that chief astronaut- is he intelligent, he or she or it? Is this an intelligence?
@@ -1908,7 +1914,13 @@ Paul?
 Although I'm not totally convinced, I'm certainly open to the possibility. Why I do not chose to do that search myself for the same reason I do not choose to try to make a killing in Wall Street.
 
 [01:54:13] Art Bell:  
-Well, it's got to be because you're more convinced. It's got to be because you're more convinced that it's baloney that they have...
+Well, it's got to be because you're more-
+
+[01:54:14] H. Paul Shuch:  
+I know what I'm good at, and I know what I'm not good at.
+
+[01:54:15] Art Bell:  
+You're more convinced. It's got to be because you're more convinced that it's baloney that they haven't-
 
 [01:54:19] H. Paul Shuch:  
 No, not necessarily. There are people like Stan who are doing the research and doing it in a credible way. I will defer to them. Stan uses the term SETI specialist. I think this is an important term and an appropriate one because we do in the sciences and in technology tends to specialize. We put our skills and energies to work in a direction where we think we can make the greatest contribution. There are a lot of people out there who are capable of doing UFO research, I salute them. I wish them well. I am one of many people capable of doing astrophysical research using radio telescopes, and I will continue to concentrate on what I know best. And I'll encourage Stan to concentrate on what he knows best, hoping that we will, of course, share our findings.

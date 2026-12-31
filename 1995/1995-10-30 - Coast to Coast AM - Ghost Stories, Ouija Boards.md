@@ -3525,13 +3525,13 @@ And when I said that, then the covers came off. I was still trying to take them 
 My dear lady, I have-I've heard a lot of I jumped under the covers story.
 
 [03:08:48] Caller 35 (Mary):  
-Well,
+Well, don't-
 
 [03:08:48] Art Bell:  
-Stories, but I have never, never, never heard I went under the covers and then tried to get out, and the covers wouldn't come off. They wouldn't.
+Stories, but I have never, never, never heard I went under the covers and then tried to get out, and the covers wouldn't come off. That's aw-
 
 [03:08:56] Caller 35 (Mary):  
-I know they just would not come off. And like I said, I still do not sleep under with my head under the covers anymore.
+They would n- I know they just would not come off. And like I said, I still do not sleep under with my head under the covers anymore.
 
 [03:09:03] Art Bell:  
 I can't say I blame you, but it's like, gee, there's nowhere to hide.

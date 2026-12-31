@@ -296,10 +296,10 @@ The reasons are the cofactors are many. I mean, I don't claim to know what drive
 It's true.
 
 [00:28:40] Jeffrey Scott Holland:  
-So, and we can get to those cofactors here in a bit.
+So, and we can get to those cofactors here in a bit, but-
 
 [00:28:46] Art Bell:  
-But anyway, your story. Continue with that.
+Anyway, your story. Continue with that.
 
 [00:28:48] Jeffrey Scott Holland:  
 Well, this man, this bearded, naked man with vines and mud all over him, tromping through. I mean, we're totally in the middle of nowhere at this point. I got there by car and then hiked several miles. How he got here, I have no idea. But his eyes seem to show like a little bit of intelligence. But I mean, he was basically out there now, this is sort of the classic. This is what sparked me to thinking about feral humans, obviously, because this person did not seem to be a person anymore, as we understand the term. But the similarities.
@@ -647,7 +647,13 @@ The Pope Lick Monster is a legend, a legendary creature in Louisville, Kentucky.
 Yeah.
 
 [00:53:49] Jeffrey Scott Holland:  
-There is a railroad trestle that runs across two very distant, tall hills. It's much like the one in the Stephen King film *Stand by Me*, with the kids daring each other to cross it, if you're familiar with that movie, it is a trestle that is so long that if a train comes along while you're halfway across it, you won't make it. There's no time to turn and run back, and many, many people have died on this railroad trestle either out of foolishness or out of a dare. And somehow, out of this, has grown a legend of a furred, sometimes goat-like, horned creature called the Pope Lick Monster. Now, by itself, that would be a pretty cute legend to kick around. Except that an entire Boy Scout troop and their Cubmaster personally witnessed this, and it began to give the story some legs. That whether it was connected to the original legend or not, coincidentally enough, here is a similar furry creature in the vicinity of the Pope Lick Trestle.
+There is a railroad trestle that runs across two very distant, tall hills. It's much like the one in the Stephen King film *Stand by Me*, with the kids daring each other to cross it, if you're familiar with that movie, it is a trestle that is so long that if a train comes along while you're halfway across it, you won't make it. There's no time to turn and run back, and many, many people have died on this railroad trestle either out of foolishness or out of a dare. And somehow, out of this, has grown a legend of a furred, sometimes goat-like, horned creature called the Pope Lick Monster. Now, by itself, that would be a pretty cute legend to kick around. Except that an entire Boy Scout troop and their Cubmaster personally witnessed this, and it began to give the story some legs.
+
+[00:55:07] Art Bell:  
+Mm.
+
+[00:55:08] Jeffrey Scott Holland:  
+That whether it was connected to the original legend or not, coincidentally enough, here is a similar furry creature in the vicinity of the Pope Lick Trestle.
 
 [00:55:22] Art Bell:  
 All right. So people have seen it and reported it.
@@ -740,9 +746,9 @@ What does that mean?
 It's a thrill ride, but it's filled with unusual people.
 
 [01:02:11] Art Bell:  
-A thrill ride. Florida sounds like an advertisement, you know, on TV for the Chamber of Commerce there, Florida. A thrill ride. Why do you say thrill ride? What makes you say that? I mean,
+A thrill ride. Florida sounds like an advertisement, you know, on TV for the Chamber of Commerce there, Florida. A thrill ride. Why do you say thrill ride? What makes you say that? I mean, is it the-
 
-[01:02:23] Jeffrey Scott Holland:  
+[01:02:24] Jeffrey Scott Holland:  
 There's little HTML sarcasm.
 
 [01:02:29] Art Bell:  
@@ -1501,13 +1507,25 @@ My lord.
 Wow.
 
 [01:40:00] Caller 11:  
-It's scary. Especially this. Another thing, I'm a handloader, and so I pay a lot of attention to different manufacturers of ammunition. And I believe it's Hornady manufactures a whole line of what they call zombie ammunition. It's even got funny looking faces on the boxes, dressed in that Kawasaki green and everything.
+It's scary. Especially this. Another thing, I'm a handloader, and so I pay a lot of attention to different manufacturers of ammunition. And I believe it's Hornady manufactures a whole line of what they call zombie ammunition. It's even got-
+
+[01:40:15] Art Bell:  
+What?
+
+[01:40:15] Caller 11:  
+Funny looking faces on the boxes,
+
+[01:40:18] Jeffrey Scott Holland:  
+What?
+
+[01:40:18] Caller 11:  
+Dressed in that Kawasaki green and everything.
 
 [01:40:21] Art Bell:  
-All of that's just a marketing thing, right?
+Oh, come on. It's just a marketing thing, right?
 
-[01:40:24] Caller 11:  
-It's been going on for a couple years now. Zombie ammunition. Who in the heck ever heard of something like that?
+[01:40:22] Caller 11:  
+They call it- It's been going on for a couple years now. Zombie ammunition. Who in the heck ever heard of something like that?
 
 [01:40:32] Jeffrey Scott Holland:  
 You sock them away just in case you need zombie-stopping ammunition, I suppose.
@@ -1678,12 +1696,12 @@ Correct.
 Okay. I you know earlier in the evening I wouldn't have given this any credence, any conversation whatsoever. But my callers throughout the last now hour at least have proven to me that a zombie apocalypse, if not possible, may even be probable, and may be underway right now.
 
 [01:45:05] Caller 12:  
-Right, it's all this mind control stuff they're doing, this MKUltra stuff, and
+Right, it's all this mind control stuff they're doing, this MKUltra stuff.
 
 [01:45:08] Art Bell:  
-You've helped out. So you,
+And you've helped out. So you-
 
-[01:45:11] Caller 12:  
+[01:45:12] Caller 12:  
 I'm telling you now. You got to listen to me.
 
 [01:45:14] Art Bell:  
@@ -1867,7 +1885,7 @@ Absolutely.
 We've been expecting zombies for some time now, and we have a food supply. Here's what I recommend to everybody: if possible, you want to have potable water, of course, because water is the first thing you're going to need, followed by some sort of dried food supply, and then of course you've got to be able to protect your residence, so you've got to have some sort of protective measure, you know, a gun, a knife, something, right? Because they'll be coming at you, not fast, but they'll be coming at you in a stride that you understand means the end if they get to you, and then of course you need transportation, some way to move about if you have to. I don't know, that's about the best I can do, but you know I'm ready sort of.
 
 [01:50:18] Caller 14:  
-Do you have any regenerative food supply like animals, livestock?
+Good. Do you have any regenerative food supply like animals, livestock?
 
 [01:50:23] Art Bell:  
 We have a garden. It doesn't regenerate as quickly as one might like, but it does. We grow our own vegetables, for example. My wife is very good at growing vegetables, and then of course there's Walmart. We depend on Walmart.
@@ -1894,13 +1912,19 @@ Ah, very good. I'm calling because I am a feral human.
 Of course you are.
 
 [01:51:18] Caller 15:  
-You said you wanted to talk to me?
+You said you wanted to talk to me? Well-
 
 [01:51:21] Art Bell:  
-Sure. Sure. Why not? You're happy to do it. You're a feral human.
+Sure. Sure. Why not? You're a fer-
+
+[01:51:24] Caller 15:  
+Happy to do it.
+
+[01:51:24] Art Bell:  
+You're a feral human.
 
 [01:51:27] Caller 15:  
-Yes, I am
+Yes, I am.
 
 [01:51:27] Art Bell:  
 For real? Because we've heard, sir, that feral humans really can't talk, and you're saying that's wrong.
@@ -1957,7 +1981,7 @@ Well, I guess it is. So, pharmaceuticals in, some pharmaceuticals out, and into 
 And here in Florida, there's a charming little tradition known as reclaimed water, in which we take sewer water, sewage water,
 
 [01:55:20] Art Bell:  
-Reclaim it. Yeah, I know.
+Yeah, and reclaim it. Yeah, I know.
 
 [01:55:22] Jeffrey Scott Holland:  
 Yeah, we crudely extract the sewage, but we have water that's left over that still have traces of it, so we are essentially spraying very minute quantities, but quantities nonetheless, of sewage everywhere that we have water sprinklers and garden hoses. So, point being, if there's pharmaceuticals in the sewage, and we're spraying sort of sewagey water on everything here,

@@ -698,13 +698,28 @@ I would answer the following, the way Einstein that question. That he said there
 That god.
 
 [01:10:21] Michio Kaku:  
-Right. I would say that most scientists I know would ascribe to the first god, the god of order, cosmic harmony. That universe is so gorgeous.
+Right. I would say that most scientists I know would ascribe to the first god, the god of order, cosmic harmony.
+
+[01:10:29] Art Bell:  
+Well.
+
+[01:10:29] Michio Kaku:  
+That universe is so gorgeous.
 
 [01:10:31] Art Bell:  
 There goes your seat.
 
+[01:10:31] Michio Kaku:  
+Not have been an accident.
+
 [01:10:32] Art Bell:  
-There goes your seat. So, even though you would have answered differently, you'd have lost the seat too.
+There goes your seat.
+
+[01:10:34] Michio Kaku:  
+However-
+
+[01:10:34] Art Bell:  
+So, even though you would have answered differently, you'd have lost the seat too.
 
 [01:10:38] Michio Kaku:  
 Perhaps, but I think it would resonate with certain politicians out there, who say to themselves, "Well, look, you know, different cultures have different mythologies, right? But what the common denominator to all these religions of the earth, right? The common denominator is that we see this magnificence, that the universe is so gorgeous. The universe is so interesting that it could not have been a sheer accident. It couldn't simply have been a random event that simply created the universe. So look at the religions of the world. Buddhism, for example, doesn't even believe in God at all. They believe in Nirvana, you know, never ending, no beginning, no end. The Muslim God, the Christian God, the common denominator between those gods is the fact that we have this beautiful universe of ours, this gorgeous universe. That when Adam and Eve were taken out of the Garden of Eden, they faced many hardships, but they realized that yes, there is a bountiful of animals and plants and rocks and stars. It's a gorgeous universe, and that cannot have been simply a sheer accident.
@@ -734,10 +749,10 @@ And this then would be a test, I presume, for a type zero to a type one. In othe
 I think you hit a very important point, and that is the danger point in the transition from zero to one, one to two, two to three. The dangerous point is between zero to one. That, by far, is the weakest link in the whole chain between zero to one, because in a type zero civilization, not only do we have all the savagery of our ancient past still with us, you know the ancient sectarian, religious, racial, fundamentalist feuds and blood feuds that go on between different tribes on the earth. We also have this war with germs. We have this war against pollution. We have this drive to halt the proliferation of nuclear weapons to unstable parts of the earth. It's a very dangerous transition between zero to one. And personally, again, this is just my personal thinking. I think our galaxy is probably full of many type zero civilizations that are primitive, just like us. However, most of them never make it.
 
 [01:14:30] Art Bell:  
-Well, that's what
+Well, that's what I-
 
 [01:14:31] Michio Kaku:  
-I never make it to type one.
+Most of them never make it to type one.
 
 [01:14:32] Art Bell:  
 Right. I wanted to ask you again because it bears a lot of thought. We are a type zero. What are our best calculated odds of becoming a type one?
@@ -1316,7 +1331,7 @@ But why is it so? It's very strongly polarized, and it's pretty much unexplainab
 I would have to go through the mathematics, and unfortunately, well, let me explain this. Light, as it goes, let's say, past you, is polarized in all directions. It spins up, down, left, right, and it can be in any polarization state. When it just vibrates up and down, up and down, not sideways, but up and down, it's called polarized light. Now, when unpolarized light hits an object like a mirror, for example, and it reflects, it turns out that the degree of reflection depends on your angle of polarization. So up and down reflects maybe a little bit better than sideways. That's why the reflected light is going to be more polarized than the incoming light.
 
 [02:21:14] Caller 3:  
-Right, but because the surface of the moon, there's no, you know, flat plane on our surfaces or nearly flat.
+Right, but because the surface of the moon, there's no, you know, flat planar surfaces or nearly flat planar surfaces.
 
 [02:21:21] Michio Kaku:  
 I would have to look at that. I really don't know about the degree of polarization. I'll have to look up the degree of polarization of the moon because the moon's surface, as you pointed out, is rather irregular. However, you know, looking at a distance of, you know, a quarter of a million miles, the distance from the Earth to the Moon, on that scale, the moon's surface is relatively smooth on a scale of a quarter of a million miles.
@@ -1355,7 +1370,13 @@ Glad to be on.
 I'm going to just go right to the phones because if I don't, I won't get there. First-time caller line. You're on the air with Professor Kaku. Hi.
 
 [02:26:07] Caller 4:  
-Hello, Mr. Bell. Hello, Dr. Kaku. Yes. In Chapter 5 of your book, it's called Beyond Silicon. You started off with a quote from George Harrison: "All things must pass," and it seems kind of appropriate. I'm wondering if, with all this artificial intelligence, and you talk about the ultimate computer, the quantum computer, are we effectively making the human species obsolete? Are we creating the you know the computer as machine that's going to surpass us and be the you know Darwinian survival of the fittest?
+Hello, Mr. Bell. Hello, Dr. Kaku.
+
+[02:26:09] Michio Kaku:  
+Yes.
+
+[02:26:11] Caller 4:  
+In Chapter 5 of your book, it's called Beyond Silicon. You started off with a quote from George Harrison: "All things must pass," and it seems kind of appropriate. I'm wondering if, with all this artificial intelligence, and you talk about the ultimate computer, the quantum computer, are we effectively making the human species obsolete? Are we creating the you know the computer as machine that's going to surpass us and be the you know Darwinian survival of the fittest?
 
 [02:26:42] Michio Kaku:  
 Well, I raise that question because even though today, looking at the power of robots, we laugh because robots today have the power of an insect; they can barely recognize objects around them. However, though, on the time frame that I mentioned in chapter 5, on the time frame of 30, 40, 50 years, we are talking about machines that will be faster than humans and faster than the working of the human brain. The brain processing information at about 100 to 1,000 teraflops, trillion floating point operations per second, will be surpassed inevitably by next generations of computers. My personal point of view is that we should have one hand firmly on the plug, so that we can unplug these machines if they start to get too uppity. Now, in the short term, it means tremendous bonuses for humans because computers can do calculations that would make life easier for us. Wire up the whole planet with an internet, make computer chips scattered into our environment to make life easier, we will simply talk to computers. They'll talk back to us. However, the downside is that yes, on that time frame, now by mid-century, computers will begin to rival the intelligence of the human brain, and we're going to have to put safeguards on them. We definitely will have to put things like Asimov's three laws of robotics into the machines because they may develop a will of their own.
@@ -1460,10 +1481,10 @@ Poof.
 If these sunspot cycles are related to that, they would occur much more frequently than 65 million years. Okay, it would take place on the scale of hundreds or thousands of years, and yet 65 million years ago there was a catastrophic event that wiped out all the dinosaurs, and we do have this meteor crater in the Yucatan near Cancun.
 
 [02:36:59] Art Bell:  
-We do
+We do.
 
 [02:36:59] Michio Kaku:  
-In the Yucatan that's 180 miles in diameter is the largest impact crater in 1 billion years, the biggest meteor to hit the Earth in the last billion years, and that crater alone would have been caused by an object sufficient to cause enormous storms and, of course, the blanketing of the sun's rays to create a darkening of the Earth, firestorms throughout most of North America. By the way, we even know the angle at which the comet or meteor hit the Yucatan. It came from the south because the debris went north over North America, and a lot of charred carbon is found in North America. So we think that the meteor came from the south, hit the Yucatan, and sprayed the Tyrannosaurus Rex with fire, basically. And so it was probably fire from the meteors that knocked out the T. Rex.
+In the Yucatan that's 180 miles in diameter. It's the largest impact crater in 1 billion years, the biggest meteor to hit the Earth in the last billion years, and that crater alone would have been caused by an object sufficient to cause enormous storms and, of course, the blanketing of the sun's rays to create a darkening of the Earth, firestorms throughout most of North America. By the way, we even know the angle at which the comet or meteor hit the Yucatan. It came from the south because the debris went north over North America, and a lot of charred carbon is found in North America. So we think that the meteor came from the south, hit the Yucatan, and sprayed the Tyrannosaurus Rex with fire, basically. And so it was probably fire from the meteors that knocked out the T. Rex.
 
 [02:37:54] Art Bell:  
 So you're quite satisfied that the K-T event accounts for the demise of our larger-
@@ -1670,7 +1691,7 @@ Yeah. So I agree.
 Otherwise, there's 185 Hitlers running around.
 
 [02:53:01] Art Bell:  
-Well, rest easy. Then we're well on our way, is what I would say. We have gone from, of course, economies lead political change, and if you look at the way our economies have developed, we have gone from trading with the guy next door to towns trading with each other, counties, cities, states, regions, and now nations. The progression is obvious and well documented, and political change will follow close behind. Would you agree, Doctor?
+Uh-huh. Well, rest easy. Then we're well on our way, is what I would say. We have gone from, of course, economies lead political change, and if you look at the way our economies have developed, we have gone from trading with the guy next door to towns trading with each other, counties, cities, states, regions, and now nations. The progression is obvious and well documented, and political change will follow close behind. Would you agree, Doctor?
 
 [02:53:35] Michio Kaku:  
 Yes, and I think the emergence of the European Union is an example of how nations will put aside historic animosities that go back 10,000 years, back to the last ice age, in fact, because they realize their economic survival depends upon grouping together with the euro currency and stuff. So I think that. Well, I'm not sure what governmental form it's going to take. All I'm saying is that you can see the beginnings of a planetary civilization on the Earth, whether it's one world or many worlds, who knows? But we can see the beginnings of a planetary culture, planetary internet, planetary communication systems, planetary trading blocs, and I think that's where the Earth is inevitably going to go simply by looking at the laws of physics.
@@ -1721,13 +1742,25 @@ Good morning. This is Dan in Virginia.
 Hi, Dan.
 
 [02:58:35] Caller 7 (Dan):  
-Fantastic show. Thank you. I have a couple questions. One has to do with the magnetic field.
+Fantastic show.
+
+[02:58:37] Art Bell:  
+Thank you.
+
+[02:58:38] Caller 7 (Dan):  
+I have a couple questions. One has to do with the magnetic field.
 
 [02:58:42] Michio Kaku:  
 Sure.
 
 [02:58:43] Caller 7 (Dan):  
-My sense is that the magnetic field is that field which holds our physical structure together, and there's indications from different people that this magnetic field is dissipating. So to me, that would indicate that our physicality is slowly dissolving. Huh. And as that's happening, our frequency, our vibrational frequency, is also going up, and that we're moving into a higher dimension, as you refer to, you know, the tenth dimension and so forth. As you go up in the frequencies, you move into the higher dimensions, and you also move into higher consciousness.
+My sense is that the magnetic field is that field which holds our physical structure together, and there's indications from different people that this magnetic field is dissipating. So to me, that would indicate that our physicality is slowly dissolving.
+
+[02:59:03] Art Bell:  
+Huh.
+
+[02:59:04] Caller 7 (Dan):  
+And as that's happening, our frequency, our vibrational frequency, is also going up, and that we're moving into a higher dimension, as you refer to, you know, the tenth dimension and so forth. As you go up in the frequencies, you move into the higher dimensions, and you also move into higher consciousness.
 
 [02:59:27] Art Bell:  
 Is there, doctor, any reason to believe that our magnetic field is lessening in strength?

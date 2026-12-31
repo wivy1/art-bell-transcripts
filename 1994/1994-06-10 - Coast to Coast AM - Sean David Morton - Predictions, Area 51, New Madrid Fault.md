@@ -900,7 +900,13 @@ Oh, it's in. Okay, I know what you're talking about. It's Mill Valley. It's righ
 Same here.
 
 [01:18:36] Sean David Morton:  
-The San Andreas Fault actually runs right down through Mill Valley. One of the things that I discovered when I was doing my predictions on the Northridge fault, was that last spring I felt that the Southern California quake, and I'd been predicting this since last April, that to look for a quake that would occur between December 25th and January 7th, I missed the Northridge quake by 10 days, but I got the exact epicenter of it because I felt that there was going to be some kind of artificially induced quake in the Southern California region. And here's what's very, very interesting is that I began to study about what we call ELF transmitting stations, and there were a number of military experiments where the military got together with the United States Geological Survey, and I know this is going to sound nuts, but it's been in all the papers here in California. The US Geological Survey and the military had buried a string of bombs from Seal Beach in Southern California all the way up to the China Lake Naval Weapons Test Center, and then down to the Twenty Nine Palms Marine Corps Base. And last October, they were going to ignite these bombs.
+The San Andreas Fault actually runs right down through Mill Valley.
+
+[01:18:41] Caller 2 (Sean):  
+Uh-huh.
+
+[01:18:42] Sean David Morton:  
+One of the things that I discovered when I was doing my predictions on the Northridge fault, was that last spring I felt that the Southern California quake, and I'd been predicting this since last April, that to look for a quake that would occur between December 25th and January 7th, I missed the Northridge quake by 10 days, but I got the exact epicenter of it because I felt that there was going to be some kind of artificially induced quake in the Southern California region. And here's what's very, very interesting is that I began to study about what we call ELF transmitting stations, and there were a number of military experiments where the military got together with the United States Geological Survey, and I know this is going to sound nuts, but it's been in all the papers here in California. The US Geological Survey and the military had buried a string of bombs from Seal Beach in Southern California all the way up to the China Lake Naval Weapons Test Center, and then down to the Twenty Nine Palms Marine Corps Base. And last October, they were going to ignite these bombs.
 
 [01:19:43] Art Bell:  
 I heard about that, Sean.
@@ -1355,7 +1361,13 @@ Well, it's a lot of work, actually. I mean, remember when I got there, I was ver
 
 There were of course classes every day. Meditation was very, very strict. There were very specific things that we needed to learn about. The monastery was actually pretty well funded by Tangba, which was the city the little town at the bottom of the hill.
 
-The monks themselves have a magnificent sense of humor. It was actually kind of a scary situation too, because there was a lot of there were a lot of I guess what you would call Tibetan warriors that were using that valley to actually smuggle arms Tibet. I've never actually been to Tibet. I was in Nepal. I was right on the border. But the monks themselves have a wonderful sense of humor.
+The monks themselves have a magnificent sense of humor. It was actually kind of a scary situation too, because there was a lot of there were a lot of I guess what you would call Tibetan warriors that were using that valley to actually smuggle arms into-
+
+[01:53:14] Art Bell:  
+Mm.
+
+[01:53:15] Sean David Morton:  
+Into Tibet. I've never actually been to Tibet. I was in Nepal. I was right on the border. But the monks themselves have a wonderful sense of humor.
 
 We there's a sign over the monastery that says ten thousand monks, ten thousand religions, where it has a lot to do with your own personal development through a very very rigid aspect of meditation, learning things like astral travel, learning about not only past lives but future lives, understanding how the planet itself works. But it's rigorous. But it was one of the most amazing times of my life. One of the most frightening and yet one of the most enlightening.
 
@@ -1579,13 +1591,13 @@ Yes, about a week ago. But see, they don't say too much in the national media ab
 Well, I should have. I get the U.S. Geological Survey reports every week. Let me. If that in fact happened, then you've got. Oh boy,
 
 [02:02:49] Caller 8 (Al):  
-David Copperfield. Do you know anything about this man that flies and flies with people outside of a studio? Now I know he's a magician, but do you think he might have an affiliation with an alien intelligence?
+David Copperfield. Do you know anything about this man that flies and flies with people outside of a studio? Now I know he's a magician, but do you think he might have an affiliation with an alien intelligence? I'm serious.
 
 [02:03:01] Art Bell:  
-Caller, thank you.
+All right, caller, thank you. Well, all right.
 
 [02:03:03] Sean David Morton:  
-Well, all right. I have no idea, Alf. I don't know. He's
+I have no idea, Al. I don't know. He's-
 
 [02:03:05] Art Bell:  
 You don't think David Copperfield's tied in with the aliens?
@@ -1594,7 +1606,13 @@ You don't think David Copperfield's tied in with the aliens?
 I have no idea.
 
 [02:03:10] Art Bell:  
-I think he'd probably appreciate the consideration anyway. Hello there, on the toll-free line, you're on the air with Sean Morton. Hello.
+I think he'd probably appreciate the consideration anyway. Hello there.
+
+[02:03:12] Sean David Morton:  
+Yeah.
+
+[02:03:13] Art Bell:  
+On the toll-free line, you're on the air with Sean Morton. Hello.
 
 [02:03:16] Caller 9 (Paul):  
 Yeah. Good morning. This is Paul in Fort Bragg.
@@ -1878,6 +1896,9 @@ Hi. Who's this?
 This is Mike in Seattle. KVI.
 
 [02:17:43] Sean David Morton:  
+Hi, Mike.
+
+[02:17:43] Art Bell:  
 Yes, Mike.
 
 [02:17:44] Caller 13 (Mike):  
@@ -2581,8 +2602,11 @@ All right, that's a good answer. On the wild card line, you're on the air with S
 [03:01:51] Caller 24 (Brian):  
 Hi. I missed a lot of your a lot of the show tonight. Great show. This is Brian from Albuquerque, and I was wondering about the those seven cities where he said they were going to have martial law declared, gun sweeps, and all.
 
-[03:02:03] Sean David Morton:  
-Yes. Los Angeles, Miami, Detroit, Philadelphia, Chicago, New York, and Washington D.C.
+[03:02:03] Art Bell:  
+Yes.
+
+[03:02:04] Sean David Morton:  
+Los Angeles, Miami, Detroit, Philadelphia, Chicago, New York, and Washington D.C.
 
 [03:02:15] Caller 24 (Brian):  
 And what about the rest of the country? What's going to be going on with the rest of us?

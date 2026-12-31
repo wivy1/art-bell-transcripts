@@ -132,7 +132,7 @@ Boiling pits of sewage.
 At `yahoo.com`.
 
 [00:13:52] J.C. Webster III:  
-That's -
+That's a fact.
 
 [00:13:52] Art Bell:  
 Is that a real address? Are you putting us on?
@@ -894,16 +894,13 @@ I don't think. Oh, J.C. I think you need to get your head checked out.
 I think you're Canadian.
 
 [00:29:42] Caller 4 (Jason):  
-Mr. Art Bell is a very wonderful man. I love cats.
+Mr. Art Bell is a very wonderful man.
 
 [00:29:43] J.C. Webster III:  
-A damn thing.
+I don't have to do a damn thing you say.
 
-[00:29:45] Art Bell:  
-You like?
-
-[00:29:45] Caller 4 (Jason):  
-I love cats. And -
+[00:29:44] Caller 4 (Jason):  
+Loves cats. I love cats. And -
 
 [00:29:47] J.C. Webster III:  
 Yeah, I bet you do.
@@ -917,8 +914,8 @@ I bet you do.
 [00:29:50] Caller 4 (Jason):  
 I do. They're a - wonderful, wonderful creatures.
 
-[00:29:53] J.C. Webster III:  
-You degenerate Canadian. I don't like degenerate Canadians.
+[00:29:51] J.C. Webster III:  
+I bet you do. You degenerate Canadian. I don't like degenerate Canadians.
 
 [00:29:59] Caller 4 (Jason):  
 Anyway, I just wanted to call and say that J.C. there, you know, God doesn't come to those who are uninvited. If you seek Him, He will come to you.
@@ -1582,14 +1579,26 @@ What an ideal environment.
 [00:54:32] Art Bell:  
 I suppose.
 
-[00:54:33] Art Bell:  
-And other possibilities would be.
+[00:54:33] Charles Shults III:  
+And other possibilities would be on land where they graze cat-
 
 [00:54:36] Art Bell:  
-Wouldn't it turn? Wouldn't it turn the landfill into J.C.'s steaming pit of sewage? Actually, heating it up or something.
+Wouldn't it turn? Wouldn't it turn the landfill into J.C.'s steaming pit of sewage?
 
-[00:54:45] Charles Shults III:  
-That's a funny thought, but actually it wouldn't. Remember, the receiving antenna for this thing would operate in the same way that the shield in the door of your microwave oven does. The signal can't get through it; it's absorbed.
+[00:54:43] Charles Shults III:  
+Actually-
+
+[00:54:43] Art Bell:  
+Heating it up or something?
+
+[00:54:44] Charles Shults III:  
+Actually, that's a funny thought, but actually it wouldn't. Remember, the receiving antenna for this thing would operate in the same way that the shield in the door of your microwave oven does.
+
+[00:54:53] Art Bell:  
+Uh-huh.
+
+[00:54:53] Charles Shults III:  
+The signal can't get through it; it's absorbed.
 
 [00:54:56] Art Bell:  
 So it would not affect.

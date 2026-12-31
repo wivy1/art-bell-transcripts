@@ -383,10 +383,10 @@ I'd like my two cats to get along. They hate each other's- Well, that's not true
 Oh no.
 
 [00:36:06] Art Bell:  
-Oh yes. And
+Oh yes.
 
-[00:36:10] Caller 5 (Tracy):  
-About that van they found up in Michigan, I seen that this morning on TV also.
+[00:36:09] Caller 5 (Tracy):  
+And about that van they found up in Michigan, I seen that this morning on TV also.
 
 [00:36:15] Art Bell:  
 Now, what would a bunch of guys with a whole bunch of dynamite be out to do?
@@ -1702,7 +1702,19 @@ Well, how many women were there? You know,
 Bunch.
 
 [01:33:38] Caller 23:  
-But I'm- you know, it cracks me up that these guys want to see her fail so bad. They're so afraid of losing some of their precious masculinity, you know, to see a woman do something that they can do- that's hard for them.
+But I'm- you know, it cracks me up that these guys want to see her fail so bad. They're so afraid of losing some of their precious masculinity, you know, to see a woman-
+
+[01:33:51] Art Bell:  
+Now I see why-
+
+[01:33:51] Caller 23:  
+Do something that they can do-
+
+[01:33:53] Art Bell:  
+Now-
+
+[01:33:53] Caller 23:  
+That's hard for them.
 
 [01:33:53] Art Bell:  
 Yeah, see, now I see why you answered my dynamite question the way you did.
@@ -2620,10 +2632,10 @@ Yes, you do. Click.
 Yeah, I'm a first-time caller from Seattle.
 
 [02:17:13] Art Bell:  
-Seattle, yes.
+Seattle, yes, sir. KOMO.
 
-[02:17:14] Caller 36:  
-Sir, Coma. Yeah, XKVI. Quarter stick of dynamite. We buy dynamite out here... Well, good fireworks from Indian reservations, and M2000s is what we usually get. We call a quarter stick of dynamite.
+[02:17:15] Caller 36:  
+Yeah, ex-KVI. Quarter stick of dynamite. We buy dynamite out here... Well, good fireworks from Indian reservations, and M2000s is what we usually get. We call a quarter stick of dynamite.
 
 [02:17:33] Art Bell:  
 You can get an M2000? You buy that up there?
@@ -2920,10 +2932,10 @@ Tuscaloosa.
 Yes.
 
 [02:26:50] Art Bell:  
-Good. And
+Good.
 
 [02:26:51] Caller 39 (Joanne):  
-I'm Joanne.
+And I'm Joanne.
 
 [02:26:53] Art Bell:  
 Well, welcome.
@@ -2959,10 +2971,10 @@ And it's- it's not- it's- I, I don't like it.
 I don't either. If she- if one of the guys asked to not have the haircut, I don't think they would be able to get away with it.
 
 [02:28:01] Art Bell:  
-No, no, no, no, no, no, no. When I went into the Air Force, it wasn't called. It wasn't a haircut. What they did is they took a thing and went. "Next." Well, anyway,
+No, no, no, no, no, no, no. When I went into the Air Force, it wasn't called. It wasn't a haircut. What they did is they took a thing and went, "Zzz, zzz, zzz. Next!"
 
-[02:28:19] Caller 39 (Joanne):  
-I just wanted to call and tell you I enjoyed the show.
+[02:28:18] Caller 39 (Joanne):  
+Well, anyway, I just wanted to call and tell you I enjoyed the show.
 
 [02:28:21] Art Bell:  
 Thank you.
@@ -3365,7 +3377,10 @@ Yeah, because you'll think you sound terrible.
 Oh, well, I'm well aware of that. That's why you have the job where you get paid for this.
 
 [02:43:01] Art Bell:  
-That's right. I don't listen to my own voice. I don't listen to my own show. I don't do it. I can't handle it. Thank you very much for the call. For some reason, listening to my own voice kills me. And if you doubt that I'm- try it. Go ahead, do what he said. Call me up, and record your call and listen back to it. You'll be sorry. Line, you're on the air. Hi.
+That's right. I don't listen to my own voice. I don't listen to my own show. I don't do it. I can't handle it. Thank you very much for the call. For some reason, listening to my own voice kills me. And if you doubt that I'm- try it. Go ahead, do what he said. Call me up, and record your call and listen back to it. You'll be sorry.
+
+[02:43:33] Art Bell:  
+Wildcard line, you're on the air. Hi.
 
 [02:43:35] Caller 45:  
 Hi, Art. Out here in your 200th station, KMPC.

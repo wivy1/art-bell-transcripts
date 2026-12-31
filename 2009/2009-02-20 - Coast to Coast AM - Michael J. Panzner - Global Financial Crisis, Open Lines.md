@@ -1062,7 +1062,7 @@ Yeah, I appreciate the answer. Yeah, I was kind of concerned about this myself b
 Well, I mean, look, my background is in markets. I'm a trader. I think that there's a risk here that gold's a little overheated in the short run. That there is pressures that we could see liquidations. You know, if the commercial banks get into some serious trouble, you may find that you know some speculators also get into trouble, and that sort of hurts the ability of those people to hold things, and maybe they're forced sellers. So I could see a scenario where we could see the price come under pressure in the short run, but you know, longer term, I think it was the number you said suggested was $6,500. Well, you know, that could just be a midway stopping point if you really get a complete breakdown. And look, this is a realistic possibility that this protectionism and currency devaluations. You know, if the people devalue the dollar further, then other countries say, "you know, we're losing out, so we're going to devalue our currency," and all of a sudden, all the paper currencies around the world, people are saying, "you know, this is I don't want to hold any of this stuff," so you're going to have a lot of people crowding into the same trade, and that could you know, the sky's the limit in theory.
 
 [02:28:39] Art Bell:  
-Mike in Birmingham, Alabama. Good morning. You're on with Michael Panzner.
+Oh boy. Mike in Birmingham, Alabama. Good morning. You're on with Michael Panzner.
 
 [02:28:45] Caller 13 (Mike):  
 How you doing, Art? It's good to hear your voice again. You're like a family member that you only get to talk to every once in a while. It's good to hear you.

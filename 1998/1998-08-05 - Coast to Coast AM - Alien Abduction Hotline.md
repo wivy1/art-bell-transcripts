@@ -439,10 +439,10 @@ My hand.
 And what was found?
 
 [00:39:46] Caller 3 (Woody):  
-It was a blue piece of plastic. I was located by two people from what they said from Andrews Air Force Base.
+It was a blue piece of plastic. I was located by two people from what they said from Andrews Air Force Base. And then-
 
 [00:40:04] Art Bell:  
-And then. Now, now, now, wait a minute! You're telling me two guys? Was it guys?
+Now, now, now, wait a minute! You're telling me two guys? Was it guys?
 
 [00:40:10] Caller 3 (Woody):  
 Yeah.
@@ -454,7 +454,7 @@ From Andrews Air Force Base came to you, and I look. I'm coming up on a break he
 Yeah.
 
 [00:40:22] Art Bell:  
-Okay, it's R. Nichols. So you just hang in there. I've got to hear the rest of this. Ah, the first story with military involvement. Now, why would anybody from Andrews know about his abduction, unless there was some sort of agreement between the military and whoever they are? Well, I can tell this is going to be quite a night. I'm Art Bell, and this, of course, is Coast to Coast AM.
+Okay, it's our nickel, so you just hang in there. I've got to hear the rest of this. Ah, the first story with military involvement. Now, why would anybody from Andrews know about his abduction, unless there was some sort of agreement between the military and whoever they are? Well, I can tell this is going to be quite a night. I'm Art Bell, and this, of course, is Coast to Coast AM.
 
 [00:42:39] Unknown Speaker 2 (recording):  
 Top stories now from KOMO News Talk 1000, K-O-M-O, Seattle's news, traffic, and weather station.
@@ -1327,13 +1327,7 @@ Well, basically, I was given clearance to two files, and I was interviewing peop
 And you left the Air Force. And did they tell you anything when you left? Keep your mouth shut, or else that kind of deal?
 
 [01:38:45] Caller 11:  
-Yes, they did.
-
-[01:38:46] Art Bell:  
-But
-
-[01:38:48] Caller 11:  
-There were other things. I had a an experience with.
+Yes, they did, but there were other things. I had an experience with-
 
 [01:38:51] Art Bell:  
 Listen, I've got a break coming up. Can you afford to hold on?
@@ -1465,7 +1459,13 @@ Yes. Not like the Amulet thing, but it just wasn't that. As I was saying earlier
 Can you tell us where you were based?
 
 [01:52:09] Caller 11:  
-I can't say that because that would lead too much. All right, I can tell you the underground base.
+I can't say that because that would lead too much-
+
+[01:52:12] Art Bell:  
+All right, I-
+
+[01:52:12] Caller 11:  
+But I can tell you the underground base.
 
 [01:52:15] Art Bell:  
 All right,
@@ -1486,10 +1486,10 @@ Oh yes.
 Yeah.
 
 [01:52:29] Art Bell:  
-And
+And so-
 
 [01:52:29] Caller 11:  
-Interesting enough, Patton's troops. There's a book out. I can't remember, but they saw a lot of things when they were out there training. It's an old days. It was back a long time.
+Interestingly enough, Patton's troops. There's a book out. I can't remember, but they saw a lot of things when they were out there training. It's an old base. Goes back a long time.
 
 [01:52:41] Art Bell:  
 Now, have you squared all of this with your conscience?
@@ -1909,7 +1909,13 @@ Listening to KOMO here on AMF or AM radio.
 Yeah, they really do go into Canada.
 
 [02:19:34] Caller 18:  
-Yeah, the signals was happening here. One of the things I want to share with you and your listeners.
+Yeah, the signals was happening here.
+
+[02:19:37] Art Bell:  
+Mm-hmm.
+
+[02:19:38] Caller 18:  
+One of the things I want to share with you and your listeners.
 
 [02:19:40] Art Bell:  
 I wonder if the Canadian government could stop KOMO's signal from coming into Canada if they would.

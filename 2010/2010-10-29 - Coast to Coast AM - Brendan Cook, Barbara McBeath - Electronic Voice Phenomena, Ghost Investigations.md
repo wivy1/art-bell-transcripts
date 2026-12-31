@@ -2145,7 +2145,7 @@ If it's okay, you know the individual who was talking about needing all the phys
 Okay. Oh, your reaction, folks.
 
 [02:32:38] Brendan Cook:  
-Well, no, I mean it's certainly true. I mean, what she's saying makes sense, and that's really, I guess, the only way I could look at it is it's either some kind of a telepathy thing on the ghost part, or you know, as we mentioned before, it's they're somehow manipulating the mic. What she did say that really made sense was not hearing them when the mic isn't plugged in and they're not speaking because they think they need a mic to speak. That really makes sense to me, and it also goes to the fact that you know these are people that have lived and died because in life they wouldn't know that you had to have a mic plugged in to speak. So in death, they're going to think the same thing.
+Well, no, I mean it's certainly true. I mean, what she's saying makes sense, and that's really, I guess, the only way I could look at it is it's either some kind of a telepathy thing on the ghost part, or you know, as we mentioned before, it's they're somehow manipulating the mic. What she did say that really made sense was not hearing them when the mic isn't plugged in and they're not speaking because they think they need a mic to speak. That really makes sense to me, and it also goes to the fact that you know these are people that have lived and died because in life they would have known that you had to have a mic plugged in to speak. So in death, they're going to think the same thing.
 
 [02:33:22] Barbara McBeath:  
 Another thing too is it's just one aspect of the ghost phenomena, ghost activity and phenomena defies your logic in so many different aspects of how they reveal themselves, and EVP is just one of them.

@@ -455,7 +455,13 @@ Well, they come in an assortment. I mean, it's like I think the same question if
 Well, all right. My question is, would you think that you are seeing different species, varieties of the same species?
 
 [00:29:55] Michelle LaVigne:  
-The same species, different, maybe different sides of the same species. I've seen also to call them grays is really not the best thing either because though the ones that I usually see are sort of an ashen, paler type to them, like sort of a grayish color, I have seen them that have been sort of blue, have sort of a bluish hue to their skin, yellow hue. I've had people tell me about golden colored ones, about even about ones that seem sort of red colored, and someone even told me about bright purple ones. And but this is one of the things I address in my book. You know, just because I am calling them grays, if someone else was having an encounter seeing them primarily as tan, it doesn't mean that they are different.
+The same species, different, maybe different sides of the same species. I've seen also to call them grays is really not the best thing either because though the ones that I usually see are sort of an ashen pallor type to them, like sort of a grayish color, I have seen them that have been sort of blue, have sort of a bluish hue to their skin, yellow hue. I've had people tell me about golden colored ones, about-
+
+[00:30:22] Art Bell:  
+Huh.
+
+[00:30:22] Michelle LaVigne:  
+Even about ones that seem sort of red colored, and someone even told me about bright purple ones. And but this is one of the things I address in my book. You know, just because I am calling them grays, if someone else was having an encounter seeing them primarily as tan, it doesn't mean that they are different.
 
 [00:30:42] Art Bell:  
 Well, the way things go these days, they'd probably want to be known as Pleiadian Grays.
@@ -1283,7 +1289,7 @@ Have you ever met and talked to these people?
 Yeah, actually, this is the really neat part that you don't see in the media either. It's amazing how many people you you this happens to, and it's not just me. There's a lot of people that this is happening to, particularly at things like UFO conventions or whatever, where people tend to congregate who are into this subject. They bump into people and they recognize them. Once often they might not recognize how come they recognize them until later, but a regular on a regular basis, people do bump into people who they recognize, and they know where they recognize them from. They remember events, they can talk about this. And this is something that you're not going to see very much on TV. As a matter of fact, I had something recently happen to me just last week, where a person who lives in Michigan and I'm in New Hampshire, who I know through mail, I had an event. I came home from an event, and I had a very conscious memory of talking to this person there, and we talked about a relatively silly subject. It was something that would stick out in your mind, but it's not something that you would normally talk to someone about.
 
 [01:20:08] Art Bell:  
-Michelle, and call her. Hold on. You know, that is so interesting because it seems to me that's the road to proof. In other words, if people in disparate places who have not known each other in any other way are able to separately corroborate a conversation. You're approaching some pretty significant proof. It seems to me.
+Michelle and caller, hold on. You know, that is so interesting because it seems to me that's the road to proof. In other words, if people in disparate places who have not known each other in any other way are able to separately corroborate a conversation. You're approaching some pretty significant proof. It seems to me.
 
 [01:20:31] Michelle LaVigne:  
 It's outstanding. It really is. Because generally in the past, if one person has had a memory of an event and they remember seeing another event, maybe that other person doesn't really have a memory of it. But what we're seeing more and more recently, and I don't know if it's that people are or that the ETs are allowing people to have more control, or that people are learning to control this more, or maybe people are reading the book and they're starting to understand. Plug plug. No, but seriously.

@@ -1871,7 +1871,13 @@ To talk with Art Bell, call the wildcard line at area code 775-727-1295. The fir
 There is no doubt about it. We're getting a sudden swarm of UFOs, a real swarm, whatever you want to call it, a bevy, a swarm, an invasion. I don't know, whatever you want to call it. We're getting an awful lot of it all at once. And so I guess you've got to wonder, and you're entitled to wonder, whether this means we're headed towards some sort of, I don't know, final conclusion, some climax to all of this. Could it be coming? We'll ask. As a man who has been researching this for many years now, David, I do want to ask you this. I mean, we are in whatever you want to call it right now. You know, the times are hot. I mean, I get calls from Whitley, from everybody else who watches the number of events going on and the magnitude of the events going on. Everybody's saying it. You know, we're having a major ongoing event right now. Do you think? Do you think all this is headed towards some sort of resolution, climax, understanding-whatever of what it is that's been happening to us all these years-are we about to get there?
 
 [01:51:08] David B. Sereda:  
-It really seems like that. In fact, I've been telling all my friends that. I mean, you have the Mexico March 5th. You have the Venice UFOs, which I'm personally involved with, which were just May 2nd, and another one on the 26th in Venice. There were two sightings by Patrick Euskirch, who has clear video footage of a metallic disc, and you can see the same wave distortion-the pulsating waves that you see in the NASA UFOs, which I think is the secret to their propulsion systems. And you have the ones up in Sonora, which I'm about to personally go up and investigate.
+It really seems like that. In fact, I've been telling all my friends that. I mean, you have the Mexico March 5th. You have the Venice UFOs, which I'm personally involved with, which were just May 2nd, and another one on the 26th in Venice. There were two sightings by Patrick Uskert, who has clear video footage of a metallic disc, and you can see the same wave distortion-the pulsating waves that you see in the NASA UFOs, which I think is the secret to their propulsion systems.
+
+[01:51:36] Art Bell:  
+Mm-hmm.
+
+[01:51:36] David B. Sereda:  
+And you have the ones up in Sonora, which I'm about to personally go up and investigate.
 
 [01:51:41] Art Bell:  
 Well, tell me a little about Venice.

@@ -103,19 +103,37 @@ When we are told that one of our major assets, as in an aircraft carrier or a la
 Yeah, but you have no proof that Iraq had anything to do with that.
 
 [00:27:37] Art Bell:  
-Well, actually, you're quite right. I don't know that we do have that proof. If we and we might, I mean, it might be true, but they have not presented it. Well, let's see it.
+Well, actually, you're quite right. I don't know that we do have that proof. If we and we might, I mean, it might be true, but they have not presented it to us yet.
 
-[00:27:45] Caller 2:  
-You know, you just can't say, you know, we think or we know he has weapons. You got to be able to prove it.
+[00:27:44] Caller 2:  
+Well, let's see it. You know, you just can't say, you know, we think or we know he has weapons. You got to be able to prove it.
 
 [00:27:50] Art Bell:  
 Yeah.
 
 [00:27:51] Caller 2:  
-You know, and I don't want to hear that lickspittle in Britain. Tony Blair saying the same thing without having proof either. Lickspittle. Lickspittle. Yeah, that's what Tony Blair is.
+You know, and I don't want to hear that lickspittle in-
+
+[00:27:55] Art Bell:  
+Well, let me-
+
+[00:27:55] Caller 2:  
+In Britain, Tony Blair saying the same thing without having proof either.
+
+[00:27:59] Art Bell:  
+Lickspittle?
+
+[00:28:00] Caller 2:  
+Lickspittle. Yeah, that's what Tony Blair is.
 
 [00:28:02] Art Bell:  
-Lickspittle. Yeah. That's a new one. I hadn't heard that.
+Lickspittle.
+
+[00:28:03] Caller 2:  
+Yeah.
+
+[00:28:04] Art Bell:  
+That's a new one. I hadn't heard that.
 
 [00:28:05] Caller 2:  
 Yeah. I think it's descriptive enough words that you get the idea what it means.
@@ -169,13 +187,13 @@ Oh, barely a whimper.
 Well, I know it was a whimper, but we bitched a little. Yeah, I'm with you.
 
 [00:29:23] Caller 2:  
-Yeah, yeah. So you know what I'm saying. The thing is, if he's got him, you know, it's like who doesn't? You know, I mean, I'm hearing now that Iran's supposed to have nukes. Well, you're going to invade Iran too.
+Yeah, yeah. So you know what I'm saying. The thing is, if he's got him, you know, it's like who doesn't? You know, I mean, I'm hearing now that Iran's supposed to have nukes. Well, are you going to invade Iran too?
 
 [00:29:33] Art Bell:  
-In Korea, yeah, I know. You know,
+And Korea, yeah, I know. There's Korea.
 
 [00:29:35] Caller 2:  
-North Korea.
+You know, North Korea. It's like-
 
 [00:29:36] Art Bell:  
 But there is a difference. There is a difference, sir. And that difference is that this man is. It appears suicidal. Do you see the story tonight about the scorched earth? They're going to burn down everything in their country. They're going to kill a bunch of their own civilians, and they're going to blame it on us, even when we attack. That's going to be their tactic to kill a bunch of their own people.
@@ -214,6 +232,12 @@ Oh, you're very welcome. What's up?
 I guess my question was. First of all, I think you did make a really valid point in that something that they know that they don't want to tell us because they think that we supplied it to them. I think it's that combined with it is a personal vendetta, and I don't think that can be completely overlooked.
 
 [00:32:28] Art Bell:  
+You think it-
+
+[00:32:29] Caller 3 (Scott):  
+You know, it's a father-son-
+
+[00:32:30] Art Bell:  
 You think this one falls from daddy?
 
 [00:32:33] Caller 3 (Scott):  
@@ -388,7 +412,13 @@ Mm-hmm. So you think that a lot of people who would be against it wouldn't be wi
 Oh, I'm afraid so. That's what it seems like to me. The fellow from Canada isn't even from the United States, and he didn't want to give his name because he was.
 
 [00:41:37] Art Bell:  
-Yeah, you raise a good point, brother. All right. Well, listen. Thank you very much for calling. You're very. Your thoughts are very clear. Even if the rest of it isn't. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+Yeah, you raise a good point. Oh, brother. All right. Well, listen. Thank you very much for calling.
+
+[00:41:45] Caller 4 (Anita):  
+You're very-
+
+[00:41:46] Art Bell:  
+Your thoughts are very clear. Even if the rest of it isn't. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:44:06] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -409,7 +439,13 @@ Well, I think you ask the big question. You know, as Winston Churchill once said
 Do you have any idea how big they are? By the way, just
 
 [00:49:50] Michio Kaku:  
-These are Hiroshima-sized nuclear weapons. About five of them or so were detonated several years ago in the face of India's nuclear weapons, just to prove to the world that Pakistan can in fact detonate Hiroshima-sized atomic bombs.
+These are Hiroshima-sized
+
+[00:49:52] Art Bell:  
+Hiroshima.
+
+[00:49:52] Michio Kaku:  
+Nuclear weapons. About five of them or so were detonated several years ago in the face of India's nuclear weapons, just to prove to the world that Pakistan can in fact detonate Hiroshima-sized atomic bombs.
 
 [00:50:05] Art Bell:  
 So they would be bombs that would destroy an entire city.
@@ -724,10 +760,10 @@ Yeah, and we really knew that North Korea was proceeding with a bomb. Our CIA da
 So that's why I say that instead of the UN issuing these toothless proclamations that are useless and a laughingstock of the world, it should be built up because we're going to have to face Iran. We're going to have to face North Korea. We're going to have to face God knows how many countries that want to beat their chest and say that they have the next bomb because their mortal enemy on the other side of the border has the bomb. And this is the price we're going to pay unless we begin to strengthen the United Nations and diplomacy and negotiations, or else we have to take on all these small nations aspiring to become the next superpower in their region.
 
 [01:14:16] Art Bell:  
-Do you think that we're past the danger of nuclear annihilation? We haven't talked about that in you know a lot of years. I mean, ever since the fearful hide under the desk when I was a kid, you know, cover up, duck and cover, and all the rest of that. I mean, ever since then, we haven't really talked about that because you know we assumed when the wall fell, so did the danger. But yes,
+Do you think that we're past the danger of nuclear annihilation? We haven't talked about that in you know a lot of years. I mean, ever since the fearful hide under the desk when I was a kid, you know, cover up, duck and cover, and all the rest of that. I mean, ever since then, we haven't really talked about that because you know we assumed when the wall fell, so did the danger. But-
 
 [01:14:40] Michio Kaku:  
-But I think there are two dangers. One is accidental war because of course all these nuclear weapons they more or less still exist. The so-called dismantled weapons can be remantled almost any time.
+Yes, but I think there are two dangers. One is accidental war because of course all these nuclear weapons they more or less still exist. The so-called dismantled weapons can be remantled almost any time.
 
 [01:14:52] Art Bell:  
 Remantled?
@@ -978,10 +1014,10 @@ Why are you singing my song now?
 Right now we've never seen negative matter, and it may be in outer space. One day an astronaut may come by negative matter, but we haven't seen it yet.
 
 [01:34:50] Art Bell:  
-Yeah. What would the nature of, as we understand physics, what would the nature of negative matter be other than the fact that it would fall up? You said I understand. I can grasp that it would fall up. Well,
+Yeah. What would the nature of, as we understand physics, what would the nature of negative matter be other than the fact that it would fall up? You said I understand. I can grasp that it would fall up. And it would just-
 
 [01:35:03] Michio Kaku:  
-We have a good grasp of antimatter because antimatter is ordinary positive matter with a negative charge. I mean, reverse charge. So a proton would have negative charge. Now, anti, mean, negative matter is totally different. Negative matter has negative mass, okay, and which is different from antimatter, which falls down.
+Well, we have a good grasp of antimatter because antimatter is ordinary positive matter with a negative charge. I mean, reverse charge. So a proton would have negative charge. Now, anti, mean, negative matter is totally different. Negative matter has negative mass, okay, and which is different from antimatter, which falls down.
 
 [01:35:22] Art Bell:  
 Negative mass.
@@ -1638,10 +1674,10 @@ And I think that if we create new life forms, most of the time they're going to 
 Something's going to get loose.
 
 [02:30:07] Michio Kaku:  
-I think that something could get loose, and I think that
+I think that something could get loose, and I think that the effects that are unforeseen-
 
 [02:30:10] Art Bell:  
-You in fact you said unforeseen something almost did get loose, and you alluded to and said, "Well, it's classified, and you know we can't really talk that much about it." How much do you actually know? Do you know more than you can talk about?
+You- in fact, you said something almost did get loose, and you alluded to and said, "Well, it's classified, and you know we can't really talk that much about it." How much do you actually know? Do you know more than you can talk about?
 
 [02:30:21] Michio Kaku:  
 We just know that at Fort Detrick, outside Washington D.C., which of course houses much of the designer germs that we've been playing with, even in spite of the 1972 biowarfare treaty that we signed with the Soviet Union, that there was an incident that took place, you know, years ago where it almost escaped, and we have many biosafety levels there. The people there look like people from a space movie, with all these gloves and spacesuits to protect themselves from germs.

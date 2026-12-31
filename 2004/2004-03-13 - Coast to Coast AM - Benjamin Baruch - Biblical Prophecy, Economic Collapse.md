@@ -371,13 +371,13 @@ What kind of experiment is he doing?
 He's doing consciousness. He's doing group prayer. He's using a number of models. One of which is just combined prayer efforts. There are others that he's doing something called the Mary Magdalene experiment that uses an ancient herb, the oil of an ancient herb called spikenard, that was a part of the anointing that's become so popular between Jesus and Mary prior to Christ's death, and he's using that oil to facilitate an experiment.
 
 [00:34:56] Art Bell:  
-All right,
+All right. Here-
 
 [00:34:56] Caller 7:  
-It uses group prayer, and he's having remarkable.
+It uses group prayer, and he's having remarkable results.
 
 [00:35:00] Art Bell:  
-I know remarkable success. Yes, all right. Thank you very much. I look. I know she's absolutely right. Of course, they are having remarkable success, just remarkable, and it doesn't. Now here's something that I know is troubling for a lot of people, but I there does not seem to be a lot of difference whether it's people concentrating for reason A other than religious or people concentrating for reason B, which is religious. The intent and the power they all seem the same whether it's from a religious point of view or a non-religious point of view. And I wouldn't begin to know what that means or says. And it doesn't necessarily say anything negative at all. It doesn't necessarily say that at all. It just may be a power, a comment on the power of the human brain, the ultimate power that we all don't even know we really have just yet, or maybe it is religious. I don't have those answers. East of the Rockies, you're on the air.
+Remarkable. I know. Remarkable success. Yes, all right. Thank you very much. I look. I know she's absolutely right. Of course, they are having remarkable success, just remarkable, and it doesn't. Now here's something that I know is troubling for a lot of people, but I there does not seem to be a lot of difference whether it's people concentrating for reason A other than religious or people concentrating for reason B, which is religious. The intent and the power they all seem the same whether it's from a religious point of view or a non-religious point of view. And I wouldn't begin to know what that means or says. And it doesn't necessarily say anything negative at all. It doesn't necessarily say that at all. It just may be a power, a comment on the power of the human brain, the ultimate power that we all don't even know we really have just yet, or maybe it is religious. I don't have those answers. East of the Rockies, you're on the air.
 
 [00:36:08] Caller 8 (Ken):  
 Hi, Art.
@@ -871,16 +871,16 @@ Well,
 It allows you to take a large tax deduction that would otherwise be unavailable.
 
 [00:58:24] Art Bell:  
-All right, I'm a little sorry I asked, but I'm not really because it brings forth the fact that you really know what the heck you're talking about.
+All right, I'm a little sorry I asked, but I'm not really because it brings forth the fact that you really know what the heck you're talking about. You know, it sounds to me like-
 
 [00:58:33] Benjamin Baruch:  
-Well, the amazing thing is,
+Well, the amazing thing is-
 
 [00:58:35] Art Bell:  
-Technically, you know what you're talking about. It.
+Technically, you know what you're talking about. It-
 
 [00:58:37] Benjamin Baruch:  
-All right, I got to tell you, on this answer, which is technically correct, I talked to some of the top CPAs, and they told me you're crazy. And then I talked to the top tax attorneys, and they said you're a genius. Nobody's ever thought of that before, but it's actually the truth. And the answer is, I didn't think of it. I was told that insight, and actually, hearing from God is something that.
+Art, I got to tell you, on this answer, which is technically correct, I talked to some of the top CPAs, and they told me you're crazy. And then I talked to the top tax attorneys, and they said you're a genius. Nobody's ever thought of that before, but it's actually the truth. And the answer is, I didn't think of it. I was told that insight, and actually, hearing from God is something that.
 
 [00:59:00] Art Bell:  
 How did they react to your revealing your source of information as God?
@@ -922,7 +922,10 @@ And I had my map, and the transfer city was right next to the main highway from 
 Is it the same recognizable voice each time?
 
 [01:00:37] Benjamin Baruch:  
-Absolutely, it is.
+Absolutely.
+
+[01:00:38] Art Bell:  
+It is.
 
 [01:00:39] Benjamin Baruch:  
 Although to be honest, you know, there are times where I'm absolutely stunned.
@@ -931,10 +934,16 @@ Although to be honest, you know, there are times where I'm absolutely stunned.
 Can you give me and the audience an idea of: Is there anybody that it sounds like? Is it an accented voice? Is it a sort of an NBC Tonight kind of voice? I mean, what?
 
 [01:00:57] Benjamin Baruch:  
-You know, that is so hard to answer. It would be like: How would somebody describe what your voice sounds like, or my voice? You know, I don't know how to answer your question.
+You know, that is so hard to answer. It would be like: How would somebody describe what your voice sounds like, or my voice? You know-
+
+[01:01:05] Art Bell:  
+Um, ah, well-
+
+[01:01:06] Benjamin Baruch:  
+I don't know how to answer your question, Art.
 
 [01:01:08] Art Bell:  
-Well, maybe this. Maybe there would be somebody that this voice reminds you of, some public figure, or you know, voices are very distinctive things, and maybe it reminded you of something.
+Well, okay, maybe this. Maybe there would be somebody that this voice reminds you of, some public figure, or you know, voices are very distinctive things, and maybe it reminded you of something.
 
 [01:01:20] Benjamin Baruch:  
 Well, you know, it actually says in the scripture that my sheep know my voice, and when I read that, when I was a very young man, I thought they sure do. Yeah, I hear you just fine.
@@ -970,6 +979,9 @@ Sure, I understand that. And people will also say, "How do you know you're talki
 
 [01:03:11] Benjamin Baruch:  
 Well, like I said, my sheep know my voice. That would be one test. The other is you've got to test everything by the Scripture, because there's clearly a lot of voices out there today. You know, you mentioned psychics; they're hearing something from some source.
+
+[01:03:25] Art Bell:  
+Mm-hmm.
 
 [01:03:26] Benjamin Baruch:  
 You know, there's probably a lot of noise around us if we had the ears to hear it. And how do you know which voice is of God and which one is not? The only test I know is God's obviously going to tell the truth. It's obviously going to line up with the Holy Scriptures, and it's going to be wisdom and good whatever he says. He's not going to tell you something crazy.
@@ -1114,6 +1126,9 @@ To how do you get from a conversation answered prayers with regard to questions 
 
 [01:12:22] Benjamin Baruch:  
 Well, I began praying in late ’96, and I didn't hear anything for almost a year. And I actually, my main client was a large corporation, and there was a investment committee that I reported to on the status of the pension plan, and every two weeks I would have to report on activities and performance.
+
+[01:12:48] Art Bell:  
+Mm-hmm.
 
 [01:12:49] Benjamin Baruch:  
 And I told these men I was praying, and going to ask God on when we should begin to sell our stocks. They thought, well, that's interesting, but you know, why not?
@@ -2648,10 +2663,16 @@ I had a couple of questions for your guest, and maybe you can answer the first o
 You're making it awful easy on him, caller. He's going to say, well, if all of us who say we're talking to God are saying that, then maybe you ought to be listening.
 
 [02:30:21] Caller 18:  
-Oh, I. I don't doubt that some people may or may not.
+Oh, I-
+
+[02:30:23] Art Bell:  
+In other words-
+
+[02:30:23] Caller 18:  
+I don't doubt that some people may or-
 
 [02:30:25] Art Bell:  
-In other words, a common message must have some meaning.
+In other words, in other words, a common message must have some meaning.
 
 [02:30:28] Caller 18:  
 Well, it just seems like everybody says.
@@ -2758,7 +2779,7 @@ Well, let's just say the whole one-world government is sort of modeled after the
 San Francisco. But
 
 [02:38:26] Benjamin Baruch:  
-Well, that's right.
+Well, that's right. Yeah.
 
 [02:38:27] Caller 18:  
 But my final question is if, and it was also again, it's just my interpretation, but it wasn't long after the destruction of the New Babylon that pretty much everything comes to an end in Revelation. Why were you earlier saying that people should go to Europe because it doesn't seem like that would give them all that much more time?
@@ -2885,6 +2906,9 @@ No. So this is a self-published deal.
 
 [02:43:00] Benjamin Baruch:  
 Actually, it was published by a very wealthy businessman. I wrote it as a manuscript, thinking I would merely give it to my friends and family. A very wealthy friend took the manuscript on vacation to Hawaii. His wife began reading it at nine o'clock.
+
+[02:43:17] Art Bell:  
+Mm-hmm.
 
 [02:43:18] Benjamin Baruch:  
 They stayed up all night and finished it at 8 in the morning. And they're in their sixties. And if you can imagine a book that would keep a 60-year-old couple up pulling an all-nighter, that's this book.

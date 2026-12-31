@@ -950,13 +950,25 @@ I believe I did.
 Yeah, she's the one who said that they're worried about their billing more than they are the power.
 
 [00:51:53] Stuart H. Rodman:  
-Correct, correct. That's a very good point, and she was quite right to bring that up. The computers that are used in the industry, according to the NERC reports, are primarily used in what we would call secondary or tertiary functions, like billing.
+Correct, correct. That's a very good point, and she was quite right to bring that up. The computers that are used in the industry, according to the NERC reports, are primarily used in what we would call secondary or tertiary functions, which is-
+
+[00:52:06] Art Bell:  
+Like billing.
+
+[00:52:07] Stuart H. Rodman:  
+Billing, right.
 
 [00:52:07] Art Bell:  
-Well, I'm they don't think of it that way, I'm sure, but
+Well, I'm- they don't think of it that way, I'm sure, but-
 
 [00:52:10] Stuart H. Rodman:  
-Right. We I would hate to have a bill for $100,000 instead of $100.
+Right.
+
+[00:52:10] Art Bell:  
+We do.
+
+[00:52:11] Stuart H. Rodman:  
+I would hate to have a bill for $100,000 instead of $100.
 
 [00:52:15] Art Bell:  
 Oh, me too.
@@ -1469,7 +1481,19 @@ So there's going to be a lot of that.
 Excuse me, I'm sorry.
 
 [01:11:07] Art Bell:  
-I say there's going to be a. You know, they've had these drives in the past in other areas, usually it results in one thing: higher prices. They've had water conservation, and areas have actually done better than expected. People really conserve a lot of water, and then you know the thanks they get for it is a higher water bill because the company has to make a profit. They're not pumping a lot of water; they're not making a lot of money. Right? It's got the always has the consumer is always the loser.
+I say there's going to be a. You know, they've had these drives in the past in other areas, usually it results in one thing: higher prices. They've had water conservation, and areas have actually done better than expected. People really conserve a lot of water, and then you know the thanks they get for it is a higher water bill because the company has to make a profit. If they're not pumping a lot of water,
+
+[01:11:35] Stuart H. Rodman:  
+Right.
+
+[01:11:36] Art Bell:  
+They're not making a lot of money.
+
+[01:11:37] Stuart H. Rodman:  
+Right.
+
+[01:11:37] Art Bell:  
+It's got the always has the consumer is always the loser.
 
 [01:11:42] Stuart H. Rodman:  
 Well, you know that's a really good point, and in fact, I'd like to point out that for many of us, whether or not there are Y2K equipment failures, whether or not there is bad weather, the disaster, Art, has already happened. The disaster has already happened for many people. A conservative estimate of the cost of the Y2K repair effort in the electric utility industries-a conservative estimate is $2 billion.
@@ -2042,9 +2066,9 @@ They're very quiet about it, and I just thought it was interesting.
 Oh, it is. Well, how comforting, Stuart. And that's down there in Florida,
 
 [01:48:45] Caller 7:  
-South Florida,
+South Florida, yes.
 
-[01:48:48] Stuart H. Rodman:  
+[01:48:45] Stuart H. Rodman:  
 Yes, yes, yes. I have very little doubt, Art, that across the country, including people in Florida, that we will and we should prepare for the likelihood of a scenario at the very least. If there are no Y2K related failures, if there are none, we should be preparing ourselves for some period of disruption.
 
 [01:49:12] Art Bell:  
@@ -2096,16 +2120,10 @@ As far as the comment goes, what I'd like to say is that I am aware that at leas
 Ah. Ah. Yes, I can imagine they would be doing that. Very interesting. So they're going to their attorneys and they're saying, "Look, what is our exposure? You know, if something happens."
 
 [01:50:45] Caller 8:  
-That's exactly right. There's a number of considerations there. One being time: two days versus two weeks. Another, for example, being third-party liability.
+That's exactly right. There's a number of considerations there. One being time: two days versus two weeks. Another, for example, being third-party liability. As we've heard tonight, a lot of these companies are connected to the grid, and it might be a third-party company that has a Y2K problem that causes the power outage. Or it might be-
 
-[01:51:02] Art Bell:  
-As we've heard tonight, a lot of these companies are connected to the grid, and it might be a third-party company that has a Y2K problem that causes the power outage.
-
-[01:51:14] Caller 8:  
-Or it might be-
-
-[01:51:17] Art Bell:  
-Oh, I see.
+[01:51:16] Art Bell:  
+Oh, I see. I see.
 
 [01:51:18] Caller 8:  
 Or it might be another third-party issue. For example, is something like a hospital, which I would suppose, and I know I'm sure most do have alternate power supplies. What do those power supplies cover? How long do they last? Should that hospital have realized the problem and prepared for it in advance, and this also would play into other large industries. Another aspect is everyday people who may have a power outage, and if it goes for a long enough period of time, have the impetus to file a lawsuit.
@@ -3136,13 +3154,25 @@ I'm hoping for less. I'm hoping for a month.
 [02:47:03] Caller 22:  
 Okay. Associated question: Is this like a RealAudio you were talking about downloading and plug-in RealAudio video?
 
-[02:47:11] Art Bell:  
-The new is going to be something different. G2
+[02:47:13] Art Bell:  
+The new-
 
-[02:47:15] Caller 22:  
-Yes,
+[02:47:13] Caller 22:  
+Or is this going to be something different?
 
 [02:47:15] Art Bell:  
+The new G2.
+
+[02:47:17] Caller 22:  
+Yeah.
+
+[02:47:17] Art Bell:  
+Yes, the G2-
+
+[02:47:18] Caller 22:  
+I got it.
+
+[02:47:19] Art Bell:  
 Yeah, that's the one that you need.
 
 [02:47:20] Caller 22:  

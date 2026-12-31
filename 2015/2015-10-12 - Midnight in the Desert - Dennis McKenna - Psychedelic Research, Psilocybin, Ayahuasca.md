@@ -141,7 +141,7 @@ Right.
 Puts on you.
 
 [00:21:14] Dennis McKenna:  
-Right, those are totally different neural circuits. Psychedelics don't work on those circuits. They work on serotonin, which is you know another important neurotransmitter. But they don't have this. In the pharmacologists call it reinforcing effect, meaning the more you take it, the more you want to take it. With psychedelics, it's quite the opposite. The more you take it, the more you wonder if am I going to be able to face it the next time?
+Right, those are totally different neural circuits. Psychedelics don't work on those circuits. They work on serotonin, which is you know another important neurotransmitter. But they don't have this. In the pharmacologists call it reinforcing effect, meaning the more you take it, the more you want to take it. With psychedelics, it's quite the opposite. The more you take it, the more you wonder if am I going to be able to face it the next time? You know?
 
 [00:21:42] Art Bell:  
 Yes.
@@ -1061,7 +1061,13 @@ The singularity?
 Yes, yes.
 
 [01:44:57] Dennis McKenna:  
-As Terence discussed it around the timewave theory or the idea of singularity as such?
+As Terence discussed it around the timewave theory or the idea of singularity-
+
+[01:45:03] Caller 4 (Benny):  
+Yeah.
+
+[01:45:05] Dennis McKenna:  
+As such?
 
 [01:45:07] Caller 4 (Benny):  
 I guess the idea of the singularity as such. I guess yeah would be.

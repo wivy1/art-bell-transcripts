@@ -1155,7 +1155,7 @@ Yes,
 You know what I'm getting at. Yeah, I think you're going in the same direction.
 
 [01:21:39] Art Bell:  
-I certainly do.
+I certainly do. I certainly do, yeah.
 
 [01:21:40] Simeon Hein:  
 There's a pressure there, and this is something that Colin Andrews pointed out to me. That normally, when the stalks of wheat are standing there, they're like a capacitor because they're insulated by air. But when they're on the ground and flattened, they're now touching each other, physically touching.
@@ -2238,10 +2238,10 @@ Why do you think that Michael, when presented with your question about whether h
 This is a position I've never understood either from a lot of the researchers. Why will they not go? We were not the first people that Matt Williams and his group approached. We were the only people that said yes, and we were not seduced. Beyond, believe me, we were quite curious. I had heard Michael Glickman and many other researchers say this cannot be done, and if you can prove otherwise, I'd love to see it. So when I got this opportunity, I jumped on the opportunity. But the case is, I think many researchers are afraid of the truth. They have such a vested interest in people not making them that I think they've lost sight of the real importance of the crop circle phenomena as a whole, because lots of different sources make crop circles, to be honest. And for some reason, they've gotten hooked into just one aspect of the whole phenomena, and they're defending it even against evidence.
 
 [02:45:09] Art Bell:  
-Well, you know, this is rough because crop circle researchers are themselves already way the hell out on a limb with respect to mainstream science. They're way out there, and
+Well, you know, this is rough because crop circle researchers are themselves already way the hell out on a limb with respect to mainstream science. They're way out there.
 
 [02:45:22] Simeon Hein:  
-Then they're maybe afraid of.
+And then they're maybe afraid of.
 
 [02:45:24] Art Bell:  
 And here you guys are batting each other around on the end of the limb, and I hear a cracking sound.

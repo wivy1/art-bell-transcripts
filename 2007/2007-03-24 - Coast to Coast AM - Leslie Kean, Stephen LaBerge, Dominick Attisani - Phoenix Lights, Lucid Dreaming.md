@@ -58,10 +58,16 @@ And you know, she's fascinated by the fact that people literally seem to forget 
 Do you have any answers for that? I mean,
 
 [00:09:43] Leslie Kean:  
-Oh gosh, no, I don't know. I don't know what's going on with that. But you know, there are people that a lot of people that have looked into many cases where that seems to have happened to people where they just
+Oh gosh, no, I don't know. I don't know what's going on with that. But you know, there are people that a lot of people that have looked into many cases where that seems to have happened to people where they just don't remember.
 
 [00:09:52] Art Bell:  
-Yeah, but that's part of the media story, Leslie. Excuse me. How that's part of the media story. In other words, how can that happen? How can the media be silent about a giant event like that? Two months go by, and then all of a sudden, boom! All of the media is on it. Is it just the herd thing?
+Yeah, but that's part of the media story, Leslie.
+
+[00:09:55] Leslie Kean:  
+Excuse me?
+
+[00:09:56] Art Bell:  
+How- that's part of the media story. In other words, how can that happen? How can the media be silent about a giant event like that? Two months go by, and then all of a sudden, boom! All of the media is on it. Is it just the herd thing?
 
 [00:10:08] Leslie Kean:  
 I really think it is, Art, because the media you say they're all on it. They get on it for a couple of days, and then it goes away. And what's important to me, you know, as an investigative reporter, I mean, when you look at the story like this, there are so many things that an investigative reporter could follow up on with this to take it much further. And I'm sure it's going to happen here. Now there's going to be another round of media because the film Out of the Blue is going to be coming out with the original interview with Governor Symington, with a lot more information in it than we have already. So there's going to be another blast of all of this stuff in about a month when this movie comes out.
@@ -277,7 +283,13 @@ Well, I hope your website's ready for a lot of traffic.
 I hope it doesn't crash like the French government website did.
 
 [00:26:22] Art Bell:  
-Yeah, the French. Listen, what do you think of the French, by the way?
+Yeah, the French.
+
+[00:26:24] Leslie Kean:  
+Yeah.
+
+[00:26:25] Art Bell:  
+Listen, what do you think of the French, by the way?
 
 [00:26:26] Leslie Kean:  
 I'm very pleased with what they've done, and my first story that I wrote for the Boston Globe in 2000, my first UFO story. I've covered lots of other subjects, but was about the French report, the COMETA report, which you probably remember.
@@ -451,13 +463,13 @@ Other countries are so much more open. For example, Mexico, where they've actual
 Right.
 
 [00:37:34] Art Bell:  
-And they report on these things. Here, as the old movie goes, I know I don't want to report one of those things.
+And they report on these things. Here, as the old movie goes, "No, I don't want to report one of those things."
 
 [00:37:40] Leslie Kean:  
 Exactly. I think we're really on the extreme, and that was and again the example I gave of both Belgium and the UK, which have acknowledged publicly that these triangles exist and that they can't identify them. They're not American. They're not anything else that you can explain. I mean,
 
 [00:37:56] Art Bell:  
-Well, no problem.
+Well, normally-
 
 [00:37:57] Leslie Kean:  
 Can you imagine if the American government ever came out and said that? I mean, it would just be unthinkable because we're so used to having our government be in such denial about this.
@@ -636,7 +648,13 @@ Seconds.
 Yeah, it's gone. It's just gone. And it was at the time a gigantic impact for me. And I said you know I'm going to remember this. And unless I write it down, it's gone.
 
 [00:56:39] Stephen LaBerge:  
-Yeah. So why are dreams hard to remember? Why are they easy to forget? I think the answer to that is clear if you think in terms of evolution, because dreams seem so real. Dreaming, first of all, has been going on for ever since mammals invented it 140 million years ago. So it's only humans that talk about dreams and can actually tell the difference between an experience that happens in the waking state for real and one that happens in the dream. They seem so much alike. So imagine a cat, for example, having a dream of oh, let's say the dog next door is dead, right? And it's the wish fulfillment dream in that there's a family of mice that's moved in next door. So that that cat wakes up and says, oh yeah, and remembers his dream, but doesn't think it's a dream. Instead, jumps over the fence to eat the mice and gets eaten by the dog instead. And so doesn't pass on genes for remembering dreams. So you see, the idea is that if because of the confusability of dreams and waking, evolution has made it difficult to remember them, because otherwise it would be very maladaptive if you couldn't tell what a dream was. Now humans can take those fleeting memory images and then convert them into stories. We say, well, what was going on there, and we then have a story. The story is what we can remember later, but the dream itself, the experience that we wake up with, is very fleeting, very easy to forget.
+Yeah. So why are dreams hard to remember? Why are they easy to forget?
+
+[00:56:43] Art Bell:  
+Why, yes.
+
+[00:56:45] Stephen LaBerge:  
+I think the answer to that is clear if you think in terms of evolution, because dreams seem so real. Dreaming, first of all, has been going on for ever since mammals invented it 140 million years ago. So it's only humans that talk about dreams and can actually tell the difference between an experience that happens in the waking state for real and one that happens in the dream. They seem so much alike. So imagine a cat, for example, having a dream of oh, let's say the dog next door is dead, right? And it's the wish fulfillment dream in that there's a family of mice that's moved in next door. So that that cat wakes up and says, oh yeah, and remembers his dream, but doesn't think it's a dream. Instead, jumps over the fence to eat the mice and gets eaten by the dog instead. And so doesn't pass on genes for remembering dreams. So you see, the idea is that if because of the confusability of dreams and waking, evolution has made it difficult to remember them, because otherwise it would be very maladaptive if you couldn't tell what a dream was. Now humans can take those fleeting memory images and then convert them into stories. We say, well, what was going on there, and we then have a story. The story is what we can remember later, but the dream itself, the experience that we wake up with, is very fleeting, very easy to forget.
 
 [00:58:15] Art Bell:  
 That's so interesting! Though you say that. I have cats, I have three cats. So
@@ -1200,7 +1218,7 @@ Okay, Dominick, have you done any work with sensory deprivation?
 I myself haven't. I think Stephen did some early work back in the late '80s. I think he's also worked with Ganzfeld with Marilyn Schlitz at IONS. But I don't have a real good grasp of that material.
 
 [02:08:27] Art Bell:  
-I wished I'd asked earlier. All right, Sharon in Washington, you're on the air with Dominick.
+Darn it. I wished I'd asked earlier. All right, Sharon in Washington, you're on the air with Dominick.
 
 [02:08:33] Caller 2 (Sharon):  
 Hi, I thank you for your show. I really, really enjoy your show. I'm an insomniac, and it's wonderful.
@@ -1443,13 +1461,25 @@ There's nothing wrong with that, Art. I mean, that's a perfectly valid way to li
 Okay, John in Long Island, you're on with Dominick. Hi.
 
 [02:33:14] Caller 7 (John):  
-Hello, how you doing, Dominick? My question-
+Hello, Art.
+
+[02:33:16] Art Bell:  
+Hi.
+
+[02:33:16] Caller 7 (John):  
+How you doing, Dominick? My question is-
 
 [02:33:17] Dominick Attisani:  
-I'm in Long Island too, you know.
+Pretty good. I'm from Long Island too, you know.
 
 [02:33:19] Caller 7 (John):  
-That's it. The best place to live. My question is: How come dreams seem to dissipate from memory so quickly? Say two or three hours after you're up, unless it's a real vivid dream.
+That's it. The best place to live.
+
+[02:33:22] Dominick Attisani:  
+Yeah.
+
+[02:33:23] Caller 7 (John):  
+My question is: How come dreams seem to dissipate from memory so quickly? Say two or three hours after you're up, unless it's a real vivid dream.
 
 [02:33:31] Dominick Attisani:  
 Yeah,
@@ -1472,8 +1502,8 @@ All right. So short on time. I wish we had more of it. Gregory in California, yo
 [02:35:31] Caller 8 (Gregory):  
 Hi, Dominick. How you doing?
 
-[02:35:33] Dominick Attisani:  
-Good.
+[02:35:32] Dominick Attisani:  
+Hey, Greg. Good.
 
 [02:35:33] Caller 8 (Gregory):  
 Hey, you know I really appreciate all your work, especially Stephen LaBerge. When I was 16, I found his book and lucid dreaming, and I just loved it. And I've been doing it for about 20 years now, and got pretty good at it.

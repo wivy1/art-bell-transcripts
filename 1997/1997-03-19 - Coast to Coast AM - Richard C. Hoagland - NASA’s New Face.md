@@ -740,13 +740,13 @@ I've gotcha.
 That's there all the time. The water vapor is around you all the time, but under certain conditions, it suddenly becomes visible.
 
 [00:57:03] Art Bell:  
-All right, all right.
+All right, all-
 
 [00:57:04] Richard C. Hoagland:  
 As clouds or fog.
 
 [00:57:05] Art Bell:  
-Hold up for a second. While we're here, Richard, stop for a second and let me read you this. Just came in. CBS says it has given investigators a piece of seat fabric that a freelance writer claims holds proof that TWA Flight 800 was down by a Navy missile. The FBI wanted the fabric because it's investigating whether evidence from the crash, get this, has been stolen. James Sanders is an advocate of the friendly fire theory, which the government says has no basis in fact. So you combine that with the second round from Pierre Salinger, and where do you think we are now, Richard, with Flight 800?
+All right. Hold up for a second. While we're here, Richard, stop for a second and let me read you this. Just came in. CBS says it has given investigators a piece of seat fabric that a freelance writer claims holds proof that TWA Flight 800 was down by a Navy missile. The FBI wanted the fabric because it's investigating whether evidence from the crash, get this, has been stolen. James Sanders is an advocate of the friendly fire theory, which the government says has no basis in fact. So you combine that with the second round from Pierre Salinger, and where do you think we are now, Richard, with Flight 800?
 
 [00:57:50] Richard C. Hoagland:  
 Well, what I'm intrigued with, over and beyond the catastrophe that took the lives of 240 some people and left us this lingering mystery since last July 17th, is how, when Salinger, who is no dummy, he is no fool, he is no idiot, he was press secretary to one of the more interesting and certainly legendary presidents of these United States, John Kennedy. He then had a distinguished career for 40 plus years as a journalist.
@@ -772,8 +772,11 @@ Yes.
 [01:00:40] Art Bell:  
 And there was supposed to be very detailed, very good photographs. In fact, as far as I know, the spacecraft went by, and I haven't seen a photograph yet.
 
+[01:00:54] Richard C. Hoagland:  
+No.
+
 [01:00:54] Art Bell:  
-No. Where are the photographs?
+Where are the photographs?
 
 [01:00:56] Richard C. Hoagland:  
 And you're not likely to.
@@ -1301,13 +1304,10 @@ Answer your call in order on the air. This is the CBC Radio Network.
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:29:03] Art Bell:  
-Ah, it is indeed the CBC Independent Network. We own ourselves. Hey everybody. Do you know that in America right now, 20% to 30% of everybody out there who wants a cell phone can't get one because they either have bad credit or no credit at all? Now I've got a big announcement to make. If you will go to my website pronto right away and go down to the Art Bell Radio Sponsors section and click on the C. Crane Company, finally it's been a lot of work, but finally the C. Crane Company has got a full website up and all of the things that we talk about on the radio, including the BayGen Freeplay Radio, including the Sangean line and all the rest of these things, there are photographs up there for you to see. And for example, you want to see the BayGen? Fine, go take a look. Just jump right over from my website. Go to the sponsor area and click on the C. Crane Company, and over you go, and you can see the BayGen Freeplay Radio $119.95 day by day now because they're going to run out. It's a crank radio. You turn a crank on the side, and you turn it for 30 seconds, and it operates for 30 minutes. Not hyperdimensional physics, but not far off. Not free energy, but not far off. The closest thing I know of that is demonstrated in a real product. It's an amazing item. AM/FM, shortwave, eight bands. Oh boy, does it ever work! And it's the quintessential emergency radio. When the power goes out, you go get the BayGen, and you're guaranteed to be receiving radio. The number is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. Don't forget their brand new webpage. So if you want to see before you buy, go to my website and then over to theirs. That's `www.artbell.com`. This is required reading for every American who has assets to protect, and the supply is limited. Remember, 1-800-877-9799. That's 1-800-877-9799. All right, my guest is Richard C. Hoagland, Angström Science Award winner, advisor at one time to NASA, science advisor to Walter Cronkite, and we are in the middle of something which we're going to have to finish. But I have just faxed to Richard. Thank you, somebody out there. And it's very hard. These doggone web addresses have got to get better. But it looks like www.hfml.sci.kun dot something nl or something hfml forward slash levitate dot html. Oh my god! You know, so who can follow that? But I'm going to get this web address straightened out. I just talked to Keith. You remember I was talking to you about nuts and frogs and things levitating, levitating in magnetic fields. Well, finally, finally somebody sent it to me. I just faxed it to Richard C. Hoagland in Manhattan, and if Keith can find it, based on this very obscure address, we will get a link up on our website, so you too can see it. I told you this story ran on CNN. I knew it. All right, back now to Richard C. Hoagland.
-
-[01:33:15] Art Bell:  
-Richard?
+Ah, it is indeed the CBC Independent Network. We own ourselves. Hey everybody. Do you know that in America right now, 20% to 30% of everybody out there who wants a cell phone can't get one because they either have bad credit or no credit at all? Now I've got a big announcement to make. If you will go to my website pronto right away and go down to the Art Bell Radio Sponsors section and click on the C. Crane Company, finally it's been a lot of work, but finally the C. Crane Company has got a full website up and all of the things that we talk about on the radio, including the BayGen Freeplay Radio, including the Sangean line and all the rest of these things, there are photographs up there for you to see. And for example, you want to see the BayGen? Fine, go take a look. Just jump right over from my website. Go to the sponsor area and click on the C. Crane Company, and over you go, and you can see the BayGen Freeplay Radio $119.95 day by day now because they're going to run out. It's a crank radio. You turn a crank on the side, and you turn it for 30 seconds, and it operates for 30 minutes. Not hyperdimensional physics, but not far off. Not free energy, but not far off. The closest thing I know of that is demonstrated in a real product. It's an amazing item. AM/FM, shortwave, eight bands. Oh boy, does it ever work! And it's the quintessential emergency radio. When the power goes out, you go get the BayGen, and you're guaranteed to be receiving radio. The number is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. Don't forget their brand new webpage. So if you want to see before you buy, go to my website and then over to theirs. That's `www.artbell.com`. This is required reading for every American who has assets to protect, and the supply is limited. Remember, 1-800-877-9799. That's 1-800-877-9799. All right, my guest is Richard C. Hoagland, Angström Science Award winner, advisor at one time to NASA, science advisor to Walter Cronkite, and we are in the middle of something which we're going to have to finish. But I have just faxed to Richard. Thank you, somebody out there. And it's very hard. These doggone web addresses have got to get better. But it looks like www.hfml.sci.kun dot something nl or something hfml forward slash levitate dot html. Oh my god! You know, so who can follow that? But I'm going to get this web address straightened out. I just talked to Keith. You remember I was talking to you about nuts and frogs and things levitating, levitating in magnetic fields. Well, finally, finally somebody sent it to me. I just faxed it to Richard C. Hoagland in Manhattan, and if Keith can find it, based on this very obscure address, we will get a link up on our website, so you too can see it. I told you this story ran on CNN. I knew it. All right, back now to Richard C. Hoagland. Richard?
 
 [01:33:16] Richard C. Hoagland:  
-Okay. Now before I do this, start. Let me say there are some people that apparently are slightly irritated that I take so long to get to the point.
+Okay. Now before I do this, Art, let me say there are some people that apparently are slightly irritated that I take so long to get to the point.
 
 [01:33:24] Art Bell:  
 There are those.
@@ -1871,10 +1871,7 @@ Helsinki.
 Helsinki?
 
 [02:00:30] Richard C. Hoagland:  
-Helsinki.
-
-[02:00:31] Richard C. Hoagland:  
-Now the reason I chose Helsinki has little to do with the summit, which is being taking place there tomorrow and the next day.
+Helsinki. Now the reason I chose Helsinki has little to do with the summit, which is being- taking place there tomorrow and the next day.
 
 [02:00:39] Art Bell:  
 May I stop you for just one second?
@@ -2735,7 +2732,10 @@ I understand exactly where you are going, and the danger of secret knowledge. Al
 Right?
 
 [02:57:34] Richard C. Hoagland:  
-The chosen ones, right?
+The chosen ones.
+
+[02:57:35] Art Bell:  
+Right.
 
 [02:57:35] Richard C. Hoagland:  
 And everybody else, you know, the devil with the hindmost,
@@ -2744,7 +2744,7 @@ And everybody else, you know, the devil with the hindmost,
 Right?
 
 [02:57:38] Richard C. Hoagland:  
-And unfortunately, maybe we're seeing that degradation again. Yeah,
+And unfortunately, maybe we're seeing that degradation again.
 
 [02:57:45] Art Bell:  
 Yeah.
@@ -3242,16 +3242,31 @@ Which says, "Thanks for all your help, Art Bell."
 Incidentally, you know we were invited for August coming up this year to the ARE conference in Virginia Beach to be on the stage to present our data with Zahi Hawass and Robert Bauval and Joe Schor and John West and Ahmed Fayed and a couple of others, and at the last minute, apparently, Hawass has backed out. He is not going to appear at the conference. I have proposed Stan Tenen of the Meru Foundation, who has come up with some really remarkable connections now, not only to our data but also to the Egyptian time capsule model that we've alluded to on previous shows and tonight. They have said that they are trying now to get Mark Lehner to replace Hawass. What I have proposed is they cut down my time so that we can add Stan to the mix, and I'll report in a future program if this is all going to take place.
 
 [03:18:05] Art Bell:  
-All right, East of the Rockies. You're on the air with Richard C. Hoagland.
+All right, East of the Rockies. You're on the air with Richard C. Hoagland. Hi.
 
 [03:18:08] Caller 2:  
-Hi. Yeah, the reason why I've been kind of frightened by all this discussion is because of its coincidental nature to some of the things I've been getting into, which a guy named Dr. Carl Baugh, who is a religious guy who used to be a paleontologist, has been espousing some of these same things that you have discovered as fact, which is quite amazing. I think you should try to get a hold of some of his material.
+Yeah, the reason why I've been kind of frightened by all this discussion is because of its coincidental nature to some of the things I've been getting into, which a guy named Dr. Carl Baugh, who is a religious guy who used to be a paleontologist, has been espousing some of these same things that you have discovered as fact, which is quite amazing. I think you should try to get a hold of some of his material. And my question-
 
 [03:18:39] Richard C. Hoagland:  
-If you want to fax me anything, our fax number is 201-271-1703. Well, I don't know. That at our website. Oh,
+If you want to fax me anything, our fax number is 201-271-1703.
 
-[03:18:55] Art Bell:  
-Only one person can talk at a time, sir.
+[03:18:49] Caller 2:  
+Well... I just-
+
+[03:18:49] Richard C. Hoagland:  
+201-271-1703.
+
+[03:18:52] Caller 2:  
+That...
+
+[03:18:54] Richard C. Hoagland:  
+And our website is-
+
+[03:18:55] Caller 2:  
+Harmonics-
+
+[03:18:56] Art Bell:  
+Hold it. Only one person can talk at a time, sir.
 
 [03:18:57] Caller 2:  
 Yeah, I just... my question was that planet that blew up or is that disintegrated?
@@ -3443,7 +3458,13 @@ Either that, or the Old Navy chain will come to me and advertise. West of the Ro
 You're laughing, Art.
 
 [03:26:07] Art Bell:  
-I'm laughing because that was going to work. All right, caller.
+I'm laughing because that was-
+
+[03:26:09] Richard C. Hoagland:  
+It's going to work.
+
+[03:26:10] Art Bell:  
+All right, caller.
 
 [03:26:10] Caller 7:  
 Kind of curious, how does a store tie in with all of this?
@@ -3452,7 +3473,13 @@ Kind of curious, how does a store tie in with all of this?
 Well, we just explained that there's some kind of connection point for the old navy, which is when the water covered the planet from a previous time. About right, Richard?
 
 [03:26:27] Richard C. Hoagland:  
-Yeah, yeah. See. And the navy guys were the ones that survived and preserved this core of civilization to rebuild in the next cycle. Now that does not mean that every employee of the Old Navy stores knows what's going on. All it takes is one person to be the contact point, and what you've done quietly. In other words, look, you've seen enough John Wayne movies to know that when the balloon goes up,
+Yeah.
+
+[03:26:27] Art Bell:  
+Yeah. See-
+
+[03:26:28] Richard C. Hoagland:  
+And the navy guys were the ones that survived and preserved this core of civilization to rebuild in the next cycle. Now that does not mean that every employee of the Old Navy stores knows what's going on. All it takes is one person to be the contact point, and what you've done quietly. In other words, look, you've seen enough John Wayne movies to know that when the balloon goes up,
 
 [03:26:51] Art Bell:  
 Sure.

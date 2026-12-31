@@ -1206,7 +1206,13 @@ This would be very inert, actually, and as far as my engineer could say, would c
 Okay. Well, I appreciate your time.
 
 [02:18:07] Art Bell:  
-All right. Thank you very much for the call and take care. First-time caller line, you're on the air with William Thomas. Hi.
+All right. Thank you very much for the call and take care.
+
+[02:18:08] Caller 7 (Red):  
+Thank-
+
+[02:18:10] Art Bell:  
+First-time caller line, you're on the air with William Thomas. Hi.
 
 [02:18:13] Caller 8 (Crazy Lou):  
 Hi, Art. Hi, Will. This is Crazy Lou in Cleveland, Ohio.
@@ -1490,11 +1496,8 @@ I wanted to say something before I ask my question, and I'll get off the line an
 [02:35:29] Art Bell:  
 All right, Will.
 
-[02:35:32] Caller 11 (Mark):  
-Of course,
-
-[02:35:33] William Thomas:  
-your president is an oil man, so I mean, really, what can we expect? I share Mark's concern and yours, Art. The there's been a lot of speculation linking HAARP to chemtrails, and again, HAARP is activated for short periods of time and then shut down. Chemtrails have been going on steadily and intensely for some two years now, and I do not believe that they are directly related in an operational sense. I also feel that they could be indirectly and inadvertently related, insofar as the aluminum and or other chemical constituents of the chemtrails will definitely amplify and conduct HAARP emanations further than intended.
+[02:35:32] William Thomas:  
+Of course, your president is an oil man, so I mean, really, what can we expect? I share Mark's concern and yours, Art. The there's been a lot of speculation linking HAARP to chemtrails, and again, HAARP is activated for short periods of time and then shut down. Chemtrails have been going on steadily and intensely for some two years now, and I do not believe that they are directly related in an operational sense. I also feel that they could be indirectly and inadvertently related, insofar as the aluminum and or other chemical constituents of the chemtrails will definitely amplify and conduct HAARP emanations further than intended.
 
 [02:36:26] Art Bell:  
 And HAARP may, in fact, be working on weather modification. It's one of the stated.

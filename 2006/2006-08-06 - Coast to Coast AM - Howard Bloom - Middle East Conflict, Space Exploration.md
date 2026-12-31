@@ -56,7 +56,13 @@ Oh.
 You know that worries me.
 
 [00:14:30] Caller 1 (Gina):  
-Yeah, because my dad believes in reincarnation, but I don't because I have a lot of reoccurring dreams that come true. Like my first one was when I was 17, and I had a dream of a car accident hitting a truck with a bunch of teenagers in the back, and then about a month later that happened. That happens. My husband and I.
+Yeah, because my dad believes in reincarnation, but I don't because I have a lot of reoccurring dreams that come true. Like my first one was when I was 17, and I had a dream of a car accident hitting a truck with a bunch of teenagers in the back, and then about a month later that happened.
+
+[00:14:48] Art Bell:  
+That happened.
+
+[00:14:49] Caller 1 (Gina):  
+My husband and I dream-
 
 [00:14:50] Art Bell:  
 Well, why does that? Okay, wait. Let me stop you. Why does that? How does that take away from any belief you might have had in reincarnation?
@@ -325,16 +331,16 @@ I'm going to have to think about that one.
 Okay, and as I'd like to continue, say on the other side, way over here to the right, out of range of the camera, there's another big glass structure that has more or less a mirror effect, and if the sun is hitting that and bouncing that sunlight back the other way, shooting shadows in the opposite direction, is there a chance that that theory would prove why shadows are going in different directions because it's bouncing off the structures up on the moon?
 
 [00:31:27] Art Bell:  
-I really cannot comment on that. I don't. I'm. I'm not sure. But the more I think about it, the more I think that I'm correct with regard to the various colors that would be displayed. Not certainly in a lack of atmosphere, but they would hit the ground. Those colors. In other words, as the sun passed through a crystalline type structure, there would be various colors displayed on what moon dust? I guess in this case, it would be moon dust, right? All right. Let's go here and say hello. You're on the air on Coast to Coast.
+I really cannot comment on that. I don't. I'm. I'm not sure. But the more I think about it, the more I think that I'm correct with regard to the various colors that would be displayed. Not certainly in a lack of atmosphere, but they would hit the ground. Those colors. In other words, as the sun passed through a crystalline type structure, there would be various colors displayed on what moon dust? I guess in this case, it would be moon dust, right? All right. Let's go here and say hello. You're on the air on Coast to Coast AM.
 
 [00:32:05] Caller 8 (J.C. Webster III):  
-The love of the Lord is upon you again, Mr. Bell.
+Yes. The love of the Lord is upon you again, Mr. Bell. Hail!
 
 [00:32:09] Art Bell:  
-Hail, good Lord,
+Oh, good Lord.
 
 [00:32:10] Caller 8 (J.C. Webster III):  
-J.C. Webster the Third, God's ten star general in the war against media pornography, and I'm calling tonight to I don't know why you are not defending the bravest man in Hollywood tonight, who is taking a stand for Christians everywhere and is being persecuted because he is a Christian, Mel Gibson. They are they framed him. They're persecuting him because he made the most beautiful movie ever, The Passion of the Christ.
+It is J.C. Webster the Third, God's ten star general in the war against media pornography, and I'm calling tonight to I don't know why you are not defending the bravest man in Hollywood tonight, who is taking a stand for Christians everywhere and is being persecuted because he is a Christian, Mel Gibson. They are they framed him. They're persecuting him because he made the most beautiful movie ever, The Passion of the Christ.
 
 [00:32:32] Art Bell:  
 Well, The Passion of the Christ was indeed a beautiful movie. They're not persecuting him because of that.
@@ -959,10 +965,10 @@ That's true.
 To mask what you've got, and one of the things that they've been trying to do in Iran is play with us so that we wouldn't know how big or how small their force is. I suspect it's much, much bigger than we think. I suspect that's why they're taking this chance now.
 
 [01:15:09] Art Bell:  
-Right, but you also don't think they're really going to use it. You think they're going to sort of back away and work on this from a different.
+Right, but you also don't think they're really going to use it. You think they're going to sort of back away and work on this from a different angle.
 
 [01:15:16] Howard Bloom:  
-I really think that their goal is to accomplish what Muhammad accomplished with the destruction of Khaybar and then the taking of Mecca. It is said in the Hadith, and this may sound ridiculous, but this is the Hadith. First of all, God took the world, says Muhammad, and unrolled it to me like a scroll, and He brought its far ends together on either side, and He promised me all of this. That's one of the passages in the Hadith, and that shows up about six times in the Hadith. There's another one that says God promised me Constantinople and Rome, and it took 700 years of patient work for Islam to finally take Constantinople. It took it in 1453, 700 years after Muhammad's death. It never gave up on the project. It worked steadily on the project for 700 years, and eventually God rewarded Islam for its patience. Next comes Rome. That means Europe. That means Europe. And why is Oriana Fallaci living in New York City, not Italy? Because Italy is too cowardly to allow her to live there after she said some nasty but true things about the Muslims. The French also are kowtowing to Islam in many, many ways. Thank God for the headscarf thing at least.
+Well, I really think that their goal is to accomplish what Muhammad accomplished with the destruction of Khaybar and then the taking of Mecca. It is said in the Hadith, and this may sound ridiculous, but this is the Hadith. First of all, God took the world, says Muhammad, and unrolled it to me like a scroll, and He brought its far ends together on either side, and He promised me all of this. That's one of the passages in the Hadith, and that shows up about six times in the Hadith. There's another one that says God promised me Constantinople and Rome, and it took 700 years of patient work for Islam to finally take Constantinople. It took it in 1453, 700 years after Muhammad's death. It never gave up on the project. It worked steadily on the project for 700 years, and eventually God rewarded Islam for its patience. Next comes Rome. That means Europe. That means Europe. And why is Oriana Fallaci living in New York City, not Italy? Because Italy is too cowardly to allow her to live there after she said some nasty but true things about the Muslims. The French also are kowtowing to Islam in many, many ways. Thank God for the headscarf thing at least.
 
 [01:16:43] Art Bell:  
 Yeah, well, I'm not surprised at anything the French do. You mentioned earlier that Condi Rice is apparently being quite successful in her talks with China, so far. And Russia. If we were privy right now to some of the diplomacy going on between the United States, Russia, and China about what's happening in the Middle East right now, what kind of talk would we be hearing?
@@ -1063,7 +1069,7 @@ I don't know. I haven't seen a lot, but I have seen them.
 So it turns out that Ford, GM, and Chrysler are already turning out 36 different models of flex-fuel vehicles, and it turns out that there are 72 companies with 93 plants that are already turning out 4.3 billion, with a B, gallons of biofuel per year, and there are another 2 billion gallons about to come online. Now, if that isn't an instant start to energy independence, nothing is. So I, there's another parallel story. There's a chapter in my book, The Lucifer Principle: A Scientific Expedition into the Forces of History, that basically says we have to do everything in our power to understand why we make war, so that we stop making war, so that eventually, somehow, we achieve Isaiah's vision of turning our swords into plows and our spears into pruning hooks. But we haven't gotten there yet. And as many understandings as the Lucifer Principle tries to throw at you, and as many understandings as *Global Brain*, my second book, tries to give you as to why we are so violent and how we can get out of it, it isn't enough. And I know we're not going to stop war while I'm still alive. But it says in this one chapter of the Lucifer Principle, because we're not going to be able to stop war during our lifetimes, and because war has become so dangerous in a nuclear age, especially a nuclear age where nuclear is going retail. If we don't get off this planet and put a bit of our species someplace else, we may extinguish our species utterly.
 
 [01:28:35] Art Bell:  
-There are a lot of people who think that the reason that officially we have not heard from others is because they tend to, when they get to about the stage we're at now, blow themselves up.
+There are a lot of people who think that the reason that officially we have not heard from others is because they tend to, when they get to about the stage we're at now, blow themselves up. And-
 
 [01:28:49] Howard Bloom:  
 That's a - yes, it is a theory.
@@ -1071,8 +1077,11 @@ That's a - yes, it is a theory.
 [01:28:50] Art Bell:  
 It's a reasonable hypothesis, actually.
 
+[01:28:52] Howard Bloom:  
+Right.
+
 [01:28:53] Art Bell:  
-Right. So, look, help me out here again with NASA. You're suggesting we need to get going in space, and of course, we're sort of going backwards right now. Are we really in that dangerous a time with NASA? In other words, are they really in that much trouble?
+So, look, help me out here again with NASA. You're suggesting we need to get going in space, and of course, we're sort of going backwards right now. Are we really in that dangerous a time with NASA? In other words, are they really in that much trouble?
 
 [01:29:11] Howard Bloom:  
 Well, they are because the people that I've been in contact with, first of all, to give you a little bit more of the story.
@@ -1545,10 +1554,10 @@ No, that's true. They're of course not first class consumers yet, but they're on
 They're getting there very fast, Art.
 
 [02:13:57] Art Bell:  
-Yeah, first,
+Yeah. First cl- first-
 
 [02:13:58] Howard Bloom:  
-First interior market's going to hold you up no matter what happens. Then the rules change.
+And once you have an interior market's going to hold you up no matter what happens. Then the rules change.
 
 [02:14:03] Art Bell:  
 Right. First-time caller line. You're on the air with Howard Bloom. Hi.
@@ -1557,7 +1566,13 @@ Right. First-time caller line. You're on the air with Howard Bloom. Hi.
 Hey there, Art. Captain Jack from California. First time I've called, longtime listener, but I just had to call because I felt like this guy is just spewing forth kind of racist and very much wrong information about the whole situation in the Middle East.
 
 [02:14:32] Art Bell:  
-All right, didn't you say racist? What did he say that was racist in your?
+All right.
+
+[02:14:32] Caller 11 (Captain Jack):  
+First-
+
+[02:14:32] Art Bell:  
+When you say racist, what did he say that was racist in your opinion?
 
 [02:14:35] Caller 11 (Captain Jack):  
 Well, I felt in terms of the kind of talk that he was doing about the Muslims and that they were planning on taking over the world. If you go back through any of the, you can go back through the Jewish Bible, the Christian New Testament, the Bhagavad Gita, all sorts of different religious texts. They all tend to be very much self-serving, and we're good, and the other guys are bad, and you know Joshua killing thousands of people in Jericho, et cetera. But the stuff that he was talking about, and actually to go to your question a bit, you asked a question about just how many Muslims are there out there who
@@ -1566,7 +1581,13 @@ Well, I felt in terms of the kind of talk that he was doing about the Muslims an
 No, no, I asked how many are radicalized, how many
 
 [02:15:24] Caller 11 (Captain Jack):  
-Yeah, that's what I mean, that are part of a radical militant Muslimism, and that's right. A few months ago, I heard a report on one of the stations that I believe was based on a Zogby poll that said it was actually a fairly small number. They estimated worldwide, anyway, 5 to 10%, probably about what you'd say in terms of fundamentalists, you know, serious, hardcore fundamentalist Christians in this.
+Well, yeah, that's what I mean, that are part of a radical militant Muslimism, and-
+
+[02:15:28] Art Bell:  
+That's right.
+
+[02:15:30] Caller 11 (Captain Jack):  
+A few months ago, I heard a report on one of the stations that I believe was based on a Zogby poll that said it was actually a fairly small number. They estimated worldwide, anyway, 5 to 10%, probably about what you'd say in terms of fundamentalists, you know, serious, hardcore fundamentalist Christians in this country, but-
 
 [02:15:52] Art Bell:  
 No, actually, I think that was Howard's estimate, and then he quoted another one at 70%, and we said probably somewhere in the middle of that. I'm still not clear on where he made a racist comment, so that he can respond.
@@ -1824,13 +1845,13 @@ Hi, Mr. Bloom.
 Hi.
 
 [02:35:11] Caller 17:  
-Hi, yes, sir. I'm just calling to defend you on that whole Middle East, Iraq thing, where you know they hate us and they want to take over the world. It is so true. You know, I spent a year in Kuwait, Saudi Arabia, just recently in Iraq, and they're passing out papers basically saying kill the American, you know, Christian infidels, and they're get they're going to pay $5,000, you know, for each American you kill.
+Hi, yes, sir. I'm just calling to defend you on that whole Middle East, Iraq thing, where you know they hate us and they want to take over the world. It is so true. You know, I spent a year in Kuwait, Saudi Arabia, just recently in Iraq, and they're passing out papers basically saying kill the American, you know, Christian infidels, and they're get they're going to pay $5,000, you know, for each American you kill, and-
 
 [02:35:38] Howard Bloom:  
 Right.
 
 [02:35:39] Caller 17:  
-It's you are absolutely right. I don't know why all these people are calling and saying what they're saying if they don't know what's going on and they're just so out of it. And
+It's you are absolutely right. I don't know why all these people are calling and saying what they're saying if they don't know what's going on and they're just so out of it. And I'm just calling-
 
 [02:35:49] Howard Bloom:  
 Well, it's considered racist to publish any of the experiences that you've had, and that's one of the reasons that none of us get to read about it. But also remember these people, Osama bin Laden. I've said this before when I've been on with Art, but Osama bin Laden is one of the greatest idealists in the world. He wants to liberate you and me so that we can live in truth and justice. And truth and justice is living under the laws that are in the Koran.

@@ -211,7 +211,7 @@ Actually, let me correct that. Now, in excess of 300. Now that it's just somethi
 That'd be great. Now, basically, you can. I think I heard you say here in the past that you can disconnect it and basically run to ground and see an arc.
 
 [00:32:19] Art Bell:  
-That's right. And more, I think importantly, is that immediately after you've discharged the arc, if you're looking at a voltmeter, there is no perceptible rise time. In other words, it's back immediately. It doesn't just slowly build back up. Boom! It's right there.
+That's right. And more, I think importantly, is that immediately after you've discharged the arc, if you're looking at a volt-ohm meter, there is no perceptible rise time. In other words, it's back immediately. It doesn't just slowly build back up. Boom! It's right there.
 
 [00:32:35] Caller 3 (Dave):  
 Right. Well, you're getting that right off the Earth's magnetic field there, basically. And have you actually hooked it in? See if you could actually charge up some batteries and stuff.
@@ -1207,7 +1207,7 @@ Right. Exactly. So in Europe, we wrote about just switching continents for a sec
 Right,
 
 [01:37:18] Jim Motavalli:  
-And how this has been aggravated in recent years, where some of the most historic monuments and, in fact, the famous Piazza San Marco, famous for its pigeons and all, this has been flooded regularly, and it's beginning to affect the tourism there. The Venetians have come up with an elaborate system of storm gates that's supposed to deal with this problem, and time will tell if it has. We already talked about how the Dutch are certainly getting prepared, and are probably better prepared than other parts of Europe for this problem.
+And how this has been aggravated in recent years, where some of the most historic monuments and, in fact, the famous Plaza San Marco, famous for its pigeons and all, this has been flooded regularly, and it's beginning to affect the tourism there. The Venetians have come up with an elaborate system of storm gates that's supposed to deal with this problem, and time will tell if it has. We already talked about how the Dutch are certainly getting prepared, and are probably better prepared than other parts of Europe for this problem.
 
 [01:37:58] Art Bell:  
 Are they really going to be able to handle it, or will they be underwater eventually?

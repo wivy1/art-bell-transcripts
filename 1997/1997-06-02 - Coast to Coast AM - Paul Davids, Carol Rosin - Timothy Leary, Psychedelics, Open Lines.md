@@ -367,7 +367,19 @@ That's right. He'll join about a dozen others on a federal death row.
 But on the other point, they did say that they can try him for the local killings.
 
 [00:35:48] Art Bell:  
-That is correct. The state has already indicated they will pursue murder as well. Now, when it gets right down to who pulls the switch on McVeigh, and it's a contest between the state and the feds. I have no idea what happens at that point.
+That is correct. The state has already indicated they will pursue murder as well. Now-
+
+[00:35:54] Caller 6:  
+Okay.
+
+[00:35:54] Art Bell:  
+Now, when it gets right down to who pulls the switch on McVeigh, and it's a contest
+
+[00:35:59] Caller 6:  
+Right.
+
+[00:35:59] Art Bell:  
+Between the state and the feds. I have no idea what happens at that point.
 
 [00:36:03] Caller 6:  
 So all it is, it's just going to be a big waiting game until we find out for sure.

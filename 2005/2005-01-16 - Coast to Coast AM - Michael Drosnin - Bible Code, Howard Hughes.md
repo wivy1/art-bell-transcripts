@@ -67,13 +67,19 @@ Sorry.
 About the La Conchita, California mudslide.
 
 [00:18:30] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:18:31] Caller 1 (Michael):  
 Yes, I strongly believe that suburban sprawl and development without emphasis to the surrounding environment accelerated a mudslide process.
 
 [00:18:44] Art Bell:  
-Well, probably. I mean, it's going to be never ending in California and along every single one of our coasts, Michael. You know, we're developing like crazy on the east coast to hurricanes, and everybody screeches the same thing that you are right now.
+Well, probably. I mean, it's going to be-
+
+[00:18:47] Caller 1 (Michael):  
+Right.
+
+[00:18:47] Art Bell:  
+Never ending in California and along every single one of our coasts, Michael. You know, we're developing like crazy on the east coast to hurricanes, and everybody screeches the same thing that you are right now.
 
 [00:18:58] Caller 1 (Michael):  
 Yeah, in the west coast, if they're not mudslides, they'll talk about earthquakes or hillside fires and the like.
@@ -205,10 +211,22 @@ No, no. You go ahead.
 I had also concerning the topic of last night, about the weather and everything. There was also the talk of Antarctica is melting, which is supposed to lead us into an ice age. I don't know if anybody watched The Day After Tomorrow, but it was supposed to be something like that.
 
 [00:27:42] Art Bell:  
-I've heard of that.
+I've heard of that movie, yeah.
 
 [00:27:43] Caller 3 (Tanya):  
-So over time, I keep up on all that stuff. I think it's really awesome, but yeah, that's I think that has some to do with our weather.
+So over time-
+
+[00:27:44] Art Bell:  
+Mm-hmm.
+
+[00:27:44] Caller 3 (Tanya):  
+Yeah.
+
+[00:27:45] Art Bell:  
+I've heard of that movie.
+
+[00:27:45] Caller 3 (Tanya):  
+I keep up on all that stuff. I think it's really awesome, but yeah, that's I think that has some to do with our weather.
 
 [00:27:54] Art Bell:  
 Well, of course it does. That's the concern. And once again, even though we should be concerned with both the top and the bottom of the world, let me clarify for you one more time: the ice at the top of the world is melting. People in Alaska would be able to tell you, particularly the southern portions of Alaska, how incredibly it's melting. But nevertheless, at the North Pole, if the ice melts, not a gigantic deal for human beings. Although it could be in one sense, but in the sense that the ice is already in the water, as ice cubes would melt in a glass of water, the glass of water is not going to rise and overflow. It's going to remain at the same level. Now, the ice at the southern part of the world, in the Antarctic, is above water. A very great deal of it is above water. The Ross Ice Shelf, for example, and if that melts, then we no longer have the ice cubes in the water, but we suddenly toss lots of ice cubes into the water. Right? Bad. Then the water overflows. Then people on islands around the world that are only a few feet above sea level, or in some cases under and below sea level, well, that land just simply won't be habitable any longer. West of the Rockies, you're on the air. Top of the morning.
@@ -637,10 +655,16 @@ It is indeed. I'll tell you what we'll spend the next segment also on the Bible 
 I don't know. I would say long codes versus short codes on codes that are mathematically significant. The Bible code is a mathematical code. It was, as I said, discovered by a great mathematician. You can go on the internet and find all kinds of silly things that people say about the code, either believing in it or not believing in it, but without substance in either case, because they don't pay attention to the math. When it is statistically way against the odds that a combination of words will appear together, and it consistently happens way against the odds that accurate information about events that happen long after the Bible was written appear together. You have something very interesting. Otherwise, you're playing tennis without a net on a court with no boundaries.
 
 [01:09:26] Art Bell:  
-But when it's statistically punching you in the jaw, you almost don't have any choice, and that comes in the longer codes, where it's just mathematically-
+But when it's statistically punching you in the jaw, you almost don't have any choice, and that comes in the longer codes, where it's just mathematically almost-
 
 [01:09:33] Michael Drosnin:  
-Exactly. It's not just longer codes; is a combination of ingredients. You're looking for the shortest code sequence, the closest proximity of the words, and finally, the only real computer program, which is not available commercially at all, created by the mathematician who discovered the code, which is what I use, which does the mathematics for me. Otherwise, I could not do this at all, and it calculates the meaning mathematically of any particular find. People who don't understand this are simply playing a game, probably not doing very much harm, but simply playing a game. And you can find anything you want if you don't obey the rules, okay.
+Exactly.
+
+[01:09:34] Art Bell:  
+You know, I've got it.
+
+[01:09:34] Michael Drosnin:  
+It's not just longer codes; is a combination of ingredients. You're looking for the shortest code sequence, the closest proximity of the words, and finally, the only real computer program, which is not available commercially at all, created by the mathematician who discovered the code, which is what I use, which does the mathematics for me. Otherwise, I could not do this at all, and it calculates the meaning mathematically of any particular find. People who don't understand this are simply playing a game, probably not doing very much harm, but simply playing a game. And you can find anything you want if you don't obey the rules, okay.
 
 [01:10:33] Art Bell:  
 Mathematical rules.
@@ -896,10 +920,10 @@ Yeah.
 How did that interaction take place?
 
 [01:38:24] Michael Drosnin:  
-I tracked down the man who had led the burglary team, and as I told you, I gave him a very simple choice: it was either going to be a book about him and his cohorts, or a book about Howard Hughes.
+I tracked down the man who had led the burglary team, and as I told you, I gave him a very simple choice: it was either going to be a book about him and his cohorts, or a book about Howard Hughes. And-
 
 [01:38:41] Art Bell:  
-And did they hold that over your head and say, "Look, we wanna be the book"?
+Did they hold that over your head and say, "Look, we wanna be the book"?
 
 [01:38:46] Michael Drosnin:  
 Oh no, the opposite. Do you understand? They would- They had committed a crime. They did not want it reported. Obviously, they would go to jail.
@@ -1730,7 +1754,7 @@ Oh.
 Okay, Hughes flips over the paper, sees the headline, turns to one of his Mormons and says, "What's Watergate?" True story.
 
 [02:25:04] Art Bell:  
-That's really true.
+Oh. That's really true?
 
 [02:25:05] Michael Drosnin:  
 Then proceeds to get up out of bed, put on his own old flying outfit, his snap-brim fedora, and fly again, with one small exception, he takes off all his clothes before he takes flight. Howard Hughes does fly again before he dies,
@@ -2111,19 +2135,19 @@ Well, he had written maybe a bit premature, I believe, right?
 I want it done now. Also, Maheu at first, Howard was trying to make an alliance with the Kennedy group, and Howard wrote a very sharp memo back to him saying, "Bob, you've misunderstood. I don't want an alliance with the Kennedy group. I want to put them on the payroll." You see, he was very direct. Always.
 
 [02:47:15] Art Bell:  
-Really direct. Yes, I can only imagine those moments when he was -
+That's really direct. Yes, I can only imagine those moments when he was -
 
 [02:47:18] Michael Drosnin:  
 He managed even to shock Maheu.
 
 [02:47:19] Art Bell:  
-Well, that's what I was going to say. There must have been moments of indigestion, severe, getting one of those notes. You can only just imagine being handed. You know, the Mormon comes in and hands you the note, directing you to go bribe the president now, and say, "Don't worry, you'd be all right." Basically,
+Well, that's what I was going to say. There must have been moments of indigestion, severe, getting one of those notes. You can only just imagine being handed. You know, the Mormon comes in and hands you the note, directing you to go bribe the president now, and say, "Don't worry, you'd be all right." Basically. Isn't that-
 
 [02:47:38] Michael Drosnin:  
-I've done this kind of business before.
+I've done this kind of business with him before.
 
-[02:47:42] Art Bell:  
-You'd have to think so, so, so hard before you would actually then get up and start doing it.
+[02:47:39] Art Bell:  
+Before. You'd have to think so, so, so hard before you would actually then get up and start doing it.
 
 [02:47:52] Michael Drosnin:  
 But he did it. He did it. Maheu carried out Howard's orders. There's no question of it. He's admitted it. He admitted it under oath to the Senate Watergate Committee.

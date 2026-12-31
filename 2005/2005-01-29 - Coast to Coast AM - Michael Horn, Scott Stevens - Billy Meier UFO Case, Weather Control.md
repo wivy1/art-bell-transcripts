@@ -770,7 +770,13 @@ Came down to May of 2004. It says this one just made me shake my head. How does 
 You know, and I took one picture of that formation. I and I wish now, having gone back and downloaded the pictures from that day's trip, that I had taken a couple of a couple more. But it's a phenomenal picture of I don't know how you describe it. It's a central bar or a central cloud, and then there's a sharp right angle headed west on the lower end of it.
 
 [01:02:54] Art Bell:  
-Okay, I can see a little bit, Scott, where the person who processed this photograph put a little bit too much contrast. I brought up a little too much contrast, but it doesn't change -
+Okay, I can see a little bit, Scott, where the person who processed this photograph put a little bit too much contrast.
+
+[01:03:02] Scott Stevens:  
+Mm-hmm.
+
+[01:03:03] Art Bell:  
+I brought up a little too much contrast, but it doesn't change -
 
 [01:03:06] Scott Stevens:  
 The shape.
@@ -2051,7 +2057,19 @@ Good morning.
 Where are you, sir?
 
 [02:17:15] Caller 1:  
-I am right down the street from Scott, and Scott and I are in Pocatello. And Scott and I are up way past our bedtime. I'm on the other. I'm on the other side of the camera every evening at six and every night.
+I am right down the street from Scott, and Scott and I are in Pocatello.
+
+[02:17:20] Scott Stevens:  
+Oh!
+
+[02:17:20] Caller 1:  
+And Scott and I are up way past our bedtime.
+
+[02:17:23] Art Bell:  
+Okay.
+
+[02:17:23] Caller 1:  
+I'm on the other side of the camera every evening at six and every night.
 
 [02:17:29] Art Bell:  
 Okay, listen, I-
@@ -2258,19 +2276,19 @@ Oh, that was the potential penalty, wasn't it?
 Yes. I wonder if that has any correlation with the chemtrails in the sky and the federal government.
 
 [02:26:56] Scott Stevens:  
-Well -
+Well, other than-
 
 [02:26:57] Art Bell:  
 That's a pretty big connect. How do you make that connection, caller?
 
 [02:27:00] Scott Stevens:  
-Yeah.
+Yeah, other than-
 
 [02:27:01] Caller 4:  
 Well, I'm just wondering if they had that was a precursor to the drug bust. They were spraying something in the air to manipulate communications.
 
 [02:27:11] Scott Stevens:  
-Oh, I think they've they -
+Oh, I think they've- they own the communications.
 
 [02:27:12] Caller 4:  
 You think that's going a little too far.
@@ -2465,7 +2483,13 @@ Oh, okay. And then so will others as the story gets out.
 First-time caller line. You're on the air with Scott Stevens. Hello.
 
 [02:36:56] Caller 6:  
-Hi, Art. Hi, Scott.
+Hi, Art.
+
+[02:36:57] Art Bell:  
+Hi.
+
+[02:36:57] Caller 6:  
+Hi, Scott.
 
 [02:36:58] Scott Stevens:  
 Hi.
@@ -2495,7 +2519,25 @@ Yes.
 And then the ripples are there, and the ripples will be in opposing directions. It's just okay. It's turned on and it's grabbing a hold of that content first, and the cloud forms first at that layer, and then grows from there. And I'm coming to the conclusion that the spraying is connected to the scalar activity, and it's just I really want to say that they know what's going on.
 
 [02:38:48] Art Bell:  
-You know, I must tell you, Scott, I've suspicion for a long time this was going on, and I had wondered when somebody like yourself, a weather person, would come forward and say, "Oh, you're not going to believe what I found." And here you are, the first. Wildcard line. You're on the air with Scott Stevens. Hi.
+You know, I must-
+
+[02:38:49] Scott Stevens:  
+I mean, completely.
+
+[02:38:50] Art Bell:  
+I must tell you, Scott, I've suspicion for a long time this was going on, and I had wondered when somebody like yourself, a weather person, would come forward and say, "Oh, you're not going to believe what I found."
+
+[02:39:03] Scott Stevens:  
+Yeah.
+
+[02:39:03] Art Bell:  
+And here you are,
+
+[02:39:05] Scott Stevens:  
+Yeah.
+
+[02:39:05] Art Bell:  
+The first. Wildcard line. You're on the air with Scott Stevens. Hi.
 
 [02:39:09] Caller 7:  
 Hi, Art. Hi, Scott.
@@ -2570,13 +2612,31 @@ And I want to first commemorate Scott for sticking your neck out. You're going t
 Yes.
 
 [02:42:40] Caller 9:  
-Perhaps you remember they were discussing taking samples, and they were talking about the sludge that was falling out, and I didn't know what happened with that. But the book that I want to talk about is called "A Shield in Space?" and it talks about discussions by the Federation of American Scientists.
+Perhaps you remember they were discussing taking samples, and they were talking about the sludge that was falling out, and I didn't know what happened with that. But the book that I want to talk about is called "A Shield in Space?"
+
+[02:42:55] Scott Stevens:  
+A shield-
+
+[02:42:55] Caller 9:  
+And it talks about discussions by the Federation of American Scientists.
 
 [02:43:00] Scott Stevens:  
 Mm-hmm.
 
 [02:43:01] Caller 9:  
-And they were talking before the chemtrail issue became about public knowledge about doing exactly that. And my suspicions that it is a multi-applicationary purpose seems to be just that. That's why it's hard to identify and put a finger on what it really is and why they're doing it because it is multi-applicationary, such as controlling the weather, such as controlling communications.
+And they were talking before the chemtrail issue became about public knowledge about doing exactly that. And my suspicions that it is a multi-applicationary purpose
+
+[02:43:13] Scott Stevens:  
+Yeah.
+
+[02:43:13] Caller 9:  
+Seems to be just that. That's why it's hard to identify and put a finger on what it really is and why they're doing it because it is multi-applicationary, such as controlling the weather,
+
+[02:43:23] Art Bell:  
+Yes.
+
+[02:43:23] Caller 9:  
+Such as controlling communications.
 
 [02:43:25] Art Bell:  
 Yes, and our you can imagine

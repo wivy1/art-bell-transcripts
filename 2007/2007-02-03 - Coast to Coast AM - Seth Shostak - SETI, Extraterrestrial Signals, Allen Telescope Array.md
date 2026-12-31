@@ -734,7 +734,7 @@ Well, it's not unreasonable, but it is alien sociology, and you know, once again
 That's right.
 
 [01:09:45] Seth Shostak:  
-Well, I'm trying to think of when we've ever followed that here on Earth.
+Well, I'm trying to think of when we've ever followed that here on Earth. Have we ever?
 
 [01:09:49] Art Bell:  
 Never, never, no, no, never.
@@ -938,7 +938,7 @@ Okay, but there are also people who don't like the fact that I'm skeptical about
 Well, I'm sure you do.
 
 [01:24:41] Seth Shostak:  
-I should have you know asbestos BVDs or something right now, I get raked over the coals so often for this. But you know, I respond to people and I ask them, "well, what do you think is the most compelling case, the most compelling evidence that we are being visited?" Because I'm interested in what they think, and you know, I get various answers. But the one answer that seems to crop up more often than any of the others is Roswell. So that's what they
+I should have you know asbestos BVDs or something right now, I get raked over the coals so often for this. But you know, I respond to people and I ask them, "well, what do you think is the most compelling case, the most compelling evidence that we are being visited?" Because I'm interested in what they think, and you know, I get various answers. But the one answer that seems to crop up more often than any of the others is Roswell. So that's what they most often-
 
 [01:25:10] Art Bell:  
 And how do you respond to Roswell?

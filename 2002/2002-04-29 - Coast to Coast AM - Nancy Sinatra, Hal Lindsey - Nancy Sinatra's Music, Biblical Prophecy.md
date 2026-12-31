@@ -392,7 +392,13 @@ For Frank Sinatra Day.
 Wow.
 
 [00:34:02] Nancy Sinatra:  
-And my sister's leaving tomorrow for New York. She's going to throw out the first ball. It's a big family celebration there. I have to be here because I'm getting ready to do my shows down in the desert. We have a lot of stuff coming up, anyway. So AJ's flying in. My daughter Amanda lives here with her husband, and we are going down to Palm Springs because they're giving me a star on the Walk of Stars down there on May 9th. Yay! Yay! Yeah!
+And my sister's leaving tomorrow for New York. She's going to throw out the first ball. It's a big family celebration there. I have to be here because I'm getting ready to do my shows down in the desert. We have a lot of stuff coming up, anyway. So AJ's flying in. My daughter Amanda lives here with her husband, and we are going down to Palm Springs because they're giving me a star on the Walk of Stars down there on May 9th.
+
+[00:34:30] Art Bell:  
+Yay!
+
+[00:34:31] Nancy Sinatra:  
+Yay! Yeah! And-
 
 [00:34:33] Art Bell:  
 Well, you were immortal a long time before the you know that appears, but
@@ -776,10 +782,19 @@ You know it's the kind of place you move to get away from the city and that sort
 Yeah, boy. Well, you know, something comes to mind right away. I always see things in the light of how the ancient prophets predicted things would come together in a scenario just before the end of time as we know it, and there's a there is a prophecy in Second Timothy, chapter 3 that talks about this very thing.
 
 [01:11:43] Art Bell:  
-That's why I read. It starts out with weather, and I could spend the rest of the whole show on that. I won't. I will say though that today in Maryland, of all places, they had an F5 tornado. Now there has never been in all of history in all of history, Hal. There's never been an F5 tornado, 260-mile-per-hour winds recorded in the state of Maryland ever. But that's just today's story. We get stories every. I mean, the poles are melting north and south.
+That's why I read. It starts out with weather, and I could spend the rest of the whole show on that. I won't. I will say though that today in Maryland, of all places, they had an F5 tornado. Now there has never been in all of history in all of history, Hal. There's never been an F5 tornado, 260-mile-per-hour winds recorded in the state of Maryland ever. But that's just today's story.
+
+[01:12:11] Hal Lindsey:  
+Yeah.
+
+[01:12:11] Art Bell:  
+We get stories every- I mean, the poles are melting north and south.
+
+[01:12:15] Hal Lindsey:  
+Yeah.
 
 [01:12:16] Art Bell:  
-Yeah. The Navy's anticipating a new sea at the North Pole and trying to figure out how they're going to cover it. We have got major ice breakoffs from Larsen B went into the water down in the Antarctic. Changes are occurring rapidly now, rapidly all over the world, weatherwise.
+The Navy's anticipating a new sea at the North Pole and trying to figure out how they're going to cover it. We have got major ice breakoffs from Larsen B went into the water down in the Antarctic. Changes are occurring rapidly now, rapidly all over the world, weatherwise.
 
 [01:12:34] Hal Lindsey:  
 Well, this is something that is amazing, Art, because you know some of these things have happened before in history, but the unique thing to our time is that they're all happening in concert with each other at the same time. That's what's unusual because you know a lot of people say when you go through the predicted signs of the Bible, what's going to come together at the last time. They say, well, you know, those things have happened before, and in isolation, these things have happened before. But what Jesus said was, when you see all these things happening, recognize I'm at the door.
@@ -1844,7 +1859,19 @@ Fine.
 Good, thanks.
 
 [03:18:40] Caller 3:  
-I have a question regarding the second coming and the 7-year tribulation. My understanding of Hal's writings and of some others is that once the Antichrist signs the covenant with Israel regarding them rebuilding their temple, that in a sense starts a seven-year clock to Jesus' return. Right, and then I think it's Matthew 24 and some other parts of the Gospels. Jesus says that he does not know of his second coming. The angels do not know of when his second coming will be. That only the Father does, and I guess to me it seems like there's a contradiction there, and I'm just wondering what exactly I'm missing in my interpretation of that scripture.
+I have a question regarding the second coming and the 7-year tribulation. My understanding of Hal's writings and of some others is that once the Antichrist signs the covenant with Israel regarding them rebuilding their temple, that in a sense starts a seven-year clock
+
+[03:18:58] Hal Lindsey:  
+Right.
+
+[03:18:58] Caller 3:  
+To Jesus' return.
+
+[03:19:00] Hal Lindsey:  
+Right.
+
+[03:19:00] Caller 3:  
+And then I think it's Matthew 24 and some other parts of the Gospels. Jesus says that he does not know of his second coming. The angels do not know of when his second coming will be. That only the Father does, and I guess to me it seems like there's a contradiction there, and I'm just wondering what exactly I'm missing in my interpretation of that scripture.
 
 [03:19:24] Art Bell:  
 Okay.
@@ -1874,10 +1901,22 @@ Well, I don't think liberalism could quite carry the enormity of what the decept
 I mean, the beginnings of it.
 
 [03:20:38] Hal Lindsey:  
-Yeah, deceit. Yeah, I think the departure from truth, the you know, going toward relativism and away from absolute concept of truth, all of those things contribute to it. But let's see. Your first question was about how quickly could that temple be built? I believe with all of planning and the way it's been mapped out, it could be done in six months.
+Yeah.
+
+[03:20:38] Caller 4:  
+The seed.
+
+[03:20:39] Hal Lindsey:  
+Yeah, I think the departure from truth, the you know, going toward relativism and away from absolute concept of truth, all of those things contribute to it. But let's see. Your first question was about how quickly could that temple be built? I believe with all of planning and the way it's been mapped out, it could be done in six months.
+
+[03:21:06] Caller 4:  
+Ooh.
+
+[03:21:06] Art Bell:  
+Wow! Wow!
 
 [03:21:08] Caller 4:  
-Wow! Wow! We're right on schedule then.
+So we're right on schedule then.
 
 [03:21:10] Hal Lindsey:  
 Yes, I think so.
@@ -1949,7 +1988,13 @@ No matter what you believe, we began the show this way, and we'll probably wind 
 Well, I think that people need to study why they're doing that. That's why I wrote this new book called Vanished. I go into the scriptures on those things, and I believe that you know if you compare scripture with scripture, you find the one position that's virtually impossible is the post-tribulation rapture. The reason is because when Christ says He comes for the believer, that every believer is snatched up to meet Him and changed from mortal to immortal. Now, if that takes place at the end of the tribulation, at the second coming, that means that every living believer will have just been taken off the earth and translated into immortality. Then you run into trouble with Matthew chapter 25, where it says that the first thing Christ does when He returns to the earth in the second coming is He divides the believers from the unbelievers. Well, if the rapture had just taken place, that would have already been done, and only the believing survivors go into the new kingdom to repopulate the earth. If the rapture just occurred, you'd have no mortals that could bear children; that all be immortals. So that's just one of the reasons I take up in my new book, "The Vanished," and I think that the biggest problem is people do not know exactly what is taught about any of these views anymore. They need more study on.
 
 [03:35:07] Art Bell:  
-How about this? Just throw this out. What if the rapture is in fact a nuclear war? In other words, the believers are destroyed in a nuclear holocaust, while those who remain suffer what would be better off for the dead. I mean, you'd rather be dead. They say that of a nuclear war, better to be dead than live through what would be afterwards.
+How about this? Just to throw this out.
+
+[03:35:11] Hal Lindsey:  
+Yeah.
+
+[03:35:12] Art Bell:  
+What if the rapture is in fact a nuclear war? In other words, the believers are destroyed in a nuclear holocaust, while those who remain suffer what would be better off for the dead. I mean, you'd rather be dead. They say that of a nuclear war, better to be dead than live through what would be afterwards.
 
 [03:35:34] Hal Lindsey:  
 Well, that's true. The only difference, though, is it's very explicit how this takes place. It says two people will be working at the mill. One will be taken, the other one be left. Two people will be in one bed. One will be taken, the other one be left. And it says it's a sudden, instantaneous thing, where it's rather a snatching away of the individual than being killed.

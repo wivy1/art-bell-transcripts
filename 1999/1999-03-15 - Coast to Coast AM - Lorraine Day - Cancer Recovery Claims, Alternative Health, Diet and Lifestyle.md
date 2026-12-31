@@ -362,7 +362,7 @@ Yes.
 Yeah, we've got that one. We've had that up for quite a while.
 
 [00:33:58] Caller 7 (Chris):  
-No, it's a different one than on the airplane. And when the night was.
+No, it's a different one than on the airplane. And when, the night I was listening-
 
 [00:34:03] Art Bell:  
 You mean it's a different airplane?
@@ -1723,19 +1723,22 @@ Well, that's not the only thing, doctor.
 Pardon?
 
 [02:15:53] Caller 16:  
-Because I am also a learned colleague, as you are, and there's other factors. You have to take all the factors into consideration.
+Because I am also a learned colleague, as you are, and there's other factors. You have to take all the factors into consideration. Am I not?
 
-[02:16:01] Lorraine Day:  
+[02:16:01] Art Bell:  
 Like what? Like what?
 
 [02:16:04] Caller 16:  
-Like what? Like a plaque along the.
+Like what? Like a plaque along the lining.
 
 [02:16:06] Lorraine Day:  
 That's what I said.
 
 [02:16:09] Caller 16:  
 Pardon?
+
+[02:16:09] Art Bell:  
+Yep.
 
 [02:16:09] Lorraine Day:  
 That's what I said.
@@ -1750,13 +1753,25 @@ I said there is fat in the vessels, which is, of course, what plaque is.
 Okay, and perhaps what else? What else could there be? Maybe like predisposition, your history, your family's history, that kind of thing. Would that be part of it, doctor?
 
 [02:16:27] Lorraine Day:  
-Well, that's very small part of it. There's very, very little. There's very little blood pressure that is genetic.
+Well, that's very small part of it. There's very little-
 
-[02:16:33] Caller 16:  
-Heart disease. The biggest. The biggest thing in heart disease is your history, your family.
+[02:16:29] Caller 16:  
+Small part of it?
+
+[02:16:30] Lorraine Day:  
+There's very little blood- high blood pressure that is genetic.
+
+[02:16:31] Caller 16:  
+Oh, Doctor, come on now. Heart disease. The biggest. The biggest thing in heart disease is your history, your family.
 
 [02:16:38] Lorraine Day:  
-No, it isn't. No, it isn't. I'm sorry, it is not.
+No, it isn't.
+
+[02:16:39] Caller 16:  
+Your family. Come on now.
+
+[02:16:39] Lorraine Day:  
+No, it isn't. I'm sorry, it is not.
 
 [02:16:43] Caller 16:  
 Oh, Doctor Day, I'm so sorry, but history number one. When a patient or a client, whatever you want to call it, person, when they comes in, the first thing you do is get a history from them.
@@ -1951,16 +1966,40 @@ All right.
 Okay. First of all, orange juice. You don't want to drink more than one glass of orange juice a day, because that does not have the same antioxidant effect that the carrot juice has. Okay. Apple juice, yes, apple is very good, and I mix the apple in with the carrot and the apple in with the green leafy vegetable juice, which you'll see on the plan, and that is very beneficial. But you need carrots are one of the best antioxidants, and you need all of the vitamins that are in the green leafy vegetable juice. Now, when you talk about olive oil and vinegar,
 
 [02:24:57] Caller 18:  
-No, no, I mean olive oil and garlic. I mean, are they claimed?
+No, no, I mean olive oil and garlic. I mean, are the claims that-
 
 [02:25:00] Lorraine Day:  
-Olive oil and garlic for what? You mean like a dress salad dressing?
+Well, olive oil and garlic-
+
+[02:25:01] Caller 18:  
+Yeah.
+
+[02:25:01] Lorraine Day:  
+For what? You mean like a dress salad dressing?
 
 [02:25:04] Caller 18:  
 Well, no, but I've heard that you know putting that in your diet, you know, I've heard these wonderful, almost like this is like a miracle thing with olive oil and garlic. I just want to get your opinion.
 
 [02:25:13] Lorraine Day:  
-Well, the thing is, see, there are no quick fixes. All right, understand. There are no quick fixes, and garlic has a lot of antibiotic effects. But you have to be careful because garlic is very pungent. It's very strong, and it can be can have a very irritating effect. The best oil. If you have a serious disease,
+Well, the thing is, see, there are no quick fixes.
+
+[02:25:15] Caller 18:  
+Oh, I understand.
+
+[02:25:16] Lorraine Day:  
+There are no quick fixes, and garlic has a lot of antibiotic effects.
+
+[02:25:21] Caller 18:  
+Right.
+
+[02:25:21] Lorraine Day:  
+But you have to be careful because garlic is very pungent. It's very strong, and it can be can have a very irritating effect.
+
+[02:25:28] Caller 18:  
+Mm-hmm.
+
+[02:25:29] Lorraine Day:  
+The best oil. If you have a serious disease,
 
 [02:25:33] Caller 18:  
 Right.

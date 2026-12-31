@@ -200,7 +200,7 @@ Well, when I was fighting my way through the de-education system, better known a
 You're certainly right about one thing. Maybe being a rogue scholar and you know predicting things and being uptight with Nostradamus and all the rest of it makes it easy to predict the future. Is not so hard to predict. You said it yourself. We keep repeating the past. Now, why? Why do we keep repeating the past? You would think through some sort of genetic memory or God knows what we would not repeat the past, particularly the bad stuff. But we do again and again and again. Why?
 
 [00:47:48] John Hogue:  
-This is the subject of the last 30-plus years of my study. It's taken me three times around the world trying to answer that question for my readers and all the books that I've written from my direct experience. I would say that, and that's an important thing. If you look deep into yourself, you are a microcosm of the whole human potential and problem. And so, and meditation has helped me to look at myself and look at the things and how I started acting in a way that repeats the past and calls it the future and makes it a misery. And a lot of it, I think, has less to do with genetics and far more to do with the way societies sort of allow people to accidentally, on purpose, repeat those things. They when somebody give you an example when somebody says to somebody, "You're born in this part of the world, therefore, you will be a Christian, or you will be a Jew, or you will be a Muslim, and there's no question about it." As a child, dependent on those big giants that are your parents, your pedagogues, your priests, and politicians, you to live and be loved, you will have to learn pretty quick to start seeing that the emperor isn't naked, and that the emperor's new clothes are wonderful, and you are an adherent to it, you identify with it, you'll even go to war for those emperor's new clothes. And so it's almost a cosmic joke because a lot of people. I mean, one time I had this amazing interview with Shirley MacLaine on her show, and for one hour we just talked about one topic was what does evil have a conscience? Does it plan things? And my response was it just looks like it does, just like it's true. A shadow is real because it's reflecting the real, but we get kind of in a habit of looking at shadows as the reality. We're sort of training every generation does it to every generation, so every generation is doomed to repeat.
+This is the subject of the last 30-plus years of my study. It's taken me three times around the world trying to answer that question for my readers and all the books that I've written from my direct experience. I would say that, and that's an important thing. If you look deep into yourself, you are a microcosm of the whole human potential and problem. And so, and meditation has helped me to look at myself and look at the things and how I started acting in a way that repeats the past and calls it the future and makes it a misery. And a lot of it, I think, has less to do with genetics and far more to do with the way societies sort of allow people to accidentally, on purpose, repeat those things. They when somebody give you an example when somebody says to somebody, "You're born in this part of the world, therefore, you will be a Christian, or you will be a Jew, or you will be a Muslim, and there's no question about it." As a child, dependent on those big giants that are your parents, your pedagogues, your priests, and politicians, you to live and be loved, you will have to learn pretty quick to start seeing that the emperor isn't naked, and that the emperor's new clothes are wonderful, and you are an adherent to it, you identify with it, you'll even go to war for those emperor's new clothes. And so it's almost a cosmic joke because a lot of people. I mean, one time I had this amazing interview with Shirley MacLaine on her show, and for one hour we just talked about one topic was what- does evil have a consciousness? Does it plan things? And my response was it just looks like it does, just like it's true. A shadow is real because it's reflecting the real, but we get kind of in a habit of looking at shadows as the reality. We're sort of training every generation does it to every generation, so every generation is doomed to repeat.
 
 [00:49:59] Art Bell:  
 Well, let me give you two examples. One at the macro level, women tend to marry the same kind of jerks who beat them up time after time after time after time. That's a macro example. A bigger example would be our country, which goes to war again and again and again and again, even if we don't really need to, we almost manufacture reasons go to war and we go to war. So it's true. History repeats itself, and I just can't figure it out.
@@ -1273,7 +1273,7 @@ What is it? Yes, what is it? What is it? What is it?
 Okay, the first thing is we don't live in a democracy. We will confront the fact that we live in a mobocracy, where the mob rules, and that usually leads inherently into a period of fascism, which I'm talking about.
 
 [02:34:36] Art Bell:  
-If it's not democracy, I'm sorry, John. If it's not democracy, how can we get beyond it?
+If it's not democracy, I'm sorry, John. If it's not democracy, how can we get beyond it? Huh?
 
 [02:34:42] John Hogue:  
 I'm, I'm, yeah, I know, I know. You want it quick, but you guys keep asking profound questions. You're going to have to have a little patience. So there's nobody out there. But you're making profound. Wait a minute. You're making a profound talk. If you keep talking, I can't. I know that. Go through the process.
@@ -1281,14 +1281,14 @@ I'm, I'm, yeah, I know, I know. You want it quick, but you guys keep asking prof
 [02:34:59] Art Bell:  
 I know, John, but you destroyed your own premise by saying what's beyond democracy, and then you said we don't have democracy.
 
-[02:35:07] John Hogue:  
-No,
+[02:35:06] John Hogue:  
+No. No, I-
 
 [02:35:08] Art Bell:  
-She did.
+Yes, you did.
 
 [02:35:09] John Hogue:  
-No, I. Let me finish my sentence.
+No, I- let me finish my sentence.
 
 [02:35:12] Art Bell:  
 Go ahead.

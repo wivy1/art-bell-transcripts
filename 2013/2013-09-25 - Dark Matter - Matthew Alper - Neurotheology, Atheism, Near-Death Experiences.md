@@ -1724,13 +1724,13 @@ That what?
 You just threw it out.
 
 [02:20:32] Matthew Alper:  
-Yes, there sure. Look, there are people making claims every day. People wander off the streets: "I spoke to God." Do you concede to every one of those claims?
+Yes, there sure. Look, Art, there are people making claims every day. People wander off the streets: "I spoke to God." Do you concede to every one of those claims?
 
 [02:20:43] Caller 2:  
 No, he may or may not have. He probably can't produce proof of it. As long as he's being harmless enough, he's okay to have his belief there.
 
 [02:20:54] Matthew Alper:  
-I'm not saying he cannot believe. You want to believe that UFOs live in your home? Go for it. I don't care what people believe. I don't care at all. All I'm doing is laying out a hypothesis for a theory that suggests that human beings are genetically hardwired to perceive a spiritual reality, and that's where all of our belief systems come from. And it's an evolutionary adaptation that makes us a more survivable animal in a world in which we know the terror of death. That's all I'm saying. I didn't say it's bad. You believe whatever you want. If it makes you happy, again, believe in the Great Big Bird, believe in Sea Monkeys, Ronald McDonald. I don't care. If it makes you happy, if it floats your boat, awesome. I would never condemn anyone.
+Hey, I'm not saying he cannot believe. You want to believe that UFOs live in your home? Go for it. I don't care what people believe. I don't care at all. All I'm doing is laying out a hypothesis for a theory that suggests that human beings are genetically hardwired to perceive a spiritual reality, and that's where all of our belief systems come from. And it's an evolutionary adaptation that makes us a more survivable animal in a world in which we know the terror of death. That's all I'm saying. I didn't say it's bad. You believe whatever you want. If it makes you happy, again, believe in the Great Big Bird, believe in Sea Monkeys, Ronald McDonald. I don't care. If it makes you happy, if it floats your boat, awesome. I would never condemn anyone.
 
 I would only condemn people if they try to push their views into my legislation. So if somebody comes out there and says, well, we represent the majority, so you have to believe in the great big bird too, and you have to do rituals that suggest you believe, and you have to wear the color red because that's the color of our belief system. That's where I'll stand up.
 

@@ -1877,7 +1877,13 @@ Yes. Now, also one of the things that's interesting is the Quran orders Muslims 
 So the religious summit idea is a non-starter.
 
 [02:22:21] Craig Winn:  
-It's a non-starter. Gotcha. The only people that would participate in such a discussion would be what the Quran defines as the hypocrites, the peaceful Muslims, and they don't represent the drive, the control mechanism of the religion. It's kind of like a bad Nazi in World War II.
+It's a non-starter.
+
+[02:22:21] Art Bell:  
+Gotcha.
+
+[02:22:22] Craig Winn:  
+The only people that would participate in such a discussion would be what the Quran defines as the hypocrites, the peaceful Muslims, and they don't represent the drive, the control mechanism of the religion. It's kind of like a bad Nazi in World War II.
 
 [02:22:36] Art Bell:  
 In fact, actually, the participants probably would have a jihad declared against them.
@@ -1886,10 +1892,10 @@ In fact, actually, the participants probably would have a jihad declared against
 That is correct. They'd be killed.
 
 [02:22:42] Art Bell:  
-Gotcha. West of the Rockies, you're on. Way onwards
+Gotcha. West of the Rockies, you're on the air.
 
 [02:22:44] Craig Winn:  
-At that. With killed.
+That's why Anwar Sadat was killed.
 
 [02:22:45] Art Bell:  
 Oh, with Craig Winn. Hello.
@@ -1910,10 +1916,43 @@ He does have a point there.
 Yes, he does.
 
 [02:23:17] Caller 10:  
-Also, I don't think circling an oil field is going to help. It's going to also alienate the whole world and make, especially whenever they're already part of the United Nations and considered a sovereign nation, not a private fiefdom or kingdom. And also,
+Also, I don't think circling an airfie- an oil field is going to help. It's going to also alienate the whole world and make, especially whenever they're already part of the United Nations and considered a sovereign nation, not a private fiefdom or kingdom. And also-
 
 [02:23:35] Art Bell:  
-All right, you stop there. Let's take these one at a time. I mean, okay, but we'll get to it. Don't worry. Okay, great. Breath. Take a deep breath. That one's really important because that was your suggested remedy for this: that we surround the oil fields and act as though we were still holding on to the lease and had a right to be there, right?
+All right,
+
+[02:23:35] Caller 10:  
+Are you also-
+
+[02:23:36] Art Bell:  
+Stop, stop there.
+
+[02:23:37] Craig Winn:  
+Okay. Let me say, I think-
+
+[02:23:37] Art Bell:  
+Let's take these one at a time. I mean, that-
+
+[02:23:38] Caller 10:  
+I got another really big-
+
+[02:23:39] Art Bell:  
+Okay, but we'll get to it. Don't worry.
+
+[02:23:40] Caller 10:  
+Okay, great.
+
+[02:23:41] Craig Winn:  
+Yes.
+
+[02:23:41] Art Bell:  
+Breath. Take a deep breath. That one's really important because that was your suggested remedy for this: that we surround the oil fields
+
+[02:23:46] Craig Winn:  
+Right.
+
+[02:23:47] Art Bell:  
+And act as though we were still holding on to the lease and had a right to be there, right?
 
 [02:23:51] Craig Winn:  
 Right. Well, the first, I recognize that it would take tremendous courage on George Bush's part to expose the truth about the fundamentalists and the direct link between fundamentalism and terrorism. But if you're going to commit hundreds of billion dollars of taxpayers' money and you're going to commit the lives of the best men and women in your country, you owe it to them to tell them the truth. And if you don't, if you're not willing, you don't have the courage to tell them the truth, then don't go.

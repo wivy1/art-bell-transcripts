@@ -2078,10 +2078,16 @@ It gets a little more crowded, not a heck of a lot more crowded. I mean, if Andr
 Right.
 
 [02:12:26] Seth Shostak:  
-And now that turns out to be about a number. I'll give you the number. It's ten to the minus forty three seconds after the Big Bang. So that's a decimal point forty two zeros and then a one second after the Big Bang. Anything earlier than that, the physics doesn't work anymore. Okay, so we're kind of stuck. We're up against a wall there, and of course, a lot of people are kind of interested in what happens at zero.
+And now that turns out to be about a number. I'll give you the number. It's ten to the minus forty three seconds after the Big Bang. So that's a decimal point forty two zeros and then a one second after the Big Bang. Anything earlier than that, the physics doesn't work anymore. Okay, so we're kind of stuck. We're up against a wall there, and of course, a lot of people are kind of interested in what happens at zero, of course.
 
 [02:12:48] Art Bell:  
-Of course, or a millisecond before. So this is where you either embrace the concept of a creator, or wait until physics finds out something that it doesn't know now.
+Of course, or a millisecond before. So this is where you either embrace the concept of a creator,
+
+[02:12:55] Seth Shostak:  
+Right.
+
+[02:12:56] Art Bell:  
+or wait until physics finds out something that it doesn't know now.
 
 [02:12:59] Seth Shostak:  
 That's right. That's right.

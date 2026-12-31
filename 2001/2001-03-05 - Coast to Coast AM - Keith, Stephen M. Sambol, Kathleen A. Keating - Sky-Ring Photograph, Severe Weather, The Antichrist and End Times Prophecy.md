@@ -2636,13 +2636,22 @@ Okay.
 This Antichrist, is there an English person that is speaking for him?
 
 [02:15:59] Kathleen A. Keating:  
-How do you want me to answer that, Art? Without a name?
+How do you want me to answer that, Art?
+
+[02:16:01] Art Bell:  
+Without a name?
 
 [02:16:02] Caller 7:  
 Well, without a name, sure.
 
 [02:16:03] Kathleen A. Keating:  
-I wouldn't say he's English. I would say he's from Great Britain. He's from Great Britain, but I wouldn't say he's English.
+I wouldn't say he's English. I would say he's from Great Britain.
+
+[02:16:08] Caller 7:  
+He's from Great Britain.
+
+[02:16:08] Kathleen A. Keating:  
+But I wouldn't say he's English.
 
 [02:16:10] Caller 7:  
 Okay. And-
@@ -2650,8 +2659,17 @@ Okay. And-
 [02:16:13] Art Bell:  
 So you're on the right track, obviously.
 
-[02:16:14] Caller 7:  
-Yeah. Let me ask you one more question, just to make sure. Is this Antichrist organization tied into what would my wording be? The healing of the earth.
+[02:16:14] Kathleen A. Keating:  
+Yeah.
+
+[02:16:15] Caller 7:  
+Well, let me ask you one more question, just to make sure.
+
+[02:16:17] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:16:21] Caller 7:  
+Is this Antichrist organization tied into what would my wording be? The healing of the earth.
 
 [02:16:36] Kathleen A. Keating:  
 Yes.
@@ -3158,7 +3176,7 @@ Slow down, Bill.
 I'm trying to say that modern-
 
 [02:38:03] Art Bell:  
-Bill, Bill.
+Bill, Bill, Bill.
 
 [02:38:04] Caller 14 (Bill):  
 Yes.
@@ -3850,23 +3868,29 @@ And I wish he was still around to help us. My question, I guess, to Kathleen, Se
 [03:05:50] Kathleen A. Keating:  
 Well, I believe that.
 
-[03:05:51] Caller 23 (Cliff):  
+[03:05:51] Art Bell:  
 Yeah, so do I.
 
-[03:05:52] Kathleen A. Keating:  
-That would release him from his oath.
+[03:05:51] Caller 23 (Cliff):  
+Because that would release him from his oath.
 
-[03:05:54] Caller 23 (Cliff):  
-No, I, I,
+[03:05:53] Kathleen A. Keating:  
+Absolutely.
 
-[03:05:55] Art Bell:  
-I agree with you, caller.
+[03:05:54] Art Bell:  
+No, I, I, I agree with you, caller. I-
 
 [03:05:56] Kathleen A. Keating:  
-He would have let the truth be known. I think he would have.
+He would have let the truth be known. I think he would have-
 
-[03:06:00] Caller 23 (Cliff):  
-I think so too. Declared it, yeah. And he being the only one out there who had the authority, as he always put it, to question the Pope and the Vatican. Also, Art, I don't believe you should interview the this Antichrist because you don't have the protection of Father Martin.
+[03:06:00] Art Bell:  
+I think so too.
+
+[03:06:01] Kathleen A. Keating:  
+Declared it.
+
+[03:06:02] Caller 23 (Cliff):  
+Yeah. And he being the only one out there who had the authority, as he always put it, to question the Pope and the Vatican. Also, Art, I don't believe you should interview the this Antichrist because you don't have the protection of Father Martin.
 
 [03:06:25] Art Bell:  
 No, I don't have very much protection at all. Thank you very much. Not according to most of what I've heard tonight. If the faith is what gives you protection, I'm in big trouble. So you raise a very good point.
@@ -4121,7 +4145,7 @@ Hi, I'm Matt from Minneapolis, Minnesota. Listening on AM 1500.
 Yes, sir.
 
 [03:19:45] Caller 27 (Matt):  
-And my question. I'm going to try to keep it simple here because I have so many questions. But to start out, I guess, do you believe? I know the Antichrist is. It's all going to happen, and the Messiah will appear, and God will come at the end. But will there be any like earthly warriors sent from God, actually human form?
+And my question. I'm going to try to keep it simple here because I have so many questions. But to start out, I guess, do you believe? I know the Antichrist is. It's all going to happen, and the Messiah will appear, and God will come at the end. But will there be any like earthly warriors sent from God, actually human form, that will-
 
 [03:20:11] Kathleen A. Keating:  
 Absolutely, absolutely.

@@ -1360,7 +1360,7 @@ Art. This is Rich out in Minnesota.
 Yes, sir.
 
 [02:08:16] Caller 3 (Rich):  
-My question-I have something to add that might be connected to my question, but my question is: when these people buy these courses, will you do like investigation, background check, like maybe at Remote View?
+My question-I have something to add that might be connected to my question, but my question is: when these people buy these courses, will you do like investigation, background check, like maybe remote view 'em?
 
 [02:08:31] Art Bell:  
 Oh, in other words, are you going to qualify the people you sell these things to, Ed, in any way at all?

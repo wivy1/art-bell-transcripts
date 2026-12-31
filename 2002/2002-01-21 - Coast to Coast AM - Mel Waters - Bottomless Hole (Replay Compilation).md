@@ -1004,7 +1004,7 @@ Hello, Terry. Oh, you up in Washington again? Yeah.
 You're right. Well, I was wondering about how much does 15 miles of fishing line weigh?
 
 [00:29:14] Mel Waters:  
-I have no idea. I'm just letting that sucker go down. I have not.
+I have no idea. I'm just letting that sucker go down. I have not reeled it in.
 
 [00:29:18] Caller 8 (Terry):  
 What if you've already hit the bottom and you got a pound of fishing line on it?
@@ -1058,7 +1058,13 @@ Yeah, yeah, yeah. But there-
 And-
 
 [00:30:16] Art Bell:  
-There would be so much line down there by then, but-
+There would be so much-
+
+[00:30:17] Caller 8 (Terry):  
+And-
+
+[00:30:17] Art Bell:  
+line down there by then, but he-
 
 [00:30:18] Caller 8 (Terry):  
 What pound test line is it?
@@ -1298,7 +1304,13 @@ Sure.
 First of all, if he's putting line down the well, let's say-
 
 [00:35:20] Art Bell:  
-Wait a minute, sir. We've got to stop this because people are going to call it a well. There has never been, there's never been any water found in this hole.
+Wait a minute, sir. We've got to stop this because people are going to call it a well. There has never been-
+
+[00:35:24] Caller 11 (Conrad):  
+Oh, okay. Well, a hole.
+
+[00:35:25] Art Bell:  
+There's never been any water found in this hole.
 
 [00:35:28] Caller 11 (Conrad):  
 Okay, a hole.
@@ -4128,7 +4140,7 @@ Absolutely, that-
 Near the hole?
 
 [02:36:57] Mel Waters:  
-Absolutely, because I've had other plants there that were not native to the hole property that did not have similar results. So I know that-
+That's absolutely, because I've had other plants there that were not native to the hole property that did not have similar results. So I know that-
 
 [02:37:08] Art Bell:  
 Huh.
@@ -4470,13 +4482,19 @@ And so basically, I had lost all rights to the property out there. Period. The s
 Oh, it's pretty generous.
 
 [02:48:28] Mel Waters:  
-Yeah, I would.
+Yeah, I would say-
 
 [02:48:29] Art Bell:  
-I would say that would keep her. Well, she must have smelled the color of the money. I mean,
+Think that would keep her. Well, she must have smelled-
+
+[02:48:32] Mel Waters:  
+Someone talk- someone-
+
+[02:48:33] Art Bell:  
+the color of the money. I mean,
 
 [02:48:35] Mel Waters:  
-Basically, I figured.
+Basically, I figured, well-
 
 [02:48:36] Art Bell:  
 She must have known if you were giving her $25,000, there was a lot more-
@@ -4497,7 +4515,13 @@ Well, yeah, but if she's got control of the property now, then she's probably ma
 She's dealing with them, yes,
 
 [02:48:52] Art Bell:  
-With them. And you're out in the cold, and you get left with the bums in San Francisco and no back teeth.
+With them.
+
+[02:48:53] Mel Waters:  
+Mm-hmm.
+
+[02:48:54] Art Bell:  
+And you're out in the cold, and you get left with the bums in San Francisco and no back teeth.
 
 [02:48:58] Mel Waters:  
 I'm down there in a really ugly part of town. I got to tell you, there I don't have any back teeth. You know, I don't even have my belt buckle. And you know, right now I'm at the point there where I'm actually, you know, I don't know. You could probably tell I'm a smoker, but I'm actually having to sell plasma in order to buy cigarettes. That's how bad I am right now.
@@ -4746,7 +4770,7 @@ You know, I do wish I was there. I got to tell you, on the beaches in Australia,
 I've heard that, Mel.
 
 [02:58:58] Mel Waters:  
-I mean, it's gorgeous. More ways than one out there.
+I mean, it's gorgeous. More ways than one out there. I love that-
 
 [02:59:03] Art Bell:  
 So the money's gone.

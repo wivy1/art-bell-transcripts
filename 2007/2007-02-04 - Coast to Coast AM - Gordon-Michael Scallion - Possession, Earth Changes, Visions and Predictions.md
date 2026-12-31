@@ -80,7 +80,7 @@ Yeah, we usually have to clean up their mess.
 Yeah, that's right.
 
 [00:15:07] Caller 1 (Jeff):  
-Thank you.
+Thank you for taking my call.
 
 [00:15:07] Art Bell:  
 Okay, well, listen. Thank you very much for the call. I hope that we don't go to war with Iran. We don't need another war. But if it has to be, it has to be. David in Louisville, Kentucky asks, "Are you taking Airyn sightseeing around the country so she doesn't think the whole place looks like Saudi Arabia?" Do you know what she thought it would be like here? She thought it would be like portions of Kuwait, and she was thinking there would be we'd have a house among large hills of blowing, drifting sand. That was her image of the desert, and she was happily surprised to find out. Indeed, that is not at all what it's like. Luella in - here in Pahrump. Oh, be darned! Listening to KNYE FM 95.1, says, "Did you hear anything about three cougars sighted in South Pahrump?" Heard about it on TV. A female with some good size cubs. No, I had not heard about it, but I sure would love to see them myself, at a bit of a distance. Tim in Wisconsin, you're on the air.
@@ -746,7 +746,7 @@ No, please do.
 But I really do see nuclear exchange there, but not the kind of nuclear exchange that we you know you might draw your images to of seeing the large mushroom clouds wiping out a whole country, I see these more as like I guess you would call them tactical nukes. I'm not familiar enough with them to talk, you know, specific about it. But one of the visions I've had was that I saw a group of commandos being dropped off in a helicopter, and I could see the insignia, which was a star, the Star of David, on the helicopter. And it's nighttime, and I see these group of commandos, and I don't know, a couple dozen, I think. And then that vision changes, and I see another image, and I see a map of the Middle East, and I clearly recognize the border of Iraq and Iran. The next thing I see is these kind of cruise missiles hugging the ground, and they're coming from multiple directions. They're not all coming from like one ship or one airplane, but multiple directions. And I watch the vision as these missiles go to their targets, and many of them are in isolated areas. They're not in you know things that you see visibly above ground, but they then go up high. I don't know how high, but very high, and then turn around and go straight down. And as they go straight down, I see them hit the ground, and then I see this mushroom cloud coming up. And so it's not a huge cloud, but it's clearly some kind of a nuclear device. And I see five or six of those happening at the same time.
 
 [01:11:19] Art Bell:  
-And you see these detonating on the border area of Iraq?
+And you see these detonating on the border area of Iraq and Iran?
 
 [01:11:24] Gordon-Michael Scallion:  
 Well, they're in Iran.
@@ -754,8 +754,8 @@ Well, they're in Iran.
 [01:11:26] Art Bell:  
 They're in Iran. Oh, I can see that happening.
 
-[01:11:28] Gordon-Michael Scallion:  
-But they're in different locations. It's not like it's one community or one city. They're in different places. There's like four or five different places that are separated by hundreds of miles between them. And so I don't understand that at all. You know, I look at a map. You know, and nobody really knows where these facilities are if they have facilities like that. I mean, I know they.
+[01:11:27] Gordon-Michael Scallion:  
+They're in Iran, but they're in- but they're in different locations. It's not like it's one community or one city. They're in different places. There's like four or five different places that are separated by hundreds of miles between them. And so I don't understand that at all. You know, I look at a map. You know, and nobody really knows where these facilities are if they have facilities like that. I mean, I know they.
 
 [01:11:50] Art Bell:  
 Well, if anybody knows, it would be Israel.
@@ -797,7 +797,13 @@ I think you're absolutely right. And what's happening is that videotapes, you kn
 Right.
 
 [01:16:20] Gordon-Michael Scallion:  
-And if you take a society and your and the general theme of the society of your children is to promote violence against this enemy, and that you are going to-that that's your duty to even die for it. And we're talking about kids that are five, six, seven, eight years old. When you take a society and do that to that, it can only go one way. I mean, it would take generations to modify the things that are going on now. And typically, that goes the way of Nazi Germany. You know, it goes the way where there's total devastation, and then a rebuilding occurs. You know, and so now you know we have. If we look at Japan and Germany, we see, you know, we see democracy, we see thriving communities, we see people getting along, but not before there was this cleansing, and I think that the Middle East is going to go through a cleansing.
+And if you take a society and your and the general theme of the society of your children is to promote violence against this enemy,
+
+[01:16:31] Art Bell:  
+Right.
+
+[01:16:31] Gordon-Michael Scallion:  
+And that you are going to- that that's your duty to even die for it. And we're talking about kids that are five, six, seven, eight years old. When you take a society and do that to that, it can only go one way. I mean, it would take generations to modify the things that are going on now. And typically, that goes the way of Nazi Germany. You know, it goes the way where there's total devastation, and then a rebuilding occurs. You know, and so now you know we have. If we look at Japan and Germany, we see, you know, we see democracy, we see thriving communities, we see people getting along, but not before there was this cleansing, and I think that the Middle East is going to go through a cleansing.
 
 [01:17:20] Art Bell:  
 Well, the difference, of course, between then and now is then there was regional destruction. Now, atomic weapons offer us the possibility of the you know the virtual end of the world as we know it, if it gets out of hand.
@@ -1052,7 +1058,7 @@ Okay, Gordon, you did predict some extremely ominous earth changes that did not 
 You know, I clearly missed it, and you know, as I started seeing those visions and sharing those visions in the '80s, and then into the '90s, you know, we saw a pattern of things, and I had I was given a whole series of events that would have occurred, which was like Northridge and different things in Mount St. Helens, and so you know that confidence level was that these things have happened that I've you know put in print would happen. They did happen, and so it looked like the pattern was moving towards this time period, and unfortunately, you know, it's hard to pinpoint a date, but the pressure at that time for me was that from everybody was to especially television, was to bracket a time period, you know. And I said, well, you know, the warning signs are here, and so the next warning sign probably will be that we're going to see a splitting of the United States. And so it was a case of just missing the date. I don't at all believe that is it has gone away. You know that event is there. There's too many people who have similar visions of that. It wasn't -
 
 [01:53:01] Art Bell:  
-True.
+That's quite true.
 
 [01:53:02] Gordon-Michael Scallion:  
 It wasn't just me. I may have been the first one out there, one of the first ones out there. But there were many people, and we don't know each other, didn't communicate with each other, but yet we were seeing the same thing.

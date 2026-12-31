@@ -20,7 +20,13 @@ Hi, Art. This is Fred out of McKeesport. I’d like to speak a little bit about 
 Hi, Fred.
 
 [00:12:03] Caller 1 (Fred):  
-Hey, I'll tell you what. You know, this is purely, purely selfish of me, and probably most of your listeners. I am so happy that you now have two days off a week. Thank you, and
+Hey, I'll tell you what. You know, this is purely, purely selfish of me, and probably most of your listeners. I am so happy that you now have two days off a week.
+
+[00:12:15] Art Bell:  
+Thank you.
+
+[00:12:16] Caller 1 (Fred):  
+And-
 
 [00:12:16] Art Bell:  
 I'm pretty well pleased about it myself.
@@ -740,10 +746,16 @@ Yes, sir.
 What would you do with it?
 
 [00:34:59] Caller 8 (Mark):  
-Spend, spend,
+Spend, spend, spend.
 
 [00:35:00] Art Bell:  
-spend. You know what? It'd probably screw up your life completely. Well. They have done a study who have of people who have won things like that.
+You know what? It'd probably screw up your life completely.
+
+[00:35:03] Caller 8 (Mark):  
+Well-
+
+[00:35:03] Art Bell:  
+They have done a study who have of people who have won things like that.
 
 [00:35:08] Caller 8 (Mark):  
 Mm-hmm.
@@ -2645,9 +2657,21 @@ That is a great question.
 Yeah, it's a hard one.
 
 [02:45:29] Whitley Strieber:  
-In Sumatra, when they opened the schools, not knowing of the extent of the catastrophe, and no children showed up, where were the guardian angels of those children? Yeah, they would not have deserved that fate. Surely not.
+In Sumatra, when they opened the schools, not knowing of the extent of the catastrophe,
 
-[02:45:46] Art Bell:  
+[02:45:36] Art Bell:  
+Yes.
+
+[02:45:36] Whitley Strieber:  
+And no children showed up, where were the guardian angels of those children?
+
+[02:45:44] Art Bell:  
+Yeah, I-
+
+[02:45:44] Whitley Strieber:  
+They could not have deserved that fate. Surely not.
+
+[02:45:47] Art Bell:  
 I know it's an eternally difficult question, and I honestly don't expect an answer. But I wonder about it.
 
 [02:45:55] Whitley Strieber:  
@@ -3015,16 +3039,28 @@ Why do you think it went unreviewed?
 Because I think that there is a large part of this society, the society is breaking in half. It is literally splitting in half. There are people who can handle this material, like what has been being discussed tonight. Because after all, I offer no proof at all of this encounter that I had on June the 6th, except my own sincerity. There are a lot of people out there who can't handle, who can't, who just can't deal with that. And when I handed them a book that had hard evidence in it, that there may be something very solid and very physically real behind all of these kinds of experiences, literally couldn't stand it. A new world, if you can take it, and they can't take it.
 
 [03:16:59] Art Bell:  
-Well, you know, if it was just Whitley Strieber who had these encounters, boy would I be in trouble. And the rest of the world didn't. Yeah, boy would you be in trouble. But more and more people are coming forward, so I sense a sort of a sea change in the way these things are greeted. Anyway, back to the lines. First-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
+Well, you know, if it was just Whitley Strieber who had these encounters,
+
+[03:17:05] Whitley Strieber:  
+Boy, would I be in trouble.
+
+[03:17:06] Art Bell:  
+And the rest of the world didn't. Yeah, boy would you be in trouble.
+
+[03:17:10] Whitley Strieber:  
+Yeah.
+
+[03:17:11] Art Bell:  
+But more and more people are coming forward, so I sense a sort of a sea change in the way these things are greeted. Anyway, back to the lines. First-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [03:17:26] Caller 22 (Mike):  
 Good morning. Is this Art?
 
 [03:17:28] Art Bell:  
-Yes, it is. Hi,
+Yes, it is.
 
 [03:17:29] Caller 22 (Mike):  
-This is Mike calling from the windy city of Eau Claire, Wisconsin.
+Hi, this is Mike calling from the windy city of Eau Claire, Wisconsin.
 
 [03:17:32] Art Bell:  
 Yes, sir.
@@ -3225,13 +3261,22 @@ Oh, I see.
 Yeah, yeah, but.
 
 [03:27:30] Whitley Strieber:  
-Well, I'm a Gemini,
+Well, I'm a Gemini.
 
-[03:27:31] Caller 23 (Wayne):  
+[03:27:32] Caller 23 (Wayne):  
+A what?
+
+[03:27:32] Whitley Strieber:  
 And so am I.
 
+[03:27:33] Art Bell:  
+Are you?
+
+[03:27:34] Whitley Strieber:  
+Yeah.
+
 [03:27:34] Art Bell:  
-Are you? So am I.
+So am I.
 
 [03:27:35] Whitley Strieber:  
 Indeed, we are.

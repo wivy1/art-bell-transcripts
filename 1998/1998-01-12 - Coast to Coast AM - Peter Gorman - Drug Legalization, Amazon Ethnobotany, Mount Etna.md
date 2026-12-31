@@ -275,10 +275,16 @@ And it no doubt will. Whether you know how much of a change is going to be on yo
 Well. That's where I was going. I have long been for the decriminalization or legalization of marijuana because it's logical. Because I'm tired of lying to kids. You know, you tell a kid he's going to go crazy on marijuana, get hooked, fry his brain completely, whatever. He tries it and he says, lie, and then it makes it easier to go on to the next step, and you know, take that first snort, or maybe even some heroin or PCP or some sort of sure amphetamine or who knows what. And so I thought, at the very least, marijuana ought to be separate. We ought to start telling the truth about marijuana, separate it from the other drugs. But then you're still left with the question about what you do with the much harder drugs. And you know, I do know something about cocaine.
 
 [00:33:15] Peter Gorman:  
-And welcome to the club.
+Yeah, welcome to the club.
 
 [00:33:17] Art Bell:  
-And crack. And all messed up. There are women who will give their sell their babies for crack. I mean, it is a really serious drug. What do you feel about that? I mean, once you separate marijuana from the rest,
+And crack. And-
+
+[00:33:18] Peter Gorman:  
+All messed up.
+
+[00:33:19] Art Bell:  
+There are women who will give their sell their babies for crack. I mean, it is a really serious drug. What do you feel about that? I mean, once you separate marijuana from the rest,
 
 [00:33:31] Peter Gorman:  
 That's the thing. I mean, in my heart of hearts, I'm a parent, and I'm a parent of a 12-year-old, a nine-year-old, a baby.
@@ -434,7 +440,7 @@ Well, if the price of cocaine really has fallen, as you suggest, then that is ev
 Absolutely no, no. This is no, and if you really conspiracy buff, I mean, you know, we at High Times who actually spend our lives involved in this, you know, the corruption that is you know grown out of this trade, the corruption of Bolivian, Peruvian, Colombian, Mexican, and you know, the Caribbean island government officials, and corruption in the U.S. government. It's beyond the beyond. I mean, it goes to pretty high levels. People drop all the time, and they get indicted, and they just kind of disappear from administrations for little, you know, small infractions. But it's, I mean, you know, as long as we're going to use have dirty little wars, as long as we're going to need, oh, Afghani freedom fighters are not being funded by the U.S. government. How are we going to get their money to them to buy guns? Well, we're not asking them to make heroin instead of hashish.
 
 [00:43:36] Art Bell:  
-All right, hold it right there. We're at the top of the hour. We'll be right back. Peter Gorman is my guest. I'm Art
+All right, hold it right there. We're at the top of the hour. We'll be right back. Peter Gorman is my guest. I'm Art Bell.
 
 [00:44:38] Art Bell:  
 Good morning, everybody. My guest is Peter Gorman. Peter Gorman is the editor in chief of High Times magazine, kind of a counterculture, druggy magazine. I guess a lot of people would say. A lot of people have said that. It's a lot more though, and so is Peter Gorman, and we are going to turn our attention to other matters here shortly. We're going to have quite a program for you, presuming that it can continue. Now, I am back after four days of having had the flu, and I still now have a low grade temperature. I was very, very sick for about four days, and I'm still not all the way back. Unfortunately, this morning my wife came down with it as well, and she is now in the middle of a full-blown asthmatic attack, a bad one. At this hour, she's also running a high temperature, and so everything is sort of tentative, folks. And if you hear me bail out of here suddenly, that's going to be why. Having said that, we will continue with Peter Gorman in a moment. Two items to catch those in LA who just joined. We began. I began getting reports yesterday that something was going on at on Mount Etna in Sicily, that there may soon be an eruption. I found a live cam site on the internet, which actually has a camera sitting there taking pictures of Mount Etna. I found that about two hours ago, and I started looking at the photographs over the last several hours tonight, and into the daylight hours, and it was a true "Oh my God" kind of moment. If you'll look at the photographs, they're on my website now. You will see Etna with hot lava blowing straight out of the top of it and coming down three sides of that mountain. It is not yet, as far as I know, a full eruption, but Etna is obviously, we've got the photos up there, active. It's at `www.artbell.com`. If you want to see the photographs, I've got them up there for you at `www.artbell.com`. In addition, I've got this from the Associated Press, Jakarta, Indonesia. Hot glowing lava has been spotted on top of a volcano in central Java, prompting authorities in Indonesia to warn nearby residents they may have to get out of there quickly. Stan Deyo had a report, Linda Moulton Howe had a report last, or no, in the first hour, and I just got a fax saying it's worth mentioning, Art, that all of this recent volcanic activity just happens to coincide with the most recent full moon, January 12th. It seems this is yet another confirmation of Jim Berkland's theories regarding celestial influences on geographic activity. I couldn't agree more. Add to that the earthquake in China, and predictions of earthquakes on the West Coast for the short term. So I wanted to get that out, and in a moment we'll get back to Peter Gorman.
@@ -875,10 +881,16 @@ Okay.
 I was wanting to know what Peter's views on hallucinogens are, and being as the strengths of them are going higher and higher, and the ages of children using them are going lower and lower, and I was also wondering about there's I watch the news a lot, and every time they talk about drug traffic, the word control comes up. The control of the drug traffic. Do you think the government has anything to do with how much comes in, and if they're making a profit off of it?
 
 [01:25:46] Art Bell:  
-All right. Well, yeah, hallucinogens. Okay, the first one.
+All right. Well, hallu-
 
-[01:25:51] Peter Gorman:  
-The reality is there is strength of hallucinogens is not up and up. It's down and down and down. In my day, LSD, the primary hallucinogen that's non-organic. Now, mushrooms have not changed. Right? Peyote has not changed. San Pedro cactus hasn't changed. So we're talking about synthetics, and that primarily is going to be LSD. In my day, one hit would have been what they call 350 micrograms. Today, 50 micrograms is considered a nice potent hit. So you'd have to eat 70. Please forget it. Somebody might be listening.
+[01:25:48] Peter Gorman:  
+Two parts to the ques-
+
+[01:25:49] Art Bell:  
+Yeah, hallucinogens, and young people.
+
+[01:25:50] Peter Gorman:  
+Okay, the first one. The reality is there is strength of hallucinogens is not up and up. It's down and down and down. In my day, LSD, the primary hallucinogen that's non-organic. Now, mushrooms have not changed. Right? Peyote has not changed. San Pedro cactus hasn't changed. So we're talking about synthetics, and that primarily is going to be LSD. In my day, one hit would have been what they call 350 micrograms. Today, 50 micrograms is considered a nice potent hit. So you'd have to eat 70. Please forget it. Somebody might be listening.
 
 [01:26:27] Art Bell:  
 Okay, okay. Bottom line is you disagree on the first part of the question. Listen, we're at a break point again. Can you do one more hour?
@@ -1058,7 +1070,7 @@ Hi. I wanted to tell you I worked in the studio business 20 years, and you are m
 Thank you.
 
 [01:35:49] Caller 7 (Bob):  
-You're a great guy, Peter Gorman. My wife and I had our twentieth anniversary, and we had the greatest time at the '96 Cannabis Cup.
+You're a great guy. Peter Gorman, my wife and I had our twentieth anniversary, and we had the greatest time at the '96 Cannabis Cup.
 
 [01:35:56] Peter Gorman:  
 Thanks for coming.
@@ -1225,7 +1237,7 @@ All right.
 [01:47:05] Peter Gorman:  
 Well, there was a couple of people investigated some years ago.
 
-[01:47:11] Art Bell:  
+[01:47:11] Announcer (recording):  
 First-time callers, area 702-727-1222.
 
 [01:47:17] Peter Gorman:  
@@ -1340,13 +1352,19 @@ It's about five below right now.
 Five below? That's not bad.
 
 [01:55:11] Caller 13 (Carl):  
-No, no, it's not bad for this time of year. Well, it's gone. I appreciate your show. My grandma is 80 years old, and she listens to you every night. And every night it is, and got me listening to you. Hi, Grandma.
+No, no, it's not bad for this time of year. Well, I was calling. I appreciate your show. My grandma is 80 years old, and she listens to you every night.
 
-[01:55:22] Art Bell:  
-All right. Well, I've got a guest, sir. Do you have a question for my guest?
+[01:55:17] Art Bell:  
+Mm.
+
+[01:55:18] Caller 13 (Carl):  
+And every night, that is, and got me listening to you.
+
+[01:55:20] Art Bell:  
+Hi, Grandma. All right. Well, I've got a guest, sir. Do you have a question for my guest?
 
 [01:55:24] Caller 13 (Carl):  
-I would like to know the laws here in Fairbanks, Alaska. You know, there's been lot of marijuana growers get busted, and there's been always in the paper even yesterday, there's no arrest made. Does he have any comment on that? Or you know, we're supposed to have a revote on that because it didn't win by a majority of the vote.
+You bet. I would like to know the laws here in Fairbanks, Alaska. You know, there's been lot of marijuana growers get busted, and there's been always in the paper even yesterday, there's no arrest made. Does he have any comment on that? Or you know, we're supposed to have a revote on that because it didn't win by a majority of the vote.
 
 [01:55:42] Art Bell:  
 Now you're saying there are a lot of people busted but not arrested.
@@ -1994,7 +2012,13 @@ Well, no, you know. But anyway, I just thought I. I've never been listening to y
 Young coach, there. He's got a lot to learn.
 
 [02:38:50] Caller 25 (Ralph):  
-Well, yeah, you know, it's the way it goes. You know, next year's always another year. Yeah, I know. I know a friend of mine at work that I work with told me all about your show, and while he doesn't have a computer, and I do, I've logged on and looked at your website numerous amount of times. But I found it interesting. About I don't know how many months ago, maybe five months ago, you had a person on a guest that talked about Mono Lake and the possible eruption at Mono Lake.
+Well, yeah, you know, it's the way it goes. You know, next year's always another year.
+
+[02:38:55] Art Bell:  
+Yeah, I know.
+
+[02:38:56] Caller 25 (Ralph):  
+I know a friend of mine at work that I work with told me all about your show, and while he doesn't have a computer, and I do, I've logged on and looked at your website numerous amount of times. But I found it interesting. About I don't know how many months ago, maybe five months ago, you had a person on a guest that talked about Mono Lake and the possible eruption at Mono Lake.
 
 [02:39:16] Art Bell:  
 Oh yes.
@@ -2003,7 +2027,19 @@ Oh yes.
 And yesterday, well, actually on Saturday on San Francisco here on Channel Two, which is K oh darn I forgot the name of the channel now.
 
 [02:39:25] Art Bell:  
-Anyway, Channel Two. Yeah. Sorry.
+Cha-
+
+[02:39:25] Caller 25 (Ralph):  
+Anyway.
+
+[02:39:26] Art Bell:  
+Channel Two.
+
+[02:39:26] Caller 25 (Ralph):  
+Yeah.
+
+[02:39:27] Art Bell:  
+It's all right.
 
 [02:39:27] Caller 25 (Ralph):  
 They had a whole thing on it at night about possible volcanic eruptions on Mono Lake and everything. They're the only ones that have done this in the Bay Area. Talked about it in the this is just like I said Saturday, and I found it kind of interesting. Here you did it like about six seven months ago, and now finally the local media, just one channel, is talking about how they went up there and looks like possible eruptions and all the catastrophic things that could happen about what happened in 1980 up in you know near Seattle in Washington and all that. And I really found it kind of interesting that I know we lead the media here in those areas. So I just found that I just thought I'd let you know that they finally got around to talking about that around here.

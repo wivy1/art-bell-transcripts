@@ -1808,7 +1808,7 @@ It's also on a more or less equatorial orbit. It's one sixth of our mass, and th
 And it's hollow and it rings.
 
 [01:22:15] Caller 9 (Tim):  
-Hollow, right? When they when Apollo or when they went up to the last mission that left the moon, they sent one of the LEMs directly onto the surface, and they sent it with force, and they said that it did ring for a number for a long time. He said that in his book also. But getting back to the scriptures, I wanted to make mention of in Genesis. It talks about how the creation was. The sixth chapter of Genesis. It talks about how the creation was corrupted. It says that in a couple of different translations that I've seen, and corrupted is an interesting way of putting it. You know, it makes mentions that it was corrupted, and that's why God destroyed it. So it seems as though the angels that had fallen are doing the same thing here again.
+Hollow, right? When they when Apollo or when they went up there, the last mission that left the moon, they sent one of the LEMs directly onto the surface, and they sent it with force, and they said that it did ring for a number for a long time. He said that in his book also. But getting back to the scriptures, I wanted to make mention of in Genesis. It talks about how the creation was. The sixth chapter of Genesis. It talks about how the creation was corrupted. It says that in a couple of different translations that I've seen, and corrupted is an interesting way of putting it. You know, it makes mentions that it was corrupted, and that's why God destroyed it. So it seems as though the angels that had fallen are doing the same thing here again.
 
 [01:22:59] Cynthia L. Turnage:  
 Well, you know what? I'm glad you brought that up because I brought that out in my book War in Heaven. If you consult the extra biblical book called the Book of Enoch, the Prophet, that goes into a lot of detail about what was going on, the political situation here on Earth, and what was happening was those sons of gods that had come down and were intermarrying with daughters of men. They were producing hybrids, and those hybrids had in mind to seize military power here on Earth and to go back to Nibiru and live there and intermingle with the population. And the god, well, the government then of Nibiru did not want that because our DNA is inferior to their DNA. They didn't want them intermarrying with us to begin with and reproducing, and they certainly didn't like the thoughts that we would take our inferior DNA to their planet and intermingle.
@@ -2911,14 +2911,23 @@ Yes. I have a theory that I heard, and I believe it, and I want to get a comment
 [02:09:40] Art Bell:  
 Yep. Someone said that earlier, and that that is one standing conventional theory.
 
-[02:09:45] Cynthia L. Turnage:  
-Moon is chemically different than the Earth. The scientists have proven it. When they brought that dust back from the moon, they examined it. It is not Earth soil.
+[02:09:44] Cynthia L. Turnage:  
+But you know what? The moon is chemically different than the Earth. The scientists have proven it. When they brought that dust back from the moon, they examined it. It is not Earth soil.
 
-[02:09:54] Caller 26:  
-That's a good point. So check it out though. But all the water that used to be on the moon, when it has separated, you know, some time back in history, all fell onto the Earth.
+[02:09:54] Art Bell:  
+That's a good point.
+
+[02:09:55] Caller 26:  
+So check it out though. But all the water that used to be on the moon, when it has separated, you know, some time back in history, all fell onto the Earth.
 
 [02:10:05] Cynthia L. Turnage:  
-Well, let me just tell you this. According to Mesopotamian texts, there was a planet that plowed into the Earth. When the Earth used to be out in the asteroid belt, there was a large planet called Tiamat. It chopped it in half, and half of it became Earth. The other half became the asteroid belt. That's why the Earth has that great big hole in its side where the I think the Pacific Ocean is there now. That it's the missing half of the planet. And that planet that was out there, that Tiamat planet, was all covered in water.
+Well, let me just tell you this. According to Mesopotamian texts, there was a planet that plowed into the Earth. When the Earth used to be out in the asteroid belt, there was a large planet called Tiamat.
+
+[02:10:16] Art Bell:  
+Yeah.
+
+[02:10:16] Cynthia L. Turnage:  
+It chopped it in half, and half of it became Earth. The other half became the asteroid belt. That's why the Earth has that great big hole in its side where the I think the Pacific Ocean is there now. That it's the missing half of the planet. And that planet that was out there, that Tiamat planet, was all covered in water.
 
 [02:10:37] Art Bell:  
 You know, the theory that I've heard that I like best about how we got our oceans comes from a lot of astronomers who believe that we were early on bombarded by a lot of material, and we're still being bombarded today. But early on in Earth's history, we were hit by a number of comets, which are nothing but ice, of course, and water. Big comets, perhaps even moon-sized comets or larger, and did they account for the water? A lot of it was disseminated into the atmosphere and then fell as rain. Maybe, maybe not. West of the Rockies, you're on the air with Cynthia Turnage. Hi,

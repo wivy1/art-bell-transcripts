@@ -284,19 +284,25 @@ Who freaked me out.
 Freaked you out. How bad?
 
 [00:29:50] David Palmer:  
-I couldn't move. I was stuck. I mean, I was scared, but I couldn't move. It didn't bother them, but it bothered me. I mean, I'm still a little shook up about it. I went out first, and I was in the yard, and it was right over me. It was, I mean, I, I don't. She said she believed it was going 45. There's no way, because I mean, it was right above us,
+I couldn't move. I was stuck. I mean, I was scared, but I couldn't move. It didn't bother them, but it bothered me. I mean, I'm still a little shook up about it. I went out first, and I was in the yard, and it was right over me. It was, I mean, I, I don't. She said she believed it was going 45. There's no way, because I mean, it was right above us.
 
 [00:30:13] Art Bell:  
-Right above you. Yeah,
+Right above you.
 
 [00:30:14] David Palmer:  
-It was right. I mean, I looked up, and I seen what I seen was, I didn't see it when it was directly above us, but as it moved a little bit,
+Yeah, it was right- I mean, I looked up, and I seen what I seen was, I didn't see it when it was directly above us, but as it moved a little bit,
 
 [00:30:21] Art Bell:  
 Yes,
 
 [00:30:21] David Palmer:  
-It was more of a yellowish light in the middle, and then a red light that was like, it was a triangle shape, and it, the red light went around it like Christmas lights, you know, almost like a Christmas tree, like the lights you put on a Christmas tree.
+It was more of a yellowish light in the middle, and then a red light that was like, it was a triangle shape.
+
+[00:30:29] Art Bell:  
+Yep.
+
+[00:30:29] David Palmer:  
+And it- the red light went around it like Christmas lights, you know, almost like a Christmas tree, like the lights you put on a Christmas tree.
 
 [00:30:37] Art Bell:  
 Sure.
@@ -2165,8 +2171,8 @@ Right? Keyhoe,
 [03:07:42] Caller 20:  
 And it's quite a coincidence that a Major Keyhoe brought him on board in order to get a famous name on the NICAP board. But it's just a strange coincidence that Admiral Hillenkoetter is listed as MJ1 in those documents.
 
-[03:07:57] Art Bell:  
-No, I agree. Very interesting, and I would love to follow up with them. I haven't talked to them in some time now, but we did a really major program on these documents. I had a couple of complaints, and I still have them, and the complaints were that nobody had done any validation of signatures. You know that would seem to me to be one of the easier things to do. The answer was, well, you can fake a signature. Well, sure you can. I suppose trace it or, you know, somehow photocopy through or whatever. But that was to me basic stuff. You know, get down the signatures, at least begin to validate some of the material, and that I did complain a little bit at the time about that. And I would like to know if they've done it. They've certainly had plenty of time to do it. West of the Rockies, you're on the air, hi.
+[03:07:56] Art Bell:  
+Mm-hmm. No, I agree. Very interesting, and I would love to follow up with them. I haven't talked to them in some time now, but we did a really major program on these documents. I had a couple of complaints, and I still have them, and the complaints were that nobody had done any validation of signatures. You know that would seem to me to be one of the easier things to do. The answer was, well, you can fake a signature. Well, sure you can. I suppose trace it or, you know, somehow photocopy through or whatever. But that was to me basic stuff. You know, get down the signatures, at least begin to validate some of the material, and that I did complain a little bit at the time about that. And I would like to know if they've done it. They've certainly had plenty of time to do it. West of the Rockies, you're on the air, hi.
 
 [03:08:51] Caller 21 (Anthony):  
 Hi, Art. This is Anthony in Fairbanks.

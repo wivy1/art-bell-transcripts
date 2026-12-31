@@ -273,10 +273,10 @@ Well, clearly the first thing was that, surprise, surprise, you don't just disap
 Well, I would imagine if you were old, frail, and ill when you passed away, it would be relief to be out of the physical body.
 
 [00:26:42] Chet Snow:  
-Right, but the whole feeling was, in a sense, that it's like you disassociate a little bit from the physical form, and yet you know you're you, and you're still very much yourself. In fact, all of a sudden, all the ailments and ills and pains are gone, and it's all right.
+Right, but the whole feeling was, in a sense, that it's like you disassociate a little bit from the physical form, and yet you know you're you, and you're still very much yourself. In fact, all of a sudden, all the ailments and ills and pains are gone, and it's extraordinary.
 
 [00:26:59] Art Bell:  
-So you're suggesting this is a period of conscious - of consciousness and awareness.
+All right, so you're suggesting this is a period of conscious - of consciousness and awareness.
 
 [00:27:05] Chet Snow:  
 That's right, and and then and then essentially she said that she was very quickly she didn't go through all the stages as far as I can tell of what near-death experiences go through. She said for her it was it was very quickly almost like a flash of light, and and she found herself no no longer involved with where she had been in the hospital and that kind of thing, and and that she was initially like high above the earth and could see out to the whole universe, and and then it was almost like thought. Edgar Cayce said it this way: "Thought becomes thing," and where she would think is suddenly she could sort of be there watching it.
@@ -957,10 +957,10 @@ Thank you very much. I had heard. I just came in, you know, called you tonight i
 Yes, sir.
 
 [01:17:25] Caller 5:  
-And I understand. From what I understand, he, the doctor is in the. You said spirituality and history or
+And I understand. From what I understand, he, the doctor is in the- You said spirituality and history or sociology?
 
 [01:17:34] Chet Snow:  
-Sociology. No, no, my degrees are in history and sociology. I later went back to school after the things that I was talking about earlier in the program occurred about 12 years ago in counseling, and I am actually a regression therapist, a person who helps other people to get in touch with their spiritual reality through what we call regression therapy.
+No, no, my degrees are in history and sociology. I later went back to school after the things that I was talking about earlier in the program occurred about 12 years ago in counseling, and I am actually a regression therapist, a person who helps other people to get in touch with their spiritual reality through what we call regression therapy.
 
 [01:17:53] Caller 5:  
 Okay, well that might have. I'm just. I don't want to be off the topic here, but I heard a caller last half hour ask you something about chronic déjà vu.
@@ -1285,13 +1285,19 @@ All right.
 All right. It says in some reading I've done on Cayce, that the possibility exists that when he would tap into something, it was just the human subconscious pool. Is that what's mainly going on here? Because if the batting average were like batting a thousand, so to speak, then that would be a different pool, wouldn't you say?
 
 [01:40:03] Chet Snow:  
-Well, Edgar Cayce was tapping into a higher self, or he called it the source. Then he definitely identified it as being connected to himself, but also at some higher level. You know, Jung talked about a collective unconscious that we all share certain information that goes beyond what we know consciously. So I think this isn't just collective consciousness of human beings. I think there's more at stake here. And what I have seen with people who are working, you know, literally as prophets, I think that they are in touch with some other forms of intelligence. Whether or not then you want to go and judge those as positive or negative, again comes back to the what the fruits of it, how it operates to help you. But these are wake-up calls. All prophecy is a wake-up call. It's not to make it happen. It's to help you understand why it might happen, and then just as in the Bible, help you to do something to keep it from happening. And again, I can't feel, like Art says, that it's all over. I think we're still got a fighting chance, and I'll probably feel that way. And, you know, until I go under in the earthquake.
+Well, Edgar Cayce was tapping into a higher self, or he called it the source. Then he definitely identified it as being connected to himself, but also at some higher level. You know, Jung talked about a collective unconscious that we all share certain information that goes beyond what we know consciously. So I think this isn't just collective consciousness of human beings. I think there's more at stake here. And what I have seen with people who are working, you know, literally as prophets, I think that they are in touch with some other forms of intelligence. Whether or not then you want to go and judge those as positive or negative, again comes back to the what the fruits of it, how it operates to help you. But these are wake-up calls. All prophecy is a wake-up call. It's not to make it happen. It's to help you understand why it might happen, and then just as in the Bible, help you to do something to keep it from happening. And again, I can't feel, like Art says, that it's all over. I think we're still got a fighting chance, and I'll probably feel that way. And, you know, until I go under in the earthquake, if that's what's supposed to happen.
 
 [01:41:15] Art Bell:  
-Well, I really - I didn't say it's all over. The trip is not finished. All I said was, I think the red light has blinked on. Okay, okay.
+Well, I really - I didn't say it's all over. The trip is not finished. All I said was, I think the red light has blinked on. And-
 
 [01:41:24] Chet Snow:  
-I think there are things, though. As I say again, we can do about this, and we are starting to do about this. And maybe your show is one of those catalysts. That's why I think it's a privilege to be on it.
+Okay.
+
+[01:41:25] Art Bell:  
+And-
+
+[01:41:25] Chet Snow:  
+Okay. I think there are things, though. As I say again, we can do about this, and we are starting to do about this. And maybe your show is one of those catalysts. That's why I think it's a privilege to be on it.
 
 [01:41:34] Art Bell:  
 Well, I'm glad you're here. East of the Rockies, you're on the air with Doctor Chet Snow. Where are you calling from, please?

@@ -985,7 +985,13 @@ Now, when you add up all, when you combine the energy of all these thinking ment
 All right, but I would have thought that the entire sexual drive would have been very much a part of the primal, primitive brain.
 
 [01:03:16] Neil Slade:  
-Oh well, this is very easy to illustrate. Okay, chimpanzees. Okay, they have a big brain, but they have very small frontal lobes compared to humans.
+Oh well, this is very easy to illustrate. Okay, chimpanzees. Okay?
+
+[01:03:21] Art Bell:  
+Right.
+
+[01:03:21] Neil Slade:  
+They have a big brain, but they have very small frontal lobes compared to humans.
 
 [01:03:25] Art Bell:  
 Right.

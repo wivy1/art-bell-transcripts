@@ -651,13 +651,13 @@ Well, yes and no. I mean, they have to buy the seed.
 They have to buy it.
 
 [01:00:31] Patrick Roy Mooney:  
-Yeah,
+First place, I mean-
 
 [01:00:31] Art Bell:  
-I know, but
+Yeah, I know, but-
 
 [01:00:31] Patrick Roy Mooney:  
-And-
+In theory-
 
 [01:00:32] Art Bell:  
 A lot of these people can't afford to buy seed year after year, so they depend on the saved seed. We just talked about that.
@@ -1899,7 +1899,7 @@ To get my access code here, like I've been fortunate to have gotten through a co
 So you've got to call, the operator, and she'll get the access code for you before you can. Or actually, though, you can call the operator. I think request an AT&T operator.
 
 [02:21:42] Caller 19 (Arnie):  
-Yeah, and I eventually got this access code, so now I can just dial it straight through to get to your international line, and then I dial.
+Yeah, and I eventually got this access code, so now I can just dial it straight through to get to your international line, and then I dial international-
 
 [02:21:51] Art Bell:  
 And I presume you’re in Canada, right?

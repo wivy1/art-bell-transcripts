@@ -1085,7 +1085,13 @@ Oh, that would be incredible. How far are we from that?
 You know, we at USC have at least put that on the drawing board. I know other groups have done that. That kind of thing, I think, is feasible. I call that nano signal processing. That's very different than trying to assemble things. We're still just routing information, and I think at some point, a real nano shirt where the materials are stitched together in a way that adapt and chemically change, you know, convert your smells or whatever happen to be into whatever you want them to be into cologne-like smells, and change color to reflect the environment like an octopus would. A lot of people are looking at that because that's signal processing. We have the algorithms all worked out in theory of how to convert inputs into outputs, and trying to get little devices to approximate them is the issue. And the thing about nanotubes, you can make a lot of them, but as I mentioned before, they tend to get stuck together, and when you put them in a resin, it's very hard to unstick them. But that's a technology problem. We'll overcome it.
 
 [01:48:32] Art Bell:  
-Okay, let's talk a little bit about this spooky action at a distance. These two particles that have, I guess, have to have some original association with each other, but then I think you can take one of them to the other side of the world.
+Okay, let's talk a little bit about this spooky action at a distance.
+
+[01:48:37] Bart Kosko:  
+Uh-huh.
+
+[01:48:38] Art Bell:  
+These two particles that have, I guess, have to have some original association with each other, but then I think you can take one of them to the other side of the world.
 
 [01:48:50] Bart Kosko:  
 That's right,

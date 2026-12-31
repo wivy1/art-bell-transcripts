@@ -74,7 +74,7 @@ Appendages on the side of the -
 Appendage is a good thing as a living thing, right? Only living things have appendages. But is there any chance that you could be wrong about this? That they might not be living things. That they really might be at a greater distance than we imagine, and they might be craft of some sort.
 
 [00:28:48] Jose Escamilla:  
-You know, I could be totally 100% wrong as to what these things are. You know, as I've said many times, you know, I'm a film video editor, and I've just presented the evidence as it appears on video. Until we get solid evidence like a carcass or a crashed one of these things, then you know, then we'll have a better insight as to what they are. But no, you know, it's to anyone's guess. It could be anything. I just -
+Of course. You know, I could be totally 100% wrong as to what these things are. You know, as I've said many times, you know, I'm a film video editor, and I've just presented the evidence as it appears on video. Until we get solid evidence like a carcass or a crashed one of these things, then you know, then we'll have a better insight as to what they are. But no, you know, it's to anyone's guess. It could be anything. I just -
 
 [00:29:11] Art Bell:  
 Well, you have video on the side of your argument, you have video of rods very clearly chasing divers inside a cave, right?
@@ -407,7 +407,7 @@ Yeah.
 As badly at least as information that ET is real.
 
 [00:53:15] Graham Hancock:  
-Oh yes, absolutely. In some ways, even more, because it strikes at the roots of what we think ourselves to be. It causes us to question everything about our own past and therefore everything about our own present and the methods that we use to understand the human predicament, which these days are based on a very hard headed scientific point of view. It's become the new religion. We're persuaded that science has the answers for everything. Well, suppose we suddenly find out that science, the answers that science gave us about the story of our past, is just completely wrong, completely wrong, and we've just been looking at the tip of the iceberg, and that there's a huge depth of history and prehistory behind us, when things happened that we haven't reckoned with at all, it's very disturbing. I think it's very exciting, but it's also very disturbing. And you can see why people might feel, were they privy to that knowledge, this knowledge is better kept quiet.
+Oh yes, absolutely. Absolutely. In some ways, even more, because it strikes at the roots of what we think ourselves to be. It causes us to question everything about our own past and therefore everything about our own present and the methods that we use to understand the human predicament, which these days are based on a very hard headed scientific point of view. It's become the new religion. We're persuaded that science has the answers for everything. Well, suppose we suddenly find out that science, the answers that science gave us about the story of our past, is just completely wrong, completely wrong, and we've just been looking at the tip of the iceberg, and that there's a huge depth of history and prehistory behind us, when things happened that we haven't reckoned with at all, it's very disturbing. I think it's very exciting, but it's also very disturbing. And you can see why people might feel, were they privy to that knowledge, this knowledge is better kept quiet.
 
 [00:54:13] Art Bell:  
 Does what is suggested and what we see on the side scan radar and all the rest of it, what's suggested down there, does that jive with other stuff that we're finding in the world?
@@ -486,10 +486,16 @@ Of course.
 Since you mentioned that I am in the States, I am indeed. I'm in Chicago at the moment. I'm going back to New York tomorrow, where I'm giving a lecture in a Barnes & Noble in Chelsea, New York, at seven o'clock. And I'm giving lectures also in Boulder and in Denver, and at three locations around San Francisco, and also in Portland, Oregon, and in Seattle. And obviously, we don't want to go use up airtime to give the details of all of these places. But on my website, on the Underworld page of my website, is a complete tour schedule for me, the bookshops, the contacts at `www.grahamhancock.com`. And if anybody in the wonderful Art Bell audience, which I know from past experience is a great audience of thinking people, would like to come along to those talks. If they happen to be in those areas, they'll find that on the Underworld page of `grahamhancock.com`.
 
 [01:03:57] Art Bell:  
-All right. Just before we go to Japan, one quick question. I mean, in terms of myths, or perhaps not, but things written in the Bible, for example. I mean, there's Noah, and there was the very great flood, right?
+All right. Just before we go to Japan, one quick question. I mean, in terms of myths, or perhaps not, but things written in the Bible, for example.
+
+[01:04:10] Graham Hancock:  
+Mm-hmm.
+
+[01:04:10] Art Bell:  
+I mean, there's Noah, and there was the very great flood, right?
 
 [01:04:14] Graham Hancock:  
-Indeed. I mean, this is the first contact that many of us have with the worldwide phenomenon of the so-called flood myth, which I think is I think the word myth, unfortunately, it's there in our language, and we don't have any other word to use for it. But it's so often used to mean something that isn't true, something that's a fantasy, something that's an invention. And what I'm learning is that it so often is true. Well, our first contact with the worldwide flood story is indeed through the Bible and through the Old Testament and the story of Noah. And that story does absolutely speak of a former civilization, the antediluvian civilization, which became wicked and which was punished with the great flood that Noah survived. And we're told that it was his line, his children, that passed down to future generations of mankind.
+Indeed. Indeed. I mean, this is the first contact that many of us have with the worldwide phenomenon of the so-called flood myth, which I think is I think the word myth, unfortunately, it's there in our language, and we don't have any other word to use for it. But it's so often used to mean something that isn't true, something that's a fantasy, something that's an invention. And what I'm learning is that it so often is true. Well, our first contact with the worldwide flood story is indeed through the Bible and through the Old Testament and the story of Noah. And that story does absolutely speak of a former civilization, the antediluvian civilization, which became wicked and which was punished with the great flood that Noah survived. And we're told that it was his line, his children, that passed down to future generations of mankind.
 
 [01:05:11] Art Bell:  
 Well, of course, you know, a lot of people, scientists, even say that it's just plain impossible for there to be a lost civilization that predates a modern man, because otherwise we'd have evidence.

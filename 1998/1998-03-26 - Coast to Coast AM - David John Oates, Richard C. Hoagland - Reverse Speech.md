@@ -416,7 +416,13 @@ Oh boy.
 I asked you if you had your audio straight. Remember?
 
 [00:22:31] Caller 1 (Ken):  
-I had it, but there's no harm. I mean, I thought. Well, let me play with it. Can you raise the volume on the audio? Could you raise your on your end, Art?
+I had it, but there's no hum. I mean, I thought-
+
+[00:22:34] David John Oates:  
+Well, let me play a reversal.
+
+[00:22:36] Caller 1 (Ken):  
+Can you raise the volume on the audio? Could you raise your on your end, Art?
 
 [00:22:39] Art Bell:  
 Well, I've got it up as high as I can go. It's your end where the problem is. You've got either turn up the volume or hold the phone closer. I don't know what you're doing. So, let's hear this one.
@@ -1291,19 +1297,43 @@ Okay.
 Hi, Richard.
 
 [01:15:19] Richard C. Hoagland:  
-When David called me up a couple days ago, of course you had scheduled this show with David as your sole guest tonight. Right. About a week ago, we did not know until a few hours ago that NASA was going to release today on the JPL website across the world.
+When David called me up a couple days ago, of course you had scheduled this show with David as your sole guest tonight.
+
+[01:15:25] Art Bell:  
+Right.
+
+[01:15:26] Richard C. Hoagland:  
+About a week ago, we did not know until a few hours ago that NASA was going to release today on the JPL website-
+
+[01:15:34] Art Bell:  
+That's right.
+
+[01:15:34] Richard C. Hoagland:  
+Across the world.
 
 [01:15:35] Art Bell:  
 That's right.
 
 [01:15:35] Richard C. Hoagland:  
-This announcement, and it was because of the timing and because of David's interesting reversals on Malin that he asked you if I could do the show with him in terms of interpretation. Makes sense. This has all converged together.
+This announcement, and it was because of the timing and because of David's interesting reversals on Malin that he asked you if I could do the show with him-
+
+[01:15:48] Art Bell:  
+Yeah.
+
+[01:15:48] Richard C. Hoagland:  
+In terms of interpretation.
+
+[01:15:49] Art Bell:  
+Makes sense.
+
+[01:15:50] Richard C. Hoagland:  
+This has all converged together. If it weren't-
 
 [01:15:52] David John Oates:  
 And what was the reversal I played you yesterday, Richard?
 
 [01:15:55] Richard C. Hoagland:  
-About
+That's right.
 
 [01:15:55] David John Oates:  
 About going public.

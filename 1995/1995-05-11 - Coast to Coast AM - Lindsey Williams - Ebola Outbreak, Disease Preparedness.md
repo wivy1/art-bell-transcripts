@@ -43,10 +43,10 @@ I think it, I think it is that myself, Lindsey. Let me start by asking you, just
 I must say that I'm glad we aren't being told the truth, because I have followed this Ebola thing for some time, especially since the book The Hot Zone, which is on the 20 top bestseller list right now,
 
 [00:10:14] Art Bell:  
-As well as our Richard
+As well it ought to be.
 
 [00:10:16] Lindsey Williams:  
-Preston.
+Richard Preston.
 
 [00:10:16] Art Bell:  
 Oh, God, it's an incredible book.
@@ -1087,7 +1087,13 @@ And since the first case of, let's say, Marburg, which is the elder sister of al
 All right, caller. We sure, sure appreciate the call. I don't know. There wasn't really a question there. That was just a real worried customer. And Lindsey, I guess you would say he's justified in being worried.
 
 [01:48:55] Lindsey Williams:  
-Oh, very justified in being worried. And I'm so glad that he mentioned the fact that we're not only facing Ebola. There is a multitude of different things out there that have mutated, and the human race is facing them because of the overuse of antibiotics and our weakened immune systems. AIDS. We heard of it prior to 1982.
+Oh, very justified in being worried. And I'm so glad that he mentioned the fact that we're not only facing Ebola. There is a multitude of different things out there that have mutated, and the human race is facing them because of the overuse of antibiotics and our weakened immune systems. AIDS.
+
+[01:49:14] Art Bell:  
+Would we-
+
+[01:49:14] Lindsey Williams:  
+We heard of it prior to 1982.
 
 [01:49:17] Art Bell:  
 Would we be better off, Lindsey, never to have developed antibiotics? I mean, arguably, they saved millions and millions of lives, and with infections that, one time, killed you, are now with antibiotics. Those infections are treatable, and yet you're saying, at the price of saving many individuals, all of us may eventually die, or most of us.
@@ -1537,13 +1543,19 @@ And what about all of these people that panic, that are already living there, wh
 Right.
 
 [02:30:36] Lindsey Williams:  
-Now, were they positive on the airplane on the way to Europe someplace or to America, and became positive after they got on there? Who knows where this could spread to? I hope, I hope this does not happen. I would so much rather deal with this new strain of TB or the new strain of strep A. For goodness' sakes, let's stick with something that at least it's reasonable.
+Now, were they positive on the airplane on the way to Europe someplace or to America, and became positive after they got on there? Who knows where this could spread to? I hope, I hope this does not happen. I would so much rather deal with this new strain of TB or the new strain of strep A.
+
+[02:30:56] Caller 8:  
+Oh yeah.
+
+[02:30:56] Lindsey Williams:  
+For goodness' sakes, let's stick with something that at least it's reasonable.
 
 [02:31:02] Art Bell:  
 All right.
 
 [02:31:02] Caller 8:  
-One other point.
+I agree. Well, one other point.
 
 [02:31:04] Art Bell:  
 Yes, sir.

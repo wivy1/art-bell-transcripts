@@ -1890,7 +1890,13 @@ Yeah,
 I'm just.
 
 [01:54:41] Michael Marcum:  
-It's like when I was talking to Heather like yesterday, I was like, and I was like telling her about this experiment where they were basically taking these eight Tesla magnets, which is a really, really strong magnet. But they actually got it; the tech is mature enough where they actually make that handheld. And they were actually doing, showing it off for the Discovery Channel, where they're actually taking that thing, pulsing it into some guy's brain, where, and he's counting from one to ten while this thing's pulsing in his head, and it was actually messing with his speech centers to where he couldn't talk, where he couldn't count.
+It's like when I was talking to Heather like yesterday, I was like-
+
+[01:54:47] Art Bell:  
+Right.
+
+[01:54:48] Michael Marcum:  
+And I was like telling her about this experiment where they were basically taking these eight Tesla magnets, which is a really, really strong magnet. But they actually got it; the tech is mature enough where they actually make that handheld. And they were actually doing, showing it off for the Discovery Channel, where they're actually taking that thing, pulsing it into some guy's brain, where, and he's counting from one to ten while this thing's pulsing in his head, and it was actually messing with his speech centers to where he couldn't talk, where he couldn't count.
 
 [01:55:19] Art Bell:  
 I believe it. I absolutely believe it. So-
@@ -2616,13 +2622,13 @@ Yes, sir. And I just, you know, it's a very fascinating story. I'm kind of like 
 I looked for the guy myself.
 
 [02:41:17] Caller 15 (Ryan):  
-Well, and then he appears out of the field, out of the homeless shelter. There's got to be a record of him up here and there,
+Well, and then he appears out of the field, out of the homeless shelter. There's got to be a record of him appearing there-
 
 [02:41:23] Art Bell:  
-And then doing
+I'm sure there is.
 
-[02:41:24] Caller 15 (Ryan):  
-Jobs.
+[02:41:23] Caller 15 (Ryan):  
+And then doing odd jobs.
 
 [02:41:24] Art Bell:  
 Okay, Mike, is there a record of you your appearance at the homeless shelter?
@@ -2634,16 +2640,22 @@ Yeah, I'm sure there is. I mean, they had security cameras in there, so. Well, I
 Well, I understand it, but extraordinary claims you have to have extraordinary evidence. I mean, it's a great story, but there's a lot of holes, especially where you disappear, and there's all these witnesses. Nobody goes to the cops. No one goes to the media, and then, like you said, the credit cards.
 
 [02:41:56] Art Bell:  
-Actually, the hold it, hold it, hold it. One thing at a time. You're blasting a lot of things. The media, the media did pay attention, and the media did, including me, nationally, went on the air and said, "Madman is gone. We can't find him." And other media looked into it as well. Now, as Paulides will tell you, people disappear. It happens. Gone
+Actually, the hold it, hold it, hold it. One thing at a time. You're blasting a lot of things. The media, the media did pay attention, and the media did, including me, nationally, went on the air and said, "Madman is gone. We can't find him." And other media looked into it as well. Now, as Paulides will tell you, people disappear. It happens. And-
 
 [02:42:22] Caller 15 (Ryan):  
-Because of.
+Gone because of-
 
 [02:42:24] Art Bell:  
 Go ahead.
 
 [02:42:25] Caller 15 (Ryan):  
-Gone because of this. Him jumping into through his yeah through his time machine or just disappearing off the grid is two different things. I'm not trying to be critical.
+Gone because of this. Him jumping into-
+
+[02:42:29] Art Bell:  
+Through.
+
+[02:42:30] Caller 15 (Ryan):  
+His, yeah, through his time machine or just disappearing off the grid is two different things. I'm not trying to be critical.
 
 [02:42:38] Art Bell:  
 No, you can be critical. It's fine.
@@ -2703,7 +2715,13 @@ Roswells, Art Bell.
 Well, Roswells right back to you. Thank you.
 
 [02:45:25] Caller 16 (William):  
-Thank you, sir. Mike, I've got a question for you. Okay. You said when you put your small animals through, they wound up either east or west.
+Thank you, sir. Mike, I've got a question for you.
+
+[02:45:28] Art Bell:  
+Okay.
+
+[02:45:28] Caller 16 (William):  
+You said when you put your small animals through, they wound up either east or west.
 
 [02:45:33] Michael Marcum:  
 Yep.
@@ -2736,10 +2754,10 @@ Were any of them physically affected in any way that you could detect, Mike?
 No, I mean they were perfectly fine as far as I could tell. No, no burn marks. They were. I mean, I mean they even had their same appetite. They, as far as you could, like as far as like you could physically tell, nothing. They were nothing changed. So.
 
 [02:46:52] Art Bell:  
-Okay. All right.
+Okay. All right. Let's go-
 
 [02:46:54] Michael Marcum:  
-Let's go. Obviously, it did something. It probably did something to the nervous system, but-
+Obviously, it did something. It probably did something to the nervous system, but-
 
 [02:46:58] Art Bell:  
 As you pointed out, they can't talk.
@@ -2778,10 +2796,10 @@ Huh.
 I might feel comfortable going through.
 
 [02:48:31] Art Bell:  
-Okay. Well, I guess Mike may have considered and possibly rejected sending a dog or a cat. There was a rumor about a cat, but yeah, I do understand. Yeah,
+Okay. Well, I guess Mike may have considered and possibly rejected sending a dog or a cat. There was a rumor about a cat, but yeah, I do understand.
 
 [02:48:44] Michael Marcum:  
-The cat. Well, the cat. Yeah, yeah, the cat never happens. So,
+Yeah, the cat. Well, the cat. Yeah, yeah, the cat never happens. So,
 
 [02:48:47] Art Bell:  
 A lot of cat lovers out of there, out there, who would, who'd be upset.
@@ -2985,10 +3003,16 @@ Hey, Mike. I have a question. Maybe somewhat off-topic. I was just curious. Let'
 Well, you know, believe it or not, I never really considered it because, for every basically every way I know, every way I know, it only goes forward. And even when it goes backwards, you can't go back to the day before you turned it on. So I never really thought about it too hard. I mean, there's quite. I mean,
 
 [02:54:56] Art Bell:  
-If you went back to the day before you built it, well, well,
+Yeah, if you went back to the day before you built it...
 
-[02:55:04] Michael Marcum:  
-Here's the thing about going backwards in time. I mean, this is why even theoretical physicists basically say you can't go backwards in time. For one, it violates every conservation law basically there is because well, you can go back and meet yourself and then do that an infinite number of times. That's a lot of free. Basically, that's a lot of mass energy from nowhere.
+[02:55:02] Michael Marcum:  
+Well, that-
+
+[02:55:02] Art Bell:  
+I wonder how that-
+
+[02:55:03] Michael Marcum:  
+Well, here's the thing about going backwards in time. I mean, this is why even theoretical physicists basically say you can't go backwards in time. For one, it violates every conservation law basically there is because well, you can go back and meet yourself and then do that an infinite number of times. That's a lot of free. Basically, that's a lot of mass energy from nowhere.
 
 [02:55:26] Art Bell:  
 Boy, it sure is. Well, you know, it's just been an amazing story with you now, you know, spanning now decades, and I just wonder what the next step is. I like the idea of a book, but in terms of your actual experimentation, on the one hand you could say "I'm done, I don't want to die." On the other hand you could say, "I'm not done, I'm still in my prime, and if I did a big machine before, I can do a bigger one now or do it better."

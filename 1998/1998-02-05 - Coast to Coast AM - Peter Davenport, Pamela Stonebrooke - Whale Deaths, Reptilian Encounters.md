@@ -53,7 +53,13 @@ Normally, when they rescue a whale, they attach a rope to and they pull it back 
 That can be done sometimes on beaches where whales are wont to beach themselves, and that happens quite frequently, particularly down Tasmania, New Zealand. There are beaches where the whales come every year and beach themselves. It's not known why. It's part of the mystery, Art. Sometimes they have boards with canvas slings, and they can roll the whale over on the canvas, and then they get a group of people to lift it up and carry it back out into the surf. Now at that point, the mystery gets even deeper because very frequently, and I don't know at what frequency, but very frequently the animals that are returned to the surf and allowed to cool down and apparently recover from their normal exhaustion swim right back up to the beach and try to kill themselves, and that is part of the mystery. Nobody knows, so far as I am aware, nobody knows why they do that.
 
 [00:10:56] Art Bell:  
-All right. Well, instead of pulling it back out into the ocean, why would our military scoop a bunch of fifteen, sixteen, whatever it was, whales up? Why would they scoop them up and take them away, and for how long, and to do what?
+All right. Well, instead of pulling it back out into the ocean, why would our military scoop a bunch of fifteen, sixteen, whatever it was,
+
+[00:11:06] Peter Davenport:  
+Yeah.
+
+[00:11:06] Art Bell:  
+Whales up? Why would they scoop them up and take them away, and for how long, and to do what?
 
 [00:11:11] Peter Davenport:  
 Yes, that is what I'm trying to figure out. And as the very brief captions point out, and there were no articles that accompanied these photographs, somebody had a budget that allowed them to lift all of those creatures, and I presume airlift those creatures the some 200 air miles from that beach near Key West over to Miami, where they were housed in some kind of marine environment or tank, let's say, medicated and fed and rehabilitated for some 13 months before they were released 150 miles off the east coast of Florida.
@@ -866,7 +872,13 @@ Trigger effect. Thank you.
 It really, really triggered something in me, and like I say, that it's a it's called a bearded dragon, and it's a reptile, a small little reptile. And I, you know, like I say, I have to do another drawing because the mouth was very, very different than that, but it was very human-like. I mean, you know, almost imagine a human being more so than a reptile.
 
 [01:08:39] Art Bell:  
-It's really hard to draw. Well, okay. Well, you know, you said there was telepathic communication, and you said there was a deep emotional involvement. Now, now, was there?
+It's really hard to draw. Well, okay. Well, you know, you said there was telepathic communication, and you said there was a deep emotional involvement. Now-
+
+[01:08:47] Pamela Stonebrooke:  
+Absolutely.
+
+[01:08:48] Art Bell:  
+Now, was there-
 
 [01:08:49] Pamela Stonebrooke:  
 The being said he knew me.
@@ -1601,10 +1613,28 @@ Well, he's got a line in the song. It says, "I start to pace, splash my face, an
 You know the creature on Star Trek that is reptilian-like?
 
 [01:43:59] Pamela Stonebrooke:  
-Yes, I do. As a matter of fact, I told you I have a new job over at
+Yes, I do.
+
+[01:44:01] Art Bell:  
+What's his name?
+
+[01:44:01] Pamela Stonebrooke:  
+As a matter of fact, I told you I have a new job over at, you know where.
 
 [01:44:03] Art Bell:  
-Yeah. No, don't give that up. Listen to me. What is his name?
+Yeah. No-
+
+[01:44:05] Pamela Stonebrooke:  
+Yeah.
+
+[01:44:05] Art Bell:  
+Now, don't give that out.
+
+[01:44:06] Pamela Stonebrooke:  
+And that-
+
+[01:44:06] Art Bell:  
+Listen, listen to me. What is his name?
 
 [01:44:08] Pamela Stonebrooke:  
 You know, I and I saw the mask today. I want to say Torque, but I don't think that's it.
@@ -2075,22 +2105,43 @@ But this is not like an Indian or Asian girl, sir.
 No, no, and I'm not assuming that.
 
 [01:55:51] Art Bell:  
-If you go up there and you have you seen the photograph of?
+If you go up there and you have you seen the photograph of him?
 
-[01:55:54] Caller 4 (Bart):  
-No, I haven't. Well, you've got a visual rendering. I'm visualizing it. Yeah, I think you're just you may have made a Lord Worf on Star Trek.
+[01:55:55] Caller 4 (Bart):  
+No, I haven't.
 
-[01:56:04] Pamela Stonebrooke:  
-Not, I don't even know
+[01:55:56] Art Bell:  
+Well, you've got to visualize-
 
-[01:56:06] Caller 4 (Bart):  
+[01:55:56] Pamela Stonebrooke:  
+Not a photo. It's a rendering.
+
+[01:55:58] Art Bell:  
+I'm sorry.
+
+[01:55:58] Caller 4 (Bart):  
+No, I'm visualizing it. Yeah, I think you're just you may have made a Lord Worf on Star Trek.
+
+[01:56:05] Pamela Stonebrooke:  
+I don't even know-
+
+[01:56:07] Art Bell:  
 Worf. He's right.
 
-[01:56:07] Pamela Stonebrooke:  
-I just don't watch TV anymore. I've got the real thing, you know.
+[01:56:08] Pamela Stonebrooke:  
+You know, I just don't watch TV anymore.
 
-[01:56:11] Caller 4 (Bart):  
-It's Worf. And another comment, actually, I, and I'm completely heterosexual and quite active at that. But I recently had a girlfriend that that was quite aggressive, and liked to bite. And she referred to it as Klingon sex.
+[01:56:08] Art Bell:  
+It's Worf.
+
+[01:56:09] Pamela Stonebrooke:  
+I've got the real thing, you know.
+
+[01:56:11] Art Bell:  
+It's Worf.
+
+[01:56:12] Caller 4 (Bart):  
+And another comment, actually, I, and I'm completely heterosexual and quite active at that. But I recently had a girlfriend that that was quite aggressive, and liked to bite. And she referred to it as Klingon sex.
 
 [01:56:26] Pamela Stonebrooke:  
 Klingon sex.

@@ -983,7 +983,13 @@ I think the conclusions are valid. Many people have presented their interpretati
 What did you conclude?
 
 [01:25:11] Brad Steiger:  
-Well, there seem to be-I won't say there seem to be-there are a large number of people today who are awakening to the realization that their spiritual essence has come from some other place, some other dimension, some other world, and what people have misinterpreted is that you know aliens walk among these people are aliens. What we're talking about, or what I was talking about, is the spiritual essence within. In other words, as Jesus says, we are strangers here. You are in this world, but you are not of it. And a lot of people are awakening, like little time capsules going off in their psyches. And I've just heard from some extraordinary people, you know, some who wish to remain anonymous, but who wrote me, you know, extraordinary letters. People with you know high academic degrees, people in research, people in the military. I mean, you cannot name a branch of any profession that did not contact-well over 30,000 people now have written for the questionnaire, and it's extraordinary. So, yes, we are still researching that. I think the conclusions are valid, but please understand, I'm not saying these people are alien babies. That's the way some people have misinterpreted. Last.
+Well, there seem to be-I won't say there seem to be-there are a large number of people today who are awakening to the realization that their spiritual essence has come from some other place, some other dimension, some other world, and what people have misinterpreted is that you know aliens walk among these people are aliens. What we're talking about, or what I was talking about, is the spiritual essence within. In other words, as Jesus says, we are strangers here.
+
+[01:25:50] Art Bell:  
+Rein-
+
+[01:25:50] Brad Steiger:  
+You are in this world, but you are not of it. And a lot of people are awakening, like little time capsules going off in their psyches. And I've just heard from some extraordinary people, you know, some who wish to remain anonymous, but who wrote me, you know, extraordinary letters. People with you know high academic degrees, people in research, people in the military. I mean, you cannot name a branch of any profession that did not contact-well over 30,000 people now have written for the questionnaire, and it's extraordinary. So, yes, we are still researching that. I think the conclusions are valid, but please understand, I'm not saying these people are alien babies. That's the way some people have misinterpreted what I said.
 
 [01:26:36] Art Bell:  
 Are you saying that they are reincarnated?
@@ -1642,9 +1648,15 @@ Yeah, what I feel is that you're a natural clairvoyant, and when your focus is d
 That's interesting because I still have these feelings.
 
 [02:13:17] Brad Steiger:  
-Yeah, I'll bet you do. I'll bet you do.
+Yeah, I'll bet you do.
 
-[02:13:20] Caller 9:  
+[02:13:17] Caller 9:  
+Now I'm-
+
+[02:13:18] Brad Steiger:  
+I'll bet you do.
+
+[02:13:19] Caller 9:  
 I'm like you know I'm 40 years.
 
 [02:13:20] Brad Steiger:  

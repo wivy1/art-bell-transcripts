@@ -916,8 +916,8 @@ Well, it's now possible, Professor. Excuse me, to navigate - I believe already n
 [01:43:38] Peter Ward:  
 Correct. Northwest Passage.
 
-[01:43:40] Art Bell:  
-Yeah, yeah. Polar bears are beginning to drown. All kinds of things are beginning to happen. They've taken satellite pictures of what's going on, for example, at the North Pole, and I've had them put up on the website from time to time, and people look at them, and they're astounding to see. I mean, you know, with 40% or better of the ice gone, people just go, oh, 40% of the ice gone. It just seems as though the melting at the top of the world and the beginning of it at the bottom of the world is something that humanity just can't ignore, and yet we are.
+[01:43:38] Art Bell:  
+Polar bears are beg- Yeah, yeah. Polar bears are beginning to drown. All kinds of things are beginning to happen. They've taken satellite pictures of what's going on, for example, at the North Pole, and I've had them put up on the website from time to time, and people look at them, and they're astounding to see. I mean, you know, with 40% or better of the ice gone, people just go, oh, 40% of the ice gone. It just seems as though the melting at the top of the world and the beginning of it at the bottom of the world is something that humanity just can't ignore, and yet we are.
 
 [01:44:17] Peter Ward:  
 You're entirely correct, Art, and once again, the melting has a second effect, as you well know. When you dump fresh water onto the conveyor belt circulation systems, which are run by thermohaline differences, you cause them to change positions and change and stop essentially. And this is again the premise of the movie The Day After Tomorrow. Absolutely correct. Changing that system, which is what the movie was based on, cause and will cause catastrophe. I'm not sure that they had it worked out, but they certainly are correct that it is a huge threat facing our world.
@@ -1187,7 +1187,7 @@ Oh shoot! I knew it was too good an idea.
 Guy that did Dark City, which was a pretty good film. So hey, who knows? Maybe. But hey, my main question is about E85 and how that might relate to carbon dioxide. If we really move, start moving towards the economy based on growing crops like switchgrass, to be like Bush's speech a couple years ago, what kind of effect that's going to have on the carbon cycle versus taking it out of the ground and getting releasing carbon dioxide that's been stored in the ground for millions of years?
 
 [02:11:46] Peter Ward:  
-Well, that's a great question. I had not. I started thinking about the corn economy. If we start getting much of our fuels as biofuels, what is the effect on the whole carbon cycle? I will look into that. I have no answer right now, but I have so many friends who really think deeply about these. It's never crossed my mind. It should have. Great question.
+Well, that's a great question. I had not. I started thinking about the corn economy. If we start getting much of our fuels as biofuels, what is the effect on the whole carbon cycle? I will look into that. I have no answer right now, but I have so many friends who really think deeply about these. It's never crossed my mind. It should have. Great question. I don't know.
 
 [02:12:07] Caller 13:  
 Yeah, I've heard though that corn is definitely not the way to go though, because it requires so much energy and for what you're getting out of it. So we really got to go to other, you know, do like the Brazilians do with the sugarcane. Because I mean, in this country, it's so subsidized as the corn is, and then we kind of move away from that. So at least I hope our policymakers will go that way, and so we won't be doing it the wrong way.
@@ -1244,7 +1244,13 @@ Methane and sugar they go methane way. That's not the bio way. Bio is through di
 Okay, let's let the - Morgan, hold tight a moment. Morgan, hold tight. Let's let the professor comment on that.
 
 [02:17:56] Peter Ward:  
-Well, there's certainly an awful lot of motor vehicles putting a tremendous amount of pollutants in, but don't forget that an awful lot of energy comes from coal-fired plants as well. And we in the United States are thought to be the are called the Saudi Arabia of coal. As oil gets more expensive, once again we start looking back at coal plants, and these are tremendously hard on the environment. It's funny; I just got an email in that said, "Ask me who did I vote for in the last presidential elections." I don't know. It's interesting topic, and all of this, of course, is economics. It's all political, but it's all about species survival. Again, not so much humans, but certainly those animals and plants around us.
+Well, there's certainly an awful lot of motor vehicles putting a tremendous amount of pollutants in, but don't forget that an awful lot of energy comes from coal-fired plants as well. And we in the United States are thought to be the are called the Saudi Arabia of coal. As oil gets more expensive, once again we start looking back at coal plants, and these are tremendously hard on the environment. It's funny; I just got an email in that said, "Ask me who did I vote for in the last presidential elections." That's all.
+
+[02:18:31] Art Bell:  
+Uh-huh.
+
+[02:18:32] Peter Ward:  
+I don't know. It's interesting topic, and all of this, of course, is economics. It's all political, but it's all about species survival. Again, not so much humans, but certainly those animals and plants around us.
 
 [02:18:45] Art Bell:  
 Well, Professor, I remember a couple of decades ago when we would talk about oil, we would say right away. But you know, it won't matter because in the U.S. and Canada we have so much coal that when the oil is gone or getting too expensive to be economically feasible, no problem because we will turn to coal. Now that was before everybody began getting so concerned about the climate. So I guess turning to coal is not the idea it once was, right?

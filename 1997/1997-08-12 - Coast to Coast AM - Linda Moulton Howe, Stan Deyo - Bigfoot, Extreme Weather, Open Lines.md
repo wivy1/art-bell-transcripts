@@ -239,10 +239,10 @@ In what respect?
 Haven't you ever seen that little thing on the rearview mirror of a car that say objects in mirror are close may be closer than they or are closer than they appear to be?
 
 [00:37:08] Caller 2:  
-Yeah, on the door mirrors.
+Yeah, on the door mirrors. Mm-hmm.
 
-[00:37:11] Art Bell:  
-Now the accident mirror objects in mirror are closer than they appear to be.
+[00:37:10] Art Bell:  
+Uh-huh. Now, the accident at Mir. Objects in Mir are closer than they appear to be.
 
 [00:37:18] Caller 2:  
 Okay, I understand.
@@ -350,7 +350,7 @@ Well, I'm not against it. I'm just I'm making some arguments here, or another on
 Elvis is dead, dead, dead, dead, and I like this version better anyway. Good morning, everybody. Great to be with you. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:46:21] Art Bell:  
-Well, all right. A couple of facts is Art. We don't have cable, so we had to wait a day for a friend to record topics so we could see you. You were great on there as usual. It is a pleasure to see you in action. Do you have any further plans for TV, Anne in Albuquerque? No, Anne, I don't. I'm swearing it off for now, and for a while. What aired last night on topics was done by CNN two months ago, and I haven't done anything on television since. Not that I don't like TV. I have a lot of friends who are in TV, and it's fine for them, I'm sure. But I'm not here to do TV, and I'm not. I'm going to do less of it, not more of it. And I'm really going to just sort of swear it off for a while. It takes hours and hours and hours to produce minutes. Something condensed to minutes. It's just not the same as radio. So, I've just sort of stopped it. You know, I'm turning down TV offers left and right, and then this rebroadcast of your TV interview on Sacramento Channel 13 News tonight, Art. I thought you'd like to know that our TV Channel 13 here in Sacramento repeated the interview. They did one with me in its entirety on tonight's late news broadcast from about 10:30 to 10:35. Didn't hear if you'd liked it. Yes, I liked it. It was nice, and they were very nice people. And most TV people are very nice people. Some TV people are not so nice, frankly. And I like radio better than TV. So I'm you know I'm just I'm not going to do it and answer your question, dear Art. Why all the continual references to this so-called Mother Earth? You realize there is no such thing as Mother Earth, but only Father God. So why do you insist on hanging on to these pagan earth-worshipping terms? Well, you've got me wrong. I am not a pagan, nor am I an earth worshiper. But I do believe there is such a thing as nature. And I think right now we are screwing around with Mother Nature. And if you wish, sir, substitute God for the Mother Nature or Mother Earth. It's just an expression. But we're kicking the earth, and she's going to kick back. And if you want to think that's God kicking back, I have no problem with that. If I wish to think it is nature kicking back as a natural course of events, then allow me that liberty. It doesn't really matter because it's already underway. Look around you. Be comfortable with your phrase. I wouldn't challenge it, and I wouldn't challenge your faith. So I don't worship Mother Earth as an idol, but I respect this earth we're on, and I recognize the fact that we are not treating it very well. Or, sir, are you trying to really say that your God allows you to do that, and if you want to ravage the earth for what it's worth and what you can get, and that's what your God tells you is okay to do, then you go right ahead. I think you soon will see the results. East of the Rockies, you're on the air. Good morning.
+Well, all right. A couple of faxes. Art, we don't have cable, so we had to wait a day for a friend to record topics so we could see you. You were great on there as usual. It is a pleasure to see you in action. Do you have any further plans for TV, Anne in Albuquerque? No, Anne, I don't. I'm swearing it off for now, and for a while. What aired last night on topics was done by CNN two months ago, and I haven't done anything on television since. Not that I don't like TV. I have a lot of friends who are in TV, and it's fine for them, I'm sure. But I'm not here to do TV, and I'm not. I'm going to do less of it, not more of it. And I'm really going to just sort of swear it off for a while. It takes hours and hours and hours to produce minutes. Something condensed to minutes. It's just not the same as radio. So, I've just sort of stopped it. You know, I'm turning down TV offers left and right, and then this rebroadcast of your TV interview on Sacramento Channel 13 News tonight, Art. I thought you'd like to know that our TV Channel 13 here in Sacramento repeated the interview. They did one with me in its entirety on tonight's late news broadcast from about 10:30 to 10:35. Didn't hear if you'd liked it. Yes, I liked it. It was nice, and they were very nice people. And most TV people are very nice people. Some TV people are not so nice, frankly. And I like radio better than TV. So I'm you know I'm just I'm not going to do it and answer your question, dear Art. Why all the continual references to this so-called Mother Earth? You realize there is no such thing as Mother Earth, but only Father God. So why do you insist on hanging on to these pagan earth-worshipping terms? Well, you've got me wrong. I am not a pagan, nor am I an earth worshiper. But I do believe there is such a thing as nature. And I think right now we are screwing around with Mother Nature. And if you wish, sir, substitute God for the Mother Nature or Mother Earth. It's just an expression. But we're kicking the earth, and she's going to kick back. And if you want to think that's God kicking back, I have no problem with that. If I wish to think it is nature kicking back as a natural course of events, then allow me that liberty. It doesn't really matter because it's already underway. Look around you. Be comfortable with your phrase. I wouldn't challenge it, and I wouldn't challenge your faith. So I don't worship Mother Earth as an idol, but I respect this earth we're on, and I recognize the fact that we are not treating it very well. Or, sir, are you trying to really say that your God allows you to do that, and if you want to ravage the earth for what it's worth and what you can get, and that's what your God tells you is okay to do, then you go right ahead. I think you soon will see the results. East of the Rockies, you're on the air. Good morning.
 
 [00:50:02] Caller 4 (John):  
 Hi, Art. This is John in Austin, Texas.
@@ -845,10 +845,16 @@ So, oh, okay.
 So yeah, sure, it can happen. What did it sound like? Was it legible, or did it sound garbled?
 
 [01:13:14] Caller 9:  
-Yeah, it was good. I was actually trying to communicate with them, trying to see if they could hear me because I had a microphone on.
+Yeah, it was good. I was actually trying to communicate with them, trying to see if they could hear me.
 
-[01:13:21] Art Bell:  
-I am unless you were communicating with not a ham station, but something beyond. Now, if you were communicating with something beyond, if you get an answer on your microphone to your, you got to worry because you're you've now connected with something that is not a ham. At least not a ham here on Earth.
+[01:13:20] Art Bell:  
+They wouldn't, no.
+
+[01:13:20] Caller 9:  
+Because I had the microphone on, and I had my tape-
+
+[01:13:23] Art Bell:  
+No. Unless you were communicating with not a ham station, but something beyond. Now, if you were communicating with something beyond, if you get an answer on your microphone to your, you got to worry because you're you've now connected with something that is not a ham. At least not a ham here on Earth.
 
 [01:13:42] Caller 9:  
 Yeah, I wondered about that one.
@@ -1229,13 +1235,13 @@ Oh, okay.
 They are not the same. They're a publicly traded company. We are not them. They are not us.
 
 [01:25:48] Caller 12 (Mr. Fidget):  
-Okay. Well,
+Okay. Well, you should-
 
 [01:25:48] Art Bell:  
-You should. We are. Thank you for being
+We are- We are Chanc-
 
-[01:25:50] Caller 12 (Mr. Fidget):  
-Mistaken.
+[01:25:49] Caller 12 (Mr. Fidget):  
+Couldn't blame me for being mistaken.
 
 [01:25:51] Art Bell:  
 We are a different Chancellor Broadcasting.
@@ -2393,7 +2399,7 @@ I'm waiting for it to come out in the bookstore. It's still not here in Monterey
 Oh, really?
 
 [02:26:52] Caller 21:  
-Yeah, I'm waiting and waiting and waiting. I've been thinking about special ordering it, but if I was going to do that, I would have tried to get it when you were autographed.
+Yeah, I'm waiting and waiting and waiting. I've been thinking about special ordering it, but if I was going to do that, I would have tried to get it when you were autographing.
 
 [02:26:59] Art Bell:  
 Yeah, no, just ask the bookstore for it. They'll get it to you.
@@ -4045,11 +4051,17 @@ Elvis is dead.
 [03:28:17] Caller 32:  
 Let's hope so. Good talking to you.
 
-[03:28:20] Art Bell:  
-Yeah, you too. What's that water?
+[03:28:21] Art Bell:  
+Yeah, you too. I- What's that, water?
 
-[03:28:23] Caller 32:  
-That it's just important to drink a water. I've been up all night working on my motorcycle in the garage. I've spent the last four days troubleshooting the electrical circuit on it.
+[03:28:24] Caller 32:  
+That- yeah, I was just pouring a drink of water.
+
+[03:28:26] Art Bell:  
+Oh.
+
+[03:28:27] Caller 32:  
+Yeah, I've been up all night working on my motorcycle in the garage. I've spent the last four days troubleshooting the electrical circuit on it.
 
 [03:28:32] Art Bell:  
 Yes.

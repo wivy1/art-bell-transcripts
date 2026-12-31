@@ -1111,16 +1111,19 @@ Oh no, no, no! What I mean is is what what I'm trying to figure out.
 Yes.
 
 [02:10:23] Caller 1 (Eva):  
-In a way, speaking with you is is a dream come true.
+In a way, speaking with you is- it's a dream come true.
 
-[02:10:28] Caller 1 (Eva):  
-Huh. And it's also.
+[02:10:28] Malachi Martin:  
+Uh-huh.
 
-[02:10:29] Malachi Martin:  
-Thank you very much for that.
+[02:10:29] Caller 1 (Eva):  
+And it's also a bit-
 
-[02:10:31] Caller 1 (Eva):  
-It's a bit of a nightmare.
+[02:10:31] Malachi Martin:  
+Thank you very much for saying that.
+
+[02:10:32] Caller 1 (Eva):  
+Bit of a nightmare.
 
 [02:10:33] Malachi Martin:  
 I know, Eva. Well, apart from anything else, I promise you that when I say mass this morning, which I shall after this broadcast, I'll give you a first intention in that mass.

@@ -515,7 +515,7 @@ That Canadian station is in upstate Washington state. This is USA Radio News. Mo
 Large boulders, trees, steep terrain. The problem was getting to all the dwellings with the apparatus to all the numerous homes that were within all the brush and chaparral area.
 
 [00:57:56] Russ Rossman:  
-Jenkins says that Lake Wolford fire was deliberately set and they have found the device that was used. Meanwhile, another hot day for residents of Southern California. A record 97 hit Saturday in downtown L.A. In Sherman Oaks, Peppy Davis had to get his baby son out of the sun.
+Jenkins says that Lake Wohlford fire was deliberately set and they have found the device that was used. Meanwhile, another hot day for residents of Southern California. A record 97 hit Saturday in downtown L.A. In Sherman Oaks, Peppy Davis had to get his baby son out of the sun.
 
 [00:58:10] Peppy Davis (recording):  
 Hot, really hot, too hot. This guy is cranky and he wants to go home now.

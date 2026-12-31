@@ -3026,7 +3026,7 @@ Yes, this is Jeff from Fargo.
 Fargo, North Dakota. Really, Fargo?
 
 [01:56:18] Caller 39 (Jeff):  
-Bet.
+You bet.
 
 [01:56:20] Art Bell:  
 How's it going?
@@ -3436,10 +3436,16 @@ Yeah. Well,
 Here's the other thing. Now you might think back to the that debate you had with Edgar Mitchell and
 
 [02:11:48] Art Bell:  
-Richard C. Hoagland.
+Richard Hoagland.
 
 [02:11:49] Caller 44 (Greg):  
-Richard C. Hoagland. Now, when you talked to Edgar Mitchell, he was a bit cagey about things, but when you got him on the debate thing, he seemed to open up, right?
+Richard Hoagland. Now,
+
+[02:11:50] Art Bell:  
+Yes.
+
+[02:11:51] Caller 44 (Greg):  
+When you talked to Edgar Mitchell, he was a bit cagey about things, but when you got him on the debate thing, he seemed to open up, right?
 
 [02:11:59] Art Bell:  
 Yes.
@@ -3897,7 +3903,7 @@ Ah, I think they've got all kinds of things that could track that. They'd shoot 
 Well, our plan is-
 
 [02:24:22] Art Bell:  
-If you want to try it, go and try it. It's who am I to tell you what to do?
+But I mean, if you want to try it, go ahead and try it. It's- who am I to tell you what to do?
 
 [02:24:26] Caller 49 (Keith):  
 Can I give you can give out the URL to people so they can read about it?
@@ -4433,20 +4439,20 @@ Position.
 [02:36:38] Art Bell:  
 All right. What do you guys have to say to each other?
 
-[02:36:42] Caller 54 (Rick):  
-Well, I was going to do a bomb one, but I don't want to bring that up because.
+[02:36:42] Caller 55:  
+Well, I was going to do a bomb one, but I don't want to bring that up because-
 
 [02:36:48] Art Bell:  
-No, I want to know what would you
+No, I want to know. What would you-
 
-[02:36:49] Caller 54 (Rick):  
-Everyone else.
+[02:36:49] Caller 55:  
+For everyone else.
 
 [02:36:50] Art Bell:  
 What would you do with a bomb?
 
 [02:36:51] Caller 55:  
-I keep it with me at all times.
+I'd keep it with me at all times.
 
 [02:36:54] Art Bell:  
 Yeah, that'd be important.
@@ -4488,9 +4494,15 @@ No, of course not.
 No, I mean in terms of allowing. I mean, you gave me the option.
 
 [02:38:21] Art Bell:  
-I'll tell you what though, we can do a first. It's certainly not a first. I mean, I can put you know like five people on if I wanted to, and I have actually done that. But this will be a first. I'm going to allow you both to have the honors. Excellent. All right, so do it one at a time. Los Angeles first, and then Canada.
+I'll tell you what though, we can do a first. It's certainly not a first. I mean, I can put you know like five people on if I wanted to, and I have actually done that. But this will be a first. I'm going to allow you both to have the honors.
 
-[02:38:45] Caller 54 (Rick):  
+[02:38:34] Caller 55:  
+Excellent.
+
+[02:38:35] Art Bell:  
+All right, so do it one at a time. Los Angeles first, and then Canada.
+
+[02:38:45] Caller 55:  
 From this point to that point and all points beyond. Good night.
 
 [02:38:50] Art Bell:  
@@ -4500,4 +4512,4 @@ All right, now from Canada.
 From this point to that point and all points beyond.
 
 [02:38:58] Art Bell:  
-Well, that's it, folks. There it is, a double-barreled good night, and I'll finish it off myself. From the high desert, it's been fun. Don't forget tomorrow night, Robert Ghost Wolf. So I will say, well, I was going to say 73 is Morse code, but who can come on? Good night.
+Well, that's it, folks. There it is, a double-barreled good night, and I'll finish it off myself. From the high desert, it's been fun. Don't forget tomorrow night, Robert Ghost Wolf. So I will say, well, I was going to say 73s in Morse code, but it won't come on. Good night.

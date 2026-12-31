@@ -116,7 +116,13 @@ Say, Ava, you said the other night that you were finishing up your book,
 That is true.
 
 [00:34:32] Caller 3:  
-Well, sir, I have a suggestion. Saturday nights are very boring, so if you come up with a new show on witchcraft, you can call it Bell, Book and Candle, and liven up our lives a little bit.
+Well, sir, I have a suggestion. Saturday nights are very boring, so if you come up with a new show on witchcraft, you can call it Bell, Book and Candle.
+
+[00:34:44] Art Bell:  
+Bell, Book and-
+
+[00:34:45] Caller 3:  
+And liven up our lives a little bit.
 
 [00:34:47] Art Bell:  
 In other words, have me work the seventh day.
@@ -801,16 +807,22 @@ Sure. All right. Mike in Portland says the fraud occurred when he punched the nu
 Mike is wrong because fraud is based on intention. If I can punch numbers into a bank, let's say if I Mike, if I walk up to my ATM machine and I literally have a monopoly $500 bill and I punch 500 into it, and then I slide that orange dollar bill into the ATM, I'm not attempting fraud because the opposing party would have an enormously difficult time convincing a judge that I was-I actually thought that I could get. I was actually trying to get the bank to give me money.
 
 [01:11:20] Art Bell:  
-They would have a better case, wouldn't they? Had you signed the back of the check, then it would show more intent.
+They would have a better case, wouldn't they? Had you signed the back of the check-
+
+[01:11:23] Patrick Combs:  
+Yeah, absolutely.
+
+[01:11:24] Art Bell:  
+Then it would show more intent.
 
 [01:11:26] Patrick Combs:  
 Yeah.
 
 [01:11:27] Art Bell:  
-But this, oh,
+But this, uh, I-
 
 [01:11:28] Patrick Combs:  
-They would have a better case too if I had tried to erase the words "non negotiable" in the corner of the check.
+Oh, they would have a better case too if I had tried to erase the words "non negotiable" in the corner of the check.
 
 [01:11:34] Art Bell:  
 But they were still clearly printed.
@@ -957,7 +969,13 @@ Your honesty.
 So I mean, it's just not his money. It's not an issue. I don't know why we're spending so much time on this tonight.
 
 [01:18:24] Art Bell:  
-All right. Well, because apparently there is a legal question.
+All right. Well, because-
+
+[01:18:25] Patrick Combs:  
+Can I-
+
+[01:18:25] Art Bell:  
+Apparently there is a legal question about his money.
 
 [01:18:27] Patrick Combs:  
 Can I say something here?
@@ -2035,10 +2053,10 @@ Yeah, they've sent expeditions to it. The last one was Buzz Aldrin.
 Yeah, all signs are pointing toward it actually being Noah's Ark.
 
 [02:16:52] Caller 21 (Arthur):  
-Well, they've the people that live around there have been on the actual Ark for years, but it's in Turkey, Turkey, Turkey,
+Well, they've the people that live around there have been on the actual Ark for years, but it's in Turkey, Turkey.
 
 [02:17:03] Art Bell:  
-Eastern Turkey, right?
+Turkey, eastern Turkey, right?
 
 [02:17:04] Caller 21 (Arthur):  
 And they have to get permission to.
@@ -2059,7 +2077,7 @@ Well, it proved that that part of the Bible is true.
 That's that you said it all, sir. You said it all. It proves that part of the Bible is true, and with real scientific proof, that a major portion, frankly, an unbelievable portion of the Bible, for a lot of people, is true. The whole Noah's Ark story. You think that'll have an impact? You bet it will. If we are on the at that magic moment when we're about to prove aliens are real, will that have an effect? Oh, you bet your bottom dollar it will. There are a number of stories right now that are really, really interesting. Wildcard line, you're on the air.
 
 [02:18:22] Caller 22 (Carl):  
-Hi, Art. I'm Carl. First-time caller.
+Hi, Art. I'm Carl in Bakersfield. First-time caller.
 
 [02:18:24] Art Bell:  
 Yes, sir.
@@ -2494,13 +2512,13 @@ I know.
 Absolutely endless. Yeah, sure. You could. You could probably go on and do an end of the world broadcast. You know.
 
 [02:31:45] Caller 25:  
-Oh yeah, you mean like world?
+Oh yeah, you mean like War of the Worlds?
 
 [02:31:47] Art Bell:  
-The comet. The comet we've been tracking is incoming. Quickly check the sky. You could interview an astronomer who would say yes, it's going to be impacting the Earth in 24 hours and. And
+The comet. The comet we've been tracking is incoming. Quickly check the sky. You could interview an astronomer who would say yes, it's going to be impacting the Earth in 24 hours and-
 
 [02:31:57] Caller 25:  
-Watch everybody. You know how cruel that would be.
+And watch everybody. You know how cruel that would be?
 
 [02:31:59] Art Bell:  
 Then see how many ambulances arrived at the front of your apartment building.

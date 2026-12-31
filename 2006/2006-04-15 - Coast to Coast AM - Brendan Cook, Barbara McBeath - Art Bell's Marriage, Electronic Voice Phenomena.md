@@ -47,10 +47,7 @@ Well, I tell you what. I just hope this young gal don't kill you. Okay.
 Well, listen. There is worse ways to go.
 
 [00:26:06] Caller 1 (Stephen):  
-Well, I know what to send you for your birthday. All right.
-
-[00:26:09] Caller 1 (Stephen):  
-I know exactly what to send you, sir.
+Well, I know what to send you for your birthday. All right? I know exactly what to send you, sir.
 
 [00:26:12] Art Bell:  
 All right. Well, we'll fix it up so that you can send things.
@@ -277,10 +274,10 @@ Arkansas. Well, Arkansas might be a little difficult in terms of trying to care 
 I've been to the Philippines. I know where you are, and I know what you're going through. And the southern part is a. It's a difficult area for America.
 
 [00:31:33] Art Bell:  
-Yeah, southern Luzon. Don't
+Yeah, southern Mindanao, but-
 
 [00:31:35] Caller 6:  
-Don't do it, buddy. I'll keep your kitties.
+Don't, don't do it, buddy. I'll keep your kitties.
 
 [00:31:38] Art Bell:  
 All right, all right. Well, thank you very much. The southern part does have, of course, Abu Sayyaf, whatever his name is, and some trouble. But the rest of the Philippines, let me tell you something. This is really important for you to know. The Philippines is probably one of the most friendly countries. It's got the best people you'll ever meet in your whole life. They're all friendly. They smile. They're beautiful people. In fact, there's got to be a beautiful girl factory over there somewhere, just stamping them out. I told Airyn that, and it's unbelievable the number of beautiful people over there, and they're friendly. Everybody smiles. Everybody's nice. And by the way, others you'll see in the photograph are bridesmaids and you know flower girls. And there's a well, there was probably about 100 people there, I'd say in total. West of the Rockies, you're on the air. Hi.
@@ -388,10 +385,10 @@ Yes.
 Oh, no kidding.
 
 [00:33:57] Caller 9:  
-Yes, the Philippines stole my heart. God,
+Yes, the Philippines stole my heart.
 
 [00:34:03] Art Bell:  
-It's a beautiful country. It's such a beautiful country.
+God, it's a beautiful country. It's such a beautiful country.
 
 [00:34:06] Caller 9:  
 People are poor, but they're so happy and they're gentle.
@@ -1665,14 +1662,20 @@ That's that. I mean, I'd also like to know: Are they even aware? I mean, are the
 [01:30:37] Art Bell:  
 Oh, that's an awfully good question. And is there much to suggest in all of your EVPs that these people are aware they're dead? I mean, I remember a couple of EVPs where they actually said, "I'm dead" or something like that.
 
+[01:30:52] Barbara McBeath:  
+Right.
+
 [01:30:52] Brendan Cook:  
 Yeah, there was a lady that said, "I'm completely dead."
 
 [01:30:56] Art Bell:  
-Dead.
+Dead. That's right. I remember that.
 
-[01:30:56] Art Bell:  
-That's right. I remember that. But other than that, there haven't been very many.
+[01:30:58] Brendan Cook:  
+And-
+
+[01:30:58] Art Bell:  
+But other than that, there haven't been very many.
 
 [01:31:01] Brendan Cook:  
 Not many EVPs, but there are a lot of cases of hauntings where you know they see an apparition walk through a wall or just walk through a room, and then they go, you know, look at the plans of the building and realize, well, you know, there was a doorway where that wall was, you know, 60 years ago, and it's almost like the entity is seeing what it was like when they were alive, and not the way the location looks now.
@@ -1726,10 +1729,10 @@ Brendan and Jenny both said they'd be pushing me and Roger around in our wheelch
 Really, do you think that at any point? I mean, do you have hopes that you will discover some new aspect of this? Yes, you're getting voices. Some are contemporary. Some are perhaps you know what was left behind. It seems like, but are we going to learn anything about where these people are, about where they go, about the nature of the other side, or is it going to take another Meek-type experiment to get that far?
 
 [01:34:15] Brendan Cook:  
-It may. I mean, ultimately, that would be great to you know learn more about it. But I have already accomplished what I planned on when I started this, and that was to prove it to myself. And anything on top of that is just kind of icing on the cake. Well, it's great,
+It may. I mean, ultimately, that would be great to you know learn more about it. But I have already accomplished what I planned on when I started this, and that was to prove it to myself. And anything on top of that is just kind of icing on the cake. Well, it's great, but-
 
 [01:34:35] Art Bell:  
-But yeah, well, that's kind of what I was saying. That you sound almost as though you might be at the point where I've learned. I feel like I've learned as much as I can learn, and you know, yeah, it's icing on the cake. But we might not get any more doing what we're doing now.
+Yeah, well, that's kind of what I was saying. That you sound almost as though you might be at the point where I've learned. I feel like I've learned as much as I can learn, and you know, yeah, it's icing on the cake. But we might not get any more doing what we're doing now.
 
 [01:34:51] Brendan Cook:  
 That's it. That's exactly it. But I will continue doing this as long as I'm able to. I mean, it's something I enjoy.
@@ -2056,7 +2059,19 @@ Yeah, but you're more technically advanced than I am.
 Well, and I'm a fan of digital. I mean, come on, let's face it. It's not going to get better and quieter, signal-to-noise-wise, than digital. It's just the addition of the new mic. On the one hand, good. We've proven something. On the other hand, it picks up a lot of external stuff that mixes with it. So I don't know if you're doing judgment on. We'll get a lot of feedback from the audience and see if they feel the same way. Whether you should go back to digital or simply go to filtering and clean it up that way. So I'm with you guys on the experimentation, but I do think you've proven something very important that it's actually audible. That's. Do you suppose it's audible only very close to the microphone in question? I mean, so close to the microphone that it's barely there.
 
 [01:49:34] Brendan Cook:  
-You know that's really the interesting thing because we record voices that sound like you know they're yards and yards away, right? As opposed to our voices being right next to the microphone. So I mean it's so hard to tell, but like you mentioned before, it does sound like there's some kind of distance involved with them speaking and exactly what we hear.
+You know that's really the interesting thing because we record voices that sound like you know they're yards and yards away.
+
+[01:49:43] Art Bell:  
+Right.
+
+[01:49:44] Brendan Cook:  
+As opposed to our voices being right next to the microphone. So I mean it's so hard to tell, but like you mentioned before, it does sound like there's some kind of distance involved with them speaking and-
+
+[01:49:56] Art Bell:  
+Exactly.
+
+[01:49:56] Brendan Cook:  
+What we hear.
 
 [01:49:57] Art Bell:  
 Exactly. All right.
@@ -2545,7 +2560,13 @@ Well, I sure would. I would very much like to hear what you have. Can you send t
 I could.
 
 [02:11:23] Art Bell:  
-All right, then do. All right, I'll. I'll be in touch with you. Yeah, it sounds very much like a séance. Her comment about having water present, or say a large bowl or something that might amplify a voice. Any credibility to that?
+All right, then do.
+
+[02:11:25] Barbara McBeath:  
+It sounds like a séance.
+
+[02:11:25] Art Bell:  
+All right, I'll- I'll be in touch with you. Yeah, it sounds very much like a séance. Her comment about having water present, or say a large bowl or something that might amplify a voice. Any credibility to that?
 
 [02:11:40] Brendan Cook:  
 Well, we certainly haven't used it before. I have heard about it, and it really could go towards the fact of you know you've heard of using white noise to amplify these voices, and you know it could be related to that.
@@ -2838,6 +2859,9 @@ It takes you by surprise when you hear them, doesn't it?
 [02:20:00] Caller 16:  
 It used to, but I mean, it now it just really it's just I mean they're not having anything to do with me, so I really just ignore them, you know.
 
+[02:20:12] Art Bell:  
+God, that's just fascinating.
+
 [02:20:12] Barbara McBeath:  
 You should try to record.
 
@@ -2848,7 +2872,13 @@ Yeah, you should try to record. I was.
 I definitely could.
 
 [02:20:16] Art Bell:  
-Well, definitely do. All right. If you're hearing it out loud, then you're going to get some really, really, really good EVPs, and you can send them on to Brendan Cook and Barbara McBeath on their website `ghostpix.com`. Funny that you would pick ghost picks. You know, in other words, obvious reference to photographs.
+Well, definitely do. All right.
+
+[02:20:18] Caller 16:  
+All right.
+
+[02:20:18] Art Bell:  
+If you're hearing it out loud, then you're going to get some really, really, really good EVPs, and you can send them on to Brendan Cook and Barbara McBeath on their website `ghostpix.com`. Funny that you would pick ghost picks. You know, in other words, obvious reference to photographs.
 
 [02:20:37] Barbara McBeath:  
 No, it was pick out what you want to go to.
@@ -3049,7 +3079,13 @@ That's it.
 Okay, folks. Again, it's been an honor to have you on the program. I really buy into all this, and you have a good night.
 
 [02:27:36] Barbara McBeath:  
-Thank you. Thank you.
+Thank you.
+
+[02:27:37] Brendan Cook:  
+Thank you.
+
+[02:27:37] Barbara McBeath:  
+You too.
 
 [02:27:37] Art Bell:  
 Right. And if you listen, if you miss the first hour of the program, folks, you really might want to take a moment out for those stations that repeat, and listen very closely to what's coming up.

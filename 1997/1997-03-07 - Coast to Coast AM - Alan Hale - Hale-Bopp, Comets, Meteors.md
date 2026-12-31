@@ -600,8 +600,11 @@ Say what? I'm sure.
 [00:42:57] Alan Hale:  
 And I started getting phone calls and emails all day long from all over the place asking my opinion of this thing.
 
+[00:43:05] Art Bell:  
+Uh-huh.
+
 [00:43:06] Alan Hale:  
-Huh. I thought, well, I let me see what's going on here. So I was finally, through some of the local media folks around here, kind of pointing me where this was coming from. I got finally was able to look at Mr. Shramek's webpage, and that kind of pretty much told me everything I needed to know, except for the fact I hadn't seen the image itself.
+I thought, well, I let me see what's going on here. So I was finally, through some of the local media folks around here, kind of pointing me where this was coming from. I got finally was able to look at Mr. Shramek's webpage, and that kind of pretty much told me everything I needed to know, except for the fact I hadn't seen the image itself.
 
 [00:43:30] Alan Hale:  
 And finally, I was able to track down a copy of that image, and I pretty much recognized immediately what it was. I could tell right away it was a bright star that was in the field. But to me, it's not enough just to say, "Well, it's a bright star," because I said so. I went and dug up some old photographs taken of that exact same part of the sky. Back in the early 1950s, there was an all-sky photographic survey conducted from Palomar Observatory in California. That over the past few years, that entire what's called the Palomar Sky Survey has been digitized and put on the World Wide Web. And I went ahead and got on the web, downloaded a Copy of that same part of the sky was able to match the stars in Mr. Shramek's image with the star field on the Palomar Sky Survey, and sure enough, there is a very bright star in the exact same position as his object.
@@ -3804,10 +3807,7 @@ Yeah, and you know, I mean, my cat never sent me a thing about murdering, but he
 Well, maybe the cat knows more than you do.
 
 [03:08:45] Caller 35 (Ed):  
-Yeah.
-
-[03:08:46] Caller 35 (Ed):  
-One last thing, real quick. Did you happen to find our CD yet that Cindy and I sent you?
+Yeah. One last thing, real quick. Did you happen to find our CD yet that Cindy and I sent you?
 
 [03:08:51] Art Bell:  
 Ah, no, I'm sorry, not yet.

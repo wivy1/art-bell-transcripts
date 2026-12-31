@@ -227,10 +227,22 @@ So they think the quartz it is, piezoelectric.
 Yep.
 
 [00:14:38] Jim Berkland:  
-And it's also, and they've only discovered this in the last 25 years, that it's triboluminescent. When you rub it, it glows like.
+And it's also, and they've only discovered this in the last 25 years, that it's triboluminescent. When you rub it, it glows like-
 
 [00:14:46] Art Bell:  
-Oh, I, you may have heard. I played with that the other night, and I've got some pretty good sized pieces of crystal here, and I went in during a break to a dark room and rubbed them together, and I was, it bowled me over. I couldn't believe it. Not only were there sparks, but there were these little weird lights as well.
+Oh, I-
+
+[00:14:47] Jim Berkland:  
+Yeah.
+
+[00:14:48] Art Bell:  
+You may have heard. I played with that the other night.
+
+[00:14:50] Jim Berkland:  
+Yes. Yeah.
+
+[00:14:50] Art Bell:  
+And I've got some pretty good sized pieces of crystal here, and I went in during a break to a dark room and rubbed them together, and I was, it bowled me over. I couldn't believe it. Not only were there sparks, but there were these little weird lights as well.
 
 [00:15:06] Jim Berkland:  
 Well, the whole crystal, if it's you know a nice rock crystal, that glow internally.
@@ -1084,7 +1096,7 @@ Yes, the so-called hotspots of New York City to get a better understanding as to
 Yes,
 
 [01:36:26] Philip M. Tierno:  
-And in that regard, you can sort of tell a lot about the germs that are present in a particular site. The bottom line is, we run into all sorts of germs, such as these, every day of our lives. Some of them, like Staphylococcus, which is shed from the skin, or even the intestines that get passed in feces, are part of the body's normal flora or normal complement of germs that are necessary for our health. And I can explain that at a later point.
+And in that regard, you can sort of tell a lot about the germs that are present in a particular site. The bottom line is, we run into all sorts of germs, such as these, every day of our lives. Some of them, like staph aureus, which is shed from the skin, or even the intestines that get passed in feces, are part of the body's normal flora or normal complement of germs that are necessary for our health. And I can explain that at a later point.
 
 [01:36:55] Art Bell:  
 Well, would the next person, or the next 50 people who sat in that taxi, be at risk? Or somebody with a compromised immune system sat there, would they be at risk?
@@ -1399,7 +1411,13 @@ Actually, up by hundreds of percent for both men and women in the last, I think,
 Yes, but again, there is the other caveat that we must always keep in mind to temper this condition, and that is, man has unique knowledge and is able to, in fact, intervene in the phenomenon and take the necessary steps to rectify whatever damage he causes.
 
 [02:16:21] Art Bell:  
-A man with his brain has been doing a lot of intervention, and particularly since the discovery of antibiotics, we've been intervening a lot. Now, I've not a story there. It is, and it's one I'm I want to get into a little bit here. I notice that in the last several years, we've been getting fewer and fewer new newer heroic antibiotics. Certain I mean, sort of last ditch try antibiotics. But you know, it seems like the diseases are mounting up faster than the new heroic antibiotics. And I wonder what you think about that.
+A man with his brain has been doing a lot of intervention, and particularly since the discovery of antibiotics, we've been intervening a lot. Now, I've-
+
+[02:16:32] Philip M. Tierno:  
+That's another story there.
+
+[02:16:33] Art Bell:  
+It is, and it's one I want to get into a little bit here. I notice that in the last several years, we've been getting fewer and fewer new newer heroic antibiotics. Certain I mean, sort of last ditch try antibiotics. But you know, it seems like the diseases are mounting up faster than the new heroic antibiotics. And I wonder what you think about that.
 
 [02:16:58] Philip M. Tierno:  
 Yes, it's mainly because of the improper use of antibiotics that has occurred. Let's look a little bit at antibiotics. Extraordinary concept. In the United States, 150 million prescriptions are written annually.
@@ -1462,7 +1480,7 @@ Well, that's the hard part.
 No, yeah.
 
 [02:22:58] Philip M. Tierno:  
-I address that in the last chapter of my book. I give 17 different ways of treating, other than the use of antibiotics, and some of them you might want to hear about farming, for example, using a botanic like spinach to administer vaccines. Have the genes for the vaccine in the spinach leaf, so that when you're eating your spinach, you can take a vaccine instead of using injections. Having the use of certain decoy molecules, and we're doing this with the flu, influenza, where you inject an individual with the decoys, where you take them by mouth, and the sites are like receptor sites on the body, so they compete with the germ. You can also do what's called bacteriophage therapy, which was used by the Russians during World War II, where they drink a little cocktail of bacterial viruses that kill dysentery. Let's say, which you often get in battle, dysentery would be raising havoc with soldiers fighting. So the Russians would take these cocktails. The Americans would use antibiotics, and the Russians would fare better by having these bacterial viruses, which were specific against specific pathogens in the intestines, killing them.
+I address that in the last chapter of my book. I give 17 different ways of treating, other than the use of antibiotics, and some of them you might want to hear about farming, for example, using a botanic like spinach to administer vaccines. Have the genes for the vaccine in the spinach leaf, so that when you're eating your spinach, you can take a vaccine instead of using injections. Having the use of certain decoy molecules, and we're doing this with the flu, influenza, where you inject an individual with the decoys, where you take them by mouth, and the sites are like receptor sites on the body, so they compete with the germ. You can also do what's called bacteriophage therapy, which was used by the Russians during World War II, where they drink a little cocktail of bacterial viruses that kill dysentery, let's say, which you often get in battle. This diarrhea would be raising havoc with soldiers fighting. So the Russians would take these cocktails. The Americans would use antibiotics, and the Russians would fare better by having these bacterial viruses, which were specific against specific pathogens in the intestines, killing them.
 
 [02:24:16] Art Bell:  
 So why haven't we taken this path?

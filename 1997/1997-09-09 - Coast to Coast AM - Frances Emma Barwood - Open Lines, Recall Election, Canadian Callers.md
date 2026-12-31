@@ -3725,7 +3725,13 @@ Well, you have it's like three pages because the dog senses these cats, and they
 Yeah.
 
 [02:58:56] Caller 38 (Bob):  
-And like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they. Weird. Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers $6,000, including one check for $1,500 from Cher.
+And like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they-
+
+[02:59:04] Art Bell:  
+Pretty weird.
+
+[02:59:05] Caller 38 (Bob):  
+Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers $6,000, including one check for $1,500 from Cher.
 
 [02:59:21] Art Bell:  
 Wow.

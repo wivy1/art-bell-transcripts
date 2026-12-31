@@ -684,7 +684,13 @@ Well, I think he'd probably establish a commission to talk about it. Maybe he'd 
 That's great. He'd go on MTV. He probably would. You're right. On our wild card line, you're on the air with David Aikman. Good evening.
 
 [00:55:18] Caller 7 (Brian):  
-Good evening. This is Brian from KOPE Country here in Medford, Oregon.
+Good evening. This is Brian from KOPE Country here in
+
+[00:55:21] Art Bell:  
+Brian, yes.
+
+[00:55:22] Caller 7 (Brian):  
+Medford, Oregon.
 
 [00:55:22] Art Bell:  
 Yes.
@@ -2184,10 +2190,28 @@ Well, at 16, I said, "How could you do that?" And you know, he said, "Oh, mom." 
 How long would he be able to hide that? How long was he able to hide that?
 
 [02:20:48] Caller 31:  
-Well, see, if you I suppose if you have to wear it for quite a while before you get that hole to where it won't close up. So that was a real hard thing to do to keep taking it out and trying to put it
+Well, see, if you-
+
+[02:20:51] Art Bell:  
+If you-
+
+[02:20:51] Caller 31:  
+That's the-
+
+[02:20:51] Art Bell:  
+I suppose if you-
+
+[02:20:52] Caller 31:  
+You have to wear it for quite a while before you get that hole to where it won't close up.
+
+[02:20:56] Art Bell:  
+Well, that's true.
+
+[02:20:56] Caller 31:  
+So that was a real hard thing to do to keep taking it out and trying to put it back in.
 
 [02:21:01] Art Bell:  
-Also been very painful.
+Must also been very painful.
 
 [02:21:03] Caller 31:  
 It was. It got infected, and that's how I found out.
@@ -3109,25 +3133,37 @@ Well, I know. But I mean, to say that if you take away basically the class where
 Also, I love it when you predict years before an election who's going to win it, because I remember very well how you declared George Bush was unbeatable a year and a half before '92, and you even declared that Jesse Jackson was the front contender for the Democratic nomination.
 
 [03:00:36] Art Bell:  
-Well, at the time that I declared George Bush unbeatable, he certainly was. He had above 90% approval rating, and Bill Clinton would have been a laugh. Yeah, at that point,
+Well, at the time that I declared George Bush unbeatable, he certainly was. He had above 90% approval rating, and Bill Clinton would have been a laugh.
+
+[03:00:46] Caller 45 (The Conservative Nightmare):  
+Yeah, but I mean-
+
+[03:00:46] Art Bell:  
+At that point.
 
 [03:00:47] Caller 45 (The Conservative Nightmare):  
-You predicted that he well,
+You predicted that he would win.
 
 [03:00:49] Art Bell:  
-That yeah, but that was before he went and did the tax thing.
+Well, that- yeah, but that was before he went and did the tax thing.
 
 [03:00:52] Caller 45 (The Conservative Nightmare):  
 No, no, it wasn't. That was during Desert Storm.
 
 [03:00:55] Art Bell:  
-Yeah, but that was
+Yeah, but it-
 
 [03:00:56] Caller 45 (The Conservative Nightmare):  
-After the taxes.
+That was after the taxes.
 
 [03:00:57] Art Bell:  
-It was after the taxes. Well, that's true, isn't it? You're right. You're right.
+It was after the taxes. Well, that's true, isn't it?
+
+[03:00:58] Caller 45 (The Conservative Nightmare):  
+Right. And-
+
+[03:00:59] Art Bell:  
+You're right. You're right.
 
 [03:01:00] Caller 45 (The Conservative Nightmare):  
 So your pre-election predictions are notoriously partisan and incorrect-a fact this nation should be eternally grateful for.
@@ -3792,7 +3828,7 @@ No, I. They're put away, and I had mentioned though to the clerks at two of the 
 Well,
 
 [03:21:16] Caller 52 (Mike):  
-I don't agree with her. I'm like you, to the extent that that would be futile. Marching there to Washington is just going to get
+I don't agree with her. I'm like you, to the extent that that would be futile. Marching there to Washington is just going to get people killed.
 
 [03:21:25] Art Bell:  
 That's why I'm keeping this topic alive because I think it's an incredibly horrendously dangerous thing that she's doing.

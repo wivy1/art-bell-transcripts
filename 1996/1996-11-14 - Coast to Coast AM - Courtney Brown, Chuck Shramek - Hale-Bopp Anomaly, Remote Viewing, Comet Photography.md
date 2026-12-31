@@ -407,7 +407,13 @@ Remember Kohoutek?
 Ah, y'all, of course.
 
 [00:42:44] Chuck Shramek:  
-They made made a big thing of that because that was found 7 months out. Most comets are found three or four. Kohoutek was seven. Hale-Bopp was 20 months out there, and I knew from the start something from the start just kind of drew me to this comet to find out all I could and image it. I've been out there every clear night that I can for a couple of months now, taking pictures of it.
+They made a big thing of that because that was found 7 months out. Most comets are found three or four.
+
+[00:42:50] Art Bell:  
+Mm.
+
+[00:42:50] Chuck Shramek:  
+Kohoutek was seven. Hale-Bopp was 20 months out there, and I knew from the start something from the start just kind of drew me to this comet to find out all I could and image it. I've been out there every clear night that I can for a couple of months now, taking pictures of it.
 
 [00:43:08] Art Bell:  
 All right. Well, my guest, Professor Courtney Brown, is going to have a lot to say about Hale-Bopp, and this is sort of a setup for that. You have just taken a photograph. When did you take it tonight?
@@ -656,7 +662,7 @@ I know there's nothing in the session to think of it as a national security thre
 Well, when you talk of a weapon or the possibility of a weapon, or
 
 [00:59:06] Courtney Brown:  
-That the this session's reading that as the perception of the people who are looking at it.
+That's the- this session's reading that as the perception of the people who are looking at it.
 
 [00:59:11] Art Bell:  
 Or if you look at it this way, as somebody with technology they don't understand, You might equate it to a six-year-old with a thirty-eight in his hand. He doesn't know what it is.
@@ -737,7 +743,7 @@ And it's got some information. It's trying to. Its whole purpose is to convey to
 All right, well, look-
 
 [01:06:50] Courtney Brown:  
-Of this thing and not going into the-
+Of this thing and not going into the- not following what the leaders are saying.
 
 [01:06:51] Art Bell:  
 Again, let me stop you very, very briefly. Something this massive, this unknown, is going to produce fear. It is going to be viewed by our government, and it is the way governments react to these kinds of things as a national security threat. And if we respond to it incorrectly or fail to receive the message, then I assume there is danger.
@@ -1513,10 +1519,16 @@ Planned.
 [02:22:20] Courtney Brown:  
 It's purposeful. It's both historical, necessary, and new. It's combination of old and new combined.
 
-[02:22:28] Courtney Brown:  
-The target object. It's like. like the object helps bring about something new. The viewer is still trying to figure out what this is going on. So he's just putting it down.
+[02:22:28] Art Bell:  
+Huh.
 
-[02:22:36] Courtney Brown:  
+[02:22:29] Courtney Brown:  
+The target object. It's like the object helps bring about something new. The viewer is still trying to figure out what this is going on. So he's just putting it down.
+
+[02:22:37] Art Bell:  
+I understand.
+
+[02:22:37] Courtney Brown:  
 It says that it's like the object is trying to bring about something new. The object itself doesn't necessarily feel new. Isn't that great?
 
 [02:22:47] Art Bell:  
@@ -1669,8 +1681,11 @@ This is the CBC Radio Network.
 [02:35:20] Art Bell:  
 It certainly is. Want to please a woman? Well, we've got the way. It's absolutely fresh flowers. By the way, just before I get into that, well, yeah, before I get into that, let me tell you, there is now a second photograph on the website, perhaps even more startling. I just got a call from Keith, my webmaster, and he says that they've now got a second photograph, one which shows the object more close up, one that obviously shows it to be even brighter than Hale-Bopp. Repeat. Even brighter than Hale-Bopp. So if you want to look, if you want to look at this object just found tonight, thought to be adjacent to or with Hale-Bopp, but brighter than, brighter than. And obviously, if you're listening to Dr. Brown, not your average rock. Take a look. My web page is burdened at the moment, trying to handle all the traffic. But you're welcome to take a look. It's `www.artbell.com`. `www.artbell.com`. I feel a little like I've been hit by a sledgehammer this morning. This has been some program to try to get through. Doctor, as we're going to get started with the third remote viewer report in a moment, but a couple of items. Somebody you don't mention, another remote viewer Ed Dames, who's been on my program last time, did come on and spent a great deal of time saying that his remote viewers have seen something very profound, something that was going to happen to every individual on the planet simultaneously soon, within the next three and one half years. And I'm reminded of that by Jeanie in St. Louis, and she's exactly right. That's one item. The other is this fact: I believe there will be many, many people, Art, who choose to believe this is the coming of the Antichrist. Your comments are needed. Well, I don't have comments because I have no idea what it is, other than with respect to what you've been telling us. It is, Doctor, and there are going to be many people, and I've got hundreds of faxes this morning. My machine is probably about to blow up.
 
+[02:37:53] Courtney Brown:  
+Uh-huh.
+
 [02:37:53] Art Bell:  
-Huh. And people are reacting in a range from hope and wonderment to fear and anger at you or at me for even broadcasting all of this, and they don't know what to think. People are a little lost out there, and the range of reaction is, as I said, so. What would you say to these people? Be cautious. Listen. Be calm. Don't be afraid. What?
+And people are reacting in a range from hope and wonderment to fear and anger at you or at me for even broadcasting all of this, and they don't know what to think. People are a little lost out there, and the range of reaction is, as I said, so. What would you say to these people? Be cautious. Listen. Be calm. Don't be afraid. What?
 
 [02:38:22] Courtney Brown:  
 Most importantly, more than anything else, is to understand the good news that's associated with this. The good news is that our time of ignorance, the time of darkness, that's what this age will be remembered as. It's coming to a close. We should never be afraid of being able to see. We should never be afraid of having the lights turn on, and to find out what arena we live in. What we have lived through was the hard times. What we are entering is the time of greatness. We are actually beginning to see the point where we can actually envision our human destiny. We're not a species that's going to be schlepped off and left in the galactic backwater. We have a purpose, a future. But in order to achieve our future, we cannot stay locked up in our past. We cannot stay with our heads buried in the sand. And our ET friends, our extraterrestrial friends, as traumatic as this experience may be, they are acting like midwives to get us out of the birth canal and finally let us open our eyes so that we can see and participate in the robust galaxy of life the way they want, the way they have been doing. They are helping, not hurting. All transitions are painful, but this transition, like any birth, leads to life. Leads to life itself. Now, Art, I want to say one thing about what you may get with other remote viewers or other people who are saying they're doing remote viewing or whatever they're doing. The problem is that I can't comment on what other people are saying because I've not seen those data.
@@ -1966,9 +1981,12 @@ No, no, no, no. I am nobody,
 You know?
 
 [02:56:57] Courtney Brown:  
-But I'm the same as you. I'm just a person that happened to learn how to do remote viewing, and that target has actually been given to many other people as well, and get the same type of a concept of exploding from a center source. But I am I am no prophet, I am no god, I am no cult leader, I am just a social scientist. That happens to also run a remote viewing institute, manage a remote viewing institute. That's it. Now, when I described what the thing about God was, it was just a target that was given to me under totally blind conditions, and the concept was of a single sentient being that was evolving, not static, and got to a level of complexity where the being experienced basically an infinity of loneliness, and got to some threshold point where it created it, fragmented itself, and in a sense like exploded, but it fragmented itself into many small parts, and each one of those parts started to evolve simultaneously, like it's like it's the single being long ago, because they were literally of the same matter, and these beings these fragments I call them God fragments started to evolve, and in the same nature of the original being until they finally became sentient and aware of themselves, and that was my interpretation of that remote view of that remote viewing experience, and my interpretation is that these fragments, eventually when they become sentient and aware of themselves, have names like your name, and arch names, and other people's, and we're literally God looking at each other. We're looking. We we ourselves are literally God looking at Himself, experiencing life through us. Literally, fragments, chips off the old block. That was just a remote viewing experience. I'm not then. I'm not delivering any religion or prophecy. I was just describing what happened in the experience under totally blind laboratory conditions. There is nothing in any spiritual text or belief or anything that prohibits the bringing of spirituality into the realm of a laboratory.
+But I'm the same as you. I'm just a person that happened to learn how to do remote viewing, and that target has actually been given to many other people as well, and get the same type of a concept of exploding from a center source. But I am I am no prophet, I am no god, I am no cult leader, I am just a social scientist. That happens to also run a remote viewing institute, manage a remote viewing institute. That's it. Now, when I described what the thing about God was, it was just a target that was given to me under totally blind conditions, and the concept was of a single sentient being that was evolving, not static, and got to a level of complexity where the being experienced basically an infinity of loneliness, and got to some threshold point where it created it, fragmented itself, and in a sense like exploded, but it fragmented itself into many small parts, and each one of those parts started to evolve simultaneously, like it's like it's the single being long ago, because they were literally of the same matter, and these beings these fragments I call them God fragments started to evolve, and in the same nature of the original being until they finally became sentient and aware of themselves, and that was my interpretation of that remote view of that remote viewing experience, and my interpretation is that these fragments, eventually when they become sentient and aware of themselves, have names like your name, and arch names, and other people's, and we're literally God looking at each other. We're looking. We we ourselves are literally God looking at Himself, experiencing life through us. Literally, fragments, chips off the old block. That was just a remote viewing experience. I'm not then. I'm not delivering any religion or prophecy. I was just describing what happened in the experience under totally blind laboratory conditions. There is nothing in any spiritual text or belief or anything that prohibits the bringing in of spirituality into the realm of a laboratory.
 
-[02:59:14] Courtney Brown:  
+[02:59:15] Caller 1:  
+Right.
+
+[02:59:16] Courtney Brown:  
 There's nothing that prohibits us from asking what is the physics of spirituality, and this was one one experience that perhaps related to that level.
 
 [02:59:23] Caller 1:  
@@ -2005,10 +2023,10 @@ Hi, Dr. Brown.
 Hello.
 
 [03:00:15] Caller 2:  
-Yes. Thank you both of you. I wanted to talk about the consciousness aspect of this subject. And I think that at the core of our having a hard time dealing with this subject, the subject of our universal brotherhood, is our most abstruse philosophical sciences, our metaphysical paradigms. I was wondering though, if in listening to this, I hear a lot of the themes, some of the same themes that I came across in reading some of the writings of a woman in the 1800s, Mary Baker Eddy. And I was wondering if you were familiar with any of her ontological and epistemological writing. Actually,
+Yes. Thank you both of you. I wanted to talk about the consciousness aspect of this subject. And I think that at the core of our having a hard time dealing with this subject, the subject of our universal brotherhood, is our most abstruse philosophical sciences, our metaphysical paradigms. I was wondering though, if in listening to this, I hear a lot of the themes, some of the same themes that I came across in reading some of the writings of a woman in the 1800s, Mary Baker Eddy. And I was wondering if you were familiar with any of her ontological and epistemological writings.
 
 [03:01:09] Courtney Brown:  
-I am, but not well enough to comment on them in the show.
+Actually, I am, but not well enough to comment on them in the show.
 
 [03:01:14] Art Bell:  
 All right, East of the Rockies, you're on the air with Dr. Courtney Brown. Hi.

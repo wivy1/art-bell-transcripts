@@ -723,7 +723,13 @@ So we're entering a new era of astronomy. We're no longer speculating about extr
 Yeah, they're there.
 
 [00:50:00] Michio Kaku:  
-They're there. Now, this black hole, by the way, that was seen wandering in just outside the Milky Way galaxy, was not seen directly because black holes are, of course, invisible. But it distorted the light around it, and by watching for light being distorted as this black hole wandered, okay, you can trace its trajectory.
+They're there. Now, this black hole, by the way, that was seen wandering in just outside the Milky Way galaxy, was not seen directly because black holes are, of course, invisible. But it distorted the light around it, and by watching for light being distorted as this black hole wandered, okay,
+
+[00:50:18] Art Bell:  
+Wow. They could actual- Wow.
+
+[00:50:19] Michio Kaku:  
+You can trace its trajectory.
 
 [00:50:21] Art Bell:  
 I've got it.

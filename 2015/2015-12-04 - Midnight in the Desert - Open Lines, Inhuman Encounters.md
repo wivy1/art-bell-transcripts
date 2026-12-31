@@ -1075,7 +1075,13 @@ Well, I study mainly treatments for neurological diseases, brain diseases, and b
 Really?
 
 [01:02:13] Caller 11 (Calvin Carter):  
-Yeah, but one thing I wanted to touch on, I guess, in light of the recent events, was this whole concept of because you hear, you know, we have to bomb ISIS, we have to attack ISIS. And I listened to your show the other night. We had the open lines with the callers talking about guns and gun regulation.
+Yeah, but one thing I wanted to touch on, I guess, in light of the recent events, was this whole concept of because you hear, you know, we have to bomb ISIS, we have to attack ISIS. And I listened to your show the other night. We had the open lines with the callers
+
+[01:02:31] Art Bell:  
+Yes.
+
+[01:02:31] Caller 11 (Calvin Carter):  
+Talking about guns and gun regulation.
 
 [01:02:33] Art Bell:  
 Yes, they were.
@@ -1099,7 +1105,7 @@ It sounded like.
 Yes, they were.
 
 [01:02:41] Caller 11 (Calvin Carter):  
-I still don't understand how you can try to defeat an ideology with weapons.
+But I still don't understand how you can try to defeat an ideology with weapons.
 
 [01:02:48] Art Bell:  
 Oh, you can't. You can't, sir. You can't. I agree with you. You can't defeat ideology with weapons. You cannot do that. But what you can do is, if you're in a crowd of people that's getting shot up, you can avoid getting mowed down. You know, like a defenseless animal.
@@ -1147,10 +1153,16 @@ Well, for as far as Mohammed, I think that's true. Well, as far as Mohammed, it 
 How about getting stoned to death? That's you know got to be rough.
 
 [01:05:18] Caller 11 (Calvin Carter):  
-Yeah, that's oh yeah, that's well got to be rough. That's probably not. So
+Yeah, that's oh yeah, that's well, got to be rough. That's-
+
+[01:05:21] Art Bell:  
+Yeah.
+
+[01:05:22] Caller 11 (Calvin Carter):  
+Probably not.
 
 [01:05:23] Art Bell:  
-You know, actually, what I think is that all religion. You know, listen to the song "Imagine" by John Lennon. Listen to that. I'm not saying all religion should be gone because, frankly, you know, we Americans believe in the freedom of religion. But would it be a better planet without religion? Maybe. Or maybe if we were but one religion and we were not so radical about it, I don't know. I really don't know. I just know that most wars Originate with religion. Most bad stuff that happens, it seems like, occur because of somebody's perversion of what they think their god says. I know that certainly all wars are preceded with people holding Bibles up as they march off to war, and/or Qurans or whatever, right? So, religions caused us a lot of trouble, frankly. To Anchorage, Alaska, we go. Hello,
+So, you know, actually, what I think is that all religion. You know, listen to the song "Imagine" by John Lennon. Listen to that. I'm not saying all religion should be gone because, frankly, you know, we Americans believe in the freedom of religion. But would it be a better planet without religion? Maybe. Or maybe if we were but one religion and we were not so radical about it, I don't know. I really don't know. I just know that most wars Originate with religion. Most bad stuff that happens, it seems like, occur because of somebody's perversion of what they think their god says. I know that certainly all wars are preceded with people holding Bibles up as they march off to war, and/or Qurans or whatever, right? So, religions caused us a lot of trouble, frankly. To Anchorage, Alaska, we go. Hello,
 
 [01:06:37] Caller 12:  
 Hey, Art.
@@ -2014,7 +2026,13 @@ So back to the story. Okay, so there, I had been doing these practices, and I ha
 What do you mean, working on your body?
 
 [01:47:18] Caller 20 (Fontaine):  
-It was like a if you could imagine a chiropractor, except with a quantum level of ability to permeate the tissues and do things. Quantum.
+It was like a if you could imagine a chiropractor, except with a quantum level of ability to permeate the tissues and do things.
+
+[01:47:31] Art Bell:  
+Quantum, quantum-
+
+[01:47:31] Caller 20 (Fontaine):  
+Manipulate things in my body.
 
 [01:47:32] Art Bell:  
 All right, quantum chiropractic.
@@ -2596,7 +2614,7 @@ You're on the air. Hello.
 Yes, 2.8 million species on the planet. Not a single one of them eats money, including you. Let's make America great again.
 
 [02:15:27] Art Bell:  
-We don't need money. Okay, thank you. Hello, you're on the air.
+We don't need money, huh? Okay, thank you. Hello, you're on the air.
 
 [02:15:31] Caller 50:  
 Thank you, Art. I just want everyone that can hear me to pray for me to have an awesome day tomorrow. Thank you.

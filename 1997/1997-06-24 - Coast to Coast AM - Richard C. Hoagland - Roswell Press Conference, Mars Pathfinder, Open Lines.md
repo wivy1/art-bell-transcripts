@@ -796,11 +796,26 @@ I've got kind of a big piece of information for you. If you're in the New York C
 [01:10:39] Art Bell:  
 Here's yet another one from Ron. Ron says I only had a chance to catch a small part of the press conference, but what I did catch blew me away. In particular, I heard a high-ranking Air Force officer, that would be our Colonel, trying to explain how people became confused about the facts. What he did, however, is instead reveal the truth. He did this through a complete accident. I heard him trying to explain their conclusions, but in doing so, he said, and I quote, "If you take that and spin it, he's right. He did say that. If you take all that, you know the balloon trains and the dummies they talked about. You take that and you spin it. Why it explains everything. No doubt a Freudian slip that revealed his true mission and objectives. Personally, I do not believe for certain it was a UFO crash with dead or alive aliens. But after witnessing the circus-like atmosphere of the Air Force news conference effort, I'm left with no choice but to believe there is a wholesale cover-up in progress. What I don't understand is why. Why bother? Why now? Why risk it? Does the Air Force really believe they have any real measure of credibility with the American people? If they did have any, as of yesterday, what they did today created some serious damage to their credibility. All the best, Ron, and he gives his last name as well. And then this art, please tell the story of the guy on the plane with a gun. Congratulations on the award, 73s must be a ham. Aloha, must be in Hawaii. Well, I really didn't get to tell that story, did I? We went to the big conference in Los Angeles. The conference of NARTSH, National Association of Radio Talk Show Hosts and Talkers Magazine, and we had to go to L.A., so we flew. It's a one-hour flight. You know, you get up, they give you a quick beverage, and by the time you're about halfway through it, you're descending. Very fast flight from McCarran down to LAX. Anyway, on the way home, about eight o'clock or so at night, little before eight, we went to gate number one, which is generally the gate to fly back to Las Vegas from L.A. And here comes a couple of cops, and they go running in, you know, past the gate into where the airplane is that we're about to get on. Pretty soon, here come three more cops. I mean, just at a flat run, By the time it was over, there were eleven cops on that airplane. Well, time passes. We all wonder what's going on. Here comes this guy, bound in handcuffs, being carried, escorted off the airplane. And a stewardess told us that it was a guy with a gun. Now, my understanding is that the guy with the gun actually-have you ever seen those cigarette lighters? They look exactly like guns, except when you pull the trigger, they light a cigarette, right? Well, he must have had one of those in a suitcase or something, and they scanned it, and they found it, but they didn't stop him there. Somehow he got on the aircraft. So everybody freaked out, including me, because I thought, "Great, we were about to get on an airplane that was probably about to be hijacked." So we got off the ground a little late, needless to say, and it was kind of an interesting experience. And that is the story. West of the Rockies, you're on the air. Hi.
 
-[01:14:51] Art Bell:  
-Hello there. Hello. Going once, going twice. Are you there?
+[01:14:52] Caller 9 (Chris):  
+Hold on.
+
+[01:14:53] Art Bell:  
+Hello there.
+
+[01:14:54] Caller 9 (Chris):  
+Yeah. Hm?
+
+[01:14:55] Art Bell:  
+Hello. Going once, going twice.
+
+[01:14:57] Caller 9 (Chris):  
+Hold on.
+
+[01:14:58] Art Bell:  
+Are you there?
 
 [01:14:59] Caller 9 (Chris):  
-Yes. My dad is right. My dad's right here.
+Yeah. My dad is right- My dad's right here. Hold on.
 
 [01:15:06] Caller 9 (John):  
 He wanted to hold the line, and he got to.
@@ -2128,7 +2143,7 @@ If you don't mind, hey, so if you could put one of your interviews in the time c
 Oh God, what a good question.
 
 [02:22:16] Caller 28:  
-What would it be? And I've been listening since about Albielec, maybe earlier.
+What would it be? And I've been listening since about Al Bielek, maybe earlier.
 
 [02:22:20] Art Bell:  
 Ah.
@@ -2293,10 +2308,16 @@ What are you talking about?
 I have information for you, but
 
 [02:25:11] Art Bell:  
-Secret information, critical information that might even get me killed,
+Secret information, critical information that might even get me killed, right?
 
-[02:25:18] Caller 29:  
-Right? Not you, but maybe me. I'm nervous for being on the radio, but I'm scared for what I've decided to do. Is there a way?
+[02:25:19] Caller 29:  
+Not you, but maybe me. I'm nervous for being on the radio, but I'm scared for what I've decided to do.
+
+[02:25:29] Art Bell:  
+All right.
+
+[02:25:29] Caller 29:  
+Is there a way?
 
 [02:25:30] Art Bell:  
 What does it concern?
@@ -2726,6 +2747,18 @@ I was just wondering if you could tell us anything about Egypt or whatever.
 [02:44:43] Art Bell:  
 Well, no, Ricky. They'd get me if I told now.
 
+[02:44:48] Caller 35 (Ricky):  
+All right.
+
+[02:44:49] Art Bell:  
+All right?
+
+[02:44:49] Caller 35 (Ricky):  
+Bye.
+
+[02:44:50] Art Bell:  
+Bye. That's it from Ricky.
+
 [02:44:53] Art Bell:  
 First-time caller line, you're on the air. Hi.
 
@@ -3045,13 +3078,22 @@ I think Steven Spielberg could have came up with a better looking crash dummy th
 Well, the big thing was, I mean, you might even believe it if they could have actually shown that this was occurring in 1947, but they couldn't. This was occurring six years later to 10 years later.
 
 [02:55:54] Caller 42 (Tom):  
-You know, I tell you, I tell you, Art, I'm a doubting Thomas, and I will be till the day I die. But It seems like the Pentagon is trying to put an umbrella on this.
+You know, I tell you, I tell you, Art, I'm a doubting Thomas, and I will be till the day I die. But it seems like the Pentagon-
+
+[02:56:03] Art Bell:  
+I know.
+
+[02:56:03] Caller 42 (Tom):  
+Is trying to put an umbrella on this.
 
 [02:56:05] Art Bell:  
 You got it.
 
-[02:58:01] Art Bell:  
-Network. It is, and I dedicate this one, which I can do, to my wife, Ramona. As a matter of fact, she came in during the break, and I snapped her photograph. And I stopped it and froze it right there. So I'll leave it there for about 20 minutes. So if you have never seen my wife, Ramona, now is your chance. Go on up to the website and go to the live webcam place, and there will be a picture of myself and my wife. I'll leave it there for about 20 minutes. It's kind of cool. I can just click here and stop and freeze a frame, and I got her in it, and so I froze the frame, and that's what's there right now. Back west of the Rockies, you are on the air. Good morning. Hello?
+[02:57:39] Ross Mitchell (recording):  
+Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+
+[02:58:02] Art Bell:  
+It is, and I dedicate this one, which I can do, to my wife, Ramona. As a matter of fact, she came in during the break, and I snapped her photograph. And I stopped it and froze it right there. So I'll leave it there for about 20 minutes. So if you have never seen my wife, Ramona, now is your chance. Go on up to the website and go to the live webcam place, and there will be a picture of myself and my wife. I'll leave it there for about 20 minutes. It's kind of cool. I can just click here and stop and freeze a frame, and I got her in it, and so I froze the frame, and that's what's there right now. Back west of the Rockies, you are on the air. Good morning. Hello?
 
 [02:58:51] Caller 43:  
 Hello.
@@ -3357,7 +3399,7 @@ Some, some remote viewer back on the show.
 The answer is—hello there. No, I’m not.
 
 [03:08:12] Caller 46:  
-Well, I think you should have some remote viewers back on the show, maybe Lindsey Cannon or
+Okay. Well, I think you should have some remote viewer back on the show, maybe Lindsey Cannon or
 
 [03:08:16] Art Bell:  
 Oh, sure,
@@ -3525,19 +3567,25 @@ Keep it at the same pitch. Maybe that's what he was talking about.
 Ah, maybe it is. They actually are able to remove spaces between words and phrases and compress time or music.
 
 [03:15:58] Caller 49 (Keith):  
-Yeah, we did. We did see the replay here tonight, and it was amazing. Yes, quite amazing, amusing, really
+Yeah, we did. We did see the replay here tonight, and it was-
+
+[03:16:03] Art Bell:  
+Amazing?
+
+[03:16:03] Caller 49 (Keith):  
+Yes, quite amazing. Amusing, really.
 
 [03:16:06] Art Bell:  
-amusing.
+Amusing.
 
 [03:16:07] Caller 49 (Keith):  
 Yeah,
 
 [03:16:08] Art Bell:  
-Maybe sad. The fact,
+Maybe sad. The fact-
 
 [03:16:10] Caller 49 (Keith):  
-in a way,
+Yeah, in a way, really.
 
 [03:16:10] Art Bell:  
 I mean, if they honestly expected us to buy all of that.

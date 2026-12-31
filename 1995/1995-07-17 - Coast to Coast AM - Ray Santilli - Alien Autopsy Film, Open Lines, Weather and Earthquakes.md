@@ -3238,12 +3238,18 @@ I don't. I don't understand. Would you turn your radio off, please?
 Oh, yeah. Hold on one second.
 
 [02:52:42] Art Bell:  
-All right. Remember to do that. Have it close to the phone so you can extinguish it immediately when you get on the air. All right, that must be some ways away, so it's going to take him a second to get back. That thing, do have it right by your telephone. All right,
+All right. Remember to do that. Have it close to the phone so you can extinguish it immediately when you get on the air. All right, that must be some ways away, so it's going to take him a second to get back. That thing, do have it right by your telephone.
 
 [02:52:58] Caller 40 (Kip):  
-Okay.
+All right, I'm back.
 
 [02:52:58] Art Bell:  
+Okay.
+
+[02:52:59] Caller 40 (Kip):  
+Sorry about that.
+
+[02:52:59] Art Bell:  
 It is available, sir, on satellite, so it may be they've got conflicting programming, and they can receive it and then play it back at a different time if they would like.
 
 [02:53:10] Caller 40 (Kip):  

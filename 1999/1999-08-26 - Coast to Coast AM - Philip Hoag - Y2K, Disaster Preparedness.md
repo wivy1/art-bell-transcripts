@@ -898,7 +898,13 @@ But they're not they're different. They don't use them on humans. In other words
 Uh huh. All right. So you could make a big, big mistake if you didn't know what you were doing.
 
 [00:58:42] Philip Hoag:  
-Correct, but there are some very good books out there. There's a book out there called Where There Is No Doctor, and it's a third-world- it's a health worker's guide to third world country medical services, an excellent book. And it gives you all the antibiotic conversion charts, and it gives you the dosages per body weight and things like that. This stuff could be absolutely priceless in the face of a natural disaster or some situation that created a shortage of medications. I mean, you know, so it's important consideration. The other thing is we have to start looking at and being realistic. You know, you start looking at a large scale natural disaster, be it war or something else, and we kind of start falling into the triage scenario that you know we can only do what we can do.
+Correct, but there are some very good books out there. There's a book out there called Where There Is No Doctor, and it's a third-world- it's a health worker's guide to third world country medical services.
+
+[00:58:59] Art Bell:  
+Mm-hmm.
+
+[00:59:00] Philip Hoag:  
+And, uh, excellent book. And it gives you all the antibiotic conversion charts, and it gives you the dosages per body weight and things like that. This stuff could be absolutely priceless in the face of a natural disaster or some situation that created a shortage of medications. I mean, you know, so it's important consideration. The other thing is we have to start looking at and being realistic. You know, you start looking at a large scale natural disaster, be it war or something else, and we kind of start falling into the triage scenario that you know we can only do what we can do.
 
 [00:59:40] Art Bell:  
 What about now? If you're in Chicago and it's the middle of the winter and power goes out, baby, you're in trouble. It's going to get cold.

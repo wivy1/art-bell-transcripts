@@ -371,7 +371,13 @@ Many of the people that have shared their experiences with me share very similar
 I take it. I take it, Gordon. You don't rule that out.
 
 [00:29:02] Gordon-Michael Scallion:  
-No. At this stage, there were times in 1982, '85, again, '87, where I said, "Okay, I've figured it out. This is what it is." And then all of a sudden, another experience in my life would happen, and I would say, "No, it's not." I'd have to say, and I've had literally tens of thousands of visions since then. That I probably know less about the mechanism today than I did back then.
+No. At this stage, there were times in 1982, '85, again, '87, where I said, "Okay, I've figured it out. This is what it is." And then all of a sudden, another experience in my life would happen, and I would say, "No, it's not that."
+
+[00:29:15] Art Bell:  
+Mm-hmm.
+
+[00:29:16] Gordon-Michael Scallion:  
+I'd have to say, and I've had literally tens of thousands of visions since then. That I probably know less about the mechanism today than I did back then.
 
 [00:29:27] Art Bell:  
 Well,
@@ -1699,10 +1705,10 @@ And
 There's correlations. I've had people send me. I currently have about 10 different maps from 10 different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the pattern that we're all seeing. We're all kind of talking from the same script now.
 
 [02:30:35] Art Bell:  
-We really are. It's true. Yeah,
+We really are. It's true. I-
 
 [02:30:36] Gordon-Michael Scallion:  
-We're seeing major weather changes and we're seeing geographical changes.
+Yeah, we're seeing major weather changes and we're seeing geographical changes.
 
 Now, as far as networking, I have done I've done something significant. We've been testing this for a year. In fact, anybody who is a current Earth Changes Report subscriber will receive notification of this in the June issue. We have actually created a massive database network system that operates with a regular telephone.
 
@@ -1751,10 +1757,10 @@ Oh,
 We've been testing it. The things that we've been testing is kind of a beta test. Working with some known futurists predominantly, and we have had some novices. What we what I have found with a small number base of people that there were only a few out of the base. We only had a base of a hundred in the test.
 
 [02:32:59] Art Bell:  
-Yes, and
+Yes.
 
 [02:32:59] Gordon-Michael Scallion:  
-We only found two out of the hundred that that were able to forecast an event. Part of the problem we had back then is that we didn't have a way of instantaneously having people would have to write in their forecast, and then then we would enter it into a computer. And we found that that time delay just didn't work because so much of this is impulsive things.
+And we only found two out of the hundred that that were able to forecast an event. Part of the problem we had back then is that we didn't have a way of instantaneously having people would have to write in their forecast, and then then we would enter it into a computer. And we found that that time delay just didn't work because so much of this is impulsive things.
 
 [02:33:19] Art Bell:  
 Sure.

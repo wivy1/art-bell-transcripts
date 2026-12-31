@@ -751,13 +751,13 @@ The adjunct question would be, you know, Thomas Saine's dealings with France the
 Actually, I'll probably get a hand slap for this, but I think so. I know that he thought Hitler hung the moon. He studied everything about him, including his esoteric scientist. So yes, I think he does.
 
 [01:14:41] Art Bell:  
-All right, first-time caller line. You are
+All right, first-time caller line. You are Dan calling from San Antonio, Texas.
 
-[01:14:43] Caller 6 (Dan):  
-Dan calling from San Antonio, Texas.
+[01:14:45] Caller 6 (Dan):  
+Dan calling from San Antonio. Right.
 
 [01:14:46] Art Bell:  
-San Antonio. Okay.
+Okay.
 
 [01:14:47] Caller 6 (Dan):  
 And I want to ask Stan if he. I know Lear has some feelings about a demonic aspect to this, and Norio Hayakawa seems to be heading in the same direction in terms of biblical prophecy.
@@ -1409,16 +1409,28 @@ Yeah, guys like that really make me sick.
 I know.
 
 [02:09:30] Caller 17 (Charlie):  
-Well, you know, you're, and I understand where these guys are coming from. If you want to sell books, you want to be known, you can't get on the radio and say, you know.
+I mean- well, you know, you're, and I understand where these guys are coming from. If you want to sell books, you want to be known, you can't get on the radio and say, you know.
 
 [02:09:41] Art Bell:  
-You know what? He wasn't pumping his book at all. As a matter of fact, he didn't. Let me tell you, Charlie. No, let me tell you, so that you really do understand. He didn't give out any address to buy any of his books. He didn't give out any numbers. He didn't even know he was going to go on the air.
+You know what? He wasn't pumping his book at all. As a matter of fact, he didn't. Let me tell you, Charlie.
+
+[02:09:45] Caller 17 (Charlie):  
+Well-
+
+[02:09:45] Art Bell:  
+No, let me tell you, so that you really do understand. He didn't give out any address to buy any of his books. He didn't give out any numbers. He didn't even know he was going to go on the air-
 
 [02:09:56] Caller 17 (Charlie):  
-Well, let me explain.
+Well, let me take-
 
 [02:09:56] Art Bell:  
-Wait a minute. When I called him, he sent me email. He didn't ask to be a guest. I thought he was interesting, and so I put him on.
+Wait a minute.
+
+[02:09:57] Caller 17 (Charlie):  
+Let me take that-
+
+[02:09:57] Art Bell:  
+Until I called him. He sent me email. He didn't ask to be a guest. I thought he was interesting, and so I put him on.
 
 [02:10:03] Caller 17 (Charlie):  
 Well, let me take all that back. Let me just say that these guys who constantly talk about how terrible the future is going to be, I think that they unnecessarily alarm people. You know, certainly we are faced with dramatic environmental problems, and most of them are caused by man himself. But these are problems that we can deal with if we choose to deal with them, and we still have time to do that.
@@ -1811,13 +1823,25 @@ Do you carry a card?
 Well, I made my own. They don't really issue one, but.
 
 [02:34:40] Art Bell:  
-Oh, you're kidding! You had to make your own card. Yes, so you're a card-carrying member, but you had to make your own card.
+Oh, you're kidding! You had to make your own card?
+
+[02:34:42] Caller 23:  
+Yes.
+
+[02:34:43] Art Bell:  
+So you're a card-carrying member, but you had to make your own card. All right, well.
 
 [02:34:48] Caller 23:  
-All right, well. About a week ago, when NATO, or more correctly,
+About a week ago, when NATO, or more correctly, we-
 
 [02:34:51] Art Bell:  
-Wait, wait, I have one other question, and then we'll get to that.
+Wait, wait, I have one other question for you.
+
+[02:34:52] Caller 23:  
+Certainly.
+
+[02:34:53] Art Bell:  
+And then we'll get to that.
 
 [02:34:54] Caller 23:  
 Okay.

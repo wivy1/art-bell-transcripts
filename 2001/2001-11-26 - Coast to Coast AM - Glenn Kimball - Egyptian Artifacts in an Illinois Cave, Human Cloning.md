@@ -342,13 +342,19 @@ I shudder to think that we'd ever go that road, but I hope that instead we would
 Yes, of course.
 
 [00:29:47] Caller 5:  
-Up to us to decide what to do with it.
+And it's up to us to decide what to do with it.
 
 [00:29:49] Art Bell:  
 Of course, and I don't know how they can put the genie back in the bottle. My understanding is the British are proceeding ahead. Oh, we're considering a moratorium or even a ban. And I don't know. I just don't know if you can, you know, stop technology like that.
 
 [00:30:03] Caller 5:  
-Well, well, Art, when has the human race ever, you know, when able to do something has not gone ahead and done it? Number one and number two, never. Number two, more importantly, if this is what is revealed to us now, what is the actual true state of progress? What has really been done somewhere that we don't know about?
+Well, well, Art, when has the human race ever, you know, when able to do something has not gone ahead and done it? Number one and number two,
+
+[00:30:11] Art Bell:  
+Never.
+
+[00:30:12] Caller 5:  
+Number two, more importantly, if this is what is revealed to us now, what is the actual true state of progress? What has really been done somewhere that we don't know about?
 
 [00:30:23] Art Bell:  
 You're exactly right, sir. I've said it for a long time in private labs somewhere around the country. You know damn well there's a baby crying, probably being nursed right now.
@@ -477,7 +483,7 @@ But if they could create a clone that essentially didn't have a brain, or had su
 No, I would not.
 
 [00:35:13] Art Bell:  
-Okay, well, your position is clear, and I thank you very much for the call. I think there are going to be many, many, many people like that lady, and I mean no disrespect at all, but I wonder how many of these people, if actually faced with death and the option of continuing to live with a apart from a clone, would then really refuse? It's really hard to know until you really got a person in that position. It's very easy to sit back on the moral high ground when you're not ill, not fatally ill, but would you maintain that moral high ground if you were really pressed? I don't know. We're going to answer a lot of very interesting questions about ourselves as this continues. Don't you think? West of the Rockies, you're on the air. Hello.
+Mm-hmm. Okay, well, your position is clear, and I thank you very much for the call. I think there are going to be many, many, many people like that lady, and I mean no disrespect at all, but I wonder how many of these people, if actually faced with death and the option of continuing to live with a part from a clone, would then really refuse? It's really hard to know until you really got a person in that position. It's very easy to sit back on the moral high ground when you're not ill, not fatally ill, but would you maintain that moral high ground if you were really pressed? I don't know. We're going to answer a lot of very interesting questions about ourselves as this continues. Don't you think? West of the Rockies, you're on the air. Hello.
 
 [00:36:01] Caller 7:  
 Good evening, Mister Bell.
@@ -1190,13 +1196,19 @@ Of course,
 They were coliseums on the northern coast of Africa in the first century. Now, obviously, the ones in Gladiator were at the time of Marcus Aurelius in 125 AD, 124 AD, roughly. But these sailors were just being phased out at that particular moment in time. And you notice in the movie Gladiator too that they also had a one of the characters was a Moorish sailor. And if you look very closely, you'll see some of these kinds of headdresses there as well.
 
 [01:17:55] Art Bell:  
-Okay, and again, all of these thus far have come from people in the area who received these from whoever removed them from the cave.
+Okay, and again, all of these thus far have come from people in the area who received these from whoever
+
+[01:18:02] Glenn Kimball:  
+Yes.
+
+[01:18:03] Art Bell:  
+removed them from the cave.
 
 [01:18:04] Glenn Kimball:  
 Yes.
 
 [01:18:04] Art Bell:  
-And how long ago did they become in receipt of these?
+Uh-huh. And how long ago did they become in receipt of these?
 
 [01:18:09] Glenn Kimball:  
 1984, '82 to '84.
@@ -1204,7 +1216,13 @@ And how long ago did they become in receipt of these?
 [01:18:12] Art Bell:  
 '82 to '84.
 
-[01:18:17] Glenn Kimball:  
+[01:18:14] Glenn Kimball:  
+Mm-hmm.
+
+[01:18:17] Art Bell:  
+Um.
+
+[01:18:19] Glenn Kimball:  
 Which corresponds with the oral traditions of the cave and what happened there.
 
 [01:18:23] Art Bell:  
@@ -1355,7 +1373,7 @@ And they did it inch by inch, foot by foot, very, very carefully. To- now, if yo
 Yes,
 
 [01:25:56] Glenn Kimball:  
-There's a little one type of.
+There's a little one type of symbol.
 
 [01:25:58] Art Bell:  
 I see it. Yes, number one.
@@ -2039,10 +2057,10 @@ Would that be? I assume that you went for the shallowest location?
 No.
 
 [01:53:17] Art Bell:  
-To drill into?
+To drill into? No?
 
 [01:53:18] Glenn Kimball:  
-No. No, we didn't have the acu meter at that time.
+No, we didn't have the acu meter at that time.
 
 [01:53:20] Art Bell:  
 Oh.

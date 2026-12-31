@@ -1099,10 +1099,22 @@ That's right.
 And understanding that certainly poses a challenge for science. So this is the revolution that we're faced with now.
 
 [01:07:18] Art Bell:  
-It's a big revolution, isn't it? I mean, just absolutely gigantic. And I did these experiments with the weather systems. I'm sure you've heard about that.
+It's a big revolution, isn't it?
+
+[01:07:20] Claude Swanson:  
+It is.
+
+[01:07:20] Art Bell:  
+I mean, just absolutely gigantic.
+
+[01:07:22] Claude Swanson:  
+Yeah.
+
+[01:07:22] Art Bell:  
+And I did these experiments with the weather systems. I'm sure you've heard about that.
 
 [01:07:28] Claude Swanson:  
-Yeah.
+Mm-hmm. Yep.
 
 [01:07:28] Art Bell:  
 Others have done many other experiments. All of them really do seem to prove that this whole phenomena is real. And here's something, some bottom line thing that I wonder, Doctor, if the Earth is facing some sort of catastrophic future. Not that I think we can do it, but if we could get most of the population of the world aware of this power and this ability, and if the world made a determined effort to avoid an otherwise inevitable catastrophe, whether a world's conscious effort could stop it.
@@ -2224,10 +2236,16 @@ Well, what can you say? I mean, that those are good points, and I have not been 
 I wonder if these are like vendors separate from John of God, or whether they're actually sort of in the employ of John of God.
 
 [02:17:42] Claude Swanson:  
-Yeah, you don't know because certainly with a large crowd like that, it would attract anyone who wants to take advantage of.
+Yeah, you don't know because certainly with a large crowd like that,
+
+[02:17:45] Art Bell:  
+Yeah. Do-
+
+[02:17:45] Claude Swanson:  
+It would attract anyone who wants to take advantage of-
 
 [02:17:47] Art Bell:  
-Exactly.
+Exactly. Do you-
 
 [02:17:47] Caller 21:  
 May I say something else?

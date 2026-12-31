@@ -379,13 +379,19 @@ No, it just said on sightings in the news, and it just said that he was talking 
 All right. Well,
 
 [00:32:05] Caller 5:  
-Website on Sci-Fi.
+But it's on the website on Sci-Fi.
 
 [00:32:07] Art Bell:  
-Okay. Well, maybe that'll be it.
+Okay.
+
+[00:32:07] Caller 5:  
+Okay.
+
+[00:32:08] Art Bell:  
+Well, maybe that'll be it.
 
 [00:32:09] Caller 5:  
-I hope so.
+I hope so. All right, good night.
 
 [00:32:10] Art Bell:  
 All right. Well, that's not a prediction. That's a piece of information. Of course, they could be wrong. I think that it relates to Egypt, but frankly, I'm guessing. He hasn't told me. Richard hasn't told me, so we'll find out. West of the Rockies, you're on. Whoops, would have been. East of the Rockies, you're on the air. Good morning. Going once.
@@ -1477,7 +1483,7 @@ Okay, Tony.
 Hey, did you Keith ever get that triangular craft you saw up on the web page?
 
 [01:20:23] Art Bell:  
-Did Keith ever ever get the triangular craft?
+Did Keith ever get the triangular craft I saw?
 
 [01:20:25] Caller 22 (Tony):  
 You know the guy who sets up your stuff for the web page.
@@ -2395,7 +2401,7 @@ Thanks, sir.
 Thank you. And listen, everybody, you've got to remember, a telephone, the telephone transmitter on your telephone is not meant to go on your chin. That's what people do. They get it way down there, and then you know you just can't hear what's going on. It's like if I put my mic. There's my mic on my chin. Now doesn't that sound awful? If I bring it back up here, why you can hear what I'm saying, correct? There you are. West of the Rockies, you're on the air.
 
 [01:57:02] Caller 34 (Tracy):  
-Oh, wonderful!
+Hello, Art Bell.
 
 [01:57:03] Art Bell:  
 Yes.
@@ -3342,7 +3348,13 @@ That was the deal. He sent his campaign manager down there. He is probably at th
 That's good.
 
 [02:32:00] Art Bell:  
-Well, okay, not for Bob Dole.
+Well-
+
+[02:32:00] Caller 45 (Rob):  
+Okay.
+
+[02:32:01] Art Bell:  
+Not for Bob Dole it isn't.
 
 [02:32:02] Caller 45 (Rob):  
 Well, no, it's not for Bob Dole. It's too bad that we're going to have to deal with Bill Clinton for another four years, and then maybe even Al Gore.
@@ -3753,7 +3765,7 @@ I would have no idea what my cat thinks about it.
 Do you think it's possible that your cat would have a concept of what you do?
 
 [02:44:57] Art Bell:  
-Look, I wouldn't pretend to know what's in a cat's mind.
+Look, I wouldn't pretend to know what's in a cat's mind. And-
 
 [02:45:00] Caller 49:  
 I think it's unknowable for a cat to know this. I mean, I'm trying to extrapolate by that. Do you think it's possible for human beings on this planet to really know the reality of universal existence?
@@ -4076,13 +4088,19 @@ Ex girlfriend number two,
 Yeah,
 
 [02:51:16] Caller 51:  
-Why, why people or women her age weren't supporting Dole, and her answer was abortion. His stand on abortion.
+Why, why people or women her age weren't supporting Dole, and her answer-
+
+[02:51:25] Art Bell:  
+Was?
+
+[02:51:26] Caller 51:  
+Abortion. His stand on abortion.
 
 [02:51:29] Art Bell:  
 Really?
 
 [02:51:29] Caller 51:  
-Yeah. Well,
+Yeah. Which surprised the hell out of me.
 
 [02:51:30] Art Bell:  
 Well, you know, then you've got to wonder then why so many women supported Ronald Reagan, who had a very similar stand on abortion.

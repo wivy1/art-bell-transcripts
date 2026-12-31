@@ -1439,10 +1439,22 @@ Well, once again, here I am. My guest is a rocket scientist, David Adair, and we
 Dr. Arthur Rudolph.
 
 [01:27:46] Art Bell:  
-Dr. Arthur Rudolph, a rocket scientist, I guess.
+Dr. Arthur Rudolph.
+
+[01:27:47] David Adair:  
+Right.
+
+[01:27:47] Art Bell:  
+A rocket scientist, I guess.
 
 [01:27:49] David Adair:  
-Oh, very much so. He was brilliant, but he was equally mean as he was brilliant, because, like I said, he had killed so many people in Peenemünde. He would feed the Czechoslovakian workers sawdust and water. The water expands sawdust. He'd work you till you die, and then he'd get somebody else. And that's how they built the V-2 rockets in Peenemünde. If you make one mistake, he'd hang you from a rafter. So that's the sweet guy you're dealing with.
+Oh, very much so. He was brilliant, but he was equally mean as he was brilliant, because, like I said, he had killed so many people in Peenemünde. He would feed the Czechoslovakian workers sawdust and water. The water expands sawdust. He'd work you till you die, and then he'd get somebody else. And that's how they built the V-2 rockets in Peenemünde. If you make one mistake, he'd hang you from a rafter.
+
+[01:28:14] Art Bell:  
+Uh-huh.
+
+[01:28:15] David Adair:  
+So that's the sweet guy you're dealing with.
 
 [01:28:17] Art Bell:  
 Great.
@@ -1454,7 +1466,13 @@ He also, when he was deported back to Munich, he took the most distinguished ser
 No.
 
 [01:28:26] David Adair:  
-So anyway, he was there, and he got over. He came over and he looked at me. He said, "I asked him who he was, and he gave me a different name, like Henry something." I thought, "Boy, this guy's got German accent, blue eyes, you know, and he's got a name Henry." Oh well, so I knew who he was because I'd seen a picture of him that Von Braun had showed me. So he talked. He wanted to look at the engine in the rocket. I said, "Sure, go ahead." So he looked in there and kind of got a little upset. But I leaned over his head and told him, "In proportional size, if everything works right, this has about 10,000 times the power of one Saturn V engine, Doctor Rudolph." Oh, that he jumped up. He got real upset about that and asked me who I was, and I said, "Just a kid that flies rockets in a cow field."
+So anyway, he was there, and he got over. He came over and he looked at me. He said, "I asked him who he was, and he gave me a different name, like Henry something." I thought, "Boy, this guy's got German accent, blue eyes, you know, and he's got a name Henry." Oh well, so I knew who he was because I'd seen a picture of him that Von Braun had showed me. So he talked. He wanted to look at the engine in the rocket. I said, "Sure, go ahead."
+
+[01:28:55] Art Bell:  
+Right.
+
+[01:28:55] David Adair:  
+So he looked in there and kind of got a little upset. But I leaned over his head and told him, "In proportional size, if everything works right, this has about 10,000 times the power of the F-1 Saturn V engines, Doctor Rudolph." Oh, that he jumped up. He got real upset about that and asked me who I was, and I said, "Just a kid that flies rockets in a cow field."
 
 [01:29:18] Art Bell:  
 Yeah, right.
@@ -1670,19 +1688,31 @@ Yeah, so that was well that was a factor in deciding whether I would testify to 
 You did under oath to Congress. You told this story.
 
 [01:38:38] David Adair:  
-The story and the reason some of the reasons factors I decided to talk about this. I've been quiet.
+The story and the reason some of the reasons factors I decided to talk about this. I've been quiet for-
 
 [01:38:44] Art Bell:  
-Excuse me, David. To what committee did you speak?
+To- excuse me, David. To what committee did you speak?
 
 [01:38:47] David Adair:  
-It was a joint session of the Senate and Congress, and they did not. They had a special committee formed, and they were there at the Westin Hotel in a closed door meeting, and CSETI had orchestrated the whole setup.
+It was a joint session of the Senate and Congress,
+
+[01:38:51] Art Bell:  
+Really?
+
+[01:38:51] David Adair:  
+And they did not- they had a special committee formed, and they were there at the Westin Hotel in a closed door meeting, and CSETI had orchestrated the whole setup.
 
 [01:39:02] Art Bell:  
 Doctor Greer.
 
 [01:39:03] David Adair:  
-Doctor Steven Greer. Yes. CSETI.
+Doctor Steven Greer.
+
+[01:39:04] Art Bell:  
+Yes.
+
+[01:39:05] David Adair:  
+CSETI.
 
 [01:39:05] Art Bell:  
 Yes.
@@ -1700,7 +1730,13 @@ Right.
 What's there?
 
 [01:39:19] David Adair:  
-Well, the walls. It was just so neat the way the place was built because with the rainbow arcing roof would come down, it just didn't come down. It canted at the sides. So what you have is all these workshops and offices built into the to the ground or mountainside or whatever it is, and that way leaves the center bay open, and you could probably park a half a dozen 747s in there and not even be crowded. I mean, it was big, and there were some various aircraft sitting there. Some I recognize one of them was an SR-71 under construction.
+Well, the walls. It was just so neat the way the place was built because with the rainbow arcing roof would come down, it just didn't come down. It canted at the sides. So what you have is all these workshops and offices built into the to the ground or mountainside or whatever it is, and that way leaves the center bay open, and you could probably park a half a dozen 747s in there and not even be crowded.
+
+[01:39:45] Art Bell:  
+Mm-hmm.
+
+[01:39:46] David Adair:  
+I mean, it was big, and there were some various aircraft sitting there. Some I recognize one of them was an SR-71 under construction.
 
 [01:39:53] Art Bell:  
 Blackbird.
@@ -1915,8 +1951,14 @@ Okay, nice swirling wave, and in blue and white, pretty colors. And I thought, w
 [01:53:26] Art Bell:  
 100 million degrees centigrade.
 
-[01:53:29] David Adair:  
-Right. This is plasma physics, and that's normal temperatures for these things. So, what happened when it lost its field? The alloy was exposed at temperature, so it was vaporizing. But what was interesting about this engine, the way apparently the blast was done when it started occurring, it had a fail safe system. It obviously shut itself off, where it could shut that force off. And when it did, it probably took about a nanosecond. But in a nanosecond, it blew about a four-foot hole in it, diameter. So I'm looking down in this hole.
+[01:53:27] David Adair:  
+Million degrees centigrade. Right. This is plasma physics, and that's normal temperatures for these things. So, what happened when it lost its field? The alloy was exposed at temperature, so it was vaporizing. But what was interesting about this engine, the way apparently the blast was done when it started occurring, it had a fail safe system. It obviously shut itself off, where it could shut that force off. And when it did, it probably took about a nanosecond. But in a nanosecond, it blew about a four-foot hole in it, diameter. So
+
+[01:54:04] Art Bell:  
+Wow.
+
+[01:54:05] David Adair:  
+I'm looking down in this hole.
 
 [01:54:06] Art Bell:  
 So they'd figured out a way to shut the field down.
@@ -2000,7 +2042,13 @@ It's not blue, white, swirling. It looks like a red, orange tornado extended thr
 Oh.
 
 [01:59:36] David Adair:  
-It's reading my own mental energy. When I first approached it, I was sitting there going, "Oh wow!" You know, awe and amazement, just having a good time. When I came down, I am angry, hurt, definitely upset, and it.
+It's reading my own mental energy. When I first approached it,
+
+[01:59:40] Art Bell:  
+Oh, oh, oh, oh!
+
+[01:59:41] David Adair:  
+I was sitting there going, "Oh wow!" You know, awe and amazement, just having a good time. When I came down, I am angry, hurt, definitely upset, and it.
 
 [01:59:51] Art Bell:  
 And it was reacted in a completely.
@@ -2012,13 +2060,19 @@ It reacted different. It visualized what I was feeling in those baffles, and I'm
 But that that absolutely makes sense with what you told us about the neural network, or what seemed to be the neural network. That makes absolute sense.
 
 [02:00:11] David Adair:  
-Yeah, it all came clear because when a pilot sits down in this thing, he will strap in. He or he had or whatever whoever will strap in this thing, and his brain pattern will merge with the synaptic firing order of that engine. And probably the spacecraft has its own system, so all three of them are independent sentient entities of their own, but yet a symbiotic community working with in harmony.
+Yeah, it all came clear because when a pilot sits down in this thing, he will strap in. He or he had or whatever whoever will strap in this thing, and his brain pattern will merge with the synaptic firing order of that engine. And probably the spacecraft has its own system, so all three of them are independent sentient entities of their own, but yet a symbiotic community working with- in harmony with each other.
 
 [02:00:34] Art Bell:  
 How much more did you get to see, or did they rush you out?
 
 [02:00:37] David Adair:  
-That was it because it was a. They grabbed me and we went out in a hurry. But I was turning around looking at the thing, and I knew what it was. It was symbiotic engine. Now, people out there in radio land might think this is bull. Well, let me give you a piece of current update news here. Ever heard of Princeton University?
+That was it because
+
+[02:00:38] Art Bell:  
+That's it.
+
+[02:00:38] David Adair:  
+It was a- they grabbed me and we went out in a hurry. But I was turning around looking at the thing, and I knew what it was. It was symbiotic engine. Now, people out there in radio land might think this is bull. Well, let me give you a piece of current update news here. Ever heard of Princeton University?
 
 [02:00:57] Art Bell:  
 Yes, of course.
@@ -2126,13 +2180,19 @@ Right, because well, a lot of things. Independence Day movies. The attitude of t
 Oh yes.
 
 [02:09:54] David Adair:  
-And see, it would be suicide to do this 20 years ago. Your career would be shot. You wouldn't be able to interface with anything.
+And see, it would be suicide to do this 20 years ago. Your career would be shot.
+
+[02:10:00] Art Bell:  
+Yep.
+
+[02:10:00] David Adair:  
+You wouldn't be able to interface with anything.
 
 [02:10:02] Art Bell:  
 All right. Now you understand that there are a lot of people sitting out there this morning who are going, yeah, right.
 
 [02:10:09] David Adair:  
-Yeah.
+Yeah, well, they weren't there.
 
 [02:10:09] Art Bell:  
 What a you know what a fish story.
@@ -2276,7 +2336,7 @@ Hello. This is Vince in Chicago.
 Hey, Vince,
 
 [02:15:30] Caller 4 (Vince):  
-Mr. Adair, this is quite a shocking story. I know you firsthand have seen the black operations over there at Area 51, and I'm a little shocked and uncomfortable with the idea former Nazi running around in a black DC-9, having anything to do with the black operations over there?
+Mr. Adair, this is quite a shocking story. I know you firsthand have seen the black operations over there at Area 51, and I'm a little shocked and uncomfortable with the idea of a former Nazi running around in a black DC-9, having anything to do with the black operations over there?
 
 [02:15:53] Art Bell:  
 Oh, don't kid yourself, sir. A lot of former Nazis ran around in our rocketry programs. In fact, many, many, many. It's a great untold story, right, David?

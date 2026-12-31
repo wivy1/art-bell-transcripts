@@ -254,10 +254,7 @@ Do many Hong Kong residents regularly go across the border and experience what i
 Oh no, many of them go. They have relatives and friends. Oh, any holiday or any time, there are many people who go in, come in and out of China, and people from China come to Hong Kong as well. So it's not as if they don't know. And also, of course, our future chief executive, Mr. C. H. Tung, the one who will replace Governor Chris Patten, has said that he has a lot of admiration for Singapore. So he wants us to be like Singapore. Don't talk about politics; just make money.
 
 [00:31:16] Art Bell:  
-Just make money.
-
-[00:31:17] Art Bell:  
-Do you think that a political crackdown, and there must be one in all of these areas, will stifle the ability to make money? I mean, there will be an effect if they really begin to crack down in all of these areas. The money will be squeezed, won't it?
+Just make money. Do you think that a political crackdown, and there must be one in all of these areas, will stifle the ability to make money? I mean, there will be an effect if they really begin to crack down in all of these areas. The money will be squeezed, won't it?
 
 [00:31:37] Emily Lau Wai-hing:  
 Well, if you hear what some business people say, you may not, you know, think like that 100%. Because some of the business people seem to be prepared for some kind of crackdown, and then they say they also operate in some very repressive countries, including, you know, Burma and other places. So they say, big deal. I mean, if there is money to be made, I'll go there and forget about human rights. But what they do not want, of course, is uncertainty or where the society is very chaotic. That's what they don't want. But crackdown, so long as it is contained, they think they can still make money.
@@ -638,10 +635,7 @@ And I'm in Gardena, California. And good afternoon, Emily.
 Oh, hello. Good afternoon.
 
 [01:12:37] Caller 5:  
-I was wondering about the income tax situation. Now, because it will probably be Beijing or Peking that will be in control, and because mainland China is such a huge country and the infrastructure and everything else, has there been any comments about how the income tax will be affected in respect to Hong Kong?
-
-[01:13:03] Caller 5:  
-It will lower their level or whatever?
+I was wondering about the income tax situation. Now, because it will probably be Beijing or Peking that will be in control, and because mainland China is such a huge country and the infrastructure and everything else, has there been any comments about how the income tax will be affected in respect to Hong Kong, it will lower their level or whatever?
 
 [01:13:06] Art Bell:  
 Yes, it's a good question. What will happen to taxation, do you feel, Emily, in Hong Kong?
@@ -1505,16 +1499,13 @@ I've heard something like that. Just a few miles from where I live here in Vanco
 Really?
 
 [02:23:08] Caller 17 (Jason):  
-Yeah, and I know there's like a lot of lava tubes and stuff around here, so who knows what it could be, but.
+Yeah, and I know there's like a lot of lava tubes and stuff around here, so who knows what it could be, but he was-
 
 [02:23:14] Art Bell:  
 Maybe the entire Northwest is littered with this kind of thing, you know?
 
 [02:23:18] Caller 17 (Jason):  
-Yeah.
-
-[02:23:19] Caller 17 (Jason):  
-But I was thinking that he mentioned something about like a circle of stones, right?
+Yeah. But I was thinking that he mentioned something about like a circle of stones, right?
 
 [02:23:26] Art Bell:  
 Oh, actually, yes. And something that resembled Stonehenge.

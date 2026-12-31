@@ -580,13 +580,7 @@ Three zero five.
 Okay. All right, we've got a couple of minutes left. I say so.
 
 [00:35:37] Enid Pinkney:  
-Dade Heritage Trust has announced that we are establishing an account for Save Our Circle, and contributions may be sent to Dade Heritage Trust Historic Preservation Center.
-
-[00:36:00] Art Bell:  
-Robert Ghost Wolf. Anything final?
-
-[00:36:00] Enid Pinkney:  
-At 190 Southeast 12th Terrace, Miami, Florida, 33131.
+Dade Heritage Trust has announced that we are establishing an account for Save Our Circle, and contributions may be sent to Dade Heritage Trust Historic Preservation Center at 190 Southeast 12th Terrace, Miami, Florida, 33131.
 
 [00:36:09] Art Bell:  
 All right. You're going to have to give that again. People write slowly.
@@ -613,7 +607,7 @@ Okay.
 190. Southeast. 12th Terrace. Miami, Florida. 33131.
 
 [00:36:42] Art Bell:  
-Okay, that should have done it.
+Okay, that should have done it. Robert Ghost Wolf. Anything final?
 
 [00:36:46] Robert Ghost Wolf:  
 I think that it should be, you know, mentioned that from what I've experienced, what's going on is not the sentiment of the people in Miami, and it's definitely not the consent of.
@@ -1902,13 +1896,13 @@ I'm a board member of VIDA, Volunteers for Inter-America Development, and we fee
 I know.
 
 [02:11:54] Dannion Brinkley:  
-But I need people to do bookkeeping and do little fundraisers and you know anything that anybody wants to come. There are many talents,
+But I need people to do bookkeeping and do little fundraisers and you know anything that anybody wants to come to help me do.
 
-[02:12:02] Art Bell:  
-Many different talents. Well,
+[02:12:01] Art Bell:  
+There are many talents, many different talents.
 
 [02:12:04] Dannion Brinkley:  
-you when you go through what I've been through, Art, and you see this, what I know absolutely unequivocally, and you bring back things with you that are, are you know you can't argue with them. You see what's occurring, and the fact that we get a chance, like I get a chance in my life at a certain period at a certain time to make my greatest impact. That's why I push hard about Egypt, and I believe that. I look at what we've done.
+Well, you- when you go through what I've been through, Art, and you see this, what I know absolutely unequivocally, and you bring back things with you that are, are you know you can't argue with them. You see what's occurring, and the fact that we get a chance, like I get a chance in my life at a certain period at a certain time to make my greatest impact. That's why I push hard about Egypt, and I believe that. I look at what we've done.
 
 [02:12:31] Art Bell:  
 You think you got a lot of time left, Dan?
@@ -2205,9 +2199,15 @@ Yeah, I can understand.
 But the guy had lost it completely, social basket case, and that's not all that unusual. A whole lot of our astronauts must know something we don't, and it must be eating them alive.
 
 [02:31:10] Dannion Brinkley:  
-I saw it, Art, with my own eyes, heard it with my own ears, and saw the sheer anxiety and what these people wanted to tell the American public. Okay, and it changed me, and you know I don't. I'm not a UFOist, but I don't. I know that there's more to it, and I bet you that I can tell somebody who has a little money who can do the kind of research a way that they could prove once and for all. And I know I don't want to just disclose it. I know we talked about it, and it's a good point. And so if someone contacts me that you know that's really interested in this kind of stuff, and you know they help Compassion in Action, I'll tell them how I believe that they can prove this once and for all. And when I watch these guys, excuse me,
+I saw it, Art, with my own eyes, heard it with my own ears, and saw the sheer anxiety and what these people wanted to tell the American public. Okay, and it changed me, and you know I don't. I'm not a UFOist, but I don't. I know that there's more to it, and I bet you that I can tell somebody who has a little money who can do the kind of research a way that they could prove once and for all. And I know I don't want to just disclose it. I know we talked about it, and it's a good point. And so if someone contacts me that you know that's really interested in this kind of stuff, and you know they help Compassion in Action, I'll tell them how I believe that they can prove this once and for all. And when I watch these guys-
 
-[02:31:59] Art Bell:  
+[02:31:58] Art Bell:  
+That's quite an offer.
+
+[02:31:59] Dannion Brinkley:  
+Excuse me?
+
+[02:32:00] Art Bell:  
 I said that's quite an offer.
 
 [02:32:01] Dannion Brinkley:  
@@ -2516,16 +2516,25 @@ Yeah, I don't.
 And I like to talk to people. I'd like to say one other thing to everybody. Please make those checks to CIA, not to Dannion Brinkley. Make them to Compassion in Action. I think that the power of the breath—the first breath or the last breath—and if we care about those coming into this world, and we care about those leaving, then those of us who are in the middle become strengthened. We have better vision, better hopes, better dreams, and better aspirations because we just added this one more. We put one more step toward all of us loving each other in this world.
 
 [02:48:57] Caller 4 (Debbie):  
-That's yeah, I absolutely agree with you. I have a—my chiropractor says that she sees older people, and the only physical contact that they get is when they're in her office, and it just breaks my heart.
+That's yeah, I absolutely agree with you. I have a—my chiropractor says that she sees older people, and the only physical contact that they get is when
+
+[02:49:07] Dannion Brinkley:  
+Oh.
+
+[02:49:07] Caller 4 (Debbie):  
+They're in her office, and it just-
+
+[02:49:08] Art Bell:  
+Yep.
+
+[02:49:09] Caller 4 (Debbie):  
+Just breaks my heart.
 
 [02:49:09] Art Bell:  
 I know. I hear that all the time.
 
-[02:49:10] Caller 4 (Debbie):  
-But
-
-[02:49:10] Dannion Brinkley:  
-We're but you see something to remember. Just like Art, what Art allows me to talk about. He lets me talk about like everyone else must talk about issues, but we're making a difference. Just you talking and you calling and Art being able to talk about it, people will venture. People will venture out. They will hunt their local hospice. They will start looking at this. They'll look at the rights because we're having to make decisions about our moms and dads and brothers and sisters. It's not a time to. It's not something to ponder. It's time for action. And the more we understand the process called death, the more we can truly empower ourselves to live life. And I'm trying. That's what I try to do. You know, I'm not. I'm a guy who has a pretty good time, and you know, I have a lot of fun in my life. Although it's very limited now because of all the crap I've been through, but I want people to love this life. I think it's the that it's a great opportunity that we come to be co-creators and to live every moment and every day with as much joy and intensity and study and learning that we can possibly can. So
+[02:49:11] Dannion Brinkley:  
+But we're- but you see something to remember. Just like Art, what Art allows me to talk about. He lets me talk about like everyone else must talk about issues, but we're making a difference. Just you talking and you calling and Art being able to talk about it, people will venture. People will venture out. They will hunt their local hospice. They will start looking at this. They'll look at the rights because we're having to make decisions about our moms and dads and brothers and sisters. It's not a time to. It's not something to ponder. It's time for action. And the more we understand the process called death, the more we can truly empower ourselves to live life. And I'm trying. That's what I try to do. You know, I'm not. I'm a guy who has a pretty good time, and you know, I have a lot of fun in my life. Although it's very limited now because of all the crap I've been through, but I want people to love this life. I think it's the that it's a great opportunity that we come to be co-creators and to live every moment and every day with as much joy and intensity and study and learning that we can possibly can. So
 
 [02:50:14] Art Bell:  
 In other words, it's not like "Life's a bitch, then you die."
@@ -2726,7 +2735,13 @@ Well, it blocks brain receptors for the neurotransmitter glutamate, and my thoug
 Okay, we're going to have to. We're gonna. Yeah, only one, according to.
 
 [02:56:37] Dannion Brinkley:  
-Well, Lazarus, there's two. I mean, Christ called Lazarus from the tomb. From the, I mean, there's a lot of symbology in that as the story of Lazarus being raised from the dead. That's not really literally the event of raising him from the dead.
+Well, Lazarus, there's two.
+
+[02:56:39] Art Bell:  
+Yeah, but-
+
+[02:56:40] Dannion Brinkley:  
+I mean, Christ called Lazarus from the tomb. From the, I mean, there's a lot of symbology in that as the story of Lazarus being raised from the dead. That's not really literally the event of raising him from the dead.
 
 [02:56:51] Art Bell:  
 Dan, hold it there. We got a break. We'll be right back.
@@ -2917,7 +2932,7 @@ Oh, but he gave you good piece of advice when you were going through your job ch
 Wow!
 
 [03:06:48] Dannion Brinkley:  
-When you were getting ready to go through a, you like was changing jobs, and the insight that he gave you in that, I mean, showed. I mean, I can pick up things about that.
+When you were getting ready to go through a, you like was changing jobs, and the insight that he gave you in that, I mean, showed. I mean, I can pick up things about that, Greg.
 
 [03:06:58] Caller 8 (Greg):  
 You know, Dannion, that scares me. You're right.

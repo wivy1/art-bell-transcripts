@@ -865,7 +865,13 @@ What?
 They're government's newest and finest equipment. I wrote it down just to make sure that I'm sure they're the government's newest and finest equipment, looking for anything and anyone that could hurt officials and the U.S. government and the good citizens of the United States.
 
 [00:59:54] Art Bell:  
-All right. Well, that sounds a little paranoid, and a lot of people are paranoid about the black helicopters and about a lot of things that come and go in our skies that we can't identify. What do you say to that, Peter?
+All right. Well, that-
+
+[00:59:55] Peter Davenport:  
+All right.
+
+[00:59:55] Art Bell:  
+Sounds a little paranoid, and a lot of people are paranoid about the black helicopters and about a lot of things that come and go in our skies that we can't identify. What do you say to that, Peter?
 
 [01:00:06] Peter Davenport:  
 Well, I don't know what the interaction between these ships and our government may be. I have no idea at this point. Again, we're sort of out of my league on this one. We perform a very simple service here at the center. We're a clearinghouse for information. We don't do that much analysis. Although I spend a great deal of my time thinking on these matters, but I'd rather not conjecture.

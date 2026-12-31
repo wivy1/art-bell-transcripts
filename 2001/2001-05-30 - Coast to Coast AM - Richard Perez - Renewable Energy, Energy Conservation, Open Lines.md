@@ -515,7 +515,31 @@ I'm the only one here. It's the only possibility.
 Okay, what I want to tell you is that I have an idea. I actually have one working of an energy device. The guy tonight you have is into energy, and I thought I'd tell you about it.
 
 [00:33:04] Art Bell:  
-What kind of energy device? Free, free, and I knew it. Free, free energy. I'll tell you what. You could easily verify it for yourself. Won't cost anybody a penny. It could power the cities and towns of the world without costing one penny.
+What kind of energy device?
+
+[00:33:06] Caller 7:  
+Free.
+
+[00:33:06] Art Bell:  
+Free en- I knew it. Free. Free energy.
+
+[00:33:10] Caller 7:  
+I'll tell you what. You could easily verify it for yourself.
+
+[00:33:13] Art Bell:  
+Won't cost anybody a penny.
+
+[00:33:14] Caller 7:  
+Right.
+
+[00:33:14] Art Bell:  
+It could power the cities and towns of the world
+
+[00:33:18] Caller 7:  
+That's it.
+
+[00:33:18] Art Bell:  
+without costing one penny.
 
 [00:33:20] Caller 7:  
 Right.
@@ -2927,10 +2951,10 @@ I'm okay. You sound like you're in the depths of cell phone hell.
 Yes, evidently out here in the vast reaches of an Indian reservation. I'm a truck driver. I've tried a million times to get home.
 
 [02:57:16] Art Bell:  
-You know, you know, I should really do an ad for some cell phone company, and you know, sort of not a real ad, but I would take audio clips just like this, and I would put it in there. And I do them all in.
+You know, you know, I should really do an ad for some cell phone company, and you know, sort of not a real ad, but I would take audio clips just like this, and I would put it in there. And I'd do them all in.
 
-[02:57:32] Caller 26:  
-Try get paid a lot of money for doing stuff like that.
+[02:57:31] Caller 26:  
+Yes, you could try- You'd probably get paid a lot of money for doing something like that.
 
 [02:57:35] Art Bell:  
 Oh my.
@@ -3356,7 +3380,13 @@ Afraid so. Afraid so.
 Uh-huh. Appreciate the call, thank you. He's one of the world's good guys, but he's also the kind that will wisp right out when somebody screws up in time. Victim written right across his forehead. There, first-time caller line. You're on the air. Hello.
 
 [03:13:47] Caller 34 (Joe):  
-Hi, Mister Bell. Hi. This is Joe in Sacramento.
+Hi, Mister Bell.
+
+[03:13:49] Art Bell:  
+Hi.
+
+[03:13:49] Caller 34 (Joe):  
+This is Joe in Sacramento.
 
 [03:13:50] Art Bell:  
 Yes, sir.
@@ -3521,7 +3551,7 @@ Hi.
 Hello.
 
 [03:22:32] Caller 37:  
-Hi. This is.
+Hi. Who's this?
 
 [03:22:34] Art Bell:  
 Who who would you imagine it to be?

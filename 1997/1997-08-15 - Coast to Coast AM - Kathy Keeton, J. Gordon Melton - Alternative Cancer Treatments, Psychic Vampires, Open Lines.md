@@ -541,8 +541,8 @@ Except for one kind.
 [00:23:52] Kathy Keeton:  
 Dilaudid, but absolutely no sleeping pills.
 
-[00:23:59] Art Bell:  
-Let me ask you this, Kathy: How much effect do you think the diet itself has versus how much the hydrazine sulfate is having?
+[00:23:57] Art Bell:  
+Phew. Let me ask you this, Kathy: How much effect do you think the diet itself has versus how much the hydrazine sulfate is having?
 
 [00:24:11] Kathy Keeton:  
 Well, the diet just preserves the hydrazine sulfate. It doesn't have any effect one way or the other.
@@ -1007,12 +1007,21 @@ As I understand, when your husband was on the show, it shouldn't run but maybe $
 Yeah, that's what it costs.
 
 [00:39:03] Caller 8 (Dennis):  
-Well, I do appreciate
+Well, I do appreciate your time.
 
 [00:39:04] Kathy Keeton:  
 Even people without insurance can afford that.
 
-[00:39:06] Caller 8 (Dennis):  
+[00:39:07] Art Bell:  
+That's -
+
+[00:39:07] Caller 8 (Dennis):  
+Absolutely.
+
+[00:39:07] Kathy Keeton:  
+Practically.
+
+[00:39:08] Caller 8 (Dennis):  
 Absolutely. Well, thank you very much.
 
 [00:39:10] Art Bell:  

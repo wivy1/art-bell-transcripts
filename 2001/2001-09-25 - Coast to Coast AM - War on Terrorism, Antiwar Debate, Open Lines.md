@@ -838,7 +838,7 @@ Kurt.
 Kurt. Okay.
 
 [00:43:43] Caller 8 (Kurt):  
-Well, hi. I just like to start by saying that I don't think it was an act of terrorism, but it resembled an act of war. And now I think we're going to commit an act of war that's going to resemble an act of terrorism.
+Well, hi. I'd just like to start by saying that I don't think it was an act of terrorism, but it resembled an act of war. And now I think we're going to commit an act of war that's going to resemble an act of terrorism.
 
 [00:43:59] Art Bell:  
 Oh. You think what we're about to do is going to look like terrorism?
@@ -1348,13 +1348,19 @@ Well, I mean-
 Why don't- let's stay in the 20th century at least.
 
 [01:00:09] Caller 11 (Tony):  
-Okay, well, in the 20th century, look at the creation of the state of Israel. I've been looking at that strongly lately, and that's kind of the where I see we made a real big mistake.
+Okay, well, in the 20th century, look at the creation of the state of Israel.
+
+[01:00:16] Caller 10 (Brian):  
+I've been looking at that strongly lately.
+
+[01:00:17] Caller 11 (Tony):  
+And that's kind of the- where I see we made a real big mistake.
 
 [01:00:22] Caller 10 (Brian):  
 Well, was that our mistake? It was England that set them up, right?
 
 [01:00:25] Caller 11 (Tony):  
-Well, our mistake in our support of Israel, and that that bruise the anti-U.S. sentiment. I think that's the fundamental, you know, one of the basic causes for the anti-U.S. sentiment around the world is the. And we promote terrorism by supplying Israel with weapons and allowing them to subjugate the Palestinians.
+Well, our mistake in our support of Israel, and that brews the anti-U.S. sentiment. I think that's the fundamental, you know, one of the basic causes for the anti-U.S. sentiment around the world is the. And we promote terrorism by supplying Israel with weapons and allowing them to subjugate the Palestinians.
 
 [01:00:47] Caller 10 (Brian):  
 Well, we are helping them to survive in a hotbed of terrorism.
@@ -2333,16 +2339,16 @@ Well, what would you -
 You know, people are missing the point to a point here.
 
 [01:41:12] Caller 21 (Lauren):  
-You know, you're crying about 5,000 people, Dirk. I'm crying about the fact that there was an act of war perpetrated on the United States, and that if one of these people who want us dead-and that's all they want-gets a hold of a nuclear weapon and drop and figures out a way to deliver it upon the United States city, that's going to make the World Trade Center look like nothing. And there's going to be all these
+You know, you're crying about 5,000 people, Dirk. I'm crying about the fact that there was an act of war perpetrated on the United States, and that if one of these people who want us dead-and that's all they want-gets a hold of a nuclear weapon and drop and figures out a way to deliver it upon the United States city, that's going to make the World Trade Center look like nothing. And there's going to be all these frightful-
 
 [01:41:33] Caller 20 (Dirk):  
-Right. What about the act? What about the act of war that the American government has perpetrated on the American people for the last?
+Oh, you know, what about the act- What about the act of war that the American government has perpetrated on the American people for the last 60 years?
 
 [01:41:41] Caller 21 (Lauren):  
-What does that have to do with the crisis in Kabul, Dirk? Stick to the point. What is he? What are you going to be? What's going to be happening? What are you going to be saying when you're in your second day of radiation sickness, vomiting and diarrhea, getting weaker and getting ready to die? Are you still going to be worried about abortion? Are you still going to be worried about all this irrelevant and extraneous material that you're talking about?
+What does that have to do with the price of tea in Kabul, Dirk? Stick to the point. What is he? What are you going to be? What's going to be happening? What are you going to be saying when you're in your second day of radiation sickness, vomiting and diarrhea, getting weaker and getting ready to die? Are you still going to be worried about abortion? Are you still going to be worried about all this irrelevant and extraneous material that you're talking about?
 
 [01:42:02] Caller 20 (Dirk):  
-No, I think you guys really missed the point on all of this. I think you really do.
+You know, I think you guys really missed the point on all of this. I think you really do.
 
 [01:42:07] Caller 21 (Lauren):  
 Answer my question, Dirk. You're not answering my question. I'd like an answer to that question. When you're in your second day of radiation sickness and you're going to die because the terrorists have dropped a nuclear bomb because we didn't do anything about it, are you still going to be worried about abortion? Are you still going to be worried about all the wrongs of the United States government and all this stuff? Or are you going to be wishing that we had done something when we had the opportunity to do it?
@@ -2408,22 +2414,46 @@ No, so why do we need to wait
 To get your question flat out? But I don't think your question actually holds water too much. Okay. Yeah, they perpetrate all this, you know, anthrax this, nuclear this, you know. Yeah, they want the people to be all bugged up in fear.
 
 [01:44:39] Caller 21 (Lauren):  
-Do you believe? You know, Dirk. Do you believe in? Do you believe in cannibalism, Dirk?
+Do you believe-
+
+[01:44:40] Caller 20 (Dirk):  
+You know, I'll tell you-
+
+[01:44:41] Caller 21 (Lauren):  
+Dirk, do you believe in- do you believe in cannibalism, Dirk?
 
 [01:44:45] Caller 20 (Dirk):  
-Cannibalism. Yeah, the Donner Party did it.
+Cannibalism?
+
+[01:44:45] Caller 21 (Lauren):  
+Yeah.
+
+[01:44:46] Caller 20 (Dirk):  
+Well, the Donner Party did it.
 
 [01:44:47] Caller 21 (Lauren):  
-Would you advocate human sacrifice, Dirk?
+Would you advocate human sacrifice, sir?
 
 [01:44:50] Caller 20 (Dirk):  
 They do that every day, Bubba.
 
 [01:44:53] Caller 21 (Lauren):  
-Okay. Well, the fact of the matter is, Dirk, that things like cannibalism and human sacrifice are not condoned in modern society, and jihad cannot be condoned either, Dirk.
+Okay.
+
+[01:44:53] Caller 20 (Dirk):  
+They do that every day.
+
+[01:44:53] Caller 21 (Lauren):  
+Well, the fact of the matter is, Dirk, that things like cannibalism and human sacrifice are not condoned in modern society, and jihad cannot be condoned either, Dirk.
 
 [01:45:04] Caller 20 (Dirk):  
-Well, don't you see that? Stupidity can't be stupidity and fear be condoned either, and that's exactly what kind of campaign the government's running is a stupidity and fear campaign. Okay?
+Well, stupidity can't be-
+
+[01:45:04] Caller 21 (Lauren):  
+Don't you see that?
+
+[01:45:05] Caller 20 (Dirk):  
+Stupidity and fear be condoned either, and that's exactly what kind of campaign the government's running is a stupidity and fear campaign. Okay?
 
 [01:45:14] Caller 21 (Lauren):  
 It sounds to me, Dirk, like you're the one who is living in fear at this moment.

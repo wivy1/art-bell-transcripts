@@ -1073,10 +1073,22 @@ How about $1,000?
 No, there's no money in the universe that we could. In fact, not only that, but-
 
 [01:00:44] Art Bell:  
-There's always enough. $500,000. There is one curse.
+There's always enough.
+
+[01:00:45] Ginny Porter:  
+No, no.
+
+[01:00:46] Art Bell:  
+$500,000.
+
+[01:00:47] Ginny Porter:  
+There is no-
+
+[01:00:47] Art Bell:  
+One curse.
 
 [01:00:48] Ginny Porter:  
-No money. You could not give me Bill Gates' fortune for me. Believe me, but-
+There's no money. You could not give me Bill Gates' fortune for me. Believe me, but-
 
 [01:00:54] Art Bell:  
 Well, there's days when I'd want the curse put on Bill.

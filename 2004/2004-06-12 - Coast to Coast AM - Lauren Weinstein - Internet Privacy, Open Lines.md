@@ -34,10 +34,16 @@ Hello, Mr. Bell.
 Do the wild thing at 775-727-1295.
 
 [00:25:14] Art Bell:  
-As you know, I don't let you use last names on the air, so that was just a that was so
+As you know, I don't let you use last names on the air, so that was-
+
+[00:25:19] Caller 1 (Kenny D):  
+Well, that's just a-
+
+[00:25:21] Art Bell:  
+So-
 
 [00:25:21] Caller 1 (Kenny D):  
-A moniker.
+It's a moniker.
 
 [00:25:22] Art Bell:  
 Okay. Well, give me the first name of your moniker.
@@ -55,22 +61,34 @@ Well, recently, well, I shouldn't say recently. Like for probably like about a y
 Ascension, ascension. You mean that all humans would rise to a new level?
 
 [00:25:51] Caller 1 (Kenny D):  
-I mean, the ability for a actual human being to ascend like above matter into a world of
+I mean, the ability for a actual human being to ascend like above matter into a world of-
 
 [00:26:00] Art Bell:  
-Pure energy.
+Mm-hmm. Pure energy?
 
 [00:26:03] Caller 1 (Kenny D):  
 Something like that, a pure divinity. I'd like to say.
 
 [00:26:07] Art Bell:  
-Well, and watching the news in the world, that may happen, but it doesn't look rather. It doesn't look imminent.
+Well-
+
+[00:26:08] Caller 1 (Kenny D):  
+And-
+
+[00:26:08] Art Bell:  
+Watching the news in the world, that may happen, but it doesn't look rather. It doesn't look imminent.
 
 [00:26:14] Caller 1 (Kenny D):  
-But the thing is, or at least from what I've gathered, is that like I don't think everyone's ready for that. I know I've already experienced like
+But the thing is, or at least from what I've gathered, is that like I don't think everyone's ready for that. I know I've already experienced like-
 
 [00:26:24] Art Bell:  
-I think that that was the point I was making. If you look at the news and the fighting and the killing and the you know all the rest of it that's going on in the globe right now, it doesn't look imminent.
+I think that was the point I was making. If you look at-
+
+[00:26:27] Caller 1 (Kenny D):  
+Yeah.
+
+[00:26:27] Art Bell:  
+The news and the fighting and the killing and the you know all the rest of it that's going on in the globe right now, it doesn't look imminent.
 
 [00:26:34] Caller 1 (Kenny D):  
 Well, something looks imminent, but I don't think it's going to be pretty. What's imminent, you know?
@@ -1478,7 +1496,13 @@ Sure.
 But you have to be able to trust the underlying information. So, for example, if you have-and this goes into things that people are dealing with right now-you know, a lot of the things going on at airports, the whole CAPPS II system that's going into place now to do a background check on people going to airports, or the trusted traveler cards that they'll be giving out soon to people that meet certain criteria, so they don't get as much scrutiny at airports.
 
 [01:59:40] Art Bell:  
-Boy, I just went through a hellish experience at an airport going to New York. I'll tell you what, just managed to walk through and forget one little item, beep, and they will take you in the back and they will swipe and sniff everything that you have. I mean, it's it is it flying is just not the joy it once was,
+Boy, I just went through a hellish experience at an airport going to New York. I'll tell you what, just managed to walk through and forget one little item, beep, and they will take you in the back and they will swipe and sniff everything that you have. I mean, it is-
+
+[01:59:58] Lauren Weinstein:  
+Yeah.
+
+[01:59:58] Art Bell:  
+Flying is just not the joy it once was.
 
 [02:00:02] Lauren Weinstein:  
 And the worst part of it is that when you have these systems in place that will make it easier for some people to get through security than others,
@@ -1721,10 +1745,10 @@ Well, if you buy the arguments of the people who are promoting these new systems
 Sure,
 
 [02:21:04] Lauren Weinstein:  
-That's certainly the one that's the scariest to me when I think about the ramifications of something like that for privacy in the future. The theory is what we're being told is that this is something that's fundamental in the structure of the brain, and that when you see when you are presented with a photo of something that react that makes you react in certain ways, or a scene that you've seen before, you can't control how your brain is going to react. Not at the level that these machines are looking at. If that's true, then that kind of system will be vastly more accurate than a polygraph, which is actually just looking for variations in much broader kinds of things, respiration
+That's certainly the one that's the scariest to me when I think about the ramifications of something like that for privacy in the future. The theory is what we're being told is that this is something that's fundamental in the structure of the brain, and that when you see when you are presented with a photo of something that react that makes you react in certain ways, or a scene that you've seen before, you can't control how your brain is going to react. Not at the level that these machines are looking at. If that's true, then that kind of system will be vastly more accurate than a polygraph, which is actually just looking for variations in much broader kinds of things, respiration and-
 
-[02:21:46] Art Bell:  
-And so it will replace the polygraph, of course?
+[02:21:47] Art Bell:  
+Mm-hmm. So it will replace the polygraph, of course?
 
 [02:21:50] Lauren Weinstein:  
 Oh, if those if the brain fingerprinting systems pan out, I'm sure they'll replace polygraphs. Now the question is going to be, how are they going to be? How are these systems going to be controlled? Are employers going to be able to use it? Can they sit you down and say, look, we're missing 5 gallons of paint from the stockroom. Are you the one that took it? I mean, it's going to be like Captain Queeg on The Caine Mutiny, trying to find the missing strawberries. Are they going to wheel out the brain scanner willy-nilly without appropriate legal controls on it? It would change the world.
@@ -1964,10 +1988,10 @@ So you that, but you can't unring that bell right now. In other words, she might
 You can deal with the credit cards. You can deal with the credit reports. You can deal with the banks. Those kinds of things. It's a hassle and a half, but it's doable. But in terms of solicitations and things like that, that's going to be more problematic. In some cases, when it's physical mail, you can go to the Postal Inspection Service, right? And for those kinds of situations, they will try to help, but it's a very, very difficult situation.
 
 [02:40:15] Art Bell:  
-What about law enforcement? She said, "Look, I went to the FBI. That sort of thing. Are they equipped to handle the massive amount of things like this that are going on? People are doing to other people."
+What about law enforcement? She said, "Look, I went to the FBI," that sort of thing. Are they equipped to handle the massive amount of things like this that are going on, people are doing to other people?
 
 [02:40:26] Lauren Weinstein:  
-You just said the key words. They don't have the facilities. They have to focus on what they consider to be priority issues. They don't have the manpower or the resources to deal with this kind of thing. And unfortunately, there really aren't other levels of government that have those facilities either. There are sometimes private organizations that will try to help nonprofits and things like that. But it's just a very bad scene all around.
+Yeah, you just said the key words. They don't have the facilities. They have to focus on what they consider to be priority issues. They don't have the manpower or the resources to deal with this kind of thing. And unfortunately, there really aren't other levels of government that have those facilities either. There are sometimes private organizations that will try to help nonprofits and things like that. But it's just a very bad scene all around.
 
 [02:40:52] Art Bell:  
 Boy, I'll say. All right, Wildcard line, you're on the air with Lauren Weinstein. Hi.
@@ -2096,10 +2120,10 @@ Hi. Thanks, Art, for taking my call. Hi, Lauren.
 Hi.
 
 [02:46:20] Caller 14:  
-I've subscribed to your newsletter for quite some time now. This poor lady. I mean, my first thought would be to write back to those people and say that if you attack my husband one more time, there's going to be a lot of enforcement action taken.
+I've subscribed to your newsletter for quite some time now. This poor lady. I mean, my first thought would be to write back to those people and say that if you attack my husband one more time, there's going to be a lot of enforcement action taken against-
 
 [02:46:38] Lauren Weinstein:  
-They just disappeared into the-
+They just disappear into the ether.
 
 [02:46:40] Caller 14:  
 I know they're using so many different IP numbers. My question is on a very basic level, and that is the 800-pound gorilla that nobody has talked about: the dial ups, the high-speed modems that neuter your operating system and your and DSL and they do.

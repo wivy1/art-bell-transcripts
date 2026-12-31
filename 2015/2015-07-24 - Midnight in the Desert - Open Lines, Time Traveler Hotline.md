@@ -259,7 +259,13 @@ I still can't believe that conversation I just had. Oh man, that'll be with me f
 Hello, Art. Yeah, AL0AA from Prescott, Arizona.
 
 [00:34:19] Art Bell:  
-Well, okay, Prescott, Arizona. Yes,
+Well, okay, Prescott, Arizona.
+
+[00:34:21] Caller 2 (Larry):  
+Anyway.
+
+[00:34:22] Art Bell:  
+Yes.
 
 [00:34:22] Caller 2 (Larry):  
 I have a couple suggestions.
@@ -985,7 +991,7 @@ Tell you the truth, I'm just the I'm just I'm not a scientist.
 All right. All right. So you're.
 
 [00:59:47] Caller 7 (Mister Smith):  
-I want your permission.
+I just volunteered for the mission.
 
 [00:59:48] Art Bell:  
 You're more of a soldier.
@@ -1260,10 +1266,22 @@ Well, a car is a little bit safer, but I mean, even then, somebody could have du
 Well, we could just be walking.
 
 [01:13:29] Art Bell:  
-Sure, not getting on your bike. I'll tell you that. Yeah, I'm not getting on your bike. No way.
+Sure, not getting on your bike. I'll tell you that.
+
+[01:13:30] Caller 9 (Paul):  
+We could be walking down the street.
+
+[01:13:31] Art Bell:  
+Yeah, I'm not getting on your bike.
+
+[01:13:32] Caller 9 (Paul):  
+We could walk down the street.
+
+[01:13:33] Art Bell:  
+No way.
 
 [01:13:34] Caller 9 (Paul):  
-Okay, it's fine.
+Okay, it's fine. We could walk down the street.
 
 [01:13:35] Art Bell:  
 All right, so you. I'll tell you what. You contact me privately, email something like that. Okay, and if you really can do what you say, we'll take a ride.
@@ -2805,10 +2823,10 @@ How about that?
 I remember that.
 
 [02:27:10] Art Bell:  
-Electronic.
+Electronic-
 
-[02:27:11] Caller 28:  
-That’s the first thing I was wondering.
+[02:27:10] Caller 28:  
+Other thing I was wondering is-
 
 [02:27:11] Art Bell:  
 Electronic voice phenomenon.

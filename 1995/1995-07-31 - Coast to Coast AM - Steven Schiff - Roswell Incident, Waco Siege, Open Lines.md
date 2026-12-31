@@ -653,7 +653,7 @@ So that the American public can make up its own mind. Yes, and we may have indiv
 With respect to Bill Zeliff's conclusion, I've listened. I've listened to Bill, and I've heard about this White House response.
 
 [00:46:03] Art Bell:  
-Very.
+Very angry.
 
 [00:46:03] Steven Schiff:  
 And I don't know if they're all talking about the same thing. I think what maybe they are, but but the most that Bill has said, Bill Zeliff from New Hampshire, co-chairman of these hearings, is that he believes that the the that the this was such an important matter at the time, such a touchy matter for legitimate reasons. Janet Reno was brand new as attorney general of the United States, that the president would want to be involved in some way in the final decision.
@@ -1262,10 +1262,10 @@ Yes, it is.
 Yes. This is The Shadow. The reason why I called, I want to ask you three questions or three things. I want to mention. First of all, my dad lives up in Crescent City, and I was wondering any station you could recommend that might be up there that he might be able to pick up. That's up at the top of the border of California and Oregon.
 
 [01:51:29] Art Bell:  
-Crescent City? You know, it seems to me like the-
+Crescent City? You know, it seems to me like-
 
 [01:51:32] Caller 6 (The Shadow):  
-Closest I would think would be Portland, but I could be wrong. Maybe you have one in Chico station.
+The closest I would think would be Portland, but I could be wrong. Maybe you have one in Chico station.
 
 [01:51:37] Art Bell:  
 Oh yes, of course we have Chico. KPAY in Chico on 1060.
@@ -2156,7 +2156,13 @@ Oh, I didn't think I'd make it. It's Todd in Berkeley.
 Hi, Todd.
 
 [02:35:41] Caller 20 (Todd):  
-I want to apologize for giving you guys the bum steer about Duane Garrett the other night. I had heard that on the report papers indicating a suicidal frame of mind, and my journalism was as sloppy as the Washington press corps, and it came out as such.
+I want to apologize for giving you guys the bum steer about Duane Garrett the other night. I had heard that on the report papers indicating a suicidal frame of mind, and-
+
+[02:35:49] Art Bell:  
+Yeah.
+
+[02:35:50] Caller 20 (Todd):  
+My journalism was as sloppy as the Washington press corps, and it came out as such.
 
 [02:35:54] Art Bell:  
 That's all right, Todd.

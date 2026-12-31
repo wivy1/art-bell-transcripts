@@ -629,7 +629,7 @@ It says forbidden. Your client is not allowed to access the requested object.
 Is that right?
 
 [00:47:31] Art Bell:  
-Yeah. And I imagine what's happened, Seth, is that. Well, you tell me, Seth. When hundreds of thousands of people potentially, at one time, try to access your SETI Cam, I guess we now know what happens.
+Yeah. Yeah. And I imagine what's happened, Seth, is that. Well, you tell me, Seth. When hundreds of thousands of people potentially, at one time, try to access your SETI Cam, I guess we now know what happens.
 
 [00:47:48] Seth Shostak:  
 I think we do, Art. You know, I was sort of wondering how you had done this, whether you had simply sort of copied our SETI Cam on a regular basis over to your site, or whether you just sent them to our URL. It sounds like you did the latter.
@@ -664,8 +664,8 @@ Oh, oh no! These are not the same servers. I hope that that do other important t
 [00:49:18] Seth Shostak:  
 Well, it's not for analyzing the data. That's all done right here on the site. Actually, that's something that many people don't realize. All the data are analyzed right here, real time. So you don't have to worry about that.
 
-[00:49:34] Art Bell:  
-What else is on the server that would be important if the server is potentially not working anymore?
+[00:49:33] Art Bell:  
+Phew. What else is on the server that would be important if the server is potentially not working anymore?
 
 [00:49:41] Seth Shostak:  
 Well, I think it stopped Jill's email. Put it that way.
@@ -1397,7 +1397,7 @@ Well, it's certainly one of the most interesting places to study in our galaxy. 
 What interesting reasoning! You're absolutely right. Now, is there are there any interesting star systems that we would reach before 20,000 years doing that?
 
 [01:33:47] Seth Shostak:  
-Oh yeah, well if you just aim you know, blast it out in the direction opposite the galaxy. It depends on how big an antenna you use. This antenna might be too big for something like that because, you know, it's so big it has a really, really narrow beam. So it'd be like shining a
+Oh yeah, well if you just aim you know, blast it out in the direction opposite the galaxy. It depends on how big an antenna you use. This antenna might be too big for something like that because, you know, it's so big it has a really, really narrow beam. So it'd be like shining a laser.
 
 [01:34:01] Art Bell:  
 A laser kind of.

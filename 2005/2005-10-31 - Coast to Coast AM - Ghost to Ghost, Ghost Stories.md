@@ -1279,7 +1279,7 @@ Well, this it's Kela.
 Kela.
 
 [01:08:13] Caller 13 (Kela):  
-Kela.
+Kela. Mm-hmm.
 
 [01:08:14] Art Bell:  
 Okay, Kela. Where are you?
@@ -1291,7 +1291,13 @@ Well, I'm in Tennessee, a place called Wartburg.
 Tennessee.
 
 [01:08:20] Caller 13 (Kela):  
-Yeah, next to Oak Ridge.
+Yeah, next to the-
+
+[01:08:21] Art Bell:  
+All right.
+
+[01:08:22] Caller 13 (Kela):  
+Next to Oak Ridge.
 
 [01:08:23] Art Bell:  
 Well, welcome to the program, Kela. Do you have a story for us?
@@ -2764,7 +2770,13 @@ Right.
 How about things moving?
 
 [02:29:18] Caller 32 (Zach):  
-Things you could. I personally didn't see anything move, but you could hear like chairs sliding across the floor and footsteps, that type thing.
+Things you could. I personally didn't see anything move, but you could hear like chairs sliding across the floor
+
+[02:29:24] Art Bell:  
+Uh-huh.
+
+[02:29:24] Caller 32 (Zach):  
+and footsteps, that type thing.
 
 [02:29:26] Art Bell:  
 Right.
@@ -2776,7 +2788,7 @@ So being a little kid, you know, my mom, we tried to tell my brothers and I trie
 Oh no, no, no! You're doing fine. You're doing great.
 
 [02:29:41] Caller 32 (Zach):  
-This is great. And well, this went on for I forget how long. I was pretty young, eh? Until about the summer that I was 11, my mother and I were alone in the house. My brothers were outside playing, and she had laid down on the couch for a nap. Well, I'm in the bathroom, and I'm taking a bath in this old bathtub, and playing with my toys, whatnot. And all of a sudden, I feel a hand on the back of my neck, kind of stroking me up and down, you know?
+Great. This is great. And well, this went on for I forget how long. I was pretty young, eh? Until about the summer that I was 11, my mother and I were alone in the house. My brothers were outside playing, and she had laid down on the couch for a nap. Well, I'm in the bathroom, and I'm taking a bath in this old bathtub, and playing with my toys, whatnot. And all of a sudden, I feel a hand on the back of my neck, kind of stroking me up and down, you know?
 
 [02:30:15] Art Bell:  
 Yeah.

@@ -101,10 +101,16 @@ Okay, well, but it might happen. In other words, of course it might happen. I do
 We are going to put $1 trillion back into the hands of private individuals, $1 trillion. And if from that $1 trillion we can't find the charity to take care of people who are truly in need? Then this country doesn't have a generous bone in its body. If I can take a terrible metaphor.
 
 [00:15:07] Art Bell:  
-Well, I'll tell you, bones have been picked a little clean over recent years, and charity and giving has kind of slackened a bit. Oh
+Well, I'll tell you, bones have been picked a little clean over recent years, and charity and giving has kind of slackened a bit.
 
 [00:15:15] Harry Browne:  
-Well, of course. But if we put $1 trillion a year back in the hands of the American people to spend as they see fit, can you imagine? Back in the 1950s, we had situations like you talk about, except that they were very, very rare. But when they happened, churches took care of these people, service clubs took care of them. There were homes for mothers who did not have husbands but had children. There were all kinds of things available. But when the federal government moves in, the first thing it does is bankrupt everybody, so that nobody can take care of himself anymore, and then it says, "See, you can't take care of this only if the government does it." But where does the government get the money in the first place? The government has no money that gets from heaven that comes raining down. That if it isn't spent by the government, it'll never be spent at all. That money is being taken from us, and if it's given back to us, then we can decide for ourselves who is needy and who isn't.
+Oh, well, of course.
+
+[00:15:15] Art Bell:  
+Mm-hmm.
+
+[00:15:16] Harry Browne:  
+But if we put $1 trillion a year back in the hands of the American people to spend as they see fit, can you imagine? Back in the 1950s, we had situations like you talk about, except that they were very, very rare. But when they happened, churches took care of these people, service clubs took care of them. There were homes for mothers who did not have husbands but had children. There were all kinds of things available. But when the federal government moves in, the first thing it does is bankrupt everybody, so that nobody can take care of himself anymore, and then it says, "See, you can't take care of this only if the government does it." But where does the government get the money in the first place? The government has no money that gets from heaven that comes raining down. That if it isn't spent by the government, it'll never be spent at all. That money is being taken from us, and if it's given back to us, then we can decide for ourselves who is needy and who isn't.
 
 [00:16:07] Art Bell:  
 All right. Well, I've got a little Harry Browne hot topic sheet that you sent, and hot indeed. You would cut federal spending by 50% the first year and end personal income tax the first year.
@@ -161,10 +167,10 @@ Yes, which does not mean that he will do so, or that your children will. And if 
 It's true, and I find it a profound, very profound argument, Harry. But I hear stories. I'm going to be very frank with you. From women who shoot cocaine, they describe that experience as a greater experience than that of sexual orgasm. That's a pretty strong thing. Now,
 
 [00:27:14] Harry Browne:  
-I would never have said that strong, but I once got quite a thrill out of smoking. But I quit one day, and it didn't ruin my life. Well,
+Well, I would never have said that strong, but I once got quite a thrill out of smoking. But I quit one day, and it didn't ruin my life.
 
 [00:27:22] Art Bell:  
-But my question was going to culminate in this: if drugs were readily and readily available, and certainly a lot cheaper than they are now in the black market, what would you expect in this wide open, wild west, get drugs right here atmosphere? How many more addicts would we have?
+Well, but my question was going to culminate in this: if drugs were readily and readily available, and certainly a lot cheaper than they are now in the black market, what would you expect in this wide open, wild west, get drugs right here atmosphere? How many more addicts would we have?
 
 [00:27:40] Harry Browne:  
 I would say that on the one hand, you would have some more addicts because it would be they would no longer be put off by the danger involved, and they might want to try it. But on the other hand, you would have far fewer addicts because nobody would be pushing the drugs on them anymore. Nobody would be saying at a party, "Here, you ought to be taking this." Nobody would be stock stopping on a street corner or on a schoolyard or other places. So you would have a trade-off. Which way it would go, I don't know. All I know is it couldn't be worse than it is today. Today we have streets that are unlivable. It wasn't this way in the 1950s. I used to.
@@ -737,7 +743,13 @@ You will not accept matching funds.
 No, there are three reasons for it. First of all, it is simply wrong to take other people's money for your own purposes. Secondly, strategically, I think it sends a terrible message. I am saying that government does not work and that government is not in a position to solve our social problems. So why should it be in a position to solve my campaign problems? And third, pragmatically, it has very little value. We, if we raise $6 million, for instance, we would wind up getting about maybe 2 million in matching funds. We, under any circumstances, will not get what the Republicans and Democrats get to run their general election campaign next year. Each party, the Republicans and the Democrats, will each get $60 million as a quote gift unquote from the federal government, meaning it'll be taken out of your pay to finance their general election campaigns. We will not get any, no matter how much money I raise. Only parties that had 25% or more in the last election get that $60 million gift. And of course, I can guarantee you that if we get 26% in this election, but that I don't get elected president, that between now and the next election, they will raise the bar to 30% or 35%.
 
 [01:31:30] Art Bell:  
-All right, Ross Pro is building, he says, a third party qualified in California and elsewhere. Now, did you go down and participate in Ross's little call to the candidates?
+All right, Ross Perot is building, he says, a third party
+
+[01:31:35] Harry Browne:  
+Mm-hmm.
+
+[01:31:35] Art Bell:  
+Qualified in California and elsewhere. Now, did you go down and participate in Ross's little call to the candidates?
 
 [01:31:43] Harry Browne:  
 No, it was supposed to be a convention to decide whether they needed a third party.
@@ -1759,10 +1771,10 @@ You mean he got religion?
 He he just accepted the Lord as his Savior.
 
 [02:45:33] Art Bell:  
-Yeah, that's what I just said. All right, thank you very much for the call, and that that is fine. I stand back as I told the caller who called. He was very sincere, very passionate, and I tell this man who obviously was in line with his thinking that I do not find difficulty believing, and I do believe that both are involved. In other words, evolution is a process, and who are we to say it is exclusive of the hand of God? Hmm? Who's to say it cannot be both? In how many years? What is one second or one year, or one light year to God? I don't know. You don't really know. None of us really knows. So I see the hand of God in creation. I am very, very comfortable, Sue, with that view. And I guess that makes a lot of other people very uncomfortable. And I just I have to live with that, you know.
+Yeah, that's what I just said. All right, thank you very much for the call, and that that is fine. I stand back as I told the caller who called. He was very sincere, very passionate, and I tell this man who obviously was in line with his thinking that I do not find difficulty believing, and I do believe that both are involved. In other words, evolution is a process, and who are we to say it is exclusive of the hand of God? Hmm? Who's to say it cannot be both? In how many years? What is one second or one year, or one light year to God? I don't know. You don't really know. None of us really knows. So I see the hand of God in creation. I am very, very comfortable, Sue, with that view. And I guess that makes a lot of other people very uncomfortable. And I just I have to live with that, you know. East of the Rockies, you're on the air. Hello.
 
-[02:46:47] Caller 19:  
-WKY.
+[02:46:45] Caller 19:  
+Hi, Oklahoma, WKY.
 
 [02:46:48] Art Bell:  
 WKY. Indeed, yes, sir.
@@ -1918,7 +1930,13 @@ Yeah.
 And then, arguably, if you get rid of the laws, you've got an even bigger problem. So no, no. I thank you very much for the call, but I am not a libertarian in that sense. But again, I felt that you should hear libertarian philosophy, the pure thing. You did this morning. First-time caller line, you're on the air. Hello.
 
 [02:50:35] Art Bell:  
-West of the Rockies, you're on the air. Hello, hello, yes, sir. Turn your radio off.
+West of the Rockies, you're on the air. Hello.
+
+[02:50:40] Caller 21 (Bud):  
+Hello?
+
+[02:50:41] Art Bell:  
+Yes, sir. Turn your radio off.
 
 [02:50:43] Caller 21 (Bud):  
 This, is this Art?
@@ -1945,7 +1963,13 @@ Yeah, fantastic. I not only found it very, very intriguing, but really comical a
 Well, I meant it to be.
 
 [02:51:02] Caller 21 (Bud):  
-Without, you know, blowing the whistle on the book for other people, the drip, drip, drip story when you're in the hotel. I really got a big kick out of that. Yes, yes, that was fantastic.
+Without, you know, blowing the whistle on the book for other people, the drip, drip, drip story when you're in the hotel. I really got a big kick out of that.
+
+[02:51:11] Art Bell:  
+Yes, yes, yes.
+
+[02:51:12] Caller 21 (Bud):  
+That was fantastic.
 
 [02:51:13] Art Bell:  
 Well, of course, things like that are very funny when you look back at them, sir. But at the time they happen, it's not funny at all. Oh, you know,
@@ -1954,10 +1978,16 @@ Well, of course, things like that are very funny when you look back at them, sir
 I would have been. Oh, I'll tell you, I have no word for it.
 
 [02:51:29] Art Bell:  
-Well, there is a word for it. We can't. Yeah, you know, the FCC doesn't allow that.
+Well, there is a word for it. We can't use it.
+
+[02:51:31] Caller 21 (Bud):  
+Yeah, we can't say it on air.
+
+[02:51:32] Art Bell:  
+You know, the FCC doesn't allow that.
 
 [02:51:33] Caller 21 (Bud):  
-Can I ask you a question, though?
+Can I ask you a question, uh, Art?
 
 [02:51:34] Art Bell:  
 You may, if you will hold.
@@ -2263,7 +2293,13 @@ Good morning, Art. KEX, Portland. What a pleasure to get through.
 Yes, sir. Boy, I haven't heard your voice in a while.
 
 [03:04:03] Caller 25:  
-Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any event, it was a very fine show you had with him. My main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I could vote for President Bush again, I don't think I'd pull the handle for him. And I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
+Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's-
+
+[03:04:40] Art Bell:  
+Oh, yes.
+
+[03:04:40] Caller 25:  
+It's a form of idealism, and it's just not realistic. But in any event, it was a very fine show you had with him. My main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I could vote for President Bush again, I don't think I'd pull the handle for him. And I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
 
 [03:05:25] Art Bell:  
 I know, I feel the same.
@@ -2422,7 +2458,4 @@ Listen, the show is over. So call back tomorrow. Say good night, America.
 Good night, America, and God bless.
 
 [03:13:05] Art Bell:  
-And indeed, from the high desert, good night,
-
-[03:13:08] Art Bell:  
-America.
+And indeed, from the high desert, good night, America.

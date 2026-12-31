@@ -101,7 +101,7 @@ Well, we're kind of losing your cell connection a little bit.
 Oh, I'm sorry about that.
 
 [00:13:48] Art Bell:  
-Cell.
+Cell phone.
 
 [00:13:48] Caller 2 (Mike):  
 I'm in my RV.
@@ -1166,10 +1166,10 @@ Right. So if it went, all my functions went with it.
 Holy smokes!
 
 [00:55:21] Pamela Reynolds:  
-It's a very, very dangerous procedure, and Doctor Spetzler said that he only did this and as a last-ditch effort to save a life because-
+It's a very, very dangerous procedure, and Doctor Spetzler said that he only did this and as a last-ditch effort to save a life because the procedure-
 
 [00:55:30] Art Bell:  
-He tell you how many times he had performed this previously?
+Did he tell you how many times he had performed this previously?
 
 [00:55:33] Pamela Reynolds:  
 Not very many. I was pretty early in the list. This was back in 1991.
@@ -1298,7 +1298,7 @@ Right.
 I've had-
 
 [01:00:19] Pamela Reynolds:  
-He promised me that that would be a temporary situation. He promised me to get me back, and I believed him. I believed him. He believed. I believed.
+He promised me that that would be a temporary situation. He promised me he'd get me back, and I believed him. I believed him. He believed. I believed.
 
 [01:00:29] Art Bell:  
 But still, he didn't give you the downside risk. He didn't tell you anything at all about.
@@ -2581,6 +2581,9 @@ Oh, I meant to ask you.
 [01:53:08] Pamela Reynolds:  
 We're not talking about just a few minutes.
 
+[01:53:10] Art Bell:  
+That's right.
+
 [01:53:10] Pamela Reynolds:  
 We're talking about an hour.
 
@@ -3652,8 +3655,8 @@ Immediate.
 [02:38:42] Pamela Reynolds:  
 Mm-hmm. Pretty immediate that we would have some huge changes around that time. And now I'm I tell people, and it's the truth. I'm in a time warp. Time really doesn't have any meaning for me. So the mere fact that the number stayed with me to me is amazing.
 
-[02:39:01] Art Bell:  
-There, your caller.
+[02:39:03] Art Bell:  
+There you are, caller.
 
 [02:39:04] Caller 17 (Gary):  
 Do you have any?
@@ -3662,7 +3665,7 @@ Do you have any?
 Go ahead.
 
 [02:39:06] Caller 17 (Gary):  
-Do you have any idea what this might mean for us on the other side of this chain?
+Do you have any idea what this might mean for us on the other side of this change?
 
 [02:39:12] Pamela Reynolds:  
 It means what we make it mean. The future is an X variable. It's undefined in as much as it's going to be what we make it. We can say for a certainty that if we do this, this will happen. But I think the reason people like me are given understanding like this is so that we can prepare and make those changes. And on the upside, what I'm seeing in our government right now, and in the unity of our people right now, is uplifting, and it helps me sleep at night, and I really feel like we're on the right direction to surviving whatever comes at us. It might not be so in other countries, but as for America and our citizens, I think we are really getting it. We're coming together for the first time in a long time. We're standing together in all of our diversity and individuality. We're putting aside our differences, and we're standing together for the benefit of our people.
@@ -3695,7 +3698,13 @@ Hello, Art.
 Hello.
 
 [02:40:32] Caller 18:  
-Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them and then hang up and listen. That's okay. You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
+Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them and then hang up and listen. That's okay.
+
+[02:40:40] Pamela Reynolds:  
+Uh-huh.
+
+[02:40:41] Caller 18:  
+You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
 
 [02:40:49] Pamela Reynolds:  
 Yes.

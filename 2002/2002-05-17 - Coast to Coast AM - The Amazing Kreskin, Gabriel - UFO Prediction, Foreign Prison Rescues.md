@@ -482,7 +482,13 @@ Yes, but going out of the country gives one an immediate appreciation for it. I 
 Well, the most I would like to think that the most dramatic prediction I ever made. I've written a book, and I'm going to see to it that a copy gets to you. There's a story behind this book. And Newsweek, a writer for Newsweek, researched it and said that it is absolutely true that the galleys were printed before 2001. So anybody who doubts me, you can argue with the Newsweek writer, and he did extraordinary research. What I did, Art, is I thought to myself, the only body, the only one that has a right to foretell the future, the most right is a person in their own field. So I did something which became a literary nightmare. I went to 90 people and said, "I want you to write a chapter or some pages and reflect upon how your profession will change the next hundred years." The book is called "Kreskin's Future with the Stars." But Art, try to keep 90 people fulfilling an agenda of time. Oh my God! I mean-
 
 [00:39:28] Art Bell:  
-It's now in our time zone, just a little before eleven o'clock. Now you're doing an hour with me. Did you just come off doing a stage show?
+It's now in our time zone, just a little before eleven o'clock.
+
+[00:39:32] The Amazing Kreskin:  
+I don't know-
+
+[00:39:33] Art Bell:  
+Now you're doing an hour with me. Did you just come off doing a stage show?
 
 [00:39:36] The Amazing Kreskin:  
 Yeah, here at the Silverton, and I'm here to-
@@ -491,7 +497,7 @@ Yeah, here at the Silverton, and I'm here to-
 When did you come off stage?
 
 [00:39:40] The Amazing Kreskin:  
-Literally, literally an hour and a half ago.
+Literally, literally an hour and a half ago, Art.
 
 [00:39:42] Art Bell:  
 An hour and a half ago. All right. There's enough adrenaline cooking around in you right now to keep you going. It sounds like for another two or three hours, easy. So, how is it for you after you do a show? You're obviously you know the adrenaline gets high. We both know how it works, right?
@@ -1238,7 +1244,13 @@ You wouldn't.
 No. I think that that.
 
 [01:10:49] Art Bell:  
-But anybody in jail for hard drugs, or even you're dealing with coke, heroin, even using hard drugs, you wouldn't go get those people.
+But anybody in jail for hard drugs, or even-
+
+[01:10:52] Gabriel:  
+You're dealing with coke, heroin-
+
+[01:10:54] Art Bell:  
+Even using hard drugs, you wouldn't go get those people.
 
 [01:10:56] Gabriel:  
 No, no, because there's a reason why they're going overseas, doing that sort of thing, involving themselves in that in those substances. This isn't a college kid that went on a spring break trip over to Thailand or something like that, and then got ended up in a jail. This is somebody that is getting some sort of hard time.
@@ -1417,8 +1429,14 @@ It's like they just take a slice out of their life. Everything changes. They go 
 [01:16:50] Gabriel:  
 That's how it is with me.
 
-[01:16:53] Art Bell:  
-These kind of people hard to find, Gabriel. No. No.
+[01:16:51] Art Bell:  
+Huh. These kind of people hard to find, Gabriel?
+
+[01:16:56] Gabriel:  
+No.
+
+[01:16:57] Art Bell:  
+No.
 
 [01:16:57] Gabriel:  
 There's plenty of them.
@@ -2573,7 +2591,7 @@ I believe in life after death. I also believe in reincarnation.
 In reincarnation, really?
 
 [02:04:31] Gabriel:  
-No way that I could have built up all this stuff that I have in my mind and in my soul and in my spirit without having many lifetimes to build upon.
+There's no way that I could have built up all this stuff that I have in my mind and in my soul and in my spirit without having many lifetimes to build upon.
 
 [02:04:41] Art Bell:  
 There's got to be a big part of you that likes aspects of what you do, or you wouldn't do it. I mean, or it's either that, or you just do it for the money.
@@ -2630,7 +2648,7 @@ What is safe?
 Face-to-face contact, whether they know it you or not, that remains to be seen. You get a hold of them.
 
 [02:06:43] Art Bell:  
-You ever been? You ever been double-
+You ever been? You ever been double-crossed?
 
 [02:06:45] Gabriel:  
 Oh yeah, absolutely.
@@ -2638,7 +2656,7 @@ Oh yeah, absolutely.
 [02:06:48] Art Bell:  
 How so?
 
-[02:06:48] Gabriel:  
+[02:06:53] Gabriel:  
 You usually find it. You don't so much find it with the client because you do enough early recon to be able to figure out if they're genuine or not. Plus, you'd be surprised. The people that aren't genuine are the ones that don't want to give the money up front.
 
 [02:07:09] Art Bell:  
@@ -2861,7 +2879,7 @@ No, not all Saudis.
 Okay.
 
 [02:18:45] Gabriel:  
-Saudi people are a wonderful, warm people, and I know them personally. I have done high risk protection work for some families in Saudi Arabia, so I know the intimately the Saudi people, the leadership is a pain.
+Saudi people are a wonderful, warm people, and I know them personally. I have done high risk protection work for some families in Saudi Arabia, so I know the intimately the Saudi people. The leadership are a pain in the ass.
 
 [02:19:00] Art Bell:  
 All right, all right. The leadership is a pain in the ass. You know what? You're right about that. They are, and actually, the American people don't know a lot about it because they're not told. But the Saudi leadership more or less hates our guts. Now, on the surface, they you know they're selling us oil and they're doing business with us, but they really hate our guts. That's the truth, and the truth might hurt. But and I know Washington smooths it over. But the fact of the matter is, the Saudis don't much want us over there at all, and-
@@ -3311,16 +3329,31 @@ One of the, I think I'll just tell you this. One of the people who screened this
 Good morning, gentlemen.
 
 [02:36:42] Art Bell:  
-Good morning. Where are you, sir?
+Good morning.
+
+[02:36:42] Gabriel:  
+Morning, sir.
+
+[02:36:42] Art Bell:  
+Where are you, sir?
 
 [02:36:43] Caller 5:  
 I am smack up against Three Mile Island.
 
-[02:36:45] Art Bell:  
-Oh man, Three Mile Island.
+[02:36:45] Gabriel:  
+Oh man, I feel bad for you.
 
-[02:36:47] Gabriel:  
-Yes, that's the wrong place to be.
+[02:36:46] Art Bell:  
+Three Mile Island?
+
+[02:36:47] Caller 5:  
+Yes.
+
+[02:36:47] Art Bell:  
+Okay.
+
+[02:36:48] Gabriel:  
+That's the wrong place to be.
 
 [02:36:49] Caller 5:  
 Yeah, yeah, definitely is. I was curious. I was wondering if you have ever been approached by maybe a certain individual or organization to perhaps seek out an American politician.
@@ -3788,7 +3821,13 @@ Clarify your question, please.
 Okay. As far as like, my understanding is like the chief of their police is actually considered an official government, as like our governors are.
 
 [02:52:40] Art Bell:  
-All right. Well, I think where she's going here is yes, in many countries that is the case. It's also the case in Colombia and many South American countries. The police are a direct arm of political will. Absolutely, be one way to force them. So, hey, Gabriel, the show is coming to an end. I hope your career isn't, or maybe I should be hoping your career is, and that you get to go fishing, or you know, I mean, what are you? You're just gonna like go off into a cabin somewhere and play some really cool Miles Davis albums. Yeah, that's how you want to end it up, huh?
+All right. Well, I think where she's going here is yes, in many countries that is the case. It's also the case in Colombia and many South American countries. The police are a direct arm of political will. Absolutely, be one way to force them. So, hey, Gabriel, the show is coming to an end. I hope your career isn't, or maybe I should be hoping your career is, and that you get to go fishing, or you know, I mean, what are you? You're just gonna like go off into a cabin somewhere and-
+
+[02:53:14] Gabriel:  
+And play some really cool Miles Davis albums.
+
+[02:53:17] Art Bell:  
+Yeah, that's how you want to end it up, huh?
 
 [02:53:19] Gabriel:  
 Yeah, you got it, absolutely. Either that, or in some Chinese temple somewhere off in the distance.

@@ -641,7 +641,13 @@ Good morning. It's an interesting time we're in. Catherine Austin Fitts is my gu
 Well, all right, Catherine. I think we were talking about how many hours of TV for some reason that everybody was watching. About eight and a half. Somebody said. I think it may be a little less, but say it's eight and a half, eight hours, whatever.
 
 [01:20:47] Catherine Austin Fitts:  
-So let's just look at a county of 120,000 people, and let's say out of that there's a TV watching population of about 100,000. Some are too old or too young to really be watching TV, and let's just assume, Art, that we took one hour a day. We said we're not gonna watch. We're gonna watch TV one hour less a day, and we're gonna contribute that hour to sort of improving our skills and making our community much more economically productive. If you add that up, that's 20,000 full time staff year equivalents. The federal government, it's I think it's about 1,900 hours. It's a so that's 20,000. That's the equivalent of 20,000 people working full time who could be doing things that significantly improve the economic health and self-sufficiency of a local economy. Now imagine if we all just took one hour a day and shifted it to doing that.
+So let's just look at a county of 120,000 people, and let's say out of that there's a TV watching population of about 100,000.
+
+[01:20:56] Art Bell:  
+Mm-hmm.
+
+[01:20:56] Catherine Austin Fitts:  
+Some are too old or too young to really be watching TV, and let's just assume, Art, that we took one hour a day. We said we're not gonna watch. We're gonna watch TV one hour less a day, and we're gonna contribute that hour to sort of improving our skills and making our community much more economically productive. If you add that up, that's 20,000 full time staff year equivalents. The federal government, it's I think it's about 1,900 hours. It's a so that's 20,000. That's the equivalent of 20,000 people working full time who could be doing things that significantly improve the economic health and self-sufficiency of a local economy. Now imagine if we all just took one hour a day and shifted it to doing that.
 
 So that's important because if we, the most valuable economic asset we all have is our time, and if we spend our time in things which don't build our skills, our knowledge, our learning metabolism, our economic muscle, there is no solution, because in fact the way you build a great economy is one person at a time.
 
@@ -1308,7 +1314,13 @@ Well, my guess is the Canadian economy is much stronger than the American econom
 Common law right of offset?
 
 [02:29:53] Catherine Austin Fitts:  
-Common law right of offset. This is kind of one of my bugaboos because the common law right of offset was used was asserted by the Department of Justice in the litigation that I was involved in with the federal government. So it's something I've gotten deeply into. I'm not an attorney, but my guess is that the common law right of offset could be used in literally any circumstance where debt has been originated with material omissions in disclosure or what I would call fraudulent inducement. But of course, what you can do is ultimately what you can succeed in asserting with creditors, or what the courts will support. And we're at the beginning of that being battled out in the courts, if it ever is. I hope it is. But my guess is yes. Common law right of offset could be offset in many different situations where there has been significant fraud or criminal behavior in the creation of an obligation, whether debt or taxes.
+Common law right of offset. This is kind of one of my bugaboos because the common law right of offset was used was asserted by the Department of Justice in the litigation that I was involved in with the federal government. So it's something I've gotten deeply into. I'm not an attorney, but my guess is that the common law right of offset could be used in literally any circumstance where debt has been originated with material omissions in disclosure or what I would call fraudulent inducement.
+
+[02:30:28] Art Bell:  
+Mm.
+
+[02:30:29] Catherine Austin Fitts:  
+But of course, what you can do is ultimately what you can succeed in asserting with creditors, or what the courts will support. And we're at the beginning of that being battled out in the courts, if it ever is. I hope it is. But my guess is yes. Common law right of offset could be offset in many different situations where there has been significant fraud or criminal behavior in the creation of an obligation, whether debt or taxes.
 
 [02:31:00] Art Bell:  
 All right, Mark in Lima, Ohio. Your turn with Catherine. Good morning.
