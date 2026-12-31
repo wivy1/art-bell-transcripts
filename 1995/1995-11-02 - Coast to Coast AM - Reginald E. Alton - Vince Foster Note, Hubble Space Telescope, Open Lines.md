@@ -891,22 +891,25 @@ Um, yeah.
 Not at all. Not at all...
 
 [01:00:23] Art Bell:  
-Well, now it depends on what you're filing. If you're filing a very complicated filing where you're putting up a very directional AM signal, then, yes, it does get far more complicated. All your
+Well, now it depends on what you're filing. If you're filing a very complicated filing where you're putting up a very directional AM signal, then, yes, it does get far more complicated.
 
-[01:00:35] Caller 10:  
-Field strength readings and
+[01:00:34] Caller 10:  
+All your field strength readings and-
 
 [01:00:36] Art Bell:  
-Oh
-
-[01:00:36] Unknown Speaker 1:  
-Yeah,
+Oh yeah.
 
 [01:00:37] Caller 10:  
-Yeah, it gets
+Yeah, it gets real intense.
 
 [01:00:37] Art Bell:  
-Really intense. But trust me, sir, the forms for AM or FM are basically the same. Oh, they're very imposing.
+But, but, but trust me, sir, the forms for AM or FM are-
+
+[01:00:43] Caller 10:  
+Basically the same.
+
+[01:00:44] Art Bell:  
+Oh, they're very imposing.
 
 [01:00:48] Caller 10:  
 Yeah, I've seen several of them. I've seen some walked through the system.
@@ -1599,8 +1602,8 @@ Um-
 [01:42:08] Caller 16 (Mark):  
 We're moving so close to such a socialist society. It's pathetic.
 
-[01:42:14] Unknown Speaker 2:  
-Huh.
+[01:42:14] Art Bell:  
+Uh-huh.
 
 [01:42:15] Caller 16 (Mark):  
 I'm sick to death of this.
@@ -2284,9 +2287,15 @@ Well, now that's for a particular variety of wild mushroom that right at this mo
 The matsut... excuse me?
 
 [02:03:56] Caller 23:  
-Matsutake. It is mainly consumed by the Japanese, and I'm just so glad I got a hold of you to put this forum out there because a lot of people don't understand this. It's a multi-million-dollar business, and it's all virtually underground.
+Matsutake. It is mainly consumed by the Japanese, and I'm just so glad I got a hold of you to put this forum out there because a lot of people don't understand this. It's a multi-million-dollar
 
-[02:04:15] Unknown Speaker 3:  
+[02:04:12] Art Bell:  
+Absolutely.
+
+[02:04:13] Caller 23:  
+Business, and it's all virtually underground.
+
+[02:04:15] Art Bell:  
 Yep.
 
 [02:04:16] Caller 23:  
@@ -2307,11 +2316,8 @@ It's discouraging, and it's just... it doesn't need to be. But the federal gover
 [02:05:17] Art Bell:  
 Well, that might be a little unfair. I doubt that they would condone the shooting of anybody.
 
-[02:05:23] Unknown Speaker 4:  
-Absolutely,
-
-[02:05:24] Caller 23:  
-Do not condone any violence.
+[02:05:23] Caller 23:  
+Absolutely do not condone any violence.
 
 [02:05:26] Art Bell:  
 Right. I'm going to have to run, but the man is right. The mushroom business is big business and lately a very dangerous business indeed. Well, look. If you leave us at this hour, bon voyage. For the rest of you, we'll be right back.
