@@ -2283,24 +2283,27 @@ No, they haven't.
 Except technically.
 
 [01:56:46] Art Bell:  
-First-time caller line. You're on the air with Wayne Green. Hi.
+Wildcard line, you're on the air with Wayne Green. Hello.
 
-[01:56:49] Caller 4 (Joy):  
-Hi, Art.
-
-[01:56:51] Caller 5:  
+[01:56:51] Caller 4:  
 Hello.
 
 [01:56:51] Art Bell:  
 Hello.
 
-[01:56:52] Caller 5:  
-Hello. Finally. Yes. Leave it.
+[01:56:52] Caller 4:  
+Hello. Finally.
+
+[01:56:54] Art Bell:  
+Yes.
+
+[01:56:54] Caller 4:  
+Leave it.
 
 [01:56:55] Art Bell:  
-You're on there.
+You're on the air.
 
-[01:56:55] Caller 5:  
+[01:56:55] Caller 4:  
 I have a couple of comments. The second one has to do with electrons, but the first one, which has to do with your getting sick. Well, you see, Dave Hinkson, he was on a the guy that the show that comes on before you. He talked about your colloidal silver, but he liked to refer to it as water-soluble silver, but anyways, what happens? What happens when you got the water-soluble silver? Kills, suffocates all the viruses and bacteria. Therefore, when all these viruses and bacteria dying off, it raises the toxicity level of in your body.
 
 And you get sick. Well, I don't know if you got sick from the plane or from all the viruses dying off. The only way to tell that is for you to take try this stuff again, you know, and not go anywhere. But you know, just keep on doing with your regular business. Don't go on a trip.
@@ -2308,49 +2311,49 @@ And you get sick. Well, I don't know if you got sick from the plane or from all 
 [01:57:48] Art Bell:  
 Now, wait a wait a moment. Wait a moment. Viruses are viruses. That includes the flu and cold virus, various forms.
 
-[01:57:57] Caller 5:  
+[01:57:57] Caller 4:  
 Yeah.
 
 [01:57:57] Art Bell:  
 And either it did or did not protect me from it. In the case, in this case, the answer is not. So when I look now, now wait a minute. Now wait a minute. When I stay home, I don't get sick. When I fly, when I fly, I get sick.
 
-[01:58:14] Caller 5:  
+[01:58:14] Caller 4:  
 That may be. That
 
 [01:58:16] Art Bell:  
 Well, no, that is.
 
-[01:58:17] Caller 5:  
+[01:58:17] Caller 4:  
 You have to test it yourself, or
 
 [01:58:19] Art Bell:  
 Well, if if I'm not, but sir, if I'm not, sir, if I'm not getting sick now, staying home, and I start taking colloidal silver and I don't get sick, what the hell have I proven?
 
-[01:58:29] Caller 5:  
+[01:58:29] Caller 4:  
 All right, all right, think about it. Say you got a bunch of dead bodies floating in the river.
 
 [01:58:35] Art Bell:  
 I give up.
 
-[01:58:36] Caller 5:  
+[01:58:36] Caller 4:  
 Anybody drinks from that river, gonna get sick.
 
 [01:58:38] Art Bell:  
 Yeah, let's go on. Let's go on to your next question.
 
-[01:58:40] Caller 5:  
+[01:58:40] Caller 4:  
 All right, I have a comment about induct. You know, you realize the properties of a capacitor and inductor in parallel at resonance frequency. That back and forth motion that keeps that would theoretically keep on going forever,
 
 [01:58:55] Wayne Green:  
 right? As Tesla discovered.
 
-[01:58:57] Caller 5:  
+[01:58:57] Caller 4:  
 Right. Well, you see, it's because of the because of induct, because of the resistance in the coil, you have a power loss, and you have this gradual dampening effect. Therefore, it doesn't go forever. But that's where superconductors come in.
 
 [01:59:11] Art Bell:  
 Right.
 
-[01:59:11] Caller 5:  
+[01:59:11] Caller 4:  
 See, when you have a super, like, like they did make a room temperature superconductor, had to do with the fullerene, a buckyball, what they call it, C60 carbon-60. Added on the Nova picture, and what this, what these oil company scientists found out was that by adding a certain other element to it, you created a superconductor. Therefore, no resist. Therefore, you can create. Well, let me let me tell you. Ever insulating circuits.
 
 [01:59:41] Art Bell:  
@@ -2359,13 +2362,13 @@ Yeah.
 [01:59:42] Wayne Green:  
 Right.
 
-[01:59:42] Caller 5:  
+[01:59:42] Caller 4:  
 See, the properties of the fullerene was it had diamond like strength, but it had flexibility. Say like solder, so you can have this, so you can make a really large inductor, which can hold a lot of current, and therefore you can create a power supply that can have this long-lasting effect. Hook, make one of these little things, put one of these little things in your backyard, totally get off the power grid, and you know what? And if in order for you to transfer that electrical energy without having a loss of power, you don't hook wires directly to the coil. What you do is you have a-
 
 [02:00:20] Art Bell:  
 All right, sir, we're going to-
 
-[02:00:21] Caller 5:  
+[02:00:21] Caller 4:  
 Use the transformer action.
 
 [02:00:23] Art Bell:  
@@ -2615,21 +2618,33 @@ Oh, Wayne,
 I do not worship. But
 
 [02:11:44] Art Bell:  
-All right, I'm going to have Bob back on. I've got to do it. But Bob, Bob, call me or something. We'll get you on first-time caller line. You're on the air with Wayne Green. Hello, where? Hi. Where are you?
+All right, I'm going to have Bob back on. I've got to do it. But Bob,
 
-[02:11:56] Caller 4 (Joy):  
+[02:11:47] Wayne Green:  
+Right.
+
+[02:11:48] Art Bell:  
+Bob, call me or something. We'll get you on. First-time caller line, you're on the air with Wayne Green. Hello. Where are you, please?
+
+[02:11:54] Caller 5 (Joy):  
+Hi, Art.
+
+[02:11:55] Art Bell:  
+Hi. Where are you?
+
+[02:11:56] Caller 5 (Joy):  
 Enterprise, Oregon.
 
 [02:11:58] Art Bell:  
 Okay.
 
-[02:11:58] Caller 4 (Joy):  
+[02:11:58] Caller 5 (Joy):  
 My name is Joy. It's a great show, you guys. Your laughter is just wonderful. You two make a great team. I've got a couple things for you, Art. Congratulations on your book and-
 
 [02:12:08] Art Bell:  
 Thank you.
 
-[02:12:09] Caller 4 (Joy):  
+[02:12:09] Caller 5 (Joy):  
 I wish I could afford to buy it, but maybe someday. One day, I'll-
 
 [02:12:12] Wayne Green:  
@@ -2638,31 +2653,31 @@ Read my book and make money.
 [02:12:14] Art Bell:  
 Yeah,
 
-[02:12:15] Caller 4 (Joy):  
+[02:12:15] Caller 5 (Joy):  
 I would like to. Yeah, I'm in a town of 2,000 people, and I do senior and disabled client care, and that flux is really bad. So I got dropped down to $107 a month right now, but and I've also seen three UFO sightings. That's for you, Art, and Wayne. I am in the process. I'm going to have my teeth. I'm going to get false teeth, and I do have a lot of lead, so I know that's going to improve my health. But I've been diagnosed with chronic candida. Are you familiar with candida?
 
 [02:12:47] Wayne Green:  
 Yep, you bet.
 
-[02:12:48] Caller 4 (Joy):  
+[02:12:48] Caller 5 (Joy):  
 Okay.
 
 [02:12:49] Wayne Green:  
 There's a couple of things that- I am not a medical doctor.
 
-[02:12:54] Caller 4 (Joy):  
+[02:12:54] Caller 5 (Joy):  
 Right.
 
 [02:12:56] Wayne Green:  
 But you certainly want to read the book by Bruno Comby, Doctor Bruno Comby. Read that right away. Read the one on water.
 
-[02:13:03] Caller 4 (Joy):  
+[02:13:03] Caller 5 (Joy):  
 Wait, wait, wait, Bruno Comby.
 
 [02:13:04] Wayne Green:  
 Well, it's in my guide.
 
-[02:13:06] Caller 4 (Joy):  
+[02:13:06] Caller 5 (Joy):  
 Oh, okay. I'll send for that.
 
 [02:13:07] Wayne Green:  
@@ -2674,7 +2689,7 @@ See, prove my point.
 [02:13:27] Wayne Green:  
 And this is by Doctor Peter D'Adamo.
 
-[02:13:31] Caller 4 (Joy):  
+[02:13:31] Caller 5 (Joy):  
 Okay, is that the same one that talks about your blood type?
 
 [02:13:35] Wayne Green:  
