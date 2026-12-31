@@ -1121,7 +1121,7 @@ All right. Today we have fast computers getting faster by the minute. We've got 
 Right.
 
 [01:59:28] Art Bell:  
-Bad. Good. Bad.
+Bad? Good? Bad?
 
 [01:59:30] Michio Kaku:  
 Yeah. In fact, that's a very important question. I have a whole chapter in my book Visions addressing precisely that point. Because on one hand, it means that even illiterates will be able to communicate with computers because they'll simply talk to computers.
