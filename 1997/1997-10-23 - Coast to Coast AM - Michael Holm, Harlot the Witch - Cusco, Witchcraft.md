@@ -167,7 +167,7 @@ And if there is, so what about a Polynesian feel?
 Okay.
 
 [00:24:15] Michael Holm:  
-The Apurimac series, pretty logically, is describing or the try of a description of a personal description of old cultures, especially the Indian cultures. So coming from the Incas in Apurimac 1, going to the Mayas, the Aztecs in Apurimac 2, and now consequently being at the North American tribes with Apurimac 3. So, yes. My company Higher Octave they already were asking me. What about an Apurimac 4? Do you have any idea? To be honest, at the moment, I have no idea. But if we would come up with an Apurimac 3, which Indian tribe could we describe? That is my question. Then it would have a logic. If we have another idea, what to do musically with the Indians?
+The Apurimac series, pretty logically, is describing or the try of a description of a personal description of old cultures, especially the Indian cultures. So coming from the Incas in Apurimac 1, going to the Mayas, the Aztecs in Apurimac 2, and now consequently being at the North American tribes with Apurimac 3. So, yes. My company Higher Octave they already were asking me. What about an Apurimac 4? Do you have any idea? To be honest, at the moment, I have no idea. But if we would come up with an Apurimac 3, which Indian tribe could we describe? That is my question. Then it would have a logic if we have another idea what to do musically with the Indians.
 
 [00:25:16] Art Bell:  
 Well, he was suggesting perhaps Polynesia or the South Pacific.
