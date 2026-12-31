@@ -501,16 +501,13 @@ For a week.
 You're kidding.
 
 [00:57:18] Matthew Alper:  
-You pulled me down many thousands, and then I sank back into the muck.
-
-[00:57:23] Matthew Alper:  
-But it's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like 400,000 books. So if you're still in the top 50,000, it's not that bad actually.
+You pulled me down many thousands, and then I sank back into the muck. But it's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like 400,000 books. So if you're still in the top 50,000, it's not that bad actually.
 
 [00:57:34] Art Bell:  
-Oh no, that's right. And I mean, we'll probably take you right back up into the top hundred tonight. I would hope
+Oh no, that's right. And I mean, we'll probably take you right back up into the top hundred tonight, I would imagine.
 
-[00:57:40] Matthew Alper:  
-So.
+[00:57:39] Matthew Alper:  
+Let's hope so.
 
 [00:57:40] Art Bell:  
 Yeah, I would imagine. And so now your book is very much more generally available.
@@ -657,7 +654,10 @@ Our species.
 Our species. But you don't believe in a higher power.
 
 [01:06:22] Matthew Alper:  
-Well, what I'm suggesting is that we really have no verifiable evidence to believe in anything other than the fact that our brains are compelling us, and there is now hard evidence, which I will discuss as the show goes on, that there are parts of our brain, parts of our physiology, that do compel us to feel these sensations that we can we call we refer to as spiritual this sense of bliss of peace of tranquility often combined with complemented by another sensation we define as sort of a dissolution of our ego boundaries a sense of losing ourselves to a cosmic self
+Well, what I'm suggesting is that we really have no verifiable evidence to believe in anything other than the fact that our brains are compelling us, and there is now hard evidence, which I will discuss as the show goes on, that there are parts of our brain, parts of our physiology, that do compel us to feel these sensations that we can we call we refer to as spiritual this sense of bliss of peace of tranquility often combined with complemented by another sensation we define as sort of a dissolution of our ego boundaries a sense of losing ourselves to a cosmic self,
+
+[01:07:02] Art Bell:  
+Right.
 
 [01:07:02] Matthew Alper:  
 A sense of what we call cosmic or God consciousness.
@@ -1215,7 +1215,16 @@ No, I did this because this is what I found.
 You cite. Let's get back to the science part. You cite as one of the reasons that, as scientific proof, there exists God part of the brain, just the brain, not a God, but part of the brain that demands God be there. Temporal lobe epilepsy. How does that fit in?
 
 [01:31:49] Matthew Alper:  
-Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called "Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light, in others it was triggered by a sequence of certain musical notes or chords,
+Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called "Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light,
+
+[01:32:38] Art Bell:  
+Mm-hmm.
+
+[01:32:39] Matthew Alper:  
+In others it was triggered by a sequence of certain musical notes or chords,
+
+[01:32:44] Art Bell:  
+Mm-hmm.
 
 [01:32:44] Matthew Alper:  
 And in others it was triggered by religious icons or language. And he found that in these people, that when their brains were studied, that the neural activity was based in their temporal lobes. And not only was it religious language or icons that could trigger, that could affect an epileptic seizure in them, but furthermore, these were people who tended to be highly religious in general in their normal life, and during their seizure, came out of it, professing that they had had like a religious experience, that they felt a union with God during their seizure. And it was found that there was this neural activity in the temporal lobe, which seems to be the part of the brain from which our perceptions of some kind of higher being are located. This was this this study was further supported by research done by a doctor Michael Persinger, who created a- he's a neurophysiologist who created a helmet called a transcranial magnetic stimulator.
@@ -1248,10 +1257,28 @@ Well, I pulled back from like no, I was thinking to myself like, gee, should I e
 Right.
 
 [01:36:13] Matthew Alper:  
-Just should I embrace some religion? And and because that sensation felt warm, it felt warmer than the anxiety I was feeling at the time. And I thought, gee, you know, just any religion, I'll just pull something out of a hat. Let it be Zeus. But this feels good. This is like a drug, and it probably was endorphins flooding into me by giving in to that that particular escape mechanism that exists in all of our brains, and it's the foundation for what for the phenomena we call religious conversions. When under.
+Just should I embrace some religion? And and because that sensation felt warm, it felt warmer than the anxiety I was feeling at the time. And I thought, gee, you know, just any religion, I'll just pull something out of a hat. Let it be Zeus. But this feels good. This is like a drug, and it probably was endorphins flooding into me by giving in to that that particular escape mechanism that exists in all of our brains, and it's the foundation for what for the phenomena we call religious conversions. When under-
 
 [01:36:44] Art Bell:  
-So then, person were to really get crude, those people who are deeply religious and get a lot out of it are like junkies.
+So then, if a person were to really get crude,
+
+[01:36:47] Matthew Alper:  
+Mm.
+
+[01:36:47] Art Bell:  
+Those people who are deeply religious
+
+[01:36:49] Matthew Alper:  
+Mm.
+
+[01:36:49] Art Bell:  
+And get a lot out of it
+
+[01:36:52] Matthew Alper:  
+Mm-hmm.
+
+[01:36:52] Art Bell:  
+Are like junkies.
 
 [01:36:53] Matthew Alper:  
 They're totally junkies. Religion's the opiate of the masses. Sure, why let go?
@@ -1334,23 +1361,41 @@ Well...
 [01:46:57] Art Bell:  
 I interview a lot of scientists here on the air.
 
+[01:47:00] Matthew Alper:  
+Mm-hmm.
+
 [01:47:00] Art Bell:  
-And a lot of them, when I pin them down, and I do it all the time, I say, "Do you believe in in the God, the God of the Bible?" Long pause. "No." So a lot of men of hard science...
+And a lot of them, when I pin them down, and I do it all the time,
+
+[01:47:04] Matthew Alper:  
+Mm-hmm.
+
+[01:47:04] Art Bell:  
+I say, "Do you believe in in the God, the God of the Bible?" Long pause. "No." So a lot of men of hard science...
 
 [01:47:13] Matthew Alper:  
 But but if you but if you ask them, if you ask them if there's a creator and if they believe in a soul, a lot of them will. I think the majority of them will because they still possess a spiritual function. They might, because of their training and in logic, they might have, you know, abandoned the, you know, their conventional religions. But most of them will still tell you if you ask people if you want to get to the heart of someone's beliefs, even if they deny a god. Say, do you believe that your conscious experience, that your actions are just the stirrings of an organic machine that you have no control over, or do you believe in free will? Do you believe that there's a force in you that gives you the, you know, the right and ability to make choices? Most people will be very reluctant to forfeit their soul. To say, "Nope, I'm just a chance combination of atoms," you know, being thrust through the whirlwind of time. Consciousness is a hallucination that has no bearing on the infinite, eternal world, and I am not immortal.
 
 [01:48:19] Art Bell:  
-All right, let's try this out on you, just for the fun of it, Matthew. Here you are contemplating how your book's doing. After the show tonight, maybe.
+All right, let's try this out on you, just for the fun of it, Matthew. Here you are contemplating how your book's doing.
+
+[01:48:27] Matthew Alper:  
+Mm-hmm.
+
+[01:48:27] Art Bell:  
+After the show tonight, maybe.
+
+[01:48:29] Matthew Alper:  
+Mm-hmm.
 
 [01:48:29] Art Bell:  
 And there is an apparition that appears in your room.
 
 [01:48:33] Matthew Alper:  
-And
+Mm-hmm.
 
-[01:48:34] Art Bell:  
-The apparition has glowing.
+[01:48:33] Art Bell:  
+And the apparition has glowing-
 
 [01:48:36] Matthew Alper:  
 Is she naked?

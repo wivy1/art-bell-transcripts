@@ -230,7 +230,7 @@ D.C. Huh? Welcome.
 Well, thank you, thank you. I think we got as hot a weather here as you have out there in the desert.
 
 [00:23:09] Art Bell:  
-Well, I'll bet it's even hotter. What is your present temperature? As a matter of curiosity, it's what? Let's see, it's 10:00.
+Well, I'll bet it's even hotter. What is your present temperature? As a matter of curiosity, it's what? Let's see, it's ten, eleven-
 
 [00:23:17] Caller 5 (Ben):  
 It got up to about almost 73 degrees today.
@@ -755,7 +755,7 @@ Yeah. When I guess I don't even know where to begin here. I guess it would be ap
 Well, Art, I was very lucky. Most people don't. They go about their lives
 
 [00:44:54] Art Bell:  
-And they just die.
+And they just die suddenly.
 
 [00:44:56] Pamela Reynolds:  
 Exactly.
@@ -1979,7 +1979,13 @@ We can know?
 Absolutely, and that's why I totally support Barrow Institute Foundation because they are the cutting edge research foundation for the brain.
 
 [01:27:56] Art Bell:  
-Pun intended, I guess. Pam, I want to tell you about a quick experience I had because it seems to parallel something that happened to you. This is the only time it ever happened in my life. I, you know, for years I've interviewed people about out-of-body experiences and all the rest of it, and it was all very interesting, but nothing had ever happened to me. My wife and I had the opportunity; it was really cool to go to Paris on the Concorde. You know, it was one of those deals where we got to ride along as part of a sort of a radio station thing.
+Pun intended, I guess, huh? Cutting-
+
+[01:27:58] Pamela Reynolds:  
+Mm.
+
+[01:27:59] Art Bell:  
+Cutting. Pam, I want to tell you about a quick experience I had because it seems to parallel something that happened to you. This is the only time it ever happened in my life. I, you know, for years I've interviewed people about out-of-body experiences and all the rest of it, and it was all very interesting, but nothing had ever happened to me. My wife and I had the opportunity; it was really cool to go to Paris on the Concorde. You know, it was one of those deals where we got to ride along as part of a sort of a radio station thing.
 
 [01:28:31] Pamela Reynolds:  
 Very cool.
@@ -2222,7 +2228,13 @@ But in terms of fearing death, absolutely not. In fact, I've got another funny s
 You laughed at her.
 
 [01:37:51] Pamela Reynolds:  
-I laughed. I couldn't stop laughing. So that's the bad news.
+I laughed.
+
+[01:37:52] Art Bell:  
+Uh, I-
+
+[01:37:53] Pamela Reynolds:  
+And I couldn't stop laughing. I said, "So that's the bad news?"
 
 [01:37:56] Art Bell:  
 You know, others that I have interviewed, you know, you must know of Dannion Brinkley, for example.
@@ -2834,7 +2846,7 @@ I wonder if that would be, and I've wondered about this in recent days, whether 
 Well, I don't see a whole lot of difference there because we're in school here, and education is very, very important. And I believe that you have to have a certain level of education in order to move on.
 
 [02:02:36] Art Bell:  
-In school,
+In school here?
 
 [02:02:37] Pamela Reynolds:  
 Mm-hmm. This is school. It's just a great big huge university that was created for us to come train. So.
@@ -3131,10 +3143,22 @@ No, no. I never saw Jesus or God, but I can tell you, it's my personal belief th
 Were you ever told at all about what would be beyond where you were, or just that you could not go there?
 
 [02:16:59] Pamela Reynolds:  
-Just that I could not go there, and the message that I got was that I probably couldn't wrap my mind around what was over there, and so come back into the body.
+Just that I could not go there, and the message that I got was that I probably couldn't wrap my mind around what was over there.
+
+[02:17:09] Art Bell:  
+Oh, really?
+
+[02:17:09] Pamela Reynolds:  
+And so come back into the body.
+
+[02:17:12] Art Bell:  
+Huh.
+
+[02:17:12] Pamela Reynolds:  
+Mm-hmm.
 
 [02:17:13] Art Bell:  
-Mm-hmm.
+Huh. Did-
 
 [02:17:13] Pamela Reynolds:  
 I think that it's just so incredible. I couldn't get my mind around it.

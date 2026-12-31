@@ -652,8 +652,8 @@ Oh yeah, it was
 [00:36:16] Art Bell:  
 Dog dog teams, the whole thing.
 
-[00:36:18] Mike Rogers:  
-Four days’ worth of searching altogether.
+[00:36:17] Mike Rogers:  
+Right. Four days’ worth of searching altogether.
 
 [00:36:20] Art Bell:  
 How many men were involved in that?
@@ -707,10 +707,13 @@ Well, that's what I say. It's funny. The one brother took it that way. He believ
 Interesting.
 
 [00:39:55] Mike Rogers:  
-Yeah, and that was kind of the whole moat of the town there. That that summed up the entire reaction of the town. You had those that were almost completely supportive, and those that were just those who believed that we had murdered him, or the whole thing was a hoax, or something. But it was very divided that way, almost down the middle.
+Yeah, and that was kind of the whole mode of the town there. That that summed up the entire reaction of the town. You had those that were almost completely supportive, and those that were just those who believed that we had murdered him, or the whole thing was a hoax, or something. But it was very divided that way, almost down the middle.
 
-[00:40:15] Mike Rogers:  
-Well, that's what made for a real wild situation in the town there for several days. In fact, ever since, really.
+[00:40:16] Art Bell:  
+Was-
+
+[00:40:16] Mike Rogers:  
+And that's what made for a real wild situation in the town there for several days. In fact, ever since, really.
 
 [00:40:23] Art Bell:  
 Well, the fellow they called Allen Dalis, the bad apple, or the bad seed, or the drifter, was he as hot-headed as they depicted him to be in the movie?
@@ -728,7 +731,7 @@ Yeah.
 So then there was some reason that, you know, particularly since Travis, did you really have that that altercation with him?
 
 [00:40:46] Travis Walton:  
-Well, we nearly come to blows. Yeah, you know, that'd be kind of a situation that that cropped up with not just me, but some other guys on the crew. Mike actually got in a fistfight with him. And
+Well, we nearly come to blows. Yeah, you know, that'd be kind of a situation that that cropped up with not just me, but some other guys on the crew. Mike actually got in a fistfight with him. And, you know, he-
 
 [00:41:03] Art Bell:  
 So then, if you're so then if you're a cop, if you're a lieutenant or the sheriff or whoever, and you're getting told this story, you're going to figure this Allen Dalis character might have done in Travis.
@@ -848,7 +851,7 @@ No,
 No.
 
 [00:50:55] Travis Walton:  
-Well, he may have cut himself at work, but it had nothing to do with any bite that we had.
+Well, he may have cut himself at work, but it had nothing to do with any fight that we had.
 
 [00:50:59] Art Bell:  
 So that was movie stuff.
@@ -1060,10 +1063,16 @@ Maybe, maybe it was your last. It was the last hour before you were actually ret
 Well, the medical tests are kind of. I don't know. I need to look into this, perhaps. But they say that if you haven't eaten for five days, that you'll have certain chemicals in your urine that will, you know,
 
 [01:00:51] Art Bell:  
-It'll begin to show up in your urine. Yeah,
+It'll begin to show up in your urine. Yeah.
+
+[01:00:53] Travis Walton:  
+Yeah.
+
+[01:00:54] Art Bell:  
+No, I-
 
 [01:00:54] Travis Walton:  
-No, you know, I don't know. Is that true of an unconscious person? You know, I don't know.
+You know, I don't know. Is that true of an unconscious person? You know, I don't know.
 
 [01:01:00] Art Bell:  
 I would imagine so. In other words, the body's processes, conscious or unconscious, continue. And if you have not had nourishment in that time, then I would imagine that would be so. So you spent an hour of conscious time in that craft. Did they ever come back into that room?
@@ -1630,10 +1639,10 @@ I've had problems deciding which I would do. Actually, I probably wouldn't would
 Has it driven either one of you to begin to get into the whole UFO thing and investigate and do read, you know, get pick up books and read people and that sort of thing?
 
 [01:34:09] Mike Rogers:  
-Since the movie, I've gotten into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But. Would
+Since the movie, I've gotten into it where I didn't before, and I think Travis kind of the same way, reading more and understanding a little more about the entire subject. But that's something that occurred more or less as a result of the movie and an increased amount of interviews and whatnot. But-
 
 [01:34:31] Art Bell:  
-Would would both of you like for it to come to some conclusion? In other words, for some craft to come back and for you to then understand exactly what happened and what it means in a larger scheme of things?
+Would, would, would both of you like for it to come to some conclusion? In other words, for some craft to come back and for you to then understand exactly what happened and what it means in a larger scheme of things?
 
 [01:34:45] Travis Walton:  
 Yeah. In other words, we would like for the mystery to be solved. You know, by by somehow, some maybe not being the person that gets out there and solves it, but you know, it would be nice for it to be known. If it's going to remain a mystery, I'd just as soon get on with my life.
@@ -1929,10 +1938,10 @@ Well, everybody's had electrical shocks, yeah. It was kind of like that, was it?
 Yeah, but you know, it also felt like I'd been hit too. You know, I you ever been blindsided, you know, in football or been tackled where you're hit, your whole body is is is hit, you know, really hard from
 
 [01:53:09] Art Bell:  
-Yeah kaboom yeah,
+Yeah, kaboom.
 
 [01:53:10] Travis Walton:  
-And you know that was the feeling. But anyway, with the guys in the truck describe, which I didn't actually see because I lost consciousness.
+Yeah. And you know that was the feeling. But anyway, what the guys in the truck describe, which I didn't actually see because I lost consciousness.
 
 [01:53:19] Art Bell:  
 Okay, that's the end of your conscious memory there. So something hit you, Mike. You were in the truck along with the other four, right?
@@ -2420,10 +2429,10 @@ Because I felt like I was in pretty bad shape. I was struggling to catch my brea
 So you went down a hall.
 
 [02:24:15] Travis Walton:  
-Yeah, and you know this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them. May be getting me into something worse, and it was just kind of this panic. I was torn in many ways, you know. But I just kind of lost it there for a minute and took off run and I went even went past an open doorway I don't know what was in there, and oh
+Yeah, and you know this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them. May be getting me into something worse, and it was just kind of this panic. I was torn in many ways, you know. But I just kind of lost it there for a minute and took off run and I went even went past an open doorway I don't know what was in there, and-
 
 [02:24:51] Art Bell:  
-All right you two hold on right there we'll pick it up right at that point we're headed to the bottom of the hour my guests Mike Rogers Travis Walton their movie was Fire in the Sky but more to the point they've got a book and we'll tell you how to get it their book is called Fire in the Sky the Walton Experience it's almost 400 pages and it's very very well documented as this entire case is.
+Oh. All right, you two hold on right there we'll pick it up right at that point we're headed to the bottom of the hour my guests Mike Rogers Travis Walton their movie was Fire in the Sky but more to the point they've got a book and we'll tell you how to get it their book is called Fire in the Sky the Walton Experience it's almost 400 pages and it's very very well documented as this entire case is.
 
 [02:27:21] Art Bell:  
 Back to my guests Travis Walton, Mike Rogers. Before we resume the story, in the corridor of the ship or whatever it was, I would like you all to know a couple of things. One, there is a web page up for Travis and Mike, and the whole Fire in the Sky experience. Now I contacted my quick draw web page master, Keith Rowland, and he has put in a link. So guess what, folks? You can go to my web page and just jump over to the Fire in the Sky web page. I suggest you go take a look. It is incredible. So it's `www.artbell.com`. That's `www.artbell.com`, and you will see a link there to be able to jump right over to the Fire in the Sky web page. In addition, the book, a comprehensive book with a lot of new information, which we are yet to get to, by the way, new information on the whole Fire in the Sky business is now available nationwide in your favorite bookstore. How do they get it, Mike?

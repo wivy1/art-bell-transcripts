@@ -992,10 +992,10 @@ Go ahead, sir. Go ahead.
 Oh, I was saying that I don't really think that Bin Laden did this. I think that he's taken some of the glory, like you said, he's their PR man. But I kind of suspect that the real people behind it was Iraq, Iran, and Hamas, which is very, I think, a lot of people aren't looking at Hamas. And if you looked at his interview, the leader of Hamas, right after the attack, he said, "I think the United States should rethink the Palestinian question," and he had a very smug look on his face. Now there was an article in the Tucson Citizen on Saturday about Mohammed Atta had met with a very high-ranking Iraqi intelligence agent, and apparently left his last will and testament with this guy. But I'm wondering if anybody's looking at Hamas's connection. And then my second thing is that I think you know those suitcase nuclear bombs you were talking about, and these sleeper agencies coming from New York, I would look right around the Brighton Beach area and the Russian neighborhood there because there's a lot of Chechens there.
 
 [01:53:56] Christopher Ruddy:  
-Well, the Washington-
+Well, the Washington Times-
 
 [01:53:56] Caller 4:  
-Guys work with them. So what's your thought on that?
+And it's known that these guys work with them. So what's your thought on that?
 
 [01:53:59] Christopher Ruddy:  
 Well, about the nukes, you know, Bill Gertz, the Washington Times top reporter, there reported that Bin Laden's been having contacts with the Russian mafia, and that our intelligence picked up that he was trying to acquire either suitcase nukes or biochemical weapons from them. So that's ominous. I mean, it's not just a rumor; it's out there. It's been published. All right. I don't know. You know, I think the government's made a convincing case that there were a lot of links to Osama Bin Laden, but I agree with your second point, which was that other countries were involved or could have been involved.
@@ -1238,9 +1238,21 @@ It sure seems a shame to waste all that goodness, you know, on Rush when you cou
 Mm.
 
 [02:11:02] Caller 9 (Linda):  
-Because this is a guy who spends his life.
+Because this is a guy-
+
+[02:11:02] Art Bell:  
+Well, you know-
+
+[02:11:03] Caller 9 (Linda):  
+Who spends his life-
 
 [02:11:04] Art Bell:  
+Dear, I'm not-
+
+[02:11:04] Caller 9 (Linda):  
+Inciting hate.
+
+[02:11:05] Art Bell:  
 Look, I don't care whether you agree or disagree with Rush. It has really nothing to do with it. This has to do with an ongoing health problem. This kind of prayer, this kind of concentration, has been shown to work in cases of health problems.
 
 [02:11:23] Caller 9 (Linda):  
@@ -1667,7 +1679,13 @@ Yes, Kevin. Obviously in a truck.
 Yes, I am. Hey, I think it's a wonderful thing that you're doing for Mr. Limbaugh there. But along with that, can we get your listeners to take five minutes for you to fix your back? I mean, listening to you at night makes my whole night like fine wine and your wife. You can't beat it.
 
 [02:26:54] Art Bell:  
-That's very kind. But I would not. I don't think I'll do such a self-serving thing. And it's not quite the same as losing your hearing. It's true that when my back attacks, that's what I call it-a back attack. It disables me entirely. In other words, it cripples me. People don't quite understand. They say, "Well, why don't you go on the air with a bad back? You can go on the air with a bad back." No, you can't. You can't lie down. You can't sit down. You can't stand. People have had this happen to them. They understand what it is. People who have not have no idea. It simply cripples you. It turns you into a cripple. You can't do anything as a human being.
+That's very kind. But I would not. I don't think I'll do such a self-serving thing. And it's not quite the same as losing your hearing. It's true that when my back attacks, that's what I call it-a back attack. It disables me entirely. In other words, it cripples me. People don't quite understand. They say, "Well, why don't you go on the air with a bad back? You can go on the air with a bad back." No, you can't. You can't lie down.
+
+[02:27:16] Caller 17 (Kevin):  
+No.
+
+[02:27:16] Art Bell:  
+You can't sit down. You can't stand. People have had this happen to them. They understand what it is. People who have not have no idea. It simply cripples you. It turns you into a cripple. You can't do anything as a human being.
 
 [02:27:29] Caller 17 (Kevin):  
 Yeah, I know what you mean. But I'm asking your listeners to do it for all of us.

@@ -661,10 +661,10 @@ Yes.
 And there's just a lot of activity. The plasma craft, for example, comes back to Tepoztlán every time the Pleiades, you know, the star system of Pleiades, lines up in a certain way with the Earth. And we were there in October with a group and also with a TV show. And we were fortunate enough to actually film not the plasma craft, but we got a dog bone shaped, or cylinder shaped craft that we filmed actually by the volcano from a very far distance away.
 
 [00:33:46] Art Bell:  
-Where exactly?
+Where, where exactly?
 
 [00:33:47] Joyce Murphy:  
-At Metepec and Atlixco.
+At Metepec, Atlixco.
 
 [00:33:50] Art Bell:  
 Where is that?
@@ -1218,7 +1218,19 @@ Why so many UFOs?
 Yeah.
 
 [01:06:22] Joyce Murphy:  
-Well, there is a theory, and this is kind of interesting. And we have one person who actually tells us about this when we go down there with an interpreter. But the ancient pyramids that are in Mexico, you know, they're all over the place. I don't know really any here in the United States, so Mexico may be kind of unique, you know, in this respect. But they're actually joined, or they're sitting at intersections of ley lines. You know the earth energy grid.
+Well, there is a theory, and this is kind of interesting. And we have one person who actually tells us about this when we go down there with an interpreter. But the ancient pyramids that are in Mexico-
+
+[01:06:36] Art Bell:  
+Yes.
+
+[01:06:36] Joyce Murphy:  
+You know, they're all over the place.
+
+[01:06:38] Art Bell:  
+Oh yeah.
+
+[01:06:38] Joyce Murphy:  
+I don't know really any here in the United States, so Mexico may be kind of unique, you know, in this respect. But they're actually joined, or they're sitting at intersections of ley lines. You know the earth energy grid.
 
 [01:06:52] Art Bell:  
 Yes.
@@ -2103,13 +2115,7 @@ Okay.
 Only off and on. I just now started working nights, so.
 
 [01:48:41] Art Bell:  
-Oh, I see.
-
-[01:48:42] Caller 18 (Sam):  
-Okay.
-
-[01:48:42] Art Bell:  
-Well, go ahead.
+Oh, I see. Okay. Well, go ahead.
 
 [01:48:45] Caller 18 (Sam):  
 It occurred to me, and I know this might sound silly to some of your other listeners, but it occurred to me maybe you ought to check out the Revelation of John, the Revelation of the Bible.
@@ -2247,7 +2253,13 @@ Unbelievable.
 And you were talking about why the other networks and things don't pick this up and talk about these things. Well, I think most of us listen. I think that your programs with Major Ed Dames are some of the most dynamite things we could ever listen to, and they're pretty damn scary.
 
 [01:54:10] Art Bell:  
-Well, a lot of what we do here is scary, and it varies from the surreal to the real to science fiction. You know, I'll let the audience pick apart.
+Well, a lot of what we do here is scary.
+
+[01:54:12] Caller 20 (Blue Biker):  
+Yeah, but-
+
+[01:54:12] Art Bell:  
+And it varies from the surreal to the real to science fiction. You know, I'll let the audience pick apart.
 
 [01:54:19] Caller 20 (Blue Biker):  
 Well, sure, but when you think about that, if that has any grounds to it whatsoever, how come we haven't heard that from anywhere else? You know, we depend on you for that. But if there is any real meat to that, what Major Ed Dames comes up with, you would think that there would be someone else that would be latching on to it and going, "Hey, guess what?"
@@ -2567,10 +2579,16 @@ Okay, I've got reason to believe that the Mayans knew about DNA in their early h
 What demons?
 
 [02:08:49] Caller 26:  
-Well, a lot of people will see things that will scare them away from going into certain areas, like demons.
+Well, a lot of people will see things that will scare them away from going into certain areas.
+
+[02:08:57] Art Bell:  
+Like demons.
+
+[02:08:58] Caller 26:  
+Huh?
 
 [02:08:58] Art Bell:  
-Huh? That would do it.
+That would do it.
 
 [02:09:00] Caller 26:  
 Well, they're not really demons. It's just a scare tactic, so you don't.
@@ -3380,7 +3398,19 @@ You used to live there. All right.
 And I have a lot of friends and family in the military that know some things that have told me, hinted a few things. You know.
 
 [02:41:11] Art Bell:  
-Well, all we know is there was a UFO sighting or several near Wilmington. That I've got reports that a mid-'50s car fell out of the sky in Wilmington. Literally fell out of the sky. Is that what you know to be true?
+Well, all we know is there was a UFO sighting or several near Wilmington. That I've got reports that a mid-'50s car fell out of the sky-
+
+[02:41:22] Caller 37:  
+Yeah.
+
+[02:41:22] Art Bell:  
+In Wilmington. Literally fell out of the sky.
+
+[02:41:26] Caller 37:  
+Yeah.
+
+[02:41:26] Art Bell:  
+Is that what you know to be true?
 
 [02:41:30] Caller 37:  
 I don't know so much that it's true or not. I do know that there are cranes down on the docks where the car is supposed to be fell out. Also, I think I may have actually been on one of the ships. You know the one ship.
@@ -4289,7 +4319,13 @@ And some of the shop talk around there is quite interesting. That, you know, I h
 Yes.
 
 [03:17:52] Caller 49 (Horace):  
-Well, guess what, Art? They know about it.
+Well, guess what, Art?
+
+[03:17:55] Art Bell:  
+What?
+
+[03:17:55] Caller 49 (Horace):  
+They know about it.
 
 [03:17:56] Art Bell:  
 They do?

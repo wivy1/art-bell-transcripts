@@ -1300,7 +1300,13 @@ It's also going to make those five years
 It's a trade-off that I'm-
 
 [01:20:39] Bruce Friedrich:  
-Significantly less pleasant. Meat is laden with saturated fat and cholesterol. It has no fiber or carbohydrates at all.
+Significantly less pleasant. Meat is laden with saturated fat and cholesterol.
+
+[01:20:45] Art Bell:  
+Well, you-
+
+[01:20:45] Bruce Friedrich:  
+Meat has no fiber or carbohydrates at all.
 
 [01:20:47] Art Bell:  
 How can you prove to me that vegetarians don't die terrible twitching deaths just like meat eaters?
@@ -2269,19 +2275,37 @@ Right.
 They just.
 
 [02:12:03] Caller 8 (Andy):  
-We bought some ground chuck, and you know we got set up, and I was making hamburgers, and I said, "Well, I-" You know, turned on the gas grill, and he was like, 'God, that smells good.' And anyway, we talked him into eating one. He says, "Don't tell my old lady, please." Well, no, we won't. You know, my buddies are on five of us. He sat there and he ate three of them.
-
-[02:12:20] Art Bell:  
-Yeah.
-
-[02:12:20] Caller 8 (Andy):  
-Within-
+We bought some ground chuck, and you know we got set up, and I was making hamburgers, and I said, "Well, I-" You know, turned on the gas grill, and he was like, 'God, that smells good.' And anyway, we talked him into eating one. He says, "Don't tell my old lady, please." Well, no, we won't. You know, my buddies are on five of us. He sat there, Art, and he ate three of them.
 
 [02:12:21] Art Bell:  
+Yeah, and-
+
+[02:12:21] Caller 8 (Andy):  
+Within-
+
+[02:12:22] Art Bell:  
 His color came back, right?
 
-[02:12:23] Caller 8 (Andy):  
-And within 20 minutes, his whole complexion changed, and it's like the blood was flowing again. And then within 45 minutes, once these proteins were hitting his bloodstream,
+[02:12:22] Caller 8 (Andy):  
+And within 20 minutes-
+
+[02:12:24] Art Bell:  
+And he was-
+
+[02:12:24] Caller 8 (Andy):  
+Within 20 minutes, his whole complexion changed.
+
+[02:12:27] Art Bell:  
+You hear that, Bruce?
+
+[02:12:27] Caller 8 (Andy):  
+And it's like the blood was flowing again. And then-
+
+[02:12:30] Art Bell:  
+Yep.
+
+[02:12:30] Caller 8 (Andy):  
+Within 45 minutes, once these proteins were hitting his bloodstream,
 
 [02:12:33] Art Bell:  
 Yes, sir.
@@ -2674,7 +2698,7 @@ We have been attempting to engage them in constructive discussion.
 I know, but you've already
 
 [02:29:58] Bruce Friedrich:  
-Over two years.
+And for over two years.
 
 [02:29:59] Art Bell:  
 But Bruce, you've already told me that at least they're talking to you, and what about all of these other people who would slam the door in your face and probably kick you in the shins if they could?
@@ -2938,13 +2962,13 @@ Larry, I would encourage people to check the labels because the reality is, calo
 And 10% fat by weight, fat has a calorie content of nine calories per gram of fat, whereas protein and carbohydrate are four calories per gram. And so if you got 10% of your weight is in fat, then the most you can have is 21% of your calories coming from fat.
 
 [02:44:04] Bruce Friedrich:  
-I would encourage
+I would encourage people to read the labels.
 
 [02:44:05] Caller 11 (Larry):  
 If you're going to lay out these numbers, you ought to do the math first.
 
 [02:44:08] Bruce Friedrich:  
-I would encourage people. Well, you're the one who's talking about the leanest cuts of meat being 10% fat, which I think is not possible.
+I would encourage people to- Well, you're the one who's talking about the leanest cuts of meat being 10% fat, which I think is not possible.
 
 [02:44:14] Caller 11 (Larry):  
 I didn't say the leanest cut. I said that the extra lean is 10% fat, and you can get meat that has all the fat trimmed off of it and has virtually no marbling in the meat whatsoever, which is what has become very popular today because of the Limousin cattle that they're raising out there that don't put on a lot of fat the way the Herefords do and the Angus do. Now, as far as

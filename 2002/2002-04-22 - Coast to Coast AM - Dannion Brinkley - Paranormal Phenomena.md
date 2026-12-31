@@ -759,7 +759,13 @@ It was a little confusing, Art. Don't, in those early minutes, don't let anybody
 Yep.
 
 [00:43:01] Dannion Brinkley:  
-And I'm a reality based art. You know, I'm not light. You know, this stuff is real, and I'm trying to grip. And you're talking about an hour, sure. You talk about 28 minutes of an existence, but over a course of like months, having to lie in that bed and wet my pants and not be able to walk, to have to think about this. When I came back, Art, I mean, I'm a run head, but when I came back, think about still 1975, still Aiken, South Carolina, still Raymond's book's not out, still never heard of it, but most real thing that's ever happened me all the way up to from combat, the most real thing that had ever happened to me in my life was this event.
+And I'm reality-based, Art. You know, I'm not light. You know, this stuff is real, and I'm trying to grip it. And you're talking about an hour and-
+
+[00:43:08] Art Bell:  
+Sure.
+
+[00:43:09] Dannion Brinkley:  
+You talk about 28 minutes of an existence, but over a course of like months, having to lie in that bed and wet my pants and not be able to walk, to have to think about this. When I came back, Art, I mean, I'm a run head, but when I came back, think about still 1975, still Aiken, South Carolina, still Raymond's book's not out, still never heard of it, but most real thing that's ever happened me all the way up to from combat, the most real thing that had ever happened to me in my life was this event.
 
 [00:43:38] Art Bell:  
 All right.
@@ -1089,10 +1095,10 @@ All right. Now this was the place that I. This is me as honest as I know how to 
 But we can't picture love.
 
 [01:12:49] Dannion Brinkley:  
-We but
+We- but you can't.
 
 [01:12:50] Art Bell:  
-You can't. I mean, we understand the emotion love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms?
+I mean, we understand the emotion love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms?
 
 [01:13:04] Dannion Brinkley:  
 Yeah, when you see your baby walk for the first step,
@@ -1704,13 +1710,13 @@ So, if I had made it up in 1992, it would still be the most wondrous stuff in th
 For all of those that are sitting out there saying, "Oh, come on, it's in the book." Sorry, go ahead, Dan.
 
 [01:42:19] Dannion Brinkley:  
-Next 25 years.
+Next 25 years of it, you know-
 
 [01:42:20] Art Bell:  
-Chernobyl
+Chernobyl and, uh-
 
 [01:42:23] Dannion Brinkley:  
-And. And listen, what I did is what I'm doing is `dannion.com`, the thing that when people come on your website that goes to mine.
+And listen, what I did is what I'm doing is `dannion.com`, the thing that when people come on your website that goes to mine.
 
 [01:42:30] Art Bell:  
 Right.
@@ -3103,10 +3109,19 @@ It's in as Art unfolds forbidden archaeology, the kind of stuff that Art and I a
 Yeah,
 
 [03:11:18] Dannion Brinkley:  
-And they've discovered it already. It's been discovered. It's when it's like that. Wait 48 hours before you talk about a UFO.
+And they've discovered it already. It's been discovered.
+
+[03:11:22] Caller 18 (Cayman):  
+Mm-hmm.
+
+[03:11:23] Dannion Brinkley:  
+It's when- it's like that. Wait 48 hours before you talk about a UFO.
 
 [03:11:27] Dannion Brinkley:  
 It's in one of those kind of modes. But nonetheless, and I listen to Art about a lot of this. I ease it out a little at a time. That's what `dannion.com` is about.
+
+[03:11:36] Caller 18 (Cayman):  
+Uh-huh.
 
 [03:11:36] Dannion Brinkley:  
 And you know something I wanted to mention about Canada, Art, and I'm trying not to make a prediction, but the destiny of what's going to happen in America in the next eight years is being decided in Quebec City today.
@@ -3234,16 +3249,16 @@ And that's I I don't know if that's the same thing that you saw, but that's what
 So it was my auric energy field being enhanced for the things that I needed or the things that I had earned.
 
 [03:15:28] Caller 19 (Eric):  
-Yeah, yeah, that's what I was seeing because you mentioned the whites and the reds. I saw the white on top and the reds around.
+Yeah, yeah, that's what I was seeing because you mentioned the whites and the reds. I saw the white on top and the reds surrounding it.
 
-[03:15:34] Dannion Brinkley:  
-Violet, the
+[03:15:33] Dannion Brinkley:  
+And the violet, violet.
 
 [03:15:34] Caller 19 (Eric):  
-Violet,
+Yes.
 
-[03:15:35] Dannion Brinkley:  
-And that crimson, and then there was a white, and then a gold, like a little bluish, and then gold.
+[03:15:34] Dannion Brinkley:  
+The violet and that crimson, and then there was a white, and then a gold, like a little bluish, and then gold.
 
 [03:15:42] Caller 19 (Eric):  
 Yeah.
@@ -3605,14 +3620,17 @@ Yeah,
 [03:38:21] Dannion Brinkley:  
 So I couldn't interpret a lot of them. I can see things that I did that I could change now as I interpret it 25 years later. But I will stick with the 15% that I missed. I missed a date.
 
-[03:38:32] Dannion Brinkley:  
-Hey,
-
 [03:38:32] Caller 23:  
-Yeah,
+Hey. Yeah-
 
-[03:38:32] Dannion Brinkley:  
-Like when I was talking about the Syrians and the Chinese. Right. Well, they built the AWACS airplane and they're developing a what's called an 802C surface-to-air missile, which is probably as deadly as the finest you know launchable weapons or conventional close-range weapons, battle theater weapons. They got the best of it, and they were using the technology from the Israelis. It was reported.
+[03:38:33] Dannion Brinkley:  
+Like when I was talking about the Syrians and the Chinese.
+
+[03:38:37] Caller 23:  
+Right.
+
+[03:38:37] Dannion Brinkley:  
+Well, they built the AWACS airplane and they're developing a what's called an 802C surface-to-air missile, which is probably as deadly as the finest you know launchable weapons or conventional close-range weapons, battle theater weapons. They got the best of it, and they were using the technology from the Israelis. It was reported.
 
 [03:39:01] Caller 23:  
 Well, I'll tell you what about that 15%. I'll tell you what. What you're seeing now, what we're seeing before our eyes now. I think that 15%. You're going to have a 100% hit because it's just really when you look at it, it's all coming to fruition. So, do you see shortly ahead of us a real big bump before things get better? If you.
@@ -3786,10 +3804,13 @@ Good morning, Art. Good morning, Dannion.
 Hello, sir.
 
 [03:47:15] Caller 26 (Ed):  
-This is Ed, Nalla, Texas. I listen to you on WTAW 1620 AM out of Bryan College Station.
+This is Ed in Iola, Texas. I listen to you on WTAW 1620 AM out of Bryan College Station.
 
 [03:47:23] Art Bell:  
-Yes, sir. I'm a boy, Ed.
+Yes, sir.
+
+[03:47:24] Dannion Brinkley:  
+Attaboy, Ed.
 
 [03:47:25] Caller 26 (Ed):  
 Ah, I'm a paper man. I'm out here seven nights a week. I listen to this station every night, so I'm enjoying it tremendously over the last two years. Dannion, have you ever done any research on the Coumadin that you're taking?

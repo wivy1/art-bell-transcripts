@@ -92,7 +92,7 @@ Correct.
 Okay, so, but what good does that do you? You whistle. You're talking to somebody long distance, and you whistle, and it disconnects, and then you're disconnected.
 
 [00:24:50] John Draper:  
-Right. The idea of it is, after you're disconnected, it leaves you on a trunk, same kind of trunk that operators use.
+Right. But the beauty of it is, after you're disconnected, it leaves you on a trunk, same kind of trunk that operators use.
 
 [00:25:00] Art Bell:  
 A trunk.
@@ -1217,7 +1217,7 @@ Yeah, I wouldn't do it from home. I wouldn't do it from a place where it would b
 Yeah, but wouldn't you be afraid that if, like, you went to a friend's house, they would trace the number to there? And you know, I mean, the FBI walking in on you is a very unpleasant experience, and you tend to talk. So if they walked in on a friend of yours, just idle thinking here.
 
 [00:58:51] John Draper:  
-Well, that's what happened. They did talk, and that's why I got to type it.
+Well, that's what happened. They did talk, and that's why I got indicted.
 
 [00:58:55] Art Bell:  
 I see. So somebody, you don't have to give me a name, but somebody gave you up, or several people gave you up.
@@ -1226,16 +1226,16 @@ I see. So somebody, you don't have to give me a name, but somebody gave you up, 
 Yeah, might say that.
 
 [00:59:05] Art Bell:  
-It just did. First
+You just did.
 
 [00:59:06] John Draper:  
-Football guy.
+I was the fall guy.
 
 [00:59:07] Art Bell:  
-Yeah. So you were living in the Bay Area, right, Samson?
+Yeah. So you were living in the Bay Area, right? San Fran?
 
 [00:59:11] John Draper:  
-Yeah, down in the Milpitas area, actually.
+Yeah, down in the Los Gatos area, actually.
 
 [00:59:14] Art Bell:  
 Uh huh. And so they finally, I guess, got a warrant for your grand jury indictment or what?
@@ -1460,7 +1460,7 @@ No, I thought about it, and I thought about what I would do if I were contacted,
 Evil. Yeah, I suppose from their point of view, you were evil.
 
 [01:05:52] John Draper:  
-And so they, it was like I assumed that they probably contact me because they're like asking the fox to guard the henhouse.
+And so they, it was like I assumed that they probably contact me because it was like asking the fox to guard the henhouse.
 
 [01:06:02] Art Bell:  
 Well, yeah, but that is what a lot of companies like that do. I mean, these days, the best of the computer hackers-a subject yet to be covered, really-are frequently hired by companies to protect them from their brother.
@@ -3490,7 +3490,13 @@ It does, you know, and it's all on overseas. You know, mostly overseas calls. An
 Wow.
 
 [02:06:50] Caller 16 (Linda):  
-And they do that all the time. That's, you know.
+And they do that all the time.
+
+[02:06:50] John Draper:  
+Yeah.
+
+[02:06:52] Caller 16 (Linda):  
+That's, you know.
 
 [02:06:53] John Draper:  
 Oh yeah.
@@ -3612,7 +3618,19 @@ Yeah, but then somebody was always monitoring, calling up and saying, "Well, if 
 Oh, no.
 
 [02:09:46] Caller 17:  
-And, well, well, I wanted to test it, so I called up AT&T and they gave me the New Jersey address, phone number in New Jersey. I talked to people in New Jersey, got carted around about five different names and people, and then they wound up sending me over to Dallas. I called up Dallas, another five people transferred me over, and then they said, "Well, write a letter to our personnel department and tell us what your service is that you can do, and if we're looking for something like that, we'll call you." And I said, "Yeah, they're going to say, let's find somebody who can crash our system, go through the file."
+And, well, well, I wanted to test it, so I called up AT&T and they gave me the New Jersey address, phone number in New Jersey. I talked to people in New Jersey, got carted around about five different names and people, and then they wound up sending me over to Dallas. I called up Dallas.
+
+[02:10:04] Art Bell:  
+Really?
+
+[02:10:04] Caller 17:  
+Another five people transferred me over, and then they said, "Well, write a letter to our personnel department and tell us what your service is that you can do, and if we're looking for something like that, we'll call you." And I said, "Yeah, they're going to say, let's find somebody who can crash our system."
+
+[02:10:23] Art Bell:  
+Yeah, well.
+
+[02:10:23] Caller 17:  
+"Go through the file."
 
 [02:10:24] Art Bell:  
 Actually, that's a very important service. Don't underrate that service. I would think they'd be very interested in it. Thank you. That's why I think they ought to give the Captain a job after all these years. Captain Crunch working for the phone company. I mean, it would even be a good PR thing.
@@ -3645,10 +3663,10 @@ You sound too young to have been doing that in the '70s.
 Well, thanks, but I'm 48.
 
 [02:11:00] Art Bell:  
-Oh. So
+Oh.
 
 [02:11:01] Caller 18:  
-I was doing that, and we heard rumors that he was actually moved the satellite, and we tried to duplicate that, and we were never able to do it. We didn't know if it was true or not.
+So I was doing that, and we heard rumors that he was actually moved the satellite, and we tried to duplicate that, and we were never able to do it. We didn't know if it was true or not.
 
 [02:11:13] Art Bell:  
 That who was moved satellite?
@@ -3657,7 +3675,19 @@ That who was moved satellite?
 That Captain Crunch moved a communication satellite.
 
 [02:11:19] Art Bell:  
-Oh, I'm afraid not. You didn't do that. They really would have hated that, Captain.
+Oh.
+
+[02:11:19] John Draper:  
+No, I'm afraid not.
+
+[02:11:21] Art Bell:  
+You didn't do that?
+
+[02:11:22] John Draper:  
+No.
+
+[02:11:22] Art Bell:  
+They really would have hated that, Captain.
 
 [02:11:24] John Draper:  
 Oh, I'm sure they would, and I would never have done that even if I knew how.
@@ -4283,7 +4313,7 @@ Yeah, young kid.
 Yeah.
 
 [02:30:53] Caller 24:  
-Anyhow, I-
+Anyhow, I call-
 
 [02:30:54] Art Bell:  
 You know what? I talked to Madman Marcum earlier today.

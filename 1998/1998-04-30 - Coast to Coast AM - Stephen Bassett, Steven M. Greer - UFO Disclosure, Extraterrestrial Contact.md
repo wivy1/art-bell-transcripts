@@ -1004,7 +1004,7 @@ But we need to do a level one disclosure with those witnesses who are fed up eno
 So, really, you could only do it if they made an internal decision to allow you to do it.
 
 [01:56:58] Steven M. Greer:  
-I think that internal decision is well has actually been
+I think that internal decision is, well, has actually been made.
 
 [01:57:02] Art Bell:  
 Been made already, huh?
@@ -1112,7 +1112,7 @@ Well, I'm gonna I'm gonna tell you. Let's let's go ahead.
 Is true. I mean, if it is true, then signing petitions till the cows come home, marching up and down in front of JPL, all of that just simply is going nowhere fast. I'm sorry, but that's what I believe. I know it's a cynical view, but it's very.
 
 [02:12:38] Stephen Bassett:  
-In the early days of the anti-war movement, they were told the same thing: that they were wasting their time, that they could never change the government's policy on that, that they were just a bunch of hippies. And
+In the early days of the anti-war movement, they were told the same thing: that they were wasting their time, that they could never change the government's policy on that, that they were just a bunch of hippies and kids.
 
 [02:12:48] Art Bell:  
 Oh, I'm not. I'm not saying it can't change. I'm just saying that I think Dr. Greer's approach is more likely to achieve the change than continued pressure on the government or whatever it is we have in mind to do.
@@ -1307,13 +1307,19 @@ So,
 Stephen,
 
 [02:28:55] Stephen Bassett:  
-I understand that, but there's more here than just the fact that it's common doesn't mean that it's right, and it doesn't mean
+I understand that, but there's more here than just the fact that it's common doesn't mean that it's right, and it doesn't mean you don't respond to it.
 
 [02:29:01] Art Bell:  
-I'm not saying it's right. I'm just saying it's common. I these these articles are written about me all
+I'm not saying it's right. I'm just saying it's common.
+
+[02:29:04] Stephen Bassett:  
+No problem. It is common.
+
+[02:29:04] Art Bell:  
+I have these- These articles are written about me all the time. If-
 
 [02:29:07] Stephen Bassett:  
-What is less common are is that UFO people fighting back and making and taking on the attacker, taking them on and trying to point out what's wrong here and standing up for themselves.
+What is less common, Art, is that UFO people fighting back and making and taking on the attacker, taking them on and trying to point out what's wrong here and standing up for themselves.
 
 [02:29:17] Art Bell:  
 All right, here, here, here, and I provided the forum for Mr. Dilettoso to fight back.
@@ -1958,19 +1964,31 @@ He could have done that, but he didn't. Instead,
 Jim did not handle it well, and he made mistakes. But that's during the debate.
 
 [02:59:34] Caller 5 (Galana):  
-During the debate, Korff handles himself, and that's just the way it is. When Kal Korff brought up the fact that he had lied, Jim Dilettoso did not even immediately then come out and say, "Yes, I lied." He hemmed and hawed. He waited. I think a break went by. You advertised the snappy. Finally.
+During the debate, Korff handles himself, and that's just the way it is. When Kal Korff brought up the fact that he had lied, Jim Dilettoso did not even immediately then come out and say, "Yes, I lied." He hemmed and hawed. He waited. I think a break went by. You advertised the snappy.
 
 [02:59:52] Art Bell:  
 Yep.
 
+[02:59:52] Caller 5 (Galana):  
+Finally.
+
+[02:59:53] Art Bell:  
+Yep. Yep.
+
 [02:59:53] Stephen Bassett:  
-Okay, so we've established that Jim lied about his credentials back when he dated the U.S. ambassador.
+Okay, so we've established
 
-[02:59:58] Caller 5 (Galana):  
-That's a big lie.
+[02:59:54] Caller 5 (Galana):  
+I mean, it-
 
-[02:59:58] Art Bell:  
-That's not a bad date. Well, there was more. There was more than that established. You'll recall Jim also was pushed into a corner and finally admitted that he also falsified documents.
+[02:59:55] Stephen Bassett:  
+that Jim lied about his credentials back when he dated the U.S. ambassador.
+
+[02:59:57] Caller 5 (Galana):  
+That's a big lie! That's not a bad day. That's a big fat lie!
+
+[02:59:59] Art Bell:  
+Well, there was more. There was more than that established. You'll recall Jim also was pushed into a corner and finally admitted that he also falsified documents.
 
 [03:00:10] Caller 5 (Galana):  
 Yes, and then Kal Korff came up with the documents.
@@ -2069,7 +2087,7 @@ Well, hold your breath.
 Anyway, my question is, could this constant rehash the several months of the same old documentaries an effort, a carefully orchestrated effort to desensitize the public to a real, bona fide UFO documentary proving that they're here. You know, so the real thing will be blown off as another hackneyed, jumbled up mess.
 
 [03:04:49] Stephen Bassett:  
-You have stumbled on another angle that I hadn't thought about. There's always another one. This is such a wonderful house of glass. It's a great question. I'll be honest with you. I have made a considerable effort to try to get a meeting with John Hendricks, the chairman of the board of Discovery Communications. This is a major, major network. A lot of people don't realize how well they're doing, how much money they're making, but they're doing very well. They've got two or three or four channels in test on satellite. They just started another one called Animal Planet. So the cable is going to have Discovery Communications going to be one of the major cable.
+You have stumbled on another angle that I hadn't thought about. There's always another one. This is such a wonderful house of glass. It's a great question. I'll be honest with you. I have made a considerable effort to try to get a meeting with John Hendricks, the chairman of the board of Discovery Communications. This is a major, major network. A lot of people don't realize how well they're doing, how much money they're making, but they're doing very well. They've got two or three or four channels in test on satellite. They just started another one called Animal Planet. So the cable is going to have Discovery Communications going to be one of the major cable powers.
 
 [03:05:26] Art Bell:  
 Yeah, they're good, Stephen, but they're not in the class of an ABC.

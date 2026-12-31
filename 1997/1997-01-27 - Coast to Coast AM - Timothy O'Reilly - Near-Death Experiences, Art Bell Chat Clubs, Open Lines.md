@@ -143,7 +143,19 @@ So even though you have a- do they say they have a physical sense as though they
 Yeah, they could see other people like other beings. Yeah, but I think the other beings are also like this the transparent. They're white, and they get this feeling they're filled with love, but they can actually see them. Like Catherine describes herself as free-floating, transparent, floating around. So yeah, they can see. They can see images. I don't know if it's not solid, it's transparent, but they can.
 
 [00:18:19] Art Bell:  
-So it's not as solid a world as we're- you and I are in right now. It's a different, no, ethereal sort of place.
+So it's not as solid a world as we're- you and I are in right now. It's a different-
+
+[00:18:25] Timothy O'Reilly:  
+No.
+
+[00:18:26] Art Bell:  
+Ethereal
+
+[00:18:26] Timothy O'Reilly:  
+Right.
+
+[00:18:27] Art Bell:  
+Sort of place.
 
 [00:18:28] Timothy O'Reilly:  
 Right, because there's no space, there's no time, there's no weight. So if you can imagine that type of environment.
@@ -476,7 +488,13 @@ That's been my view of it. Well, at any rate, it has been a pleasure having you 
 Thank you very much.
 
 [00:40:40] Art Bell:  
-And I hope a whole bunch of people call and get your videotape, particularly those who would need it, yeah, and maybe even people who don't, and just the curious.
+And I hope a whole bunch of people call and get your videotape, particularly those who would need it.
+
+[00:40:46] Timothy O'Reilly:  
+Yeah.
+
+[00:40:47] Art Bell:  
+And maybe even people who don't, and just the curious.
 
 [00:40:50] Timothy O'Reilly:  
 Oh yeah, definitely for the curious. Yeah.
@@ -1022,13 +1040,19 @@ I guess one that gets paid and runs around and sends people out little letters a
 I see.
 
 [01:33:30] Caller 7 (Bobby):  
-You know.
+You know, charge you.
 
 [01:33:30] Art Bell:  
 Somebody with a 900 number.
 
 [01:33:33] Caller 7 (Bobby):  
-Yeah. All right. But I have been having- I've done this all my life, and it's getting really intense now.
+Yeah.
+
+[01:33:36] Art Bell:  
+All right.
+
+[01:33:38] Caller 7 (Bobby):  
+But I have been having- I've done this all my life, and it's getting really intense now.
 
 [01:33:46] Art Bell:  
 What is?
@@ -1558,7 +1582,13 @@ And it's so fascinating. I finished the whole book, and oh, it. I don't know if 
 No, no, I have not read it, but I will tell you this: I'm going to Egypt. As a matter of fact, with a lot of you. I think there are, so you might know, presently about 560 people booked to go to Egypt with us. When I say "us," I mean there's going to be a lot of interesting people going along. My wife, of course, will be there. The Cranes will be there, Bob and Sue Crane. The president of my network will be there. There will be a whole bunch of interesting people there. And we're going to Egypt, and many other places, but we're going to Giza. The pyramid, the Sphinx. All my life, I have wanted to do that. I am really looking forward to it. And by the way, there is a waiting list. If you- we're going October 1st. If you want to get on the waiting list, you're welcome to. But we're full. Those getting on the waiting list early have a pretty good chance of getting in. But it is a waiting list. The number is 1-800-848-7120. That's 1-800-848-7120. And I recommend you get on the waiting list very early. And then inevitably, you know, some people will not be able to go. Something will happen, and there will be a slot available. They will fill those as they can. West of the Rockies, you're on the air. Hi.
 
 [02:01:35] Caller 14:  
-Hi, Art. Let's see. Tomorrow night on Strange Universe, they will be focusing on some of Jupiter's moons and about possible life. And they pointed out something. And yeah, I saw what's on Mr. Hoagland's web page, and it looks pretty interesting.
+Hi, Art. Let's see. Tomorrow night on Strange Universe, they will be focusing on some of Jupiter's moons and about possible life.
+
+[02:01:43] Art Bell:  
+Uh-huh.
+
+[02:01:43] Caller 14:  
+And they pointed out something. And yeah, I saw what's on Mr. Hoagland's web page, and it looks pretty interesting.
 
 [02:01:53] Art Bell:  
 All right, what do you see?
@@ -1606,7 +1636,7 @@ Yeah, I actually just dialed the number. Means I got through.
 Well, good. Where are you, sir?
 
 [02:10:12] Caller 15 (Ryan):  
-Is Ryan in Denver?
+This is Ryan in Denver.
 
 [02:10:13] Art Bell:  
 Yes, Ryan.
@@ -1921,7 +1951,31 @@ Boy, my fingers are tired from trying to dial in.
 Well, here you are.
 
 [02:29:31] Caller 20 (Tim):  
-Referencing the remote viewing that you were just talking about. Yes, a little bit ago. You're saying that if a body does travel out of its, or if a soul travels out of its body, you could be able to weigh it.
+Referencing the remote viewing that you were just talking about-
+
+[02:29:36] Art Bell:  
+Yes.
+
+[02:29:37] Caller 20 (Tim):  
+A little bit ago.
+
+[02:29:37] Art Bell:  
+Mm-hmm.
+
+[02:29:39] Caller 20 (Tim):  
+You're saying that if a body does travel out of its, or if a-
+
+[02:29:42] Art Bell:  
+Soul travels.
+
+[02:29:42] Caller 20 (Tim):  
+Soul travels out of its body,
+
+[02:29:45] Art Bell:  
+Yes.
+
+[02:29:45] Caller 20 (Tim):  
+You could be able to weigh it.
 
 [02:29:46] Art Bell:  
 Yes.
@@ -1936,16 +1990,34 @@ No.
 Whenever they're dying.
 
 [02:29:56] Art Bell:  
-No. No. If you read this medical study, which I hope you will, that it addresses that question.
+No. No. If you read this medical study, which I hope you will-
+
+[02:30:01] Caller 20 (Tim):  
+Mm-hmm.
+
+[02:30:02] Art Bell:  
+That it addresses that question.
 
 [02:30:04] Caller 20 (Tim):  
-Okay, I did look at the webpage. I didn't get to read all the way through before I got to work, so I guess I will need to read a little further into it.
+Okay, I did look at the webpage. I didn't get to read all the way through before I got to work, so I guess I will need to read a little further-
+
+[02:30:10] Art Bell:  
+Yes.
+
+[02:30:11] Caller 20 (Tim):  
+Into it.
 
 [02:30:11] Art Bell:  
 Exactly.
 
 [02:30:11] Caller 20 (Tim):  
-Okay. All right. I appreciate it.
+Okay.
+
+[02:30:13] Art Bell:  
+All right.
+
+[02:30:13] Caller 20 (Tim):  
+I appreciate it.
 
 [02:30:13] Art Bell:  
 Thank you very much. Yeah, you've got to read the article. You can't just peruse it, but it addresses the question of taking in and expiring air, and they very carefully measured all of that. No, read the article. Read the article. I'm telling you, get up to my website. Get my newsletter, whatever it takes to be able to read that article. West of the Rockies, you're on the air. Hi.
@@ -1966,7 +2038,19 @@ That's correct.
 I was told that this specific amount of weight is on a par or fairly equal to a mustard seed, which was-
 
 [02:31:11] Art Bell:  
-No. It's three-quarters of an ounce, sir. Three-quarters of an ounce. Yes, sir. When you read the article, it'll be apparent.
+No. It's three-quarters of an ounce, sir.
+
+[02:31:15] Caller 21 (Ken):  
+Three-quarters of an ounce.
+
+[02:31:17] Art Bell:  
+Yes, sir.
+
+[02:31:18] Caller 21 (Ken):  
+Hmm.
+
+[02:31:19] Art Bell:  
+When you read the article, it'll be apparent.
 
 [02:31:23] Caller 21 (Ken):  
 Okay. Thank you very much.

@@ -1868,10 +1868,10 @@ Oh.
 I was wondering, Gene, if any of your efforts on this project take you to Huntsville, Alabama.
 
 [02:54:14] Gene Meyers:  
-Yeah. As a matter of fact, the external tanks were designed at Huntsville. The Skylab station, I think, was primarily designed through Huntsville. The Huntsville Space Center is probably the one NASA center that would be most enthusiastic about this, but they're being kept on a kind of a short leash by NASA headquarters and by the Johnson Space Center. There's a lot of politics that are going on inside NASA, but the individual, a lot of the studies on how you would get these tanks to stay in orbit were actually done by the Huntsville, yeah, the space, right?
+Yeah. As a matter of fact, the external tanks were designed at Huntsville. The Skylab station, I think, was primarily designed through Huntsville. The Huntsville Space Center is probably the one NASA center that would be most enthusiastic about this, but they're being kept on a kind of a short leash by NASA headquarters and by the Johnson Space Center. There's a lot of politics that are going on inside NASA, but the individual, a lot of the studies on how you would get these tanks to stay in orbit were actually done by the Huntsville, you know, Space Center, Marshall Space Flight Center.
 
-[02:54:46] Caller 8:  
-Well, I'm a resident of Huntsville until recently, and one thing that I do know is that the Discovery Channel founder is a University of Alabama Huntsville graduate, and he lives in Huntsville. So, from the publicity point of view, if you make a trip to Huntsville, you might want to arrange a meeting with someone there.
+[02:54:47] Caller 8:  
+Right. Well, I'm a resident of Huntsville until recently, and one thing that I do know is that the Discovery Channel founder is a University of Alabama Huntsville graduate, and he lives in Huntsville. So, from the publicity point of view, if you make a trip to Huntsville, you might want to arrange a meeting with someone there.
 
 [02:55:06] Gene Meyers:  
 That's a very good point. Yeah, I think now that NASA is cutting back on all their funding and encouraging their centers to start looking at commercial ideas, I think there might be something there. But again, it's gonna the sponsorship is what's it's what's going to make the difference. The money that comes from the sponsorship, and that's going to be driven by the public interest.
@@ -2255,7 +2255,13 @@ Hello.
 Yes, you're on the air. Turn your radio off and go ahead.
 
 [03:16:25] Caller 17 (Diane):  
-Yeah, I was trying to reach for it at the same time you came on. I'm sorry. Yeah, my name is Diane, and I'm calling from Vandenberg. Matter of fact, very familiar with working in the missile business, and I'm like Art. Where do I sign up, and how soon? Boy, what a fantastic idea! I mean, that's just- it's an idea. I mean, it's a reality.
+Yeah, I was trying to reach for it at the same time you came on. I'm sorry. Yeah, my name is Diane, and I'm calling from Vandenberg. Matter of fact, very familiar with working in the missile business, and I'm like Art. Where do I sign up, and how soon?
+
+[03:16:42] Art Bell:  
+Oh yeah.
+
+[03:16:44] Caller 17 (Diane):  
+Boy, what a fantastic idea! I mean, that's just- it's not, not an idea. I mean, it's a reality.
 
 [03:16:52] Gene Meyers:  
 Yeah, it really is, and it's going to take just regular folks.

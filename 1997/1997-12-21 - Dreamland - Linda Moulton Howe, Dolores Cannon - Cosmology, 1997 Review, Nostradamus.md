@@ -77,7 +77,7 @@ Oh, I see.
 All right, exactly. But I'm glad that you brought it up. That is so important. The director of the U.S. National Institutes of Health, Harold Varmus, told a congressional committee after the first cloning announcement that despite negative reaction to the idea of cloning human beings, society might at some point decide that human cloning is acceptable for certain conditions, such as providing new organs for children for infertile companies, for infertile couples, and this week, new what you just mentioned, these new cloned sheep that were announced carry part of a human gene that will hopefully be able to provide medical treatment for certain disease complexes in the sheep's milk. So we have now moved into using the cloning of animals with certain human genes to try to provide us medicine.
 
 [00:11:06] Art Bell:  
-Well, we'll either get something good like that or plenty of the lambs.
+Well, we'll either get something good like that or Planet of the Lambs.
 
 [00:11:09] Linda Moulton Howe:  
 Well, I am going to opt for a positive evolution here, and we might be able to clone life now, but we still don't know exactly who our genetic forebears were. In 1997, scientists in Germany and the United States reported that DNA comparisons between preserved bone of a Neanderthal and modern humankind showed there is no relationship. So who or what is the immediate precursor to Cro-Magnon Homo sapiens sapien? That is still one of the great mysteries as we evolve into the 21st century. Revolution is everywhere, from medicine to technology. And one of the most amazing stories reported in the December issue of Discover was headlined, "Let There Be Matter." Einstein taught us that matter is just another form of energy. Now physicists have, for the first time, created bits of matter from beams of light.
@@ -467,7 +467,7 @@ And the time was coming when they were going to come true. He said it was an urg
 There are many in the audience who will not even understand what they're hearing when we talk of Nostradamus. He was, of course, a prophet, and he wrote his predictions in quatrains, which are somewhat difficult to read and understand, and they were intentionally done in that manner.
 
 [00:43:52] Dolores Cannon:  
-Yes, they're very convoluted, but I called him
+Yes, they're very convoluted, is what I call them.
 
 [00:43:55] Art Bell:  
 So that they would not attach him to a cross and burn him at the stake, which they were doing to people of that sort at that time.
@@ -1280,7 +1280,13 @@ I take it that in these books, that's 1-800-230-0312.
 But I prefer you use the first one because we're going to stay up most of the night.
 
 [01:26:54] Art Bell:  
-You sure are. It's the nine three five. Yes, if one wishes to know the specifics of what is ahead, and/or see the photograph, or so many other things, and these are big books. I've got only volume 3 here, and it is let me see about 321 pages.
+You sure are. If one-
+
+[01:26:56] Dolores Cannon:  
+It's the nine three five, yep.
+
+[01:26:58] Art Bell:  
+Yes, if one wishes to know the specifics of what is ahead, and/or see the photograph, or so many other things, and these are big books. I've got only volume 3 here, and it is let me see about 321 pages.
 
 [01:27:14] Dolores Cannon:  
 So they're close to between 300 and 400 pages. I will tell you in volume 2, I have maps about the shift of the world, what continents will be left. We have gone into every possibility and probability you can imagine.
@@ -1310,13 +1316,7 @@ Okay.
 Been listening to the show. It's interesting. Dolores has said several things I had never heard that Nostradamus has said before, like the president having come from Arkansas. I'd like to have some kind of reference. Is there a quatrain that you can point to that gives us that information?
 
 [01:28:19] Dolores Cannon:  
-Yes. Yeah. He didn't say he'd come from Arkansas. He said he was going to be a Democrat.
-
-[01:28:23] Art Bell:  
-That would be a Democrat.
-
-[01:28:25] Dolores Cannon:  
-I said he came from Arkansas. I was surprised, but the quatrain does say that he was going to have a Democratic president during the time of troubles. I don't have my book in front of me. I'll pull out the prophecy for you. But I'd have to be able to give you the number.
+Yes. Yeah. I didn't say he'd come from Arkansas. He said he was going to be a Democrat. Said there'd be a Democ- I said I said he came from Arkansas. I was surprised, but the quatrain does say that he was going to have a Democratic president during the time of troubles. I don't have my book in front of me. I'll pull out the prophecy for you. But I'd have to be able to give you the number.
 
 [01:28:41] Caller 6 (Harry):  
 Is there any quatrain you can give us that which would give us some new information? Democratic, you know, can mean two things. Any of our Democratic president, any of our presidents could be considered Democratic depending on how you take the word.
@@ -1328,10 +1328,10 @@ During the time of troubles, no, he specifically referred to the Democratic Part
 Well, so that we might understand terms, it is the Democrat Party. There certainly are Republicans who are part of the Democratic system. So,
 
 [01:29:08] Dolores Cannon:  
-Well, he said this was definite because he said your American government seems to be that whenever you have Democratic president who go to war, I mean, if you have a republic, you usually have recessions. So he said it would be a Democratic president during the time of troubles, and that this president would lead us into the war for economic reasons.
+Well, he said this was definite because he said your American government seems to be that whenever you have a Democratic president, you go to war. I mean, if you have a republic, you usually have recessions. So he said it would be a Democratic president during the time of troubles, and that this president would lead us into the war for economic reasons.
 
 [01:29:29] Art Bell:  
-All right. Well, I need to get into a fight about war.
+All right. Well, I hate to get into a fight about war.
 
 [01:29:32] Dolores Cannon:  
 I could give you the number, but I just don't have it right here.
@@ -1622,7 +1622,13 @@ Yes. Hello. I want to know, has Nostradamus ever said anything about the New Wor
 Well, yes, we touched on that earlier. The third Antichrist is now alive, and is in the Middle East, and is being protected by, I guess, the people that you could think of as those who would be behind the New World Order, or grab for power. Is that fair?
 
 [01:45:24] Dolores Cannon:  
-Yeah, well, like I said before, there were two groups, and he might be thinking of the one that Nostradamus has called the Cabal, and that is more or less in the Western part of the world. So you have two different groups.
+Yeah, well, like I said before, there were two groups, and he might be thinking of the one that Nostradamus has called the Cabal, and that is more or less in the Western part of the world.
+
+[01:45:33] Art Bell:  
+All right.
+
+[01:45:33] Dolores Cannon:  
+So you have two different groups.
 
 [01:45:34] Art Bell:  
 All right. Wildcard line, you're on the air with Dolores Cannon. Hi. Hello.
@@ -1652,10 +1658,16 @@ All right. Dolores, with all this prophecy and Art, you know, I listen to your s
 No, no, no. Nobody said we're not going to make it.
 
 [01:46:20] Dolores Cannon:  
-Yeah, that's a very negative way to look at it. We have to look on the bright side.
+No, yeah, that's a very negative way to look at it. We have to look on the bright side.
 
 [01:46:25] Art Bell:  
-There are going to be changes, so come. There's no doubt about that.
+There are going to be changes a-com-
+
+[01:46:27] Dolores Cannon:  
+No.
+
+[01:46:28] Art Bell:  
+There's no doubt about that.
 
 [01:46:29] Dolores Cannon:  
 That's what I tell people. Before the year 2000, there's going to be tremendous changes. But I believe mankind is a survivor. He will survive, and it doesn't mean this is the end of everything. There's been a lot of times in history when everybody thought it was the end of the world because of the events. But we're going to come out of this, and I hope we'll make it the least, you know, the worst possible scenarios, and come out of it, you know, hardly scratched at all.
@@ -1703,7 +1715,13 @@ the great new city? That one?
 Yeah, that one.
 
 [01:47:33] Caller 11 (Graham):  
-I'll tell you what. There isn't much time, Art said, but take a look at the biggest non-nuclear explosion in history that took place in Halifax Harbour when two ammunition ships collided, one being French, as a matter of fact, and it's right at 45 degrees, and the fire, the flame, explosion sprung up from the harbour, which it does say in the quatrain, but more importantly, Stefan Paulus says this part about the Normans to be proven. Yeah. Says it's confusing. But if you look at it, the history of our world, the North American continent, they believe was founded by the Vikings, who were the Norsemen called the Normans. Well, that's possibility.
+I'll tell you what. There isn't much time, Art said, but take a look at the biggest non-nuclear explosion in history that took place in Halifax Harbour when two ammunition ships collided, one being French, as a matter of fact, and it's right at 45 degrees, and the fire, the flame, explosion sprung up from the harbour, which it does say in the quatrain, but more importantly, Stefan Paulus says this part about the Normans to be proven.
+
+[01:47:59] Dolores Cannon:  
+Yeah.
+
+[01:48:00] Caller 11 (Graham):  
+He says it's confusing. But if you look at it, the history of our world, the North American continent, they believe was founded by the Vikings, who were the Norsemen called the Normans. Well, that's possibility.
 
 [01:48:10] Dolores Cannon:  
 That's what Nostradamus. No, Nostradamus is definitely referring to the French in that quatrain, and it has to do with the missile that will be fired at the United States, and the French will help to stop it or help once it has been fired. That's what it comes with a 45-degree angle in that quatrain. But as I said before, they have. He said there were many different other definitions. It doesn't just mean one. He was giving me the one I should know, but there were other definitions possible in all of the quatrains.

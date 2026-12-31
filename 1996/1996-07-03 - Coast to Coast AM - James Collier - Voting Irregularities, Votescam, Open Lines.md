@@ -1011,7 +1011,7 @@ I'm in Las Vegas.
 Yes, sir.
 
 [01:03:07] Caller 2:  
-Good evening, Art.
+Good evening, Art. Jim.
 
 [01:03:07] Art Bell:  
 Good evening.
@@ -1495,6 +1495,9 @@ Well, I don't know about that.
 
 [01:16:28] Caller 8:  
 You wrote the book, you're making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
+
+[01:16:43] Caller 8:  
+So-
 
 [01:16:43] James Collier:  
 I appreciate what you're saying, but you are India, Israel, and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I appreciate your godliness, sir, but they're not.
@@ -2677,7 +2680,7 @@ That's the answer. Go find out. I-
 Right.
 
 [01:54:45] Art Bell:  
-If nothing else comes of this but that, then we're on to something.
+If nothing else comes of this but that, then we're on to something here.
 
 [01:54:48] James Collier:  
 Well, you- Art, you and I have a rendezvous with destiny after these elections because I want everybody to call me at Victoria House Press in New York City with their video. I want millions. I want them to say, "We got it. We got proof around America."
@@ -3209,8 +3212,8 @@ Well, let's see-
 [02:26:43] Caller 29 (Raven):  
 And it was just a massive structure.
 
-[02:26:45] Art Bell:  
-You've got to know that.
+[02:26:44] Art Bell:  
+You see, you've got to know that.
 
 [02:26:45] Caller 29 (Raven):  
 And-

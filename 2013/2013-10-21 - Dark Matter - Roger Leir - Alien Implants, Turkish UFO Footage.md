@@ -165,7 +165,7 @@ Exactly, it becomes the property of not A&S Research. It becomes the property of
 Now, to be honest with you, it would depend on where it was. I mean, if it was an embarrassing spot, I probably wouldn't want my face shown.
 
 [00:34:41] Roger Leir:  
-There are people that don't want their face shown. There are people that want their voices disguised. We have done television shows of that nature, and there are people that don't want to be on TV or have anything mentioned that might give anybody a clue as to what they are. Now, they have they, you know, sometimes have occupational hazards because they're afraid that you know, even scientists pray to higher masters. They don't want to lose their income or be embarrassed or called a nutcase or whatever might happen. So they're just we don't we respect that and we don't use them. But we do keep the data, and the data is available to the world because I'm not doing this for myself. I'm not doing it for fun. I'm not making a buck. I'm broke as it could be, especially after going through this illness. But you know, through the help of some very kind people, including someone we both know, and I'm going to give him credit on the air, which is Robert Bigelow, was
+There are people that don't want their face shown. There are people that want their voices disguised. We have done television shows of that nature, and there are people that don't want to be on TV or have anything mentioned that might give anybody a clue as to what they are. Now, they have they, you know, sometimes have occupational hazards because they're afraid that you know, even scientists pray to higher masters. They don't want to lose their income or be embarrassed or called a nutcase or whatever might happen. So they're just we don't we respect that and we don't use them. But we do keep the data, and the data is available to the world because I'm not doing this for myself. I'm not doing it for fun. I'm not making a buck. I'm broke as it could be, especially after going through this illness. But you know, through the help of some very kind people, including someone we both know, and I'm going to give him credit on the air, which is Robert Bigelow, was a real-
 
 [00:35:51] Art Bell:  
 Hey Robert, yay Robert, yes, what a guy,
@@ -329,13 +329,13 @@ Oh my! Oh my! I'm looking at the video now. Oh my!
 I think I see them. I have a question right away, if you don't mind. My God, that's incredible! I'm running the video right now. That really is incredible. What is it, Dr. Leir, that lights up the craft or puts a light on the craft? Can you tell me? It kind of comes and goes.
 
 [00:54:11] Roger Leir:  
-Yeah, the craft is being lit from the outside. Now the camera is on a tripod, but there is a slight wind blowing, and the camera is focused on the front of the craft. But the craft does move, and you'll see that in one of the shots. There, it kind of turns sideways, and although from the front of it, it looks like it's saucer-shaped, you'll see it's not.
+Yeah, the craft is being lit from the outside. Now the camera is on a tripod, but there is a slight wind blowing, and the camera is focused on the front of the craft. But the craft does move, and you'll see that in one of the shots. There, it kind of turns sideways, and although from the front of it, it looks like it's saucer-shaped, you'll see it's not. It's kind of a-
 
 [00:54:37] Art Bell:  
 Wow! It's a wow!
 
 [00:54:39] Roger Leir:  
-Boomerang.
+Boomerang shape.
 
 [00:54:40] Art Bell:  
 Yeah, I'm sorry. It is definitely a wow. This is really good stuff. You want to click on the video, folks, and just sort of let it run in the background as we're talking. And I do think it looks like you can see two occupants in what would be some kind of cockpit, right?
@@ -449,7 +449,7 @@ Well, no, I do. I think that we think that we're not as visited as much as these
 Really?
 
 [01:05:51] Roger Leir:  
-I believe so. They've got he's got a very powerful group in Washington, and he's a corporation to the cause, which is a nonprofit 501c3, and it looks like he's got the contacts and the ability to raise the money to get this done. So, and it's not just him; it's Congresswoman Carolyn Kilpatrick, with several of the other members of the committee that were there too, that are all for getting this done. And you should have heard the difference between their opening statements and their closing statements. I mean, they said they were, you know, open, but after five days of testimony from nine to five every day, listening intently to what everybody had to say, they went, you know, I'm sure 180 degrees, and they came out and said, you know, that this is not a U.S. problem. This is a situation which is worldwide. So, you know, we're not going to get, you know, we're not going to get the representation from Congress. But Steve Bassett is still under the opinion that if we drive hard enough-
+I believe so. They've got he's got a very powerful group in Washington, and he's donated a corporation to the cause, which is a nonprofit 501c3, and it looks like he's got the contacts and the ability to raise the money to get this done. So, and it's not just him; it's Congresswoman Carolyn Kilpatrick, with several of the other members of the committee that were there too, that are all for getting this done. And you should have heard the difference between their opening statements and their closing statements. I mean, they said they were, you know, open, but after five days of testimony from nine to five every day, listening intently to what everybody had to say, they went, you know, I'm sure 180 degrees, and they came out and said, you know, that this is not a U.S. problem. This is a situation which is worldwide. So, you know, we're not going to get, you know, we're not going to get the representation from Congress. But Steve Bassett is still under the opinion that if we drive hard enough-
 
 [01:07:06] Art Bell:  
 I know he's plugging away. Yeah, he's plugging away.
@@ -1367,6 +1367,9 @@ You know, hold it, hold it, hold it, Doctor. I sensed earlier when we touched on
 [02:59:09] Roger Leir:  
 Because there are certain implications in these frequencies that, to some individuals, might cause problems.
 
+[02:59:24] Art Bell:  
+Really?
+
 [02:59:24] Caller 7 (Glenn):  
 And could I say one more thing?
 
@@ -1389,7 +1392,7 @@ Right, thank you very much for the call. See now you've piqued my curiosity terr
 I will get them to you. I have no fear. Can I just make a quick announcement before I? I just looked at my watch. I can't believe the time has gone.
 
 [03:00:59] Art Bell:  
-I know it moves quickly. Sure, you can.
+I know it moves quickly. Sure, you can. Go ahead.
 
 [03:01:01] Roger Leir:  
 Unbelievable. Yeah, there's a new organization that I'm part of, which is `cerointernational.com`, and it's a close encounter research organization, and we're looking at all aspects of the UFO phenomena, much as MUFON used to do. This is on a basis where all the research will be turned over as fast as possible to the public. It won't be held in files, and some of the other politics that occurred with some of the other organizations. Our president is Yvonne Smith, noted hypnotherapist and trainee of Budd Hopkins. We're going to have we have a meeting every other month. We're going to have one in Thousand Oaks, California, November the 9th, and our guest for that evening is author David Weatherly. I don't know if you know who David is, Art.
@@ -1436,11 +1439,17 @@ All right. Well, it's my view, Doctor. I've been dealing with UFO pictures, crea
 [03:09:11] Caller 10 (James):  
 Well, Roswells, Art. Good evening, doctor.
 
-[03:09:15] Art Bell:  
+[03:09:13] Art Bell:  
 Thank you.
 
 [03:09:15] Caller 10 (James):  
-I got two quick. I got two quick questions, and I'll listen offline. One is: a few years back, I saw a video where they had an implant they were trying to remove from a guy's shoulder or in his neck, and every time they'd get close to it, it would move like you mentioned earlier. I'm just wondering if that was you, doctor, that did that, or if you know what happened about that one. And the other one is,
+I got two quick-
+
+[03:09:15] Roger Leir:  
+Good evening, James.
+
+[03:09:17] Caller 10 (James):  
+I got two quick questions, and I'll listen offline. One is: a few years back, I saw a video where they had an implant they were trying to remove from a guy's shoulder or in his neck, and every time they'd get close to it, it would move like you mentioned earlier. I'm just wondering if that was you, doctor, that did that, or if you know what happened about that one. And the other one is,
 
 [03:09:38] Art Bell:  
 Where did you see? Where did you see that, caller?

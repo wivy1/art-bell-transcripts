@@ -724,10 +724,10 @@ In Baghdad, actually, so they were ready to invade Baghdad that morning, and I'm
 Well, some things certainly. I don't know if they were neutralized because we haven't found them. But Dr. Rink from Las Vegas notes here, William: Nazis and Saddam both got their asses kicked and their countries ruined. Hardly an example of harnessing the occult and becoming victorious.
 
 [01:44:45] William Henry:  
-Well, the fact is that I didn't say anything about using it to become victorious. I think they both were deeply steeped in the occult, were using that knowledge, and it's possible that both examples, when you follow the path of history, that this exotic technology, perhaps even occult technology, that the Nazis were using, well, those scientists were scooped up and brought to America. What happened to perhaps all of this occult knowledge that was stored in the Iraqi National Museum that was looted? Well, some believe that that was actually a stage operation where the U.S. military went in and scooped up this knowledge. So, when both
+Well, the fact is that I didn't say anything about using it to become victorious. I think they both were deeply steeped in the occult, were using that knowledge, and it's possible that both examples, when you follow the path of history, that this exotic technology, perhaps even occult technology, that the Nazis were using, well, those scientists were scooped up and brought to America. What happened to perhaps all of this occult knowledge that was stored in the Iraqi National Museum that was looted? Well, some believe that that was actually a stage operation where the U.S. military went in and scooped up this knowledge. So, in both instances-
 
 [01:45:25] Art Bell:  
-With regard to the Nazis, actually, I think we pretty well split it up with the Russians, didn't we?
+Well, with regard to the Nazis, actually, I think we pretty well split it up with the Russians, didn't we?
 
 [01:45:29] William Henry:  
 Yes, we did. And but some of it did come here, and so I can't totally agree. I mean, I'm not certainly supporting the Nazi use of the occult knowledge or Saddam's use of it, but that knowledge is very useful, and to the extent that they were able to actually produce a victory with it, no, they certainly did not. But that does not discredit the usefulness of this knowledge.
@@ -916,7 +916,7 @@ That's right. I, in fact, I'm going to Egypt again in January with John Anthony 
 Okay, well, that should be an interesting trip, and you're going with the right guy. East of the Rockies, yeah, east of the Rockies. Your turn with William Henry. Hi,
 
 [02:08:55] Caller 12 (Connie):  
-Hi, Art Bell. This is Connie from - I'm originally calling from Daytona Beach, Florida, but I'm originally from - hello?
+Hi, Art Bell. This is Connie from Virg- I'm originally calling from Daytona Beach, Florida, but I'm originally from - hello?
 
 [02:09:06] Art Bell:  
 Hello.

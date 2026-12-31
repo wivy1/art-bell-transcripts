@@ -1313,10 +1313,16 @@ That's so true.
 Now remember, back in 1935 and 1936, every time the German correspondent for the London Times tried to send in a story about what was really going on, his editor, the editor of the Times of London, one of the most influential papers in the world, said, "Please stop sending us these reports. We cannot print them. We do not want to disturb Mr. Hitler." And that's the equivalent of what we're doing now. I sat down with a friend who manages 15 of the top Middle East experts.
 
 [02:00:04] Art Bell:  
-We don't want to disturb Mr. Hitler now. Why? Wait a minute. Why? Why?
+We don't want to disturb Mr. Hitler.
+
+[02:00:07] Howard Bloom:  
+Yes.
+
+[02:00:07] Art Bell:  
+Now, why? Wait a minute. Why? Why?
 
 [02:00:12] Howard Bloom:  
-Why wouldn't we have wanted to disturb?
+Why wouldn't we have wanted to disturb Mr. Hitler?
 
 [02:00:13] Art Bell:  
 No, no, no, no, no, no, no. Why? What is the fear? I mean, was Hitler going to? Was the actual fear that Hitler would reach out and strike down the editor who'd allowed this to go through? What was the fear?

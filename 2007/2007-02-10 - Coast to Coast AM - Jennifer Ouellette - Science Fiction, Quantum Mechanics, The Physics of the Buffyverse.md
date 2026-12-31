@@ -1420,7 +1420,13 @@ So there goes the ghosts.
 There goes the ghosts. I know, but you know, if it's replaced by something that's as cool as that, you know, I'm willing to let ghosts go. I love a good ghost story as much as anyone, but that's a really, really wonderful explanation. I'm really pleased that there's research going in on that.
 
 [01:45:06] Art Bell:  
-Let me go back to ultrasound for a moment because I've got a little baby girl even at my age on the way.
+Let me go back to ultrasound for a moment because-
+
+[01:45:09] Jennifer Ouellette:  
+Sure.
+
+[01:45:09] Art Bell:  
+I've got a little baby girl even at my age on the way.
 
 [01:45:12] Jennifer Ouellette:  
 Oh wow!
@@ -2287,10 +2293,10 @@ Well, I just want to thank you for letting me come on.
 Sure.
 
 [02:33:10] Caller 20 (Justin):  
-It's been a long time. I've been listening to you for ever since I was a little kid with my father. Anyways, I just wanted to make a comment and maybe a question if I could about the fact that certain technologies are coming about, and I've noticed that technologies I have heard have already come about way before we even know about it. Let's just say, for instance, like you said about the technologies with computers, I've noticed that cars now-they have drive-by-wire-and now that cars can discern when there's something coming towards it, and that will slow the car down. And I was wondering if that had anything to do with the type of theories that Jennifer has about the fact that there's a you know certain technologies that are coming about with computers. And I've noticed, and I've had many people talk to me about when they were older, about when I've had a friend, a couple of friends that were in the army way back when, covering around Area 51 about technologies that they had seen way beforehand, and now they started introducing them into the United States. And I just didn't know if maybe, you know, if she knew maybe they're starting to already introduce them way beforehand.
+It's been a long time. I've been listening to you for ever since I was a little kid with my father. Anyways, I just wanted to make a comment and maybe a question if I could about the fact that certain technologies are coming about, and I've noticed that technologies I have heard have already come about way before we even know about it. Let's just say, for instance, like you said about the technologies with computers, I've noticed that cars now-they have drive-by-wire-and now that cars can discern when there's something coming towards it, and that will slow the car down. And I was wondering if that had anything to do with the type of theories that Jennifer has about the fact that there's a you know certain technologies that are coming about with computers. And I've noticed, and I've had many people talk to me about when they were older, about when I've had a friend, a couple of friends that were in the army way back when, covering around Area 51 about technologies that they had seen way beforehand, and now they started introducing them into the United States. And I just didn't know if maybe, you know, if she knew maybe they're starting to already introduce them way beforehand. Um, I just want-
 
 [02:34:30] Art Bell:  
-I think, Jennifer, what he's asking, without directly asking it, is whether we are getting technology from elsewhere. Whether there's technology that we're becoming aware of through other sources that you'd probably quickly deny exist, being fed into mainstream industry.
+Okay. I think, Jennifer, what he's asking, without directly asking it, is whether we are getting technology from elsewhere. Whether there's technology that we're becoming aware of through other sources that you'd probably quickly deny exist, being fed into mainstream industry.
 
 [02:34:54] Jennifer Ouellette:  
 Well, I mean, there's actually a very clear you know developmental timeline for these technologies. They really they might seem like they're springing out of nowhere, but they're really not. They've been in development for quite some time. They're all based on something that came before. They're really not coming out of nowhere. You know, so it's not like I'm you know, discounting that. I'm just saying that, you know, we can actually point and say this research and this research and this product and this and this and this all combined together to get this, and we did it ourselves over time.

@@ -220,10 +220,25 @@ Oh, I think about two weeks ago.
 Yeah, that's right. That's right. I told you about two weeks ago. That was actually before we even got on the air, right?
 
 [00:35:08] Heather Wade:  
-Yes, it was.
+Yes.
+
+[00:35:08] Art Bell:  
+Yeah, okay.
+
+[00:35:08] Heather Wade:  
+It was.
+
+[00:35:09] Art Bell:  
+That was before.
 
 [00:35:09] Heather Wade:  
-It was a few days before you got back on the air before the twentieth, and you were terrified.
+It was a few days before you got back on the air before the twentieth.
+
+[00:35:13] Art Bell:  
+That's right.
+
+[00:35:14] Heather Wade:  
+And you were terrified.
 
 [00:35:15] Art Bell:  
 Yeah, that's right. And it was a few days prior to that that it had happened. So, I just sort of wanted to bring you on for two reasons. One, to say, listen to the voice of my new producer, because if you're a guest, you'll probably be hearing it. And number two, I told her my story. I wasn't going to say it. I wasn't going to do it on the air. But I finally thought, eh, what the heck? And I just thought I would verify that I did in fact tell you then.
@@ -889,13 +904,7 @@ Of course, we're not technically in a graveyard, and given the opportunity to do
 I wouldn't either. Probably not on Halloween night.
 
 [01:05:42] Art Bell:  
-One question,
-
-[01:05:44] Caller 9 (Liam):  
-Yes,
-
-[01:05:44] Art Bell:  
-Is Ireland a ghost-like place?
+One question. Yes, is Ireland a ghost-like place?
 
 [01:05:48] Caller 9 (Liam):  
 Some say. Now I'm quoting people, but some say it's one of the most haunted countries in on the planet.
@@ -1069,16 +1078,16 @@ I'll tell you what. Email it to me. I don't have control.
 You know what? It's a real simple one. You surround yourself with God's white light. I always say a prayer when I'm driving. Almighty God, surround me with the white light of Your protection, three times for body, soul, and mind.
 
 [01:14:56] Art Bell:  
-How about trying to keep those idiots away from me?
+How about praying to keep those idiots away from me?
 
 [01:15:00] Caller 11:  
-Well, you know, and the thing is, when I have dreams,
+Well, you know, and the thing is, when I have dreams, my family always-
 
 [01:15:03] Art Bell:  
 My problem. I always reach out with the negative, you know.
 
 [01:15:07] Caller 11:  
-You reach out and you send them back to. If they don't come with the highest good and your best interests and intention, you can empower yourself and send them back. If they don't come with the highest good for your.
+You reach out and you send them back to. If they don't come with the highest good and your best interests and intention, you can empower yourself and send them back. If they don't come with the highest good for your intent-
 
 [01:15:20] Art Bell:  
 Well, let's put it this way: when you're doing 65 miles an hour, let's say, on the highway, somebody passes you doing about 80, and then they slow down in front of you to about 50. I want to send them somewhere, but nowhere good.
@@ -2158,8 +2167,8 @@ When I hear you over my mixer, I just turned it down. You sound like you're sitt
 [02:08:10] Art Bell:  
 There you have it.
 
-[02:08:12] Caller 25 (Cam):  
-Hey, I wanted to share a Shadow Cat story, but first I wanted to express my concern over anybody that dresses up as Bigfoot and walks across the highway at night.
+[02:08:11] Caller 25 (Cam):  
+Just like that. Hey, I wanted to share a Shadow Cat story, but first I wanted to express my concern over anybody that dresses up as Bigfoot and walks across the highway at night.
 
 [02:08:23] Art Bell:  
 Boy, no joke.
@@ -2520,13 +2529,7 @@ It's already been developed.
 You know what? After you called and I got those messages, I thought about that and I thought, oh my God, what if we develop a drive that will move mass people? Some sort of gravity drive, I would imagine, or what?
 
 [02:23:30] Caller 23 (Frank):  
-No, no, it's electromagnetic drive. It's a sealed engine that NASA has already approved.
-
-[02:23:38] Art Bell:  
-Yeah,
-
-[02:23:38] Caller 23 (Frank):  
-Has already tested and verified.
+No, no, it's electromagnetic drive. It's a sealed engine that NASA has already approved, yeah, has already tested and verified.
 
 [02:23:40] Art Bell:  
 Really?
@@ -2718,7 +2721,13 @@ Well, it's in the email I sent you. If you can give me a subject header you want
 Crop formation phone call.
 
 [02:30:53] Caller 29:  
-Okay, all right. I would love to be on Midnight in the Desert to be interviewed about this project because I put a lot of time and energy into it.
+Okay.
+
+[02:30:53] Art Bell:  
+All right?
+
+[02:30:54] Caller 29:  
+I would love to be on Midnight in the Desert to be interviewed about this project because I put a lot of time and energy into it.
 
 [02:31:00] Art Bell:  
 I can understand, and that might happen. Thank you very, very much for the call. And what he is saying makes so much sense. It's almost like Contact. You remember Contact when they were trying to figure out how it all fit together, and it turned out to be a three-dimensional thing, and you had to put it together. And until you put it together, it made no sense at all. Makes sense? Okay, so many things ringing here. Let's try for Dale on Skype. Hello, Dale, are you there?

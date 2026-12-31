@@ -413,7 +413,7 @@ Well, I think so. Are you here, Holly?
 This is truly a pleasure, Art.
 
 [00:39:00] Art Bell:  
-Holly. How great to finally talk to you here on the air. I've talked to you privately a couple of times, but now finally here you are on the air with us.
+Hi, Holly. How great to finally talk to you here on the air. I've talked to you privately a couple of times, but now finally here you are on the air with us.
 
 [00:39:09] Holly Deyo:  
 Well, thank you for having both of us.
@@ -854,7 +854,7 @@ All right.
 The sun periodically, you know, about every 28 to 30 days, runs through a full rotation of it. And we observe dark spots on the surface of the sun, which are spots that are dark because they're cooler than the surrounding gas temperature. These spots run in longer cycles of about 11.2 years, just over 11 years, when they're almost gone, and then they rise to a peak in about five and a half years, and they're very dominant on the features of the sun. You can see it in your telescopes, and then they wane off, and then we go through another five and a half years where it's waning off, and then we hit the trough again, and then we go to the next peak. But it's not regular. Sometimes these rises from no sunspots to a lot of them will occur in a full cycle of just 9 years instead of you know 11. Sometimes they'll run 13 years, and we haven't really figured out why these periods are irregular. In fact, we're doing good to even figure out what really causes the sunspot activity. That's
 
 [01:18:01] Art Bell:  
-Although they know very, very little about the sun. As a matter of fact, astronomers, before we continue, just now are saying that they have studied suns, stars, suns just like ours, thought to be stable suns and have been stable suns just like ours, that have suddenly emitted a super flare and sterilized, which would scientists say have sterilized every planet in the system if there was a system around that sun like ours, sterilized, Stan, everything, beings, microbes, everything.
+Oh, well, they know very, very little about the sun. As a matter of fact, astronomers, before we continue, just now are saying that they have studied suns, stars, suns just like ours, thought to be stable suns and have been stable suns just like ours, that have suddenly emitted a super flare and sterilized, which would scientists say have sterilized every planet in the system if there was a system around that sun like ours, sterilized, Stan, everything, beings, microbes, everything.
 
 [01:18:43] Holly Deyo:  
 All right. Just to give you a point of reference here, one single medium-sized sunspot is roughly the size of Earth. When we're talking about sunspots, these are massive spots up there, and that's not even counting a whole group of these fellows.
@@ -1103,7 +1103,7 @@ Right.
 And they're talking about chucking their goods. What am I going to do with all my fuel? What am I going to do with all this food? For heaven's sakes, I don't need my generator. How am I going to get rid of this stuff? We cannot impress upon people firmly and strongly enough hold on to what you've got. There are things coming that's going to probably make Y2K look like a cakewalk.
 
 [01:36:31] Art Bell:  
-Yep, I'm trying to think of how to respond to that. Obviously, you're referring to the weather changes documented by, for example, that cold spot in the Atlantic. God, that's weird. I tell you, I just co-authored a book with Whitley Strieber called "The Coming Superstorm," and you want to talk about chillingly synchronistic what I've been hearing about the Atlantic recently. God, weasel people.
+Yep, I'm trying to think of how to respond to that. Obviously, you're referring to the weather changes documented by, for example, that cold spot in the Atlantic. God, that's weird. I tell you, I just co-authored a book with Whitley Strieber called "The Coming Superstorm," and you want to talk about chillingly synchronistic what I've been hearing about the Atlantic recently. God, wait till people read that.
 
 [01:37:02] Stan Deyo:  
 Does it say something about that? Does it?
@@ -1115,7 +1115,13 @@ Oh yes, yes, yes, yes. I don't I can't give it away, but chillingly.
 When are we going to see this book?
 
 [01:37:11] Art Bell:  
-December, probably mid December, something like that. It's going to be a big book. It's called "The Coming Global Superstorm," and I guess I can say it has something to do with the Atlantic and changing temperatures, rapidly changing temperatures in the Atlantic, so you can see why it kind of gave me a little chill when you talked about that cold spot sucking in warmth.
+December, probably mid December, something like that. It's going to be a big book. It's called "The Coming Global Superstorm," and I guess I can say it has something to do with the Atlantic and changing temperatures, rapidly changing temperatures in the Atlantic. So-
+
+[01:37:30] Stan Deyo:  
+I agree.
+
+[01:37:31] Art Bell:  
+You can see why it kind of gave me a little chill when you talked about that cold spot sucking in warmth.
 
 [01:37:38] Stan Deyo:  
 Well, I'll be darned! I can see why. Listen, while we're talking to these folks for the internet guys, you can do you have a link up to our site on your thing? Does Keith have one up?
@@ -2244,10 +2250,10 @@ Oh yeah,
 It's not well known, but Los Angeles, for example, has a vast underground control center.
 
 [02:50:37] Caller 10 (Bill):  
-Oh no, I'm sure, and you know that that could be the whole topic of a show: the underground places and things that are going on. I mean, there's just so many different things. It's like all the knowledge is out there. Now,
+Oh no, I'm sure, and you know that that could be the whole topic of a show: the underground places and things that are going on. I mean, there's just so many different things. It's like all the theology's been out there.
 
-[02:50:50] Art Bell:  
-I don't have my invitation to the underground control center yet. Do you have yours?
+[02:50:48] Art Bell:  
+I mean, they've got them. Now, I don't have my invitation to the underground control center yet. Do you have yours?
 
 [02:50:55] Caller 10 (Bill):  
 No, but I'm going to keep my eye on any of the big CEOs of the major corporations, and when they start disappearing, I'm going to try to follow them. That might be why they have stalking laws now.

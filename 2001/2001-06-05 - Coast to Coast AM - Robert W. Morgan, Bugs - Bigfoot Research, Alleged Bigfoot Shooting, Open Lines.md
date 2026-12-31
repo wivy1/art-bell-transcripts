@@ -772,7 +772,13 @@ Right.
 Okay, so you have somewhat something getting up on two legs and running away, and you still cut down on it. Okay, all right, but I have the picture. Go ahead, please.
 
 [00:56:07] Bugs:  
-Okay. Well, like I said, I originally thought it was a bear. I did not even. I had no ideas. We had done fired on it at the point in time it was sitting out there, and once we fired, I don't know. I guess we just got a little bit gung-ho and kept shooting. But anyway, the second time we shot, it went over the fence. Well, we went and looked, and we at this point in time, we were all getting scared because we thought, well, maybe this wasn't an animal. So, like I say, it was probably three, four, five in the morning. So we decided to drive around a while. About five thirty, six, we went back over there. We drove up there and we went down. We seen blood. So we seen some tracks. Looked like a human foot, and to be honest with you, I thought, "Well, now we done shot a human." Now I'm getting scared. So we go on up and start following these tracks. And the creek runs all from this point, probably 50, 75 yards east, and then it turns back south. Some. Well, these tracks are going down the creek, and they come out and they went straight on east from where the creek turned back south. About another whole 25, 30 yards, there was a plum thicket, and we were walking there, and we heard something in that plum thicket. I mean, it was a growl type sound, and we kind of looked at each other, and so we decided, well, who goes in to see what it was?
+Okay. Well, like I said, I originally thought it was a bear. I did not even. I had no ideas. We had done fired on it at the point in time it was sitting out there, and once we fired, I don't know. I guess we just got a little bit gung-ho and kept shooting. But anyway, the second time we shot, it went over the fence. Well, we went and looked, and we at this point in time, we were all getting scared because we thought, well, maybe this wasn't an animal. So, like I say, it was probably three, four, five in the morning. So we decided to drive around a while. About five thirty, six, we went back over there. We drove up there and we went down. We seen blood. So we seen some tracks. Looked like a human foot, and to be honest with you, I thought, "Well, now we done shot a human."
+
+[00:57:12] Robert W. Morgan:  
+Mm-hmm.
+
+[00:57:13] Bugs:  
+Now I'm getting scared. So we go on up and start following these tracks. And the creek runs all from this point, probably 50, 75 yards east, and then it turns back south. Some. Well, these tracks are going down the creek, and they come out and they went straight on east from where the creek turned back south. About another whole 25, 30 yards, there was a plum thicket, and we were walking there, and we heard something in that plum thicket. I mean, it was a growl type sound, and we kind of looked at each other, and so we decided, well, who goes in to see what it was?
 
 [00:58:01] Art Bell:  
 A growl.
@@ -1126,16 +1132,28 @@ Yeah, you might have killed some human or something.
 I mean, it wasn't that it bothered us that we killed humans because we had done that before. You know, I mean, to take out a person that was no big deal to us.
 
 [01:17:54] Robert W. Morgan:  
-But that was in war and they were armed, right?
+But that was in war-
+
+[01:17:56] Bugs:  
+That's right.
+
+[01:17:56] Robert W. Morgan:  
+And they were armed, right?
 
 [01:17:57] Bugs:  
 That's right.
 
 [01:17:58] Robert W. Morgan:  
-Totally different thing.
+Totally different thing, you know.
 
 [01:17:59] Bugs:  
-Totally different situation. What we're in. What we were in there to die at that time.
+Totally different situation. What we're in. What we were in there to die-
+
+[01:18:02] Robert W. Morgan:  
+Yeah, you-
+
+[01:18:03] Bugs:  
+At that time.
 
 [01:18:05] Robert W. Morgan:  
 Yeah, you were doing your duty, pal.
@@ -1969,13 +1987,13 @@ Oh,
 Colorado.
 
 [01:53:52] Robert W. Morgan:  
-Oh, Bugs! They're all over. They're here in Montana. They're in Florida. They're in Ohio. They're in Pennsylvania. They're in New York State, upstate New York. They're in Washington, Oregon. The only place I've never had a real report is in Pahrump, Nevada.
+Oh, Bugs! They're all over. They're here in Montana. They're in Florida. They're in Ohio. They're in Pennsylvania. They're in New York State, upstate New York. They're in Washington, Oregon. The only place I've never had a real report is in Pahrump, Nevada. But-
 
 [01:54:12] Art Bell:  
-Say what?
+Say what? Say what?
 
-[01:54:13] Robert W. Morgan:  
-Say what? But in any case, they're all over the place, and they do-they do move quite a bit. They do have, unfortunately, predictable to some degree, movement patterns. But this can-this is by virtue of weather and food availability. But they do have-they move quite a bit, and what you have there are probably offshoots from the Ouachita Mountains, and in that area, and also I must say in New Mexico, in the highlands of New Mexico, you also have them there, and in the Mogollon Rim of Arizona, they're there also.
+[01:54:17] Robert W. Morgan:  
+But in any case, they're all over the place, and they do-they do move quite a bit. They do have, unfortunately, predictable to some degree, movement patterns. But this can-this is by virtue of weather and food availability. But they do have-they move quite a bit, and what you have there are probably offshoots from the Ouachita Mountains, and in that area, and also I must say in New Mexico, in the highlands of New Mexico, you also have them there, and in the Mogollon Rim of Arizona, they're there also.
 
 [01:54:54] Bugs:  
 Well, see, that's what I was wondering if they, because if you take a map and you followed the Red River, you know, it would lead from Arkansas to nearly to New Mexico.
@@ -2179,7 +2197,13 @@ That we were just popped down here, Adam and Eve, bite of the apple, into the ag
 Yeah. Now the question comes, and here's where the where they can debate this forever. This may have been the car that was selected by our maker to insert the soul. We're getting a little esoteric there, but that is one way of looking at it, perhaps.
 
 [02:05:59] Art Bell:  
-The original car, like a Model T or something.
+The original car?
+
+[02:06:00] Robert W. Morgan:  
+Yeah, this was the-
+
+[02:06:00] Art Bell:  
+Like a Model T or something.
 
 [02:06:02] Robert W. Morgan:  
 Exactly. This was the- these are the people that were perfectly adapted. You know, they don't need. He doesn't have to worry about him being cold or hot. They take care of themselves. They don't have to plow. They don't have to plant. They don't have to take vaccinations. They're doing fine. We, on the other hand, everybody talks about us evolving. Hell, we've devolved. Take our clothes off of us and throw us outside and find out how long we last. You know, for us to we have to have another animal's skin on our feet. For God's sake, the leather on our shoes.
@@ -3586,9 +3610,15 @@ Isn't it remotely possible, particularly as widespread as Bigfoot sightings have
 Yeah, it's entirely reasonable, of course.
 
 [03:19:03] Caller 18:  
-And the reason why nobody can find them is, of course, they stay in fairly remote wooded areas.
+Yeah, and the reason why nobody can find them is, of course, they stay in fairly remote woodsy areas.
 
-[03:19:12] Art Bell:  
+[03:19:11] Art Bell:  
+Actually, that-
+
+[03:19:12] Caller 18:  
+Because of the- Huh?
+
+[03:19:13] Art Bell:  
 Actually, that's a pretty good question in itself. And Robert, that is from what he said. You know, hardly any of them are seen. Very few are interacted with the way you're able to. You tell us you've done all of this. So if there are 2,500 or even 2,000 or 1,500, we should. It seems like have a lot more sightings than we do. Or are you not surprised at the scarcity of the sightings?
 
 [03:19:39] Robert W. Morgan:  
@@ -3769,7 +3799,7 @@ All right, sir, we appreciate it. Thank you.
 Okay, thank you.
 
 [03:28:08] Art Bell:  
-First-time caller line, you're on the air with Robert W. Morgan and Art Bell. Hello.
+Mm-hmm. First-time caller line, you're on the air with Robert W. Morgan and Art Bell. Hello.
 
 [03:28:13] Caller 21 (Dave):  
 Hi, this is Dave from Rockaway, Oregon, and I was in the military. I'm a Vietnam vet, and I was assigned to the 25th Infantry Special Forces unit. And I know for a fact that I've been down elk hunting before, and I was using a 300 Winchester with Safari load, and I hit the elk right behind the right front shoulder, the broadside, and it took three shots to bring it down. That's well over a 300-pound animal. And so what Bugs was saying is absolutely right on, as far as I'm concerned, about how many times you'd have to shoot one of those to bring them down.

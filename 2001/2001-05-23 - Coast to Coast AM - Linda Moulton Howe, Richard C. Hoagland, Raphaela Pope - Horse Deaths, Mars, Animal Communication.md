@@ -10,8 +10,11 @@ In Lafayette, Louisiana, a big one. We're going from AM there, 1420, 750 watts, 
 [00:01:02] Linda Moulton Howe:  
 Thanks, Art. Well, since last week, I'm sorry to report that as of noon today, the University of Kentucky Livestock Disease Diagnostic Center reports that since April 28, the total aborted fetuses in foals has climbed to 532 in central Kentucky, where they raise the beautiful thoroughbreds. These unexplained deaths of first and third trimester unborn fetuses in foals is unprecedented in the history of horse raising anywhere in the world. Last week on Coast, I reported that several experts thought the answer was mycotoxins, poisonous residues left by fungi and molds on grasses. Scientists thought that the combination of very hot weather in the first two weeks of April, followed by two days of freezing temperatures, stressed the grasses so much that the parasitic molds and fungi took over and concentrated toxins that the horses ate. But this week, laboratory results were negative for mycotoxins. So now the focus has shifted to the lowly eastern tent caterpillars and the wild black cherry trees that they live on each spring. The caterpillars make silk tents to live in while they feed on their host trees. There were so many caterpillars in Kentucky this year that whole cherry trees on farms were stripped of all leaves, which contain cyanide. Now, if the trees are stressed, like in strange weather, the leaves will produce even more cyanide. The tent caterpillars can eat the leaves without getting poisoned, and they carry the cyanide in their own insect guts for a while. Scientists now wonder if the pregnant mares might have eaten some of the many caterpillars moving in pastures, or eaten a cyanide residue on the grass as the insects move from tree to tree. Today, I talked with two men involved in the Kentucky investigation. One is an entomologist who has studied the eastern tent caterpillar. The other is an expert on horse nutrition. First, Dr. Lee Townsend, Extension entomologist in the College of Agriculture at the University of Kentucky in Lexington. I asked Dr. Townsend if horses have ever been known to eat caterpillars.
 
+[00:03:26] Art Bell:  
+Mm.
+
 [00:03:27] Lee Townsend (recording):  
-That's a good question. Caterpillars are pretty hex and they're relatively active, so you would think that horses would not be. They would be leery of something hairy and that moves like that.
+Well, that's a good question. Caterpillars are pretty hex and they're relatively active, so you would think that horses would not be. They would be leery of something hairy and that moves like that.
 
 [00:03:42] Linda Moulton Howe (recording):  
 Well, as an entomologist, is there any reference anywhere in any literature in the world of these kinds of caterpillars emitting enough cyanide on grass that it has that they have killed other animals or have caused cycles of intense abortive fetuses?
@@ -23,7 +26,7 @@ There's not anything that I'm aware of that points to that. There is some inform
 If the caterpillar-cherry tree connection actually had something to do with all of these aborted fetuses and unborn foals, then it seems from what you're saying that you would have seen that last year and the year before when you had intense numbers, then as well.
 
 [00:05:18] Lee Townsend (recording):  
-That is correct. The complication is the early spring weather pattern of 2001, with that early warming and then the freeze, potentially could affect plant chemistry with the wild cherry plus some of the pasture grasses as well. So while the caterpillar numbers are roughly the same or somewhat equivalent, the environmental conditions between the two years are different. So it looks as if whatever the cause of this particular syndrome is, seems to be associated with a particular set of circumstances that I came into place at the right, and unfortunately, right time.
+That is correct. The complication is the early spring weather pattern of 2001, with that early warming and then the freeze, potentially could affect plant chemistry with the wild cherry plus some of the pasture grasses as well. So while the caterpillar numbers are roughly the same or somewhat equivalent, the environmental conditions between the two years are different. So it looks as if whatever the cause of this particular syndrome is, seems to be associated with a particular set of circumstances that all came into place at the right, and unfortunately, right time.
 
 [00:06:04] Linda Moulton Howe (recording):  
 Lee, if there's ever been a worry about cyanide in cherry trees, why in the world would thoroughbred farm raisers have so many trees on them to begin with?
@@ -47,7 +50,13 @@ That's correct, and although there were some instances of pericarditis, other pr
 And wouldn't that imply that the horses would somehow have to be eating the caterpillars?
 
 [00:08:26] Stephen Jackson (recording):  
-Exactly, and that's the big stretch right now. I mean, being a nutritionist, that's what my maiden field is. I've watched horses graze and eat for hours, and a horse can spit out a pebble. If you put a pebble in their feed trough with five pounds of feed, when you look after they're through eating, that pebble will be sitting on the bottom of the trough. You know, they just are very selective about what they ingest. So it was to me, and still somewhat is inconceivable that a dang horse would eat a caterpillar. You know, they just-you know-bird won't, and the caterpillars do have high levels of cyanide in their gut, and that's their natural protection mechanism. So, you know, it's still somewhat of a reach to get the cyanide from the caterpillar into the horse, and then to titrate the dose of cyanide that it would take to cause the fatal injury. But there are lots and lots of dead ends here, and there is a high correlation between presence of these defoliated cherry trees and the incidence of problems on farms, and several farms, in fact, they've had no problem and have no cherry trees, no caterpillars. So there's a lot of circumstantial evidence that would indict the caterpillar, but it's going to be a while before people can put all the pieces together if they fit to say conclusively that it is either cyanide or some sort of metabolite or precursor of cyanide that is causing the problems in these mares.
+Exactly, and that's the big stretch right now.
+
+[00:08:30] Linda Moulton Howe (recording):  
+Mm.
+
+[00:08:30] Stephen Jackson (recording):  
+I mean, being a nutritionist, that's what my maiden field is. I've watched horses graze and eat for hours, and a horse can spit out a pebble. If you put a pebble in their feed trough with five pounds of feed, when you look after they're through eating, that pebble will be sitting on the bottom of the trough. You know, they just are very selective about what they ingest. So it was to me, and still somewhat is inconceivable that a dang horse would eat a caterpillar. You know, they just-you know-bird won't, and the caterpillars do have high levels of cyanide in their gut, and that's their natural protection mechanism. So, you know, it's still somewhat of a reach to get the cyanide from the caterpillar into the horse, and then to titrate the dose of cyanide that it would take to cause the fatal injury. But there are lots and lots of dead ends here, and there is a high correlation between presence of these defoliated cherry trees and the incidence of problems on farms, and several farms, in fact, they've had no problem and have no cherry trees, no caterpillars. So there's a lot of circumstantial evidence that would indict the caterpillar, but it's going to be a while before people can put all the pieces together if they fit to say conclusively that it is either cyanide or some sort of metabolite or precursor of cyanide that is causing the problems in these mares.
 
 [00:10:15] Linda Moulton Howe (recording):  
 But did you find elevated levels of cyanide in any of the analyzed fetal aborted?
@@ -218,7 +227,13 @@ To make the request, Peter Gersten wrote the letter, basically threatening a law
 Yes.
 
 [00:21:42] Richard C. Hoagland:  
-And after 30 days, Ed Weiler, the associate administrator of space science, which is essentially the second-in-command at headquarters, right, wrote us a few days ago a really neat three-page letter.
+And after 30 days, Ed Weiler, the associate administrator of space science, which is essentially the second-in-command at headquarters,
+
+[00:21:49] Art Bell:  
+Right.
+
+[00:21:49] Richard C. Hoagland:  
+Wrote us a few days ago a really neat three-page letter.
 
 [00:21:53] Art Bell:  
 Nice letter, actually.
@@ -497,10 +512,10 @@ Well, here's a line of thinking for you, Richard. Why would they have a news con
 Exactly.
 
 [00:31:30] Art Bell:  
-So for all the world, they don't need to revisit this question with even cattier pictures, right?
+So for all the world, they don't need to revisit this question with even cattier pictures, right? They don't need to do that unless there's-
 
-[00:31:37] Art Bell:  
-They don't need to do that unless there's a sea state change.
+[00:31:40] Richard C. Hoagland:  
+A sea state change.
 
 [00:31:42] Art Bell:  
 Yeah.
@@ -677,10 +692,16 @@ And Paulina Zelitsky's out on a boat in Mexico somewhere. Well, and it could be 
 For the first time in 25 years.
 
 [00:38:12] Art Bell:  
-Yes, but I'm asking you to ask.
+Yes, but obviously not, not-
+
+[00:38:13] Richard C. Hoagland:  
+Remember what you asked me?
+
+[00:38:15] Art Bell:  
+What?
 
 [00:38:15] Richard C. Hoagland:  
-Remember what you asked me during one of the New Year shows a couple years ago. My forecast, my prediction.
+Remember what you asked me during one of the New Year shows a couple years ago? My forecast, my prediction.
 
 [00:38:21] Art Bell:  
 Oh, I do, yes.
@@ -704,7 +725,7 @@ You mean 2001?
 Well, I mean you were really correct because 2000 itself was kind of anticlimactic. A lot of what people thought would happen didn't happen. However, almost all of it now appears to be happening in 2001. So you were right on the money. Ding, ding, ding, ding. Thanks for the report, Richard. We're out of time. We got to go.
 
 [00:38:52] Richard C. Hoagland:  
-Take care. Good night, my friend.
+Take care, Art, and stay tuned.
 
-[00:38:53] Art Bell:  
-Yeah, stay tuned is right. Night, my friend. A press conference to be announced tomorrow, we believe, about the face on Mars. Oh, my Mars.
+[00:38:52] Art Bell:  
+Good night, my friend. Yeah, stay tuned is right. Night, my friend. A press conference to be announced tomorrow, we believe, about the face on Mars. Oh, my Mars.

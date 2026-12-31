@@ -871,14 +871,20 @@ In other words, I don't think that the government went out of its way to look fo
 [01:03:35] Art Bell:  
 I'm with you. In other words, they were not targeting them. Congressman, we're at the bottom of the hour.
 
+[01:03:38] Steven Schiff:  
+Right.
+
+[01:03:38] Art Bell:  
+So-
+
 [01:03:39] Steven Schiff:  
 But they did mess up much more than they've admitted.
 
 [01:03:41] Art Bell:  
-All right. Time.
+All right.
 
 [01:03:41] Steven Schiff:  
-I'd be glad to talk to you about that.
+Time, I'd be glad to talk to you about that.
 
 [01:03:42] Art Bell:  
 We'll cover that in a moment and take some calls as promised, and do another half hour. Congressman Schiff, New Mexico's Congressman Schiff, is my guest. More in a moment.
@@ -1964,10 +1970,28 @@ Yeah,
 You know, my-
 
 [02:24:31] Caller 17:  
-I kind of wondered, and I figured, well, from the evening news, all we've heard about is Florida, and I thought, well, you know, maybe it wasn't very big, and they kind of pushed it aside for the weather in Florida.
+But I kind of wondered, and I figured, well, from the evening news, all we've heard about is Florida, and I thought, well,
+
+[02:24:38] Art Bell:  
+Oh, I know.
+
+[02:24:39] Caller 17:  
+You know, maybe it wasn't very big, and they kind of pushed it aside for the weather in Florida.
 
 [02:24:44] Art Bell:  
-Any, any seven-plus earthquake is big. Now, very important is where it occurs. Yeah, you know, if it occurs in a populated area, then you've got a lot of trouble. There were, I guess, some deaths associated with it. I'm sorry, I don't have the specific information, but it does seem to track with what Mr. Scallion has been saying.
+Any, any seven-plus earthquake is big. Now-
+
+[02:24:47] Caller 17:  
+Yeah.
+
+[02:24:48] Art Bell:  
+Very important is where it occurs.
+
+[02:24:50] Caller 17:  
+Yeah.
+
+[02:24:50] Art Bell:  
+You know, if it occurs in a populated area, then you've got a lot of trouble. There were, I guess, some deaths associated with it. I'm sorry, I don't have the specific information, but it does seem to track with what Mr. Scallion has been saying.
 
 [02:25:05] Caller 17:  
 Yes, yes. Well, I've always enjoyed listening to you.
@@ -2492,10 +2516,10 @@ No, I didn't. I missed that.
 Oh, too bad. It was. It was. Anyway, go ahead.
 
 [02:50:05] Caller 24:  
-Nice. Yeah, it was 1978, about 20 miles west of Denver. I'm really nervous. Okay, so excuse me. I made a buddy mine. I was 13 years old. Basically, what we'd done is we kind of snuck out of the house at night, you know.
+Nice. Yeah, it was 1978, about 20 miles west of Denver. I'm really nervous. Okay, so excuse me. I made a buddy mine. I was 13 years old. Basically, what we'd done is we kind of snuck out of the house at night, you know, carousing.
 
-[02:50:22] Art Bell:  
-I I did that my day.
+[02:50:23] Art Bell:  
+I remem- I did that my day.
 
 [02:50:25] Caller 24:  
 And can I mention last names?
@@ -2921,16 +2945,34 @@ Well, yeah, there was something about a she made an apology through this Felicia
 Not just African Americans, sir.
 
 [03:16:53] Caller 30 (Greg):  
-Right,
+Right, but I'm just saying that-
 
 [03:16:54] Art Bell:  
-But I'm saying that. Right. Chicanos, Chicanos will cutthroat for that. Whites will cutthroat for that. We all know what goes on in prison to people who have committed crimes against children. They don't last very long.
+Chicanos, Chicanos will cut your throat for that.
+
+[03:16:57] Caller 30 (Greg):  
+Right.
+
+[03:16:57] Art Bell:  
+Whites will cut your throat for that.
+
+[03:16:58] Caller 30 (Greg):  
+Well-
+
+[03:16:59] Art Bell:  
+We all know what goes on in prison to people who have committed crimes against children.
+
+[03:17:03] Caller 30 (Greg):  
+I do know.
+
+[03:17:03] Art Bell:  
+They don't last very long.
 
 [03:17:04] Caller 30 (Greg):  
-I- and no, I wasn't. I wasn't. In her case, you know, she mentioned that the doctor originally had been an African American.
+I- and no, I wasn't. I wasn't. In her case, you know, she mentioned that the abductor originally had been an African American.
 
 [03:17:12] Art Bell:  
-All right, thank you. You seem to want to get that in a little too many times for my taste. Thank you very much.
+Mm-hmm. All right, thank you. You seem to want to get that in a little too many times for my taste. Thank you very much.
 
 There's a lot of people in prison to slit your throat. You committed crime against children. You molest child. You go to prison. Your chances of getting out are not real good. They will hold Susan Smith without question in isolation. And as I said, it'll be hell on earth for however many years, unless she does commit suicide, and she may. She's got hell. What could be more hellish than to be behind bars for your adult life, thinking about what you did? Truly hellish.
 

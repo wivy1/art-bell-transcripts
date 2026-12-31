@@ -299,10 +299,16 @@ Yeah.
 So, really, in a way, if what you're saying about information is true, then that is a kind of immortality, isn't it?
 
 [00:58:17] Charles Seife:  
-It is. It's the only immortality there is, in some sense. As the universe changes, as the universe morphs, the our sun will expand and die. I mean, in only 1 billion years or so, this planet is going to be inhabitable. Our cities will be destroyed, but the information that we create and the information within us might-
+It is. It's the only immortality there is, in some sense. As the universe changes, as the universe morphs, the our sun will expand and die. I mean, in only 1 billion years or so, this planet is going to be inhabitable. Our cities will be destroyed, but the information that we create and the information within us might still survive.
 
 [00:58:38] Art Bell:  
-Lives on. Maybe that is the only kind of immortality. All right, we're obviously at a break point. That's what the music means. So hold tight. Charles Seife is my guest, and I guess you can already kind of get a sense of what we're talking about. It's definitely right down my alley. Information, like energy, cannot be destroyed. Question mark. I'm Art Bell, and be your tomorrows very quickly. I've got an interesting angle to discuss with Charles in a moment. Medium really is one of my favorite TV shows, and a recent one will kind of demonstrate exactly what we're talking about in a moment.
+Lives on. Maybe that is the only kind of immortality.
+
+[00:58:43] Charles Seife:  
+Mm-hmm.
+
+[00:58:44] Art Bell:  
+Hmm. All right, we're obviously at a break point. That's what the music means. So hold tight. Charles Seife is my guest, and I guess you can already kind of get a sense of what we're talking about. It's definitely right down my alley. Information, like energy, cannot be destroyed. Question mark. I'm Art Bell, and be your tomorrows very quickly. I've got an interesting angle to discuss with Charles in a moment. Medium really is one of my favorite TV shows, and a recent one will kind of demonstrate exactly what we're talking about in a moment.
 
 Spooky, spooky action at a distance. Let me demonstrate what I'm talking about by going to a program I love, Medium. You see, what we're talking about right now may explain all of these psychic things that happen in our world that people scoff at, and other people know are true. Take Medium as an example. A recent episode of Medium had Allison DuBois waking up in the middle of the night, the way she usually receives information, and having dreams about a poor little boy who was stuck down in a hole, and she could hear him screaming for help. And finally, she figured out where he was, what geographic area he was in, and she actually went out and found him. And she looked down. Bear in mind, she's a medium. She looked down into this hole, and lo and behold, here is this little boy screaming for help. Now she threw him some water and some food, and got on her cell phone and called the authorities, who sent a helicopter at great expense to retrieve the little boy from the hole. Helicopter came, whizzing in, touched down. The paramedics rushed over to the hole and looked in. Shined a light down to the bottom of the hole. And what they found, were the, oh, actually was the skeleton, of the little boy who had died many, many years, earlier. Charles, that's kind of what we're talking about here, isn't it?
 
