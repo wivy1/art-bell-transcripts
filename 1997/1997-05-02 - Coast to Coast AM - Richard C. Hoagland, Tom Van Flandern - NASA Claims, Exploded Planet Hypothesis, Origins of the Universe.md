@@ -1236,13 +1236,13 @@ You don't mean breaking apart.
 Yeah, just escaping of satellites gravitationally bound to the nucleus.
 
 [01:42:45] Richard C. Hoagland:  
-One of the things that Don and Ray did last night was to provide confirming data for Tom in their discussion with you, and they didn't even know they did it. Remember how they were talking about the various resolutions
+See, one of the things that Don and Ray did last night was to provide confirming data for Tom in their discussion with you, and they didn't even know they did it. Remember how they were talking about the various resolutions
 
 [01:42:57] Art Bell:  
 Of Hubble?
 
 [01:42:58] Richard C. Hoagland:  
-I do. And what it could not do. By the way, I've been sitting here with the Hubble data, calculating him the breaks, the actual resolution of Hubble in terms of of
+I do. And what it could not do. By the way, I've been sitting here with the Hubble data, calculating in the breaks, the actual resolution of Hubble in terms of of
 
 [01:43:08] Art Bell:  
 Hale-Bopp. Okay.
