@@ -3218,7 +3218,7 @@ Incidentally, you know we were invited for August coming up this year to the ARE
 All right, East of the Rockies. You're on the air with Richard C. Hoagland.
 
 [03:18:08] Caller 2:  
-Hi. Yeah, the reason why I've been kind of frightened by all this discussion is because of its coincidental nature to some of the things I've been getting into. Which a guy named Dr. Carl Baugh, who is a religious guy who used to be a paleontologist, has been espousing some of these same things that you have discovered as fact, which is quite amazing. I think you should try to get a hold of some of his material.
+Hi. Yeah, the reason why I've been kind of frightened by all this discussion is because of its coincidental nature to some of the things I've been getting into, which a guy named Dr. Carl Baugh, who is a religious guy who used to be a paleontologist, has been espousing some of these same things that you have discovered as fact, which is quite amazing. I think you should try to get a hold of some of his material.
 
 [03:18:39] Richard C. Hoagland:  
 If you want to fax me anything, our fax number is 201-271-1703. Well, I don't know. That at our website. Oh,
