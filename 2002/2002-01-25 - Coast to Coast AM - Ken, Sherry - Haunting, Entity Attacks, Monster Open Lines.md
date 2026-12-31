@@ -168,7 +168,7 @@ Just outside your door,
 Right outside the bathroom door. Yeah,
 
 [00:17:28] Art Bell:  
-Audible, loud, just like you would hear it if there was a little girl.
+Audible, loud, just like you would hear it if there was a little girl right-
 
 [00:17:32] Ken:  
 Exactly.
@@ -177,7 +177,7 @@ Exactly.
 Okay.
 
 [00:17:32] Ken:  
-My kids were right there in the house.
+My kids were right there in the house, you know.
 
 [00:17:34] Art Bell:  
 Alrighty.
@@ -1295,9 +1295,15 @@ Alrighty,
 Ken. Thank you.
 
 [01:04:00] Ken:  
-Thank you. Have a nice night.
+Thank you.
 
 [01:04:01] Art Bell:  
+Good night.
+
+[01:04:01] Ken:  
+You have a nice night.
+
+[01:04:02] Art Bell:  
 Say good night to Sherry. Ah yeah yeah. Okay. Onward, monsters. The subject for tonight. I guess that was a pretty good warm-up, wasn't it? From the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
 [01:07:08] Art Bell:  
@@ -1559,7 +1565,13 @@ And
 I knew this kind of stuff was going on in labs privately around the world. I knew, right?
 
 [01:20:04] Caller 2 (Chuck):  
-And this guy, you know, I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in it.
+And this guy, you know, I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher.
+
+[01:20:23] Art Bell:  
+Uh-huh.
+
+[01:20:24] Caller 2 (Chuck):  
+It evidently, this guy and his brother are involved in it. And-
 
 [01:20:28] Art Bell:  
 So this this was a good money-making venture for you.
@@ -2784,7 +2796,13 @@ I look to the right, but this time I had crossed the track, and I'm headed in th
 Oh my God, coming the other way!
 
 [02:18:47] Caller 12 (Dave):  
-Just coming the other way. And I must have missed that thing by inches. I mean, I had spray mist everything all over my face. I my bike. I fell down. I cracked a couple of eggs. I mean, it was it was horrendous. The train and I'm sitting there shaking, shaking. This train passes. It must have taken forever to pass. It passes. The caboose leaves. I'm still on the ground on my knees. I get back shaking on my bike. I I I don't even. I'm walking the bike over the next the rail, and I'm coming down. And I get on the bike. I still I don't remember this guy, and I start going down the hill. And I wait, wait, wait. What happened? And I look back, and this guy was non-existent. Nowhere, it was rice paddies all around. This black figure.
+Just coming the other way.
+
+[02:18:48] Art Bell:  
+Ay yi yi.
+
+[02:18:49] Caller 12 (Dave):  
+And I must have missed that thing by inches. I mean, I had spray mist everything all over my face. I my bike. I fell down. I cracked a couple of eggs. I mean, it was it was horrendous. The train and I'm sitting there shaking, shaking. This train passes. It must have taken forever to pass. It passes. The caboose leaves. I'm still on the ground on my knees. I get back shaking on my bike. I I I don't even. I'm walking the bike over the next the rail, and I'm coming down. And I get on the bike. I still I don't remember this guy, and I start going down the hill. And I wait, wait, wait. What happened? And I look back, and this guy was non-existent. Nowhere, it was rice paddies all around. This black figure.
 
 [02:19:38] Art Bell:  
 Yeah, I've been, I've been in the, I've gone right through that countryside actually.
@@ -3080,22 +3098,22 @@ And they looked at each, and the car swept on past. It didn't hit the car. They 
 Are you sure of what you saw?
 
 [02:31:05] Caller 14:  
-Oh, I'm positive, absolutely.
+Oh, I'm positive. Absolu-
 
 [02:31:06] Art Bell:  
-This happened
+Listen-
 
-[02:31:07] Caller 14:  
-In broad daylight.
+[02:31:06] Caller 14:  
+This happened in broad daylight.
 
 [02:31:08] Art Bell:  
-Listen, hold on for a few. And
+Listen, hold on for a few, would you?
 
 [02:31:10] Caller 14:  
-They they looked at each other and laughed.
+And they looked at each other and laughed.
 
-[02:31:13] Art Bell:  
-I know. Listen, I've got a break. Can you hold on?
+[02:31:12] Art Bell:  
+I know. Listen, I've got- I've got a break. Can you hold on?
 
 [02:31:15] Caller 14:  
 Okay, sure.
@@ -3395,7 +3413,13 @@ You mean like a little person?
 A little person. And I so opened my eyes, and it seemed to be like a sort of a-I don't know. Maybe this was just my perception. It looked sort of reddish blue or something. And when I saw it, it was surprised that I had seen it.
 
 [02:47:48] Art Bell:  
-Yeah, that's classic. Everybody that's talked to is almost about a shadow person, especially when they see them straight on the way you apparently did, and they notice each other. they get startled, and they
+Yeah, that's classic. Everybody that's talked to us almost about a shadow person, especially when they see them straight on the way you apparently did, and they-
+
+[02:47:58] Caller 18 (Jimmy):  
+I did, yeah.
+
+[02:47:58] Art Bell:  
+Notice each other, they get startled, and they-
 
 [02:48:02] Caller 18 (Jimmy):  
 It was startled, and then it ran. It was so it was shocked and startled, and then it ran around my dresser and disappeared.

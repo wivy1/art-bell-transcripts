@@ -1127,7 +1127,7 @@ Tell me.
 I was at a conference in the United States, and a lady came up to me, and about 10 o'clock at night, Budd Hopkins and I were all going to several of us were going to dinner, and this elderly lady said, "Mr. Sims, would you work with me? I've been waiting to see you for a long time." And I said, "Well, young lady, we're going to go eat, and this is a previous arranged meeting and all that, and I'll tell you what: if you're here when I get back, if you fill these forms out, I'll be glad to work with you."
 
 [01:18:49] Art Bell:  
-But you were having dinner with -
+But you were having dinner with Budd-
 
 [01:18:51] Derrel Sims:  
 Dinner that evening. We were leaving the next morning.
@@ -1286,10 +1286,10 @@ Well, I asked her. I said, "Is he okay?" She said, "Yeah, he's perfectly normal 
 Indeed.
 
 [01:25:40] Derrel Sims:  
-And she said, "I don't think there would be a problem." Well, I already have hair samples currently, and the next thing we'll do is get a swab inside the mouth and send it off.
+And she said, "I don't think there would be a problem." Well, I already have hair samples currently, and the next thing we'll do is get a swab inside the mouth and send it off, and-
 
 [01:25:49] Art Bell:  
-Oh, so you haven't done that yet?
+Oh, so you haven't done that yet? Because-
 
 [01:25:50] Derrel Sims:  
 We're fixing to do that.

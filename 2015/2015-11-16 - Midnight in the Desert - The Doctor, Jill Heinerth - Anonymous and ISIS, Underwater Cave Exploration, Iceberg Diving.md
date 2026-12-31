@@ -2078,8 +2078,8 @@ Hi. Yes, a friend of mine got me hooked on your show, and
 [02:10:05] Art Bell:  
 Thank him for me, please.
 
-[02:10:07] Caller 6:  
-Yeah, it's a great honor to be on your show. I run a route every night, and honestly, it's the same route every night. And the only thing that makes it more interesting is the topics you seem to talk about. But
+[02:10:06] Caller 6:  
+I run- Yeah, it's a great honor to be on your show. I run a route every night, and honestly, it's the same route every night. And the only thing that makes it more interesting is the topics you seem to talk about. But
 
 [02:10:22] Art Bell:  
 Thank you. I do understand if you're a long-haul driver having a talk show. You can only listen to music so long, and then you start to fall asleep anyway. So having something that is actually a story keeping your brain engaged, it works.
@@ -2337,9 +2337,15 @@ Okay. Do you have a question for my guest?
 I was going to ask. Yeah, I was going to ask Jill. Somebody told me about 20, 30 years ago that there was a lava tube that connected two of the Hawaiian Islands.
 
 [02:25:51] Art Bell:  
-Huh. Wow.
+Huh.
 
 [02:25:52] Caller 10:  
+Yeah.
+
+[02:25:52] Art Bell:  
+Wow.
+
+[02:25:53] Caller 10:  
 It could be walked.
 
 [02:25:55] Jill Heinerth:  

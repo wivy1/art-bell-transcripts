@@ -1223,16 +1223,28 @@ Okay,
 However,
 
 [01:11:44] Caller 8 (Byron P. Moore):  
-What about the ones that have been there five years? It's still the UPS won't let them drive.
+What about the ones that have been there five years? It's still the UPS won't let them drive full time.
 
 [01:11:49] Caller 12:  
-There's only so many full-time jobs available. Okay, now, okay, let me give you an example. Okay,
+There's only so many full-time jobs available. Okay, now, for instance-
+
+[01:11:52] Caller 8 (Byron P. Moore):  
+Okay.
+
+[01:11:52] Caller 12:  
+Let me give you an example. Okay,
 
 [01:11:54] Caller 8 (Byron P. Moore):  
 Okay,
 
 [01:11:54] Caller 12:  
-Let's say you're a preloader in the morning. You go in from what do they start? Two in the morning, three in the morning, and they work till about eight. Okay, now if they're going to make the guys full time, that means they'd have to have that guy go home for about eight hours and have him come back in the p.m. and work the sort. That doesn't make any sense. You know, if the if that's the only way they can convert those part-time jobs into full-time jobs, and that's just not feasible for UPS. Now I'm all for more full-time jobs, but you got to admit, with the in the last two years, and my I don't know about your center, but in my center, they've hired about 15 new drivers in about a year and a half, full time drivers.
+Let's say you're a preloader in the morning.
+
+[01:11:57] Caller 8 (Byron P. Moore):  
+Mm-hmm.
+
+[01:11:57] Caller 12:  
+Okay, you go in from what do they start? Two in the morning, three in the morning, and they work till about eight. Okay, now if they're going to make the guys full time, that means they'd have to have that guy go home for about eight hours and have him come back in the p.m. and work the sort. That doesn't make any sense. You know, if the if that's the only way they can convert those part-time jobs into full-time jobs, and that's just not feasible for UPS. Now I'm all for more full-time jobs, but you got to admit, with the in the last two years, and my I don't know about your center, but in my center, they've hired about 15 new drivers in about a year and a half, full time drivers.
 
 [01:12:32] Caller 8 (Byron P. Moore):  
 Now,
@@ -1505,7 +1517,13 @@ Yeah, and it's tough.
 How long do you think the union can realistically hold out, David, without the membership beginning to splinter and fall apart, or without so much damage being done that nobody can recover?
 
 [01:36:54] David Bowden:  
-Well, I, you know, I wake up and say my prayers every day. It's I feel that on this issue, I feel the union has the moral high ground, and I feel that the country is behind us on this issue. The community in the national area is behind us. The whole labor movement in this country is behind us, and from what I hear from the labor secretary and just my own gut feeling, I feel President Clinton believes in this issue that part-time America just doesn't work, and we're not opposed to part-time.
+Well, I, you know, I wake up and say my prayers every day. It's I feel that on this issue, I feel the union has the moral high ground, and I feel that the country is behind us on this issue. The community in the Nashville area is behind us. The whole labor movement in this country is behind us, and from what I hear from the labor secretary and just my own gut feeling, I feel President Clinton believes in this issue that part-time America just doesn't work.
+
+[01:37:31] Art Bell:  
+All right.
+
+[01:37:32] David Bowden:  
+And we're not opposed to part-time.
 
 [01:37:34] Art Bell:  
 I understand. All right. Wildcard line, you're on the air with David Bowden. Hi. Hello there.
@@ -1523,10 +1541,10 @@ All right. I'm a full-time driver here in Texas. Been driving 15 years.
 You still there?
 
 [01:37:51] Caller 14:  
-Yeah. Yeah. Okay. I've got a couple things I want to say. First of all, on the issue of President Clinton being getting involved in this, Teamsters, I believe, backed President Clinton, so I don't see him getting involved in this in the near future whatsoever. Secondly, I was on vacation when the strike authorization went out for vote, and I do want to vote whether to ratify the contract or not. Thirdly, when I got back from vacation, I had calls on my machine from union members stating that if I did not show up at the picket line, my insurance benefits would cease. Let's see. All right.
+Yeah. Yeah. Okay. I've got a couple things I want to say. First of all, on the issue of President Clinton being getting involved in this, Teamsters, I believe, backed President Clinton, so I don't see him getting involved in this in the near future whatsoever. Secondly, I was on vacation when the strike authorization went out for vote, and I do want to vote whether to ratify the contract or not. Thirdly, when I got back from vacation, I had calls on my machine from union members stating that if I did not show up at the picket line, my insurance benefits would cease. Let's see.
 
 [01:38:44] Art Bell:  
-Listen, we're toward the bottom of the hour here. Can you both hold on?
+All right. Listen, we're toward the bottom of the hour here. Can you both hold on?
 
 [01:38:47] Caller 14:  
 All right.
@@ -1547,7 +1565,7 @@ Well, okay.
 On the other hand, if you have to go, I understand.
 
 [01:38:58] David Bowden:  
-No. Well, I mean, that's fine. I'll hope.
+No. Well, I mean, that's fine. I'll hold.
 
 [01:39:00] Art Bell:  
 All right, David. Hold on then. David Bowden, who is a member of the Southern Negotiating Committee and dead flat tired in Nashville, where they had the tragedy earlier today, and my caller from Texas, both will be back after the break.
@@ -1556,10 +1574,16 @@ All right, David. Hold on then. David Bowden, who is a member of the Southern Ne
 That's what a lot of UPS employees are doing right now: is counting flowers on the wall and not much else. I have with me David Bowden, who is the a member of the Southern Negotiating Committee. He's in Nashville, where a tragedy occurred earlier today, and he's had a rough, long day. So I appreciate you're sticking it out, David. We'll be right back. Still there?
 
 [01:40:40] David Bowden:  
-Yeah. Anything for the calls, Art?
+Yeah. Anything for the cause, Art.
 
 [01:40:43] Art Bell:  
-All right. Well, at least a lot of people are getting to hear you. Here is the employee from Texas back on the air again. Yeah, we both hear you just fine.
+All right. Well, at least a lot of people are getting to hear you. Here is the employee from Texas back on the air again.
+
+[01:40:50] Caller 14:  
+Yes, can you hear me, Art?
+
+[01:40:52] Art Bell:  
+Yeah, we both hear you just fine. Go ahead.
 
 [01:40:53] Caller 14:  
 Okay. Let me go on here. Okay. I was. I've been given a shift to work down at the picket line, which I will honor the picket line because I will not cross with my fellow employees down there. I'm fortunate. My wife's a professional lady, so I can withstand this a bit longer than most of the guys. I've been given a 21-hour shift for the week, Monday through Sunday, at a rate of $55 a week. Most of the people who cross the picket line down here at my hub are part-timers, and these are the people of which the union says this thing is a part-time issue. Which the guys I work with down here in Texas feel that it's a pension issue here involved. We've got three to four hundred drivers, I believe, here that run out of the hub, and I think 14 of them have crossed the picket line down here. I myself would rather see UPS control the pension here, because now as it is, my monies that go into the pension plan that are controlled by Teamsters not only goes for the Teamster membership that works at UPS, but for all Teamster employees throughout the U.S. And I believe that a UPS-run pension plan would better benefit the UPS employees because the monies that we would put into this pension plan would go to UPS employees solely.
@@ -2261,10 +2285,10 @@ That keep these companies above water and keep those salaries meager as they mig
 Well, by the same token, in our company that's it's got his hands in a lot of things, you know, we've had to watch our stocks like drop through the basement because you know, two the big wigs have been caught with their hand in the Medicare pie where it shouldn't have been.
 
 [02:32:32] Art Bell:  
-Well,
+Well, that's-
 
 [02:32:32] Caller 24:  
-That's
+You know, I'm-
 
 [02:32:32] Art Bell:  
 Yeah, but that's called go to jail time.

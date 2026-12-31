@@ -827,9 +827,9 @@ And he was also a message. He was given to us for a reason. That reason was he w
 Well, it is an important issue insofar as the UFO community, the science community, the alternative science community, and I think I could put Richard there, taking these shots, constantly taking these shots. It's kind of like asking who killed Kennedy? Was Stephens a lone gunman, or is he part of something bigger? I think that's probably an important question, Richard. Or is that an admission?
 
 [01:46:40] Richard C. Hoagland:  
-Is and again, it's based on the trend curve. Stephens came with two carrots and one very big hammer. The carrots were he claimed to be inside NASA. He claimed to have connections to NORAD fence data, whatever that is, it makes you think of a prairie in Montana. He claimed to basically corroborate abductions, that there are black ops going on, that NASA is honest, but there might be some funny things at the edges. In other words, he provided all the right carrots, but then he took out after Enterprise in a absolutely vicious and underhanded and totally deceitful manner, starting with the accusation that we have faked this radar data, which of course we have not. It is in the Unisys computers, it's in the Nav of Navy Mill site, it's in the CONUS data, it's standard archivable material of systems that we couldn't possibly get access to, and can be checked by anybody who wants to check.
+Is and again, it's based on the trend curve. Stephens came with two carrots and one very big hammer. The carrots were he claimed to be inside NASA. He claimed to have connections to NORAD fence data, whatever that is, it makes you think of a prairie in Montana. He claimed to basically corroborate abductions, that there are black ops going on, that NASA is honest, but there might be some funny things at the edges. In other words, he provided all the right carrots, but then he took out after Enterprise in a absolutely vicious and underhanded and totally deceitful manner, starting with the accusation that we have faked this radar data, which of course we have not. It is in the Unisys computers, it's in the Nav of Navy Mill site, it's in the CONUS data, it's standard archival material of systems that we couldn't possibly get access to, and can be checked by anybody who wants to check.
 
-So then the question was, well, why is he on a tear about us and the radar and Turret Peak and E.U. Pegasus and what was going on in central Arizona? And that indicated that it was an agency effort to disinform, because we're so close on this radar to something very big.
+So then the question was, well, why is he on a tear about us and the radar and Turret Peak and E.U. Pegasi and what was going on in central Arizona? And that indicated that it was an agency effort to disinform, because we're so close on this radar to something very big.
 
 And in the same time frame, we got this email, this actually set of emails, which you read in part on the air the other night, of an expert who's been heavily involved in this cutting-edge hyperdimensional technology, who says he cannot go public because his lifespan would be about 48 hours if he did.
 
@@ -838,8 +838,11 @@ So you put these two things together, and it tells me that Mr. Stephens was not 
 [01:48:53] Art Bell:  
 Peter,
 
+[01:48:53] Richard C. Hoagland:  
+And it almost worked.
+
 [01:48:53] Stephen Bassett:  
-I'd like to jump in here.
+I'd like to jump in here if I could.
 
 [01:48:54] Art Bell:  
 All right, go ahead.

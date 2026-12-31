@@ -311,7 +311,7 @@ We have a lot of days like that.
 The clouds I noticed them because they were oval. They were so perfectly shaped, and there were five of them, but they were lined from top to bottom like one, three, and five. The second cloud was to the left of one and three.
 
 [00:22:54] Art Bell:  
-Lenticular clouds. They come from wind.
+Ventricular clouds. They come from wind.
 
 [00:22:57] Caller 6 (Sherry):  
 Well, what happened while I was watching them, they compressed. The one- the second cloud got underneath the first, and then the fourth cloud lined up underneath the third.

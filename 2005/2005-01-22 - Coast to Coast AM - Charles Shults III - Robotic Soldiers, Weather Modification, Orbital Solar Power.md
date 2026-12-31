@@ -803,10 +803,22 @@ God, how do you fight something like that?
 Well, it'd be extremely difficult. And if our soldiers were equipped with these types of machines and recognize that right now they already have guns with a video camera and an eyepiece on the helmet, so the man can hold the gun around the corner, see his target, and shoot while he remains safely around the corner.
 
 [00:58:52] Art Bell:  
-Sir Charles, yes. How invulnerable would a robot like this potentially be?
+Sir Charles?
+
+[00:58:53] Charles Shults III:  
+Yes.
+
+[00:58:54] Art Bell:  
+How invulnerable would a robot like this potentially be?
 
 [00:59:00] Charles Shults III:  
-Well, we have some pretty good armor, and if you keep in mind that the essential systems that keep the machines running can be encased in very heavy armor, then you can imagine that they could probably stand anything right up to a grenade, a direct grenade hit. Of course. That's just imagining based on the known technology.
+Well, we have some pretty good armor, and if you keep in mind that the essential systems that keep the machines running can be encased in very heavy armor.
+
+[00:59:09] Art Bell:  
+Uh-huh.
+
+[00:59:09] Charles Shults III:  
+Then you can imagine that they could probably stand anything right up to a grenade, a direct grenade hit. Of course. That's just imagining based on the known technology.
 
 [00:59:19] Art Bell:  
 Yes, of course, of course. Up to a grenade. My goodness. It certainly would be interesting to be along for the ride on the deployment of these robots. Is this kind of an exciting story for you?
@@ -1403,10 +1415,16 @@ Holy mackerel!
 There has been a lot of progress, and this is one of the reasons why I wanted to come on the show and let you know about this. A lot has been done.
 
 [01:36:16] Art Bell:  
-I don't know where to begin. Could a private individual or individuals like yourselves get is permission the right word to do this?
+I don't know where to begin. Could a private individual or individuals like yourselves get - is permission the right word? - to do this kind-
 
 [01:36:29] Charles Shults III:  
-Understand that all of this is going to be done by private industry. The government actually stands to gain from this, and I'll back up a little and tell you why.
+Well, understand that all of this is going to be done by private industry. The government -
+
+[01:36:32] Art Bell:  
+Right.
+
+[01:36:32] Charles Shults III:  
+Actually stands to gain from this, and I'll back up a little and tell you why.
 
 [01:36:36] Art Bell:  
 Okay.
@@ -1685,7 +1703,7 @@ Well, true.
 And understand once again that the energy level that's coming out of this, while overall it's a huge amount of energy, the density of it is so low that it's not going to be harmful. It's very hard to make a weapon out of sunlight if it's just plain sunlight, and the microwave energy, being as diffuse as it is, is just a convenient package to carry the energy in for the electrical grid, or for making hydrogen, or for controlling the hurricane.
 
 [01:53:06] Art Bell:  
-Now, you would have to answer some questions. I mean, there would be people with questions about this technology, and you know, to be fair, the government might have interest, and even more interest, because of the possibility of weaponizing something like that. Because it'd be a great cover for a weapon in space. We're not supposed to have them, right?
+Now, you would have to answer some questions. I mean, there would be people with questions about this technology, and you know, to be fair, the government might have interest, and even more interest, because of the possibility of weaponizing something like that. Because it'd be a great cover for a weapon in space. See, we're not supposed to have them, right?
 
 [01:53:24] Charles Shults III:  
 That's correct. Weapons in space are pretty much prohibited.

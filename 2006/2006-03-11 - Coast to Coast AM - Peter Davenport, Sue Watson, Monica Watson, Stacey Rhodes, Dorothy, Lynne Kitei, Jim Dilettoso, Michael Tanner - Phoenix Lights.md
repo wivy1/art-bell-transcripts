@@ -80,7 +80,7 @@ But it was very quite low enough for me to hit it, right? Well, the thing change
 Well, yeah, I mean, it's going to zap the light, right?
 
 [00:18:54] Caller 1 (Dave):  
-Well, probably. Here's what I figure happened. It turned around to see what we're and figured, okay, they can't be intelligent because you know here we are with a utterly silent craft, probably running on you know magnetic, you know, a magnetic field, and these guys are going to paint us with a light and they're unarmed. Okay, let's just keep going, you know. Anyway, so they left. But now here's the odd thing about it. Another odd thing was that partially trained aircraft control. So I know that most of every continental United States craft has to have a port and starboard light, green and red light, so another pilot can tell which way that craft is going.
+Well, probably. Here's what I figure happened. It turned around to see what we're and figured, okay, they can't be intelligent because you know here we are with a utterly silent craft, probably running on you know magnetic, you know, a magnetic field, and these guys are going to paint us with a light and they're unarmed. Okay, let's just keep going, you know. Anyway, so they left. But now here's the odd thing about it. Another odd thing was that partially trained air traffic control. So I know that most of every continental United States craft has to have a port and starboard light, green and red light, so another pilot can tell which way that craft is going.
 
 [00:19:24] Art Bell:  
 Correct.
@@ -1295,10 +1295,10 @@ Yeah. You obviously agree on the details here. You obviously saw the same thing.
 The lights in the front were clearer, and the ones that went all the way around the vehicle were more like, like I say, those parking lot lights - that kind of a yellowish.
 
 [01:11:36] Stacey Rhodes:  
-Yeah, the amber,
+Yeah, the amber, the Harvest Moon color.
 
-[01:11:37] Sue Watson:  
-The hard, the amber color.
+[01:11:38] Sue Watson:  
+Yeah, the amber. Uh-huh.
 
 [01:11:40] Art Bell:  
 All right. Peter, anything else we need to ask?

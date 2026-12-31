@@ -1107,10 +1107,16 @@ Yeah, that's the prediction. Several new species, as a matter of fact. But becau
 You are.
 
 [01:00:44] Caller 15 (Alex):  
-And I'm a kind of psychic that you will not find anymore. I divine species splits. Now there used to be lots of these type of psychics around, but I'm the only one that I know of now. And I've actually looked and see they used to divine which way the species would go, developed on regular information. And well, of course, it makes sense. And I've made a few predictions, of course, and they've come about. But these are minor things like flatworms and microorganisms. But in cats, there's a type of cat in South America that we're going to see pretty soon here, and it's going to be the most amazing new thing.
+And I'm-
 
-[01:01:16] Art Bell:  
-Also, it's going to be all right. Cool. It's going to be a new cat then, huh?
+[01:00:45] Art Bell:  
+Correct.
+
+[01:00:45] Caller 15 (Alex):  
+I'm a kind of psychic that you will not find anymore. I divine species splits. Now there used to be lots of these type of psychics around, but I'm the only one that I know of now. And I've actually looked and see they used to divine which way the species would go, developed on regular information. And well, of course, it makes sense. And I've made a few predictions, of course, and they've come about. But these are minor things like flatworms and microorganisms. But in cats, there's a type of cat in South America that we're going to see pretty soon here, and it's going to be the most amazing new thing ever.
+
+[01:01:17] Art Bell:  
+Oh, so it's going to be- All right. Cool. It's going to be a new cat then, huh?
 
 [01:01:20] Caller 15 (Alex):  
 Yeah, the most intelligent cat anywhere. It's going to come around, around late in 2005.
@@ -1436,7 +1442,13 @@ Without- And you've not ingested anything that otherwise would cause you not to 
 No, absolutely, I haven't been drinking.
 
 [01:19:04] Art Bell:  
-Yeah. All right, we'll look for a seven point or better somewhere in California. You think Central California?
+Yeah. All right, we'll look for a seven point or better somewhere in California. You think-
+
+[01:19:11] Caller 20 (Diane):  
+Central California.
+
+[01:19:11] Art Bell:  
+Central California?
 
 [01:19:13] Caller 20 (Diane):  
 I don't think it's Mammoth, and I don't think it's Paso Robles again. I think it's something that's not quite as well known.
@@ -2810,7 +2822,7 @@ Well, you could either keep it as 99 or go back to the great sucking sound and c
 No, I can't change anything. So it's going to be 99.
 
 [02:25:13] Caller 43:  
-Okay. You misunderstood me the last time I called. It's not going to be a great sucking sound that's going to be coming. I believe God is going to bring everybody together who are Christians, Jews, and we're going to be.
+Okay. You misunderstood me the last time I called. It's not going to be a great sucking sound that's going to be coming. I believe God is going to bring everybody together who are Christians, Jews, and we're going to be having-
 
 [02:25:26] Art Bell:  
 Is this something you've seen now?
@@ -3339,7 +3351,7 @@ Okay.
 Happy New Year to you and Ramona.
 
 [02:47:03] Art Bell:  
-Thank you very-
+Thank you very- Same to you.
 
 [02:47:04] Caller 51 (Cindy):  
 I can't believe I got through. I'm so excited.

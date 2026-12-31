@@ -398,7 +398,13 @@ I guess I don't understand the- I don't understand the line of thought. Why we s
 All right, well, that's right. You don't understand. Why don't we legalize drugs because we would have a bunch of people hooked on very nasty drugs? Want to legalize PCP, heroin, crack? Have you lost your mind? Don't you know what kind of America you would have if you did that? So your arguments fall down like so many tenpins with a well placed strike. I'm sorry, it just doesn't work. Talk about the decriminalization of marijuana, separating it from the other drugs. Yes, maybe. Legalizing all hard drugs? No, I'm sorry. East of the Rockies, you're on the air.
 
 [00:38:09] Caller 7:  
-Yeah, Art. Hello. Yeah, could you open up the alien line?
+Yeah, Art.
+
+[00:38:10] Art Bell:  
+Hello.
+
+[00:38:11] Caller 7:  
+Yeah, could you open up the alien line?
 
 [00:38:12] Art Bell:  
 No.
@@ -502,10 +508,10 @@ Mm-hmm.
 I am a science journalist in Philadelphia, and I have been trying to identify some material that was brought to me to identify.
 
 [00:44:58] Unknown Speaker 1 (recording):  
-Uh-huh. And
+Uh-huh.
 
 [00:44:59] Linda Moulton Howe (recording):  
-I I was referenced to Sandia from many people as being possibly an area that might have more information about this than I've been able to find out so far. And I'll tell you what we've learned, and then maybe you could give me your insights. They have two pieces that are approximately 1.5 inches long, by about 1 inch wide, and the thickness is approximately 2 to 3 millimeters because it is not perfectly even. Then, in a scanning electron microscope EDS analysis so far, it is made up of fifteen or twenty layers alternating this way, 1 to 2 microns of what appears so far to be pure bismuth, and the next layer is 100 to 200 microns of magnesium zinc, and the percentage of magnesium zinc appears at this point. They're going to do some more refined analysis to be approximately 95 to 96% magnesium, and maybe 3% or so zinc. That's why they're going to do some more analysis because they're a little puzzled.
+And I was referenced to Sandia from many people as being possibly an area that might have more information about this than I've been able to find out so far. And I'll tell you what we've learned, and then maybe you could give me your insights. They have two pieces that are approximately 1.5 inches long, by about 1 inch wide, and the thickness is approximately 2 to 3 millimeters because it is not perfectly even. Then, in a scanning electron microscope EDS analysis so far, it is made up of fifteen or twenty layers alternating this way, 1 to 2 microns of what appears so far to be pure bismuth, and the next layer is 100 to 200 microns of magnesium zinc, and the percentage of magnesium zinc appears at this point. They're going to do some more refined analysis to be approximately 95 to 96% magnesium, and maybe 3% or so zinc. That's why they're going to do some more analysis because they're a little puzzled.
 
 [00:46:14] Unknown Speaker 1 (recording):  
 Yeah.
@@ -657,10 +663,10 @@ That's what I need. Okay. And you are James Payne at the Department of Defense M
 We're also located at Purdue. We have four centers here for materials. We have a metal center, the metal matrix center, a ceramics center, and a high-temperature materials center.
 
 [00:52:51] Linda Moulton Howe (recording):  
-Okay, so you guys-if anybody should be able to come up with somebody who's doing this research, you all
+Okay, so you guys-if anybody should be able to come up with somebody who's doing this research, you all should.
 
 [00:52:56] James Payne (recording):  
-Should. Yeah, that's our job to keep the DoD informed on what research is going on in materials.
+Yeah, that's our job to keep the DoD informed on what research is going on in materials.
 
 [00:53:04] Linda Moulton Howe:  
 So there are some slices, Art, of some of the conversations.
@@ -903,7 +909,7 @@ It's going to cost between $25,000 and $75,000 per year per patient.
 Right per patient, and we've got more patients than the medical profession can even deal with at this point.
 
 [01:02:57] Art Bell:  
-All right. Well, actually, of five hundred five hundred and that contracted AIDS through December of last year. 62% of that number are now dead. It's leading cause of death for all men between 25 and 44. Third leading cause of death for all women between 25 and 44. Now they've got these new drugs, protease inhibitors, which, along with AZT and one other drug, are actually driving AIDS in the blood down to undetectable levels. In other words, people are getting better. So the next question is, how do we afford this? Assuming that we've got a drug that keeps AIDS at bay, at best, and keep somebody healthy. 25,000 to 75,000 a year per patient. Where do we get the money? Do we spend the money? Can we afford it? It's all you, the taxpayers. It's kind of like asking if they found a cure for cancer, or not a cure is a wrong word. If they found a way to keep cancer in an arrested condition, which is essentially what they're doing here with AIDS, would we as taxpayers be willing to foot the bill? Or heart disease, or anything else that will kill you, left to progress to its natural end. It's really good question. A lot of money for you guys, the taxpayers. I'm in there too. West of the Rockies, you're on the air. Hi. Missed you. East of the Rockies, you're on the air. Hi.
+All right. Well, actually, of five hundred- 513,486 that contracted AIDS through December of last year, 62% of that number are now dead. It's leading cause of death for all men between 25 and 44. Third leading cause of death for all women between 25 and 44. Now they've got these new drugs, protease inhibitors, which, along with AZT and one other drug, are actually driving AIDS in the blood down to undetectable levels. In other words, people are getting better. So the next question is, how do we afford this? Assuming that we've got a drug that keeps AIDS at bay, at best, and keep somebody healthy. 25,000 to 75,000 a year per patient. Where do we get the money? Do we spend the money? Can we afford it? It's all you, the taxpayers. It's kind of like asking if they found a cure for cancer, or not a cure is a wrong word. If they found a way to keep cancer in an arrested condition, which is essentially what they're doing here with AIDS, would we as taxpayers be willing to foot the bill? Or heart disease, or anything else that will kill you, left to progress to its natural end. It's really good question. A lot of money for you guys, the taxpayers. I'm in there too. West of the Rockies, you're on the air. Hi. Missed you. East of the Rockies, you're on the air. Hi.
 
 [01:04:50] Caller 12:  
 Hi, Art. I heard a little while back on Lowell Ponte, the libertarian talk show host. That's just before your show.
@@ -1631,13 +1637,19 @@ Take care.
 Known to affect brain cells nearly instantaneously, as you turn around and face a grand jury, you know, all the information goes out of your head, and you cannot recall. That is the key operative phrase. If you don't want to say something, you just say, "I don't recall." And if you don't recall, well, you really can't be charged for something you don't recall. And if you don't recall it, then you can't describe it, and you later cannot be shown to be having been untruthful, which would of course land you in jail. So, forgetfulness is a common disease in front of any jury. First-time caller line, you're on the air. Hello.
 
 [01:32:14] Caller 27:  
-Hello, It's good to get you on the air.
+Hello. Listen, it's good to get you on the air.
 
 [01:32:18] Art Bell:  
 Where are you?
 
 [01:32:19] Caller 27:  
-I'm in San Francisco. Okay. And the reason I wanted to talk to you is because I had heard you asking why it is that that the polls don't show Clinton going down because of the things that he's doing.
+I'm in San Francisco.
+
+[01:32:21] Art Bell:  
+Okay.
+
+[01:32:22] Caller 27:  
+And the reason I wanted to talk to you is because I had heard you asking why it is that that the polls don't show Clinton going down because of the things that he's doing.
 
 [01:32:37] Art Bell:  
 Yes.
@@ -3031,10 +3043,10 @@ That's it. Thanks a lot.
 Okay. Stop, stop smoking that stuff, sir. Wildcard line, you're on the air.
 
 [02:20:19] Caller 51 (Jim):  
-Hi,
+Hi, Art.
 
 [02:20:20] Art Bell:  
-Ernie. Hello,
+Hello.
 
 [02:20:21] Caller 51 (Jim):  
 Jim from L.A.
@@ -3566,7 +3578,13 @@ Hello, Art.
 Yes, sir. Turn your radio off.
 
 [02:37:46] Caller 59 (Alan):  
-I'm in. Oh, well, I'm on a cellular phone. I didn't expect you to answer so well. First, just one question: How's your mom?
+Yes, sir. Yeah, I'm in- oh, well, I'm on a cellular phone.
+
+[02:37:49] Art Bell:  
+Yes.
+
+[02:37:49] Caller 59 (Alan):  
+I didn't expect you to answer so well. First, just one question: How's your mom?
 
 [02:37:53] Art Bell:  
 Oh, my mom is fine.

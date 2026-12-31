@@ -544,7 +544,7 @@ Yes.
 So you're right, but really, still this belief is somewhat heretical, but obviously shared by a majority of the population. Now I wonder if that represents a sea change in what people believe. I mean, out of that many emails, 2,500 emails, to receive that many people who just simply, firmly, without any doubt, believe that, is a study in itself. It really is. West of the Rockies, you're on the air. Hi.
 
 [00:35:29] Caller 10:  
-Yeah. The Bible says that in the afterlife, the lion will lay down with the lamb, but they'll be vegetarians. They'll eat straw, and little children will play with snakes and not be bit. And it also says in this life we can ask the animals and the birds to teach us. So the Bible nowhere says that they do not have souls. You will see your animals in the afterlife. That is a biblical view.
+Yeah, Art, the Bible says that in the afterlife, the lion will lay down with the lamb, but they'll be vegetarians. They'll eat straw, and little children will play with snakes and not be bit. And it also says in this life we can ask the animals and the birds to teach us. So the Bible nowhere says that they do not have souls. You will see your animals in the afterlife. That is a biblical view.
 
 [00:35:56] Art Bell:  
 Okay. Well, I knew that I would have somebody come along and say essentially what you've said, but-
@@ -556,7 +556,7 @@ That's true.
 But well, it may well be. But there are others.
 
 [00:36:03] Caller 10:  
-To show you how people are ignorant about the Bible, the Bible says there's a new heaven and a new earth, and we don't go directly to heaven. We go to a new earth. Most people, most Christians believe they're going to heaven. That is the wrong choice. You want to go to the new earth for the thousand-year reign of Jesus.
+But it - to show you how people are ignorant about the Bible, the Bible says there's a new heaven and a new earth, and we don't go directly to heaven. We go to a new earth. Most people, most Christians believe they're going to heaven. That is the wrong choice. You want to go to the new earth for the thousand-year reign of Jesus.
 
 [00:36:19] Art Bell:  
 The new earth?
@@ -1348,10 +1348,22 @@ And you're saying that's still classified.
 It's proprietary.
 
 [01:23:57] Art Bell:  
-Proprietary. The next. I see.
+Proprietary. The next -
+
+[01:23:57] Edward A. Dames:  
+My agency.
+
+[01:23:58] Art Bell:  
+I see. The -
 
 [01:23:59] Edward A. Dames:  
-Because we want to patent the psi switch, and we also want to interfere with, in terms of countermeasures, we would like to be able to interfere with those guys too.
+Because we want to patent the psi switch, and we also want to
+
+[01:24:02] Art Bell:  
+And I can see why.
+
+[01:24:03] Edward A. Dames:  
+Interfere with, in terms of countermeasures, we would like to be able to interfere with those guys too.
 
 [01:24:09] Art Bell:  
 All right, now I want to know something about those guys. How far ahead of us in this area are the Chinese?
@@ -1372,7 +1384,7 @@ All right. Let me-
 In terms of, in terms of remote interference, but they're 15 years behind MIA in terms of expert remote viewing. So, you know, there's some cards on the table here.
 
 [01:24:37] Art Bell:  
-What I'm going to ask again: What would be a typical current capability of the Chinese team to interfere with something? Give me an example of what could actually be done. You said a navigation system.
+What I'm going to ask again: What would be a typical current capability of the Chinese team to interfere with something? Give me an example of what could actually be done. You said a navigation system would be -
 
 [01:24:51] Edward A. Dames:  
 Navigation systems where you don't have redundancy are perfect. Where any non redundant critical delicate system, it doesn't matter if they're Faraday shielded or not, because mind doesn't care about Faraday shields. You know.
@@ -2110,7 +2122,13 @@ Then you're giving permission for it to be destroyed, right, caller?
 Yes.
 
 [01:59:43] Edward A. Dames:  
-Yeah. It would take me 40 minutes to achieve lock-on to make sure lock on, and then probably another fifteen to start the effect rolling. All right. I would use two other viewers in tandem.
+Yeah. It would take me 40 minutes to achieve lock-on to make sure lock on, and then probably another fifteen to start the effect rolling.
+
+[01:59:54] Art Bell:  
+All right.
+
+[01:59:55] Edward A. Dames:  
+But I would use two other viewers in tandem.
 
 [01:59:59] Art Bell:  
 All right. Let's do it. Let's do it, Ed. You don't even have to do it right now. I'll give you. I don't know. I'll give you a week.
@@ -2314,7 +2332,7 @@ That's quite remarkable.
 I have a question for you, Art. Years ago, you said you never wanted to learn this because there's some things you just don't want to know. Have you changed your mind?
 
 [02:09:04] Art Bell:  
-No, I have not. I appreciate your question. The answer is no, I have not. I think that this ability is real. I guess I've thought that for a very long time now. It is real, but no, I don't want to know. There are some things, even many things, about the future that I don't want to know. I don't know why I don't want to know them, but I don't.
+That's - no, I have not. I appreciate your question. The answer is no, I have not. I think that this ability is real. I guess I've thought that for a very long time now. It is real, but no, I don't want to know. There are some things, even many things, about the future that I don't want to know. I don't know why I don't want to know them, but I don't.
 
 [02:09:27] Edward A. Dames:  
 I'm the same way. I mean, let's take love life for instance, or that kind of thing. I don't want to look at that. If I'm in a relationship, for instance,
@@ -2539,7 +2557,7 @@ And so we had to be much more exacting. But as far as the naturals out there, th
 A whole bunch of them.
 
 [02:22:33] Edward A. Dames:  
-Most of them are quiet.
+Most of them are quiet because -
 
 [02:22:34] Art Bell:  
 Many of them working quietly for you know in jobs like that, for example?

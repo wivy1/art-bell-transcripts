@@ -263,13 +263,19 @@ Now there is one kind of nuclear weapon that could be used that is possessed bot
 Right.
 
 [00:30:10] Whitley Strieber:  
-Any other kind of nuclear weapon is going to spread nuclear material all over the Middle East because it's not really all that big an area, and they're going to cause immense, immense problems worldwide. With I mean, diplomatic problems for whoever were to be foolish enough to blow one off. But a neutron bomb would provide the shock wave, but not the radiation. Radiation. But I don't think that's the problem. I don't think that's why they're there. I would. My guess is that unless desperate, the Western powers will not use nuclear weapons, and I would guess that they would have to be attacked with nuclear weapons first before they did that. That would just be my thought.
+Any other kind of nuclear weapon is going to spread nuclear material all over the Middle East because it's not really all that big an area, and they're going to cause immense, immense problems worldwide. With I mean, diplomatic problems for whoever were to be foolish enough to blow one off. But a neutron bomb would provide the shock wave, but not the-
+
+[00:30:37] Art Bell:  
+Radiation.
+
+[00:30:37] Whitley Strieber:  
+Radiation. But I don't think that's the problem. I don't think that's why they're there. I would. My guess is that unless desperate, the Western powers will not use nuclear weapons, and I would guess that they would have to be attacked with nuclear weapons first before they did that. That would just be my thought.
 
 [00:30:58] Art Bell:  
-My guess too. With respect to the activity going on over Iran,
+My guess too. With respect to the activity going on over Iran, how intense-
 
 [00:31:04] Whitley Strieber:  
-It's because the Iranians might be aggressive about use of nuclear weapons.
+It's because the Iranians might be aggressive about use of nuclear weapons, would be my thought.
 
 [00:31:08] Art Bell:  
 Yeah. How intense is the activity in Iran?
@@ -350,10 +356,10 @@ Yeah, that's right.
 So, but it probably is not very real, and the accuracy, the chances of there being able to build a missile with a and launch a bomb like into Europe anytime. When-
 
 [00:40:21] Art Bell:  
-No, it's a good point, Whitley. It'll probably be Tel Aviv. That's a and
+No, it's a good point, Whitley. It'll probably be Tel Aviv. That's a really good ques- Listen-
 
 [00:40:25] Whitley Strieber:  
-Dirty bomb in Tel Aviv that can be delivered physically overland.
+A dirty bomb in Tel Aviv that can be delivered physically overland.
 
 [00:40:31] Art Bell:  
 All right, folks. It's `unknowncountry.com`. That's Whitley's website. You're well advised to go there. You'll be up on the latest of everything in the UFO world. Whitley, hey buddy, we've got to go. Thank you for being here.
@@ -670,10 +676,10 @@ Did he describe it as flying, Nick, or floating?
 He just said moving in a fairly steady way, with no obvious form of propulsion. But that's the way he characterised it. I mean, I think bear in mind that he was completely mesmerised by this craft. He was an air force officer with eight years' experience, but he said he'd never seen anything like this in his life. And he is a guy stationed at a military base where they do flying. He describes this thing firing again a narrow beam of light down at the fields. He said this light was sweeping backwards and forwards, as if it was looking for something. He said there was a very low frequency humming sound coming from the craft, one of those unpleasant low frequency sounds that you can feel going through your body as well as hear. And then he said suddenly the beam just switched off, and the craft from a very very slow speed, maybe 20, 30 miles an hour, something like that.
 
 [01:38:48] Art Bell:  
-Yes, well that would be
+Yes, well that would be-
 
 [01:38:49] Nick Pope:  
-Shot away to the horizon.
+Just shot away to the horizon.
 
 [01:38:51] Art Bell:  
 Yeah, there you go, Nick. That would be floating. That would be defying gravity. I know of no craft that can go. And I had one go over my head, just exactly the way you described, Nick. And trust me, it wasn't flying. Flying requires enough forward speed and lift under some sort of wing or foil of some sort to keep an aircraft in the air. What I saw wasn't flying, and it sounds like what he saw was not flying.

@@ -1165,7 +1165,7 @@ Look, the only guy that was right and perfect 100% of the time got nailed to a c
 That's right,
 
 [01:23:15] Sean David Morton:  
-And you know, if you can't stand the heat, you get out of the kitchen. And it's a controversial field. It's something that, and I come you know I come from a background where you know I was originally raised Catholic, and then we became Lutherans, and then we were like Episcopalians, and then my stepfather was Jewish, and then I went to I studied I lived in Egypt when I was a kid, and then I studied Islam when I was there, and had Muslim friends when I lived in Egypt, and then went to Nepal and listened at the
+And you know, if you can't stand the heat, you get out of the kitchen. And it's a controversial field. It's something that, and I come you know I come from a background where you know I was originally raised Catholic, and then we became Lutherans, and then we were like Episcopalians, and then my stepfather was Jewish, and then I went to I studied I lived in Egypt when I was a kid, and then I studied Islam when I was there, and had Muslim friends when I lived in Egypt, and then went to Nepal and, you know, lived in a Tibetan monastery.
 
 [01:23:46] Art Bell:  
 Well all of this so far,

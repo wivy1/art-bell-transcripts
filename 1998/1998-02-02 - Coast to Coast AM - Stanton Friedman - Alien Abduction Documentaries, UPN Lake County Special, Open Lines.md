@@ -1082,7 +1082,13 @@ Well, one thing that's happening to me, and I'm pleased to announce it to your a
 You are?
 
 [01:08:49] Stanton Friedman:  
-Of a television documentary for a network show, unspecified at the moment, being done by White Wolf Pictures in Minneapolis. They've done a lot of nature stuff for PBS, and I will have full control as producer. I won't be executive producer. They're the guys who worry about the money. Sure, but I'm going to be out there. What the 18th, I guess, of February. We're going to be going over. I'll spend three days talking to them, and we'll be, you know, setting down the basic parameters of what we want to say. One of the problems, you know, people can complain about this UPN show, and I'm not blaming them for complaining. It's an insult to our intelligence in many ways, but certainly the very same night there was another show on television on a different network about UFOs, which had Bob Lazar. They were claiming he was a nuclear physicist. He isn't. They had Frank Kaufmann on. They said he was a sergeant at Roswell in 1947 and a member of the secret group of nine. He can talk about the saucer he saw. Of course, he wasn't a sergeant. He got out in October of '45. Loads of other shows in which there is false information. I mean, you know, the ultimate is the United States Air Force has been lying. One of the things I'll send anybody who sends me a self-addressed, number ten envelope to my post office box in beautiful Houlton, Maine. Post office box 958, Houlton, 04730-0958, is a five-page review of the Air Force's fourth explanation for Roswell. You know the crash test dummy volume, The Roswell Report: Case Closed.
+Of a television documentary for a network show, unspecified at the moment, being done by White Wolf Pictures in Minneapolis. They've done a lot of nature stuff for PBS, and I will have full control as producer. I won't be executive producer. They're the guys who worry about the money.
+
+[01:09:10] Art Bell:  
+Sure.
+
+[01:09:11] Stanton Friedman:  
+But I'm going to be out there. What the 18th, I guess, of February. We're going to be going over. I'll spend three days talking to them, and we'll be, you know, setting down the basic parameters of what we want to say. One of the problems, you know, people can complain about this UPN show, and I'm not blaming them for complaining. It's an insult to our intelligence in many ways, but certainly the very same night there was another show on television on a different network about UFOs, which had Bob Lazar. They were claiming he was a nuclear physicist. He isn't. They had Frank Kaufmann on. They said he was a sergeant at Roswell in 1947 and a member of the secret group of nine. He can talk about the saucer he saw. Of course, he wasn't a sergeant. He got out in October of '45. Loads of other shows in which there is false information. I mean, you know, the ultimate is the United States Air Force has been lying. One of the things I'll send anybody who sends me a self-addressed, number ten envelope to my post office box in beautiful Houlton, Maine. Post office box 958, Houlton, 04730-0958, is a five-page review of the Air Force's fourth explanation for Roswell. You know the crash test dummy volume, The Roswell Report: Case Closed.
 
 [01:10:39] Art Bell:  
 Colonel Haynes' time compression.
@@ -2246,13 +2252,19 @@ That was ridiculous. By the way, did you notice when they were supposedly dissec
 No, I didn't notice.
 
 [02:55:13] Caller 23 (Phil):  
-That was the first thing that I saw with the red laser.
+That was the first thing that I saw.
 
-[02:55:16] Stanton Friedman:  
+[02:55:15] Art Bell:  
+With the red laser?
+
+[02:55:16] Caller 23 (Phil):  
 You're right.
 
-[02:55:17] Caller 23 (Phil):  
-Yeah, remember the red laser? If you look at the hand, the hand's going from side to side.
+[02:55:17] Stanton Friedman:  
+Yeah, remember the red laser?
+
+[02:55:18] Caller 23 (Phil):  
+If you look at the hand, the hand's going from side to side.
 
 [02:55:22] Stanton Friedman:  
 Well, sort of cheap special effects.
@@ -2732,7 +2744,13 @@ I was contacted and proselytized. Whatever. Went to work as an insider. 10 years
 Don't misunderstand me about Bob Lazar. I am certainly in full agreement that the government won't tell you about classified work that people have done while working for the government. That isn't my problem with Bob. The problem is his claim for educational credentials at MIT and Caltech when instead he was going to Pierce Junior College. They ain't the same thing.
 
 [03:27:37] Art Bell:  
-So they could have erased his government work. Sure, that much could have been done. But you don't think they could have erased his academic credentials.
+So they could have erased his government work.
+
+[03:27:41] Stanton Friedman:  
+Sure.
+
+[03:27:42] Art Bell:  
+That much could have been done. But you don't think they could have erased his academic credentials.
 
 [03:27:45] Stanton Friedman:  
 That's right, and I talked to MIT about this and to their director of legal affairs. He says it can't happen. There's too much here. You know, when you go to college, it's not a you go through and you get a ticket at the end. You got to take courses. You got to be signed up for this, that, or the other thing. You've got to be visible, and you certainly can't commute between MIT and Cambridge, Mass, and Pierce Junior College at the same time, at 2,500 air miles apart. And so it's I'm in full agreement that there are all kinds of people with high-level security clearances. You try to find out what they're doing for the government if they're working on black projects, for example. You ain't going to find out. That's different from saying if say they got a PhD, Michael Wolf, for example, that but he can't tell you the thesis advisor.

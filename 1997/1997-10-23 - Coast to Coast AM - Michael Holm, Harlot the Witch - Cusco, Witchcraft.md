@@ -329,7 +329,7 @@ Yeah.
 But maybe nature itself carries a theme that would be proper for your music.
 
 [00:35:41] Michael Holm:  
-Nature and history. I mean, those are the two themes that are fertilizing our music: the love of nature, to nature, to animals, and the interest in human history, in the beautiful and horrible stories that you can get out of history of the past, that is, yeah, more or less the foundation of the spirit of Cusco.
+Nature and history. I mean, those are the two themes that are fertilizing our music: the love of nature, to nature, to animals, and the interest in human history, in the beautiful and horrible stories that you can get out of history of the past, that is, yeah, more or less the foundation of the spirit for Cusco.
 
 [00:36:19] Art Bell:  
 All right, east of the Rockies, you are on the air with Michael Holm. Good morning.
@@ -800,6 +800,12 @@ And this was only because you had predicted your dad would be home late.
 Yes, sir. I got sent to my grandmother's house, and then that's when she came out, and I had an old photo album and a lot of letters and a lot of things that were written a long time ago, and that's when I first discovered the bloodline in my family, relating to being satanic and being a witch.
 
 [01:13:54] Art Bell:  
+What was-
+
+[01:13:54] Harlot the Witch:  
+And that's when I began to learn.
+
+[01:13:56] Art Bell:  
 What was there in your bloodline? What is the history of your family?
 
 [01:14:00] Harlot the Witch:  
@@ -1508,10 +1514,10 @@ And if they're not on the right track, the punishment that Satan's rule. If when
 No, I pretty much know it.
 
 [02:16:49] Harlot the Witch:  
-Okay, I respect that. They had better be close to God because believe you me, what's coming when that mark and when the only way you're going to be able to trade for food or
+Okay, I respect that. They had better be close to God because believe you me, what's coming when that mark and when the only way you're going to be able to trade for food or surviving-
 
 [02:17:01] Caller 12:  
-Surviving. Talking about the number.
+You're talking about the number.
 
 [02:17:03] Harlot the Witch:  
 Right, the mark of the beast. There's going to be a lot of Christians, and I'm not calling you Christians. Please, I'm not directing you. Saying, okay, he's a Christian, and okay, I'm just saying a lot of people who believe in God will be put to the ultimate test in that day.
@@ -1544,10 +1550,16 @@ Excuse me.
 I said you view her as the real McCoy. That she believes what she is saying.
 
 [02:17:43] Caller 12:  
-Take a look at her words, Art. I mean, like she has already lied a few times, and in terms of you know, she comes from a long line. She must now be referring to the fact of her reincarnated line, or her parents wouldn't have been surprised at the fact that she was drawing pentagrams.
+Take a look at her words, Art. I mean, like she has already lied a few times, and in terms of you know, she comes from a long line. She must now be referring to the fact of her reincarnated line, or her parents wouldn't have been surprised at the fact that she was drawing pentagrams. They would have taught her.
 
 [02:17:59] Harlot the Witch:  
-Taught her denial. They were in denial, sir, because they couldn't live with the fact that it was actually affecting them right there.
+Denial. Denial.
+
+[02:18:01] Caller 12:  
+Denial.
+
+[02:18:01] Harlot the Witch:  
+They were in denial, sir, because they couldn't live with the fact that it was actually affecting them right there.
 
 [02:18:08] Caller 12:  
 Can I ask you one question before Art goes to another caller?
@@ -1838,13 +1850,19 @@ You're. But to me, I know that you know because I mean we're not supposed to. We
 That's right.
 
 [02:36:38] Caller 14 (Soror S.D.):  
-And it's just you know and I'm fully I'll fully take responsibility of it. You know I had to do what I had to do, and that's how it goes sometimes. You know.
+And it's just you know and I'm fully I'll fully take responsibility of it. You know I had to do what I had to do,
+
+[02:36:42] Harlot the Witch:  
+Can I-
+
+[02:36:42] Caller 14 (Soror S.D.):  
+And that's how it goes sometimes. You know.
 
 [02:36:44] Harlot the Witch:  
 May I ask you a question?
 
 [02:36:45] Caller 14 (Soror S.D.):  
-Yes, sir.
+Sure.
 
 [02:36:46] Harlot the Witch:  
 What did they do to you? Just quickly, please.

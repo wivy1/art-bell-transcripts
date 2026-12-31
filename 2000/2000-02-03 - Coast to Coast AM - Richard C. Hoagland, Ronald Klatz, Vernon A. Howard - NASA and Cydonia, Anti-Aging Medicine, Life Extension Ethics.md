@@ -206,7 +206,7 @@ Except for one teensy weensy little problem. I'm not going to get any royalty ch
 No, you're not. No, you're not. Nor are you going to even apparently up until now get any recognition for this.
 
 [00:15:41] Richard C. Hoagland:  
-Well, I'm glad to see there are people in your audience That
+Well, I'm glad to see there are people in your audience that remember.
 
 [00:15:43] Art Bell:  
 Obviously there are. Of course there are. Whatever anybody may or may not think of you, Richard, in any respect, nobody, nobody can deny you were the first guy out of the chute with Cydonia, with the face, with all the rest of it. Now, what, 13 years ago? So come on, folks. Send a message to the people over there on that website and let them know one link that they didn't get up. Whether you got to consult or not, it should be mandatory that there would be a link to your site, Richard.
@@ -334,7 +334,13 @@ Hear, hear.
 And the fact that he will be supported by a federal case, you know, we're going to make a federal case out of this, as people used to say, is is timed excruciatingly well because it means that when people, all the people in the Bell audience, that go to these town meetings, and ask, you know, Governor Bush and ask John McCain and you know Bill Bradley and Al Gore and the others, these questions which are so crucial that are on the websites, they can point to the fact that this is now in federal court as an adjudicated problem to be decided by review of legal documents and evidence.
 
 [00:28:16] Art Bell:  
-That's going to be quite a hearing. That's all I. That's going to be quite a hearing.
+That's going to be quite a hearing. That's all I'm gonna-
+
+[00:28:20] Richard C. Hoagland:  
+I would-
+
+[00:28:20] Art Bell:  
+That's going to be quite a hearing.
 
 [00:28:22] Richard C. Hoagland:  
 I would simply advise people, you know, leave your antennas and your ears at home, and make it very serious. In other words, there'll be a lot of media there, local media. What you might want to do is, if people do ask you the question, you know, you might connect to the McCain candidacy and simply say that it is time for elected officials at all levels, from the Congress through the President, to address this question, which has now pained us for 50 years, over half a century. We have been embroiled in this enigma. What is really going on, and why won't our elected and appointed officials tell us the truth? And I think that if people, you know, respond with serious answers to the questions of the media at this hearing, that some very interesting things can cascade in our favor.
@@ -1162,13 +1168,25 @@ As do I.
 As do I. I mean, I do believe the technology is driving us in that direction, but whether the social structures, the political structures, attitudes, cultural attitudes, and other resistances, ageism and the like, whether these elements, the cultural elements, will change in time to bring about equitable conditions, I just don't know, and I don't think Dr. Klatz knows either. But he hopes they will, and I just remain a bit skeptical.
 
 [01:32:45] Art Bell:  
-Dr. Howard, I think rightly so. At least by today's standards, if you are in Central Africa right now and you get AIDS, you are going to die. If you're in America and you get AIDS, there is every possibility you'll live a fairly long life with the advances they've made.
+Dr. Howard, I think rightly so. At least by today's standards, if you are in Central Africa right now and you get AIDS, you are going to die. If you're in America and you get AIDS, there is every possibility you'll live a fairly long life with the advances-
+
+[01:33:01] Vernon A. Howard:  
+Quite.
+
+[01:33:02] Art Bell:  
+They've made.
 
 [01:33:02] Vernon A. Howard:  
 Quite.
 
 [01:33:03] Art Bell:  
-So the guy in Africa, he dies because he doesn't have the money, he doesn't have the technology, he doesn't have anything. So he's going to die.
+So the guy in Africa, he dies-
+
+[01:33:06] Vernon A. Howard:  
+Yes.
+
+[01:33:06] Art Bell:  
+Because he doesn't have the money, he doesn't have the technology, he doesn't have anything. So he's going to die.
 
 [01:33:10] Vernon A. Howard:  
 I think what this exchange illustrates, and I'm sure Dr. Klatz would agree with us, is the urgency of these issues.
@@ -2668,10 +2686,22 @@ Some lady did say that, yes.
 Yeah, I was wondering what the doctors had to say about it.
 
 [03:20:17] Art Bell:  
-Yeah, in other words, Doctor, somebody who who has had just had a bout with cancer, the uncontrolled growth of cells might be tampering with something they ought not if they're prone to.
+Yeah, in other words, Doctor, somebody who has had, just had a bout with cancer-
+
+[03:20:22] Ronald Klatz:  
+Mm-hmm.
+
+[03:20:22] Art Bell:  
+The uncontrolled growth of cells might be tampering with something they ought not if they're prone to.
 
 [03:20:28] Ronald Klatz:  
-Certainly, the latest evidence on human growth hormone. There was a concern with prostate cancer with human growth hormone. The latest reports on human growth hormone is that there is no association between it and cancer. Certainly, at least not prostate cancer. Some cancers are stimulated by growth factors, whether they be testosterone, estrogen, human growth hormone, or whatever it is that's a stimulatory agent. If you have cancer, you really need. If you're doing anti-aging medicine, period, you need to be under a physician's supervision-
+Certainly.
+
+[03:20:30] Art Bell:  
+Yeah.
+
+[03:20:30] Ronald Klatz:  
+The latest evidence on human growth hormone. There was a concern with prostate cancer with human growth hormone. The latest reports on human growth hormone is that there is no association between it and cancer. Certainly, at least not prostate cancer. Some cancers are stimulated by growth factors, whether they be testosterone, estrogen, human growth hormone, or whatever it is that's a stimulatory agent. If you have cancer, you really need. If you're doing anti-aging medicine, period, you need to be under a physician's supervision-
 
 [03:21:01] Art Bell:  
 Sure.

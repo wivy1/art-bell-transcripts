@@ -85,7 +85,7 @@ All right. What do we know, if anything more now, about what seems to be in thes
 We know from earlier clean samples, that is, samples taken off uncontaminated surfaces, that we are dealing in some cases with pseudomonas bacteria and a host of fungus that can lead to upper respiratory problems. These are from low-level sprays or dumps of gel-like material, we do not have samples of actual chemtrails taken at altitude. I got up in a light plane last summer and went chasing after these chemtrails. We were only able to get up to 10,000 feet in this Cessna. We had very sophisticated sampling gear on board, but the pilot estimated the contrail he thought we were chasing was at about 19,000 feet, so we couldn't get close enough to get a good sample. We need to get up there in the higher altitudes and get samples from these aircraft. Having said that, we do have fresh samples that actually have been looked at by the Ontario Ministry of Environment here in Canada. After some 250 people signed a petition in Espanola, Ontario, after being heavily sprayed last March.
 
 [00:08:24] Art Bell:  
-Oh, really? And what detail did they determine?
+Oh, really? And what, pray tell, did they determine?
 
 [00:08:28] William Thomas:  
 Well, they determined that it was not a big deal. They found mica and aluminum in that sample and carbon. The Air Force says it uses carbon for weather modification, and the mica and aluminum and quartz material seem to have been components of chaff. Chaff, of course, is used to jam radars and heat-seeking missiles used by the military. I'll remind listeners that Espanola, Ontario, is not a U.S. military exercise area, and yet Air Force KC-135s were photographed over Espanola. A C-130 Hercules, at least one of them, unmarked, was seen spraying a reddish material at very low altitudes. And we'll come back to those C-130s in a minute. But I just note that the chaff can linger for many, many hours in the air, and it's a perfect material to track dispersion patterns from the spraying. And I believe that's what was going on in Espanola, where there was an outbreak of illnesses and people had goo spattering their patios and rooftops.
@@ -896,7 +896,7 @@ No takers whatsoever. I wrote to Congress that to Representative Forbes. I'm sti
 I'll tell you this: it sure is beginning to hit the non-mainstream media. I'm seeing. I'm seeing a lot of articles.
 
 [01:23:39] Patty Doyle:  
-Well, the place is a disaster. They do government contract work because there are certain doctors there. I don't want to name the names, but they work on Dominion, which is Canada, for Canada, and they work for Federal. They are contracted under those terms, Dominion and federal, and the submarine activity indicates there would be a navy connection. And also, if you note, Islip Island is 13 miles from Groton, Connecticut,
+Well, the place is a disaster. They do government contract work because there are certain doctors there. I don't want to name the names, but they work on Dominion, which is Canada, for Canada, and they work for Federal. They are contracted under those terms, Dominion and federal, and the submarine activity indicates there would be a navy connection. And also, if you note, Plum Island is 13 miles from Groton, Connecticut,
 
 [01:24:14] Art Bell:  
 Right?

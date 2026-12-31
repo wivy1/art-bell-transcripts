@@ -136,7 +136,7 @@ Oh, it's horrible, and that's exactly what happened. Some for some weird reason,
 Oh my God!
 
 [00:11:13] Albert Taylor:  
-So every after that, everything happened. It was it seemed like a catastrophe. I was-
+So every- after that, everything happened. It was- it seemed like a catastrophe. I was- wasn't trav-
 
 [00:11:19] Art Bell:  
 How long did you get to visit that airport before you left?
@@ -145,7 +145,7 @@ How long did you get to visit that airport before you left?
 Oh, Art.
 
 [00:11:24] Art Bell:  
-How long?
+How long, Albert?
 
 [00:11:24] Albert Taylor:  
 I was there about four or five hours longer than I should have been. And then when I got to New York finally to take my international flight.
@@ -700,7 +700,13 @@ Right. Right.
 And you know we're talking three or four days here. Now you show me somebody sitting up after three or four days, and I'll sit down and listen real hard to their story.
 
 [00:37:56] Albert Taylor:  
-Well, you know what's amazing, Art, is speaking of real death and near death. I'm going to be in Seattle on the sixth speaking to the Seattle International Association of Near-Death Studies. Now I've been a member of IANDS for a number of years now, I think about seven years. And what's amazing to me, I've had a chance to talk to people from all over the U.S. and in different countries, and it doesn't matter what they believe. Some of them are atheists, some of them are Christians, some of them are Muslims. It doesn't matter. They all talk about some kind of spiritual experience after they've had this the near death, or after there's been a trauma. And 90% of them talk about the same thing, but don't know each other and have various beliefs. Beliefs, and some of them are atheists. So it's a puzzle to me why all of these people are having these isolated experiences and are talking about the same thing.
+Well, you know what's amazing, Art, is speaking of real death and near death. I'm going to be in Seattle on the sixth speaking to the Seattle International Association of Near-Death Studies. Now I've been a member of IANDS for a number of years now, I think about seven years. And what's amazing to me, I've had a chance to talk to people from all over the U.S. and in different countries, and it doesn't matter what they believe. Some of them are atheists, some of them are Christians.
+
+[00:38:25] Art Bell:  
+Really?
+
+[00:38:25] Albert Taylor:  
+Some of them are Muslims. It doesn't matter. They all talk about some kind of spiritual experience after they've had this the near death, or after there's been a trauma. And 90% of them talk about the same thing, but don't know each other and have various beliefs. Beliefs, and some of them are atheists. So it's a puzzle to me why all of these people are having these isolated experiences and are talking about the same thing.
 
 [00:38:52] Art Bell:  
 May I ask a question?
@@ -964,10 +970,10 @@ Well, I wouldn't. Yeah, exactly. I wouldn't worry. I wouldn't wonder about my ow
 I don't know, Art. You know, sometimes even though you're confronted with something that has a lot of validity, you still doubt it. There's been so many people that have had real situations happen.
 
 [00:51:15] Art Bell:  
-But how could you go through that
+But how could you- how-
 
 [00:51:15] Albert Taylor:  
-And they go into like a denial.
+And they go into that like a denial.
 
 [00:51:17] Art Bell:  
 But how could you do that, caller? How could you do that? I mean, if you saw these things going on when you were dead, from above, out of your body, how could you possibly deny that?
@@ -975,8 +981,11 @@ But how could you do that, caller? How could you do that? I mean, if you saw the
 [00:51:28] Caller 1:  
 Like I said, I would very seriously begin to question my own mental state and begin to wonder if I was really losing it, so to speak.
 
+[00:51:35] Albert Taylor:  
+Mm-hmm.
+
 [00:51:36] Art Bell:  
-Okay.
+Okay, yeah.
 
 [00:51:37] Caller 1:  
 And lastly, if you don't mind, I would like to ask your guest a question.
@@ -2500,13 +2509,13 @@ Oh yeah, for sure. I mean, and hey, they've taken everything they got to take ca
 That's absolutely astounding. Black ski masks, the whole thing.
 
 [02:12:39] Caller 11 (Jim):  
-I have no idea about that part of it all. They just said that they believe most of the troops were staying over in Corpus Christi, over at around the naval air station there, and they could tell that they were hanging out because they could see some of the troops eating at some of the local restaurants, and they just really didn't fit in well with the rest of the people around. Their hair was real short, and you know they were calling them kind of like white sidewalls running around. And where from what I had read, and I don't know.
+I have no idea about that part of it all. They just said that they believe most of the troops were staying over in Corpus Christi, over at around the naval air station there, and they could tell that they were hanging out because they could see some of the troops eating at some of the local restaurants, and they just really didn't fit in well with the rest of the people around. Their hair was real short, and you know they were calling them kind of like white sidewalls running around. And where from what I had read, and I don't know. I mean-
 
-[02:13:11] Art Bell:  
-How surprised are sleepy-
+[02:13:12] Art Bell:  
+How to surprise a sleepy li-
 
-[02:13:13] Caller 11 (Jim):  
-Hanging out here, getting a little bit shook, but I guess what can we say?
+[02:13:12] Caller 11 (Jim):  
+It's, uh, everybody's hanging out here, getting a little bit shook, but I guess what can we say?
 
 [02:13:18] Art Bell:  
 All right, sir. I appreciate the report and the verification. Boy, I'll tell you. Can you imagine a sleepy little Texas town, the middle of the night? Black helicopters come swooping in. Troops rappelling down and using live ammunition and shooting up your town. I don't know what the hell you'd think. I don't know what the hell I'd think. That's really weird. Albert Taylor will be right back.
@@ -2596,7 +2605,13 @@ And excellent show. And you've just been on fire lately. I got to tell you, you'
 Thank you.
 
 [02:17:26] Caller 12 (Dave):  
-I do have a question for Al. I am a big animal lover.
+I do have a question for Al.
+
+[02:17:28] Albert Taylor:  
+Mm-hmm.
+
+[02:17:29] Caller 12 (Dave):  
+I am a big animal lover.
 
 [02:17:31] Albert Taylor:  
 Mm-hmm.
@@ -2962,7 +2977,13 @@ Sent me that and said, "Here's somebody who's written a book about it," and that
 Yes, and I thought to myself at first, I thought it was a joke because I thought Art Bell doesn't even know I'm alive. What is he doing emailing me? And I called you, and it was you. And I have, you know, here it is. What two years later, and like I am counting nine shows later, and I have a diary that's a number one L.A. Times bestseller. I have a television series coming out later this year based on my book, and I'm traveling all over the place talking to people about spiritual awareness and out-of-body experiences, and I am truly grateful because it is truly a miracle. And I want to thank you and her.
 
 [02:31:43] Art Bell:  
-Well, you're welcome. Glad to help. You've been good. That's why you've been back.
+Well, you're welcome.
+
+[02:31:45] Albert Taylor:  
+Thank you.
+
+[02:31:45] Art Bell:  
+Glad to help. You've been good. That's why you've been back.
 
 [02:31:48] Albert Taylor:  
 Thank you very much.
@@ -2986,10 +3007,19 @@ Yes. Well, dreams. You're talking about level of consciousness here and level of
 Well, I was talking more like, uh, I mean, pre-cognitive dreams, you know, you dream it.
 
 [02:32:17] Albert Taylor:  
-Well, that's all. I'd say that's all a talent of spirit, you know. When spirit is capable of, it's getting all kinds of information other than what the five senses are giving it. So sometimes, but unfortunately, not everybody can interpret this information. So sometimes it comes to you in symbolic, in a lot of symbolic symbology. Sometimes it comes to you, but the way it comes to you is in a way that you can understand it. The more and more awareness and the more and more lucidity you have during these experiences, the less and less symbols and convoluted things, images that you get. Eventually, you get a clearer and clearer and clearer idea of what's going on beyond the physical. Eventually, if you get to a heightened sense, you can actually project the consciousness beyond the body and have an out-of-body experience. So yes, it's all related. It's just a lower level of awareness.
+Well, that's all. I'd say that's all a talent of spirit, you know. When spirit is capable of, it's getting all kinds of information other than what the five senses are giving it. So sometimes, but unfortunately, not everybody can interpret this information. So sometimes it comes to you in symbolic, in a lot of symbolic symbology. Sometimes it comes to you, but the way it comes to you is in a way that you can understand it. The more and more awareness and the more and more lucidity you have during these experiences, the less and less symbols and convoluted things, images that you get. Eventually, you get a clearer and clearer and clearer idea of what's going on beyond the physical. Eventually, if you get to a heightened sense, you can actually project the consciousness beyond the body and have an out-of-body experience.
+
+[02:33:07] Caller 14 (Brian):  
+Okay.
+
+[02:33:07] Albert Taylor:  
+So yes, it's all related. It's just a lower level of awareness.
 
 [02:33:11] Caller 14 (Brian):  
 Okay, thank you.
+
+[02:33:12] Albert Taylor:  
+Mm-hmm.
 
 [02:33:14] Art Bell:  
 Well, thank you. And on to west of the Rockies, you're on the air with Albert Taylor and Art Bell. Hi.
@@ -3259,7 +3289,13 @@ Well, you know what I think is interesting about the devil is, especially when I
 Right.
 
 [02:42:38] Albert Taylor:  
-Well, there, you know, that was around a lot longer than Christianity, and I think it's very interesting the similarities in the devil versus the Lord of the Hades. I think there's a lot of mythology that has been adopted as maybe fact in a lot of cases that maybe may not be as true as we think it is, and may not even be based on our beliefs today, like Christianity or whatever. So a lot of those stories tend to make me think that maybe there's the you know maybe we've put this kind of fearful dogma on this kind of thing. Like for instance, I don't know why we are, but it's the nature of the beast. We jump to the negative rather than the positive in a lot of experiences. I get countless letters from people saying I saw a demon at the end of my bed, but they don't say anything beyond that. So to me, it could be a demon, could be an angel. But they chose to jump to the negative. So regarding the devil, I mean, I can't say it does or does not exist. I just know that from all of the experiences that I've had, and all of the experiences that people write me about, and I talk to them about. I mean, almost I'd say less than 1%. Angie Fenimore is one who wrote a near-death experience book about hell. But there's less than 1% of the people who actually talk about eternal damnation and fire and brimstone. So I would think it would be kind of a more of a prevalent thing, and a lot more people would be talking about it if it really exists. But a lot of those people, almost 99% of them, talk about a higher self, a light, or God. So it's just the majority I'm going with.
+Well, there, you know, that was around a lot longer than Christianity, and I think it's very interesting the similarities in the devil versus the Lord of the Hades. I think there's a lot of mythology that has been adopted as maybe fact in a lot of cases that maybe may not be as true as we think it is, and may not even be based on our beliefs today, like Christianity or whatever. So a lot of those stories tend to make me think that maybe there's the you know maybe we've put this kind of fearful dogma on this kind of thing. Like for instance, I don't know why we are, but it's the nature of the beast. We jump to the negative rather than the positive in a lot of experiences. I get countless letters from people saying I saw a demon at the end of my bed.
+
+[02:43:29] Art Bell:  
+Yes.
+
+[02:43:29] Albert Taylor:  
+But they don't say anything beyond that. So to me, it could be a demon, could be an angel. But they chose to jump to the negative. So regarding the devil, I mean, I can't say it does or does not exist. I just know that from all of the experiences that I've had, and all of the experiences that people write me about, and I talk to them about. I mean, almost I'd say less than 1%. Angie Fenimore is one who wrote a near-death experience book about hell. But there's less than 1% of the people who actually talk about eternal damnation and fire and brimstone. So I would think it would be kind of a more of a prevalent thing, and a lot more people would be talking about it if it really exists. But a lot of those people, almost 99% of them, talk about a higher self, a light, or God. So it's just the majority I'm going with.
 
 [02:44:19] Art Bell:  
 I hope you're right, Al. All right, listen, we are at the end of yet another program. Whoosh, just like that.

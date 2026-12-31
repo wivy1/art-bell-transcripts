@@ -1427,13 +1427,31 @@ Hi. Good morning, Art. Good morning, Gordon.
 Good morning, Michelle.
 
 [02:30:15] Caller 20 (Michelle):  
-Gordon, I had a quick question, two questions, if possible, if time permits. But the first question is, I was really interested in knowing what you felt about it was on the Coast to Coast website, actually about the Blue Star, and it's about an object that is actually made up of these light beings that appear in the sky, and I was wondering if it had had a question that really very quickly to a dream, a very quick dream, if it relates to potential future events, that I don't know if it relates to light directly, but that you're describing. But it was like discs, light ships or something-not light ships, but silvery discs. Craft appearing, many of them appearing in Israel, actually, where the in Haifa, Israel, where the Baha'i gardens are, and they were there, and like several bundles of these discs were looking for people in the world. They were trying to in this dream find people, take them up in it, or just they were just innumerable discs in the sky.
+Gordon, I had a quick question, two questions, if possible, if time permits. But the first question is, I was really interested in knowing what you felt about it was on the Coast to Coast website, actually about the Blue Star?
+
+[02:30:28] Gordon-Michael Scallion:  
+Mm-hmm.
+
+[02:30:28] Caller 20 (Michelle):  
+And it's about an object that is actually made up of these light beings-
+
+[02:30:32] Gordon-Michael Scallion:  
+Mm-hmm.
+
+[02:30:33] Caller 20 (Michelle):  
+That appear in the sky, and I was wondering if it had had a question that really very quickly to a dream, a very quick dream, if it relates to potential future events, that I don't know if it relates to light directly, but that you're describing. But it was like discs, light ships or something-not light ships, but silvery discs. Craft appearing, many of them appearing in Israel, actually, where the in Haifa, Israel, where the Baha'i gardens are, and they were there, and like several bundles of these discs were looking for people in the world. They were trying to in this dream find people, take them up in it, or just they were just innumerable discs in the sky.
 
 [02:31:33] Art Bell:  
 Do you know anything about this, Gordon?
 
 [02:31:37] Gordon-Michael Scallion:  
-I, the Blue Star I know about, I because I did a paper on that. The dream is, I don't think relates to the Blue Star specifically. I think the dream, relates to, you know, as all dreams do, they relate to us and our journeys and things that we're feeling today, and trying to help guide us, and they also give us insights into the probable future in our lives. You know, UFOs are a common dream symbol today. If we look back at dream journals from the '30s and '40s, we don't see it. We see it after the '40s, big time, you know. So the Blue Star is like, in the way I can describe it would be, you know, it was like the three wise men coming, you know, and the star appeared, and you know the Blue Star is kind of like a sign, if you will, a sign in the heavens of higher consciousness, of evolution, or of a greater coming, you know, the prophesized coming. So, you know, the UFO thing is very real today. I mean, we have because we have so many little portable video recorders out there, we're capturing everything, and someday, you know, the truth of all this will come out, and hopefully it'll be sooner rather than later.
+I, the Blue Star I know about, I because I did a paper on that.
+
+[02:31:41] Caller 20 (Michelle):  
+Yeah.
+
+[02:31:41] Gordon-Michael Scallion:  
+Um, the dream is, I don't think relates to the Blue Star specifically. I think the dream, relates to, you know, as all dreams do, they relate to us and our journeys and things that we're feeling today, and trying to help guide us, and they also give us insights into the probable future in our lives. You know, UFOs are a common dream symbol today. If we look back at dream journals from the '30s and '40s, we don't see it. We see it after the '40s, big time, you know. So the Blue Star is like, in the way I can describe it would be, you know, it was like the three wise men coming, you know, and the star appeared, and you know the Blue Star is kind of like a sign, if you will, a sign in the heavens of higher consciousness, of evolution, or of a greater coming, you know, the prophesized coming. So, you know, the UFO thing is very real today. I mean, we have because we have so many little portable video recorders out there, we're capturing everything, and someday, you know, the truth of all this will come out, and hopefully it'll be sooner rather than later.
 
 [02:33:01] Art Bell:  
 I hope so. I really hope so, and I hope it's in some repetitive way that science cannot ignore. Chris in New Mexico, you're on with Gordon-Michael Scallion. Hi.

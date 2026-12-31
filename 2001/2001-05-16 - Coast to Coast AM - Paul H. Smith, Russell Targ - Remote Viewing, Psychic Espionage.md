@@ -83,7 +83,13 @@ Well, it's probably related. The difference probably is lies largely in the rigo
 So somebody literally sits in a chair. There is a target assigned. They don't know what the target is. They then either draw on paper or describe what it is without again without knowing what they were even supposed to be looking for. And out of the ether, they pluck this information about a place, a person, an occurrence, a weapon system, whatever.
 
 [00:09:05] Paul H. Smith:  
-That's a very good description of the process. In fact, to target the person, we usually use a random number that somewhere distant from the person is doing it. Somebody assigned to stand for the target. We give them the number because we don't want them to know up front anything about the target. That actually makes things worse if they know what the target is.
+That's a very good description of the process.
+
+[00:09:07] Art Bell:  
+Huh.
+
+[00:09:07] Paul H. Smith:  
+In fact, to target the person, we usually use a random number that, somewhere distant from the person who's doing it, somebody assigned to stand for the target. We give them the number because we don't want them to know up front anything about the target. That actually makes things worse if they know what the target is.
 
 [00:09:25] Art Bell:  
 In other words, it corrupts the information.
@@ -266,7 +272,7 @@ It's as though your body knows that it's going to be psychically assaulted, and 
 All right, here's a little problem I have with the ending of the remote viewing program. If remote viewing in fact actually worked, and I know I've asked you this before, and they and we had the Koppel program, and they ended the program and all the rest of it. I don't believe for one. It you know the Cold War is officially over. Unofficially, it trudges on without a doubt. In fact, many people say, and I think rightfully so, that we live in a more dangerous world today than we did during the worst part of the Cold War, or at least most of the Cold War, if not the worst part. A very dangerous world indeed. And so, if remote viewing worked, it would be my view that there would be a program ongoing in our government right now.
 
 [00:31:23] Paul H. Smith:  
-I have an opinion about this, but I kind of like to hear what Russell's explanation.
+I have an opinion about this, but I'd kind of like to hear what Russell's explanation-
 
 [00:31:26] Art Bell:  
 I'd like to hear what you both have to say.
@@ -468,7 +474,16 @@ Was it a convincing percentage?
 Was a very strong study. Was a highly significant study, published in the Western Medical Journal last year. And there are now two other studies, in Archives of Internal Medicine and in the Southern Medical Journal, with heart patients. Again, highly statistically significant experiment. That I give my daughter Elisabeth Targ a plug. She's the psychiatrist who did the AIDS research. A very strong result, highly significant, with only 30 people in each group. This distant healing, although of course it's not understood, is becoming a subject of very great interest to the National Institutes of Health because it saves money.
 
 [00:45:13] Art Bell:  
-My, my, my! I had not heard of these studies. That's a that's then. Is there also evidence, gentlemen, that the work of one person praying or doing remote healing work or remote influencing, whatever words we want to attach to it here, is that amplified by two people, ten people, a hundred people, a million people? If you have more minds at work, is it a stronger influence?
+My, my, my!
+
+[00:45:14] Paul H. Smith:  
+But-
+
+[00:45:14] Russell Targ:  
+But the evidence-
+
+[00:45:15] Art Bell:  
+I had not heard of these studies. That's- then is there also evidence, gentlemen, that the work of one person praying or doing remote healing work or remote influencing, whatever words we want to attach to it here, is that amplified by two people, ten people, a hundred people, a million people? If you have more minds at work, is it a stronger influence?
 
 [00:45:42] Paul H. Smith:  
 I think that the evidence shows that that is the case. Beyond the healing effects, there's some interesting research also done by Dean Radin and by some other people that have replicated his studies on mass consciousness, which I think ties right in with what Russell's talking about. You know, they would set up random number generators, which, you know, of course, generate a series of random numbers. The idea is that some conscious influence can affect the randomness of that generator, cause it to be less random. I guess.
@@ -786,7 +801,13 @@ And that may be what has to happen before it becomes more acceptable.
 I would also say that we're making progress with regard to constructing physics models, so this becomes less crazy sounding. So that as physics is our best friend in this regard. As physics is moving along in the area of non-locality, so that there are things in physics that seem just as crazy as the things we talk about in ESP. Except when you do the experiments in the physics laboratory, you're using electrons or photons. John Clauser, who is the physicist who did the very first experiments in non-locality, at a recent lecture said, "It looks like it's not possible to keep anything in a box anymore," because they're doing these experiments, not only showing that the photons notice one another kilometers apart, but even big things like buckyballs, which are made up of a soccer ball-sized thing made up of 60 carbon atoms, and you can do quantum experiments with enormous, sixty times four, one hundred and twenty atomic mass unit particles, so like a million times bigger than a photon, and they still interfere with each other.
 
 [01:09:36] Paul H. Smith:  
-You were asking a question a while back about essentially what you know we don't know the cause what the causal linkages are between these things that make things like remote viewing work,
+You-
+
+[01:09:36] Art Bell:  
+So-
+
+[01:09:36] Paul H. Smith:  
+Art, you were asking a question a while back about essentially what you know we don't know the cause what the causal linkages are between these things that make things like remote viewing work,
 
 [01:09:46] Art Bell:  
 Right?

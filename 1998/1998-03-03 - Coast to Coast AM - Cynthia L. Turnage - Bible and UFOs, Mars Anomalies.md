@@ -146,7 +146,13 @@ And I wound up with her notes, so I gleaned what I could out of the notes, and y
 How many cases of ET human sexual interaction have you documented?
 
 [00:06:39] Cynthia L. Turnage:  
-Well, I have about like 35 in the book, but since this book has been available, you wouldn't believe how many people have written to me and told me, "Oh, I've had an encounter. I want to talk to you." I got one like two days ago. This woman wants me to call her, and she wants to tell me all about it. And
+Well, I have about like 35 in the book,
+
+[00:06:42] Art Bell:  
+Oh, my-
+
+[00:06:42] Cynthia L. Turnage:  
+But since this book has been available, you wouldn't believe how many people have written to me and told me, "Oh, I've had an encounter. I want to talk to you." I got one like two days ago. This woman wants me to call her, and she wants to tell me all about it. And
 
 [00:06:55] Art Bell:  
 Well, that's see now that's what got me about Pamela. I thought this is the weirdest of them all, and there's never and the audience reaction is going to be horrible. But both times I had Pamela on, I'm telling you, the phones were full of people saying, "I too have had this kind of sexual encounter, men and women."
@@ -776,7 +782,19 @@ Uh-huh. Absolutely.
 Holy mackerel, Cynthia! You're going to have to send me a lot of photographs. What kind of vegetation do you see on the moon, pray tell?
 
 [00:33:03] Cynthia L. Turnage:  
-Well, it appears to just be you know shrub-like, but there's a wonderful book out by Fred Steckling, We Discovered Alien Bases on the Moon, and he states in that book that there's trees and things like that. And I'll tell you a real weird story that happened to me when I was ordering all these NASA photographs a few years back. Someone at NASA sent me microfiche of the moon, of the dark side of the moon, and I was looking at the back of it, and the whole thing is landscaped. There's land bridges, big circular walls, and when I say big, the one in China would just be nothing compared to these suckers. And
+Well, it appears to just be you know shrub-like, but there's a wonderful book out by Fred Steckling, We Discovered Alien Bases on the Moon,
+
+[00:33:14] Art Bell:  
+Uh-huh.
+
+[00:33:15] Cynthia L. Turnage:  
+And he states in that book that there's trees and things like that. And I'll tell you a real weird-
+
+[00:33:20] Art Bell:  
+Trees?
+
+[00:33:20] Cynthia L. Turnage:  
+Story that happened to me when I was ordering all these NASA photographs a few years back. Someone at NASA sent me microfiche of the moon, of the dark side of the moon, and I was looking at the back of it, and the whole thing is landscaped. There's land bridges, big circular walls, and when I say big, the one in China would just be nothing compared to these suckers. And
 
 [00:33:45] Art Bell:  
 You have-
@@ -1814,7 +1832,7 @@ Hollow, right? When they when Apollo or when they went up there, the last missio
 Well, you know what? I'm glad you brought that up because I brought that out in my book War in Heaven. If you consult the extra biblical book called the Book of Enoch, the Prophet, that goes into a lot of detail about what was going on, the political situation here on Earth, and what was happening was those sons of gods that had come down and were intermarrying with daughters of men. They were producing hybrids, and those hybrids had in mind to seize military power here on Earth and to go back to Nibiru and live there and intermingle with the population. And the god, well, the government then of Nibiru did not want that because our DNA is inferior to their DNA. They didn't want them intermarrying with us to begin with and reproducing, and they certainly didn't like the thoughts that we would take our inferior DNA to their planet and intermingle.
 
 [01:23:50] Caller 9 (Tim):  
-Right, and then and another mention of that too is in Second or First Chronicles in the twentieth chapter six verses. I think it is. It talks about the Nephilim, which were the offspring of the Nephilim,
+Right, and then and another mention of that too is in Second or First Chronicles in the twentieth chapter, sixth verse, I think it is. It talks about the Nephilim, which were the offspring of the Nephilim,
 
 [01:24:00] Cynthia L. Turnage:  
 Right.
@@ -2099,7 +2117,13 @@ His children. They would be, they would be hybrids and they would be his childre
 Okay, so it wouldn't be. I was just curious because this directs his lineage all the way down now to the British nobility, as far as the Queen of England and everything. So it wouldn't make. Do you think it would make them any more, maybe potent hybrids, like more more of important.
 
 [01:38:19] Cynthia L. Turnage:  
-After this much time, I would think it would all be diluted out of there. But a very interesting thing has occurred over here in Texas. Some minister went to the Holy Land and he got some blood samples from that have collected in this cave where the cross was. Jesus' blood went down through the ground, and there's a cave underneath it, and some of the blood is still up there. You can't ever get rid of blood completely. He took that and analyzed DNA, and he says that the mother was definitely human, but the father was definitely extraterrestrial.
+After this much time, I would think it would all be diluted out of there. But a very interesting thing has occurred over here in Texas. Some minister went to the Holy Land and he got some blood samples from that have collected in this cave where the cross was. Jesus' blood went down through the ground, and there's a cave underneath it, and some of the blood is still up there. You can't ever get rid of blood completely.
+
+[01:38:43] Caller 14 (Jamie):  
+Right.
+
+[01:38:44] Cynthia L. Turnage:  
+He took that and analyzed DNA, and he says that the mother was definitely human, but the father was definitely extraterrestrial.
 
 [01:38:52] Art Bell:  
 Wow!
@@ -2279,7 +2303,13 @@ I'll be happy to.
 All right, stay right there.
 
 [01:44:51] Art Bell:  
-This is interesting coming at you, Cynthia. Listen to this: "Art, I've never read your guest books, but many of the facts in quotation she's talking about just don't pan out. Although there are some clouds visible in a few lunar photos," he admits that "there is not enough atmosphere for the LEM to drift." Now, now in my opinion, in for a penny, in for a pound. In other words, if there, he admits there are a few clouds on the moon. In for a few clouds, in for a thunderstorm. I mean, I would have said there is no, there is not a chance there's a cloud on the moon. You said there was. I kind of rolled my eyes a little bit. But here, you know, some fellow in Georgia is coming at you and saying, "All right, there's a few clouds, but not enough for the LEM to drift." Come on, folks. Either there are clouds or there aren't.
+This is interesting coming at you, Cynthia. Listen to this: "Art, I've never read your guest books, but many of the facts in quotation she's talking about just don't pan out. Although there are some clouds visible in a few lunar photos," he admits that "there is not enough atmosphere for the LEM to drift." Now, now in my opinion, in for a penny, in for a pound. In other words, if there, he admits there are a few clouds on the moon.
+
+[01:45:21] Cynthia L. Turnage:  
+Mm-hmm.
+
+[01:45:22] Art Bell:  
+In for a few clouds, in for a thunderstorm. I mean, I would have said there is no, there is not a chance there's a cloud on the moon. You said there was. I kind of rolled my eyes a little bit. But here, you know, some fellow in Georgia is coming at you and saying, "All right, there's a few clouds, but not enough for the LEM to drift." Come on, folks. Either there are clouds or there aren't.
 
 [01:45:46] Cynthia L. Turnage:  
 And if there's clouds, there's enough. There should be enough atmosphere for the LEM to drift. And I'm not the one that said the LEM drifted. The Apollo astronauts. That's documented that it drifted.

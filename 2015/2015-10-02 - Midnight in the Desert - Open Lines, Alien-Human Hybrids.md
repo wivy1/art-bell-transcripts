@@ -1683,7 +1683,7 @@ Never even heard of him.
 But Billy Goodman. But other than that, thank you.
 
 [01:19:39] Art Bell:  
-Okay, you're very welcome. Sorry, I just don't remember him. Unless that was a pseudo-name. I think I might have heard Billy Goodman at the end. If I did, yes, indeed, Billy Goodman was a competitor of mine and a friend too. Billy and I stayed in touch years and years and years later. I think I heard him say Billy Goodman at the end. That that was his radio name. If it was, yes, I know Billy. Knew Billy. I'm sorry, he's passed away now. But he did a show very much like this one in Las Vegas. At the time I did it, I think he's still online. Is that who you're talking about?
+Okay, you're very welcome. Sorry, I just don't remember him. Unless that was a pseudo-name. I think I might have heard Billy Goodman at the end. If I did, yes, indeed, Billy Goodman was a competitor of mine and a friend too. Billy and I stayed in touch years and years and years later. I think I heard him say Billy Goodman at the end. That that was his radio name. If it was, yes, I know Billy. Knew Billy. I'm sorry, he's passed away now. But he did a show very much like this one in Las Vegas. At the time I did it, I think he's still on the line. Is that who you're talking about?
 
 [01:20:20] Caller 20:  
 Yes.
@@ -3339,7 +3339,13 @@ That's. My grandfather assumed right away I was afraid, so he said, "Listen, the
 Right.
 
 [02:20:59] Caller 40 (Sharon):  
-"When they die, they're like a dog. It's the end of them." And he was sort of an atheistic person. My grandmother was very religious, Catholic, but he was atheist. Anyway, he was Russian as well, and he. After that, I kept hearing my grand my father's voice call me in my ear, in my left ear. You know, when your parent calls you and they want it, you want your attention.
+"When they die, they're like a dog. It's the end of them." And he was sort of an atheistic person. My grandmother was very religious, Catholic, but he was atheist. Anyway, he was Russian as well, and he. After that, I kept hearing my grand my father's voice call me in my ear, in my left ear.
+
+[02:21:29] Art Bell:  
+Really?
+
+[02:21:29] Caller 40 (Sharon):  
+You know, when your parent calls you and they want it, you want your attention.
 
 [02:21:34] Art Bell:  
 Yes.

@@ -306,10 +306,16 @@ You played it. I know many times. This guy was on a cell phone. That's correct, 
 That is correct. Yes.
 
 [00:29:45] Caller 6 (David):  
-And you probably heard it more times than us. When he went down or whatever happened to him, did you hear anything like you know somebody shooting at him or him going down or a crash or a bang or?
+And you probably heard it more times than us. When he went down or whatever happened to him, did you hear anything like you know somebody shooting at him or him going down or a crash or a bang or-
 
 [00:29:57] Art Bell:  
-No, but you probably you wouldn't. In other words, he was screeching about a railgun toward the end. You may recall, and some railgun that was pointed at him and firing and all the rest of it. Well, if something connected with him, and he also talked about an F-16, but if something actually connected with him, as in hit the aircraft, that would be the last you would hear. You wouldn't hear, you know, kind of like on TV or in the movies where you get to hear the explosion and the aftermath and people running and all the rest of it. You don't get to hear that in real life. You just get dead air, and that's what we got. East of the Rockies, you're on the air. Good morning.
+No, but you probably-
+
+[00:29:58] Caller 6 (David):  
+Anything like that?
+
+[00:29:59] Art Bell:  
+You wouldn't. In other words, he was screeching about a railgun toward the end. You may recall, and some railgun that was pointed at him and firing and all the rest of it. Well, if something connected with him, and he also talked about an F-16, but if something actually connected with him, as in hit the aircraft, that would be the last you would hear. You wouldn't hear, you know, kind of like on TV or in the movies where you get to hear the explosion and the aftermath and people running and all the rest of it. You don't get to hear that in real life. You just get dead air, and that's what we got. East of the Rockies, you're on the air. Good morning.
 
 [00:30:35] Caller 7 (Earl):  
 Hi, this is Earl from Arkansas.
@@ -479,16 +485,22 @@ Yeah. So I'm told. I read last night that babies born during the year of the pig
 Well, steadfast and resilient, all the good virtues that you would associate with a pig, and none of the sort of weaknesses. And best of all for you, they generally take good care of their parents.
 
 [00:42:00] Art Bell:  
-Uh-huh. Happy to hear that one, right?
+Uh-huh. Happy to hear that one.
 
-[00:42:03] Ralph Sawyer:  
-Of course, it's a kind of funny issue because there is a debate in Hong Kong and other places as to whether this is a fire pig or an earth pig, or in fact, it might be the golden pig. And people are inclined to want to believe it's the year of the golden pig, but there are several systems that are being consulted by the various astrologers and geomancers, and they're arguing among themselves pretty vehemently. Actually, a couple of them came to blows last week in Hong Kong at a-
+[00:42:02] Ralph Sawyer:  
+Right. Of course, it's a kind of funny issue because there is a debate in Hong Kong and other places as to whether this is a fire pig or an earth pig, or in fact, it might be the golden pig. And people are inclined to want to believe it's the year of the golden pig, but there are several systems that are being consulted by the various astrologers and geomancers, and they're arguing among themselves pretty vehemently. Actually, a couple of them came to blows last week in Hong Kong at a kind of-
 
 [00:42:32] Art Bell:  
 Came to blows?
 
 [00:42:33] Ralph Sawyer:  
-Yes, just like the Taiwan legislature seems to do these days as well. Yes, and when you look at this, it's probably a year of some turmoil because the Chinese characters for the year, there are always two characters that make up the year designation. They generally are understood as representing fire and water, and in this case, the fire is above the water, and that's considered not too good a situation. On the other hand, if you're an I Ching scholar and you look at that, you might say, "Well, lightning should be above the water, or the sun should be above the water." So it depends upon your kind of perspective and how you want to interpret this.
+Yes, just like the Taiwan legislature seems to do these days as well.
+
+[00:42:37] Art Bell:  
+Yes.
+
+[00:42:38] Ralph Sawyer:  
+And when you look at this, it's probably a year of some turmoil because the Chinese characters for the year, there are always two characters that make up the year designation. They generally are understood as representing fire and water, and in this case, the fire is above the water, and that's considered not too good a situation. On the other hand, if you're an I Ching scholar and you look at that, you might say, "Well, lightning should be above the water, or the sun should be above the water." So it depends upon your kind of perspective and how you want to interpret this.
 
 [00:43:15] Art Bell:  
 I'm told that the golden pig year comes either only every 60 years or 600 years. Is that correct?
@@ -1563,14 +1575,20 @@ That's true.
 [02:29:32] Caller 31:  
 We need to think about it as: are they acting in our best interest or in their best interest?
 
-[02:29:39] Art Bell:  
-I agree with you.
+[02:29:37] Art Bell:  
+Mm-hmm. I agree with you.
 
 [02:29:40] Caller 31:  
 That's all I had to say.
 
 [02:29:42] Art Bell:  
-All right. Thank you. Thank you very much. You have a good night too. No, I agree with that. Are they acting in our best interest or their best interest? And you know, our inclination first is to say they're acting in their own best interest, probably. On the other side of the coin would be the theory that if they are advanced enough to get here from either another dimension or through actual space, which is even harder to imagine, our physicists say it can't be done. I don't know, but if they can get here, that means they are so far advanced that socially they should be quite advanced. But there's no guarantee of that. Let's go to east of the Rockies and say hello. You're on the air.
+All right. Thank you.
+
+[02:29:43] Caller 31:  
+You have a good night.
+
+[02:29:43] Art Bell:  
+Thank you very much. You have a good night too. No, I agree with that. Are they acting in our best interest or their best interest? And you know, our inclination first is to say they're acting in their own best interest, probably. On the other side of the coin would be the theory that if they are advanced enough to get here from either another dimension or through actual space, which is even harder to imagine, our physicists say it can't be done. I don't know, but if they can get here, that means they are so far advanced that socially they should be quite advanced. But there's no guarantee of that. Let's go to east of the Rockies and say hello. You're on the air.
 
 [02:30:27] Caller 32:  
 Hey, Art. It's so good to talk to you. I haven't talked to you for over a year. So happy for you and Airyn.

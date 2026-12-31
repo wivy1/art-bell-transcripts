@@ -303,7 +303,13 @@ Yes.
 Okay.
 
 [00:27:06] Caller 6 (Marcia):  
-Anyway, were I the creator. The first thing I would do would make sure that my message to all peoples, not just Earthlings, but to all peoples, would be personal enough and clear enough that everyone would understand that there was one creator. And I would have my so there'd be like my laws.
+Anyway, were I the creator. The first thing I would do would make sure that my message to all peoples, not just Earthlings, but to all peoples, would be personal enough and clear enough that everyone would understand that there was one creator. And I would have my-
+
+[00:27:25] Art Bell:  
+So there'd be like a-
+
+[00:27:25] Caller 6 (Marcia):  
+And my laws.
 
 [00:27:26] Art Bell:  
 There'd be like a megaphone shouting at everybody somehow or another.
@@ -969,10 +975,16 @@ Right. Right.
 Pretty soon, it would be just like it is here because the rockets would go back and forth, and you know you'd have mixed people again.
 
 [00:53:50] Caller 17:  
-Well, that's why I would add an additional planet for all races, so people that want to.
+Well, that's why I would add an additional planet for all races, so people that want to-
 
 [00:53:56] Art Bell:  
-I see the ones that mix would go to the mixed planet, and the others would stay on the segregated, separate but equal planets.
+Oh, I see. The ones that mix would go to the mixed planet, and-
+
+[00:53:59] Caller 17:  
+Exactly.
+
+[00:53:59] Art Bell:  
+And the others would stay on the segregated, separate but equal planets.
 
 [00:54:03] Caller 17:  
 Exactly.
@@ -1629,10 +1641,10 @@ Yes, but now, Art, I was wondering if you could do me a favor, huge favor.
 Possible.
 
 [01:21:10] Caller 27 (Troy):  
-And talk to her. She saw UFO on her way to school. She has. She walks in the dark, and she's so scared to death now. She's 12 years old, and she's sleeping beside me tonight. And I wondered if she could just tell you a little bit about it, or if you know, if you could just talk to her. Maybe.
+And talk to her. She saw UFO on her way to school. She has. She walks in the dark, and she's so scared to death now. She's 12 years old, and she's sleeping beside me tonight. And I wondered if she could just tell you a little bit about it, or if you know, if you could just talk to her, maybe-
 
 [01:21:30] Art Bell:  
-You just said she's asleep.
+But you just said she's asleep.
 
 [01:21:32] Caller 27 (Troy):  
 No, no, she's not. She's awake.
@@ -2688,13 +2700,10 @@ Oh, I'm fine, thank you.
 Where?
 
 [02:07:28] Caller 44:  
-This is the first time I've been able to talk to you in like 8, 10 years.
+Boy, this is the first time I've been able to talk to you in like 8, 10 years.
 
 [02:07:31] Art Bell:  
-Wow.
-
-[02:07:32] Art Bell:  
-Where are you?
+Wow. Where are you?
 
 [02:07:33] Caller 44:  
 I am in Motley, Minnesota.

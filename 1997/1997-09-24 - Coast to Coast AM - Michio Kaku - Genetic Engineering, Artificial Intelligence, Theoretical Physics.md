@@ -53,7 +53,13 @@ Yeah. T-E-L-O-M-E-R-A-S-E, and some people are hailing this as perhaps the first
 Sure,
 
 [00:07:55] Michio Kaku:  
-And the tips of it, you know, those plastic tips that prevent the fraying of your shoestring,
+And the tips of it, you know, those plastic tips
+
+[00:07:57] Art Bell:  
+Yes.
+
+[00:07:57] Michio Kaku:  
+That prevent the fraying of your shoestring,
 
 [00:08:00] Art Bell:  
 Yes,
@@ -2023,6 +2029,9 @@ Creating propulsion of a sort, you mean?
 [02:40:05] Caller 7 (Jim):  
 Yeah.
 
+[02:40:05] Art Bell:  
+Mm-hmm.
+
 [02:40:06] Michio Kaku:  
 Well, you see, there is a propulsion effect associated with this, as you point out. But you see, the propulsion is even in all directions. So if I have a black hole, which is a spherical or disk, right? The black hole leaks this radiation, as you correctly point out. These things pop out of the vacuum. One side goes one way, one side goes the other, but it's uniform. You see, so it all cancels out. So the black hole does not propel itself in one direction; it cancels one to the left, and on the other side of the black hole, one to the right.
 
@@ -2372,7 +2381,7 @@ That's right. Again, this is a technology that is far beyond anything that we pu
 East of the Rockies, you're on the air with Dr. Kaku. Good morning.
 
 [03:00:14] Caller 11:  
-Good morning.
+Did you say east?
 
 [03:00:15] Art Bell:  
 Yes, yes, yes.

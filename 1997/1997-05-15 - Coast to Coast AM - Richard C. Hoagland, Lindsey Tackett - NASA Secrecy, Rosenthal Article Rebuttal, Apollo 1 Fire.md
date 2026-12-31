@@ -146,7 +146,7 @@ Sir, I never use it.
 Thank you for asking that question, caller. I'll always remember Charles.
 
 [00:26:25] Caller 1 (Robert):  
-And what is your birthday, sir?
+And what is your birth date, sir?
 
 [00:26:28] Richard C. Hoagland:  
 In April. You want the exact date?
@@ -671,7 +671,7 @@ It was, it was atrocious, more or less.
 What did he say?
 
 [01:02:53] Lindsey Tackett:  
-Well, he said that he couldn't see anything. You were just pointing out to him natural structures, and and you were a charlatan. You were pointing out things that had no consequence as being unnatural or alien structures. Which I commented and said, look, Mr. Rosenthal, you can see a shadow on the shard, and that's what's questioning me because I wonder I wanted that explained. If that's just an artifact, which it ought, then why in the heck does it have a shadow?
+Well, he said that he couldn't see anything. You were just pointing out to him natural structures, and and you were a charlatan. You were pointing out things that had no consequence as being unnatural or alien structures. Which I commented and said, look, Mr. Rosenthal, you can see a shadow on the shard, and that's what's questioning me because I wonder I wanted that explained. If that's just an artifact, Richard, Art, then why in the heck does it have a shadow?
 
 [01:03:26] Art Bell:  
 All right. On that note, both of you hold on a moment. We have reached the bottom of the hour. We have a man, Lindsey Tackett, who talked with Mr. Rosenthal earlier today. And some conversation it was indeed. I'm Art Bell, and this is CBC.
@@ -824,7 +824,7 @@ That's how bright-
 I'll be damned! I didn't know that. So anyway, what did Mr. Rosenthal have to have to say about Gordon Cooper?
 
 [01:11:16] Lindsey Tackett:  
-Well, I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
+Well, I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaw as it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
 
 [01:12:01] Richard C. Hoagland:  
 Yes.
@@ -1993,7 +1993,7 @@ Van Flandern.
 By accepting faxes, purported to be from listeners, after requesting the worst of the worst, with the names and the identities blacked out, and then writing a story based on that, he has put his journalistic integrity, as well as that of the Associated Press, on the line.
 
 [02:18:18] Caller 8 (John):  
-Mr. Is, but you know, if I started out an article tonight, then according to sources high up, that Mr. Rosenthal is an alien, and he's reported that his slander and cover up of these faxes because he is an alien, and you know, just put that that news out, didn't say anything else, and you put it out over the air, would he be upset?
+Mr. Is, but you know, if I started out an article tonight, then according to sources high up, that Mr. Rosenthal is an alien, and he's reported that his slander and cover up of these facts are because he is an alien, and you know, just put that that news out, didn't say anything else, and you put it out over the air, would he be upset?
 
 [02:18:39] Richard C. Hoagland:  
 Yeah, his wife would be. They've been married 40 years.

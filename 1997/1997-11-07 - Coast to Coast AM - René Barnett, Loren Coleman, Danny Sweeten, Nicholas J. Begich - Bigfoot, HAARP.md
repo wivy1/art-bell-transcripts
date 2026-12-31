@@ -213,7 +213,13 @@ Right.
 On the other hand, the ionosphere filtering out these much more powerful particle streams basically keep everything intact. I mean, if they were allowed to pass freely into the planet, they would alter the genetic blueprint of the planet. They would have profound effects on every living organism in the world. So, really, it's a very important layer. I mean, what happens there is very relevant. The fact that we're playing with it is one of the things that, needless to say, concerns us.
 
 [00:33:09] Art Bell:  
-Okay, ham radio operators like myself transmit signals that bounce off the ionosphere in short waves. Now, we begin with an antenna on the ground that has the various sorts of antennas. There are many that has a very broad, excuse me, narrow beam width, very narrow. When we start transmitting, if you can imagine, it's just a very narrow little pinpoint. And as it goes toward the ionosphere, it broadens out and broadens out and broadens out. And so when it hits the ionosphere, it is indeed a very broad signal, and then is reflected back to Earth. And the next time it goes up, it's even broader. So it hits the ionosphere in effect very lightly.
+Okay, ham radio operators like myself transmit signals that bounce off the ionosphere in short waves. Now, we begin with an antenna on the ground that has the various sorts of antennas. There are many that has a very broad, excuse me, narrow beam width, very narrow. When we start transmitting, if you can imagine, it's just a very narrow little pinpoint. And as it goes toward the ionosphere, it broadens out and broadens out and broadens out. And so when it hits the ionosphere, it is indeed a very broad signal.
+
+[00:33:47] Nicholas J. Begich:  
+Right.
+
+[00:33:47] Art Bell:  
+And then is reflected back to Earth. And the next time it goes up, it's even broader. So it hits the ionosphere in effect very lightly.
 
 [00:33:56] Nicholas J. Begich:  
 Yes, and it's and as it spreads out, as that energy spreads out more or less, what you get is a increase or decrease rather in power density, which is why the further away you get, the softer the signal. What you have with HAARP is something much different. You have a phased array antenna field, which is nothing unique about phased array antennas except the software and the configuration of this field. And when you look at Art's website, you'll see it. I mean, it's what happens is they fire the antennas in a specific sequence to create a focusing ability using a principle of cyclotron resonance, we're able to focus the energy into a relatively small area. So instead of spreading out with distance, it focuses or concentrates. In the same way, an analogy could be drawn with the way that a light leaves a flashlight. It spreads out very, very quickly and dissipates with distance. Whereas through a laser, it's focused and concentrated. You could think of this as a radio frequency laser, although it's not focusing quite so narrowly and tightly. The principle is there. It's focusing the energy as opposed to letting that energy.
@@ -368,10 +374,10 @@ That's correct. In fact, we were very careful when we wrote our book to document
 How so? I mean, what can it do to you?
 
 [00:49:20] Nicholas J. Begich:  
-Well, essentially, you know, if you can manipulate the brain frequencies of humans, one of the things that you could do is make people very lethargic. You could create a situation where they were disoriented. You could, on a more tactical scale, a similar system, but on a much smaller scale and more directed. You could actually, in the course of that document, low intensity conflict actually stop a heartbeat. So you're talking about something that.
+Well, essentially, you know, if you can manipulate the brain frequencies of humans, one of the things that you could do is make people very lethargic. You could create a situation where they were disoriented. You could, on a more tactical scale, a similar system, but on a much smaller scale and more directed. You could actually, in the course of that document, low intensity conflict actually stop a heartbeat. So you're talking about something that you can't-
 
 [00:49:47] Art Bell:  
-Wait, wait, wait a minute! You never said that before. You could stop a heartbeat
+Wait, wait, wait a minute! You never said that before. You could stop a heartbeat?
 
 [00:49:52] Nicholas J. Begich:  
 With a directed energy weapon of a similar nature, but it would be much smaller and much more concentrated in a closer range device. But the same basic technology is there, and this shows up again in military documents that we very carefully cite, because it is you know this is all those important aspects. Now with HAARP, it's operating at a lower power density in terms of what's coming back to the Earth. In fact, let's just assume for a minute that the military, as they've stated it to us, are absolutely correct at the energy level coming back with the prototype, which is the small system they have now.
@@ -571,7 +577,7 @@ I don't know what to believe from scientists anymore. They say we have an incred
 Yeah, and this conference in Brussels was a combination of climate change was one of the central themes. Oh, we had a delegation of parliamentarians from the Russian Duma there, and we had the Europeans represented, and there was a lively debate about this between the Russian delegation and others, suggesting maybe nature was more than man in terms of the fault, and the end conclusion was after that debate was it doesn't matter, it's an irrelevant factor who started it. You know, was natural or was it us? The acknowledgement was it's a combination, and now we're adding in another factor, which is a system designed to deliberately manipulate components of a very complex system dealing with weather development, dealing with protective layers, things that are going to be interacting energetically in any case. And here in Alaska, the effects of El Niño are huge. I mean, we had temperature changes in the water off the coast of Alaska, 8 to 15 degrees up this year, unprecedented. And it actually those temperature gradient increases began before El Niño was noticed, which one makes one wonder what the heck was causing that much energy to go into the water and manifest in the form of heat. And this is all, you know, part of that, you know, that whole thing of we're looking at the Earth releasing energy in unusual ways. We're seeing weather. We're seeing in other ways you can measure energy releases from the Earth. Increase in earthquake intensity, depth, and frequency is something many have charted. University of Washington runs a pretty good chart over that last 30 years on that subject. Tidal heights in the North Sea have risen steadily over the last 30 years. The British have followed that because of their oil exploration development there. These are all energy releases occurring naturally.
 
 [01:13:29] Art Bell:  
-Here's one other little one. One other little item to add on to. You're absolutely right. Whether it's natural or man-made, I don't think anybody anymore questions the fact that weather is changing as we watch. But here's another little item for you. There's this horrible little thing called the cell from hell, Pfiesteria, which apparently got started in the estuaries of North Carolina. They think something that was sort of waiting at the bottom, and when the right kind of toxins reached it, activated this thing, which began to kill fish, put bloody sores on fish, and I've got a BBC report received late last night, which says now the Pfiesteria has spread thousands of miles into the North Atlantic, and I'm not saying you know I may be in danger of doing what I warned about earlier that HAARP is responsible because I don't know that it is. But-
+Here's one other little one. One other little item to add on to. You're absolutely right. Whether it's natural or man-made, I don't think anybody anymore questions the fact that weather is changing as we watch. But here's another little item for you. There's this horrible little thing called the cell from hell, Pfiesteria, which apparently got started in the estuaries of North Carolina. They think something that was sort of waiting at the bottom, and when the right kind of toxins reached it, activated this thing, which began to kill fish, put bloody sores on fish, and I've got a BBC report received late last night, which says now the Pfiesteria has spread thousands of miles into the North Atlantic, and I'm not saying you know I may be in danger of doing what I warned about earlier that HAARP is responsible because I don't know that it is. But there-
 
 [01:14:34] Nicholas J. Begich:  
 And this is one of the things that comes up. But you know what also comes up is when the energy when what you had said earlier it was during one of the advertisements about the fact that we're energetic beings. First, I mean that's becoming clearer to everyone. We're electrical beings, absolutely. And when you look at you know we're energy, we're atoms, we're molecules, we're body. What you affect at an energetic level has profound effects of creating chemical changes that are well documented. So let's take it a little differently. Let's just assume that some of it's man-made energy coming in, some of it's natural energy coming in. But what we do know is the energy has changed, and that can cause changes within living organisms. And maybe it just mutated an organism, and that's what we ended up with.
@@ -858,7 +864,13 @@ Sure, it could. And the other question deals with: Would they be testing these k
 All right, here's another little one for you. I have noted, through my audience participation, many times now over the last couple of years, periods of time when we get a really strange magnetic deviation from true north. Now, I have no idea. I had a guest the other night, Gregg Braden, who said that is a hiccup. He called it a magnetic hiccup, but it will last for varying periods of time and then suddenly snap back to normal. Is there any reason to believe that tremendous amounts of electromagnetic RF energy would possibly affect compass readings?
 
 [01:44:28] Nicholas J. Begich:  
-Perhaps it would depend on how it was interacting with the system and what they were doing with it. You know, perhaps the thing that would bother me more than interference with the compass reading is the fact that the compass reading is indicating some energy exchange that's different than the norm, that's releasing in a different way.
+Perhaps it would depend on how it was interacting with the system and what they were doing with it. You know, perhaps the thing that would bother me more than interference with the compass reading is the fact that the compass reading is indicating some energy exchange that's different than the norm-
+
+[01:44:45] Art Bell:  
+Yes.
+
+[01:44:45] Nicholas J. Begich:  
+That's releasing in a different way.
 
 [01:44:47] Art Bell:  
 Yes.
@@ -969,9 +981,21 @@ Right.
 And this is exactly what we're concerned about. We've expressed that concern. Brooks Agnew, who has a very good article that we posted on our website dealing with earth penetrating tomography, is very concerned about this particular problem related to HAARP.
 
 [01:52:30] Art Bell:  
-All right, then finally, the all right, the bubble theory. In other words, the first bubble.
+All right, then-
 
-[01:52:34] Nicholas J. Begich:  
+[01:52:30] Nicholas J. Begich:  
+There was a third part.
+
+[01:52:30] Art Bell:  
+Finally, the- all right, the bubble theory. In other words-
+
+[01:52:33] Nicholas J. Begich:  
+Okay, the bubble doesn't work.
+
+[01:52:34] Art Bell:  
+You burst a bubble.
+
+[01:52:35] Nicholas J. Begich:  
 I don't think that works. It's because it's a very thick layer. It's not going to burst it as far as I can see, and no one has suggested that from the experts that we've talked with. But again, you know, you're dealing with something that's unusual. Who knows? But I certainly haven't seen any evidence that that would be a likely outcome.
 
 [01:52:55] Art Bell:  
@@ -1059,7 +1083,13 @@ Thank you so much, Art, for your service to yourself and mankind regarding the p
 Good question.
 
 [01:57:18] Nicholas J. Begich:  
-Actually, no. Not that we can see. I mean, there may be some things that you can do for certain applications of the system, but because of their ability to move across the broadband, and because of the way they can operate the system, I don't think that's again a proper approach. The proper approach is to challenge it through the political process, because I don't think any individual is going to be capable of shielding. You know, these are weapons developed to take on the most sophisticated technological adversaries in the world, individuals certainly aren't going to be in a position necessarily to defend much against that. There may be some things we can do in certain applications. We've mentioned them before, but overall, this is too complex of a system, and it represents one part of a whole new initiative in electromagnetic weapons technologies. And those are the things that we need to address. We need to know enough about them to be able to debate them, and we need to make sure that the public's included in that discussion.
+Well, actually, no. Not that we can see. I mean, there may be-
+
+[01:57:20] Art Bell:  
+Really?
+
+[01:57:20] Nicholas J. Begich:  
+Some things that you can do for certain applications of the system, but because of their ability to move across the broadband, and because of the way they can operate the system, I don't think that's again a proper approach. The proper approach is to challenge it through the political process, because I don't think any individual is going to be capable of shielding. You know, these are weapons developed to take on the most sophisticated technological adversaries in the world, individuals certainly aren't going to be in a position necessarily to defend much against that. There may be some things we can do in certain applications. We've mentioned them before, but overall, this is too complex of a system, and it represents one part of a whole new initiative in electromagnetic weapons technologies. And those are the things that we need to address. We need to know enough about them to be able to debate them, and we need to make sure that the public's included in that discussion.
 
 [01:58:18] Art Bell:  
 That really, really is a reasonable position to take-a very middle, reasonable position to take. And again, I want to say it: if there's anybody in the HAARP Project who thinks this is alarmist? Who thinks this is wrong? Then, for God's sakes, get hold of me by email, fax me, send a letter, do something or another, and I will put you on the air with Dr. Begich, and we will have a debate about all of this. The very fact that you refuse to come forward worries the hell out of me. East of the Rockies, you're on the air with Dr. Nick Begich. Hello.

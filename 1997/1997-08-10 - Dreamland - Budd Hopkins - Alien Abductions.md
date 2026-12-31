@@ -476,7 +476,7 @@ Yeah. Well, there's a personal vendetta now. I think that's why I say it's getti
 Yes.
 
 [00:49:12] Budd Hopkins:  
-This is the situation in when it comes to the abduction phenomenon. Even though there's all kinds of physical evidence, the UFO might land and it might you know knock down a tree in the process or alter the soil by some electromagnetic means we have no idea how it operates, and so on. I have numerous cases where people have been taken and returned to the wrong house, or they return wearing somebody else's clothes. Errors are made, et cetera, and of course, physical marks, and so on. It's all many, many levels of physical evidence, but we have never really had a situation where people saw an individual being abducted, meaning floating up into a beam of light or whatnot.
+This is the situation in when it comes to the abduction phenomenon. Even though there's all kinds of physical evidence, the UFO might land and it might you know knock down a tree in the process or alter the soil by some electromagnetic means we have no idea how it operates, and so on. I have numerous cases where people have been taken and returned to the wrong house, or they're returned wearing somebody else's clothes. Errors are made, et cetera, and of course, physical marks, and so on. It's all many, many levels of physical evidence, but we have never really had a situation where people saw an individual being abducted, meaning floating up into a beam of light or whatnot.
 
 [00:49:58] Art Bell:  
 Right.
@@ -644,7 +644,13 @@ Yes, of course.
 Children told the story many times, but there is absolutely no doubt in my mind that these children saw something that scared them to death, and their descriptions were extremely similar. Six drawings are quite fascinating that they made. Now we don't know whether there was any abduction or anything that happened, but at least here was a low-level landing, and in the old parlance of investigations, a CE3 case, meaning a close encounter of the third kind, which means we see UFO occupants, and they were some, oh, I believe ultimately 40 or 50 feet away from a whole yard full of children.
 
 [01:08:15] Art Bell:  
-Okay, Budd. Let me ask you this: with respect to Witnessed, the story you told us, with respect to Zimbabwe, the one you just told us, two incidents when people saw something happen, many witnesses, many not about us yet. But most times there are no witnesses. So, what kind of conclusion do you come to when you begin thinking about that? In other words, are they only seen, Budd, when they wish to be seen?
+Okay, Budd. Let me ask you this: with respect to Witnessed, the story you told us, with respect to Zimbabwe, the one you just told us, two incidents when people saw something happen, many witnesses, no doubt about it.
+
+[01:08:28] Budd Hopkins:  
+Many witnesses, yes.
+
+[01:08:29] Art Bell:  
+But most times there are no witnesses. So, what kind of conclusion do you come to when you begin thinking about that? In other words, are they only seen, Budd, when they wish to be seen?
 
 [01:08:43] Budd Hopkins:  
 Well, in the case of Witnessed, that's what seems to have happened. They seem to have put on a display deliberately to attract attention, rather than to conceal what they were doing. The woman on the Brooklyn Bridge told me that she, as she watched this thing unfold, and these brilliant lights and these figures floating out of a twelve-story window," she said. "All I could think of was that somebody's making a movie that she was seeing somebody's special effects."

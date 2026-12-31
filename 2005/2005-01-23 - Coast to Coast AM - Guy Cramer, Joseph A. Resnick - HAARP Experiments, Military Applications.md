@@ -185,7 +185,13 @@ Well -
 Why do you -
 
 [00:29:19] Caller 5 (Brooke):  
-I heard a different version of the hum last Thursday night that I have never heard, and I've been hearing this phenomena for four years.
+I heard a different version of the hum last Thursday night that I have never heard -
+
+[00:29:26] Art Bell:  
+Now, you -
+
+[00:29:26] Caller 5 (Brooke):  
+And I've been hearing this phenomena for four years.
 
 [00:29:28] Art Bell:  
 You're going to have to fill me in on what hum you do have. What are you talking about?
@@ -565,13 +571,25 @@ Guy, on the other hand, is not under such stringent requirements, and Guy, maybe
 Well, I'm a Canadian citizen, so I'm not privy to any kind of U.S. classified information on these programs.
 
 [00:51:54] Art Bell:  
+So you -
+
+[00:51:54] Guy Cramer:  
+However, my -
+
+[00:51:54] Art Bell:  
 So, in other words, you can't even make a mistake.
 
 [00:51:56] Guy Cramer:  
 Exactly. I can -
 
 [00:51:59] Joseph A. Resnick:  
-No, Guy can say anything he wants to, and nobody can touch him. He's up there across the border.
+No, Guy can say anything he wants to, and nobody can touch him.
+
+[00:52:02] Guy Cramer:  
+Yeah.
+
+[00:52:02] Joseph A. Resnick:  
+He's up there across the border.
 
 [00:52:04] Guy Cramer:  
 Yeah. My grandfather, who you alluded to there, had actually developed the DEW Line, the distant early warning line.
@@ -1584,6 +1602,9 @@ Yeah.
 [01:44:31] Art Bell:  
 So you pretty well believe this third one does exist.
 
+[01:44:34] Guy Cramer:  
+And it pro-
+
 [01:44:34] Joseph A. Resnick:  
 I defer that question to Guy.
 
@@ -1698,7 +1719,10 @@ Who wants that?
 [01:54:06] Joseph A. Resnick:  
 Guy?
 
-[01:54:06] Guy Cramer:  
+[01:54:07] Art Bell:  
+Who -
+
+[01:54:09] Guy Cramer:  
 I think it was the purpose from the start was probably military, and
 
 [01:54:14] Art Bell:  
@@ -1865,6 +1889,12 @@ With antenna arrays. In the case of HAARP, they're bouncing something off the io
 
 [01:58:47] Art Bell:  
 Okay, so are you both saying that, as far as HAARP is concerned, weather control is not an objective? Is that -
+
+[01:58:55] Guy Cramer:  
+I wou-
+
+[01:58:56] Art Bell:  
+Is -
 
 [01:58:56] Guy Cramer:  
 No. I wouldn't say that. That's -
@@ -2185,7 +2215,13 @@ Mm-hmm.
 They're particles dispersed by aircraft, one way or the other. To your knowledge, is there any interaction, either real or theoretical, between HAARP and these particles?
 
 [02:14:25] Guy Cramer:  
-I don't even know if there's such a thing as chemtrails myself, other than the exhaust effluents that come off the back of engines, and I studied that for years myself. So I would say I would give it a big no. That even if there was, I wouldn't think that HAARP would require anything to get where it needs to get.
+I don't even know if there's such a thing as chemtrails myself, other than the exhaust effluents that come off the back of engines, and I studied that for years myself.
+
+[02:14:34] Art Bell:  
+Mm-hmm.
+
+[02:14:35] Guy Cramer:  
+So I would say I would give it a big no. That even if there was, I wouldn't think that HAARP would require anything to get where it needs to get.
 
 [02:14:45] Art Bell:  
 Well, the theory being, I guess, that HAARP would be able to radiate hard enough to have an interaction with these chemicals, whatever they are. And so that was, I guess, the spirit of the question: whether there were any chemicals being dispersed to interact with HAARP, and
@@ -2550,8 +2586,8 @@ It depends on the applica-
 [02:28:08] Joseph A. Resnick:  
 Don't forget the oxygen cycles too. You have oxygen cycles up there every 72 hours, so you never know.
 
-[02:28:20] Art Bell:  
-Is there any reason for the American people to fear anything at all that HAARP does ever?
+[02:28:16] Art Bell:  
+Hmm. Is there any reason for the American people to fear anything at all that HAARP does ever?
 
 [02:28:30] Guy Cramer:  
 My first response would be no.
@@ -3129,8 +3165,11 @@ Thank you, Art.
 [02:53:03] Guy Cramer:  
 Good night. Thanks for having us.
 
+[02:53:04] Joseph A. Resnick:  
+Good night.
+
 [02:53:05] Art Bell:  
-Good night. Take -
+Take -
 
 [02:53:05] Joseph A. Resnick:  
 Good night to everyone.

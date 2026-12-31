@@ -69,10 +69,10 @@ This is Dave from Cleveland.
 Hi, Dave. What's on your mind?
 
 [00:17:58] Caller 2 (Dave):  
-I just got a question. What do you think is going to happen over there in Afghanistan? I know none of us know, and they're not really wanting to let any of this information out. I just wanted you. What do you think? They're going to really bomb the hell out of these guys, or you think they're just going to go in quietly and try to get this guy?
+I just got a question. What do you think is going to happen over there in Afghanistan? I know none of us know, and they're not really wanting to let any of this information out. I just wondered, what do you think? They're going to really bomb the hell out of these guys, or you think they're just going to go in quietly and try to get this guy? I don't think they can do that.
 
 [00:18:13] Art Bell:  
-I don't think they can do that. I think they're going to turn the terrorist camps to dust, for starters. But they're probably empty now, abandoned by Bin Laden and company.
+Well, I think they're going to turn the terrorist camps to dust, for starters. But they're probably empty now, abandoned by Bin Laden and company.
 
 [00:18:22] Caller 2 (Dave):  
 Oh yeah.
@@ -623,10 +623,10 @@ Well, certainly it does. There's no question it enhances its effect. It didn't h
 Okay. So sarin is gas. It's chemical.
 
 [00:47:59] Craig O. Thompson:  
-It's chemical. The biologically, there are other relationships to it, as I understand, that could possibly be used. And the key is to be able to keep biological toxins alive. You know, your difference is again with chemicals. If it were a chemical accident, let's just step away for a second from the crop duster picture and just say, if there were a chemical accident, for example, like we saw in Baltimore about a month and a half ago, where you had tank cars in a tunnel that had heated up to about 4,000 degrees, and if they had exploded, would have covered a seven mile, seven square mile area, they figure, in terms of the dispersal, and literally killed thousands, and of course handicapped many more thousands for the rest of their life, that if it had been a perpetrated act, of course, would have been what they call a weapon of mass destruction.
+It's chemical. The biologically, there are other relationships to it, as I understand, that could possibly be used. And the key is to be able to keep biological toxins alive. You know, your difference is again with chemicals. If it were a chemical accident, let's just step away for a second from the crop duster picture and just say, if there were a chemical accident, for example, like we saw in Baltimore about a month and a half ago, where you had tank cars in a tunnel that had heated up to about 4,000 degrees, and if they had exploded, would have covered a seven mile, seven square mile area, they figure, in terms of the dispersal, and literally killed thousands, and of course handicapped many more thousands for the rest of their life, that if it had been a perpetrated act, of course, would have been what they call a weapon of mass destruction, as we learned, even an airliner last week, or two weeks ago.
 
 [00:48:52] Art Bell:  
-Could you get enough in an airliner last week? Could you get enough of that in an airplane to be effective?
+Could you get enough- Could you get- Yeah, could you get enough of that in an airplane to be effective?
 
 [00:48:58] Craig O. Thompson:  
 Well, actually, a crop duster, for example, is can carry up to 500 gallons of any chemical. All you need, in terms of a biological amount, would be, in any sense, grams. 100 grams of anthrax could kill hundreds of thousands of people if dispersed properly under the right conditions. And again, you have to take weather and wind and time of day because of the sun and how it reacts and how chemicals, for example, will either lay on the ground or rise with the air. So there's so many things that you need to take into consideration, and quite frankly, chemicals other than being pretty nasty, depending on what's dispersed, aren't as dangerous as the biological aspect would be. If they mixed biological with chemicals, and if those biologicals somehow could survive with the type of chemicals they're mixed with, you'd have one heck of a lethal cocktail.
@@ -701,7 +701,7 @@ Not at all. As a matter of fact, I talked with a man, or excuse me, with a selle
 Would a gas mask protect one against anthrax?
 
 [00:54:21] Craig O. Thompson:  
-Yes, there are. If you have the right gas mask and the canister that you attach to it, they have what they call NBC canisters. They cost about $23. A good full face mask is about $163. I think the ranges obviously don't quote me on that, but roughly a full face mask and a canister, an NBC nuclear, biological, chemical, in other words, canister that would fit on it for the mask itself would probably total altogether a little under two hundred or somewhere thereabouts per mask.
+Yes, there are. If you have the right gas mask and the canister that you attach to it, they have what they call NBC canisters. They cost about $23. A good full face mask is about $163. I think the range is. Obviously, don't quote me on that, but roughly a full face mask and a canister, an NBC nuclear, biological, chemical, in other words, canister that would fit on it for the mask itself would probably total altogether a little under two hundred or somewhere thereabouts per mask.
 
 [00:54:52] Art Bell:  
 Huh?
@@ -1133,10 +1133,16 @@ Well, depending on the reinforcement of what they call hardened reinforcement of
 Because of the fact that we are an open, free nation with Bill of Rights, Constitution, all of that, and that is what we are cherish, and that is what we're going to go fight for, according to our president and almost anybody you would talk to, the very thing that these, instead of claiming credit for these attacks, perhaps their only intent was to destroy what we have, i.e., our freedoms, and as we discuss ways to prevent all of this, which seem impossible short of having a police state, maybe that's their intent to turn us into what we don't want to be.
 
 [01:47:07] Craig O. Thompson:  
-Well, you asked just before the break there what Bin Laden really wants. Well, in reality, he wants total destruction of the United States through his what he calls his self-proclaimed jihad or holy war against our country and any of our allies. This is so he can establish his pan-Islamic caliphate that would expel all Westerners from non-Muslim countries. But I want to clarify something here. This is not the Islam of the world. This is the Talibanic, totally corrupt interpretation of the Koran and the Islam that is not followed by 99% of the good Islamic people out there. Right. In 1998, February 1998, Osama bin Laden said that it was the duty of all Muslims to kill U.S. citizens, civilian or military, and their allies anywhere. So they repeated that several times.
+Well, you asked just before the break there what Bin Laden really wants. Well, in reality, he wants total destruction of the United States through his what he calls his self-proclaimed jihad or holy war against our country and any of our allies. This is so he can establish his pan-Islamic caliphate that would expel all Westerners from non-Muslim countries. But I want to clarify something here. This is not the Islam of the world. This is the Talibanic, totally corrupt interpretation of the Koran and the Islam that is not followed by 99% of the good Islamic people out there.
 
-[01:47:58] Art Bell:  
-They just want us dead then.
+[01:47:45] Art Bell:  
+Right.
+
+[01:47:46] Craig O. Thompson:  
+In 1998, February 1998, Osama bin Laden said that it was the duty of all Muslims to kill U.S. citizens, civilian or military, and their allies anywhere. He has restated that several times.
+
+[01:47:57] Art Bell:  
+So they just- They just want us dead then.
 
 [01:48:00] Craig O. Thompson:  
 Well, there's no question about it. You know, he wants to create again that caliphate that can rule the world, so to speak. I mean, this man obviously has some serious problems, but he's also a very astute and I hate to admit it, intelligent businessman. Obviously misdirected as we would see it from our perspective. But here's a man that is very, very angry. The anger has taken over, and of course he has used a country that is basically starving throughout most of the country. They have relied on the goodness of the heart of Americans and other countries to bring in food and other supplies, and now of course they're commandeering that as they close down the country so that they can use it for their soldiers or anyone that may be there to fight back. It's a very shadowy organization that, again, is in an awful lot of countries. And what we have to do to contain this organization and ultimately take it down is not going to happen overnight. I guarantee you, it's going to be a very long protracted. Excuse me, I'm getting a little cottonmouth here. Is protracted in terms of the length of time it will take to mitigate everything that we are facing.

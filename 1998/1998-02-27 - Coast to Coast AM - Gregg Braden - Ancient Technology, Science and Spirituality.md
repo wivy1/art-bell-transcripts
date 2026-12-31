@@ -596,10 +596,10 @@ Are you talking about free energy devices or over unity devices?
 Well, there's a lot of discussion about the two, and that's going to lead us into a you know a whole new conversation. But what I'll say is they're much more widely accepted. They're being developed now as alternatives. They're working them into heavily industrialized third world countries where they can't bring power lines, they're not going to burn kerosene at a gallon a minute, and for relatively light applications. And again, I'm saying 12-volt agricultural pumps, you know, things like that. They're not powering
 
 [00:43:43] Art Bell:  
-12 volts from what?
+12 volts from what, Gregg?
 
 [00:43:45] Gregg Braden:  
-12 volts from what's the question?
+12 volts from- What's the question?
 
 [00:43:48] Art Bell:  
 The question is, what's the device?

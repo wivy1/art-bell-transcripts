@@ -524,7 +524,13 @@ And-
 So-
 
 [00:22:31] Vance Davis:  
-I mean, I had never even tried drugs in my life, and of course, a couple people laughed at that one. But oh well. Well, I proceeded to be invited into a program I knew nothing about, and they started testing me on certain. I had a what they call a psyche test with cards, and I laughed, Art, because sitting there, I'm saying, "Don't you understand? If you're looking at the card, I can get the information from you." So in other words, okay, well this experiment's over.
+I mean, I had never even tried drugs in my life, and of course, a couple people laughed at that one. But oh well. Well, I proceeded to be invited into a program I knew nothing about, and they started testing me on certain. I had a what they call a psyche test with cards.
+
+[00:22:48] Art Bell:  
+Mm-hmm.
+
+[00:22:48] Vance Davis:  
+And I laughed, Art, because sitting there, I'm saying, "Don't you understand? If you're looking at the card, I can get the information from you." So in other words, okay, well this experiment's over.
 
 [00:23:02] Art Bell:  
 So in other words, you can read minds.
@@ -1253,7 +1259,19 @@ I can imagine that, actually. I can imagine.
 So in that sense, yes, Mister or Major Ed Dames is correct.
 
 [00:59:09] Richard C. Hoagland:  
-Now let me ask a very important question. All right, which is if Ed is sincere. If Ed is honest, if Ed is consistent with his role in the U.S. armed forces and his role as a technical remote viewer, reporting the astonishing, world-shattering events, Art, that he has sat on this show and reported, doesn't this transgress some national security code? Don't you think somewhere someone would say, "Wait, you're coming up, blowing the sun up"? We maybe shouldn't let them know about that.
+Now let me ask a very important question. All right, which is if Ed is sincere. If Ed is honest, if Ed is consistent with his role in the U.S. armed forces and his role as a technical remote viewer, reporting the astonishing, world-shattering events, Art, that he has sat on this show and reported,
+
+[00:59:35] Art Bell:  
+Mm-hmm.
+
+[00:59:36] Richard C. Hoagland:  
+Doesn't this transgress some national security code? Don't you think somewhere someone would say, "Wait, you're talking about blowing the sun up"?
+
+[00:59:42] Art Bell:  
+Well, in his de-
+
+[00:59:44] Richard C. Hoagland:  
+We maybe shouldn't let them know about that.
 
 [00:59:46] Art Bell:  
 Richard, in his defense, he is now running a private company, and the information gleaned has been since he's out of the military and in PSI TECH. In fact, that's I've asked him about it. He says that's why he left the military because he began to get this kind of information as part of the remote viewing program, and he wanted to move into the world and investigate all of this. So he's found this out as a civilian, not he rarely talks about intel from when he was in the military.

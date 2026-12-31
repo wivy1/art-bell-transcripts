@@ -1643,16 +1643,34 @@ Hello.
 Hello.
 
 [01:29:46] Caller 10:  
-Hi. Hi. Well, I just realized that the other guy got kind of kicked off. Is that true?
+Hi.
+
+[01:29:46] Art Bell:  
+Hi.
+
+[01:29:47] Caller 10:  
+Well, I just realized that the other guy got kind of kicked off. Is that true?
 
 [01:29:52] Art Bell:  
-Well, yes, that would be an accurate assessment. I think yes.
+Well, yes, that would be-
+
+[01:29:55] Caller 10:  
+Right.
+
+[01:29:55] Art Bell:  
+That would be an accurate assessment, I think. Yes. Mm-hmm.
 
 [01:29:57] Caller 10:  
 Can I ask you which direction the show is taking now?
 
+[01:30:01] Art Bell:  
+Well, that's why- Open lines.
+
+[01:30:03] Caller 10:  
+Open lines?
+
 [01:30:03] Art Bell:  
-Well, that's why open lines. Yes, and you're on the air, and so you see, that's the way it works. Open lines.
+Yes, and you're on the air, and so you see, that's the way it works. Open lines.
 
 [01:30:08] Caller 10:  
 I have an experience I'd like to share with you.
@@ -2738,10 +2756,28 @@ Yes. Yes, that's me.
 Oh, okay. You're you screening, or you like on delay, or what?
 
 [02:23:13] Art Bell:  
-Well, that's suppose, in a sense, well, you see, you're on the air right now. That's the part you're not getting is that you're on the air right now with me, right? Okay, so we're not screening.
+Well-
+
+[02:23:14] Caller 29:  
+That's very interesting.
+
+[02:23:15] Art Bell:  
+I suppose, in a sense. Well, you see, you're on the air right now. That's the part you're not getting is that you're on the air right now with me.
+
+[02:23:23] Caller 29:  
+Right.
+
+[02:23:24] Art Bell:  
+Okay, so we're not screening.
 
 [02:23:27] Caller 29:  
-Yeah. Well, but you're out there, and that's fantastic.
+Yeah.
+
+[02:23:27] Art Bell:  
+We're just-
+
+[02:23:28] Caller 29:  
+Well, but you're Art Bell, and that's fantastic.
 
 [02:23:30] Art Bell:  
 Well, I'm glad.

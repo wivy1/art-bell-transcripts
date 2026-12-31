@@ -53,10 +53,16 @@ Okay, cool. Yeah, I was wondering if you might have Charles Cagle on the line ag
 About the sun?
 
 [00:25:36] Caller 1:  
-Well, yeah, about the polar shifts, somewhat, but mainly about ball lightning. Well, his
+Well, yeah, about the polar shifts, somewhat, but mainly about ball lightning.
+
+[00:25:39] Art Bell:  
+Well, his-
+
+[00:25:40] Caller 1:  
+'Cause I-
 
 [00:25:40] Art Bell:  
-Yeah, but his see, his theory, which he developed by talking about ball lightning and all the rest of it, eventually led up to his theory about a polar shift, which would be induced by a giant ejecta mass ejecta from the sun. And sure enough, here about what a month later, we're having regular giant ejecta from the sun.
+Yeah, but his- see, his theory, which he developed by talking about ball lightning and all the rest of it, eventually led up to his theory about a polar shift, which would be induced by a giant ejecta mass ejecta from the sun. And sure enough, here about what a month later, we're having regular giant ejecta from the sun.
 
 [00:26:05] Caller 1:  
 Exactly.
@@ -1106,15 +1112,21 @@ I would be too, Sandy. Would you do me a gigantic favor?
 Sure.
 
 [01:17:55] Art Bell:  
-And can you mail me a dub, one dub, one generation off the original?
+And can you mail me a dub, one dub, one generation off the original? Can you-
 
 [01:18:00] Caller 6 (Sandy):  
 Sure can.
 
 [01:18:01] Art Bell:  
-You can. Yep.
+You can?
 
 [01:18:02] Caller 6 (Sandy):  
+Yep.
+
+[01:18:02] Art Bell:  
+Because I-
+
+[01:18:03] Caller 6 (Sandy):  
 Your address is on the website, right?
 
 [01:18:04] Art Bell:  
@@ -1127,7 +1139,7 @@ I don't have a pencil.
 All right, then I'll tell you. I'll tell you what. I'll tell you what I'm going to do.
 
 [01:18:12] Caller 6 (Sandy):  
-Right off the website.
+But I can get it right off the website.
 
 [01:18:13] Art Bell:  
 Tell you what I mean. I'll look. Get a piece of paper and a pencil. When I come back after the top of the hour, I'll give my address just to be sure you get it. All right.
@@ -1871,7 +1883,19 @@ Okay. Now I want to know whether I'm nuts or I actually saw what I think I saw.
 In the pictures?
 
 [01:54:30] Caller 17 (Wolf):  
-No, no, I know nothing about computers. All right. I was watching a Channel Nine PBS in Seattle station, and I got into the middle of the program, so I don't know the name of it or anything.
+No, no, I know nothing about computers.
+
+[01:54:34] Art Bell:  
+All right, all right.
+
+[01:54:35] Caller 17 (Wolf):  
+I was watching a Channel Nine PBS in Seattle-
+
+[01:54:40] Art Bell:  
+Yes.
+
+[01:54:40] Caller 17 (Wolf):  
+Station, and I got into the middle of the program, so I don't know the name of it or anything.
 
 [01:54:46] Art Bell:  
 Yes.
@@ -1889,16 +1913,16 @@ And it was talking about when I got into it, I thought they were talking about w
 In fact, this has happened. Yes.
 
 [01:55:05] Caller 17 (Wolf):  
-Okay, but this was not wolves. It turned out that these were huge birds. Apparently, in '76, I believe they said in Mexico, giant
+Okay, but this was not wolves. It turned out that these were huge birds. Apparently, in '76, I believe they said in Mexico-
 
 [01:55:18] Art Bell:  
-Birds swooping down and grabbing babies.
+Giant birds swooping down and grabbing babies?
 
 [01:55:21] Caller 17 (Wolf):  
-Well, they in about I guess it was seventy six some young. No, well, birds
+Well, they in about I guess it was seventy six some young. No, well-
 
 [01:55:30] Art Bell:  
-Bagging little bundles of babies. That's horrible.
+Birds bagging little bundles of babies. That's horrible.
 
 [01:55:33] Caller 17 (Wolf):  
 No, no, no, no, no. Now listen, this kid who apparently was 10 years old at the time, and he let out a scream, and his father thought a wolf had grabbed him, and he went running, and this kid was being apparently being trying to be lifted off the ground by this thing. A 10-year-old. A 10-year-old kid. Well,
@@ -2456,10 +2480,22 @@ Well, all it needs to be painted on them is two letters.
 Oh, what's that? UN.
 
 [02:16:36] Caller 24 (Andy):  
-You got it. And can I give you the name of the company?
+You got it.
+
+[02:16:36] Art Bell:  
+Uh-huh.
+
+[02:16:37] Caller 24 (Andy):  
+And can I give you the name of the company, or is that-
 
 [02:16:40] Art Bell:  
-No, don't do that. That's not necessary. Anyway. So you think they're getting ready? They've got all these vehicles positioned around the country, and at the exact moment of takeover, they're going to slam up the UN symbol, and that'll be it for us.
+No, don't do that.
+
+[02:16:42] Caller 24 (Andy):  
+Okay.
+
+[02:16:42] Art Bell:  
+That's not necessary. Anyway. So you think they're getting ready? They've got all these vehicles positioned around the country, and at the exact moment of takeover, they're going to slam up the UN symbol, and that'll be it for us.
 
 [02:16:56] Caller 24 (Andy):  
 It could be. I've got an uncle that lives in New Orleans, and they've got a depot of them down there.

@@ -1096,13 +1096,25 @@ Yes, but all I'm saying is that the blight itself,
 Gotcha.
 
 [00:53:32] Edward A. Dames:  
-The ergot itself does not cause the gangrene. It's two. These are two separate things.
+The ergot itself does not cause the gangrene. It's two. These are two separate things. The gangrene-
 
 [00:53:37] Art Bell:  
-It doesn't surprise you to hear blight and gangrene used in the same paragraph in that sort of a story, you know, about bioweapons?
+Does it surprise you to hear blight and gangrene used in the same paragraph in that sort of a story, you know, about bioweapons?
 
 [00:53:45] Edward A. Dames:  
-No, not at all. Those are very applicable to offensive biological warfare. If you want to attack a nation, you know, you attack their crops as well.
+No, not at all. Those are-
+
+[00:53:47] Art Bell:  
+Not at all.
+
+[00:53:48] Edward A. Dames:  
+Those are very applicable to offensive biological warfare.
+
+[00:53:51] Art Bell:  
+How-
+
+[00:53:51] Edward A. Dames:  
+If you want to attack a nation, you know, you attack their crops as well.
 
 [00:53:54] Art Bell:  
 And you know, since you were a bio warfare expert, though it's been some time, you would have some sense. I mean, everybody's talking about biowarfare right now. You should have some sense, one way or perhaps even the other, of exactly the threat that America is facing right now in terms of what might be unleashed on us.

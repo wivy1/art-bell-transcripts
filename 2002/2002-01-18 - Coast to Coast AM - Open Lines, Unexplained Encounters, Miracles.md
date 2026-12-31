@@ -229,7 +229,7 @@ Well, what kind of alternate reality did you step into?
 Well, things only seem slightly out of place here, from what I remember where I was. But a comment on music.
 
 [00:35:24] Art Bell:  
-As.
+Yes?
 
 [00:35:25] Caller 3 (Tom):  
 Phil Collins, he has some newer stuff, '80s, maybe '90s stuff.
@@ -394,7 +394,25 @@ I mean Earth killers.
 Yeah, Earth killers.
 
 [00:43:06] Caller 7 (Lloyd):  
-I mean the big ones, but not necessarily the biggest ones. Not necessarily the giant, you know, golden baby that's out there to take out the whole civilization. But the ones that are going to take out tens of thousands or hundreds of thousands. That's the according to most of the space agencies. That's the most underwatched and underutilized segment of near-Earth objects, right? And what we've come up with is, with all of these new robotic scopes that have come out, working on ways to build a software package that's going to catch all these telescopes.
+I mean the big ones, but not necessarily the biggest ones. Not necessarily the giant, you know, golden BB that's out there to take out the whole civilization.
+
+[00:43:15] Art Bell:  
+Mm.
+
+[00:43:15] Caller 7 (Lloyd):  
+But the ones that are going to take out tens of thousands or hundreds of thousands.
+
+[00:43:20] Art Bell:  
+Mm-hmm.
+
+[00:43:20] Caller 7 (Lloyd):  
+That's the- according to most of the space agencies. That's the most underwatched and underutilized segment of near-Earth objects.
+
+[00:43:30] Art Bell:  
+Right.
+
+[00:43:31] Caller 7 (Lloyd):  
+And what we've come up with is, with all of these new robotic scopes that have come out, working on ways to build a software package that's going to catch all these telescopes.
 
 [00:43:46] Art Bell:  
 Okay. The only apparent problem, though, is you know we had an astronomer on the other night. What he did say is that the one that's coming at directly at Earth, the one that's going to hit, is probably the one we are least likely to see.
@@ -1768,10 +1786,22 @@ And it says right here, its enduring contributions have been to analysis and des
 All right. All I can do is offer you the opportunity to have some people call in or send me email on about the Therp beam, and I'll get it on.
 
 [01:57:17] Caller 29 (Jerry):  
-Okay, and then I can make one other comment. Remember, the second thing I wrote down was Therp beam question mark. Well, I put in that under search, and there's one subject that was a link that was not really relative. So I thought, well, maybe it was the RPA beam. Well, if you put the RPA beam and search that, that goes into a whole other technological thing. I think it's random phase approximation. So it's complex, but I'm
+Okay, and then I can make one other comment. Remember, the second thing I wrote down was Therp beam question mark. Well, I put in that under search, and there's one subject that was a link that was not really relative. So I thought, well, maybe it was the RPA beam. Well, if you put the RPA beam and search that, that goes into a whole other technological thing. I think it's random phase approximation. So it's complex, but I'm-
 
 [01:57:44] Art Bell:  
-Okay. I think I've got it, sir. I've got it. I've got it. I've got it. I've got it. Thank you very much. Take care. We'll see what comes. Therp beam, or Therp beam question mark? Maybe a dream, maybe not. First-time caller line. You're on the air. Hello.
+Okay. I think-
+
+[01:57:44] Caller 29 (Jerry):  
+I'm interested in what your audience can come up with.
+
+[01:57:45] Art Bell:  
+I've got it, sir. I've got it. I've got it. I've got it. I've got it.
+
+[01:57:48] Caller 29 (Jerry):  
+All right. Thank you for-
+
+[01:57:49] Art Bell:  
+Thank you very much. Take care. We'll see what comes. Therp beam, or Therp beam question mark? Maybe a dream, maybe not. First-time caller line. You're on the air. Hello.
 
 [01:58:03] Caller 30:  
 Hey, we're calling from Savannah, Georgia.
@@ -1828,7 +1858,19 @@ Early on, we knew that cats respond to a higher pitch of voice.
 Absolutely.
 
 [01:59:10] Caller 30:  
-And so when I would call my cat to dinner, I would say, "Dinner," like that. Yeah, my cat, when it wants dinner, says we'll say ear, ear,
+And so when I would call my cat to dinner, I would say, "Dinner," like that.
+
+[01:59:20] Art Bell:  
+Yeah.
+
+[01:59:21] Caller 30:  
+My cat, when it wants dinner-
+
+[01:59:24] Art Bell:  
+Says?
+
+[01:59:25] Caller 30:  
+Will say, "Ear, ear."
 
 [01:59:30] Art Bell:  
 As close as your cat can get,
@@ -2743,7 +2785,19 @@ Now I don't. Okay, here's what I'm calling you about. I've got a little pig here
 She did.
 
 [02:39:45] Caller 42 (Jerry):  
-She had some good food and she falls she's kind of a narcoleptic pig here if I can get her to- Her name's Hannah. Hannah the pig, Texas pig that's relocated to California. Come on, baby. Can you hear it all, baby? She's trying to eat the phone, actually. Okay, can- okay, well, she says- sometimes she says- she only says one thing. One time she said, I thought she said, "19.5," and we were going to call her Hoagland, but she- you know, but she- come on, baby, come on- but she says one thing, and if I can- hopefully. This is so embarrassing. I've heard everyone tonight try to get their animals to talk.
+She had some good food and she falls she's kind of a narcoleptic pig here if I can get her to- Her name's Hannah. She's-
+
+[02:39:53] Art Bell:  
+Hannah the pig.
+
+[02:39:53] Caller 42 (Jerry):  
+Yeah, little Texas pig that's relocated to California. Come on, baby. Can you hear it all?
+
+[02:39:59] Art Bell:  
+Baby?
+
+[02:40:00] Caller 42 (Jerry):  
+She's trying to eat the phone, actually. Okay, can- okay, well, she says- sometimes she says- she only says one thing. One time she said, I thought she said, "19.5," and we were going to call her Hoagland, but she- you know, but she- come on, baby, come on- but she says one thing, and if I can- hopefully. This is so embarrassing. I've heard everyone tonight try to get their animals to talk.
 
 [02:40:22] Art Bell:  
 And naturally your pig won't.

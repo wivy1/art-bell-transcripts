@@ -227,7 +227,13 @@ Oh, there are. So anyway, you found out all of this about this silly little whis
 Well, soon after I discovered the whistle, or other people turned me on to the whistle, the phone company was slowly switching their equipment to accept what are called multi-frequency tones. The whistle, when I used it to pulse long-distance call, that's called single-frequency tone. It was just a single 2600 hertz. Later on, the phone company decided to use multi-frequency tones, either combinations of tone pairs.
 
 [00:28:31] Art Bell:  
-Now, now when you press a button on a modern touch tone phone, correct, you hear a dual tone, right?
+Now, now when you press a button on a modern touch tone phone-
+
+[00:28:36] John Draper:  
+Correct.
+
+[00:28:36] Art Bell:  
+You hear a dual tone, right?
 
 [00:28:39] John Draper:  
 Correct. But those tones on a touch tone dial are different than the tones used in the internal switching.
@@ -1615,10 +1621,10 @@ Achilles' heel.
 Yeah. So slowly, in the mid '70s, early I'd say mid to late '70s, the phone company started to replace their old in-band signaling system to an out-of-band CCIS CCIS signaling system used a separate data path to actually send this information back.
 
 [01:10:38] Art Bell:  
-Well, you're talking over some heads. What that meant is, the
+Well, you're talking over some heads. What that meant is-
 
-[01:10:43] John Draper:  
-Signaling information is the phone number that you're calling. Instead of being sent out to the distant end through tones, it's sent out digitally.
+[01:10:42] John Draper:  
+The signaling information is the phone number that you're calling. Instead of being sent out to the distant end through tones, it's sent out digitally.
 
 [01:10:52] Art Bell:  
 Now, let me ask you: in the years that have passed, even though, of course, we all know that you have never hacked so much as a single number.
@@ -4313,10 +4319,7 @@ Oh, really?
 Yeah. I thank you for the call. There is. Are you, Captain? Are you aware there is a number you can call that will tell you with a signal, signal, a sort of. I don't even want to describe it actually. Yeah, three different signals to tell whether you're being tapped locally, or regionally, or federally.
 
 [02:32:08] John Draper:  
-I haven't really heard of this.
-
-[02:32:10] John Draper:  
-I wouldn't be surprised.
+I haven't really heard of this. I wouldn't be surprised.
 
 [02:32:12] Art Bell:  
 I know about something you don't, then.

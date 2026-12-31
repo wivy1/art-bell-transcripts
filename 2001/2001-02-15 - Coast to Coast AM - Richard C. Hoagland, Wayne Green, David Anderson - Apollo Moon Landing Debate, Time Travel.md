@@ -473,7 +473,13 @@ You can get a version of it from Kodak.
 All right,
 
 [00:20:24] Richard C. Hoagland:  
-We're going to finally put a version on the market.
+We're going to finally put
+
+[00:20:26] Art Bell:  
+All right.
+
+[00:20:26] Richard C. Hoagland:  
+a version on the market.
 
 [00:20:27] Art Bell:  
 All right, Wayne, are you aware of that?
@@ -493,8 +499,8 @@ Yeah, but he's an agent. Come on, guys.
 [00:20:42] Wayne Green:  
 I don't know that he's an agent.
 
-[00:20:43] Richard C. Hoagland:  
-Makes it very interesting. What is Percy and his colleagues' agenda in writing that?
+[00:20:42] Richard C. Hoagland:  
+He has an agenda. Makes it very interesting. What is Percy and his colleagues' agenda in writing that?
 
 [00:20:47] Art Bell:  
 All right, gentlemen, hold on. We're at the bottom of the hour. We'll come back and we'll do more.
@@ -512,16 +518,22 @@ Well, it's very appropriate because this is garbage.
 He went to the moon, guy. All right, the film. Just any further comments, Wayne? I mean, he's saying that this kind of film existed then and exists now. You disagree?
 
 [00:22:48] Wayne Green:  
-I don't have any further information other than that. Was it M three agent? MI6. I love that
+I don't have any further information other than that. Was it M three agent?
+
+[00:22:54] Richard C. Hoagland:  
+MI6.
+
+[00:22:54] Wayne Green:  
+I love that.
 
 [00:22:55] Art Bell:  
 MI6.
 
 [00:22:56] Wayne Green:  
-No, no.
+MI6, anyway.
 
 [00:22:56] Richard C. Hoagland:  
-Look, anyway, this film. I mean, I fell into something extraordinary at a very tender age. I was what 23, 24 back then, and I was given rolls of this incredible super film. And Charlie told me to go around and take as many pictures under most bizarre conditions I could think of that were possible, which included you know looking directly into the sun and photographing detail in deep shadows. You can't do that with a normal film. And then I would take it back to EG&G and he would develop it. I took some to the Cape and I actually photographed the liftoff of Apollo 8 with this film because I wanted to test it and see if we could see detail in those incredible
+Yeah. No, look, look. This film. I mean, I fell into something extraordinary at a very tender age. I was what 23, 24 back then, and I was given rolls of this incredible super film. And Charlie told me to go around and take as many pictures under most bizarre conditions I could think of that were possible, which included you know looking directly into the sun and photographing detail in deep shadows. You can't do that with a normal film. And then I would take it back to EG&G and he would develop it. I took some to the Cape and I actually photographed the liftoff of Apollo 8 with this film because I wanted to test it and see if we could see detail in those incredible
 
 [00:23:38] Art Bell:  
 Right.
@@ -563,7 +575,13 @@ Who said what?
 And he said that he was looking through one of their closets there for some tape to use, and he found one and put it on, and it was the entire Apollo 11 trip. Only the tape was dated five months before the trip.
 
 [00:24:57] Art Bell:  
-So you would think that would be the most important. You know, it's funny, Wayne. So many times I've heard you say it couldn't have happened. The spacesuits could not have fit through the LEM. You know, the measurements and everything. I thought that would have been the most important. That's key. Also,
+So you would think that would be the most important. You know, it's funny, Wayne. So many times I've heard you say it couldn't have happened. The spacesuits could not have fit through the LEM.
+
+[00:25:07] Wayne Green:  
+That's right.
+
+[00:25:07] Art Bell:  
+You know, the measurements and everything. I thought that would have been the most important. That's key. Also,
 
 [00:25:11] Wayne Green:  
 Wait, wait, wait. How can dust in that? One of the things that they did not put on the show that I think would have been very compelling was a demonstration in the laboratory of what happens to dust when you evacuate all of the air, and it turns to like stone, and you can bounce a steel ball off of it, and you cannot make a footprint or a tire print. And tire prints,
@@ -695,19 +713,25 @@ When you do a show that puts up fake straw men and doesn't destroy the mock argu
 No, I've heard that argument about the flag many times, but I've looked at the videos very carefully.
 
 [00:32:31] Richard C. Hoagland:  
-So have I. And I looked at the live stuff when it was being done.
+So have I.
 
 [00:32:32] Wayne Green:  
+And-
+
+[00:32:33] Richard C. Hoagland:  
+I looked at the live stuff when it was being done.
+
+[00:32:35] Wayne Green:  
 And I didn't see any way that that flag could wave the way it did.
 
 [00:32:41] Art Bell:  
 Well, yeah, but Wayne, if there was a wire there and he was fitting one pole into another, essentially, there would have been motion. If it was a wire,
 
 [00:32:49] Wayne Green:  
-Some motion, yes, but you notice that the flag almost doubled up on itself at one time.
+Some motion, yes, but you notice that the flag almost doubled up on itself at one time there.
 
 [00:32:55] Richard C. Hoagland:  
-There, that's because there's no air. There's no air resistance. You couldn't do it on Earth because you'd have air resistance.
+That's because there's no air. There's no air resistance. You couldn't do it on Earth because you'd have air resistance.
 
 [00:33:01] Art Bell:  
 Well, plus there's this gentleman. I mean, the traditional view was there's no air on Mars. So if you were faking the landing, you I mean that would be one detail you definitely would pay attention to. You wouldn't have the flag waving around in an airless environment if you faked it. Would you?
@@ -2326,7 +2350,13 @@ Well, if he could, he would have answered the question when I asked him. The ans
 Yeah,
 
 [02:20:31] Caller 4:  
-It fascinates because, I mean, it goes on. The day goes, the day goes, you know, and so time must be happening as far as the sun rises and it goes down in the west.
+It fascinates because, I mean, it goes on. The day goes, the day goes, you know, and-
+
+[02:20:36] Art Bell:  
+Yes.
+
+[02:20:36] Caller 4:  
+And so time must be happening as far as the sun rises and it goes down in the west.
 
 [02:20:42] Art Bell:  
 Yeah, very good. That's exactly how we measured... how we measure time, right, Doctor?

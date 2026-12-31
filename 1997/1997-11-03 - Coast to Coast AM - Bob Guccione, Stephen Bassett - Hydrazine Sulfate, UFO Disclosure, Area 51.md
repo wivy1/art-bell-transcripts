@@ -1487,7 +1487,7 @@ Why do you-
 I'll be happy to send-
 
 [02:29:36] Art Bell:  
-Why do you feel necessary to say that?
+Why do you feel it necessary to say that?
 
 [02:29:38] Stephen Bassett:  
 Because if in fact the government thought that I had inside information on this, that actually case information, they could securitize me and indict me, and I don't want that to happen. So I'm just telling you what I know from the public domain information. I have no specific information regarding a case briefing and papers and all that other.
@@ -1681,7 +1681,7 @@ But look at what the gun lobby does, the anti-gun lobby. Somebody walks into a f
 [02:46:27] Stephen Bassett:  
 Oh, no, no, no, he's absolutely right. One of the I think there's two points here. One is that certainly in the last few years there's been an intense increase in very obvious phenomena.
 
-[02:46:39] Caller 1:  
+[02:46:39] Art Bell:  
 Yeah.
 
 [02:46:40] Stephen Bassett:  

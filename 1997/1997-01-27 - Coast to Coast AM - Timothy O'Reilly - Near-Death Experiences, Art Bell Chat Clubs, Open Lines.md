@@ -161,10 +161,10 @@ Yeah, here's somebody I can talk to.
 Yeah.
 
 [00:19:52] Art Bell:  
-Because he knows.
+Because they- because he knows about it.
 
 [00:19:53] Timothy O'Reilly:  
-I had many compliments and saying, "Oh, where did you get these people? They were fantastic. A great selection."
+And I had many compliments and saying, "Oh, where did you get these people? They were fantastic. A great selection."
 
 [00:20:00] Art Bell:  
 All right.
@@ -371,7 +371,10 @@ Yeah, I don't know. I don't know.
 I'm asking you hard questions.
 
 [00:36:58] Timothy O'Reilly:  
-Yeah, no, that's okay. Either
+Yeah, no, that's okay.
+
+[00:36:58] Art Bell:  
+I wouldn't be able to answer this either.
 
 [00:37:00] Timothy O'Reilly:  
 I don't know, but I had this. I have a, not a question, a thought. It just came to me a couple of months ago. You know, these people when they do have this experience. Well, in my video, there was only one that really had a choice to stay or to come back. What about these people who do pass on, who do die, and let's say they did have a near-death experience, but they decided to stay, and they didn't come back?
@@ -1123,10 +1126,10 @@ Yes, Ken.
 I love your show. It's better than watching TV.
 
 [01:49:41] Art Bell:  
-The ultimate compliment. All right, my friend. Thank you. I think it will be. If you want the newsletter, Art Bell After Dark, you can get it by calling 1-800-917-4278. And you know that's a fact. Things that are published in the newsletter are things that come generally from the web page, and the reason for that is because the moment I get them, they go up on the web. The publication obviously has a little bit of lag time, but of course then you get background you don't get otherwise. So to get the newsletter, it's 1-800-917-4278. East of the Rockies, you're on the air.
+The ultimate compliment. All right, my friend. Thank you. I think it will be. If you want the newsletter, Art Bell After Dark, you can get it by calling 1-800-917-4278. And you know that's a fact. Things that are published in the newsletter are things that come generally from the web page, and the reason for that is because the moment I get them, they go up on the web. The publication obviously has a little bit of lag time, but of course then you get background you don't get otherwise. So to get the newsletter, it's 1-800-917-4278. East of the Rockies, you're on the air. Hi.
 
 [01:50:31] Caller 10:  
-Hi. Yeah, I just wanted to bring up a question there on the you were talking about earlier, Madeleine Albright, and you know coming up with China and all. I just wanted to bring up there. I read several articles on that, and I don't think the United States would be in any position to start anything with China because
+Uh, yeah, I just wanted to bring up a question there on the- you were talking about earlier, Madeleine Albright, and you know coming up with China and all. I just wanted to bring up there. I've read several articles on that, and I don't think the United States would be in any position to start anything with China because
 
 [01:50:49] Art Bell:  
 We're not.

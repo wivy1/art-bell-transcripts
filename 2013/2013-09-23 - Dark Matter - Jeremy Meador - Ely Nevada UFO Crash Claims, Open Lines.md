@@ -1922,7 +1922,7 @@ Oh, great. My name is Patrick. I'm from Georgia.
 Yes, Patrick.
 
 [02:39:59] Caller 13 (Patrick):  
-And I just want your opinion.
+And I just want your opinion on-
 
 [02:40:04] Art Bell:  
 You're breaking up, Patrick. You're breaking up.
@@ -2206,14 +2206,14 @@ Right. Are you really sure you want to hear that? In the dark, in the nighttime,
 [02:52:45] Caller 16:  
 Well, yes, sir. If there's some kind of explanation to what it is, I mean, if that-
 
-[02:52:56] Art Bell:  
-All right. You wish, you receive. In the night, just stay there. Don't hang up. Are you still there? Good.
+[02:52:54] Art Bell:  
+All right. All right. All right. You wish, you receive. In the ninete- Just stay there. Don't hang up. Are you still there? Good.
 
 [02:53:04] Caller 16:  
 Yes, sir.
 
 [02:53:05] Art Bell:  
-In the 1980s, Russian scientists in Siberia were performing a series of borehole experiments. These digs were typically performed for purposes of geotechnical investigation and the location of rare mineral deposits. But in this case, the geologists in Russia simply wanted to see how deep they could go. This is a true incident, or at least a reported incident, was in the wire service. Their experiment began without incident, but when their drill reached the nine-mile mark-that would be deeper than anyone had ever drilled before-its rotation became erratic. They had apparently drilled into a hollow opening underground. Inside the cavern, temperature sensors read upwards of 2,000 degrees Fahrenheit. It was then they decided to send a microphone down to gather more data. The microphone only lasted about 30 seconds in the heat of the cavern before malfunctioning. But in those 30 seconds, the scientists caught something incredible on tape.
+All right. In the 1980s, Russian scientists in Siberia were performing a series of borehole experiments. These digs were typically performed for purposes of geotechnical investigation and the location of rare mineral deposits. But in this case, the geologists in Russia simply wanted to see how deep they could go. This is a true incident, or at least a reported incident, was in the wire service. Their experiment began without incident, but when their drill reached the nine-mile mark-that would be deeper than anyone had ever drilled before-its rotation became erratic. They had apparently drilled into a hollow opening underground. Inside the cavern, temperature sensors read upwards of 2,000 degrees Fahrenheit. It was then they decided to send a microphone down to gather more data. The microphone only lasted about 30 seconds in the heat of the cavern before malfunctioning. But in those 30 seconds, the scientists caught something incredible on tape.
 
 [02:54:25] Caller 16:  
 Yes, sir. I remember it very clearly.

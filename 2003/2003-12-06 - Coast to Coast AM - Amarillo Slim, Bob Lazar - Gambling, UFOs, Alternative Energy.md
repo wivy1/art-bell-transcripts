@@ -32,7 +32,7 @@ Why you should? Because our population's been the same the last 30 years; never 
 Why? Why are you a gambler?
 
 [00:05:27] Amarillo Slim:  
-Well, I don't know. I don't know why. It just seemed like it come pretty easy for me, and, yeah, that's soft is better for me. I enjoy it.
+Well, I don't know. I don't know why. I mean, it just seemed like it come pretty easy for me, and hell, that's soft as butter for me. I enjoy it.
 
 [00:05:39] Art Bell:  
 Yeah, but I mean, there must be something in your psychological makeup. You must thought about it from time to time. Why do I do this? Why am I a gambler?
@@ -68,7 +68,13 @@ Yeah, yeah, we knew Fats. I played Fats in New York, and I played him in Atlanta
 You say you were one of the only people who liked him, huh?
 
 [00:07:55] Amarillo Slim:  
-Well, yeah, because he was a man. He was strong to Nellie's breath. That that son of a gun was. Well, I liked Fats. Hell, he was okay with me. Very few people knew his name. His name was Rudolf Wanderone, and he was a showman and a good one. In fact, he told me one time I played him in an exhibition in Reno, and sculled out on him. I couldn't beat him at that time. And he says to me, "Say, you skinny cowboy, if you want some notoriety, go set yourself on fire." So I thought that was all right. That suited me just fine.
+Well, yeah, because he was a- Man, he was stronger than Nellie's breath. That son of a gun was- Well, I liked Fats. Hell, he was okay with me.
+
+[00:08:07] Art Bell:  
+Uh-huh.
+
+[00:08:07] Amarillo Slim:  
+Very few people knew his name. His name was Rudolf Wanderone, and he was a showman and a good one. In fact, he told me one time I played him in an exhibition in Reno, and sculled out on him. I couldn't beat him at that time. And he says to me, "Say, you skinny cowboy, if you want some notoriety, go set yourself on fire." So I thought that was all right. That suited me just fine.
 
 [00:08:32] Art Bell:  
 He was as good as his reputation says.
@@ -98,7 +104,7 @@ I made the cat.
 Yeah, I heard you. I just said I'm saying like, how could you do that?
 
 [00:09:09] Amarillo Slim:  
-Well, all trappers don't wear fur caps. And early that minister had been playing some high guy. And one evening, we always went to the office bar that way in a lounge there in New York. And when we did that, if anyone had a phone call, they'd say, "Where are you?" Well, we was always at the office. You know what I'm saying? So now I had given a newspaper kid a $50 bill that morning and told him to catch me a cat. He said, "What kind?" I said, "Just a grown cat. I don't care if it's, I don't care if what it is. If it's just a grown cat, not a baby kitten." So he caught me a cat, and I had stationed this gentleman on the outside of the booth where he'd be sure and seeing. Had he been unable to see him, I would have pointed him out to him. But he saw this kid threw this cat in the lounge where we were. It was the office, and he said, "My God, what's a cur cat like that doing in a nice place like this?" So I leaned completely over him and saw the cat, and I said, "That's a real smart cat," and just sat back down. And he grabbed me by the shoulder and he said, "What do you mean, a smart cat?" I said, "You can tell by the width of the distance between his ears that he's real intelligent." Well, I'm a non-drinking stiff, so I was drinking a Coca-Cola, which wasn't out of line. And I said, "Well, like I bet, I can make that cat pick up this Coke bottle and take it up there on that parking lot and put it on top of your car." Well, man, you could hear a mouse wet on cotton. It got just as quiet in that building. So naturally, they sent and got a yellow legal pad and they wrote out stipulations as to what you could and couldn't do. You know what I'm saying?
+Well, all trappers don't wear fur caps. And early that- me and this man had been playing some high golf. And one evening, we always went to the office bar that way in a lounge there in New York. And when we did that, if anyone had a phone call, they'd say, "Where are you?" Well, we was always at the office. You know what I'm saying? So now I had given a newspaper kid a $50 bill that morning and told him to catch me a cat. He said, "What kind?" I said, "Just a grown cat. I don't care if it's, I don't care if what it is. If it's just a grown cat, not a baby kitten." So he caught me a cat, and I had stationed this gentleman on the outside of the booth where he'd be sure and seeing. Had he been unable to see him, I would have pointed him out to him. But he saw this kid threw this cat in the lounge where we were. It was the office, and he said, "My God, what's a cur cat like that doing in a nice place like this?" So I leaned completely over him and saw the cat, and I said, "That's a real smart cat," and just sat back down. And he grabbed me by the shoulder and he said, "What do you mean, a smart cat?" I said, "You can tell by the width of the distance between his ears that he's real intelligent." Well, I'm a non-drinking stiff, so I was drinking a Coca-Cola, which wasn't out of line. And I said, "Well, like I bet, I can make that cat pick up this Coke bottle and take it up there on that parking lot and put it on top of your car." Well, man, you could hear a mouse wet on cotton. It got just as quiet in that building. So naturally, they sent and got a yellow legal pad and they wrote out stipulations as to what you could and couldn't do. You know what I'm saying?
 
 [00:10:52] Art Bell:  
 Yeah, the way the bet would come down, sir. I'm taking it. You mean the outline of the bet, exactly how it would come down?
@@ -248,25 +254,25 @@ What did I just tell you?
 You did.
 
 [00:17:59] Amarillo Slim:  
-I told you, but see, that's a case of using your head instead of your ear. And anyway,
+I told you, but see, that's a case of using your head instead of your rear end. Anyway,
 
 [00:18:04] Art Bell:  
 Oh well, that's true.
 
 [00:18:04] Amarillo Slim:  
-I thought it was so much fun because when this guy after about the twelfth day, and this guy looks like he's doing all right with it. Well, these folks that wagered they couldn't swallow bald oka. It looked like the wheel had already run off, and I had I enjoyed that one because it was a little. Well, I guess you could say it's unethical. I don't know. I just.
+I thought it was so much fun because when this guy after about the twelfth day, and this guy looks like he's doing all right with it. Well, these folks that wagered, they couldn't swallow boiled okra. It looked like the wheel had already run off, and I had I enjoyed that one because it was a little. Well, I guess you could say it's unethical. I don't know. I just.
 
 [00:18:32] Art Bell:  
-Will you gamble? I mean, you gambled on a fly landing, right? While you were in jail or something. Well,
+Will you gamble? I mean, you gambled on a fly landing, right? While you were in jail or something, beating a-
 
 [00:18:37] Amarillo Slim:  
-I wasn't in jail. I've never been incarcerated.
+Well, I wasn't in jail. I've never been incarcerated.
 
 [00:18:40] Art Bell:  
-Never.
+Never?
 
 [00:18:41] Amarillo Slim:  
-No.
+No, no.
 
 [00:18:41] Art Bell:  
 Well, now see that right there is something interesting. You've never officially been in jail.
@@ -518,10 +524,28 @@ And I was supposed to have not been able to play, and the Nevada Gaming Commissi
 Yeah.
 
 [00:35:14] Amarillo Slim:  
-And I and that that asked producer give her $200. Well, I'm supposed to take this $200 and make this lady win some money, and I put it on $29,800 for her in about three hours, and she showed no excitement, no elation whatsoever until we got ready to go to the cage and cash it in. Then she is shaking like a leaf. So I know there's 16 people in the world that's barred all over the world. 16 people, huh? 21. Yeah, they're in the Griffin book, and people can win.
+And I- and that tight-ass producer give her $200. Well, I'm supposed to take this $200 and make this lady win some money, and I put it on $29,800 for her in about three hours, and she showed no excitement, no elation whatsoever until we got ready to go to the cage and cash it in. Then she is shaking like a leaf. So I know there's 16 people in the world that's barred all over the world from playing-
+
+[00:35:42] Art Bell:  
+16 people, huh?
+
+[00:35:43] Amarillo Slim:  
+21.
+
+[00:35:44] Art Bell:  
+Yeah.
+
+[00:35:44] Amarillo Slim:  
+They're in the Griffin book, and people can win.
 
 [00:35:48] Art Bell:  
-I understand that. I just don't. I don't think they should be barred. On what basis they're barred? I just never have been able to figure that out. I mean, this is a talent. They're just doing something at the math in their head. It oh well anyway. I'll never get that money. Listen, what do you think of? There's a new gambling world here. I mean, there's online gambling, there's casino resorts. We've got Indian reservations now. Is Las Vegas and I guess Atlantic City going to get hurt by all this?
+I understand that. I just don't understand-
+
+[00:35:49] Amarillo Slim:  
+I don't think they should be barred.
+
+[00:35:51] Art Bell:  
+On what basis they're barred. I just never have been able to figure that out. I mean, this is a talent. They're just doing something, ma- the math in their head. It oh well anyway. I'll never get that money. Listen, what do you think of? There's a new gambling world here. I mean, there's online gambling, there's casino resorts. We've got Indian reservations now. Is Las Vegas and I guess Atlantic City going to get hurt by all this?
 
 [00:36:15] Amarillo Slim:  
 No, it just creates more players.
@@ -1841,7 +1865,13 @@ Well, yeah, that would help. It's a shortcut, and you know you could store fuel 
 But Bob, if we've got technology that can manipulate gravity, and damn, it was back in the early '90s when you knew that we had that. Here we are launching, whether it's a Saturn V or a shuttle or however we get back to limp back to the moon. And for what reason, I'm not sure about, but whatever, we're using ancient buggy-like technology compared to what you know exists now.
 
 [02:01:58] Bob Lazar:  
-Absolutely, absolutely. I don't care what spacecraft they've come up with; in my eyes, they still look like fireworks, and they've proven themselves to be that on occasion. Yes, but it's it is it's archaic technology, and we do have something that operates differently. However, it has limited fuel, a limited lifespan, and we don't want to lose it. So, it and as far as I knew at the time, we couldn't even come close to duplicating even the most basic parts of the device. So it, you know, what are you left with? You're left with your own archaic method of transportation to other planets, and you can only investigate what's going on around you.
+Absolutely, absolutely. I don't care what spacecraft they've come up with; in my eyes, they still look like fireworks, and they've proven themselves to be that on occasion.
+
+[02:02:11] Art Bell:  
+Yes.
+
+[02:02:11] Bob Lazar:  
+But it's- it is, it's archaic technology, and we do have something that operates differently. However, it has limited fuel, a limited lifespan, and we don't want to lose it. So, it and as far as I knew at the time, we couldn't even come close to duplicating even the most basic parts of the device. So it, you know, what are you left with? You're left with your own archaic method of transportation to other planets, and you can only investigate what's going on around you.
 
 [02:02:46] Art Bell:  
 So then, Bob, we have been unable to decipher the manner in which or duplicate the manner in which gravity is manipulated by devices on the craft that you saw. Obviously, we failed, or what? In other words, otherwise we'd be using this technology. So we failed.

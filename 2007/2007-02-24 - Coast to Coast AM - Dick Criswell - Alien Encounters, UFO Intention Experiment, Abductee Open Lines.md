@@ -186,10 +186,10 @@ Okay, but I mean, how what proof do you have to offer that it was deliberately d
 Oh, not as a terrorist act or anything. The structure, the integrity of the structure was in doubt because of the collapse of the two trade towers. And I don't remember it was the fire department or the National Guard, but one of them deliberately brought the building down because it was a risky structure. After-
 
 [00:24:58] Art Bell:  
-That may be, but I'm not aware of it. Everybody has questioned what happened to Building Seven,
+That may be, but I'm not aware of it. Everybody has questioned what happened to Building Seven, and people are saying-
 
 [00:25:03] Caller 5 (Richard):  
-And they all they always say that. And I can't. I said, why are they saying that? They
+They always say that. And I can't- I said, why are they saying that? They bro-
 
 [00:25:06] Art Bell:  
 Well, why are they saying that? If in fact some agency actually did bring it down for the reasons you stated, which would be logical, but I know of no such statement.
@@ -1352,10 +1352,10 @@ Okay, I take it that you probably left from Las Vegas on a daily basis and were 
 Yeah, yeah, yeah. Las Vegas airport. I got flown in when I was working because you see, it's not staffed 100% of the time anymore.
 
 [01:34:43] Art Bell:  
-Right. All right, got.
+Right.
 
-[01:34:45] Caller 18 (Robert):  
-Excuse me, I'm a little nervous. Well, anyway, this you are-
+[01:34:44] Caller 18 (Robert):  
+I gotta- excuse me, I'm a little nervous. Well, anyway, this you are-
 
 [01:35:00] Art Bell:  
 Yeah, I guess he's gone. You're gone, right? Yep, he's gone. All right, wild card line. You're on the air. Hi.
@@ -1540,8 +1540,8 @@ Yes.
 [01:49:20] Art Bell:  
 All right. By-
 
-[01:49:22] Caller 22 (Fred):  
-Remember.
+[01:49:21] Caller 22 (Fred):  
+That I remember.
 
 [01:49:23] Art Bell:  
 By what?
@@ -1745,7 +1745,7 @@ Well, I always thought they were aliens coming to me in through my dreams, and a
 Like what?
 
 [02:01:33] Caller 24:  
-Okay, well, one time I had this little guy. He was outside my window, and he was colorful. He was twinkly. He was smiling. I call it a he. I really don't know what it was, but it was some kind of creature. It would not let me get out of my bed. I wanted to get up so I could go get my daughter and show her, but it would not let me do it. It for hours. It kept me there, just watching it, and it would smile, make all these funny little faces that made me smile and feel really good.
+Okay, well, one time I had this little guy. He was outside my window, and he was colorful. He was twinkly. He was smiling. I call it a he. I really don't know what it was, but it was some kind of creature. It would not let me get out of my bed. I wanted to get up so I could go get my daughter and show her, but it would not let me do it. It for hours. It kept me there, just watching it, and it would smile, make all these funny little faces that made me smile and feel really good. I wasn't afraid.
 
 [02:02:05] Art Bell:  
 Meaning you were paralyzed.
@@ -1775,7 +1775,13 @@ Is this Art?
 It is.
 
 [02:02:33] Caller 25:  
-Oh, hi, Art. Hi. I'm calling, referring to your get to refer to your guest bringing up the book of Ezekiel in the Bible.
+Oh, hi, Art.
+
+[02:02:34] Art Bell:  
+Hi.
+
+[02:02:35] Caller 25:  
+I'm calling, referring to your get to refer to your guest bringing up the book of Ezekiel in the Bible.
 
 [02:02:42] Art Bell:  
 Yes.
@@ -1898,10 +1904,10 @@ Okay.
 My name's Jeff. I'm from upstate New York. I just got a weird story to tell you. It's just it's kind of like it's a ghost story, I guess. I do security work in an office building downtown. I open up the building for a bunch of employees that work there, and I get the place ready. I'm there about 45 minutes to a half hour before the place is actually open. Okay, so I'm in there. I get my logs together. I do my reports. I basically lock myself in for about a half an hour. So it's just me in this big building. I kid you not. I don't know what. I don't know what's going on, but it's like someone's like right behind me at the lobby desk.
 
 [02:09:16] Art Bell:  
-Yeah, I know the feeling. You can almost feel-
+Yeah, I know the feeling. You can almost-
 
-[02:09:19] Caller 29 (Jeff):  
-Someone like breathing on me.
+[02:09:18] Caller 29 (Jeff):  
+I can almost feel someone like breathing on me.
 
 [02:09:21] Art Bell:  
 Right.
@@ -2312,10 +2318,10 @@ Oh, it was Mars. Okay, we were outside looking for it with the telescope, and I 
 Boy-that's an awful lot for a two-year-old to remember.
 
 [02:36:09] Caller 37:  
-Right,
+Right. Right, exactly.
 
 [02:36:09] Art Bell:  
-Right, it really is. That's an amazing story, though.
+It really is. That's an amazing story, though.
 
 [02:36:12] Caller 37:  
 But what really got me the most was when he said they took him and showed him another Kenny that looks just like him.

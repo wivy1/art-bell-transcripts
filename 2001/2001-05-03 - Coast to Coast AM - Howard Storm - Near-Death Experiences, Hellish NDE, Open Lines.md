@@ -188,7 +188,7 @@ All right. Well, you know how like they can suck up suns, you know, and well, th
 Yeah, they can eat suns. They can absorb light, bend light toward them. A lot of things.
 
 [00:32:37] Caller 3 (Caleb):  
-Yes, sir. And see, the suns inside, there's no way that the heat can escape, so it grows hotter and hotter in there, and so that's thus millions, millions of-
+Yes, sir. And see, the suns inside, there's no way that the heat can escape, so it grows hotter and hotter in there, and so that's thus millions, billions of-
 
 [00:32:47] Art Bell:  
 So you're thinking hell's in a black hole, maybe?
@@ -3194,10 +3194,10 @@ And he was saying that he thought during the hippie era at the very beginning, w
 That's right.
 
 [03:22:53] Caller 33:  
-And I was just thinking about that.
+And I was just- I don't know.
 
 [03:22:54] Art Bell:  
-Echoes, echoes, echoes, huh?
+Echoes, echoes, echoes, huh? From everywhere.
 
 [03:22:56] Caller 33:  
 Yeah, it all seems to come together in the end, huh?

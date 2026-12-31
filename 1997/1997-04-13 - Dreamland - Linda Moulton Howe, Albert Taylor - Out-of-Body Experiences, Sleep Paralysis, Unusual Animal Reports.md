@@ -871,7 +871,13 @@ Yes, in some cases, some people are sensitive enough to actually sense an astral
 Right.
 
 [01:16:18] Albert Taylor:  
-And some people are even more like, I mean, James Van Praagh and a number of other people who actually can perceive the person exactly as they present themselves. So yes, some people have that capability.
+And some people are even more like, I mean, James Van Praagh and a number of other people who actually can perceive the person exactly as they present themselves.
+
+[01:16:26] Art Bell:  
+Huh.
+
+[01:16:26] Albert Taylor:  
+So yes, some people have that capability.
 
 [01:16:29] Art Bell:  
 Do you?
@@ -1335,18 +1341,43 @@ Thank you.
 [01:41:40] Caller 3:  
 I was wondering. is that I've been having a lot of precognitive dreams.
 
-Isn't could not dreams fall into the category of an out of body experience?
+[01:41:46] Albert Taylor:  
+Mm-hmm.
+
+[01:41:47] Caller 3:  
+Isn't- could not dreams fall into the category of an out of body experience? If-
 
 [01:41:52] Albert Taylor:  
 Yes, it is possible.
 
 [01:41:53] Caller 3:  
-I mean, an out-of-body experience is something you're aware of. Dreams happen almost all the time. But you're not aware of it.
+I mean, an out-of-body experience is something you're aware of.
 
-[01:42:01] Caller 3:  
-So, wouldn't they counteract?
+[01:41:56] Albert Taylor:  
+Mm-hmm.
+
+[01:41:56] Caller 3:  
+Dreams happen almost all the time.
+
+[01:42:00] Albert Taylor:  
+Mm-hmm.
+
+[01:42:00] Caller 3:  
+But you're not aware of it.
+
+[01:42:01] Albert Taylor:  
+Mm-hmm.
+
+[01:42:02] Caller 3:  
+So, wouldn't they-
 
 [01:42:03] Albert Taylor:  
+Well-
+
+[01:42:03] Caller 3:  
+Counteract?
+
+[01:42:04] Albert Taylor:  
 That's a good question because this is how I kind of have a little chart that I show in my classes. And when you have a fully consciously controlled out-of-body experience, generally you are one—100% lucid and aware of what's going on. But not everyone is going to have that capability. Some people are not are going to be semi conscious. Some people will be in a light dream state where the dream seems very, very vivid, and some people will barely remember their dreams. When you achieve an altered state, sometimes and like I said, when you go on the alt and an altered state or the astral plane, you create things to visualize. So if you're dreaming or thinking about something, it will contaminate. That's what I call it. Contaminate your OBE experience. So yes, you can be in, you can be out of body and create an environment to perceive and interact with. But it could just be self-created, and you could be-if you're not lucid-you'll be in a dream state and just go along with the flow.
 
 [01:43:01] Caller 3:  
@@ -2312,7 +2343,13 @@ Well, there you are.
 I- was that...
 
 [02:35:08] Art Bell:  
-Oh yes, it was. I, I, I, I can answer that for you.
+Oh yes, it was.
+
+[02:35:09] Albert Taylor:  
+Definitely.
+
+[02:35:09] Art Bell:  
+I, I, I, I can answer that for you.
 
 [02:35:11] Albert Taylor:  
 Yeah, you can, Art.
@@ -2321,19 +2358,25 @@ Yeah, you can, Art.
 The answer is yes. You were out of your body, and-
 
 [02:35:16] Caller 13 (Nadja):  
-Okay. Well, I would like to also say that I am in total agreement with you, Al, in the fact that we are protected and the love forces are around us. And I don't believe that anything happens with us until we're ready.
+Okay. Well, I would like to also say that I am in total agreement with you, Al, in the fact that we are protected and the love forces are around us.
+
+[02:35:30] Albert Taylor:  
+Mm-hmm.
+
+[02:35:31] Caller 13 (Nadja):  
+And I don't believe that anything happens with us until we're ready.
 
 [02:35:35] Albert Taylor:  
 Right.
 
 [02:35:35] Caller 13 (Nadja):  
-Right.
+For it.
 
 [02:35:36] Albert Taylor:  
 Exactly.
 
 [02:35:36] Art Bell:  
-All right. All right.
+All right. All right. Well-
 
 [02:35:37] Albert Taylor:  
 That's what they're there for. They're they they call them guides for a good reason.

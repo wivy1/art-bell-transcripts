@@ -323,10 +323,10 @@ How warm?
 Well, the actual ground rock temperatures probably get up to maybe 20 below zero. So it goes from 130 below at night to 20 below zero on the ground during the winter and spring. In the summer, at the equator, the temperatures on Mars can go up to like 70, 80 degrees.
 
 [00:16:18] Art Bell:  
-70 or 80 degrees
+70 or 80 degrees?
 
 [00:16:20] Richard C. Hoagland:  
-Ground temperature. Now remember, the air is.
+80 degrees. Ground temperature. Now remember, the air is.
 
 [00:16:22] Art Bell:  
 But in the area of question, the Cydonia region.

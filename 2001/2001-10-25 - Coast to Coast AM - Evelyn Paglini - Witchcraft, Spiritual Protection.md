@@ -2315,7 +2315,25 @@ But you cannot attract something to you if you've already got a built-up negativ
 Okay.
 
 [02:01:26] Evelyn Paglini:  
-And the best thing to do, honey, when you've got a black image candle, and you're going to use a visualization technique. Visualize like you fell into mud, and it's all baked and caked on you. That's going to represent the negativity. And as the candle burns, it's all starting to like flake off, and ooze off, and fall off until you're baby clean and baby smooth.
+And the best thing to do, honey, when you've got a black image candle, and you're going to use a visualization technique. Visualize like you fell into mud-
+
+[02:01:35] Caller 20 (James):  
+Okay.
+
+[02:01:35] Evelyn Paglini:  
+And it's all baked and caked on you.
+
+[02:01:37] Caller 20 (James):  
+Mm-hmm.
+
+[02:01:37] Evelyn Paglini:  
+And that's going to represent the negativity.
+
+[02:01:41] Caller 20 (James):  
+Okay.
+
+[02:01:41] Evelyn Paglini:  
+And as the candle burns, it's all starting to like flake off, and ooze off, and fall off until you're baby clean and baby smooth.
 
 [02:01:48] Caller 20 (James):  
 Okay.

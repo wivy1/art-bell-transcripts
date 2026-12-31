@@ -620,7 +620,7 @@ That's what I take every day: a couple of teaspoons over potatoes and toast. And
 I know there are people who swear by it. The hotter, the better, right?
 
 [00:43:42] Caller 14:  
-Listen, may I sing this? Midnight in the desert, shooting stars across the sky.
+Mm-hmm. Listen, may I sing this? Midnight in the desert, shooting stars across the sky.
 
 [00:43:50] Art Bell:  
 I generally, as a rule, don't allow singing.
@@ -1761,7 +1761,13 @@ Well, you know, a lot of people fault and joke about people like Brett because t
 Oh, I don't think that. I think he'll just if he retires, he'll maybe take a year or two off, and then he'll go into the media and be like a, you know, like one of the.
 
 [01:52:39] Art Bell:  
-Oh, that's possible. Yeah, he could become a broadcaster, and he'd be a good one. So good prediction, sir. Good prediction. A very likely one. It's kind of in the media that he may retire. A lot of people give me grief over the fact that I've retired a couple of times, and of course there were a couple of tragedies that took me off the air for various periods of time. But I've been on the air for a lot of years. It's been a pretty wild life. Those who have followed, and and so these things, these careers, whether it's in broadcasting or football or basketball or whatever it is, they're in your blood. And from time to time, an event comes along, and you say, "No, there's got to be more in life. I'm going to stop doing this and pay attention to something else." You come back to it because you love it. That's just sort of the way it is. Okay, let's go to Mike in New Mexico. You're on the air.
+Oh, that's possible. Yeah, he could become a broadcaster, and he'd be a good one.
+
+[01:52:44] Caller 40 (Mark):  
+Yeah.
+
+[01:52:45] Art Bell:  
+So good prediction, sir. Good prediction. A very likely one. It's kind of in the media that he may retire. A lot of people give me grief over the fact that I've retired a couple of times, and of course there were a couple of tragedies that took me off the air for various periods of time. But I've been on the air for a lot of years. It's been a pretty wild life. Those who have followed, and and so these things, these careers, whether it's in broadcasting or football or basketball or whatever it is, they're in your blood. And from time to time, an event comes along, and you say, "No, there's got to be more in life. I'm going to stop doing this and pay attention to something else." You come back to it because you love it. That's just sort of the way it is. Okay, let's go to Mike in New Mexico. You're on the air.
 
 [01:53:37] Caller 41 (Mike):  
 Good morning, Art Bell. Happy New Year to you.
@@ -1977,7 +1983,7 @@ It would be. You're saying it would be a name we would know.
 Yeah.
 
 [02:05:01] Art Bell:  
-All right. Again, an interesting prediction. Thank you very much, and it is indeed number ninety-eight. I just can't say enough how diverse, interesting, and potentially correct. I think these predictions are just really a wild year. You've just been all over the place this year, and they're just very unusual. So, if we get some hits here, I think we've got some people who, well, let me put it this way: perhaps deserve a little airtime. Ah, let's see. Wild card line four. It would be Larry in Fort Lauderdale, Florida.
+Mm-hmm. All right. Again, an interesting prediction. Thank you very much, and it is indeed number ninety-eight. I just can't say enough how diverse, interesting, and potentially correct. I think these predictions are just really a wild year. You've just been all over the place this year, and they're just very unusual. So, if we get some hits here, I think we've got some people who, well, let me put it this way: perhaps deserve a little airtime. Ah, let's see. Wild card line four. It would be Larry in Fort Lauderdale, Florida.
 
 [02:05:43] Caller 47 (Larry):  
 Good evening, Art.
@@ -2574,7 +2580,13 @@ Time span.
 Yep.
 
 [02:32:13] Caller 56 (Brenda):  
-And so everything's going to get slowed down. Shelves are going to start getting empty, and they're going to all of a sudden realize that everything that comes into the stores at one point in time comes by a truck.
+And so-
+
+[02:32:13] Art Bell:  
+No, it's true.
+
+[02:32:13] Caller 56 (Brenda):  
+Everything's going to get slowed down. Shelves are going to start getting empty, and they're going to all of a sudden realize that everything that comes into the stores at one point in time comes by a truck.
 
 [02:32:26] Art Bell:  
 Very interesting, very interesting prediction. Thank you.

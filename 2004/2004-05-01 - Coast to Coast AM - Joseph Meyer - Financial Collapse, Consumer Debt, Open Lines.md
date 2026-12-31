@@ -1424,7 +1424,13 @@ No, I am not. I am very concerned with the rally we've had in this market, certa
 So what's happening? Are the little guys buying and the insiders absolutely selling?
 
 [01:51:32] Joseph Meyer:  
-The insiders continue to sell the market as it moves higher. We've had Investors Intelligence, which is a survey of bullish versus bearish advisors, over 50% for 44 weeks. This is unprecedented sentiment. Again, I think it ties in that people believe the economy is fine, that the market's going higher. That if there are any problems here, certainly if interest rates can stay low, we can manage them. So I think the little guy is back in the market. We've got margin debt now at $173 billion. It's up 30% in the last year. So I think the small investor, you're absolutely right, is now back full force in the stock market.
+The insiders continue to sell the market as it moves higher. We've had Investors Intelligence, which is a survey of bullish versus bearish advisors,
+
+[01:51:44] Art Bell:  
+Mm-hmm.
+
+[01:51:44] Joseph Meyer:  
+Over 50% for 44 weeks. This is unprecedented sentiment. Again, I think it ties in that people believe the economy is fine, that the market's going higher. That if there are any problems here, certainly if interest rates can stay low, we can manage them. So I think the little guy is back in the market. We've got margin debt now at $173 billion. It's up 30% in the last year. So I think the small investor, you're absolutely right, is now back full force in the stock market.
 
 [01:52:20] Art Bell:  
 But not the institutionals.
