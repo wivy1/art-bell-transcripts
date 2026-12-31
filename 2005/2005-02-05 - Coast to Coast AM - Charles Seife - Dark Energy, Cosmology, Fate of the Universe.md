@@ -1461,7 +1461,7 @@ Maybe you can answer this. You seem to be the answer man for all this sort of st
 Oh, there's actually a weird effect that makes it beyond 15 billion years. But yes, essentially that's correct.
 
 [01:54:29] Art Bell:  
-Well, okay. So, can our telescopes have our telescopes broken the 15 billion year barrier? And if so, what seems to be past the beginning?
+Well, okay. So, can our telescopes - have our telescopes broken the 15 billion year barrier? And if so, what seems to be past the beginning?
 
 [01:54:42] Charles Seife:  
 Well, actually, this cosmic background radiation, which comes from all parts of the universe, is like a cage of fire. It really is the earliest light that we see from the era of the Big Bang.
