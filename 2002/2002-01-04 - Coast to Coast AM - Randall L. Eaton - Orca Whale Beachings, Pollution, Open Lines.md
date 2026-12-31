@@ -1753,10 +1753,10 @@ You remember, remember, er, let's see, it was last summer. I called in and said 
 Yes.
 
 [01:52:22] Caller 21:  
-And you asked him if he remote viewed chemtrails. Yes, he actually.
+And you asked him if he'd remote viewed chemtrails?
 
-[01:52:26] Art Bell:  
-He has direct knowledge. He says with regard to chemtrails, and it is the one subject I have battered him over the head about, and he refuses to talk about it at all. He says he would go to jail.
+[01:52:24] Art Bell:  
+Yes, he- or actually, he has direct knowledge, he says, with regard to chemtrails, and it is the one subject I have battered him over the head about, and he refuses to talk about it at all. He says he would go to jail.
 
 [01:52:39] Caller 21:  
 Right, he said it's a government operation, and he couldn't talk about it.
@@ -1795,13 +1795,13 @@ Well, I'm still seeing it, and it's not summer now, so I know it isn't conifer p
 Now wait a minute. You're seeing human red blood cells in rain?
 
 [01:54:07] Caller 21:  
-No, sir. I'm seeing like aluminum particles in water.
+No, sir. I'm seeing like aluminum particles in rainwater.
 
-[01:54:12] Art Bell:  
-You said
+[01:54:11] Art Bell:  
+You said- you said-
 
 [01:54:13] Caller 21:  
-I did see aluminum. I did see red blood cells under the microscope. Yes, and the neighbors also saw.
+I did see alu- I did see red blood cells under the microscope. Yes, and the neighbors also saw.
 
 [01:54:20] Art Bell:  
 Yes, yeah. All right. Well, I appreciate it. That's pretty weird to think about, isn't it? There's been a lot of speculation about aluminum particles and experimentation with these chemtrails in an effort to cool the Earth down. That's one theory. And frankly, I like it an awful lot better than hearing about red blood cells in rain. That's probably a bad omen. Now I'm not a biologist and I'm not a scientist of any sort. But right away I know when I think about it that red blood cells in raindrops would be really bad. Somehow, really bad. First-time caller line, you're on the air.
@@ -1915,7 +1915,7 @@ I would instruct my minions to continue their work and interspecies coordination
 Interspecies coordination mean like the pig people that kind of thing.
 
 [01:57:57] Caller 24:  
-Oh well, that might be another part of what we're talking about, but it just is a small example. At this time, I have a rather interesting creature in the shed. That-
+Oh well, that might be another part of what we're talking about, but it just is a small example. At this time, I have a rather interesting creature in the shed. That is-
 
 [01:58:12] Art Bell:  
 In- excuse me, in your shed?
@@ -2014,13 +2014,13 @@ Mm-hmm.
 I think if I was the devil, I would take great pleasure in punishing all the people who are evil here on Earth, and then end up visiting me in the afterlife in Hell.
 
 [02:02:49] Art Bell:  
-Well, that part of it, you know, it doesn't exactly make sense. Maybe you can help me out with this just a little bit. The devil is ticked off at God because he got the big boot, and you know there's been war ever since, right? Pretty much, and so the devil's been doing all this bad stuff. We're taught and God does the good stuff, or tries to, you know, it's good influence. Devil's bad influence, right? So if somebody has been particularly bad here on Earth, I mean, really bad, evil, in fact, you would think that when he would get down there, and that, you know, the devil would have work for him, not torture, because he would have been virtually doing the devil's work while he was here. So, so
+Well, that part of it, you know, it doesn't exactly make sense. Maybe you can help me out with this just a little bit. The devil is ticked off at God because he got the big boot, and you know there's been war ever since, right? Pretty much, and so the devil's been doing all this bad stuff. We're taught and God does the good stuff, or tries to, you know, it's good influence. Devil's bad influence, right? So if somebody has been particularly bad here on Earth, I mean, really bad, evil, in fact, you would think that when he would get down there, and that, you know, the devil would have work for him, not torture, because he would have been virtually doing the devil's work while he was here. So-
 
 [02:03:41] Caller 26:  
-Perhaps I might want to reward him.
+So perhaps I might want to reward him.
 
-[02:03:43] Art Bell:  
-Exactly. I mean that that is isn't that a sort of a logical?
+[02:03:45] Art Bell:  
+Exactly. I mean, that is- isn't that a sort of a logical?
 
 [02:03:51] Caller 26:  
 Yes, and that actually kind of ties into my second thought, where I thought maybe I could create some kind of helpers to come back to Earth as kind of a part two of their life. They could come back to Earth and work in a field that reaches a lot of people, such as mass media, and I could brainwash people to do more evil with through my little helpers.

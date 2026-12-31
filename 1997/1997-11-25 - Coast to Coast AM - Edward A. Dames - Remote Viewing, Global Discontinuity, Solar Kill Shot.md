@@ -149,10 +149,10 @@ Well said, sir. So you think the end? The real answer is birth control pills.
 Well, maybe it's a combination of both.
 
 [00:25:28] Art Bell:  
-Well, it's a.
+Well, it's a hor-
 
 [00:25:28] Caller 2:  
-When did they? When did start giving them the hormones to the chickens?
+When did the- when did they start giving them the hormones to the chickens?
 
 [00:25:35] Art Bell:  
 You mean no, not hormones. I was talking about chickens. You mean the antibiotics?
