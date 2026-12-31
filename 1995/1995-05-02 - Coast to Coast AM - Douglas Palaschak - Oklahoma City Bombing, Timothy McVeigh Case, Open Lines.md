@@ -1899,29 +1899,35 @@ Hello.
 [01:39:30] Art Bell:  
 Yes, sir. We didn't have a lot of time, so if you have a question, fire away. Hello. Well, I guess he's gone. First-time caller line. Do you have a quick question?
 
-[01:39:42] Caller 30:  
+[01:39:42] Caller 30 (Lynn):  
 Is this for the Art Bell show?
 
 [01:39:44] Art Bell:  
 Yes.
 
-[01:39:44] Caller 30:  
+[01:39:44] Caller 30 (Lynn):  
 Yes. I want to talk to Doctor to Douglas. Yeah.
 
 [01:39:48] Douglas Palaschak:  
 Yes, I'm here. Hi.
 
-[01:39:50] Caller 30:  
+[01:39:50] Caller 30 (Lynn):  
 Who's this?
 
 [01:39:50] Art Bell:  
 Turn your radio off, sir.
 
-[01:39:52] Caller 30:  
+[01:39:52] Caller 30 (Lynn):  
 Hang on. Hang on. I didn't realize I was on.
 
 [01:39:54] Art Bell:  
-Well, yeah, that's a problem. We put people on the air without warning, so what you're going to have to do now is to hold on because I've got a break at the bottom of the hour, caller. So turn off your radio. Leave it off. All right. You, Douglas, stay right there. We'll be back to both of you. It's about the Oklahoma City bombing. My guest is Douglas, an attorney. We'll be right back.
+Well, yeah, that's a problem. We put people on the air without warning, so what you're going to have to do now is to hold on because I've got a break at the bottom of the hour, caller. So turn off your radio. Leave it off.
+
+[01:40:06] Caller 30 (Lynn):  
+All right.
+
+[01:40:06] Art Bell:  
+You, Douglas, stay right there. We'll be back to both of you. It's about the Oklahoma City bombing. My guest is Douglas, an attorney. We'll be right back.
 
 [01:40:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1953,61 +1959,61 @@ No, no, it's not that clear. The question is, what do we do with this guy? I say
 [01:42:21] Art Bell:  
 Well, maybe, caller, are you there?
 
-[01:42:23] Caller 31 (Lynn):  
+[01:42:23] Caller 30 (Lynn):  
 I am.
 
 [01:42:23] Art Bell:  
 All right, go ahead.
 
-[01:42:25] Caller 31 (Lynn):  
+[01:42:25] Caller 30 (Lynn):  
 All right. This is Lynn from Salt Lake.
 
 [01:42:27] Art Bell:  
 Lynn, do you have a real telephone instead of that cordless?
 
-[01:42:30] Caller 31 (Lynn):  
+[01:42:30] Caller 30 (Lynn):  
 Yes, hang on.
 
 [01:42:32] Art Bell:  
 Thank you.
 
-[01:42:32] Caller 31 (Lynn):  
+[01:42:32] Caller 30 (Lynn):  
 Thank you.
 
 [01:42:33] Art Bell:  
 Please don't call me, folks, on cordless phones unless they are digital.
 
-[01:42:36] Caller 31 (Lynn):  
+[01:42:36] Caller 30 (Lynn):  
 Just a second.
 
 [01:42:37] Art Bell:  
 All right, we're holding, but not much longer.
 
-[01:42:42] Caller 31 (Lynn):  
+[01:42:42] Caller 30 (Lynn):  
 Are you there?
 
 [01:42:43] Art Bell:  
 Yes, that's much better.
 
-[01:42:45] Caller 31 (Lynn):  
+[01:42:45] Caller 30 (Lynn):  
 How's that?
 
 [01:42:45] Art Bell:  
 Much better. Don't ever call me on that other phone again.
 
-[01:42:48] Caller 31 (Lynn):  
+[01:42:48] Caller 30 (Lynn):  
 All right.
 
 [01:42:49] Art Bell:  
 All right. So anyway, go ahead. What is your question?
 
-[01:42:52] Caller 31 (Lynn):  
+[01:42:52] Caller 30 (Lynn):  
 Okay. First of all, I'd like to say that as far as the subject of war was concerned, it was war getting through on this line. But-
 
 [01:43:00] Art Bell:  
 All right. So you're on the air. Let's have it.
 
-[01:43:02] Caller 31 (Lynn):  
+[01:43:02] Caller 30 (Lynn):  
 All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than I do Simpson's lawyers. He apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
 
 Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things.
@@ -2015,37 +2021,37 @@ Then there's another point I'd like to cover in a minute, dealing with something
 [01:43:51] Art Bell:  
 I- yeah.
 
-[01:43:51] Caller 31 (Lynn):  
+[01:43:51] Caller 30 (Lynn):  
 It isn't-
 
 [01:43:52] Art Bell:  
 Yes.
 
-[01:43:52] Caller 31 (Lynn):  
+[01:43:52] Caller 30 (Lynn):  
 It isn't- Huh? Yeah.
 
 [01:43:53] Art Bell:  
 Yes, yes, yes.
 
-[01:43:54] Caller 31 (Lynn):  
+[01:43:54] Caller 30 (Lynn):  
 Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he went to the place there and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
 
 [01:44:29] Art Bell:  
 Right, right. We're not going anywhere with this argument. My contention would be McVeigh knew exactly how to kill as many people as possible. Whether or not he knew there were children, he knew damn well that at 9 o'clock in the morning, in the middle of Oklahoma City, he was going to kill a lot of people. And I see no argument the other way. East of the Rockies, you're on the air with Douglas.
 
-[01:44:55] Caller 32:  
+[01:44:55] Caller 31:  
 Yes, calling from St. Louis.
 
 [01:44:57] Art Bell:  
 Yes.
 
-[01:44:58] Caller 32:  
+[01:44:58] Caller 31:  
 Yes, you know, Art, I feel like Alice in Wonderland. Things are getting curiouser and curiouser. Complete with Orwellian theatrical things and doublespeak, et cetera.
 
 [01:45:11] Art Bell:  
 Yep.
 
-[01:45:12] Caller 32:  
+[01:45:12] Caller 31:  
 I agree with you that this- there is a dangerous- This is good to have the program, and I hope that the transparent confidence displayed by this attorney is easily seen by people. I see efforts to demonize patriots and constitutionalists. The whole thing is a travesty. This entire conversation. When we talk about pardon, when there hasn't been a trial yet, the jury selection, I hope, isn't by psychiatrists that support the pardon.
 
 He calls the Oklahoma thing a learning experience. I wish to take great issue with this. The Waco thing is a separate incident. The Jonestown incident is a separate incident. The Patty Hearst is a separate incident. All these things. Some of these things are associated with the CIA. Has been involved with these, and there is documentation on that.
@@ -2109,19 +2115,19 @@ Well, he is a lawyer, also, you know.
 [01:48:25] Art Bell:  
 Yeah, God. As I said, you're just doing wonderful justification to all the lawyer jokes I've ever heard. West of the Rockies, you're on the air with Douglas.
 
-[01:48:35] Caller 33 (Leilani):  
+[01:48:35] Caller 32 (Leilani):  
 Aloha from Kauai.
 
 [01:48:36] Art Bell:  
 From Kauai, Hawaii. Hi.
 
-[01:48:38] Caller 33 (Leilani):  
+[01:48:38] Caller 32 (Leilani):  
 Hi. This is Leilani listening to KHVH.
 
 [01:48:41] Art Bell:  
 Yes, Leilani.
 
-[01:48:43] Caller 33 (Leilani):  
+[01:48:43] Caller 32 (Leilani):  
 You know, I feel really lost in this whole conversation, but I would like to ask a very simple question of your guest: is is he as a lawyer, is he doing this because he really believes in the justice system of innocent until proven guilty, or is he doing this as for the same reason that the O.J. Simpson lawyers seem to be piling on on O.J. Simpson's side for money and prestige and all the whole glamour and glory?
 
 [01:49:19] Douglas Palaschak:  
@@ -2142,7 +2148,7 @@ Yes, and I'd love to do this case.
 [01:50:36] Art Bell:  
 Anything else, Leilani?
 
-[01:50:37] Caller 33 (Leilani):  
+[01:50:37] Caller 32 (Leilani):  
 Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a lot of heavy psychology on the society that we have today, and so I'm still curious where he stands on that that whole issue.
 
 Because, you know, we are in so much conflict nowadays between the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and get so frustrated and angry at the system, and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
@@ -2164,13 +2170,13 @@ Yes, I reserve the right to change my mind as I listen to other opinions, and I'
 [01:52:46] Art Bell:  
 On the wild card line, you're on the air with Douglas.
 
-[01:52:49] Caller 34 (Chris):  
+[01:52:49] Caller 33 (Chris):  
 Hey, Art. This is Chris at Memphis WMC.
 
 [01:52:51] Art Bell:  
 Yes, sir.
 
-[01:52:53] Caller 34 (Chris):  
+[01:52:53] Caller 33 (Chris):  
 The question that you posed to him about how can you defend a person that even if they did tell you're guilty, that lawyer attorney mentality is the same thing that people like Bill Clinton and other politicians have. They all go to law school. They all have that mentality. They'll do anything to make, you know, further their, their career - it's, it's sickening. I-that it just floored me when when he said that, you know, if he told me he'd still defend him, I wouldn't. I would do. I, I would just go right in the court and just say, "Hey, he told me he did it." Who cares if I get barred?
 
 [01:53:31] Art Bell:  
@@ -2179,7 +2185,7 @@ That's disbarred.
 [01:53:32] Douglas Palaschak:  
 I had a different- My answer to that was that I would not defend somebody-
 
-[01:53:35] Caller 34 (Chris):  
+[01:53:35] Caller 33 (Chris):  
 I don't want to talk to you. You mean you you you don't have a clue, man? You're just doing this to further your career. You you know, you're just a punk.
 
 [01:53:43] Art Bell:  
@@ -2191,19 +2197,19 @@ Yes, his question was - oh, yes, I, I wouldn't just take any case, and I told hi
 [01:54:14] Art Bell:  
 Well, I think that's really sick that you agree with him. However, maybe that would qualify you as an attorney, better qualified to defend him if there is such a possible thing against this than the ones that are presently being assigned to the case. West of the Rockies, you're on the air with Douglas.
 
-[01:54:34] Caller 35 (A.J.):  
+[01:54:34] Caller 34 (A.J.):  
 Yes, sir. My name's A.J. from Huffman, Texas.
 
 [01:54:38] Art Bell:  
 Yes, A.J.
 
-[01:54:39] Caller 35 (A.J.):  
+[01:54:39] Caller 34 (A.J.):  
 And I'm a first-time caller, but seems to me like if Douglas is going to help this man at all, he needs to know something about some of the cases. He says he knows something about Waco, and if he knew anything about Waco, he would have known that the jury found the people innocent, the judge overturned it, the and as far as who shot first, most people, and in the courtroom, it came out that the ATF shot first. The ATF didn't serve a warrant, didn't have the warrant, didn't have a legal warrant anyhow.
 
 [01:55:20] Art Bell:  
 Well, we're not here to reargue Waco, sir.
 
-[01:55:23] Caller 35 (A.J.):  
+[01:55:23] Caller 34 (A.J.):  
 Yeah, but I certainly appreciate that information, though. But the man the man needs to find out something about a case before he goes trying to talk about it.
 
 [01:55:30] Douglas Palaschak:  
@@ -2230,13 +2236,13 @@ I didn't follow it very closely, no.
 [01:55:51] Art Bell:  
 I see. East of the Rockies, you're on the air with Douglas.
 
-[01:55:55] Caller 36 (John):  
+[01:55:55] Caller 35 (John):  
 Yes, Art. This is John from Lexington, Kentucky.
 
 [01:55:58] Art Bell:  
 Yes, sir.
 
-[01:55:58] Caller 36 (John):  
+[01:55:58] Caller 35 (John):  
 I think what's been lost by Douglas is the 16-year-old that called brought up the 51 days that Mr. Koresh could have brought his people out and faced a trial. If the point of it all is he was right, then we have to believe in our system. If we don't, and the conservative side, which I thought I was a member of, is going to take to terrorism, that I'm not sure I'm on the right side. I'll let David respond or Douglas respond.
 
 [01:56:31] Art Bell:  
@@ -2248,31 +2254,43 @@ Well, one man's- I think you're characterizing Timothy McVeigh's act as terroris
 [01:57:02] Art Bell:  
 Incredible. West of the Rockies, you're on the air with Douglas.
 
-[01:57:06] Caller 37:  
-Ah, yes, Doug. Yes, hi. Where in this country do you think that they can get a fair trial with all the coverage that's happening on it right now?
+[01:57:06] Caller 36:  
+Ah, yes. Doug?
+
+[01:57:08] Douglas Palaschak:  
+Yes, hi.
+
+[01:57:09] Caller 36:  
+Where in this country do you think that McVeigh can get a fair trial with all the coverage that's happening on him right now?
 
 [01:57:15] Art Bell:  
 That's a good question.
 
-[01:57:17] Caller 37:  
+[01:57:17] Douglas Palaschak:  
 I was thinking about that too. Ah, people in the Patriot Movement would like him to have a trial in Montana somewhere. I believe he's going to have to go to some place where they have sort of both sides represented. Which I'm thinking Ventura County, California. But I don't know. It's a good question.
 
 [01:57:37] Art Bell:  
-I'm sure they will move for change of venue. Yes,
+I'm sure they will move for change of venue.
 
-[01:57:40] Caller 37:  
-Just somewhere out of Oklahoma. I think that's where. That the problem there is all the emotion right there. Just about any place else would be suitable, as long as they can provide the adequate security.
+[01:57:39] Douglas Palaschak:  
+Yes, just somewhere out of Oklahoma. I think that's where. That the problem there is all the emotion right there. Just about any place else would be suitable, as long as they can provide the adequate security.
 
 [01:57:49] Art Bell:  
 All right. On the wild card line, you're on the air with Douglas.
 
-[01:57:54] Caller 38:  
-Well, good evening, Art. Good evening, Douglas. Good evening. I was calling. I just tuned in a little bit ago, and I was also wondering about this. Now, there's been speculation on the O.J. trial as to what's going to happen if O.J. is cut loose. What's going to happen if he is you know declared guilty? Blah, blah, blah. And I would put this question, this same question, to the both of you for the simple fact that I kind of like to hear some other people's opinions.
+[01:57:54] Caller 37:  
+Well, good evening, Art. Good evening, Douglas.
+
+[01:57:56] Douglas Palaschak:  
+Good evening.
+
+[01:57:57] Caller 37:  
+I was calling. I just tuned in a little bit ago, and I was also wondering about this. Now, there's been speculation on the O.J. trial as to what's going to happen if O.J. is cut loose. What's going to happen if he is you know declared guilty? Blah, blah, blah. And I would put this question, this same question, to the both of you for the simple fact that I kind of like to hear some other people's opinions.
 
 [01:58:22] Art Bell:  
 What is it?
 
-[01:58:23] Caller 38:  
+[01:58:23] Caller 37:  
 On what do you think is going to happen if McVeigh happens to be cut loose, or if he happens to be, you know, sentenced to death or sentenced to life or whatever?
 
 [01:58:33] Art Bell:  
@@ -2334,43 +2352,43 @@ I am sincerely worried about this administration's competence. These are not com
 
 You know why they said they're going to do this? Let them in. Because they're afraid of violence on the part of the Cubans, they're afraid they're going to riot down there, so we better let them in. Hey, that's good. How many of them do you think were Cuban criminals? Well, let's let them in too. This administration, Janet Reno, and I suspect the president - have you both lost your minds? Have you lost your minds? I-I detect you have no policy. I also detect you have no ethical behavior. Is that the current description of good politicians in this country? Good God, we're in trouble. Now we'll open the lines. West of the Rockies, you're on the air.
 
-[02:11:54] Caller 39 (James):  
+[02:11:54] Caller 38 (James):  
 Hi, Art. This is James in Alaska.
 
 [02:11:56] Art Bell:  
 Yes, hello.
 
-[02:11:58] Caller 39 (James):  
+[02:11:58] Caller 38 (James):  
 Three things. First, modem line thing with the pictures.
 
 [02:12:03] Art Bell:  
 Yes.
 
-[02:12:03] Caller 39 (James):  
+[02:12:03] Caller 38 (James):  
 I'm wondering if you can give out the number to that.
 
 [02:12:05] Art Bell:  
 Yes, I will.
 
-[02:12:07] Caller 39 (James):  
+[02:12:07] Caller 38 (James):  
 Okay, and number two, I saw a little tidbit in the news, and I just had to say something about it. Remember Tonya, Tonya Harding?
 
 [02:12:14] Art Bell:  
 Of course.
 
-[02:12:15] Caller 39 (James):  
+[02:12:15] Caller 38 (James):  
 Well, now she's pursuing a singing career.
 
 [02:12:19] Art Bell:  
 Singing?
 
-[02:12:20] Caller 39 (James):  
+[02:12:20] Caller 38 (James):  
 She did a vocal song with some other lady, and she's dedicating it to the people in Oklahoma.
 
 [02:12:28] Art Bell:  
 Is, wow. Well, I guess Tonya will eventually find her calling.
 
-[02:12:36] Caller 39 (James):  
+[02:12:36] Caller 38 (James):  
 Yeah.
 
 [02:12:37] Art Bell:  
@@ -2382,67 +2400,67 @@ Then there's probably enough pictures in there that I could say my life is almos
 
 Anyway, you can download these by calling area code 702-727-1709, 702-727-1709. When you get inside the bulletin board, down at the main menu, hit J space 11, and that will take you to where these photographs are located. 702-727-1709, and let me see here. I let's take a quick call. West of the Rockies, you're on the air.
 
-[02:15:11] Caller 40:  
+[02:15:11] Caller 39:  
 Yes, Mr. Bell.
 
 [02:15:12] Art Bell:  
 Yes.
 
-[02:15:12] Caller 40:  
+[02:15:12] Caller 39:  
 I was just wondering if I could get your fax number. I've been trying to get a hold of you for a little while now. I just wanted to send you a fax that I was pretty interesting about the Oklahoma bombing.
 
 [02:15:20] Art Bell:  
 All right, it's area code 702-727-8499.
 
-[02:15:29] Caller 40:  
+[02:15:29] Caller 39:  
 Thank you, sir. Also,
 
 [02:15:30] Art Bell:  
 And listen, listen to me now. Turn your radio off, number one. Number two, do not send any more than three pages, or I will never see it. My fax machine takes everything into its memory first, and if it is in excess of three pages, it deletes it automatically. So, if you send me anything longer than three pages, I'll never see it.
 
-[02:15:54] Caller 40:  
+[02:15:54] Caller 39:  
 Yes, sir. I understand that.
 
 [02:15:56] Art Bell:  
 Okay.
 
-[02:15:57] Caller 40:  
+[02:15:57] Caller 39:  
 Also, I'm calling down here from Phoenix, Arizona, and I would just listen to the interview you had with the attorney that wanted to represent-
 
 [02:16:05] Art Bell:  
 Yes.
 
-[02:16:05] Caller 40:  
+[02:16:05] Caller 39:  
 I forget what his name is. I just think, you know, everybody needs something to stand for, and looks like that guy's found its calling. And good luck to him, and I hope he can do something. You know.
 
 [02:16:16] Art Bell:  
 Thanks for the call, sir. East of the Rockies, you're on the air.
 
-[02:16:20] Caller 41:  
+[02:16:20] Caller 40:  
 Hello, Art.
 
 [02:16:21] Art Bell:  
 Hi.
 
-[02:16:22] Caller 41:  
+[02:16:22] Caller 40:  
 Calling from Wichita, Kansas.
 
 [02:16:23] Art Bell:  
 Yes, ma'am.
 
-[02:16:25] Caller 41:  
+[02:16:25] Caller 40:  
 The guest you had on earlier, I think, had the substance of character, something close to Cream of Wheat.
 
 [02:16:32] Art Bell:  
 Well, wasn't that interesting, wasn't it? I mean, it was. It was quite remarkable to listen to the way the interview went. If you got to hear it from the beginning, ah, and the way he began to change as the interview went on, I found that remarkable, and actually a trait that is very close to the one our president demonstrates all the time. Isn't it true?
 
-[02:17:00] Caller 41:  
+[02:17:00] Caller 40:  
 It is true. I wanted to comment that the change of venue for Mr. McVeigh needs to go clear out of the Great Plains states, because those of us who have the roots of our lives here felt the attack upon the people of Oklahoma. Is attack upon all of us.
 
 [02:17:19] Art Bell:  
 Oh, you listen. I feel that way too. And I, you know, I could not be an impartial juror. You couldn't bring it here, and you know, I'm out here in Nevada, southern Nevada. You couldn't bring it here. I don't know where you can take it, ma'am. I'm not sure where you could get jurors who would not be prejudiced against this man going in, who could say, "I'll decide based on the evidence, and I, I have no predetermined notions, you know, about his guilt." Where are you going to find those people anywhere in America?
 
-[02:17:52] Caller 41:  
+[02:17:52] Caller 40:  
 It'd be difficult. I think that it's my feeling that this bombing in Oklahoma was not just to even up the score at Waco, but was to even it up and then up the ante one more.
 
 [02:18:09] Art Bell:  
@@ -2464,181 +2482,181 @@ I'm beginning to feel a little sad because I'm beginning to feel that there may 
 
 West of the Rockies, you're on the air.
 
-[02:23:26] Caller 42:  
+[02:23:26] Caller 41:  
 Yeah.
 
 [02:23:26] Art Bell:  
 Hello.
 
-[02:23:27] Caller 42:  
+[02:23:27] Caller 41:  
 Yeah.
 
 [02:23:28] Art Bell:  
 Yeah.
 
-[02:23:28] Caller 42:  
+[02:23:28] Caller 41:  
 Is this Art Bell?
 
 [02:23:29] Art Bell:  
 Yes, it is.
 
-[02:23:31] Caller 42:  
+[02:23:31] Caller 41:  
 All right. I wanted to take you away for a minute from all that's been going on. What is going on in this country? You don't believe in conspiracies, but I'm 72 years old and I've been following-
 
 [02:23:44] Art Bell:  
 Sir, I don't. I don't reach out and grab as an answer to any mystery or puzzle that I see automatically a conspiracy theory. I look for the obvious first. It's a basic principle of science.
 
-[02:23:58] Caller 42:  
+[02:23:58] Caller 41:  
 In 1947, my sister-in-law began taking every party's personal life and putting them in a Maryland computer.
 
 [02:24:11] Art Bell:  
 Oh, good. A wild card? No, make that the first-time caller line. You're on the air.
 
-[02:24:17] Caller 43:  
+[02:24:17] Caller 42:  
 How you doing?
 
 [02:24:17] Art Bell:  
 Okay.
 
-[02:24:18] Caller 43:  
+[02:24:18] Caller 42:  
 Well, I'm calling from Red Bluff, California.
 
 [02:24:21] Art Bell:  
 Yes, sir.
 
-[02:24:22] Caller 43:  
+[02:24:22] Caller 42:  
 And I'm a military vet. I've been in for 10 years, and I was listening earlier to, I guess it's the attorney that wants to
 
 [02:24:32] Art Bell:  
 Represent McVeigh, yeah.
 
-[02:24:33] Caller 43:  
+[02:24:33] Caller 42:  
 Right.
 
 [02:24:34] Art Bell:  
 Mm-hmm.
 
-[02:24:35] Caller 43:  
+[02:24:35] Caller 42:  
 Well, let's not forget something about our founding fathers and things like that. That you are innocent till proven guilty.
 
 [02:24:43] Art Bell:  
 That's right.
 
-[02:24:44] Caller 43:  
+[02:24:44] Caller 42:  
 We cannot forget that.
 
 [02:24:46] Art Bell:  
 That's right. No, I, I look, look, sir. I have no problem with that premise.
 
-[02:24:50] Caller 43:  
+[02:24:50] Caller 42:  
 Right.
 
 [02:24:50] Art Bell:  
 The problem I had with his premise, which I considered ridiculous, by the way-
 
-[02:24:56] Caller 43:  
+[02:24:56] Caller 42:  
 Oh, I, I, I agree.
 
 [02:24:58] Art Bell:  
 The problem I had was that he was saying Mr. McVeigh is a prisoner of war. That the war has already started, and therefore, Mr. McVeigh, when the war ends, should be released. Now, that's. I'm not including his big backpedaling. He backpedaled so hard he, I, I almost couldn't see him rowing away there. But,
 
-[02:25:19] Caller 43:  
+[02:25:19] Caller 42:  
 Well, if, if, if the wall that he backpedaled into was made of lathing and foam, he would have had foam all over him. He would have gone right through the plaster.
 
 [02:25:30] Art Bell:  
 Yeah.
 
-[02:25:32] Caller 43:  
+[02:25:32] Caller 42:  
 Okay, I also have a little bit of law enforcement education, okay?
 
 [02:25:36] Art Bell:  
 Okay.
 
-[02:25:36] Caller 43:  
+[02:25:36] Caller 42:  
 This is where I'm talking from. Also, you had military vets calling talking about psychological warfare, right?
 
 [02:25:44] Art Bell:  
 Yes.
 
-[02:25:45] Caller 43:  
+[02:25:45] Caller 42:  
 Okay, wouldn't you think that we're like being victimized by that right now, like with the media?
 
 [02:25:50] Art Bell:  
 I can't, sir. I can't tell you.
 
-[02:25:52] Caller 43:  
+[02:25:52] Caller 42:  
 No, we-
 
 [02:25:53] Art Bell:  
 I can't tell you how many people now believe, incredibly, but believe that our own government blew up its own building. I-
 
-[02:26:02] Caller 43:  
+[02:26:02] Caller 42:  
 I didn't say that.
 
 [02:26:03] Art Bell:  
 I know you didn't say that. I'm saying that so that you understand that the people that that believe that are basically many of them ready to go to war.
 
-[02:26:13] Caller 43:  
+[02:26:13] Caller 42:  
 Right. Okay. Let's don't forget our Constitution, and a lot of people need to start reading the Constitution again. We need to bring that out because that is the foundation of our law enforcement.
 
 [02:26:24] Art Bell:  
 Yeah, but see about these people that are ready to take to arms, you're damn right they better read it and they better understand what they're risking.
 
-[02:26:30] Caller 43:  
+[02:26:30] Caller 42:  
 No, I'm not talking. I'm not talking about just the people who are ready to go up to arms. I'm talking about everybody, because there are amendments that the that our government they are in violation of. They are in violation of the Constitution. You need to read that. You need to take- There's so much that is going on. Okay, I'm a veteran. Okay,
 
 [02:26:51] Art Bell:  
 You said that already.
 
-[02:26:52] Caller 43:  
+[02:26:52] Caller 42:  
 Right. Well, I'm emphasizing it. Okay, so that way, because in a way, I'm a I have my right to my opinion, right?
 
 [02:26:58] Art Bell:  
 Yes, you do.
 
-[02:26:59] Caller 43:  
+[02:26:59] Caller 42:  
 And because if I serve my country, when we went against Iran and Iraq, and also to state emergencies and things like that, I have my right to my opinion and then some, because if I have put my life on the line for my country.
 
 [02:27:14] Art Bell:  
 All right. All right.
 
-[02:27:15] Caller 43:  
+[02:27:15] Caller 42:  
 Okay.
 
 [02:27:15] Art Bell:  
 So therefore-
 
-[02:27:15] Caller 43:  
+[02:27:15] Caller 42:  
 But Art, b- Art, lis- and this is my first time call-
 
 [02:27:17] Art Bell:  
 So so then, what is your opinion?
 
-[02:27:20] Caller 43:  
+[02:27:20] Caller 42:  
 What is my opinion?
 
 [02:27:21] Art Bell:  
 Yes.
 
-[02:27:22] Caller 43:  
+[02:27:22] Caller 42:  
 That- okay, McVeigh is not going to get a fair trial because the way that the media is going on about everything, they've already given up all of the evidence, and then there's going to be more, more you know, accumulated, because of this is all is is so sloppy. McVeigh was so sloppy in this whole thing, and that's another thing to look at, okay?
 
 [02:27:46] Art Bell:  
 Well, then why do you say he won't get a fair trial if there is a mountain of evidence that convicts him and he is convicted on the evidence? Then he had a fair trial.
 
-[02:27:58] Caller 43:  
+[02:27:58] Caller 42:  
 Because of since O.J. Simpson and this is the first time I've seen so much evidence thrown over the media, and everybody watches TV.
 
 [02:28:06] Art Bell:  
 Well,
 
-[02:28:07] Caller 43:  
+[02:28:07] Caller 42:  
 Okay.
 
 [02:28:08] Art Bell:  
 One, one thing about this that you should know and everybody else should know: I do believe this is true. In a federal trial, there will be no television cameras.
 
-[02:28:19] Caller 43:  
+[02:28:19] Caller 42:  
 Right. Okay. And another thing: since this was a federal building, and the federal government is kind of like the victims of this, along with everybody else who has lost- everybody has lost on this. Everybody.
 
 [02:28:32] Art Bell:  
@@ -2646,115 +2664,115 @@ All right. Well, I sure agree with that. I hope you were listening to what I sai
 
 In other words, I don't think it's ended here. I mean, how do you read what the president did? Promoting this guy who was censured because of Waco, censured because of Waco, promotes him to Assistant FBI Director. He's the same guy who's in charge of the Oklahoma City bombing. The same guy, who was at Waco. Now, again, I'm not taking away from this man's qualifications. He may be a hell of a law enforcement officer, and the word that comes from the FBI is that he is. But this is such an obvious, horrible, terrible sign from the White House to allow this to occur. I mean, it's almost like a declaration of war by proxy. This guy is going to go after the militias. It's really not hard to imagine that, is it? And what do you think's going to happen when they go after the militias? What do you think is going to happen? East of the Rockies, you're on the air.
 
-[02:30:09] Caller 44:  
+[02:30:09] Caller 43:  
 Hi, Art. Let me turn my radio off. First of all, I heard bits and pieces of that attorney, and I just hope McVeigh is tried, you know, and gets a fair trial and a good and a good decision comes from it. Second of all, I just got done hearing you describe other countries in the world that are oppressive.
 
 [02:30:32] Art Bell:  
 Ma'am, there's there's there's more of them than not. I mean, they have-
 
-[02:30:36] Caller 44:  
+[02:30:36] Caller 43:  
 Look, our country, we feel a lot of us is heading in that oppressive direction.
 
 [02:30:41] Art Bell:  
 Y- Well, yes!
 
-[02:30:41] Caller 44:  
+[02:30:41] Caller 43:  
 And we don't have an alternative but to fight it. We're Americans. We grew up in freedom. We didn't grow up like Russians. We grew up in freedom.
 
 [02:30:49] Art Bell:  
 But ma'am, what I'm arguing to you is that the reason this oppression is coming is because the American people are becoming increasingly immoral, committing more illegal acts, committing crimes so bad that we're talking about having to use the National Guard to bring things under control. Riots in L.A., riots everywhere else. We're misbehaving. We're misbehaving, ma'am. So, ma'am, what do you want if you were the government? Let's make you the government, okay? If you were the government and there's a riot going on and people are shooting each other and burning down buildings, and you're the law, what are you going to do?
 
-[02:31:30] Caller 44:  
+[02:31:30] Caller 43:  
 Well, you know the old line: the communists create the chaos and then bring in the remedy, Art. It's in the Bible. It's in the Bible.
 
 [02:31:37] Art Bell:  
 Ma'am, please, please, please answer my answer my question directly. Would you do me the courtesy? I'm making you in charge of law enforcement. There's a riot going on. What are your orders? What are you going to do? Nothing.
 
-[02:31:49] Caller 44:  
+[02:31:49] Caller 43:  
 Well, that's right. We have nothing. There's no other choice. You have to bring in the riot troops.
 
 [02:31:56] Art Bell:  
 So you see, so you see, you wouldn't do one damn thing different than the government that you're criticizing for.
 
-[02:32:03] Caller 44:  
+[02:32:03] Caller 43:  
 Well, government may be creating the chaos and bringing in the remedy in order to bring our country to its knees, so they can go to the New World Order.
 
 [02:32:10] Art Bell:  
 You think? You think our own government blew up that building? Is that what you-
 
-[02:32:14] Caller 44:  
+[02:32:14] Caller 43:  
 I'm not going to say. I'm not going to answer that question. That's got to come out in court. But-
 
 [02:32:18] Art Bell:  
 Well, I think by your lack of an answer, we can assume your answer.
 
-[02:32:22] Caller 44:  
+[02:32:22] Caller 43:  
 No, you can't assume my answer. You can't assume my answer.
 
 [02:32:25] Art Bell:  
 Yes, I can do anything I want to do, and I assume that you think that just might be the case, because you said create chaos to justify repression, right?
 
-[02:32:36] Caller 44:  
+[02:32:36] Caller 43:  
 Well, you were talk- Well...
 
 [02:32:38] Art Bell:  
 Was it, was that-
 
-[02:32:38] Caller 44:  
+[02:32:38] Caller 43:  
 I think there's a lot of chaos being created in our country, and the government is coming in and in the calvary, bringing the remedy.
 
 [02:32:45] Art Bell:  
 All right, thank you. All right, well, you're right, ma'am. You're right. You I I can't force you to say it, but I certainly do, absolutely without question, conclude that that's what you meant. East of the Rockies, you're on the air.
 
-[02:33:01] Caller 45:  
+[02:33:01] Caller 44:  
 Hi.
 
 [02:33:01] Art Bell:  
 Hi.
 
-[02:33:02] Caller 45:  
+[02:33:02] Caller 44:  
 How are you tonight?
 
 [02:33:03] Art Bell:  
 I'd be a lot better if you'd hang up the portable phone and pick up a real one.
 
-[02:33:08] Caller 45:  
+[02:33:08] Caller 44:  
 Yeah, that's what I'm heading for. I wanted to get away from the radio.
 
 [02:33:13] Art Bell:  
 Thank you, and once again, ladies and gentlemen, that is how traditional portable telephones sound. It is pathetic. No reflection. No ill. Pathetic. Oh, you should have heard all the hum.
 
-[02:33:25] Caller 45:  
+[02:33:25] Caller 44:  
 Yeah, no, no, I know it because I can hear the hum in there, and I very seldom use it because of it. Only if I want to get away from something.
 
 [02:33:32] Art Bell:  
 Anyway, welcome to the show, hon. Where are you calling from?
 
-[02:33:35] Caller 45:  
+[02:33:35] Caller 44:  
 Kansas City.
 
 [02:33:36] Art Bell:  
 Welcome.
 
-[02:33:37] Caller 45:  
+[02:33:37] Caller 44:  
 Yeah, the these people talking about the you're I'm with you a hundred percent that this country, the morals have gone down. These people are nuts. It's the best country in the world. They've never been anyplace else.
 
 [02:33:51] Art Bell:  
 You know, I really think that's true. I honestly believe it is. I'm getting ready to go back to the Far East, and I've been to Europe and South America and all over the world, and I've seen a lot of countries. Some of them actually very nice countries, but none of them, none of them, with the freedoms that we enjoy, they have no idea what they're risking.
 
-[02:34:12] Caller 45:  
+[02:34:12] Caller 44:  
 No, they don't. And you know, most of these people that are complaining, all they have to do is go get a job. There's hundreds of jobs in the newspaper for them to work. In Europe and in the other countries, there's no, no opportunities that they have.
 
 [02:34:30] Art Bell:  
 Yeah.
 
-[02:34:31] Caller 45:  
+[02:34:31] Caller 44:  
 And they can go to school. They can get an education.
 
 [02:34:34] Art Bell:  
 Well, I'll tell you what. Part of it is, ma'am. Aside from the conspiracy business, there are a lot of people who, when they fail in life, you know, or fail in business, or fail on a personal basis, they need someone to blame and be angry at. And the government is just that entity, you know. So it's so easy to blame things on the government.
 
-[02:34:55] Caller 45:  
+[02:34:55] Caller 44:  
 Well, I mean, I can get mad at the government, and then I just go and vote for somebody else. But and and if I don't agree with them, I call them. I give them my opinion. And if people would talk up and tell their congressmen what their ideas are, maybe it would, you know, they might get an idea.
 
 I don't agree with the government. I don't agree with Dole. I think Dole, Dole right now, if just to be president will sell his soul to anybody. And I don't think they should do anything about Medicare. My mother lives on Medicare, and she only gets $593 a month, and we have to find the rest to pay for $1,875 in assisted living.
@@ -2780,91 +2798,91 @@ Are you guys listening to what I'm saying here? There are more and more people w
 
 West of the Rockies, you're on the air. Hello. Goodbye. East of the Rockies, you're on the air. Hello. Hello. Turn your radio off, please.
 
-[02:45:22] Caller 46:  
+[02:45:22] Caller 45:  
 Yes. My dials along my arms about to fall off.
 
 [02:45:25] Art Bell:  
 Sorry about that. Where are you?
 
-[02:45:27] Caller 46:  
+[02:45:27] Caller 45:  
 In Oklahoma City.
 
 [02:45:29] Art Bell:  
 Oklahoma City. Yes, ma'am.
 
-[02:45:31] Caller 46:  
+[02:45:31] Caller 45:  
 Ah, I would like to say that I was born and raised in Oklahoma City. I mean, in Oklahoma, and I've returned and lived in Oklahoma City for the last 21 years. And there's no comparison whatsoever with Waco, Texas, and Oklahoma City. Even if there's a connection, there's no comparison.
 
 [02:45:56] Art Bell:  
 Of course not. Of course not.
 
-[02:45:58] Caller 46:  
+[02:45:58] Caller 45:  
 And I, I, my daughter went to school with. I'm sure most people remember the dog eat masker thing. My daughter went to school with one of the men that was killed there as a child. And I know how the little girl Norman feels when you're touched even that closely. And I still, I can't, I can't excuse what happened in Waco. Two wrongs don't make a right, and the second wrong doesn't justify the first one.
 
 [02:46:45] Art Bell:  
 No, ma'am. And if we have enough more wrongs like these, we're not going to have a country.
 
-[02:46:48] Caller 46:  
+[02:46:48] Caller 45:  
 I'm afraid of that. I've been afraid of that for some time. Ah, you just can't excuse what happened in Waco. So that's I mean, making an excuse for the government saying they made a blunder or they made misjudgment. They planned every step, and the orders came from Clinton to Reno to Bob Reckson on down to the ones that executed it, and to make an excuse for him, it's like a husband beats his wife to death, and then says, "Well, she called me a dirty name."
 
 [02:47:20] Art Bell:  
 Yeah,
 
-[02:47:21] Caller 46:  
+[02:47:21] Caller 45:  
 I mean, I just can't excuse him at all.
 
 [02:47:24] Art Bell:  
 Ma'am, I am sad for us.
 
-[02:47:27] Caller 46:  
+[02:47:27] Caller 45:  
 There's a lot of things wrong, even in Oklahoma. So the people think Oklahoma's great. Is very fooled some way or totally uninformed. We had a little two-year-old boy. Well, let me start. More than that, we had a state legislator that passed whatever it is, you know, wanting to censor a G. Gordon Liddy's program.
 
 [02:47:56] Art Bell:  
 Oh, actually, actually, I believe that passed unanimously in.
 
-[02:48:02] Caller 46:  
+[02:48:02] Caller 45:  
 Not unanimous. Everyone that was there voted on. I understand there was nine that wasn't present, but nevertheless.
 
 [02:48:11] Art Bell:  
 Overwhelmingly.
 
-[02:48:13] Caller 46:  
+[02:48:13] Caller 45:  
 Yeah, and let me tell you about him. He descend. He represented some people that had a two-year-old child taken away from them.
 
 [02:48:23] Art Bell:  
 Yes.
 
-[02:48:24] Caller 46:  
+[02:48:24] Caller 45:  
 And was in a body cast from abuse, and he represented them and kept the DHS from getting in any information into the hearing.
 
 [02:48:36] Art Bell:  
 Well, look. All right. Thank you. I've got to go. He may have done good things, but I am sorry. I personally. Look, Gordon Liddy's comments are defensible, but and it's a big but. They were not helpful comments. He had to know that. He knows that. I mean, you can say if a guy, an FBI agent or a BATF agent, knocks your door down with a battering ram and begins to spray your home with automatic machine gun fire, then you can shoot to the groin, he said, or shoot to the head, or whatever it was he said. And in that context, it's probably a justifiable statement. You're acting in immediate defense of your life, but to make such a statement about how to kill a public official, even with that context present, is fueling the fire. In my opinion, and that's why I objected to those comments. Defensible, yes, if you strictly adhere to the context, but in the overall picture, certainly not helpful. Huh? Wild Card line, you're on the air.
 
-[02:50:10] Caller 47 (Grant):  
+[02:50:10] Caller 46 (Grant):  
 Hi, Art. This is Grant. Two lists, California.
 
 [02:50:12] Art Bell:  
 Yes, sir.
 
-[02:50:13] Caller 47 (Grant):  
+[02:50:13] Caller 46 (Grant):  
 And tonight is the kind of night that I'm just happy. I'm an Art Bell addict. It's a great show.
 
 [02:50:20] Art Bell:  
 Well, I don't know whether it is or not. It's a hard show. This series of shows that we've done, I'm thinking in my mind, sir, are the hardest shows that I've done since I've been on the air, and that's a lot of years now. And that includes some wars and some pretty bad and rough times. This has been the worst.
 
-[02:50:42] Caller 47 (Grant):  
+[02:50:42] Caller 46 (Grant):  
 Well, I'm just I'm still stunned that I got in so soon. I've been trying for a couple hours on and off. You know.
 
 [02:50:50] Art Bell:  
 Well, I'm glad. I'm glad you made it.
 
-[02:50:52] Caller 47 (Grant):  
+[02:50:52] Caller 46 (Grant):  
 I don't want to waste the time. Waste it, but it was, it's excellent show, and I wanted it. I lost my train of thought. I'm just so excited I got through. Anyways, I imagine having somebody else that might have another sentence. I get out. I'm kind of nervous, but anyhow.
 
 [02:51:10] Art Bell:  
 I appreciate the sentiment, sir.
 
-[02:51:12] Caller 47 (Grant):  
+[02:51:12] Caller 46 (Grant):  
 Yeah, I was going to comment with lawyer talking and all that. It was good. It was good, almost as good as a UFO type guys.
 
 [02:51:19] Art Bell:  
@@ -2874,187 +2892,187 @@ Yeah, I can't recall ever a more difficult time in talk radio. And you know, the
 
 How do we begin to get cooler heads to prevail? We appeal to those who call themselves patriots and are going to, you know, pick up the gun and carry the Constitution, go marching off as to war and blowing up buildings and whatever. Do we appeal to the government not to put people in positions that are going to overreact, or that may even have grudges to bear. How do we appeal to get this stopped? How do we keep our America? These are some pretty important questions, aren't they? First-time caller line, you're on the air.
 
-[02:52:52] Caller 48 (Dave):  
+[02:52:52] Caller 47 (Dave):  
 Good morning, Art. This is Dave calling from Tucson.
 
 [02:52:54] Art Bell:  
 Hi, Dave.
 
-[02:52:55] Caller 48 (Dave):  
+[02:52:55] Caller 47 (Dave):  
 I have a quick request and then a comment.
 
 [02:52:57] Art Bell:  
 Yes, sir.
 
-[02:52:57] Caller 48 (Dave):  
+[02:52:57] Caller 47 (Dave):  
 First request is, when you're away, would it be possible to replay the Mike the Maniac interview you had with the fellow who tried that experiment? I've tried to repeat it for my wife, and I just don't do it justice. So that's a request, okay?
 
 [02:53:14] Art Bell:  
 Granted.
 
-[02:53:15] Caller 48 (Dave):  
+[02:53:15] Caller 47 (Dave):  
 Okay.
 
 [02:53:16] Art Bell:  
 We will do that.
 
-[02:53:18] Caller 48 (Dave):  
+[02:53:18] Caller 47 (Dave):  
 I really needed to hear that that day because I was very depressed with the news.
 
 [02:53:22] Art Bell:  
 That was the Madman Marcum show.
 
-[02:53:24] Caller 48 (Dave):  
+[02:53:24] Caller 47 (Dave):  
 Right. Exactly. Okay.
 
 [02:53:26] Art Bell:  
 Yeah. It was classic, and yes, we will repeat it.
 
-[02:53:30] Caller 48 (Dave):  
+[02:53:30] Caller 47 (Dave):  
 Very unusual. I'm speaking now as a generally a patient supporter of the president, but when I saw on the news tonight how he elevated that individual to head the FBI, thing, I I was almost my my jaw dropped, and I was really kind of aghast, and kind of felt helpless at what what the way you've described it as-
 
 [02:53:55] Art Bell:  
 I just said to myself-
 
-[02:53:56] Caller 48 (Dave):  
+[02:53:56] Caller 47 (Dave):  
 Two trains going together.
 
 [02:53:57] Art Bell:  
 I just said, yeah, I said to myself, oh my God, you know this is going to constitute an overreaction, and that's all these patriot quote unquote groups are going to need.
 
-[02:54:07] Caller 48 (Dave):  
+[02:54:07] Caller 47 (Dave):  
 Exactly.
 
 [02:54:07] Art Bell:  
 And and and the war is on. If it hasn't already begun, then it's about to.
 
-[02:54:12] Caller 48 (Dave):  
+[02:54:12] Caller 47 (Dave):  
 Yeah, you question their. I mean, the president's advisers and his intelligence to do something like this, or his motivation. It's simply going to add fuel to the fire, and and almost. And if if I'm thinking as as a you know quote unquote one of those patriot types, they're just going to say, "Aha, see? Told you."
 
 [02:54:31] Art Bell:  
 Of course, of course they are.
 
-[02:54:34] Caller 48 (Dave):  
+[02:54:34] Caller 47 (Dave):  
 It's unbelievable.
 
 [02:54:34] Art Bell:  
 So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?
 
-[02:54:58] Caller 48 (Dave):  
+[02:54:58] Caller 47 (Dave):  
 As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and tell them how I feel as a voting, sane, middle of the road American, and call your show, I guess, and encourage other people to do the same.
 
 [02:55:16] Art Bell:  
 Yeah.
 
-[02:55:17] Caller 48 (Dave):  
+[02:55:17] Caller 47 (Dave):  
 Thanks. Thanks for listening. Okay.
 
 [02:55:19] Art Bell:  
 I appreciate your call. Thank you. On the wild card line, you're on the air.
 
-[02:55:24] Caller 49:  
+[02:55:24] Caller 48:  
 Good morning, Mr. Bell.
 
 [02:55:25] Art Bell:  
 Hello.
 
-[02:55:26] Caller 49:  
+[02:55:26] Caller 48:  
 Well, I've been trying to get through to you for hours.
 
 [02:55:28] Art Bell:  
 Yes, sir.
 
-[02:55:29] Caller 49:  
+[02:55:29] Caller 48:  
 Yeah. You know. First of all, you know I got that toll-free number. I want you to know
 
 [02:55:35] Art Bell:  
 What toll-free number?
 
-[02:55:36] Caller 49:  
+[02:55:36] Caller 48:  
 That the man gave out, Douglas.
 
 [02:55:38] Art Bell:  
 Oh, his toll-free number. Yes.
 
-[02:55:40] Caller 49:  
+[02:55:40] Caller 48:  
 Yes.
 
 [02:55:40] Art Bell:  
 Uh huh. Yes.
 
-[02:55:42] Caller 49:  
+[02:55:42] Caller 48:  
 And you know I-
 
 [02:55:43] Art Bell:  
 Do the wild thing. It's 702-727-1295. I'd really rather. I'm sure that he works for another law firm. I don't want to give that out on the air.
 
-[02:55:53] Caller 49:  
+[02:55:53] Caller 48:  
 Oh, one more. Hey, Art.
 
 [02:55:55] Art Bell:  
 Ah, yes.
 
-[02:55:56] Caller 49:  
+[02:55:56] Caller 48:  
 One more thing.
 
 [02:55:57] Art Bell:  
 Yes.
 
-[02:55:57] Caller 49:  
+[02:55:57] Caller 48:  
 My grandson has a buddy in college. You know.
 
 [02:56:01] Art Bell:  
 Yes.
 
-[02:56:02] Caller 49:  
+[02:56:02] Caller 48:  
 Down here in Southern California.
 
 [02:56:03] Art Bell:  
 Yes, sir.
 
-[02:56:04] Caller 49:  
+[02:56:04] Caller 48:  
 And he's done a lot of research covering, you know, three wars. And this kid is really something. You know, he did a. He showed me books and all. I've been to his apartment.
 
 [02:56:16] Art Bell:  
 Yes,
 
-[02:56:17] Caller 49:  
+[02:56:17] Caller 48:  
 It's called. He's titled. He's going to submit this term paper to his history professor at the college. Okay.
 
 [02:56:23] Art Bell:  
 Yes,
 
-[02:56:24] Caller 49:  
+[02:56:24] Caller 48:  
 It's termed "War and Genocide." This is fabulous.
 
 [02:56:27] Art Bell:  
 And what is what? Why are you telling us all this?
 
-[02:56:29] Caller 49:  
+[02:56:29] Caller 48:  
 Well, I wanted to share a little bit of it.
 
 [02:56:32] Art Bell:  
 Okay.
 
-[02:56:32] Caller 49:  
+[02:56:32] Caller 48:  
 May I?
 
 [02:56:33] Art Bell:  
 Well, if it's to make a point.
 
-[02:56:35] Caller 49:  
+[02:56:35] Caller 48:  
 Yeah, it's going to make a point.
 
 [02:56:37] Art Bell:  
 Oh, go ahead.
 
-[02:56:38] Caller 49:  
+[02:56:38] Caller 48:  
 War and genocide. That's what this young man titles it.
 
 [02:56:41] Art Bell:  
 Yes.
 
-[02:56:41] Caller 49:  
+[02:56:41] Caller 48:  
 Ask any schoolboy, and he'll tell you: when Adolf Hitler invaded Poland, that was an act of war. When Joseph Stalin invaded Poland, that wasn't an act of war. Then when Stalin invaded Finland, and the Finns had the audacity to resist, Great Britain, at the urging of Franklin Delano Roosevelt, demonstrated its revulsion at this negative aggression by declaring war on Finland. When North Korea invaded South Korea, the South Koreans thought it was an act of war. It turns out that it wasn't.
 
 [02:57:13] Art Bell:  
@@ -3072,43 +3090,43 @@ And then this, dear Art. I have one thing. It's from a law student, Tony. Dear A
 
 West of the Rockies, you're on the air. Hi.
 
-[02:59:41] Caller 50:  
+[02:59:41] Caller 49:  
 Hello, Art.
 
 [02:59:42] Art Bell:  
 Yes.
 
-[02:59:43] Caller 50:  
+[02:59:43] Caller 49:  
 I like your show very much. I happen to be a liberal, or so-called, and I think sometimes when you say that you're popular because you're expressing this conservative idea across America, is not exactly true. I think.
 
 [02:59:57] Art Bell:  
 No, that isn't why I think that I'm popular. I have never said- you've never heard me say that. I, if, if there's popularity to this program, sir, I think it's because it's an open forum for ideas. And and under underline the open part, I let anybody within you know certain legal bounds. I let anybody on the air.
 
-[03:00:21] Caller 50:  
+[03:00:21] Caller 49:  
 Yeah, well, I think that that comes across that you're very reasonable and seemingly open to other people's concepts if they're reasonable. I don't think it's helpful for our country anymore to really label each other so much liberal Democrat. In fact, you know, you were at once for Perot, I still voted for Perot, even though on a lot of other issues I call myself a liberal.
 
 [03:00:52] Art Bell:  
 I voted for Perot.
 
-[03:00:54] Caller 50:  
+[03:00:54] Caller 49:  
 Okay.
 
 [03:00:55] Art Bell:  
 You didn't know that, did you?
 
-[03:00:57] Caller 50:  
+[03:00:57] Caller 49:  
 Well, I respect you even more.
 
 [03:01:01] Art Bell:  
 I wasn't trying to earn that by the statement. I was simply telling you the truth. I voted for Perot.
 
-[03:01:06] Caller 50:  
+[03:01:06] Caller 49:  
 Okay.
 
 [03:01:07] Art Bell:  
 I am generally a conservative person. I walk in lockstep with nobody, no party, no anything. I just I take everything as it comes on.
 
-[03:01:19] Caller 50:  
+[03:01:19] Caller 49:  
 Yeah, I think that's what America has to do is is do deal more primarily with the issues, and if I could interject, maybe a different concept as far as renovating our political system, I would advocate participatory democracy rather than the old archaic representative democracy.
 
 [03:01:41] Art Bell:  
@@ -3118,85 +3136,85 @@ The very idea of America is that we have a structure that allows us to change fr
 
 West of the Rockies, you're on the air.
 
-[03:03:01] Caller 51 (John):  
+[03:03:01] Caller 50 (John):  
 Good morning, Art.
 
 [03:03:01] Art Bell:  
 Hello.
 
-[03:03:02] Caller 51 (John):  
+[03:03:02] Caller 50 (John):  
 Hi, my name is John. I'm a first-time caller.
 
 [03:03:04] Art Bell:  
 Hi, John.
 
-[03:03:05] Caller 51 (John):  
+[03:03:05] Caller 50 (John):  
 I'm calling from Honolulu, 830 KHVH.
 
 [03:03:07] Art Bell:  
 Oh, that's a big one over there.
 
-[03:03:09] Caller 51 (John):  
+[03:03:09] Caller 50 (John):  
 Yeah.
 
 [03:03:09] Art Bell:  
 Yes, sir.
 
-[03:03:10] Caller 51 (John):  
+[03:03:10] Caller 50 (John):  
 I wanted to call about. I just wanted to reaffirm what you were saying this morning, and that is, I was in the Navy for four years, and I was stationed on a ship, and as such, I was I had the opportunity to travel extensively.
 
 [03:03:23] Art Bell:  
 Oh, yes.
 
-[03:03:23] Caller 51 (John):  
+[03:03:23] Caller 50 (John):  
 Especially over in Asia and in Africa, and I can tell you that we Americans enjoy the highest standard of living that any per capita, that is, that any peoples of the world have ever enjoyed.
 
 [03:03:42] Art Bell:  
 That is true.
 
-[03:03:43] Caller 51 (John):  
+[03:03:43] Caller 50 (John):  
 And it, it saddens me completely to think that there are people out there who want to disband what we have going for us. I mean, America is by far the single greatest conception that mankind has made.
 
 [03:03:58] Art Bell:  
 I agree.
 
-[03:03:59] Caller 51 (John):  
+[03:03:59] Caller 50 (John):  
 And that is because it allows us personal, religious, financial freedoms that we can attain through ourselves and not through government shoving something down our throats, or even a dictatorship under the guise of religion.
 
 [03:04:16] Art Bell:  
 I agree completely,
 
-[03:04:18] Caller 51 (John):  
+[03:04:18] Caller 50 (John):  
 And it just saddens me that there are people out there that want to wreck this whole standard that we have.
 
 [03:04:23] Art Bell:  
 Yeah, and they can probably do it too.
 
-[03:04:25] Caller 51 (John):  
+[03:04:25] Caller 50 (John):  
 They probably could.
 
 [03:04:26] Art Bell:  
 You know, this terrorism business is awful. I mean, unfortunately, and I don't like saying it, but it works. You know, terrorism works.
 
-[03:04:35] Caller 51 (John):  
+[03:04:35] Caller 50 (John):  
 And speaking of such, you know,
 
 [03:04:37] Art Bell:  
 It. I mean, it does its job. Not only does it terrorize the people, but it makes the government react in a way the government has no choice but to react in.
 
-[03:04:45] Caller 51 (John):  
+[03:04:45] Caller 50 (John):  
 Of course.
 
 [03:04:45] Art Bell:  
 And, yeah, and the rest is
 
-[03:04:47] Caller 51 (John):  
+[03:04:47] Caller 50 (John):  
 Of course.
 
 [03:04:47] Art Bell:  
 obvious.
 
-[03:04:48] Caller 51 (John):  
+[03:04:48] Caller 50 (John):  
 And you know, I was thinking about that too. What McBay done, and you know, it's a good thing. And I don't mean it in a morbid sense. But listen to my premise. It's a good thing that he didn't place that bomb outside that building at 12 o'clock at night. Because if he'd have done that, he wouldn't have killed all those people. I don't think that we would have had the same intensity. The FBI surely would have gone after him, but I think it would have sent a more cohesive message to these people that are on the fringe, saying that well, yeah, we can attack you whenever we want, see what we can do, but when there was personal lives, especially children, involved, I think us people in America all banded together and say, well, these people are so evil, let's get after them.
 
 [03:05:37] Art Bell:  
@@ -3204,73 +3222,73 @@ You make a very good point. Thank you, sir. He really does make a very good poin
 
 Now, had they sent the message at midnight, it might have been more of a- it might have received more sympathy. Let's put it that way from some segments of the American people. But that they did it at 9 o'clock and killed so many people, I think, is going to turn the American people against any claim they might have of injustice with regard to Waco or whatever in the hell they're going to use as an excuse for that murderous act.
 
-[03:06:41] Caller 52 (Brian):  
+[03:06:41] Caller 51 (Brian):  
 Good morning, Art.
 
 [03:06:42] Art Bell:  
 East of the Rockies, you're on the air.
 
-[03:06:44] Caller 52 (Brian):  
+[03:06:44] Caller 51 (Brian):  
 Sorry, I didn't hear your voice right away. This is Brian in Denver.
 
 [03:06:47] Art Bell:  
 Yes, Brian.
 
-[03:06:48] Caller 52 (Brian):  
+[03:06:48] Caller 51 (Brian):  
 You were talking earlier about, what are we going to do, and, and saying that it's going to get worse before it gets better.
 
 [03:06:57] Art Bell:  
 I think so.
 
-[03:06:58] Caller 52 (Brian):  
+[03:06:58] Caller 51 (Brian):  
 I'm not going to disagree with that, but I believe that the vast majority of the people in this country are not fringe. I think the vast majority of the-
 
 [03:07:10] Art Bell:  
 I agree.
 
-[03:07:11] Caller 52 (Brian):  
+[03:07:11] Caller 51 (Brian):  
 People in this country-
 
 [03:07:12] Art Bell:  
 I agree.
 
-[03:07:12] Caller 52 (Brian):  
+[03:07:12] Caller 51 (Brian):  
 Regardless of which side of the fence you're on.
 
 [03:07:14] Art Bell:  
 I'm going to be an attorney. I stipulate the point. You're absolutely correct. The vast majority are not on the fringe.
 
-[03:07:20] Caller 52 (Brian):  
+[03:07:20] Caller 51 (Brian):  
 And I say that the vast majority also do not participate in the system that's crumbling.
 
 [03:07:28] Art Bell:  
 That's true.
 
-[03:07:28] Caller 52 (Brian):  
+[03:07:28] Caller 51 (Brian):  
 I think that the only thing that this vast majority of people see - we're like a sleeping giant - and I think a very small portion was all it took to throw out a lot of people in Congress a couple of years ago or last year, and it was just a very small percentage of the voting public did that.
 
 [03:07:47] Art Bell:  
 Yeah, but the thing that scares me and that bothers me is it would take indeed a very tiny percentage of the people. What are we? 260 million people in America now, right?
 
-[03:07:59] Caller 52 (Brian):  
+[03:07:59] Caller 51 (Brian):  
 Correct.
 
 [03:08:00] Art Bell:  
 If just one-tenth, one-tenth of 1% of that number felt the government was behind the bombing, the government is behind all these evil deeds to create chaos so that they might take over and enslave us, or whatever it is, you know, they think they've- the motive is, and they're ready to pick up guns and start shooting. I'm sorry, sir, but look at the history of revolutions and civil wars, and look how many people it took to get it started.
 
-[03:08:36] Caller 52 (Brian):  
+[03:08:36] Caller 51 (Brian):  
 Well, I think that part of the reason that so many people are in militias at the point that you're talking about in the first place, and excuse my partisanship, but it's the bozo we have in the White House, and I believe that it's true because the policies or the lack of policies and the lack of direction of this administration displays weakness, and it's not just to our foreign neighbors; it's to the people inside as well.
 
 [03:09:06] Art Bell:  
 Oh, you're dead right. So weak, it's pathetic. The change on the policy about the Cubans - that was actually enough to make me want to throw up earlier today.
 
-[03:09:15] Caller 52 (Brian):  
+[03:09:15] Caller 51 (Brian):  
 Absolutely. Absolutely.
 
 [03:09:17] Art Bell:  
 And now the appointment of the man as assistant FBI head, who arguably is not going to be favorably disposed toward militias at all, because of Ruby Ridge, because of Waco, because of the current bombing investigation, is sending the wrong- exact- a very dangerous message out to these militia groups who are just about ready for trouble anyway?
 
-[03:09:46] Caller 52 (Brian):  
+[03:09:46] Caller 51 (Brian):  
 God, I think that that message of weakness. Sometimes people think that it only gets sent to other nations, but you know, it's eventually people inside the country start to notice.
 
 [03:10:00] Art Bell:  
@@ -3278,49 +3296,49 @@ Yeah, see, we're starting to become a nation within a nation. You know, a nation
 
 First-time caller line, you're on the air.
 
-[03:10:18] Caller 53:  
+[03:10:18] Caller 52:  
 Yes, sir. Two quick questions.
 
 [03:10:20] Art Bell:  
 All right.
 
-[03:10:20] Caller 53:  
+[03:10:20] Caller 52:  
 What is the piano solo that you played at the beginning? And then, second, what is that new album by Cusco that you like so much?
 
 [03:10:28] Art Bell:  
 It's called Apurimac II,
 
-[03:10:32] Caller 53:  
+[03:10:32] Caller 52:  
 Which is the Cusco.
 
 [03:10:33] Art Bell:  
 Ah, yes, sir. It's a Cusco, and the name of the album is a Apurimac II.
 
-[03:10:39] Caller 53:  
+[03:10:39] Caller 52:  
 Aha.
 
 [03:10:40] Art Bell:  
 Now,
 
-[03:10:40] Caller 53:  
+[03:10:40] Caller 52:  
 Piano solo.
 
 [03:10:42] Art Bell:  
 Well, I have so many. Ah, or if you mean the one that I just played, coming out-
 
-[03:10:46] Caller 53:  
+[03:10:46] Caller 52:  
 That was played.
 
 [03:10:47] Art Bell:  
 It's called Little Ballerina Blue.
 
-[03:10:51] Caller 53:  
+[03:10:51] Caller 52:  
 Ah, by who?
 
 [03:10:52] Art Bell:  
 Ah, George Fischoff.
 
-[03:10:55] Caller 53:  
+[03:10:55] Caller 52:  
 Great. Thank you so much. That's all.
 
 [03:10:57] Art Bell:  
@@ -3328,43 +3346,43 @@ Right. Okay. Good luck in finding it.
 
 On the wildcard line, you're on the air.
 
-[03:11:04] Caller 54 (Greg):  
+[03:11:04] Caller 53 (Greg):  
 Oh, hi, Art. This is Greg in Phoenix.
 
 [03:11:05] Art Bell:  
 Hi, Greg.
 
-[03:11:06] Caller 54 (Greg):  
+[03:11:06] Caller 53 (Greg):  
 Hi. Say, yeah, I'm glad to- when you say, you know, work within the system, but I think one of the largest contributors to all this discontent, and that eggs these people like McVeigh on, is to keep telling them that their Second Amendment rights are being infringed, when really there's no evidence of that, and it should be taken to court. To just keep saying that continually and continually, like the NRA, the guys, that's just egging these people on, and it makes them mad at the government.
 
 [03:11:34] Art Bell:  
 Would you- would you not want, sir? Sir, would you not want guardians of our Second Amendment rights? Would you not want guardians of our First Amendment rights?
 
-[03:11:44] Caller 54 (Greg):  
+[03:11:44] Caller 53 (Greg):  
 Well,
 
 [03:11:45] Art Bell:  
 Of our Fourth Amendment rights? If we remove the guardians, then one thing's for sure: at whatever pace they're presently eroding, that will speed up.
 
-[03:11:55] Caller 54 (Greg):  
+[03:11:55] Caller 53 (Greg):  
 Yeah, the courts are the guardians. The courts are the guardians, and like, like, in the- when the Brady law was challenged on the Tenth Amendment, the courts made decisions there, and it can be done. It's done all the time on a lot of laws.
 
 [03:12:08] Art Bell:  
 Brady is still the law of the land, sir.
 
-[03:12:10] Caller 54 (Greg):  
+[03:12:10] Caller 53 (Greg):  
 Well, but but Mack over here won a-
 
 [03:12:13] Art Bell:  
 I know. I know. I know he did. But but the way they got around that was they said, well, then fine, it does not apply in that particular county. That did not change the national fact of Brady.
 
-[03:12:27] Caller 54 (Greg):  
+[03:12:27] Caller 53 (Greg):  
 Did I'd rather have the courts deciding these issues rather than people with guns? That's, that's-
 
 [03:12:31] Art Bell:  
 You're damn right. Oh, you're damn right.
 
-[03:12:33] Caller 54 (Greg):  
+[03:12:33] Caller 53 (Greg):  
 That's completely irresponsible to keep egging these people on. You know, saying their Second Amendment rights are being infringed when they got to go to the courts.
 
 [03:12:40] Art Bell:  
@@ -3376,55 +3394,55 @@ Even the ACLU. They've done a lot of things that are just fine. They protect peo
 
 West of the Rockies, you're on the air. Hello.
 
-[03:14:22] Caller 55:  
+[03:14:22] Caller 54:  
 Hello.
 
 [03:14:23] Art Bell:  
 Yes, sir.
 
-[03:14:24] Caller 55:  
+[03:14:24] Caller 54:  
 Art?
 
 [03:14:24] Art Bell:  
 Yes.
 
-[03:14:27] Caller 55:  
+[03:14:27] Caller 54:  
 Two things. Alabama should be the new venue for the bombers trial. Why Alabama? They just reinstated, as of today, chain gangs.
 
 [03:14:41] Art Bell:  
 Really?
 
-[03:14:42] Caller 55:  
+[03:14:42] Caller 54:  
 Yes. And the second thing is, the NRA has not, for a long time, been the National Rifle Association. Is the National Revolutionary Army.
 
 [03:14:56] Art Bell:  
 No, it's not.
 
-[03:14:57] Caller 55:  
+[03:14:57] Caller 54:  
 Of course, it is.
 
 [03:14:58] Art Bell:  
 No, it isn't.
 
-[03:14:59] Caller 55:  
+[03:14:59] Caller 54:  
 Why isn't it?
 
 [03:15:01] Art Bell:  
 Because they don't call for armed revolution, do they?
 
-[03:15:06] Caller 55:  
+[03:15:06] Caller 54:  
 Well,
 
 [03:15:07] Art Bell:  
 Do they, sir? Sir.
 
-[03:15:08] Caller 55:  
+[03:15:08] Caller 54:  
 They're armed to the teeth, and they're ready for it.
 
 [03:15:09] Art Bell:  
 Oh, oh, sir.
 
-[03:15:11] Caller 55:  
+[03:15:11] Caller 54:  
 Who do you think's going to support the militia?
 
 [03:15:14] Art Bell:  
@@ -3432,49 +3450,49 @@ Goodbye. You know, for you to try to paint the NRA as a organization calling for
 
 West of the Rockies, you're on the air.
 
-[03:15:45] Caller 56 (Tony):  
+[03:15:45] Caller 55 (Tony):  
 Hi, Art. This is Tony, the law student.
 
 [03:15:47] Art Bell:  
 Hello.
 
-[03:15:48] Caller 56 (Tony):  
+[03:15:48] Caller 55 (Tony):  
 I hope I'm not disqualified by my earlier facts from speaking on your program.
 
 [03:15:52] Art Bell:  
 No, of course not.
 
-[03:15:53] Caller 56 (Tony):  
+[03:15:53] Caller 55 (Tony):  
 All right. Well, there was a typo in it, but anyway, Article Six of the Constitution provides a mechanism by which we can change the entire thing. We can rewrite the entire Constitution, and we can do that by calling conventions in three-fourths of the states.
 
 [03:16:08] Art Bell:  
 I'm very well aware of that, sir. But you also ought to be aware of the great danger of doing such a thing. It could have the same end result, roughly, as a full armed revolution might have.
 
-[03:16:20] Caller 56 (Tony):  
+[03:16:20] Caller 55 (Tony):  
 It certainly would be a terrifying thing, I think also.
 
 [03:16:23] Art Bell:  
 Yes.
 
-[03:16:23] Caller 56 (Tony):  
+[03:16:23] Caller 55 (Tony):  
 But I would prefer it over armed insurrection. And if any of those persons who use the Revolutionary War as some sort of an example, they need go back to history and reread their American history because that was a war of independence against a foreign power that was not-
 
 [03:16:36] Art Bell:  
 Yes, you make a very compelling argument. In other words, it's a much better final resort, dangerous as it might be, than would be dealing with an armed rebellion that would divide this nation down the middle and doom it.
 
-[03:16:51] Caller 56 (Tony):  
+[03:16:51] Caller 55 (Tony):  
 Precisely. I mean, I would not- I think the one we have now is an extremely intricate and finely tuned document. In fact, I'm just completing my constitutional law course this year, and I am so impressed by the system of checks and balances. I mean, there are no other governments basically in the world that have that system, and basically it's what protects us from tyranny.
 
 [03:17:12] Art Bell:  
 Well, look. If there are two freight trains headed down the same track at each other, doing 90 miles an hour, and they're about a fourth of a mile apart, how do you stop it?
 
-[03:17:23] Caller 56 (Tony):  
+[03:17:23] Caller 55 (Tony):  
 Well, I would just ask people not to resort to violence and remember that democracy cannot be done with guns blazing.
 
 [03:17:30] Art Bell:  
 I appreciate your call.
 
-[03:17:32] Caller 56 (Tony):  
+[03:17:32] Caller 55 (Tony):  
 Thank you.
 
 [03:17:32] Art Bell:  
