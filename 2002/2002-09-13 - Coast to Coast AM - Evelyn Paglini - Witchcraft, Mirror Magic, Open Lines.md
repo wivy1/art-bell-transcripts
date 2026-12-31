@@ -1529,7 +1529,7 @@ That's why I said you were sure.
 But I don't know why.
 
 [01:55:29] Evelyn Paglini:  
-It's that knowing. It is that intuition.
+It was that knowing. It is that intuition.
 
 [01:55:33] Art Bell:  
 Yeah, it's a knowing. It's a knowing, but I don't know why I know.
