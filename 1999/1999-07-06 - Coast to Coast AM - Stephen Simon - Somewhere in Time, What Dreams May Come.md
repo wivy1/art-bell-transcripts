@@ -1663,13 +1663,13 @@ Yeah, there isn't much left, and we really are kind of looking at all of these b
 You of course saw Defending Your Life.
 
 [02:17:32] Stephen Simon:  
-Yes, and I wanted to comment on that. When I said nothing had ever been made in actually realized afterlife settings, I think Albert Brooks would be the first one to admit that what he did in Defending Your Life, which I found to be hysterical, I loved Defending Your Life.
+Yes, and I wanted to comment on that. When I said nothing had ever been made in actually realized afterlife settings, I think Albert Brooks would be the first one to admit that what he did in Defending Your Life, which I found to be hysterical, I loved Defending Your Life,
 
 [02:17:48] Art Bell:  
 Certainly.
 
 [02:17:49] Stephen Simon:  
-Was not meant to really be the afterlife. I mean that was comedy. It was done in a very simple sense, and it was to be able to tell the story.
+was not meant to really be the afterlife. I mean that was comedy. It was done in a very simple sense, and it was to be able to tell the story.
 
 [02:17:57] Art Bell:  
 Yes, but it still had, it still really had the basic theme of a person judging themselves.
