@@ -808,7 +808,7 @@ So far, actually, the only pattern is that a lot of cases are coming from the Ea
 Yeah.
 
 [00:56:40] Colm A. Kelleher:  
-Then we've got the hotspots in Utah, New Mexico, and Nevada because that's where we actually spend a lot of time additionally. But then on the East Coast, there's a surprising amount of calls that we get, and we're not sure why that is because we would be better known on the West Coast than we are on.
+Then we've got the hotspots in Utah, New Mexico, and Nevada because that's where we actually spend a lot of time additionally. But then on the East Coast, there's a surprising amount of calls that we get, and we're not sure why that is because we would be better known on the West Coast than we are on the East Coast.
 
 [00:56:58] Art Bell:  
 You would think so, wouldn't you? Has the amount of investigative work overwhelmed NIDS? I know the resources are many, but that's a lot of investigating.
@@ -1124,19 +1124,25 @@ Well, that's exactly what we what our initial take was. Now, the three cameras t
 Sure.
 
 [01:28:26] Colm A. Kelleher:  
-All of the duct tape was gone. In other words, half a roll of duct tape was gone and has never been found. Plastic brackets that were anchoring the wiring to the telephone pole were also ripped out and gone.
+All of the duct tape was gone. In other words, half a roll of duct tape was gone and has never been found. Plastic brackets that were anchoring the wiring to the telephone pole were also ripped out and gone. So-
 
 [01:28:37] Art Bell:  
-This is impossible.
+Oh, this is impossible. So-
 
 [01:28:38] Colm A. Kelleher:  
-All of this happened in on video camera, so to speak,
+All of this happened in-
 
-[01:28:42] Art Bell:  
+[01:28:41] Art Bell:  
 Plain view.
 
+[01:28:41] Colm A. Kelleher:  
+On video camera, so to speak.
+
+[01:28:42] Art Bell:  
+Yeah, plain view.
+
 [01:28:43] Colm A. Kelleher:  
-In plain view.
+In plain view. And-
 
 [01:28:44] Art Bell:  
 So, what did you all conclude?
@@ -1422,7 +1428,7 @@ I did, sir. I'm a 55-year-old retired TVA worker.
 Oh, TVA worker.
 
 [02:16:12] Caller 2:  
-Yes, sir. I was with them for about 21 years.
+Yes, sir. I've been with- I was with them for about 21 years.
 
 [02:16:17] Art Bell:  
 Okay, maybe-
@@ -2458,10 +2464,16 @@ Yeah, yeah, I understand that.
 And so, more than your neck could be on the line.
 
 [02:55:09] Caller 12 (Montana John):  
-Well, that's why I've got other team teammates that are going out there. I'm just expendable teammates. I'd hate exactly.
+Well, that's why I've got other teammates that are going out there. I'm just-
+
+[02:55:15] Art Bell:  
+Expendable teammates. I'd hate-
+
+[02:55:17] Caller 12 (Montana John):  
+Exactly. Exactly.
 
 [02:55:17] Art Bell:  
-I've got it all right. So, are you looking for volunteers or something, or what?
+I've got it. All right. So, are you looking for volunteers or something, or what?
 
 [02:55:21] Caller 12 (Montana John):  
 No, no, I have basically the team. I'm just waiting to talk with them.

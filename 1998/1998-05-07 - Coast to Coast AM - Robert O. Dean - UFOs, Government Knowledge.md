@@ -416,10 +416,10 @@ Well, she's Canadian, you know.
 I know.
 
 [00:35:30] Caller 4 (Steve):  
-Somewhere out in one of the western provinces, I believe. Listen, I sent you some contact information on Dr. Stephen LaBerge. Oh, several weeks ago now, probably three weeks ago. I believe,
+Somewhere out in one of the western provinces, I believe. Listen, I sent you some contact information on Dr. Stephen LaBerge. Oh, several weeks ago now, probably three weeks ago.
 
 [00:35:42] Art Bell:  
-Yes, I believe I have it in my stack.
+I believe, yes, I believe I have it in my stack.
 
 [00:35:44] Caller 4 (Steve):  
 Great.
@@ -428,7 +428,19 @@ Great.
 Okay.
 
 [00:35:46] Caller 4 (Steve):  
-Okay. The explosion, 12 billion years out into space. Yes, we were talking about that earlier. Well, you had Dr. Tom Van Flandern on last week, and he talked about some of the other cosmologies, other than the Big Bang theory.
+Okay. The explosion, 12 billion years out into space.
+
+[00:35:51] Art Bell:  
+Yes.
+
+[00:35:52] Caller 4 (Steve):  
+You were talking about that earlier. Well,
+
+[00:35:53] Art Bell:  
+Correct.
+
+[00:35:54] Caller 4 (Steve):  
+You had Dr. Tom Van Flandern on last week, and he talked about some of the other cosmologies, other than the Big Bang theory.
 
 [00:36:02] Art Bell:  
 Well, this is going to throw everything they thought they knew into the "we're not so sure about everything anymore" category. That's from Michio Kaku earlier today.
@@ -1457,10 +1469,10 @@ In America, generally, you are allowed to say anything you want to say, but then
 Well, it's like Phil Corso refusing to send his book off and have the Defense Department approve it. He got away with that that book because he didn't follow the regulations.
 
 [01:26:51] Art Bell:  
-Well, obvious questions. A couple of them would be, if this crash occurred, the one you're talking about, yeah,
+Well, obvious questions. A couple of them would be, if this crash occurred, the one you're talking about,
 
-[01:26:58] Robert O. Dean:  
-Near Timmendorfer
+[01:26:57] Robert O. Dean:  
+Yeah, near Timmendorfer.
 
 [01:26:58] Art Bell:  
 Where is the craft? Where are what you referred to as the little guys? Where are the bodies? What did they conclude on the basis of the autopsies? I take it you got to read a not only see the film or see photographs, but read a conclusion. What did they conclude?
@@ -2651,7 +2663,13 @@ What an incredible program this morning, and I mean that. What an incredible pro
 Thank you, Art.
 
 [02:48:37] Art Bell:  
-Call you Bob. Bob, I've got a fax here that is begging me to ask you something. It says, Art from Hawaii. Bob Dean is the quintessential UFO expert. Please ask him to relate the Bill Holden story. It is the most credible I've ever heard. And he notes that you made an appearance, I guess, on the Big Island conference, and he thought it was great. And what is the Bill Holden story?
+Call you Bob. Bob, I've got a fax here that is begging me to ask you something.
+
+[02:48:44] Robert O. Dean:  
+Mm-hmm.
+
+[02:48:45] Art Bell:  
+It says, Art from Hawaii. Bob Dean is the quintessential UFO expert. Please ask him to relate the Bill Holden story. It is the most credible I've ever heard. And he notes that you made an appearance, I guess, on the Big Island conference, and he thought it was great. And what is the Bill Holden story?
 
 [02:49:06] Robert O. Dean:  
 Well, Bill is a retired Air Force man, Art. He was chief of the stewards group on Air Force One when Jack Kennedy was in office.
@@ -2765,13 +2783,19 @@ Before we continue, may I ask you a question? Obviously, you've been listening t
 Yes.
 
 [02:54:19] Art Bell:  
-We spent about 20 minutes last half hour with a young man who told an incredible story.
+We spent about 20 minutes last half hour
+
+[02:54:23] Caller 11 (Bill):  
+Mm-hmm.
+
+[02:54:24] Art Bell:  
+With a young man who told an incredible story.
 
 [02:54:26] Caller 11 (Bill):  
-And
+Mm-hmm.
 
 [02:54:27] Art Bell:  
-I'm not Navy, so I wouldn't know whether what he was saying sounded right or wrong.
+And I'm not Navy, so I wouldn't know whether what he was saying sounded right or wrong.
 
 [02:54:33] Caller 11 (Bill):  
 Mm-hmm.
@@ -2795,13 +2819,7 @@ Well, we all do, but
 But it's totally feasible, I guess.
 
 [02:54:51] Art Bell:  
-In terms of
-
-[02:54:53] Caller 11 (Bill):  
-Yeah,
-
-[02:54:53] Art Bell:  
-Procedure and what he had to say, that sounded on the mark.
+In terms of, yeah, procedure and what he had to say, that sounded on the mark?
 
 [02:54:58] Caller 11 (Bill):  
 It sounded pretty good. The only problem I had was everything sounded good except for his CIC consoles. If he was a OS like he said, he wouldn't be up in actual CIC. He'd be down in a sonar area, which is right behind CIC. I used to be on a Spru-can, and well, it was kind of different.

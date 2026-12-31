@@ -2162,7 +2162,7 @@ I don't think they have an understanding of what's happened to them. They might 
 Boy, that's disturbing. It's just disturbing. What percentage of children do you record? Do you think?
 
 [01:54:40] Brendan Cook:  
-Oh, I think actually it could be over half.
+Oh, God. I think actually it could be over half.
 
 [01:54:47] Art Bell:  
 God, that's a lot, over half. That's really a lot.
@@ -3158,13 +3158,7 @@ But I wonder if that's true of ghosts as well. I mean, that just implies a whole
 No, we don't. We can give theories on it as to why, but there are times when one person will have it louder on their recorder than the rest.
 
 [02:48:49] Art Bell:  
-Got you. Okay. Wildcard line, you're on the air with GIS.
-
-[02:48:52] Caller 6 (Alan):  
-Hello.
-
-[02:48:54] Art Bell:  
-Hello.
+Got you. Okay. Wildcard line, you're on the air with GIS. Hello. Hello?
 
 [02:48:54] Caller 6 (Alan):  
 Okay. How are you?

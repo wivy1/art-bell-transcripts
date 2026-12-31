@@ -79,7 +79,13 @@ We were booked for October 29th.
 Oh, way out to the 29th.
 
 [00:14:25] Ronnie Rennae Foster:  
-Way out to the 29th, and their producer had called to see if we could do two hours instead of one because the last four years they gave us one hour, and now they were going to increase us to two hours, and we were pretty happy about that.
+Way out to the 29th, and their producer had called to see if we could do two hours instead of one because the last four years they gave us one hour, and now they were going to-
+
+[00:14:38] Art Bell:  
+One hour only.
+
+[00:14:39] Ronnie Rennae Foster:  
+Yep. They were going to increase us to two hours, and we were pretty happy about that.
 
 [00:14:44] Art Bell:  
 Well, good.
@@ -859,8 +865,11 @@ And everybody smelled this rotten egg smell, and he's cursing, and he's spitting
 [01:15:42] Laura Lee Mistycah:  
 And I'm thinking now, what do I do with him?
 
+[01:15:45] Art Bell:  
+Yeah.
+
 [01:15:45] Ronnie Rennae Foster:  
-You see, when we cross most ghosts, we don't make them go anywhere. It is-it's not something we force them to do. And so, what we found, if we can find something that they loved and bring them down the portal, because we create a portal to the other side, if we bring them back through the portal, it might help that ghost go. Well, nothing was working with that ghost.
+Because, you see, when we cross most ghosts, we don't make them go anywhere. It is-it's not something we force them to do. And so, what we found, if we can find something that they loved and bring them down the portal, because we create a portal to the other side, if we bring them back through the portal, it might help that ghost go. Well, nothing was working with that ghost.
 
 [01:16:15] Laura Lee Mistycah:  
 Because he was an atheist.
@@ -1172,7 +1181,13 @@ Okay, and they were at these hauntings were pretty obvious if the children were 
 Yes, they all started having. They all knew that something was wrong with the house, and there was a place in the basement that we called the skeleton closet, and it was creepy. It was like a fruit room, but there was an entity in there, and just really weird things would happen. The clothes in the laundry room would come out as if somebody had wrapped a string around them, and then they're all knotted together and really staticky and just some very, very strange things. We would hear things, we would see things. So I didn't know anything about anything. And so what I started doing is putting psychic auto reverse tape players in all of the rooms, in all of the closets. And every once in a while, I would tune into it, and some of them would be taken out, and I would keep redoing it. And pretty soon, everything started to change. Now this story is in the book, and so I'd like people to read that because it's it helps you understand that you can do something about your own house, and it tells how I did that. And we had a toilet that would flush every night at 10 o'clock, and we called it our potty geist.
 
 [01:40:51] Art Bell:  
-Potty geist, Laura. Are children more sensitive to? It's my feeling they are to these sorts of things. I think it's the sensitivity they get when they're just months old, frankly, and then they grow out of it, sort of.
+Potty geist, Laura. Are children more sensitive to? It's my feeling they are to these sorts of things. I think it's the sensitivity they get when they're just months old, frankly.
+
+[01:41:07] Laura Lee Mistycah:  
+I-
+
+[01:41:08] Art Bell:  
+And then they grow out of it, sort of.
 
 [01:41:10] Laura Lee Mistycah:  
 It's not that they grow out of it; it's that they're they have it beaten out of it. Oh, you didn't see that. Oh, they're your imaginary friends, you know. Yeah, right. Imaginary friends, and
@@ -2608,7 +2623,19 @@ Correct.
 You're talking like being able to move the wind and like hot and cold stuff make people feel hot and cold and things like that. Is that what you're talking about?
 
 [03:06:06] Laura Lee Mistycah:  
-They can. Did you ever see the X-Men movies? They indigos can do. Yeah, they can do all that stuff. It depends on what their specialty is and what their contracts are here and that and to depend on what kind of things that they can do the best.
+They can. Did you ever see the X-Men movies? They-
+
+[03:06:10] Caller 17 (Bert):  
+Yeah, I've seen them all.
+
+[03:06:11] Laura Lee Mistycah:  
+Indigos can do- Yeah, they can do all that stuff.
+
+[03:06:14] Caller 17 (Bert):  
+Yeah.
+
+[03:06:14] Laura Lee Mistycah:  
+It depends on what their specialty is and what their contracts are here and that and to depend on what kind of things that they can do the best.
 
 [03:06:25] Caller 17 (Bert):  
 Okay, so like floating and all that kind of stuff.
@@ -2805,8 +2832,11 @@ It's their spirit, or it's the spirits of them. But they're coming to tell you t
 [03:16:21] Caller 21 (Sarah):  
 Oh, okay, that never occurred to me at all, and I'm right here, right near the volcano over here, and I didn't know if that electromagnetic field just pulls in a lot more stuff or not.
 
-[03:16:39] Art Bell:  
+[03:16:38] Laura Lee Mistycah:  
 Yeah, it could.
+
+[03:16:39] Art Bell:  
+There's a good question.
 
 [03:16:40] Laura Lee Mistycah:  
 I would also maybe do a little activism and see if they go away. If you start, like Ronnie said, they want need help. So perhaps if you, in your spare time, you can, you know, sign petitions or whatever to help these manta rays. And I think you're going to get really connected to them, like Ronnie is with the whales and the dolphins. I think you have a real connection to that those life forms and to their energy, and so I would just pursue that because obviously they're coming to connect with you, and I'm sure that you're going to find a good synergistic, symbiotic relationship with them.

@@ -131,19 +131,37 @@ I'm sorry. I apologize.
 That's all right.
 
 [00:11:20] The Amazing Kreskin:  
-I said it in March, but I'm glad you're tracking me after a show. Sometimes I get a little bit disoriented. But it'll be in May or June, and as I said in March. But when Regis and some of the shows started discussing it three weeks ago, I thought I have to follow through further what I promised. I said last March that when I came back to the states, I would further formalize what I my position. And I went on the Fox News Network. I've known Roger Ailes, who's the head of Fox, for many years since he, you know, was with Mike Douglas, and then when he went to Nixon, worked for Nixon, and then he worked for Reagan and then became Bush's campaign manager. The first, the first election. The second was a disaster for Bush. Roger left and said he had had it with politics. He went back to head a network. I went to them two weeks ago Monday morning and handed them a letter, in my own handwriting, that further said, as I promised, if I fail, that I would turn over $50,000 to them, to the news network staff, for them to distribute to whatever charities they see fit. The reason I made, Art, the reason I made is-
+I said it in March, but I'm glad you're tracking me after a show. Sometimes I get a little bit disoriented. But it'll be in May or June, and as I said in March. But when Regis and some of the shows started discussing it three weeks ago, I thought I have to follow through further what I promised. I said last March that when I came back to the states, I would further formalize what I my position. And I went on the Fox News Network. I've known Roger Ailes, who's the head of Fox, for many years since he, you know, was with Mike Douglas, and then when he went to Nixon, worked for Nixon, and then he worked for Reagan and then became Bush's campaign manager. The first, the first election. The second was a disaster for Bush. Roger left and said he had had it with politics. He went back to head a network. I went to them two weeks ago Monday morning and handed them a letter, in my own handwriting, that further said, as I promised, if I fail, that I would turn over $50,000 to them, to the news network staff, for them to distribute to whatever charities they see fit.
 
-[00:12:31] Art Bell:  
-I stop for a second.
+[00:12:27] Art Bell:  
+Hmm.
+
+[00:12:27] The Amazing Kreskin:  
+The reason I made, Art, the reason I made is, I-
+
+[00:12:30] Art Bell:  
+I- stop for a second.
 
 [00:12:32] The Amazing Kreskin:  
 I'm sorry.
 
 [00:12:33] Art Bell:  
-Let's go back to why you did this in the first place. I would be interested to know how this came to you.
+Let's go back to why you did this in the first place. I would be-
+
+[00:12:37] The Amazing Kreskin:  
+First of all-
+
+[00:12:37] Art Bell:  
+I would be interested to know-
 
 [00:12:38] The Amazing Kreskin:  
-First of all, I am not. I'm really not into. For many years, I just turned against the ideas of making predictions. There's a whole story about this,
+First of all-
+
+[00:12:39] Art Bell:  
+How this came to you.
+
+[00:12:39] The Amazing Kreskin:  
+I am not- I'm really not into. For many years, I just turned against the ideas of making predictions. There's a whole story about this,
 
 [00:12:48] Art Bell:  
 Right, but you just did so. You just did so. Let's get this out of the way. How did this come to you?
@@ -320,13 +338,10 @@ Oh, if you're correct on this, you're going to get credit beyond all reason. I m
 Can I say something? There's once before. This is the you know with things as serious as they are now, we got to we have to look. My hero in the last century was a man by the name of Winston Churchill, whom I never knew, but my God, the more you study him, I mean, the darkest days.
 
 [00:26:42] Art Bell:  
-An amazing man.
-
-[00:26:43] Art Bell:  
-Yes,
+An amazing man, yes.
 
 [00:26:43] The Amazing Kreskin:  
-Yes, he was. And you talk to people. If anyone ever walks near the state that that worked with him, you got to entice them in some way. It's incredible. In the darkest days,
+Yes, yes, he was. And you talk to people. If anyone ever walks near this state that that worked with him, you got to entice them in some way. It's incredible. In the darkest days,
 
 [00:26:54] Art Bell:  
 In some ways, Kreskin, it always happens in the darkest days for America when we need leadership the most, we seem to get it, and that's just the way it seems to work. I mean, somebody rises to the occasion.
@@ -1217,7 +1232,25 @@ All right. If you go into a country and you get this person out of jail and you 
 I am an expert in less lethal tactics. I don't kill unless I have to.
 
 [01:12:03] Art Bell:  
-Huh. But there are times about those. Sometimes when you do have to kill, and
+Uh-huh.
+
+[01:12:03] Gabriel:  
+Um-
+
+[01:12:04] Art Bell:  
+But I'm- we're-
+
+[01:12:05] Gabriel:  
+There are times-
+
+[01:12:05] Art Bell:  
+Talking right now about those occasions-
+
+[01:12:06] Gabriel:  
+If somebody's gonna-
+
+[01:12:07] Art Bell:  
+When you do have to kill, and-
 
 [01:12:08] Gabriel:  
 And then I have to kill.
@@ -1226,7 +1259,19 @@ And then I have to kill.
 Okay, so from their point of view, you're a hitman.
 
 [01:12:13] Gabriel:  
-A hitman gets paid money to kill somebody for that particular reason.
+A hitman-
+
+[01:12:13] Art Bell:  
+Yep.
+
+[01:12:13] Gabriel:  
+Gets paid money to kill somebody for-
+
+[01:12:15] Art Bell:  
+Yeah.
+
+[01:12:15] Gabriel:  
+That particular reason.
 
 [01:12:16] Art Bell:  
 Yeah.
@@ -2843,7 +2888,13 @@ Well, there's always sadly you're always going to leave somebody behind.
 And secondly, I was just sitting here thinking, you know, maybe what had happened to you happened to you to stop you from doing something in the future, maybe from something in the past, because maybe talking to someone like me over something that could be or would be, or you know, just
 
 [02:21:13] Gabriel:  
-You mean a potential- right, potential operation, something like that.
+You mean a potential-
+
+[02:21:14] Caller 2 (Paunch):  
+Right.
+
+[02:21:15] Gabriel:  
+Potential operation, something with that nature?
 
 [02:21:16] Caller 2 (Paunch):  
 Right, maybe you know something that you don't even know you know, but somebody knows that you know it.
@@ -3521,22 +3572,61 @@ Well, you can if you're a sniper trained.
 No, listen, you are.
 
 [02:47:28] Caller 7 (Derek):  
-Let's address the 10 mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand-yard shots. I'm cutting that by 60%. I'm trying to give you an opportunity. Why don't you actually trained in this discipline? Because I am.
+Let's address the 10 mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand-yard shots. I'm cutting that by 60%. I'm trying to give you an opportunity-
 
-[02:47:49] Gabriel:  
-Slow down, please.
+[02:47:45] Gabriel:  
+Why don't you-
 
-[02:47:50] Caller 7 (Derek):  
-Yes, I'll be more than happy to slow down.
+[02:47:45] Caller 7 (Derek):  
+To establish that you're-
+
+[02:47:46] Gabriel:  
+Okay.
+
+[02:47:46] Caller 7 (Derek):  
+Actually trained in this discipline, because I am.
+
+[02:47:48] Art Bell:  
+All right, slow down.
+
+[02:47:50] Gabriel:  
+Please.
+
+[02:47:51] Caller 7 (Derek):  
+Yes, I'll be more than happy to slow down, but-
 
 [02:47:52] Gabriel:  
-Not a problem. Okay, you can stop for one second.
+Not a problem.
+
+[02:47:53] Art Bell:  
+Okay.
+
+[02:47:53] Gabriel:  
+Now you can stop for one second.
 
 [02:47:54] Art Bell:  
-Right. All right. I'll stop him. Thank you. He didn't want to stop, so I'll stop.
+All right.
+
+[02:47:55] Gabriel:  
+All right?
+
+[02:47:55] Art Bell:  
+I'll stop him.
+
+[02:47:56] Gabriel:  
+Thank you.
+
+[02:47:56] Art Bell:  
+He didn't want to stop, so I'll stop him.
 
 [02:47:57] Gabriel:  
-No, he didn't have to. All right. In a nutshell, I am not the greatest sniper in the world. I don't claim to be. Once you zero out a scope, okay, you can shoot it. If you get around three rounds off, you can generally center yourself. Okay. My specialty is getting up real close behind somebody and cutting their throat, taking a knife in there.
+No, he didn't have to.
+
+[02:47:58] Art Bell:  
+Go ahead.
+
+[02:47:59] Gabriel:  
+All right. In a nutshell, I am not the greatest sniper in the world. I don't claim to be. Once you zero out a scope, okay, you can shoot it. If you get around three rounds off, you can generally center yourself. Okay. My specialty is getting up real close behind somebody and cutting their throat, taking a knife in there.
 
 [02:48:21] Art Bell:  
 Yeah, you made that very clear earlier.

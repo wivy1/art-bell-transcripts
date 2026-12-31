@@ -1973,7 +1973,19 @@ One of the Denver newspapers is wrong.
 Oh, okay.
 
 [02:19:34] Art Bell:  
-I'm still in my home. I'm in the very same place. I've always done it. Why would they think that I would do anything else? I mean, if you could work from your house, would you? Would you give that up?
+I'm still in my home. I'm in the very same place. I've always done it. Why would they think that I would do anything else?
+
+[02:19:42] Caller 12:  
+I don't know.
+
+[02:19:42] Art Bell:  
+I mean, if you could work from your house, would you-
+
+[02:19:45] Caller 12:  
+That's what-
+
+[02:19:45] Art Bell:  
+Would you give that up?
 
 [02:19:46] Caller 12:  
 No, that's what I was thinking. I think. Why is he going to his studio now after he has it so cushy there, walking in the next room when he's at work?

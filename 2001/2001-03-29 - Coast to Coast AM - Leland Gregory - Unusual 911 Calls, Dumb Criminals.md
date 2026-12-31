@@ -5606,13 +5606,19 @@ Yes.
 Prophets. I'm getting prophets coming on, doing predictions for the future, things they have seen through the power of their minds.
 
 [02:33:01] Caller 3 (Dale):  
-One of your other callers on 911. He's your antichrist caller. I thought so too.
+One of your other callers on 911. He's your antichrist caller.
+
+[02:33:05] Art Bell:  
+I thought so too.
+
+[02:33:05] Caller 3 (Dale):  
+That's the "I'm dying."
 
 [02:33:06] Art Bell:  
 That was dead on. That voice was dead on.
 
 [02:33:08] Caller 3 (Dale):  
-That's him, Art.
+That's him. That's him, Art.
 
 [02:33:09] Art Bell:  
 I know. I believe it too.

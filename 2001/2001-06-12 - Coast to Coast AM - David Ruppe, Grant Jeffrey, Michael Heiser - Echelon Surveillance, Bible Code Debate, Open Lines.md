@@ -47,28 +47,46 @@ So I'm presuming it could listen to something involving a call, an overseas call
 Right.
 
 [00:14:44] Art Bell:  
-That would be correct. And now, now, yeah, yeah. Now, of course, they'd only be able to hear half of that call because they're only allowed to listen to the British guy, so they couldn't hear me, right?
+That would be correct? And now, now-
+
+[00:14:46] David Ruppe:  
+Yeah, yeah.
+
+[00:14:46] Art Bell:  
+Now, of course, they'd only be able to hear half of that call because they're only allowed to listen to the British guy, so they couldn't hear me, right?
 
 [00:14:53] David Ruppe:  
-No, that's not correct. That's not correct.
+No, that's not correct.
 
-[00:14:56] Art Bell:  
-They couldn't?
+[00:14:55] Art Bell:  
+That's not correct? They could hear me?
 
 [00:14:56] David Ruppe:  
 Yeah. Well, what it does is it intercepts it. It intercepts the communication and international. Actually, it intercepts a lot of communications, and then they have these specific code words that search through these communications to find the ones that have you know words like bomb or terrorist or whatever the words that the government is looking for or any of the partner governments involved in the system.
 
 [00:15:19] Art Bell:  
-Now I have seen lists posted on the internet of these supposed code words that trip Echelon. Right. I presume you've seen them too.
+Now I have seen lists posted on the internet of these supposed code words that trip Echelon.
+
+[00:15:25] David Ruppe:  
+Right.
+
+[00:15:26] Art Bell:  
+I presume you've seen them too.
 
 [00:15:27] David Ruppe:  
 I may have read some, but you know it doesn't really matter. I mean, we can't know for sure really what they're searching for.
 
 [00:15:35] Art Bell:  
-I would think just use of the word Echelon alone would probably get you listened to. What do you think? Probably. Probably.
+I would think just use of the word Echelon alone would probably get you listened to. What do you think?
+
+[00:15:42] David Ruppe:  
+Probably. Probably. But-
+
+[00:15:43] Art Bell:  
+All right.
 
 [00:15:43] David Ruppe:  
-But okay, so they can intercept. So they can intercept. Let's say you're talking to someone in London, and you're mentioning Echelon and spy networks on the phone. They, it may pick it up, but then they have certain rules that they have to use. First of all, if they can identify that you're a U.S. citizen, then they can't use the document unless they get permission from the attorney general.
+Okay, so they can intercept. So they can intercept. Let's say you're talking to someone in London, and you're mentioning Echelon and spy networks on the phone. They, it may pick it up, but then they have certain rules that they have to use. First of all, if they can identify that you're a U.S. citizen, then they can't use the document unless they get permission from the attorney general.
 
 [00:16:08] Art Bell:  
 No, unless
@@ -302,13 +320,37 @@ Well, aren't haven't the British, for example, helped with Echelon? Didn't they 
 Right, right. We've got the Brits. Yeah, this is all based upon you know lots of reporting done by you know investigative journalists who've gone out and spoken to people. But basically, it comes down to five partner countries: the U.S., Canada, Britain, Australia, and New Zealand.
 
 [00:37:52] Art Bell:  
-Not the French,
+Not the French.
 
 [00:37:53] David Ruppe:  
-English speaking. Not no no no. French. In fact, it's suspected that the French have their own Frenchelon system.
+English speaking.
+
+[00:37:54] Art Bell:  
+Not the French.
+
+[00:37:54] David Ruppe:  
+No, no, no. In fact, it's suspected that the French have their own-
+
+[00:37:58] Art Bell:  
+Yes.
+
+[00:37:59] David Ruppe:  
+Frenchelon system, if you will.
 
 [00:38:00] Art Bell:  
-I would imagine. I would imagine so. Right. The French always go their own way. Right. All right. So then, if they're participating in this, do they participate in the raw data that issues forth from the system?
+I would imagine. I would imagine so.
+
+[00:38:01] David Ruppe:  
+Right.
+
+[00:38:02] Art Bell:  
+The French always go their own way.
+
+[00:38:03] David Ruppe:  
+Right.
+
+[00:38:04] Art Bell:  
+All right. So then, if they're participating in this, do they participate in the raw data that issues forth from the system?
 
 [00:38:14] David Ruppe:  
 Yeah. Yeah. Kind of in a funny way. Each country sort of develops its own words that it wants the computers to search for. And so, let's say there's a station in New Zealand, which supposedly there is. Then each of the five partner countries will feed will have their code words or their keywords fed into the computers and search all of the information that's brought in by that station. And then New Zealand will get its information. Australia will get what it's looking for. UK, US, like that.
@@ -707,10 +749,16 @@ It's obvious that if you only look for two or three names, or if you only found 
 Sure.
 
 [01:11:11] Grant Jeffrey:  
-But here we had a passage that begins in Isaiah 52 in the last couple of verses and goes for 15 sentences, a very small portion of the Bible, and in that specific passage that dealt with the Messiah. Right here, we find 41 names naming all these individuals and places connected with the event. There was 700 years in the future.
+But here we had a passage that begins in Isaiah 52 in the last couple of verses and goes for 15 sentences, a very small portion of the Bible, and in that specific passage that dealt with the Messiah. Right here, we find 41 names naming all these individuals and places connected with the event.
+
+[01:11:31] Art Bell:  
+My.
+
+[01:11:31] Grant Jeffrey:  
+There was 700 years in the future.
 
 [01:11:33] Art Bell:  
-My mind.
+My, my.
 
 [01:11:33] Grant Jeffrey:  
 I have challenged on the internet. I've challenged in my books for those who believe as researchers that this is accidental that it's not meaningful to find any other language, any other passage of literature to find 15 sentences within which they can find 41 names about any other historical event. No one's been able to do that. You can find things like the word "Somoza," the president of Nicaragua who was assassinated. You can find his name if you skip a large enough number of letters. And what you won't find, though, is what you find in the Bible codes, where you find a cluster with fairly low skip distances-say, less than 100. Many of them are less than 30 letters skipped, and a whole cluster of dozens all together, all about one event. That's what we have never seen anyone demonstrate. I think the best attempt that's been done is that a group of seven words, very short words about Hanukkah, was discovered in a random piece of literature outside the Bible.
@@ -860,10 +908,22 @@ Yes.
 This has nothing to do with the Dead Sea Scrolls. And Grant, just on the possibility that your Adobe might not work, I've posted what I'm going to be referring to in the next half hour. I posted it in picture images, so if you want to go up and look at that, I would use Internet Explorer. But you said 17 would make a great difference.
 
 [01:22:38] Grant Jeffrey:  
-No, I said that on the Internet, somebody had written that there were 17, and three of them were actually in a word light. Right. Right.
+No, I said that-
 
-[01:22:46] Michael Heiser:  
-In the next half hour, I'm going to show you 115 in 15 verses.
+[01:22:39] Michael Heiser:  
+Or 17, that's what you've heard of.
+
+[01:22:39] Grant Jeffrey:  
+On the Internet, somebody had written that there were 17, and-
+
+[01:22:43] Michael Heiser:  
+Right.
+
+[01:22:43] Grant Jeffrey:  
+Three of them were actually in a word light.
+
+[01:22:45] Michael Heiser:  
+Right. In the next half hour, I'm going to show you 115 in 15 verses.
 
 [01:22:50] Art Bell:  
 All right, hold it right there, gentlemen. Mike Heiser, author of The Bible Code Myth, along with Grant Jeffrey, one of the world's leading authorities on the Bible Code, here tonight. And I'd say that who's right here is really important, wouldn't you? I'm Art Bell, and this is Coast to Coast AM.
@@ -2011,10 +2071,16 @@ I mean, you know, you might get on the air, right?
 Right. That's why. Anyway, yeah. Anyway, it's not universally accepted, and a lot of Christian scholars and slash philosophers are against it, like Dr. Norman Geisler and Dr.
 
 [03:17:48] Art Bell:  
-I know, sir. Right. Thank you. I have no argument with that. I think both of my guests had no argument with that at all. It is not. We all know it's not universally accepted, and that was merely a debate over the Bible Code itself, which, again, I think everybody would acknowledge is not universally accepted, not by a long shot. So, sure, first-time caller, line, you're on the air.
+I know, sir. Right. Thank you. I have no argument with that. I think both of my guests had no argument with that at all. It is not. We all know it's not universally accepted, and that was merely a debate over the Bible Code itself, which, again, I think everybody would acknowledge is not universally accepted, not by a long shot. So, sure. First-time caller line, you're on the air. Hi.
 
 [03:18:14] Caller 2 (Dennis):  
-Hi, hi, Art. This is Dennis in Louisville, Kentucky. Hi, I sent you some emails to have you get Grant on a couple of weeks back when you were calling out for somebody who's a Bible Code expert.
+Hi, Art. This is Dennis in Louisville, Kentucky.
+
+[03:18:17] Art Bell:  
+Hi.
+
+[03:18:18] Caller 2 (Dennis):  
+I sent you some emails to have you get Grant on a couple of weeks back when you were calling out for somebody who's a Bible Code expert.
 
 [03:18:25] Art Bell:  
 Right. Well, there he was.
@@ -2035,10 +2101,10 @@ Well, then you heard me tell them that I would bring them on individually.
 Yeah, I heard that, and you know there was one thing that they were talking about. They kept on going back to the Dead Sea Scrolls.
 
 [03:18:50] Art Bell:  
-Yes, and
+Yes, uh-huh.
 
 [03:18:51] Caller 2 (Dennis):  
-I think Mike was sort of assuming that since that's the oldest text known, that that would be more original.
+And I think Mike was sort of assuming that since that's the oldest text known, that that would be more original.
 
 [03:19:01] Art Bell:  
 Yes.
@@ -2062,7 +2128,13 @@ Right, they've been copied and copied and copied. And what I'm saying is that's 
 What bothers me is that the whole Bible itself, if I heard correctly, was constructed by the divine inspiration of humans, about 40 of them at least. Right. True. And the only difference, what is the difference between now and then? I mean, as I told them, gee, I've got people sending me the divine word of God all the time. So you know, I don't mean to be flippant here, but why couldn't there have been 30 or 40 people then, as now, who claimed to have the divine word of God? How do we know it's divine?
 
 [03:20:25] Caller 2 (Dennis):  
-I tell you, Art, it's tough. Right. The only way I know is from the experience I've had of having a spiritual experience with God, through actually being born again.
+I tell you, Art, it's-
+
+[03:20:27] Art Bell:  
+Tough.
+
+[03:20:28] Caller 2 (Dennis):  
+Right. The only way I know is from the experience I've had of having a spiritual experience with God, through actually being born again.
 
 [03:20:38] Art Bell:  
 Okay. Okay. Well, born again. I have no no comeback for that, and nor would I attempt to assault your faith in any way whatsoever. And you believe what you believe. It's just that when I heard that, I went, You should see some of the letters I Now, I'm sure that you have had an experience that is beyond question for you and supports your faith. I have never had that, and when I hear that, when I hear that it was the divine word of God that came to these people that actually accounted for the origin of the Bible in the first place. Well, I'm just telling you what I get in the mail, and what is the difference? Time, 2,450 years, something like that. East of the Rockies, you're on the air. Hello.
@@ -2152,13 +2224,19 @@ Okay.
 All right. Appreciate the call. Thank you very much, and we will be back for more open lines in a moment. Folks, you've heard me talk about Lear Financial on my show. That's because I believe in what they're offering, and if you haven't received their free information, please listen carefully. Last year, Lear was telling their clients to buy platinum. Platinum is now up 70%. Currently, Lear is seeing the same opportunity with gold. In today's market, you need to be diversified. I personally own gold, and that's why I can say with confidence that you should call my friends at Lear Financial and request their newly updated gold profit guide. You're going to learn things in this guide you may not hear anywhere else. Don't be fooled by more hype of a healthy economy. You know as well as I do we're in difficult times, and it could get worse, much worse. However, Lear will show you how you can protect, in fact, increase your savings and retirement. Call Lear Financial now 1-800-474-4259. Mention my name and Lear will also send you a free subscription to their highly acclaimed investment newsletter, a $59 value, absolutely free. Free gold profit guide, free newsletter. 1-800-474-4259. I personally own gold, and Lear Financial is a company you can trust. Call now 1-800-474-4259.
 
 [03:33:46] Art Bell:  
-Dear Lord, dear Lord, dear Lord. All right, back to it we go. Anything you want to talk about? Fair game. Let's go to the first-time caller line. You're on the air. Hello. Hello. Hello.
+Dear Lord, dear Lord, dear Lord. All right, back to it we go. Anything you want to talk about? Fair game. Let's go to the first-time caller line. You're on the air. Hello.
 
 [03:33:59] Caller 4:  
-I'm doing okay, sir.
+Hello.
+
+[03:34:00] Art Bell:  
+Hello.
+
+[03:34:00] Caller 4:  
+How you doing?
 
 [03:34:01] Art Bell:  
-Where are you?
+I'm doing okay, sir. Where are you?
 
 [03:34:02] Caller 4:  
 I'm in St. Louis.
