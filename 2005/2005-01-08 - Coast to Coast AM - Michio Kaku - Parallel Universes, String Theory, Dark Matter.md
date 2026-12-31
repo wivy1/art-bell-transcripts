@@ -1853,7 +1853,7 @@ Yes, sir.
 I'd like to go back to the many-worlds theory, and I was thinking that if there are, if you're creating new realities with the same person in each reality, and they all have the same identical mind in each parallel world, could it be that the human mind itself may be a quantum computer?
 
 [02:40:26] Michio Kaku:  
-Oh well, a quantum computer is computer that is made out of individual atoms, and by changing the spins of these atoms, it performs a calculation. So, in that sense, the mind is probably more like a neural network, which is what is called a learning machine. However, the mind itself exists in a quantum universe, so the mind itself is not a digital computer. It's not a Turing machine. The mind is a neural network. It's a learning machine. You know, there's no Microsoft in your head. There's no operating system. There's no subroutines. That you know, your brain has no operating system. There's no Windows for the brain. The brain is a learning machine.
+Oh well, a quantum computer is a computer that is made out of individual atoms, and by changing the spins of these atoms, it performs a calculation. So, in that sense, the mind is probably more like a neural network, which is what is called a learning machine. However, the mind itself exists in a quantum universe, so the mind itself is not a digital computer. It's not a Turing machine. The mind is a neural network. It's a learning machine. You know, there's no Microsoft in your head. There's no operating system. There's no subroutines. That you know, your brain has no operating system. There's no Windows for the brain. The brain is a learning machine.
 
 [02:41:07] Art Bell:  
 Thank God.
