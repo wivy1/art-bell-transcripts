@@ -733,7 +733,13 @@ And then finally, if you have never called the program at all, feel free to use 
 Right.
 
 [01:20:59] Art Bell:  
-All right. Let's experiment with the great unknown for a moment and go to the lines. Good evening on our first-time caller line. You're on the air with Ray Fowler. Hello there.
+All right. Let's experiment with the great unknown for a moment and go to the lines.
+
+[01:21:04] Raymond Fowler:  
+All right.
+
+[01:21:05] Art Bell:  
+Good evening on our first-time caller line. You're on the air with Ray Fowler. Hello there.
 
 [01:21:11] Caller 1:  
 Hello.
@@ -928,7 +934,13 @@ I have no opinion. I've read articles by people who feel that that's so, but aga
 
 You look back at some of the news clippings of concerning what the NASA used to call the Galactic Ghoul, where very strange things would happen to our satellites in the early days, especially when they would go off the air and not transmit, and then come back on like something had repaired them or something.
 
-But all of this stuff is speculation. These things happen, and you don't know the answer. I think it's very unscientific to you know to come to any specific conclusion of why they're happening. Most likely, the most probable thing is that we had problems with our last month's code, and not saying it's possible that they shut it off and so forth. But right now, that's just sheer speculation, and maybe wishful thinking on some people's part.
+But all of this stuff is speculation. These things happen, and you don't know the answer. I think it's very unscientific to you know to come to any specific conclusion of why they're happening. Most likely, the most probable thing is that we had problems with our Mars- last Mars probe, and not saying it's possible that they shut it off and so forth. But right now, that's just sheer speculation.
+
+[01:39:30] Art Bell:  
+All right.
+
+[01:39:30] Raymond Fowler:  
+And maybe wishful thinking on some people's part.
 
 [01:39:32] Art Bell:  
 All right. Well, there may be a lot of wishful thinking involved in this entire area, and it often sometimes a little bit separated from reality. On our first-time caller line, good evening. You're on air with Ray Fowler.
