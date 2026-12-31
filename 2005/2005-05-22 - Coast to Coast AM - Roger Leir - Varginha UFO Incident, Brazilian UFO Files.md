@@ -67,10 +67,16 @@ In what manner?
 I can hear you as clear as the bell on the phone. It's not a low hum anymore. It's just-
 
 [00:14:52] Art Bell:  
-Oh, I said that's right. I went really good after we talked last. I believe it was you. I went to work on that immediately.
+Oh, I said that's right. I went to-
+
+[00:14:54] Caller 1 (Stephen):  
+Really good.
+
+[00:14:55] Art Bell:  
+After we talked last. I believe it was you. I went to work on that immediately.
 
 [00:14:59] Caller 1 (Stephen):  
-Well, sir, and look your book, *The Art of Talk*, still available?
+Well, sir, and look here, is your book, *The Art of Talk*, still available?
 
 [00:15:03] Art Bell:  
 The Art of Talk is now almost impossible to get. The hardcore, the hard, hardcore, hard - well, yeah, it was hardcore, and a hardcover version of that is really a collectible now.
@@ -799,7 +805,13 @@ Well, if he could make a judgment that there was a piece missing, that means he 
 Oh yes, absolutely. It was a cylindrical craft, and as I said, you couldn't tell whether it was the front end or the back end. But from the direction it was going, it looked like it was the after end, and it was releasing smoke or vapor or whatever you call it. But it did fly around for a while until it finally impacted with the field. And he watched the impact occur, and there was a lot of debris also from this piece. The largest piece left over was about the size of a Volkswagen bus. But almost immediately, the Brazilian military, the army, was there, and they saw him and his truck, and they asked him quite strongly to leave. Well, Brazilians, you know, for many, many years have had a different kind of government than we've had. It's a kind of a jackbooted thug government they had up until the late '50s, when the Brazilian civil war came about. And so he didn't react the way they told him. He pulled around the corner.
 
 [01:02:37] Art Bell:  
-All right, hold it right there, and I pulled around the corner and watched. All right, so an incident as big or perhaps even bigger than Roswell, unfolding in Brazil, and already you're hearing the Brazilian military is stepping in. Tonight, We're hearing the Brazilian military is ready to tell all, my guest will tell us all about it, Dr. Roger Leir.
+All right, hold-
+
+[01:02:37] Roger Leir:  
+And watched.
+
+[01:02:38] Art Bell:  
+Hold it right there, and I pulled around the corner and watched. All right, so an incident as big or perhaps even bigger than Roswell, unfolding in Brazil, and already you're hearing the Brazilian military is stepping in. Tonight, We're hearing the Brazilian military is ready to tell all, my guest will tell us all about it, Dr. Roger Leir.
 
 [01:04:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2104,7 +2116,7 @@ You should be able to, or you can get it by calling an 800 number.
 Oh, oh, oh, okay.
 
 [02:47:30] Roger Leir:  
-Which is 800-700-8733. Or you can go to my website, alien scalpel with one S dot com, `alienscalpel.com`, or you can call 805-495-2613, and you can get a personalized copy. And if you say
+Which is 800-700-8733. Or you can go to my website, alien scalpel with one S dot com, `alienscalpel.com`, or you can call 805-495-2613, and you can get a personalized copy. And if you say you-
 
 [02:47:55] Art Bell:  
 You'll sign it?
@@ -2179,7 +2191,7 @@ Of course.
 Dr. Leir, I'm a friend with Dr. Steven Greer, and we probably had a representative visit you. His name is Dan from Hypertech. Anyway, my question is: now I know they're going to put this documents, these documents, on the internet somehow, but I think it would be a good idea if it had some officiation coming from the Brazilian government and posted on the internet. What do you think about that?
 
 [02:50:19] Art Bell:  
-Well, that's a fact, huh? I although whether we could expect that, even with this latest announcement, I don't know, Doctor.
+Boy, that's a fact, huh? I- although whether we could expect that, even with this latest announcement, I don't know. Doctor?
 
 [02:50:26] Roger Leir:  
 I don't know. Taking a poke at this time. I mean, we know what's happened. I haven't seen it. I know that AJ is getting it translated into English because all the documents are written in Portuguese. So anything that's posted is going to have to be a translation. But the documents that I brought back from Brazil, signed by the Brazilian authorities, were in Portuguese, and I had them translated into English.
