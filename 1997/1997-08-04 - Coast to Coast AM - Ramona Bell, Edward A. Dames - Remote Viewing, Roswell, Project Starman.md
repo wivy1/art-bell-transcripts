@@ -2375,7 +2375,7 @@ Hi, Jesse.
 Major Dames, I was wondering concerning the Americas, both North and South America, if there are any areas or regions that you would consider safe zones, or perhaps you would consider them more suitable to human survival in light of the upcoming events.
 
 [02:58:30] Ed Dames:  
-Actually, there is a spot in Canada, right over the U.S. line in it's called Lake Valley, in western or mid British Columbia.
+Actually, there is a spot in Canada, right over the U.S. line in- I think it's called Lake Valley, in western or mid British Columbia.
 
 [02:58:49] Caller 14 (Jesse):  
 That's kind of ironic. I was thinking like maybe around Edmonton, Alberta, about that latitude.
@@ -2399,7 +2399,7 @@ Good morning, gentlemen. I was just curious about the connection with Colonel Ph
 Yes.
 
 [03:00:01] Caller 15:  
-And I was wondering if he would be suggesting that Colonel Corso is not saying.
+And I was wondering if he would be suggesting that Colonel Corso is not saying anything.
 
 [03:00:07] Art Bell:  
 In other words, all of that evidence should have disappeared.
@@ -2411,7 +2411,7 @@ Right, or if possible, that the evidence that, or the things that Colonel Corso 
 All right, good question, Ed. You said virtually the stuff disappeared. So what could Corso have had?
 
 [03:00:33] Ed Dames:  
-Well, remember that it wasn't police up. It disappeared because the event all of a sudden didn't happen. So vaporized, it vanished. The and it wasn't there. Colonel Corso was a project manager. Project managers in the military-industrial community at the Department of Defense level are colonels, and what they do is they most of the time, most of the time, particularly in the past, they did not understand science and technology, but they managed many brilliant scientists and engineers, never understanding the physics and the technology behind it. All that we cared about as project managers, I was one for several projects, was build this and make sure it works so I can use it in battle.
+Well, remember that it wasn't policed up. It disappeared because the event all of a sudden didn't happen. So vaporized, it vanished. The and it wasn't there. Colonel Corso was a project manager. Project managers in the military-industrial community at the Department of Defense level are colonels, and what they do is they most of the time, most of the time, particularly in the past, they did not understand science and technology, but they managed many brilliant scientists and engineers, never understanding the physics and the technology behind it. All that we cared about as project managers, I was one for several projects, was build this and make sure it works so I can use it in battle.
 
 [03:01:21] Art Bell:  
 Sure.
@@ -2597,7 +2597,13 @@ And that seems to get close, like they're adjacent to each other, like the patte
 Ed, would that be a way around the number problem?
 
 [03:06:59] Ed Dames:  
-Yes, as a matter of fact, it is. It's an analog way around the number problem. As long as you stay in a right brain modality, and not move over to that linear left brain modality, you can get away with things like that. But essentially, what he's doing is you're remote viewing. You are remote viewing. This is basically what it is. Yeah, and for those for people like me and who don't understand what it's like to grow up and have natural talent, life can be very scary indeed because you're perceiving a lot more information that you can't form fit into any knowns, and that's pretty scary for people.
+Yes, as a matter of fact, it is. It's an analog way around the number problem. As long as you stay in a right brain modality, and not move over to that linear left brain modality, you can get away with things like that. But essentially, what he's doing is you're remote viewing. You are remote viewing.
+
+[03:07:17] Caller 18:  
+Is that basically what it is?
+
+[03:07:18] Ed Dames:  
+Yeah, and for those for people like me and who don't understand what it's like to grow up and have natural talent, life can be very scary indeed because you're perceiving a lot more information that you can't form fit into any knowns, and that's pretty scary for people.
 
 [03:07:40] Caller 18:  
 Well, it's more trying to find guidance. You know, a great Roman Catholic. You know, it just didn't work out. You know,
@@ -2609,7 +2615,7 @@ Well, they consider a bad thing. They're not going to let you remove you either.
 No, they're not.
 
 [03:07:53] Ed Dames:  
-Need to that a priesthood needs to maintain. There, you have to go to them to get that kind of license to do that.
+They need to- that a priesthood needs to maintain- There, you have to go to them to get that kind of license to do that.
 
 [03:08:01] Caller 18:  
 Right, right. Art, since I'm on the air, can I just ask permission? Like, and I ask permission, but can I have maybe give you a code word here so I can get you to recognize one of my emails?
@@ -2624,13 +2630,25 @@ Let's say the word will be. I don't. Well, should I do it off the air?
 No.
 
 [03:08:21] Caller 18:  
-Okay. Well, well, of course, if you do it on the air, make it a thousand. I'm working at Kinko's right now, so we'll say coil binding.
+Okay. Well-
+
+[03:08:22] Art Bell:  
+Well, of course, if you do it on the air, I might get a thousand of them-
+
+[03:08:23] Caller 18:  
+Well, I'm working at Kinko's right now, so we'll say coil binding.
 
 [03:08:27] Art Bell:  
-Coil binding. All right. Well, I remember that one. All right. All right.
+Coil binding. All right. Well, I'll remember that one. All right.
 
 [03:08:29] Caller 18:  
-Thanks very much, gentlemen.
+All right.
+
+[03:08:29] Art Bell:  
+All right.
+
+[03:08:29] Caller 18:  
+Thank you very much, gentlemen.
 
 [03:08:31] Art Bell:  
 Take care. Ed, what about remote viewing for profit? Now he just sort of touched on it a little bit, but one would presume that you could look ahead at the stock market and make general determinations about whether the present 8,000-plus or 8,200 whatever it is right now.
@@ -2645,7 +2663,13 @@ So this is not wrong. I mean, it is not sort of cosmically or karmically wrong t
 I don't have the answer to that, Art. I don't know.
 
 [03:09:15] Art Bell:  
-Well, that's a good answer in itself. East of the Rockies, you're on the air with Major Ed Dames. Hello. I don't know. Hello. Hello. Turn your radio off, please. East of the Rockies, you're on the air with Major Ed Dames. Or we're going to have to clear the line.
+Well, that's a good answer in itself. East of the Rockies, you're on the air with Major Ed Dames. Hello?
+
+[03:09:21] Caller 19:  
+Hello?
+
+[03:09:22] Art Bell:  
+Hello? Turn your radio off, please, or we're going to have to clear the line.
 
 [03:09:27] Caller 19:  
 Okay.
@@ -2699,10 +2723,10 @@ That's correct. In my chat room on my website.
 All right, which is accessible through mine, or what is your web address?
 
 [03:11:09] Ed Dames:  
-`www.trv-psitech.com`. Oh, well, those of you who didn't get that,
+`www.trv-psitech.com`.
 
-[03:11:19] Art Bell:  
-Go to my website and click on Ed's name there, and it'll take you right over. Ed, thank you.
+[03:11:16] Art Bell:  
+Oh, well, those of you who didn't get that, go to my website and click on Ed's name there, and it'll take you right over. Ed, thank you.
 
 [03:11:24] Ed Dames:  
 Happy anniversary again, Art.
