@@ -634,10 +634,10 @@ It was no, that wasn't a hit because it wasn't the thing that I've been predicti
 Well, of course, you know, I take it that was probably over North Korean radio.
 
 [00:55:22] Ed Dames:  
-It wasn't, yeah.
+It was indeed.
 
-[00:55:23] Art Bell:  
-Yeah.
+[00:55:22] Art Bell:  
+Something like that. Yeah, yeah.
 
 [00:55:24] Ed Dames:  
 But they're telegraphing exactly what they're going to do. They said they were going to. They said they had weapons. They had weapons. They said they're going to build nukes now. They're going to build them. Essentially, they're telling us what they're going to do, and that's that is an ominous statement. However, if you think about the situation they're in, they probably will use any provocation to begin a war. Well, they may test a weapon first.

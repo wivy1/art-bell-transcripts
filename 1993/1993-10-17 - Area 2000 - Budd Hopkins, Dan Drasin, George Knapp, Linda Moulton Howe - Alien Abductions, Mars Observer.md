@@ -957,18 +957,46 @@ And this round object lit on- it landed on the ground and we could hear clinking
 Mm-hmm.
 
 [01:16:56] Caller 4:  
-And after this object left we stayed behind the rocks until it grew light and it was one cold night and it was about 30 miles away from Edwards Air Force Base.
+And after this object left,
 
-Okay, we went over there to investigate and both our motorcycles were standing side by side with the clutch lever to brake lever, so they had picked his up and put it next to mine.
+[01:16:59] Budd Hopkins:  
+Mm.
+
+[01:16:59] Caller 4:  
+We stayed behind the rocks until it grew light.
+
+[01:17:02] Budd Hopkins:  
+Mm-hmm.
+
+[01:17:03] Caller 4:  
+And it was one cold night and it was about 30 miles away from Edwards Air Force Base.
+
+[01:17:08] Budd Hopkins:  
+Mm-hmm.
+
+[01:17:09] Caller 4:  
+Okay, we went over there to investigate and both our motorcycles were standing side by side
+
+[01:17:15] Budd Hopkins:  
+Mm.
+
+[01:17:15] Caller 4:  
+With the clutch lever to brake lever, so they had picked his up and put it next to mine.
 
 [01:17:20] Budd Hopkins:  
-And well, did you see how they did that? If you were watching,
+Mm-hmm.
+
+[01:17:21] Caller 4:  
+And, uh-
+
+[01:17:21] Budd Hopkins:  
+Well, did you see how they did that? If you were watching this-
 
 [01:17:23] Caller 4:  
-No, we didn't. We were hiding and behind an outcropping of rock. No, we didn't.
+No, we didn't. We were hiding in behind an outcropping of rocks. No, we were scared.
 
-[01:17:29] Budd Hopkins:  
-You did kind of peek out to see what they were doing.
+[01:17:28] Budd Hopkins:  
+You didn't kind of peek out to see what they were doing?
 
 [01:17:30] Caller 4:  
 No, no, we were afraid to put our head up because we didn't know if they had some sort of

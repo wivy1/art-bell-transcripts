@@ -860,13 +860,37 @@ Yes. That might take a little explaining.
 Yes, Steve, it is going to take some explaining.
 
 [00:54:41] Steve Grohman:  
-All right. Well, what we have is anybody who has ever seen Jurassic Park, you know the guy is stealing the little dinosaur embryos in the jeep, and the weather's pretty bad, and he gets all messed up, and the frill dragon comes out and gets him, and you know got the frill around the neck and all that. We have one of those.
+All right. Well, what we have is anybody who has ever seen Jurassic Park-
+
+[00:54:47] Art Bell:  
+Mm-hmm.
+
+[00:54:47] Steve Grohman:  
+You know the guy is stealing the little dinosaur embryos in the jeep, and the weather's pretty bad, and he gets all messed up, and-
+
+[00:54:53] Art Bell:  
+Mm-hmm.
+
+[00:54:54] Steve Grohman:  
+The frill dragon comes out and gets him.
+
+[00:54:57] Art Bell:  
+Mm-hmm.
+
+[00:54:57] Steve Grohman:  
+And you know, got the frill around the neck and all that. We have one of those. And, uh-
 
 [00:55:01] Art Bell:  
-And where did you get it?
+Where did you get it?
 
 [00:55:02] Steve Grohman:  
-She's she well we call her a she. There's a specific reason for that, but her name is Roadie. Roadie. Roadie is about she's only about I guess 18 or so inches long, you know total.
+She's, uh-
+
+[00:55:03] Art Bell:  
+She?
+
+[00:55:04] Steve Grohman:  
+She- Well, we call her a she. There's a specific reason for that, but her name is Roadie. Roadie. Roadie is about she's only about I guess 18 or so inches long, you know total.
 
 [00:55:15] Art Bell:  
 Yes.

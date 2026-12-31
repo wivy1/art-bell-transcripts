@@ -529,7 +529,13 @@ And was the whole thing around that was just very bizarre. The day the early eve
 Your father has been shot.
 
 [00:46:55] Caller 4 (Letty):  
-Exactly, and click. That was it. I got very sick. You know, I vomited and everything. Ran to the bathroom and vomited. Woke my aunt up. You know, something's wrong. Something's wrong. She's like, "What?" I said, "You know, the phone just rang." She's like, "I didn't hear the phone ring." I said, "Yes, it did. The phone rang." And no, no, no. You know, you just had a bad dream. Go back to sleep. No, I can't go to sleep. So I went in, laid on the couch. She went to bed. It says his sister, my father's sister. She went to bed. I'm lying there on the couch, and I know something's wrong. So I get up and I call my uncle, my mother's brother, and I ask him to let my grandmother know that something's happened to my father. And he's the same way. He's like, no, just go. You know, you just had a bad dream. Go back to sleep. Go back to sleep.
+Exactly, and click. That was it. I got very sick. You know, I vomited and everything. Ran to the bathroom and vomited. Woke my aunt up. You know, something's wrong. Something's wrong. She's like, "What?" I said, "You know, the phone just rang." She's like, "I didn't hear the phone ring." I said, "Yes, it did. The phone rang." And no, no, no. You know, you just had a bad dream. Go back to sleep. No, I can't go to sleep. So I went in, laid on the couch. She went to bed. It says his sister, my father's sister. She went to bed. I'm lying there on the couch, and I know something's wrong. So I get up and I call my uncle, my mother's brother, and I ask him to let my grandmother know that something's happened to my father. And he's the same way. He's like, no, just go. You know, you just had a bad dream. Go back to sleep.
+
+[00:47:40] Art Bell:  
+Yeah.
+
+[00:47:40] Caller 4 (Letty):  
+Go back to sleep.
 
 [00:47:41] Art Bell:  
 Yeah.

@@ -959,7 +959,13 @@ Well, this is a long story, but basically
 It's a long radio program.
 
 [01:07:49] Ingo Swann:  
-I have to say something now that probably a lot of people will be irritated with, but we did. You see, you have to consider the realities of the clients. In this case, the government agencies, and you have to consider actually what it is that you think you're working with. And so what Puthoff and I did was decide that whatever psychic perceptions consisted of, that they did consist of perception. So it didn't really matter if the source of it was could be called psychic or not. The stuff to work with were the perceptual processes in the human being.
+I have to say something now that probably a lot of people will be irritated with, but we did. You see, you have to consider the realities of the clients. In this case, the government agencies.
+
+[01:08:12] Art Bell:  
+Mm-hmm.
+
+[01:08:13] Ingo Swann:  
+And you have to consider actually what it is that you think you're working with. And so what Puthoff and I did was decide that whatever psychic perceptions consisted of, that they did consist of perception. So it didn't really matter if the source of it was could be called psychic or not. The stuff to work with were the perceptual processes in the human being.
 
 [01:08:45] Art Bell:  
 Mm-hmm.

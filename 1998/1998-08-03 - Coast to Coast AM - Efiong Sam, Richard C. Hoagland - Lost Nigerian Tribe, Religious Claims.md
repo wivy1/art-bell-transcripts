@@ -1700,7 +1700,19 @@ And that's just my first, you know, just first observation.
 First blush, yeah. I understand.
 
 [02:06:07] Caller 9:  
-There's also an interesting. It seems that there's a something on the wall there, a splash mark, not really graffiti. On I see, yeah, see the same color values as the.
+There's also an interesting. It seems that there's a something on the wall there, a splash mark, not really graffiti.
+
+[02:06:16] Art Bell:  
+Well, now you see-
+
+[02:06:16] Caller 9:  
+Same color-
+
+[02:06:17] Art Bell:  
+Yeah, see-
+
+[02:06:17] Caller 9:  
+The same color values as the-
 
 [02:06:19] Art Bell:  
 I know. I thought that this was some body or something that had fallen from a great height, but there would be-

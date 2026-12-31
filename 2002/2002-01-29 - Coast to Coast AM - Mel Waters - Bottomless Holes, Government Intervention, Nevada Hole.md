@@ -2921,7 +2921,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 It is Mondays can be pretty strange. Tuesdays obviously as well, and Wednesday mornings early definitely. My guest is Mel Waters of Mel's Hole fame, and now we've got a new hole, and this one's really something. And something about a sheep coming up in a moment. All right, just about to get back to Mel Waters, and he had brought up the subject of a sheep, which apparently they were considering lowering 1,500 feet into the hole. Now, we were having fun last week with Mel's hole, talking about it a little bit. We knew he was going to be on, and somebody said, "Well, why not toss a cat down Mel's hole and see what happens?" Now, of course, you know I'm a cat lover, and so this is not cruelty because nobody is seriously suggesting tossing a cat down Mel's hole. But some very creative person with a Sound Blaster and some talent and a little manipulation created what it would sound like if a cat were to be tossed in the Mel's hole. It's meant obviously as pure comedy. This is not actually a cat being tossed in the Mel's hole, but here is the way he represented it would sound. It's the second one that gets me, not the first one. The first one is pretty good, as you hear the sort of the echo of the cat disappearing down the hole. It's the second little one. There he goes. That was what somebody thought it would sound like, Mel.
 
 [02:08:54] Mel Waters:  
-Oh, wait for this.
+Oh, my goodness.
 
 [02:08:56] Art Bell:  
 Anyway, so you decided that you would lower a sheep 1,500 feet down as low as the ice had gone into the hole.

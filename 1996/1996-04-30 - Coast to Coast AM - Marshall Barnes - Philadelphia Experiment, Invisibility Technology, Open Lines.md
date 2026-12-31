@@ -916,7 +916,19 @@ That makes sense.
 Now I wa- let's get back to this declassification stuff, you were told that it's declassified and it's in the Library of Congress somewhere.
 
 [01:06:50] Art Bell:  
-Yeah, that's what I was told. He's not-he's not here now. I want to ask you. Oh, he's gone. Yeah, he's gone. I want to ask you. You've obviously pursued as far as you can, trying to get whatever official writings there are on this. What do you-what do you meet with? Do you meet with a dead silence, blacked-out papers, no response at all, or-
+Yeah, that's what he was told.
+
+[01:06:51] Marshall Barnes:  
+Under what title?
+
+[01:06:52] Art Bell:  
+He's not here now. I want to ask you.
+
+[01:06:53] Marshall Barnes:  
+Oh, he's gone.
+
+[01:06:54] Art Bell:  
+Yeah, he's gone. I want to ask you. You've obviously pursued as far as you can, trying to get whatever official writings there are on this. What do you-what do you meet with? Do you meet with a dead silence, blacked-out papers, no response at all, or-
 
 [01:07:14] Marshall Barnes:  
 I didn't go to the government at all, period. What I did was I did exactly the opposite. What I did was I tried to find out the scientific stuff about it. Did it scientifically make any kind of sense? And I also did-I checked naval history and, like, you know, whether the ship existed and all that kind of stuff, but I never try to go to the government itself because of the simple fact that hey, I can't believe anything they tell me because they're going to lie about it. I mean, that's why I laugh at Stan Stanton Freeman and people like that that send in these Freedom of Information Act requests so they get back these papers, right? And they're all and they have all these major sections blacked out. But there is no verify. There's no guarantee that even the stuff that isn't blacked out is real.
