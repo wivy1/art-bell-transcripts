@@ -1576,7 +1576,7 @@ I'm here.
 Okay, what do you know about this place?
 
 [01:31:17] Stu:  
-Okay, pretty much. The other fact you read was, is it a very slight man from Latvia, where he came from? He was like about maybe five foot two, weighed about 105 pounds, and he built this house for his supposedly sweetheart, and the whole thing is carved out of solid slabs of coral.
+Okay, pretty much. The other fact you read was, there's this very slight man from Latvia, is where he came from. He was like about maybe five foot two, weighed about 105 pounds, and he built this house for his supposedly sweetheart, and the whole thing is carved out of solid slabs of coral.
 
 [01:31:35] Art Bell:  
 Coral.
