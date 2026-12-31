@@ -753,7 +753,7 @@ The person who stayed still on Earth compared to the guy in the rocket ship
 Might be 10 years older than the guy.
 
 [01:02:50] Brian Greene:  
-10 years older. Yeah, exactly. And what will that mean? Well, when I step off the ship, if you are 10 years older and I'm only one year older, then in essence, I will have traveled into the future if I allow you to age 1,000 years by going even closer to the speed of light. I will come back to Earth, and Earth, you, and everybody else will be 1,000 years older. And I will therefore have leapfrogged into Earth's future. Now, this sounds kind of science fictiony, but this is as far as the laws of physics go. This is real. The thing we can't do is build the ship.
+10 years older. Yeah, exactly. And what will that mean? Well, when I step off the ship, if you are 10 years older and I'm only one year older, then in essence, I will have traveled into the future. If I allow you to age 1,000 years by going even closer to the speed of light, I will come back to Earth, and Earth, you, and everybody else will be 1,000 years older. And I will therefore have leapfrogged into Earth's future. Now, this sounds kind of science fictiony, but this is as far as the laws of physics go. This is real. The thing we can't do is build the ship.
 
 [01:03:22] Art Bell:  
 Okay, if we had that ship, though, the traveler in that ship would only have observed one year of time passing, right?

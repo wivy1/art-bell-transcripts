@@ -2140,7 +2140,7 @@ Had been there, had seen them, and I know Gregg, and I you know he was showing s
 Sure,
 
 [01:57:42] Richard C. Hoagland:  
-To go all the way. I mean, getting to Abydos is non-trivial in Egypt.
+To go all the way down. I mean, getting to Abydos is non-trivial in Egypt.
 
 [01:57:46] Art Bell:  
 Right, that's right.
