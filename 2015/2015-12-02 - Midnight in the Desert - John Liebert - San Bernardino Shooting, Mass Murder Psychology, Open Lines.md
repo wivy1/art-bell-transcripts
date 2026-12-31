@@ -119,25 +119,49 @@ Oh, on your computer.
 Well, I'm on Skype and listening to you on TuneIn.
 
 [00:29:41] Art Bell:  
-I see. All right. Well, that's the usual way, or the one way anyway. So, when you talk, are you talking into like a microphone of a, you know, like I don't know a
+I see. All right. Well, that's the usual way, or the-
+
+[00:29:43] Caller 2 (John):  
+Yeah.
+
+[00:29:44] Art Bell:  
+One way anyway. So, when you talk, are you talking into like a microphone of a, you know, like, I don't know, a-
 
 [00:29:52] Caller 2 (John):  
-Yeah camera comes with this cheap little camera that sits on top of the computer.
+Yeah.
+
+[00:29:53] Art Bell:  
+Camera?
+
+[00:29:53] Caller 2 (John):  
+It just comes with this cheap little camera that sits on top of the computer.
 
 [00:29:56] Art Bell:  
-All right. Now we're
+Ah, yes. All right. All right, now we're going to tr-
 
 [00:29:57] Caller 2 (John):  
 Probably not the best.
 
 [00:29:58] Art Bell:  
-Okay, we're going to try an experiment. Can you just pick that up? You know that camera and talk into it. All right, now talk into it.
+Okay, we're going to try an experiment. Can you just pick that up? You know that camera and talk into it?
+
+[00:30:03] Caller 2 (John):  
+Yeah.
+
+[00:30:06] Art Bell:  
+All right, now talk into it.
 
 [00:30:07] Caller 2 (John):  
 Is that any better?
 
 [00:30:09] Art Bell:  
-Oh, that baby! You see, I do that on the air so that everybody can hear how much better it is, and then they do it. So go ahead.
+Oh, yeah-
+
+[00:30:09] Caller 2 (John):  
+Is that-
+
+[00:30:10] Art Bell:  
+Baby! You see, I do that on the air so that everybody can hear how much better it is, and then they do it. So go ahead.
 
 [00:30:17] Caller 2 (John):  
 All righty. Well, I tell you, I live here in Pahrump, and
@@ -206,13 +230,19 @@ Yeah.
 No.
 
 [00:32:31] Caller 2 (John):  
-Well, I know I moved here from Iowa, and it kind of upset me the first time I started looking around, seeing guns in restaurants and stores.
+Well, I know I moved here from Iowa, and it kind of upset me the first time I started looking around, seeing guns in restaurants and-
+
+[00:32:38] Art Bell:  
+Yeah.
+
+[00:32:38] Caller 2 (John):  
+Stores.
 
 [00:32:39] Art Bell:  
-I don't think they're the problem. There are people wanting to use them to murder. That's a big big problem. Yeah.
+I don't think they're the problem. There are people wanting to use them to murder. That's a big big problem.
 
-[00:32:46] Caller 2 (John):  
-Well, I like.
+[00:32:45] Caller 2 (John):  
+Yeah. Well, I like-
 
 [00:32:48] Art Bell:  
 Oh oh oh! You suddenly disappeared, kinda. I'm sorry. Your audio just sounded bad. I don't know what happened. I'm going to guess you might have pulled the wire, so I'm sorry if I had you do that. Truly, I am. Well, okay, so let's go to the phone and say, Missoula, Montana. You are on the air. Hello.
@@ -1286,10 +1316,22 @@ Almost entirely North Korean.
 I know, but that's like 1% of the country or something like that.
 
 [01:41:00] Art Bell:  
-Oh, you mean in terms of population factor in Japan? Very tiny.
+Oh, you mean in terms of population factor-
+
+[01:41:04] John Liebert:  
+In Japan.
+
+[01:41:04] Art Bell:  
+In Japan? Very tiny.
 
 [01:41:07] John Liebert:  
-Yeah, it's very small. Other than that, they're all Japanese and tourists, and so you've got you know, like the Society Islands, you've got symmetry and you know a synergistic population. Our population, for better for worse, is you know I mean it's almost like a national mission today to be diverse. I mean, look what's going on in our university campuses. You can't go onto the University of California campus or Harvard campus and give a lecture on turning back the clock and reducing the diversity on campus. I mean, you get you know you get run off the campus, and so for better or for worse, you know our population is not synergistic. We're moving in the other direction.
+Yeah, it's very small. Other than that, they're all Japanese and tourists.
+
+[01:41:11] Art Bell:  
+Mm-hmm.
+
+[01:41:13] John Liebert:  
+And so you've got you know, like the Society Islands, you've got symmetry and you know a synergistic population. Our population, for better for worse, is you know I mean it's almost like a national mission today to be diverse. I mean, look what's going on in our university campuses. You can't go onto the University of California campus or Harvard campus and give a lecture on turning back the clock and reducing the diversity on campus. I mean, you get you know you get run off the campus, and so for better or for worse, you know our population is not synergistic. We're moving in the other direction.
 
 [01:42:14] Art Bell:  
 So you think it's our individuality that is the culprit?
