@@ -3809,7 +3809,7 @@ You know, believe it or not, I haven't seen that show yet, and I wanted to ask y
 Well, I think the premiere ran at eight o'clock. So eight o'clock, I think, is the time Saturday nights.
 
 [02:57:20] Caller 43:  
-Oh, on Saturday nights, what I thought.
+Oh, on Saturday evening, that's what I thought.
 
 [02:57:22] Art Bell:  
 Yeah, but the next two Saturdays it will not be on because of crummy baseball.
