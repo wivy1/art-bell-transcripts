@@ -1967,7 +1967,13 @@ So it is supposed to be. Yes.
 Well, that guy needs to go back to like eighth grade history. I mean, he claims to be so educated, but that's something I learned in the eighth grade. You know, and it's beautiful the way our government keeps its balance and metes out justice with the most equity possible. You know what I mean?
 
 [02:16:01] Art Bell:  
-Nothing's perfect. Our system of justice and courts and constitutional law is not perfect. Everybody knows that. Everybody knows you've got to keep a carefully cocked eye - not a cocked gun, cocked eye - on the U.S. government and what they do, state government, local governments. But somehow, that has been perverted lately to mean it's time to go to war.
+Nothing's perfect. Our system of justice and courts and constitutional law is not perfect. Everybody knows that. Everybody knows you've got to keep a carefully cocked eye - not a cocked gun, cocked eye - on the U.S. government and what they do, state government, local governments. But somehow, that has been perverted-
+
+[02:16:29] Caller 16:  
+You know what?
+
+[02:16:30] Art Bell:  
+lately to mean it's time to go to war.
 
 [02:16:33] Caller 16:  
 Well, yeah, it's like they've fallen prey to this like demon of paranoia that's snaking its way through our country. They're weak-minded.
@@ -1985,7 +1991,13 @@ Mm.
 McCarthyism. Only now this time, it's the citizens looking for every little boogeyman in every bush of the federal government. You know, ready to jump out at them and take away their driver's license or whatever.
 
 [02:16:57] Art Bell:  
-Well, their driver's license or you know their license plates or you know the fact that they couldn't pay their mortgage and their farm got taken away. And so it's the one world order. What a bunch of crap.
+Well, their driver's license or you know their license plates or you know the fact that they couldn't pay their mortgage and their farm got taken away. And so it's the one world order.
+
+[02:17:06] Caller 16:  
+Yeah.
+
+[02:17:06] Art Bell:  
+What a bunch of crap.
 
 [02:17:08] Caller 16:  
 Yeah. Well, don't shoot. Vote.
