@@ -2184,16 +2184,28 @@ And what are some of the reasons?
 Oh well, one of them might be a prime directive, but you have to take apart the prime directive into some of the reasons why they would have one, and some of them aren't so nice. Like, for instance, stealing our culture without having to pay for it, because we're putting our encyclopedias, our art forms, our music, all on the web. What would be, what would an impresario best be able to do? You saw this in the 1950s during the folk song era. Producers used to go up into the Appalachians and record folk songs for free, just by flattering old timers, and then take them down and make millions off them. So it's the intergalactic version of payola. So you know, the thing is, you see, I am not skeptical about UFOs because of closed-mindedness. I'm skeptical about UFOs because of open-mindedness. There are so many possibilities,
 
 [02:04:49] Art Bell:  
-And one of them has to be that some of these sightings are real. I mean, one of and
+And one of them has to be that some of these sightings are real. I mean, one of-
 
 [02:04:54] David Brin:  
-I've never denied that. I have never said.
+And I've never denied that. I have never said-
 
 [02:04:59] Art Bell:  
 Well, well, you sort of said, but they can all be just explained away.
 
 [02:05:03] David Brin:  
-No, I never said that. I never said that. What I said was that I'm willing to concede that a certain fraction of these might be little silver guys in spaceships. But isn't it funny how they're always at the edge of vision and their behavior is always what we would call deeply despicable.
+No, I never said that.
+
+[02:05:04] Art Bell:  
+You didn't?
+
+[02:05:04] David Brin:  
+I never said that.
+
+[02:05:05] Art Bell:  
+Oh.
+
+[02:05:05] David Brin:  
+What I said was that I'm willing to concede that a certain fraction of these might be little silver guys in spaceships. But isn't it funny how they're always at the edge of vision and their behavior is always what we would call deeply despicable.
 
 [02:05:21] Art Bell:  
 Well-

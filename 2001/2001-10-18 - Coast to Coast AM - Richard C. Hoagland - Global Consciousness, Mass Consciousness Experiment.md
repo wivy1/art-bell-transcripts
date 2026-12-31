@@ -1566,7 +1566,13 @@ Well, that's plenty to get them busy with tonight, Richard. It's been a full nig
 Suddenly,
 
 [02:21:02] Art Bell:  
-And suddenly, and it would be dramatically as well, and it would be gigantic news. Any other time, it's just that we're so overwhelmed with everything else that it's fallen between the cracks. And an obvious person to comment on this is you. And I know you. At least I hope you have comments on it, don't you?
+And suddenly, and it would be-
+
+[02:21:03] Richard C. Hoagland:  
+Dramatically.
+
+[02:21:04] Art Bell:  
+Dramatically as well, and it would be gigantic news any other time. It's just that we're so overwhelmed with everything else that it's fallen between the cracks. And an obvious person to comment on this is you. And I know you. At least I hope you have comments on it, don't you?
 
 [02:21:21] Richard C. Hoagland:  
 Of course I do. Well, several things.
