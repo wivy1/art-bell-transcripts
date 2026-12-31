@@ -1184,10 +1184,22 @@ Something we can do.
 You're going to want an absolute live download, I'm guessing.
 
 [01:56:24] Richard C. Hoagland:  
-No. No, because you're not going to get that. All right. There are technical constraints to converting those that line.
+No. No, because you're not going to get that.
+
+[01:56:26] Art Bell:  
+All right, then-
+
+[01:56:26] Richard C. Hoagland:  
+There are technical constraints to converting
+
+[01:56:29] Art Bell:  
+All right.
+
+[01:56:29] Richard C. Hoagland:  
+Those- that line-
 
 [01:56:30] Art Bell:  
-That's right.
+That's right. That's right.
 
 [01:56:31] Richard C. Hoagland:  
 Push broom camera.
@@ -1196,7 +1208,7 @@ Push broom camera.
 That's right.
 
 [01:56:32] Richard C. Hoagland:  
-Into live images. We don't need that.
+Into live images. But you don't need that.
 
 [01:56:34] Art Bell:  
 Okay.

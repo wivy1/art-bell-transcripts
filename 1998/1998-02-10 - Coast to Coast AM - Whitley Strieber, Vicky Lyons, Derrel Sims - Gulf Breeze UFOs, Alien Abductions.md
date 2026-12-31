@@ -2744,13 +2744,7 @@ What if they- what about the ones that don't do harm?
 Well, if they don't, if they're not involved in actual harm to humans, then their role is deception.
 
 [03:20:08] Derrel Sims:  
-Okay. Well, I understand the demon part of it. Believe me, I understand that. But what we're dealing with here is something that is not demonic. I'm not saying that they're good or their intentions are. Their intentions in me are very questionable. I don't care who they are. But what we're dealing with here, and there again, we don't have time to go through anything like this here. But if you want to email me at and talk to me on email at derrel at holman dot net, I guarantee I'll be glad to debate the issue with you, and we've got a lot of things in common.
-
-[03:20:39] Caller 19 (Magic Christian):  
-I'd love to
-
-[03:20:40] Derrel Sims:  
-Love to discuss it with you.
+Okay. Well, I understand the demon part of it. Believe me, I understand that. But what we're dealing with here is something that is not demonic. I'm not saying that they're good or their intentions are. Their intentions in me are very questionable. I don't care who they are. But what we're dealing with here, and there again, we don't have time to go through anything like this here. But if you want to email me at and talk to me on email at derrel at holman dot net, I guarantee I'll be glad to debate the issue with you, and we've got a lot of things in common. I'd love to, love to discuss it with you.
 
 [03:20:41] Art Bell:  
 All right, and also you give out your phone number as well.

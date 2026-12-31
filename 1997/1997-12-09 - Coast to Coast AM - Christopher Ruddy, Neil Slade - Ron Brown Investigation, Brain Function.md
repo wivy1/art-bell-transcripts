@@ -2041,14 +2041,35 @@ Déjà vu.
 [02:08:54] Art Bell:  
 Déjà vu. Yes.
 
+[02:08:54] Caller 3 (Steve):  
+Yeah.
+
 [02:08:55] Neil Slade:  
-The feeling that you've been that you've already experienced.
+The feeling that you've been-
+
+[02:08:57] Caller 3 (Steve):  
+Yes.
+
+[02:08:57] Neil Slade:  
+That you've already experienced-
 
 [02:08:59] Caller 3 (Steve):  
-Right. Don has been there, even though you haven't. I have a comment on it, but I was wondering what your take was on it, Neil.
+Right.
+
+[02:09:00] Art Bell:  
+Done this, been there, even though you haven't.
+
+[02:09:02] Caller 3 (Steve):  
+I have a comment on it, but I was wondering what your take was on it, Neil.
 
 [02:09:08] Neil Slade:  
 You want to hear my take first?
+
+[02:09:10] Caller 3 (Steve):  
+Yeah.
+
+[02:09:10] Art Bell:  
+Yes.
 
 [02:09:10] Caller 3 (Steve):  
 Yeah.

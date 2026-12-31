@@ -2032,13 +2032,13 @@ Uh huh.
 And Willie, and my grand, my mother's father's name was William.
 
 [03:09:59] Art Bell:  
-Now, had that actually been a picture of either you or your mother at a young age, that'd be fall over on the floor.
+Now, had that actually been a picture of either you or your mother at a young age, that'd be fall over on the floor time.
 
 [03:10:09] Caller 21 (Terry):  
-Yeah, I probably wouldn't be. I probably wouldn't be able to tell you about it.
+Yeah, I probably wouldn't be. I probably wouldn't be able to tell you about it. I'd be dead.
 
-[03:10:12] Art Bell:  
-I'd be dead. I appreciate the story. Thank you.
+[03:10:14] Art Bell:  
+I appreciate the story. Thank you.
 
 [03:10:16] Caller 21 (Terry):  
 You bet. Thank you.

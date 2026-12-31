@@ -197,7 +197,7 @@ Well, yeah, I feel like they're selling us something, you know, and it would be 
 Not to be totally ruled out as a possibility, by the way.
 
 [00:31:31] Caller 3:  
-Yeah, well, certainly, and I will say I've always said in the beginning that you know I don't know if we win if we catch him, but I know that we really can't be seen as winning if we don't because you know we vilified him earlier on, you know, dead earlier.
+Yeah, well, certainly, and I will say I've always said since the beginning that you know I don't know if we win if we catch him, but I know that we really can't be seen as winning if we don't because you know we vilified him earlier on, you know, dead or alive.
 
 [00:31:45] Art Bell:  
 Well, all right, there's just a perfect overall question. In your view, can we say we won without having either captured or killed bin Laden?

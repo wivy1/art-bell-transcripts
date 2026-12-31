@@ -3002,7 +3002,13 @@ Well. It happened in Portland, Oregon.
 Yeah.
 
 [02:47:37] Caller 14:  
-Did you hear about Calldan? Who? His name is Calldan.
+Did you hear about Calldan?
+
+[02:47:39] Pete Shipley:  
+Who?
+
+[02:47:40] Caller 14:  
+His name is Calldan.
 
 [02:47:41] Art Bell:  
 I even I can't understand his name. What is it?
@@ -3034,7 +3040,7 @@ Calldan.
 [02:47:58] Caller 14:  
 They, um-
 
-[02:47:58] Art Bell:  
+[02:47:59] Pete Shipley:  
 When was this?
 
 [02:48:00] Caller 14:  
@@ -3046,17 +3052,29 @@ Okay, and the question was, who arrested him? It was not NASA, was it?
 [02:48:07] Caller 14:  
 It was NASA OIG agents.
 
-[02:48:09] Art Bell:  
-OIG agents, Office of
+[02:48:09] Pete Shipley:  
+Who?
+
+[02:48:10] Art Bell:  
+O-R-G agents?
 
 [02:48:11] Caller 14:  
-Inspector General.
+O-I-G.
 
-[02:48:12] Art Bell:  
-OIG, Office of Inspector General.
+[02:48:11] Garph:  
+Office of Inspector General?
 
-[02:48:15] Caller 14:  
-Yeah. And well, I was just letting you know that they take things so seriously, and it really affected our lives, you know.
+[02:48:13] Art Bell:  
+Oh, O-I-G.
+
+[02:48:14] Caller 14:  
+Yeah.
+
+[02:48:15] Art Bell:  
+Office of Inspector General.
+
+[02:48:16] Caller 14:  
+Yes. And well, I was just letting you know that they take things so seriously, and it really affected our lives, you know.
 
 [02:48:26] Art Bell:  
 Well, they do take things seriously. All right, so her boyfriend was arrested. Now you're correct, of course. I think that NASA does not have the power of arrest.

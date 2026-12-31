@@ -3090,10 +3090,22 @@ Yep. It seems very divinely inspired. I think Paul McCartney was very divinely i
 Well, didn't Jesus say we are all divine?
 
 [02:06:06] Caller 7:  
-I think he said we have potential to be divine. But right now, why is music right now so negative?
+I think he said we have potential to be divine.
 
-[02:06:12] Art Bell:  
-Why is what? Music so negative? I agree with that comment. Why is it? It may be because we're getting older, and we just view it as negative trash. Because my dad viewed what I listened to as negative trash, that which I now declare my love for. So, but it does. It really does. If you listen to the crap they're-
+[02:06:06] Wayne Green:  
+I believe he did.
+
+[02:06:08] Caller 7:  
+I don't- But right now, why is music right now so negative?
+
+[02:06:12] Wayne Green:  
+Why is what?
+
+[02:06:13] Caller 7:  
+Why is the-
+
+[02:06:13] Art Bell:  
+Music so negative? I agree with that comment. Why is it? It may be because we're getting older, and we just view it as negative trash. Because my dad viewed what I listened to as negative trash, that which I now declare my love for. So, but it does. It really does. If you listen to the crap they're-
 
 [02:06:31] Wayne Green:  
 I know.

@@ -1577,10 +1577,16 @@ Yes, I did know that.
 So if your theory is the way it is, right, then you would have to imagine that those they left behind to do the monitoring would have a destruct button.
 
 [02:31:44] Lloyd Pye:  
-Yes, you're right. That's why I say I have no idea what the cosmic contract says. If in fact that is you know what it is, but there it's all too real that we could reach a point where it's intolerable for them for some level or I mean I don't want to go around hanging crepe, which is what we call it down here. I don't want to go around hanging crepe all the time and say yeah we're living on borrowed time. That is a possibility. I think it's equally possible that they're looking and they're smiling and they're saying look at these things we built. Look at what they're doing. They are really coming up. They're going to be as good as us one day. We can't. Some days,
+Yes, you're right. That's why I say I have no idea what the cosmic contract says. If in fact that is you know what it is, but there it's all too real that we could reach a point where it's intolerable for them for some level or I mean I don't want to go around hanging crepe, which is what we call it down here. I don't want to go around hanging crepe all the time and say yeah we're living on borrowed time. That is a possibility. I think it's equally possible that they're looking and they're smiling and they're saying look at these things we built. Look at what they're doing. They are really coming up. They're going to be as good as us one day. We can't wait.
+
+[02:32:20] Art Bell:  
+Some days, some days.
+
+[02:32:21] Lloyd Pye:  
+They're going to welcome us with open arms.
 
 [02:32:23] Art Bell:  
-Some days. Welcome us with open arms. Some days, Lloyd, I believe that. But if you read today's news, 14-year-olds shooting
+Yeah. Some days, Lloyd, I believe that. But if you read today's news, 14-year-olds shooting
 
 [02:32:28] Lloyd Pye:  
 Yeah, yeah.
@@ -1592,7 +1598,13 @@ up other 14-year-olds at prayer meetings,
 I agree.
 
 [02:32:31] Art Bell:  
-then I see that long alien finger reaching for the button. All right, Lloyd, hold on. We're at the bottom of the hour. We'll be right back. My guest is Lloyd Pye, and we are talking about our beginnings. I'm Art Bell, and this is Coast to Coast AM.
+then I see that long alien finger reaching for the button.
+
+[02:32:36] Lloyd Pye:  
+Absolutely.
+
+[02:32:36] Art Bell:  
+All right, Lloyd, hold on. We're at the bottom of the hour. We'll be right back. My guest is Lloyd Pye, and we are talking about our beginnings. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:33:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. Coast to Coast AM with Art Bell. Now again, here's Art.

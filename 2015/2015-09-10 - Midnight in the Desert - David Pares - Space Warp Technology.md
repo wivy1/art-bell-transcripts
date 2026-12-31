@@ -1301,6 +1301,9 @@ So
 [02:04:51] David Pares:  
 How far are the water wells apart from each other?
 
+[02:04:54] Art Bell:  
+Uh, about-
+
 [02:04:54] David Pares:  
 300 feet apart?
 

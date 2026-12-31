@@ -587,7 +587,7 @@ What's that?
 [01:16:35] Art Bell:  
 Well, it's but what I just read. For example, if the men who drove those airplanes into the World Trade Centers prayed hard enough, God knows it suggests they prayed five times a day devoutly before they decided they would do their deed, and their deed resulted in you know thousands of innocent people being killed, thousands of Americans being killed.
 
-[01:17:03] Unknown Speaker 1:  
+[01:17:03] Bill Sweet:  
 Right.
 
 [01:17:04] Art Bell:  
@@ -773,6 +773,9 @@ Really?
 [01:34:02] Bill Sweet:  
 Yeah.
 
+[01:34:03] Art Bell:  
+Um-
+
 [01:34:04] Bill Sweet:  
 But fortunately, we have a lot of everything's written down. But it's it was unbelievable. I don't know why I was on the phone. Everything was.
 
@@ -915,10 +918,7 @@ My understanding is they think they shot themselves. I mean, they each shot- The
 There was one gun or two?
 
 [01:38:46] Bill Sweet:  
-Two.
-
-[01:38:48] Bill Sweet:  
-Yeah.
+Two. Yeah.
 
 [01:38:48] Art Bell:  
 Wow.
@@ -1716,10 +1716,16 @@ So that's the danger of it.
 Hi, you're on the air with Bill Sweet. Good morning.
 
 [02:30:43] Caller 14:  
-Good morning, Art. I just have a quick theory on what I think happened. I think our two gentlemen here that had this incident were more than likely trespassing in a realm of consciousness, and I think it's a definite possibility that their consciousness were turned against them.
+Good morning, Art. I just have a quick theory on what I think happened.
+
+[02:30:47] Art Bell:  
+Go ahead.
+
+[02:30:47] Caller 14:  
+I think our two gentlemen here that had this incident were more than likely trespassing in a realm of consciousness, and I think it's a definite possibility that their consciousness were turned against them as a result of their trespassing.
 
 [02:31:01] Art Bell:  
-They were trespassing. They were trespassing in a realm of consciousness.
+They were tres- They were trespassing in a realm of consciousness?
 
 [02:31:06] Caller 14:  
 That's right. That's you know when the Europeans came over to America, there was resistance, and I think that their work brought them to a point where their presence, their conscious presence, was noticed by some kind of entity, and more than likely wasn't welcomed.

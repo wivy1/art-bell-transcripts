@@ -1718,7 +1718,13 @@ Cosmic. But the fact that there's a new Executive Order 12958 that makes it hard
 Wow.
 
 [02:12:37] Stanton Friedman:  
-In 88 five million pages were declassified. And so, what do Nothing. Doesn't anybody knows about it? Just sits there.
+In '88, five million pages were declassified.
+
+[02:12:44] Art Bell:  
+And so what do we know?
+
+[02:12:45] Stanton Friedman:  
+Declassifying doesn't mean anybody knows about it. Just sits there. Now you have access-
 
 [02:12:47] Art Bell:  
 No, I mean, what have we? How many steps forward have we taken in learning anything that blows all this apart?
