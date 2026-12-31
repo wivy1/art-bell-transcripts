@@ -1874,16 +1874,34 @@ Technology.
 When I was at JPL 20 years ago for Viking, Jimmy Carter, president of the United States, got on the phone.
 
 [02:38:41] Art Bell:  
-I remember Ed Beggs.
+I remember.
+
+[02:38:42] Richard C. Hoagland:  
+Ed Beggs.
+
+[02:38:43] Art Bell:  
+Yep.
 
 [02:38:43] Richard C. Hoagland:  
-Yep, and personally congratulated him.
+And personally congratulated him.
 
 [02:38:45] Art Bell:  
-Reagan did it many times. Yeah, I know.
+Reagan did it many times.
 
 [02:38:47] Richard C. Hoagland:  
-And Clinton has gotten on the phone to astronauts and shuttle guys and all that. Yes, but in this case, what was stunning to me is politically, Bill Clinton has kept himself personally above the fray on this, and the only voice congratulating the people at JPL on record is Al Gore.
+Yep.
+
+[02:38:47] Art Bell:  
+Yeah, I know.
+
+[02:38:47] Richard C. Hoagland:  
+And Clinton has gotten on the phone to astronauts and shuttle guys and all that.
+
+[02:38:51] Art Bell:  
+Yes.
+
+[02:38:51] Richard C. Hoagland:  
+But in this case, what was stunning to me is politically, Bill Clinton has kept himself personally above the fray on this, and the only voice congratulating the people at JPL on record is Al Gore.
 
 [02:39:10] Art Bell:  
 Yeah.

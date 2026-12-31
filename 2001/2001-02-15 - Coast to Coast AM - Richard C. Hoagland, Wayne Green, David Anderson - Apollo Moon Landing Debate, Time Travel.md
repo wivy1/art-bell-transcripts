@@ -581,7 +581,7 @@ So you would think that would be the most important. You know, it's funny, Wayne
 That's right.
 
 [00:25:07] Art Bell:  
-You know, the measurements and everything. I thought that would have been the most important. That's key. Also,
+You know, the measurements and everything. I thought that would have been the most important convincing piece of evidence. That's key. Also,
 
 [00:25:11] Wayne Green:  
 Wait, wait, wait. How can dust in that? One of the things that they did not put on the show that I think would have been very compelling was a demonstration in the laboratory of what happens to dust when you evacuate all of the air, and it turns to like stone, and you can bounce a steel ball off of it, and you cannot make a footprint or a tire print. And tire prints,

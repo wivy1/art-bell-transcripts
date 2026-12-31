@@ -2516,7 +2516,7 @@ You mean you've made it through to me, but now you have a totally full bladder.
 Yeah, but I can manage about three times, you know. You know how it works. Anyway, yeah, we're comfortable now.
 
 [02:39:41] Art Bell:  
-If I had the sound of water falling, I'd play it now. I.
+If I had the sound of water falling, I'd play it now, but I-
 
 [02:39:46] Caller 20 (Barbara Carroll):  
 Oh no! Don't do that.
@@ -2525,7 +2525,13 @@ Oh no! Don't do that.
 I don't think I have that sound effect.
 
 [02:39:48] Caller 20 (Barbara Carroll):  
-Okay. Lucky for you. Anyway, my name is Barbara Carroll. That's my internet name.
+Okay.
+
+[02:39:49] Art Bell:  
+Lucky for you.
+
+[02:39:50] Caller 20 (Barbara Carroll):  
+Anyway, my name is Barbara Carroll. That's my internet name.
 
 [02:39:53] Art Bell:  
 Yes.

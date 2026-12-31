@@ -149,7 +149,13 @@ And these areas actually are divided up rather neatly into cycles of around 50 m
 Well, the-
 
 [00:13:03] David Wilcock:  
-In other words, we're not just talking about the one extinction.
+In other words-
+
+[00:13:04] Art Bell:  
+There's som-
+
+[00:13:04] David Wilcock:  
+We're not just talking about the one extinction event.
 
 [00:13:06] Art Bell:  
 Yeah, there's something else though. If there's a positive side to it,

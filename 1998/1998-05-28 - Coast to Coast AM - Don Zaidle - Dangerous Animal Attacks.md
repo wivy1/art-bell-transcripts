@@ -1523,7 +1523,13 @@ And it would be irresponsible to have their children-
 Hold on, Joe. Joe.
 
 [01:33:52] Caller 5 (Joe):  
-Fear that cars are going to come off the street and come careening through the front window and into that child's bed at night. And yet, you could find a stone where that has happened.
+Fear that cars are going to come off the street and come careening through the front window and into that child's bed at night.
+
+[01:33:59] Don Zaidle:  
+Yeah, that happens too.
+
+[01:33:59] Caller 5 (Joe):  
+And yet, you could find a stone where that has happened.
 
 [01:34:02] Don Zaidle:  
 Yes, that has happened, but it has also happened that children walk out in front of cars, and the point is, people in the past 50 to 60 years have been indoctrinated with the idea that animals are just slightly demented people in fur coats who just need a big warm hug. I am trying to reinstill the realities that animals are animals. They are biological machines operating under a program called instinct, and sometimes that instinct leads them to do very unsociable things to people. Therefore, you don't try to walk up and pet the animals. You don't feed the animals. You don't assume the animal is going to act like the animals do on TV. You must assume that that animal can and will hurt you if you violate its space, if you invade its territory without taking the appropriate precautions, etc., etc., etc. I'm trying to introduce a dose of reality, and the hell of it is, Joe, like in most things, reality sucks. We want to have these warm, fuzzy, feel-good things about animals, but the sad fact of the matter is, whenever we do that and develop those attitudes, that's when these tragedies occur. So you can eliminate much of the shotgun toting bear killing maniacs that you alluded to by the simple act of education. Educate people that about what can happen if they have the wrong idea about animal behavior, and they are then they will be less likely to insert themselves into situations where the tragedy can occur. The tragedies will not occur. Therefore, the desire to go out and start killing the animals will diminish.

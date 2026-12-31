@@ -513,10 +513,10 @@ No, there doesn't.
 There has to be.
 
 [01:04:09] Sean Carroll:  
-See, that's next.
+See, that's the thing. It doesn't.
 
 [01:04:10] Art Bell:  
-Tell me how there doesn't.
+Next. Tell me how there doesn't.
 
 [01:04:11] Sean Carroll:  
 Well, here's the point. I have a particle here in Los Angeles, and you have a particle there in the Philippines. And the rules are that if you ask me, "is this particle spinning clockwise or counterclockwise?" I cannot give you an answer. I just don't know until I observe it. And likewise for your particle over there. However, there is another rule that says if I do observe my particle and I find that it is going clockwise, then I can predict with 100% certainty that yours will be going counterclockwise.

@@ -86,7 +86,7 @@ And I recovered fast, and I figured, well, I don't know what it is, I can't eval
 Let me ask you one other question, Colonel. Surely you and the sergeant must have had a conversation.
 
 [00:19:03] Philip J. Corso:  
-I told the sergeant this. I'm sergeant. Get out of here. Get out of this room. You could get in a lot of trouble. I'm the post duty officer over here. Of course, it's my duty to look around like this. But you're not supposed to be in here. So get out in a hurry, Sarge, in front of me.
+I told the sergeant this. Sergeant, get out of here. Get out of this room. You could get in a lot of trouble. I'm the post duty officer. I have all the clearance. Of course, it's my duty to look around like this. But you're not supposed to be in here. So get out in a hurry, Sarge, in front of me.
 
 [00:19:16] Art Bell:  
 Okay.

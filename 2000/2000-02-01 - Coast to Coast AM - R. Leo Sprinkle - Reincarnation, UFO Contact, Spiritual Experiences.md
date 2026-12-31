@@ -671,7 +671,13 @@ may have produced a favorable result.
 Yes. Wouldn't that be a kick?
 
 [01:11:53] Art Bell:  
-Yeah, wouldn't that be a kick? I because there were people who said there were certain absolutes that would occur, that there were embedded chips and you know and electric company stuff and certain things were inevitable and yet they didn't happen.
+Yeah, wouldn't that be a kick? I because there were people who said there were certain absolutes that would occur, that there were embedded chips and,
+
+[01:12:01] R. Leo Sprinkle:  
+Mm.
+
+[01:12:02] Art Bell:  
+You know, and electric company stuff and certain things were inevitable and yet they didn't happen.
 
 [01:12:08] R. Leo Sprinkle:  
 Right. That's the interesting thing about prediction and prophecy. Some people have pointed out that prediction is an intellectual exercise and prophecy is an emotional exercise. It's meant to change our behavior. You know, the mother who says, "Watch out, kid! If you don't hold onto the handlebars of your bicycle, you'll fall off. You'll hit your head. Your eyeball will roll out. It'll go down in the ocean into the sea, and a fish will eat it." Well, mother, mother isn't prophesying that. She's trying to prevent it, and so she wants the child to change his behavior. In the same way, so many prophecies seem to be horrendous, and yet the attempt is to change behavior. I recall when I was in the service, the sergeants would yell at us, "Pay attention, man! This may save your life in Korea," and all of the terrible things that we were told might happen. We were supposed to pay attention so they wouldn't happen.

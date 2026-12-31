@@ -2227,16 +2227,19 @@ Okay.
 If anything goes on within the home, honey, please understand. You must cleanse the environment before you put up a shield of protection on you. You must cleanse and put up a shield of protection on the house.
 
 [02:21:14] Caller 5 (Tammy):  
-Can I ask you a couple other questions? Do you have a few? Is it okay?
+Can I ask you a couple other questions? Do you have a few- is it okay?
 
 [02:21:18] Art Bell:  
-Yeah.
+Yeah, go ahead.
 
-[02:21:18] Evelyn Paglini:  
+[02:21:18] Caller 5 (Tammy):  
 Okay.
 
+[02:21:19] Art Bell:  
+Very quick.
+
 [02:21:20] Caller 5 (Tammy):  
-Very quick. If I'm at my where I work at, it is a very active place spiritually.
+If I'm at my- where I work at, it is a very active place spiritually.
 
 [02:21:26] Evelyn Paglini:  
 Mm-hmm.
@@ -2326,7 +2329,25 @@ Gray magic
 And gray as
 
 [02:23:43] Evelyn Paglini:  
-There is no gray magic, honey. That's somebody that's sitting on the fence and would like you to believe that. No, honestly, great gray magic. I don't know who your teacher is, but that teacher certainly is out of balance.
+There is no gray magic, honey. That's somebody that's sitting on the fence and would like you to believe that.
+
+[02:23:48] Caller 6 (Mary):  
+No, honestly-
+
+[02:23:48] Evelyn Paglini:  
+Now, I don't know who-
+
+[02:23:49] Caller 6 (Mary):  
+Gray, gray magic.
+
+[02:23:50] Evelyn Paglini:  
+I don't know who your teacher is,
+
+[02:23:51] Caller 6 (Mary):  
+What?
+
+[02:23:51] Evelyn Paglini:  
+But that teacher certainly is out of balance.
 
 [02:23:54] Caller 6 (Mary):  
 Well, what I found is that anything that is able to control somebody else's will is usually gray magic.
@@ -2781,13 +2802,13 @@ Several.
 Wow.
 
 [02:45:10] Caller 11 (Spike Mike):  
-Well, you're doing good work doing that.
+Well, you're doing good work doing that then.
 
 [02:45:11] Art Bell:  
-Then to even imagine this is going on is.
+To even imagine this is going on is.
 
 [02:45:15] Evelyn Paglini:  
-I'll look at the breeding farms that are going out out there. Art, we did a show a long time ago. Do you remember?
+I'll look at the breeding farms that are going on out there. Art, we did a show a long time ago. Do you remember?
 
 [02:45:21] Art Bell:  
 I do.

@@ -770,10 +770,10 @@ Well, officially sanctioned on what level? It's the question. You know, you want
 I always thought it was flight crews myself.
 
 [00:41:15] Caller 1:  
-No, no, this it was bigger than that. It was far more organized than that. And then of course. Oh, you can't reject that.
+No, no, this it was bigger than that. It was far more organized than that. And then of course-
 
-[00:41:23] Art Bell:  
-I don't reject that entirely as a possibility. Of course, it could be.
+[00:41:21] Art Bell:  
+Oh, you can't reject that. I don't reject that entirely as a possibility. Of course, it could be.
 
 [00:41:27] Caller 1:  
 Yeah, and well, the other thing was that I mean there were three separate countries that we were involved with militarily on a so-called freedom fighters front. In all those instances, there was a commodity marketed on the country on the streets of this country to the people of this country that was brought in, delivered to federal penitentiaries.

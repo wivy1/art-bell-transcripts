@@ -816,10 +816,10 @@ But who is in America and who has developed a device which, to my satisfaction, 
 Tell me everything you know about the device. I mean, did you how did you get to see it? Did you get a demonstration? Did you get to examine the device? Tell me what you know.
 
 [01:15:41] Nick Cook:  
-I have I haven't seen the device yet, but we have talked about it at length. I have sent emissaries to go and look at people I know who are scientists to go and look at the device, and they came back to me and said, "This is real. It is producing usable amounts of energy." And so, at the earliest opportunity, I'm going to go out and see this guy. I mean, unfortunately, there is, you know, there've been huge demands on my time since publication of the book, and a lot of people stepped forward making these claims. So I have to be very careful about, you know, if I want to be with everyone.
+I have I haven't seen the device yet, but we have talked about it at length. I have sent emissaries to go and look at people I know who are scientists to go and look at the device, and they came back to me and said, "This is real. It is producing usable amounts of energy." And so, at the earliest opportunity, I'm going to go out and see this guy. I mean, unfortunately, there is, you know, there've been huge demands on my time since publication of the book, and a lot of people stepped forward making these claims. So I have to be very careful about, you know, if I went to see everyone-
 
-[01:16:22] Art Bell:  
-You've got to be careful about the whole thing, Nick. But tell me if you know, if you sent a scientist, what did this scientist come back and tell you about the energy that it used to get started, or did it keep going perpetually? Or give me some idea of what we're talking about.
+[01:16:21] Art Bell:  
+All right, well, you've got to be careful. You've got to be careful about the whole thing, Nick. But tell me if you know, if you sent a scientist, what did this scientist come back and tell you about the energy that it used to get started, or did it keep going perpetually? Or give me some idea of what we're talking about.
 
 [01:16:38] Nick Cook:  
 This particular device requires a small energy input to get started.

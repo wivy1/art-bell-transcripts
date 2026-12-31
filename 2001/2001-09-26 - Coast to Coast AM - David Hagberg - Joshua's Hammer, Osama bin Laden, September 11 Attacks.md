@@ -849,10 +849,16 @@ Well, you may not have an answer for this, but I have concluded myself. After al
 He usually never does.
 
 [01:12:47] Art Bell:  
-No demands made for change in U.S. policy, it's just kind of like they want us dead.
+No demands made for change in U.S. policy.
+
+[01:12:49] David Hagberg:  
+No, he never does. No.
+
+[01:12:51] Art Bell:  
+It's just kind of like they want us dead.
 
 [01:12:52] David Hagberg:  
-That's right. They want it dead. They want us out of the Saudi Arabian Peninsula. They want us out of the Arabian Peninsula. They want us out of there, and they want Israel off the out of the area. They want all Westerners out of the whole area. Just stay away. They say we're the ones who invented atomic bombs. We're the bad guys. We're the ones who invented our need for oil, which has ruined the whole region. Our insatiable appetite for oil. They want us out of there. They want to cap the oil wells. They just want to finish it all and get rid of us. Now that's they don't. I'm saying Osama bin Laden does. I keep saying Saddam Hussein, but he's right there with that. Only his motives are even more. Are less religious. They're more secular, if you will. He is power. He is power hungry.
+That's right. They want us dead. They want us out of the Saudi Arabian Peninsula. They want us out of the Arabian Peninsula. They want us out of there, and they want Israel off the out of the area. They want all Westerners out of the whole area. Just stay away. They say we're the ones who invented atomic bombs. We're the bad guys. We're the ones who invented our need for oil, which has ruined the whole region. Our insatiable appetite for oil. They want us out of there. They want to cap the oil wells. They just want to finish it all and get rid of us. Now that's they don't. I'm saying Osama bin Laden does. I keep saying Saddam Hussein, but he's right there with that. Only his motives are even more. Are less religious. They're more secular, if you will. He is power. He is power hungry.
 
 [01:13:44] Art Bell:  
 Well, after all, we helped bin Laden while he was fighting the Russians because we wanted. So, how does he get from that to all Westerners must die?

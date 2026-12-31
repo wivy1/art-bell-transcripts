@@ -995,10 +995,16 @@ Not much warning.
 Michael, you're aware there was a statement made about that building being pulled, right? And you know what that phrase means?
 
 [02:35:18] Michael Shrimpton:  
-Yeah, my understanding of that is that that was getting everybody out of the building, not pulling the building down, but getting everybody out of the building.
+Yeah, my understanding of that is that that was getting everybody out of the building.
 
-[02:35:25] Art Bell:  
-Mark in Florence, Oregon, you're on with Michael Shrimpton.
+[02:35:22] Art Bell:  
+Mm-hmm.
+
+[02:35:22] Michael Shrimpton:  
+Not pulling the building down, but getting everybody out of the building.
+
+[02:35:24] Art Bell:  
+I see. All right. Mark in Florence, Oregon, you're on with Michael Shrimpton.
 
 [02:35:28] Caller 19 (Mark):  
 Well, good evening to you, Art and Michael. Michael, I'll tell you, and I'd like to make a statement here and give you a couple of well-documented facts very quickly. And I am glad, for one thing, that you will go as high as there was collusion at the high levels of the intelligence communities to pull off 9/11, which is the whole basis for the agenda of terrorism, which is all about not just the control of the people in this country, but all over this world. And it's an issue that will never go away unless 9/11 is exposed. I disagree with 90% plus of what you said. It is untruths in the form of disinformation and misinformation. Michael, George Bush signed, for instance, an intelligence directive, punishable by law if not obeyed, to all members of the intelligence community of the United States of America that they were to stay off Al Qaeda's trail, that they were to stay off Bin Laden's trail. This is on the BBC online website. It has also been written up in the Guardian in London. You cannot deny the fact that you are supporting an illusion. You sound like you're actually a neoconservative. You sound like you've never heard of the Project for a New American Century before, because everything you've ticked off, including the invasion, the proposed invasion of Syria and one other country that you name there, it's all in the Project for a New American Century. I see if what it is because this is one of my main hobbies, and I've been studying this for many years before 9/11 happened. And I would suggest, Art, that you have on Alex Jones with Michael so that Alex could historically cut his case to ribbons because it can be done with well-documented facts. And I thank you for the time you gave me.

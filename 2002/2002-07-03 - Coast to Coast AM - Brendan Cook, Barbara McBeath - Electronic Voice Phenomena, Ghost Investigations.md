@@ -119,7 +119,13 @@ Yeah, and and that's right. And me, as a non-believer, just one more time, take 
 Mm.
 
 [00:26:41] Caller 2 (Bill):  
-Who might end up dying from, let's say, chemical, biological, nuclear, if it should hit our country. When we're not religious and have nothing to do with any of the three so-called so-called great religions of our planet, it's utterly unfair to me or, for that matter, people who are Wicca or other religions, let alone religious people who don't want to die because they're liberal religious people. In other words, they could self-fulfill not the religious version of the Bible, but a secular rational version, meaning a nuclear war. We
+Who might end up dying from, let's say, chemical, biological, nuclear, if it should hit our country.
+
+[00:26:46] Art Bell:  
+Yeah.
+
+[00:26:46] Caller 2 (Bill):  
+When we're not religious and have nothing to do with any of the three so-called so-called great religions of our planet, it's utterly unfair to me or, for that matter, people who are Wicca or other religions, let alone religious people who don't want to die because they're liberal religious people. In other words, they could self-fulfill not the religious version of the Bible, but a secular rational version, meaning a nuclear war. We
 
 [00:27:08] Art Bell:  
 Already had one. All right, all right, Bill. Either way, either either way, either way, either way, Bill. You know, grass, grass, grass. Okay. So complain as you will, it won't matter. You are of such a minority, and there are so many believers that, according to what you just told me, you're dead anyway. East of the Rockies, you're on the air. Hello.

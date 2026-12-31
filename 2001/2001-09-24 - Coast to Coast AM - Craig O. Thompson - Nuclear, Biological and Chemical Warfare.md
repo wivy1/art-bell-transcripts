@@ -764,13 +764,25 @@ Uh huh.
 And I can tell you that within hours of the attack on America in New York and Washington D.C., there was a special team that came out of Scotia, New York, I believe it was, of about 22 individuals that were right on top of that those sites using equipment to check the air, to check the you know the entire vicinity to see if there were any possibility for biological agents.
 
 [00:58:29] Art Bell:  
-Well, that's nice, but that was after the attack. That was after the attack. In the major cities across America, is there now some sort of mechanism to detect an attack, biological attack?
+Well, that's nice, but that was after the attack. My question is-
+
+[00:58:31] Craig O. Thompson:  
+That was after the attack.
+
+[00:58:32] Art Bell:  
+In the major cities across America, is there now some sort of mechanism to detect an attack, biological attack?
 
 [00:58:41] Craig O. Thompson:  
 To my knowledge, nothing that would detect it in advance.
 
 [00:58:45] Art Bell:  
-Holy smokes! All right, now the equipment is there again. Not in advance. I didn't ask about advance, but as this stuff settles to ground, is there any?
+Holy smokes! All right, I-
+
+[00:58:48] Craig O. Thompson:  
+Now, I know the equipment is there again, but-
+
+[00:58:48] Art Bell:  
+Not in advance. I didn't ask about advance, but as this stuff settles to ground, is there any?
 
 [00:58:54] Craig O. Thompson:  
 Yes, yes. I'm sorry. In answer to your question, yes.
@@ -1952,13 +1964,19 @@ You know-
 Listen, sir.
 
 [02:43:29] Caller 25:  
-Now today, I look at Bush on television. He says, "Well, it's classified." Isn't that the same old traditional nonsense that we've gone through before in this country? Listen to the American.
+Now today, I look at Bush on television. He says, "Well, it's classified." Isn't that the same old traditional nonsense that we've gone through before in this country? Listen. To the American people, I say as a Mus-
 
 [02:43:38] Art Bell:  
-All right, take a breath. Hold it. Hold it. Take a breath. I think. I think. First of all, as a Muslim, you should be more gentle and not insult my guests that way.
+Okay. All right, hold it. Take a breath. Hold it. Hold it. Take a breath. I think-
+
+[02:43:41] Caller 25:  
+As a Muslim, I say to Americans-
+
+[02:43:42] Art Bell:  
+I think, first of all, as a Muslim, you should be more gentle and not insult my guest that way, first of all.
 
 [02:43:47] Caller 25:  
-First of all, well, okay, knucklehead doesn't really insult him. I'm not. I'll just shoot him, okay? Because that's how they think of Muslims to a large extent.
+I'm- Well, okay, knucklehead doesn't really insult him. I'm not out to shoot him, okay? Because that's how they think of Muslims to a large extent.
 
 [02:43:53] Craig O. Thompson:  
 I'm not insulted. Firstly, they're wonderful. As I mentioned earlier, 99% of the Muslim population of this world and of our country are wonderful human beings, and they do not follow the Taliban and the Talibanic interpretation, which is a very corrupt interpretation. As you would know, if you as you read the Koran, that there is nowhere in the Koran that says that you go out and kill innocent people. In fact, it's just the opposite. And I have read the Koran. I can tell you that two days before the events in New York and Washington D.C., I was on KFI radio with Lee Klein, and we talked about a major event happening in the future because we knew that these things were going on behind the scenes. Unfortunately, no one knew how it would come or when it would come, but we certainly knew who were making the pronouncements, and Osama bin Laden was the major person in charge.

@@ -1121,7 +1121,13 @@ It's true.
 [01:22:31] Bruce Goldberg:  
 Well, you can think about it all you want to. I'm just telling you that my patients tell me. I'm not a psychic. I'm a therapist. I get information. I'm like a reporter.
 
-My patients tell me that by the end of the century, which is only five years away, there will be no major earthquakes in Southern California. I'm talking about Southern California because my patients, although they're international, a lot of my local patients are freaking out when they see those network shows about this or the Scallion and other kinds of predictions. What I'm just saying is that my patients tell me-
+My patients tell me that by the end of the century, which is only five years away, there will be no major earthquakes in Southern California. I'm talking about Southern California because my patients, although they're international, a lot of my local patients are freaking out when they see those network shows about this or the Scallion and other kinds of predictions.
+
+[01:22:55] Caller 7:  
+So in other words, don't worry about it.
+
+[01:22:55] Bruce Goldberg:  
+What I'm just saying is that my patients tell me-
 
 [01:22:56] Caller 7:  
 You won't think about it.

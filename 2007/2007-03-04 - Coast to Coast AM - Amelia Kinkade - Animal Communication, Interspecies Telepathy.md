@@ -1336,10 +1336,16 @@ I've got kind of a touchy, touching story and a little bit of a question. We had
 But and my question for you would be: me and my wife had had a rabbit. It passed away. My grandmother had a stroke, and you know they were shocked that she survived. About two weeks after she had her stroke, the rabbit passed away, and I've always heard that animal that close family animals will give up their lives almost to save a human life. Do you believe in that?
 
 [02:14:50] Amelia Kinkade:  
-Absolutely. And see these stories. I mean, I could go on for years and years and years saying animals can think and feel and telepathy is real, and then you can prove it to me in one story by saying that a dog that wasn't even in the same state as the man it cries all day the day that the man dies. Absolutely, they're in contact. Absolutely, an animal can shoulder the burden and even take on the illness that someone else has in order to slow down the person's passage. But a lot of the time, they go together.
+Absolutely. And see these stories. I mean, I could go on for years and years and years saying animals can think and feel and telepathy is real, and then you can prove it to me in one story by saying that a dog that wasn't even in the same state as the man it cries all day the day that the man dies. Absolutely, they're in contact. Absolutely, an animal can shoulder the burden and even take on the illness that someone else has in order to slow down the person's passage. But a lot of the time, they go together. And-
 
 [02:15:32] Art Bell:  
-Well, no question about the psychic ability of animals. It was 20/20, I think. I'm sure you saw it, Amelia. If you didn't, you've got to. Did a piece testing dogs, and what they did is they would put cameras. They put cameras in the home, and then they would have the owner start home at an unusual time of day. I mean, after all, you know, an animal knows the time of day when the owner usually comes home. But they would fool the animal, and they would start the owner home five hours ahead of time, inevitably and without question. And 20/20 showed it. Those animals knew the owner was on the way home.
+Well, no question about the psychic ability of animals. It was 20/20, I think. I'm sure you saw it, Amelia. If you didn't, you've got to. Did a piece testing dogs, and what they did is they would put cameras. They put cameras in the home, and then they would have the owner start home at an unusual time of day. I mean, after all, you know, an animal knows the time of day when the owner usually comes home. But they would fool the animal, and they would start the owner home five hours ahead of time, inevitably and without question. And 20/20 showed it. Those animals knew-
+
+[02:16:09] Amelia Kinkade:  
+That-
+
+[02:16:09] Art Bell:  
+The owner was on the way home.
 
 [02:16:11] Amelia Kinkade:  
 Art, is the work of Dr. Rupert Sheldrake.

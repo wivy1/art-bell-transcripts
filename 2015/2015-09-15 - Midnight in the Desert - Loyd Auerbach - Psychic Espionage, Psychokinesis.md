@@ -1493,7 +1493,7 @@ Oh yeah, I know. I've seen those things.
 It's one of those phenomena that we're not really sure, and frankly, in parapsychology, we only touch them. First of all, they don't get reported to us that often, and when we look into them, you know, they tend to be in the ghost. The ones that work seem to be in the ghostly category.
 
 [02:03:58] Art Bell:  
-Of all the things that I would have, shadow prison, your shadow prison, Wheeling, Illinois. I think it is. Hello.
+Of all the things that I would have, shadow person, your shadow person, Wheeling, Illinois. I think it is. Hello.
 
 [02:04:07] Caller 9:  
 There, Art.

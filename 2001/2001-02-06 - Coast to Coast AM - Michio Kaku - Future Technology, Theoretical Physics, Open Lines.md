@@ -1544,7 +1544,13 @@ Yeah, but in the future, it's going to be relatively easy for a poor nation to b
 Yes.
 
 [01:54:30] Michio Kaku:  
-And there they are building up a stockpile of perhaps 20, 30 atomic bombs. When the energy gets better. So I think that's a very dangerous role model for smaller nations that they'll squander any resources they have to reach for the atomic bomb. And you saw the press clips from Pakistan and India. They cheered. They cheered to have a Hindu bomb. They cheered to have a Muslim bomb. Right.
+And there they are building up a stockpile of perhaps 20, 30 atomic bombs.
+
+[01:54:35] Caller 9 (John):  
+When the energy could be better-
+
+[01:54:35] Michio Kaku:  
+And so I think that's a very dangerous role model for smaller nations that they'll squander any resources they have to reach for the atomic bomb. And you saw the press clips from Pakistan and India. They cheered. They cheered to have a Hindu bomb. They cheered to have a Muslim bomb. Right.
 
 [01:54:52] Caller 9 (John):  
 Well, these are the death rattles of politics, I think, on Earth. The question I would have for you would be: the greatest computer I think is between our ears, and in fact, we only use 10% of that. I believe that we've learned enough to seriously postulate that we are genetically engineered creatures, and that a potential 90% is waiting for us to unravel if we can figure out the you know the genetics of it and repair the damage or unleash the potential. So I think our first priority should be to do that and hyperdimensional aspects, I think, would help us to conquer some of the problems you present. With you know, you're from your Type Zero to Type One. The scientific viewpoint seems to be one that is very familiar with Flatland, knows it in infinite detail, but hesitates to look up or down. And I think our first priority should be to fix ourselves, so we might even know what we're capable of. What do you think about that?

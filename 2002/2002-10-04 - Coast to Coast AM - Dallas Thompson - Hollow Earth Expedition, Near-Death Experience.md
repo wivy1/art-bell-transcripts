@@ -3764,7 +3764,7 @@ You may, but Dallas, isn't it possible, barely possible, that you said you virtu
 So well, all shamans and meditators.
 
 [02:14:46] Art Bell:  
-I understand, but I mean, isn't it possible that pharmaceutical prolonged experience?
+I understand, but I mean, isn't it possible that pharmaceutical prolonged experience you had-
 
 [02:14:53] Dallas Thompson:  
 I'm actually considered a star child or an indigo.
@@ -3773,7 +3773,13 @@ I'm actually considered a star child or an indigo.
 Yeah.
 
 [02:14:55] Dallas Thompson:  
-Someone said I'm a walk-in. I don't know. Looking into it. I'm just awake. I have a got 4.0 grade average psychology in college. I've-
+Someone said I'm a walk-in. I don't know.
+
+[02:14:57] Art Bell:  
+Yeah?
+
+[02:14:57] Dallas Thompson:  
+Looking into it. I'm just awake. I have a got 4.0 grade average psychology in college. I've-
 
 [02:15:02] Art Bell:  
 You know what? I believe that.

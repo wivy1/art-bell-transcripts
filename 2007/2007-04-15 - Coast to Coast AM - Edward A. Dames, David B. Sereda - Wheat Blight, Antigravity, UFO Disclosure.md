@@ -460,7 +460,13 @@ Mm-hmm.
 Is still in somebody's possession.
 
 [00:53:58] David B. Sereda:  
-It is. It is. And what Lazar first said, and I really believe Lazar's story is true, in that he did have access and he did have close contact with these you know reverse engineered alien craft, and we'll get into the proof of that later. But his interpretation of what they're doing with 115 initially was that to produce a lot of gravity, if you want to fight gravity, if you want to actually fight it and counter it, you have to have a lot of mass energy equivalent because mass, gravity, and energy are equivalent E equals mc squared.
+It is.
+
+[00:53:59] Art Bell:  
+Yeah.
+
+[00:53:59] David B. Sereda:  
+It is. And what Lazar first said, and I really believe Lazar's story is true, in that he did have access and he did have close contact with these you know reverse engineered alien craft, and we'll get into the proof of that later. But his interpretation of what they're doing with 115 initially was that to produce a lot of gravity, if you want to fight gravity, if you want to actually fight it and counter it, you have to have a lot of mass energy equivalent because mass, gravity, and energy are equivalent E equals mc squared.
 
 [00:54:32] Art Bell:  
 Right.
@@ -856,7 +862,13 @@ And he said that was one of the problems with you know the general public wouldn
 All right, have you seen the documents, caller, that are up on Coast to Coast right now?
 
 [01:47:35] Caller 1 (Andy):  
-No, I haven't. I just now. I'm a truck driver. Just now stopped. I haven't had a chance to look and see those. But I did want to. Can I give the guy's name that was sitting next to me? It might be.
+No, I haven't. I just now. I'm a truck driver. Just now stopped. I haven't had a chance-
+
+[01:47:39] Art Bell:  
+Oh.
+
+[01:47:40] Caller 1 (Andy):  
+To look and see those. But I did want to. Can I give the guy's name that was sitting next to me? It might be.
 
 [01:47:44] Art Bell:  
 No, no, no, no. I would very much prefer you do not do that.

@@ -1571,7 +1571,13 @@ Really?
 You'd be yeah, really. Well, maybe a psychic, you know, kind of religious guy, but I mean-
 
 [02:06:25] Aaron C. Donahue:  
-Very passionate about our children and our future, and our only chance is to do this. I'm risking my life to do it. I are I could be put yourself in my shoes. I can see lottery numbers. Why, why don't I just buy an island somewhere and disappear?
+Very passionate about our children and our future,
+
+[02:06:28] Art Bell:  
+Well, I-
+
+[02:06:28] Aaron C. Donahue:  
+And our only chance is to do this. I'm risking my life to do it. I are I could be put yourself in my shoes. I can see lottery numbers. Why, why don't I just buy an island somewhere and disappear?
 
 [02:06:41] Art Bell:  
 Well, why don't you, Aaron?

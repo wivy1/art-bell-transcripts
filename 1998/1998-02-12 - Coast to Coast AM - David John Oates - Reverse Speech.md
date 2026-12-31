@@ -158,19 +158,19 @@ Yeah, it's such a classic sound.
 Yep. As a matter of fact, I hear David, please help me, David.
 
 [00:15:52] David John Oates:  
-Right, I can hear certainly hear the please, the David's got me thrown. Let's just do it one more time. All right.
+Right, I can hear certainly hear the please, the David's got me thrown. Let's just do it one more time.
 
 [00:15:57] Art Bell:  
-Oh yeah,
+All right.
 
 [00:16:05] David John Oates:  
-Right at the very end. At the very end,
+Oh yeah, right at the very end.
 
 [00:16:06] Art Bell:  
-David, very end. Yeah.
+At the very end, David, very end.
 
-[00:16:08] David John Oates:  
-Well, I'm listening for the obvious words, you know.
+[00:16:06] David John Oates:  
+Okay. Yeah. Yeah. Yeah. Well, I'm listening for the obvious words, you know.
 
 [00:16:10] Art Bell:  
 All right. The other one I love so much is the one where you've got the microphone
@@ -317,7 +317,13 @@ Yeah, exactly right. Yes, you're right.
 Yes, you're right.
 
 [00:23:25] David John Oates:  
-Yes, you're right. Yeah, there you are. Yeah, so there is some understanding, I think, but also too, a part of her doesn't like it as well. And this one here actually caused me. This one touched my heart when I heard it. She's asked about Bill Clinton made a statement in the '92 60 Minutes interview that he has caused pain to the marriage.
+Yes, you're right. Yeah, there you are. Yeah, so there is some understanding, I think, but also too, a part of her doesn't like it as well. And this-
+
+[00:23:35] Art Bell:  
+Well, sure.
+
+[00:23:36] David John Oates:  
+This one here actually caused me. This one touched my heart when I heard it. She's asked about Bill Clinton made a statement in the '92 60 Minutes interview that he has caused pain to the marriage.
 
 [00:23:48] Art Bell:  
 Yes.

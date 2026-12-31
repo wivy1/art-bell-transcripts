@@ -1201,7 +1201,19 @@ Well, now hold it, hold it, slow up, slow up. Wait a minute, slow up. Visitors t
 I was discussing that with somebody earlier. I'm glad you clarified that for me because-
 
 [02:12:11] Art Bell:  
-Listen, I'm going to hold you over. I've got a break coming up, so okay, stay there. Take a good deep breath, and we'll pick it up. All right?
+Listen-
+
+[02:12:11] Caller 5:  
+I-
+
+[02:12:11] Art Bell:  
+I'm going to hold you over. I've got a break coming up, so-
+
+[02:12:14] Caller 5:  
+Okay.
+
+[02:12:14] Art Bell:  
+Just stay there. Take a good deep breath, and we'll pick it up. All right?
 
 [02:12:18] Caller 5:  
 Okay, sir.
@@ -2106,7 +2118,7 @@ Well, he's
 And I don't have a response yet.
 
 [03:05:27] Caller 19 (Lyotta):  
-Oh, I would love for you to. He would enlighten people so well, and even the media that he was speaking with on Crossfire, you know, they're not even really all up on what's going on with the white with. I keep saying white with the WTO and what's really going on.
+Oh, I would love for you to. He would enlighten people so well, and even the media that he was speaking with on Crossfire, you know, they're not even really all up on what's going on with the Y- with the- excuse me, I keep saying Y, but the WTO and what's really going on.
 
 [03:05:41] Art Bell:  
 I know.

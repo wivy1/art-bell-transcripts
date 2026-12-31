@@ -98,7 +98,7 @@ Well, they were talking about clear day, clear sky lightning, a phenomenon that 
 At least a mile- a mile in diameter.
 
 [00:05:53] Dave Fluehe (recording):  
-Right. I actually picked up one of the dead birds several days after I had- apparently this had happened. Ted had told me about it. I went down there and did some investigating, and it didn't look like a lot of the trees that had been burned looked like looked kind of like sunburn. Is what it looked like. It didn't look kind of like microwave radiation because I've done a lot of experimenting with that.
+Right. I actually picked up one of the dead birds several days after I had- apparently this had happened. Ted had told me about it. I went down there and did some investigating, and it didn't look like- a lot of the trees that had been burned looked like- looked kind of like sunburn, is what it looked like. It didn't look kind of like microwave radiation burn because I've done a lot of experimenting with that.
 
 [00:06:08] Linda Moulton Howe (recording):  
 It did not look like microwave.

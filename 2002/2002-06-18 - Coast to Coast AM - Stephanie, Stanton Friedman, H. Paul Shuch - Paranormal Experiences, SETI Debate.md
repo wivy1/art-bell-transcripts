@@ -2174,8 +2174,17 @@ I'm not either.
 [02:08:27] Caller 9 (John):  
 Well, coming from a biblical standpoint, I don't. I don't have much of another one, but I feel like we're supposed to live forever, given the capacity of our brain and the universe seems to be almost infinite. And I asked Art, "What if it? What if we're quarantined to this planet until we get rid of the way we destroy things?"
 
-[02:08:46] Caller 9 (John):  
-Oh, what if God's not letting us go out into the universe because we just mess it up?
+[02:08:46] Art Bell:  
+Oh, uh...
+
+[02:08:47] Caller 9 (John):  
+What if-
+
+[02:08:47] Art Bell:  
+All right.
+
+[02:08:47] Caller 9 (John):  
+What if God's not letting us go out into the universe because we just mess it up?
 
 [02:08:50] Art Bell:  
 All right, all right, it really doesn't matter. See, that's what I mean about phone system. I sound like I'm suddenly in the bottom of a barrel. Hold on a minute, gentlemen. I'm going to try and correct this situation. I'm not sure we're going to be able to take callers because of exactly that weird phenomena. And I think I've got you both back now. You brought up the word quarantine again.

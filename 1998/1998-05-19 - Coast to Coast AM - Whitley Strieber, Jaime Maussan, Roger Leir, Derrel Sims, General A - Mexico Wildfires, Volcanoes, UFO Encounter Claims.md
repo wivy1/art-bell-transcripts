@@ -426,7 +426,13 @@ Well, it was. It did have a decline, but it was so brilliant in the sky and so q
 More- moreover, 20 to 25 seconds is a very, very long time. You concur with that time?
 
 [00:50:17] Derrel Sims:  
-Yes, and it just makes no sense why it would be a meteorite. Of course, as you'll find later in the story here, when the general begins to make his statement, as well as Roger telling the rest of the story, you'll see that there in fact was no meteorite.
+Oh yes.
+
+[00:50:17] Roger Leir:  
+Yes.
+
+[00:50:17] Derrel Sims:  
+And it just makes no sense why it would be a meteorite. Of course, as you'll find later in the story here, when the general begins to make his statement, as well as Roger telling the rest of the story, you'll see that there in fact was no meteorite.
 
 [00:50:32] Art Bell:  
 Uh huh. Roger?

@@ -478,7 +478,13 @@ But, uh-
 And send it to you?
 
 [00:48:52] Colm Kelleher:  
-Yeah, put it in the mail and send it to us. Put it in the mail because that was the only way we could actually examine the head because we had the tongue removed, we had the left eye gone, and then we had the greenish substance underneath the jaw, so-
+Yeah, put it in the mail and send it to us.
+
+[00:48:55] Art Bell:  
+Put it in the mail?
+
+[00:48:56] Colm Kelleher:  
+Because that was the only way we could actually examine the head because we had the tongue removed, we had the left eye gone, and then we had the greenish substance underneath the jaw, so-
 
 [00:49:11] Art Bell:  
 Yeah, I sh- I shouldn't be laughing. Did they UPS it or what?

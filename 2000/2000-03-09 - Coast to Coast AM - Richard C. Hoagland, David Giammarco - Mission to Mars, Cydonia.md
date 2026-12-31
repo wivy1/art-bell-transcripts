@@ -405,17 +405,26 @@ Well, in a way, it is.
 [00:19:49] Richard C. Hoagland:  
 It's a major classic.
 
+[00:19:51] Art Bell:  
+Okay.
+
+[00:19:51] Richard C. Hoagland:  
+Right?
+
 [00:19:52] Art Bell:  
-Okay, fine. I go.
+Fine. I- Okay. Major-
 
 [00:19:53] Richard C. Hoagland:  
-Okay. Lots of people want to go see it.
+Lots of people want to go see it, and this is-
 
 [00:19:55] Art Bell:  
 Major classic, Richard. I give.
 
-[00:19:58] Richard C. Hoagland:  
-During the Siskel and Ebert, now it took a generation for 2001 to become that classic. Almost, you know, from the time it was made to 2001.
+[00:19:57] David Giammarco:  
+Turning into Siskel and Ebert now.
+
+[00:19:57] Richard C. Hoagland:  
+And 2001, it took a generation for 2001 to become that classic. Almost, you know, from the time it was made to 2001.
 
 [00:20:06] Art Bell:  
 Well, yeah. When people first went to it, the critics said, "What the hell?" Many people to this very day are saying, "What the hell?" But they still watch it. It's a great movie.

@@ -1604,7 +1604,7 @@ But I will.
 Stick it on there on your show there. It would be really neat.
 
 [02:12:16] Art Bell:  
-Well, well, artists think it would be neat. I will listen to it, and if I think it's cool, I'll play it.
+Well, all artists think it would be neat. I will listen to it, and if I think it's cool, I'll play it.
 
 [02:12:22] Caller 9 (Brian):  
 Okay.

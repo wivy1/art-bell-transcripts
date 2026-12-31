@@ -833,7 +833,7 @@ No, I didn't. You know, there was nothing that I really wanted that I weren't wo
 Now, see, I never saw that. I mean, did it?
 
 [00:45:51] Chuck Barris:  
-No, it was on for a very short time. The ratings were incredible.
+No, it was on for a very short time. The ratings were incredible. We were getting-
 
 [00:45:54] Art Bell:  
 Oh, I mean, what happened? Did the secretary know that?

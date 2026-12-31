@@ -257,7 +257,7 @@ Well, I think so too. I've always thought that Michael and I have had long and c
 Okay, Linda, I will look forward to speaking with you as everybody else will next week as a guest. And I want to thank you for being here this morning and bringing Michael Lindemann. He was really fascinating.
 
 [00:25:31] Linda Moulton Howe:  
-Right. Well, thanks, and I know that Don Berliner also has deep knowledge about the Roswell incident. So, got to feed on that energy.
+Right. Well, thanks, and I know that Don Berliner also has deep knowledge about the Roswell incident. So, Godspeed on that interview.
 
 [00:25:42] Art Bell:  
 All right, Linda, thank you. This is one hour, and at just one moment, Don Berliner.

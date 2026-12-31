@@ -1064,7 +1064,13 @@ Anyway, hi, Whitley.
 Hi.
 
 [01:36:13] Caller 4 (Gemini):  
-I recently read The Key, and I have a comment and then a burning question. Well, first the burning question. I was kind of disturbed by this, and then I started. Like you said, it brings you to question, and that's very good. When he was talking about souls and energetic bodies, and how they could be destroyed by atomic bombs, how they could be captured by unscrupulous entities and be captured forever, and I was starting to think, I was starting to freak out, but then I started thinking, well, but the energetic body is like the astral body, then there's supposed to be the causal body, the super causal body, the spirit. Isn't it sort of like on a computer where you have backup systems and then backup systems for those? I can't think that the whole essence of that person, you know, all those people that were vaporized and you know by those hydrogen bombs or that are captured by these soul catchers that it's forever. I can't. I can't.
+I recently read The Key, and I have a comment and then a burning question. Well, first the burning question. I was kind of disturbed by this, and then I started. Like you said, it brings you to question, and that's very good. When he was talking about souls and energetic bodies, and how they could be destroyed by atomic bombs, how they could be captured by unscrupulous entities and be captured forever, and I was starting to think, I was starting to freak out, but then I started thinking, well, but the energetic body is like the astral body, then there's supposed to be the causal body, the super causal body, the spirit. Isn't it sort of like on a computer where you have backup systems and then backup systems for those? I can't think that the whole essence of that person, you know, all those people that were vaporized and you know by those hydrogen bombs or that are captured by these soul catchers-
+
+[01:37:08] Whitley Strieber:  
+Atomic bombs in Japan.
+
+[01:37:09] Caller 4 (Gemini):  
+That it's forever. I can't. I can't.
 
 [01:37:12] Whitley Strieber:  
 I don't know either. I don't know the answer to that question. It was one of the most disturbing things that he said. He said the soul is part of nature. That means to me that science can understand it and can include it in the meaning of the world in some way. I don't think that his pronouncements along these lines are necessarily literal truth. I think they're meant to be provocative, to be difficult to swallow, and above all to make us think about who and what we are and what we are doing in the world. That's what I think is the answer to that question.

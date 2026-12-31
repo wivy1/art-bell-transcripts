@@ -1286,13 +1286,25 @@ Well, part of it was when the pope it opened. It was in the late '50s, as I reca
 Right.
 
 [01:47:52] Stan Deyo:  
-The reason that he thinks that he fainted first was because, or primarily, was because it said that the last pope would be an anti-Christian pope, that he would turn against the faith and he would lead the flock astray. Now that's what I had told you at the time that Malachi Martin was on. In fact, he was online I think just right after that. And you that's where I asked that.
+The reason that he thinks that he fainted first was because, or primarily, was because it said that the last pope would be an anti-Christian pope, that he would turn against the faith and he would lead the flock astray. Now that's what I had told you at the time that Malachi Martin was on. In fact, he was online I think just right after that. And you-
+
+[01:48:20] Art Bell:  
+That's right.
+
+[01:48:21] Stan Deyo:  
+And somebody asked that.
 
 [01:48:21] Art Bell:  
-That's correct. That's what he's referring to.
+That's correct.
+
+[01:48:22] Stan Deyo:  
+And that's what he was referring to.
+
+[01:48:23] Art Bell:  
+Yes.
 
 [01:48:23] Stan Deyo:  
-Yes.
+Now-
 
 [01:48:24] Art Bell:  
 What else do you know?
@@ -2031,10 +2043,10 @@ Because that's the received opinion of people who don't believe in that stuff, w
 But according to a lot of statistics, they're also the people that use that product.
 
 [02:34:37] Caller 6 (Carl):  
-Well, yeah, yeah, I saw this was strange too when I thought because I couldn't see
+Well, yeah, yeah, I saw this was strange too when I thought because I could not-
 
 [02:34:40] Art Bell:  
-There you are. It doesn't make sense. I want somebody on from the tobacco company to explain it to me. I don't want to confuse Stan, but I don't know about this.
+Well, see, there you are. It doesn't make sense. I want somebody on from the tobacco company to explain it to me. I don't want to confuse Stan any, but I don't know about this.
 
 [02:34:48] Caller 6 (Carl):  
 Okay, I'll pass it on to him because I'm actually trying to pitch him an article about how to call Art Bell.
