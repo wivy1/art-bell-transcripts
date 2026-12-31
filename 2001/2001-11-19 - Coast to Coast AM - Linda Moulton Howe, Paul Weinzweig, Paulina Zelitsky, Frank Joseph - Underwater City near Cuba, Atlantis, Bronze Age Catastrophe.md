@@ -32,7 +32,13 @@ I've been doing some intuitive research, and I've come to the understanding that
 I well, is the propagating? It's propagating everything you're saying.
 
 [00:21:56] Caller 1 (Matthew):  
-Absolutely everything. Yeah. That has to do with motion, from the very beginning of our solar system to any time we could ever conceive in the future.
+Absolutely everything.
+
+[00:21:58] Art Bell:  
+Yeah.
+
+[00:21:59] Caller 1 (Matthew):  
+That has to do with motion, from the very beginning of our solar system to any time we could ever conceive in the future.
 
 [00:22:06] Art Bell:  
 Well, it is the source of all energy ultimately. When you think about it, I mean, everything, all energy is supported by the sun. And if it were not for the sun, other than some geologic energy that might be associated with the movement of planets and planetary bodies near each other, other than that, the sun is probably every aspect of our life, more than people understand.
@@ -311,7 +317,13 @@ I can only imagine what that would be like. You know, getting attacked in your s
 Now you can see why I waited so long to call you.
 
 [00:33:34] Art Bell:  
-Yes, I can get a hold of you. I certainly can. How frequently does this occur?
+Yes, I can.
+
+[00:33:35] Caller 4 (Jennifer):  
+To get a hold of you, I've been waiting.
+
+[00:33:36] Art Bell:  
+I certainly can. How frequently does this occur?
 
 [00:33:40] Caller 4 (Jennifer):  
 Usually it happens when I, if I don't have the protection I have right now, which hasn't happened for a long time, but it used to happen. It would taper off and nothing would happen for a while, and then it would be a whole bunch like you know bam bam bam a couple of times a week, and then it would just taper off for a few months, and it would just come in the waves.
@@ -644,7 +656,13 @@ Hi, Linda.
 Hello, I'm so so happy to meet you on the phone.
 
 [00:48:59] Paulina Zelitsky (recording):  
-Yes, thank you. I was overhearing my husband, and I don't want you to make any bad mistakes, like saying Greek. Okay. All right. Because it's not Greek. It has the same tendency in writing, but it's not Greek. We don't know what it is. And our Academy of Sciences are deciphering it.
+Yes, thank you. I was overhearing my husband, and I don't want you to make any bad mistakes, like saying Greek. Okay?
+
+[00:49:09] Linda Moulton Howe (recording):  
+All right.
+
+[00:49:10] Paulina Zelitsky (recording):  
+Because it's not Greek. It has the same tendency in writing, but it's not Greek. We don't know what it is. And our Academy of Sciences are deciphering it.
 
 [00:49:26] Linda Moulton Howe (recording):  
 Right, it has some resemblances in lettering to Greek, but it is not Greek. It is not Greek, and there are some like pictographs that would fall into the hieroglyphic category as well.
@@ -674,7 +692,13 @@ Yes,
 And in caves under water around the island, the American cross has been found carved.
 
 [00:51:11] Paulina Zelitsky (recording):  
-Yes, another symbol, the other cosmic type depiction. Yes, and you find it in Cuban caves around the island. Really, not only in the south, but also in the north. And those caves are underwater caves. Yes, and just one cave I know of in Isle of Youth is on land that has this type of symbol as well.
+Yes, another symbol, the other cosmic type depiction. Yes, and you find it in Cuban caves around the island. Really, not only in the south, but also in the north.
+
+[00:51:26] Linda Moulton Howe (recording):  
+And-
+
+[00:51:26] Paulina Zelitsky (recording):  
+And those caves are underwater caves. Yes, and just one cave I know of in Isle of Youth is on land that has this type of symbol as well.
 
 [00:51:40] Linda Moulton Howe (recording):  
 And when archaeologists have studied the carvings in the caves on Cuba, have they been able to match those symbols and those glyphs to any other pre-existing known language?
@@ -751,8 +775,8 @@ The Trojans were a people who built their city around 3000 BC, and they chose th
 [01:02:19] Linda Moulton Howe (recording):  
 Well. This is very similar to what Plato talks about.
 
-[01:02:23] Frank Joseph (recording):  
-And Pleione was the sea goddess who produced what is known as the Pleiades. And Pleiade means daughter of Atlas, which is Atlantis. That's what Atlantis means.
+[01:02:22] Frank Joseph (recording):  
+It is. And Pleione was the sea goddess who produced what is known as the Pleiades. And Pleiade means daughter of Atlas, which is Atlantis. That's what Atlantis means.
 
 [01:02:39] Linda Moulton Howe (recording):  
 Pleiades means daughter of Atlas?
@@ -1247,7 +1271,7 @@ Me too.
 It doesn't scare me at all. I'm excited by it, and I want to know everything I can learn.
 
 [02:00:29] Art Bell:  
-I know, but you're a woman of science. East of the Rockies, you're on the air with our woman of science. Listen now.
+I know, but you're a woman of science. East of the Rockies, you're on the air with our woman of science, Linda Moulton Howe.
 
 [02:00:36] Caller 9:  
 Yes, I'm listening to 1200 WOAI.

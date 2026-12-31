@@ -1588,13 +1588,13 @@ And what was the nature of the signal? Did they - obviously they got it at least
 They determined that there was a carrier that was Doppler shifted at the right rate, and they determined that it was coming because the signal rose in amplitude and then fell in amplitude in a pattern that exactly fit the pattern of the antenna. They determined the signal was really coming through the main lobe of the antenna, not off to the side. It wasn't equipment malfunction or terrestrial interference. It wasn't jamming, and because of the Doppler, it wasn't an aircraft. It wasn't a satellite. It wasn't Earth technology.
 
 [02:08:31] Art Bell:  
-It was a steady carrier.
+It was a steady carrier?
 
 [02:08:33] H. Paul Shuch:  
-Yes,
+Yes.
 
 [02:08:33] Art Bell:  
-Steady.
+A steady carrier.
 
 [02:08:34] H. Paul Shuch:  
 Now there could have possibly been sidebands associated with it. We think when we study the signal, we see some sidebands, but we're not sure. It's on the website again. People can see the signal and judge for themselves.
@@ -2862,14 +2862,17 @@ That like 70 ohms.
 [03:21:54] H. Paul Shuch:  
 LNA's and LNBs are designed to use 75-ohm coax. Yes, we're using 50-ohm coax in our SETI systems. That's kind of the standard for a lot of ham equipment, and our LNA's for SETI use are designed for 50 ohms in and out. But if you only have 70-ohm cable, you'll have a little bit of loss. You'll have a little bit of mismatch, but it's still usable. The point to make here is that this is amateur radio. This is hobby electronics, and things don't have to be perfect. You start off with what you've got, and then you improve from there.
 
-[03:22:23] Caller 19 (Steve):  
-I like perfect.
+[03:22:24] Art Bell:  
+You bet.
 
-[03:22:24] H. Paul Shuch:  
-We like perfect too, Steve.
+[03:22:24] Caller 19 (Steve):  
+Well, I like perfect.
+
+[03:22:25] H. Paul Shuch:  
+We like perfect too, Steve, but-
 
 [03:22:26] Caller 19 (Steve):  
-Just RG8, maybe? Would that be good?
+Would you suggest RG8, maybe? Would that be good?
 
 [03:22:29] H. Paul Shuch:  
 We're using RG8. If your coax run is long, you'll want to use hardline. But for a short run, RG8 is fine.

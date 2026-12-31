@@ -1580,7 +1580,13 @@ And how people would have to wear special helmets or something to protect themse
 As you know, I've interviewed that author. Yes, Sunstroke is about the concept of exactly what Sir Charles was talking about-a satellite that would collect energy in orbit, large amounts of energy, because when you don't have the atmosphere, obviously, in orbit to contend with, the efficiency of gathering sunlight is incredible, and so you could gather an incredible amount of power, and you could send it by some sort of microwave device to Earth in a pattern of a few miles. Now, one possible flaw in this plan, as was outlined in the science fiction book called *Sunstroke*, is that the satellite would become unstable and the protection systems wouldn't hold, which, you know, as we know, is said to be safe and unsinkable and all the rest of that. But if the satellite were to wander while the beam continued toward Earth, it would obviously sort of fry things as it went. That was what was contended in Sunstroke. International Line, you're on the air. Hello.
 
 [02:02:47] Caller 5 (Jean):  
-Hi, this is Jean. I'm calling from Calgary. QR77. My prediction.
+Hi, this is Jean. I'm calling from Calgary. QR77.
+
+[02:02:52] Art Bell:  
+Why, yes.
+
+[02:02:52] Caller 5 (Jean):  
+I have a prediction.
 
 [02:02:54] Art Bell:  
 Oh.

@@ -1614,10 +1614,16 @@ Ah, very well. Thank you.
 Oh, I just had one. Well, I had one question earlier, but he answered it, and that was I was going to ask how many, how widespread it was with the implants and the abductees, and he said it was about 15%. But I was going to ask again about. He had mentioned the hybrids. How would that tie in with the platinum children, or do you know anything about that?
 
 [03:18:29] Roger Leir:  
-Well, the platinum children is just the name, as Art mentioned before, for a new human, which I prefer to call Homo noeticus. But they're called Star Children, Millennium Children, and on and on,
+Well, the platinum children is just the name, as Art mentioned before, for a new human, which I prefer to call Homo noeticus. But they're called Star Children, Millennium Children.
 
-[03:18:43] Art Bell:  
-Many names.
+[03:18:42] Art Bell:  
+Right.
+
+[03:18:42] Roger Leir:  
+And on and on and on.
+
+[03:18:42] Art Bell:  
+That's right. Many names.
 
 [03:18:45] Roger Leir:  
 Many names.

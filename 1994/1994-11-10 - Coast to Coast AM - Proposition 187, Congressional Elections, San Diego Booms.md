@@ -1933,7 +1933,7 @@ Oh yes, we we over. We did so good that, like I told Doc, I'm telling Doc Democr
 It really is true.
 
 [01:50:18] Caller 30 (the Representative Republic):  
-It is an absolute, honest, God truth. But we had to have a president like this in order to get the people out there awake and saying, "Hey, enough is enough."
+It is an absolute honest-to-God truth. But we had to have a president like this in order to get the people out there awake and saying, "Hey, enough is enough."
 
 [01:50:27] Art Bell:  
 Well, it worked.
@@ -3762,10 +3762,10 @@ Well, the funny thing here is that Bill Clay had the postal or headed the postal
 Mm-mm-mm.
 
 [03:06:13] Caller 57 (Dave):  
-And allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a $10 million loss in the selling of-sale of the building after it's been-
+And allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a $10 million loss in the selling of- sale of the building after it's been refurbished.
 
 [03:06:30] Art Bell:  
-Refurbished. So, in other words, you get them coming and going.
+So, in other words, you get them coming and going.
 
 [03:06:33] Caller 57 (Dave):  
 Yeah, and now you try to understand why 29¢ stamp, and you still can't get mail delivered in less than 24 days.
@@ -4314,7 +4314,13 @@ All right. Thank you very much for the call. Let's all look carefully at our bil
 On the wildcard line, you're on the air. Hello.
 
 [03:26:22] Caller 65 (Fanny):  
-Hi, I. Hi. This is Fanny from Bellevue.
+Hi, Art.
+
+[03:26:23] Art Bell:  
+Hi.
+
+[03:26:23] Caller 65 (Fanny):  
+This is Fanny from Bellevue.
 
 [03:26:24] Art Bell:  
 How are you doing?

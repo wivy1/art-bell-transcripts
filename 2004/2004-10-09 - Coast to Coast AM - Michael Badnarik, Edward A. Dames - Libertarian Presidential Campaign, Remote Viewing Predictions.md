@@ -628,10 +628,10 @@ That's correct. I'm going to say no.
 It wasn't a hit.
 
 [00:54:33] Ed Dames:  
-It was no, that wasn't a hit because it wasn't the thing that I've been predicting for eight years, which will be the next use of a nuclear weapon in anger. That will be on the Korean Peninsula, and that was not it. Now, you're going to see it. You're going to see it soon because the DPRK is upping the ante here. I mean, so are we. We're it's been a big provocation. We now have a missile cruiser, patrolling the straits there. So, and you have a statement that's only a week old that, and I quote using this translation: "The U.S. has no monopoly on a first strike." Unquote.
+It was no, that wasn't a hit because it wasn't the thing that I've been predicting for eight years, which will be the next use of a nuclear weapon in anger. That will be on the Korean Peninsula, and that was not it. Now, you're going to see it. You're going to see it soon because the DPRK is upping the ante here. I mean, so are we. We're it's been a big provocation. We now have a missile cruiser, patrolling the straits there. So, and you have a statement that's only a week old that, and I quote using the English translation: "The U.S. has no monopoly on a first strike." Unquote. So wha-
 
 [00:55:14] Art Bell:  
-So, well, of course, you know, I take it that was probably over North Korean radio.
+Well, of course, you know, I take it that was probably over North Korean radio.
 
 [00:55:22] Ed Dames:  
 It wasn't, yeah.
@@ -2062,7 +2062,7 @@ And books like that, and Communion, Whitley's original book, but that when these
 Maybe.
 
 [02:31:14] Ed Dames:  
-But I think it is good. I think it has at some levels. John Mack, I'm sure you would agree with me if you were still around, or he'd still agree with me now, that it's quite widespread.
+But I think it is good. I think it has at some levels. John Mack, I'm sure he would agree with me if he were still around, or he'd still agree with me now, that it's quite widespread.
 
 [02:31:27] Art Bell:  
 John Mack was a scientist. That I would agree with. If he really did those interviews and got those results, then that will stand the hair on the back of my neck up.

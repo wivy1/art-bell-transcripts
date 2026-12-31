@@ -245,7 +245,7 @@ That many sightings by police officers and others, and nothing, no story. What?
 There you go.
 
 [00:17:01] Art Bell:  
-Oh, Kenny, come on, come on. If it was even half as dramatic as was depicted on Confirmation, then how could they? And they heard all this, right? You said they had a
+Oh, Kenny, come on, come on. If it was even half as dramatic as was depicted on Confirmation, then how could they? And they heard all this, right? You said they had a scanner.
 
 [00:17:15] Kenny Young:  
 Right, right. You know, it baffles me. I can sit here and scratch my head over it, you know, and try to wonder if it were me, you know, in the newsroom or in the capacity to write a news story. Of course, I'd have the inclination to follow up on it, you know. Maybe else would be there.
@@ -3704,13 +3704,13 @@ Yep, where the movies are done. This is incredible. It just sounds like some off
 Except it's not.
 
 [02:28:57] Caller 8:  
-Yeah, that's what's really amazing. And a little side note for you, I was going to say when you go on Larry King, it'd be better to try to fit in with probably a suit or something because most people, besides your listeners, are going to probably think you're off base pretty much if you dress. And usually they
+Yeah, that's what's really amazing. And a little side note for you, I was going to say when you go on Larry King, it'd be better to try to fit in with probably a suit or something because most people, besides your listeners, are going to probably think you're off base pretty much if you dress. And usually they might be-
 
 [02:29:14] Art Bell:  
 Yeah, but you know what? I really don't care.
 
 [02:29:16] Caller 8:  
-Well, that's the point. I see that you spent a lot of time on this radio station, and they have people look down at you because this stuff is pretty serious stuff. This might have everything to do with us in the future and the past and everything wrapped together.
+Yeah, well, that's the point. And I see that you spent a lot of time on this radio station, and they have people look down at you because this stuff is pretty serious stuff. This might have everything to do with us in the future and the past and everything wrapped together.
 
 [02:29:30] Art Bell:  
 You have a good point. It's really a good point. Yeah, even though it's tempting for me,

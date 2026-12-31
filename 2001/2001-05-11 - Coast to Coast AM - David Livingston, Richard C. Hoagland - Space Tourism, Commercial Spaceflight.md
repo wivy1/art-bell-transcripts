@@ -164,10 +164,10 @@ But anyway, there's a section in the book about animals.
 Yes.
 
 [00:28:02] Caller 3 (James):  
-Okay, and I was wondering, can I read you a short passage?
+Okay, and I was wondering, can I read you a short passage on this?
 
 [00:28:04] Art Bell:  
-No, no, no, no, no. Please don't read. But tell me about it if you want to.
+No, no, no, no, no. Please don't read. But tell me about it if you wish.
 
 [00:28:08] Caller 3 (James):  
 Okay, what it is is it has to do with animals and their being cared for and respected and highly prized, highly valued at the Infinite Light, and that abuse towards animals is considered.
@@ -359,7 +359,7 @@ No, no, I heard that. I heard that, but you were saying something about how frog
 Yeah, I said if they're still here, which meant there are still problems out there, and eventually we may not have frogs.
 
 [00:36:27] Caller 8 (Rachel):  
-Right, because they are-
+Right, because they are still being, many of them-
 
 [00:36:28] Art Bell:  
 And so many people, why so many people called up and said, at the time, what the hell do we need frogs for?
@@ -782,16 +782,22 @@ So, for one thing, NASA would make a comment. Goldin would make a speech about f
 Well, that's how it all stays within the club.
 
 [01:13:05] David Livingston:  
-And not only that, these attitudes have not changed over 13 or 14 years since, because I found earlier surveys that were somewhat similar, so I could track it back. And when you have Lockheed and you have Dan Goldin making these statements, it perpetuates this myth. It's like another problem that we run into is NASA loses these orbiters going to Mars. They lost two of them. Remember, last
+And not only that, these attitudes have not changed over 13 or 14 years since, because I found earlier surveys that were somewhat similar, so I could track it back. And when you have Lockheed and you have Dan Goldin making these statements, it perpetuates this myth. It's like another problem that we run into is NASA loses these orbiters going to Mars. They lost two of them.
+
+[01:13:30] Art Bell:  
+Right.
+
+[01:13:30] David Livingston:  
+Remember last year?
 
 [01:13:31] Art Bell:  
 Oh, of course, yes, of course.
 
 [01:13:33] David Livingston:  
-So, and there was also a period when Titans were blowing up on the launch pad, launching American military satellites. And so, Wall Street looks at this, and they said, "My God, you can't even launch a rocket without having it blow up. My God, we don't want to finance this. This is too risky. We, NASA, can't even get a satellite or get something to Mars. What makes you think you, as an independent company, can do this? If NASA can't do it, why can you?"
+So, and there was also a period when Titans were blowing up on the launch pad, launching American military satellites. And so, Wall Street looks at this, and they said, "My God, you can't even launch a rocket without having it blow up. My God, we don't want to finance this. This is too risky. We, NASA, can't even get a satellite or get something to Mars. What makes you think you, as an independent company, can do this? If NASA can't do it, why can you do it?"
 
 [01:14:00] Art Bell:  
-Okay, answer that. Answer that question for me. That is a good question, actually. Anybody looking, certainly Wall Street, looking at this, would have those questions legitimately. So, what's the answer?
+Okay, well- Okay, answer that. Answer that question for me. That is a good question, actually. Anybody looking, certainly Wall Street, looking at this, would have those questions legitimately. So, what's the answer?
 
 [01:14:14] David Livingston:  
 Well, the answer I believe is that, well, first of all, Wall Street needs to be brought along in education to show that there's a difference in a project that NASA does going into deep space or outside of low Earth orbit, than a low Earth orbit commercial space mission, which is a totally different venture and a totally different set of business risks. And when we're talking about space tourism and space commerce, we're talking about low Earth orbit out to the moon. We could do this with off the shelf technology. The risks are entirely different than going to Mars. The economic value of the mission is entirely different than going to Mars.
@@ -1028,7 +1034,7 @@ He called Mr. Tito un-American.
 What?
 
 [01:30:53] Richard C. Hoagland:  
-Oh, specifically, Goldin.
+Oh, specifically, Goldin called him un-American?
 
 [01:30:54] David Livingston:  
 He specifically called Tito un-American, and Tito replied. He's been most diplomatic in his replies to all of these attacks. I mean, I don't know how he has the ability to do that.
@@ -2462,7 +2468,13 @@ And that would be subsidizing our tax dollars. So why the hell not?
 Well, NASA policy.
 
 [03:02:52] Richard C. Hoagland:  
-What was so interesting about the hearing that I've been watching, you know, with Goldin and the senators is how all the senators kept talking about how Dennis Tito, visiting the station on his own nickel, was somehow demeaning this world-class research facility, which in the same hearings they pointed out can't do any research because it's only got three astronauts and two and a half of them are required to simply keep the thing in orbit. So Barbara Mikulski, you know this very intriguing lady who was demeaning Tito at every breath, was making the point that well, how can you do any real research if you only have half an astronaut devoted to doing research, Dr. Goldin? Of course the questions were never answered. You know this is all well and good, but we need to do something in the political realm to kickstart this thing further along than it is tonight, and I have two recommendations. One is our old friend John McCain. When we needed John McCain to come out and go to bat for us on the Mars imagery, we got 70,000 images because Mike Malin was scared to death, and NASA behind him, that John McCain would begin to delve and dig and probe beneath the surface as to why these pictures were being held for years past the contract date for Mike Malin.
+What was so interesting about the hearing that I've been watching, you know, with Goldin and the senators is how all the senators kept talking about how Dennis Tito, visiting the station on his own nickel, was somehow demeaning this world-class research facility, which in the same hearings they pointed out can't do any research because it's only got three astronauts and two and a half of them are required to simply keep the thing in orbit. So Barbara Mikulski, you know this very intriguing lady who was demeaning Tito at every breath, was making the point that well, how can you do any real research if you only have half an astronaut devoted to doing research, Dr. Goldin?
+
+[03:03:34] Art Bell:  
+Mm-hmm.
+
+[03:03:35] Richard C. Hoagland:  
+And of course the questions were never answered. You know this is all well and good, but we need to do something in the political realm to kickstart this thing further along than it is tonight, and I have two recommendations. One is our old friend John McCain. When we needed John McCain to come out and go to bat for us on the Mars imagery, we got 70,000 images because Mike Malin was scared to death, and NASA behind him, that John McCain would begin to delve and dig and probe beneath the surface as to why these pictures were being held for years past the contract date for Mike Malin.
 
 [03:04:13] Art Bell:  
 Yes. Yes.
@@ -2630,7 +2642,7 @@ Absolutely don't. Bill Nelson, the congressman, said, "Damn it, everybody who's 
 Right.
 
 [03:14:23] David Livingston:  
-The Saudi Arabian prince, when he flew over the Middle East, he said, "There's no boundaries between the Arabs and Israel. What are we doing having this fighting?" And he said, paragraph after paragraph at it. He was totally transformed, and maybe that's what this is all about. That that the power that is derived from political systems that are still in place today, from the geopolitical state, maybe that power just can't be weakened in any way. And when you see the Earth and you have this overview effect, that's what it's called, and this transformational experience. Even the astronauts have it. The Russians have it. Maybe they just can't afford to let people have that because the power for transforming this planet will be so phenomenal. Like Patch Adams was talking about.
+The Saudi Arabian prince, when he flew over the Middle East, he said, "There's no boundaries between the Arabs and Israel. What are we doing having this fighting?" And he said, paragraph after paragraph at it. He was totally transformed, and maybe that's what this is all about. That that the power that is derived from political systems that are still in place today, from the geopolitical state, maybe that power just can't be weakened in any way. And when you see the Earth and you have this overview effect, that's what it's called, and this transformational experience. Even the astronauts have it. The Russians have it. Maybe they just can't afford to let people have that because the power for transforming this planet will be so phenomenal. Like Patch Adams was talking about the other night.
 
 [03:15:09] Art Bell:  
 You know what? You know what? I've never heard this one before, but I think you're right, and I'm going to consider it carefully.

@@ -1615,10 +1615,10 @@ A baby girl.
 Yeah. Now I was shocked at the time, and I said, "This is the very first time that I've had this very strong, distinct sensation that the dream was going to be true, and it came out something different." But then, you know, a day or two later, I thought, "Hey, this is only the first child." And Art, indeed, I have a beautiful, wonderful child, my firstborn, who is a girl, Alicia. But Art, the next two children I had were boys.
 
 [01:33:00] Art Bell:  
-Boys,
+Boys.
 
 [01:33:00] Jeffrey Long:  
-And that nailed it. At that point in time, I really got it. At least there was a sensation associated with upon awakening that I'd never experienced before. That meant that it was going to be real or true. All right.
+Yeah. And that nailed it. At that point in time, I really got it. At least there was a sensation associated with upon awakening that I'd never experienced before. That meant that it was going to be real or true. All right.
 
 [01:33:12] Art Bell:  
 Yes.
@@ -2165,7 +2165,7 @@ Yes.
 All right, Tricia.
 
 [02:16:01] Tricia McGill:  
-Okay, really fast. I know we're running out of time. Anybody that wants to see, hear this, or read this whole story can go to our website and check it out. But I will just tell you, this is very interesting. This is one of the most unique and terrifying NDEs I've ever heard of.
+Okay, really fast. I know we're running out of time. Anybody that wants to see, hear this, or read this whole story can go to our website and check it out. But I will just tell you, this is very interesting. This is one of the most unique and terrifying NDEs I've ever heard of. Back in-
 
 [02:16:17] Jeffrey Long:  
 Trish, this is very scary too. I think we should advise the listeners there that this is spooky.
@@ -2173,11 +2173,17 @@ Trish, this is very scary too. I think we should advise the listeners there that
 [02:16:22] Tricia McGill:  
 Okay.
 
-[02:16:23] Jeffrey Long:  
+[02:16:23] Art Bell:  
 All right.
 
 [02:16:23] Tricia McGill:  
-Back in 1969, a gentleman by the name of Keith was in Vietnam, and he was doing his patriotic duty, and he was also a Green Beret trainer of combat. And because you know, in high school and everything, he was kind of the very competitive, macho, testosterone-driven young man, and was excelling in all kinds of sports. He had this really competitive edge. So when he went into the Green Beret, he carried that competitive edge over and was really tough and macho. And he trained men to be tough and macho too, and kill numbers made all the difference. And he'd never considered his enemy or victims, as you might call them, to be anything but just numbers, kind of like you know he was just getting more callous by the day. Well, anyway, at one point in time, he did get hit by a mortar round, and he saw himself basically outside of his body. That's an OBE start, you know, start of an NDE.
+Back in
+
+[02:16:24] Jeffrey Long:  
+All right.
+
+[02:16:24] Tricia McGill:  
+1969, a gentleman by the name of Keith was in Vietnam, and he was doing his patriotic duty, and he was also a Green Beret trainer of combat. And because you know, in high school and everything, he was kind of the very competitive, macho, testosterone-driven young man, and was excelling in all kinds of sports. He had this really competitive edge. So when he went into the Green Beret, he carried that competitive edge over and was really tough and macho. And he trained men to be tough and macho too, and kill numbers made all the difference. And he'd never considered his enemy or victims, as you might call them, to be anything but just numbers, kind of like you know he was just getting more callous by the day. Well, anyway, at one point in time, he did get hit by a mortar round, and he saw himself basically outside of his body. That's an OBE start, you know, start of an NDE.
 
 [02:17:32] Art Bell:  
 Sure.
@@ -2270,7 +2276,13 @@ How are you doing? It's very interesting that you have this subject tonight beca
 Well, what happened to you?
 
 [02:23:59] Caller 5:  
-Well, I was in the Marine Corps, and in between 1975 and 1973, and I remember I was up around Hue City and Pleiku, and I was at the Special Forces encampment there. And I'm going to try to put, you know, I get all choked up when I talk about it and everything like that. But you have to bear with me. I remember we was being overrun. I remember a lot of firing and a lot of firefighting, everything like that was going on.
+Well, I was in the Marine Corps, and in between 1975 and 1973, and I remember I was up around Hue City and Pleiku, and I was at the Special Forces encampment there.
+
+[02:24:10] Art Bell:  
+Mm-hmm.
+
+[02:24:11] Caller 5:  
+And I'm going to try to put, you know, I get all choked up when I talk about it and everything like that. But you have to bear with me. I remember we was being overrun. I remember a lot of firing and a lot of firefighting, everything like that was going on.
 
 [02:24:23] Art Bell:  
 Was this Tet?
@@ -2296,14 +2308,14 @@ So you saw other men that had been shot too.
 [02:26:38] Caller 5:  
 Absolutely. I mean, we was almost being overrun. I seen other people there, and I was seeing the action that was going on and everything else like this. Now this is going to get into where that movie Ghost was, or something like that. But I've told this story for years.
 
-[02:26:51] Art Bell:  
-Yeah.
+[02:26:51] Tricia McGill:  
+Yeah, go-
 
 [02:26:51] Caller 5:  
 I've seen things come up out of the ground.
 
-[02:26:54] Art Bell:  
-Yeah.
+[02:26:53] Tricia McGill:  
+Ooh.
 
 [02:26:54] Caller 5:  
 And start grabbing people that were standing around in the bodies.
@@ -2312,7 +2324,13 @@ And start grabbing people that were standing around in the bodies.
 My God.
 
 [02:26:57] Caller 5:  
-And they were screaming horribly as they were being taken away. You know, and they just vanished. But they would, they weren't liking it too much.
+And they were screaming horribly as they were being taken away. You know,
+
+[02:27:00] Tricia McGill:  
+Ooh.
+
+[02:27:01] Caller 5:  
+And they just vanished. But they would, they weren't liking it too much.
 
 [02:27:04] Tricia McGill:  
 You mean like those little goblins in the Ghost?
@@ -2321,7 +2339,7 @@ You mean like those little goblins in the Ghost?
 No, it was like shadows.
 
 [02:27:08] Tricia McGill:  
-Shadows, ooh.
+Shadows. Ooh, gosh.
 
 [02:27:09] Caller 5:  
 It was like shadows. I can't. You couldn't hardly see them, but I know when they touched those people who were standing there, they didn't like it at all. And I seen this great light come, and had other little lights, and everything like that. And they were picking up people. It was like you know sucking them up, and I can't explain it. But they weren't liking it too much neither. And as I was standing there by my body, I looked down at it again, and I had this sickening feeling inside of me because it was like when I was looking at it, I didn't. It was like a grave. It was like you know I was released from something, and I looked over my shoulder, and there came this curtain, and this curtain was like you couldn't see the end of it, and you couldn't see the height it, but you could see it moving, and it was moving across the land and that. And I'm standing, and I look back down on my body again. About time I turned around, it went past me.

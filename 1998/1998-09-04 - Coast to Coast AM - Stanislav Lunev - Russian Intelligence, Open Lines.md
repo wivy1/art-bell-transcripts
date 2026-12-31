@@ -227,7 +227,7 @@ Yeah.
 Well, according to the book, it involves a destroyer escort, which encountered a submarine UFO, it had a firefight with the UFO.
 
 [00:27:57] Art Bell:  
-Wait a minute, a submarine UFO.
+Hey, wait a minute, a submarine UFO.
 
 [00:28:00] Caller 4 (Red):  
 Right.
@@ -245,7 +245,19 @@ Well, normally submarine UFOs are referred to as the enemy.
 Well,
 
 [00:28:30] Art Bell:  
-I mean they're enemy submarines, so I'm trying to grasp what you're saying here. Are you talking about like the classical in the air alien UFO under only underwater?
+I mean they're enemy submarines.
+
+[00:28:32] Caller 4 (Red):  
+Right.
+
+[00:28:32] Art Bell:  
+So I'm trying to grasp what you're saying here. Are you talking about like the classical in the air alien UFO
+
+[00:28:39] Caller 4 (Red):  
+It was both.
+
+[00:28:39] Art Bell:  
+Under, only underwater?
 
 [00:28:41] Caller 4 (Red):  
 It was both underwater and in the air.
@@ -362,13 +374,25 @@ Yeah.
 No, I didn't see it, and I'm killing myself for that. I mean, there was one thing I really wanted to see, and I missed it.
 
 [00:31:35] Caller 5 (Robert):  
-That is the producers. If you can get them on your show, because I saw it really was eerie when we were looking at the tape from a security camera at a Dillard's department store. We were looking out into the yard where all of the cars were parked, and there were four automobiles. No one was in the automobile simultaneously. They moved to another place.
+That is the producers. If you can get them on your show, because I saw it really was eerie when we were looking at the tape from a security camera at a Dillard's department store. We were looking out into the yard where all of the cars were parked, and there were four automobiles.
+
+[00:31:52] Art Bell:  
+Ah!
+
+[00:31:54] Caller 5 (Robert):  
+No one was in the automobiles.
+
+[00:31:55] Art Bell:  
+Ah, here we go.
+
+[00:31:56] Caller 5 (Robert):  
+Simultaneously they moved to another place.
 
 [00:31:58] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:31:59] Caller 5 (Robert):  
-I mean, it was really
+I mean, it was really eerie.
 
 [00:32:00] Art Bell:  
 Sure they did, Robert. Come on.
@@ -383,7 +407,7 @@ Yeah. Come on now. We got into a discussion based on this last night about what 
 Right.
 
 [00:32:19] Art Bell:  
-And some guys faxed and said, "Well, if there is going to be a war, then your son should be a general because he sure did slay that metro." All right, Robert, thank you. Which I thought was rather cruel. East of the Rockies, you're on the air. Hello.
+And some guy sent me a fax and said, "Well, if there is going to be a war, then your son should be a general because he sure did slay that metro." All right, Robert, thank you. Which I thought was rather cruel. East of the Rockies, you're on the air. Hello.
 
 [00:32:38] Caller 6 (Kevin):  
 Hello. Okay. Hi, this is Kevin from Minnesota.
@@ -827,7 +851,7 @@ Oh my! All right. So the mission of these agencies, this many agencies that were
 All types of information which could be used by commanders in planning of future war and actually in real war against any other country in the world. Plus, not only information gathering but active measures by special operation forces commanders.
 
 [00:56:27] Art Bell:  
-Are you still alive?
+Why are you still alive?
 
 [00:56:31] Stanislav Lunev:  
 I don't know. Good question.

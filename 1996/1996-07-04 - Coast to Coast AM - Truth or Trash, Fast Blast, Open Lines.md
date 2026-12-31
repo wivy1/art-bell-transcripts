@@ -863,7 +863,13 @@ Is using bats as bombs.
 Wait a minute! Wait a minute! You mean bats, like bats that fly around at night?
 
 [00:44:36] Caller 20 (Bill):  
-Yes. They were experimenting because bat bombs. Yes.
+Yes. They were experimenting because-
+
+[00:44:39] Art Bell:  
+Bat bombs?
+
+[00:44:39] Caller 20 (Bill):  
+Yes.
 
 [00:44:40] Art Bell:  
 How would you make a bat bomb?

@@ -684,10 +684,10 @@ So where does that leave you standing? Did they threaten you?
 No, I don't think the organization. I've been in. I've been in contact with the organization before. I took quite a number of trips over the years after I left the Air Force into Europe, and it was always a three to five hour setting session every time I came back, wanting to know exactly who I talked to, where I went, and what I did.
 
 [00:54:27] Art Bell:  
-And
+Mm-hmm.
 
 [00:54:28] Dan:  
-Finally, that quit about 10 or 11 years ago, and so I felt that maybe it had finally gone away. But it's one of those things that I don't think it ever goes away.
+And finally, that quit about 10 or 11 years ago, and so I felt that maybe it had finally gone away. But it's one of those things that I don't think it ever goes away.
 
 [00:54:41] Art Bell:  
 Huh. When you say lifting body, can you give us any more than that? Lifting body, lifting body.
@@ -1143,10 +1143,10 @@ I agree. I would say it's all.
 It's all. I wouldn't, because I would say the result of all would be two or three times the number of addicts, or even more than we have now.
 
 [01:26:56] Caller 9:  
-Actually, history does not bear that out. They
+Actually, history does not bear that out. They said the same thing-
 
 [01:26:59] Art Bell:  
-It does, sir.
+Oh, yep, yep. Yes, it does, sir.
 
 [01:27:02] Caller 9:  
 With alcohol.
@@ -2331,7 +2331,7 @@ I think he should. I was kind of got wrapped up in a little problem in Central A
 There were a lot of problems in Central America in the late '80s.
 
 [02:20:34] Caller 29:  
-Yeah, we were going to go public with something about some soldiers down there.
+Yeah, we were going to go public with something about some soldiers down there, and-
 
 [02:20:37] Art Bell:  
 Listen, can I ask you to hold?
@@ -2352,10 +2352,16 @@ Oh, not too many secrets, Art. Not too many secrets. No, we were going to go pub
 Yes, sir.
 
 [02:22:55] Caller 29:  
-We went after a gentleman by the name of Pablo Escobar, who is now
+We went after a gentleman by the name of Pablo Escobar, who is now-
 
 [02:22:59] Art Bell:  
-We know we know where he is.
+We know-
+
+[02:23:00] Caller 29:  
+Deceased.
+
+[02:23:00] Art Bell:  
+We know where he is.
 
 [02:23:01] Caller 29:  
 Yeah. And we had the second time we went down after him, I lost three people, and the government told their families and all that good stuff. It was all a training accident. They weren't any combat roles.

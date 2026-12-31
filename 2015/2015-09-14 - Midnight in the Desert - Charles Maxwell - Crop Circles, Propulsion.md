@@ -338,7 +338,7 @@ Ah, yes.
 So what is the code? How did you break it?
 
 [00:39:02] Charles Maxwell:  
-I actually don't make that claim. Art. I claim that I found something. We definitely were able to articulate some circles and pull out some blueprints that we then we did our best to bring those into the real world through a very long two-year R and D process, working with aerospace engineers. But in terms of the code actually being properly broken, I think the man you should talk to is Nassim Haramein because he has a much a greater kind of understanding of the holistic code. Crop circles confirm this code, but he finds it many other places as well, like the Bible and in the geometry of various cells and processes. So he's a fantastically
+I actually don't make that claim. Art. I claim that I found something. We definitely were able to articulate some circles and pull out some blueprints that we then we did our best to bring those into the real world through a very long two-year R and D process, working with aerospace engineers. But in terms of the code actually being properly broken, I think the man you should talk to is Nassim Haramein because he has a much a greater kind of understanding of the holistic code. Crop circles confirm this code, but he finds it many other places as well, like the Bible and in the geometry of various cells and processes. So he's a fantastically gifted fellow.
 
 [00:39:48] Art Bell:  
 Yes. I understand you ran your work by him, and with a couple of modifications, he showed you how this ship could be or drive could be made to work.
@@ -416,7 +416,13 @@ Yes, if you look at the design, Art, it's very saucer-like. And again, I said, w
 How many crop circles actually went into what was the final design?
 
 [00:44:36] Charles Maxwell:  
-Yeah, initially it was 8 to 10, but we had to narrow that down to three because our criteria were so strict.
+Mm-hmm. Yeah, initially it was 8 to 10.
+
+[00:44:39] Art Bell:  
+Eight.
+
+[00:44:40] Charles Maxwell:  
+But we had to narrow that down to three because our criteria were so strict.
 
 [00:44:45] Art Bell:  
 Okay.
@@ -848,7 +854,13 @@ Yeah, hi, Art. Hi, Charles. It's Scott in San Diego.
 Hi, Scott.
 
 [01:17:25] Caller 3 (Scott):  
-And I've got a question for Charles about crop circles and something he said earlier made me think of this. I wonder if crop circles are meant to help us in these times of global climate change and with the recent incursion of genetically modified foods. He said something about reports of protein increases in the affected grains in the circles. So, given that, that kind of makes sense.
+And -
+
+[01:17:25] Charles Maxwell:  
+Evening.
+
+[01:17:26] Caller 3 (Scott):  
+I've got a question for Charles about crop circles and something he said earlier made me think of this. I wonder if crop circles are meant to help us in these times of global climate change and with the recent incursion of genetically modified foods. He said something about reports of protein increases in the affected grains in the circles. So, given that, that kind of makes sense.
 
 [01:17:52] Charles Maxwell:  
 Yeah, that's a great point, mate. And let me direct you to the real science again. And there was article. There's a peer-reviewed article by the late W. C. Levengood in a journal called Physiologia Plantarum, which is a Dutch publication. And this is issue 92. And the article is called "Anatomical Anomalies in Crop Circle in Crop Formation Plants." I'm sorry, and it goes into these protein discoveries, the yields, but it's very simple. All that Mr. Levengood did was that he took controls from outside the circle and he grew them. He germinated the seeds, and then he went to what's called the shadow of a former circle, where we knew there'd been a really interesting crop circle the year before, and he did that again with that. And this was done statistically, so they did it with tens of thousands of plant samples. This was not random; it was very scientific, and that's what they found. They found that they they actually they're stronger, healthier. They have 20% to 30% more protein, and you can see this in the side-by-side comparisons that Levengood provided, which are in our film as well, actually. So you can literally see that the crop circle affected plants. They just they're just taller and healthier and more vital. So that's what we found.

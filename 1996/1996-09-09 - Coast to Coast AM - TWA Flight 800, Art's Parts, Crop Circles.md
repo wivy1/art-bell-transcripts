@@ -37,7 +37,13 @@ I would like to know who's responsible for all these damn hurricanes.
 Oh, I don't know. Some crazy men and women who's coming down this way.
 
 [00:22:23] Art Bell:  
-That somebody. Yeah, it's Hortense's fault. I don't know.
+That some-
+
+[00:22:24] Caller 1:  
+Hortense for one.
+
+[00:22:24] Art Bell:  
+Somebody. Yeah, it's Hortense's fault. I don't know.
 
 [00:22:27] Caller 1:  
 Anyway, right now, you know, St. Thomas really has not recovered from Marilyn.
@@ -655,7 +661,7 @@ It is yes.
 Yeah, this is Maja from Jacksonville, Florida.
 
 [00:56:13] Art Bell:  
-How you
+How you doing?
 
 [00:56:15] Caller 10 (Maja):  
 Yeah, I heard a while back you were it had an episode of Dreamland with vampires about vampires.
@@ -3321,7 +3327,7 @@ So he built his home, and so well, the other night, you know, that storm, I was 
 Yes.
 
 [02:44:48] Caller 35 (Beth):  
-So he lost part of his roof on his home.
+So he lost part of his roof on his new home.
 
 [02:44:51] Art Bell:  
 Sorry to hear that.
@@ -3423,10 +3429,16 @@ Got a question for you. It was probably about six weeks ago on your show. someon
 That was Richard C. Hoagland, and he came back later and documented that. Indeed, it is true.
 
 [02:46:47] Caller 36 (Brian):  
-Okay, was the media ever able to hold that?
+Okay, was it- did the media ever get a hold of this?
 
-[02:46:49] Art Bell:  
-Now I don't know that it was shot down by a missile. They didn't. They didn't specify that certainly, but it did. It did go down.
+[02:46:48] Art Bell:  
+Well, I don't- I don't- well, now I don't know that it was shot down by a missile.
+
+[02:46:52] Caller 36 (Brian):  
+Uh-huh.
+
+[02:46:52] Art Bell:  
+They didn't. They didn't specify that certainly, but it did. It did go down.
 
 [02:46:56] Caller 36 (Brian):  
 Yeah,

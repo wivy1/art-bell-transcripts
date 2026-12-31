@@ -32,10 +32,13 @@ And frankly, I'm I don't want to say I came kicking and screaming into this, but
 At this point, restricting childhood traumas to the ones in this life.
 
 [00:03:13] Michael Newton:  
-Exactly. What happened to me, Art, was that my first case. I had a gentleman who came to me who complained of having sharp pains in his side, and he told me that he was considered by doctors to be someone with a psychosomatic illness. All his X-rays proved to be fine, and
+Exactly. What happened to me, Art, was that my first case. I had a gentleman who came to me who complained of having sharp pains in his side, and he told me that he was considered by doctors to be someone with a psychosomatic illness. All his X-rays proved to be fine.
 
-[00:03:37] Michael Newton:  
-He didn't come to me particularly for past lives at all. Or I think I would have rejected him. He came to simply discuss his other problems, which involved depression and so forth, and during the course of my intake interview, this pain came up, and that that he had been living with since childhood.
+[00:03:35] Art Bell:  
+Mm-hmm.
+
+[00:03:35] Michael Newton:  
+And he didn't come to me particularly for past lives at all. Or I think I would have rejected him. He came to simply discuss his other problems, which involved depression and so forth, and during the course of my intake interview, this pain came up, and that that he had been living with since childhood.
 
 [00:03:55] Art Bell:  
 Right.
@@ -44,7 +47,13 @@ Right.
 So I felt that I could work with that, and we could deal with some of those events that happened early on in his life that he couldn't recall, and I could work in his subconscious mind for that. It turned out this particular subject went in very deep, very quickly. He was very somnambulistic. He's is what we call a subject that is a very excellent hypnosis subject because they almost get ahead of you. They go so deeply, so quickly. I finally, in frustration, after working with his childhood a long time, asked him to go to the source of his pain, and come to find out that he's on the battlefields of France in World War One, so you know, being the skeptic that I am, the pragmatist that I am, the poor man is dying in the mud, and I'm asking him about his name, rank, and serial number.
 
 [00:04:43] Art Bell:  
-Yes, doctor, it must have raised even being a doubter. It must have raised the hairs on the back of your neck to suddenly, yeah,
+Yes, doctor, it must have raised even being a doubter. It must have raised the hairs on the back of your neck to suddenly-
+
+[00:04:49] Michael Newton:  
+It did.
+
+[00:04:49] Art Bell:  
+Yeah.
 
 [00:04:50] Michael Newton:  
 It did, and that's a very excellent way to describe it, Art. That's exactly what it did. I said, "My God, have I entered this field almost without knowing it?" And I know something of history. And when he explained about his division, I asked him, you know, to tell me about his particular division, what battle he was fighting in, and so forth. And he was so deadly accurate, you know, that from that case, I had to realize that there was something to this that I had been ignoring, but I must tell you this, Art, to kind of close out your question. It was a number of years before a case that was rather similar in terms of someone who went in very deep, very quickly introduced me to the spirit world. This was a whole separate form of technique that I had to learn to get into the spirit world.
@@ -152,13 +161,19 @@ Why did you believe in nothing? Nearly everybody I've ever met believes in somet
 I know, and I'm ashamed to admit it. But I, for many years, when in childhood, I had a very difficult childhood. I was kind of on my own from age five on. I had a very tough childhood. I just didn't believe there was anybody out there protecting me. That that if there if a God exists, it was within me, and I and and you know, and the higher power was in myself, and nobody was helping me. And I saw things like accidents that you and I have just been talking about, and I said, you know, if there was a God, this sort of thing wouldn't happen. Therefore, there must not be a God. And I felt also that when we died, we would just simply go into oblivion. We had one life, and that was it. It was all over. And although I did study a lot of philosophy over the years, and I just you know, it wasn't until I began working with my clients, many of whom were atheists who came to me, others were quite religious, and all spectrums in between, and all of them, once I had them into deep hypnosis, had the same thing to tell me, that I began to be convinced. Because I was doing the research. If someone else had done the research, I might question it. But because I did the research, and I know the thousands upon thousands of hours that I have spent on this, that it must be true what they're telling.
 
 [00:16:14] Art Bell:  
-All right, let us for a second stay with flight 800, since we're using that. Okay. Does this mean then that no matter how many explosive sniffing detectors and dogs and searches and things they do, if flight 800 was meant to come out of the sky, and take those people onward. It will happen no matter what.
+All right, let us for a second stay with flight 800, since we're using that.
+
+[00:16:18] Michael Newton:  
+Okay.
+
+[00:16:18] Art Bell:  
+Does this mean then that no matter how many explosive sniffing detectors and dogs and searches and things they do, if flight 800 was meant to come out of the sky, and take those people onward. It will happen no matter what.
 
 [00:16:36] Michael Newton:  
-Well, you know, there is a little bit of a variable to that. We have free will. There is an element of free will in karma. Now, there are people who were supposed to board that flight who did not board the flight for a number of reasons. Now, one could argue then that the law of karma is not set fully in concrete because that we have decisions that we can freely arrive at on major paths. We have offshoots of it. It would be difficult for me, Art, to tell you about the people who did not board the flight unless they unless I you know there was some reason why they didn't board the flight unless I had a chance to
+Well, you know, there is a little bit of a variable to that. We have free will. There is an element of free will in karma. Now, there are people who were supposed to board that flight who did not board the flight for a number of reasons. Now, one could argue then that the law of karma is not set fully in concrete because that we have decisions that we can freely arrive at on major paths. We have offshoots of it. It would be difficult for me, Art, to tell you about the people who did not board the flight unless they unless I you know there was some reason why they didn't board the flight unless I had a chance to-
 
-[00:17:22] Art Bell:  
-Yes would they making make an interesting study those people who didn't board the flight
+[00:17:21] Art Bell:  
+Would th- would- yes, would they making- make an interesting study, those people who didn't board the flight?
 
 [00:17:28] Michael Newton:  
 Yes.
@@ -545,7 +560,7 @@ I have never, never heard of such an instance. I, you know, I can't say a hundre
 All right. You remember a movie called The Seventh Sign with Demi Moore?
 
 [00:52:33] Michael Newton:  
-Yes, I don't. I don't think I saw that, but I heard about.
+Yes, I don't. I don't think I saw that, but I heard about, I think.
 
 [00:52:37] Art Bell:  
 Well, all right. The idea was simple that the end times were upon us, and what was called the Guf, I think, is described as a Guf, was empty. There were no more souls, so things were beginning to come to an end. And it's always a subject when you talk about reincarnation. We continually increase our population.
@@ -559,8 +574,11 @@ Is there an endless supply of souls?
 [00:53:00] Michael Newton:  
 Yes. Art, this is a question that I'm asked at almost every lecture that I give.
 
+[00:53:04] Art Bell:  
+Of course.
+
 [00:53:04] Michael Newton:  
-Of course. And it makes sense that you would ask such a question because, after all, let's just put this into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
+And it makes sense that you would ask such a question because, after all, let's just put this into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
 
 [00:53:24] Art Bell:  
 Exactly.
@@ -617,7 +635,13 @@ The soul self would it ever choose suicide to learn something, or perhaps be pre
 The idea of suicide is really not. Certainly, it's a part of what we may experience in our destiny. But usually, I find that souls who have committed suicide in past lives, the first thing they say is, "I can't use this expletive on the air," but it's you know, "Oh darn, what have I done?" Because they know that they're probably going to have to go back and relive the lesson all over again in another body, in another time and place. It's counterproductive. Aside from all the grief that you leave behind you when someone does commit suicide, in terms of loved ones who feel almost cheated because they wanted to work you know with an individual harder perhaps who who committed suicide and they weren't given that chance. There's this whole karmic concept, not punishment, mind you, but that they just have to come and do the lesson over.
 
 [00:56:41] Art Bell:  
-All right, doctor, very good answer, but let me give you a harder form of the question. We've all had these discussions, I presume, with our loved ones. I have with my wife, and I once told her, you know, if I had a fatal disease, different issue. It is, but I want to raise it.
+All right, doctor, very good answer, but let me give you a harder form of the question. We've all had these discussions, I presume, with our loved ones. I have with my wife, and I once told her, you know, if I had a fatal disease-
+
+[00:56:56] Michael Newton:  
+Different issue, Art.
+
+[00:56:57] Art Bell:  
+It is, but I want to raise it.
 
 [00:56:59] Michael Newton:  
 Let's talk about it.

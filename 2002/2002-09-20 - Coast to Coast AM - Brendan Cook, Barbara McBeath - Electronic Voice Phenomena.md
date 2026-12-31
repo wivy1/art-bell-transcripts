@@ -2042,7 +2042,7 @@ And we've been on plenty of investigations where we've been told to get out, and
 I think people's fear is what would injure them worse than any typical ghost activity.
 
 [01:56:04] Art Bell:  
-To you, maybe typical ghost activity, not to me. I mean, when you
+To you, maybe typical ghost activity, not to me. I mean, when you get-
 
 [01:56:09] Barbara McBeath:  
 Art, I want you to go out with us sometime.
@@ -2831,10 +2831,10 @@ Yeah. Now there's also other guests have theorized that possibly the ghostly rea
 Caller, just a quick question: How do you determine the age of accountability to be eight or nine?
 
 [02:31:17] Caller 11:  
-Well, that's this is what the experts who study this stuff. I mean, most people know that when a kid is four or five, they really, you know, they're innocent. They don't know that they're doing wrong, but at a certain point, but
+Well, that's this is what the experts who study this stuff. I mean, most people know that when a kid is four or five, they really, you know, they're innocent. They don't know that they're doing wrong, but at a certain point a child learns.
 
 [02:31:28] Art Bell:  
-According to that, yeah. But if your logic is correct, then a child of nine or ten who commits murder should face penalties as a full adult if they've got accountability.
+Yeah, but according to that, yeah. But if your logic is correct, then a child of nine or ten who commits murder should face penalties as a full adult if they've got accountability.
 
 [02:31:41] Caller 11:  
 Well, yeah. Well, don't shoot the messenger. I didn't set up the system. I'm just saying, you know, this is one possibility that if these are kids that have hit that age of accountability but haven't had enough time to do a whole lot wrong, they are getting stuck in this realm. I'm not the one who set it up. Don't blame me for it.

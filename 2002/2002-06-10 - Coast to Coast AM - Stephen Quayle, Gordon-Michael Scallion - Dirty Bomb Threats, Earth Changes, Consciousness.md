@@ -353,31 +353,31 @@ Well, I think the reason is is that they needed something to show that, with all
 They needed a victory.
 
 [00:28:03] Stephen Quayle:  
-They needed a victory, and by the way, you know, they're still trying to connect the dots, and we're like tonight on your show, we're painting in the Mona Lisa.
+They needed a victory, and by the way, you know, they're still trying to connect the dots, and we're like tonight on your show, we're painting in the Mona Lisa, okay?
 
 [00:28:11] Art Bell:  
-Okay. Well. No,
+Yeah, I- Well.
 
 [00:28:13] Stephen Quayle:  
-No, I would say that. You know, the thing is is that understand that bureaucracy is its own worst enemy because the left hand doesn't know what the right hand is doing, and then everybody's got a turf war. And I tell them, you guys better quit fighting over your turf.
+No, no, I would say that. You know, the thing is is that understand that bureaucracy is its own worst enemy because the left hand doesn't know what the right hand is doing, and then everybody's got a turf war. And I tell them, you guys better quit fighting over your turf.
 
 [00:28:26] Art Bell:  
 Maybe the Mona Lisa, if you've learned to love the bomb.
 
 [00:28:28] Stephen Quayle:  
-Yes. Or you know, or basically, it's Dr. Strangelove.
+Yes. Or you know, or basically, it's Dr. Strangelove-
 
 [00:28:32] Art Bell:  
 That sounds more like it.
 
-[00:28:33] Stephen Quayle:  
-Late night radio.
+[00:28:32] Stephen Quayle:  
+does, you know, late night radio.
 
 [00:28:34] Art Bell:  
 That's more like it, Dr. Strangelove.
 
-[00:28:36] Stephen Quayle:  
-But I think you know one of the things that I want to recommend too-a really important book. I didn't write it, okay? So, and you've had Philip Hoag on your show before.
+[00:28:35] Stephen Quayle:  
+Yeah. But I think you know one of the things that I want to recommend too-a really important book. I didn't write it, okay? So, and you've had Philip Hoag on your show before.
 
 [00:28:44] Art Bell:  
 Oh, of course.
@@ -542,10 +542,10 @@ How do you feel about that?
 Well, I think it's a waste of time and effort. He's he basically someone who's planning a radiological release in the United States that's going to kill you know ten thousand minimum, seventy, eighty thousand maximum. One of the standard release. The bottom line is is that he's obviously an enemy, and you know I'm surprised they just don't take the guy out and shoot him.
 
 [00:38:00] Art Bell:  
-Well, they probably want information
+Well, they probably want information.
 
 [00:38:02] Stephen Quayle:  
-After that. Are you know they have 100 people supposedly that were you know captured of Al Qaeda, Taliban, et cetera. Yet why again after 30 days do they now just bring it out? We just answered that, and I think the other thing that people need to ask themselves: Why? Why do they not go after the source? We know the source of Al Qaeda and Taliban is hanging out in Pakistan, and instead of trying to ride the fence, we need to tear the fence down and grab the bad guys.
+After that, Art. You know they have 100 people supposedly that were you know captured of Al Qaeda, Taliban, et cetera. Yet why again after 30 days do they now just bring it out? We just answered that, and I think the other thing that people need to ask themselves: Why? Why do they not go after the source? We know the source of Al Qaeda and Taliban is hanging out in Pakistan, and instead of trying to ride the fence, we need to tear the fence down and grab the bad guys.
 
 [00:38:30] Art Bell:  
 A lot of them have moved. I've heard into Kashmir.
@@ -623,7 +623,7 @@ Correct.
 Welcome back. It's been a long, long time. Gosh, it's been a long time, Gordon.
 
 [00:45:59] Gordon-Michael Scallion:  
-Yeah, it's over here. This is our annual get together.
+Yeah, it's over a year. This is our annual get-together.
 
 [00:46:02] Art Bell:  
 Yeah, about annual, I guess that's about what we do. Gordon, it's inevitable. I added a station tonight in Akron, Ohio. We're way over 500 affiliates now, strong. A lot of people will never have heard your voice before, and I guess it's incumbent on us to give them the quick 101 of what happened to you. In other words, why you're here tonight, why you're able to see the future? Why you're able to do things that other people think are impossible? Something happened to you, and I guess you have to describe it a little bit.
@@ -791,10 +791,10 @@ The images that had been flashing across the room had just disappeared, and at t
 Was it an assuring image? Was it a concerning image? How did it hit you?
 
 [01:07:23] Gordon-Michael Scallion:  
-At this point, the images were happening so fast, or had been happening so fast, that there wasn't a time for me to react, even thinking consciously about is this good or bad, is this fearful. I just, I was just drawn to it. It was kind of like I was a deer with headlights on me, you know. And the only way I can describe it, frozen.
+At this point, the images were happening so fast, or had been happening so fast, that there wasn't a time for me to react, even thinking consciously about is this good or bad, is this fearful. I just, I was just drawn to it. It was kind of like I was a deer with headlights on me, you know. And the only way I can describe it-
 
-[01:07:46] Art Bell:  
-The, I think it was the quail look.
+[01:07:45] Art Bell:  
+Frozen. The, I think it was the quail look.
 
 [01:07:50] Gordon-Michael Scallion:  
 Yeah, it was, you know, was mesmerizing. I mean, I was just totally drawn to it, and then all of a sudden, and all during this time, there was no audible sounds that I was hearing at all, nothing. I mean, the TV was running, but I could not hear the TV, couldn't see the TV, was it was blocked out, couldn't see anything around the bed. I mean, I couldn't see to the left. You know, my visions of the door were gone. I could. I was only aware of a small vision, which was, which is, the bed, and at the foot of the bed, where this image of this woman was. And all of a sudden, I could hear her talking in my. And at that point, I didn't know if I was hearing her with my ears or in my mind. I could just. I just know that she was talking to me, and she was telling me that I needed to observe and remember. She kept repeating that phrase. You must observe, and remember. And then all of a sudden, the images popped back up, and I started seeing pictures of the Earth from space, looking back down at Earth, and I could see the Earth rotating fairly quickly, and then all of a sudden it would kind of zoom in, and I would see parts of North America, which I easily recognized, except that it didn't really look like it does today. You know, the United States was separated by a waterway. It was like divided into two: Eastern United States and Western United States.
@@ -1016,7 +1016,7 @@ All right. Well, that's an obvious question, and they'll slay me if I don't ask 
 Well, I last year I started sharing insights that I saw that were building for this year, and so noted that we would be involved in a Middle East crisis and also terrorism, and that would touch our shores. And we're starting to see the you know that that has already occurred, of course, with 9/11. But what we have to do is we have to look back at a much bigger picture of what's really going on? What is the energy behind all of this stuff that's going on? And you know what's really happening can be focalized into a to a place in the world, you know, specifically the Middle East, where dynamics are such that it is been you know it's been going through hatred for millennia. You know, this is not a new thing. This is not the this is not you know this century. This thing goes back so many years, thousands and thousands of years, and so this hatred is now moving out into the world, and it will. I mean, it's affected us. Will we have a dirty bomb? I don't think we'll have a dirty bomb. That's not something I've seen. And from a terrorist point of view, I think there'll be more simpler things. I think you know we're going to experience more. I don't have a date on these things, but my sense is is that you know before this year is out, we are going to experience more events. But I don't think they're going to be the kind of huge events of the past, like you know like airline is being hijacked as a grand play. So you know while everybody's focusing on the next, what's the next grand play going to be, and how can we stop it, like the dirty bomb, I think we're going to see more of things that we see in Israel, more of the suicide bomber, because we are already at a point of fear throughout our nation, and it's affected the markets very seriously, the economic markets.
 
 [01:40:37] Art Bell:  
-Well, sir.
+Boy, I'll say.
 
 [01:40:38] Gordon-Michael Scallion:  
 So everybody, you know, the everybody's sitting there just and they're afraid to make long-term commitments. Manufacturing is you know they want to sell their goods, but they're afraid to make long-term commitments. So everybody's looking for give it give me profits now, so I can show a good balance sheet.
@@ -1547,7 +1547,7 @@ Oh, I'm here in Phoenix. This is Dave.
 Okay.
 
 [02:46:11] Caller 3 (Dave):  
-Yeah, I wanted to know, Gordon, if how you thought. Well, that Art read or aired a statement earlier this hour, this half hour, last hour. Said I was it was going to the kind of the retaliation was going to shake the fire into something that's going to shape the world, and was that going to follow Iran's?
+Yeah, I wanted to know, Gordon, if how you thought. Well, that Art read Arafat's statement earlier this hour, this half hour, last hour. Said I was it was going to the kind of the retaliation was going to shake the fire into something that's going to shape the world, and was that going to follow Iran's?
 
 [02:46:32] Gordon-Michael Scallion:  
 Yeah, that's not going to happen.

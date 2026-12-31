@@ -914,7 +914,7 @@ It's your own property, I know,
 Yes.
 
 [00:26:45] Art Bell:  
-But these days, Mel, doesn't make any difference. I mean, tomorrow morning you're liable to wake up and there'll be tanks and Boutros Boutros-Ghali over there.
+But these days, Mel, doesn't make any difference. I mean, tomorrow morning you're liable to wake up and there'll be tanks and Boutros Boutros-Ghali will be there.
 
 [00:26:53] Mel Waters:  
 Yeah, that's true.
@@ -974,7 +974,7 @@ And at any point, did you ever pull up the weight and look at it?
 Yeah, I asked that too.
 
 [00:27:46] Mel Waters:  
-Yeah, the first series of letting down line. Oh, I got about 4,500 feet down there. I had a roll of lifesavers down on the bottom to determine if there was any water down there. And of course, if there was water, the lifesavers would melt. And I didn't. I didn't do that. But since that time, I've let the line continuously go down. I've just spliced on to the end of the line and.
+Yeah, the first series of letting down line. Oh, I got about 4,500 feet down there. I had a roll of lifesavers down on the bottom to determine if there was any water down there. And of course, if there was water, the lifesavers would melt. And I didn't. I didn't do that. But since that time, I've let the line continuously go down. I've just spliced on to the end of the line and continued.
 
 [00:28:12] Art Bell:  
 Yeah, just trying to find out where the bottom is.
@@ -3372,10 +3372,10 @@ It was just one of those moments that you know all of a sudden you say good grie
 Pun intended. Yeah.
 
 [02:07:05] Mel Waters:  
-And so I used to when I lived in California, I used to do a lot of shark fishing, and so I had some of those big old you know reel type fishing poles, and so you know the first thing I did was empty. Oh, it must have been about oh it could have been about 1,200 yards of fishing line down there because this.
+And so I used to when I lived in California, I used to do a lot of shark fishing, and so I had some of those big old you know reel type fishing poles, and so you know the first thing I did was empty. Oh, it must have been about oh it could have been about 1,200 yards of fishing line down there because this was-
 
 [02:07:26] Art Bell:  
-What did you do? Did you take a rod, or I mean, how did you lower?
+What did you do? Did you take a rod, or I mean, how did you lower it?
 
 [02:07:28] Mel Waters:  
 Well, yeah, the first adventure that I had with this, and this was kind of you know before the obsession began with finding out more about this, is that I basically sent down into the hole from you know just my big you know shark fishing pole,
@@ -3660,10 +3660,16 @@ All right, please.
 The sensation that you got there. Have you ever been surprised by the moon? It's like you go out, you look out the window, and the moon is up there, and it's just like for a second you don't realize it's the moon.
 
 [02:20:18] Art Bell:  
-Sure,
+Sure.
 
 [02:20:18] Mel Waters:  
-You get that eerie sense, and then your brain puts together that it is the moon.
+You get that eerie sense, and then-
+
+[02:20:20] Art Bell:  
+Sure.
+
+[02:20:20] Mel Waters:  
+Then your brain puts together that it is the moon.
 
 [02:20:28] Art Bell:  
 Yeah, sure, that's happened to everybody.
@@ -3729,10 +3735,10 @@ Yeah, you just run out of light, and I'm not sure if I had one of those huge you
 I've got a 6 million candle power light.
 
 [02:23:20] Mel Waters:  
-Yeah,
+Yeah, I have-
 
 [02:23:20] Art Bell:  
-I mean even that would just poop out.
+But I mean even that would just poop out.
 
 [02:23:23] Mel Waters:  
 I mean you get those kind of things are cool to like shoot into the sky.
@@ -3897,10 +3903,16 @@ But I got to tell you something. I mean, I you know I was in the army many, many
 Which army?
 
 [02:28:42] Mel Waters:  
-Yeah, I mean, you know, all I knew is they were in military uniforms. Okay. Arm. I couldn't tell. I couldn't tell you if they were U.S. I couldn't tell you if they were German. Did they have?
+Yeah, I mean, you know, all I knew is they were in military uniforms. Okay.
 
-[02:28:54] Art Bell:  
-Mel, did they have sidearms? Did they have?
+[02:28:48] Art Bell:  
+Armed, and that-
+
+[02:28:49] Mel Waters:  
+I couldn't tell. I couldn't tell you if they were U.S. I couldn't tell you if they were German. I couldn't tell you what they were.
+
+[02:28:53] Art Bell:  
+Did they have- Mel, did they have sidearms? Did they have-
 
 [02:28:56] Mel Waters:  
 They all had weapons. Everyone there had weapons.

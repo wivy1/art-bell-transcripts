@@ -164,7 +164,7 @@ But I know-
 You know what? I haven't either.
 
 [00:19:28] Caller 1 (Mary):  
-People have had good experiences.
+I know people have had good experiences.
 
 [00:19:29] Art Bell:  
 I've never- Listen, I've never heard of it either, Mary. But the odds are now that you have told this story, trust me, I'll bet you a whole bunch of light bulbs went on out there, and there's people trying to dial saying that happened to me too. Anyway,
@@ -2990,7 +2990,13 @@ eBay. Thank you.
 eBay.
 
 [02:44:25] Art Bell:  
-Yeah, go to eBay. Put in Testors saucer, and I bet you'll find one.
+Yeah, go to eBay.
+
+[02:44:27] Caller 27:  
+There's another-
+
+[02:44:27] Art Bell:  
+Put in Testors saucer, and I bet you'll find one.
 
 [02:44:29] Caller 27:  
 Testors saucer.
@@ -3005,7 +3011,7 @@ Okay.
 Good luck.
 
 [02:44:33] Caller 27:  
-I love your show, and I wish you were on every night.
+Yeah. I love your show, and I wish you were on every night.
 
 [02:44:37] Art Bell:  
 All right. Well, that's very kind. Thank you very much. But I did that for many a year. Oh, many a year. In fact, many of you wouldn't know, but going back into the '80s, I used to do this program 5 hours a night. Actually, sometimes 6 hours a night, six days a week. Can you imagine? West of the Rockies, you're on the air. Hello.
@@ -3104,10 +3110,10 @@ Hello, Jason. How you doing?
 Hi. Yeah, am I on the air?
 
 [02:48:15] Art Bell:  
-Yes. Oh, yes, you're on the air.
+All right. Yes. Oh, yes, you're on the air.
 
 [02:48:17] Caller 29 (Jason):  
-Great. I've been listening for about eight or nine years. I've never called in before.
+Oh, great. I've been listening for about eight or nine years. I've never called in before.
 
 [02:48:22] Art Bell:  
 Welcome.

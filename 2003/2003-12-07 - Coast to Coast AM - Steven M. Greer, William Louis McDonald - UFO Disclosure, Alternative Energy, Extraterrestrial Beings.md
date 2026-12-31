@@ -104,7 +104,13 @@ Yes.
 You know we've had before we got the security things in place that we enjoy today, our group suffered some terrible-
 
 [00:18:06] Art Bell:  
-I know that, but doctor, do you really believe that if extreme prejudice has been used, there would ever be an admission of that?
+I know that.
+
+[00:18:07] Steven M. Greer:  
+And so-
+
+[00:18:07] Art Bell:  
+But doctor, do you really believe that if extreme prejudice has been used, there would ever be an admission of that?
 
 [00:18:16] Steven M. Greer:  
 Well, you know, it's very difficult to know whether something like that would be admitted to. I mean, some years ago, in the early first couple years, I think of the Clinton administration, it was admitted that we deliberately infected African Americans with venereal diseases, and in the South.

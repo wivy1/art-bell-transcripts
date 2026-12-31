@@ -257,10 +257,13 @@ We had destroyers and cruisers that were called Aegis destroyers and cruisers th
 And then you had a submarine, and you had the Seawolf, and the Sea Wolf was doing inshore exercises on anti-aircraft exercises, and it was literal, which meant that's what the Navy thought it would be fighting inshore types of engagements, supporting Marines, supporting the establishment of airfields, and the Sea Wolf, which was not yet commissioned, so when the Navy said we had no sub there that night, they were right; it was not yet commissioned. But the Sea Wolf is there undergoing testing in the CEC program,
 
 [00:19:21] Art Bell:  
-Okay,
+Okay.
 
-[00:19:21] Jim Sanders:  
-And it had a unique weapon system on it. It was the first American sub to be able to from underwater launch an anti aircraft missile, it all connected into CEC because the Sea Wolf was supposed to go into the littoral warfare scene, which is shallow water, is is what it means. They go in first, and they're there, and there's other CEC capable subs. Once this thing gets going, and they then protect the fleet as it comes in. That's what the Sea Wolf. It was a $2 billion sub, which was a lot of money back in the 1990s. A tremendous amount of money, and Congress wasn't going to fund anymore unless it proved its ability in the littoral warfare. Guess how much money Congress spent on it after July 17th, 1996?
+[00:19:21] William Birnes:  
+And-
+
+[00:19:22] Jim Sanders:  
+Yeah, and it had a unique weapon system on it. It was the first American sub to be able to from underwater launch an anti aircraft missile, it all connected into CEC because the Sea Wolf was supposed to go into the littoral warfare scene, which is shallow water, is is what it means. They go in first, and they're there, and there's other CEC capable subs. Once this thing gets going, and they then protect the fleet as it comes in. That's what the Sea Wolf. It was a $2 billion sub, which was a lot of money back in the 1990s. A tremendous amount of money, and Congress wasn't going to fund anymore unless it proved its ability in the littoral warfare. Guess how much money Congress spent on it after July 17th, 1996?
 
 [00:20:13] Art Bell:  
 How much?
@@ -386,16 +389,16 @@ Okay, question. It is my understanding that if the military is going to do somet
 Yeah, yeah, it was sent out, and for some reason, the folks at JFK, the air traffic controllers, didn't alert the plane that W 105 had gone hot. There was an exercise going on. The plane never knew.
 
 [00:31:25] Art Bell:  
-The plane
+The plane never knew.
 
 [00:31:26] Jim Sanders:  
-Never knew.
+I don't think it was-
 
-[00:31:26] William Birnes:  
-I don't.
+[00:31:27] Art Bell:  
+They never- The air controllers never-
 
-[00:31:26] Jim Sanders:  
-They never. The air controllers supposed to be notified. Actually, when you think about it, yeah, because this is supposed to be something that they can do at any time, and civilian airliners can fly through it, no problems anywhere in the world, and yeah, they all, everybody will be safe except the bad people.
+[00:31:27] Jim Sanders:  
+I don't think they were supposed to be notified, actually, when you think about it, yeah, because this is supposed to be something that they can do at any time, and civilian airliners can fly through it, no problems anywhere in the world, and yeah, they all, everybody will be safe except the bad people.
 
 [00:31:48] Art Bell:  
 Okay. All right. I saw the. Actually, I've seen any number of programs in which they explain standing usually in the center or what's left of the center fuel tank, exactly what happened with some a couple of wires. They say delivering some sort of voltage to you know the fuel that was remaining in there. There was residual amount of fuel, so it really made a big bang. That's their excuse of what happened, right?
@@ -1118,13 +1121,19 @@ Hey. In 1996, I was a Marine radar technician working on F-18 aircraft across th
 Pretty good question.
 
 [01:21:25] William Birnes:  
-You're absolutely right,
+You're absolutely right.
 
-[01:21:26] Caller 2:  
-And that's
+[01:21:25] Jim Sanders:  
+Because there was not one shred of evidence.
 
-[01:21:26] Art Bell:  
-Hold it, guys, one at a time. Okay, go ahead.
+[01:21:26] William Birnes:  
+And that's-
+
+[01:21:27] Art Bell:  
+Hold it. Hold it, guys, one at a time.
+
+[01:21:29] Jim Sanders:  
+Okay, go ahead.
 
 [01:21:30] William Birnes:  
 No, I was just going to say that the 747s had been in service for decades, and if the center wing tank on its own because of a spark exploded, then you would think this would not be a one-off accident. There'd be other accidents like this, and you would think, as you just said, they would have grounded the entire 747 fleet.
@@ -1337,10 +1346,25 @@ No, you haven't seen this video years ago.
 I haven't seen this one, but I saw one years ago that showed what looked to be a missile going up there.
 
 [01:27:40] Art Bell:  
-Okay. Well, their story back then, I think, gentlemen, unless I'm wrong, was that what they said? People were seeing was fuel streaming out of the aircraft after the explosion had occurred, not a missile going up, but rather fuel streaming out down toward the ground on fire. Is that
+Okay. Well, their story back then, I think, gentlemen, unless I'm wrong, was that what they said? People were seeing was fuel streaming out of the aircraft after the explosion had occurred, not a missile going up, but rather fuel streaming out down toward the ground on fire.
+
+[01:28:00] Jim Sanders:  
+Right.
+
+[01:28:01] Art Bell:  
+Is that right?
 
 [01:28:01] Jim Sanders:  
-Right? The federal. That's what the federal government tried to. What I remember, New York people, right?
+The federal- That's what the federal government tried to
+
+[01:28:05] Art Bell:  
+That's what I remember.
+
+[01:28:05] Jim Sanders:  
+tell the New York people. Yeah.
+
+[01:28:06] Art Bell:  
+Right.
 
 [01:28:07] William Birnes:  
 Right.
@@ -1970,10 +1994,7 @@ I hear you. We tried you before and it didn't work.
 Sorry about that. Some technical gremlin. Sorry again this time. Pleasure to speak to you all this morning. Considering the scale of the cover-up, are your guests not concerned with any possible repercussions for bringing this to light now?
 
 [02:12:30] Art Bell:  
-Oh, it's a really, really, really good question. In other words, do you fear for your lives, gentlemen?
-
-[02:12:39] Art Bell:  
-Hmm?
+Oh, it's a really, really, really good question. In other words, do you fear for your lives, gentlemen? Hmm?
 
 [02:12:40] Jim Sanders:  
 I don't think so.

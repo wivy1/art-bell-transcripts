@@ -285,13 +285,13 @@ Hi, Art.
 Hi.
 
 [00:31:52] Caller 5:  
-I just heard that.
+I just heard that. But-
 
 [00:31:56] Art Bell:  
 I like his global warming theory, actually.
 
 [00:31:58] Caller 5:  
-Well, I've heard that the heat of the earth is getting worse.
+Well, no, I've heard that the heat of the earth is getting worse.
 
 [00:32:03] Art Bell:  
 Yes, well, that fits right in.
@@ -303,13 +303,19 @@ Yeah, but anyway, I'm talking about what I was going to tell you about is I just
 Oh.
 
 [00:32:19] Caller 5:  
-This is going.
+This is going on-
 
 [00:32:20] Art Bell:  
 So, you mean little spy planes?
 
 [00:32:23] Caller 5:  
-Uh huh. And the police department's in on it too.
+Uh huh.
+
+[00:32:24] Art Bell:  
+Yes.
+
+[00:32:24] Caller 5:  
+And the police department's in on it too.
 
 [00:32:26] Art Bell:  
 Why do you think they would want to look in your house, though? I mean, that's gotta be boring.
@@ -420,7 +426,7 @@ Sure.
 And I opened the curtain, and this was my ex-wife. We had been divorced for several years, and she was in the front of the truck. And I said, "What are you doing here?" And she said, "I'm here for you." And she came back into the sleeper. Now this is going to be clean, but she laid down beside me and kissed me. And when she leaned over and kissed me, all of a sudden, a black envelope just encased my entire body, and I felt like something was trying to suck the very life out of me, and I was fighting and struggling, and you know, I was pretty much terrified at that point, not knowing what was going on, and I had no idea what to do. And I'm not a really religious person, but I invoked the name of Jesus. I said, "In Jesus' name, be gone."
 
 [00:38:29] Art Bell:  
-Jesus! Jesus! Make my ex-wife be gone.
+Jesus! Jesus! Make my ex-wife be gone. And-
 
 [00:38:31] Caller 7 (Mike):  
 I know it sounds crazy, but -
@@ -618,7 +624,19 @@ And I believe there are things that exasperate - make even that worse. In other 
 Yeah. The first half of the oil, you know, we started drilling for oil in about 1859 here in America, and we got an industry pretty well cranked up by the 1880s. And that was all the oil that was easy to get. It was closer to the surface. It tended to be the lighter crudes that were easiest to refine. And after 150 years of sucking that stuff out of the ground and using it and burning it, we're now left with the oil that is harder to find, the oil that lies in more forbidding places, or the oil that belongs to people who hate us, or the oil that is not as good quality. A lot of the oil, to make a distinction, there's this substance called light crude, and then there's a substance called heavy crude. There's sweet crude and there's sour crude. Sour crude tends to have a lot of sulfur in it, and is harder and more expensive to refine.
 
 [00:53:03] Art Bell:  
-Ah, no kidding. I've always wondered. You hear sweet light crude a lot, and I always wondered what the difference was. And that's it, huh? Sulfur.
+Ah, no kidding. I've always wondered. You hear sweet light-
+
+[00:53:06] James Howard Kunstler:  
+Yeah.
+
+[00:53:06] Art Bell:  
+Crude a lot, and I always-
+
+[00:53:08] James Howard Kunstler:  
+Oh, yeah.
+
+[00:53:08] Art Bell:  
+Wondered what the difference was. And that's it, huh? Sulfur.
 
 [00:53:10] James Howard Kunstler:  
 That's it.
@@ -1275,10 +1293,10 @@ Okay. What else would you do if you had the power? I mean, what should we be doi
 We should be doing everything possible to get rid of the incentives to continue to build more suburban sprawl, because everything that we put in the ground now is going to have a tragic outcome. Every housing development that is getting started now. Every new strip mall that goes in is going to be just one more dysfunctional entity in you know 3 or 5 or 10 years, and is going to be a tremendous liability for American civilization.
 
 [02:05:32] Art Bell:  
-Well.
+Well, your, your-
 
 [02:05:32] James Howard Kunstler:  
-You're going to be-
+It's going to be-
 
 [02:05:33] Art Bell:  
 Your picture is kind of a downer both ways. I mean, suburbia is going to deteriorate, and the cities are going to contract. So there's going to be pain everywhere, virtually.

@@ -419,7 +419,13 @@ All right, I know. I know this.
 So, this is the question: Is you know, you could put anyone in the Oval Office, and the question is, do they have the courage to stand up to these sort of interests? And that's what we haven't seen. And I'm not holding my breath that anyone from left, right, center, libertarian, a would have access, and b would have the courage to stand up to these folks. Now, could they? Technically, yes. There's enough actionable intelligence. Let me just use that word that we can provide that if they wanted to get into that system and demand, they could.
 
 [00:58:24] Art Bell:  
-Okay, well, all I'm saying is our potential political near future could be very different. I'm not saying that they would have the pass that they need, or that they would have the knowledge they would need. But some of what's offered looks a little different this time round.
+Okay, well, all I'm saying is our potential political near future could be very different. I'm not saying that-
+
+[00:58:30] Steven M. Greer:  
+Well, it-
+
+[00:58:30] Art Bell:  
+They would have the pass that they need, or that they would have the knowledge they would need. But some of what's offered looks a little different this time round.
 
 [00:58:40] Steven M. Greer:  
 Yeah, you're right. It does, and whether or not that plays out into, you know, I tell people when you boil it all down, the currency that matters, courage. You know, I think if you don't have the courage to do it, you're not going to do it. I mean, I, you know, and so far, what I've seen with the political class and the moneyed class is that when the going gets tough, they run the other way with their tail between their legs. Now that maybe that's a very jaundiced view, but that's what I've observed over 25 years of dealing with- And I have a home in Washington. I meet with folks all the time, and obviously many of them. Everyone is interested in the subject. Let me put it that way. Whether or not anyone wants to stick their neck out on it, that's a very big question.
@@ -700,7 +706,13 @@ Right.
 Okay.
 
 [01:40:30] Steven M. Greer:  
-And, you know, that's, you know, and then there's another one that's the ET Contact Network that will show you who's in your area wanting to do this. So we're just launching a series of events where we'll have these sort of contact global mass consciousness events on the same night every month all around the world. Because now there are thousands of people doing this, and you know it is interesting. I got a report from a Croatian truck driver who was using this app and was doing the remote viewing and doing the contact protocols. And this ET craft materializes and floats right over his truck when he has it pulled over by the side of the road during a rest. So yeah, some amazing stuff is going on, and to me, that's where the act is proactive and it's now, and that's what's really, really exciting about it. And this other app, actual, you know, you can download. It will show you where people are near you, and if people actually put an email address in there or just create a new email address at some server like Yahoo or Google, people can contact each other. Then they can get together and go out and do this as a team of people, you know, three, four, five people at a time. Now we have actually these contact teams all over the world. Now, when once we launched that app, I could actually monitor, and within hours, almost every country in the world had CE5 contact teams that were formed.
+And, you know, that's, you know, and then there's another one that's the ET Contact Network that will show you who's in your area wanting to do this. So we're just launching a series of events where we'll have these sort of contact global mass consciousness events on the same night every month all around the world. Because now there are thousands of people doing this, and you know it is interesting. I got a report from a Croatian truck driver who was using this app and was doing the remote viewing and doing the contact protocols. And this ET craft materializes and floats right over his truck when he has it pulled over by the side of the road during a rest stop.
+
+[01:41:15] Art Bell:  
+Goodness.
+
+[01:41:15] Steven M. Greer:  
+So yeah, some amazing stuff is going on, and to me, that's where the act is proactive and it's now, and that's what's really, really exciting about it. And this other app, actual, you know, you can download. It will show you where people are near you, and if people actually put an email address in there or just create a new email address at some server like Yahoo or Google, people can contact each other. Then they can get together and go out and do this as a team of people, you know, three, four, five people at a time. Now we have actually these contact teams all over the world. Now, when once we launched that app, I could actually monitor, and within hours, almost every country in the world had CE5 contact teams that were formed.
 
 [01:42:01] Art Bell:  
 All right,

@@ -473,10 +473,10 @@ Budd, why don't you take that?
 Well, in one case, for instance, that I go into, we have a man who looks very human. In this particular case, when you make mean hybrid or transgenic being as if there's been some genes moved from one species to another, what you're really dealing with is a being that may pass totally as a human. In one of the cases I mentioned, the man seemed to be a man in his fifties, able to drive a car, speak normally, and so forth, and yet actually led this young woman to an abduction, drove her, as it were, into a field in New Jersey where the UFO met, and this alien being, I mean this hybrid being, was able to read her mind, control her very much like the gray aliens do, control her actions, and actually then bring her right to the aliens for an abduction. And yet he looked as if he were a man in his fifties who even wore glasses and drove a car, so we have this very very strange mix of very human features and-
 
 [00:51:06] Art Bell:  
-Well, I guess I'm asking: Are these hybrids genetic mixtures of aliens and humans? Is that what's been going on?
+Well, I guess I'm asking: Are these hybrids genetic mixtures of aliens and humans? Is that what's been going on in some of-
 
 [00:51:14] Budd Hopkins:  
-And yes, I don't think there's any doubt that that's what that's the way to define it.
+Yes, I don't think there's any doubt that that's what- that's the way to define it, yeah.
 
 [00:51:18] Art Bell:  
 Is there any way at all, either one of you, to recognize these hybrids? Are there any differences from the normal human at all that would make you turn around and look again?
@@ -527,7 +527,7 @@ Yeah, Art, I've been asked about that same question a number of times, and I rea
 I really do actually agree with that. Prior to the hour, I said, you know, the bar has been kind of passed on the fact that it's occurring for me. That bar is passed, and I'm up to asking and really wanting to know why and what this is all about. So that that one bar is passed for me. It does seem to be happening. So I guess I'm sold on that one. The next obvious question is, what's happening to us? Why are they doing it? And hybrids would be a good place to start. I mean, why produce half human, half alien beings, and what purpose would they serve here on Earth? Would they assist in continuing or fostering new abductions, or what?
 
 [00:58:02] David Jacobs:  
-But once again, you
+Budd, once again, you can-
 
 [00:58:03] Budd Hopkins:  
 Well, I I think Dave, I think that's such so much the subject of both your books that it's really a thing. Dave is I just have to say I take my hat off to Dave for the courage that he's shown in following the evidence through to a logical conclusion.
@@ -1244,7 +1244,7 @@ Well, if they lived in the area that I live in, the in the Philadelphia East Coa
 Yeah, but my larger question is, I guess, is there a way to stop abduction?
 
 [02:03:25] David Jacobs:  
-And then I would tell them that what will work for is emotional and intellectual control of this situation, so you can get on the control, you can know what's going on, you can know how it's affected your life, and eventually get to the point of stop stopping thinking about it, stopping obsessing on it, and just go on and lead a normal life. But physical control, I cannot give them. I can't stop this phenomenon from happening. And the problem is this. And now I remember my train of thought. The phenomenon is so large, and yet it is clandestine. And most people, maybe 99% of abductees, do not know that they're abductees. So you can't stop it on a worldwide basis. You don't even know where to stop it starting at.
+And then I would tell them that what will work for is emotional and intellectual control of this situation, so you can get on the control, you can know what's going on, you can know how it's affected your life, and eventually get to the point of stop stopping thinking about it, stopping obsessing on it, and just go on and lead a normal life. But physical control, I cannot give them. I can't stop this phenomenon from happening. And the problem is this. And now I remember my train of thought. The phenomenon is so large, and yet it is clandestine. And most people, maybe 99% of abductees, do not know that they're abductees. So you can't stop it on a worldwide basis. You don't even know where to stop it starting at. You know what I mean?
 
 [02:04:11] Art Bell:  
 Can you stop it on the individual basis?
@@ -1334,10 +1334,10 @@ That that well, yeah, I did it on the controversy over UFOs and didn't address t
 Well, even at that, how was it received?
 
 [02:12:35] David Jacobs:  
-It was there was a certain amount of resistance to my writing it originally, and then once I finally got it cleared by my major professor, it was okay because it would be only the second dissertation ever published on the subject, and I mean, ever ever written on the subject. Although Mike Schutz in sociology at Northwestern came about with one just a very short time later, but now I think there's gosh, I think there's like 15 or 17 dissertations published on the subject in some way or another. But almost all of them are fairly negative. They all you know think that it's just sociological or psychological, or they try to they go to the substrata of UFO research and dig down into the soft underbelly of flying the flying saucer world, you know, and write sociological treatises about the gullibility of people. And
+It was there was a certain amount of resistance to my writing it originally, and then once I finally got it cleared by my major professor, it was okay because it would be only the second dissertation ever published on the subject, and I mean, ever ever written on the subject. Although Mike Schutz in sociology at Northwestern came about with one just a very short time later, but now I think there's gosh, I think there's like 15 or 17 dissertations published on the subject in some way or another. But almost all of them are fairly negative. They all you know think that it's just sociological or psychological, or they try to they go to the substrata of UFO research and dig down into the soft underbelly of flying the flying saucer world, you know, and write sociological treatises about the gullibility of people and all that.
 
 [02:13:24] Art Bell:  
-What about the International Center for Abduction Research?
+What- what about the International Center for Abduction Research?
 
 [02:13:28] David Jacobs:  
 Well, that's that's that is a title of an organization that has more words in it than there actually are members.

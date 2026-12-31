@@ -74,7 +74,13 @@ As a matter of fact, I brought that up, having been educated visually.
 I heard it. I heard it last night.
 
 [00:08:27] Art Bell:  
-Yeah, there you are. The visual. Finally, understanding. You know, you talk numbers and people's eyes start rolling, but when you see it applied visually, Richard, exactly, there's a big impact.
+Yeah, there you are. The visual. Finally, understanding. You know, you talk numbers and people's eyes start rolling, but when you see it applied visually, Richard,
+
+[00:08:37] Richard C. Hoagland:  
+Exactly.
+
+[00:08:38] Art Bell:  
+There's a big impact.
 
 [00:08:39] Richard C. Hoagland:  
 Well, remember what Gene Roddenberry told me many, many, many years ago when I brought him all this in the flush of first finding what we might be dealing with? And I spent like hours at Paramount. We went to lunch in the commissary, and I mean, I'd known Gene for years; we were very good friends. We did a lot of neat stuff together, and you know, here's the guy who created Star Trek, you know, which of course is one of the reasons why we call this the Enterprise Mission in his honor.
@@ -191,7 +197,7 @@ Is that a good thing or a bad thing?
 I don't know. It's just a thing.
 
 [00:14:49] Richard C. Hoagland:  
-Well, you know, it's like this Tito thing. Probably when we come back after the break-
+Well, you know, it's like this Tito thing. Probably when we come back after the break I want to talk about Dennis Tito.
 
 [00:14:53] Art Bell:  
 Oh, Tito. No, let's talk about Tito now, Richard. If I had $40 million or $30 million, I would take 20, as Tito did, and go for a ride.
@@ -839,7 +845,7 @@ All right.
 Yes.
 
 [00:49:10] Alan Mesher:  
-How is it? Is that better?
+Do- how is it? Is that better?
 
 [00:49:12] Art Bell:  
 Well, it's actually a little better. Yes, I can barely hear it now.

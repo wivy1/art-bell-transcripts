@@ -1870,7 +1870,7 @@ Right.
 All right.
 
 [01:35:56] Robert Raith:  
-But it's definitely to me, no, it's not
+But it's definitely, to me, it's- No, it's not the same.
 
 [01:36:00] Jonathan Reed:  
 It definitely was different, but there is similarities.

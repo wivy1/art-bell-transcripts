@@ -167,7 +167,7 @@ Well, the spill that I was describing earlier, where all this raw oil was sittin
 And what we see today at the spill site is I don't know if you've noticed, but when you see all that oil coming out of the wellhead, you also notice that a white stream of chemicals are being injected into that stream of oil.
 
 [00:34:24] Art Bell:  
-And that's the Corexit.
+That's- And that's the Corexit.
 
 [00:34:26] Larry Schweiger:  
 And that's the Corexit. So they're putting this dispersant down one mile underwater, and that's never been done before. You know, if you look at the authorization on Corexit, it was authorized to be used on the surface, not to be used one mile down. And so we don't know really anything about what happens when that oil is dispersed down at that depth. You know, where it goes, and but the idea that BP is suggesting that none of the oil is below the surface is really ludicrous because they in fact are putting chemicals to keep it dispersed and to cause it to never make it to the surface.
@@ -266,7 +266,7 @@ Well, it depends on the numbers that you use, but you know, certainly we're at l
 Even compare. Hmm. If you take a middle figure in terms of the estimates of how much oil is going into the Gulf. What do you think it is right now? Do you have a sort of a best guess?
 
 [00:55:17] Larry Schweiger:  
-Well, I've sort of looked to the experts on the numbers, and we've been upset because from almost from the beginning because BP has been saying it doesn't matter, when in fact it does matter. You know, it's it has to do with their ability to deal with the total oil spill, but it also has to do with their liabilities. You know, for every gallon of oil that's put into the Gulf, they are liable under the Clean Water Act for the pollution that they're causing.
+Well, I've sort of looked to the experts on the numbers, and we've been upset because from almost from the beginning because BP has been saying it doesn't matter, when in fact it does matter. You know, it's it has to do with their ability to deal with the total oil spill, but it also has to do with their liabilities. You know, for every gallon of oil that's put into the Gulf, they are liable under the Clean Water Act for the pollution that they're causing. And-
 
 [00:55:55] Art Bell:  
 When they say it doesn't matter, Larry, what do they mean?
@@ -278,7 +278,7 @@ Well-
 It doesn't matter.
 
 [00:55:59] Larry Schweiger:  
-You know, early on they kept saying, well, it doesn't matter. We're just trying to get it shut off, and you know, and trying to you know really discourage people from speculating on how much oil. And we've seen a number of estimates, and you know, I think we're still waiting for the official, you know, firm numbers from the federal government, and I think we ought to demand that the federal government put a hard number on this because in fact that will ultimately determine how much they're liable for in terms of the Clean Water Act penalties, and it also matters a great deal because when we start trying to figure out how much oil is still out there and what it may do to Florida, what it may do to the Gulf Stream, and what it may do to others, it matters greatly. I think.
+They- You know, early on they kept saying, well, it doesn't matter. We're just trying to get it shut off, and you know, and trying to you know really discourage people from speculating on how much oil. And we've seen a number of estimates, and you know, I think we're still waiting for the official, you know, firm numbers from the federal government, and I think we ought to demand that the federal government put a hard number on this because in fact that will ultimately determine how much they're liable for in terms of the Clean Water Act penalties, and it also matters a great deal because when we start trying to figure out how much oil is still out there and what it may do to Florida, what it may do to the Gulf Stream, and what it may do to others, it matters greatly. I think.
 
 [00:56:55] Art Bell:  
 Well, I've heard estimates. I mean, BP at first said what 1,000 barrels a day, or something of that nature, I believe, and then I began hearing 5,000, 10,000, 20,000, 30,000, 40,000, 50,000, some up to 100,000 barrels a day.
@@ -806,7 +806,7 @@ It is you. Yes.
 [02:25:37] Caller 8:  
 Okay, I'm sorry. Good morning, gentlemen. I guess I got two statements to make, and I'd like to sort of hear your comment on it. My first one: if every home, new home built today in America, was a self-sufficient home as far as generating its own power, and if they generate too much power, putting it back in the grid, I know you need transformers of that nature, but and it would be more of an expensive process on the house. I'd say $30,000 to $40,000 more for a home, but I feel that that technology then, if that was mandated, technology would grow enough that that technology could be adapted into homes that are presently built. That's my first comment.
 
-My second comment now, wasn't Congress established to voice the people's what? Well, not Congress was established to speak for the people, if I'm correct, right?
+My second comment now, wasn't Congress established to voice the people's what? Hold on. Congress was established to speak for the people, if I'm correct, right?
 
 [02:26:31] Larry Schweiger:  
 Yes.
@@ -859,7 +859,19 @@ And we've made our home a haven for wildlife for as long as we've been here. And
 They just need the direction, and we give tours. We belong to a koi club. We have water gardens and lilies, and you know all the different things that wildlife needs to survive, and man needs to learn to accept, to be willing to live with wildlife all over the globe. And if they want to save their environment and save other species, they have to accept that. And so, if you can just help get that word out, what people need to be doing, and you will find they're hungry for that information. They want to learn how to save their climate and their environment and live with other species.
 
 [02:32:47] Art Bell:  
-All right. Well, listen. Thank. We're short on time, but thank you very much for the call. And of course, that's what your organization is doing and has always done, right, Larry?
+All right.
+
+[02:32:48] Larry Schweiger:  
+Thank-
+
+[02:32:48] Art Bell:  
+Well, listen. Thank- We're short on time, but thank you very much for the call.
+
+[02:32:51] Caller 9:  
+Tha-
+
+[02:32:51] Art Bell:  
+And of course, that's what your organization is doing and has always done, right, Larry?
 
 [02:32:57] Larry Schweiger:  
 Yes. In fact, if folks want to learn more about it, please go to `nwf.org` and you can learn a lot about everything from backyard habitats that were mentioned. And if you look at our oil spill site, we also have a large section on climate change and on wildlife. And also, we spend a lot of our effort trying to bring more kids into the out of doors and through both backyard habitat programs and Green Hour and No Child Left Inside and a number of other important programs. So I would encourage listeners to check our website out.

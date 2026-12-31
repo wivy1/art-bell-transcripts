@@ -1814,7 +1814,13 @@ And there are fewer of them all the time, aren't there?
 Fewer of them all the time, right?
 
 [02:19:18] Art Bell:  
-Yes. Well, you know, with respect to this, you know, too late to turn back point, like plane going across Pacific. You know, once you've used up half your fuel, you're as sure as hell not going back to San Francisco.
+Yes. Well-
+
+[02:19:19] Michio Kaku:  
+Well-
+
+[02:19:20] Art Bell:  
+You know, with respect to this, you know, too late to turn back point, like plane going across Pacific. You know, once you've used up half your fuel, you're as sure as hell not going back to San Francisco.
 
 [02:19:31] Michio Kaku:  
 You cannot be halfway pregnant on that.

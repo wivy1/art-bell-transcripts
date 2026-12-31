@@ -84,7 +84,13 @@ Ray, you use the term paraphysical a lot. I know what paranormal is. Paraphysica
 [00:12:08] Raymond E. Fowler:  
 Well, basically, many of the UFO reports that we've been getting over the years involve some very strange, what you might call, paranormal phenomena or abilities associated with them. And many researchers don't know what to do with this stuff. They're hardcore nuts and bolt hypotheses researchers that feel that UFOs are hardware from another solar system, and so a lot of this information just gets tossed out as frivolous or something that has nothing to do with the subject. And I decided that it was time to look at this and publish something on it. Paraphysical basically means something that can behave as if it had mass and weight on one end of the spectrum, but on the other end of the spectrum doesn't seem to have either. For example, you have UFOs that can take right angle turns with no curve radius. You have UFOs that appear visually on radar at point A, and then suddenly sort of disappear and reappear at point B with no flight path between the somewhere, then come back from somewhere from another dimension or whatever. 
 
-Then you have UFOs that land and they exhibit mass and weight. You have tripod marks, quadruped marks. Tensiometers indicate that there were tons sitting on those struts or whatever made the marks. You have a paradox here. You have something that behaves as if it had mass and weight. At some times and other times, it appears that it's weightless. A falling leaf motion, for example, it's almost like something that is almost lighter than air, wobbling and hovering on its axis, wobbling on the air like it like a cork bobbing on the water. But there are a lot of other things that are curious about the UFO. You have not only them appearing and disappearing visually and on radar. You have their entities, like in the Andreasson case, pass through solid structures. With these, you know, through walls, through doors, you'll have them. The entities appear as a ball of light, and then become an entity, and then disappear within a ball of light. And these are reports. Now, I'm saying if you take these things at face value.
+Then you have UFOs that land and they exhibit mass and weight. You have tripod marks, quadruped marks. Tensiometers indicate that there were tons sitting on those struts or whatever made the marks. You have a paradox here. You have something that behaves as if it had mass and weight. At some times and other times, it appears that it's weightless. A falling leaf motion, for example, it's almost like something that is almost lighter than air, wobbling and hovering on its axis, wobbling on the air like it like a cork bobbing on the water.
+
+[00:14:03] Art Bell:  
+Hmm.
+
+[00:14:03] Raymond E. Fowler:  
+But there are a lot of other things that are curious about the UFO. You have not only them appearing and disappearing visually and on radar. You have their entities, like in the Andreasson case, pass through solid structures. With these, you know, through walls, through doors, you'll have them. The entities appear as a ball of light, and then become an entity, and then disappear within a ball of light. And these are reports. Now, I'm saying if you take these things at face value.
 
 [00:14:32] Art Bell:  
 Again, in and out. Do you lean toward the other dimension theory?
@@ -561,10 +567,22 @@ Right.
 Right, and we resonate at eight hertz, and these extremely low frequencies can cause even death. Can cause cancer, can cause the mind to, you know, go haywire. So I mean, it really is extremely dangerous.
 
 [01:02:35] Art Bell:  
-Well, I you would think that as we get closer to Project HAARP, cranking up the really big power, or other conditions worsen, the incidents of rings or messages from those people that talk to you would increase. In other words, they would become increasingly concerned as we keep going in the wrong direction.
+Well, I you would think that as we get closer to Project HAARP, cranking up the really big power, or other conditions worsen, the incidents of rings or messages from those people that talk to you
 
-[01:02:57] Bob Luca:  
-That's right. I think that has been happening by the number of new people that you see entering the phenomena that are finally coming forth and telling their stories that are well documented by credible people. I think you are seeing more and more of that.
+[01:02:50] Betty Andreasson Luca:  
+Mm-hmm.
+
+[01:02:51] Art Bell:  
+Would increase. In other words, they would become increasingly concerned as we keep going in the wrong direction.
+
+[01:02:57] Betty Andreasson Luca:  
+That's right.
+
+[01:02:59] Art Bell:  
+Have you-
+
+[01:02:59] Bob Luca:  
+I think that has been happening by the number of new people that you see entering the phenomena that are finally coming forth and telling their stories that are well documented by credible people. I think you are seeing more and more of that.
 
 [01:03:13] Art Bell:  
 Do people tend to come to you with their stories?
@@ -1091,7 +1109,13 @@ So, Art, I have never heard a better description of both the camouflage of sound
 No, you know, as I listened, I thought his story was very credible.
 
 [01:40:01] Linda Moulton Howe:  
-Oh yes, and in fact, Art to back this up tonight, I talked with a man who worked for the sheriff's office in that community in the '70s. He knows the man. He backed up the whole story. He was out there. He interviewed him. He took photographs of strange. He said very strange tracks imprinted in that swamp. He said that at the time that this man was reporting to the sheriff's office, the fact that not only was this happening out there, but the whole series of animal mutilations, which I'll get to in a minute, but he said people all over that valley were calling the sheriff's office, reporting all kinds of odd lights and odd sounds and encounters, strange things. 
+Oh yes, and in fact, Art to back this up tonight, I talked with a man who worked for the sheriff's office in that community in the '70s. He knows the man. He backed up the whole story. He was out there.
+
+[01:40:17] Art Bell:  
+Mm-hmm.
+
+[01:40:17] Linda Moulton Howe:  
+He interviewed him. He took photographs of strange. He said very strange tracks imprinted in that swamp. He said that at the time that this man was reporting to the sheriff's office, the fact that not only was this happening out there, but the whole series of animal mutilations, which I'll get to in a minute, but he said people all over that valley were calling the sheriff's office, reporting all kinds of odd lights and odd sounds and encounters, strange things. 
 
 And I think that this man is describing exactly what happened to him, and it underscores that this phenomenon, whether it comes from the future, another dimension, another solar system, in this galaxy or another galaxy beyond, that its way of communicating with itself and the way that translates to us is very different, and that these uses uses of holographic images, almost theatrical images within the Betty Andreasson case. Now Betty Andreasson Luca, that kind of theatrical, metaphorical production was very much a part of that case, also.
 

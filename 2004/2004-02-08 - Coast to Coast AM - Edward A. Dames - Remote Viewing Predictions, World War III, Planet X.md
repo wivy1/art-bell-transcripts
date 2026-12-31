@@ -473,7 +473,13 @@ My mom used to tell me that my brother. I'm sorry, my radio's on.
 Okay, turn it off. It'll make you sound silly.
 
 [00:39:41] Caller 9:  
-Yeah, it's the first time I've actually been on the air, so it's kind of confusing. My mom used to tell me that when her father, who has passed away, my brother was younger, and my brother would talk to my grandfather and tell him stuff about my mom that he would have never known because he was like really young, like one or two.
+Yeah, it's the first time I've actually been on the air, so it's kind of confusing. Anyways, my mom used to tell me that when her father, who has passed away-
+
+[00:39:50] Art Bell:  
+Yes.
+
+[00:39:51] Caller 9:  
+My brother was younger, and my brother would talk to my grandfather and tell him stuff about my mom that he would have never known because he was like really young, like one or two.
 
 [00:40:02] Art Bell:  
 You mean like contemporary stuff that he couldn't have known?
@@ -689,7 +695,7 @@ This bird, N'kisi.
 Really?
 
 [00:55:00] Edward A. Dames:  
-I was so fascinated with it. The BBC reported on this bird that lives in New York with its mass mistress. I was so fascinated by it. I just began to wonder about the nature of intelligence in terms of non-anthropocentric terms.
+I was so fascinated with it. The BBC reported on this bird that lives in New York with its mistress. I was so fascinated by it. I just began to wonder about the nature of intelligence in terms of non-anthropocentric terms.
 
 [00:55:14] Art Bell:  
 I've been on this trek for a while now. I know this sounds stupid, Ed, but my wife and I have four cats, and I tell you things I know about these cats, Ed. They have emotion. They have individual, distinct, absolute personalities. They have moments of sulking, extreme happiness. They experience a gigantic range of emotions. I mean, the things that I see in these animals, more and more in recent years, I've been reassessing the way I feel about animals. Period. I'm serious about this, really serious. And you can see some pretty bright intellect in those eyes. And as human beings, it may well be that we should begin reassessing how we deal with the rest of the animal kingdom, huh?
@@ -1013,7 +1019,7 @@ Most people in denial about their own death.
 That's correct.
 
 [01:15:04] Edward A. Dames:  
-So when you get something that's usual, death is usual. So when you have an unusual event, it's even people are even more in denial of that. And yet, what was the what were the odds of the sun doing an X31 flare?
+So when you get something that's usual, death is usual. So when you have an unusual event, people are even more in denial of that. And yet, what were the odds of the sun doing an X31 flare?
 
 [01:15:19] Art Bell:  
 Yeah.
@@ -1571,7 +1577,7 @@ Yeah, I don't think there's any life, but what there are there, as I've mentione
 Underground.
 
 [01:52:14] Edward A. Dames:  
-Ah, yeah, there are.
+Uh-huh. Yeah, there are.
 
 [01:52:16] Art Bell:  
 Will-
@@ -1661,7 +1667,7 @@ And to use that to explore any nook, cranny, or corner in the universe. So when 
 They're aliens, though.
 
 [01:56:31] Edward A. Dames:  
-Oh, they're as alien as you.
+Oh, they're as alien as you can get.
 
 [01:56:32] Art Bell:  
 Pure sense. All right, you go on to say that SETI is looking the wrong way. Now, obviously, you must have some sense of how SETI could look to find what we're talking about right now. Is that what you mean?
@@ -2609,16 +2615,16 @@ Sorry, Ed. Did you happen to notice the mad cow?
 I think we just lost him. Are you there, sir?
 
 [02:41:30] Caller 18:  
-Beg pardon?
+Beg your pardon?
 
 [02:41:31] Art Bell:  
-Are you okay? You are there. The mad cow, you were saying?
+Are you- Okay, you are there. The mad cow, you were saying?
 
 [02:41:34] Caller 18:  
-Yeah, the mad cow issue. How severe is it?
+Yeah, the mad cow issue. How severe is it in American cattle herds?
 
 [02:41:38] Edward A. Dames:  
-In American the cattle. It will result, as I mentioned before, in the discontinuation of cattle as human food, and the discontinuation of milk, cows' milk for human babies.
+It will result, as I mentioned before, in the discontinuation of cattle as human food, and the discontinuation of milk, cows' milk for human babies.
 
 [02:41:54] Art Bell:  
 And how far down the line is that? Is that also in the 2000-what, five to seven period or everything else?

@@ -479,7 +479,19 @@ Yes, I've been listening to these stories for years upon years upon years on the
 You know, Art, I have to tell you that when I kind of took the bull by the horns with this thing in my own life, and this was, it was all over me. It was all over me. It did change for the better. There and there's like if you talk to one of the old line UFO investigators, and I had a friend of mine actually went up to one of them at a conference just a couple months ago and said, "I have a way of making this close encounter thing better." He immediately said, "If it involves meditation, I don't want to hear about it." But that's not true. Actually, I used meditation for years as a means of communicating with whatever was out there and shaping my experience, and it was effective. It was effective. There's a, I think I'm trying to remember where it is on my website. Yeah,
 
 [00:40:46] Art Bell:  
-Of course it's effective. It's like prayer or mass meditation on a on an event occurring. It's a gigantic power that I am not sure I want to explore any further right now until I can manage to understand more about it because it's very powerful.
+Of course it's effective. It's like prayer or mass meditation on a-
+
+[00:40:51] Whitley Strieber:  
+Right.
+
+[00:40:52] Art Bell:  
+On an event occurring. It's a gigantic power that
+
+[00:40:55] Whitley Strieber:  
+It's effective.
+
+[00:40:55] Art Bell:  
+I am not sure I want to explore any further right now until I can manage to understand more about it because it's very powerful.
 
 [00:41:02] Whitley Strieber:  
 Very powerful, but it worked well for me. And what I was going to say is I won't belabor it, but if you press on, listen now on my website on the right side of the homepage, the very bottom thing on the list that comes up, it spawns a Windows Media Player. You have to have that to work. It is a meditation about protection. It is the meditation that I used for years, that it that my experience stopped being negative and became, I wouldn't say positive, but became damned interesting, and not no longer it didn't. It ceased to seem dangerous after about the first year or so, and I think it was effective. And so that's there. That's what I have to offer.
@@ -617,16 +629,28 @@ But the implication of that is that they get the signal back, kind of like radar
 Right. And what they would do is they would send the high-frequency signal up to the ionosphere, but they would pulse that signal. And what would happen is the ionosphere itself would begin to harmonize with that pulse rate, so it acts as like it would convert from DC to an alternating current, and it would actually send a signal back to the earth in this ELF range, which would penetrate the earth and then reflect a certain amount of that signal back, which could be analyzed for earth-penetrating tomography, and on a program called Horizons, which is a BBC program similar to what we have in the U.S. as Nova, this program actually they interviewed Papadopoulos at the University of Maryland, one of the principals involved in this particular use, and he said that in after the Congress mandated this demonstration, they actually proved with 99% accuracy that this application would work by looking at underground, known underground mining structures in the area of these facilities and being able to deduce what.
 
 [00:59:46] Art Bell:  
-But the implication of this is that the RF radio frequency that you send to the ionosphere that then bounces off has got to be strong enough to penetrate the ground, right? And then, and not only penetrate the ground, but then return, right?
+But the implication of this is that the RF radio frequency that you send to the ionosphere that then bounces off has got to be strong enough to penetrate the ground, right? And then, and not only penetrate the ground, but then return.
 
 [01:00:01] Nick Begich:  
-And what we're talking about is it's basically not so much the amount of energy going in because there are others who have used earth penetrating tomography, like a gentleman by the name of Brooks Agnew, who actually ran around with a company that all of us know today called Halliburton.
+Right. And what we're talking about is it's basically not so much the amount of energy going in because there are others who have used earth penetrating tomography, like a gentleman by the name of Brooks Agnew, who actually ran around with a company that all of us know today called Halliburton.
 
 [01:00:17] Art Bell:  
-I know, but that's a localized phenomenon. Right, they're doing that right there to the ground. We're talking about bouncing off the ionosphere and then hitting the ground, right? And so that's a very, very different kind of thing because coming back to the ground, you're going to encounter before you get to the underground bunkers and tunnels or whatever, you're going to get to human beings, right?
+I know, but that's a localized phenomenon.
+
+[01:00:20] Nick Begich:  
+Right.
+
+[01:00:20] Art Bell:  
+In other words, they're doing that right there to the ground. We're talking about bouncing off the ionosphere and then hitting the ground.
+
+[01:00:27] Nick Begich:  
+Right.
+
+[01:00:28] Art Bell:  
+And so that's a very, very different kind of thing because coming back to the ground, you're going to encounter before you get to the underground bunkers and tunnels or whatever, you're going to get to human beings.
 
 [01:00:38] Nick Begich:  
-And this is problematic because the ELF range is in fact the same range of frequency that our brains operate on, and what we have learned about the brain is it's not so much the intensity of the signal as it is the frequency of the signal that can cause dramatic and different effects that are basically, I won't say unexpected, because many in the scientific community now understand what's happening, but certainly in the classical training that many scientists get in the life sciences, it's sort of out of the context of what they're used to seeing, and I think that's the difference between the physicist and the life scientist, if you will. They look at things much, much differently.
+Right. And this is problematic because the ELF range is in fact the same range of frequency that our brains operate on, and what we have learned about the brain is it's not so much the intensity of the signal as it is the frequency of the signal that can cause dramatic and different effects that are basically, I won't say unexpected, because many in the scientific community now understand what's happening, but certainly in the classical training that many scientists get in the life sciences, it's sort of out of the context of what they're used to seeing, and I think that's the difference between the physicist and the life scientist, if you will. They look at things much, much differently.
 
 [01:01:18] Art Bell:  
 Theoretically, what kind of effect on the brain and then consequently human behavior might there be?
@@ -836,10 +860,7 @@ If they choose to.
 Uh-huh.
 
 [01:22:25] Nick Begich:  
-Absolutely, especially where they have the...
-
-[01:22:27] Nick Begich:  
-You're talking about the energy and the side lobes and energy that's going to hit
+Absolutely, especially where they have the... You're talking about the energy and the side lobes and energy that's going to hit
 
 [01:22:31] Art Bell:  
 Absolutely.
@@ -1448,7 +1469,13 @@ All right, well hold it right there. When they test, and I guess they, you know,
 Yeah, I don't disagree with that. In fact, probably the most difficult material that we ever researched was on the U.S. government's experimentation on our own citizenry. And Secretary of Energy O'Leary admitted to a half a million Americans over 40 years being experimented on without their consent. And yet, not one person ever went to court, and no one was ever put in jail for doing that. The same things in Nazi Germany caused people to swing by their necks at the end of the war.
 
 [02:28:16] Art Bell:  
-How come there weren't like after she said that like big congressional investigative hearings into this sort of thing with some kind of result at the other end? You're right. I mean, she just came out and said it, and it. No one did a thing. Everybody was shocked. It ran on the evening news. Everybody went, "Wow!" And that was it.
+How come there weren't like after she said that like big congressional investigative hearings into this sort of thing with some kind of result at the other end? You're right. I mean, she just came out and said it, and it got-
+
+[02:28:29] Nick Begich:  
+No one did a thing.
+
+[02:28:30] Art Bell:  
+Everybody was shocked. It ran on the evening news. Everybody went, "Wow!" And that was it.
 
 [02:28:35] Nick Begich:  
 And that was it. We never even got to find out who the 500,000 people were that they admit to, so they might be able to at least have some relief in their life. The fact is, experimentation, I think, does go on. They try and get what they call informed consent, and every once in a while they get caught because they didn't inform people quite right. So this does go on, but the places where technologies get tested are in the battle environments. I mean, right now in Iraq, I'm sure that we're trying every technical technology that we have available to us in order to see how they work. In terms of individual people in the United States being victimized by these kinds of systems, I hear from probably three to four people every week that make that assertion.
@@ -1658,10 +1685,10 @@ This just jumps out at me.
 Well, you know, I was just in Europe in late October and early November, lecturing in Lucerne, and the question came up from folks in Europe: Could it be that some of our experiments are creating these effects? And the answer is yes, it could be. Is it is another question. The fact is there are many governments that are playing the game of weather modification on some level. How these things chain react around the planet are unpredictable. And then when you add in what nature is already doing, it's the straw in the camel's back, as I've said many times before. And it could be us, it could be someone else, or it could be nature exercising its own changes, but the fact is, these things are occurring. When you look at, you know, some areas are warming up, some areas are cooling off. There's reasons for that mechanically, but the basic message is, things are radically different. Look at the amount of intensity of these storms in this in just the beginning of this decade. Look at the '90s compared to the '80s, and the '80s compared to the '70s.
 
 [02:42:23] Art Bell:  
-Yeah, my comment earlier, Doctor, we're not supposed to notice these level of changes in our short little lives, but we are, and that's meaningful. It means something unnatural, abnormal is going on west of the Rockies. Is that right?
+Yeah, my comment earlier, Doctor, we're not supposed to notice these level of changes in our short little lives, but we are, and that's meaningful. It means something unnatural, abnormal is going on. West of the Rockies. Is that right?
 
 [02:42:38] Nick Begich:  
-That's absolutely.
+That's absolutely right.
 
 [02:42:39] Art Bell:  
 You're on the air with Dr. Nick Begich. Hello.

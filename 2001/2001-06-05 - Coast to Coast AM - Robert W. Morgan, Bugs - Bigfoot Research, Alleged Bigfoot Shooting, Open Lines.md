@@ -1717,7 +1717,7 @@ Okay.
 All right. This was sent in just by a listener. But it doesn't matter. Obviously, I would say it's a real photograph that we're looking at. And judging from this, now was there any other than the sex organs? Was there any discernible difference between the male and the female?
 
 [01:39:43] Bugs:  
-That was it, Art. The male was a little taller. Like I say, probably six, eight inches taller, and probably weighed, I'd say 30, maybe 30 pounds more, maybe 40 something in that neighborhood. They were both extremely muscular. They didn't appear to have any what I would call human type fat on them in their abdomen area of the mid age bulge or whatever you want to call it. They appeared to be just very, very muscular type people. I wanted to say people, but animals. I still kind of feel like they're people.
+That was it, Art. The male was a little taller. Like I say, probably six, eight inches taller, and probably weighed, I'd say 30, maybe 30 pounds more, maybe 40 something in that neighborhood. They were both extremely muscular. They didn't appear to have any what I would call human type fat on them in their abdomen area of the mid age bulge or whatever you want to call it. They appeared to be just very, very muscular type peop- I wanted to say people, but animals. I still kind of feel like they're people, Art.
 
 [01:40:29] Art Bell:  
 Really.
@@ -3559,10 +3559,22 @@ My name's Vinny. I'm in San Jose, California.
 Yes, sir.
 
 [03:16:54] Caller 17 (Vinny):  
-And I fascinating show tonight. A couple of things. One, I think that in terms of protecting Bugs's identity in this whole thing, a possible strategy would be for you to be ordained as a minister in the Unitarian Universalist.
+And I fascinating show tonight. A couple of things. One, I think that in terms of protecting Bugs's identity in this whole thing, a possible strategy would be for you to be ordained as a minister in the Unitarian Universalist Church.
 
 [03:17:16] Art Bell:  
-Yeah, I know. I got that fax. I was so tempted a while ago. I was going to do it. I was going to send it in. And I think it might be. I was going to be Brother Bell.
+Yeah, I know. I got that fax. I was so tempted a while ago. I was going to do it. I was going to send it in.
+
+[03:17:21] Caller 17 (Vinny):  
+And I think it might be-
+
+[03:17:22] Art Bell:  
+I was going to be-
+
+[03:17:23] Caller 17 (Vinny):  
+Since you-
+
+[03:17:23] Art Bell:  
+I was going to be Brother Bell.
 
 [03:17:24] Caller 17 (Vinny):  
 Since you do act as a confessional in many ways with lots of people.

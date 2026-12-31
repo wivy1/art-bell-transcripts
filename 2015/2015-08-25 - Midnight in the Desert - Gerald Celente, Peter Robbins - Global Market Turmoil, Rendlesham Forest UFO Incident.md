@@ -539,13 +539,13 @@ Carl Icahn.
 Carl.
 
 [00:44:47] Gerald Celente:  
-Yeah, a wonderful.
+Yeah, oh, wonderful, another deal maker.
 
 [00:44:48] Art Bell:  
-Put him in China. I think he wants to put him in charge of China and Japan.
+Put him in Chi- I think he wants to put him in charge of China and Japan, actually.
 
 [00:44:51] Gerald Celente:  
-Actually, yeah. I mean, another deal maker. These guys make deals. They don't build. It's not a manufacturing-driven country anymore. When you look at where the money is,
+Yeah. I mean, another deal maker. These guys make deals. They don't build. It's not a manufacturing-driven country anymore. When you look at where the money is,
 
 [00:45:00] Art Bell:  
 Yeah, but he might make good deals.
@@ -605,7 +605,7 @@ Oh no.
 Yeah. So if that happens, I will.
 
 [00:49:28] Peter Robbins:  
-Got my number?
+You got my number?
 
 [00:49:29] Art Bell:  
 Yes, I. I'll give you a landline call. All right. So, it is great hearing your voice again, and a lot of people, frankly and honestly, don't know what Rendlesham Forest is all about.
@@ -996,7 +996,7 @@ And Larry and I met with Hill-Norton. He took Larry's case very seriously. It wa
 And your guess is what?
 
 [01:26:04] Peter Robbins:  
-Well, I think again, starting with the most mundane, in a way, he is a career man in the MOD. He loves his country. He is loyal to his government. He is a loyal servant of the Queen of England, if that's the right terminology. I mean, he takes it seriously, and I'm not being facetious here at all. I respect him for it. And in 1997, when our book came out in its first edition, it was June of '97. America, UK went UFO crazy. Nick's first book was coming out that same summer. We stayed at his house guest. He helped us actively to promote our book, even though it was competing with his book because he believed in it that much. And what ultimately happened is our book went to the top ten bestseller list. And I'm proud to say, for several, well, either a month or so, we were several points ahead of John le Carré's newest novel, which was very surreal to me, but I think over the years that passed, Nick regretted giving us that help because when that book became popular, this minor scandal broke around the American nuclear treaty violation with the United Kingdom, and I-that's the most mundane.
+Well, I think again, starting with the most mundane, in a way, he is a career man in the MOD. He loves his country. He is loyal to his government. He is a loyal servant of the Queen of England, if that's the right terminology. I mean, he takes it seriously, and I'm not being facetious here at all. I respect him for it. And in 1997, when our book came out in its first edition, it was June of '97. America, UK went UFO crazy. Nick's first book was coming out that same summer. We stayed at his house guest. He helped us actively to promote our book, even though it was competing with his book because he believed in it that much. And what ultimately happened is our book went to the top ten bestseller list. And I'm proud to say, for several, well, either a month or so, we were several points ahead of John le Carré's newest novel, which was very surreal to me, but I think over the years that passed, Nick regretted giving us that help because when that book became popular, this minor scandal broke around the American nuclear treaty violation with the United Kingdom, and I-that's the most mundane possibility.
 
 [01:27:21] Art Bell:  
 So then, this comes down to what, in your view, jealousy?
@@ -1486,7 +1486,7 @@ Or from Jocko in New York City: "Art, sounds like this guy's going to cry. What 
 Or D, initial only: "Hey, Art, I got to say it for old times' sake. This guest bonk!"
 
 [02:01:54] Art Bell:  
-Mary: "I hate to be negative, but this guy seems like a whining, pretentious pop."
+Mary: "I hate to be negative, but this guy seems like a whining, pretentious fop."
 
 [02:02:00] Art Bell:  
 Scott in Andover: "Well, I'm enjoying the show tonight. I don't feel a good use of airtime though to discuss nitpicking between Lieutenant Colonel Halt and Mister Robbins."
@@ -1597,7 +1597,7 @@ I'm a big fan of Peter's, and I agree with him. He's pathologically nice, based 
 Yes,
 
 [02:06:25] Caller 5 (Lewis):  
-And see if that leads to a reconciliation, or that would be the ideal goal, even if it's not.
+And see if that leads to a reconciliation, or that would be the ideal goal, even if it's not agreeing on every point.
 
 [02:06:30] Art Bell:  
 Well, that's much better, much better idea than a one sided. You know,
@@ -1951,10 +1951,10 @@ And has he? Is there any way you can get him maybe back involved on the Rendlesh
 Oh, I would I wouldn't wish it on my best friend. Let him do whatever he's doing with his life. It really is.
 
 [02:18:06] Art Bell:  
-Guys, listen.
+Guys, listen. I'm sorry.
 
 [02:18:07] Peter Robbins:  
-I'm sorry. I've never been so badly attacked for trying to tell the truth as I have been tonight.
+I've never been so badly attacked for trying to tell the truth as I have been tonight. So please leave him alone.
 
 [02:18:11] Art Bell:  
 I know. I understand. I'm sorry. We're actually gonna have to cut it off right there. But thank you, Peter, for being here.

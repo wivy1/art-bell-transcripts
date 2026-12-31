@@ -176,13 +176,25 @@ The mutually corroborating data is what my company guarantees, and we do not nee
 Still, though, when you've got six, as you get three or four that agree, or five, your confidence level must obviously go up.
 
 [00:23:41] Ed Dames:  
-It goes up, but you know what happens? An interesting thing happens. There are levels of unconscious that are interesting. When you employ a team, there is, there is at an unconscious level, there's a division of labor. We found, and you'll have, we need lots of data to solve a problem. You can always get meaning immediately. For instance, one could always find where a hostage is or a terrorist is immediately as a trained technical remote viewer. But you still have to determine the geographical location, and that's the context I'm talking about. And so we need sessions that are rich in other data, and it's not good enough for all six or eight viewers to describe only the room and the health state the hostage is associated with.
+It goes up, but you know what happens? An interesting thing happens. There are levels of unconscious that are interesting. When you employ a team, there is, there is at an unconscious level, there's a division of labor. We found, and you'll have, we need lots of data to solve a problem. You can always get meaning immediately. For instance, one could always find where a hostage is or a terrorist is immediately as a trained technical remote viewer. But you still have to determine the geographical location, and that's the context I'm talking about. And so we need sessions that are rich in other data, and it's not good enough for all six or eight viewers to describe only the room and the health state the hostage-
+
+[00:24:28] Art Bell:  
+Right.
+
+[00:24:29] Ed Dames:  
+Is associated with.
 
 [00:24:30] Art Bell:  
-You've got to know where. How do you do that? How do you find out where?
+You've got to know where.
+
+[00:24:31] Ed Dames:  
+That-
+
+[00:24:31] Art Bell:  
+How do you do that? How do you find out where?
 
 [00:24:33] Ed Dames:  
-We we there again. There is actually a division of labor that's agreed upon at the unconscious level. Two remote viewers will produce information-let's go back to the hostage example-on the outside of a building. Two remote viewers will describe the interior of the building. Two others might go, and this is done spontaneously. Will describe the geographical terrain, or I can simply retask, refocus the targeting, and use wherever the viewer's original technical remote viewing probe took off from. I can use that as a leverage point and say, "What's over here? What's over here?" Using very specific movement exercises. I know this is complicated, but it's a complex tool. It can be very simple, as simple as learning how to do a multiplication problem, or it can be advanced to solving a very advanced differential equation. It's all mathematics, but it starts simple and it can become very complex. But those the tools that we have at our disposal as technical remote viewers, as experienced remote viewers, can indeed solve very complex problems. Some are easy. For instance, this metal sphere that was found in Texas the other day.
+We- there again, there's actually a division of labor that's agreed upon at the unconscious level. Two remote viewers will produce information-let's go back to the hostage example-on the outside of a building. Two remote viewers will describe the interior of the building. Two others might go, and this is done spontaneously. Will describe the geographical terrain, or I can simply retask, refocus the targeting, and use wherever the viewer's original technical remote viewing probe took off from. I can use that as a leverage point and say, "What's over here? What's over here?" Using very specific movement exercises. I know this is complicated, but it's a complex tool. It can be very simple, as simple as learning how to do a multiplication problem, or it can be advanced to solving a very advanced differential equation. It's all mathematics, but it starts simple and it can become very complex. But those the tools that we have at our disposal as technical remote viewers, as experienced remote viewers, can indeed solve very complex problems. Some are easy. For instance, this metal sphere that was found in Texas the other day.
 
 [00:25:51] Art Bell:  
 Yes.
@@ -377,7 +389,7 @@ Well, somehow the news didn't make it here.
 I'm sorry about that.
 
 [00:37:26] Art Bell:  
-I don't recall you're mentioning it.
+I don't recall your mentioning it.
 
 [00:37:28] Ed Dames:  
 I'll put the work up. I'll have Joni Dourif put the work up on the website so people can see exactly how that hoax was perpetrated.
@@ -1639,7 +1651,7 @@ Oh, okay.
 So otherwise, it would be utter speculation at this point.
 
 [02:11:55] Caller 5 (Dave):  
-Yeah. Okay.
+Yeah. Okay. Thanks.
 
 [02:11:56] Art Bell:  
 Right. All right. Thank you. East of the Rockies, you're on the air with Major Ed Dames. Hi.

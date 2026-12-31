@@ -923,11 +923,14 @@ So you saw the cat first, Dean, and then you saw the black cloud afterwards. Is 
 [02:10:10] Caller 14 (Dean):  
 Right.
 
-[02:10:10] Joshua P. Warren:  
-Well, I think it -
+[02:10:10] Art Bell:  
+Well, I think it - well, but he was trying to get an EVP.
 
-[02:10:11] Art Bell:  
-Well, but he was trying to get an EVP and got some kind of spike on a meter. I don't know what kind of meter it was. Maybe you can tell us, caller. What do you mean?
+[02:10:15] Caller 14 (Dean):  
+Right.
+
+[02:10:15] Art Bell:  
+And got some kind of spike on a meter. I don't know what kind of meter it was. Maybe you can tell us, caller. What do you mean?
 
 [02:10:19] Caller 14 (Dean):  
 On a cassette recorder.

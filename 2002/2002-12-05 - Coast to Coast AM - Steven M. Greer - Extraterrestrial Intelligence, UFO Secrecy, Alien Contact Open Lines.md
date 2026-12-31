@@ -618,7 +618,13 @@ This is Lorraine from Santa Rosa.
 Yes, ma'am.
 
 [00:38:06] Caller 7 (Lorraine):  
-And I just had a very interesting experience. First of all, I'll tell you that I didn't think that the experience I had was a very friendly one. It was very invasive. I was about eight, nine years old, and I was awoken in the middle of the night, and I just remember sitting up and looking out my window, which was over my bed.
+And I just had a very interesting experience. First of all, I'll tell you that I didn't think that the experience I had was a very friendly one. It was very invasive.
+
+[00:38:16] Art Bell:  
+All right.
+
+[00:38:16] Caller 7 (Lorraine):  
+I was about eight, nine years old, and I was awoken in the middle of the night, and I just remember sitting up and looking out my window, which was over my bed.
 
 [00:38:27] Art Bell:  
 Right.

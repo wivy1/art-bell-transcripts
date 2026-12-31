@@ -703,10 +703,22 @@ Because if you actually look at the numbers and the biology people and their ind
 Well, that would be like saying. I mean, to me, that's a logical jump. That would be like saying because
 
 [01:29:16] Richard C. Hoagland (recording):  
-That's where they are. You were saying where theologians are. That's where they are.
+But that's where they are. You were saying where theologians are?
+
+[01:29:20] Michael Heiser (recording):  
+Right.
+
+[01:29:20] Richard C. Hoagland (recording):  
+That's where they are.
 
 [01:29:22] Michael Heiser (recording):  
-Oh yeah, looks humanoid. I would agree that a number of people make that connection.
+Oh yeah.
+
+[01:29:22] Richard C. Hoagland (recording):  
+If it looks humanoid, it's part of the family.
+
+[01:29:23] Michael Heiser (recording):  
+I would agree that a number of people make that connection.
 
 [01:29:27] Richard C. Hoagland (recording):  
 Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the '50s and '60s at Harvard. He basically coined the phrase: "If you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no. A la Mister Bell.
@@ -874,10 +886,16 @@ They would follow. And there didn't seem to be the castigation and the shame on 
 Okay, but Richard, did you-
 
 [01:36:20] Richard C. Hoagland (recording):  
-Data. We must factor that into this equation.
+Now that's data. We must factor that into this equation.
 
 [01:36:22] Art Bell (recording):  
-Okay, but fine. But did you really talk about the possibility that everything that they believe to be true? Sorry, Mike, because that's what they believe to be true is wrong. Did you hit them in the nose with that?
+Okay, but fine.
+
+[01:36:22] Michael Heiser (recording):  
+Thank you, Richard.
+
+[01:36:23] Art Bell (recording):  
+But did you really talk about the possibility that everything that they believe to be true? Sorry, Mike, because that's what they believe to be true is wrong. Did you hit them in the nose with that?
 
 [01:36:36] Richard C. Hoagland (recording):  
 All right. How well do you know me? What do you think?
@@ -1150,19 +1168,22 @@ So, it set a kind of a policy
 And it questioned the role of several groups in society.
 
 [01:52:03] Art Bell (recording):  
-Okay, so it's
+Okay, so it set-
 
 [01:52:03] Richard C. Hoagland (recording):  
 Such as religiously minded people.
 
-[01:52:06] Art Bell (recording):  
-It set a kind of a policy baseline, right?
+[01:52:05] Art Bell (recording):  
+Yes. It set a kind of a policy baseline, right? Which says-
 
 [01:52:09] Richard C. Hoagland (recording):  
-And it recommended further studies, which we can't find.
+And it recommended further studies,
 
-[01:52:11] Richard C. Hoagland (recording):  
-But if you look at the shape of what's happened on the Cydonia question for the last 20, 30 years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.
+[01:52:10] Art Bell (recording):  
+You're not gonna- Yeah.
+
+[01:52:12] Richard C. Hoagland (recording):  
+Which we can't find. But if you look at the shape of what's happened on the Cydonia question for the last 20, 30 years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.
 
 [01:52:37] Art Bell (recording):  
 Well, speaking of fundamentals, I asked, "Do you think fundamentalism has changed much in, say, 40 years since Brookings?" No, it hasn't.
@@ -1393,7 +1414,19 @@ That's right.
 So we've come light years. I really agree with Mike. We are not the culture that spawned this document, regardless of its honesty, and we need to engage in the conversation now, not tomorrow, not next week, but now.
 
 [02:06:35] Art Bell (recording):  
-But you see, I don't about. Yeah, but their basic conclusions were as true today as they were then. And I don't say that when I refer to that, I refer to the fact that society couldn't handle it any better today than it could then. I don't see what's changed that's going to allow that. Nothing's changed.
+But you see, I don't think-
+
+[02:06:36] Richard C. Hoagland (recording):  
+Is about.
+
+[02:06:37] Art Bell (recording):  
+Yeah, but their basic conclusions were as true today as they were then. And I don't-
+
+[02:06:42] Richard C. Hoagland (recording):  
+You can't say that.
+
+[02:06:43] Art Bell (recording):  
+When I refer to that, I refer to the fact that society couldn't handle it any better today than it could then. I don't see what's changed that's going to allow that. Nothing's changed.
 
 [02:06:53] Richard C. Hoagland (recording):  
 Look, I have always argued from the moment I got into this and realized that these ruins on Mars could be real, might be real, possibly could be real, that the safest way to back down from the Brookings position,
@@ -1459,7 +1492,10 @@ What is it? What is it?
 Well, what Dave-
 
 [02:10:02] Richard C. Hoagland (recording):  
-Art is desperate. Go ahead.
+Art is desperate. Go ahead. Go ahead.
+
+[02:10:03] Michael Heiser (recording):  
+What Dave is doing-
 
 [02:10:03] Art Bell (recording):  
 No, we want to give anything away on the show. So,
@@ -1726,7 +1762,7 @@ You know, Art. One of the things you know, Richard has had a lot of experience, 
 Do you have that email handy from what's his name, Mike?
 
 [02:22:46] Michael Heiser (recording):  
-Which you have to give me the contents.
+Which- You have to give me the contents a little-
 
 [02:22:48] Richard C. Hoagland (recording):  
 One of our panelists in Roswell wrote this really affirming post conference email.

@@ -1247,7 +1247,13 @@ Yeah, and what comes up from Earth towards it is a neutral particle beam Star Wa
 It sure looks like it.
 
 [01:45:52] Richard Boylan:  
-And you know that those neutral particle beams accelerate at roughly the speed of light, just slightly below with a little bit of Earth's atmosphere slowing, but pretty darn fast. In other words, folks, we're talking as fast as radio waves come at you from Art Bell Station. And this UFO dodges and misses the bullet coming at the speed of light towards it. You've got to figure the technology these folks that they can detect incoming far enough ahead at the speed of light to make a evasive maneuver and get out of the line of fire. This is not a piece of frozen urine from one of the astronauts. I want to assure you.
+And you know that those neutral particle beams accelerate at roughly the speed of light, just slightly below with a little bit of Earth's atmosphere slowing, but pretty darn fast. In other words, folks, we're talking as fast as radio waves come at you from Art Bell Station.
+
+[01:46:10] Art Bell:  
+Mm.
+
+[01:46:11] Richard Boylan:  
+And this UFO dodges and misses the bullet coming at the speed of light towards it. You've got to figure the technology these folks that they can detect incoming far enough ahead at the speed of light to make a evasive maneuver and get out of the line of fire. This is not a piece of frozen urine from one of the astronauts. I want to assure you.
 
 [01:46:36] Art Bell:  
 Well, you know, you wouldn't think they'd regard that as a warm welcome or a thank you or anything.

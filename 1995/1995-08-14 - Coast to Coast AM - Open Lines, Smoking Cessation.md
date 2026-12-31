@@ -757,7 +757,13 @@ I just had a question. You've been talking about your smoking. You might know th
 Well, I can imagine what it's about.
 
 [00:54:28] Caller 11 (Digger):  
-Well, they- the author really stated that in certain countries in Europe where they do not use sugar to cure their tobacco, that there's absolutely no correlation between heart trouble and cancer and smoking. Now, I'd be very curious if that's true. Maybe it's only necessary to change your brand instead of to give it up.
+Well, they- the author really stated that in certain countries in Europe where they do not use sugar to cure their tobacco, that there's absolutely no correlation between heart trouble and cancer and smoking.
+
+[00:54:44] Art Bell:  
+Hmm!
+
+[00:54:45] Caller 11 (Digger):  
+Now, I'd be very curious if that's true. Maybe it's only necessary to change your brand instead of to give it up.
 
 [00:54:52] Art Bell:  
 Well, maybe, but the active or controversial addictive substance is nicotine.
@@ -837,7 +843,13 @@ Okay. Thank you.
 All right. Take care. On the first-time caller line, you're on the air.
 
 [00:57:31] Caller 13 (Bob):  
-Hello, all right. Hello. This is Bob calling from Omaha, Nebraska.
+Hello, Art.
+
+[00:57:32] Art Bell:  
+Hello.
+
+[00:57:33] Caller 13 (Bob):  
+This is Bob calling from Omaha, Nebraska.
 
 [00:57:34] Art Bell:  
 Hi, Bob.

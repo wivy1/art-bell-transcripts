@@ -52,13 +52,19 @@ There's a really complicated scientific rationale behind it. And what hydrazine 
 How did you discover this use of hydrazine sulfate?
 
 [00:07:42] Joseph Gold:  
-It's a frequently asked question. I was the first to publish in a medical journal in 1968 the probable stepwise biochemical sequence of cachexia. Until that time, cachexia was a descriptive term. So I indicated at what enzymic system in the liver, if you could stop that enzyme, you'll stop cachexia. And about a year later, it became known that hydrazine sulfate interfered with that enzyme system. And that piece of research had nothing to do with cancer at all. But when I heard about it, I immediately rushed back to Syracuse to our laboratories and tested it with our tumor-bearing rats and mice and asked our colleagues at other places to test, too. And within two to three weeks, we all got the same answer, that hydrazine sulfate not only inhibited cachexia, but caused tumor inhibition as well, tumor regression. So at this point, it's hallelujah. It may not be the complete answer, certainly, to cancer, but it's hallelujah.
+It's a frequently asked question. I was the first to publish in a medical journal in 1968 the probable stepwise biochemical sequence of cachexia. Until that time, cachexia was a descriptive term. So I indicated at what enzymic system in the liver, if you could stop that enzyme, you'll stop cachexia. And about a year later, it became known that hydrazine sulfate interfered with that enzyme system. And that piece of research had nothing to do with cancer at all. But when I heard about it, I immediately rushed back to Syracuse to our laboratories and tested it with our tumor-bearing rats and mice and asked our colleagues at other places to test, too. And within two to three weeks, we all got the same answer, that hydrazine sulfate not only inhibited cachexia, but caused tumor inhibition as well.
 
-[00:09:00] Art Bell:  
-Well, when you say at this point, what point do you mean?
+[00:08:51] Art Bell:  
+All right, so-
 
-[00:09:04] Joseph Gold:  
-At the point I just described?
+[00:08:51] Joseph Gold:  
+Tumor regression.
+
+[00:08:52] Art Bell:  
+So at this point, it's hallelujah. It may not be the complete answer, certainly, to cancer, but it's hallelujah.
+
+[00:09:01] Joseph Gold:  
+Well, when you say at this point, what point do you mean? At the point I just described?
 
 [00:09:06] Art Bell:  
 Well, at the point certainly where you saw tumors regressing, there must have been a light bulb.
@@ -1237,7 +1243,13 @@ Okay, let me... There's a relatively, I think, a good answer to that. Number one
 That's true.
 
 [02:13:20] William S. Donaldson:  
-All the stuff that happens between us and Israel and the Palestinian situation, about 99% of it is State Department. It's basically sealed from public view, the communications. There's no way for you and I to know that whoever did this did not make it explicitly clear to the government of the United States why it was done. And here's the terrifying thing to me, and one of the reasons I'm in this. The NTSB has created a scenario here where they've already warned the country, in fact the world, that there's a possibility that these center wing tanks can explode unexpectedly. Let's say we have a group that says, okay, if you don't cave in to Arafat or whatever demand is made, the demand du jour from that part of the world, we'll do it again. And, you know, that's the biggest nightmare I can think of for a president of the United States.
+All the stuff that happens between us and Israel and the Palestinian situation, about 99% of it is State Department. It's basically sealed from public view, the communications. There's no way for you and I to know that whoever did this did not make it explicitly clear to the government of the United States why it was done. And here's the terrifying thing to me, and one of the reasons I'm in this. The NTSB has created a scenario here where they've already warned the country, in fact the world, that there's a possibility that these center wing tanks can explode unexpectedly.
+
+[02:14:02] Art Bell:  
+Yes.
+
+[02:14:03] William S. Donaldson:  
+Let's say we have a group that says, okay, if you don't cave in to Arafat or whatever demand is made, the demand du jour from that part of the world, we'll do it again. And, you know, that's the biggest nightmare I can think of for a president of the United States.
 
 [02:14:22] Art Bell:  
 Well, of course, and would it be made public? The answer is clearly no.
@@ -1456,7 +1468,7 @@ The Justice, they've got to be involved, because the FBI is... I can tell you al
 Okay, second question. Can you paint us a picture of how easy it would be for a terrorist, this is a surface-to-air situation, how easy it would be for a terrorist or some entity to come in, set up a rocket launch, and escape?
 
 [02:35:50] William S. Donaldson:  
-If you're asking my... Tactically, it would be extremely easy. If you ask me, could I do it if I had access to the right weapon, yeah. Yeah, and the way to do it would be to use a ship that's probably 70 or 80 feet long, a small boat or a small ship. And the timing of this thing is perfect for a terrorist act, because the sun was literally going down when the missile was fired. It was fired, I believe, from the data I've got, from inland to sea. So if you miss, the weapon goes way out to sea. You know, but if you hit, the chaos that is created tactically would allow anybody to escape. I mean, because everybody's attention immediately goes to a rescue effort in this situation. The fire is just so awesome. You can see it from 150 miles away at high altitude in an airplane.
+Yeah. It- If you're asking my... Tactically, it would be extremely easy. If you ask me, could I do it if I had access to the right weapon, yeah. Yeah, and the way to do it would be to use a ship that's probably 70 or 80 feet long, a small boat or a small ship. And the timing of this thing is perfect for a terrorist act, because the sun was literally going down when the missile was fired. It was fired, I believe, from the data I've got, from inland to sea. So if you miss, the weapon goes way out to sea. You know, but if you hit, the chaos that is created tactically would allow anybody to escape. I mean, because everybody's attention immediately goes to a rescue effort in this situation. The fire is just so awesome. You can see it from 150 miles away at high altitude in an airplane.
 
 [02:36:50] Art Bell:  
 Caller, if you have another question, I'm going to have to hold you over.

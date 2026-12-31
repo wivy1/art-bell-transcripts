@@ -513,7 +513,13 @@ Not paying for it, in other words.
 No doubt.
 
 [01:03:25] David Jacobs:  
-Yeah, but he paid nothing for it, and she didn't say, "Hey, wait a minute."
+Well, yeah, but he paid nothing for it,
+
+[01:03:28] Art Bell:  
+Right.
+
+[01:03:28] David Jacobs:  
+And she didn't say, "Hey, wait a minute."
 
 [01:03:29] Art Bell:  
 I understand. Yes,
@@ -1327,7 +1333,13 @@ Okay.
 Talking about the procreation, going back to how you're saying that these aliens procreated. That harkens back to the Middle Ages, about the 17th century, when the witch burnings and the huntings. Reverend Montague Summers and the Malleus Maleficarum stated that demons would come first as a woman to seduce a human male, and the semen would be used to not only fertilize for the demon, but then the leftover would she would transform into an incubus, and therefore would seduce a woman again, and each time there would be DNA from the demons mixed in with the humans and passed on, and so it sounds so similar that maybe they've been doing this since the 17th century. Could that be possible?
 
 [02:20:37] David Jacobs:  
-Probably not, and the reason is because we would probably know about it in some way in people's diaries, in stories written, in other ways that we would be able to keep track of it. But in fact, now there's a huge flaw in what I'm saying because in the 1920s we know it was happening in the 1920s and the 1930s, and nobody said anything. So that may be wrong, but at the same time, we have been able to trace it back to the last quarter of the 19th century, and after that, we completely lose sight of it, and we also lose sight of airships. For example, in 1896 and 1897, there was a mystery airship wave, which was very strange indeed. A lot of people think it was folklore, but it didn't seem like folklore. Then in 1909, there were airship waves in the New England area. Then there was really not much that we could, that people reported, that people reported, that's a critical event, until World War Two, and then there was the Foo Fighters in World War Two, and right after World War Two,
+Probably not, and the reason is because we would probably know about it in some way in people's diaries, in stories written, in other ways that we would be able to keep track of it. But in fact, now there's a huge flaw in what I'm saying because in the 1920s we know it was happening in the 1920s and the 1930s, and nobody said anything. So that may be wrong, but at the same time, we have been able to trace it back to the last quarter of the 19th century, and after that, we completely lose sight of it, and we also lose sight of airships. For example, in 1896 and 1897, there was a mystery airship wave, which was very strange indeed. A lot of people think it was folklore, but it didn't seem like folklore. Then in 1909, there were airship waves in the New England area. Then there was really not much that we could, that people reported, that people reported, that's a critical event, until World War Two, and then there was the Foo Fighters in World War Two,
+
+[02:21:55] Art Bell:  
+Mm.
+
+[02:21:56] David Jacobs:  
+And right after World War Two,
 
 [02:21:56] Caller 9 (Joe):  
 Yes, you weren't-

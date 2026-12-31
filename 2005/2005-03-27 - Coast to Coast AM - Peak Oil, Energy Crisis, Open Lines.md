@@ -45,7 +45,13 @@ Yes, sir.
 Yes. One question, or the answer to your question is gas price.
 
 [00:25:31] Art Bell:  
-The question was at what pump price? Yeah, pump price. Would your life, as you know, as you have it now, be unsustainable? Maybe you wouldn't be able to get back and forth, afford to get back and forth to work, whatever.
+The question was, at what pump price
+
+[00:25:35] Caller 1 (James):  
+Yeah, pump price. I'm sorry.
+
+[00:25:36] Art Bell:  
+would your life, as you know, as you have it now, be unsustainable? Maybe you wouldn't be able to get back and forth, afford to get back and forth to work, whatever.
 
 [00:25:43] Caller 1 (James):  
 I would say roughly around $4.
@@ -2073,7 +2079,10 @@ It's already going on.
 [02:04:02] Caller 22:  
 And let me ask you a question. You had a guest on that said the reason that we went into Iraq was because of the conversion from American dollars to Euro dollars.
 
-[02:04:13] Caller 22:  
+[02:04:13] Art Bell:  
+Well-
+
+[02:04:14] Caller 22:  
 Do you remember that?
 
 [02:04:14] Art Bell:  

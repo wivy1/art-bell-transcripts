@@ -154,10 +154,10 @@ Why have you disturbed me?
 That was his question, and I was again thinking almost automatically, and I just responded, "Because I want to travel in space." And he laughed skeptically. He chuckled. You know, "Why should you have that opportunity? Why should you deserve that opportunity?" was what he said, and I said again, almost automatically, "Because I'm willing to die for it."
 
 [00:25:41] Art Bell:  
-Because I'm-
+Because I'm w-
 
-[00:25:43] Joseph Firmage:  
-Because I'm willing to die for it. It's certainly been- that might sound like a kind of a shocking response, but in reality, it was a natural response for a young boy growing up with a diet of remarkable science fiction. Now, having just recently discovered that it might actually be possible to accomplish one day, so coming to that realization, you know, making that kind of statement is not all that remarkable. It's the same kind of statement that any astronaut would make before committing the risk of, you know, flying off, with thrust underneath you, right?
+[00:25:42] Joseph Firmage:  
+And- I- because I'm willing to die for it. It's certainly been- that might sound like a kind of a shocking response, but in reality, it was a natural response for a young boy growing up with a diet of remarkable science fiction. Now, having just recently discovered that it might actually be possible to accomplish one day, so coming to that realization, you know, making that kind of statement is not all that remarkable. It's the same kind of statement that any astronaut would make before committing the risk of, you know, flying off, with thrust underneath you, right?
 
 [00:26:27] Art Bell:  
 I suppose you consider- if you're an astronaut, you spend some moments before you ever take that first ride, understanding that you may die for what you're about to do.
@@ -565,7 +565,19 @@ And steady?
 Infinite and steady state in terms of a perpetually evolving system of matter forms called galaxies, creating, being destroyed or dying, if you will, creating and dying in the same type of cosmic cycles that all other types of beings we see, in fact, live through.
 
 [01:12:24] Art Bell:  
-Boy, that's a tough one to get your mind around. Infinity always is. All right. Oh, hold on, Joe. I- clock is clock. So we'll take a break here and we'll pick right up where we left off. Have you ever done that, folks? Have you ever considered infinity instead of everything moving away? And of course, that goes back to the Big Bang, question mark. If everything's steady and has always been there and always will, and is infinite, think about it. Steady and endless. Well, why not? On- as I told you in the first hour of the program, here is the Associated Press right now saying sunscreens may increase cancer risk. No, in other words, science every day seems to be revising what it thinks might or might not be true. So, if we're revising things down here on Earth as mundane as this, imagine what we don't know about everything else, so you're right on, Joe.
+Boy, that's a tough one to get your mind around. Infinity always is. All right.
+
+[01:12:30] Joseph Firmage:  
+You know-
+
+[01:12:30] Art Bell:  
+Oh, hold on, Joe. I-
+
+[01:12:32] Joseph Firmage:  
+Go ahead.
+
+[01:12:32] Art Bell:  
+Clock is clock. So we'll take a break here and we'll pick right up where we left off. Have you ever done that, folks? Have you ever considered infinity instead of everything moving away? And of course, that goes back to the Big Bang, question mark. If everything's steady and has always been there and always will, and is infinite, think about it. Steady and endless. Well, why not? On- as I told you in the first hour of the program, here is the Associated Press right now saying sunscreens may increase cancer risk. No, in other words, science every day seems to be revising what it thinks might or might not be true. So, if we're revising things down here on Earth as mundane as this, imagine what we don't know about everything else, so you're right on, Joe.
 
 [01:13:32] Joseph Firmage:  
 Yeah, I mean, the whole point of that story is only twofold here. Number one, it's a great read for anybody who's interested in understanding a bit better about the cosmos in which they live. It's very readable by the nontechnical individual, and it's just stunning in both its cosmological implication and in its description of how the institutions of peer review need to democratize themselves a bit better, so we don't sit here waiting for in some cases decades for these types of observations merely to be seriously discussed.
@@ -591,8 +603,8 @@ Well, as far as ISSO is concerned, there's not yet a way that has been instituti
 [01:15:52] Art Bell:  
 So the live part of it-
 
-[01:15:54] Joseph Firmage:  
-Taking questions.
+[01:15:53] Joseph Firmage:  
+And taking questions.
 
 [01:15:54] Art Bell:  
 Yeah, the live part of it then has already begun.
@@ -697,7 +709,10 @@ Good night, Joe.
 Good night.
 
 [01:29:52] Art Bell:  
-Well, there you have it, folks. There's Joe Firmage, and my goodness, what an interesting approach, and one that I think almost all of you, as you sit there and listen, understand, don't you? We may know soon, and I think that's what he just said to us. We may know soon. Now, listen. I want everybody to go to my website. Aside from seeing ISSO, which you have got to see if you've got a computer, I really, really, really want you to go up and take a look at my webcam or the streaming video, because I've got the SETI program, which is simply, absolutely amazing. After the break, I will endeavor to tell you more about it, in case you were not tuned in earlier, but it's something you can go to my website and download and actually be part of it. It is the most exciting thing. It's the reason I've had it on the screen this morning. It's the most exciting thing you can imagine. I'm Art Bell, and this is Coast to Coast AM. One is for my wife, Ramona. Folks, this is our eighth anniversary together. Just about right now, actually, our eighth anniversary, eight years together, and let me tell you, we've been there and back a lot of times. It's been incredible. It has been the best eight years of my life. And so that's it. It's our anniversary today. Actually, we're within about an hour of it. And I guess I ought to add also, you know, we got married in Las Vegas, and somehow we found our first cat, Abby, who was named for- actually, Abby's full name was Abby Chapel because we found Abby, our cat, now our 20-pound cat, at the chapel where we were married 8 years ago this morning, and that's it. I'd do it again, and again, and again, as well. I thought this song kind of meaningful for us, so there you have it, our anniversary.
+Well, there you have it, folks. There's Joe Firmage, and my goodness, what an interesting approach, and one that I think almost all of you, as you sit there and listen, understand, don't you? We may know soon, and I think that's what he just said to us. We may know soon. Now, listen. I want everybody to go to my website. Aside from seeing ISSO, which you have got to see if you've got a computer, I really, really, really want you to go up and take a look at my webcam or the streaming video, because I've got the SETI program, which is simply, absolutely amazing. After the break, I will endeavor to tell you more about it, in case you were not tuned in earlier, but it's something you can go to my website and download and actually be part of it. It is the most exciting thing. It's the reason I've had it on the screen this morning. It's the most exciting thing you can imagine. I'm Art Bell, and this is Coast to Coast AM.
+
+[01:31:10] Art Bell:  
+One is for my wife, Ramona. Folks, this is our eighth anniversary together. Just about right now, actually, our eighth anniversary, eight years together, and let me tell you, we've been there and back a lot of times. It's been incredible. It has been the best eight years of my life. And so that's it. It's our anniversary today. Actually, we're within about an hour of it. And I guess I ought to add also, you know, we got married in Las Vegas, and somehow we found our first cat, Abby, who was named for- actually, Abby's full name was Abby Chapel because we found Abby, our cat, now our 20-pound cat, at the chapel where we were married 8 years ago this morning, and that's it. I'd do it again, and again, and again, as well. I thought this song kind of meaningful for us, so there you have it, our anniversary.
 
 All right, well, Joe Firmage. Joe Firmage was quite something, wasn't he? You've got another giant who is prepared, not just prepared, but has launched an investigation into the questions that all of us deeply want answered. And so I thought that the exposure would be good for us all this morning. Had a lot to think about lately. We've got open lines, frankly, coming up in a short while. You may want to react to the French report, which is so so very different than what former members of NASA or other government agencies or the government as a whole in this country is willing to discuss. It's so very different. It's going to pry something open, little steps, you know. But here's a pretty good one for mankind. So you may want to comment on it. It's really, it's quite something. Again, we have had an X-class flare, so the sun is very active right now. Very, very active right now. You might want to know that if you are familiar with you know any of the websites that monitor the solar, terrestrial conditions. Embassies, they call them. It's getting pretty wild up there, folks.
 

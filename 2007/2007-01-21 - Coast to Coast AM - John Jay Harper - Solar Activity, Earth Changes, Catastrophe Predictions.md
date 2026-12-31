@@ -108,13 +108,25 @@ You're familiar with the EPR paradox?
 EPR?
 
 [00:18:58] Caller 3 (Mark):  
-Einstein, Podolsky, Rosen. That's
+Einstein, Podolsky, Rosen. And that's the-
 
 [00:19:00] Art Bell:  
-Oh yeah, okay, okay.
+Oh yes, yes. Okay, okay.
 
 [00:19:01] Caller 3 (Mark):  
-That's the thing that you know they said basically, hey, let's bounce these electrons spinning electrons away from each other, and if we flip one, and the other one flips faster than the speed of light could go in between. Well, I have this theory. They basically talk a lot about the fact that, or their theory that you can't communicate information if you do such a thing.
+That's the thing that, you know, they said basically,
+
+[00:19:03] Art Bell:  
+Right.
+
+[00:19:03] Caller 3 (Mark):  
+Hey, let's bounce these electrons,
+
+[00:19:04] Art Bell:  
+Right.
+
+[00:19:04] Caller 3 (Mark):  
+Spinning electrons away from each other, and if we flip one, and the other one flips faster than the speed of light could go in between. Well, I have this theory. They basically talk a lot about the fact that, or their theory that you can't communicate information if you do such a thing.
 
 [00:19:18] Art Bell:  
 Apparently not.
@@ -174,10 +186,28 @@ Okay. We had just brought up about the alien presences on other or life elsewher
 Yes.
 
 [00:24:42] Caller 4 (Andy):  
-And I would see it this way: this is the first time that I actually hear. I mean, again, the scientific community comes out and makes statements like, well, for instance, like, quote, you know, it would be stupid. We hear it all the time. It would be stupid to believe that we're alone in the universe and so on. And I mean, that it could be that we aren't, but for a scientist to make that type of comment or opinion, I think goes against the scientific method. I mean, it would be like this right now. That's all that I know is there's one Art Bell out there, and until you meet another you, like if you came across another you, you can extrapolate. Well, there's two of us, so there could be many of us. Until that, we have to say that Art Bell is unique, and that could be with life in general. Until we actually find life or evidence of life on another planet, so on, in other than anecdotal evidence, we have to, or it would be safe to assume that we are unique, and the only way I mean to make it a given,
+And I would see it this way: this is the first time that I actually hear. I mean, again, the scientific community comes out and makes statements like, well, for instance, like, quote, you know, it would be stupid. We hear it all the time. It would be stupid to believe that we're alone in the universe and so on. And I mean, that it could be that we aren't, but for a scientist to make that type of comment or opinion, I think goes against the scientific method. I mean, it would be like this right now. That's all that I know is there's one Art Bell out there, and until you meet another you, like if you came across another you, you can extrapolate. Well, there's two of us, so there could be many of us. Until that, we have to say that Art Bell is unique, and that could be with life in general. Until we actually find life or evidence of life on another planet, so on, in other than anecdotal evidence, we have to, or it would be safe to assume that we are unique, and the only way, I mean, to-
 
-[00:25:40] Art Bell:  
-But you're saying I don't know. I don't know. I look to make it science. Yes, but wait a minute. There are mathematical approaches to this that are very scientific that say there almost has to be life out there.
+[00:25:37] Art Bell:  
+Hmm.
+
+[00:25:38] Caller 4 (Andy):  
+To make it a given.
+
+[00:25:39] Art Bell:  
+I don't know.
+
+[00:25:40] Caller 4 (Andy):  
+But you see what I'm saying?
+
+[00:25:41] Art Bell:  
+I don't know. I don't know. I- Look.
+
+[00:25:42] Caller 4 (Andy):  
+To make it science.
+
+[00:25:44] Art Bell:  
+Yes, but wait a minute. There are mathematical approaches to this that are very scientific that say there almost has to be life out there.
 
 [00:25:55] Caller 4 (Andy):  
 But then would there almost have to be another Art Bell out there? Because there are billions and billions of stars. Who is to say that you are not unique? The only way we can say that is because we only have evidence of one you. You follow what I'm saying though?
@@ -246,16 +276,28 @@ Well, I've heard people even say to me the sun seems a little bigger these days,
 I'll tell you who noticed that. My wife sure noticed that. She got here to North America, and she said, "My God, the sun is just-it's not really coming up. It's just going from one little corner over to the other."
 
 [00:30:44] Caller 5 (Mike):  
-Wow, my dad just mentioned it too. Okay, how about an axis tilt? How about an axis tilt? Art.
+Wow, my dad just mentioned it too. Okay, how about an axis tilt? How about an axis tilt, Art?
 
-[00:30:53] Art Bell:  
-Again, I think these are easily measured things, and I don't think we're. I hope we're not tilting.
+[00:30:52] Art Bell:  
+Um.
+
+[00:30:53] Caller 5 (Mike):  
+You wanna go that far?
+
+[00:30:54] Art Bell:  
+Again, I think these are easily measured things, and I don't think we're- I hope we're not tilting.
 
 [00:31:00] Caller 5 (Mike):  
 Yeah, but say a planetary body would have enough gravitational pull, the mass itself not enough to pull it out of the orbit, but to just pull it along slightly, and this happens every 60,000 years, maybe triggers an ice age.
 
 [00:31:13] Art Bell:  
-I'll tell you, we don't know that. You listen to my guest coming at the top of the hour, and I think he'll make a pretty strong case for what the sun is doing. All right.
+I'll tell you what.
+
+[00:31:14] Caller 5 (Mike):  
+We don't know that.
+
+[00:31:14] Art Bell:  
+You listen to my guest coming at the top of the hour, and I think he'll make a pretty strong case for what the sun is doing. All right.
 
 [00:31:20] Caller 5 (Mike):  
 Wow, thanks, Art. You know what? I wish I had more time to spend with you. This is great.
@@ -1286,7 +1328,13 @@ All right. Okay. Thank you.
 All right. All right. Thank you, and take care. It's to Greg in Georgia. You're on with John Jay Harper.
 
 [02:30:41] Caller 21 (Greg):  
-Yes, sir. Art, I have a quick question for him. What was the vitamins and stuff he was talking about? We could take for our immune systems, and I have a after that. I have a quick question when he answers that.
+Yes, sir. Art, I have a quick question for him. What was the vitamins and stuff he was talking about we could take for our immune systems? And-
+
+[02:30:50] John Jay Harper:  
+Well-
+
+[02:30:51] Caller 21 (Greg):  
+I have a- After that I have a quick question when he answers that.
 
 [02:30:54] John Jay Harper:  
 Yes, well, basically, you know, just a very good multiple vitamin. But now they just had a report here recently over the weekend that half of these companies are not, or you know, they're not quality control. So you need to research a good quality multivitamin and supplement. In my opinion, with things like antioxidants, which are vitamin C, but in the powder form, the crystal form, which is more potent, gets into your bloodstream better, and flaxseed oil not the mill, not the grain, but the oil that is an antibacterial, antiviral, kind of like an antibiotic. And those are the main things I think for a healthy adult.

@@ -1094,13 +1094,19 @@ No question.
 Am I crazy?
 
 [01:11:27] Art Bell:  
-No, you're not. I'm seeing the same. It's true. It's happening now.
+No, you're not. I'm saying the sa- It's true. It's happening now.
 
 [01:11:32] Howard Bloom:  
-Well, they all agreed with you,
+Well, they all agreed with you, Art.
 
 [01:11:33] Art Bell:  
-If okay. So if you're in that group of people that hates our guts right now, what you're perceiving is that we are winning, and so you're beginning to get to be very desperate.
+If- okay. So if you're in that group of people that hates our guts right now, what you're-
+
+[01:11:39] Howard Bloom:  
+Right.
+
+[01:11:40] Art Bell:  
+What you're perceiving is that we are winning, and so you're beginning to get to be very desperate.
 
 [01:11:46] Howard Bloom:  
 And there's another reason to circulate the phony Danish cartoons, and that's another reason to use the nuclear weapons.

@@ -1184,7 +1184,19 @@ And he was outraged by this.
 Stop the testing?
 
 [01:53:39] Michael Drosnin:  
-He was outraged by this. This I can't use the language on radio or our current FCC, which is so difficult. They will not allow me to quote a president of the United States and what his reaction was. Lyndon Johnson was as plain spoken as Howard Hughes.
+He was outraged by this. This- I can't use the language on radio,
+
+[01:53:45] Art Bell:  
+Yeah.
+
+[01:53:45] Michael Drosnin:  
+Or our current FCC, which is so difficult,
+
+[01:53:48] Art Bell:  
+They are.
+
+[01:53:48] Michael Drosnin:  
+Will not allow me to quote a president of the United States and what his reaction was. Lyndon Johnson was as plain spoken as Howard Hughes.
 
 [01:53:58] Art Bell:  
 Yeah.
@@ -1253,7 +1265,7 @@ I'm not sure it would have mattered.
 Beard down to his navel.
 
 [01:56:26] Art Bell:  
-From what you've told me about the money -
+From what you've told me about money-
 
 [01:56:28] Michael Drosnin:  
 Never wore clothes.
@@ -1262,7 +1274,13 @@ Never wore clothes.
 Yeah, the money.
 
 [01:56:29] Michael Drosnin:  
-Stored his urine in mason jars in his bedroom closet. I am talking crazy.
+Stored his urine in mason jars in his bedroom closet.
+
+[01:56:34] Art Bell:  
+He what?
+
+[01:56:34] Michael Drosnin:  
+I am talking crazy.
 
 [01:56:35] Art Bell:  
 Why? Why did he?

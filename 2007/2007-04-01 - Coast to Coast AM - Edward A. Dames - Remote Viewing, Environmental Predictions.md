@@ -1477,10 +1477,10 @@ Okay, Bob in Burbank, California. Your turn with the major.
 Hello, it's Robert from California. Hello, Ed Dames.
 
 [02:20:29] Edward A. Dames:  
-Hi. Hi.
+Hi.
 
 [02:20:31] Caller 21 (Robert):  
-I was just wondering if you have access to people in the FBI. We had an incident a few years ago near the after the 9/11 terrorist attacks, where there was information about a WMD being placed in a library in L.A. Are you aware of that?
+Hi. I was just wondering if you have access to people in the FBI. We had an incident a few years ago near the after the 9/11 terrorist attacks, where there was information about a WMD being placed in a library in L.A. Are you aware of that?
 
 [02:20:45] Edward A. Dames:  
 Negative.
@@ -1567,7 +1567,7 @@ So what you're doing then, is that different than what the precognitive psychic 
 We -
 
 [02:25:04] Edward A. Dames:  
-It's very much it's as different as going into the internet and a database search. If you were to search Google for a specific term, that's what we do. Everything exists as a pattern of information, and we go into specific patterns of information and download whatever is there.
+We - it's very much - it's as different as going into the internet and a database search. If you were to search Google for a specific term, that's what we do. Everything exists as a pattern of information, and we go into specific patterns of information and download whatever is there.
 
 [02:25:22] Caller 23 (Daryl):  
 Oh, okay. Thank you very much. Good morning.

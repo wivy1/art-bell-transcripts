@@ -274,13 +274,7 @@ So then, my plan of invading Canada is probably not viable.
 Well, Alberta and Saskatchewan are full of grain, but northern, north of that, the land is just not going to do it.
 
 [00:20:49] Art Bell:  
-All right. Well, we'll have to think about that one. It is warm out there, but that's not, by the way, all global warming is going to do. Some people think it's only going to make it hot out there.
-
-[00:21:00] Whitley Strieber:  
-Well,
-
-[00:21:02] Art Bell:  
-It will. But it's also gonna get cold in strange places. People have kind of a twisted, wrong idea of what global warming really is. When we come back, we'll talk a little bit about that with Whitley Strieber. I'm Art Bell. This is Coast to Coast AM.
+All right. Well, we'll have to think about that one. It is warm out there, but that's not, by the way, all global warming is going to do. Some people think it's only going to make it hot out there. Well, it will. But it's also gonna get cold in strange places. People have kind of a twisted, wrong idea of what global warming really is. When we come back, we'll talk a little bit about that with Whitley Strieber. I'm Art Bell. This is Coast to Coast AM.
 
 [00:22:29] Art Bell:  
 It's written on the wind. I can feel it in my fingers. I can feel it in my bones. Can't you? The change is already underway. As Whitley pointed out, we wrote about something we thought would happen in the fairly distant future from a current mortal's perspective, but we were wrong. It's already begun.
@@ -1036,7 +1030,13 @@ Off their website, and they describe a world which is, I mean, just take a few e
 Water.
 
 [01:37:52] Stephan A. Schwartz:  
-Is going to be water. I mean, it's going to be killing issue. People are going to go crazy over water because they're going to get. It's going to get much drier. Now the other thing is you know, we already have an example of what this will do. There's recently been a bunch of research that has explored what happened to the Egyptian Old Kingdom, and what happened to them was they had a climate change.
+Is going to be water.
+
+[01:37:53] Art Bell:  
+Sure.
+
+[01:37:53] Stephan A. Schwartz:  
+I mean, it's going to be killing issue. People are going to go crazy over water because they're going to get. It's going to get much drier. Now the other thing is you know, we already have an example of what this will do. There's recently been a bunch of research that has explored what happened to the Egyptian Old Kingdom, and what happened to them was they had a climate change.
 
 [01:38:17] Art Bell:  
 That's right. You sound just like the guest in my first hour, Whitley Strieber. He said, I don't know whether you heard it. You probably didn't, but he said exactly that. He gave that as an example of what could easily occur with a rapid climate change today.

@@ -1580,7 +1580,13 @@ So it's the Soviet design. They came out with it first. That's why it's called a
 Okay. All right. John in rain starved Atlanta, you're on with Professor Kaku.
 
 [02:21:03] Caller 9 (John):  
-Doctor, this is John in Atlanta. Sometime I was a young man going to Georgia Tech. I dreamed up ideas to try to break hydrogen out of water. Tell me what your idea is. Will that ever be done? Or is science working on that? It seems like it solves our problems for energy forever.
+Doctor, this is John in Atlanta.
+
+[02:21:05] Michio Kaku:  
+Mm-hmm.
+
+[02:21:05] Caller 9 (John):  
+Ever since I was a young man going to Georgia Tech, I dreamed up ideas to try to break hydrogen out of water. Tell me what your idea is. Will that ever be done? Or is science working on that? It seems like it solves our problems for energy forever.
 
 [02:21:18] Michio Kaku:  
 Well, this is the fuel cell. You take ordinary water. You apply electric current to it, and it breaks up H2O into H and O. And then, when the H and O combine again inside a car, you create waste water, but you release energy in the process. It's called electrolysis. And Honda is even marketing a fuel cell car now. It's being advertised on television. For God's sake. So we know that fuel cells work in outer space. NASA pioneered the use of these fuel cells, extracting energy from combining hydrogen with oxygen. And we know that they work, except they're very expensive. That's why we don't have fuel cell cars right now. But as I see it, the marketplace will make oil very expensive and will reduce the cost of fuel cells. And at some point, the two curves will cross. And when that crossing takes place, then it'll be there'll be a mad rush to create solar hydrogen cars.
@@ -1703,7 +1709,13 @@ Thank you, Mr. Bell.
 Sure.
 
 [02:30:18] Caller 12 (David Kagan):  
-Wow, what a privilege to speak with you and Dr. Kaku. And my gosh, what a sensationally educational show! I've been so greatly impressed by gosh each and every one of your topics that you and Dr. Kaku have been discussing, including the global energy problem we're all faced with. Now, I wrote a book about power beaming solar energy based via high intensity microwaves to Earth called sunstroke.
+Wow, what a privilege to speak with you and Dr. Kaku. And my gosh, what a sensationally educational show! I've been so greatly impressed by gosh each and every one of your topics that you and Dr. Kaku have been discussing, including the global energy problem we're all faced with. Now, I wrote a book about power beaming solar energy based via high intensity microwaves to Earth-
+
+[02:30:45] Art Bell:  
+Uh-huh.
+
+[02:30:45] Caller 12 (David Kagan):  
+Called Sunstroke.
 
 [02:30:47] Art Bell:  
 Right, David Kagan.

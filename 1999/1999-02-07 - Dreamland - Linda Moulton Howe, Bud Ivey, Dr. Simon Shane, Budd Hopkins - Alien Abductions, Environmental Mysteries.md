@@ -148,7 +148,19 @@ Yes.
 The count is terribly down, and they think it has to do with the temperature of the water. Maybe.
 
 [00:15:25] Linda Moulton Howe:  
-That's right, and that's another story that I've got to check further into. But looking at the worldwide picture, Dr. Porter reported to the AAAS that now about 10% of the coral worldwide has died, and if present trends and conditions continue, an additional 20 to 30% of the world's coral will be lost. New studies show that human viruses migrate into Florida coastal waters from the 1.6 million septic tanks in the state. Research confirms that within 24 hours of toilets being flushed, viruses and pathogens from those toilets are in the coastal waters. Many people are even becoming infected now with viruses and bacteria that are traced to that flushing while playing in the ocean. And this septic tank pollution might also be related to the increase in the killing pathogens that have not been seen ravaging coral before. I want to thank Dreamland and Coast listeners who help me stay current with news about Earth changes and unusual phenomena, and I always welcome faxes to my number, which is 215-491-9842. That's 215-491-9842, to fax me. And my mailing address is Linda Moulton Howe, H O W E, post office box 300, Jamison, Pennsylvania, zip code 18929. That's Linda Moulton Howe, post office box 300, in Jamison, Pennsylvania 18929. And, Art, I'll check into the horses, and I'm checking into the whales, and
+That's right, and that's another story that I've got to check further into. But looking at the worldwide picture, Dr. Porter reported to the AAAS that now about 10% of the coral worldwide has died, and if present trends and conditions continue, an additional 20 to 30% of the world's coral will be lost. New studies show that human viruses migrate into Florida coastal waters from the 1.6 million septic tanks in the state. Research confirms that within 24 hours of toilets being flushed, viruses and pathogens from those toilets are in the coastal waters. Many people are even becoming infected now with viruses and bacteria that are traced to that flushing while playing in the ocean. And this septic tank pollution might also be related to the increase in the killing pathogens that have not been seen ravaging coral before. I want to thank Dreamland and Coast listeners who help me stay current with news about Earth changes and unusual phenomena, and I always welcome faxes to my number, which is 215-491-9842. That's 215-491-9842, to fax me. And my mailing address is Linda Moulton Howe, H O W E, post office box 300, Jamison, Pennsylvania, zip code 18929. That's Linda Moulton Howe, post office box 300, in Jamison, Pennsylvania 18929. And, Art, I'll check into the horses.
+
+[00:17:13] Art Bell:  
+Okay.
+
+[00:17:13] Linda Moulton Howe:  
+And I'm checking into the whales.
+
+[00:17:15] Art Bell:  
+All right.
+
+[00:17:15] Linda Moulton Howe:  
+And hopefully-
 
 [00:17:16] Art Bell:  
 You get the feeling, Linda, the environment's collapsing around us?
@@ -256,7 +268,7 @@ I'll explain what this is. Well, I'll give you a very graphic example. A woman w
 How do you break through a screen memory? Can you take somebody into a deep state of hypnosis and break through that barrier?
 
 [00:31:51] Budd Hopkins:  
-Yes, that can be done, and that's one of the reasons why we use hypnosis and why it's extremely helpful. And actually, sometimes it's not at all infrequent that you can consciously deal with a person. I mean, with a conscious, unhypnotized state, and ask a few questions, and the screen memory begins crumble before your very eyes.
+Yes, that can be done, and that's one of the reasons why we use hypnosis and why it's extremely helpful. And actually, sometimes it's not at all infrequent that you can consciously deal with a person. I mean, with a conscious, unhypnotized state, and ask a few questions, and the screen memory begins to crumble before your very eyes.
 
 [00:32:17] Art Bell:  
 Interesting.
@@ -499,7 +511,7 @@ Well, I think that we have to, as close as possible, do something like science a
 All right.
 
 [00:57:41] Budd Hopkins:  
-1-800-905-8367, 905-8367. It's an eight hundred number, and they actually can take calls as we continue with the program because they're set up with operators to handle.
+1-800-905-8367, 905-8367. It's an eight hundred number, and they actually can take calls as we continue with the program because they're set up with operators to handle calls.
 
 [00:58:00] Art Bell:  
 All right, we also have links on the website to each and every one of your books and your website and `amazon.com`. All of that's on my website now, as people are used to. So if you want to get there, folks,
@@ -970,7 +982,13 @@ Yes.
 From beginning to end, and I think that happened with the crashed UFO. The craft themselves, the equipment, the broken pieces, and so forth, and I'm certain that there wouldn't have been a scientist in the United States if he'd heard about it, who wouldn't have wanted to be in on the study of it.
 
 [01:44:14] Art Bell:  
-Or another example, Budd, we fight endlessly about what matter might be at the Cydonia region of Mars, despite the recent awful photographs rendered up by NASA. We fight about that, and that's on Mars, so far away, off the island of Okinawa. We have ruins that scientists right now are tearing their hair out about. They can't decide about something under the water, accessible, whether it's a natural formation or whether it is something that man did long ago. They fight about it. They don't know it's right here, much less on Mars.
+Or another example, Budd, we fight endlessly about what matter might be at the Cydonia region of Mars, despite the recent awful photographs rendered up by NASA. We fight about that, and that's on Mars, so far away, off the island of Okinawa. We have ruins that scientists right now are tearing their hair out about. They can't decide about something under the water, accessible, whether it's a natural formation or whether it is something that man did long ago. They fight about it. They don't know. It's right here,
+
+[01:44:50] Budd Hopkins:  
+No.
+
+[01:44:50] Art Bell:  
+Much less on Mars.
 
 [01:44:52] Budd Hopkins:  
 Right.

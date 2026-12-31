@@ -361,7 +361,7 @@ And doing a TV show.
 I know, dying. It's dying.
 
 [00:20:16] Dannion Brinkley:  
-Lost everything, and what I went through in the course of understanding what people go through in the nation in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, that wasn't a near-death experience. That was a death experience.
+And lost everything, and what I went through in the course of understanding what people go through in the nation in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, that wasn't a near-death experience. That was a death experience.
 
 [00:20:41] Art Bell:  
 Yeah, a death experience. Now, slow up for a second, Dan. There was a lady who had a tumor in her brain, and 60 minutes did a piece on it. It's the most amazing thing you ever saw. Actually, it was a bulging blood vessel, is what it was, and there was no way they could operate on her because to do so would have killed her.
@@ -1617,16 +1617,22 @@ So these were obviously 12 separate beings.
 Separate and so so magnificent. It was I can remember the taste of being humbled, Art, the humbling awe of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
 
 [01:37:34] Art Bell:  
-Now, remember, folks, this is where you go when you make the wrong choice. So watch yourself. Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are. For
+Now, remember, folks, this is where you go when you make the wrong choice. So watch yourself. Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are.
 
 [01:37:44] Dannion Brinkley:  
-Not forgiving myself was the wrong choice.
+No, not forgiving myself was the wrong choice.
 
 [01:37:45] Art Bell:  
-Yeah, I know, but after you didn't forgive yourself, this is where you're going. This is the wrong choice, pal. That's
+Yeah, I know, but after you didn't forgive yourself, this is where you're going, so-
+
+[01:37:49] Dannion Brinkley:  
+This is the wrong choice, pal.
+
+[01:37:50] Art Bell:  
+Yeah, that's right.
 
 [01:37:51] Dannion Brinkley:  
-Right. This is what will bring you back.
+So this is what will bring you back.
 
 [01:37:53] Art Bell:  
 All right, so what?
@@ -2325,10 +2331,10 @@ Trouble.
 It will. Here it comes. Here comes the change. I'm not going to be Gordon Michael because most of the earth changes that happened to me that I saw was Japan and Central and South America and Mexico. But Europe begins to... First has to be the corroding of the economy and how they handle? Look, they're killing all the cows. They're destroying the whole way civilization to operate. And why would they do that? So that
 
 [02:35:23] Art Bell:  
-I know things are upon us that are almost greater
+I know things are upon us that are almost biblical.
 
 [02:35:25] Dannion Brinkley:  
-Control of the of people, Art.
+Greater control of people, Art.
 
 [02:35:28] Art Bell:  
 Maybe they are biblical.
@@ -3662,8 +3668,11 @@ Hi, this is Dave from Columbia.
 [03:40:10] Art Bell:  
 Hi, Dave.
 
+[03:40:10] Dannion Brinkley:  
+Hi, Dave.
+
 [03:40:10] Caller 24 (Dave):  
-Hi, Dannion.
+Hey, Dannion.
 
 [03:40:11] Dannion Brinkley:  
 How are you?
