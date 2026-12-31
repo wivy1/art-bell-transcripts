@@ -20,7 +20,7 @@ What?
 This story I just read.
 
 [00:01:12] Linda Moulton Howe:  
-Yes, and stronger winds and global warming. You're going to hear all about it from some of the lead researchers in the world, and the in fact tonight after I'm off the air, some of the graphics from NOAA and from NASA concerning these latest temperature data, I'll have at my website, which is `www.earthfiles.com`, in the environment section. And in the environment section, people can also see two reports that I did with Dr. Neil Cherry from New Zealand on the cell phone and microwave issue. I've had probably 150 emails from people with questions about cell phones and microwave exposure. And Dr. Cherry was good enough to take some of the questions and answer them. And they are at the website in the environment section on microwaves. And so will be this report tonight about what is happening from Arctic ozone to global warming to the oceans are even getting deeper 1,000 feet down. And I'm going to start out with this winter, NASA and a European Commission sent two NASA research aircraft up to 70,000 feet above northern Sweden to measure gases in the upper atmosphere. The specific concern was ozone levels. The stratosphere was much colder than normal this winter, which makes ozone deterioration worse. And even though satellites and ground instruments monitor the atmosphere, there had not been direct measurement by instruments on a high-flying plane since 1992. The result: more than 60% of the Arctic ozone at 11 miles above the North Polar region had deteriorated. And the European Commission announced, quote, "These are among the largest chemical losses at this altitude observed during the last 10 years."
+Yes, and stronger winds and global warming. You're going to hear all about it from some of the lead researchers in the world, and the in fact tonight after I'm off the air, some of the graphics from NOAA and from NASA concerning these latest temperature data, I'll have at my website, which is `www.earthfiles.com`, in the environment section. And in the environment section, people can also see two reports that I did with Dr. Neil Cherry from New Zealand on the cell phone and microwave issue. I've had probably 150 emails from people with questions about cell phones and microwave exposure. And Dr. Cherry was good enough to take some of the questions and answer them. And they are at the website in the environment section on microwaves. And so will be this report tonight about what is happening from Arctic ozone to global warming to the oceans are even getting deeper 1,000 feet down. And I'm going to start out with this winter, NASA and a European Commission sent two NASA research aircraft up to 70,000 feet above northern Sweden to measure gases in the upper atmosphere. The specific concern was ozone levels. The stratosphere was much colder than normal this winter, which makes ozone deterioration worse. And even though satellites and ground instruments monitor the atmosphere, there had not been direct measurement by instruments on a high-flying plane since 1992. The result: more than 60% of the Arctic ozone at 11 miles above the North Polar region had deteriorated. And the European Commission announced, quote, "These are among the largest chemical losses at this altitude observed during the last 10 years," unquote.
 
 [00:03:23] Art Bell:  
 Excuse me, with that, what was the percentage, please?
@@ -176,7 +176,7 @@ Yeah.
 You know, he was a young man. He did a lot of surfing. He did a lot of spent a lot of time at the beach. It was a time when a tan was the fashionable thing to have. When I was very young, I got burned several times. We took trips to Florida as a family, and it was his way of life. And he has warned me repeatedly through this terrible cancer that he has about exposure to the sun. Well, fortunately, I was kind of a geek as I grew up, and I retreated to an inside radio room and spent a lot of time exposing myself to electromagnetic radiation. But I stayed out of the sun, so
 
 [00:34:00] Linda Moulton Howe:  
-Sort of counterbalancing the exposures are.
+Sort of counterbalancing the exposures, Art.
 
 [00:34:03] Art Bell:  
 Yeah.
@@ -199,7 +199,13 @@ And us pale faces are in danger.
 Well, but if you go further south, to where it's always been thinner, he told me that just a year ago he was in Hawaii on a science meeting and watched with his own eyes as two guys walked out of a hotel. It was clear that they had just gotten into Hawaii. They had on swimsuits and they were pale white, and one guy had a camera with a strap over his shoulder going down the beach. And Dr. Newman said he watched them. They went down about five minutes and they turned around and came back past him, and the guy pulled his camera off of his shoulder to take a picture. And already, where it's a white strip where the band had been, and the and his skin was, terrifically red. And Dr. Newman said, "I watched with my own eyes. In a few minutes, those guys were getting first-class burned, and that means that you can't take for granted any more any sun exposure."
 
 [00:38:02] Art Bell:  
-I don't, Linda. We have always thought ozone depletion and global warming to be completely disconnected; that one really didn't have anything to do with the other. And how we know? Are we so sure now?
+I don't, Linda. We have always thought ozone depletion and global warming to be completely disconnected; that one really didn't have anything to do with the other.
+
+[00:38:17] Linda Moulton Howe:  
+And now we know.
+
+[00:38:18] Art Bell:  
+Are we so sure now?
 
 [00:38:19] Linda Moulton Howe:  
 No, that's part of this new research. And Dr. Shindell, who we will be hearing from in a little while, he is an atmospheric physicist at the NASA Goddard Institute for Space Sciences in New York, connected with Columbia University, and he spent his life studying largely the atmosphere and producing computer models. And with this new ocean data, the warming down to 10,000 feet, and the highest warming at 1,000 feet down, that we are now going to have more refined data about the relationship between the air and the oceans, modelers have always thought that the ocean was key. But in this big picture now, where the pieces are beginning to fall into place better, it is very clear that when you have global warming, this warming at the surface temperature or at the lower altitude, the computer models always projected that you would get increased coldness in the stratosphere. And it's a complex relationship between the gas molecules as they rise and how they release heat and how they don't release heat. And what we've been seeing, as he has pointed out in the '90s, have been some of the coldest measured stratospheric temperatures on record, and the 1999 to 2000 winter was one of the very coldest of all, and that is why we had this exacerbation of the ozone deterioration and this gigantic hole over the Arctic. And right now, it looks as if they are now seeing that there is a direct connection between global warming, a very cold stratosphere, and an enlargement, or you could put it the other way, increased deterioration of ozone over the Arctic and the Antarctic.
@@ -341,7 +347,7 @@ Well, granted that our book was fiction, you know, enhanced fiction based on wha
 Yeah, which is where probably the if there were signs that winters started plummeting, and they started getting measurements out of the North Atlantic of a change. That's probably where we would see it first. But right now, the strongest evidence of anything is simply the fact that they know they have this accelerated melt. That a lot of fresh water from the Arctic has gone into the North Atlantic, and that has been measurable with hard data. But the North Atlantic drift, that big cycle that churns up warm water to Europe, is still functioning fine. But what we're tonight, what we're talking about is is that new data is coming in all of the time, and that the data is showing us that we are in a moving picture, and nothing is locking down. It keeps changing, and that one change in one area, for example, the heating up of the ocean, can cause, let's say, an extension of global warming 50 or 60 years down the road. If all things we will say that we were able to get a handle on greenhouse gases finally as a world, well, the ocean will retain heat much longer, and so you get to a point where the computer models now don't know how to deal with that. That if the oceans kept warming, you then have an ocean sink of heat that would continue to contribute even after we'd gotten a handle on greenhouse gases, and it may or may not have positive consequences in parts of the world. Global warming, or the pendulum could swing, and it becomes ironically colder in some areas and drought in some areas. And this is the part you know you've heard scientists say: we are living in an experiment. We don't know the consequences of what is going to happen beyond the fact that the computers right now show that we are going to have more extremes, probably in weather systems, and even then, you have a lot of argument about whether or not there will be more energy in hurricanes or less.
 
 [01:14:20] Art Bell:  
-Well, Linda, when you have an do an experiment in a lab and you have a petri dish full of all kinds of little microscopic crawly things, and you drop the wrong thing into the petri dish, a lot of times all the little microscopic crawly things die.
+Well, Linda, when you have an ex- do an experiment in a lab and you have a petri dish full of all kinds of little microscopic crawly things, and you drop the wrong thing into the petri dish, a lot of times all the little microscopic crawly things die.
 
 [01:14:32] Linda Moulton Howe:  
 And we don't want that to happen, which is why all of these scientists they boil their work down to that they are all submitting papers now that are going to an international consortium that is putting together now on a four- to five-year cycle a book having to do with global weather change and climate change. The third one will come out next year, and what I'm beginning to hear for the first time is that political entities are now urging, almost demanding, that the scientists get data to them, because we are coming to points where insurance companies could pull back on insurance in areas where there are constantly tornadoes and hurricanes and floods, and they can't support it anymore.
@@ -355,8 +361,8 @@ Absolutely.
 [01:15:37] Art Bell:  
 All right, Linda Moulton Howe, my guest. This is Coast to Coast AM, raging through the nighttime like a freight train. I'm Art Bell.
 
-[01:21:45] Ross Mitchell:  
-I'm a little girl from the still of heaven, Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[01:22:32] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:23:08] Art Bell:  
 Certainly is. Good morning, everybody. Linda Moulton Howe is here, and we are discussing environmental issues, and frankly, a little more coming up. So we'll kind of touch on all sorts of areas. If you have questions for Linda, now would be a good time. We'll get to that in just a moment.
@@ -801,13 +807,19 @@ And what I want to ask you two things. What is the exact reference? I want to ca
 Well, the figure, first of all, is 40%, I believe. Yeah, it's 40%, and I've interviewed the scientists who have been the analysts on the satellite data, as well as on you know physically going there, and that's not under dispute by anyone. That's absolutely a fact. We lost 40% of the Arctic ice cap in the last 25 years.
 
 [02:12:49] Caller 7 (Stephen):  
-Great. Can you give me the exact reference in the journal Science that you gave earlier in the show for this 900-foot-down, half a degree increase?
+Great. Can you give me the exact reference in the journal Science that you gave earlier in the show for this 900-foot-down, half a degree temp increase?
 
 [02:12:59] Linda Moulton Howe:  
 Oh yeah, it was the March 30th.
 
-[02:13:02] Caller 7 (Stephen):  
-All right. Science of 2000.
+[02:13:03] Caller 7 (Stephen):  
+All right.
+
+[02:13:05] Linda Moulton Howe:  
+Science.
+
+[02:13:05] Caller 7 (Stephen):  
+Of 2000.
 
 [02:13:06] Linda Moulton Howe:  
 Yeah.
@@ -1044,7 +1056,13 @@ It's very odd over Sedona, which is normally crystal blue.
 Sure, same out here. Wildcard line, you're on the air with Linda Moulton Howe. Not a lot of time. Hello.
 
 [02:41:31] Caller 11:  
-Yeah, hi, Art. Hi, Linda. Yeah. I know there's not much time. A gentleman called in and wanted to know the facts about that 40% reduction.
+Yeah, hi, Art. Hi, Linda.
+
+[02:41:33] Linda Moulton Howe:  
+Ah.
+
+[02:41:33] Caller 11:  
+And I know there's not much time. A gentleman called in and wanted to know the facts about that 40% reduction story.
 
 [02:41:38] Linda Moulton Howe:  
 Yeah.
@@ -1077,7 +1095,7 @@ Yeah, that's true. But it was finally the satellite photos too that they've been
 Yep, I think the submarine data preceded the satellite data. But the satellite data simply clinched it.
 
 [02:42:37] Caller 11:  
-Yeah, with this article saying that it had lost 4.3 feet of ice compared to the '60s and '70s with nuclear submarines and major, but anyway, I'll get off the line and let you guys. There's not much time left.
+Yeah, with this article saying that it had lost 4.3 feet of ice compared to the '60s and '70s with nuclear submarines had measured. But anyway, I'll get off the line and let you guys. There's not much time left.
 
 [02:42:50] Art Bell:  
 You're right, there isn't. In more ways than one, Linda.
