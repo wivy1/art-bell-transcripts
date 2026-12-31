@@ -934,25 +934,25 @@ I don't think you have the political political support up in the legislature, an
 [01:10:28] Art Bell:  
 All right, east of the Rockies, you're on the air with Rodney Barker. Hi.
 
-[01:10:32] Rodney Barker:  
+[01:10:32] Caller 4:  
 Hey, I'm in North Carolina.
 
 [01:10:33] Art Bell:  
 Yes, sir. Where in North Carolina?
 
-[01:10:35] Rodney Barker:  
+[01:10:35] Caller 4:  
 Charlotte.
 
 [01:10:35] Art Bell:  
 Charlotte.
 
-[01:10:36] Rodney Barker:  
+[01:10:36] Caller 4:  
 I've suffered with the neurotoxin degrees bacterially for over 20 years, and it is a terrible thing to go through. I now do support group work. I found some answers that helped me after 20 years. I became housebound, city bound, and then housebound, couldn't get out of bed. I'm now living 98% normal life again, and Rodney Barker's book. We, I've been, of course, keenly aware of this because of my illness. I've been looking into all this.
 
 [01:11:07] Art Bell:  
 All right, but let me ask you: Have you seen a lot of publicity about it there in North Carolina?
 
-[01:11:12] Rodney Barker:  
+[01:11:12] Caller 4:  
 Well, it's been like his book when it came out. There's been a two-minute snitch on the local news, TV, and things like that. But the articles have been in the paper about the. He's right about the hog farming, and one of our big senators has a huge hog interest, and his lagoons broke and polluted, and they find him, you know, a slap on the wrist. But basically, the news, you know, has been kind of spotty. But if you really have been aware of it, I mean, I've been aware of it for quite a few years, and they are getting sores, and and they and the brain symptoms are the first three I go to, the short-term memory loss being the second most prominent symptom, and you know you go to sleep and you wake up the next morning and see the leaves on the trees and you wonder if you're going crazy because you thought you went to sleep in the winter.
 
 [01:12:06] Art Bell:  
@@ -1003,31 +1003,31 @@ Larger part, yeah.
 [01:17:42] Art Bell:  
 Yeah. All right. Let's take a few more calls. First-time caller line. You're on the air with Rodney Barker in L.A. Hi.
 
-[01:17:49] Caller 4:  
+[01:17:49] Caller 5:  
 Hello, Art. Hi.
 
 [01:17:51] Art Bell:  
 Where are you?
 
-[01:17:52] Caller 4:  
+[01:17:52] Caller 5:  
 In Hannibal, Missouri, hometown of Mark Twain.
 
 [01:17:54] Art Bell:  
 Yes, sir.
 
-[01:17:55] Caller 4:  
+[01:17:55] Caller 5:  
 I used to live in Rock Hill, South Carolina, which is right on the border of North and South Carolina, next to Charlotte, and the guy that called just a little while ago, I can back up what he said. The Catawba River, which ran, I'd say maybe about half a block away from where my apartment was, had a very interesting occurrence, to say the least, happening there in the latter part of '93, going into '94.
 
 [01:18:21] Art Bell:  
 What was that?
 
-[01:18:23] Caller 4:  
+[01:18:23] Caller 5:  
 There were scores of fish that ended up on the banks of the rivers on both sides. It was as if somebody had just plowed right down the center of it with a net or something, and just shoved all the fish over to the side. I mean, there were thousands of them laying around.
 
 [01:18:35] Art Bell:  
 Thousands.
 
-[01:18:36] Caller 4:  
+[01:18:36] Caller 5:  
 The soil conservation people were running around telling people to keep away from the river, away from the fish, because they were rotting and it would get you sick and all that stuff. But considering it was so close to my house, you know, I was wondering what the heck is going on with all the smell down there. I went to take a look, and I saw fish with the same kinds of signs and symptoms as what I've seen on the TV, the sores and stuff like that. There were kids that during that same time frame had been down river playing around in the water, and they had come down with meningitis. One of which was 17 years old, football star, no problems whatsoever health wise, who died from it. You know, just boom, out of the clear blue, no no rhyme, no reason. The health officials blew it off, and they would not admit. Even when we called the CDC to say, look, are we in danger? Are we having an outbreak? What's going on? The people down there, up to and including Dr. David Satcher, the director, who I personally talked to about this, would not tell us anything. Just blew us off and said, "Oh, there's nothing to it," which is typical of the downplaying of the usual government bureaucracy. You know.
 
 [01:19:41] Art Bell:  
@@ -1075,61 +1075,61 @@ Yes, it's a nastier cousin because it exhibits direct predatory behavior, attack
 [01:23:35] Art Bell:  
 All right, wildcard line. You're on the air with Rodney Barker. Hi.
 
-[01:23:38] Caller 5 (Robert):  
+[01:23:38] Caller 6 (Robert):  
 Good morning, Mister Bell. This is Robert in San Joaquin Valley.
 
 [01:23:40] Art Bell:  
 Yes, sir.
 
-[01:23:41] Caller 5 (Robert):  
+[01:23:41] Caller 6 (Robert):  
 First of all, that golden eagle food-I tried that, and they've come a long way from K rations.
 
 [01:23:47] Art Bell:  
 Yeah. Yeah, no kidding. Yeah, I know.
 
-[01:23:51] Caller 5 (Robert):  
+[01:23:51] Caller 6 (Robert):  
 Yes. Good evening, sir.
 
 [01:23:54] Rodney Barker:  
 Yes, sir.
 
-[01:23:55] Caller 5 (Robert):  
+[01:23:55] Caller 6 (Robert):  
 I'm really enjoying hearing you. There's so many things I could ask you, but let me lump it all in one real quick, Art, and then I'll listen on the air.
 
 [01:24:04] Art Bell:  
 Sure.
 
-[01:24:05] Caller 5 (Robert):  
+[01:24:05] Caller 6 (Robert):  
 First of all, after I mention the main subject, I'm hoping maybe you could tell us, because we can't really depend on politicians and their agendas. What we could do to come together in hopes that we can turn things around?
 
 [01:24:21] Art Bell:  
 Pressure.
 
-[01:24:22] Caller 5 (Robert):  
+[01:24:22] Caller 6 (Robert):  
 Yeah, if it's not too little, too late. But are you familiar with the red tide, the Salton Sea in Southern California?
 
 [01:24:29] Rodney Barker:  
 Yeah. Go ahead. Go ahead and tell us more about it, though. I'd like to hear what you-
 
-[01:24:32] Caller 5 (Robert):  
+[01:24:32] Caller 6 (Robert):  
 They've had it several times. I drove by there not too many years ago. All the fish were floating.
 
 [01:24:37] Rodney Barker:  
 Mm-hmm.
 
-[01:24:38] Caller 5 (Robert):  
+[01:24:38] Caller 6 (Robert):  
 The stench was terrible. The people were sick. The birds were getting sick.
 
 [01:24:41] Rodney Barker:  
 Yeah, birds are falling out of the air.
 
-[01:24:43] Caller 5 (Robert):  
+[01:24:43] Caller 6 (Robert):  
 Yes, sir. I was just wondering if you knew much about that
 
 [01:24:46] Rodney Barker:  
 Yeah, I do.
 
-[01:24:46] Caller 5 (Robert):  
+[01:24:46] Caller 6 (Robert):  
 And what the cause is.
 
 [01:24:47] Rodney Barker:  
@@ -1186,19 +1186,19 @@ First-time callers, call area 702-727-1222.
 [01:28:09] Art Bell:  
 Oh, hold it, Steve. We can't allow you to put a last name on the air.
 
-[01:28:12] Caller 6 (Steve):  
+[01:28:12] Caller 7 (Steve):  
 Okay.
 
 [01:28:12] Art Bell:  
 So let us begin again. Your name is Steve, and Steve, where are you calling from?
 
-[01:28:16] Caller 6 (Steve):  
+[01:28:16] Caller 7 (Steve):  
 I'm calling from Wilmington, North Carolina.
 
 [01:28:19] Art Bell:  
 Mm-hmm.
 
-[01:28:20] Caller 6 (Steve):  
+[01:28:20] Caller 7 (Steve):  
 Two questions for you, and maybe main concern. This you said it's going might go be going airborne, right?
 
 [01:28:29] Art Bell:  
@@ -1210,13 +1210,13 @@ It does. The toxin aerosolizes.
 [01:28:31] Art Bell:  
 Is airborne?
 
-[01:28:32] Caller 6 (Steve):  
+[01:28:32] Caller 7 (Steve):  
 It is airborne. All right. Being that I'm just about two minutes away from the ocean, and a few minutes away from several branches of off the Cape Fear River, is it possible that I could be affected? And if so, should I be in the thought of moving someplace else?
 
 [01:28:49] Rodney Barker:  
 Oh no, I wouldn't alarm there. First of all, yeah, we're talking about blooms of this organism. That's when you have concerns. When it blooms in the water, then - and the problem is, like a red tide, you don't get the discoloration. That's when the toxin aerosolizes. In terms of the ocean side, even though it has a salinity tolerance for the ocean, the churning of the waves, the turning over makes it so that it's inhospitable for it. So on the exterior parts of the oceans, you don't need to worry. It has been found in the Cape Fear, yes. I would keep my, you know, attuned to the newspaper there. The Wilmington Star News is very good on this kind of thing. I was just in Wilmington last week, and you have a riverkeeper there who is monitoring this kind of situation. And I had a long conversation with him, so there will be those kind of alerts posting. He's going to be looking for it too. So I would not consider moving at this time. No.
 
-[01:29:40] Caller 6 (Steve):  
+[01:29:40] Caller 7 (Steve):  
 Okay.
 
 [01:29:41] Rodney Barker:  
@@ -1231,13 +1231,13 @@ The Cape Fear's got its problems too. I mean, all those all those coastal rivers
 [01:30:25] Art Bell:  
 All right, caller. So the word is you don't have to move, but stay informed.
 
-[01:30:29] Caller 6 (Steve):  
+[01:30:29] Caller 7 (Steve):  
 Okay. One more quick question for you.
 
 [01:30:31] Art Bell:  
 Sure.
 
-[01:30:31] Caller 6 (Steve):  
+[01:30:31] Caller 7 (Steve):  
 How much do you think it's going to get worse?
 
 [01:30:34] Art Bell:  
@@ -1255,19 +1255,19 @@ Well, I can say to you this: is that there was. I mean, if we look back in time,
 [01:31:10] Art Bell:  
 All right, west of the Rockies, you're on the air with Rodney Barker. Hi.
 
-[01:31:13] Caller 7:  
+[01:31:13] Caller 8:  
 Hello.
 
 [01:31:14] Art Bell:  
 Hello.
 
-[01:31:15] Caller 7:  
+[01:31:15] Caller 8:  
 Yes, I'm. Well, I have a couple of questions. One is, are there any places one could go? I mean, aside from your book, obviously, which is a prime source of information, which could be considered an official-
 
 [01:31:33] Rodney Barker:  
 Yeah, I know what you're saying.
 
-[01:31:33] Caller 7:  
+[01:31:33] Caller 8:  
 Quote, unquote.
 
 [01:31:34] Art Bell:  
@@ -1288,13 +1288,13 @@ Well, you know, I really see when we talk about North Carolina is a signal event
 [01:33:15] Art Bell:  
 All right, east of the Rockies, you are on the air with Rodney Barker. Hi.
 
-[01:33:20] Caller 8 (Larry):  
+[01:33:20] Caller 9 (Larry):  
 Hi, I'm Larry. I'm calling from Watertown, Wisconsin. Tonight, I've lived in Western North Carolina for 13 years. They have a very large commercial farm fish farm industry in Western North Carolina. Rainbow trout,
 
 [01:33:34] Art Bell:  
 Right?
 
-[01:33:35] Caller 8 (Larry):  
+[01:33:35] Caller 9 (Larry):  
 Catfish, and I started. You know, I drove by one on the way home from work, so I have my wife. You know, I dip some out for the have the guy dip some of the fish out for my wife. And her health has started to go downhill. And they've just opened a new fish market town that she's been patronizing, and she's took very seriously ill. She's been eating orange ruffey and some other things, and I just spoke with her when the program came on. You know, we have a lot of trouble getting you on the radio in Western North Carolina in the mountains, and she is she's very ill. She's you know the point she can't sleep, pains, or she's starting to become forgetful. She locked herself out of the house. Didn't even take a purse or keys, and you know how a woman is with her purse.
 
 [01:34:18] Art Bell:  
@@ -1312,13 +1312,13 @@ Boy, I having gone through, I mean, here there's too many stories of those peopl
 [01:35:29] Art Bell:  
 Caller, I'm sorry, I'm so sorry for you. I-
 
-[01:35:31] Caller 8 (Larry):  
+[01:35:31] Caller 9 (Larry):  
 Sir?
 
 [01:35:31] Art Bell:  
 Yeah.
 
-[01:35:32] Caller 8 (Larry):  
+[01:35:32] Caller 9 (Larry):  
 Is there any danger of that organism being in the mountain streams in Western North Carolina?
 
 [01:35:37] Rodney Barker:  
@@ -1327,19 +1327,19 @@ No, no. Let me let me reassure you about that. I mean, you may have other source
 [01:35:59] Art Bell:  
 All right. First-time caller line. You're on the air with Rodney Barker. Hi.
 
-[01:36:04] Caller 9 (Francis):  
+[01:36:04] Caller 10 (Francis):  
 Hi.
 
 [01:36:04] Art Bell:  
 Where are you, sir?
 
-[01:36:06] Caller 9 (Francis):  
+[01:36:06] Caller 10 (Francis):  
 I'm. My name is Francis. I'm calling from Grass Valley, California. I'm listening on KNCO.
 
 [01:36:11] Art Bell:  
 Okay.
 
-[01:36:11] Caller 9 (Francis):  
+[01:36:11] Caller 10 (Francis):  
 And I have a couple. I'm an activist in my area with the Green Party, and we're. And my point is, I'd like to request that that the letter that of the doctors get put on the website so that people could have access to that. I think it's valuable information.
 
 [01:36:29] Art Bell:  
@@ -1351,25 +1351,25 @@ Okay. I'm glad to do that, Art.
 [01:36:40] Art Bell:  
 All right, caller.
 
-[01:36:41] Caller 9 (Francis):  
+[01:36:41] Caller 10 (Francis):  
 Sir, I have another quick request.
 
 [01:36:42] Art Bell:  
 Yeah.
 
-[01:36:43] Caller 9 (Francis):  
+[01:36:43] Caller 10 (Francis):  
 Another quick comment. May I?
 
 [01:36:45] Art Bell:  
 Yes.
 
-[01:36:46] Caller 9 (Francis):  
+[01:36:46] Caller 10 (Francis):  
 A while back, you had this. This is a quick comment. You had this game you play called "If I Were a Dictator." Well, if I were a dictator, whenever someone, a certain conservative radio talk show host, used the term "environmental wacko,"
 
 [01:37:03] Art Bell:  
 Yeah.
 
-[01:37:03] Caller 9 (Francis):  
+[01:37:03] Caller 10 (Francis):  
 I would have them castrated.
 
 [01:37:05] Art Bell:  
@@ -1393,49 +1393,49 @@ I issued a challenge to that public health department, to the environmental agen
 [01:39:36] Art Bell:  
 West of the Rockies, you're on the air with Rodney Barker. Hello.
 
-[01:39:39] Caller 10 (Ellen):  
+[01:39:39] Caller 11 (Ellen):  
 Hi.
 
 [01:39:40] Art Bell:  
 Hi.
 
-[01:39:41] Caller 10 (Ellen):  
+[01:39:41] Caller 11 (Ellen):  
 Nice to be talking to you. I'm from Tempe, Arizona. My name is Ellen.
 
 [01:39:44] Art Bell:  
 Hi, Ellen.
 
-[01:39:45] Caller 10 (Ellen):  
+[01:39:45] Caller 11 (Ellen):  
 Hi, I couldn't believe what Mr. Barker, is that correct?
 
 [01:39:49] Art Bell:  
 Yes.
 
-[01:39:50] Caller 10 (Ellen):  
+[01:39:50] Caller 11 (Ellen):  
 Was saying I was just driving home. It's almost the same here in Arizona. The denial until there were actual dead bodies in this case, and overwhelmingly so. There was a circuit board manufacturer that blew up in a minority neighborhood, which, of course, the neighborhood wasn't aware of what was being done in there. It created a massive fire four years ago. We now have about 40 people dead on the same street that was downwind from the fire,
 
 [01:40:23] Rodney Barker:  
 Hmm.
 
-[01:40:24] Caller 10 (Ellen):  
+[01:40:24] Caller 11 (Ellen):  
 And eight right away when the people were let back into their area. It was a poor evacuation coordination. They didn't have one, basically-and they were let back in too soon. But they came back to their dead animals and dead plants on their lawn.
 
 [01:40:41] Art Bell:  
 That-that's the kind of message.
 
-[01:40:42] Caller 10 (Ellen):  
+[01:40:42] Caller 11 (Ellen):  
 Yeah, that-that would prove not only overwhelming scientific evidence, but they went on to say the Arizona State Health Department and the Maricopa County Health Department that they were-they were just imagining these symptoms and the deaths were normal. And the kids started to get sick, and now you know, down there, it's very, very common for kids to have their hair falling out, and they don't think it's uncommon down there.
 
 [01:41:12] Art Bell:  
 So, in other words, the point you're making is that the bureaucracy treated that incident just the way they're treating what's going on in North Carolina right now.
 
-[01:41:21] Caller 10 (Ellen):  
+[01:41:21] Caller 11 (Ellen):  
 Exactly. Not only did we have scientific information that the symptoms were all linked together and not from sick house syndrome, not because African Americans have bad diets and they even had the nerve to say that, but because we had many dead people, and what they were saying was, well, they were very old and they were going to die. Well, that those are the most vulnerable people.
 
 [01:41:46] Art Bell:  
 Of course, the young and the old.
 
-[01:41:48] Caller 10 (Ellen):  
+[01:41:48] Caller 11 (Ellen):  
 And then when we went further to the federal level, and I petitioned the Agency for Toxic Substances and Disease Registry to do a public health survey, they were being told by our state agency that they had it under control. Finally, four years later, 80 deaths and many sick. We finally got the Region Nine director to come down and listen to this.
 
 [01:42:11] Art Bell:  
@@ -1447,13 +1447,13 @@ Oh, that- yeah. That pattern is repeated again and again. And I mean, I mean, in
 [01:42:33] Art Bell:  
 All right, Wildcard Line, you're on the air with Rodney Barker. Hello.
 
-[01:42:36] Caller 11 (Harold):  
+[01:42:36] Caller 12 (Harold):  
 Hey, how you all doing?
 
 [01:42:37] Art Bell:  
 Well, you're listening.
 
-[01:42:39] Caller 11 (Harold):  
+[01:42:39] Caller 12 (Harold):  
 This is Harold in Jacksonville, North Carolina. I had one quick question. I'll get off and listen to the answer on the air. But we've have have down here an epidemic of rabies in the possum and raccoon population, and I was just curious to know if, by chance, this bug in the water is what's causing the rabies epidemic.
 
 [01:42:58] Rodney Barker:  
@@ -1468,19 +1468,19 @@ Yeah, that's a danger. In fact, I was just in Jacksonville, and by the way, I'm 
 [01:43:22] Art Bell:  
 All right, east of the Rockies, you're on the air with Rodney Barker. Hi.
 
-[01:43:26] Caller 12 (Steve):  
+[01:43:26] Caller 13 (Steve):  
 Hi, this is Steve in New Orleans.
 
 [01:43:28] Art Bell:  
 Hello, Steve.
 
-[01:43:29] Caller 12 (Steve):  
+[01:43:29] Caller 13 (Steve):  
 And-
 
 [01:43:30] Art Bell:  
 I know New Orleans has its own problems.
 
-[01:43:33] Caller 12 (Steve):  
+[01:43:33] Caller 13 (Steve):  
 Yes, in fact, I'd like to ask your guest. Several times over the past 5 to 10 years, there's been a dead zone in the Gulf of Mexico off the Louisiana coast.
 
 [01:43:45] Rodney Barker:  
@@ -1489,13 +1489,13 @@ Mm-hmm.
 [01:43:45] Art Bell:  
 Yes.
 
-[01:43:46] Caller 12 (Steve):  
+[01:43:46] Caller 13 (Steve):  
 And this zone has been growing in size. And what I read from a newspaper was that it might be caused by fertilizer, which was carried down the Mississippi and dumped into the Gulf of Mexico.
 
 [01:44:01] Rodney Barker:  
 Mm-hmm.
 
-[01:44:02] Caller 12 (Steve):  
+[01:44:02] Caller 13 (Steve):  
 And I would like to ask your guest if he knows if that is accurate, or if there might be some type of organism involved.
 
 [01:44:09] Art Bell:  
@@ -1561,13 +1561,13 @@ And immune deficiency, which that's what's so hard is that that if it's immune d
 [01:46:24] Art Bell:  
 All right, let's take a couple more calls, and that's about all we're going to have time for. West of the Rockies, you're on the air with Rodney Barker. Hi. West of the Rockies, are you there? East of the Rockies, you're on the air with Rodney Barker. Good morning.
 
-[01:46:39] Caller 13 (Charles):  
+[01:46:39] Caller 14 (Charles):  
 Yes, this is Charles from Maine.
 
 [01:46:41] Art Bell:  
 Yes, Charles.
 
-[01:46:41] Caller 13 (Charles):  
+[01:46:41] Caller 14 (Charles):  
 Yes, I was wondering if this bug were to infect a human or whatever. Like, is there any chance of a sore like on the fish?
 
 [01:46:52] Rodney Barker:  
@@ -1576,13 +1576,13 @@ If there were a bug to affect a human, is there a chance of sores on the fish? I
 [01:46:56] Art Bell:  
 I don't follow that either.
 
-[01:46:57] Caller 13 (Charles):  
+[01:46:57] Caller 14 (Charles):  
 Like, would the human get the sore? You know, as a symptom.
 
 [01:47:01] Art Bell:  
 Oh, oh, oh, yes.
 
-[01:47:02] Caller 13 (Charles):  
+[01:47:02] Caller 14 (Charles):  
 Yeah,
 
 [01:47:02] Rodney Barker:  
