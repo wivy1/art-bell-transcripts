@@ -1597,8 +1597,23 @@ Well, considering-
 [02:00:07] James Oberg:  
 You can, there's so many reports out there, David. You can pick any report you want and tie you tie this all together to the Dogon and to the water gods of Sirius and to the ice. The poor, the ice. The asteroids are coming in that these poor scientists are looking for, like Lou Frank and you put it all at this great big picture, but you do it by just cutting off corners that don't fit,
 
-[02:00:33] David B. Sereda:  
-James, that's all hearsay. What you're saying, James, and I think hearsay. I think the way you're presenting this is you're trying to defend NASA in not allowing disclosure to happen. I personally don't trust you because of who you work for. If you came out to me and said that there was a UFO, I don't even know who I would believe that it was true.
+[02:00:34] Art Bell:  
+James, uh-
+
+[02:00:34] David B. Sereda:  
+That's all hearsay, what you're saying, James, and I think-
+
+[02:00:38] James Oberg:  
+Hearsay.
+
+[02:00:38] David B. Sereda:  
+I think the way you're presenting this is you're trying to defend NASA in not allowing disclosure to happen. I personally don't trust you because of who you work for. If you came out to me and said that there was a UFO, I don't even know-
+
+[02:00:53] James Oberg:  
+Who do I work for?
+
+[02:00:53] David B. Sereda:  
+if I would believe that it was true.
 
 [02:00:54] James Oberg:  
 Who do I work for, David?
@@ -1634,7 +1649,7 @@ What?
 He may not have.
 
 [02:01:37] David B. Sereda:  
-He may or may not have. As far as I'm concerned, and the world's concerned, he may have. And as far as you're concerned, he you're saying.
+He may or may not have. As far as I'm concerned, and the world's concerned, he may have. And as far as you're concerned, he- well, you're saying, you're a debunker.
 
 [02:01:46] James Oberg:  
 Well, take some time look at these circles with the notch cut out of them. There's a couple things that we have to realize about those circles with a notch. First, the picture you have from England doesn't have a notch cut out of it.
@@ -1646,13 +1661,31 @@ It does. The woman who held the camera said it has a bite out of the side of it.
 It does seem to have an indentation in it.
 
 [02:02:03] David B. Sereda:  
-He actually describes it in the literature. He says it has a bite out of the side. Now, if you can't see it because it's on an angle, look closely. It's there. But she describes it having a bite out of the side of it.
+He actually describes it in the literature.
+
+[02:02:04] James Oberg:  
+The notch- the notches-
+
+[02:02:07] David B. Sereda:  
+He says it has a bite out of the side. Now, if you can't see it because it's on an angle, look closely. It's there. But she describes it having a bite out of the side of it.
+
+[02:02:12] James Oberg:  
+Okay, we'll keep looking at it. Maybe it'll show up.
+
+[02:02:15] Art Bell:  
+All right.
 
 [02:02:15] James Oberg:  
 The notches on the pictures of these objects. I think that the good explanation for them is that they were out of focus point light sources of some sort, and when they get out of focus, they make these notches. All the notches tend to be oriented in the same direction.
 
 [02:02:29] David B. Sereda:  
-No, they're not. I've got to see if they're all in different directions.
+No, they're not.
+
+[02:02:30] James Oberg:  
+Depending on where-
+
+[02:02:31] David B. Sereda:  
+I've got the tape. They're all in different directions.
 
 [02:02:32] James Oberg:  
 Depending on where they are on the screen, David, shut up, David. Depending on where they are on the screen, they have the same orientation. As things move across the screen, the orientation of the notch changes. But if you were to take a look at a whole bunch of these and map each one, you'd see that in the lower left-hand corner of the screen, the notch is in one quadrant, in the upper left-hand corner, the notch points another way, and that clearly shows the notches are some kind of camera artifact. And you also can show that because a few hours later, there's a nice shot of a whole field of disks with notches in them, and you watch it for a few minutes, and suddenly it focuses, and you see it's a constellation of some stars.
@@ -1663,17 +1696,17 @@ All right, gentlemen.
 [02:03:08] David B. Sereda:  
 I disagree completely.
 
-[02:03:10] James Oberg:  
-I know you do.
-
 [02:03:10] Art Bell:  
-Hold on,
+I know you do. Uh, hold on.
 
 [02:03:11] James Oberg:  
-You haven't seen that video, and you don't want to show people, gentlemen.
+Well, you haven't seen that video and you don't want to show people.
 
-[02:03:13] David B. Sereda:  
-No, I've got the.
+[02:03:12] Art Bell:  
+Gentlemen. Gentlemen.
+
+[02:03:14] David B. Sereda:  
+No, I've got the tape.
 
 [02:03:14] Art Bell:  
 Gentlemen, time, time, time. Everybody, hold on. We'll be right back. From the high desert, this is Coast to Coast AM. Ex-NASA guy, David Sereda, the objects we're looking at on the website, and a bit of a discussion underway. We'll be right back.
@@ -1885,10 +1918,10 @@ Well, I don't know.
 Number two, you're saying people in North America couldn't see it.
 
 [02:19:17] David B. Sereda:  
-I'm not certain about your math. I would. This would be a very lengthy conversation. But again, if they're only visible in the ultraviolet, you would not see them.
+I'm not certain about your math. I would. This would be a very lengthy conversation. But again, if they're only visible in the ultraviolet, you would not see them. Nobody would.
 
 [02:19:25] James Oberg:  
-Nobody would. He gave me three reasons. I'm going through them. One, two, three.
+You gave me three reasons. I'm going through them. One, two, three.
 
 [02:19:27] David B. Sereda:  
 Okay.
@@ -1900,7 +1933,13 @@ Number one reason doesn't work because they are in fact plenty big enough. They'
 Although, James, it does work if you consider that they're seen in the ultraviolet.
 
 [02:19:38] James Oberg:  
-Well, that was his third. Right. We're working through the list from the beginning.
+Well, that was his third.
+
+[02:19:39] Art Bell:  
+Right.
+
+[02:19:39] James Oberg:  
+We're working through the list from the beginning.
 
 [02:19:41] Art Bell:  
 All right. All right. But all right.

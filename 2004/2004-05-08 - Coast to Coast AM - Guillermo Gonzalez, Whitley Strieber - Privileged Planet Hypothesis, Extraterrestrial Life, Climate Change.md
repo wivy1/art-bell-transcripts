@@ -713,10 +713,16 @@ Yes, we have 20 factors. If you remember the original version that Drake, Frank 
 It was okay. No, I didn't know there were actually 7 factors.
 
 [00:58:51] Guillermo Gonzalez:  
+Yeah. And we-
+
+[00:58:52] Art Bell:  
+But-
+
+[00:58:52] Guillermo Gonzalez:  
 Yeah.
 
-[00:58:51] Art Bell:  
-But yeah. But so you add that many more to get to how many? 20.
+[00:58:53] Art Bell:  
+But so you add that many more to get to how many? 20?
 
 [00:58:56] Guillermo Gonzalez:  
 20.
@@ -1185,10 +1191,22 @@ So yes, but if you were to have to base your argument on not on private funding 
 Specifically, with radio telescopes, at this time, I would say,
 
 [01:33:14] Art Bell:  
-Give it up.
+Give it up?
 
 [01:33:15] Guillermo Gonzalez:  
-I would say give it up. Telescope radio telescope time is expensive, and there are lots of scientists who submit proposals for grants.
+I would say give it up.
+
+[01:33:17] Art Bell:  
+Hmm.
+
+[01:33:17] Guillermo Gonzalez:  
+Telescope- radio telescope time is expensive.
+
+[01:33:21] Art Bell:  
+Mm-hmm.
+
+[01:33:21] Guillermo Gonzalez:  
+And there are lots of scientists who submit proposals for grants.
 
 [01:33:25] Art Bell:  
 Yes, there are.
@@ -1353,10 +1371,10 @@ Show me
 A piece of the spacecraft, show me the alien body, or multiple witnesses with, I mean, video footage inside the saucer as these persons walking around or something like that.
 
 [01:44:16] Art Bell:  
-Something really hot. In this day and age, I can assure you, Professor. That would be fake.
+Something really hot. In this day and age, I can assure you, Professor-
 
-[01:44:21] Guillermo Gonzalez:  
-Could be fake, though. I can understand.
+[01:44:20] Guillermo Gonzalez:  
+That would be fake- could be fake, though. I can understand.
 
 [01:44:22] Art Bell:  
 But there you are.
@@ -1365,10 +1383,16 @@ But there you are.
 Yeah.
 
 [01:44:23] Art Bell:  
-Ah, you see, we live in this wonderful digital age where anything can be created. So I'm not sure anything short of that.
+Ah, you see, we live in this wonderful digital age
+
+[01:44:25] Guillermo Gonzalez:  
+Yeah.
+
+[01:44:25] Art Bell:  
+Where anything can be created. So I'm not sure anything short of that-
 
 [01:44:28] Guillermo Gonzalez:  
-I would have to say that it would have to be very credible witnesses who would present that data, that evidence.
+No, that- I would have to say that it would have to be very credible witnesses who would present that data, that evidence.
 
 [01:44:35] Art Bell:  
 Do you get asked to speak frequently in front of groups like CSICOP? And
@@ -2136,13 +2160,19 @@ I see. Well, somebody referring to me as King Arthur, which is improper. I'm not
 I haven't heard about this one. Is this a for a hotspot in South America?
 
 [02:34:27] Art Bell:  
-Well, there's spot. There are hotspots all over the place. Have you been to the Andes though to observe?
+Well, there's spot. There are hotspots all over the place. Have you-
 
-[02:34:33] Guillermo Gonzalez:  
-Yeah, yeah.
+[02:34:31] Guillermo Gonzalez:  
+I have been to the Andes, though, to observe.
+
+[02:34:33] Art Bell:  
+You have?
+
+[02:34:34] Guillermo Gonzalez:  
+Yeah. Beautiful place.
 
 [02:34:35] Art Bell:  
-Beautiful place. And what is it you were observing in the Andes?
+And what is it you were observing in the Andes?
 
 [02:34:38] Guillermo Gonzalez:  
 Oh, I was using a large telescope, a 4-meter telescope, to observe stars and globular clusters.
@@ -2244,13 +2274,19 @@ Well, I don't- I can't answer that question. The only answer I can give is that 
 Well, yeah, we have to.
 
 [02:40:38] Guillermo Gonzalez:  
-That's right, and we have to store it and safeguard the fuel, and just put the effort that's needed into it, into doing it. It's something we have to do.
+That's right, and we have to store it and safeguard the fuel, and just put the effort that's needed into it.
+
+[02:40:49] Art Bell:  
+Uh-huh.
+
+[02:40:50] Guillermo Gonzalez:  
+Into doing it. It's something we have to do.
 
 [02:40:52] Art Bell:  
-Well, yeah, so we have to do it. You're right, but- but
+Well, yeah, so we have to do it. You're right, but-
 
-[02:40:54] Guillermo Gonzalez:  
-Again, I'm hopeful that the present energy reserves will be more than sufficient for the time that we need to develop fusion.
+[02:40:55] Guillermo Gonzalez:  
+But again, I'm hopeful that the present energy reserves will be more than sufficient for the time that we need to develop fusion.
 
 [02:41:06] Art Bell:  
 Okay, east of the Rockies, you're on the air.

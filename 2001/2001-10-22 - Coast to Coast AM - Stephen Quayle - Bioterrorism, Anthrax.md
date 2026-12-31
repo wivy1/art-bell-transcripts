@@ -386,10 +386,16 @@ And it was a great PSI experiment in itself. And I just wanted to throw in a maj
 Yes.
 
 [00:36:49] Caller 7 (Ricardo):  
-Or let's say you were trying to say you wanted to have a brain aneurysm on that fellow in the Middle East, Limbaugh,
+Or let's say you were trying to say you wanted to have a brain aneurysm on that fellow in the Middle East-
 
 [00:36:56] Art Bell:  
-Yes.
+Bin Laden.
+
+[00:36:56] Caller 7 (Ricardo):  
+Bin Laden.
+
+[00:36:57] Art Bell:  
+Yes. Mm-hmm.
 
 [00:36:57] Caller 7 (Ricardo):  
 Or you wanted to heal ears,
@@ -584,7 +590,13 @@ Yes, I did.
 I felt insulted. I watched that program and I felt truly insulted.
 
 [00:55:07] Stephen Quayle:  
-Well, I also agree with that. I would even say this: that not only insulted, I asked. You know, I turned to my wife and I said, "Where is that guy coming from? He is absolutely coming from left field." Yeah. You know, quite candidly, in my opinion, he is absolutely unfit to handle this issue. See, this is a major issue, Art.
+Well, I also agree with that. I would even say this: that not only insulted, I asked. You know, I turned to my wife and I said, "Where is that guy coming from? He is absolutely coming from left field."
+
+[00:55:21] Art Bell:  
+Yeah.
+
+[00:55:21] Stephen Quayle:  
+You know, quite candidly, in my opinion, he is absolutely unfit to handle this issue. See, this is a major issue, Art.
 
 [00:55:28] Art Bell:  
 Well, you've got to remember that his job, though, might be to what's the right? You know, I hate to say come out and lie. His job might be to lie, but his job might be to minimize and calm. And I'm certain that's what he was trying to do. But
@@ -593,7 +605,13 @@ Well, you've got to remember that his job, though, might be to what's the right?
 Right. But if you're going to calm people, you calm people with the truth. You know, when I wrote "Breathe No Evil," I wanted it to be an antidote for fear because I anticipated, and I think correctly so, that with the lack of attention paid to this, even by the U.S. military, the Defense Department, look in all of the exercises that the U.S. government, by the way, U.S. government finally got on the stick about '98. But when the GAO rated their performance, they got flunking, and you know grades that would make a dropout of high school blush. I mean, they did not do very well, and I think now the only answer is that we've got to get each person prepared on an individual level. My suggestion to Congress and the Senate is they immediately begin to give tax credits for people that will go out and you know acquire the necessary stuff. Like I take great offense at the fact that I'm told not to worry, but yet the gas masks are passed out to the House and Senate members.
 
 [00:56:44] Art Bell:  
-Yeah, I was going to ask you about that. Government people and others seem to be getting them while at the same time saying you don't need a gas mask. Right. And I'm not convinced I do need one. I don't know if I need one. Do I need one?
+Yeah, I was going to ask you about that. Government people and others seem to be getting them while at the same time saying you don't need a gas mask.
+
+[00:56:55] Stephen Quayle:  
+Right. Do as we say.
+
+[00:56:55] Art Bell:  
+And I'm not convinced I do need one. I don't know if I need one. Do I need one?
 
 [00:56:59] Stephen Quayle:  
 I recommend it, and I'll tell you why. And this is something interesting. You know, the Swiss have had the longest history of peace in the entire civilized world. Yet they always prepare their civilian population. Israel is preparing their civilian population, and remember this: Israel has initiated the Samson option, which simply states that upon any weapon of mass destruction being launched against them or used against them, they simply are going to use their nuclear weapons.
@@ -683,7 +701,13 @@ Well, I believe they are, and I believe that obviously they're the probably fine
 Yeah, it's like I'm feeling the other shoe is about to fall, and smallpox is well on its way. That's what it feels like when you watch the media.
 
 [01:05:11] Stephen Quayle:  
-Well, the smartest guys in the world out there, Colonel Byron Weeks. Some of the defense planners who have left the Pentagon, obviously retired, are saying that's exactly what they're getting us prepared for. And you know, there's been no smallpox vaccines given since about 1972-73. Right. Right. All of the current vaccine, which I believe is about 8 million doses, are all pretty much scarfed up by the Defense Department. And the CDC will not allow any private citizen to be vaccinated with the current batch of smallpox vaccine.
+Well, the smartest guys in the world out there, Colonel Byron Weeks. Some of the defense planners who have left the Pentagon, obviously retired, are saying that's exactly what they're getting us prepared for. And you know, there's been no smallpox vaccines given since about 1972-73.
+
+[01:05:29] Art Bell:  
+Right. Right.
+
+[01:05:30] Stephen Quayle:  
+All of the current vaccine, which I believe is about 8 million doses, are all pretty much scarfed up by the Defense Department. And the CDC will not allow any private citizen to be vaccinated with the current batch of smallpox vaccine.
 
 [01:05:46] Art Bell:  
 Why not?
@@ -1091,13 +1115,31 @@ We're going to talk with Stephen Quayle in a moment about what the average perso
 Well, first of all, you've got to take care of the immediate threat. The immediate threat means you're going to have to cover all windows and doors with plastic and duct tape, and that's what the Israelis do, and they live with this, Art, over their head every day.
 
 [01:47:51] Art Bell:  
-So, in other words, they prepare not your. I mean, you can't do this to your. Right.
+So, in other words, they prepare not your- I mean, you can't do this to your whole house.
 
 [01:47:53] Stephen Quayle:  
-I'm talking about those who are sedentary, cannot move. I say, if you live in a city, you might want to consider moving, going to a relative's place, a friend's place, and I'm saying that they should probably be considering that now because again, the Russians have even given a time period that they want their diplomats out of the country, and they're saying 21 to 30 days. So that started last Wednesday. The next thing they should do is they should go to a doctor, call a doctor, get a name of a doctor to get a prescription. There's inexpensive antibiotics: penicillin, pen VK, amoxicillin, some of that stuff. A whole month's worth is only going to be about 30 bucks. That's a lot better than 500 to 600 for Cipro. Okay. And obviously, that if they have an allergy to a specific antibiotic and know it, they need to get something like if they're allergic to penicillin, they can go into the right. Right. Beta cyclin derivatives.
+Right. I'm talking about those who are sedentary, cannot move.
 
-[01:48:43] Art Bell:  
-Steve, quickly, let me ask you: They make such a big deal about Cipro, but at the same time, say doxycycline or whatever is another good way to treat it. Is it as good as Cipro? Why is Cipro talked about more than anything else? Is it stronger?
+[01:47:57] Art Bell:  
+Right.
+
+[01:47:57] Stephen Quayle:  
+I say, if you live in a city, you might want to consider moving, going to a relative's place, a friend's place, and I'm saying that they should probably be considering that now because again, the Russians have even given a time period that they want their diplomats out of the country, and they're saying 21 to 30 days. So that started last Wednesday. The next thing they should do is they should go to a doctor, call a doctor, get a name of a doctor to get a prescription. There's inexpensive antibiotics: penicillin, pen VK, amoxicillin, some of that stuff. A whole month's worth is only going to be about 30 bucks. That's a lot better than 500 to 600 for Cipro.
+
+[01:48:33] Art Bell:  
+Okay.
+
+[01:48:33] Stephen Quayle:  
+And obviously, that if they have an allergy to a specific antibiotic and know it, they need to get something like if they're allergic to penicillin, they can go into the-
+
+[01:48:41] Art Bell:  
+Right.
+
+[01:48:42] Stephen Quayle:  
+Tetracycline derivatives.
+
+[01:48:42] Art Bell:  
+Steve, Steve, quickly, let me ask you: They make such a big deal about Cipro, but at the same time, say doxycycline or whatever is another good way to treat it. Is it as good as Cipro? Why is Cipro talked about more than anything else? Is it stronger?
 
 [01:48:59] Stephen Quayle:  
 Cipro is stronger, and it's a whole different family of drugs. By the way, according to Ken Alibek, the Russian version of anthrax is basically will not respond to Cipro. They made it basically; they've genetically engineered it so that it's pretty much immune to about ten antibiotics. Ciprofloxin or ciprofloxacin being one of them. It's immune to.
@@ -1208,7 +1250,19 @@ Right, and I think we're approaching it the wrong way. We're approaching it in c
 I'm afraid I don't really disagree with you. I just I guess I'm in shock that we got here so quickly, Steve. I mean, it was you know science fiction. It was scare stuff not very long ago, and now all of a sudden it's here, and it just it hasn't sunk in, and it's here really fast, and it's here right now.
 
 [02:03:29] Stephen Quayle:  
-And everything is speeding up, and that's what people see. I think that people emotionally and psychologically, this whole thing hasn't really hit us yet. Okay, I know, and I think that even you know when a loved one passes away, there's a time of mourning and everything, and when I see the smoke rising still from the World Trade Center's foundation, et cetera, it just absolutely, you know, breaks my heart. And it breaks my heart because number one, Art, I believe it was preventable. Number two, I believe that unless we act now and act quickly, and I believe everyone should write their senators, congressmen, email them, fax them, demanding, demanding that something be done. And also, I'm really encouraging people to become active in demanding from their representatives a civilian defense program. Because quite candidly, what good is the Defense Department if it can't protect the citizens that are paying its taxes to defend it?
+And everything is speeding up, and that's what people see. I think that people emotionally and psychologically, this whole thing hasn't really hit us yet.
+
+[02:03:38] Art Bell:  
+I know.
+
+[02:03:38] Stephen Quayle:  
+Okay?
+
+[02:03:38] Art Bell:  
+I know.
+
+[02:03:39] Stephen Quayle:  
+And I think that even you know when a loved one passes away, there's a time of mourning and everything, and when I see the smoke rising still from the World Trade Center's foundation, et cetera, it just absolutely, you know, breaks my heart. And it breaks my heart because number one, Art, I believe it was preventable. Number two, I believe that unless we act now and act quickly, and I believe everyone should write their senators, congressmen, email them, fax them, demanding, demanding that something be done. And also, I'm really encouraging people to become active in demanding from their representatives a civilian defense program. Because quite candidly, what good is the Defense Department if it can't protect the citizens that are paying its taxes to defend it?
 
 [02:04:22] Art Bell:  
 All right, Steve, you've laid it out. What I'd like to do is open the lines for the audience, if that'd be all right in the hour coming up. Don't want to do that?
@@ -1316,7 +1370,7 @@ Hi, it's Robert from Los Angeles. It's sort of hot. I'm sort of like James, plag
 All right. Well, anyway, do you have a question for Steve?
 
 [02:12:17] Caller 10 (Robert):  
-Yes, Steve. Yeah, I'm predicted. I've purchased while back the NBC stuff because I know something's going to happen in LA, like you're aware of. And I'm sure you're aware a few hours right after the buildings were hit, our CIA and intelligence blew up areas in Afghanistan where they had facilities of biological weapons there, and that's where the spread came from. Are you aware of that?
+Yes, Steve. Yeah, I'm protected. I've purchased a while back the NBC stuff because I know something's going to happen in LA, like you're aware of. And I'm sure you're aware a few hours right after the buildings were hit, our CIA and intelligence blew up areas in Afghanistan where they had facilities of biological weapons there, and that's where the spread came from. Are you aware of that?
 
 [02:12:43] Stephen Quayle:  
 Well, you know, I am aware of that, but I can share this with you. Where the facilities that were blown up is a great-it's a distance from the area where we're talking about the Ebola or Crimean hemorrhagic fever, same thing as Ebola, where that broke out. So I'm not so sure that those two are related, but I do believe Bin Laden was behind it to send a message to the Pakistanis and to all the resistance around him that he's got that stuff and watch out. I think that's his way of posturing.
@@ -1724,7 +1778,13 @@ Good morning, Art. This is Jim from Torrance.
 Yes, Jim.
 
 [02:38:58] Caller 18 (Jim):  
-I've every antibiotic that you've mentioned tonight over the last two years, including Cipro is the next to the last, and I think they're sort of keeping quiet about their absolute last for fear that we'll use it up too.
+Morning, Mr. Quayle.
+
+[02:39:00] Stephen Quayle:  
+Good morning.
+
+[02:39:00] Caller 18 (Jim):  
+I've used every antibiotic that you've mentioned tonight over the last two years, including Cipro is the next to the last, and I think they're sort of keeping quiet about their absolute last for fear that we'll use it up too.
 
 [02:39:16] Art Bell:  
 What is your point?

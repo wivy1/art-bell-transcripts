@@ -329,16 +329,22 @@ All right. So they gave permission.
 Yes.
 
 [00:33:31] Art Bell:  
-All right. Excellent.
+All right. Excellent. This is-
 
 [00:33:32] William H. Doleman:  
-Privately, they didn't go.
+Surprisingly, they didn't go, "Huh?"
 
 [00:33:34] Art Bell:  
 Yeah, exactly. So it is BLM land, by the way, folks. Just so you know for sure, it's BLM land, government land.
 
 [00:33:40] William H. Doleman:  
-Absolutely. And we've went through the normal process of filing for an archaeological permit to do the work out there, and so they approved the use of the backhoe. And so we use the backhoe to do two things. A backhoe obviously is not a way to look for little teeny things because if you try screening backhoe dirt, you're going to be there until the next century comes around.
+Absolutely. And we've went through the normal process of filing for an archaeological permit to do the work out there.
+
+[00:33:45] Art Bell:  
+Mm-hmm.
+
+[00:33:46] William H. Doleman:  
+And so they approved the use of the backhoe. And so we use the backhoe to do two things. A backhoe obviously is not a way to look for little teeny things because if you try screening backhoe dirt, you're going to be there until the next century comes around.
 
 [00:33:59] Art Bell:  
 Absolutely.
@@ -1178,10 +1184,10 @@ Sure.
 And then look at the same spot on the ground in 1946. There was a feature there in 1946 as well. So we kind of took the alternative furrow. It's still an anomalous feature. The aerial photographs don't show it, even in 1954 or '46, connecting with the road. So maybe water can run across hills. Maybe there was another UFO crash in 1946. Maybe the government in 1947 went and found the 1946 photography and put the date stamp on of November 19th, 1946. When it was really November 19th, 1947.
 
 [01:21:52] Art Bell:  
-You sound.
+You sound now-
 
 [01:21:53] William H. Doleman:  
-I have to admit, I don't think so.
+I have to admit, I don't think so, and I have to admit-
 
 [01:21:54] Art Bell:  
 Now you're sounding like some of my other guests. That's very interesting. You're just getting out there on that limb.
@@ -1211,7 +1217,7 @@ It certainly raises the question of were we in the right place? If you go and lo
 Well, even if you were
 
 [01:23:45] William H. Doleman:  
-1994\.
+In 1994.
 
 [01:23:46] Art Bell:  
 Doctor, even if you were close, you may have recovered some debris. Listen, our time is up. You promised me two hours. You gave me a really good two hours. You need to rest.
@@ -2102,7 +2108,13 @@ People have claimed Pine Gap, Australia. I frankly believe that one of the bodie
 That would be still rather close to me, and there's an awful lot of security, and land has been annexed here, and all the rest of it.
 
 [02:32:57] William McDonald:  
-Sure, because now they got all kinds of other neat projects that they got going on. My father used to work out there with some of his projects from Strategic Systems Division, which was the old North American Rockwell Autonetics.
+Sure, because now they got all kinds of other neat projects that they got going on. My father used to work out there.
+
+[02:33:02] Art Bell:  
+Mm-hmm.
+
+[02:33:03] William McDonald:  
+With some of his projects from Strategic Systems Division, which was the old North American Rockwell Autonetics.
 
 [02:33:12] Art Bell:  
 East of the Rockies, you're on the air with William McDonald. Hello.
@@ -2120,7 +2132,7 @@ Yeah, this is Maggie from Ohio.
 Hello, Maggie.
 
 [02:33:19] Caller 2 (Maggie):  
-Very pleasure to talk to you and Bill. A wonderful show, and I'll miss you, Art. This is about Bob Stack's program on Nine Blossom. Well, you know, Unsolved Mysteries that he did on Roswell, and a few nights after he did that, he went to a party, and Gordon MacRae's wife Sheila came up to him and said that they were stationed out there in '47, that Gordon came home one night all excited, and she said I had dinner ready, and I wanted him to sit down and eat, and he was so excited he just couldn't do it. And that's not verbatim, but he said he saw little bodies that they brought in into the hangar, I guess, or somewhere, and verified more or less for me that I know it's true. And also about the missile silos, I was playing golf one day, and then a chap that was home on leave from a missile silo, he worked in missile silos, and I had to ask him if he'd ever seen any UFOs. He said one night he said our missiles went crazy, and he said we had to go out and go down in them, and he said a UFO was hovering overhead.
+Very pleasure to talk to you and Bill. A wonderful show, and I'll miss you, Art. This is about Bob Stack's program. Oh, now I've lost it. Well, you know, Unsolved Mysteries that he did on Roswell, and a few nights after he did that, he went to a party, and Gordon MacRae's wife Sheila came up to him and said that they were stationed out there in '47, that Gordon came home one night all excited, and she said I had dinner ready, and I wanted him to sit down and eat, and he was so excited he just couldn't do it. And that's not verbatim, but he said he saw little bodies that they brought in into the hangar, I guess, or somewhere, and verified more or less for me that I know it's true. And also about the missile silos, I was playing golf one day, and then a chap that was home on leave from a missile silo, he worked in missile silos, and I had to ask him if he'd ever seen any UFOs. He said one night he said our missiles went crazy, and he said we had to go out and go down in them, and he said a UFO was hovering overhead.
 
 [02:34:29] Art Bell:  
 Dear lady, I interviewed people who officers who were involved in that entire incident. I can assure you, I can assure you that occurred as was suggested a few moments ago here. And I was particularly interested in Russia because I didn't know specifically what had occurred in Russia, though I certainly know what occurred in this country. And you can take that one to the bank. It did occur. West of the Rockies, you're on the air with William McDonald.
@@ -2240,10 +2252,10 @@ Oxygenate, clean, and also pass off, you know, the carbon dioxide, and in some c
 Sounds like a pool with a thousand kids.
 
 [02:41:47] William McDonald:  
-Yeah, a little bit.
+Yeah, a little bit. A little bit.
 
-[02:41:49] Art Bell:  
-A little bit. A first-time caller line. You're on the air with William McDonald.
+[02:41:50] Art Bell:  
+A first-time caller line. You're on the air with William McDonald.
 
 [02:41:53] Caller 4 (Keith):  
 Hello, my name is Keith. I'm calling from Hamilton, Ontario, Canada.
@@ -2252,13 +2264,19 @@ Hello, my name is Keith. I'm calling from Hamilton, Ontario, Canada.
 Yes, sir.
 
 [02:41:58] Caller 4 (Keith):  
-Hello, Art. And hello, William McDonald.
+Hello, Art.
+
+[02:41:59] Art Bell:  
+Hi.
+
+[02:41:59] Caller 4 (Keith):  
+And hello, William McDonald.
 
 [02:42:02] William McDonald:  
-I'm fantastic.
+Hi, how are you?
 
-[02:42:04] Caller 4 (Keith):  
-I'm wondering if you're aware of the Disclosure Project.
+[02:42:02] Caller 4 (Keith):  
+I'm fantastic. I'm wondering if you're aware of the Disclosure Project.
 
 [02:42:07] William McDonald:  
 Yes.
@@ -2306,7 +2324,19 @@ So it depends on the community. But also look at Peter Gersten's cause and Dr. G
 Look here, we're almost out of time. I want to squeeze one in east of the Rockies real quick with Bill McDonald. Hello.
 
 [02:44:22] Caller 5 (Tom):  
-Hello, Art. This is Tom calling WRKO 680. It's the call station. The question is: the magnetic electromagnetic propulsion unit would that make a low humming noise? I had a encounter that I kind of heard that.
+Hello, Art. This is Tom calling WRKO.
+
+[02:44:25] Art Bell:  
+Boston.
+
+[02:44:25] Caller 5 (Tom):  
+680 is the call station.
+
+[02:44:26] Art Bell:  
+Yes.
+
+[02:44:26] Caller 5 (Tom):  
+The question is: the magnetic electromagnetic propulsion unit would that make a low humming noise? I had an encounter that I kind of heard that.
 
 [02:44:38] Art Bell:  
 All right. Would there be associated? Hold on. Associated, Bill. We have so little time with the drive system. Would there be a low humming noise or a noise associated with the drive?

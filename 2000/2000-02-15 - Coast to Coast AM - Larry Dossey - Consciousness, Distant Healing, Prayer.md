@@ -178,13 +178,13 @@ And so, if you volunteered for this prayer study, here's what would happen: if y
 The bottom line of this randomized double-blind study, in which no one knows who's receiving the prayer and who isn't, the bottom line is that the people receiving this these healing intentions or prayer have a 50 to 100% fewer side effects than people who are just treated ordinarily conventionally.
 
 [00:26:47] Art Bell:  
-How how much of a test has been done? How how much of a sample has been?
+How much of a test has been done? How much of a sample has been done?
 
 [00:26:52] Larry Dossey:  
-There are about 50 to 60 patients who have gone through the program yet, enough to show that what they call a p-value is statistically highly significant. In other words, you can't explain this away by saying this just happened according to chance. God,
+There are about 50 to 60 patients who have gone through the program yet, enough to show that what they call a p-value is statistically highly significant. In other words, you can't explain this away by saying this just happened according to chance.
 
 [00:27:07] Art Bell:  
-That's interesting.
+God, that's interesting.
 
 [00:27:08] Larry Dossey:  
 And so, my point here is that this is big data. This is not something you would want to walk away from and just say this is meaningless. This has to do with life and death. And this data was presented to the American Heart Association's annual meeting about a year and a half ago, and it was received extremely cordially. This study, as a matter of fact, is being expanded to five major United States hospitals even now. There are many other studies which supplement this and go along with it and replicate these findings. So, I just don't want people to think that this is just there's only one study out there where this has been done.

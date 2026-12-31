@@ -8,7 +8,7 @@
 Moment. A man who needs no introduction. He is known and studied worldwide. He is a legend in his own time. Zecharia Sitchin, who, by the way, has some breaking news, an exclusive for us tonight that he'll be telling us about. As I speak to you, the desert devil winds are blowing. It's 40 miles per hour plus out there. The winds are howling across the desert. So, think about that wherever you are. You probably have better weather than we do. I would like to welcome a new affiliate once again, KRKY. Yet another one in Dillon, Colorado, 930 on the dial. KRKY, Dillon, Colorado, 930 on the dial. Hello there, M.R. Murray. He's GM/PD there. Thank you. Thank you very much. Nice to be on the air in Dillon. You have no idea what you're in for. You're about to find out. Remember, stations, we do prefeeds three hours prior to the start of the live show. We do three hours of prefeeds from the previous night. Well, going all the way back east where it's late. We've only got an hour with Zecharia Sitchin, so you know who he is. The world knows who he is. You know about what he thinks about the Anunnaki, and I think you know that he does all this. And this is why people listen to Zecharia, not because he pulls his information from the cosmic behind, but because he pulls his information from ancient knowledge, ancient writings, so what he has to say really counts. I suggest you listen very closely. Zecharia, welcome to the program.
 
 [00:01:48] Zecharia Sitchin:  
-Good morning.
+Good morning, Art.
 
 [00:01:50] Art Bell:  
 Good morning to you.
@@ -941,7 +941,7 @@ Try and imagine for a moment being struck directly by lightning, knowing and hav
 Wanna take a ride?
 
 [01:04:25] Art Bell:  
-Already been there, already done that. Time for this. And my big mouth. I started to say that's an inspirational commercial, and I had forgotten that there were more to come. It actually is, though. The way they did that is really cute. All right, now, away from cute and back to really, really, extremely serious. And so, Dan, you had several minutes, probably, to think about- I don't know how conscious you were during that period of pain. That six, seven-
+Already been there, already done that. Time for this. And my big mouth. I started to say that's an inspirational commercial, and I had forgotten that there were more to come. It actually is, though. The way they did that is really cute. All right, now, away from cute and back to really, really, extremely serious. And so, Dan, you had several minutes, probably, to think about- I don't know how conscious you were during that period of pain. That six, seven min-
 
 [01:04:58] Dannion Brinkley:  
 Enormous pain, Art, enormous pain.

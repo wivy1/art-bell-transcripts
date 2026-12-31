@@ -172,13 +172,19 @@ And anyway our carpeting that's gotten just a little bit damp, It just-it's goin
 Well, you know, again in Houston, I mean, you're in a pretty humid climate, so it's somewhat understandable. But I just-the rash of it here in the Southwest is puzzling.
 
 [00:27:35] Caller 3 (Jonathan):  
-That is-that's what's puzzling me too.
+That is-that's what's puzzling me too. So-
 
 [00:27:37] Art Bell:  
+Appreciate your-
+
+[00:27:37] Caller 3 (Jonathan):  
+Well-
+
+[00:27:38] Art Bell:  
 Appreciate your call, sir.
 
-[00:27:40] Caller 3 (Jonathan):  
-Oh, here in the future.
+[00:27:39] Caller 3 (Jonathan):  
+I'll hear in the future. Thank you.
 
 [00:27:41] Art Bell:  
 All right, take care. Wildcard line, you're on the air. Hi.
@@ -229,10 +235,16 @@ Yeah.
 It looked like the one in the Dorito taco story, where the guy we saw the websites with that diamond black, cold black, marquee-shaped UFO, and we saw it just sat there, and my brother and my friend and myself were all standing there telling my dad, and he says- he says he's in the service for 20 something years. He said, "You know, there's nothing there. You better stop talking about it. The Men in Black are going to come after you if you keep talking." Dad, what's the Men in Black?
 
 [00:30:07] Art Bell:  
-Where did Dad hear about?
+Where did Dad hear about 'em?
 
 [00:30:09] Caller 4:  
-He brought up a couple places he used to be. He's passed away now. God rest his soul.
+He brought up a couple places he used to be.
+
+[00:30:12] Art Bell:  
+I see.
+
+[00:30:12] Caller 4:  
+He's passed away now. God rest his soul, but-
 
 [00:30:14] Art Bell:  
 Yeah, you should have asked him. Hey, Dad, where did you hear about Men in Black?
@@ -1993,7 +2005,7 @@ Well, there are many, many reports, are there not, George, of things that are so
 Absolutely. But that doesn't mean that it's necessarily what you saw was it? It's hard to say. It could have been the clouds and the way that the light was reflecting in the moisture content in the clouds, or whether there were ice crystals. I mean, there's a thousand different little scientific explanations.
 
 [02:25:38] Art Bell:  
-Sometimes here in the desert, George, we get very high winds, and when you get very high winds, you get these odd-looking clouds that, if you didn't know better, you'd say it's a gigantic UFO. But they're not, they're clouds. First-time caller line, you're on the air with George Zeiler. Hello.
+Sometimes here in the desert, George, we get very high winds, and when you get very high winds, you get these odd-looking clouds that, if you didn't know better, you'd say it's a gigantic UFO. But they're not, they're clouds. First-time caller line, you're on the air with George A. Zeiler. Hello.
 
 [02:25:54] Caller 16 (Roy):  
 Hello, gentlemen. How are you tonight?
@@ -2056,7 +2068,13 @@ And we have lots of surveillance equipment. They told me that the surveillance e
 Probably a wise decision.
 
 [02:28:17] Caller 16 (Roy):  
-Yes, exactly. And I guess my question for George too would be, how many reports of this object have been seen, and are we the only ones here that've seen it? Now I've seen this just on the other side of Pendleton. It was moving from I'd say Pendleton towards Area 51. Can't be honest with you.
+Yes, exactly. And I guess my question for George too would be, how many reports of this object have been seen, and are we the only ones here that've seen it? Now I've seen this just on the other side of Pendleton. It was moving from I'd say Pendleton towards Area 51.
+
+[02:28:39] Art Bell:  
+Okay.
+
+[02:28:39] Caller 16 (Roy):  
+To be honest with you.
 
 [02:28:40] Art Bell:  
 All right, let's ask George. George, my wife and I both saw a triangular object. It came about 150 feet over our heads. It was gigantic. About 11 o'clock at night, totally silent, maybe 30 miles an hour. As I say, triangular, solid, not like a balloon which some people have suggested at all, but very solid, and just totally black. But there was almost a full moon and stars were bright and it was quiet out here and it just floated above our heads and floated on out toward Area 51, and this caller is relating something just like that. A lot of triangle reports, right?
@@ -2191,7 +2209,7 @@ There's more to it, but we don't have that much time to talk about it. I'd be gl
 All right. Well, there you go. The email address for George is A-U-F-O, the number four, U. That's `aufo4u@aol.com`, and I'm sure you would appreciate that, right, George?
 
 [02:38:40] George Zeiler:  
-Inert. If he doesn't have an email, he can call us at MUFON headquarters. If you don't mind me giving the number out.
+And Art, if he doesn't have an email, he can call us at MUFON headquarters. If you don't mind me giving the number out.
 
 [02:38:47] Art Bell:  
 Not at all. Go right ahead.
@@ -2209,10 +2227,7 @@ Absolutely. Or you know we get continuous reports in all the time and you know t
 And that would be a great service for us. That again, folks, the hotline area code 303-932-7709. And George, it has been a real pleasure having you on tonight, and I hope that, in fact, I trust that we will have you on again soon. I think your participation in MUFON is very valuable for MUFON. Bringing the skills of a professional investigator to this is valuable.
 
 [02:40:02] George Zeiler:  
-Well, thank you so much. It's been a pleasure for me and for all your listeners. MUFON again is a 501(c)(3) volunteer organization. We're always looking for people, and you know we're funded only by the donations of people.
-
-[02:40:21] George Zeiler:  
-So whatever they can do to help us.
+Well, thank you so much. It's been a pleasure for me and for all your listeners. MUFON again is a 501(c)(3) volunteer organization. We're always looking for people, and you know we're funded only by the donations of people. So whatever they can do to help us.
 
 [02:40:23] Art Bell:  
 So if somebody would like to make a donation through email or that phone number, they could get more info, right?

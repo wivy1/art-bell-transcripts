@@ -619,10 +619,16 @@ Well, in the industry, they have an expression: the solution to pollution is dil
 Dilution. Yeah.
 
 [01:14:14] Michio Kaku:  
-Well, it all depends on how much dilution you have and how much pollution there is. Yes, dilution for the most part will take radioactive waste and disperse it over a large area. But how much? After a certain point, levels begin to rise. For example, all of us have a piece of the nuclear fallout created by nuclear testing in the '50s and early '60s. If I take a Geiger counter or a scintillation counter, I can actually put it right next to your body and show you that you are carrying radiation from Fukushima, from Chernobyl, from the Three Mile Island accident. These isotopes have a fingerprint, and by looking at the radiation in your body, you can see that yes, you do have radiation from these reactors. Now it's been diluted, of course. That's why you don't have to go to the hospital, but we do have to keep track of these things. And sometimes the nuclear operators are very lax at keeping track of how much pollution comes out of a reactor. But again, it's case by case. You have to look at the case to see how much radiation is coming out. In Japan, for example, there was some concern about the fish off the coast of Fukushima.
+Well, it all depends on how much dilution you have and how much pollution there is. Yes, dilution for the most part will take radioactive waste and disperse it over a large area. But how much? After a certain point, levels begin to rise. For example, all of us have a piece of the nuclear fallout created by nuclear testing in the '50s and early '60s. If I take a Geiger counter or a scintillation counter, I can actually put it right next to your body and show you that you are carrying radiation from Fukushima, from Chernobyl, from the Three Mile Island accident. These isotopes have a fingerprint.
+
+[01:14:53] Art Bell:  
+Mm-hmm.
+
+[01:14:53] Michio Kaku:  
+And by looking at the radiation in your body, you can see that yes, you do have radiation from these reactors. Now it's been diluted, of course. That's why you don't have to go to the hospital, but we do have to keep track of these things. And sometimes the nuclear operators are very lax at keeping track of how much pollution comes out of a reactor. But again, it's case by case. You have to look at the case to see how much radiation is coming out. In Japan, for example, there was some concern about the fish off the coast of Fukushima.
 
 [01:15:24] Art Bell:  
-Yes.
+Mm-hmm. Yes.
 
 [01:15:24] Michio Kaku:  
 Because they were dumping radioactive water. Now we've been able to measure the amount of radiation that went out, and it's pretty low, so we don't raise health concerns. But it does have to be monitored.
@@ -781,10 +787,22 @@ I've had a theory for quite a few years. Oh, and by the way, I'm with the group 
 Okay.
 
 [01:43:02] Caller 1 (Roxanne):  
-And we're having a discussion right now about all this, and it's really interesting, and it's fun on Facebook. But the thing I wanted to discuss was I'm so nervous. I'm sorry. DNA, I think, has memory, not only to make our bodies, but I think it holds the memory of every human being's life and experiences and everything. And I think that through hypnosis, there's a type of a key that can unlock a veil, say, very small one, where people can experience their past lives and such. And I was just wondering, Doctor Kaku, if you thought that maybe nanotechnology has more nanotechnology than we realize. And I don't know how to explain it because I'm not a scientist. But I was wondering if that is a possibility to hold all that memory in those strands of DNA that we know nothing about, that we don't have a clue what they're for.
+And we're having a discussion right now about all this, and it's really interesting, and it's fun on Facebook. But the thing I wanted to discuss was I'm so nervous. I'm sorry. DNA, I think, has memory, not only to make our bodies, but I think it holds the memory of every human being's life and experiences and everything. And I think that through hypnosis, there's a type of a key that can unblock a veil, say, very small one.
+
+[01:43:36] Art Bell:  
+Mm.
+
+[01:43:36] Caller 1 (Roxanne):  
+Where people can experience their past lives and such. And I was just wondering, Doctor Kaku, if you thought that maybe nanotechnology has more nanotechnology than we realize. And I don't know how to explain it because I'm not a scientist. But I was wondering if that is a possibility to hold all that memory in those strands of DNA that we know nothing about, that we don't have a clue what they're for.
 
 [01:44:05] Art Bell:  
-Okay, well, I mean, that is a good question about our DNA, whether it actually holds memory. That's what she's asking.
+Okay, well, that-
+
+[01:44:05] Caller 1 (Roxanne):  
+And I mean, from the-
+
+[01:44:06] Art Bell:  
+That is a good question about our DNA, whether it actually holds memory. That's what she's asking.
 
 [01:44:12] Michio Kaku:  
 Well, you can calculate how many combinations are possible with DNA. DNA has 3 billion base pairs, and there are four nucleic acids per base pair. So you can calculate mathematically how much information you can store on DNA. But then, if you take a look at memory, there's 100 billion neurons in the human brain, and each neuron is connected to 10,000 other neurons. So you can even calculate how much brain power is required to store a memory, for example, and it's humongous. So there's simply not enough room in the DNA. However, there's a lot of junk DNA which seems to have no purpose, and only a small fraction of the DNA is actually used to create proteins and create the proteins of our body, and so people have wondered, well, what is the junk DNA for? It must have some purpose. Well, as the years go by, we begin to find more and more purposes for the junk DNA, and some people even claim that they can put codes in the DNA. In fact, there are reputable scientists who can actually put their name, type their name on the DNA. So one day, it's conjectured that even high school kids will have a typewriter, and the typewriter they'll be able to type A T C G, the four letters of DNA, and create you know very primitive strands of DNA for a high school science fair project. That is almost possible today. Kind of scary if you think about it. High school kids controlling the power of life. But if so, then why not have a high school kid put a code in it? And so this is something that, well, has been taken rather seriously. Is there a code? Is there regularity in the junk part of DNA that we simply are not smart enough to decipher? And this is where, of course, conspiracy people and people who speculate about these things can go wild, because it's very difficult to extract codes from seemingly random pieces of information. So at the present time, I could say that most scientists would say that there's simply not enough room on a DNA to store memories, which are stored in 10 billion neurons in our body, each neuron connected to 10,000 other neurons. However, who knows what's in the junk DNA? It's a big mystery.

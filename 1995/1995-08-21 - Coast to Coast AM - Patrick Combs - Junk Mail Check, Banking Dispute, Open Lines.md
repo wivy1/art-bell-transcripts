@@ -1122,16 +1122,16 @@ He said that he would get me a letter, and he said that he would try to get me A
 Yeah.
 
 [01:22:54] Patrick Combs:  
-You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, "Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
+You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, "Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance."
 
 [01:23:14] Art Bell:  
-I
+I see.
 
-[01:23:15] Patrick Combs:  
-I see. Why will I need it?
+[01:23:16] Patrick Combs:  
+Why, will I need it?
 
 [01:23:18] Art Bell:  
-You may need $95,000 worth.
+I know. You may need $95,000 worth.
 
 [01:23:21] Patrick Combs:  
 Exactly. I haven't heard anything from my bank now. I have no idea why. I've heard nothing from them.
@@ -1185,10 +1185,10 @@ Well, I mean, it was kind of a thing that a kid would do. In a way, it was youth
 Yeah.
 
 [01:25:02] Art Bell:  
-It it did right. I mean. Oh,
+It did, right? I mean-
 
 [01:25:04] Patrick Combs:  
-Absolutely.
+Oh, absolutely. Yeah.
 
 [01:25:05] Art Bell:  
 On your honor, as a tenth of a millionaire, nearly, you would tell us this began as a prank.
@@ -1518,8 +1518,8 @@ Now, you're confused yourself over whether you're asking yourself a legal questi
 [01:45:13] Caller 12 (Greg):  
 Morally is precedes everything else. Otherwise, you're into situational ethics.
 
-[01:45:18] Unknown Speaker 3:  
-Then, then you get.
+[01:45:18] Patrick Combs:  
+Then, then, do you get-
 
 [01:45:19] Caller 12 (Greg):  
 And if the tide was turned, and it was, and it was off your back, and you were losing $95,000.
@@ -1798,7 +1798,7 @@ Yes.
 [01:57:38] Caller 16 (Lori):  
 I have a problem with legally and morally. Morally, that money's not his, and even if he's trying to teach him a lesson, it's not his money to get to teach him that lesson. I think that that's what's wrong with society now. We're going downhill because legally is a lot lower than morally.
 
-[01:57:59] Unknown Speaker 4:  
+[01:57:59] Patrick Combs:  
 Agreed.
 
 [01:58:00] Caller 16 (Lori):  
@@ -1900,8 +1900,8 @@ I have no idea.
 [02:02:50] Art Bell:  
 That's an interesting question. And if it is, I bet they're looking real hard at the software now.
 
-[02:02:52] Patrick Combs:  
-Mm-hmm.
+[02:02:56] Patrick Combs:  
+Mm-hmm. Mm-
 
 [02:02:58] Art Bell:  
 Well, I'll leave it at that. A first-time caller line. You're on the air.
@@ -2020,7 +2020,7 @@ I, Art, I absolutely would.
 [02:10:27] Art Bell:  
 All right. Thank you so much. Take care, my friend, and say hi to Mr. Markham if you should happen to run into him now or in another life. We'll be back.
 
-[02:11:26] Unknown Speaker 5:  
+[02:11:26] Unknown Speaker 3:  
 You're
 
 [02:12:10] Art Bell:  
@@ -2290,7 +2290,7 @@ KSOO, Sioux Falls.
 Yes.
 
 [02:27:20] Caller 24:  
-Hi. I used to work in a bank, and
+Hi. I used to work in a bank, and I-
 
 [02:27:23] Art Bell:  
 As and were you a teller?
@@ -2621,7 +2621,13 @@ I agree completely.
 So
 
 [02:37:55] Caller 26:  
-This is basically poetic justice for the little old lady in South Carolina that I read about a few years back that misunderstood the check and thought she already had won and went charged up on her credit card.
+This is basically poetic justice for the little old lady in South Carolina
+
+[02:38:01] Art Bell:  
+Yeah.
+
+[02:38:01] Caller 26:  
+That I read about a few years back that misunderstood the check and thought she already had won and went charged up on her credit card.
 
 [02:38:10] Art Bell:  
 Oh no! Now see, I hadn't heard that one. Oh God, that's awful. You mean somebody got one of those? Oh, that's terrible. Little old lady in South Carolina thought she had actually won the money when she saw the check. Went out, ran her credit cards. Oh, that's very sad. Some of the checks do look very, very real. And what really, I guess, annoys me more than anything else is they put them in the kind of envelope where you can just see a part of the check, you know, like a one and a whole bunch of zeros after it and your name. So there is a kind of a poetic justice to it. And frankly, a couple of people hit Patrick pretty hard on the moral angle. But the truth of the matter is, if you listen to him, he does want to give the money. He's trying to give the money back. He would like to give the money back, and his demands, if you want to call them that, are not that outrageous. Or maybe from your point of view they are. But I mean, the guy's got a life. He's got to continue to have a bank account, and I don't know. I'm sure we'll get more reaction east of the Rockies. You're on the air.
@@ -2677,7 +2683,7 @@ Right.
 [02:40:06] Caller 27:  
 False.
 
-[02:40:07] Unknown Speaker 6 (recording):  
+[02:40:07] Unknown Speaker 4 (recording):  
 Call toll free 1-800-618-8255.
 
 [02:40:12] Art Bell:  

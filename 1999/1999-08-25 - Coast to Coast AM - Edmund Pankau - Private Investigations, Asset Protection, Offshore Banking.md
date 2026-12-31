@@ -292,13 +292,13 @@ Maybe maybe the ones that are in gold are like the pyramid builders of the month
 You got it.
 
 [00:28:03] Art Bell:  
-Right. Thanks, on.
+All right. Thanks, hon.
 
 [00:28:04] Caller 3 (Karen):  
 Enjoy the show.
 
 [00:28:05] Art Bell:  
-Bye, bye. Wester, or wild card line, rather. You're on the air. Hi.
+Bye, bye. West of the- or wild card line, rather. You're on the air. Hi.
 
 [00:28:10] Caller 4 (Joe):  
 Hi.
@@ -394,7 +394,13 @@ Maybe the government.
 Yeah, I think it was, but I'm not sure.
 
 [00:29:47] Art Bell:  
-Or some guy, either the government or some big guy with a cigar and jersey.
+Or some guy-
+
+[00:29:48] Caller 4 (Joe):  
+I didn't want-
+
+[00:29:48] Art Bell:  
+Either the government or some big guy with a cigar in Jersey.
 
 [00:29:52] Caller 4 (Joe):  
 Yeah.
@@ -559,7 +565,7 @@ You know, it's
 No. I see what you're saying. In other words, saying sending Mir, for example, if you there'd be so much retrofitting to do, though. But sending it into a lunar injection orbit and back is what you're saying.
 
 [00:33:55] Caller 5 (Jeff):  
-Yeah, it would take an intergear because it weighs about 100 tons.
+Yeah, it would take an Energia because it weighs about 100 tons.
 
 [00:33:59] Art Bell:  
 Yeah,
@@ -577,13 +583,25 @@ Yeah, it's about 100, 110 tons.
 So, so when this sucker- when this sucker reenters, somebody could get a serious headache, right?
 
 [00:34:15] Caller 5 (Jeff):  
-Yeah. So it'd be better to send it around the moon anyway, just to get it away from here. And it would, to me, it would a lot of people would wake up because, as you know, I think it's the Wall Street Journal did an article on Bob, and they really trashed him real bad. Why?
+Yeah. So it'd be better to send it around the moon anyway, just to get it away from here. And it would, to me, it would a lot of people would wake up because, as you know, I think it's the Wall Street Journal did an article on Bob, and they really
+
+[00:34:26] Art Bell:  
+Yes.
+
+[00:34:26] Caller 5 (Jeff):  
+Trashed him real bad.
 
 [00:34:28] Art Bell:  
-See, I read that article, and I didn't get the same thing from it. Yeah, they took some shots. They always do that when they write an article. But I well,
+Well, I-
+
+[00:34:28] Caller 5 (Jeff):  
+And if he would actually do-
+
+[00:34:29] Art Bell:  
+See, I read that article, and I didn't get the same thing from it. Yeah, they took some shots. They always do that when they write an article. But I-
 
 [00:34:35] Caller 5 (Jeff):  
-just remember this: the Russians have the infrastructure, but no money. He has money, but right now no infrastructure. Forget it; they could go to the moon right now.
+Well, just remember this: the Russians have the infrastructure, but no money. He has money, but right now no infrastructure. Forget it; they could go to the moon right now.
 
 [00:34:43] Art Bell:  
 All right,
@@ -2623,7 +2641,7 @@ Well, not necessarily. They can try to make that claim. I've testified probably 
 Right, and another thing, having done this, I would suggest that you do not travel from your home city. It's very easy to get to another city and book from that city.
 
 [02:52:37] Edmund Pankau:  
-Exactly. In my book, I tell people to fly to Mexico City
+Exactly. In my book, I tell people to fly, say, to Mexico City
 
 [02:52:39] Caller 16:  
 I do. I've read part of it.

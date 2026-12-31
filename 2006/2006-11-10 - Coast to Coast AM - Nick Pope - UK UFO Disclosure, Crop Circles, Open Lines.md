@@ -912,10 +912,16 @@ That's what he said, and that's what the commander from Vietnam told him was, 'Y
 And in Iraq,
 
 [01:51:39] Caller 7:  
-And in Iraq, let me ask you something, because I've heard you mention it several times, you said, "These people that want us dead." Now, if you count how many Americans have died at the hands of these Middle Easterners, and how many Middle Easterners have died or their children have starved as a result of American policies, then it may be more appropriate to say, "These people that want us to stop killing them," rather than those people who want us dead. How many children died because of the sanctions?
+And in Iraq, let me ask you something, because I've heard you mention it several times, you said, "These people that want us dead." Now, if you count how many Americans have died at the hands of these Middle Easterners, and how many Middle Easterners have died or their children have starved as a result of American policies, then it may be more appropriate to say, "These people that want us to stop killing them," rather than those people who want us dead. How many children died because of the sanctions
 
 [01:52:22] Art Bell:  
-No, wait a minute. That's not wholly accurate. They are not simply responding to something we've done or U.S. policies, they have clearly said they're not ambiguous about it at all. They have said you either convert to Islam, and we give you a chance to convert, or we kill you.
+No, wait a minute.
+
+[01:52:22] Caller 7:  
+that we applied to-
+
+[01:52:23] Art Bell:  
+That's not wholly accurate. They are not simply responding to something we've done or U.S. policies, they have clearly said they're not ambiguous about it at all. They have said you either convert to Islam, and we give you a chance to convert, or we kill you.
 
 [01:52:41] Caller 7:  
 How many people?
@@ -1557,7 +1563,7 @@ If we pull out now, it's going to be worse than what Afghanistan was when the So
 And I think that's all correct.
 
 [02:34:25] Caller 15 (Kevin):  
-In the philosophy, well, it's split into three countries. That's going to be worse. The minute you have a Kurdistan, Turkey is going to attack them. You've got to know your history. You've got to know your geography. There's no simple solutions. And problem with Americans, we want instant oatmeal, instant this, instant that. You've got to take your time and do it. And just throw this at you: these people are dangerous. Like you've been trying to point out to your callers. Look in Israel. Two years ago, and this was not in the media. The Israeli soldiers caught a Palestinian terrorist with a dirty bomb. And you know, so what?
+In the philosophy, well, it's split into three countries. That's going to be worse. The minute you have a Kurdistan, Turkey is going to attack them. You've got to know your history. You've got to know your geography. There's no simple solutions. And problem with Americans, we want instant oatmeal, instant this, instant that. You've got to take your time and do it. And just throw this at you: these people are dangerous. Like you've been trying to point out to your callers. Look in Israel. Two years ago, and this was not in the media. The Israeli soldiers caught a Palestinian terrorist with a dirty bomb. And you know, so what can-
 
 [02:34:57] Art Bell:  
 No, you're right. I haven't heard about that one, but I don't for one second doubt it. And they are committed to our death. And once somebody has said they're going to kill you, then if you don't act in self-defense, you probably deserve whatever comes your way. And I know that sounds that it's awfully simplified, but we really are at that point. We clearly have seen the enemy. The enemy wants us dead, and you can complain and bitch as many will about U.S. policies around the world. And no, we've been far from perfect. But we're still the best game going. By the way, we've been far from perfect, and we've made mistakes, and probably got into Vietnam with a lie, probably got into Iraq with a lie. But even all of that said, we're there now, and we're facing an enemy who wants us dead. What would you now have us do? Should we lay down our arms and leave? And what are the consequences of doing that? Again, I say that I think, as part of an American's birthright, they ought to have a nice round trip ticket, and they ought to spend at least several weeks in some third world nation, somewhere on the globe. And if they did, we'd have a far different attitude about the rest of the world than we do now. A wild card line, David in Sherman Oaks, you're on the air.

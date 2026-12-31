@@ -326,10 +326,22 @@ Yes, we do.
 Or your money back, that kind of thing?
 
 [00:36:05] Ed Dames:  
-That's correct. You were asking about the types of targets I like. In a training environment, we do a lot of fun projects. For instance, you'll see on our website in the in ensuing weeks, our work on the so-called alien autopsy, and we'll show you how that was faked, how a water was pumped using aquarium aquarium pumps into a sack, and how it was kept the turgor pressure was kept up, and how the that's why there's no sound on the film because you'd hear the pump in the background, and those kinds of things. Those are
+That's correct. You were asking about the types of targets I like. In a training environment, we do a lot of fun projects. For instance, you'll see on our website in the in ensuing weeks, our work on the so-called alien autopsy, and we'll show you how that was faked, how a water was pumped using aquarium aquarium pumps into a sack, and how it was kept the turgor pressure
+
+[00:36:33] Art Bell:  
+Yes.
+
+[00:36:33] Ed Dames:  
+Was kept up, and how the that's why there's no sound on the film because you'd hear the pump in the background, and those kinds of things.
+
+[00:36:38] Art Bell:  
+Rea-
+
+[00:36:39] Ed Dames:  
+Those are-
 
 [00:36:39] Art Bell:  
-Really
+Really?
 
 [00:36:40] Ed Dames:  
 Those are fun projects for us.
@@ -778,10 +790,10 @@ Well, Ed, how do you know they're not looking for wormwood?
 I think that they may be. If we keep this in perspective, if Earth is a garden, suppose Earth, somebody or something, is harvesting something from Earth. Suppose it's somebody's garden. Whatever is coming was sent by the gardeners, so to speak. I'm speculating, of course. Using technical remote viewing, we don't have to speculate, but I don't want to get too detailed because it gets too far out, and we're far out enough.
 
 [01:11:53] Art Bell:  
-Yeah, do delineate when you're taking over here and sort of speculating.
+Do- Yeah, do delineate when you're taking over here and sort of speculating. That's good.
 
 [01:11:58] Ed Dames:  
-That's okay. Let me speculate now. Let's say that Earth is a garden. Let's say that as far as man is concerned, the gardener harvests souls, just like you harvest a crop. When you harvest a crop, all of the green stuff goes back into the ground. And you harvest something and you take it away. You're the finer part of it. If the garden is being destroyed or is weed choked, a point may be reached where you till the garden under.
+Okay. Let me speculate now. Let's say that Earth is a garden. Let's say that as far as man is concerned, the gardener harvests souls, just like you harvest a crop. When you harvest a crop, all of the green stuff goes back into the ground. And you harvest something and you take it away. You're the finer part of it. If the garden is being destroyed or is weed choked, a point may be reached where you till the garden under.
 
 [01:12:24] Art Bell:  
 That's right.

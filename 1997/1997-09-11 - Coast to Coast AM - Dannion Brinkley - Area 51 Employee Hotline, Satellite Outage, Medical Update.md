@@ -32,7 +32,7 @@ Yeah, and I take enormous amounts of it. And if it gets slightly, slightest thin
 So what happened? What happened is you got your regimen sort of out of order.
 
 [00:07:08] Dannion Brinkley:  
-Well, yeah, it went from the place where I go when we talked the last time when we were on the phone. It had just dropped to like into twelves and the thirteens, which means my heart valve clogs, and I'm dead. From the my body coagulating the blood, and then when I got to adjust it, and as it was adjusted, it adjusted way too high, and it went to forty-four, which means literally fat passing out, and I was bleeding in my brain, and I didn't go through this except that I couldn't stand up, and I started blacking out, and I never had-it's been a long time since I've had those kinds of pains and headaches and stuff. And I call my doctor, and he says, "Look, you're at over forty-five. That means you know you're at you're right there. Get here." And by the time I got to the emergency room, I was-I didn't know where I was. I was drifting in that place, and then I'd started bleeding in my brain, and
+Well, yeah, it went from the place where I go when we talked the last time when we were on the phone. It had just dropped to like into twelves and the thirteens, which means my heart valve clogs, and I'm dead. From the my body coagulating the blood, and then when I got to adjust it, and as it was adjusted, it adjusted way too high, and it went to forty-four, which means literally passing out, and I was bleeding in my brain, and I didn't go through this except that I couldn't stand up, and I started blacking out, and I never had-it's been a long time since I've had those kinds of pains and headaches and stuff. And I call my doctor, and he says, "Look, you're at over forty-five. That means you know you're at you're right there. Get here." And by the time I got to the emergency room, I was-I didn't know where I was. I was drifting in that place, and then I'd started bleeding in my brain, and
 
 [00:08:09] Art Bell:  
 They found three aneurysms, didn't they?
@@ -1223,7 +1223,13 @@ Okay, and but not only was there about 30 dishes in Kenitra.
 Yeah.
 
 [01:10:59] Caller 3:  
-There's another town which is like a little a village, and it was probably about 60 miles away from Kenitra. Kenitra is north of Rabat, Morocco. It's called Sidi Yahia, and they had another 30 dishes there. Now, why would the United States government or the United States Navy have all these dishes? They did at one point. My father was telling me back in 1970 during the Apollo missions that these dishes relayed the Apollo missions.
+There's another town which is like a little a village, and it was probably about 60 miles away from Kenitra. Kenitra is north of Rabat, Morocco. It's called Sidi Yahia, and they had another 30 dishes there. Now, why would the United States government or the United States Navy have all these dishes? They did at one point. My father was telling me back in 1970 during the Apollo missions that these dishes relayed the-
+
+[01:11:30] Art Bell:  
+Tracking.
+
+[01:11:30] Caller 3:  
+The Apollo missions.
 
 [01:11:31] Art Bell:  
 All right. Well, that's that would be definitely one use.
@@ -2744,7 +2750,7 @@ Yes,
 I don't think you're going to hear from him again.
 
 [02:02:46] Art Bell:  
-I got that distinctive impression. Now, you guys didn't hear the whole call because here's what was going on halfway through that call or somewhere through that call. I have no way of knowing. We apparently went off the air. The transmitter blew up, or whatever happened.
+I got that distinctive impression. Now, you guys didn't hear the whole call because here's what was going on halfway through that call or somewhere through that call. I have no way of knowing. We apparently went off the air. The transmitter blew up, or whatever happened, happened.
 
 [02:03:02] Caller 17:  
 Yeah, you got impulse.
@@ -3479,13 +3485,13 @@ Yes, I was.
 All right.
 
 [02:29:08] Caller 27:  
-But I only will stand the line for 45 seconds.
+But I only will stay on the line for 45 seconds.
 
 [02:29:11] Art Bell:  
 All right. Then go.
 
 [02:29:13] Caller 27:  
-That. You hear a distinctive sound? You wouldn't have, but I want you to ask your listeners. There was silence, and then there was a distinctive voice. Didn't sound like yours. It sounded something like I heard connect very faintly, and then nothing. But
+That- Did you hear a distinctive sound? You wouldn't have, but I want you to ask your listeners. There was silence, and then there was a distinctive voice. Didn't sound like yours. It sounded something like I heard connect very faintly, and then nothing. But
 
 [02:29:40] Art Bell:  
 You don't have that on tape, do you?

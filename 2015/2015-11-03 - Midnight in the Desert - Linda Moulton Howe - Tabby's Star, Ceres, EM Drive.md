@@ -134,7 +134,13 @@ Yeah, and if dust isn't in the equation yet, that would seem to eliminate two pl
 It is. It's what we've all been waiting for. I know it's what I've been waiting for, Linda. And I, you know, I say a silent little prayer. I think that it is that. But you know, once we know it is that, boy, I'll tell you, there's a lot of other questions and things that are to be considered if they are that far ahead of us, or if they were at, you know, 1,480 years ago, that far ahead of us. What are they doing with their spare time now?
 
 [00:32:55] Linda Moulton Howe:  
-And you just have to pray that advanced intelligence is not looking to take flyswatters to lower life, and that they are advanced both in compassion and otherwise. But that's not a given either. When you look back over the last 12 months, Elon Musk from Tesla, Bill Gates from Microsoft, and Hawking, the physicist in England, all three independently warned that one of the most dangerous things that we might have been doing on Earth was sending out the SETI signals into space without knowing what was on the receiving end. I'm not saying that to be scary. I'm just saying that those three minds in the last 12 months have been warning that maybe there is a possibility that in this big universe, that there might be things out there that might be dangerous.
+And you just have to pray that advanced intelligence is not looking to take flyswatters to lower life,
+
+[00:33:05] Art Bell:  
+Right.
+
+[00:33:05] Linda Moulton Howe:  
+and that they are advanced both in compassion and otherwise. But that's not a given either. When you look back over the last 12 months, Elon Musk from Tesla, Bill Gates from Microsoft, and Hawking, the physicist in England, all three independently warned that one of the most dangerous things that we might have been doing on Earth was sending out the SETI signals into space without knowing what was on the receiving end. I'm not saying that to be scary. I'm just saying that those three minds in the last 12 months have been warning that maybe there is a possibility that in this big universe, that there might be things out there that might be dangerous.
 
 [00:33:55] Art Bell:  
 Well, I know we did send a high-powered signal from Puerto Rico, but it was a very short-duration thing, actually aimed at gaining somebody's attention like this. And I too am a little concerned about who might receive it and what their temperament might be when they do.
@@ -215,7 +221,13 @@ Right, you know, on future shows we should set it up so I'll organize around exc
 Okay, now I want to interject something, and then I want you to comment, Linda. And it is this: we talked about this with my listeners quite extensively, and I think that if they do announce or even confirm that something 1,480 light years out is the real McCoy, and we are dealing with aliens, which could be the eventual result of this story. That the world will go on, everything will be fine. However, what I did was I asked a bunch of people who called in, many of them from the South, from the Bible Belt. Linda, this is a week ago, and here was what I asked them. I said, if aliens are found, and if aliens land, and they come down the ramp, and after learning how to communicate with them, we find that either a, they don't worship a god, or b, that they just you don't have the slightest idea what God is, or even the concept. How would that affect you? And these many people were in the South. I'll grant you, in the Bible Belt, but they said such a revelation to them would shatter their faith.
 
 [00:50:30] Linda Moulton Howe:  
-And I guess my comment is that I can't. I started to say believe, and I don't want to use that overworked word. I'm going to say it this way: that if my relationships, from being a child to where I am now, and all the things where I should have been dead, and something has saved me, and all kinds of things that have given me a really strong sense that I have an ally in what I call the divine field, and it is outside of entropy. It is outside the matter worlds,
+And I guess my comment is that I can't. I started to say believe, and I don't want to use that overworked word.
+
+[00:50:41] Art Bell:  
+Right.
+
+[00:50:41] Linda Moulton Howe:  
+I'm going to say it this way: that if my relationships, from being a child to where I am now, and all the things where I should have been dead, and something has saved me, and all kinds of things that have given me a really strong sense that I have an ally in what I call the divine field, and it is outside of entropy. It is outside the matter worlds,
 
 [00:51:04] Art Bell:  
 Right.

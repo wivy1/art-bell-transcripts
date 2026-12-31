@@ -2783,7 +2783,7 @@ Hello? Is this the police department?
 Yes, it is.
 
 [01:35:18] Unknown Speaker 20 (recording):  
-My name is Charles Brown.
+My name is George Brown.
 
 [01:35:20] Unknown Speaker 19 (recording):  
 What can I do for you?
@@ -3748,7 +3748,7 @@ Just a very bad itch.
 Okay. So we'll be right there, okay?
 
 [01:58:59] Unknown Speaker 33 (recording):  
-Now look, I don't want to spend a lot of money on an ambulance and things like that because it is so- My legs itch me very bad.
+Now look, I don't want to spend a lot of money on an ambulance and things like that because it isn't so- My legs itch me very bad.
 
 [01:59:09] Unknown Speaker 34 (recording):  
 That's fine. You can tell the paramedics when they get there, okay?

@@ -372,7 +372,7 @@ Yes, and you have to figure out some way that the wise men, the Magi, could have
 That is certainly true.
 
 [00:30:12] James W. Deardorff:  
-And that got the wise men as far as Jerusalem, and there they asked around of Herod if he knew where this child was, and Herod didn't know, so he convened the chief priests and scribes, and they figured out that according to the Book of Micah, chapter 5 or something like that, this child should have been- should be born in Bethlehem. So they directed him towards Bethlehem, and about that time the object reappeared after the wise men got started towards Bethlehem, and led them the rest of the way directly to the very birthplace, which, of course, again, no star can do.
+And that got the wise men as far as Jerusalem, and there they asked around of Herod, they knew where this- he knew where this child was, and Herod didn't know, so he convened the chief priests and scribes, and they figured out that according to the Book of Micah, chapter 5 or something like that, this child should have been- should be born in Bethlehem. So they directed him towards Bethlehem, and about that time the object reappeared after the wise men got started towards Bethlehem, and led them the rest of the way directly to the very birthplace, which, of course, again, no star can do.
 
 So it was just a minor alteration that the compiler of Matthew's Gospel did. He changed an unknown object in the sky that had strange powers that nobody could understand then into a more normal object and try to make it look acceptable enough so that he could retain part of the story anyhow, as much as he could.
 
@@ -1762,13 +1762,19 @@ Yes, would Professor Deardorff be kind enough to give to the listening audience 
 Well, all right, we're into too much of a serious question there. What difference is there in the Lord's Prayer, Professor?
 
 [01:58:34] James W. Deardorff:  
-There is a lot of difference. I was looking at this.
+There is a lot of difference. I was looking at this page.
 
-[01:58:39] Art Bell:  
-Okay, we're way out of time, so I'm afraid I'm afraid we'll just have to it'll have to suffice by saying just say
+[01:58:40] Art Bell:  
+Okay, we're way out of time, so-
+
+[01:58:42] James W. Deardorff:  
+Yeah.
+
+[01:58:43] Art Bell:  
+I'm afraid we'll just have to- it'll have to suffice by saying there's a lot of-
 
 [01:58:46] James W. Deardorff:  
-There's a parallel to it, and then the Talmud of Jmmanuel is a prayer to one Spirit.
+Just say there's a parallel to it, and then the Talmud of Jmmanuel is a prayer to one Spirit.
 
 [01:58:50] Art Bell:  
 All right, Professor, we're out of time. I want to thank you for being on the program, and it was a fascinating session, and we will do this again sometime. But we're flat out of time. Gotta go.

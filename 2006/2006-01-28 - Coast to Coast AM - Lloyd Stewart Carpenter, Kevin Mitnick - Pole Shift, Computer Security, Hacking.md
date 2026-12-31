@@ -1097,7 +1097,7 @@ It's true because if there's any fraud on your account,
 Yes,
 
 [01:19:27] Kevin Mitnick:  
-The bank takes the risk. They take the loss as long as you didn't authorize the transaction, you didn't authorize it. You didn't do it yourself or authorize anybody else. And there's fraud, and somebody has hacked your password or used the what is commonly known as phishing to fish your login and password from you. And you find out about the illicit activity within. I think that there's a certain time period by law, maybe 30 days, 60 days, that that the bank will just credit. You know, they'll do an investigation. You'll have to probably sign an authorized document.
+The bank takes the risk. They take the loss as long as you didn't authorize the transaction, you didn't authorize it. You didn't do it yourself or authorize anybody else. And there's fraud, and somebody has hacked your password or used the what is commonly known as phishing to fish your login and password from you. And you find out about the illicit activity within. I think that there's a certain time period by law, maybe 30 days, 60 days, that that the bank will just credit. You know, they'll do an investigation. You'll have to probably sign a notarized document.
 
 [01:20:01] Art Bell:  
 And you're saying this is true, even if you're doing online banking.
@@ -1106,7 +1106,13 @@ And you're saying this is true, even if you're doing online banking.
 I believe so.
 
 [01:20:06] Art Bell:  
-All right, because a good friend of mine, I thought it was hysterically funny at the time. I mean, we were on ham radio, and I was talking to this fellow in Southern California, and a Mexican person had somehow acquired his banking information, and he was doing his online banking, and it was I you know other people's pain is funny, but I mean he was on the air and telling us that this guy had his information or his card or whatever and was traveling south into Mexico, and he could literally go online and look at this guy spending his money, and he was going, "Oh my God, he just spent $300 on so and so, or $600 on so and so. He just bought a case of booze. He's having a blast," and you know, of course, it was great pain for him as this guy traveled south, spending like crazy. In the end, his bank took care of it and made good on it. And you're telling me that's always the case, whether you go to a teller or whether you use online banking. If something like that happens to you, they're going to cover it.
+All right.
+
+[01:20:07] Kevin Mitnick:  
+Because -
+
+[01:20:07] Art Bell:  
+A good friend of mine, I thought it was hysterically funny at the time. I mean, we were on ham radio, and I was talking to this fellow in Southern California, and a Mexican person had somehow acquired his banking information, and he was doing his online banking, and it was I you know other people's pain is funny, but I mean he was on the air and telling us that this guy had his information or his card or whatever and was traveling south into Mexico, and he could literally go online and look at this guy spending his money, and he was going, "Oh my God, he just spent $300 on so and so, or $600 on so and so. He just bought a case of booze. He's having a blast," and you know, of course, it was great pain for him as this guy traveled south, spending like crazy. In the end, his bank took care of it and made good on it. And you're telling me that's always the case, whether you go to a teller or whether you use online banking. If something like that happens to you, they're going to cover it.
 
 [01:21:21] Kevin Mitnick:  
 I believe so. I believe there's certain rules, and I don't know those rules off the top of my head, but I think it's very similar to credit card fraud. Is I think the law is that you could be responsible for up to $50 for fraudulent transactions, but at the end of the day, the bank you know rarely charges their customers any fee if there was fraud, and that's why we have such high interest rates these days, is because the banks are taking the risk in other countries around the world, in Eastern Europe it's a different story. It's the consumer that takes the risk, so it's even that's where it becomes a little bit scary to do online banking.
@@ -1565,13 +1571,13 @@ And you're saying this is pretty common knowledge among those who do this kind o
 Absolutely. I mean, a lot of people that go and buy wireless, yes, the convenience of buying a wireless router go to you know go to Fry's they go buy when they install it. They might think, oh, I have to be secure, so I'm going to turn on you know what wired equivalency privacy or what they call WEP.
 
 [01:50:07] Art Bell:  
-Well, let me tell you, WEP. Right. Let me tell you, a friend of mine in Las Vegas, Kevin, where there's a very high density of hotspots has simply put a Yagi antenna with a rotator on his roof, and believe me when I tell you, Kevin, he doesn't pay for internet ever. He just rotates that beam around and can get just like any number of wireless points as it rotates, and he's just using other people's net
+Well, let me tell you, WEP. Right. Let me tell you, a friend of mine in Las Vegas, Kevin, where there's a very high density of hotspots has simply put a Yagi antenna with a rotator on his roof, and believe me when I tell you, Kevin, he doesn't pay for internet ever. He just rotates that beam around and can get just like any number of wireless points as it rotates, and he's just using other pe- O-P-N, other people's net.
 
 [01:50:40] Kevin Mitnick:  
-Open wireless networks.
+Open wireless networks. Yeah.
 
 [01:50:42] Art Bell:  
-Yeah,
+Right.
 
 [01:50:43] Kevin Mitnick:  
 Yeah,
@@ -1622,13 +1628,19 @@ No, no, a friend of mine.
 Oh, I see.
 
 [01:55:09] Kevin Mitnick:  
-Yeah, and I go, oh, that's interesting. She goes, yeah, you know how you know caller ID spoofing became you know popular where people could sign up for these services. Now there's services that not only allow you to spoof the number, but actually will change your voice to sound like that of the person with the
+Yeah, and I go, oh, that's interesting. She goes, yeah, you know how you know caller ID spoofing became you know popular where people could sign up for these services. Now there's services that not only allow you to spoof the number, but actually will change your voice. Will do voice changing.
 
-[01:55:29] Art Bell:  
-Oh my God!
+[01:55:26] Art Bell:  
+To sound like that of the person with the - oh my God!
 
 [01:55:31] Kevin Mitnick:  
-So you could sound like a man, you could sound like a woman. I mean, it's crazy. I was like going, "Wow, that's kind of interesting."
+So you could sound like a man, you could sound like a woman.
+
+[01:55:34] Art Bell:  
+Well.
+
+[01:55:34] Kevin Mitnick:  
+I mean, it's crazy. I was like going, "Wow, that's kind of interesting."
 
 [01:55:39] Art Bell:  
 Well, you would want to sound, of course, if possible, like the person whose number you were spoofing, right?
@@ -1640,7 +1652,13 @@ Exactly. But I mean, now they're actually building in voice changing capability.
 Kevin, that's really a sick trend. You know it, really sick. I mean, I can see where all of this is going, and it's not anywhere good. I if somebody likes your like, just like you, looks down the road 50 years, and forget 50 years. If you look down the road 10 years, what do you see the world being like, Kevin?
 
 [01:56:23] Kevin Mitnick:  
-With respect to doing these technological magic tricks,
+With respect to -
+
+[01:56:26] Art Bell:  
+The cyber -
+
+[01:56:26] Kevin Mitnick:  
+Doing these technological magic tricks?
 
 [01:56:28] Art Bell:  
 We're turning into a complete technological society.
@@ -1694,10 +1712,22 @@ Hey, the big Kahuna. Good morning, Art. How you doing?
 Just okay.
 
 [01:58:17] Caller 1:  
-Good, Art. Kevin. Hey, here's a answer. What do you think about this? You're a tremendous expert. I long time ago, I was a phone phreaker and a cracker. That's a long, long time ago. When I go on the internet, Art, I just swap in. I have a removable C drive. I just pop out my C drive, pop in another C drive that has all the programs I use. I keep my data on my D drive. If anything does happen, which does happen, I don't have to go through 16 hours, 8 hours the next day. All I do is pop out. You know.
+Good, Art. Kevin. Hey, here's a answer. What do you think about this? You're a tremendous expert. I long time ago, I was a phone phreaker and a cracker. That's a long, long time ago. When I go on the internet, Art, I just swap in. I have a removable C drive. I just pop out my C drive, pop in another C drive that has all the programs I use. I keep my data on my D drive. If anything does happen, which does happen, I don't have to go through 16 hours, 8 hours the next day. All I do is pop out, you know, I -
 
 [01:58:53] Art Bell:  
-Yeah, I got the idea. It's actually pretty interesting. And who cares? Hold on a sec, Kevin. Would it be possible to put in a very, very, very easy switching arrangement to put indeed a sort of a dummy, don't care what you do to this drive, kind of drive in there when you go on the internet? What about it?
+Yeah, I got the idea. It's actually -
+
+[01:58:54] Caller 1:  
+Right, right.
+
+[01:58:55] Art Bell:  
+Pretty, pretty interesting.
+
+[01:58:57] Caller 1:  
+Right, and who cares?
+
+[01:58:58] Art Bell:  
+Hold on a sec, Kevin. Would it be possible to put in a very, very, very easy switching arrangement to put indeed a sort of a dummy, don't care what you do to this drive, kind of drive in there when you go on the internet? What about it?
 
 [01:59:13] Kevin Mitnick:  
 No, I have a better solution. There's a product out there called VMware, and it's where your it's where you have images of other guest operating systems. So what you could do is with your regular computer being the host, you just have a guest operating system. You boot the guest operating system,
@@ -2132,16 +2162,16 @@ Right. Right. Well, by the way, Art, regarding you calling some of the South Afr
 Yes.
 
 [02:18:49] Caller 5 (Rick):  
-I want to send you a phone number. I'll just put it in the subject line of the email. It might be a couple weeks before I'm back on the net, but I'll send you a number to check out.
+I want to send you a phone number. I'll just put it in the subject line of the email. It might be a couple weeks before I'm back on the net, but I'll send you a number to check out. And -
 
-[02:19:00] Art Bell:  
-And yeah. And
+[02:19:02] Art Bell:  
+Yeah.
 
-[02:19:04] Caller 5 (Rick):  
-Kevin, you know.
+[02:19:03] Caller 5 (Rick):  
+And Kevin, you know -
 
 [02:19:05] Kevin Mitnick:  
-By the way, that site, by the way, where you can do that is called `spoofcard.com`. If you're interested,
+Yeah, by the way, that site, by the way, where you can do that is called `spoofcard.com`. If you're interested,
 
 [02:19:10] Art Bell:  
 Had to get that in, huh?
@@ -2180,10 +2210,16 @@ Okay, Kevin. In the '70s and '80s, you know, a lot of the focus was on the trick
 All right, all right, we've got it. All right, so yeah, Kevin, is phone phreaking making a kind of comeback?
 
 [02:20:11] Kevin Mitnick:  
-Well, if you remember the movie WarGames, you know, back in the '80s, used war dialing, right, to find modems.
+Well, if you remember the movie WarGames, you know, back in the '80s -
 
-[02:20:16] Art Bell:  
-Absolutely,
+[02:20:13] Art Bell:  
+Oh yeah. Sure.
+
+[02:20:14] Kevin Mitnick:  
+Used war dialing, right, to find modems.
+
+[02:20:15] Art Bell:  
+Oh yeah. Absolutely.
 
 [02:20:17] Kevin Mitnick:  
 Right. But I would make it analogous to wireless networks. It's like with wireless today. It's like plugging in one of these old 46 MHz cordless telephones, right, where anybody could listen in. So when you plug in that wireless access point, that it's like the base unit to a cordless phone, which anybody can you know become a handset.

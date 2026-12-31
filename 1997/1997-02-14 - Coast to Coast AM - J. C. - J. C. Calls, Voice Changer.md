@@ -479,11 +479,32 @@ He's a man, and I'm a man, and I have these horrible attractions, and get sexual
 [00:12:49] J. C.:  
 Well, what should we do? Should we have a party for you? Your big coming out party on the Art Bell show. I love my preacher. I can't help but look at my preacher and lust for his body.
 
-[00:13:00] Art Bell:  
-Well, obviously, obviously, I think he does. I think he understands.
+[00:13:00] Caller 3:  
+So you agree?
+
+[00:13:01] J. C.:  
+Well, you're obviously-
+
+[00:13:02] Caller 3:  
+So you agree? Do you understand?
+
+[00:13:02] J. C.:  
+You're obviously a s-
+
+[00:13:04] Art Bell:  
+I think he does. I think he-
 
 [00:13:06] Caller 3:  
-J. C., getting in touch with your feminine side, aren't you?
+Understand, J. C.?
+
+[00:13:07] Art Bell:  
+I think-
+
+[00:13:07] Caller 3:  
+Getting in touch with your feminine side, aren't you?
+
+[00:13:09] J. C.:  
+What?
 
 [00:13:10] Art Bell:  
 He said you're getting in touch with your feminine side, J. C.
@@ -561,10 +582,10 @@ What the hell?
 Rainbow Church of Eden?
 
 [00:14:19] Caller 4 (Bishop Adam):  
-Yes, we are.
+Yes, we are dedicated-
 
 [00:14:20] J. C.:  
-That is that. Are you based out of San Francisco? Are you a friend?
+Is that, is that- Are you based out of San Francisco? Are you a friend?
 
 [00:14:22] Caller 4 (Bishop Adam):  
 No, no, no. No, I'm from back east.

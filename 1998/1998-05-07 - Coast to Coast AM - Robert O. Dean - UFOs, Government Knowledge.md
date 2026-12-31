@@ -1919,10 +1919,16 @@ Bob, I wish you were right. I think it could happen. I hope it will. I think it 
 Yeah, and I commend Stephen for that. But he spent a great deal of his own money in that, and see, these politicians keep stargate.
 
 [01:56:04] Art Bell:  
-Bob, these politicians don't have natural body parts. They have to be given these body parts, and they grow them when the public puts on pressure. You know, they get bigger. And
+Bob, these politicians don't have natural body parts. They have to be given these body parts, and they grow them when the public puts on pressure. You know, they get bigger.
 
-[01:56:15] Robert O. Dean:  
-Be careful what you say, there, young man. Yes, the body parts you're referring to are below the belt.
+[01:56:14] Robert O. Dean:  
+Yes. And be careful what you say there, young man.
+
+[01:56:18] Art Bell:  
+Yeah, yeah, yeah.
+
+[01:56:18] Robert O. Dean:  
+Yes, the body parts you're referring to are below the belt.
 
 [01:56:20] Art Bell:  
 Uh huh. We'll be right back.

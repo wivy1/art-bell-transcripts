@@ -1279,10 +1279,10 @@ There are the straightforward scientific ones. The spectral class is one. The bi
 Uh-huh.
 
 [01:10:54] Stanton Friedman:  
-People, when they use the term binary, mean two stars that are revolving around each other, and it's conceivable they actually revolve
+People, when they use the term binary, mean two stars that are revolving around each other, and it's conceivable-
 
 [01:11:01] H. Paul Shuch:  
-Around a common center of mass.
+Or actually revolve around a common center of mass.
 
 [01:11:03] Stanton Friedman:  
 Well, okay, that's true, but still, it's much more difficult to have stationary planetary orbits around that kind of a system than when you've got two separate stars that are close, Zeta One and Zeta Two, are close enough to be useful, but far enough apart to be sort of independent. So it's not too close to your in-laws kind of thing.
@@ -2625,13 +2625,28 @@ Yes.
 Yeah, but he's looking at longer timelines.
 
 [02:42:17] Stanton Friedman:  
-Yeah, but he's not a soothsayer any more than Paul or I. On the other hand, Michio's speculation is just as valid and just as limited as my own.
+Yeah, but he's not a soothsayer any more than Paul or I am.
+
+[02:42:22] H. Paul Shuch:  
+On the other hand, Michio's speculation is just as valid and just as-
+
+[02:42:26] Stanton Friedman:  
+Sure.
+
+[02:42:26] H. Paul Shuch:  
+Limited as my own.
 
 [02:42:27] Stanton Friedman:  
 But that's why it's so important. If aliens are coming here, somebody got through that stage.
 
 [02:42:32] Art Bell:  
-By the way, Stanton Friedman is no Oppenheimer. You you you didn't have anything to do with no. They had nuclear weapons. You didn't. Did you have the opportunity?
+By the way, Stanton Friedman is no Oppenheimer. You didn't have anything to do with-
+
+[02:42:37] Stanton Friedman:  
+No. With those bad nuclear weapons, no.
+
+[02:42:40] Art Bell:  
+You didn't. Did you have the opportunity?
 
 [02:42:43] Stanton Friedman:  
 I suppose I could have looked for that opportunity. I worked on more exciting technology: nuclear rockets, nuclear power plants for space. I never really sought employment in the nuclear weapons business.

@@ -2531,10 +2531,10 @@ Oh yeah, that gives them a lot of fat content. You know,
 Just to give you a another perspective on that same thing, I've got I don't even remember how many cases on file here of black bears digging up murder victims that had been their bodies taken out, buried in a shallow grave, you know the kind of thing like you hear on the news all the time. Black bears digging them up and eating them.
 
 [02:32:20] Caller 15:  
-Well, and another thing, I've you know, after hunting bears and learning about their behavior, I disagree with the analogy that you just lay down and cover up when it comes to a black bear. Grizzly. No, no, no, no, no!
+Well, and another thing, I've you know, after hunting bears and learning about their behavior, I disagree with the analogy that you just lay down and cover up when it comes to a black bear. Grizzly bears-
 
 [02:32:35] Don Zaidle:  
-Yeah, no, you never want to play dead when a black bear attack.
+Oh, no, no, no, no, no! Yeah, no, you never want to play dead in a black bear attack.
 
 [02:32:38] Caller 15:  
 No, because you'll be lunch.

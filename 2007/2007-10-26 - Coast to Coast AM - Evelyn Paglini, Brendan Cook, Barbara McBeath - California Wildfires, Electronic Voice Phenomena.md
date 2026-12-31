@@ -1004,16 +1004,19 @@ That's pretty much all we can say about that.
 Okay. We don't need to identify it beyond that. The first one in the mausoleum, then.
 
 [01:05:55] Brendan Cook:  
-All right. Now this one, you're going to hear me say, all right, let's go see if Barb's upstairs, and of course I'm in the basement of the mausoleum talking to another member, and we thought we heard something upstairs at the time, so we wanted to see if it was Barbara making this noise, and then you're going to hear a kid say, "I can't see."
+All right. Now this one, you're going to hear me say, all right, let's go see if Barb's upstairs, and of course I'm in the basement of the mausoleum
+
+[01:06:03] Art Bell:  
+Right.
+
+[01:06:04] Brendan Cook:  
+Talking to another member, and we thought we heard something upstairs at the time, so we wanted to see if it was Barbara making this noise, and then you're going to hear a kid say, "I can't see."
 
 [01:06:16] Art Bell:  
 Oh, these worry me. Here we go.
 
 [01:06:29] Art Bell:  
-Yeah,
-
-[01:06:33] Art Bell:  
-You know those more than any other. The children really freak me out, and it does sound like that child is saying, "I can't see."
+Yeah. You know, those more than any other, the children really freak me out, and it does sound like that child is saying, "I can't see."
 
 [01:06:41] Brendan Cook:  
 Yeah,
@@ -1159,11 +1162,14 @@ We invite you to speak with us. We would like to know your name and talk with us
 [01:13:09] Art Bell:  
 Wow. Okay. At least they're laughing in this one. How nice that is.
 
-[01:13:25] Barbara McBeath:  
+[01:13:25] Brendan Cook:  
 Yeah.
 
-[01:13:26] Barbara McBeath:  
-Now, there was nobody in the mausoleum at that time.
+[01:13:26] Art Bell:  
+Now, you know-
+
+[01:13:27] Barbara McBeath:  
+There was nobody in the mausoleum at that time.
 
 [01:13:29] Art Bell:  
 All right. Now here's something else. The laughing had the same echoey acoustic sound to it that your voice did.
@@ -1950,6 +1956,9 @@ That's nothing coming from a radio station, that's for sure.
 [01:45:55] Barbara McBeath:  
 No.
 
+[01:45:56] Art Bell:  
+Um.
+
 [01:45:58] Barbara McBeath:  
 And I hear on that one, I believe that it's saying he's dead. I hear he.
 
@@ -2514,13 +2523,7 @@ Okay, all right. Let's begin taking some questions from the audience. You're wel
 Yes, I'm Matt. Do you ever use high impedance coils instead of microphones, or do you use any crystal microphones, or you know, because I work with electronics, I'm a technician.
 
 [02:14:38] Brendan Cook:  
-No, it's definitely been suggested to us.
-
-[02:14:40] Brendan Cook:  
-We haven't used it before, though.
-
-[02:14:42] Brendan Cook:  
-I mean, it's definitely something we'll look into trying.
+No, it's definitely been suggested to us. We haven't used it before, though. I mean, it's definitely something we'll look into trying.
 
 [02:14:44] Barbara McBeath:  
 You know, I mean, we this is equipment that we buy ourselves, and so you know, we fund ourselves. So
@@ -2555,17 +2558,26 @@ Okay. Let's go to Sylvia in Seattle, Washington. You're on the air with GIS. Goo
 [02:15:51] Caller 10 (Sylvia):  
 Hi, I have a question for the ghost investigators. I was wondering if you ever picked up any animal sounds, or ever considered going to a slaughterhouse or pet cemetery.
 
-[02:16:02] Barbara McBeath:  
-Yes,
+[02:16:02] Art Bell:  
+Ooh.
 
-[02:16:04] Barbara McBeath:  
-We have recorded animal sounds,
+[02:16:02] Brendan Cook:  
+Um.
+
+[02:16:03] Barbara McBeath:  
+Yes, we have recorded animal sounds.
 
 [02:16:05] Brendan Cook:  
 And we have been to a pet cemetery actually, but it was just because it was adjacent to an actual cemetery that we were investigating. But we have recorded animal sounds, yes.
 
+[02:16:16] Art Bell:  
+Hmm.
+
+[02:16:17] Caller 10 (Sylvia):  
+Oh, thank-
+
 [02:16:17] Barbara McBeath:  
-Oh, and some of them are on our website.
+And some of them are on our website.
 
 [02:16:20] Art Bell:  
 Okay, there you go. So on the website, that is very interesting. You know, a lot of us conclude that animals have souls, as do humans, and so it would make sense, I guess, if humans go to the other side, so do our pets. How often have you encountered the sounds of animals?

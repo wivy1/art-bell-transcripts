@@ -1078,7 +1078,7 @@ Well, I mean, that's it. Well, it's not that small actually. I mean, 209 to 132 
 Well, shouldn't it be so significant as to cause more immediate research?
 
 [01:53:28] Bryan Sykes:  
-Well, it's very odd, actually. Reading about the genetics of research into homosexuality from a journaling point of view, I mean, there was this these papers that we've mentioned that came out about just over 10 years ago, and there was some another paper that followed up to agree with the first one or corroborate the findings, and then there was a third paper which disagreed. That's actually not uncommon in genetics, and then nothing. So it's been totally dropped from the research agenda, as far as I can see.
+Well, it's very odd, actually. Reading about the genetics of research into homosexuality from a genetic point of view, I mean, there was this these papers that we've mentioned that came out about just over 10 years ago, and there was some another paper that followed up to agree with the first one or corroborate the findings, and then there was a third paper which disagreed. That's actually not uncommon in genetics, and then nothing. So it's been totally dropped from the research agenda, as far as I can see.
 
 [01:54:06] Art Bell:  
 That alone is fascinating. As big of an issue, and it's a giant issue socially. So I'm really quite surprised that it's not being followed up on.
@@ -1144,7 +1144,13 @@ Well, you've actually put your finger on it there, Art. Yeah. Now the question i
 Mm.
 
 [02:00:32] Bryan Sykes:  
-As things stand, of course, as things stand, if males disappear, then women will also disappear as well. The whole species will become extinct. But I proposed in my book, which I finished writing about a year ago, that it wouldn't be long before it was possible to create an embryo and eventually a human by fertilizing an egg, not with a sperm, but with another egg. So this would be where you took an egg from one woman, and you mixed it, you injected essentially the egg from of the chromosomes of an egg from of another woman, and to produce reimplanted that you'd have to use the sort of in vitro fertilization techniques that we now have, implanted that into back into one of the women, and that would produce a girl, and it would be a perfectly normal girl. Now,
+As things stand, of course, as things stand, if males disappear, then women will also disappear as well. The whole species will become extinct. But I proposed in my book, which I finished writing about a year ago, that it wouldn't be long before it was possible to create an embryo and eventually a human by fertilizing an egg, not with a sperm, but with another egg. So this would be where you took an egg from one woman, and you mixed it, you injected essentially the egg from of the chromosomes of an egg from of another woman.
+
+[02:01:21] Art Bell:  
+Right.
+
+[02:01:22] Bryan Sykes:  
+And to produce- reimplanted that you'd have to use the sort of in vitro fertilization techniques that we now have, implanted that into back into one of the women, and that would produce a girl, and it would be a perfectly normal girl. Now,
 
 [02:01:41] Art Bell:  
 With genetic characteristics of both parents,

@@ -664,13 +664,13 @@ Do you know of what sort?
 Well, I can give you one example. There's a guy called Carl Anderson, who there's a chapter, I think it's chapter 7, in 1954. He was with his family and relatives, who they witnessed the landing of a disc-shaped craft on two occasions in the Mojave Desert. And several of the witnesses signed sworn affidavits testifying to these events, and I've reproduced one of those. And a few years later, Carl Anderson claimed to have been taken up in a craft and given instructions relating to alien propulsion technology, which he was asked to pass on to some distinguished scientists. For example, Professor Hermann Oberth, who I met in person, by the way, I went to his home, and Dr. Wernher von Braun, thus began a transfer of alien technology to our Earth scientists. So that has been going on for a very long time, and we have the technology. And many, as I say, many U.S. Air Force pilots have been flying these things since the 1950s. These craft have been given us. Now, you might ask, why on earth would they give us such advanced technology? The reason is simple: Earth is absolutely of prime importance in this neck of the woods. Obviously, not in the galaxy. It's certainly not unique in the galaxy, but in this neck of the woods, it's unique, and others have vested interests in
 
 [01:18:46] Art Bell:  
-Can you tell me why
+Can you tell me why-
 
-[01:18:48] Timothy Good:  
-Of this planet?
+[01:18:47] Timothy Good:  
+Preservation of this planet.
 
 [01:18:49] Art Bell:  
-Can yes, can you tell me why we are that important?
+Yes, can you tell me why we are that important?
 
 [01:18:53] Timothy Good:  
 Because they say it's unique in this neck of the woods, and they have a vested interest in it. And furthermore, there is a serious threat from other races to this planet. There is a conflict situation which has been going on maybe for thousands of years. I don't know, but some aliens have been based here for millennia, in my opinion. And they say that there is a threat to Earth, and that it is the greatest threat is posed by some races who want to take over. And I've gone into a lot of detail about that. We're talking about the guys who the critters, mostly I'm told, who are involved in the so-called abductions. And the purpose of the abductions is to create a hybridized race which will be more suitable to adapt to planet Earth. So there is a takeover bid, or was. I do not know what the situation is like now, but that is what I have learned. And it seems you know these things are likely. After all, we you know we plan to go to Mars. I said plan. You know we're already there, as the U.S. Air Force Space Command is alleged to be there. So
@@ -1423,10 +1423,10 @@ Indeed. Where are you, by the way?
 Canada.
 
 [02:16:37] Art Bell:  
-I got that, but I mean, where in Canada?
+Uh-huh. I got that, but I mean, where in Canada?
 
 [02:16:40] Caller 15 (Craig):  
-Edmonton, Edmonton,
+Edmonton, Edmonton in Canada.
 
 [02:16:41] Art Bell:  
 Edmonton. All right, and you've got an obvious English accent, so.
@@ -1801,13 +1801,19 @@ Oh, you actually, you did get caught.
 Yeah, yeah.
 
 [02:32:59] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:32:59] Caller 20 (Duncan):  
-Luckily for the people,
+Luckily for the people-
 
 [02:33:00] Art Bell:  
-That's fairly evil. Yeah, that's fairly evil. You win so far.
+That's fairly evil.
+
+[02:33:01] Caller 20 (Duncan):  
+That live there.
+
+[02:33:02] Art Bell:  
+Yep, that's fairly evil. You win so far.
 
 [02:33:05] Caller 20 (Duncan):  
 Well, I feel bad about it now.
@@ -2410,7 +2416,13 @@ Okay. If you ever get a chance, take a listen to it. Pretty good. It's an intere
 Right.
 
 [03:04:10] Caller 31 (Nate):  
-Well, one evening I woke up and he was driving across Wyoming on Interstate 80, and there was hardly any traffic out there. So I noticed my radio was on, and I turned on my handheld, and you know, break one nine for radio check, and he answered it, and we talked for about half an hour, 45 minutes, and he realized the signal hadn't changed. Well, truck drivers, you know, you're out of two, three mile range, the signal weakens. So anyway, he asks me where I was at, and I says, "Well, I'm right next to you." And he kind of he's like, "No, really? Seriously? Where are you at?" And I says, "No, I'm serious, right next to you." Which I wasn't really lying, technically behind him. I said, "Turn on your headlight, you know, overhead light." And he turns it on. He says, "Well, you're wearing a hat. You got a pack of cigarettes on that, and you're wearing a, you know, yellow shirt." And he reaches up and turns off the light. And I says, "Well, let me kind of explain." He says, "Back in 1976, I was driving down this road. It was a horrible snowstorm. At mile marker, I think it was 377, just outside of Laramie." I had, hang on. I had told him that there was a school bus of kids that were that had spun out on the interstate, and I accidentally hit them and killed them, including myself. And you know, the higher power basically told me I'm cursed to the roads until I save all the souls that I've taken. And he asked me what my handle was, and I was sitting there trying to think of a really good handle. And I knew the question was coming up because I set him up for the question. Anyway,
+Well, one evening I woke up and he was driving across Wyoming on Interstate 80, and there was hardly any traffic out there. So I noticed my radio was on, and I turned on my handheld, and you know, break one nine for radio check, and he answered it, and we talked for about half an hour, 45 minutes, and he realized the signal hadn't changed. Well, truck drivers, you know, you're out of two, three mile range, the signal weakens. So anyway, he asks me where I was at, and I says, "Well, I'm right next to you." And he kind of he's like, "No, really? Seriously? Where are you at?" And I says, "No, I'm serious, right next to you." Which I wasn't really lying, technically behind him. I said, "Turn on your headlight, you know, overhead light." And he turns it on. He says, "Well, you're wearing a hat. You got a pack of cigarettes on that, and you're wearing a, you know, yellow shirt." And he reaches up and turns off the light. And I says, "Well, let me kind of explain." He says, "Back in 1976, I was driving down this road. It was a horrible snowstorm. At mile marker, I think it was 377, just outside of Laramie." I had, hang on. I had told him that there was a school bus of kids that were that had spun out on the interstate, and I accidentally hit them and killed them, including myself. And you know, the higher power basically told me I'm cursed to the roads until I save all the souls that I've taken.
+
+[03:05:37] Art Bell:  
+Wow.
+
+[03:05:37] Caller 31 (Nate):  
+And he asked me what my handle was, and I was sitting there trying to think of a really good handle. And I knew the question was coming up because I set him up for the question. Anyway,
 
 [03:05:47] Art Bell:  
 Yeah,

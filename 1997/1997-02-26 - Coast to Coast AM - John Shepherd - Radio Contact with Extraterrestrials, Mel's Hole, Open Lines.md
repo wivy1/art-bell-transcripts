@@ -3127,10 +3127,16 @@ Right. Are you going to put it in your newsletter?
 Let me... that's a good idea.
 
 [03:21:21] Caller 38:  
-I think that's a good idea.
+I think so.
 
-[03:21:22] Art Bell:  
-Let me see what I can do. All right. Kind of mine. All right. Thank you. Maybe we can get permission from the Washington Post to reprint it in the newsletter. That really is a good idea. Are you listening out there, network? A wild card line, you're on the air. Hi.
+[03:21:21] Art Bell:  
+That's a good idea. Let me see what I can do. All right?
+
+[03:21:24] Caller 38:  
+Dynamite.
+
+[03:21:24] Art Bell:  
+All right. Thank you. Maybe we can get permission from the Washington Post to reprint it in the newsletter. That really is a good idea. Are you listening out there, network? A wild card line, you're on the air. Hi.
 
 [03:21:37] Caller 39:  
 KQMS, Redding, California.

@@ -2578,10 +2578,22 @@ And it's really refined, and the diameter is fascinating. I looked at everything
 Oh, there's no question. Well, you're looking at the coma, the outgassing, and
 
 [03:19:04] Caller 29:  
-Well, no, no, sir, and I can excuse me.
+Well, no, sir.
+
+[03:19:05] Art Bell:  
+My un-
+
+[03:19:05] Caller 29:  
+No, sir.
+
+[03:19:06] Art Bell:  
+And-
+
+[03:19:06] Caller 29:  
+I can see the outgassing.
 
 [03:19:07] Art Bell:  
-Hold it, hold it. That is the outgassing that you're seeing. The what's called the coma, and it's about 1 million miles, or maybe even 2 million miles in diameter. That's big, and that's what you're seeing.
+Excuse me. Hold it, hold it, hold it. That is the outgassing that you're seeing. The what's called the coma, and it's about 1 million miles, or maybe even 2 million miles in diameter. That's big, and that's what you're seeing.
 
 [03:19:23] Caller 29:  
 Now, what are you using? Are you using a telescope or binoculars?

@@ -717,13 +717,19 @@ Exactly.
 So once again, that's a reason for the necessity of regulation. Because yes, you could go back and you could say that. Well, I don't like this universe that I'm in, and I'm going to go into another universe, and I'm going to manipulate their universe so that it's more to my desire. And yes, that's that would be frightening, and that would be something that would have to be considered.
 
 [01:43:12] Art Bell:  
-All right. That said, let's for a second imagine that you've done the initial testing and you find that everything you think is true is true, and you finally end up building the machine. And I'm not sure how you're going to answer this, but I'm wondering, even given the possibility that you would screw up somebody else's universe, there would be that point you would come to where you would either push the button or not. And you know, science. I've wondered this about so many areas of science, Professor. It seems as though ethical dilemmas or not. Well, go back to when, for example, the atomic bomb was first, when we lit off the first one. There was a substantial portion of the world that you walk in, the physics world, that thought there might be a chain reaction and we might actually burn up our atmosphere. It might chain reaction and destroy the world.
+All right. That said, let's for a second imagine that you've done the initial testing and you find that everything you think is true is true, and you finally end up building the machine. And I don't- I'm not sure how you're going to answer this, but I'm wondering, even given the possibility that you would screw up somebody else's universe, there would be that point you would come to where you would either push the button or not. And you know, science. I've wondered this about so many areas of science, Professor. It seems as though ethical dilemmas or not. Well, go back to when, for example, the atomic bomb was first, when we lit off the first one. There was a substantial portion of the world that you walk in, the physics world, that thought there might be a chain reaction and we might actually burn up our atmosphere. It might chain reaction and destroy the world.
 
 [01:44:12] Ronald Mallett:  
-That's right. There was that consideration. In fact,
+That's right. There was that consideration.
+
+[01:44:13] Art Bell:  
+Quite.
+
+[01:44:13] Ronald Mallett:  
+In fact, some of the serious-
 
 [01:44:14] Art Bell:  
-There was, we pushed the button,
+There was, but we pushed the button.
 
 [01:44:16] Ronald Mallett:  
 Right? And I think that it's part of our human nature that we have to know. We have to know. I mean, even if you think of it in terms of the Wright brothers, the plane could have crashed; they could have been killed. You know, I mean, the thing is that we have to know. And
@@ -960,16 +966,28 @@ Well, now you bring up a good point because the let me explain you know to the a
 Okay, caller?
 
 [02:15:26] Caller 11 (Alan):  
-Yes, sir. One more question. I'll take the answer off the air. If you pumped enough energy into like your time machine, can you make it into like a black hole generator?
+Yes, sir. One more question. I'll take the answer off the air. If you pumped enough energy into like your time machine,
+
+[02:15:31] Ronald Mallett:  
+Mm-hmm.
+
+[02:15:32] Caller 11 (Alan):  
+Can you make it into like a black hole generator?
 
 [02:15:35] Ronald Mallett:  
-Well,
+Well, the thing-
 
 [02:15:35] Caller 11 (Alan):  
-Take it off the air. Thank you.
+I'll take it off the air. Thank you.
 
 [02:15:36] Ronald Mallett:  
-Yeah, you're right that if you put too much energy in too small a region, then it's a possibility that you would be creating a black hole. Here, you would actually have to regulate that, and you would you. And according to the equations, in any case, you should be able to control the amount of energy so that you wouldn't create a black hole. But any time you have a concentrated amount of energy in any particular region of space, there's always that possibility. And in fact, that's the sort of thing that was briefly mentioned about CERN's experiment.
+Yeah.
+
+[02:15:37] Art Bell:  
+Okay.
+
+[02:15:37] Ronald Mallett:  
+You're right that if you put too much energy in too small a region, then it's a possibility that you would be creating a black hole. Here, you would actually have to regulate that, and you would you. And according to the equations, in any case, you should be able to control the amount of energy so that you wouldn't create a black hole. But any time you have a concentrated amount of energy in any particular region of space, there's always that possibility. And in fact, that's the sort of thing that was briefly mentioned about CERN's experiment.
 
 [02:16:10] Art Bell:  
 It's kind of like a collider, in a sense, isn't it?
@@ -1071,13 +1089,34 @@ Okay.
 Yeah, that's a wow. Go ahead.
 
 [02:24:44] Caller 14 (Joan):  
-Yeah. Now my question is: Everybody has been saying that time has been just go whizzing by lately. The one year has been going, and there's another year. We just had Christmas. Now it's here again. And do you think that time could have been manipulated, or can be manipulated, the atomic clocks to make time go faster?
+Yeah. Now my question is: Everybody has been saying that time has been just go whizzing by lately. The one year has been going, and there's another year. We just had Christmas. Now it's here again.
 
-[02:25:12] Art Bell:  
-Well, I'll let you answer, Professor. But I have my own answer for that.
+[02:25:01] Art Bell:  
+Mm-hmm.
+
+[02:25:01] Caller 14 (Joan):  
+And do you think that time could have been manipulated, or can be manipulated, the atomic clocks to make time go faster?
+
+[02:25:12] Ronald Mallett:  
+Well, the thing is-
+
+[02:25:13] Art Bell:  
+I'll let you answer, Professor.
+
+[02:25:15] Ronald Mallett:  
+Right.
+
+[02:25:15] Art Bell:  
+But I have my own answer for that.
 
 [02:25:17] Ronald Mallett:  
-Right. The thing is that what you're talking about is psychological time, and I mean, it's known that you know our just the pace of our life. I mean, you remember when, and all of us have had this effect. When you were a child, a day seems, you know, like forever, and as an adult, you know, it seems like a minute. I mean, the thing is that it's the amount of activity. It's also physiological. I mean, when I say psychological, it's also physiological. But you know, it has to do with what is going on in the amount of what's happening to us in our life. That psychological time is not the same thing as the time of physics that I'm talking about, which is a which is not a time that is affected by you know our psychological behavior. It's a time that governs us, and it's something that passes for all of us, independent of our psychological feelings. Okay.
+Right. The thing is that what you're talking about is psychological time, and-
+
+[02:25:22] Art Bell:  
+Yes.
+
+[02:25:23] Ronald Mallett:  
+I mean, it's known that you know our just the pace of our life. I mean, you remember when, and all of us have had this effect. When you were a child, a day seems, you know, like forever, and as an adult, you know, it seems like a minute. I mean, the thing is that it's the amount of activity. It's also physiological. I mean, when I say psychological, it's also physiological. But you know, it has to do with what is going on in the amount of what's happening to us in our life. That psychological time is not the same thing as the time of physics that I'm talking about, which is a which is not a time that is affected by you know our psychological behavior. It's a time that governs us, and it's something that passes for all of us, independent of our psychological feelings. Okay.
 
 [02:26:13] Art Bell:  
 Well, the way I always heard it explained, Professor, that I really liked is you know when you're three years old, one year represents a third of your life. Now you're 61, I'm 60, so obviously it represents you know a day is just for us. But as you mentioned, when you're three years old, a day is just simply forever. So I think that answers why we all feel like time is speeding up as we get older, and in fact, in a good sense, it is. Let's go to Charles. I think in Marietta, Georgia. You're on the air.

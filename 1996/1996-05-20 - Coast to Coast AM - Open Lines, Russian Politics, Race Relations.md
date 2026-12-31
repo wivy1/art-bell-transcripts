@@ -54,8 +54,8 @@ Yeah, tonight.
 [00:26:57] Art Bell:  
 Was a Midnight Express.
 
-[00:27:06] Caller 1 (Kevin):  
-Okay. Also, did you see last week the Doctor Who movie?
+[00:27:04] Caller 1 (Kevin):  
+Okey-doke. Also, did you see last week the Doctor Who movie?
 
 [00:27:11] Art Bell:  
 No.
@@ -151,13 +151,13 @@ And I'm sort of glad that we can now extend full citizenship to all law-abiding 
 Well, I wonder about that.
 
 [00:29:14] Caller 2 (Buzz the Radio Spy):  
-Well, there is a gay activist who has a weekly talk show here,
+Well, there is a gay activist who has a weekly talk show here.
 
 [00:29:20] Art Bell:  
-And
+Mm-hmm.
 
 [00:29:21] Caller 2 (Buzz the Radio Spy):  
-That's his view from the gay community, and from the gay acquaintances that a gay and lesbian acquaintances that I have, that's that seems to be what they want from the more moderate end. Just give us our rights, leave us alone, quit picking on us, and we'll leave you alone.
+And that's his view from the gay community, and from the gay acquaintances that a gay and lesbian acquaintances that I have, that's that seems to be what they want from the more moderate end. Just give us our rights, leave us alone, quit picking on us, and we'll leave you alone.
 
 [00:29:40] Art Bell:  
 Well, I've always been more or less a buzz and advocate of that anyway. You know, as long as people leave me alone, I'm inclined to leave them alone.
@@ -1081,10 +1081,10 @@ Hi, Art. Jerry, Los Angeles.
 Hi, Jerry.
 
 [01:12:50] Caller 18 (Jerry):  
-Art, did you hear that in the European Union is requiring for buying and selling a mark that you have to have? Mark of the beast,
+Art, did you hear that in the European Union is requiring for buying and selling a mark that you have to have?
 
 [01:13:06] Art Bell:  
-Right?
+Mark of the beast, right?
 
 [01:13:07] Caller 18 (Jerry):  
 That's what I. That's what I think it is.
@@ -1735,7 +1735,16 @@ Not everyone can be superior.
 All right, we have now in America, I believe, about 14% of black population, somewhere between 10 and 14%, I believe. What would you say should be done with these black people?
 
 [01:34:48] Caller 23 (Douglas):  
-Well, now there's the there's the there's the rub. Ah, there is the problem that requires a solution that I can't Come up with off the tip of my tongue.
+Well, now there's the there's the there's the rub. Ah.
+
+[01:34:56] Art Bell:  
+Yes.
+
+[01:34:56] Caller 23 (Douglas):  
+There is a problem that requires a solution that I can't come up with off the tip of my tongue.
+
+[01:35:02] Art Bell:  
+You can't.
 
 [01:35:02] Caller 23 (Douglas):  
 Given some time, if you ask me, and to come back tomorrow night with a solution for that, I can give you A Solution.
@@ -2173,16 +2182,10 @@ That was wrong.
 Yeah, that was really Wrong. The freedom.
 
 [01:55:47] Caller 28 (Dale):  
-My grandfathers and my great-grandfathers came over here and busted their rear to create all this, just so that they can let it lax, so everybody else can help take it over. No,
-
-[01:55:58] Caller 29 (Shirley):  
-I don't think
-
-[01:55:59] Caller 28 (Dale):  
-So.
+My grandfathers and my great-grandfathers came over here and busted their rear to create all this, just so that they can let it lax, so everybody else can help take it over? No, I don't think so.
 
 [01:55:59] Caller 29 (Shirley):  
-That mine came over for freedom. Mine stayed in Holland for a while and learned some mighty truths from Holland. We didn't learn everything from the English, and came over here and busted their butts, as you say, to make freedom to believe in our constitution, to believe that men are created equal, and you don't believe that people are created equal, then
+Oh, that's wh- That mine came over for freedom. Mine stayed in Holland for a while and learned some mighty truths from Holland. We didn't learn everything from the English, and came over here and busted their butts, as you say, to make freedom to believe in our constitution, to believe that men are created equal, and you don't believe that people are created equal, then
 
 [01:56:23] Caller 28 (Dale):  
 That's right.
@@ -2808,13 +2811,19 @@ Well, I'm discouraged. That's for sure. I'm Claude from Aberdeen, Washington.
 Yes, sir.
 
 [02:24:37] Caller 38 (Claude):  
-Well, I got a lot of Indian blood in me, and the guy you had on earlier, I think his name was Jeff,
+Well, I got a lot of Indian blood in me, and the guy you had on earlier, I think his name was Jeff.
 
 [02:24:48] Art Bell:  
-And
+Mm-hmm.
 
-[02:24:51] Caller 38 (Claude):  
-He had mentioned the name of Yahweh. Well, I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew.
+[02:24:48] Caller 38 (Claude):  
+And he had mentioned the name of Yahweh.
+
+[02:24:53] Art Bell:  
+Mm-hmm.
+
+[02:24:54] Caller 38 (Claude):  
+Well, I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew.
 
 [02:26:04] Art Bell:  
 All right, sir. Thank you. Yeah. Well, I suppose when it all comes down, it'll, it'll all run red in the same puddle. I wonder if that'll mean anything to anybody. East of the Rockies, you're on the air. Hello.

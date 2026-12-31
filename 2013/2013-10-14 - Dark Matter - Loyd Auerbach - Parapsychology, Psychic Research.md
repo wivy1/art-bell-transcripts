@@ -1156,7 +1156,7 @@ Huh?
 They, it's not like you're suddenly. First of all, you're not smarter because you're dead. That's really important for people to know. You know, the deceased don't necessarily have any better smarts than us. They have to at least keep learning, at the very least. But if you in the movie Ghost, I think it's a really good example. In the movie Ghost, the character of Sam is actually trying to move things, and he ends up in the subway, New York subway. And Patrick Swayze's character is walking there, is going through the subway, and he sees this ghost running through the subway, knocking newspapers out of people's hands. And he asks the ghost how to do it. You know, how do you do that? And the ghost says, "Well, first, you got to know that you don't have hands. You don't have a body. You have to think. This has to be done with your mind, with your thought, because what you think is your body is only your mind."
 
 [01:32:27] Art Bell:  
-You're here,
+Hear, hear.
 
 [01:32:28] Loyd Auerbach:  
 And so it truly is mind over matter. And that's something that's got to get through the you know the minds of the ghosts to begin with. We have had cases where there was significant object movement and very deliberate too. I had a case. It's not that active these days. A place called the Banta Inn out in Tracy, California, where when I got involved in the mid '80s, it was still very active. The bartender owner had died in the late '60s, and he was apparently hanging around as a ghost. People had seen him, and he was fairly active on a physical level in terms of moving things, and he moved things for us for TV cameras, which was kind of fun. He liked to play with the customers quite a bit, which was also a lot of fun. In fact, the first time I was there, I was shooting an interview with Hard Copy. If you remember that old TV show,
@@ -1333,13 +1333,19 @@ You know, most of the mediums and most of the communications that people have te
 I mean, are we talking about well-groomed gated communities here, or what?
 
 [01:51:31] Loyd Auerbach:  
-Not. I've never heard well. No, I've never heard gated communities. But you know, the idea that people can kind of affect things in their immediate world is very much part of this, and that people who perhaps we would consider evil in this life have to face up to their sins over there. But that they do that, you know, not through punishment, but basically being confronted with their own sins. I think it's kind of like defending... the movie, *Defending Your Life*, in that way.
+Not. I've never heard well. No, I've never heard gated communities. But you know, the idea that people can kind of affect things in their immediate world is very much part of this, and that people who perhaps we would consider evil in this life have to face up to their sins over there. But that they do that, you know, not through punishment, but basically being confronted with their own sins. I think it's kind of like defending... the movie, *Defending Your Life*.
 
 [01:51:58] Art Bell:  
-Sure,
+Sure.
 
 [01:51:59] Loyd Auerbach:  
-In that way. And first, very.
+In that way.
+
+[01:52:01] Art Bell:  
+Huh.
+
+[01:52:02] Loyd Auerbach:  
+And first, very-
 
 [01:52:03] Art Bell:  
 And here's another one for you. I'm sorry to be barraging you with all this stuff, but it's a question that I've discussed with some of the women who have been in my life. You know, if you live long enough, you will have loved any number of times. One of the things that I guess is a central tenet in the other side, or thinking about the other side, is that you get to be with the ones you love, right?
@@ -1807,16 +1813,16 @@ Yeah.
 Yes. Hello.
 
 [02:34:24] Caller 3:  
-Ladies and gurus, Art?
-
-[02:34:25] Art Bell:  
-Yeah.
-
-[02:34:26] Caller 3:  
-Are you there?
+Many kudos, Art. Yeah, are you there?
 
 [02:34:26] Art Bell:  
-Yes, I'm here. You're a little weak, but go ahead.
+Yes, I'm here.
+
+[02:34:28] Caller 3:  
+Okay.
+
+[02:34:28] Art Bell:  
+You're a little weak, but go ahead.
 
 [02:34:31] Caller 3:  
 Okay, many Roswells, Art. My wife passed away in '05, and I had three psychic feelings that went through me shortly after her death. And the thing that I was, well, I wanted to ask question was how can I build my psychic abilities up more? Because I've always sort of been a little bit psychic, and after she died, I was sitting at the computer and I verbally talked to her, wondering where a book was. And then an hour or so later, I got up from the computer and I walked down the hall, and I suddenly stopped, reached on the shelf, and got the book. And it was like she guided me right there to that book, and then. A week or so later, I was looking for some insurance papers, and I heard it in my head that she said, "You know, I was a good bookkeeper. Go in there, sit down at the desk, and look in the front of the filing cabinet, right in the front corner, and you'll find the insurance paper." And I'm sitting there going, "I don't believe this." And I got up, walked in there, and found it.
@@ -1993,6 +1999,12 @@ Bob? Bob in Canada or Indiana?
 Indiana, bogey.
 
 [02:46:10] Art Bell:  
+In-
+
+[02:46:10] Caller 6:  
+Indiana.
+
+[02:46:10] Art Bell:  
 I'm sorry, I read the line above.
 
 [02:46:13] Caller 6:  
@@ -2095,13 +2107,34 @@ This is study of what's natural. This is study of what's in front of us every da
 You hit a nail on the head. We've been trying to figure out a new name for the field of parapsychology for a very long time. We can't come up with anything that without having to explain people what we used to be. And I think it's a problem of you know if we had Madison Avenue advertisers behind us to create a campaign so we could say it's no longer the paranormal. Everything's now normal. We'd be cool. We'd be fine. Years ago, I worked on a game show called Telepathy, which made it as far as being bought by the Game Show Network, and then they changed regimes, and the new guy said, "No, don't want to do that." But it was set up in such a way that there was actually a couple of psychic tasks, a couple of experiments, or real ESP things that they could people could do, and people were doing it in our run-throughs. They were doing really well, and my feeling was that as soon as you make it a daily game show, it's normal.
 
 [02:52:48] Caller 7 (Kevin):  
-Yeah, yeah, good point. Kind of like government shutdowns and budget crises.
+Yeah, yeah, good point.
+
+[02:52:50] Loyd Auerbach:  
+Um, so-
+
+[02:52:50] Caller 7 (Kevin):  
+Kind of like government shutdowns and budget crises.
 
 [02:52:53] Loyd Auerbach:  
 Right, right.
 
+[02:52:53] Art Bell:  
+Mm.
+
 [02:52:55] Caller 7 (Kevin):  
-I'm sorry, right. I hit him in the sore spot. Second question: Has there ever been any thought of a group of folks amassing whatever it would take-several hundred million dollars or whatever-to start a college or a accredited university that would honor this field of study?
+I'm sorry.
+
+[02:52:55] Loyd Auerbach:  
+Right.
+
+[02:52:56] Caller 7 (Kevin):  
+I hit him in the sore spot.
+
+[02:52:57] Art Bell:  
+It's all right.
+
+[02:52:59] Caller 7 (Kevin):  
+Second question: Has there ever been any thought of a group of folks amassing whatever it would take-several hundred million dollars or whatever-to start a college or a accredited university that would honor this field of study?
 
 [02:53:14] Art Bell:  
 Good question.
@@ -2209,7 +2242,13 @@ But there's nothing we can do with that. We can't really research that. You know
 Here, Robin in Florida, you're on the air.
 
 [03:03:59] Caller 9 (Robin):  
-Art, and Roswells.
+Art?
+
+[03:04:00] Art Bell:  
+Yes.
+
+[03:04:00] Caller 9 (Robin):  
+Infinite Roswells.
 
 [03:04:02] Art Bell:  
 Thank you.
@@ -2484,8 +2523,8 @@ And if you don't deal with it, it can destroy you.
 [03:26:44] Loyd Auerbach:  
 Yeah, yeah, absolutely. That's a really important point. Thank you.
 
-[03:26:50] Art Bell:  
-John, thank you very much. We're running woefully short on time here. Let's stay here in Nevada, Marion. You're on the air very quickly with Professor Auerbach.
+[03:26:49] Art Bell:  
+Okay. Yeah, thank you very much. We're running woefully short on time here. Let's stay here in Nevada, Marion. You're on the air very quickly with Professor Auerbach.
 
 [03:26:59] Caller 15 (Marion):  
 Okay. Hi. Very nice to speak with you.

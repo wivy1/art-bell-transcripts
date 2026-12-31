@@ -110,10 +110,10 @@ Hi. Good evening, Art. Richard here from over the hill in Las Vegas, KDWN.
 Yes, sir.
 
 [00:31:49] Caller 3 (Richard):  
-I have to. I love listening to that. I could just picture the stewardess showing rubber mockups of the gun of each gun.
+I- That's a gr- I loved listening to that. I could just picture the stewardess showing rubber mockups of the gun, of each gun.
 
-[00:32:00] Art Bell:  
-That's right. Just like they demonstrate the flotation devices and point out where the doors are, they hold up a big rubber gun as the pilot described it. That's very good, sir.
+[00:31:59] Art Bell:  
+Yeah, yeah. That's right. Just like they demonstrate the flotation devices and point out where the doors are, they hold up a big rubber gun as the pilot described it. That's very good, sir.
 
 [00:32:09] Caller 3 (Richard):  
 Exactly. I have a couple questions from last night. My trusty VersaCorder was not on, and while Bonnie was on.
@@ -1523,7 +1523,13 @@ Very good.
 I'm in Indiana. This is Chuck. I'm listening to you on XM. And, Art, one thing for you, George and Barbara did a great job. It's great to have the master back.
 
 [02:22:50] Art Bell:  
-Thank you. What's up, sir? Would you have a question?
+Thank you. What's up,
+
+[02:22:52] Caller 10 (Chuck):  
+And-
+
+[02:22:52] Art Bell:  
+Sir? Would you have a question?
 
 [02:22:54] Caller 10 (Chuck):  
 Yes. On this license for the car, is this going to be something akin to maybe a multi engine aircraft, or is it going to be something that's much simpler, something more attainable for the average person?

@@ -554,10 +554,22 @@ So we do know that an invitation needs to take place in order for that demon to 
 But apparently, it doesn't have to be by the innocent who becomes possessed.
 
 [00:55:18] Ralph Sarchie:  
-No, it does not. It could be invited by somebody else, which is very much the case of a person who buys a home, and there and the family that lived in that home prior to that, might have been practicing Satanists, and they've- they were doing rituals, and they invited a demonic spirit in. They could have been playing with tarot cards. They could have been playing with Ouija boards. You know, there could have been other things: drug use, sexual abuse, domestic violence. All of these things can be draws for the demonic. Is every single the you know is a demonic going to come on the scene every single time these things you know are done? No, it's not the case. But there are certain instances where it will happen.
+No, it does not. It could be invited by somebody else.
+
+[00:55:21] Art Bell:  
+Uh-huh.
+
+[00:55:22] Ralph Sarchie:  
+Which is very much the case of a person who buys a home, and there and the family that lived in that home prior to that, might have been practicing Satanists, and they've- they were doing rituals, and they invited a demonic spirit in. They could have been playing with tarot cards. They could have been playing with Ouija boards. You know, there could have been other things: drug use, sexual abuse, domestic violence. All of these things can be draws for the demonic. Is every single the you know is a demonic going to come on the scene every single time these things you know are done? No, it's not the case. But there are certain instances where it will happen. And-
 
 [00:56:07] Art Bell:  
-Let's take the case of a Ouija board. I they really scare me. I had a very bad experience that I never ever am going to discuss. But you know, it's just a hunk of cardboard and a little wood thing you move around, and it really is nothing. So here we come back to this word intent. If it is the intent of the person to speak to a spirit, to speak to a dead person, or to speak to actually, frankly, they don't most times have even a clue who they're going to speak to or who they are speaking to when they use it. So it's the intent of the person using it, of course, right? They could just as easily, I suppose, sit in a chair and simply wish to speak or to have somebody who has passed on come to them and have a discourse.
+Let's take the case of a Ouija board.
+
+[00:56:11] Ralph Sarchie:  
+Mm-hmm.
+
+[00:56:11] Art Bell:  
+I- they really scare me. I had a very bad experience that I never ever am going to discuss. But you know, it's just a hunk of cardboard and a little wood thing you move around, and it really is nothing. So here we come back to this word intent. If it is the intent of the person to speak to a spirit, to speak to a dead person, or to speak to actually, frankly, they don't most times have even a clue who they're going to speak to or who they are speaking to when they use it. So it's the intent of the person using it, of course, right? They could just as easily, I suppose, sit in a chair and simply wish to speak or to have somebody who has passed on come to them and have a discourse.
 
 [00:57:09] Ralph Sarchie:  
 That's as simple as it can get. You do the same. You know, we do the same thing when we pray. We sit and we pray and we make a connection
@@ -1193,13 +1205,25 @@ Well, you know, I don't have one particular story. It's been a culmination of al
 Okay, so pretty scary stuff.
 
 [01:46:58] Ralph Sarchie:  
-That was it. Yeah, that was it.
+I would have to say that that was it.
+
+[01:46:59] Art Bell:  
+Yeah.
+
+[01:46:59] Ralph Sarchie:  
+Yeah, that was it.
 
 [01:47:00] Art Bell:  
 All right, so Sumaneth, I'm sorry having trouble pronouncing that on Skype. You're on the air.
 
 [01:47:06] Caller 9 (Sumaneth):  
-Thank you very much. I love your show, Art. Thank you. I just wanted to tell you the story from last year that I had. I was listening to Malachi Martin talk about his experience with exorcism, and it was about four a.m. I went outside to have a cigarette in my backyard, and in the lemon tree in my backyard, I saw a shadow. And I remember his advice; he had said to not show any fear. So I turned my back and was smoking my cigarette, and I ashed my cigarette, and it sent me this message in my mind. It said, "I could have whatever I wanted if I gave it my soul." And so I immediately said no. And his advice, just moments before I had this experience, was fresh in my mind. It was basically to give it a command and not answer the demon's command. And so, essentially, I just said, "Get out of here! What are you doing here?" And so on and so forth. And I just had never had any experience like this. So
+Thank you very much. I love your show, Art.
+
+[01:47:10] Art Bell:  
+Thank you.
+
+[01:47:11] Caller 9 (Sumaneth):  
+I just wanted to tell you the story from last year that I had. I was listening to Malachi Martin talk about his experience with exorcism, and it was about four a.m. I went outside to have a cigarette in my backyard, and in the lemon tree in my backyard, I saw a shadow. And I remember his advice; he had said to not show any fear. So I turned my back and was smoking my cigarette, and I ashed my cigarette, and it sent me this message in my mind. It said, "I could have whatever I wanted if I gave it my soul." And so I immediately said no. And his advice, just moments before I had this experience, was fresh in my mind. It was basically to give it a command and not answer the demon's command. And so, essentially, I just said, "Get out of here! What are you doing here?" And so on and so forth. And I just had never had any experience like this. So
 
 [01:48:20] Art Bell:  
 It's a very interesting experience. And I do want to ask Ralph about it, Ralph. First, no, no, I want to ask about this. Does a representative of the devil actually at times come to people and say something like, "You know, make your wish. You can have anything you want. All that we want in return is your soul."

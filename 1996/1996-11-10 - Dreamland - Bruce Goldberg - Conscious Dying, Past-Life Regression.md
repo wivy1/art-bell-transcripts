@@ -825,16 +825,25 @@ As long as James Randi doesn't hold it, we're you're on. You're on. This is on t
 All right, that's right. It's the easiest thousand I ever made.
 
 [00:49:49] Bruce Goldberg:  
-Now again, the same time, you're going to have to do a lot of commercials for me.
+Now again,
+
+[00:49:50] Art Bell:  
+And I expect to collect-
+
+[00:49:50] Bruce Goldberg:  
+The same time, you're going to have to do a lot of commercials for me if you-
 
 [00:49:52] Art Bell:  
-All look, I expect to make it long before 2012. Okay.
-
-[00:49:55] Bruce Goldberg:  
-All right.
+Oh, look, I expect to make it long before 2012.
 
 [00:49:56] Bruce Goldberg:  
-And and by the way, and still, if you're somehow alive in year 2050, we can then add the multi factorials on that.
+Okay.
+
+[00:49:56] Art Bell:  
+All right?
+
+[00:49:56] Bruce Goldberg:  
+And by the way, and still, if you're somehow alive in year 2050, we can then add the multi factorials on that.
 
 [00:50:06] Art Bell:  
 I'll be collecting before 2050. No problem. Okay. I'm happy with 2012.

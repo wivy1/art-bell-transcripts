@@ -14,16 +14,13 @@ From the high desert in the great American Southwest, I want to bid you good eve
 From Jupiter's.
 
 [00:01:30] Art Bell:  
-Tugging from Jupiter's three other large moons, as those moons swung close to Europa, then retreated. The varying gravitational forces squeezed and relaxed the rocky core, heating it in the process. Heat, folks. This, he said, would melt the icy crust that apparently cloaks the Jovian moon. Only the outer surface, which is exposed to the intense cold of space, remains frozen. The ocean below could easily contain more water than is in Earth's oceans, and like in Earth's oceans, he went on, life could exist near volcanic venting, Hoagland's ideas about Europa appeared as the cover story in the January 1980 issue of Star and Sky. Given the potential importance of the concept, I issued a news release to coincide with the issue's publication. It was picked up by all the major news services, and that story ran in hundreds of newspapers. It appeared in the Toronto Star on December 27, 1979, under the headline "By Jupiter, maybe there is alien life in space." Then, instead of Hoagland's ideas appearing in textbooks, NASA brochures, and other publications about the solar system, they were ignored. Today, Hoagland almost never receives credit for his Europa work. Why? He was never part of the establishment science, and he's moved much further from it than he was back in 1979. Today, he champions the idea that aliens built a rock formation called the Face on Mars. Few scientists want to even be remotely associated with a "in quote kook." No matter how brilliant his ideas. Once again, of course, the American press, once they have decided upon the way a story shall be told, are never bothered by anything so trivial as the facts. Something I've learned very carefully over the last several weeks. However, it should be noted that on Nightline some nights ago, Ted Koppel gave Richard C. Hoagland a long-deserved credit for having come up first with the theory of what Europa really was all about. In well-deserved credit, it is here from New York City is Richard C. Hoagland.
-
-[00:04:17] Art Bell:  
-Hi, Richard.
+Tugging from Jupiter's three other large moons, as those moons swung close to Europa, then retreated. The varying gravitational forces squeezed and relaxed the rocky core, heating it in the process. Heat, folks. This, he said, would melt the icy crust that apparently cloaks the Jovian moon. Only the outer surface, which is exposed to the intense cold of space, remains frozen. The ocean below could easily contain more water than is in Earth's oceans, and like in Earth's oceans, he went on, life could exist near volcanic venting, Hoagland's ideas about Europa appeared as the cover story in the January 1980 issue of Star and Sky. Given the potential importance of the concept, I issued a news release to coincide with the issue's publication. It was picked up by all the major news services, and that story ran in hundreds of newspapers. It appeared in the Toronto Star on December 27, 1979, under the headline "By Jupiter, maybe there is alien life in space." Then, instead of Hoagland's ideas appearing in textbooks, NASA brochures, and other publications about the solar system, they were ignored. Today, Hoagland almost never receives credit for his Europa work. Why? He was never part of the establishment science, and he's moved much further from it than he was back in 1979. Today, he champions the idea that aliens built a rock formation called the Face on Mars. Few scientists want to even be remotely associated with a "in quote kook." No matter how brilliant his ideas. Once again, of course, the American press, once they have decided upon the way a story shall be told, are never bothered by anything so trivial as the facts. Something I've learned very carefully over the last several weeks. However, it should be noted that on Nightline some nights ago, Ted Koppel gave Richard C. Hoagland a long-deserved credit for having come up first with the theory of what Europa really was all about. And well-deserved credit it is. Here from New York City is Richard C. Hoagland. Hi, Richard.
 
 [00:04:18] Richard C. Hoagland:  
-Good evening.
+Good evening, Art.
 
 [00:04:18] Art Bell:  
-All right. Good evening.
+Good evening.
 
 [00:04:20] Richard C. Hoagland:  
 Well, that's really nice because Terry was the first one to appreciate this kook in all his kookiness. You know, it was very heady stuff because at that point we were very naive. We really felt that if we found extraordinary things, we could lay out extraordinary tales and stories and follow up with extraordinary evidence, and we go forward. And I must say, in seeing Terrien's piece tonight, I was struck by how much we have learned and how saddened we are to now realize that we were living in a fool's paradise. There are a handful of people somehow in NASA who guide and determine what we get to know on a timetable of when we get to know it, and those who are not in the club are simply not invited to participate.
@@ -1700,10 +1697,13 @@ All right, so they can get-
 And they provided us the tape, and we made that tape now available, and it's called the NASA Cydonia Briefings. That's tape number one. Then we went on to the UN through Susan's efforts back in '92. That is really an overview, not only of the Mars material but also of the physics. You'll hear me mention 19.5 an awful lot on Art Bell's show. That's because it turns out that the ruins at Cydonia on Mars and on the Moon have been encoded with a particular recurring, repeating, redundant geometry. Was that redundant enough? And that geometry is in turn the code key to a new/slash very old physics. It turns out a physics which not only allows us to predict the quickening, the rise in physics, the changes in weather, the geology, the you know bursts coming from the sun, all those interesting things, but also to basically lim out the motive power to allow spaceships like we're seeing in this STS-80 video, which is not yet available, but will be. We'll join the pack pretty soon to be explained. It's getting late.
 
 [02:01:13] Art Bell:  
-Yeah, it is.
+Yeah, it is. All right.
+
+[02:01:15] Richard C. Hoagland:  
+So all of that,
 
 [02:01:15] Art Bell:  
-All right. So all of that.
+So, monu-
 
 [02:01:16] Richard C. Hoagland:  
 1-800-864-7991. Then of course there are the monographs. There's the work on Clementine we've been doing on the moon, which is now analyzing you know the Apollo imagery, the Lunar Orbiter imagery, the Clementine data, then there is the paper itself that is getting a lot of press this week. That Ted Koppel very gently and graciously acknowledged.
@@ -1738,8 +1738,11 @@ Actually, five sensors, including radar and some others. I'm not. I really don't
 [02:03:55] Richard C. Hoagland:  
 But keep in mind, we're at DEFCON four.
 
+[02:03:59] Art Bell:  
+Well-
+
 [02:04:00] Richard C. Hoagland:  
-Well, why is Cheyenne Mountain on alert, and why did the alert coincide with the appearance of this anomalous object on synchronous satellite data over the Pacific, just off San Francisco?
+Why is Cheyenne Mountain on alert, and why did the alert coincide with the appearance of this anomalous object on synchronous satellite data over the Pacific, just off San Francisco?
 
 [02:04:14] Art Bell:  
 I don't know. Oh, do you know for certain that we're at DEFCON four, or is there a lesser security lockdown procedure for Cheyenne?
@@ -2267,10 +2270,7 @@ Well, but I mean, he says this in absolutely, you know, straight face sincerity.
 That is dangerous, yes.
 
 [02:40:07] Richard C. Hoagland:  
-When he properly acknowledged our priority in terms of the Europa material, I have it on excellent authority because a friend of mine was there. That when he got into the elevator and was going down to leave that morning in his car, he made the comment to this crowded elevator that a lot of other things that had been revealed to him on this subject matter appeared to be coming true. So it looks like there has been a learning curve and a learning process that that at you know underway even in Washington at major media levels. My point of all this, Art, was you cannot listen to people based only on who you think they are. You have to listen to the words. You have to listen to the logic. You have to actually follow the evidence, follow the reasoning, follow the paper trail. And if it's internally consistent and it's testable, and you can go out and verify pieces of it, even if you can't verify all of it, then you should look further. If you can't verify it, if none of it makes sense, then turn the dial. Nobody has to listen to me.
-
-[02:41:22] Richard C. Hoagland:  
-All right?
+When he properly acknowledged our priority in terms of the Europa material, I have it on excellent authority because a friend of mine was there. That when he got into the elevator and was going down to leave that morning in his car, he made the comment to this crowded elevator that a lot of other things that had been revealed to him on this subject matter appeared to be coming true. So it looks like there has been a learning curve and a learning process that that at you know underway even in Washington at major media levels. My point of all this, Art, was you cannot listen to people based only on who you think they are. You have to listen to the words. You have to listen to the logic. You have to actually follow the evidence, follow the reasoning, follow the paper trail. And if it's internally consistent and it's testable, and you can go out and verify pieces of it, even if you can't verify all of it, then you should look further. If you can't verify it, if none of it makes sense, then turn the dial. Nobody has to listen to me. All right?
 
 [02:41:24] Art Bell:  
 Well, that's right. They don't have to listen to you. But to me, I do listen to you, and you do make sense to me. Sometimes it takes a while to get there, but you make sense to me, and so that I understand why some of the audience, particularly the newbies, are missing it because they just don't stick with it long enough to understand the point that you're trying to make. And to some, getting there seems tedious. But these really are important points, and you can't just leap there. Are you going to really sound like a coot? You've got to lay the base or it doesn't mean anything.

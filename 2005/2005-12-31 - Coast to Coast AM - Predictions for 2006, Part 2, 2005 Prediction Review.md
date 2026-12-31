@@ -212,10 +212,28 @@ That's the kind of thing that happens in Great Britain.
 Well, it can happen here too. I think that's the sort of thing that can happen anywhere.
 
 [00:12:50] Art Bell:  
-Oh boy, I'll tell you. So it's somebody in the current administration who will be the daddy,
+Oh boy, I'll tell you. So it's somebody in the current administration who will be the daddy.
 
 [00:12:59] Caller 4 (Catherine):  
-Right? But then my vision - I had this came to me in the vision when I was exercising today, and it said, and the words, "But it's not who you might think." It's not. I don't know what that means.
+Right. But then my vision - I had this came to me in the vision
+
+[00:13:03] Art Bell:  
+Oh, it's gonna be s-
+
+[00:13:03] Caller 4 (Catherine):  
+When I was exercising today,
+
+[00:13:05] Art Bell:  
+Yeah.
+
+[00:13:05] Caller 4 (Catherine):  
+And it said, and the words, "But it's not who you might think."
+
+[00:13:09] Art Bell:  
+It's not who you-
+
+[00:13:09] Caller 4 (Catherine):  
+So I don't know what that means.
 
 [00:13:11] Art Bell:  
 I don't either. But believe me, we've got it recorded as prediction number 70, and trust me, we're all going to be watching this one.
@@ -951,7 +969,13 @@ Well, you know, I mean, I've even, I've kind of visualized it a little bit, and 
 Yeah, fair enough. I mean, you can't narrow it down to Americans fighting Americans, Americans fighting some foreign nationals of some sort, or
 
 [00:44:45] Caller 16 (Linda):  
-I'm not sure if it's foreign or domestic. Okay. But I see people in rural areas being in danger. I can, you know, people in cities, I think, will be a little safer because it's a little easier to fortify, block off. It's kind of like a marauder type thing, you know, just strikes on American soil, and people, you know, will be fighting in their own backyards.
+I'm not sure if it's foreign or domestic.
+
+[00:44:48] Art Bell:  
+Okay.
+
+[00:44:48] Caller 16 (Linda):  
+But I see people in rural areas being in danger. I can, you know, people in cities, I think, will be a little safer because it's a little easier to fortify, block off. It's kind of like a marauder type thing, you know, just strikes on American soil, and people, you know, will be fighting in their own backyards.
 
 [00:45:13] Art Bell:  
 That's pretty grim.
@@ -2040,7 +2064,13 @@ Fort Myers, Florida. Okay.
 And just to let you know that my prediction is that the lost civilization Lemuria will be discovered in the western part of the United States, and you can take that to the bank.
 
 [01:27:51] Art Bell:  
-Ah, well, I will. Lost civilization found out here somewhere. Yeah,
+Ah, well, I will. Lost civilization found out here somewhere.
+
+[01:27:57] Caller 36 (Rick):  
+Yeah.
+
+[01:27:57] Art Bell:  
+Any-
 
 [01:27:57] Caller 36 (Rick):  
 In the western part of the United States.
@@ -2339,14 +2369,14 @@ Well, number ninety-seven is what you said. I can't look through the whole list 
 [01:39:49] Caller 42 (Jason):  
 No, mine was a quantum mechanics via teleportation time travel. But that's not the point. My new prediction depends on whether Michio Kaku can confirm or deny that perpetual motion and time travel to the past depend on each other.
 
-[01:40:13] Art Bell:  
+[01:40:11] Art Bell:  
 Uh-huh.
 
 [01:40:13] Caller 42 (Jason):  
-Because if you will read the February.
+Because if you will read the February issue of-
 
 [01:40:16] Art Bell:  
-Okay, I need your prediction. What is it?
+Well, okay, I need your prediction. What is it?
 
 [01:40:20] Caller 42 (Jason):  
 Michio Kaku will confirm that time travel to the past and perpetual motion go hand in hand.
@@ -3565,7 +3595,13 @@ Come home to give me the milk.
 So you've called what large dairies or what?
 
 [02:25:28] Caller 65:  
-Well, I called like the 800 numbers on-I won't say it on the air-but a couple of huge, you know, bulk warehouse wholesale guys. That's cool. And you know who they are, and they know who they are, and they say they're protecting the vendor. Now, go for that one.
+Well, I called like the 800 numbers on-I won't say it on the air-but a couple of huge, you know, bulk warehouse wholesale guys.
+
+[02:25:36] Art Bell:  
+That's cool.
+
+[02:25:36] Caller 65:  
+You know, and you know who they are, and they know who they are, and they say they're protecting the vendor. Now, go for that one.
 
 [02:25:43] Art Bell:  
 Well, there are all kinds of legal things, so maybe that's it, or maybe the cows really are proprietary. Well, BSE in milk-that's pretty bad, all right. East of the Rockies, you're on the air. Hello.

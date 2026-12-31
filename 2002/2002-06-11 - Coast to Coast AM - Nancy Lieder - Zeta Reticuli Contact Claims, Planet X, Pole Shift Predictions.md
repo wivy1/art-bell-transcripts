@@ -101,13 +101,31 @@ The Inuit, I believe, yes.
 Yes, and they don't recognize the seasons, and the hunting is completely you know off for them.
 
 [00:23:05] Art Bell:  
-You're dead on. I've never seen it. I've got a whole story, a big story on that. I appreciate your call. Thank you.
+You're dead on.
+
+[00:23:06] Caller 1 (Heather):  
+They've never seen it.
+
+[00:23:07] Art Bell:  
+I've got a whole st-
+
+[00:23:07] Caller 1 (Heather):  
+They've never seen it.
+
+[00:23:08] Art Bell:  
+I've got a whole story, a big story on that.
+
+[00:23:10] Caller 1 (Heather):  
+Oh, yeah.
+
+[00:23:10] Art Bell:  
+I appreciate your call. Thank you.
 
 [00:23:11] Caller 1 (Heather):  
-You're very welcome from Denver.
+You're very welcome, Art.
 
 [00:23:12] Art Bell:  
-That's right. The Inuit, saying they don't recognize at all what's going on. The foliage, the animals-nothing is acting right. So that means something. All of this means something, even if a lot of people in the administration would have you believe that it doesn't mean anything. It does. It's changing. It's changing in front of our eyes. A wild card line. You're on the air. Good morning.
+From Denver. That's right. The Inuit, they're saying they don't recognize at all what's going on. The foliage, the animals-nothing is acting right. So that means something. All of this means something, even if a lot of people in the administration would have you believe that it doesn't mean anything. It does. It's changing. It's changing in front of our eyes. A wild card line. You're on the air. Good morning.
 
 [00:23:42] Caller 2 (Kate):  
 Hey, how's it going?

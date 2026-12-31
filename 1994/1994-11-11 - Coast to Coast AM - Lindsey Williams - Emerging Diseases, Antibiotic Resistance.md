@@ -224,7 +224,7 @@ He made the statement to me. He said, "Lindsey, by the year 2000, Bangkok, Thail
 And he said, "AIDS is spreading so rapidly." In fact, I'll dig out some other statistics on AIDS. I really didn't intend getting on AIDS.
 
 [00:18:41] Art Bell:  
-Well, you know, it's interesting, Lindsey. You never know where these shows know that would give credence, I think, to the theory that HIV does cause AIDS. Otherwise, how is it spread from individual to individual? If it's simply a slaughter of the immune system because people not eating the right foods and all that sort of thing, then there shouldn't be this kind of direct spread that we do see.
+Well, you know, it's interesting, Lindsey. You never know where these shows are going to go. You know, that would give credence, I think, to the theory that HIV does cause AIDS. Otherwise, how is it spread from individual to individual? If it's simply a slaughter of the immune system because people not eating the right foods and all that sort of thing, then there shouldn't be this kind of direct spread that we do see.
 
 [00:19:06] Lindsey Williams:  
 Well, trying to look through here and get the latest statistics that were given by the UN. This was in Geneva, Switzerland, and if I can find the article, I'd like to read it verbatim so that the audience gets it exactly as is. And I'm having to look through here in a hurry to try to find this.
@@ -232,10 +232,10 @@ Well, trying to look through here and get the latest statistics that were given 
 It's on AIDS, of course. Everything from the Wall Street Journal on have dealt with the subject of AIDS. AIDS - they're calling our hospitals now an AIDS war zone, and many of the nurses are dropping out. One doctor recently wrote in his report. He said new research reports a higher concentration of HIV virus are found in saliva and respiratory system than blood. He said contrary to earlier reports, kissing, coughing can be hazardous to your health. Social touching, hugs, and handshaking. This is actually a doctor's report.
 
 [00:19:58] Lindsey Williams:  
-Lorraine Day puts out a publication dealing with that subject, and I'm still looking here for that article from the-
+Lorraine Day puts out a publication dealing with that subject, and I'm still looking here for that article from the- Well-
 
 [00:20:07] Art Bell:  
-A number, a number of the predictions that Lorraine Day made, though, with regard to AIDS in this country, have not have not turned out to be rate of spread in this country. Now, I don't know about elsewhere, but in this country, has not turned out to be what it was forecast to be. Now, you pointed out yourself, Lindsey, that in the Time article, it's way down the list in killers.
+A number of the predictions that Lorraine Day made, though, with regard to AIDS in this country, have not turned out to be so. And the actual rate of spread in this country. Now, I don't know about elsewhere, but in this country, has not turned out to be what it was forecast to be. Now, you pointed out yourself, Lindsey, that in the Time article, it's way down the list in killers.
 
 [00:20:29] Lindsey Williams:  
 Okay, here it is, out of the Arizona Republic, July 1, 1994.
@@ -654,9 +654,13 @@ I would think, though, that in order to be successful in a lawsuit of that sort,
 [01:00:58] Lindsey Williams:  
 Well, I have in front of me the Sedalia Democrat, Sedalia, Missouri, newspaper. I was in Kansas City lecturing there this past year, and they show a picture of a school teacher on the front getting a- well, let's see- a test for TB and also some sort of a vaccination or something.
 
-I was back in the state two months later, actually speaking in Sedalia, Missouri, short distance from Kansas City, and I again picked up the newspaper off the stand exactly two months later. back of the newspaper. I quote: "Garden City, Kansas. A tuberculosis outbreak in Finney County is worrying health officials, including one who says that the situation is nearly out of control.”
+I was back in the state two months later, actually speaking in Sedalia, Missouri, short distance from Kansas City, and I again picked up the newspaper off the stand exactly two months later. Toward the back of the newspaper, I quote: "Garden City, Kansas. A tuberculosis outbreak in Finney County is worrying health officials, including one who says that the situation is nearly out of control.”
 
-In too much time, it seems that Kansas and Missouri, for some strange reason, have a major outbreak of the new tuberculosis, and many of the inner cities of America likewise have the same. One doctor in Orlando, Florida-
+[01:01:43] Art Bell:  
+Mm-mm-mm.
+
+[01:01:43] Lindsey Williams:  
+In two months' time. It seems that Kansas and Missouri, for some strange reason, have a major outbreak of the new tuberculosis, and many of the inner cities of America likewise have the same. One doctor in Orlando, Florida-
 
 [01:01:56] Art Bell:  
 Well, I've got a lot of people listening right now in Kansas and Missouri that are not going to be happy to hear that. When was this?
@@ -1013,7 +1017,13 @@ Because of the use of wonder drugs, antibiotics, vaccinations, we have saved the
 Well, so then, what good the advice of Lindsey Williams to bolster your immune system and do this or that, whatever your videotape and book suggest? What good is it if we're all going to, or many or most of us are going to perish? I guess you're preaching individual survival.
 
 [01:27:17] Lindsey Williams:  
-Well, I personally would like to be one of the survivors. Hi, I think there are millions of other Americans there that don't know what to do, that if they knew what to do, would likewise like to be amongst that group that do survive and make it through. Because after all, what a wonderful world it's going to be after all that's over with. So yes, I definitely feel that there are many people listening to your program tonight who would like to be amongst the survivors.
+Well, I personally would like to be one of the survivors.
+
+[01:27:20] Art Bell:  
+I hear you.
+
+[01:27:20] Lindsey Williams:  
+And I think there are millions of other Americans there that don't know what to do, that if they knew what to do, would likewise like to be amongst that group that do survive and make it through. Because after all, what a wonderful world it's going to be after all that's over with. So yes, I definitely feel that there are many people listening to your program tonight who would like to be amongst the survivors.
 
 [01:27:44] Art Bell:  
 I'd say it's probably a safe bet. On the toll-free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there.
@@ -1119,7 +1129,13 @@ Now, why hasn't happened yet? Well, antibiotics and vaccinations and wonder drug
 All right, Lindsey, that's a good answer. On the wildcard line, you are on the air with Lindsey Williams. Hi.
 
 [01:34:57] Caller 8 (Ron):  
-Hello, Mr. Bell. Good evening. My name is Ron. I'm calling from Seattle.
+Hello, Mr. Bell.
+
+[01:34:59] Art Bell:  
+Hi.
+
+[01:34:59] Caller 8 (Ron):  
+Good evening. My name is Ron. I'm calling from Seattle.
 
 [01:35:01] Art Bell:  
 Yes, Ron.

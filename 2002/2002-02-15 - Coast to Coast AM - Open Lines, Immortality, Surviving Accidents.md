@@ -211,7 +211,13 @@ How are you doing?
 I'm doing all right, sir. Where are you?
 
 [00:32:47] Caller 3 (Alan):  
-I'm in Western Oregon. I'm Alan, a self-enlightened guy.
+I'm in Western Oregon.
+
+[00:32:50] Art Bell:  
+Okay.
+
+[00:32:50] Caller 3 (Alan):  
+I'm Alan, a self-enlightened guy.
 
 [00:32:52] Art Bell:  
 Yes, sir.
@@ -292,10 +298,10 @@ Hey, you know, you might have just hit on something. I wonder. I wonder if the g
 That is possibility, but I haven't heard of them. You know, I think that they would have known what it was before, and I would think that they possibly have other ones under their control already.
 
 [00:35:44] Art Bell:  
-With our luck-
+With our luck, sir-
 
 [00:35:45] Caller 3 (Alan):  
-They wouldn't have moved on that one so fast.
+Or else they wouldn't have moved on that one so fast.
 
 [00:35:47] Art Bell:  
 It could, yeah, could be. With our luck, I'll tell you something. We would we'd start dumping nuclear waste down something like Mel's Hole, and the whole Hollow Earth theory would turn out to be true, and there'd be some civilization down there. And when it began to rain radioactive pellets on them, boy, would they be pissed! Probably declare war on us. We've become part of the Axis of Evil. You know, the truth is, though, that we don't know a lot about the inner Earth. We think we know, and geologists would say, "Oh, yes, well, we know exactly what's down there." No, we don't. First-time caller line, you're on the air. Hello.
@@ -499,7 +505,19 @@ I had a an incident happen to me in the late '70s. I'd had a few premonitions as
 Sure.
 
 [00:47:56] Caller 6 (Charles):  
-And one morning I'm laying there minding my own business, had the radio on, sort of low in the other room, and all of a sudden, out of the blue, in the middle of my head, from the very center of my brain, I heard a loud voice that I'd never heard before, and it's not a familiar voice, and it said, "There's going to be a plane crash, a major tragedy." And I looked around. I thought, you know, what is this? Who is this? And where is it coming from? And I just sort of thought, well, this is pretty morbid, so I pushed it back, and you know, it went away. I got up, went on to work, went about my business, and sort of forgot about it. Well, the next morning, the same thing happened, except it was a little louder. And so I sort of that that really got my attention. And so I thought, well, I thought to myself, well, where is this going to happen? And this voice said, O'Hare Airport, Chicago, Illinois. And I thought again, I thought, man, this is too weird. This is morbid, and it sort of scared me. And I again I went to work. Well, next morning it happened again, but it was louder than ever. And so I played it along a little more, and it said it's going to be the most tragic accident in history. Again, it said Chicago. Again, it said O'Hare. And so by this time, I was getting a little concerned about it. And I happened to tell my best friend at work about it, and he didn't. You know, he just sort of blew it off. And anyway, he invited me home for dinner that night. And as soon as we walked in the door, his wife, before we got in the house, she said, "Did you hear about the big airplane crash?"
+And one morning I'm laying there minding my own business, had the radio on, sort of low in the other room, and all of a sudden, out of the blue, in the middle of my head, from the very center of my brain, I heard a loud voice that I'd never heard before, and it's not a familiar voice, and it said, "There's going to be a plane crash, a major tragedy." And I looked around. I thought, you know, what is this? Who is this? And where is it coming from?
+
+[00:48:25] Art Bell:  
+Mm-hmm.
+
+[00:48:26] Caller 6 (Charles):  
+And I just sort of thought, well, this is pretty morbid, so I pushed it back, and you know, it went away. I got up, went on to work, went about my business, and sort of forgot about it. Well, the next morning, the same thing happened, except it was a little louder. And so I sort of that that really got my attention. And so I thought, well, I thought to myself, well, where is this going to happen? And this voice said, O'Hare Airport, Chicago, Illinois. And I thought again, I thought, man, this is too weird. This is morbid, and it sort of scared me. And I again I went to work. Well, next morning it happened again, but it was louder than ever. And so I played it along a little more, and it said it's going to be the most tragic accident in history. Again, it said Chicago. Again, it said O'Hare. And so by this time, I was getting a little concerned about it. And I happened to tell my best friend at work about it,
+
+[00:49:32] Art Bell:  
+Mm-hmm.
+
+[00:49:33] Caller 6 (Charles):  
+and he didn't. You know, he just sort of blew it off. And anyway, he invited me home for dinner that night. And as soon as we walked in the door, his wife, before we got in the house, she said, "Did you hear about the big airplane crash?"
 
 [00:49:47] Art Bell:  
 Mm-hmm. What happened to you is precognition. It. I had one instance in my life of it also, and I cannot tell you what brings it on. I can't make it happen. It's never happened since. I presume it probably hasn't happened to you since.
@@ -1267,10 +1285,16 @@ No, wait a minute. Now, now, wait a minute. Free, being a free agent, and being 
 Well, see, most of this stuff we bring on ourselves.
 
 [01:16:50] Art Bell:  
-No, but I mean, how can we have free will and everything is predestined?
+No, but I mean, how can we have free will and everything is predestined at the same time?
 
 [01:16:53] Caller 14 (Vic):  
-No, I didn't say free will. I said free agency.
+No, I didn't say free will.
+
+[01:16:55] Art Bell:  
+Oh, you didn't-
+
+[01:16:55] Caller 14 (Vic):  
+I said free agency.
 
 [01:16:56] Art Bell:  
 Well, that's kind of the same thing. Free agency means that you can choose to do as you will, right?
@@ -1492,16 +1516,16 @@ The CC Radio?
 Yeah.
 
 [01:30:44] Art Bell:  
-Oh, you ordered it.
+Oh-
 
-[01:30:45] Caller 18 (Betsy):  
-Yeah, there's nothing like it. Best part is I know where his hands are every 30 minutes.
+[01:30:44] Caller 18 (Betsy):  
+We ordered it, yeah.
 
-[01:30:49] Art Bell:  
-Right.
+[01:30:46] Art Bell:  
+Yeah, there's nothing like it.
 
-[01:30:50] Caller 18 (Betsy):  
-Kind of.
+[01:30:47] Caller 18 (Betsy):  
+Best part is I know where his hands are every 30 minutes. Right? Kind of.
 
 [01:30:54] Art Bell:  
 Yes, and what else have you for us this morning?
@@ -1765,7 +1789,13 @@ You think so? I've never had a broken bone.
 Oh, really?
 
 [01:41:05] Caller 21 (Doug):  
-My life. I've ridden motorcycles, climbed mountains, and been crazy. I think one of the wildest things ever happened. I was sitting out in front of my house, and I heard this slap against my leg. Baled it. It's just a bang, and I looked down by my foot, and there was a bullet.
+My life. I've ridden motorcycles, climbed mountains, and been crazy. I think one of the wildest things ever happened. I was sitting out in front of my house, and I heard this slap against my leg.
+
+[01:41:20] Art Bell:  
+Uh-huh.
+
+[01:41:21] Caller 21 (Doug):  
+Felt it. It's just a bang, and I looked down by my foot, and there was a bullet.
 
 [01:41:28] Art Bell:  
 A bullet?

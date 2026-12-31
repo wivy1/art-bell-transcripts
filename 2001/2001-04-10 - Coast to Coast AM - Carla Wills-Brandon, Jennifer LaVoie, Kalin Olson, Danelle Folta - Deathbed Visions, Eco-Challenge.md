@@ -81,7 +81,7 @@ Yeah, well, I shed enough for her.
 All right. I… there's so many things I want to ask about. I almost don't know where to begin. I guess number one, what kept you all from quitting? You probably all have your own answers for that, I would imagine.
 
 [00:06:39] Jennifer LaVoie:  
-Yeah. This is Jennifer. I think they even captured it during the show where I said I did. I did not want to quit. I didn't want to be the one, you know, to go to sleep at night knowing that, you know, I caused our team to not be able to finish the Eco-Challenge because, you know, I see these girls a lot, and I didn't want to have to see their faces and be like, have them look at me like, thanks, you know, we could have finished the Eco-Challenge had it been for you. I-
+Yeah. This is Jennifer. I think they even captured it during the show where I said I did. I did not want to quit. I didn't want to be the one, you know, to go to sleep at night knowing that, you know, I caused our team to not be able to finish the Eco-Challenge because, you know, I see these girls a lot, and I didn't want to have to see their faces and be like, have them look at me like, thanks, you know, we could have finished the Eco-Challenge had it been for you. So I-
 
 [00:07:07] Art Bell:  
 I think that drove a lot of teams, huh?
@@ -546,7 +546,22 @@ Yeah, they're not gonna. Yeah, especially right there. I mean, believe me, there
 I can't believe you all did it either. Did you begin to gain respect as I assume that from time to time teams pass each other and interact more than you might know if you watch the TV program. Is that true?
 
 [00:30:48] Jennifer LaVoie:  
-Oh yeah, that's the most. That's the best part, huh, Kalin? It's the camaraderie, just the team spirit. You see everybody, you know. You see the same team. Actually, when I was watching the show, I would see like the guys from Boogie Aspen, right? And a couple teams. I'm like, oh my god, I love him. You know, he's so nice. And hey, you know, we got them through the jungle section.
+Oh yeah.
+
+[00:30:48] Kalin Olson:  
+Yeah.
+
+[00:30:49] Jennifer LaVoie:  
+That's the most. That's the best part, huh, Kalin? It's the camaraderie, just the team spirit. You see everybody, you know. You see the same team. Actually, when I was watching the show, I would see like the guys from Boogie Aspen.
+
+[00:31:01] Kalin Olson:  
+Mm-hmm.
+
+[00:31:01] Art Bell:  
+Right.
+
+[00:31:01] Jennifer LaVoie:  
+And a couple teams. I'm like, oh my god, I love him. You know, he's so nice. And hey, you know, we got them through the jungle section.
 
 [00:31:08] Kalin Olson:  
 Yeah, there are times where you spent hours with the same team with another team. Danelle and I, when we were trekking by ourselves, we joined up with another team and we went up the mountain together, and then a huge group of teams went down together. So I think that's cool. Yeah, there was a lot of team spirit.
@@ -1065,7 +1080,7 @@ All right, doctor, hold on, stay right there. My guest is a very interesting wom
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:13] Art Bell:  
-Certainly, as my guest is Dr. Carla Wills-Brandon. We're talking about deathbed visions. Really interesting subject. Not the same as NDEs. Very distinctly different. We'll get right back to her. By the way, I understand that we are having flare activity. That is to say, we're having a geomagnetic storm right now. So, if you're having trouble receiving us at a distance, that's why. The sun's doing it, folks. We'll be right back.
+Certainly is. My guest is Dr. Carla Wills-Brandon. We're talking about deathbed visions. Really interesting subject. Not the same as NDEs. Very distinctly different. We'll get right back to her. By the way, I understand that we are having flare activity. That is to say, we're having a geomagnetic storm right now. So, if you're having trouble receiving us at a distance, that's why. The sun's doing it, folks. We'll be right back.
 
 [01:05:45] Art Bell:  
 All right, back now to our guest, Dr. Carla Wills-Brandon. Dr. Brandon, welcome back.
@@ -1541,7 +1556,7 @@ Yeah, but for me, scientists, good ones, sitting up there in front of I don't kn
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:46:08] Art Bell:  
-Good morning from the High Desert. We'll get back to my guest in a moment. I'm getting reports that NOAA has issued tornado warnings or watches for parts of Iowa, Kansas, Missouri, Nebraska, Oklahoma, and Texas. And if you look at the Weather Channel weather map right now, you'll see the hail line and the tornado warning line crosses about a third of the nation. Now this is springtime, and it's time that these kinds of things happen. But I can't remember a time when I've seen it across as large an area as this. And listen to me, you watch out. As the day wears on today, and we get solar heating, it's going to obviously get much worse in those areas and areas just to the east as the you know system moves east. If that's what it's doing, I think it is. So you keep your head down today, y'all. Here. Well, all right. Let me do the book plug here because my guests never do, or a lot of the good ones forget. So if you want to get a copy of One Last Hug Before I Go: The Mystery and Meaning of Deathbed Visions, and I bet you do. There's two ways to do it. One, you can go to my website under tonight's guest information. Easy to get to, and you'll have a link to `amazon.com`, where you can usually get a deal. God, I hope they stay in business. They discount so well. That's one way, and the other way is HCI Publishing, and their number, an 800 number. Doctor, is it good? 24 hours a day?
+Good morning from the High Desert. We'll get back to my guest in a moment. I'm getting reports that NOAA has issued tornado warnings or watches for parts of Iowa, Kansas, Missouri, Nebraska, Oklahoma, and Texas. And if you look at the Weather Channel weather map right now, you'll see the hail line and the tornado warning line crosses about a third of the nation. Now this is springtime, and it's time that these kinds of things happen. But I can't remember a time when I've seen it across as large an area as this. And listen to me, you watch out. As the day wears on today, and we get solar heating, it's going to obviously get much worse in those areas and areas just to the east as the you know system moves east. If that's what it's doing, I think it is. So you keep your head down today, y'all hear? Well, all right. Let me do the book plug here because my guests never do, or a lot of the good ones forget. So if you want to get a copy of One Last Hug Before I Go: The Mystery and Meaning of Deathbed Visions, and I bet you do. There's two ways to do it. One, you can go to my website under tonight's guest information. Easy to get to, and you'll have a link to `amazon.com`, where you can usually get a deal. God, I hope they stay in business. They discount so well. That's one way, and the other way is HCI Publishing, and their number, an 800 number. Doctor, is it good? 24 hours a day?
 
 [01:47:44] Carla Wills-Brandon:  
 I think it's only good. They're on the East Coast, and I think it's something like 9 to 5. 9 to 5.
@@ -1754,13 +1769,25 @@ No.
 To have heroic measures used and to bring somebody back for a little more barely living, just huffing and puffing, and not having any kind of quality of life at all.
 
 [02:04:11] Carla Wills-Brandon:  
-No, and actually, family members can. A lot of times, family members who are really, really, really fearful of losing a loved one, if that sort of situation is going on, the person will hang on. Another author had reported this wonderful account, and this account it goes something like this. There was, I think it was Melvin Morse or one of the near-death researchers. Right. He shared this researcher shared an experience where there was a young child who was passing, and the family was sitting around and praying and praying and praying for this child not to pass.
+No, and actually, family members can. A lot of times, family members who are really, really, really fearful of losing a loved one, if that sort of situation is going on, the person will hang on. Another author had reported this wonderful account, and this account it goes something like this. There was, I think it was Melvin Morse or one of the near-death researchers, but-
+
+[02:04:37] Art Bell:  
+Right.
+
+[02:04:38] Carla Wills-Brandon:  
+He shared- this researcher shared an experience where there was a young child who was passing, and the family was sitting around and praying and praying and praying for this child not to pass.
 
 [02:04:50] Art Bell:  
 Sure.
 
 [02:04:50] Carla Wills-Brandon:  
-And what happened was the family minister had a dream, and in the dream the child came to him and said, "Will you please tell my family to quit praying for me? It's time for me to go. I really do need to go." Wow. And the next day the minister went back to the family and said, "I had this incredible dream. Let me share it with you." And the family listened intently. They had one more prayer, and then they gave permission to this child to leave, and the child left.
+And what happened was the family minister had a dream, and in the dream the child came to him and said, "Will you please tell my family to quit praying for me? It's time for me to go. I really do need to go."
+
+[02:05:06] Art Bell:  
+Wow.
+
+[02:05:06] Carla Wills-Brandon:  
+And the next day the minister went back to the family and said, "I had this incredible dream. Let me share it with you." And the family listened intently. They had one more prayer, and then they gave permission to this child to leave, and the child left.
 
 [02:05:22] Art Bell:  
 And the child left.
@@ -2204,7 +2231,13 @@ Yes, yes. Now I have kind of a comical, it is almost bordering on a comical ghos
 Yeah, sure. I don't care.
 
 [02:33:02] Caller 5:  
-Okay, it's the Creole Hotel. All right. Okay. Anyways, they have a treat here, a Korean treat called yakimandu, which is basically a fried meat dumpling. It was like Friday night, and I told her, and we were on the sixth floor. And I told her, says, "Okay, I'll be right back. I'm gonna go down get some yakimandu, and I'll be back in a minute." So I went down the hallway, got to the elevator, and hear my daughter screaming. Right. I run back into the room, and you've got to picture this. Like overseas, they got these like fans in the room that you like pull the cord, and the fan like rotates and blows and stuff like that. Right. And they had a TV with the old potentiometer type, not the push button, but like you had to like physically move it, and you feel the click, then the volume control.
+Okay, it's the Creole Hotel.
+
+[02:33:04] Art Bell:  
+All right.
+
+[02:33:05] Caller 5:  
+Okay. Anyways, they have a treat here, a Korean treat called yakimandu, which is basically a fried meat dumpling. It was like Friday night, and I told her, and we were on the sixth floor. And I told her, says, "Okay, I'll be right back. I'm gonna go down get some yakimandu, and I'll be back in a minute." So I went down the hallway, got to the elevator, and hear my daughter screaming. Right. I run back into the room, and you've got to picture this. Like overseas, they got these like fans in the room that you like pull the cord, and the fan like rotates and blows and stuff like that. Right. And they had a TV with the old potentiometer type, not the push button, but like you had to like physically move it, and you feel the click, then the volume control.
 
 [02:33:44] Art Bell:  
 There's a lot of them.
@@ -2363,7 +2396,19 @@ No, go ahead, go ahead. We don't have a lot of time, so hurry.
 Okay. And I got to the end of the stairwell, and there she was. She turned around and she started floating down the hallway towards me. So I ran down the stairs, jumped into her bedroom, and when I jumped into her bed, I hit her in the back like I knew she was still in bed. And the thing I'm getting at is, what was that? What, was I having a ghost-like vision of somebody who is still alive? And I woke up in my mother's bed the next day, and I knew she was there because I hit her in the back. Could you keep me on the line so I could hear the answer too?
 
 [02:47:35] Art Bell:  
-Oh, you'll hear the answer, sir, on your radio. Believe me. Okay. And I don't know what answer there is to that. We've had a discussion about living ghosts before, Doctor. I'm sure you've heard it on the program.
+Oh, you'll hear the answer, sir,
+
+[02:47:37] Caller 8:  
+Okay.
+
+[02:47:37] Art Bell:  
+On your radio. Believe me.
+
+[02:47:39] Caller 8:  
+Okay.
+
+[02:47:39] Art Bell:  
+And I don't know what answer there is to that. We've had a discussion about living ghosts before, Doctor. I'm sure you've heard it on the program.
 
 [02:47:46] Carla Wills-Brandon:  
 Oh, definitely, yes.

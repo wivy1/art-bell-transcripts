@@ -1621,7 +1621,13 @@ All right. So...
 There you are. Now, the Russians, as we know, were doing much the same thing, or we were told they were doing much the same thing. There was a space race on because we have to put Apollo into context, into its political context. This was the height of the Cold War. This is a few years after the Bay of Pigs fiasco, the Cuban Missile Crisis.
 
 [01:37:01] Art Bell:  
-This was also still really in the shadow of Sputnik. I mean, we heard the Russian thing going around the world, and we went all went, "Oh my God! They're in space! They won!" I know. I know. Okay, so it was in the shadow of that too. I mean, I understand the political reasons why we did what we did. I understand the political forces that were at work, but that doesn't explain why the Russians didn't scream bloody murder.
+This was also still really in the shadow of Sputnik. I mean, we heard the Russian thing going around the world, and we went all went, "Oh my God! They're in space! They won!"
+
+[01:37:10] Marcus Allen:  
+I know. I know.
+
+[01:37:11] Art Bell:  
+Okay, so it was in the shadow of that too. I mean, I understand the political reasons why we did what we did. I understand the political forces that were at work, but that doesn't explain why the Russians didn't scream bloody murder.
 
 [01:37:26] Marcus Allen:  
 All right.
@@ -1639,7 +1645,13 @@ Well, since when did-
 Due to the-
 
 [01:38:34] Art Bell:  
-Yeah, but since when did the Russians care so much about anybody's life, that of animals or that of their cosmonauts or anything else? I mean, I've heard all kinds of stories. Cosmonauts died. That, in fact, even before low Earth orbit was achieved, cosmonauts died. Nobody was ever told about it. Isn't that true?
+Yeah, but since when did the Russians care so much about anybody's life, that of animals or that of their cosmonauts or anything else? I mean, I've heard all kinds of stories. Cosmonauts died. That, in fact, even before low Earth orbit was achieved, cosmonauts died.
+
+[01:38:49] Marcus Allen:  
+Yeah.
+
+[01:38:50] Art Bell:  
+Nobody was ever told about it. Isn't that true?
 
 [01:38:52] Marcus Allen:  
 Exactly. Yes.
@@ -2473,7 +2485,7 @@ Right.
 Yes, that is a very interesting response. I've met Ed Mitchell myself. I met him over in Britain. He was over here on business. I met him very briefly, and I found him a charming and easy person to talk to. Very, very nice. I didn't ask him about the moon. He was a guest in my country, it was not appropriate to confront him with such matters. But I very interesting to hear that response to your question.
 
 [02:21:52] Art Bell:  
-Well, he could have been sacked. All right, listen. I've got some phone lines, and I'd like to get to him if that's all right with you.
+Well, you could have been socked. All right, listen. I've got some phone lines, and I'd like to get to 'em if that's all right with you.
 
 [02:21:58] Marcus Allen:  
 Okay, yeah, sure.

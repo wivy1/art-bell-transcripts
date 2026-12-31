@@ -464,13 +464,19 @@ Yes.
 Do you are you getting good news there in China?
 
 [00:50:52] Caller 5 (Joe):  
-Well, I would like to tell everyone that they love Obama. They love
+Well, I would like to tell everyone that they love Obama. They love-
 
 [00:51:00] Art Bell:  
-Chinese. Love Obama. Okay.
+Chinese? The Chinese love Obama? Okay.
 
 [00:51:02] Caller 5 (Joe):  
-Oh, of course, because he's weak. Oh, but they really like Putin.
+Oh, of course, because he's weak.
+
+[00:51:04] Art Bell:  
+Um. Oh.
+
+[00:51:05] Caller 5 (Joe):  
+But they really like Putin. And-
 
 [00:51:08] Art Bell:  
 All right. Well, I don't. I don't want to get you in any trouble. But I mean, when I say you're, are you getting good news there? I doubt you get CNN, for example, right?
@@ -602,7 +608,7 @@ Oh.
 Either that, or you're overly excited. I can't tell which.
 
 [00:56:06] Caller 6:  
-Well, I guess it's that. I've never talked on the radio before.
+Well, I guess it's that. I'm ex- I've never talked on the radio before.
 
 [00:56:11] Art Bell:  
 Okay.
@@ -1322,10 +1328,16 @@ Why?
 Well, because public psychiatry, for a number of complex reasons, doesn't exist anymore. And we used to have state psychiatric institutions, some of which were, you know, better than anything we have now for the seriously mentally ill. And then we had some horrible places. But there was a movement a store to shut down the institutions because they were so horrible. Okay, so there were some activists, mostly psychiatrists, just a few, and then there was John Kennedy got into office and he had a great deal of concern and burden with his oldest sister Rosemary, who was mentally ill and institutionalized, had a frontal lobotomy, and he was easy. He was a very soft touch for this group that wanted to close the state institutions and replace it with you know a better system. And I mean the timing couldn't have been better or couldn't been worse. But
 
 [01:46:27] Art Bell:  
-Was that what we did? We replaced it with better.
+Was that what we did? We replaced it with better institutions?
 
 [01:46:29] John Liebert:  
-Rid of the state institutions, and we replaced it with a federal mental health system that that really did get up and running because the president of the United States was fully behind it for personal reasons. And the only problem is that this mental health center, mental health system, was not designed properly. It didn't do what was supposed to do. It didn't take care of the seriously mentally ill. It became sort of, you know, a place where you know anybody could go and become a famous psychoanalyst and have their own little practice and that kind of thing, and it didn't do what it was supposed to do. It didn't take care of the patients who were dumped out of the state institutions. Reagan enclosed the institutions so much as he did support the elimination of involuntary commitment. That's another issue.
+We got rid of the state institutions,
+
+[01:46:31] Art Bell:  
+Uh-huh.
+
+[01:46:32] John Liebert:  
+And we replaced it with a federal mental health system that that really did get up and running because the president of the United States was fully behind it for personal reasons. And the only problem is that this mental health center, mental health system, was not designed properly. It didn't do what was supposed to do. It didn't take care of the seriously mentally ill. It became sort of, you know, a place where you know anybody could go and become a famous psychoanalyst and have their own little practice and that kind of thing, and it didn't do what it was supposed to do. It didn't take care of the patients who were dumped out of the state institutions. Reagan enclosed the institutions so much as he did support the elimination of involuntary commitment. That's another issue.
 
 [01:47:38] Art Bell:  
 Well, all right, doctor, I'm so out of time. I've got to run, but I want to thank you for appearing on the program tonight, and we may well come back and consult you as we continue to discuss this. Thank you.
@@ -1852,29 +1864,29 @@ Yeah, I don't know if it would stop it, but you know we need to stop killing eac
 [02:20:32] Art Bell:  
 All right, Steve, I appreciate your call. Thank you. The view from Germany. Think we can get that much free stuff out there, folks? Huh? Fast enough. Marty from somewhere out there. Hello.
 
-[02:20:49] Caller 18 (Martin):  
-Hello, it's Martin from the UK, Bristol.
+[02:20:49] Caller 18 (Marty):  
+Morning, Art. It's Marty from the UK, Bristol.
 
 [02:20:53] Art Bell:  
-Yes, Bristol.
+Yes, Bristol. Mm-hmm.
 
-[02:20:56] Caller 18 (Martin):  
+[02:20:56] Caller 18 (Marty):  
 A caller mentioned about guns earlier, and I'm restricted with what.
 
 [02:21:03] Art Bell:  
 Okay, you're breaking up on me a little bit, Marty. Maybe you're not close enough to the mic. I'm not sure. Hello.
 
-[02:21:12] Caller 18 (Martin):  
+[02:21:12] Caller 18 (Marty):  
 How's that? Is that any better?
 
 [02:21:13] Art Bell:  
 That's a little bit better, yes, huh?
 
-[02:21:18] Caller 18 (Martin):  
-Yeah, it was just the guns. No,
+[02:21:18] Caller 18 (Marty):  
+Yeah, it was just the guns.
 
 [02:21:21] Art Bell:  
-You're not, Marty. You're going to have to call me back. I'm sorry. That's all broken up. Dave, you're on the air.
+No, you're not, Marty. You're going to have to call me back. I'm sorry. That's all broken up. Dave, you're on the air.
 
 [02:21:27] Caller 19 (Dave):  
 Well, thanks. This is from Longview, Washington.

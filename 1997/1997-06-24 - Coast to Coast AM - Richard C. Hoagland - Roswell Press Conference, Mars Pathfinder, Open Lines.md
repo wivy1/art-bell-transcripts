@@ -1040,10 +1040,28 @@ Disc. Completely round.
 Completely round.
 
 [01:22:30] Caller 12:  
-I think it would have been the planet Venus.
+Think it would have been the planet Venus?
 
 [01:22:33] Art Bell:  
-No, not a chance. No. No. This was 11 in the morning, and the planet Venus rarely takes off south at a speed that I could estimate to be in the tens of thousands of miles per hour. I've never seen Venus do that. Have you?
+No, not a chance.
+
+[01:22:35] Caller 12:  
+No?
+
+[01:22:36] Art Bell:  
+No. This was 11:40 in the morning,
+
+[01:22:39] Caller 12:  
+Uh-huh.
+
+[01:22:40] Art Bell:  
+and the planet Venus rarely takes off south at a speed that I could estimate to be in the tens of thousands of miles per hour.
+
+[01:22:55] Caller 12:  
+Hmm.
+
+[01:22:56] Art Bell:  
+I've never seen Venus do that. Have you?
 
 [01:22:58] Caller 12:  
 No, but I know that sometimes when it's bright, really bright, it'll shine even in the daytime.
@@ -1870,7 +1888,7 @@ Yeah, he was saying he wished he knew who started the rumor because if that was 
 Have they been relaxing the Canadian content rule a little bit, or what's going on up there?
 
 [02:09:10] Caller 25 (Juanita):  
-I don't necessarily know if they've been relaxing it, but I know they're going to get a lot of angry people because most Canadians watch everything American on TV, I can give you one example. You probably don't know about Country Music Television station. They took that off up here and put a Canadian national country music station, and everybody complained. So they finally had to go back and put CMT back on. So I don't think you have anything to worry about.
+I don't necessarily know if they've been relaxing it, but I know they're going to get a lot of angry people because most Canadians watch everything American on TV, I can give you one example. You probably don't know about Country Music Television station. They took that off up here and put a Canadian national country music station, and everybody complained. So they finally had to go back and put CMT back on. So I don't think you have anything to worry about at all.
 
 [02:09:41] Art Bell:  
 Canadian country music, huh?
@@ -2874,16 +2892,28 @@ It's a tetrahedral kind of dam, sure.
 I think so. Anyway, I was talking to Barbie Taylor. You remember her?
 
 [02:49:10] Art Bell:  
-Ah, yes, Doctor Barbie Taylor.
+Ah, yes.
+
+[02:49:11] Caller 38 (Ron):  
+And-
+
+[02:49:11] Art Bell:  
+Doctor Barbie Taylor.
 
 [02:49:12] Caller 38 (Ron):  
-Right, and she had worked with Stephen Gurin, gone down there to Mexico and all that. Yes, she said this thing that in Phoenix was they're moving north.
+Right, and she had worked with Steven Greer and gone down there to Mexico and all that.
 
-[02:49:22] Art Bell:  
-That's right.
+[02:49:18] Art Bell:  
+Yes.
+
+[02:49:18] Caller 38 (Ron):  
+And she said this thing that in Phoenix was they're moving north.
+
+[02:49:23] Art Bell:  
+That's right. That's right.
 
 [02:49:23] Caller 38 (Ron):  
-That's right. She got and she said Las Vegas is next. So when we got this report the other or yesterday about Nevada, that doesn't surprise me now.
+This was the information she got, and she said Las Vegas is next. So when we got this report the other or yesterday about Nevada, that doesn't surprise me now.
 
 [02:49:30] Art Bell:  
 Did you see anything?
@@ -4026,16 +4056,22 @@ Yes.
 And the gentleman with the truck and the dog and the dynamite.
 
 [03:30:13] Art Bell:  
-Yes.
+That's right. Yes.
 
 [03:30:13] Caller 57 (Sean):  
 Is that possible? Could you put that on your website?
 
 [03:30:16] Art Bell:  
-Website. Have a look at that. Yeah, sure. It's possible.
+Website. It's-
+
+[03:30:19] Caller 57 (Sean):  
+Have a look at that.
+
+[03:30:19] Art Bell:  
+Yeah, sure. It's possible.
 
 [03:30:21] Caller 57 (Sean):  
-And then one more request.
+Okay. And then one more request.
 
 [03:30:22] Art Bell:  
 Yes.

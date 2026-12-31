@@ -479,10 +479,16 @@ All right, I'll buy it all. I will ask this: to get in on anti-aging medicines a
 Well, it's expensive if you're going to do it with the best doctors, the best institutions,
 
 [00:35:04] Art Bell:  
-Always,
+Always.
 
 [00:35:05] Ronald Klatz:  
-All the advanced technology that we have to offer, and the hormonal replacement therapy too. Right, that can be expensive. But if you're, you know, if you're like me and you're a little frugal and you know you're on a budget, you can do an entire anti-aging medicine program to the level of about 90% of everything
+With all the advanced technology that we have to offer, and the hormonal replacement therapy too.
+
+[00:35:12] Art Bell:  
+Right.
+
+[00:35:13] Ronald Klatz:  
+That can be expensive. But if you're, you know, if you're like me and you're a little frugal and you know you're on a budget, you can do an entire anti-aging medicine program to the level of about 90% of everything
 
 [00:35:28] Art Bell:  
 Yes.
@@ -752,7 +758,13 @@ You know, for myself, and I am not like a tremendous specimen, you know, I'm not
 Right.
 
 [00:44:40] Ronald Klatz:  
-So and people routinely guess me at 15 years younger than my chronological age. And you know, am I, you know, am I, you know, 15 years younger biologically? Well, when I look at my laboratory results, I am probably five, seven, eight years younger biologically than I am if I was to you know measure, look at those measures compared to chronological age. So I look better and I test out better, younger than I do otherwise. And most of these patients who are doing anti-aging therapies do the same thing. They actually look better and they and on objective biological measurements they test out younger as well. And we're able to do all kinds of things to reduce their risk factors for cancer, diabetes, heart disease, cancer. And so if you don't die of those four major you know leading causes of death,
+So and people routinely guess me at 15 years younger than my chronological age.
+
+[00:44:51] Art Bell:  
+Mm-hmm.
+
+[00:44:52] Ronald Klatz:  
+And you know, am I, you know, am I, you know, 15 years younger biologically? Well, when I look at my laboratory results, I am probably five, seven, eight years younger biologically than I am if I was to you know measure, look at those measures compared to chronological age. So I look better and I test out better, younger than I do otherwise. And most of these patients who are doing anti-aging therapies do the same thing. They actually look better and they and on objective biological measurements they test out younger as well. And we're able to do all kinds of things to reduce their risk factors for cancer, diabetes, heart disease, cancer. And so if you don't die of those four major you know leading causes of death,
 
 [00:45:44] Art Bell:  
 Yes,
@@ -869,10 +881,10 @@ Okay, but with regard to stem cells, the technology is such at this moment where
 Are we talking about fetal stem cells?
 
 [00:51:56] Ronald Klatz:  
-Well, let's not get stuck on the word fetal. It doesn't.
+Well, let's not get stuck on the word fetal. It doesn't have to be-
 
 [00:51:59] Art Bell:  
-Well, but let's tell the truth. There's two ways, right? Fetal stem cells, and then you can take, I believe, adults. You could take from me.
+Well, but let's still- let's tell the truth. There's two ways, right? Fetal stem cells, and then you can take, I believe, adults. You could take from me.
 
 [00:52:07] Ronald Klatz:  
 You can take adult stem cells.
@@ -1704,10 +1716,10 @@ Yes,
 Great stuff. Great stuff. It helps to detox the body, and we are in so we're it's. There has never been a time in the history of man where the human species has been subjected to the level of toxicity from our environment. We're being literally poisoned by our food, our water, our air, and radio waves. You know, dare I say, not your radio waves from your show, Art, but
 
 [01:41:09] Art Bell:  
-Ours are clean. Our radio waves,
+No, ours are clean. Our radio waves are clean.
 
 [01:41:11] Ronald Klatz:  
-Yours are healthy, but the environment we live in is polluted to the max, and it's taking an effect on health across the board, and people need to wake up to that because even with the best drug therapies, with the best exercise, and with the best lifestyle, if you don't clean up your environment, you're in big big deep doo-doo.
+Yes. Yours are healthy, but the environment we live in is polluted to the max, and it's taking an effect on health across the board, and people need to wake up to that because even with the best drug therapies, with the best exercise, and with the best lifestyle, if you don't clean up your environment, you're in big big deep doo-doo.
 
 [01:41:37] Art Bell:  
 Mm-hmm. All right, let's go to Skype and Anthony. Anthony, you're on the air.

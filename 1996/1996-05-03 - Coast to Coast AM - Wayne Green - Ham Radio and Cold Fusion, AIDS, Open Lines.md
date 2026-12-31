@@ -454,8 +454,11 @@ Well, it's interesting. Listen, we're going to break here toward the top of the 
 [00:39:07] Wayne Green:  
 That's one of the reasons I'm crazy. By the way, is that I do look into these things and read about them and take them seriously.
 
+[00:39:17] Art Bell:  
+Well-
+
 [00:39:17] Wayne Green:  
-Well, that makes me crazy.
+That makes me crazy.
 
 [00:39:18] Art Bell:  
 Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But what do you say? Does cold fusion work?
@@ -2693,10 +2696,28 @@ Caller, caller!
 Yeah.
 
 [01:58:39] Art Bell:  
-This has got to be a conversation that people can listen to, and that means you talk, then Wayne talks, then you talk. You turn down your radio, and Wayne, you go ahead, and then we'll let him respond.
+This has got to be a conversation that people can
+
+[01:58:41] Caller 9:  
+All right.
+
+[01:58:41] Art Bell:  
+Listen to, and that means you talk, then Wayne talks,
+
+[01:58:44] Caller 9:  
+Okay, hold on. Let me turn down my radio.
+
+[01:58:44] Art Bell:  
+Then, then, then you talk. You-
+
+[01:58:46] Caller 9:  
+Let me-
+
+[01:58:46] Art Bell:  
+Turn down your radio, and Wayne, you go ahead, and then we'll let him respond.
 
 [01:58:50] Wayne Green:  
-Okay, I really didn't want to get into a technical conversation on twin new on Cooper pairs and so forth because this is something that I've just had to learn recently, and I don't think this will be of much interest. Getting into a technical thing, I say, for goodness' sakes, read the magazine which has articles by the top scientists in the world on this.
+Okay, I really didn't want to get into a technical conversation on twin nu- on Cooper pairs and so forth because this is something that I've just had to learn recently, and I don't think this will be of much interest. Getting into a technical thing, I say, for goodness' sakes, read the magazine which has articles by the top scientists in the world on this.
 
 [01:59:12] Caller 9:  
 Okay, my turn.

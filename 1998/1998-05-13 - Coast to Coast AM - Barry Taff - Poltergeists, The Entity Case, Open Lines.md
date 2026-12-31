@@ -1187,13 +1187,19 @@ Boy, boy, are you right on the money! And we believe, I believe, that if another
 You'd have the paradigm shift would result in total abject apathy.
 
 [01:54:46] Art Bell:  
-You got total
+You got-
 
 [01:54:48] Barry Taff:  
-And total your self-esteem and self-image would be forever shattered. Belief systems
+Total, and total- your self-esteem and self-image would be forever shattered.
 
 [01:54:55] Art Bell:  
-Up in smoke.
+Belief systems
+
+[01:54:55] Barry Taff:  
+Many people-
+
+[01:54:56] Art Bell:  
+up in smoke.
 
 [01:54:56] Barry Taff:  
 And the other problem is your sense your belief in any authority would be forever destroyed. And would you dare write a check to the IRS every year?

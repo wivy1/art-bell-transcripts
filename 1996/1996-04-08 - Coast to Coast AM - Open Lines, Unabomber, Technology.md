@@ -127,7 +127,13 @@ Do you feel it, sir?
 I feel. It was like you.
 
 [00:33:15] Art Bell:  
-I mean, do you feel the monster lurking somewhere down there, just barely held down by your strong will?
+I mean, do you feel the monster lurking-
+
+[00:33:18] Caller 2 (Matt):  
+Well-
+
+[00:33:18] Art Bell:  
+Somewhere down there, just barely held down by your strong will?
 
 [00:33:22] Caller 2 (Matt):  
 Sometimes I feel that these people like the Unabomber. They do have some kind of a vision of what you know the bad things that are going on, and it's you know, I'm it was like you were saying. I'm fascinated by what this guy says, his of course his method of getting attention is quite antisocial, but my goodness, some of the things he says are just so right on.

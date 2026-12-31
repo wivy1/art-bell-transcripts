@@ -1036,7 +1036,13 @@ He found it took about 30 volts, 35 volts, which is just a few of these little, 
 Right?
 
 [01:04:40] Wayne Green:  
-And put a couple of contacts on the legs, and then he put a switch in there to switch the polarity back and forth so that it wouldn't polarize. And tried this on some people, and I wrote about this about a year ago, and have distributed pamphlets on how to build this little, very simple contraption. And I have had many, many reports of success of saving people's lives that had AIDS. It also seems to work on Epstein-Barr and herpes, and we don't know how much else. But as I say, it's very simple to do, and this fellow that came up with the idea has documented several hundred cures of people in the last stages of AIDS. I have not, and he has not heard of one case yet that has failed where people have used this. So I'm kind of encouraged about that, and think that this is certainly something that should be tested by medical science. And I realize that this is going to be catastrophic for the medical industry because they're looking for something that they can sell as to to cure this, looking for a pharmaceutical that they can sell and make millions and millions or billions of dollars, of course. And here is something that costs maybe 25¢ per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the the FDA, as the American system is.
+And put a couple of contacts on the legs, and then he put a switch in there to switch the polarity back and forth so that it wouldn't polarize. And tried this on some people, and I wrote about this about a year ago, and have distributed pamphlets on how to build this little, very simple contraption. And I have had many, many reports of success of saving people's lives that had AIDS. It also seems to work on Epstein-Barr and herpes, and we don't know how much else. But as I say, it's very simple to do, and this fellow that came up with the idea has documented several hundred cures of people in the last stages of AIDS. I have not, and he has not heard of one case yet that has failed where people have used this. So I'm kind of encouraged about that, and think that this is certainly something that should be tested by medical science. And I realize that this is going to be catastrophic for the medical industry because they're looking for something that they can sell as to to cure this, looking for a pharmaceutical that they can sell and make millions and millions or billions of dollars.
+
+[01:06:04] Art Bell:  
+Of course.
+
+[01:06:05] Wayne Green:  
+And here is something that costs maybe 25¢ per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the the FDA, as the American system is.
 
 [01:06:48] Art Bell:  
 So then, what you're telling is, is this will be given a good test, and may or not, it is going to get a test.
@@ -1114,19 +1120,25 @@ No, no. But Amelia, see, my father was in aviation right from the beginning, and
 Yeah, I've heard this,
 
 [01:10:07] Wayne Green:  
-And so he rigged out the plane with these extra wing tanks and the cameras and the more powerful engine. And the idea was that she would fly from Lae, New Guinea, up to Howland Island in the Pacific, and with the normal engines, it would take her so many hours to get there. Well, with these more powerful engines, she could go north, take pictures of Truk, and get the Howland Island on the same schedule and have a cover story. So the only trouble was that she couldn't find Howland Island when she got there, which was a very small, little flat island. And the result was that she had to head somewhere else, and she had a good deal of gas because of the extra wing tanks. So let's cut to 1944 when Wayne Green is on a submarine, and they have a submarine rest camp. And by the way, that all happened because of amateur radio. A submarine rest camp on Majuro Island in the Marshall Islands. And while I was there, I talked to some of the natives, and they said, "Oh yes, we had a plane crash here a few years ago with a woman and man in it, and the Japanese came along a few days later and picked up the plane and took the two of them away to Saipan." So when I got to Saipan, I went ashore and talked with some of the natives there, and they say, "Oh yeah, they were here." But you know, it's funny when the Americans came, they burnt the plane, and just before they got here, the woman was killed by the Japanese, and the fellow that was with her, he died earlier of his injuries. So a fellow did a lot of research on this for years and wrote a book explaining all of this, and the Navy fought him every inch of the way. The Japanese fought him every inch of the way, but he still got the story, and he came out and printed that several years ago. But I was there and serendipitously knew just what was happening.
+And so he rigged out the plane with these extra wing tanks and the cameras and the more powerful engine. And the idea was that she would fly from Lae, New Guinea, up to Howland Island in the Pacific, and with the normal engines, it would take her so many hours to get there. Well, with these more powerful engines, she could go north, take pictures of Truk, and get the Howland Island on the same schedule and have a cover story. So the only trouble was that she couldn't find Howland Island when she got there, which was a very small, little flat island. And the result was that she had to head somewhere else, and she had a good deal of gas because of the extra wing tanks. So let's cut to 1944 when Wayne Green is on a submarine, and they have a submarine rest camp. And by the way, that all happened because of amateur radio. A submarine rest camp on Majuro Island in the Marshall Islands. And while I was there, I talked to some of the natives, and they said, "Oh yes, we had a plane crash here a few years ago with a woman and man in it, and the Japanese came along a few days later and picked up the plane and took the two of them away to Saipan." So when I got to Saipan, I went ashore and talked with some of the natives there, and they say, "Oh yeah, they were here." But you know, it's funny when the Americans came, they burnt the plane, and just before they got here, the woman was killed by the Japanese, and the fellow that was with her, he died earlier of his injuries. So a fellow did a lot of research on this for years and wrote a book explaining all of this, and the Navy fought him every inch of the way. The Japanese fought him every inch of the way, but he still got the story, and he came out and printed that several years ago. But I was there and serendipitously knew just what was happening. And of course-
 
 [01:12:13] Art Bell:  
-She was she was executed as a spy by the.
+She was executed as a spy by the Japanese.
 
 [01:12:15] Wayne Green:  
-That's right, and probably rightfully so.
+That's right.
+
+[01:12:16] Art Bell:  
+Uh-huh.
+
+[01:12:17] Wayne Green:  
+And probably rightfully so.
 
 [01:12:18] Art Bell:  
-All right,
+All right.
 
 [01:12:18] Wayne Green:  
-He didn't want to admit it because she was the most famous woman in the world.
+But they didn't want to admit it because she was the most famous woman in the world.
 
 [01:12:21] Art Bell:  
 Right, I understand. All right, I have one quick technical question, and I don't want the audience to go away. It'll be very quick. Maybe you can answer this for me, Wayne. It's one I've somebody sent a fax, and I've never been able to answer this myself. I run, you know, I've got an SP 220, and I run full kill a lot here, and I'm on 75 meters a lot, Wayne. There have been times when I have been in, you know, talking to somebody, and I've released the microphone, and I actually hear either the last half or even an entire word of my own, plus the mic click, come back at me.
@@ -2029,10 +2041,13 @@ Right.
 Right.
 
 [01:49:20] Caller 17:  
-Yeah, we've known Mike for years.
+Yeah, we've been try-
+
+[01:49:21] Wayne Green:  
+Known Mike for years.
 
 [01:49:22] Caller 17:  
-I know he mentioned. In fact, he wanted me to call. He's kind of got a- he's sick tonight, so he couldn't get on here.
+I know. He mentioned. In fact, he wanted me to call. He's kind of got a- he's sick tonight, so he couldn't get on here.
 
 [01:49:28] Wayne Green:  
 Well, feed him right. He won't get sick if you read Maximize Immunity by Doctor Bruno Comby. He will never be sick again.
@@ -2053,7 +2068,7 @@ Okay, good. Well, we could advertise a little bit too.
 Hey, listen. Our concern right now is PRB-1 antenna heights and tower restrictions.
 
 [01:50:00] Art Bell:  
-Oh,
+Oh, it's a good concern.
 
 [01:50:00] Caller 17:  
 And we're fighting that just terribly here in this area.

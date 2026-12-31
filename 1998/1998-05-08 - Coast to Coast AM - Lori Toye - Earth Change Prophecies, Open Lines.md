@@ -1034,7 +1034,7 @@ Exactly. The reason they say, from everything I've read and heard, the reason th
 And some people just don't want to be inconvenienced by the idea of change.
 
 [01:28:43] Caller 4:  
-That and they really, this is. I mean, you like my son's 17, and he has a tendency to believe it. But you've got to realize that to a lot of people, this is hopelessness. You're prophesying. I believe it. And Maria said, the world isn't going to end. It's going to be made new.
+That and they really, this is. I mean, you like my son's 17, and he has a tendency to believe it. But you've got to realize that to a lot of people, this is hopelessness you're prophesying. I believe it. And Mary has said, the world isn't going to end. It's going to be made new.
 
 [01:29:01] Lori Toye:  
 Right.
@@ -1745,7 +1745,7 @@ Okay. California, I'm calling from California. This is Teresa, and I just wanted
 All right. Well, here's let me sort of reformulate that. Were you only shown maps, Lori, or did you actually were you shown visions of the changes occurring?
 
 [02:12:30] Lori Toye:  
-I was shown the maps, and then we were given prophecies, and they talked about that there would indeed be many changes in our society. They didn't really say like if we did not have the changes, what it would all look like? They more or less show the changes alongside all these other changes as well. Some that come to my mind that are sort of different. Well, they talked about that our government would change, and they said that near each of the Golden City vortices that those would become sort of regional areas for government.
+I was shown the maps, and then we were given prophecies, and they talked about that there would indeed be many changes in our society. They didn't really say like if we did not have the changes, what it would all look like? They more or less show the changes alongside all these other changes as well. Some that come to my mind that are sort of different. Well, they talked about that our government would change, and they said that near each of the Golden City vortexes that those would become sort of regional areas for government.
 
 [02:13:13] Art Bell:  
 That would make sense.
@@ -2057,10 +2057,10 @@ Is there any way that you might be able to get a hold of the author of Pandora's
 If that person would like to get in contact with me, I would be more than happy to interview her. You know me; I'll do anything. I'll interview anybody. East of the Rockies, you're on the air. Hello.
 
 [02:38:58] Caller 16:  
-Well, hello, Art. Let me give this radio the old Vince Foster treatment here. There goes the
+Well, hello, Art. Let me give this radio the old Vince Foster treatment here. There it goes.
 
 [02:39:03] Art Bell:  
-Vince Foster treatment.
+The Vince Foster treatment.
 
 [02:39:05] Caller 16:  
 Took care of that little sucker, didn't we? That's the old Kansas core conservative from the kingdom of Sumner.

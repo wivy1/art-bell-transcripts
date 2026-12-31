@@ -104,7 +104,7 @@ Bye-bye.
 Take care. It really is getting to that point. If you saw how much mail I get, it's brought in giant bins. And effectively, it's almost. I'm telling you, it's almost to the point where I can't handle it. And where even with my wife's help, there's just no way. So I don't know. I'm doing the best I can. Same with email. It's absolutely astounding. I mean, the volume of email. If I, I don't know how many my box holds 300 or something, but if I empty them, two hours later it's full again. Can you imagine that? And so it's almost like now there are not enough hours in the day, and I'm not exactly certain, folks, what I'm going to do about that. There are only so many hours in any given day, and the information overload is really beginning to sneak up on me. But I'm going to keep plugging away at it for as long as I can because you have to read your own mail, otherwise you lose touch. We'll be right back. This is Coast to Coast AM, the deal.
 
 [00:19:41] Art Bell:  
-This, of course, is Loreena McKennitt. Saw a conference in Vancouver, just like she is right here. Every bit is good. It was awesome. Anyway, hello everybody again. We're kind of wondering. I'm kind of wondering why the Japanese are spending all the money to send a rocket, albeit a small one, to Mars. Somebody faxes right away: "Art, you know how they are with cameras. Maybe they'll show us what we want to see on Mars." George from Ohio. Seriously, though, if you think about this seriously, it is odd. It really is odd. All they could possibly do is duplicate what we have done. So, if you're interested in conjecture, and you know me, I'm interested in conjecture. I do it all the time. You've got to imagine that. And we're mapping every part of the planet. So you've got to imagine that the Japanese. What? Don't believe us? I don't know. It's odd. All right. In an open letter, here it is, urging that President Clinton fire Kenneth Starr. Monica Lewinsky's attorneys charge that the Whitewater prosecutor, at most, quote, "may have succeeded in unmasking a sexual relationship between two consenting adults." End quote. Ah, there is a pretty good point here, I suppose, isn't there? In unmasking a sexual relationship among two consenting adults, it better be more than that, or Starr has got a problem. I mean, there's got to be a law, perjury, something somewhere here, or Starr is in trouble. West of the Rockies, you're on the air. Hello.
+This, of course, is Loreena McKennitt. Saw her in conference in Vancouver, just like she is right here. Every bit as good. It was awesome. Anyway, hello everybody again. We're kind of wondering. I'm kind of wondering why the Japanese are spending all the money to send a rocket, albeit a small one, to Mars. Somebody faxes right away: "Art, you know how they are with cameras. Maybe they'll show us what we want to see on Mars." George from Ohio. Seriously, though, if you think about this seriously, it is odd. It really is odd. All they could possibly do is duplicate what we have done. So, if you're interested in conjecture, and you know me, I'm interested in conjecture. I do it all the time. You've got to imagine that. And we're mapping every part of the planet. So you've got to imagine that the Japanese. What? Don't believe us? I don't know. It's odd. All right. In an open letter, here it is, urging that President Clinton fire Kenneth Starr. Monica Lewinsky's attorneys charge that the Whitewater prosecutor, at most, quote, "may have succeeded in unmasking a sexual relationship between two consenting adults." End quote. Ah, there is a pretty good point here, I suppose, isn't there? In unmasking a sexual relationship among two consenting adults, it better be more than that, or Starr has got a problem. I mean, there's got to be a law, perjury, something somewhere here, or Starr is in trouble. West of the Rockies, you're on the air. Hello.
 
 [00:22:00] Caller 3:  
 Yeah. How are you doing, Art?
@@ -1070,7 +1070,7 @@ Well, I've always called a moon a moon, and to me, an eclipse was always when th
 But when you've got five heavenly bodies directly in line with the sun, turning around and pulling on each other with the energy that they affect each other with, and you've got a 52-hour eclipse, you're going to have some tremendous going on.
 
 [01:16:19] Art Bell:  
-Well, that'll be
+Well, that'll be some-
 
 [01:16:19] Robert Ghost Wolf:  
 You're going to see like high tides and floods, and who knows what's going to happen emotionally.
@@ -1798,14 +1798,26 @@ Well, I'm glad you get that one then.
 [02:34:10] Caller 7:  
 Robert Ghost Wolf.
 
-[02:34:12] Art Bell:  
+[02:34:12] Robert Ghost Wolf:  
 Yes.
 
 [02:34:12] Caller 7:  
 Okay. I've studied a little bit of the Mayan philosophies, and I was wondering if there, when their civilization fell, if you think that that was prophesied prophesized by their elders?
 
 [02:34:27] Robert Ghost Wolf:  
-It's very clearly prophesized by their elders. Okay. The time of their, it's not so much a collapse as it is a disappearance of many of the hierarchy. Okay. Disappearance of many of the many the mystery schools and when the people would come from across the water and this very time that we're in right now is very clearly delineated in those prophecies.
+It's very clearly prophesized by their elders.
+
+[02:34:30] Caller 7:  
+It- okay.
+
+[02:34:31] Robert Ghost Wolf:  
+The time of their- it's not so much a collapse as it is a disappearance of many of the hierarchy.
+
+[02:34:39] Caller 7:  
+Okay, and-
+
+[02:34:39] Robert Ghost Wolf:  
+Disappearance of many of the mystery schools and when the people would come from across the water and this very time that we're in right now is very clearly delineated in those prophecies.
 
 [02:34:52] Caller 7:  
 Okay. Do you think that some of them still exist in this day and age? The Mayans? Any?
@@ -2819,10 +2831,10 @@ Yeah. Good morning. It's Rick in Mississauga, listening on 610 CKTB.
 Where are you again, sir?
 
 [03:14:54] Caller 24 (Rick):  
-Mississauga, Ontario. Okay.
+Mississauga, Ontario.
 
 [03:14:55] Art Bell:  
-Oh, Ontario. Okay.
+Okay- oh, Ontario. Okay.
 
 [03:14:56] Caller 24 (Rick):  
 Just outside Toronto.

@@ -1005,7 +1005,7 @@ Right.
 So you've got a lot of different delivery systems. So I don't think it can be effectively guarded against by an individual. On the other hand, again, it depends upon the policy of government and what those government policies are. I mean, think about it from the standpoint of one of our allies. Okay, we have allies. We have a history of spying on our allies and using our CIA to do it, doing a lot of things that make our allies a little insecure.
 
 [01:51:29] Art Bell:  
-As they do with us, by
+As they do with us, by the way.
 
 [01:51:30] Nicholas J. Begich:  
 Absolutely. And the fact is, when you look at competing entities, I mean, do foreign governments want to see that technology used against their citizens? The answer to that is no. You know, when it comes to the other guy, the answer is absolutely not. But that's what's going to create the discussion for what is, and then that's going to decide on what policy guidelines those things.
@@ -1155,7 +1155,13 @@ To this day, we don't know.
 Unless someone was working with them. Now, our country wants the guns away from Americans, and our freedom to carry guns gone. Could they be using mind control, and could they be centering it on a few selected children, so that this kind of thing would be taken up and cause a tremendous tragedy at school after school?
 
 [02:06:37] Art Bell:  
-Yeah, or or select. Yeah, okay. We've had all this school violence, doctor, and when you're talking about the kinds of things you're talking about, it leads to obvious speculation of this sort about what occurred at Columbine and what occurred elsewhere.
+Yeah, or or select. Yeah, okay. We've had all this school violence, doctor, and when you're talking about the kinds of things you're talking about, it leads to obvious speculation of this sort about what occurred at Columbine and-
+
+[02:06:50] Nicholas J. Begich:  
+Sure.
+
+[02:06:50] Art Bell:  
+What's occurred elsewhere.
 
 [02:06:51] Nicholas J. Begich:  
 You know the speculation. I mean, I understand that, but by the same token, you know, look at other forms of how behavior is affected, and when you look at the media generally in terms of how they amplify those events, and what and what what are they being amplified for, and the political discussions that surround shooting incidents, really they sort of generate additional shooting incidents. Number one, and number two, they become the rallying points for whatever cause against gun ownership.
@@ -1170,10 +1176,10 @@ That people want to raise, but the reality is
 Every time, almost immediately. In fact, when there's a tragedy, you can expect the president to talk about gun control within, at the outside, 48 hours.
 
 [02:07:35] Nicholas J. Begich:  
-That's right. And an interesting statistic that people should think about is there are four times more people killed in the United States by medical malpractice than gunshot wounds. And you never hear the outcry about regulating that industry a little bit more carefully in terms of scrutiny over professionals that may cause those deaths being out of the profession. And you know, it's an interesting analogy because whatever you want to make of a political issue, it proves the point. It can be made, and I think that point in terms of a broader agenda. If you followed some of the CNN stories and C-SPAN has run some things. The issues of privacy and the internet and all of that is becoming more widely discussed in the mainstream media. Which is why, again, the whole idea of what all of our technology is doing is in the attention of most people. I mean, Y2K, if it taught us anything, it taught us to question our technology and think about our technology from the standpoint of how dependent we are and what it can do to us. And as an extension of that kind of thinking, we need to look at all of the things that we're doing and say, does this make sense for what we?
+That's right. And an interesting statistic that people should think about is there are four times more people killed in the United States by medical malpractice than gunshot wounds. And you never hear the outcry about regulating that industry a little bit more carefully in terms of scrutiny over professionals that may cause those deaths being out of the profession. And you know, it's an interesting analogy because whatever you want to make of a political issue, it proves the point. It can be made, and I think that point in terms of a broader agenda. If you followed some of the CNN stories and C-SPAN has run some things. The issues of privacy and the internet and all of that is becoming more widely discussed in the mainstream media. Which is why, again, the whole idea of what all of our technology is doing is in the attention of most people. I mean, Y2K, if it taught us anything, it taught us to question our technology and think about our technology from the standpoint of how dependent we are and what it can do to us. And as an extension of that kind of thinking, we need to look at all of the things that we're doing and say, does this make sense for what we've looked at?
 
 [02:08:43] Art Bell:  
-Well, listen, I I could I could do a CNN story or an NBC story after one of these tragedies. You know, they would go inevitably to a neighbor who would say, "Oh, he was just a model little boy. He was a quiet little boy. We never gave it a second thought. He's been part of the neighborhood and well thought of, and so we can't imagine what could have caused him to do what he just did," and that could apply across the board. That's exactly the kind of interview you get.
+Well, I- listen, I could- I could do a CNN story or an NBC story after one of these tragedies. You know, they would go inevitably to a neighbor who would say, "Oh, he was just a model little boy. He was a quiet little boy. We never gave it a second thought. He's been part of the neighborhood and well thought of, and so we can't imagine what could have caused him to do what he just did," and that could apply across the board. That's exactly the kind of interview you get.
 
 [02:09:13] Nicholas J. Begich:  
 That's right, and you know what's interesting is the idea, the thought that perhaps the government would do that in the MK Ultra documents that we quote in our latest book. This again, it talks about the fact that the ultimate test is in the field, and the fact that it has to be done covertly and without the knowledge or consent of the victims. And it's discussing MK Ultra. For those that don't know, is is about mind control. It was a project run by the CIA that was investigated by the United States Senate, and a tremendous amount was disclosed. Unfortunately, most of it was also shredded at the time.
@@ -1296,10 +1302,10 @@ Yes.
 What I want to know is basically how does a regular person just like me, but but not me, how does somebody hack into that and use it themselves?
 
 [02:23:47] Nicholas J. Begich:  
-Well, actually, there's a number, and this is sort of the other side of the sword. I mean,
+Well, actually, there's a number, and this is sort of the other side of the sword. I mean, all of-
 
 [02:23:52] Art Bell:  
-All now. Be careful here, Doctor. I have a feeling you're talking to somebody who is a hacker.
+Now, be careful here, Doctor. I have a feeling you're talking to somebody who is a hacker.
 
 [02:23:57] Caller 10:  
 No, no, no. I just wish I was.
@@ -1323,10 +1329,16 @@ And what happened is the brain is trained to a frequency that, for certain peopl
 But since when has the government wanted to enhance learning, though?
 
 [02:25:56] Nicholas J. Begich:  
-Sure. I mean, again, this is the and this I think is the biggest injustice in terms of the technology when you get right down to it, because think about it. If you have the capability of transferring a memory set, for instance, as a concept, I mean, as as a concept, what about transferring a language, you know, like Spanish or something? You know, I mean, if you want to talk about accelerated learning and a decent application, provided you're in control of what you're putting in, you know, that's a tremendous thing because you have to remember that these systems bypass the normal filters of good and bad. In other words, consciousness is not so much at play here; it's a direct feed. So, when you look at the technologies, yeah, there's good applications. I can tell you on some of the brain entrainment technologies are being used with brain biofeedback right now for recovering stroke victims to get them to be able to better utilize the other portions of brain that are still functional. They're being used for kids with attention deficit disorders, to slow the brain down or speed the brain up. Okay, but on a
+Sure. I mean, again, this is the and this I think is the biggest injustice in terms of the technology when you get right down to it, because think about it. If you have the capability of transferring a memory set, for instance, as a concept, I mean, as as a concept, what about transferring a language, you know, like Spanish or something? You know, I mean, if you want to talk about accelerated learning and a decent application, provided you're in control of what you're putting in, you know, that's a tremendous thing because you have to remember that these systems bypass the normal filters of good and bad. In other words, consciousness is not so much at play here.
 
-[02:27:03] Caller 10:  
-Larger scale, though, I don't mean to monopolize all the time here, but I'm really interested in this. On a larger scale, then, I mean, could you use an amplified signal to affect, say, a crowd that's being affected by another signal? Can you counteract something that somebody else is doing?
+[02:26:39] Caller 10:  
+Right.
+
+[02:26:39] Nicholas J. Begich:  
+It's a direct feed. So, when you look at the technologies, yeah, there's good applications. I can tell you on some of the brain entrainment technologies are being used with brain biofeedback right now for recovering stroke victims to get them to be able to better utilize the other portions of brain that are still functional. They're being used for kids with attention deficit disorders, to slow the brain down or speed the brain up.
+
+[02:27:02] Caller 10:  
+Okay, but on a larger scale, though, I don't mean to monopolize all the time here, but I'm really interested in this. On a larger scale, then, I mean, could you use an amplified signal to affect, say, a crowd that's being affected by another signal? Can you counteract something that somebody else is doing?
 
 [02:27:20] Nicholas J. Begich:  
 If you can monitor what's coming in, you can, and you have a sufficient energy source to counteract. You can cancel the wave, but that requires some real sophisticated equipment because you got to be able to cover. You have to first of all know what part of the spectrum they're going to use for the carrier, and then you have to be able to.

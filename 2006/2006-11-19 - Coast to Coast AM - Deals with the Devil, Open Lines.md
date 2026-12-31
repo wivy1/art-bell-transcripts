@@ -606,13 +606,19 @@ Oh, you're absolutely right.
 That's what I'm scared of-is we don't need to feel so secure because we're keeping them busy over there. They're still wanting, and I think they have this great desire to hit us again, probably worse than 9/11. Like 9/11 was worse than the first World Trade Center attack. And
 
 [01:14:23] Art Bell:  
-Well-
+Well, over there right now-
 
 [01:14:24] Caller 13 (Tara):  
-Over there, right now, we can't leave Iraq. I mean, we're there, like you said, we're there. We cannot.
+We can't leave Iraq. I mean, we're there, like you said, we're there.
+
+[01:14:27] Art Bell:  
+Okay.
+
+[01:14:27] Caller 13 (Tara):  
+We cannot.
 
 [01:14:28] Art Bell:  
-Well, Tara, right now, they've got people strapping explosive to their chests and blowing themselves to smithereens.
+All right. Well, Tara, right now, they've got people strapping explosive to their chests and blowing themselves to smithereens.
 
 [01:14:35] Caller 13 (Tara):  
 Unbelievable. You know, we can't comprehend that. I can't. That just doesn't fit into my realm of exist. But they do that, and
@@ -881,7 +887,7 @@ Yeah, well, she introduced me to Anton LaVey type Satanism first, and I was very
 Well, but Wesley, those who give their allegiance to the devil ultimately give their soul, don't they?
 
 [01:35:56] Caller 17 (Wesley):  
-Yeah, in the sense, I mean, I don't. I'm not afraid.
+Yeah, in the sense, I mean, I don't. I'm not afraid of him.
 
 [01:35:59] Art Bell:  
 And then wait a minute. You mentioned that your wife was a Satanist. Apparently, before you met her.
@@ -1142,7 +1148,13 @@ Yes, I believe he provided us with each other because we were both at that point
 So many bad experiences, and then through the power of the devil, you met, and you're living happily ever after.
 
 [01:45:54] Caller 17 (Josie):  
-I suppose, minus health factors.
+Oh, I suppose.
+
+[01:45:56] Art Bell:  
+Hmm.
+
+[01:45:57] Caller 17 (Josie):  
+Minus health factors.
 
 [01:45:59] Art Bell:  
 Well, okay. Don't you worry just a little bit about you know I mean life is short, right?
@@ -1982,7 +1994,19 @@ Yeah.
 Just collected it all up like so much dirt and gave it back.
 
 [02:21:00] Caller 23 (Karen):  
-Exactly. I was making pretty good money. I didn't need their money. I didn't want to go that far.
+Exactly.
+
+[02:21:02] Art Bell:  
+Uh-huh.
+
+[02:21:03] Caller 23 (Karen):  
+I was making pretty good money. I didn't need their money.
+
+[02:21:06] Art Bell:  
+Mm.
+
+[02:21:06] Caller 23 (Karen):  
+I didn't want to go that far.
 
 [02:21:07] Art Bell:  
 Mm.

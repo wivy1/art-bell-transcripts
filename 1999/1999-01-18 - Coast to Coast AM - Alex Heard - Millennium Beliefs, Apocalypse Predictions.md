@@ -2741,7 +2741,7 @@ Hi, how you doing this evening?
 Okay.
 
 [02:09:44] Caller 9:  
-All right. Have a question for you. I'm in Colorado Springs, and I am in one of the military organizations that are here.
+All right. I got a question for you. I'm in Colorado Springs, and I am in one of the military organizations that are here.
 
 [02:09:51] Art Bell:  
 Yes.
@@ -3365,7 +3365,13 @@ And it's very interesting stuff, and it's nice to hear that. But my question, Al
 Oh, good, good, good, good, good question, Alex. CNN ran a little stat the other day. You know, one of their little factoids that said that 47% of the American people are concerned enough that they will draw extra cash out of the bank for Y2K. 47%. Now, if 47% really did do that, I'm not sure the banks would have enough cash.
 
 [02:32:53] Alex Heard:  
-Yeah. Well, they say they're preparing for that. But back to the question, Y2K. As far as setting aside the technical aspects of it, it is definitely a very hot area for people with millennial beliefs. I'm sure you know, and it is going to cause a lot of panic. I have no idea how much, but I have noticed as I look at the groups of people I know the most about, almost all of them have taken Y2K and sort of worked it into their beliefs. So Christian pre-millennials will take it and say, Yeah, yeah, this is what we were talking about. I just saw online paper someone wrote today explaining how Y2K was predicted in the Bible, and Earth changes people talk about it.
+Yeah. Well, they say they're preparing for that. But back to the question, Y2K. As far as setting aside the technical aspects of it, it is definitely a very hot area for people with millennial beliefs. I'm sure you know, and it is going to cause a lot of panic. I have no idea how much, but I have noticed as I look at the groups of people I know the most about, almost all of them have taken Y2K and sort of worked it into their beliefs. So Christian pre-millennials will take it and say, Yeah, yeah, this is what we were talking about. I just saw online paper someone wrote today explaining how Y2K was predicted in the Bible, and-
+
+[02:33:43] Art Bell:  
+Hmm.
+
+[02:33:43] Alex Heard:  
+Earth changes people talk about it, and-
 
 [02:33:45] Art Bell:  
 Really, really?

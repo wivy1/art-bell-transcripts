@@ -16,10 +16,10 @@ Hi.
 I'm a rather new time listener. I've been listening to you and George now for about two weeks.
 
 [00:12:13] Art Bell:  
-That is.
+That is new.
 
 [00:12:15] Caller 1:  
-I wish you were on more.
+And I wish you were on more.
 
 [00:12:17] Art Bell:  
 Well, I used to be, my dear, for well over a decade, much more, and so now I'm quite satisfied to be here a couple of nights a week. What's up?
@@ -2578,13 +2578,13 @@ So you direct her, one of your minion, to do your dirty work. That's nice.
 Listen, the Internet is basically a pornography machine. It's the devil's playground.
 
 [01:56:50] Art Bell:  
-Yeah.
+Yeah, yeah, yeah.
 
 [01:56:50] Caller 31 (J.C. Webster III):  
-Yeah, yeah. What we have to do is have to fight him on his own territory. But I'm not going to sully myself and dirty myself.
+And what we have to do is have to fight him on his own territory. But I'm not going to sully myself and dirty myself by putting my hands-
 
 [01:56:58] Art Bell:  
-So you mean you wouldn't put your you wouldn't even put your hands on a keyboard.
+So you mean you wouldn't even put your hands on a keyboard.
 
 [01:57:01] Caller 31 (J.C. Webster III):  
 I will not put my hands on a computer keyboard.
@@ -2593,7 +2593,19 @@ I will not put my hands on a computer keyboard.
 You will not embrace a Pentium chip with love and tenderness.
 
 [01:57:10] Caller 31 (J.C. Webster III):  
-I don't know what that is, but I don't know what that is. But I do know that women were commissioned by God to do the lowly work in this world, yes. And that is something that Edna needs to do. And that's another thing I want to get back to is the fact that women need to know the role. When we let women and homosexuals-
+I don't know what that is, but I don't know what that is. But I do know that women were commissioned by God to do the lowly work-
+
+[01:57:17] Art Bell:  
+Uh-huh.
+
+[01:57:18] Caller 31 (J.C. Webster III):  
+In this world.
+
+[01:57:18] Art Bell:  
+Yes.
+
+[01:57:19] Caller 31 (J.C. Webster III):  
+And that is something that Edna needs to do. And that's another thing I want to get back to is the fact that women need to know the role. When we let women and homosexuals-
 
 [01:57:26] Art Bell:  
 Edna, Edna's going to take care of you.
@@ -3733,7 +3745,13 @@ And I have quite a different opinion, but the opinion is not my own. I would sha
 What is an approved vision versus a non-approved vision?
 
 [02:41:55] Caller 48 (Joel):  
-Well, for example, if you take, let me take one of the major ones that has been approved. Akita, Japan, where the wooden statue that was in the chapel cried real human tears and human blood from the eyes. This was tested by German, excuse me, Japanese scientists and found to be real human tears.
+Well, for example, if you take, let me take one of the major ones that has been approved. Akita, Japan.
+
+[02:42:01] Art Bell:  
+Okay.
+
+[02:42:01] Caller 48 (Joel):  
+Where the wooden statue that was in the chapel cried real human tears and human blood from the eyes. This was tested by German, excuse me, Japanese scientists and found to be real human tears.
 
 [02:42:18] Art Bell:  
 Okay, but when you say approved, you mean approved by the Vatican, right?
@@ -3787,7 +3805,7 @@ No, I tell you what. I think it's really going to be. I'm kind of reluctant to g
 All right. Well, listen. I'm this is kind of preaching, so I'm going to hold it here. But I understand the chastisement, and I still think there might be a more modern version of an otherwise a bloodied door in some way, perhaps a you know long lasting flashlight. International line, you're on the air. Hello.
 
 [02:45:57] Caller 49 (Kevin):  
-Oh, hey, it's Kevin calling from Etobicoke, Ontario.
+Oh, hey, Art, it's Kevin calling from Etobicoke, Ontario.
 
 [02:45:59] Art Bell:  
 Yes, sir.

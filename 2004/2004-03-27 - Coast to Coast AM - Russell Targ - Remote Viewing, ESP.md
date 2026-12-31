@@ -1490,7 +1490,7 @@ No, and what's interesting is we might have seen the same thing.
 All right. Having said all that, Russell, have you detected what you believe to be non-human intelligence on the planet?
 
 [02:44:06] Russell Targ:  
-No, I have. I have not had. I've not had that kind of experience.
+No, I've not had that kind of experience.
 
 [02:44:11] Art Bell:  
 Okay. You know of others that have.

@@ -1280,10 +1280,10 @@ Hi. Good evening, gentlemen. Oh, first of all, Art, I wanted to say I prayed for
 Thank you.
 
 [02:11:29] Caller 10 (Joe):  
-It's wonderful. Anyhow, gentlemen, I believe in parallel universes. I really believe that in this. I believe in ultimately heaven. I believe, though, first of all, that you know, like I can't afford to have children in this universe that I'm living right now. That I, you know, and so I can't snap into another one in my biological body, but I also, you know, like, you know, because I can't afford it because it's so expensive. It's not that I'm starving or anything, but I realize that it's okay.
+It's wonderful. Anyhow, gentlemen, I believe in parallel universes. I really believe that in this. I believe in ultimately heaven. I believe, though, first of all, that you know, like I can't afford to have children in this universe that I'm living right now. That I, you know, and so I can't snap into another one in my biological body, but I also, you know, like, you know, because I can't afford it because it's so expensive. It's not that I'm starving or anything, but I realize that it's so expensive.
 
 [02:12:10] Art Bell:  
-But your point is?
+Okay, but your point is?
 
 [02:12:11] Caller 10 (Joe):  
 Yeah. And I notice you talk about sometimes about pastos on your. It's me, because I was originally the person that you go to pastos and that you talk about on your program. You know, like I have three royal, like I don't, I live a very quiet life, but I have three royal stamps on my arms. My family came to North America and went to the U.S. and came to Canada, and you know, so I believe that I am a prince.

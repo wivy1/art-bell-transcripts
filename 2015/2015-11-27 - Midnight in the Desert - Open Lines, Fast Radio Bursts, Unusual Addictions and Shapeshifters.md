@@ -1135,7 +1135,7 @@ So
 Okay,
 
 [00:58:29] Caller 11 (Michelle):  
-Yeah. So I've got about oh 350 or so old video games in my living room in my apartment, neatly arranged on shelves and everywhere.
+Yeah. So I've got about oh 350 or so old video games in my living room in my apartment, neatly arranged on shelves, not everywhere. And-
 
 [00:58:39] Art Bell:  
 I would love to have copies of some of those. I, my goodness.

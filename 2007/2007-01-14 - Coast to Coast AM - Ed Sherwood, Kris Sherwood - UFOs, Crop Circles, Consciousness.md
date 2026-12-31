@@ -59,10 +59,16 @@ You're very welcome. Thank you. Yes, all of you, stay warm. What's happening is 
 Hey, Art. Well, you should be here in balmy Michigan, we're at 32 and freezing rain.
 
 [00:22:33] Art Bell:  
-It's 32 degrees there,
+It's 32 degrees there?
 
 [00:22:35] Caller 2 (Fred):  
-And it's freezing rain. And I don't know what the forecast is; they're only 40% accurate anyway. But hey, Art, a few weeks ago, you mentioned that you were going to resolve your smoking habit with a yes with a pharmaceutical.
+Honest. Freezing rain. And I don't know what the forecast is; they're only 40% accurate anyway. But hey, Art, a few weeks ago, you mentioned that you were going to resolve your smoking habit with a-
+
+[00:22:48] Art Bell:  
+Yes.
+
+[00:22:49] Caller 2 (Fred):  
+With a pharmaceutical.
 
 [00:22:50] Art Bell:  
 Yeah, I'm definitely thinking about it. I forget what it's called. I've got it over here, and I'm going to the doctor tomorrow morning or tomorrow afternoon, I guess. So I will ask my doctor about it then.
@@ -176,13 +182,16 @@ I'm assuming so. Maybe I wanted to be recruited.
 I see.
 
 [00:28:11] Caller 3:  
-But you know what, Mister Bell, you guys and Mr. Noory, you're not the devil. If anyone who's the devil around here is JC.
+But you know what, Mister Bell, you guys and Mr. Noory, you're not the devil. If anyone who's the devil around here-
+
+[00:28:19] Art Bell:  
+Is JC.
 
 [00:28:19] Caller 3:  
-JC.
+Is JC.
 
-[00:28:22] Art Bell:  
-Well, if he had any guts, he'd call himself. He wouldn't send his failed lieutenants. All right, Buffalo, New York. It's usually really cold there. The Gator, he calls himself, in Buffalo. Hello.
+[00:28:20] Art Bell:  
+Mm-hmm. Well, if he had any guts, he'd call himself. He wouldn't send his failed lieutenants. All right, Buffalo, New York. It's usually really cold there. The Gator, he calls himself, in Buffalo. Hello.
 
 [00:28:38] Caller 4 (the Gator):  
 Hi, Art. How are you, buddy?
@@ -329,13 +338,16 @@ But it's just they don't tell you what they're wanting you to prepare for. It le
 And you feel as though it's something catastrophic?
 
 [00:36:17] Caller 8 (Tiffany):  
-I feel that way. Maybe it's the other signs that I see in addition to just that. But when you have two like people,
+I feel that way. Maybe it's the other signs that I see in addition to just that. But it-
+
+[00:36:23] Art Bell:  
+Mm-hmm.
+
+[00:36:23] Caller 8 (Tiffany):  
+When you have two, like, people like that-
 
 [00:36:26] Art Bell:  
-All right.
-
-[00:36:26] Art Bell:  
-You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says "Prepare, Plan, Stay Informed." Then it says "Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So
+All right. You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says "Prepare, Plan, Stay Informed." Then it says "Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So
 
 [00:36:52] Caller 8 (Tiffany):  
 It don't really tell you too much, or-
@@ -373,7 +385,7 @@ Hello, Art.
 [00:38:20] Art Bell:  
 Hi there.
 
-[00:38:22] Ed Sherwood:  
+[00:38:22] Kris Sherwood:  
 Very good to be with you.
 
 [00:38:24] Art Bell:  
@@ -907,11 +919,29 @@ Not worldwide. We have noticed since 2001, or rather, documented that in there h
 [01:49:12] Art Bell:  
 All right, let's go back to UFOs for a second. We seem to be in the middle of a kind of a flap. Not only what you're seeing, but what has just gone on in Chicago, for example.
 
+[01:49:20] Kris Sherwood:  
+Yes.
+
 [01:49:20] Ed Sherwood:  
-Yeah, yeah, worldwide.
+Yeah.
+
+[01:49:20] Kris Sherwood:  
+Yes.
+
+[01:49:20] Ed Sherwood:  
+Worldwide.
+
+[01:49:21] Kris Sherwood:  
+Mm-hmm.
+
+[01:49:22] Ed Sherwood:  
+Worldwide.
 
 [01:49:22] Art Bell:  
 So while the crop circles have sort of diminished, I guess you would agree with that, wouldn't you?
+
+[01:49:28] Ed Sherwood:  
+Yeah.
 
 [01:49:28] Kris Sherwood:  
 Yes.
@@ -919,8 +949,8 @@ Yes.
 [01:49:29] Art Bell:  
 The UFO sightings seem to be on the upswing right now.
 
-[01:49:34] Ed Sherwood:  
-We've been saying for some time that look up rather than look down. Look more up for the signs of our times than look down for them, because we had them for more than 20 years in the fields. Communication was very clear, very repeatedly stated.
+[01:49:33] Ed Sherwood:  
+Yep. We've been saying for some time that look up rather than look down. Look more up for the signs of our times than look down for them, because we had them for more than 20 years in the fields. Communication was very clear, very repeatedly stated.
 
 [01:49:53] Art Bell:  
 Why do you think they've stopped? Essentially stopped, not completely, perhaps.
@@ -1304,10 +1334,16 @@ Actually, I believe that the moon was created at the same time that, or the same
 Well, that's entirely possible. Are you referring to the original act of creation, or what?
 
 [02:09:52] Caller 14 (Mark):  
-No, no, no, nothing like that. No, it's very. Actually, are you aware of the current theory of the moon formation of the moon?
+No, no, no, nothing like that. No, it's very. Actually, are you aware of the current theory of the moon- formation of the moon?
 
 [02:10:00] Art Bell:  
-The giant impactor theory. Well, yes, it's something giant crashed into Earth, and a big chunk of Earth became the moon.
+Hmm.
+
+[02:10:00] Caller 14 (Mark):  
+The giant impactor theory?
+
+[02:10:02] Art Bell:  
+Well, yes, it's something giant crashed into Earth, and a big chunk of Earth became the moon.
 
 [02:10:07] Caller 14 (Mark):  
 Yeah, yeah, something like that. But more, it is a giant impactor theory, but it's more the composition of the impactor. You see, if you were to take all of the water on the Earth, including the ice and everything in the ocean, all the fresh water, and make a big ball of it out in space.
@@ -1496,7 +1532,13 @@ Ah, I don't know. But -
 Okay, well, all I can tell you, sir, is that I, in fact, interviewed Ed Dames, and he had remote viewed Lucifer, and it is my considered opinion that Ed has never been the same since. I know he would argue with that, but that's simply my opinion. Wildcard line, you're on the air. Barb in Ontario.
 
 [02:19:51] Caller 20 (Barb):  
-Hi, Art. Hi. I have an interesting kind of story for you. You've heard of spontaneous human combustion.
+Hi, Art.
+
+[02:19:52] Art Bell:  
+Hi.
+
+[02:19:53] Caller 20 (Barb):  
+I have an interesting kind of story for you. You've heard of spontaneous human combustion.
 
 [02:19:57] Art Bell:  
 Oh yes.

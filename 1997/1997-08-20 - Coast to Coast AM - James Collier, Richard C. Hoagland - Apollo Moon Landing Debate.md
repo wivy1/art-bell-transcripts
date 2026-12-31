@@ -2470,8 +2470,11 @@ Let's not avoid responsibility here. Pat Robertson.
 [02:31:27] Art Bell:  
 He said that God said that. He said God said that, but it's still a problem.
 
-[02:31:32] Richard C. Hoagland:  
-All right, let me answer. It's a big political problem because it is the thesis, the contention of the Brookings report that if NASA ever found what we think they found and are going to prove they have found on Mars come September 11th, Thursday night in Pasadena, and the phone number if you want to come is 310-967-1377. If that's true, if NASA has been hiding all of this because of people like Pat Robertson, then the weirdness, Jim, that you have found is only the tip of the iceberg. And I wish we would join forces.
+[02:31:33] James Collier:  
+All right, let me answer that.
+
+[02:31:34] Richard C. Hoagland:  
+It's a big political problem because it is the thesis, the contention of the Brookings report that if NASA ever found what we think they found and are going to prove they have found on Mars come September 11th, Thursday night in Pasadena, and the phone number if you want to come is 310-967-1377. If that's true, if NASA has been hiding all of this because of people like Pat Robertson, then the weirdness, Jim, that you have found is only the tip of the iceberg. And I wish we would join forces.
 
 [02:32:08] James Collier:  
 I agree.

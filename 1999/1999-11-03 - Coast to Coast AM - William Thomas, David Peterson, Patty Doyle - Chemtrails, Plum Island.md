@@ -100,10 +100,10 @@ I can only conclude from the evidence of many hundreds. In fact, we're in the th
 Well, wait a minute. That would seem to suggest that you think they're doing something to, in effect, calm the people. if I don't even know if that's the right word, calm the people, put them in a state where they're somewhat apathetic and they're unlikely to become unruly. Is that a way to put it?
 
 [00:11:27] William Thomas:  
-It's a good way to put it. I don't know this for fact. I certainly do know this from reports that these are exactly the effects that are now being reported by people in my area and across the United States. That there seems to be, as William Wallace told me recently. You remember this man from Washington State launched me on this odyssey last January. Right. I just talked to him and he said that he is convinced that there is some mind-altering purpose with the spraying. Another person used those same words, saying perhaps it's a major reason for it. Counting off short-term memory loss, apathy, inability to concentrate, and depression. And this person said that she felt her depression is not spiritual, circumstantial, or psychological, but for lack of a better word, artificial. I just talked to someone in Santa Fe last night. They have had very, very heavy sprain over the past few weeks. She went into work yesterday, Art, and everyone was feeling woozy. She said they couldn't put two thoughts together. They couldn't concentrate. Everyone thought they were coming down with flu, but it dissipated the following day. God, that's ominous. Gone. So we are now seeing an emotional psychological component to this, including low level and sometimes acute anxiety attacks that we haven't been seeing before. All right,
+It's a good way to put it. I don't know this for fact. I certainly do know this from reports that these are exactly the effects that are now being reported by people in my area and across the United States. That there seems to be, as William Wallace told me recently. You remember this man from Washington State launched me on this odyssey last January. Right. I just talked to him and he said that he is convinced that there is some mind-altering purpose with the spraying. Another person used those same words, saying perhaps it's a major reason for it. Counting off short-term memory loss, apathy, inability to concentrate, and depression. And this person said that she felt her depression is not spiritual, circumstantial, or psychological, but for lack of a better word, artificial. I just talked to someone in Santa Fe last night. They have had very, very heavy sprain over the past few weeks. She went into work yesterday, Art, and everyone was feeling woozy. She said they couldn't put two thoughts together. They couldn't concentrate. Everyone thought they were coming down with flu, but it dissipated the following day. God, that's ominous. Gone. So we are now seeing an emotional psychological component to this, including low level and sometimes acute anxiety attacks that we haven't been seeing before.
 
-[00:12:56] Art Bell:  
-All right, William, hold on. Now there is about the worst scenario I've heard yet. Spraying for some kind of control of emotion, or if you want to stretch it, there, mind control. Something to, you know, keep the masses under control. Should a situation arise, man, I'll tell you, only in America. I'm Art Bell. Once again, here is William Thomas. William, welcome back.
+[00:12:55] Art Bell:  
+All right. All right, William, hold on. Now there is about the worst scenario I've heard yet. Spraying for some kind of control of emotion, or if you want to stretch it, there, mind control. Something to, you know, keep the masses under control. Should a situation arise, man, I'll tell you, only in America. I'm Art Bell. Once again, here is William Thomas. William, welcome back.
 
 [00:13:35] Art Bell:  
 Did you hear that? Fax I read from Doctor Bogosian.
@@ -643,8 +643,14 @@ This meeting is the United States Animal Health Association Government Relations
 [01:03:09] Art Bell:  
 Anybody have an audio tape or anything else of it?
 
-[01:03:13] William Thomas:  
-I didn't. No, we have documentation from that meeting on a government website. You mean the?
+[01:03:15] Patty Doyle:  
+I didn't.
+
+[01:03:17] William Thomas:  
+No, we have documentation from that meeting on a government website.
+
+[01:03:23] Art Bell:  
+You mean they-
 
 [01:03:24] Patty Doyle:  
 I got it from their own website.
@@ -656,19 +662,25 @@ From their website?
 Yes, the government.
 
 [01:03:29] Art Bell:  
-Is it still there now, Patty? Or yes, it is. It is.
+Is it still there now, Patty? Or have th-
+
+[01:03:31] Patty Doyle:  
+Yes, it is.
+
+[01:03:32] Art Bell:  
+It is?
 
 [01:03:33] Patty Doyle:  
 Yes.
 
 [01:03:35] William Thomas:  
-And now, Art, they want to officially, as of last September, officially upgrade to bio level four. They're asking for funding to upgrade to bio level four. Well,
+And now, Art, they want to officially, as of last September, officially upgrade to bio level four. They're asking for funding to upgrade to bio level four.
 
 [01:03:46] Art Bell:  
-Perhaps we had cleared something up here.
+Well.
 
-[01:03:50] William Thomas:  
-The lab is operating actually as a level three facility. That is with negative air pressure and people taking a lot of showers. Level five is because they are located just offshore with some heavy-duty pathogens. Level four, level four would give us the space suits and extra containment, but in fact, in fact, it is a level five lab.
+[01:03:49] William Thomas:  
+Perhaps we'd clear something up here. The lab is operating actually as a level three facility. That is with negative air pressure and people taking a lot of showers. Level five is because they are located just offshore with some heavy-duty pathogens. Level four, level four would give us the space suits and extra containment, but in fact, in fact, it is a level five lab.
 
 [01:04:17] Art Bell:  
 All right, hold it right there. We'll be right back. Boy, that's our government. They've blown it sky high, haven't they? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
@@ -704,13 +716,19 @@ Yeah, yeah, indeed. All right. Well, again, back to Plum Island, and Patty. Why 
 Patty, could you talk about some of the safety violations and citations this lab has come under fire for in the recent years?
 
 [01:09:39] Patty Doyle:  
-Okay. Well, we'll do recent years. 1993. They were cited for leaving 10 infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And where
+Okay. Well, we'll do recent years. 1993. They were cited for leaving 10 infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And-
 
 [01:10:41] Art Bell:  
-Where where is this information coming from, Patty?
+Where, where, where is this information coming from, Patty?
 
 [01:10:43] Patty Doyle:  
-EPA and from news articles, Newsday. It's all documented. I can send you some stuff if you want to put it on the website.
+EPA and from news articles, Newsday.
+
+[01:10:46] Art Bell:  
+Okay. All right.
+
+[01:10:47] Patty Doyle:  
+It's all documented. I can send you some stuff if you want to put it on the website.
 
 [01:10:53] Art Bell:  
 Okay.
@@ -737,16 +755,22 @@ Well, yes, they need they need power to ensure that their blowers can continue t
 Right? All right. Now, Patty, you said there was a website, a government website, that admits openly there is this level five containment facility, which nobody has ever heard of. Now, can you get that URL to my webmaster?
 
 [01:12:38] Patty Doyle:  
-Yes, I can. I can. It was the website for the United States Animal Health Association, and it is a government website. And I most certainly will as soon as the show is over. All right,
+Yes, I can. I can. It was the website for the United States Animal Health Association, and it is a government website. And I most certainly will as soon as the show is over.
 
 [01:12:53] Art Bell:  
-Get it to a webmaster. Simply send it to webmaster at artbell dot com. Webmaster at artbell dot com. All right, please continue, Will. Anything else, Patty should be talking about?
+All right, get it to a webmaster. Simply send it to webmaster at artbell dot com. Webmaster at artbell dot com. All right, please continue, Will. Anything else, Patty should be talking about?
 
 [01:13:08] William Thomas:  
-Two things. First, it's incredible the lab is denying work on birds. Birds are one of the most common vectors of animal diseases. If you're studying exotic animal diseases, you must be experimenting and studying birds. You must, by definition. Patty might mention a little problem, not so little actually, in Long Island Sound as we speak, with the lobsters and a certain finfish. That again, it seems to be pointing fingers to an as yet unidentified bacteria in waters adjacent to Plum Island. Patty. Yes,
+Two things. First, it's incredible the lab is denying work on birds. Birds are one of the most common vectors of animal diseases. If you're studying exotic animal diseases, you must be experimenting and studying birds. You must, by definition. Patty might mention a little problem, not so little actually, in Long Island Sound as we speak, with the lobsters and a certain finfish. That again, it seems to be pointing fingers to an as yet unidentified bacteria in waters adjacent to Plum Island. Patty?
 
 [01:13:49] Patty Doyle:  
-That's right. I've been corresponding with some fishermen out in the sound. In fact, I have one interview to do today by telephone to a Aaron Whitman. He's a lobsterman, and the lobsters are dead and dying. By the millions. You knew about that.
+Yes, that's right. I've been corresponding with some fishermen out in the sound. In fact, I have one interview to do today by telephone to a Aaron Whitman. He's a lobsterman, and the lobsters are dead and dying. I think-
+
+[01:14:07] Art Bell:  
+By the millions.
+
+[01:14:08] Patty Doyle:  
+You knew about that.
 
 [01:14:09] Art Bell:  
 I do. By the and actually, over a million is what I've heard.

@@ -987,7 +987,7 @@ I'm saying for America to be great, the government needs to stay out of our bedr
 I believe that the Supreme Court would determine that there is harm done. For example, there was a lady, not because there was a law against it, Douglas, not because of any crime associated with it, but because she was doing crack cocaine. She threw her baby out of a window. It wasn't even an open window. She didn't even bother to open the window in Chicago a couple of weeks ago. Just threw the baby right through the window, high as a kite on crack.
 
 [00:56:13] Douglas Palaschak:  
-So because one person killed somebody with their hand in crack, we're going to ignore the hundreds and thousands of people who killed somebody under the influence of alcohol, and we're going to hate crack and the people who use it.
+So because one person killed somebody when they're high on crack, we're going to ignore the hundreds and thousands of people who killed somebody under the influence of alcohol, and we're going to hate crack and the people who use it.
 
 [00:56:24] Art Bell:  
 You keep using one thing to justify another. You use Waco to justify Oklahoma City, and now you're using booze to justify someone throwing a baby through a window.
@@ -1154,7 +1154,13 @@ Well, yes, but each of those factual situations will lie or fall on the evidence
 But you forgot to answer the one guy that we had before the break. Wanted to know why McVeigh didn't just use a sniper job.
 
 [01:04:10] Art Bell:  
-Fine. I didn't mean to answer him. I meant for you to answer him. Okay, I got a quick answer. What the man's saying is, if it had been the federal government he wanted to target, he could have taken out some BATF guys as they came out of the building, or something like that, instead of blowing up all the women, children, secretaries, innocents, people in Oklahoma City, all the rest of it. It is a good question.
+Fine. I didn't mean to answer him. I meant for you to answer him.
+
+[01:04:15] Douglas Palaschak:  
+Okay, I got a quick answer.
+
+[01:04:16] Art Bell:  
+What the man's saying is, if it had been the federal government he wanted to target, he could have taken out some BATF guys as they came out of the building, or something like that, instead of blowing up all the women, children, secretaries, innocents, people in Oklahoma City, all the rest of it. It is a good question.
 
 [01:04:33] Douglas Palaschak:  
 Yes, well, I'm not in the killing business, so I really don't know what would have been the best way, and I certainly wouldn't have advocated any killing. So I'm really speculating here, but I'm thinking that had it been one or two people, the government could have covered it up or said that it was for some other reason and it was just a nutcake. And who really would deserve it? If you follow this to its logical conclusion, then you're suggesting that he kill the person who was ultimately responsible. And one of the rules of war, as I understand them, is you don't kill the leaders.
@@ -1453,10 +1459,16 @@ All right. Let's say for a second that you're not even defending McVeigh. And le
 Yes.
 
 [01:17:10] Caller 22 (Nick):  
-Okay. Fine. So say he's found guilty, then you shouldn't have any objections to him serving life imprisonment at hard labor rather than a life of rejection. Would you have an objection to that, then?
+Okay. Fine. So say he's found guilty, then you shouldn't have any objections to him serving life imprisonment at hard labor rather than a lethal injection. Would you have an objection to that, then?
 
 [01:17:25] Douglas Palaschak:  
-No, I don't think he should do hard labor either. I think he should be treated like a prisoner of war. Come home after the war.
+No, I don't think he should do hard labor either. I think he should
+
+[01:17:27] Caller 22 (Nick):  
+Why?
+
+[01:17:28] Douglas Palaschak:  
+be treated like a prisoner of war. Come home after the war.
 
 [01:17:29] Caller 22 (Nick):  
 Well, prisoners of war have POW camps. What's the difference?
@@ -1471,7 +1483,7 @@ During the war.
 I think he should be pardoned also.
 
 [01:17:38] Caller 22 (Nick):  
-Why should it be pardoned?
+Why should he be pardoned?
 
 [01:17:41] Douglas Palaschak:  
 Because the government drove him to do it by its inaction and by its war upon the people at Waco.
@@ -1998,8 +2010,24 @@ All right. So you're on the air. Let's have it.
 [01:43:02] Caller 31 (Lynn):  
 All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than I do Simpson's lawyers. He apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
 
-Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
+Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things.
 
+[01:43:51] Art Bell:  
+I- yeah.
+
+[01:43:51] Caller 31 (Lynn):  
+It isn't-
+
+[01:43:52] Art Bell:  
+Yes.
+
+[01:43:52] Caller 31 (Lynn):  
+It isn't- Huh? Yeah.
+
+[01:43:53] Art Bell:  
+Yes, yes, yes.
+
+[01:43:54] Caller 31 (Lynn):  
 Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he went to the place there and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
 
 [01:44:29] Art Bell:  
@@ -2266,7 +2294,13 @@ Yes, it's 805-653-6222. Or you can call me at 1-800-91-LAWYER.
 That's right. Well, thank you for this opportunity. You've been supremely fair, and I've enjoyed it. I appreciate you giving me this much time.
 
 [01:59:37] Art Bell:  
-Well, I did it for good reason. Thank you, Douglas. I'll be listening to your show tomorrow. Take care.
+Well, I did it for good reason. Thank you, Douglas.
+
+[01:59:41] Douglas Palaschak:  
+I'll be listening to your show tomorrow.
+
+[01:59:42] Art Bell:  
+Take care.
 
 I did it for a very good reason because I can't imagine in my wildest dreams, or at least I couldn't imagine any defense that could be reasonably raised in Mr. McVeigh's behalf, I don't consider what my guest just presented as a reasonable defense. I think he's going to get laughed out of court. I think that the whole thing is ridiculous.
 
@@ -2660,11 +2694,11 @@ No, you can't assume my answer. You can't assume my answer.
 [02:32:25] Art Bell:  
 Yes, I can do anything I want to do, and I assume that you think that just might be the case, because you said create chaos to justify repression, right?
 
-[02:32:35] Caller 44:  
-While you were talking,
+[02:32:36] Caller 44:  
+Well, you were talk- Well...
 
 [02:32:38] Art Bell:  
-Well, was, was-
+Was it, was that-
 
 [02:32:38] Caller 44:  
 I think there's a lot of chaos being created in our country, and the government is coming in and in the calvary, bringing the remedy.

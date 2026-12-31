@@ -637,7 +637,13 @@ But not very powerful. You can buy a handheld device now. It's 1,000 times more 
 You can listen. You can run your whole life from a little damn thing you can hold in your hand. That's hooked up to the internet. That's where it's going. And I just you know I sort of wonder what that means. I know you're not a sociologist or anything, but you know there are some people actually say that when they look at this revolution that we're right in the middle of right now, that it actually may prevent mankind from taking the next step, or maybe it is in itself the next step. But actually there are those who argue that because of this we won't evolve. I mean there will be ten major ideas in the world, and they'll be shared worldwide. All information will be shared, and there'll be so little isolation that we just won't move forward. We won't take the next evolutionary leap that we're supposed to otherwise take. I've heard that mentioned as a possibility. What do you think?
 
 [00:55:06] Howard Rheingold:  
-Well, you know what? I would contend that the very opposite is true. I'm not a sociologist.
+Well, you know what? I would contend that the very opposite is true.
+
+[00:55:10] Art Bell:  
+Maybe.
+
+[00:55:10] Howard Rheingold:  
+And I'm not a sociologist.
 
 [00:55:11] Art Bell:  
 Maybe it will.
@@ -1686,7 +1692,19 @@ They absolutely do. They're doing it now.
 Then there are all the cameras at the traffic lights. You travel. You go through a red light. The camera takes a picture of your license plate. Automatically recognizes the pattern of the numbers, looks it up in the database, and sends you a ticket. And you know they're doing that with faces now. Of course, the average American when they walk through the city.
 
 [02:20:55] Art Bell:  
-Oh, I know. I went to the Super Bowl last year. We'll talk about that in a second, Howard. We'll talk about that in a second. Anyway, listen, caller, thank you. The average American people have no idea how closely you guys are tracked now.
+Oh, I know. I went to the Super Bowl last year. We'll talk about that
+
+[02:20:57] Howard Rheingold:  
+Oh, yeah.
+
+[02:20:58] Art Bell:  
+In a second, Howard. We'll talk about that in a second. Anyway, listen, caller, thank you.
+
+[02:21:03] Caller 1:  
+Uh-huh.
+
+[02:21:03] Art Bell:  
+The average American people have no idea how closely you guys are tracked now.
 
 [02:21:07] Caller 1:  
 Don't have a clue.
@@ -1815,13 +1833,19 @@ Or what if you didn't even make a trip to a subversive website? What if some spa
 That's right.
 
 [02:26:06] Howard Rheingold:  
-You erase it from your hard disk, but the record that it was there remains.
+You erase it from your hard disk, but the record that it was there
+
+[02:26:09] Art Bell:  
+Remains.
+
+[02:26:10] Howard Rheingold:  
+Is there.
 
 [02:26:10] Art Bell:  
 Yeah,
 
 [02:26:11] Howard Rheingold:  
-And identity theft is a major.
+And identity theft is a major, major industry already.
 
 [02:26:14] Caller 2 (Larry):  
 I think that is where the controls have to come in. Is that stuff is in fact deleted? But then you'll always wonder: is it really, really deleted, or is it going in that mountain out Nevada along with the other stuff?
@@ -2031,31 +2055,19 @@ Yes.
 A million and a half of these Wi-Fi cards are sold every month, and it's just starting. We've got this grassroots communication network that's springing up, sort of the way the internet did. That's challenging these spectrum auctions. The FCC they're faced with these companies that have invested billions of dollars, and the government is taking in this money versus new technologies that are thousands or maybe even millions of times more efficient. So I have a chapter in Smart Mobs called Wireless Quilts. That talks about some of the people who are challenging this. You know, we have 450 sovereign nations within North America that are not governed by the FCC. They're called Indian reservations, and on those Indian reservations, it's hard to get telephone lines. It's not cost effective for the phone companies to run them there. Some of these folks who are challenging these regulations are setting up new radio technologies on the Indian reservations, and we're going to see conflicts emerge there.
 
 [02:41:44] Art Bell:  
-And you know, I haven't heard about that one yet, but it makes sense to me. That'll be another good reason for the Indian reservations to get in trouble with the federal government and other governments, right? But the federal government, I mean, they're going to come after the Indians for their spectrum, just the way they did for the land. I shouldn't laugh. Back to the phones. First-time caller line. You're on the air with Howard Rheingold.
+And you know, I haven't heard about that one yet, but it makes sense to me. That'll be another good reason for the Indian reservations to get in trouble with the federal government and other governments, right? But the federal government, I mean, they're going to come after the Indians for their spectrum, just the way they did for the land. I shouldn't laugh. Back to the phones. First-time caller line. You're on the air with Howard Rheingold. Hello.
 
-[02:42:07] Howard Rheingold:  
+[02:42:08] Caller 4:  
 Hello.
 
-[02:42:08] Art Bell:  
-Hello.
+[02:42:09] Art Bell:  
+Hi.
 
-[02:42:09] Caller 4:  
-Hi. Can you hear me?
-
-[02:42:10] Art Bell:  
-Hi. Can you hear me?
-
-[02:42:12] Caller 4:  
+[02:42:10] Caller 4:  
 Can you hear me?
 
-[02:42:13] Art Bell:  
-Can you hear me now?
-
-[02:42:14] Howard Rheingold:  
-Yes.
-
-[02:42:14] Art Bell:  
-I hear you, sir.
+[02:42:10] Art Bell:  
+Hi. Can you hear me? Can you hear me? Can you hear me now? Yes, we hear you, sir.
 
 [02:42:15] Caller 4:  
 Okay. I wanted to ask your guest. Can you pull up all websites on a wireless device?

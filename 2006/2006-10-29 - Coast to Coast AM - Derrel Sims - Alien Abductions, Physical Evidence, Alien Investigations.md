@@ -307,7 +307,7 @@ Well, it is phenomenal, but at that time we didn't have the kind of authority to
 Well, in from my viewpoint, from contacts I had within the within that agency, and one that still is there, and I can only say this, and my word is, you know, you it's that and fifty cents get you a bad cup of coffee, and it'll never get you to Starbucks. But in my opinion, they knew a lot more than the CIA and the FBI and other intelligence agencies. Simply due to their size and the fact that these people, they monitor so much that goes on. I mean, it's just, I mean, even the things that have been Bill Gates situation that with the little additions that were allowed to be placed in the new computer, so that those could be monitored in the event that it became legal. I mean, that's curious that that possibility is already there before they became law.
 
 [00:53:20] Art Bell:  
-Right, but they really did not have the kind of reach prior to 9/11 they have now.
+Right, but they really did not have the kind of reach prior to 9/11 they have now. You acknowledge that, right?
 
 [00:53:24] Derrel Sims:  
 That is true. That is true. But anyone, just by the sheer volume of a group that monitors activities in the United States for the most part, eight times the size of the Central Intelligence Agency is just that. That's just enormous. And for of course the big problem of all of it is the fact that information just flat was not shared, and that was almost our downfall in that whole business.
@@ -355,7 +355,19 @@ Well, they bite pretty hard, don't they?
 Oh, yes.
 
 [01:01:00] Derrel Sims:  
-I that doesn't bother me as much as, and I'll give you a perfect case in point here. This happened. A lady emailed me one night and said that she had met this guy and he was telling her all this great stuff and he had all kinds of highly classified, secret information from the CIA and that's where she he was getting all his stuff. And I said, Oh, I would be delighted to speak with him. And she arranged a meeting for us to get on the phone. And I said, "Well, man, I'm just delighted to meet you." He said, "Yeah, I'm just like you." And I said, well, great. You know, you probably did a lot of stuff I'd never even had an opportunity to do. I said, "could I ask you a couple of questions?" He said, "sure." I said, where'd you take your training? Quantico. I said, really? I said, funny, I never was there. I said, a lot of FBI stuff goes on there, doesn't it? I said, there's other training that takes place there too, other agencies, but that's not what we did. I said, so where did you finally get sent to? Well, I was a spy.
+I that doesn't bother me as much as, and I'll give you a perfect case in point here. This happened. A lady emailed me one night and said that she had met this guy and he was telling her all this great stuff and he had all kinds of highly classified, secret information from the CIA and that's where she he was getting all his stuff. And I said, Oh, I would be delighted to speak with him. And she arranged a meeting for us to get on the phone. And I said, "Well, man, I'm just delighted to meet you." He said, "Yeah, I'm just like you." And I said, well, great. You know, you probably did a lot of stuff I'd never even had an opportunity to do. I said, "could I ask you a couple of questions?" He said, "sure." I said, where'd you take your training? Quantico.
+
+[01:01:50] Art Bell:  
+Mm.
+
+[01:01:51] Derrel Sims:  
+I said, really?
+
+[01:01:52] Art Bell:  
+Hm.
+
+[01:01:52] Derrel Sims:  
+I said, funny, I never was there. I said, a lot of FBI stuff goes on there, doesn't it? I said, there's other training that takes place there too, other agencies, but that's not what we did. I said, so where did you finally get sent to? Well, I was a spy.
 
 [01:02:11] Art Bell:  
 Okay, well, that's enough of that.
@@ -562,10 +574,10 @@ The thing is huge. I've never seen one that big in the UFO phenomena. That's jus
 Yeah, I needed to scroll down. Yeah, I see you've got all kinds of scaling here. Okay, yeah, it's big. All right, holy smokes!
 
 [01:24:45] Derrel Sims:  
-And then when I saw that one of the young man with the hand across his chest, he woke up in the morning with that big print on his chest. I thought we may have the same guy here. So I,
+And then when I saw that one of the young man with the hand across his chest, he woke up in the morning with that big print on his chest. I thought we may have the same guy here. So I-
 
-[01:24:54] Art Bell:  
-How did this handprint get on the wall?
+[01:24:53] Art Bell:  
+Mm-hmm. How did this handprint get on the wall?
 
 [01:24:57] Derrel Sims:  
 The young man describes the entity even consciously at some of these events. Consciously, the entity leaning against the wall there, and of course, naturally, I talked to the mother. She was doing a lot herself, but I'd mentioned to her that we need to check this with a fluorescent lighting and different kinds of light, infrared and ultraviolet lighting. And she started doing this as best she could before I got there, and she actually took a marker and drew around the soot that was there to give an illustration of how much material was left on the wall. Obviously, we want to do DNA testing on that and find out if there's anything there that we need to know about.
@@ -915,7 +927,13 @@ The Raelians. Some of their people, in fact, as an MD and his wife came and spok
 Got it. All right. West of the Rockies, Mike in North Hollywood. You're on with Derrel Sims.
 
 [02:07:28] Caller 10 (Mike):  
-Good evening, Art. Good evening, Derrel.
+Good evening, Art.
+
+[02:07:30] Art Bell:  
+Good evening.
+
+[02:07:30] Caller 10 (Mike):  
+Good evening, Derrel.
 
 [02:07:31] Derrel Sims:  
 Yes, sir.

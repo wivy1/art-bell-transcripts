@@ -188,13 +188,31 @@ All right. Listen, I really now must leave the line. But thank-
 Okay.
 
 [00:29:32] Art Bell:  
-Thank you for your description and take care. Women. By the way, we had an interesting experience today. Every now and then, Ramona will go into town on some other mission, but on the way back, she will pick up our favorite McDonald's, and they have a new burger. Ramona, come tell me what it is again, please. I forget the name of it, but I should tell you so that you'll understand the rest of the story. McDonald's has a new burger that they make, and at any rate, she went in and ordered three of them, brought them home. Yes, a double deluxe.
+Thank you for your description and take care. Women. By the way, we had an interesting experience today. Every now and then, Ramona will go into town on some other mission, but on the way back, she will pick up our favorite McDonald's, and they have a new burger. Ramona, come tell me what it is again, please. I forget the name of it, but I should tell you so that you'll understand the rest of the story. McDonald's has a new burger that they make, and at any rate, she went in and ordered three of them, brought them home. Yes?
 
-[00:30:19] Ramona Bell:  
-I would never let you.
+[00:30:17] Ramona Bell:  
+Double Deluxe.
+
+[00:30:18] Art Bell:  
+A Double Deluxe.
+
+[00:30:18] Ramona Bell:  
+And I would never let you
+
+[00:30:20] Art Bell:  
+A dou-
+
+[00:30:20] Ramona Bell:  
+go up in a Vomit Comet.
 
 [00:30:22] Art Bell:  
-Oh yes, you will. Yes, you will. There's nothing unsafe about that. Go or close the door. A double veto power, my double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat.
+Oh yes, you will.
+
+[00:30:23] Ramona Bell:  
+No, I wouldn't.
+
+[00:30:23] Art Bell:  
+Yes, you will. There's nothing unsafe about that. Go or close the door. A double veto power, my double deluxe, a double deluxe, and these are relatively new, I think, with McDonald's, and so we think they're pretty good. And she brought home three of them. And I opened up the first one, and I looked down at it. Talk about disappointment! Here we've got, I think, a pickle, some lettuce, some kind of secret sauce, and maybe a little slice of tomato. But no meat.
 
 [00:31:06] Ramona Bell:  
 No meat.
@@ -266,10 +284,10 @@ But think about it. Think about what's enabling us to begin to see them. We stum
 Pretty incredible, but it could be caused because more and more cities are going to these energy saving lights. And it's the flutter speed of the light itself that's the timing of that.
 
 [00:32:57] Art Bell:  
-Yeah, but it's not. Right, I understand, but it's not. Thank you. It's not just the lights, as you pointed out. It's a computer. It's a flicker factor. It's frames per second. It's the speed at which you're seeing things. If we're talking about different frequencies here, when you begin seeing things at a slightly faster rate, you begin seeing what you couldn't see before, and they're all around us, and they're real. I don't have the slightest idea what they are, but they seem again. They seem aware that they can see us, and only shocked when we can apparently see them. So they coexisted with us, seeing us, which will sort of give you a case of goosebumps to begin with, right? But now we're beginning to see them, and oh, are they surprised? East of the Rockies, you're on the air. Hello,
+Yeah, but it's not. Right, I understand, but it's not. Thank you. It's not just the lights, as you pointed out. It's a computer. It's a flicker factor. It's frames per second. It's the speed at which you're seeing things. If we're talking about different frequencies here, when you begin seeing things at a slightly faster rate, you begin seeing what you couldn't see before, and they're all around us, and they're real. I don't have the slightest idea what they are, but they seem again. They seem aware that they can see us, and only shocked when we can apparently see them. So they coexisted with us, seeing us, which will sort of give you a case of goosebumps to begin with, right? But now we're beginning to see them, and oh, are they surprised? East of the Rockies, you're on the air. Hello? Hello?
 
-[00:33:59] Caller 3:  
-Hello, hello.
+[00:34:00] Caller 3:  
+Hello?
 
 [00:34:00] Art Bell:  
 Yes, you're on the air.
@@ -278,10 +296,10 @@ Yes, you're on the air.
 Hi, hi, Art. I've been a fan of yours for years.
 
 [00:34:04] Art Bell:  
-I will thank you.
+Oh, well, thank you.
 
 [00:34:05] Caller 3:  
-Glad you're back on, and I'm really interested in this. I've got three things that I brought. That I got two two books. I won't bring the name of the authors up.
+And glad you're back on, and I'm really interested in this. I've got three things that I brought. That I got two two books. I won't bring the name of the authors up.
 
 [00:34:14] Art Bell:  
 Why not? You can.
@@ -434,10 +452,10 @@ As in out-of-body travel.
 Out-of-body experience.
 
 [00:39:11] Art Bell:  
-That's been another theory that people have had about what it might be. But if it actually, it clearly said the word "boo." Boo.
+That's been another theory that people have had about what it might be. But if it actually, it clearly said the word "boo"?
 
 [00:39:19] Caller 4 (Ruth):  
-Yes, that's what hits me because I haven't heard any of your.
+Boo. Yes, that's what hits me because I haven't heard any of your.
 
 [00:39:24] Art Bell:  
 It was in a man's voice.
@@ -722,13 +740,13 @@ Okay. Well, you saw them when you were young, so there is an obvious reason for 
 Well, when I started college in the '90s, I was, of course, the International Research Academy is a unique academy in that it's geared towards extreme research, and it's unbelievable. I could have never imagined the sort of training.
 
 [00:54:44] Art Bell:  
-Well, Well, this is an extreme subject.
+Well, this is an extreme subject.
 
 [00:54:47] Morgan Spence:  
 Well, yes.
 
 [00:54:47] Art Bell:  
-Question about it?
+There's no question about it.
 
 [00:54:48] Morgan Spence:  
 Of course, and so my basically my theme throughout my education was that this was one of the main areas I studied the paranormal in general. But I couldn't help but notice the connection between the shadow people phenomenon and everything else, including out-of-body experiences, near-death experiences, also including extraterrestrial encounters and abductions and whatnot. So it really does. There seems to be a connection, and yet I think it's a mistake to assume that
@@ -2210,16 +2228,10 @@ Right.
 Day after my birthday.
 
 [02:53:58] Morgan Spence:  
-Oh.
+Oh, wow.
 
 [02:53:59] Art Bell:  
-Interesting.
-
-[02:54:00] Morgan Spence:  
-All right.
-
-[02:54:01] Art Bell:  
-And then it's going to be out in paperback form, is that correct?
+Interesting. All right. And then it's going to be out in paperback form, is that correct?
 
 [02:54:04] Morgan Spence:  
 Yes, I believe August.
@@ -3029,7 +3041,13 @@ Good night, and thank you, my friend. And on the international line, you are on 
 Calling from City of York in England.
 
 [03:35:01] Art Bell:  
-York, England. Yeah. Absolutely excellent. Glad to have you.
+York, England.
+
+[03:35:02] Caller 20 (Pete):  
+Yeah.
+
+[03:35:02] Art Bell:  
+Absolutely excellent. Glad to have you.
 
 [03:35:05] Caller 20 (Pete):  
 Nice, nice to be here. My name's Pete. I just had a couple of questions for you. I tend to listen to your program on a weekend via the internet.
@@ -3065,10 +3083,10 @@ No, but I don't get to go anywhere. You know, I have to be here every single nig
 All right.
 
 [03:36:23] Art Bell:  
-You never.
+You never-
 
 [03:36:23] Caller 20 (Pete):  
-That's just what I wanted to ask. Guy, it's been nice talking to you. Surprised to get through, actually.
+That's all- That's just what I wanted to ask, Art. It's been nice to talk to you. Surprised to get through, actually.
 
 [03:36:27] Art Bell:  
 Well, how's the weather in Jolly Old?

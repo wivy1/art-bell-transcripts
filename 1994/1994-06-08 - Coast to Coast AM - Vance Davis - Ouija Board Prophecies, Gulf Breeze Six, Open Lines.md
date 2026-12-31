@@ -652,7 +652,10 @@ Yeah. All right. All right. So, I guess I would like to hear some of the predict
 Well, 1996-that's the big one in California, supposedly. That's if we asked, well, how big will it be, and we were told if it could be measured, it'd measure 14.4 or higher.
 
 [00:27:19] Art Bell:  
-14.4 or higher.
+14.4.
+
+[00:27:21] Vance Davis:  
+Or higher, yeah.
 
 [00:27:21] Art Bell:  
 That would be tectonic plate separation.
@@ -664,13 +667,31 @@ Yes, that would make a bunch of islands. That would be George Scallion's predict
 Boy, I'll tell you, this is true, Vance. Everybody who's making predictions and prophecy, or whatever name you want to attach to it, they're all-they all seem to be predicting big Earth changes prior to 2000 or right around 2000.
 
 [00:27:49] Vance Davis:  
-Yes, and I've done some scientific research. The thing is, the Earth has been very quiet for probably close to 2,000 years, and we're hitting. Even scientists at University of Mexico say we're hitting a period of highly active Earth changes. You know, we just had another major earthquake in Belize, I believe,
+Yes, and I've done some scientific research. The thing is, the Earth has been very quiet for probably close to 2,000 years, and we're hitting. Even scientists at University of New Mexico say we're hitting a period of highly active Earth changes.
+
+[00:28:05] Art Bell:  
+Mm-hmm.
+
+[00:28:06] Vance Davis:  
+You know, we just had another major earthquake in Belize, I believe.
+
+[00:28:10] Art Bell:  
+Uh-
+
+[00:28:10] Vance Davis:  
+7.5.
 
 [00:28:11] Art Bell:  
-7.5. Ah, that was it, Belize. I know it was somewhere near. I saw it on the map on CNN earlier. They were showing a map of Peru, so it's somewhere close.
+Ah, that- was it Belize? I know it was somewhere near. I saw it on the map on CNN earlier. It was-
+
+[00:28:19] Vance Davis:  
+Yeah.
+
+[00:28:19] Art Bell:  
+They were showing a map of Peru, so it's somewhere close.
 
 [00:28:22] Vance Davis:  
-It's somewhere near. Yeah, Colombia just had one the day before. Now, from what I understand, as for the Los Angeles earthquake on January 17th, on Sightings, which a lot of people, Sightings. You know how TV works; they tend to change words. First was supposed to be an LA earthquake, a large earthquake that's going to do a lot of damage, but very little death. Soon after that, I see it for probably within six or eight months. There's supposed to be an earthquake in Seattle, Washington, a 5.4 or higher. Now we were just told Seattle earthquake 5.4 or higher. That will in turn set off Mount Rainier. Now Mount Rainier, from what I understand from some sources up there, they've closed off some of the park roads. Art
+It's somewhere in there. Yeah, Colombia just had one the day before. Now, from what I understand, as for the Los Angeles earthquake on January 17th, on Sightings, which a lot of people, Sightings. You know how TV works; they tend to change words. First was supposed to be an LA earthquake, a large earthquake that's going to do a lot of damage, but very little death. Soon after that, I see it for probably within six or eight months. There's supposed to be an earthquake in Seattle, Washington, a 5.4 or higher. Now we were just told Seattle earthquake 5.4 or higher. That will in turn set off Mount Rainier. Now Mount Rainier, from what I understand from some sources up there, they've closed off some of the park roads. Art
 
 [00:29:05] Art Bell:  
 They have?
@@ -2793,7 +2814,16 @@ And maybe I'm just being affected by all of my guests. I talk to a lot of prophe
 On the toll-free line, you're on the air. Hello.
 
 [01:50:08] Caller 18:  
-Yes, hi, Art. Hi. I want to talk about all the predictions of the end of the world. It seems like there's a lot of them coming. There's a Bible teacher from Alameda, California, that says the world will end sometime after September 6th of this year.
+Yes, hi, Art.
+
+[01:50:09] Art Bell:  
+Hi.
+
+[01:50:10] Caller 18:  
+I want to talk about all the predictions of the end of the world. It seems like there's a lot of them coming. There's a Bible teacher from Alameda, California, that says the world will end sometime after September 6th of this year.
+
+[01:50:21] Art Bell:  
+Mm.
 
 [01:50:22] Caller 18:  
 And the Maoris in Australia aren't having any more children because they say that the world will end.
@@ -2802,33 +2832,36 @@ And the Maoris in Australia aren't having any more children because they say tha
 Is that right?
 
 [01:50:29] Caller 18:  
-Yes.
+Yes, uh-huh.
 
 [01:50:30] Art Bell:  
 Well, I don't think I'd be inclined to give up on it like that myself.
 
-[01:50:35] Caller 18:  
-Well, you never know what's going to happen anyway.
+[01:50:34] Caller 18:  
+Uh-huh. Well, you never know what's going to happen anyway.
 
 [01:50:37] Art Bell:  
 Well, you never know, but I mean, you're only around here in life one time, so what if you're wrong?
 
-[01:50:43] Caller 18:  
-Huh. And there's a group of Orthodox Jews who say the Messiah will be here any minute.
+[01:50:42] Caller 18:  
+Uh-huh. And there's a group of Orthodox Jews who say the Messiah will be here any minute.
 
 I mean, you know, it's kind of amazing, though.
 
 [01:50:48] Art Bell:  
 I know, and there are people saying that the Antichrist is alive now.
 
+[01:50:52] Caller 18:  
+Uh-huh.
+
 [01:50:52] Art Bell:  
-Huh. I've heard it all.
+I've heard it all.
 
 [01:50:54] Caller 18:  
-But I mean, I've never heard it like this before.
+But I mean, I've never heard it like this before. I mean-
 
 [01:50:56] Art Bell:  
-I well, I never have either.
+I- well, I never have either.
 
 [01:50:58] Caller 18:  
 It always used to be scruffy people in the park who used to yell Bible verses at you.
@@ -3418,7 +3451,13 @@ Lastly.
 On Korea. First of all, I think the administration is doing an excellent job in this particular area.
 
 [02:14:59] Art Bell:  
-They are. What do you really like about their policy, Charlie?
+They are. What do you-
+
+[02:14:59] Caller 25 (Charlie Liberal):  
+First of all-
+
+[02:15:00] Art Bell:  
+What do you really like about their policy, Charlie?
 
 [02:15:02] Caller 25 (Charlie Liberal):  
 Well, first of all, the Koreans are lying. Okay, they're bluffing. First of all, they're not going to start a war with Japan. But what Clinton realizes is that you cannot let these guys develop nuclear bombs unchecked.
@@ -3466,10 +3505,16 @@ I would go now. They talking too much about wanting to you know like go to war w
 Well, look, they said they would go to war with us if we imposed sanctions. They're simply applying the same measure to Japan. They're saying to Japan, if you go along with the sanctions, then you're in trouble with us too. Now they're biting off an awfully big piece. It seems to me.
 
 [02:17:43] Caller 26 (Sean):  
-Well, what's made me do the thinking is I'm sitting here working nights, and I got the American flag sitting right in front of me, and I'm looking at the red stripe, thinking of all the blood that has been lost to this country, and I wouldn't mind putting my blood on the line for this country. The president, I really wouldn't want to go to war with him as commander in chief, but if need be, I would. I have a couple questions for you, though.
+Well, what's made me do the thinking is I'm sitting here working nights, and I got the American flag sitting right in front of me, and I'm looking at the red stripe, thinking of all the blood that has been lost to this country, and I wouldn't mind putting my blood on the line for this country. The president, I really wouldn't want to go to war with him as commander in chief, but
+
+[02:18:06] Art Bell:  
+Mm-hmm.
+
+[02:18:07] Caller 26 (Sean):  
+If need be, I would. I have a couple questions for you, though.
 
 [02:18:10] Art Bell:  
-Do you know?
+Do you now?
 
 [02:18:11] Caller 26 (Sean):  
 Okay, Vance was talking about something about Colorado. What is the key thing with Colorado nowadays? He's saying.
@@ -3736,7 +3781,7 @@ Security number address.
 That's right. Tracking
 
 [02:28:25] Caller 29:  
-Like that.
+Stuff like that.
 
 [02:28:25] Art Bell:  
 It's and more. Tracking information.
@@ -3923,7 +3968,13 @@ Well, I don't know how you could get more fantastic than skyscrapers on the side
 Things like atmosphere, lakes, rivers, and structures that are currently in use, not just artifacts.
 
 [02:36:55] Art Bell:  
-That doesn't sound lakes, air, atmosphere on the moon.
+That doesn't sound- Lakes? Air? Atmosphere?
+
+[02:36:59] Caller 31 (Dan):  
+Yeah.
+
+[02:36:59] Art Bell:  
+On the moon? The far side of the moon?
 
 [02:37:02] Caller 31 (Dan):  
 I know it's pretty hard to believe,

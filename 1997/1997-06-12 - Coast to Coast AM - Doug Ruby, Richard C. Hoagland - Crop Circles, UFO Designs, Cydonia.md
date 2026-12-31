@@ -424,7 +424,13 @@ Kinds of faxes I'm getting say things like "Wow," and "astounding," and things I
 Thanks,
 
 [00:49:12] Art Bell:  
-Doug. Let's try this one more time. The simple form. You tried to figure out what crop circles were, and in doing so, you explained that you went to what was it, SeaWorld, or one of those places where they trained dolphins? Oh no, here in Las Vegas.
+Doug. Let's try this one more time. The simple form. You tried to figure out what crop circles were, and in doing so, you explained that you went to what was it, SeaWorld, or one of those places-
+
+[00:49:30] Doug Ruby:  
+Yeah.
+
+[00:49:30] Art Bell:  
+Where they trained dolphins? Oh no, here in Las Vegas.
 
 [00:49:33] Doug Ruby:  
 Yeah, it was there in Vegas.
@@ -604,7 +610,13 @@ Again, going back, how did you first decide to spin these things? I mean, you kn
 Do you want me to talk about the dolphins a bit, or are we past that?
 
 [01:10:30] Art Bell:  
-Well, in a way, I guess we're past that. Okay. But I mean, how did you get from the dolphins and the simplicity to the spinning?
+Well, in a way, I guess we're past that.
+
+[01:10:32] Doug Ruby:  
+Okay.
+
+[01:10:33] Art Bell:  
+But I mean, how did you get from the dolphins and the simplicity to the spinning?
 
 [01:10:38] Doug Ruby:  
 Okay. The dolphin show indicated to me because no one had even come close to deciphering these things. The mystery was around the world at that time, and no one knew what was going on. And I said, why hasn't anyone touched this thing? And I made the analogy here on the planet and said, a dolphin show. They're all looking at all these crop circles at once, all this profusion of formations, and a dolphin show. The trainer and a dolphin. It takes years for them to get to the point from working from basics on up to where they can put on this complex show. And I said, I must look just as the dolphins and the trainers began with the simple, and from there I found the very simplest formation that I could, and this was just a circular formation, a ring formed in the wheat or in the grain, and with a center, let's call it a dot, circle in the solid center circle in it, and then two rings on the outside that were split. In other words, half a ring on one side, half of it on the other, and it was a gap between it.
@@ -655,9 +667,21 @@ To proceed on here, the pictograms are large, and from these I understood immedi
 In other words, you actually took a compilation of these crop circles, and you put them together and spun them. And what you ended up with-how many crop circles were involved in that experiment?
 
 [01:15:26] Doug Ruby:  
-Now, in all but the first one, you're spinning one one one formation. This is a pictogram. It's a complex structure.
+Now, in all but the first one, you're spinning one one one formation.
+
+[01:15:32] Art Bell:  
+Right.
+
+[01:15:33] Doug Ruby:  
+This is a pictogram. It's a complex structure.
 
 [01:15:35] Art Bell:  
+Yes, sir.
+
+[01:15:35] Doug Ruby:  
+Okay?
+
+[01:15:36] Art Bell:  
 Yes, sir.
 
 [01:15:37] Doug Ruby:  

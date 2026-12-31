@@ -1580,7 +1580,7 @@ The military obviously still is in possession of your property, yes?
 Well, I'm, you know, we have been saying military, we have been saying government,
 
 [01:19:18] Art Bell:  
-Whatever, whoever they are, they've got.
+Whatever, whoever they are, they've got it, right?
 
 [01:19:21] Mel Waters:  
 There is someone in possession of the property, yes.
@@ -2600,7 +2600,7 @@ It acted like a fuel.
 It looked it will look like if I understand combustion, it was like it was doing combustion in a different way than we would attribute combustion to mixing air with fuel and creating heat and flame. It was but it was doing kind of the same thing, is what I'd like to say. And it's been burning like that since. Again, burning is the wrong word, but that's all I got for it. I don't know how to describe this process since early September.
 
 [01:54:57] Art Bell:  
-Hi,
+Ay yi yi.
 
 [01:54:58] Mel Waters:  
 Again, a guy has he took about a coffee can's worth of this stuff, and put it took it home and put it in his wood stove in his cabin. You know, no wood in there.
@@ -2861,10 +2861,10 @@ Yeah, for sheep.
 Yeah, I would say that's about size of a-
 
 [02:05:02] Mel Waters:  
-Yeah, I'm no sheep expert, but you know if I had to say how much does that sheep look like, weighs about 150, 125 pounds.
+Yeah, I'm no sheep expert, but you know if I had to say how much does that sheep look like, weighs about 150, 125 pounds. Anyway, we take the-
 
 [02:05:08] Art Bell:  
-Anyway, are you telling me you did this?
+Are you telling me you did this?
 
 [02:05:11] Mel Waters:  
 I'm telling you that we well first.
@@ -3269,7 +3269,13 @@ Well, we left it there, and it began to you know just kind of looked at us there
 Is that what they did?
 
 [02:22:05] Mel Waters:  
-No, basically cooler heads prevailed. The thing was moving around on a table, and it finally moved to the edge of the table. Yeah, it was kind of like struggling, but it got to the edge of the table.
+No, basically cooler heads prevailed. The thing was moving around on a table, and it finally moved to the edge of the table.
+
+[02:22:13] Art Bell:  
+Yeah.
+
+[02:22:13] Mel Waters:  
+It was kind of like struggling, but it got to the edge of the table.
 
 [02:22:16] Art Bell:  
 Yeah,
@@ -3497,10 +3503,10 @@ I think it was the seal. The seal. I described this thing as this huge tumor, an
 Gotcha.
 
 [02:33:14] Mel Waters:  
-And I handled
+And I handled this-
 
 [02:33:17] Art Bell:  
-Well, that's right. You did,
+Well, that's right. You did.
 
 [02:33:19] Mel Waters:  
 And I smelled the ozone from it, and it just the look that it gave me. There was something going on. I didn't. I can't say. Look, I was communing with the seal, and I was, you know, had this conversation with this seal. No, I can't say that. But what I can say is that I had this feeling of such incredible compassion from this seal that ultimately went back into the hole. We just said, you know, that was it.
@@ -3560,7 +3566,7 @@ Not that you produced anyway. I think.
 Well, nothing that I have done. There are no Mel's Hole diaper pails or anything like that. I mean, to me,
 
 [02:38:24] Art Bell:  
-Mel's Hole diaper pail. Who's on that one?
+Mel's Hole diaper pail. Who thought that one up?
 
 [02:38:28] Mel Waters:  
 Well, I mean, you know, they will commercialize everything in the world, and I have no part of this. This has been just an extraordinary ride for me. Okay, it's been like nothing I could have ever imagined in anyone's life. To go where I been, to be where I was, to go up, to go down, to be in the presence of such a an amazing thing, and my only goal is to leave a permanent record of what happened.

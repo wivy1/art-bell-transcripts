@@ -872,10 +872,16 @@ and the hurdle records and the running records?
 I remember.
 
 [00:51:53] Richard C. Hoagland:  
-If gravity is lower, you. I mean?
+If gravity is lower-
+
+[00:51:56] Art Bell:  
+Mmm.
+
+[00:51:57] Richard C. Hoagland:  
+See what I mean?
 
 [00:52:00] Art Bell:  
-This is like having an NFL team that plays at 5,000 feet come down and play at sea level.
+Is this like having an NFL team that plays at 5,000 feet come down and play at sea level?
 
 [00:52:06] Richard C. Hoagland:  
 Yep. Now you start looking at sports records all over the world, and we notice a very interesting trend curve.
@@ -1712,22 +1718,19 @@ All right?
 Yep.
 
 [01:39:03] Richard C. Hoagland:  
-Life is not totally predictable, and models that claim that what's going on now is going to go on forever are frankly not science. They're wishful thinking. My intuition is of you know it has two components. The bad news is things are definitely changing, not changing for the better. The good news is if we figure this out, we understand it, we can intervene. In other words, the bottom line here, Art, is that we have got to go from type zero to type one
+Life is not totally predictable, and models that claim that what's going on now is going to go on forever are frankly not science. They're wishful thinking. My intuition is of you know it has two components. The bad news is things are definitely changing, not changing for the better. The good news is if we figure this out, we understand it, we can intervene. In other words, the bottom line here, Art, is that we have got to go from type zero to type one and damn quickly.
 
 [01:39:35] Art Bell:  
-And damn quickly.
-
-[01:39:35] Richard C. Hoagland:  
-I know.
-
-[01:39:35] Art Bell:  
-I understand what it is you
+I know. I understand what it is you-
 
 [01:39:37] Richard C. Hoagland:  
-Control these forces, and the model predicts how we can do it.
+Control these forces.
 
-[01:39:40] Richard C. Hoagland:  
-And how much time have we got in this segment?
+[01:39:38] Art Bell:  
+Sure.
+
+[01:39:39] Richard C. Hoagland:  
+And the model predicts how we can do it. And how much time have we got in this segment?
 
 [01:39:43] Art Bell:  
 Enough for me to ask you that question again, and the question is: at present rates of change, assuming that the curve continues for another say thousand years,
@@ -1874,7 +1877,19 @@ Okay. That means that somebody has built a technology to control gravity. The on
 Yes,
 
 [01:49:01] Richard C. Hoagland:  
-Around a vehicle, yes, to one that changes g artificially around a planet that basically ducts the energy away from the habitable zones to places where no one is living. In other words, going from type zero to type one. Now, if we had to start from scratch, if we had to figure it out, build the tools to make the tools to make the tools to make the machines, yep. There's no chance. But the fact is that because of the Cold War, we've had both sides pitted against each other, the best and the brightest, for 50 years. And I strongly believe that what we're seeing on these videos, STS-80, STS-48, etc., is a hyper-dimensional technology, ours in part, which if we scale it up, if we make it public, if we get the generals and the colonels and the you know the physicists working on these super black projects to come clean and fess up to what they're doing and what they what toys they have created in doing it, then we can have mainstream people apply that knowledge, which right sits in front of us. It's demonstrable. It works. They may not know how it works, but if you got something that works, it's a short step to figure out how. The hardest part is making it work, and by having models that we built, even if we don't know totally how they work, or maybe we back engineered alien technology. I mean, there is that story floating around, right?
+Around a vehicle,
+
+[01:49:03] Art Bell:  
+Yes.
+
+[01:49:03] Richard C. Hoagland:  
+To one that changes g artificially around a planet that basically ducts the energy away from the habitable zones to places where no one is living. In other words, going from type zero to type one. Now, if we had to start from scratch, if we had to figure it out, build the tools to make the tools to make the tools to make the machines,
+
+[01:49:24] Art Bell:  
+Yep.
+
+[01:49:25] Richard C. Hoagland:  
+There's no chance. But the fact is that because of the Cold War, we've had both sides pitted against each other, the best and the brightest, for 50 years. And I strongly believe that what we're seeing on these videos, STS-80, STS-48, etc., is a hyper-dimensional technology, ours in part, which if we scale it up, if we make it public, if we get the generals and the colonels and the you know the physicists working on these super black projects to come clean and fess up to what they're doing and what they what toys they have created in doing it, then we can have mainstream people apply that knowledge, which right sits in front of us. It's demonstrable. It works. They may not know how it works, but if you got something that works, it's a short step to figure out how. The hardest part is making it work, and by having models that we built, even if we don't know totally how they work, or maybe we back engineered alien technology. I mean, there is that story floating around, right?
 
 [01:50:28] Art Bell:  
 Sure.
@@ -2459,10 +2474,16 @@ Yes,
 He paused because of the nuclear threat. I probably am in the minority when I say that I don't think it's a bad idea in the short term that both Pakistan and India have quote the bomb.
 
 [02:27:18] Art Bell:  
-Yeah, I've thought about that myself. Well, if India has it, then if India
+Yeah, I've thought about that myself. Well, if India has it, then if India-
 
-[02:27:22] Richard C. Hoagland:  
-Obviously easy to demonstrate how terrible that even madmen. We're not talking terrorists now. Remember, these are two nations that have national interests. They're not like Saddam Hussein. Saddam Hussein's interests are deviant
+[02:27:20] Richard C. Hoagland:  
+'Cause it's so terrible, and it's now so obviously easy to demonstrate how terrible, that even madmen- We're not talking terrorists now. Remember,
+
+[02:27:28] Art Bell:  
+Yeah.
+
+[02:27:28] Richard C. Hoagland:  
+these are two nations that have national interests. They're not like Saddam Hussein. Saddam Hussein's interests are deviant
 
 [02:27:35] Art Bell:  
 Yes.

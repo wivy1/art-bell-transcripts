@@ -74,10 +74,16 @@ Yeah, it did, and I went there. I worked for PR and worked in PR, and the first 
 Ah, it must been a lot of fun.
 
 [00:10:22] John Lear:  
-But I wanted to fly more, and I couldn't fly because I wasn't qualified as a test pilot, so I moved to Opa-locka, Florida, and worked as the editor for an aviation news magazine called Aero News, which we moved out to El Segundo in California, and that folded. And I went to work for as a flight instructor at Hawthorne Airport, and then Van Nuys, and was finally hired at the Flying Tiger Line to fly their Learjet. And this was in 1964. There was another guy there, an old pilot that was actually the chief pilot of the executive division who I worked for. And in November of '65, he crashed with seven people on board just outside of Palm Springs, and it was a really terrible accident. It was entirely his fault, not the airplane's fault. But anyway, I ended up running that part of the executive.
+But I wanted to fly more, and I couldn't fly because I wasn't qualified as a test pilot, so I moved to Opa-locka, Florida, and worked as the editor for an aviation news magazine called Aero News, which we moved out to El Segundo in California, and that folded. And I went to work for as a flight instructor at Hawthorne Airport, and then Van Nuys, and was finally hired at the Flying Tiger Line to fly their Learjet. And this was in 1964. There was another guy there, an old pilot that was actually the chief pilot of the executive division who I worked for. And in November of '65, he crashed with seven people on board just outside of Palm Springs, and it was a really terrible accident. It was entirely his fault, not the airplane's fault.
+
+[00:11:12] Art Bell:  
+Hmm.
+
+[00:11:13] John Lear:  
+But anyway, I ended up running that part of the executive.
 
 [00:11:16] Art Bell:  
-So you flew the Learjet for how long?
+So you flew the Learjet for how long, John?
 
 [00:11:20] John Lear:  
 Well, let's see. I got checked out in '64, so I haven't flown it recently. But that's 40 years. I had 1,800 hours in the airplane, which is not a lot. There are Learjet pilots around with 15,000 and 20,000 hours of Learjet.
@@ -1436,7 +1442,7 @@ Yeah, he's talking about the Earth being towed, right?
 No, the moon.
 
 [01:57:42] Caller 3 (Mike):  
-I mean, excuse me. The moon being towed. Was the Earth towed too?
+What if- I mean, excuse me. The moon being towed. Was the Earth towed too?
 
 [01:57:50] John Lear:  
 I don't know.
@@ -2054,7 +2060,13 @@ Absolutely.
 Yeah. Okay. First-time caller line, you're on the air with John Lear and Art Bell. Good morning.
 
 [02:37:00] Caller 11 (Matt):  
-Hi. Hi. My name is Matt. Yeah, I had a question for you. I was wondering if you knew anything about the Yellow Book project, like where they captured an alien from Roswell and they interrogated him and wrote all the files in the Yellow Book.
+Hi.
+
+[02:37:00] Art Bell:  
+Hi.
+
+[02:37:01] Caller 11 (Matt):  
+My name is Matt. Yeah, I had a question for you. I was wondering if you knew anything about the Yellow Book project, like where they captured an alien from Roswell and they interrogated him and wrote all the files in the Yellow Book.
 
 [02:37:17] Art Bell:  
 Okay. You know what? I think John actually knows a lot of the story of the aliens that did come into the possession of our government. You know something about that, right, John?

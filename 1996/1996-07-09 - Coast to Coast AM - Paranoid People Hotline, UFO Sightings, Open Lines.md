@@ -1990,7 +1990,13 @@ I've got one quick question for you before we're going to break here at the top 
 Yes.
 
 [01:26:20] Art Bell:  
-If the face on the moon were sticking its tongue out on Mars, how would you interpret that?
+If the face on the moon were sticking its tongue out-
+
+[01:26:24] Caller 25:  
+On Mars.
+
+[01:26:25] Art Bell:  
+How would you interpret that?
 
 [01:26:26] Caller 25:  
 It's sticking my tongue out at me?
@@ -1999,13 +2005,13 @@ It's sticking my tongue out at me?
 Yeah. If the face on well, at all of us. I mean, if the face on Mars was sticking out its tongue, how would you interpret that? I'll let you think about that, and then you can tell us about anti-gravity after the news. How's that?
 
 [01:26:40] Caller 25:  
-All right. All right.
+All right.
 
 [01:26:41] Art Bell:  
-Stay right there while we trace your number.
+All right. Stay right there while we trace your number. Okay?
 
 [01:26:44] Caller 25:  
-Okay.
+Okay, thanks.
 
 [01:26:44] Art Bell:  
 All right. Good.
@@ -2581,7 +2587,7 @@ Yes.
 And in it, it says that you know SETI is more or less putting a strain on the validity of these landforms in you know three ways. Number one, the Mars messages aren't radio signals, which you know SETI usually uses for you know you know verification.
 
 [01:47:17] Art Bell:  
-Well, that's the only things that he's doing, sir. They're looking with radio telescopes.
+Well, that's the only thing SETI's doing, sir. They're looking with radio telescopes.
 
 [01:47:21] Caller 30 (Steve):  
 Yeah, yeah, right. And number two, they're not from deep space, which they usually look. They're they always look into deep space.
@@ -3882,7 +3888,7 @@ Right.
 This is what the
 
 [02:26:59] Art Bell:  
-I, they didn't post it in the post office or anything, right?
+I mean, they didn't post it in the post office or anything, right?
 
 [02:27:02] Caller 44 (Dick):  
 I beg your pardon.

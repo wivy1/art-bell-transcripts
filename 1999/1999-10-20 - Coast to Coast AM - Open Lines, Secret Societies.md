@@ -1871,9 +1871,9 @@ Oh yeah, we. It's a rigorous process to get in.
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here, Mr. Gorder. The declawed gerbil. My butt. That. That I should have said. International line. You're on the air. Hello.
 
 [01:25:54] Caller 11:  
-Hey, Archie.
+Hi, Art. How you doing?
 
-[01:25:54] Art Bell:  
+[01:25:59] Art Bell:  
 God. I didn't even hit the button. How you doing?
 
 [01:26:03] Caller 11:  

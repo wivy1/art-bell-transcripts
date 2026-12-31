@@ -733,7 +733,7 @@ Our death gate.
 I can't make that out. Tell me what it says, and then let me listen again.
 
 [00:36:09] Barbara McBeath:  
-It says
+It says our-
 
 [00:36:09] Art Bell:  
 It's a whisper.
@@ -1309,7 +1309,13 @@ Ideally, I wouldn't, because
 I have no idea.
 
 [01:01:41] Brendan Cook:  
-The only thing I can come up with is just not pleasant. So us being there, I think, was keeping this thing around.
+The only thing I can come up with is-
+
+[01:01:43] Art Bell:  
+Yeah.
+
+[01:01:43] Brendan Cook:  
+Just not pleasant. So us being there, I think, was keeping this thing around.
 
 [01:01:51] Art Bell:  
 Meaning your presence
@@ -1632,7 +1638,7 @@ We want to go too. We want to go too.
 Okay, got it that time, thank you. And I know that even you, when you take these things home, you have to listen sometimes, multiple times to understand what's being said. Or maybe you've been listening to ghost voices so long that that's not the case. You tell me.
 
 [01:17:03] Brendan Cook:  
-No, the fights that we have been in,
+No, the fights that we have been in around-
 
 [01:17:06] Barbara McBeath:  
 Five of us,

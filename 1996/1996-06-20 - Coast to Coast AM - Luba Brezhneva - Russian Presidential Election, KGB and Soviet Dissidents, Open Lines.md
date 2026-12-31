@@ -435,7 +435,13 @@ Yes, something dangerous. Do you know whether any nuclear weapons have yet left 
 [00:44:57] Luba Brezhneva:  
 Most of them are out of the control. What really happened? I would like to explain to Americans. Before, I mean, there's the time of my uncle, two ideologically opposed superpowers kept nuclear weapons under strict control. The danger of war was more of a psychological threat than anything else. But now the situation changed, and the likelihood of an explosion at any point of the planet is extremely tangible and concrete. And I would like to explain explain why. First of all, most some of people, I mean, there's the people who belong to the Russian corruption. They made their first money selling, selling the natural resources and the nuclear materials. Nuclear materials was one of the favorite articles. Commerce, of course.
 
-Yeah, the enormous quantities of these materials are being stolen and sold on the black market to the different countries like Pakistan and China, and there does exist the demand for the nuclear weapons. Many states and terrorist groups are capable of constructing and simple nuclear device. So, second point that's really I'm concerned about is on the territory of the former Soviet Union. First of all, I already mentioned that they have more than 16 millions of warheads. So, on the territory of the former Soviet Union, particularly in the Barents Sea, on the Pacific coast of Russia, unused and unneeded nuclear submarines are being stationed. And their condition is dangerous, leaving no doubt that sooner or later one of them will explode, and this it will be the second the second Chernobyl, and this is a threat not for the not only on Russia but for the whole world.
+Yeah, the enormous quantities of these materials are being stolen and sold on the black market to the different countries like Pakistan and China, and there does exist the demand for the nuclear weapons. Many states and terrorist groups are capable of constructing and simple nuclear device. So, second point that's really I'm concerned about is on the territory of the former Soviet Union. First of all, I already mentioned that they have more than 16 millions of warheads. So, on the territory of the former Soviet Union, particularly in the Bay Nakhodka, on the Pacific coast of Russia,
+
+[00:46:37] Art Bell:  
+Yes.
+
+[00:46:37] Luba Brezhneva:  
+Unused and unneeded nuclear submarines are being stationed. And their condition is dangerous, leaving no doubt that sooner or later one of them will explode, and this it will be the second the second Chernobyl, and this is a threat not for the not only on Russia but for the whole world.
 
 [00:47:00] Art Bell:  
 Yes,
@@ -1279,7 +1285,13 @@ Yeah, you know,
 Wait a minute, wait a minute, and he blew it. That's all there is to it. I was a big Perot supporter. I voted for Perot, even even after he quit like an idiot, and then came back again. And that's where he blew it. You know, he was leading everybody. If he'd really had his act together, if he'd have been the right guy, he could have done it. That would have been the year.
 
 [01:50:51] Caller 15 (Joe):  
-Yeah, I agree. I agree totally. But I'm thinking that maybe not lost Perot, but some independent, somebody that's out there. Who? You know, I don't know who. They're out there. They're out there. They're the people with the money, and they're the people that are complaining. You know, hey, let's get somebody in there that isn't going to be, you know, tempted by special interests or, you know, these other groups, and can actually run the show. You know,
+Yeah, I agree. I agree totally. But I'm thinking that maybe not Ross Perot, but some independent, somebody that's out there.
+
+[01:50:58] Art Bell:  
+Who?
+
+[01:50:58] Caller 15 (Joe):  
+You know, I don't know who. They're out there. They're out there. They're the people with the money, and they're the people that are complaining. You know, hey, let's get somebody in there that isn't going to be, you know, tempted by special interests or, you know, these other groups, and can actually run the show. You know,
 
 [01:51:13] Art Bell:  
 I'm with you.

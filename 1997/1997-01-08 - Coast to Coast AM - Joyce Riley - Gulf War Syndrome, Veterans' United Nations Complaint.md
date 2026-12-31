@@ -145,7 +145,13 @@ Some of them are. Some of the VA doctors also are. Now, here's where I think the
 I understand because about 80% are now out.
 
 [00:24:58] Joyce Riley:  
-Correct. In fact, it's. I think it's up around 600,000 out of the 700,000 are out now. So what we need to look at are the VA doctors. Now, I got a phone call from one of those today, and Dr. Leisure said that I could use her name, and she said that she cannot believe the incorrect information that came out in the studies today. She is appalled by that. She has gone on record to say that this is a communicable illness. I received several letters from her on VA letterhead, and in fact, I just received one from her, and she said that you may tell people that there is one doctor in Hershey, Pennsylvania, who is attempting to get the word out. But she has been threatened with firing, just as Dr. Baumzweiger was fired or told he can no longer treat Gulf War veterans at the Los Angeles VA. So any physician so far that has talked about this within the military or within the VA system has been reprimanded. We don't have any system of redress right now where they can be heard, and that's the sad part. So what you're hearing is really government study information, government information, and those people that are coming out are being chastised.
+Correct. In fact, it's. I think it's up around 600,000 out of the 700,000 are out now.
+
+[00:25:04] Art Bell:  
+Wow.
+
+[00:25:04] Joyce Riley:  
+So what we need to look at are the VA doctors. Now, I got a phone call from one of those today, and Dr. Leisure said that I could use her name, and she said that she cannot believe the incorrect information that came out in the studies today. She is appalled by that. She has gone on record to say that this is a communicable illness. I received several letters from her on VA letterhead, and in fact, I just received one from her, and she said that you may tell people that there is one doctor in Hershey, Pennsylvania, who is attempting to get the word out. But she has been threatened with firing, just as Dr. Baumzweiger was fired or told he can no longer treat Gulf War veterans at the Los Angeles VA. So any physician so far that has talked about this within the military or within the VA system has been reprimanded. We don't have any system of redress right now where they can be heard, and that's the sad part. So what you're hearing is really government study information, government information, and those people that are coming out are being chastised.
 
 [00:26:10] Art Bell:  
 Speaking of that, are you in trouble?
@@ -180,7 +186,7 @@ All right, let me learn a little bit about Mycoplasma incognitus. What is it?
 According to Dr. Nicolson, Mycoplasma incognitus was identified by the Department of Defense. Now, was it made there? Was it developed there? Was it found there? Was it? I don't know. I don't know how it came about. I can't speak to that issue. But that's where they first heard about Mycoplasma incognitus. Mycoplasma is a microorganism that goes freely throughout the population and will give you maybe a pneumonia or a urinary tract infection, but it can be treated. But according to Dr. Nicolson, they have added 40% of the HIV envelope gene deep into the nucleus of the mycoplasma. Now, the reason that he identified this mycoplasma at MD Anderson Cancer Center was because his daughter had served doing deep insertions into Iraq in the 101st Airborne. She came home, gave the disease to the family, and everyone got ill. Because they were cell biology researchers, because that was their job, both Dr. Nicolson and his wife, who's a Dr. Nicolson, they went to the lab to find out what was causing it. And they have told me, and we have discussed this many times, that there was such an alteration in the DNA sequences when they did the polymerase chain reaction and the gene tracking that they found a very bizarre finding. Now this does not mean that people get AIDS.
 
 [00:33:04] Art Bell:  
-All right, I've got to slow you down here, Mike. Let's go back to Mycoplasma incognitus. Is that something that was originally, in your view, engineered somewhere for biological war? Did it show up naturally? Forget the connection to the AIDS part of it for a second. I've got to understand this first one.
+All right, I've got to slow you down here. Let's go back to Mycoplasma incognitus. Is that something that was originally, in your view, engineered somewhere for biological war? Did it show up naturally? Forget the connection to the AIDS part of it for a second. I've got to understand this first one.
 
 [00:33:27] Joyce Riley:  
 I believe that it was experimented with by the Department of Defense. I don't know that if it was developed by the DOD. I can't say that, but I can say that we know it was experimented upon.
@@ -918,10 +924,22 @@ Okay.
 Front page. And I quote: "They were exposed to a variety of potentially toxic chemicals, such as fumes and smoke from oil well fires, diesel fumes, toxic paints, pesticides, and depleted uranium used in munitions and armor."
 
 [01:37:24] Art Bell:  
-Okay. I'm glad you said that. Depleted depleted uranium, indeed, in a mist form or a dust form, might be dangerous. But those are not you said nuclear shells. Well, not that that would imply a nuclear tip or a nuclear detonation. This is
+Okay. I'm glad you said that. Depleted depleted uranium, indeed, in a mist form or a dust form, might be dangerous. But those are not- You said nuclear shells.
 
-[01:37:44] Caller 8 (Gary):  
-Waste.
+[01:37:39] Caller 8 (Gary):  
+Well, not-
+
+[01:37:40] Art Bell:  
+That would imply a nuclear tip
+
+[01:37:42] Caller 8 (Gary):  
+No.
+
+[01:37:42] Art Bell:  
+Or a nuclear detonation.
+
+[01:37:43] Caller 8 (Gary):  
+This is waste.
 
 [01:37:44] Art Bell:  
 Exactly correct. Yes, that may be a factor. There is no question about it. But it's a far cry from a nuclear tipped shell, a field nuke. In other words, depleted uranium, I guess, is used for penetration. You're trying to penetrate armor, and there is something of a danger to that. First-time caller line. You're on the air. Hi.
@@ -1980,7 +1998,7 @@ Not at all.
 But you know, the policies are about the same.
 
 [02:23:31] Caller 27 (David):  
-I also happen to believe that Bush must have known, as head of the CIA, about the secret testing on the public that's been going on since the end of World War II, and it's really all started with
+I also happen to believe that Bush must have known, as head of the CIA, about the secret testing on the public that's been going on since the end of World War II, and it's really all started with the-
 
 [02:24:00] Art Bell:  
 And you don't think that Bill Clinton knows about that?

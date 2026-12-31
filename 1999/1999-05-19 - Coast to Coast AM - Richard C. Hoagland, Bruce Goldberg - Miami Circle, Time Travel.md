@@ -530,7 +530,13 @@ Right now, in addition to Art's life, which is issue number two, then we're goin
 It's very interesting. All right, I am looking at a picture that says a time traveler. Is that the right one?
 
 [00:28:38] Bruce Goldberg:  
-Yes, it should be. I don't have my thing on right now. I'm talking to you without a monitor in front of me. But if it- It will say the article is entitled "Time Travelers I Have Met." You see that? Because I have WebTV. I don't have a computer, so you know we have different-
+Yes, it should be. I don't have my thing on right now. I'm talking to you without a monitor in front of me. But if it- It will say the article is entitled "Time Travelers I Have Met."
+
+[00:28:48] Art Bell:  
+No.
+
+[00:28:49] Bruce Goldberg:  
+You see that? Because I have WebTV. I don't have a computer, so you know we have different-
 
 [00:28:53] Art Bell:  
 Well, this says "Meet a Time Traveler, Pictures Included."
@@ -590,7 +596,13 @@ Traksa's got a sense of humor too. That's not. Now let me just give a little int
 Well said. I am now looking at Traksa, and this is a painting. I think is-
 
 [00:31:19] Bruce Goldberg:  
-Yeah. This is actually a portrait that we'll talk about. In fact, I can do that now. It might be a little because we're on him right now. Traksa looks like now when I the artist who did the portraits, if you will, for the time travelers that are pictured in Time Travelers from Our Future, and Traksa was on page 25. Those were done by artists who I hired, and I gave her descriptions, and I said, "Would you please, you know, just take my descriptions and do an artistic replication?" These aren't photographs; they're portraits. If you-
+Yeah. This is actually a portrait that-
+
+[00:31:20] Art Bell:  
+Portrait.
+
+[00:31:21] Bruce Goldberg:  
+We'll talk about- In fact, I can do that now. It might be a little because we're on him right now. Traksa looks like now when I the artist who did the portraits, if you will, for the time travelers that are pictured in Time Travelers from Our Future, and Traksa was on page 25. Those were done by artists who I hired, and I gave her descriptions, and I said, "Would you please, you know, just take my descriptions and do an artistic replication?" These aren't photographs; they're portraits. If you-
 
 [00:31:43] Art Bell:  
 Right.
@@ -668,7 +680,13 @@ And the last type, of course, is the one you can do right now, which is enter th
 Yep.
 
 [00:35:29] Bruce Goldberg:  
-Miguel Alcubierre, I guess he's French. What? Developed the concept of hyperspace travel, known as the Alcubierre. I'm having problems with the name. Alcubierre warp drive, or known as AWD. This is a result of Einstein's general theory of relativity, and what it simply says, in lay terms, is that spacetime can be twisted, deformed, and even engineered by concentrations of mass energy ratios. And when that happens, the region directly front of a ship, a spaceship, if you will, contracts, while the region directly behind the ship expands. The net effect of this is that the ship is propelled on a weightless path through space-time. It creates a local distortion of space-time that will produce an expansion behind the spaceship and an opposite contraction right in front of it.
+Miguel Alcubierre, I guess he's French.
+
+[00:35:33] Art Bell:  
+What?
+
+[00:35:34] Bruce Goldberg:  
+Developed the concept of hyperfast space travel, known as the Alcubierre. I'm having problems with the name. Alcubierre warp drive, or known as AWD. This is a result of Einstein's general theory of relativity, and what it simply says, in lay terms, is that spacetime can be twisted, deformed, and even engineered by concentrations of mass energy ratios. And when that happens, the region directly front of a ship, a spaceship, if you will, contracts, while the region directly behind the ship expands. The net effect of this is that the ship is propelled on a weightless path through space-time. It creates a local distortion of space-time that will produce an expansion behind the spaceship and an opposite contraction right in front of it.
 
 [00:36:23] Art Bell:  
 So in other words, it goes faster and faster and faster.
@@ -887,7 +905,19 @@ Are you really sure of that?
 Oh, absolutely. I've had it confirmed by several sources. And it gets even more. Oh, it gets even more. We'll go into others. There's others that are even more significant. This is a. That's only one of many situations. There are parallel universes where RFK wasn't assassinated. JFK is always assassinated, but RFK wasn't. There are-
 
 [00:50:14] Art Bell:  
-No, no, no, no, no, no, no, no. Always assassinated, but I get anyway. Why? In other words, why wouldn't there be the difference? Why would there be a commonality in the case of JFK through the various dimensions?
+No, no, no, no, no, no, no, no.
+
+[00:50:15] Bruce Goldberg:  
+Yeah.
+
+[00:50:16] Art Bell:  
+JFK is always assassinated, but RFK-
+
+[00:50:18] Bruce Goldberg:  
+Well, on the ones I get, anyway.
+
+[00:50:23] Art Bell:  
+Why? In other words, why wouldn't there be the difference? Why would there be a commonality in the case of JFK through the various dimensions?
 
 [00:50:31] Bruce Goldberg:  
 Well, it's just that I'm sure there was at least one dimension where he survived. I just don't get that in my research. I mean, people just don't. You understand? It's not. This is not an exact science where you can sit there like you type in a computer URL and you get a particular website. This is something where you take what the lords of karma give you, and nobody has described that. But people have described RFK surviving, and they've described some other of the events. Hitler surviving, which is not necessarily a plus to the universe, but you know, comes later.
@@ -1661,7 +1691,7 @@ Yeah, this is Larry in Louisiana.
 Hello, Larry.
 
 [01:35:07] Caller 2 (Larry):  
-Yeah, I'm hard to get you. I have to hear you all the way out of Little Rock. I'm in the middle of the state.
+Yeah, I'm- hard to get you, Art. I have to hear you all the way out of Little Rock. I'm in the middle of the state.
 
 [01:35:11] Art Bell:  
 Yes, sir.
@@ -1877,13 +1907,13 @@ I've listened to you for so many years. Something really strange happened to my 
 Sure.
 
 [01:44:38] Caller 5 (Mary):  
-And there was a man just suddenly appeared on- It's like a little lane that we lived on.
+And there was a man just suddenly appeared on- It's like a little lane that we lived on. And he-
 
 [01:44:45] Art Bell:  
 You mean you saw him actually materialize?
 
 [01:44:48] Caller 5 (Mary):  
-I didn't see him materialize.
+No, we didn't see him materialize.
 
 [01:44:49] Art Bell:  
 Boom! He was just there.
@@ -2255,7 +2285,13 @@ Correct.
 Determine where they're from. They won't do that. A time traveler would not just sit there and just give you the information like briefing you at the Pentagon. The time travelers go into your dream levels. They'll stimulate you to figure it out yourself. It's like a Columbo episode here. They're really not just going to lay it on. That's why you know. I mean, one of the reasons why I guess one of the strongest points that people think I am a time traveler, I may or may not be, is because I definitely I do give a lot of information. But you notice most of the things I do, especially if you follow my career, is to help people to figure it out themselves.
 
 [02:02:20] Art Bell:  
-Are there any rules associated with time travel that cannot be spoken of?
+Are there any rules associated with time travel that-
+
+[02:02:25] Bruce Goldberg:  
+Yes.
+
+[02:02:26] Art Bell:  
+Cannot be spoken of?
 
 [02:02:27] Bruce Goldberg:  
 Well, yes, of course they won't give us the technology. Why don't they just? Well, why don't they just publish a book on how to do teleportation and go back in time? I mean, you know, this is not an episode of 3rd Rock from the Sun here.

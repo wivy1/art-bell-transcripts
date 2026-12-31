@@ -1146,7 +1146,7 @@ And, obviously we've got two problems here. We've got a lot of the pictures and 
 Well, that's exactly right. That's exactly right. They pre-filmed it in the '60s, mid '60s, and it was just they pre-filmed it to ensure that if anything went wrong, they had this film, and then slowly, especially when I believe Nixon came into the picture, he's like I'm not I'm just become president. I'm one year into my presidency. I'm damn well not going to have this kind of disgrace happen in front of me if these guys die on camera and I have to get up and do their eulogy. I'm not going to have that. So you can't assure me that this is going to go 100. So we'll go with the film, and if it goes 100, then we're fine. If it doesn't, then no one will ever know. And I and you know this is the guy that did Watergate. Come on,
 
 [01:54:39] Stanton Friedman:  
-We got a double cosmic Watergate here.
+We got a double cosmic Watergate here, huh?
 
 [01:54:43] Art Bell:  
 All right. Thank you, caller. I appreciate it, all the way from Great Britain. Well, you know, if we're going to sit, if you two are going to sit here and agree that all this possibly could have been faked, then who's to say that some of the other things that people like Richard C. Hoagland have said about things that are on the moon he believes might not be true?
@@ -1202,11 +1202,17 @@ Do you know that they actually got rid of all the blueprints to the Saturn V, an
 [01:56:26] Art Bell:  
 No, I didn't.
 
+[01:56:27] Jay Weidner:  
+Yeah.
+
 [01:56:27] Stanton Friedman:  
 No, I didn't know that.
 
+[01:56:28] Jay Weidner:  
+Yeah.
+
 [01:56:28] Art Bell:  
-I didn't know it.
+I didn't know it, but I-
 
 [01:56:29] Jay Weidner:  
 The lunar orbiter.
@@ -1439,11 +1445,11 @@ Well, you're bringing up a great point because there's a 4-second delay between 
 [02:11:41] Art Bell:  
 All right, on that note,
 
-[02:11:42] Jay Weidner:  
-Yeah.
+[02:11:41] Jay Weidner:  
+Even with the four-second delay.
 
 [02:11:42] Art Bell:  
-On that note, we've got a break. Just about destroyed the entire American space program by now. It's only one segment left to perhaps save it.
+Yeah. On that note, we've got a break. Just about destroyed the entire American space program by now. It's only one segment left to perhaps save it.
 
 [02:12:23] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A drone dropped a package of drugs into a prison yard while inmates were outside, sparking a fight. It contained almost a quarter of an ounce of heroin, over 2 ounces of marijuana, and more than 5 ounces of tobacco. Smith said there had been instances of drones breaching security, and the agency is taking steps to increase awareness and improve drone detection. Video footage showed the drone over recreation yards immediately before a fight began. An investigation determined the drone dropped a package intended for an inmate on the north recreation yard, and it was then thrown over a fence to the south recreation yard. Last year, the Mansfield Post of the Ohio Highway Patrol increased efforts to watch and catch criminals who throw contraband over prison fences. Picher, Oklahoma.

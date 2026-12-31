@@ -550,13 +550,13 @@ So,
 You know, what are they doing with this power going in that building? I say it's going underground.
 
 [00:29:09] Art Bell:  
-Well, wouldn't it be now?
+Well, wouldn't it be-
 
 [00:29:10] Preston Nichols:  
-Also,
+Now, also-
 
 [00:29:11] Art Bell:  
-Well, wait a minute. Wouldn't it be possible, Preston, literally follow the power lines and find out if and where they go underground?
+Well, wait a minute. Wouldn't it be possible, Preston, to literally follow the power lines and find out if and where they go underground?
 
 [00:29:21] Preston Nichols:  
 Well, the one power line goes under the ground at the place where the maintenance garage is.
@@ -702,10 +702,10 @@ Wow,
 That has made a major rip in space time between '43 and '83, no question.
 
 [00:36:02] Art Bell:  
-Another person
+Another person-
 
 [00:36:03] Preston Nichols:  
-To come in through that, I don't know.
+What's going to come in through that, I don't know.
 
 [00:36:05] Art Bell:  
 Another person who sent me a fax wanted to know if any of this technology is alien technology.
@@ -720,10 +720,16 @@ Do you believe that that is true?
 I've seen nothing to say yes, and I see nothing that says no.
 
 [00:36:41] Art Bell:  
-That's careful. That's a careful.
+That's careful.
+
+[00:36:42] Preston Nichols:  
+Hm?
+
+[00:36:43] Art Bell:  
+That's a careful answer.
 
 [00:36:44] Preston Nichols:  
-First of all, I'm not going to tell you something I know is false.
+Well, first of all, I'm not going to tell you something I know is false. I don't know.
 
 [00:36:47] Art Bell:  
 That's good. I'm glad.
@@ -1201,10 +1207,19 @@ Certain way
 [00:56:51] Caller 4 (Leonard):  
 In a certain way. You know, like and I've wondered about that sometimes when the polls, you know, say so-and-so is way ahead, and here comes a competitor charging out of the woodwork. You know, with no apparent change in his campaign tactics, and all of a sudden, and I know there's, you know, the science, the surveys, even the most scientific ones, have a margin of error. But sometimes it just almost looks like unexplainable, and I'm wondering if they're already doing something like that.
 
-If that might be an explanation for
+If that might be an explanation for-
+
+[00:57:25] Preston Nichols:  
+There could be.
 
 [00:57:27] Art Bell:  
-All right, all right. It is a good question, Preston. Do you think? I mean, something that specific, trying to get somebody to vote or act in a certain way. It certainly is possible, from what you've been telling us, right?
+All right, all right. It is a good question, Preston. Do you think? I mean, something that specific, trying to get somebody to vote or act in a certain way. It certainly is possible, from what you've been telling us,
+
+[00:57:38] Preston Nichols:  
+Oh, sure, yeah.
+
+[00:57:39] Art Bell:  
+Right?
 
 [00:57:40] Preston Nichols:  
 It's possible, and what he's saying might be correct. I really don't know. I don't know where they're using this stuff tonight.
@@ -1911,13 +1926,16 @@ Who knows? I don't know. Somebody is manipulating the weather because I have pic
 And that's some sort of spread spectrum.
 
 [01:19:20] Preston Nichols:  
-Yeah, that's some sort of spread spectrum. And if you take that signal and analyze it either amplitude versus time or frequency versus time, you'll get patterns that will appear in the noise.
+Yeah, that's some sort of spread spectrum.
+
+[01:19:23] Art Bell:  
+Wow.
+
+[01:19:23] Preston Nichols:  
+And if you take that signal and analyze it either amplitude versus time or frequency versus time, you'll get patterns that will appear in the noise.
 
 [01:19:33] Art Bell:  
-I see.
-
-[01:19:34] Art Bell:  
-All right,
+I see. All right.
 
 [01:19:34] Preston Nichols:  
 And that's not natural.
@@ -2212,7 +2230,13 @@ Hi, Art. Bob from Phoenix.
 Hi, Bob.
 
 [01:43:49] Caller 19 (Bob):  
-You know, I think I'd kind of like to have somebody. If Hillary's going to run for president in the year 2000, yes, I'd like to see somebody like Linda Thompson run against her.
+You know, I think I'd kind of like to have somebody. If Hillary's going to run for president in the year 2000-
+
+[01:43:56] Art Bell:  
+Yes.
+
+[01:43:56] Caller 19 (Bob):  
+I'd like to see somebody like Linda Thompson run against her.
 
 [01:44:00] Art Bell:  
 Would you now?
@@ -3728,7 +3752,7 @@ Hold it. My tax dollars are being spent to go ahead and let you call.
 [02:50:04] Caller 38 (Charlie, Big C):  
 Yeah. Talk show. That's the way life goes, buddy. But let me just let me just let me just say let me just say something. You will wind up on the ash heap of history. And you want to know something? You guys deserve it because what you guys are doing, you guys are responsible for the blood on the street.
 
-You guys are responsible for the disorder. We're trying to do something about it. We're going to succeed in that. You guys,
+You guys are responsible for the disorder. We're trying to do something about it. We're going to succeed in that. You guys will eventually-
 
 [02:50:26] Caller 41:  
 Adolf Hitler succeeded in that.

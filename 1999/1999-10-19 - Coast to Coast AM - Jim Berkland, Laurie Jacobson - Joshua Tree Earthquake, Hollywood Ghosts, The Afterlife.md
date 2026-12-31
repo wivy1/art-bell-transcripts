@@ -1503,7 +1503,7 @@ Ricky saw the ghost of Errol Flynn in the house upon occasion. Tracy saw him onc
 The door was locked from the inside.
 
 [01:51:26] Laurie Jacobson:  
-The bedroom door. But other than that, nothing had been touched. Well, she decided then and there she was moving out, and Rick stayed in the house with his girlfriend. And several months later, they called the police. They heard someone upstairs in Tracy's room tearing the room apart, crashing, breaking. They ran outside down the driveway, waiting for the police to arrive. And they went inside. The noise had stopped. Tracy's bedroom was locked from the inside. Nothing, nothing had been touched.
+Mm-hmm. The bedroom door. But other than that, nothing had been touched. Well, she decided then and there she was moving out, and Rick stayed in the house with his girlfriend. And several months later, they called the police. They heard someone upstairs in Tracy's room tearing the room apart, crashing, breaking. They ran outside down the driveway, waiting for the police to arrive. And they went inside. The noise had stopped. Tracy's bedroom was locked from the inside. Nothing, nothing had been touched.
 
 [01:52:07] Art Bell:  
 I didn't. I couldn't stay in anything like that. I absolutely couldn't stay. I'd be gone.
@@ -2397,10 +2397,16 @@ That require that it's personal.
 Mm-hmm. And about those flashlights.
 
 [02:55:16] Art Bell:  
-The LED flashlights. Yeah. Yes.
+The LED flashlights?
 
 [02:55:17] Caller 10 (Daryl):  
-Is the array in those the same as in the light that comes with the Baygen?
+Yeah, the-
+
+[02:55:18] Art Bell:  
+Yes.
+
+[02:55:18] Caller 10 (Daryl):  
+Yeah. Is the array in those the same as in the light that comes with the Baygen?
 
 [02:55:24] Art Bell:  
 Yes and no. In other words, for example, they have a new offering of a light with eight. Check it out. Eight LEDs.
@@ -3195,7 +3201,19 @@ Sure.
 So, like, it got to the point where I could estimate them, and it was about 5.5. And but it went on for 45 seconds, and it was very shallow. So it, you know, it really felt like an earthquake, and it just went on and on and on. And you know, a lot of these real deadly ones go on for 45 seconds. So I.
 
 [03:29:08] Art Bell:  
-Well, we. I remember always waiting. Of course, I was in radio in Anchorage at KENI, which is my affiliate up there now, and we always were immediately on the phone to the Palmer Observatory. Remember that? They'd always tell us what the magnitude was.
+Well, we. I remember always waiting. Of course, I was in radio in Anchorage at KENI, which is my affiliate up there now, and we always were immediately on the phone to the Palmer Observatory.
+
+[03:29:20] Caller 21:  
+Yeah.
+
+[03:29:20] Art Bell:  
+Remember that?
+
+[03:29:21] Caller 21:  
+Yeah.
+
+[03:29:21] Art Bell:  
+They'd always tell us what the magnitude was.
 
 [03:29:22] Caller 21:  
 Yeah, and I used to listen to you back when it was easy to get on, and back when you were mostly political in those days.

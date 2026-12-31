@@ -963,10 +963,10 @@ You know, I've got a well. It's really wonderful water, actually. You wouldn't e
 Hate to bandy that word around. Safe for 100,000 years. Somehow getting into the water table. Should I be concerned about that, or is it safe?
 
 [01:26:32] Andrew Karam:  
-There's a couple things. First is finding a way to get the radionuclides into the water, and this is part of the waste site design and the canister design is trying to make that take as long as possible. So that's one of the reasons why these things are surrounded by steel and concrete, and one of the reasons that they chose a place that's under hundreds of feet of rock and still hundreds of feet above the water table is just to make it. In order for that waste to get into the water, you've got to have water percolate down into the chamber where the waste is being stored.
+There's a couple things. First is finding a way to get the radionuclides into the water, and this is part of the waste site design and the canister design is trying to make that take as long as possible. So that's one of the reasons why these things are surrounded by steel and concrete, and one of the reasons that they chose a place that's under hundreds of feet of rock and still hundreds of feet above the water table is just to make it. In order for that waste to get into the water, you've got to have water percolate down into the chamber where the waste is being stored, dissolve-
 
 [01:27:03] Art Bell:  
-But earthquakes-you know-they do the darnedest.
+But earthquakes-you know-they do the darnedest things.
 
 [01:27:05] Andrew Karam:  
 Oh, this is true, and that can speed up the flow considerably.
@@ -1499,9 +1499,15 @@ Well, and first, I spent a summer in Paducah doing some groundwater work with th
 Is he right, Andy? Is it a mess?
 
 [02:01:16] Andrew Karam:  
-Yeah, there's part of the problem is that before we knew any better, one of the accepted ways for cleaning up contaminated water was what they called soil column treatment. Because when you pass dirty water or contaminated water through a soil column, a lot of times it will scrub out some of the contaminants, and that used to be an accepted way of treatment before we realized that it was really not all that bright a way to go.
+Yeah, there's part of the problem is that before we knew any better, one of the accepted ways for cleaning up contaminated water was what they called soil column treatment. Because when you pass dirty water or contaminated water through a soil column, a lot of times it will scrub out some of the contaminants, and that used to be an accepted way of treating it before we realized that it was really not all that bright a way to go.
 
 [02:01:39] Art Bell:  
+Mm-hmm.
+
+[02:01:39] Andrew Karam:  
+In other-
+
+[02:01:40] Art Bell:  
 In other words, it keeps going and gets into the groundwater.
 
 [02:01:44] Andrew Karam:  
@@ -1586,7 +1592,7 @@ Al Roswells, by the way.
 Thank you.
 
 [02:05:36] Andrew Karam:  
-Yeah, and actually, we are doing that to some extent, but a lot of that gets back into the whole recycling fuel stuff. If we just lock it away, then we can't really take anything out of it. And so the Soviet Union did make a lot of radioisotope thermal generators, and we've made some also. But believe it or not, right now we're buying plutonium from the Soviet or from Russia. Sorry, got stuck there, but we're buying plutonium from Russia for our spacecraft.
+Yeah, and actually, we are doing that to some extent, but a lot of that gets back into the whole recycling fuel stuff. If we just lock it away, then we can't really take anything out of it. And so the Soviet Union did make a lot of the radioisotopic thermal generators, and we've made some also. But believe it or not, right now we're buying plutonium from the Soviet or from Russia. Sorry, got stuck there, but we're buying plutonium from Russia for our spacecraft.
 
 [02:06:02] Art Bell:  
 Yes.
@@ -2042,7 +2048,7 @@ Yeah, that's one of the technologies that I was thinking about earlier when we w
 Right.
 
 [02:34:47] Andrew Karam:  
-I've read an awful lot about it. There's a book called Superfuel that I read that talks about thorium reactors, and it certainly sounds like a very reasonable way to go about trying to transmute a lot of the longer lived radioisotopes in the fuel, turn them into something shorter lived that's a lot easier to deal with.
+I've read an awful lot about it. There's a book called Superfuel that I read that talks about thorium reactors, and it certainly sounds like a very reasonable way to go about trying to transmute a lot of the longer lived radionuclides in the fuel, turn them into something shorter lived that's a lot easier to deal with.
 
 [02:35:05] Caller 20 (Dan):  
 Yeah, the in Japan actually asked the international community. I think it was last week or so or this week. They have asked for help, and if you know the culture in Japan, they do not ask for help unless it's extremely dire. So, I mean,

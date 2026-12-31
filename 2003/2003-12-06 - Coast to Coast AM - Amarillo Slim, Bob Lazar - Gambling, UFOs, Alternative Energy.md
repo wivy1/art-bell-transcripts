@@ -14,7 +14,7 @@ Good to be here, Bud. What's going on?
 You at the moment, my friend. I spent 18 months in your fair city back in the days when you used to have an Air Force base there, Amarillo Air Force Base.
 
 [00:04:47] Amarillo Slim:  
-Well, yeah, but when Lyndon Johnson failed to kill it, Potter County, where our Air Force base got phased out.
+Well, yeah, but when Lyndon Johnson failed to carry Potter County, where our Air Force base got phased out.
 
 [00:04:53] Art Bell:  
 I recall. I think last time I was there, the only thing left were a few red and white towers out there where the Air Force base used to be.
@@ -2174,7 +2174,7 @@ That's right.
 Does this ring a bell to you?
 
 [02:19:30] Art Bell:  
-Oh, absolutely. I remember that.
+Oh, absolutely. I remember that. Yeah.
 
 [02:19:32] Bob Lazar:  
 This is the most ridiculous story I've ever heard.
@@ -2447,13 +2447,25 @@ Next.
 Okay, last question. T. Townsend Brown, John Searl, Viktor Schauberger with his vortex technology, John Keel, Otis T. Carr, all these researchers. Which this relates to the second question, and I think I know how you're going to answer it. How do you feel about what they've so-called contributed to gravitational propulsion technology?
 
 [02:37:00] Bob Lazar:  
-Contributed where? Where is it? Show me one. Bring it down here. I'll even fly and see it. Every time I've wasted my time on that, looking at everybody that's claimed any of that stuff, it's never panned out.
+Contributed where? Where is it? Show me one.
+
+[02:37:04] Caller 3 (Alan):  
+Oh.
+
+[02:37:04] Bob Lazar:  
+Bring it down here. I'll even fly and see it. Every time I've wasted my time on that, looking at everybody that's claimed any of that stuff, it's never panned out.
 
 [02:37:12] Art Bell:  
-It's like perpetual motion. The same.
+It's like perpetual motion. The same experience I've-
 
 [02:37:15] Bob Lazar:  
-Yeah, there's plenty of claims, and you know, people want, you know, are looking for funding to research this or do that, and you know, for the most part, not for the most part, there is no device of any sort that can create a gravitational wave now, and go ahead and prove me wrong. Other than what was at S-4.
+Yeah, there's plenty of claims, and you know-
+
+[02:37:16] Art Bell:  
+Sure.
+
+[02:37:17] Bob Lazar:  
+People want, you know, are looking for funding to research this or do that, and you know, for the most part, not for the most part, there is no device of any sort that can create a gravitational wave now, and go ahead and prove me wrong. Other than what was at S-4.
 
 [02:37:35] Art Bell:  
 Damn, you are such a reasonable person.
@@ -2696,10 +2708,10 @@ Oh, sure, I used to announce it. You know, get off high buildings, that kind of 
 Right, they'd always tell you in advance. But anyway, that data is on their site. Not about what it was, but that date, and I don't remember it. When March, I'm sure George Knapp or one of those guys that.
 
 [02:46:07] Art Bell:  
-Do you know anything about the nature of the explosion? The yeah,
+Do you know anything about the nature of the explosion? The-
 
-[02:46:13] Bob Lazar:  
-I know it was. The intention was, well, the frustration was with the reactor at that point, and for whatever reason, somebody had the bright idea. Well, let's try and-
+[02:46:12] Bob Lazar:  
+Yeah, I know it was. The intention was, well, the frustration was with the reactor at that point, and for whatever reason, somebody had the bright idea. Well, let's try and-
 
 [02:46:27] Art Bell:  
 Open it.

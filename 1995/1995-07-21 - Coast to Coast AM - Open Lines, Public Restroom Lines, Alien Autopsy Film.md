@@ -875,13 +875,13 @@ Well, it is entertaining.
 I love it.
 
 [01:18:56] Art Bell:  
-I'll blame you a bit.
+I don't blame you a bit.
 
 [01:18:57] Caller 14:  
 And I'm hooked on it.
 
 [01:18:58] Art Bell:  
-Yep. Well, I'm sorry.
+Yep. Well, that's fine.
 
 [01:18:59] Caller 14:  
 And the reason why I'm listening to you tonight is because it's sent off to C. Crane to be modified.

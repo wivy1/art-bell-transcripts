@@ -2898,10 +2898,10 @@ Well, I guess the non-smokers, for most part, the non-smokers are just kind of f
 What are they going to do? I mean, if they catch somebody smoking on the sidewalk, what are they going to do to them?
 
 [02:28:23] Caller 46:  
-Yeah, sidewalk police. I don't know, but in Mesa, who knows what they're going to do? I don't know how they're going to enforce it. Well,
+Yeah, sidewalk police. I don't know, but in Mesa, who knows what they're going to do? I don't know how they're going to enforce it. It's just- It's a screwy law.
 
 [02:28:32] Art Bell:  
-I'm saddened. It's part of the quickening.
+Well, I'm saddened. It's part of the quickening.
 
 [02:28:35] Caller 46:  
 Yeah.

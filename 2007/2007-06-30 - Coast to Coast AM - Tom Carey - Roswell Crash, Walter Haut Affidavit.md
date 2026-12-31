@@ -1256,7 +1256,7 @@ Well, in 2002, we had the financial backing of a Sci Fi Channel, and we had a te
 So what did you find?
 
 [01:57:53] Tom Carey:  
-What we found were a number of small items that the archaeologists couldn't identify. They had the appearance of something natural, but they couldn't identify them, and they never could. But but their final conclusion was, well, they must be something, but we just can't identify them. We also found a the rubber sole of a military boot, which
+What we found were a number of small items that the archaeologists couldn't identify. They had the appearance of something natural, but they couldn't identify them, and they never could. But but their final conclusion was, well, they must be something, but we just can't identify them. We also found a the rubber sole of a military boot, which would suggest-
 
 [01:58:20] Art Bell:  
 Probably one of those who had been conducting the original search, right?

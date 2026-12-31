@@ -926,10 +926,10 @@ You think states would close their borders?
 From what I've heard and the plans that are in place, should there be a crackdown in this country or martial law, the state borders could very well be closed. Now that course transportation, you'd have to have special papers and everything, and it would really resemble Nazi Germany.
 
 [00:51:21] Art Bell:  
-That's something to think about.
+That's something to think about, isn't it?
 
 [00:51:22] Kathleen Keating:  
-It is. It is. It's going to change the whole complexion of the country, and I'm not sure that we're ready for it. I know we have.
+Mhm. It is. It's going to change the whole complexion of the country, and I'm not sure that we're ready for it. I know we have a wake-up-
 
 [00:51:29] Art Bell:  
 I would have said that is really whacked out stuff prior to 9/11, but you know, another 9/11 or two, or something even worse.
@@ -1124,13 +1124,19 @@ Well, I think they're trying to cool things down a little bit because Hussein's 
 Speaking of Israel, you apparently have uncovered something involving Israel, the Temple Mount, and the whole end time thing.
 
 [01:01:59] Kathleen Keating:  
-Well, the excavation that's going on there is going to become very interesting and very significant in the near future because false documents are going to be dug up from the Temple Mount that will change religion forever.
+Well, the excavation that's going on there is going to become very interesting and very significant in the near future because false documents are going to be dug up from the Temple Mount that will-
+
+[01:02:11] Art Bell:  
+Yeah.
+
+[01:02:11] Kathleen Keating:  
+Change religion forever.
 
 [01:02:13] Art Bell:  
 False documents.
 
-[01:02:16] Kathleen Keating:  
-These are documents that will just change Christianity as we know it, and all religions, and will be shoved into that one-world religion.
+[01:02:14] Kathleen Keating:  
+False documents. These are documents that will just change Christianity as we know it, and all religions, and will be shoved into that one-world religion.
 
 [01:02:25] Art Bell:  
 Do you know in what way?
@@ -2528,7 +2534,7 @@ I have two questions for Kathleen. Number one, I was curious if she believes in 
 Yes, to a certain degree. I think certain people are born to do certain things, and they fulfill that in their lives.
 
 [02:01:22] Caller 24 (Henry):  
-Okay, with what everything that's written in the Bible code and everything, wouldn't predestination be in all things?
+Okay, with what everything that's written in the Bible code and everything, wouldn't predestination be in all things? Being that everything is-
 
 [02:01:33] Kathleen Keating:  
 We have predestination to a point, but there is also free will. I think people like Art Bell were meant to be on radio. It was that intent that he would be on radio in these particular times, instead of in the '40s or the '30s. He was born for this time.

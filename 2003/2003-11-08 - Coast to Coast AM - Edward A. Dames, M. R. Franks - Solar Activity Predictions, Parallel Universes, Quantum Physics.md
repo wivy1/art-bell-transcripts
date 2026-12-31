@@ -986,7 +986,19 @@ Okay.
 Let's think of it that way.
 
 [01:23:05] M. R. Franks:  
-So one edition of the Earth will always survive. In which the overwhelming majority of people go on living, and it is to that universe that our consciousnesses will go. In other words, this is the strong anthropic principle. There's a weak anthropic principle and a strong anthropic principle. The weak anthropic principle says that of all possible universes, only in a very few are the laws of physics so arranged as to be capable of supporting intelligent life. So we ought not marvel that we live in one of the few places capable of supporting life. But the strong that's the weak anthropic principle. The strong anthropic principle, less firmly established than the weak one, postulates that events must unfold so as to preserve the observer. Really, that seems a logical conclusion of Schrödinger's cat. Or each of us is immortal in our own frame of reference.
+So one edition of the Earth will always survive. In which the overwhelming majority of people go on living, and it is to that universe that our consciousnesses will go. In other words, this is the strong anthropic principle. There's a weak anthropic principle and a strong anthropic principle. The weak anthropic principle says that of all possible universes, only in a very few are the laws of physics so arranged as to be capable of supporting intelligent life. So we ought not marvel that we live in one of the few places capable of supporting life. But the strong that's the weak anthropic principle. The strong anthropic principle, less firmly established than the weak one,
+
+[01:23:57] Art Bell:  
+Mm-hmm.
+
+[01:23:58] M. R. Franks:  
+postulates that events must unfold so as to preserve the observer.
+
+[01:24:03] Art Bell:  
+Huh. Really?
+
+[01:24:04] M. R. Franks:  
+That seems a logical conclusion of Schrödinger's cat. Or each of us is immortal in our own frame of reference.
 
 [01:24:14] Art Bell:  
 Well, then, what happened to those people who, at least to our eyes and to our senses and to our knowledge, died in 9/11?
@@ -1772,10 +1784,10 @@ Oh, I know.
 And if we postulate that consciousness is the only reality, and two living versions of the person exist in, or an infinite number in different universes, that individual's consciousness will inhabit only one of those. The others are not necessarily physically dead, but they are devoid of the sense of awareness. They behave as if they were conscious. Back to Julian Jaynes's idea that there's nothing but matter in motion. That man has nothing beyond the brain, and it's all a phenomenon in the brain.
 
 [02:18:46] Art Bell:  
-Okay, first-time caller line. You're on the air with Professor Franks.
+Okay, first-time caller line. You're on the air with Professor Franks. Hello.
 
 [02:18:51] Caller 2:  
-Hello, Professor Franks. Can you hear me?
+Professor Franks. Can you hear me?
 
 [02:18:52] M. R. Franks:  
 Yes, I can.

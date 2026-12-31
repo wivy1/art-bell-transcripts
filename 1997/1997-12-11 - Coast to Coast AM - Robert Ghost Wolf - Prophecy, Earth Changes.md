@@ -299,7 +299,7 @@ I mean when I sit inside a sweat lodge and we talk to grandfather and we ask him
 A sweat lodge is?
 
 [00:34:24] Robert Ghost Wolf:  
-A sweat lodge is a purification lodge. One goes there to be renewed. One goes there be renewed both physically, mentally, and spiritually. It can last a long time. The last one I did lasted eight and a half hours. I think we did close to 64 stones inside the lodge.
+A sweat lodge is a purification lodge. One goes there to be renewed. One goes there to be renewed both physically, mentally, and spiritually. It can last a long time. The last one I did lasted eight and a half hours. I think we did close to 64 stones inside the lodge.
 
 [00:34:43] Art Bell:  
 What does that mean, stones?
@@ -1784,7 +1784,13 @@ No, there's like five of them.
 Well, then where are you going to be then?
 
 [02:46:26] Robert Ghost Wolf:  
-I'm going to be at the Shadle Hastings in Spokane on Saturday. Okay, and then on the 20th of December I'm at Elfin Rhythm in Sandpoint, Idaho, and then it'll come around. We'll post it on the web. We'll post it on the web,
+I'm going to be at the Shadle Hastings in Spokane on Saturday.
+
+[02:46:32] Art Bell:  
+Okay.
+
+[02:46:33] Robert Ghost Wolf:  
+And then on the 20th of December I'm at Elfin Rhythm in Sandpoint, Idaho, and then it'll come around. We'll post it on the web. We'll post it on the web,
 
 [02:46:44] Art Bell:  
 Which eventually will come back up.

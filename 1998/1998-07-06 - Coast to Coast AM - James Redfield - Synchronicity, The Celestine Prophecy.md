@@ -185,10 +185,16 @@ Yes. Are you familiar with that?
 Yes, I am.
 
 [00:25:53] Caller 3 (Gene):  
-Oh, okay. Well, I just thought it might be an interesting... Maitreya might be here.
+Oh, okay. Well, I just thought it might be an interesting...
 
 [00:25:57] Art Bell:  
-The Christ might be here. We might have all kinds of distinguished visitors.
+Maitreya might be here.
+
+[00:25:58] Caller 3 (Gene):  
+Thing.
+
+[00:25:58] Art Bell:  
+The Antichrist might be here. We might have all kinds of distinguished visitors.
 
 [00:26:05] Caller 3 (Gene):  
 Yeah, I just thought maybe an interview with Benjamin Creme might be interesting because
@@ -575,7 +581,7 @@ And looking for the sacred and trying to find meaning. You, we seem to have this
 Are we too wealthy? I mean, America right now is in the middle of boom times. The stock market's over 9,000, 9,100, I think today. A lot of the baby boomers are near millionaires. They're going to be retiring very well. There's a lot of money out there. There's a lot of materialism out there. Are we simply too damn rich?
 
 [00:44:01] James Redfield:  
-Yeah, I think that we're. I think that we hold the status that comes from money too highly. You know, I think that there's nothing wrong with money. You know, I think that the world's really designed for there to be great abundance, but there can't be abundance that's not environmentally compatible, and I think that's our problem. I think that so many of our corporations, for instance, are going in the direction of short-term profits and not looking ahead and not estimating environmental costs and that sort of thing, and that's you know I think that's what the Native Americans mean when they say we're corrupted in terms of our
+Yeah, I think that we're. I think that we hold the status that comes from money too highly. You know, I think that there's nothing wrong with money. You know, I think that the world's really designed for there to be great abundance, but there can't be abundance that's not environmentally compatible, and I think that's our problem. I think that so many of our corporations, for instance, are going in the direction of short-term profits and not looking ahead and not estimating environmental costs and that sort of thing, and that's you know I think that's what the Native Americans mean when they say we're corrupted in terms of our relationship
 
 [00:44:48] Art Bell:  
 Corrupted is right
@@ -1691,7 +1697,7 @@ Yeah, that's just causing problems.
 So I don't necessarily doubt that. I consider that to be well within the realm of possibility. And if so, then it gives you a great understanding about why India did some quick tests.
 
 [02:27:31] Caller 15 (James):  
-It's forcing a lot of attention.
+It's sparking a lot of tension.
 
 [02:27:33] Art Bell:  
 Yeah, no doubt about it. I appreciate the call. Yeah, look, it could happen. And you can sit here and think that right now it has not happened because the very same thing is in effect that was in effect between the U.S. and the old USSR, and that is the MAD principle, mutual assured destruction. Once they're both sure they've got the weapons and they know exactly what they'll do because they have tested them, then they're less likely to be used. On the other hand, if just one side has them, I don't have to go through this with you. You know how it works, right? West of the Rockies, you're on the air. Hello, going once, going twice, gone. First-time caller line, you're on the air.
@@ -2441,10 +2447,28 @@ This is Rich in Fort Worth, Texas.
 Yes, sir.
 
 [02:53:04] Caller 29 (Rich):  
-I've been listening to the different people you've had on making predictions, like the Kirkwoods and Scallion, Hopi elders, and Ed Dames, and Sean Morton.
+I've been listening to the different people you've had on making predictions, like the Kirkwoods and Scallion,
+
+[02:53:13] Art Bell:  
+Right.
+
+[02:53:13] Caller 29 (Rich):  
+Hopi elders,
+
+[02:53:14] Art Bell:  
+Right.
+
+[02:53:14] Caller 29 (Rich):  
+And Ed Dames, and-
+
+[02:53:15] Art Bell:  
+Right.
+
+[02:53:16] Caller 29 (Rich):  
+Sean Morton.
 
 [02:53:16] Art Bell:  
-Yes,
+Yes.
 
 [02:53:17] Caller 29 (Rich):  
 And there's a lot of agreement between them, but also there's some disagreement. One will say it's a comet or comets coming. Another solar flares. Another pole shift. They disagree on if it's going to be a magnetic shift or a physical shift. And
@@ -2645,7 +2669,7 @@ Yep. Well, a couple of dumb things lately.
 Well, it is. Let's see. I'm going to try and be kind to Phoenix and say that it is a real happening place.
 
 [03:04:05] Caller 32 (Stu):  
-Well, it sure happened earlier tonight. We had our first real monsoon storm, and then knocked everything gallois.
+Well, it sure happened earlier tonight. We had our first real monsoon storm, and then knocked everything galley-west.
 
 [03:04:11] Art Bell:  
 Yep, I know. It, of course, is that time of year. But I can. Let me tell you something. It is so dark where I am that I can look to the south and east, and I can see the flashes of lightning from here.

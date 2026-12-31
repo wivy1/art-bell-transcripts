@@ -638,7 +638,19 @@ But again, I think what we're talking about is probably visitors who may- You se
 Well, they may have been coming then, as they came now, or maybe they were here in great numbers at that point. Or, gosh, who knows? This is total speculation. But what's not speculation are the artifacts.
 
 [00:54:21] Brad Steiger:  
-The artifacts, the pots, the pans, the weapons, the swords, the hatchets, the axes, and these incredible skeletons-some 8 feet tall, some with horns, and some with double rows of teeth.
+The artifacts, the pots, the pans,
+
+[00:54:23] Art Bell:  
+Yeah. Yeah.
+
+[00:54:23] Brad Steiger:  
+The weapons, the swords, the hatchets, the axes, and these incredible skeletons-some 8 feet tall, some with horns, and
+
+[00:54:33] Art Bell:  
+Horns?
+
+[00:54:34] Brad Steiger:  
+Some with double rows of teeth.
 
 [00:54:35] Art Bell:  
 Horns?

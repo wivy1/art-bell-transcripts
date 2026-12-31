@@ -1328,7 +1328,13 @@ All right. Well, if there really was a crash at Roswell, on a recovery of a craf
 Oh yes, of course, of course, no question about it. Now remember, some people have acted as if what that means is you take the piece from the saucer and you file it with the blueprints in the right place, and that tells somebody how to make it. You certainly wouldn't do that. There wouldn't be any blueprints there, and you wouldn't be able to duplicate it that way. What you would do was find the best people working in that particular say metallurgy, let's say you might have a new device and you know what it does, but maybe it might help them in what they're doing. And you know, the thing that makes a particular research objective more likely to be achieved is knowing that what you're trying to achieve can be done. The Soviet atomic bomb, for example, we knew you could build an atomic bomb. The U.S. had exploded five fucking rockets, but Hitler didn't know you could build one, so he spent very little money. He knew you could build rockets, and by the end of the war, you know, give it another six months, he'd have had something stronger than the handout pieces of stuff. It gives people new directions to look, new things to try, but it doesn't. You know, first you have to figure out how something works. Then you try to duplicate it, and then you have to do it economically. In other words, if you find a super special high strength metal that only costs you $5,000 a pound to make, you don't make automobiles out of it.
 
 [01:34:44] Art Bell:  
-That brings us to some of the stuff that was sent to me. You know, this bismuth magnesium stuff. Nobody, as you know, has they can't grow it, they can't reproduce it at all, and it remains, by the way, to this day, very much a mystery. As you know, Linda Howe has really gone to work on this.
+That brings us to some of the stuff that was sent to me. You know, this bismuth
+
+[01:34:47] Stanton Friedman:  
+Yeah.
+
+[01:34:47] Art Bell:  
+Magnesium stuff. Nobody, as you know, has they can't grow it, they can't reproduce it at all, and it remains, by the way, to this day, very much a mystery. As you know, Linda Howe has really gone to work on this.
 
 [01:35:05] Stanton Friedman:  
 Yeah, yeah, and you know the one kicker you need is is it something from a highly classified military project? Now, when I say the cost It's important for cars, but if it's part of a laser weapon system or a nuclear weapon system, a the general world would never know about it, and b cost doesn't really matter. So that's one of the kickers that anything new and really different, and certainly bismuth and magnesium is different. If it were part of a military thing, you'd never know about it. You know, you'd have no reference point. But the reason to prove something is extraterrestrial, not so. No, not so. I mean, look at all the look. Look at superconductors. They're weird materials: yttrium, barium, strontium oxides with copper. I mean, it's crazy. But all those elements are from you know, and so and look at today's micro integrated circuits, you know the Pentium business, that whole thing. If you took some of this stuff 50 years ago, you couldn't analyze it. You certainly couldn't duplicate it.
@@ -1601,7 +1607,7 @@ I mean, we're talking hundreds of millions of dollars. The funny is, you know, y
 That's why I've stayed away from it so far.
 
 [02:01:41] Stanton Friedman:  
-Yeah, I was watching for a while on the internet, and then I said, "Hey, I don't need this." My name was being bragged about in some places too, and what can you say? We'll find out how it goes. Tune in next month.
+Yeah, I was watching for a while on the internet, and then I said, "Hey, I don't need this." My name was being dragged about in some places too, and what can you say? We'll find out how it goes. Tune in next month.
 
 [02:01:57] Art Bell:  
 All right. West of the Rockies, you're on the air with Stan Friedman. Hello.
@@ -2645,7 +2651,7 @@ Everybody accusing everybody else of being a disinformation agent.
 Yeah, I was accused of that today, as a matter of fact. Yes, in an email. It is a major problem, but somebody has to stand up and say, "Hey, this guy isn't who he says he is. He doesn't have those degrees. I've checked." And other people don't want to be bothered. They want to go by the seat of the pants. Well, you know that's good for sitting on, but it's not a good way to find out information.
 
 [03:20:50] Art Bell:  
-Linda Montano has done a lot of the same kind of work.
+Linda Moulton Howe has done a lot of the same kind of work.
 
 [03:20:52] Stanton Friedman:  
 Yeah, and she knows that there are frauds out there, doesn't she?

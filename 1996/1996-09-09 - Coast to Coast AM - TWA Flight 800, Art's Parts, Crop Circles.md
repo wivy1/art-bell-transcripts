@@ -1545,16 +1545,19 @@ I know, I know, I couldn't think of the last name or the name, but Barry is the 
 So all you can remember is the first name, too?
 
 [01:35:22] Caller 18:  
-Yeah, Barry McGuire.
+Yeah.
 
-[01:35:23] Art Bell:  
-Barry McGuire, you're right,
+[01:35:22] Art Bell:  
+Barry McGuire!
 
-[01:35:24] Caller 18:  
-Boy. I can tell you're an old DJ.
+[01:35:23] Caller 18:  
+Barry McGuire, you're right. Boy, I can tell you're an old DJ. Barry McGuire,
 
-[01:35:26] Art Bell:  
-Barry McGuire, the destruction, you're right.
+[01:35:27] Art Bell:  
+Oh, yeah.
+
+[01:35:27] Caller 18:  
+"Eve of Destruction," you're right.
 
 [01:35:28] Art Bell:  
 Do you know? Do you know that that is a record that AFRTS, the Armed Forces Radio and Television Service, banned?

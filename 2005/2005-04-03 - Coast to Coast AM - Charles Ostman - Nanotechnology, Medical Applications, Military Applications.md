@@ -305,7 +305,7 @@ Yes, sir.
 My question has to do with the Terri Schiavo case.
 
 [00:28:29] Art Bell:  
-Right.
+Okay. All right.
 
 [00:28:32] Caller 7 (Dave):  
 If we had someone, or if we had capital punishment, where the person from death row was tied down to a table for two weeks with no food and no water until they expired, what would we call that?
@@ -340,11 +340,20 @@ I detected a little attitude there.
 [00:29:49] Caller 8:  
 Yeah, you did. You picked it up right away, and it seems to be quite often from that side. But that's fine. We're bigger people. Last night's show was just awesome, and they concentrated a lot on what the people were saying, but just the fact that that nobody can deny that was not a creaky roof or leaky faucet.
 
+[00:30:05] Art Bell:  
+No question about that.
+
 [00:30:07] Caller 8:  
-No question about that. Those were voices. I was wondering if anyone, or if I wanted to ask them this question, maybe you could. Has anyone ever took a recorder to, let's say, Iwo Jima, or does it have to be inside of a building? Do you know?
+Those were voices. I was wondering if anyone, or if I wanted to ask them this question, maybe you could. Has anyone ever took a recorder to, let's say, Iwo Jima, or does it have to be inside of a building? Do you know?
 
 [00:30:19] Art Bell:  
-No, it does not. Of course, it doesn't. And World War II hotspots would be awesome to try, as well as any other battlefield hotspots. No question about it. But I mean, listen, these are people who do this voluntarily. You know, mostly their own money up in Utah, and they're not out to make a buck on it. They're just doing it. So you know, they'd have a hard time getting there. But I'm sure somebody out on one of the islands will do it.
+No, it does not. Of course, it doesn't. And World War II hotspots would be awesome to try, as well as any other battlefield hotspots. No question about it. But I mean, listen, these are people who do this voluntarily. You know, mostly their own money up in Utah.
+
+[00:30:37] Caller 8:  
+Right.
+
+[00:30:37] Art Bell:  
+And they're not out to make a buck on it. They're just doing it. So you know, they'd have a hard time getting there. But I'm sure somebody out on one of the islands will do it.
 
 [00:30:47] Caller 8:  
 Yeah, and it just has such good quality. I was also thinking that maybe the psychics, because I think that there's some kind of connection there that maybe they should keep a voice recorder in their pocket when they're doing their work.
@@ -785,7 +794,7 @@ Okay. I have spent many years working in government institutions, Lawrence Lab a
 Yeah, I saw the whole streaming thing. It was damn astounding.
 
 [01:00:28] Charles Ostman:  
-It was. That would be good set of words. And so I suggest to you, and I offer this to your audience as well, that maybe we're at a point in time where the government bureaucracies are simply too slow, and I use that kind of cautiously, to really match in synchronicity the requirement to get things off the ground, and so if the private sector, through venture capital and through small startup companies, can sort of burst on the scene with their breakthrough versions of whatever entertainment.
+It was. That would be good set of words. And so I suggest to you, and I offer this to your audience as well, that maybe we're at a point in time where the government bureaucracies are simply too slow, and I use that kind of cautiously, to really match in synchronicity the requirement to get things off the ground, and so if the private sector, through venture capital and through small startup companies, can sort of burst on the scene with their breakthrough versions of whatever energy technology-
 
 [01:00:54] Art Bell:  
 Yes, yes, yes, yes, and for that reason, there need to be patents, is your argument?
@@ -800,7 +809,13 @@ The private sector can make money, so they have incentive to do it.
 Indeed, so no, I can guess where you're going though, and I'm going to be a little psychic here. I do know that there is a long-standing practice of people buying up patents and then putting the patents on the shelf to prevent them from getting into the public arena.
 
 [01:01:15] Art Bell:  
-No. That happens?
+No. Does that-
+
+[01:01:16] Charles Ostman:  
+I-
+
+[01:01:17] Art Bell:  
+That happens?
 
 [01:01:18] Charles Ostman:  
 That happens indeed. So, and I and this is a very dicey area, and so I don't want to step into a boiling pit of controversy that the very first five minutes of your program alone, I'm sure, that's going to happen anyway.

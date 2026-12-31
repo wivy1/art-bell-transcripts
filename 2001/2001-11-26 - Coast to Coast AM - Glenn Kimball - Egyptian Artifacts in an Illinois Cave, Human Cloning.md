@@ -162,13 +162,13 @@ Well, it's at `artbell.com`.
 Well, I'm there, but I can't get your program anymore.
 
 [00:17:41] Art Bell:  
-Well, the registration.
+Well, the registration-
 
 [00:17:42] Caller 2:  
-I miss it. There are places.
+And I miss it terribly.
 
 [00:17:43] Art Bell:  
-Registration information is right there.
+The registration information is right there.
 
 [00:17:45] Caller 2:  
 Where?
@@ -1082,7 +1082,19 @@ This is in stone, right?
 Very much so.
 
 [01:14:05] Art Bell:  
-Okay, and it has a little ruler underneath it. I see that some sort of a dimension on how big it is. That's a one-foot ruler?
+Okay.
+
+[01:14:06] Glenn Kimball:  
+And it has a little ruler underneath it.
+
+[01:14:08] Art Bell:  
+I see that.
+
+[01:14:08] Glenn Kimball:  
+So it gives you some sort of a dimension on how big it is.
+
+[01:14:10] Art Bell:  
+That's a one-foot ruler?
 
 [01:14:11] Glenn Kimball:  
 Yes, it is.
@@ -1661,7 +1673,19 @@ They're doing the. We're not going to make money off the artifacts, Art. So ever
 All right. What is your personal motivation?
 
 [01:38:54] Glenn Kimball:  
-My personal motivation is we're going to do some media. We're going to do my TV show. We're going to do some film work. The gold is in the film in this particular case, and also there's one big cash cow, is that we're going to tour with an exposition with these artifacts as well. I went once we've opened the cave.
+My personal motivation is we're going to do some media. We're going to do my TV show. We're going to do some film work. The gold is in the film in this particular case.
+
+[01:39:05] Art Bell:  
+Okay.
+
+[01:39:06] Glenn Kimball:  
+And also there's one big cash cow, is that we're going to tour with an exposition with these artifacts as well.
+
+[01:39:13] Art Bell:  
+Mm-hmm.
+
+[01:39:13] Glenn Kimball:  
+Once we've opened the cave.
 
 [01:39:15] Art Bell:  
 Now, do you once you get the cave open, if you find everything you think is there, the artifacts, all of it, even the gold, can you legally remove it, and whom does it belong? I mean, how does that work, the legal aspect of it?
@@ -2264,7 +2288,7 @@ Without giving a date, we're not talking months. We're talking weeks.
 Weeks. Well, the weather is going to get a little rough there.
 
 [02:00:52] Glenn Kimball:  
-It's already rough, but in this particular area, there is not traditionally a snowfall.
+It is. It's already rough, but in this particular area, there is not traditionally a snowfall.
 
 [02:01:00] Art Bell:  
 Yeah, I suppose once you're so far down into the ground, anyway, it you know weather is no longer a factor.

@@ -991,8 +991,14 @@ We don't have TV where I am.
 [01:07:24] Art Bell:  
 In that case, then you don't watch it unless you simply watch the speaker grille because we're on radio.
 
-[01:07:32] Caller 13:  
-We're on radio. I'm sorry. But I missed your broadcast Thursday and Friday.
+[01:07:30] Caller 13:  
+We're on radio.
+
+[01:07:31] Art Bell:  
+Yeah.
+
+[01:07:31] Caller 13:  
+I'm sorry. But I missed your broadcast Thursday and Friday.
 
 [01:07:39] Art Bell:  
 Well, it was repeated last night, so you missed it twice.
@@ -3641,7 +3647,13 @@ Or he had anyway.
 No. No. Wrong.
 
 [02:50:44] Caller 48 (Rose):  
-Well, I mean, it didn't know it was a forgery at the time, but he's been trying to get back with him and couldn't.
+Well, I mean,
+
+[02:50:45] Art Bell:  
+Courtney- Courtney Brown-
+
+[02:50:45] Caller 48 (Rose):  
+He didn't know it was a forgery at the time, but he's been trying to get back with him and couldn't.
 
 [02:50:49] Art Bell:  
 Yeah, has called and called and called.

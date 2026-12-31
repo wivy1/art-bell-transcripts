@@ -1802,7 +1802,19 @@ Let's go back to this knowing, and let us suppose for a moment the Europeans are
 Yep. Well, look.
 
 [01:39:19] Art Bell:  
-All right. So then, there's these twenty.
+All right.
+
+[01:39:20] Richard C. Hoagland:  
+The face on Mars, Art-
+
+[01:39:21] Art Bell:  
+So then-
+
+[01:39:22] Richard C. Hoagland:  
+The- Lis-
+
+[01:39:22] Art Bell:  
+Then there's these twenty-
 
 [01:39:23] Richard C. Hoagland:  
 The face says we're somehow involved.
@@ -1967,7 +1979,13 @@ Well, we were working our way down the list of why should we care about this.
 That's right.
 
 [01:49:10] Richard C. Hoagland:  
-And I wanted to start with the biggest because who are we really is a question that everyone wants, religious or scientific or an agnostic or even an atheist.
+And I wanted to start with the biggest because who are we really is a question that everyone-
+
+[01:49:17] Art Bell:  
+Wants-
+
+[01:49:17] Richard C. Hoagland:  
+Religious or scientific or an agnostic or even an atheist.
 
 [01:49:22] Art Bell:  
 Yeah, sure.
@@ -2270,7 +2288,7 @@ Okay.
 And I would say politically, it's going to be paced politically much more than scientifically, Art. And it all depends on the relationship between this administration and Europe, and how much Europe wants to tweak the tiger's tail. And remember, Europe is a very powerful economy with hundreds of millions of people who are much more attuned and open. I mean, I am invited to Rome this summer. I guess I didn't have a chance to tell you that to speak in Rome at a conference.
 
 [02:06:45] Art Bell:  
-No, you didn't.
+No, you didn't tell me.
 
 [02:06:46] Richard C. Hoagland:  
 And one of the things that I have specifically asked when I'm there, this is going to be after Steve Bassett's political conference in Washington in April. We're going to fly directly from Washington to Rome and then back to Washington. I have asked to speak with the Italian members of the Mars Express team, both the MARSIS people and the camera people, to lay out for them the photographs of what we want them to help us confirm. And I have been told from for many years that the Europeans are much more open to these ideas than Americans, particularly the NASA people have been. And my emails and faxes over the years have confirmed this. And you know, requests for interviews from magazines and all that.
@@ -2531,7 +2549,13 @@ Not that caller. No. East of the Rockies, you're on the air with Richard C. Hoag
 Hey, good morning. How are you guys?
 
 [02:19:51] Art Bell:  
-All right. Where are you, sir?
+All right. Where-
+
+[02:19:53] Richard C. Hoagland:  
+Morning.
+
+[02:19:53] Art Bell:  
+Where are you, sir?
 
 [02:19:55] Caller 3:  
 Let's see. I'm somewhere on I-75, running down to Florida, in Georgia.
@@ -2789,10 +2813,10 @@ Hi there.
 Richard, you've got me sold on the fact that there are, in fact, ancient structures buried beneath the sands of Mars. I guess where I really haven't seen you present much evidence is your theory regarding the migration of Martians to Earth is that speculation on your part, or do you have?
 
 [02:35:19] Richard C. Hoagland:  
-No, we actually have data, and I've been holding off until I can present it in a coherent fashion, and you know, dot the i's and cross the t's, because it is such an important thing. I mean, tonight, Art.
+No, we actually have data, and I've been holding off until I can present it in a coherent fashion, and you know, dot the i's and cross the t's, because it is such an important thing. I mean, tonight, Art, I-
 
 [02:35:33] Art Bell:  
-All right, just give me the brief theory. I mean, what did?
+All right, just give me the brief theory. I mean, what did the-
 
 [02:35:36] Richard C. Hoagland:  
 Well, the theory is that you had Mars, which had an enormous catastrophe. Something you know unimaginable happened to that planet. The mainstream guys have come to the conclusion that something catastrophic happened. They don't know what. Our model, which we presented, it's on the website. The Mars tidal paper is that Mars used to orbit a bigger planet out in the asteroid belt, and that planet blew up. You know, there was two options: it could have blown up, or it could have been hit by something.

@@ -1139,13 +1139,19 @@ Yes, yes,
 The homosexual capital of the world.
 
 [01:32:26] Caller 13 (Timothy):  
-Yeah, I'm a real queerer. Yeah, I'm a-
+Yeah, I'm a real queerer. Yeah, I'm a queerer.
 
 [01:32:28] J.C.:  
-Yes, I can tell that. I can tell that you.
+Yes, I can tell that. I can tell that you- I didn't even have to say it.
 
-[01:32:31] Caller 13 (Timothy):  
-I didn't even have to say it. I'm a queerer. Yeah. Yeah. Right. So why don't you act like a gentleman and grow up a little bit and you know?
+[01:32:33] Caller 13 (Timothy):  
+Yeah, I'm a queerer, yeah.
+
+[01:32:34] J.C.:  
+I- Yeah, right.
+
+[01:32:36] Caller 13 (Timothy):  
+So why don't you act like a gentleman and grow up a little bit and you know?
 
 [01:32:40] J.C.:  
 Who are you to tell me what to do? Listen, you no good, no good pervert. You San Francisco. Why don't you just go back to your bathhouses and your little opium dens out there where all you sickos smoke medical pot and get together for heinous orgies of evil.
@@ -1223,7 +1229,7 @@ Hey, Art, how you doing?
 I'm okay. J.C.'s not so good though.
 
 [01:34:49] Caller 14 (Patrick):  
-Yeah, he sounds a little wound up. I think it's those homoerotic tendencies. He.
+Yeah, he sounds a little wound up. I think it's those homoerotic tendencies he has.
 
 [01:34:53] Art Bell:  
 Yeah. You know, J.C., this caller makes a good point.
@@ -1232,7 +1238,13 @@ Yeah. You know, J.C., this caller makes a good point.
 To say that to me, it would figure someone from Los Angeles, the pornography capital of the world, where your police, your own police, are selling pornography in Japan Town. It figures.
 
 [01:35:08] Art Bell:  
-Oh, you heard that last call? You know, J.C. I think the caller makes a damn good point. You protest an awful lot.
+Oh, you heard that last call? You know-
+
+[01:35:10] J.C.:  
+I wasn't surprised. I was outraged.
+
+[01:35:11] Art Bell:  
+J.C., I think the caller makes a damn good point. You protest an awful lot.
 
 [01:35:16] J.C.:  
 Excuse me.
@@ -1409,7 +1421,7 @@ Hi, Sage.
 Hi. Actually, I was on hold to speak with J.C. and I swear my tongue was bleeding. I was - and I was so disappointed when he -
 
 [01:41:23] Art Bell:  
-Oh, what would you have said? I mean, what would you say?
+Oh, what would you have said? I mean, what tack would you take?
 
 [01:41:26] Caller 16 (Sage):  
 Well, first I would ask him what would - what does he know about Oakland? And I assume probably not much.
@@ -1487,7 +1499,13 @@ Uh huh. Well, I can't. There's no way. There are some callers that I feel I coul
 No, is he a person or is he just a character? I wonder.
 
 [01:44:55] Art Bell:  
-No, no, no. A lot of people ask that. A lot of people think that J.C. is, you know a put-on, but he's not. I mean, he is a put-on, but he's not an arranged put-on. J.C. just happened, and he's been calling the show now for years.
+Oh, no, no, no, no.
+
+[01:44:55] Caller 17 (Rob):  
+Why do you guys keep letting him on?
+
+[01:44:56] Art Bell:  
+A lot of people ask that. A lot of people think that J.C. is, you know a put-on, but he's not. I mean, he is a put-on, but he's not an arranged put-on. J.C. just happened, and he's been calling the show now for years.
 
 [01:45:09] Caller 17 (Rob):  
 I know he's tried to disguise his voice. I actually thought about imitating a relative of his, or maybe doing a counter rebuttal guy like Rob the Awoken, and ask J.C. with some hardcore questions.
@@ -1865,7 +1883,7 @@ They talk about sleeves instead of bodies being called bodies. They're called sl
 Same here. If I could be invisible,
 
 [02:04:41] Art Bell:  
-Yeah.
+Yes.
 
 [02:04:41] Caller 22 (Alan):  
 I think I'd probably go up north and do a Dexter. If you have seen that Showtime TV series yet?
@@ -1874,7 +1892,7 @@ I think I'd probably go up north and do a Dexter. If you have seen that Showtime
 No, I haven't. Meaning?
 
 [02:04:49] Caller 22 (Alan):  
-Ah, okay. Dexter is a Showtime series. He's a cop, but he's also a serial killer. But the hook is he only kills the people that really deserve it. So he only does bad guys.
+Ah, okay. Dexter is a Showtime series. He's a cop, but he's also a serial killer. But the hook is he only kills the people that really deserve it. So he only kills bad guys.
 
 [02:05:03] Art Bell:  
 Uh huh. So he does what the courts are unable to accomplish.

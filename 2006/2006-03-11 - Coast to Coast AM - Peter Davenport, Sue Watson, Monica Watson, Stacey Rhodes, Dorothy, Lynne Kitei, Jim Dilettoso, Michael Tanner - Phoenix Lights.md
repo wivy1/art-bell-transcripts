@@ -203,7 +203,19 @@ They were.
 They were. They were told to procreate.
 
 [00:23:56] Art Bell:  
-Here, I thought that was well. I know they procreated, I but I mean it was the Egyptians quite quite. That would have been a whole lot of procreating later.
+Here I thought that was - well, I know they procreated, but I -
+
+[00:24:00] Caller 3:  
+Okay.
+
+[00:24:00] Art Bell:  
+But I mean, it was the Egyptians, quite, quite -
+
+[00:24:03] Caller 3:  
+Okay.
+
+[00:24:03] Art Bell:  
+That would have been a whole lot of procreating later.
 
 [00:24:05] Caller 3:  
 Okay. Well, anyway, the pyramid here on Earth and the pyramid there on Mars lined up. The planet stopped, hence your ice age, and then that caused a great storm on Mars, which brought a big old funnel cloud, and took all the water and sucked it off of Mars and shot it down to Earth, landed on Earth at Marianas Trench. That's what caused Marianas Trench.
@@ -806,10 +818,13 @@ Okay. Did you want to ask me a question, or did you just want me to?
 Well, Peter, how do you want to do it?
 
 [00:50:46] Peter Davenport:  
-Yeah. Well, just a brief preface. These two witnesses are, in my opinion, the best that we've run across in the last nine years. I invited them on tonight because number one, they had a wonderful view of the objects that went directly over their heads. Number two, each of them was with four other people, so it's not as though we have just one person telling us what she allegedly saw. And they're excellent witnesses. With that, why don't we start with Sue, who saw the object before Stacey did. Sue up in northern Phoenix, just south of Camelback Mountain, between Camelback Mountain and Sky Harbor Airport, as I remember. And just one last preface, if I may. Any of our listeners who are online who would like to see the actual objects or artist renditions of what Sue and Stacey are going to be talking about during this hour may go to our website `ufocenter.com` and click on the link that will lead them to the illustrations that I've taken from my slide presentation. With that, Sue, why don't you just take it from there and describe where you were
+Yeah. Well, just a brief preface. These two witnesses are, in my opinion, the best that we've run across in the last nine years. I invited them on tonight because number one, they had a wonderful view of the objects that went directly over their heads. Number two, each of them was with four other people, so it's not as though we have just one person telling us what she allegedly saw. And they're excellent witnesses. With that, why don't we start with Sue, who saw the object before Stacey did. Sue up in northern Phoenix, just south of Camelback Mountain, between Camelback Mountain and Sky Harbor Airport, as I remember. And just one last preface, if I may. Any of our listeners who are online who would like to see the actual objects or artist renditions of what Sue and Stacey are going to be talking about during this hour may go to our website `ufocenter.com` and click on the link that will lead them to the illustrations that I've taken from my slide presentation. With that, Sue, why don't you just take it from there and describe where you were.
+
+[00:51:57] Art Bell:  
+And when.
 
 [00:51:58] Peter Davenport:  
-and when you were, and with whom, and what you saw, please.
+And when you were, and with whom, and what you saw, please.
 
 [00:52:04] Sue Watson:  
 Well, actually, my daughter Monica, who's on the phone, drove up to the house because we were all going to go out that night with three of my other children. So she came up and came running into the house and got us all to come out to the front yard, and that is when we first saw the lights coming over Camelback Mountain, and there were probably five big, huge lights in front of this. What I was calling the vehicle because we didn't know what it was, and it came very slowly over a very big mountain, just literally a mile north of me, maybe.
@@ -1520,16 +1535,28 @@ And here the lights come back, but at a distance, and I started documenting them
 Doctor, could you see any form within the lights at all?
 
 [01:34:21] Lynne Kitei:  
-No, I could not. But when you look at the pictures themselves, and anybody that's interested in taking a peek at some of the pictures that I took, because I have a plethora of pictures that I've actually gone to great lengths to have explained to me, University of Arizona, Arizona State University, Brooks Institute of Photography, and across the board, and Jim will share as well. Sure, I've been told that no one ever has taken 35 millimeter and video from the same vantage point prior to, during, and after.
+No, I could not. But when you look at the pictures themselves, and anybody that's interested in taking a peek at some of the pictures that I took, because I have a plethora of pictures that I've actually gone to great lengths to have explained to me, University of Arizona, Arizona State University, Brooks Institute of Photography, and across the board, and Jim will share as well.
+
+[01:34:44] Art Bell:  
+Sure.
+
+[01:34:45] Lynne Kitei:  
+I've been told that no one ever has taken 35 millimeter and video from the same vantage point prior to, during, and after -
 
 [01:34:52] Art Bell:  
 Where can they see them?
 
-[01:34:52] Lynne Kitei:  
-Exciting. My website is www.thephoenixlights. Plural. The Phoenix Lights. One word. Dot net. Make sure it's dot net.
+[01:34:53] Lynne Kitei:  
+Mass sighting. My website is www.thephoenixlights. Plural. The Phoenix Lights. One word. Dot net. Make sure it's dot net.
 
 [01:35:02] Art Bell:  
-www.thephoenixlights. Plural. Dot net. Dot net.
+www.thephoenixlights. Plural. Dot net.
+
+[01:35:06] Lynne Kitei:  
+Dot net.
+
+[01:35:07] Art Bell:  
+Dot net. Got it. All right.
 
 [01:35:07] Lynne Kitei:  
 And they can also take a peek at the two-minute trailer of our documentary as well, which I'll talk about in a sec. But it's really changed my life.
@@ -1589,10 +1616,10 @@ Hi, Jim.
 Hi.
 
 [01:40:33] Peter Davenport:  
-Good evening, Jim, and thanks for staying up into the wee hours of the night. I understand you're pretty much a night owl like the rest of us. Man,
+Good evening, Jim, and thanks for staying up into the wee hours of the night. I understand you're pretty much a night owl like the rest of us. That -
 
 [01:40:42] Jim Dilettoso:  
-This will be the middle of the afternoon to me, so it's good to see you today.
+I am. This will be the middle of the afternoon to me, so it's good to see you today.
 
 [01:40:46] Peter Davenport:  
 Let me give a little preface, if I may, Art. The two gentlemen we're about to hear on this program, I would say, for my money, and I've tracked the Phoenix Lights event very closely for the last nine years. If there are two people who have collected the bulk of evidence that allows us to know what we know about those events, it is Jim Dilettoso and Dr. Michael Tanner, who at that time were back 9 years ago were working together on this case. They sacrifice their health and their treasury and their time and their business interests. I suspect to collect all of the information that has been collected and distributed so nicely. But I'm delighted to have these two guys on, and they are national heroes in my opinion.
@@ -1766,7 +1793,7 @@ And it made fun of the whole thing, and so was all that orchestrated. Was all of
 Well, it's possible that he had a sincere intention initially, commensurate with Frances Barwood, to find out what was going on, and someone helped to make up his mind to drop it in in an elegant way, and only the court jester can tell the king where to go. So, by dressing up like an alien, it was a way to dismiss it gracefully. Is one choice?
 
 [01:50:32] Art Bell:  
-All right, but again, your findings rule out flares and don't rule really anything in. Is that a question?
+All right, but again, your findings rule out flares and don't rule really anything in. Is that, is that fair -
 
 [01:50:39] Jim Dilettoso:  
 Well, let's consider one other interesting event. Scientific American magazine, July of that year, reported in a ten-page story that the La Silla telescope and Hubble telescope had imaged very unusual gamma bursts of radiation in a distant galaxy, and then apparently in our solar system. How could this be? On the night of March 13th. Now that's an interesting set of circumstances.
@@ -1883,10 +1910,22 @@ Would you agree with that, Peter? That what we had in Phoenix was a demonstratio
 Yeah, I have considered that in years past. It's clear to me that the objects that went over Phoenix were not of man's manufacture. I feel very comfortable in going that far. Whether it was a purposeful demonstration or not? In order to answer that, having been born in Missouri, I'd want to talk to the occupants of those craft. Fortunately, I didn't have the opportunity to do that.
 
 [01:59:15] Art Bell:  
-Well,
+Uh-huh. Well -
 
 [01:59:16] Michael Tanner:  
-Let me cite some examples here, and let me before I go on. The other aspect of the twofold purpose was this was also simultaneously a sort of parade for the citizens. But the demonstration aspect began to be very clear to me as we saw the number of instances of jets coming out of Luke Air Force Base primarily to intercept these craft. Huh. First off, we look at the orbs that came into the state from the direction of Henderson, and as Peter began to get reports from Kingman and Paulden, just moving down the state, we have a formation of orbs that were described by Prescott witnesses like giant fireflies. They had an organic aspect to them. They were blue-white as they entered that area. As they left the Prescott area, they changed to a shade of yellow. By the time they got to the edge of Phoenix, they were amber, and they're in fact videotaped going across the valley at some distance by a retired military Air Force man who said they were like nothing he'd ever seen before.
+Let me cite some examples here, and -
+
+[01:59:18] Art Bell:  
+Please.
+
+[01:59:18] Michael Tanner:  
+And let me, before I go on - the other aspect of the twofold purpose was this was also simultaneously a sort of parade for the citizens. But the demonstration aspect began to be very clear to me as we saw the number of instances of jets coming out of Luke Air Force Base primarily to intercept these craft.
+
+[01:59:46] Art Bell:  
+Uh-huh.
+
+[01:59:47] Michael Tanner:  
+First off, we look at the orbs that came into the state from the direction of Henderson, and as Peter began to get reports from Kingman and Paulden, just moving down the state, we have a formation of orbs that were described by Prescott witnesses like giant fireflies. They had an organic aspect to them. They were blue-white as they entered that area. As they left the Prescott area, they changed to a shade of yellow. By the time they got to the edge of Phoenix, they were amber, and they're in fact videotaped going across the valley at some distance by a retired military Air Force man who said they were like nothing he'd ever seen before.
 
 [02:00:27] Art Bell:  
 All right, may I just interrupt briefly to ask Peter? Can you confirm that chase aircraft were sent up because I'm wondering why the military would send chase planes up after their own flares?
@@ -1935,6 +1974,9 @@ Is there any indication we fired on these craft?
 
 [02:04:10] Michael Tanner:  
 No. By all accounts, this was it was as if there was a war games going on with no shots fired. It was it was if there was cooperation on both sides, but if we can believe the ground crewmen, there certainly was not cooperation. So much from the military side is that they were just withheld from really doing anything. There was no reason to fire, but only to intercept and investigate. But as the Crown King event was affirmed by an early event over Lake Mead earlier in that day, and two weeks later near the Kennedy Airport, these craft went into a really strange routine of rolling and tumbling and going into a ball and disappearing. After over Crown King, three of these giant Carpenter squares to describe to give the description. One witness in central Phoenix of the shape of these craft. A fourth object appeared next to them as they were hovering. As first a bright amber light that morphed, if you will, into a triangle or a square.
+
+[02:05:22] Art Bell:  
+Mm-hmm.
 
 [02:05:22] Michael Tanner:  
 Witnesses quite couldn't quite tell if they're three corners or four. But as the four objects were observed, then going into vertical formation, they began to compress upon each other, rolling into a ball as they described. Disappeared within a second or two. Two jets were seen coming from the south, apparently trying to intercept something that was not there any longer. The Lake Mead event involved eight of these objects in formation that went into a similar routine when a apparently commercial airliner got close enough to prompt it, and the Kennedy Airport area incident involved two craft that merged and became one, which speaks to witnesses describing the Phoenix Lights event and area of a triangle going away in the direction of Tucson, splitting into two craft, and then we have halfway between Phoenix and Tucson at the area called Picacho Peak, two craft coming together as if there were 747s about to collide and they merge and become one.
@@ -2272,13 +2314,13 @@ Do I have a what?
 Do you have an actual control room?
 
 [02:29:42] Peter Davenport:  
-There is a control room there, but of course all of the equipment has been taken out of it. Oh,
+There is a control room there, but of course all of the equipment has been taken out of it.
 
 [02:29:48] Art Bell:  
-Gee, you can't launch, watch, huh?
+Aw, gee, you can't launch, huh?
 
 [02:29:49] Peter Davenport:  
-So I'll just have to put my own in. So the UFO Reporting Center will run out of perhaps the control room or the control room or something.
+All of - so I'll just have to put my own in. So the UFO Reporting Center will run out of perhaps the control room or the control room or something.
 
 [02:29:59] Art Bell:  
 That is so cool. I imagine this big open, super strong area with like pipes in a submarine running through it and wiring and all that kind of stuff. Is that still there?

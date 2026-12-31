@@ -67,7 +67,7 @@ Yeah, yeah.
 [00:24:31] Art Bell:  
 All right. Rather than have you tell your story, if you don't mind, I'm just going to go ahead and do what I meant to do anyway, ma'am. So there's so much to what that lady was about to do. Let's look. All right, here it is.
 
-Last week, I began to understand that in the world of the paranormal, that which we deal with so much on this program, there was something that I had obviously missed. I mean, we began to get calls here, more and more of them. People willing to talk about sexual encounters, the paranormal, and sexual encounters. Now, this is a very, very difficult subject. So last weekend, I invited anybody with either an interest or an experience in this area to send me an email. Well, let me tell you what happened. I got thousands and thousands of emails. So many thousands that every time I would download my email, it would be clogged with them. Thousands of stories of sexual attacks, some appreciated, most not appreciated. I just I can't even begin to relate to you the incredible number of honest, obviously, told from the heart stories that I have. So many that I have come to realize this is a monstrous topic. It's just absolutely monstrous, but it's incredibly difficult to talk about without appearing salacious. It's just impossible. I mean, that lady was about to lay a story on us of, I understand, of something that happened to her. And so I have begun to look into this. I have a medical professional who is very much aware of this topic, long before I was, who has written to me. I'm considering putting her on the air. I just can't tell you how big this is. And I've also received a lot of emails from people saying, "Look, Art, you know what the FCC is doing? They're cracking down," and they are. And so I have to be very careful how I even think about presenting this topic to you, but I also, on the other hand, can't not present it to you. It's monstrous, absolutely monstrous. There may be as much sexual content to paranormal experiences as there is with anything else. It's that big, and we so we since we do that on this program, talk about the paranormal. We have a responsibility to do something with this, and I will. I just I don't know the right way to approach it exactly, particularly in the rather poisonous atmosphere right now with regard to what can and can't be done on the radio or television, and besides that, I do have a responsibility to the larger audience out there as well. So I'm trying to figure out how to approach this in an appropriate, tasteful way, so that you understand the magnitude of it, because it is-it's absolutely gigantic, folks. Wildcard line, you're on the air.
+Last week, I began to understand that in the world of the paranormal, that which we deal with so much on this program, there was something that I had obviously missed. I mean, we began to get calls here, more and more of them. People willing to talk about sexual encounters, the paranormal, and sexual encounters. Now, this is a very, very difficult subject. So last weekend, I invited anybody with either an interest or an experience in this area to send me an email. Well, let me tell you what happened. I got thousands and thousands of emails. So many thousands that every time I would download my email, it would be clogged with them. Thousands of stories of sexual attacks, some appreciated, most not appreciated. I just I can't even begin to relate to you the incredible number of honest, obviously, told from the heart stories that I have. So many that I have come to realize this is a monstrous topic. It's just absolutely monstrous, but it's incredibly difficult to talk about without appearing salacious. It's just impossible. I mean, that lady was about to lay a story on us of, I understand, of something that happened to her. And so I have begun to look into this. I have a medical professional who is very much aware of this topic, long before I was, who has written to me. I'm considering putting her on the air. I just can't tell you how big this is. And I've also received a lot of emails from people saying, "Look, Art, you know what the FCC is doing? They're cracking down," and they are. And so I have to be very careful how I even think about presenting this topic to you, but I also, on the other hand, can't not present it to you. It's monstrous, absolutely monstrous. There may be as much sexual content to paranormal experiences as there is with anything else. It's that big, and we so we since we do that on this program, talk about the paranormal. We have a responsibility to do something with this, and I will. I just I don't know the right way to approach it exactly, particularly in the rather poisonous atmosphere right now with regard to what can and can't be done on the radio or television, and besides that, I do have a responsibility to the larger audience out there as well. So I'm trying to figure out how to approach this in an appropriate, tasteful way, so that you understand the magnitude of it, because it is-it's absolutely gigantic, folks. Wildcard line, you're on the air. Hi.
 
 [00:28:08] Caller 2:  
 Hi.
@@ -313,13 +313,19 @@ I'm. I think I most probably would, but please do not send any originals.
 Yeah, this is an original.
 
 [00:38:35] Art Bell:  
-Yes, I understand that. Please don't do that. Send a send if you can send a copy to me.
+Yes, I understand that. Please don't do that. Send a-
+
+[00:38:38] Caller 5:  
+Okay.
+
+[00:38:39] Art Bell:  
+Send- if you can, send a copy to me.
 
 [00:38:41] Caller 5:  
 Okay, I have your address, and it'll probably end up at George's table.
 
 [00:38:45] Art Bell:  
-Uh-huh. All right. Well, very good. Yes, send it in, but don't be warned, folks. All the way around, don't send originals because I don't wish to be responsible for them, and there have been a number of incidents where people sent one-of-a-kind things and expected them to be returned. And you know, you just never know about the mail. So you never know about the security of anything these days. So, copy me on something important. But for heaven's sakes, hold on to your original. East of the Rockies, you're on the air. Hello.
+Uh-huh. All right. Well, very good. Yes, send it in, but don't- Be warned, folks, all the way around, don't send originals because I don't wish to be responsible for them, and there have been a number of incidents where people sent one-of-a-kind things and expected them to be returned. And you know, you just never know about the mail. So you never know about the security of anything these days. So, copy me on something important. But for heaven's sakes, hold on to your original. East of the Rockies, you're on the air. Hello.
 
 [00:39:17] Caller 6 (Bob):  
 Yes, sir.
@@ -792,13 +798,19 @@ It was probably a nice interview.
 It was.
 
 [01:19:07] Peter Ward:  
-Jill Tarter would like to see me killed by a Sherman tank,
+Jill Tarter would like to see me killed by a Sherman tank, or-
 
 [01:19:10] Art Bell:  
-Or would she?
+Would she?
 
 [01:19:11] Peter Ward:  
-I'm the most dangerous threat to SETI because of our book.
+I'm the most dangerous threat to-
+
+[01:19:14] Art Bell:  
+Are you?
+
+[01:19:14] Peter Ward:  
+SETI because of our book.
 
 [01:19:16] Art Bell:  
 Yes.
@@ -1152,13 +1164,25 @@ Well, that's the scary thing, Art. Let's say we get the microbes and they have D
 Well, you wouldn't, but except again to say, to evolve, to be sufficiently progressed to produce that kind of methane would seem unlikely in that period of time.
 
 [01:53:35] Peter Ward:  
-Well, this is what they got there: seventy-six to twenty-five years.
+Well, this is what? They got there '76, it's 25 years.
 
 [01:53:39] Art Bell:  
 Right.
 
 [01:53:39] Peter Ward:  
-If you even a couple bacteria, given the correct conditions, can easily in 25 years produce sufficient populations that you could easily do it. I think methanogens, archaeans, are just the type of bacteria that we could expect to make it across in a spaceship. Crash on the. We had two enormous landers plus all the others going down, it is not impossible. And at this stage, the best solution to the whole business if we find life in its non-DNA life, then we say, "Aha!" I mean, this has independently arisen on Mars. But the scary scenario for the NASA people, which I'm one, is that it will be DNA life, and then we can never quite say that we didn't put it there.
+If you- Even a couple bacteria, given-
+
+[01:53:42] Art Bell:  
+Hmm.
+
+[01:53:42] Peter Ward:  
+The correct conditions, can easily in-
+
+[01:53:44] Art Bell:  
+Yeah.
+
+[01:53:44] Peter Ward:  
+25 years produce sufficient populations that you could easily do it. I think methanogens, archaeans, are just the type of bacteria that we could expect to make it across in a spaceship. Crash on the. We had two enormous landers plus all the others going down, it is not impossible. And at this stage, the best solution to the whole business if we find life and it's non-DNA life, then we say, "Aha!" I mean, this has independently arisen on Mars. But the scary scenario for the NASA people, of which I'm one, is that it will be DNA life, and then we can never quite say that we didn't put it there.
 
 [01:54:21] Art Bell:  
 How heavily is this being debated? And how much of a crashing possibility was it for NASA to realize that, "Oops, all the stuff we sent in the beginning wasn't sterilized." Darn! Look what that means. I mean, this must be a big one for them.
@@ -1431,13 +1455,7 @@ And you're saying back, hogwash. No, it's not true. Here's what man is doing, an
 As far as I know, that's correct.
 
 [02:15:46] Art Bell:  
-Hmm. All right, here we go. First-time caller line. You're on the air with Peter Ward.
-
-[02:15:50] Caller 8:  
-Hi.
-
-[02:15:52] Art Bell:  
-Hello?
+Hmm. All right, here we go. First-time caller line. You're on the air with Peter Ward. Hi. Hello?
 
 [02:15:53] Caller 8:  
 Hello.

@@ -381,7 +381,7 @@ Well, Jade Helm is a military exercise that's been going on since July 15th out 
 Yeah, but it's civilians. It's managing civilians. It's managing you know on the ground threats. It's not. I mean, it's you know you could make an argument that it's you know revolutionary takeover kind of stuff, but it's not something that's going to affect an asteroid. If an asteroid hits, it doesn't matter what kind of tanks or military or what you've got on the ground. It's gone, right? So how does that affect?
 
 [00:21:19] Caller 5 (Ronald):  
-I'm not saying I don't think that they're in place to protect from the asteroid. I think they're in place to handle the aftermath of the impact.
+Well, I'm not saying- I don't think that they're in place to protect us from the asteroid. I think they're in place to handle the aftermath of the impact. Because that's-
 
 [00:21:27] Caller 7 (Michelle):  
 But if what you're saying is you know near extinction level ice age and all that kind of stuff, that they're not going to do anything. If they're the government and they know this is going to happen, what they're going to do is they're going to get their butt off the planet. They're not going to fool around with Jade Helm.
@@ -1732,13 +1732,37 @@ On September 23rd, right, a very few days from now, the world is going to end. H
 Between now and then, I would just, I would, I would just love my family and try to get us safe. I mean, I'm up in the mountains now, you know, and I'm just a working class dude with, you know,
 
 [01:18:37] Art Bell:  
-There you go. I think that's what most people would do. I mean, some would loot, rape, and pillage and kill, but others
+There you go. I think that's what most people would do.
 
-[01:18:45] Caller 19 (Nathan):  
-Terrifying. You know, yeah,
+[01:18:39] Caller 19 (Nathan):  
+You know, I got a family.
+
+[01:18:40] Art Bell:  
+I mean, some would-
+
+[01:18:41] Caller 19 (Nathan):  
+Right.
+
+[01:18:41] Art Bell:  
+Loot, rape, and pillage and kill, but others-
+
+[01:18:44] Caller 19 (Nathan):  
+And that's terrifying. You know, yeah,
 
 [01:18:46] Art Bell:  
-That's right. But you could defend against those people, right?
+That's right.
+
+[01:18:47] Caller 19 (Nathan):  
+But, um-
+
+[01:18:47] Art Bell:  
+So-
+
+[01:18:48] Caller 19 (Nathan):  
+But yeah, just keep doing what I'm doing.
+
+[01:18:48] Art Bell:  
+You could defend against those people, right?
 
 [01:18:51] Caller 19 (Nathan):  
 I yeah, I would hope so. You know, I do my damn best, and I got a crew, people ready to help me out if need be. You know.
@@ -2278,7 +2302,7 @@ I never said I was a materialistic person. I'm actually a very giving person.
 An atheist is a materialist.
 
 [01:32:46] Caller 15 (Matt):  
-I think you can be a nice person and do good things, and you don't have to go ahead and tout because Jesus told me so. I think that just
+I think you can be a nice person and do good things, and you don't have to go ahead and tout because Jesus told me so. I think that just is a human trait.
 
 [01:32:55] Caller 23 (His Holy Eminence Junior):  
 You're the person using names and labels, sir.
@@ -2296,10 +2320,16 @@ Oh, okay. Well, what do you essentially believe in then?
 None of the darkness, sir.
 
 [01:33:09] Caller 15 (Matt):  
-None of the darkness. Are you a firm believer in Jesus Christ, sir?
+None of the darkness. Are you-
+
+[01:33:10] Caller 23 (His Holy Eminence Junior):  
+Yes.
+
+[01:33:11] Caller 15 (Matt):  
+Are you a firm believer in Jesus Christ?
 
 [01:33:13] Caller 23 (His Holy Eminence Junior):  
-I do not put labels on my higher power.
+Sir, I do not put labels on my higher power.
 
 [01:33:17] Caller 15 (Matt):  
 So, what are you one of those new wave kooks?

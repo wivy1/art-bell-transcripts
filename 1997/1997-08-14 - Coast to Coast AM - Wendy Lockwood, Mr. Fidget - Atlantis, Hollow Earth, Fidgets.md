@@ -1226,7 +1226,13 @@ Not everybody. There's going to be survivors. There are places of safety in this
 Everybody will immediately say where.
 
 [01:12:46] Wendy Lockwood:  
-Yeah, we hear you know something in Canada and we hear something in the South Pacific and various places like that. The most the safest place is the Colorado Rockies or the Colorado Rockies, and that is because Colorado has very few earthquake faults for one thing, and the Rockies will rise higher. They won't will not sink. There's going to be a lot of sinking and rising of lands during the earthquakes, and combined with a lot of chaotic other things going on in the world among the nations and the peoples, to be an inner and outer war happening. We need to keep our calm. That's the bottom line. Be calm.
+Yeah, we hear you know something in Canada and we hear something in the South Pacific and various places like that. The most the safest place is the Colorado Rockies or the Colorado Rockies, and that is because Colorado has very few earthquake faults for one thing, and the Rockies will rise higher. They won't will not sink. There's going to be a lot of sinking and rising of lands during the earthquakes, and combined with a lot of chaotic other things going on in the world among the nations and the peoples.
+
+[01:13:24] Art Bell:  
+Mm-hmm.
+
+[01:13:25] Wendy Lockwood:  
+Gonna be an inner and outer war happening. We need to keep our calm. That's the bottom line. Be calm.
 
 [01:13:29] Art Bell:  
 All right. West of the Rockies, you're on the air with Dr. Lockwood. Hello.

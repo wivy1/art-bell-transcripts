@@ -76,16 +76,16 @@ I believe she can. He would not be running for president.
 Yeah, but wouldn't that make so many people angry?
 
 [00:12:20] Caller 2 (Ryan):  
-Of course, but probably it might well not quite fall up to fifty.
+Of course, but probably it might well not quite fall up to fifty. And least that's what she would hope.
 
-[00:12:26] Art Bell:  
-And least that's what she would. You know, is this a political?
+[00:12:28] Art Bell:  
+Now, you know, is this a political fear?
 
 [00:12:31] Caller 2 (Ryan):  
-Not at all.
+Not at all. No, it would be-
 
 [00:12:32] Art Bell:  
-No, it would be. Are you truly reaching into your psychic center, or is it sort of like a horror show in your mind?
+Are you truly reaching into your psychic center, or is it sort of like a horror show in your mind?
 
 [00:12:39] Caller 2 (Ryan):  
 No, it is definitely a matter of a first in U.S. history, and it is most definitely a psychic.
@@ -629,7 +629,19 @@ I generally, as a rule, don't allow singing.
 I know, but that captures the time, the place, the space with Art Bell.
 
 [00:43:59] Art Bell:  
-Thank you. It does, of course. And in Crystal Gayle, totally nailed it. I don't know how she did it. I do, but she just-yeah, she totally nailed it.
+Thank you. It does, of course. And in Crystal Gayle, totally nailed it.
+
+[00:44:05] Caller 14:  
+Yeah.
+
+[00:44:06] Art Bell:  
+I don't know how she did it.
+
+[00:44:08] Caller 14:  
+I do.
+
+[00:44:08] Art Bell:  
+But she just-yeah, she totally nailed it.
 
 [00:44:11] Caller 14:  
 Can I ask you a question?
@@ -722,16 +734,28 @@ Yeah, and the source is the 2007 almanac, military balance.
 So this is going to be military action.
 
 [00:45:44] Caller 14:  
-Yes. Yes, and I think it's read Job 41, a Leviathan, right? And just read submarine.
+Yes. Yes, and I think it's read Job 41, a Leviathan?
+
+[00:45:50] Art Bell:  
+Right.
+
+[00:45:50] Caller 14:  
+And just read submarine.
 
 [00:45:52] Art Bell:  
 All right, got it.
 
 [00:45:53] Caller 14:  
-Oh my goodness! So I, but I'm just so happy for you.
+Oh my goodness! So I, but, Art, I'm just so happy for you.
 
 [00:45:58] Art Bell:  
-Thank you. Yeah, it's it would be a contrast if this year is a good one. It certainly would be a contrast to this past year, and it was full of the biggest highs, the biggest lows, the absolute biggest lows a human being can experience. Short of one, actually, it's worse than one's own death. You know, to lose a lifelong partner, it's worse than death. It would be much easier to die, yourself, and and then to find love again, and then to create life. That's and then everything else that went along with it, which entailed a move to the other side of the world. Oh, it's it was a hell of a year. That's all I can say. I don't know how yours was, but mine was, mine definitely rocked and rolled. Let's go to somebody calling themselves Agent X in Anchorage, Alaska.
+Thank you.
+
+[00:45:59] Caller 14:  
+Yeah.
+
+[00:46:00] Art Bell:  
+It's it would be a contrast if this year is a good one. It certainly would be a contrast to this past year, and it was full of the biggest highs, the biggest lows, the absolute biggest lows a human being can experience. Short of one, actually, it's worse than one's own death. You know, to lose a lifelong partner, it's worse than death. It would be much easier to die, yourself, and and then to find love again, and then to create life. That's and then everything else that went along with it, which entailed a move to the other side of the world. Oh, it's it was a hell of a year. That's all I can say. I don't know how yours was, but mine was, mine definitely rocked and rolled. Let's go to somebody calling themselves Agent X in Anchorage, Alaska.
 
 [00:46:56] Caller 15 (Agent X):  
 Good morning, Art, and happy New Year from the great land of Alaska.
@@ -1438,7 +1462,7 @@ Hi, Art, and happy New Year to everybody.
 And to you.
 
 [01:36:21] Caller 34 (Rebecca):  
-Thank you. I have a prediction. In late 2007, a man with a distinguished military career, with very strong libertarian leanings, will announce his candidacy for president of the United States. And he is the wild card that's yet to be played. He will not be a darling by the media. He'll be something and someone totally unique that we've seen in politics in many many years, if ever, and that is
+Thank you. I have a prediction. In late 2007, a man with a distinguished military career, with very strong libertarian leanings, will announce his candidacy for president of the United States. And he is the wild card that's yet to be played. He will not be a darling by the media. He'll be something and someone totally unique that we've seen in politics in many many years, if ever, and that is my-
 
 [01:36:52] Art Bell:  
 Well. Let me tell you, hon. If something like that happened, I would be one very excited talk host.
@@ -2586,7 +2610,13 @@ That would seem to be insane, because if we determined that a nation state launc
 A huge parking lot.
 
 [02:34:38] Art Bell:  
-Yes, a huge. Yes, indeed. All right, your prediction, sir, is number one hundred and nine, and I sure hope it's wrong.
+Yes, a huge-
+
+[02:34:39] Caller 57 (Rusty):  
+Big time.
+
+[02:34:39] Art Bell:  
+Yes, indeed. All right, your prediction, sir, is number one hundred and nine, and I sure hope it's wrong.
 
 [02:34:46] Caller 57 (Rusty):  
 Me too. Take care, sir.

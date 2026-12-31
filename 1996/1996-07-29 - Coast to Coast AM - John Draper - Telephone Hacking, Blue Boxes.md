@@ -1007,7 +1007,13 @@ What happened at that point was calls were starting to get traced back to the in
 Now, how many? How many of these people were doing this from their house?
 
 [00:52:10] John Draper:  
-I was actually doing it from my house at the time, but I was jumping on somebody's holographic trunk. Holographic trunk is what you use to pop in on somebody else's line, and with my friend Fred's permission, I jumped in on his line and sat there, braced across his line.
+I was actually doing it from my house at the time, but I was jumping on somebody's holographic trunk. Holographic trunk is what you use to pop in on somebody else's line, and with my friend Fred's permission, I jumped in on his line
+
+[00:52:25] Art Bell:  
+Mm-hmm.
+
+[00:52:26] John Draper:  
+and sat there, just bridged across his line.
 
 [00:52:28] Art Bell:  
 Wait! Wait! Wait! Wait! wait, wait, wait, wait, wait, wait! Jump in on somebody's line now. Tell me something, and everybody else too, at the same time, Captain. There have been many times-not many, but enough-when I've made a call, and instead of reaching the party I was trying to call, I get dumped into the middle of somebody's conversation. And occasionally, I'll yell, "Hey!" and they'll go, "Hey! Who the hell are you?" And there'll be a two-way. A lot of times, I'll go, "Hey!" and there'll be no answer. Nobody. But and yet their conversation just goes on. How does that happen?
@@ -1043,7 +1049,7 @@ Well, actually, it was quite even simpler than that. We just called it. We calle
 A no test trunk.
 
 [00:54:06] John Draper:  
-Yeah, she'd say, "Yes, sir," and she'd click us in and she'd leave the line, and then we just with the blue box outpost the last five digits of the phone number that we wanted to tap in on. And we would.
+Yeah, she'd say, "Yes, sir," and she'd click us in and she'd leave the line, and then we just with the blue box outpulse the last five digits of the phone number that we wanted to tap in on. And we would.
 
 [00:54:17] Art Bell:  
 Why wait a minute? Why would the operator be willing to do that? First of all, I don't know what a no test trunk is, but why would she be willing to do that? Did she assume that you were like a repair guy?
@@ -2035,7 +2041,7 @@ Yes, Steve. Send me email. By the way, I'll be down there after the tenth of Aug
 Well, I'm a little reluctant to be in contact with you as I was back 25 years ago. That's cool. Yeah, that's right. That's why I'm poison. You don't want to touch me. Well, you seem to have sort of a Nixon-esque amnesia right now, and I'm wondering if you would also respond to a couple of other issues of why the government was so paranoid about what you were up to, and I'll just run.
 
 [01:28:55] Art Bell:  
-I think more appropriate might be Reaganist. I mean, Nixon simply said, "I am not a criminal." Now, the captain has freely admitted that he did his time.
+I think more appropriate might be Reagan-esque. I mean, Nixon simply said, "I am not a criminal." Now, the captain has freely admitted that he did his time.
 
 [01:29:03] Caller 2 (Steve):  
 Well, no, but I'm speaking of Nixon because of the timeline.

@@ -518,10 +518,10 @@ Yes.
 Would we find that they are the powerful, the successful, the-
 
 [00:52:26] Malachi Martin:  
-Yeah, you would. None of them are obscure, none of them are failures, none of them are without respect, and means. A lot of them are in high places, and as Charles II said about his ministers, the higher the go, the higher they climb, the blacker their bottoms get. But
+Yeah, you would. None of them are obscure, none of them are failures, none of them are without respect, and means. A lot of them are in high places, and as Charles II said about his ministers, the higher they go, the higher they climb, the blacker their bottoms get.
 
 [00:52:48] Art Bell:  
-That's the very worst possible scenario for the world. These are the people who are shaping policy.
+But that's the very worst possible scenario for the world. These are the people who are shaping policy.
 
 [00:52:55] Malachi Martin:  
 Well, that is the difficulty that we do find the those in charge of things, and when you do, but I've seen the following take place in a certain bureaucracy which I won't name, but a very well-known bureaucracy of a worldwide nature, not merely American, peopled by people by men and women of ordinary means. Some of them Hindus, some of them Christians, some of them Jews, some of them nothing at all, but with a natural, what I know for want of better, phrase, civic virtue, isolating somebody who is obviously perfectly possessed and getting rid of them, because somehow, rather, they just everybody agreed of the consensus that this person was in alliance with something that militated against our best instincts as human beings. I've seen that happen, and not for any religious motive either. Just not-I mean-consciously religious motive. Do you understand what I'm saying? That they-they-they felt uncomfortable in the presence of this person.
@@ -656,10 +656,16 @@ Right. Yes.
 And in the movie, this girl who had had this magical spell cast against her began to lose all her hair, began falling out. That kind of magic, Father, real tangible things that can be done to other people.
 
 [01:00:33] Malachi Martin:  
-Yes, that can be under certain conditions, can be real and effective and horrible. No doubt about it. It can be so.
+Yes, that can be under certain conditions, can be real and effective and horrible. No doubt about it. It can be.
 
 [01:00:43] Art Bell:  
-It can be, in effect, foisted off from one person to another using dark forces.
+So it can be, in effect, foisted off from one person to another-
+
+[01:00:48] Malachi Martin:  
+That's right.
+
+[01:00:48] Art Bell:  
+Using dark forces.
 
 [01:00:50] Malachi Martin:  
 Yes, under certain conditions. Under certain conditions. And one would want to outline those. But in general, it is that both the hexer, the speller, the person doing it to somebody else, must have an arrangement, be in league with.
@@ -2168,13 +2174,13 @@ Not absolutely. They should be. If through some accident, personal accidents, th
 All right. On my first-time caller line, you're on the air with Father Malachi Martin. Hi.
 
 [02:19:22] Caller 11 (Keith):  
-Oh, all right. Keith from Ancelet, Oklahoma.
+Oh, Art, it's Keith from Achille, Oklahoma.
 
 [02:19:25] Art Bell:  
 Yes, sir. You're going to have to speak up good and loud, Keith. Get into that phone and yell at us.
 
 [02:19:28] Caller 11 (Keith):  
-I'm sorry, this is not a stun gene, just a portable.
+I'm sorry, this is not a Sangean, just a portable phone.
 
 [02:19:31] Art Bell:  
 It's all right. Go right ahead.
