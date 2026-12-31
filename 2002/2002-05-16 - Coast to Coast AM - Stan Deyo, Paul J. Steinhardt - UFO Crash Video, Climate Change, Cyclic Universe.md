@@ -128,10 +128,16 @@ Yes.
 The fragments of this thing all burned like a magnesium flare. You see that they were just brilliant fragments and gone. So that again makes me think it was a craft made with a magnesium component in the hull.
 
 [00:10:59] Art Bell:  
-Oh, isn't that it? Boy, you should be a detective. You really should. I didn't get that out of all of this. Now, of course, I do. As you describe it, I can see exactly what you're talking about. But I would not have derived all that. I just thought, holy, everything that's holy! What a crash! Oh God! I'm impressed.
+Oh, isn't that it? Boy, you should be a detective. You really should. I didn't get that out of all of this. Now, of course, I do. As you describe it, I can see exactly what you're talking about. But I would not have derived all that. I just thought, holy, everything that's holy!
+
+[00:11:16] Stan Deyo:  
+Well, I'm impressed.
+
+[00:11:16] Art Bell:  
+What a crash! Oh God!
 
 [00:11:19] Stan Deyo:  
-That's really good, and I think it ties in with some of the stuff you've already gotten over the years that people have sent you.
+Well, I'm impressed. That's really good, and I think it ties in with some of the stuff you've already gotten over the years that people have sent you.
 
 [00:11:25] Art Bell:  
 Yeah.

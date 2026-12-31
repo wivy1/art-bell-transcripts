@@ -1303,7 +1303,13 @@ Well, I hope she has some air conditioning.
 Yeah, well, we do too.
 
 [01:48:01] Caller 7 (Mark Diorio):  
-I usually- I'm usually not on the phone at this time of night because I chat on IRC about Art's show and listen at this time. But my ISP is down tonight because of the heat, so it's a chance to call.
+I usually- I'm usually not on the phone at this time of night because I chat on IRC about Art's show and listen at this time. But my ISP is down tonight because of the heat, so it's-
+
+[01:48:14] Stephen Simon:  
+Yeah, I hear it's awful back-
+
+[01:48:14] Caller 7 (Mark Diorio):  
+Have a chance to call.
 
 [01:48:15] Art Bell:  
 By the way, I was in my own IRC chat room yesterday.

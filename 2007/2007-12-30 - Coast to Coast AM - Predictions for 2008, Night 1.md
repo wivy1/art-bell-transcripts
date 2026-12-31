@@ -2949,7 +2949,13 @@ Well, a triangle by its very nature is not a saucer.
 No, I mean the triangle flying saucers.
 
 [02:28:07] Art Bell:  
-I yeah, triangles are not saucer-shaped. Well, you mean as triangle flying saucers?
+I- yeah, triangles are not saucer-shaped. What you mean is-
+
+[02:28:12] Caller 56:  
+Right.
+
+[02:28:12] Art Bell:  
+Triangle flying-
 
 [02:28:14] Caller 56:  
 The big ones are-

@@ -139,7 +139,13 @@ Well, without breaking into a dead run, we went back to the beach house. I calle
 Right.
 
 [00:09:37] Caller 1 (Virginia):  
-Put my son on the couch. The fire truck went roaring by. I will say they have great response time. Beach Patrol, city, county, everybody was there, and so I got my son situated, and I went back down there. Beach patrol told me that they hadn't even attempted CPR, and that I shouldn't feel bad about that at all. That I hadn't, you know, because they didn't try. He had been in the water too long, and yes, he was definitely dead. And they, you know, of course, took my entire life history. And we stood there and talked for a while, and a search and rescue guy and one of the other cops pulled the guy up out of the water, and you know, and laid him on the beach, and I went home. Well, nothing like this has ever happened to me, and you know there I was alone. And when I got back to the beach house, my son was sound asleep, and I made a couple of phone calls. I'm sure I sounded hysterical to these people.
+Put my son on the couch. The fire trucks went roaring by. I will say they have great response time.
+
+[00:09:43] Art Bell:  
+Mm-hmm.
+
+[00:09:45] Caller 1 (Virginia):  
+Beach Patrol, city, county, everybody was there, and so I got my son situated, and I went back down there. Beach patrol told me that they hadn't even attempted CPR, and that I shouldn't feel bad about that at all. That I hadn't, you know, because they didn't try. He had been in the water too long, and yes, he was definitely dead. And they, you know, of course, took my entire life history. And we stood there and talked for a while, and a search and rescue guy and one of the other cops pulled the guy up out of the water, and you know, and laid him on the beach, and I went home. Well, nothing like this has ever happened to me, and you know there I was alone. And when I got back to the beach house, my son was sound asleep, and I made a couple of phone calls. I'm sure I sounded hysterical to these people.
 
 [00:10:46] Art Bell:  
 Sure.

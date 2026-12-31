@@ -488,10 +488,16 @@ Of course.
 And I'm a dumb kid from Ohio. I was from Canton, a steel town. I had never heard of Bigfoot. I had never. I had no clue, and I kept telling them that, as if I was talking. I said, "Look, you got to understand. You have a gorilla loose up here. I saw it. There is no question. There's a gorilla loose. There's a circus been through here. Somebody lost their gorilla."
 
 [00:56:47] Art Bell:  
-Mm-hmm. Were you with another party up there, sir? To which I'm sure you'd say yes. Were you and your friend celebrating in the woods? I mean, yeah, that kind of question.
+Mm-hmm. Were you with another party up there, sir? To which I'm sure you'd say yes. Were you and your friend celebrating in the woods? I mean,
 
-[00:56:58] Robert W. Morgan:  
-I know all sorts of things, and I thought, "Nah, this isn't worth it." So when I got back, I went on with the idea. In fact, I told some of my shipmates I saw a gorilla thing. Yeah, right. You know, so I figured I did what any other red-blooded American boy would do with a place that term like that. I shut up and went back. And it was a couple of years later. I was reading the remember the old Argosy and True magazines.
+[00:56:57] Robert W. Morgan:  
+Yeah.
+
+[00:56:58] Art Bell:  
+That kind of question. I know. I know.
+
+[00:56:59] Robert W. Morgan:  
+All sorts of things, and I thought, "Nah, this isn't worth it." So when I got back, I went on with the idea. In fact, I told some of my shipmates I saw a gorilla thing. Yeah, right. You know, so I figured I did what any other red-blooded American boy would do with a place that term like that. I shut up and went back. And it was a couple of years later. I was reading the remember the old Argosy and True magazines.
 
 [00:57:24] Art Bell:  
 I do.

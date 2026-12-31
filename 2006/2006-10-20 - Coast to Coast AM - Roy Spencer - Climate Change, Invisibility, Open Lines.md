@@ -716,7 +716,13 @@ You, yes, you are. It is a symptomatic symptom of the sickness that is surging a
 My master's birthday? How do you know they're just not celebrating an early Christmas? And what in the world is wrong with a carved-out pumpkin, J.C.?
 
 [01:21:45] J.C.:  
-Because a carved pumpkin is an invitation for demonic possession. It is. It is. Yes, it is. It's a symptom of satanic worship.
+Because a carved pumpkin is an invitation for demonic possession. It is.
+
+[01:21:50] Art Bell:  
+It is?
+
+[01:21:51] J.C.:  
+It is. Yes, it is. It's a symptom of satanic worship.
 
 [01:21:56] Art Bell:  
 And that's why they put a candle inside.

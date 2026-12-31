@@ -990,10 +990,16 @@ Don't you ever get tired of this?
 I'm, you know something. This is what I don't like. You conservatives in the 1980s built up this big giant lie. Unfortunately, there are a lot of young people out there who don't understand that, and a lot of people are falling for that. Truth is, Ronald Reagan spent spent a great deal of money for six years of economic growth that they're gonna that the young people are gonna have to pay for for generations to come.
 
 [01:40:01] Art Bell:  
-Truth is, he built up our military force to the point that the other side gave up.
+Truth is, he built up our military force to the point that the other side gave up, Charlie.
 
 [01:40:06] Caller 13 (Charlie Liberal):  
-That's a bunch of baloney. The other side is, the other side was going to be, was going to go out probably. Maybe he quickened it by maybe two or three years at most, and that's according to military experts who commented on that situation, and he's gotten credit for that that he doesn't deserve. But what he did-
+That's a bunch of baloney. The other side-
+
+[01:40:08] Art Bell:  
+The hell it is. It is not baloney.
+
+[01:40:09] Caller 13 (Charlie Liberal):  
+The other side was going to be, was going to go out probably. Maybe he quickened it by maybe two or three years at most, and that's according to military experts who commented on that situation, and he's gotten credit for that that he doesn't deserve. But what he did-
 
 [01:40:22] Art Bell:  
 Had we con- had we continued to go in the other direction-

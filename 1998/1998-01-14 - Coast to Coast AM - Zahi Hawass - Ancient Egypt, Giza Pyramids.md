@@ -911,10 +911,10 @@ I met the whole family two months ago. The whole family of President of Mr. Bush
 Yeah.
 
 [01:10:05] Zahi Hawass:  
-But I don't know about the 1999. But it could happen. I don't know.
+But I don't know about the 1999. But it could happen. And we'll be happy to see them there.
 
 [01:10:09] Caller 3 (Howard):  
-Well, it's important. They made arrangements about 10 years ago to be there, and then so it's going to be a very big event. Yeah?
+Oh, well, it's important. They made arrangements about 10 years ago to be there, and then so it's going to be a very big event. Yeah?
 
 [01:10:16] Zahi Hawass:  
 Of course.

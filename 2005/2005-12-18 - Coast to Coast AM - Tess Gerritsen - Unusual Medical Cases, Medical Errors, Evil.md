@@ -1840,7 +1840,13 @@ It seemed like creation, you know.
 As we wouldn't have thought of that. You know, Einstein wouldn't have thought of his theorem 200 years before. Who would have thought of that? So every year we make new discoveries. We discover smaller and smaller particles, and it still doesn't lead us back to the creator. And that's that is something that's just going to have to be taken as a matter of faith. It's that's the definition of faith.
 
 [02:06:50] Art Bell:  
-Until the right discovery is made. I mean, one never knows. Wildcard, no, wildcard line. You're on the air with Doctor Gerritsen. Hi.
+Until the right discovery is made. I mean, one never knows. Wildcard-
+
+[02:06:54] Tess Gerritsen:  
+One never knows.
+
+[02:06:54] Art Bell:  
+You know, wildcard line. You're on the air with Doctor Gerritsen. Hi.
 
 [02:06:57] Caller 8:  
 Hi, Doctor Gerritsen. I'm the reason I'm calling is when I was working in the medical school at a well-known university in Ohio, there was an incident in which some two policemen. I don't want to knock off policemen, but they're bad apples in every profession, and evil in a person and racism are a bad combination. And when they were bringing in an African American gentleman who they presumed was dead but wasn't to the coroner's office, they decided to entertain themselves with his body on the way, and the results of the injuries that he accrued then caused him to die after he recovered from his presumed death. The additional injuries, and the reason I bring this up is sometimes hormones in very trace amounts are taken from bodies during autopsies and then used by genetic engineering to be amplified in large quantity and then used in therapies. And the question is, just like some people question the use of Pernkopf books, you know, the dissection book which has paintings of fresh corpses, and this was made by a Nazi doctor in Auschwitz, and this has been covered up for years. That's how the book was obtained. And now that we know, people say even though you don't have to do further harm to get more copies of the book should be banned. And similarly, one could question the use of hormones and therapy, unless it is known that these hormones were not obtained from a person who was abused by the police when they were presumed dead because they were African American. And I brought this up to a doctor once when she wanted to do an operation on me to remove my thyroid because it had a tumor and put me on hormone replacement for the rest of my life. And I said, "Where'd the original sample come from?" She said, "Oh, because you don't have to go back to the well. We can turn a blind eye." I said, "No, thank you. I refused the therapy and cured myself."
