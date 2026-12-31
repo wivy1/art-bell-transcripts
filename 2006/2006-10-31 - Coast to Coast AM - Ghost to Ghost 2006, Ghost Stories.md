@@ -259,7 +259,13 @@ You know, to be honest, every house that I have lived in has some type of activi
 All right, James. Thank you very much. I was almost ready to imagine that it was going to say something other than "I like chocolate." Perhaps something like "Get the hell out." I don't know. The one thing you can't deny, as you listen to all of these stories, and they will line up throughout the night, is that these- they're real. These things are real. It's one of the great. This and EVP are the things that give me almost, I would say, an absolute faith that there is an existence of some sort after death. Now, some of what you're hearing is not exactly comforting regarding the nature of life after death, but well, there's an interesting question for a lot of you. Given what you've heard tonight, and what you will be hearing through the night, and what you've heard with EVP, if that indeed is the existence you can expect after you die, would you prefer the great nothingness, or would you prefer, well, what you've heard? East of the Rockies in Colorado somewhere, John?
 
 [00:37:36] Caller 5 (John):  
-Hi, Art. It's an honor, pleasure to speak with you, sir.
+Hi, Art. It's an honor-
+
+[00:37:37] Art Bell:  
+Yes.
+
+[00:37:37] Caller 5 (John):  
+Pleasure to speak with you, sir.
 
 [00:37:39] Art Bell:  
 And with you.
@@ -310,7 +316,19 @@ Yeah.
 The cushion didn't go down, but I can tell you, someone sat down next to me watching TV. And so, you know, and plus, you never felt alone in the house. Someone earlier said they felt there were eyes glaring at them. That's exactly how it was. You never were alone in that house. You'd be in the bathroom, and there was eyes glaring at you.
 
 [00:40:15] Art Bell:  
-It's a part of a sense that we have. I think animals, of course, have it, and I think that we have it as well. It's a very old ability. Many of us in the modern world, have kind of blocked it out. But if they're, you know, it's a danger sense. You understand if somebody's near you, if somebody's stalking you, if somebody's got a rifle aimed at you, you know, if somebody's in the room with you. This is Ghost to Ghost AM. In addition to the aforementioned numbers, you can also go to Fast Blast on the `coasttocoastam.com` website. Send something very tempting. I mean, we only want the very best, very scariest ghost stories, the very scariest ghost stories. And so, if you've got one that qualifies as ten out of a ten, then go to Fast Blast and put your phone number, area code, and number. There, and perhaps Tom will call you, and so we'll collect stories not only through those who dial, but perhaps some of them. Well, you just never know. Your phone may ring, and it may be Tom, and that means you'll be on the air. So we'll collect. We'll collect in both ways. In a moment, I've got yet another story that I really like sent to me. The following is from Debbie.
+It's a part of a sense-
+
+[00:40:17] Caller 5 (John):  
+Mm-hmm.
+
+[00:40:18] Art Bell:  
+That we have. I think animals, of course, have it.
+
+[00:40:21] Caller 5 (John):  
+Mm-hmm.
+
+[00:40:22] Art Bell:  
+And I think that we have it as well. It's a very old ability. Many of us in the modern world, have kind of blocked it out. But if they're, you know, it's a danger sense. You understand if somebody's near you, if somebody's stalking you, if somebody's got a rifle aimed at you, you know, if somebody's in the room with you. This is Ghost to Ghost AM. In addition to the aforementioned numbers, you can also go to Fast Blast on the `coasttocoastam.com` website. Send something very tempting. I mean, we only want the very best, very scariest ghost stories, the very scariest ghost stories. And so, if you've got one that qualifies as ten out of a ten, then go to Fast Blast and put your phone number, area code, and number. There, and perhaps Tom will call you, and so we'll collect stories not only through those who dial, but perhaps some of them. Well, you just never know. Your phone may ring, and it may be Tom, and that means you'll be on the air. So we'll collect. We'll collect in both ways. In a moment, I've got yet another story that I really like sent to me. The following is from Debbie.
 
 She says, "My story is not the usual spook story. I wanted to share my feelings about ghosts. Six years ago, I was in recovery from a bad accident. I began to hear noises on my ceiling at night. I told everyone about the noises, but they doubted I was hearing anything. The noises went on for several months. Every night, I'd be woken up by the noises coming from the ceiling in my bedroom. My soul seemed to be telling me I was hearing something. I just couldn't find anyone to believe me. I began to doubt my own sanity. Just when I thought I was crazy, a ghost began visiting me every evening. I could not tell anyone because they thought the stress of the accident caused me to imagine things. Visiting ghosts arrived with a bump in the night. This began the signal that my ghost was arriving. Fear gripped me. I'd hang on to the Bible in terror. Over the next few months, I realized whatever I was seeing was not going to harm me. My fear started to disappear. I accepted the ghost for what it was. My journey of insomnia began. I'd go to bed same time every night, lie awake for the bump in the night to come, watch the ghost come through the window and float around the room. When the noise came from the ceiling, when that started, the ghost would cry softly and go through the ceiling. This would go on for a few hours every night till dawn. I decided if I was crazy, then so be it.
 
