@@ -921,7 +921,7 @@ And here's the thing that I really should stress. When it comes to the baseball,
 It's not even. In other words, a large part of that baseball's trajectory is determined for us by gravity, right? But in that micro world that we're talking about, the quantum world, the effect of gravity is not the same. Correct?
 
 [01:18:56] Brian Greene:  
-That is that turns out to be the case, but it's a somewhat secondary when it comes to this idea of probability, because even gravity is subject to these probabilistic laws. It turns out,
+That is - that turns out to be the case, but it's a somewhat secondary when it comes to this idea of probability, because even gravity is subject to these probabilistic laws. It turns out,
 
 [01:19:08] Art Bell:  
 Huh?

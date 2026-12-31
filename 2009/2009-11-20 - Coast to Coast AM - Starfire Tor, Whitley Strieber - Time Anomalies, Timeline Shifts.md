@@ -832,7 +832,7 @@ Right. Right. So what may seem to be a future event from where we're dreaming fr
 Right.
 
 [01:53:07] Starfire Tor:  
-Okay. Right. And then some of us, some of us, I'm one of the uses, are able to tell the difference between you know just a dream that's just jumbled events going on and something that I'm saying that's going to happen, that's going to happen, and I know the difference. So I type it up, I post it on the internet, and I create documentation.
+Okay. Right. And then some of us, some of us, I'm one of the us's, are able to tell the difference between you know just a dream that's just jumbled events going on and something that I'm saying that's going to happen, that's going to happen, and I know the difference. So I type it up, I post it on the internet, and I create documentation.
 
 [01:53:31] Art Bell:  
 Okay, well I'm interested, and I'm sure many others are as well. How do you delineate between something that you've dreamt or whatever? How do you know it's something that's really going to happen versus the movie you'll see tomorrow? How do you know? What kind of stamp can you put on it to know?
