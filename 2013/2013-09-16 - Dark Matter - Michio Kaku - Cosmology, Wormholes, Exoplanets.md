@@ -1648,10 +1648,10 @@ Hello.
 [02:47:21] Caller 7 (Rafael):  
 How you doing? It's good to hear you again. I've been listening to you since '94, and it's good to have you back. And I had a question for the professor, but with your vast knowledge and years of having so many guests, maybe you can answer my question too.
 
-[02:47:53] Art Bell:  
+[02:47:34] Art Bell:  
 Who knows?
 
-[02:47:55] Caller 7 (Rafael):  
+[02:47:36] Caller 7 (Rafael):  
 Well, my question is: is with the wr104 and the gamma rays, the gamma ray output when they both collide? Do you think, if hypothetically we had the time and the technology, do you think it would be possible to build a Dyson sphere in order to protect us from the gamma ray outburst?
 
 [02:47:55] Art Bell:  

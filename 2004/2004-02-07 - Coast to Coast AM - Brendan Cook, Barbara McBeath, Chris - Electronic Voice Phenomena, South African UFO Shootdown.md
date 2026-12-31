@@ -1828,7 +1828,7 @@ And all of a sudden, it just like it just went. It died. Died. You know, for no 
 [01:35:38] Art Bell:  
 Lori pet the echoplasm. All right. Let's see if we hear that.
 
-[01:35:44] Brendan Cook (recording):  
+[01:35:43] Brendan Cook (recording):  
 That was weird.
 
 [01:35:44] Unknown Speaker 1 (recording):  
@@ -1837,16 +1837,16 @@ Yeah.
 [01:35:44] Brendan Cook (recording):  
 It would have just gone out suddenly. You didn't touch it, right?
 
-[01:35:44] Unknown Speaker 1 (recording):  
+[01:35:48] Unknown Speaker 1 (recording):  
 Uh-uh.
 
-[01:35:44] Brendan Cook (recording):  
+[01:35:49] Brendan Cook (recording):  
 Huh.
 
-[01:35:44] EVP Recording:  
+[01:35:51] EVP Recording:  
 Lori pet the echoplasm. Ooh. Lori pet the echoplasm. Lori pet.
 
-[01:36:01] Art Bell:  
+[01:36:03] Art Bell:  
 Oh, see now that's pretty good. I like that one. Lori pet the echoplasma. Maybe echoplasmas are little creatures that run around on the other side.
 
 [01:36:16] Barbara McBeath:  
@@ -1882,19 +1882,19 @@ How interesting! One more time with feeling.
 [01:36:42] Brendan Cook (recording):  
 That was weird.
 
-[01:36:42] Unknown Speaker 1 (recording):  
+[01:36:43] Unknown Speaker 1 (recording):  
 Yeah.
 
-[01:36:42] Brendan Cook (recording):  
+[01:36:43] Brendan Cook (recording):  
 That would have just gone out suddenly. You didn't touch it, right?
 
-[01:36:42] Unknown Speaker 1 (recording):  
+[01:36:48] Unknown Speaker 1 (recording):  
 Uh-uh.
 
-[01:36:42] Brendan Cook (recording):  
+[01:36:49] Brendan Cook (recording):  
 Huh.
 
-[01:36:42] EVP Recording:  
+[01:36:51] EVP Recording:  
 Lori pet the echoplasm. Lori pet the echoplasm. Lori pet the echoplasm.
 
 [01:37:03] Art Bell:  
@@ -2722,10 +2722,10 @@ Well, let's let everybody make their own judgments. Here you go.
 [02:25:18] Barbara McBeath (recording):  
 I mean, every time he'd go to a different location, he was known by a different name at this prison from other prisons that he was at, and every prison he was incarcerated in, he escaped from.
 
-[02:25:18] EVP Recording:  
+[02:25:33] EVP Recording:  
 Oh, yes.
 
-[02:25:41] Art Bell:  
+[02:25:43] Art Bell:  
 Now that sounds like a voice from that prison, clearly saying, "Oh yes," as though he recognized exactly what you had just said. I mean, it was just a yes. That seems like a direct response, absolute direct response to what you said, doesn't it?
 
 [02:25:59] Barbara McBeath:  

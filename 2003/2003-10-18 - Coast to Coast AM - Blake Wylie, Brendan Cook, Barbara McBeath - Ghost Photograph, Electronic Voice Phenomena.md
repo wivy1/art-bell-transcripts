@@ -493,13 +493,13 @@ Prior to the question. All right, here we go.
 [01:01:10] Barbara McBeath (recording):  
 Can you tell me who you are? My name is Barbara, and this is Brendan.
 
-[01:01:10] EVP recording:  
+[01:01:16] EVP recording:  
 Three.
 
-[01:01:10] Brendan Cook (recording):  
+[01:01:19] Brendan Cook (recording):  
 How old are you?
 
-[01:01:10] EVP recording:  
+[01:01:24] EVP recording:  
 Three. Three.
 
 [01:01:28] Art Bell:  
