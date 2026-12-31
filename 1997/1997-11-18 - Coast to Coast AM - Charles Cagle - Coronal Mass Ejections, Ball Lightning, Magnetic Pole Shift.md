@@ -32,7 +32,7 @@ It can go either way, actually.
 Really?
 
 [00:05:54] Charles Cagle:  
-Yeah, but I think for a while they thought it was only one way, but they've, you know, it actually can traverse the direction.
+Yeah, but I think for a while they thought it was only one way, but they've, you know, it actually can traverse either direction.
 
 [00:06:01] Art Bell:  
 All right. Well, then the obvious first question, I guess, is what is the difference between lightning, as we have all seen it, and ball lightning?
