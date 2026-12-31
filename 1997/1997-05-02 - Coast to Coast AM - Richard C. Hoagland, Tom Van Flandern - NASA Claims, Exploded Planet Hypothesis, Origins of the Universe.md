@@ -610,8 +610,8 @@ All right, all right, gentlemen, hold on. When we come back, we are going to del
 [00:56:35] Art Bell (recording):  
 CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. Right here on Dreamland.
 
-[00:57:26] Ross Mitchell:  
-Art Bell. Or two.
+[00:57:22] Ross Mitchell (recording):  
+From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:57:31] Tom Van Flandern:  
 I have to say, this is one of the areas where Richard and I have come to different diagnoses.

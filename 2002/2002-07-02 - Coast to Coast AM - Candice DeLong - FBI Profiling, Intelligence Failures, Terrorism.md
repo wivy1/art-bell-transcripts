@@ -818,13 +818,19 @@ I'm sure it did.
 And that's exactly where it belongs.
 
 [01:19:48] Art Bell:  
-And it's been rolling downhill ever since. Has really, really hard.
+And it's been rolling downhill ever since, hasn't it?
+
+[01:19:50] Candice DeLong:  
+Yep.
+
+[01:19:51] Art Bell:  
+Really, really hard.
 
 [01:19:51] Candice DeLong:  
-I think the two agents. I think they'll be fine because of the tremendous publicity.
+I think the two agents, I think they'll be fine because of the tremendous notoriety.
 
 [01:19:56] Art Bell:  
-Yeah,
+Publicity, yeah.
 
 [01:19:57] Candice DeLong:  
 Yeah.

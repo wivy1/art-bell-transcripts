@@ -129,8 +129,8 @@ Okay, and let me rephrase that. What I meant was that the jury found him guilty 
 [00:27:29] Art Bell:  
 That is not the way the law reads, though it doesn't say beyond all doubt. It says beyond reasonable doubt.
 
-[00:27:35] Caller 2 (Stu):  
-But how are you going to feel if someday down the way we find out that Timothy McVeigh actually is not the not guilty of this?
+[00:27:34] Caller 2 (Stu):  
+I understand. But how are you going to feel if someday down the way we find out that Timothy McVeigh actually is not the not guilty of this?
 
 [00:27:45] Art Bell:  
 I would feel terrible.
@@ -821,10 +821,10 @@ At least thirty, right?
 Yeah, he knew when he was going to die. He chose the moment when he was going to die.
 
 [01:12:35] Art Bell:  
-Now wait a minute. Suicide is
+Now wait a minute. Whoa, wait, wait a minute.
 
-[01:12:37] Paul Davids:  
-Illegal.
+[01:12:35] Paul Davids:  
+Yet assisted suicide is illegal.
 
 [01:12:37] Art Bell:  
 Wait a minute. Well, you just said he chose the moment he was going to die. This is another point, folks, where you're invited to read between the lines.
@@ -1819,13 +1819,22 @@ It's just that what I don't think that that whatever we want to call it is that 
 What are you talking about?
 
 [02:16:53] Caller 11 (Karen):  
-That concept is
+That concept is what-
 
-[02:16:55] Caller 9 (George):  
-What. What's legal? That this child can be blown out of the window and the man can go to prison.
+[02:16:54] Caller 9 (George):  
+I guess what you're saying, what you're saying is, is legal that-
+
+[02:16:56] Caller 11 (Karen):  
+Could I please finish a statement without... interrupting me, sir?
+
+[02:16:58] Caller 9 (George):  
+That this child can be blown out of the window and the man can go to prison.
 
 [02:17:02] Caller 11 (Karen):  
 I can't even hear you.
+
+[02:17:02] Caller 9 (George):  
+Right?
 
 [02:17:03] Art Bell:  
 All right. All right. Look, I want you both to hold on, and we'll try and separate the two of you a little bit when we come back from the break here.

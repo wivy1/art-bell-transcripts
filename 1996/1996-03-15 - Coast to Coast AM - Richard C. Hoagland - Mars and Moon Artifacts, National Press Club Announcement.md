@@ -211,7 +211,13 @@ Now this is interesting. The Russians in the beginning of the space age were ver
 I recall.
 
 [00:18:11] Richard C. Hoagland:  
-Khrushchev kept timing his international promenades, you know, to coincide with a space spectacular on demand. It was a war for the heart and soul of men and women of Earth. So the space program was the holy grail to East versus West, communism versus capitalism.
+Khrushchev kept timing his international promenades, you know, to coincide with a space spectacular on demand. It was a war for the heart and soul of men and women of Earth.
+
+[00:18:23] Art Bell:  
+Well-
+
+[00:18:23] Richard C. Hoagland:  
+So the space program was the holy grail to East versus West, communism versus capitalism.
 
 [00:18:30] Art Bell:  
 I'm old enough to remember Sputnik Day. You know the beep beep beep thing that sent chills up the back of all Americans.
@@ -298,7 +304,7 @@ All right, I can understand how all of this in the beginning happened. Without t
 Well, I think well, not to take away from the courage and integrity of the individuals who are going to be standing up there with us on Thursday, the fact is that I think they and many others are seeing the handwriting on the wall. It is only a matter of time before this comes out. The data which we have marshaled, the data we have put together, the comprehensive, different missions, different lighting, different geometry, is overwhelming. Any rational person who sets aside their preconception that this can't be real, and simply looks at the evidence,
 
 [00:28:06] Art Bell:  
-Is overwhelming.
+Is overwhelmed.
 
 [00:28:07] Richard C. Hoagland:  
 It is overwhelming, and I'm going to give you a very simple, trivial piece of evidence, which literally I only figured out this afternoon in preparation for your program this evening, Art.
@@ -1431,7 +1437,13 @@ So we have friends in Washington, on Capitol Hill, who are, how should I say, ai
 Yes,
 
 [01:45:23] Richard C. Hoagland:  
-Who are quietly working with this project. I call one of them, who has been very dedicated, and you know was right there, and I said, "would you help me track this down?" He says, "oh, I'll call over to the Senate Library. A friend over there owes me a favor anyway." Within an hour, he had gone to the archives downstairs on Capitol Hill in the Senate Library, and found in the microfiche the actual reproduction of this New York Times article.
+Who are quietly working with this project. I call one of them, who has been very dedicated, and you know was right there, and I said, "would you help me track this down?" He says, "oh, I'll call over to the Senate Library. A friend over there owes me a favor anyway." Within an hour, he had gone to the archives downstairs on Capitol Hill in the Senate Library, and found in the microfiche the actual reproduction
+
+[01:45:51] Art Bell:  
+Wow.
+
+[01:45:52] Richard C. Hoagland:  
+Of this New York Times article.
 
 [01:45:53] Art Bell:  
 And so that's how you got it.
@@ -1663,13 +1675,31 @@ I've got some war stories. You know, they dragged me to Hurley's Bar. You know, 
 Well, I think a lot of the media still believes that
 
 [02:01:41] Richard C. Hoagland:  
-It did not make a tinker's blank in the field of what humanity was going to be doing and should be concerning itself with. So, what I saw day in and day out, I'm going to stand up and, from my firsthand experience, tell these young new reporters who were not even born when Neil Armstrong set foot upon the moon, in some some measure, some of these kids, I'm going to tell them that what happened is that because the press considered space and the Kennedy vision irrelevant to the human condition, a waste of time, a boondoggle, a welfare agency for aerospace workers-whatever you want to call it. They did not give it the time of day. They didn't even begin to ask the kind of questions they should have asked or would have asked of DOD or Housing or HUD or Health and Human Services or Welfare or any of those things that are now the major issues. And so the folks on the inside who were trying to put one over on them, they had a piece of cake because nobody ever asked them any hard questions. They got away with murder practically, almost if I'm right about 13, because the esteemed press from the New York Times on down never really took space seriously. It's out there. We live here. Who the hell cares?
+It did not make a tinker's blank
+
+[02:01:44] Art Bell:  
+Mm-hmm.
+
+[02:01:45] Richard C. Hoagland:  
+In the field of what humanity was going to be doing and should be concerning itself with. So, what I saw day in and day out, I'm going to stand up and, from my firsthand experience, tell these young new reporters who were not even born when Neil Armstrong set foot upon the moon, in some some measure, some of these kids, I'm going to tell them that what happened is that because the press considered space and the Kennedy vision irrelevant to the human condition, a waste of time, a boondoggle, a welfare agency for aerospace workers-whatever you want to call it. They did not give it the time of day. They didn't even begin to ask the kind of questions they should have asked or would have asked of DOD or Housing or HUD or Health and Human Services or Welfare or any of those things that are now the major issues. And so the folks on the inside who were trying to put one over on them, they had a piece of cake because nobody ever asked them any hard questions. They got away with murder practically, almost if I'm right about 13, because the esteemed press from the New York Times on down never really took space seriously.
+
+[02:03:01] Art Bell:  
+All right.
+
+[02:03:01] Richard C. Hoagland:  
+It's out there. We live here. Who the hell cares?
 
 [02:03:03] Art Bell:  
-All right. Now,
+All right. Uh, here's-
 
 [02:03:04] Richard C. Hoagland:  
-On that basis, Arthur Sulzberger's attitude this afternoon-that this is funny and not serious-is in consonance with the fact that when they published that headline, they never followed up. They were not consistent. You know, Mr. Prosecutor, they did not ask the next question, which is: Okay, if this document exists, which warns that if we find this stuff out there, somebody's going to try to keep it from us. Is somebody keeping it from us?
+Now, on that basis, Arthur Sulzberger's attitude this afternoon-
+
+[02:03:08] Art Bell:  
+Right.
+
+[02:03:08] Richard C. Hoagland:  
+That this is funny and not serious-is in consonance with the fact that when they published that headline, they never followed up. They were not consistent. You know, Mr. Prosecutor, they did not ask the next question, which is: Okay, if this document exists, which warns that if we find this stuff out there, somebody's going to try to keep it from us. Is somebody keeping it from us?
 
 [02:03:33] Art Bell:  
 All right. Well, here is the fax that follows on that. "Art, yes, it only makes sense that our civilization would collapse due to encountering a superior intelligence, because man will come to the rude conclusion that he is inferior and stupid. In other words, the human bubble will burst." Now, that is a simplified version of the conclusion printed in the New York Times article, and I'm not certain, Richard. I know you are, or you seem to feel that way. I'm not certain that all that much has changed.
@@ -1687,10 +1717,10 @@ Yeah, ordinary folks, the folks we're talking to tonight, they're going to be fi
 Probably.
 
 [02:04:23] Richard C. Hoagland:  
-They understand because, and I have data here. Remember, I try not to say things on your show or any show without having data. What is my data? My data is Star Trek. All right, Star Trek is a vision of the kind of future that most of the human race want, desperately yearn for. Imagine is theirs by birthright. To boldly go where no one has gone before, to meet new life and new civilizations, and to embrace them, respecting infinite diversity and infinite combination. Gene Roddenberry struck a blow for freedom, the Constitution, and the American way when he put blacks on television for the first time in leading roles, Asians for the first time on television in leading roles. He did. Had the first interracial kisses. He just got an award posthumously at some prestigious Hollywood affair, because his program, his vision of the space program that was someday going to be, was so far ahead of the reality that we have, that we're now just beginning. You know, the Hollywood crowd, the intellectuals are just beginning to realize that Gene Roddenberry was setting a model, which has attracted the interest of millions of people around the world. There was a woman in Little Rock the other day on the Whitewater trial who wore a Star Trek uniform every day as a member of the jury to work, because she wanted to make a statement that this is a lifestyle worth emulating, and it was only when she. But we're
+They understand because, and I have data here. Remember, I try not to say things on your show or any show without having data. What is my data? My data is Star Trek. All right, Star Trek is a vision of the kind of future that most of the human race want, desperately yearn for. Imagine is theirs by birthright. To boldly go where no one has gone before, to meet new life and new civilizations, and to embrace them, respecting infinite diversity and infinite combination. Gene Roddenberry struck a blow for freedom, the Constitution, and the American way when he put blacks on television for the first time in leading roles, Asians for the first time on television in leading roles. He did. Had the first interracial kisses. He just got an award posthumously at some prestigious Hollywood affair, because his program, his vision of the space program that was someday going to be, was so far ahead of the reality that we have, that we're now just beginning. You know, the Hollywood crowd, the intellectuals are just beginning to realize that Gene Roddenberry was setting a model, which has attracted the interest of millions of people around the world. There was a woman in Little Rock the other day on the Whitewater trial who wore a Star Trek uniform every day as a member of the jury to work, because she wanted to make a statement that this is a lifestyle worth emulating, and it was only when she-
 
 [02:06:04] Art Bell:  
-But Richard, we're not there yet.
+But we're- but Richard, we're not there yet.
 
 [02:06:06] Richard C. Hoagland:  
 Well, but we can be, and we must aim high. And because most people I talk to on the ground in the streets are aiming that high, and it's only the Arthur Sulzbergers of the world that turn up their nose and sneer and giggle. You know, those are the people whose bubble will collapse, and fortunately, they don't yet run everything.

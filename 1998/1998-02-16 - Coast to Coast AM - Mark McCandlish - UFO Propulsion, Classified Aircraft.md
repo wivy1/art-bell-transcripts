@@ -41,10 +41,16 @@ Would you like to know what my code name was?
 Look, the only way we can know for sure is if we shake hands. You know the secret one.
 
 [00:16:09] Mark McCandlish:  
-Oh, the secret handshake.
+Oh, the secret handshake. Yeah.
 
 [00:16:10] Art Bell:  
-That's right. That's right. Anyway, listen. Enough of that.
+That's right. Mm-hmm.
+
+[00:16:10] Mark McCandlish:  
+That's right.
+
+[00:16:11] Art Bell:  
+Anyway, listen. Enough of that.
 
 [00:16:13] Mark McCandlish:  
 Okay.
@@ -257,7 +263,13 @@ Going on with the description of the aircraft, if I may. The final production ve
 It's going to get to a certain altitude before it can begin using one of them.
 
 [00:35:49] Mark McCandlish:  
-Altitude and speed combined. This particular aircraft has control surfaces along leading edge, leading edges, and along the trailing edges, and it also has kind of a beaver tail, similar to the B-2 bomber, sort of a little tab right in the very center that goes up or down.
+Altitude and speed combined.
+
+[00:35:51] Art Bell:  
+Okay.
+
+[00:35:52] Mark McCandlish:  
+This particular aircraft has control surfaces along leading edge, leading edges, and along the trailing edges, and it also has kind of a beaver tail, similar to the B-2 bomber, sort of a little tab right in the very center that goes up or down.
 
 [00:36:07] Art Bell:  
 I don't know a lot about aerodynamics, but I'm picturing a flattened football and trying to figure out in my mind how something like that can fly.
@@ -497,7 +509,19 @@ In fact, there is even evidence that the Soviets were using this back as early a
 Yeah. Good Lord! There was a whole string actually of very interesting aircraft accidents. One down in South America where the pilot lost all navigation ability, and a number of reports coming from planes that fly the Northwest route toward Japan that have lost all navigation ability, even satellite, which is virtually impossible. And you think it's this kind of thing going on?
 
 [00:57:43] Mark McCandlish:  
-It's very likely, and one of the indicators that that may be so is that the Soviet Union, for a long time, had a facility that was using this technology, and it was based on the Kamchatka Peninsula, which you may recall is the very peninsula that I think it was Korean Airlines Flight 007 was overflying, carrying Senator John Towers, happened to stray over because of a navigational error. You know, if you have an aircraft that is using electrical systems like that that strays into the beam path of a weapon system like that is being used, even at a low power level, it's possible to completely disrupt the navigation of the aircraft. In fact, make the aircraft think that it's somewhere else, and but if you are in the process of stimulating an area with low power levels of energy emission using a system like this, one of the ways that you begin to acquire and determine the accuracy of your system is by creating a lot of smaller little disruptions in the environment, a power failure over Niagara Falls, an extremely strong storm system that goes through Houston, Texas, an electrical power failure over an entire area of Hawaii, things like that, and that's one of the ways. Particularly if you have observers the ground who can stand there and watch what's going on and say, "Yep, okay, we're right on the money with this one," and they dial it in, and it's even been described as producing a kind of grid or a network over that overlays the United States that would allow them to pull up coordinates and target exactly an area that they want to destroy.
+It's very likely, and one of the indicators that that may be so is that the Soviet Union, for a long time, had a facility that was using this technology, and it was based on the Kamchatka Peninsula.
+
+[00:57:56] Art Bell:  
+Right.
+
+[00:57:56] Mark McCandlish:  
+Which you may recall is the very peninsula that I think it was Korean Airlines Flight 007-
+
+[00:58:03] Art Bell:  
+Was overflying.
+
+[00:58:04] Mark McCandlish:  
+Carrying Senator John Towers, happened to stray over because of a navigational error. You know, if you have an aircraft that is using electrical systems like that that strays into the beam path of a weapon system like that is being used, even at a low power level, it's possible to completely disrupt the navigation of the aircraft. In fact, make the aircraft think that it's somewhere else, and but if you are in the process of stimulating an area with low power levels of energy emission using a system like this, one of the ways that you begin to acquire and determine the accuracy of your system is by creating a lot of smaller little disruptions in the environment, a power failure over Niagara Falls, an extremely strong storm system that goes through Houston, Texas, an electrical power failure over an entire area of Hawaii, things like that, and that's one of the ways. Particularly if you have observers the ground who can stand there and watch what's going on and say, "Yep, okay, we're right on the money with this one," and they dial it in, and it's even been described as producing a kind of grid or a network over that overlays the United States that would allow them to pull up coordinates and target exactly an area that they want to destroy.
 
 [00:59:35] Art Bell:  
 Mark, there have been several Western power failures where the entire grid went down, virtually from Canada way up into Canada, down into Mexico, affecting about the western third of the United States. And in each case, and there have been two or three of them, they have never really found the source of the failure, and the whole idea of the grid in the first place is to isolate a failure and not take everything down. The whole idea failed miserably, and could this be one thing that would explain that?
@@ -1646,7 +1670,7 @@ True. Just for her edification, one of the eyewitnesses that I've spoken to who 
 All right. Somebody who writes and wrote earlier. "Art, I'm still having a problem with the Van de Graaff generator. There's no way you could use it as an input to a Tesla coil. Please ask Mark what kind of component can take close to a million volts and static at that as an input. No transistor or tube I'm aware of in the Tesla coil I built. We had to search all over to find an old military tube that could oscillate several hundred volts, which was applied to the primary windings. The secondary winding became an antenna. Unless alien technology can provide such a component, you'll have to bring it up to frequency before the voltage is stepped up. See what he says."
 
 [02:35:11] Mark McCandlish:  
-Well, it's all pretty technical, but the coils that were described on the vehicle friends saw, were copper windings that were a quarter of an inch in diameter. They were separated and cast within a circular ring made of a light green translucent plastic, with almost a three quarter three quarters of an inch spacing in between each one of the individual coils. Now that's in just the primary windings. The windings in that part of the Tesla coil are actually fewer than in the secondary windings, which are usually of a smaller gauge wire, usually placed much closer together, and you know two, three, four many four times more windings than you would find in the primary section of the Tesla coil. Now it's my understanding that one of the things that's incorporated into that central column is something very similar to a vacuum triode, which is a form of amplifier and oscillator, and it uses a mercury vapor under an extreme vacuum. And the tube that it is housed in is a type of fused quartz.
+Well, it's all pretty technical, but the coils that were described on the vehicle that my friend saw were copper windings that were a quarter of an inch in diameter. They were separated and cast within a circular ring made of a light green translucent plastic, with almost a three quarter three quarters of an inch spacing in between each one of the individual coils. Now that's in just the primary windings. The windings in that part of the Tesla coil are actually fewer than in the secondary windings, which are usually of a smaller gauge wire, usually placed much closer together, and you know two, three, four many four times more windings than you would find in the primary section of the Tesla coil. Now it's my understanding that one of the things that's incorporated into that central column is something very similar to a vacuum triode, which is a form of amplifier and oscillator, and it uses a mercury vapor under an extreme vacuum. And the tube that it is housed in is a type of fused quartz.
 
 [02:36:29] Art Bell:  
 Okay, that makes sense.

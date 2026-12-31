@@ -389,13 +389,16 @@ Including a little bit of hard physical evidence?
 Yes, we're speaking about that. I don't know that we had any evidence in our possession to show, but we did speak about that.
 
 [00:28:18] Art Bell:  
-Okay.
-
-[00:28:20] Art Bell:  
-When is the piece going to be, René? Is it the entire show? Is it the first piece, or where's it going to be in the show?
+Okay. When is the piece going to be, René? Is it the entire show? Is it the first piece, or where's it going to be in the show?
 
 [00:28:27] René Barnett:  
-I think it's in the second or third act of the show, more toward the end of the show.
+I think it's in the second or third act of the show.
+
+[00:28:32] Art Bell:  
+All right.
+
+[00:28:32] René Barnett:  
+More toward the end of the show.
 
 [00:28:33] Art Bell:  
 All right, all right, both of you. The anniversary of Roswell is coming up. What do you expect from that? Will there be anything new? Anybody else coming forward? Any amazing new information about Roswell on the anniversary?

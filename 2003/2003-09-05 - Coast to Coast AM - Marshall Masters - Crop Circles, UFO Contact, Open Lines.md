@@ -935,7 +935,13 @@ Hello, Art. It's Jeff from the UK. I was just going to point out that in 1995 th
 That's right. So you're obviously not only are you up on all this, but you are there in Great Britain. So I've got a couple of questions for you here. Why do you think that all of a sudden these messages have either stopped or been stopped?
 
 [01:05:52] Caller 5 (Jeff):  
-Well, I mean, I do recall. I mean, there was a time I visited Silbury Hill, and I was just looking around the fields, and I could see that there was one field with a little square that had been ploughed out. It's pretty obvious what happened there, and I suppose some of the farmers are doing it for innocent reasons. But there's enough in that area to say that if they stop altogether, if you're talking about any human hoaxed ones, well, then they wouldn't all stop at one go, would they?
+Well, I mean, I do recall. I mean, there was a time I visited Silbury Hill, and I was just looking around the fields, and I could see that there was one field with a little square that had been ploughed out.
+
+[01:06:03] Art Bell:  
+Mm.
+
+[01:06:03] Caller 5 (Jeff):  
+It's pretty obvious what happened there, and I suppose some of the farmers are doing it for innocent reasons. But there's enough in that area to say that if they stop altogether, if you're talking about any human hoaxed ones, well, then they wouldn't all stop at one go, would they?
 
 [01:06:19] Art Bell:  
 Well, since all the messages appear there in Great Britain, maybe the message is about Great Britain. Has that occurred to you?

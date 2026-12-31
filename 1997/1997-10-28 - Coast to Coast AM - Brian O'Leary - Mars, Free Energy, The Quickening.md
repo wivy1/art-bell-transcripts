@@ -1022,7 +1022,37 @@ Ah, yes.
 I heard it on the news and I didn't know if you had heard about it, and that's what I wanted to call and tell you about.
 
 [01:22:31] Art Bell:  
-All right, all right. I'll tell you what. I'm going to turn it back on you, and I'm going to ask you a question. All right. Let's say that you had terminal liver problems, and you were dying, and you were on your deathbed, and you could pony up $10,000, and you could get a liver. Okay.
+All right, all right. I'll tell you what. I'm going to turn it back on you, and I'm going to ask you a question.
+
+[01:22:36] Caller 16 (Barb):  
+Mm-hmm.
+
+[01:22:36] Art Bell:  
+All right. Let's say that you had terminal liver problems,
+
+[01:22:43] Caller 16 (Barb):  
+Mm-hmm.
+
+[01:22:43] Art Bell:  
+And you were dying,
+
+[01:22:45] Caller 16 (Barb):  
+Mm-hmm.
+
+[01:22:46] Art Bell:  
+And you were on your deathbed,
+
+[01:22:47] Caller 16 (Barb):  
+Mm-hmm.
+
+[01:22:48] Art Bell:  
+And you could pony up $10,000,
+
+[01:22:50] Caller 16 (Barb):  
+Mm-hmm.
+
+[01:22:51] Art Bell:  
+And you could get a liver. Okay.
 
 [01:22:54] Caller 16 (Barb):  
 Mm-hmm.
@@ -1496,13 +1526,13 @@ And I'm in the same radio environment as Whidbey Island. We're not really that f
 Right.
 
 [02:04:57] Caller 23 (Scott):  
-What you've got to understand is what happened on the weekend is we had a mass coronal ejection, not unlike the one that you warned us about several months ago that never really materialized. Only this
+What you've got to understand is what happened on the weekend is we had a mass coronal ejection, not unlike the one that you warned us about several months ago that never really materialized.
 
-[02:05:08] Art Bell:  
-One hit us, huh?
+[02:05:07] Art Bell:  
+Only this one hit us, huh?
 
 [02:05:09] Caller 23 (Scott):  
-This one hit us dead on. In fact, as a ham radio operator, where it was CQ Worldwide Contest weekend, it made for really fun things, but we've had some things happening on HF, the higher HF, and at upwards of six meters and probably even two meters that haven't happened for a long time. Some rare phenomena that can explain the warbling that he's been experiencing. I've heard it too. What's been happening is we've been getting not only auroral backscatter as you were talking about, we've been getting auroral sporadic E, which is a very rare.
+This one hit us dead on. In fact, as a ham radio operator, you're aware it was CQ Worldwide Contest weekend, it made for really fun things, but we've had some things happening on HF, the higher HF, and at upwards of six meters and probably even two meters that haven't happened for a long time. Some rare phenomena that can explain the warbling that he's been experiencing. I've heard it too. What's been happening is we've been getting not only auroral backscatter as you were talking about, we've been getting auroral sporadic E, which is a very rare.
 
 [02:05:40] Art Bell:  
 Oh, that should provide openings up on six meters.
@@ -1604,10 +1634,22 @@ It's going to go with its value. It's going to go with its value. Yeah, I agree 
 Yes, sir. Hold on a moment. If you will look carefully at how we value what a stock is worth, generally it's x number of times the earnings of that company. That's how you value what a certain stock is worth. Do you agree with that?
 
 [02:10:12] Caller 23 (Scott):  
-Well, that's one part of it. There's a dividend. There are potential for takeovers. All kinds of.
+Well, that's one part of it. There's a dividend. There are
+
+[02:10:16] Art Bell:  
+Well, that's earnings.
+
+[02:10:17] Caller 23 (Scott):  
+Potential for takeovers. All kinds of.
 
 [02:10:18] Art Bell:  
-Okay, but that's earnings basically. It all comes down to earnings, right? Essentially. Okay, I think that we've reached a position where the value of the stock for the amount of the earnings was simply too great, and there needed to be a correction, and that's what occurred.
+Okay, but that's earnings basically. It all comes down to earnings, right?
+
+[02:10:24] Caller 23 (Scott):  
+Essentially.
+
+[02:10:25] Art Bell:  
+Okay, I think that we've reached a position where the value of the stock for the amount of the earnings was simply too great, and there needed to be a correction, and that's what occurred.
 
 [02:10:38] Caller 23 (Scott):  
 Okay, but let me give it to you this: if there are only so many companies that are so stable, okay, look at your IBMs, your Microsofts. There are only a handful of companies that are so incredibly stable and predictable. Potentially, you got to admit that they're fairly stable and unpredictable. There's only so many that are like that. There's a finite number of those companies, and there is a large number of investors. Where are they going to want to put their money? So the investors, because they're paying for they're paying a premium for stability. It's going to happen. It's always happened. That's why penny stocks are penny stocks and blue chips are blue chips. All right. Well, I'm to buy stability.
@@ -2066,7 +2108,7 @@ And the fact that this whole stock market crash was orchestrated by the Canadian
 That was Tiananmen Square. Tiananmen Square.
 
 [02:45:08] Caller 31 (JC):  
-It's all the same to me. It doesn't matter. We they are adjusting policies of the Waco. It's the same damn thing. And you and all the Satanists and the New Agers out there and all you blasphemers. Yes, the righteous might of the New Era will crush you down and it'll put you.
+It's all the same to me. It doesn't matter. We they are adopting policies of the Waco. It's the same damn thing. And you and all the Satanists and the New Agers out there and all you blasphemers. Yes, the righteous might of the New Era will crush you down and it'll put you.
 
 [02:45:24] Art Bell:  
 You know what? You know what? I'm actually glad. I'm glad to hear you're still alive. I was actually concerned for you.
@@ -2108,13 +2150,13 @@ Call us toll free at 1-800-618-8255.
 No, you can't do that. You're not allowed to give your last name on the air. You know you're not allowed to give the last name on the air.
 
 [02:46:59] Caller 31 (JC):  
-Well, let's
+Well, and you, you
 
 [02:47:00] Art Bell:  
-Let's modify that. Your name is Jonathan Christian, which is your middle name, right?
+All right, let's, let's modify that. Your name is Jonathan Christian, which is your middle name, right?
 
 [02:47:06] Caller 31 (JC):  
-Right.
+Correct.
 
 [02:47:07] Art Bell:  
 All right. Now we know why you call yourself JC, but don't you think that's a little presumptuous?

@@ -764,13 +764,13 @@ You know, in the book, you remember we talked about this again. All the drone st
 I have a drone. Be careful here.
 
 [01:17:23] Douglas Mulhall:  
-Yeah, absolutely, and they're great things. You know, let's hope they don't ban them. And
+Yeah, absolutely, and they're great things. You know, let's hope they don't ban them.
 
 [01:17:28] Art Bell:  
-They're working on it.
+And they're working on it.
 
-[01:17:29] Douglas Mulhall:  
-Yeah.
+[01:17:28] Douglas Mulhall:  
+So- Yeah. So-
 
 [01:17:30] Art Bell:  
 First they register, then they take them.

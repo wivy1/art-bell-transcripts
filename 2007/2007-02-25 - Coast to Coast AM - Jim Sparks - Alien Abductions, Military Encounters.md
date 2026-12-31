@@ -480,7 +480,19 @@ They're a foot or two taller.
 Oh.
 
 [01:11:33] Jim Sparks:  
-Their eyes are not as big as the worker beings. So the worker beings have the real big eyes. You know, you heard me say before. I feel like the eyes are on the worker beings are any kind of they're that large to get any kind of light or any kind of stimuli. I think energizes them. I think it's one of the a purpose for the big eyes. But the grays themselves, yes, their eyes are bigger, definitely bigger than ours, but they're not as big as the worker bees-the giant almond-shaped eyes. They're a little bit taller, and their skin is leather-like, and you can make out what appears to be maybe wrinkles. So you can distinguish a little bit of difference from one to another.
+Their eyes are not as big as the worker beings. So the worker beings have the real big eyes. You know, you heard me say before. I feel like the eyes are on the worker beings are any kind of they're that large to get any kind of light or any kind of stimuli. I think energizes them. I think it's one of the a purpose for the big eyes. But the grays themselves, yes, their eyes are bigger, definitely bigger than ours, but they're not as big as the worker beings-the giant almond-shaped eyes.
+
+[01:12:06] Art Bell:  
+Mm.
+
+[01:12:06] Jim Sparks:  
+They're a little bit taller, and their skin is leather-like, and you can make out what appears to be maybe wrinkles. So you can-
+
+[01:12:20] Art Bell:  
+Okay.
+
+[01:12:20] Jim Sparks:  
+Distinguish a little bit of difference from one to another.
 
 [01:12:25] Art Bell:  
 All right, so then obviously it follows that these worker grays were made in the image of, but-
@@ -654,7 +666,7 @@ Yeah.
 Okay, now that opens up a whole other area. Were you able to identify whose military were they? U.S.?
 
 [01:38:06] Jim Sparks:  
-Yeah, definitely U.S. So I was privy to United States military, and also from time to time I saw what I thought was military from Central and South America, which was much rarer.
+Yeah, definitely U.S. So I was privy to United States military, and also from time to time I saw what I thought was military from Central and South America, which was much rarer, but primarily-
 
 [01:38:21] Art Bell:  
 Did you? Well, all right. If look, if you saw U.S. military, whatever, I would think that under those conditions, you'd immediately try to communicate. Hey, soldier,
@@ -1061,10 +1073,16 @@ Why would you necessarily buy the images or whatever they said to you on that su
 [02:22:51] Jim Sparks:  
 Well, I that was it was we were progressing, so to speak, or I was, I should say, right. Where I wasn't, I was playing along with the game and the game plan, and I saw I started seeing real value in what these guys were and what these guys were doing, and what I maybe not necessarily what they had to offer, but I could get real knowledge and real gain out of it, and the games that they had played and the mind games and the projecting thoughts and projecting other realities that I could shake off. I just learned how to shake those things off over the years, to where it got into a point where now I can gain some realistic or some real reality out of what I was seeing. Hey, again, if there's a mind that's capable of a hundred times the speed, sure anybody can be fooled, anybody can be deceived. But as from what I could tell over the years, I'm seeing things progress in a way that's more positive and real relative to interaction with these guys, and a lot of it has to do with some of the things I started seeing. I'm not saying that I accepted it, but I could see reality there.
 
-And the next scene was a, that was a good question. Excuse me. The next scene was a turn-of-the-century scene, Industrial Revolution period, and I could see a ribbon cutting ceremony. And then I saw an individual that was a family member or looked a lot like myself. So I was getting the picture. Okay. So they were what they were describing was how they tracked this particular family line, myself. The scene then that disappeared. Another fascinating stuff to look at when you look at this stuff because you know you're looking at something from that time period, and it's unlike what you see in the movies or anything like that. It's the real thing, and you're looking at the next one was the early medieval period, where a bunch of fellows were sitting around a wooden table in a medieval inn, and they were drinking out of wooden goblets, and the one of them was toasted, and that was me, very drunk, or a family member of mine. And then the scene, another scene appeared, and it was, and I'll skip through a couple of them. The last one before the very last one that appeared was a during the Roman period, I would say best from what I could tell for anywhere from one to three hundred A.D., and it was centered around the Senate, the Roman Senate. And I'm not saying that I was a member of the Senate, but I was in a crowd, or not myself, but a family member, and I could see the family resemblance in a crowd on the bleachers during a debate. So early democracy, so to speak. Now, the
+And the next scene was a, that was a good question. Excuse me. The next scene was a turn-of-the-century scene, Industrial Revolution period, and I could see a ribbon cutting ceremony. And then I saw an individual that was a family member or looked a lot like myself. So I was getting the picture. Okay. So they were what they were describing was how they tracked this particular family line, myself. The scene then that disappeared. Another fascinating stuff to look at when you look at this stuff because you know you're looking at something from that time period, and it's unlike what you see in the movies or anything like that. It's the real thing, and you're looking at the next one was the early medieval period, where a bunch of fellows were sitting around a wooden table in a medieval inn, and they were drinking out of wooden goblets, and the one of them was toasted, and that was me, very drunk, or a family member of mine. And then the scene, another scene appeared, and it was, and I'll skip through a couple of them. The last one before the very last one that appeared was a during the Roman period, I would say best from what I could tell for anywhere from one to three hundred A.D., and it was centered around the Senate, the Roman Senate. And I'm not saying that I was a member of the Senate, but I was in a crowd, or not myself, but a family member, and I could see the family resemblance in a crowd on the bleachers during a debate. So early democracy, so to speak. Now, the scene-
 
 [02:25:51] Art Bell:  
-Well, that's not going back to creation, but it's pretty early, Jim. I've got to stop you there, and if I don't take a couple of calls, they'll string me up. David in Newport Beach, you're on with Jim Sparks.
+Well, that's not going back to creation, but it's pretty early, Jim. I've got to stop you there, and if I don't take a couple of calls, they'll string me up.
+
+[02:25:57] Jim Sparks:  
+Okay, the-
+
+[02:25:58] Art Bell:  
+David in Newport Beach, you're on with Jim Sparks.
 
 [02:26:01] Caller 9 (David):  
 Hi, Art and Jim.

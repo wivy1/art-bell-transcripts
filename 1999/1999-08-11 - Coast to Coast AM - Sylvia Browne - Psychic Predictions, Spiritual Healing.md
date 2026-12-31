@@ -689,7 +689,13 @@ Right.
 And so, for them to say anything at all, kind of shakes people up a little bit. And I guess they have a responsibility to try and see to it that all of this does not become a self-fulfilling prophecy. But it's a hard line to walk between saying prepare a little bit, but don't worry, it's not going to be a big deal.
 
 [01:02:27] Sylvia Browne:  
-Right. I think that's the same thing though that we do with earthquakes, don't we? We have earthquake drills and we have all kinds of things, and it's sort of like saying don't panic, but you know, get under a doorjamb. You know, so it's sort of an oxymoron situation. Talking to a lot of these agencies and people, I think a lot of this came out of the fact that there was so much media hype that what happened was, and you notice how all of a sudden it's calmed down. This Y2K, I mean.
+Right. I think that's the same thing though that we do with earthquakes, don't we? We have earthquake drills and we have
+
+[01:02:34] Art Bell:  
+Mm-hmm.
+
+[01:02:35] Sylvia Browne:  
+All kinds of things, and it's sort of like saying don't panic, but you know, get under a doorjamb. You know, so it's sort of an oxymoron situation. Talking to a lot of these agencies and people, I think a lot of this came out of the fact that there was so much media hype that what happened was, and you notice how all of a sudden it's calmed down. This Y2K, I mean.
 
 [01:02:59] Art Bell:  
 Well, what I noticed was that at the beginning of the year, it all went completely bonkers, and we had story after story after story. You couldn't get away from it, and then like somebody threw a switch, it stopped. And now I'm beginning to see stories on it again. I'm getting a lot of stories on it again, and it's like they're going to turn it on for the last part of the year here, or maybe they're not. I don't know. But I'm now beginning to see suddenly more stories on Y2K. So I don't know. The way things move is pretty strange and suspect to me at times, Sylvia. But maybe that's just the way life is.

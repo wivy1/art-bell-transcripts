@@ -1075,6 +1075,9 @@ Hey, am I on?
 [01:03:18] Art Bell:  
 You're on.
 
+[01:03:18] Teresa Martino:  
+Yes.
+
 [01:03:19] Caller 2 (Mike):  
 Oh, okay. This is Mike from St. Louis, and-
 
@@ -1085,7 +1088,7 @@ Hi, Mike.
 Hi, Mike.
 
 [01:03:22] Caller 2 (Mike):  
-First time I've ever called in on a radio program, and I'm calling because in the past I've had kind of a dangerous hobby, you might say. I've shut down crack houses, and I've caught a rapist or two. That kind of thing. I've aided the police as a citizen.
+First time I've ever called in on a radio program, and I'm calling in because in the past I've had kind of a dangerous hobby, you might say. I've shut down crack houses, and I've caught a rapist or two. That kind of thing. I've aided the police as a citizen.
 
 [01:03:36] Art Bell:  
 That's a dangerous hobby, all right.
@@ -1256,7 +1259,13 @@ Good.
 Do you think that man is of the natural world, or do you think that we are separate from it?
 
 [01:10:36] Art Bell:  
-I think that's a very good question.
+Ooh.
+
+[01:10:36] Teresa Martino:  
+I think-
+
+[01:10:36] Art Bell:  
+That's a very good question.
 
 [01:10:37] Teresa Martino:  
 It is a good question. I think we are absolutely part of the natural world. And let me read this to you because this-I'm just looking at it. Just happened to be in the book. "Far from the wilderness, or maybe closer than you think. Listen to the blood in your veins. You belong to the earth. You are wild. McKenzie, the gray one, gives you a gift. She gives you her name, and she asks you, hunting with piercing yellow eyes. Do you know your relatives? Look for me in the north. I still go to the mountains. I have family there, and so do we all. The wolf people teach us to hunt and care for our kin. The singing people guard the game to keep them strong. Our teachers and partners, the guides and the guardians, call us. We are invited back to Coyote's campfire to belong again, to sit on our mother's lap and be natives of the land."
@@ -2339,34 +2348,61 @@ You have proof, and these are the rocks that they would have somehow disgorged f
 Right, but now the part that I was discussing with Richard is that these rocks may be the last opening before they go in.
 
 [02:29:27] Art Bell:  
-So in other words, they may be just about to go in, or
+So in other words, they may be just about to go in.
 
 [02:29:30] Larry Hunter:  
-These are the rocks of the opening.
+Or these are the rocks of the opening.
 
 [02:29:32] Art Bell:  
 So this digging, this secret digging by Zahi and company, has been going on for how long?
 
+[02:29:37] Larry Hunter:  
+Richard?
+
 [02:29:37] Richard C. Hoagland:  
-Well, it's November of '96 to June of '97,
+Well, since November of '96-
+
+[02:29:39] Art Bell:  
+My God.
+
+[02:29:39] Richard C. Hoagland:  
+-to June of '97.
 
 [02:29:41] Art Bell:  
-And we just finally got the proof we need.
+And we just finally got the proof we need. Now-
 
-[02:29:43] Larry Hunter:  
-Now, well, there's more. All right. So after I had got these photographs, and then I got to Richard. Part of the effort was to get me up there or my persons up there to video it, so that we had a cooperating of course evidence to go along with what Richard already had, but this was proved to be more difficult than you could imagine. Even with all my sources and the arrangements of things that I could have done, it seemed to just shut down all around us.
+[02:29:44] Richard C. Hoagland:  
+Well, there's more.
+
+[02:29:44] Larry Hunter:  
+Incidentally-
+
+[02:29:45] Richard C. Hoagland:  
+There's more.
+
+[02:29:46] Larry Hunter:  
+All right. So after I had got these photographs, and then I got to Richard. Part of the effort was to get me up there or my persons up there to video it, so that we had a cooperating-
+
+[02:29:59] Art Bell:  
+Of course.
+
+[02:30:00] Larry Hunter:  
+Evidence to go along with what Richard already had, but this was proved to be more difficult than you could imagine. Even with all my sources and the arrangements of things that I could have done, it seemed to just shut down all around us.
 
 [02:30:14] Art Bell:  
 I understand you were followed in Egypt. Is that correct?
 
-[02:30:21] Larry Hunter:  
+[02:30:18] Larry Hunter:  
 Well, well, yeah, by everybody, but that doesn't bother me. You know, I mean, I prefer they know where I am and what I'm doing.
 
 [02:30:26] Richard C. Hoagland:  
-Talk about the American Embassy.
+Talk about the American Embassy, Larry.
 
-[02:30:28] Larry Hunter:  
-Yeah, please. Well, the American Embassy had someone very close on the day that I was supposed to get the information that either I could get in or I could not to do this video, and he is a fixture now in the village, selling or buying horses from certain people, and I'm not sure what his play in it is, but he's pretty knowledgeable to the activities of rooms because the person that he's living with or is associated with is getting suits for his children, supplying them with beer and things like this.
+[02:30:28] Art Bell:  
+Yeah, please.
+
+[02:30:29] Larry Hunter:  
+Well, the American Embassy had someone very close on the day that I was supposed to get the information that either I could get in or I could not to do this video, and he is a fixture now in the village, selling or buying horses from certain people, and I'm not sure what his play in it is, but he's pretty knowledgeable to the activities of rooms because the person that he's living with or is associated with is getting suits for his children, supplying them with beer and things like this.
 
 [02:31:02] Art Bell:  
 All right, I don't understand that. Somebody from the American Embassy

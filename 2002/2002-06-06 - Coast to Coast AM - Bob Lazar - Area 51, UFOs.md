@@ -1034,16 +1034,16 @@ That's right.
 And it's not a ramjet, and ramjets need to be moving extremely high speed before they can produce thrust. But this is kind of a strange hybrid, and it produces thrust statically without moving.
 
 [00:53:32] Art Bell:  
-That's really cool. How much thrust?
+That's really cool. How much thrust, do you know?
 
-[00:53:35] Bob Lazar:  
-You know, that was about 2,000 pounds.
+[00:53:36] Bob Lazar:  
+That was about 2,000 pounds.
 
 [00:53:38] Art Bell:  
-2,000
+2,000 pounds.
 
 [00:53:38] Bob Lazar:  
-For a 1,600-pound car. That was
+And for a 1,600-pound car, that was quite a bit.
 
 [00:53:40] Art Bell:  
 Yeah. Oh, yeah. So in other words, you're already moving at like what 50, 60 miles an hour when you let go.
@@ -2384,7 +2384,7 @@ You know, that's the one thing I agree with, and John with John Lear is, you kno
 Well, you're right. That's a big controversy. Anyway, listen, there was a big controversy about something called Element 115, which was said to be some kind of fuel, an element we don't have now on Earth. There was the fuel, or the what? What can you do?
 
 [02:00:50] Bob Lazar:  
-Well, I guess you could call it a fuel. It's what made the reactor operate, and it's a super heavy element, something that we've theorized can exist. You know, people think back about you know high school or college chemistry. You recall that as the elements get heavier, you know, once you pass uranium, they decay, and some decay very fast. As the elements get very heavy, their half-lives become extremely short, sometimes microseconds. So they're just around- They exist just for a blink of an eye. Well, it's been theorized and has been some time ago that there are islands of stability. Somewhere higher up in the periodic chart, there are places where groups of elements would again become stable, and this occurs. What theoretically was to occur in the 114, 115 area, and again, there's-
+Well, I guess you could call it a fuel. It's what made the reactor operate, and it's a super heavy element, something that we've theorized can exist. You know, people think back about you know high school or college chemistry. You recall that as the elements get heavier, you know, once you pass uranium, they decay, and some decay very fast. As the elements get very heavy, their half-lives become extremely short, sometimes microseconds. So they're just around- They exist just for a blink of an eye. Well, it's been theorized and has been some time ago that there are islands of stability. Somewhere higher up in the periodic chart, there are places where groups of elements would again become stable, and this occurs. What theoretically was to occur in the 114, 115 area, and again occurs-
 
 [02:01:56] Art Bell:  
 An island of stability?

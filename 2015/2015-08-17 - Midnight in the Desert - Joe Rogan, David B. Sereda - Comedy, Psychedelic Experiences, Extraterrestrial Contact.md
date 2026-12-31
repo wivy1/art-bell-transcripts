@@ -1085,7 +1085,13 @@ creatures of the Earth. We come from the Earth. Depending on what you believe, G
 Exactly.
 
 [01:21:01] Art Bell:  
-So I'm not.
+Yeah.
+
+[01:21:01] David B. Sereda:  
+Exact-
+
+[01:21:01] Art Bell:  
+So I'm not surprised.
 
 [01:21:02] David B. Sereda:  
 So our DNA would read that frequency, and it shocked the researchers for only one reason: is the wavelength of DNA is so small as a coil. If you look at it as an inductor coil, and we can explain inductance really easily. That inductance is like, and I've done this in my house. So you take one coil, one like copper coil, wind up some wire around a cylinder, and connect it to a signal generator. Generate a frequency and set it in front of your computer speakers, and you'll hear a tone. You'll hear.

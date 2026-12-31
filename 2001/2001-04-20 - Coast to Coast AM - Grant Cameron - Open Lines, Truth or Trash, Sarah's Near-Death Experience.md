@@ -980,9 +980,15 @@ Strict?
 No.
 
 [00:57:24] Art Bell (recording):  
-No. No. So-
+No.
 
 [00:57:24] Caller 6 (Sarah) (recording):  
+No.
+
+[00:57:24] Art Bell (recording):  
+So-
+
+[00:57:26] Caller 6 (Sarah) (recording):  
 Which is a really rather gentle sect, as far as the sects go, I think.
 
 [00:57:31] Art Bell (recording):  
@@ -1265,10 +1271,16 @@ Yes. You said, obviously, without feet. Now you're not walking. Were you able to
 Yes. Well, it happened that at- I was- as I was gazing in this tunnel, going, "Okay, now I'm here, and now I'm a blue star." Two little other blue stars appeared on either side of me, and they pushed me into the tunnel. So then I started moving, kind of floating into the tunnel, and that all seemed very normal at the time. I know it sounds fantastic, but it-
 
 [01:14:16] Art Bell (recording):  
-To say now, I know, but to you at that time that it was just what was happening and normal.
+To say now, I know, but to you at that time that-
+
+[01:14:19] Caller 6 (Sarah) (recording):  
+Yeah.
+
+[01:14:19] Art Bell (recording):  
+It was just what was happening and normal. Yeah?
 
 [01:14:21] Caller 6 (Sarah) (recording):  
-Yeah, right.
+Right.
 
 [01:14:21] Art Bell (recording):  
 I do understand.

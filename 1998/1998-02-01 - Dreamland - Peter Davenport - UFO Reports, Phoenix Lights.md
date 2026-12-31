@@ -787,22 +787,28 @@ Okay.
 They come together and then they separate and they just keep doing this all the time.
 
 [00:41:50] Jack Bushong (recording):  
-And he's seeing that? Yeah, I'm seeing three returns. They've moved position now. South Haven. Looks like, I have more light. South Haven. South Haven. Okay, that one over by South Haven is roomed over to the northwest by about, now I'm getting, now they've changed positions. Again, one about 20 miles west of South Haven, another one just above just like the Coloma, and the other one is just off the coast of Grand Harbor. Wow, this is weird. Okay, now that one near South Haven has moved, it's moving further out in the Lake Michigan. I'm getting them up. Okay, I'm getting. It popped. The one. Now I'm getting four.
+And he's seeing that? Yeah, I'm seeing three returns. They've moved position now. South Haven. Looks like, I have more light. South Haven. South Haven. Okay, that one over by South Haven is roomed over to the northwest by about, now I'm getting, now they've changed positions. Again, one about 20 miles west of South Haven, another one just above- Looks like the, uh, Coloma, Coloma, and the other one is just off the coast of Benton Harbor. Wow.
 
-[00:43:06] Jack Bushong (recording):  
-No. Yeah, I got four for a while. Now I'm getting another one way down. I did for a little while. These are all up around about between 7,000 and 12,000 feet.
+[00:42:47] Unknown Speaker 4 (recording):  
+This is weird.
+
+[00:42:47] Jack Bushong (recording):  
+And- Okay, now that one near South Haven has moved, it's moving further out in the Lake Michigan. I'm getting them up. Okay, I'm getting. It popped. The one. Now I'm getting four. No. Yeah, I got four for a while. Now I'm getting another one way down. I did for a little while. These are all up around about between 7,000 and 12,000 feet.
 
 [00:43:22] Unknown Speaker 4 (recording):  
-Oh, this is strange. This is so weird.
+Oh, this is strange. This is weird.
 
-[00:43:25] Jack Bushong (recording):  
-Yeah, I. You know, I don't know if it's some kind of energy or.
+[00:43:24] Jack Bushong (recording):  
+So- Yeah, I- You know, I don't know if it's some kind of energy or, um, it's- The radar is picking up something. I wish I could- I wish we had a picture of this, but, um-
 
-[00:43:36] Unknown Speaker 4 (recording):  
-Wish we had a picture of this. But to find out exactly where he sees them, once.
+[00:43:38] Unknown Speaker 4 (recording):  
+To find out exactly where he sees them once.
 
-[00:43:41] Unknown Speaker 11 (recording):  
-Union to. You guys are just saying yes. All of you had a little red.
+[00:43:40] Jack Bushong (recording):  
+Yeah.
+
+[00:43:43] Unknown Speaker 11 (recording):  
+Union two two, can you advise, uh, objects, are they south of you yet or right overhead?
 
 [00:43:56] Art Bell:  
 All right, it gets a little difficult to hear here. We are going to pause, and I will give you the remainder of this raw audio tape. Have we got you interested? You're listening to a National Weather Service radar operator. Who, incidentally, after doing all of this, according to Peter Davenport, was arbitrarily transferred out of his job. We will have the remainder of this when we come back in a moment. From the high desert, an area near Dreamland.
@@ -811,7 +817,7 @@ All right, it gets a little difficult to hear here. We are going to pause, and I
 You're hearing Dreamland from the Kingdom of Nye with Art Bell. Good morning, everybody. If you would look at a map and reference the areas that this radar operator is talking about, you would find they're about 25 miles apart and form nearly a perfect triangle. We'll have the balance of this report in a moment. The real thing from Michigan.
 
 [00:47:27] Unknown Speaker 11 (recording):  
-Little red.
+Right overhead?
 
 [00:47:34] Art Bell:  
 Listen carefully.
@@ -1090,10 +1096,13 @@ almost up parallel with the bright one.
 Yeah.
 
 [00:56:09] Unknown Speaker 21 (recording):  
-Right. Is that what you're saying?
+Right. Is that what you're seeing?
 
 [00:56:10] Unknown Speaker 20 (recording):  
-Yeah, that's one.
+Yeah, that's the ones I saw.
+
+[00:56:11] Unknown Speaker 21 (recording):  
+Okay.
 
 [00:56:13] Edwards Tape (recording):  
 Will you do us a favor? Senior EOD, we're looking. For about seven UFOs. We're looking for about seven UFOs. I'm going here. Look. Did he come from the other beach? Yes. No, he came from the northeast. He said it's at 8,000 feet. About 7 of them. They're red, white, and green flashing lights. They have been sighted visually. And they're climbing now. And we wonder if you're painting them. We're trying to get a cross-section. They're red. That's basically also the two towers, the George Towers. Section here. They're red, especially or a cross-section, also the two towers, the George tower, also, you know, Edwards tower, we wonder.

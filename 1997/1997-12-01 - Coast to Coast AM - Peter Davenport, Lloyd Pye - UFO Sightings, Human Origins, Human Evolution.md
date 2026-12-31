@@ -608,10 +608,10 @@ You have had?
 Sure.
 
 [00:43:35] Caller 7 (Robert):  
-I haven't been listening for probably more than a year. Ah.
+I haven't been listening for probably more than a year or so.
 
-[00:43:39] Art Bell:  
-Well, I've been on for years. Yes, it is a subject we have covered.
+[00:43:38] Art Bell:  
+Ah. Well, I've been on for years. Yes, it is a subject we have covered.
 
 [00:43:44] Caller 7 (Robert):  
 Fabulous. Can you tell me the date and can I get a copy of that that show?
@@ -782,10 +782,40 @@ Now macroevolution, on the other hand, is the change of an entire body into anot
 I was about to point that.
 
 [01:03:23] Lloyd Pye:  
-Yeah, yeah. Well, you know, you can, but there, a lot of that is just speciation, which is a species modifying itself. When you really boil it down, it nearly always can be explained. Excuse me, in terms of micro evolution, it is still fundamentally the thing that it was. It still reproduces. It still breathes. It still digested or you know whatever it does, even at the microscopic level, it's fundamentally the same. It's not turning into something else. There's just no record of it, Art. I know you'll get that.
+Yeah, yeah. Well, you know, you can, but there, a lot of that is just speciation, which is a species modifying itself. When you really boil it down, it nearly always can be explained. Excuse me, in terms of micro evolution, it is still fundamentally the thing that it was. It still reproduces. It still breathes. It still digested or you know whatever it does, even at the microscopic level, it's fundamentally the same. It's not turning into something else. There's just no record of it, Art. I know you'll get that argument.
 
-[01:03:58] Art Bell:  
-Okay, but what about the virus level, Lloyd? If we're talking, for example, about since it's in the news lately, we could clamp onto the AIDS virus, right? And we could talk about its ability to change, right? And to meet the drugs that are used against it, and modify itself.
+[01:03:57] Art Bell:  
+Okay, but what about the-
+
+[01:03:59] Lloyd Pye:  
+There's no record.
+
+[01:03:59] Art Bell:  
+What about the virus level, Lloyd? If we're talking, for example, about since it's in the news lately,
+
+[01:04:06] Lloyd Pye:  
+Right.
+
+[01:04:06] Art Bell:  
+We could clamp onto the AIDS virus.
+
+[01:04:08] Lloyd Pye:  
+Right.
+
+[01:04:09] Art Bell:  
+And we could talk about its ability to change.
+
+[01:04:13] Lloyd Pye:  
+Right.
+
+[01:04:13] Art Bell:  
+And to meet the drugs that are used against it,
+
+[01:04:17] Lloyd Pye:  
+Right.
+
+[01:04:17] Art Bell:  
+And modify itself.
 
 [01:04:20] Lloyd Pye:  
 Well, within the world of a virus, and we're talking, they can go down as little as a half a dozen genes. So we're talking something minutely small, and not really alive in the sense that it can't reproduce itself the way you know you could even argue that they're not living and some people do in as much as they need a living host in order to live. But put that argument aside. It changes to another form of itself, and it has a new beak, it has a new shell, it has some new modification in its body functioning, but it's still a virus. It lives as a virus. It's identifiable as a virus. Now you show you find a virus that suddenly makes the leap from being a parasite being needing to live off of something else if you show a virus that can suddenly feed itself from its environment and reproduce itself, then you have now you've got macro evolution. You see what I'm saying?
@@ -2363,10 +2393,10 @@ Hi. I felt quite frustrated, Lloyd, that you weren't able to get a complete lot 
 Thank you.
 
 [03:26:44] Caller 25 (Jeff):  
-My questions are number one: Is your how's your work different from that of Arthur Horn? And number two: How did the humanoids living on Nibiru survive with so little sunlight due to their planet far from the sun?
+My questions are number one: Is your how's your work different from that of Arthur Horn? And number two: How did the humanoids living on Nibiru survive with so little sunlight due to their planet's orbit being so far from the sun?
 
-[03:27:01] Lloyd Pye:  
-That's the question that always comes up. As far as Dr. Horn, I my work differs from him in that I don't believe in really the lizard people. That he is, you know, he doesn't necessarily believe in the Anunnaki as described by the Sumerians. I don't really believe in the lizard people that he talks about. I think that's you know just beyond what I'm able to accept. Now the as far as the, excuse me, the second part of your question again was
+[03:26:59] Lloyd Pye:  
+Right. That's the question that always comes up. As far as Dr. Horn, I my work differs from him in that I don't believe in really the lizard people. That he is, you know, he doesn't necessarily believe in the Anunnaki as described by the Sumerians. I don't really believe in the lizard people that he talks about. I think that's you know just beyond what I'm able to accept. Now the as far as the, excuse me, the second part of your question again was
 
 [03:27:29] Caller 25 (Jeff):  
 The planet being so far out.

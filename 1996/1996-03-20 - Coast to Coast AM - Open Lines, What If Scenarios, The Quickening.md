@@ -2152,7 +2152,7 @@ Because that could lead to your location.
 Okay, I'm just sitting here waiting for Oscar XIII to come around. It's down on the
 
 [02:23:53] Art Bell:  
-Oscar 13 is a ham satellite.
+Oscar 13 is a ham satellite, everybody.
 
 [02:23:55] Caller 30 (Tom):  
 Yeah, it's down there on the east west side of Australia right now, coming around up towards the United States,
@@ -3328,7 +3328,19 @@ Because a lot of telephone today is microwave.
 Okay. Now, do you find it along with HAARP being powered up on Friday, the shuttle going up? Is there any possibility that there is going to be an event in the near future that they would need to disrupt communications?
 
 [03:03:29] Art Bell:  
-Well, that. I mean, how would I know? I mean, if you're going to disrupt communications. Well, there is this showdown with China coming
+Well, that-
+
+[03:03:31] Caller 43 (Carl):  
+I mean-
+
+[03:03:32] Art Bell:  
+I mean, how would I know?
+
+[03:03:33] Caller 43 (Carl):  
+I mean, if you're going to disrupt communications-
+
+[03:03:36] Art Bell:  
+Well, there is this showdown with China coming
 
 [03:03:39] Caller 43 (Carl):  
 Right

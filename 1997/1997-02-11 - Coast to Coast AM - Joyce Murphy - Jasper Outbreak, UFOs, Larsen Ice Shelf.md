@@ -188,10 +188,10 @@ I think the rash actually, you know, came, you know, a few hours later.
 A few hours later.
 
 [00:11:36] Joyce Murphy:  
-Yeah, and then the scaly skin. And I asked, first thing I thought about, well, right,
+Yeah, and then the scaly skin. And I asked, first thing I thought about, well, radia-
 
 [00:11:41] Art Bell:  
-A burn,
+A burn.
 
 [00:11:41] Joyce Murphy:  
 Hair loss, you know, but I haven't heard of hair loss.
@@ -979,10 +979,16 @@ Okay, I understand that. But that- those anti-government people generally don't 
 No, but it can result in many rumors being spread.
 
 [00:55:44] Art Bell:  
-I got you. In other words, with regard to the military,
+I've got you. In other words, with regard to the military,
 
 [00:55:48] Caller 5 (Alan):  
-Right, that kind of thing. Right, people saying, "Well, it was the government that did this."
+Right.
+
+[00:55:48] Art Bell:  
+That kind of thing.
+
+[00:55:49] Caller 5 (Alan):  
+Right, people saying, "Well, it was the government that did this."
 
 [00:55:52] Art Bell:  
 Uh huh.
@@ -1564,16 +1570,16 @@ Correct.
 So maybe the doctors or professionals that are around there look around and check them out because they're going to be looking at these kids.
 
 [01:20:36] Art Bell:  
-Well, that's true. I mean, we're off into utter speculation here, and we should.
+Well, that's true. I mean, we're off into utter speculation here, and we should be clear about that.
 
 [01:20:40] Caller 11 (Charlie):  
-Right, I know it's speculation, but.
+Right, I know it's speculation, but-
 
 [01:20:43] Art Bell:  
-No,
+No, you're correct. I mean-
 
 [01:20:44] Caller 11 (Charlie):  
-You're correct. I mean, you know, if there is if that is going on, maybe you will be wanting to look at where the guinea pigs are going to be, and then that's where the experimenters are going to be too.
+If there is an exper- you know, if there is- if that is going on, maybe you will be wanting to look at where the guinea pigs are going to be, and then that's where the experimenters are going to be too.
 
 [01:20:55] Art Bell:  
 I sure would like to talk to a doctor in Jasper.
@@ -2924,7 +2930,13 @@ Oh no, no, no! Of what UFOs?
 Of a object.
 
 [02:22:53] Art Bell:  
-Oh, you mean the Saturn, the SLO Saturn-like object? The photograph from Professor Brown and Prudence Calabrese.
+Oh, you mean the-
+
+[02:22:54] Caller 31 (Jim):  
+In space.
+
+[02:22:54] Art Bell:  
+Saturn- the SLO, Saturn-like object? The photograph from Professor Brown and Prudence Calabrese.
 
 [02:23:02] Caller 31 (Jim):  
 Correct.
@@ -3155,10 +3167,10 @@ Maybe.
 Okay. I'll go ahead and try that. I'll give that a shot. Next thing I would like to throw up.
 
 [02:31:25] Art Bell:  
-Well, not here on the air. I mean, do it after.
+Well, not here on the air. I mean, do it after the call.
 
 [02:31:29] Caller 34:  
-Thanks for the wit. I could use the late night news. Actually, I believe it's okay to go ahead and say this on the air. What I believe to be the truth is the whole O.J. situation currently is a diversion from-
+Thanks for the wit. I could use the late night humor. Actually, I believe it's okay to go ahead and say this on the air. What I believe to be the truth is the whole O.J. situation currently is a diversion from-
 
 [02:31:51] Art Bell:  
 Well, it's not working on my program because you're the only one who's even mentioned the word.
@@ -3473,13 +3485,13 @@ Hey, last time I was on your show was about three years ago when I won the debat
 Well, you know, only if we could only ask Carl Sagan now, he would have those answers.
 
 [02:49:31] Caller 38 (Robert):  
-Well, I think I have an answer for him. I've been thinking if when you look at the drawings of aliens and what people think they look like, they pretty much look like us. They have flat heads.
+Well, I think I have an answer for him. I've been thinking if when you look at the drawings of aliens and what people think they look like, they pretty much look like us. They have heads and two-
 
 [02:49:41] Art Bell:  
-Well, the eyes are a little different. Well, they have two, but they're
+Well, the eyes are a little different. The head is a little-
 
-[02:49:45] Caller 38 (Robert):  
-But they're bipedal, you know, bipedal, you know.
+[02:49:43] Caller 38 (Robert):  
+Well, they have two, but they're bipedal, you know, bipedal, you know.
 
 [02:49:47] Art Bell:  
 Yes, yes, yes.
@@ -4438,7 +4450,7 @@ Hey, how are you doing today?
 I'm doing.
 
 [03:23:57] Caller 52 (Paul):  
-I just wanted to ask you a question about the quickening.
+Yeah, I just wanted to ask you a question about the quickening.
 
 [03:23:59] Art Bell:  
 All right.

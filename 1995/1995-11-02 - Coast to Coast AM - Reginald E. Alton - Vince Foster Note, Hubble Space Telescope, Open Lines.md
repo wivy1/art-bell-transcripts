@@ -1402,7 +1402,19 @@ Yes, some measurement, yes, some measurement. I wouldn't say mind-boggling DNA s
 The... implications
 
 [01:29:53] Reginald E. Alton:  
-That is in this case, even though it looked as though every attempt had been made to make things difficult for an examiner, It's very difficult to do this broadcasting with visual, talking about visual matters. Yes, very difficult to do this with the voice.
+That is in this case, even though it looked as though every attempt had been made to make things difficult for an examiner.
+
+[01:30:04] Art Bell:  
+Mm-hmm.
+
+[01:30:06] Reginald E. Alton:  
+It's very difficult to do this broadcasting with visual, talking about visual matters.
+
+[01:30:14] Art Bell:  
+Yes.
+
+[01:30:14] Reginald E. Alton:  
+Very difficult to do this with the voice.
 
 [01:30:17] Art Bell:  
 Yes, well, of course, radio is the theater of the mind. But if you can give it to us in layman's terms, what was what jumped out at you? You said it was very obviously a forgery. So something or some things obviously jumped out at you and said it's a forgery.

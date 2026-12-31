@@ -76,7 +76,13 @@ But
 At the New Year?
 
 [00:27:56] Caller 1 (Broadway Bob):  
-Yes. I hope it proves me wrong. But yeah, it's not. I have, and I close my eyes, and I can picture it in my head. I can picture it. Picture it happening.
+Yes. I hope it proves me wrong, but-
+
+[00:27:59] Art Bell:  
+Yeah, it's not-
+
+[00:28:00] Caller 1 (Broadway Bob):  
+I have, and I close my eyes, and I can picture it in my head. I can picture it. Picture it happening.
 
 [00:28:06] Art Bell:  
 Well, just for the comfort or discomfort of those listening out there, what's your record like with regard to prophetic dreams? Have they come true in the past, and if so, on what sort of regular basis?
@@ -157,7 +163,7 @@ So if the nuclear weapons began to fly over there, bearing in mind we have troop
 Correct.
 
 [00:30:55] Art Bell:  
-You would want to see us withdraw and say, "Use them up, guys." Not about it.
+You would want to see us withdraw and say, "Use them up, guys." That about it?
 
 [00:31:02] Caller 2:  
 I would love to see us just sit back in the easy chair and go into isolation and just let the world do what they're going to do out there. The world will survive without us, and we'll survive without them, and let them do what they want.
@@ -1300,16 +1306,22 @@ Hello.
 Yes, turn your radio off, please.
 
 [01:22:31] Caller 19:  
-Okay.
+Okay. Sorry.
 
-[01:22:31] Art Bell:  
-Sorry. Sorry. Everybody does it. Where are you?
+[01:22:34] Art Bell:  
+Sorry. Everybody does it. Where are you?
 
 [01:22:37] Caller 19:  
 I'm in Oklahoma City.
 
 [01:22:38] Art Bell:  
-Oklahoma City. All right. Do you have a prediction?
+Oklahoma City. All right.
+
+[01:22:40] Caller 19:  
+Yeah.
+
+[01:22:40] Art Bell:  
+Do you have a prediction?
 
 [01:22:41] Caller 19:  
 Yes, I do. A fairly simple prediction. The whole doomsday, whatever everybody thinks that we're going to see something drastic and nasty. I don't believe that. A good friend of mine explained it to me very well one time. He said that when you cook a frog, you don't throw him immediately into steaming hot water. You turn the fire up.
@@ -1690,7 +1702,13 @@ There was a nuclear exchange.
 Oh, really?
 
 [01:42:18] Caller 23 (Sarah Jane Lee):  
-Yes, and the Pakistan hit India. Says, "Oops, mistake." Baby says, "No," and sent back.
+Yes, and the Pakistan hit India. Says, "Oops, mistake."
+
+[01:42:24] Art Bell:  
+Oops.
+
+[01:42:24] Caller 23 (Sarah Jane Lee):  
+Baby says, "No," and sent back.
 
 [01:42:27] Art Bell:  
 I think with nuclear weapons, "Oops" is not responded too well.
@@ -1732,7 +1750,13 @@ This is Victor.
 Yes, sir.
 
 [01:43:50] Caller 24 (Victor):  
-And I had a question for you before I make a prediction here. Okay. Over the years, how many of your, how many of the listeners' predictions have actually come to pass?
+And I had a question for you before I make a prediction here.
+
+[01:43:55] Art Bell:  
+Okay.
+
+[01:43:56] Caller 24 (Victor):  
+Over the years, how many of your, how many of the listeners' predictions have actually come to pass?
 
 [01:44:04] Art Bell:  
 Well, I haven't. You know what? I haven't totaled them up. Well, each year. You know, all the years I haven't totaled. But the audience in the beginning years did very poorly if I'm recalling correctly. I can't give you exact numbers because I've never added it all up. But this year so far, they're doing remarkably well. Now, a person might suggest that this audience, as a whole, is becoming somewhat more psychic.
@@ -3094,7 +3118,7 @@ All right. Thank you.
 Thanks.
 
 [02:46:40] Art Bell:  
-Take care. Oh, now there was a call. That man claims to have knowledge that we have already attained. Have made computers that have self-awareness right now. And that all they're asking are the same questions we ask. How did we come to be here? Why are we here? What is our purpose? Huh? That has the ring of truth to it, doesn't it? Really does. It has the ring of truth to it. West of the Rockies, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air.
+Take care. Oh, now there was a call. That man claims to have knowledge that we have already attained. Have made computers that have self-awareness right now. And that all they're asking are the same questions we ask. How did we come to be here? Why are we here? What is our purpose? Huh? That has the ring of truth to it, doesn't it? Really does. It has the ring of truth to it. West of the Rockies, you're on the air. Good morning. Hello. Going once, going twice, gone. First-time caller line, you're on the air. Hi.
 
 [02:47:32] Caller 43 (Judy):  
 Hi. Let me. Hello.

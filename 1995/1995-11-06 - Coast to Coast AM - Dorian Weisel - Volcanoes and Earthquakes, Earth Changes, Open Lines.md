@@ -157,13 +157,19 @@ Why are the polls saying that he would beat Clinton and Dole would not?
 Wishful thinking.
 
 [00:14:26] Art Bell:  
-Okay. Why is there so much? Wait, wait a minute.
+Okay. Why is there so much-
 
-[00:14:28] Caller 2:  
-No, no, it's fine.
+[00:14:27] Caller 2:  
+I'm not trying to be glib.
 
-[00:14:29] Art Bell:  
-You're right, and you really are right. Why is there so much wishful thinking?
+[00:14:28] Art Bell:  
+Wait, wait a minute. No, no, it's fine. You're right.
+
+[00:14:30] Caller 2:  
+Mm-hmm.
+
+[00:14:30] Art Bell:  
+And you really are right. Why is there so much wishful thinking?
 
 [00:14:36] Caller 2:  
 Because everyone's dissatisfied with Clinton and scared of what Dole would do if he got in there.
@@ -1333,7 +1339,13 @@ You heard about that?
 No, I haven't, but that makes sense.
 
 [01:39:43] Art Bell:  
-A tropical fish. have been going north for some reason into cooler waters where they would not normally go,
+Tropical fish.
+
+[01:39:45] Dorian Weisel:  
+Mm-hmm.
+
+[01:39:45] Art Bell:  
+Mm-hmm. Fish that have been going north for some reason into cooler waters where they would not normally go,
 
 [01:39:52] Dorian Weisel:  
 Or maybe we might think of it in terms of the warmer waters going there. What's happening in the Atlantic? Is we we all know about the currents circling the Atlantic and the sailors using them repetitively once they figured that out. Well, there is something going on in the Middle Atlantic, east of Florida, southeast of Florida. Something is spinning off all these weather systems. There is some change in the environment. I actually would take a really put my head on the block and suggest that all of the effluence being emitted by the exhaust systems of the space shuttle flights might have actually some direct effect there. We're emitting an awful lot of pollutants into our upper atmosphere at a horrendous rate, and so that would lead to they they say a very large amount of ozone depletion in the area. Thus, a whole lot more of the ultraviolet radiation getting through and warming the ocean, which is the source of the heat we're talking about in that instance. But also, Gordon said mentioned something about Mount Pelée in the Caribbean erupting or thereabouts, and we have a volcano that has never before been known to erupt, which is the island adjacent to Martinique.
@@ -1358,6 +1370,9 @@ Hi.
 
 [01:42:30] Art Bell:  
 Hi. Where are you?
+
+[01:42:31] Dorian Weisel:  
+Hello.
 
 [01:42:32] Caller 9:  
 I'm in Kansas City, Missouri.
@@ -1666,13 +1681,19 @@ Yeah, but I believe that all systems one system, so it acts in some sense. But I
 Well, so do you?
 
 [02:03:29] Dorian Weisel:  
-I mean, where is this thing? You came to dance with a volatile volcano, and the mountain came and did its dance with you. I personally believe that those people were blessed by being able to have a personal interaction with nature that most of us don't get a chance. Most of us are raised in city environments where we're taught to be observers.
+I mean, where is this thing? You came to dance with a volatile volcano, and the mountain came and did its dance with you. I personally believe that those people were blessed by being able to have a personal interaction with nature that most of us don't get a chance. Most of us are raised in-
+
+[02:03:50] Art Bell:  
+Yes.
+
+[02:03:50] Dorian Weisel:  
+City environments where we're taught to be observers of nature.
 
 [02:03:52] Art Bell:  
-Yes, but Dorian, a little while ago you said it's insanity that the people in Mexico City are where they are.
+Yes, but Dorian, a little while ago you said it's insanity that the people in Mexico City are where they are, that it is a-
 
 [02:03:58] Dorian Weisel:  
-That it is a it is is their choice. And so, if we tell everyone in Southern California every which way that we can that that place is a rock and roll geologic haven, and that they say, "Why God?" But they just turn around, go back to life. It's that to me is what I refer to as the insanity. A guy who says, "But I mean, I live here, and if it takes my home, if it takes my life, if it takes my invested energy, and I accept that dance." Then let him do whatever he wants.
+It is their choice. And so, if we tell everyone in Southern California every which way that we can that that place is a rock and roll geologic haven, and that they say, "Why God?" But they just turn around, go back to life. It's that to me is what I refer to as the insanity. A guy who says, "But I mean, I live here, and if it takes my home, if it takes my life, if it takes my invested energy, and I accept that dance." Then let him do whatever he wants.
 
 [02:04:33] Art Bell:  
 And that would be you.
@@ -1789,10 +1810,10 @@ My general response is I appreciate the quality of my life as opposed to the qua
 All right. And then this. "Hi, Art. Great show as always. I live in Medford, Oregon. Listen on the mighty KOPE, of course. Short while ago, your guest mentioned something about magma being on the move in the Southern Oregon area, and that was rather unusual. A year or two ago, we had a couple of pretty good-sized earthquakes, which were centered in the Klamath Falls area, about 60 miles east of here. Needless to say, since we're not exactly a hot spot of earthquake activity, it really shook people up. No pun intended. Would you please ask your guest to go into a little more detail about the goings on in our neck of the woods?"
 
 [02:09:24] Dorian Weisel:  
-All I can say is, in preparation and talking to friends today, before this, it was mentioned that there continues to be in that aftershock sequence from those earthquakes evidence that could be interpreted as magmatic movement as opposed to rigid rock moving, in other words, there's unusual seismicity associated with the aftershock sequence that is baffling to scientists. And one of the theories that they're applying to to study that is that it's actually magma moving where there is there. There's no reason why you know there's no precedent showing magma. See,
+All I can say is, in preparation and talking to friends today, before this, it was mentioned that there continues to be in that aftershock sequence from those earthquakes evidence that could be interpreted as magmatic movement as opposed to rigid rock moving, in other words, there's unusual seismicity associated with the aftershock sequence that is baffling to scientists. And one of the theories that they're applying to to study that is that it's actually magma moving where there is there. There's no reason why you know there's no precedent showing magma in the area.
 
 [02:10:05] Art Bell:  
-Now that bothers me because my network is in Medford, Oregon.
+See, now that bothers me because my network is in Medford, Oregon.
 
 [02:10:09] Dorian Weisel:  
 Yeah, I know.
@@ -2525,7 +2546,13 @@ The Hawaiian Volcano Observatory is unique in that it was started privately in 1
 Is there in your view any way to prevent the coming Earth changes?
 
 [02:47:48] Dorian Weisel:  
-Hell no, no no. I mean, I think Gordon said it really crystal clear. He said he didn't laugh. Golden light forming where people practice healthy community, practice your heart, and you can move mountains with that,
+Hell no, no no. I mean, I think Gordon said it really crystal clear. He said-
+
+[02:47:56] Art Bell:  
+He didn't laugh as-
+
+[02:47:56] Dorian Weisel:  
+Golden light forming where people practice healthy community, practice your heart, and you can move mountains with that,
 
 [02:48:07] Art Bell:  
 Or volcanoes.

@@ -2624,7 +2624,7 @@ Guardians,
 Guardians, building because they have preserved a stash of information from before the catastrophe, and they then try to feed back at some level information at what they think is the appropriate time to help this process of re-civilizing a bunch of savages gone wild in the wake of an awful catastrophe that we can only imagine, and then you have to get to where would this group have started from?
 
 [02:49:38] Art Bell:  
-The trouble with this whole model, to use your words, your word, is that if this incredible information existed, instead of guarding it through generations and guiding it, you would present it as the Holy Grail. Here it is. You want to avoid catastrophe on a world scale? We can do it. Here's the information. Why keep it secret? Why have a secret little handshake and a cabal to guard this for generations and try and gently move us towards some sort of resolution? Why not just?
+The trouble with this whole model, to use your words, your word, is that if this incredible information existed, instead of guarding it through generations and guiding it, you would present it as the Holy Grail. Here it is. You want to avoid catastrophe on a world scale? We can do it. Here's the information. Why keep it secret? Why have a secret little handshake and a cabal to guard this for generations and try and gently move us towards some sort of resolution? Why not just tell us?
 
 [02:50:14] Richard C. Hoagland:  
 Well, because as with all of the things human, what starts out with the noblest of principles decays in and of itself, and it becomes only empty ritual. All right. The folks who practice it have forgotten themselves what it was supposed to be for.

@@ -500,7 +500,19 @@ Once again, here I am. My guest is the exorcist. He is Father Malachi Martin. Fo
 Hello there, Art. How are you? I can hear your voice forever. It flows on like mellifluous honey.
 
 [00:44:54] Art Bell:  
-As does yours. Father, yes. Can you? Would you describe for us what you consider to be the most difficult exorcism you have ever ever done? Can you describe it, or is that one you can't talk about?
+As does yours.
+
+[00:44:56] Malachi Martin:  
+Mm.
+
+[00:44:56] Art Bell:  
+Father?
+
+[00:44:58] Malachi Martin:  
+Yes.
+
+[00:44:58] Art Bell:  
+Can you? Would you describe for us what you consider to be the most difficult exorcism you have ever ever done? Can you describe it, or is that one you can't talk about?
 
 [00:45:11] Malachi Martin:  
 No, I can give you the bare bones, and the bare bones are quite interesting as bones. This was an exorcism in the northeast corner of America. To leave the location actually anonymous for the moment, because actually in all this matter, whenever we talk about it to people outside the circle of exorcists and outside the actual exorcism itself, we are bound by laws of privacy that are very strict. You'd be surprised at how sensitive people are; they don't want the people in the office to know they've been exorcised. Sometimes they don't want their wife to know, their husband to know, or their family to know.
@@ -1016,10 +1028,10 @@ Is not in trouble right now for the following reason: They did not yield to the 
 Okay, get a little bit away from your phone, Father.
 
 [01:27:52] Malachi Martin:  
-Sorry, sorry, sorry, sorry,
+Sorry, sorry, sorry, sorry, sorry.
 
 [01:27:53] Art Bell:  
-Sorry. That's all right.
+That's all right.
 
 [01:27:54] Malachi Martin:  
 Just be intense, because this is a human soul talking to me now.
@@ -2117,16 +2129,19 @@ The church organization, yes. I always make that distinction out because there's
 West of the Rockies, you're on the air with Father Malachi Martin. Hello.
 
 [02:43:37] Caller 7 (Jack):  
-Hi, this is Jack in Seattle.
-
-[02:43:39] Caller 7 (Jack):  
-It's good to talk to you, Father Martin.
+Hi, this is Jack in Seattle. It's good to talk to you, Father Martin.
 
 [02:43:41] Malachi Martin:  
 Thank you.
 
 [02:43:42] Caller 7 (Jack):  
-I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second
+I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old,
+
+[02:43:50] Malachi Martin:  
+Sir.
+
+[02:43:50] Caller 7 (Jack):  
+And there's been so much talk, even in my own faith, of this being the last days and the second
 
 [02:43:55] Malachi Martin:  
 Yes.
@@ -2408,10 +2423,13 @@ That's right.
 And I, if there can be a private consultation with you and Art, I wish that for he and Mrs. Bell, because he has so many battles to fight, sir.
 
 [02:54:38] Malachi Martin:  
-I know he has. I know he has.
+I know he has. I know he has. And he's on my short list of
 
-[02:54:39] Malachi Martin:  
-And he's on my short list of people to be prayed for, and he's number one at the present moment.
+[02:54:41] Caller 9 (Robert):  
+And-
+
+[02:54:41] Malachi Martin:  
+people to be prayed for, and he's number one at the present moment.
 
 [02:54:45] Caller 9 (Robert):  
 So many of us pray for his well-being, sir.
@@ -2699,10 +2717,7 @@ Then that would show that the Earth is not special. Even assuming that is true.
 I know if we knew that, but we don't know it scientifically.
 
 [03:03:17] Caller 10 (Bill):  
-Well, I'm saying let's assume just for my question that that is true.
-
-[03:03:20] Caller 10 (Bill):  
-Let's assume 10 years from now,
+Well, I'm saying let's assume just for my question that that is true. Let's assume 10 years from now,
 
 [03:03:21] Malachi Martin:  
 No, I cannot assume that because I will not assume a scientific question.
@@ -2795,7 +2810,7 @@ Like, how would they know it before? Like, would it be just all of a sudden they
 Oh no, these are good questions. I'm curious too.
 
 [03:05:16] Caller 11 (Gordon):  
-It could be Wayne Green if he's just somebody helping out. I'm kid- Sorry, Art. I was-
+Yeah, it could be Wayne Green if he's just somebody helping out. I'm kid- Sorry, Art. I was-
 
 [03:05:20] Art Bell:  
 Please.

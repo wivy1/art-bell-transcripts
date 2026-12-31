@@ -40,7 +40,19 @@ Yes, sir.
 If Kerry gets elected, there's going to be some kind of run or restriction or taxes or limitations.
 
 [00:19:34] Art Bell:  
-Well, that's no kind of prediction. You're elected Democrat, you're going to get taxes. Everybody knows that. And a prediction really can't be if. I mean, as a prophetic type person, you should know whether he's going to be elected or not.
+Well, that's no kind of a prediction.
+
+[00:19:34] Caller 1:  
+Some kind of movement on-
+
+[00:19:35] Art Bell:  
+You elect a Democrat, you're going to get taxes. Everybody knows that.
+
+[00:19:38] Caller 1:  
+Yeah.
+
+[00:19:38] Art Bell:  
+And a prediction really can't be if. I mean, as a prophetic type person, you should know whether he's going to be elected or not.
 
 [00:19:46] Caller 1:  
 Okay. Well, I'm calling it this way. There's going to be some kind of encroachment or impingement on the Second Amendment within six months.
@@ -58,7 +70,7 @@ Oh well, are you saying he's going to be elected?
 Well, maybe one of your mental orientations towards visualizing good things and it won't happen. But no, I'm not saying that. I'm just saying that I think there's a push on for more security and it's going to run in that direction.
 
 [00:20:21] Art Bell:  
-You've got to think those are if they really tried to take guns away from Americans.
+You've got to think, though, sir, if they really tried to take guns away from Americans.
 
 [00:20:27] Caller 1:  
 I don't think it'll be that way. I think it'll be an increment, maybe taxes on ammo, harder to get. It's just a slow incremental movement in that direction.
@@ -157,10 +169,16 @@ Trying to shoot it down, you mean?
 Trying to shoot it down, and it misses it because they go towards the heat of the wake of the firing of it.
 
 [00:26:10] Art Bell:  
-And then, where is this? And
+Mm.
+
+[00:26:11] Caller 2:  
+And then-
+
+[00:26:11] Art Bell:  
+And where is this nuke-
 
 [00:26:12] Caller 2:  
-Then there's another missile that almost hits it, but misses it.
+And then there's another missile that almost hits it, but misses it.
 
 [00:26:16] Art Bell:  
 Where is the nuke going to explode?
@@ -247,10 +265,10 @@ Well, anyway, so you think martial law is coming, and but you don't know what is
 No, I don't. I don't even believe that whoever is president has anything to do with it.
 
 [00:29:39] Art Bell:  
-Are you seeing this in months, weeks, within two thousand
+Are you seeing this in months, weeks, within-
 
-[00:29:43] Caller 3:  
-Five?
+[00:29:42] Caller 3:  
+In 2005.
 
 [00:29:43] Art Bell:  
 Oh, 2005. All right. Well, thank you very much. So there you have it. Martial law in 2005. People have been predicting that for a long time that it would occur here for some reason or another. I could envision something like that. Of course, with another large act of terrorism, I would imagine during 9/11 we came mighty close to martial law, mighty close, and to probably mighty close to a lot of things. And there was, according to the 9/11 Commission, my God, our upper echelons of government certainly were confused for a period of time when this occurred. Understandably, I suppose, but on the other hand, our government, unlike many of us, is supposed to be prepared for this sort of thing, this sort of crisis, and anticipate it and carry through what it's supposed to do relatively calmly. It didn't exactly occur that way, did it? West of the Rockies, you're on the air. Hi.
@@ -907,7 +925,13 @@ Well, that's really something, and a lot of people are going to have a lot of qu
 Yeah.
 
 [01:03:10] Art Bell:  
-And then terrorists begin to attack gas stations in the United States. Right. In fact, I'll tell you what. If that comes true, there are going to be FBI guys and CIA guys who are going to want to have a talk with an angel. You know. You know what I mean?
+And then terrorists begin to attack gas stations in the United States.
+
+[01:03:13] Caller 12:  
+Right.
+
+[01:03:13] Art Bell:  
+In fact, I'll tell you what. If that comes true, there are going to be FBI guys and CIA guys who are going to want to have a talk with an angel. You know. You know what I mean?
 
 [01:03:25] Caller 12:  
 Yeah, I understand that. But I imagine this is the right time for me to come forth with this information because I got through on the first try.
@@ -1003,7 +1027,13 @@ I think it's gonna. I think this year's going to be an especially bad year becau
 Yep.
 
 [01:09:36] Caller 13:  
-And I think they're going to be extremely healthy, and that's really going to peripherally the flu virus. So people might want to keep an eye out for that. The last thing I want to mention is, you know, I think there's this kind of, like Michael Moore in his movie, we're never going to reach a level green. You know, that is not going to happen. That's true. I work for the airline industry. I can't tell you which one, but I do work for an airline.
+And I think they're going to be extremely healthy, and that's really going to peripherally the flu virus. So-
+
+[01:09:42] Art Bell:  
+Great.
+
+[01:09:42] Caller 13:  
+People might want to keep an eye out for that. The last thing I want to mention is, you know, I think there's this kind of, like Michael Moore in his movie, we're never going to reach a level green. You know, that is not going to happen. That's true. I work for the airline industry. I can't tell you which one, but I do work for an airline.
 
 [01:10:05] Art Bell:  
 Yes.
@@ -2925,8 +2955,11 @@ On Mount Rushmore.
 [02:37:01] Caller 39:  
 On Mount Rushmore, and I thought it was a rather bizarre dream.
 
+[02:37:06] Art Bell:  
+Well.
+
 [02:37:07] Caller 39:  
-Well, not the usual sort of thing I have, so I'm assuming it's one of my very infrequent premonitions.
+Not the usual sort of thing I have, so I'm assuming it's one of my very infrequent premonitions.
 
 [02:37:11] Art Bell:  
 Yeah, heck of a court fight, I'll tell you that.
@@ -3193,7 +3226,13 @@ That's you.
 I my prediction is that by way of a coup, by this time next year, Saddam Hussein will be back in power in Iraq. He will be the focus of a great coalition between the Arab countries and someone out of Asia, which will be a threat to Israel's existence. And I'm not sure what will follow.
 
 [02:43:29] Art Bell:  
-You know, you're the second person to say that. You really are. Right. No, last night somebody else said something very much like this.
+You know, you're the second person to say that. You really are.
+
+[02:43:37] Caller 43:  
+Tonight?
+
+[02:43:37] Art Bell:  
+No, last night somebody else said something very much like this.
 
 [02:43:40] Caller 43:  
 I'm convinced of it. I think it's inevitable.

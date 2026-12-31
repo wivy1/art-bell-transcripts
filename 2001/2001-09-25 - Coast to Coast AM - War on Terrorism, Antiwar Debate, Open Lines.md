@@ -766,10 +766,10 @@ Yeah, I'm. I just think with our track record, even if that was we were just goi
 Yes.
 
 [00:40:51] Caller 7 (Chris):  
-We got a poor track record next, you know, like Panama, Vietnam, different police actions or invasions. We don't have a good track record of actually.
+We got a poor track record next, you know, like Panama, Vietnam, different police actions or invasions. We don't have a good track record of that whole collateral damage.
 
 [00:41:02] Art Bell:  
-This is in a way, you know, this is like a police action more than a war. In some ways, it's more like a police action. I mean, we're going after a criminal in a way.
+Actually, this is in a way, you know, this is like a police action more than a war. In some ways, it's more like a police action. I mean, we're going after a criminal in a way.
 
 [00:41:12] Caller 7 (Chris):  
 Uh-huh.
@@ -1324,7 +1324,7 @@ Hello, and you are for the war?
 I am not for any war. I understand entirely anti-war sentiments. I myself felt very grateful that when I graduated from high school in 1975, I was just on the cusp of the Vietnam draft, and Nixon put a halt to it before I had to go. And I've been forever grateful. However, events have taken such a turn. I'm also older and wiser now that if I were called, I would have to go.
 
 [00:59:37] Caller 11 (Tony):  
-Yes, sir. So, but you want this violence?
+Yes, sir. So, but you are all- you want this violence? You th-
 
 [00:59:44] Caller 10 (Brian):  
 I don't see where we have a choice. I kind of throw my hands up and say, you know, it's bigger than all of us. We didn't ask for this to happen.
@@ -2103,7 +2103,13 @@ No, no, no. You there's criminals in any nation. If you have one person in gover
 Hold on, hold on, one at a time.
 
 [01:28:56] Caller 17 (John):  
-Okay, so I just say like it's being brave and strong and true to protect the principles inside of America itself. Most Americans are beautiful people, you know, just like the people all over the world are beautiful. Most people don't want to die, you know, don't want to be murdered. Most people want to, you know, try to find a way to have a good time with their lives, you know. But it's you know if we don't address reality and protect freedom and justice for everyone, justice for all, you know, in all countries, and look at them as our brothers. If we don't address that honestly and face our fears, I mean, this continual cycle of mindless violence will continue, and who will die? You know, just like you say, you go and attack Afghanistan, a whole bunch of innocent people are going to die. Somebody's brother is going to go. Why? What did I do to America? You know, I didn't do nothing to America. And all of a sudden, you've blown up my house. You've spread toxic waste all around the countryside. I can't farm no more. You know, you got to look at those kind of issues. Like often, America will say, well, we're just going to hit some chemical factories and some drug factories, and you know, we're going to pollute the countryside. I mean, you do it in your own nation as well. All right.
+Okay, so I just say like it's being brave and strong and true to protect the principles inside of America itself. Most Americans are beautiful people, you know, just like the people all over the world are beautiful. Most people don't want to die, you know, don't want to be murdered. Most people want to, you know, try to find a way to have a good time with their lives, you know. But it's you know if we don't address reality and protect freedom and justice for everyone, justice for all, you know, in all countries, and look at them as our brothers. If we don't address that honestly and face our fears, I mean, this continual cycle of mindless violence will continue, and who will die? You know, just like you say, you go and attack Afghanistan, a whole bunch of innocent people are going to die. Somebody's brother is going to go. Why? What did I do to America? You know, I didn't do nothing to America. And all of a sudden, you've blown up my house. You've spread toxic waste all around the countryside. I can't farm no more. You know, you got to look at those kind of issues. Like often, America will say, well, we're just going to hit some chemical factories and some drug factories, and you know, we're going to pollute the countryside. I mean, you do it in your own nation as well.
+
+[01:29:53] Art Bell:  
+All right.
+
+[01:29:53] Caller 17 (John):  
+I mean-
 
 [01:29:53] Art Bell:  
 Let him answer.
@@ -2990,10 +2996,10 @@ Whatever it takes, it don't matter to you as long as we get these guys in the en
 Well, it's a question of protecting our soil, our sovereignty. If we relax and let them come in and have their way in this country, how long are people going to tolerate that? You realize if they hit us six or seven more times, you're going to have former Marines jumping on pleasure craft with their rifles headed for the Middle East. People will take this into their own hands if the government does nothing about it. People are not going to sit down.
 
 [02:02:59] Caller 24 (Tim):  
-I don't see anybody getting on their boats and going overseas.
+I don't see that happen- I don't see anybody getting on their boats and going overseas that are civilians.
 
 [02:03:01] Caller 25 (Brad):  
-Well, you wait. You wait until they hit us three or four more times.
+Well, you wait. You wait until they hit us three or four more times. You know, this-
 
 [02:03:06] Caller 24 (Tim):  
 Yeah, well, you know they haven't hit us since the bombing. I think they're waiting to see what we do, and they're expecting us to bomb us. And as soon as we do, or they're expecting us to bomb them, and as soon as we do, they're going to retaliate.
@@ -3683,10 +3689,10 @@ I'm going to have to see that myself.
 The town where Armageddon is going to be fought, and I mean this young man named Tim. He talks about peace.
 
 [02:32:14] Art Bell:  
-Well,
+Mm-hmm.
 
 [02:32:14] Caller 30 (Shirley):  
-I think he needs to go and see that movie because the Antichrist does not give us choice in peace, and it's expressed very well in this movie when the Antichrist talks to our president.
+Well, I think he needs to go and see that movie because the Antichrist does not give us choice in peace, and it's expressed very well in this movie when the Antichrist talks to our president.
 
 [02:32:30] Art Bell:  
 Well, no matter which side you listen to, my callers on the anti-war side, the pro-war side, or the pro, let's do something about it side, both sides admit that this could lead into something awful. It could lead into Armageddon. It could lead into World War III.

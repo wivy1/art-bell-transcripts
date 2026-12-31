@@ -1194,7 +1194,7 @@ The experience I had was incredible because it relates to my daily life. I went 
 So you're saying you went to another lifetime?
 
 [01:46:48] Caller 20 (Laura):  
-Mm-hmm. And I don't have children in this lifetime. And this feeling came over me that I in each of my lifetimes either I lost a child or I never had a child. I felt myself get under the cover, feeling this baby in my hands and it's limp, and it died in this war that was going on with the-
+Mm-hmm. And I don't have children in this lifetime. And this feeling came over me that I in each of my lifetimes either I lost a child or I never had a child. I felt myself get under the cover, feeling this baby in my hands and it's limp, and it died in this war that was going on with the Indi-
 
 [01:47:20] Art Bell:  
 Did you have any when this was all over? Was there any positive effect on you?
@@ -1326,7 +1326,7 @@ Well, it didn't seem like a hospital. First of all, there was a tower around it 
 Okay, we're almost out of time, and you're almost out of battery. So how did you get out of it?
 
 [01:57:39] Caller 23 (Kim):  
-Well, I - this guy, one of the acquaintances, came running up, and he said, "Take my hand, and you'll be able to see your car." And I said, "I can't see the car." And I took his hand and I took a step towards him, and then over his shoulder I could see the car. And I was in - I would step in this oval-shaped -
+Well, I - this guy, one of the acquaintances, came running up, and he said, "Take my hand, and you'll be able to see your car." And I said, "I can't see the car." And I took his hand and I took a step towards him, and then over his shoulder I could see the car. And I was in - I would step in this oval-shaped walkway.
 
 [01:57:58] Art Bell:  
 Okay, listen. Now we're absolutely out of time. I'm sorry. We've got to go. From Manila in the Philippines, this is Coast to Coast AM. Can you only experience reality if you're completely unimpaired, or are those in an altered state, whether it be imposed by hyperventilating, or taking some sort of drug, or I don't know, whatever it is you might do? Does that mean you're not in reality? If everybody goes up to `coasttocoastam.com` and looks at the photograph of my living room, the one I put up there, and do you think everybody would describe it in the same way? Do you think that picture would strike everybody the same way? I wonder. Why don't a few of you do that? Just go up there to the `coasttocoastam.com` website and describe what you see, and we'll see how many of you see the same thing. Lines are completely full, and I'll get right back to them. But a couple of fast blasts. James in Toronto says, "I think there is some kind of new strain of flu going around for sure. I had the worst flu of my life this year, and it too lasted over three months as well. I thought it would never go away, but finally it did just last week. Why are the flus lasting so long?" That, my friend, is a very, very good question. One to which I don't have an answer. But perhaps we can get some more feedback from the audience now.

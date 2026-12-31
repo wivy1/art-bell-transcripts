@@ -662,10 +662,10 @@ Well, I don't know if that's true or not. I think that we are going we're going 
 And a lot of money.
 
 [01:14:43] Whitley Strieber:  
-And and a lot of money. And think if 100 million households throughout the Western world, and in places now in like in China where they're organized enough to be able to do a thing like that, did it? That's an enorm. That alone. Well,
+And and a lot of money. And think if 100 million households throughout the Western world, and in places now in like in China where they're organized enough to be able to do a thing like that, did it? That's an enor- That alone change the climate.
 
 [01:15:00] Art Bell:  
-North America already. To be honest with you, Whitley, North America is not doing badly. We're doing a lot, lot better. But we are only North America, and from a world perspective, we're a pretty little piece of the whole picture. Frankly, if you look at, for example, I just came from the Philippines. It's a mess. The air is a mess beyond what you can even imagine. Try going to Bangkok, where you can't breathe the air. China, where the industrialization is beyond all belief. A lot of Asia and a lot of Eastern Europe, absolutely a mess. So North America is not going. We might help. We're already helping. We're not doing badly. We're doing a lot better, but frankly, Whitley, in the rest of the world, it's a mess.
+Well, North America already. To be honest with you, Whitley, North America is not doing badly. We're doing a lot, lot better. But we are only North America, and from a world perspective, we're a pretty little piece of the whole picture. Frankly, if you look at, for example, I just came from the Philippines. It's a mess. The air is a mess beyond what you can even imagine. Try going to Bangkok, where you can't breathe the air. China, where the industrialization is beyond all belief. A lot of Asia and a lot of Eastern Europe, absolutely a mess. So North America is not going. We might help. We're already helping. We're not doing badly. We're doing a lot better, but frankly, Whitley, in the rest of the world, it's a mess.
 
 [01:15:51] Whitley Strieber:  
 Well, you're right, Art, and it is a mess. And with, but at the same time, there are things that we can do. And I agree with you. I'll tell you in the next hour, we're going to get into some astonishing information about the distant, the relatively distant past, about what can happen on this planet and what it can be like, and in a larger scale of sort of where we are now and where we're going. That is absolutely amazing stuff that's recently been discovered. But We we we have to try to do what we can, obviously. And there is the other side of the coin, and that is that the United States remains the largest. We generate more CO2 than any other country in the world per capita, even than China. I mean, because they simply you know they're simply not rich as rich as we are. They don't right now,
@@ -1214,7 +1214,13 @@ Yeah, it can be very dramatic-a kind of flash. At the same time, it could have b
 All right, to Florida and Stan, you're on with Whitley Strieber.
 
 [02:24:59] Caller 13 (Stan):  
-Hey, welcome back. It's great to hear you again, Whitley. Good to talk with you. Are you familiar with the UFO incident in 1973 in the middle of the Atlantic?
+Hey, welcome back. It's great to hear you again, Whitley.
+
+[02:25:03] Whitley Strieber:  
+Hey.
+
+[02:25:03] Caller 13 (Stan):  
+Good to talk with you. Are you familiar with the UFO incident in 1973 in the middle of the Atlantic?
 
 [02:25:12] Whitley Strieber:  
 Enlighten me.

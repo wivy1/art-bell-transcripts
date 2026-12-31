@@ -371,7 +371,13 @@ Yeah, but it'd have to be awfully deep to reach the amygdala. I mean that that w
 Well, the guy was screwing it in. Didn't you see the video?
 
 [00:40:40] Caller 5 (Tim):  
-Oh yeah, he was going. It was a wild video. Don't get me wrong. Okay. The other thing I want to say though was there's no way that that could have been a fraud. And I was going over in my mind, "Can this be a fraud?"
+Oh yeah, no, no.
+
+[00:40:40] Art Bell:  
+My God, he was going...
+
+[00:40:43] Caller 5 (Tim):  
+I mean, it was a wild video. Don't get me wrong. Okay. The other thing I want to say though was there's no way that that could have been a fraud. And I was going over in my mind, "Can this be a fraud?"
 
 [00:40:53] Art Bell:  
 No, it was not a fraud.
@@ -1025,7 +1031,7 @@ Well, my mother's a walking contradiction. She was that good.
 She fooled him.
 
 [01:18:24] Kent Walker:  
-Yes, she was in. You know, it sounds almost like someone dear in awe again. But anyone who ever met her was in awe of her intelligence, her charisma. In order to fully understand it, you'd have to be subjected to it. And I think the book we did a pretty good job of illustrating that. But there's no way to truly comprehend it until you were subjected to it.
+Yes, she was in. You know, it sounds almost like someone you're in awe of again. But anyone who ever met her was in awe of her intelligence, her charisma. In order to fully understand it, you'd have to be subjected to it. And I think the book we did a pretty good job of illustrating that. But there's no way to truly comprehend it until you were subjected to it.
 
 [01:18:49] Art Bell:  
 Well, what about the dynamics between you and your brother? How did that go? Other than the one incident you told me about, there must have begun to be a very big difference between the two of you. I mean, I'm with your, I'm with mom, and you're not kind of deal.
@@ -2081,7 +2087,7 @@ I appreciate it. Thank you very much.
 Take care. Did you ever have any interaction with these maids? I mean, were you sort of were you at all aware of how they were being manipulated?
 
 [02:22:57] Kent Walker:  
-Well, when I was a kid, they were like big sisters. I mean, it is it's kind of interesting. We illustrated in *Son of a Grifter* also how that even escalated in Palm Springs. You know, when I was a young grade schooler, they'd go home for the weekends. Mom would even go find them boyfriends and stuff. I mean, they would have dinner with us. They're like big sisters. Once my stepfather came into the picture, my mother became more controlling, and it became that's when I started wearing uniforms and working the longer hours, it probably wasn't quite as severe as what it escalated to. Once I moved to Hawaii, I mean, I used to steal money out of my stepdad's pockets on several occasions and send it back to the mainland because they were so unhappy. Then once I went into the military, where most of the charges for the or all the charges for the involuntary servitude that took place, you know, they talked about being burned with irons and had hot water borne
+Well, when I was a kid, they were like big sisters. I mean, it is it's kind of interesting. We illustrated in *Son of a Grifter* also how that even escalated in Palm Springs. You know, when I was a young grade schooler, they'd go home for the weekends. Mom would even go find them boyfriends and stuff. I mean, they would have dinner with us. They're like big sisters. Once my stepfather came into the picture, my mother became more controlling, and it became that's when I started wearing uniforms and working the longer hours, it probably wasn't quite as severe as what it escalated to. Once I moved to Hawaii, I mean, I used to steal money out of my stepdad's pockets on several occasions and send them back to the mainland because they were so unhappy. Then once I went into the military, where most of the charges for the or all the charges for the involuntary servitude that took place, you know, they talked about being burned with irons and had hot water borne
 
 [02:23:50] Art Bell:  
 Torture.

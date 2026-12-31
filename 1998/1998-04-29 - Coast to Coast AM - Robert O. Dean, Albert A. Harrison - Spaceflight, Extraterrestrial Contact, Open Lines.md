@@ -1882,7 +1882,7 @@ Could be. Could be. I don't know.
 [02:47:15] Art Bell:  
 And what they were actually-
 
-[02:47:18] Caller 19 (Kevin):  
+[02:47:15] Caller 19 (Kevin):  
 Listening to your show, I’ve gotten very suspicious of it.
 
 [02:47:19] Art Bell:  
@@ -2285,7 +2285,13 @@ Beautiful, yes. As a matter of fact, I was in the Kremlin. I had lunch in the Kr
 Did you go into the armory?
 
 [03:10:53] Art Bell:  
-I went into the armory. Yes, I almost got—as a matter of fact, as a matter of fact, I really got in trouble in the armory. This great big Russian woman with a you know guard’s uniform on. huh. You know me. You weren't supposed to film in there, right?
+I went into the armory. Yes, I almost got—as a matter of fact, as a matter of fact, I really got in trouble in the armory. This great big Russian woman with a you know guard’s uniform on.
+
+[03:11:06] Caller 25 (Kevin):  
+Uh-huh.
+
+[03:11:07] Art Bell:  
+You know me. You weren't supposed to film in there, right?
 
 [03:11:09] Caller 25 (Kevin):  
 Right.

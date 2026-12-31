@@ -1668,8 +1668,8 @@ Yeah, I know. And if somebody was to make an incitement to kill Christians, then
 [01:33:44] Art Bell:  
 One would think so. Yes.
 
-[01:33:46] Caller 16:  
-And but then my other comment was earlier today you talked about
+[01:33:45] Caller 16:  
+It's just- And, but then my other comment was earlier today you talked about
 
 [01:33:50] Art Bell:  
 If you have another comment, hold on to it. We've got a break.

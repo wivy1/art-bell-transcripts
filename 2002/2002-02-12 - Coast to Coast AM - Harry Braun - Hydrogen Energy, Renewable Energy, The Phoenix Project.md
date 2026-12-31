@@ -162,7 +162,7 @@ They looked at me and they were like, "But you didn't have a pulse," and I was l
 That's quite a story, sir. It's quite a story. I really appreciate it. Thank you very much. There was a cartoon somebody sent me recently. I can't recall just what it was, but it was kind of cute. It showed an operating room, you know, and the doctors and the assistants and the nurses and all the rest of it, and a patient, of course, on the operating table, and up above the operating table, way up at the top, where you just could not see it, no matter where you were in the room, unless, of course, you were floating on the ceiling, was a sign that simply read, "If you can read this, you're dead. If you can read this, you're dead." I guess a little bit of humor there, and maybe a little bit of that'll be something. If you rose up and you went to the ceiling and you saw a sign saying, "If you can read this, you're dead," ah, West of the Rockies, you're on the air. Hello,
 
 [00:17:37] Caller 3 (Thomas):  
-All right, this is Thomas in Mesa, Arizona, 550 KFYI.
+Art, this is Thomas in Mesa, Arizona, 550 KFYI.
 
 [00:17:41] Art Bell:  
 Yes, sir.
@@ -171,7 +171,13 @@ Yes, sir.
 Well, I have another NDE experience for your files.
 
 [00:17:45] Art Bell:  
-Oh, you do. All right, yet another one. Go right ahead.
+Oh, you do.
+
+[00:17:46] Caller 3 (Thomas):  
+Yes, sir.
+
+[00:17:47] Art Bell:  
+All right, yet another one. Go right ahead.
 
 [00:17:49] Caller 3 (Thomas):  
 Well, anyway, my contribution is this: Friday, my mother requested 911 service to Desert Samaritan Hospital.
@@ -2298,13 +2304,22 @@ Oh, why is it a huge difference?
 It's a huge difference.
 
 [02:04:33] Art Bell:  
-In what way?
+In what way? In what way?
 
 [02:04:34] Caller 11:  
-A tooth is a tooth, but like you're messing with life and death. Tooth is alive.
+A tooth is a tooth, but like you're messing with life and death.
+
+[02:04:41] Harry Braun:  
+Tooth is alive?
 
 [02:04:43] Art Bell:  
-Well, should be.
+Well.
+
+[02:04:43] Harry Braun:  
+Should be.
+
+[02:04:44] Art Bell:  
+Well.
 
 [02:04:44] Caller 11:  
 Okay. Well, see, things are the way they are for a reason, and it's my understanding that if you mess with one thing in the body, that there has to be repercussions.

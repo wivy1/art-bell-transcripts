@@ -34,7 +34,7 @@ So I finally said, with the listening ears that I have because of five different
 Mm-hmm. I hear a lot of people talk about all kinds of different cures that they claim. Lindsey, ozone, I think is one good example of that. There are clinics down in Mexico treating people with ozone, that sort of thing. 60 Minutes recently did an exposé on it. I'm sure you got to see it. I hope you got to see it. Or it may have been 20/20. I can't recall. And they found that the cure rate actually was no better. So there's a lot of misinformation in this alternative medicine area. I guess there's some fact and there's some truth, and there are alternative ways of curing yourself. But how in the world do you separate the truth from the fraud?
 
 [00:04:34] Lindsey Williams:  
-Well, in my case, it was just a matter of investigation. I would go to the hospitals. I would talk with the doctors. I would interview their patients. I would look over their case histories. But there's one thing for sure: as Newsweek magazine said it on March the 28th, 1994, it says, "The End of Antibiotics." Science thought it had vanquished infectious diseases, but now the drugs- the bugs are fighting back.
+Well, in my case, it was just a matter of investigation. I would go to the hospitals. I would talk with the doctors. I would interview their patients. I would look over their case histories. But there's one thing for sure: as Newsweek magazine said it on March the 28th, 1994, it says, "The End of Antibiotics." Science thought it had banished infectious diseases, but now the drugs- the bugs are fighting back.
 
 [00:05:00] Art Bell:  
 Yes.
@@ -58,7 +58,13 @@ It said after the syndrome takes hold, it is not easy to control it. Supportive 
 All right, talk to us about the- what is the hantavirus?
 
 [00:06:54] Lindsey Williams:  
-Well, the hantavirus was better known as the Four Corners mystery illness. It was announced for the first time approximately six months ago in the area between northern Arizona, the Indian reservation in Utah, and New Mexico. There had never even been a culture grown of it. They thought they had an epidemic on their hands, which they did. They had no known drug whatsoever that would stop it. And the Center for Disease Control immediately went into action, tried to figure out what it was. It took them days to ever name it, called it finally the hantavirus. Now it has literally spread across America, and they're everything but saying there's nothing we can do about it unless you catch it within the first 24 hours.
+Well, the hantavirus was better known as the Four Corners mystery illness. It was announced for the first time approximately six months ago in the area between northern Arizona, the Indian reservation in Utah, and New Mexico. There had never even been a culture grown of it. They thought they had an epidemic on their hands, which they did. They had no known drug whatsoever that would stop it. And the Center for Disease Control immediately went into action, tried to figure out what it was. It took them days to ever name it, called it finally the hantavirus.
+
+[00:07:25] Art Bell:  
+Mm-hmm.
+
+[00:07:26] Lindsey Williams:  
+Now it has literally spread across America, and they're everything but saying there's nothing we can do about it unless you catch it within the first 24 hours.
 
 [00:07:34] Art Bell:  
 How is it transferred?
