@@ -1625,7 +1625,7 @@ I see.
 To make this thing,
 
 [01:35:52] Art Bell:  
-Bryce Stonehenge was 191 circles covering 10 acres, done in 10 to 15 minutes during the day.
+Bryce, Stonehenge was 191 circles covering 10 acres, done in 10 to 15 minutes during the day.
 
 [01:36:00] Bryce Zabel:  
 Now the 10 to 15-minute notice-where'd that come from?
