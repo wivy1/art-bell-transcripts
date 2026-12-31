@@ -1558,7 +1558,7 @@ Big time. And five years ago, I would have scoffed at it. How can something on s
 Right.
 
 [01:54:56] Jim Berkland:  
-And on the very day of the 6.2 Morgan Hill quake, there was an X13. And on the day of the 7.4 at Eureka in 1980, there was an X9. So when I saw the list of the actual biggest solar flares and compared them with the known earthquake times, there was a huge correlation. So I have to say, it doesn't matter if I understand the mechanism. If I see the timing correlation, I'm going to say it looks like there's a pattern. And I don't know what goes on when I turn on my television set. Just long as it get a picture and a sound, I'm happy. So, just as long as I see a correlation and I can make correlations into the future, make projections, and if I can be successful, then I accept that there's something going on.
+And on the very day of the 6.2 Morgan Hill quake, there was an X13. And on the day of the 7.4 at Eureka in 1980, there was an X9. So when I saw the list of the actual biggest solar flares and compared them with the known earthquake times, there was a huge correlation. So I have to say, it doesn't matter if I understand the mechanism. If I see the timing correlation, I'm going to say it looks like there's a pattern. And I don't know what goes on when I turn on my television set. Just as long as I get a picture and a sound, I'm happy. So, just as long as I see a correlation and I can make correlations into the future, make projections, and if I can be successful, then I accept that there's something going on.
 
 [01:55:47] Art Bell:  
 All right. I so if you don't mind, I'd kind of like to start into the phones and see what people would like to ask you.
