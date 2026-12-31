@@ -152,7 +152,13 @@ So, so here's the X file, if you will. If you're writing a drama, which I like t
 Sure.
 
 [00:17:12] Robert Kiviat:  
-Let's stick with the basics. A good story, usually a true one, is as good as any fiction, if not better. So here's the line. The line is: Can you imagine a UFO shot by NASA and recorded on videotape by many people here down on Earth that appears to show UFOs going behind this 90 mile away tether? That means these UFOs are like 3 miles wide. Right. The same thing or very similar was recorded over England in October. So why would that be? Now, if a camera is the same as NASA uses, then maybe we could say it's the same shape caused by the camera trying to make sense of light. But I don't see it. So right now, if you remove that, you're dealing with a great mystery, and we are now talking to the right people really to get NASA to go public about this and say, okay, well, why don't we consider discussing for the first time the chance that our own cameras have captured UFOs in space? They tend to always pooh-pooh the stuff as if it's debris, ice that was released by the exhaust of the shuttle, or anything.
+Let's stick with the basics. A good story, usually a true one, is as good as any fiction, if not better. So here's the line. The line is: Can you imagine a UFO shot by NASA and recorded on videotape by many people here down on Earth that appears to show UFOs going behind this 90 mile away tether? That means these UFOs are like 3 miles wide.
+
+[00:17:35] Art Bell:  
+Right.
+
+[00:17:35] Robert Kiviat:  
+The same thing or very similar was recorded over England in October. So why would that be? Now, if a camera is the same as NASA uses, then maybe we could say it's the same shape caused by the camera trying to make sense of light. But I don't see it. So right now, if you remove that, you're dealing with a great mystery, and we are now talking to the right people really to get NASA to go public about this and say, okay, well, why don't we consider discussing for the first time the chance that our own cameras have captured UFOs in space? They tend to always pooh-pooh the stuff as if it's debris, ice that was released by the exhaust of the shuttle, or anything.
 
 [00:18:16] Art Bell:  
 Anything, anything but, usually.
@@ -533,7 +539,19 @@ All right. What in fact it is, though, remote viewing, we'll spend about a minut
 In a nutshell, it's a way of turning the unconscious part of our individual minds in toward the collective unconscious, and again toward a specific pattern of information, something we call a target, a person, a place, a thing, or event, and locking on to that target, which happens to be very easy, but and describing the target in great detail in a very rigorous fashion. The rigor comes in because we have to hold our imagination at bay and keep our ego out of the way. Keep the ego from analyzing the data and hold on to the target for 45 minutes of time, and then describe in great detail specific person, place, thing, or event.
 
 [00:49:01] Art Bell:  
-And I have no question in my mind. I have an ego. I know I do. Well, I'm not done yet. So do you? I mean, I can listen to your voice and your assured presentation, and I know damn well you've got an ego. So I wonder how much of a problem it has been for you to learn to squish it for what you do.
+And I have no question in my mind. I have an ego. I know I do.
+
+[00:49:05] Ed Dames:  
+Well, if I-
+
+[00:49:05] Art Bell:  
+And, wait a minute, I'm not done yet.
+
+[00:49:07] Ed Dames:  
+Mm-hmm.
+
+[00:49:08] Art Bell:  
+So do you. I mean, I can listen to your voice and your assured presentation, and I know damn well you've got an ego. So I wonder how much of a problem it has been for you to learn to squish it for what you do.
 
 [00:49:22] Ed Dames:  
 It's actually not a problem. One has to become very aware of the ego. You're right. I have an ego, and but when I put my pen on paper to remote view, it goes out the door for 45 minutes. Now I can strap it back on at the end of the session. But if it enters in any way, shape, or form during a remote viewing session, I will crash and burn. And I need to know that. I also need to know the limitations of my own mind. That mind isn't what life is all about.
@@ -698,7 +716,25 @@ Actually, the bottom line is this: for people who are usually our ideal students
 Why over 30? I mean, it takes that long to get straight, or what?
 
 [00:57:29] Ed Dames:  
-Yeah, actually, it does. Actually, generally speaking, it does. The life experiences are necessary because once we turn your mind onto a target and ask you to describe something at a distance, that perception can be taught to a child. A child can be taught very easily to do the same thing that an adult can do, but when you come back with this perception that does not have a label on it, no word idea, yes, you need your memory needs to come up with a label, a word to describe what you're getting or the ability to sketch at least what you're perceiving. Sure, a child doesn't have that lexicon. The thesaurus is missing. They haven't had enough life experiences directly or indirectly to be able to say this is whatever. You see what I mean?
+Yeah, actually, it does. Actually, generally speaking, it does. The life experiences are necessary because once we turn your mind onto a target and ask you to describe something at a distance, that perception can be taught to a child. A child can be taught very easily to do the same thing that an adult can do.
+
+[00:57:47] Art Bell:  
+Hmm.
+
+[00:57:48] Ed Dames:  
+But when you come back with this perception that does not have a label on it,
+
+[00:57:51] Art Bell:  
+Yes.
+
+[00:57:52] Ed Dames:  
+No word idea,
+
+[00:57:53] Art Bell:  
+Yes.
+
+[00:57:53] Ed Dames:  
+You need- your memory needs to come up with a label, a word to describe what you're getting or the ability to sketch at least what you're perceiving. Sure, a child doesn't have that lexicon. The thesaurus is missing. They haven't had enough life experiences directly or indirectly to be able to say this is whatever. You see what I mean?
 
 [00:58:14] Art Bell:  
 Yes.
@@ -823,10 +859,10 @@ One, perhaps two. We've locked onto one and perhaps two. What we'll do now is ex
 There are, Ed, some people who think that this could be what they've been looking for so long, Atlantis. It is in fact on the edge of the area described as where Atlantis might be. I'm sure you're aware of that.
 
 [01:12:23] Ed Dames:  
-I'm aware of what people say, but it would be very difficult for us as remote viewers to take the idea of Atlantis and gain chain of custody. For instance, what is Atlantis in the minds of people? Is it simply an idea, a myth? Is it a combination of some city that was real in addition to myth? So we are much more comfortable looking at a physical area and then describing it. That's what the military team was commissioned to do 20 years ago: was to get inside of secret buildings and describe what kind of weapon systems are there. So we're very comfortable with this kind of work, remote viewing. It doesn't matter whether it's 2,200 feet under the ocean or 2.2 parsecs, you know, out there in the galaxy. Right. Pyramids.
+I'm aware of what people say, but it would be very difficult for us as remote viewers to take the idea of Atlantis and gain chain of custody. For instance, what is Atlantis in the minds of people? Is it simply an idea, a myth? Is it a combination of some city that was real in addition to myth? So we are much more comfortable looking at a physical area and then describing it. That's what the military team was commissioned to do 20 years ago: was to get inside of secret buildings and describe what kind of weapon systems are there. So we're very comfortable with this kind of work, remote viewing. It doesn't matter whether it's 2,200 feet under the ocean or 2.2 parsecs, you know, out there in the galaxy.
 
-[01:13:10] Art Bell:  
-All right, pyramids. And you said there was bad news.
+[01:13:09] Art Bell:  
+Right. Pyramids. All right, pyramids. And you said there was bad news.
 
 [01:13:12] Ed Dames:  
 The bad news is that this particular urban environment, let's call it, was met its fate, its demise, extremely quickly in a matter of minutes. This thing went under, Art, very, very fast. And so what we did was to turn our attention. Instead of describing the culture and who built this and who these people were, which we'll do at a later time, we became it became immediately apparent to my team that, whoa, this place went down fast, literally. What caused that? And so we turned our attention to the cause, the source of this catastrophe.
@@ -868,7 +904,13 @@ Now I know that timelines are the most difficult thing with remote viewing, but 
 No, Art. We can't do it. It's just too difficult for us. Mind is outside of time. We can describe the event, but we'd have to sit down with archaeologists or geologists and together in tandem. And we as observers would have to be interrogated by these people. They could ask us, for instance, could you describe what was going on here or there at the time? We could turn our attention to that, and 45 minutes later-that's how long it takes to do it-to technically remote view a target. We could describe the answer to their question, and they might be able to deduce what window, what time frame, what aperture in time, particular event.
 
 [01:16:23] Art Bell:  
-If you talk to a geologist, they will say at 2,200 feet, you're talking about millions and millions of years. Disagree, aren't? Last, well, they say the last ice age accounted for about a 300 feet difference.
+If you talk to a geologist, they will say at 2,200 feet, you're talking about millions and millions of years.
+
+[01:16:32] Ed Dames:  
+I disagree, Art.
+
+[01:16:33] Art Bell:  
+Last- well, they say the last ice age accounted for about a 300 feet difference.
 
 [01:16:39] Ed Dames:  
 Well, I let's say that this was nominally 12,000 years ago, and I mean I'm not a geologist.
@@ -1042,10 +1084,22 @@ It is difficult because it require as a remote viewer. It requires the many year
 Sure.
 
 [01:36:32] Ed Dames:  
-When it comes down to these transient phenomena that are outside the bandwidth of normal operating vision or bicameral brain processing, that is a very difficult thing to do, and one must have experience with paranormal things to begin with in order to have a basketful, a toolbox of labels and concepts
+When it comes down to these transient phenomena that are outside the bandwidth of normal operating vision or bicameral brain processing, that is a very difficult thing to do, and one must have experience with paranormal things to begin with in order to have a basketful, a toolbox of labels
+
+[01:36:54] Art Bell:  
+Mm-hmm.
+
+[01:36:54] Ed Dames:  
+And concepts
 
 [01:36:55] Art Bell:  
-Again with which to handle again some kind of frame of reference,
+Again, some-
+
+[01:36:56] Ed Dames:  
+With which to handle-
+
+[01:36:57] Art Bell:  
+Again, some kind of frame of reference.
 
 [01:36:58] Ed Dames:  
 Some kind of frame of reference. And people who have not experienced these kinds of things and not worked against them do not have that frame of reference. So, having said that, let me make a distinction here between two. Before I talk about your shadow people, okay? That's Trevor. The photo that you have on your website of this child,
@@ -1204,7 +1258,13 @@ Yes. Generally speaking, it's like that. It overlays one piece on top of the oth
 All right. When we get back, which will be in a moment, we really will get to the shadow people. But I guess we did have to delineate between the picture of Trevor, as unsettling as it is, and shadow people, which are yet to come. Hey, Randi. Randi. Somebody email Randi and said I said tell him I said he's chicken. We'll be right back and when we are, it's the Shadow People.
 
 [01:47:02] Art Bell:  
-And as you know, I've had much to say about the weather for a long time now. It's worsening. The worsening of the weather has already begun. The changing of the weather has already begun. The warming of the planet is well underway. Hannah in Houston, where the first storm of the season continues relentlessly to pound that part of Texas. Hannah says downtown Houston is going under. "Art, the rain continues. The jail is taking on water now. The local CBS affiliate off air with 4 feet of water inside." That's Hannah in Houston. You know that storm literally was detected as it began. I don't know if you know that or not, but that storm was detected as it began. The weather is something we'll get to with Ed on down the line here a little bit. Coming up next, shadow people. Right, the Shadow People, a six-day remote viewing project. Once again, here is Major Ed Dames. Ed, welcome back. All right, thank you. Shadow People.
+And as you know, I've had much to say about the weather for a long time now. It's worsening. The worsening of the weather has already begun. The changing of the weather has already begun. The warming of the planet is well underway. Hannah in Houston, where the first storm of the season continues relentlessly to pound that part of Texas. Hannah says downtown Houston is going under. "Art, the rain continues. The jail is taking on water now. The local CBS affiliate off air with 4 feet of water inside." That's Hannah in Houston. You know that storm literally was detected as it began. I don't know if you know that or not, but that storm was detected as it began. The weather is something we'll get to with Ed on down the line here a little bit. Coming up next, shadow people. Right, the Shadow People, a six-day remote viewing project. Once again, here is Major Ed Dames. Ed, welcome back. All right.
+
+[01:48:11] Ed Dames:  
+Thank you.
+
+[01:48:12] Art Bell:  
+Shadow People.
 
 [01:48:14] Ed Dames:  
 Well, when we, as remote viewers, when we tackle a project, Art, it's much better to have chain of custody to achieve chain of custody against a discrete target.
@@ -1291,7 +1351,13 @@ So, how they arise, I do not know. And number two is, I would like that there wa
 Right.
 
 [01:53:25] Ed Dames:  
-I would like to do that to use remote viewing to not only to describe the conditions under which ghosts, whatever they are, appear, the energetics behind their appearance, and to set up the equipment to actually measure that. To actually. All right. Well, I don't want to say trap or bait them, but maybe that's maybe we can do that too.
+I would like to do that to use remote viewing to not only to describe the conditions under which ghosts, whatever they are, appear, the energetics behind their appearance, and to set up the equipment to actually measure that. To actually-
+
+[01:53:46] Art Bell:  
+All right, well, I-
+
+[01:53:46] Ed Dames:  
+I don't want to say trap or bait them, but maybe that's maybe we can do that too.
 
 [01:53:49] Art Bell:  
 All right. I still haven't fully figured out. In other words, to have a shadow, you have to have, at least as we understand shadows, You have to have form, right?
@@ -1612,7 +1678,13 @@ No, it would not.
 Okay. All right. The question on a lot of minds out there. I mean, if things continue as they are now, for example, Ed, farming will begin to move from the temperate zone it resides in now in the U.S. and Canada north. I mean that's one certainly one possible outcome, and agriculture is going to suffer, leading to perhaps a lot of the hunger that you saw not that far down line for us.
 
 [02:15:16] Ed Dames:  
-It's been about four years since I started doing your show, and the first time I was ever on your show, I talked about a contract that my former company did. My former company was made up of in the best and the brightest from the military remote viewing team that I hired. Right. I trained them, and you know, I hire them, I fire them.
+It's been about four years since I started doing your show, and the first time I was ever on your show, I talked about a contract that my former company did. My former company was made up of in the best and the brightest from the military remote viewing team that I hired.
+
+[02:15:32] Art Bell:  
+Right.
+
+[02:15:32] Ed Dames:  
+I trained them, and you know, I hire them, I fire them.
 
 [02:15:34] Art Bell:  
 Right.

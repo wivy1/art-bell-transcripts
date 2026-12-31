@@ -484,7 +484,13 @@ You know, the same way that I look at any woman that comes up with this sexual h
 No, yes.
 
 [01:00:31] Rosalie Osias:  
-Remember, you know, some young producers, female producers, got all hot and bothered because he would walk around in his boxer shorts and light cigars. Me, I would have taken pictures. I would have laughed with it. I would have said, "Hey Monty, this is cool. This is great. You know, let me sit here and light your cigarette." I would have gone with it because really, I'm not there to help him be Monty Williams. I'm there to take his job, and I'm going to manipulate the situation to my advantage. Instead, I mean, do we hear about those women anymore? No. It was a one or two day newspaper event, and that was it. So, to me, it's a waste of time, and it's not conducive to making headways for women.
+Remember, you know-
+
+[01:00:32] Art Bell:  
+Oh, of course.
+
+[01:00:33] Rosalie Osias:  
+Some young producers, female producers, got all hot and bothered because he would walk around in his boxer shorts and light cigars. Me, I would have taken pictures. I would have laughed with it. I would have said, "Hey Monty, this is cool. This is great. You know, let me sit here and light your cigarette." I would have gone with it because really, I'm not there to help him be Monty Williams. I'm there to take his job, and I'm going to manipulate the situation to my advantage. Instead, I mean, do we hear about those women anymore? No. It was a one or two day newspaper event, and that was it. So, to me, it's a waste of time, and it's not conducive to making headways for women.
 
 [01:01:20] Art Bell:  
 What generally happens to women who bring sexual harassment charges? I mean, they whatever it might be, they bring the charges. There's a big brouhaha. They keep their job probably for a while, but what happens to them? Do they ever really break through the glass ceiling, or are they forever marked?
@@ -1144,7 +1150,10 @@ I had one fellow, one engineer, introduced to me one day, and my boss said to me
 And that helped in your career.
 
 [01:36:37] Caller 8 (Val):  
-Absolutely. And the only problem I ever had was really with a woman. And Rosalie was right. Women are very difficult to work with. I love your people.
+Absolutely. And the only problem I ever had was really with a woman. And Rosalie was right. Women are very difficult to work with.
+
+[01:36:47] Rosalie Osias:  
+I love your people.
 
 [01:36:49] Art Bell:  
 Well, you know, I thank you, ma'am. I think I have a very enlightened audience. I'm beginning to believe. However, the last word has not been said. First-time caller line. You're on the air with Rosalie Osias. Hi.
@@ -1930,16 +1939,22 @@ You make an appointment with your boss, or you make an appointment with his boss
 Nobody's going to make the appointment for you. I mean, that's the idea. The boss isn't going to make the appointment for you. You're not going to be able to get into anybody's office.
 
 [02:14:54] Caller 13 (Cindy):  
-Roy, in the place that I have ever worked-
+Well, any place that I have ever worked-
 
-[02:14:56] Art Bell:  
+[02:14:54] Rosalie Osias:  
+You're going to sit there with your own ideas.
+
+[02:14:57] Art Bell:  
 Let me tell you something.
 
 [02:14:57] Caller 13 (Cindy):  
-I have ever worked, it's been an open-door policy-
+Place that I have ever worked, it's been an open-door policy.
+
+[02:15:01] Rosalie Osias:  
+Has it?
 
 [02:15:01] Art Bell:  
-Has it? Let me tell you both something that's true. Listen to me for a sec, both of you, because it's true with men too. When I was younger, I was very talented in radio, very talented. I had wonderful ideas. Ideas that absolutely would have made a number one show and would have worked. But you know, I was a nobody. Nobody listened to me. Only after I achieved some degree of success did the professional ears begin to listen. So you've got to achieve a certain position before people even begin to listen. That's true, even in the man's world.
+Let me tell you both something that's true. Listen to me for a sec, both of you, because it's true with men too. When I was younger, I was very talented in radio, very talented. I had wonderful ideas. Ideas that absolutely would have made a number one show and would have worked. But you know, I was a nobody. Nobody listened to me. Only after I achieved some degree of success did the professional ears begin to listen. So you've got to achieve a certain position before people even begin to listen. That's true, even in the man's world.
 
 [02:15:34] Rosalie Osias:  
 Well, in a man's world, that's correct. You do have to achieve something in order to have some credibility and be heard. But as a woman, it doesn't matter how much you achieve.
@@ -2440,22 +2455,31 @@ I'm up in Bellingham, Washington.
 Okay.
 
 [02:41:07] Caller 19:  
-Rosalie, yes. You're just not going to be taken seriously not in this neighborhood, and people who follow your advice are- you're going to have a real limited shelf life. There's just not. Limited shelf life.
+Rosalie, yes. You're just not going to be taken seriously not in this neighborhood, and people who follow your advice are- you're going to have a real limited shelf life. They're just not going to make it.
+
+[02:41:17] Rosalie Osias:  
+A limited shelf life.
+
+[02:41:18] Caller 19:  
+Well, you just said-
 
 [02:41:19] Rosalie Osias:  
-Well, you have a longer shelf life now.
+You have a longer shelf life now?
 
 [02:41:22] Caller 19:  
 If you're making it only on your looks, girl, you're going to have a real limited shelf life.
 
 [02:41:25] Art Bell:  
-Oh, but she's- you probably didn't listen to the whole show.
+Oh, but she's not.
 
-[02:41:27] Caller 19:  
-Yeah, I did.
+[02:41:26] Rosalie Osias:  
+You probably didn't listen to the whole show.
+
+[02:41:28] Caller 19:  
+Yeah, I did. You know, you're talking-
 
 [02:41:29] Rosalie Osias:  
-You know, I keep saying the same thing.
+I keep saying the same thing.
 
 [02:41:32] Caller 19:  
 Confidence, you're talking, thinking, you're talking education. Those things will get you placed. If you're depending on some man to say, yeah, you're a pretty girl. I'll let- I'll listen to you. Then you've got a real limited shelf life.
@@ -2467,25 +2491,25 @@ Well, it's the man who owns the company. Who else is going to listen?
 And then you don't have anything else. That's all you've got to offer.
 
 [02:41:48] Art Bell:  
-Yeah, but that that is obviously you've not been listening to the program.
+Yeah, but that that is obviously you've not been listening to the program. She-
 
 [02:41:52] Caller 19:  
-Yeah, I have.
+Yeah, I have been. I've been listening all along.
 
 [02:41:53] Art Bell:  
-Well, then, ma'am, ma'am, she has. She talk about achieving a certain position.
+Well, then, ma'am, ma'am, she has her-
 
-[02:41:54] Caller 19:  
-Well, I'll tell you what position they're going to look for her in.
+[02:41:55] Caller 19:  
+You talk about achieving a certain position. Well, I'll tell you what position they're going to look for her in.
 
 [02:41:58] Rosalie Osias:  
 That's- don't even have to defend myself because I know what position I'm in. I own six companies, two law firms. I mean, you know, I don't have to defend what you know my position is.
 
 [02:42:11] Caller 19:  
-Lady, you're not even going to make the dress code. They have a dress code in a lot of places that you don't even have to make the dress code.
+Lady, you're not even going to make the dress code. They have a dress code in a lot of places that you're not even going to walk into.
 
-[02:42:19] Rosalie Osias:  
-I make the dress code.
+[02:42:15] Rosalie Osias:  
+I don't have to make the dress code. I make the dress code.
 
 [02:42:19] Caller 19:  
 You do now, but you had to leave your company to do it. You can't. But I would never have made-
@@ -2590,7 +2614,13 @@ Well, not too bad. I disagree with a lot of what you've said. I think that as th
 Now wait a minute. These were twins in his analogy, and selling equal widgets.
 
 [02:47:42] Caller 21:  
-Okay, I would buy from the one that was the better salesman. The one that was better dressed. I really aren't really. I am disappointed in you in this show. I'm a big fan.
+Okay, I would buy from the one that was the better salesman.
+
+[02:47:46] Art Bell:  
+Okay.
+
+[02:47:46] Caller 21:  
+And the one that was better dressed. I really- Art, really, I am disappointed in you in this show. I'm a big fan.
 
 [02:47:52] Art Bell:  
 Oh look, I live with disappointment, sir. I live with it. I know it's life. I just believe this. I believe she is correct. You can argue against it on a moral ground if you wish. I won't stop you from doing that. Everybody's going to believe what they want to believe, but I also know what is true.

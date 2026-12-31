@@ -2805,7 +2805,7 @@ Ah. Are you there, Art?
 I'm here.
 
 [02:42:19] Caller 7:  
-Ah, Roswell City.
+Ah, Roswells to you.
 
 [02:42:20] Art Bell:  
 Oh, you're breaking up on us.
@@ -3488,10 +3488,10 @@ Yeah, I've heard that a little Martian in all of us.
 You got it. I think it's code for the big stuff, which they're trying to quietly prepare for a (mixing our metaphors madly) soft landing.
 
 [03:13:50] Art Bell:  
-That makes it.
+Mm-hmm.
 
-[03:13:52] Richard C. Hoagland:  
-Well, thanks,
+[03:13:50] Caller 17 (Marge):  
+That makes sense. Well, thanks, fellas.
 
 [03:13:52] Art Bell:  
 Soft landing. Thank you very much, soft landing. That's really, really, really an interesting phrase, Richard. I was trying to get an answer from Dr. Greer about soft landing. How do you envision a soft landing could be implemented?
@@ -3578,7 +3578,13 @@ You know, when I had a cat that was so sick, Richard, I took it to the vet, and 
 Let me say two things. One is, do you know that cats are the closest non-primate relatives genetically to humans?
 
 [03:23:59] Art Bell:  
-Ah, no, I actually did not know that.
+Ah, no, I
+
+[03:24:00] Richard C. Hoagland:  
+Yes.
+
+[03:24:00] Art Bell:  
+Actually did not know that.
 
 [03:24:01] Richard C. Hoagland:  
 That's part. It's Google. You use your friend. It's part of the data I'm going to put in Dark Mission because I discovered back oh, must have been what 20 years ago that the right-hand side of the face is a feline image, a lion-esque image, married to the left-hand side, which is a hominid anthropoid image, which always said to me when I figured that out that this was some meta message about genetic engineering on a mega scale.

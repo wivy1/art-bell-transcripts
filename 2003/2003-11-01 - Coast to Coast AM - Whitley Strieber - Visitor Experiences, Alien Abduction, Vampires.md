@@ -53,13 +53,19 @@ Tenured?
 Yes, yes. That is a definitive word, Mike.
 
 [00:24:36] Art Bell:  
-Well, tenured. Why are they allowing it happen? Well, because it would be politically. Let's see what's the right word. Inadvisable to take action that would do something about it because it would whack the economy a big one right in the slaps. But so then they don't do it. I mean they don't do what's politically unwise. They are tenured, but they're not entirely safe. And if they get us angry, well, you saw it happen in California when they raised the registration thing. Out goes the governor.
+Well, tenured. Why are they allowing it happen? Well, because it would be politically. Let's see what's the right word. Inadvisable to take action that would do something about it because it would whack the economy a big one right in the slats. But so then they don't do it. I mean they don't do what's politically unwise. They are tenured, but they're not entirely safe. And if they get us angry, well, you saw it happen in California when they raised the registration thing. Out goes the governor.
 
 [00:25:09] Caller 1 (Butch):  
 Yeah, and you know we don't count. Gosh, you know it's really too bad, Art. You made a valid point. You know I'm going to get off the phone so some more Coast to Coast listeners can get on this issue.
 
 [00:25:24] Art Bell:  
-Okay, thank you. God bless you. Yeah, thank you very much. Well, that's the answer. Why don't they do something about it? Well, because doing something about it would mean disruption of the economy, and the one thing that presidents and senators and congressmen get elected for is when, well, you know, when the economy is good, the president gets the credit. When the economy is bad, he gets blamed, and that goes for the rest of them too. So, will they do something that is wise but politically dangerous? Well, what do you think? West of the Rockies, you're on the air. Top of the morning.
+Okay, thank you.
+
+[00:25:25] Caller 1 (Butch):  
+God bless you.
+
+[00:25:26] Art Bell:  
+Yeah, thank you very much. Well, that's the answer. Why don't they do something about it? Well, because doing something about it would mean disruption of the economy, and the one thing that presidents and senators and congressmen get elected for is when, well, you know, when the economy is good, the president gets the credit. When the economy is bad, he gets blamed, and that goes for the rest of them too. So, will they do something that is wise but politically dangerous? Well, what do you think? West of the Rockies, you're on the air. Top of the morning.
 
 [00:25:59] Caller 2 (Dan):  
 Hi, hi. This is Dan in Idaho Falls.
@@ -74,10 +80,10 @@ We're holding off the supernova of our sun. The U.S. government is, and they're 
 Under your direction, huh?
 
 [00:26:11] Caller 2 (Dan):  
-Yes.
+Yes. We recently-
 
-[00:26:11] Art Bell:  
-We recently. That would make you the supreme what dictator commander, what?
+[00:26:12] Art Bell:  
+That would make you the supreme what? Dictator? Commander? What?
 
 [00:26:17] Caller 2 (Dan):  
 The top physicist on Earth.
@@ -359,7 +365,13 @@ Well, sir, are you a sheep or a goat?
 Well, I hope I'm a sheep, but I could be a goat, and I'm still trying to, you know. Dear Lord, if I'm using less than 10% of my brain, can I have access to 100% of my spirit? I guess that's my prayer.
 
 [00:34:46] Art Bell:  
-Bah! See you later. Take care. Yes, these are interesting times we live in, aren't they? We have received and are living under the curse of the Chinese. These interesting times. East of the Rockies, you're on the air. Cheerio. Hello.
+Bah! See you later.
+
+[00:34:49] Caller 4 (Blair):  
+Take care.
+
+[00:34:52] Art Bell:  
+Yes, these are interesting times we live in, aren't they? We have received and are living under the curse of the Chinese. These interesting times. East of the Rockies, you're on the air. Cheerio. Hello.
 
 [00:35:05] Caller 5 (John):  
 Hello.
@@ -611,13 +623,10 @@ For a while.
 What an adventure.
 
 [00:46:04] Art Bell:  
-What an adventure. And I, you know, the first hour I kind of laid it out. We're in a really wild, adventuresome time right now.
-
-[00:46:13] Whitley Strieber:  
-Maybe in a slightly worrisome way, but...
+What an adventure. And I, you know, the first hour I kind of laid it out. We're in a really wild, adventuresome time right now. Maybe in a slightly worrisome way, but man, oh man.
 
 [00:46:16] Whitley Strieber:  
-Man, you know, I was just thinking of there's a very interesting take on the solar situation that that really comes so far out of left field that people are going to be very surprised to hear me talking about it.
+You know, I was just thinking of there's a very interesting take on the solar situation that that really comes so far out of left field that people are going to be very surprised to hear me talking about it.
 
 [00:46:30] Art Bell:  
 You mean you're even further out than the guy who was in charge of all this?
@@ -1775,10 +1784,28 @@ Yeah.
 And the feelings I had recently when it hit me that this had to have been real because the description on the tape is so innocently a description of a medical procedure. It's totally, it's. I couldn't have. It's not something I could have dreamed up, and therefore, I had to have been describing under hypnosis something that really happened to me. And what was so appalling about this is that it's now been. There's a child out there. There are maybe more than one child. Maybe. How many? And where are they? And or maybe it was just some experiment, and it was used for something else. I don't know.
 
 [01:59:03] Art Bell:  
-Well, Whitley, was it revealed through the hypnosis? Could a person from that make a judgment about how much actual linear time went by or occurred between the moment when you were abducted and the moment when you were returned? Was there any way that a person might listen to what went on and make a judgment about the linear time?
+Well, Whitley, was it revealed through the hypnosis? Could a person from that make a judgment about how much actual linear time went by or occurred between the moment when you were abducted and the moment when you were returned? Was there any way that a person might listen-
+
+[01:59:27] Whitley Strieber:  
+Well-
+
+[01:59:27] Art Bell:  
+To what went on and make a judgment about the linear time?
 
 [01:59:31] Whitley Strieber:  
-Don Klein and I actually talked about that afterwards, back when he still thought it was a crime. In other words, he thought I was that he was dealing with a man who had been gang raped or something by some people that had gotten into his house. Yes, you know initially, and we were talking in terms of about 10 or 15 minutes. That was what he was thinking.
+Don Klein and I actually talked about that afterwards, back when he still thought it was a crime. In other words, he thought I was that he was dealing with a man who had been gang raped or something by some people that had gotten into his house.
+
+[01:59:46] Art Bell:  
+Yes.
+
+[01:59:47] Whitley Strieber:  
+You know, initially, and we were talking in terms of about 10 or 15 minutes.
+
+[01:59:54] Art Bell:  
+Mm-hmm.
+
+[01:59:55] Whitley Strieber:  
+That was what he was thinking.
 
 [01:59:56] Art Bell:  
 Interesting,
@@ -2525,10 +2552,10 @@ Well, well. Moreover, if you listen to the likes of, for example, Michio Kaku, D
 Yeah, gosh, he's a great.
 
 [02:43:50] Art Bell:  
-Yeah, sure.
+Yeah, sure is.
 
 [02:43:51] Whitley Strieber:  
-I love listening to you.
+I love listening to you talk to him.
 
 [02:43:53] Art Bell:  
 And yeah, thank you. And he will quickly tell you that a Type Three civilization, which is not outrageous to contemplate, if life is common everywhere, that there are Type Threes, would easily have the kind of power you just described at their fingertips, and could manipulate that kind of opening and that kind of travel, so not so outrageous. East of the Rockies, you're on the air with Whitley Strieber. Hello.

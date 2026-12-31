@@ -2155,13 +2155,19 @@ Well, I I don't I mean think I would shoot it. I wouldn't know what to do. I dea
 Yeah.
 
 [01:47:10] Caller 7 (Doug):  
-But no one was there, and they couldn't have gotten away that quickly. I.
+But no one was there, and they couldn't have gotten away that quickly. I woke up-
 
 [01:47:15] Art Bell:  
-Would think people would be disinclined to play pranks on people they know have guns. You know that
+I would think people would be disinclined to play pranks on people they know-
 
-[01:47:21] Caller 7 (Doug):  
-Just-I never put anything past anyone. They just, you know, nothing surprises me. I did wake up one afternoon with scratch marks on my back too.
+[01:47:20] Caller 7 (Doug):  
+No.
+
+[01:47:20] Art Bell:  
+Have guns. You know, that just-
+
+[01:47:22] Caller 7 (Doug):  
+I never put anything past anyone. They just, you know, nothing surprises me. I did wake up one afternoon with scratch marks on my back too.
 
 [01:47:31] Art Bell:  
 Scratch marks?
@@ -3128,19 +3134,19 @@ Well, right to the left where the stairs go down is a little room. We call it th
 Mannequin heads?
 
 [02:38:16] Caller 15:  
-Man, she had shoe or wigs.
+She wore wigs.
 
 [02:38:18] Art Bell:  
-Oh, I see. And
+Oh, I see.
 
 [02:38:19] Caller 15:  
-The thing is, when I sat in the chair, it felt like somebody had, like, I don't know if you've ever been hit in the head, and you get that that feeling for a second.
+And the thing is, when I sat in the chair, it felt like somebody had, like, I don't know if you've ever been hit in the head, and you get that that feeling for a second.
 
 [02:38:29] Art Bell:  
 Yes.
 
 [02:38:29] Caller 15:  
-You know, it was like that. I kept assuming like I hit in my head, and then I heard a chattering, and the chattering got louder, and the chattering got louder, and it got loud. And I'm five years old, and I'm sitting in this chair, looking at these heads, and it was very intense. And my father's screaming me like, "Get out of that chair!" And I snaps out of it.
+You know, it was like that. I got this feeling like a hit in my head, and then I heard a chattering, and the chattering got louder, and the chattering got louder, and it got loud. And I'm five years old, and I'm sitting in this chair, looking at these heads, and it was very intense. And my father's screaming me like, "Get out of that chair!" And I snaps out of it.
 
 [02:38:49] Art Bell:  
 You think those? Do you think those heads were chattering?

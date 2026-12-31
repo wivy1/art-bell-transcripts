@@ -32,7 +32,13 @@ And then a week ago, plus a few days and hours, you know, we have Arthur Clarke 
 I said it a million times, but those other programs now that have followed mine, Richard, are coming on there. What's the big deal? My God, it was just comedy. Well, that's what I said in the first place. But it apparently is a big deal to bring out people ripping at me for even bringing it up.
 
 [00:06:39] Richard C. Hoagland:  
-Well, if you're going to make that claim, as Oberg is claiming, that it's quote just comedy, you have to look at the entire context of the half hour, and what is so peculiar is that John's soliloquy is done in total isolation. There's no interaction with any other character. The other characters don't even know he's doing it. And then at the end of the bit, he comes into the control room and says, when he finds there's a tape, "I got to have that tape." Yeah. And then NBC puts a partial recording of this. They didn't use the whole thing. They only used part of it, and they used part of it which would lend credence to the oh, it's just comedy. But the part they put has no relevance to the soliloquy that Glenn actually utters.
+Well, if you're going to make that claim, as Oberg is claiming, that it's quote just comedy, you have to look at the entire context of the half hour, and what is so peculiar is that John's soliloquy is done in total isolation. There's no interaction with any other character. The other characters don't even know he's doing it. And then at the end of the bit, he comes into the control room and says, when he finds there's a tape, "I got to have that tape."
+
+[00:07:08] Art Bell:  
+Yeah. Yeah.
+
+[00:07:09] Richard C. Hoagland:  
+And then NBC puts a partial recording of this. They didn't use the whole thing. They only used part of it, and they used part of it which would lend credence to the oh, it's just comedy. But the part they put has no relevance to the soliloquy that Glenn actually utters.
 
 [00:07:29] Art Bell:  
 Well, quite true. They put this much in. This is what you'll see on a video clip if you go to my website and click on the link. "Back in the glory days, I was very uncomfortable when they asked us to say things that I didn't want to say and deny other things. Some people asked, you know, 'Were you alone out there?' We never gave the real answer. Yet we've seen things out there, strange things." And that's where the video clip ends. They don't do the second oh two thirds of the thing.
@@ -1139,7 +1145,19 @@ Again, that's a war against the plants. It's not a war against the people that a
 Well, yeah, it's a war. It's an attempt to exterminate the plants, which is in itself a bad idea. But the problem is it also impacts. I mean, these plants are growing where these people live, and you know they also grow their crops in the same or adjacent fields. So it gets in their food supply. It gets on the people themselves directly. You know, this is just one of the consequences of this misguided policy.
 
 [01:30:51] Art Bell:  
-All right, a little about DMT and drugs like it. I played a song just for fun, you know, before you came on Journey to the Center of the Mind. And at one part of that song, it says, "But be careful," referring to the journey. You might not come back. Now, with LSD, there were some people that essentially didn't come back. Right. They. And I've always wondered, and I'd like your opinion. Do you think that these are people who were predisposed psychological difficulties in the first place, or that the ingestion of whatever drug we're talking about here was the primary cause of-
+All right, a little about DMT and drugs like it. I played a song just for fun, you know, before you came on Journey to the Center of the Mind. And at one part of that song, it says, "But be careful," referring to the journey. You might not come back.
+
+[01:31:08] Dennis McKenna:  
+Mm-hmm.
+
+[01:31:08] Art Bell:  
+Now, with LSD, there were some people that essentially didn't come back.
+
+[01:31:15] Dennis McKenna:  
+Right.
+
+[01:31:15] Art Bell:  
+They- And I've always wondered, and I'd like your opinion. Do you think that these are people who were predisposed to psychological difficulties in the first place, or that the ingestion of whatever drug we're talking about here was the primary cause of extended difficulties?
 
 [01:31:37] Dennis McKenna:  
 No, I think that in most cases I mean the incidences of people who quote unquote don't come back are extremely low for one thing and I think that in most cases you can say that there were previous psychological problems and that the drugs the LSD or whatever was basically a catalyst that they were at risk you know of psychosis anyway.
@@ -1268,10 +1286,22 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 Boy, wasn't that interesting? The 49th day and a spike in DMT in the brain. 49th day. 49th day. You know they call that something else too. I think they call that the quickening. Back now to Dr. Dennis McKenna, and we were talking about plants and the fact that they were here. And I said, well, no commandments against interacting with the plants, or as you pointed out earlier, having a relationship with them. We have it's been a coevolution. The plants have been here probably before the walking things, but we're both here, and they're here to be used or looked at or admired or perhaps chewed on, or I don't know. What is, what do you think is intended for human beings and plants?
 
 [01:48:55] Dennis McKenna:  
-Well, again, you keep using this word intention. I don't think anybody is running the show. I think that this is sort of an organic process that's going forward. You know, evolutionarily, the thing you have to understand about plants is that they're very different than animals. I mean, that seems like an obvious statement, but one of the ways, and the way that they interact with the world and experience the world, is very different than we do. One famous botanist made the statements that plants have substituted biosynthesis for behavior. Now, what he meant by that is that plants, because they can photosynthesize, they don't they make their own food, and as a result, they don't have to go foraging for food because they can make it from sunlight and carbon dioxide and water. One of the consequences of that is that they make a vast variety of chemical compounds. They are virtuoso chemists, and in the same way that animals interact with their environment through behavior, through the famous fly, flee, or fight reactions, these sorts of things. Plants interact with their environment through chemistry, and they communicate with other organisms in their environment: bacteria in the soil, fungi in the soil, other plants, insects, birds, other animals that may feed on them, and human beings through these chemical messengers, through these molecular messengers. And the molecular messengers, if you know, speak in a you know figurative sense. They speak to organisms on many levels. They happen to also make chemical messengers that resemble our own neurotransmitters, and you know that's where it gets interesting for us for this particular topic because then you're talking about plants that literally talk to you, and you know they don't say anything, but they you know when you ingest them, their neurotransmitter-like chemicals interact with your neurotransmitter systems, you know, and you get some very interesting results. And I think in a you know in some sense you know you're seeing the world kind of the way they see it. I mean I don't say that they use these neurotransmitters for perception, but this process of chemically mediated coevolution between plants and humans and all organisms, you know, is a concept that I think needs to be explored. You know, there is a field of science called chemical ecology, which is basically this is the territory we're in here. The way that chemical systems are used to mediate relationships between organisms, and you know, it's a two-way street. The plants, you know, we largely value plants if you think about it for the chemical compounds they contain, whether they be nutrients or you know cellulose, which are fibers that go into textiles, or you know, or medicinal compounds that we may use, or yes, these more neuroactive type compounds,
+Well, again, you keep using this word intention. I don't think anybody is running the show. I think that this is sort of an organic process that's going forward. You know, evolutionarily, the thing you have to understand about plants is that they're very different than animals. I mean, that seems like an obvious statement, but one of the ways, and the way that they interact with the world and experience the world, is very different than we do. One famous botanist made the statements that plants have substituted biosynthesis for behavior. Now, what he meant by that is that plants, because they can photosynthesize, they don't they make their own food, and as a result, they don't have to go foraging for food because they can make it from sunlight and carbon dioxide and water. One of the consequences of that is that they make a vast variety of chemical compounds. They are virtuoso chemists, and in the same way that animals interact with their environment through behavior, through the famous fly, flee, or fight reactions, these sorts of things. Plants interact with their environment through chemistry, and they communicate with other organisms in their environment: bacteria in the soil, fungi in the soil, other plants, insects, birds, other animals that may feed on them, and human beings through these chemical messengers, through these molecular messengers. And the molecular messengers, if you know, speak in a you know figurative sense. They speak to organisms on many levels. They happen to also make chemical messengers that resemble our own neurotransmitters, and you know that's where it gets interesting for us for this particular topic because then you're talking about plants that literally talk to you, and you know they don't say anything, but they you know when you ingest them, their neurotransmitter-like chemicals interact with your neurotransmitter systems, you know, and you get some very interesting results. And I think in a you know in some sense you know you're seeing the world kind of the way they see it. I mean I don't say that they use these neurotransmitters for perception, but this process of chemically mediated coevolution between plants and humans and all organisms, you know, is a concept that I think needs to be explored. You know, there is a field of science called chemical ecology, which is basically this is the territory we're in here. The way that chemical systems are used to mediate relationships between organisms, and you know, it's a two-way street. The plants, you know, we largely value plants if you think about it for the chemical compounds they contain, whether they be nutrients or you know cellulose, which are fibers that go into textiles, or you know, or medicinal compounds that we may use, or
+
+[01:52:32] Art Bell:  
+Yes.
+
+[01:52:33] Dennis McKenna:  
+These more neuroactive type compounds,
 
 [01:52:35] Art Bell:  
-Or as you said in the beginning, nutrition. And again, then I prefer the word intended because whether it's a plant or an animal, these are all things that co-evolved with us. Right. And even the biblical scholars will say that the plants and the animals were put here for our use. Now you can take that or not, but intended does seem like a reasonable word to me.
+Or as you said in the beginning, nutrition. And again, then I proffer the word intended because whether it's a plant or an animal, these are all things that co-evolved with us.
+
+[01:52:48] Dennis McKenna:  
+Right.
+
+[01:52:48] Art Bell:  
+And even the biblical scholars will say that the plants and the animals were put here for our use. Now you can take that or not, but intended does seem like a reasonable word to me.
 
 [01:53:04] Dennis McKenna:  
 Well, if it's intended, I guess the question is, by whom was it intended?
@@ -1415,7 +1445,19 @@ That's right.
 You know, a lot of people of our generation thought that Kennedy was, you know, was the sign of some needed change. And when he was struck down, I think it was kind of a message that no, nothing is really going to change. I mean, you know, however flawed he may have been as a man, I think he symbolized change for a lot of people. And I think when that went away, you know, I think it began the process of deepening cynicism that has continued.
 
 [02:11:54] Art Bell:  
-And then we sort of moved toward as the decades went by. It seems like we moved from where we were in the '60s and where we were headed to a more materialistic society, and we kind of replaced what went on with the '60s with materialism. Anyway, listen, I want to ask you a question that's a sensitive question and about Terence, and it was actually a question that I asked Terence, and I guess I would like to ask you. Many, many people said brain tumor. Right. Why should we not believe that it's possible that some of the substances and chemicals and things that Terence did contributed to that may have been a main contributor to that brain tumor? Right. I'm sure you thought about it.
+And then we sort of moved toward as the decades went by. It seems like we moved from where we were in the '60s and where we were headed to a more materialistic society, and we kind of replaced what went on with the '60s with materialism. Anyway, listen, I want to ask you a question that's a sensitive question and about Terence, and it was actually a question that I asked Terence, and I guess I would like to ask you. Many, many people said brain tumor.
+
+[02:12:24] Dennis McKenna:  
+Right.
+
+[02:12:24] Art Bell:  
+Uh-huh. Why should we not believe that it's possible that some of the substances and chemicals and things that Terence did contributed to that- may have been a main contributor to that brain tumor?
+
+[02:12:38] Dennis McKenna:  
+Right, right.
+
+[02:12:39] Art Bell:  
+I'm sure you thought about it.
 
 [02:12:42] Dennis McKenna:  
 Well, I have thought about it, and the answer is that there's simply no evidence for it. If psychedelics or cannabis caused brain tumors, there would be a lot more that kind of thing than there are. Brain tumors, particularly the kind that he had, is actually an extremely rare form of cancer. Only 20,000 cases a year supposedly are reported in this country. Although I personally think it must be more than that, but as cancers go, this one is rare. And you know, there's just there's simply no evidence. There's no correlation between your intake of marijuana, say, and brain tumors. In fact, there is research that has been done that shows that cannabis, you know, tetrahydrocannabinol may inhibit brain tumors. Obviously, for my brother, this didn't work. But you know, I mean, you can say that, but it's not really a fair criticism. You know, I mean, another person who maybe never touches any of these things may get a brain tumor, and you may say, well, you know, it's because they led a bad life or something.
@@ -1427,7 +1469,19 @@ Sure.
 I mean, I just don't. It just doesn't hold up.
 
 [02:14:05] Art Bell:  
-All right. Before we just before going to the phone lines here, Scott in Sonora, California, asks a question that may not even be relevant, or you may know what he's talking about, but he says, quote, "Please ask Dr. McKenna if he remembers what he was experiencing when he said that he didn't want to be a giant insect." End quote. At the experiment at La Chorrera, La Chorrera, La Chorrera. Okay. Right. Right. So it rings a bell, huh?
+All right. Before we just before going to the phone lines here, Scott in Sonora, California, asks a question that may not even be relevant, or you may know what he's talking about, but he says, quote, "Please ask Dr. McKenna if he remembers what he was experiencing when he said that he didn't want to be a giant insect." End quote. At the experiment at La Chorrera, is-
+
+[02:14:27] Dennis McKenna:  
+La Chorrera.
+
+[02:14:28] Art Bell:  
+La Chorrera. Okay.
+
+[02:14:29] Dennis McKenna:  
+Right. Right.
+
+[02:14:29] Art Bell:  
+So it rings a bell, huh?
 
 [02:14:32] Dennis McKenna:  
 Yeah, absolutely.
@@ -1550,13 +1604,19 @@ And ketamine was like that for me. Beyond that, I don't know. It may be the NDE 
 That's amazing. All right, wildcard line. You're on the air with Dr. Dennis McKenna. Good morning.
 
 [02:24:31] Caller 7:  
-Good morning, Art. Good morning, Dennis. Morning. God, I'm having a flashback.
+Good morning, Art. Good morning, Dennis.
+
+[02:24:34] Dennis McKenna:  
+Good morning.
+
+[02:24:35] Caller 7:  
+God, I'm having a flashback.
 
 [02:24:37] Art Bell:  
 I bet.
 
 [02:24:39] Caller 7:  
-I was a runaway flower child in 1964. Became an electric acid test flower child Ken Kesey style, wound up in 1967 living on a hippie houseboat in the three boats down from Alan Watts. And everybody I knew who used psychedelic drugs were very brilliant, very intelligent, very creative people. Okay, I have over the years. I mean, in those days, I was a teenager, in my early 20s. I used lots and lots of psychedelics of all kinds: ayahuasca, psilocybin mushrooms, mescaline, peyote buttons, DMT, and DET. Which I'm sure, Dennis, you know what DET is.
+I was a runaway flower child in 1964. Became an electric acid test flower child Ken Kesey style, wound up in 1967 living on a hippie houseboat in the three boats down from Alan Watts. And everybody I knew who used psychedelic drugs were very brilliant, very intelligent, very creative people. Okay, I have over the years. I mean, in those days, I was a teenager, in my early 20s. I used lots and lots of psychedelics of all kinds: Owsley acid, psilocybin mushrooms, mescaline, peyote buttons, DMT, and DET. Which I'm sure, Dennis, you know what DET is.
 
 [02:25:20] Dennis McKenna:  
 Mm-hmm. Diethyltryptamine.
@@ -1634,7 +1694,7 @@ I am in Indiana, PA.
 Okay.
 
 [02:31:39] Caller 8:  
-I actually have two quick questions. We don't mind.
+I actually have two quick questions, if you don't mind.
 
 [02:31:42] Art Bell:  
 Not at all.
@@ -2054,10 +2114,37 @@ I'm actually in the home of Gordon Lightfoot.
 Are you really way up north?
 
 [03:06:42] Caller 12:  
-Oh, way up north, well east. I'm not too far from Detroit. Okay. Buffalo. You know, either way you look at it. All right. I have a question for the doctor. I don't know. My father's a medical practitioner, and so I grew up sort of living in the doctor's lounge, waiting for him to finally get home, drive me home. But you know, many hours. I used to go home and make myself you know a peanut butter jam sandwich, and then I'd look up and there'd be like, Talwin, Demerol, morphine, codeine. You know, just a whole whack of things that sample products. So I don't know. I tempted myself. I got involved in using in that sense at a very early age, and I grew out of it. Like I was a farmer and I farmaceuticals, but I grew out of it, and you know it was an experience, not something I, you know, too overly excited about. And then I got involved with the United States rock and roll band called the Grateful Dead, and I was always an outsider because I was, you know, clean cut and wasn't part of the real unwashed. But I got involved in psychedelics, and my question to you was, is like, I mean, I've like I've met people that have been, you know, the acid tests that were there, you know, in San Francisco, you know, the whole Leary and Kesey and you know that whole tour.
+Oh, way up north, well east. I'm not too far from Detroit.
 
-[03:08:02] Art Bell:  
-Do the wild thing at 775-727-1295. No, I have to take that out. Okay, let's rephrase it. Yeah, just, what are the ramifications to the stuff you did? How about that?
+[03:06:47] Art Bell:  
+Okay.
+
+[03:06:48] Caller 12:  
+Buffalo. You know, either way you look at it.
+
+[03:06:50] Art Bell:  
+All right.
+
+[03:06:51] Caller 12:  
+I have a question for the doctor. I don't know. My father's a medical practitioner, and so I grew up sort of living in the doctor's lounge, waiting for him to finally get home, drive me home. But you know, many hours. I used to go home and make myself you know a peanut butter jam sandwich, and then I'd look up and there'd be like, Talwin, Demerol, morphine, codeine. You know, just a whole whack of things that sample products. So I don't know. I tempted myself. I got involved in using in that sense at a very early age, and I grew out of it. Like I was a farmer and I farmaceuticals, but I grew out of it, and you know it was an experience, not something I, you know, too overly excited about. And then I got involved with the United States rock and roll band called the Grateful Dead, and I was always an outsider because I was, you know, clean cut and wasn't part of the real unwashed. But I got involved in psychedelics, and my question to you was, is like, I mean, I've like I've met people that have been, you know, the acid tests that were there, you know, in San Francisco, you know, the whole Leary and Kesey and you know that whole tour.
+
+[03:08:02] Announcer (recording):  
+Do the wild thing at 775-727-1295.
+
+[03:08:08] Art Bell:  
+No, I had to take that out.
+
+[03:08:10] Caller 12:  
+Okay.
+
+[03:08:10] Art Bell:  
+So let's rephrase it.
+
+[03:08:13] Caller 12:  
+Yeah.
+
+[03:08:13] Art Bell:  
+Just to- What are the ramifications to the stuff you did? How about that?
 
 [03:08:17] Caller 12:  
 Yeah. Well, what's in the garbage of the LSD now floating around? Like I haven't done it since August 9th, 1993.

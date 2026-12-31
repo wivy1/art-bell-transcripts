@@ -3179,7 +3179,7 @@ And boy, I'm going to tell you here. He opens it up there, and inside this tumor
 A fetal what?
 
 [02:19:20] Mel Waters:  
-Seal, like a pinniped, a thing that lives in the ocean.
+Seal, like a pinniped, a thing that lives in the ocean, that-
 
 [02:19:24] Art Bell:  
 Yes.
@@ -3383,13 +3383,13 @@ So I pick it up in my hands and I set it right there on there. It moves around a
 I'm sure you were in some state of shock.
 
 [02:28:27] Mel Waters:  
-Yeah, so it's up there, and then it moves around. I don't know how. Maybe an hour. He's on. He
+Yeah, so it's up there, and then it moves around. I don't know how. Maybe an hour. He's on- he- it-
 
-[02:28:35] Art Bell:  
-It is on the ledge.
+[02:28:36] Art Bell:  
+Is on the ledge.
 
 [02:28:36] Mel Waters:  
-Collar. It looks at us. It actually nodded at us. It made like a slow nod. And he turned around and went back into the hole. At this point, we were close to it, so we watched him go all the way down as far as we could see, and we didn't have high-powered lights or anything. So it, no sound, nothing like that. It just into the hole, and that was it.
+On the collar. It looks at us. It actually nodded at us. It made like a slow nod. And he turned around and went back into the hole. At this point, we were close to it, so we watched him go all the way down as far as we could see, and we didn't have high-powered lights or anything. So it, no sound, nothing like that. It just into the hole, and that was it.
 
 [02:29:00] Art Bell:  
 Into the hole,
@@ -3644,16 +3644,22 @@ Yeah, I am. Well, I get it. I'll put it out. You want somebody who might underst
 And that, you know, may have been studying these types of matters that have had theories, whatever. That's good, but I'm going to be away from civilization for a good part of time, so it's going to be difficult because I'm going to be going back probably mid March, mid February, mid March, somewhere in that timeline, and then I'm going to go up there for a period of time. I'll probably give you another contact when I get back to some sort of civilization, probably from Nevada, but I probably will get in touch with you again.
 
 [02:42:17] Art Bell:  
-Okay. By all means, Mel, please try and see if they will allow you. I mean, without identifying the area, just to get some kind of just one
+Okay. By all means, Mel, please try and see if they will allow you. I mean, without identifying the area, just to get some kind of-
 
-[02:42:27] Mel Waters:  
-Like a photo,
+[02:42:26] Mel Waters:  
+You just want like a photo?
 
 [02:42:27] Art Bell:  
 Some kind of photographic evidence.
 
 [02:42:29] Mel Waters:  
-Yeah, yeah. Now I'm going to be afraid that people are going to be scouring that TerraServer now that I get that out there.
+Yeah.
+
+[02:42:29] Art Bell:  
+Yeah. Yeah.
+
+[02:42:30] Mel Waters:  
+Now I'm going to be afraid that people are going to be scouring that TerraServer now that I get that out there.
 
 [02:42:35] Art Bell:  
 Well, they probably will.

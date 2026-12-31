@@ -338,7 +338,7 @@ The project engineer,
 Project engineer,
 
 [00:34:18] Karl Grossman:  
-The U.S. Department of Energy. I mean, accidents happen. I mean, this isn't sky is falling kind of thing. This nukes and space issue. Out of the 27 space nuclear shots the U.S. has done, there have been three accidents, including in 1964, a military satellite with an RTG aboard, the SNAP-9A, came tumbling down into the atmosphere, disintegrated. Plutonium was spread all over the planet. And in my book, The Wrong Stuff, I cite a report of a grouping of European radiation agencies talking about how by 1970, debris, radioactive debris from the SNAP-9A was found at all latitudes on all continents. But the Soviets, now Russia, they've done now 41 of these space nuclear shots. Six accidents.
+Project engineer. The U.S. Department of Energy. I mean, accidents happen. I mean, this isn't sky is falling kind of thing. This nukes and space issue. Out of the 27 space nuclear shots the U.S. has done, there have been three accidents, including in 1964, a military satellite with an RTG aboard, the SNAP-9A, came tumbling down into the atmosphere, disintegrated. Plutonium was spread all over the planet. And in my book, The Wrong Stuff, I cite a report of a grouping of European radiation agencies talking about how by 1970, debris, radioactive debris from the SNAP-9A was found at all latitudes on all continents. But the Soviets, now Russia, they've done now 41 of these space nuclear shots. Six accidents.
 
 [00:35:01] Art Bell:  
 All right, gentlemen, our hour is up. Look, is there? You would like them to contact their congressman and demand to know what was on this, Whether there was an RTG on this Titan.
@@ -2006,13 +2006,43 @@ Not in a bad way, but it shocked me nevertheless. I mean, a shock to the system.
 So you weren't having a lucid dream then?
 
 [02:15:19] Art Bell:  
-Oh no. This was a real thing.
+Oh no.
 
-[02:15:22] Tricia McGill:  
-No, this was a real thing. Did you get a chance to check out your body while you were in the open?
+[02:15:20] Tricia McGill:  
+This was a real thing.
 
-[02:15:25] Art Bell:  
-No, no, I didn't see my own body. I did. I do vaguely recall seeing Paris way below, and I did. I didn't see it being a light, no tunnel, none of that. It was short, sweet, shocking, surprising, and almost indescribably wonderful, and that's how I described it to my wife. And it's actually beyond all of that. There aren't words for it. I haven't found the words for it yet. So I don't know what I had. I don't know what it was.
+[02:15:20] Art Bell:  
+Oh no, oh no. No, this was a real thing.
+
+[02:15:23] Tricia McGill:  
+Did you get a chance to-
+
+[02:15:24] Art Bell:  
+But-
+
+[02:15:24] Tricia McGill:  
+Check out your body while you were in the O-
+
+[02:15:26] Art Bell:  
+No, no.
+
+[02:15:27] Tricia McGill:  
+Didn't look.
+
+[02:15:27] Art Bell:  
+I didn't see my own body. I did. I do vaguely recall seeing Paris way below.
+
+[02:15:32] Tricia McGill:  
+Mm-hmm.
+
+[02:15:33] Art Bell:  
+And I did- I didn't see a being of light, no tunnel.
+
+[02:15:36] Tricia McGill:  
+Mm-mm.
+
+[02:15:36] Art Bell:  
+None of that. It was short, sweet, shocking, surprising, and almost indescribably wonderful, and that's how I described it to my wife. And it's actually beyond all of that. There aren't words for it. I haven't found the words for it yet. So I don't know what I had. I don't know what it was.
 
 [02:15:58] Tricia McGill:  
 If I'm correct on this, Art, I remember when you interviewed Al Taylor.
@@ -2363,7 +2393,13 @@ That's very special.
 Unethical.
 
 [02:32:29] Art Bell:  
-Yeah, yeah. Well, you know, scares the heck out of you when you work with them every day. I guess they have a different. They have different attitudes, anyway. So yes, I understand. Let's take a call or two. On our first-time caller line, you're on the air. Hello.
+Yeah, yeah. Well, you know, when you-
+
+[02:32:32] Tricia McGill:  
+Scared the heck out of you.
+
+[02:32:33] Art Bell:  
+When you work with them every day. I guess they have a different. They have different attitudes, anyway. So yes, I understand. Let's take a call or two. On our first-time caller line, you're on the air. Hello.
 
 [02:32:46] Caller 1 (Judy):  
 Hello, Mr. Bell and doctors.

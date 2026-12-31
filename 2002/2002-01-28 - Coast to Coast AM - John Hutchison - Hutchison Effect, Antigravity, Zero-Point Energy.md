@@ -1202,10 +1202,16 @@ Ah,
 The rest were maybe it's even higher than that. But the rest were analyzed and tested.
 
 [00:57:23] Art Bell:  
-All right. Some
+All right.
 
-[00:57:25] John Hutchison:  
-Showing actually material that doesn't exist on Earth, which is kind of interesting. That really alloy material.
+[00:57:24] John Hutchison:  
+Some showing actually material that doesn't exist on Earth, which is kind of interesting. That-
+
+[00:57:29] Art Bell:  
+Really?
+
+[00:57:30] John Hutchison:  
+Alloy, alloy material.
 
 [00:57:33] Art Bell:  
 So how do you speculate that could have happened?
@@ -1903,10 +1909,10 @@ Yeah. I cheated a little bit. I used extra high voltage overhead on the ceiling,
 Okay, let me ask this, John. Thank you, caller. How much money, right now, would it take? Do you think, John, to put together the equipment to duplicate this, or maybe even do it on a larger scale?
 
 [01:26:51] John Hutchison:  
-I'd have to go by the words of Dr. Robert Forward. In regards to at this point, it'd pretty well be into many millions to replicate that stuff I once had. Now I put a lot in here. I do research in here, but it's limited because it's an apartment. And when I did the ’99 experiment for Fox TV, I was lucky. It was a Canadian holiday, but the field affected the building across the street. The police came and sirens, which I have on video. So you
+I'd have to go by the words of Dr. Robert Forward. In regards to at this point, it'd pretty well be into many millions to replicate that stuff I once had. Now I put a lot in here. I do research in here, but it's limited because it's an apartment. And when I did the ’99 experiment for Fox TV, I was lucky. It was a Canadian holiday, but the field affected the building across the street. The police came and sirens, which I have on video. So, I-
 
 [01:27:23] Art Bell:  
-Affected the building across the street in what way?
+You affected the building across the street in what way?
 
 [01:27:26] John Hutchison:  
 We used to have funny things happen in the ’80s, and of course ’99, is that when the field goes through into another structure, it moves objects around like dishes.
@@ -2101,7 +2107,13 @@ They're the ones that have been documenting it for you. All right, I see.
 Yeah.
 
 [01:33:16] Caller 7 (Frode):  
-John, I wondered if I could ask you something. In my correspondence with you, I discussed the Kolsky Frost effect. I believe it was 1965 or '56. I don't remember. Polish researcher Kolsky Frost. They did this microwave HF field levitation of a crystal device.
+John, I wondered if I could ask you something.
+
+[01:33:18] John Hutchison:  
+Mm-hmm.
+
+[01:33:19] Caller 7 (Frode):  
+In my correspondence with you, I discussed the Kolsky Frost effect. I believe it was 1965 or '56. I don't remember. Polish researcher Kolsky Frost. They did this microwave HF field levitation of a crystal device.
 
 [01:33:42] John Hutchison:  
 Okay, I'm familiar with that.

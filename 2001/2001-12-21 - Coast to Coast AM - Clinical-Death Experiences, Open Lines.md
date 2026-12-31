@@ -1024,13 +1024,31 @@ But when I would go to her house, she would always read a book to me. She would 
 You don't remember what she read to you?
 
 [01:43:29] Caller 12:  
-I what it is now. It was the Quran she was reading to me.
+I know what it is now. It was the Quran she was reading to me.
 
 [01:43:32] Art Bell:  
 The Quran,
 
 [01:43:34] Caller 12:  
-And she, when I would be sick, I used to have severe head problems. I mean, my head would just feel like it was bursting, and had they used to take me to doctors and everything. But when she would read something over me and rub my head, it would go away. Just go away. Later, I had the chance 10 years ago. I became a Muslim, unbeknownst to anything that she was doing. I thought, and I realized there's a science now that that I've been to Saudi and studied called ruqyah, which is reading a certain verses of the Quran over a person. It will relieve all kinds of things. So I wanted to mention that, but she also had the smell of roses always around her. Once I was running up a hill at a family reunion. I was a young boy. Yeah. And I was running away from some guys who were trying to tag me. As I went to run up this hill, this steep hill, I said, "Oh, I'm going to get over that hill and I'm going to just run down." I heard her voice say, "No, slow down, stop." As I reached the hill, her voice made me kneel to my knees. And as I looked over, it was a deep cliff. If I went over it, I would die for sure. As soon as I heard a voice, I smelled roses all around me. The second time it happened, I was years older. I was out of high school. A friend of mine and I, we were getting ready to go to the bar after work. It was a Friday. We're going down this busy street. He was going to make this wild left-hand turn and onto the other side of the street. Right. I heard a voice say, "Stop!" As soon as I heard a voice, I smelt the roses. I told my friend, "Stop!" Like that. When he stopped, this truck raced right past us. It would have just crushed us. This, let me go on for a minute. It had happened several other times.
+And she, when I would be sick, I used to have severe head problems. I mean, my head would just feel like it was bursting, and had they used to take me to doctors and everything. But when she would read something over me and rub my head, it would go away. Just go away. Later, I had the chance 10 years ago. I became a Muslim, unbeknownst to anything that she was doing. I thought, and I realized there's a science now that that I've been to Saudi and studied called ruqyah, which is reading a certain verses of the Quran over a person. It will relieve all kinds of things. So I wanted to mention that, but she also had the smell of roses always around her.
+
+[01:44:22] Art Bell:  
+Mm-hmm.
+
+[01:44:24] Caller 12:  
+Once I was running up a hill at a family reunion. I was a young boy.
+
+[01:44:30] Art Bell:  
+Yeah.
+
+[01:44:30] Caller 12:  
+And I was running away from some guys who were trying to tag me. As I went to run up this hill, this steep hill, I said, "Oh, I'm going to get over that hill and I'm going to just run down." I heard her voice say, "No, slow down, stop." As I reached the hill, her voice made me kneel to my knees. And as I looked over, it was a deep cliff. If I went over it, I would die for sure. As soon as I heard a voice, I smelled roses all around me. The second time it happened, I was years older. I was out of high school. A friend of mine and I, we were getting ready to go to the bar after work. It was a Friday. We're going down this busy street. He was going to make this wild left-hand turn and onto the other side of the street.
+
+[01:45:13] Art Bell:  
+Right.
+
+[01:45:14] Caller 12:  
+I heard a voice say, "Stop!" As soon as I heard a voice, I smelt the roses. I told my friend, "Stop!" Like that. When he stopped, this truck raced right past us. It would have just crushed us. This, let me go on for a minute. It had happened several other times.
 
 [01:45:30] Art Bell:  
 Well, she obviously is watching over you.
@@ -1261,10 +1279,22 @@ Yeah, that's it.
 But you know, when they're not right on top of you, they're kind of circling around your body, trying to figure out where they're going to strike.
 
 [02:08:21] Art Bell:  
-That's right. That's exactly right.
+That's right. That's exactly right, yes.
 
-[02:08:26] Caller 13:  
-Yes. Well, I that that feeling was on the bed, and I realized I was laying close enough to the edge of the bed that there's no way there was room for that cat up there, and she was laying in her bath, getting the pantry. And I got thinking about it, and you know that's how all of this stuff has happened throughout the time that I've lived in this house. But I've always found a way to dismiss it because the dog slipped out tonight.
+[02:08:25] Caller 13:  
+Well, I- that feeling was on the bed.
+
+[02:08:31] Art Bell:  
+Uh-huh.
+
+[02:08:31] Caller 13:  
+And I realized I was laying close enough to the edge of the bed that there's no way there was room for that cat up there, and she was laying in her basket in the pantry. And I got to thinking about it, and you know that's how all of this stuff has happened throughout the time that I've lived in this house.
+
+[02:08:48] Art Bell:  
+So you're-
+
+[02:08:48] Caller 13:  
+But I've always found a way to dismiss it because the dog slipped out tonight.
 
 [02:08:52] Art Bell:  
 Yeah. Well, wait a minute. Let's go back to the waterbed for a second. You're telling me.
@@ -1354,7 +1384,13 @@ And a very popular thing to do was to go up to the pools and waterfalls and go s
 Sure.
 
 [02:11:04] Caller 14 (Lisa):  
-And I was swimming at 18 years old under this gorgeous waterfall, and I could see all the fish underneath. And I saw a friend on a rock. So his hands, he was leaning over the pool, to as if to pull me up onto the rock, and I actually swam towards the rock. And he grasped my hand and pulled me up. Right. Suddenly lost the grasp, and I disappeared. And I was sucked under an underground waterfall. It was about 60 feet, and as I scraped all the way down, oh my god! I could feel the scraping, and it was. I knew I was a goner, and no one knew where I was because I just completely disappeared, looking down at the pool as it cleared.
+And I was swimming at 18 years old under this gorgeous waterfall, and I could see all the fish underneath. And I saw a friend on a rock. So his hands, he was leaning over the pool, to as if to pull me up onto the rock, and I actually swam towards the rock. And he grasped my hand and pulled me up.
+
+[02:11:25] Art Bell:  
+Right.
+
+[02:11:26] Caller 14 (Lisa):  
+Suddenly lost the grasp, and I disappeared. And I was sucked under an underground waterfall. It was about 60 feet, and as I scraped all the way down, oh my god! I could feel the scraping, and it was. I knew I was a goner, and no one knew where I was because I just completely disappeared, looking down at the pool as it cleared.
 
 [02:11:50] Art Bell:  
 I'm trying to understand an underground waterfall. What do you?
@@ -1825,16 +1861,22 @@ Well, you know, back then I was so tiny. I had never, of course, heard of a near
 Well, what happened to you? I mean, what?
 
 [02:39:17] Caller 17:  
-Well, what happened to me was they started pounding on my chest, right? And I was looking the same old story. I was looking down and watching, and I was thinking, "Gee." And then I realized, "Well, that's me down there." I thought, "Wow!" And then I realized there is this presence on my left, waiting with me up in the air, 18 or 20 feet, hovering. There I am, looking down, and there is this being. I don't know. I shouldn't say being. I did not turn to my left and look at who was with me. But I was not frightened. The person with me was not threatening.
+Well, what happened to me was they started pounding on my chest.
+
+[02:39:23] Art Bell:  
+Right.
+
+[02:39:24] Caller 17:  
+And I was looking- the same old story. I was looking down and watching, and I was thinking, "Gee." And then I realized, "Well, that's me down there." I thought, "Wow!" And then I realized there is this presence on my left, waiting with me up in the air, 18 or 20 feet, hovering. There I am, looking down, and there is this being. I don't know. I shouldn't say being. I did not turn to my left and look at who was with me. But I was not frightened. The person with me was not threatening.
 
 [02:39:57] Art Bell:  
 You knew you were in company.
 
 [02:39:59] Caller 17:  
-I was in company.
+I was in company, yeah.
 
 [02:40:01] Art Bell:  
-Yeah. Did this entity impart any information to you?
+Did this entity impart any information to you?
 
 [02:40:03] Caller 17:  
 No, just waiting patiently.

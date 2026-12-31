@@ -785,10 +785,16 @@ But what I'm afraid of is that people will be so worried about the downside of r
 One will cloud the other.
 
 [00:54:35] Ronald Munson:  
-One will cloud the other. We will become so frightened at the idea
+One will cloud the other. We will become so frightened at the idea-
 
 [00:54:41] Art Bell:  
-With some good cause. So then it's up to you then to educate the American public about the difference. There are though even ethical questions about the kind of cloning you're speaking of right now and stem cell research. There are plenty of ethical questions there if you don't even go to full cloning.
+With some good cause.
+
+[00:54:42] Ronald Munson:  
+With cause.
+
+[00:54:43] Art Bell:  
+So then it's up to you then to educate the American public about the difference. There are though even ethical questions about the kind of cloning you're speaking of right now and stem cell research. There are plenty of ethical questions there if you don't even go to full cloning.
 
 [00:55:03] Ronald Munson:  
 There are certainly there's a question there. There's a basic question there which I think rarely gets discussed, despite all of the discussion of all the publicity of the many articles about stem cells. I think very rarely do people come down to what is the single most important issue, and it is the sticking place for those who object to creating embryos for stem cells, and that question is a very simple question: What are we going to think about the embryo?

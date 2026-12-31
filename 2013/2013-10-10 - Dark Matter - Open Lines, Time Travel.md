@@ -823,7 +823,13 @@ Ah, I was actually calling about a medical thing that happened to me that was qu
 Okay, did I say that too? By the way. All right. Medical. What happened?
 
 [00:54:03] Caller 16:  
-Well, I was having some shoulder pain, and I went to the local hospital, and they were going to give me an MRI to check it out, see if I tore anything in my shoulder. And they asked me if I work with metal or anything before you do an MRI, and I said, "Yeah, I'm a pipe fitter welder." And they said, "Well, we'll have to do an X-ray first." So they X-ray up around my head, my shoulder area, and they said, "Oh, you have a piece of metal in your shoulder." I didn't think anything of it, and I said, Well, maybe you know, something gets under the skin. In my profession, if I'm fitter, sharp metal could happen. So they said, Well, we can't remove it. People with this and you know, this stuff, metal in the shoulder or something like that. We're going to send you to a bigger hospital up in Boston. So they do. I go in there thinking they just got to pull a shot of metal out. You know, I'm thinking, is it a bigger operation or something? Yeah, they just numbed up the area and he pulls out this metal and I take a look and it's like a little shiny cylinder tube, like stainless steel. And I ask to look at it, and before I could, you know, the doctor just walks out of the room with it. Yeah, I'm told just to patch me up, which was basically a band aid, and it wasn't really much of a procedure. And then I asked him if I could see the piece of metal, and he said, "Oh, we already got rid of it." And it was
+Well, I was having some shoulder pain, and I went to the local hospital, and they were going to give me an MRI to check it out, see if I tore anything in my shoulder. And they asked me if I work with metal or anything before you do an MRI, and I said, "Yeah, I'm a pipe fitter welder." And they said, "Well, we'll have to do an X-ray first." So they X-ray up around my head, my shoulder area, and they said, "Oh, you have a piece of metal in your shoulder." I didn't think anything of it, and I said, Well, maybe you know, something gets under the skin. In my profession, if I'm fitter, sharp metal could happen. So they said, Well, we can't remove it. People with this and you know, this stuff, metal in the shoulder or something like that. We're going to send you to a bigger hospital up in Boston. So they do. I go in there thinking they just got to pull a shot of metal out. You know, I'm thinking, is it a bigger operation or something? Yeah, they just numbed up the area and he pulls out this metal and I take a look and it's like a little shiny cylinder tube, like stainless steel. And I-
+
+[00:55:07] Art Bell:  
+Wow.
+
+[00:55:07] Caller 16:  
+Asked to look at it, and before I could, you know, the doctor just walks out of the room with it. Yeah, I'm told just to patch me up, which was basically a band aid, and it wasn't really much of a procedure. And then I asked him if I could see the piece of metal, and he said, "Oh, we already got rid of it." And it was
 
 [00:55:28] Art Bell:  
 Oh, and oh!
@@ -1311,10 +1317,10 @@ Yeah, yeah, yeah. He thought I was a little wacky.
 Uh huh. Yeah, I'm sure.
 
 [01:18:45] Caller 22 (Wayne):  
-But the following month, I think it was one month later, they had one another special feature in Omni magazine of how to have an out-of-body experience, which I thought was kind of weird. You know, I tried to control my dream and I had an out-of-body, and when I tried to get out of body, no, not
+But the following month, I think it was one month later, they had one another special feature in Omni magazine of how to have an out-of-body experience, which I thought was kind of weird. You know, I tried to control my dream and I had an out-of-body, and when I tried the out-of-body-
 
-[01:19:01] Art Bell:  
-Really. You can do it. You can do it as you just as you not just found out, but as you found out, it is possible to leave your body.
+[01:19:00] Art Bell:  
+No, no, really, you can do it. You can do it, as you just fou- as you, not just found out, but as you found out, it is possible to leave your body.
 
 [01:19:09] Caller 22 (Wayne):  
 Yeah, I believe it now, and it took probably maybe four or five different days of doing this religiously during the day. Read something, go back and read it again. If it reads the same thing, you prove to yourself that you're awake.
@@ -1671,7 +1677,13 @@ So I got in touch with some of the other people who had been on the forum talkin
 Has it ever? Has it ever extended? You know, you mentioned buildings and structures and so forth, and that's freaky enough. Has it ever extended to people?
 
 [01:43:37] Caller 30 (Florida Jim):  
-Absolutely, and that is one of the freakiest things that's happened. I've had situations where people, famous people, obviously Arthur C. Clarke, Nelson Mandela, Stephen Hawking. These people had died in my past. Then I discovered that they were alive again, and but the most interesting for me, I'm very much in the music. I'm a musician and all. A man named Chris Cornell, lead singer of a couple of bands, Soundgarden, Audioslave. In my original timeline, he died in 1999 of a drug overdose. Then I had a altervu, a timeline change, a time quake, whatever you want to call it, in 2007. And as soon as that happened, he was back alive. And there were eight years of music I had never heard from this man. That's incredible. I was just stunned. And so today I still ask, you know, I unfortunately don't think Titor's ever going to get back here because he went off mission. I don't think they're going to let him fly that thing anymore. He wasn't supposed to travel to 1998, 2000, 2001, and all that. But yeah, strange phenomenon. You know, if anybody's got any answers, I'd be happy to give out an email telling me why the hell this is still happening.
+Absolutely, and that is one of the freakiest things that's happened. I've had situations where people, famous people, obviously Arthur C. Clarke, Nelson Mandela, Stephen Hawking. These people had died in my past. Then I discovered that they were alive again, and but the most interesting for me, I'm very much in the music. I'm a musician and all. A man named Chris Cornell, lead singer of a couple of bands, Soundgarden, Audioslave. In my original timeline, he died in 1999 of a drug overdose. Then I had a altervu, a timeline change, a time quake, whatever you want to call it, in 2007. And as soon as that happened, he was back alive. And there were eight years of music I had never heard from this man.
+
+[01:44:39] Art Bell:  
+That's incredible.
+
+[01:44:39] Caller 30 (Florida Jim):  
+That- I was just stunned. And so today I still ask, you know, I unfortunately don't think Titor's ever going to get back here because he went off mission. I don't think they're going to let him fly that thing anymore. He wasn't supposed to travel to 1998, 2000, 2001, and all that. But yeah, strange phenomenon. You know, if anybody's got any answers, I'd be happy to give out an email telling me why the hell this is still happening.
 
 [01:45:10] Art Bell:  
 I understand it's extremely worrisome. Thank you very much. He mentioned the name, of course, of Nelson Mandela, and I think that the whole world had one about Nelson Mandela. I brought this up on the previous program. I was convinced that the press had reported Nelson Mandela as dead, and this was years and years ago. I recall being on the air one night and saying, or referencing the fact that Nelson Mandela had died, and I firmly believed that, and I firmly believed that I had heard that on the national news, and that was an accepted fact in my mind. And lo and behold, Nelson Mandela was very, very much alive. So
@@ -1958,10 +1970,22 @@ That's about the same speed as a router motor. You know, when you- if you're usi
 Right.
 
 [02:13:36] Caller 38 (Spirit Walker):  
-And you have to gear that up. And once you gear that up, the other half of that now that will begin to suck the energy into the cell. This will replace all the reactors. And then I don't know if you know. Okay, the dark matter.
+And you have to gear that up. And once you gear that up, the other half of that now that will begin to suck the energy into the cell. This will replace all the reactors.
+
+[02:13:47] Art Bell:  
+Wow.
+
+[02:13:49] Caller 38 (Spirit Walker):  
+And then I don't know if you know. Okay, the dark matter.
 
 [02:13:53] Art Bell:  
-Man, I've got another question. A couple of questions. Hold on. A couple of questions. How big is this thing that you built in diameter? Let's say.
+May I- I've got another question.
+
+[02:13:54] Caller 38 (Spirit Walker):  
+You don't- you don't have to-
+
+[02:13:55] Art Bell:  
+A couple of questions. Hold on. A couple of questions. How big is this thing that you built in diameter? Let's say.
 
 [02:14:03] Caller 38 (Spirit Walker):  
 Okay, the one that I made was almost 3 feet in diameter. It was just an experimental.
@@ -2242,7 +2266,13 @@ Hello.
 Hello.
 
 [02:27:27] Caller 43 (John):  
-Hey, Art. Roswells. Name's John. Thank you. I had an unusual experience. It was like a waking dream. I like you have always been interested in time travel, and well, the way it went down was these fellows that I guess you could say they exist somewhere in between the universes, and they were explaining to me how the time travel actually works. And these guys are basically there to make sure that you know things go according to plan. And what they do is they will pull a certain individual from one universe and have them go to another universe to time travel because if you time travel in the universe you are from, it doesn't really work because you are altering your own timeline and then it's automatically reset.
+Hey, Art. Roswells. Name's John.
+
+[02:27:30] Art Bell:  
+Thank you.
+
+[02:27:33] Caller 43 (John):  
+I had an unusual experience. It was like a waking dream. I like you have always been interested in time travel, and well, the way it went down was these fellows that I guess you could say they exist somewhere in between the universes, and they were explaining to me how the time travel actually works. And these guys are basically there to make sure that you know things go according to plan. And what they do is they will pull a certain individual from one universe and have them go to another universe to time travel because if you time travel in the universe you are from, it doesn't really work because you are altering your own timeline and then it's automatically reset.
 
 [02:28:24] Art Bell:  
 Did you experience this yourself?
@@ -2458,7 +2488,13 @@ Look, I just want that trucker from Georgia to know he's not alone. I'm a trucke
 Yes, sir.
 
 [02:40:03] Caller 47:  
-But we deliver grocery goods overnight, and normally I do between one and two runs a night. Well, this past February, I was on. I finished my second run, and I still had not… about four and a half hours left on my DOT clock, and they said, "Here, you've got to take this one down to Camden and Dover, Delaware, and I remember I said to my supervisor, I said, "There's no way I'm going to make it. It's not possible. There's no because it had to be. This was at 3 a.m. They hand me the paperwork and tell me it has to be there by five. We all knew it was not going to happen. We're located in central Pennsylvania. There's no possible way for it to happen. But I took the run. I figured okay, better late than never. At least they'll have their products. Right. Started my run, and the one thing I noticed was I could not get warm. I had the heater blaring in the truck. My whole body just tingled, and it was a weird feeling. And the other thing I noticed, a couple other things I noticed was there was no other traffic on the road, which is weird because I had to take the Pennsylvania Turnpike, and normally that's jammed around Philadelphia. Of course,
+But we deliver grocery goods overnight, and normally I do between one and two runs a night. Well, this past February, I was on. I finished my second run, and I still had not… about four and a half hours left on my DOT clock, and they said, "Here, you've got to take this one down to Camden and Dover, Delaware, and I remember I said to my supervisor, I said, "There's no way I'm going to make it. It's not possible. There's no because it had to be. This was at 3 a.m. They hand me the paperwork and tell me it has to be there by five. We all knew it was not going to happen. We're located in central Pennsylvania. There's no possible way for it to happen. But I took the run. I figured okay, better late than never. At least they'll have their products.
+
+[02:41:03] Art Bell:  
+Right.
+
+[02:41:04] Caller 47:  
+Started my run, and the one thing I noticed was I could not get warm. I had the heater blaring in the truck. My whole body just tingled, and it was a weird feeling. And the other thing I noticed, a couple other things I noticed was there was no other traffic on the road, which is weird because I had to take the Pennsylvania Turnpike, and normally that's jammed around Philadelphia. Of course,
 
 [02:41:32] Art Bell:  
 I would say that's really weird. Yes.
@@ -2548,7 +2584,19 @@ I have been waiting for years to thank you.
 For a minute there, I thought you were Edna.
 
 [02:45:40] Caller 49 (Shirley):  
-No, I'm sorry. Everybody says I'm everybody else, but last I checked, my name is Shirley. I'm a truck driver, and back in '89, when you was still back on AM radio, and I had to hunt from station to station. Right. Well, I was in Ohio. It's 55 mile an hour speed limit for trucks. I had lost you, and I was trying to find you. And I looked in my mirror, and blue, blue, blue. I got pulled over. The cop says, "What were you doing?" I said, "I lost Art Bell. I'm trying to listen to him." He says, "Oh my God, my grandmother loves you." And he says, "Come back to my squad car, and we'll find him." So we went back to the squad car, and he found the. Then gave me the channel to look for, and I said, "Okay, well, give me the ticket." He says, "I can't give you a ticket." He says, "My grandmother would kill me if I got a little man in trouble."
+No, I'm sorry. Everybody says I'm everybody else, but last I checked, my name is Shirley. I'm a truck driver, and back in '89, when you was still back on AM radio.
+
+[02:45:54] Art Bell:  
+Mm-hmm.
+
+[02:45:54] Caller 49 (Shirley):  
+And I had to hunt from station to station.
+
+[02:45:58] Art Bell:  
+Right.
+
+[02:45:58] Caller 49 (Shirley):  
+Well, I was in Ohio. It's 55 mile an hour speed limit for trucks. I had lost you, and I was trying to find you. And I looked in my mirror, and blue, blue, blue. I got pulled over. The cop says, "What were you doing?" I said, "I lost Art Bell. I'm trying to listen to him." He says, "Oh my God, my grandmother loves you." And he says, "Come back to my squad car, and we'll find him." So we went back to the squad car, and he found the. Then gave me the channel to look for, and I said, "Okay, well, give me the ticket." He says, "I can't give you a ticket." He says, "My grandmother would kill me if I got an Art Bell fan in trouble."
 
 [02:46:39] Art Bell:  
 That's funny.

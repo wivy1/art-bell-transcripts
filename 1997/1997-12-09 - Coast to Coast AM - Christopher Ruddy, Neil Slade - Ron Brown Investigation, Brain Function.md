@@ -1436,7 +1436,13 @@ Well, you only need a couple of milliamps of power. Okay. You turn on the juice 
 All right.
 
 [01:37:27] Neil Slade:  
-Okay. All right. And this is exactly what scientists did back in the '50s. Now, if you go to your local medical school library and you can look up the neurobiology of the amygdala or some other books which document these case histories, you'll find that scientists learned what happens when you stimulate the front part of the amygdala and what happens when you turn when you stimulate the back part of the amygdala. And the result is exactly the opposite. When the posterior portion of the amygdala is stimulated, it turns on reptilian brain behaviors and the attendant emotional emotions that go along with those behaviors.
+Okay.
+
+[01:37:28] Art Bell:  
+All right.
+
+[01:37:28] Neil Slade:  
+And this is exactly what scientists did back in the '50s. Now, if you go to your local medical school library and you can look up the neurobiology of the amygdala or some other books which document these case histories, you'll find that scientists learned what happens when you stimulate the front part of the amygdala and what happens when you turn when you stimulate the back part of the amygdala. And the result is exactly the opposite. When the posterior portion of the amygdala is stimulated, it turns on reptilian brain behaviors and the attendant emotional emotions that go along with those behaviors.
 
 [01:38:25] Art Bell:  
 Got you.
@@ -1733,7 +1739,13 @@ I've got you,
 Okay. One day you will click your amygdala forward, and you will the floodgates to your frontal lobes will open. And I mean, this is the historical experience that known in some circles as Nirvana, satori, born again. It's related to these historical types of things.
 
 [01:50:16] Art Bell:  
-All right, I'm going to lay something on you here, and at least get your reaction to it. Okay. I have interviewed many people who believe many things.
+All right, I'm going to lay something on you here, and at least get your reaction to it.
+
+[01:50:20] Neil Slade:  
+Okay.
+
+[01:50:21] Art Bell:  
+I have interviewed many people who believe many things.
 
 [01:50:24] Neil Slade:  
 Sure.
@@ -1820,7 +1832,13 @@ Sure.
 All right, then let us do that. First-time caller line, you're on the air with Neil Slade. Good morning.
 
 [01:55:50] Caller 1:  
-Hi, Art. Hi. The thing that I wanted to call in and say was his assertion that you can't use psychic abilities for evil or for you know reptile brain things. I don't think it's true because I'm a reformed criminal. I used to break into houses. I used to steal things, anything that wasn't nailed down. I used to sell drugs. I would use these things to keep myself from getting caught. I mean, you know, I would know when the police car was four blocks away, and I'd know to get out of the house. I'd know when the guy buying drugs from me wasn't, you know, really somebody who was buying drugs. I'd know it was an undercover cop. I'd say, Ah, no, no, I don't think I'll sell to you. You know, don't know what you're talking about. And it's, I mean, in my current job, I use it to drive away annoying customers. You know, that's not exactly a good act.
+Hi, Art.
+
+[01:55:51] Art Bell:  
+Hi.
+
+[01:55:52] Caller 1:  
+The thing that I wanted to call in and say was his assertion that you can't use psychic abilities for evil or for you know reptile brain things. I don't think it's true because I'm a reformed criminal. I used to break into houses. I used to steal things, anything that wasn't nailed down. I used to sell drugs. I would use these things to keep myself from getting caught. I mean, you know, I would know when the police car was four blocks away, and I'd know to get out of the house. I'd know when the guy buying drugs from me wasn't, you know, really somebody who was buying drugs. I'd know it was an undercover cop. I'd say, Ah, no, no, I don't think I'll sell to you. You know, don't know what you're talking about. And it's, I mean, in my current job, I use it to drive away annoying customers. You know, that's not exactly a good act.
 
 [01:56:45] Art Bell:  
 Well, are you sure that you were able to do that, or were you using a lower form of intuition?
@@ -2993,7 +3011,13 @@ Well, as I was said to a caller I think yesterday, I now have somebody who has s
 Well, I'm sure that those people are out there. You know, one of the greatest proponents of the Buddhist.
 
 [03:08:56] Art Bell:  
-Listen, sir, I would love. I wish we could continue, but my program is over. Okay, there is only time for you to say, you know, get the honors.
+Listen, sir, I would love. I wish we could continue, but my program is over.
+
+[03:09:01] Caller 20 (Haley):  
+Okay.
+
+[03:09:01] Art Bell:  
+There is only time for you to say, you know, get the honors.
 
 [03:09:05] Caller 20 (Haley):  
 Good night, everybody. You're listening to Art Bell from the Kingdom of Nye.

@@ -187,7 +187,13 @@ Sunday night.
 Sunday, I wouldn't jump too up and down up there. But it's nice to have a few days, and down here too. First weekend out of all recent memory, it's not going to rain. Hooray!
 
 [00:40:53] Caller 2 (Mike):  
-I bet Fritz is happy to hear that. I bet he has a speed dialer, Art. Anyway, also too, I want to say hi to all the people out in the lab there that are listening to the show tonight. I work for a major wholesaler. Won't say any names. Okay. We make manufacturer eyewear all night long. When get a chance to listen to your show, I've been with this outfit for a couple years now. I
+I bet Fritz is happy to hear that. I bet he has a speed dialer, Art. Anyway, also too, I want to say hi to all the people out in the lab there that are listening to the show tonight. I work for a major wholesaler. Won't say any names.
+
+[00:41:07] Art Bell:  
+Okay.
+
+[00:41:07] Caller 2 (Mike):  
+We make, manufacture eyewear all night long. When get a chance to listen to your show, I've been with this outfit for a couple years now. I
 
 [00:41:15] Art Bell:  
 You mean you make glasses, right?
@@ -196,7 +202,7 @@ You mean you make glasses, right?
 Yeah, prescription eyewear for major wholesaler. We're one of two labs on the west coast, and that's what we do all night. And guess what we have in use here? We have a Select-A-Tenna. One of our people has bought one of those. Probably
 
 [00:41:28] Art Bell:  
-Do me a favor. We tell the audience how well that thing works.
+Well, all right. Do me a favor, will you? Tell the audience how well that thing works.
 
 [00:41:32] Caller 2 (Mike):  
 It works great. We there's a lot of different machinery that performs various functions on the optical in the yeah noise reduction. And you have hum in some areas, some places where I work, I might get a lot of hum. And like, damn, it'll be a really good show. And if the gentleman who owns that is there and up and running, it intensifies the signal. Like he'll have it near a window or somewhere where there's not a lot of chill, and from like within about 100 feet or so or more, you will get it'll lock in on the signal. You don't have to have your radio plugged in anything or anything like that. I know, and it really makes a big difference. And so we've been using. It's been nice to have that when you're when you move around and do different things because one thing we're all allowed to do is wear our personal radios. And like if you were to walk in and take a tour, you'd see everybody a lot of people majority of people work and have their little personal radios. So when I first worked and there weren't too many when I first started work at this company there weren't very many listeners. And what I started doing is all the good shows that I would record. Someone would say, Hey, one day a fellow worker said, "You got anything good to listen to as far as on cassette?" I said, "Here, try this." And it was a previous show you had, and before, and guess what? Within a few weeks, before I knew it, people were coming up to me, "Hey, you got anything good to listen to?" Hey, hey, so and so told me about this tape, and he passed it on to me. And what would happen is they would just start passing around the tape.

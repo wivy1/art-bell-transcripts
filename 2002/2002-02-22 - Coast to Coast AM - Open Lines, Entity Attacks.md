@@ -199,10 +199,10 @@ All righty, but I'm a truck driver, and I was running up to Albany, Georgia, abo
 Right.
 
 [00:30:04] Caller 4 (Frank):  
-And it was about three o'clock in the morning. It's a four-lane road going into Albany. I was going about 60. No other cars on the road at all. And I saw this thing dart across the road at me. It must have been going about 60 miles an hour. And I had to literally stand up in my seat and look to my head to the window. And this thing was not human. It was. It
+And it was about three o'clock in the morning. It's a four-lane road going into Albany. I was going about 60. No other cars on the road at all. And I saw this thing dart across the road at me. It must have been going about 60 miles an hour. And I had to literally stand up in my seat and look to my head to the window. And this thing was not human. It was-
 
 [00:30:31] Art Bell:  
-That well now? Let me understand. You said in front of you. Do you mean that it just kind of cut across the road in front of you?
+It- That- Well, now, let me understand. You said in front of you. Do you mean that it just kind of cut across the road in front of you?
 
 [00:30:38] Caller 4 (Frank):  
 Right. As I was coming down the highway, it was it just darted out like it wanted me to see it.
@@ -1081,16 +1081,22 @@ It's that's right.
 How do you know that? How do you know that Bigfoot is not a caring, loving, intelligent, thinking, isolated beastie?
 
 [01:10:07] Caller 11 (J.C.):  
-Oh, and isn't that always the words they use to describe the poor Satan cast down so unfairly? Poor
+Oh, and isn't that always the words they use to describe the poor Satan cast down so unfairly? Poor Satan.
 
 [01:10:17] Art Bell:  
-J.C. Then why do we hear stories of Bigfoot families together, loving each other, caring for each other, and caring for their young?
+J.C., then why do we hear stories of Bigfoot families together, loving each other, caring for each other, and caring for their young?
 
 [01:10:25] Caller 11 (J.C.):  
-Have you ever heard of the Addams Family? Does that they were a family of Satan worshippers too?
+Well, have you ever heard of the Addams Family?
+
+[01:10:25] Art Bell:  
+Does that- Does that-
+
+[01:10:27] Caller 11 (J.C.):  
+They were a family of Satan worshippers too.
 
 [01:10:30] Art Bell:  
-Yeah, the Addams Family.
+Yeah, the Addams Family. Oh, God.
 
 [01:10:31] Caller 11 (J.C.):  
 And they seem to get along pretty well. Just a little misunderstood. A little bit sacrifice here and there.

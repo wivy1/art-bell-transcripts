@@ -371,10 +371,10 @@ Two years of age.
 Yes.
 
 [00:53:34] Art Bell:  
-Gosh, Ingo, I-
+Gosh, Ingo, I hardly-
 
 [00:53:35] Ingo Swann:  
-Hardly. Well, it got me in a lot of trouble, you know. I was began, as they say, manifesting phenomena that you weren't supposed to manifest in those days.
+Well, it got me in a lot of trouble, you know. I was began, as they say, manifesting phenomena that you weren't supposed to manifest in those days.
 
 [00:53:43] Art Bell:  
 Of what sort?

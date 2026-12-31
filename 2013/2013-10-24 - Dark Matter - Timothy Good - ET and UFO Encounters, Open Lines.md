@@ -1027,7 +1027,7 @@ Roswells, Art. Thanks. Yeah, back in 1999, I lived in Mount Vernon, Indiana. It 
 I actually, I kind of remember that.
 
 [01:51:02] Caller 6 (David):  
-Yes, and it and they described it the same way I'd always described it as a floating city block until that until I heard that guy describe it as a floating aircraft carrier, or I would say like a floating barge on a river, and it was amazing. And I could, you know, it was I could see the blue, I could see windows, I didn't see nobody, but I mean, it was just it wasn't very tall. It had to have little people in there because you know I could see that it was no wider than like a river barge, or the depth of it would be no deeper than a river barge. But it was
+Yes, and it and they described it the same way I'd always described it as a floating city block until that until I heard that guy describe it as a floating aircraft carrier, or I would say like a floating barge on a river, and it was amazing. And I could, you know, it was I could see the blue, I could see windows, I didn't see nobody, but I mean, it was just it wasn't very tall. It had to have little people in there because you know I could see that it was no wider than like a river barge, or the depth of it would be no deeper than a river barge. But it was all-
 
 [01:51:41] Art Bell:  
 So how little would the people have to be?

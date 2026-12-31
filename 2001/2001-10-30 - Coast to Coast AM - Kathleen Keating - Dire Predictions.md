@@ -392,10 +392,10 @@ Well, no, the Canadian intelligence agency, Canadian intelligence. That'd be CIA
 Well, I think it's called CSIS, but I'm not sure the name. But it's our intelligence agency that is equivalent to your folks listening in on people. Okay. Well, a big thank you. Well, well, welcome. Just so you know, it came in conversation and the point I'm getting up to here is that it was overheard by one of the people talking to somebody in Afghanistan that the action will occur next week, and this was prompted the warning last week. So the information is coming out, and at least you should know about this by tomorrow.
 
 [00:25:47] Art Bell:  
-All right. So in other words, next week meaning last week issued. So this week,
+All right. So in other words, next week meaning last week issued. So this week sometime.
 
 [00:25:52] Caller 7:  
-Sometime. Yeah, that something quote big down south is going to happen next week. That was what was overheard, and that I believe is what the information
+Yeah, that something quote big down south is going to happen next week. That was what was overheard, and that I believe is what the information
 
 [00:25:59] Art Bell:  
 Down south meaning.
@@ -404,10 +404,10 @@ Down south meaning.
 Well, we're in Canada. You're down south.
 
 [00:26:02] Art Bell:  
-Oh yeah, yeah, okay. Okay.
+Oh yeah, yeah, okay.
 
-[00:26:04] Caller 7:  
-Now the question I have here that's important, Art, and I wanted to bring it to your attention. And the first warning came out about the 19th and 20th of October. The first quote FBI warning that something's in that the Bin Laden said something.
+[00:26:03] Caller 7:  
+Okay. Now the question I have here that's important, Art, and I wanted to bring it to your attention. And the first warning came out about the 19th and 20th of October. The first quote FBI warning that something's in that the Bin Laden said something.
 
 [00:26:17] Art Bell:  
 Mm-hmm.
