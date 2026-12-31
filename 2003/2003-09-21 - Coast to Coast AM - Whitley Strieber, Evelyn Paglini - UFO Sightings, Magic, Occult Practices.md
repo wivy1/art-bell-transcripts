@@ -1876,16 +1876,16 @@ All right. All right. Thank you very much, Evelyn. What is the meaning of a pent
 [02:02:52] Evelyn Paglini:  
 Well, it is the four cardinal points. It represents earth, air, fire, and water.
 
-[02:03:04] Art Bell:  
+[02:02:59] Art Bell:  
 Really?
 
-[02:03:04] Evelyn Paglini:  
+[02:02:59] Evelyn Paglini:  
 And then spirit.
 
-[02:03:05] Art Bell:  
+[02:03:00] Art Bell:  
 Ah.
 
-[02:03:05] Evelyn Paglini:  
+[02:03:01] Evelyn Paglini:  
 It also represents the five physical senses, capped by the sixth sense or the opening of the crown chakra. When it is pointed up, it is the symbol of the pentacle, and in Wiccan terms, it is their symbol. When it is reversed, and it is two points up, that is considered, unfortunately, today's date, modern technology would call it the horn god or the symbol for Satanism. And so, when you are calling upon the dark forces, then you would use it in reverse.
 
 [02:03:42] Art Bell:  

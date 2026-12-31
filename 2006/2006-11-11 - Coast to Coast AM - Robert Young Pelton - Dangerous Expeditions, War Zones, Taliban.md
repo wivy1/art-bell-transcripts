@@ -146,31 +146,31 @@ Well, don't say it's nothing. There's a lot of relatives of dead soldiers listen
 [00:14:24] Caller 1 (Richard):  
 I mean, I saw what happened, Art. I you know, I was drafted in during the Tet Offensive in the infantry in the army.
 
-[00:14:26] Art Bell:  
+[00:14:31] Art Bell:  
 Yeah, I joined instead.
 
-[00:14:27] Caller 1 (Richard):  
+[00:14:32] Caller 1 (Richard):  
 And, you know, people to this day ask me sometimes to talk. I don't want to talk about it.
-
-[00:14:33] Art Bell:  
-I know.
-
-[00:14:33] Caller 1 (Richard):  
-I don't want to talk about it. There's nothing really nice I can say about the whole thing.
 
 [00:14:37] Art Bell:  
 I know.
 
 [00:14:38] Caller 1 (Richard):  
-You know, and it's-
-
-[00:14:39] Art Bell:  
-I know. I know.
-
-[00:14:40] Caller 1 (Richard):  
-War is a horrible, horrible situation.
+I don't want to talk about it. There's nothing really nice I can say about the whole thing.
 
 [00:14:41] Art Bell:  
+I know.
+
+[00:14:42] Caller 1 (Richard):  
+You know, and it's-
+
+[00:14:43] Art Bell:  
+I know. I know.
+
+[00:14:45] Caller 1 (Richard):  
+War is a horrible, horrible situation.
+
+[00:14:46] Art Bell:  
 Okay, sir, you're kind of proving my point. There's nothing good you can say about it, and I don't know what good you can ever say about any war. Maybe you know, save perhaps the Second World War, where we stopped somebody trying to take over the world. Don't know that there's anything good you can say about Vietnam, and I don't know that there's really anything good you can say about Iraq either. The only difference can be the way we end it.
 
 [00:15:11] Caller 1 (Richard):  

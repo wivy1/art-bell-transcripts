@@ -1353,10 +1353,10 @@ Doctor... Did you know Dr. Timothy Leary?
 [01:08:33] Fred Bell:  
 Yeah, I knew Timmy. Yeah, he was used to live here in Laguna. Yeah, I didn't know him the very early days, but I met him in the '70s.
 
-[01:08:40] Art Bell:  
+[01:08:42] Art Bell:  
 Uh-huh.
 
-[01:08:41] Fred Bell:  
+[01:08:42] Fred Bell:  
 Who I did a lot of lectures with the Whole Life Expo, and he'd always be there. You know, he also traveled with the Moody Blues too in the very beginning days. knew him knew him quite well.
 
 [01:08:51] Art Bell:  
@@ -1941,10 +1941,10 @@ Right.
 [01:36:24] Caller 8:  
 And so of course I was frozen in horror. I could have gotten up at any time and shut the TV off, but I mean I couldn't. I was like, oh my god. I was so...
 
-[01:36:34] Art Bell:  
+[01:36:35] Art Bell:  
 I know.
 
-[01:36:34] Caller 8:  
+[01:36:35] Caller 8:  
 Scared of that movie, you wouldn't believe it. So 2 o'clock in the morning, these people come home, and they are so drunk they can't drive me home.
 
 [01:36:43] Art Bell:  
@@ -2100,10 +2100,10 @@ All right, well if you've really got t-shirts, I'm expecting one.
 [01:41:02] Caller 9 (Tim):  
 You... It's on its way. Actually...
 
-[01:41:03] Art Bell:  
+[01:41:04] Art Bell:  
 Is it?
 
-[01:41:03] Caller 9 (Tim):  
+[01:41:04] Caller 9 (Tim):  
 There's two on the way.
 
 [01:41:05] Art Bell:  
@@ -2769,16 +2769,16 @@ Yeah, or if the company owns it, and they say we want to establish our own netwo
 [02:12:41] Art Bell:  
 Well, and that's why they would be doing it for money.
 
-[02:12:41] Caller 16:  
+[02:12:43] Caller 16:  
 Mm-hmm.
 
-[02:12:42] Art Bell:  
+[02:12:44] Art Bell:  
 So it's, you know, it's all-
 
-[02:12:43] Caller 16:  
+[02:12:45] Caller 16:  
 Well, it's an interesting-
 
-[02:12:44] Art Bell:  
+[02:12:46] Art Bell:  
 It's all money-driven.
 
 [02:12:47] Caller 16:  
@@ -4197,16 +4197,16 @@ Right. Well, I'm not sure that's totally unusual for a cat, but I understand. Ye
 [03:01:36] Caller 51:  
 Well, you know, and my dogs have too. They've been doing things that normal dogs don't do. You know, normally when animals get out of whack that way, that means that-
 
-[03:01:44] Art Bell:  
+[03:01:46] Art Bell:  
 Something's coming.
 
-[03:01:44] Caller 51:  
+[03:01:46] Caller 51:  
 They're feeling things that-
 
-[03:01:45] Art Bell:  
+[03:01:47] Art Bell:  
 Oh, it's true.
 
-[03:01:46] Caller 51:  
+[03:01:48] Caller 51:  
 We normally don't feel. I believe that the Japanese were the ones that came up with this theory about animals sensing a lot more than human beings.
 
 [03:01:57] Art Bell:  
@@ -4725,16 +4725,16 @@ That makes sense.
 [03:17:09] Caller 57 (Dwight):  
 And of course, the cell phone here I'm talking to you on and all that, but I don't listen to, uh, what's his name? Is his name Dave Nemo or whatever his name is?
 
-[03:17:18] Art Bell:  
+[03:17:20] Art Bell:  
 I don't know.
 
-[03:17:18] Caller 57 (Dwight):  
+[03:17:20] Caller 57 (Dwight):  
 Truckers-
 
-[03:17:20] Art Bell:  
+[03:17:22] Art Bell:  
 Truckers Network?
 
-[03:17:21] Caller 57 (Dwight):  
+[03:17:23] Caller 57 (Dwight):  
 Network or whatever.
 
 [03:17:24] Art Bell:  

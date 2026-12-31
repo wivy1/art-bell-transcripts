@@ -2050,10 +2050,10 @@ Yeah. Okay. Gotcha. Wildcard line, you're on the air with Dr. Joyce Hawkes. Hi.
 [02:22:01] Caller 4 (Mark):  
 Hi. Good morning, Art. Dr. Hawkes.
 
-[02:22:06] Joyce Hawkes:  
+[02:22:04] Joyce Hawkes:  
 Mm-hmm.
 
-[02:22:06] Caller 4 (Mark):  
+[02:22:04] Caller 4 (Mark):  
 This is Mark from Melbourne, Australia, and I've got a question to ask about.
 
 [02:22:10] Art Bell:  
