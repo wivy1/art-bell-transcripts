@@ -1240,23 +1240,44 @@ St. Louis, yes, sir.
 [01:22:34] Caller 4:  
 Great show, Art, Mr. Lewis, as usual. For what it's worth, the events in The Exorcist were based on events that happened at St. Louis University Hospital.
 
-[01:22:44] Art Bell:  
-Oh,
+[01:22:44] James R. Lewis:  
+Oh.
 
 [01:22:44] Caller 4:  
-It was a teenage boy instead of a teenage girl.
+And it was a teenage boy instead of a teenage girl.
+
+[01:22:49] James R. Lewis:  
+Uh-huh.
 
 [01:22:49] Art Bell:  
-Uh-huh. I'll be darned.
+I'll be darned.
 
 [01:22:50] Caller 4:  
 So let's throw that out just for information.
 
-[01:22:53] Art Bell:  
+[01:22:53] James R. Lewis:  
 Where would one look up the particulars on that? Is there like a book?
 
 [01:22:56] Caller 4:  
-Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those deals. But St. Louis University has a well-respected Catholic theology seminary there, so I might just go to the theology department and ask around about it.
+Well, I'll tell you what. I saw it on one of the afternoon tabloid shows.
+
+[01:23:00] James R. Lewis:  
+Oh.
+
+[01:23:01] Caller 4:  
+Hard Copy or
+
+[01:23:02] James R. Lewis:  
+Uh-huh.
+
+[01:23:02] Caller 4:  
+one of those deals. But St. Louis University has a well-respected Catholic theology seminary there, so
+
+[01:23:11] James R. Lewis:  
+Uh-huh.
+
+[01:23:12] Caller 4:  
+I might just go to the theology department and ask around about it.
 
 [01:23:16] Art Bell:  
 Boy, that's a good start. That's something. Thank you very much, St. Louis, Missouri.

@@ -2881,52 +2881,58 @@ I've got someone stuck in his window. He's trying to break into someone's house.
 [01:47:13] Unknown Speaker 17 (recording):  
 What's the address, sir? Do you know the address of the house?
 
-[01:47:28] Caller 13 (recording):  
+[01:47:15] Caller 13 (recording):  
 No, I don't. I'm calling from the house.
 
-[01:47:28] Unknown Speaker 17 (recording):  
+[01:47:17] Unknown Speaker 17 (recording):  
 How are we gonna find you?
 
-[01:47:29] Caller 13 (recording):  
+[01:47:18] Caller 13 (recording):  
 I'm stuck in the window.
 
-[01:47:32] Unknown Speaker 17 (recording):  
+[01:47:19] Unknown Speaker 17 (recording):  
 You're stuck in the window.
 
-[01:47:32] Caller 13 (recording):  
+[01:47:20] Caller 13 (recording):  
 Right.
 
-[01:47:33] Unknown Speaker 17 (recording):  
+[01:47:20] Unknown Speaker 17 (recording):  
 I thought you said somebody was breaking in there.
 
-[01:47:37] Caller 13 (recording):  
+[01:47:22] Caller 13 (recording):  
 Right. I'm breaking in now.
 
-[01:47:38] Unknown Speaker 17 (recording):  
+[01:47:23] Unknown Speaker 17 (recording):  
 You're breaking into your own house?
 
-[01:47:38] Caller 13 (recording):  
+[01:47:25] Caller 13 (recording):  
 No, I'm getting this away.
 
-[01:47:38] Art Bell:  
-Okay. That wasn't it.
+[01:47:28] Leland Gregory:  
+That wasn't it.
 
-[01:47:39] Leland Gregory:  
-Yeah, no, that wasn't it. I made a mistake. It's track eleven.
+[01:47:29] Art Bell:  
+Yeah, no, that wasn't it. That-
 
-[01:47:42] Art Bell:  
+[01:47:30] Leland Gregory:  
+I made a mistake. It's track eleven.
+
+[01:47:32] Art Bell:  
 It's track eleven, huh?
 
-[01:47:42] Leland Gregory:  
+[01:47:33] Leland Gregory:  
 Yes, sir.
 
-[01:47:42] Art Bell:  
+[01:47:34] Art Bell:  
 Okay. Track eleven, it is. Here we go.
 
-[01:47:42] Unknown Speaker 18 (recording):  
+[01:47:36] Leland Gregory:  
+Here we go.
+
+[01:47:37] Unknown Speaker 18 (recording):  
 Nine one one.
 
-[01:47:42] Caller 14 (recording):  
+[01:47:38] Caller 14 (recording):  
 Got my son and she won't let go.
 
 [01:47:43] Unknown Speaker 18 (recording):  

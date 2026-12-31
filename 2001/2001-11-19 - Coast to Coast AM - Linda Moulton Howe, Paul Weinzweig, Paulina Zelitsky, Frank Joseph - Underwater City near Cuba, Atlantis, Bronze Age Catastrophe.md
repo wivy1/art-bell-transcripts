@@ -74,7 +74,13 @@ Right, exactly. The shortcut is the shortcut to nowhere.
 Yeah, I'm with you, and I think I would be personally hesitant, as I have been, to use Mr. Gibbs' time machine or to use the highly modified chair that you see depicted on my website tonight. I would. I don't think I'd do it. However, one thing you can say about drugs would be, and of course it can be argued, but they do take you into a, surely a different, a very different place, like psychedelic drugs, for example.
 
 [00:25:29] Caller 2 (John):  
-Yeah, a jolt to let you know something's there, but beyond that, it's a killer. So it's dangerous, yes, extremely so.
+Yeah. It's a jolt to let you know something's there, but beyond that, it's a killer. So, you know.
+
+[00:25:35] Art Bell:  
+It's dangerous, yes.
+
+[00:25:36] Caller 2 (John):  
+Extremely so.
 
 [00:25:37] Art Bell:  
 And that might be exactly the parallel to this. I agree with you. I agree with you.

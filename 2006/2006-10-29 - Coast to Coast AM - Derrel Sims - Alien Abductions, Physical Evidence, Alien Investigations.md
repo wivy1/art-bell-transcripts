@@ -921,7 +921,25 @@ The 45% of the people that we have and I have over 1,000 cases worldwide. I do a
 All right. Why do you believe that is?
 
 [02:03:56] Derrel Sims:  
-We're not really sure. We there is a paper that was written by a genetic engineer that is rather remarkable. That paper that if anybody wants to email me, I'll be glad to send it to them. But it's basically entitled "The Irish, a Race Apart," and it shows how different that the Irish are opposed to other people in terms of genetics. We would only be guessing as to what some of the rationale for this is. In fact, Bob Bigelow asked me one time. He said, "Derrel," he said, "you seem to be able to find physical evidence," and he said, "and a lot more of it than anyone ever believed was out there." He said, "What do you give that credit to?" And I said, "Well, it certainly isn't any high IQ or anything, sir." He said. He laughed, and he said, "Then what is it?" And I said, "This may sound a little off center to you," I said, "But basically," I said, "if you'll get an Indian to hunt these guys," I said, "you'll do a lot better." And first time next one, you'll find them. You'll find evidence that you'll never find otherwise. I think
+We're not really sure. We there is a paper that was written by a genetic engineer that is rather remarkable. That paper that if anybody wants to email me, I'll be glad to send it to them. But it's basically entitled "The Irish, a Race Apart," and it shows how different that the Irish are opposed to other people in terms of genetics. We would only be guessing as to what some of the rationale for this is. In fact, Bob Bigelow asked me one time. He said, "Derrel," he said, "you seem to be able to find physical evidence," and he said, "and a lot more of it than anyone ever believed was out there." He said, "What do you give that credit to?" And I said, "Well, it certainly isn't any high IQ or anything, sir." He said. He laughed, and he said, "Then what is it?" And I said, "This may sound a little off center to you," I said, "But basically," I said, "if you'll get an Indian to hunt these guys," I said, "you'll do a lot better."
+
+[02:04:53] Art Bell:  
+Hmm.
+
+[02:04:54] Derrel Sims:  
+And I said-
+
+[02:04:54] Art Bell:  
+First time-
+
+[02:04:54] Derrel Sims:  
+Just takes one. You'll find them. You'll find-
+
+[02:04:57] Art Bell:  
+All right.
+
+[02:04:57] Derrel Sims:  
+evidence that you'll never find otherwise, I think.
 
 [02:04:59] Art Bell:  
 Brandon in North Carolina, you're on with Derrel Sims.
