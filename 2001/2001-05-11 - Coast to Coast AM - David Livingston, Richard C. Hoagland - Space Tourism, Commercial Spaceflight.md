@@ -866,7 +866,7 @@ Most of the good studies that I have seen say that we could have a passenger-cer
 Stay good and close to your phone for me, David.
 
 [01:20:59] David Livingston:  
-A spaceplane going up to low Earth orbit within 10 years, and right now there are no standards on how to certify a passenger-carrying spaceplane. But there are people at the FAA looking into this and trying to come up with standards, and there are people within the aerospace industry doing this.
+A passenger-certified spaceplane going up to low Earth orbit within 10 years, and right now there are no standards on how to certify a passenger-carrying spaceplane. But there are people at the FAA looking into this and trying to come up with standards, and there are people within the aerospace industry doing this.
 
 [01:21:17] Art Bell:  
 10 years, huh?
