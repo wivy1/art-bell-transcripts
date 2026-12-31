@@ -246,8 +246,8 @@ Exactly, and what I was telling Tom was when I one Saturday morning, when me and
 [00:34:54] Art Bell:  
 So whatever what was had substance, or it could not have blocked the light.
 
-[00:34:58] Caller 4 (James):  
-I mean, this had to have some type of substance, and it just it to talk about it now, it just kind of creeps me out. It's like sends a shiver up my spine. But I truly believe that not only was that house somewhat haunted, but my family, every house that I've lived in, has some type of activity in it, including the one I'm in now.
+[00:34:57] Caller 4 (James):  
+Oh, yeah. I mean, this had to have some type of substance, and it just it to talk about it now, it just kind of creeps me out. It's like sends a shiver up my spine. But I truly believe that not only was that house somewhat haunted, but my family, every house that I've lived in, has some type of activity in it, including the one I'm in now.
 
 [00:35:19] Art Bell:  
 Do you think it's you that's bringing the activity?
@@ -662,7 +662,13 @@ I'm glad to speak to you. This is the first time I've ever spoken to you. This w
 Yes.
 
 [01:28:16] Caller 13 (Rob):  
-Our family lived in Toronto. This is one very cold winter. Around 11, 11:30 at night, I got a phone call from my aunt asking to talk to my mother and asking the family to forgive her for all the problems she's hid in the black sheep of the family, and you know we told her we loved her and of course we forgive her. Man, it didn't make much sense, but you know how your families are when you have a black sheep that sort of wants to make up. We found out, Art, the next day, that my aunt had a heart attack and had fallen in the snow and had frozen to death that night.
+Our family lived in Toronto. This is one very cold winter. Around 11, 11:30 at night, I got a phone call from my aunt asking to talk to my mother and asking the family to forgive her for all the problems. She'd been the black sheep of the family, and you know we told her we loved her and of course we forgive her.
+
+[01:28:46] Art Bell:  
+Mm-hmm.
+
+[01:28:46] Caller 13 (Rob):  
+Man, it didn't make much sense, but you know how your families are when you have a black sheep that sort of wants to make up. We found out, Art, the next day, that my aunt had a heart attack and had fallen in the snow and had frozen to death that night.
 
 [01:29:12] Art Bell:  
 Oh my God!
@@ -680,10 +686,10 @@ Yeah.
 Got it. These kinds of things do happen, and it-I'm very curious. Everybody on the other side can avail themselves of electronic communication. There is something about electronic communication, whether it be a telephone or a computer or whatever it is, that seems to lend itself to those on the other side. Now, it may be that the only medium they avail themselves through some other means is electromechanic. Electromagnetic, rather. I'm sorry, and so perhaps they're able to manifest and use electronic things as a step that would be ahead of manifestation. That may take an awful lot of power, an awful lot of oomph, an awful lot of whatever it is you have or don't have enough of on the other side. I don't know. A wild card line one. You are on the air. Ghost to Ghost AM.
 
 [01:30:30] Caller 14:  
-Hello, Art. Hello there.
+Hello, Art.
 
-[01:30:31] Art Bell:  
-Yes. Hello.
+[01:30:30] Art Bell:  
+Hello there. Yes. Hello.
 
 [01:30:32] Caller 14:  
 Hi. Pleasure to talk to you tonight on Ghost to Ghost. I was working in a funeral home back in the late '70s. I was a teenager working part time after school, and worked 6 to midnight every night. I was there at night with a lady that was a licensed embalmer. I'll call her Dorothy. We had one body in the prep room that night, and he was a biker of some repute in the local area, supposedly into Satanism and other unsavory things.
@@ -740,10 +746,22 @@ Yeah, where you just kind of let your hand move.
 Yes.
 
 [01:35:02] Caller 15 (Jan):  
-So, you know, I never really thought anything of it. So this one time, the last time actually I ever did it, because of this incident, I noticed that when I did it, it was kind of like when you do a Ouija board, it kind of moves around in a circular kind of figure eight pattern, and then it moves around. Well, the pencil starts moving like that, but then it started going faster and faster and faster, and I thought, okay. And then it just started like digging into the paper, and I thought, okay, this is kind of weird. I'm going to stop, and my hand wouldn't stop. It just kept digging harder and harder in a figure eight pattern into the paper, and it was kind of freaking me out. So I thought, I'm going to stop now, and my hand wouldn't stop. It was like it wasn't my hand anymore, so I had to physically grab it with my left hand, and it was still trying to move, regardless of what I was doing. So I finally just called out and said, "I don't want you here. I want you to go away," and I had to say it a couple of times before I felt like whatever it was, let go of my hand. And it wasn't really that I felt anything holding my hand. It was almost like kind of a tingle.
+So, you know, I never really thought anything of it. So this one time, the last time actually I ever did it, because of this incident, I noticed that when I did it, it was kind of like when you do a Ouija board, it kind of moves around in a circular kind of figure eight pattern, and then it moves around. Well, the pencil starts moving like that, but then it started going faster and faster and faster, and I thought, okay. And then it just started like digging into the paper, and I thought, okay, this is kind of weird. I'm going to stop, and my hand wouldn't stop. It just kept digging harder and harder in a figure eight pattern into the paper, and it was kind of freaking me out. So I thought, I'm going to stop now, and my hand wouldn't stop. It was like it wasn't my hand anymore, so I had to physically grab it with my left hand, and it was still trying to move, regardless of what I was doing. So I finally just called out and said, "I don't want you here. I want you to go away," and I had to say it a couple of times before I felt like whatever it was, let go of my hand. And it wasn't really that I felt anything holding my hand. It was almost like-
+
+[01:36:11] Art Bell:  
+No, I'm with you.
+
+[01:36:11] Caller 15 (Jan):  
+Kind of a tingle.
 
 [01:36:13] Art Bell:  
-What happened is you invited something in. It came in. Yeah, it took control, and it didn't want to let go.
+What happened is you invited something in. It came in.
+
+[01:36:16] Caller 15 (Jan):  
+Yeah, I never had-
+
+[01:36:17] Art Bell:  
+It took control, and it didn't want to let go.
 
 [01:36:20] Caller 15 (Jan):  
 Yeah, but the weird thing was right after that happened, and it was like the moment I kind of decided I wasn't ever going to do it again. This secondhand bookstore chain here that I go to, the one that I was going to most often, they had the sci-fi fantasy books next to the occult section, and it just happened that right after that, I went to the bookstore like a few days later or something, and I happened to look at the occult section since it was right there, and there was this book that caught my eye, and I can't remember the exact title, but it was something about symbology or something. So I opened it up and I was skimming through it, and like the second part that the book fell open, it said something about if you're doing spirit writing and you get a figure eight, you got an evil spirit.
@@ -839,7 +857,7 @@ Yeah. Well, they jumped up out of bed and headed towards the hallway to, you kno
 Oh my God!
 
 [01:49:41] Caller 19 (Rebecca):  
-And she was convinced that the devil had come to collect.
+And she was convinced that the devil had come to collect. So I still get chills.
 
 [01:49:46] Art Bell:  
 Never, ever, ever say anything like that.
@@ -1014,11 +1032,11 @@ Well, what happened was after we did what this-I'll use the term-recipe called f
 [02:10:07] Art Bell:  
 And so, what happened to these people?
 
-[02:10:08] Caller 24 (Tim):  
-Astroth?
+[02:10:07] Caller 24 (Tim):  
+To a god by the name of Astroth?
 
 [02:10:10] Art Bell:  
-What happened to these people?
+Uh-huh. What happened to these people?
 
 [02:10:12] Caller 24 (Tim):  
 Well, what happened is strangely enough, I'm friends with actually one of these people still. He's still alive. But what happened was, we came to about an hour after we had started this ritual and realized, holy cow, and saw this kind of misty, kind of cool, weird feeling, and it seemed like something had happened. And what had happened, in the long run, to get to what you're asking, is one of the guys. Again, this was supposedly to create some sort of a blood curse on this victim that you-
