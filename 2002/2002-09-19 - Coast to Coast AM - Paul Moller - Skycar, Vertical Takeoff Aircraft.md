@@ -431,7 +431,7 @@ So, like Mercedes are cheaper, even, huh?
 Yeah, actually, it's a mid-priced Mercedes, I suppose.
 
 [00:55:14] Art Bell:  
-Mid-priced Mercedes, and for that money, you might get something that looks like the M400. I mean, is that?
+Mid-priced Mercedes, and for that money, you might get something that looks like the M400? I mean, is that...
 
 [00:55:22] Paul Moller:  
 Yeah, it would be. It would be a four-passenger vehicle. It would be. We would obviously be building two-passenger and six-passenger vehicles, which is pretty much the maximum you can build.
