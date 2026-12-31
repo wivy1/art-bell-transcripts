@@ -1253,7 +1253,7 @@ I was wondering if you were planning on opening your timeline ever again.
 Of course.
 
 [01:58:00] Caller 7:  
-You are.
+You are?
 
 [01:58:00] Art Bell:  
 Of course, I, you know, never say never. I have learned.
