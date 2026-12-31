@@ -1559,7 +1559,7 @@ Anytime I get tired out here on the road, I, even if I'm not done driving for th
 Good for you. I appreciate the call. That's really scary stuff. Really scary stuff. If I were a trucker, boy, I don't know how I could deal with a dream like that. I really don't. Kentucky and Sam. Hi.
 
 [02:26:53] Caller 6 (Sam):  
-Hi. My name is Sam. I had experiences in that twilight that y'all were talking about earlier, was in having a contemplating like meditation, and I guess I closed my eyes and I thought I was dreaming. I looked around and I was me, but it was almost like it was a different reality. And when I realized that I was in this other like space, that's when I came back. And I don't- was that a dream or was I, you know, in the astral plane or- because it was real? I could feel the you know winds and I could see the plants moving and it was really detailed.
+Hi. My name is Sam. I had experiences in that twilight that y'all were talking about earlier, where I was in- having a contemplating, like, meditation, and I guess I closed my eyes and I thought I was dreaming. I looked around and I was me, but it was almost like it was a different reality. And when I realized that I was in this other like space, that's when I came back. And I don't- was that a dream or was I, you know, in the astral plane or- because it was real? I could feel the you know winds and I could see the plants moving and it was really detailed.
 
 [02:27:34] Nicole Sebastian:  
 It sounds like soul travel to me. Michael?

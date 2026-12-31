@@ -530,7 +530,13 @@ Oh, sure. If you're game, let's do, brother.
 Ah, yes, indeed. Let's do it.
 
 [00:35:52] David John Oates:  
-Oh, that would be a bonanza. I, my reverse machine will burst in flames. I think. Will go into okay. I'll go and do that next week. I someone actually emailed me this morning, and I didn't respond to him. He lived fairly close to me, and had a tape of it, and I just didn't have time to even. I was so busy getting ready for tonight. And
+Oh, that would be a bonanza. I, my reverse machine will burst in flames, I think. But we will go into-
+
+[00:36:01] Art Bell:  
+Oh, David.
+
+[00:36:03] David John Oates:  
+Okay. I'll go and do that next week. I someone actually emailed me this morning, and I didn't respond to him. He lived fairly close to me, and had a tape of it, and I just didn't have time to even. I was so busy getting ready for tonight. And
 
 [00:36:15] Art Bell:  
 All right, we'll take him take advantage of the offer.
@@ -569,7 +575,13 @@ Maybe you have a reverse gene.
 Well, I was my whole family was raised. Well, was my whole family for the last three generations lived in and was raised in a town called Glenelg, which is spelled G L E N E L G, exactly the same forwards as it is backwards, and which is fascinating too. And my speech stutter. You know, reversals occur more primarily in stutters and pauses of language, and so yeah, I have a very strong belief that I was born for this. It's in my genes. It's in my heritage. It's in everything about me. And
 
 [00:38:11] Art Bell:  
-All right, at the time you did these reversals, though your and this will send chills down your spine, folks. These were how old? Three and four months.
+All right, at the time you did these reversals, though, your chil- and this will send chills down your spine, folks.
+
+[00:38:16] David John Oates:  
+Yeah.
+
+[00:38:16] Art Bell:  
+These were how old? Three and four months?
 
 [00:38:19] David John Oates:  
 Yeah, well, the first I'm about to play is at seven months. That's the one I've got queued up.
@@ -1492,10 +1504,10 @@ Exactly.
 And that that would I think explain the claim of illegality.
 
 [01:41:56] David John Oates:  
-Exactly correct. I'd like to see a lawsuit challenging this and
+Exactly correct. I'd like to see a lawsuit challenging this and see what-
 
 [01:42:00] Art Bell:  
-And have David Oates in court with his reverse speech to prove it, huh?
+Yeah, and have David Oates in court with his reverse speech to prove it, huh?
 
 [01:42:04] David John Oates:  
 Well, I don't think we'll wreak the court for a while. But anyway, this next one is a little bit of a mystery. Someone may know this actually refers to a name. I'm not too sure what it means, but let's play it anyway.
@@ -2002,10 +2014,13 @@ Oh, I'm sorry. Okay, I was rushing through.
 No, no, no, no. Go ahead with another one. We've got time before the top of the hour, but this is radio, not TV.
 
 [02:08:42] David John Oates:  
-Right. Okay, then let's look at or let's look at this one here. We're just going to load this one up, and once again, people can go to my website. And half the reversals are up now. I didn't have time to put the rest up. They'll be up by Monday. All right. Mark
+Right. Okay, then let's look at or let's look at this one here. We're just going to load this one up, and once again, people can go to my website. And half the reversals are up now. I didn't have time to put the rest up. They'll be up by Monday.
+
+[02:08:57] Art Bell:  
+All right.
 
 [02:08:59] Philip J. Corso (recording):  
-On that. We always we used to discuss if they fight a war against us, are they going to fight on our level or their level?
+Mark on that. We always we used to discuss if they fight a war against us, are they going to fight on our level or their level?
 
 [02:09:06] David John Oates:  
 And he's talking about if the aliens would fight a war, they going to fight on our level or their level? And backwards, he says doubtful they'll give us that. And I think he's referring to they won't fight it on our level. They're not going to give us that glory. Now, forget us up. Now, forget us up.
@@ -2035,7 +2050,7 @@ Oh no, you don't. No, you don't. Here's how I hang people up, David. A extremely
 You have no idea how hard a time it was to find this reggae version of this song. It drives me crazy. It goes around and around in my head. So even when I'm not on the air, sometimes I just play it until I my ears begin to bleed.
 
 [02:13:04] Art Bell:  
-All right, now I we're going obviously to NASA, and what we are going to do in the next little while is to play you reversals from a press conference that was just held the other day. You know they've been having a series of press conferences since Sojourner bounced its way under the Martian surface.
+All right, now I we're going obviously to NASA, and what we are going to do in the next little while is to play you reversals from a press conference that was just held the other day. You know they've been having a series of press conferences since Sojourner bounced its way onto the Martian surface.
 
 [02:13:22] David John Oates:  
 Correct.
@@ -2062,7 +2077,7 @@ This was July 31st. That was just yesterday.
 All right. Boy, you did some fast work, didn't you?
 
 [02:14:28] David John Oates:  
-Oh yes, I did. And we're going to start with this conference now. Is he's talking about there? As we know, they haven't had any problems so far. There be no computer resets, etc.
+Oh yes, I did. And we're going to start with this conference now with, he's talking about there's been no- they haven't had any problems so far. There be no computer resets, etc.
 
 [02:14:42] Unknown Speaker 2 (recording):  
 There have been no computer resets that plagued us earlier in the mission, and there have been no significant communication problems that also we had some difficulties with earlier.
@@ -2786,13 +2801,7 @@ I'd say, "Dang." Yeah, I go. And probably in Arkansas, they say "Dang."
 I'm sure you're probably correct, and that's an accent type of thing, you know.
 
 [02:46:52] Art Bell:  
-David, could I mess you up using something like this? Would this mess you up, David, or would you be able to deal with it?
-
-[02:47:03] Art Bell:  
-I suppose I ran it the other way.
-
-[02:47:07] Art Bell:  
-Suppose I got even deeper and deeper and deeper and deeper and deeper. In other words, could you deal with that?
+David, could I mess you up using something like this? Would this mess you up, David, or would you be able to deal with it? I suppose I ran it the other way. Suppose I got even deeper and deeper and deeper and deeper and deeper. In other words, could you deal with that?
 
 [02:47:16] David John Oates:  
 Oh, I can deal with that. I can still understand what you're saying, and as we proved on the Victor one, you can actually get reversals on that too.

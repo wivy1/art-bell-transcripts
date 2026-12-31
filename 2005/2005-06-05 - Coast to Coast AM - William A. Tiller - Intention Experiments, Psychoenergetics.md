@@ -2092,7 +2092,13 @@ But it is. The dilemma is if it's well beyond the prevailing paradigm.
 Might as well be science, but- Magic.
 
 [02:07:00] William A. Tiller:  
-Yes, you really have to use those words because only then can you understand why people are rubbing their heads so much and that they can't really accept it easily because to them they're stuck in a particular mindset and they just have to look at it as magic. They just can't believe it. That's the problem. But it's a very human thing, I believe.
+Yes, you really have to use those words because only then can you understand why people are rubbing their heads so much and that they can't really accept it easily because to them they're stuck in a particular mindset,
+
+[02:07:19] Art Bell:  
+Mm-hmm.
+
+[02:07:19] William A. Tiller:  
+and they just have to look at it as magic. They just can't believe it. That's the problem. But it's a very human thing, I believe.
 
 [02:07:30] Art Bell:  
 Perhaps so. But if there again, if there is evidence at the level that you claim,

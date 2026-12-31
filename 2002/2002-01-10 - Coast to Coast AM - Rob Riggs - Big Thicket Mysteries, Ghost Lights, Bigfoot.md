@@ -116,7 +116,13 @@ Okay.
 This is roughly between the Trinity River, the lower Trinity River, which is just east of Houston, about to the Louisiana border. And it's the region is about 60, 70 miles wide and about the same distance north to south, and it encompasses the two biggest river swamp systems in East Texas and many bayous, marshes.
 
 [00:06:12] Art Bell:  
-Oh, I want to stop you. Yes, for just one moment.
+Oh, I want to stop you.
+
+[00:06:14] Rob Riggs:  
+Yes.
+
+[00:06:14] Art Bell:  
+For just one moment.
 
 [00:06:15] Rob Riggs:  
 Yes.
@@ -251,10 +257,10 @@ Yep. Well, now what I was going to say about these Karankawas is that, and many 
 Well,
 
 [00:14:02] Rob Riggs:  
-It could look like it. Now, I have had sightings in the Big Thicket of people describing that.
+It could look like it. Now, I have had sightings in the Big Thicket of people describing-
 
 [00:14:08] Art Bell:  
-Would be if I recovered from my heart bleed.
+That would be if I recovered from my heart attack. Believe me.
 
 [00:14:12] Rob Riggs:  
 Yes, I have had people in a particular area, near the mouth of the Trinity River and the Trinity Swamps. There have been a number. I've had several independent reports of people seeing what they described, what looked, what sounds like Karankawa Indians. Now, there have even been some investigators. I believe it was, well, John Green, some of the early Bigfoot investigators, who have suggested that the Karankawas may have actually have migrated to the Pacific Northwest, and that what we're seeing is and thinking our Bigfoot may actually be survivors of the Karankawa tribe.
@@ -410,7 +416,13 @@ Sure, I know Loren.
 Yeah, and Paul Devereux and David Clarke and the Bords from England, and Dr. Michael Persinger from Canada. And these are all people that I've either studied and or corresponded with, and have gotten to be friends with. There's a substantial body of evidence in this regard, and this has led some people, like Dr. Persinger, to basically dismiss the things as hallucinatory. I don't. I can't dismiss them as hallucinatory because there's too much physical evidence. That is, you know, footprints. There have been recorded footprints of the Big Thicket Wildman and Bigfoot, you know, all over. And there are some. Apparently, there are some hair samples, you know. And this phenomenon, by the way, is international. I'm corresponding with a wildlife biologist from Russia. There's a long tradition of, and they actually call it Wildman there too, and in China in the remote areas.
 
 [00:27:34] Art Bell:  
-Help me out here. Yes, they have retrieved hair, and I have heard that in a number of tests, it simply comes back no known mammal,
+Help me out here.
+
+[00:27:35] Rob Riggs:  
+Yes.
+
+[00:27:35] Art Bell:  
+They have retrieved hair, and I have heard that in a number of tests, it simply comes back no known mammal,
 
 [00:27:46] Rob Riggs:  
 Right.
@@ -500,7 +512,13 @@ All right,
 And there are a number of them also are in the U.K., and they are they're all around the world.
 
 [00:33:56] Art Bell:  
-Okay, let me lay something on you. Okay, let's see if this makes any sense to you.
+Okay, let me lay something on you.
+
+[00:33:58] Rob Riggs:  
+Okay.
+
+[00:33:59] Art Bell:  
+And let's see if this makes any sense to you.
 
 [00:34:01] Rob Riggs:  
 Okay,
@@ -749,10 +767,22 @@ It actually had it actually has different phases that it can you know that it ca
 Who caught these photographs as it manifested like this? Wow.
 
 [00:41:02] Rob Riggs:  
-My friend Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this. This is really interesting. We went to the ghost road, and drove about halfway down the length. And in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
+My friend Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this. This is really interesting. We went to the ghost road, and drove about halfway down the length. And in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies of-
 
 [00:41:37] Art Bell:  
-Hold your story. Hold your no. Hold your story right there. It'll be a cliffhanger during the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `mysteriousdimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
+Hold your story. Hold your- no, hold your story right there.
+
+[00:41:41] Rob Riggs:  
+Yeah.
+
+[00:41:41] Art Bell:  
+It'll be a cliffhanger
+
+[00:41:43] Rob Riggs:  
+Okay.
+
+[00:41:43] Art Bell:  
+During the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `mysteriousdimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
 
 [00:43:57] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -938,7 +968,13 @@ Yes. And traditionally, there are places around the country where this is the ca
 Have you ever heard or seen one of these creatures?
 
 [00:52:15] Rob Riggs:  
-Yeah, I have heard it. Yes, you have heard it, and I have interviewed about 15 or 20 people who have actually seen it and or heard it. In 1988.
+Yeah, I have heard it, yes.
+
+[00:52:17] Art Bell:  
+You heard it.
+
+[00:52:18] Rob Riggs:  
+And I have interviewed about 15 or 20 people who have actually seen it and or heard it. In 1988.
 
 [00:52:28] Art Bell:  
 Excuse me, but you've personally heard it.
@@ -1595,7 +1631,10 @@ Right here.
 Yeah. So you go right ahead.
 
 [01:27:26] Caller 1:  
-Well, actually, I'm in San Marcos, which is right down the road. But I was just actually, I'm in Buda, which is almost in San Marcos.
+Well, actually, I'm in San Marcos, which is right down the road. But I was just-
+
+[01:27:29] Rob Riggs:  
+Actually, I'm in Buda, which is almost in San Marcos, so-
 
 [01:27:32] Art Bell:  
 Well, there you go. There you go.
@@ -1862,13 +1901,25 @@ So that would be our only hope in terms of investigation. The shaman, for exampl
 I think so, and you know what this shows is that those, is that these other worlds can have physical contact with this world. This is not just a, you know, like dreaming or imagining or visualizing. You know, this is real physical stuff.
 
 [01:38:51] Art Bell:  
-Well, you've got to wonder with the number of people that disappear every year. Certainly, there's plenty of this world explanation for why people disappear, but then there's no doubt plenty that cannot be explained in that way. And who is to say that some have not crossed from here to another world? And
+Well, you've got to wonder with the number of people that disappear every year. Certainly, there's plenty of this world explanation for why people disappear, but then there's no doubt plenty that cannot be explained in that way. And who is to say that some have not crossed
+
+[01:39:09] Rob Riggs:  
+Mm-hmm.
+
+[01:39:10] Art Bell:  
+From here to another world? And
 
 [01:39:13] Rob Riggs:  
 Possibility, and the only ones we hear from are the ones that got away.
 
 [01:39:18] Art Bell:  
-Yeah, that's right. Not the ones that got there. East of the Rockies, You're on the air with Rob Riggs. Hello.
+Yeah, that's right. Not the ones that
+
+[01:39:20] Rob Riggs:  
+Uh-huh.
+
+[01:39:21] Art Bell:  
+That got there. East of the Rockies, you're on the air with Rob Riggs. Hello.
 
 [01:39:25] Caller 3 (Travis):  
 Hi, my name's Travis. I'm calling from Conroe, Texas.
@@ -2125,7 +2176,7 @@ Oh, I see.
 And you know, I'd like to show some of these book distributors the emails I'm getting from all over North America.
 
 [01:48:28] Art Bell:  
-Well, why don't? What would do it?
+Well, why don't you? What would- do it!
 
 [01:48:30] Rob Riggs:  
 Yeah, but it is available on `amazon.com`, and you could go to any bookstore in the country and order it. It is available through the book distributors.
@@ -2479,10 +2530,19 @@ I sure was. I in fact I made it a point to go out there tonight because I'd neve
 So you wanted to listen to the show from there?
 
 [01:59:55] Caller 9:  
-Exactly. That's great.
+Exactly.
 
-[01:59:56] Art Bell:  
-Well, that's great. You Texans really are a different breed, aren't you?
+[01:59:56] Rob Riggs:  
+That's great.
+
+[01:59:57] Art Bell:  
+Well, you-
+
+[01:59:57] Rob Riggs:  
+That's great.
+
+[01:59:58] Art Bell:  
+You Texans really are a different breed, aren't you?
 
 [02:00:00] Rob Riggs:  
 Let me tell you all this story. I had a guy call in when I was doing a show down there, and he had heard about the Bragg light, and he was dating a girl that lived over in Batson, and they would drive right by Bragg Road when they were going to church. So one night he said, "Well, let's go on down there." So they go down there. They get out on the road, and the girl is kind of freaking out, and so she's wanting the guy to leave.

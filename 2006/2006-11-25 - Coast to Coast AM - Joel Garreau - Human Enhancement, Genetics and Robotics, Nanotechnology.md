@@ -533,7 +533,13 @@ Okay. Then, you know, when they finally figured out what the brain was doing and
 Okay, so what they were doing was back engineering the effect they were observing from the neurons that were firing.
 
 [01:10:32] Joel Garreau:  
-Right. And then just to be cool about it, they put the signal on the internet and piped it up 600 miles north to MIT, and there was a robotic arm, and you know, and they piped the signal into the robotic arm, and the robotic arm began to dance in exactly the same fashion as her arm would have been moving had she been using her arm to play her computer game, and so I would submit that if you've got a monkey that can control a robotic arm 600 miles away with her thoughts, that you've got a telekinetic monkey, and in 2004 we had the first human who was wired this way. His name is Matthew Nagle, and Matthew's not the world's sweetest guy. He got involved in a knife fight, and he ended up getting his spinal cord severed. So he's locked up from the neck down. So he volunteered for a similar procedure, and they put one of these implants in his brain, and he became the first human to send an email with his thoughts in 2004. And he too can control a robotic arm. Now you may wonder, you know, why would you want to do this to a monkey or to a human?
+Right. And then just to be cool about it, they put the signal on the internet and piped it up 600 miles north to MIT, and there was a robotic arm, and you know, and they piped the signal into the robotic arm, and the robotic arm began to dance in exactly the same fashion as her arm would have been moving had she been using her arm to play her computer game, and so I would submit that if you've got a monkey that can control a robotic arm 600 miles away with her thoughts, that you've got a telekinetic monkey, and in 2004 we had the first human who was wired this way. His name is Matthew Nagle, and Matthew's not the world's sweetest guy. He got involved in a knife fight, and he ended up getting his spinal cord severed. So he's locked up from the neck down. So he volunteered for a similar procedure, and they put one of these implants in his brain, and he became the first human to send an email with his thoughts
+
+[01:11:35] Art Bell:  
+Wow.
+
+[01:11:35] Joel Garreau:  
+in 2004. And he too can control a robotic arm. Now you may wonder, you know, why would you want to do this to a monkey or to a human?
 
 [01:11:46] Art Bell:  
 Well, because you could wire up a pilot who could then control his plane with thought instead of having to move an arm, for example, and the seconds or microseconds involved, and the difference could be the difference between getting shot down and shooting the other guy down.

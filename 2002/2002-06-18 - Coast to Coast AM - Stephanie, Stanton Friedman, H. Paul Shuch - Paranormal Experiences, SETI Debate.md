@@ -1695,7 +1695,7 @@ You're a cherry picker too, Stan, right?
 Well, I guess you'd have to say yes, Art. I was raised Jewish as well, sang in the choir, you know, the whole business. And my notion-I think it's an insult to the concept of God to think of one little planet, and this is it, and that's all there is, and that's all he's managed to do. Because then he's been a failure. If you look at us, a primitive society, major activity, tribal warfare. My goodness, this is God. But if you look at it as this is an aberrant place that has missed the way, when I said before, primitive society, then it takes on a different you. And you know these are interesting times with what's happening in the Middle East and with everybody invoking God. Most of the world's problems right now seem to be sort of religion based, whether it's India, you know, or the Middle East. And Ireland is simmered down a little bit, but there are serious problems all over the world that have to do with: Is there a God, and whose side is he on or she on? So that's an area that I tend to stay away from only because what can I do about it?
 
 [01:38:00] Art Bell:  
-Well, it might come back to the ET question because considering our present behavior, would any civilization that advanced consider contacting us or quarantining?
+Well, it might come back to the ET question because considering our present behavior, would any civilization that advanced consider contacting us or quarantining us?
 
 [01:38:18] Stanton Friedman:  
 I think quarantining.
@@ -1776,10 +1776,22 @@ Well, Stan and I have some disagreements also. I think SETI, like all science, d
 That's the key point in my article about *UFOs: Challenge to SETI Specialists*, is that all the SETI people, the SETI Institute people, if you will, present company accepted, however you want to put that, ignore the facts about flying saucers. They all mention flying saucers. UFO shows up in all all the books, but never with any reference to the huge amount of data. They're proclamations without a basis. And as a scientist, I am personally affronted when scientists make proclamations without having done their homework. It's easy to say there is no evidence or the evidence isn't convincing without dealing with that evidence. What meaning do those claims have? None, as far as I'm concerned. Other words, if you look at the references given, I reference SETI stuff because I try to pay attention to it. I'm interested in the search for extraterrestrial intelligence. When they talk about UFOs, they don't reference any of the large-scale scientific studies. That's one of my pet peeves. If you're going to talk about make a pronouncement from on high because your professor so and so, doctor so and so, whatever, editor so and so, they're just as bad. Then you should study the evidence first. Personal opinions aren't the same as professional opinions, to my mind, anyway.
 
 [01:47:05] H. Paul Shuch:  
-That is why, and precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the UFO field charlatans, and of course there are in the SETI field as well. So we have to be very careful when we analyze data.
+That is why, and precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the UFO field charlatans, and of course there are-
+
+[01:47:18] Stanton Friedman:  
+Of course.
+
+[01:47:19] H. Paul Shuch:  
+There are in the SETI field as well. So we have to be very careful when we analyze data,
+
+[01:47:22] Stanton Friedman:  
+Hey, what did you just say?
+
+[01:47:23] H. Paul Shuch:  
+Whose data we're looking at.
 
 [01:47:24] Stanton Friedman:  
-Hey, what did you just say? You mean there are charlatans?
+What did you just say? You mean there are charlatans in SETI?
 
 [01:47:27] H. Paul Shuch:  
 There, you said yourself that there are charlatans in the UFO field.
@@ -1812,7 +1824,13 @@ And we als- but we also found out, and here's, here's the key thing, that those 
 All right. Let me quickly read from abcnews dot com. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit 3 trillion miles away. This comes from two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long period comets that originate from an icy cloud of debris far, far beyond Pluto. "We were driven to this by rejecting everything else we could think of," according to the University of Louisiana physicist Daniel Whitmire.
 
 [01:50:19] H. Paul Shuch:  
-Well, that's interesting, Art, because that's consistent with the Nemesis theory that's been articulated for the last 25 years or so by Muller at the University of California at Berkeley.
+Well, that's interesting, Art, because that's consistent with the Nemesis theory that's been articulated for the last 25 years or so by-
+
+[01:50:26] Art Bell:  
+Or Planet X.
+
+[01:50:27] H. Paul Shuch:  
+By Muller at the University of California at Berkeley.
 
 [01:50:29] Art Bell:  
 Yeah.

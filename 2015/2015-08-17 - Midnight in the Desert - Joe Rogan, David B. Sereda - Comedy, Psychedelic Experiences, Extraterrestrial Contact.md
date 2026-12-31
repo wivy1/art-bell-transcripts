@@ -110,7 +110,7 @@ Yeah,
 I know. It's a problem. It is a problem in ufology and all over the paranormal. But still, I'm one of those people who I want to believe there is something more. There has to be something more, I think. And
 
 [00:07:15] Joe Rogan:  
-Definitely want to.
+Well, I definitely want to.
 
 [00:07:17] Art Bell:  
 And if there isn't something more, then I guess we won't care.
@@ -340,10 +340,16 @@ Okay,
 But it's either blue cheese with wings or then something explicit. But that's Joey Diaz. If you don't know who he is, he's the funniest person. I believe the funniest person that's ever lived.
 
 [00:28:40] Art Bell:  
-When you do a podcast show, do you need somebody to bounce off of? I mean, do you do it absolutely by yourself, or do you have somebody?
+When you do a podcast show, do you need somebody to bounce off of? I mean, do you do it absolutely by yourself, or do you have somebody with you, or-
 
 [00:28:50] Joe Rogan:  
-No, no, I almost never do it by myself. I've done a few in the early days by myself, but I either do them with just a bunch of different guests, or I do it with my occasional co-host Brian Redban. I did one of them today with him, who's a longtime friend of mine, and we do one every week or so. We just go over crazy stories in the internet.
+No, no, I almost never do it by myself.
+
+[00:28:53] Art Bell:  
+Yeah.
+
+[00:28:53] Joe Rogan:  
+I've done a few in the early days by myself, but I either do them with just a bunch of different guests, or I do it with my occasional co-host Brian Redban. I did one of them today with him, who's a longtime friend of mine, and we do one every week or so. We just go over crazy stories in the internet.
 
 [00:29:13] Art Bell:  
 You really need somebody. If you're going to do comedy, you really need somebody there, don't you?

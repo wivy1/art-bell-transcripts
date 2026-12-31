@@ -374,7 +374,13 @@ It's easily described as a giant tank circuit. And the easiest way I can describ
 Okay.
 
 [00:35:19] John Shepherd:  
-It's an array of capacitors, resonator plates that work together with capacitors to create. You don't get a tuned notch in these frequencies. You tend to get a an efficiency range or a hump. That's the best way to describe it. You don't get such a thing as a perfectly tuned, real tight spike. Right. If you do, then you've limited your frequency to that range, and that's it. Here, you kind of got a. You either got to approach it on the shotgun effect, or you've got to go with a spread spectrum.
+It's an array of capacitors, resonator plates that work together with capacitors to create. You don't get a tuned notch in these frequencies. You tend to get a an efficiency range or a hump. That's the best way to describe it. You don't get such a thing as a perfectly tuned, real tight spike.
+
+[00:35:41] Art Bell:  
+Right.
+
+[00:35:41] John Shepherd:  
+If you do, then you've limited your frequency to that range, and that's it. Here, you kind of got a. You either got to approach it on the shotgun effect, or you've got to go with a spread spectrum.
 
 [00:35:53] Art Bell:  
 So you want something broader?
@@ -569,7 +575,13 @@ Not that I know of. I've been watching the lakefront out here to see if a submar
 Do you have collaborators and friends who help you with this, or are you all on your own?
 
 [00:51:24] John Shepherd:  
-Well, for I will. I'd like to take that back a few years, so I can kind of bring that into a better focus. All right. Okay. In the early '60s, when I was first got into all this electrical stuff in the mid, early to mid '60s, my grandfather was interested in what I did, and he, I say, he was a tool and die maker, but he had a fascination with automotive coils and relays and basic things like that. He wasn't real electronically minded, but he had extremely good knowledge of mechanics, so he was able to build things that I kind of asked him to build. Like if I needed a rotating spark gap device, he could make it on the lathe, machine it, and he taught me, of course, the same thing. But I started off pretty much with building these things, experimenting with stuff I used to find in the alleys of Detroit. I used to roam the alleys looking for old radios, old TVs, anything I could find because I didn't have any real money. An allowance was $2 a week back then. So you didn't go out and buy much, and there wasn't even really a Radio Shack.
+Well, for I will. I'd like to take that back a few years, so I can kind of bring that into a better focus.
+
+[00:51:32] Art Bell:  
+All right.
+
+[00:51:33] John Shepherd:  
+Okay. In the early '60s, when I was first got into all this electrical stuff in the mid, early to mid '60s, my grandfather was interested in what I did, and he, I say, he was a tool and die maker, but he had a fascination with automotive coils and relays and basic things like that. He wasn't real electronically minded, but he had extremely good knowledge of mechanics, so he was able to build things that I kind of asked him to build. Like if I needed a rotating spark gap device, he could make it on the lathe, machine it, and he taught me, of course, the same thing. But I started off pretty much with building these things, experimenting with stuff I used to find in the alleys of Detroit. I used to roam the alleys looking for old radios, old TVs, anything I could find because I didn't have any real money. An allowance was $2 a week back then. So you didn't go out and buy much, and there wasn't even really a Radio Shack.
 
 [00:52:34] Art Bell:  
 Sure.
@@ -950,15 +962,15 @@ I've got a couple questions for John and one for you, Art.
 All right.
 
 [01:17:23] Caller 5 (Abe):  
-First of all, I have some interest in electromagnetic detection, and I was wondering, does he have any ideas for wide field, deep space tracking for electromagnetic detection? And it says here that you picked up some electromagnetic disturbances, and I was wondering if he had any ideas on that. And I know that you know, like Bob Lazar, he talked about A and B gravity waves, and I was wondering, you know, there's any way to detect that in the, you know, out there in the space, and to you, Art. Did you get that back today from me about the pit?
+First of all, I have some interest in electromagnetic detection, and I was wondering, does he have any ideas for wide field, deep space tracking for electromagnetic detection? And it says here that you picked up some electromagnetic disturbances, and I was wondering if he had any ideas on that. And I know that you know, like Bob Lazar, he talked about A and B gravity waves, and I was wondering, you know, there's any way to detect that in the, you know, out there in the space, and to you, Art. Did you get that fax today from me about the pit?
 
 [01:18:06] Art Bell:  
 Ah, yes, I did.
 
 [01:18:07] Caller 5 (Abe):  
-Okay, I'll hang up and listen.
+Okay, I'll hang up and listen to your comments.
 
-[01:18:08] Art Bell:  
+[01:18:09] Art Bell:  
 All right, all right, thank you.
 
 [01:18:11] John Shepherd:  
@@ -1382,10 +1394,7 @@ I couldn't begin to tell you what it would be.
 I couldn't either.
 
 [01:51:49] Art Bell:  
-All right. Well, I appreciate your call. Stories of lights. I mean, what do you say?
-
-[01:51:55] Art Bell:  
-I saw a light. Here's an interesting story. Entitled, actually, this should be submitted for an award, a Darwin Award, I do believe. Detroit, Michigan. A loudmouth office showoff blew his brains out when he sat down in the company cafeteria and played Russian roulette with a fully loaded revolver. He was so intent on showing us how macho he was that this idiot forgot to leave only one bullet in the cylinder. One shaken stenographer said, "You don't get many chances when you play the game that way." That's right. So he was going to demonstrate his prowess by playing Russian roulette, but the idiot forgot to unload the rest of the bullets, so didn't give himself much of a chance. That's a definite nomination. East of the Rockies, you're on the air. Hello.
+All right. Well, I appreciate your call. Stories of lights. I mean, what do you say? I saw a light. Here's an interesting story. Entitled, actually, this should be submitted for an award, a Darwin Award, I do believe. Detroit, Michigan. A loudmouth office showoff blew his brains out when he sat down in the company cafeteria and played Russian roulette with a fully loaded revolver. He was so intent on showing us how macho he was that this idiot forgot to leave only one bullet in the cylinder. One shaken stenographer said, "You don't get many chances when you play the game that way." That's right. So he was going to demonstrate his prowess by playing Russian roulette, but the idiot forgot to unload the rest of the bullets, so didn't give himself much of a chance. That's a definite nomination. East of the Rockies, you're on the air. Hello.
 
 [01:53:11] Caller 12 (Bill):  
 Yes. Hi, Art Bell.
@@ -1436,10 +1445,10 @@ My thought is they have to be related to the Earth. Going by what Carl Sagan, th
 All right, I think I've got the picture. Descendants then of the dinosaurs in a different dimension.
 
 [01:55:26] Caller 12 (Bill):  
-In a different timeline, and they can pop in from the Earth of their timeline to our timeline, back and forth. In other words, let me expand this a little more. Dinosaurs don't have hair at all. These beings don't have hair. Dinosaurs don't have ears. They're from reptiles, amphibians. They don't have ears. The eyes, maybe the eyes of these dinosaurs could have evolved to these large almond-shaped eyes that we see now. Dinosaurs are not mammals. These beings seem to be, assuming they exist, the grays and so forth. They seem to not be able to hug the young of the hybrid that people claim to have seen hybrid between humans and these beings. Although they'll ask women who have been abducted, supposedly, you know, and had little beings hybrid beings taken from the universes, uteruses and so forth. They have the the right,
+In a different timeline, and they can pop in from the Earth of their timeline to our timeline, back and forth. In other words, let me expand this a little more. Dinosaurs don't have hair at all. These beings don't have hair. Dinosaurs don't have ears. They're from reptiles, amphibians. They don't have ears. The eyes, maybe the eyes of these dinosaurs could have evolved to these large almond-shaped eyes that we see now. Dinosaurs are not mammals. These beings seem to be, assuming they exist, the grays and so forth. They seem to not be able to hug the young of the hybrid that people claim to have seen hybrid between humans and these beings. Although they'll ask women who have been abducted, supposedly, you know, and had little beings hybrid beings taken from the universes, uteruses and so forth. They have the human female-
 
 [01:56:15] Art Bell:  
-All right, all right. I think I've got the idea. Thank you. Descendant from dinosaurs who were not really killed off in some alternative universe. Why is that? Why is that a likely scenario compared to the straight science version of an extinction produced by an asteroid strike? I mean, it's some pretty good hard science to say that did occur here. Now, I understand that you're talking about an alternative sort of dimensional evolution. I suppose it's as good as anybody else's theory. Hey, guess what? Arthur C. Clarke, the author of 2001, has authored a new book. It's called The Final Odyssey. The Final Odyssey. I can't wait. Three thousand and one. Three thousand and one. The Final Odyssey. Just coming out. Now I will read that right away, and I'll tell you a little bit about it. A Frank Poole could scarcely believe his eyes. He had drifted, frozen in space, for nearly a thousand years since HAL, the spaceship Discovery's errant computer murdered him by thrusting him away from his ship. Now, revived by doctors and regaining his strength, Poole peered down from a room 1,240 miles above the Earth. My God, he cried, looking out at a cylindrical elevator tower. Now hear me, a cylindrical elevator tower that tapered far, far below, all the way down to the African plains. Then he turned his gaze upward, where the tower stretched to the geosynchronous orbit, 22,000 miles high. A space elevator. That is the opening scene from Arthur C. Clarke's new novel, Three Thousand and One, The Final Odyssey. What an incredible mind this man has! First-time caller line, you're on the air, huh?
+All right, all right, all right, all right. All right, I think I've got the idea. Thank you. Descendant from dinosaurs who were not really killed off in some alternative universe. Why is that? Why is that a likely scenario compared to the straight science version of an extinction produced by an asteroid strike? I mean, it's some pretty good hard science to say that did occur here. Now, I understand that you're talking about an alternative sort of dimensional evolution. I suppose it's as good as anybody else's theory. Hey, guess what? Arthur C. Clarke, the author of 2001, has authored a new book. It's called The Final Odyssey. The Final Odyssey. I can't wait. Three thousand and one. Three thousand and one. The Final Odyssey. Just coming out. Now I will read that right away, and I'll tell you a little bit about it. A Frank Poole could scarcely believe his eyes. He had drifted, frozen in space, for nearly a thousand years since HAL, the spaceship Discovery's errant computer murdered him by thrusting him away from his ship. Now, revived by doctors and regaining his strength, Poole peered down from a room 1,240 miles above the Earth. My God, he cried, looking out at a cylindrical elevator tower. Now hear me, a cylindrical elevator tower that tapered far, far below, all the way down to the African plains. Then he turned his gaze upward, where the tower stretched to the geosynchronous orbit, 22,000 miles high. A space elevator. That is the opening scene from Arthur C. Clarke's new novel, Three Thousand and One, The Final Odyssey. What an incredible mind this man has! First-time caller line, you're on the air, huh?
 
 [01:58:46] Caller 13 (Greg):  
 Yeah, my name's Greg from Chino.
@@ -2095,10 +2104,10 @@ Well, well, yeah.
 But we might be less than a towering mountain.
 
 [02:40:05] Caller 26 (J.J.):  
-I don't know. I think philosophically speaking, you know, like of course I think very Eastern philosophically. So I think that might have something to do with it. But I don't know. It's just interesting to listen to people like that. Just you.
+I don't know. I think philosophically speaking, you know, like of course I think very Eastern philosophically. So I think that might have something to do with it. But I don't know. It's just interesting to listen to people like that. Just-
 
 [02:40:23] Art Bell:  
-You think very Eastern? You mean like a New Yorker?
+You think very Eastern? You mean like a New Yorker, or...
 
 [02:40:26] Caller 26 (J.J.):  
 That too. I'm pretty short with people. I don't mean to be, but I shouldn't be. But not in a bad way. I just feel like I'm just getting by or something. I don't know. But I do want to let you know I have started little Art Bell parties all over Austin here.

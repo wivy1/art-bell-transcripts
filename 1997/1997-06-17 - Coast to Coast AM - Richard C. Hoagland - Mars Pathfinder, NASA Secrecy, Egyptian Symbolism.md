@@ -26,10 +26,10 @@ Listening to Art Bell is good for your health. It's high in fiber and low in fat
 Hi, Art, this is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you happy birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy birthday, Art!
 
 [00:03:08] Caller 1 (Elvis) (recording):  
-Art, it's your old buddy Elvis, and I've been listening to your show out there, and I have a few of them life after death experiences I'd like to talk to you about. Art, happy birthday!
+Art, it's your old buddy Elvis, and I've been listening to your show out there, and I have a few of them life after death experiences I'd like to talk to you about.
 
 [00:03:14] Ross Mitchell (recording):  
-This is your off stage announcer Ross Mitchell in Reno, and it seems as though you have more than one birthday per annum, or maybe it's just that celebrating your birthday involves so many people in so many markets. I just hope I look as young as you do when I get to be that age. Not to imply that you're old, Art, but if watching Jurassic Park: Lost World reminds you of your childhood, then maybe you should start with the calcium supplements. And very possibly, the real reason your program now starts an hour earlier is because you just can't stay up as late as you once did. Art, many happy returns.
+Art, happy birthday! This is your off stage announcer Ross Mitchell in Reno, and it seems as though you have more than one birthday per annum, or maybe it's just that celebrating your birthday involves so many people in so many markets. I just hope I look as young as you do when I get to be that age. Not to imply that you're old, Art, but if watching Jurassic Park: Lost World reminds you of your childhood, then maybe you should start with the calcium supplements. And very possibly, the real reason your program now starts an hour earlier is because you just can't stay up as late as you once did. Art, many happy returns.
 
 [00:03:49] Caller 2 (Linda) (recording):  
 Hi, Art. Happy 52nd and a hundred more. Love ya, Linda.
@@ -1116,7 +1116,7 @@ Listening to Art Bell is good for your health. It's high in fiber and low in fat
 Hi, Art. This is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you Happy Birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy Birthday, Art.
 
 [01:23:44] Caller 1 (Elvis) (recording):  
-Art, it's your old buddy Elvis, isn't that? I've been listening to your show quite a lot there, and I have a few of them life after death experiences I like to talk to you about.
+Art, this is your old buddy Elvis, and I've been listening to your show quite a lot there, and I have a few of them life after death experiences I like to talk to you about.
 
 [01:23:52] Ross Mitchell (recording):  
 Art, Happy Birthday. This is your off stage announcer Ross Mitchell in Reno, and it seems as though you have more than one birthday per annum, or maybe it's just that celebrating your birthday involves so many people in so many markets. I just hope I look as young as you do when I get to be that age. Not to imply that you're old, Art, but if watching Jurassic Park: Lost World reminds you of your childhood, then maybe you should start with the calcium supplements. And very possibly, the real reason your program now starts an hour earlier is because you just can't stay up as late as you once did. Art, many happy returns.

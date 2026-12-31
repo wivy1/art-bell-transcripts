@@ -926,7 +926,7 @@ Data entry.
 Oh, data entry. Okay, yeah, I've got it. All right, and so then we'll have. I'll tell you what. We'll have everybody listen for what it is, it said that is apparently non-English, and I'll watch my fast blast, and somebody will blast it to me, no doubt. Here we go. Listen.
 
 [01:15:08] Barbara McBeath (recording):  
-Just sitting there having a key.
+And just sitting there having to key.
 
 [01:15:10] EVP recording:  
 No about the how. No about the about the. No about the.
@@ -934,14 +934,17 @@ No about the how. No about the about the. No about the.
 [01:15:19] Art Bell:  
 I'm not. I'm not sure about that. One more time.
 
-[01:15:24] Unknown Speaker 1 (recording):  
-Around one o'clock in the morning.
+[01:15:23] Unknown Speaker 1 (recording):  
+Like around one o'clock in the morning.
 
-[01:15:27] Art Bell:  
-Wait a minute. Wait a minute. Not gunning. We go.
+[01:15:26] Art Bell:  
+Wait a minute. Wait a minute. Doggone it. Here we go.
 
-[01:15:28] Unknown Speaker 3 (recording):  
-Just sitting there having a key. No about the how. No about the. No about the. No about the.
+[01:15:28] Barbara McBeath (recording):  
+Just sitting there having to key.
+
+[01:15:30] EVP recording:  
+No about the how. No about the. No about the. No about the.
 
 [01:15:39] Art Bell:  
 Oh, that's really weird sounding.
@@ -1615,20 +1618,29 @@ Yes.
 [01:57:35] Art Bell:  
 Here it comes.
 
-[01:57:35] EVP recording:  
-The room is always cold, and if I just walk in here, it is cold. I don't like this room. Every time I've slept in here, I've had nightmares. Go to bed. Go to bed. Go to bed.
+[01:57:35] Unknown Speaker 1 (recording):  
+This room is always cold, and it's, I mean, just walk in here, it is cold. I don't, I don't like this room. Every time I've slept in here, I've had nightmares.
 
-[01:57:54] Unknown Speaker 4:  
-That's so, so totally creepy.
+[01:57:45] EVP recording:  
+Go to bed. Go to bed. Go to bed.
 
-[01:57:57] Art Bell:  
-I agree. Totally, totally creepy. We're going to do this one more time. The lady in the house who's leading the GIS members in this investigation and showing them through the house has made the comment about how the room is always cold, doesn't like it in there, has nightmares, and there's an obvious response.
+[01:57:54] Art Bell:  
+That's so, so totally creepy. I agree. Totally, totally creepy. We're going to do this one more time. The lady in the house who's leading the GIS members in this investigation and showing them through the house has made the comment about how the room is always cold, doesn't like it in there, has nightmares, and there's an obvious response.
 
-[01:58:16] EVP recording:  
-This room is always cold. And it's, I mean, just walking here, it is cold. I don't like this room. Every time I slept in here, I had nightmares. Go to bed. Go to bed. Go to bed.
+[01:58:16] Unknown Speaker 1 (recording):  
+This room is always cold, and it's, I mean, just walk in here, it is cold. I don't, I don't like this room. Every time I've slept in here, I've had nightmares.
+
+[01:58:26] EVP recording:  
+Go to bed. Go to bed. Go to bed.
 
 [01:58:36] Barbara McBeath:  
-Did you hear him giggle too in there in the middle of her sentence?
+Did you hear him giggle too in there, in-
+
+[01:58:38] Art Bell:  
+Yeah.
+
+[01:58:39] Barbara McBeath:  
+In the middle of her sentence?
 
 [01:58:40] Art Bell:  
 Yes, I did. I did. Oh my my my my. Now this really gets to be a problem because not only do we have a child's voice, but we have what appears to be, if it's in the context that it certainly appears to be, and it's the context seems very clear, we have a malevolence from a child's voice.

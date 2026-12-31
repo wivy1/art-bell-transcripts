@@ -648,14 +648,20 @@ Well, father, I was wondering what, how you felt about this science, given an af
 [01:15:02] Art Bell:  
 Well, that is a good question.
 
-[01:15:03] Kevin FitzGerald:  
-That is a good question.
+[01:15:02] Kevin FitzGerald:  
+Right. That is a good question, isn't it?
+
+[01:15:04] Art Bell:  
+For you.
+
+[01:15:05] Kevin FitzGerald:  
+Right.
 
 [01:15:05] Art Bell:  
-You, it's a good question. It's a good question,
+For you it's a good question.
 
 [01:15:07] Kevin FitzGerald:  
-And I think the answer primarily to that is that if you see part of a person's relationship with God being somehow mirrored, or even maybe in some ways developed in their relationships with other people, because I mean again, these are all our love relationships. We learn to love others. We learn to love God. The idea behind the medicine and the genetic part of medicine is to try and make it as possible as we can for people to have those interrelationships to lead fulfilling lives that they can experience the love of others and the love of God, and not have some particular physical malady or something get in the way of that and prevent them from really experiencing that as fully as possible. So, in the sense of looking at this in the perspective of an afterlife, right? You don't want to say that this is an absolute necessity. I mean, I certainly want to say if you don't live a certain length of time or have what might be called a certain quality of life or something, you're not going to be able to experience God's love. God can get around most whatever we throw in the way. So, but the point is, we are at the same time given that mandate to reach out to other people, to try and make it as good for them as is possible, to share that, you know, because we have received such wonderful gifts. The idea is let's try and make that possible for as many people as we can.
+It's a good question, and I think the answer primarily to that is that if you see part of a person's relationship with God being somehow mirrored, or even maybe in some ways developed in their relationships with other people, because I mean again, these are all our love relationships. We learn to love others. We learn to love God. The idea behind the medicine and the genetic part of medicine is to try and make it as possible as we can for people to have those interrelationships to lead fulfilling lives that they can experience the love of others and the love of God, and not have some particular physical malady or something get in the way of that and prevent them from really experiencing that as fully as possible. So, in the sense of looking at this in the perspective of an afterlife, right? You don't want to say that this is an absolute necessity. I mean, I certainly want to say if you don't live a certain length of time or have what might be called a certain quality of life or something, you're not going to be able to experience God's love. God can get around most whatever we throw in the way. So, but the point is, we are at the same time given that mandate to reach out to other people, to try and make it as good for them as is possible, to share that, you know, because we have received such wonderful gifts. The idea is let's try and make that possible for as many people as we can.
 
 [01:16:48] Art Bell:  
 All right, Doctor Father, if we could produce a clone minus, say, a brain, but with every other organ functioning, or a brain with absolute minimal function. In other words, if you could genetically manipulate the birth of a clone so that the brain had minimal function to keep the organs going, in some horrible little scenario, well, first of all, is such such thing imaginable?
@@ -937,10 +943,22 @@ He was asking-
 If that's what he was thinking, I mean, again, we have to stress the point that sure, taking a cell from one person is not going to be something that you're going to really even perhaps notice. But the second person, of course, then is not a continuation of the first. The second is like, as we say, a delayed identical twin, which, of course, is a person in and of his or her own right.
 
 [01:39:34] Art Bell:  
-All right. East of the Rockies, you're on the air with Dr. FitzGerald. Where are you, please?
+All right. East of the Rockies, you're on the air with Dr. FitzGerald.
 
-[01:39:38] Caller 4:  
-St. Louis. All right. I have a question I want to get to, but first I just wanted to ask Dr. FitzGerald. Did he see the Nightline thing on cloning a few nights ago?
+[01:39:37] Caller 4:  
+Hello?
+
+[01:39:38] Art Bell:  
+Where are you, please?
+
+[01:39:39] Caller 4:  
+St. Louis, Missouri.
+
+[01:39:40] Art Bell:  
+All right.
+
+[01:39:41] Caller 4:  
+I have a question I want to get to, but first I just wanted to ask Dr. FitzGerald. Did he see the Nightline thing on cloning a few nights ago?
 
 [01:39:48] Kevin FitzGerald:  
 You know, actually, I didn't get a chance to see that.
@@ -1437,14 +1455,26 @@ Yes.
 [02:35:45] Caller 11:  
 And also, they were doing experiments. Well, they were had like implants and they were shocking them to get them under control.
 
-[02:35:52] Art Bell:  
-Right. Right. All right. I'll Is it worth seeing?
+[02:35:51] Art Bell:  
+Right. Right.
+
+[02:35:53] Caller 11:  
+Mm-hmm.
+
+[02:35:53] Art Bell:  
+All right. I'll ch- is it worth seeing?
 
 [02:35:55] Caller 11:  
 I would see it.
 
 [02:35:56] Art Bell:  
-All right, all right, done deal. I will see it, and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First-time caller line, you're on the air. Hi.
+All right.
+
+[02:35:56] Caller 11:  
+Yeah.
+
+[02:35:56] Art Bell:  
+All right, done deal. I will see it, and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First-time caller line, you're on the air. Hi.
 
 [02:36:43] Caller 12:  
 Hi, Art.
@@ -1735,16 +1765,16 @@ Why don't they just put their special phone on the internet? You know.
 Well, I would think actually that could be done, and thank you. And maybe somebody will do that. I would. I think that could be done, but why couldn't you just as easily, if in effect it's converting the spoken word to something that a person who is deaf can read, you could do that from the radio as well, or from a satellite feed, or from anything else. You wouldn't need the internet. That would be but one source. East of the Rockies, you're on the air. Hi.
 
 [02:45:54] Caller 16 (John):  
-Yes, sir. This is John in Peoria.
+Yes, Art. This is John in Peoria.
 
 [02:45:56] Art Bell:  
 Hi, John.
 
 [02:45:56] Caller 16 (John):  
-I was wondering if you heard anything from the gentleman that called from Washington last week, and he was telling the story about the hole in Mel's hole.
+I was wondering if you heard anything from the gentleman that called from Washington last week, and he was telling the story about the hole on his property.
 
 [02:46:06] Art Bell:  
-Oh, well, yes. We've got the final chapter of Mel's Hole, and I read that fax several times. He has leased, or well, actually leased his hole. In other words, put another way, he's taken the money and has run.
+Mel's Hole? Oh, well, yes. We've got the final chapter of Mel's Hole, and I read that fax several times. He has leased, or well, actually leased his hole. In other words, put another way, he's taken the money and has run.
 
 [02:46:23] Caller 16 (John):  
 He has?
@@ -2314,10 +2344,22 @@ and get his mind back on track with Little Ballerina Blue, and I'll see what can
 Okay.
 
 [03:07:59] Art Bell:  
-Except to tape it when I play it, which is
+Except to tape it when I play it.
+
+[03:08:01] Caller 25 (Charlotte):  
+Okay.
+
+[03:08:01] Art Bell:  
+Which is in-
 
 [03:08:02] Caller 25 (Charlotte):  
-I have tried pieces. I'm recording it bits and pieces.
+I have tried.
+
+[03:08:03] Art Bell:  
+Yeah, I know.
+
+[03:08:03] Caller 25 (Charlotte):  
+Bits and pieces. I'm recording it bits and pieces.
 
 [03:08:05] Art Bell:  
 I know, I know, I know. So hang tight, and I'll get something done, okay?

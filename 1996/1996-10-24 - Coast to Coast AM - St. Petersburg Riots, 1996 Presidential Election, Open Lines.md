@@ -609,8 +609,11 @@ Hey, Dr. Wattenburg attributed the frog to its natural for genetic mutation.
 [00:39:28] Art Bell:  
 Well, unfortunately, scientists looking at the genome have as yet found no problems.
 
-[00:39:36] Art Bell:  
-Well, so in other words, if there is a change in the genetic structure of the frog, then it should be apparent when they look at the frog's DNA, and it is not apparent.
+[00:39:36] Caller 9:  
+Well, that's not what he said.
+
+[00:39:37] Art Bell:  
+So in other words, if there is a change in the genetic structure of the frog, then it should be apparent when they look at the frog's DNA, and it is not apparent.
 
 [00:39:48] Caller 9:  
 Yeah, you want to hear my millennium theory?
@@ -1396,10 +1399,10 @@ Oh, hi, Art.
 Hi.
 
 [01:18:06] Caller 21:  
-Let me turn this up. You know, concerning the Pope statement, was that supposed to be Pope John Paul or Pope What was his name? Pope Paul the Six. Was this recent statement? Oh,
+Let me turn this up. You know, concerning the Pope statement, was that supposed to be Pope John Paul or Pope- What was his name? Pope Paul the Sixth. Was this recent statement Pope John Paul?
 
 [01:18:17] Art Bell:  
-This this dear lady was today.
+This, dear lady, was today.
 
 [01:18:19] Caller 21:  
 Okay, let me turn this up. You will hear Art a lot of contradictory statements to church teaching these days. It's a sign of apostasy in the church. You know, Michael Brown. You remember Michael Brown? You had from The Final Hour, he wrote that book.
@@ -1734,7 +1737,10 @@ All right.
 [01:29:16] Caller 25 (Terry):  
 Okay. If what the nurse said last night is true, and in fact, our people were exposed to biological weapons during the Gulf War.
 
-[01:29:26] Caller 25 (Terry):  
+[01:29:27] Art Bell:  
+Uh-huh.
+
+[01:29:28] Caller 25 (Terry):  
 Gosh, to me, we're facing one of the most tragic chapters in the history of American, of modern America. It's sickening. But to me, the bottom line is, I really don't care who's to blame or what the political consequences are. And if our troops over there were inflicted with biological agents, then the way I feel is that we either get our vets the proper treatment and their families also, or we just we tear up the Constitution, take down the flag, because man, America don't exist no more.
 
 [01:30:05] Art Bell:  
@@ -2543,7 +2549,10 @@ Pass that along, if you wouldn't mind.
 [02:01:28] Art Bell:  
 All right.
 
-[02:01:30] Art Bell:  
+[02:01:29] Caller 34 (Tracy):  
+Um, uh-
+
+[02:01:31] Art Bell:  
 Anything else?
 
 [02:01:32] Caller 34 (Tracy):  
@@ -3141,7 +3150,13 @@ It's good. It's good. Are you ready?
 Well, if I don't like it, I'm blowing you out of here like a bad dream.
 
 [02:26:08] Caller 43 (Mary):  
-Okay, that's fine. You know how, when you were a little kid, you would write your letters of your name vertically, and then you'd give a good word for each letter, so we're going to put Art Bell vertically. Do that in your head, okay? All right. Okay.
+Okay, that's fine. You know how, when you were a little kid, you would write your letters of your name vertically, and then you'd give a good word for each letter, so we're going to put Art Bell vertically. Do that in your head, okay?
+
+[02:26:20] Art Bell:  
+All right.
+
+[02:26:21] Caller 43 (Mary):  
+Okay.
 
 [02:26:21] Art Bell:  
 I can do better than that. I can do it on paper.
@@ -4199,7 +4214,13 @@ Well, you all will have fun with it. When I first tried my Levitron, I felt like
 Okay.
 
 [02:53:50] Art Bell:  
-Trust me. Okay. Okay. So you'll love the Levitron. It really does what it says it does, and coming out soon will be the perpetuator. It's not out yet, but that will keep the Levitron going indefinitely by pulsing it with magnetics. Pretty cool, huh?
+Trust me.
+
+[02:53:51] Caller 52 (Rick):  
+Okay.
+
+[02:53:53] Art Bell:  
+Okay. So you'll love the Levitron. It really does what it says it does, and coming out soon will be the perpetuator. It's not out yet, but that will keep the Levitron going indefinitely by pulsing it with magnetics. Pretty cool, huh?
 
 [02:54:09] Caller 52 (Rick):  
 Sounds cool.

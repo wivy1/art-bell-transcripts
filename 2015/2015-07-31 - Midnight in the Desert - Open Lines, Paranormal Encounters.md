@@ -705,7 +705,13 @@ Well, I don't remember him referring to a specific thing.
 No, I know, I know, but vaguely, vaguely, do you recall that him that they were that he did make reference to, and you can correct me if I'm wrong, or that might be now, mind you, that they were observing something that would be of some great importance in 5 to 10 years in the future?
 
 [00:43:19] Art Bell:  
-No, I don't remember that detail. I remember, the Vatican was watching for something. Now I'm not sure what that something was, frankly, why?
+No, I don't remember that detail. I remember, the Vatican was watching for something. Now-
+
+[00:43:28] Caller 6 (Jack):  
+Well-
+
+[00:43:28] Art Bell:  
+I'm not sure what that something was, frankly. Why would-
 
 [00:43:31] Caller 6 (Jack):  
 And I can tell you this, sir. I am- you can't believe how yeah I'm calming down. I'm excited because I'm talking to you.

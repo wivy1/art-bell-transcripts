@@ -947,10 +947,22 @@ Wait a minute. Just before you do this, I'm an audio nut. Okay. Let's compare. N
 Okay.
 
 [00:48:58] Art Bell:  
-But let's have you switch to the phone. Right. I want to see which I like better.
+But let's have you switch to the phone.
+
+[00:49:00] Sean David Morton:  
+All right.
+
+[00:49:00] Art Bell:  
+I want to see which I like better.
 
 [00:49:02] Sean David Morton:  
-Okay. How's this? Up, Sam.
+Okay. How's this?
+
+[00:49:04] Art Bell:  
+Um...
+
+[00:49:05] Sean David Morton:  
+About the same?
 
 [00:49:06] Art Bell:  
 Is the other one hung up?

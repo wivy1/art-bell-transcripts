@@ -307,11 +307,26 @@ Yes, it is.
 [00:26:28] Art Bell:  
 Play it.
 
-[00:26:30] Exorcism tape (recording):  
-One. The strongest. You're the strongest. Is that all I meant? Yeah. You're the gatekeeper. Yeah. Yeah. Father, in the name of Jesus Christ, I lift. I lift. I command you to come to attention. I lift this answer that this devil Bob gave me. I lift it up to you if he lied to me. I pray the fire of heaven on him, burning his right eye. Yeah. And I want to hear it, God. Bob. You want to tell me the truth now?
+[00:26:30] Caller 5 (Mike) (recording):  
+One. The strongest. You're the strongest? Is that all I meant?
 
-[00:27:08] Caller 5 (Mike) (recording):  
-Okay. You say what I tell you to say. You line up to the Holy Ghost. Do you understand me?
+[00:26:38] Unknown Speaker 1 (recording):  
+Yeah.
+
+[00:26:39] Caller 5 (Mike) (recording):  
+You're the gatekeeper.
+
+[00:26:40] Unknown Speaker 1 (recording):  
+Yeah. Yeah.
+
+[00:26:41] Caller 5 (Mike) (recording):  
+Father, in the name of Jesus Christ, I lift. I lift. I command you to come to attention. I lift this answer that this devil Bob gave me. I lift it up to you if he lied to me. I pray the fire of heaven on him, burning his right eye. Yeah. And I want to hear it, God. Bob?
+
+[00:27:02] Unknown Speaker 1 (recording):  
+Yes.
+
+[00:27:04] Caller 5 (Mike) (recording):  
+You want to tell me the truth now? Okay. You say what I tell you to say. You line up to the Holy Ghost. Do you understand me?
 
 [00:27:13] Unknown Speaker 1 (recording):  
 Yes.
@@ -340,11 +355,14 @@ To me.
 [00:27:32] Unknown Speaker 1 (recording):  
 To me.
 
-[00:27:34] Exorcism tape (recording):  
-We pull all odd parts. I command a woman, Chandler, to go down. Call the demon, Bob, up now. Come on, Bob. Baba, cut those shallots out of my shirt. I pray holy water, fire around you. I thank you for your help and your function. Now, go to church.
+[00:27:34] Caller 5 (Mike) (recording):  
+We pull all our parts. I command a woman, Sandra, to go down.
 
-[00:27:56] Caller 5 (Mike) (recording):  
-Say what I tell you to say. You understand me?
+[00:27:41] Unknown Speaker 1 (recording):  
+No!
+
+[00:27:41] Caller 5 (Mike) (recording):  
+Call the demon, Bob, up now. Come up, Bob. Baba, cut those shallots out of my shirt. I pray holy water, fire around you, isolating you from your help and your function. Now, come to attention. Say what I tell you to say. You understand me?
 
 [00:27:58] Unknown Speaker 1 (recording):  
 Yes.
@@ -445,8 +463,11 @@ Pit.
 [00:28:33] Unknown Speaker 1 (recording):  
 Pit.
 
-[00:28:33] Exorcism tape (recording):  
-Get her! Cut your mouth, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut. Push her, let her go, go to the pit.
+[00:28:34] Caller 5 (Mike) (recording):  
+Get out of her! Cut your mouth, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut. Push her, let her go, go to the pit. All of you go. The Son of God was manifest to destroy the works of the devil.
+
+[00:28:47] Art Bell:  
+Whew!
 
 [00:28:48] Caller 5 (Mike):  
 Did you get it?

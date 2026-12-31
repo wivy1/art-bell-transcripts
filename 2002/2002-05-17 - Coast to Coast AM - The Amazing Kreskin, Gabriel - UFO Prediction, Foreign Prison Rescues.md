@@ -224,7 +224,31 @@ Really,
 I've spent an awful lot of time over those 3 million miles. Now, I don't want to get anybody.
 
 [00:16:23] Art Bell:  
-Do you really like flying that much? Can I explain? I've I'm coming to hate it. I mean, 15 hours to the Orient, for example. 15-hour plane flights really suck.
+You must- Do you really like flying that much?
+
+[00:16:28] The Amazing Kreskin:  
+Uh-
+
+[00:16:29] Art Bell:  
+I've-
+
+[00:16:29] The Amazing Kreskin:  
+Can I explain?
+
+[00:16:30] Art Bell:  
+I've come to hate it. I mean, 15 hours to the Orient,
+
+[00:16:33] The Amazing Kreskin:  
+Well-
+
+[00:16:33] Art Bell:  
+For example.
+
+[00:16:34] The Amazing Kreskin:  
+I came-
+
+[00:16:34] Art Bell:  
+15-hour plane flights really suck.
 
 [00:16:35] The Amazing Kreskin:  
 I just came back from New Zealand. That was 28 hours.
@@ -2066,10 +2090,10 @@ Yes.
 Then there's your hard target. A hard target is a target that has realized his or her or it, its vulnerability.
 
 [01:42:47] Art Bell:  
-Right.
+Right, sure.
 
 [01:42:48] Gabriel:  
-Then prepares defenses for such a inevitable outcome.
+And then prepares defenses for such a inevitable outcome.
 
 [01:42:53] Art Bell:  
 Sure. Because then you're facing somebody who's going to be wanting to take you out.
@@ -3230,7 +3254,7 @@ Yeah, I fought off three life-threatening attacks in the past 48 hours. One of t
 Boy, do we live different lives. Holy mackerel! Most people, I think one of the reasons, Gabriel, that most people are probably saying, "Oh come on, this has got to be BS," is because this is so. What you do is so far out of their frame of reference
 
 [02:31:12] Gabriel:  
-That they have no idea what they're-
+That they have no idea what they're looking at.
 
 [02:31:13] Art Bell:  
 That it sounds like science fiction. You know, it sounds like a James Bond movie.
@@ -3377,7 +3401,13 @@ So the people, the conservatives who say, you know, things like, well, let's see
 The unarmed man is a subject.
 
 [02:40:20] Art Bell:  
-Yeah, and that's how truly, ultimately, totally important the Second Amendment is. They didn't mean it to mean anything other than what it does not is you have the absolute right individually to protect your own life and that of your family.
+Yeah, and that's how truly, ultimately, totally important the Second Amendment is. They didn't mean it-
+
+[02:40:28] Gabriel:  
+Mm-mm.
+
+[02:40:29] Art Bell:  
+To be- mean anything other than what it does, and that is you have the absolute right individually to protect your own life and that of your family.
 
 [02:40:37] Gabriel:  
 Life, liberty, and property.

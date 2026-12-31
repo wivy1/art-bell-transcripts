@@ -208,7 +208,7 @@ Lead helmets, sir.
 I'm sorry?
 
 [00:30:08] Art Bell:  
-Lead helmets. Look, I've got to run. Thank you very much for the call, and have a good morning. First-time calling a line, you're on the air. Hello.
+Lead helmets. Look, I've got to run. Thank you very much for the call, and have a good morning. First-time caller line, you're on the air. Hello.
 
 [00:30:18] Caller 3:  
 Yes, I would like to get that number that you gave for that paper, the free paper.
@@ -1086,10 +1086,10 @@ Look, look, I'm not religious about my politics. I'm- I've got a pretty open min
 Well, that's that money factor. I don't talk politics with my friends or potential friends or acquaintances.
 
 [01:06:11] Art Bell:  
-I understand that; otherwise, you'd have few. I'd have certain friends.
+I understand that; otherwise, you'd have few.
 
 [01:06:17] Caller 11:  
-No, that conservative, CU people, you do have a multiple personality. Well, that's one of the reasons you can't elect a Republican here.
+I'd have certain friends. No, that conservative, see, you people, you do have a multiple personality. Well, that's one of the reasons you can't elect a Republican here.
 
 [01:06:27] Art Bell:  
 You're confusing- you are confusing multiple personality with open mind. You see, yours is so constricted, myopic, that whenever you see anybody who can think in several different directions and chew gum at the same time, you're confused. Is that right?
@@ -2466,13 +2466,13 @@ Zero.
 No, nobody ever sits and down that has any money in their pockets. I guess.
 
 [02:00:04] Art Bell:  
-Well, that that does dump the average.
+Well, that that does dump the average, all right.
 
 [02:00:06] Caller 27:  
-Yeah, that dumps the average. Well, keep working on Popoca Capital.
+Yeah, that dumps the average. Well, keep working on Popocatépetl.
 
 [02:00:11] Art Bell:  
-I'm not. I'm not. I don't think I'm going to make it on there.
+I'm not. I'm not. I don't think I'm going to make it on that one.
 
 [02:00:13] Caller 27:  
 You're not going to make it.
@@ -2499,7 +2499,7 @@ On the other side of the, I guess it's the other side of the valley there, or so
 Extinct means nothing in our memory.
 
 [02:00:33] Caller 27:  
-No. Well, it's got an even better name. He's toxicod.
+No. Well, it's got an even better name. Iztaccíhuatl.
 
 [02:00:38] Art Bell:  
 No, thank you. Why can't they give these mountains decent names, like Steve?
@@ -2517,7 +2517,13 @@ I've got a brother named Steve.
 Oh,
 
 [02:00:54] Caller 27:  
-Well, he has been Henry, but he's getting nicer with age.
+Well, he has been ornery, but he's-
+
+[02:00:57] Art Bell:  
+Well, you see-
+
+[02:00:57] Caller 27:  
+Getting nicer with age.
 
 [02:00:58] Art Bell:  
 You see, you see now there is something even about your Steve. It's all Steves, ma'am. And there's a growing conspiracy. Listen, I'm at a break point here, and so I'm going to have to go.
@@ -3019,7 +3025,13 @@ Hi.
 Where are you, sir?
 
 [02:47:34] Caller 28:  
-I'm Canberrian. I had just faxed a suggestion that you carry the book, but he just gave all the information how to get it since he had all the trouble. Right. And I also had asked on the fax I haven't got your two books yet, your autographed books that I'd ordered.
+I'm Canberrian. I had just faxed a suggestion that you carry the book, but he just gave all the information how to get it since he had all the trouble. All right.
+
+[02:47:45] Art Bell:  
+Right.
+
+[02:47:45] Caller 28:  
+And I also had asked on the fax I haven't got your two books yet, your autographed books that I'd ordered.
 
 [02:47:51] Art Bell:  
 Well, they should be there shortly, sir. Do you have a question for Stan?

@@ -1259,7 +1259,13 @@ I think we should call it an Art bomb.
 Imagine the extension of road rage.
 
 [01:14:22] Alan Mesher:  
-Yeah, the extension of road rage. It's pretty easy.
+Yeah, the extension of road rage.
+
+[01:14:23] Art Bell:  
+Right.
+
+[01:14:24] Alan Mesher:  
+It's pretty amazing.
 
 [01:14:24] Art Bell:  
 Somebody flips you off, and you just hold your switch up, you know, with your thumb on it.
@@ -3236,7 +3242,13 @@ No, they wouldn't. I say no.
 Yes.
 
 [02:44:17] Art Bell:  
-I say if anybody actually had a cure for the common cold, that Merck or any of the big companies would snap it right up. A cure. Yeah, you bet.
+I say if anybody actually had a cure for the common cold, that Merck or any of the big companies would snap it right up.
+
+[02:44:24] Caller 13 (Louise):  
+A cure.
+
+[02:44:24] Art Bell:  
+If it were- yeah, you bet.
 
 [02:44:26] Caller 13 (Louise):  
 Okay, a one-time- you never have to take any medication ever again.

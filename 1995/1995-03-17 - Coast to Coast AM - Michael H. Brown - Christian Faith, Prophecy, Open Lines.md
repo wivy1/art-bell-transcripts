@@ -215,6 +215,10 @@ I see. I can understand that. My gosh, what an experience. It, it- I'm recalling
 [00:18:19] Michael H. Brown:  
 Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who have been involved in exorcisms that are literally, literally as dramatic as some of the parts of the movie.
 
+[00:18:53] Art Bell:  
+Yeah.
+
+[00:18:53] Michael H. Brown:  
 Not that the head twists around in the back, and not that there's pea soup flying across your movie screen, but certainly physical manifestations of levitation and just tremendously, in some cases, gruesome phenomena that occurs. But like I said, they get rid of these spirits, whereas the movie kind of displayed the devil is more powerful than the force of good.
 
 [00:19:17] Art Bell:  

@@ -68,7 +68,13 @@ I certainly hope not. Where I should have gone the other night, I called and I p
 All right, I don't know about that, partner. Listen, I was watching CNN, the full half hour, just to see what was going on before the show, and they were showing slaughtered animals, miles and miles and miles of slaughtered animals.
 
 [00:18:33] Caller 2 (John):  
-Right. Problem, reaction, solution. I don't know. I don't know. It's a dangerous thing to eat beef, don't you know that? It makes you strong and smart and self-reliant.
+Right. Problem, reaction, solution.
+
+[00:18:35] Art Bell:  
+I don't know. I don't know.
+
+[00:18:38] Caller 2 (John):  
+It's a dangerous thing to eat beef, don't you know that? It makes you strong and smart and self-reliant.
 
 [00:18:42] Art Bell:  
 I love beef, and I'm going to be sick. I'm going to be sick if it gets over here. If it's confirmed, it's over here.
@@ -338,7 +344,19 @@ Oh, it is even more clear than ever, because what I'm going to reveal to you ton
 By whom?
 
 [00:27:34] Caller 5:  
-By the first one, by Mr. Michael Wells Mandeville on the polar shift, yeah, which is coming up. Yes, the second secret was revealed by Colonel Ed Dames on your program about two or three weeks ago. Major Ed Dames. Major Ed Dames.
+By the first one, by Mr. Michael Wells Mandeville on the polar shift.
+
+[00:27:40] Art Bell:  
+Yeah.
+
+[00:27:40] Caller 5:  
+Which is coming up.
+
+[00:27:41] Art Bell:  
+Yes.
+
+[00:27:42] Caller 5:  
+The second secret was revealed by Colonel Ed Dames on your program about two or three weeks ago. Major Ed Dames. Major Ed Dames.
 
 [00:27:51] Art Bell:  
 Details.
@@ -1862,7 +1880,25 @@ Oh, that reminds me of a question I really want to ask you. I do a great deal wi
 Yes.
 
 [01:56:24] Art Bell:  
-And I talk a lot about ghosts. And Evelyn, somebody brought something up to me that I had never in my life considered before, and that was that you can have hauntings not only of those who have passed from the physical, but you can actually have hauntings of living people. That, for example, somebody who lived, let's say, in a house for 30 years suddenly moves. Somebody else moves into the house. Well, believe it or not, there are there's a haunting that goes on, but it's by the remains. The only way I can think of it, spiritual remains of that person who is still alive. Yeah, the effort walking across the floors and doing what ghosts do, that sort of thing. That something about them remains behind, even though they're still alive. It remains behind, acting as a ghost would act. You know, the normal ghosts that we think about, people have passed on.
+And I talk a lot about ghosts. And Evelyn, somebody brought something up to me that I had never in my life considered before, and that was that you can have hauntings not only of those who have passed from the physical, but you can actually have hauntings of living people. That, for example, somebody who lived, let's say, in a house for 30 years suddenly moves. Somebody else moves into the house. Well, believe it or not, there are there's a haunting that goes on, but it's by the remains.
+
+[01:57:03] Evelyn Paglini:  
+Mm-hmm.
+
+[01:57:03] Art Bell:  
+The only way I can think of it, spiritual
+
+[01:57:05] Evelyn Paglini:  
+Yes.
+
+[01:57:05] Art Bell:  
+Remains of that person who is still alive.
+
+[01:57:07] Evelyn Paglini:  
+Yeah, the essence.
+
+[01:57:08] Art Bell:  
+Heard walking across the floors and doing what ghosts do, that sort of thing. That something about them remains behind, even though they're still alive. It remains behind, acting as a ghost would act. You know, the normal ghosts that we think about, people have passed on.
 
 [01:57:25] Evelyn Paglini:  
 Yes, their spirit, their essence has remained. That is why I've always suggested people, when they move into a new home or a new apartment, that they cleanse it. There's the old saying, "Walls have ears." Well, if you've had a lot of sickness in a home, if you've had an awful lot of anger and fighting and arguing, what happens is that residue stays within the walls. The next people who move in, especially those who are highly sensitive, are going to be affected by it. And so, a cleansing is always necessary when you move into any place that is new.
@@ -2261,7 +2297,13 @@ I know. That's what I meant. I just said the stuff about me to give everyone som
 But what's wrong with this person?
 
 [02:18:58] Caller 15:  
-Well, you said like the dead eyes, and this guy, yeah, and the reason I tried to say some things about me is you know I my description of a witch if I am one is somebody that lives by their wits.
+Well, you said like the dead eyes, and this guy-
+
+[02:19:02] Art Bell:  
+Oh.
+
+[02:19:04] Caller 15:  
+Yeah, and the reason I tried to say some things about me is you know I my description of a witch if I am one is somebody that lives by their wits.
 
 [02:19:11] Art Bell:  
 All right, so if I understand correctly, you're wanting hold on a second, you're trying to help somebody who virtually is perfectly possessed.
@@ -2429,7 +2471,13 @@ Yes.
 You just found this person living in your basement.
 
 [02:27:59] Caller 17:  
-Yes, I live in a rural area and I grow a garden and I noticed my onions disappearing. He had been living off. Oh. Oh. He had been living off raw onions and raw potatoes.
+Yes, I live in a rural area and I grow a garden and I noticed my onions disappearing. He had been living off-
+
+[02:28:06] Art Bell:  
+Oh. Oh.
+
+[02:28:07] Caller 17:  
+He had been living off raw onions and raw potatoes.
 
 [02:28:09] Art Bell:  
 That's where are you calling from, roughly?
@@ -2597,7 +2645,19 @@ Is it supposed to be worked off as it's given to you?
 Yes, it is.
 
 [02:36:07] Art Bell:  
-You know, I understand that, but I also understand what that man was saying. Nothing ever has gone right in his life. I don't believe it. Karma. It's hard. Well, right, but it's hard to think ahead to the next lifetime. Things will be better in the next lifetime. That's hard to grasp. And so I understand people would want to shift it to another lifetime, and I think I also understand why that wouldn't be such a good idea. But in some cases, that might mean that you're just going to have a rough life. Yes, I mean that's what you're here to go through.
+You know, I understand that, but I also understand what that man was saying. Nothing ever has gone right in his life.
+
+[02:36:15] Evelyn Paglini:  
+I don't believe it. Karma.
+
+[02:36:15] Art Bell:  
+And it's, you know, it's hard. Well, right, but it's hard to think ahead to the next lifetime. Things will be better in the next lifetime. That's hard to grasp. And so I understand people would want to shift it to another lifetime, and I think I also understand why that wouldn't be such a good idea. But in some cases, that might mean that you're just going to have a rough life.
+
+[02:36:38] Evelyn Paglini:  
+Yes.
+
+[02:36:38] Art Bell:  
+I mean that's what you're here to go through.
 
 [02:36:41] Evelyn Paglini:  
 You have made the choice, and that choice is the parents you came into, the environment as well as the financial environment that affords you the opportunity to present to your soul choices.
@@ -2669,7 +2729,13 @@ Oh yeah, yeah. I, I, I, gracious. I'm. My hope is to get people to question and 
 So you really you've devised your own ritual, haven't you?
 
 [02:40:11] Caller 20 (Tony):  
-Yeah, I kind of had my own homemade voodoo. I've kind of considered it. It's been like I guess eight years or so in the making. Marvelous. Yeah, and I am doing it for the purpose of trying the to better my small environment. Thereby, maybe it will trickle outwards. You know, what is above, so be it below.
+Yeah, I kind of had my own homemade voodoo. I've kind of considered it. It's been like I guess eight years or so in the making.
+
+[02:40:22] Evelyn Paglini:  
+Marvelous.
+
+[02:40:23] Caller 20 (Tony):  
+Yeah, and I am doing it for the purpose of trying the to better my small environment. Thereby, maybe it will trickle outwards. You know, what is above, so be it below.
 
 [02:40:38] Evelyn Paglini:  
 What he is doing is sending into the ethereal and then manifesting into the physical, and it will be in his general vicinity. That's excellent.
@@ -2981,7 +3047,19 @@ Oh, you really could, huh?
 I know I can.
 
 [02:56:01] Caller 24:  
-Okay, that's all I wanted. No, that's my question. I really have a lot of respect for Sylvia. I know she comes around. She has a gift. She has a gift, yeah, from God. And I was just, you know, wondering. Like I know you would never do something like that, but it's like really, she doesn't believe in that. She has really Christian beliefs.
+Okay, that's all I wanted. No, that's my question. I really have a lot of respect for Sylvia.
+
+[02:56:06] Evelyn Paglini:  
+She's doing a wonderful job.
+
+[02:56:06] Caller 24:  
+I know she comes around. She has a gift.
+
+[02:56:07] Evelyn Paglini:  
+She really is.
+
+[02:56:07] Caller 24:  
+She has a gift, yeah, from God. And I was just, you know, wondering. Like I know you would never do something like that, but it's like really, she doesn't believe in that. She has really Christian beliefs.
 
 [02:56:17] Evelyn Paglini:  
 Magic is real, and you can affect change, positive or negative, and that's the truth.
@@ -3392,7 +3470,13 @@ And well, when we go there, he'll tell me these stories. Like, 'cause I've known
 Yes. Yeah, we're listening and sort of waiting for you to tell us what you say he was involved. His parents were involved, and he was a ritualistic victim.
 
 [03:16:04] Caller 29:  
-Yeah, that he was going to be used as a like the sacrifice for. And he got away. Yeah, and he told me that it was because like his parents, when they found out they had to give him up, he they took him and they moved away. He said they just moved away so they wouldn't have to sacrifice their own kid. And-
+Yeah, that he was going to be used as a like the sacrifice for-
+
+[03:16:09] Art Bell:  
+And he got away.
+
+[03:16:11] Caller 29:  
+Yeah, and he told me that it was because like his parents, when they found out they had to give him up, he they took him and they moved away. He said they just moved away so they wouldn't have to sacrifice their own kid. And-
 
 [03:16:28] Evelyn Paglini:  
 Story has been told over and over again.

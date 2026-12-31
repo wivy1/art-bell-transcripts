@@ -587,7 +587,13 @@ All right. I heard they might have 1,000 centrifuges going, something like that.
 Mm-hmm. Yes. Well, they create a cascade of centrifuges in order to separate uranium-235 from 238, it's the same element, so you can't use a chemical process. So they make it into a gas, uranium hexafluoride, and then they spin the gas in a centrifuge, and so over time, the heavier isotope will sink further towards the bottom, and the lighter will rise to the top. And then they actually send this through a series of thousands of centrifuges. So by the time it gets towards the last ones, it's actually getting enough of an enrichment or a concentration of the U-235 that it can be extracted. You know, so that's there are other ways to do it, but that's been the way that I think that Iran has approached it.
 
 [01:10:24] Art Bell:  
-I have interviewed any number of theoretical physicists, like Dr. Michio Kaku, sure you've heard that name?
+I have interviewed any number of theoretical physicists, like Dr. Michio Kaku.
+
+[01:10:31] Steven Starr:  
+Mm-hmm.
+
+[01:10:31] Art Bell:  
+Sure you've heard that name?
 
 [01:10:32] Steven Starr:  
 Oh, sure.
