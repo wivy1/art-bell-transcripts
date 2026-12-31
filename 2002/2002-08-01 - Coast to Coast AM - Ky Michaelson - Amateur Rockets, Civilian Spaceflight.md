@@ -1688,10 +1688,16 @@ Why not?
 Because the government says I can't.
 
 [01:45:15] Art Bell:  
-Well, you want to go 12 miles out? You can gamble if you want to. Yeah,
+Well, you want to go 12 miles out? You can gamble if you want to.
 
-[01:45:19] Ky Michaelson:  
-They don't allow me. I cannot go to any other country and do it because as American citizen, it's the law. Because from what I understand is that this country wanted to agreement with other countries that they would be responsible for anything that's launched from this country, and so that opens that's just another great big huge can of worms.
+[01:45:18] Ky Michaelson:  
+Yeah, but they don't allow me. I cannot go to any other country and do it because if I-
+
+[01:45:23] Art Bell:  
+Why not?
+
+[01:45:23] Ky Michaelson:  
+As an American citizen, it's the law. Because from what I understand is that this country wanted to agreement with other countries that they would be responsible for anything that's launched from this country, and so that opens that's just another great big huge can of worms.
 
 [01:45:39] Art Bell:  
 Yeah, I know, but you wouldn't be launching from this country. You'd be launching from 12 miles out or even some other foreign nation. So-
@@ -2153,7 +2159,7 @@ I'll buy that one.
 That's all true. So you really think then, with the vastness out there, it's entirely possible that some of these things that have been seen may not be ours.
 
 [02:04:53] Ky Michaelson:  
-I'm not possible. It's probable. I mean, it's. I mean, it makes sense to me.
+Not possible. It's probable. You know, I mean, it makes sense to me.
 
 [02:04:59] Art Bell:  
 Doesn't, doesn't-
@@ -2342,13 +2348,22 @@ Absolutely. And I'm a big kid too. I played with all the same toys you guys did 
 Fun stuff.
 
 [02:16:24] Caller 5:  
-Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport and a split-level to put that sucker in. I wonder what your opinion on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this?
+Yeah, all that. I mean, I can't believe how similar it is. But it's, I kept all my fingers and toes, and went on to be able to do some things. You know, I can't believe we got a dune buggy up there on the planet moon. We never built a carport and a split-level to put that sucker in. I wonder what your opinion on that was. You know, it seems absurd. It's much more better place to have a station. And the other question was, with all your experience with jet engines and propulsion systems, it's a little off kilter. Are you familiar with the contrail or chemtrail debate with all this-
 
 [02:16:58] Art Bell:  
-Yeah, I was pretty far off
+Yeah, that's pretty far off kilter.
 
 [02:16:59] Caller 5:  
-Still there. Something similar. That's pretty far. Just come out the rear of an engine, and I wondered if it. You have to fly into it. It is in the sky, you know.
+Stuff that's similar?
+
+[02:17:00] Ky Michaelson:  
+Yeah.
+
+[02:17:00] Art Bell:  
+That's pretty far off kilter.
+
+[02:17:00] Caller 5:  
+It does come out the rear of an engine, and I wondered if it- You have to fly into it. It is in the sky, you know.
 
 [02:17:05] Art Bell:  
 All right. Well, to cut cut it short here, there is this chemtrail controversy, and a lot of people feel that there's an attempt at weather modification underway, and that they're using commercial jets and other jets to lay things in the atmosphere for some reason, either weather control or perhaps as part of a weapons system. Or we have no idea. But there's this big chemtrail controversy. I don't know if you've heard about it.

@@ -971,7 +971,7 @@ At Billy's?
 Yeah.
 
 [00:58:56] Art Bell:  
-Where have you? Excuse me, where have you published these?
+Where have you? Excuse me, where have you published these photos?
 
 [00:59:00] George Green:  
 I didn't publish any of them.
@@ -2612,7 +2612,13 @@ That's right.
 And I'm just wondering the quantity and the quality and the volume of the letters that you've been getting involving these paranormal sexual encounters. Does that seem like something that could be developed into a book at some point?
 
 [02:19:09] Art Bell:  
-Oh, I guess it could. Really, I'm asking you. You know, I haven't given it any thought, and frankly, I haven't saved them all. I, you know, that would be thousands to save. I was just struck by the enormity of it. I mean, just one mention of one email, and you're just blinded by emails, and so it's a big deal. And I'm not exactly sure what we do with it. We need, you know, some sort of mainstream investigator to head into this topic. I think.
+Oh, I guess it could.
+
+[02:19:11] Caller 27 (Gormworm):  
+Reason I'm asking is-
+
+[02:19:11] Art Bell:  
+I haven't- you know, I haven't given it any thought, and frankly, I haven't saved them all. I, you know, that would be thousands to save. I was just struck by the enormity of it. I mean, just one mention of one email, and you're just blinded by emails, and so it's a big deal. And I'm not exactly sure what we do with it. We need, you know, some sort of mainstream investigator to head into this topic. I think.
 
 [02:19:37] Caller 27 (Gormworm):  
 Well, I was-I've always sort of felt that there is some kind of relationship between the folklore and stories and everything that's been going on with the, you know, extraterrestrial human genetic experimentation and these paranormal, spiritual, sexual things. I'm wondering if one isn't a blind for another, or you know, there's all kinds of possible things that could be going on.
@@ -2954,10 +2960,16 @@ He makes some of the theoretical physics a little more understandable to my art 
 Right.
 
 [02:36:44] Caller 33 (Joe):  
-It's a-
+Um, but-
 
 [02:36:45] Art Bell:  
-Unique talent. Carl Sagan had it. Michio Kaku has it.
+It's a unique talent. Carl Sagan-
+
+[02:36:47] Caller 33 (Joe):  
+Yeah, absolutely.
+
+[02:36:48] Art Bell:  
+Carl Sagan had it. Michio Kaku has it.
 
 [02:36:51] Caller 33 (Joe):  
 What I'm wondering, you know, we've heard him speak about quantum mechanics and the idea that the only way quantum theory works is if there are virtually infinite dimensions where everything could happen.

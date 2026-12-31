@@ -44,10 +44,10 @@ Hi, this is Reba calling from Colville. I'm on KCVL radio. That's the station I'
 How you doing, Reba?
 
 [00:18:19] Caller 1 (Reba):  
-Oh, great. Listen, I'm calling in because today I usually listen to Rolling Thunder Radio, which is a very controversial station. And Mr. Harrington came on the air and said that Rolling Thunder Radio would no longer be on the air. Oh no!
+Oh, great. Listen, I'm calling in because today I usually listen to Rolling Thunder Radio, which is a very controversial station. And Mr. Harrington came on the air and said that Rolling Thunder Radio would no longer be on the air.
 
-[00:18:35] Art Bell:  
-Not that I've ever heard of it, mind you. But what was past tense Rolling Thunder?
+[00:18:34] Art Bell:  
+Oh no! Not that I've ever heard of it, mind you. But what was past tense Rolling Thunder?
 
 [00:18:40] Caller 1 (Reba):  
 Well, Rolling Thunder was very controversial and was not afraid to take our politicians to task, and in fact, KGA Radio is one that Mike had been on.
@@ -1178,19 +1178,19 @@ The next 100 years is the greatest of all transitions in the history of the huma
 That's really exciting. But the odds of getting there are about what?
 
 [01:22:29] Michio Kaku:  
-Well, gee, I don't know. I mean, if you take be brutally honest here,
+Well, gee, I don't know. I mean, if you take a look at the greenhouse effect-
 
-[01:22:33] Art Bell:  
-Brutally honest,
+[01:22:31] Art Bell:  
+Be brutally honest here. Brutally honest.
 
 [01:22:34] Michio Kaku:  
 I give it 10, 20%.
 
 [01:22:37] Art Bell:  
-10 or 20.
+10 or 20%.
 
-[01:22:38] Michio Kaku:  
-We'll make it intact, and we could make it with a lot of scars. But I think 10, 20% chance that we'll make it intact, with all our arms and legs intact.
+[01:22:37] Michio Kaku:  
+That we'll make it intact, and we could make it with a lot of scars. But I think 10, 20% chance that we'll make it intact, with all our arms and legs intact.
 
 [01:22:49] Art Bell:  
 So there's an 80 or 90% chance that what?
@@ -1526,7 +1526,7 @@ And I think in the future when they look back at us, they'll ask the same questi
 Well,
 
 [01:53:31] Michio Kaku:  
-People are one. People, our children are going to wonder how come we missed it when it came to all the danger signs, the population explosion, the question of global warming, the question of pollution. How could we miss it?
+Our children are going to wonder how come we missed it when it came to all the danger signs, the population explosion, the question of global warming, the question of pollution. How could we miss it?
 
 [01:53:45] Caller 9 (John):  
 I think Hitler in his time was a first world politician and represented the thinking of first world peoples. Since in that 50 or so years since then, we've moved to where such people are third world and you know, on the fringe, on the minority. So I don't see Hitler happening again in any worldwide or you know, significant way.
@@ -1541,7 +1541,7 @@ Well, you're right, and that is very dangerous. And I'm not trying to downplay t
 Yeah, but in the future, it's going to be relatively easy for a poor nation to build an atomic bomb. I mean, look at Pakistan. I respect the Pakistanis, but their government is extremely poor. It's one of the poorest nations on the planet Earth.
 
 [01:54:30] Caller 9 (John):  
-Yeah.
+Yes.
 
 [01:54:30] Michio Kaku:  
 And there they are building up a stockpile of perhaps 20, 30 atomic bombs. When the energy gets better. So I think that's a very dangerous role model for smaller nations that they'll squander any resources they have to reach for the atomic bomb. And you saw the press clips from Pakistan and India. They cheered. They cheered to have a Hindu bomb. They cheered to have a Muslim bomb. Right.
@@ -2447,7 +2447,19 @@ Well, I think it could have a tremendous impact on religion. First, as far as da
 Right.
 
 [03:13:00] Michio Kaku:  
-But I think that religion will have to come to grips with the fact that there is this gorgeous beauty at the center of it all-an equation, perhaps one inch long, that gives everything, just like E equals MC squared is an inch long, and that equation ultimately gives us the atomic bomb, the power of the stars in the universe that comes out of E equals MC squared, and we expect to have an equation very similar to that that gives us universes and gives us matter in the form of proteins and DNA molecules, and I think that religion is going to have to come to grips with that fact in the same way that religion has already come to grips with the fact that we have the Earth that goes around the sun. We have the Earth made out of atoms. We have the laws of chemistry. We have the laws of physics. Religion is going to have to ask the question: Where did the laws of physics come from? Well, they came from the unified field theory. But then, where did the unified field theory come from? And that's where religion comes in. Okay.
+But I think that religion will have to come to grips with the fact that there is this gorgeous beauty at the center of it all-an equation, perhaps one inch long, that gives everything, just like E equals MC squared is an inch long, and that equation ultimately gives us the atomic bomb, the power of the stars in the universe that comes out of E equals MC squared, and we expect to have an equation very similar to that that gives us universes and gives us matter in the form of proteins and DNA molecules, and I think that religion is going to have to come to grips with that fact in the same way that religion has already come to grips with the fact that we have the Earth that goes around the sun. We have the Earth made out of atoms. We have the laws of chemistry. We have the laws of physics. Religion is going to have to ask the question: Where did the laws of physics come from? Well, they came from the unified field theory. But then, where did the unified field theory come from?
+
+[03:14:00] Art Bell:  
+Hmm.
+
+[03:14:01] Michio Kaku:  
+And that's where religion comes in.
+
+[03:14:02] Art Bell:  
+Mm-hmm.
+
+[03:14:02] Michio Kaku:  
+Okay.
 
 [03:14:03] Art Bell:  
 All right. And here's another good one. Do theoretical physicists ever consider the possibility that the best way to understand the universe is to understand the observer?
@@ -2579,7 +2591,13 @@ Interesting way to look at it.
 And that happened, of course, on a scale of millions of years until modern humans emerged about 100,000 years ago.
 
 [03:25:15] Art Bell:  
-All right. Like you said, there are many gaps in this. Yes, she mentioned human cloning, and indeed, it seemed a long way off a year ago. Now we hear talk of human cloning, really, really soon.
+All right. She-
+
+[03:25:15] Michio Kaku:  
+Like you said, there are many gaps in this.
+
+[03:25:17] Art Bell:  
+Yes. She mentioned human cloning, and indeed, it seemed a long way off a year ago. Now we hear talk of human cloning, really, really soon.
 
 [03:25:29] Michio Kaku:  
 That's right. Human cloning could happen, I think, within a time frame of two to three years.
@@ -2669,7 +2687,7 @@ And even Dr. Sagan began to change subtly some of his views, didn't he?
 That's right. In fact, if you read the book *Contact*, he completely rewrote the whole section about how we made contact with the people of Vega. The Vegans, of course, get Jodie Foster to visit Vega through a wormhole. So he began to change his mind, as you see in the novel *Contact*. And it was we physicists, by the way, who helped to change his mind. We physicists told him that there could be a shortcut to the stars.
 
 [03:30:01] Art Bell:  
-Ah, my favorite movie. That is my favorite movie. Period, and I absolutely love it. Do you think that any of your work might eventually result motion picture of any sort, Doctor?
+Ah, my favorite movie. That is my favorite movie. Period, and I absolutely love it. Do you think that any of your work might eventually result in a motion picture of any sort, Doctor?
 
 [03:30:13] Michio Kaku:  
 Well, I was approached by Miramax.

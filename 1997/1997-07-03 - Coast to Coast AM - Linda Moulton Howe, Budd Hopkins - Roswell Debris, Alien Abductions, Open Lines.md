@@ -923,10 +923,10 @@ Right. Okay. Well, as I said, I'm from Phoenix, and week ago, last Friday, two w
 Nah.
 
 [01:41:35] Caller 4 (Linda):  
-No. No,
+No?
 
 [01:41:35] Art Bell:  
-I don't think so. I would call AOL and straighten it out.
+No, I don't think so. I would call AOL and straighten it out.
 
 [01:41:39] Caller 4 (Linda):  
 Yeah, I did. They said it was a system problem.

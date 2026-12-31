@@ -372,6 +372,9 @@ This is also totally incredible.
 [00:34:10] Richard C. Hoagland:  
 You keep saying that, Art.
 
+[00:34:12] Art Bell:  
+That you-
+
 [00:34:12] Richard C. Hoagland:  
 What's incredible is not the data. What's incredible is the response of our government and our major media to this data. That's the incredible part because what this really is affirming is what we're claiming. You're not getting the whole truth here.
 
@@ -876,6 +879,9 @@ All right, $10 million, and yet here's Richard C. Hoagland at a press conference
 [01:10:36] Richard C. Hoagland:  
 Well, what I said, I believe, in response was that the whole premise of SETI is that there are mathematical symbols that would be coming in on radio. There be there be coded signals that would differentiate between background radio static and radio telescope and an actual ET signal, you know, toward directed toward the Earth. And what we have found in the NASA data is is geometric mathematical coded data, not in a radio way, but in pictures and photographs. And we actually have found that same data on the moon in terms of the Clementine data, which we do not have time to get into tonight. The whole point of this press conference is there's a whole perspective on the NASA experience that has been restricted from those outside of the agency,
 
+[01:11:24] Art Bell:  
+Mm-hmm.
+
 [01:11:24] Richard C. Hoagland:  
 And when you try to bring it to the ordinary press person or even the interested press person, because they don't have the background, you've got to start at square one. All right. Even with two hours, there was not enough time to present all of what we had assembled. We had really winnowed down to the best because we had to present the credentials and the credibility of our presenters,
 
@@ -1197,13 +1203,37 @@ Yes.
 Okay. Well, that's just the tip of the iceberg in the research that I've been doing ever since I became a creationist over the last three and a half years. In fact, the one-hour version of that same special that you could buy if you wanted it, but it was not on the air,
 
 [01:45:27] Art Bell:  
-Had additional
+Had additional material.
 
 [01:45:28] Caller 2:  
-Material. Also included additional material, including a hammer which was considered to be a pre-flood hammer. Okay. Pre-flood. And it's made it's made of iron that is completely flawless and will not. All right.
+Also included additional material, including a hammer which was considered to be a pre-flood hammer. Okay.
+
+[01:45:36] Art Bell:  
+Pre-flood.
+
+[01:45:36] Caller 2:  
+And it's made of iron that is completely flawless and will not rust.
 
 [01:45:40] Art Bell:  
-Listen, I want to hear more of this. Okay. I'm at a break, so you're going to have to hold. Okay. Hold on. Hold on. Good. Good. He's going to put me on hold, huh? I'm the one who puts people on hold around here.
+All right, listen, I want to hear more of this.
+
+[01:45:42] Caller 2:  
+Okay.
+
+[01:45:42] Art Bell:  
+I'm at a break, so you're going to have to hold through-
+
+[01:45:44] Caller 2:  
+Okay, hold on.
+
+[01:45:45] Art Bell:  
+Through the break.
+
+[01:45:45] Caller 2:  
+I'll hold on.
+
+[01:45:46] Art Bell:  
+Yeah. Good. Good. He's going to put me on hold, huh? I'm the one who puts people on hold around here.
 
 [01:47:20] Art Bell:  
 Well, it figures. Here come the faxes. Art, I was bitten by a feral cat last December. I had to have rabies shots. Doctor told me cats can carry the rabies virus and do quite often. Don't worry about the cows. Worry about cat bite. The nomad. Well, you've got to bear in mind that the previous day we had had this cat to the vet was tested for rabies and everything else in the world and given shots. But yeah, you know I might come come down with mad cat disease any time here. Listen carefully. It should be very entertaining. I'll start to meow probably and screech and jump across the room. Art, I'm in my mid twenties. I've neglected getting my will together to this point in my life. You know that young immortal complex. Anyway, I've been thinking, what to leave, and who to leave it to upon my demise, and what info I need to pass on to those when I'm no longer here. Since we are a part of your life, my question is, have you made a "Play If I Die" tape for us? No, but how to do that, huh? Play if I die. I just wanted to let you know we're getting very close to the baseball season. I know that'll make you smile. Go Cleveland. It's true, we are getting close to baseball again. The horrid sport returns, like the plague, like the mad cow virus. Art Unsolved Mysteries is going to do a piece on the death of Vince Foster tomorrow night, Friday, 8 p.m. Pacific. Don't miss that. Art, I wouldn't worry too much about those pesky gloating vegetarians. Someday I'm sure they will all come down with mad carrot disease. I see it now. They'll turn bright orange from excessive carotene in their system. Actually, that can happen. Fall down dead from beta carotene poison, or maybe they'll all gain bionic eyesight, and the joke will be on us meat eaters. Oh well, Keith in Cocoa Country, San Diego. Oh, I've got a caller on hold, don't I? Sorry about that. You're back on the air.
@@ -1311,10 +1341,10 @@ But listen, I was looking through the Bible here, or looking through what's call
 As good a what if as anybody else's.
 
 [01:57:16] Caller 3:  
-Yeah, well, here's a here's a quick thing right out of the Book of Ezekiel. It's no,
+Yeah, well, here's a here's a quick thing right out of the Book of Ezekiel. It's-
 
 [01:57:20] Art Bell:  
-Please don't quote.
+No, please don't quote.
 
 [01:57:21] Caller 3:  
 Oh, okay. Well, that's fine. I just want to say there are references to crystal and glass in the Bible.

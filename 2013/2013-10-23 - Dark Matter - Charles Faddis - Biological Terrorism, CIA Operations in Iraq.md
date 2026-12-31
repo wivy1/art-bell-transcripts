@@ -962,10 +962,10 @@ How do you feel about proliferation? It's an interesting conundrum because, on t
 Right. Well, this is a really interesting question. This brings us to sort of the question of Iran and the lessons that they drew from our invading Iraq. One of the big-I mean-they've been pursuing a nuclear weapon for some time, but one of the clear lessons to them was: you guys wouldn't have been so fast, so quick to go beat up on Saddam if you'd thought he actually had a few nuclear weapons and the capacity to deliver them. You would have treated him with a lot more respect and restraint.
 
 [02:37:54] Art Bell:  
-Absolutely, would have been afraid.
+Absolutely.
 
-[02:37:56] Charles Faddis:  
-So they came away from that with the: we want to make it over that threshold at some point. Lesson: we want to be in that position where we can say to you, "Yeah, you-you-you're not coming here. You're not going to be able to push us around because we can bite back."
+[02:37:54] Charles Faddis:  
+'Cause you would have been afraid. So they came away from that with the: we want to make it over that threshold at some point. Lesson: we want to be in that position where we can say to you, "Yeah, you-you-you're not coming here. You're not going to be able to push us around because we can bite back."
 
 [02:38:13] Art Bell:  
 Right. So doesn't our attitude, to some degree, force the some of these countries to move ahead as quickly as they can, to go from being pariah to being possibly dangerous and you know respected in some weird way?
@@ -1178,13 +1178,13 @@ Good one.
 So the question, you know, the question becomes what we mean by deployable. The issue with biological weapons and chemical weapons frequently, or the biggest issue is less the capacity to make them and more the capacity to disseminate them. In other words, to spread them effectively. So we were talking before about Aum Shinrikyo in Japan and hitting the subway with nerve gas, and their nerve gas was very, very deadly, but they did a really terrible job of disseminating it. Thank God, and they only killed a handful of full of people. And that tends on the biological side to be the breakdown with terrorist groups as well, they can acquire or cultivate or create small quantities of the material, but they can't figure out yet how to use it effectively. So, let's hope they stay hung up like that for a while.
 
 [03:06:58] Art Bell:  
-Okay,
+Okay.
 
-[03:06:59] Charles Faddis:  
+[03:06:59] Caller 5 (Bill):  
 Agree.
 
 [03:07:01] Art Bell:  
-All right, thank you very much. I guess I would classify you, Charles, as surprised that we have not yet had a biological attack here of significance.
+All right, thank you very much. All right, I guess I would classify you, Charles, as surprised that we have not yet had a biological attack here of significance.
 
 [03:07:16] Charles Faddis:  
 Well, yeah, I mean mildly. I mean, I and apprehensive maybe. We have a tendency, unfortunately, it seems to me, to not really treat a threat as serious until such time as we have suffered the consequences. So, for those of us who worked counterterrorism pre nine eleven, there was no great surprise that I mean we were surprised by the specific attack, but that Al Qaeda was out to get us and was going to kill us and was going to keep doing that was very clear. They had out already after all blown up two of our embassies. They had tried to sink a warship in Yemen. We were already at war with them, and yet it took 3,000 people getting killed before we could get people to all of a sudden cut us some slack and let us start going after these guys. So you know, my nightmare is that's what it's going to take to get us to really get serious about a biological threat is that we're actually going to have to get hit somewhere and have thousands of people at a minimum die, and then all of a sudden we will decide to employ serious measures to stop it.

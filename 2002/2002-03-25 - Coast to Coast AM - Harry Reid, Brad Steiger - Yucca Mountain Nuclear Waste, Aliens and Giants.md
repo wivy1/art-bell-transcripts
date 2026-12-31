@@ -1016,7 +1016,13 @@ Well, then would you say that it would be fair to say that to at least shake you
 Well, but again, certainly the creationists, with their discovery of the giant tracks and so forth, they surely recognize-or at least the ones I've corresponded with-the existence of giants. I think the point you're making, Art, is that they're not going to push it back beyond six or seven thousand years.
 
 [01:40:07] Art Bell:  
-That's right, and here's all the evidence; it goes back.
+That's right.
+
+[01:40:08] Brad Steiger:  
+Yeah. Yeah.
+
+[01:40:09] Art Bell:  
+And here's all the evidence; it goes back.
 
 [01:40:10] Brad Steiger:  
 Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's what they would be. So you have the physical and the material, you have the spiritual and the non-material. Does it make a difference if it really destroys your faith, you know? Then goodness me, you know. From my perspective, it doesn't, and it never has.
@@ -1289,7 +1295,19 @@ And now, well, you know, I talk to the remote viewers.
 Mm-hmm.
 
 [01:52:47] Art Bell:  
-I think they probably navigate in a source of non-locality. I think that all kinds of things may exist in this non-locality, and everything exists in this non-locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
+I think they probably navigate in a source of non-locality. I think that all kinds of things may exist in this non-locality,
+
+[01:52:58] Brad Steiger:  
+Absolutely.
+
+[01:52:58] Art Bell:  
+And everything
+
+[01:52:59] Brad Steiger:  
+Absolutely.
+
+[01:52:59] Art Bell:  
+Exists in this non-locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
 
 [01:53:22] Brad Steiger:  
 You've asked me that many, many times, as you said, and I think my answer has been a little different each time. This time, I'm going to say, I to me, the evidence is extraordinarily firm that the veil is becoming exceedingly thin, and I think we are in a cycle where phenomena people are having such incredible experiences. People who didn't dream of having them, who even scoffed at them, are having profound spiritual, metaphysical experiences. I think the veil is becoming very, very thin. And now you're going to ask what I think that means, and I think it's the fact that the seen and unseen world, or the shadow world as I call it, with the shadow people, is becoming more and more visible, and I think it's not just happening. See, before it was happening to people of a certain sensitivity, a certain rapport.
@@ -1934,7 +1952,7 @@ I've never asked, and they you can't really see them unless you really put your 
 Right.
 
 [02:18:03] Caller 3:  
-So I've never really.
+So I've never really lifted up my shirt and-
 
 [02:18:05] Brad Steiger:  
 Doctors have never commented or said anything to you?
@@ -1943,7 +1961,16 @@ Doctors have never commented or said anything to you?
 No, I've never. I guess they never really look close enough. They kind of look maybe just like a birthmark, or just unless you look close enough to see. Do you want me to? I can next to my by my brother take a digital photo and.
 
 [02:18:24] Art Bell:  
-By all means, yes. Yes, by all means.
+By all means.
+
+[02:18:25] Caller 3:  
+Kind of send it along.
+
+[02:18:25] Brad Steiger:  
+Yes. Yes.
+
+[02:18:27] Art Bell:  
+By all means.
 
 [02:18:28] Caller 3:  
 But where are these things from? Are they like maybe some people survived in ancient, you know, from ancient all those past civilizations and some little bits of DNA were passed down somehow?

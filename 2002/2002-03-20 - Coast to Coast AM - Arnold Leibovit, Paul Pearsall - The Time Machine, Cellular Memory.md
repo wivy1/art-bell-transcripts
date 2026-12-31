@@ -308,10 +308,7 @@ You know, but as science believes time travel to be real, and if you pick up a c
 Ah, that's exactly correct. You know, I interviewed some of the best minds in the world, theoretical physicists on this question, and they suggested it will indeed be possible. It will be possible.
 
 [00:27:52] Arnold Leibovit:  
-And that, and that's where that's where you and I, and that's where the paradox or the dilemma comes in the ethical question of time travel, because people are writing letters. I'm getting emails from people, and there's things all over the internet. Message boards are filled with this, and the question is, where would you go if you could time travel? Where, what, where would you go? And everyone has an answer for that. Sure, you do.
-
-[00:28:18] Arnold Leibovit:  
-I do. Some people want to see loved ones or meet famous people or maybe do something where they intercede in something. For instance, very recently you see a lot of people saying, "Well, we go back to 9/11, and we try to stop it from happening."
+And that, and that's where that's where you and I, and that's where the paradox or the dilemma comes in the ethical question of time travel, because people are writing letters. I'm getting emails from people, and there's things all over the internet. Message boards are filled with this, and the question is, where would you go if you could time travel? Where, what, where would you go? And everyone has an answer for that. Sure, you do. I do. Some people want to see loved ones or meet famous people or maybe do something where they intercede in something. For instance, very recently you see a lot of people saying, "Well, we go back to 9/11, and we try to stop it from happening."
 
 [00:28:37] Art Bell:  
 Yes.
@@ -866,10 +863,7 @@ And the other thing that makes me-and I'm going to get some trouble tonight with
 I'm hoping for that, by the way.
 
 [01:02:06] Paul Pearsall:  
-Me too.
-
-[01:02:08] Paul Pearsall:  
-Yeah, I said, I know when they diagnosed me with stage 4 cancer. I never smoked. I don't swear. I think I'm a nice guy. I do everything to show aloha and caring, and I thought, and they misdiagnosed my cancer miserably. So I think what happened in medicine, and certainly it offers many miracles and modern things to do, but it tends not to be a blended medicine that looks into the things that you and I will examine tonight.
+Me too. Yeah, I know when they diagnosed me with stage 4 cancer, I'd never smoked. I don't swear. I think I'm a nice guy. I do everything to show aloha and caring, and I thought, and they misdiagnosed my cancer miserably. So I think what happened in medicine, and certainly it offers many miracles and modern things to do, but it tends not to be a blended medicine that looks into the things that you and I will examine tonight.
 
 [01:02:35] Art Bell:  
 I I do I I guess I do want to ask you about being diagnosed with the stage 4 cancer and for being who you are, being a doctor yourself. Hold on, doctor, we're at the bottom of the hour. You can only you know it's hard to imagine how a doctor who would fully understand the implications of a diagnosis of stage 4 cancer would take the news. Probably not very well. I or perhaps I should broaden it and say that most doctors would not accept that news very well at all. Perhaps not even as well as the average person. I don't know. We'll ask. Anyway, Doctor Paul Pearsall is my guest, and we are going to be telling you some fascinating stories. And by the end of the night, you'll believe something you did not believe before. I'm Art Bell. This is Coast to Coast AM.
@@ -1206,7 +1200,10 @@ Yes,
 [01:21:34] Paul Pearsall:  
 And this guy calls up and he says, "You're the guy doing that work." I always wonder what they mean by that. Does it sound like assault or something?
 
-[01:21:41] Paul Pearsall:  
+[01:21:41] Art Bell:  
+Uh-huh.
+
+[01:21:42] Paul Pearsall:  
 And I said, "What can I do for you?" He said, "I have a new heart." I've had it for weeks. I can't sleep. I can't nap. I close my eyes. I see the image, or I dream the image, or I nap the image of some young woman falling down three flights of stairs, and it's me, and I break my neck. Three flights of stairs. I read your stupid book, and I and nobody will check. So I call the nurses' station, and I say we have a confidentiality issue here. She said yes. All the nurses are upset. The doctor's upset because we've heard that dream. We're not allowed to tell him, but his donor was a college coed left at a kegger, a beer party, in a frat house, and she was left upstairs about three flights of stairs. Everybody else left to go out and eat. Forgot her. She woke up and stumbled down the three flights of stairs and broke her neck.
 
 [01:22:35] Art Bell:  
@@ -1246,13 +1243,19 @@ So you're still working on this one?
 Oh yeah, I can't abandon him. I mean, he's he's just can't sleep, and this poor guy. And I'm sure you've had other people on your show talking about these kind of things, and people who report things that are out of the box.
 
 [01:23:36] Art Bell:  
-No, not not this far. I mean, I interviewed a lady who had a heart and lung transplant, and then had these cravings of the young boy. I think you probably know this story. I was on. Well, Claire
+No, not not this far. I mean, I interviewed a lady who had a heart and lung transplant, and then had these cravings of the young boy. I think you probably know this story. I was on-
 
 [01:23:47] Paul Pearsall:  
-Sylvia, I think.
+Oh, Claire Sylvia, I think.
 
 [01:23:47] Art Bell:  
-Yeah, yeah, exactly. But what you're describing now is, of course, I suppose the last and most dramatic moment of these persons', the donors' lives, the end of their lives, and I can imagine how it would haunt the recipient. I mean, that makes absolute sense. Has a lot more dramatic than what I've heard before. That's astounding. In fact, I wonder what can be done to help these people.
+Yeah, yeah, yeah.
+
+[01:23:48] Paul Pearsall:  
+Yeah.
+
+[01:23:48] Art Bell:  
+Exactly. But what you're describing now is, of course, I suppose the last and most dramatic moment of these persons', the donors' lives, the end of their lives, and I can imagine how it would haunt the recipient. I mean, that makes absolute sense. Has a lot more dramatic than what I've heard before. That's astounding. In fact, I wonder what can be done to help these people.
 
 [01:24:15] Paul Pearsall:  
 Finally, doing what you're doing, what I'm doing, open this up for discussion. And let me just say this: Let's suppose we're totally wrong tonight. All this is bogus, and it doesn't. It's not true at all. With all the research, and it shows up that I'm totally wrong. We still have to help these people. These stories are still coming. They're still happening.
@@ -1369,7 +1372,7 @@ I know.
 So I've had to guard their confidence so so carefully, and you have to remember, I'm a clinical neuropsychologist. I was trained to just worship this brain as the be-all and end-all, but I have learned now that all these metaphors, everything we've said about the heart, is literally true. It thinks, it connects with other hearts. If we, you know, the brain's had its turn for a few decades, maybe it's time to look at the heart.
 
 [01:33:45] Art Bell:  
-But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, "Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary. How is and so and so?
+But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, "Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary "How is Aunt So-and-so?"
 
 [01:34:49] Paul Pearsall:  
 I think you're absolutely right.
@@ -1387,10 +1390,16 @@ Of course,
 Although most of the guests you've had on who speak about this know it's much more than that. That we cannot separate this. The heart has such a unique, unique energy, and who among us hasn't felt it? What mother, listening to my voice now, hasn't sensed in her heart something wrong with her child and felt it? Think of all the shows you've done over the years, Art, that have had to do with telepathy,
 
 [01:35:28] Art Bell:  
-Oh yeah,
+Oh yes.
 
 [01:35:29] Paul Pearsall:  
-With remote viewing, sure, with clairvoyance,
+With remote viewing,
+
+[01:35:30] Art Bell:  
+Sure.
+
+[01:35:30] Paul Pearsall:  
+With clairvoyance,
 
 [01:35:31] Art Bell:  
 Yes.
@@ -1537,7 +1546,19 @@ I'm sure.
 But anybody listening to my voice now that's had a family member with a transplant, such as me, or a child who's needed a transplant, or those waiting for organs tonight, you know, if I can bring a little bit of lightness to this, I went to Seattle to lecture on transplant and went to the transplant unit, and they all wanted to hear me talk about this. And it was a horrendously rainy, terrible night when we landed. I was there an hour late, and I go into the unit, and I say, "I'm so sorry, it's a terrible, rainy, slippery night." And they all said in unison, "Good," because they're all waiting for transplants.
 
 [01:42:22] Paul Pearsall:  
-And there's that kind of black humor. Then the photographer stands up on the stool to take our picture together, and he almost falls. And this lady next to me must have been about 50, very weak. Goes, damn. She says, "If he falls, I get his heart." So I don't need to make light of this, but transplant is a sacred thing.
+And there's that kind of black humor.
+
+[01:42:24] Art Bell:  
+I suppose there is.
+
+[01:42:24] Paul Pearsall:  
+And then the photographer stands up on the stool to take our picture together, and he almost falls. And this lady next to me must have been about 50, very weak,
+
+[01:42:33] Art Bell:  
+Goes, "Damn!"
+
+[01:42:33] Paul Pearsall:  
+Dying. She says, "If he falls, I get his heart." So I don't need to make light of this, but transplant is a sacred thing.
 
 [01:42:43] Art Bell:  
 Yeah, I know, but I I you know in situations like that there has to still be humor. There's day-to-day life, and you're hoping for a heart, and so...
@@ -1685,6 +1706,9 @@ That's right. All right. Here's another good, really good question. Does a blood
 
 [01:57:53] Paul Pearsall:  
 You had asked me earlier, and I should have answered your question. All organs seem to carry with them these cellular memories, even eye-type transplants. Certainly, kidneys. We see a lot of that with kidney, especially manifested as changing in food preferences to match the person who had donated the kidney.
+
+[01:58:11] Art Bell:  
+Uh-huh.
 
 [01:58:12] Paul Pearsall:  
 But to answer the question about blood, blood is just, of course, just billions of cells coursing through there. But the answer is how we began your show tonight. That heart is an immensely powerful organ, as we talked about earlier, and it is pulsating with immense energy. But I got a call from Sweden the other day, saying to me, and that maybe this addresses your caller's question. He said, "Dr. Pearsall, I read your book, but you're wrong. You said the heart is not only a pump; it's not a pump at all." I said, "No, wait a minute. What you're talking about?" And he said, "The pump is not strong enough to do what you’re describing - 2.5 times around the Earth." So what we think is that the blood has these cells in the blood have memories of their own, and they're coming to the heart and swinging through it like you would. The heart acts more like a swing, like a child on a swing, and is shoved through by the blood. So your caller's question is that certainly blood donations then certainly also carry these memories. The question is to what degree.
@@ -2248,7 +2272,7 @@ Wow.
 [02:36:02] Paul Pearsall:  
 So, do you follow? I think that in some way addresses what you're talking about.
 
-[02:36:04] Caller 2:  
+[02:36:04] Art Bell:  
 Yes, it does.
 
 [02:36:05] Caller 2:  
@@ -2336,10 +2360,10 @@ Well, I don't know if you heard earlier in the show.
 Yeah, I did about the blood swinging through.
 
 [02:38:13] Paul Pearsall:  
-About swinging through. So
+About swinging through. So I think that-
 
 [02:38:14] Caller 3 (Susan):  
-I said nothing about about the lungs.
+But you said nothing about the lungs.
 
 [02:38:15] Paul Pearsall:  
 Yeah, I think that there's a real so good rationale for what you're saying because I'm not so sure either that our model of the heart as just a pump is accurate either.

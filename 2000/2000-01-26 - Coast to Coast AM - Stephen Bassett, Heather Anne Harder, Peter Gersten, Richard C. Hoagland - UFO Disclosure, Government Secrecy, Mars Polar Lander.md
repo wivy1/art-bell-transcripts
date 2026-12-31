@@ -1462,10 +1462,10 @@ It's a little more rare, but yes, it does occur.
 Yep. So the idea that UHF goes strictly line of sight to the horizon and that's it-
 
 [02:04:36] Art Bell:  
-Not always
+Not always-
 
 [02:04:37] Richard C. Hoagland:  
-Exactly true.
+Is not exactly true.
 
 [02:04:38] Art Bell:  
 Not always true.
@@ -1551,13 +1551,19 @@ That sounds like somebody from SETI.
 Yeah. Now he says, however, or she says, he credited Linscott for persevering long enough to dig the possible signals out of a great deal of noise.
 
 [02:10:13] Art Bell:  
-Yeah. Okay. Well, here's what bothers me, Richard.
+Yeah. Okay. Well, here's what bothers me, Richard. They-
 
 [02:10:14] Richard C. Hoagland:  
-They if it weren't for this one guy,
+Which is confirmation that if it weren't for this one guy-
 
 [02:10:16] Art Bell:  
-Richard, they know the frequency, they know the nature of the signal, how it's going to be modulated, if it is. So they're going to have a pretty good idea of whether or not you know they're getting some something random from Earth or even a military satellite or the real thing.
+Richard, they know the frequency, they know the nature of the signal-
+
+[02:10:21] Richard C. Hoagland:  
+Yep.
+
+[02:10:21] Art Bell:  
+How it's going to be modulated, if it is. So they're going to have a pretty good idea of whether or not you know they're getting some something random from Earth or even a military satellite or the real thing.
 
 [02:10:32] Richard C. Hoagland:  
 Well, Linscott says they were at the right frequency. He said they changed pitch just as the lander's transmission do when its communications gear is warming up. It looks like it could be it, but you can't tell unless you do a test. So yesterday afternoon, yesterday morning, JPL commanded the computer on the Mars Polar Lander in the blind to send another transmission to Stanford.
@@ -2071,10 +2077,16 @@ You're talking about a moon mission now.
 A moon mission could have landed anywhere to get home safely. But no, not the shuttles. Not the shuttle.
 
 [02:34:49] Caller 2 (Missing Learjet Tim):  
-When they lost pressure in Apollo thirteen, it got really cold inside, and they had to operate in very cold temperatures, and memory loss, and all that kind of thing.
+When they lost pressure in Apollo thirteen, it got really cold inside, and they had to operate in very cold temperatures, and memory loss, and all that kind of thing. I don't know, man.
 
-[02:34:56] Richard C. Hoagland:  
-I don't. You don't do that in a field test. You do that in a simulator.
+[02:34:57] Richard C. Hoagland:  
+Yeah, but you don't do that in a field test.
+
+[02:34:57] Art Bell:  
+Oh, well, that's a pretty good point.
+
+[02:34:58] Richard C. Hoagland:  
+You do that in a simulator.
 
 [02:35:00] Caller 2 (Missing Learjet Tim):  
 Oh yeah, that's true too. But this is a real thing. But a question that basically Richard is is that you know it's such a huge organization, and when it comes to egg on the face, would they take this type of hit? I mean, this MPL thing may find them all in the unemployment line.
@@ -2390,7 +2402,13 @@ Then how do they get it from the surveyor back to Earth? This is where this guy 
 And there's one on Hubble, is it?
 
 [02:50:05] Richard C. Hoagland:  
-And no, what you do is you send the data by a laser, and Hubble is the pickup receiver.
+And no, what you do is you send the data via a laser-
+
+[02:50:07] Art Bell:  
+Oh, oh, oh, oh.
+
+[02:50:09] Richard C. Hoagland:  
+And Hubble is the pickup receiver.
 
 [02:50:11] Art Bell:  
 I got you. All right, I've got you.

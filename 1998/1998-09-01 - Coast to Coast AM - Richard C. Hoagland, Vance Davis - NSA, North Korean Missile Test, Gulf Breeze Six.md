@@ -491,16 +491,40 @@ Yes,
 That's fast.
 
 [00:22:22] Art Bell:  
-Oh yeah, very. I agree with you. All right, so they have done. They were after grooming you.
+Oh yeah.
 
-[00:22:27] Richard C. Hoagland:  
-Top to bottom cascade. Yeah, they know he's clean.
+[00:22:22] Vance Davis:  
+Very.
+
+[00:22:22] Art Bell:  
+Oh yeah, I agree with you. All right, so-
+
+[00:22:24] Richard C. Hoagland:  
+In other words, they have done-
+
+[00:22:25] Art Bell:  
+They were after you, grooming you.
+
+[00:22:26] Richard C. Hoagland:  
+They've done a top-to-bottom CAT scan.
+
+[00:22:27] Art Bell:  
+Yeah.
+
+[00:22:28] Richard C. Hoagland:  
+And they know he's clean.
 
 [00:22:29] Art Bell:  
-Yeah, all right.
+Yep. All right.
+
+[00:22:30] Vance Davis:  
+And-
+
+[00:22:30] Art Bell:  
+So-
 
 [00:22:31] Vance Davis:  
-So I mean, I had never even tried drugs in my life, and of course, a couple people laughed at that one. But oh well. Well, I proceeded to be invited into a program I knew nothing about, and they started testing me on certain. I had a what they call a psyche test with cards, and I laughed, Art, because sitting there, I'm saying, "Don't you understand? If you're looking at the card, I can get the information from you." So in other words, okay, well this experiment's over.
+I mean, I had never even tried drugs in my life, and of course, a couple people laughed at that one. But oh well. Well, I proceeded to be invited into a program I knew nothing about, and they started testing me on certain. I had a what they call a psyche test with cards, and I laughed, Art, because sitting there, I'm saying, "Don't you understand? If you're looking at the card, I can get the information from you." So in other words, okay, well this experiment's over.
 
 [00:23:02] Art Bell:  
 So in other words, you can read minds.
@@ -824,7 +848,16 @@ There is a internal war going on within the military and the intelligence commun
 Yeah. Once again, you're talking about a coup d'état.
 
 [00:38:55] Vance Davis:  
-Yes, I am. A creeping coup d'état. A creeping coup d'état. It cannot happen fast, and we're talking intelligence thinking way here now, Art.
+Yes, I am.
+
+[00:38:56] Richard C. Hoagland:  
+A creeping coup d'état.
+
+[00:38:57] Art Bell:  
+A creeping coup d'état, yeah.
+
+[00:38:57] Vance Davis:  
+A creeping coup d'état. It cannot happen fast, and we're talking intelligence thinking way here now, Art.
 
 [00:39:05] Art Bell:  
 All right, look, I'll go this far, and I went this far last night. To me, it is logical that the military-industrial complex, at the time of President Clinton's presidency as it began, didn't trust Clinton, didn't like Clinton. We all know he doesn't much like them, correct? And so that he would not be told everything. Frankly, even though it's obviously not constitutional, didn't surprise me a bit. Doesn't surprise me now. And I'll go that far.

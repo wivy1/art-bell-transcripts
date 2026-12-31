@@ -256,7 +256,7 @@ Well, you know, it's very much like having an erotic dream, you might say, excep
 I get it, sure.
 
 [00:23:45] Preston Dennett:  
-So, you can. It's actually a really wonderful experience because you can have live out pretty much any fantasy you want. You can create feasts of food. You can do just about anything that you can think of. The power of thought on the other side is amazing. You just think it, and you can. It has a huge.
+So, you can. It's actually a really wonderful experience because you can have live out pretty much any fantasy you want. You can create feasts of food. You can do just about anything that you can think of. The power of thought on the other side is amazing. You just think it, and you can. It has a huge effect.
 
 [00:24:03] Art Bell:  
 Okay, the way you're talking about it leaves not much question in anybody's mind. You've been there.
@@ -643,7 +643,7 @@ I was able to do it several times.
 May I inquire what you learned of yourself?
 
 [00:43:36] Preston Dennett:  
-I learned that at a lot of them. One life was, you know, as a Native American. It's really interesting because often you're taken to the most traumatic or emotional incident of a lifetime, which is often the death scene. This was one where it wasn't. It was sort of the what would you call it? Come of awakening, where a 17-year-old turns into a man type of ceremony.
+I learned that I had a lot of them. One life was, you know, as a Native American. It's really interesting because often you're taken to the most traumatic or emotional incident of a lifetime, which is often the death scene. This was one where it wasn't. It was sort of the what would you call it? Come of awakening, where a 17-year-old turns into a man type of ceremony.
 
 [00:44:00] Art Bell:  
 I would definitely not want to go to my death scene.
@@ -913,10 +913,7 @@ They don't want to leave their house because they love it, and they know they're
 Well, I have heard that people do get attached to houses, that ghosts get attached to houses, and I'll be honest, I'm attached to my house.
 
 [00:56:47] Preston Dennett:  
-Yeah, I love my little house.
-
-[00:56:49] Preston Dennett:  
-I don't want to leave it.
+Yeah, I love my little house. I don't want to leave it.
 
 [00:56:50] Art Bell:  
 I mean, it is part of a human's comfort level, right? In life, your house is your castle, whatever you want to call it, your comfort place.
@@ -1057,7 +1054,7 @@ Oh, Art! I have to tell you, the first time I, you know, I went doing this becau
 Wow!
 
 [01:08:38] Preston Dennett:  
-But a boy with her.
+But boy, with her, woo!
 
 [01:08:39] Art Bell:  
 So- you met your mom.
@@ -1267,7 +1264,7 @@ That could be painful if it, you know, if it fails.
 Just lightly press, and it'll be astounding. You'll be at work there, typing or whatever you do.
 
 [01:23:38] Art Bell:  
-For example, right now. Ow.
+See, for example, right now. Ow.
 
 [01:23:40] Caller 1 (Dino):  
 Yeah, my finger ain't going through at all. No, but yeah, but I won't keep trying. That's for sure.
@@ -1678,7 +1675,7 @@ How you doing, Art?
 Okay, sir.
 
 [01:35:19] Caller 5:  
-Good demonstration. Glad I'm here. Hey, I was just going to say I've had several experiences out of body, and I've been doing it quite a few times. And then all of a sudden, I hit this wall, literally, and wasn't able to do it again. It always seemed like it was my escape.
+Goodness gracious. Glad I'm here. Hey, I was just going to say I've had several experiences out of body, and I've been doing it quite a few times. And then all of a sudden, I hit this wall, literally, and wasn't able to do it again. It always seemed like it was my escape.
 
 [01:35:40] Art Bell:  
 You mean okay? We don't have a great connection. You're saying you hit a wall, literally.
@@ -1846,7 +1843,13 @@ Yeah, you know what's amazing? Because on the other side, you can travel in an i
 Okay, Preston, I had one precognitive experience, but I don't think it had anything to do with astral travel or being out of my body. On the other hand, what do I know? Maybe it did. But I remember being awake, you know, moving from place to place when I had this experience. So no, I think I was awake. I don't think I was astrally traveling. But your point is good. Test it is what you say, right?
 
 [01:45:47] Preston Dennett:  
-Right. Well, what I'm saying is, if you do astral travel, be prepared to have a lot of psychic experiences because it activates, I guess you would call them, your chakras. You know, and you'll feel it. I mean, you will physically feel this stuff when you have, you know, premonition, for example. I mean, I had a really powerful one. I had this vision. I was going to the ATM to get some money, and I had this vision that there was this gangster-looking guy there, dressed in leather, whipping his hair around. I'm like, God, you know, that's weird.
+Right. Well, what I'm saying is, if you do astral travel, be prepared to have a lot of psychic experiences because it activates, I guess you would call them, your chakras. You know, and you'll feel it. I mean, you will physically feel this stuff when you have, you know, premonition, for example. I mean, I had a really powerful one. I had this vision. I was going to the ATM to get some money, and I had this vision that there was this gangster-looking guy there, dressed in leather, whipping his hair around. I'm like, God, you know, that's
+
+[01:46:18] Art Bell:  
+Uh-huh.
+
+[01:46:18] Preston Dennett:  
+Weird, you know?
 
 [01:46:19] Art Bell:  
 Yes, it is.
@@ -1960,7 +1963,13 @@ It's hard to describe.
 Sure, it is. All of this is hard for words. Caller, thank you.
 
 [01:52:25] Caller 8 (Nick):  
-Yeah, no problem. And I'd just like to give a quick shout out to Richard Hoagland. Looking forward to his show after this. I'm really enjoying it, and just remember to think of the suicides.
+Yeah, no problem. And I'd just like to give a quick shout out to Richard Hoagland.
+
+[01:52:29] Art Bell:  
+Okay.
+
+[01:52:29] Caller 8 (Nick):  
+Looking forward to his show after this. I'm really enjoying it, and just remember to think of the suicides.
 
 [01:52:35] Art Bell:  
 Coming up at midnight. All right. So sometimes I get into this state, Preston, where I think that I have not slept all night, and frankly, I haven't slept all night. But I have been in that little tiny gray area we were talking about, in and out of it, in and out of it, so much that I lose track of reality. I lose track of reality. That's the only way to put it. And I might have a dream that appears to be or seems to be so real and so quick, and I'm just like in and out of this, in and out of this. If I can't sleep, it's most of our dreams occur, I'm told, in that area between sleep and wakefulness. Is that true?
@@ -2531,13 +2540,10 @@ Yes, yes, I have been able to see ghosts or spirits my whole life, and it became
 So yeah, you have to deal with that. You can sense bad energies. You can sense good energies, and it's a completely different world that we're dealing with here.
 
 [02:26:57] Caller 12 (Andy):  
-But my question was that it gave me a name. This is the first time that anything I've seen in that weird state that I was in.
+But my question was that it gave me a name. This is the first time that anything I've seen in that weird state that I was in spoke to me.
 
 [02:27:07] Art Bell:  
-Caller, I'm gonna have to go. We're so short on time.
-
-[02:27:10] Art Bell:  
-I want to say hello to Brenda very quickly. Hi, Brenda. Hello, Brenda. Going once.
+Caller, I'm gonna have to go. We're so short on time. I want to say hello to Brenda very quickly. Hi, Brenda. Hello, Brenda. Going once.
 
 [02:27:18] Caller 13 (Brenda):  
 Hello.

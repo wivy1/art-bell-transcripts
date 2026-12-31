@@ -404,7 +404,13 @@ So, I mean, I think that's well well placed theatrics on Johnnie's part. And as 
 So, yeah, without information, more information, it's hard to comment. But if it did happen as described, can you imagine that?
 
 [00:43:41] Mark Fuhrman:  
-How does that happen? I mean, that's a depravity with an individual. This doesn't have to do with being a policeman. Somebody, if this happened the way it was supposedly described, and all of those things are in place, I feel very bad that it did, and somebody was a policeman that did it. But he was not a policeman when he did it. If you know what I mean, this was something that was a deep seated rage or something. I don't even know. I wish I could say something that would sound very intelligent and explain how somebody could go from an arrest to basically raping somebody with a plunger. I don't know. I can't imagine it, I guess. And I would hope it would not be, but it appears by all evidence that I've heard that it did.
+How does that happen? I mean, that's a depravity with an individual. This doesn't have to do with being a policeman. Somebody, if this happened the way it was supposedly described, and all of those things are in place, I feel very bad that it did, and somebody was a policeman that did it. But he was not a policeman when he did it, if you know what I mean.
+
+[00:44:07] Art Bell:  
+Mm-hmm.
+
+[00:44:08] Mark Fuhrman:  
+This was something that was a deep seated rage or something. I don't even know. I wish I could say something that would sound very intelligent and explain how somebody could go from an arrest to basically raping somebody with a plunger. I don't know. I can't imagine it, I guess. And I would hope it would not be, but it appears by all evidence that I've heard that it did.
 
 [00:44:38] Art Bell:  
 So, thin blue line was a really good title. It is a really thin line, and there really are bad cops, and there really is a thing among cops that, to a pretty good degree, they'll protect each other. There's no- absolutely no question about it. I mean, they'll cover for each other in-
@@ -1046,7 +1052,7 @@ You just told me something I didn't know. Because I was wondering because everyt
 Well, you know what's interesting is is do you see how effective the defense and the media's careful picking and choosing of half truth?
 
 [01:52:14] Caller 3 (Jack):  
-I think the whole trial, Mark, was pathetic. And the thing is, is Ito, he wasn't a judge, obviously. And you know what? And hopefully they do not ever do that one again.
+Well, I think the whole trial, Mark, was pathetic. And the thing is, is Ito, he wasn't a judge, obviously. And you know what? And hopefully they do not ever do that one again.
 
 [01:52:27] Mark Fuhrman:  
 Well, I'm with you on that, and I think Judge Ito had his own agenda.
@@ -1280,7 +1286,13 @@ No. No, I- you know, I'm usually either on radio or asleep at night, so couldn't
 Mark, did you see the Air Force news conference trying to the latest explanation for Roswell? You know the dummies and all the stuff they draw.
 
 [02:17:52] Mark Fuhrman:  
-Oh yeah, that stand-up comedy act they had. Yeah, yeah, yeah. You know, and that shows you how threatened they are by the heightened interest of this, and I'll give you my slant on this. If they were working with experimental aircraft, okay, that's 1947. We came out with a stealth fighter. We only worked on that for about eight years, and we came out with that. What could they possibly have in 1947 they were working on that they don't want to disclose after they disclose the stealth fighter?
+Oh yeah, that stand-up comedy act they had?
+
+[02:17:54] Art Bell:  
+Yeah.
+
+[02:17:54] Mark Fuhrman:  
+Yeah, yeah. You know, and that shows you how threatened they are by the heightened interest of this, and I'll give you my slant on this. If they were working with experimental aircraft, okay, that's 1947. We came out with a stealth fighter. We only worked on that for about eight years, and we came out with that. What could they possibly have in 1947 they were working on that they don't want to disclose after they disclose the stealth fighter?
 
 [02:18:22] Art Bell:  
 Yeah, beats me.
@@ -1421,16 +1433,28 @@ Oh yes, that was in the screenplay tapes for a fictional screenplay, and I'll be
 Pardon me.
 
 [02:29:53] Mark Fuhrman:  
-Where did most of your information come from, sir?
+Where did most of your information come from? The media?
 
 [02:29:55] Caller 6 (Michael):  
-My information comes researcher who, by the name of Dave Emory, who interviewed three authors of books about you, about the. Oh, in some ways,
+My information comes from an excellent, excellent, exhaustive researcher-
 
-[02:30:13] Mark Fuhrman:  
-I'd love to know what authors because there's been no author of any book that even.
+[02:30:03] Mark Fuhrman:  
+Who?
+
+[02:30:04] Caller 6 (Michael):  
+By the name of Dave Emory, who interviewed three authors of books about you, about the O. Simpson case.
+
+[02:30:12] Mark Fuhrman:  
+Who? Wait. I'd love to know what authors because there's been no author of any book that even.
 
 [02:30:19] Art Bell:  
-All right, hold on, sir. Let Mark finish.
+All right, hold on, hold on, sir.
+
+[02:30:21] Caller 6 (Michael):  
+Okay.
+
+[02:30:22] Art Bell:  
+Let Mark finish.
 
 [02:30:23] Mark Fuhrman:  
 You know what's interesting is a lot of a lot has been written about me and nobody's asked me. In fact, nobody's even asked one of my partners. In fact, nobody's even asked one of my supervisors. In fact, if one of these authors would be, oh, let's see, we'll probably Jeffrey Toobin. Who never talked to me?
@@ -1595,7 +1619,13 @@ Gee, Art Bell, I didn't realize the person had to hold so long to get on your sh
 Good. How are you?
 
 [02:41:06] Caller 7:  
-Okay, he's popular. Hey, you know, I've been listening to most of your interview, and along with a lot of other people, I always thought O.J. Simpson was guilty, and I think it was a damn shame that you were made a scapegoat on that. And you know what else happens when you take a pile of money, a big pile, and hide the truth somewhere behind it?
+Okay.
+
+[02:41:07] Mark Fuhrman:  
+He's popular.
+
+[02:41:09] Caller 7:  
+Hey, you know, I've been listening to most of your interview, and along with a lot of other people, I always thought O.J. Simpson was guilty, and I think it was a damn shame that you were made a scapegoat on that. And you know what else happens when you take a pile of money, a big pile, and hide the truth somewhere behind it?
 
 [02:41:32] Mark Fuhrman:  
 Isn't that the truth?
@@ -2594,7 +2624,7 @@ In today's atmosphere, I almost can't conceive. I suppose it could happen, but I
 I, unfortunately, I'm a professional. I'm a customer service manager, and we had the issue come up at work, and believe me, when a customer calls a black person a nigger, it is not good, and the person is extremely upset. But that same person will refer to another individual of the same race, a good friend, as a nigger in common terms, without any problem. But if it's used negatively, then there's a problem.
 
 [03:51:27] Art Bell:  
-All right. Well, let me just say this: in today's atmosphere, in today's world, it's really hard to imagine a situation between the races where that would be used and would be considered anything but a Horrendous racist insult. My only curiosity was about why blacks use it themselves with each other, and white stone. I don't think Hispanics do. I don't know. We waste so much time on this racism thing. Period. It's such a horrendous waste of human energy. That's what I've always thought of it as-just a plain waste of human energy. Do we need to hate so much? Do we really need to hate so much? It's almost like a need. Maybe it's part of the human condition that you've got to hate, that you've got to have an enemy. Maybe that's why we have wars, you know. So we can put all kinds of different people of different colors in ditches together, and they can observe they all have same color blood when they're hit with bullets. West of the Rockies, you're on the air. Hello.
+All right. Well, let me just say this: in today's atmosphere, in today's world, it's really hard to imagine a situation between the races where that would be used and would be considered anything but a Horrendous racist insult. My only curiosity was about why blacks use it themselves with each other, and whites don't. I don't think Hispanics do. I don't know. We waste so much time on this racism thing. Period. It's such a horrendous waste of human energy. That's what I've always thought of it as-just a plain waste of human energy. Do we need to hate so much? Do we really need to hate so much? It's almost like a need. Maybe it's part of the human condition that you've got to hate, that you've got to have an enemy. Maybe that's why we have wars, you know. So we can put all kinds of different people of different colors in ditches together, and they can observe they all have same color blood when they're hit with bullets. West of the Rockies, you're on the air. Hello.
 
 [03:52:58] Caller 17 (Rich):  
 Good morning, Art. Rich from San Jose, California. How are you?

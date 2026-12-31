@@ -295,7 +295,7 @@ It's not true. No, you know, I've been accused of all sorts of things because I 
 And would not know.
 
 [00:31:05] Nick Pope:  
-And would not know. I think-
+And would not know. I think that-
 
 [00:31:07] Art Bell:  
 Nick, Nick, Nick, Nick.
@@ -418,7 +418,7 @@ One of?
 Well, well-
 
 [00:45:40] Nick Pope:  
-We're your- we're your best ally.
+We're your- we're your best ally, surely.
 
 [00:45:40] Art Bell:  
 There's Canada. There's Canada up to the north, and there's Great Britain. Certainly we're all very close, and I would imagine that your government at some level might well know what my government probably knows, and I guess I've got to ask you, Nick, even though you're in the Ministry of Defence, and I'm sure you've been asked this: Do you imagine it to be possibly true that there would be knowledge above your level that of everything that, or at least some of what's going on, that you are not privy to, and you are an honest but useful spokesman for those who really don't want everything known?
@@ -577,10 +577,16 @@ Yeah, and I kind of tend to think that we don't have that technology. But as I s
 Yes.
 
 [00:59:15] Nick Pope:  
-The only weird thing about this, all the witnesses who spoke to me about it, most of them were military, and this flew over an air force base. In fact, two air force bases in England.
+The only weird thing about this, all the witnesses who spoke to me about it, most of them were military, and this flew over an air force base. In fact, two air force bases
+
+[00:59:25] Art Bell:  
+Oh.
+
+[00:59:25] Nick Pope:  
+In England.
 
 [00:59:26] Art Bell:  
-Oh. And which bases would those be?
+And which bases would those be?
 
 [00:59:28] Nick Pope:  
 RAF Cosford and RAF Shawbury. It's one of the cases in Open Skies, Closed Minds. But the witness saw it fire a beam of light down at the fields just beyond the perimeter fence of the base. He said it moved over. He said it was about the size. He said it midway between a C-130 Hercules and a Boeing 747. So big.
@@ -772,7 +778,13 @@ That is a possible inhibitor to that. Yes. So it makes the idea of UFO crashes e
 And did a motion picture called Mars Attacks make it to Great Britain?
 
 [01:16:52] Nick Pope:  
-It did, and I confess that I haven't got round to seeing it yet, despite the fact that everyone has told me to.
+It did, and I confess that I haven't got round to seeing it yet.
+
+[01:16:56] Art Bell:  
+Never, never did see it.
+
+[01:16:57] Nick Pope:  
+Despite the fact that everyone has told me to.
 
 [01:16:58] Art Bell:  
 Yeah, the little town that was destroyed at the beginning of that motion picture was my town.
@@ -870,8 +882,8 @@ Well, that's because you're in government. You're a bureaucrat.
 [01:23:26] Nick Pope:  
 It's human nature. People, you know, government is a complicated business, and with the best will in the world, these things happen. But in my experience, people within the government and the military are all fundamentally honest, decent people.
 
-[01:23:42] Art Bell:  
-That, of course, really is true. So, if there is a conspiracy, it's well held. All right.
+[01:23:41] Art Bell:  
+Mm-hmm. That, of course, really is true. So, if there is a conspiracy, it's well held. All right.
 
 [01:23:49] Nick Pope:  
 Yes, I think so.
@@ -927,8 +939,14 @@ Nothing.
 [01:27:19] Caller 5:  
 The thing is, you talk about in all these abduction things a sense of missing time?
 
+[01:27:24] Art Bell:  
+Yeah.
+
 [01:27:24] Nick Pope:  
 Yes.
+
+[01:27:24] Art Bell:  
+Yeah.
 
 [01:27:24] Caller 5:  
 I had a huge sense of missing time. Not that I, not minutes, not hours. It seemed it felt to me as if months were missing, and yet from that point on, I drove home and there was no missing time at all.

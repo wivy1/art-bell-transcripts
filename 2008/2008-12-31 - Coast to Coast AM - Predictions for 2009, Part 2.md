@@ -340,6 +340,12 @@ Okay.
 Within the next month, actually, or close thereabouts, there will be a major terrorist event in and around England or the Western European area, the likes of a type of 9/11 situation. The our president will rally to join a coalition to attack whatever country is deemed appropriate to retaliate as retaliation. Obama will then be the hero that everybody intends for him to be, and it's not a lot of imagination going on here tonight.
 
 [00:20:14] Art Bell:  
+Will this be pri-
+
+[00:20:14] Caller 6:  
+Obama's actually going to be-
+
+[00:20:15] Art Bell:  
 Will this be prior to or after the inauguration on the twentieth?
 
 [00:20:19] Caller 6:  
@@ -712,13 +718,19 @@ He's related to George Bush and Cheney. That was on CNN.
 Yeah, actually, that's true. He does. He's very distant relative of Cheney's. I think.
 
 [00:35:23] Caller 12:  
-Well, even it's even if they're six generations or cousins apart, they still consider themselves family. And if you're not in that bloodline, you're nobody. We don't want that. We want to know who our leadership is. We want to know that they won't sell us out to the rich, to the corporations, and don't sell us out to foreign interests. That's what we.
+Well, even it's even if they're six generations or cousins apart, they still consider themselves family. And if you're not in that bloodline, you're nobody. We don't want that. We want to know who our leadership is. We want to know that they won't sell us out to the rich, to the corporations, and don't sell us out to foreign interests. That's what we want.
 
 [00:35:49] Art Bell:  
 And would you want the new leadership to lead from Oh, Atlanta?
 
 [00:35:56] Caller 12:  
-No. No. We want the leadership to rule from the bottom, starting with the common man, and we don't want any more rich royalty from any aristocracy from Europe or any place else. We want it homegrown right here in the United States. We don't want no foreign interests in our government.
+No.
+
+[00:35:57] Art Bell:  
+No, see-
+
+[00:35:57] Caller 12:  
+We want the leadership to rule from the bottom, starting with the common man, and we don't want any more rich royalty from any aristocracy from Europe or any place else. We want it homegrown right here in the United States. We don't want no foreign interests in our government.
 
 [00:36:20] Art Bell:  
 Okay, so I tell you, you would take the money away from the rich people.
@@ -1039,7 +1051,13 @@ You see, I actually do. I really think he is the guy for the job.
 Really?
 
 [00:48:35] Art Bell:  
-Yeah, I think that we're in terrible trouble, sir. Terrible trouble. And I think we need somebody a very intelligent president. And I do give him that. He's an intelligent man. I.
+Yeah, I think that we're in terrible trouble, sir. Terrible trouble. And I think-
+
+[00:48:39] Caller 17:  
+Oh.
+
+[00:48:39] Art Bell:  
+We need somebody a very intelligent president. And I do give him that. He's an intelligent man. I.
 
 [00:48:47] Caller 17:  
 Oh, you know what? They're all intelligent, but I mean, intelligent doesn't necessarily mean that he's.
@@ -1108,10 +1126,22 @@ Yeah, I know. I know. It's just I've been feeling this way, and I can hear you o
 Do you want to speculate on what it might be?
 
 [00:52:48] Caller 18 (Todd):  
-Well, I think it's a mixture of most everything we've been hearing. Basically, UFOs could probably be the Illuminati or somebody that's probably been in control of this world through a bunch of natural, you know, like the big flood and everything. I bet they've been they've either that or they've been developing it so that they don't get you know like the people from Atlantis where they all just kind of disappeared and their technology. I bet this is some sort of some of the super rich or somebody got this technology and then and have been developing it without us knowing about you know other than thinking that it's aliens or something. But then again, they're probably doing biological stuff to change people, change humanoids into looking like aliens too. Who knows? All the
+Well, I think it's a mixture of most everything we've been hearing. Basically, UFOs could probably be the Illuminati or somebody that's probably been in control of this world through a bunch of natural, you know, like the big flood and everything. I bet they've been they've either that or they've been developing it so that they don't get you know like the people from Atlantis where they all just kind of disappeared and their technology. I bet this is some sort of some of the super rich or somebody got this technology and then and have been developing it without us knowing about you know other than thinking that it's aliens or something. But then again, they're probably doing biological stuff to change people, change humanoids into looking like aliens too. Who knows? All this-
 
 [00:53:37] Art Bell:  
-Okay, all right. I think I've got it. Your prediction is number 62, and you think that you know, frankly, as bad as things are right now, I think UFOs and aliens would be a welcome diversion, and maybe that'll help. Maybe there will be some sort of revelation of the existence of others, and maybe that'll divert our attention for a while, or something. Wildcard line, you are on the air. Good morning.
+Okay.
+
+[00:53:37] Caller 18 (Todd):  
+All this playing around.
+
+[00:53:38] Art Bell:  
+All right. I think I've got it. Your prediction
+
+[00:53:39] Caller 18 (Todd):  
+Yeah.
+
+[00:53:39] Art Bell:  
+Is number 62, and you think that you know, frankly, as bad as things are right now, I think UFOs and aliens would be a welcome diversion, and maybe that'll help. Maybe there will be some sort of revelation of the existence of others, and maybe that'll divert our attention for a while, or something. Wildcard line, you are on the air. Good morning.
 
 [00:54:07] Caller 19:  
 Happy New Year, Art.
@@ -1459,10 +1489,10 @@ A psychic told you that?
 No, we have to write. You know, later on when I told him what happened,
 
 [01:08:58] Art Bell:  
-I see. So and
+I see. So-
 
 [01:08:59] Caller 24 (Jan):  
-I felt it was so strange. It wasn't like a normal badness. It was completely weird, weird, weird.
+And I felt it was so strange. It wasn't like a normal badness. It was completely weird, weird, weird.
 
 [01:09:07] Art Bell:  
 It was a weird badness.

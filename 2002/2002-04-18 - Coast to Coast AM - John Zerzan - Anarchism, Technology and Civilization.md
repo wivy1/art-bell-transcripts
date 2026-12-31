@@ -302,13 +302,19 @@ Yeah, this is in the 1890s, and it no longer exists. But there's not even a land
 Maybe Tesla, California, just winked out.
 
 [00:44:07] Caller 4 (Andrea):  
-That could be. I. You know, it costs something like $10,000 to have a landmark put up, and I try to. I don't know if you've ever heard of the Clampers. Sounds like a joke, but they're a group of men. No women are allowed, and they put up historic landmarks. They dress up as gold miners and drink for a couple of days. And
+That could be. I. You know, it costs something like $10,000 to have a landmark put up, and I try to. I don't know if you've ever heard of the Clampers. Sounds like a joke, but they're a group of men. No women are allowed, and they put up historic landmarks. They dress up as gold miners and drink for a couple of days. And-
 
 [00:44:30] Art Bell:  
-They call themselves
+And they call themselves Clampers?
 
 [00:44:32] Caller 4 (Andrea):  
-Clampers. Clampers, and their motto is "E Clampus Vitus." I'm not. I'm not joking. You can. No, they have a website.
+Clampers, and their motto is "E Clampus Vitus." I'm not joking. You can-
+
+[00:44:38] Art Bell:  
+No, that's fun-
+
+[00:44:38] Caller 4 (Andrea):  
+They have a website.
 
 [00:44:39] Art Bell:  
 Everybody has a website. Well, except my guest coming up.
@@ -722,7 +728,7 @@ Oh, in the movie.
 Yeah, yeah.
 
 [01:18:59] John Zerzan:  
-Well, I think that they're according to the literature, people had the same intelligence. Speaking of intelligence, that we do about 1 million years ago, or probably a lot further back than that. Because, for example, people were cooking with fire. They were cooking fibrous vegetables almost 2 million years ago. The data goes back to 1.9 million, and people were sailing or somehow navigating way outside of the sight of land, 100,000 years ago. So you know, if you want to look at the actual record, Homo or whatever we call humans back then, had a lot of intelligence. They didn't. They didn't put it to building, you know, bombs and other things like that, or monuments and so forth for a long time. Really, only until about 10,000 years ago. It's just.
+Well, I think that they're according to the literature, people had the same intelligence. Speaking of intelligence, that we do about 1 million years ago, or probably a lot further back than that. Because, for example, people were cooking with fire. They were cooking fibrous vegetables almost 2 million years ago. The data goes back to 1.9 million, and people were sailing or somehow navigating way outside of the sight of land, 100,000 years ago. So you know, if you want to look at the actual record, Homo or whatever we call humans back then, had a lot of intelligence. They didn't. They didn't put it to building, you know, bombs and other things like that, or monuments and so forth for a long time. Really, only until about 10,000 years ago. It's just really yesterday.
 
 [01:19:56] Art Bell:  
 But the history of the human race is one of conflict and war, like it or not.
@@ -1574,13 +1580,13 @@ There certainly is globalization. There's plenty of resistance in Europe, as the
 And of course, in the third world, where indigenous cultures have tried to stave off the empire for hundreds of years, not just something this first world protest movement, but and you know, and it's not true. For example, well, sorry if I'm jumping around here, but you know that not everybody wants to become a consumer on the model of North America or something. I mean, there are people who realize what a bad bargain it is to give away your authentic culture for what?
 
 [02:22:58] Art Bell:  
-Well, John,
+Well, John, there are-
 
 [02:22:59] John Zerzan:  
-There are Walmarts in your neighborhood or something, and
+Walmarts in your neighborhood or something, and bulldoze every-
 
 [02:23:01] Art Bell:  
-John, you're right about that. There are some, but the they are the distinct minority. Hold on, we're at the bottom of the hour. We'll be right
+John, John, you're right about that. There are some, but they are the distinct minority. Hold on, we're at the bottom of the hour. We'll be right
 
 [02:26:50] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.

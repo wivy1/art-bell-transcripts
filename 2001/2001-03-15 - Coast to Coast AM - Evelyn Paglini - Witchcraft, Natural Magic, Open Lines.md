@@ -386,7 +386,13 @@ Which is coming up.
 Yes.
 
 [00:27:42] Caller 5:  
-The second secret was revealed by Colonel Ed Dames on your program about two or three weeks ago. Major Ed Dames. Major Ed Dames.
+The second secret was revealed by Colonel Ed Dames on your program about two or three weeks ago.
+
+[00:27:49] Art Bell:  
+Major Ed Dames.
+
+[00:27:50] Caller 5:  
+Major Ed Dames.
 
 [00:27:51] Art Bell:  
 Details.

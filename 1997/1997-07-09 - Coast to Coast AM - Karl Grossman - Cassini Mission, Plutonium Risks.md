@@ -1153,26 +1153,32 @@ Oh yeah, I'm sure there is too. You have a good day, and I just thought I'd let 
 [01:35:16] Art Bell:  
 Thank you. For example, I know there is a treaty that says we would not have nuclear weapons in space, but I would be willing to lay down a lot of money, and it would be a safe bet because we can't prove it. But I would bet you a lot of money that we have nuclear weapons in space now, and I would-I think I might even bet more money that the Russians also do. East of the Rockies, you're on the air. Good morning.
 
-[01:35:46] Caller 9:  
-Oh, Lord! I just got a quick question for you.
+[01:35:46] Caller 9 (Scott):  
+Oh, hello, Art. I just got a quick question for you.
 
 [01:35:48] Art Bell:  
 All right, where are you?
 
-[01:35:49] Caller 9:  
+[01:35:49] Caller 9 (Scott):  
 I'm out in Wisconsin.
 
 [01:35:50] Art Bell:  
 Yes, sir.
 
-[01:35:53] Caller 9:  
-Art, I'm just wondering what CBC stands for.
+[01:35:53] Caller 9 (Scott):  
+Scott. I'm just wondering what CBC stands for.
 
 [01:35:56] Art Bell:  
 Chancellor Broadcasting.
 
-[01:35:57] Caller 9:  
-Chancellor Broadcasting. Okay, that's what I wanted to know. Thanks a lot.
+[01:35:57] Caller 9 (Scott):  
+Chancellor Broadcasting. Okay, that's what I wanted to know.
+
+[01:36:01] Art Bell:  
+Okay.
+
+[01:36:01] Caller 9 (Scott):  
+Thanks a lot.
 
 [01:36:02] Art Bell:  
 Oh, you're welcome. That was easy. Gee, if they were all that easy. West of the Rockies, you're on the air.

@@ -1595,7 +1595,7 @@ They gave the full story.
 Yeah, we're going to have to put up with that for a while. Anybody who listened to those police officers on my program knows damn well it was nothing to laugh at.
 
 [02:10:25] Caller 11:  
-Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had specialists on that said it was Venus. I called the station and let him have it.
+Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had a specialist on that said it was Venus. I called the station and let him have it.
 
 [02:10:43] Art Bell:  
 It sounds like, you know, we could make a good song, Venus at Treetop Level.
@@ -1853,7 +1853,7 @@ Ah well,
 You're the man.
 
 [02:19:32] Art Bell:  
-Oh well, I've been here a while. That's why, as you point out. Thank you very much for the call. You know, you do this for a long time, and it's in your blood or something. And you never know about life. One day to the next, you never ever know. As those board that ill-fated airplane, one of them, Cynthia from KFI, Cynthia who preceded my show, she was on that plane. And so you just never know. One day to the next, and you said, therefore, you should live your life. I am told, and I'm telling you as though it were your last, because it could always be. These things happen. First-time caller line, you're on the air. Hi.
+Oh well, I've been here a while. That's why, as you point out. Thank you very much for the call. You know, you do this for a long time, and it's in your blood or something. And you never know about life. One day to the next, you never ever know. As those board that ill-fated airplane, one of them, Cynthia from KSFO, Cynthia who preceded my show, she was on that plane. And so you just never know. One day to the next, and you said, therefore, you should live your life. I am told, and I'm telling you as though it were your last, because it could always be. These things happen. First-time caller line, you're on the air. Hi.
 
 [02:20:25] Caller 15 (Dave):  
 Hello, Art. This is Dave from Duncan, BC.
@@ -1880,7 +1880,19 @@ No, but I'm just new to the island from London, Ontario.
 Oh, I see.
 
 [02:20:53] Caller 15 (Dave):  
-And I've been here six months, but I've seen UFOs almost every other night. It's just awesome. The first one I've seen was in 1978. I had an experience with my buddy Tim on the beach in Grand Bend. We were practicing our kung fu, blocking punches and kicks, sort of blindfolded. Blindfolded. Well, we had we had sort of like. It's a good way to lose a jaw. We're into meditation, and we had certain abilities. He would think of thought, and I could say, "You're thinking that color or that number." We had certain abilities.
+And I've been here six months, but I've seen UFOs almost every other night. It's just awesome. The first one I've seen was in 1978. I had an experience with my buddy Tim on the beach in Grand Bend. We were practicing our kung fu, blocking punches and kicks, sort of blindfolded, and-
+
+[02:21:18] Art Bell:  
+Blindfolded?
+
+[02:21:19] Caller 15 (Dave):  
+Well, we had sort of like-
+
+[02:21:21] Art Bell:  
+It's a good way to lose a jaw.
+
+[02:21:22] Caller 15 (Dave):  
+We're into meditation. We're into meditation, and we had certain abilities. He would think of thought, and I could say, "You're thinking that color or that number." We had certain abilities.
 
 [02:21:32] Art Bell:  
 And how many times did you end up picking yourself up off the ground, saying, "Think harder"?

@@ -245,7 +245,13 @@ Oh, really?
 Yeah, I mean, they tackled an enemy far stronger than they, with no immunity, no authority.
 
 [00:12:53] Art Bell:  
-Well, remember in past shows, Father, people have called and said I have done exorcisms, lay people, lay people.
+Well, remember in past shows, Father, people have called and said I have done exorcisms.
+
+[00:12:59] Malachi Martin:  
+Yes.
+
+[00:12:59] Art Bell:  
+Lay people, lay people.
 
 [00:13:00] Malachi Martin:  
 Yeah.
@@ -622,10 +628,16 @@ Usually, yes. And there are many of them. And you said, when you walk down the s
 Yes, you always do. They know you.
 
 [00:35:18] Art Bell:  
-They know you. Yeah. In what manner would you know this person? Can you put words to it?
+They know you.
+
+[00:35:19] Malachi Martin:  
+Yeah.
+
+[00:35:21] Art Bell:  
+In what manner would you know this person? Can you put words to it?
 
 [00:35:26] Malachi Martin:  
-No, it's one thing to come through words to it, but it's the unseen signals. It's like you sense that they sense you are both totally alien to each other. Totally alien to each other.
+No, it's one thing you can't put words to, to it, but it's the unseen signals. It's like you sense that they sense you are both totally alien to each other. Totally alien to each other.
 
 [00:35:57] Art Bell:  
 So you definitely
@@ -709,7 +721,7 @@ That's right, and Goethe's Faust. It's not that. It's a gradual thing that the p
 You're saying I would know it if that was-
 
 [00:41:27] Malachi Martin:  
-Oh yes, you'd know it a mile away. You'd know it a mile away.
+Oh yes, you'd know it a mile away. You'd know it a mile away. You'd know it.
 
 [00:41:31] Art Bell:  
 I think that it is a malady suffered by many people who are successful. They don't fully understand the nature of their success, and sometimes it seems like there are other forces at work. In other words, you question your own success, and that's one of the things ever since talking to you that I've been worried about.
@@ -1000,7 +1012,7 @@ Yeah, that's. I think you know that's romanticizing. I never, in my whole experi
 No kidding. So in other words, it doesn't even stack up against Louisville.
 
 [01:03:44] Malachi Martin:  
-No, it doesn't stack up against New York. It doesn't stack up against Chicago. It doesn't stack up against Vancouver. You know,
+No, it doesn't stack up against Louisville. It doesn't stack up against Chicago. It doesn't stack up against Vancouver. You know,
 
 [01:03:53] Art Bell:  
 Wait a minute, Vancouver, you say?
@@ -1693,22 +1705,34 @@ I am. I am Christian.
 Well then, let's take an envelope, put the photograph in it, put a note on it saying "Do not open," and date it, and sign it, and write the name of Jesus across the front of it and put it away.
 
 [01:35:07] Caller 3:  
-Do not open, and then write.
+Okay. "Do not open," and then write-
 
 [01:35:10] Malachi Martin:  
-Write the name of Jesus and put it away in a strong box somewhere. A purpose. It has a purpose.
+Write the name of Jesus and put it away in a strong box somewhere.
+
+[01:35:15] Caller 3:  
+Um.
+
+[01:35:15] Malachi Martin:  
+It has a purpose.
 
 [01:35:18] Caller 3:  
+It has a purpose?
+
+[01:35:19] Malachi Martin:  
 I don't know what the purpose is.
 
-[01:35:22] Malachi Martin:  
+[01:35:21] Caller 3:  
+Um.
+
+[01:35:22] Art Bell:  
 Is that a clear enough instruction?
 
 [01:35:24] Caller 3:  
-It is. How about if I send it to you and you could put it in a strong box?
+It is. How about if I send it to you and you could put it in a strong box? I don't even want it.
 
-[01:35:29] Malachi Martin:  
-I don't even want it. Well, if that is to be what's happened to it, please do.
+[01:35:30] Malachi Martin:  
+Well, if that is to be what's happened to it, please do.
 
 [01:35:35] Caller 3:  
 Okay,
@@ -1998,11 +2022,26 @@ Oh, but, sir, she said if you listened carefully to that program, she didn't say
 [01:44:40] Caller 5 (Keith):  
 It's as if she desired that to be.
 
+[01:44:43] Malachi Martin:  
+Of course.
+
 [01:44:43] Art Bell:  
-Of course, it was beyond desire. She said she took steps.
+It was beyond desire.
+
+[01:44:45] Caller 5 (Keith):  
+Right.
+
+[01:44:45] Art Bell:  
+She said she took steps.
 
 [01:44:48] Caller 5 (Keith):  
 Right, and what I'm saying is that she would be getting one of her desires fulfilled if God were to enact the child to damnation.
+
+[01:44:58] Art Bell:  
+Yes.
+
+[01:44:58] Malachi Martin:  
+That's right.
 
 [01:44:58] Art Bell:  
 You really are missing something, though. She actually took steps, and what I asked Father Martin a while ago was whether. I and I have no idea what those steps are, but whether it would be possible that in fact she could have done that, and the answer was yes.
@@ -2203,7 +2242,7 @@ Yes,
 Most probably I'm going to be an alcoholic and I'm going to be crack addict from the moment I see the light. Why? This way God has arranged humanity, and if I have a parent who rears me to be a servant of Lucifer, and I know families that do that. Oh yes. You know God doesn't step in and send an angel and tell me to stop. I've got to deal with it, and if there's anything like an intergenerational obsession in man's family, then he has to deal with it.
 
 [01:51:52] Art Bell:  
-All right. Well, east of the Rockies, you're on the air with Father Malachi Martin. Hi. Hello. Going once. Going twice.
+All right. Wow. East of the Rockies, you're on the air with Father Malachi Martin. Hi. Hello. Going once. Going twice.
 
 [01:52:01] Caller 7:  
 I'm not from the Rockies.

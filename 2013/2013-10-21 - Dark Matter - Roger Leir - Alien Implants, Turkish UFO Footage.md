@@ -449,13 +449,13 @@ Well, no, I do. I think that we think that we're not as visited as much as these
 Really?
 
 [01:05:51] Roger Leir:  
-I believe so. They've got he's got a very powerful group in Washington, and he's a corporation to the cause, which is a nonprofit 501c3, and it looks like he's got the contacts and the ability to raise the money to get this done. So, and it's not just him; it's Congresswoman Carolyn Kilpatrick, with several of the other members of the committee that were there too, that are all for getting this done. And you should have heard the difference between their opening statements and their closing statements. I mean, they said they were, you know, open, but after five days of testimony from nine to five every day, listening intently to what everybody had to say, they went, you know, I'm sure 180 degrees, and they came out and said, you know, that this is not a U.S. problem. This is a situation which is worldwide. So, you know, we're not going to get, you know, we're not going to get the representation from Congress. But Steve Bassett is still under the opinion that if we drive hard enough,
+I believe so. They've got he's got a very powerful group in Washington, and he's a corporation to the cause, which is a nonprofit 501c3, and it looks like he's got the contacts and the ability to raise the money to get this done. So, and it's not just him; it's Congresswoman Carolyn Kilpatrick, with several of the other members of the committee that were there too, that are all for getting this done. And you should have heard the difference between their opening statements and their closing statements. I mean, they said they were, you know, open, but after five days of testimony from nine to five every day, listening intently to what everybody had to say, they went, you know, I'm sure 180 degrees, and they came out and said, you know, that this is not a U.S. problem. This is a situation which is worldwide. So, you know, we're not going to get, you know, we're not going to get the representation from Congress. But Steve Bassett is still under the opinion that if we drive hard enough-
 
-[01:07:07] Art Bell:  
-Yeah, he's plugging away.
+[01:07:06] Art Bell:  
+I know he's plugging away. Yeah, he's plugging away.
 
 [01:07:08] Roger Leir:  
-Yeah, he's plugging away, and he's, you know, fortunately, been able to raise the money outside the country to do things like this. These events are tremendous, and they're tremendously expensive.
+Yeah, he's chugging away at it, and he's, you know, fortunately, been able to raise the money outside the country to do things like this. These events are tremendous, and they're tremendously expensive.
 
 [01:07:21] Art Bell:  
 Okay, when... You know what? Let's take our break here and pick up on the other side. I want to talk a little bit about that time thing, the possibility that it was movement in time, again and again and again.
@@ -467,7 +467,13 @@ Please motivate your container to turn to Dark Matter. No, it's not a trick. Jus
 All right, Doctor Roger Leir is here. He is a surgeon. He removes alien implants from people. The - I can't believe it! I keep getting these messages on the wormhole saying, "Art, where is the video? I can't find the video." Oh, please go to `artbell.com`. Look, scroll down a little bit for the name Dr. Roger Leir scheduled for today. Then click on his name first. You'll see some still photographs. Then you will see the video in question. It's a little better than I think it's about six minutes 40 seconds, something like that. This is really good stuff, and you know, again, Dr. Leir said it came back over a very long period of time, and suggested that perhaps it was some sort of time loop, which is interesting. If it were some sort of time loop, then one would imagine or guess that it might not actually physically be there, and yet it was able to be photographed, both video and still photographs. So, a time loop, Doctor, you think you really think that's possible? It's fascinating.
 
 [01:11:41] Roger Leir:  
-Well, that's what you know. A lot of my material doesn't come from me because I really don't consider myself a scientist. You know, I do have degrees in you know medical biology and so on, but I'm not a PhD material specialist, you know, I don't have degrees in physics and so on. But we have four nuclear physicists now on the board of A&S Research. The latest one came out of the Citizen Hearing, Doctor Tom Valone, who had the ability to put up a formula at the hearing on two giant television screens-a formula for zero-point energy. There it is. I mean, we were looking at it. Congress people were looking at it. Everybody was looking at it. There it is. He says, "This is the formula." So you know, these are the kind of people that I respect their opinion. So someone comes to me and said, "Perhaps, why you're getting this around the same time of the year three years in a row is that these entities have the ability for time travel." Now they could have been doing this for a specific reason. You know they obviously know our history. They certainly know a lot about human beings-the anatomy, physiology, psychology. There seems to be a few things that certain numbers of races that are non-terrestrial don't know. That they're still learning about us. David Jacobs with his hybrid program. I agree that they are making hybrids, but I unfortunately don't agree that's the only thing that's being accomplished by the abduction phenomena.
+Well, that's what you know. A lot of my material doesn't come from me because I really don't consider myself a scientist. You know, I do have degrees in you know medical biology and so on, but I'm not a PhD material specialist, you know, I don't have degrees in physics and so on. But we have four nuclear physicists now on the board of A&S Research. The latest one came out of the Citizen Hearing, Doctor Tom Valone, who had the ability to put up a formula at the hearing on two giant television screens-a formula for zero-point energy. There it is.
+
+[01:12:34] Art Bell:  
+Really?
+
+[01:12:35] Roger Leir:  
+I mean, we were looking at it. Congress people were looking at it. Everybody was looking at it. There it is. He says, "This is the formula." So you know, these are the kind of people that I respect their opinion. So someone comes to me and said, "Perhaps, why you're getting this around the same time of the year three years in a row is that these entities have the ability for time travel." Now they could have been doing this for a specific reason. You know they obviously know our history. They certainly know a lot about human beings-the anatomy, physiology, psychology. There seems to be a few things that certain numbers of races that are non-terrestrial don't know. That they're still learning about us. David Jacobs with his hybrid program. I agree that they are making hybrids, but I unfortunately don't agree that's the only thing that's being accomplished by the abduction phenomena.
 
 [01:13:43] Art Bell:  
 Well, you brought up the name Dr. Jacobs, so I'm I really have to ask you. There's a great argument in ufology about whether these beings are friendly or not friendly, foe. And Dr. Jacobs, by and large, believes that they are not friendly at all. I wonder if you buy into that, or how do you feel about it?
@@ -566,10 +572,16 @@ You're talking about the commercial broadcast FM band?
 This is a band I was able to. Let's see how to put this. I was able to view a secret chart with all the frequencies from every satellite that is circling our planet, put up by every country, and these are in a category of fixed or mobile deep space frequencies.
 
 [01:25:29] Art Bell:  
-Okay, but when you're talking about the frequency emission from the from these implants, I mean we're talking about two different things here. You're talking about a list of frequencies from satellites orbiting Earth or whatever, and I'm talking about the implants themselves apparently transmitting some sort of signal.
+Okay, but when you're talking about the frequency emission from the from these implants, I mean we're talking about two different things here. You're talking about a list of frequencies from satellites orbiting Earth or whatever, and I'm talking about the implants themselves apparently transmitting some sort of signal. Is that correct?
 
 [01:25:52] Roger Leir:  
-Yeah, yes, yes, they are. They're both in the kilohertz and megahertz range. As I said, I don't have the readings. I'd be happy to send them to you. Might
+Yeah, yes, yes.
+
+[01:25:54] Art Bell:  
+Okay.
+
+[01:25:54] Roger Leir:  
+They are trans- they're both in the kilohertz and megahertz range. As I said, I don't have the readings. I'd be happy to send them to you. Might
 
 [01:26:02] Art Bell:  
 I would very much enjoy that.
@@ -938,7 +950,7 @@ Complex.
 Well, it was pretty startling, just the way it was, frankly. But again, let's pretend I'm President Obama, all right? And you're the one who's told me this information, and I'm saying, "Look here, I want to speak to the American people. I want to tell them the truth." What would you say to me?
 
 [02:00:52] Roger Leir:  
-Well, if I was in a position to say anything, you know, who am I to tell the president anything? Because all the information under the so-called need-to-know basis. So does this?
+Well, if I was in a position to say anything, you know, who am I to tell the president anything? Because all the information under the so-called need-to-know basis. So does the- does this particular pres-
 
 [02:01:06] Art Bell:  
 Yeah, but for the sake of this conversation, doctor, you've got to pretend to be the person who absolutely has to convince me that this information cannot be given to the American people because they're not ready or whatever.
@@ -1100,10 +1112,16 @@ All right, what about the occupants, doctor?
 We were able to get tight enough on the front of the object that we could see that there was entities in these three ports. The outside of the craft was being lit by the moon, but there was light that was coming from the interior of the craft that was lighting this area where these entities were. Now you could see through the camera that they all didn't look like the same kind of entity, and you know they were moving around and they were manipulating something. They were doing something as we were watching them.
 
 [02:22:59] Art Bell:  
-All right. I'd like to add: I can see them, and anybody can see them. If you go to the video, you can make out the occupants of the craft. Now, did you were you able with your eyes to get any more detail? You said it was obvious they weren't the same kind of entities. But can you give us any more detail than that, or is that all?
+All right. I'd like to add: I can see them, and anybody can see them. If you go to the video, you can make out the occupants of the craft. Now, did you were you able with your eyes to get any more detail? You said it was obvious they weren't the same kind of entities. But can you give us any more detail than that, or is that about as-
 
 [02:23:21] Roger Leir:  
-With the naked eye, looking through the lens finder in the camera, was just about what you're seeing. Now, if you go to full image analysis under Show References, you're going to see analysis of the Kumburgaz Turkey UFO videos, graphic analysis, and it was done by Mario Valdes, Santiago, Chile. If you scroll down the page, you'll see the first two pictures. You'll see what we saw basically through the camera, was two entities which you couldn't see really distinctly. Now they, and then you go down.
+With the naked eye, looking through the lens finder in the camera-
+
+[02:23:26] Art Bell:  
+Right.
+
+[02:23:28] Roger Leir:  
+Was just about what you're seeing. Now, if you go to full image analysis under Show References, you're going to see analysis of the Kumburgaz Turkey UFO videos, graphic analysis, and it was done by Mario Valdes, Santiago, Chile. If you scroll down the page, you'll see the first two pictures. You'll see what we saw basically through the camera, was two entities which you couldn't see really distinctly. Now they, and then you go down.
 
 [02:24:08] Art Bell:  
 Not everybody has a computer. A lot of people listening don't have a computer. What was the basic analysis?
@@ -1299,10 +1317,10 @@ I kind of get that feeling. It's just kind of an instinct type feeling, you know
 Well, that's true. GMOs are doing exactly that because when you take DNA from a spider and you inject it into the corn seed, and then you get hybrid corn that you feed cattle, and then the cattle become congenitally deformed within three and a half years, and the plant shrinks half the size and won't take up water. I mean, you're not doing much good for the human race. You know, that's really, really bad stuff.
 
 [02:51:55] Caller 6 (Jeff):  
-That's not looking real good for us if we keep you know hugging our chemist guys. You know, it's not looking good. And you know,
+That's not looking real good for us if we keep you know hugging our chemist guys. You know, it's not looking good. And you know what-
 
 [02:52:03] Art Bell:  
-I'm sorry, I hit the switch by mistake and I cut him off, Doctor. You know, you pointed out earlier we're getting older, you and I. With respect to yourself, as a physician and a surgeon, where are the next Doctor Leirs coming from? Where are the next? It seems to me that the number or pool of PhDs, the Doctor Macks. It seems like it's getting smaller and smaller, and I'm not sure I see the replacements. What about you?
+All right. No, I'm sorry, I hit the switch by mistake and I cut him off, Doctor. You know, you pointed out earlier we're getting older, you and I. With respect to yourself, as a physician and a surgeon, where are the next Doctor Leirs coming from? Where are the next? It seems to me that the number or pool of PhDs, the Doctor Macks. It seems like it's getting smaller and smaller, and I'm not sure I see the replacements. What about you?
 
 [02:52:39] Roger Leir:  
 Well, I think you're right in regards to what we know. The thing that's different is maybe in what we don't know. For example, years ago, where were the Richard Dolans? Who ever heard of Richard Dolan? So, unfortunately or fortunately, I still attend a certain number of UFO conferences, and I sit there and I listen to young guys who I've never heard of before, and I'm surprised at their intellect and knowledge. Jordan Maxwell, you know, is my age and spent 56 years, you know, studying the way this world is put together and works. But he has a lot of students. There's a lot of students around the world that are talking about the same subjects and putting this information out to the public. So I don't think they've gained the it's not fame, but it's they gained a name for themselves yet that they are you know authorities. You know, again, you look at the books, you look at the literature. It's still being written. This is being written as you and I talk on this program.

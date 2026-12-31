@@ -908,10 +908,13 @@ No, that's not quite true. I am basically taking out insurance against all possi
 Well, I've got more insurance for you, and I want to see if you think this is reasonable, Richard. This is from Michael in Indiana. If the pictures coming from JPL from Mars in 10 months will be doctored or might be doctored, the technology exists today in the hands of radio amateurs and others, satellite earth station owners, to aim their dishes at Mars and track its procession and record the signals on audio tape or hi-fi VCRs to feed into their computers for processing. All that's required is inside information on the frequencies used and the modulation schemes. And people with satellite dishes 12 foot or better, and I've got one of those, 12 and a half footer, could take them out of their polar, polar look, and point them at Mars, lock on Mars, and the signal, and do the recordings. What do you think?
 
 [01:07:12] Richard C. Hoagland:  
-Well, I mean he's absolutely right up to the point that I'm going to mention next. Okay. Because you see, we have no guarantee that the signals coming from that spacecraft have not already been doctored,
+Well, I mean he's absolutely right up to the point that I'm going to mention next. Okay. Because you see, we have no guarantee that the signals coming from that spacecraft have not already been doctored.
+
+[01:07:24] Art Bell:  
+Aw, darn.
 
 [01:07:24] Richard C. Hoagland:  
-Meaning, the photographs have been loaded on the tape recorder to be beamed back to Conus all Now, the new edition of my book, The Monuments of Mars, has just been released. It should be reaching bookstores, you know, sometime this week.
+Meaning, the photographs have been loaded on the tape recorder to be beamed back to Conus all along. Now, the new edition of my book, The Monuments of Mars, has just been released. It should be reaching bookstores, you know, sometime this week.
 
 [01:07:40] Art Bell:  
 Right.
@@ -941,10 +944,7 @@ Yes, we're all much smarter, aren't we? So what I'm trying to do tonight, and I 
 All right, you know what I want to know next. We're at the top of the hour, Richard. When we come back, I want to know why, why they would go to all this trouble to deceive us in this way, because of what information? I'm sure you must have some thoughts on that. We'll be right back.
 
 [01:10:35] Richard C. Hoagland:  
-That night, the idea of how the solar system was open to us. In fact, Bob Heinlein was saying, and we have this on our website, that from this moment henceforth, Dick, all of human history will be known, you know, as before and after Neil Armstrong's lunar landing. Well, it turned out to be very prescient words because, in fact, that's exactly what's going to happen. It is now something like 9,650 some odd days since the lunar landing in July 20th of 1969. How do we know that? Because at the top of the Enterprise website, in kind of metaphor to star dates, We have a lunar landing date computer calendar that Keith Rowland, our dear Scotty Rowland, has come up with. And so every time you log on to Enterprise, you will see that date change in terms of the decimals. It's nine six five seven dot three nine seven five six four, which counts down literally to the second in terms of the fractional times that elapsed since that night at 8:17 p.m. Greenwich Mean Time when Neil Armstrong landed the Lunar Module Eagle at the Sea of Tranquility on the moon. Okay, that number is going to become important in a few minutes in our story. Incredibly important, and it was Keith who helped me figure this part out. And I want to give him proper credit because everybody's joining in this.
-
-[01:11:58] Richard C. Hoagland:  
-This is this is democracy. This is what it's all about. This is how you really do science. You put bright minds together, and amazing convergences come out.
+That night, the idea of how the solar system was open to us. In fact, Bob Heinlein was saying, and we have this on our website, that from this moment henceforth, Dick, all of human history will be known, you know, as before and after Neil Armstrong's lunar landing. Well, it turned out to be very prescient words because, in fact, that's exactly what's going to happen. It is now something like 9,650 some odd days since the lunar landing in July 20th of 1969. How do we know that? Because at the top of the Enterprise website, in kind of metaphor to star dates, We have a lunar landing date computer calendar that Keith Rowland, our dear Scotty Rowland, has come up with. And so every time you log on to Enterprise, you will see that date change in terms of the decimals. It's nine six five seven dot three nine seven five six four, which counts down literally to the second in terms of the fractional times that elapsed since that night at 8:17 p.m. Greenwich Mean Time when Neil Armstrong landed the Lunar Module Eagle at the Sea of Tranquility on the moon. Okay, that number is going to become important in a few minutes in our story. Incredibly important, and it was Keith who helped me figure this part out. And I want to give him proper credit because everybody's joining in this. This is democracy. This is what it's all about. This is how you really do science. You put bright minds together, and amazing convergences come out.
 
 [01:12:08] Art Bell:  
 All right.
@@ -1430,13 +1430,10 @@ So he's there,
 And the fact that he has not responded as he said he would means, as George used to say, that he may be in deeper doo doo than he thought.
 
 [01:38:11] Richard C. Hoagland:  
-And I warned him. And you see, the problem of being a prophet is that people don't listen to you. It's very difficult sometimes to know what's going to happen because you know you keep being told, "Oh, come on, it can't be that way."
-
-[01:38:23] Richard C. Hoagland:  
-You're seeing things. You're one of those conspiracy theorists. Well, the history of the human race is the history of conspiracy. That's what's so disingenuous about all the discussion of conspiracy these days by the mainstream is because we wouldn't be here without conspiracy. There are positive and negative conspiracies. Conspiracy simply means to breathe together, conspirituto.
+And I warned him. And you see, the problem of being a prophet is that people don't listen to you. It's very difficult sometimes to know what's going to happen because you know you keep being told, "Oh, come on, it can't be that way. You're seeing things. You're one of those conspiracy theorists." Well, the history of the human race is the history of conspiracy. That's what's so disingenuous about all the discussion of conspiracy these days by the mainstream is because we wouldn't be here without conspiracy. There are positive and negative conspiracies. Conspiracy simply means to breathe together, conspirituto.
 
 [01:38:46] Art Bell:  
-Richard, what about Shore? He should be available to you.
+Richard, what about Schor? He should be available to you.
 
 [01:38:51] Richard C. Hoagland:  
 Well, I think he was going. I think he's also in Cairo. I have not called him because I just haven't called him because I expected to get the call from Said. But tomorrow, in my copious spare time, I am actually going to let sleeping dogs (serious pun intended) lie here, because I'm going to lay out what's going to happen, and we'll just see whether it takes place according to what we figured out.
@@ -1607,10 +1604,10 @@ Well, he was killed.
 Yeah, he was killed.
 
 [01:47:48] Richard C. Hoagland:  
-All right.
+All right. So-
 
 [01:47:49] Art Bell:  
-So I don't know if that's all right. In other words,
+I don't know if that's all right. In other words,
 
 [01:47:51] Richard C. Hoagland:  
 Well, if you really want to be Machiavellian, you might begin asking questions in that direction.
@@ -1634,9 +1631,15 @@ Yes.
 And we have proven, and we're going to lay out the proof at Brevard. Three U.S. presidents are intimately involved in this pattern. Why not a fourth or a fifth?
 
 [01:48:17] Art Bell:  
-Mm-hmm. All right. Well, that's the only leap I'm unable to make so far, because I don't. I don't make any leaps.
+Mm-hmm. All right. Well, that's the only leap I'm unable to make so far, because I don't-
 
-[01:48:29] Richard C. Hoagland:  
+[01:48:28] Richard C. Hoagland:  
+I'm not asking you to make any leaps.
+
+[01:48:29] Art Bell:  
+I don't necessarily-
+
+[01:48:30] Richard C. Hoagland:  
 I'm just saying there's a pattern. Don't ignore. See, where most people go wrong in trying to do this is they come up against the brick road and oh no, I can buy this and this and this, but I can't buy that.
 
 [01:48:40] Art Bell:  

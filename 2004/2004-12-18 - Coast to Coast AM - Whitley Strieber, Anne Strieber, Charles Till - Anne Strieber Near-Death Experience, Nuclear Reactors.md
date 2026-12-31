@@ -86,7 +86,7 @@ Yes.
 You know, I mean, once the blood vessels burst, then you're going to bleed and bleed and bleed unless they do something. So they put something in there, right?
 
 [00:12:48] Whitley Strieber:  
-Well, what happened was first at Kaiser Permanente, they increased the pressure of her spinal fluid in her the fluid in her around her brain, so that the bleeding would stop, leaving the aneurysm kind of hanging there. And if it could have burst and it could have gotten worse, and we spent about 18 hours struggling to find a doctor who could put something called a coil in it because it was a very, very difficult one to reach. Finally, it turned out that the doctor who developed the process was at UCLA Medical Center, and so down there she went to ambulance, and the next night, Sunday night, she was coiled, and they put this thing in her leg, and went all the way up through her body's circulatory system into this tiny little blood vein in her brain, put this coil in. And the doctor, before he started, he said, "It's going to be very challenging and expect to be waiting about three hours." 40 minutes later, he called and said, "It's done, and it's stable, and you have nothing further to worry about." And I said, "Doctor, are you running out of challenges? I hope not."
+Well, what happened was first at Kaiser Permanente, they increased the pressure of her spinal fluid in her the fluid in her around her brain, so that the bleeding would stop, leaving the aneurysm kind of hanging there. And if it could have burst and it could have gotten worse, and we spent about 18 hours struggling to find a doctor who could put something called a coil in it because it was a very, very difficult one to reach. Finally, it turned out that the doctor who developed the process was at UCLA Medical Center, and so down there she went to the ambulance, and the next night, Sunday night, she was coiled, and they put this thing in her leg, and went all the way up through her body's circulatory system into this tiny little blood vein in her brain, put this coil in. And the doctor, before he started, he said, "It's going to be very challenging and expect to be waiting about three hours." 40 minutes later, he called and said, "It's done, and it's stable, and you have nothing further to worry about." And I said, "Doctor, are you running out of challenges? I hope not."
 
 [00:14:03] Art Bell:  
 Hey, I'm curious about something, Whitley. I remember that I was hypertensive about the whole thing, and I got an email from somebody, and for some reason, the email struck me as really important. I won't give the, but there was a doctor's name in the email, and they wanted this passed on to you, so I called you, and passed it on to you. Where did that fit into all this?
@@ -320,7 +320,13 @@ No. Yes, I was so surprised. I said, "This is-" I said, "This is incredible. Coe
 Is Coe still alive, Anne?
 
 [00:28:22] Anne Strieber:  
-No. Coe had cancer, and you know, but and but here's the odd thing. I said to I said when I was talking to Andrew, who was standing by my bed, but I thought I was talking to him on the cell phone. I said I thought it would be my mother. I thought it would be my dead mother, but it's Coe.
+No. Coe-
+
+[00:28:23] Art Bell:  
+No.
+
+[00:28:24] Anne Strieber:  
+Coe had cancer, and you know, but and but here's the odd thing. I said to I said when I was talking to Andrew, who was standing by my bed, but I thought I was talking to him on the cell phone. I said I thought it would be my mother. I thought it would be my dead mother, but it's Coe.
 
 [00:28:43] Art Bell:  
 Wow!
@@ -860,10 +866,7 @@ Yes, I don't know the answer to that, but
 A lot.
 
 [01:01:34] Charles Till:  
-But what you had, yes, a lot. But what you had was the worst possible reactor accident. You had the thing wide open to the sky and burning for days on end.
-
-[01:01:50] Art Bell:  
-It was just revolting.
+But what you had, yes, a lot. But what you had was the worst possible reactor accident. You had the thing wide open to the sky and burning for days on end. It was just revolting.
 
 [01:01:52] Art Bell:  
 And well, a lot of the world thought no such thing could really ever happen until that moment. I mean, I suppose it was you know there was some science fiction talk about it, but
@@ -1112,7 +1115,7 @@ Let's go. Let's go back to that for one second. As I mentioned to you, I live in
 If I had the power to do that, I suppose I would have the funds in order to implement it. Look, the suspension in the '70s of reprocessing was part of the effort to close down nuclear power. Reprocessing would have given a waste form that would have been much more compact, much easier, and if the reprocessing was done properly, to have a lower-lived waste, and more than that, you wouldn't be burying a material that ninety-nine point, well, in the material you're burying, it's more like 96% of it is still perfectly useful for energy.
 
 [01:37:48] Art Bell:  
-Would have, could have, that's done.
+Would have, could have, that's done, and-
 
 [01:37:51] Charles Till:  
 Right. What would I do now?
@@ -1208,7 +1211,7 @@ I see.
 Which I don't think is generally appreciated. I'm not sure how important that is.
 
 [01:43:36] Art Bell:  
-Well, it's certainly important to me.
+Well, I- it's fairly important to me.
 
 [01:43:38] Charles Till:  
 Yeah,
@@ -1547,7 +1550,13 @@ Yes,
 Designs are not published.
 
 [02:14:44] Art Bell:  
-Yes. Well, even that in mind, doctor, take a nuclear submarine as an example. As well shielded as it may be, a nuclear submarine could, in a war, encounter a nuclear detonation close by, and close by enough to virtually vaporize the nuclear submarine. And so the question is, what environmental effect would we possibly realize should that opening occur?
+Yes. Well, even that in mind, doctor, take a nuclear submarine as an example. As well shielded as it may be, a nuclear submarine could, in a war, encounter a nuclear detonation close by, and close by enough to virtually vaporize the nuclear submarine. And so the question is, what environmental effect would we possibly realize-
+
+[02:15:11] Charles Till:  
+Well, my own-
+
+[02:15:11] Art Bell:  
+Should that opening occur?
 
 [02:15:13] Charles Till:  
 Sure. My own guess is that the nuclear explosion that caused the submarine to it would probably be the very much larger effect of the two. But
@@ -1598,7 +1607,13 @@ I don't know. I can tell you that in addition to the containment. Once you're in
 7 feet.
 
 [02:17:30] Charles Till:  
-Of it. Yeah, that's just there for shielding purposes, but it is also an extremely strong structure.
+Of it. Yeah.
+
+[02:17:31] Art Bell:  
+Mm-hmm.
+
+[02:17:32] Charles Till:  
+That's just there for shielding purposes, but it is also an extremely strong structure.
 
 [02:17:37] Art Bell:  
 Something that could, for example, withstand a 747?
@@ -1679,7 +1694,7 @@ You've mentioned Iran a number of times. Is it your Iran is saying very strongly
 What would you guess?
 
 [02:23:01] Art Bell:  
-Oh,
+Oh, well, I- I'm-
 
 [02:23:01] Charles Till:  
 I mean the point is that for a country that's sitting on a large fraction of the oil reserves in the world want a nuclear power plant, and in particular, why would you want a nuclear power plant that has, along with it, the enrichment processes that would be required if you were to fuel the plant yourself, but would also allow you to take the enrichments up to where they would be weapons usable? I mean, to me, the only reason that a nation that oil rich would be looking at that would be if they have it, they have that at least in the back of their minds.
@@ -2066,7 +2081,7 @@ All right.
 I'd take a pass on it if you don't mind. I've not studied.
 
 [02:42:31] Art Bell:  
-And have you studied at all the? You know, we have launched. I mean, Cassini and some of these spacecraft we've launched with nuclear power plants on them for satellites for.
+And have you studied at all the? You know, we have launched. I mean, Cassini and some of these spacecraft we've launched with nuclear power plants on them for satellites, for, you know,
 
 [02:42:41] Charles Till:  
 Oh yes, absolutely, sure.

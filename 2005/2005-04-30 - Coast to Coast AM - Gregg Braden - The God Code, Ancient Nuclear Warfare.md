@@ -755,7 +755,19 @@ How long is the message?
 The introduction into the cells of all life. It is a very brief message. And we can get into that message as early in this program as you'd like to.
 
 [01:02:21] Art Bell:  
-Well, I'm dying to know, and everybody else is too. So, how much have you actually found it before you give it to me? How much have you actually found in there? You found this. Have you found more? Is there more yet to find?
+Well, I'm dying to know.
+
+[01:02:22] Gregg Braden:  
+We can do it right now.
+
+[01:02:22] Art Bell:  
+And everybody else is too. So, how much have you actually found it before you give it to me? How much have you actually found in there? You found this. Have you found more?
+
+[01:02:33] Gregg Braden:  
+We found-
+
+[01:02:33] Art Bell:  
+Is there more yet to find?
 
 [01:02:33] Gregg Braden:  
 The introduction has been found, validated, and confirmed by the experts, and I'm comfortable sharing that. The deeper layers of the message, until we can validate precisely everything that's happening, I feel a responsibility to have that all confirmed and validated before. And we're still working on it. We don't know. We simply don't know what all the deeper layers are saying to us. But I'd like to share early on, right now, the introduction into the cells of all life, from a single cell amoeba to a blade of grass to the complexity of a human, at this topmost layer reads the same, and it literally reads as the words "God eternal within the body." God eternal within the body. And when we look at a strand of DNA, at the topmost layer, we're literally looking at different combinations of those words of God within the body.
@@ -1511,10 +1523,10 @@ Then you've got to create enough excitement to bring in other areas of expertise
 We have a what I would call a small virtual team of people. I work full time on this when I am not touring and meeting my other obligations and commitments. I have a small team of experts in the fields of microbiology, genetics, and linguistics that are willing to take what I've done and apply their specific areas of expertise to tell me if it's valid or not.
 
 [02:10:12] Art Bell:  
-Do you need mathematicians or no?
+Do you need mathematicians or-
 
 [02:10:15] Gregg Braden:  
-No, the math is so simple, Art. That's the simplest part right now. It's in rethinking the way that we've always believed that the DNA structure works. We can think of DNA literally as is a three-dimensional map, just the way Drosnin is looking at the Torah. It's the same thing, a continuous string of characters with no punctuation, and every one of those characters can be converted into a number, and every one of those numbers can be converted into a letter.
+Nope. No, the math is so simple, Art. That's the simplest part right now. It's in rethinking the way that we've always believed that the DNA structure works. We can think of DNA literally as is a three-dimensional map, just the way Drosnin is looking at the Torah. It's the same thing, a continuous string of characters with no punctuation, and every one of those characters can be converted into a number, and every one of those numbers can be converted into a letter.
 
 [02:10:45] Art Bell:  
 And I believe you said that every known language can, when written, can be converted to meaningful numbers.

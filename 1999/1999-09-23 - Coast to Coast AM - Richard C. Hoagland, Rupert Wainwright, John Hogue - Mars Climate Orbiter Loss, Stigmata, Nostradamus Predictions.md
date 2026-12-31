@@ -201,7 +201,13 @@ And now hidden from the honest guys at NASA, because the little clique that's be
 Oh yes.
 
 [00:17:47] Richard C. Hoagland:  
-For the people in the know in NASA, this will stink to high heaven because it just makes no sense. Software is very stupid and follows rules, and the way you find out whether you got a problem is you run the program. Yeah, you run it on the ground in a simulation.
+For the people in the know in NASA, this will stink to high heaven because it just makes no sense. Software is very stupid and follows rules, and the way you find out whether you got a problem is you run the program.
+
+[00:18:03] Art Bell:  
+Yeah.
+
+[00:18:03] Richard C. Hoagland:  
+You run it on the ground in a simulation.
 
 [00:18:05] Art Bell:  
 Yeah, I agree with this. I don't know that I agree with as far as you go, but look, they if they had that kind of little kind, I mean here they're saying essentially, oh well, you know mistakes will happen in the space program, and I think every everybody understands that. But that wasn't their attitude about Cassini that got a damn sight or closer. I think just as close to Earth.
@@ -300,13 +306,19 @@ Right?
 Yes, yes.
 
 [00:27:33] Richard C. Hoagland:  
-And remember, you carry on spacecraft two separate computers just in case something goes wrong with number one. You got number two. It's called redundancy.
+And remember, you carry on spacecraft two separate computers just in case something goes wrong with number one. You got number two. It's called-
+
+[00:27:40] Art Bell:  
+Right.
+
+[00:27:40] Richard C. Hoagland:  
+Redundancy.
 
 [00:27:41] Art Bell:  
 Right.
 
 [00:27:42] Richard C. Hoagland:  
-Well, if I send a secret set of commands the backup computer to take control of the mission at a critical time, and in essence change the phone number of the front computer, and then tell the front computer, oh, and if they call you, don't answer. Then a small group of guys in a basement with a set of computers can hijack any damn mission they want to, with absolutely no knowledge of the majority honest part of the agency.
+Well, if I send a secret set of commands to the backup computer to take control of the mission at a critical time, and in essence change the phone number of the front computer, and then tell the front computer, oh, and if they call you, don't answer. Then a small group of guys in a basement with a set of computers can hijack any damn mission they want to, with absolutely no knowledge of the majority honest part of the agency.
 
 [00:28:09] Art Bell:  
 Okay, but we do all right. Here's then deal with this. We have now an orbiter circling Mars taking photographs.
@@ -333,10 +345,16 @@ Yeah.
 He is legally a man unto himself. He is autonomous. He is God. He is the king of the solar system. You know, think of Jim Cameron on the front of the Titanic. Whereas with the Mars Climactic Orbiter, the data stream and the discovery process is contractually different. So it would be much more difficult for them to sequester from the honest guys in NASA. Remember, it's not us that they're doing this for. It's for the honest part of the system, the folks inside the agency who after a year ago, when the Mars Surveyor pictures were taken of Cydonia, we have had reports of all kinds of dissensions in the honest ranks.
 
 [00:29:24] Art Bell:  
-All right, but you are right.
+All right, but- all right, here-
 
 [00:29:25] Richard C. Hoagland:  
-Either you were looking at Cydonia, those pictures, the cat box image included, and saying, "Oh my God, look at that."
+Scientists who were looking at Cydonia, those pictures, the cat box image included,
+
+[00:29:29] Art Bell:  
+Yeah.
+
+[00:29:30] Richard C. Hoagland:  
+And saying, "Oh my God, look at that."
 
 [00:29:32] Art Bell:  
 Yeah, but all right, here is another one for you, Richard, for you to think about. NASA is right at a sort of a cutting edge juncture point where they're about to perhaps lose more funding yet, more funding going away for the space program, and failures like these, sure as hell, aren't going to help them get the funding they must have and surely do want. So why would they allow this to occur at such a politically inconvenient time?
@@ -444,7 +462,13 @@ Tonight, no, Art's known nothing about it.
 Yeah, that's right. Nothing.
 
 [00:32:14] Richard C. Hoagland:  
-Can keep secrets. At least I can. I am here to tell you tonight that literally as we speak, one of the people who is listening, perchance, to the show, is a gentleman named Ron Meyer, who just happens to be the chairman of Universal Pictures, who is an Art Bell fan. He listens to the show. Hi, Ron. All our work and all that.
+Can keep secrets. At least I can. I am here to tell you tonight that literally as we speak, one of the people who is listening, perchance, to the show, is a gentleman named Ron Meyer, who just happens to be the chairman of Universal Pictures, who is an Art Bell fan. He listens to the show.
+
+[00:32:33] Art Bell:  
+Hi, Ron.
+
+[00:32:33] Richard C. Hoagland:  
+He's followed our work and all that.
 
 [00:32:34] Art Bell:  
 Hi, Ron.
@@ -543,6 +567,12 @@ Yeah.
 I've asked twice before for everyone in this country to do two very important things.
 
 [00:35:44] Art Bell:  
+Do you expec-
+
+[00:35:44] Richard C. Hoagland:  
+One is-
+
+[00:35:45] Art Bell:  
 Do you expect technical help from NASA?
 
 [00:35:47] Richard C. Hoagland:  

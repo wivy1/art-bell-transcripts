@@ -440,7 +440,7 @@ And that's the most rewarding part about it to me. It's not the, I mean, I love 
 Well, I guess there's a lot that has come before Dead Like Me for you, but this certainly gives you a big public footprint. So you're somewhere in New England, aren't you, Ellen?
 
 [00:29:25] Ellen Muth:  
-I'm in yeah,
+I'm in- yeah. Yeah.
 
 [00:29:27] Art Bell:  
 Like Connecticut or something.
@@ -973,7 +973,19 @@ It's fascinating that he's going to take off and do it again. Anyway, you've wor
 That had to do with a circuit that I was presented with while I was at Bendix as a summer student, and there were something like 38 components in that circuit, and because of the need to have the circuit operate at a very cold temperature-about 160 degrees centigrade below zero-the circuit would not function, and it wouldn't start the rocket therefore. So I was able to cut it down to seven components, and it would start at 190 degrees below zero.
 
 [00:56:44] Art Bell:  
-Wow. That's centigrade, which is centigrade,
+Wow.
+
+[00:56:46] Tom Kasmer:  
+Centigrade.
+
+[00:56:47] Art Bell:  
+That-
+
+[00:56:47] Tom Kasmer:  
+It's centigrade.
+
+[00:56:47] Art Bell:  
+Which is- centigrade?
 
 [00:56:48] Tom Kasmer:  
 Yeah,
@@ -988,7 +1000,7 @@ Yes.
 And how do you get to the position where you're doing that kind of work? I mean, that's wild stuff. Were you actually designing for that, or did you happen to be designing something that fitted that applicat that you know fit that application? And then-
 
 [00:57:13] Tom Kasmer:  
-Right. The reason I got the summer job at Bendix is that at the time I was the proud owner of a brand new Corvette split-window coupe.
+I got- right. The reason I got the summer job at Bendix is that at the time I was the proud owner of a brand new Corvette split-window coupe.
 
 [00:57:20] Art Bell:  
 Mm-hmm.
@@ -1294,13 +1306,7 @@ Your dad's QSL cards. It goes back to sort of the beginning of radio. I mean, so
 That would be fine, Art.
 
 [01:19:32] Art Bell:  
-So, thank you for sending them, but I don't know. I want to discourage people from sending keepsakes.
-
-[01:19:39] Caller 4 (Nancy):  
-Anyway,
-
-[01:19:39] Art Bell:  
-Thank you. Anything else?
+So, thank you for sending them, but I don't know. I want to discourage people from sending keepsakes. Anyway, thank you. Anything else?
 
 [01:19:43] Caller 4 (Nancy):  
 Well, I wanted to talk about two instances that happened in the past.
@@ -1441,19 +1447,31 @@ Well, no, of course not. I don't have speakers attached to my head. If that's wh
 Well, I mean, it sounds like you know, like a cartoon with a caption that comes out of the top of your head.
 
 [01:23:01] Caller 5:  
-Well, I've talked to another talk show host about this, and he said it's normal, but it's not my conscience. It's not something that says right or wrong. I can control it. I can make it erotic, if you know what I mean. I can. I mean that's beneficial. I haven't you know, used that in a while, but it's something that people say to me is normal, but I don't think it's normal. I don't think
+Well, I've talked to another talk show host about this, and he said it's normal, but it's not my conscience. It's not something that says right or wrong. I can control it. I can make it erotic, if you know what I mean. I can. I mean that's beneficial. I haven't you know, used that in a while, but it's something that people say to me is normal, but I don't think it's normal. I don't think that-
 
 [01:23:21] Art Bell:  
-Why? Why do you think you're abnormal,
+Why? Why do you think you're Abby Normal?
 
 [01:23:25] Caller 5:  
 Doctor Frankenstein?
 
 [01:23:26] Art Bell:  
-For that one, that's right.
+Yeah.
+
+[01:23:27] Caller 5:  
+For that one.
+
+[01:23:27] Art Bell:  
+That's right.
 
 [01:23:29] Caller 5:  
-Marty Feldman, God rest his soul.
+Marty Feldman.
+
+[01:23:29] Art Bell:  
+Yeah.
+
+[01:23:30] Caller 5:  
+God rest his soul.
 
 [01:23:30] Art Bell:  
 Yeah.
@@ -1996,7 +2014,7 @@ If you were Vladimir Putin,
 Oh,
 
 [01:50:28] Caller 10:  
-Your country had been had the four terrorist attacks, one of them particularly gruesome.
+And your country had been- had the four terrorist attacks, one of them particularly gruesome.
 
 [01:50:35] Art Bell:  
 Yes.
@@ -2706,10 +2724,10 @@ We're about ready to start bombing, and there was a quote by Henry Kissinger. He
 You think Mr. Kissinger is the Antichrist?
 
 [02:26:17] Caller 23 (Scott):  
-Well, I'm not saying he's the Antichrist,
+Well, I'm not saying he's the Antichrist, but still-
 
 [02:26:19] Art Bell:  
-But well, that's what that implies.
+Well, that's what that implies.
 
 [02:26:21] Caller 23 (Scott):  
 Years ago, about 1980, this computer builder, who built the computer systems for the European Union, said that the word "computer" equals 666. And he was asked, "How do you come up with this?"
@@ -3060,7 +3078,13 @@ Hi.
 Hi.
 
 [02:40:01] Caller 27:  
-All right. Yes. Am I correct? When I was in Anchorage, I seem to remember you were broadcasting from KENI many years ago, back in the '90s.
+Art?
+
+[02:40:01] Art Bell:  
+Yes.
+
+[02:40:02] Caller 27:  
+Am I correct? When I was in Anchorage, I seem to remember you were broadcasting from KENI many years ago, back in the '90s.
 
 [02:40:08] Art Bell:  
 Oh, you're absolutely correct.

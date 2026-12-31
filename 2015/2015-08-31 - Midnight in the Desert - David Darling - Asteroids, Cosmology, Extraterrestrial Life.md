@@ -452,7 +452,7 @@ Well, I think that other intelligent species have probably been through the same
 Well, you know, dismiss them if you will, but most of the supposed alien contact, whether it's by abduction or by some message delivered in a crop circle or something else, most of it seems to suggest that you had better change your way, meaning us, or you are going to lose the planet you're living on. And I don't know that. I mean, maybe we will change, but I don't know that we're going to do it in time. And so, interviewing people like Dr. Kaku suggests that you know what, we had better figure a way to get to another planet eventually because we're going to need it.
 
 [01:08:18] David Darling:  
-Well, the only other planets available to us are in the solar system. We can't reach other stars. We have no technology available
+Well, the only other planets available to us are in the solar system. We can't reach other stars. We have no technology available to get to-
 
 [01:08:27] Art Bell:  
 As of yet, right.
@@ -632,7 +632,7 @@ Trillions of dollars. All the governments around the world are doing this, and t
 Jade Helm.
 
 [01:24:41] Caller 4:  
-Yeah, Jade Helm moved all the military around the country, getting ready to lock it down for martial law, and-
+Yeah, Jade Helm. They've moved all the military around the country, getting ready to lock it down for martial law, and-
 
 [01:24:52] Art Bell:  
 You know-

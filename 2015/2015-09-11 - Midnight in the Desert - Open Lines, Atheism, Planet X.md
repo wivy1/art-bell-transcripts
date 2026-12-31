@@ -642,7 +642,13 @@ Right. Well, my question then would be,
 That's what I mentioned at the beginning was consciousness.
 
 [00:32:41] Caller 7 (Michelle):  
-if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could everything just die?
+if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could- how could
+
+[00:32:50] Caller 5 (Ronald):  
+Well-
+
+[00:32:50] Caller 7 (Michelle):  
+everything just die?
 
 [00:32:52] Caller 5 (Ronald):  
 All of the consciousness will not be killed out because, like I said, there's those deep underground military bunkers that are controlled by the global military-industrial complex, and those bunkers are two and a half miles underneath the earth. They work on a mercury isotope for their nuclear generators, and I know that firsthand from one of the guys who built built the Denver International.
@@ -710,11 +716,20 @@ No. All right, but yourself and your wife off to a place where you think you mig
 [00:35:54] Caller 5 (Ronald):  
 Actually, I'll feel happy because I have an after plan too, and we'll treat it like a nice two-week vacation, and maybe we will get into Telos. But at least I know I will give myself the best chance to survive. I'm not tied down to a job. I can. I'm a writer, a movie maker. I write books about this kind of thing and make movies about it.
 
+[00:36:11] Art Bell:  
+Ah.
+
 [00:36:12] Caller 7 (Michelle):  
-Okay, let me. Ah, there we go.
+Okay, let me- Ah, there we go.
+
+[00:36:14] Art Bell:  
+Go ahead.
 
 [00:36:14] Caller 7 (Michelle):  
-So you have some skin in the financially in this.
+So you have some skin in the- financially in this.
+
+[00:36:14] Caller 5 (Ronald):  
+What? What does that mean? That doesn't discredit me.
 
 [00:36:17] Art Bell:  
 Yeah.
@@ -2818,10 +2833,22 @@ On Reddit, really
 In your face about it, you know.
 
 [01:54:10] Caller 15 (Matt):  
-Oh well, you know. I mean, if there comes a point in your life when you just get tired of hearing ridiculous stuff, and you get tired of watching people in your own society, let's even jump in and say, even homosexuals, the way they get treated by people who so call claim to be Christians.
+Oh well, you know. I mean, if there comes a point in your life when you just get tired of hearing ridiculous stuff, and you get tired of watching people in your own society, let's even jump in and say, even homosexuals, the way they get treated by people who so call claim to be Christians. And you see the way they get treated?
 
 [01:54:31] Caller 28 (Deku Tree):  
-I don't. I don't. Listen to any of this. I consider myself an agnostic, or maybe even maybe even a little Christian. Hey, you want to have people on either side? I know many gay people.
+I don't, I don't listen to any of this.
+
+[01:54:33] Caller 15 (Matt):  
+And you think to yourself, you know what?
+
+[01:54:34] Caller 28 (Deku Tree):  
+I consider myself an agnostic, or maybe even maybe even a little Christian.
+
+[01:54:40] Caller 15 (Matt):  
+Hey, if you want to have coffee with either side, that's fine.
+
+[01:54:40] Caller 28 (Deku Tree):  
+And I don't, I don't hate gay people. I know many gay people.
 
 [01:54:44] Art Bell:  
 I mean, what does all this have to do with Reddit? Is it supposedly a hangout for atheists? Is that it?

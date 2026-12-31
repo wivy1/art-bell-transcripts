@@ -449,7 +449,13 @@ Yes,
 And that's the Old Testament version. The only other being that he states that Jesus states anywhere that comes before his coming, the peacemaker, is the Antichrist, which is clearly taught in Revelation and Daniel. And also, by the way, I heard you say when Jesus said "I," Jesus didn't say "I." You're taking only half of what Jesus said. The word he used translates "I am," and that's why they would get so upset when he was in the synagogue because when he said "I am," that's what Yahweh used to say "I am," which means the one and only all-encompassing God of the Bible. But my real question is this: I hear you quoting a lot from the Bible, you know, Daniel and Revelation. You're using references. If you don't believe that the God is the God of the Bible, or that gods plural, which when he says gods, it just says you know in the beginning was the Word and the Word was with God and the Word was God. Well, that's why the Old Testament uses the plural because Jesus was with God at that time too, just as the New Testament says. That's why it's a plural in there. So you're correct in the plural. But anyway, if the God of the Bible doesn't exist, why do you use any references out of the Bible that suppose that is the same writings that says that the God that it talks about is the only God?
 
 [00:38:54] Art Bell:  
-Yeah, put very well. I would have asked exactly the same question.
+Yeah, put very well. I would have asked exactly the same
+
+[00:38:57] Caller 1 (John):  
+Yeah.
+
+[00:38:57] Art Bell:  
+question.
 
 [00:38:57] Caller 1 (John):  
 And you know, and if these parts about Daniel and Revelation, as well as all, because the whole Bible talks about the coming of Christ, not just Daniel and Revelation, but they do concentrate on it. If those parts there that you keep picking out, you know, to make your points are true, why isn't the part about God being the only God also true? Why is that?
@@ -734,7 +740,13 @@ Tony.
 Yeah, you know, I made. I wanted to make a comment and get William's take on it. I feel like I agree with him on a lot of things, except for maybe the peacemaker as he talks about it, but my belief that is that God is an extraterrestrial, so advanced, but he didn't create the universe, but does and will terraform life such as our world. However, I believe he has also created the majority of the extraterrestrial life that we know or suspect that is there. A lot of people claim is there. I know is there, and that there are other creatures like him that design, blueprint, copyright their own possibly universes, and talk to our God on a virtually contractual basis. But I don't believe in Satan or hell, only self-created ones. What's your take on that, William? And I'll just listen in or off the air? Is that okay?
 
 [00:58:30] Art Bell:  
-All right, Tony. Thank you. So he's saying no hell, heaven, perhaps, and God,
+All right, Tony. Thank you. So he's saying no hell, heaven,
+
+[00:58:35] William Henry:  
+Yeah.
+
+[00:58:35] Art Bell:  
+perhaps, and God,
 
 [00:58:36] William Henry:  
 Great question, Tony.
@@ -1046,7 +1058,13 @@ Oh, okay.
 Did you read about that from the Holy Blood, Holy Grail, or is there other books?
 
 [01:22:34] William Henry:  
-Yes, ma'am. I read Holy Blood, Holy Grail. There are other books. One very good book is called The Secrets of Rennes-le-Chateau.
+Yes, ma'am.
+
+[01:22:35] Caller 10 (Cecilia):  
+On it?
+
+[01:22:35] William Henry:  
+I read Holy Blood, Holy Grail. There are other books. One very good book is called The Secrets of Rennes-le-Chateau.
 
 [01:22:42] Caller 10 (Cecilia):  
 Okay.
@@ -1127,10 +1145,10 @@ what specifically do you expect them to find?
 I expect them to find a 45-foot-high device, called the Great Ascender, Osiris's ladder into heaven, Jacob's ladder, the Tree of Life. These are various names for the same device. It has an Ark of the Covenant, a transdimensional device as a base, and it has this enormous golden pillar on top of it. In the stories recorded by Zecharia Sitchin and even recorded in the Book of Daniel, this device is used apparently to open up gateways to other dimensions. And I believe that among other artifacts, that this will be the primary artifact that is discovered within the Hall of Records.
 
 [01:26:13] Art Bell:  
-In other words, a transportation device,
+In other words, a transportation device.
 
 [01:26:16] William Henry:  
-A device that's used to tie the thread.
+Yeah. Mm-hmm. A device that's used to tie the thread between Earth and heaven.
 
 [01:26:19] Art Bell:  
 There is there really is some reason to believe that you could be right on the money because one thing I discovered in Egypt, and I think just about everybody knows now, is that the pyramids and the Sphinx were not places of burial.

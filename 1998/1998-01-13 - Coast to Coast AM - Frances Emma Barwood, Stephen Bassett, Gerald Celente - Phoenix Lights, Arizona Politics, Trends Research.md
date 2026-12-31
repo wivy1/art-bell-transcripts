@@ -227,10 +227,10 @@ I'm intending to do that, and I feel really foolish because I'm usually not that
 Good for him. I would have had a stroke too. I bet you've got a bug in your house.
 
 [00:26:13] Frances Emma Barwood:  
-Well, we'll find out. I'm
+Well, we'll find out, I'm sure.
 
 [00:26:15] Art Bell:  
-I'm sure. There are lots of attitudes to take about that, but if you want to strategize, if you want to protect your information until you are prepared for it to be out, then I really suggest you get a hold of a professional, and I'll talk to Steve about that here in a moment, and have him sweep your house because I bet I'd almost lay money that you've been bugged.
+There are lots of attitudes to take about that, but if you want to strategize, if you want to protect your information until you are prepared for it to be out, then I really suggest you get a hold of a professional, and I'll talk to Steve about that here in a moment, and have him sweep your house because I bet I'd almost lay money that you've been bugged.
 
 [00:26:38] Frances Emma Barwood:  
 And I guess that's a possibility.
@@ -413,22 +413,46 @@ People who took the poll I don't think liked the result, so they didn't publish 
 You know they're going to try to stop her.
 
 [00:42:15] Stephen Bassett:  
-Oh yeah, you know I think yes, of course they will. But that's their prerogative. They have every right to let them bring out the big guns.
+Oh yeah, you know I think yes, of course they will. But that's their prerogative. They have every right to. Let them bring out the big guns.
 
 [00:42:23] Art Bell:  
 Well, they will.
 
 [00:42:24] Stephen Bassett:  
-Yeah, and that's all right. They will. And as I said at the press conference today, in addition to the five or six individuals who came from out of state at their own expense to show their support for her, people that are in the field that we are familiar with behind them are hundreds of researchers, many of which who could have come if it would have been more convenient and wouldn't have cost so much. And then behind them are tens of thousands of people who are quite knowledgeable on the subject.
+Yeah, and that's all right.
+
+[00:42:24] Art Bell:  
+They will.
+
+[00:42:25] Stephen Bassett:  
+And as I said at the press conference today, in addition to the five or six individuals who came from out of state at their own expense to show their support for her, people that are in the field that we are familiar with behind them are hundreds of researchers, many of which who could have come if it would have been more convenient and wouldn't have cost so much. And then behind them are tens of thousands of people who are quite knowledgeable on the subject.
 
 [00:42:46] Art Bell:  
-All right, Stephen, we're out of time. Okay, my friend. As always, I appreciate it. Pass on my best to Frances. She is one courageous lady, believe me.
+All right, Stephen, we're out of time.
+
+[00:42:48] Stephen Bassett:  
+Okay.
+
+[00:42:48] Art Bell:  
+My friend, as always, I appreciate it. Pass on my best to Frances. She is one courageous lady, believe me.
 
 [00:42:55] Stephen Bassett:  
-Thank you, Art. Look forward to keeping you updated on this, and I know you'll like to have Frances back again as we proceed through this. You can have an interesting experience.
+Thank you, Art. Look forward to keeping you updated on this, and I know you'll like to have Frances back again as we proceed through this
 
-[00:43:05] Art Bell:  
-You can depend on it. Thank you, Stephen. All righty. Good good night, and we will be back. I think. Director of the Trends Research Institute is the world leader in trend forecasting, he is publisher of the Trends Journal newsletter, author of the highly acclaimed new book Trends 2000, and Trend Tracking, Warner, a Warner book, which Time says is far better than Megatrends. Gerald Celente and the Trends Research Institute, Rhinebeck, New York, accurately forecast the 1997 Asian currency crisis, the '87 world stock market crash, the advent of environmental marketing, the emergence of clean foods, gourmet coffees, micro brews, corporate downsizing, and consumer down spending, the demise of the Soviet Union, the length and depth of the recession, and other major social, political, business, and consumer trends. The Institute provides businesses with commissioned research studies in over 300 trend categories. For additional information, you can order the Trends Journal newsletter, and we'll tell you how to get that as the program progresses. Flu. I have a high interest in it right now because here I am again, down, pretty far down with it, and pretty sick. And my wife, who is an asthmatic, came down with it. I think two days ago, and has been in an extremely serious asthmatic attack as a result of it. So for her, it's even more serious than it is for me. So now, we're both sick as dogs. Gerald, welcome to the program.
+[00:43:01] Art Bell:  
+You can depend on-
+
+[00:43:02] Stephen Bassett:  
+Interesting experience.
+
+[00:43:03] Art Bell:  
+You can depend on it. Thank you, Stephen.
+
+[00:43:05] Stephen Bassett:  
+All righty.
+
+[00:43:06] Art Bell:  
+Good night, and we will be back. I think. Director of the Trends Research Institute is the world leader in trend forecasting, he is publisher of the Trends Journal newsletter, author of the highly acclaimed new book Trends 2000, and Trend Tracking, Warner, a Warner book, which Time says is far better than Megatrends. Gerald Celente and the Trends Research Institute, Rhinebeck, New York, accurately forecast the 1997 Asian currency crisis, the '87 world stock market crash, the advent of environmental marketing, the emergence of clean foods, gourmet coffees, micro brews, corporate downsizing, and consumer down spending, the demise of the Soviet Union, the length and depth of the recession, and other major social, political, business, and consumer trends. The Institute provides businesses with commissioned research studies in over 300 trend categories. For additional information, you can order the Trends Journal newsletter, and we'll tell you how to get that as the program progresses. Flu. I have a high interest in it right now because here I am again, down, pretty far down with it, and pretty sick. And my wife, who is an asthmatic, came down with it. I think two days ago, and has been in an extremely serious asthmatic attack as a result of it. So for her, it's even more serious than it is for me. So now, we're both sick as dogs. Gerald, welcome to the program.
 
 [00:45:14] Gerald Celente:  
 Well, thank you, I wanted to be on your show.
@@ -467,10 +491,22 @@ Well, it's happening again. Here's another one: drug-proof disease spreading. Mi
 Here's a curiosity, and I don't expect you to have an answer. I live not far from Death Valley. My neighbors, for the most part, are lizards, snakes, coyotes. I don't come into contact with human beings. I'm no Howard Hughes. I'm not a recluse, but I'm out here in the middle of nowhere. And you've got to bear in mind that I caught whatever this horrid little flu is first. My wife has some contact outside, but I caught it first. So she didn't vector it to me. I caught this first, and I there's nobody out here, Gerald, to give it to me. And I really mean that. There's nobody here to give it to me. This is you know the desert is a rather sterile environment, and I have serious questions about how I could have come down with this, because I have no idea how it could have been vectored to me unless it came sailing through the air. I mean, it's ridiculous.
 
 [00:52:20] Gerald Celente:  
-Well, here's what we say. Unlike AIDS, which is caused by a virus and transmitted under certain conditions by bodily fluids, the new black plagues were caused by pollution of the environment and transmitted by the air we breathe, the water we drink, and the food we eat.
+Well, here's what we say. Unlike AIDS, which is caused by a virus and transmitted under certain conditions by bodily fluids, the new black plagues were caused by pollution of the environment and transmitted by the air we breathe, the water we drink,
+
+[00:52:38] Art Bell:  
+Mm.
+
+[00:52:39] Gerald Celente:  
+And the food we eat.
 
 [00:52:40] Art Bell:  
-That's how you got it. So there is no escaping it.
+Mm.
+
+[00:52:42] Gerald Celente:  
+That's how you got it.
+
+[00:52:42] Art Bell:  
+So there is no escaping it.
 
 [00:52:45] Gerald Celente:  
 There's no escaping it as long as you breathe, drink, and eat.
@@ -1010,13 +1046,13 @@ Why?
 I don't know. Most of all, I don't know why you would announce it. If you feared an anthrax attack, a military anthrax attack, you might inoculate the troops if you had the ability to do that and you thought there was going to be a conflict. But why would you announce it?
 
 [01:47:29] Gerald Celente:  
-But why even do it?
+Yeah, but why even do it?
 
 [01:47:31] Art Bell:  
-Well,
+Well, I don't know.
 
 [01:47:31] Gerald Celente:  
-I don't. What I'm suggesting is, are they doing it as a precaution? And if so, as a precaution to what?
+What I'm suggesting is, are they doing it as a precaution? And if so, as a precaution to what?
 
 [01:47:40] Art Bell:  
 I don't know.
@@ -1031,7 +1067,13 @@ Well, what do you make of this move toward a more spiritual nature in people?
 Well, again, it is this phenomenon, and again, we're not kids. You know, you've been around 52. I've been around 51 years, and that is that. Never before have so many people lost faith in so many of the institutions, and we're saying to ourselves, you know, what am I doing here? What's my purpose? What? Why? You know, why am I here? And people are trying to find that out, and they're searching within themselves for the answer. So this to us is a very positive movement, and I'm not talking about you know this new age narcissism.
 
 [01:49:36] Art Bell:  
-Right, I understand. You're talking about something far more serious. Yes. Okay. Hold tight, Gerald, and we'll get back to you in a moment. Actually, you've got several moments, and we'll do one more hour, and we'll try and concentrate heavily on the phones. We will also tell go get a piece of paper and a pencil, because we are going to tell you how to get the Trends Journal, which is Gerald's newsletter. He's also got a book, and we'll tell you how to get that. So if you've got a paper and a pencil prepared for after the news break, you'll be able to get that information. In the meantime, I have not had my studio cam on tonight, but I thought I'd just give it a try. So I just loaded my computer with January 1st, 2000. And if you go look at my studio cam now on the website, you will see that I got the photograph up there a minute and 25 seconds into the year 2000. And what it came up with, I'll let you go see for yourself. But my personal computer, I guess, is going to handle it okay. I was, I did that a little hesitantly. I wasn't exactly sure what was going to happen, but I just went into the Windows 95 operating system. I'm going to make you wander off into a strange area for a moment here. I'm not sure if it's connected with the millennium. It may be, but there are many, many, many serious people out there who believe now that we are being visited from people, by people from elsewhere, other dimensions, other worlds, whatever. All of the interest in this sort of thing is growing by leaps and bounds. Is it another trend?
+Right, I understand. You're talking about something far more serious.
+
+[01:49:42] Gerald Celente:  
+Yes.
+
+[01:49:43] Art Bell:  
+Okay. Hold tight, Gerald, and we'll get back to you in a moment. Actually, you've got several moments, and we'll do one more hour, and we'll try and concentrate heavily on the phones. We will also tell go get a piece of paper and a pencil, because we are going to tell you how to get the Trends Journal, which is Gerald's newsletter. He's also got a book, and we'll tell you how to get that. So if you've got a paper and a pencil prepared for after the news break, you'll be able to get that information. In the meantime, I have not had my studio cam on tonight, but I thought I'd just give it a try. So I just loaded my computer with January 1st, 2000. And if you go look at my studio cam now on the website, you will see that I got the photograph up there a minute and 25 seconds into the year 2000. And what it came up with, I'll let you go see for yourself. But my personal computer, I guess, is going to handle it okay. I was, I did that a little hesitantly. I wasn't exactly sure what was going to happen, but I just went into the Windows 95 operating system. I'm going to make you wander off into a strange area for a moment here. I'm not sure if it's connected with the millennium. It may be, but there are many, many, many serious people out there who believe now that we are being visited from people, by people from elsewhere, other dimensions, other worlds, whatever. All of the interest in this sort of thing is growing by leaps and bounds. Is it another trend?
 
 [01:51:27] Gerald Celente:  
 Well, yes, it is. I don't have the numbers in front of me, but I believe it's in the 60 percentile of people believe that there is either life, intelligent life, or that the government is hiding information from us. And most of those people are college educated. Here's my story. About in 19-, it is about 1983. My ex-wife and I were driving across the Rhinecliff-Kingston Bridge, a bridge that spans the Hudson River.
@@ -1349,7 +1391,7 @@ I think meteors, large asteroids, that kind of thing, that hit Earth. I think th
 Probably, I agree with that.
 
 [02:13:20] Art Bell:  
-And as a matter of fact, thank you. As a matter of fact, generally what you hear in the media is, well, you know, the Earth really had a close call the other day, and you hear that about two or three days later, after they have seen this thing passing Earth's orbit close by, a close miss, and you hear about it later. But there have been an unusual number of meteorites or things entering our atmosphere. Have you noticed that, Joe?
+And as a matter of fact, thank you. As a matter of fact, generally what you hear in the media is, well, you know, the Earth really had a close call the other day, and you hear that about two or three days later, after they have seen this thing passing Earth's orbit close by, a close miss, and you hear about it later. But there have been an unusual number of meteorites or things entering our atmosphere. Have you noticed that, Gerald?
 
 [02:13:50] Gerald Celente:  
 That's something I'm really not familiar with.

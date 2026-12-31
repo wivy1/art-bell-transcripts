@@ -628,7 +628,13 @@ Pick one that you can start out with a small cloud that's directly above overhea
 Okay.
 
 [00:41:09] Neil Slade:  
-You know, don't pick a huge cloud if this is the first time you're doing it. Pick a small one, and it can be surrounded by a lot of other clouds. That's ideal because then you'll know that you're really doing this. Okay. Click the amygdala forward and imagine that energy flowing, filling your frontal lobes and then shooting out from your forehead.
+You know, don't pick a huge cloud if this is the first time you're doing it.
+
+[00:41:12] Art Bell:  
+Right.
+
+[00:41:12] Neil Slade:  
+Pick a small one, and it can be surrounded by a lot of other clouds. That's ideal because then you'll know that you're really doing this. Okay. Click the amygdala forward and imagine that energy flowing, filling your frontal lobes and then shooting out from your forehead.
 
 [00:41:29] Art Bell:  
 Yes.
@@ -727,10 +733,10 @@ So Mensa then is prepared to review your material.
 They're going to.
 
 [00:46:43] Art Bell:  
-Yeah, that's very impressive.
+Oh, that is- that's very impressive.
 
-[00:46:44] Neil Slade:  
-Mensa International Journal, and-
+[00:46:43] Neil Slade:  
+Yeah, Mensa International Journal, and it- they-
 
 [00:46:45] Art Bell:  
 Very impressive.
@@ -901,7 +907,13 @@ To a minute, to 10 minutes, to a half an hour, to an hour or longer.
 Wouldn't that?
 
 [00:55:49] Neil Slade:  
-Stanford University. Now here's the clincher. Now these Mantak Chia and the Taoist and Brauer and there have been other books that have recently come out in the past few years of how women and men can intensify and extend this experience. But what they've all missed is why this is happening. What is behind all of this? And there's also- there's all these rules you've got, you know, I mean there's all these things you have to learn, and these are big, thick books, and you've got, you know, it takes- you know, you've got to remember to do this thing and this thing. Here's the real clincher. T.D. Lingo, back in the mid-'60s, okay, started teaching people how the human brain works, how to click the amygdala forward, and how to turn on the frontal lobe. And they were starting to tap into all the paranormal abilities that start- just came out of nowhere. They just started happening. He did- they did the Stanford-Binet and they discovered people made 10- to 50-point jumps on the Stanford-Binet test once they learned how to click their amygdala forward. They did a test called the Getzels-Jackson creativity test. 500 to 1,400% jumps on that test once people started clicking their amygdala forward. And suddenly, what he was hearing from students, they would go home, do the exercises, and they started telling Lingo, "This is what happened when I had sex with my girlfriend the other night. I went on and on and on and on." People were, without even trying, just as a matter of clicking the amygdala forward without doing any additional exercises or anything, their sexual experience skyrocketed. Okay, and he worked with these people for a long time, and he came up with his own ideas of why this was happening. Okay,
+Stanford University. Now here's the clincher. Now these Mantak Chia and the Taoist and Brauer and there have been other books that have recently come out in the past few years of how women and men can intensify and extend this experience. But what they've all missed is why this is happening. What is behind all of this?
+
+[00:56:14] Art Bell:  
+Yeah.
+
+[00:56:14] Neil Slade:  
+And there's also- there's all these rules you've got, you know, I mean there's all these things you have to learn, and these are big, thick books, and you've got, you know, it takes- you know, you've got to remember to do this thing and this thing. Here's the real clincher. T.D. Lingo, back in the mid-'60s, okay, started teaching people how the human brain works, how to click the amygdala forward, and how to turn on the frontal lobe. And they were starting to tap into all the paranormal abilities that start- just came out of nowhere. They just started happening. He did- they did the Stanford-Binet and they discovered people made 10- to 50-point jumps on the Stanford-Binet test once they learned how to click their amygdala forward. They did a test called the Getzels-Jackson creativity test. 500 to 1,400% jumps on that test once people started clicking their amygdala forward. And suddenly, what he was hearing from students, they would go home, do the exercises, and they started telling Lingo, "This is what happened when I had sex with my girlfriend the other night. I went on and on and on and on." People were, without even trying, just as a matter of clicking the amygdala forward without doing any additional exercises or anything, their sexual experience skyrocketed. Okay, and he worked with these people for a long time, and he came up with his own ideas of why this was happening. Okay,
 
 [00:57:57] Art Bell:  
 Yeah, I'm trying to absorb this. Okay, I'm trying to imagine this.
@@ -1144,13 +1156,31 @@ They spend a lot of time in personal foreplay.
 Oh, that's important. Courtship ritual.
 
 [01:06:21] Art Bell:  
-I mean, no, I mean personal singular foreplay. If you've ever gone to a zoo, you know that's true, right?
+I mean, no, I mean personal singular-
+
+[01:06:24] Neil Slade:  
+Oh, yeah.
+
+[01:06:24] Art Bell:  
+Foreplay. If you've ever gone to a zoo-
+
+[01:06:26] Neil Slade:  
+Sure.
+
+[01:06:26] Art Bell:  
+You know that's true, right?
 
 [01:06:27] Neil Slade:  
 Yes, this is right.
 
 [01:06:29] Art Bell:  
-And then, and finally, well, my point is going directly to what you just said about you don't need a girlfriend or a boyfriend.
+And then-
+
+[01:06:30] Neil Slade:  
+I'm not sure what your point is here.
+
+[01:06:31] Art Bell:  
+And finally, well, my point is going directly to what you just said about you don't need a girlfriend or a boyfriend.
 
 [01:06:38] Neil Slade:  
 Yes, because this is really a brain. This is something that happens in your brain. You can do it with a partner, and you can do it without a partner. That's the only point I'm trying to make here.
@@ -1243,10 +1273,16 @@ No, I've got all that.
 Okay, dogs, cats, pigs-they have the cerebrum. The front portion of the brain is the frontal lobe. The animals, like if you look at a dog-
 
 [01:09:16] Art Bell:  
-But they don't have the kind of frontal lobes that we have. As-
+But they don't have the kind of frontal lobes that we have as human-
 
 [01:09:19] Neil Slade:  
-Oh no, no. That's what sets us apart from lower mammals.
+Oh no, no. That's what-
+
+[01:09:20] Art Bell:  
+Well, and then how come-
+
+[01:09:21] Neil Slade:  
+That's what sets us apart from lower mammals.
 
 [01:09:23] Art Bell:  
 Exactly, exactly. Then the point of this fax, or the hook is, the person says pigs, in fact, are known to have 30-minute orgasms.
@@ -2226,8 +2262,11 @@ My question is, I was wondering if there is any evidence in the brain of amino a
 [01:55:59] Art Bell:  
 Related to what?
 
+[01:56:00] Caller 7:  
+The sort of-
+
 [01:56:00] Neil Slade:  
-The lobe clicking.
+Lobe clicking.
 
 [01:56:01] Caller 7:  
 Yeah, lobe clicking.

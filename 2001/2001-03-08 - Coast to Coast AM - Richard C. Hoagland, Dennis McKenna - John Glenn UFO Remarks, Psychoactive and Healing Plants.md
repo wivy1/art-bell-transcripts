@@ -497,7 +497,13 @@ Yes.
 What that really means is that they could remember multiple incarnations back.
 
 [00:37:56] Art Bell:  
-Well, it might mean that. I mean, that's a good- that's an okay guess, but most people take it quite literally.
+Well, it might mean that. I mean, that's a good-
+
+[00:37:58] Caller 3 (Quickwig):  
+Well, right. Well, le-
+
+[00:37:58] Art Bell:  
+That's an okay guess, but most people take it quite literally.
 
 [00:38:01] Caller 3 (Quickwig):  
 Right. Well, that is literal. It doesn't mean that it's in that body's lifetime, but that body can remember that far back.
@@ -944,7 +950,13 @@ Well, he told us that.
 Didn't that-
 
 [01:09:08] Dennis McKenna:  
-But he was a little paranoid himself. So as it turned out, it wasn't so bad. And when I actually went back in 1981 as a graduate student to sort of more systematically go about this, I went to a different place. Colombia was difficult to travel in at that point, and I went to Peru to a village called Pucaurquillo, which is just north of the Amazon, downriver from the city of Iquitos, and that is sort of the new home of the Witoto after they were driven out of Colombia during the rubber boom, and so I went there and interviewed many people and sampled many collections, and what I found was that you know it's a kind of a it's a disappearing tradition among these people who have been you know very much culturally impacted, and it's it was kind of like well I remember my grandfather knew something about this, you know my father knew something I can try and make it. Of course they didn't speak English or even Spanish. We were working through translators, but that was you know that seemed to be the position it held at that time. But we did find one or two older people, older shamans in this group, who really did know how to make the real stuff, and so you know we did end up getting samples, bringing them back to the lab, and being able to, well, for my personal reasons, complete the thesis.
+But he was a little paranoid himself. So as it turned out, it wasn't so bad. And when I actually went back in 1981 as a graduate student to sort of more systematically go about this, I went to a different place. Colombia was difficult to travel in at that point, and I went to Peru to a village called Pucaurquillo, which is just north of the Amazon, downriver from the city of Iquitos, and that is sort of the new home of the Witoto after they were driven out of Colombia during the rubber boom, and so I went there and interviewed many people and sampled many collections, and what I found was that you know it's a kind of a it's a disappearing tradition among these people who have been you know very much culturally impacted, and it's it was kind of like well I remember my grandfather knew something about this, or-
+
+[01:10:13] Art Bell:  
+Really? Right.
+
+[01:10:14] Dennis McKenna:  
+You know, my father knew something. I can try and make it. Of course they didn't speak English or even Spanish. We were working through translators, but that was you know that seemed to be the position it held at that time. But we did find one or two older people, older shamans in this group, who really did know how to make the real stuff, and so you know we did end up getting samples, bringing them back to the lab, and being able to, well, for my personal reasons, complete the thesis.
 
 [01:10:51] Art Bell:  
 How long were you there? In both instances.
@@ -1718,10 +1730,16 @@ My first is you spoke of legalization of marijuana, and the war on drugs. I wond
 Level of deviance.
 
 [02:32:07] Caller 8:  
-You know, it's no nice way to put that. I guess.
+You know, there's no nice way to put that, I guess.
 
 [02:32:10] Dennis McKenna:  
-Well, no. I mean, if you've been listening to the previous conversation, we were making a distinction between plants and drugs. I'm not a doctrinaire saying that LSD, for example, should be banned and persecuted, and peyote shouldn't be. I mean, I think, you know, we have to find a context in which, particularly with the psychedelics, in which these things, you know, can be used in a way that is safer for people. But people shouldn't be denied access to these experiences if they feel that, you know, that they should have them. I'm not sure what you do about the war on drugs? That's just one example that you know it has to do with the fact that you form relationships with drugs or plants, and it's much easier in a way if you have a relationship with a plant that happens to also be a drug. I think it's you know I think you have a much better chance to you know have a good relationship with that particular entity if you grow it if you nurture it and in return it provides you with a visionary experience. I mean that is a true symbiosis and that's what we're talking about. It's harder to have that kind of relationship with something that may come in a gelatin capsule, or in the case of LSD, on a windowpane, you know, square of gelatin. Not that it's not possible. I mean, I know that people do use LSD in a creative way, but it's this whole issue about how do we apply- if people are going to have relationships with drugs, how do we foster you know good relationships, mutually beneficial relationships, rather than destructive relationships? And with some drugs, because of the way they work, because of their neurochemistry, it's more difficult to foster good relationships. In the sense, I mean, good, bad. These are charged words, but you know what I mean. Relationships that are not self-destructive. With the psychedelics, I think it's much. You know, they lend themselves to a more positive type of relationship because they do open the way into experiences that many people would consider spiritual experiences.
+Well, no. I mean, if you've been listening to the previous conversation, we were making a distinction between plants and drugs. I'm not a doctrinaire saying that LSD, for example, should be banned and persecuted, and peyote shouldn't be. I mean, I think, you know, we have to find a context in which, particularly with the psychedelics, in which these things, you know, can be used in a way that is safer for people. But people shouldn't be denied access to these experiences if they feel that, you know, that they should have them. I'm not sure what you do about the war on drugs? That's just one example that you know it has to do with the fact that you form relationships with drugs or plants, and it's much easier in a way if you have a relationship with a plant that happens to also be a drug. I think it's you know I think you have a much better chance to you know have a good relationship with that particular entity if you grow it if you nurture it and in return it provides you with a visionary experience. I mean that is a true symbiosis and that's what we're talking about. It's harder to have that kind of relationship with something that may come in a gelatin capsule, or in the case of LSD, on a windowpane, you know, square of gelatin. Not that it's not possible. I mean, I know that people do use LSD in a creative way, but it's this whole issue about how do we apply- if people are going to have relationships with drugs, how do we foster you know good relationships, mutually beneficial relationships, rather than destructive relationships? And with some drugs, because of the way they work, because of their neurochemistry, it's more difficult to foster good relationships. In the sense, I mean, good, bad. These are charged words, but you know what I mean.
+
+[02:34:34] Caller 8:  
+Right.
+
+[02:34:34] Dennis McKenna:  
+Relationships that are not self-destructive. With the psychedelics, I think it's much. You know, they lend themselves to a more positive type of relationship because they do open the way into experiences that many people would consider spiritual experiences.
 
 [02:34:54] Caller 8:  
 All right. And my second question, and pardon me if either of these were mentioned before, I didn't catch the whole program, but not too long ago, I was watching TV and I saw something on the CIA admittance of using psychedelics and things like LSD in the '50s for-
@@ -2063,7 +2081,7 @@ Yeah. Well, what happened to the, to the, to the investigation of these plants t
 Well, the company was not successful, but not because investigating these things is not a good idea. Probably because of more business decisions. You know, they're out there trying to compete in the world of venture capital and large pharmaceutical firms. I mean, I don't want to really get into it on the radio, but I just think that they made some decisions that were bad business decisions, and those didn't work out. They didn't have the resources to continue.
 
 [03:01:23] Caller 11:  
-Is it possible that-
+Is it possible that may-
 
 [03:01:24] Dennis McKenna:  
 But it is.

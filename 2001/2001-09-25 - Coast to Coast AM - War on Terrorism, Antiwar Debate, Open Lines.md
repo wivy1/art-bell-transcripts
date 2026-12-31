@@ -476,7 +476,7 @@ Well, the jet I was scheduled to be on.
 George Bush. Let me get this straight. George Bush Senior wanted.
 
 [00:25:57] Caller 3 (Al):  
-We had split up, and I hadn't talked to her for a few months. I get a panicked call from her at work, and I wouldn't like her to be panicked. I mean, only a couple times could she be shook up at all. I mean, here's a lady that knew how to use a noose real good and everything. This lady was like had a mind as solid as steel, and she called and said, "Al, you've got to cancel your reservations immediately." And I'm going. I didn't say anything, but a red flag.
+We had split up, and I hadn't talked to her for a few months. I get a panicked call from her at work, and it wasn't like her to be panicked. I mean, only a couple times could she be shook up at all. I mean, here's a lady that knew how to use an Uzi real good and everything. This lady was like had a mind as solid as steel, and she called and said, "Al, you've got to cancel your reservations immediately." And I'm going. I didn't say anything, but a red flag.
 
 [00:26:19] Art Bell:  
 So this is reservation on a commercial airliner.
@@ -2076,10 +2076,10 @@ Right. So, what would you say to the argument that you would go against the perp
 Hey, hold on, hold on. Just pause. So, we should go to war against corporate America. Do you get that, caller?
 
 [01:25:24] Caller 16 (Bill):  
-I don't know. He's got so many metaphors: car parking violations and free information. I mean, what we're talking about is a basic, simple thing. There is an act of war, and his argument is inherently flawed because he's talking about justice, like you know, if you write a ticket, you got a car. This is an act of war. There isn't any rule of law, and you know, we're going to go to court and all this stuff. They basically declared war on us. They bombed our people, our citizens. I mean, some of my friends have lived through World War II, and they are telling me that this is worse than Pearl Harbor was in any way. I don't see how anyone can compare this to, I don't know, any type of little type of argument about car parking violations, or I mean, this is totally out of the realm of possibility.
+I don't know. He's got so many metaphors: car parking violations and free information. I mean, what we're talking about is a basic, simple thing. There is an act of war, and his argument is inherently flawed because he's talking about justice, like you know, if you write a ticket, you got a car. This is an act of war. There isn't any rule of law, and you know, we're going to go to court and all this stuff. They basically declared war on us. They bombed our people, our citizens. I mean, some of my friends have lived through World War II, and they are telling me that this is worse than Pearl Harbor was in any way. I don't see how anyone can compare this to, I don't know, any type of little type of argument about car parking violations, or I mean, this is totally out of the realm of possibilities.
 
 [01:26:20] Caller 17 (John):  
-It's the function of laws, what I was getting at. Nobody should kill an innocent civilian, no matter what.
+Well, it's the function of law is what I was getting at. Nobody should kill an innocent civilian, no matter what. That's a fact.
 
 [01:26:25] Caller 16 (Bill):  
 Well, that's too late. It's done. They already did it.
@@ -2102,8 +2102,8 @@ Are you familiar at all with Algeria? In Algeria, what, what, what, your foreign
 [01:28:18] Caller 16 (Bill):  
 Yeah, you're right. America is inherently evil. Not inherently. That's the greatest. I guess I'm gonna have to go along with that one. We shouldn't defend ourselves.
 
-[01:28:25] Caller 17 (John):  
-No, no, no. You there's criminals in any nation. If you have one person in government who's a criminal and you don't address that one individual, if you have a person in the Pentagon, one guy, possession of biochemical warfare weapons over American populations populated cities, you don't stand up proud, strong, and true and say, we demand justice. We want this guy at the Pentagon to go into prison for life for attacking innocent American citizens. If you don't do that, you know you're not protecting freedom, you're not protecting justice, you're not protecting liberty.
+[01:28:24] Caller 17 (John):  
+No, no, no. No, no, no. You there's criminals in any nation. If you have one person in government who's a criminal and you don't address that one individual, if you have a person in the Pentagon, one guy, possession of biochemical warfare weapons over American populations populated cities, you don't stand up proud, strong, and true and say, we demand justice. We want this guy at the Pentagon to go into prison for life for attacking innocent American citizens. If you don't do that, you know you're not protecting freedom, you're not protecting justice, you're not protecting liberty.
 
 [01:28:55] Art Bell:  
 Hold on, hold on, one at a time.
@@ -3368,7 +3368,13 @@ That's where a lot of the debate that people are having coming out of. They're t
 That's my hope.
 
 [02:11:55] Caller 26 (Brad):  
-And it's never going to be something that you're going to see on CNN. And the reason is because with special operations, you have what's called operational security, that is in place to protect all of the operators that are out there. If somebody shows this stuff on CNN, something they just did, that's going to directly threaten their lives. And the president, and I want to, I just want to, I mean, my hat's off to the guy because this is one of the first presidents I've ever seen in my lifetime that has really stood up and said that he's not going to compromise operational security. In fact, told the news media not even ask questions about it. It's, I mean, it's, and it's something that we have to do. I mean, when you look at this group, you got the first time with the WTC, that's pretty bold when the first time they bombed the WTC. Then they got the embassies, okay, or then they, yeah, they went after the embassies then they go after the Cole. That's right. Now they've come back again. Every single time that every single one of these actions they've been behind, they step up in boldness level.
+And it's never going to be something that you're going to see on CNN. And the reason is because with special operations, you have what's called operational security, that is in place to protect all of the operators that are out there. If somebody shows this stuff on CNN, something they just did, that's going to directly threaten their lives. And the president, and I want to, I just want to, I mean, my hat's off to the guy because this is one of the first presidents I've ever seen in my lifetime that has really stood up and said that he's not going to compromise operational security and flat told the news media not even ask questions about it. It's, I mean, it's, and it's something that we have to do. I mean, when you look at this group, you got the first time with the WTC, that's pretty bold when the first time they bombed the WTC. Then they got the embassies, okay, or then they, yeah, they went after the embassies then they go after the Cole.
+
+[02:12:47] Art Bell:  
+That's right.
+
+[02:12:48] Caller 26 (Brad):  
+Now they've come back again. Every single time that every single one of these actions they've been behind, they step up in boldness level.
 
 [02:12:54] Art Bell:  
 So you don't think a Gandhi-like response to this?

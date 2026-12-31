@@ -767,10 +767,10 @@ You would get supercriticality. The heating would occur. Water would boil, and t
 Very bad. Yes.
 
 [01:07:06] Michio Kaku:  
-Well, that's what happened. Reconstructions of the accident show that he tampered with central control rod number nine, and removed it 2 feet. 2 feet. We're not-
+Well, that's what happened. Reconstructions of the accident show that he tampered with central control rod number nine, and removed it 2 feet. 2 feet out of the reactor.
 
-[01:07:16] Art Bell:  
-Do we have any idea why he would do something with such a strong warning attached to it? Why would he do that?
+[01:07:15] Art Bell:  
+We're not- Do we have any idea why he would do something with such a strong warning attached to it? Why would he do that?
 
 [01:07:24] Michio Kaku:  
 Well, first of all, we have to realize that reactors will blow up under certain conditions. It's often stated that reactors do not blow up like Hiroshima bombs. No, they don't blow up like Hiroshima bombs, but they do blow up like Chernobyl, like SL-1.
@@ -1055,7 +1055,19 @@ That is contaminated lakes.
 Right.
 
 [01:21:51] Michio Kaku:  
-And people said, why would the Russians contaminate their own lakes with plutonium? This is outrageous. And so the CIA said either it was a bomb that went off accidentally, a reactor that went crazy, or a waste dump accident. And you know, after the Soviet Union broke apart, the files became declassified, and we know now that it was a waste dump accident. This was the mother of all nuclear accidents before Chernobyl. About 20,000 curies of radiation were lofted into the atmosphere as a consequence. Even today, when railroads go past that area, the conductors would put the shade down so you can't see what's outside. Whole villages had to be evacuated. If you look at the census charts, all of a sudden, certain villages just disappear off the census chart in that area. So we know it was a big one. We know that quite a bit of radiation went into the atmosphere. And Roy Medvedev, a Russian dissident, actually wrote a book.
+And people said, why would the Russians contaminate their own lakes-
+
+[01:21:54] Art Bell:  
+Right.
+
+[01:21:54] Michio Kaku:  
+With plutonium?
+
+[01:21:55] Art Bell:  
+Right.
+
+[01:21:55] Michio Kaku:  
+This is outrageous. And so the CIA said either it was a bomb that went off accidentally, a reactor that went crazy, or a waste dump accident. And you know, after the Soviet Union broke apart, the files became declassified, and we know now that it was a waste dump accident. This was the mother of all nuclear accidents before Chernobyl. About 20,000 curies of radiation were lofted into the atmosphere as a consequence. Even today, when railroads go past that area, the conductors would put the shade down so you can't see what's outside. Whole villages had to be evacuated. If you look at the census charts, all of a sudden, certain villages just disappear off the census chart in that area. So we know it was a big one. We know that quite a bit of radiation went into the atmosphere. And Roy Medvedev, a Russian dissident, actually wrote a book.
 
 [01:22:49] Art Bell:  
 Do we have any idea how many people were actually killed, evacuated, and never to be used again in our lifetimes?
@@ -1166,13 +1178,13 @@ All right, you know, I mean, is that a yes?
 I would say that I'm critical of nuclear energy.
 
 [01:32:21] Art Bell:  
-Yes, okay, fair enough. You, I believe, are of Oriental ancestry. Are you not Japanese? Perhaps
+Yes, okay, fair enough. You, I believe, are of Oriental ancestry, are you not? Japanese, perhaps?
 
 [01:32:31] Michio Kaku:  
 That's right.
 
 [01:32:31] Art Bell:  
-Kaku sounds Japanese. Does what happened, Professor, in Japan, what the United States did at the end of the war in Japan, does that in any way do you think that your position on nuclear power is shaped by what happened in Japan?
+Uh-huh. Kaku sounds Japanese. Does what happened, Professor, in Japan, what the United States did at the end of the war in Japan, does that in any way do you think that your position on nuclear power is shaped by what happened in Japan?
 
 [01:32:52] Michio Kaku:  
 I don't think so. In the sense that I went the other way, I thought that any technology that was that powerful, any technology that could flatten the city within a microsecond,

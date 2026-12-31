@@ -794,7 +794,13 @@ That's one of the most evidential things to me about near-death experience. Is t
 What could possibly, possibly, is there any medical explanation for people seeing the tools that were used to work on them, things that were said by nurses and doctors in the in those fleeting, incredible seconds? I mean, it's just impossible, isn't it?
 
 [00:55:56] Jeffrey Long:  
-With the detail they describe, we've had people describe the serial numbers on the machines that were used to resuscitate them. We've had people describe in detail, you know, some clothes that are not aware. And as a physician, I have some special insights on this. Very often, the near-death experiencers describe, shall we say, unprofessional behavior while their resuscitations going on. Unfortunately, Art. It's often doctors yelling, cussing. Equipment's not available. People are frantic. Things don't go well during the resuscitation efforts.
+With the detail they describe, we've had people describe the serial numbers on the machines that were used to resuscitate them. We've had people describe-
+
+[00:56:03] Art Bell:  
+Wow.
+
+[00:56:04] Jeffrey Long:  
+In detail, you know, some clothes that are not aware. And as a physician, I have some special insights on this. Very often, the near-death experiencers describe, shall we say, unprofessional behavior while their resuscitations going on. Unfortunately, Art. It's often doctors yelling, cussing. Equipment's not available. People are frantic. Things don't go well during the resuscitation efforts.
 
 [00:56:26] Art Bell:  
 Right.

@@ -586,16 +586,16 @@ Yes, and also when I was a kid, about one, we lived in a house over on the south
 One year old.
 
 [00:43:06] Caller 11:  
-Yeah, it's one year old.
+Yes, one year old.
 
 [00:43:07] Art Bell:  
 You remember when you were one?
 
-[00:43:10] Caller 11:  
-I don't remember, but I was told by my parents.
+[00:43:08] Caller 11:  
+I was... I don't remember, but I was told by my parents.
 
-[00:43:12] Art Bell:  
-I see. Okay.
+[00:43:11] Art Bell:  
+Oh. I see. Okay.
 
 [00:43:14] Caller 11:  
 Yeah. So the gas on the stove would turn on at random times during the evening, and the toilets would flush at random times, and nobody was in the bathroom. And there was a room upstairs that it can be cold as hell outside, and it'd be warm, like 90 degrees. And when it was warm outside, it'd be cold as heck in that room.
@@ -1017,16 +1017,16 @@ Well. All right, I raise, sir, the same objection, and that is fine if there's a
 And the guy was blind.
 
 [01:06:50] Art Bell:  
-Well, that does add a degree of difficulty. I mean, you know,
+Well, that does add a degree of difficulty.
 
 [01:06:53] Caller 19 (John):  
-Did he go to the Helen Keller School flying or something?
+I mean, you know, did he go to the Helen Keller School flying or something?
 
 [01:06:55] Art Bell:  
 I don't know.
 
 [01:06:58] Caller 19 (John):  
-Oh wait,
+By the way, Art,
 
 [01:06:58] Art Bell:  
 I don't know. I mean, we're a program that considers and listens to anything.
@@ -1302,7 +1302,7 @@ Now that would freak me out. In other words, you had confirmation that everythin
 Yes, yes, it just completely freaked me out, and I immediately walked out there and I told my father, and he didn't really, you know, say he felt anything, but yeah, it was.
 
 [01:18:33] Art Bell:  
-I'm sure you got a sure son.
+Yeah, I'm sure you got a "Sure, son."
 
 [01:18:36] Caller 22 (Wayne):  
 I got a what?

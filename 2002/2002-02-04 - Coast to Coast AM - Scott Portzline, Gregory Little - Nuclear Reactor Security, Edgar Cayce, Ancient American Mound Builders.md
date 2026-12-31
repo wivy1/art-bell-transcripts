@@ -197,13 +197,31 @@ There's Lucy, and she tells us everything. Clovis. We now know what that is. We 
 They're calling it pre-Clovis.
 
 [00:09:42] Art Bell:  
-Pre-Clovis. Pre-Clovis, yeah, not good enough.
+Pre-Clovis?
+
+[00:09:43] Gregory Little:  
+Pre-Clovis, yeah.
+
+[00:09:44] Art Bell:  
+Not good enough.
 
 [00:09:45] Gregory Little:  
-I know because it doesn't really pin it down to anything. And the trouble is, it's got many others.
+I know because it doesn't really pin it down to anything.
+
+[00:09:48] Art Bell:  
+No.
+
+[00:09:48] Gregory Little:  
+And the trouble is, there's too many other-
 
 [00:09:50] Art Bell:  
-Gotta have its own name, trust me. Right, Doctor, hold on. We'll be right back from the High Desert. I'm Art Bell.
+Gotta have its own name, trust me.
+
+[00:09:52] Gregory Little:  
+Right.
+
+[00:09:52] Art Bell:  
+Doctor, hold on. We'll be right back from the High Desert. I'm Art Bell.
 
 [00:10:22] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell, from the Kingdom of Nye.
@@ -218,7 +236,13 @@ Okay, there's a real specific kind of genetic analysis called mitochondrial DNA 
 I've heard of it, yes.
 
 [00:12:21] Gregory Little:  
-Okay, mtDNA. Now within all within almost all of the cells of the body, there are these little organelles called mitochondria, and what they do is they take glucose and turn it into a usable form of energy. But mitochondria are not human, and they're not. They are probably some sort of a bacteria that developed a symbiotic relationship with us long ago. Anyway, mitochondria have their own unique DNA. Mitochondria are only passed through the female side, so that your children, for example, only have your wife's mitochondria, not yours. So it really traces the female lineage. Now, worldwide, right now there are 42 major types of mitochondrial DNA, and you might have heard of the seven daughters of Eve that idea, and that we can trace it back to Africa and this one person, and all that comes from mitochondrial DNA analysis. Which again, it only traces the female lineage with these 42 types of mitochondria. They can take any individual, living or dead, for that matter, and actually trace, figure out what their major type of mitochondria is, and they can actually tell when this individual's ancestors left their major group or migrated out from wherever they started. Wow! It's because of the way mitochondria, mitochondrial DNA mutates. It has a pretty steady rate of mutation, and it has truly revolutionized virtually all genetic research. And this is another area that archaeologists just hate because they've never been trained in it. They don't quite understand it, and the mitochondrial DNA, the results go against everything they've said.
+Okay, mtDNA. Now within all within almost all of the cells of the body, there are these little organelles called mitochondria, and what they do is they take glucose and turn it into a usable form of energy. But mitochondria are not human, and they're not. They are probably some sort of a bacteria that developed a symbiotic relationship with us long ago. Anyway, mitochondria have their own unique DNA. Mitochondria are only passed through the female side, so that your children, for example, only have your wife's mitochondria, not yours. So it really traces the female lineage. Now, worldwide, right now there are 42 major types of mitochondrial DNA, and you might have heard of the seven daughters of Eve that idea, and that we can trace it back to Africa and this one person, and all that comes from mitochondrial DNA analysis. Which again, it only traces the female lineage with these 42 types of mitochondria. They can take any individual, living or dead, for that matter, and actually trace, figure out what their major type of mitochondria is, and they can actually tell when this individual's ancestors left their major group or migrated out from wherever they started.
+
+[00:13:51] Art Bell:  
+Wow!
+
+[00:13:52] Gregory Little:  
+It's because of the way mitochondria, mitochondrial DNA mutates. It has a pretty steady rate of mutation, and it has truly revolutionized virtually all genetic research. And this is another area that archaeologists just hate because they've never been trained in it. They don't quite understand it, and the mitochondrial DNA, the results go against everything they've said.
 
 [00:14:14] Art Bell:  
 So in other words, we're relying on the mutation-
@@ -263,10 +287,22 @@ Oh, that'll really screw them up. 400,000 years. 400,000 years.
 400,000 years. Now, actually, it's better than radiocarbon dating. Part of the problem with American archaeology is they've relied so much on radiocarbon dates, and the truth is, radiocarbon dating is only somewhat accurate back to only 50,000 years ago, and you won't find many dates in America before 50,000 years ago because radiocarbon dating doesn't go back beyond it. I know it's stupid.
 
 [00:16:39] Art Bell:  
-Well, in terms of reliability, percentage factors, or confidence levels, how much difference is there between the mitochondrial DNA analysis and the yes, radiocarbon date?
+Well, in terms of reliability, percentage factors, or confidence levels, how much difference is there between the mitochondrial-
 
-[00:16:54] Gregory Little:  
-Between wider range, so they're not quite as reliable as mitochondrial DNA.
+[00:16:50] Gregory Little:  
+DNA analysis.
+
+[00:16:51] Art Bell:  
+And the- yes, and-
+
+[00:16:53] Gregory Little:  
+Radiocarbon dates have a much
+
+[00:16:54] Art Bell:  
+Yeah, between-
+
+[00:16:55] Gregory Little:  
+Wider range, so they're not quite as reliable as mitochondrial DNA is.
 
 [00:17:00] Art Bell:  
 And this is a generally accepted view.
@@ -889,7 +925,13 @@ What about heaven? What about when a soul goes to heaven?
 I think it's just close to creation, and I don't think we can really conceive of it. Our minds are so limited; we're just so narrow and so limited, we can't conceive of what it would be like to just be pure energy, and maybe the closest we get is like people when they have a near-death experience.
 
 [01:00:04] Art Bell:  
-Well, it's almost like you're saying pure free energy versus energy in a kind of a hellish prison. Right. Yeah. Okay.
+Well, it's almost like you're saying pure free energy versus energy in a kind of a hellish prison.
+
+[01:00:13] Gregory Little:  
+Right.
+
+[01:00:13] Art Bell:  
+Prison. Yeah, okay.
 
 [01:00:15] Gregory Little:  
 Well, if you think about it, in these bodies that we have, my mother was just diagnosed with cancer.
@@ -1300,13 +1342,13 @@ Ah, yeah. I've that's not in the Bible anywhere I know of. That's all I'll say. 
 Six thousand years. Six thousand years or bust. First-time caller line. You are on the air with Doctor Greg Little. Hello.
 
 [01:18:24] Caller 3:  
-Hey, how's it going?
+Hey, how's it going, Art?
 
 [01:18:25] Art Bell:  
 Well, you've been listening, right?
 
 [01:18:27] Caller 3:  
-Yeah. That was awful. No.
+Yeah. That was something else, huh?
 
 [01:18:29] Art Bell:  
 Ah.
@@ -1318,7 +1360,10 @@ I'm calling because I got an interesting theory on like ancient civilizations an
 From the top down.
 
 [01:18:58] Caller 3:  
-Yeah. It's a unique theory.
+Yeah.
+
+[01:19:02] Gregory Little:  
+It's a unique theory.
 
 [01:19:03] Art Bell:  
 It is.
@@ -1327,7 +1372,16 @@ It is.
 I just want to throw it in for a moment.
 
 [01:19:06] Art Bell:  
-That's very interesting, actually, in a lot of ways. So are you saying the stones were loaded and they built, they moved the other stuff in under it? Is that what you're saying?
+That's very interesting, actually, in a lot of ways.
+
+[01:19:10] Gregory Little:  
+So are you saying the top
+
+[01:19:10] Caller 3:  
+Stonehenge too.
+
+[01:19:11] Gregory Little:  
+Floated and they built- they moved the other stuff in under it? Is that what you're saying?
 
 [01:19:13] Caller 3:  
 Yeah. Well, they just put the top stone, you know, wherever they needed it, and kind of dug out around it and put the stones in place.
@@ -1338,26 +1392,32 @@ And so that's how it was built geometrically.
 [01:19:23] Caller 3:  
 Well, that's how it came out so geometrically perfect, you know.
 
-[01:19:26] Art Bell:  
+[01:19:26] Gregory Little:  
 So you're saying then that they dug the earth under it?
 
 [01:19:28] Caller 3:  
 Yeah.
 
-[01:19:29] Art Bell:  
+[01:19:29] Gregory Little:  
 Okay, I understand what you mean.
 
 [01:19:31] Caller 3:  
 It just makes sense.
 
 [01:19:31] Gregory Little:  
-Yeah, they made the Sphinx supposedly.
+That is how they made the Sphinx, supposedly.
 
 [01:19:34] Caller 3:  
 Yeah, and the Stonehenge too seems like it would make more sense like that too.
 
 [01:19:38] Art Bell:  
-That is that's absolutely fascinating. All right, thank you very much. That instead of building up, they built down. Yeah, that's fascinating to even contemplate. I'm going to have to give that one a little bit of thought. Wildcard line, you're on the air with Doctor Greg Little. Good morning.
+That is that's absolutely fascinating. All right, thank you very much. That instead of building up, they built-
+
+[01:19:48] Gregory Little:  
+Down.
+
+[01:19:48] Art Bell:  
+Down. Yeah, that's fascinating to even contemplate. I'm going to have to give that one a little bit of thought. Wildcard line, you're on the air with Doctor Greg Little. Good morning.
 
 [01:20:01] Caller 4:  
 Good morning.
@@ -1744,16 +1804,34 @@ Well, I'm worried. You know, a bucket of water. You talk about we're full of ene
 I've read a lot about it, but I can't. I think I've read everything that's written about it, but the odds of it happening to you, you ought to worry more about being struck by lightning.
 
 [01:39:37] Art Bell:  
-Oh, absolutely. Yes,
+Oh, absolutely.
+
+[01:39:38] Gregory Little:  
+Yes.
+
+[01:39:38] Art Bell:  
+Absolutely.
 
 [01:39:38] Gregory Little:  
 I've been struck by lightning, incidentally.
 
 [01:39:40] Art Bell:  
-Still, oh, you have. May not be surprising. Have you really?
+Still- Oh, you have?
+
+[01:39:41] Gregory Little:  
+May not be surprising to a lot of people.
+
+[01:39:42] Art Bell:  
+Have you really?
 
 [01:39:44] Gregory Little:  
-Yes, I was struck by lightning back many years ago, directly. Yes, in the '70s.
+Yes, I was struck by lightning back many years ago, in the-
+
+[01:39:47] Art Bell:  
+Directly?
+
+[01:39:48] Gregory Little:  
+Yes, in the '70s.
 
 [01:39:49] Art Bell:  
 Where did this occur?
@@ -1894,7 +1972,19 @@ Uh huh. And so I'm thinking that the codes are probably hidden within those real
 Oh boy, and I know exactly where we could go from there, and I'm not going. West of the Rockies, you're on the air with Doctor Greg Little. Hello.
 
 [01:42:49] Caller 9:  
-Hello, Doctor Little. Hello, Art. Hi, Doctor Little. Are you aware that there is a place in the Old Testament that talks about the civilization that was on the planet before Adam and Eve?
+Hello, Doctor Little.
+
+[01:42:50] Gregory Little:  
+Hi.
+
+[01:42:50] Caller 9:  
+Hello, Art.
+
+[01:42:51] Art Bell:  
+Hi.
+
+[01:42:52] Caller 9:  
+Doctor Little, are you aware that there is a place in the Old Testament that talks about the civilization that was on the planet before Adam and Eve?
 
 [01:43:03] Gregory Little:  
 Yeah, probably. But go ahead.
@@ -2041,7 +2131,19 @@ Yeah, I would agree with it. Sure, I don't disagree with it.
 Well, it seems to me that that you kind of seem to want to believe that even if all the extreme things that are said in the scriptures are true. That if on Judgment Day these things are held against you, you think that there ought to be a way out, as in, well, I didn't exactly believe all these things and live my life as if they were true, but I still ought to be forgiven. Whereas he said you will not be.
 
 [01:49:49] Gregory Little:  
-Well, I think you're reading a whole lot into what I've said. Yeah, that's all I can say. You're reading a lot into it, and well, you know, you can do that if you want. But I think that when you start judging the status of someone else's soul, that's a pretty deep judgment.
+Well, I think you're reading a whole lot into what I've said.
+
+[01:49:53] Art Bell:  
+Yeah.
+
+[01:49:54] Gregory Little:  
+That's all I can say. You're reading a lot into it, and-
+
+[01:49:56] Art Bell:  
+Well-
+
+[01:49:56] Gregory Little:  
+You know, you can do that if you want. But I think that when you start judging the status of someone else's soul, that's a pretty deep judgment.
 
 [01:50:06] Art Bell:  
 You might really want to revise your estimates of how many fundamentalists are really out there. I mean, there really are a lot more than you think.

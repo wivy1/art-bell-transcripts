@@ -5,7 +5,7 @@
 **Topics:** Timewave Zero, Time Travel, Psychedelics  
 
 [00:00:24] Art Bell:  
-From the high desert in the Great American Southwest, I bid you good all. Good evening, or good morning, as the case may be, across all these time zones, stretching from way out in the Pacific with the Tahitian and Hawaiian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is Coast to Coast AM. Good morning, everybody. I'm Art Bell. And in the continuing adventure into the unknown, uncharted territories of the human mind, we're going to be departing a little in a way this night and interviewing a very, very unusual individual on the Big Island of Hawaii, named Terence McKenna. Who is Terence McKenna? Well, among other things, he's probably the successor to Timothy Leary. That may not be the focus, or it may turn into the focus of the interview. I don't know, and I don't care. He also has a lot of very interesting views on time and what we are approaching. We'll talk about all that with Terence McKenna, a very interesting fellow. In a moment, as a matter of fact, he had to come down. Oh, we'll find out about that from a very obscure location. All right, this should be most interesting. First, let us see if we can establish contact. Terence McKenna, are you there?
+From the high desert in the Great American Southwest, I bid you all good evening, or good morning, as the case may be, across all these time zones, stretching from way out in the Pacific with the Tahitian and Hawaiian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is Coast to Coast AM. Good morning, everybody. I'm Art Bell. And in the continuing adventure into the unknown, uncharted territories of the human mind, we're going to be departing a little in a way this night and interviewing a very, very unusual individual on the Big Island of Hawaii, named Terence McKenna. Who is Terence McKenna? Well, among other things, he's probably the successor to Timothy Leary. That may not be the focus, or it may turn into the focus of the interview. I don't know, and I don't care. He also has a lot of very interesting views on time and what we are approaching. We'll talk about all that with Terence McKenna, a very interesting fellow. In a moment, as a matter of fact, he had to come down. Oh, we'll find out about that from a very obscure location. All right, this should be most interesting. First, let us see if we can establish contact. Terence McKenna, are you there?
 
 [00:02:07] Terence McKenna:  
 I am, Art. Good evening. How are you?
@@ -482,7 +482,13 @@ That's right, because it assumes that it is to be analyzed with statistics, and 
 God, Terence, how long have you been working on this?
 
 [00:54:21] Terence McKenna:  
-Oh, since 1971. 71. Yes.
+Oh, since 1971.
+
+[00:54:25] Art Bell:  
+'71.
+
+[00:54:26] Terence McKenna:  
+Yes.
 
 [00:54:29] Art Bell:  
 What is your? You told me that you're originally from Colorado, family and all that back in Colorado.
@@ -1185,8 +1191,11 @@ I'm in Madison, Wisconsin.
 [01:53:33] Art Bell:  
 All right. Go right ahead.
 
+[01:53:33] Terence McKenna:  
+Another hotbed.
+
 [01:53:34] Caller 6:  
-Another hot yeah. Oh, first of all, Art, I just wanted to say about a year ago I talked to you and you were telling me that I was doing myself a lot of harm by using psychedelics and I think Terence is just good proof that someone can turn out all right.
+Oh, first of all, Art, I just wanted to say about a year ago I talked to you and you were telling me that I was doing myself a lot of harm by using psychedelics and I think Terence is just good proof that someone can turn out all right.
 
 [01:53:48] Art Bell:  
 No, I didn't tell you that. I didn't tell you you were doing yourself a lot of harm.
@@ -1210,7 +1219,13 @@ I see, but also I want to make a suggestion for a guest. I think Terence might b
 Oh yeah, I know Doug.
 
 [01:54:11] Caller 6:  
-Yeah. Yeah. I've read many of his books.
+Yeah.
+
+[01:54:12] Terence McKenna:  
+Yeah.
+
+[01:54:12] Caller 6:  
+I've read many of his books, and-
 
 [01:54:14] Terence McKenna:  
 Just what he needs: more publicity.
@@ -1396,16 +1411,16 @@ Well, if statistical probability is not a very clear way of looking at the unive
 Well, how is it described? Well, I don't want to make a long thing out of this, but
 
 [02:09:13] Terence McKenna:  
-Well, in Newton it's described as pure duration. In other words, perfect flatness. Then Einstein comes along and he says, well, no. In the presence of massive gravitational objects, space-time has a very smooth and slight curvature. What I'm saying is that at even at local scales, time is variable, and that when we explode time at any scale, we discover the same fractal patterns as we're seeing on scales far above and far below it, so really the- or far
+Well, in Newton it's described as pure duration. In other words, perfect flatness. Then Einstein comes along and he says, well, no. In the presence of massive gravitational objects, space-time has a very smooth and slight curvature. What I'm saying is that at even at local scales, time is variable, and that when we explode time at any scale, we discover the same fractal patterns as we're seeing on scales far above and far below it, so really the-
 
-[02:09:51] Caller 9:  
-In and far out of it
+[02:09:50] Caller 9:  
+Or far in and far out of it, too.
 
 [02:09:52] Terence McKenna:  
-Too far in it and far out of it. So really, what it is is it's like a Fourier transform or something like that. It's a holographic matrix that is self-similar on many scales. The organization of a galaxy, the organization of an atom, these things in my theory are morphologically linked. They look that way because they are linked across scale and across space and time by an underlying architecture of the universe. You know, there's a big mystery now in cosmology, the dark matter mystery. Where is 90% of the matter for the galaxies to be hanging together under the laws of gravity? 90% of them must be missing. Well, I say there's no missing matter. What's missing here are some laws and the laws that are missing.
+Far in it and far out of it. So really, what it is is it's like a Fourier transform or something like that. It's a holographic matrix that is self-similar on many scales. The organization of a galaxy, the organization of an atom, these things in my theory are morphologically linked. They look that way because they are linked across scale and across space and time by an underlying architecture of the universe. You know, there's a big mystery now in cosmology, the dark matter mystery. Where is 90% of the matter for the galaxies to be hanging together under the laws of gravity? 90% of them must be missing. Well, I say there's no missing matter. What's missing here are some laws, and the law that's missing-
 
 [02:10:51] Caller 9:  
-Could it be consciousness itself?
+Well, could it be consciousness itself?
 
 [02:10:53] Terence McKenna:  
 Well, it's this appetite for complexity that every particle in the universe participates in this. The galaxies hang together as spirals because it's the more novel thing to do, not because they are under the control of gravity, but because there is a cosmic law of aggregation toward novelty that we've missed.
@@ -1699,7 +1714,13 @@ That was quite an interesting show.
 Right.
 
 [02:28:48] Caller 14:  
-But I can report that in Fairbanks, least the veterinary clinic that I deal with, the animals go to the borough animal shelter for cremation. Well, I'll tell you one thing before I that I know for fact because the vet has told me, and secondly,
+But I can report that in Fairbanks, least the veterinary clinic that I deal with, the animals go to the borough animal shelter for cremation.
+
+[02:29:00] Art Bell:  
+Well, I'll tell you one thing before I-
+
+[02:29:02] Caller 14:  
+That I know for fact because the vet has told me, and secondly,
 
 [02:29:06] Art Bell:  
 Well, that's right. You want to ask? I think everybody needs to know. You should ask.

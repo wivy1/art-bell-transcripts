@@ -155,10 +155,10 @@ It was traveling from southwest to northeast.
 And did you see it, please?
 
 [00:23:32] Unknown Speaker 1 (recording):  
-I did. This was about 4:30 in the afternoon, Central Time.
+This was about 4:30 in the afternoon, Central Time.
 
 [00:23:37] Peter Davenport (recording):  
-Central Daylight Time. And how long do you estimate you witnessed it, please?
+Mm-hmm. Central Daylight Time. And how long do you estimate you witnessed it, please?
 
 [00:23:40] Unknown Speaker 1 (recording):  
 I saw this for only about three seconds, but when you're watching it, it seems like a lot longer. But it couldn't have been any longer than that because it only, you know, traversed the sky, went into a small cloud, and did not emerge.
@@ -486,13 +486,19 @@ And but it is generally adhered to, isn't it, by the majority of LDS members?
 Yeah, the concept is accepted very well, just because it makes very good sense, and the leadership has made a strong argument for the importance of a family being secure with it. And this was long before Y2K and any disaster mongering that was going on. It just happens to be a fact that a little reserve of food places protection or a reserve behind every other economic factor within a family. For example-
 
 [00:50:25] Art Bell:  
-Okay, but I will get to. I'm sorry to interrupt. Look, it's not just Y2K. Look at what occurred the other day. Look at the tornadoes that we had tearing through the center part of the country, through Oklahoma City, and so forth. Do you know that the biggest tornado they had came within one mile per hour of being an F6 tornado? That is scientifically impossible. The scientists say you could not have an F6 tornado in our atmosphere. It simply could not occur, no matter what, and we came within one mile per hour of that. We're going through some kind of weather hiccup or change, permanent or short. I don't know, but it definitely is changing.
+Well-
+
+[00:50:26] Steve Shenk:  
+Oh, go ahead.
+
+[00:50:26] Art Bell:  
+Okay, but I will get to- I'm sorry to interrupt. Look, it's not just Y2K. Look at what occurred the other day. Look at the tornadoes that we had tearing through the center part of the country, through Oklahoma City, and so forth. Do you know that the biggest tornado they had came within one mile per hour of being an F6 tornado? That is scientifically impossible. The scientists say you could not have an F6 tornado in our atmosphere. It simply could not occur, no matter what, and we came within one mile per hour of that. We're going through some kind of weather hiccup or change, permanent or short. I don't know, but it definitely is changing.
 
 [00:51:14] Steve Shenk:  
 Well, not just the weather. I mean, you've had various guests on your show that are talking about the upheavals within the crust of the earth, the possibility of the continental plates slipping, and Phoenix becoming a waterfront community. The number of earthquakes and volcanic activity that has increased tremendously in terms of statistical analysis and comparative relationships to the past. We're going through some very interesting times. They're exciting times, but for some, they're quite scary.
 
 [00:51:50] Art Bell:  
-What do you think? We're just a sort of an out-on-the-limb question, Steve. What do you think we are going through right now? You want to venture a guess?
+What do you think we're- Just a sort of an out-on-the-limb question, Steve. What do you think we are going through right now? You want to venture a guess?
 
 [00:51:58] Steve Shenk:  
 Oh my goodness, that could cause me a lot of consternation here. I think that we have four juggernauts coming at us, Art.
@@ -531,13 +537,7 @@ Okay.
 Pray tell, what good would it do to store food or get ready or get shelter for the end times?
 
 [00:54:05] Steve Shenk:  
-Gee.
-
-[00:54:07] Art Bell:  
-Something.
-
-[00:54:07] Steve Shenk:  
-Are we loading these questions?
+Gee. Something. Are we loading these questions?
 
 [00:54:13] Art Bell:  
 Absolutely, I load all my questions. The other three are going to be obvious, but I mean, really, if it is the end times, well,
@@ -1955,7 +1955,7 @@ The what?
 I'm in American Fork, Utah.
 
 [02:27:58] Caller 6:  
-Oh, okay. American Fork.
+Oh, okay. American Fork Ward.
 
 [02:27:59] Steve Shenk:  
 And I'm in the second ward, the second Manila Ward.
@@ -2468,7 +2468,13 @@ Mm-hmm.
 Right?
 
 [02:59:38] Caller 17:  
-I know. It's really frightening. To me, that is much more frightening than Y2K. Well, Y2K, I have a lot of faith in my neighbors.
+I know. It's really frightening. To me, that is much more frightening than Y2K.
+
+[02:59:46] Art Bell:  
+Well-
+
+[02:59:46] Caller 17:  
+Y2K, I have a lot of faith in my neighbors.
 
 [02:59:50] Art Bell:  
 Do you?
@@ -2714,9 +2720,15 @@ I don't know.
 Best guess.
 
 [03:07:57] Caller 21:  
-Best guess, I'd say no. Just because we can't control it.
+Best guess, I'd say no.
 
-[03:08:01] Art Bell:  
+[03:07:59] Art Bell:  
+Yeah.
+
+[03:07:59] Caller 21:  
+Just because we can't control it.
+
+[03:08:00] Art Bell:  
 Me too. Yeah, me too. I agree. First-time caller line, you're on the air. Hi. Hello. Going, going, gone. Wildcard line, you're on the air. Good morning.
 
 [03:08:11] Caller 22 (Glenn):  

@@ -3017,7 +3017,7 @@ You know, they're actually doing some research on that because of some of the re
 Oh, really?
 
 [03:45:35] Warren Faidley:  
-Once they got caught up into the circulation of the jet stream, in that
+Once they got caught up into the circulation of the jet stream, so in that
 
 [03:45:40] Art Bell:  
 You're talking to somebody who earlier today was supposed to be paid, and so usually when they pay me, they put my paycheck under a rock on the driveway. Well, needless to say, there was no paycheck there today.
@@ -3098,13 +3098,19 @@ Well, again, the reason is you have to remember tornadoes made up of generally i
 What would be the lowest speed of a tornado? We've frequently talked about the highest speed. What would the lowest speed be?
 
 [03:48:29] Warren Faidley:  
-Well, technically, when you talk about an F0, it's basically you know I guess you would really say it was zero or one mile per hour. And I do want to point out that it's not it not actually a tornado until there is some type of circulation on the ground, whether it's seen or not seen, whether it's just debris lifting up or you see the contact. Actually on the ground, which a lot of people don't know. They'll see a funnel up in the air and they'll say, "Oh, it's a tornado," but it doesn't actually become a tornado until it actually makes contact
+Well, technically, when you talk about an F0, it's basically you know I guess you would really say it was zero or one mile per hour. And I do want to point out that it's not it not actually a tornado until there is some type of circulation on the ground, whether it's seen or not seen, whether it's just debris lifting up or you see the contact. Actually on the ground, which a lot of people don't know. They'll see a funnel up in the air and they'll say, "Oh, it's a
+
+[03:48:51] Art Bell:  
+Yeah.
+
+[03:48:51] Warren Faidley:  
+Tornado," but it doesn't actually become a tornado until it actually makes contact
 
 [03:48:55] Art Bell:  
-Hits ground
+Until it hits ground.
 
 [03:48:56] Warren Faidley:  
-With the earth or water or whatever it's done.
+With the earth or water or whatever it's touching.
 
 [03:48:58] Art Bell:  
 Okay, we might have time for one quick one. Wildcard line, you're on the air with Warren Faidley. Hi.

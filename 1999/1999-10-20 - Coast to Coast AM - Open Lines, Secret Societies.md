@@ -612,10 +612,22 @@ Well, I listened to him, and he's close.
 Close?
 
 [00:44:19] Caller 3:  
-Yeah. But no, close but no cigar. No, no.
+Yeah, he's close.
+
+[00:44:20] Art Bell:  
+But no- close but no cigar?
+
+[00:44:21] Caller 3:  
+No.
+
+[00:44:22] Art Bell:  
+Like-
+
+[00:44:22] Caller 3:  
+No. Well-
 
 [00:44:24] Art Bell:  
-Well, well, what?
+Well, what?
 
 [00:44:27] Caller 3:  
 First of all, a 33rd degree Mason. You asked him about that.
@@ -2219,7 +2231,7 @@ I don't know. I didn't ask after that. I asked a simple point.
 So in other words, you accepted that as an answer? "Jesus was nothing but the greatest con artist on the face of the planet."
 
 [01:32:40] Caller 13:  
-I asked a very very simple. I want to know the whole truth, nothing but the truth. They said you're never going to.
+I asked a very very simple. I want to know the whole truth, nothing but the truth. They said you're never going to find out.
 
 [01:32:44] Art Bell:  
 So help you as part of your membership in the NSC
@@ -2585,7 +2597,19 @@ We are not. We encourage everybody to tend the church of their own religion. We 
 Well, you see, though, a loose definition of a cult might include you because you have rituals, you have specific beliefs, you are not a gigantic. To me, a cult is just like a small religion. It's not a big religion. When you're a small religion or organization, you're always accused of being a cult. If you get big enough, then you become mainstream, and you're okay.
 
 [01:45:55] Caller 18:  
-Well, the reason I don't feel that I'm a cult is because we do not worship. We do have heroines of our order, like Ruth and Jephthah's daughter Esther, Queen Esther, Martha, who, and we have one that I think they could have done a little bit better job on, who represents the mother. We represent mothers, sisters, widows, wives of master masons
+Well, the reason I don't feel that I'm a cult is because we do not worship. We do have heroines of our order, like Ruth and Jephthah's daughter, Esther, Queen Esther.
+
+[01:46:11] Art Bell:  
+Queen Esther.
+
+[01:46:12] Caller 18:  
+Martha.
+
+[01:46:13] Art Bell:  
+Mm.
+
+[01:46:14] Caller 18:  
+Who- and we have one that I think they could have done a little bit better job on, who represents the mother. We represent mothers, sisters, widows, wives of master masons
 
 [01:46:28] Art Bell:  
 Of master masons,

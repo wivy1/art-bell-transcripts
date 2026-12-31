@@ -655,9 +655,15 @@ Yes, it is.
 Okay, so just like when you start your car on a cold, cold morning and you get steam out of that of your exhaust pipe, is that is the fossil fuel combustion? Is not also the same steam coming from a jet engine?
 
 [00:56:34] Mike Castle:  
-Not necessarily the steam, as much as it is the water vapor, which eventually does leave the exhaust. And with the B-52 era, they actually injected water into the fuel to get actually more combustion energy from it, more horsepower.
+Not necessarily the steam, as much as it is the water vapor, which eventually does leave the exhaust. And with the B-52 era, they actually injected water into the fuel to get actually more combustion energy from it.
 
-[00:56:57] Art Bell:  
+[00:56:56] Art Bell:  
+More horsepower.
+
+[00:56:57] Mike Castle:  
+More horsepower.
+
+[00:56:59] Art Bell:  
 Yeah, I think I knew that, and there have been experiments, I think, even with carburetors on cars, in which there was some sort of water injection.
 
 [00:57:06] Mike Castle:  

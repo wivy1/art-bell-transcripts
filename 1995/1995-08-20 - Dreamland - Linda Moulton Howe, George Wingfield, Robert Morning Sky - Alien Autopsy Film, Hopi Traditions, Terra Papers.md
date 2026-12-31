@@ -771,7 +771,13 @@ Mm. Brinkley reported it on Sunday as fact.
 Well, I, like I said, Rush had pretty much same reaction you did, and he got the, you know, the source or went to the source, he said, and it was written. It was not true. It didn't actually happen.
 
 [01:35:31] Art Bell:  
-Well, you know, if that's true, then thank goodness, because can our society have degenerated to that point? Thankfully and hopefully, you're right, and it is not. But I can't say that I'm convinced by your call, only because ABC and Brinkley reported it on Sunday. Had it been exposed as some sort of untrue story, you would think certainly by Sunday, ABC would have had that word.
+Well, you know, if that's true, then thank goodness.
+
+[01:35:35] Caller 7:  
+Really.
+
+[01:35:35] Art Bell:  
+Because can our society have degenerated to that point? Thankfully and hopefully, you're right, and it is not. But I can't say that I'm convinced by your call, only because ABC and Brinkley reported it on Sunday. Had it been exposed as some sort of untrue story, you would think certainly by Sunday, ABC would have had that word.
 
 [01:35:57] Caller 7:  
 True. It makes you wonder about ABC, or makes me wonder about ABC.

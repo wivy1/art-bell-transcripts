@@ -344,13 +344,13 @@ Well, I actually went from being extremely interested in the paranormal to havin
 Okay, all right. So in other words, it was a hobby to begin with.
 
 [00:55:16] Tobias McGriff:  
-Yeah.
+Mm-hmm. Yeah, I-
 
 [00:55:18] Art Bell:  
 And then you began to starve to death.
 
-[00:55:20] Tobias McGriff:  
-Exactly. I it was. I mean, I took a job as an over the road truck driver just so I could get into these different cities where I could actually research this stuff. This was when I was much younger. Yeah, absolutely. Yeah, I mean, driving through the desert at night, you know, looking out the window, or you know, driving through you know New Orleans and making a stop. You know, instead of sleeping, a lot of times I'd spend my time going to these locations, and I wasn't misusing the company's resources. I was doing it on my own dime. But I mean, the desire has always been there, and you know, I did this for you know over a decade, 15 years before I ever started doing anything that might, in any shape, form, or fashion, compensate me for it. It's the thing I would do for free, and so I went into engineering because I was good at it. Had a knack for it. It was during the technology boom in Atlanta, and so they were hiring mostly just anybody. And so I got on the ground floor of ADSL technology, fast access internet, and I helped implement that. But every time I was the guy who was using up my vacation time in January because as soon as it rolled around, I was planning these trips and going to these places. And Savannah just always kept calling to me. I mean, every time I went there, there was something. You know, something would happen.
+[00:55:21] Tobias McGriff:  
+Well, exactly. It was. I mean, I took a job as an over the road truck driver just so I could get into these different cities where I could actually research this stuff. This was when I was much younger. Yeah, absolutely. Yeah, I mean, driving through the desert at night, you know, looking out the window, or you know, driving through you know New Orleans and making a stop. You know, instead of sleeping, a lot of times I'd spend my time going to these locations, and I wasn't misusing the company's resources. I was doing it on my own dime. But I mean, the desire has always been there, and you know, I did this for you know over a decade, 15 years before I ever started doing anything that might, in any shape, form, or fashion, compensate me for it. It's the thing I would do for free, and so I went into engineering because I was good at it. Had a knack for it. It was during the technology boom in Atlanta, and so they were hiring mostly just anybody. And so I got on the ground floor of ADSL technology, fast access internet, and I helped implement that. But every time I was the guy who was using up my vacation time in January because as soon as it rolled around, I was planning these trips and going to these places. And Savannah just always kept calling to me. I mean, every time I went there, there was something. You know, something would happen.
 
 [00:56:43] Art Bell:  
 All right. You are in Savannah, of course, as you just mentioned, and it advertises itself as America's most haunted city. How does where did the title come from? Why?
@@ -942,10 +942,16 @@ I just remember the timing of it all when you know Congressman Steven Schiff was
 Wow. I'm not surprised. I'm honestly not surprised. And I remember how hard he was pushing, and I remember the night of the announcement that oh, all these files have been destroyed. Were destroyed. We didn't know that. We just found out they're all destroyed. And my goodness, you're telling me that you've got an eyewitness? A general was it?
 
 [02:20:34] James Fox:  
-Oh, they had so many eyewitnesses. I mean,
+Oh, they had so many eyewitnesses. I mean, they-
 
 [02:20:36] Art Bell:  
-No, no, no, no. You said you had a. You don't know. You said you had a general.
+No, no, no, no.
+
+[02:20:37] James Fox:  
+They-
+
+[02:20:37] Art Bell:  
+You said you had a- You don't know. You said you had a general.
 
 [02:20:40] James Fox:  
 Oh yeah, yeah. General McPeak. General McPeak just said on the record, on camera, a couple of days ago, that all the files were there. And there were thousands of them. Thousands is what he said.
@@ -1583,7 +1589,19 @@ God created that, so you know that's what I look at. I mean, even if it would co
 How do you know that dinosaurs were created by God, sir?
 
 [03:05:34] Caller 12 (Kevin):  
-Well, I figured everything is. I mean, he created the earth, he created the universe, so I'm assuming why stop with just us?
+Well, I figured everything is. I mean, he created the earth.
+
+[03:05:37] Art Bell:  
+Right.
+
+[03:05:37] Caller 12 (Kevin):  
+He created the universe, so I'm assuming-
+
+[03:05:39] Art Bell:  
+Right.
+
+[03:05:39] Caller 12 (Kevin):  
+Why stop with just us?
 
 [03:05:40] Art Bell:  
 I'm with you. I'm with you all the way. Okay, and that, ladies and gentlemen, is a reason why it would be a big big problem. Let's go north of the border to Canada. And Chris, you're on the air.

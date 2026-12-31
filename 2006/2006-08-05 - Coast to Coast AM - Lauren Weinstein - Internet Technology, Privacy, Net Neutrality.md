@@ -256,7 +256,7 @@ Yes, I brought that up, sir. I brought it up with Seth, and his comments at the 
 [00:36:01] Caller 5:  
 Right. Well, then there was Buzz Aldrin. George played that piece one night, and Buzz is apparently interviewed by the BBC back in the early '90s.
 
-[00:36:14] Lauren Weinstein:  
+[00:36:14] Art Bell:  
 Yes.
 
 [00:36:14] Caller 5:  
@@ -942,13 +942,13 @@ Those things aren't really - most of the way most of those things are implemente
 Well, my worry was something would change, or it wouldn't remember it properly, and I'd never get back into my computer. Maybe that's a silly way.
 
 [02:06:14] Lauren Weinstein:  
-Or you suffer an injury on your finger.
+Oh, yeah. Or you suffer an injury on your finger.
 
 [02:06:18] Art Bell:  
-I hadn't even thought. Well,
+I hadn't even thought about that.
 
 [02:06:19] Lauren Weinstein:  
-There are ways. There are always ways to bypass those things. I mean, there are.
+Well, there are ways. There are always ways to bypass those things. I mean, there are always-
 
 [02:06:22] Art Bell:  
 I'm not good with super glue. I'd probably superglue my finger.
@@ -1290,10 +1290,10 @@ I think one of the problems is that if you're only going to use the low voltage 
 Right, I agree with that. So actually, they probably have to run either a fiber optic cable or a coaxial cable from one transformer to the next to be able to do that. But still,
 
 [02:28:45] Art Bell:  
-That's virtually building a whole new network. So, you know, as you pointed out, it's I don't know, it's catch-22 really. Wildcard line, you're on the air with Lauren Weinstein.
+That's virtually building a whole new network. So, you know, as you pointed out, it's I don't know, it's catch-22 really. Wildcard line, you're on the air with Lauren Weinstein. Hi.
 
-[02:28:58] Caller 11:  
-Hi. Hey, Art, I had a quick question for your guest, a couple of quick questions, and one quick comment. I think that you know when you were talking about the phone lines or the phone companies versus the internet companies earlier, I couldn't help but draw a parallel between their old technology and the old technology of the oil companies, you know. Right now, and their animosity against people with alternative energy. But I guess that's just you know, capitalistic socialism that we live in. But I did have a couple of quick questions for Lauren. The first one was, why are the internet rates for DSL, cable, whatnot, why are they not coming down? They're going up.
+[02:28:59] Caller 11:  
+Hey, Art, I had a quick question for your guest, a couple of quick questions, and one quick comment. I think that you know when you were talking about the phone lines or the phone companies versus the internet companies earlier, I couldn't help but draw a parallel between their old technology and the old technology of the oil companies, you know. Right now, and their animosity against people with alternative energy. But I guess that's just you know, capitalistic socialism that we live in. But I did have a couple of quick questions for Lauren. The first one was, why are the internet rates for DSL, cable, whatnot, why are they not coming down? They're going up.
 
 [02:29:46] Art Bell:  
 Good point.
@@ -1323,7 +1323,13 @@ Well, I think what would happen is that we'd see this kind of thing happening fi
 Well, if you think about it for a moment, Lauren, from the phone company's point of view, not that I'm necessarily wanting to take their side on this, but they are providing these wideband T1, T2, T3, and T4 connections that are carrying the information that is slowly but surely destroying them.
 
 [02:33:28] Lauren Weinstein:  
-Well, well, that's you know that's an unfortunate situation that their business model hasn't evolved. But essentially, people are paying for all of that bandwidth somewhere, and if you want to go toward a model where to move a packet to an internet site, every individual entity along that path is going to demand a cut. Then you can be absolutely sure that you are not going to have free services at some point in the future, unless they are supported through some kind of advertising model that's hard to visualize, given the way these pricing situations could go.
+Well, well, that's you know that's an unfortunate situation that their business model hasn't-
+
+[02:33:33] Art Bell:  
+For them, yes.
+
+[02:33:34] Lauren Weinstein:  
+That their business model hasn't evolved. But essentially, people are paying for all of that bandwidth somewhere, and if you want to go toward a model where to move a packet to an internet site, every individual entity along that path is going to demand a cut. Then you can be absolutely sure that you are not going to have free services at some point in the future, unless they are supported through some kind of advertising model that's hard to visualize, given the way these pricing situations could go.
 
 [02:34:07] Art Bell:  
 I agree, but if you look at it from the phone company's point of view, they are providing the wideband connections that are destroying them, and it must be a weird feeling in the boardrooms when they sit around and talk about this. West of the Rockies, you're on the air with Lauren Weinstein. Hi.

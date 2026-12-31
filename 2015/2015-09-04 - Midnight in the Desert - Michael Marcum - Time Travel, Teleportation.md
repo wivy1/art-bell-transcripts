@@ -2154,10 +2154,16 @@ I didn't get to hear the whole show yet. I'll go back and listen to it when I'm 
 Good question.
 
 [02:08:57] Caller 8:  
-Where did that get you know?
+Or did that get, you know, gotten rid of?
 
 [02:08:58] Michael Marcum:  
-Well, actually, at the time the house I had at the time was in St. Joseph, Missouri. That yeah, that was all long gone too. That basically other people were living there now. So,
+Well, actually, at the time the house I had at the time was in St. Joseph, Missouri. That yeah, that was all long gone too. That basically other people were living there now.
+
+[02:09:08] Art Bell:  
+Wow.
+
+[02:09:08] Michael Marcum:  
+So-
 
 [02:09:10] Caller 8:  
 So your family or anybody like keep any of your stuff? I mean, do you have any personal belongings or anything? Because I feel like that would be like a big loss.

@@ -551,10 +551,16 @@ It's interesting. That is funny. Anyway, he look. He was very highly placed then
 Well, I think the Vatican is aware, and I think the Vatican is very comfortable with it. The Pope has said that if we ever were to come into contact with people from other worlds, that we should treat them in the same way that we treat human beings.
 
 [00:37:04] Art Bell:  
-Okay, but if but you know, if that's true, and the Pope and the Catholic Church behind the scenes are comfortable with it, and we're not, then what does that mean? I mean, it means
+Okay, but if but you know, if that's true, and the Pope and the Catholic Church behind the scenes are comfortable with it, and we're not, then what does that mean? I mean, I-
 
 [00:37:18] Whitley Strieber:  
-We're going to be coming up from behind. But remember, inside the United States, despite the problems its government has had with this for 50 years, there are millions of people who are real comfortable with this and can deal with it very handily. I mean, I had trouble at first, but in the end, I dealt with it and learned from it and lived with it and I was very comfortable with it. And
+It means we're going to be coming up from behind. But-
+
+[00:37:21] Art Bell:  
+But-
+
+[00:37:21] Whitley Strieber:  
+Remember, inside the United States, despite the problems its government has had with this for 50 years, there are millions of people who are real comfortable with this and can deal with it very handily. I mean, I had trouble at first, but in the end, I dealt with it and learned from it and lived with it and I was very comfortable with it. And
 
 [00:37:42] Art Bell:  
 Well, if in the end, you know, if it's really true what you say that there's a gigantic spiritual aspect of this contact,
@@ -1425,6 +1431,12 @@ Yeah, it's about a month. Skeptical of the writer as well as those people that s
 
 [01:35:58] Art Bell:  
 Somebody named Alexander Witz.
+
+[01:36:00] Richard C. Hoagland:  
+Mm-hmm.
+
+[01:36:01] Art Bell:  
+Uh-huh.
 
 [01:36:01] Richard C. Hoagland:  
 Uppermost in a lot of people's minds for a very long time since the Apollo missions and the space station. You know, when they talk about factors of two, you got to have a baseline. You got to know what your original number is, and the original number is about equivalent to one X-ray. You get more radiation, Art. You know, if you're a let's say a Concorde pilot.
@@ -2666,22 +2678,28 @@ Oh yes.
 And as part of the package, Tim Crawford and the good folks there will throw in for free an autographed copy of the 2001 edition, thousand pages of the Monuments of Mars with brand new photographs, new text, new everything.
 
 [02:44:28] Art Bell:  
-Okay, that's
+Okay, that's a-
 
 [02:44:28] Richard C. Hoagland:  
-Including a connection of this investigation with Arthur and Kubrick's movie.
+Including a connection of this investigation
+
+[02:44:31] Art Bell:  
+All right.
+
+[02:44:31] Richard C. Hoagland:  
+With Arthur and Kubrick's movie.
 
 [02:44:33] Art Bell:  
-Sold. That's a really good offer.
+All right. Sold. That's a really good offer. What-
 
 [02:44:35] Richard C. Hoagland:  
 I think so.
 
 [02:44:36] Art Bell:  
-What's the number if you want to get in on this?
+What's the-
 
-[02:44:38] Richard C. Hoagland:  
-Because my writing hand, you know, when I do these, as you know, Art, it gets very very tired.
+[02:44:36] Richard C. Hoagland:  
+And the number if you want to get in on this, because my writing hand, you know, when I do these, as you know, Art, it gets very very tired.
 
 [02:44:44] Art Bell:  
 So the number is
@@ -2768,10 +2786,16 @@ Yep.
 There is water all over the damn planet, mostly around the south pole where it's frozen and it's cold. But as we predicted in not only the tidal paper we produced, but also in the fifth edition, I was actually going through my prologue to the fifth edition of Monuments, and I found out that I actually predicted in Monuments that Odyssey would find water on Mars in these two locations.
 
 [02:47:44] Art Bell:  
-And so they have. So you believe that
+And so they have. So you believe then-
 
 [02:47:46] Richard C. Hoagland:  
-Three degrees apart, verifying the tidal model.
+A hundred and eighty degrees apart,
+
+[02:47:47] Art Bell:  
+That's right.
+
+[02:47:47] Richard C. Hoagland:  
+Verifying the tidal model.
 
 [02:47:48] Art Bell:  
 That's right. So you feel that they would choose?
@@ -2969,10 +2993,16 @@ Oh, that's a shame.
 I am fascinated, no doubt, with time.
 
 [03:09:00] Richard C. Hoagland:  
-Well, there is this experiment, and I don't know whether I've discussed it, which DePalma did many, many, many years ago. Which was he took a simple spinning disc, which was nothing but an old thirty-three, forty-five, seventy-eight record changer, all right, and he had it rotating at I think thirty-three and a third
+Well, there is this experiment, and I don't know whether I've discussed it, which DePalma did many, many, many years ago. Which was he took a simple spinning disc, which was nothing but an old thirty-three, forty-five, seventy-eight record changer, all right?
 
-[03:09:21] Art Bell:  
-RPM.
+[03:09:17] Art Bell:  
+Mm-hmm.
+
+[03:09:18] Richard C. Hoagland:  
+And he had it rotating at I think thirty-three and a third RPM.
+
+[03:09:22] Art Bell:  
+Hmm.
 
 [03:09:22] Richard C. Hoagland:  
 Little thin aluminum disc. I mean, you remember how flimsy those turntables were?

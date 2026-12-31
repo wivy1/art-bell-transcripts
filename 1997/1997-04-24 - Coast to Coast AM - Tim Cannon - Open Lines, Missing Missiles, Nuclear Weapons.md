@@ -2581,14 +2581,14 @@ Oh, yeah.
 [01:41:50] Art Bell:  
 And a dog having nowhere else to hide on the ice would certainly duck under a car. That's what dogs do.
 
-[01:41:56] Caller 31 (Gary):  
-But you know,
+[01:41:54] Caller 31 (Gary):  
+Yeah. But, you know, I get thinking-
 
 [01:41:56] Art Bell:  
-I get all of it made sense, but now you're telling me that. Yeah,
+So all of it made sense, but now you're telling me that-
 
 [01:41:59] Caller 31 (Gary):  
-I find it you know unless you know the U.P., but I can't see where there'd be ice on the lakes up there during duck season either because you know the Upper Peninsula gets a lot colder than the lower does.
+Yeah, I find it you know unless you know the U.P., but I can't see where there'd be ice on the lakes up there during duck season either because you know the Upper Peninsula gets a lot colder than the lower does.
 
 [01:42:10] Art Bell:  
 Well, you're from Michigan, you ought to know.

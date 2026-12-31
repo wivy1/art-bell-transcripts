@@ -1369,7 +1369,7 @@ You saying here that it's possible to learn to be a private investigator as you 
 That's really very easy to do. Yes, that's basically just making $400 a day, which is one little case a day, and you have to do be two things: a, you've got to understand the philosophy of investigation, but even more so, you've got to understand business and marketing. Doing the work is half the work. Being able to get clients is the other part, and most investigators never get any business or marketing or sales skills in school, so they starve to death.
 
 [01:12:31] Art Bell:  
-How do you get a good reputation as a PI? That's got to be mainly how you get your business. I would think the yellow pages probably don't yield a lot.
+How do you get a good reputation as a PI? That's got to be mainly how you get your business. I would think the yellow pages probably don't yield a lot. It's word of mouth.
 
 [01:12:41] Edmund Pankau:  
 Oh no, the bigger the ad in the yellow pages, the worse the investigator.
@@ -2582,19 +2582,43 @@ Well, but what if it's an offshore trust like you were talking about that maybe 
 Well, again, they would have at some time traveled to that country. They may have made phone calls to that country. So if you find a phone bill with a phone call to the 809 area code, this is a clue. But you've got to figure out what country it is, and the only way to do that is to find either an old in their papers, an old airline ticket, an old passport, an old phone bill. I had one case, and this is really funny. A woman came to me and said, "My husband hid $1 million offshore. I want to make him toast. I want to find this. I know he did it. I just don't know where it is." And I said, "When he goes out of town, you go through the house, go from the attic to the basement with a fine tooth comb and look for everything." And sure enough, she calls me three days later and she said, "I got it. I got it." I said, "All right, what do you got?" And there's a picture of him standing in front of a bank in the Netherlands Antilles with his hands up in the air like making a touchdown, grinning. You know that term? A picture is worth a thousand words.
 
 [02:08:55] Art Bell:  
-I do. All right, now once located, boy, that guy was an idiot.
+Yeah, I do. All right, now once located, boy, that guy was an idiot. But-
 
 [02:09:01] Edmund Pankau:  
-But there's more horses' asses out there than horses.
+There's more horses' asses out there than horses.
 
 [02:09:06] Art Bell:  
 But once you've got the guy, all right. So his money's there. Then how does she get her hands on it?
 
 [02:09:12] Edmund Pankau:  
-Well, when the picture, this picture was showed to the judge and jury, and he's already perjured himself on the witness stand saying he doesn't have it. The judge gives him the opportunity to give it back or go to jail. You remember? You may remember our most learned attorney, F. Lee Bailey, salted away a bunch of money for a client, and he told the judge to park it. Yeah. The judge showed him why they call jail the pokey.
+Well, when the picture, this picture was showed to the judge and jury, and he's already perjured himself on the witness stand saying he doesn't have it.
+
+[02:09:21] Art Bell:  
+Yeah.
+
+[02:09:22] Edmund Pankau:  
+The judge gives him the opportunity to give it back or go to jail.
+
+[02:09:26] Art Bell:  
+Oh.
+
+[02:09:27] Edmund Pankau:  
+You remember? You may remember our most learned attorney, F. Lee Bailey,
+
+[02:09:31] Art Bell:  
+Sure.
+
+[02:09:31] Edmund Pankau:  
+salted away a bunch of money for a client, and he told the judge to park it.
+
+[02:09:35] Art Bell:  
+Yeah.
+
+[02:09:36] Edmund Pankau:  
+And the judge showed him why they call jail the pokey.
 
 [02:09:39] Art Bell:  
-That's right. He spent quite a bit of time in there actually over that.
+That's right. He spent quite a bit of time in there actually over that, didn't he?
 
 [02:09:43] Edmund Pankau:  
 More than 30 days in the Tallahassee County Jail, and that is not a nice place. It's not club fed.

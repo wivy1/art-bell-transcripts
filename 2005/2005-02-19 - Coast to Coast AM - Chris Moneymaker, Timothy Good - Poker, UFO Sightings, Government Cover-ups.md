@@ -103,7 +103,13 @@ Well, fortunately or unfortunately, there wasn't any tape of me doing that. It w
 I see.
 
 [00:10:06] Chris Moneymaker:  
-And it was actually brought to my attention by a fellow player that was already busted out of the tournament. So he was nice enough to let me know, and then so I started using that to my advantage later on in the tournament and started flaring my nostrils on purpose.
+And it was actually brought to my attention by a fellow player that was already busted out of the tournament. So he was nice enough to let me know, and then so I started using that to my advantage later on in the tournament and started-
+
+[00:10:15] Art Bell:  
+Oh!
+
+[00:10:16] Chris Moneymaker:  
+Flaring my nostrils on purpose.
 
 [00:10:17] Art Bell:  
 Oh, oh, really? So in other words, when you wanted to send a false, that's pretty cool. And do these tells get sort of rumored around everywhere?
@@ -699,17 +705,17 @@ Did it?
 [00:56:07] Timothy Good:  
 And a lot of stuff has been released. Nick Pope tells me that most of it's innocuous, but it has actually generated a tremendous amount of interest in the press, more than any other aspect of the Freedom of Information Act. And just last month, there were huge articles, you know, in the Times, the Telegraph, the Financial Times, the Independent. Those are, you know, main newspapers, and some of the smaller papers, local papers. But tremendous interest, and there was a huge article by Nick on the release of these things. And interestingly, those who are determined still to debunk everything, such as the Times, they had an editorial. First of all, there was an article in the Times which ignored all the really good reports by you know RAF people, the good reports, impressive reports by pilots and other military officers, which really quite startling cases. It ignored those and concentrated on the lights in the sky, and the balloons and the kites, and said how Britain's X-Files said that UFOs were just a waste of time. That was the headline, and the editorial actually said, "Pie in the sky, flying saucers are close encounters with the human imagination."
 
-[00:57:28] Timothy Good:  
-Well -
+[00:57:28] Art Bell:  
+Ha!
 
 [00:57:29] Timothy Good:  
-I really, you know, that really got me going, and I fired off an email to the Times editorial, but it was never published, of course.
+Well, I really, you know, that really got me going, and I fired off an email to the Times editorial, but it was never published, of course.
 
 [00:57:36] Art Bell:  
-Really?
+Oh, really?
 
 [00:57:37] Timothy Good:  
-There's a lot of interest, and in as I say, in the UFO aspect of the Freedom of Information Act, more than anything else.
+Mm-hmm. There's a lot of interest, and in as I say, in the UFO aspect of the Freedom of Information Act, more than anything else.
 
 [00:57:47] Art Bell:  
 Do you think that the United States government and your government are hand in hand on the whole UFO thing?
@@ -1257,7 +1263,7 @@ About the 1967 missile incidents, particularly at Malmstrom Air Force Base. It's
 All right, give us an idea of-
 
 [01:45:07] Timothy Good:  
-Reproduced.
+All reproduced.
 
 [01:45:07] Art Bell:  
 Yes, it's the story of-
@@ -1595,13 +1601,19 @@ I don't know. Probably the latter.
 Fair answer. Wildcard line. You're on the air with Timothy Good. Good morning.
 
 [02:22:39] Caller 2 (Robin):  
-Good morning to you both, and it's always an honor, Art. This is Robin in Boulder, Colorado, and I'll be brief. I wonder if the gentleman would know of a way for a human to initiate contact, should one desire it, and would he care to comment on, I hope I've got the name right, Billy Meier?
+Good morning to you both, and it's always an honor, Art. This is Robin in Boulder, Colorado.
+
+[02:22:45] Art Bell:  
+Mm-hmm.
+
+[02:22:45] Caller 2 (Robin):  
+And I'll be brief. I wonder if the gentleman would know of a way for a human to initiate contact, should one desire it, and would he care to comment on, I hope I've got the name right, Billy Meier?
 
 [02:23:00] Art Bell:  
 Okay, very good. Actually, both good questions. One -
 
 [02:23:04] Timothy Good:  
-I didn't get the lady's first name.
+Okay. I didn't get the lady's first name.
 
 [02:23:06] Art Bell:  
 I'm sorry, she's gone. But at any rate, two good questions.
@@ -1613,7 +1625,7 @@ Anyway, she's from Colorado.
 Yes.
 
 [02:23:13] Timothy Good:  
-The way to initiate contact, my goodness me, some people don't need to initiate contact apparently, especially if they're abducted out of their bedrooms in the middle of the night.
+Yes. The way to initiate contact, my goodness me, some people don't need to initiate contact apparently, especially if they're abducted out of their bedrooms in the middle of the night.
 
 [02:23:23] Art Bell:  
 Would you say she should be careful what she wishes for?
@@ -1829,19 +1841,25 @@ That's quite all right, Timothy. Wildcard line, you're on the air with Timothy G
 Yes, sir. I was wondering, what is the significance of the triangle versus the disc? Are the aliens doing the disc, and maybe man did the triangle because it was better to maneuver electrically? Now -
 
 [02:41:58] Art Bell:  
-Well, I'd like the answer to that one myself, Timothy.
+Boy, I'd like the answer to that one myself, Timothy.
 
 [02:42:01] Timothy Good:  
 I didn't actually hear the- the triangles and the what?
 
 [02:42:03] Art Bell:  
-Well, he was asking about the significance of the triangle versus the disc. In other words, he was suggesting the disc.
+Well, he was asking-
+
+[02:42:05] Caller 5:  
+Disc.
+
+[02:42:05] Art Bell:  
+About the significance of the triangle versus the disc. In other words, he was suggesting the disc-
 
 [02:42:10] Timothy Good:  
-His voice was incredibly distorted.
+Sorry, the voice is incredibly- his voice was incredibly distorted.
 
 [02:42:12] Art Bell:  
-I understand that the disc might be alien. He felt while the triangle might be more earthly in origin.
+I understand. That the disc might be alien, he felt, while the triangle might be more earthly in origin.
 
 [02:42:18] Timothy Good:  
 No, no, no, no, no, no. Triangles have been seen for a very, very long time. It's just no way they can all be terrestrial. So you know they have many different types of craft. Many, many different shapes have been observed, and triangle is just one of them.

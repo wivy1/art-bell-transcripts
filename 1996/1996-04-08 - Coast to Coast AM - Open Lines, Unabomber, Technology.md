@@ -184,13 +184,7 @@ Lewis and Clark had just missed the last small eruptive phase.
 Well, I think it's obvious with all of the volcanoes around the world now beginning to come to life. It wouldn't surprise me if Mount Hood began to rumble.
 
 [00:35:50] Caller 3 (Pete):  
-It'd be a real mess,
-
-[00:35:51] Art Bell:  
-Right?
-
-[00:35:52] Caller 3 (Pete):  
-Oh, we got a multi-million-dollar skiing and resort industry up there, and it's downhill to Portland from there, you know.
+It'd be a real mess, all right. Oh, we got a multi-million-dollar skiing and resort industry up there, and it's downhill to Portland from there, you know.
 
 [00:35:59] Art Bell:  
 Well, it's rather obvious to me that magma be flowing.
@@ -816,10 +810,10 @@ Driver's license.
 Yes.
 
 [01:16:03] Caller 11 (Murph):  
-Right. We all know who he is. His first name is.
+Right. We all know who he is. His first name is Ste-
 
 [01:16:05] Art Bell:  
-Well, no, not.
+Well, no, no.
 
 [01:16:06] Caller 11 (Murph):  
 I won't mention his name. His first name is Steve.
@@ -1028,19 +1022,37 @@ Okay.
 Maximum.
 
 [01:23:08] Caller 13 (Mike):  
-But Arthur, you had a guest on the air who said that it can also be Yeah.
+But Arthur, you had a guest on the air who said that it can also be fa-
+
+[01:23:13] Art Bell:  
+Frozen.
+
+[01:23:15] Caller 13 (Mike):  
+Yeah.
 
 [01:23:15] Art Bell:  
-Yeah. Why is it? But that implies a conspiracy that spans, you know, a lot of years.
+Yeah. Mm-hmm.
+
+[01:23:17] Caller 13 (Mike):  
+Why is it-
+
+[01:23:17] Art Bell:  
+But that implies a conspiracy that spans, you know, a lot of years.
 
 [01:23:24] Caller 13 (Mike):  
-Well, if they want to test the chemical, if they want to test the film and the age of it, why didn't they test the labels that were on the can or the ink that was on the labels? That's a lot easier to test the age of.
+Well, if they want to test the chemical, if they want to test the film and the age of it, why didn't they test the labels that were on the can or the ink that was on the labels?
+
+[01:23:33] Art Bell:  
+Uh-huh.
+
+[01:23:33] Caller 13 (Mike):  
+That's a lot easier to test the age of.
 
 [01:23:35] Art Bell:  
-Well, there's going to be more testing ahead.
+Well, there's going to be more testing ahead. I mean, look.
 
-[01:23:38] Caller 13 (Mike):  
-I mean, look. I could tell you that it wasn't an alien. They did an autopsy on.
+[01:23:40] Caller 13 (Mike):  
+I could tell you that it wasn't an alien they did an autopsy on.
 
 [01:23:43] Art Bell:  
 How can you tell me that?
@@ -1241,7 +1253,7 @@ You said earlier in I think the first half hour of the show that you were wonder
 Yep.
 
 [01:29:51] Caller 14:  
-You know, it's a lot different than Bosnia, and I think the polls for Bosnia were you know two to one against her, so we're ballpark.
+You know, it's a lot different than Bosnia, and I think the polls for Bosnia were, you know, two to one against or so, or ballpark, you know.
 
 [01:30:00] Art Bell:  
 Well, so far so good in Bosnia, but you see, if Korea develops into a quote situation end quote, then it's going to be an immediate massive war. They've got well over 1 million soldiers ready to come across the DMZ, and sending hundreds of very heavily armed soldiers into the DMZ actually is an act of war.
@@ -1335,6 +1347,12 @@ Okay. And the second thing, I don't know if you remember, but there was a 15-yea
 
 [01:35:16] Art Bell:  
 Well, thank you.
+
+[01:35:17] Caller 16 (Tom):  
+Uh-huh.
+
+[01:35:17] Art Bell:  
+That's good.
 
 [01:35:17] Caller 16 (Tom):  
 And I'd like to say how great of a show you have. Keep up the good work.
@@ -2158,7 +2176,13 @@ Right.
 So, like I suggest, we got it too good over here. That's why people don't mind going to prison.
 
 [02:06:45] Art Bell:  
-Well, I think it's you don't know what you got when you got it if you've never had an example of what it's really like to be without.
+Well, I think it's you don't know what you got when you got it. If you've never-
+
+[02:06:48] Caller 26:  
+Right.
+
+[02:06:49] Art Bell:  
+If you've never had an example of what it's really like to be without.
 
 [02:06:54] Caller 26:  
 And I don't think a guy should get like $30,000 a game for sitting when he doesn't stand up for the national anthem. And nobody, I think, should make more than the president makes.

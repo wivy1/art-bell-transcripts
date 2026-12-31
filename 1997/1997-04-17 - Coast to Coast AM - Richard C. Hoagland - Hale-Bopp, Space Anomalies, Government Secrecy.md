@@ -2666,13 +2666,7 @@ I can barely hear you, Boris.
 He's from Russia.
 
 [03:05:57] Caller 3 (Boris):  
-Right, I am from Russia, and I'm freelance
-
-[03:05:58] Art Bell:  
-A freelance photographer.
-
-[03:06:00] Caller 3 (Boris):  
-And I've been here for seven years and I was trying to actually somehow advertise the video I shot a long time ago in Moscow between 1989 and 1990.
+Right, I am from Russia, and I'm freelance photographer. And I've been here for seven years and I was trying to actually somehow advertise the video I shot a long time ago in Moscow between 1989 and 1990.
 
 [03:06:13] Art Bell:  
 What is the video of?

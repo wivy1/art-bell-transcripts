@@ -3008,7 +3008,13 @@ Yes, sir.
 Do you, when you hear these voices, how does that make you feel?
 
 [02:39:16] Caller 13 (Susie):  
-About the little boy, I've been thinking. I, it just gave me the chills, and it also made me feel sad for this little boy because I feel that his father or motherhood parents didn't want to let him go. Now, if you yourself could find out who this little boy was, or this owner of the mortuary, go investigate who died there in the mortuary, a young boy. Maybe his family has a videotape of his voice, and you can compare it with the voice that's on your video on your digital tape.
+About the little boy, I've been thinking. I, it just gave me the chills, and it also made me feel sad for this little boy because I feel that his father or mother, his parents, didn't want to let him go. Now, if you yourself could find out who this little boy was,
+
+[02:39:34] Brendan Cook:  
+Mm-hmm.
+
+[02:39:35] Caller 13 (Susie):  
+Or this owner of the mortuary, go investigate who died there in the mortuary, a young boy. Maybe his family has a videotape of his voice, and you can compare it with the voice that's on your video on your digital tape.
 
 [02:39:49] Brendan Cook:  
 Yeah, and we're and like we said before, we did ask the funeral director if he can remember burying any young children. He said he's going to look back on records and check on it.

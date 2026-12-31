@@ -2236,10 +2236,22 @@ Yeah.
 I don't think he was as credible as some, and as credible as some others. I have had a wide, very wide range of guests on this program, and so that would be my answer. Not as credible as some, and as credible as others.
 
 [02:54:48] Caller 28 (Mike):  
-Yeah, I just I thought he was. I thought some of the stuff he said was pretty far fetched. And to be completely honest, I'm not trying to be one of those debunkers from what he the way he put it. It's just to me, some of the stuff that he was trying to describe, at least like the whole telepathic stuff. Like, I mean, and this is my.
+Yeah, I just I thought he was. I thought some of the stuff he said was pretty far fetched. And to be completely honest, I'm not trying to be one of those debunkers from what he the way he put it. It's just to me, some of the stuff that he was trying to describe, at least like the whole telepathic stuff. Like, I mean, and this is my only-
 
 [02:55:09] Art Bell:  
-I'm with you all the way. Look, I'm with you all the way. Timothy Good has a very long and distinguished reputation in ufology, and so I guess I would say I was surprised at the way he laid some of this out tonight. It was pretty tough. Really tough.
+Oh, I'm with you all the way. Look, I'm-
+
+[02:55:10] Caller 28 (Mike):  
+My only-
+
+[02:55:10] Art Bell:  
+With you all the way. I-
+
+[02:55:11] Caller 28 (Mike):  
+My only-
+
+[02:55:12] Art Bell:  
+Timothy Good has a very long and distinguished reputation in ufology, and so I guess I would say I was surprised at the way he laid some of this out tonight. It was pretty tough. Really tough.
 
 [02:55:31] Caller 28 (Mike):  
 I agree. What was really weird about it was, this is the way I always look at it. If you're really looking hard enough for something, you're going to find it. And I think, you know, how he said that he sat down and he telepathically sent out a message to everybody passing through the hotel or whatever. I mean, how many hotels has he gone to and done that? And then, you know, I mean, to me, that's all I'm trying to say is, you know, if you're looking hard enough to find something, and if you're, and that's your career, your life, you're going to run into something that's to you seem versus whoever's doing that's going to seem abnormal or paranormal or out of this world. And I just, I'm not trying to say that he's uncredible. Like you said, he's. I looked him up online, and he seems, you know, like a respectable guy in his field and everything like that. And I'm not saying he isn't.

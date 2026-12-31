@@ -1213,7 +1213,13 @@ embrace this fact-
 Uh-huh.
 
 [01:30:02] Art Bell:  
-It requires you to deny a very great deal of written history. Now, it requires you to say you believe you you must say you believe it is false that it has been falsified. That there has been an intentional, incredible cosmic misleading of mankind since since since long before any of us can recall or any of our many ancestors. In other words, for so much time, mankind has been so misled, so lied to.
+It requires you to deny a very great deal of written history. Now, it requires you to say you believe you you must say you believe it is false.
+
+[01:30:19] Robert Morning Sky:  
+I believe it is inaccurate, yes.
+
+[01:30:19] Art Bell:  
+That it has been falsified. That there has been an intentional, incredible cosmic misleading of mankind since since since long before any of us can recall or any of our many ancestors. In other words, for so much time, mankind has been so misled, so lied to.
 
 [01:30:44] Robert Morning Sky:  
 That's absolutely correct. I do believe, as you know, the opening statement in the very first book that I put out that suggests we've been deceived, misled all along, and certainly for every book that one finds that supports one concept, you can find one that suggests that it is false. I understand that, and that's why all all I can suggest to excuse me to the gentleman and to your listeners is let us just simply put all of that out on the table and allow the public to read to pick and choose whatever is out there, and then allow them to decide. I suggest that that is what free will and destiny is about, and so I will be the first one in public to say accept nothing that I say, believe none of it. Simply read it, and then you entertain it, and then you make a decision. But the gentleman is correct. I may be wrong, but then again, we must say he might be wrong too.
@@ -1607,7 +1613,13 @@ Uh-oh. Well, I have so many questions, Robert. First of all, I want to say, I ha
 All right, that that is a good question. What do we do, given that all of this is true? What what what is the path that you advise?
 
 [02:00:34] Robert Morning Sky:  
-My immediate reaction is, you know, that it is such a a oh why this is a really good question. There is so much that is involved. So many different groups, organizations, societies, the myriad-it's a dummy corporation inside a dummy corporation, et cetera, et cetera. But basically, I think if we look at the overall view, and again, again, I'm really oversimplifying here. But the power that controls the planet, whether one deems it terrestrial or extraterrestrial, the power that controls this planet are in the hands of a very precious few. And the way in which they succeed is that we, the general public, are taught to accept and never question and never challenge. We are not taught, in fact, to use our minds-the very gift which, if everyone believes in a god, we are given a mind which we are then not permitted to use. The problem is we're taught to accept, and so my immediate reaction is accept nothing, challenge everything. I agree with Mr. Hancock. I I will. Yeah, I meant... As a matter of fact, I meant to come back to that. But I will go a step further, and as I used to say in all my workshops, accept nothing, challenge everything. Up is down, black is white, and everything you've ever been taught is a lie. One of the things that we had put in the Second Coming conspiracy papers is a linguistic study that shows, in fact, that the very earliest terms applied to male and female have been reversed. And so, without getting into it in depth, the those human beings who we today refer to as male, in the very ancient societies, that individual was a female. In other words, the sex roles, the names, the appellations have been reversed.
+My immediate reaction is, you know, that it is such a a oh why this is a really good question. There is so much that is involved. So many different groups, organizations, societies, the myriad-it's a dummy corporation inside a dummy corporation, et cetera, et cetera. But basically, I think if we look at the overall view, and again, again, I'm really oversimplifying here. But the power that controls the planet, whether one deems it terrestrial or extraterrestrial, the power that controls this planet are in the hands of a very precious few. And the way in which they succeed is that we, the general public, are taught to accept and never question and never challenge. We are not taught, in fact, to use our minds-the very gift which, if everyone believes in a god, we are given a mind which we are then not permitted to use. The problem is we're taught to accept, and so my immediate reaction is accept nothing, challenge everything. I agree with Mr. Hancock. I, I will-
+
+[02:01:43] Art Bell:  
+Yeah, I meant- As a matter of fact, I meant to come back to that.
+
+[02:01:45] Robert Morning Sky:  
+Yeah. But I will go a step further, and as I used to say in all my workshops, accept nothing, challenge everything. Up is down, black is white, and everything you've ever been taught is a lie. One of the things that we had put in the Second Coming conspiracy papers is a linguistic study that shows, in fact, that the very earliest terms applied to male and female have been reversed. And so, without getting into it in depth, the those human beings who we today refer to as male, in the very ancient societies, that individual was a female. In other words, the sex roles, the names, the appellations have been reversed.
 
 [02:02:29] Art Bell:  
 Yeah, I think I'm beginning to catch on. Everything is a lie. You almost embrace the faith of the lie that nothing is as we have been led to believe or taught.

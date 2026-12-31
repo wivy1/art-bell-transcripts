@@ -2006,7 +2006,7 @@ How sure are you of that? In other words, if we get genetic information that som
 Well, I don't think you can get that. I think the most you can get is that someone has a propensity towards this disease or that disease. Just as you might know if you were to do some sports testing in elementary school that one kid might be a better basketball player than another, right? You know, because he has a you know longer levers. You know, he has a you know he has stronger legs. He has a more rapid growth spurt. I mean, all you can tell with any of this is a propensity towards.
 
 [02:42:54] Art Bell:  
-How much? How much of a propensity? In other words, how sure could you be once the human genome is completely mapped that I would die by 30? What is that? Stroke? Whatever.
+How much? How much of a propensity? In other words, how sure could you be once the human genome is completely mapped that I would die by 30? Heart attack, stroke, whatever.
 
 [02:43:06] Ronald Klatz:  
 Oh, well, it depends on the disease. If it's a 100% fatal genetic disorder, right? Well, then I could be 100% sure that that was going to happen. But most diseases are not that way. Most, you are not your genetics. As a matter of fact, a genetic disease does not kill you by the time of 30. It generally will not kill you. All it can do is it can contribute towards your illness or towards your disability. For example, my dad had his first heart attack at age 42. I have type 4 hypertriglyceridemia. What that means is my liver is not very good at clearing cholesterol and triglycerides from my blood. When I was 25 and in medical school, I found out this bad news, and I found out that maybe having the standard American diet, a balanced diet of equal quantities of Coca-Cola and Twinkies, was not doing my heart a whole lot of good. My cholesterol was over 300, and my triglycerides was approaching 500.
@@ -2540,10 +2540,10 @@ They lacked that quintessential ingredient, and I think that developed, but they
 They were very close, very close, but not quite identical. But for all intents and purposes, they looked the same.
 
 [03:15:58] Art Bell:  
-They looked the same. Well, sure, they now seem.
+They looked the same. Well, sure, they looked the same.
 
-[03:16:01] Ronald Klatz:  
-Until we're able to uplink our memories, our thoughts, our feelings, which again is not beyond the realm of possibility. When that happens, yes, you're right. You're going to be able to you know keep people around as long as you want and have as many copies as you like. Yeah, we could have everybody could have. Who needs the radio? We could each have an Art Bell in our living room.
+[03:16:00] Ronald Klatz:  
+Now, until we're able to uplink our memories, our thoughts, our feelings, which again is not beyond the realm of possibility. When that happens, yes, you're right. You're going to be able to you know keep people around as long as you want and have as many copies as you like. Yeah, we could have everybody could have. Who needs the radio? We could each have an Art Bell in our living room.
 
 [03:16:24] Art Bell:  
 All right, that's enough. East of the Rockies, you're on the air with Dr. Klatz. Hello.
@@ -2663,9 +2663,15 @@ Yes, I think I would.
 First-time caller line, you're on the air with Dr. Klatz. Hello.
 
 [03:20:28] Caller 12 (Len):  
-Hi, Art. Hi, Dr. Klatz. This is Len in Independence, Missouri.
+Hi, Art. Hi, Dr. Klatz.
 
-[03:20:32] Ronald Klatz:  
+[03:20:30] Ronald Klatz:  
+Hello.
+
+[03:20:30] Caller 12 (Len):  
+This is Len in Independence, Missouri.
+
+[03:20:32] Art Bell:  
 Okay.
 
 [03:20:33] Caller 12 (Len):  

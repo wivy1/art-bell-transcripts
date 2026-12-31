@@ -239,13 +239,13 @@ Me too.
 You too?
 
 [00:18:37] Bryce Zabel:  
-Yeah. Well, I mean, let's face it. Nobody owns Alien Invasion and nobody owns UFOs. Although I have to admit, I know,
+Yeah. Well, I mean, let's face it. Nobody owns Alien Invasion and nobody owns UFOs. Although I have to admit, they-
 
 [00:18:45] Art Bell:  
-But we're talking Hive here, really.
+I know, but we're talking Hive here, really.
 
 [00:18:47] Bryce Zabel:  
-Yeah, exactly. I mean, I'm just willing to be a little more broad-minded about it because I got stung pretty badly at the beginning of the season. It seemed like every critic in the country wanted to imply that somehow X-Files had copyrighted UFOs and government conspiracy, and that somehow I was infringing their copyright by doing a show in the same area. And so, my feeling is, you know, just because they made Bonanza didn't mean that they couldn't make another Western, and just because Hill Street existed doesn't mean that you can't have NYPD Blue. So just because there's X-Files, certainly didn't mean there couldn't be Dark Skies, and there's probably room for invasion. I didn't happen to think it was as intellectually interesting as our show, and I didn't find it as interesting. But on the other hand, you know, it's a big, it's a big television dial. There's lots of room there.
+Yeah. Yeah, exactly. I mean, I'm just willing to be a little more broad-minded about it because I got stung pretty badly at the beginning of the season. It seemed like every critic in the country wanted to imply that somehow X-Files had copyrighted UFOs and government conspiracy, and that somehow I was infringing their copyright by doing a show in the same area. And so, my feeling is, you know, just because they made Bonanza didn't mean that they couldn't make another Western, and just because Hill Street existed doesn't mean that you can't have NYPD Blue. So just because there's X-Files, certainly didn't mean there couldn't be Dark Skies, and there's probably room for invasion. I didn't happen to think it was as intellectually interesting as our show, and I didn't find it as interesting. But on the other hand, you know, it's a big, it's a big television dial. There's lots of room there.
 
 [00:19:41] Art Bell:  
 Sure. Look, we're coming toward the bottom of the hour, but I would love to keep you on for about a half hour and let some of the fans call in. Do you think we could do that?
@@ -266,7 +266,10 @@ Mm-hmm.
 In other words, and this is certainly something that speaks to the, I guess, the cultural power of America. But people around the world will watch American programming, but basically Americans don't want to watch somebody else's program.
 
 [00:20:33] Art Bell:  
-You know, it's very interesting. You know, it is, I think, one of our largest, if not the largest, export our entertainment industry. All right, Bryce, hold on. We'll be back to you after the bottom of the hour. Okay, very good.
+You know, it's very interesting. You know, it is, I think, one of our largest, if not the largest, export our entertainment industry. All right, Bryce, hold on. We'll be back to you after the bottom of the hour, okay?
+
+[00:20:43] Bryce Zabel:  
+Very good.
 
 [00:20:44] Art Bell:  
 All right, my guest is Bryce Zabel, the producer of the freshly canceled Dark Skies. But folks, it may not be all over. So if you have a question for Bryce, come now. I'm Art Bell, and this is the American Independent Network.
@@ -338,10 +341,10 @@ Sure.
 One. One's just a personal thing. I mean, since I talked to you, I don't remember if you remember if you remember what I talked about. But I asked you about one of the main characters, J.T. Walsh, and you told me how long he was on, so I suspect he will not be one of the people that's... Anyway, second question: What about Sci-Fi Channel?
 
 [00:24:06] Bryce Zabel:  
-Well, Sci-Fi Channel is an excellent idea, and in fact, USA, which is the parent company of the Sci-Fi Channel, was very interested in Dark Skies from the beginning. And we had a meeting a couple of months ago with them about them purchasing Dark Skies as their first original TV series. And the only problem with that right now is, as I understand it, there's kind of a lawsuit going on as to whether they're in business with Paramount or Universal. It's very complicated. I don't quite understand it, but the checkbooks aren't out. And the other problem is the Sci-Fi Channel doesn't have a lot of money for their original programming, so a deal needs to be struck. But people are talking about it. In fact, you'll notice that the Sci-Fi Channel address is one of the ones we're putting out because I think a couple of thousand letters sitting on their desks may cause them to get their checkbooks out and write one. Well,
+Well, Sci-Fi Channel is an excellent idea, and in fact, USA, which is the parent company of the Sci-Fi Channel, was very interested in Dark Skies from the beginning. And we had a meeting a couple of months ago with them about them purchasing Dark Skies as their first original TV series. And the only problem with that right now is, as I understand it, there's kind of a lawsuit going on as to whether they're in business with Paramount or Universal. It's very complicated. I don't quite understand it, but the checkbooks aren't out. And the other problem is the Sci-Fi Channel doesn't have a lot of money for their original programming, so a deal needs to be struck. But people are talking about it. In fact, you'll notice that the Sci-Fi Channel address is one of the ones we're putting out because I think a couple of thousand letters sitting on their desks may cause them to get their checkbooks out and write one.
 
-[00:24:59] Caller 1 (Jeff):  
-I think the people that watch the channel are right up the you know right up the alley of the people that we're watching yours.
+[00:25:00] Caller 1 (Jeff):  
+Well, I think the people that watch the channel are right up the- you know, right up the alley of the people that were watching yours, so-
 
 [00:25:05] Bryce Zabel:  
 Sci-Fi Channel is a terrific place to be exposed, and in fact, I hope if no matter what happens, to sell the first season of Dark Skies to the Sci-Fi Channel so that people can actually watch it in chronology and enjoy it.
@@ -410,7 +413,7 @@ And that that was the plan, and would still be the plan if I had my druthers. No
 Right.
 
 [00:27:29] Bryce Zabel:  
-So there are people who would like to say, "Ah, the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from 1960 through 1967. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of 1968 all the way through the Nixon Watergate cattle mutilations, and then finally in the year that followed that we would in fact leap quickly to the present.
+So there are people who would like to say, "Ah, the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my druthers, however, though, the first season that we just finished goes from 1960 through 1967. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of 1968 all the way through the Nixon Watergate cattle mutilations, and then finally in the year that followed that we would in fact leap quickly to the present.
 
 [00:28:17] Caller 2 (Mark):  
 Oh, okay.
@@ -566,10 +569,10 @@ That's right.
 MIT and Caltech got together, and all kinds of people got together and wrote the network. But also, if you, I'm sure you're going to get back on someplace. But you know, Art had a fellow who supposedly flew into Fifty One. I think that would make a good show. And by the way, where did you get the name Dark Skies?
 
 [00:35:21] Bryce Zabel:  
-Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two-word titles, and Dark Skies just seemed to say what we were saying: that when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.
+Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two-word titles, and Dark Skies just seemed to say what we were saying: that when you looked up, they were there was reason to be fearful.
 
-[00:35:42] Caller 4 (Ed):  
-Well, we're all behind you, and you know I just started to listen to Dark Skies, and then it
+[00:35:40] Caller 4 (Ed):  
+Ah, the Dark Skies. Well, we're all behind you, and you know I just started to listen to Dark Skies, and then it
 
 [00:35:48] Art Bell:  
 Then off it went.
@@ -605,7 +608,13 @@ Yes.
 What about a motion picture based on the Dark Skies concept?
 
 [00:37:11] Bryce Zabel:  
-Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so potentially we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and tell the story. I'd rather avoid that and try to tell it in film.
+Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so-
+
+[00:37:17] Art Bell:  
+Yes.
+
+[00:37:18] Bryce Zabel:  
+Potentially we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and tell the story. I'd rather avoid that and try to tell it in film.
 
 [00:37:43] Art Bell:  
 Well,
@@ -638,7 +647,13 @@ Oh, they didn't see them. See, by the way, that I'll tell you in a second. That 
 Okay, well, I hope you get renewed somewhere else, and good luck.
 
 [00:38:50] Art Bell:  
-All right, thank you very much. And for everybody up there right now, go to my website `www.artbell.com`. Go to the latest news and items section. You will see, as of right now, something entitled "Stroke of Midnight," Bryce Zabel. And if you will click on that, you will get the whole story directly from Bryce. And Bryce, if you had to pick one area, and you recommend many in your letter, right? Where you would like to concentrate efforts, where would that be?
+All right, thank you very much. And for everybody up there right now, go to my website `www.artbell.com`. Go to the latest news and items section. You will see, as of right now, something entitled "Stroke of Midnight," Bryce Zabel. And if you will click on that, you will get the whole story directly from Bryce. And Bryce, if you had to pick one area, and you recommend many in your letter-
+
+[00:39:19] Bryce Zabel:  
+Right.
+
+[00:39:19] Art Bell:  
+Where you would like to concentrate efforts, where would that be?
 
 [00:39:23] Bryce Zabel:  
 Well, I think reasonably we could say that UPN is a very strong possibility because I think Sony could make them a very good offer. I think USA is a very strong possibility because of the Sci-Fi Channel. I would single those two out, but at the same time, I realize it is a it's a boatload of material in that letter, but it's because I wanted the fans to have all the details, and I wouldn't rule anybody out because let's face it, we aren't sitting in those network offices, and we don't know how bad their development has been, and so it's hard to predict whether they're optimistic or pessimistic. A lot of times, this time of year, networks are just quaking in their boots over the fact that the stuff that they spent millions of dollars producing looks so bad. So maybe we'll look pretty good in contrast anywhere like CBS or ABC.
@@ -653,7 +668,13 @@ Yep, that's so true, and that's also, I think, possibly one of the ways that we'
 Yes, it is.
 
 [00:40:47] Bryce Zabel:  
-One of the things that even HBO and Showtime are doing their own shows right now, and that's really, in fact, I mean, let's face it. If I had a creative place where you'd want to put Dark Skies, it would be on, say, Showtime, where they do Outer Limits or Poltergeist, because you could at least push the limits. The same for HBO. I mean, on cable, you can. Oh, there's a lot more. A lot of things you could do that you couldn't do on NBC. Although I have to say, there were certain episodes that we did, like the Warren Omission, where we talked about, you know, the whole Kennedy assassination, Roswell, Warren Commission testimony, and I found myself just shaking my head, saying, "I can't believe a national network is going to put this on the air," but they did. We even had Norman Schwarzkopf as a member of Majestic Twelve, and never heard a peep from anybody about it.
+One of the things that even HBO and Showtime are doing their own shows right now, and that's really, in fact, I mean, let's face it. If I had a creative place where you'd want to put Dark Skies, it would be on, say, Showtime, where they do Outer Limits or Poltergeist, because you could at least push the limits. The same for HBO. I mean, on cable, you can- a lot more.
+
+[00:41:08] Art Bell:  
+Oh, there'd be a lot of things you could do that you couldn't do on NBC.
+
+[00:41:12] Bryce Zabel:  
+Although I have to say, there were certain episodes that we did, like the Warren Omission, where we talked about, you know, the whole Kennedy assassination, Roswell, Warren Commission testimony, and I found myself just shaking my head, saying, "I can't believe a national network is going to put this on the air," but they did. We even had Norman Schwarzkopf as a member of Majestic Twelve, and never heard a peep from anybody about it.
 
 [00:41:36] Art Bell:  
 Interesting. Well, all right, Bryce. I want to thank you for coming on. I suspect that Dark Skies is far from done. So, though it may seem like a dark day, tomorrow's bound to be better. And you watch all the response.

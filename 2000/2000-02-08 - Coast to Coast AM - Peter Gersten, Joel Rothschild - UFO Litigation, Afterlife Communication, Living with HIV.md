@@ -2673,19 +2673,25 @@ And I listened to your show since I saw the article before Christmas in the pape
 Uh-huh.
 
 [03:06:45] Caller 23 (Don):  
-Sun, and I bought the radio, which the crank, and I bought that book about childhood Jesus. Now, ever I thought and talked to you about the experience you had in France of being jerked out of your body, sent through the air, 2,000 miles an hour.
+Sun, and I bought the radio, which the crank, and I bought that book about childhood Jesus. Now, ever I thought and talked to you about the experience you had in France of being jerked out of your body, sent through the air,
+
+[03:06:58] Art Bell:  
+Mm-hmm.
+
+[03:06:59] Caller 23 (Don):  
+2,000 miles an hour.
 
 [03:07:01] Art Bell:  
-No, I didn't say an any miles per hour
+No, I didn't say an- any miles per hour.
 
-[03:07:04] Caller 23 (Don):  
-that happened to me.
+[03:07:02] Caller 23 (Don):  
+Well, I'm telling you that it happened to me.
 
 [03:07:05] Art Bell:  
-We're talking.
+We're talking-
 
 [03:07:05] Caller 23 (Don):  
-I was flying through space at 2,000 miles an hour.
+And I was flying through space at 2,000 miles an hour.
 
 [03:07:07] Art Bell:  
 How do you know it was 2,000 miles an hour?

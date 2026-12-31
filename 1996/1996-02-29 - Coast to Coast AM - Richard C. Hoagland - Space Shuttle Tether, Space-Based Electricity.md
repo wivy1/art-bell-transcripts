@@ -5,7 +5,7 @@
 **Topics:** Space Shuttle Tether, Space-Based Electricity  
 
 [00:00:00] Art Bell:  
-Back now to Richard C. Hoagland with this, an NBC update from Los Angeles. According to Tina, I think it's Tina, who sent this along. She says the space shuttle came within 50 feet of the satellite, according to NBC, and saw it floating in space dust. Still not close enough to get it though. The satellite, she says, according to NBC, is expected to enter Earth's atmosphere within three weeks and burned up. Richard, there's the latest.
+Back now to Richard C. Hoagland with this, an NBC update from Los Angeles. According to Tina, I think it's Tina, who sent this along. She says the space shuttle came within 50 feet of the satellite, according to NBC, and saw it floating in space dust. Still not close enough to get it though. The satellite, she says, according to NBC, is expected to enter Earth's atmosphere within three weeks and burn up. Richard, there's the latest.
 
 [00:00:29] Richard C. Hoagland:  
 Run that line again. They came within 50 feet?
@@ -115,13 +115,13 @@ Yes.
 The essence of mathematics behind Maxwell's multidimensional reality is a vorticular flow of information and energy - a coil. And we could go on and on, but we won't tonight.
 
 [00:05:52] Art Bell:  
-We could. I was just-I'm trying to get this explanation of what hyperdimensional physics is basically.
+We could. I was just-I'm trying to get this explanation of what hyperdimensional physics is, and basically-
 
 [00:05:57] Richard C. Hoagland:  
-Well, the point is that it is a physics which is transcendent of three dimensions.
+Well, the point is that it is a physics which is transcendent of three dimensions. You know, up, down, left, right, back and forth.
 
 [00:06:04] Art Bell:  
-You know, up, down, left, right, back, and forth - and there are, are there not, certain points on Earth where these-I don't like to use the word a door, but where this energy may be tapped or manipulated-and
+And there are, are there not, certain points on Earth where these-I don't like to use the word a door, but where this energy may be tapped or manipulated-and
 
 [00:06:17] Richard C. Hoagland:  
 More efficiently.

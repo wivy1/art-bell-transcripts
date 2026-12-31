@@ -272,10 +272,10 @@ Really?
 Yep.
 
 [00:11:05] Caller 5 (Mark):  
-What was the highest that ever made it on the chart, Art?
+What was the highest that ever made it on the chart, Art? On your- on-
 
 [00:11:09] Art Bell:  
-And that's a good question. It made it. What depends on what chart you're talking about? Which chart? It made it to the bestseller in the New York Times.
+That's a good question. It made it- Well, it depends on what chart you're talking about. Which chart? It made it to the bestseller in the New York Times.
 
 [00:11:16] Caller 5 (Mark):  
 Oh, it did. Okay.
@@ -323,13 +323,19 @@ And both of them. I mean, American Beauty. Just that must be some good movie. I 
 Oh yeah, I mean, I could go see the Green Mile a couple times before you know, just keep seeing it again and again, you know. It's excellent.
 
 [00:12:17] Art Bell:  
-Well, I watched the movie and now I'm reading the book, so I'm doing.
+Well, I watched the movie and now I'm reading the book, so I'm doing it-
 
 [00:12:19] Caller 5 (Mark):  
-Oh, real backwards, yeah.
+Oh, really?
+
+[00:12:20] Art Bell:  
+Backwards, yeah.
+
+[00:12:20] Caller 5 (Mark):  
+Yeah.
 
 [00:12:21] Art Bell:  
-Yeah. All right. Well, thank you very much. East of the Rockies, you're on the air. Hello.
+Mm-hmm. All right. Well, thank you very much. East of the Rockies, you're on the air. Hello.
 
 [00:12:27] Caller 6 (Bill):  
 Yes. Hello.
@@ -934,7 +940,13 @@ Well, maybe we're making those, but I don't have any proof, so I don't know whet
 Right, but I think my husband has got more detail on his impression.
 
 [00:36:20] Art Bell:  
-All right, but yeah, you're and you were both out there, right?
+All right.
+
+[00:36:20] Caller 10 (Sally):  
+If you'd like to-
+
+[00:36:20] Art Bell:  
+But yeah, you were- and you were both out there, right?
 
 [00:36:22] Caller 10 (Sally):  
 Yes, we were both watering trees. He was out in the meadow. He had more of a line of sight on the horizon, whereas I was in the woods. We were separated by about 300 feet.
@@ -1012,12 +1024,24 @@ So it's something, and you know we're right in the flight pattern for their test
 Well, to you two then, welcome to the club of the encounters of the absolute unknown and weird.
 
 [00:42:29] Caller 11 (Bill):  
-And I'll tell you, folks, you better keep like my wife does, Peter's phone number right next to your phone, 206-722-3000. Boy, happen to you next? You're on.
+And I'll tell you, folks, you better keep like my wife does, Peter's phone number right next to your phone, 206-722-3000. It's gonna happen to you next.
+
+[00:42:39] Art Bell:  
+Boy, you're- You're all right.
+
+[00:42:41] Peter Davenport:  
+Thank you, Bill.
 
 [00:42:41] Art Bell:  
-Thank you, Bill. You could be on Who Wants to Be a Millionaire in promo for them too. 206-722-3000 is the number only for things that are going on right now, breaking news, that kind of deal. We got God knows we've got plenty of that. Whew, Peter, that one's really weird. Yeah, goes with my picture.
+You could be on Who Wants to Be a Millionaire in promo for them too. 206-722-3000 is the number only for things that are going on right now, breaking news, that kind of deal. We got God knows we've got plenty of that. Whew, Peter, that one's really weird.
 
-[00:43:01] Peter Davenport:  
+[00:43:00] Peter Davenport:  
+Yeah.
+
+[00:43:00] Art Bell:  
+Goes with my picture.
+
+[00:43:02] Peter Davenport:  
 Yeah, it sure does, and it makes me wonder. We read about reconnaissance or high-speed aircraft that allegedly are flying that use a sonic boom. My understanding is they pump out hydrogen and ignite it very quickly, and the sonic wave, the shock wave from that explosion, propels the craft forward. I don't know anything about this field. I've only read about it. It makes me wonder if that's what these people experience tonight. So I can only guess, but it doesn't sound like a UFO.
 
 [00:43:39] Art Bell:  
@@ -1063,7 +1087,13 @@ Oh, Peter! All right, listen, my friend. As always, thank you so very much.
 Thank you, Art.
 
 [00:47:06] Art Bell:  
-And you take care. Good night, Peter. Good night. And we'll talk to you again before the great retirement which looms. Now we've got more breaking news for you coming up in this next hour. It seems Mr. Malin, involved perhaps in this internecine fight between JPL and NASA, has released photographs that Richard I think believes that he had sitting in his desk of Cydonia high resolution photographs of the Cydonia area, apparently missing the face or the photograph of the face is missing. We'll ask. But brand new photographs of the Cydonia region that have just been sitting there. They just got released. We'll find out why shortly. Stay right there. Okay.
+And you take care. Good night, Peter.
+
+[00:47:08] Peter Davenport:  
+Good night.
+
+[00:47:08] Art Bell:  
+And we'll talk to you again before the great retirement which looms. Now we've got more breaking news for you coming up in this next hour. It seems Mr. Malin, involved perhaps in this internecine fight between JPL and NASA, has released photographs that Richard I think believes that he had sitting in his desk of Cydonia high resolution photographs of the Cydonia area, apparently missing the face or the photograph of the face is missing. We'll ask. But brand new photographs of the Cydonia region that have just been sitting there. They just got released. We'll find out why shortly. Stay right there. Okay.
 
 [00:48:41] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1549,7 +1579,19 @@ No, absolutely not. And but you're talking about something that evolved over mil
 But back there somewhere there were guys with just reptilian brains, right?
 
 [01:14:27] Neil Slade:  
-Yeah. Okay. Yeah. And then comes. And then they came out of the water onto land and grew legs and they developed into mammals. Okay, as what we recognize as early mammals. So they added like what we might consider the core of an apple around the seeds. And so what this added on was basic social behaviors and emotions to that reptilian core brain.
+Yes.
+
+[01:14:28] Art Bell:  
+Okay.
+
+[01:14:28] Neil Slade:  
+Yes.
+
+[01:14:29] Art Bell:  
+And then comes-
+
+[01:14:30] Neil Slade:  
+And then they came out of the water onto land and grew legs and they developed into mammals. Okay, as what we recognize as early mammals. So they added like what we might consider the core of an apple around the seeds. And so what this added on was basic social behaviors and emotions to that reptilian core brain.
 
 [01:14:51] Art Bell:  
 Happiness, jealousy, rage.
@@ -1564,7 +1606,13 @@ Oh, I know about my cat.
 Okay, so you can be just a lower mammal and have these emotions. You don't have to necessarily be able to put them into English words, but you do have these basic types of emotions as a mammal does, as a dog or a cat does.
 
 [01:15:20] Art Bell:  
-I let my cat out on the porch. When I tell him it's time to go in, he gets pissed and he goes. Yeah. And he hisses at me, and he goes inside and he sulks for a while.
+I let my cat out on the porch. When I tell him it's time to go in, he gets pissed and he goes-
+
+[01:15:27] Neil Slade:  
+Yeah.
+
+[01:15:28] Art Bell:  
+And he hisses at me, and he goes inside and he sulks for a while.
 
 [01:15:31] Neil Slade:  
 Yes.
@@ -1579,7 +1627,19 @@ Absolutely, absolutely. That's kind of the next step up in brain evolution is to
 Fight or flight.
 
 [01:15:53] Neil Slade:  
-Fight or flight. Right. That's reptilian, but that's not emotion. Emotions are a much more complex type of thinking and behavior. It's more subtle kinds of things. All right. Okay. So about well, there's some discussion as when this happened, but between 100,000 and 50,000 years ago, or I'm sorry, as far back as 1 million years ago, some believe the early upright walking primates evolved, and with this, they added on even more brain tissue to this mammal brain. So then we have three layers, kind of like the juicy part of an apple and the skin of the apple, and this is the big wrinkly part that you think of when you see like a brain in a jar, for example. Okay, you're actually looking at this developed primate brain.
+Fight or flight. Right. That's reptilian, but that's not emotion. Emotions are a much more complex type of thinking and behavior. It's-
+
+[01:16:01] Art Bell:  
+All right.
+
+[01:16:02] Neil Slade:  
+More subtle kinds of things.
+
+[01:16:03] Art Bell:  
+All right.
+
+[01:16:04] Neil Slade:  
+Okay. So about well, there's some discussion as when this happened, but between 100,000 and 50,000 years ago, or I'm sorry, as far back as 1 million years ago, some believe the early upright walking primates evolved, and with this, they added on even more brain tissue to this mammal brain. So then we have three layers, kind of like the juicy part of an apple and the skin of the apple, and this is the big wrinkly part that you think of when you see like a brain in a jar, for example. Okay, you're actually looking at this developed primate brain.
 
 [01:16:42] Art Bell:  
 Yes.
