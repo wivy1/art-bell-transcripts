@@ -1792,7 +1792,7 @@ Probably not.
 No. Art Bell does a broadcast, sir, six days a week.
 
 [02:06:46] Caller 38 (Jose):  
-But you got to do it from Dayton.
+But you ought to do it from Dayton.
 
 [02:06:47] Art Bell:  
 Well, it's not as easy as you might think.
