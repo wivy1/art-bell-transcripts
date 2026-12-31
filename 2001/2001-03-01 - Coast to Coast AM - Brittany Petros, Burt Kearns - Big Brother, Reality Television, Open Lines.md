@@ -796,10 +796,10 @@ Were you upset with George? I know when you came out of the house, your mom said
 Yeah. Okay, I'm going to spill the beans about something.
 
 [00:39:30] Art Bell:  
-Go here.
+Go.
 
-[00:39:31] Brittany Petros:  
-Oof, Josh is going to kill me. But I, when my mom had said that to me when I got banished,
+[00:39:30] Brittany Petros:  
+Here. Oof, Josh is going to kill me. But I, when my mom had said that to me when I got banished,
 
 [00:39:38] Art Bell:  
 Right?
@@ -1087,10 +1087,16 @@ They do that, yeah, and it's and it has really stirred up talk about the show. I
 It's been brilliantly done.
 
 [00:57:59] Burt Kearns:  
-The latest came today was that the word was that the older gentleman in the tribe had fallen off a horse and broken his collarbone, and that he was going to be brought back. Really, still might happen.
+The latest came today was that the word was that the older gentleman in the tribe had fallen off a horse and broken his collarbone, and that he was going to be brought back.
+
+[00:58:10] Art Bell:  
+Really?
+
+[00:58:10] Burt Kearns:  
+It still might happen.
 
 [00:58:11] Art Bell:  
-Really,
+Really?
 
 [00:58:12] Burt Kearns:  
 So everyone was taken totally by surprise tonight when poor Mike fell into the fire.
@@ -2026,7 +2032,7 @@ And first of all, a week from Saturday, I'll be 52. And I like to say I do not l
 You don't?
 
 [01:55:42] Caller 4 (Panther Guy):  
-No, no. Now, in Strange Universe, and these kind of programs like yours are, I love. Okay. And the thing that Dan Aykroyd had, you know, about some time back.
+No, no. Now, in Strange Universe, and these kind of programs like yours, Art, I love. Okay. And the thing that Dan Aykroyd had, you know, about some time back.
 
 [01:55:53] Art Bell:  
 Yes, I'm wanting to get Dan on the air.
@@ -2215,7 +2221,19 @@ Ah, which is quite similar, where they were going. They're going to drop two peo
 You're kidding.
 
 [02:02:45] Burt Kearns:  
-I believe the name. The show might be Bounty Hunters. Sounds good to me. Right now, yeah. Sounds good to me. Ordinary people going up against the professionals. So as far out as you can imagine. That's how, you know. Again, the day of Network is here.
+I believe the name of the show might be Bounty Hunters.
+
+[02:02:47] Art Bell:  
+Sounds- sounds good to me.
+
+[02:02:47] Burt Kearns:  
+And that is in development right now, yeah.
+
+[02:02:50] Art Bell:  
+Sounds good to me.
+
+[02:02:51] Burt Kearns:  
+Ordinary people going up against the professionals. So as far out as you can imagine. That's how, you know. Again, the day of Network is here.
 
 [02:02:59] Art Bell:  
 Caller.
@@ -3324,7 +3342,7 @@ So why don't you think that it's not heading into more mainstream right there, a
 I couldn't agree more. And I would love to have some guests on the subject and talk to people about it. So the answer to your question is we're going to do it.
 
 [03:00:33] Caller 20 (Mitch):  
-Okay, good. You know I you know because there are some good websites out there where you can redo your home and with energy efficient products and you know the information is out there. I'm just wondering why you know people are complaining about the high energy cost, and then doesn't seem to be real receptive to the.
+Okay, good. You know I you know because there are some good websites out there where you can redo your home and with energy efficient products and you know the information is out there. I'm just wondering why you know people are complaining about the high energy cost, and then doesn't seem to be real receptive to the technology.
 
 [03:00:50] Art Bell:  
 There's only one direction energy costs are going to go, and that means home heating fuel. It means electricity. It means LP gas or natural gas, whatever it is. They're all going up.
@@ -3576,7 +3594,7 @@ So now I'm afraid to stop doing it.
 So you just twirl and twirl.
 
 [03:12:09] Caller 24 (Marcy):  
-Well, no, I just do the 21 times, and then I.
+Well, no, I just do the 21 times, and then I do-
 
 [03:12:11] Art Bell:  
 Well, that's a lot. I mean, most people twirl 21 times, and they're going to fall down.

@@ -398,13 +398,10 @@ Well, that's one way. But as the last fellow said, you really ought to be able t
 It's real it's really strange because that, the one Bob Crane's radio that should have been it.
 
 [00:16:58] Art Bell:  
-Oh, absolutely.
+Oh, absolutely should have been.
 
 [00:16:58] Caller 4:  
-That should have been the end of the story right there.
-
-[00:17:01] Caller 4:  
-And I don't know.
+That should have been the end of the story right there. And I don't know, you know.
 
 [00:17:02] Art Bell:  
 Well, I'll tell you what we've been going through that might explain it. We've been going through sun flares. Not only are we having Y2K, but we are having extreme sun flare activity right now, solar storms, and that would sort of take everything out, sir.

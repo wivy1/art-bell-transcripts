@@ -758,7 +758,13 @@ We call that actually my friend Bob Crane calls that a baghead video. You know w
 Right.
 
 [00:56:13] Art Bell:  
-And you sit there and you disassemble this nuke on videotape. Right. So that it can be done by anybody at home. We call that the Baghead video.
+And you sit there and you disassemble this nuke on videotape.
+
+[00:56:20] Caller 9:  
+Right.
+
+[00:56:20] Art Bell:  
+So that it can be done by anybody at home. We call that the Baghead video.
 
 [00:56:23] Caller 9:  
 There you go. Well, there's one use.
@@ -806,10 +812,10 @@ All right. Welcome to the program.
 Well, thank you. I really had a hard time getting on. It's almost a miracle. Anyway, first of all, I'd like to give my blessings and my prayers out to Dannion.
 
 [00:58:37] Art Bell:  
-Well, it looks like it's working. Great! I'm glad to hear it.
+Well, it looks like it's working.
 
-[00:58:40] Caller 10 (Ed):  
-Anyway, when you had Merle Haggard on,
+[00:58:38] Caller 10 (Ed):  
+Great! I'm glad to hear it. Anyway, when you had Merle Haggard on,
 
 [00:58:43] Art Bell:  
 Yes,
@@ -884,7 +890,13 @@ Yes, sir.
 And two questions for you. First one, kind of stupid. How the heck do you know Ross Mitchell?
 
 [01:01:35] Art Bell:  
-Okay, turn your radio off before I answer. Okay. This is a regulation on this program. You must turn your radio off.
+Okay, turn your radio off before I answer.
+
+[01:01:40] Caller 11 (Joey):  
+Uh, okay.
+
+[01:01:41] Art Bell:  
+Okay? This is a regulation on this program. You must turn your radio off.
 
 [01:01:43] Caller 11 (Joey):  
 It is off.
@@ -1121,7 +1133,13 @@ That's great.
 Thank you. Nobody ever has to ask me too hard about that. Hey, here we go from Steve. Steve in Santa Barbara. Ten, the top ten constructive uses for a backpack nuke, actually suitcase nuke. Ten, really deep sea fishing. Nine, hide and go nuke. Count to one million. Eight, rabbit control for Nye County. Seven, swimming pool construction. Six, ice cube exporting from Alaska. Blow it out of there. Five, one word, timber. Four, the Kevorkian travel bag. Three, opening childproof medicine bottles. Two, extreme crop circles, and one, U.S. Pro Surfing Championship live from Utah. East of the Rockies, you're on the air. Good morning. Hello there. Now stop, stop listening to that. Turn that off. It's your turn. You're on the air.
 
 [01:16:29] Caller 14:  
-Yeah yeah I love your show for one thing. Well I do too. And I've been trying to get a hold of you forever.
+Yeah, I love your show, for one thing.
+
+[01:16:33] Art Bell:  
+Well, I do too.
+
+[01:16:34] Caller 14:  
+And I've been trying to get a hold of you forever. And-
 
 [01:16:38] Art Bell:  
 Well that's a long time.
@@ -1952,10 +1970,16 @@ What was he saying?
 Yes, sir.
 
 [02:00:07] Caller 23:  
-He was saying that he wanted to separate from Canada. That's.
+He was saying that he wanted to separate from Canada.
 
 [02:00:10] Art Bell:  
-I was right then. Yeah. Yeah, that's what I thought. He was talking about Quebec separating, and I thought I heard him saying that he wanted to separate too.
+That's- I was right then.
+
+[02:00:11] Caller 23:  
+Yeah.
+
+[02:00:12] Art Bell:  
+Yeah, that's what I thought. He was talking about Quebec separating, and I thought I heard him saying that he wanted to separate too.
 
 [02:00:20] Caller 23:  
 Well, I can understand that. Where Churchill Falls is in Labrador, northern Newfoundland. Labrador is part of Newfoundland, although the people in Quebec believe it's part of Quebec, and they've been selling their power to the states at a big profit. Joey Smallwood gave up the electricity to Quebec for next to nothing for 99 years, so he probably is pretty pissed off about that and doesn't want.
@@ -2771,7 +2795,13 @@ This is no criticism of your name at all, okay? But in China, I was in China her
 What?
 
 [02:22:28] Art Bell:  
-I've got to go sing a song. I'm serious. That's pretty cool. It actually is. It's a lot more civilized.
+I've got to go sing a song. I'm serious.
+
+[02:22:34] Caller 29 (Song):  
+That's pretty cool.
+
+[02:22:35] Art Bell:  
+It actually is. It's a lot more civilized.
 
 [02:22:38] Caller 29 (Song):  
 Wow.

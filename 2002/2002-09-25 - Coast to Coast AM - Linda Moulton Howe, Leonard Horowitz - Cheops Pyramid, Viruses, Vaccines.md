@@ -635,7 +635,13 @@ When you had doxycycline, tetracycline, virtually anything killed Cipro, penicil
 Actually, I did hear that. I heard that these other cyclins also did the job, and you know, you kind of heard him say, "Well, maybe not as powerful, not quite as good, but they do the job."
 
 [01:12:12] Leonard Horowitz:  
-Yeah, and they were not nearly as risky, and they were far more proven, less toxic, more proven, far less expensive. You could buy, and there were companies that came forward that offered free antibiotics that the government turned down. Now that again, HHS Secretary Tommy Thompson purchased it all, and then after that, within another couple months, $500 million worth of useless, unproven, highly toxic, risky vaccines containing everything from formaldehyde and formalin that you preserve corpses with to mercury, aluminum, neurologically impairing chemicals, elements, and then that's not the ingredients. You know, within all vaccines are made of bacterial and viral components, right? As well as foreign RNA and DNA from God knows where-bacteria, viruses, fungus, yeast, chicken embryos, bovine fetal serum, monkey kidney tissues. This is modern medicine. This is a witch's brew. It is a scam, Art.
+Yeah, and they were not nearly as risky, and they were far more proven, less toxic, more proven, far less expensive. You could buy, and there were companies that came forward that offered free antibiotics that the government turned down. Now that again, HHS Secretary Tommy Thompson purchased it all, and then after that, within another couple months, $500 million worth of useless, unproven, highly toxic, risky vaccines containing everything from formaldehyde and formalin that you preserve corpses with to mercury, aluminum, neurologically impairing chemicals, elements, and then that's not the ingredients. You know what's in all vaccines? All vaccines are made of bacterial and viral components.
+
+[01:12:57] Art Bell:  
+Right.
+
+[01:12:58] Leonard Horowitz:  
+As well as foreign RNA and DNA from God knows where-bacteria, viruses, fungus, yeast, chicken embryos, bovine fetal serum, monkey kidney tissues. This is modern medicine. This is a witch's brew. It is a scam, Art.
 
 [01:13:12] Art Bell:  
 Listen.

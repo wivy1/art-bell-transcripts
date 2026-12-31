@@ -1032,7 +1032,7 @@ Right, yeah, the chronometer came about in the 1700s. So, back in those days, th
 And yet, they did.
 
 [01:32:39] Richard L. Thompson:  
-Well, the official sort of scholarly accepted maps of the Mediterranean in those days looked horrible. They were completely distorted. But these Portolano maps, which were used by the uneducated sailors, were highly accurate. And so you can ask, well, how did that come about? I actually did a computer study of those portolano maps, in which you match the portolano map with a modern map, and see how accurate it is. And they're quite amazing.
+Well, the official sort of scholarly accepted maps of the Mediterranean in those days looked horrible. They were completely distorted. But these Portolano maps, which were used by the uneducated sailors, were highly accurate. And so you can ask, well, how did that come about? I actually did a computer study of those portolano maps, in which you map the- match the portolano map with a modern map, and see how accurate it is. And they're quite amazing.
 
 [01:33:11] Art Bell:  
 All right, thank you very much, caller. Doctor, Brian from Covina, California, brings up an interesting point too. He says, "What if diseases are what wiped out old cultures, and archaeology is what brings them back to us?" "After all," he says, "diseases like AIDS, mad cow, and so forth always spring up out of nowhere, right?"

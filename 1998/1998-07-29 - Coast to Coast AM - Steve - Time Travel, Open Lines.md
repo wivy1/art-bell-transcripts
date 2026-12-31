@@ -3299,9 +3299,21 @@ Yeah.
 In other words, you know, a parent will try and protect you from yourself.
 
 [02:52:26] Art Bell:  
-It is true. We have seen in eighty in the video, what would appear to be a virtual war above our atmosphere at times, right? Craft shooting at craft, all kinds of weird things going on. Is that the kind of thing you're doing?
+It is true. We have seen in STS-80, in the video, what would appear to be a virtual war above our atmosphere at times.
 
-[02:52:44] Caller 30:  
+[02:52:38] Caller 30:  
+Right.
+
+[02:52:39] Art Bell:  
+Craft shooting at craft, all kinds of weird things going on.
+
+[02:52:43] Caller 30:  
+Uh-huh.
+
+[02:52:43] Art Bell:  
+Is that the kind of thing you're doing?
+
+[02:52:45] Caller 30:  
 Yes, because you know there are extraterrestrials, there are other entities. I don't necessarily say they're all extraterrestrials,
 
 [02:52:55] Art Bell:  

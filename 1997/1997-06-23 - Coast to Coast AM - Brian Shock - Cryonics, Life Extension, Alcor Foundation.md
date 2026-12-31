@@ -1203,7 +1203,7 @@ I'm to Art's statement about life leaving body and about stopping breath. I've h
 I believe they call it sleep apnea.
 
 [01:54:05] Caller 6:  
-It could be. Now there's a because of my age and experience, I want to make a statement that that it's appointed unto every man once to die, and after that, the judgment. How do you deal with that?
+It could be. Could be. Now there's a- because of my age and experience, I want to make a statement that that it's appointed unto every man once to die, and after that, the judgment. How do you deal with that?
 
 [01:54:23] Art Bell:  
 Well, he doesn't. He doesn't. Is that correct, Brian? In other words, you're not making these judgments.

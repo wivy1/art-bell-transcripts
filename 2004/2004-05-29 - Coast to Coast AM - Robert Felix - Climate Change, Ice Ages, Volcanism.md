@@ -1403,7 +1403,7 @@ Okay. Well, in 1960, the USDA drew up a plant hardiness zone map that covered Ca
 Okay.
 
 [02:02:03] Robert Felix:  
-In 1990, the USDA drew up a new plant hardiness zone map, and I have both of those maps on my website.
+Okay. In 1990, the USDA drew up a new plant hardiness zone map, and I have both of those maps on my website.
 
 [02:02:11] Art Bell:  
 And the difference is?

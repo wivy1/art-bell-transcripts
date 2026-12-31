@@ -794,10 +794,16 @@ Oh, we're all crazy.
 Ah, happily crazy. So this is this, and we don't, by the way, permit any lawyers or doctors in this building.
 
 [00:34:29] Art Bell:  
-Well, there are some points for you. Yes, right away.
+Well, there's some points for you.
+
+[00:34:31] Caller 2:  
+Yes.
+
+[00:34:32] Art Bell:  
+Right away.
 
 [00:34:34] Caller 2:  
-So, we from the Flatiron Arts Building wish you and all your 15 million listeners good luck.
+So, we from the all-artist building wish you and all your 15 million listeners good luck.
 
 [00:34:43] Art Bell:  
 I liked it. Thank you very much, and I really particularly appreciate the story about the artist who painted-
@@ -818,10 +824,16 @@ Again,
 We encourage the apparitions. We encourage people from the other world.
 
 [00:35:04] Art Bell:  
-I wonder if that's a good thing. Have you, haven't you ever wondered whether, in doing so, you're trapping whoever it is?
+I wonder if that's a good thing. Have you, haven't you ever wondered whether, in doing so, you're trapping whoever it is-
 
 [00:35:12] Caller 2:  
-No, we hadn't. We thought. We thought that we would give these wandering spirits a home, and make them our friends.
+No, we hadn't. We thought-
+
+[00:35:13] Art Bell:  
+In the earthly plane?
+
+[00:35:14] Caller 2:  
+We thought that we would give these wandering spirits a home, and make them our friends.
 
 [00:35:20] Art Bell:  
 Well, good luck to you, but listen, you be careful.

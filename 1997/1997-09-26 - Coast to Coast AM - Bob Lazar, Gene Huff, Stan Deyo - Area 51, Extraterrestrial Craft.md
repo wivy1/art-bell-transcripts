@@ -533,7 +533,7 @@ He was talking right before we broke about he had no idea why they chose him of 
 Well, actually, Gene, you had said, "Why don't you tell him, Bob, why they chose you?" And Bob said, "I have no idea." And we were talking about the work he did at Los Alamos.
 
 [00:52:19] Gene Huff:  
-Right. Yeah, he was. I was implying something else, and in other words, I was telling him, reminding him of why there were vacancies, Why they needed to hire someone? Why someone wasn't in his slaughter?
+Right. Yeah, he was. I was implying something else, and in other words, I was telling him, reminding him of why there were vacancies, why they needed to hire someone, why someone wasn't in his slot already.
 
 [00:52:33] Art Bell:  
 And we were talking about the fact that he was not the first one necessarily.
@@ -926,7 +926,13 @@ We actually stopped in front.
 In front.
 
 [01:23:17] Bob Lazar:  
-I was led out of the bus. The security guard first, then Dennis and myself. Dennis walked on ahead of me, and the security guard told me to keep my eyes forward and just follow Dennis into the back. And at the back of the hangar, there was a door that led into a hallway in the office area. I walked right by the craft. The door was off the craft or hatch, whatever you want to call it. Right alongside of it was an American flag adhered to it, a little sticker, not really. Now all that did was cemented in my mind, thinking, well, this is obviously this is it. I slid my hand along the side of the craft, which the guard didn't appreciate, and I was told again, keep my hands at my side. How did it feel to walk forward? It, I say, it felt like metal, and the reason I say that is because it was cool to the touch. So yes, it could be metal. Could have just been an advanced ceramic or something. Absolutely, but to me, sure, it felt and it appeared like metal. We continued in, and this is where I first met the person that I'd be working with, Barry Castillo or Castile, however you pronounce that, and this is when I first saw the initial components of the craft that had been taken out.
+I was led out of the bus. The security guard first, then Dennis and myself. Dennis walked on ahead of me, and the security guard told me to keep my eyes forward and just follow Dennis into the back. And at the back of the hangar, there was a door that led into a hallway in the office area. I walked right by the craft. The door was off the craft or hatch, whatever you want to call it. Right alongside of it was an American flag adhered to it, a little sticker, not really. Now all that did was cemented in my mind, thinking, well, this is obviously this is it. I slid my hand along the side of the craft, which the guard didn't appreciate, and I was told again, keep my hands at my side.
+
+[01:24:14] Art Bell:  
+What did it feel like?
+
+[01:24:15] Bob Lazar:  
+Walk forward. I say it felt like metal, and the reason I say that is because it was cool to the touch. So yes, it could be metal. Could have just been an advanced ceramic or something. Absolutely, but to me, sure, it felt and it appeared like metal. We continued in, and this is where I first met the person that I'd be working with, Barry Castillo or Castile, however you pronounce that, and this is when I first saw the initial components of the craft that had been taken out.
 
 [01:24:55] Art Bell:  
 So they had begun to gut this thing then.
@@ -1307,7 +1313,13 @@ But it's a huge amount of power coming out of essentially a very small, small pl
 What did the demonstration actually entail? I mean,
 
 [02:09:21] Bob Lazar:  
-Well, first was certainly not the electrical output of it, but it was showing me the gravitational field around the device. Now, the only reason I started going off on a tangent about gravity is because I guess my whole point was that we don't have a machine. There is nothing in existence that can make gravity. I've seen a lot of people, just lay people, telling me stories about how they're watching film on NASA and how the astronauts are training and they're in a little chamber and they're floating around, you know, in a weightless environment. They don't realize it's an airplane doing a crash dive. That there is no machine that makes gravity. I mean, at all, nobody has that on Earth. On Earth, right? And here was a device that, in operation, was doing this. To do that, Barry told me. Well, he started the reactor. When it was operating, after a short time, he told me to put my hand or attempt to touch the sphere on the top of the reactor, and as my hand got close to it, you can feel a force exactly like putting two like poles of a magnet together.
+Well, first was certainly not the electrical output of it, but it was showing me the gravitational field around the device. Now, the only reason I started going off on a tangent about gravity is because I guess my whole point was that we don't have a machine. There is nothing in existence that can make gravity. I've seen a lot of people, just lay people, telling me stories about how they're watching film on NASA and how the astronauts are training and they're in a little chamber and they're floating around, you know, in a weightless environment. They don't realize it's an airplane doing a crash dive. That there is no machine that makes gravity. I mean, at all, nobody has that.
+
+[02:10:08] Gene Huff:  
+On Earth.
+
+[02:10:09] Bob Lazar:  
+On Earth, right. And here was a device that, in operation, was doing this. To do that, Barry told me. Well, he started the reactor. When it was operating, after a short time, he told me to put my hand or attempt to touch the sphere on the top of the reactor, and as my hand got close to it, you can feel a force exactly like putting two like poles of a magnet together.
 
 [02:10:40] Art Bell:  
 Wow! Kind of that soft push.
@@ -1895,10 +1907,10 @@ They made a lot disappear, didn't they?
 Yeah.
 
 [02:59:10] Gene Huff:  
-However, Art, you know, they did lie to begin with, as you know, George Knapp for your listeners, as a at that point in time was a news anchor for the CBS affiliate here in Las Vegas, Channel
+However, Art, you know, they did lie to begin with, as you know, George Knapp for your listeners, as a at that point in time was a news anchor for the CBS affiliate here in Las Vegas.
 
 [02:59:22] Art Bell:  
-Eight.
+Channel Eight.
 
 [02:59:23] Gene Huff:  
 Yes, and he had extensive correspondence with Los Alamos as well as Kirk-Mayer, which was one of the subcontractors that Bob worked for, and they all denied. Kirk-Mayer did say he was issued a Z number, which was a number required to be an employee and to get a paycheck, but none of them had said that they retained records that far back. And at this point in time, it was only you know five or six years earlier. It wasn't you know 10 years like it is now, and that they didn't retain any records at all. And George gave them numerous chances. He said, "Are you sure you have no record of Bob Lazar?" They asked Kirk-Mayer. Are you sure you have no record of Bob Lazar? They denied, denied, denied, and then that's when Bob came up with the Los Alamos phone book with his name and station number in there, and then also he had a copy of the Los Alamos newspaper from 1982.
@@ -2027,7 +2039,7 @@ Only it wasn't the end of it.
 No, it wasn't the end of it, and certainly it was pretty. It's actually, Art.
 
 [03:06:19] Gene Huff:  
-What happened after that is, as you well know, living here in Southern Nevada, that when George Knapp did his special UFOs: The Best Evidence in November of '89, George won an Emmy for it, and it was one of the highest-rated shows in the history of Southern Nevada. So when it came for sweeps week the next spring, George thought it would be a great idea to have Bob Lazar on. So the you know Bob had a giant following, and say what his babbles are. What I've been up to? So Bob goes on television, not knowing that installing all of this equipment for a brothel was illegal. And on television, George says, What have you been up to, Bob? And Bob says, Oh, I installed some security systems and computers and things for a local brothel. And then needless to say, the police were listening that day.
+What happened after that is, as you well know, living here in Southern Nevada, that when George Knapp did his special UFOs: The Best Evidence in November of '89, George won an Emmy for it, and it was one of the highest-rated shows in the history of Southern Nevada. So when it came for sweeps week the next spring, George thought it would be a great idea to have Bob Lazar on. So the you know Bob had a giant following, and say, "What has Bob Lazar been up to?" So Bob goes on television, not knowing that installing all of this equipment for a brothel was illegal. And on television, George says, What have you been up to, Bob? And Bob says, Oh, I installed some security systems and computers and things for a local brothel. And then needless to say, the police were listening that day.
 
 [03:07:08] Art Bell:  
 Apparently so. All right, gentlemen, hold on. We've only got one more hour to go, and it sounds like the coffee's working. This is Coast to Coast.
@@ -2264,7 +2276,7 @@ Once again, here I am, and we'll get back to Bob Lazar and Gene Huff in a moment
 Well, what happened is, is actually believe it or not, there's someone trying to call. Yeah, Gene actually knows more about this than I do.
 
 [03:34:51] Gene Huff:  
-Well, you know, when they optioned my screenplay, aren't they? You know, Bob's story has been owned by two separate movie studios, who for whatever unknown reason have not allowed the movie to make it to the screen.
+Well, you know, when they optioned my screenplay, Art, they- You know, Bob's story has been owned by two separate movie studios, who for whatever unknown reason have not allowed the movie to make it to the screen.
 
 [03:35:05] Bob Lazar:  
 Well, that was basically because of me, because they kept turning down their screenplay.

@@ -125,10 +125,10 @@ Thank you very much, and take care. This Bin Laden Liquors is great. Again, how 
 Yes, I wanted to talk to Art.
 
 [00:13:46] Art Bell:  
-That would be me. Turn your radio off.
+That would be me. Turn your radio off, and-
 
 [00:13:48] Caller 3:  
-I just did. I apologize.
+I just did. I apologize, Art.
 
 [00:13:49] Art Bell:  
 That's all right.

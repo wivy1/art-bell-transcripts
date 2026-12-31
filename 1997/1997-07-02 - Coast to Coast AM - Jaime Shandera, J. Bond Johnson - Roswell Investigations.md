@@ -2228,19 +2228,19 @@ Barney Barnett was. Yes, Barney Barnett.
 All right. Did you investigate the credibility?
 
 [03:13:05] Jaime Shandera:  
-I didn't investigate the credibility. The problem, of course, with Barney Barnett's story is it was secondhand to begin with. So the problem of narrowing it in. Now, Stan Friedman did an awful lot of work on Barney Barnett, and he puts a lot of stock in Barney Barnett's story. I don't put stock in the Plains of San Agustin location. I have that's problematical for me. So I don't know how else to answer that question beyond that that
+I didn't investigate the credibility. The problem, of course, with Barney Barnett's story is it was secondhand to begin with. So the problem of narrowing it in. Now, Stan Friedman did an awful lot of work on Barney Barnett, and he puts a lot of stock in Barney Barnett's story. I don't put stock in the Plains of San Agustin location. I have that's problematical for me. So I don't know how else to answer that question beyond that, that aspect.
 
-[03:13:30] Caller 11:  
-Right. Question two: The University of Pennsylvania students that were alleged to have been on the site at the same time before recovery personnel arrived-has anyone tracked them or found out who they were and interviewed them?
+[03:13:30] Art Bell:  
+All right, question two.
 
-[03:13:41] Jaime Shandera:  
-No, anything about? I've never heard of that.
+[03:13:31] Caller 11:  
+The University of Pennsylvania students that were alleged to have been on the site at the same time before recovery personnel arrived-has anyone tracked them or found out who they were and interviewed them?
 
-[03:13:43] Caller 11:  
-Oh yeah, they were supposedly were out there.
+[03:13:41] Art Bell:  
+Know anything about- I've never heard of that.
 
-[03:13:45] Jaime Shandera:  
-I think that there was. I think Randle and Schmitt had had located or sort of located somebody along the line, but I don't think anything came to any significant fruition in any of that.
+[03:13:43] Jaime Shandera:  
+Oh yeah, they were supposedly were out there. I think that there was. I think Randle and Schmitt had had located or sort of located somebody along the line, but I don't think anything came to any significant fruition in any of that.
 
 [03:13:57] Art Bell:  
 All right, and the final question involved Majestic and who they, if anybody, report to.

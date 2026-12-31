@@ -349,10 +349,10 @@ Did interrupt yourself? I'll probably lose my voice. Breaking news on the Miami 
 Even a permanent shift of a few degrees would be catastrophic. What happens is that immediately we shift all the elements of the Earth. We're going- It would create the steering winds of the planet would shift very abruptly. If it was 7 degrees, like I see happening three times, or a total of you know 20 some degrees, that would be significant enough so that the weather of the entire planet would change, and it would happen almost instantly. The first thing that would happen is that the shift would occur. Obviously, electrical devices are going to have you know the grid is going to have a problem, especially if it was triggered by a solar flare. That was the cause of it.
 
 [00:37:29] Art Bell:  
-Right.
+All right.
 
 [00:37:30] Gordon-Michael Scallion:  
-High and low pressure points of the planet change, and winds would start probably within minutes and build in force. And so we would see winds two, three, four hundred miles an hour that would move at different places on the planet. The other thing,
+Immediately, high and low pressure points of the planet change, and winds would start probably within minutes and build in force. And so we would see winds two, three, four hundred miles an hour that would move at different places on the planet. The other thing,
 
 [00:37:55] Art Bell:  
 Gordon, I've seen typhoons hit South Pacific Islands and Pacific Islands. I lived on one, and they build flat concrete houses because of the winds. Three or four hundred mile an hour wind, Gordon, would well, I've seen typhoons actually flatten islands completely, take every structure off, gone, like it doesn't exist. Three to four hundred miles an hour. There wouldn't be anything left.

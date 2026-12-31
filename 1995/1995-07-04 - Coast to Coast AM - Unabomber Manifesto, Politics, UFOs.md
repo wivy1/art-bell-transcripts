@@ -993,7 +993,13 @@ Nope.
 No.
 
 [01:33:23] Caller 14:  
-I would think he would be happy in your home.
+I would think he would be happy in your-
+
+[01:33:25] Art Bell:  
+That's right.
+
+[01:33:26] Caller 14:  
+In your home.
 
 Okay. I got a couple of international type things. You know, you mentioned that China is giving missiles to Iran.
 
@@ -1485,10 +1491,28 @@ Okay.
 
 Well, now in relation to the Unabomber, obviously, I mean, I've faxed you before about this a number of times. I think the guy is kind of insane because of his violent tendencies, but I think the revulsion that he has for modern techno society is pretty genuine.
 
-And I have a lot of neighbors. I'm living in Madison, but I have a farm 100 miles from here, and all my neighbors up there are Amish. And, Art, you can't believe what a pleasant lifestyle they have. I mean, they don't agree with any technology, and they have no crime, and no violence, and no divorce, and no abortions. And I mean, you can look at their lifestyle from one end to the other and see nothing but a serene, yeah, but spiritual life. Yeah, but I'm not saying we all need to be Amish, Art, but I'm saying no. Look,
+And I have a lot of neighbors. I'm living in Madison, but I have a farm 100 miles from here, and all my neighbors up there are Amish. And, Art, you can't believe what a pleasant lifestyle they have. I mean, they don't agree with any technology, and they have no crime, and no violence, and no divorce, and no abortions. And I mean, you can look at their lifestyle from one end to the other and see nothing but a serene-
+
+[02:13:15] Art Bell:  
+Yeah, but-
+
+[02:13:16] Caller 20:  
+Spiritual life.
+
+[02:13:17] Art Bell:  
+Yeah, but-
+
+[02:13:17] Caller 20:  
+And we- I'm not saying we all need to be Amish, Art, but I'm saying-
+
+[02:13:20] Art Bell:  
+No, I-
+
+[02:13:20] Caller 20:  
+We are too far-
 
 [02:13:21] Art Bell:  
-Okay, hold it, pause, take a deep breath. Look, I know, but I just and I, I'm maybe I'm defensive because I'm deeply involved in all of this kind of technology, and I mean deeply,
+Look, okay, hold it, pause, take a deep breath. Look, I know, but I just and I, I'm maybe I'm defensive because I'm deeply involved in all of this kind of technology, and I mean deeply,
 
 [02:13:32] Caller 20:  
 I think that's true.

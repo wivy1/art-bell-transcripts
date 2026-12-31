@@ -286,13 +286,13 @@ And I do have videotape of UFO activity in that area.
 Okay, well then the answer is you do believe, and there's nothing like seeing something with your own eyes, as the song said. Don't let anybody tell you what you haven't seen, and they will try. Believe me, they will try any excuse. You know, you've you had a little too much of this or that, as I sort of jokingly mentioned to him, or anything else they might suggest. You know, the moon was bright, the moon was full. You had an illusion. Anything except you saw something from somewhere else. Wild card line, you're on the air.
 
 [00:28:50] Caller 8 (John):  
-Hello, this is John from New York.
+Hello, Art. This is John from New York.
 
 [00:28:52] Art Bell:  
 Yes, John.
 
 [00:28:53] Caller 8 (John):  
-Okay, so I have a question. Why you and your former wife, when the UFO flew over? I know exactly the exact the where you were, but I think it was your house. Why didn't you and your wife grab a camera and try to get?
+Okay, so I have a question. Why you and your former wife, when the UFO flew over? I know exactly the exact the where you were, but I think it was your house. Why didn't you and your wife grab a camera, try to get a shot?
 
 [00:29:07] Art Bell:  
 No, sir. We were on the way back. If you remember the story, we were on the way back from Las Vegas. We were about I can estimate for you about a quarter or a half mile away from our home when we stopped the car and saw it. So we were in a vehicle pulled over to the side of the road. We were not at home. Otherwise, I promise you, I would have been running for a camera.

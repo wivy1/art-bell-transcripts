@@ -266,13 +266,13 @@ Yeah. Are you voting- I take it you're voting absentee?
 That's correct. You vote through the set it up through the embassy here.
 
 [00:29:28] Caller 5 (Jeff):  
-Yeah. Yeah, it's kind of yeah. I did notice that you weren't too fond of the administration, and now that everyone is against it, you're.
+Yeah. Yeah, it's kind of yeah. I did notice that you weren't too fond of the administration, and now that everyone is against it, you're okay.
 
 [00:29:35] Art Bell:  
-I'm not exactly for it. I'm just.
+I'm not exactly for it. I'm just not-
 
-[00:29:38] Caller 5 (Jeff):  
-Yeah.
+[00:29:37] Caller 5 (Jeff):  
+Well, you know- Yeah. You're-
 
 [00:29:38] Art Bell:  
 I just don't. You know, there are really people who hate this president. I mean, I have watched it go from this man can do no wrong. This man is the savior of the country. Say one negative word about him, and I was not for him originally, and they slam you. And now it's gone 180 degrees.
@@ -386,10 +386,16 @@ Yeah, I know, but it's you know the few million a year of illegal and you know v
 Yes, and we must have some of it. Some of it really is important. I mean, the area you're in, Santa Barbara and the surrounding areas, make a great deal of use. Not Santa Barbara per se, so much, but areas around you in Central California sure make a lot of use of that labor.
 
 [00:37:18] Caller 7 (Russ):  
-Well, they do. The employers would, you know, the employers are willing to break the law, subvert our border, subvert our immigration laws, all so that they can pay, you know, $2 or $3 an hour or less to.
+Well, they do. The employers would, you know, the employers are willing to break the law, subvert our border, subvert our immigration laws, all so that they can pay, you know, $2 or $3 an hour or less to illegal aliens.
 
 [00:37:32] Art Bell:  
-It's all being done with a wink and a nod. Look, the people seeking immigration reform, I'm really on board with them. I really think if we have borders, they ought to be what they say they are, and they ought to be borders. And this ridiculous amnesty program. I mean, come on! It's absolutely it's against every principle that we stand for. It's saying if you break the law for long enough, and if you get away with it, and if you're smart enough not to get caught, now be sure and document the fact that you were here breaking the law. Otherwise, you can't be part of this. That's part of it, you know. They have to actually document the fact that they were here breaking the law, getting away with it for X number of years, and if they can document the fact that they successfully broke law, that they lived here, or lived here, lived in America for all those years, whatever number of years are involved, and they can produce things like, oh, I don't know, rent receipts, even tax receipts, whatever it is it takes, saying yes, I lived here for those years and I broke the law, proudly got away with it, then you're entitled to citizenship. And then we always say, but this will be the last time we're ever going to do this, and of course it isn't. We just keep doing it and doing it. It's absolute insanity, just insanity. First wild card line, rather, in New York again. Forrest, you're on the air.
+It's all being done with a wink and a nod.
+
+[00:37:34] Caller 7 (Russ):  
+I know.
+
+[00:37:34] Art Bell:  
+Look, the people seeking immigration reform, I'm really on board with them. I really think if we have borders, they ought to be what they say they are, and they ought to be borders. And this ridiculous amnesty program. I mean, come on! It's absolutely it's against every principle that we stand for. It's saying if you break the law for long enough, and if you get away with it, and if you're smart enough not to get caught, now be sure and document the fact that you were here breaking the law. Otherwise, you can't be part of this. That's part of it, you know. They have to actually document the fact that they were here breaking the law, getting away with it for X number of years, and if they can document the fact that they successfully broke law, that they lived here, or lived here, lived in America for all those years, whatever number of years are involved, and they can produce things like, oh, I don't know, rent receipts, even tax receipts, whatever it is it takes, saying yes, I lived here for those years and I broke the law, proudly got away with it, then you're entitled to citizenship. And then we always say, but this will be the last time we're ever going to do this, and of course it isn't. We just keep doing it and doing it. It's absolute insanity, just insanity. First wild card line, rather, in New York again. Forrest, you're on the air.
 
 [00:38:57] Caller 8 (Forrest):  
 Hi. Good morning, evening, wherever it may be.
