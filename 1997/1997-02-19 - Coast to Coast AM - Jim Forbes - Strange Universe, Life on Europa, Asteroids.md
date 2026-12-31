@@ -1821,7 +1821,7 @@ Well, let's see what he thinks of Graham's stuff. I know, Jim, your program has 
 That's correct. Again, I was not the one who did it, but they have, and they continue to search that information. Obviously, you know, just from what I'm hearing this evening, that the interest is tremendous, and that it goes to what you asked earlier as to where our ideas come from. And you know, obviously, people are have tremendous interest in this, and I'm certain we'll be doing a lot more.
 
 [01:52:48] Art Bell:  
-Do you have kind of a? Is your show like a newspaper? In other words, do you have sort of a committee meeting where you all sit around a table and decide what stories are pending, what stories are hot, what should be covered or not covered?
+Do you have kind of a- Is your show like a newspaper? In other words, do you have sort of a committee meeting where you all sit around a table and decide what stories are pending, what stories are hot, what should be covered or not covered?
 
 [01:53:01] Jim Forbes:  
 Yes, I mean, logistically, it always doesn't take place that way. But yes, there is that function. Like any solid journalistic organization, you sit down, you hash out ideas, spitball them as we like to call it, and flesh out what are the best angles to take on it. What's the new information, and in our case, what's strange?
