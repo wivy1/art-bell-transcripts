@@ -80,7 +80,13 @@ Well, Graham Hancock and I, and some others, the Rand Flem-Ath and many others, 
 Then the poles change.
 
 [00:06:19] Richard C. Hoagland:  
-Not- well. The poles don't change, but the orientation of the poles relative to the sun changes. Yes. Yes. Important distinction.
+Not- well. The poles don't change, but the orientation of the poles relative to the sun changes.
+
+[00:06:24] Art Bell:  
+Yes. Yes.
+
+[00:06:24] Richard C. Hoagland:  
+It's a very important distinction.
 
 [00:06:25] Art Bell:  
 Sure.
@@ -251,7 +257,19 @@ And what do they find?
 The lake is between 55 and 65 degrees Fahrenheit.
 
 [00:15:07] Art Bell:  
-You've got to be kidding! No, obviously you're not. No, this is warm water. That is a temperature at which life could exist.
+You've got to be kidding!
+
+[00:15:08] Richard C. Hoagland:  
+No!
+
+[00:15:09] Art Bell:  
+Obviously you're not.
+
+[00:15:10] Richard C. Hoagland:  
+No, this is warm water, which means-
+
+[00:15:11] Art Bell:  
+That is a temperature at which life could exist.
 
 [00:15:14] Richard C. Hoagland:  
 A very nice life could exist, and what it does is it melts the ice in a dome over it.
@@ -365,7 +383,7 @@ But now we have to go down for another reason. The mission changes, and then the
 Well, I don't know whether I'd say ETs, but I think they found proof of a former epoch of human high-tech civilization.
 
 [00:21:17] Art Bell:  
-Not to be just as big.
+That'd be just as big.
 
 [00:21:18] Richard C. Hoagland:  
 Well, six and a half dozen of the other, because that civilization was in touch with ETs. All right, so you can have your cake here and eat it too. Look, there are so many weirdnesses about this. The one that I love is the one that came out on the 20th of April a few days ago, right after the story of the doctor who needed to be replaced. And when they asked for another doctor to come in on the Otters, on the de Havilland Otters,
@@ -707,7 +725,7 @@ Oh, okay. Even so.
 This was in September of- you know, on our calendar.
 
 [00:31:29] Art Bell:  
-Doesn't like a deportation offense to me.
+Doesn't sound like a deportation offense to me.
 
 [00:31:32] Richard C. Hoagland:  
 But they did, and Harris, you know, reported it. And he, you know, was one of those tongue-in-cheek, like, you know, this is what they do down here, you know, this is how they kind of get their jollies. But think about this: suppose the guy running the rumor was trying to tip us off that something very bizarre, dealing with high-tech exotic technology, is going down.
@@ -1712,7 +1730,13 @@ Right?
 That presumably will be possible one day, right?
 
 [01:48:03] Mark Pesce:  
-I would suggest that a better way to do that, rather than using a projection technology, yes, is to use nanotechnology. Remember what I said earlier?
+I would suggest that a better way to do that, rather than using a projection technology,
+
+[01:48:08] Art Bell:  
+Yes.
+
+[01:48:08] Mark Pesce:  
+Is to use nanotechnology. Remember what I said earlier about-
 
 [01:48:11] Art Bell:  
 You mean to actually create that world?
@@ -2264,7 +2288,13 @@ I think you should be. I think it's going to be very interesting, and this is ag
 But how are people going to break away from this? How will this not be an irresistible narcotic that will make television look like kid stuff?
 
 [02:32:18] Mark Pesce:  
-500 years ago, Art, all across Europe, theologians, priests, preachers, decried a new narcotic that had come out and was destroying the best minds in Europe. Do you know what it was? The novel.
+500 years ago, Art, all across Europe, theologians, priests, preachers, decried a new narcotic that had come out and was destroying the best minds in Europe. Do you know what it was?
+
+[02:32:32] Art Bell:  
+Hmm?
+
+[02:32:32] Mark Pesce:  
+The novel.
 
 [02:32:34] Art Bell:  
 Oh, the novel?

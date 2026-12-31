@@ -197,7 +197,13 @@ Hi, this is Michael in Norfolk, Virginia.
 Hey, Michael.
 
 [00:24:36] Caller 3 (Michael):  
-Listen, tonight's guest is interesting not only from the standpoint that he speaks about aliens in no nonsense terms, right? But also from the standpoint that he is a former Bohemian Grove insider who rubbed shoulders with all the people that Art and his panel were talking about on Thursday night.
+Listen, tonight's guest is interesting not only from the standpoint that he speaks about aliens in no nonsense terms.
+
+[00:24:46] Art Bell:  
+Right.
+
+[00:24:47] Caller 3 (Michael):  
+But also from the standpoint that he is a former Bohemian Grove insider who rubbed shoulders with all the people that Art and his panel were talking about on Thursday night.
 
 [00:25:03] Art Bell:  
 That would have been George and his.
@@ -497,7 +503,13 @@ It was two friends.
 All right. I was going to say.
 
 [00:36:59] Caller 7 (Beth):  
-No, no, no. It was two friends. All right. But this one of the friends was rather. She was sexually promiscuous.
+No, no, no. It was two friends.
+
+[00:37:00] Art Bell:  
+All right.
+
+[00:37:01] Caller 7 (Beth):  
+Um, but this one of the friends was rather. She was sexually promiscuous.
 
 [00:37:11] Art Bell:  
 Ah.
@@ -644,7 +656,13 @@ You wait a minute. You said you feel somebody sit on the bed.
 Yeah, you can actually feel the bed move when they sit down. Yeah, when somebody sits on the bed.
 
 [00:40:37] Art Bell:  
-I thought you said something else, and I bleeped it out. I thought, never mind. Anyway, so you and your wife feel somebody sit on the bed.
+I thought you said something else, and I bleeped it out. I thought, never mind. Anyway, so you-
+
+[00:40:41] Caller 9:  
+Oh.
+
+[00:40:42] Art Bell:  
+You and your wife feel somebody sit on the bed.
 
 [00:40:44] Caller 9:  
 Yeah.
@@ -1052,7 +1070,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is indeed. My guest is George Green, who claims alien contact. We'll get back to him in a moment. Yeah, apparently so. And I guess we're going to get to all of that.
 
 [01:06:30] George Green:  
-Yeah, and then the extraterrestrial thing, as far as the visualization, and I'm not supporting. I Billy Meier's case is, I've always supported Billy Meier and all that. That's where I became in contact. That's all I can. I have the letter. I don't know what that means any difference to the people? I got a letter two weeks away from Billy.
+Yeah, and then the extraterrestrial thing, as far as the visualization, and I'm not supporting. I Billy Meier's case is, I've always supported Billy Meier and all that. That's where I became in contact. That's all I can. I have the letter. I don't know what that means any difference to the people? I got a letter two weeks away from Billy. Two weeks ago.
 
 [01:06:47] Art Bell:  
 Okay, well, why not publish your photographs? That would help.
@@ -1061,13 +1079,13 @@ Okay, well, why not publish your photographs? That would help.
 Well, what'd it do? It's just photographs. And you know, I've got thousands of photographs that people have sent me from all over the world. That's not the point of the issue at this minute. The point is,
 
 [01:07:01] Art Bell:  
-No, but-
+No, but when you're-
 
 [01:07:01] George Green:  
-What information are we going to get from these issues?
+What information do- are we going to get from the extraterrestrials?
 
 [01:07:04] Art Bell:  
-Right? You of course that's right, and we're going to get to that. But I mean, in order to lay a foundation for that information, you've got to establish your own credibility in a way, right? And photographs don't hurt, or any other you know physical evidence that you have would be good.
+Right. You- of course that's right, and we're going to get to that. But I mean, in order to lay a foundation for that information, you've got to establish your own credibility in a way, right? And photographs don't hurt, or any other you know physical evidence that you have would be good.
 
 [01:07:23] George Green:  
 Well, I get physical evidence of material that I had spectrographic analysis done, and we have that information. We put that into a book.
@@ -1424,7 +1442,13 @@ They didn't make any difference. They just don't care. When you get up there, it
 Yes.
 
 [01:21:11] George Green:  
-And I've been, I had a lot of friends of governors and you know senators and these people. They just put you into power if they if money controls the thing or as Kissinger said, the absolute aphrodisiac is power. Yes. And they put whatever dangles them to put the position up there. So you have that. That's all. They don't care. It's that dual system. Well, whichever one you do, still is being manipulated. We have very few congressmen that are not manipulated by money back behind the scenes. I think we have the best government money can buy.
+And I've been, I had a lot of friends of governors and you know senators and these people. They just put you into power if they if money controls the thing or as Kissinger said, the absolute aphrodisiac is power.
+
+[01:21:23] Art Bell:  
+Yes.
+
+[01:21:23] George Green:  
+And they put whatever dangles them to put the position up there. So you have that. That's all. They don't care. It's that dual system. Well, whichever one you do, still is being manipulated. We have very few congressmen that are not manipulated by money back behind the scenes. I think we have the best government money can buy.
 
 [01:21:43] Art Bell:  
 I'm sure we do.
@@ -2249,7 +2273,13 @@ That's great.
 Upwards of what? About 90%, they say.
 
 [02:00:10] Caller 21 (Clinton):  
-About 90%. With that, a couple of years ago, I was toying around with this. I read about it, and I was trying. Well, what's how do you use this 90% of your brain? And very interesting things came of it. I found places where there were certain energies, like where I just had to go to feel better, and because of that, I became what I thought was a better person. Just because now, without trying to sound too freakish, I can, I can't see ahead, but I can see far enough to go. Well, that could be a problem. This could be like he's, you know, if someone does that. I've got a name. I'm going all over the place because I don't want to take too much time. First time calling. I have a name. I'm going to get a name of a creative scientist. I don't recall it right now. He's got 10 tapes out, and he's willing to come and debate with anybody that wants to sit down and debate with him about how the earth was created, and where we came from, and any scientific thesis about where we came from, he can show that it's wrong.
+About 90%.
+
+[02:00:11] Art Bell:  
+Uh-huh.
+
+[02:00:11] Caller 21 (Clinton):  
+Um, with that, I- a couple of years ago, I was toying around with this. I read about it, and I was trying. Well, what's how do you use this 90% of your brain? And very interesting things came of it. I found places where there were certain energies, like where I just had to go to feel better, and because of that, I became what I thought was a better person. Just because now, without trying to sound too freakish, I can, I can't see ahead, but I can see far enough to go. Well, that could be a problem. This could be like he's, you know, if someone does that. I've got a name. I'm going all over the place because I don't want to take too much time. First time calling. I have a name. I'm going to get a name of a creative scientist. I don't recall it right now. He's got 10 tapes out, and he's willing to come and debate with anybody that wants to sit down and debate with him about how the earth was created, and where we came from, and any scientific thesis about where we came from, he can show that it's wrong.
 
 [02:01:34] Art Bell:  
 And any scientific thesis, he can prove wrong.
@@ -2312,16 +2342,16 @@ That's interesting, isn't it?
 Yeah, it really bugs me. And I've only had one dream since, and that was one of those ones you can't talk about.
 
 [02:04:15] Art Bell:  
-And we just began to get a great deal of interference. Yeah.
+And we just began to get a great deal of interference.
 
-[02:04:19] Caller 22 (Dave):  
-Sometimes that does that.
+[02:04:18] Caller 22 (Dave):  
+Yeah. Sometimes that does that. How's that?
 
-[02:04:20] Art Bell:  
-How's that? Much better.
+[02:04:21] Art Bell:  
+All right. That's it. Much better.
 
-[02:04:22] Caller 22 (Dave):  
-Yes, but, you know, that was the only one of those natures. Isn't that even strange?
+[02:04:23] Caller 22 (Dave):  
+Yes, but the- you know, it's the- that was the only one of those natures. Isn't that even strange?
 
 [02:04:30] Art Bell:  
 Strange indeed. All right. Well, thank you. A brain aneurysm, and then the not only do the visions disappear, but the dreams, for the most part, except for one that he couldn't talk about, disappear as well. And again, I say it again: our brains really are the final frontier. There's so much we can learn. Wildcard line, you're on the air. Hi.

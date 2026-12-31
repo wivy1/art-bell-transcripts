@@ -1019,7 +1019,19 @@ Okay, first-time caller ever.
 Thank you.
 
 [01:35:05] Caller 5:  
-I was going to ask Linda, and I give her courage for speaking about this subject because not many people are upright, and people will think you're crazy. Oh, in Mexico these creatures are known as naguales, the dogmen. And the last three months, I've been getting the oral stories from the family about their encounters with a naguales, whether it's my aunt or an uncle. How familiar are you with the Carlos Castaneda's works?
+I was going to ask Linda, and I give her courage for speaking about this subject because not many people are upright, and people will think you're crazy. Oh, in Mexico these creatures are known as naguales, the dogmen.
+
+[01:35:22] Linda S. Godfrey:  
+Mm.
+
+[01:35:22] Caller 5:  
+And the last three months, I've been getting the oral stories from the family about their encounters with a naguales,
+
+[01:35:32] Art Bell:  
+Right.
+
+[01:35:32] Caller 5:  
+Whether it's my aunt or an uncle. How familiar are you with the Carlos Castaneda's works?
 
 [01:35:38] Linda S. Godfrey:  
 Yeah, I've read some of those, and I am fairly familiar with them. Not everyone agrees that they're entirely accurate. I've had a lot of correspondence with some Central and South American people who study these things quite a bit. But did you have a special question about him, or...?

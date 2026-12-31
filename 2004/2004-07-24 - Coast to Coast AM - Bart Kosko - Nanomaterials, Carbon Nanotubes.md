@@ -803,10 +803,10 @@ Yeah. How many years would you guess? A decade? Two decades? Three?
 To have that kind of very simple programmable matter, I think certainly a prototype within 10 years, maybe sooner.
 
 [01:23:01] Art Bell:  
-My goodness! No wonder it's lighting up the way it is. Are nanotechnological companies beginning to draw support from investors? That sort of thing,
+My goodness! No wonder it's lighting up the way it is. Are nanotechnological companies beginning to draw support from investors? That sort of thing?
 
 [01:23:13] Bart Kosko:  
-In a very big way. I was involved in the mentioned earlier the neural network field, as I still am in the fuzzy field. These fields were exploding 10, 15 years ago. VCs came in, companies were started. You have a lot of products now with both of those technologies. It looks just like that now, only bigger for nanotechnology. And the other thing, Art, is after the dot-com bust, venture capitalists were skittish. So there's a huge backlog or pool of available venture capital. And one of the ways it's being spent is not so much on dot-com software kinds of things, but on things like nano ventures.
+Yeah, in a very big way. I was involved in the mentioned earlier the neural network field, as I still am in the fuzzy field. These fields were exploding 10, 15 years ago. VCs came in, companies were started. You have a lot of products now with both of those technologies. It looks just like that now, only bigger for nanotechnology. And the other thing, Art, is after the dot-com bust, venture capitalists were skittish. So there's a huge backlog or pool of available venture capital. And one of the ways it's being spent is not so much on dot-com software kinds of things, but on things like nano ventures.
 
 [01:23:46] Art Bell:  
 Well, there's the fool me once thing too, though, and so that's held a lot of people back, I suppose, right?
@@ -1358,13 +1358,13 @@ We lost a lot of liberties in exchange for, I think, some very dubious securitie
 Right.
 
 [02:19:21] Bart Kosko:  
-And so far as I can see from the data they've released, they've never, we have, they've never turned a request down. Now the FBI, when that was set up, that was only for foreign investigations and terrorist type things, but a very one or two word subtle change to the text of the patriot in the Patriot Act to that statute now allows the FISA to issue such search warrants for any criminal activity. Think about that
+And so far as I can see from the data they've released, they've never, we have, they've never turned a request down. Now the FBI, when that was set up, that was only for foreign investigations and terrorist type things, but a very one or two word subtle change to the text of the patriot in the Patriot Act to that statute now allows the FISA to issue such search warrants for any criminal activity. Now think about that. It went-
 
 [02:19:47] Art Bell:  
-Here in the U.S. domestically, right?
+Here in the U.S. domestically.
 
 [02:19:49] Bart Kosko:  
-And we just don't know because there's no way to get access to it. That this is where there's no sunshine law applicable, unlike most cases in the government. It's a very scary thing. Now maybe they can they've saved us. We don't know about some terrible terrorist plots, but to allow that to extend to law enforcement, I was involved also, and you can see this on my website in the op-eds. A lot of folks in opposing the expansion of power before 9/11 of the FBI in getting search warrants and what's called the Carnivore system and others, and in the FBI, as good intention as they are, at every step was always pushing the fuzzy logical limit of the language of text that limits them because they want to get what they feel are the bad guys.
+Right. And we just don't know because there's no way to get access to it. That this is where there's no sunshine law applicable, unlike most cases in the government. It's a very scary thing. Now maybe they can they've saved us. We don't know about some terrible terrorist plots, but to allow that to extend to law enforcement, I was involved also, and you can see this on my website in the op-eds. A lot of folks in opposing the expansion of power before 9/11 of the FBI in getting search warrants and what's called the Carnivore system and others, and in the FBI, as good intention as they are, at every step was always pushing the fuzzy logical limit of the language of text that limits them because they want to get what they feel are the bad guys.
 
 [02:20:28] Art Bell:  
 Of course.

@@ -800,16 +800,22 @@ Yeah, it's. Interestingly, our I think we're going through a paradigm shift in s
 Well, when science finds something that it doesn't understand, a lot of times, unfortunately, it virtually puts it on the shelf. Then occasionally, there's something so big they can't do that. There's an offshore discovery off the shore of Cuba, in which they believe they found a lost city about 2,200 feet off underwater. Now, Last Ice Age would account for about 300 feet at best, and you know, there's just no way there should be what was described with side scan sonar as buildings, pyramidal shapes, roads, highways, what appeared to be an urban city, 2,200 feet off the western coast of Cuba, and National Geographic is on that one right now, and we'll eventually find out. But what we believe to be true about ourselves and our past may not be exactly the way it happened. And of course, science is very slow to accept such things. It has a certain way, and it believes a certain thing occurred, and a lot of careers and people's money and grant money and stuff is at stake along with those careers, and so they don't change easily. Easily, they're very slow to make changes, but at the same time, they're capable of making very fast, rash decisions. For example, in San Francisco, they did, I thought, a very dangerous experiment. I felt very sorry for the fellow he had AIDS, and they had this idea of completely killing his immune system. I mean, utterly destroying whatever was left of it and replacing it with a simian immune system. And they did that. Now they just did it. Now the possible consequences of that are pretty horrific in themselves. In other words, gee whiz, some sort of simian-human combination new disease could have come of it. Who knows what could have come of it? It was very heroic that they gave this shot for the fellow, but it's kind of like they admitted there could be society-wide consequences-a small risk, but you know they didn't really discuss that with us before they, in essence, pushed the button. They just went ahead and did it.
 
 [01:46:46] Dean Koontz:  
-Well, that that too is a history of science, and I am pro-science, pro-progress. We all have what we have because of its work more often than not. But you do wonder sometimes about the perspective of some people who will do something like that. But you go all the way back to the finding of the or the original work on the Manhattan Project, and when the first atomic reaction was created, there were a significant number of physicists who did believe there was a possibility that when we began an atomic chain reaction, it would be uncontrollable and that it would spread throughout the entire atmosphere of the planet. And they went ahead with it anyway. And
+Well, that that too is a history of science, and I am pro-science, pro-progress. We all have what we have because of its work more often than not. But you do wonder sometimes about the perspective of some people who will do something like that. But you go all the way back to the finding of the or the original work on the Manhattan Project, and when the first atomic reaction was created, there were a significant number of physicists who did believe there was a possibility that when we began an atomic chain reaction, it would be uncontrollable and that it would spread throughout the entire atmosphere of the planet. And they went ahead with it anyway.
 
 [01:47:28] Art Bell:  
-It would destroy everything.
+And it would destroy everything.
 
 [01:47:30] Dean Koontz:  
-Yes, and of course that turned out not to be true. But there was a significant number of reputable people who were afraid who thought
+Yes, and of course that turned out not to be true. But there was a significant number of reputable people who were afraid it was exactly what-
 
 [01:47:36] Art Bell:  
-The entire atmosphere could go into a chain reaction, and that would instantly be the end of us.
+Who thought the entire atmosphere could go into a chain reaction.
+
+[01:47:39] Dean Koontz:  
+Mm-hmm.
+
+[01:47:39] Art Bell:  
+And that would instantly be the end of us.
 
 [01:47:41] Dean Koontz:  
 Yes.

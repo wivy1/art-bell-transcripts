@@ -338,7 +338,13 @@ Not to mention water.
 Yeah, Americans don't really understand what it's like, not to be able to get food. It's an impossible concept because we have never experienced it. Really, never.
 
 [00:28:14] Edward A. Dames:  
-You know, we've grown very complacent about a number of things, and that's going to change. It's changing right now in those parched areas of the East.
+You know, we've grown very complacent about a number of things, and that's going to change.
+
+[00:28:19] Art Bell:  
+But-
+
+[00:28:19] Edward A. Dames:  
+It's changing right now in those parched areas of the East.
 
 [00:28:22] Art Bell:  
 But well, yeah. In look, in parts of the Orient, North Korea, they are starving to death. There has been reported cannibalism in North Korea. It's horrible, absolutely horrible. So it doesn't take a great change in our climate to produce a dramatic change in the ability to grow food, does it?
@@ -383,10 +389,10 @@ It's six videotapes, and it's 10 hours of instruction.
 A four-month course.
 
 [00:34:30] Art Bell:  
-Four-month-
+A four-month course.
 
 [00:34:30] Edward A. Dames:  
-We do have a $70 upsale on that.
+We do have a $70 off sale on there.
 
 [00:34:33] Art Bell:  
 All right, and the price for the whole thing?
@@ -1685,10 +1691,10 @@ Well, selective listening is what I get here on the radio. People say you said t
 We are looking through the eyes, figuratively speaking, of Nostradamus to see what he was looking at when he described in those terms that were translated into English as the King of Terror.
 
 [01:57:44] Art Bell:  
-You know what I mean?
+But you know what I mean?
 
 [01:57:45] Edward A. Dames:  
-He was describing the king of terrorists.
+Turns out he was describing the king of terrorists.
 
 [01:57:47] Art Bell:  
 Sure, but you understand what I mean when I say.

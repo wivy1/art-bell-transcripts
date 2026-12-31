@@ -1238,7 +1238,7 @@ They did know. They did know each other, and one of them was in Florida at the t
 So in other words, really, you're almost back in the CIA. I mean, this is intelligence.
 
 [01:38:27] Derrel Sims:  
-I don't see what the
+I don't see what the difference is.
 
 [01:38:28] Art Bell:  
 Counterintelligence. I don't either. I don't either. But I would be very concerned that their mental capabilities are dealing with her mental state would be better than your ability to. My my my! I can see how you really get in trouble. All right, stay right where you are. Derrel Sims is my guest. This is Coast to Coast AM.
@@ -1580,10 +1580,22 @@ Yeah,
 You find somebody that has skills that can do the number one that understands the physical condition of the person involved, and through a doctor or neurologist or whoever would be and have them deal with that along that line. I think that it would be wise to find out what actually happened. And I mean, it's rather interesting that there's two separate views here. The girl has a view that they're okay, and you have a view that
 
 [02:05:48] Caller 1 (Kathy):  
-Oh, I don't think
+Oh, I don't think it was okay at all.
 
 [02:05:49] Derrel Sims:  
-Something else is there. Something a little frightening. Calvin Parker and his friend had two separate views when they came off the craft too. One of them thought he had practically seen the face of God, and the other one came out with himself cut to pieces, literally. The opposite. Yeah, that's a bad deal. So, in my view, you should find somebody in the kindest way. You know, when it comes to my brain or my head, somebody's going to be working on. They're going to be the best, or they're not going to be doing anything for me.
+Something else is there. Something a little frightening. Calvin Parker and his friend had two separate views when they came off the craft too. One of them thought he had practically seen the face of God, and the other one came out with himself cut to pieces.
+
+[02:06:05] Art Bell:  
+Mm-hmm.
+
+[02:06:05] Derrel Sims:  
+Literally.
+
+[02:06:06] Caller 1 (Kathy):  
+The opposite. Yeah, that's the way I feel.
+
+[02:06:07] Derrel Sims:  
+So, in my view, you should find somebody in the kindest way. You know, when it comes to my brain or my head, somebody's going to be working on. They're going to be the best, or they're not going to be doing anything for me.
 
 [02:06:21] Caller 1 (Kathy):  
 You bet. Well, I'm just going to leave you some voicemail very soon.

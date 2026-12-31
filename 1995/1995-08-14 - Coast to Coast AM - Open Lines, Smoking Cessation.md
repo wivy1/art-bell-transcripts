@@ -34,7 +34,13 @@ The O.J. Simpson trial, the Fuhrman tapes. This is it, folks. It may be the bigg
 Art, regarding the execution story, is our government great or what? Signed, Pat. Yeah, I don't understand that, but oh well. Art, I think a winning ticket in '96 would be Buchanan and Alan Keyes, or maybe Buchanan and Linda Smith. I think the definition of an illegal drug ought to be, quote, "A substance one takes that can affect the person to the extent that he or she may harm another." End quote. Drug usage has gone way up since Clinton got into office. Now he only goes after cigarettes. Makes me wonder what the administration personnel smoke. Regards, Vince. And finally, Carson from Houston says, Art, don't you feel that terrorist actions are possibly encouraged, tolerated, or even committed by those in this country in order to impose tyrannical restrictions on our freedoms. Well, no, I don't. Actually, Carson, no, I don't. I think they are a threat to our freedom, but I don't think they're being encouraged in order to remove our freedom. I think that's going to be the end effect, though. And away we go west of the Rockies. You're on the air. Hi.
 
 [00:23:06] Caller 1 (Pete):  
-Hi there, Mr. Bell. Bing dong. This is Pete in Portland, Portland, Oregon.
+Hi there, Mr. Bell. Bing dong. This is Pete in Portland.
+
+[00:23:09] Art Bell:  
+Yes, Pete.
+
+[00:23:09] Caller 1 (Pete):  
+Portland, Oregon.
 
 [00:23:11] Art Bell:  
 Yes.

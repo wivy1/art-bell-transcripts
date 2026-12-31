@@ -2725,10 +2725,16 @@ Well, actually, I have sort of a quasi answer, and I'll go as follows. Back in t
 Okay. So nanotechnology that does make sense. I mean, it would make a stronger, harder, longer-lasting, self-repairing container, one where we could be certain that a woman in high heels couldn't walk up and kick it and have a nuclear spill.
 
 [02:44:42] Charles Ostman:  
-Hopefully not. But yes, the whole idea of having a material that would hold up under the bombardment of nuclear fission over time-that's exactly what you're looking for.
+Hopefully not. But yes, the whole idea of having a material that would hold up under the bombardment of nuclear fission over time-that's exactly what you're looking for. That's right.
 
 [02:44:50] Art Bell:  
-Because I know they've dumped these containers out the back of trucks. They've had train collisions, but they have not yet encountered an angry woman in high heels.
+Because I know they've dumped these containers out the back of trucks. They've had train collisions-
+
+[02:44:56] Charles Ostman:  
+Oh, sure.
+
+[02:44:56] Art Bell:  
+But they have not yet encountered an angry woman in high heels.
 
 [02:45:00] Charles Ostman:  
 No comment.

@@ -1297,7 +1297,13 @@ According to their beliefs,
 According to their culture and their bias. And there will be people who, even faced with the certainty that there is a greater power above our heads, will say
 
 [01:19:11] Art Bell:  
-They will deny it. They will the scientists. They reject it. The scientists, for example, will find a scientific explanation for it.
+They will deny it. They will- the scientists-
+
+[01:19:12] Malachi Martin:  
+No, they'll reject it.
+
+[01:19:14] Art Bell:  
+The scientists, for example, will find a scientific explanation for it.
 
 [01:19:18] Malachi Martin:  
 Well, there will remember the famous so-called Aurora Borealis in 1938.

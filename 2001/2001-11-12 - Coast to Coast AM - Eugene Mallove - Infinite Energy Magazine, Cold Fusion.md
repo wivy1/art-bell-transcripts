@@ -748,13 +748,7 @@ Yeah, there are plenty of companies working. Is that loud enough?
 I think so. The louder, the better.
 
 [01:16:09] Eugene Mallove:  
-All right, there are many private companies in the United States working on this. Private companies, private individuals. There are people in, as I say, these foreign countries that I've listed. So it's going to happen.
-
-[01:16:25] George Noory:  
-All right. What's...
-
-[01:16:28] Eugene Mallove:  
-What the world would look like with cold fusion is as follows: We would not have central power stations, in my opinion, in all likelihood. We would have small, compact units per home, or per apartment building, as an example, or in a major industrial complex. There might be one plant. Basically, the reactors would provide electricity and heat or cooling, and the cost of the produced electricity would be virtually zero. There would be no recurrent fuel cost because, really, the cost of the heavy water fraction out of water would be so minuscule compared to the value the energy, that it would not be a factor.
+All right, there are many private companies in the United States working on this. Private companies, private individuals. There are people in, as I say, these foreign countries that I've listed. So it's going to happen. All right? What's- what the world would look like with cold fusion is as follows: We would not have central power stations, in my opinion, in all likelihood. We would have small, compact units per home, or per apartment building, as an example, or in a major industrial complex. There might be one plant. Basically, the reactors would provide electricity and heat or cooling, and the cost of the produced electricity would be virtually zero. There would be no recurrent fuel cost because, really, the cost of the heavy water fraction out of water would be so minuscule compared to the value the energy, that it would not be a factor.
 
 Basically, there would be a capital cost to acquire the equipment, obviously, to produce the electricity and heat and cooling, but there would be no recurrent fuel cost. Now, this is a very alien concept to us. We're used to the idea that energy has to be expensive, or it has to at least be something that we have to pay for.
 
@@ -878,10 +872,10 @@ What I find fascinating is that this universe seems to have everything we need t
 [01:24:35] Eugene Mallove:  
 Except human beings with their armoring, as it were, and their bad behavior and their just unbelievable obstinacy in denying realities, okay, that are brought to them on silver platters on occasion. Human beings are their own worst enemy. There's very little doubt about that. Look at the strife in the world today. Do we really need the strife? Of course not, but we're doing it anyway. Do we really need to tell scientists who come to the world and say, "Here, I have a discovery. We're not sure exactly what it is, but why don't you look at it, okay, and investigate it? And then maybe, since we see it and we're convinced it's real, maybe you will too."
 
-But instead of that, they get run out of the country. You know, Stanley Pons, an American citizen,
+But instead of that, they get run out of the country. You know, Stanley Pons, an American citizen, was-
 
 [01:25:30] George Noory:  
-He still alive?
+Is he still alive?
 
 [01:25:31] Eugene Mallove:  
 Yes, but he's no longer an American. He went to France. He was sick of being called a fraud. I'm pretty sick of it too, but I'm still an American. And he couldn't take it any longer. He was, of course, the focus, the focus, one of the focuses. Now, Dr. Martin Fleischmann of England, the much more jovial and thick-skinned guy, would have to say he survived it and he's still working in it, aiding the Italian program. He's getting on in years. He's 62 when the cold fusion was announced. He's now, you know, 13 years older.

@@ -1714,7 +1714,19 @@ Yes, exactly. She's feeling what others feel from the other side, from here and 
 Unfortunately, it's very difficult. It is a training process that has to go on and discipline. There will be times that she won't be able to stop it. That happens to me. It just keeps gnawing at you because it's urgent. It needs to be told. You need to pay attention to it. But there are other times where you can allow a specific time of day where you will go into a meditative state and therefore allow that to come in. But for everyone, it's very important to realize something. The incredible thing to remember is this: you are all psychic right now, and when you activate your psychic abilities, the answers to life's most important questions will come to you with astonishing accuracy. Listen to your inner voice.
 
 [02:33:19] Art Bell:  
-And on that note, we're done. We're out of time. We're controlled by the clock, Evelyn. So it has been an incredible, intense, incredible program. No doubt about it. Thank you for being here, and we will do it again. In the meantime, I hope they contact you. Your number is 800-700-9345. Thank you, Evelyn.
+And on that note, we're done. We're out of time. We're controlled by the clock, Evelyn.
+
+[02:33:26] Evelyn Paglini:  
+Oh, thank you so much, Art.
+
+[02:33:26] Art Bell:  
+So it has been an incre- it's been an intense, incredible program. No doubt about it. Thank you for being here, and we will do it again.
+
+[02:33:35] Evelyn Paglini:  
+Oh, thank you so much.
+
+[02:33:35] Art Bell:  
+In the meantime, I hope they contact you. Your number is 800-700-9345. Thank you, Evelyn.
 
 [02:33:43] Evelyn Paglini:  
 You're welcome. Good night.

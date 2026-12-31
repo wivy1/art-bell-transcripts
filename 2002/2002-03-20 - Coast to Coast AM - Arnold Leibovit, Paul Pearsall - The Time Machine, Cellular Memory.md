@@ -922,11 +922,11 @@ Yeah.
 [01:09:59] Paul Pearsall:  
 And I'm tired of that kind of. I hate to sound angry about it, but I heard a lot of that. That if you had the right attitude, you would have lived. That wasn't the point. But the point was that they were giving me a death sentence and not allowing me to heal in my way.
 
-[01:10:12] Art Bell:  
-And
+[01:10:11] Art Bell:  
+Mm-hmm.
 
 [01:10:12] Paul Pearsall:  
-Here we are now. That's maybe almost 14 years ago. I feel you'll get a laugh out of this. Art, I go for my physical exam about a year ago, and you're always worried, even if after you've gone through something like this.
+And here we are now. That's maybe almost 14 years ago. You'll get a laugh out of this. Art, I go for my physical exam about a year ago, and you're always worried, even if after you've gone through something like this.
 
 [01:10:23] Art Bell:  
 Of course, it'll come back.
@@ -2348,16 +2348,19 @@ Yeah, I think that there's a real so good rationale for what you're saying becau
 No valve. Anyway, the other thing is, have you have you do you think that the Bach remedies out of England would be of any use for the people suffering from nightmares once they make their stories known and they're properly recorded as data and before their own system stabilizes, maybe they could be helped with those. And if that's not familiar, I can give you a couple quick references.
 
 [02:38:45] Paul Pearsall:  
-I only know a little bit about it, but I think the answer would be yes to that. I think
+I only know a little bit about it, but I think
 
-[02:38:48] Caller 3 (Susan):  
+[02:38:47] Caller 3 (Susan):  
 Okay.
 
-[02:38:49] Caller 3 (Susan):  
-What I'd asked
+[02:38:47] Paul Pearsall:  
+The answer would be yes to that. I think
+
+[02:38:48] Caller 3 (Susan):  
+Okay, it's called-
 
 [02:38:49] Paul Pearsall:  
-That earlier, that might be helpful.
+When Art asked that earlier, that might be helpful.
 
 [02:38:50] Caller 3 (Susan):  
 Yeah, get the Philip Chancellor casebook. He's the author of the casebook, and then Mechthild Scheffer out of I think Switzerland has done a wonderful book which concentrates on using them for psychological purposes rather than any tie into the physical.
@@ -2561,10 +2564,10 @@ So, from my perspective, tonight's show could just be like chapter one for the r
 Are you kidding? You get a Hawaiian going, you could probably you could just leave, Art. I'll just talk.
 
 [02:47:12] Art Bell:  
-Yeah, well, that's been suggested too. No, no,
+All right. Yeah, well, that's been suggested too.
 
 [02:47:16] Paul Pearsall:  
-There's tons. I know that they didn't want to get into the miracle issue today, but the research on miracles again pushes the envelope far beyond this. And
+No, no. Oh, there's tons. I know that they didn't want to get into the miracle issue today, but the research on miracles again pushes the envelope far beyond this. And
 
 [02:47:24] Art Bell:  
 Well, we should do an entire program on that, is what I am blatantly suggesting.

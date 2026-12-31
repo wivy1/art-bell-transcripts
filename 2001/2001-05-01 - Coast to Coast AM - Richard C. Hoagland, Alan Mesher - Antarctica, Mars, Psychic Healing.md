@@ -11,7 +11,7 @@ From the high desert in the Great American Southwest, I bid you all good evening
 All right, the man who was such a big part of the incredible recent PAX TV special all about Mars. Boy, was he good too! Richard C. Hoagland. Richard, welcome back.
 
 [00:06:23] Richard C. Hoagland:  
-Welcome back.
+Welcome back to you too, Art.
 
 [00:06:23] Art Bell:  
 I'm not going to do a long introduction because they know you.
@@ -38,10 +38,16 @@ Ah, boy.
 It's amazing. So they've all said, "How can we get a tape?" You go to Enterprise and log on to the site there, and you can order a tape.
 
 [00:07:31] Art Bell:  
-All right. Well,
+All right. Well, it was a-
 
 [00:07:33] Richard C. Hoagland:  
-And one other thing. Yes. You know, you say "my special." I did help write the script. They asked me a lot of questions. We put a lot of people in front of them to interview, but there were a huge team of people at Grizzly Adams Productions and at PAX who actually put this thing together hands-on. And I must say that I have been interviewed countless times over the years. It's been like a generation, Art. 20 years I've been doing this.
+And one other thing.
+
+[00:07:35] Art Bell:  
+Yes.
+
+[00:07:35] Richard C. Hoagland:  
+You know, you say "my special." I did help write the script. They asked me a lot of questions. We put a lot of people in front of them to interview, but there were a huge team of people at Grizzly Adams Productions and at PAX who actually put this thing together hands-on. And I must say that I have been interviewed countless times over the years. It's been like a generation, Art. 20 years I've been doing this.
 
 [00:07:55] Art Bell:  
 Yes.
@@ -746,16 +752,16 @@ Well,
 In a future update, we're going to lim out now that this is all kind of coming out, some of the other strangenesses about Antarctic research, going back to even before World War II.
 
 [00:40:53] Art Bell:  
-You know, it just bums me out, Richard, that the most important questions for mankind, aside from the presence of a god, would be: Who-
+You know, it just bums me out, Richard, that the most important questions for mankind, aside from the presence of a god, would be-
 
 [00:41:03] Richard C. Hoagland:  
-Are we?
+Who are we?
 
 [00:41:03] Art Bell:  
 Who are we?
 
 [00:41:04] Richard C. Hoagland:  
-What are we doing in this?
+And what are we doing in this place?
 
 [00:41:05] Art Bell:  
 What are we doing here? Why are we here? Were there others before us? Are we the first? All of these questions, the most important questions for mankind, are the ones that they seem hell-bent on, if they are discovering them, keeping them from us.
@@ -917,7 +923,13 @@ You know, it is. It is a great question, and when I do my seminars in person in 
 Well, you put it down here last.
 
 [00:50:57] Alan Mesher:  
-Yeah, I know. One feller at one of these seminars, a younger guy who was there with a very attractive young woman, raised his hand and he said, "The purpose of life is to breed." And I said, "Well, no, it's basically true." He left early.
+Yeah, I know. One feller at one of these seminars, a younger guy who was there with a very attractive young woman, raised his hand and he said, "The purpose of life is to breed." And I said, "Well, no, it's-"
+
+[00:51:08] Art Bell:  
+To breed?
+
+[00:51:09] Alan Mesher:  
+"Basically true." He left early.
 
 [00:51:10] Alan Mesher:  
 He had to go breed.

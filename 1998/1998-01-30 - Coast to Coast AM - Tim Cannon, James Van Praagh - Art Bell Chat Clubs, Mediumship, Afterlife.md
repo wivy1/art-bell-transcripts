@@ -101,7 +101,25 @@ Is there any attachment between what is buried under these headstones?
 No, but let me just go back real quickly, because I'll tell you a real quick funny thing. It's in my book. I note this in my book. One of my earliest childhood experiences about this stuff. I cut school with some friends of mine when I was about eight years old, and we went to a graveyard and we're sitting there having lunch. And so these two little kids, all three of us, saw these two little kids playing. A little girl, a little boy, about five and six years of age, and they were playing around the gravestone, a little bit away. And we looked at them, and we walked over. We said, "Look, do you see them?" We walked over there, and they kind of disappeared. We couldn't find them, and we looked on the gravestone, and it was a little boy and girl, brother and sister, that died two years earlier, and they were buried there, and that was the very first experience I had with
 
 [00:07:35] Art Bell:  
-Well, okay. See, that implies there's some sort of connection. I don't want to think that somehow. Many of us are when we die not buried but cremated or something else. So, is there a connection between our bodies and our afterlife? There is a connection.
+Well, okay. See, that implies there's some sort of connection. I-
+
+[00:07:38] James Van Praagh:  
+Definitely.
+
+[00:07:38] Art Bell:  
+I don't want to think that somehow.
+
+[00:07:40] James Van Praagh:  
+Right.
+
+[00:07:42] Art Bell:  
+Many of us are when we die not buried but cremated or something else.
+
+[00:07:46] James Van Praagh:  
+Right.
+
+[00:07:46] Art Bell:  
+So, is there a connection between our bodies and our afterlife? There is a connection.
 
 [00:07:53] James Van Praagh:  
 No, in some ways there is not. In that we are first and foremost spirit. We are spirit beings encased in a physical vehicle, just like we have a car to drive in this physical world. It's the same thing with a spirit. We have a spirit. We have a physical body. Have to get us around in this physical earth.
@@ -569,10 +587,10 @@ There is nature there as there is here.
 There is nature there. There are animals over there. Animals. And they are not fierce animals. You can talk to the animals. You can by telepathy. Everything's done with telepathy over there. You don't have to speak. It's all done by the mind. You see. And there's no reason for them to fear over there. There's no fear. And people are revealed for who they are. It's almost like with no clothes on. You see who the person is for their true being. See, everything is uncovered. You are completely naked. In that you are who you are, and people see you for your character of who you are. Isn't that scary?
 
 [00:36:01] Art Bell:  
-That's exactly what I was sitting here thinking. Isn't that scary? I want to talk a little bit more about animals because there's some pretty weird things going on right now in our world with animals, and I'll tell you about that, and you can comment on it when we come back. My guest is James Van Praagh. He's the nation's, I think, premier spiritual medium. He also has the nation's number one bestseller right now, a book called Talking to Heaven. So obviously, an awful lot of people believe what James Van Praagh does is absolutely right on the money. From the High Desert, the place that will answer this is Coast to Coast AM. Is James Van Praagh?
+That's exactly what I was sitting here thinking. Isn't that scary? I want to talk a little bit more about animals because there's some pretty weird things going on right now in our world with animals, and I'll tell you about that, and you can comment on it when we come back. My guest is James Van Praagh. He's the nation's, I think, premier spiritual medium. He also has the nation's number one bestseller right now, a book called Talking to Heaven. So obviously, an awful lot of people believe what James Van Praagh does is absolutely right on the money. From the High Desert, the place that will answer. This is Coast to Coast AM.
 
-[00:36:50] Art Bell:  
-James, welcome back.
+[00:36:49] Art Bell:  
+Is James Van Praagh. James, welcome back.
 
 [00:36:52] James Van Praagh:  
 Thank you.
@@ -1292,7 +1310,13 @@ I agree with you. I think we're.
 That is a blanket statement, you know, in a response to that because it's hard to say.
 
 [01:15:58] Art Bell:  
-We're off into unknown territory. That's for sure. It scares the fire out of me.
+We're off into unknown territory. That's for sure.
+
+[01:16:01] James Van Praagh:  
+Mm-hmm.
+
+[01:16:01] Art Bell:  
+It scares the fire out of me.
 
 [01:16:02] James Van Praagh:  
 It's very scary when men does that sort of thing.
@@ -1307,7 +1331,7 @@ I would. No, I was just on, but a week ago.
 A week ago.
 
 [01:16:15] James Van Praagh:  
-I had the most response from any guest I've ever had on that show.
+I had the most- he had the most response from any guest he ever had on that show.
 
 [01:16:19] Art Bell:  
 Wow.
@@ -1949,13 +1973,55 @@ Yes.
 That's what I need to know.
 
 [01:38:04] Art Bell:  
-I just say yes. In other words, spiritual or religious. However, you want to consider it. You have acknowledged that hell exists.
+I just say yes. In other words, spiritual or religious. However you want to consider it.
+
+[01:38:08] James Van Praagh:  
+Well-
+
+[01:38:09] Art Bell:  
+You have acknowledged that hell exists.
 
 [01:38:10] James Van Praagh:  
 Definitely, but I don't acknowledge that hell exists in a religious setting, like a Christian religion, like the devil with a pitchfork and that sort of thing. I don't believe that at all. I believe there's torment, but I believe the torment is of the consciousness of the individual. That to me is the hell.
 
-[01:38:30] Caller 7:  
-There was a movie which I can never recall the name of when I want to recall it about a woman who went out into the desert. You can probably hit the name of the movie for me with her baby daughter, and she was determined that the end of the world was coming and that the horsemen were about to ride and she was going to go to the desert and meet God, and God didn't show up, and she began to get hungry and blah blah blah blah. Anyway, it turns out she was going to kill her daughter to send her daughter to God, and then kill herself. Well, she killed her daughter, and she didn't have it within her to kill herself. Then she went at the end of the movie. She went to heaven, almost. She went to some sort of apparent waiting room in between here and that next level, and she was required to judge herself. In other words, and her judgment was that she not go to heaven, not be allowed to join her daughter, who was indeed there, but remain forever outside that realm or that dimension. And she chose to condemn herself.
+[01:38:30] Art Bell:  
+There was a movie which I can never recall the name of when I want to recall it about a woman who went out into the desert. You can probably hit the name of the movie for me with her baby daughter, and she was determined that the end of the world was coming and that the horsemen were about to ride and she was going to go to the desert and meet God, and God didn't show up.
+
+[01:39:03] James Van Praagh:  
+Hmm.
+
+[01:39:04] Art Bell:  
+And she began to get hungry and blah blah blah blah. Anyway, it turns out she was going to kill her daughter
+
+[01:39:12] James Van Praagh:  
+Mm.
+
+[01:39:13] Art Bell:  
+To send her daughter to God, and then kill herself. Well, she killed her daughter,
+
+[01:39:19] James Van Praagh:  
+Mm.
+
+[01:39:19] Art Bell:  
+And she didn't have it within her to kill herself. Then she went at the end of the movie. She went to heaven, almost. She went to some sort of apparent waiting room in between here and that next level, and she was required to judge herself.
+
+[01:39:43] James Van Praagh:  
+Mm-hmm.
+
+[01:39:44] Art Bell:  
+In other words, and her judgment was that she not go to heaven, not be allowed to join her daughter, who was indeed there, but remain forever outside that realm or that
+
+[01:39:55] James Van Praagh:  
+Hmm.
+
+[01:39:55] Art Bell:  
+Dimension.
+
+[01:39:56] James Van Praagh:  
+Interesting.
+
+[01:39:57] Art Bell:  
+And she chose to condemn herself.
 
 [01:39:59] James Van Praagh:  
 Interesting. Very interesting.

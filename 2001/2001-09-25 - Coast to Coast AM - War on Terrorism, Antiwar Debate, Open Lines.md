@@ -698,7 +698,7 @@ He has the same- Yes, he did.
 Yes.
 
 [00:34:56] Caller 6:  
-And he accomplished nothing. He didn't get Saddam Hussein, and the only thing that happened at the end of that war, and he lost. By the way, I think because of that, he gave the Queen of England gave Schwarzkopf a button because he saved her petrol her British Petro.
+And he accomplished nothing. He didn't get Saddam Hussein, and the only thing that happened at the end of that war, and he lost. By the way, I think because of that, he gave- the Queen of England gave Schwarzkopf a button because he saved her petro, her British Petro. So-
 
 [00:35:17] Art Bell:  
 Well, let me stop you in the interest of brevity here, and just ask you what you would do. In other words, if you were president and thousands of Americans had just been killed, as has is the case, and the buildings destroyed, the Pentagon certainly hundreds, a couple hundred there at the Pentagon dead. What would you do as president?
@@ -1228,16 +1228,28 @@ Doo doo, yeah. Thanks for covering me.
 Yeah, okay.
 
 [00:55:33] Caller 10 (Brian):  
-Yeah, we don't have a choice in this instance, and I don't see it going anywhere positive. I think it's going to escalate, and I don't see how we can get away from eventual bacterial warfare, what have you. It's a downward spiral from here. But we didn't pick this fight, but we really have no choice. We do have to respond to it. We cannot just look the other way. As individuals, we can turn the cheek.
+Yeah, we don't have a choice in this instance, and I don't see it going anywhere positive. I think it's going to escalate, and I don't see how we can get away from eventual bacterial warfare, what have you. It's a downward spiral from here. But we didn't pick this fight, but we really have no choice. We do have to respond to it. We cannot just look the other way.
+
+[00:55:58] Art Bell:  
+What do you-
+
+[00:55:58] Caller 10 (Brian):  
+As individuals, we can turn the cheek. If-
 
 [00:55:59] Art Bell:  
 Well, what do you make out of all of this sudden wussiism?
 
 [00:56:05] Caller 10 (Brian):  
-Well, it's you know Americans don't really like war. We don't want to have to kill people.
+Well, it's you know Americans don't really like war. We don't want to have to kill people. We don't want to-
 
 [00:56:10] Art Bell:  
-We don't want to. Nobody likes war. Anybody who likes war is nuts.
+No. Nobody likes war.
+
+[00:56:12] Caller 10 (Brian):  
+We don't- Right.
+
+[00:56:13] Art Bell:  
+Anybody who likes war is nuts. That's not-
 
 [00:56:14] Caller 10 (Brian):  
 We don't want it, and we don't want to send our kids over to die. And we, you know, it may get to the point where we all got to go. It may get that large.

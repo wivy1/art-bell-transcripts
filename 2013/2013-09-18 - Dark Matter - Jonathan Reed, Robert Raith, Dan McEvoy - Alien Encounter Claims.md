@@ -1807,7 +1807,7 @@ Okay.
 You know, Art, something to add to this at this moment is, in all the years that have since followed from when Robert first met me, you know, Freddie still is around. He kind of doesn't leave me alone. He's become like I don't know my shadow. He's been seen by
 
 [02:16:57] Art Bell:  
-Shadow
+Shadow alien.
 
 [02:16:58] Jonathan Reed:  
 Hundreds of people that have been around me,

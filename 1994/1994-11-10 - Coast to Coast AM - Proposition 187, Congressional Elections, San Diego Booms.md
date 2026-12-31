@@ -2886,10 +2886,10 @@ We could have a long conveyor belt, and you would simply put the prisoners on th
 Yeah, whatever. Use their organs, donate their organs. Anyway, because
 
 [02:36:46] Art Bell:  
-China China does that, you know, they take the organs out of the condemned prisoners, in and one at a time, until finally something important is taken. And of course, then
+China China does that, you know, they take the organs out of the condemned prisoners, in and one at a time, until finally something important is taken. And of course, then-
 
 [02:36:57] Caller 46 (Errol):  
-who does it?
+Who does this?
 
 [02:36:58] Art Bell:  
 China.

@@ -56,7 +56,7 @@ His contention is that the process of evolution, which you may not agree with,
 Correct,
 
 [00:04:57] Art Bell:  
-Has caused the brain to develop a part of the brain which can be measured and seen on MRI. By the way, which actually protects you, it protects everybody against that fear by instilling in them the need to worship something. In other words, basically, he's saying there is no God. What there is is a part of your brain that demands you worship. And as backup for this, he says, you go to the most remote tribe in South America you can find, or anywhere else in the world, and you will find they worship something, and that man is driven to worship something and believe in an afterlife as a defense, the brain's defense against this greatest fear.
+Has caused the brain to develop a part of the brain which can be measured and seen on MRI. By the way, which actually protects you, it protects everybody against that fear by instilling in them the need to worship something. In other words, basically, he's saying there is no God. What there is is a part of your brain that demands you worship. And as backup for this, he says, you go to the most remote tribe in South America you can find, or anywhere else in the world, and you will find they worship something, and that man is driven to worship something and believe in an afterlife as a defense, the brain's defense against this greatest fear. And-
 
 [00:05:46] Bob Larson:  
 Seems to me that's very much akin to what I would believe that God's created a vacuum inside man that can only be satisfied in a relationship with God, and it could well be that he and the others are discovering what God did to the human nature of all who we all are in the beginning.
@@ -935,10 +935,16 @@ It sounded like it was sent through a phaser or something.
 Yeah, that's a true. Is that a true?
 
 [01:15:53] Bob Larson:  
-Absolutely. In fact, Mr. Fred Johnson, who is my production assistant at our studio in Denver,
+Absolutely. Absolutely. In fact, Mr. Fred Johnson, who is my production assistant at our studio in Denver,
 
 [01:16:00] Art Bell:  
-Now you could hear it go into distortion at one point, and obviously it was simply too loud for the mic. But at another point, something happened to that voice that was all wrong.
+Now you could hear it go into distortion at one point,
+
+[01:16:02] Bob Larson:  
+Yes, yes.
+
+[01:16:03] Art Bell:  
+And obviously it was simply too loud for the mic. But at another point, something happened to that voice that was all wrong.
 
 [01:16:10] Bob Larson:  
 Oh yes, and you know, I actually had people accuse me of doctoring that tape, and as I said, Mr. Fred Johnson is a real human being. He is my production assistant. He will verify anybody who wants it verified. Nobody touched that tape. It was weird. I mean, it went into this other earthly thing. We actually captured it on video too. We have it on videotape. The same sound.

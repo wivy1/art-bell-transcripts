@@ -649,6 +649,12 @@ Ah, yes. So in the summer you suffer until it gets dark.
 [00:38:57] Caller 11 (Jesse):  
 Yeah, I miss the whole of Dreamland.
 
+[00:38:59] Art Bell:  
+Oh.
+
+[00:39:00] Caller 11 (Jesse):  
+Yeah. Really sucks.
+
 [00:39:00] Art Bell:  
 Did you hear Dreamland last night?
 
@@ -791,10 +797,10 @@ Three guys from Houston write, "Art, we heard there was an AP report that you we
 Fredericton, New Brunswick, Canada, 73 miles east of the beautiful border town of Houlton, Maine.
 
 [00:47:30] Art Bell:  
-Why?
+Mm. Way out there.
 
 [00:47:30] Stanton Friedman:  
-Very dense snow. I'll tell you that.
+Buried in snow, I'll tell you that.
 
 [00:47:33] Art Bell:  
 You were far enough north, weren't you, that the great ice storm missed you.

@@ -1277,13 +1277,19 @@ That's why I have an alligator claw on a stick.
 Well, yeah, me too. I know. But see, at one point we might have had tails, and tails would have been perfect for that, particularly if they were a bit scaly. You could scratch, or you could swat a fly, or do anything you wanted with that tail.
 
 [01:26:03] Steve Grohman:  
-Well, yeah, of course evolution says you don't get something till you need it. But you know they say we lost our tail because we didn't need it.
+Well, yeah, of course evolution says you don't get something till you need it. But you know they say we lost our tail because we didn't need it. I mean, anybody that-
 
 [01:26:09] Art Bell:  
-I mean anybody that's what I'm getting at.
+That's what I'm getting at.
 
 [01:26:10] Steve Grohman:  
-Anybody that has a child or has to unload something, or is in construction, or anything. I'm sure you wish you had two or three tails, an extra couple of hands here, you know, to say that we lost that thing because we didn't need it. That's just crazy, crazy. The coccyx didn't house a tail. That's not where the tail came from. Once, you know, once.
+Anybody that has a child or has to unload something, or is in construction, or anything. I'm sure you wish you had two or three tails, an extra couple of hands here and there too. You know, to say that we lost that thing because we didn't need it. That's just crazy.
+
+[01:26:23] Art Bell:  
+Crazy.
+
+[01:26:24] Steve Grohman:  
+The coccyx didn't house a tail. That's not where the tail came from. Once, you know, once.
 
 [01:26:29] Art Bell:  
 And if humans were in our lifetime to begin to be born without an appendix, that would mess with your theory, wouldn't it?
@@ -3116,13 +3122,19 @@ No, yes, of course we do.
 Yeah, I thought you did.
 
 [02:33:15] Caller 15 (Bruce):  
-Yeah, no, we're practitioners of capitalism. We also have a lot more socialistic kinds of things that happen here.
+Yeah, no, well, we're practitioners of capitalism.
+
+[02:33:17] Art Bell:  
+Pretty capitalistic.
+
+[02:33:18] Caller 15 (Bruce):  
+We also have a lot more socialistic kinds of things that happen here.
 
 [02:33:23] Art Bell:  
-Well, yeah, very, very high taxes. But what's cool about that? What's cool about that?
+Well, yeah, very, very high taxes. But what's cool about that?
 
 [02:33:27] Caller 15 (Bruce):  
-Well, a medical system where you don't have to worry about not being able to pay for your medical care.
+What's cool about that? Well, a medical system where you don't have to worry about not being able to pay for your medical care.
 
 [02:33:32] Art Bell:  
 But I'm hearing all these stories about long lines and.

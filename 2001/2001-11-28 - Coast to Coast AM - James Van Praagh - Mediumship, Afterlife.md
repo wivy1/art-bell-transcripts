@@ -1067,7 +1067,13 @@ Parlor trick.
 And... but then there are the real ones, and I think you're one of the real ones. And so for you, there are all kinds of other questions that I have.
 
 [00:59:14] James Van Praagh:  
-Well, I just quickly, just quickly, if you don't mind, as a cold reading thing... Yeah, it's interesting when people just generalize, and I think that's very important that people realize that it is a generalization. Yes, there are some fake people out there, but there are also very genuine ones, as you said. And the cold reading thing with me, I've said over the years: What do you say to people who bring information through about spirits that... or information that the person you're reading has no awareness or consciousness about that person that's coming through? For instance, I was doing a reading for someone, and this man named Michael came through and talked about Ruth, and talked about a lawnmower, and talked about his death and stuff. This woman had no idea about these details, but someone next door wrote everything down, so it was not in her consciousness. It wasn't even in her awareness. She went home. It was her neighbor down the street whose son named Michael died. He used to fix lawnmowers, and all these details applied to that woman. So it was not even within that lady's consciousness.
+Well, I just quickly, just quickly, if you don't mind, as a cold reading thing... Yeah, it's interesting when people just generalize, and I think that's very important that people realize that it is a generalization. Yes, there are some fake people out there, but there are also very genuine ones, as you said. And the cold reading thing with me, I've said over the years: What do you say to people who bring information through about spirits that... or information that the person you're reading has no awareness or consciousness about that person that's coming through? For instance, I was doing a reading for someone, and this man named Michael came through and talked about Ruth, and talked about a lawnmower, and talked about his death and stuff. This woman had no idea about these details, but someone next door wrote everything down, so it was not in her consciousness. It wasn't even in her awareness. She went home. It was her neighbor down the street whose son named Michael died.
+
+[01:00:03] Art Bell:  
+Oh.
+
+[01:00:03] James Van Praagh:  
+He used to fix lawnmowers, and all these details applied to that woman. So it was not even within that lady's consciousness.
 
 [01:00:11] Art Bell:  
 So sometimes you can seemingly fail, but you really have succeeded once the person thinks about it.
@@ -1868,7 +1874,7 @@ I've seen. Oh yeah, I spoke to them today, and I've seen a piece of it. I've see
 Is it really? I you know I think that America really is ready for this kind of a story. I mean you know The Sixth Sense and all the rest of it. It's all proven. So I think that the country is ready for it.
 
 [01:55:03] James Van Praagh:  
-Oh, definitely. Why do we think we have bestsellers and movies and TV shows about spirit? Because people are ready for it. They're ready to the for the truth. I think inside every single person there is that sense of who they are. The spirit first and foremost. And I think this stuff, even though it's just really bits of it, touches on that. Touches on that natural origin of who they are.
+Oh, definitely. Why do we think we have bestsellers and movies and TV shows about spirit? Because people are ready for it. They're ready for the truth. I think inside every single person there is that sense of who they are. The spirit first and foremost. And I think this stuff, even though it's just really bits of it, touches on that. Touches on that natural origin of who they are.
 
 [01:55:25] Art Bell:  
 Well, then, as bleak as some things seem in the world right now, really that is a kind of a positive thing. There's a real spiritual renaissance going on, isn't there?

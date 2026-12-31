@@ -1806,7 +1806,7 @@ N-A-U. That's a weird- And you pronounce that?
 Honaunau.
 
 [02:57:07] Art Bell:  
-It must have taken a while after you moved there to get that down.
+Mm. It must have taken a while after you moved there to get that down.
 
 [02:57:12] Terence McKenna:  
 Oh well.

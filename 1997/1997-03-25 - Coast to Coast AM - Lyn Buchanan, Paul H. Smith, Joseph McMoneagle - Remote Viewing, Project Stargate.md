@@ -677,7 +677,7 @@ My guests Lyn Buchanan, Joe McMoneagle, and Paul Smith, all back within several 
 All right, back now to Lyn Buchanan, Joe McMoneagle, and Paul Smith, gentlemen. We left off at an interesting point. I had asked whether anybody had remote viewed Jesus. Was he on this earth? Was he the son of God? What do you know, if anything?
 
 [01:09:47] Lyn Buchanan:  
-Lyn.
+This is Lyn.
 
 [01:09:50] Art Bell:  
 Yes, Lyn.

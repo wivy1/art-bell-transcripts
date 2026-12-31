@@ -367,10 +367,16 @@ Bad things happen in a cycle. Every 300 years. Theologians believe that it's rec
 Well, what happened 300 years ago that you would classify as an apocalypse?
 
 [00:29:11] Caller 5:  
-Well, I'm saying that the end of the it was apocalyptic. No, we're all.
+Well, I'm saying that the end of the- it was apocalyptic, and there were a lot of-
 
 [00:29:15] Art Bell:  
-Right, what apocalyptic thing happened 300 years ago?
+All right.
+
+[00:29:16] Caller 5:  
+Very bad things happened.
+
+[00:29:16] Art Bell:  
+What apocalyptic thing happened 300 years ago?
 
 [00:29:19] Caller 5:  
 Well, I think that the I think that that one started, say, in the 1500s with the breakup of the church. Okay, and then we go up to eight around 1800, and we have the French Revolution.
@@ -463,10 +469,10 @@ Right?
 But I wonder how that would bring him into contact with alien beings.
 
 [00:31:42] Caller 6:  
-Well, he was in Korea, and he was all of a sudden moved up to the radar domes in Canada, and he told me he was like demoted because he was kind of hushed up, and he said, "
+Well, he was in Korea, and he was all of a sudden moved up to the radar domes in Canada, and he told me he was like demoted because he was kind of hushed up, and he said-
 
 [00:32:02] Art Bell:  
-This happened." You're telling me this happened in Canada?
+This happened- you're telling me this happened in Canada?
 
 [00:32:05] Caller 6:  
 No, no, no, no, no, no. This was after that.
@@ -475,10 +481,16 @@ No, no, no, no, no, no. This was after that.
 Okay.
 
 [00:32:09] Caller 6:  
-He, but he was very. Okay, I'm kind of nervous because this guy's important.
+He- but he was very- okay, I'm kind of nervous because this is kind of important.
 
 [00:32:13] Art Bell:  
-Just take a nice deep breath. This happened at White Sands. Is that what you're saying?
+All right, just take a nice deep breath.
+
+[00:32:15] Caller 6:  
+Okay.
+
+[00:32:15] Art Bell:  
+This happened at White Sands. Is that what you're saying?
 
 [00:32:19] Caller 6:  
 No, he was stationed at White Sands Air Force Base.
@@ -1189,10 +1201,13 @@ Light, yeah, I mean it's like light, but it's just very, very short wavelength, 
 But you don't rule out that possibility.
 
 [01:08:57] David Darling:  
-No, no, I you know the sort of equipment that we're developing now, and extended, you know, a few hundred years even into the future, you would be able to detect, you know, gamma radiation at that level from, you know, hundreds of light years away, even if not right clear across the galaxy, but at the right equipment.
+No, no, I you know the sort of equipment that we're developing now, and extended, you know, a few hundred years even into the future, you would be able to detect, you know, gamma radiation at that level from, you know, hundreds of light years away, even if not right clear across the galaxy, if you had the right equipment. So-
 
 [01:09:15] Art Bell:  
-Well, very good point.
+Well, I-
+
+[01:09:15] David Darling:  
+Very, very good point.
 
 [01:09:17] Art Bell:  
 Yeah, I suppose then if there really is a federation out there somewhere, somebody's at a control point, and he go, he sees something, goes, "Damn, there's another planet. Look at that."
@@ -1612,7 +1627,7 @@ And it's the most compressed way in nature of storing information. It's a perfec
 Has anybody taken a look at DNA from that perspective? I'll bet not, not yet.
 
 [01:41:42] David Darling:  
-On a practical base, not on an experimental basis. Just a kind of suggestion. Nobody's really taking that seriously, you know, because you'd be looking at it from a whole different perspective instead of, you know, instead of like programming proteins to do this and that. You're looking for actual binary, maybe data in there, you know, and it's a whole different ball game.
+Not on a practical bas- not on an experimental basis. Just a kind of suggestion. Nobody's really taking that seriously, you know, because you'd be looking at it from a whole different perspective instead of, you know, instead of like programming proteins to do this and that. You're looking for actual binary, maybe data in there, you know, and it's a whole different ball game.
 
 [01:42:03] Art Bell:  
 How did you arrive at this? This is fascinating.
@@ -2303,10 +2318,10 @@ Yeah, I had a question. You had a doctor, somebody, on about five years ago abou
 Yes. Yes.
 
 [02:23:50] Caller 12:  
-And if the doctors and I needed hard evidence, do you have audio tape and photos of the alien?
+And if the doctor tonight needed hard evidence, didn't you have audio tape and photos of this alien?
 
 [02:23:59] Art Bell:  
-It's not enough. I thank you for the call, but it's you see, it's not enough. We were talking about that earlier. How would you know an alien artifact or an alien or anything when you met up with it? And the answer is, well, gee, you might not. Or if you do, and it's just classified weird, science has a way of just putting things up on the shelf that it doesn't understand, and it says like, we'll look at this later or something because it doesn't fit into what we believe, right, Professor?
+That's not- it's not enough. I thank you for the call, but it's you see, it's not enough. We were talking about that earlier. How would you know an alien artifact or an alien or anything when you met up with it? And the answer is, well, gee, you might not. Or if you do, and it's just classified weird, science has a way of just putting things up on the shelf that it doesn't understand, and it says like, we'll look at this later or something because it doesn't fit into what we believe, right, Professor?
 
 [02:24:26] David Darling:  
 Yeah, and I think you know you've got to be reasonable about it too. I mean, some in some ways that's a sensible approach if you want to get at the hard truth. You want to be a little bit sort of careful about what evidence you are prepared to tolerate. You know, but what I'm saying is that most science is a little bit too intolerant. You know. We've got to. If a guy has got video of an alien in his freezer, well, you know, let's have a bit more than that. You know, why can't we actually have a sample to deal with as well? You know, so I think a reasonable scientist would say, okay, now I've got the video. That's interesting. Now, if you've got this guy in your freezer, can I have a little bit of sample of his tissue to look at as well, please? You know, that's not unreasonable.
@@ -2522,13 +2537,13 @@ Yes,
 And I wonder if at some point there might not come a day where we can find a connection between that consciousness and something at a quantum level.
 
 [02:36:31] David Darling:  
-Yeah, well, I would think that's where it would be. You know, you'd have to be able to trace the origin of everything, including consciousness, right down to that level. And I would think that is where any kind of possibility for free will goes because if you treat the brain just as a machine, you're going to end up with well, you know, we don't really have free will. It's just the brain ticking through its motions and coming up with whatever response is appropriate at the time. We don't have any say in it, you know.
+Yeah, well, I would think that's where it would be. You know, you'd have to be able to trace the origin of everything, including consciousness, right down to that level. And I would think that is where any kind of possibility for free will goes because if you treat the brain just as a machine, you're going to end up with well, you know, we don't really have free will. It's just the brain ticking through its motions and coming up with whatever response is appropriate at the time. We don't have any say in it, you know. So I would think-
 
 [02:36:57] Caller 15:  
-Right. So I'm just saying, it's kind of that Newtonian thing.
+Right, kind of that Newtonian thing. Yeah, so I think-
 
 [02:36:59] David Darling:  
-Yeah. So attention. You know, I'm not sure if free will exists in the in truly in the sense that it is free or not, or whether it's kind of just something that arrives and we think it's free will, but it's not. It's already been decided ahead of time.
+Reductionist. You know, I'm not sure if free will exists in the in truly in the sense that it is free or not, or whether it's kind of just something that arrives and we think it's free will, but it's not. It's already been decided ahead of time.
 
 [02:37:12] Art Bell:  
 Oh, what a troublesome thought.

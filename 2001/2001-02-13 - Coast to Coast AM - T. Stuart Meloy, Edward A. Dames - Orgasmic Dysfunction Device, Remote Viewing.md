@@ -452,7 +452,13 @@ That's right. This wouldn't be.
 This would be a little more distracting.
 
 [00:30:35] Art Bell:  
-Oh, that's all we need. People are talking about virtual reality glasses while driving. Great. Now we can have this. Maybe we can do both at the same time. But it really, would it be your best guess that this device would produce, use that continuous, but at least repeated, orgasm, from the observations thus far? Yeah, holy mackerel, that's a very. What do you call this device, Doctor?
+Oh, that's all we need. People are talking about virtual reality glasses while driving. Great. Now we can have this. Maybe we can do both at the same time. But it really, would it be your best guess that this device would produce, you said continuous, but at least repeated orgasm?
+
+[00:30:53] T. Stuart Meloy:  
+From the observations thus far, yeah.
+
+[00:30:56] Art Bell:  
+Holy mackerel, that's a very- What do you call this device, Doctor?
 
 [00:31:01] T. Stuart Meloy:  
 I really haven't come up with a name. I mean, what the patent is for the application of spinal cord stimulation to treat orgasmic dysfunction.
@@ -986,10 +992,10 @@ Can you give me?
 You'll drop your jaw when you see it.
 
 [01:16:16] Art Bell:  
-Can you describe it beyond that? I mean, physically, does it look like a scooter? I've seen pictures on the web of a little single... it depicts a single-wheeled scooter, and it's hard to imagine how that would be stable, but I've seen those photographs supposedly from a.
+Can you describe it beyond that? I mean, physically, does it look like a scooter? I've seen pictures on the web of a little single... it depicts a single-wheeled scooter, and it's hard to imagine how that would be stable, but I've seen those photographs supposedly from a-
 
-[01:16:37] Ed Dames:  
-It doesn't look like a. In that regard, it does not look like a scooter. It's fatter, much, much fatter, and it has an ingenious number of parts, engineering parts. It has torsion bars, things like springs, and again, it has this slinky-like motion as it moves along, very quiet. Whirr and the whirr falls off, the whirr picks up again, that kind of thing, like a flywheel that that is translating energy into the wheels into the movement.
+[01:16:36] Ed Dames:  
+No, it isn't. It doesn't look like a- In that regard, it does not look like a scooter. It's fatter, much, much fatter, and it has an ingenious number of parts, engineering parts. It has torsion bars, things like springs, and again, it has this slinky-like motion as it moves along, very quiet. Whirr and the whirr falls off, the whirr picks up again, that kind of thing, like a flywheel that that is translating energy into the wheels into the movement.
 
 [01:17:06] Art Bell:  
 They advertised that entire communities might be built around this thing, this IT. Does that seem logical to you?
@@ -2651,7 +2657,19 @@ This is a this is an extremely revolutionary tool. There's nothing like this tha
 Yes, I understand, but don't you think that this method has been referred to throughout various teachings in the world as something that's desirable and something we ought to be striving for? And because you present it in one way, doesn't perhaps that another people in another part of the world have had attained the same state of mind through a different method?
 
 [03:21:28] Ed Dames:  
-Mm-hmm. That that may well be. That may well be. I'm sure that they have. No, absolutely.
+Mm-hmm.
+
+[03:21:28] Art Bell:  
+That may well be.
+
+[03:21:29] Ed Dames:  
+Oh.
+
+[03:21:30] Art Bell:  
+That may well be.
+
+[03:21:31] Ed Dames:  
+I'm sure that they have. No, absolutely.
 
 [03:21:34] Art Bell:  
 But that does not necessarily detract from what you're offering. Actually, we're all going to have to wait and find out exactly what it is you're really offering. How many days, Ed? Any ideas?
@@ -2936,7 +2954,7 @@ And the one thing I keep having remote viewing of is something about the Earth g
 Right. In other words, major earth changes is what you're talking about. Well, remote viewing is not a prediction thing. Predictions are made by people who think they're psychic, and sometimes are about as psychic as a brick. Remote viewing is a very different discipline, and I guess that's the way I'd put it, Ed.
 
 [03:32:50] Ed Dames:  
-We can do some forecasts, especially in geophysical phenomena, but I don't think it serves any useful purpose now. I think we're
+We can do some forecasts, Art, especially in geophysical phenomena, but I don't think it serves any useful purpose now. I think we're
 
 [03:33:00] Art Bell:  
 Well, if you really can, then lately, Ed, there have been mucho earthquakes all around me, getting very close, almost in a circle around me here in the desert, Ed. And I've been a little concerned about that. The earthquakes are getting a little bit out of control, and they're getting awfully close to me. You haven't seen anything, have you?
@@ -2962,7 +2980,7 @@ Yeah, I'm not sure I want you to either. It's like the new photograph we've got 
 [03:33:39] Ed Dames:  
 It's a pleasure. It's nice to have a little reunion, kind of a Doctor Doom's Valentine's Day Massacre Radio Show.
 
-[03:33:46] Art Bell:  
+[03:33:51] Art Bell:  
 I couldn't have said it better, Ed. Thank you.
 
 [03:33:54] Ed Dames:  
@@ -2972,7 +2990,7 @@ Good to hear you again, Art.
 Yeah, good to hear your voice too.
 
 [03:33:56] Ed Dames:  
-Thank you.
+Welcome back.
 
 [03:33:57] Art Bell:  
 We'll do it again. Good night, Ed.

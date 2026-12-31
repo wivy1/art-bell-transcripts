@@ -413,7 +413,13 @@ Yes. That's what makes it different and strange, and there's no way that it can 
 Indeed.
 
 [00:39:54] Dolores Cannon:  
-Which is also very hard to explain. They always tell my lecturers, "Explain what you mean." I can't explain it any better than that, except that it's all occurring at once. Well, emphatic. He didn't want to know his own future. He didn't even want to know how he was going to die.
+Which is also very hard to explain. They always tell my lecturers, "Explain what you mean." I can't explain it any better than that, except that it's all occurring at once.
+
+[00:40:03] Art Bell:  
+Well, well-
+
+[00:40:04] Dolores Cannon:  
+So emphatic. He didn't want to know his own future. He didn't even want to know how he was going to die.
 
 [00:40:09] Art Bell:  
 I have heard it expressed that time was invented so everything doesn't happen at once. At any rate, how long have you been in such communication?

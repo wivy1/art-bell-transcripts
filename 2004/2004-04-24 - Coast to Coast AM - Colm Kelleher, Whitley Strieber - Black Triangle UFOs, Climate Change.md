@@ -988,7 +988,19 @@ Yes, and it was still the end of the afternoon evening, where there was still en
 Yes, and during that entire time when that happened, there was a camera watching, which in review of that of the whole time saw nothing.
 
 [02:02:34] Colm Kelleher:  
-Absolutely nothing. And you know we went through the process of video enhancement and digital enhancement to make sure that we were missing nothing. And you know we even had enough resolution on the camera that was watching the three cameras that were disabled that we could actually see the lights, the characteristic red lights underneath these cameras going off, and it corresponded exactly to the timestamp on the cameras that lost power. So, you know, we were able to triangulate the sequence of events pretty accurately. The only thing that was wrong with this whole thing was that there was nothing associated with the cameras losing power. There was not enough resolution to see the actual wires coming out of the cameras, but we could see the cameras losing power because those red lights on the underneath of the cameras were exactly corresponding.
+Absolutely nothing. And you know we went through the process of video enhancement and digital enhancement to make sure that we were missing nothing. And you know we even had enough resolution on the camera that was watching the three cameras that were disabled that we could actually see the lights, the characteristic red lights underneath these cameras going off.
+
+[02:03:00] Art Bell:  
+Right.
+
+[02:03:00] Colm Kelleher:  
+And it corresponded exactly to the timestamp on the cameras that lost power. So, you know, we were able to triangulate the sequence of events pretty accurately. The only thing that was wrong with this whole thing was that there was nothing associated with the cameras losing power. There was not enough resolution to see the actual wires coming out of the cameras.
+
+[02:03:25] Art Bell:  
+Mm.
+
+[02:03:25] Colm Kelleher:  
+But we could see the cameras losing power because those red lights on the underneath of the cameras were exactly corresponding.
 
 [02:03:34] Art Bell:  
 But there would be no way that a person who's doing this damage could have gone not seen.

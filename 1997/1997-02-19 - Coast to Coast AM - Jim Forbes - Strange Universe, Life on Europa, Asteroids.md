@@ -158,10 +158,16 @@ And yet these same scientists, right now, some are contained and some not, in su
 Right?
 
 [00:13:33] Jim Forbes:  
-And it was sort of lost in that everybody was concentrating on Mars. But speak to any serious scientist, and they're looking at Europa and say, "Hold it, this is much more exciting." And what what they suggested was Galileo was sending back images that said, "You know, we thought that the ice was right down to the crust of Europa, and for those who aren't versed in it, it's one of Jupiter's sixteen moons." And they said these early images from Galileo were suggesting, you know, that ice might not be as thick as we thought, and if it's not that thick, we think there may be liquid underneath, and of course, where there's water, there most often is life. Life,
+And it was sort of lost in that everybody was concentrating on Mars. But speak to any serious scientist, and they're looking at Europa and say, "Hold it, this is much more exciting." And what what they suggested was Galileo was sending back images that said, "You know, we thought that the ice was right down to the crust of Europa, and for those who aren't versed in it, it's one of Jupiter's sixteen moons." And they said these early images from Galileo were suggesting, you know, that ice might not be as thick as we thought, and if it's not that thick, we think there may be liquid underneath, and of course, where there's water, there most often is-
+
+[00:14:08] Art Bell:  
+Life.
+
+[00:14:09] Jim Forbes:  
+Life.
 
 [00:14:10] Art Bell:  
-Sure.
+Sure. And, uh-
 
 [00:14:11] Jim Forbes:  
 So the recent images of Galileo would have just come back in the last month. The high-resolution images as it's making closer passes of Europa, the closest of which is this month, E6, I believe, is what it is. Now, understand. Draw this picture. As I understand, Galileo is about twice the distance from Europa as our moon is to Earth, and it's taking images about the size of a football stadium, and it's sending them back four to six hundred million miles away. That in itself is strange, bizarre, phenomenal, and what they are seeing is images that very much confirm what they thought last summer. I saw a scientist from Brown University sit there and say, you know, "Europa is so bizarre, it makes the X-Files look like a predictable soap opera."
@@ -320,7 +326,13 @@ I was able not to.
 I see.
 
 [00:29:14] Jim Forbes:  
-Yeah. No, I can honestly, and I don't say that in any other way than, you know, my father was with the New York Daily News for 43 years. That's a tabloid. That doesn't mean you're a tabloid journalist. And so, it really is a matter of approach and balance and fairness. And that's really what we're doing. One reason our show, I think, has hit so well so far is that we're not here to simply swallow anything that somebody's willing to feed us. There's balance in the show. There's fairness. There's, for instance, we do. I just finished doing a story today, concerning a Russian physicist, his wife, who's a chemical engineer, and a Chinese chi master, all of whom converged on Columbus, Ohio, after immigrating from their respective countries. They suggest that they have been able to essentially bottle chi, capture it, bottle chi,
+Yeah. No, I can honestly, and I don't say that in any other way than, you know, my father was with the New York Daily News for 43 years. That's a tabloid. That doesn't mean you're a tabloid journalist. And so, it really is a matter of approach and balance and fairness. And that's really what we're doing. One reason our show, I think, has hit so well so far is that we're not here to simply swallow anything that somebody's willing to feed us. There's balance in the show. There's fairness. There's, for instance, we do. I just finished doing a story today, concerning a Russian physicist, his wife, who's a chemical engineer, and a Chinese chi master, all of whom converged on Columbus, Ohio, after immigrating from their respective countries. They suggest that they have been able to essentially bottle chi.
+
+[00:30:20] Art Bell:  
+Bottle-
+
+[00:30:20] Jim Forbes:  
+Capture it, bottle chi.
 
 [00:30:22] Art Bell:  
 Bottle chi, bottle chi. So they, what are they doing with it? Are they marketing it like spring water?
@@ -552,11 +564,23 @@ That's correct.
 [00:49:02] Jim Forbes:  
 And that's what you know. Again, Shoemaker-Levy 9 hopefully started to awaken people, but not enough that we're spending the money to go out and map it as rapidly as we should. It's a small investment. We're talking $4 million a year. There are basketball players. There are baseball players that make twice that salary in a year. Now, where are the priorities?
 
+[00:49:22] Art Bell:  
+Um-
+
 [00:49:22] Jim Forbes:  
 I'd like to save the Earth.
 
 [00:49:24] Art Bell:  
-I would, too. And I have this awful feeling, and it's just a feeling, that with all the attention suddenly given to asteroids, don't ask me why, but it seems as though once we begin thinking about something, it happens. Now maybe that's it's a dumb position to take, but I've got this feeling that we're going to have a problem with an asteroid. Now we had one just miss us, I think in March last March or something, 250 some 60,000 miles, whatever it is, not far. And I recall being on the air in years past, Jim, and the Associated Press would come on at the top of the hour, and would report, "Well, scientists just reported today that three days ago we had a very close encounter with an asteroid." They told us about it three days after the fact,
+I would, too. And I have this awful feeling, and it's just a feeling, that with all the attention suddenly given to asteroids, don't ask me why, but it seems as though once we begin thinking about something, it happens. Now maybe that's it's a dumb position to take, but I've got this feeling that we're going to have a problem with an asteroid. Now we had one just miss us, I think in March last March or something, 250 some 60,000 miles, whatever it is, not far. And I recall being on the air in years past, Jim, and the Associated Press would come on at the top of the hour, and would report, "Well, scientists just reported today that three days ago we had a very close encounter with an asteroid." They told us about it three days-
+
+[00:50:15] Jim Forbes:  
+Mm-hmm.
+
+[00:50:16] Art Bell:  
+After the fact.
+
+[00:50:17] Jim Forbes:  
+Mm-hmm.
 
 [00:50:17] Art Bell:  
 And I think an asteroid is a little like a bullet that hits you. You don't generally see the ones that are going to get you.
@@ -2576,7 +2600,7 @@ Yeah, I think I would.
 And it's a crying shame. I was just sitting around tonight, got home from work late, and thinking I'd wonder if Art would agree with that because Carter was a wimp.
 
 [02:27:42] Art Bell:  
-Yeah, Carter was. Carter's a good ex-
+Yeah, Carter was. Carter's a good ex-president.
 
 [02:27:45] Caller 27:  
 Clinton's average.
@@ -3326,13 +3350,7 @@ To retrieve the number? No, you know I don't hang on to those numbers. All you c
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:01:19] Art Bell:  
-Ah yes. By the way, I've just got a fax here, Art. If you had been taking colloidal gold and colloidal silver, you wouldn't be having this problem. I was taking it. How about that, huh? Supposed to kill every virus known to mankind. Well, I was taking both of those when I got this. Not only that, I was taking every vitamin known to mankind, and I've been drinking enough water to keep Noah afloat. All right. So this is a virus, and I've got it, and it's going to run its course, and that's all there is to it. And I've had every kind of broth, every kind of everything to burn this out of me that you can imagine, and it's not out. So before you send some suggestion to me, well-meaning as it might be, fact of the matter is, when you get it, it's going to run its course, and there's nothing you can do about it. Nothing. Which is a sad, sad, sad state of affairs when you think about it. I mean, that we can go to the moon, right? You've heard this a million times, but we can't cure the common cold, right? I, you know, I'm seeing all these articles here about how world leaders are paying homage to the Chinese leader who has died.
-
-[03:02:35] Art Bell:  
-This is a guy who ran people down in Tiananmen Square with tanks. What do you mean you're paying homage to him?
-
-[03:02:46] Art Bell:  
-I suppose you might suggest that he led China into a new economic reality, but he also slaughtered a bunch of people. So I don't know what the hell they're talking about paying homage to him. Goodbye and good riddance. West of the Rockies, you're on the air. Hello.
+Ah yes. By the way, I've just got a fax here, Art. If you had been taking colloidal gold and colloidal silver, you wouldn't be having this problem. I was taking it. How about that, huh? Supposed to kill every virus known to mankind. Well, I was taking both of those when I got this. Not only that, I was taking every vitamin known to mankind, and I've been drinking enough water to keep Noah afloat. All right. So this is a virus, and I've got it, and it's going to run its course, and that's all there is to it. And I've had every kind of broth, every kind of everything to burn this out of me that you can imagine, and it's not out. So before you send some suggestion to me, well-meaning as it might be, fact of the matter is, when you get it, it's going to run its course, and there's nothing you can do about it. Nothing. Which is a sad, sad, sad state of affairs when you think about it. I mean, that we can go to the moon, right? You've heard this a million times, but we can't cure the common cold, right? I, you know, I'm seeing all these articles here about how world leaders are paying homage to the Chinese leader who has died. This is a guy who ran people down in Tiananmen Square with tanks. What do you mean you're paying homage to him? I suppose you might suggest that he led China into a new economic reality, but he also slaughtered a bunch of people. So I don't know what the hell they're talking about paying homage to him. Goodbye and good riddance. West of the Rockies, you're on the air. Hello.
 
 [03:03:06] Caller 40 (Alan):  
 Yes, is Art there?
@@ -3704,10 +3722,22 @@ I know, I and I haven't. I got
 Caught, caught in some kind of time warp. Yeah, sure, right.
 
 [03:10:59] Caller 43:  
-Okay, this is the second thing that is odd. I witnessed a flash of light, and there was another person that witnessed it with me, but wasn't looking directly at it. She was looking. She was facing me, and I was facing the light, and she commented, "I was too awe-stricken by the sight of the light to even say anything." And she commented on the greatness of this light. She thought it was like a, you know, a thunderbolt. And I saw it, and it was not a thunderbolt. It was just simply a flash of light about 12 feet off the ground, about maybe 75 to 100 feet. Well, what is that? All it was. I mean,
+Okay, this is the second thing that is odd. I witnessed a flash of light, and there was another person that witnessed it with me, but wasn't looking directly at it. She was looking. She was facing me, and I was facing the light, and she commented, "I was too awe-stricken by the sight of the light to even say anything." And she commented on the greatness of this light. She thought it was like a, you know, a thunderbolt. And I saw it, and it was not a thunderbolt. It was just simply a flash of light about 12 feet off the ground.
 
-[03:11:43] Art Bell:  
-Did anything happen with it?
+[03:11:36] Art Bell:  
+Hmm.
+
+[03:11:37] Caller 43:  
+About maybe 75 to 100 feet.
+
+[03:11:42] Art Bell:  
+Well, what- is that all it was? I mean, did-
+
+[03:11:43] Caller 43:  
+It was-
+
+[03:11:44] Art Bell:  
+Anything happen with it?
 
 [03:11:44] Caller 43:  
 Nothing that happened with that. No noises or anything, or no odd things with time at that moment, or anything like that. Maybe an odd feeling, just because I had witnessed this light.

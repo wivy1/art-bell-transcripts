@@ -535,10 +535,13 @@ The dating is still open to question. This is something to be solved later on. I
 Bottom line, bottom line is, John, as Linda said, and you sort of said too, that means the world was once a really, really different place.
 
 [00:38:37] John Anthony West:  
-I'm sure it was,
+I'm sure it was.
 
 [00:38:38] Art Bell:  
-Right, right, Linda.
+Right? Right, Linda?
+
+[00:38:39] John Anthony West:  
+I'm sure it was.
 
 [00:38:40] Linda Moulton Howe:  
 And you've got the same ancient weathering puzzle inside the Red Pyramid at Dahshur, don't you?

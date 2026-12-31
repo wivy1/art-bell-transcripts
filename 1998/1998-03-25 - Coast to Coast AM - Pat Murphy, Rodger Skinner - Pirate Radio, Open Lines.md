@@ -1254,7 +1254,13 @@ And that was fun. But what I've been doing lately, and it's all legal and it's r
 On cable.
 
 [00:56:59] Caller 11 (Super Dave):  
-On and free TV, sometimes they even loan you equipment, which is pretty neat, and you can get your views out in a different medium.
+On cable.
+
+[00:57:00] Art Bell:  
+Yeah.
+
+[00:57:00] Caller 11 (Super Dave):  
+And free TV, sometimes they even loan you equipment, which is pretty neat, and you can get your views out in a different medium.
 
 [00:57:09] Art Bell:  
 I know it. You know, let me tell you something. It's about damn time that cable came through on their promise. We have had cable TV in America for how long now? I mean, lots and lots of years. The original promise of cable television was that it would become an interactive medium, and that there would be lots of local access and all that sort of stuff. And for years, they ignored it. They ignored it. I mean, why, for example, isn't cable TV carrying talk shows, radio talk shows? You know how they have channels up where they have a billboard and they've got music behind it?
@@ -1875,12 +1881,22 @@ I'm doing a chancy thing here because next week is going to be, well, not next w
 Sure.
 
 [01:22:18] Art Bell:  
-And as you know, I'm on 400 affiliates nationwide, commercial affiliates, and they're going to be listening, I'm sure, very carefully. As a matter of fact, I've had several owners of radio stations send me all kinds of facts here about what we were going to talk about tonight, and here's an interesting thing that most of them are sympathetic to what we're talking about, but each one inevitably ends their facts by saying, "For God's sakes, don't use my name."
+And as you know, I'm on 400 affiliates nationwide, commercial affiliates, and they're going to be listening, I'm sure, very carefully. As a matter of fact, I've had several owners of radio stations send me all kinds of faxes here about what we were going to talk about tonight, and here's an interesting thing that most of them are sympathetic to what we're talking about, but each one inevitably ends their fax by saying, "For God's sakes, don't use my name."
 
-Sure, happy to be one of your affiliates, but God, don't use my name.
+[01:22:54] Pat Murphy:  
+For sure.
+
+[01:22:55] Art Bell:  
+Happy to be one of your affiliates, but God, don't use my name.
 
 [01:22:58] Pat Murphy:  
-It's funny. I find that the chief engineers of many radio stations are quite sympathetic to the pirates because, for the most part, I have to admit, as a youngster, I had one of those nice little Lafayette, what they called a turntable amplifier.
+It's funny. I find that the chief engineers of many radio stations-
+
+[01:23:02] Art Bell:  
+Yeah.
+
+[01:23:02] Pat Murphy:  
+Are quite sympathetic to the pirates because, for the most part, I have to admit, as a youngster, I had one of those nice little Lafayette, what they called a turntable amplifier.
 
 [01:23:14] Art Bell:  
 That's right. I had one too,

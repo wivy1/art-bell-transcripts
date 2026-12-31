@@ -525,7 +525,7 @@ Simply everything expanding away from everything else-
 Until it reaches absolute zero, near absolute zero, and that's pretty depressing. I mean, sometimes I sit in my- Why should I wake up tomorrow morning knowing that eventually the universe itself is going to wind down, that the stars will blink out, that eventually the galaxies will collapse into black holes, and everything is going to become dark and cold, and intelligent life is going to huddle next to the embers of dying neutron stars? It's pretty pathetic. We're going to have cosmic homelessness.
 
 [00:51:51] Art Bell:  
-So, but is it not also possible that, like the phoenix, there would be another bang?
+Perhaps so, but is it not also possible that, like the phoenix, there would be another bang?
 
 [00:52:00] Michio Kaku:  
 The possibility that I like to believe is that we will leave the universe at that point. The law of evolution says that, you know, when organisms face harsh weather change, they leave. They leave or they perish.

@@ -1751,7 +1751,7 @@ Right. They find that actually husbands and wives don't really pass it to each o
 Huh. That's all amazing. I didn't know any of that. And so, how effective is modern medicine in fighting leprosy? Can it be cured? Is it curable?
 
 [02:02:41] Tess Gerritsen:  
-Yes. It well, it's certainly controllable with multiple drugs, and a lot of the drugs are the same drugs you take for tuberculosis, but you have to take a number of them. And one other little interesting detail is one of the drugs that's useful in treating leprosy is salitamide, that old nasty drug that caused all those deformed babies. It turns out that thalidomide does have a use.
+Yes. It well, it's certainly controllable with multiple drugs, and a lot of the drugs are the same drugs you take for tuberculosis, but you have to take a number of them. And one other little interesting detail is one of the drugs that's useful in treating leprosy is thalidomide, that old nasty drug that caused all those deformed babies. It turns out that thalidomide does have a use.
 
 [02:03:05] Art Bell:  
 Oh, wow! All right. You also write about cannibalism. How do you get to that? That's on your website, right? That's not a book. That's in your website. On your website.

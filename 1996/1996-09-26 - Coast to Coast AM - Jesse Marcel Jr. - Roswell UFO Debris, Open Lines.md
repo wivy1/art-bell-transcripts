@@ -557,7 +557,7 @@ So you are you are interested. Is this something that you developed later in lif
 No? This has been since that time.
 
 [00:29:41] Art Bell:  
-Since that time, so it really did affect you then, and for the years that immediately followed that, it wasn't something that picked up later in life.
+Since that time, so it really did affect you then, and for the years that immediately followed that, it wasn't something that picked up later in life when you began to-
 
 [00:29:50] Jesse Marcel Jr.:  
 No, no, because I always took it to be what it was, and I've always had my eyes to the sky. I will say I've never seen a UFO or a flying saucer. I'll keep looking.
@@ -608,7 +608,7 @@ Oh yeah, I handled it and looked at it. But you know, I didn't really think so m
 You've seen Russian writing, have you not?
 
 [00:32:44] Jesse Marcel Jr.:  
-Yes, sir. Was that?
+Yes, sir. Cyrillic alphabet?
 
 [00:32:46] Art Bell:  
 Yeah, not that. It was that. It was not that.

@@ -655,16 +655,22 @@ They had a problem with bears coming into camp. This was in 1890.
 Right.
 
 [00:53:30] Michael Rugg:  
-And because of that, they would have a sentry stay up all night to wake everyone up should a bear come into camp. And one night, a Bigfoot came into camp, and they sounded the alarm. Everybody woke up. Two of the miners grabbed lanterns and rifles and ran into the woods after the Bigfoot. A short time later, there was gunfire. They heard, and they figured, oh, they must have got it. But they waited, and the men did not return. So they- The men.
+And because of that, they would have a sentry stay up all night to wake everyone up should a bear come into camp. And one night, a Bigfoot came into camp, and they sounded the alarm. Everybody woke up. Two of the miners grabbed lanterns and rifles and ran into the woods after the Bigfoot. A short time later, there was gunfire. They heard, and they figured, oh, they must have got it. But they waited, and the men did not return. So they final-
 
-[00:53:57] Art Bell:  
-So how many men were out?
+[00:53:56] Art Bell:  
+The men. So how many men were out?
 
 [00:53:59] Michael Rugg:  
-Two men. Men at least,
+Two men. Two men at least,
 
-[00:54:00] Art Bell:  
-With rifles, right?
+[00:53:59] Art Bell:  
+Two men.
+
+[00:54:00] Michael Rugg:  
+With rifles
+
+[00:54:01] Art Bell:  
+Okay. Right.
 
 [00:54:02] Michael Rugg:  
 And lanterns went out, and they didn't return. So they sent a posse out, several people to look for them,

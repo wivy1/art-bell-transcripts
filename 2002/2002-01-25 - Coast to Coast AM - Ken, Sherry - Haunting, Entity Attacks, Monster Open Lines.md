@@ -528,10 +528,10 @@ Okay.
 Hello,
 
 [00:33:34] Art Bell:  
-Hi, Ken,
+Hi, Ken.
 
 [00:33:35] Ken:  
-Addie.
+Howdy.
 
 [00:33:35] Art Bell:  
 Okay, so I guess we haven't even heard it all yet.
@@ -596,7 +596,19 @@ I'm, I'm, I'm hearing you all right. And oh, there we go. And by the way, you ne
 Okay, she's downstairs with the other phone. She must have just hung it up.
 
 [00:35:32] Art Bell:  
-Okay. All right, sounds good. Now, yeah, there we go. When I asked you, I'm going to ask you again now, Ken. Okay. You've got a girlfriend who is spending almost every day for two years in her kitchen. Right. How did you handle that?
+Okay. All right, sounds good. Now, yeah, there we go. When I asked you, I'm going to ask you again now, Ken.
+
+[00:35:38] Ken:  
+Okay.
+
+[00:35:39] Art Bell:  
+You've got a girlfriend who is spending almost every day for two years in her kitchen.
+
+[00:35:46] Ken:  
+Right.
+
+[00:35:46] Art Bell:  
+How did you handle that?
 
 [00:35:48] Ken:  
 Very difficultly. You know, I sat in there with her most of the time and stuff. It was like we knew that we needed to move, but we didn't have the funds available to. We were just getting by at the time.
@@ -1330,8 +1342,11 @@ At least.
 [01:11:33] Caller 1 (Doug):  
 I run in my living room. I get out of eyesight, and my heart's pounding. And I, you know, I don't know. I think I'm thinking they're going to come around the corner.
 
+[01:11:41] Art Bell:  
+Uh-huh.
+
 [01:11:42] Caller 1 (Doug):  
-Uh huh. So I'm there for a couple minutes. I, I look. I go back. I look. Peek around the corner. They're gone. About three days later, it's about the same time, about an hour before sunrise. I'm sound asleep again, and I wake up, and there's someone illuminated in white light, standing on the side of my bed, my the left side of my bed, and my bed was against the wall. There shouldn't have been enough room for him to stand there.
+So I'm there for a couple minutes. I, I look. I go back. I look. Peek around the corner. They're gone. About three days later, it's about the same time, about an hour before sunrise. I'm sound asleep again, and I wake up, and there's someone illuminated in white light, standing on the side of my bed, my the left side of my bed, and my bed was against the wall. There shouldn't have been enough room for him to stand there.
 
 [01:12:10] Art Bell:  
 Uh-huh.
@@ -2772,7 +2787,13 @@ When I was growing up, my best friend was a girl named Janet, and I don't know, 
 Right.
 
 [02:21:30] Caller 13 (Shane):  
-And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to 10 years after that, there we had all kinds of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a dark figure at the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
+And they played with Ouija board-
+
+[02:21:32] Art Bell:  
+Yeah.
+
+[02:21:32] Caller 13 (Shane):  
+For several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to 10 years after that, there we had all kinds of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a dark figure at the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
 
 [02:22:12] Art Bell:  
 Oh,
@@ -2808,7 +2829,13 @@ In the middle of a restaurant, actually
 In the middle of a restaurant.
 
 [02:23:27] Caller 13 (Shane):  
-There was a there's a restaurant. It's called an Italian Village. I don't know if you've ever heard of it. No, just like a little pizzeria kind of thing.
+There was a there's a restaurant. It's called an Italian Village. I don't know if you've ever heard of it.
+
+[02:23:31] Art Bell:  
+Mm-mm, no.
+
+[02:23:32] Caller 13 (Shane):  
+It's just like a little pizzeria kind of thing.
 
 [02:23:34] Art Bell:  
 But I know any knife coming through the air in a restaurant would ruin my meal.
@@ -2829,10 +2856,22 @@ Right
 In the containers along with forks and spoons and stuff like that. She was sitting 15 feet away in a booth. There was nobody at the counter, nobody behind the counter, and knives started flipping out of the thing and flying across the restaurant at Chris, who was her boyfriend at the time. That happened in the presence of 40 people.
 
 [02:24:16] Art Bell:  
-This would slow you down, yeah. As a boyfriend,
+This would slow you down.
+
+[02:24:18] Caller 13 (Shane):  
+Yeah.
+
+[02:24:18] Art Bell:  
+As a boyfriend.
 
 [02:24:19] Caller 13 (Shane):  
-Yeah. It got to the point where nobody would date her because that was it. Sure, but you know this this went on and on. It didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. If it did anything, it was mischievous things like hide things,
+Yeah. It got to the point where nobody would date her because of it.
+
+[02:24:24] Art Bell:  
+Sure.
+
+[02:24:25] Caller 13 (Shane):  
+But you know this this went on and on. It didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. If it did anything, it was mischievous things like hide things,
 
 [02:24:48] Art Bell:  
 Right?
@@ -3302,7 +3341,13 @@ I just wanted to tell you. Several years ago, I was just waking up in the mornin
 Walking around your bed.
 
 [02:47:23] Caller 18 (Jimmy):  
-It was sort of like playing around my bed. Play. Yeah.
+It was sort of like playing around my bed.
+
+[02:47:26] Art Bell:  
+Playing?
+
+[02:47:27] Caller 18 (Jimmy):  
+Yeah.
 
 [02:47:28] Art Bell:  
 You mean like a little person?

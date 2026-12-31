@@ -774,7 +774,7 @@ Reception or
 Even transmission.
 
 [00:56:56] Roger Leir:  
-Transmission.
+Transmission, right.
 
 [00:56:58] Art Bell:  
 Good Lord!

@@ -244,10 +244,16 @@ Here in Tulsa, they say it's the same strain that hit Texas. It was a little boy
 Ah, nevertheless, if you talk to the CDC people, Linda interviewed them. They said, "Well, yes, you know, it does seem an unusual number of cases, but this is nothing more than the normal." I don't believe that.
 
 [00:27:07] Caller 7 (Audrey):  
-I don't either. And the only thing they told us to do that it was that there's a chicken pox vaccine available. Right.
+I don't either. And the only thing they told us to do that it was that there's a chicken pox vaccine available.
 
-[00:27:14] Art Bell:  
-Real helpful. Real helpful. I appreciate the news. I'm up against the top of the hour. Get to my website `www.artbell.com`. Scroll down to the name Robert Ghost Wolf and prepare to be shocked.
+[00:27:13] Art Bell:  
+Right.
+
+[00:27:14] Caller 7 (Audrey):  
+Real helpful.
+
+[00:27:15] Art Bell:  
+Real helpful. I appreciate the news. I'm up against the top of the hour. Get to my website `www.artbell.com`. Scroll down to the name Robert Ghost Wolf and prepare to be shocked.
 
 [00:27:45] Art Bell:  
 Brace yourself, folks.  The news coming up is really shocking.
@@ -280,7 +286,13 @@ Just about, I guess, five weeks ago.
 Yeah, five weeks. And I read that to the audience, and they said, "We have been asking ever since. When? When? When? When is Ghost Wolf coming on?" And they want to know, of course, what you have found, why you went, why you thought it was there, everything.
 
 [00:33:41] Robert Ghost Wolf:  
-Well, it started out with my trying to explain to some of the elders that I work with that in order for people to understand the impact of what they had to say and the messages that they had to deliver, that they had to see hard facts. They had to see that we're basically dealing with a Missouri attitude. Show me and I'll believe you. Right. A lot of what we deal with in prophecy, a lot of what we deal with in telling ancient mysteries and disclosing the knowledges from various cultures, we deal with the mind and we deal with potentialities and we're dealing with concepts. And there's that leaves room for a lot of people to say, well, that could be, or that couldn't be, or this is, or that isn't, or well, that may work for you, but it may not be for this. Or the Earth really isn't slowing down because of El Niño; it's just the way it appears at the moment. And what I wanted to do, because my main purpose in life is to build bridges, so we can understand the old knowledge and compare it to the new knowledge. So we can take 10,000-year-old prophecies and show the similarities of the prophecies between cultures, and that we can take them right now, today, home, so that people can see beyond a question of a doubt that these things are happening. A lot of things that tend to happen in our own reality we don't see, whether we want to shut ourselves off to them, or we just don't want to ignore them, or it's
+Well, it started out with my trying to explain to some of the elders that I work with that in order for people to understand the impact of what they had to say and the messages that they had to deliver, that they had to see hard facts. They had to see that we're basically dealing with a Missouri attitude. Show me and I'll believe you.
+
+[00:34:07] Art Bell:  
+Right.
+
+[00:34:08] Robert Ghost Wolf:  
+A lot of what we deal with in prophecy, a lot of what we deal with in telling ancient mysteries and disclosing the knowledges from various cultures, we deal with the mind and we deal with potentialities and we're dealing with concepts. And there's that leaves room for a lot of people to say, well, that could be, or that couldn't be, or this is, or that isn't, or well, that may work for you, but it may not be for this. Or the Earth really isn't slowing down because of El Niño; it's just the way it appears at the moment. And what I wanted to do, because my main purpose in life is to build bridges, so we can understand the old knowledge and compare it to the new knowledge. So we can take 10,000-year-old prophecies and show the similarities of the prophecies between cultures, and that we can take them right now, today, home, so that people can see beyond a question of a doubt that these things are happening. A lot of things that tend to happen in our own reality we don't see, whether we want to shut ourselves off to them, or we just don't want to ignore them, or it's
 
 [00:35:13] Art Bell:  
 Well, a good example of that, Robert. Would I had Dannion Brinkley on the other night, and he gave us news of a new discovery in Egypt, which is dating way past 10,000 years. They've discovered the ruins in Egypt, and this absolutely destroys everything Egyptians thought about themselves, and frankly, even throws into question whether the Egyptians built the Sphinx and the pyramids at all.
@@ -487,7 +499,13 @@ Yeah. Well, it's Winds of Change.
 Winds of Change.
 
 [00:50:47] Robert Ghost Wolf:  
-Winds of Change, and which is Volume 2, because there was too much to put in the book. Last Cry, Last Cry is Volume 1. Winds of Change is Volume 2, and that is now available. They're now available at that at those numbers. At those numbers, they can also get them in bookstores. If those numbers get crowded, all right. But essentially, they'd have to get both volumes to get the full story. Okay. So what happens is I'm in the middle of the Rocky Mountains and I'm walking into the site. And as you walk in, there are several sculptures or formations. We can leave that up to mind, your own discernment. The nature of the stones here and the rock formations is very rapidly decomposing granite, most likely due to some of the pollution in the air. It's amazing how much pollution floats into the mountains and gets hung up, from the cities that are even hundreds of miles away, and I suppose it's like what I've seen in Egypt and the decomposition of the Sphinx and the other pyramids there-they're just crumbling. So when you're crawling on these rocks, it's kind of difficult because even your fingers-if you put your fingers on them-you go to grab and you're literally pulling off a handful of stone, powdered stone.
+Winds of Change, and which is Volume 2, because there was too much to put in the book. Last Cry, Last Cry is Volume 1. Winds of Change is Volume 2, and that is now available. They're now available at that at those numbers. At those numbers, they can also get them in bookstores. If those numbers get crowded, all right. But essentially, they'd have to get both volumes to get the full story.
+
+[00:51:08] Art Bell:  
+Okay.
+
+[00:51:09] Robert Ghost Wolf:  
+So what happens is I'm in the middle of the Rocky Mountains and I'm walking into the site. And as you walk in, there are several sculptures or formations. We can leave that up to mind, your own discernment. The nature of the stones here and the rock formations is very rapidly decomposing granite, most likely due to some of the pollution in the air. It's amazing how much pollution floats into the mountains and gets hung up, from the cities that are even hundreds of miles away, and I suppose it's like what I've seen in Egypt and the decomposition of the Sphinx and the other pyramids there-they're just crumbling. So when you're crawling on these rocks, it's kind of difficult because even your fingers-if you put your fingers on them-you go to grab and you're literally pulling off a handful of stone, powdered stone.
 
 [00:52:08] Art Bell:  
 And you think that is due to pollution?
@@ -760,10 +778,16 @@ And that's why, if they want it, they can get the photographs from me, and they 
 Okay.
 
 [01:17:51] Robert Ghost Wolf:  
-Which we'll get to later. Yeah, we'll get that. You can see here the height of a tree, which is obviously full grown pine trees, and as you're looking at them, you can sort of determine. Well, that's a tree. It must be like 15, 20 feet tall. So obviously, it's about the size of the Sphinx's eye jaw. You can determine what the height is.
+Which we'll get to later.
+
+[01:17:53] Art Bell:  
+Yeah, we'll get that.
+
+[01:17:53] Robert Ghost Wolf:  
+But you can see here the height of a tree, which is obviously full grown pine trees, and as you're looking at them, you can sort of determine. Well, that's a tree. It must be like 15, 20 feet tall. So obviously, it's about the size of the Sphinx's eye jaw. You can determine what the height is.
 
 [01:18:11] Art Bell:  
-And you would ask,
+And you would estimate-
 
 [01:18:11] Robert Ghost Wolf:  
 There's no way that I could have made a clay sculpture in my backyard this high.
@@ -817,10 +841,13 @@ I agree with you. In fact, what you have here in these photographs is no coincid
 We're going to have to really look at the pages, and maybe drop conclusions and open up a little bit.
 
 [01:23:04] Art Bell:  
-There are a lot of people who are going to be angry and challenged by this, Robert.
+There are a lot of people who are going to be angry and challenged by this, Robert. A lot of them.
 
-[01:23:09] Art Bell:  
-A lot of them. Well, we could.
+[01:23:14] Robert Ghost Wolf:  
+Well-
+
+[01:23:15] Art Bell:  
+We could-
 
 [01:23:15] Robert Ghost Wolf:  
 Isn't that what science and discovery is about?
@@ -1045,13 +1072,37 @@ I would think. No, this looks on the order of a couple of hundred thousand years
 Well, that works with the prophecies.
 
 [01:40:07] Richard C. Hoagland:  
-Now there are ways, of course, to check this. And one of the things I would ask you is to take your GPS measurements and actually look at Carl Munck data. You're familiar with Carl Munck?
+Mm-hmm. Now there are ways, of course, to check this.
 
-[01:40:18] Robert Ghost Wolf:  
-Vaguely,
+[01:40:09] Robert Ghost Wolf:  
+And the prophecies speak of-
+
+[01:40:09] Richard C. Hoagland:  
+And one of the things I would ask you is to take your GPS measurements and actually look at Carl Munck data. You're familiar with Carl Munck, Art?
+
+[01:40:19] Art Bell:  
+Vaguely.
 
 [01:40:20] Richard C. Hoagland:  
-He's the B-52 engineer living in New York State, right? Who we met many years ago, who has found Robert a series of grid measurements relating to the ultimate 360 circle, you know, degrees, minutes, and seconds, all over the world. He is able to integrate both old and new world sacred sites, including a lot of the mound culture material in the eastern United States, and a lot of the material in the Central American region, such as Tikal and Palenque and Teotihuacan and all that. If you were to take your GPS measurements and overlay them on his grid, my bet is, if this is real, it'll pop out to be exactly on the grid, and it will relate to other sites. It will predict the location of other sites yet unknown. And if you don't have a copy of his book, I can get you a copy.
+He's the B-52 engineer-
+
+[01:40:21] Art Bell:  
+Yep.
+
+[01:40:22] Richard C. Hoagland:  
+And living in New York State-
+
+[01:40:23] Art Bell:  
+Right.
+
+[01:40:23] Richard C. Hoagland:  
+Who we met many years ago-
+
+[01:40:25] Art Bell:  
+Mm-hmm.
+
+[01:40:25] Richard C. Hoagland:  
+Who has found, Robert, a series of grid measurements relating to the ultimate 360 circle, you know, degrees, minutes, and seconds, all over the world. He is able to integrate both old and new world sacred sites, including a lot of the mound culture material in the eastern United States, and a lot of the material in the Central American region, such as Tikal and Palenque and Teotihuacan and all that. If you were to take your GPS measurements and overlay them on his grid, my bet is, if this is real, it'll pop out to be exactly on the grid, and it will relate to other sites. It will predict the location of other sites yet unknown. And if you don't have a copy of his book, I can get you a copy.
 
 [01:41:17] Art Bell:  
 Well, I'm breathless. I almost don't know what to say. I mean, these pictures stand on their own. I've been this way all day long.
@@ -1375,10 +1426,10 @@ Last Cry, Last Cry, or Volume 1, Winds of Change is 2. If they get Volume 1, Vol
 Yep.
 
 [02:05:55] Robert Ghost Wolf:  
-If they can verify that they heard it on the show, you know, just say we heard it on Art Bell, and if they get the books, then we will give them the tape that explains the story of where we're going and why this is all coming about. Plus, we'll do copies of the photographs. If they want actual photographs, those can be purchased as well. But they have to be purchased to at least cover the cost.
+If they can verify that they heard it on the show, you know, just say we heard it on Art Bell, and if they get the books, then we will give them the tape that explains the story of where we're going and why this is all coming about. Plus, we'll do copies of the photographs. If they want actual photographs, those can be purchased as well. But they have to be purchased to at least cover the cost. They couldn't possibly-
 
 [02:06:19] Art Bell:  
-They couldn't possibly of course not
+Of course not.
 
 [02:06:19] Robert Ghost Wolf:  
 Fill these orders.
@@ -2332,7 +2383,13 @@ Thank you.
 And very rare to correct Art Bell. And the other, but the question I had for Robert, and I'm really curious. Do you, feel that because the elders had this knowledge and because you found other aspects to these discoveries about the Stargate, as you talk about on your site, do you think that there was any kind of derailment for mankind because of the genocide of the Native Americans?
 
 [03:03:30] Robert Ghost Wolf:  
-Yes, I do. Could you? I think that we lost a lot of very valuable information during a time of incredible zealous ignorance. But it's not the first time we've gone through that. So this is not about casting blame. It's about realizing what might have gone wrong.
+Yes, I do.
+
+[03:03:32] Caller 23:  
+Could you-
+
+[03:03:33] Robert Ghost Wolf:  
+I think that we lost a lot of very valuable information during a time of incredible zealous ignorance. But it's not the first time we've gone through that. So this is not about casting blame. It's about realizing what might have gone wrong.
 
 [03:03:48] Caller 23:  
 I understand that. I don't mean to suggest blame. I mean it was a tragedy, of course. But I guess what the heart of my question is is, did it affect the time factor in us reaching a particular destiny or greater knowledge? Did it slow us down, or did it derail us, or did it take us onto a different path?

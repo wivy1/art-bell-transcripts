@@ -506,7 +506,7 @@ There's a possibility that a child could develop to a level that you may have a 
 Well, there's a very basic question that would have to be answered if you that is, if you had a child and then an adult with an IQ in the thousands, whether it would even come back.
 
 [00:32:03] David Adair:  
-That or if it come back, what kind of attitudes guide there? Yeah, there's just a lot of unknowns there. So.
+That or if it come back, what kind of attitude it's got there? Yeah, there's just a lot of unknowns there. So.
 
 [00:32:10] Art Bell:  
 Well, the premise, and I always wondered about this again in 2001. You know, everybody argued about the end of that movie, but I always thought that he was himself, in effect, godlike, coming back to judge Earth. Now, a lot of people had different takes on that,
@@ -551,7 +551,13 @@ Let me ask you this, David.
 Yeah.
 
 [00:34:34] Art Bell:  
-Want an honest answer? If we were to launch something like that, would there be on board a destruct system that could be activated from Earth? And would the people on board be aware of it?
+Want an honest answer? If we were to launch something like that, would there be on board a destruct system that could be activated from Earth?
+
+[00:34:48] David Adair:  
+Well.
+
+[00:34:48] Art Bell:  
+And would the people on board be aware of it?
 
 [00:34:50] David Adair:  
 I think if you come now, would they be aware of it? I don't know if you knew this, but every flight we have ever flown from the Cape has a self-destructive explosives package on board.
@@ -2747,9 +2753,9 @@ Oh, you're better than everything on this station.
 Well, anyway, sir,
 
 [02:36:44] Caller 9 (Scott):  
-I can tell I'm in the radio business, but and I can tell you, you're going to get a call.
+I can tell I'm in the radio business, but and I can tell you, you're going to get a call in a-
 
-[02:36:48] Art Bell:  
+[02:36:48] Ross Mitchell (recording):  
 First-time callers, area 702-727-1222.
 
 [02:36:54] Caller 9 (Scott):  
@@ -2921,7 +2927,13 @@ Well, it should be like where it was, Washington D.C. or Houston. No, you know w
 Jesuit College.
 
 [02:42:22] David Adair:  
-In the middle of a Jesuit College. What? I'll give you the 1-800 number to it.
+In the middle of a Jesuit College.
+
+[02:42:24] Art Bell:  
+What?
+
+[02:42:25] David Adair:  
+I'll give you the 1-800 number to it.
 
 [02:42:26] Art Bell:  
 No, no, no.
@@ -3547,8 +3559,23 @@ Well, this article
 [03:05:47] David Adair:  
 I was only three years old when that was written.
 
+[03:05:50] Art Bell:  
+Hmm.
+
 [03:05:50] Caller 19:  
-Well, y'all just got through talking about anti-gravity or magnetic drive minutes ago, and this article I think has great relevance to that. The title of it is "Anti-Gravity: Power of the Future," and let me just read some little quotes here. It talks about how recent discoveries that indicate that the spaceship of the future may be powered using anti-gravity. Mentioned a couple scientists, Sir William Crookes and Townsend T. Brown, and talks specifically about Townsend T. Brown and one of his experiments where he used two disc. It's a two-disc airfoils. I'll just quote it here exactly. Rumors have been circulating that scientists have built disc airfoils two feet in diameter, incorporating a variation of the simple two-plate electrical condenser, which charged to a potential of 50,000 volts, has achieved a speed of 17 feet per second with a totally energy output of 50 watts. A three-foot diameter disc, airfoil charged to 150 kilovolts, turned out such an amazing performance. The whole thing was immediately classified, and I kind of have to wonder if that's where things lie today.
+Well, y'all just got through talking about anti-gravity or
+
+[03:05:54] Art Bell:  
+That's right.
+
+[03:05:54] Caller 19:  
+Magnetic drive
+
+[03:05:55] Art Bell:  
+Yep.
+
+[03:05:55] Caller 19:  
+A few minutes ago, and this article I think has great relevance to that. The title of it is "Anti-Gravity: Power of the Future," and let me just read some little quotes here. It talks about how recent discoveries that indicate that the spaceship of the future may be powered using anti-gravity. Mentioned a couple scientists, Sir William Crookes and Townsend T. Brown, and talks specifically about Townsend T. Brown and one of his experiments where he used two disc. It's a two-disc airfoils. I'll just quote it here exactly. Rumors have been circulating that scientists have built disc airfoils two feet in diameter, incorporating a variation of the simple two-plate electrical condenser, which charged to a potential of 50,000 volts, has achieved a speed of 17 feet per second with a totally energy output of 50 watts. A three-foot diameter disc, airfoil charged to 150 kilovolts, turned out such an amazing performance. The whole thing was immediately classified, and I kind of have to wonder if that's where things lie today.
 
 [03:06:53] Art Bell:  
 Gosh, this was really nice. And that's exactly the kind of description I've heard of these devices, capacitors, basically. Yes, David.
@@ -3695,10 +3722,28 @@ Imagine an engine that you could literally, physically talk to, and it talks bac
 Or think to.
 
 [03:12:36] David Adair:  
-Yeah, actually, you think together. Huh. That's symbiotic technology.
+Yeah.
+
+[03:12:36] Caller 21 (Joe):  
+Right.
+
+[03:12:36] David Adair:  
+Actually, you think together.
+
+[03:12:38] Caller 21 (Joe):  
+Uh-huh.
+
+[03:12:39] David Adair:  
+That's symbiotic technology.
 
 [03:12:41] Caller 21 (Joe):  
-It's unreal. It's telling. The thing that I wanted to ask too, well, not ask you, but in the early '50s, I was really into this type of situation too, and I had thought at back then about the speed of light travel using electromagnetic field propulsion, where you project it and then recapture it. Is that a feasible thing to look at, or am I way out in left field somewhere?
+It's unreal.
+
+[03:12:43] David Adair:  
+Yeah, tell me.
+
+[03:12:44] Caller 21 (Joe):  
+The thing that I wanted to ask too, well, not ask you, but in the early '50s, I was really into this type of situation too, and I had thought at back then about the speed of light travel using electromagnetic field propulsion, where you project it and then recapture it. Is that a feasible thing to look at, or am I way out in left field somewhere?
 
 [03:13:14] David Adair:  
 No, nobody's out of anything. I mean, somebody's theory that sounds strange to us could be the right one. One thing about theoretical physics, nobody's right or wrong, and you really can't prove somebody wrong no more you can prove them right.

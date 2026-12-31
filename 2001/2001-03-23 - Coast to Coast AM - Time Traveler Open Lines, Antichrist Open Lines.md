@@ -1861,7 +1861,13 @@ It tells you not to go to school on some days,
 Yeah.
 
 [01:23:16] Art Bell:  
-While you, on the other hand, are saying no, I want to go to school. I need an education.
+While you, on the other hand, are saying no,
+
+[01:23:18] Caller 12:  
+I got-
+
+[01:23:18] Art Bell:  
+I want to go to school. I need an education.
 
 [01:23:21] Caller 12:  
 Yeah, I gotta go to school.
@@ -2635,13 +2641,25 @@ I am one of the Antichrist members who have come down to the earth at this time,
 When you use the word "befall," it's not a positive thing. Things that are going to befall the earth.
 
 [01:52:04] Caller 17:  
-It is very evil that has happened here, as in your book and the weather changes that you wrote. You have predicted part of the future for this planet. The people of this planet have brought on the Antichrist, as the evil people in the Middle East who try to destroy the Western civilization failed. They are trying again, and the prions, which have taken over Europe, are heading this way. They are Antichrist.
+It is very evil that has happened here, as in your book and the weather changes that you wrote. You have predicted part of the future for this planet. The people of this planet have brought on the Antichrist, as the evil people in the Middle East who try to destroy the Western civilization failed.
+
+[01:52:30] Art Bell:  
+Mm. So far.
+
+[01:52:30] Caller 17:  
+They are trying again,
+
+[01:52:32] Art Bell:  
+So far.
+
+[01:52:33] Caller 17:  
+And the prions, which have taken over Europe, are heading this way. They are Antichrist.
 
 [01:52:40] Art Bell:  
 Prions of death.
 
 [01:52:41] Caller 17:  
-The prions.
+The prions of death.
 
 [01:52:42] Art Bell:  
 That I call the prions of death.
@@ -5389,7 +5407,7 @@ Yeah, they're everywhere too. That's the problem.
 You know, I had nightmares. I had nightmares about those damn things when I was a kid.
 
 [03:14:30] Caller 37:  
-It's almost like a species that we haven't seen yet. I don't know where exactly they came from. You know, there's several species that we don't even know of out there.
+It's almost like a species that we haven't seen yet. I don't know where exactly they came from. You know, there's several species that we don't even know of out there. I think-
 
 [03:14:43] Art Bell:  
 Infant eaters.

@@ -254,7 +254,13 @@ Who notified you?
 Well, it comes through God. See, I'm God's messenger.
 
 [00:30:12] Art Bell:  
-So this is in. What about 666?
+So-
+
+[00:30:12] Caller 3 (Dan):  
+Messenger 666.
+
+[00:30:13] Art Bell:  
+This is in- What about 666?
 
 [00:30:17] Caller 3 (Dan):  
 I am messenger 666.
@@ -509,7 +515,7 @@ But, Art, have you ever thought about having on David J. Smith?
 No, because I don't know who he is.
 
 [00:36:00] Caller 7 (Jim):  
-Of magazine out of Waxahachie, Texas. Does a lot of conspiracy theory as far as the government, the New World Order.
+Of Newswatch magazine out of Waxahachie, Texas. Does a lot of conspiracy theory as far as the government, the New World Order.
 
 [00:36:12] Art Bell:  
 Ah, the New World Order.
@@ -641,25 +647,37 @@ Well, I well, it's what people in the actually there's a lawyer from I'm from Li
 Yes.
 
 [00:39:35] Caller 9:  
-And there's a lawyer in from Lincoln named. No,
+And there's a lawyer in from Lincoln named-
 
 [00:39:39] Art Bell:  
-No, don't give me his name.
+No, no, don't give me his name.
 
 [00:39:41] Caller 9:  
 Oh, okay. He's representing the families suing the game companies that I play their games when while I'm listening to you. It's a lot of killing going on.
 
 [00:39:51] Art Bell:  
-Well, that's what video games are for. It's for
+Well, that's what video games are for. It's for-
 
 [00:39:54] Caller 9:  
 Well, that's what I think.
 
-[00:39:56] Art Bell:  
-I think that to get it out of your system so that you don't go into your office or your school and go crazy. Instead, you do it on your TV.
+[00:39:55] Art Bell:  
+For killing.
 
-[00:40:04] Caller 9:  
-Right. Why do people watch a championship boxing match?
+[00:39:56] Caller 9:  
+I think, I think that-
+
+[00:39:57] Art Bell:  
+To get it out of your system so that you don't-
+
+[00:39:59] Caller 9:  
+Exactly.
+
+[00:40:00] Art Bell:  
+Go into your office or your school and go crazy. Instead, you do it on your TV.
+
+[00:40:03] Caller 9:  
+Right. Why- Right. Why do people watch a championship boxing match?
 
 [00:40:08] Art Bell:  
 For blood.
@@ -725,10 +743,10 @@ Yeah. Shouldn't really be doing that, should it?
 Well, in Montana, it's kind of funny. Every once in a while, we get snow in July.
 
 [00:46:34] Art Bell:  
-But
+Mm-hmm.
 
 [00:46:36] Philip Hoag:  
-No, it's been you know as we seeing all over the planet, we're having very unusual and extreme weather patterns. But we're very grateful here now because we got enough moisture to last us for the next month.
+But no, it's been you know as we seeing all over the planet, we're having very unusual and extreme weather patterns. But we're very grateful here now because we got enough moisture to last us for the next month.
 
 [00:46:50] Art Bell:  
 Did you see what happened to Houston?
@@ -2432,13 +2450,31 @@ Well, this definitely sounds like Ed Dames' material.
 Yeah, he's going to bring that up. He hasn't touched on it yet because he's probably scared about it. Next communication he'll have with you will probably be through a wire or a fax, and he might not go on the air fully, but he will later. He'll start talking about how serious it is and how our government's been monitoring. And the thing he won't talk about is a sprain, which I wouldn't really want to go into either. But as you know, the space microbes they feed off of metallic material such as aluminum.
 
 [02:47:03] Art Bell:  
-You mean like the stuff aboard Mir?
+You mean like the stuff up at Mir?
 
 [02:47:05] Caller 19:  
 Right, and we're feeding
 
 [02:47:06] Art Bell:  
-That was going after titanium. Forget aluminum. It was eating titanium. Listen. Show's over. Out of time. Tell everybody good night.
+That was going after titanium. Forget aluminum. It was eating titanium. Listen.
+
+[02:47:11] Caller 19:  
+Yeah, but-
+
+[02:47:12] Art Bell:  
+Listen.
+
+[02:47:12] Caller 19:  
+Yes.
+
+[02:47:13] Art Bell:  
+Show's over. Out of time.
+
+[02:47:14] Caller 19:  
+Oh.
+
+[02:47:15] Art Bell:  
+Tell everybody good night.
 
 [02:47:16] Caller 19:  
 Good night, world, from Art Bell.

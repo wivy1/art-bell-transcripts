@@ -320,13 +320,19 @@ Yeah.
 So they, some, how did they find you anyway?
 
 [00:11:41] Keith:  
-I, you know, I honestly don't know that. And my wife and I were discussing that earlier, and I was curious about. I mean, my name is prominent. If you look me up on the web, anything to do with trucking, you'll find me. That's not. That's. I mean, I've been doing it for a long time, so I imagine they just kind of backdoored it that way, but we were wondering if they had maybe talked to you because they took the pictures off your site.
+I, you know, I honestly don't know that. And my wife and I were discussing that earlier, and I was curious about. I mean, my name is prominent. If you look me up on the web, anything to do with trucking, you'll find me. That's not. That's. I mean, I've been doing it for a long time, so I imagine they just kind of backdoored it that way, but we were wondering if they had maybe talked to you because they-
+
+[00:12:04] Art Bell:  
+No.
+
+[00:12:04] Keith:  
+Took the pictures off your site.
 
 [00:12:06] Art Bell:  
-No, they did. Yes,
+Oh, they did, eh?
 
 [00:12:07] Keith:  
-They did.
+Yes, they did.
 
 [00:12:08] Art Bell:  
 No, they did not. They did not talk to me, Keith. As a matter of fact, I didn't even have the information until you sent it to me. Until you sent me that email, right? I wouldn't have known how to get hold of you anyway.
@@ -1289,10 +1295,16 @@ They don't think he's the devil, Art. They think he's the return, the Messiah, t
 So, from what you're telling me now, the Antichrist must be alive on Earth.
 
 [01:08:36] Kathleen A. Keating:  
-He is, and I saw him. And-
+He is, and I saw him. And I think it would be-
 
-[01:08:39] Art Bell:  
-I think it would be okay. Let's go ahead and finish that story, and then we'll backtrack. Okay, because I've got some questions.
+[01:08:40] Art Bell:  
+Okay. Let's go ahead and finish that story, and then we'll backtrack, 'cause-
+
+[01:08:43] Kathleen A. Keating:  
+Okay.
+
+[01:08:43] Art Bell:  
+Boy, I've got some questions.
 
 [01:08:44] Kathleen A. Keating:  
 Okay. Well, I interviewed his people, and I don't know why, but they asked for a phone number where I could be contacted, and I gave it to them.
@@ -2519,13 +2531,31 @@ No, because the real miracles from heaven will be less and less. There will be a
 Well, if I knew somebody, say a small child who had was in the final stages of incurable cancer, and a man representing himself to be our Savior, touched this child, and the cancer was immediately cured. You know, I really hate to say this, Kathleen.
 
 [02:13:21] Kathleen A. Keating:  
-It would seem worth it, wouldn't it, Art? But what if that?
+It would seem worth it, wouldn't it, Art? But what if that cancer came back?
 
 [02:13:25] Art Bell:  
-No, it would seem real to me. In other words, I'm a believe it, touch it, see it kind of guy. Right. I have trouble with religion, period, Kathleen. That's the truth, and it's just because I can't muster together this leap of faith it takes to believe all of this. I just can't do it. Even though I see the signs right in front of me, Kathleen. Even though I see the weather deteriorating, I see earthquakes increasing, I see children killing children. I see all of these signs that I believe are leading to something. I can't make that leap of faith to believe that it's leading to everything you're describing. I just can't do it.
+No, it would seem real to me.
+
+[02:13:27] Kathleen A. Keating:  
+Right.
+
+[02:13:28] Art Bell:  
+In other words, I'm a believe it, touch it, see it kind of guy.
+
+[02:13:32] Kathleen A. Keating:  
+Right.
+
+[02:13:32] Art Bell:  
+I have trouble with religion, period, Kathleen.
+
+[02:13:35] Kathleen A. Keating:  
+Mm-hmm.
+
+[02:13:35] Art Bell:  
+That's the truth, and it's just because I can't muster together this leap of faith it takes to believe all of this. I just can't do it. Even though I see the signs right in front of me, Kathleen. Even though I see the weather deteriorating, I see earthquakes increasing, I see children killing children. I see all of these signs that I believe are leading to something. I can't make that leap of faith to believe that it's leading to everything you're describing. I just can't do it.
 
 [02:14:05] Kathleen A. Keating:  
-I think that you'll reach a moment that you can, one way or the other. You'll know. And until that time,
+I think that you'll reach a moment that you can, one way or the other, Art. You'll know. And until that time,
 
 [02:14:10] Art Bell:  
 Well, yeah, but see, that's why I said if I saw a miracle,
@@ -2852,7 +2882,13 @@ Welcome back.
 Thank you.
 
 [02:22:49] Caller 10:  
-And Kathleen, hi. Hi. I have a question about: Have you ever read the book *The Beautiful Side of Evil* from Johanna Michaelsen?
+And Kathleen, hi.
+
+[02:22:50] Kathleen A. Keating:  
+Hi.
+
+[02:22:51] Caller 10:  
+I have a question about: Have you ever read the book *The Beautiful Side of Evil* from Johanna Michaelsen?
 
 [02:22:57] Kathleen A. Keating:  
 No.
@@ -2927,13 +2963,19 @@ Yes, but could God blame us for not believing in Him? We really have no proof at
 Well, I can understand your point, and I think that through the warning, we're all going to be made abundantly clear that He exists. There will be no more excuses, and that's the real gift from God in the coming days. And it won't be too much longer before that happens. That we will all know who He is, who Jesus is, and where we stand in the thick of it. Whether we're going to go to hell or we're going to go to heaven, we'll know at that particular moment in time. All of us at the same time on Earth.
 
 [02:26:11] Caller 11:  
-But when man was first created, why wasn't all this stuff laid out to start with?
+But when man was first created, why wasn't all this stuff laid out to start with? And we-
 
 [02:26:14] Kathleen A. Keating:  
 It was, but the further that Adam and Eve got away from God, the less they paid attention to God, and that was the problem. And then evil begets evil, and it goes on and on. It's a never-ending cycle.
 
 [02:26:25] Art Bell:  
-Caller, caller, you know it requires faith. That's a big word, faith, and it don't come easy. No. No. All right, I'll hold it right there. Kathleen Keating is my guest, and we'll have more for her coming right up. I know it's kind of frustrating. The whole concept is frustrating, but it's a coming.
+Caller, caller, you know it requires faith. That's a big word, faith, and it don't come easy.
+
+[02:26:33] Caller 11:  
+No.
+
+[02:26:34] Art Bell:  
+No. All right, hold it right there. Kathleen Keating is my guest, and we'll have more for her coming right up. I know it's kind of frustrating. The whole concept is frustrating, but it's a coming.
 
 [02:27:41] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -3329,16 +3371,40 @@ Yes, I have a sense of humor. I believe the Pope is the Antichrist. Jeremiah was
 Santa's helper?
 
 [02:50:42] Caller 16:  
-I'm a rocket scientist. I believe I invented the Revelations, and I hit the Revelations in a bush.
+I'm a rocket scientist. I believe I invented the Revelations, and-
+
+[02:50:49] Art Bell:  
+What?
+
+[02:50:49] Caller 16:  
+I hit the Revelations in a bush.
 
 [02:50:53] Art Bell:  
-Okay. Either you either-
+Okay. Either you-
 
 [02:50:55] Caller 16:  
-You need to straighten me out.
+You straighten me out.
 
-[02:50:58] Art Bell:  
-Yeah. Well, no, you need to straighten yourself out here. Your jokes need to get better, or you need to get serious. All right. That's all right. Well, you're welcome. That was it, huh? I guess just a few bad jokes. Wildcard line, you're on the air with Kathleen Keating. Hi.
+[02:50:56] Art Bell:  
+Either you need to-
+
+[02:50:58] Caller 16:  
+Straighten me out.
+
+[02:50:59] Art Bell:  
+Yeah. Well, no, you need to straighten yourself out here. Your jokes need to get better, or you need to get serious.
+
+[02:51:05] Caller 16:  
+All right.
+
+[02:51:06] Art Bell:  
+That's all right.
+
+[02:51:06] Caller 16:  
+Thank you.
+
+[02:51:07] Art Bell:  
+Well, you're welcome. That was it, huh? I guess just a few bad jokes. Wildcard line, you're on the air with Kathleen Keating. Hi.
 
 [02:51:12] Caller 17 (Marlene):  
 Hi, Art.
@@ -3620,13 +3686,13 @@ And Kathleen, I was raised a Catholic. Although I don't no longer attend the Cat
 Well, well, it could be in the long run. But do you keep pictures of your family up? I think a lot of people that are in the Catholic faith, anyway, or in Christian faith, put pictures of Jesus up. I mean, they feel that they're part of His family, and I don't think it's idolatry. But I think it-it certainly, with the end times, lots of strange things will be happening.
 
 [03:00:31] Caller 20 (Rich):  
-Yeah. Yeah, I just think it's dangerous as far as things that involve our religion or our faith.
+Yeah. Yeah, I just think it's dangerous as far as things that involve our religion or our faith, because-
 
 [03:00:45] Kathleen A. Keating:  
-You can't throw your baby out, and if your baby starts talking to you, maybe a week old. I mean, that's going to be pretty startling. I mean, yeah,
+Well, you can't throw your baby out, and if your baby starts talking to you, maybe a week old. I mean, that's going to be pretty startling. I mean-
 
 [03:00:50] Caller 20 (Rich):  
-It would. It definitely would be.
+Yeah, it would. It definitely would be.
 
 [03:00:52] Kathleen A. Keating:  
 Yeah, you can take the pictures down, but that baby's still going to talk to you.
@@ -4157,7 +4223,13 @@ I think the nephilim have been a problem for a long time, and they continue to b
 All right, wildcard line. You're on the air with Kathleen Keating. Good morning.
 
 [03:25:25] Caller 30 (Christopher):  
-Good morning, Art. Good morning, Kathleen. Good morning. This is Christopher calling from Hawaii, I'm listening to you on KHVH, the big 830 AM.
+Good morning, Art. Good morning, Kathleen.
+
+[03:25:27] Kathleen A. Keating:  
+Good morning.
+
+[03:25:27] Caller 30 (Christopher):  
+This is Christopher calling from Hawaii, I'm listening to you on KHVH, the big 830 AM.
 
 [03:25:34] Art Bell:  
 Honolulu, yes, sir.

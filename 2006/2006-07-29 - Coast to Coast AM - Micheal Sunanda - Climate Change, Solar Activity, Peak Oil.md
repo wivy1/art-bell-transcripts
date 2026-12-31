@@ -1266,7 +1266,13 @@ It is such an honor for me to talk to you.
 Happy to have you. What's up?
 
 [02:17:43] Caller 21:  
-It was probably 1995 or 1996. Me and my now ex-husband saw a giant rectangle-shaped UFO. Huh. And we were in Vancouver, Washington, and that's right by the. right across from Portland, Oregon, and we were at a stoplight. It was nighttime, and it just seemed to appear in the sky. And it was, it had in the center of it a light that interchanged from red to purple, and it seemed to have almost like squiggly light, squiggly black lines.
+It was probably 1995 or 1996. Me and my now ex-husband saw a giant rectangle-shaped UFO.
+
+[02:17:53] Art Bell:  
+Uh-huh.
+
+[02:17:54] Caller 21:  
+And we were in Vancouver, Washington, and that's right by the- right across from Portland, Oregon, and we were at a stoplight. It was nighttime, and it just seemed to appear in the sky. And it was, it had in the center of it a light that interchanged from red to purple, and it seemed to have almost like squiggly light, squiggly black lines.
 
 [02:18:24] Art Bell:  
 All right. Is there any question in your mind that what you saw was not of this earth?

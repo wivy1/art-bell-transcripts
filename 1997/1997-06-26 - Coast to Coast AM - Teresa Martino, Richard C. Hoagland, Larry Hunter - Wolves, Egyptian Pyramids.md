@@ -179,16 +179,22 @@ And how to take care of their families because they live in such tight social gr
 What are their social groups like? Are wolves, for example, faithful to their mates?
 
 [00:12:18] Teresa Martino:  
-Yeah, they are. If their mate does die, I mean, it's just like individuals. Some of them will go ahead and take another mate, and some will not. You know, I think sometimes what happens is people forget that there is animals are as individual as we are, and have different personalities. Of the animals I have now, that's for sure. They're just totally, they're all totally different.
+Yeah, they are. If their mate does die, I mean, it's just like individuals. Some of them will go ahead and take another mate, and some will not. You know, I think sometimes what happens is people forget that there is animals are as individual as we are, and have different personalities. Of the animals I have now-
+
+[00:12:36] Art Bell:  
+That's for sure.
+
+[00:12:37] Teresa Martino:  
+They're just totally, they're all totally different.
 
 [00:12:39] Art Bell:  
-Yes, our mine. Yeah,
+Yes, so are mine.
 
-[00:12:42] Teresa Martino:  
-I have the one tundra who's very, very shy. And I have a timber who is not, who is actually pretty friendly. And when I do the wolf lecture stuff, I use him.
+[00:12:40] Teresa Martino:  
+I have- Yeah. I have the one tundra who's very, very shy. And I have a timber who is not, who is actually pretty friendly. And when I do the wolf lecture stuff, I use him. I use love.
 
-[00:12:55] Art Bell:  
-I use love. Well, I take it that where you live, having wild animals is legal.
+[00:12:56] Art Bell:  
+Well, I take it that where you live, having wild animals is legal.
 
 [00:13:01] Teresa Martino:  
 Yeah.
@@ -2108,10 +2114,10 @@ So in the fall of '96, I'm sitting literally in Ken Johnston's driveway at 3 o'c
 Yes, correct.
 
 [02:11:59] Richard C. Hoagland:  
-There were two other dates that I did not announce, where the stellar configuration matched exactly this cartography, which would also have been propitious in the mythology. Those I did not reveal. One was November 8, and there was a third one, which I'm not going to talk about for a second here. I found Larry a willing observer. We put him on an airplane. I sent him as part of the Enterprise Mission to go and, as part of his own research, take some time out and hang out and talk with his colleagues and his sources and his contacts, take video and just watch and see what happened on December 5th. And this is what he found, Larry. All right.
+There were two other dates that I did not announce, where the stellar configuration matched exactly this cartography, which would also have been propitious in the mythology. Those I did not reveal. One was November 8, and there was a third one, which I'm not going to talk about for a second here. I found Larry a willing observer. We put him on an airplane. I sent him as part of the Enterprise Mission to go and, as part of his own research, take some time out and hang out and talk with his colleagues and his sources and his contacts, take video and just watch and see what happened on December 5th. And this is what he found. Larry?
 
 [02:12:48] Larry Hunter:  
-Well, I was talking to some of the security people, and this was around the 3rd of December, leading up to the fifth activity that Richard just referred to. And I found out that on October, about two months ago, as that was put by the security, that Farouk El Baz and a couple of American or English speaking people with a suitcase came into the pyramid early in the morning and closed the queen chamber for three and a half hours. And then there was reports of a guard that's no longer there because Doctor Hawass had had him removed, and in that part process, he retired after I guess about 50 years of working with him, and his retirement salary of 150 Egyptian pounds, which is about $150, was put to condition that if he ever talked, that he would lose this. And even the revealing of this is a lot of information that they can track right back to him. But I can tell you that if anything happens to that guard by what we're doing now, that if he loses a $50 month pension, that we can well take care of him for what he's done as far as trusting us to take care of him. All right. All right. So that's something that if the listeners are listening, that we promise to take care of the people that are damaged through the process of this, because I have had others that have helped me that have lost their jobs, and I have tried to financially give them support in the time that this is all affecting them directly in that village.
+All right. Well, I was talking to some of the security people, and this was around the 3rd of December, leading up to the fifth activity that Richard just referred to. And I found out that on October, about two months ago, as that was put by the security, that Farouk El Baz and a couple of American or English speaking people with a suitcase came into the pyramid early in the morning and closed the queen chamber for three and a half hours. And then there was reports of a guard that's no longer there because Doctor Hawass had had him removed, and in that part process, he retired after I guess about 50 years of working with him, and his retirement salary of 150 Egyptian pounds, which is about $150, was put to condition that if he ever talked, that he would lose this. And even the revealing of this is a lot of information that they can track right back to him. But I can tell you that if anything happens to that guard by what we're doing now, that if he loses a $50 month pension, that we can well take care of him for what he's done as far as trusting us to take care of him. All right. All right. So that's something that if the listeners are listening, that we promise to take care of the people that are damaged through the process of this, because I have had others that have helped me that have lost their jobs, and I have tried to financially give them support in the time that this is all affecting them directly in that village.
 
 [02:14:18] Art Bell:  
 Okay, what information did he reveal that would cause him to lose his retirement?
@@ -2141,10 +2147,16 @@ Yeah, in the fall of '93.
 So in other words, in a way, he's our guy from that point.
 
 [02:15:31] Richard C. Hoagland:  
-So Larry comes back and he says, "Sorry, Dick, no cigar. Nothing unusual happened on December fifth. It was nada. Zid was
+So Larry comes back and he says, "Sorry, Dick, no cigar. Nothing unusual happened on December fifth."
+
+[02:15:38] Larry Hunter:  
+It was-
+
+[02:15:38] Richard C. Hoagland:  
+Nada. Zid.
 
 [02:15:39] Larry Hunter:  
-October twentieth.
+Was October twentieth.
 
 [02:15:40] Richard C. Hoagland:  
 It was October 20th between nine thirty and noon. All right? So I didn't, I had never told Larry that the I had two other dates. The other date, and I again looked at the computer tonight just to refresh my memory. The dates and the times that this guard reported correspond exactly to the stellar cartography for the opening of that chamber or looking into it in October 20th between nine thirty and noon, Cairo time.
@@ -2666,10 +2678,10 @@ No, wait a minute. Back up, Larry. All right, you're talking about your sources 
 Absolutely, and I've got guards that have seen that, and I can give you background detail before you want to go on air with it.
 
 [02:48:14] Art Bell:  
-Well, how would he have gone into the room if he couldn't go up the tunnel and he had not yet dug the long tunnel that we have revealed tonight? Off the grotto, on the descending passage
+Well, how would he have gone into the room if he couldn't go up the tunnel and he had not yet dug the long tunnel that we have revealed tonight?
 
-[02:48:27] Larry Hunter:  
-Is the entrance that has been used for years. All right, and they have just recently installed iron bars over that to keep everyone out.
+[02:48:24] Larry Hunter:  
+Off the grotto, on the descending passage is the entrance that has been used for years. All right, and they have just recently installed iron bars over that to keep everyone out.
 
 [02:48:35] Art Bell:  
 Then what's the point of digging the long tunnel?
@@ -2888,10 +2900,10 @@ Richard, how do you think the Schor Expedition or the Schor people are going to 
 Well, I think if it opens the system, if the honest part of the Egyptian government, which of course is overwhelmingly in the majority, finally understands why the stonewalling has been taking place, that Dr. Schor and his millions of dollars will ultimately have been put to good use. Because if we hadn't had access to that independent evidence, and was it given me the heads up to get Larry over there, to get this kind of corroboration, none of this will be occurring tonight. It would still
 
 [02:58:32] Larry Hunter:  
-Be in my notes because over the last, well, ever since I exposed the sabotage against the Sphinx and almost had Hawass put in jail for this, but through a long story art in the future for the listeners, that if you ever want to bring me back and go slow and develop this meticulous 18-year effort, you'll find some amazing things. All right,
+Be in my notes because over the last, well, ever since I exposed the sabotage against the Sphinx and almost had Hawass put in jail for this, but through a long story art in the future for the listeners, that if you ever want to bring me back and go slow and develop this meticulous 18-year effort, you'll find some amazing things.
 
-[02:58:54] Art Bell:  
-Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about it until now.
+[02:58:53] Art Bell:  
+All right, Larry. Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about it until now.
 
 [02:59:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -3065,7 +3077,19 @@ In service to it not being too late, Larry is going to be joining us in Phoenix.
 Indeed. All right, Larry. I want to thank you for. I know you're tired. I know it was a long, long plane ride from Egypt, and so I want to thank you for being here. And I'll look forward to getting that FedEx delivery from you. And Richard, as always,
 
 [03:19:57] Larry Hunter:  
-Art. Can I say one thing to the people of Egypt before you do this? Cut me down real quick. I am. I love you.
+Art. Can I say one thing to-
+
+[03:19:59] Art Bell:  
+Real-
+
+[03:19:59] Larry Hunter:  
+The people of Egypt before you do this, cut me down?
+
+[03:20:02] Art Bell:  
+Real quick.
+
+[03:20:02] Larry Hunter:  
+I am. I love you.
 
 [03:20:04] Art Bell:  
 All right, that's it, Richard. Good night.
