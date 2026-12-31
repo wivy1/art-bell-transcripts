@@ -1942,7 +1942,7 @@ Art.
 Yes.
 
 [02:09:35] Caller 17:  
-How can I? You be when you're not talking on the.
+How can I? You be when you're not talking on the T-
 
 [02:09:37] Art Bell:  
 Listen, ma'am, I don't have much time here, so-

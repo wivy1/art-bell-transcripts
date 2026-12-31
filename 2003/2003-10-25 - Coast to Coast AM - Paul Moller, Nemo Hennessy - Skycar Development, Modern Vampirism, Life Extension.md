@@ -2837,7 +2837,7 @@ Yes, I am.
 You're claiming this, right? All right. In what way do you see yourself differently than Nemo has described himself so far?
 
 [03:16:48] Caller 20 (Sapphire):  
-Well, some of the things he describes are true. The need for energy is very much an issue with vampirism, but the need for energy can take on many forms and it can be obtained in many forms. One of the things I do note that they dispute is the sanguinary version of it, or sanguinary or sanguinism version of blood drinking, and has often referred to those who do consume blood to be psychos. And in many truths, is not blood drinking is a worldwide cultural thing that has been, you know, known for, I mean, thousands of years. Then a many cultures that around the world and-
+Well, some of the things he describes are untrue. The need for energy is very much an issue with vampirism, but the need for energy can take on many forms and it can be obtained in many forms. One of the things I do note that they dispute is the sanguinarian version of it, or sanguinary or sanguinism version of blood drinking, and has often referred to those who do consume blood to be psychos. And in many truths, is not blood drinking is a worldwide cultural thing that has been, you know, known for, I mean, thousands of years. Then a many cultures that around the world and-
 
 [03:17:22] Art Bell:  
 You're a blood drinker.

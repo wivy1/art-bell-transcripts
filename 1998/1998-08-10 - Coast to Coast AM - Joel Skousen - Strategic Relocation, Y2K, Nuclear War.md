@@ -1175,7 +1175,13 @@ Yeah, they said Yeltsin had the briefcase in his hand, opened and ready to fire.
 Yeah.
 
 [01:28:33] Joel Skousen:  
-The Russians are very paranoid. They're very xenophobic. The shootdown of the KAL airline, you know, with Representative McDonald aboard, and that showed how paranoid these boys are out there. They really don't, and part of that is because the West is acting in ways which is not normal, and they cannot believe that anybody is truthful because they know they're cheating to beat the band.
+The Russians are very paranoid. You look at-
+
+[01:28:35] Caller 6 (Chad):  
+They're very xenophobic.
+
+[01:28:36] Joel Skousen:  
+The shootdown of the KAL airline, you know, with Representative McDonald aboard, and that showed how paranoid these boys are out there. They really don't, and part of that is because the West is acting in ways which is not normal, and they cannot believe that anybody is truthful because they know they're cheating to beat the band.
 
 [01:28:54] Caller 6 (Chad):  
 Yeah.

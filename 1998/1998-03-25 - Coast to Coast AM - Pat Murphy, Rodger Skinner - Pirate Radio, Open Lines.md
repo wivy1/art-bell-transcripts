@@ -410,7 +410,13 @@ Gene calling from Hawaii.
 Hawaii, yes, sir.
 
 [00:21:28] Caller 2 (Gene):  
-I'm a micro broadcaster. A pirate, also a broadcast engineer.
+I'm a micro broadcaster.
+
+[00:21:31] Art Bell:  
+A pirate?
+
+[00:21:31] Caller 2 (Gene):  
+Also a broadcast engineer.
 
 [00:21:33] Art Bell:  
 Are you, are you- Well, you say micro. You mean you're a pirate?

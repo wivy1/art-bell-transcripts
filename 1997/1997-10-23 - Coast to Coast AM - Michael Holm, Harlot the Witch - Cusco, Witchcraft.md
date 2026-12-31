@@ -2537,7 +2537,13 @@ Don't rule it out yet.
 I'm not.
 
 [03:10:17] Caller 18:  
-The way, well, but what I'm the point I'm making is that today's science is yesterday's magic. Magic is a force like electricity. I can use it to run my computer, or I could kill somebody with it.
+The way, well, but what I'm the point I'm making is that today's science is yesterday's magic. Magic-
+
+[03:10:25] Harlot the Witch:  
+Mm-hmm.
+
+[03:10:25] Caller 18:  
+Is a force like electricity. I can use it to run my computer, or I could kill somebody with it.
 
 [03:10:31] Harlot the Witch:  
 Okay.
@@ -2546,7 +2552,13 @@ Okay.
 It's how you use it that counts.
 
 [03:10:34] Harlot the Witch:  
-Right. And let me tell you something. It's the responsibility taken, therefore thereof, also counts. See, I would kill, and I would take the total blame for it. Look, Art. Oh yeah. You, Art. I really want to say something here.
+Right. And let me tell you something. It's the responsibility taken, therefore thereof, also counts. See, I would kill, and I would take the total blame for it. Look, Art. I want to say something here.
+
+[03:10:43] Caller 18:  
+Oh yeah. You-
+
+[03:10:45] Harlot the Witch:  
+Art, I really want to say something here.
 
 [03:10:47] Art Bell:  
 Okay. Let her. Let her say something, ma'am.
