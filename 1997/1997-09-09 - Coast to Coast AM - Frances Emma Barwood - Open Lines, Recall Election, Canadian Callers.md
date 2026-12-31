@@ -1508,7 +1508,7 @@ Yes.
 Ah, glad to have you.
 
 [01:43:15] Caller 19:  
-It's so nice to have somebody intelligent from the United States to be on the air. We've had Mr. Stern there lately.
+Yes. It's so nice to have somebody intelligent from the United States to be on the air. We've had Mr. Stern there lately.
 
 [01:43:21] Art Bell:  
 I heard Howard made his debut in Canada, and there's this big thing going around the internet. Something about Howard insulted Canadians on the first day he was on.
@@ -1586,10 +1586,10 @@ I'm calling from Halifax.
 Oh, Halifax!
 
 [01:45:58] Caller 20 (Lloyd Brown):  
-Halifax, Nova Scotia.
+Halifax, yeah.
 
-[01:46:00] Art Bell:  
-Do you know you are my first caller from Nova Scotia?
+[01:45:59] Art Bell:  
+Halifax, Nova- Do you know you are my first caller from Nova Scotia?
 
 [01:46:03] Caller 20 (Lloyd Brown):  
 Your first caller from Nova Scotia.
@@ -2906,7 +2906,13 @@ Welcome yourself. I'll tell you what. You know, I heard that story of your UFO e
 Well, I'm sorry. I, I-
 
 [02:25:31] Caller 30 (Fred):  
-No, no, no. Don't be sorry. They, they requested. I just want to tell you— tell your listeners that from the first time I've heard that story, it has not deviated one iota.
+No, no, no. Don't be sorry.
+
+[02:25:32] Art Bell:  
+They, they requested-
+
+[02:25:34] Caller 30 (Fred):  
+I just want to tell you, or tell your listeners that from the first time I've heard that story, it has not deviated one iota.
 
 [02:25:43] Art Bell:  
 No. Well, it won't.
@@ -2921,7 +2927,7 @@ Sure.
 Did you or Ramona have any loss of sleep or anxious moments or insomnia after the encounter?
 
 [02:26:00] Art Bell:  
-Yeah, I can tell you about that. It was really sort of strange. At the time that it occurred, we were strangely uncommunicative. I mean, we both said, "Oh my God," and then we just were silent. And then all the way home, we were silent. We came home and sat down, and were silent, and then we began talking about it to each other, comparing notes. You know,
+You know, I can tell you about that. It was really sort of strange. At the time that it occurred, we were strangely uncommunicative. I mean, we both said, "Oh my God," and then we just were silent. And then all the way home, we were silent. We came home and sat down, and were silent, and then we began talking about it to each other, comparing notes. You know,
 
 [02:26:29] Caller 30 (Fred):  
 Yeah.
@@ -2936,7 +2942,7 @@ Huh.
 My wife does not like to talk about it.
 
 [02:26:39] Caller 30 (Fred):  
-I know. My last UFO encounter was up in Reno, Nevada, and I couldn't sleep for like three to four days after the occurrence or after the sighting, and I was always feeling kind of very anxious and like, is this something was going to happen?
+Well, I know my last UFO encounter was up in Reno, Nevada, and I couldn't sleep for like three to four days after the occurrence or after the sighting, and I was always feeling kind of very anxious and like, is this something was going to happen?
 
 [02:26:55] Art Bell:  
 Yeah.
@@ -2951,10 +2957,10 @@ Very profound. I imagine it affects people, different people in different ways.
 Yeah,
 
 [02:27:06] Art Bell:  
-But it has and always will be one of the great experiences of my life. I mean, it was so close, and there was. Oh,
+But it has and always will be one of the great experiences of my life. I mean, it was so close, and there was-
 
 [02:27:14] Caller 30 (Fred):  
-I'll tell you what. You know, like you said earlier this evening, it changes your life forever.
+Oh, I'll tell you what. You know, like you said earlier this evening, it changes your life forever.
 
 [02:27:19] Art Bell:  
 Unless you're a total moron.
